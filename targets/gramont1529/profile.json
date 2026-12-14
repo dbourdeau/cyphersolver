@@ -148,6 +148,12 @@
    "kind": "verification",
    "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): gramont1529: glyph-alias transcription (aliases/f45r-f47v.txt) and reading fr3091_no23_gramont.md linked; key = Lasry's table image img/BnF_fr3040_f16.png, decode.py, and texts/key.md (this project's key notes, copied verbatim from the reading file).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "control",
+   "what": "Key replay added (replay.py, docs/_replay.py): decode.py's key (Lasry's table) applied to aliases/f45r.txt-f47v.txt (one alias, one value; | ) ~ f null; !, ? and the heart open; & compared as et; declared second values from the key notes: # = a as well as m, CON also COM), against the word-divided reading column of the per-page tables f45r_transcription.md-f47v_transcription.md, line by line (171 lines). The prose fr3091_no23_gramont.md is not replayed (modernised spelling from f. 45v on). 5,068 valued signs; 1,182 of 1,260 words were the key's output (93.8%; 97.3% with i/y and the declared second values), 10 differed with a mark already there, 24 with none: letters the cipher has and the reading leaves out (nostre for novstre three times, conceue for conscevé, il se for il s se), letters supplied (voulsi[s]t, l'a[c]cordant, s'i[l], qu'i[l], se[s], a[d]venues, di[f]fidence), letters changed ([e]n cas for an cas, [f]antasie for iantasie), a word supplied ([que] quelque) and Livorne / arretioent entre on f. 47r ll. 29-30. 25 brackets added to the reading column of five tables, with a note above each; no letter changed. Now every difference is marked (replay: reproduces; 1,189 of 1,257 words exact, 24 marked). Where the hand does not separate two signs the alias was chosen from context, so the replay does not test those choices.",
+   "result": "worked"
   }
  ],
  "outcome": {

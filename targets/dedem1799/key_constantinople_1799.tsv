@@ -1,0 +1,641 @@
+# Reconstructed Dutch Croiset-style codebook for the Batavian Legation at Constantinople / Bucharest (1798-1800)
+# Source: 7 cipher/decipherment dispatches in NL-HaNA 2.01.08 inv. 346 (1,260 numeric code groups; 1,267 stream tokens)
+# Series ranges attested: unmarked (13..679, political/geographic entities + occasional bare syllables); '=' (14= and 401=..999=, A-E);
+#   '~' (4~..999~, C/D-N); 'x' (4x..984x, L-Z + vowel cells); '"' (17"..990", S-Z, U at column feet, and diplomatic titles).
+code	mark	num	value	kind	confidence	count	attestations
+13	unmarked	13	n	SYLL	HIGH	1	R1895@90:mijn
+52	unmarked	52	d'Ottomane Porta	WORD	HIGH	2	R1895@18:d'Ottoman:e Porta,; D5_N29@38:d'Ottoman:e Porta
+71	unmarked	71	en	SYLL	PROB	1	D7_N32@33:Bataafschen
+82	unmarked	82	de Bataafsche Republiek	WORD	HIGH	3	D1_1798@132:de Bataafsche Republiek; D1_1798@312:de Bataafsche Republiek; R1895@204:de Bataafsche Republieq
+83	unmarked	83	de Bataven	WORD	HIGH	1	D1_1798@35:de Bataven
+186	unmarked	186	Wallachijen	WORD	HIGH	1	R1895@313:Wallachijen
+202	unmarked	202	Engelschen Ambassadeur	WORD	HIGH	1	D6_N30@55:Engelschen Ambassadeur
+207	unmarked	207	ge	SYLL	HIGH	1	R1895@62:genoodperst
+246	unmarked	246	Egipten	WORD	HIGH	3	D5_N29@32:Egipten; D5_N29@47:Egipten; D6_N30@82:Egijpten
+255	unmarked	255	Bucharest	WORD	HIGH	2	R1895@311:Bucharest; D3_N21@46:Bucharest
+267	unmarked	267	natien	WORD	HIGH	1	D1_1798@170:natien
+270	unmarked	270	den Engelschen Minister	WORD	HIGH	1	D1_1798@70:den Engelschen Minister
+393	unmarked	393	ste	SYLL	HIGH	1	R1895@131:flatteuste
+412	unmarked	412	de Fransche natie	WORD	HIGH	2	D1_1798@31:de Fransche natie; D6_N30@85:de Fransche Natie
+427	unmarked	427	te	WORD	PROB	1	D7_N32@37:te
+447	unmarked	447	be	SYLL	HIGH	1	D1_1798@292:bevorderen
+502	unmarked	502	het Fransch	WORD	HIGH	1	D1_1798@236:het Fransche
+679	unmarked	679	berichten	WORD	HIGH	1	D4_N25@8:Berichten
+14=	=	14	e	SYLL	PROB	1	D1_1798@194:toneele
+401=	=	401	a	SYLL	HIGH	2	R1895@324:à; D7_N32@47:apart
+413=	=	413	aak	SYLL	HIGH	1	D1_1798@178:geraaken
+416=	=	416	aange	SYLL	HIGH	1	D1_1798@76:aangemerkt
+422=	=	422	af	SYLL	HIGH	1	D1_1798@59:afhangende
+423=	=	423	ag	SYLL	HIGH	1	D3_N21@97:agréatie
+424=	=	424	agg	SYLL	HIGH	1	R1895@287:aggreatie
+425=	=	425	al	SYLL	HIGH	4	D1_1798@121:alzo; D1_1798@137:al; D3_N21@82:alzo; D7_N32@9:alzo
+426=	=	426	alle	WORD	HIGH	2	D1_1798@334:alle; D3_N21@39:alle
+429=	=	429	een	WORD	HIGH	1	D5_N29@7:een
+430=	=	430	als	WORD	HIGH	1	D3_N21@132:als
+432=	=	432	<begin>	CTRL	CTRL	3	D1_1798@8:-; R1895@8:<start_cipher>; D3_N21@7:-
+434=	=	434	t	SYLL	HIGH	1	D1_1798@331:Gezant
+436=	=	436	ar	SYLL	HIGH	1	D3_N21@127:arreteeren
+447=	=	447	be	SYLL	HIGH	8	R1895@350:bekomen,; D3_N21@63:bepaaldelijk; D5_N29@42:belooft; D5_N29@67:bezorgt; D5_N29@73:te gelijk; D6_N30@36:bekomen; D7_N32@55:aanbevoolen; D7_N32@72:bekomt
+454=	=	454	best	WORD	HIGH	2	R1895@205:best; D3_N21@134:best
+456=	=	456	bied	SYLL	HIGH	1	D5_N29@92:aanbieding
+462=	=	462	bij	WORD	HIGH	2	D1_1798@275:by; D7_N32@35:bij
+471=	=	471	char	SYLL	HIGH	1	D4_N25@34:Chargé d'affaires
+476=	=	476	com	SYLL	HIGH	1	R1895@132:complimenten
+478=	=	478	gé	SYLL	PROB	1	D4_N25@35:Chargé d'affaires
+482=	=	482	atie	SYLL	HIGH	1	D3_N21@99:agréatie
+489=	=	489	aan	SYLL	HIGH	16	D1_1798@13:aandoening; D1_1798@147:aan; D1_1798@168:aan; D1_1798@209:aan; D1_1798@229:aan; D1_1798@311:aan; R1895@33:aanvoering; R1895@83:aandringen,; R1895@277:aanraaden; D4_N25@31:Spaansche; D4_N25@53:aan; D5_N29@37:aan; ... (+4 more)
+498=	=	498	faires	SYLL	PROB	1	D4_N25@37:Chargé d'affaires
+501=	=	501	aldaar	WORD	HIGH	1	R1895@323:aldaar
+504=	=	504	als	WORD	HIGH	5	D1_1798@51:als; D1_1798@63:alzo; D1_1798@65:als; R1895@164:als; R1895@252:als
+505=	=	505	anderen	WORD	HIGH	1	D1_1798@136:anderen
+513=	=	513	arresteer	SYLL	HIGH	1	D1_1798@240:gearresteerd
+522=	=	522	baa	SYLL	HIGH	1	R1895@265:kostbaare
+527=	=	527	belang	SYLL	HIGH	3	D1_1798@94:belangen; R1895@44:belangen; R1895@201:belangens
+528=	=	528	ben	WORD	HIGH	1	D1_1798@290:ben
+529=	=	529	ber	SYLL	HIGH	1	D5_N29@24:Claber
+538=	=	538	bij de	WORD	HIGH	1	R1895@239:bij de
+553=	=	553	d'af	SYLL	PROB	1	D4_N25@36:Chargé d'affaires
+565=	=	565	aan	WORD	HIGH	1	D1_1798@259:aan
+567=	=	567	aan het	WORD	HIGH	1	D5_N29@26:aan het
+570=	=	570	aanzien	WORD	HIGH	1	D1_1798@81:aanzien
+573=	=	573	ad	SYLL	HIGH	1	D6_N30@71:admitteeren
+575=	=	575	agt	SYLL	HIGH	2	D1_1798@109:agten; D3_N21@135:agtende
+577=	=	577	alhier	WORD	HIGH	3	D1_1798@36:alhier; R1895@42:alhier; R1895@347:alhier
+580=	=	580	als	WORD	HIGH	2	R1895@318:als; D7_N32@60:als
+585=	=	585	andere	WORD	HIGH	3	D1_1798@169:andere; D1_1798@307:anderen; R1895@194:andere
+586=	=	586	als	WORD	HIGH	1	D1_1798@188:als
+588=	=	588	Armée	WORD	HIGH	1	D5_N29@77:Armée
+603=	=	603	ben	WORD	HIGH	1	R1895@304:ben
+608=	=	608	bleev	SYLL	HIGH	1	D5_N29@34:gebleeven
+615=	=	615	zal	WORD	PROB	1	D1_1798@180:zal
+624=	=	624	Cla	SYLL	HIGH	1	D5_N29@23:Claber
+626=	=	626	com	SYLL	HIGH	1	D7_N32@74:communicatif
+632=	=	632	presentatien	SYLL	HIGH	1	D1_1798@262:representatien
+637=	=	637	en	SYLL	HIGH	2	D1_1798@166:daaromtrent; D1_1798@308:anderen
+653=	=	653	aller	SYLL	HIGH	2	D1_1798@37:allernoodlottigst; R1895@53:aller
+655=	=	655	alsdan	WORD	HIGH	1	R1895@184:als dan
+656=	=	656	alsnog	WORD	HIGH	1	R1895@213:als nog
+658=	=	658	Ambassadeur	WORD	HIGH	1	D7_N32@34:Ambassadeur
+663=	=	663	bij	WORD	HIGH	1	D7_N32@45:bij
+664=	=	664	arriveeren	WORD	HIGH	1	D5_N29@81:te arriveeren
+666=	=	666	re	SYLL	HIGH	3	D1_1798@261:representatien; R1895@288:aggreatie; D3_N21@98:agréatie
+667=	=	667	attentie	WORD	HIGH	1	D1_1798@216:attentie
+679=	=	679	bericht	WORD	HIGH	2	D5_N29@20:bericht; D6_N30@35:bericht
+680=	=	680	bev	SYLL	HIGH	2	D1_1798@16:bevindende; D3_N21@28:bevind
+682=	=	682	bin	SYLL	HIGH	1	D4_N25@25:binnen
+688=	=	688	bij	WORD	HIGH	1	D1_1798@235:by
+689=	=	689	Cor	SYLL	PROB	1	D6_N30@63:Corral
+703=	=	703	ende	SYLL	HIGH	1	D3_N21@136:agtende
+705=	=	705	muni	WORD	PROB	2	D4_N25@54:hem; D7_N32@75:communicatif
+706=	=	706	zo	SYLL	PROB	1	D1_1798@64:alzo
+707=	=	707	t	SYLL	HIGH	2	D1_1798@167:daaromtrent; D7_N32@49:apart
+726=	=	726	al	SYLL	HIGH	1	R1895@49:gecoaliseerden
+728=	=	728	alles	WORD	HIGH	1	D1_1798@228:alles
+734=	=	734	<end>	CTRL	CTRL	2	D5_N29@97:-; D6_N30@93:-
+748=	=	748	be	SYLL	HIGH	3	D1_1798@332:bekomen; R1895@92:bepaald; R1895@326:bevinden,
+755=	=	755	be	SYLL	PROB	1	R1895@269:bespaaren,
+756=	=	756	beur	SYLL	HIGH	1	D1_1798@24:gebeurtenissen
+759=	=	759	blijven	WORD	HIGH	3	R1895@116:blijven,; R1895@315:blijven; R1895@380:blijven.
+763=	=	763	bij	WORD	HIGH	1	D1_1798@140:by
+765=	=	765	ca	SYLL	HIGH	1	D7_N32@76:communicatif
+770=	=	770	Commer	SYLL	HIGH	1	D1_1798@149:Commercieele
+775=	=	775	co	SYLL	HIGH	1	R1895@48:gecoaliseerden
+780=	=	780	ende	SYLL	HIGH	1	D5_N29@46:hebbende
+787=	=	787	er	SYLL	HIGH	2	D6_N30@28:goeder; D7_N32@16:geenerhande
+809=	=	809	na	WORD	HIGH	1	D3_N21@140:na
+820=	=	820	den	SYLL	HIGH	4	D1_1798@232:wenden; R1895@285:welmeenenden; R1895@340:den; D3_N21@14:vermoeden
+822=	=	822	der	WORD	HIGH	4	R1895@46:der; R1895@344:der; D3_N21@62:nader; D5_N29@28:der
+823=	=	823	derzelver	WORD	HIGH	1	D1_1798@138:derzelver
+827=	=	827	deze	WORD	HIGH	1	D3_N21@109:deze
+828=	=	828	dezer	WORD	HIGH	3	D3_N21@50:van deze; D3_N21@72:dezer; D6_N30@22:dezer
+832=	=	832	direct	SYLL	HIGH	2	R1895@124:indirect; R1895@238:direct
+836=	=	836	doen	SYLL	HIGH	1	D1_1798@14:aandoening
+841=	=	841	drie	SYLL	HIGH	1	D6_N30@19:23e
+845=	=	845	als	WORD	HIGH	1	D5_N29@6:Als
+849=	=	849	eens	WORD	HIGH	1	R1895@223:eens
+850=	=	850	eer	SYLL	HIGH	1	D6_N30@74:admitteeren
+853=	=	853	einde	WORD	HIGH	1	R1895@371:einde
+882=	=	882	da	SYLL	HIGH	2	D1_1798@279:danken; R1895@161:daadelijk,
+884=	=	884	daarom	SYLL	HIGH	2	D1_1798@164:daaromtrent; R1895@185:daar om
+888=	=	888	de	WORD	HIGH	3	D1_1798@19:dat; R1895@55:schadelijkst; D5_N29@59:de
+895=	=	895	denk	WORD	HIGH	1	D4_N25@12:denk
+898=	=	898	des	WORD	HIGH	1	R1895@236:des
+902=	=	902	deze	WORD	HIGH	1	D4_N25@59:deze
+903=	=	903	die	WORD	HIGH	6	R1895@19:die; R1895@191:die; R1895@290:die; D3_N21@25:die; D5_N29@90:die; D7_N32@69:die
+911=	=	911	doen	WORD	HIGH	1	R1895@364:doen; —
+916=	=	916	dringen	SYLL	HIGH	1	R1895@84:aandringen, [(te voldoen) = 0 tokens]
+922=	=	922	eel	SYLL	HIGH	1	D1_1798@193:toneele
+923=	=	923	eenig	SYLL	HIGH	1	D1_1798@126:eenigste
+924=	=	924	eer	SYLL	HIGH	2	R1895@51:gecoaliseerden; D3_N21@57:reserveer
+927=	=	927	eerst	WORD	HIGH	1	R1895@222:eerst
+928=	=	928	e	SYLL	HIGH	2	D4_N25@18:echt; D6_N30@33:echt
+936=	=	936	aan	SYLL	HIGH	1	D1_1798@301:aanstookingen
+939=	=	939	l	SYLL	HIGH	1	D1_1798@130:middel
+958=	=	958	daar	WORD	HIGH	1	D1_1798@219:daar
+962=	=	962	dat	WORD	HIGH	1	D1_1798@253:dat
+964=	=	964	de	WORD	HIGH	5	D1_1798@20:de; D1_1798@56:de; D1_1798@129:middel; D1_1798@148:de; D7_N32@82:den
+979=	=	979	die	WORD	HIGH	2	R1895@293:die; D5_N29@25:die
+989=	=	989	door	WORD	HIGH	1	D1_1798@69:door
+999=	=	999	eenig	SYLL	HIGH	1	R1895@307:eenigen
+4~	~	4	f	SYLL	PROB	1	D7_N32@78:communicatif
+6~	~	6	cieel	SYLL	HIGH	1	D1_1798@150:Commercieele
+8~	~	8	ment	SYLL	HIGH	1	R1895@134:complimenten
+14~	~	14	e	SYLL	HIGH	2	D1_1798@22:fataale; D1_1798@237:het Fransche
+25~	~	25	consideratie	WORD	HIGH	1	D1_1798@139:consideratie
+38~	~	38	dagelijks	WORD	HIGH	1	R1895@59:dagelijks
+39~	~	39	dat	WORD	HIGH	12	D1_1798@120:dat; D1_1798@233:dat; D1_1798@283:dat; D1_1798@318:dat; R1895@16:dat; R1895@37:dat; R1895@97:dat; D3_N21@81:dat; D4_N25@17:dat; D4_N25@24:dat; D5_N29@56:dat; D6_N30@38:dat
+41~	~	41	de	WORD	HIGH	14	D1_1798@93:de; D1_1798@110:de; D1_1798@155:de; D1_1798@159:schaade; D1_1798@321:de; R1895@73:verwijdering; R1895@121:dezelve,; R1895@162:daadelijk,; R1895@229:de; R1895@258:depenses; D3_N21@17:de; D3_N21@65:bepaaldelijk; ... (+2 more)
+44~	~	44	deels	SYLL	HIGH	1	D1_1798@204:oordeels
+56~	~	56	dien	SYLL	HIGH	5	D1_1798@250:dient; D1_1798@328:dien; R1895@14:dient; D3_N21@79:dient; D7_N32@64:dienstig
+57~	~	57	dieswegens	WORD	HIGH	2	D1_1798@336:dieswegens; D3_N21@60:dieswegens
+63~	~	63	doch	WORD	HIGH	2	D3_N21@112:doch; D7_N32@8:Doch
+66~	~	66	door	WORD	HIGH	5	D1_1798@74:door; D1_1798@268:door; D1_1798@327:door; D4_N25@43:door; D6_N30@84:door
+68~	~	68	draag	SYLL	HIGH	1	D3_N21@143:gedraagen
+74~	~	74	een	SYLL	HIGH	1	R1895@261:voor een [MS: eener]
+75~	~	75	een	WORD	HIGH	1	D7_N32@46:een
+76~	~	76	eenigzins	WORD	HIGH	1	R1895@356:eenigzins
+113~	~	113	dagen	WORD	HIGH	1	R1895@376:dagen
+114~	~	114	dat	WORD	HIGH	1	D5_N29@21:dat
+116~	~	116	de	WORD	HIGH	4	D1_1798@32:de; D1_1798@298:de; R1895@125:de; R1895@165:de
+117~	~	117	declareer	SYLL	HIGH	1	D1_1798@314:gedeclareerd
+118~	~	118	de concert	WORD	HIGH	1	D7_N32@80:de concert
+119~	~	119	deer	SYLL	HIGH	1	D4_N25@50:gesuspendeerd
+122~	~	122	den	SYLL	HIGH	4	D1_1798@18:bevindende; D1_1798@162:lijden; D1_1798@309:den; R1895@52:gecoaliseerden
+124~	~	124	der	WORD	HIGH	4	R1895@24:der; R1895@372:der; D3_N21@20:der; D6_N30@43:der
+138~	~	138	doch	WORD	HIGH	3	R1895@96:doch; R1895@365:doch; D3_N21@54:doch
+141~	~	141	door	WORD	HIGH	2	D1_1798@28:door; D3_N21@86:door de
+143~	~	143	dagen	WORD	HIGH	1	D4_N25@28:dagen
+150~	~	150	eenen	SYLL	HIGH	1	D1_1798@53:eenenmaal
+159~	~	159	e	SYLL	HIGH	1	D1_1798@151:Commercieele
+165~	~	165	e	SYLL	HIGH	1	D3_N21@116:geheele
+168~	~	168	hoog	SYLL	PROB	1	D1_1798@205:hooglyks
+173~	~	173	en	WORD	HIGH	8	D1_1798@48:en; D1_1798@73:en; D1_1798@114:moeten; R1895@180:en; R1895@192:en; D3_N21@96:en; D4_N25@52:en; D7_N32@79:en
+178~	~	178	er	SYLL	HIGH	3	D1_1798@11:uitterste; R1895@262:voor een [MS: eener]; D3_N21@9:'er
+207~	~	207	ge	SYLL	HIGH	9	D1_1798@23:gebeurtenissen; D1_1798@239:gearresteerd; R1895@170:geschikt; R1895@301:geresolveerd; D3_N21@105:geraaden; D3_N21@142:gedraagen; D5_N29@33:gebleeven; D5_N29@84:gehesiteert; D7_N32@85:Gezant
+211~	~	211	geenzins	WORD	HIGH	1	D3_N21@113:geenzins
+215~	~	215	gelijk	WORD	HIGH	1	D3_N21@10:gelijk
+219~	~	219	de Generaal	WORD	HIGH	1	D5_N29@22:de Generaal
+220~	~	220	ger	SYLL	HIGH	1	D1_1798@177:geraaken
+222~	~	222	gesteld	SYLL	HIGH	3	D1_1798@72:voorgesteld; D3_N21@18:gesteldheid; D5_N29@40:voorgestelt
+225~	~	225	en	SYLL	HIGH	1	D7_N32@93:handelen
+235~	~	235	e	SYLL	HIGH	6	D1_1798@246:groote; R1895@308:eenigen; R1895@330:lichtelijk; D6_N30@42:gevolge; D7_N32@12:bovengemelde; D7_N32@84:Bataafschen
+240~	~	240	t	SYLL	HIGH	4	D1_1798@251:dient; R1895@15:dient; D3_N21@80:dient; D4_N25@51:gesuspendeerd
+254~	~	254	er	SYLL	HIGH	1	D1_1798@185:zyner
+255~	~	255	ernst	SYLL	HIGH	1	D7_N32@51:ernstig
+262~	~	262	teu	SYLL	HIGH	1	R1895@130:flatteuste
+283~	~	283	ge	SYLL	HIGH	1	R1895@47:gecoaliseerden
+286~	~	286	geeft	WORD	HIGH	1	D5_N29@65:geeft
+289~	~	289	geheel	SYLL	HIGH	2	D3_N21@115:geheele; D5_N29@48:geheel
+292~	~	292	gemeld	SYLL	HIGH	1	D7_N32@11:bovengemelde
+295~	~	295	ge	SYLL	HIGH	1	D1_1798@338:weggeruimd
+312~	~	312	mij	WORD	HIGH	3	R1895@109:mij; R1895@118:mij,; R1895@155:mijn
+319~	~	319	cht	SYLL	HIGH	2	D4_N25@19:echt; D6_N30@34:echt
+330~	~	330	es	SYLL	HIGH	2	R1895@12:secretesse; R1895@359:interesseerende
+346~	~	346	favori	SYLL	HIGH	1	R1895@298:favoriseeren,
+357~	~	357	ge	SYLL	HIGH	5	D1_1798@45:gemaakt; D1_1798@171:gepostponeerd; D1_1798@313:gedeclareerd; D1_1798@329:Gezant; D4_N25@46:gesuspendeerd
+358~	~	358	gedaan	WORD	HIGH	2	R1895@60:gedaan; R1895@141:gedaan
+359~	~	359	gaar	SYLL	HIGH	1	R1895@110:gaarne
+360~	~	360	geen	WORD	HIGH	2	D3_N21@30:geen; D7_N32@15:geenerhande
+372~	~	372	gevolg	SYLL	HIGH	1	D6_N30@41:gevolge
+378~	~	378	groo	SYLL	HIGH	1	D1_1798@255:grootelyks
+381~	~	381	haar	WORD	HIGH	1	R1895@31:haar,
+384~	~	384	d	SYLL	HIGH	4	D1_1798@218:meriteert; D1_1798@241:gearresteerd; D1_1798@315:gedeclareerd; R1895@303:geresolveerd
+387~	~	387	rijk	SYLL	PROB	1	D5_N29@80:Frankrijk
+397~	~	397	en	SYLL	HIGH	7	D1_1798@58:Franschen; D1_1798@88:verliesen; D1_1798@145:en; D1_1798@154:voorregten; D1_1798@163:en; D1_1798@267:vermaaningen; R1895@235:en
+398~	~	398	ende	SYLL	HIGH	3	D1_1798@227:en; R1895@199:vermeenende; R1895@361:interesseerende
+399~	~	399	ens	SYLL	HIGH	4	D1_1798@95:belangen; R1895@45:belangen; R1895@120:naamens; R1895@202:belangens
+404~	~	404	es	SYLL	HIGH	2	D1_1798@202:mynes; D1_1798@248:secretesse
+409~	~	409	even	WORD	HIGH	1	D7_N32@59:even
+423~	~	423	flat	SYLL	HIGH	1	R1895@129:flatteuste
+443~	~	443	genoeg	SYLL	HIGH	1	D1_1798@123:genoegzaam
+459~	~	459	en	WORD	HIGH	4	D1_1798@300:en; R1895@117:en; R1895@342:en; D6_N30@20:23e
+460~	~	460	ik	WORD	HIGH	1	R1895@98:ik
+465~	~	465	en	WORD	HIGH	2	R1895@206:en; D5_N29@41:en
+466~	~	466	in	WORD	HIGH	2	R1895@9:In; D5_N29@78:in
+472~	~	472	en	SYLL	HIGH	10	D1_1798@62:en; D1_1798@82:en; D1_1798@91:weegen; D1_1798@144:verliesen; D1_1798@214:en; D1_1798@226:werken; D1_1798@263:en; D1_1798@294:bevorderen; D3_N21@144:gedraagen; D6_N30@75:admitteeren
+473~	~	473	ende	SYLL	HIGH	2	D1_1798@61:afhangende; D3_N21@90:welmeenenden
+485~	~	485	diateur	SYLL	PROB	1	D1_1798@190:mediateur
+489~	~	489	en	WORD	HIGH	1	D7_N32@63:en
+495~	~	495	fataal	SYLL	HIGH	1	D1_1798@21:fataale
+502~	~	502	Fransch	SYLL	HIGH	3	D1_1798@57:Franschen; D5_N29@29:Fransche; D5_N29@79:Frankrijk
+503~	~	503	functien	WORD	HIGH	1	D4_N25@41:functien
+518~	~	518	nk	SYLL	PROB	1	D1_1798@280:danken
+526~	~	526	goed	SYLL	HIGH	2	D6_N30@27:goeder; D7_N32@62:goed
+527~	~	527	Gouvernement	WORD	HIGH	1	D1_1798@238:Gouvernement
+529~	~	529	groot	SYLL	HIGH	4	D1_1798@156:grootste; D1_1798@245:groote; R1895@10:groote; D5_N29@10:groot
+536~	~	536	er	SYLL	PROB	1	D1_1798@272:instantie
+539~	~	539	van	WORD	HIGH	1	D1_1798@306:van
+547~	~	547	handel	SYLL	HIGH	1	D7_N32@92:handelen
+549~	~	549	heb	WORD	HIGH	3	R1895@95:heb;; D3_N21@138:heb; D6_N30@23:heb
+555~	~	555	het	WORD	HIGH	3	D3_N21@133:zulks het; D5_N29@31:in; D7_N32@61:het
+557~	~	557	ge	SYLL	HIGH	1	D1_1798@285:gereusseerd
+558~	~	558	gedaan	WORD	HIGH	1	D1_1798@277:gedaan
+573~	~	573	ig	SYLL	HIGH	4	D1_1798@68:medepligtig; D3_N21@32:spoedige; D7_N32@26:spoedige; D7_N32@52:ernstig
+578~	~	578	<begin>	CTRL	CTRL	2	D4_N25@6:-; D7_N32@7:-
+582~	~	582	informeeren	WORD	HIGH	1	D3_N21@74:informeeren
+585~	~	585	insteer	SYLL	HIGH	1	D7_N32@38:insteeren
+589~	~	589	is	WORD	HIGH	1	D1_1798@213:is
+592~	~	592	kant	SYLL	HIGH	1	D6_N30@45:tegenkantingen
+595~	~	595	ker	SYLL	HIGH	1	D1_1798@324:verzekeringen
+598~	~	598	komt	WORD	HIGH	2	D1_1798@85:komt; D7_N32@73:bekomt
+606~	~	606	last	WORD	HIGH	1	D7_N32@19:last
+622~	~	622	had	WORD	HIGH	1	R1895@183:had
+626~	~	626	hebben	WORD	HIGH	1	D1_1798@44:hebben
+629~	~	629	hem	WORD	HIGH	1	D5_N29@58:hem
+639~	~	639	hoop	WORD	HIGH	1	D7_N32@40:hoop
+647~	~	647	tie	SYLL	HIGH	1	R1895@41:presentie
+649~	~	649	ig	SYLL	HIGH	1	D7_N32@66:dienstig
+652~	~	652	ik zal	WORD	HIGH	1	R1895@366:ik zal
+655~	~	655	in	WORD	HIGH	4	D1_1798@244:In; D3_N21@47:in; D3_N21@77:intusschen; D7_N32@20:inhouden
+658~	~	658	ing	SYLL	HIGH	11	D1_1798@15:aandoening; D1_1798@266:vermaaningen; D1_1798@304:aanstookingen; D1_1798@325:verzekeringen; R1895@36:aanvoering; R1895@139:verzekeringen; D3_N21@35:verandering; D5_N29@93:aanbieding; D6_N30@46:tegenkantingen; D6_N30@52:aanstookingen; D7_N32@30:herstelling
+665~	~	665	is	WORD	HIGH	3	D1_1798@282:is; R1895@50:gecoaliseerden; D4_N25@21:is
+668~	~	668	keer	WORD	HIGH	2	R1895@228:keer; R1895@343:keer
+673~	~	673	ko	SYLL	HIGH	1	R1895@263:kostbaare
+674~	~	674	komt	WORD	HIGH	1	D3_N21@36:komt
+694~	~	694	ge	SYLL	HIGH	1	D4_N25@55:geïnsinueerd
+699~	~	699	hang	SYLL	HIGH	1	D1_1798@60:afhangende
+701~	~	701	hebb	SYLL	HIGH	2	R1895@152:hebben,; D5_N29@45:hebbende
+702~	~	702	heeft	WORD	HIGH	1	D1_1798@316:heeft
+704~	~	704	heid	SYLL	HIGH	1	D3_N21@41:waarschijnlijkheid
+712~	~	712	hoofd	SYLL	HIGH	3	R1895@22:hoofde; D3_N21@110:Hoofd-plaats; D5_N29@27:hoofd
+714~	~	714	gelijk	WORD	PROB	1	D5_N29@74:te gelijk
+718~	~	718	houden	SYLL	HIGH	2	R1895@317:ophouden,; D7_N32@21:inhouden
+722~	~	722	dentie	SYLL	HIGH	1	D4_N25@61:Residentie-plaats
+723~	~	723	tie/dentie	SYLL	PROB	2	R1895@28:instantiën; R1895@78:plaats [MS: Residentie-plaats]
+731~	~	731	in	SYLL	HIGH	4	D1_1798@17:bevindende; R1895@123:indirect; R1895@153:in; D6_N30@67:in
+736~	~	736	insinueerd	SYLL	HIGH	1	D4_N25@56:geïnsinueerd
+737~	~	737	instructien	WORD	HIGH	1	D7_N32@13:instructien
+749~	~	749	kom	SYLL	HIGH	1	R1895@159:komst
+754~	~	754	kunnen	WORD	HIGH	2	R1895@250:kunnen; R1895@349:kunnen
+757~	~	757	land	SYLL	HIGH	1	D1_1798@99:vaderland
+760~	~	760	leggen	WORD	HIGH	1	D1_1798@119:leggen
+763~	~	763	e	SYLL	HIGH	4	D3_N21@33:spoedige; D5_N29@61:noodige; D7_N32@18:geenerhande; D7_N32@27:spoedige
+777~	~	777	hebben	WORD	HIGH	1	D3_N21@53:hebben
+780~	~	780	heid	SYLL	HIGH	1	D3_N21@19:gesteldheid
+782~	~	782	het	WORD	HIGH	7	D1_1798@125:het; D1_1798@200:het; D1_1798@254:het; R1895@370:het; D3_N21@114:het; D4_N25@22:het; D6_N30@10:het
+784~	~	784	hier	WORD	HIGH	3	R1895@245:hier; R1895@378:hier; D3_N21@26:hier
+799~	~	799	tie	SYLL	PROB	1	D1_1798@274:instantie
+800~	~	800	iets	WORD	HIGH	1	R1895@146:iets
+801~	~	801	ik	WORD	HIGH	6	D1_1798@284:ik; R1895@85:ik; R1895@189:ik; R1895@321:ik; D4_N25@11:ik; D6_N30@24:ik
+807~	~	807	in	SYLL	HIGH	2	R1895@357:interesseerende; D4_N25@39:in
+813~	~	813	ind	SYLL	HIGH	1	D3_N21@29:bevind
+819~	~	819	kan	WORD	HIGH	1	R1895@295:kan
+825~	~	825	komen	SYLL	HIGH	5	D1_1798@333:bekomen; R1895@232:komen; R1895@251:komen,; R1895@351:bekomen,; D6_N30@37:bekomen
+830~	~	830	kunnen	WORD	HIGH	1	D4_N25@15:kunnen
+831~	~	831	laast	WORD	HIGH	2	D3_N21@49:laast; D6_N30@14:laatst
+832~	~	832	laaten	WORD	HIGH	2	R1895@115:laaten; D5_N29@53:verlaaten
+833~	~	833	lang	WORD	HIGH	1	D6_N30@81:lang
+839~	~	839	e	SYLL	HIGH	1	R1895@23:hoofde
+844~	~	844	m	SYLL	PROB	1	D1_1798@341:weggeruimd
+847~	~	847	meen	SYLL	PROB	1	D3_N21@88:welmeenenden
+848~	~	848	er	SYLL	HIGH	2	R1895@35:aanvoering; D6_N30@13:mijner
+850~	~	850	hand	WORD	HIGH	3	R1895@240:hand; D6_N30@29:hand; D7_N32@17:geenerhande
+852~	~	852	he	SYLL	HIGH	1	D5_N29@85:gehesiteert
+857~	~	857	her	SYLL	HIGH	2	D1_1798@102:het harte; D7_N32@28:herstelling
+858~	~	858	het	WORD	HIGH	1	D3_N21@48:het
+860~	~	860	hier	WORD	HIGH	1	R1895@112:hier
+862~	~	862	Hon	SYLL	HIGH	1	R1895@373:Honds
+864~	~	864	e	SYLL	PROB	1	D1_1798@206:hooglyks
+877~	~	877	ik	WORD	HIGH	2	D3_N21@55:ik; D3_N21@131:ik
+885~	~	885	informatie	WORD	HIGH	1	R1895@335:informatie
+888~	~	888	instan	SYLL	HIGH	2	D1_1798@273:instantie; R1895@27:instantiën
+892~	~	892	is	SYLL	HIGH	2	D1_1798@26:gebeurtenissen; D3_N21@15:is
+898~	~	898	en	SYLL	HIGH	3	D1_1798@179:geraaken; D1_1798@281:danken; R1895@333:telkens
+899~	~	899	kennis	SYLL	HIGH	1	D3_N21@95:voorkennis
+900~	~	900	<begin>	CTRL	CTRL	1	D5_N29@5:-
+905~	~	905	krygen	WORD	HIGH	1	D1_1798@243:krygen
+907~	~	907	laastgemelde	WORD	HIGH	1	D3_N21@124:laastgem:
+911~	~	911	en	SYLL	PROB	1	R1895@273:bespaaren,
+912~	~	912	len	SYLL	HIGH	1	D5_N29@64:middelen
+935~	~	935	maar	WORD	HIGH	1	R1895@219:maar,
+943~	~	943	me	SYLL	HIGH	1	D1_1798@189:mediateur
+948~	~	948	moment	WORD	HIGH	1	D5_N29@17:moment
+950~	~	950	met/paa	SYLL	PROB	2	R1895@271:bespaaren,; D7_N32@81:met
+951~	~	951	mit	SYLL	HIGH	1	D6_N30@72:admitteeren
+952~	~	952	mijner	WORD	HIGH	1	D1_1798@271:myner
+956~	~	956	het	WORD	HIGH	1	D5_N29@16:het
+966~	~	966	neer	SYLL	HIGH	1	D1_1798@174:gepostponeerd
+974~	~	974	nood	SYLL	HIGH	2	D1_1798@38:allernoodlottigst; R1895@63:genoodperst
+979~	~	979	nut	SYLL	HIGH	1	R1895@254:nuttelooze
+994~	~	994	s	SYLL	HIGH	6	D1_1798@208:hooglyks; D1_1798@258:grootelyks; D1_1798@288:gereusseerd; R1895@29:instantiën; R1895@334:telkens; R1895@375:Honds
+999~	~	999	mij	WORD	HIGH	3	R1895@38:mijn; R1895@86:mij; R1895@150:mij
+4x	x	4	licht	SYLL	HIGH	1	R1895@329:lichtelijk
+9x	x	9	lijk	SYLL	HIGH	1	D1_1798@257:grootelyks
+11x	x	11	maaken	WORD	HIGH	1	D4_N25@16:maaken
+12x	x	12	maar	WORD	HIGH	1	D3_N21@121:maar
+26x	x	26	meriteer	SYLL	HIGH	1	D1_1798@217:meriteert
+27x	x	27	met	WORD	HIGH	2	D1_1798@30:met; D5_N29@75:met
+28x	x	28	mid	SYLL	HIGH	2	D1_1798@128:middel; D5_N29@62:middelen
+29x	x	29	mijn	SYLL	HIGH	1	D6_N30@12:mijner
+31x	x	31	minister	WORD	HIGH	1	D7_N32@70:Minister
+34x	x	34	moet	SYLL	HIGH	4	D1_1798@113:moeten; R1895@81:moeten; D4_N25@64:moeten; D7_N32@90:moeten
+49x	x	49	nieuws	WORD	HIGH	1	D5_N29@11:Nieuws
+50x	x	50	nog	WORD	HIGH	1	R1895@377:nog
+51x	x	51	noodig	WORD	HIGH	2	R1895@237:noodig; D5_N29@60:noodige
+60x	x	60	of	WORD	HIGH	1	D5_N29@66:of
+68x	x	68	en	SYLL	PROB	1	D3_N21@89:welmeenenden
+70x	x	70	n	SYLL	HIGH	3	R1895@39:mijn; R1895@338:omtrent; D7_N32@87:Gezant
+73x	x	73	d	SYLL	HIGH	3	D1_1798@175:gepostponeerd; D1_1798@346:schynt; R1895@374:Honds
+74x	x	74	seerd	SYLL	PROB	1	D1_1798@289:gereusseerd
+76x	x	76	n	SYLL	HIGH	3	D1_1798@345:schynt; R1895@156:mijn; R1895@284:welmeenenden
+77x	x	77	t	SYLL	HIGH	6	D1_1798@47:gemaakt; D1_1798@78:aangemerkt; R1895@339:omtrent; D5_N29@44:belooft; D6_N30@58:maakt; D7_N32@88:Gezant
+82x	x	82	loof	SYLL	HIGH	1	D5_N29@43:belooft
+83x	x	83	loop	WORD	HIGH	1	R1895@341:loop
+85x	x	85	lijk	SYLL	HIGH	3	D1_1798@207:hooglyks; R1895@331:lichtelijk; D3_N21@66:bepaaldelijk
+86x	x	86	maak	SYLL	HIGH	1	D6_N30@57:maakt
+87x	x	87	maal	SYLL	HIGH	1	D1_1798@54:eenenmaal
+88x	x	88	maar	WORD	HIGH	1	R1895@168:maar
+95x	x	95	mee	SYLL	HIGH	1	R1895@282:welmeenenden
+96x	x	96	meer	WORD	HIGH	1	R1895@193:meer
+102x	x	102	merk	SYLL	HIGH	1	D1_1798@77:aangemerkt
+103x	x	103	met	WORD	HIGH	1	D1_1798@9:Met de
+104x	x	104	mij	WORD	HIGH	7	D1_1798@92:my; D1_1798@105:mij; R1895@305:mij; R1895@322:mij; D3_N21@58:mij; D3_N21@84:mij; D3_N21@122:mij
+109x	x	109	moe	SYLL	HIGH	1	D3_N21@13:vermoeden
+118x	x	118	neemen	WORD	HIGH	2	D1_1798@115:neemen; R1895@234:neemen,
+122x	x	122	ing	SYLL	HIGH	1	R1895@75:verwijdering
+138x	x	138	om	WORD	HIGH	10	D1_1798@104:om; D1_1798@133:om; R1895@17:om; R1895@190:om; R1895@242:om; R1895@253:om; R1895@328:om; R1895@336:omtrent; D5_N29@70:om; D7_N32@22:om
+140x	x	140	omstandigheid	WORD	HIGH	1	D1_1798@33:omstandigheid
+141x	x	141	onder	WORD	HIGH	4	R1895@32:onder; R1895@286:onder; D3_N21@91:onder; D5_N29@54:onder
+143x	x	143	d	SYLL	PROB	1	D1_1798@342:weggeruimd
+147x	x	147	te	WORD	HIGH	1	D7_N32@89:te
+155x	x	155	pli	SYLL	HIGH	1	R1895@133:complimenten
+160x	x	160	lij	SYLL	HIGH	1	D1_1798@161:lijden
+161x	x	161	lijk	SYLL	HIGH	2	R1895@56:schadelijkst; R1895@163:daadelijk,
+162x	x	162	maak	SYLL	HIGH	1	D1_1798@46:gemaakt
+163x	x	163	maand	WORD	HIGH	1	D3_N21@51:Maand
+179x	x	179	daar	WORD	HIGH	1	D3_N21@139:daar
+189x	x	189	na	WORD	HIGH	4	D3_N21@38:naar; D3_N21@45:na; D3_N21@61:nader; D6_N30@9:Na
+192x	x	192	ne	SYLL	HIGH	1	R1895@283:welmeenenden
+193x	x	193	neemen	WORD	HIGH	1	D5_N29@96:neemen
+197x	x	197	niet	WORD	HIGH	5	D1_1798@146:niet; D1_1798@296:niet; D5_N29@83:niet; D6_N30@78:niet; D6_N30@83:niet
+203x	x	203	om	WORD	HIGH	1	D1_1798@182:om
+213x	x	213	om	WORD	HIGH	1	R1895@221:om
+219x	x	219	en	SYLL	HIGH	14	D1_1798@305:aanstookingen; D1_1798@326:verzekeringen; R1895@82:moeten; R1895@135:complimenten; R1895@140:verzekeringen; R1895@274:en; R1895@296:en; R1895@352:en; D4_N25@65:moeten; D6_N30@47:tegenkantingen; D6_N30@53:aanstookingen; D7_N32@39:insteeren; ... (+2 more)
+222x	x	222	t	SYLL	HIGH	1	D6_N30@73:admitteeren
+225x	x	225	en	WORD	HIGH	3	D1_1798@317:en; R1895@136:en; D6_N30@48:en
+232x	x	232	lo	SYLL	HIGH	2	D1_1798@39:allernoodlottigst; R1895@256:nuttelooze
+243x	x	243	maan	SYLL	HIGH	1	D1_1798@265:vermaaningen
+246x	x	246	mede	WORD	HIGH	4	D1_1798@66:medepligtig; D1_1798@187:mede; D1_1798@252:mede; D4_N25@38:mede
+247x	x	247	meer en meer	WORD	HIGH	1	D1_1798@84:meer en meer
+250x	x	250	meen	SYLL	HIGH	1	R1895@198:vermeenende
+255x	x	255	mijn	WORD	HIGH	2	D1_1798@97:mijn; D1_1798@201:mynes
+257x	x	257	<end>	CTRL	CTRL	4	D1_1798@347:-; R1895@381:<end_cipher>; D3_N21@145:-; D4_N25@68:-
+265x	x	265	naam	SYLL	HIGH	1	R1895@119:naamens
+268x	x	268	nen	SYLL	HIGH	2	D1_1798@199:verschynen; D4_N25@26:binnen
+273x	x	273	niet	WORD	HIGH	3	D1_1798@106:niet; D1_1798@134:niet; R1895@214:niet
+308x	x	308	de	WORD	HIGH	1	D1_1798@49:de
+315x	x	315	oorlog	WORD	HIGH	2	D1_1798@29:den oorlog; D1_1798@310:oorlog
+316x	x	316	op den	WORD	HIGH	1	D3_N21@67:op den
+325x	x	325	paal	SYLL	HIGH	2	R1895@93:bepaald; D3_N21@64:bepaaldelijk
+350x	x	350	presen	SYLL	HIGH	1	R1895@40:presentie
+353x	x	353	prys	SYLL	HIGH	1	D1_1798@211:prysen
+367x	x	367	re	SYLL	HIGH	3	D1_1798@286:gereusseerd; R1895@266:kostbaare; D3_N21@128:arreteeren
+371x	x	371	de	WORD	HIGH	2	D4_N25@29:de; D7_N32@24:de
+379x	x	379	l	SYLL	PROB	1	D6_N30@66:Corral
+390x	x	390	ook	SYLL	HIGH	1	D1_1798@303:aanstookingen
+396x	x	396	ordre	WORD	HIGH	1	D7_N32@71:ordre
+398x	x	398	r	SYLL	PROB	1	R1895@272:bespaaren,
+401x	x	401	s	SYLL	PROB	1	R1895@270:bespaaren,
+403x	x	403	par	SYLL	PROB	1	D7_N32@48:apart
+410x	x	410	<begin>	CTRL	CTRL	1	D6_N30@8:-
+419x	x	419	portée	WORD	HIGH	1	R1895@325:portée
+434x	x	434	provisioneel	WORD	HIGH	1	R1895@306:provisioneel
+447x	x	447	der	SYLL	PROB	1	D6_N30@62:Ridder
+454x	x	454	g	SYLL	HIGH	1	R1895@248:te rug
+460x	x	460	on	SYLL	HIGH	1	D6_N30@86:ontruimd
+462x	x	462	omtrent	WORD	HIGH	1	D3_N21@16:omtrent
+467x	x	467	op	WORD	HIGH	6	D1_1798@220:op; R1895@68:op; R1895@275:op; R1895@316:ophouden,; D3_N21@123:op; D7_N32@23:op
+468x	x	468	open	WORD	HIGH	1	D1_1798@117:open
+474x	x	474	over	SYLL	HIGH	1	R1895@100:overtuigd
+487x	x	487	per	SYLL	HIGH	1	R1895@64:genoodperst
+494x	x	494	po	SYLL	HIGH	1	D1_1798@173:gepostponeerd
+512x	x	512	qualiteit	WORD	HIGH	1	D6_N30@69:qualiteit
+516x	x	516	a	SYLL	PROB	1	D6_N30@65:Corral
+542x	x	542	ook	SYLL	HIGH	1	D6_N30@51:aanstookingen
+543x	x	543	op	WORD	HIGH	1	R1895@106:op
+544x	x	544	op	WORD	HIGH	2	D1_1798@101:op; D5_N29@15:op
+557x	x	557	ontvang	WORD	HIGH	1	D5_N29@12:ontvang
+559x	x	559	ste	SYLL	HIGH	1	D3_N21@71:25:e
+563x	x	563	persooneel	SYLL	HIGH	1	R1895@147:persooneels
+565x	x	565	point	WORD	HIGH	1	D1_1798@234:point
+567x	x	567	plaats	WORD	HIGH	5	R1895@79:plaats; D3_N21@52:plaats; D3_N21@111:Hoofd-plaats; D3_N21@125:Plaats; D4_N25@62:Residentie-plaats
+568x	x	568	pligt	SYLL	HIGH	1	D1_1798@67:medepligtig
+591x	x	591	raad	SYLL	HIGH	3	R1895@207:raadzaamst; R1895@278:aanraaden; D3_N21@106:geraaden
+595x	x	595	regt	SYLL	HIGH	1	D1_1798@153:voorregten
+604x	x	604	e	SYLL	HIGH	1	R1895@26:sterke
+608x	x	608	u	SYLL	PROB	1	R1895@247:te rug
+610x	x	610	ons	WORD	HIGH	1	D3_N21@42:ons
+617x	x	617	oor	SYLL	HIGH	1	D1_1798@203:oordeels
+621x	x	621	r	SYLL	PROB	1	D6_N30@64:Corral
+635x	x	635	en	SYLL	PROB	1	D4_N25@49:gesuspendeerd
+636x	x	636	pen	SYLL	HIGH	1	R1895@259:depenses
+646x	x	646	post	SYLL	HIGH	1	D1_1798@172:gepostponeerd
+667x	x	667	teer	SYLL	PROB	1	D3_N21@129:arreteeren
+675x	x	675	heeft	WORD	HIGH	1	D5_N29@89:heeft
+682x	x	682	mij	SYLL	HIGH	1	R1895@69:mijn
+683x	x	683	s	SYLL	HIGH	3	R1895@148:persooneels; R1895@260:depenses; D4_N25@48:gesuspendeerd
+711x	x	711	schik	SYLL	HIGH	1	R1895@171:geschikt
+714x	x	714	secret	SYLL	HIGH	4	D1_1798@247:secretesse; R1895@11:secretesse; D3_N21@92:geheime; D5_N29@8:geheim
+717x	x	717	seer	SYLL	HIGH	2	R1895@299:favoriseeren,; R1895@360:interesseerende
+719x	x	719	si	SYLL	HIGH	1	D5_N29@86:gehesiteert
+729x	x	729	staat	WORD	HIGH	1	D4_N25@13:staat
+730x	x	730	steeds	WORD	HIGH	2	D3_N21@27:steeds; D3_N21@85:steeds
+732x	x	732	sterk	SYLL	HIGH	4	R1895@25:sterke; R1895@126:sterkste; R1895@276:sterk; D3_N21@102:sterksten
+740x	x	740	te	WORD	HIGH	17	D1_1798@86:te; D1_1798@108:te; D1_1798@176:te; D1_1798@242:te; D1_1798@256:grootelyks; D1_1798@278:te; R1895@80:te; R1895@186:te; R1895@216:te; R1895@268:te; R1895@363:te; R1895@379:te; ... (+5 more)
+741x	x	741	te veel	WORD	HIGH	1	D1_1798@100:te veel
+742x	x	742	te zijn	WORD	HIGH	2	R1895@210:te zijn; R1895@241:te zijn
+743x	x	743	tegen	SYLL	HIGH	1	D6_N30@44:tegenkantingen
+749x	x	749	e	SYLL	HIGH	2	D3_N21@93:geheime; D4_N25@33:Spaansche
+751x	x	751	n	SYLL	HIGH	1	R1895@70:mijn
+760x	x	760	redenen	WORD	HIGH	1	R1895@195:redenen
+763x	x	763	Reiz	WORD	HIGH	1	R1895@267:Reiz
+769x	x	769	de	WORD	HIGH	1	D1_1798@260:de
+771x	x	771	reserv	SYLL	HIGH	1	D3_N21@56:reserveer
+772x	x	772	resolveer	SYLL	HIGH	1	R1895@302:geresolveerd
+789x	x	789	se	SYLL	HIGH	3	D1_1798@249:secretesse; D1_1798@323:verzekeringen; R1895@257:nuttelooze
+795x	x	795	zi	SYLL	HIGH	1	R1895@225:zien
+816x	x	816	te	WORD	HIGH	6	D1_1798@112:te; D1_1798@118:te; D1_1798@142:te; D1_1798@160:te; D1_1798@224:te; R1895@314:te
+818x	x	818	teer	SYLL	HIGH	1	D5_N29@87:gehesiteert
+822x	x	822	ten eersten	WORD	HIGH	1	R1895@243:ten eersten
+834x	x	834	t	SYLL	HIGH	2	R1895@172:geschikt; D5_N29@88:gehesiteert
+840x	x	840	st	SYLL	HIGH	1	D7_N32@65:dienstig
+855x	x	855	r	SYLL	HIGH	2	R1895@74:verwijdering; D6_N30@60:Ridder
+862x	x	862	sch	SYLL	HIGH	3	D1_1798@197:verschynen; D1_1798@343:schynt; D4_N25@32:Spaansche
+865x	x	865	se	SYLL	HIGH	1	R1895@13:secretesse
+880x	x	880	st	SYLL	HIGH	8	D1_1798@43:allernoodlottigst; D1_1798@302:aanstookingen; R1895@57:schadelijkst; R1895@65:genoodperst; R1895@160:komst; R1895@209:raadzaamst; R1895@264:kostbaare; D6_N30@50:aanstookingen
+882x	x	882	stell	SYLL	HIGH	1	D7_N32@29:herstelling
+885x	x	885	stuk	WORD	HIGH	1	D7_N32@50:stuk
+894x	x	894	teffens	WORD	HIGH	1	R1895@353:teffens
+895x	x	895	tegendeel	WORD	HIGH	1	R1895@154:tegendeel
+896x	x	896	telk	SYLL	HIGH	1	R1895@332:telkens
+897x	x	897	ten	WORD	HIGH	3	D1_1798@25:gebeurtenissen; D1_1798@191:ten; D3_N21@101:ten
+900x	x	900	d	SYLL	HIGH	1	R1895@94:bepaald
+906x	x	906	id	SYLL	PROB	1	D6_N30@61:Ridder
+908x	x	908	ik	WORD	HIGH	1	D5_N29@13:ik
+917x	x	917	ne	SYLL	HIGH	1	R1895@111:gaarne
+923x	x	923	Resi	SYLL	HIGH	2	R1895@77:plaats [MS: Residentie-plaats]; D4_N25@60:Residentie-plaats
+934x	x	934	rug	WORD	HIGH	1	R1895@158:rug
+935x	x	935	za	SYLL	PROB	1	D7_N32@86:Gezant
+938x	x	938	schaa	SYLL	HIGH	2	D1_1798@158:schaade; R1895@54:schadelijkst
+955x	x	955	spoed	SYLL	HIGH	2	D3_N21@31:spoedige; D7_N32@25:spoedige
+959x	x	959	st	SYLL	HIGH	1	D3_N21@103:sterksten
+961x	x	961	su	SYLL	PROB	1	D4_N25@47:gesuspendeerd
+971x	x	971	tegenwoordig	WORD	HIGH	1	D1_1798@319:tegenwoordig
+973x	x	973	ten	WORD	HIGH	2	D1_1798@52:ten; D6_N30@40:ten
+977x	x	977	en	SYLL	HIGH	2	R1895@226:zien; D3_N21@107:geraaden
+978x	x	978	in	WORD	HIGH	1	R1895@312:in
+983x	x	983	en	WORD	HIGH	4	R1895@128:en; R1895@279:aanraaden; R1895@300:favoriseeren,; D5_N29@9:en
+984x	x	984	is	WORD	HIGH	1	R1895@58:is,
+996x	x	996	<end>	CTRL	CTRL	1	D7_N32@94:-
+17"	"	17	schrijven	WORD	HIGH	1	D6_N30@11:schrijven
+20"	"	20	en	SYLL	HIGH	2	D1_1798@27:gebeurtenissen; D1_1798@212:prysen
+24"	"	24	zich	WORD	HIGH	2	R1895@20:zich,; R1895@107:zich
+31"	"	31	Sp	SYLL	HIGH	1	D4_N25@30:Spaansche
+34"	"	34	ste	SYLL	HIGH	4	D1_1798@12:uitterste; D1_1798@127:eenigste; D1_1798@157:grootste; R1895@127:sterkste
+44"	"	44	te	WORD	HIGH	18	D1_1798@103:het harte; D1_1798@195:te; D1_1798@210:te; D1_1798@230:te; D1_1798@291:te; R1895@151:te; R1895@157:te; R1895@224:te; R1895@233:te; R1895@249:te; R1895@255:nuttelooze; R1895@310:te; ... (+6 more)
+47"	"	47	tegen	WORD	HIGH	1	R1895@149:tegen
+52"	"	52	ter	SYLL	HIGH	1	R1895@358:interesseerende
+65"	"	65	ter	SYLL	HIGH	3	D1_1798@183:ter; R1895@246:te rug; D3_N21@75:terwijl
+66"	"	66	ti	SYLL	HIGH	2	D1_1798@41:allernoodlottigst; D7_N32@77:communicatif
+76"	"	76	tre	SYLL	HIGH	2	D1_1798@165:daaromtrent; R1895@337:omtrent
+78"	"	78	Troupes	WORD	HIGH	1	D5_N29@30:Troupes
+83"	"	83	van	WORD	HIGH	1	D6_N30@17:van
+90"	"	90	ver	SYLL	HIGH	3	D1_1798@322:verzekeringen; D3_N21@12:vermoeden; D5_N29@52:verlaaten
+99"	"	99	ver	SYLL	HIGH	1	D1_1798@196:verschynen
+105"	"	105	vijf	SYLL	HIGH	1	D3_N21@68:25:e
+120"	"	120	vrees	WORD	HIGH	1	D1_1798@335:vrees
+122"	"	122	U	WORD	HIGH	2	R1895@354:U; D3_N21@59:U
+127"	"	127	u	SYLL	HIGH	1	D1_1798@287:gereusseerd
+132"	"	132	is	WORD	HIGH	2	D5_N29@36:is; D6_N30@92:is
+140"	"	140	van den	WORD	HIGH	1	D7_N32@31:van den
+157"	"	157	van	WORD	HIGH	1	D6_N30@25:van
+158"	"	158	van	WORD	HIGH	8	D1_1798@34:van; D1_1798@55:van; D1_1798@96:van; R1895@203:van; R1895@280:van; R1895@291:van; D5_N29@18:van; D6_N30@30:van
+160"	"	160	van het	WORD	HIGH	1	R1895@355:van het
+163"	"	163	veilig	WORD	HIGH	1	D5_N29@71:veilig
+171"	"	171	verlaat	SYLL	HIGH	3	R1895@217:verlaaten,; D3_N21@119:verlaaten; D4_N25@66:verlaaten
+183"	"	183	vo	SYLL	HIGH	1	R1895@34:aanvoering
+187"	"	187	voor al	WORD	HIGH	1	D6_N30@76:en voor al
+188"	"	188	voorgaan	SYLL	HIGH	1	D6_N30@15:voorgaande
+197"	"	197	vryheid	WORD	HIGH	1	D1_1798@111:vryheid
+198"	"	198	r	SYLL	HIGH	1	D1_1798@339:weggeruimd
+207"	"	207	g	SYLL	HIGH	2	D1_1798@42:allernoodlottigst; R1895@103:overtuigd
+218"	"	218	tijd	WORD	HIGH	2	D1_1798@186:tyd; D1_1798@222:tijdverlies
+234"	"	234	van den	WORD	HIGH	1	D6_N30@54:van den
+235"	"	235	van deszelvs	WORD	HIGH	1	D1_1798@80:van deszelvs
+236"	"	236	van hier	WORD	HIGH	1	D3_N21@44:van hier
+240"	"	240	en	SYLL	HIGH	1	D5_N29@35:gebleeven
+242"	"	242	verander	SYLL	HIGH	1	D3_N21@34:verandering
+247"	"	247	verlang	SYLL	HIGH	1	R1895@178:verlangde,
+253"	"	253	vertrouw	WORD	HIGH	1	D7_N32@42:vertrouw
+254"	"	254	verzoeken	WORD	HIGH	1	R1895@188:verzoeken,
+261"	"	261	volgens	WORD	HIGH	3	D1_1798@297:volgens; D1_1798@320:volgens; D4_N25@7:Volgens
+262"	"	262	voor	WORD	HIGH	4	D1_1798@131:voor; D3_N21@94:voorkennis; D3_N21@137:voor; D6_N30@32:voor
+274"	"	274	uit	SYLL	HIGH	2	D1_1798@10:uitterste; R1895@21:uit
+294"	"	294	tijd	WORD	HIGH	1	R1895@309:tijd
+297"	"	297	tot	WORD	HIGH	1	R1895@369:tot
+306"	"	306	tu	SYLL	HIGH	1	R1895@101:overtuigd
+307"	"	307	twintig	SYLL	HIGH	2	D3_N21@70:25:e; D6_N30@21:23e
+310"	"	310	van	WORD	HIGH	2	R1895@145:van; R1895@289:van
+311"	"	311	van deze	WORD	HIGH	1	R1895@76:van deze
+327"	"	327	verschuldigd	WORD	HIGH	1	D1_1798@107:verschuldigd
+329"	"	329	vertrouwen	WORD	HIGH	1	D1_1798@83:vertrouwen
+333"	"	333	vind	SYLL	HIGH	1	R1895@66:vindt
+336"	"	336	vool	SYLL	HIGH	1	D7_N32@56:aanbevoolen
+338"	"	338	voor	WORD	HIGH	5	D1_1798@135:voor; D1_1798@152:voorregten; R1895@182:voor; R1895@212:voor; D5_N29@39:voorgestelt
+343"	"	343	vorder	SYLL	HIGH	1	D1_1798@293:bevorderen
+356"	"	356	Uwe	WORD	HIGH	1	D1_1798@215:Uwe
+361"	"	361	t	SYLL	PROB	1	D6_N30@87:ontruimd
+362"	"	362	r	SYLL	PROB	1	D6_N30@88:ontruimd
+372"	"	372	ton	SYLL	HIGH	1	D1_1798@192:toneele
+373"	"	373	tot	WORD	HIGH	1	R1895@88:tot
+382"	"	382	tusschen	SYLL	HIGH	2	D1_1798@98:vaderland; D3_N21@78:intusschen
+393"	"	393	ver	SYLL	HIGH	4	R1895@71:verwijdering; R1895@137:verzekeringen; R1895@144:ver; R1895@197:vermeenende
+399"	"	399	verlies	SYLL	HIGH	3	D1_1798@87:verliesen; D1_1798@143:verliesen; D1_1798@223:tijdverlies
+403"	"	403	verslag	WORD	HIGH	1	R1895@362:verslag
+404"	"	404	vertrek	WORD	HIGH	2	R1895@91:vertrek; D3_N21@43:vertrek
+409"	"	409	vinden	SYLL	HIGH	1	R1895@327:bevinden,
+413"	"	413	volkomen	WORD	HIGH	2	R1895@99:volkomen; R1895@215:volkomen
+414"	"	414	voor	SYLL	HIGH	1	D1_1798@71:voorgesteld
+415"	"	415	voor de	WORD	HIGH	2	R1895@43:voor de; R1895@200:voor de
+418"	"	418	voorwaarde	WORD	HIGH	1	D5_N29@55:voorwaarde
+432"	"	432	U	WORD	HIGH	1	D1_1798@116:U
+442"	"	442	m	SYLL	PROB	1	D6_N30@90:ontruimd
+456"	"	456	wensch	SYLL	HIGH	1	R1895@175:wenschte
+462"	"	462	en	SYLL	HIGH	1	D3_N21@104:sterksten
+464"	"	464	wijl	SYLL	HIGH	1	D3_N21@76:terwijl
+466"	"	466	zaam	SYLL	HIGH	2	D1_1798@124:genoegzaam; R1895@208:raadzaamst
+471"	"	471	zelfs	WORD	HIGH	1	R1895@181:zelfs
+475"	"	475	zo als	WORD	HIGH	1	D3_N21@23:zo als
+478"	"	478	zonder	WORD	HIGH	1	D1_1798@221:zonder
+481"	"	481	zullen	SYLL	HIGH	2	R1895@319:zullende; D5_N29@51:zullen
+482"	"	482	zwaarigheid	WORD	HIGH	1	D6_N30@56:zwaarigheid
+505"	"	505	d'Ottomane Porta	WORD	HIGH	2	D4_N25@44:de Ottoman:e Porta; D5_N29@57:d'Ottom:e Porta
+508"	"	508	t	SYLL	HIGH	1	R1895@67:vindt
+514"	"	514	d	SYLL	HIGH	2	R1895@104:overtuigd; D6_N30@91:ontruimd
+519"	"	519	ui	SYLL	HIGH	2	D1_1798@340:weggeruimd; D6_N30@89:ontruimd
+523"	"	523	waarop	WORD	HIGH	1	D4_N25@10:waarop
+528"	"	528	weer	WORD	HIGH	1	R1895@169:weer
+529"	"	529	weg	SYLL	HIGH	2	D1_1798@90:weegen; D1_1798@337:weggeruimd
+534"	"	534	wil	WORD	HIGH	2	D1_1798@299:wil; D6_N30@79:wil
+535"	"	535	willen	WORD	HIGH	1	R1895@187:willen
+537"	"	537	worden	WORD	HIGH	2	R1895@61:worden,; D4_N25@58:worden
+540"	"	540	zan	SYLL	HIGH	1	D1_1798@330:Gezant
+543"	"	543	zeer	WORD	HIGH	1	D6_N30@26:zeer
+545"	"	545	zelv	WORD	HIGH	1	R1895@108:zelv
+549"	"	549	zich	WORD	HIGH	1	D3_N21@24:zich
+552"	"	552	zoek	SYLL	HIGH	1	R1895@367:zoeken
+555"	"	555	zulks	WORD	HIGH	3	R1895@294:zulks; D6_N30@77:zulks; D7_N32@44:zulks
+575"	"	575	Constantinopel	WORD	HIGH	2	D5_N29@19:Constantinopel; D6_N30@31:Constantinopel
+580"	"	580	Ottomane Rijk	WORD	HIGH	2	R1895@211:'t Ottoman:e Rijk; D3_N21@117:Ottoman:e Rijk
+587"	"	587	t	SYLL	HIGH	2	D1_1798@40:allernoodlottigst; D5_N29@69:bezorgt
+592"	"	592	den	WORD	HIGH	1	D6_N30@18:den
+593"	"	593	te	SYLL	HIGH	1	R1895@176:wenschte
+597"	"	597	waarschijnlijk	SYLL	HIGH	1	D3_N21@40:waarschijnlijkheid
+603"	"	603	weinig	WORD	HIGH	1	D4_N25@27:weinig
+604"	"	604	welke	WORD	HIGH	1	R1895@30:welke
+606"	"	606	wezen	WORD	HIGH	1	D7_N32@68:wezen
+608"	"	608	wil	WORD	HIGH	1	R1895@297:wil
+612"	"	612	wij	SYLL	HIGH	1	R1895@72:verwijdering
+613"	"	613	y	SYLL	HIGH	3	D1_1798@198:verschynen; D1_1798@344:schynt; R1895@102:overtuigd
+614"	"	614	zaak	SYLL	HIGH	2	R1895@166:zaaken; R1895@230:zaaken
+615"	"	615	zal	WORD	HIGH	2	D7_N32@53:zal; D7_N32@67:zal
+620"	"	620	zelve	SYLL	HIGH	1	R1895@122:dezelve,
+628"	"	628	zou	WORD	HIGH	1	R1895@113:zou
+631"	"	631	zijn	WORD	HIGH	6	D1_1798@181:zyn; D1_1798@184:zyner; R1895@174:zijn,; D5_N29@76:zijn; D6_N30@68:zijne; D7_N32@58:zijn
+662"	"	662	zij	WORD	HIGH	1	R1895@143:zij,
+664"	"	664	en	SYLL	PROB	1	D3_N21@130:arreteeren
+666"	"	666	ver	SYLL	HIGH	1	D1_1798@264:vermaaningen
+675"	"	675	wat	WORD	HIGH	1	R1895@227:wat
+676"	"	676	weder	WORD	HIGH	2	R1895@244:weder; D5_N29@49:geheel
+678"	"	678	wel	WORD	HIGH	3	R1895@87:wel; D3_N21@87:welmeenenden; D3_N21@108:wel
+680"	"	680	werk	SYLL	HIGH	1	D1_1798@225:werken
+689"	"	689	zaak	WORD	HIGH	2	R1895@345:zaaken; D3_N21@21:Zaaken
+690"	"	690	zal	WORD	HIGH	2	D3_N21@37:zal; D4_N25@45:zal
+692"	"	692	zeker	SYLL	HIGH	2	R1895@138:verzekeringen; D4_N25@23:zeker
+698"	"	698	zo	WORD	HIGH	7	D1_1798@89:zo; D1_1798@122:alzo; R1895@220:zo; D3_N21@8:Zo; D3_N21@83:alzo; D5_N29@14:zo; D7_N32@10:alzo
+703"	"	703	zouden	WORD	HIGH	1	R1895@173:zouden
+706"	"	706	zijn	WORD	HIGH	2	D4_N25@20:zijn; D4_N25@40:zijn
+732"	"	732	de	SYLL	HIGH	1	R1895@320:zullende
+733"	"	733	en	SYLL	HIGH	10	R1895@167:zaaken; R1895@177:en; R1895@218:verlaaten,; R1895@231:zaaken; R1895@368:zoeken; D3_N21@22:Zaaken; D3_N21@69:25:e; D4_N25@67:verlaaten; D5_N29@72:en; D7_N32@57:aanbevoolen
+738"	"	738	de	SYLL	HIGH	2	R1895@179:verlangde,; D6_N30@16:voorgaande
+740"	"	740	ik	WORD	HIGH	1	D7_N32@43:ik
+743"	"	743	zijnde	WORD	HIGH	1	R1895@142:zijnde,
+754"	"	754	wen	SYLL	HIGH	1	D1_1798@231:wenden
+758"	"	758	willen	WORD	HIGH	1	R1895@114:willen
+761"	"	761	word	WORD	HIGH	1	D1_1798@79:wordende
+773"	"	773	zo	WORD	HIGH	1	D6_N30@80:zo
+777"	"	777	zorg	SYLL	HIGH	1	D5_N29@68:bezorgt
+778"	"	778	wel	SYLL	HIGH	1	R1895@281:welmeenenden
+781"	"	781	Zijn Hoogheid	WORD	HIGH	1	D1_1798@141:Zijn Hoogheid
+783"	"	783	en	SYLL	HIGH	1	D3_N21@120:verlaaten
+794"	"	794	d'Envoyé	WORD	HIGH	1	D1_1798@269:d' Envoyé
+805"	"	805	van Pruissen	WORD	HIGH	1	D1_1798@270:van Pruissen
+851"	"	851	de Porte	WORD	HIGH	3	D1_1798@276:de Porte; R1895@105:de Porta; D7_N32@36:de Porta
+884"	"	884	Bataafsche Republiek	WORD	HIGH	1	D1_1798@50:Bataafsche Republiek
+885"	"	885	Bataafsch	SYLL	HIGH	2	D7_N32@32:Bataafschen; D7_N32@83:Bataafschen
+918"	"	918	de Porte	WORD	HIGH	2	D1_1798@295:de Porte; D6_N30@39:de Porta
+920"	"	920	't Ottoman:e Ministerie	WORD	HIGH	1	R1895@292:'t Ottoman:e Ministerie,
+925"	"	925	van den Reis-Effendi	WORD	HIGH	1	D3_N21@100:van den Reis-Effendi
+945"	"	945	mij	SYLL	HIGH	1	R1895@89:mijn
+989"	"	989	d'Ottomanische Porte	WORD	HIGH	1	D1_1798@75:d' Ottomanische Porte
+990"	"	990	't Ottomane Hof	WORD	HIGH	1	D5_N29@82:'t Ottoman:e Hof

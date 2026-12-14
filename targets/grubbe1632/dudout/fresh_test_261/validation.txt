@@ -1,0 +1,33 @@
+grubbe1632 - fresh test of the key on the end of the letter (image 261), 3 Dec 2026
+
+What was tested: dudout/key.tsv exactly as committed in PR #1187 (commit 28afbb9612; copy here: key-PR1187.tsv,
+sha256 20d69fbb...1ab1). That key was built from the glosses of 259, the Salvius 1633 values (hypothesis) and the
+sense of 260. Nothing in it comes from image 261.
+
+Fresh portion: the end of the cipher of the letter, on the left page of image 261 (main block of 7 lines plus a
+margin column inserted at a mark), after the last groups of 260 ('...74,30,50,44,74'). 185 groups, 176 letter groups.
+Transcribed in two passes on different crops, hashed and timestamped (freetsa.org, RFC 3161) at 23:03:38 GMT on
+2 Dec 2026 (TRANS-261.json).
+
+Reference: a later decipherment sheet of the whole letter bound after it (images 262 right - 264 left, pencil
+folios 75a-75b, 19th-century hand). It copies the groups and writes one plaintext letter under each. The letters
+under the 261 groups were transcribed with a fixed exclusion rule (words under nomenclators, letters with
+parenthesised corrections, illegible letters) and timestamped at 23:09:00 GMT (GLOSS-263.json, 172 letters).
+
+Pre-registration (PREREG-G261.md + measure_g261.py + the three inputs, timestamped 23:09:34 GMT): decrypt the
+letter groups of 261 with the key, align with the sheet's letters (Needleman-Wunsch), A = matched letters / letters
+of the sheet; controls = 200 permutations of the key's values over the same codes; PASS if A >= 0.85 and
+A >= best control + 0.30. One run.
+
+Result (MESURE-G261.txt): A = 0.9535, best control 0.3081, mean 0.1985, key coverage 97.7 % -> PASS.
+Volume: 172 letters, under 300: indicative, not a full validation; declared before the run.
+
+Declared limits: the transcriber had seen the sheet at preview size before transcribing 261, so the cipher
+transcription is not blind to it; the sheet's group numbers differ from TRANS-261 at two places at least (47/97 at
+the start of line 4, 74/79 at the end of line 5): left as frozen, they count against the key.
+What it shows: the key of PR #1187, including the values taken from Salvius 1633 and from the sense, decrypts
+cipher it had never seen in agreement with an independent decipherment.
+
+Reproduce: python3 measure_g261.py (prints the same as MESURE-G261.txt), then
+shasum -a 256 -c HASHES-TRANS-261.sha256 HASHES-GLOSS-263.sha256 HASHES-PREREG-G261.sha256 HASHES-RESULTAT-G261.sha256
+and openssl ts -verify on the .tsq/.tsr pairs (freetsa.org CA).

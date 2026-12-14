@@ -1,0 +1,16 @@
+Key v8 build, run once for the key of record (exit 0), cwd /home/claude/zablocki1780:
+python3 -I -B /home/claude/zab_p1/v8/scripts/build_v8.py v8 --p 66,83,96,111,121,131,151,160,180,188,214,224,236 --mode syll_init --protect 4 --noread --outdir /home/claude/zab_p1/v8/key
+build_v8.py was written by: python3 -I make_build_v8.py build_v7.py build_v8.py (build_v7.py = frozen copy, md5 14b478d10688dc214df1faad00b31453). Input changes only (G1-G4 in its head); rule unchanged.
+Gate before any alignment or build: gate/V8_GATE_v1.0_4Dec2026.md (md5 ba3bb289d17e5ad58fa2f6208e063432), decision YES; gate folder stamp manifest sha256 a0689582ab7a8e7cee790ec33a04ec2ee1728d846c5407e2fc0188be1cfcf50a (RFC 3161 2026-12-04T00:55:24Z).
+Regression (G4), run before the key of record, exit 0: same command with tag regr and
+  --leave 210,217,220,234,85,97,155,152,157,84,72,106,117,149,67,86,150,153,82,88,115,130 --outdir /home/claude/zab_p1/v8/regress
+  -> key_v8_regr.tsv and key_v8_regr_preaudit.tsv = freeze_v7 key_v7.tsv and build/key_v7_preaudit.tsv, 0 differing rows (2,206 non-comment lines each, header included).
+Alignment of the 22 T3+T4 pairs (scorer A, key v7 anchor = freeze_v7/key_v7.tsv md5 b06def0a9b10b50a91aaf253153e8d39, --no-controls), cwd /home/claude/zab_p1/v8/align:
+  python3 -I scripts/cut_clear.py /home/claude/zab_p1/returns_T34/CLEAR_No<N>.txt src/CLEAR_cut_No<N>.txt   (cut_clear.py v1.0 md5 a2edcbea2d4b63624d51d1376c067c11)
+  python3 -I scripts/to_holdout.py TRAIN <N> /home/claude/zab_p1/returns_T34/CIPHER_No<N>.txt src/CLEAR_cut_No<N>.txt tmp   (to_holdout.py v1.0 md5 6e08954287ccba71a27a7ef3114c9826; cipher/clear moved to in/, notes to conv/)
+  python3 -I -B /home/claude/zablocki_scorer/scorer_A.py --key key_v7.tsv --cipher in/cipher_No<N>.txt --clear in/clear_No<N>.txt --name No<N> --out out --no-controls
+  (scorer_A.py md5 f6159b86220f9c0ecd87148df6452108, zcommon.py md5 25d9573304d72c2ea995f12d47f30295)
+Comparison with v7: python3 -I -B scripts/compare_v7_v8.py freeze_v7/key_v7.tsv key_v8.tsv build/key_v8_changes_vs_v7.tsv
+Export for scoring: python3 -I export_key.py key_v8.tsv key_v8_SP.tsv (export_key.py v1.0 md5 103fe87b08e55ac33dd585a7fdb521ff): 1,415 S/P codes.
+Blind copies: /home/claude/zab_p1/returns_T34, stamp manifest sha256 38222b5c46907b58f0aee87ea73af75c51fb28acc51fe65af34db8532d24589e (all 44 FREEZE md5s re-verified before use).
+H1 ledgers not entered (gate file, "Fixed choices"). Old report lines inherited from build_v6_4.py/build_v7.py label the built key "v6.4"/"v7" ("AGAINST KEY v6.3 ... v6.4 has", "AGAINST KEY v6.4 ... v7 has"): in this build both mean key v8.

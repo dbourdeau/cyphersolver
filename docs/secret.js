@@ -3,7 +3,7 @@
 (async()=>{
   const $=id=>document.getElementById(id);
   const K=(await (await fetch('secret-keys.json')).json()).keys, byId=Object.fromEntries(K.map(k=>[k.id,k]));
-  const SITE='dbourdeau.github.io/cyphersolver';
+  const SITE='cyphersolver.com';
   const fold=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
   const pick=a=>a[Math.floor(Math.random()*a.length)];
 

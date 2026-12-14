@@ -1,0 +1,21 @@
+# UNITÉ 22v.9
+
+## Record chains_all.json : 22v.9
+- style: "distorted Arabic-letter shapes mixed with numerals (ghayn, dal, V, 8, 3-with-bar, ring, ta/ha forms, lam-alif ligature, 18 as numerals); signs separated by spacing, no dotted dividers"
+- red_gloss: false
+- technique_note: "23r l.2-3: fa-halaltuhu wa-wajadtu al-lam alif harfan wa-l-hamza ghayr al-alif wa-qad habata fihi [?] = 'I solved it and found lam-alif to be one letter and the hamza to be different from the alif; and (the writer) erred in it [reading uncertain]'. 22v l.8 introduces it: wa-kataba al-sayyid al-sharif Shihab al-Din Ahmad al-Husayni al-Dimashqi (right margin vertical: Ibn Ali Ibn Ghanim al-Khatib)"
+- notes: "Block is 22v l.9-13 and 23r l.1. The page pass gave 14,13,13,15,12 (+8); the by-eye counts above differ on l.9 (17) and l.12 (18). Plaintext reading: 23r l.4 ... 'لبني قد بنيك' as written (sense unclear, a letter to a woman named or 'to my sons'?); l.7 'قد نذر' has its letters spaced out (line only 5 letters). The margin note beside the cipher on 22v (ابن علي ابن غنم/غانم الخطيب) names the sender's family and is not read as plaintext. The 22v verse (l.4-7) belongs to the previous block (22r.1), not to this one."
+- fit_check: "fits: 81 signs vs 82 plaintext letters (81 vs 82, within 1). Signs counted by eye on the master with the segmenter boxes as a guide (22v l.9 17, l.10 13, l.11 13, l.12 18, l.13 12, 23r l.1 8); the segmenter itself returns 22/14/15/19/14 and 7 because it counts stray pieces of the margin note and splits letters. Word groups: not applicable, no dotted dividers in this block (plaintext has 21 words). The compiler's note says lam-alif is one sign and hamza has its own sign (so letter count 81 includes no hamza), consistent with the count. Not forced."
+- answered: "yes"
+- plaintext.text: "لبني قد بنيك من مخالفتي حذر ولاجل ذلك قد اثبتك اعتذر / لبني لاخبار الشام لشوق والصوم عند وصول ذلك / قد نذر"
+
+## Ligne keys_eye/REPORT.md
+| 22v.9 | 81 | 80 | 78 | 20 | 3 | 40.0% / 45.3% (75 occ.) | n/a | inconsistent with letter-shape classes (40%); count and repeats fit the plaintext; not keyed |
+
+## keys_eye/22v.9.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 81
+- letters: 80
+- measures: {"signs_total": 81, "letters_total": 80, "words": 21, "groups": 0, "aligned_pairs": 78, "surplus_signs": 3, "dropped_letters": 2, "shapes": 20, "singleton_shapes": 3, "singletons": ["DD", "Ly", "O5"], "repeated_occurrences": 75, "consistency_letter": 0.4, "consistency_skeleton": 0.453, "letters_with_two_or_more_shapes": {"ل": ["GH", "Lo"], "ن": ["D", "V"], "د": ["Y2", "Bw"], "ب": ["Lh", "A"], "و": ["W", "Hc"], "ذ": ["LA", "Ly"], "ر": ["DD", "Z"], "ك": ["F", "Yb"]}}
+- verdict: "inconsistent: with signs labelled by the letter they look like, the alignment to the record's plaintext gives 40% letter / 45% skeleton consistency over repeated shapes, far from a key. The sign COUNT fits (81 signs by eye, 17+13+13+18+12+8 as in the record, against 80 letters with lam-alif as one letter), and the cipher's only repeated 3- and 4-sign runs fall where the plaintext repeats (GH D Lo at signs 1 and 41 = بني twice; W E8 A W at signs 24 and 71 = the two ذلك قد), so the plaintext is the right text; the failure is in my shape classes (letter-shaped signs lumped together, e.g. Lo) and in the plaintext's doubtful words. Not keyed."
+- notes: ["Signs here are drawn as Arabic letters and numerals (غ د ط ض و ا لا ٨ ٣ ٧ ے ف ...), no dividers. A key needs a 2-3x sign-by-sign pass that separates look-alike shapes, done as shape classes, not letter names.", "The repeat offsets suggest the first word is enciphered as بني (no ل): the cipher's first three signs recur at sign 41, while لبني starts at letters 1 and 42.", "The compiler's note (23r l.2-3): lam-alif one letter, hamza different from alif, 'and he erred in it'. The record's plaintext has no hamza; the clear text on 23r l.4 begins with a word read لبني / بني and l.6 لشيق (record لشوق).", "The margin note beside 22v l.10-11 (ابن علي ابن غنم الخطيب) is not counted; a curl at the right end of 22v l.11 belongs to it."]

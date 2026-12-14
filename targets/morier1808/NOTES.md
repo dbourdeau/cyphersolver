@@ -115,3 +115,27 @@ and the files record no human check of the transcriptions (made by an AI agent f
   item) or `research/leads.json`; not the code of `../jones1802`.
 - **Reading reviews.** The contributor's three preliminary grades are replaced in profile.json by the reviewer's: A for
   /18, /20 and /21.
+
+## Vocabulary hashes and the control gap (issue #938, 1 Dec 2026)
+
+The v1 and v2 metric scripts build their vocabulary V from two files that are not in this folder, and their hashes were
+not frozen in PREREG v2. The contributor (Brice Dudout, with Claude) gave them after the fact, on 1 Dec 2026; that the
+files did not change since 16 Nov rests on his record (file dates). Not checked here (the files are not in the repository):
+
+- `lyons_newton.txt`: Project Gutenberg #43317, "most recently updated October 23, 2024", CRLF line endings,
+  SHA-256 6bc54a4e77368f15ef02f5e496d444cbb8a9369fafaecf1d7482b33d6b0d7327.
+- `/usr/share/dict/web2` (macOS/BSD, 235,976 lines): SHA-256 be41ad97963bf8dabedd5871d5d691596175269d540956b0f9965a885c2bbab9.
+- Derived sets, sorted, one entry per line: V_lyons (8,940 entries) bc74fe45...425c; V_web2 (234,454) e2647029...2aa6; full
+  V of `v2.py` (1,436,721) 21badd49...128a. (The short forms are as given in the issue; the full hashes are there.)
+- His rerun (Python 3.9.6, `python3 -I`, no network) of `measure_v2.py` on the frozen files: S2 = 0.9681 (86 word, 2 name,
+  2 split, 1 join, 3 fail) and best control 0.3404 (32/94), the archived values; key, `v2.py`, `common.py` and the H2
+  transcription have the same hashes as here.
+- One candidate for the gap with the maintainer's rerun: V without the suffix forms of `v2.py` (+s, +es, +ed, +d, +ing)
+  makes the best control (no. 126 of the seed-1808 order) lose two joins and fall to 30 words (0.3191); S2 stays
+  0.9681 but "suspending" goes from word to join. If the maintainer's labels are 86/2/2/1/3 this is not the cause.
+- Design notes (his): the maximum over 200 controls is noisy (other seeds give 29 to 33 words, 0.3085 to 0.3511; the 95th
+  percentile stays at 0.27-0.28) and a 1.4-million-entry V is permissive. The decision does not change: the bar is
+  max(0.85, 0.6404) with his control and max(0.85, 0.6191) with the other, against S2 = 0.9681.
+
+Word lists, control scores and scripts are welcome as a pull request (maintainer, 1 Dec 2026).
+

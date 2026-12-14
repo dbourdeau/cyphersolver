@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "lewenhaupt1706",
- "title": "Charles XII to Adam Ludvig Lewenhaupt, Jan-Mar 1706 (Uppsala UB, F 470): three-figure Swedish nomenclator, key rebuilt from decipherments of the time, not validated at the programme's bar (measured check passed a lowered threshold of 0.60, set after a failed first measurement), two letters decoded, not read",
+ "title": "Charles XII to Adam Ludvig Lewenhaupt, Jan-Mar 1706 (Uppsala UB, F 470): three-figure Swedish nomenclator, key rebuilt from decipherments of the time, not validated at the programme's bar (measured check passed a lowered threshold of 0.60, set after a failed first measurement), two letters decoded, not read, whose clear copies were later found in the Riksregistraturet",
  "documents": [
   {
    "id": "f470-L1-21jan1706",
@@ -166,9 +166,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "partial",
-   "where": "L1 and L2 carry a decipherment and a gloss of the time (images 293, 295-297); Uddgren 1950 quotes the orders of 21 Jan and 19 Feb 1706 in clear from the Riksregistraturet. No clear text of 21 Feb (L3) or 2 Mar 1706 (L4) found; the Riksregistraturet was not consulted.",
-   "found": "before attempt",
+   "exists": "in archive",
+   "where": "L3 and L4 have registered clear copies (minutes) in the Riksarkivet, Riksregistraturet 1706 (Jan-Sept), SE/RA/1112.1/B/640 (IIIF arkis!A0039135): L3 (21 Feb 1706) images 89-91, fols. 86r-88r; L4 (2 Mar 1706) images 121-122, fols. 118r-119r (located 29 Nov 2026). L1 and L2 carry a decipherment and a gloss of the time (F 470, images 293, 295-297); Uddgren 1950 quotes the orders of 21 Jan and 19 Feb 1706 in clear from the Riksregistraturet. Images 84-86 of the same register hold a letter of 19 Feb 1706 about Lewenhaupt, not addressed to him; the register copy of L2 itself was not found there.",
+   "found": "after reading",
    "used": true
   },
   "inputs": [
@@ -278,6 +278,54 @@
    "kind": "reading",
    "what": "Review point 4 of #747: no reader other than the author has graded L3 and L4, and docs/_check_reading.py finds 1 of 27 clean sentences in the L3 reading and 1 of 11 in L4. Brice Dudout chose to file both letters as \"decoded, not read\" instead of seeking another reviewer; the contributor's own grades B are withdrawn. The measured read shares (sure words only: L3 0.737, L4 0.764; together 0.744) are kept as measurements, not as a reading. Class: not read.",
    "result": "partial"
+  },
+  {
+   "date": "2026-11-19",
+   "kind": "verification",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Brice Dudout (#747 comment after the merge, 19 Nov 2026; contributor's report, files not in the repository): an independent class-A key rebuilt blind by a separate model run (Fable 5.2; it saw the ciphertexts of L1-L4 and no. 119, the L1 decipherment, the L2 gloss, a system description with no values and a Swedish corpus, not K/K2/K3 nor letter 108), pre-registration and key frozen by SHA-256 (71b08445..., 00b3fa98...), measured once against the interlinear gloss of letter 108 (446 groups, 729 letters): character agreement 0.947 against 200 permuted keys (mean 0.043, max 0.111), thresholds 0.85 and max + 0.30 fixed beforehand: passed. Letter 108 had been seen on 18 Nov, so K3's 0.903 on it is not blind; 108 is now burned as a test portion."
+  },
+  {
+   "date": "2026-11-19",
+   "kind": "verification",
+   "result": "failed",
+   "what": "Brice Dudout (same comment): the letter 108 gloss refutes three values of the Fable key: 544 fram (not fort), 511 det (not deras), 85 la (not ca)."
+  },
+  {
+   "date": "2026-11-19",
+   "kind": "reading",
+   "result": "partial",
+   "what": "Brice Dudout (same comment): a working key of 19 Nov (K3 + sure T108 glosses + Fable values accepted by a rule fixed before the measurement; 12 codes left doubtful: 10, 52, 180, 227, 267, 508, 565, 597, 601, 642, 678, part of 672), not in the repository and not the K5 filed on 29 Nov. Recount, sure words only: L3 253/308 = 82.1%, L4 102/120 = 85.0%, no. 119 110/145 = 75.9%, together 465/573 = 81.2%. Contributor's figures; the class stays as filed."
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "literature search",
+   "what": "Riksregistraturet 1706 (Riksarkivet SE/RA/1112.1/B/640, IIIF arkis!A0039135) looked through on the IIIF images: registered clear copies of L3 (images 89-91, fols. 86r-88r, margin 21, countersigned Piper) and L4 (images 121-122, fols. 118r-119r, countersigned Piper) found. L3 and L4 are therefore not first readings. Images 84-86 hold a letter of 19 Feb 1706 about Lewenhaupt but not to him; the register copy of L2 was not found there. Located by Brice Dudout (with Claude).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "transcription",
+   "what": "Both minutes transcribed in two passes (transcription/RR1706_L3_21feb1706_minute.txt, RR1706_L4_2mar1706_minute.txt); differences between the passes listed in the files. The paragraph of the L4 minute on Rehnskiöld's victory has no counterpart among the cipher groups of L4.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Decryptions of L3 and L4 (key K4) aligned word by word with the minutes. 11 K4 values corrected (565 hos, 642 regementer, 316 des, 217 su, 8 c, 249 si, 145 jä, 180 jä, 258 we, 672 troupper, 591 kunna), most also borne out in L1 or L2; 29 values added and code 2 set as a null (key/key_K5_after_minutes.json, protocol/K5_minutes_changes.tsv); 3 values kept out as probable; 4 encipherer's slips listed. Not a measurement: the minutes were read before the values were set.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "reading",
+   "what": "Readings of L3 and L4 redone with K5; words the key does not give are supplied from the minute and marked as holes. Measured with research/reading_audit/v10_relabel.py measure_text: L3 0.968 (299 words, 10 holes), L4 0.951 (116 words, 6 holes). These figures show agreement with the period clear copies; the state of the documents is left to a reader's reading_review.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -287,23 +335,25 @@
   "method_basis": "Key rebuilt from the decipherment of the time of L1 and the interlinear gloss of L2 in the same volume, then applied to L3 and L4, which have none.",
   "contribution": [
    "transcription",
-   "key recovered"
+   "key recovered",
+   "key extended or corrected"
   ],
   "provenance": "contributed",
   "fraction_read": 0.744,
   "fraction_read_method": "measured",
-  "fraction_read_source": "readings/L3_21feb1706_reading_sv.txt and readings/L4_2mar1706_reading_sv.txt, counted mechanically on our copy (18 Nov 2026): sure words only, over cipher words (README rule of 16 Nov 2026, PR #728): 332 of 446 (L3 238 of 323, L4 94 of 123). Probable, supplied and unread words are holes. Sure + probable would be 373 of 446 (83.6%). Cipher groups given a value by K4: 1,031 of 1,072.",
+  "fraction_read_source": "readings/L3_21feb1706_reading_sv.txt and readings/L4_2mar1706_reading_sv.txt, counted mechanically on our copy (18 Nov 2026): sure words only, over cipher words (README rule of 16 Nov 2026, PR #728): 332 of 446 (L3 238 of 323, L4 94 of 123). Probable, supplied and unread words are holes. Sure + probable would be 373 of 446 (83.6%). Cipher groups given a value by K4: 1,031 of 1,072. Kept as the figure of the reading made without the minutes. With key K5 (29 Nov 2026, values set from the Riksregistraturet minutes) the readings measure L3 0.968 (299 words, 10 holes) and L4 0.951 (116 words, 6 holes) by research/reading_audit/v10_relabel.py measure_text, but K5's new values were taken from the clear copies, so these figures show agreement with the period clear text, not an independent reading; the state of each document is left to the reviewer (reading_review).",
   "fraction_coherent": 0.818,
   "first_break": true,
   "verification": [
    "matched control",
    "contemporary decipherment",
-   "historical consistency"
+   "historical consistency",
+   "independent clear copy"
   ],
   "codes_open": {
-   "open": 41,
+   "open": 4,
    "total": 1072,
-   "tokens_open": 41
+   "tokens_open": 4
   },
   "credits": [
    {
@@ -323,20 +373,41 @@
     "role": "transcription",
     "note": "L1-L4, both copies of L3, two passes on L4",
     "date": "2026-11-17"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "registered clear copies (minutes) of L3 and L4 in the Riksregistraturet 1706, SE/RA/1112.1/B/640, images 89-91 and 121-122, used to correct and extend the key (K5)",
+    "source": "https://lbiiif.riksarkivet.se/arkis!A0039135/manifest"
+   },
+   {
+    "who": "dudout",
+    "role": "pointer",
+    "note": "Brice Dudout (with Claude) located the Riksregistraturet minutes of L3 and L4 (29 Nov 2026)",
+    "date": "2026-11-29"
+   },
+   {
+    "who": "dudout",
+    "role": "key corrected",
+    "note": "key K5: 11 values corrected, 29 added and code 2 set as a null by aligning L3 and L4 with the minutes (protocol/K5_minutes_changes.tsv)",
+    "date": "2026-11-29"
+   },
+   {
+    "date": "2026-11-19",
+    "note": "independent key rebuilt blind (Fable 5.2 run) and measured once on the letter 108 gloss, 0.947 (#747 comment after the merge)",
+    "role": "verification",
+    "who": "dudout",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/747"
    }
   ],
   "gaps": [
    {
-    "item": "L3, 50 unread words (codes 614, 616, 522, 661, 738 and others, undivided letter runs)",
+    "item": "L3, 10 holes after the minute: three probable values (364 gen, 30 pp, 738 swen), two encipherer's slips (370 for 730, 661 for 161), 145 in 'ry ch 145 in', and four words whose groups give a letter short or wrong (innerlie, beråttes, skulla, skäck)",
     "blocker": "open-codes"
    },
    {
-    "item": "L4, 22 unread words (codes 681, 580, 233, 376 and undivided runs)",
+    "item": "L4, 6 holes after the minute: 364 (wä-gen), 52 and 72 used where the minute wants no letter or t, and partit for partiet twice",
     "blocker": "open-codes"
-   },
-   {
-    "item": "Riksregistraturet 1706 copies of 21 Feb and 2 Mar 1706, not checked",
-    "blocker": "needs-physical-access"
    }
   ],
   "texts": [
@@ -349,9 +420,10 @@
     "translation": "readings/L3_21feb1706_translation_en.md",
     "language": "sv",
     "state": "decoded, not read",
-    "read_share": 0.737,
-    "summary": "The king answers Lewenhaupt's letters on the disorder in Livonia: if the Muscovites leave Courland and Samogitia, Lewenhaupt is to march into Courland with his troops and battalions of the Riga and Pernau garrisons; the Riga magazine will not last; Grodno has been passed and part of the enemy shut in; a detachment is to drive the enemy out of Samogitia.",
-    "note": "Decoded, not read (18 Nov 2026): holes in most sentences, docs/_check_reading.py 1 of 27 clean sentences in the reading; no review by a reader other than the author. read_share is a measurement on our copy, sure words only over cipher words (238 of 323); sure + probable 0.842. The reading and translation files are shown for others to improve."
+    "read_share": 0.968,
+    "summary": "The king answers Lewenhaupt's letters on the state of Livonia: whether, if the Muscovites leave Courland and Samogitia, he should march into Courland with his troops and battalions of the Riga and Pernau garrisons, or turn to Polish Livonia, since the small Riga magazine will not last; letters of 13 and 26 Jan not received; Grodno passed with part of the Muscovite army shut in; Lewenhaupt is to move into Courland or Samogitia and live there, while a detachment drives the enemy from Samogitia and the Swedish army takes quarters at Kaunas and in the Troki palatinate.",
+    "note": "Not a first reading: the registered clear copy is in the Riksregistraturet 1706 (Riksarkivet, Riksregistraturet 1706 (Jan-Sept), SE/RA/1112.1/B/640 (IIIF arkis!A0039135), images 89-91; transcription/RR1706_L3_21feb1706_minute.txt). Reading redone 29 Nov 2026 with key K5, whose new and corrected values were set by aligning this letter with that minute (protocol/K5_minutes_changes.tsv): read_share 0.968 (299 words, 10 holes; research/reading_audit/v10_relabel.py measure_text, clear words outside the count). The 18 Nov 2026 figure without the minute was 0.737 (238 of 323, key K4). State left as filed until a reader records reading_review.",
+    "clear_markup": "«»"
    },
    {
     "doc": "f470-L4-2mar1706",
@@ -362,12 +434,12 @@
     "translation": "readings/L4_2mar1706_translation_en.md",
     "language": "sv",
     "state": "decoded, not read",
-    "read_share": 0.764,
-    "summary": "A detachment sent towards Sadowa has found the enemy; Russian artillery with Wiśniowiecki, Ogiński and the Lithuanian troops; a march towards Vilna that could not catch the enemy; Lewenhaupt is expected to be on the march towards Lithuania.",
-    "note": "Decoded, not read (18 Nov 2026): holes in most sentences, docs/_check_reading.py 1 of 11 clean sentences in the reading; no review by a reader other than the author. read_share is a measurement on our copy, sure words only over cipher words (94 of 123); sure + probable 0.821. The reading and translation files are shown for others to improve."
+    "read_share": 0.951,
+    "summary": "A detachment sent towards Sadowa met the enemy at Olkieniki: Bauer with six Russian regiments, with Wiśniowiecki, Ogiński, Saranek and Sieniński and the Lithuanian troops, drove them back and followed them to Vilna, where it stopped, no enemy being left in the vicinity; Lewenhaupt is expected to be on the march towards Lithuania.",
+    "note": "Not a first reading: the registered clear copy is in the Riksregistraturet 1706 (Riksarkivet, Riksregistraturet 1706 (Jan-Sept), SE/RA/1112.1/B/640 (IIIF arkis!A0039135), images 121-122; transcription/RR1706_L4_2mar1706_minute.txt). Reading redone 29 Nov 2026 with key K5 (values set by aligning L3 and L4 with the minutes, protocol/K5_minutes_changes.tsv): read_share 0.951 (116 words, 6 holes; research/reading_audit/v10_relabel.py measure_text). The 18 Nov 2026 figure without the minute was 0.764 (94 of 123, key K4). State left as filed until a reader records reading_review."
    }
   ],
   "key_file": "key.tsv",
-  "notes": "Not validated at the programme's bar: the measured check (v2) passed an absolute threshold of 0.60, not the programme's 0.85. The metric (letter 5-gram score) and the 0.60 threshold were chosen after the v1 measurement had failed and after K2's decodes of its own fitting letters (0.68-0.88) had been seen; they were then written into protocol/PREREG-v2.md, which was hashed before the one measurement on L3 (protocol/PREREG-v2.sha256, 16cd4155...). protocol/PREREG-v2.part1.sha256 (4ed5060f...) covers an earlier text of that file, not the filed one. The earlier measurement (v1, another letter, another metric) failed. docs/_validate.py could not run on 17 Nov 2026 (sv-gutenberg download HTTP 503); validation.tsv is filed. 18 Nov 2026: the gloss of the time of letter 108 confirms 80 key values and gives 520, 544, 557, 629 (key K4); the pre-registered measurement on letter 119 failed (0.434 < 0.60). 18 Nov 2026: L3 and L4 are filed as \"decoded, not read\" (review point 4, choice of Brice Dudout, instead of a review by another reader), so the target is classed \"not read\"; the key method and the measured figures are unchanged. L1 and L2, read by the decipherment and gloss of the time, have no text entry yet."
+  "notes": "Not validated at the programme's bar: the measured check (v2) passed an absolute threshold of 0.60, not the programme's 0.85. The metric (letter 5-gram score) and the 0.60 threshold were chosen after the v1 measurement had failed and after K2's decodes of its own fitting letters (0.68-0.88) had been seen; they were then written into protocol/PREREG-v2.md, which was hashed before the one measurement on L3 (protocol/PREREG-v2.sha256, 16cd4155...). protocol/PREREG-v2.part1.sha256 (4ed5060f...) covers an earlier text of that file, not the filed one. The earlier measurement (v1, another letter, another metric) failed. docs/_validate.py could not run on 17 Nov 2026 (sv-gutenberg download HTTP 503); validation.tsv is filed. 18 Nov 2026: the gloss of the time of letter 108 confirms 80 key values and gives 520, 544, 557, 629 (key K4); the pre-registered measurement on letter 119 failed (0.434 < 0.60). 18 Nov 2026: L3 and L4 are filed as \"decoded, not read\" (review point 4, choice of Brice Dudout, instead of a review by another reader), so the target is classed \"not read\"; the key method and the measured figures are unchanged. L1 and L2, read by the decipherment and gloss of the time, have no text entry yet. 29 Nov 2026: registered clear copies of L3 and L4 found in the Riksregistraturet 1706 (Riksarkivet SE/RA/1112.1/B/640, images 89-91 and 121-122): L3 and L4 are not first readings. Key K5 corrected and extended from them (protocol/K5_minutes_changes.tsv)."
  }
 }

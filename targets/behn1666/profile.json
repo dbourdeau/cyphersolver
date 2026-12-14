@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "target": "behn1666",
+  "title": "The numerical name codes in two letters of Aphra Behn, Antwerp, 1666",
+  "documents": [
+    {
+      "id": "d5",
+      "shelfmark": "The National Archives, Kew, SP 29/169, ff.155r–156r",
+      "date": "31 August 1666",
+      "year": 1666,
+      "country": "England",
+      "language": "English",
+      "pages": 3,
+      "read": "read",
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Taylor Editions, Oxford 2025. The August letter defines two numbers in its own text; the surname Bampfield is glossed in sibling manuscripts."
+      },
+      "length": {
+        "tokens": 5,
+        "unit": "code groups",
+        "file": "d5.tsv"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "Taylor Editions TEI and photographs of the Behn manuscript, checked by eye.",
+        "image_quality": "good"
+      }
+    },
+    {
+      "id": "d10",
+      "shelfmark": "The National Archives, Kew, SP 29/172, ff.15r–15Av",
+      "date": "17 September 1666",
+      "year": 1666,
+      "country": "England",
+      "language": "English",
+      "pages": 4,
+      "read": "read",
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Taylor Editions, Oxford 2025. The August letter defines two numbers in its own text; the surname Bampfield is glossed in sibling manuscripts."
+      },
+      "length": {
+        "tokens": 4,
+        "unit": "code groups",
+        "file": "d10.tsv"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "Taylor Editions TEI and photographs of the Behn manuscript, checked by eye.",
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "code"
+    ],
+    "summary": "Three whole-name groups stand in mostly open English prose in the two target letters.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 3,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true,
+      "kinds": [
+        "names"
+      ]
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "not applicable"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "before attempt",
+      "used": true,
+      "where": "Taylor Editions, Oxford 2025, documents 5 and 10, previously identified by Brice Dudout. Printed assignments for 159 and 160 in Helman 1982."
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context",
+      "published reading"
+    ],
+    "attack": "none",
+    "human_role": "Requested work on open Cyphersolver entries.",
+    "models": [
+      "OpenAI Codex (GPT-6)"
+    ],
+    "first_date": "2026-12-10",
+    "last_date": "2026-12-10"
+  },
+  "solution": [
+    {
+      "kind": "literature search",
+      "what": "Matched the suggested Oxford prior art to both shelfmarks and checked Helman’s earlier publication.",
+      "result": "worked"
+    },
+    {
+      "kind": "verification",
+      "what": "Compared the nine occurrences, including the two struck through, with the photographed leaves, base TEI and the decoder’s gloss in related letters.",
+      "result": "worked"
+    },
+    {
+      "kind": "verification",
+      "what": "Maintainers' review (round 33, 10 Dec 2026): alignments, key and check.py read against the claims (9 occurrences, 3 numbers); the Oxford XML and photographs were not reachable from the review session, so check.py was not re-run there.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "already solved",
+    "key": "not applicable",
+    "method": "read from existing decipherment",
+    "method_basis": "The editions already supply the identifications. Manuscript assignments and an interlinear gloss support the readings.",
+    "first_break": false,
+    "verification": [
+      "contemporary decipherment"
+    ],
+    "contribution": [
+      "catalogue correction"
+    ],
+    "provenance": "mixed",
+    "fraction_read_unit": "tokens",
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "d5.tsv and d10.tsv, nine readable tokens including two cancelled repetitions; seven of seven uncancelled.",
+    "credits": [
+      {
+        "who": "taylor-editions-behn",
+        "role": "prior solution",
+        "source": "https://editions.mml.ox.ac.uk/editions/behn-d10/",
+        "note": "Published the digital editions that supply the number readings."
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "Behn’s explicit assignments and the unnamed decoder’s interlinear surname in the sibling manuscripts."
+      },
+      {
+        "who": "dudout",
+        "role": "pointer",
+        "date": "2026-10-27",
+        "note": "Identified the 2025 Taylor Editions prior art for the catalogue."
+      },
+      {
+        "who": "minimumnz",
+        "role": "verification",
+        "date": "2026-12-10",
+        "note": "Checked both target letters, the postscript, the edition witness discrepancy and the comparator with OpenAI Codex."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "d5",
+        "label": "SP 29/169, ff.155r–156r",
+        "language": "en",
+        "transcription": "d5.tsv",
+        "decryption": "d5.tsv",
+        "state": "not prose",
+        "summary": "Numerical references to people embedded in a plain English letter.",
+        "read_share": 1.0,
+        "cipher_words": 5,
+        "holes": 0,
+        "note": "3 uncancelled name codes. Scope is the number occurrences in this letter.",
+        "reading": "https://editions.mml.ox.ac.uk/editions/behn-d5/"
+      },
+      {
+        "doc": "d10",
+        "label": "SP 29/172, ff.15r–15Av",
+        "language": "en",
+        "transcription": "d10.tsv",
+        "decryption": "d10.tsv",
+        "state": "not prose",
+        "summary": "Numerical references to people embedded in a plain English letter.",
+        "read_share": 1.0,
+        "cipher_words": 4,
+        "holes": 0,
+        "note": "4 uncancelled name codes. Scope is the number occurrences in this letter.",
+        "reading": "https://editions.mml.ox.ac.uk/editions/behn-d10/"
+      }
+    ],
+    "key_file": "key.tsv"
+  }
+}

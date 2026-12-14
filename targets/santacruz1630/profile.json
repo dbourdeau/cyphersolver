@@ -1,251 +1,589 @@
 {
- "schema_version": 1,
- "target": "santacruz1630",
- "title": "Philip IV to the Marquis of Santa Cruz, governor of Milan, Madrid, 6 December 1630 (catalogue 725): Mazarin at Casale and the peace of Italy",
- "documents": [
-  {
-   "id": "santa-cruz-c50-d213",
-   "read": "read",
-   "shelfmark": "AHNOB, SANTA CRUZ,C.50,D.213 (PARES 12877198), images 32-38",
-   "date": "6 December 1630",
-   "year": 1630,
-   "country": "Spain",
-   "route": "Madrid -> Milan",
-   "places": {
-    "from": "Madrid",
-    "to": "Milan"
-   },
-   "language": "Spanish",
-   "pages": 7,
-   "cleartext_in_document": "separate passages",
-   "plaintext": {
-    "location": [
-     "none"
-    ],
-    "source": "Marked \"sin descifrar\"; no contemporary decipherment found. A plain-text draft may survive in AGS Estado, Milán (1630), not described item by item, not consulted."
-   },
-   "length": {
-    "tokens": 2545,
-    "unit": "symbols",
-    "measured": true,
-    "file": "transcription.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "PARES images",
-    "image_quality": "good",
-    "notes": "Transcribed in full, 7 pages."
-   }
-  },
-  {
-   "id": "santa-cruz-c50-d167",
-   "read": "not applicable",
-   "shelfmark": "AHNOB, SANTA CRUZ,C.50,D.167 (PARES 12877137, image 4) and its decipherment (image 6, shelfmark D.168)",
-   "date": "29 January 1630",
-   "year": 1630,
-   "country": "Spain",
-   "route": "Madrid -> Milan",
-   "places": {
-    "from": "Madrid",
-    "to": "Milan"
-   },
-   "language": "Spanish",
-   "cleartext_in_document": "separate passages",
-   "plaintext": {
-    "location": [
-     "separate folio"
-    ],
-    "source": "Contemporary decipherment on a separate sheet (image 6); held out to validate the key."
-   },
-   "length": {
-    "tokens": 188,
-    "unit": "symbols",
-    "measured": true,
-    "file": "validation/D167_cipher.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "PARES images",
-    "image_quality": "good",
-    "notes": "Validation text."
-   }
-  }
- ],
- "system": {
-  "types": [
-   "syllabic",
-   "homophonic",
-   "nomenclator"
-  ],
-  "summary": "the royal cipher “A” of Philip IV’s letters to Santa Cruz (1629–1632), also used by the Infanta in Brussels: a homophonic syllabary (letter groups pan = ca, fan = que, sol = por…, numbers 1–99 for syllables and letters) and a nomenclator (numbers 100–260 and groups for names: 128 Emperador, 194 guerra, 222 Italia, tus paz, hon Piamonte…).",
-  "symbol_kind": "digits and letters",
-  "distinct_symbols": 186,
-  "diacritics": {
-   "used": false
-  },
-  "homophones": {
-   "used": true
-  },
-  "nomenclator": {
-   "present": true,
-   "kinds": [
-    "syllables",
-    "common words",
-    "names",
-    "places"
-   ]
-  },
-  "nulls": {
-   "present": true
-  },
-  "key_order": "random",
-  "word_division": "none"
- },
- "conditions": {
-  "prior_solution": {
-   "exists": "no",
-   "where": "Catalogue 725 open; nothing in this repository on the Santa Cruz fonds; no edition found (web search 28 Oct 2026). A plain-text draft at Simancas (AGS Estado, Milán, 1630) is possible but undescribed and not consulted.",
-   "found": "not found",
-   "used": false
-  },
-  "inputs": [
-   "images",
-   "known plaintext"
-  ],
-  "attack": "known plaintext",
-  "first_date": "2026-10-28",
-  "last_date": "2026-10-28",
-  "human_role": "Brice Dudout chose the target from the catalogue and set the rules (frozen key before validation, held-out checks, prior-work search the day of publication); AI agents transcribed, solved, checked and wrote up. Doubtful signs were settled by targeted visual review where stated.",
-  "models": [
-   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
-  ]
- },
- "solution": [
-  {
-   "date": "2026-10-28",
-   "kind": "access",
-   "what": "Inventory of 9 PARES units of no. 725-727 (Santa Cruz C.50-51): three keys (A 1629-1632, B 1632, C 1635); about 30 contemporary decipherments.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "crib",
-   "technique": [
-    "plaintext matching",
-    "manual reconstruction"
-   ],
-   "what": "Key A learnt by EM alignment on contemporary cipher/decipherment pairs; successive keys K1-K5 frozen and checked on held-out pairs (D.53 0.70, D.188 0.73, D.163 0.84, D.175 0.87 words).",
-   "result": "partial"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "crib",
-   "technique": [
-    "plaintext matching"
-   ],
-   "what": "K6A: K5 pairs + D.163, D.175 + the Infanta's D.31/D.32 (same key, found by another agent).",
-   "result": "worked"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "control",
-   "technique": [
-    "statistical test"
-   ],
-   "what": "K6A on D.167/D.168, never opened before (pre-registered): 0.752 words, 0.857 characters vs 200 permuted controls p99 0.257 / 0.591.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-10-28",
-   "kind": "reading",
-   "technique": [
-    "contextual inference"
-   ],
-   "what": "D.213 transcribed in full (7 pages) and read; probable and restored words justified one by one.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-11-16",
-   "kind": "verification",
-   "what": "Decrypt audit: key_K6A.tsv re-applied to transcription.txt and compared with reading.md. Audit figure 219 of 1,112 words departing. Own alignment of 1,169 words: 896 as the key file gives, 75 departing and marked, 57 departing by the stated spelling normalisation only, 141 departing otherwise unmarked (second homophone values and about ten codes that the frozen key file does not hold, abbreviations expanded). key_K6A_additions.tsv added with five values established by NOTES and by the held-out pair D.167/D.168 (hon, 155, X = t, fer = do, fri = di); fri = di would resolve 'se os ‹fri› z e' as 'dize', reading not changed. Audit figure unchanged.",
-   "result": "partial"
-  },
-  {
-   "date": "2026-11-16",
-   "kind": "verification",
-   "what": "Decrypt audit, repair: the 141 flagged words were verified one by one against decryption.txt and the key files; 122 [x] marks in 119 words added to reading.md (codes with no key row, homophone values not in the key files, letters and words supplied), no letter changed; 16 words follow the second values now in key_K6A_additions.tsv and are not marked; dropped or reordered letters have no mark. v2_score hole rate of reading.md 0.023 before, 0.115 after.",
-   "result": "worked"
-  }
- ],
- "outcome": {
-  "class": "read",
-  "key": "recovered",
-  "method": "key recovered based on plaintext from external sources",
-  "method_basis": "Key rebuilt from contemporary cipher/decipherment pairs of the same correspondence, validated on a held-out pair, then applied to an undeciphered letter.",
-  "contribution": [
-   "transcription",
-   "key recovered"
-  ],
-  "fraction_read": 0.992,
-  "fraction_read_method": "measured",
-  "fraction_read_source": "Daniel's rule: 1,162 of 1,171 words read from the sense (1,112 certain, 28 probable, 22 restored); 9 unresolved.",
-  "first_break": true,
-  "verification": [
-   "matched control",
-   "historical consistency"
-  ],
-  "credits": [
-   {
-    "who": "dudout",
-    "role": "solution",
-    "note": "key A rebuilt and validated on a held-out pair; D.213 transcribed and read, Spanish text and English translation",
-    "date": "2026-10-28",
-    "source": "Brice Dudout, email of 29 Oct 2026 (branch dudout/bundle-spain-italy, merged 30 Oct 2026)"
-   }
-  ],
-  "gaps": [
-   {
-    "item": "nine unresolved words (codes 29, 28, lor, nat, dol x2, dul, mur, fri); date of the Vilani dispatch",
-    "blocker": "open-codes"
-   }
-  ],
-  "texts": [
-   {
-    "doc": "santa-cruz-c50-d213",
-    "label": "Philip IV to the Marquis of Santa Cruz, Madrid, 6 December 1630 (AHNOB SANTA CRUZ,C.50,D.213)",
-    "transcription": "transcription.txt",
-    "decryption": "decryption.txt",
-    "reading": "reading.md",
-    "translation": "translation.md",
-    "language": "es",
-    "state": "read",
-    "summary": "October 1630: before besieged Casale, the French and Spanish armies are about to fight when a young papal envoy, Giulio Mazarini, rides between the lines and wrests an agreement. On 6 December Philip IV answers his governor of Milan, the Marquis of Santa Cruz, in cipher: he approves the agreement, which “restored the reputation” of a discredited Emperor, wants a peace concluded before March, orders a secret inquiry into the army’s unreadiness, insists that Casale and Mantua stay guarded by the Emperor and that the Milanese be fortified — “and above all do not spend a single real badly”.",
-    "reading_review": {
-     "grade": "A",
-     "by": "Claude Sonnet 5.5 (write-up review)",
-     "date": "2026-10-30",
-     "note": "reading.md and translation.md read as sentences: five long chancery paragraphs (Vilani's arrival and the Casale agreement of Mazarini; seek a better peace but conclude by March; the answer to the Duke of Savoy and the inquiry into the army; fortify the Milanese and spend nothing badly). The nine unresolved words (29, 28, lor, nat, dol x2, dul, mur, fri) leave every sentence parseable; 28 probable and 22 restored words are marked and justified in NOTES."
+  "schema_version": 1,
+  "target": "santacruz1630",
+  "title": "Philip IV's cipher A: to the Marquis of Santa Cruz, Madrid, 6 December 1630 (catalogue 725): Mazarin at Casale and the peace of Italy; to the Infanta Isabel Clara Eugenia, 15 September 1631 and 4 June 1632 (catalogue 4745, 4394); and to Santa Cruz, 30 June 1627 and 29 June 1631 (catalogue 5483, 5482)",
+  "documents": [
+    {
+      "id": "santa-cruz-c50-d213",
+      "read": "read in part",
+      "shelfmark": "AHNOB, SANTA CRUZ,C.50,D.213 (PARES 12877198), images 32-38",
+      "date": "6 December 1630",
+      "year": 1630,
+      "country": "Spain",
+      "route": "Madrid -> Milan",
+      "places": {
+        "from": "Madrid",
+        "to": "Milan"
+      },
+      "language": "Spanish",
+      "pages": 7,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Marked \"sin descifrar\"; no contemporary decipherment found. A plain-text draft may survive in AGS Estado, Milán (1630), not described item by item, not consulted."
+      },
+      "length": {
+        "tokens": 2545,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "PARES images",
+        "image_quality": "good",
+        "notes": "Transcribed in full, 7 pages. Corrected 18 Nov 2026 after a blind check of sign shapes by one reviewer: 11 changes (QX -> X at two line starts, an omitted O, X ir -> Xir, tor -> for, xar -> xor, fri -> fir, J -> J_ (underlined J, a code sign) x3, J -> J2 (a different hooked sign, value unknown)); 8 were tested blind, 3 (two J_ and the J2) were seen on the image but not tested blind. List and sources in NOTES.md."
+      }
+    },
+    {
+      "id": "santa-cruz-c50-d167",
+      "read": "not applicable",
+      "shelfmark": "AHNOB, SANTA CRUZ,C.50,D.167 (PARES 12877137, image 4) and its decipherment (image 6, shelfmark D.168)",
+      "date": "29 January 1630",
+      "year": 1630,
+      "country": "Spain",
+      "route": "Madrid -> Milan",
+      "places": {
+        "from": "Madrid",
+        "to": "Milan"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Contemporary decipherment on a separate sheet (image 6); held out to validate the key."
+      },
+      "length": {
+        "tokens": 188,
+        "unit": "symbols",
+        "measured": true,
+        "file": "validation/D167_cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "PARES images",
+        "image_quality": "good",
+        "notes": "Validation text."
+      }
+    },
+    {
+      "id": "santa-cruz-c50-d214",
+      "read": "read in part",
+      "shelfmark": "AHNOB, SANTA CRUZ,C.50,D.214 (PARES 12877198), image 40 (cipher), 41 (docket); catalogue 4745",
+      "date": "Madrid, [day blank] September 1631 (docket: 15 September 1631)",
+      "year": 1631,
+      "country": "Spain",
+      "route": "Madrid -> Brussels",
+      "places": {
+        "from": "Madrid",
+        "to": "Brussels"
+      },
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment in the unit. CCE II (1927) no. 1779 n. 2 points to a likely register witness (AGR reg. 204 fol. 112; Manuscrits divers 217 fol. 154), not collated."
+      },
+      "length": {
+        "tokens": 358,
+        "unit": "symbols",
+        "measured": true,
+        "file": "vandergalien/4745/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "PARES images",
+        "image_quality": "good",
+        "notes": "Two independent transcriptions by the contributor's agents (OpenAI Codex; Claude Opus blind), 25 disagreements ruled on the image (vandergalien/4745/TRANSCRIPTION_DOUBTS.md); lines 40.02-40.11 compared with the image by eye in round 29."
+      }
+    },
+    {
+      "id": "santa-cruz-c51-d60",
+      "read": "read in part",
+      "shelfmark": "AHNOB, SANTA CRUZ,C.51,D.60 (PARES 12877418), images 50-52; catalogue 4394",
+      "date": "Madrid, 4 June 1632",
+      "year": 1632,
+      "country": "Spain",
+      "route": "Madrid -> Brussels",
+      "places": {
+        "from": "Madrid",
+        "to": "Brussels"
+      },
+      "language": "Spanish",
+      "pages": 3,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment of D.60 itself; its covering letter to Santa Cruz of the same day (D.58, deciphered in D.59) summarises it, and CCE II (1927) no. 1889 calendars a closely matching despatch of 14 June 1632 (AGR reg. 205 fol. 41), not collated."
+      },
+      "length": {
+        "tokens": 1237,
+        "unit": "symbols",
+        "measured": true,
+        "file": "vandergalien/4394/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "PARES images",
+        "image_quality": "good",
+        "notes": "Two independent transcriptions by the contributor's agents (OpenAI Codex; Google Gemini blind), 46 disagreements ruled on the image (vandergalien/4394/TRANSCRIPTION_DOUBTS.md); lines 50.01-50.07 compared with the image by eye in round 29."
+      }
+    },
+    {
+      "id": "santa-cruz-c50-d104",
+      "read": "read in part",
+      "shelfmark": "AHNOB, SANTA CRUZ,C.50,D.104 (PARES 12876939), image 22 (cipher), 23 (docket); catalogue 5483",
+      "date": "Madrid, 30 June 1627",
+      "year": 1627,
+      "country": "Spain",
+      "route": "Madrid -> Palermo",
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment of D.104 in the unit; D.96/D.97 of 9 June 1627 is a separate letter with its decipherment, used for the key. Pennini, Politica, Istituzioni e Diplomazia, pp. 75-79, documents the bishop of Ventimiglia's 1627 mission (context, not a text)."
+      },
+      "length": {
+        "tokens": 221,
+        "unit": "symbols",
+        "measured": true,
+        "file": "vandergalien/5483/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "PARES images",
+        "image_quality": "good",
+        "notes": "Two independent transcriptions by the contributor's agents (OpenAI Codex; Google Gemini blind), disagreements ruled on the image (vandergalien/5483/TRANSCRIPTION_DOUBTS.md); image 22 compared with the transcription by eye in round 31."
+      }
+    },
+    {
+      "id": "santa-cruz-c51-d6",
+      "read": "read in part",
+      "shelfmark": "AHNOB, SANTA CRUZ,C.51,D.6 (PARES 12742545), image 13 (cipher), 14 (docket); catalogue 5482",
+      "date": "Madrid, 29 June 1631 (the duplicate)",
+      "year": 1631,
+      "country": "Spain",
+      "route": "Madrid -> Brussels",
+      "places": {
+        "from": "Madrid",
+        "to": "Brussels"
+      },
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment of D.6; the docket and the PARES description give its gist. D.7/D.8 (15 July 1631) is a separate letter with its decipherment, used for the key."
+      },
+      "length": {
+        "tokens": 153,
+        "unit": "symbols",
+        "measured": true,
+        "file": "vandergalien/5482/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "PARES images",
+        "image_quality": "good",
+        "notes": "Two independent transcriptions by the contributor's agents (OpenAI Codex; Google Gemini blind), disagreements ruled on the image (vandergalien/5482/TRANSCRIPTION_DOUBTS.md); image 13 compared with the transcription by eye in round 31."
+      }
     }
-   },
-   {
-    "doc": "santa-cruz-c50-d167",
-    "label": "Held-out validation letter: Philip IV to the Marquis of Santa Cruz, Madrid, 29 January 1630 (AHNOB SANTA CRUZ,C.50,D.167, with the contemporary decipherment D.168)",
-    "transcription": "validation/D167_cipher.txt",
-    "decryption": "validation/D168_plain.txt",
-    "language": "es",
-    "state": "not prose",
-    "note": "Test material, not a reading: the transcription of D.167 and its contemporary decipherment (image 6, shelfmark D.168), scored in validation/score.txt (0.752 of words, 0.857 of characters)."
-   }
   ],
-  "key_file": [
-   "key_K6A.tsv",
-   "key_K6A_additions.tsv"
+  "system": {
+    "types": [
+      "syllabic",
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "the royal cipher “A” of Philip IV’s letters to Santa Cruz (1629–1632), also used by the Infanta in Brussels: a homophonic syllabary (letter groups pan = ca, fan = que, sol = por…, numbers 1–99 for syllables and letters) and a nomenclator (numbers 100–260 and groups for names: 128 Emperador, 194 guerra, 222 Italia, tus paz, hon Piamonte…).",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 186,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true,
+      "kinds": [
+        "syllables",
+        "common words",
+        "names",
+        "places"
+      ]
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "Catalogue 725 open; nothing in this repository on the Santa Cruz fonds; no edition found (web search 28 Oct 2026). A plain-text draft at Simancas (AGS Estado, Milán, 1630) is possible but undescribed and not consulted.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "known plaintext"
+    ],
+    "attack": "known plaintext",
+    "first_date": "2026-10-28",
+    "last_date": "2026-12-09",
+    "human_role": "Brice Dudout chose the target from the catalogue and set the rules (frozen key before validation, held-out checks, prior-work search the day of publication); AI agents transcribed, solved, checked and wrote up. Doubtful signs were settled by targeted visual review where stated. Craig Vander Galien (round 29) directed the agents that transcribed, aligned and read D.214 and D.60. He also directed the agents for D.104 and D.6 (round 31).",
+    "models": [
+      "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout",
+      "OpenAI Codex, Google Gemini, Claude Opus and Claude (agents run by Craig Vander Galien, D.214 and D.60); maintainer review by Claude (AI agent) for Daniel Bourdeau, round 29; OpenAI Codex and Google Gemini (agents run by Craig Vander Galien, D.104 and D.6, round 31)"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-10-28",
+      "kind": "access",
+      "what": "Inventory of 9 PARES units of no. 725-727 (Santa Cruz C.50-51): three keys (A 1629-1632, B 1632, C 1635); about 30 contemporary decipherments.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-10-28",
+      "kind": "crib",
+      "technique": [
+        "plaintext matching",
+        "manual reconstruction"
+      ],
+      "what": "Key A learnt by EM alignment on contemporary cipher/decipherment pairs; successive keys K1-K5 frozen and checked on held-out pairs (D.53 0.70, D.188 0.73, D.163 0.84, D.175 0.87 words).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-10-28",
+      "kind": "crib",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "K6A: K5 pairs + D.163, D.175 + the Infanta's D.31/D.32 (same key, found by another agent).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-10-28",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "K6A on D.167/D.168, never opened before (pre-registered): 0.752 words, 0.857 characters vs 200 permuted controls p99 0.257 / 0.591.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-10-28",
+      "kind": "reading",
+      "technique": [
+        "contextual inference"
+      ],
+      "what": "D.213 transcribed in full (7 pages) and read; probable and restored words justified one by one.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-11-16",
+      "kind": "verification",
+      "what": "Decrypt audit: key_K6A.tsv re-applied to transcription.txt and compared with reading.md. Audit figure 219 of 1,112 words departing. Own alignment of 1,169 words: 896 as the key file gives, 75 departing and marked, 57 departing by the stated spelling normalisation only, 141 departing otherwise unmarked (second homophone values and about ten codes that the frozen key file does not hold, abbreviations expanded). key_K6A_additions.tsv added with five values established by NOTES and by the held-out pair D.167/D.168 (hon, 155, X = t, fer = do, fri = di); fri = di would resolve 'se os ‹fri› z e' as 'dize', reading not changed. Audit figure unchanged.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-11-16",
+      "kind": "verification",
+      "what": "Decrypt audit, repair: the 141 flagged words were verified one by one against decryption.txt and the key files; 122 [x] marks in 119 words added to reading.md (codes with no key row, homophone values not in the key files, letters and words supplied), no letter changed; 16 words follow the second values now in key_K6A_additions.tsv and are not marked; dropped or reordered letters have no mark. v2_score hole rate of reading.md 0.023 before, 0.115 after.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-11-18",
+      "kind": "control",
+      "technique": [
+        "manual reconstruction"
+      ],
+      "what": "Decrypt audit follow-up (PR #710): the 141 unmarked departures sorted (63 values in the EM table of K6A but not in key_K6A.tsv, 5 values not attested, 9 possible misreadings of a sign, 64 reader's choices); blind sign-shape check by one reviewer (10 signs + 2 controls); 11 transcription corrections; 26 EM values added as key_K6A_additions_EM.tsv; every word the key files do not give marked; recount 92.0%, under the 95% bar.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "key from source",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Craig Vander Galien (with AI agents): K6A of this folder extended by values aligned on contemporary cipher/decipherment pairs of PARES 12877418 (D.42/43, D.44/45, D.48/49, D.51/52, D.53/54, D.57/58/59): 19 values used in D.60, 11 in D.214; graded D (pair), P (K6A), E (never counted).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "transcription",
+      "what": "Craig Vander Galien: D.214 (PARES 12877198 image 40) and D.60 (12877418 images 50-52) transcribed twice independently (Codex; Claude Opus blind for D.214, Gemini blind for D.60), disagreements ruled on the image.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "reading",
+      "what": "Craig Vander Galien: the extended key applied; D.214 130 read of 160 total cipher words (four words on disputed signs held), D.60 458 of 528 on the lower provider count (468 on the reconciled ledger); readings and translations, every unsure word bracketed.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Maintainer review (round 29): every sure word of both ledgers rebuilt by script from the D/P values of key.json and key_extensions.tsv (D.60 465 of 465 rows, D.214 129 of 129); PARES images 12877198/40 and 12877418/50 compared by eye with lines 40.02-40.11 and 50.01-50.07: agree. Contamination noted: D.58/59 summarises D.60; CCE II no. 1889 calendars it. The contributor's replay was not run.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "transcription",
+      "what": "Craig Vander Galien (issues #1628, #1627): D.104 (PARES 12876939 image 22) and D.6 (12742545 image 13) transcribed by Codex and independently blind by Gemini, disagreements ruled on the image.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "key from source",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Craig Vander Galien: K6A with the round-29 pairs, plus D.7/D.8 (1631) and D.96/D.97 (9 June 1627) aligned for the 1627 variants (gloop a, 19 o, sbar s, Fcross p, x f).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "reading",
+      "what": "Craig Vander Galien: D.104 87 read of 100 total cipher words (84 on the blind transcription), D.6 69 of 78 (68 without K = l); readings and translations with every unsure word bracketed.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Maintainer review (round 31): every sure word of both ledgers rebuilt by script from the D/P values (87 of 87, 69 of 69); PARES images 12876939/22 and 12742545/13 downloaded and compared by eye with the transcriptions: agree. The contributor's replay not run.",
+      "result": "worked"
+    }
   ],
-  "provenance": "contributed",
-  "validation": {
-   "date": "2026-10-28",
-   "verdict": "pass",
-   "notes": "Contributor's pre-registered held-out test (not docs/_validate.py): key K6A frozen, then scored on D.167 against its contemporary decipherment: 0.752 of words, 0.857 of characters, against p99 0.257 / 0.591 for 200 permuted-value control keys; criterion (0.75 / 0.85) met narrowly. Earlier K5 checks: D.163 0.842, D.175 0.871, D.31 0.705 (words)."
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered based on plaintext from external sources",
+    "method_basis": "Key rebuilt from contemporary cipher/decipherment pairs of the same correspondence, validated on a held-out pair, then applied to an undeciphered letter. D.214 and D.60 (round 29): the same key, extended by values aligned on further cipher/decipherment pairs of the same correspondence (PARES 12877418). D.104 and D.6 (round 31): the same key, extended by pairs of the same fonds including D.7/D.8 (1631) and D.96/D.97 (1627).",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.884,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Five letters, sure words only. D.213: 1,057 of 1,172 cipher words sure (90.2%), measured on the repository files of this folder (reading.md, with key_K6A.tsv and key_K6A_additions_EM.tsv; probable words are holes under the 19 Nov 2026 rule); earlier figures and the v2_score difference in NOTES.md. D.214 (round 29): 130 read of 160 total cipher words (0.813), vandergalien/4745/words.tsv. D.60 (round 29): 458 read of 528 (0.867), the contributor's lower provider count (vandergalien/4394/comparison/codex/count.json); 468 of 528 on the reconciled ledger vandergalien/4394/words.tsv. D.104 (round 31): 87 read of 100 total cipher words (0.870), vandergalien/5483/words.tsv (84 on the blind transcription). D.6 (round 31): 69 read of 78 (0.885), vandergalien/5482/words.tsv (68 without K = l). Five letters together 1,801 of 2,038 = 0.884.",
+    "first_break": true,
+    "verification": [
+      "matched control",
+      "historical consistency"
+    ],
+    "credits": [
+      {
+        "who": "dudout",
+        "role": "solution",
+        "note": "key A rebuilt and validated on a held-out pair; D.213 transcribed and read, Spanish text and English translation",
+        "date": "2026-10-28",
+        "source": "Brice Dudout, email of 29 Oct 2026 (branch dudout/bundle-spain-italy, merged 30 Oct 2026)"
+      },
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "note": "catalogue 4745 and 4394: D.214 (15 Sept 1631) and D.60 (4 June 1632) transcribed and read in part with K6A extended from further pairs of the fonds, with AI agents; catalogue 5483 and 5482 (round 31): D.104 (30 June 1627) and D.6 (29 June 1631) transcribed and read in part with the same extended key",
+        "date": "2026-12-09",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/1600 and https://github.com/dbourdeau/cyphersolver/issues/1595 ; https://github.com/dbourdeau/cyphersolver/issues/1628 and https://github.com/dbourdeau/cyphersolver/issues/1627"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "five unresolved code groups: ‹29› (in the date of the Vilani dispatch), ‹lor› ‹nat›, ‹mur›, ‹28›",
+        "blocker": "open-codes",
+        "detail": "never seen in a contemporary pair of key A"
+      },
+      {
+        "item": "group 104 inside \"[mira a despedir]\" and the J2 sign of 32/5 (\"[despachos]\" restored)",
+        "blocker": "open-codes",
+        "detail": "104 = desp- rests on a 0.224 EM share; J2 occurs in no pair"
+      },
+      {
+        "item": "reader's choices that stay marked (expanded abbreviations, supplied letters and words) and values not attested in the pairs (com[i]sario x4, [ninguna] x4)",
+        "blocker": "needs-physical-access",
+        "detail": "only the plain-text draft, if it survives at Simancas (AGS Estado, Milán, 1630), could check them"
+      },
+      {
+        "item": "D.214 (catalogue 4745): names and codes never seen in a pair (Dios, paz, ministros, Orange ...), four words on disputed signs, the blotted first group",
+        "blocker": "open-codes",
+        "detail": "the Brussels register witness (AGR reg. 204 fol. 112) would check them; not collated, not online"
+      },
+      {
+        "item": "D.60 (catalogue 4394): figures with raised marks (600~, 200~), codes 168, tol=, N, ll, cancelled groups, three copyist's slips",
+        "blocker": "open-codes",
+        "detail": "the register copy (AGR reg. 205 fol. 41) is calendared in CCE II no. 1889 but not online"
+      },
+      {
+        "item": "D.104 (catalogue 5483): the names Castañeda and Ventimiglia (ter^Dcross, 20^2), yel Conde, Ibar, v, Lslash, Lv, cri-, fal-, 13711 in huuiere, Tcap, C_",
+        "blocker": "open-codes",
+        "detail": "no pair of key A values these signs; Turin witnesses cited by Pennini not collated"
+      },
+      {
+        "item": "D.6 (catalogue 5482): codes gus and 201:, G4 and C_ (mucho como only from the docket), fos (sobre from context), cro-, cancelled xer^ot, the group under the seal damage",
+        "blocker": "open-codes",
+        "detail": "no pair values them; the damaged group is illegible on the image"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "santa-cruz-c50-d213",
+        "label": "Philip IV to the Marquis of Santa Cruz, Madrid, 6 December 1630 (AHNOB SANTA CRUZ,C.50,D.213)",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "es",
+        "state": "read in part",
+        "summary": "October 1630: before besieged Casale, the French and Spanish armies are about to fight when a young papal envoy, Giulio Mazarini, rides between the lines and wrests an agreement. On 6 December Philip IV answers his governor of Milan, the Marquis of Santa Cruz, in cipher: he approves the agreement, which “restored the reputation” of a discredited Emperor, wants a peace concluded before March, orders a secret inquiry into the army’s unreadiness, insists that Casale and Mantua stay guarded by the Emperor and that the Milanese be fortified — “and above all do not spend a single real badly”.",
+        "reading_review": {
+          "grade": "A",
+          "by": "AI agent re-read after the 18 Nov 2026 corrections (agents run by Brice Dudout)",
+          "date": "2026-11-18",
+          "note": "reading.md read as sentences after the corrections: the five chancery paragraphs still parse; the marks now cover every word the key files do not give (94 marked words: reader's choices, values not attested in the pairs, restored and unresolved groups; and 21 probable words). Changes of sense: \"cuando el ejército francés\" (tel = quando), \"de [ninguna] manera\" x3 (the underlined L, as in \"sin L contemplación\"), \"conforme a la cual\" and \"en lo cual\" (dol), \"de {cualquier} contravención\" (dul), \"lo que se os dize\" (fir), \"la [ciudad] y castillo de Casal\"."
+        },
+        "read_share": 0.902
+      },
+      {
+        "doc": "santa-cruz-c50-d167",
+        "label": "Held-out validation letter: Philip IV to the Marquis of Santa Cruz, Madrid, 29 January 1630 (AHNOB SANTA CRUZ,C.50,D.167, with the contemporary decipherment D.168)",
+        "transcription": "validation/D167_cipher.txt",
+        "decryption": "validation/D168_plain.txt",
+        "language": "es",
+        "state": "not prose",
+        "note": "Test material, not a reading: the transcription of D.167 and its contemporary decipherment (image 6, shelfmark D.168), scored in validation/score.txt (0.752 of words, 0.857 of characters)."
+      },
+      {
+        "doc": "santa-cruz-c50-d214",
+        "label": "Philip IV to the Infanta Isabel Clara Eugenia, Madrid, [15] September 1631 (AHNOB SANTA CRUZ,C.50,D.214; catalogue 4745)",
+        "transcription": "vandergalien/4745/transcription.txt",
+        "decryption": "vandergalien/4745/decryption.txt",
+        "reading": "vandergalien/4745/reading_es.md",
+        "translation": "vandergalien/4745/translation_en.md",
+        "language": "es",
+        "state": "read in part",
+        "read_share": 0.813,
+        "summary": "The King asks the Infanta Isabel Clara Eugenia in Brussels, and her [ministers], for their opinion on the design the Marquis of Santa Cruz proposes, if the passage for the [relief] can be kept secure, and hopes for Don Antonio de Oquendo's success; a better position would allow a good [peace]. The day is blank in the copy; the docket gives 15 September 1631. Words in brackets are holes of the reading.",
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent), maintainer review round 29",
+          "date": "2026-12-09",
+          "note": "reading_es.md read as Spanish against decryption.txt: one long chancery sentence chain that holds; holes (names, codes and four words on disputed signs, all bracketed) fall in most clauses.",
+          "reader_kind": "model",
+          "independent": false
+        }
+      },
+      {
+        "doc": "santa-cruz-c51-d60",
+        "label": "Philip IV to the Infanta Isabel Clara Eugenia, Madrid, 4 June 1632 (AHNOB SANTA CRUZ,C.51,D.60; catalogue 4394)",
+        "transcription": "vandergalien/4394/transcription.txt",
+        "decryption": "vandergalien/4394/decryption.txt",
+        "reading": "vandergalien/4394/reading_es.md",
+        "translation": "vandergalien/4394/translation_en.md",
+        "language": "es",
+        "state": "read in part",
+        "read_share": 0.867,
+        "summary": "The King explains to the Infanta Isabel Clara Eugenia that his despatch of 7 April on raising troops in Alsace was too short: he has provided [600] thousand [?ducats] for a diversion against France, [200] thousand each in Flanders, [?Milan] and Germany, to be used as she decides with Gonzalo de Córdoba, Santa Cruz and Aytona, for Monsieur, Lorraine or Pappenheim, or against Holland or the Swede. Words in brackets are holes of the reading.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (AI agent), maintainer review round 29",
+          "date": "2026-12-09",
+          "note": "reading_es.md read as Spanish against decryption.txt: five coherent paragraphs; the holes are figures, a few codes and bracketed words on doubtful signs.",
+          "reader_kind": "model",
+          "independent": false
+        }
+      },
+      {
+        "doc": "santa-cruz-c50-d104",
+        "label": "Philip IV to the Marquis of Santa Cruz, Madrid, 30 June 1627 (AHNOB SANTA CRUZ,C.50,D.104; catalogue 5483)",
+        "transcription": "vandergalien/5483/transcription.txt",
+        "decryption": "vandergalien/5483/decryption.txt",
+        "reading": "vandergalien/5483/reading_es.md",
+        "translation": "vandergalien/5483/translation_en.md",
+        "language": "es",
+        "state": "read in part",
+        "read_share": 0.87,
+        "summary": "The King tells Santa Cruz, then captain general of the galleys of Sicily, that the Count-Duke is writing to the Marquis of [?Castañeda] about the journey to Turin of the bishop of [?Ventimiglia]: the King will neither ask for the bishop to come nor [?prevent] it, and if the Duke of Savoy sends him and he asks for a galley, Santa Cruz is to give it and no more [?assistance]. Words in brackets are holes of the reading.",
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent), maintainer review round 31",
+          "date": "2026-12-09",
+          "note": "reading_es.md read as Spanish against decryption.txt: one long chancery sentence that holds; twelve holes (two names, several verbs and the closing phrase a cargo), all bracketed.",
+          "reader_kind": "model",
+          "independent": false
+        }
+      },
+      {
+        "doc": "santa-cruz-c51-d6",
+        "label": "Philip IV to the Marquis of Santa Cruz, Madrid, 29 June 1631 (AHNOB SANTA CRUZ,C.51,D.6; catalogue 5482)",
+        "transcription": "vandergalien/5482/transcription.txt",
+        "decryption": "vandergalien/5482/decryption.txt",
+        "reading": "vandergalien/5482/reading_es.md",
+        "translation": "vandergalien/5482/translation_en.md",
+        "language": "es",
+        "state": "read in part",
+        "read_share": 0.885,
+        "summary": "Two cipher runs inside a clear letter to Santa Cruz in Flanders: the King charges him to watch [?how] what costs so much is spent, and encloses a copy of what is written to Necolalde about the Duke of Orléans, so that Santa Cruz knows what he has [?ordered] and can give his opinion. Words in brackets are holes of the reading.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (AI agent), maintainer review round 31",
+          "date": "2026-12-09",
+          "note": "reading_es.md read as Spanish against decryption.txt: both runs continue the clear sentences around them; nine holes (two codes, damaged and cancelled groups, contextual sobre, mucho como from the docket).",
+          "reader_kind": "model",
+          "independent": false
+        }
+      }
+    ],
+    "key_file": [
+      "key_K6A.tsv",
+      "key_K6A_additions.tsv",
+      "key_K6A_additions_EM.tsv",
+      "vandergalien/4745/key.json",
+      "vandergalien/4745/key_extensions.tsv",
+      "vandergalien/4394/key.json",
+      "vandergalien/4394/key_extensions.tsv",
+      "vandergalien/5483/key.json",
+      "vandergalien/5483/key_extensions.tsv",
+      "vandergalien/5482/key.json",
+      "vandergalien/5482/key_extensions.tsv"
+    ],
+    "provenance": "contributed",
+    "validation": {
+      "date": "2026-10-28",
+      "verdict": "pass",
+      "notes": "Contributor's pre-registered held-out test (not docs/_validate.py): key K6A frozen, then scored on D.167 against its contemporary decipherment: 0.752 of words, 0.857 of characters, against p99 0.257 / 0.591 for 200 permuted-value control keys; criterion (0.75 / 0.85) met narrowly. Earlier K5 checks: D.163 0.842, D.175 0.871, D.31 0.705 (words). The pass is narrow (0.752 against 0.75); the blind check of 18 Nov 2026 tests sign shapes and does not re-test the key."
+    },
+    "human_check": {
+      "date": "2026-11-18",
+      "by": "Brice Dudout",
+      "passage": "D.213 (images 32-36): 10 sign shapes and 2 controls chosen before any answer (selection rule in NOTES.md): 33/8, 35/21, 32/15, 34/3, 36/1, 36/19, 36/21, 33/1, 33/21, 32/10",
+      "result": "corrected",
+      "note": "Blind choice of the sign shape on the PARES images among shapes cut from the same letter, no value, gloss or reading shown; the sheet was prepared by AI agents, the choices are his alone. Controls 2/2; 10 of 10 shapes as proposed; 8 transcription corrections tested blind, 3 more seen on the image but not tested blind (32/15 J_, 32/16 J_, 32/5 J2). Declared fault: one reference sample of question q08 (32/5) showed a different sign; the answer holds for the other sample. One reviewer only. The check confirms sign shapes, not the key. Sheet and answers are not in the repository."
+    },
+    "fraction_read_unit": "words"
   }
- }
 }

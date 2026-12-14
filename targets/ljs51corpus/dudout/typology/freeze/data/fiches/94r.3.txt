@@ -1,0 +1,22 @@
+# UNITÉ 94r.3
+
+## Record chains_all.json : 94r.3
+- style: "low arches and bowls: flat bowl (= lam), U (= ya'), d-hook, ha-like loop (= dal), epsilon (= qaf), Pi (= ta'), w (= waw), house/double-arch (= 'ayn), b-hook (= ha')"
+- red_gloss: false
+- technique_note: "94r l.1-2 (continuing 93v l.13): ... الكشف بذلك فكتبت له استعطف خاطر الشريف ايضا / من نظمي ارتجالا ('so I wrote to him, seeking to soften the noble heart again, impromptu verse of my own'). After the block, l.11: فحلهما وارسلهما ومما ('he solved both [verses] and sent both; and among ...'). 94v l.1-4 discusses the elliptic end (يعود كما [كان], the word dropped as the context supplies it)."
+- notes: "The draft took اما (94r l.14) for a catchword; the cipher has it as the last word. Clean."
+- fit_check: "fits exactly: 89 signs = 89 letters (41 + 45 + 3); 24 groups = 24 words, group by group, including the lone word اما on l.14 (the last 3 signs of the block), which therefore belongs to the enciphered text. Read through: Pi-b-U = حتى enciphered identically twice; epsilon + ha-loop = قد (قد, لقد, وقد)."
+- answered: "yes"
+- plaintext.text: "كيف السبيل الى مرضاة من عظمت علي حقوقه حتى يعود كما / قد ضاقت الارض بي حتى لقد سيمت نفسي الحياة وقد طال الصدود / اما"
+
+## Ligne keys_eye/REPORT.md
+| 94r.3 | 89 | 89 | 89 | 22 | 4 | 100.0% / 100.0% (85 occ.) | n/a | consistent: repeated fāʾ, wāw and tāʾ support جفوته where the record prints حقوقه. |
+
+## keys_eye/94r.3.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 89
+- letters: 89
+- measures: {"signs_total": 89, "letters_total": 89, "aligned_pairs": 89, "shapes": 22, "singleton_shapes": 4, "repeated_occurrences": 85, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "consistent: repeated fāʾ, wāw and tāʾ support جفوته where the record prints حقوقه."
+- notes: "The disputed group begins with a singleton crossed stem, then the fāʾ of كيف and نفسي, the wāw of يعود and الصدود, the tāʾ of حتى and ضاقت, and the final hāʾ of مرضاة. The clear copy is compatible with جفوته (“his estrangement”). The last group is independently اما."
+- fit_against_record_wording: "89 signs = 89 letters. The five-sign word recorded حقوقه has medial positions ف و ت, not ق و ق."

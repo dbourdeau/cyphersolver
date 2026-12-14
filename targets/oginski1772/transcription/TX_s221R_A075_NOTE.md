@@ -1,0 +1,1 @@
+s221R line 5 group 13 (judge id A075) re-read at 2x (tx/s221_A075w.jpg): "59", the 5 written as in 354 on the same line. No change: TX_s221R_v1 stands. The 'd' in 'tylko' is the clerk's group (59 for 79 'l'?), not a transcription error.

@@ -1,0 +1,26 @@
+# Words that the strict counts of count_sure_words.py take as sure but that cannot stay sure after the adjudication of
+# Brice Dudout (dudout/adjudication_PR1140_en.md, 2 Dec 2026) and the maintainer review of 5 Dec 2026.
+# track: both = untouched frozen rows and scan-checked rows; scan = scan-checked rows only (the frozen row is already a hole there).
+# basis: ours = verdict "ours" (the image supports the frozen row); undecided = verdict "undecided"; rho = the sign is the closed rho
+# of these four letters, value m by sense only (grade B), not the glossed m; centred-T = R8490 C06/C07 sign is a centred T, not the
+# glossed Gamma of f. 89r (grade B, not glossed); partial = the verdict is his only in part and this pos. is undecided.
+record	word_id	track	basis	note
+R8490	C05d	both	rho	"ther" needs the closed rho = r/y; C05c and C05d have the same shape (verdict 1, ours); if rho = m the word is "them"
+R8490	C06	both	centred-T	tretes: centred T (bar on both sides of the stem), not the Gamma glossed under e on f. 89r; Dudout grade B
+R8490	C07a	both	centred-T	trete: same sign as C06
+R8492	E14a	scan	undecided	"deliver": the O 7 before it is undecided (verdict 7); the sense is for Prabal, the shape does not settle it
+R8492	E17a	scan	rho	"number": rho = m by sense only (grade B)
+R8492	E18a	scan	undecided	"large": pos. 2 back to {7|I} (blind plate of 2 Dec, E18a stays unresolved); rho x2 are labels
+R8495	R05	scan	ours	"charged": plain x, no bar (verdict 20, ours)
+R8495	R06a	scan	partial	"Stanleys": pos. 5 P or U undecided (verdict 21, his only for the second word)
+R8495	R07	scan	undecided	"letters": the dash after E may be its extended foot or a sign; undecided by shape (plate of 2 Dec)
+R8495	R08a	scan	rho	"on": rho label, word read by sense; verdict 23 undecided (space between N and rho is weak)
+R8495	R08c	scan	undecided	"last": {+|X} and the word break are undecided (verdict 23)
+R8495	R09c	scan	ours	"dismuyde": pos. 2 is a clear + (verdict 24, ours); rho label as well
+R8495	R16	scan	rho	"men": rho = m by sense only (verdict 29 undecided, label only)
+R8496	C01b	scan	undecided	"erlle": the Gamma has the same shape as the Gamma of "France" (C02), read a; verdict 30 undecided
+R8496	C04a	scan	undecided	"servant": choices inside {Q|7} made by sense (verdict 31)
+R8496	C06c	scan	undecided	"for the": Gamma, {Q|7}, {U|v} and the spaces undecided (verdict 32)
+R8496	C07c	scan	undecided	"england": {7|T} and {Q|7} chosen by sense (verdict 33)
+R8496	C08a	scan	undecided	"crafti": {8|P}, {Q|7} chosen by sense (verdict 34)
+R8496	C11a	scan	undecided	"captan": {8|P}, {Q|7} chosen by sense (verdict 36)

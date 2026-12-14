@@ -210,6 +210,22 @@ Re-checked against re-fetched DECODE images (R7774, R7775; `img/`, git-ignored):
   Birch 1749 print no decipherment that names them; CSP Foreign / List and Analysis 1592-94 is in copyright and not
   online; Butler's pages (which would show his readings) are blocked here.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py stowe166` apply the key table of `texts/key.md` to `f59_r7772.txt` (one sign,
+one letter, word division kept) and compare it with the "R7772 f. 59" line of `reading.txt`. Only f. 59 is replayed:
+it is the one passage written down sign by sign (see "14 Nov 2026: full-texts audit" below for the other five). The
+second values the key table gives are declared as polyphony: б "g (also a)", ш "d, u/v". Result: all 26 cipher words
+and all 126 signs are the key's output once those two declared second values are allowed; 17 words (65.4%) and 115
+signs (91.3%) are the first value. The nine words that need a second value are *and*, *consequence*, *nourished*,
+*appertaine*, *place*, *constable*, *haue*, *gouerment*, *younge*. No difference is left unmarked, and no bracket was
+added to `reading.txt`. Two things the replay shows. In this passage б is a six times (*and*, *appertaine* twice, *place*, *constable*,
+*haue*) and g three times (*pretending*, *gouerment*, *younge*), and the key's first sign for a, δ, does not occur: on
+f. 59 "also a" is the commoner value of б. And ш is u five times (*consequence*, *nourished*, *haue*, *gouerment*,
+*younge*) against d three times (*and*, *nourished*, *pretending*). The check is weak in one
+respect: the transcription was made with the key in hand, so it tests the three files against each other, not the
+reading of the signs on the image.
+
 ## Remaining gaps
 - person code signs 9, n, 4̇, £/£2, o (11 signs) and the sign "3:" on f. 109v - blocker: no-key-material; no key with a name table survives (known keys checked), the context fixes only "Soissons?", "Montpensier?", "Guise?", "the King?"; Butler 1913's page text, which would give his reading of them, is blocked here (HathiTrust IP block; a browser elsewhere can read seq 94, 104, 198)
 

@@ -1,0 +1,35 @@
+cipher lines 38 groups 455
+conf {'N': 8, 'P': 102, 'S': 277, 'T': 58, 'X': 10} sum 455
+underlined ~ 1  wavy 0  lettered 19
+matches transcription file: True 455 455
+distinct codes 260  not in key_v6_1 (exact code) 65
+ of these, bare number also absent: 57
+NEW: 2350=?/N 2335c=c'est/P 385=mauvais/S 3203=flo-/T 3264=font/T 414=mention/T 2802=dernier/P 3432=29/T 364=Mai/S 1450=-tri-/T 3101=entière/T 1578=-vi-/T 1008=Potemkin/S 174=jusqu'à_présent/T 638=opér-/T 3251=Finlande/S 1424a=Suéd-/T 2128=attaqué/T 3140=neuf/X 853b=prin-/T 734=partie/T 1600=vainqueurs/T 2137=aur-/P 1373=-ss-/T 2814=détacher/T 26=Hongrie/T 2066=alliance/T 1313d=sin-/T 3310=-gu-/T 3003=-ec-/T 417=mérite/T 2403=circonstances/X 710=pacific-/T 3237=fer-/T 680=-po-/T 475=Moldavie/T 438=montre-/T 2411b=com-/T 3186=fi-/P 2180=ayent/T 1118=régiments/P 3337=garni-/P 1608=vaut/T 722a=parce_qu'/T 2444=confirmé/T 1507d=tout_à/T 2701a=cou-/T 822c=pourvu-/T 1346=reposent/X 770=pied/T 2757=Brunsvic/X 3013=-em-/T 2483=corps/X 2252d=-debourg/T 513=-ner/X 1738=Wu-/X 15a=-hau-/T 1332=situ-/T 2418b=commende-/P 15=haute/T 1420=Silésie/T 528=nomme/T 1264=seconde/T 3538=général/X 557=?/N
+--- value conflicts with key_v6_1 (same exact code, both valued, normalised values not prefix-compatible; X and N tokens left out)
+ 3133: here état (P, 1x) | key de/T
+ 1051: here qu'on (P, 2x) | key -é/T
+ 2007: here at- (T, 1x) | key -sa-/T
+ 1254c: here sa- (T, 1x) | key -d/T
+ 1466: here tems (P, 1x) | key temps/P other:tems
+ 3132: here étant (T, 1x) | key est/T
+ 2002: here an- (T, 1x) | key Poto-/T other:dau
+ 2733: here -da- (T, 1x) | key ve-/T other:dai
+ 3073: here ennemi (T, 1x) | key expo-/T
+ 1364: here Souveraine (P, 1x) | key Souverains/T
+ 374: here marche (P, 2x) | key -obé-/T
+ 780: here pleine- (P, 1x) | key plaine-/T
+ 1368: here -ss- (T, 1x) | key -se-/T other:ssa
+ 2375: here château (T, 1x) | key avoir/T
+ 126: here joins (P, 1x) | key inter-/T other:joint
+conflicts 15
+--- X tokens
+  111 14s103:R08 pos 3 3140 neuf
+  111 14s103:R15 pos 9 2403 circonstances
+  111 14s104:L05 pos 3 1346 reposent
+  111 14s104:L06 pos 7 2757 Brunsvic
+  111 14s104:L07 pos 4 2483 corps
+  111 14s104:L08 pos 12 513 -ner
+  111 14s104:L09 pos 5 1738 Wu-
+  111 14s104:L09 pos 12 2735 de
+  111 14s104:L13 pos 5 3538 général
+  111 14s104:L15 pos 8 330 ?

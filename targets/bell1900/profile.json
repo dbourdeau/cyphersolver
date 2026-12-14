@@ -122,6 +122,12 @@
    "kind": "reading",
    "what": "Plaintext: Telegram received. Glad to hear from you. Wrote to you by this morning's post. Am quite well, and writing by post. Weather very fine, sea quite smooth. [Put me £1,000 to win on —] Bert.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "control",
+   "what": "Key replay added (replay.py, docs/_replay.py): key.tsv (the 1896 Unicode phrase-book entries) applied to the token order of transcription.txt, against the Plaintext paragraph of reading.md; the clear name Bert left out on both sides, the [Promulgo: ...] gloss taken as the phrase. 6 of 6 code words are the key's output (100%); nothing to mark, no change to the reading. Weak check: the key and the reading are copies of the same printed entries.",
+   "result": "worked"
   }
  ],
  "outcome": {

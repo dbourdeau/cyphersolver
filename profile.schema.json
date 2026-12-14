@@ -181,6 +181,7 @@
     "first_break": {"enum": [true, false, "unpublished prior"],
      "description": "Whether this project's reading is the first break: false = a reading was published before (independent re-solution, left out of first-break lists); 'unpublished prior' = someone solved it earlier but never published (Lasry's review, 25 Sept 2026). Omitted = no prior known."},
     "method_basis": {"type": "string", "description": "One sentence naming the evidence for method, e.g. 'key rebuilt from the interlinear decipherment of f. 12'."},
+    "key_evidence": {"type": "string", "description": "Evidence for the key from outside the text it is said to read: a held-out passage, a key table, a parallel clear text, a reply or copy, or a key from DECODE, print or a sibling. Required for the 'read in part, open avenues' tier (README Conventions, 9 Dec 2026), whose counted texts also carry cipher_words and holes in outcome.texts."},
     "contribution": {"type": "array", "items": {"type": "string", "enum": [
      "transcription", "decipherment with ambiguous key", "key recovered", "key extended or corrected", "sender or date identified", "catalogue correction", "none"]},
      "description": "What this project added, whatever the method. decipherment with ambiguous key = applying a polyphonic, variable-length or otherwise non-deterministic key, where reading is not mechanical."},
@@ -189,6 +190,7 @@
     "fraction_read_source": {"type": "string", "description": "File(s) and unit counted, e.g. 'reading.txt: cipher tokens, [..]/? counted unread'."},
     "codes_open": {"type": "object", "description": "Nomenclator/code groups still without a value, counted separately from fraction_read (field practice calls a letter deciphered with scattered code gaps).",
      "properties": {"open": {"type": "integer", "minimum": 0}, "total": {"type": "integer", "minimum": 0}, "tokens_open": {"type": "integer", "minimum": 0}}},
+    "fraction_read_unit": {"type": "string", "enum": ["tokens", "words"], "description": "What fraction_read counts: tokens (cipher signs or letters given a value; the default) or words (cipher words read as sure). The site chip names the unit, so a word share is not shown as a sign share (26 Nov 2026)."},
     "fraction_read": {"type": "number", "minimum": 0, "maximum": 1, "description": "Share of enciphered tokens given a value (unit: cipher tokens; see fraction_read_method)."},
     "fraction_coherent": {"type": "number", "minimum": 0, "maximum": 1, "description": "Share of the enciphered text whose reading makes sense, when it differs materially from fraction_read (e.g. a complete key over a noisy transcription)."},
     "grades": {"type": "object", "properties": {"H": {"type": "integer"}, "C": {"type": "integer"}, "M": {"type": "integer"}, "I": {"type": "integer"}},
@@ -198,14 +200,15 @@
     "provenance": {"type": "string", "enum": ["project", "contributed", "mixed"],
      "description": "Who produced the result. project = this project's model and operator (the default when omitted). contributed = an outside contributor produced it (a pull request, an issue, an email) and the project only checked and filed it. mixed = a contributor's result that the project then extended, or the reverse. The paper data (docs/_export_profiles.py) leaves out 'contributed' and flags 'mixed'."},
     "credits": {"type": "array",
-     "description": "Who contributed what to this target, besides the project's own work (outcome.contribution says what the project added). One item per person and role. 'who' is an id in contributors.json at the repository root. Roles: solution = solved or read a cipher already in the ledger; new cipher = brought an unsolved cipher into the ledger; new cipher with solution = brought it in with its solution; verification = checked a reading independently; key or decipherment used = their key, table, decipherment or edition was applied here; prior solution = solved it before this project, or independently and unpublished; key corrected = extended or corrected a key; transcription = supplied or corrected a transcription; identification = identified the sender, recipient, date or document; pointer = pointed to a source, key, crib or error that the work then used. Built by tools/backfill_credits.py for work before 13 Oct 2026; kept by hand from then on (the writeup and profile skills).",
+     "description": "Who contributed what to this target, besides the project's own work (outcome.contribution says what the project added). One item per person and role. 'who' is an id in contributors.json at the repository root. Roles: solution = solved or read a cipher already in the ledger; new cipher = brought an unsolved cipher into the ledger; new cipher with solution = brought it in with its solution; verification = checked a reading independently; key or decipherment used = their key, table, decipherment or edition was applied here; prior solution = solved it before this project, or independently and unpublished; key corrected = extended or corrected a key; transcription = supplied or corrected a transcription; identification = identified the sender, recipient, date or document; historical research = supplied historical interpretation used in the write-up; pointer = pointed to a source, key, crib or error that the work then used. Built by tools/backfill_credits.py for work before 13 Oct 2026; kept by hand from then on (the writeup and profile skills).",
      "items": {"type": "object", "required": ["who", "role"], "additionalProperties": false, "properties": {
       "who": {"type": "string", "description": "Id in contributors.json."},
-      "role": {"type": "string", "enum": ["solution", "new cipher", "new cipher with solution", "verification", "key or decipherment used", "prior solution", "key corrected", "transcription", "identification", "pointer"]},
+      "role": {"type": "string", "enum": ["solution", "new cipher", "new cipher with solution", "verification", "key or decipherment used", "prior solution", "key corrected", "transcription", "identification", "historical research", "pointer"]},
       "note": {"type": "string", "description": "What exactly, in a few words: 'GL.htm §2 key', 'Rommel 1846 key', 'PR #24'."},
       "date": {"type": "string", "description": "When: YYYY, YYYY-MM or YYYY-MM-DD."},
       "source": {"type": "string", "description": "A URL or citation for the contribution (a PR, an issue, a publication, an email)."},
-      "published": {"type": "boolean", "description": "False for a private or unpublished result (shown only as 'unpublished')."}}}},
+      "published": {"type": "boolean", "description": "False for a private or unpublished result (shown only as 'unpublished')."},
+      "covers": {"type": "string", "description": "The document this credit covers when it is not the whole target, in a few words ('the 13 Oct 1798 letter'); the page shows it after the role ('solution for the 13 Oct 1798 letter')."}}}},
     "human_check": {
           "type": "object",
           "required": ["date", "by", "passage", "result"],
@@ -216,6 +219,31 @@
             "passage": {"type": "string"},
             "result": {"type": "string", "enum": ["confirmed", "corrected", "disagreed"]},
             "note": {"type": "string"}
+          }
+        },
+        "sign_check": {
+          "type": "array",
+          "description": "Verification level 'AI decipherment, human-checked on a sample of signs' (method page, 18 Nov 2026). A person picked, blind, the shape they see for signs chosen by a rule written before the sheet: one boxed sign per question, options cut from the same document plus 'none / other shape', 'illegible' and 'not a sign', no gloss, reading, value or place shown, and known-answer controls mixed in. The signs are chosen because they are doubtful: a diagnostic, not a random sample. It checks sign shapes, not the key or the reading. It never changes class or state (class still follows the read bar); it may move read_share only where a blind human call on a glyph's shape removes a [?] mark, and then NOTES and the solution step give the read counts before and after (owner's rule, 25 Nov 2026). A sheet with fewer than 8 target signs does not get a sign_check record: it goes to NOTES and a solution step only. Not a human_check: a model may have built or scored the sheet, and model_roles says so. Minimum for the level: controls >= 2, all passed (an answer 'none / other' on a control is a failure); signs_checked >= 8 after removing answers a faulty thumbnail touched; the rule in NOTES dated before the answers.",
+          "items": {
+            "type": "object",
+            "required": ["date", "checker", "checker_kind", "model_roles", "signs_checked", "controls", "controls_passed", "rule"],
+            "properties": {
+              "date": {"type": "string", "description": "Date the answers were given."},
+              "checker": {"type": "string", "description": "The person who answered."},
+              "checker_kind": {"type": "string", "enum": ["project", "external"], "description": "project = a maintainer or a contributor of the reading; external = someone outside the project."},
+              "model_roles": {"type": "array", "items": {"type": "string", "enum": ["rule", "thumbnails", "sheet", "scoring", "remarks"]}, "description": "What a model did: wrote the selection rule, cut the thumbnails, built the sheet, scored the answers, interpreted free-text remarks. Empty when a person did all of it."},
+              "signs_checked": {"type": "integer", "minimum": 0, "description": "Target signs counted, controls not included, after removing answers a faulty thumbnail touched."},
+              "controls": {"type": "integer", "minimum": 0},
+              "controls_passed": {"type": "integer", "minimum": 0},
+              "as_transcribed": {"type": "integer", "minimum": 0, "description": "Signs the checker saw as transcribed."},
+              "corrected": {"type": "integer", "minimum": 0, "description": "Signs the answer corrected; the transcription or reading is recoded or marked."},
+              "unresolved": {"type": "integer", "minimum": 0, "description": "Answers 'none / other', 'illegible' or 'not a sign' that leave the sign open."},
+              "not_counted": {"type": "integer", "minimum": 0, "description": "Answers removed because a thumbnail was wrong."},
+              "rule": {"type": "string", "description": "Where the selection rule is written (NOTES section), with its date."},
+              "rule_hash": {"type": "string", "description": "SHA-256 of the rule, the targets and the controls, committed before the answers."},
+              "sheet_faults": {"type": "string", "description": "Every thumbnail or sheet error found afterwards."},
+              "note": {"type": "string"}
+            }
           }
         },
         "validation": {"type": "object", "required": ["date", "verdict"],
@@ -233,7 +261,7 @@
     "gaps": {"type": "array", "description": "For 'read in part': every unread piece and why it stays unread (mirrors NOTES.md '## Remaining gaps').",
      "items": {"type": "object", "required": ["item", "blocker"], "properties": {
       "item": {"type": "string"},
-      "blocker": {"type": "string", "enum": ["no-key-material", "too-short", "illegible", "needs-physical-access", "open-codes", "not-attempted"]},
+      "blocker": {"type": "string", "enum": ["no-key-material", "too-short", "illegible", "needs-physical-access", "open-codes", "workable", "not-attempted"]},
       "detail": {"type": "string"}}}},
     "texts": {"type": "array",
      "description": "Required for 'read', 'read in part', and 'already solved' with a reading method (George Lasry, 22 Oct 2026): the transcription and the decryption of every document, so the reading can be used and checked. Paths are relative to the target folder (http(s) URLs allowed, a local copy is better). The site renders them in a 'Full texts' section (docs/_texts.py).",
@@ -262,8 +290,8 @@
       "summary": {"type": "string", "description": "What the document says, in one to three sentences, with its historical context."},
       "read_share": {"type": "number", "minimum": 0, "maximum": 1, "description": "Share of the reading's cipher words read as sense: 1 - hole rate on research/reading_audit/v2_score.py (every [?word], supplied [word], unread sign and unvalued code a hole), counted over the cipher words only where the entry declares cipher_markup or clear_markup (16 Nov 2026). 0.95 or more for state 'read'."},
       "floor_used": {"type": "boolean", "description": "true when this entry is 'read' only by the short-text floor (README Conventions, 19 Nov 2026): fewer than 40 cipher words, at most 5% or 2 holes. Needs cipher_words and holes; the checker refuses a floor that does not hold. Say so in the entry's note as well."},
-      "cipher_words": {"type": "integer", "minimum": 1, "description": "The number of cipher words the read share is measured over (needed with floor_used)."},
-      "holes": {"type": "integer", "minimum": 0, "description": "The number of holes among those cipher words (every probable, inferred, supplied, grade-M word, unvalued code and supplied letter; needed with floor_used)."},
+      "cipher_words": {"type": "integer", "minimum": 1, "description": "The number of cipher words the read share is measured over (needed with floor_used, and on every counted text of the 'read in part, open avenues' tier)."},
+      "holes": {"type": "integer", "minimum": 0, "description": "The number of holes among those cipher words (every probable, inferred, supplied, grade-M word, unvalued code and supplied letter; needed with floor_used and in the open-avenues tier)."},
       "cipher_markup": {"enum": ["⟦⟧", "⟨⟩", "«»", "‹›", "<>", "{}", "**", "*", "CAPS", ">"], "description": "How the reading file marks the words written in cipher, when it holds clear text too (16 Nov 2026, README Conventions: the read share counts cipher words only). research/reading_audit/v10_relabel.py then counts only the words inside the mark, and the hole marks that touch them. '**' bold, '*' italics (also _x_ and ***x***), 'CAPS' runs of capitals, '>' the blockquoted lines. Use this or clear_markup, not both; a <!-- measure: cipher_markup=X --> line in the reading file overrides it. Undeclared, the whole body is measured and reported as 'not split'."},
       "clear_markup": {"enum": ["⟦⟧", "⟨⟩", "«»", "‹›", "<>", "{}", "**", "*", "CAPS", ">"], "description": "How the reading file marks its clear words, when it marks those instead of the cipher (e.g. ⟨ ⟩ or {braces} for clear): the marked words, and any hole or doubt inside them, are left out of the read share. '{}' never takes {?}, {+x} or {-x}."},
       "bracket_expansions": {"type": "boolean", "description": "true when square-bracketed letters inside a word in the reading file are abbreviations of the source expanded (Ip[sis], R[everendi]ssimam), not letters supplied where the cipher has nothing: they are then not holes. Leave it out when any in-word bracket supplies a letter (actu[al]), which stays a hole."},

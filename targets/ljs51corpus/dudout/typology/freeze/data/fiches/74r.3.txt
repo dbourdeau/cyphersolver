@@ -1,0 +1,22 @@
+# UNITÉ 74r.3
+
+## Record chains_all.json : 74r.3
+- style: "simple strokes: d-shape (= alif: ايا, بحرا, بلا, ويا, بدرا, محاق, بالسياقة, ان, تناهت, السياق, التراقي), ɗ (= ya), sin-like hook, Ш (= ra), waw-like loop (= dal), ε (= waw), triangle with a loop (= qaf), V, X on a bar, a flag-stroke, a pen-nib lozenge, an arrow; dividers a stroke with three dots above"
+- red_gloss: false
+- technique_note: "74r l.1-2 (with 73v l.13): the second piece, composed on the road to the Citadel and sent in haste with the first to the qadi Nasir al-Din ibn al-Shati [?], muwaqqi' al-dast al-sharif. 74v l.1: [?] الى البيت وقد كتب الثاني وهو ('... to the house, and he had written the second, and it is'). The solver's corrections, 74v l.4-5: ونبه ان السياق سقط منه الف وبلا محاق بغير فاصله وانه سهو ('he pointed out that in al-siyaq an alif had dropped, and that bila mihaq [was written] without a divider, and that it was a slip')."
+- notes: "74v l.2-3 answers 74r.3 (the second piece), and 74v l.6-7 answers 73v.8 (the first two verses): see chain 73v.8. Clean block; water stain only in the margin."
+- fit_check: "fits: 75 signs vs 76 letters; 18 groups vs 19 words. Group by group equal except: (1) بلا محاق is one group of 7 (no divider), exactly as the solver notes; (2) تصدق has 3 signs (the cipher seems to lack its first letter, or the first sign is a two-part one: the sign is smudged); (3) لجود is 4 signs, as written on 74v (the line reads بحرا لجود, not الجود). The solver's other note, an alif missing in السياق, is not visible in the groups: both السياق (6 signs, two alif-signs) and بالسياقة (8) are full length; the missing letter in the cipher is in the تصدق group instead (or the note refers to a letter the counts do not catch). The verse on 74v l.2 alone (35 letters, as the brief says) is only the first hemistich; with its second hemistich on l.3 it answers this chain completely."
+- answered: "yes"
+- plaintext.text: "ايا بحرا لجود بلا مغيض ويا بدرا تضي بلا محاق / تصدق بالسياقة ان نفسي تناهت في السياق لها التراقي"
+
+## Ligne keys_eye/REPORT.md
+| 74r.3 | 76 | 76 | 76 | 19 | 3 | 100.0% / 100.0% (73 occ.) | n/a | consistent: each repeated shape takes one letter. |
+
+## keys_eye/74r.3.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 76
+- letters: 76
+- measures: {"signs_total": 76, "letters_total": 76, "aligned_pairs": 76, "shapes": 19, "singleton_shapes": 3, "repeated_occurrences": 73, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "consistent: each repeated shape takes one letter."
+- notes: "Two line ends checked: مغيض continues across ll.3–4. The third group on l.7 is التراقي; the short intervening group is dal-like stroke, spurred slash, loop-staff = الي. The cipher gives يجود, يضي and الي where the record gives لجود, تضي and لها."
+- fit_against_record_wording: {"record_letters": 76, "aligned_pairs": 76, "notes": "The recorded wording requires the loop-staff for ل and ت instead of its recurring ي, and maps the three signs of الي to ل ه ا."}

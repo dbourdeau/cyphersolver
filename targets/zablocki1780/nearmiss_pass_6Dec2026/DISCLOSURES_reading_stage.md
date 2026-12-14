@@ -1,0 +1,7 @@
+# Zablocki 1792 reading stage: disclosures (main chat, 6 Dec 2026)
+- Readers shared /tmp as scratch. Batch 3's reader first used /tmp/rd and saw batch 8's R43-R47 files there (says it read none). Batch 8's reader first used /tmp/rd, saw a script from another reader referring to R13 (a batch-3 label), read only a few lines of code, then moved to /tmp/rd_b8. No reader reports opening another batch's readings. Disclose with the result.
+- No reader ran the project lint (none in pack); lint v1.1 + measure_1792.py are run by the scorer afterwards as declared (amendment 2).
+- Readers used decode line labels L01.. (no page labels in decodes).
+- Decoys so far: batch3 R13, batch6 R34, batch7 R38, batch8 R45 all judged "not French" by their readers.
+- Batch 2 decoy R09: reader judged "not French" but left complete key words unbracketed, so its own tally is 550 read of 1,204 (46%). The declared C5 test (decoy >= 0.50 on the counter) is decided by measure_1792.py, not the reader's tally; watch it closely. Batch 2's reader also used /tmp/rd (shared scratch) and deleted its helper.
+- Batch 4 decoy R20: reader judged "not French" but left whole-word values unbracketed: 472 words, 256 holes (reader tally 46% read). C5 decided by measure_1792.py. Batch 4 helper scripts in /home/claude/rtools/ (outside the pack). R20's reader also named 2717 as Kollontaj from general knowledge (candidate only, gap table).

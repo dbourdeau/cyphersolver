@@ -1,0 +1,22 @@
+# UNITÉ 41r.3
+
+## Record chains_all.json : 41r.3
+- style: "cursive letter-like signs: ta-hook with tail (mim), r-hook (nun), H, comb (sin/shin shapes), angle '<', small ring, triangle-with-crossbar (inverted, 8-like), ayn-like 3, l-curve, open box, spiral loop, d/9-loop, dash, '=' bar, U with cross; dividers a dotted stem"
+- red_gloss: false
+- technique_note: "41r l.1-2 (intro): وكتب له ايضا من نظمه وتعمد ان جعل في اول الشطر / خمس لفظات ثنائية لعسر حله وليس فيها حرف مكرر = 'he also wrote to him, of his own verse, and deliberately put at the start of the hemistich five two-letter words, to make it hard to solve, with no repeated letter in them'. After it l.9: فحله مع صعوبته وغرابته وهو. l.12-13 and 41v l.1-2: the compiler and Shihab al-Din marvelled how he solved the five words; the master said he had once composed two verses all of two-letter words and sent them, but they were lost."
+- notes: "Last cipher line (l.8) holds a single sign and a divider. Worm hole at the right edge by l.3. The segmenter counts l.6 as 15 (dividers' stems)."
+- fit_check: "fits exactly: 60 signs by eye = 60 letters. 18 word groups vs 17 words: the cipher divides خديه as خد|يه, so the hemistich opens with five two-letter groups (من صب في خد يه), which is the 'five two-letter words' of the intro; with that split every group equals its word length (2,2,2,2,2,4,5,2,4,4 / 3,3,5,5,5,2,4,4). The group for من is the same two signs all three times. The page-pass draft's ثابتة in l.2 is ثنائية on the master."
+- answered: "yes"
+- plaintext.text: "من صب في خديه دمعة فانها من قلبه تقطر / لان سحب العين سيارة لكنها من حمرة تمطر"
+
+## Ligne keys_eye/REPORT.md
+| 41r.3 | 60 | 60 | 60 | 20 | 4 | 100.0% / 100.0% (56 occ.) | n/a | consistent; the cipher divides خد / يه; ي two shapes; needs بحره for the record's حمرة |
+
+## keys_eye/41r.3.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 60
+- letters: 60
+- measures: {"signs_total": 60, "letters_total": 60, "words": 18, "groups": 18, "aligned_pairs": 60, "surplus_signs": 0, "dropped_letters": 0, "shapes": 20, "singleton_shapes": 4, "singletons": ["S20", "S3", "S7", "S9"], "repeated_occurrences": 56, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ي": ["S6", "S9"]}}
+- verdict: "consistent: 60 signs = 60 letters, 18 groups (the cipher divides خد|يه, the 'five two-letter words' of the intro); one letter per shape over all 56 repeated occurrences (100% / 100%); ي has two shapes: ring x3, short ل-hook in يه). Needs بحره for the record's حمرة: the 4-sign group is ш (ب, as in صب, قلبه, سحب), dash (ح, as in سحب), ٩ (ر), ∀ (ه); with حمرة the fit falls (fit_against_record_wording)."
+- notes: ["Counts by eye 11, 13, 11, 13, 11, 1 = 60, as the record; 18 groups.", "لكنها من بحره تمطر ('but it rains from his sea'): the page's word after من has no م loop and fits بحره (ـحره after a tooth); the cipher spells ب ح ر ه with signs used for those letters elsewhere.", "Look-alike pairs: the ي of يه (short ل-hook) and the ل sign (long ے on a stem) are drawn differently but are close; if they were one shape it would write ي once and ل four times. The خ sign (lying ع-head) differs from the alif sign (upright ٤).", "The five two-letter words (من صب في خد يه) have no repeated letter in the cipher either: 10 different signs."]
+- fit_against_record_wording: {"signs_total": 60, "letters_total": 60, "words": 18, "groups": 18, "aligned_pairs": 60, "surplus_signs": 0, "dropped_letters": 0, "shapes": 20, "singleton_shapes": 4, "singletons": ["S20", "S3", "S7", "S9"], "repeated_occurrences": 56, "consistency_letter": 0.964, "consistency_skeleton": 0.964, "letters_with_two_or_more_shapes": {"ي": ["S6", "S9"]}}

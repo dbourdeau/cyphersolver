@@ -1,0 +1,52 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "villafranca1837 (cat. 2422) H1: VILLAVICENCIO 12x27 Vigenere on untouched img_20.jpg L01-L06 (142 tokens, ph0=11 locked from img_19 L14-L15)",
+ "measured_at": "2026-12-10T12:07:37Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "cc3709e7dbcc0a721c0af991be33050e660bda21a670b3367683814a6844e806",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "771411faf657127c8d527b41be1b43217ea625d150417f882c2f798929c54ec0",
+  "key_v1.tsv": "287913adca2d3b08f236f4533ea25e631846a5b66a3af88b57b024d61f6a8734",
+  "holdout_v1.txt": "e09bd0842b257ab5a2a4d86d993a8b827581f3c6ca1f354c8995a2055e2c977b",
+  "lexicon_es_v1.txt": "669fd25b7ba42abfd863e0c424f935c6e6ddd7d4d86ea07cca90ca0c11f8dd5a"
+ },
+ "git": {
+  "manifest_commit": "22d73943685b94e6fec33b8a034254462b2a2675",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-10T12:07:36Z"
+  },
+  "head_at_measure": "22d73943685b94e6fec33b8a034254462b2a2675"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.15.2",
+ "metric": "lex",
+ "groups": 142,
+ "coverage": 1.0,
+ "score": 0.4507,
+ "controls": {
+  "n": 200,
+  "seed": 18370821,
+  "best": 0.2394,
+  "p95": 0.1549,
+  "mean": 0.0826,
+  "sd": 0.0441,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 8.34,
+ "criterion": {
+  "threshold": 0.45,
+  "margin": 0.25,
+  "bar": 0.4894
+ },
+ "verdict": "NOT VALIDATED"
+}

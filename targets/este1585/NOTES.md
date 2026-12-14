@@ -1,6 +1,6 @@
-# este1585: five cipher passages in Cardinal Luigi d'Este's cipher, 1584-85 (BnF Cinq Cents de Colbert 338, pp. 513, 517-518 and 523; BnF fr. 16041 f. 271; catalogue 1572)
+# este1585: seven cipher passages in Cardinal Luigi d'Este's cipher, 1584-85 (BnF Cinq Cents de Colbert 338, pp. 513, 517-518 and 523; BnF fr. 16041 ff. 271, 272 r and 272 v; catalogue 1572)
 
-Status: in progress (the gaps can still be worked: a contemporary clear copy of the whole letter pp. 517-518 stands on p. 515 (found at the integration check of PR #557, 14 Nov 2026) and can settle its probable and unresolved words; the probable words of p. 523 could be settled by a palaeographer; a blind shape sheet, second reader on shapes only, settled the doubtful signs of pp. 518 and 513 on 14 Nov 2026). All five passages read in part (README read bar applied strictly: sure words only; probable, restored and unresolved words are holes): **p. 517 203/231 = 87.9%** (201/231 = 87.0% at the check of 13 Nov; the two 'Espagne' words count as sure since y is attested, see the integration check of PR #557), **p. 523 146/200 = 73.0%**; pp. 518 and 513: **p. 518 87/108 = 80.6%**, **p. 513 39/47 = 83.0%**; BnF fr. 16041 f. 271: **136/160 = 85.0%**. Key: Satoshi Tomokiyo's table; K-C02 passed its pre-registered held-out test on p. 517 (M5 0.509 against 0.067, bar 0.45), K-C01 was partial on p. 523 (M5 0.457 against 0.078, bar 0.60), K-C03.1 passed on fr. 16041 f. 271 by 0.001 (M5 0.451 against 0.077, bar 0.45). The frozen files of these tests are not in the repository: the order of events is by the contributor's record.
+Status: in progress (the gaps can still be worked: a contemporary clear copy of the whole letter pp. 517-518 stands on p. 515 (found at the integration check of PR #557, 14 Nov 2026) and can settle its probable and unresolved words; the probable words of p. 523 could be settled by a palaeographer; a blind shape sheet, second reader on shapes only, settled the doubtful signs of pp. 518 and 513 on 14 Nov 2026). All seven passages read in part (README read bar applied strictly: sure words only; probable, restored and unresolved words are holes): **p. 517 203/231 = 87.9%** (201/231 = 87.0% at the check of 13 Nov; the two 'Espagne' words count as sure since y is attested, see the integration check of PR #557), **p. 523 146/200 = 73.0%**; pp. 518 and 513: **p. 518 87/108 = 80.6%**, **p. 513 39/47 = 83.0%**; BnF fr. 16041 f. 271: **136/160 = 85.0%**, f. 272 r **125/179 = 69.8%**, f. 272 v **79/120 = 65.8%** (PR #767). Key: Satoshi Tomokiyo's table; K-C02 passed its pre-registered held-out test on p. 517 (M5 0.509 against 0.067, bar 0.45), K-C01 was partial on p. 523 (M5 0.457 against 0.078, bar 0.60), K-C03.1 passed on fr. 16041 f. 271 by 0.001 (M5 0.451 against 0.077, bar 0.45), K-C04 was partial on f. 272 r (M5 0.414 against 0.097), K-C05 failed on f. 272 v by 0.004 (M5 0.391 against 0.095). The frozen files of the tests up to f. 271 are not in the repository: their order of events is by the contributor's record; those of K-C04 and K-C05 are (dudout/kc04-frozen/, kc05-frozen/).
 
 Contributor's status line (Brice Dudout, counting certain + probable words): **p. 517 read** (Brice Dudout, 13 Nov 2026; 223 of 231 words = 96.5%; key K-C02 validated by one pre-registered held-out measurement, M5 0.509 against 0.067). **p. 523 read in part** (5 Nov 2026; 177 of 200 words = 88.5%; key K-C01, partial by our protocol, M5 0.457 against 0.078). **p. 518** (end of the p. 517 letter, 13 Nov 2026): 103 of 108 words = 95.4% (after a blind shape sheet, 14 Nov 2026), so the **letter pp. 517-518 is read (326 of 339 words = 96.2%)**. **p. 513** (cipher block of a letter of 2 January 1585, 13 Nov 2026): 43 of 47 words = 91.5%, read in part; its margin carries a contemporary decipherment, which agrees with our reading. **BnF fr. 16041 f. 271 read** (14 Nov 2026; 152 of 160 words = 95.0%; key K-C03.1 validated by one pre-registered held-out measurement, M5 0.451 against 0.077).
 
@@ -81,10 +81,12 @@ be told, and that no one learn the news came from him, since it reaches him thro
 - p. 523: 31 probable words - blocker: not-attempted; as for p. 517.
 - p. 518: 16 probable, 1 restored and 4 unresolved words (L3, L8, L11, L16 end) - blocker: not-attempted; they rest on the new shapes of p. 518, whose values are probable only (`key-p518-513.tsv`), but the clear copy on p. 515 gives the text: "suivant" for `suldant`, "fermer" before "mes letres", "m'a donné de tant plus grand suspect" for `docue de tant`, "en tel pays" at the end, "[Sa] Saincteté" as restored (spot checks at integration, not a word-by-word comparison).
 - p. 513: 4 probable and 4 unresolved words (Espagne for y now sure), mostly the first words of the cipher block (end of L7, start of L8; first sign cut at the margin) - blocker: open-codes.
-- fr. 16041 f. 271: 16 probable, 3 restored and 5 unresolved words (line 1, the start of the page continuing f. 271 r, and two line ends; "d'Espagne" now sure) - blocker: not-attempted (the start of the letter on f. 271 r is not transcribed); ff. 271 r and 272-273 of the same letter (cipher, partly glossed between the lines) are not transcribed.
+- fr. 16041 f. 271: 16 probable, 3 restored and 5 unresolved words (line 1, the start of the page continuing f. 271 r, and two line ends; "d'Espagne" now sure) - blocker: not-attempted (the start of the letter on f. 271 r is not transcribed); ff. 271 r and 273 r of the same letter are not transcribed (f. 272 r and v are, since PR #767).
 - The frozen files of the three tests (PREREG-KC02 with the hashed key file and the frozen block bab39c61...; PREREG-KC03 and the K-C03 key b734cb37...; PREREG-KC03b, AVENANT-1, K-C03.1 eddc33b7..., the frozen f. 271 block 1bd8bb77... and the tool mlex2.py) - blocker: not-attempted; still not in the repository after PR #557: the committed `key-p517.tsv` quotes the frozen hash aa7d73db in its own header and hashes to 98ef85f6, and `key-f16041-271.tsv` and `transcription-f16041-271.txt` carry headers and do not hash to the stated values, so they are copies, not the hashed files; the contributor can send them.
+- f. 272 r: the interlinear marks (above lines 6-10, 12, 13, 15 and 20) are not transcribed, and it is not known whether they are contemporary - blocker: not-attempted (no transcription made; the dating of the hand and ink was not attempted either, and we cannot judge it from the Gallica image); see "Interlinear marks of f. 272 r" below. Accepted as a recorded gap at the integration of PR #767 (decision by Daniel Bourdeau, 2 Dec 2026): the Gallica image is public, so it is not an outside blocker; the transcription is asked for as follow-up work.
+- f. 272 r and f. 272 v: the four g8 words of the shape sheet (maniere, frere, repos, "et" L23) - blocker: open-codes; the checker matched neither candidate shape.
 
-Not gaps of this reading: the other letters of entry 1572 (pp. 433, 459, 491, 503, 511 ff.). They are other documents of the volume, not transcribed in this round (no reserve with a literal gloss is left in this volume to test a new key); this target is Colbert 338 pp. 513, 517-518 and 523 and fr. 16041 f. 271 only. The many other cipher letters of fr. 16041 (ff. 269-280) and fr. 16042 (1585-86) are not gaps of this reading either.
+Not gaps of this reading: the other letters of entry 1572 (pp. 433, 459, 491, 503, 511 ff.). They are other documents of the volume, not transcribed in this round (no reserve with a literal gloss is left in this volume to test a new key); this target is Colbert 338 pp. 513, 517-518 and 523 and fr. 16041 ff. 271, 272 r and 272 v only. The many other cipher letters of fr. 16041 (ff. 269-280) and fr. 16042 (1585-86) are not gaps of this reading either.
 
 ## Escalation
 
@@ -211,6 +213,40 @@ Done on the files as submitted (three commits rebased on our integration of PR #
 - **Second reader.** The blind shape sheet of 14 Nov 2026 was answered by Brice Dudout, the contributor himself, a person, from shape thumbnails with no values and two controls; it is a second human look at three signs, not an independent palaeographer.
 - **Prior art and duplicates.** fr. 16041 is not in `catalogue.json` or `research/leads.json` except as the source of Tomokiyo's table in the vetting of entry 1572; f. 271 is in no other target. It shares the key, so it stays in this target (one key, one entry). Colbert 338 pp. 513 and 518 belong to entry 1572.
 
+## BnF fr. 16041 f. 272 r: the next page of the f. 271 letter, a held-out test of K-C04 (17 Nov 2026)
+
+- f. 272 r (view 552; source gallica.bnf.fr / BnF, not reproduced) continues f. 271 v: a whole page in cipher, 24 lines, 752 signs, with the same word separators.
+  Never transcribed or decoded before; prior art checked first (no other target, PR or issue on fr. 16041 f. 272; Tomokiyo cites ff. 259 and 264 only).
+- Key K-C04 (K-C03.1 + g8 = m and new3 = u, learned on f. 271 after its test) was pre-registered against this page and measured once:
+  **M5 0.414 vs 0.097 (gap 0.317): partial** (bar 0.45 / +0.30; the stricter bar asked for in the brief, 0.85 of the lexical ceiling, was not met either:
+  R = 0.65). Two blind transcription passes by AI sub-agents, 92 differences settled by written rules before decoding (validation.txt section 6).
+- Read **in part** (`reading-f16041-272r.md`, `translation-f16041-272r.md`): 179 words, **125 certain = 69.8% strict** after the blind shape check of 18 Nov 2026 (114 = 63.7% before), 33 probable, 21 unresolved
+  (certain + probable 88.3%). After the test the reading found g8 = e on this page (not m) and several = transcribed for // (t): these are reading
+  values only, and every word that needs one is counted probable.
+- Content: the writer fears his words will be "thrown to the wind" with a man "so cold"; the King of Spain, beyond his eighty galleys, wants two hundred
+  and has ordered work "at Naples, Sicily" and wherever timber is to be had; Cardinal Madruzzo ("Madrusi"), brother of the Emperor's ambassador, asked about
+  "the marriage of him and the daughter of Spain", had word that the business... (continues on f. 272 v). The match is most likely Savoy's with the
+  Infanta Catalina Micaela (married March 1585): an inference, not on the page.
+- Blind shape check (18 Nov 2026): Brice Dudout answered a sheet of 25 boxed signs (4 controls on sure words, all as expected); // (t) and
+  o-with-stem (l) confirmed in 11 words of f. 272 r and 6 of f. 272 v, now certain; the small looped sign (g8) in maniere, repos, frere and "et" (L23)
+  matched neither candidate shape for him, so those words stay probable (`reading-f16041-272r.md`, `reading-f16041-272v.md`).
+- Open: f. 271 r and f. 273 r of the same letter (images at full resolution on the contributor's disk, not transcribed). f. 272 v: see below.
+
+## BnF fr. 16041 f. 272 v: key K-C05 tested once on a new page, failed by 0.004 (17 Nov 2026, evening)
+
+- K-C05 = K-C04 + five values learned on f. 272 r after its test (g8 = e, new4 = l, new6 = u, ß = x, sdot = m; counts in validation.txt section 7),
+  frozen and pre-registered with the same metric and bars as section 6 before f. 272 v (view 553) was transcribed. f. 272 v was never transcribed
+  before, here or by anyone else in this repository; f. 273 r (mostly clear) was kept aside.
+- Interlinear glosses masked on every image used; two blind transcription passes (AI sub-agents), 60 differences settled by a third blind AI sub-agent
+  with written shape rules; 522 signs frozen before decoding. One measurement: **M5 0.391 vs 0.095 for the best control, gap 0.296: FAILED**
+  (bar 0.45 / +0.30 missed by 0.004 on the gap; R = 0.62 against 0.85). The key still ranks first of 201; the page decodes into French that reads in places.
+- Read **in part** (`reading-f16041-272v.md`, `translation-f16041-272v.md`): 120 words, **79 certain = 65.8% strict** after the blind shape check of 18 Nov 2026 (73 = 60.8% before), 13 probable, 1 restored,
+  27 unresolved (certain + probable 76.7%). After the test the reading found new3 = o here and, again, o transcribed for o-with-stem in about ten words.
+- Content: the business (the marriage of f. 272 r) "was cooling off"; asked whether the King had asked to be vicar of the Empire ("vicaire de l'Empire"),
+  he answered that he knew nothing, that it looked to the Emperor alone, but that the Electors would have to be dealt with, and that it could never succeed.
+  Which king is meant is not on the page.
+- Frozen files of this test (pre-registration in French, key, block, script, measurement, hashes) are in `kc05-frozen/`.
+
 ## Credits
 
 - `tomokiyo`: key or decipherment used (the table; we do not claim the key).
@@ -219,4 +255,38 @@ Done on the files as submitted (three commits rebased on our integration of PR #
 
 ## Files
 
-`transcription.txt`, `decryption.txt`, `key.tsv`, `validation.txt`, `reading.md`, `translation.md`, `profile.json`; for p. 517: `transcription-p517.txt`, `decryption-p517.txt`, `key-p517.tsv`, `reading-p517.md`, `translation-p517.md`; for pp. 518 and 513: `transcription-p518.txt`, `decryption-p518.txt`, `reading-p518.md`, `translation-p518.md`, `transcription-p513.txt`, `decryption-p513.txt`, `reading-p513.md`, `translation-p513.md`, `key-p518-513.tsv` (probable values); for fr. 16041 f. 271: `transcription-f16041-271.txt`, `decryption-f16041-271.txt`, `key-f16041-271.tsv` (K-C03.1), `reading-f16041-271.md`, `translation-f16041-271.md`.
+`transcription.txt`, `decryption.txt`, `key.tsv`, `validation.txt`, `reading.md`, `translation.md`, `profile.json`; for p. 517: `transcription-p517.txt`, `decryption-p517.txt`, `key-p517.tsv`, `reading-p517.md`, `translation-p517.md`; for pp. 518 and 513: `transcription-p518.txt`, `decryption-p518.txt`, `reading-p518.md`, `translation-p518.md`, `transcription-p513.txt`, `decryption-p513.txt`, `reading-p513.md`, `translation-p513.md`, `key-p518-513.tsv` (probable values); for fr. 16041 f. 271: `transcription-f16041-271.txt`, `decryption-f16041-271.txt`, `key-f16041-271.tsv` (K-C03.1), `reading-f16041-271.md`, `translation-f16041-271.md`; for fr. 16041 f. 272 r: `transcription-f16041-272r.txt`, `decryption-f16041-272r.txt`, `key-f16041-272r.tsv` (K-C04), `reading-f16041-272r.md`, `translation-f16041-272r.md`; for fr. 16041 f. 272 v: `transcription-f16041-272v.txt`, `decryption-f16041-272v.txt`, `key-f16041-272v.tsv` (K-C05), `reading-f16041-272v.md`, `translation-f16041-272v.md`, `kc05-frozen/`.
+
+
+## Review limits for f. 272
+
+The bare words promoted after the shape sheet can differ from the frozen decoder output: eleven on f. 272r and six on f. 272v. The reading files list those decisions. The frozen transcriptions and decodes still represent the materials used for the measurements.
+
+For f. 272v the interlinear notes were masked on every image used, and their text was not read. For f. 272r see "Interlinear marks of f. 272 r" below. Added on 2 Dec 2026 in `dudout/` (README there):
+- `tools_metric.py`, the loader that `mlex2.py` imports. With it, both frozen measures rerun to the same figures: K-C04 0.414 against 0.097, K-C05 0.391 against 0.095.
+- `kc04-frozen/`, the frozen files of the K-C04 test on f. 272r: the pre-registration, the key, both blind passes, the arbitration, the block, the output and the tools. They check against the `SHA256SUMS` of the time.
+- `shape-sheet-1711/`: the shape sheet with its images removed, its answer key, the exported answers with their hashes, and our application note.
+The order of events still rests on our record: local hashes, no external timestamp.
+
+## Interlinear marks of f. 272 r
+
+- The marks were not masked for the K-C04 transcription. The line crops were cut from the full image (`kc04-frozen/tools/cropm.py`), so both blind passes saw them.
+- Neither pass read them:
+  - Pass B's header says that small "9"s, dots and letters above the signs are interlinear writing, to be ignored. The exception is an o topped by a small 9, read as the cipher sign dl.
+  - Pass A ignored the "interlinear letters". Its notes name only an interlinear "t" above a sign in L09 and a cross, perhaps a "+", at the top of L24.
+  - The arbitration rule for L09 calls the cross above a "marque interlinéaire".
+- No text of a mark was read or used before the measure. The agent who wrote the pre-registration had seen the page only at 900 px.
+- The shape sheet masked the notes nearest its targets: above "oultre" (L10-11), below "frere" (L19-20) and above "tel" (L09). One target, "qu'il" (L12), was set aside because a stem and a note overlap there.
+- **Not done:** the pre-registration says the notes would be transcribed after the cipher was frozen. That was not done for f. 272 r. For f. 271 v, the notes were transcribed after its freeze.
+- **Not known:** whether the marks are contemporary. Some may be letters written by a decipherer, as on f. 271 v, and others may be checking marks. We have not examined the hand or the ink, and we do not claim either way.
+- A transcription now would be informative only, because the page was used for the K-C04 measure.
+
+## Integration check (2 Dec 2026, PR #767)
+
+By Claude (AI agent) for Daniel Bourdeau; decisions by Daniel Bourdeau, 2 Dec 2026.
+
+- **Files checked, not rerun.** `dudout/kc04-frozen/SHA256SUMS`: 14/14 (13 directly; pass A is listed under an absolute path on the contributor's disk and its committed copy hashes to the listed `195f1adf...`; the file is the frozen record and is left as it is). `kc05-frozen/SHA256SUMS`: 6/6. The shape-sheet answers (sha256 `3cfa97b9...`, sha1 `8d352502...`) and answer key (`dbdc4f57...`) hash as stated in `dudout/README.md`; no hash was posted before 2 Dec, so the order answers-then-key rests on the contributor's record. `kc04-frozen/tools/mlex2.py` is identical to `kc05-frozen/mlex2.py`. The reruns of both M5 measures with `tools_metric.py` (0.414 against 0.097, 0.391 against 0.095) are the contributor's: the contributor's scripts were not run here. Our own M5 of 17-18 Nov gave 0.414/0.08 and 0.382/0.084, the same verdicts.
+- **Reading reviews.** f. 272 r and f. 272 v were read as sentences by the reviewer against their translations and graded B (coherent but raw, many marked holes; strict 125/179 = 69.8% and 79/120 = 65.8%, read in part). The Codex grades of 29 Nov, run for the contributor, are kept as author notes in `profile.json`, not as the reading review (decision by Daniel Bourdeau, 2 Dec 2026). The transcriptions were not compared with the images.
+- **Interlinear marks of f. 272 r** stay a recorded gap, `blocker: not-attempted` (decision by Daniel Bourdeau, 2 Dec 2026): they are not part of the counted cipher text and K-C04 was frozen before the blind passes, so they could not have entered the measured key; they matter only if they prove to be a contemporary decipherment, a second witness. Their transcription is asked for as follow-up work.
+- Class unchanged: all seven passages read in part.
+- Page: `docs/este1585.html` updated 2 Dec 2026 for f. 272 r and v (seven passages); claims review by a separate reader owed.

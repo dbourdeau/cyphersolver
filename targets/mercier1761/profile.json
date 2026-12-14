@@ -282,6 +282,12 @@
       ],
       "what": "Brice Dudout (his session, 29 Oct 2026) transcribed the d'Ennery key independently from both ANOM C8 A 67 f. 178 tables (images 0282 and 0280) and found 8 values in key1765_ennery.tsv to correct, each confirmed in the enciphering table: 413 leur,s; 535 ba; 89 xu; 235 ol; 349 i; 679 e; 652 préten; 786 Larcher. Agreement with our table 770/800 identical (98.75%). Corrections applied to the TSV; not yet re-run through the reading, and not checked here against image 0280.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "control",
+      "what": "Key replay added (replay.py, docs/_replay.py): key1761.tsv applied to transcription.txt (apply_key.py's rule, one value per group, '?' groups open), against decipherment.txt as one run (its line breaks do not follow the cipher lines); clear text left out on both sides, since decipherment.txt shortens the long clear passages. 356 of 384 words are the key's output (92.7%). The 28 differences were all unmarked before: doubled consonants the cipher writes once (mi[ll]e, parei[l]le, bari[l]s), endings supplied (baril[s], lation[s], moin[s], ri[en]), letters corrected (puissen[t], te[z], aupr[è]s for the key's aupris, [t]rois for rrois, à [de]mi for a a mi) and letters the reading leaves out (farin[e] for the key's farines). 22 brackets added to decipherment.txt, three existing ones moved to cover the difference (el[le] to [elle], t[r]ois to [t]rois, que[nce?] to con[séquence?]), with a header note; no word of the reading changed. Now every difference is marked (replay: reproduces). reading.txt, the prose version, is not bracketed.",
+      "result": "worked"
     }
   ],
   "outcome": {

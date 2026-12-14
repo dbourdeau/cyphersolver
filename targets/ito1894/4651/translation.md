@@ -1,0 +1,1 @@
+Three days before your departure I handed the draft imperial ordinance on civil-administration expenses to Adjutant Manabe. He passed it to the Army Ministry, which is to submit it. We too have been waiting for it to go before the emperor. Please press the ministry at once. To make sure, I shall send word to Manabe as well.

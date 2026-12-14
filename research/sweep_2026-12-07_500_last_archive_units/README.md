@@ -1,0 +1,11 @@
+# Final 22 archival cipher targets
+
+The records in candidates.json identify six individual cipher documents and sixteen bounded archival groups. The manuscripts require scan requests. A group counts once until the cipher passages and possible duplicates can be distinguished by date, address, serial and text.
+
+The French diplomatic archive identifies five distinct calendar-year holdings in the Tunis Residency's miscellaneous cipher series. The separate clear-telegram series is a comparator. The Swedish finding aid assigns Thyrén's partially ciphered diary notes to one consecutive group. The Portuguese index entry for 1947 gives a distinct storage reference. Request the matching call number from the archive. The 1942 and 1943–44 Portuguese listings remain on hold pending comparison with published wartime correspondence and wider series.
+
+The Brazilian institute explicitly describes four cipher telegrams in separately dated Wanderley Pinho files. The descriptions give subjects or summaries for some items. The archive copies are needed to establish the text and whether a reading survives. The August 24 item DL1503.103 remains on hold pending direct comparison with the same-day DL1503.104. The item filed with a translation, DL1532.061, is excluded.
+
+For Romania, keep only the specific cipher documents or subgroups stated in the exact inventory entries. The 1935 national police subgroup excludes the potentially parallel November 7 circular. The 1922 Hunedoara royal-visit file is held because published context includes a matching plaintext excerpt. Identical listings for the 1939 Iași regional correspondence and exact Brașov items filed with decipherments were also excluded. The Lower Danube residency group and the Southern Moldova January 1933 letter remain possible follow-ups pending comparison with known regional material or parallel files. No source media were retained.
+
+[Exact French listing](https://archivesdiplomatiques.diplomatie.gouv.fr/media/05392b66-6ad4-4d25-9bb7-8ccd580ccf5d.pdf#page=12), [Lund diary finding aid](https://www.alvin-portal.org/alvin/attachment/document/alvin-record%3A61490/ATTACHMENT-0002.pdf#page=21), and [published Hunedoara comparison](https://www.replicahd.ro/regalitatea-romaniei-prezente-in-judetul-hunedoara-iii-4-mai-1922-regele-ferdinand-cel-loial-in-valea-plangerii/)

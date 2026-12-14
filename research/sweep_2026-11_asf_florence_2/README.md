@@ -67,8 +67,11 @@ filed decipherment (the chancery's usual practice: a clear slip with no salutati
 - **2325 (Nucci)**: one more bare Nucci letter, 404 A cc. 893-894 (to Cristiano Pagni, Venice 14 Oct 1551): about nine lines of figures
   at the head of c. 893r, rest clear (inventory vol. V p. 36, notes 59-60). PAD unit 995, ids 545618-545621.
 - **2330 (427 cc. 48, 237)**: inventory vol. VI p. 127 puts c. 48 ("Biglietto in cifra") after c. 47, Bartolomeo Spatafora de Moncata to
-  Pero Gelido, "di casa", 2 Jun 1554 (clear), with note 8 "Testo in cifra probabilmente si riferisce alla carta precedente": a likely
-  sender/recipient for c. 48. cc. 236 and 238 are unrelated clear letters; no decipherment beside c. 237.
+  Pero Gelido, "di casa", 2 Jun 1554 (clear). This note first gave c. 48 a note 8, "Testo in cifra probabilmente si riferisce alla
+  carta precedente", as a likely sender/recipient. Correction (Jason Alan Merchant, issue #1650, 10 Dec 2026; his report, the PDF was
+  not re-opened): that note is note 8 of filza 426, c. 122 (vol. VI p. 123); in filza 427 note 8 belongs to c. 47 and reads only "Con
+  annotazione sull'indirizzo" (p. 134), and c. 48 has no note. So the inventory does not tie c. 48 to Pero Gelido. The lead's vetting
+  (6 Nov 2026) also has "427 c. 48 and c. 237 have no note". cc. 48r and 237r decode in the Babbi figure cipher: targets/babbi1555/lead2330. cc. 236 and 238 are unrelated clear letters; no decipherment beside c. 237.
 - **2329 (399 cc. 639-644)**: c. 643 (pencil "V.o di Pavia (?)", "Cifra n. 58") is continuous figures without separators; the
   bishop of Pavia's 1548-49 cipher (row above) joins groups with "+". So either a different system or a different key period;
   the bishop attribution is not confirmed by the hand of the figures. c. 639 begins mid-sentence on the French and Siena (no salutation),

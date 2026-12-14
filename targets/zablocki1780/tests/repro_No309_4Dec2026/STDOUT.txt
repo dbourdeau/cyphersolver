@@ -1,0 +1,18 @@
+controls for No309: A7 100, A14a 5000 per seed
+  A7 100 key shuffles done
+  A14a key shuffles seed 20261112 done
+  A14a ciphertext shuffles seed 20261112 done
+  A14a key shuffles seed 7 done
+  A14a ciphertext shuffles seed 7 done
+scorer A report: No309   (key key/v6_4/key_v6_4.tsv; cipher tests/test_v6_4/in/cipher_No309.txt; clear tests/test_v6_4/in/clear_No309.txt)
+groups: 699 scored, 54 stops/marks counted only {'3378': 35, '3381': 8, '3380': 7, '3371': 2, '3374': 1, '3375': 1}; unsure 36; wavy 0; A11 cut leaves out 3 at the end
+
+R (A5c hit rate, S+P, strict, per despatch, never pooled): 547 / 699 = 78.2%   65% line: MET
+K (A7): S+P precision, short values out = 0.9049; A7 shuffle max = 0.1273 -> KEY CARRIES OVER
+
+stream      class line                fb  wavy  short   |   all   val  hits mchars |    prec    gcov hitrate    ccov
+full        SP    strict              no  in    with    |   699   589   547   1728 |   92.9%   84.3%   78.2%   58.7%
+
+real	2m45.799s
+user	2m41.162s
+sys	0m0.053s

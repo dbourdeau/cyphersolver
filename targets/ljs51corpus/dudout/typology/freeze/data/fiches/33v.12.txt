@@ -1,0 +1,22 @@
+# UNITÉ 33v.12
+
+## Record chains_all.json : 33v.12
+- style: "numeral-like hooks: 'sw' hook (like 9 on a stem, very frequent), m-comb, lh loop, 2, 4, small ring, kaf/'<', ta, 8-loop, crossed H; dotted stem dividers"
+- red_gloss: false
+- technique_note: "33v l.9: wa-katabtuha wa-jawabaha = 'and I wrote it (the riddle) and its answer' (this block is the answer, in cipher); 34r l.2-3: wa-katabtu hadha l-jawab mutabiqan li-ma kuntu takhayyaltu min ... ba'd taghyir wa-lam yakun lahu haqiqa fa-hallahu wa-huwa = 'I wrote this answer matching what I had imagined, (with) some change, and it had no reality; he solved it, and it is'; 34r l.6: wa-khtara bi-'unf 'iwad takhannuf wa-'ashiq hal huwa sala wa-'unf huwa ... = 'and he chose bi-unf instead of takhannuf ...' (note on variant words, read only in part)"
+- notes: "The small '2' at the right start of 34r l.1 is counted as a sign (the same 2-shape occurs inside the block); if it is a page mark the count is 50, an exact fit. 34r l.6 is the compiler's note on variant readings, not part of this cipher text."
+- fit_check: "fits: 51 signs by eye vs 50 letters; 14 dividers (about 14-15 groups) vs 14 words. Segmenter 54: one divider split into stroke and dots on 34r l.1, one dot box counted, and the line-end mark at the margin."
+- answered: "yes"
+- plaintext.text: "من ذا يلوم كيما اذا سلا او تخنف / ارقى السلالم اهوى فما عساي اصنف"
+
+## Ligne keys_eye/REPORT.md
+| 33v.12 | 51 | 51 | 51 | 17 | 8 | 97.7% / 100.0% (43 occ.) | n/a | consistent; السلاليم (record السلالم); the 2 on 34r l.1 is a sign |
+
+## keys_eye/33v.12.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 51
+- letters: 51
+- measures: {"signs_total": 51, "letters_total": 51, "words": 14, "groups": 13, "aligned_pairs": 51, "surplus_signs": 0, "dropped_letters": 0, "shapes": 17, "singleton_shapes": 8, "singletons": ["S10", "S12", "S13", "S15", "S16", "S17", "S8", "S9"], "repeated_occurrences": 43, "consistency_letter": 0.977, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"س": ["S9", "S14"]}}
+- verdict: "key consistent: 51 signs = 51 letters with السلاليم as enciphered, 42/43 repeated occurrences (97.7%; skeleton 100%): the m-sign is ي six times and ت once (تخنف), one skeleton; س has two shapes."
+- notes: ["Text as enciphered: من ذا يلوم كيما اذا سلا او تخنف / ارقى السلاليم اهوى فما عساي اصنف. The rhyme-less middle word is eight signs ا ل س ل ا ل ي م (the ي sign as in يلوم, كيما, ارقى, اهوى, عساي): السلاليم, not the record's السلالم. The fifth sign stands at the inner margin of 33v l.13, half under the gutter stain (l13edge.png).", "The small 2 at the right start of 34r l.1 is a sign (ل of السلاليم), not a page mark. Against the record's wording: 51 signs vs 50 letters.", "Counts by eye: 15, 18, 18 = 51 (record by eye 51). 12 of the 13 word ends inside the text have a divider (none between اذا and سلا, at the 33v l.12-13 join)."]
+- fit_against_record_wording: {"signs_total": 51, "letters_total": 50, "words": 14, "groups": 13, "aligned_pairs": 50, "surplus_signs": 1, "dropped_letters": 0, "shapes": 17, "singleton_shapes": 8, "singletons": ["S10", "S12", "S13", "S15", "S16", "S17", "S8", "S9"], "repeated_occurrences": 42, "consistency_letter": 0.976, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"س": ["S9", "S14"]}}

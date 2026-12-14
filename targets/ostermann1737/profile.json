@@ -1,0 +1,355 @@
+{
+ "schema_version": 1,
+ "target": "ostermann1737",
+ "title": "A. I. Ostermann in the Empress's name to I. P. Kalushkin, Russian resident in Persia, 17 April 1737 (O.S.), GAAO Astrakhan f. 394 op. 1 dop. d. 11 l. 21 (catalogue 1247): key recovered from the ciphertext alone, twenty cipher lines read in part (contributed by Malcolm McBratney with Claude)",
+ "documents": [
+  {
+   "id": "l21",
+   "read": "read",
+   "shelfmark": "GKUAO GAAO (State Archive of Astrakhan Oblast), f. 394, op. 1 dop., d. 11, l. 21; image from Wikimedia Commons, File:Шифрованное письмо вице-канцлера Остермана резиденту в Персии Калушкину, 1737.jpg",
+   "date": "17 April 1737 (O.S.; 28 April N.S.), as given on the Commons file page",
+   "year": 1737,
+   "country": "Russia",
+   "language": "Russian (Collegium of Foreign Affairs, pre-reform spelling)",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No key, decipherment, interlinear or printed reading found (PRIOR_ART.md). The clear opening of the leaf is the rescript itself, not a decipherment. Not checked: the Astrakhan archive's exhibition caption, Soboleva at page level, AVPRI f. 77."
+   },
+   "length": {
+    "tokens": 787,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_l21.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Wikimedia Commons thumbnail through thumb.php, 713x1020, md5 992c3531700364eeca36943e86b9d1a1 (FETCH_LOG.txt); 5x crops of each line",
+    "corrections": 0,
+    "image_quality": "fair",
+    "notes": "Length: _check_profile.py --measure transcription_l21.txt --drop-first gives 896 whitespace tokens = 787 sign tokens + 101 group gaps (|) + 1 illegible sign [...] + 7 tokens of clear text and marks in braces; 787 counted here (33 labels; SIGNS.md sums to 787). Of the 787, 17 are the divider S26 (12) and the flourish S33 (5), leaving 770 letter signs (shuffle_out.txt, judge/judge.tsv). One reader (Claude Fable 5.2), one pass, from a re-encoded thumbnail one pixel short of the original; doubtful distinctions W/U, V/b, 8/y, x/X, D/A, p/n, q/Y (SIGNS.md). Frozen with the split before any solving (FREEZE_TX.txt). Not checked by a person."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One-to-one substitution of 31 signs for Russian letters; the signs are Cyrillic letters, digits and marks with other values (В = к, ш = о, 8 = и, 2 = с ...). One sign (S28, a large У) is the ligature ѿ = 'от'. A slanted stroke (S26) divides and a flourish (S33) ends lines; neither is a letter. The key does not tell ѣ from е or і from и.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 33,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "partial",
+  "doubled_letters": "written twice",
+  "notes": "33 sign labels (SIGNS.md): 31 letter signs (S29 ф and S32 щ have one training use each), the ligature S28 (от, 2 uses), the divider S26 and the flourish S33 (KEY.tsv). Gaps between groups were transcribed; they mostly fall at words, but prepositions are joined to the next word and words break at line ends. No alphabetical order was seen in the table [derived from KEY.tsv]."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "where": "Prizmic, M. V. (2026), An independent solution of Vice-Chancellor A. I. Ostermann's cipher rescript to I. P. Kalushkin, 17 April 1737, Zenodo working paper v1, published 14 Nov 2026, https://doi.org/10.5281/zenodo.24234135 (key and all 144 cipher words from the public web image; AI-assisted). Ten days before this project's reading (key frozen 24 Nov 2026 10:55Z); not found by the 24 Nov search (Zenodo not searched), not used; found 27 Nov 2026. Earlier searches, 24 Nov: none found in Cyphersolver issues, PRs and repository, DECODE public search (gate record), the Commons file page, web searches in Russian and English, before and after the decode (PRIOR_ART.md). SPbII RAN f. 178 op. 3 lists 1739 rescripts to Kalushkin with 'Шифр и дешифрант' (other documents, unpublished, key unknown). A contemporary decipherment is reported in the file: Prizmic's paper (section 'Prior decipherment') quotes the Astrakhan archive's 2017 online exhibition describing d. 11 as 'Шифрованное письмо с расшифровкой', a cipher letter with its decipherment; not seen by Prizmic or by this project. Not checked: the exhibition caption itself (unreachable), Soboleva at page level, AVPRI f. 77, HathiTrust and Google Books full text.",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Malcolm McBratney directed the work and set its rules (prior art first, transcription and key frozen before one decode, held-out lines, a separate strict judge, first pass as the figure of record, shuffle controls). Claude sessions did the transcription, key recovery, decode, judging, reading and translation. No reading by a person without AI.",
+  "tools": [
+   "scripts/rulm.py: own Russian 5-gram character model from 160 ru.wikisource pages of 1700-1749 documents (lmsrc/)",
+   "scripts/solve.py: simulated annealing over one-to-one keys",
+   "decode_once.py (one decode)",
+   "shuffle.py: 5,000 shuffled keys at two seeds",
+   "judge/count.py (re-adds the judge's scores)"
+  ],
+  "models": [
+   "Claude Fable 5.2 (Anthropic): the solver session (transcription, key recovery, decode, controls) [stated by the contributor]",
+   "Claude Opus 5.5 (Anthropic): the strict judge, and the session that assembled this folder, reading.md and translation.md"
+  ],
+  "first_date": "2026-11-24",
+  "last_date": "2026-11-24"
+ },
+ "solution": [
+  {
+   "date": "2026-11-24",
+   "kind": "literature search",
+   "what": "Prior art before transcription: Cyphersolver issues, PRs and repository, DECODE (gate record), the Commons file page, web searches in Russian and English, the SPbII RAN f. 178 op. 3 finding aid (PRIOR_ART.md). No key, decipherment or reading of this leaf found.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-24",
+   "kind": "access",
+   "what": "Commons original: HTTP 429 four times; 500px thumb: 429; archive.astrobl.ru PNG and exhibition page and the Wayback copy: proxy tunnel closed. Working image: thumb.php rendering 713x1020, md5 992c3531... (FETCH_LOG.txt).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-24",
+   "kind": "transcription",
+   "what": "20 cipher lines transcribed by sign shape from 5x line crops, blind to any key: 787 sign tokens, 33 labels, 1 illegible sign. Frozen at 10:46 UTC with the split training = lines 1-16, held-out = lines 17-20 (FREEZE_TX.txt).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-24",
+   "kind": "statistics",
+   "technique": [
+    "frequency analysis"
+   ],
+   "what": "Lines 1-16, 637 signs: IC 0.0552, top sign S03 14.4%; fits one-to-one substitution on Russian (SOLVE_LOG 0).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-24",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Hand guess: the free-standing group S03 S06 S16 as 'отъ' or 'онъ'; not pursued (it is 'онъ') (SOLVE_LOG 1).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-24",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Annealing on lines 1-16, own 5-gram model with spaces, S26 and S33 as dividers, 30,000 steps, 8 seeds on the corpus at 143 pages: 8 of 8 the same key; 6 of 6 at 160 pages; the same key with a 4-gram model without spaces, 4 seeds (SOLVE_LOG 2-4).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-24",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference",
+    "manual reconstruction"
+   ],
+   "what": "The one hand edit: S28 (2 uses, both in training lines) changed from the solver's ѣ to the ligature ѿ = 'от', from 'онъ _ себя' and '_править' (SOLVE_LOG 5, KEY.tsv note).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-24",
+   "kind": "reading",
+   "what": "Key frozen at 10:55 UTC (FREEZE_KEY.txt), then one decode of all 20 lines, held-out lines 17-20 included, no emendation (decode_once.py, DECODE.txt).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-24",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "5,000 shuffled keys at seeds 20261112 and 7: 0 of 5,000 reach the real key on the whole text (z 16.6, 16.9), held-out lines 17-20 (z 13.5, 13.8) and training lines 1-16 (z 16.9, 17.2) (shuffle_out.txt).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-24",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Separate strict judge (Claude Opus 5.5), given only the brief and the decode, scored each letter S/E/N: training lines 1-16 613/622 = 98.6%, held-out lines 17-20 147/148 = 99.3%, all 760/770 = 98.7% (S 760, E 10, N 0); every line at or above 94.3% (judge/judge.tsv).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-24",
+   "kind": "literature search",
+   "what": "After the decode, two plaintext phrases searched on the web ('Калушкину' 1737 'Абдул Баки'; 'бденно смотреть и прилежно разведывать'): no hit (PRIOR_ART.md 7).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-24",
+   "kind": "reading",
+   "what": "reading.md and translation.md made from the decode, nothing emended: 152 words, 9 one-letter slip words marked (?) and 3 words with a supplied letter, all counted as holes; read share 140/152 = 0.921 (149/152 = 0.980 if the slips were counted as read).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-24",
+   "kind": "verification",
+   "what": "docs/_validate.py not run to a result: lang/ has no Russian model. The solver's own model (scripts/rulm.py) is outside lang/ and was not added to the registry.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-11-24",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Check by the project (PR #935), by a model session for the maintainers, not a person (NOTES, 'Check by the project (PR #935, 24 Nov 2026)'). A decoder written here from KEY.tsv gives DECODE.txt and judge/decode.txt on 20 of 20 lines (787 sign tokens = 770 letter signs + 17 marks; 33 labels); the judge figures re-add (613/622, 147/148, 760/770); reading.md recounts at 140 of 152 words (0.921) and spells the decode exactly once the supplied letters are taken out; read as sentences, coherent chancery Russian to line 20 (the reading_review is the project's, replacing the contributor's own session's). FREEZE_TX, FREEZE_KEY, 25 of 25 committed manifest hashes and both RFC 3161 tokens verify; FREEZE_KEY.txt lists the hash of DECODE.txt, so the order of events rests on the contributor's record. Commons thumbnail compared at four places (lines 1, 2, 3, 17): agree; 20 cipher lines on the leaf. At two o-for-e places (lines 2 and 3) the thumbnail shows three minims, as transcribed. The marks above lines 8 and 15 look like the signs S17 (л) and S08 (т), which would give писал and разведыват[ь]; a model's reading, transcription unchanged. The Commons original is 714 x 1021, no better than the thumbnail; the archive's PNG has a Wayback copy (2 Aug 2021) that could not be downloaded. Not checked: the 7 doubts and the blot sign by sign, the shuffle control, the freeze times.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "literature search",
+   "what": "outcome.first_break set from true to false: a reading was published before ours (Prizmic, Zenodo 10.5281/zenodo.24234135, 14 Nov 2026; recorded in conditions.prior_solution and NOTES). Per the schema, false = an independent re-solution, left out of first-break lists. The field had been left at true when the prior solution was added.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "literature search",
+   "technique": [
+    "other"
+   ],
+   "what": "Integration of PR #1013 (AI agent, for the maintainers): the Zenodo find recorded as a credit, prizmic with role 'prior solution' (doi 10.5281/zenodo.24234135, 14 Nov 2026), and the decipherment of the archive file that Prizmic's paper reports from the 2017 GAAO exhibition ('Шифрованное письмо с расшифровкой') added to conditions.prior_solution and to the NOTES gaps. Not seen: the exhibition caption itself and the decipherment in d. 11. The 'not yet compared' paragraph in NOTES and PRIOR_ART.md cut, superseded by the 27 Nov key comparison.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-28",
+   "kind": "verification",
+   "what": "Blind human shape check (28 Nov 2026, Brice Dudout, plate with 3 controls, all passed): the six о-for-е slips are е on the page (Commons image 714x1021, signs 10-15 px). Reading not changed here; frozen decode not re-run.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "transcription",
+   "what": "Decision by Daniel Bourdeau, 1 Dec 2026 (issue #1061), applied by Claude (AI agent) for him: of the six о-for-е places judged е by Brice Dudout's blind human shape check (28 Nov 2026), only the four the project's check had not contested are taken as transcription errors (S03 -> S04): случае l.6, имеешъ l.6 and l.13, персицкои l.7, in a correction layer transcription_corrections_2026-12-01.tsv over the frozen TRANSCRIPTION.tsv; подтворждаютца l.2 and порсицкимъ l.3 stay doubts (a clear three-minim sign seen there on the same image, check of PR #935). reading.md updated; recount with v10_relabel.measure_text 144/152 = 0.947 (was 140/152 = 0.921), under the 95% bar: class read in part unchanged. DECODE.txt and the judge not re-run.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "transcription",
+   "what": "Better image: the Astrakhan archive's own PNG of l. 21 (archive.astrobl.ru .../300-let/f-394-op-1-dop-d-11-l-21.png) fetched through its Wayback copy of 2 Aug 2021 in a Chrome tab (the sandbox's curl to both hosts was reset): 798 x 1200 px, lossless PNG, 1,360,238 bytes, sha256 ec57c80508574ed4b587489259e2e6cefc8ee22de5784896342e8ca928711eb2. About 1.12 x the width of the Commons thumbnail read in the first pass; not committed (hashed in the browser).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "transcription",
+   "what": "Declared second pass, not blind, by Claude Opus 5.5 on the archive PNG (second_pass_2026-12-04/): five sign changes in a layer over the frozen TRANSCRIPTION.tsv and the 1 Dec layer, frozen before the decode (FREEZE_SECONDPASS.txt, clock 2026-12-03T14:28:56Z; decode freeze 14:30:55Z; md5/sha256 lists, no external time-stamp token; the files name the pass 4 Dec 2026, discrepancy with the clock unresolved): l.5 S16 S16? -> one S16 (которыхъ); l.8 the mark above the line read as S17 = л (писал); l.15 S16 -> S18 (two legs, not three) and the mark above the line read as S08 = т (разведыват, ь unwritten after a raised letter); l.16 the blot read as a heavily inked S08 = т (происходитъ). Not changed: the о/е signs of l.2 and l.3 (not settled on this image), сосланось and констянтинополя (the clerk's н and я are clear on the page). Decoded with the frozen KEY.tsv (DECODE_secondpass.txt, 772 letter signs) and recounted with v10_relabel.measure_text: 148 of 152 words = 0.974 (second pass; the first pass of record stays 144/152 = 0.947 unless the maintainers accept this one).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "what": "Maintainer review (round 5) of the declared second pass (PR #1221): decode_secondpass.py re-run reproduces DECODE_secondpass.txt; freeze hashes match; v10_relabel on reading_secondpass.md gives 152 words, 4 doubtful, 0.974. The five changes are sign re-reads on a better image with shape evidence, no new key value and no supplied letter, frozen before the decode; two had support beforehand (PR #935 check, Prizmic's разведывать). Accepted as the figure of record: 148/152 = 0.974, class read in part -> read. Image not re-checked here (web.archive.org refused from the sandbox).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "verification",
+   "what": "Write-up pass by Claude (AI agent): the four first-pass doubts the second pass did not re-examine (S06? l.4, S02? l.6, S04? l.14, S01? l.20) looked at on the Commons thumbnail enlarged x5, each read as the key has it (shape calls at 10 to 15 px, no person); replay.py written and run: the frozen key on the transcription with both layers reproduces reading_secondpass.md at 772 of 772 sign units; statistical validation recorded as not applicable (lang/ has no Russian model). No change to the reading, the key or the counts.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-03",
+   "verdict": "not applicable",
+   "notes": "lang/ has no Russian model, so the repository's statistical validation cannot run; the held-out test (lines 17-20, 147 of 148 letters) and the shuffle control (0 of 5,000) are in the solution steps; validation.tsv is ready for a run once a Russian model exists"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The key was recovered from cipher lines 1-16 alone by annealing with a Russian 5-gram model (the same key in every seed), with one hand edit from two training contexts (S28 = 'от'), frozen, and then decoded the held-out lines 17-20 to Russian on the first pass (147 of 148 letters). No crib or outside plaintext was used.",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "catalogue correction"
+  ],
+  "fraction_read": 0.974,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "second_pass_2026-12-04/reading_secondpass.md, counted with research/reading_audit/v10_relabel.measure_text: 148 of 152 words read as sense on the declared second pass of 4 Dec 2026 (PR #1221, archive PNG), accepted as the figure of record at the maintainer review of 3 Dec 2026; holes: 2 о/е signs not settled on the image (подтворждаютца, порсицкимъ) and 2 clerk's slips (сосланось, констянтинополя). Before: 144/152 (0.947) from 1 Dec 2026, 140/152 (0.921) before that. Strict judge by letters: 760/770 = 0.987 on the frozen first-pass decode (judge/judge.tsv), not re-run.",
+  "verification": [
+   "none"
+  ],
+  "first_break": false,
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "mcbratney",
+    "role": "solution",
+    "note": "catalogue 1247: key recovered from cipher lines 1-16, frozen, one decode, strict judge and shuffle controls, with Claude (Anthropic: Fable 5.2 solver, Opus 5.5 judge and assembly)",
+    "date": "2026-11-24"
+   },
+   {
+    "who": "mcbratney",
+    "role": "transcription",
+    "note": "l. 21, 20 cipher lines, from the Wikimedia Commons image, with Claude (Anthropic)",
+    "date": "2026-11-24"
+   },
+   {
+    "who": "prizmic",
+    "role": "prior solution",
+    "note": "independent earlier solution: key and reading of all 144 cipher words of l. 21 from the public web image, AI-assisted (Claude); Zenodo working paper v1",
+    "date": "2026-11-14",
+    "source": "https://doi.org/10.5281/zenodo.24234135"
+   },
+   {
+    "who": "mcbratney",
+    "role": "transcription",
+    "note": "declared second pass on the Astrakhan archive's PNG of l. 21 (five sign calls, not blind), with Claude (Anthropic); accepted as the figure of record at the 3 Dec 2026 review",
+    "date": "2026-12-03",
+    "source": "PR #1221"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "The о/е signs of подтворждаютца (l.2) and порсицкимъ (l.3)",
+    "blocker": "illegible",
+    "detail": "not settled on the archive's 798 x 1200 PNG (second pass, 4 Dec 2026); a full-resolution scan from GAAO would settle them; held as holes"
+   },
+   {
+    "item": "Clerk's slips сосланось (l.13, н for л) and констянтинополя (l.17, я for а)",
+    "blocker": "illegible",
+    "detail": "clear on the PNG, so the clerk's own slips; held as holes, nothing left to settle"
+   },
+   {
+    "item": "The text continues after line 20 ('тебе всячески ...') on a leaf that was not imaged",
+    "blocker": "needs-physical-access",
+    "detail": "only l. 21 is on Commons; GAAO f. 394 op. 1 dop. d. 11 holds the next leaf"
+   },
+   {
+    "item": "Weak key values: S29 ф and S32 щ (one training use each); S28 ligature от (two uses, set by hand)",
+    "blocker": "too-short",
+    "detail": "S32 also gives щ in held-out 'обраще|ния'; S29 occurs once"
+   },
+   {
+    "item": "Prior-art gaps: the Astrakhan archive's exhibition caption; Soboleva at page level; AVPRI f. 77 (the Collegium's clear draft); the 1739 rescripts with 'дешифрант' in SPbII RAN f. 178 op. 3",
+    "blocker": "needs-physical-access",
+    "detail": "the exhibition page was unreachable from the sandbox; the rest is in print or in archives not online"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "l21",
+    "label": "l. 21, cipher lines 1-20",
+    "transcription": [
+     "transcription_l21.txt",
+     "TRANSCRIPTION.tsv",
+     "transcription_corrections_2026-12-01.tsv",
+     "second_pass_2026-12-04/transcription_corrections_2026-12-04_secondpass.tsv"
+    ],
+    "decryption": "second_pass_2026-12-04/DECODE_secondpass.txt",
+    "reading": "second_pass_2026-12-04/reading_secondpass.md",
+    "translation": "translation.md",
+    "language": "ru",
+    "state": "read",
+    "read_share": 0.974,
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5); a separate session from the reader; PR #1221 integrated through PR #1225",
+     "reader_kind": "model",
+     "date": "2026-12-03",
+     "note": "Read reading_secondpass.md as sentences: one continuous passage of chancery Russian (former decrees stand; conference protocols sent; the vice-chancellor's letter to the Shah to be forwarded; Kalushkin to watch the Shah and the Turks and Abdul Baki Khan's return from Constantinople), coherent from end to end, breaking off at line 20 on the unimaged leaf. 152 words, 148 sure (0.974): the second pass gives писал (l.8) and разведыват (l.15), which the sense wants, and которыхъ and происходитъ. Doubtful: the four holes (подтворждаютца and порсицкимъ, о/е sign not settled; сосланось and констянтинополя, clerk's slips) and the five second-pass shape calls, not checked by a person. Grade B, not A: no period clear or decipherment to read against (one is reported in the file but not seen)."
+    },
+    "summary": "The rescript tells Kalushkin that nothing new is resolved and the former decrees stand; it sends the protocols of the conferences held with the Persian ambassador; since the ambassador asked the vice-chancellor to write to the Shah himself, the vice-chancellor has done so by the Empress's order, and Kalushkin is to forward that letter fittingly, and to watch what passes between the Shah and the Turks and how the Shah's ambassador Abdul Baki Khan has come back from Constantinople, a Turkish ambassador having gone to the Shah with him; the leaf breaks off on what he is to do about that Turkish ambassador."
+   }
+  ],
+  "key_file": "KEY.tsv",
+  "notes": "Held-out design: lines 17-20 (148 of 770 letters) were not used to recover the key; they had been seen as images during transcription (one leaf only), but no decode of them existed before the key freeze. Transcription by one model reader in one pass from a thumbnail; no person has checked it. Verification is recorded as none: the repository's statistical validation (docs/_validate.py) could not run, as lang/ has no Russian model (validation.tsv is prepared for it). The shuffle control (0 of 5,000 at two seeds, own model) and the strict judge (a model session) are in the solution steps, not counted as verification here."
+ }
+}

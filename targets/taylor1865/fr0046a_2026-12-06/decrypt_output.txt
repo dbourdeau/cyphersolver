@@ -1,0 +1,36 @@
+1. Decryption
+  1   0 QBQ      COM      one
+  2   3 SW       ER       of
+  3   5 XAV      ETR      the
+  4   8 BSUBVG   IBUTIO   trains
+  5  14 BWH      NCO      out
+  6  17 M        M        a
+  7  18 GRVEFIE  ERETRIB  carload
+  8  25 IY       UT       of
+  9  27 XFVXOFI  IONCOME  private
+ 10  34 WVXZOIN  RETRIBU  freight
+ 11  41 YWF      TIO      for
+ 12  44 ZT       NC       mr
+ 13  46 UASUQTE  OMERETR  goodman
+ 14  53 JBFXA    IBUTI    bales
+ 15  58 CS       ON       of
+ 16  60 ECFXFR   COMERE   cotton
+ 17  66 YFZ      TRI      for
+ 18  69 UBX      BUT      the
+ 19  72 ZOVN     IONC     rail
+ 20  76 FAEU     OMER     road
+ 21  80 GHDXBHR  ETRIBUT  company
+
+2. Phase check
+   JBFXA reads 'bales' only at key index 8; group 5 starts at index 14;
+   so groups 5-13 hold 9 letters (mod 15); proposed: 39
+
+3. Against the blind readers (B1, B2, V, H; first readings and alternatives, groups 5-13)
+   32 of 39 proposed letters were recorded by at least one reader; not recorded:
+   - group 5, letter 2: W (readers: N/J/I/H)
+   - group 7, letter 6: I (readers: D/C/G/F/T/L)
+   - group 8, letter 1: I (readers: D/C/G/L)
+   - group 10, letter 1: W (readers: N/F/H)
+   - group 11, letter 2: W (readers: N/H)
+   - group 12, letter 2: T (readers: I/F/J)
+   - group 13, letter 6: T (readers: I/J/F)

@@ -1,0 +1,22 @@
+# UNITÉ 73r.5
+
+## Record chains_all.json : 73r.5
+- style: "invented letter-like glyphs, clean and evenly spaced: triangle with a bar (the most frequent sign, = alif at the start of al-'ayn, andi, wa-adhka, wa-a'baqa), caret/Lambda, sin-like hook, b-like, H, T, double-bar, a square comb, hooks like mim/lam; dividers a stroke with three dots above"
+- red_gloss: false
+- technique_note: "intro l.4: ولعمري انه هو كذلك ثم كتبت له عظم الله شانه من نظمي ('... then I wrote for him, may God make his rank great, [verse] of my own composition'); after the block l.11: فحله وضبعه [?] الشيخ شهاب الدين المترجم ولم يصل الي وهو ('the shaykh Shihab al-Din al-Mutarjim solved it ... and [the solution] did not reach me; and it is'). Above, l.1 (closing the previous item): فحللتها سريعا مع صعوبتها غير الغين فانه تعسر والثا ('I solved it quickly despite its difficulty, except the ghayn, which was hard, and the tha'), about the chain from f. 72v."
+- notes: "Clean block, no damage to the cipher. A paper crack runs through l.12-13 of the plaintext (العين and the third word of l.13). The first word of the plaintext area of l.2-3 (غيث جود ...) answers the chain from f. 72v, not this one."
+- fit_check: "fits: 82 signs vs 81 letters; 23 groups vs 22 words. Group by group the cipher matches the verse exactly from بذله to the end (4,5,4,4,4,2,3,2,5,4,4,2,4,5,4,2,4,5,6). Differences, recorded as the cipher's form: (1) ماله is written as two groups ما | له (2+2); (2) the first group has 3 signs for في (2 letters): an extra letter (e.g. وفي/ففي) or a two-part sign; (3) the crack word is 2+4 signs (مو + رياض). The triangle sign stands where alif is in العين, اندى, واذكى, واعبقا."
+- answered: "yes"
+- plaintext.text: "في ماله عز بذله العين حاجب فباب نداه لا يرى قط مغلقا / حياض سماح مو رياض [?] فضايل فلله ما اندى واذكى واعبقا"
+
+## Ligne keys_eye/REPORT.md
+| 73r.5 | 82 | 82 | 82 | 23 | 7 | 98.7% / 98.7% (75 occ.) | n/a | partly consistent: one shape has ن three times and ز once in عز. The other repeated shapes take one letter. |
+
+## keys_eye/73r.5.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 82
+- letters: 82
+- measures: {"signs_total": 82, "letters_total": 82, "aligned_pairs": 82, "shapes": 23, "singleton_shapes": 7, "repeated_occurrences": 75, "consistency_letter": 0.9866666666666667, "consistency_skeleton": 0.9866666666666667, "letters_with_two_or_more_shapes": {"م": ["S4", "S21"]}}
+- verdict: "partly consistent: one shape has ن three times and ز once in عز. The other repeated shapes take one letter."
+- notes: "Read on six native strips; the separately divided opening reads فتي | ما | له. The two-sign group after سماح ends in the basal-loop curve of ع, giving مع, followed by رياض over the line end. The fork with a basal loop on l.5 was compared enlarged with its twin on l.6. Both forms appear identical."
+- fit_against_record_wording: {"record_letters": 81, "aligned_pairs": 81, "notes": "The opening group has a middle sign absent from في in the record. The record’s مو assigns و to the sign used for ع in عز and واعبقا."}

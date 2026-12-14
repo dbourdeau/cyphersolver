@@ -1,0 +1,426 @@
+{
+  "dictionary": {
+    "edition": "Robert Slater, Telegraphic Code, 1890 American Code Company printing",
+    "catalogue": "https://www.loc.gov/item/24016418/",
+    "coordinate_ocr": "https://archive.org/download/slaterroberttele00unse/slaterroberttele00unse_djvu.xml",
+    "rows_indexed": 23779,
+    "rows_printed": 25000,
+    "method": "Use dictionary scan pages 22–271. Assign each page its expected hundred numbers from the printed running numbers. For each 50-word column, associate OCR words with explicitly recognized numbers by vertical midpoint. For missing numbers interpolate their row positions between the column sequences and mark matching words as inferred. Unavailable rows are left missing."
+  },
+  "rule": "For each exact indexed token, subtract the candidate offset and wrap in the 1–25000 range. The manuscripts mix clear and coded words, so mechanically resolved candidates are alternatives and are not a continuous plaintext. A missing word, a row inferred by OCR, or a plausible sequence remains subject to source verification.",
+  "controls": {
+    "apologue:and": [
+      [
+        1222,
+        1022,
+        200,
+        34,
+        32,
+        "printed",
+        "printed"
+      ]
+    ],
+    "churchyard:charter": [
+      [
+        4176,
+        3976,
+        200,
+        63,
+        61,
+        "printed",
+        "printed"
+      ]
+    ],
+    "pomegranate:plan": [
+      [
+        16892,
+        16692,
+        200,
+        190,
+        188,
+        "printed",
+        "printed"
+      ]
+    ],
+    "symbol:suit": [
+      [
+        22083,
+        21883,
+        200,
+        242,
+        240,
+        "printed",
+        "printed"
+      ]
+    ],
+    "department:defend": [
+      [
+        6541,
+        6341,
+        200,
+        87,
+        85,
+        "printed",
+        "printed"
+      ]
+    ],
+    "conclusible:company": [
+      [
+        4931,
+        4731,
+        200,
+        71,
+        69,
+        "printed",
+        "printed"
+      ]
+    ],
+    "tripped:to": [
+      [
+        22684,
+        22484,
+        200,
+        248,
+        246,
+        "printed",
+        "printed"
+      ]
+    ],
+    "amazement:agreement": [
+      [
+        894,
+        694,
+        200,
+        30,
+        28,
+        "printed",
+        "printed"
+      ]
+    ],
+    "obviously:northern": [
+      [
+        15396,
+        15196,
+        200,
+        175,
+        173,
+        "printed",
+        "printed"
+      ]
+    ],
+    "parsley:pacific": [
+      [
+        16006,
+        15806,
+        200,
+        182,
+        180,
+        "printed",
+        "printed"
+      ]
+    ],
+    "huffish:he": [
+      [
+        11011,
+        10611,
+        400,
+        132,
+        128,
+        "row",
+        "row"
+      ]
+    ],
+    "centenarian:can": [
+      [
+        3830,
+        3430,
+        400,
+        60,
+        56,
+        "printed",
+        "printed"
+      ]
+    ],
+    "eldest:do": [
+      [
+        7745,
+        7345,
+        400,
+        99,
+        95,
+        "printed",
+        "printed"
+      ]
+    ],
+    "gallery:for": [
+      [
+        9730,
+        9330,
+        400,
+        119,
+        115,
+        "printed",
+        "printed"
+      ]
+    ],
+    "grey:go": [
+      [
+        10258,
+        10058,
+        200,
+        124,
+        122,
+        "printed",
+        "printed"
+      ]
+    ],
+    "armament:appearance": [
+      [
+        1450,
+        1250,
+        200,
+        36,
+        34,
+        "printed",
+        "printed"
+      ]
+    ],
+    "unaspiring:treating": [
+      [
+        22839,
+        22639,
+        200,
+        250,
+        248,
+        "printed",
+        "printed"
+      ]
+    ],
+    "metal:matter": [
+      [
+        14212,
+        14012,
+        200,
+        164,
+        162,
+        "printed",
+        "printed"
+      ]
+    ],
+    "trowel:too": [
+      [
+        22704,
+        22504,
+        200,
+        249,
+        247,
+        "printed",
+        "printed"
+      ]
+    ],
+    "logwood:lightly": [
+      [
+        13498,
+        13298,
+        200,
+        156,
+        154,
+        "printed",
+        "printed"
+      ]
+    ],
+    "daguerreotype:court": [
+      [
+        6107,
+        5707,
+        400,
+        83,
+        79,
+        "printed",
+        "printed"
+      ]
+    ],
+    "thinking:supreme": [
+      [
+        22353,
+        21953,
+        400,
+        245,
+        241,
+        "printed",
+        "printed"
+      ]
+    ],
+    "visible:united": [
+      [
+        23431,
+        23031,
+        400,
+        256,
+        252,
+        "printed",
+        "printed"
+      ]
+    ],
+    "surfeit:states": [
+      [
+        21960,
+        21560,
+        400,
+        241,
+        237,
+        "printed",
+        "row"
+      ]
+    ],
+    "lapsable:judgment": [
+      [
+        12941,
+        12541,
+        400,
+        151,
+        147,
+        "printed",
+        "printed"
+      ]
+    ],
+    "assist:appeal": [
+      [
+        1644,
+        1244,
+        400,
+        38,
+        34,
+        "printed",
+        "printed"
+      ]
+    ],
+    "newly:my": [
+      [
+        15086,
+        14886,
+        200,
+        172,
+        170,
+        "printed",
+        "printed"
+      ]
+    ],
+    "warranty:view": [
+      [
+        23588,
+        23388,
+        200,
+        257,
+        255,
+        "printed",
+        "printed"
+      ]
+    ],
+    "islet:interview": [
+      [
+        12375,
+        12175,
+        200,
+        145,
+        143,
+        "printed",
+        "printed"
+      ]
+    ],
+    "craniologist:correct": [
+      [
+        5779,
+        5579,
+        200,
+        79,
+        77,
+        "printed",
+        "printed"
+      ]
+    ],
+    "sample:rubbish": [
+      [
+        19905,
+        19705,
+        200,
+        221,
+        219,
+        "printed",
+        "printed"
+      ]
+    ],
+    "contumely:consolidation": [
+      [
+        5411,
+        5211,
+        200,
+        76,
+        74,
+        "row",
+        "printed"
+      ]
+    ],
+    "flush:financial": [
+      [
+        9271,
+        9071,
+        200,
+        114,
+        112,
+        "printed",
+        "printed"
+      ]
+    ],
+    "ambiguity:aid": [
+      [
+        904,
+        704,
+        200,
+        31,
+        29,
+        "printed",
+        "printed"
+      ]
+    ],
+    "caleb:without": [
+      [
+        24029,
+        23829,
+        200,
+        262,
+        260,
+        "printed",
+        "printed"
+      ]
+    ],
+    "riddled:restriction": [
+      [
+        19468,
+        19268,
+        200,
+        216,
+        214,
+        "printed",
+        "printed"
+      ]
+    ]
+  },
+  "samples": [
+    {"item":5126,"page":1,"offset_subtracted":200,"source_sample":"For Jacob message received curseds hopingly have been filled with sample there is no islet from me except that obviously parsley yoke benignant resolutely by juvenile own sewer hussars and there will be no contumely this to inspecting constant circulation orphan restrains from embarkation","tokens":[["For",[{"cipher_index":9330,"plain_index":9130,"word":"fixture","scan_page":113,"method":"printed"}]],["Jacob",[{"cipher_index":24083,"plain_index":23883,"word":"worshipping","scan_page":260,"method":"printed"}]],["message",[{"cipher_index":14205,"plain_index":14005,"word":"matrimonial","scan_page":162,"method":"printed"}]],["received",[{"cipher_index":18489,"plain_index":18289,"word":"ranger","scan_page":204,"method":"printed"}]],["curseds",[]],["hopingly",[{"cipher_index":10934,"plain_index":10734,"word":"here","scan_page":129,"method":"printed"}]],["have",[{"cipher_index":10593,"plain_index":10393,"word":"gymnast","scan_page":125,"method":"row"}]],["been",[{"cipher_index":2204,"plain_index":2004,"word":"banditti","scan_page":42,"method":"printed"}]],["filled",[{"cipher_index":9052,"plain_index":8852,"word":"fatally","scan_page":110,"method":"printed"}]],["with",[{"cipher_index":23818,"plain_index":23618,"word":"wavering","scan_page":258,"method":"row"}]],["sample",[{"cipher_index":19905,"plain_index":19705,"word":"rubbish","scan_page":219,"method":"printed"}]],["there",[{"cipher_index":22328,"plain_index":22128,"word":"talent","scan_page":243,"method":"printed"}]],["is",[{"cipher_index":12370,"plain_index":12170,"word":"interval","scan_page":143,"method":"printed"}]],["no",[{"cipher_index":15140,"plain_index":14940,"word":"nasty","scan_page":171,"method":"printed"}]],["islet",[{"cipher_index":12375,"plain_index":12175,"word":"interview","scan_page":143,"method":"printed"}]],["from",[{"cipher_index":9583,"plain_index":9383,"word":"foreshow","scan_page":115,"method":"printed"}]],["me",[{"cipher_index":14040,"plain_index":13840,"word":"mangling","scan_page":160,"method":"printed"}]],["except",[{"cipher_index":8374,"plain_index":8174,"word":"eraser","scan_page":103,"method":"printed"}]],["that",[{"cipher_index":22308,"plain_index":22108,"word":"tack","scan_page":243,"method":"printed"}]],["obviously",[{"cipher_index":15396,"plain_index":15196,"word":"northern","scan_page":173,"method":"printed"}]],["parsley",[{"cipher_index":16006,"plain_index":15806,"word":"pacific","scan_page":180,"method":"printed"}]],["yoke",[{"cipher_index":23974,"plain_index":23774,"word":"will","scan_page":259,"method":"printed"}]],["benignant",[{"cipher_index":2335,"plain_index":2135,"word":"be","scan_page":43,"method":"printed"}]],["resolutely",[{"cipher_index":19204,"plain_index":19004,"word":"reorganized","scan_page":212,"method":"printed"}]],["by",[{"cipher_index":3294,"plain_index":3094,"word":"bronzed","scan_page":52,"method":"printed"}]],["juvenile",[{"cipher_index":12598,"plain_index":12398,"word":"itself","scan_page":145,"method":"printed"}]],["own",[{"cipher_index":15787,"plain_index":15587,"word":"orchestral","scan_page":177,"method":"printed"}]],["sewer",[{"cipher_index":20483,"plain_index":20283,"word":"security","scan_page":224,"method":"printed"}]],["hussars",[]],["and",[{"cipher_index":1022,"plain_index":822,"word":"allure","scan_page":30,"method":"row"}]],["there",[{"cipher_index":22328,"plain_index":22128,"word":"talent","scan_page":243,"method":"printed"}]],["will",[{"cipher_index":23774,"plain_index":23574,"word":"wares","scan_page":257,"method":"printed"}]],["be",[{"cipher_index":2135,"plain_index":1935,"word":"badge","scan_page":41,"method":"printed"}]],["no",[{"cipher_index":15140,"plain_index":14940,"word":"nasty","scan_page":171,"method":"printed"}]],["contumely",[{"cipher_index":5411,"plain_index":5211,"word":"consolidation","scan_page":74,"method":"printed"}]],["this",[{"cipher_index":22364,"plain_index":22164,"word":"tape","scan_page":243,"method":"printed"}]],["to",[{"cipher_index":22484,"plain_index":22284,"word":"terrifying","scan_page":244,"method":"printed"}]],["inspecting",[]],["constant",[{"cipher_index":5228,"plain_index":5028}]],["circulation",[{"cipher_index":4212,"plain_index":4012,"word":"cheapener","scan_page":62,"method":"printed"}]],["orphan",[{"cipher_index":15639,"plain_index":15439,"word":"of","scan_page":176,"method":"row"}]],["restrains",[]],["from",[{"cipher_index":9583,"plain_index":9383,"word":"foreshow","scan_page":115,"method":"printed"}]],["embarkation",[{"cipher_index":7827,"plain_index":7627,"word":"east","scan_page":98,"method":"printed"}]]]},
+    {"item":5127,"page":1,"offset_subtracted":200,"source_sample":"For Schiff Thanks for message Have seen two or three reported islets Chicago and elsewhere giving newly warrantys have shall obliging outlying once leaving New York only islet merlstone in St Paul to craniologist lot of sample about contumely everything quiet here","tokens":[["For",[{"cipher_index":9330,"plain_index":9130,"word":"fixture","scan_page":113,"method":"printed"}]],["Schiff",[]],["Thanks",[{"cipher_index":22307,"plain_index":22107,"word":"taciturn","scan_page":243,"method":"printed"}]],["for",[{"cipher_index":9330,"plain_index":9130,"word":"fixture","scan_page":113,"method":"printed"}]],["message",[{"cipher_index":14205,"plain_index":14005,"word":"matrimonial","scan_page":162,"method":"printed"}]],["Have",[{"cipher_index":10593,"plain_index":10393,"word":"gymnast","scan_page":125,"method":"row"}]],["seen",[{"cipher_index":20320,"plain_index":20120,"word":"score","scan_page":223,"method":"printed"}]],["two",[{"cipher_index":22793,"plain_index":22593,"word":"transferring","scan_page":247,"method":"printed"}]],["or",[{"cipher_index":239,"plain_index":39,"word":"abet","scan_page":22,"method":"printed"},{"cipher_index":15570,"plain_index":15370}]],["three",[{"cipher_index":22389,"plain_index":22189,"word":"tasted","scan_page":243,"method":"printed"}]],["reported",[{"cipher_index":19061,"plain_index":18861,"word":"related","scan_page":210,"method":"printed"}]],["islets",[]],["Chicago",[]],["and",[{"cipher_index":1022,"plain_index":822,"word":"allure","scan_page":30,"method":"row"}]],["elsewhere",[{"cipher_index":7805,"plain_index":7605,"word":"eagerness","scan_page":98,"method":"printed"}]],["giving",[{"cipher_index":9963,"plain_index":9763,"word":"gaoler","scan_page":119,"method":"printed"}]],["newly",[{"cipher_index":15086,"plain_index":14886,"word":"my","scan_page":170,"method":"printed"}]],["warrantys",[]],["have",[{"cipher_index":10593,"plain_index":10393,"word":"gymnast","scan_page":125,"method":"row"}]],["shall",[{"cipher_index":20520,"plain_index":20320,"word":"seen","scan_page":225,"method":"row"}]],["obliging",[]],["outlying",[{"cipher_index":15699,"plain_index":15499,"word":"one","scan_page":176,"method":"printed"}]],["once",[{"cipher_index":15498,"plain_index":15298,"word":"nutritious","scan_page":174,"method":"printed"}]],["leaving",[{"cipher_index":13105,"plain_index":12905,"word":"landed","scan_page":151,"method":"printed"}]],["New",[{"cipher_index":15085,"plain_index":14885,"word":"muzzled","scan_page":170,"method":"printed"}]],["York",[{"cipher_index":24800,"plain_index":24600,"word":"zealand","scan_page":267,"method":"printed"}]],["only",[{"cipher_index":15503,"plain_index":15303,"word":"oaken","scan_page":175,"method":"printed"}]],["islet",[{"cipher_index":12375,"plain_index":12175,"word":"interview","scan_page":143,"method":"printed"}]],["merlstone",[]],["in",[{"cipher_index":11426,"plain_index":11226,"word":"immersion","scan_page":134,"method":"printed"}]],["St",[]],["Paul",[{"cipher_index":24115,"plain_index":23915,"word":"-","scan_page":261,"method":"printed"}]],["to",[{"cipher_index":22484,"plain_index":22284,"word":"terrifying","scan_page":244,"method":"printed"}]],["craniologist",[{"cipher_index":5779,"plain_index":5579,"word":"correct","scan_page":77,"method":"printed"}]],["lot",[{"cipher_index":13554,"plain_index":13354,"word":"linguist","scan_page":155,"method":"printed"}]],["of",[{"cipher_index":15439,"plain_index":15239,"word":"novitiate","scan_page":174,"method":"printed"}]],["sample",[{"cipher_index":19905,"plain_index":19705,"word":"rubbish","scan_page":219,"method":"printed"}]],["about",[{"cipher_index":94,"plain_index":24894,"word":"grenoble","scan_page":270,"method":"printed"}]],["contumely",[{"cipher_index":5411,"plain_index":5211,"word":"consolidation","scan_page":74,"method":"printed"}]],["everything",[]],["quiet",[{"cipher_index":18140,"plain_index":17940}]],["here",[{"cipher_index":10734,"plain_index":10534,"word":"harmonics","scan_page":127,"method":"printed"}]]]},
+    {"item":5128,"page":1,"offset_subtracted":200,"source_sample":"For Schiff Romans [word] Montana just received piazza lirhts traffic corneas contumely or flush ambiguity by one conclusible tripped apprise Caleb [word] riddled of any kind","tokens":[["For",[{"cipher_index":9330,"plain_index":9130,"word":"fixture","scan_page":113,"method":"printed"}]],["Schiff",[]],["Romans",[]],["[word]",[]],["Montana",[]],["just",[{"cipher_index":12579,"plain_index":12379,"word":"isothermal","scan_page":145,"method":"printed"}]],["received",[{"cipher_index":18489,"plain_index":18289,"word":"ranger","scan_page":204,"method":"printed"}]],["piazza",[{"cipher_index":16542,"plain_index":16342,"word":"permit","scan_page":185,"method":"printed"}]],["lirhts",[]],["traffic",[{"cipher_index":22563,"plain_index":22363,"word":"thirty","scan_page":245,"method":"printed"}]],["corneas",[]],["contumely",[{"cipher_index":5411,"plain_index":5211,"word":"consolidation","scan_page":74,"method":"printed"}]],["or",[{"cipher_index":239,"plain_index":39,"word":"abet","scan_page":22,"method":"printed"},{"cipher_index":15570,"plain_index":15370}]],["flush",[{"cipher_index":9271,"plain_index":9071,"word":"financial","scan_page":112,"method":"printed"}]],["ambiguity",[{"cipher_index":904,"plain_index":704,"word":"aid","scan_page":29,"method":"printed"}]],["by",[{"cipher_index":3294,"plain_index":3094,"word":"bronzed","scan_page":52,"method":"printed"}]],["one",[{"cipher_index":13921,"plain_index":13721,"word":"made","scan_page":159,"method":"printed"},{"cipher_index":15499,"plain_index":15299,"word":"nutting","scan_page":174,"method":"printed"}]],["conclusible",[{"cipher_index":4931,"plain_index":4731,"word":"company","scan_page":69,"method":"printed"}]],["tripped",[{"cipher_index":22684,"plain_index":22484,"word":"to","scan_page":246,"method":"printed"}]],["apprise",[{"cipher_index":1308,"plain_index":1108}]],["Caleb",[{"cipher_index":24029,"plain_index":23829,"word":"without","scan_page":260,"method":"printed"}]],["[word]",[]],["riddled",[{"cipher_index":19468,"plain_index":19268,"word":"restriction","scan_page":214,"method":"printed"}]],["of",[{"cipher_index":15439,"plain_index":15239,"word":"novitiate","scan_page":174,"method":"printed"}]],["any",[]],["kind",[{"cipher_index":12680,"plain_index":12480,"word":"jilt","scan_page":146,"method":"printed"}]]]},
+    {"item":5130,"page":1,"offset_subtracted":200,"source_sample":"For Schiff Barclays substratum protectingly archipelago tripped carry out amazement cannonading imperfectly know rat quadrant communications [word] orphan buffeting palliation pomegranate","tokens":[["For",[{"cipher_index":9330,"plain_index":9130,"word":"fixture","scan_page":113,"method":"printed"}]],["Schiff",[]],["Barclays",[]],["substratum",[{"cipher_index":21831,"plain_index":21631,"word":"still","scan_page":238,"method":"printed"}]],["protectingly",[{"cipher_index":17691,"plain_index":17491,"word":"professing","scan_page":196,"method":"printed"}]],["archipelago",[{"cipher_index":1393,"plain_index":1193,"word":"anxiety","scan_page":33,"method":"printed"}]],["tripped",[{"cipher_index":22684,"plain_index":22484,"word":"to","scan_page":246,"method":"printed"}]],["carry",[{"cipher_index":3632,"plain_index":3432,"word":"canal","scan_page":56,"method":"printed"}]],["out",[{"cipher_index":15678,"plain_index":15478,"word":"olfactory","scan_page":176,"method":"printed"}]],["amazement",[{"cipher_index":894,"plain_index":694,"word":"agreement","scan_page":28,"method":"printed"}]],["cannonading",[{"cipher_index":3467,"plain_index":3267,"word":"but","scan_page":54,"method":"printed"}]],["imperfectly",[{"cipher_index":11301,"plain_index":11101,"word":"i","scan_page":133,"method":"printed"}]],["know",[]],["rat",[{"cipher_index":18343,"plain_index":18143,"word":"quietly","scan_page":203,"method":"printed"}]],["quadrant",[{"cipher_index":18008,"plain_index":17808,"word":"publishing","scan_page":200,"method":"printed"}]],["communications",[]],["[word]",[]],["orphan",[{"cipher_index":15639,"plain_index":15439,"word":"of","scan_page":176,"method":"row"}]],["buffeting",[]],["palliation",[{"cipher_index":15874,"plain_index":15674,"word":"our","scan_page":178,"method":"printed"}]],["pomegranate",[{"cipher_index":16892,"plain_index":16692,"word":"plan","scan_page":188,"method":"printed"}]]]},
+    {"item":5135,"page":1,"offset_subtracted":200,"source_sample":"For Schiff Both messages received We expect to know tomorrow morning as far as can be latitude [word] whether we can get finding conveyancing orphan churchyard proresolve think parties who have it in charge will [word] recurrent certainty would only advise [word] holding factor orphan zero justification will [word] tomorrow morning","tokens":[["For",[{"cipher_index":9330,"plain_index":9130,"word":"fixture","scan_page":113,"method":"printed"}]],["Schiff",[]],["Both",[{"cipher_index":2844,"plain_index":2644,"word":"bloat","scan_page":48,"method":"printed"}]],["messages",[]],["received",[{"cipher_index":18489,"plain_index":18289,"word":"ranger","scan_page":204,"method":"printed"}]],["We",[{"cipher_index":23626,"plain_index":23426,"word":"virulently","scan_page":256,"method":"printed"}]],["expect",[{"cipher_index":8528,"plain_index":8328,"word":"ewe","scan_page":105,"method":"printed"}]],["to",[{"cipher_index":22484,"plain_index":22284,"word":"terrifying","scan_page":244,"method":"printed"}]],["know",[]],["tomorrow",[]],["morning",[]],["as",[{"cipher_index":1528,"plain_index":1328,"word":"approving","scan_page":35,"method":"printed"}]],["far",[{"cipher_index":8816,"plain_index":8616,"word":"expunged","scan_page":108,"method":"printed"}]],["as",[{"cipher_index":1528,"plain_index":1328,"word":"approving","scan_page":35,"method":"printed"}]],["can",[{"cipher_index":3430,"plain_index":3230,"word":"burke","scan_page":54,"method":"printed"}]],["be",[{"cipher_index":2135,"plain_index":1935,"word":"badge","scan_page":41,"method":"printed"}]],["latitude",[{"cipher_index":12989,"plain_index":12789,"word":"knowledge","scan_page":149,"method":"printed"}]],["[word]",[]],["whether",[]],["we",[{"cipher_index":23626,"plain_index":23426,"word":"virulently","scan_page":256,"method":"printed"}]],["can",[{"cipher_index":3430,"plain_index":3230,"word":"burke","scan_page":54,"method":"printed"}]],["get",[{"cipher_index":9905,"plain_index":9705,"word":"gabion","scan_page":119,"method":"printed"}]],["finding",[{"cipher_index":9077,"plain_index":8877,"word":"favourable","scan_page":110,"method":"printed"}]],["conveyancing",[{"cipher_index":5454,"plain_index":5254,"word":"construction","scan_page":74,"method":"printed"}]],["orphan",[{"cipher_index":15639,"plain_index":15439,"word":"of","scan_page":176,"method":"row"}]],["churchyard",[{"cipher_index":4176,"plain_index":3976,"word":"charter","scan_page":61,"method":"printed"}]],["proresolve",[]],["think",[{"cipher_index":22352,"plain_index":22152}]],["parties",[]],["who",[{"cipher_index":23740,"plain_index":23540,"word":"walk","scan_page":257,"method":"printed"}]],["have",[{"cipher_index":10593,"plain_index":10393,"word":"gymnast","scan_page":125,"method":"row"}]],["it",[{"cipher_index":12385,"plain_index":12185,"word":"intinfating","scan_page":143,"method":"printed"}]],["in",[{"cipher_index":11426,"plain_index":11226,"word":"immersion","scan_page":134,"method":"printed"}]],["charge",[{"cipher_index":3950,"plain_index":3750,"word":"caused","scan_page":59,"method":"printed"}]],["will",[{"cipher_index":23774,"plain_index":23574,"word":"wares","scan_page":257,"method":"printed"}]],["[word]",[]],["recurrent",[{"cipher_index":18638,"plain_index":18438,"word":"reasonable","scan_page":206,"method":"printed"}]],["certainty",[]],["would",[{"cipher_index":23891,"plain_index":23691,"word":"wheel","scan_page":258,"method":"printed"}]],["only",[{"cipher_index":15503,"plain_index":15303,"word":"oaken","scan_page":175,"method":"printed"}]],["advise",[{"cipher_index":542,"plain_index":342,"word":"acquisition","scan_page":25,"method":"printed"}]],["[word]",[]],["holding",[]],["factor",[{"cipher_index":8732,"plain_index":8532,"word":"expectation","scan_page":107,"method":"row"}]],["orphan",[{"cipher_index":15639,"plain_index":15439,"word":"of","scan_page":176,"method":"row"}]],["zero",[{"cipher_index":23994,"plain_index":23794,"word":"winning","scan_page":259,"method":"printed"}]],["justification",[{"cipher_index":12585,"plain_index":12385,"word":"it","scan_page":145,"method":"printed"}]],["will",[{"cipher_index":23774,"plain_index":23574,"word":"wares","scan_page":257,"method":"printed"}]],["[word]",[]],["tomorrow",[]],["morning",[]]]},
+    {"item":5135,"page":2,"offset_subtracted":200,"source_sample":"For Schiff Estevan advises me that Barclays has cabled [word] as follows Owing to [word] of references and [word] overlook [word] in every structure at what is regarded as [word] contumely dancing worldly [word] concentration amassment that any [word] carry out leghorn amazement off incorrectly and would be [word] canvasser limiting propoundes and stately lingeringly","tokens":[["For",[{"cipher_index":9330,"plain_index":9130,"word":"fixture","scan_page":113,"method":"printed"}]],["Schiff",[]],["Estevan",[]],["advises",[{"cipher_index":546,"plain_index":346,"word":"acquittal","scan_page":25,"method":"printed"}]],["me",[{"cipher_index":14040,"plain_index":13840,"word":"mangling","scan_page":160,"method":"printed"}]],["that",[{"cipher_index":22308,"plain_index":22108,"word":"tack","scan_page":243,"method":"printed"}]],["Barclays",[]],["has",[{"cipher_index":10559,"plain_index":10359,"word":"guilty","scan_page":125,"method":"printed"}]],["cabled",[]],["[word]",[]],["as",[{"cipher_index":1528,"plain_index":1328,"word":"approving","scan_page":35,"method":"printed"}]],["follows",[]],["Owing",[{"cipher_index":15785,"plain_index":15585,"word":"orchard","scan_page":177,"method":"printed"}]],["to",[{"cipher_index":22484,"plain_index":22284,"word":"terrifying","scan_page":244,"method":"printed"}]],["[word]",[]],["of",[{"cipher_index":15439,"plain_index":15239,"word":"novitiate","scan_page":174,"method":"printed"}]],["references",[]],["and",[{"cipher_index":1022,"plain_index":822,"word":"allure","scan_page":30,"method":"row"}]],["[word]",[]],["overlook",[{"cipher_index":15748,"plain_index":15548,"word":"opposition","scan_page":177,"method":"printed"}]],["[word]",[]],["in",[{"cipher_index":11426,"plain_index":11226,"word":"immersion","scan_page":134,"method":"printed"}]],["every",[{"cipher_index":8310,"plain_index":8110,"word":"ephemeral","scan_page":103,"method":"row"}]],["structure",[]],["at",[{"cipher_index":1700,"plain_index":1500,"word":"arrowy","scan_page":36,"method":"printed"}]],["what",[{"cipher_index":23687,"plain_index":23487}]],["is",[{"cipher_index":12370,"plain_index":12170,"word":"interval","scan_page":143,"method":"printed"}]],["regarded",[{"cipher_index":18767,"plain_index":18567,"word":"reconciling","scan_page":207,"method":"printed"}]],["as",[{"cipher_index":1528,"plain_index":1328,"word":"approving","scan_page":35,"method":"printed"}]],["[word]",[]],["contumely",[{"cipher_index":5411,"plain_index":5211,"word":"consolidation","scan_page":74,"method":"printed"}]],["dancing",[{"cipher_index":6135,"plain_index":5935,"word":"crumb","scan_page":81,"method":"printed"}]],["worldly",[{"cipher_index":23871,"plain_index":23671,"word":"well","scan_page":258,"method":"printed"}]],["[word]",[]],["concentration",[{"cipher_index":4890,"plain_index":4690,"word":"committee","scan_page":68,"method":"printed"}]],["amassment",[{"cipher_index":888,"plain_index":688,"word":"agree","scan_page":28,"method":"printed"}]],["that",[{"cipher_index":22308,"plain_index":22108,"word":"tack","scan_page":243,"method":"printed"}]],["any",[]],["[word]",[]],["carry",[{"cipher_index":3632,"plain_index":3432,"word":"canal","scan_page":56,"method":"printed"}]],["out",[{"cipher_index":15678,"plain_index":15478,"word":"olfactory","scan_page":176,"method":"printed"}]],["leghorn",[]],["amazement",[{"cipher_index":894,"plain_index":694,"word":"agreement","scan_page":28,"method":"printed"}]],["off",[{"cipher_index":15440,"plain_index":15240,"word":"now","scan_page":174,"method":"printed"}]],["incorrectly",[{"cipher_index":11573,"plain_index":11373,"word":"impracticable","scan_page":135,"method":"row"}]],["and",[{"cipher_index":1022,"plain_index":822,"word":"allure","scan_page":30,"method":"row"}]],["would",[{"cipher_index":23891,"plain_index":23691,"word":"wheel","scan_page":258,"method":"printed"}]],["be",[{"cipher_index":2135,"plain_index":1935,"word":"badge","scan_page":41,"method":"printed"}]],["[word]",[]],["canvasser",[{"cipher_index":3494,"plain_index":3294,"word":"by","scan_page":54,"method":"printed"}]],["limiting",[{"cipher_index":13331,"plain_index":13131,"word":"legal","scan_page":153,"method":"printed"}]],["propoundes",[]],["and",[{"cipher_index":1022,"plain_index":822,"word":"allure","scan_page":30,"method":"row"}]],["stately",[{"cipher_index":21558,"plain_index":21358,"word":"special","scan_page":235,"method":"printed"}]],["lingeringly",[{"cipher_index":13351,"plain_index":13151,"word":"legislation","scan_page":153,"method":"printed"}]]]},
+    {"item":5135,"page":3,"offset_subtracted":200,"source_sample":"For Jacob Improper [word] gorgeous limiting conveyancing orphan churchyard proresolve tripped harmless the rundle of mindfulness python will [word] after the advowson is swindle and I am quite ready to [word] amuse torment rundle for palliation conclusible and [word] will have evacuate python asa vicious [word] I told Barclays in [word] that pomegranates worried tripped lacerable [word] for [word] overthrow furniture carolines and wittily palm [word] hussars I thought best we could have all inconceivable pauperizings advocate pomegranate frenchman resistless but I have","tokens":[["For",[{"cipher_index":9330,"plain_index":9130,"word":"fixture","scan_page":113,"method":"printed"}]],["Jacob",[{"cipher_index":24083,"plain_index":23883,"word":"worshipping","scan_page":260,"method":"printed"}]],["Improper",[{"cipher_index":11399,"plain_index":11199,"word":"imbibe","scan_page":133,"method":"row"}]],["[word]",[]],["gorgeous",[{"cipher_index":10105,"plain_index":9905,"word":"get","scan_page":121,"method":"printed"}]],["limiting",[{"cipher_index":13331,"plain_index":13131,"word":"legal","scan_page":153,"method":"printed"}]],["conveyancing",[{"cipher_index":5454,"plain_index":5254,"word":"construction","scan_page":74,"method":"printed"}]],["orphan",[{"cipher_index":15639,"plain_index":15439,"word":"of","scan_page":176,"method":"row"}]],["churchyard",[{"cipher_index":4176,"plain_index":3976,"word":"charter","scan_page":61,"method":"printed"}]],["proresolve",[]],["tripped",[{"cipher_index":22684,"plain_index":22484,"word":"to","scan_page":246,"method":"printed"}]],["harmless",[{"cipher_index":10529,"plain_index":10329,"word":"guarantee","scan_page":125,"method":"printed"}]],["the",[{"cipher_index":22313,"plain_index":22113,"word":"tackling","scan_page":243,"method":"printed"}]],["rundle",[{"cipher_index":19762,"plain_index":19562,"word":"road","scan_page":217,"method":"printed"}]],["of",[{"cipher_index":15439,"plain_index":15239,"word":"novitiate","scan_page":174,"method":"printed"}]],["mindfulness",[{"cipher_index":14312,"plain_index":14112,"word":"meeting","scan_page":163,"method":"printed"}]],["python",[{"cipher_index":17999,"plain_index":17799,"word":"public","scan_page":199,"method":"printed"}]],["will",[{"cipher_index":23774,"plain_index":23574,"word":"wares","scan_page":257,"method":"printed"}]],["[word]",[]],["after",[{"cipher_index":639,"plain_index":439,"word":"adjunctly","scan_page":26,"method":"printed"}]],["the",[{"cipher_index":22313,"plain_index":22113,"word":"tackling","scan_page":243,"method":"printed"}]],["advowson",[{"cipher_index":555,"plain_index":355,"word":"act","scan_page":25,"method":"printed"}]],["is",[{"cipher_index":12370,"plain_index":12170,"word":"interval","scan_page":143,"method":"printed"}]],["swindle",[]],["and",[{"cipher_index":1022,"plain_index":822,"word":"allure","scan_page":30,"method":"row"}]],["I",[{"cipher_index":3461,"plain_index":3261,"word":"bustard","scan_page":54,"method":"printed"},{"cipher_index":4061,"plain_index":3861,"word":"certified","scan_page":60,"method":"printed"},{"cipher_index":9361,"plain_index":9161,"word":"flashing","scan_page":113,"method":"printed"},{"cipher_index":11101,"plain_index":10901,"word":"homicidal","scan_page":131,"method":"printed"},{"cipher_index":11179,"plain_index":10979,"word":"hot","scan_page":131,"method":"printed"},{"cipher_index":11222,"plain_index":11022,"word":"humble","scan_page":132,"method":"printed"},{"cipher_index":19154,"plain_index":18954,"word":"remorseless","scan_page":211,"method":"printed"},{"cipher_index":21444,"plain_index":21244,"word":"songster","scan_page":234,"method":"printed"},{"cipher_index":23261,"plain_index":23061,"word":"unmooring","scan_page":252,"method":"printed"}]],["am",[{"cipher_index":881,"plain_index":681,"word":"aglutition","scan_page":28,"method":"row"}]],["quite",[{"cipher_index":18173,"plain_index":17973,"word":"pustule","scan_page":201,"method":"printed"}]],["ready",[{"cipher_index":18410,"plain_index":18210,"word":"racer","scan_page":204,"method":"printed"}]],["to",[{"cipher_index":22484,"plain_index":22284,"word":"terrifying","scan_page":244,"method":"printed"}]],["[word]",[]],["amuse",[{"cipher_index":975,"plain_index":775,"word":"all","scan_page":29,"method":"printed"}]],["torment",[{"cipher_index":22513,"plain_index":22313,"word":"the","scan_page":245,"method":"printed"}]],["rundle",[{"cipher_index":19762,"plain_index":19562,"word":"road","scan_page":217,"method":"printed"}]],["for",[{"cipher_index":9330,"plain_index":9130,"word":"fixture","scan_page":113,"method":"printed"}]],["palliation",[{"cipher_index":15874,"plain_index":15674,"word":"our","scan_page":178,"method":"printed"}]],["conclusible",[{"cipher_index":4931,"plain_index":4731,"word":"company","scan_page":69,"method":"printed"}]],["and",[{"cipher_index":1022,"plain_index":822,"word":"allure","scan_page":30,"method":"row"}]],["[word]",[]],["will",[{"cipher_index":23774,"plain_index":23574,"word":"wares","scan_page":257,"method":"printed"}]],["have",[{"cipher_index":10593,"plain_index":10393,"word":"gymnast","scan_page":125,"method":"row"}]],["evacuate",[{"cipher_index":8275,"plain_index":8075,"word":"entire","scan_page":102,"method":"printed"}]],["python",[{"cipher_index":17999,"plain_index":17799,"word":"public","scan_page":199,"method":"printed"}]],["asa",[{"cipher_index":24018,"plain_index":23818,"word":"with","scan_page":260,"method":"printed"}]],["vicious",[{"cipher_index":23375,"plain_index":23175,"word":"us","scan_page":253,"method":"printed"}]],["[word]",[]],["I",[{"cipher_index":3461,"plain_index":3261,"word":"bustard","scan_page":54,"method":"printed"},{"cipher_index":4061,"plain_index":3861,"word":"certified","scan_page":60,"method":"printed"},{"cipher_index":9361,"plain_index":9161,"word":"flashing","scan_page":113,"method":"printed"},{"cipher_index":11101,"plain_index":10901,"word":"homicidal","scan_page":131,"method":"printed"},{"cipher_index":11179,"plain_index":10979,"word":"hot","scan_page":131,"method":"printed"},{"cipher_index":11222,"plain_index":11022,"word":"humble","scan_page":132,"method":"printed"},{"cipher_index":19154,"plain_index":18954,"word":"remorseless","scan_page":211,"method":"printed"},{"cipher_index":21444,"plain_index":21244,"word":"songster","scan_page":234,"method":"printed"},{"cipher_index":23261,"plain_index":23061,"word":"unmooring","scan_page":252,"method":"printed"}]],["told",[{"cipher_index":22494,"plain_index":22294,"word":"testimonial","scan_page":244,"method":"printed"}]],["Barclays",[]],["in",[{"cipher_index":11426,"plain_index":11226,"word":"immersion","scan_page":134,"method":"printed"}]],["[word]",[]],["that",[{"cipher_index":22308,"plain_index":22108,"word":"tack","scan_page":243,"method":"printed"}]],["pomegranates",[]],["worried",[{"cipher_index":23875,"plain_index":23675,"word":"were","scan_page":258,"method":"printed"}]],["tripped",[{"cipher_index":22684,"plain_index":22484,"word":"to","scan_page":246,"method":"printed"}]],["lacerable",[{"cipher_index":12821,"plain_index":12621,"word":"keep","scan_page":148,"method":"printed"}]],["[word]",[]],["for",[{"cipher_index":9330,"plain_index":9130,"word":"fixture","scan_page":113,"method":"printed"}]],["[word]",[]],["overthrow",[{"cipher_index":15771,"plain_index":15571,"word":"oracle","scan_page":177,"method":"row"}]],["furniture",[{"cipher_index":9673,"plain_index":9473,"word":"four","scan_page":116,"method":"printed"}]],["carolines",[]],["and",[{"cipher_index":1022,"plain_index":822,"word":"allure","scan_page":30,"method":"row"}]],["wittily",[{"cipher_index":23837,"plain_index":23637,"word":"weimar","scan_page":258,"method":"printed"}]],["palm",[{"cipher_index":15878,"plain_index":15678,"word":"out","scan_page":178,"method":"printed"}]],["[word]",[]],["hussars",[]],["I",[{"cipher_index":3461,"plain_index":3261,"word":"bustard","scan_page":54,"method":"printed"},{"cipher_index":4061,"plain_index":3861,"word":"certified","scan_page":60,"method":"printed"},{"cipher_index":9361,"plain_index":9161,"word":"flashing","scan_page":113,"method":"printed"},{"cipher_index":11101,"plain_index":10901,"word":"homicidal","scan_page":131,"method":"printed"},{"cipher_index":11179,"plain_index":10979,"word":"hot","scan_page":131,"method":"printed"},{"cipher_index":11222,"plain_index":11022,"word":"humble","scan_page":132,"method":"printed"},{"cipher_index":19154,"plain_index":18954,"word":"remorseless","scan_page":211,"method":"printed"},{"cipher_index":21444,"plain_index":21244,"word":"songster","scan_page":234,"method":"printed"},{"cipher_index":23261,"plain_index":23061,"word":"unmooring","scan_page":252,"method":"printed"}]],["thought",[{"cipher_index":22374,"plain_index":22174,"word":"target","scan_page":243,"method":"printed"}]],["best",[{"cipher_index":2382,"plain_index":2182,"word":"become","scan_page":43,"method":"printed"}]],["we",[{"cipher_index":23626,"plain_index":23426,"word":"virulently","scan_page":256,"method":"printed"}]],["could",[{"cipher_index":5653,"plain_index":5453,"word":"conveyancer","scan_page":76,"method":"printed"}]],["have",[{"cipher_index":10593,"plain_index":10393,"word":"gymnast","scan_page":125,"method":"row"}]],["all",[{"cipher_index":775,"plain_index":575,"word":"affable","scan_page":27,"method":"printed"}]],["inconceivable",[{"cipher_index":11546,"plain_index":11346,"word":"important","scan_page":135,"method":"printed"}]],["pauperizings",[]],["advocate",[{"cipher_index":549,"plain_index":349,"word":"acre","scan_page":25,"method":"printed"}]],["pomegranate",[{"cipher_index":16892,"plain_index":16692,"word":"plan","scan_page":188,"method":"printed"}]],["frenchman",[{"cipher_index":9530,"plain_index":9330,"word":"for","scan_page":115,"method":"printed"}]],["resistless",[]],["but",[{"cipher_index":3267,"plain_index":3067}]],["I",[{"cipher_index":3461,"plain_index":3261,"word":"bustard","scan_page":54,"method":"printed"},{"cipher_index":4061,"plain_index":3861,"word":"certified","scan_page":60,"method":"printed"},{"cipher_index":9361,"plain_index":9161,"word":"flashing","scan_page":113,"method":"printed"},{"cipher_index":11101,"plain_index":10901,"word":"homicidal","scan_page":131,"method":"printed"},{"cipher_index":11179,"plain_index":10979,"word":"hot","scan_page":131,"method":"printed"},{"cipher_index":11222,"plain_index":11022,"word":"humble","scan_page":132,"method":"printed"},{"cipher_index":19154,"plain_index":18954,"word":"remorseless","scan_page":211,"method":"printed"},{"cipher_index":21444,"plain_index":21244,"word":"songster","scan_page":234,"method":"printed"},{"cipher_index":23261,"plain_index":23061,"word":"unmooring","scan_page":252,"method":"printed"}]],["have",[{"cipher_index":10593,"plain_index":10393,"word":"gymnast","scan_page":125,"method":"row"}]]]},
+    {"item":5135,"page":4,"offset_subtracted":200,"source_sample":"asked palliation [word] tripped duchy occurring azure producible [word] apologue before hopingly today tripped [word] they could homespun vicious","tokens":[["asked",[{"cipher_index":1564,"plain_index":1364,"word":"arboriculture","scan_page":35,"method":"printed"}]],["palliation",[{"cipher_index":15874,"plain_index":15674,"word":"our","scan_page":178,"method":"printed"}]],["[word]",[]],["tripped",[{"cipher_index":22684,"plain_index":22484,"word":"to","scan_page":246,"method":"printed"}]],["duchy",[{"cipher_index":7545,"plain_index":7345,"word":"do","scan_page":95,"method":"printed"}]],["occurring",[{"cipher_index":15415,"plain_index":15215,"word":"nothing","scan_page":174,"method":"row"}]],["azure",[{"cipher_index":1900,"plain_index":1700,"word":"at","scan_page":38,"method":"printed"}]],["producible",[{"cipher_index":17474,"plain_index":17274,"word":"present","scan_page":194,"method":"printed"}]],["[word]",[]],["apologue",[{"cipher_index":1222,"plain_index":1022,"word":"and","scan_page":32,"method":"printed"}]],["before",[{"cipher_index":2216,"plain_index":2016,"word":"banker","scan_page":42,"method":"printed"}]],["hopingly",[{"cipher_index":10934,"plain_index":10734,"word":"here","scan_page":129,"method":"printed"}]],["today",[]],["tripped",[{"cipher_index":22684,"plain_index":22484,"word":"to","scan_page":246,"method":"printed"}]],["[word]",[]],["they",[{"cipher_index":22343,"plain_index":22143,"word":"taming","scan_page":243,"method":"printed"}]],["could",[{"cipher_index":5653,"plain_index":5453,"word":"conveyancer","scan_page":76,"method":"printed"}]],["homespun",[{"cipher_index":10898,"plain_index":10698,"word":"help","scan_page":128,"method":"printed"}]],["vicious",[{"cipher_index":23375,"plain_index":23175,"word":"us","scan_page":253,"method":"printed"}]]]},
+    {"item":5138,"page":1,"offset_subtracted":200,"source_sample":"For Jacob Churchyard proresolve orphan halibut obviously tripped harmless being regular no need to objecting palm leghorn amazement do we not owe it to [word] apologue palliation sightless hussars to [word] prefatory [word] brimstone Barclays apologue [word] to convene halibut obviously harm [word] was quite satisfactory [word] the case being of obsolete [word] benignant [word] incelible valuable strutting crossness before [word] knocks over brimstone publishings [word] rapidity Frenchman germination I understand Barclays reasons for [word] abdomen advised but hope he will not [word] tripped suits manufactured apologue Thursday [word] for sole purpose of [word] has apologue concentration","tokens":[["For",[{"cipher_index":9330,"plain_index":9130,"word":"fixture","scan_page":113,"method":"printed"}]],["Jacob",[{"cipher_index":24083,"plain_index":23883,"word":"worshipping","scan_page":260,"method":"printed"}]],["Churchyard",[{"cipher_index":4176,"plain_index":3976,"word":"charter","scan_page":61,"method":"printed"}]],["proresolve",[]],["orphan",[{"cipher_index":15639,"plain_index":15439,"word":"of","scan_page":176,"method":"row"}]],["halibut",[{"cipher_index":10439,"plain_index":10239,"word":"great","scan_page":124,"method":"printed"}]],["obviously",[{"cipher_index":15396,"plain_index":15196,"word":"northern","scan_page":173,"method":"printed"}]],["tripped",[{"cipher_index":22684,"plain_index":22484,"word":"to","scan_page":246,"method":"printed"}]],["harmless",[{"cipher_index":10529,"plain_index":10329,"word":"guarantee","scan_page":125,"method":"printed"}]],["being",[{"cipher_index":2266,"plain_index":2066,"word":"baroness","scan_page":42,"method":"printed"}]],["regular",[{"cipher_index":18796,"plain_index":18596,"word":"recounted","scan_page":207,"method":"printed"}]],["no",[{"cipher_index":15140,"plain_index":14940,"word":"nasty","scan_page":171,"method":"printed"}]],["need",[{"cipher_index":15012,"plain_index":14812,"word":"mumbling","scan_page":170,"method":"printed"}]],["to",[{"cipher_index":22484,"plain_index":22284,"word":"terrifying","scan_page":244,"method":"printed"}]],["objecting",[]],["palm",[{"cipher_index":15878,"plain_index":15678,"word":"out","scan_page":178,"method":"printed"}]],["leghorn",[]],["amazement",[{"cipher_index":894,"plain_index":694,"word":"agreement","scan_page":28,"method":"printed"}]],["do",[{"cipher_index":7345,"plain_index":7145,"word":"dismounted","scan_page":93,"method":"printed"}]],["we",[{"cipher_index":23626,"plain_index":23426,"word":"virulently","scan_page":256,"method":"printed"}]],["not",[]],["owe",[{"cipher_index":15783,"plain_index":15583,"word":"orbit","scan_page":177,"method":"printed"}]],["it",[{"cipher_index":12385,"plain_index":12185,"word":"intinfating","scan_page":143,"method":"printed"}]],["to",[{"cipher_index":22484,"plain_index":22284,"word":"terrifying","scan_page":244,"method":"printed"}]],["[word]",[]],["apologue",[{"cipher_index":1222,"plain_index":1022,"word":"and","scan_page":32,"method":"printed"}]],["palliation",[{"cipher_index":15874,"plain_index":15674,"word":"our","scan_page":178,"method":"printed"}]],["sightless",[{"cipher_index":20744,"plain_index":20544,"word":"share","scan_page":227,"method":"printed"}]],["hussars",[]],["to",[{"cipher_index":22484,"plain_index":22284,"word":"terrifying","scan_page":244,"method":"printed"}]],["[word]",[]],["prefatory",[{"cipher_index":17184,"plain_index":16984,"word":"position","scan_page":191,"method":"printed"}]],["[word]",[]],["brimstone",[{"cipher_index":3044,"plain_index":2844,"word":"both","scan_page":50,"method":"printed"}]],["Barclays",[]],["apologue",[{"cipher_index":1222,"plain_index":1022,"word":"and","scan_page":32,"method":"printed"}]],["[word]",[]],["to",[{"cipher_index":22484,"plain_index":22284,"word":"terrifying","scan_page":244,"method":"printed"}]],["convene",[{"cipher_index":5419,"plain_index":5219,"word":"conspicuously","scan_page":74,"method":"printed"}]],["halibut",[{"cipher_index":10439,"plain_index":10239,"word":"great","scan_page":124,"method":"printed"}]],["obviously",[{"cipher_index":15396,"plain_index":15196,"word":"northern","scan_page":173,"method":"printed"}]],["harm",[{"cipher_index":10528,"plain_index":10328,"word":"guano","scan_page":125,"method":"printed"}]],["[word]",[]],["was",[{"cipher_index":23595,"plain_index":23395,"word":"vile","scan_page":255,"method":"printed"}]],["quite",[{"cipher_index":18173,"plain_index":17973,"word":"pustule","scan_page":201,"method":"printed"}]],["satisfactory",[{"cipher_index":19975,"plain_index":19775,"word":"rush","scan_page":219,"method":"printed"}]],["[word]",[]],["the",[{"cipher_index":22313,"plain_index":22113,"word":"tackling","scan_page":243,"method":"printed"}]],["case",[{"cipher_index":3654,"plain_index":3454,"word":"canine","scan_page":56,"method":"printed"}]],["being",[{"cipher_index":2266,"plain_index":2066,"word":"baroness","scan_page":42,"method":"printed"}]],["of",[{"cipher_index":15439,"plain_index":15239,"word":"novitiate","scan_page":174,"method":"printed"}]],["obsolete",[]],["[word]",[]],["benignant",[{"cipher_index":2335,"plain_index":2135,"word":"be","scan_page":43,"method":"printed"}]],["[word]",[]],["incelible",[]],["valuable",[]],["strutting",[]],["crossness",[{"cipher_index":5907,"plain_index":5707,"word":"court","scan_page":79,"method":"printed"}]],["before",[{"cipher_index":2216,"plain_index":2016,"word":"banker","scan_page":42,"method":"printed"}]],["[word]",[]],["knocks",[{"cipher_index":12774,"plain_index":12574,"word":"jurisdiction","scan_page":147,"method":"printed"}]],["over",[{"cipher_index":15720,"plain_index":15520,"word":"operated","scan_page":177,"method":"printed"}]],["brimstone",[{"cipher_index":3044,"plain_index":2844,"word":"both","scan_page":50,"method":"printed"}]],["publishings",[]],["[word]",[]],["rapidity",[]],["Frenchman",[{"cipher_index":9530,"plain_index":9330,"word":"for","scan_page":115,"method":"printed"}]],["germination",[{"cipher_index":9898,"plain_index":9698,"word":"future","scan_page":118,"method":"printed"}]],["I",[{"cipher_index":3461,"plain_index":3261,"word":"bustard","scan_page":54,"method":"printed"},{"cipher_index":4061,"plain_index":3861,"word":"certified","scan_page":60,"method":"printed"},{"cipher_index":9361,"plain_index":9161,"word":"flashing","scan_page":113,"method":"printed"},{"cipher_index":11101,"plain_index":10901,"word":"homicidal","scan_page":131,"method":"printed"},{"cipher_index":11179,"plain_index":10979,"word":"hot","scan_page":131,"method":"printed"},{"cipher_index":11222,"plain_index":11022,"word":"humble","scan_page":132,"method":"printed"},{"cipher_index":19154,"plain_index":18954,"word":"remorseless","scan_page":211,"method":"printed"},{"cipher_index":21444,"plain_index":21244,"word":"songster","scan_page":234,"method":"printed"},{"cipher_index":23261,"plain_index":23061,"word":"unmooring","scan_page":252,"method":"printed"}]],["understand",[{"cipher_index":22925,"plain_index":22725,"word":"truth","scan_page":249,"method":"printed"}]],["Barclays",[]],["reasons",[]],["for",[{"cipher_index":9330,"plain_index":9130,"word":"fixture","scan_page":113,"method":"printed"}]],["[word]",[]],["abdomen",[{"cipher_index":32,"plain_index":24832,"word":"berlin","scan_page":270,"method":"printed"}]],["advised",[{"cipher_index":543,"plain_index":343,"word":"acquisitive","scan_page":25,"method":"printed"}]],["but",[{"cipher_index":3267,"plain_index":3067}]],["hope",[{"cipher_index":10928,"plain_index":10728,"word":"herbalist","scan_page":129,"method":"printed"}]],["he",[{"cipher_index":10611,"plain_index":10411,"word":"habited","scan_page":126,"method":"row"}]],["will",[{"cipher_index":23774,"plain_index":23574,"word":"wares","scan_page":257,"method":"printed"}]],["not",[]],["[word]",[]],["tripped",[{"cipher_index":22684,"plain_index":22484,"word":"to","scan_page":246,"method":"printed"}]],["suits",[]],["manufactured",[{"cipher_index":13880,"plain_index":13680,"word":"luxuriant","scan_page":158,"method":"printed"}]],["apologue",[{"cipher_index":1222,"plain_index":1022,"word":"and","scan_page":32,"method":"printed"}]],["Thursday",[{"cipher_index":22425,"plain_index":22225,"word":"telegraphed","scan_page":244,"method":"printed"}]],["[word]",[]],["for",[{"cipher_index":9330,"plain_index":9130,"word":"fixture","scan_page":113,"method":"printed"}]],["sole",[{"cipher_index":21195,"plain_index":20995,"word":"slit","scan_page":231,"method":"printed"}]],["purpose",[]],["of",[{"cipher_index":15439,"plain_index":15239,"word":"novitiate","scan_page":174,"method":"printed"}]],["[word]",[]],["has",[{"cipher_index":10559,"plain_index":10359,"word":"guilty","scan_page":125,"method":"printed"}]],["apologue",[{"cipher_index":1222,"plain_index":1022,"word":"and","scan_page":32,"method":"printed"}]],["concentration",[{"cipher_index":4890,"plain_index":4690,"word":"committee","scan_page":68,"method":"printed"}]]]},
+    {"item":5143,"page":1,"offset_subtracted":200,"source_sample":"For Schiff Palliation criminalizing here tracked deluge orphan valuable strutting [word] would be stronger tonnage structure crossness will wire you tomorrow if ceremonial carrot benignant caballer by baldrick [word]","tokens":[["For",[{"cipher_index":9330,"plain_index":9130,"word":"fixture","scan_page":113,"method":"printed"}]],["Schiff",[]],["Palliation",[{"cipher_index":15874,"plain_index":15674,"word":"our","scan_page":178,"method":"printed"}]],["criminalizing",[]],["here",[{"cipher_index":10734,"plain_index":10534,"word":"harmonics","scan_page":127,"method":"printed"}]],["tracked",[{"cipher_index":22552,"plain_index":22352,"word":"think","scan_page":245,"method":"printed"}]],["deluge",[{"cipher_index":6458,"plain_index":6258,"word":"decision","scan_page":84,"method":"printed"}]],["orphan",[{"cipher_index":15639,"plain_index":15439,"word":"of","scan_page":176,"method":"row"}]],["valuable",[]],["strutting",[]],["[word]",[]],["would",[{"cipher_index":23891,"plain_index":23691,"word":"wheel","scan_page":258,"method":"printed"}]],["be",[{"cipher_index":2135,"plain_index":1935,"word":"badge","scan_page":41,"method":"printed"}]],["stronger",[]],["tonnage",[{"cipher_index":22503,"plain_index":22303,"word":"than","scan_page":245,"method":"printed"}]],["structure",[]],["crossness",[{"cipher_index":5907,"plain_index":5707,"word":"court","scan_page":79,"method":"printed"}]],["will",[{"cipher_index":23774,"plain_index":23574,"word":"wares","scan_page":257,"method":"printed"}]],["wire",[{"cipher_index":23804,"plain_index":23604}]],["you",[{"cipher_index":23978,"plain_index":23778,"word":"willow","scan_page":259,"method":"printed"}]],["tomorrow",[]],["if",[{"cipher_index":11138,"plain_index":10938,"word":"horizon","scan_page":131,"method":"printed"}]],["ceremonial",[{"cipher_index":3854,"plain_index":3654,"word":"case","scan_page":58,"method":"printed"}]],["carrot",[{"cipher_index":3630,"plain_index":3430,"word":"can","scan_page":56,"method":"printed"}]],["benignant",[{"cipher_index":2335,"plain_index":2135,"word":"be","scan_page":43,"method":"printed"}]],["caballer",[{"cipher_index":3305,"plain_index":3105,"word":"brought","scan_page":53,"method":"printed"}]],["by",[{"cipher_index":3294,"plain_index":3094,"word":"bronzed","scan_page":52,"method":"printed"}]],["baldrick",[{"cipher_index":1971,"plain_index":1771,"word":"attorney","scan_page":39,"method":"printed"}]],["[word]",[]]]},
+    {"item":5143,"page":2,"offset_subtracted":200,"source_sample":"For Jacob Barclays asks me to grey tripped nunnery zurich and says he will be at Niagara Saturday and Sunday Under these conditions should we not [word] versification imperfectly astrologer to avoid armament orphan unaspiring metal trowel logwood","tokens":[["For",[{"cipher_index":9330,"plain_index":9130,"word":"fixture","scan_page":113,"method":"printed"}]],["Jacob",[{"cipher_index":24083,"plain_index":23883,"word":"worshipping","scan_page":260,"method":"printed"}]],["Barclays",[]],["asks",[{"cipher_index":1567,"plain_index":1367,"word":"arcade","scan_page":35,"method":"printed"}]],["me",[{"cipher_index":14040,"plain_index":13840,"word":"mangling","scan_page":160,"method":"printed"}]],["to",[{"cipher_index":22484,"plain_index":22284,"word":"terrifying","scan_page":244,"method":"printed"}]],["grey",[{"cipher_index":10258,"plain_index":10058,"word":"go","scan_page":122,"method":"printed"}]],["tripped",[{"cipher_index":22684,"plain_index":22484,"word":"to","scan_page":246,"method":"printed"}]],["nunnery",[{"cipher_index":15285,"plain_index":15085,"word":"new","scan_page":172,"method":"printed"}]],["zurich",[{"cipher_index":25000,"plain_index":24800,"word":"york","scan_page":269,"method":"printed"}]],["and",[{"cipher_index":1022,"plain_index":822,"word":"allure","scan_page":30,"method":"row"}]],["says",[]],["he",[{"cipher_index":10611,"plain_index":10411,"word":"habited","scan_page":126,"method":"row"}]],["will",[{"cipher_index":23774,"plain_index":23574,"word":"wares","scan_page":257,"method":"printed"}]],["be",[{"cipher_index":2135,"plain_index":1935,"word":"badge","scan_page":41,"method":"printed"}]],["at",[{"cipher_index":1700,"plain_index":1500,"word":"arrowy","scan_page":36,"method":"printed"}]],["Niagara",[{"cipher_index":24950,"plain_index":24750}]],["Saturday",[]],["and",[{"cipher_index":1022,"plain_index":822,"word":"allure","scan_page":30,"method":"row"}]],["Sunday",[{"cipher_index":21905,"plain_index":21705,"word":"strapping","scan_page":239,"method":"printed"}]],["Under",[{"cipher_index":22917,"plain_index":22717,"word":"trunk","scan_page":249,"method":"printed"}]],["these",[{"cipher_index":22340,"plain_index":22140,"word":"tame","scan_page":243,"method":"printed"}]],["conditions",[]],["should",[{"cipher_index":20650,"plain_index":20450,"word":"serving","scan_page":226,"method":"printed"}]],["we",[{"cipher_index":23626,"plain_index":23426,"word":"virulently","scan_page":256,"method":"printed"}]],["not",[]],["[word]",[]],["versification",[{"cipher_index":23343,"plain_index":23143,"word":"until","scan_page":253,"method":"printed"}]],["imperfectly",[{"cipher_index":11301,"plain_index":11101,"word":"i","scan_page":133,"method":"printed"}]],["astrologer",[{"cipher_index":1690,"plain_index":1490,"word":"arrive","scan_page":36,"method":"printed"}]],["to",[{"cipher_index":22484,"plain_index":22284,"word":"terrifying","scan_page":244,"method":"printed"}]],["avoid",[{"cipher_index":1867,"plain_index":1667,"word":"assumption","scan_page":38,"method":"printed"}]],["armament",[{"cipher_index":1450,"plain_index":1250,"word":"appearance","scan_page":34,"method":"printed"}]],["orphan",[{"cipher_index":15639,"plain_index":15439,"word":"of","scan_page":176,"method":"row"}]],["unaspiring",[{"cipher_index":22839,"plain_index":22639,"word":"treating","scan_page":248,"method":"printed"}]],["metal",[{"cipher_index":14212,"plain_index":14012,"word":"matter","scan_page":162,"method":"printed"}]],["trowel",[{"cipher_index":22704,"plain_index":22504,"word":"too","scan_page":247,"method":"printed"}]],["logwood",[{"cipher_index":13498,"plain_index":13298,"word":"lightly","scan_page":154,"method":"printed"}]]]},
+    {"item":5149,"page":1,"offset_subtracted":200,"source_sample":"Say to Schiff intercessor symbol [word] assessment today criminating all conspiration swells Harvest practically finished Threshing shows yield larger than estimated Crops so large that farmers have great difficulty in getting it ready for market refections azure tipsys so fidgety lists tonnage last year Best estimates indicate increase over last year of twenty millions bushels wheat and other grains in proportion","tokens":[["Say",[{"cipher_index":20010,"plain_index":19810,"word":"saccharine","scan_page":220,"method":"printed"}]],["to",[{"cipher_index":22484,"plain_index":22284,"word":"terrifying","scan_page":244,"method":"printed"}]],["Schiff",[]],["intercessor",[{"cipher_index":12099,"plain_index":11899,"word":"injunction","scan_page":140,"method":"printed"}]],["symbol",[{"cipher_index":22083,"plain_index":21883,"word":"suit","scan_page":240,"method":"printed"}]],["[word]",[]],["assessment",[{"cipher_index":1626,"plain_index":1426,"word":"argued","scan_page":36,"method":"printed"}]],["today",[]],["criminating",[{"cipher_index":5857,"plain_index":5657,"word":"counsel","scan_page":78,"method":"printed"}]],["all",[{"cipher_index":775,"plain_index":575,"word":"affable","scan_page":27,"method":"printed"}]],["conspiration",[{"cipher_index":5221,"plain_index":5021,"word":"confident","scan_page":72,"method":"printed"}]],["swells",[{"cipher_index":22044,"plain_index":21844,"word":"success","scan_page":240,"method":"printed"}]],["Harvest",[{"cipher_index":10557,"plain_index":10357,"word":"guiltiness","scan_page":125,"method":"printed"}]],["practically",[{"cipher_index":17064,"plain_index":16864,"word":"polished","scan_page":190,"method":"printed"}]],["finished",[]],["Threshing",[]],["shows",[{"cipher_index":20670,"plain_index":20470,"word":"seventieth","scan_page":226,"method":"printed"}]],["yield",[{"cipher_index":23973,"plain_index":23773,"word":"wilfully","scan_page":259,"method":"printed"}]],["larger",[]],["than",[{"cipher_index":22303,"plain_index":22103,"word":"table","scan_page":243,"method":"printed"}]],["estimated",[{"cipher_index":8246,"plain_index":8046,"word":"enslaver","scan_page":102,"method":"printed"}]],["Crops",[]],["so",[{"cipher_index":21144,"plain_index":20944,"word":"slater","scan_page":231,"method":"printed"}]],["large",[{"cipher_index":12951,"plain_index":12751,"word":"kneeling","scan_page":149,"method":"printed"}]],["that",[{"cipher_index":22308,"plain_index":22108,"word":"tack","scan_page":243,"method":"printed"}]],["farmers",[]],["have",[{"cipher_index":10593,"plain_index":10393,"word":"gymnast","scan_page":125,"method":"row"}]],["great",[{"cipher_index":10239,"plain_index":10039,"word":"glue","scan_page":122,"method":"printed"}]],["difficulty",[{"cipher_index":6843,"plain_index":6643,"word":"deserve","scan_page":88,"method":"printed"}]],["in",[{"cipher_index":11426,"plain_index":11226,"word":"immersion","scan_page":134,"method":"printed"}]],["getting",[{"cipher_index":9906,"plain_index":9706,"word":"gable","scan_page":119,"method":"printed"}]],["it",[{"cipher_index":12385,"plain_index":12185,"word":"intinfating","scan_page":143,"method":"printed"}]],["ready",[{"cipher_index":18410,"plain_index":18210,"word":"racer","scan_page":204,"method":"printed"}]],["for",[{"cipher_index":9330,"plain_index":9130,"word":"fixture","scan_page":113,"method":"printed"}]],["market",[{"cipher_index":13916,"plain_index":13716,"word":"-","scan_page":159,"method":"printed"}]],["refections",[]],["azure",[{"cipher_index":1900,"plain_index":1700,"word":"at","scan_page":38,"method":"printed"}]],["tipsys",[]],["so",[{"cipher_index":21144,"plain_index":20944,"word":"slater","scan_page":231,"method":"printed"}]],["fidgety",[{"cipher_index":9016,"plain_index":8816,"word":"far","scan_page":110,"method":"printed"}]],["lists",[{"cipher_index":13394,"plain_index":13194,"word":"less","scan_page":153,"method":"printed"}]],["tonnage",[{"cipher_index":22503,"plain_index":22303,"word":"than","scan_page":245,"method":"printed"}]],["last",[{"cipher_index":12968,"plain_index":12768,"word":"knobbed","scan_page":149,"method":"printed"}]],["year",[{"cipher_index":23960,"plain_index":23760,"word":"widow","scan_page":259,"method":"printed"}]],["Best",[{"cipher_index":2382,"plain_index":2182,"word":"become","scan_page":43,"method":"printed"}]],["estimates",[]],["indicate",[{"cipher_index":11648,"plain_index":11448,"word":"inappropriate","scan_page":136,"method":"printed"}]],["increase",[{"cipher_index":11581,"plain_index":11381,"word":"impregnated","scan_page":135,"method":"printed"}]],["over",[{"cipher_index":15720,"plain_index":15520,"word":"operated","scan_page":177,"method":"printed"}]],["last",[{"cipher_index":12968,"plain_index":12768,"word":"knobbed","scan_page":149,"method":"printed"}]],["year",[{"cipher_index":23960,"plain_index":23760,"word":"widow","scan_page":259,"method":"printed"}]],["of",[{"cipher_index":15439,"plain_index":15239,"word":"novitiate","scan_page":174,"method":"printed"}]],["twenty",[{"cipher_index":22775,"plain_index":22575,"word":"trammelled","scan_page":247,"method":"printed"}]],["millions",[]],["bushels",[]],["wheat",[{"cipher_index":23689,"plain_index":23489,"word":"vouching","scan_page":256,"method":"printed"}]],["and",[{"cipher_index":1022,"plain_index":822,"word":"allure","scan_page":30,"method":"row"}]],["other",[{"cipher_index":15667,"plain_index":15467,"word":"ogre","scan_page":176,"method":"printed"}]],["grains",[{"cipher_index":10159,"plain_index":9959,"word":"give","scan_page":121,"method":"printed"}]],["in",[{"cipher_index":11426,"plain_index":11226,"word":"immersion","scan_page":134,"method":"printed"}]],["proportion",[{"cipher_index":17626,"plain_index":17426,"word":"probation","scan_page":196,"method":"printed"}]]]},
+    {"item":5157,"page":1,"offset_subtracted":400,"source_sample":"Thanks for yours [word] Wrote you yesterday venturing came uncomfortably Nichols to give imply sit chewing on box and artfully taking steps for indefatigable assist to addle submitting panacea ambling can be [word] bass pandemonium expect unmistakable coming Enoch surely [word] curvature very convener","tokens":[["Thanks",[{"cipher_index":22307,"plain_index":21907,"word":"sunk","scan_page":241,"method":"printed"}]],["for",[{"cipher_index":9330,"plain_index":8930,"word":"feint","scan_page":111,"method":"printed"}]],["yours",[]],["[word]",[]],["Wrote",[{"cipher_index":23946,"plain_index":23546,"word":"walnut","scan_page":257,"method":"printed"}]],["you",[{"cipher_index":23978,"plain_index":23578,"word":"wanned","scan_page":257,"method":"printed"}]],["yesterday",[{"cipher_index":23970,"plain_index":23570,"word":"warder","scan_page":257,"method":"printed"}]],["venturing",[{"cipher_index":23317,"plain_index":22917,"word":"under","scan_page":251,"method":"printed"}]],["came",[{"cipher_index":3413,"plain_index":3013,"word":"bridegroom","scan_page":52,"method":"printed"}]],["uncomfortably",[{"cipher_index":22884,"plain_index":22484,"word":"to","scan_page":246,"method":"printed"}]],["Nichols",[]],["to",[{"cipher_index":22484,"plain_index":22084,"word":"symbolical","scan_page":242,"method":"printed"}]],["give",[{"cipher_index":9959,"plain_index":9559,"word":"friglit","scan_page":117,"method":"printed"}]],["imply",[{"cipher_index":11340,"plain_index":10940,"word":"horn","scan_page":131,"method":"printed"}]],["sit",[{"cipher_index":20855,"plain_index":20455,"word":"set","scan_page":226,"method":"printed"}]],["chewing",[]],["on",[{"cipher_index":15172,"plain_index":14772,"word":"mown","scan_page":169,"method":"printed"},{"cipher_index":15497,"plain_index":15097,"word":"nicely","scan_page":172,"method":"printed"}]],["box",[{"cipher_index":2886,"plain_index":2486,"word":"bill","scan_page":46,"method":"printed"}]],["and",[{"cipher_index":1022,"plain_index":622}]],["artfully",[{"cipher_index":1509,"plain_index":1109,"word":"answer","scan_page":33,"method":"row"}]],["taking",[{"cipher_index":22125,"plain_index":21725,"word":"stretching","scan_page":239,"method":"printed"}]],["steps",[]],["for",[{"cipher_index":9330,"plain_index":8930,"word":"feint","scan_page":111,"method":"printed"}]],["indefatigable",[{"cipher_index":11619,"plain_index":11219,"word":"immediate","scan_page":134,"method":"printed"}]],["assist",[{"cipher_index":1644,"plain_index":1244,"word":"appeal","scan_page":34,"method":"printed"}]],["to",[{"cipher_index":22484,"plain_index":22084,"word":"symbolical","scan_page":242,"method":"printed"}]],["addle",[{"cipher_index":396,"plain_index":24996,"word":"washington","scan_page":271,"method":"printed"}]],["submitting",[]],["panacea",[{"cipher_index":15897,"plain_index":15497,"word":"on","scan_page":176,"method":"printed"}]],["ambling",[]],["can",[{"cipher_index":3430,"plain_index":3030,"word":"brigandage","scan_page":52,"method":"printed"}]],["be",[{"cipher_index":2135,"plain_index":1735,"word":"attacking","scan_page":39,"method":"printed"}]],["[word]",[]],["bass",[]],["pandemonium",[{"cipher_index":15898,"plain_index":15498,"word":"once","scan_page":176,"method":"printed"}]],["expect",[{"cipher_index":8528,"plain_index":8128,"word":"epithet","scan_page":103,"method":"printed"}]],["unmistakable",[{"cipher_index":23058,"plain_index":22658,"word":"trial","scan_page":248,"method":"printed"}]],["coming",[{"cipher_index":4639,"plain_index":4239,"word":"cit","scan_page":64,"method":"printed"}]],["Enoch",[{"cipher_index":24055,"plain_index":23655,"word":"week","scan_page":258,"method":"printed"}]],["surely",[{"cipher_index":21956,"plain_index":21556,"word":"state","scan_page":237,"method":"printed"}]],["[word]",[]],["curvature",[{"cipher_index":6057,"plain_index":5657,"word":"counsel","scan_page":78,"method":"printed"}]],["very",[{"cipher_index":23348,"plain_index":22948,"word":"undid","scan_page":251,"method":"printed"}]],["convener",[{"cipher_index":5421,"plain_index":5021,"word":"confident","scan_page":72,"method":"printed"}]]]},
+    {"item":5157,"page":2,"offset_subtracted":400,"source_sample":"The assist as I am advised depends upon a costliness reckless and handsome diverging to visible surfeit thinking daguerreotype","tokens":[["The",[{"cipher_index":22313,"plain_index":21913,"word":"superficial","scan_page":241,"method":"row"}]],["assist",[{"cipher_index":1644,"plain_index":1244,"word":"appeal","scan_page":34,"method":"printed"}]],["as",[{"cipher_index":1528,"plain_index":1128,"word":"antecessor","scan_page":33,"method":"printed"}]],["I",[{"cipher_index":3461,"plain_index":3061,"word":"british","scan_page":52,"method":"printed"},{"cipher_index":4061,"plain_index":3661,"word":"casing","scan_page":58,"method":"printed"},{"cipher_index":9361,"plain_index":8961,"word":"ferment","scan_page":111,"method":"printed"},{"cipher_index":11101,"plain_index":10701,"word":"helping","scan_page":129,"method":"printed"},{"cipher_index":11179,"plain_index":10779,"word":"hibernate","scan_page":129,"method":"printed"},{"cipher_index":11222,"plain_index":10822},{"cipher_index":19154,"plain_index":18754,"word":"refuted","scan_page":209,"method":"printed"},{"cipher_index":21444,"plain_index":21044,"word":"smashing","scan_page":232,"method":"printed"},{"cipher_index":23261,"plain_index":22861,"word":"unborn","scan_page":250,"method":"printed"}]],["am",[{"cipher_index":881,"plain_index":481,"word":"admonish","scan_page":26,"method":"printed"}]],["advised",[{"cipher_index":543,"plain_index":143,"word":"abstention","scan_page":23,"method":"printed"}]],["depends",[]],["upon",[{"cipher_index":23163,"plain_index":22763,"word":"turpentine","scan_page":249,"method":"printed"}]],["a",[{"cipher_index":1,"plain_index":24601,"word":"aberdeen","scan_page":268,"method":"printed"}]],["costliness",[{"cipher_index":5638,"plain_index":5238,"word":"constitutional","scan_page":74,"method":"printed"}]],["reckless",[]],["and",[{"cipher_index":1022,"plain_index":622}]],["handsome",[{"cipher_index":10481,"plain_index":10081,"word":"goggle","scan_page":122,"method":"row"}]],["diverging",[{"cipher_index":7317,"plain_index":6917,"word":"direct","scan_page":91,"method":"printed"}]],["to",[{"cipher_index":22484,"plain_index":22084,"word":"symbolical","scan_page":242,"method":"printed"}]],["visible",[{"cipher_index":23431,"plain_index":23031,"word":"united","scan_page":252,"method":"printed"}]],["surfeit",[{"cipher_index":21960,"plain_index":21560,"word":"states","scan_page":237,"method":"row"}]],["thinking",[{"cipher_index":22353,"plain_index":21953,"word":"supreme","scan_page":241,"method":"printed"}]],["daguerreotype",[{"cipher_index":6107,"plain_index":5707,"word":"court","scan_page":79,"method":"printed"}]]]},
+    {"item":5159,"page":3,"offset_subtracted":400,"source_sample":"Chewing should be sit gallery [word] on [word] argentine artfully daguerreotype will sooty argentine lapsable can be revenues indefatigably trustee assist from lapsable handsome diverging to thinking daguerreotype visible surfeit as the reckless automaton [word] assist assured to be perfected starting chewing may be [word] blenching pacing genuine","tokens":[["Chewing",[]],["should",[{"cipher_index":20650,"plain_index":20250,"word":"secession","scan_page":224,"method":"printed"}]],["be",[{"cipher_index":2135,"plain_index":1735,"word":"attacking","scan_page":39,"method":"printed"}]],["sit",[{"cipher_index":20855,"plain_index":20455,"word":"set","scan_page":226,"method":"printed"}]],["gallery",[{"cipher_index":9730,"plain_index":9330,"word":"for","scan_page":115,"method":"printed"}]],["[word]",[]],["on",[{"cipher_index":15172,"plain_index":14772,"word":"mown","scan_page":169,"method":"printed"},{"cipher_index":15497,"plain_index":15097,"word":"nicely","scan_page":172,"method":"printed"}]],["[word]",[]],["argentine",[{"cipher_index":1422,"plain_index":1022,"word":"and","scan_page":32,"method":"printed"}]],["artfully",[{"cipher_index":1509,"plain_index":1109,"word":"answer","scan_page":33,"method":"row"}]],["daguerreotype",[{"cipher_index":6107,"plain_index":5707,"word":"court","scan_page":79,"method":"printed"}]],["will",[{"cipher_index":23774,"plain_index":23374,"word":"vicinity","scan_page":255,"method":"printed"}]],["sooty",[{"cipher_index":21255,"plain_index":20855,"word":"sit","scan_page":230,"method":"printed"}]],["argentine",[{"cipher_index":1422,"plain_index":1022,"word":"and","scan_page":32,"method":"printed"}]],["lapsable",[{"cipher_index":12941,"plain_index":12541,"word":"judgment","scan_page":147,"method":"printed"}]],["can",[{"cipher_index":3430,"plain_index":3030,"word":"brigandage","scan_page":52,"method":"printed"}]],["be",[{"cipher_index":2135,"plain_index":1735,"word":"attacking","scan_page":39,"method":"printed"}]],["revenues",[]],["indefatigably",[]],["trustee",[{"cipher_index":22723,"plain_index":22323,"word":"then","scan_page":245,"method":"printed"}]],["assist",[{"cipher_index":1644,"plain_index":1244,"word":"appeal","scan_page":34,"method":"printed"}]],["from",[{"cipher_index":9583,"plain_index":9183,"word":"flee","scan_page":113,"method":"printed"}]],["lapsable",[{"cipher_index":12941,"plain_index":12541,"word":"judgment","scan_page":147,"method":"printed"}]],["handsome",[{"cipher_index":10481,"plain_index":10081,"word":"goggle","scan_page":122,"method":"row"}]],["diverging",[{"cipher_index":7317,"plain_index":6917,"word":"direct","scan_page":91,"method":"printed"}]],["to",[{"cipher_index":22484,"plain_index":22084,"word":"symbolical","scan_page":242,"method":"printed"}]],["thinking",[{"cipher_index":22353,"plain_index":21953,"word":"supreme","scan_page":241,"method":"printed"}]],["daguerreotype",[{"cipher_index":6107,"plain_index":5707,"word":"court","scan_page":79,"method":"printed"}]],["visible",[{"cipher_index":23431,"plain_index":23031,"word":"united","scan_page":252,"method":"printed"}]],["surfeit",[{"cipher_index":21960,"plain_index":21560,"word":"states","scan_page":237,"method":"row"}]],["as",[{"cipher_index":1528,"plain_index":1128,"word":"antecessor","scan_page":33,"method":"printed"}]],["the",[{"cipher_index":22313,"plain_index":21913,"word":"superficial","scan_page":241,"method":"row"}]],["reckless",[]],["automaton",[{"cipher_index":1840,"plain_index":1440,"word":"arises","scan_page":36,"method":"printed"}]],["[word]",[]],["assist",[{"cipher_index":1644,"plain_index":1244,"word":"appeal","scan_page":34,"method":"printed"}]],["assured",[{"cipher_index":1670,"plain_index":1270,"word":"appetite","scan_page":34,"method":"printed"}]],["to",[{"cipher_index":22484,"plain_index":22084,"word":"symbolical","scan_page":242,"method":"printed"}]],["be",[{"cipher_index":2135,"plain_index":1735,"word":"attacking","scan_page":39,"method":"printed"}]],["perfected",[{"cipher_index":16286,"plain_index":15886,"word":"palpitating","scan_page":180,"method":"printed"}]],["starting",[{"cipher_index":21548,"plain_index":21148,"word":"soaking","scan_page":233,"method":"printed"}]],["chewing",[]],["may",[{"cipher_index":14033,"plain_index":13633,"word":"lumbering","scan_page":158,"method":"printed"}]],["be",[{"cipher_index":2135,"plain_index":1735,"word":"attacking","scan_page":39,"method":"printed"}]],["[word]",[]],["blenching",[{"cipher_index":2616,"plain_index":2216,"word":"before","scan_page":44,"method":"printed"}]],["pacing",[{"cipher_index":15813,"plain_index":15413,"word":"occurred","scan_page":176,"method":"printed"}]],["genuine",[{"cipher_index":9877,"plain_index":9477,"word":"fourteenth","scan_page":116,"method":"printed"}]]]}
+  ]
+}

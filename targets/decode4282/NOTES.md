@@ -112,3 +112,22 @@ The three open signs were considered during the review; they are not unexamined 
 - [x] statistical validation (14 October 2026): `python docs/_validate.py decode4282 --write` returned **pass** on the literal aligned values. Latin score −2.170 per letter; 200 random keys mean −4.847 (z=9.5); six shuffled-ciphertext refits best −3.479 (mean −3.506). The random-start real-text annealer reached −2.170. The test fixes null positions and does not validate the unknown codes or contextual restorations. See profile.json validation and validation.tsv.
 
 The unchecked items record work not performed; they are not disguised as completed or inapplicable. The present task is to submit the contributed solution with its limitations, not to undertake a new archival solving campaign or overwrite the prior group history. The required site build and submission checks are recorded with the pull request.
+
+## Proposed corrections from an independent verification (5 Dec 2026, Brandon Murphy, PR #1336)
+
+Brandon Murphy broke R4282 a second time from the DECODE images alone (new transcription, homophonic annealing with
+nulls on the repository Latin model, a control on known Latin), before this folder was opened; the files are in
+[`../riksarkivet1628/r4282_verification/`](../riksarkivet1628/r4282_verification/README.md). **The key agrees with the
+key here in every letter value and the reading agrees**, except in two places where his transcription differs from this
+one. They are recorded as proposals, not applied: one reader, enlarged crops, the comparison after the fact not blind,
+and the images were not re-examined in review.
+
+- Line 18 ends with a group of four signs that `transcription.txt` does not have (`fu5m` = *se*), giving *omnes pre se contemnit* where the reading here has *omnes prae contemnit*.
+- Line 12, last group: the second sign is a mu (the same sign as n elsewhere), not the null class 26, so *Anglo* is written out and not restored.
+
+If both hold, the conservative floor moves from 773/805 to 780/808 non-null signs (96.02% to 96.53%) and the restored
+words from five to four. Also reported there and not adopted: his key has the nulls as the plain Latin letters
+a b c d e f g h i o u, the vowels as the other Latin letters in pairs, and the consonants as Greek letters and the
+figures 4 5 7 8; and a date inferred from the contents only (England between 17 Nov 1558 and 15 Jan 1559, sign 38 the
+Queen, 37 Philip of Spain), which this folder deliberately does not adopt (see Remaining gaps: no identification is
+inferred from the contents). The DECODE date stays as queued.

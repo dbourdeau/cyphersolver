@@ -1,0 +1,21 @@
+# UNITÉ 98v.10
+
+## Record chains_all.json : 98v.10
+- style: "numeral-like glyphs: 3, a crossed double bar ‡, a flat sin-stroke, 6-hook, closed 9-loop, 4, a hook like ﭺ, inverted V with a dot inside (like ٨), double triangle, //, a ra-like hook, U, 2; divider = dotted alif stroke; no red gloss"
+- red_gloss: false
+- technique_note: "98v l.9 (introduction): ومما كتبته له اسبغ الله ظلاله من نظمي الصعب ('and of what I wrote to him, may God make his shade ample, from my difficult verse'). 99r l.1: فحله وكتبه وارسله ('he solved it, wrote it out and sent it'), no وهو; then the verse (l.2-3) and l.4 فاذا حذف الوسط بقي ('if the middle is dropped, there remains') with the shortened verse (l.5-6)."
+- notes: "The only plaintext after the block is the 99r verse (99r l.1 follows the block directly; 99r l.7 starts the next item). The compiler wrote this one himself ('من نظمي'). Clean page; stain at 99r top."
+- fit_check: "count fits the shortened form only (51 signs vs 50 letters, 12 groups vs 12 words), but the group lengths do not: cipher 2,4,2,5,4,4,5,5,6,5,4,5 against 4,4,3,3,6,6,4,2,5,3,4,6 (the cipher has two 2-sign groups, the verse one 2-letter word), and the cipher repeats one 5-sign group exactly (inverted-V, 6-hook, double triangle, 4, inverted-V: l.10 end and l.13 end), while neither form of the verse repeats a word. A letter-by-letter test also fails (the dal of حديث/قديم/المندل does not fall on one sign), forwards or reversed. The full form (62) is too long. Hypotheses: the block encodes a recombined or otherwise rearranged text (the compiler stresses that the verse works with its middle dropped), or a different text of about 51 letters; not established."
+- answered: "partial"
+- plaintext.text: "full (99r l.2-3): حديث قديم زوى نشر اريج شذا مندل عاطر / فحرك لي ساكنا كامنا خفوق على قلبي الطاير ; shortened (99r l.5-6): حديث قديم زوى شذا المندل العاطر / فحرك لي ساكنا على قلبي الطاير"
+
+## Ligne keys_eye/REPORT.md
+| 98v.10 | 51 | 50 shortened / 62 full | 0 | 17 | 5 | — | n/a | not keyed: the two written forms on f. 99r do not fit the observed groups under ordinary letter substitution. Catalogue 3942 remains open. |
+
+## keys_eye/98v.10.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 51
+- letters: "50 shortened / 62 full"
+- measures: {"signs_total": 51, "signs_by_line": [13, 15, 12, 11], "aligned_pairs": 0, "shapes": 17, "singleton_shapes": 5, "repeated_occurrences": 46, "consistency_letter": null, "consistency_skeleton": null, "letters_with_two_or_more_shapes": {}}
+- verdict: "not keyed: the two written forms on f. 99r do not fit the observed groups under ordinary letter substitution. Catalogue 3942 remains open."
+- notes: ["Read on the full-width master strips, with 2x zooms at both ends of each line. One loose ink dot before the tall loop in line 10 is separate from the signs. The tiny detached dot beneath the triangles in line 11 has no parallel under the matching group in lines 10 and 13.", "The dotted upright is a divider. The group at the end of line 11 continues on line 12 and the last group of line 12 continues on line 13. All twelve word groups end in a divider, including the final group.", "Groups 4 and 12 repeat all five shapes. Group 7 differs from both in the first shape alone. Neither written form repeats a word. The red gloss is absent. No letter values in the candidate-fit tests are adopted.", "The passage search scanned 12-word windows within each recorded passage, using Arabic letters after removing vocalization, kashida and punctuation. No window exactly matches all 12 lengths. Requiring words 4 and 12 to be identical increases the mismatch. The page-pass drafts are a search aid; this result does not exclude unrecorded wording."]

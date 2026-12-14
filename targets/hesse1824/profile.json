@@ -154,6 +154,12 @@
    "kind": "verification",
    "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): ct.txt and reading.txt (line-by-line cipher and reading); key 'bcdefg' with the slip list in decrypt.py.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "control",
+   "what": "Key replay added (replay.py, docs/_replay.py): decrypt.py's table (key bcdefg, +2..+7, no wrap) applied to ct.txt as written, without the SLIPS corrections, against the line-by-line reading in reading.txt ({x} = corrected slip); the omitted sign in zss_kkw takes a key letter and gives nothing. 158 of 169 signs give the reading's letter, 10 differ with a mark, one (d under key d) falls outside the table; 26 of 35 words are the table's output, 9 differ, all marked. Three {} marks sat on the wrong letter and were moved, no letter changed: wo{n}icht to won{i}cht, fra{g}en to fr{ag}en, die{s}{e}s to di{e}{s}es (also in the page's line-by-line block). Replay: reproduces.",
+   "result": "worked"
   }
  ],
  "outcome": {"validation": {"date": "2026-10-11", "verdict": "not applicable", "notes": "periodic Vigenere (period 6): the key is six shifts, not a substitution table, so a test that refits one value per sign does not apply"}, 

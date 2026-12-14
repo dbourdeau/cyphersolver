@@ -6,7 +6,7 @@
   {
    "id": "1078",
    "shelfmark": "Library of Congress, Manuscript Division, reproductions of AGI Papeles de Cuba leg. 2374; the 1078-system pages",
-   "date": "unknown",
+   "date": "1790-1795 (AGI dating of leg. 2374, PARES)",
    "year": 1795,
    "country": "Spain",
    "route": "Kentucky / Louisiana",
@@ -37,7 +37,7 @@
   {
    "id": "1096",
    "shelfmark": "Library of Congress, Manuscript Division, reproductions of AGI Papeles de Cuba leg. 2374; the 1096-system pages",
-   "date": "unknown",
+   "date": "1790-1795 (AGI dating of leg. 2374, PARES)",
    "year": 1795,
    "country": "Spain",
    "route": "Kentucky / Louisiana",
@@ -117,9 +117,9 @@
   "models": [
    "claude-opus-5-5"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-10-28",
-  "last_date": "2026-10-28"
+  "last_date": "2026-12-07"
  },
  "solution": [
   {
@@ -211,18 +211,49 @@
    "kind": "access",
    "what": "Looked for more anchors: Chu et al.'s Drive scans and spreadsheets deleted (404/410); no online copy of the LoC reproductions of AGI Cuba leg. 2374.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "sibling key",
+   "technique": [
+    "crib testing"
+   ],
+   "what": "Before the write-up, checked the Entick setting this repository already uses for the Jones 1802 code (archive.org bim_eighteenth-century_enticks-new-spelling-di_entick-john_1795_0, page image n198 = printed p. 163) at the 1096 anchor 163.[28]- glory: the page is GAR-GAZ (Gang'way to Gazehound), 39 lines in col. 1, so glory falls a few pages later. That setting does not fit the 1096 dictionary either.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "access",
+   "what": "PARES search for Wilkinson 1787-1807: AGI CUBA,2374 is catalogued (id 61524: 1790-1795, 450 hojas; senders Wilkinson, Moultrie, O'Fallon, Sebastián, Gayoso, Carondelet; recipients Miró, Moultrie, Gayoso, Carondelet), with siblings CUBA,2373 (1786-1796) and CUBA,2375 (1796-1813); the viewer answers \"No se han encontrado las imágenes\" for all three. For the write-up, the two page images printed by Chu, Valenti and Knight (arXiv 2010.04746 source files 3044-pt2.png and 3049.png) were used as the cipher snip.",
+   "result": "failed"
   }
  ],
  "outcome": {
   "method": "not solved",
-  "method_basis": "In progress: no scans obtained and no dictionary edition tested yet.",
+  "method_basis": "Attempted, text not obtained: neither dictionary was identified (every scanned edition tested is ruled out by page images or fit), the interpolating decoder reaches 58.6% on the held-out excerpt against the published 75.1%, and the remaining pages and decipherments need LoC/AGI scans that are not online.",
   "contribution": [
    "none"
   ],
-  "class": "unknown",
-  "fraction_read": "unknown",
+  "class": "not read",
+  "fraction_read": 0,
   "grades": "unknown",
   "verification": [],
-  "notes": "Neither dictionary identified; Entick London 1772-1800 and Murray 1804/1812, Webster 1806, Perry 1806 and the Johnson abridgements ruled out by page images or fit."
+  "notes": "Neither dictionary identified; Entick London 1772-1800 and Murray 1804/1812, Webster 1806, Perry 1806 and the Johnson abridgements ruled out by page images or fit.",
+  "credits": [
+   {
+    "who": "chuvalentiknight",
+    "role": "transcription",
+    "note": "transcriptions of the 1078 and 1096 pages and the wordbanks of known values (github c2huc2hu/wilkinson)",
+    "source": "https://github.com/c2huc2hu/wilkinson",
+    "published": true
+   },
+   {
+    "who": "chuvalentiknight",
+    "role": "prior solution",
+    "note": "partial machine decipherment, 75.1% of tokens on the held-out excerpt LoC 3044-3045; dictionary not identified",
+    "source": "https://arxiv.org/abs/2010.04746",
+    "published": true
+   }
+  ]
  }
 }

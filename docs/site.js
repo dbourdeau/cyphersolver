@@ -1,10 +1,10 @@
 // shared behaviour: theme, menu, active link, contents strip, card glow, interlinear tiles, queue filter
+import('./exhibit/main.js').catch(error=>console.warn('Exhibition enhancements unavailable',error));
 (function(){
-  // theme: stored choice wins, otherwise follow the OS
+  // theme: stored choice wins, otherwise dark (the site's own look, whatever the OS asks for)
   const root=document.documentElement;
   let stored=null; try{ stored=localStorage.getItem('theme'); }catch(e){}
-  const prefersLight=matchMedia('(prefers-color-scheme: light)').matches;
-  root.dataset.theme = stored || (prefersLight ? 'light' : 'dark');
+  root.dataset.theme = stored==='light' ? 'light' : 'dark';
   document.querySelectorAll('.nav .theme').forEach(b=>b.addEventListener('click',()=>{
     root.dataset.theme = root.dataset.theme==='dark' ? 'light' : 'dark';
     try{ localStorage.setItem('theme', root.dataset.theme); }catch(e){}
@@ -50,7 +50,7 @@ function renderTiles(el, items){
   let asked=false;
   const fill=()=>{ if(asked) return; asked=true;
     fetch('menu.json').then(r=>r.ok?r.json():Promise.reject()).then(m=>{
-      panel.insertAdjacentHTML('afterbegin',m.groups);
+      panel.querySelector('.foot').insertAdjacentHTML('beforebegin',m.groups);
       const here=location.href.split('#')[0];
       panel.querySelectorAll('.grp a').forEach(a=>{ if(a.href===here) a.setAttribute('aria-current','page'); });
       const all=panel.querySelector('.foot .all'); if(all) all.textContent=m.all;
@@ -70,7 +70,7 @@ function renderTiles(el, items){
     if(!navigator.clipboard) return;
     navigator.clipboard.writeText(text).then(()=>{ const was=el.textContent; el.textContent=done; setTimeout(()=>{ el.textContent=was; },1400); },()=>{});
   };
-  document.querySelectorAll('.cite [data-copy]').forEach(b=>b.addEventListener('click',()=>copy(b.dataset.copy,b,'Copied')));
+  document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',()=>copy(b.dataset.copy,b,'Copied')));
   // each section heading carries a link to itself; a click copies the address
   document.querySelectorAll('main h2[id], main h3[id]').forEach(h=>{
     const a=document.createElement('a'); a.className='hlink'; a.href=pageUrl+'#'+h.id; a.textContent='#';
@@ -107,8 +107,14 @@ function renderTiles(el, items){
     if(folds.length>=3){ const t=document.createElement('div'); t.className='sectools'; t.appendChild(makeToggle()); list.appendChild(t); }
     box.append(list,btn); document.body.appendChild(box); document.body.classList.add('has-secnav');
     // a page with a table or a figure wider than the text column keeps the rail off it until the window has room for both
-    const mainEl=toc.closest('main'), mw=mainEl.getBoundingClientRect().width;
-    if([...mainEl.querySelectorAll(':scope > *, :scope > section > *')].some(e=>e.getBoundingClientRect().width>mw+60)) document.body.classList.add('has-wide');
+    const mainEl=toc.closest('main');
+    const railSpace=()=>{
+      const wide=mainEl.offsetWidth>980 || document.querySelector('.khero') ||
+        [...mainEl.querySelectorAll(':scope > *, :scope > section > *')].some(e=>e.offsetWidth>1040);
+      document.body.classList.toggle('has-wide',!!wide);
+    };
+    railSpace();
+    new ResizeObserver(railSpace).observe(document.documentElement);
     // the button gets out of the way while the reader scrolls down, and returns on the way up or at rest
     let lastY=scrollY, rest=0;
     addEventListener('scroll',()=>{ const y=scrollY; if(Math.abs(y-lastY)<8) return; box.classList.toggle('away',y>lastY&&!box.classList.contains('open')); lastY=y;
@@ -212,7 +218,7 @@ document.querySelectorAll('.showmore').forEach(b=>b.dataset.label=b.textContent)
 // (writeups.html#kind=ct&q=rome). Same toolbar as catalogue.html: each chip counts the entries it would show given
 // every other facet and the search, empty chips dim, each dropdown button names what is chosen in it.
 (function(){
-  const items=[...document.querySelectorAll('ul.wl li')]; if(!items.length) return;
+  const items=[...document.querySelectorAll('ul.wl li')]; if(!items.length||!document.querySelector('.cfilters')) return;   // only where the filter bar is
   const chips=[...document.querySelectorAll('.cfilters .chip[data-facet]')], q=document.getElementById('wq'),
         count=document.getElementById('wcount')||{}, reset=document.getElementById('wreset'),
         dds=[...document.querySelectorAll('.cfilters details.dd')];
@@ -358,14 +364,17 @@ document.querySelectorAll('.showmore').forEach(b=>b.dataset.label=b.textContent)
     if(!idx) return;
     const ts=terms(q); res.innerHTML=''; items=[]; sel=-1; input.removeAttribute('aria-activedescendant');
     nHits='';
-    if(!ts.length){ sn.textContent=''; msg(idx.length+' pages, sections and catalogue entries. Try a name, a place, a shelfmark, a year or a word of the cipher.'); return; }
+    if(!ts.length&&!box.acceptEntry){ sn.textContent=''; msg(idx.length+' pages, sections and catalogue entries. Try a name, a place, a shelfmark, a year or a word of the cipher.'); return; }
     const whole=fold(q.replace(/"/g,'')).trim();
-    const hits=[]; for(const r of idx){ const s=score(r,ts,whole); if(s) hits.push([s,r]); }
+    const hits=[]; for(const r of idx){
+      if(box.acceptEntry && !box.acceptEntry(r.e)) continue;
+      const s=ts.length?score(r,ts,whole):Number(!r.e.h); if(s) hits.push([s,r]);
+    }
     hits.sort((a,b)=>b[0]-a[0]);
     const per={}, out=[];
     for(const [s,r] of hits){ const k=r.e.u.split('#')[0]; per[k]=(per[k]||0)+1; if(per[k]>3) continue; out.push(r); if(out.length>=40) break; }
     nHits=hits.length?hits.length+(hits.length===1?' match':' matches'):''; progress();
-    if(!out.length&&bodiesDone()){ msg('Nothing found for “'+q.trim()+'”.'); return; }
+    if(!out.length&&(!ts.length||bodiesDone())){ msg('No matching results. Try fewer filters or a different search.'); return; }
     if(!out.length&&!slowNet()){ msg('Nothing in the titles; still searching the full text…'); return; }
     if(slowNet()&&!fullAsked&&!bodiesDone()){ const b=document.createElement('button'); b.type='button'; b.className='sfull'; b.textContent='Also search the full text (about 8 MB)';
       b.addEventListener('click',()=>{ fullAsked=true; b.remove(); loadBodies(); }); if(!out.length) msg('Nothing in the titles.'); res.appendChild(b); }
@@ -380,6 +389,7 @@ document.querySelectorAll('.showmore').forEach(b=>b.dataset.label=b.textContent)
       a.appendChild(m);
       const sp=snippet(r,ts); if(sp){ const p=document.createElement('p'); p.className='srs'; p.appendChild(sp); a.appendChild(p); }
       a.addEventListener('click',()=>close());      // then the browser follows the link
+      box.decorateResult?.(a,e);
       res.appendChild(a); items.push(a);
     });
   }
@@ -400,6 +410,7 @@ document.querySelectorAll('.showmore').forEach(b=>b.dataset.label=b.textContent)
     sel=(sel+d+items.length)%items.length;
     items[sel].classList.add('on'); items[sel].scrollIntoView({block:'nearest'}); input.setAttribute('aria-activedescendant',items[sel].id);
   }
+  box.refreshResults=()=>render(input.value);
   btns.forEach(b=>b.addEventListener('click',open));
   closeBtn.addEventListener('click',close);
   box.addEventListener('click',e=>{ if(e.target===box) close(); });
@@ -419,16 +430,22 @@ document.querySelectorAll('.showmore').forEach(b=>b.dataset.label=b.textContent)
   if(qm && !document.getElementById('q')){ input.value=decodeURIComponent(qm[1].replace(/\+/g,' ')); open(); }
 })();
 // ledger timeline: drop-in entrance, year cursor, rich tooltip (hover, focus, tap to pin), legend filters
-// The drawing is in timeline.svg (_build_stats.py), fetched only where the screen is wide enough to show it: a phone
-// keeps the century columns beside it and never downloads the dots.
+// A phone shows the century summary first and can open the scrollable timeline.
 (function(){
   const wrap=document.querySelector('.tlwrap[data-src]'); if(!wrap) return;
   const wide=matchMedia('(min-width:761px)');
-  const boot=()=>{ if(!wide.matches || wrap.dataset.on) return; wrap.dataset.on='1';
+  const toggle=document.querySelector('.tl-expand');
+  const boot=()=>{ if((!wide.matches && !wrap.classList.contains('full-timeline')) || wrap.dataset.on) return; wrap.dataset.on='1';
     fetch(wrap.dataset.src).then(r=>r.ok?r.text():Promise.reject()).then(t=>{
       wrap.insertAdjacentHTML('afterbegin',t); wrap.style.aspectRatio=''; init(wrap.querySelector('svg.tl')); })
     .catch(()=>{ wrap.hidden=true; const m=document.querySelector('.tl-mini'); if(m) m.style.display='flex'; }); };
   boot(); wide.addEventListener('change',boot);
+  if(toggle) toggle.addEventListener('click',()=>{
+    const open=wrap.classList.toggle('full-timeline');
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.textContent=open?'Hide clickable timeline':'Show clickable timeline';
+    if(open) boot();
+  });
   function init(svg){
   const tip=wrap.querySelector('.tltip'), cur=svg.querySelector('.cursor'), curYr=cur&&cur.querySelector('.cur-yr');
   const pts=[...svg.querySelectorAll('.pt')];
@@ -466,7 +483,7 @@ document.querySelectorAll('.showmore').forEach(b=>b.dataset.label=b.textContent)
     tip.style.setProperty('--tx',x+'px'); tip.style.setProperty('--ty',y+'px');
     tip.style.setProperty('--ax',(cx-x)+'px'); tip.style.setProperty('--ox',(cx-x)+'px');
     requestAnimationFrame(()=>tip.classList.add('show'));
-    if(cur){ const c=p.querySelector('.core'); cur.setAttribute('transform',`translate(${c.getAttribute('cx')},0)`); curYr.textContent=d.year; cur.classList.add('on'); }
+    if(cur){ const c=p.querySelector('.core'); cur.setAttribute('transform',`translate(${c.getAttribute('cx')},0)`); curYr.textContent=d.swarm?'LJS 51':d.year; cur.classList.add('on'); }
   }
   function hide(){
     if(pinned) return;
@@ -498,7 +515,7 @@ document.querySelectorAll('.showmore').forEach(b=>b.dataset.label=b.textContent)
     pts.map(p=>{ const c=p.querySelector('.core'); return {p, x:+c.getAttribute('cx'), y:+c.getAttribute('cy'), base:+c.getAttribute('cy')+parseFloat(p.style.getPropertyValue('--dy'))}; })
       .sort((a,b)=>a.x-b.x).forEach(d=>{
         d.p.style.setProperty('--wave',(d.x/1000*260|0)+'ms');
-        if(!on.length || d.p.classList.contains('off')){ d.p.style.removeProperty('--fall'); return; }
+        if(!on.length || d.p.dataset.swarm || d.p.classList.contains('off')){ d.p.style.removeProperty('--fall'); return; }
         let li=lanes.findIndex(last=>d.x-last>=11); if(li<0){ li=lanes.length; lanes.push(0); } lanes[li]=d.x;
         d.p.style.setProperty('--fall',(d.base-9-li*13-d.y)+'px');
       });
@@ -531,7 +548,7 @@ document.querySelectorAll('.showmore').forEach(b=>b.dataset.label=b.textContent)
 // them (it sets [hidden], this sets .pg-cut), a link to a folded row opens the list as far as that row, and Ctrl+F
 // opens everything so the browser's own search still finds every line.
 (()=>{
-  const SPEC=[['ul.findings',40],['section.wsec > ul.list',50],['table.ctable > tbody',15],['.ccards',10],['ul.cqueue',20],['ul.rqs',15],['#cat tbody',40]];
+  const SPEC=[['ul.findings',40],['section.wsec > ul.list',50],['table.ctable:not(.ledger) > tbody',15],['.ccards',10],['ul.cqueue',20],['ul.rqs',15],['#cat tbody',40]];
   const pagers=[];
   SPEC.forEach(([sel,step])=>document.querySelectorAll('main '+sel).forEach(box=>{
     if(box.closest('.hero')||box.children.length<=step*1.5) return;
@@ -561,4 +578,13 @@ document.querySelectorAll('.showmore').forEach(b=>b.dataset.label=b.textContent)
   addEventListener('hashchange',reveal); reveal();
   addEventListener('keydown',e=>{ if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='f') pagers.forEach(p=>p.open(1e9)); });
   addEventListener('beforeprint',()=>pagers.forEach(p=>p.open(1e9)));
+})();
+
+// visitor counts: GoatCounter (cookieless; dashboard at https://cyphersolver.goatcounter.com), on the live site only
+(function(){
+  if(!/(^|\.)cyphersolver\.com$/.test(location.hostname)) return;
+  const s=document.createElement('script');
+  s.async=true; s.src='https://gc.zgo.at/count.js';
+  s.dataset.goatcounter='https://cyphersolver.goatcounter.com/count';
+  document.head.appendChild(s);
 })();

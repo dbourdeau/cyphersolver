@@ -1,0 +1,22 @@
+# UNITÉ 100v.6
+
+## Record chains_all.json : 100v.6
+- style: "same rounded letter/numeral-like alphabet as 100r.8: < (= alif), 4 (= lam), kaf-ha (= ya'), sad-loop (= ta'), waw-loop (= waw), ba-hook (= ba'), 7/V (= dal), 1 (= nun), 5-triangle (= ra'), lam-ha (= kaf), 'ayn-hook (= 'ayn), w (= qaf), mim-hook (= mim); divider = dotted alif stroke"
+- red_gloss: false
+- technique_note: "100v l.4-5 (introduction), exactly: ومما كتبه تاج الدين ابن المليح المخدوم المشار اليه / مما احضر الشيخ شهاب الدين المترجم وحله ('and of what Taj al-Din Ibn al-Malih, the aforementioned makhdum, wrote, among what al-Shaykh Shihab al-Din the translator brought, and he solved it'); no formula after the names. l.11: فحللته في الحال من راس القلم لسهولته وهو مشهور ('I solved it at once, off the head of the pen, because it was easy; and it is well known')."
+- notes: "Clean."
+- fit_check: "fits exactly: 52 signs = 52 letters; 19 groups = 19 words, group by group (2,3,2,2,2 / 3,2,2,2,2 / 5,2,3 / 4,4,2,2 / 4,4). Read through: < = ا (يا, او, لا x2, ان, بات, ما, ارعي), 4 = ل (ليل x2, طل, تطل, لا x2, لي, لو), kaf-ha = ي (ليل, لي, عندي, قمري, ارعي), w = ق, mim-hook = م and 5 = ر (قمري, قمرك, اسهرك), 'ayn-hook = ع (عندي, ارعي)."
+- answered: "yes"
+- plaintext.text: "يا ليل طل او لا تطل لا بد لي ان اسهرك / لو بات عندي قمري ما بت ارعي قمرك"
+- style de la chaîne citée 100r.8: "rounded letter- and numeral-like glyphs: < (= alif), 1 (= nun), 3/ba-hook (= ba'), 4 (= lam), lam-ha shape (= kaf), kaf-ha shape (= ya'), loop (= zay/za'), 5 (= ta'?), waw-loop (= waw), ha-hooks (= ha', jim), mim-like hook (= mim); divider = dotted alif stroke; no red gloss"
+
+## Ligne keys_eye/REPORT.md
+| 100v.6 | 52 | 52 | 52 | 16 | 2 | 98.0% / 98.0% (50 occ.) | n/a | partly consistent: one pronged sign reads ب in three places and س once; the other repeated shapes give a single letter. |
+
+## keys_eye/100v.6.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 52
+- letters: 52
+- measures: {"signs_total": 52, "letters_total": 52, "aligned_pairs": 52, "shapes": 16, "singleton_shapes": 2, "repeated_occurrences": 50, "consistency_letter": 0.98, "consistency_skeleton": 0.98, "letters_with_two_or_more_shapes": {"ي": ["S1", "S4"]}}
+- verdict: "partly consistent: one pronged sign reads ب in three places and س once; the other repeated shapes give a single letter."
+- notes: "The initial ي sign has a downward staff and two small cross-strokes absent from the similarly shaped ي-signs later. The pronged sign at س of اسهرك is visibly longer and perhaps has an additional shallow tooth, but the comparable ب signs also have variable teeth. They are grouped conservatively. The opening chevron of اسهرك is legible beside the damaged strip; full divider follows final قمرك. No red gloss."

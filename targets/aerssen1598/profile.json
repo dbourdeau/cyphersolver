@@ -1,0 +1,299 @@
+{
+ "schema_version": 1,
+ "target": "aerssen1598",
+ "title": "François van Aerssen to Johan van Oldenbarnevelt, Paris, 24 September and 30 October 1598 (NA 3.01.14 inv. 2016): cipher passages read in part with a 1598 key rebuilt from contemporary decipherments in the same file",
+ "documents": [
+  {
+   "id": "24sep1598",
+   "shelfmark": "Nationaal Archief 3.01.14 (Johan van Oldenbarnevelt), inv. 2016, scans 0046-0047 (cipher on 0046, one code on 0047)",
+   "date": "24 Sep 1598",
+   "year": 1598,
+   "country": "Dutch Republic",
+   "route": "Paris -> The Hague",
+   "places": {
+    "from": "Paris",
+    "to": "The Hague"
+   },
+   "language": "French",
+   "read": "read in part",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No contemporary decipherment of these passages in the 81-scan inventory; not printed in Haak RGP 80 (no asterisk in the inventory) nor in Vreede 1846.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 38,
+    "distinct": 28,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription/24sep1598_tokens.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans of inv. 2016, linked, not reproduced",
+    "image_quality": "good",
+    "notes": "Two passes: pass A and a blind pass B by separate Claude agents; 98.7% token agreement over both letters (transcription/agreement_A_B.txt). Too short for the read bar (about 110 characters of plaintext)."
+   }
+  },
+  {
+   "id": "30oct1598",
+   "shelfmark": "Nationaal Archief 3.01.14 (Johan van Oldenbarnevelt), inv. 2016, scans 0080-0081 (cipher on 0080 left foot, 0080 right, 0081 top)",
+   "date": "30 Oct 1598",
+   "year": 1598,
+   "country": "Dutch Republic",
+   "route": "Paris -> The Hague",
+   "places": {
+    "from": "Paris",
+    "to": "The Hague"
+   },
+   "language": "French",
+   "read": "read in part",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No contemporary decipherment of these passages in the 81-scan inventory; not printed in Haak RGP 80 (no asterisk in the inventory) nor in Vreede 1846.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 425,
+    "distinct": 100,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription/30oct1598_tokens.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans of inv. 2016, linked, not reproduced",
+    "image_quality": "good",
+    "notes": "Two passes (A and blind B), 457/463 tokens identical over both letters; A corrected from B in four places (h^→b^, 40→48', T^→1^, 95 added). Contemporary reference letters a…ss above the passages."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "The Aerssen syllabic nomenclator of targets/aerssen1601: numbers 1-109 with bars, crosses and ticks, plus Latin- and Greek-like signs, for letters, syllables, words and names. Same system in 1598 with partly different values; the 1598 key was rebuilt from the contemporary decipherments of other 1598 letters in the same file (key1598/).",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 105,
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "dots"
+  },
+  "diacritics": {
+   "used": true,
+   "note": "Bars above/below, crosses on name codes (10+ Roy, 21+ Bouillon, 25+ Villeroy, 32+ the States General, 34+ Prince Maurice), ticks on code words (48' traicté, 107')."
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "names",
+    "titles",
+    "common words"
+   ],
+   "unread_groups": 4
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "none",
+  "sibling_key": "targets/aerssen1601/key.tsv (1601, rebuilt by Feyseel Nur): source of the 50 fallback labels of key1598/KEY-1598.tsv. Not the 1607 Aerssen-Villeroy system of targets/aerssens1607 (homophonic letter signs plus two-digit nomenclator: 54 que, 22 la; here 54 so, 22 i).",
+  "notes": "distinct_symbols counts the token alphabet of the two target letters only."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Spot readings in the 7 Dec 2026 vetting of leads 4557-4558 (Bouillon, de l'entreprise, a-vo-ue-r, Monsieur de, le Roy and short phrases). No other reading found: Haak RGP 80 (not asterisked in the inventory title), Vreede 1846 (two OCR scans searched), repository targets and pull requests (searched 9 Dec 2026).",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "published key",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Brice Dudout runs the project; he did not check these transcriptions or readings. Claude agents mapped the file, transcribed (two passes, one blind), rebuilt the 1598 key from the glossed 1598 letters, pre-registered and ran the measurements, and read.",
+  "models": [
+   "Claude Opus 5.5 (Anthropic)"
+  ]
+ },
+ "solution": [
+  {
+   "kind": "access",
+   "what": "81 scans of inv. 2016 fetched from the Nationaal Archief public file service.",
+   "result": "worked"
+  },
+  {
+   "kind": "transcription",
+   "what": "464 tokens, two passes (A, blind B), 98.7% agreement.",
+   "result": "worked"
+  },
+  {
+   "kind": "sibling key",
+   "what": "targets/aerssen1601/key.tsv applied unchanged first: 430/464 tokens (92.7%) take a listed value.",
+   "result": "partial"
+  },
+  {
+   "kind": "verification",
+   "what": "First pre-registered measurement of the unchanged 1601 key on the 10 Aug 1598 worksheet (scan 0031): S = 0.607, controls max 0.067; FAIL. Same system, different 1598 values.",
+   "result": "failed"
+  },
+  {
+   "kind": "key from source",
+   "what": "1598 key rebuilt from 1,159 token-piece pairs of the contemporary decipherments of the letters of 7 June, 14 July, 10 Aug, 11 Sept and 9 Oct 1598 (149 labels; 50 more fall back to 1601). Letters of 13 and 19 June reserved and timestamped beforehand.",
+   "result": "worked"
+  },
+  {
+   "kind": "verification",
+   "what": "Second pre-registered single measurement (RFC 3161 DigiCert, verified) on the reserved 13 and 19 June letters, transcribed blind to the key: 655 pairs, S = 0.873, controls max 0.090; PASS (bar 0.85 and controls + 0.30).",
+   "result": "worked"
+  },
+  {
+   "kind": "reading",
+   "what": "30 Oct: 116/166 cipher words certain (0.699), 160/166 certain or probable; 24 Sep: 19/22. 34+ identified as Prince Maurice.",
+   "result": "partial"
+  },
+  {
+   "kind": "literature search",
+   "what": "Haak RGP 80, Vreede 1846, repository targets and pull requests.",
+   "result": "worked"
+  },
+  {
+   "kind": "control",
+   "what": "Maintainer review (round 27): RFC 3161 tokens and frozen hashes re-checked (two instruction files edited after freezing); reading recounted (30 Oct about 120/172 sure, 24 Sept 20/23); 1598 key compared with the 1601 key (107 shared labels, 65 same value, about ten conflicts); unedited decryptions generated from the frozen key.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key rebuilt from the contemporary decipherments (interlinear glosses and keyed lists) of Aerssen's other 1598 letters in the same file, inv. 2016, validated on reserved letters (key1598/MEASURE-1598.md).",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "decipherment with ambiguous key"
+  ],
+  "fraction_read": 0.718,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "scripts/count_reading.py on the working reading files: certain cipher words 116/166 (30 Oct) + 19/22 (24 Sep) = 135/188.",
+  "verification": [
+   "contemporary decipherment",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "texts": [
+   {
+    "doc": "24sep1598",
+    "label": "24 September 1598 (scans 0046-0047)",
+    "transcription": [
+     "transcription/24sep1598_tokens.txt"
+    ],
+    "reading": "reading_24sep1598.md",
+    "translation": "24sep1598_en.md",
+    "language": "fr",
+    "state": "read in part",
+    "cipher_markup": "⟦⟧",
+    "read_share": 0.864,
+    "summary": "Aerssen reports that Bouillon and he await the advice of Prince Maurice (34+) for the execution of an enterprise of great consequence that some had plotted; though past hope of relief, they would hold out alone. Bouillon believes a suspected agent is now at Breda.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (Opus 5.5), the model that made the reading, same session",
+     "date": "2026-12-09",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "Coherent but short (about 38 tokens); three probable words."
+    },
+    "decryption": "decryption_24sep1598.txt"
+   },
+   {
+    "doc": "30oct1598",
+    "label": "30 October 1598 (scans 0080-0081)",
+    "transcription": [
+     "transcription/30oct1598_tokens.txt"
+    ],
+    "reading": "reading_30oct1598.md",
+    "translation": "30oct1598_en.md",
+    "language": "fr",
+    "state": "read in part",
+    "cipher_markup": "⟦⟧",
+    "read_share": 0.699,
+    "summary": "Bouillon's enterprises await the avowal of Prince Maurice; Balagny (?), who lost his principality of Cambrai and was forgotten in the treaty (Vervins), asks whether the States would own and help an attempt to surprise and defend a place with the King's tacit permission; Aerssen answers that the States are too stripped to support him with forces or means, distrusts Balagny and hopes to engage the King by connivance.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (Opus 5.5), the model that made the reading, same session",
+     "date": "2026-12-09",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "Sentences coherent, key validated (S = 0.873), but only 70% of cipher words certain under a strict rule; passage ii and codes 107', 62, 56, 57 open."
+    },
+    "decryption": "decryption_30oct1598.txt"
+   }
+  ],
+  "key_file": "key1598/KEY-1598.tsv",
+  "credits": [
+   {
+    "who": "feyseel",
+    "role": "key or decipherment used",
+    "note": "Aerssen 1601 key, targets/aerssen1601 (PR #22)",
+    "date": "2026-10-04",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/22"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "leads 4557 and 4558 (7 Dec 2026): documents found, dated and vetted, first spot readings with the 1601 key",
+    "date": "2026-12-07"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "Both letters transcribed twice (one blind pass), 1598 key rebuilt from the file's contemporary decipherments, two pre-registered measurements (1601 key on scan 0031 failed; 1598 key on reserved letters passed), read in part; by Claude agents run by Brice Dudout. Images linked only.",
+    "date": "2026-12-09"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Contemporary decipherments in inv. 2016: training material (7 June, 14 July, 10 Aug, 11 Sept, 9 Oct 1598) and test material (13 and 19 June 1598)"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "30 Oct homophones k^ (pe/ri), 60 (u/us), 8 (la/f)",
+    "blocker": "open-codes",
+    "detail": "Values chosen by context are marked probable; the decipherment list for this letter (references a...ss) is not in the file, but more training pairs can separate them."
+   },
+   {
+    "item": "30 Oct code 107', start of passage ii, codes 62, 56, 57, passage mm",
+    "blocker": "open-codes",
+    "detail": "Not attested in the 1598 training pairs; 107' is Cambrai by context."
+   },
+   {
+    "item": "words resting on the 50 labels that fall back to the 1601 key",
+    "blocker": "not-attempted",
+    "detail": "The reserved June letters (now usable as training) and the letters printed by Haak (3 and 11 Sept., 2 Oct. 1598) can attest them."
+   },
+   {
+    "item": "24 Sept: three holes in 23 cipher words",
+    "blocker": "open-codes",
+    "detail": "Over the short-text floor of two holes."
+   }
+  ],
+  "notes": "Read in part: 70% of cipher words certain, 96% certain or probable, with a 1598 key validated on reserved letters (S = 0.873, controls max 0.090). The earlier test of the unchanged 1601 key failed (0.607) and is kept in measure/. Images are not reproduced (Nationaal Archief, linked). Maintainer review 9 Dec 2026 (round 27): status in progress (gaps still workable: June letters and Haak's printed letters as further key material); unedited decryption files added; the instruction files of the test were edited after freezing (paths removed), undeclared; the key is the same nomenclator as aerssen1601 with about ten conflicting values, so a merge or a linked split is to be decided before a write-up."
+ }
+}

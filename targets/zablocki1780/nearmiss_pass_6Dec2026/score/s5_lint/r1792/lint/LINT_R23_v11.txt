@@ -1,0 +1,13 @@
+# AI work (Claude Opus 5.5, for Malcolm McBratney), not checked by a person. lint_1792_v11.py v1.1
+# reading readers/batch4/READING_R23.md; copy inputs/copies/CIPHER_No274.txt; key inputs/key_v8.tsv
+words 539 (split words joined); groups 746 (punctuation 58); N3 groups 6
+first-pass alignment: FAILS at word 157 of 539, line L13: rapport à une expédition [?militaire] on lui donn[e]
+missing lines: 0 
+banned forms: 0 
+corrections (word -> [?word], letters unchanged): 4
+  L13	rapport
+  L31	mais
+  L33	rapport
+  L37	rapport
+after corrections: whole piece aligns
+LINT CLEAN

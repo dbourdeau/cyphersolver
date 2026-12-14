@@ -1,0 +1,8 @@
+# Similarity between the first lip (106r rows) and the second lip (106v rows), A 1299, my tokens (stroke runs merged).
+# ratio = difflib SequenceMatcher on token lists; null = same ratio after shuffling the tokens of the 106v row (5000x).
+106r_r1 vs 106v_r1: ratio 0.41 (null mean 0.37, sd 0.07, P(null>=obs)=0.404); glyphs only 0.62; lengths 22 / 17
+   shared stretches (>=2 tokens): ['9 9 9 | 9', '| 4']
+106r_r2 vs 106v_r2: ratio 0.33 (null mean 0.26, sd 0.06, P(null>=obs)=0.246); glyphs only 0.27; lengths 20 / 16
+   shared stretches (>=2 tokens): ['|| 9', '4 ||']
+106r_r3 vs 106v_r3: ratio 0.23 (null mean 0.20, sd 0.06, P(null>=obs)=0.708); glyphs only 0.21; lengths 10 / 16
+   shared stretches (>=2 tokens): ['||| 9']

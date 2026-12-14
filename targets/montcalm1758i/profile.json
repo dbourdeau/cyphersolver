@@ -290,7 +290,9 @@
       "kind": "transcription",
       "what": "Two further blind readings agreed at groups 469, 476 and 685, bringing the total supported by two readings to 158/161. Groups 52, 251 and 638 remain open. See key/levis_second_readings.tsv.",
       "result": "partial"
-    }
+    },
+    {"date": "2026-12-09", "kind": "verification", "what": "Write-up sweep: status checked against the numbers (757 of 757 words read from Casgrain's print of the period decipherment; the in-progress reason, doubtful cells workable from the letters, was met by the settled cells and the Lévis readings); page docs/montcalm1758i.html and ledgers written.", "result": "worked"},
+    {"date": "2026-12-09", "kind": "literature search", "what": "Claims review of the page applied. DECODE keyword search through de-crypt.org (Montcalm, Massiac, Belle-Isle, Moras, Vaudreuil, Bougainville, Canada, Quebec, Levis, Casgrain, C11E, Colonies): no record of the table or the letters (search checked working on Wigorn, which returns the Lee records).", "result": "failed"}
    ],
   "outcome": {"validation": {"date": "2026-11-13", "model": "fr-1750-nospace", "file": "validation.tsv", "tokens": 1292, "types": 273, "tokens_per_type": 4.73, "score": -2.13, "nulls": {"random keys": {"n": 200, "mean": -3.164, "sd": 0.091, "max": -2.929, "z": 11.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.212, "sd": 0.01, "max": -2.198, "z": 8.4, "p": 0.1429}}, "power": -2.167, "verdict": "pass", "notes": "claimed per-occurrence score -2.13; polyphony 0.0; 15 unread tokens left out; annealer on the real text from random keys reached -2.167"}, 
     "class": "already solved",
@@ -314,13 +316,13 @@
         "role": "pointer",
         "date": "2026-11-19",
         "source": "https://github.com/dbourdeau/cyphersolver/pull/769#issuecomment-7017895101",
-        "note": "Brice Dudout identified the François de Lévis volume containing the comparator key and the two Blaye letters."
+        "note": "Brice Dudout pointed to the Lévis papers at Library and Archives Canada (MG18-K8), where the close-ups e000000080-81 showed a second copy of the Marine table."
       },
       {
         "who": "ajbeling",
         "role": "solution",
         "date": "2026-11-13",
-        "note": "Andrew Beling, with AI agents: identification of sheet e001295272 as the Marine's 1758 table for Montcalm (code I), its transcription in two blind passes and the test against Casgrain's letters; no new reading. Settled cells of 14 Nov: a second AI agent re-ran the figures and compared ten cells with the image on 15 Nov 2026 (five agree, five cannot be told apart at 775 px, none disagrees)."
+        "note": "Andrew Beling, with AI agents: identification of sheet e001295272 as the Marine's 1758 table for Montcalm (code I), its transcription in two blind passes and the test against Casgrain's letters; no new reading. Settled cells of 14 Nov: a second AI agent re-ran the figures and compared ten cells with the image on 15 Nov 2026 (five agree, five cannot be told apart at 775 px, none disagrees). Lévis readings, 19 Nov 2026 (PR #805): the 20 cells missing from the first photograph read and the doubtful cells reviewed on close-ups of the second copy; 158 of 161 with two agreeing readings."
       },
       {
         "who": "contemporary",
@@ -341,7 +343,7 @@
     "texts": [
       {
         "doc": "I1",
-        "label": "I1, Claude-Louis d'Espinchal, 26 August 1758",
+        "label": "I1, Massiac, 26 August 1758",
         "transcription": "letters/I1_groups.txt",
         "decryption": "letters/I1_decode.txt",
         "contemporary": "letters/I1_casgrain_fr.txt",
@@ -401,7 +403,7 @@
       },
       {
         "doc": "I4",
-        "label": "I4, Charles-Louis-Auguste Fouquet, 10 February 1759",
+        "label": "I4, Belle-Isle, 10 February 1759",
         "transcription": "letters/I4_groups.txt",
         "decryption": "letters/I4_decode.txt",
         "contemporary": "letters/I4_casgrain_fr.txt",
@@ -427,7 +429,7 @@
       {
         "item": "Marine key entries 52, 251 and 638",
         "blocker": "illegible",
-        "detail": "At 52 and 251 only one reader regarded the ending as clear. At 638 the two readings differ. The Lévis readings are in the concordance and follow-up files. The original frozen table remains in key/table_e001295272.tsv."
+        "detail": "Illegible on the available photographs. At 52 and 251 both readers agree but only one is sure of the ending; at 638 the readings are oient / orient (I3 m'ét-oient supports oient). The Lévis readings are in the concordance and follow-up files. The original frozen table remains in key/table_e001295272.tsv."
       }
     ],
     "notes": "No new plaintext: the letters were read by the clerks and printed by Casgrain. The contribution is the identification and transcription of the period table and its blind test. No other text in this code was found online (NOTES.md)."

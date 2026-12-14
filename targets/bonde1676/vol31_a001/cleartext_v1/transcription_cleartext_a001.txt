@@ -1,0 +1,77 @@
+# a001 clear text, diplomatic transcription v1.0 (first reader, AI agent), 11 Dec 2026
+# Source: Riksarkivet, Allmänna Fredskongresser vol 31, scan supplied to the contributor (order RA-FF 2026/099360),
+#   PDF "Allmänna Fredskongresser vol 31 01", sha256 d079c8d9c3633ca7db7a706e721b53b17c0806a82a2138a6d41425754a523ad3.
+#   PDF p.1 = letter recto (address, body to catchword); PDF p.2 = an opening: left half = letter verso (end of body,
+#   date, subscription, P.S.); right half blank (outer leaf). No archive foliation visible on the scan; references are PDF pages.
+# Read from a 300 dpi render; images filed in images/ (sha256 in images/IMAGE_HASHES.txt).
+# Conventions: original spelling kept; one output line = one manuscript line; [abc] = expansion of an abbreviation
+#   (superscript or colon-marked); [?] = illegible or not read with confidence (a letter or a word); w[?]d = letters
+#   not read; {CIPHER Rn} = a line of cipher figures, not re-transcribed here (frozen in ../transcription/a001_V31-01.txt);
+#   "-" at line end = word broken in the manuscript. Long s and short s are both given as s; u/v and i/j as written.
+#   Punctuation is approximate: the hand uses commas and semicolons loosely.
+
+== PDF p.1 (recto) ==
+[top left, docket in another hand, edge damaged:] [?] 2/12 Aug.
+[top left, same docket:] 1676.
+[address, top right:]
+Högwälborne H[er]r Grefwe, Sweriges Rijkes
+Råd och Extraordinaire Ambassadeur
+[body:]
+01 Edert Excellentz gunstige skrifwelse inhändigades iag förleden
+02 Måndags medh hollendska posten; Och som iag therutinnan förnam
+03 Edert Excell[entz] lyckelige ankompst, och then berömlige Ambassaden, Edert
+04 Excell[entz] anförtrodd ähr, för tyden att förwalta w[?]d fredzwärck, och
+05 ther hoos åstundar af mig ett stadigt brefwäxlande; altså hafwer
+06 iag intet litet att hugna mig öfwer thet höge och wälfattat förtroende,
+07 Hans May[estä]tt hafwer till Edert Excell[entz] dragit, att bruka thes förnäme pru-
+08 dence uthi ett sådant wichtigt wärck, hwarest then förfarenheet och pru-
+09 dence, Edert Excell[entz] så mångastädes tillförenne hafwer låtit lysa, nu
+10 får åter ett fritt rum, att gifwa werlden nyia actioner att berömma,
+11 och hwadan hwar och een Hans May[estä]ts troyne undersåtare hafwer att
+12 {CIPHER R1}
+13 {CIPHER R2}
+14 {CIPHER R3}
+15 {CIPHER R4} Hwarföre som hela
+16 wälfärden ther på beroor, kan Edert Excell[entz] sielf lätt döma, medh hwad
+17 lyckönskningar han samma wärck warder begynnandes, och
+18 i synnerheet af them, som uthom hwad publique interesset ther utinnan kan
+19 uersera, och så thet particuliere hafwa, att wara Edert Excellentz på
+20 all sätt tilgiordane, och sålunda uthi Edert Excell[entz] egen persons con-
+21 seruation och beröms förskaffande sitt största nöye satt hafwa; ibland
+22 hwilka iag ock tillägnar mig then ringaste platzen, som then till-
+23 förenne hafwer warit be[?]drat medh ett fauorabelt åskådande aff
+24 Edert Excell[entz] Hwarföre iag och nu medh så myckit större glädie
+25 antager then lägenheet, Edert Excell[entz] mig w[?]d handen gifwer, att
+[catchword, bottom right:] medh
+[bottom left, address/docket in another hand:] Til H[er]r Grefw B. Oxenstierna.
+[bottom centre, pencil, modern:] Bonde
+
+== PDF p.2, left half (verso) ==
+01 medh mine ödmiukeste bref Edert Excell[entz] städze upwachta, önskandes
+02 någet kunna contribuera till thes nöye; till thet ringaste skal thetta
+03 tiena migh att altijd upwijsa Edert Excell[entz] min hörsamma skyl-
+04 dighet, och om lyckan mig thet tilgifwer, at någon behaglig tienst ther-
+05 hoos att åstadkomma, skulle iag fatta så myckit större glädie, som
+06 iag säkert kan försäkra Edert Excell[entz] ingen med större redbogenheet heller
+07 ödmiukheet finnas
+08                Edert Excellentz
+[left margin:] Paris d[en] 28 Julij / 7 Augusti 1676
+[right, subscription:] Ödmiukeste tienare
+[signature, autograph flourish:] Carl[?] Bonde
+[P.S., lower left:]
+P. S.
+01 Hwad här passeras uti then af Hans May[estä]tt H[er]r Lillieroot
+02 och mig anförtrodde Commission, behagade E[dert] Excell[entz] gunstigst
+03 inhämpta iempte conduiten wij här warda therutinnan
+04 brukandes, af hoosgående copian af wår underdånige
+05 rapport till Hans May[estä]tt af thetta dato. Om Edert Excell[entz]
+06 behagade oss sine tankar här utinnan uptäckia,
+07 skulle wij skatta thet för een särdeles faueur. Om
+08 förskottet hoos H[er]r Adlercrona hafwer iag talt åtskillige
+09 reser med honom, och han hafwer lofwat sigh sielf
+10 skola hoos E[dert] Excell[entz] infinna med sitt ödmiuke swar.
+
+# Doubts (first reader): p.1 l.4 and l.25 "w[?]d" (same word shape twice; wård? widh? not read);
+#   p.1 l.23 "be[?]drat" (not read); p.1 l.17 "han" (could be "man"); p.1 l.11 "hwar och een" (read with moderate
+#   confidence; the shapes fit, the sense fits the singular verb "hafwer"); p.2 l.6 "redbogenheet" (redebogenheet?);
+#   p.2 P.S. l.7 "Om" (could be "Den"); docket at p.1 top left partly lost at the torn edge.

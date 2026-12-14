@@ -1,0 +1,52 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v3.json",
+ "name": "hpbk1896 (cat. 2575 & 2577) H3 - Untouched System B siblings (HPBK 533, 576, 578)",
+ "measured_at": "2026-12-05T18:29:44Z",
+ "manifest": "MANIFEST_v3.sha256",
+ "manifest_sha256": "88d8fb93f8472dc742b05325e34120a145a0ecd569941619929da44fae0cd4df",
+ "frozen_files": {
+  "PROTOCOL_v3.json": "109c458c904efb2191d5a540d0c49b75901918f411dd367d646d8fa0f1ec61df",
+  "key_v2_ascii.tsv": "4c3492903013f2a5b9443790ba02391f625235694a58c45b9ac88cb8011d6026",
+  "holdout_v3.txt": "6ef1acdca0c2a3087f269249fae5f8e59d490bd9565bf6206895ae78c193ecc5",
+  "reference_v3.txt": "3d048dc4a22fa1784f869f67c58db1108605beefce44a6238cb247bcf16ca743"
+ },
+ "git": {
+  "manifest_commit": "6a79c624385b9bcc476a409879acc99e17993128",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v3.sha256.tsr",
+   "time": "2026-12-05T18:29:28Z"
+  },
+  "head_at_measure": "6a79c624385b9bcc476a409879acc99e17993128"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.12.10",
+ "metric": "group",
+ "groups": 317,
+ "coverage": 0.6278,
+ "score": 0.4511,
+ "controls": {
+  "n": 9999,
+  "seed": 2577,
+  "best": 0.2303,
+  "p95": 0.0915,
+  "mean": 0.0145,
+  "sd": 0.0283,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.0001,
+ "z": 15.42,
+ "criterion": {
+  "threshold": 0.85,
+  "margin": 0.3,
+  "bar": 0.85
+ },
+ "verdict": "NOT VALIDATED"
+}

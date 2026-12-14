@@ -1,0 +1,37 @@
+# Explicit list of all 32 anchored triples on f.0732 present in frozen key375_v2 (415 codes)
+# Result: 31/32 (96.9%) exact matches; 1 mismatch at code 58 (k=57, B03 col 9, II/404: v2="ва" vs f.0754="вы")
+# Fixed beforehand: key375_v2 (415 codes), bare_0732_ct.txt, W=24, offset=0, parity=0.
+# Settled during Stage 12 alignment: "с.г.", "какого", and B03 12-col truncation.
+idx_1	idx_0	block	col	rank	code	v2_bigram	v2_sources	K2_bigram	f0754_bigram	v2_match	note
+1	0	B01	0	1	735	ке	5078	ке	ке	HIT	
+3	2	B01	2	1	989	юв	5012	юв	юв	HIT	
+4	3	B01	3	2	430	чы	5012	чы	чы	HIT	
+5	4	B01	4	1	427	-и	5078,5015	-и	-и	HIT	
+6	5	B01	5	2	715	т-	5078,5012	т-	т-	HIT	
+7	6	B01	6	1	250	рв	5012	рв	рв	HIT	
+8	7	B01	7	2	996	ио	5015,5012	ио	ио	HIT	
+9	8	B01	8	1	400	си	5078,5012	си	си	HIT	
+11	10	B01	10	1	336	ае	5078,5015,5012	ае	ае	HIT	
+12	11	B01	11	2	966	-т	5015,5012	-т	-т	HIT	
+15	14	B01	14	1	191	с-	5012	с-	с-	HIT	
+16	15	B01	15	2	200	ев	5078	ев	ев	HIT	
+17	16	B01	16	1	394	мс	5015	мс	мс	HIT	
+19	18	B01	18	1	167	ео	5015	ео	ео	HIT	
+23	22	B01	22	1	293	-е	5078,5015,5012	-е	-е	HIT	
+24	23	B01	23	2	444	п-	5078	п-	п-	HIT	
+26	25	B02	1	2	171	пл	5078	пл	пл	HIT	
+28	27	B02	3	2	715	т-	5078,5012	т-	т-	HIT	
+35	34	B02	10	1	219	ио	5015	ио	ио	HIT	
+37	36	B02	12	1	763	-л	5015	-л	-л	HIT	
+38	37	B02	13	2	875	се	5012	се	се	HIT	
+39	38	B02	14	1	276	--	5078,5015	--	--	HIT	
+45	44	B02	20	1	572	го	5012	го	го	HIT	
+46	45	B02	21	2	813	о-	5078	о-	о-	HIT	
+47	46	B02	22	1	179	-с	5078,5012	-с	-с	HIT	
+48	47	B02	23	2	295	ир	5078	ир	ир	HIT	
+51	50	B03	2	1	155	а-	5078,5012	а-	а-	HIT	
+55	54	B03	6	1	336	ае	5078,5015,5012	ае	ае	HIT	
+57	56	B03	8	1	364	он	5078	он	он	HIT	
+58	57	B03	9	2	404	ва	5078	ва	вы	MISMATCH	clerk encipherment slip on f.0732 (II/404="ва" 5x in K2; 404 is crisp in ink on f.0732 L07 gr.8-9)
+59	58	B03	10	1	933	ом	5012	ом	ом	HIT	
+60	59	B03	11	2	680	л-	5078,5012	л-	л-	HIT	

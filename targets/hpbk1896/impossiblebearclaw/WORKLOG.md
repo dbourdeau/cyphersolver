@@ -1,0 +1,10 @@
+# Worklog: targets/hpbk1896/impossiblebearclaw
+
+Contributor: `impossiblebearclaw` with `Google Gemini`.
+
+1. **Archival Acquisition & Pre-Holdout Freeze:** Acquired all 21 Cat. 2646 HPBK frames (`+ 1070, 1791`) at full native IIIF resolution from Koc University Digital Collections (`HPBK`), quarantined interlined holdout (`495, 536, 623`) and all 6 bare telegrams (`527, 546, 580, 587, 602, 644`), and stamped `protocol/SHA256SUMS_PRE_HOLDOUT.txt.tsr` via FreeTSA RFC 3161.
+2. **Independent Ottoman Corpus & Stage 04 `tools/holdout` (`v1`, `v2`):** Built a 2.09 MB public-domain Ottoman Turkish Arabic-script corpus from Internet Archive (`language:ota`, zero HPBK text). Ran `tools/holdout` on `v1` (`z = 20.61`, `p = 0.0001`) and `v2` (`z = 9.97`, `p = 0.0001`, `VALIDATED`).
+3. **Key v2 Calibration & Pre-Siblings Freeze:** Unified Riq'a `2` vs `3` (`22..29 -> 33..39`) across all 21 Cat. 2646 sheets, restored all 32 reverse-alphabetical letters (`67` down to `33`, resolving the PR #702 `49` `ل`/`ص` conflict), and stamped `protocol/SHA256SUMS_PRE_SIBLINGS.txt.tsr` BEFORE downloading any sibling sheets.
+4. **Blind Sibling Holdout (`v3`, Cat. 2575 & 2577):** Acquired `HPBK 533, 688, 576, 578, 599, 483`, ran two independent blind visual transcription passes, arbitrated disagreements, and ran `tools/holdout` -> `RESULT_v3.json` (`z = 15.42`, `p = 0.0001`, `0/9,999` controls).
+5. **Post-Holdout Clear Cribs (`725, 748, 726, 764, 732, 766, 727`):** Downloaded same-day clear archival sheets after `RESULT_v3.json` was frozen and measured.
+6. **Stage 05b Red-Team Cleanup:** Tested `HPBK:688` via 100 additive shifts and 24-restart SA (`9,999`-perm null) confirming it uses a separate rekeyed 2-digit Mabeyn table (scored honestly at `0` sure words); restored 5 dropped interlined 3-digit anchors (`122, 158, 255, 421, 472`) and recomputed accurate 24-sheet System B counts; upgraded `word_audit.tsv`, `reading.md`, and `verify_2646.py` with cross-line wrapped words, suffix-joined words, zero 1-letter fragments (except standalone `و`), and strict corpus+chancery+suffix lexicon enforcement.

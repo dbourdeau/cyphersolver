@@ -1,0 +1,54 @@
+{
+ "corpus_md5": "9c41576acdf36f4ca8267b6222b4f8c2",
+ "lexicon_size": 4285,
+ "real": 0.7931,
+ "letters": [
+  738,
+  790,
+  1182,
+  605
+ ],
+ "files": [
+  "r4/tx_s587R.txt",
+  "r4/tx_s584.txt",
+  "r4/tx_s582L.txt",
+  "r4/tx_s582R.txt"
+ ],
+ "A_stratified_key_20261112": {
+  "mean": 0.5669,
+  "max": 0.6697,
+  "ge_real": 0,
+  "rank": 1
+ },
+ "B_ciphertext_20261112": {
+  "mean": 0.6605,
+  "max": 0.6817,
+  "ge_real": 0,
+  "rank": 1
+ },
+ "U_unstratified_key_20261112": {
+  "mean": 0.7055,
+  "max": 0.8108,
+  "ge_real": 11,
+  "rank": 12
+ },
+ "A_stratified_key_7": {
+  "mean": 0.5668,
+  "max": 0.6628,
+  "ge_real": 0,
+  "rank": 1
+ },
+ "B_ciphertext_7": {
+  "mean": 0.6604,
+  "max": 0.6824,
+  "ge_real": 0,
+  "rank": 1
+ },
+ "U_unstratified_key_7": {
+  "mean": 0.7042,
+  "max": 0.8044,
+  "ge_real": 7,
+  "rank": 8
+ },
+ "PASS_A": true
+}

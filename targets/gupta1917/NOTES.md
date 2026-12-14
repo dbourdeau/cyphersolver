@@ -1,6 +1,6 @@
 # Hindu–German conspiracy cipher material: Gupta's cipher letter, the Chakravarty cipher message, an undeciphered telegram (Unsolved Catalogue no. 694)
 
-Status: in progress
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked)
 
 No ciphertext from the three items has been seen yet. The Gupta letter (MID 10020-87) is known only from an index card.
 The telegram is printed in substance only. The Chakravarty case file (BI OG 1396) is scanned, but only the OCR'd part has

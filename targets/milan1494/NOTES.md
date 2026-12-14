@@ -2,7 +2,7 @@
 
 Status: in progress. The key did not pass its pre-registered held-out test on doc. 114 (0.838 against a bar of 0.85): the connected text below is a proposal. Read in part with the key sheet ASF Mediceo avanti il Principato LXXII doc. 183, matched and applied by Andrew Aymeloglu (issue #589, 14 Nov 2026; repository `aaymeloglu/unsolved-ciphers`, folder `milan-1494`, CC0, commits 579c487 and 26378c7). Words with no ambiguous sign, after the contributor's revision of 14 Nov 2026 (the n/c and d/l signs told apart by shape): 193 of 283 (68.2%) in Ridolfi's three letters, 51 of 91 (56.0%) in Alamanni's; before it 104 (36.7%) and 37 (40.7%). His own held-out test on Ridolfi's doc. 114 failed its bar (0.838 against 0.85). No page yet: the open pieces below can still be worked.
 
-Catalogue 2382 (Ridolfi) and 2381 (Alamanni). One key, one entry: all four letters are in the same key sheet, so they are one target.
+Catalogue 2382 (Ridolfi) and 2381 (Alamanni). One key, one entry: all four letters are in the same key sheet, so they are one target. Also filed here, in the same sheet: Niccolini (catalogue 2380, `niccolini/`), Alamanni's Roman letter of 24 Feb 1492 (catalogue 2216, `alamanni1492/`) and the letter of lead 2312, MAP XVIII doc. 211 (`piero2312/`).
 
 ## The documents
 
@@ -125,6 +125,26 @@ Brice Dudout tested key no. 25 of Gabbrielli's *Chiavi delle cifre ... Dieci di 
 - P05 (plan B: partial glosses, local alignment, 39 runs, 778 gloss letters): 0.4987 against a bar of 0.85. Best key control 0.3123, best gloss control 0.3201 (200 each). Failed. K_G25 beats every control, so it is probably related to Niccolini's cipher, but it is not his key as it stands, or the 1272 px transcriptions are too noisy (19% T2/T3 disagreement), or both.
 - K_G25 was not applied to the bare passages, and no decoding of catalogue 2380 is presented. Malcolm McBratney's blind transcriptions in `niccolini/blind/` were not used.
 
+## Alamanni to Michelozzi, Rome, 24 February 1492 (catalogue 2216; PR #1579, Andrew Beling with AI agents): three of four inserts read in part
+
+BNCF, Ginori Conti 29.104, c. 5v: four short cipher inserts (9, 8, 30 and 4 signs) in a clear letter of Piero Alamanni at Rome to Niccolò Michelozzi at Naples, 24 February 1491 Florentine style. Andrew Beling's agents applied `aaymeloglu/key.json` unchanged (after trying Dudout's normalized Gabbrielli no. 25, which gave *uirlinio* and *aroni·ortuiha·enturoro·ortuis*, and setting aside sheet LXXII 178). Files and the contributor's account in `alamanni1492/` (moved from `research/alamanni1492_rome_naples/` at integration); reading and English in `alamanni1492/reading.md`.
+
+- Reading: insert B **Virginio**; inserts C and D, inside the clear *Quanto a ... et quanto a ... è*, **[b]aroni [m]ortui habentur pro mortuis** and **vivi** ("as for the barons, the dead are counted as dead, and as for the living ..."); insert A unread (*c[i/o]tes·oro*).
+- Count: 5 read of 8 total cipher words (62.5%). Holes: insert A; the first sign of *[b]aroni* (a wavy mark, not the key's 2); the first sign of *[m]ortui* (an open y-shaped mark, inferred from the word).
+- Checks: `decode.py` re-run at review with the same output; inserts B and C compared with the BNCF image (879 px served on 9 Dec 2026, SHA-256 c4144d98...): sign counts and shapes agree. The contributor's third agent transcribed the inserts before seeing `signs.tsv` and agreed apart from one mark before *pro*. No person has checked the signs. The table was picked after looking at the target, so this is no held-out test of the key.
+- Prior art: no printed text found (Figliuolo and Marcotti 2004, index only); the catalogue entry recorded no decipherment.
+
+## MAP XVIII doc. 211, attributed to Piero di Lorenzo de' Medici (lead 2312; PR #1581, Andrew Beling with AI agents): read in part
+
+The letter of lead 2312 is Mediceo avanti il Principato **XVIII** doc. 211 (marked 242, recto image id 20865, filza XVIII image A0000485), not XVII doc. 211 as the lead has it (the contributor's finding; the leaf, with "f. 18" at top left, seen at review). Morandini I p. 326 attributes it to Piero di Lorenzo de' Medici writing to a Florentine ambassador at the French court, undated (not re-opened at review). Eight mixed lines in the lower half of the recto. Andrew Beling's agents applied `aaymeloglu/key.json`, choosing among the listed values of two-valued signs; files in `piero2312/` (moved from `research/piero2312_virginio/`), reading and English in `piero2312/reading.md`.
+
+- Reading: Virginio has been engaged (*acconcio*) for five years at thirty thousand ducats a year, *oltre* the salt and hearth revenues of the countryside, which the writer reckons at six thousand; a great expense, *maxime perché* Virginio is not able to find a place in Italy with others; *tanto più perché* the King has nothing to fear from the pope and Virginio has no other place.
+- Count: 60 read of 69 total cipher words (87.0%). Holes (9): [d]e', [p]are, l[t]ogo, ?s[i], [l]ontano, […]i, [s]se, the group after the last *che* and [s]uo. The *nn* of *anni* and *cc* of *acconcio* use signs fitted in the Milan letters (Gabbrielli no. 25 supports nn), counted as read.
+- Checks: `replay.py` re-run with the same output; the clear words between the runs (*oltre*, *maxime perché*, *quando vi paressi destramente da sputarne una parola*, *tanto più perché*) seen on the leaf. The contributor's third agent read lines 2 and 7 blind: 56 of 56 and 37 of 38 signs agree. Only lines 2 and 7 have a blind second reading; no person has checked the signs.
+- Observed at review, not followed up: the clear text above the cipher has *Ingegniatevi d'intendere et da lui et dal Pontano et d'ogni luogo possibile*. Giovanni Pontano was the Neapolitan king's secretary, so the recipient was probably the Florentine ambassador at Naples and *el re* the King of Naples, not the French court of the inventory. The date (about 1492-94 by Virginio's Neapolitan condotte) is not fixed.
+- Prior art: Desjardins, *Négociations* I (1859) full-text search by the contributor found none of the passage's words.
+- Proposed corrections to lead 2312 (not applied): shelfmark XVIII doc. 211 (marked 242), image ids 20865 and 20866; recipient probably at Naples (see above); cipher share: eight mixed lines, 69 cipher words, read in part with sheet LXXII 183.
+
 ## Remaining gaps
 
 - 32 + 17 words chosen by sense and 54 + 12 forced words still rest on ambiguous signs (signs not sorted with confidence; b, 6 and others at 1272 px) - blocker: none yet; the shape sorts of ÷ and d/l were one pass each by agents that had the labels, and nobody has re-sorted them blind; doc. 114 is used up as a test (failed, 0.838 against 0.85) and Ridolfi's glossed letters 101-110 have not been used
@@ -137,10 +157,12 @@ Brice Dudout tested key no. 25 of Gabbrielli's *Chiavi delle cifre ... Dieci di 
 - Higher-resolution images - blocker: needs-physical-access; the ASF server serves 1272 px at most
 - Niccolini 2380 (docs 42, 49, 81, 90) attempted, not read with the 1494 key (`niccolini/README.md`) - blocker: not-attempted: a key from Niccolini's own glossed letters of 1492-93 in this filza (docs 6, 21, 32, 35-37, 59, 62, 72, 78, 81 c. 176r, 97), then a declared second pass on docs 42 and 81; docs 49 and 90 are too short for the shuffle control.
 - Gabbrielli key no. 25 (K_G25, Alamanni 1492) on Niccolini's glossed letters: failed (P05 0.4987 against 0.85; `niccolini/gabbrielli25/README.md`); doc. 97 pos. 443-444 and pos. 158, 159, 161, 167, 254, 299, 300, 351 are used up - blocker: not-attempted: Dieci di Balìa, Responsive, filza 39 (not online) and higher-resolution images; K_G25 not compared sign by sign with `aaymeloglu/key.json`
+- Alamanni 1492 (catalogue 2216): insert A and the first signs of [b]aroni and [m]ortui - blocker: not-attempted; the BNCF serves 879 px here and a larger image was not tried; a blind re-read and a person's look at the altered signs are open
+- MAP XVIII 211 (lead 2312): 9 holes in lines 3, 4, 6, 7 and 8; lines 1, 3-6 and 8 have no blind second reading; the clear text is summarised, not transcribed; date and recipient (Pontano points to Naples) - blocker: not-attempted
 
 ## Escalation
 
-- [x] siblings: Ridolfi 107 and 110 (glossed) used to find the key; 114 used by Brice Dudout as a test, then by the contributor as his held-out test (failed, 0.838) and as an exemplar set; 101-106, 108-109 not used
+- [x] siblings: two more letters in the sheet read in part (Alamanni 24 Feb 1492, catalogue 2216; MAP XVIII 211, lead 2312; 9 Dec 2026); Ridolfi 107 and 110 (glossed) used to find the key; 114 used by Brice Dudout as a test, then by the contributor as his held-out test (failed, 0.838) and as an exemplar set; 101-106, 108-109 not used
 - [x] clear-pages: the clear passages of the four letters are transcribed in the reading files
 - [x] known-keys: MAP LXXII 183 is the key; LXXII 178 (Alamanni's Naples sheet) saved by the contributor and not formally tested
 - [ ] print: Desjardins I (1859) prints doc. 114; whether he or others print 112, 113, 115 or doc. 96 was searched by the contributor without result, and not re-searched here
@@ -160,4 +182,6 @@ Brice Dudout tested key no. 25 of Gabbrielli's *Chiavi delle cifre ... Dieci di 
 | `aaymeloglu/README_aaymeloglu.md`, `aaymeloglu/AUDIT.md`, `aaymeloglu/audit/` | the contributor's account, the history of the work and the second model's review |
 | `aaymeloglu/own_decode.py` | the project's decoder and count |
 | `alamanni_en.md` | the project's full English of Alamanni's letter (14 Nov 2026) |
+| `alamanni1492/` | Alamanni 1492 (catalogue 2216): `signs.tsv`, `decode.py`, `decoded.txt`, `reading.md`, the contributor's README (PR #1579) |
+| `piero2312/` | MAP XVIII 211 (lead 2312): `transcription.tsv`, `replay.py`, `decoded.txt`, `reading.md`, the contributor's README (PR #1581) |
 | `niccolini/gabbrielli25/` | Gabbrielli key no. 25 frozen as K_G25, the blind transcriptions of the glossed letters, PREREGs P02-P05 with hashes and scripts, and the results (failed) |

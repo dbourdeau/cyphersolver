@@ -1,0 +1,22 @@
+# UNITÉ 105v.6
+
+## Record chains_all.json : 105v.6
+- style: "Arabic-letter-like glyphs (the most letter-like alphabet of these pages): ⊂/sad-bowl, سا-hook, long sin-stroke, ش with three dots, ع, ح, ط, 3/kha-hook, ٩, long-tailed و, 8-loop and slanted loop, heart, ⊖ barred oval, o, ك-curve, ص-loop, ل; divider = three dots over a stroke; written left to right"
+- red_gloss: false
+- technique_note: "105v l.5 (introduction), exactly: وكتب عبد القادر بن حسن[?] الموصلي التاجر ('and 'Abd al-Qadir b. Hasan[?] al-Mawsili, the merchant, wrote'; the father's name is smudged, حسن likely; no formula). 106r l.3-6, exactly: [ف]حللته في الحال ووجدته قد وضع اللام الف حرفا / واحدا وكتبه من الشمال الى اليمين لطول الابيات / لما علمت ذلك وكان صعب ووجدته ايضا قد زاد واو الف / في الاخر لئلا يتضح والابيات ('I solved it at once, and found he had made lam-alif a single letter and written it from left to right because of the length of the verses, when I knew that; and it was difficult; I also found he had added a waw [and] alif at the end so that it would not become clear; and the verses [are]'). The first letter of l.3 is lost at the edge."
+- notes: "Paper repair over the start of 106r l.7 (plaintext loss); 106r l.1 left end under the top stain (signs legible). The plaintext is a lughz (riddle) and partly not understood."
+- fit_check: "fits approximately: 130 signs (+-3) against about 126 letters (lam-alif as one) and 34 groups against about 33 words; the lost start of l.7 prevents an exact count. The compiler's 'waw alif added at the end' agrees with the last word العكروا (written with -وا) and may account for the small surplus. The direction (left to right) is confirmed by the margin column of line-initial signs."
+- answered: "yes"
+- plaintext.text: "ك[...]س من الالغاز معجمة وكم اضحكتهم ما كان قد كتموا / من كل عبيص عويصه به النجمت افواه نطق عن اللغز الذي نطقوا / فهاك مني ولا الست ادركه طرطاش طرطش مزدرد يه العكروا"
+
+## Ligne keys_eye/REPORT.md
+| 105v.6 | 130 | 131 | 129 | 28 | 6 | 100.0% / 100.0% (124 occ.) | n/a | partly consistent: the enciphered opening and all following groups can be read; one isolated mark at the end of the heading is unassigned. |
+
+## keys_eye/105v.6.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 130
+- letters: 131
+- measures: {"signs_total": 130, "letters_total": 131, "aligned_pairs": 129, "shapes": 28, "singleton_shapes": 6, "repeated_occurrences": 124, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "partly consistent: the enciphered opening and all following groups can be read; one isolated mark at the end of the heading is unassigned."
+- notes: "Read each row from left to right. The first two signs on 105v l.6 read كم, followed by قد حللت من الالغاز معجمة. Both groups كم and قد recur later; the two lām signs in حللت recur in اللغز. This reconstructs the words lost under the repair to 106r l.7, while leaving the physical loss visible. The pointed enclosed mark on 105v l.5 is in the left margin at the end of the Arabic heading; its shape differs from the normal divided-oval fāʾ, and it has no secure repeated value. It could be a heading mark or a prefixed cipher sign (e.g. a variant fāʾ before كم). The alignment places it before the first group without supplying a letter. In 105v l.8 the dotted tooth sign closes اضحت before a divider and لهم; in l.12 the reading نظموا is constrained by recurring ن م و ا, with singleton ẓāʾ assigned by context. The last verse gives قولا لست ادركه / طرطاش طرطش من درديه العكروا. The final wāw–alif are written in full. The cipher uses one sign for لَا in both الالغاز and قولا."
+- fit_against_record_wording: "All 35 groups from 105v l.6 to 106r l.2 can be aligned in the stated direction. The compiler’s clear copy is physically damaged at the opening; recurring signs reconstruct كم قد حللت there. The 105v l.5 mark has indeterminate status independently of the lacuna. Other differences include اضحت لهم, عيص, بها, نظموا, قولا لست, من درديه; context contributes to the singleton readings."

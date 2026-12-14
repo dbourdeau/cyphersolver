@@ -1,0 +1,189 @@
+{
+ "schema_version": 1,
+ "target": "hopken1739_3digit",
+ "title": "Höpken and Carlson (Constantinople), postscript of 17/28 February 1739 in a three-digit cipher (Riksarkivet, Diplomatica Turcica I/9/23, R0003592 image 265; catalogue 2241, part)",
+ "documents": [
+  {
+   "id": "R0003592_00265",
+   "read": "read",
+   "shelfmark": "Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/23 (Brev till Kanslikollegium 1738-1741), image R0003592_00265",
+   "date": "17/28 February 1739",
+   "year": 1739,
+   "country": "Ottoman Empire",
+   "route": "Constantinople -> Stockholm",
+   "places": {
+    "from": "Constantinople",
+    "to": "Stockholm"
+   },
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No gloss over the numbers; the postscript is otherwise in clear Swedish."
+   },
+   "length": {
+    "tokens": 121,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_img265.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Riksarkivet IIIF image R0003592_00265; two blind AI readers (Viktor Kvant's agents), agreeing 121/121; checked on the image at the round-33 review",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "nomenclator"
+  ],
+  "summary": "Three-digit numbers 100-181 for letters, not in alphabetical order (100 t, 103 f, 104 h, 106 b, 108 n, 111 g, 115 p, 116 d, 119 o, 121 i/j, 123 r, 125 l, 135 e, 140 k, 152 m, 154 a, 155 s, 181 u/v/w); an overbar doubles a letter, a ring over 154 gives å, a double tick gives ä, ö, y; two groups (168, 105) occur once each with no value, probably code words. Not the four-digit code of the other Höpken-Carlson targets.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 20,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No gloss on the page; catalogue 2241 vetting (6 Nov 2026) found no decipherment, not on DECODE; nothing found in print.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Viktor Kvant ran AI agents that transcribed the page twice blind and read it; the round-33 review (an AI model) checked the numbers on the image, the replay and the count.",
+  "models": [
+   "unknown (Viktor Kvant's AI agents)",
+   "Claude Opus 5.5 (review)"
+  ],
+  "first_date": "2026-12-10",
+  "last_date": "2026-12-10"
+ },
+ "solution": [
+  {
+   "date": "2026-12-10",
+   "kind": "transcription",
+   "what": "Viktor Kvant: two blind AI readers transcribed the eight cipher runs of image 265 (121 groups, with overbars, rings and ticks); 121/121 agreement.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "solver",
+   "technique": [
+    "frequency analysis",
+    "contextual inference"
+   ],
+   "what": "Viktor Kvant: simple substitution solved from the Swedish words and the clear context (Gurowski, Poland, the Russians); 18 letter values; 168 and 105 left without value.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Viktor Kvant: Swedish lexicon score of the decode 0.772 against 1,000 shuffled keys (best 0.211, z 19.03).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Round-33 review: the cipher was filed by the contributor together with the four-digit passage of image 37 in one folder (hopken1739_2241); split here (one key, one folder). The eight runs re-read on the Riksarkivet image at 2400 px: they agree with transcription_img265.txt (the third group of 'tiugu' is 181, as transcribed); image 266, the continuation, is clear text. verify_replay.py: 0 mismatches.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "partial",
+  "codes_open": {
+   "open": 2,
+   "total": 2,
+   "tokens_open": 2
+  },
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The 18 letter values were rebuilt from the 121 groups of the postscript, with the clear Swedish around them as context; no gloss, key or plaintext of the cipher exists.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.923,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading_marked.txt: 26 cipher words, 24 read from key_sys2.tsv, 2 holes (code groups 168 and 105); read under the short-text floor (under 40 cipher words, at most 2 holes).",
+  "first_break": true,
+  "verification": [
+   "statistical test",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-10",
+   "verdict": "too short",
+   "notes": "121 groups, 26 words: too short for the n-gram validation; the decode gives long Swedish words (konfederation, Ryssarne, förlorat, hundra tiugu tusen)"
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "kvant",
+    "role": "solution",
+    "note": "transcription, letter key and reading of the three-digit postscript of 17/28 Feb 1739, with AI agents",
+    "date": "2026-12-10",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1706"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "code groups 168 (read [?Sverige]) and 105 (read [?Polen]), one each",
+    "blocker": "no-key-material",
+    "detail": "single occurrences; no key for this three-digit cipher is known on DECODE, in print or in the Höpken-Carlson siblings; the other images of volume I/9/23 were not searched for further passages in it"
+   }
+  ],
+  "key_file": "key_sys2.tsv",
+  "texts": [
+   {
+    "doc": "R0003592_00265",
+    "label": "Postscript of 17/28 February 1739",
+    "transcription": "transcription_img265.txt",
+    "decryption": "decryption_img265.txt",
+    "reading": "reading_marked.txt",
+    "translation": "translation_en.txt",
+    "language": "sv",
+    "state": "read",
+    "cipher_markup": "⟦⟧",
+    "read_share": 0.923,
+    "floor_used": true,
+    "cipher_words": 26,
+    "holes": 2,
+    "summary": "In a postscript to their despatch of 17/28 February 1739 the Swedish envoys at the Porte report what the Polish colonel Gurowski told them: if [?Sweden] starts anything, a confederation in [?Poland] would follow, and the Russians had lost 120,000 men, of their best and old troops, since the start of the war. Only these passages are enciphered.",
+    "note": "Read under the short-text floor: 26 cipher words, 2 holes (code groups 168 and 105).",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.5 (round-33 maintainer review)",
+     "date": "2026-12-10",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "The eight runs make Swedish sentences with the clear text; the two code groups are filled from the sense only."
+    }
+   }
+  ]
+ }
+}

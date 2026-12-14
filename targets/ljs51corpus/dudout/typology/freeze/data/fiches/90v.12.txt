@@ -1,0 +1,22 @@
+# UNITÉ 90v.12
+
+## Record chains_all.json : 90v.12
+- style: "Arabic-letter-like invented signs: ح-like loops (= alif, lam, kaf), angle-loop (= ya'), I with dots (= ra'), circle with X (= ba'), H (= fa'), Pi on a stand (= 'ayn), epsilon (= ta'), crossed T (= nun), X under a hat (= mim), loop on a stand (= ha'), split diamond (= ha'); one red letter over every sign"
+- red_gloss: true
+- technique_note: "Introduced at 90v l.10-11: وبلغ المملوك انه تفضل وسال عن المملوك كيف حاله / فكتبت اليه بسط الله ظلاله ('it reached the mamluk that he had graciously asked how the mamluk was; so I wrote to him, may God spread his shade'). After the plaintext, 91r l.8: ضمنت هذا النصف من ابيات الوزير المهلبي وواقعتها مشهورة وتمامه ('I worked in this half[-verse] from the verses of the vizier al-Muhallabi, whose story is famous; its completion is'), then l.9-10 the rest of al-Muhallabi's verses (فهذا العيش ما لا خير فيه / الا رحم المهيمن نفس حر تصدق بالوفاة على اخيه), not enciphered. The tadmin is the second hemistich الا موت يباع فاشتريه."
+- notes: "Plaintext on the next page (91r l.6-7). A red stain on 90v l.13 does not hide letters."
+- fit_check: "signs < letters by 2: 72 signs vs 74 letters; the difference is the ها of the first word of l.7 (cipher and red have 4 signs, يكرر). 16 dividers-groups for 17 words (the cipher's يكرر is followed by a divider; وبالدياجي runs over a line end). Red gloss = plaintext otherwise."
+- answered: "yes"
+- plaintext.text: "وكيف يكون حال غريب دار كئيب من خطوب تعتريه / يكررها [?] في النهار وبالدياجي الا موت يباع فاشتريه"
+
+## Ligne keys_eye/REPORT.md
+| 90v.12 | 72 | 72 | 72 | 20 | 6 | 100.0% / 100.0% (66 occ.) | 72/72 | consistent: 72 signs give 72 letters, including the shorter opening of the second verse. |
+
+## keys_eye/90v.12.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 72
+- letters: 72
+- measures: {"signs_total": 72, "letters_total": 72, "aligned_pairs": 72, "shapes": 20, "singleton_shapes": 6, "repeated_occurrences": 66, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "consistent: 72 signs give 72 letters, including the shorter opening of the second verse."
+- notes: "The two yāʾ seats in كييب are both written with the branching loop and both have yāʾ glosses. The second verse opens يكرر in four signs; the longer form in the clear copy has no corresponding هـ ا in the cipher."
+- fit_against_record_wording: "72 enciphered letters against 74 in the record if its tentative يكررها is adopted; the two extra letters belong to that word."

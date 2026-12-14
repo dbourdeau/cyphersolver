@@ -33,3 +33,40 @@
 - Measured with tools/stats.py: 2328 of 2424 (96.0%) as written, 97.1% with the 25 restored groups; 24 legible unread in 9 places; 47 gutter-lost. Read bar met.
 - Reader pass: read reading.md as French sentences against reading_en.md (Claude Sonnet 5.5, 5 Nov): every paragraph builds sentences; holes are scattered (about one in 4-5 lines), none leaves a sentence unreadable.
 - 5 Nov (cat. 1388 reader review): cells settled from the sibling: 656 = q, 505 = am, 9 = possession, 289 = os (added to key/overrides.json, copied to 1388-1390). The hand's 5 is taken for 3 in the transcriptions (301 trou is 501 ois where the sense is -ois; 21 groups corrected in 1388, 4 in 1389, 1 in 1390): not yet checked line by line on this letter.
+
+- 10 Dec 2026 (minimumnz, OpenAI Codex): Rechecked Dudout’s *autre* on both manuscript tables, replayed all ten uses of 139 and joined *con | nu e* across 68v–69r. Matched the two-column enclosure in the Lévis fonds. Kept 478 in *répo[n]ses* supplied and recounted the marked April reading. Independent image-only checks on the codebook and manuscript.
+- 10 Dec 2026, Canadian transcripts: C-2401 images 1394–1397 and C-2402 images 618–626 checked at the expected positions. Both runs pass over the target cipher dispatches. The interlined 8 May dispatch verifies the Bigot opening and records 50 beside *augmentera*, where the table would require 504. All three target uses of 50 fit *flotte*. Added credit for the earlier Casgrain link. No target groups restored.
+
+- 10 Dec 2026 — Checked Dudout’s readings at ff.60v, 63v and 66r against the manuscript and both key tables. Adopted 509 and 586 in the transcription and restored 161 = obstacle in the shared key. The August occurrence in séduisantes remains conjectural. Regenerated the April 8 numeric export from the accepted transcription.
+
+- 11 Dec 2026 — Compared all four instances of 65 235 431, checked both faces of ff.147v–148r and revisited Dudout’s proposals. Restored pressans, finira and campagne, and identified the dispatches referred to by les premières. Kept the determiner and the disputed gutter readings bracketed. Eight previously excluded complete groups now give sense.
+
+- 11 Dec 2026 — Rechecked ff.149v–150v in the August manuscript. Proposed [tour]ner and [pre]noient at the two clipped river-detachment groups. The indentation before la plus petite des armées changes which army Vaudreuil compares with his own. The surviving ba-t-ta-n-s supports [com]battans. Marked two more visible groups of uncertain sense and credited the earlier partial readings in NOTES.
+
+- 11 Dec 2026 — Compared ff.148r–v with the Lévis campaign account, printed pp. 249–251. It corroborates Dumas and the Louisbourg reinforcements, gives a different ship count and places the proposed obstruction at Lake Saint-Pierre. Kept St François as written, marked the referent of alliées and the p of Cap-Rouge uncertain, and confirmed all three digits of 159 at f.148v.20. The first cargo remains open. Reconciled five earlier accepted digit corrections with the August numeric export.
+
+- 11 Dec 2026 — Confirmed Dudout’s August appeal against the April cipher and the interlined May copy. Recovered the two words omitted in the April French and confirmed 19 against the alphabetical D column. Identified the two June circulars. The August group count gains three, with 18 complete groups still open.
+
+- 11 Dec 2026 — Two separate readings of 498 at f.151v.21, including a blind eight-group plate, identify the colony as the subject of the closing conditional. The April 8 verb and the April 10 phrase confirm the proposed restorations [su] and [la]. Only the initial 5 survives before moy at the next folio break. August now has 1,364 read words and 96 holes.
+
+- 11 Dec 2026 — The April cipher confirms the idiom n’en ont point du tout and the spelling of triste. The August figures preserve 284 where tout would require 224. Fusil and the full powder figure remain uncertain. Marked the supplied letters in intérieur, ferai and suggérer.
+
+- 11 Dec 2026 — Reconciled the Champlain and Ontario passage with the two separate letters of 7 August, Pouchot’s report of the Iroquoise grounding and Amherst’s dispatch. Corrected the summary of the fleets and supplies, kept the comparison after à beaucoup près open, and marked three missing word parts or groups in the French.
+
+## 12 December 2026 · minimumnz with OpenAI Codex, issue #1991
+- Checked f.148r.13 against nearby 673 and 171 on the right of e000875754. Retain 671.
+- Enumerated one-digit alternatives and the four-letter concordance with tools/campagne.py. No other complete 671.
+- Checked Vaudreuil to Lévis, letters CX and XXIV. The May parallel supports la, while sa remains possible. No reading or count change.
+- 12 December 2026, minimumnz with OpenAI Codex. Compared f.147v.4 and 14 with f.75v.18–19 on the LAC scans. Verified the written 661 and the two 561 sequences.
+- 12 December 2026. Listed all six navires contexts with tools/campagne.py --navires. Added conjectural ces in the reading and these in the translation. The gap remains counted.
+- 12 December 2026. Compared August f.147v.9 with the April photographs for restera-t-il, à l'épreuve and pourra tenir.
+- 12 December 2026. Enumerated spellings after 51 with tools/pourra.py. Proposed an inverted question, retaining all gap markers in gaps.json.
+- 12 December 2026. Checked the modal construction in the printed May 5 letter to Lévis, p. 171.
+- 12 December 2026. Compared 665 and 565 in the photographs. Checked the two-group spellings and listed the contexts with tools/iles.py.
+- 12 December 2026. Compared Vaudreuil to Lévis, 17 August, p. 207 and Relations et journaux, p. 250. Proposed [?îles], retaining the manuscript lake name.
+- 12 December 2026. Separated totals with and without restorations in tools/stats.py and reran the word measure.
+- 12 December 2026. Checked 141 and 441 across four letters, corrected the April folio reference and compared Vaudreuil to Lévis, CXV, p. 186.
+- 12 December 2026. Compared all seven complete 642 … 55 sequences and checked both occurrences followed by elle on f.150v. Kept [?la].
+- 13 December 2026, minimumnz with OpenAI Codex. Verified Dudout’s April Québec reading on ff.60v–61r and incorporated seven of his key values across four letters. Updated the three April decodes, French and English for Québec and the word measure.
+- 13 December 2026. Compared son zèle at f.70r with f.147v and enumerated the exact spellings using tools/zele.py. Retained the August gaps.
+- 13 December 2026. Tested two-sided group matches across letters with tools/cross_letters.py. Four existing supplements have five matching neighbors. Fourteen intact controls give a wrong unique answer at that width. Kept the readings and counts unchanged.

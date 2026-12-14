@@ -333,6 +333,57 @@
    "kind": "transcription",
    "what": "Full-texts audit: outcome.texts added from what the folder holds. De Burgo: the alignment worksheet (not prose). De Laude and Gattinara: the files that carry the sign transcription and the decode of the unglossed passages (decoded, not read). Fürst: the table of unglossed groups (not prose). Colla (26-5-10) and the Modena letter (26-5-7) have no transcription of signs or glosses in the folder and none was made; they stay documents without texts. The glossed bulk (about 2,100 lines) is not transcribed for any writer.",
    "result": "partial"
+  },
+  {
+   "kind": "verification",
+   "what": "Issue #1202 (Andrew Beling, 3 Dec 2026), recorded in NOTES: request for the image crops behind key_deburgo.md; no crops are stored, image references and the line alignment of bt_alignment.md named; he has matched 42 of 79 signs and his extension tests have not passed.",
+   "result": "partial",
+   "date": "2026-12-05"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "verification",
+   "what": "Issue #1319 (Malcolm McBratney, 5 Dec 2026, AI-assisted, nothing checked by hand), recorded in NOTES: HHStA RK Maximiliana 32-1-4 (AIS 4608638), Andrea de Burgo to Maximilian I, Milan, 2-5 July 1514, fol. 9-24, reported by him as unread and unprinted, with about 3,100 to 4,200 cipher groups; offered as a blind held-out test of key_deburgo.md with a frozen reading pack (15 masked crops, sha256 manifests given in the issue). The pack was not received and the project has not seen the item (the AIS host is not reachable from the project environment), so no key was applied and nothing was scored. The item was already listed in lead 889 (17 further de Burgo shelfmarks, AIS unannotated for 32-1-4); no catalogue or lead entry was changed.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "verification",
+   "what": "Frozen blind pack for #1319 received in PR #1329 (McBratney): deburgo1514_blindpack_v1/, 15 masked crops of HHStA RK Maximiliana 32-1-4 (C01-C15), README, TEMPLATE, IMAGES.sha256 and stamps. Maintainer review (round 17), by Claude (AI agent) for Daniel Bourdeau: the two sha256 values equal those posted on #1319, sha256sum -c passes on both manifests (3 and 15 entries), the Sectigo and FreeTSA receipts read 5 Dec 2026 15:50:56 GMT; one crop viewed, cipher lines only. No protocol for applying key_deburgo.md has been frozen on #1023 yet, so no key was applied and nothing was transcribed, decoded or scored. Any later reading from it counts as probable, never sure.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Issue #1202 (Andrew Beling, 6 Dec list of 18 key signs he cannot place). Maintainer review (round 26), by Claude (AI agent) for Daniel Bourdeau: sign_locations.md compiled from bt_alignment.md and key_deburgo.md (page, cipher line, word, gloss, position, grade per sign; locations of the unvalued signs). No image re-opened (AIS host refused, 403; img/ not in the checkout), so no crops. Four inconsistencies in key_deburgo.md found and left uncorrected: control lines 3-4 vs 13-14 of 25-2-27; r aligned to i in sit and consilium x2 but not tallied; C-graded congregationis counted for q, ttt=con and se; viderent r=r in the alignment but r=d? in the key. #1319 pack still not run: no freeze posted; proposed a frozen label crosswalk, the key named by hash, and a skeleton lexicon for the lex metric.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Write-up sweep: counts checked against the read bar. fraction_read 0.99 is a line-count estimate of gloss coverage; no gloss or glossed cipher is transcribed, so no document is measured as read (de Burgo, Fürst: worksheets; de Laude, Gattinara: decoded, not read; Colla, Modena: not transcribed). Retry and transcription of the glosses not possible from the session: no AIS images in the repository and archivinformationssystem.at refused by the session's network. Not written up.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Round 37: protocol freeze for a blind run of key_deburgo.md on Malcolm McBratney's 1514 pack written in protocol_deburgo1514/ (PROTOCOL.md, FREEZE.sha256): key named by sha256 0506485b..., value-free sign sheet for a separate mapper, per-reader crosswalks frozen before any value is applied, 2-of-N agreement (agree.py), one decode and a consonant-skeleton lexicon measure from lang la-letters with 200 value-permutation controls (score.py; bar best control + 0.15 and z >= 4). Synthetic positive control (la-letters enciphered with the key, vowels dropped at 0.5, 15% sign noise): 1,451 groups, M 0.473 vs best control 0.276, z 11.7, bar met. Not posted (maintainer's decision) and not run on the pack.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "control",
+   "technique": [
+    "other"
+   ],
+   "what": "Protocol freeze for the blind run of key_deburgo.md on the de Burgo 1514 pack posted on the registry issue #1811 (sha256 of FREEZE.sha256 bc16bf25...4482, of PROTOCOL.md cb3b8602...c148; sha256sum -c passes on main). Binding from the post; nothing applied to the pack yet.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -386,6 +437,11 @@
     "item": "stain-lost glosses in 26-4-9, 26-4-10, 26-4-24, 26-4-25",
     "blocker": "not-attempted",
     "detail": "cipher survives; read with keys later"
+   },
+   {
+    "item": "32-1-4 (de Burgo, Milan, July 1514): Malcolm McBratney's blind pack",
+    "blocker": "not-attempted",
+    "detail": "protocol freeze written in protocol_deburgo1514/ (round 37); awaits the maintainer's post on a new registry issue, then the blind run"
    }
   ],
   "texts": [
@@ -429,6 +485,7 @@
     "summary": "Attempted, not read: the postscript lines give 6 of 19 and 1 of 20 signs (l. 4 ends 'maiore [?]', l. 5 has Maiestas); l. 17 reads 'sit matrimonium principis Caroli' with one group open.",
     "note": "One file holds the sign transcription with positions and the decode with key_gattinara.md (about 25 letter signs); the key is too thin for these lines. The glossed bulk of this writer's cipher lines (read at the time, interlinear) is not transcribed: neither the signs nor the glosses; only the survey tables (survey_batch1.md, survey_batch2.md) quote words from them."
    }
-  ]
+  ],
+  "fraction_read_source": "estimate from line counts of the share of cipher lines carrying a contemporary interlinear gloss (survey_batch1.md, survey_batch2.md); the glosses are not transcribed, so no document is measured against the read bar (write-up sweep, 9 Dec 2026)"
  }
 }

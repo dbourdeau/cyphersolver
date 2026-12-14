@@ -1,0 +1,824 @@
+{
+ "chain_id": "3v.12+49r.1",
+ "label": "by-eye key from the compiler's plaintext; rebuilt independently by Brice Dudout from their own transcription (PR 1184, 2 Dec 2026)",
+ "signs": 70,
+ "letters": 70,
+ "plaintext": "هتفن ضحي علي بان بسلع سواجع كم سلين شج برجع سفكن دمي وما يدرين شوقا ولا يدرين يوما در دمع",
+ "plaintext_record": "هتفن ضحى على بان بسلع سواجع كم سلين شج برجع / سفكن دمي وما يدرين شوقا ولا يدرين يوما در دمع",
+ "plaintext_words": [
+  "هتفن",
+  "ضحي",
+  "علي",
+  "بان",
+  "بسلع",
+  "سواجع",
+  "كم",
+  "سلين",
+  "شج",
+  "برجع",
+  "سفكن",
+  "دمي",
+  "وما",
+  "يدرين",
+  "شوقا",
+  "ولا",
+  "يدرين",
+  "يوما",
+  "در",
+  "دمع"
+ ],
+ "cipher_lines": {
+  "3v12": "H5 T1 S7 S9 | D1 H1 S12 | S5 S17 S12 | S3 A2 S9 |",
+  "3v13": "S3 S6b S17 S5 | S6 S13 A2 S2 S5 | S8 S11 | S6 S17 S3 S9 |",
+  "49r01": "S1 S2 | S3 S4 S2 S5 | S6 S7 S8 S9 | S10 S11 S12 |",
+  "49r02": "S13 S11 S14 | S12 S10 S4 S12 S9 | S1 S13 S16 S14 |",
+  "49r03": "S13 S17 S14 | S12 S18 S4 S12 S9 | S12 S13 S11 S14 |",
+  "49r04": "S10 S4 | S10 S11 S5 |"
+ },
+ "groups": 20,
+ "group_lengths": [
+  4,
+  3,
+  3,
+  3,
+  4,
+  5,
+  2,
+  4,
+  2,
+  4,
+  4,
+  3,
+  3,
+  5,
+  4,
+  3,
+  5,
+  4,
+  2,
+  3
+ ],
+ "shapes": [
+  {
+   "label": "S1",
+   "code": "SH2",
+   "description": "closed loop with a long flat tail to the left, sin-teeth at its right (ـسه)",
+   "crop": "output/ljs51/crops/eye_49r.1/z_l2.png (x 1310-1420)"
+  },
+  {
+   "label": "S2",
+   "code": "B6",
+   "description": "6-shape: loop at the foot with an ascender curving up-right",
+   "crop": "output/ljs51/crops/eye_49r.1/z_l1_right.png (x 1990-2040); also f. 3v l.12-13 where it recurs"
+  },
+  {
+   "label": "S3",
+   "code": "HM",
+   "description": "small loop on a long vertical stem with a stroke out to the right (ـمـ on a stem)",
+   "crop": "output/ljs51/crops/eye_49r.1/z_l1_right.png (x 1840-1900); also f. 3v l.12-13 where it recurs"
+  },
+  {
+   "label": "S4",
+   "code": "W",
+   "description": "waw-like loop with a tail to the left",
+   "crop": "output/ljs51/crops/eye_49r.1/z_l1_right.png (x 1760-1830)"
+  },
+  {
+   "label": "S5",
+   "code": "A3",
+   "description": "ayn-like ع open hook with a long flat base",
+   "crop": "output/ljs51/crops/eye_49r.1/z_l4.png (x 1700-1760); also f. 3v l.12-13 where it recurs"
+  },
+  {
+   "label": "S6",
+   "code": "Ta",
+   "description": "ta-shape ط: loop on the line with a tall upright",
+   "crop": "output/ljs51/crops/eye_49r.1/z_l1_right.png (x 1450-1500); also f. 3v l.12-13 where it recurs"
+  },
+  {
+   "label": "S7",
+   "code": "Fh",
+   "description": "U-cup with a tall right stem (lam/dal hook, ل)",
+   "crop": "output/ljs51/crops/eye_49r.1/z_l1_left.png (x 1350-1420); also f. 3v l.12-13 where it recurs"
+  },
+  {
+   "label": "S8",
+   "code": "DD",
+   "description": "two triangles on one base ΔΔ",
+   "crop": "output/ljs51/crops/eye_49r.1/z_l1_left.png (x 1230-1310); also f. 3v l.12-13 where it recurs"
+  },
+  {
+   "label": "S9",
+   "code": "N8",
+   "description": "numeral eight ٨",
+   "crop": "output/ljs51/crops/eye_49r.1/z_l1_left.png (x 1170-1200); also f. 3v l.12-13 where it recurs"
+  },
+  {
+   "label": "S10",
+   "code": "Q",
+   "description": "loop on the line with a stem rising up-left and a tail down",
+   "crop": "output/ljs51/crops/eye_49r.1/z_l4.png (x 1930, 2170)"
+  },
+  {
+   "label": "S11",
+   "code": "Z",
+   "description": "zigzag ع over ر (ayn-ra joined)",
+   "crop": "output/ljs51/crops/eye_49r.1/z_l4.png (x 1820-1890); also f. 3v l.12-13 where it recurs"
+  },
+  {
+   "label": "S12",
+   "code": "C",
+   "description": "small open loop ending in a right tail",
+   "crop": "output/ljs51/crops/eye_49r.1/z_l1_left.png (x 880-960); also f. 3v l.12-13 where it recurs"
+  },
+  {
+   "label": "S13",
+   "code": "L",
+   "description": "lam hook ل with a long descending stem",
+   "crop": "output/ljs51/crops/eye_49r.1/p102_l02.png (x 2150); also f. 3v l.12-13 where it recurs"
+  },
+  {
+   "label": "S14",
+   "code": "E",
+   "description": "loop with a tail down-right",
+   "crop": "output/ljs51/crops/eye_49r.1/p102_l02.png (x 2010)"
+  },
+  {
+   "label": "S16",
+   "code": "F",
+   "description": "9-shape ٩",
+   "crop": "output/ljs51/crops/eye_49r.1/z_l2.png (x 1200-1250)"
+  },
+  {
+   "label": "S17",
+   "code": "F2",
+   "description": "numeral four ٤",
+   "crop": "output/ljs51/crops/eye_49r.1/p102_l03.png (x 2080); also f. 3v l.12-13 where it recurs"
+  },
+  {
+   "label": "S18",
+   "code": "Hd",
+   "description": "ha-like hook with a tooth on top (ﭽ without dots)",
+   "crop": "output/ljs51/crops/eye_49r.1/z_l3.png (x 1700-1770)"
+  },
+  {
+   "label": "H5",
+   "description": "two uprights joined at the foot by a bowl whose tail runs out to the left (لے-like)",
+   "crop": "master 0084_0011.tif, f. 3v l.12, sign 1"
+  },
+  {
+   "label": "T1",
+   "description": "U whose left arm is tall and curls at the top (ك-like)",
+   "crop": "master 0084_0011.tif, f. 3v l.12, sign 2"
+  },
+  {
+   "label": "D1",
+   "description": "three-tooth comb on a long base with a tail (سے-like)",
+   "crop": "master 0084_0011.tif, f. 3v l.12, group 2, sign 1"
+  },
+  {
+   "label": "H1",
+   "description": "lying ص-loop with a base tail (صے-like)",
+   "crop": "master 0084_0011.tif, f. 3v l.12, group 2, sign 2"
+  },
+  {
+   "label": "A2",
+   "description": "small loop on a stem with an open arm running out to the right",
+   "crop": "master 0084_0011.tif, f. 3v l.12, group 4, sign 2; 3v l.13, group 2, sign 3"
+  },
+  {
+   "label": "S6b",
+   "description": "tall stem with a long wavy base to the left and no closed loop (the ط shape S6 with its loop open?)",
+   "crop": "master 0084_0011.tif, f. 3v l.13, sign 2"
+  }
+ ],
+ "alignment": [
+  [
+   "3v12",
+   1,
+   "H5",
+   "ه",
+   1
+  ],
+  [
+   "3v12",
+   2,
+   "T1",
+   "ت",
+   1
+  ],
+  [
+   "3v12",
+   3,
+   "S7",
+   "ف",
+   1
+  ],
+  [
+   "3v12",
+   4,
+   "S9",
+   "ن",
+   1
+  ],
+  [
+   "3v12",
+   5,
+   "D1",
+   "ض",
+   2
+  ],
+  [
+   "3v12",
+   6,
+   "H1",
+   "ح",
+   2
+  ],
+  [
+   "3v12",
+   7,
+   "S12",
+   "ي",
+   2
+  ],
+  [
+   "3v12",
+   8,
+   "S5",
+   "ع",
+   3
+  ],
+  [
+   "3v12",
+   9,
+   "S17",
+   "ل",
+   3
+  ],
+  [
+   "3v12",
+   10,
+   "S12",
+   "ي",
+   3
+  ],
+  [
+   "3v12",
+   11,
+   "S3",
+   "ب",
+   4
+  ],
+  [
+   "3v12",
+   12,
+   "A2",
+   "ا",
+   4
+  ],
+  [
+   "3v12",
+   13,
+   "S9",
+   "ن",
+   4
+  ],
+  [
+   "3v13",
+   1,
+   "S3",
+   "ب",
+   5
+  ],
+  [
+   "3v13",
+   2,
+   "S6b",
+   "س",
+   5
+  ],
+  [
+   "3v13",
+   3,
+   "S17",
+   "ل",
+   5
+  ],
+  [
+   "3v13",
+   4,
+   "S5",
+   "ع",
+   5
+  ],
+  [
+   "3v13",
+   5,
+   "S6",
+   "س",
+   6
+  ],
+  [
+   "3v13",
+   6,
+   "S13",
+   "و",
+   6
+  ],
+  [
+   "3v13",
+   7,
+   "A2",
+   "ا",
+   6
+  ],
+  [
+   "3v13",
+   8,
+   "S2",
+   "ج",
+   6
+  ],
+  [
+   "3v13",
+   9,
+   "S5",
+   "ع",
+   6
+  ],
+  [
+   "3v13",
+   10,
+   "S8",
+   "ك",
+   7
+  ],
+  [
+   "3v13",
+   11,
+   "S11",
+   "م",
+   7
+  ],
+  [
+   "3v13",
+   12,
+   "S6",
+   "س",
+   8
+  ],
+  [
+   "3v13",
+   13,
+   "S17",
+   "ل",
+   8
+  ],
+  [
+   "3v13",
+   14,
+   "S3",
+   "ي",
+   8
+  ],
+  [
+   "3v13",
+   15,
+   "S9",
+   "ن",
+   8
+  ],
+  [
+   "49r01",
+   1,
+   "S1",
+   "ش",
+   9
+  ],
+  [
+   "49r01",
+   2,
+   "S2",
+   "ج",
+   9
+  ],
+  [
+   "49r01",
+   3,
+   "S3",
+   "ب",
+   10
+  ],
+  [
+   "49r01",
+   4,
+   "S4",
+   "ر",
+   10
+  ],
+  [
+   "49r01",
+   5,
+   "S2",
+   "ج",
+   10
+  ],
+  [
+   "49r01",
+   6,
+   "S5",
+   "ع",
+   10
+  ],
+  [
+   "49r01",
+   7,
+   "S6",
+   "س",
+   11
+  ],
+  [
+   "49r01",
+   8,
+   "S7",
+   "ف",
+   11
+  ],
+  [
+   "49r01",
+   9,
+   "S8",
+   "ك",
+   11
+  ],
+  [
+   "49r01",
+   10,
+   "S9",
+   "ن",
+   11
+  ],
+  [
+   "49r01",
+   11,
+   "S10",
+   "د",
+   12
+  ],
+  [
+   "49r01",
+   12,
+   "S11",
+   "م",
+   12
+  ],
+  [
+   "49r01",
+   13,
+   "S12",
+   "ي",
+   12
+  ],
+  [
+   "49r02",
+   1,
+   "S13",
+   "و",
+   13
+  ],
+  [
+   "49r02",
+   2,
+   "S11",
+   "م",
+   13
+  ],
+  [
+   "49r02",
+   3,
+   "S14",
+   "ا",
+   13
+  ],
+  [
+   "49r02",
+   4,
+   "S12",
+   "ي",
+   14
+  ],
+  [
+   "49r02",
+   5,
+   "S10",
+   "د",
+   14
+  ],
+  [
+   "49r02",
+   6,
+   "S4",
+   "ر",
+   14
+  ],
+  [
+   "49r02",
+   7,
+   "S12",
+   "ي",
+   14
+  ],
+  [
+   "49r02",
+   8,
+   "S9",
+   "ن",
+   14
+  ],
+  [
+   "49r02",
+   9,
+   "S1",
+   "ش",
+   15
+  ],
+  [
+   "49r02",
+   10,
+   "S13",
+   "و",
+   15
+  ],
+  [
+   "49r02",
+   11,
+   "S16",
+   "ق",
+   15
+  ],
+  [
+   "49r02",
+   12,
+   "S14",
+   "ا",
+   15
+  ],
+  [
+   "49r03",
+   1,
+   "S13",
+   "و",
+   16
+  ],
+  [
+   "49r03",
+   2,
+   "S17",
+   "ل",
+   16
+  ],
+  [
+   "49r03",
+   3,
+   "S14",
+   "ا",
+   16
+  ],
+  [
+   "49r03",
+   4,
+   "S12",
+   "ي",
+   17
+  ],
+  [
+   "49r03",
+   5,
+   "S18",
+   "د",
+   17
+  ],
+  [
+   "49r03",
+   6,
+   "S4",
+   "ر",
+   17
+  ],
+  [
+   "49r03",
+   7,
+   "S12",
+   "ي",
+   17
+  ],
+  [
+   "49r03",
+   8,
+   "S9",
+   "ن",
+   17
+  ],
+  [
+   "49r03",
+   9,
+   "S12",
+   "ي",
+   18
+  ],
+  [
+   "49r03",
+   10,
+   "S13",
+   "و",
+   18
+  ],
+  [
+   "49r03",
+   11,
+   "S11",
+   "م",
+   18
+  ],
+  [
+   "49r03",
+   12,
+   "S14",
+   "ا",
+   18
+  ],
+  [
+   "49r04",
+   1,
+   "S10",
+   "د",
+   19
+  ],
+  [
+   "49r04",
+   2,
+   "S4",
+   "ر",
+   19
+  ],
+  [
+   "49r04",
+   3,
+   "S10",
+   "د",
+   20
+  ],
+  [
+   "49r04",
+   4,
+   "S11",
+   "م",
+   20
+  ],
+  [
+   "49r04",
+   5,
+   "S5",
+   "ع",
+   20
+  ]
+ ],
+ "key": {
+  "S12": {
+   "ي": 8
+  },
+  "S9": {
+   "ن": 6
+  },
+  "S5": {
+   "ع": 5
+  },
+  "S13": {
+   "و": 5
+  },
+  "S11": {
+   "م": 5
+  },
+  "S17": {
+   "ل": 4
+  },
+  "S3": {
+   "ب": 3,
+   "ي": 1
+  },
+  "S4": {
+   "ر": 4
+  },
+  "S10": {
+   "د": 4
+  },
+  "S14": {
+   "ا": 4
+  },
+  "S6": {
+   "س": 3
+  },
+  "S2": {
+   "ج": 3
+  },
+  "S7": {
+   "ف": 2
+  },
+  "A2": {
+   "ا": 2
+  },
+  "S8": {
+   "ك": 2
+  },
+  "S1": {
+   "ش": 2
+  },
+  "H5": {
+   "ه": 1
+  },
+  "T1": {
+   "ت": 1
+  },
+  "D1": {
+   "ض": 1
+  },
+  "H1": {
+   "ح": 1
+  },
+  "S6b": {
+   "س": 1
+  },
+  "S16": {
+   "ق": 1
+  },
+  "S18": {
+   "د": 1
+  }
+ },
+ "measures": {
+  "signs_total": 70,
+  "letters_total": 70,
+  "words": 20,
+  "groups": 20,
+  "aligned_pairs": 70,
+  "surplus_signs": 0,
+  "dropped_letters": 0,
+  "shapes": 23,
+  "singleton_shapes": 7,
+  "singletons": [
+   "D1",
+   "H1",
+   "H5",
+   "S16",
+   "S18",
+   "S6b",
+   "T1"
+  ],
+  "repeated_occurrences": 63,
+  "consistency_letter": 0.984,
+  "consistency_skeleton": 1.0,
+  "letters_with_two_or_more_shapes": {
+   "ي": [
+    "S12",
+    "S3"
+   ],
+   "د": [
+    "S10",
+    "S18"
+   ],
+   "ا": [
+    "S14",
+    "A2"
+   ],
+   "س": [
+    "S6",
+    "S6b"
+   ]
+  },
+  "shapes_with_two_or_more_letters": {
+   "S3": [
+    "ب",
+    "ي"
+   ]
+  }
+ },
+ "surplus_signs": [],
+ "dropped_letters": [],
+ "mismatches": [],
+ "red_check": null,
+ "verdict": "consistent: f. 3v l.12-13 (28 signs, 8 groups) and f. 49r l.1-4 (42 signs, 12 groups) are one cipher of the two verses written in clear on 49r l.6-7: 70 signs = 70 letters, 20 groups = 20 words, every group as long as its word. One sign (S3) is ب three times and ي once (سلين). ي otherwise has one shape (S12), د has two, ا two (S14 on 49r, A2 on 3v) and س two if S6b is not the ط shape S6 with its loop left open.",
+ "notes": [
+  "Labels S1-S18 are those of the older record of 49r.1 (42 signs, confirmed sign for sign there). The 3v rows were read on the master (0084_0011.tif) at 2x on 2 Dec 2026, after the eight words were known from 49r l.6: this part of the key is not blind. Sixteen of its 28 signs carry 49r labels with the letter they have on 49r (S9 ن three times, S5 ع three, S17 ل three, S6 س twice, S7 ف, S13 و, S2 ج, S8 ك, S11 م) and S3 is ي once as on 49r; the rest are S3 as ب (twice), S12 as final ي (twice; S12 and S15 were not told apart on 3v), and six shapes that 49r does not have: H5 ه, T1 ت, D1 ض, H1 ح (once each, their letters rest on the verse alone), A2 ا (twice) and S6b س (once).",
+  "The alif of 3v (A2: loop on a stem, arm to the right) is not the alif of 49r (S14: loop with a tail down-right). It was compared with the د of 49r (S10: loop with a stem and a tail to the left) and kept apart from it.",
+  "The earlier record of 3v.12 counted 29 signs on 3v (its S3 S4 at the start of l.12 are one sign, the ف: a small tooth joined to a tall stem with a bowl, as on 49r l.1), put the last group of l.13 in another order, and took the 13 signs of f. 4r l.1-2 with it; those are the end of 30v.7 (keys_eye/30v.7.json).",
+  "F. 49 followed f. 3 when the text was written: the introduction on 3v l.9-11 and the remark on 49r l.4-5 are one item. A join of text; the volume itself has not been checked. Second reader (2 Dec 2026): a separate model session, given the rows of 3v and of 49r as images with no letters and no text, counted 13 and 15 signs in groups of 4 3 3 3 and 4 5 2 4 and matched every 3v sign to the 49r sign this key gives it; it found no 49r counterpart for H5, T1, D1, H1, A2 and S6b (A2 close to a mirror image of S10), and judged S6b a different shape from S6. It also saw S17 angular once (3v l.13, بسلع) and rounded twice (3v l.12 على, l.13 سلين), against the angular S17 of 49r l.3; all three are ل here. No person has checked the rows.",
+  "This file replaces keys_eye/3v.12.json (a sign inventory with no letters) and keys_eye/49r.1.json; both are in the git history before 2 Dec 2026.",
+  "Rows 1-4 of image 0084_0102 (13 + 12 + 12 + 5). Plain 1x line crops and 1.6-2x zooms. The record transcription is confirmed sign for sign; its Q and Q2 are one shape (loop with a stem up-left and a tail down) and are merged here. Group and word ends coincide throughout; rows 2 and 3 have the same structure (وما يدرين شوقا / ولا يدرين يوما) with the second يدرين using Hd for د where the first has Q, and the ي of يدرين is SHy both times while يرجع has HM and دمي / يدرين (last letter) C: ي has three shapes by position (initial HM/SHy, final-ish C).",
+  "2 Dec 2026, after Brice Dudout's review (PR 1184): the word on 49r l.6 is برجع, not يرجع (one dot and a kasra under the tooth, seen on the master), and S15, the opening ي of يدرين and يوما, is one shape with S12 and was merged into it. Dudout's plate matched S6b with S6, the ط shape; an earlier blind model reader kept them apart, so S6b keeps its label. Earlier notes above that name S15 or S3 as ي on 49r predate this."
+ ],
+ "parts": {
+  "3v.12": "3v l.12-13",
+  "49r.1": "49r l.1-4"
+ }
+}

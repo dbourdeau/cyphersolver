@@ -1,0 +1,22 @@
+# UNITÉ 80r.9
+
+## Record chains_all.json : 80r.9
+- style: "cursive Arabic-like forms with loops, bowls and small dotted circles (ε with a dot, m-shape, ك-like, a long ب bowl, 2/٢, Lambda, V, a triangle pair): signs drawn from several scripts, as the heading says (seven pens); dividers a stroke with three dots above"
+- red_gloss: false
+- technique_note: "heading 80r l.6-8: ومما كتبته له اسبغ الله ظلاله ما كان ترجم [?] لي من نظمه الشيخ شمس الدين خطيب الصالحية بدمشق المحروسة بقلم اخر يوري فيها بسبعة اقلام ('and of what I wrote for him ...: what the shaykh Shams al-Din, khatib of al-Salihiyya in Damascus, had enciphered for me of his own verse, in another pen, alluding in it to seven pens [scripts]'). After the block, 80v l.1-2: فحلها سريعا وارسلها ولها [?] ولما ابدها [?] اجوبة [?] وترجمته مذكورة في كتاب الاجوبة الشامية وهي [?] ('he solved it quickly and sent it ... and its rendering is recorded in the Kitab al-Ajwiba al-Shamiyya; and it is'). Reference recorded: Kitab al-Ajwiba al-Shamiyya (كتاب الاجوبة الشامية), cited again on 80v l.7."
+- notes: "A paper crack with a repair thread crosses l.10-12 at the right (80r) without loss. The 'reference only' reading of earlier waves is superseded: the verse follows the reference."
+- fit_check: "fits: 79 signs vs 81 letters; 16 groups vs 19 words. Group by group equal for غبار ذنوبي في (4,5,2), الرقاع محقق as one group of 10 (no divider), بنسخ كرام كاتبين عدول (4,4,6,4), وتوقيع (6), and at the end الليل عند نزول (5,3,4). In between, ريحاني رجاي لعفو من ناديك ثلث (6,4,4,2,5,3 = 24 letters) stands against groups 7,4,2,9 (22 signs): two letters fewer and three dividers fewer in that stretch, i.e. the cipher differs there (run-together words and a shorter wording) or the segmentation of l.11-12 is off. So the chain is answered on the page (80v l.3-4) as well as by the reference to the Ajwiba al-Shamiyya."
+- answered: "yes"
+- plaintext.text: "غبار ذنوبي في الرقاع محقق بنسخ كرام كاتبين عدول / وتوقيع ريحاني رجاي لعفو من ناديك ثلث الليل عند نزول"
+
+## Ligne keys_eye/REPORT.md
+| 80r.9 | 82 | 82 | 82 | 24 | 8 | 100.0% / 100.0% (74 occ.) | n/a | consistent: each repeated shape takes one letter. |
+
+## keys_eye/80r.9.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 82
+- letters: 82
+- measures: {"signs_total": 82, "letters_total": 82, "aligned_pairs": 82, "shapes": 24, "singleton_shapes": 8, "repeated_occurrences": 74, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ا": ["S3", "S12"], "م": ["S14", "S22"]}}
+- verdict: "consistent: each repeated shape takes one letter."
+- notes: "The five cipher rows occupy 80r.9–13; the clear text follows on 80v. The final row puts a raised correction mark between the first and last signs of عند, and the same ن sign as at the head of نزول appears in the far left margin beside a small raised flourish. The sequence places this marginal ن at the apparent insertion point. The divider after الرقاع is clear in the full-width image. In row 12 a ي-sign follows the separator before ناديك; the clear copy reads من ناديك. The forked tip of the crossed loop for ث differs from the single tip for ج. No red gloss."
+- fit_against_record_wording: {"note": "The cipher has an extra ي before ناديك. The marginal ن has been returned to the apparent insertion point in عند."}

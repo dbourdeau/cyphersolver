@@ -189,6 +189,12 @@
    "what": "Verification 3 (v3_below_b): f. 33 was scored on reading.txt (token decode, 0.0). Wrote f33_reading.md from it, codes as words and nulls dropped: 0.833 explicit holes and plain. Kept read.",
    "result": "worked",
    "technique": ["statistical test"]
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "control",
+   "what": "Key replay added (replay.py, docs/_replay.py): key.tsv applied to tokens.txt (one token, one value, '-' a null), against the reading paragraph of f33_reading.md as one run; the 20-sign padding tail of line 7 after the Angleterre code left out on both sides (NOTES, 'The tail of line 7'). 79 of 80 words and 269 of 269 signs are the key's output; the one other word, pouoi[r], was already marked. No bracket added; every difference marked (replay: reproduces).",
+   "result": "worked"
   }
  ],
  "outcome": {

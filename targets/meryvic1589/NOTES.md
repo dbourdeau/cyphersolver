@@ -108,6 +108,34 @@ ff. 40r-44v is left out.
 - Class unchanged: **read in part** (the cipher-only figure already decided it). The README row, which still said
   "none" from the 22 Oct excerpt state, now gives the partial extent.
 
+## Proposed sign corrections from blind shape checks (issue #1122): awaiting George Lasry
+
+Brice Dudout (with Claude) checked doubtful signs of this reading on blind shape plates (29 and 30 Nov 2026, issue #1122):
+one sign per question, thumbnail options taken elsewhere in the same hand with no value shown, rule and criteria hashed
+before the thumbnails, three hidden controls per plate, all passed (the plates and hashes are with him, not in the
+repository). **Decision by Daniel Bourdeau, 1 Dec 2026:** the proposals are recorded here as a re-reading log, **awaiting
+George Lasry's yes or no**. George Lasry's own report (`lasry/report/readable.md`) is not edited, and no reading, key,
+count or class here is changed until he answers. Recorded by Claude (AI agent) for Daniel Bourdeau; the shapes were not
+looked at here. Credit, if used: "blind shape check, Brice Dudout, plate meryvic1589-2911 (plate 130) and meryvic1589-3011 (plate 155)".
+
+Dupuy 61 f. 43r; places as in `texts/f43r_cipher_decode.tsv`, which already flags most of them as look-alikes.
+
+| place | reading | sign seen (blind) | consequence with Lasry's key |
+|---|---|---|---|
+| l. B "pl[u]sieurs", 3rd sign | u | small n (the key's x) | u not given by the key |
+| l. F "a[u]" | u | small n | u not given by the key |
+| l. F "de[u]x", 1st n | u | small n | u not given by the key |
+| l. E "deuoie[n]t" | n | π (the key's p) | n not given by the key |
+| l. G "tro[i]s" | i | large X (the key's n) | i not given by the key |
+| l. M "prete[x][t]e", 7th sign | t | ℓ (the key's s) | t not given by the key |
+| l. P "s'as[s]emblent", 4th sign | s | barred f (the key's l) | s not given by the key |
+| "tous[i]ours" | i | the key's m sign (v-shape) (plate 155) | i not given by the key |
+| "li[g]ue" | g | none of τ, q, 9 or open 9: a one-off sign (plate 155) | g not given by the key |
+
+Question for George Lasry: in "plusieurs", "au" and "deux" the u is written with the small n that his table gives as x;
+the small n may stand for u as well, or the x/u values of the table may need another look. Nothing is changed and no word
+is gained.
+
 ## Remaining gaps
 
 - f. 43r cipher: ~12 unread groups and 4 unidentified signs ([P], [A], [ʃ], [7]) - blocker: no-key-material; no value in Lasry's table (20 unidentified types); his full Readable text (report PDF, 24 Oct 2026) leaves them unread too. Decoded here 23 Oct 2026 (texts/f43r_cipher_decode.tsv).

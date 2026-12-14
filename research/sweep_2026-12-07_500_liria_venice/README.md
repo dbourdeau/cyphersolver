@@ -1,0 +1,14 @@
+# Venice dispatches in the Casa de Alba archive
+
+Calderón Ortega studied the surviving originals from the Venetian embassy correspondence in Palacio de Liria. His article identifies four exact items with unread cipher. Items 44, 50, and 57 are dispatches by Diego Guzmán de Silva to Don Juan of Austria. The December narrative identifies the circumstances linked to item 51. Its sender, recipient, and exact date require confirmation from the manuscript. [Full study](http://www.tiemposmodernos.org/tm3/index.php/tm/article/download/5712/1077) [University research record](https://portalcientifico.uah.es/documentos/63194e5b08e10104413bb678?lang=es) [Archive access](https://www.fundacioncasadealba.com/en/archivo)
+
+| Caja 121 | Date and folios | Cipher evidence |
+| --- | --- | --- |
+| 44 | 18 October 1577, f. 129 | Several unread lines in the report about the royal letter and Farnese’s appointment. [p. 213 n. 47](http://www.tiemposmodernos.org/tm3/index.php/tm/article/download/5712/1077#page=6) |
+| 50 | 29 November 1577, f. 141 | Unread cipher in the dispatch about whether Farnese had departed. [p. 215 n. 55](http://www.tiemposmodernos.org/tm3/index.php/tm/article/download/5712/1077#page=8) |
+| 51 | Around 6 December 1577, ff. 142-143 | The cited original has unread cipher. The narrative ties it to Farnese’s report that his instructions had arrived. [p. 215 n. 56](http://www.tiemposmodernos.org/tm3/index.php/tm/article/download/5712/1077#page=8) |
+| 57 | Around 10 January 1578, f. 153 | The revised letter’s reply to the governor has an unread portion in cipher. The initial letter or draft was not counted. [p. 215 n. 65](http://www.tiemposmodernos.org/tm3/index.php/tm/article/download/5712/1077#page=8) |
+
+Item 45 of 25 October has a decipherment in item 52. Items 47, 49 and 58 have their own decipherments, and the article gives the Simancas duplicate decipherment of item 58. Item 46 of 1 November is almost wholly in cipher. The article describes its subject and does not establish how much remains unread. It stays under review. The 1891 Casa de Alba selection contains other Guzmán letters and other documents from these events. [Contemporary decipherment references](http://www.tiemposmodernos.org/tm3/index.php/tm/article/download/5712/1077#page=7) [1891 volume](https://archive.org/details/documentosescogi00alba)
+
+The State Archives exhibit identifies a 1574 key sent to Guzmán de Silva, AGS EST,LEG,1,1,1,71. The February 1577 notice of the general cipher change and independently reconstructed Genoa syllabary are additional comparisons. The August 1578 Pérez dispatch is an independent message. None of these keys has been tested on the Liria groups because the originals were unavailable. [Simancas exhibit](https://www.cultura.gob.es/dam/jcr%3Af6d7d0cf-2fb0-46d6-a44a-9b1d2f21c605/Relaci#page=7) [1577 table and 1578 Pérez letter](https://cyphersolver.com/perez1578.html)

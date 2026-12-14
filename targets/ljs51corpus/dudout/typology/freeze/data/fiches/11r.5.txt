@@ -1,0 +1,21 @@
+# UNITÉ 11r.5
+
+## Record chains_all.json : 11r.5
+- style: "geometric simple signs: bars, loops, 'ك'/'ل'-like hooks, circles, boxes, double slashes; dotted-alif dividers; black ink, no red"
+- red_gloss: false
+- technique_note: "11r l.7: 'فحل ذلك وكتبه بخطه السعيد وهو' (he solved that and wrote it in his fortunate hand; and it is); l.9: 'ومن ذلك ايضا بالشرح' (and of that also, with the explanation) introduces the next block"
+- notes: ""
+- fit_check: "fits: 33 signs vs 33 letters (equal); dividers+1 = 8 groups vs 8 words (equal)."
+- answered: "yes"
+- plaintext.text: "اقبل جنانك فقلت لما اقبل يا كاتب السلامه"
+
+## Ligne keys_eye/REPORT.md
+| 11r.5 | 32 | 32 | 32 | 11 | 4 | 100.0% / 100.0% (28 occ.) | n/a | consistent, one-to-one; word 2 is ي?تال (يختال?), not جنانك; قلت, not فقلت |
+
+## keys_eye/11r.5.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 32
+- letters: 32
+- measures: {"signs_total": 32, "letters_total": 32, "aligned_pairs": 32, "surplus_signs": 0, "dropped_letters": 0, "shapes": 11, "singleton_shapes": 4, "singletons": ["S6", "S9", "S10", "S11"], "repeated_occurrences": 28, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "shapes_with_two_or_more_letters": {}, "letters_with_two_or_more_shapes": {}, "dividers": 7, "groups": 8, "words": 8}
+- verdict: "key consistent: 32 signs = 32 letters, 8 groups = 8 words, one letter per shape, one shape per letter; but the second word is not جنانك: the signs give ي?تال (يختال read from context, S6 a singleton), and فقلت is قلت"
+- notes: "Rows: 11r segmenter lines 5-6 (record's 5-6). Measured 15+17 = 32 signs (record 33) and 7 dividers (record 7; 11r.5 ends with one). Record errors: (1) the second word has 5 signs S5 S6 S7 S1 S4 whose last four are the ت ا ل of قلت / كاتب / لما (S7 = ت in قلت and كاتب, S1 = ا 8 times, S4 = ل 7 times) and whose first is S5 = ي (as in يا): the word is ي?تال, not جنانك; the classic phrase أقبل يختال ('he came strutting') gives S6 = خ (S6 occurs once, so خ is not checked; يحتال or يغتال would fit the count as well); (2) the third word is 3 signs S2 S4 S7 = قلت (S2 = ق as in اقبل twice), not فقلت; the cipher has no ف anywhere. The text as enciphered: أقبل يختال، قلت لما أقبل: يا كاتب السلامه. The two اقبل groups are identical (S1 S2 S3 S4). The record's 'fits: 33 = 33' was right by chance (its جنانك فقلت has the same letter count as يختال قلت)."

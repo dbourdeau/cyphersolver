@@ -1,0 +1,20 @@
+{
+  "name": "alcudia1837 (cat. 2425) H3: unchanged AMABILISIMO key_amabilisimo_v1 on fresh untouched 14 Sept 1837 dispatch (img_47 L01-L07, 125 tokens, 123/125 = 98.40% blind match, ph0=0)",
+  "supersedes": "MANIFEST_v2.sha256 (675706b7da0089309a86e7b07054ba9b1439fd3128e44ccdea93d95967dcd8a7)",
+  "manifest": "MANIFEST_v3.sha256",
+  "key": "key_amabilisimo_v1.tsv",
+  "holdout": "holdout_v3.txt",
+  "lexicon": "lexicon_es_v1.txt",
+  "metric": "lex",
+  "min_word": 4,
+  "min_groups": 2,
+  "threshold": 0.4,
+  "margin": 0.2,
+  "controls": 200,
+  "seed": 18370914,
+  "result": "RESULT_v3.json",
+  "timestamp": {
+    "rfc3161": "MANIFEST_v3.sha256.tsr"
+  },
+  "_notes": "Supersedes H1 (img_60: 0.2240, z=5.99, 0/200) and H2 (img_22: 0.1034, z=2.75), both kept intact; long 180-char blocks are vulnerable to Alcudia's ~1-per-100-char scribal dropped-letter slips in unspaced period-11 Vigenere. key_amabilisimo_v1.tsv (024dca6e...) and lexicon_es_v1.txt (669fd25b...) are 100% unchanged. Fresh untouched 14 Sept 1837 dispatch img_47 L01-L07 (125 tokens, starting at ph0=0 after 'Muy Sor. mio:', never opened or decrypted before freezing) transcribed blindly on a 2.5x crop by two isolated readers (H and I: 7/7 exact line lengths, 123/125 = 98.40% exact match). Threshold 0.40 and margin 0.20 calibrated on 130-char slice of img_21 (real 0.5923 vs best control 0.2923, z=9.95)."
+}

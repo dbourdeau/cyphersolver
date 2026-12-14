@@ -1,0 +1,35 @@
+{
+  "tool": "cyphersolver-holdout-grille/1",
+  "name": "piasecki1771_4980_to_4938_v1",
+  "measured_utc": "2026-12-10T08:36:36Z",
+  "dry_run": false,
+  "manifest": "MANIFEST_v1.sha256",
+  "manifest_sha256": "6d2c9aff4fd351e2bc7a79e32ea3c45458a71052028309fef43ddbae6f602950",
+  "script_sha256": "082bdd0c5ccc09ac9e951ec6843592d095f3efdaa0ec76f9c16dfb97f7fab07e",
+  "python": "3.12.10",
+  "git": {
+    "manifest_commit": "523bf1404a92cc69cbea8424e300a6bf872d66ec",
+    "manifest_commit_on_remote": false,
+    "rfc3161": {
+      "file": "MANIFEST_v1.sha256.tsr",
+      "imprint": "6d2c9aff4fd351e2bc7a79e32ea3c45458a71052028309fef43ddbae6f602950",
+      "time": "2026-12-10T08:36:24Z"
+    }
+  },
+  "metric": "pl1790_o5_logprob_per_char",
+  "score_o5": -3.03159,
+  "score_lex_early": 0.39105,
+  "threshold_o5": -3.15,
+  "margin_o5": 0.1,
+  "controls": {
+    "n": 9999,
+    "seed": 20261210,
+    "mean": -3.2476,
+    "sd": 0.03751,
+    "best": -3.10726,
+    "n_ge_score": 0,
+    "z": 5.76,
+    "p": 0.0001
+  },
+  "verdict": "NOT VALIDATED"
+}

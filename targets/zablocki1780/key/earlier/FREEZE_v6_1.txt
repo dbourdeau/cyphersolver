@@ -1,0 +1,86 @@
+FREEZE_v6_1: key v6.1 of the later Zablocki code, frozen before any held-out page is opened. Written 3 Dec 2026 by an AI agent; nothing here was checked by a person.
+It replaces key v6 (FREEZE_v6.txt, frozen 07:40:09Z, stamped by the main chat 07:40:51Z) as the key for the single held-out test. Key v6 was never used on a held-out page. The v6 files are untouched.
+The held-out set is HELDOUT_v6.md (Nos 119, 176, 205; stamped 07:26:51Z). At the time of this freeze no held-out cipher page and no held-out clear-copy body has been opened at reading size by the agent that built the key.
+
+WHAT IS FROZEN (md5 lines at the foot, taken with date -u in one command)
+ key/key_v6_1.tsv (the audited key: the one to decode with), key/key_v6_1_preaudit.tsv, key/key_v6_1_report.txt, key/key_v6_1_alpha_audit.txt, key/key_v6_1_alpha_audit_2letter_REJECTED.txt,
+ transcription/align_v6_1_pairs.txt, transcription/v61parts/No201_p2.txt, No207.txt, No202_p1.txt, transcription/clear_373_No201_p2_v6_1.txt, clear_373_No207_v6_1.txt, clear_373_No202_p1_v6_1.txt,
+ scripts/build_v6_1.py, scripts/audit_alpha_v6_1.py; unchanged inputs listed again: transcription/align_A_v5.txt, transcription/subscripts_v2.tsv, key/key_v6.tsv, HELDOUT_v6.md
+
+WHAT THE KEY RESTS ON (limits, stated before the test)
+ - v5 glossed pages (ZbPop 423, 1789) plus training text from FOUR despatches, two of them complete: No 200 complete (v6), No 201 complete (14 s242-243 against 373 s325-326; second page new, 40 lines),
+   No 207 complete (14 s252 against 373 s359, 12 lines, new), No 202 first cipher page only (14 s244 against 373 s327, 20 lines, new). New in v6.1: 72 cipher lines, 999 group tokens.
+   NOT read: the rest of No 202 (14 s245, about 40 lines; 373 s328), Nos 199 and 208 (not fetched). The plan asked for five more pairs; three were added, one of them in part.
+ - One AI reader for the pairs; 2x crops for every line, 4x zooms only for listed doubts. No second reader yet (a blind reader is at work on 14 s240-243 and s252; its corrections are NOT in this key).
+ - The training pairs are from 26 Jul to 23 Aug 1791. Held-out No 205 (16 Aug 1791) lies inside that span and is in the same hand; Nos 119 (Jul 1790) and 176 (Mar 1791) are earlier. Report the three separately.
+ - The clear copy is not always a group-for-group rendering of the cipher (6 disagreements in No 200; 12 more marked X in the new lines, plus cipher words the clear copy leaves out and the reverse).
+   A miss can therefore be the clear copy's, not the key's; the scorer does not adjust for this.
+ - Values the new pairs changed are a warning about the older ones: 36 v6 values changed (33 of them were T in v6), among them 1637 savoir -> voir and 2250c -z- -> -ber-.
+ - Seen in the new pairs and NOT turned into a rule: four groups with the letters m, x, z, o underneath (No 201, 14 s243 R06) have no counterpart in the clear copy and look cancelled; a letter a, b, c, d or f
+   under a group often marks a cut-short value (1244 saisi / 1244a sai-, 3300 fut / 3300a fu-). Preambles (3-4 groups, then 3371) on Nos 200 and 202, none on 201 and 207; 2-10 closing groups after the last stop.
+
+ORDER OF WORK AFTER THE EXTERNAL STAMP OF THIS FREEZE (changed from v6: see CHANGES, item e)
+ 1. Confirm each held-out pair from the two headers at full size (number and date on both sides). A pair that fails is reported as failed; replacement only by the rule in HELDOUT_v6.md (seed 20261113).
+ 2. The held-out cipher pages are transcribed by a key-naive, isolated agent, NOT by the agent that built the key (2x part-line crops, small letters under groups attached, underlines recorded); the
+    transcription is saved, md5'd and stamped BEFORE any clear-copy body is opened by anyone in the chain.
+ 3. Decode by script with key/key_v6_1.tsv; save and stamp the decode. 4. Only then transcribe the clear copy, stamp it, and run scorer A. No key value is changed between steps 2 and 4.
+
+SCORER A (mechanical; no judgement by the reader)
+ A1 Lookup: each cipher group is looked up by its exact code, letter included (2770a is not 2770). A lettered group missing from the key counts as no value. A second line reports the score with fallback to the bare number; it is never the headline.
+ A2 Value classes: headline uses S and P values only. T values are scored in a separate line (S+P+T) and never mixed into the headline. N and missing = no value.
+ A3 Text form: decode values and clear copy are both lower-cased, accents stripped, apostrophes, hyphens, spaces and punctuation removed; the clear copy becomes one character stream per despatch ("as written" spelling, no modernising).
+ A4 Match: one monotone alignment per despatch by dynamic programming: each valued group may be matched to one contiguous, non-overlapping occurrence of its normalised value in the stream, in cipher order, maximising matched characters. A group in the best chain is a hit.
+ A5 Reported for each despatch and pooled: (a) precision = hits / groups with an S or P value; (b) group coverage = groups with an S or P value / all scored groups; (c) hit rate = hits / all scored groups; (d) character coverage = matched characters / characters of the clear stream; the same four for S+P+T.
+ A6 Short values: values of one or two letters match easily by chance. Every figure is given twice, with and without them.
+ A7 Chance baseline: the same scoring with key values shuffled among codes of the same status, python random.seed(20261203), 100 shuffles; report mean and maximum. A claim that the key carries over is made only if S+P precision is at least 0.80 and above the shuffle maximum, with short values left out. Otherwise the result is reported as not shown.
+ A8 Punctuation and marks: codes 3373, 3374, 3375, 3377, 3378, 3380, 3381, 3382 (stops) and 3371, 3383 (paragraph marks) are left out of numerator and denominator and only counted.
+ A9 Preamble: groups before the first text group have no clear-copy counterpart (3 groups + 3371 in No 200, none in No 201). Headline (strict) keeps every non-punctuation group in the denominator, preamble included. A second line leaves out the groups before the first hit, at most 8 groups.
+ A10 Nulls: no null sign is established. No wavy underline was seen in the training pages; straight-underlined groups carried text and are scored as ordinary groups. If a wavy underline is met on a held-out page, score both with those groups in and out and say so.
+ A11 Closing formula: in No 200 the body ends with 3381, then two groups without counterpart, four groups at the signature, 3381, and two more groups. Headline keeps all groups after the last body stop in the denominator; the second line (with A9) leaves out everything after the last 3381 that is followed by fewer than 12 groups.
+ A12 Glimpsed lines: the first one or two lines of the continuation pages 372 s695 (No 119), 373 s214-215 (No 176) and 373 s338 (No 205) were on screen at thumbnail size during the inventory. Every figure is reported with the whole clear copy and again with the first two written lines of each of those pages removed from the stream; cipher groups whose only possible match lay in the removed lines then fall out of the denominator (groups between the last hit before and the first hit after the removed span).
+ A13 Nothing is re-read after scoring to lift a score. Transcription doubts on the held-out pages (group ending in ?) count as no value.
+ A14 Controls to project standard (added): besides A7, 5,000 shuffles of key values among codes of the same status class at random.seed(20261112) and again at random.seed(7), and 5,000 shuffles of the
+     ciphertext group order within each despatch at the same two seeds; for each, report the real key's rank (how many shuffles score at least as high as the real key) on S+P hits, short values left out.
+ A15 Two named claims (added), each stated as shown or not shown, never merged:
+     K = the key carries over: the A7 test (S+P precision at least 0.80 and above the A7 shuffle maximum, short values left out), and in addition rank 0 of 5,000 in all four A14 runs.
+     R = the despatch is read: hit rate A5(c) with S and P values only, strict scoring (preamble and closing groups in the denominator, exact codes, no fallback), at least 65% FOR EACH DESPATCH on its own.
+         R is never pooled across despatches; a pooled figure may be shown but carries no claim.
+ A16 Class I values (added, optional): values interpolated from the alphabetical bracket of a code with no S/P value. None are in key_v6_1.tsv. If any are made later they are scored on their own line and never
+     enter the headline, K or R.
+
+CHANGES TO THE SCORER AND METHOD FROM FREEZE_v6 (asked for by the main chat before this freeze; reasons given)
+ A1-A13: copied from FREEZE_v6.txt without change of wording (check: sed -n '/^SCORER A/,/^ A13 /p' on both files gives the same text). Note for A7: it stays as written (100 shuffles, seed 20261203); A14 is added to it.
+ a. A14 added: the project's standard controls (5,000 shuffles, two seeds, key and ciphertext) were missing from v6.
+ b. A15 added: the two claims K and R are named and fixed before the test, R per despatch at 65%, so that a pooled figure cannot stand in for a despatch that fails.
+ c. Alphabetical audit added as a build step (scripts/audit_alpha_v6_1.py): the adviser measured a one-part alphabetical code (A-G about 1806-3334, H-Y 22-1776). S/P codes are put in table order; the
+    longest chain in alphabetical order by FIRST LETTER (I=J, U=V) is kept; the 13 S/P codes outside it drop to T: 2002 Poto-, 2082 -ence, 3018 -s, 3304 -berg, 481 -en-, 582 -noi-, 586 -som-, 1010 -cki,
+    1033 -r, 1051 -é, 1266 con-, 1331 très, 1350 Her- (key/key_v6_1_alpha_audit.txt). Declared choice: a two-letter sort key was run first and REJECTED before the freeze (71 drops, among them au, ce, dans,
+    du, en, et, je, on, ou, si), because each letter section opens with a block of syllables and short words; its output is kept and frozen. Both choices were made without sight of any held-out page.
+    3/5 twin codes: none merged (no 1791-hand evidence was collected for any pair of twins). No value was changed or added by the audit.
+ d. A16 added: class I values are allowed on their own line only; none were made.
+ e. Order of work, step 2: the held-out cipher pages go to a key-naive isolated agent instead of the key builder.
+
+KEY v6.1 IN FIGURES (key/key_v6_1_report.txt, key/key_v6_1_alpha_audit.txt)
+ Two-context build (pre-audit): 871 codes: S 168, P 189, T 468, N 46. After the alphabetical audit (the frozen key): 871 codes: S 165, P 179, T 481, N 46. v6 was 726 codes: S 168, P 106, T 416, N 36.
+ Source: own recovery for all (adjacent and parallel plaintext of the time); cabinet 0; ciphertext-only 0; class I 0.
+ Against v6, before the audit: 145 new codes (30 with a letter under the group); 36 values changed; 63 statuses changed (55 T to P, 2 T to S, 4 N to T, 2 S to P: 1706 VMté -> Votre_Majesté and 2776 deman- -> demande,
+ both from how the new lines spell the value); 65 lettered codes, 32 of them split from their bare number. Pairs tokens 2,167 (v6 1,168 + 999 new: No 201 p2 542, No 207 197, No 202 p1 260); in the new lines X 12, N 23, unsure group 2.
+frozen 2026-12-03T07:52:10Z (date -u)
+b1d50e7aab1a492a410ee2074e44c5e6  key/key_v6_1.tsv
+8e7c880d0b4d40e78dd55dfc64166035  key/key_v6_1_preaudit.tsv
+361659c3d8b16a56a67228d7587a8238  key/key_v6_1_report.txt
+da2c961fc90d7aa4bced4f7fcc9cc49d  key/key_v6_1_alpha_audit.txt
+2c6a4104fd1fa2ebc8b27342bea88bfa  key/key_v6_1_alpha_audit_2letter_REJECTED.txt
+88f273909873379ef27324b8cd1cc24d  transcription/align_v6_1_pairs.txt
+bc90f86a896845679ff18b948db2f689  transcription/v61parts/No201_p2.txt
+ca070b97e5254f6381c26116cef029e4  transcription/v61parts/No207.txt
+a383b3b13f8d71c7ffd1abb21c12fb61  transcription/v61parts/No202_p1.txt
+4a0274203547ca483d677e9a2f76c0a8  transcription/clear_373_No201_p2_v6_1.txt
+763ed39206b204db3c77d6b828cb972d  transcription/clear_373_No207_v6_1.txt
+26e809446dd1aa750b069c40ce8af08b  transcription/clear_373_No202_p1_v6_1.txt
+92f433489d4af407d24d5e6954ea037a  scripts/build_v6_1.py
+73eb5caf5dd4378c71f087381a4a96a0  scripts/audit_alpha_v6_1.py
+25cc19a8f45a12fdea6cb1d7f37a5700  transcription/align_A_v5.txt
+5a70eb7308589e98dd377d6e19493955  transcription/subscripts_v2.tsv
+11734c2e2abc0c6c403652f7495ece3e  key/key_v6.tsv
+10edad566de427c2b196935c701d6e5d  HELDOUT_v6.md

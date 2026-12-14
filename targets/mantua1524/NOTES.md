@@ -1,6 +1,6 @@
 # mantua1524: three cipher leaves sent to Federico II Gonzaga in 1524, one homophonic key (BAV Vat. lat. 8214, ff. 298r-v, 68r, 198r)
 
-Status: in progress. Read in part with a key recovered from the text alone, contributed by Andrew Aymeloglu (work of 15 Nov 2026, issue #697 of 16 Nov 2026; repository `aaymeloglu/unsolved-ciphers`, folder `mantua-1524`, CC0, commit f0ffa76). By the project's count (only strict segments are read): 52% of 281 cipher words; 298r-v 41%, 68r 55%, 198r 79%.
+Status: in progress. Read in part with a key recovered from the text alone, contributed by Andrew Aymeloglu (work of 15 Nov 2026, issue #697 of 16 Nov 2026; repository `aaymeloglu/unsolved-ciphers`, folder `mantua-1524`, CC0, commit f0ffa76). By the project's count (only strict segments are read), with Brice Dudout's six transcription corrections adopted on 1 Dec 2026: 54% of 282 cipher words (151); 298r-v 42%, 68r 58%, 198r 79% (before: 52% of 281).
 
 Catalogue 2368 is f. 298r-v. Ff. 68r and 198r are new finds (the contributor paged all 816 images of the volume); they enter as leads through `research/sweep_2026-11-16_vat_lat_8214/`, not as catalogue entries. One key, one folder.
 
@@ -8,7 +8,7 @@ Catalogue 2368 is f. 298r-v. Ff. 68r and 198r are new finds (the contributor pag
 
 Biblioteca Apostolica Vaticana, Vat. lat. 8214, a volume of letters and extracts sent to Federico II Gonzaga, marquis of Mantua, in 1523-24. It belongs with Castiglione's papers in the BAV: catalogue 2368's vetting gives them as Vat. lat. 8204-8214; the contributor counts Vat. lat. 8199-8213 as the same bequest as 8214. Images on DigiVatLib (IIIF, 1962 px full size); `aaymeloglu/images.tsv` lists the IIIF URL and SHA-256 of each leaf used. None is copied here.
 
-- f. 298r-v: "Ex litteris Suardini datis Victorie? 26 Februarii", an extract of a letter of Giovan Battista Suardino at the Imperial court; heading and 23 lines on the recto, 8 on the verso; clear Italian with cipher runs in nearly every line. Catalogue 2368.
+- f. 298r-v: "Ex litteris Suardini datis Victorie 26 Februarii" (Victorie strict from the signs since the corrections of 1 Dec 2026), an extract of a letter of Giovan Battista Suardino at the Imperial court; heading and 23 lines on the recto, 8 on the verso; clear Italian with cipher runs in nearly every line. Catalogue 2368.
 - f. 68r: a letter almost all in cipher, no heading, among the Milan items of January 1524; 23 lines, first person plural. Its covering letter is in Vat. lat. 8211 (letters to Castiglione, 1523-24), frame 36 (old f. 33; endorsement on 36L): Gian Giacomo Calandra, Federico's secretary, to Castiglione, endorsed 29 January 1524, says Castiglione will see "what the S. Ill.mo writes in the letter sent to him" and that the Viceroy presses the Marquis by every means to go to Milan. That fits 68r ("che non se sapesse a Milano", the feigned illness), makes Castiglione its likely addressee, and dates it by 29 January 1524. The clear text of the covering letter says nothing of orine, sangue or gagliardo.
 - f. 198r: "Ex litteris D. Cappini dat. in Robio 8 Aprilis 1524" (Capino de Capo); 26 lines of clear Italian with two cipher lines (17-18).
 
@@ -62,7 +62,7 @@ Calandra's letters to Castiglione of February-April 1524 in Vat. lat. 8211 use t
 
 ## What the letters say
 
-**f. 298r-v.** Suardino at Charles V's court (at Vitoria from 5 January to 6 March 1524, which fits the doubtful heading) on Carpi, confiscated from Alberto Pio and granted to Prospero Colonna, who died at Milan in late December 1523: he was told that [?Imperatore] had given Carpi to Prospero for him and his heirs but had not made the investiture, and might draw a sum of money from it in this need of Italy and compensate the heirs otherwise. On the verso the Chancellor answers that the grant stands for the heirs despite the death, though the investiture was not made, and that it was not yet determined whether Carpi had been taken away by right. The grant without investiture is already in Petrucci's life of Colonna (DBI 27, 1982); the letter gives the state of the question at court in February 1524. The top-stem box (BOX) identifies the probable Emperor. The right-stem box (IZ) identifies the probable Marquis who should receive preference.
+**f. 298r-v.** Suardino at Charles V's court (at Vitoria from 5 January to 6 March 1524, which fits the heading) on Carpi, confiscated from Alberto Pio and granted to Prospero Colonna, who died at Milan in late December 1523: he was told that [?Imperatore] had given Carpi to Prospero for him and his heirs but had not made the investiture, and might draw a sum of money from it in this need of Italy and compensate the heirs otherwise. On the verso the Chancellor answers that the grant stands for the heirs despite the death, though the investiture was not made, and that it was not yet determined whether Carpi had been taken away by right. The grant without investiture is already in Petrucci's life of Colonna (DBI 27, 1982); the letter gives the state of the question at court in February 1524. The top-stem box (BOX) identifies the probable Emperor. The right-stem box (IZ) identifies the probable Marquis who should receive preference.
 
 **f. 68r.** A "we" told not to ride out feigns illness: rode a horse the day before yesterday and showed in the evening that it had tired him, schooled a jennet and made a show of hurting his back, and "havemo questa matina mandato fori alli medici ... orine fatte tingere a posta con sangue ... facendo uscire voce che havemo ... orinato sangue ... da poter mostrare al [..] Duca di Sessa et a chi ve parirà, ma per la verità siamo sano et gagliardo como mai fossimo". Benzoni's life of Federico II (DBI 45, 1995) tells the same deception and Federico's admission of it to Castiglione, so 68r is plausibly Federico to Castiglione, his ambassador at Rome; that is an inference from the match, as the leaf names neither. The Duke of Sessa was Charles V's ambassador at Rome in 1524.
 
@@ -70,7 +70,7 @@ Calandra's letters to Castiglione of February-April 1524 in Vat. lat. 8211 use t
 
 ## Counts
 
-The project's rule (issue #697): only sure words count. Strict segments are read; forced, lenient, doubtful and unread ones are holes. That gives **52% of the 281 cipher words: 298r-v 41%, 68r 55%, 198r 79%**, the figures used in `profile.json`. On the project's reading review (PR #716) f. 68r is "decoded, not read": five of its six sentences have more than one hole in ten words, so its 55% of strict words stands as decoded words, not a reading; f. 298r-v is graded B and f. 198r A. The class stays "read in part".
+The project's rule (issue #697): only sure words count. Strict segments are read; forced, lenient, doubtful and unread ones are holes. Since 1 Dec 2026 (corrections below, "Transcription corrections of 1 Dec 2026") that gives **54% of the 282 cipher words (151): 298r-v 42% (40/95), 68r 58% (100/173), 198r 79% (11/14)**, the figures used in `profile.json`; before the corrections 52% of 281 (145): 298r-v 41%, 68r 55%, 198r 79%. The paragraphs below give the counts on the contributor's files as they stand. On the project's reading review (PR #716) f. 68r is "decoded, not read": five of its six sentences have more than one hole in ten words, so its 55% of strict words stands as decoded words, not a reading; f. 298r-v is graded B and f. 198r A. The class stays "read in part".
 
 The contributor's segment counts (`verify.py`):
 
@@ -89,15 +89,70 @@ For each document, in `aaymeloglu/`: the transcription (`transcription-298.tsv`,
 
 The contributor's own reading with notes per passage is `aaymeloglu/reading.md`; the sign inventory `aaymeloglu/signs.md`.
 
+## Blind sign check of ten doubtful places (Brice Dudout, 25 Nov 2026), a proposal
+
+Brice Dudout (with Claude), comment on issue #697 after it was closed (25 Nov 2026,
+https://github.com/dbourdeau/cyphersolver/issues/697). [contributor's report, not checked here: his sheet, rule and
+edited files are not in the repository, and the contributor's files below are unchanged.]
+
+A human reader (Brice Dudout) compared ten doubtful signs on the full-size BAV images with examples of the same hand on
+the same leaf, chosen beforehand, seeing shapes only (no key, no reading); the sheet was built and scored by AI agents.
+Three hidden controls (68r 11 the second 7 of *cavalcato*, 68r 19 the x of *orinato*, 298r 05 the first `m i`), all
+right; selection rule and box coordinates hashed before any crop. `key.json` unchanged (sha256 f78de9d1…).
+
+Proposed transcription changes (no key value changes):
+
+| place | was | matched shape | proposed | tier |
+|---|---|---|---|---|
+| 298r H1/4 | `p# i n{m}? i 7 o o 9+ 8 m i 2` (uf[n]fctorie) | `m i` (four minims) | `p# m i 7 o o 9+ 8 m i 2` = Victorie | doubt → strict |
+| 68r 05/5 | `e+ m i ss# 9 p+{?} 9+` (milauo) | x | `... 9 x 9+` = Milano | lenient → strict |
+| 68r 13/6 | `3 m i 9 m{n}? o` (giam) | n | `3 m i 9 n o` = gian- | lenient → strict |
+| 68r 14/1 | `-netto` | no sign change | lenient only through 13/6, so giannetto is read | lenient → strict |
+| 68r 10/1 | `s 9+ p# 2 7 p# 2 x m i 8 2` (douecuenire) | 9 | `... 2 9 p# ...` = dovea venire | doubt → strict |
+| 68r 18/5 | `i 7 7 2 n o s 9+` (fccendo) | 9 | `i 9 7 2 n o s 9+` = facendo | lenient → strict |
+
+Confirmed as transcribed (no gain): 68r 19/3 *orincto* (the sign is 7, stays lenient); 298r 15/5 *dfnari* (i, not 2;
+the exception "i reads e" stands); 298r 03/2 (the box sign matches IZ of 298r 20, not H or BOX, supporting the
+re-transcription); 68r 18/4 CROSS (neither x nor 4, stays unread); 68r 01/5 *haveti* (`l{?}` is an l; points under the
+l and under the blotted o and the raised `l a` of 01/6 look like the writer's own expunction and interlinear
+correction, so *haveti*, *havesti* or *havesi*; left forced).
+
+Counts he gives with the changes (`running_text.py`): 298r-v 39/95 → 40/95, 68r 95/172 → 100/173, 198r 11/14
+unchanged, all 145/281 (51.6%) → 151/282 (53.5%) (150/281 if *dovea venire* stays one token). `verify.py` and
+`running_text.py --check` pass on his edited copy. The edits are offered as a PR against `aaymeloglu/` if Andrew
+Aymeloglu agrees; no answer from him on the thread by 1 Dec 2026. His "before" figures agree with the counts on the contributor's
+files (52% of 281; 41%, 55%, 79%). Adopted on 1 Dec 2026 as a project-level addendum: next section.
+
+## Transcription corrections of 1 Dec 2026 (decision by Daniel Bourdeau, 1 Dec 2026)
+
+- **What.** Brice Dudout's six transcription changes above, in `corrections_2026-12-01.tsv` (one row per segment: old
+  and new transcription, reading, tier and note). Andrew Aymeloglu's files in `aaymeloglu/` are untouched; `key.json` is
+  unchanged (no value changes; its per-unit `n` counts are now off by the amounts Dudout gives: 7 -2, 9 +2, x +1, p+,
+  mo and n -1 each, not edited).
+- **How.** `apply_corrections_2026-12-01.py` copies the contributor's key, transcriptions, `reading-words.tsv`,
+  `verify.py` and `running_text.py` to a temporary folder, applies the six rows (units and key output are recomputed by
+  `verify.py`'s own functions, never typed), runs `verify.py` ("ok: key output and tiers reproduce") and
+  `running_text.py` there, and writes the corrected transcriptions, `reading-words.tsv`, running texts and decryptions
+  to `corrected_2026-12-01/`. The English of 298 and 68r there is the contributor's with the brackets removed from the
+  words made strict (`translation_298.md`, `translation_68r.md`); 198r is unchanged.
+- **Authoritative now:** `corrected_2026-12-01/` for the transcriptions, decryptions, running texts and English of
+  298 and 68r (the profile points there); `aaymeloglu/` stays the contributor's record.
+- **Counts** (issue #697 rule, `running_text.py`): before 145/281 = 0.516 (298r-v 39/95, 68r 95/172, 198r 11/14);
+  after **151/282 = 0.535** (40/95, 100/173, 11/14), the figure Dudout expected; 282 because *dove(c)venire* (one word)
+  is now *dovea venire* (two). Holes sized by words: 145/252 → 151/253. Strict segments (`verify.py`, outside the
+  reserved lines): 298r 23 → 24, 68r 77 → 81. Units of 298: 395 → 393. Class unchanged: read in part. The project's
+  "decoded, not read" for 68r (PR #716 review) was not re-graded.
+- Credit: Brice Dudout (transcription corrections from his blind sign check); Andrew Aymeloglu (key, transcriptions,
+  scripts).
+
 ## Remaining gaps
 
 - The source of Benzoni's quotation for 68r ("orine" tinte di "sangue", "sano et gagliardo") - blocker: needs-physical-access; the candidate texts (a clear minute in Federico's copialettere, ASMn, Archivio Gonzaga; a decipherment among Castiglione's papers in the BAV; La Rocca's notes) are not online as far as checked; Vat. lat. 8211 frames 1-113 and 190-209 checked, no decipherment of 68r (Escalation, print)
 - The ASMn original of f. 298 (Suardino, Archivio Gonzaga, Carteggio estero: Spagna) may carry a chancery decipherment; likewise Capino's letter of 198r (Carteggio estero: Milano) - blocker: needs-physical-access; not online, not seen; it would give the first values above grade S
-- Victorie in the heading of 298r (key output `uf[n]fctorie`; the minim cluster after the crossed p shows three minims, not the four of `m i`) - blocker: illegible; the full-size image does not settle the cluster; the court's presence at Vitoria makes the place plausible
 - `l o` reads t in most words but l in five (canceltere twice, lattro, caualto, alti) - blocker: open-codes; no graphic rule found to separate the two; a doubling device is speculation; those words are lenient
 - Code signs BOX, H and IZ (also CROSS and the looped C@), and the single-occurrence signs `p@`, `b+`, `8+`, `) )` - blocker: open-codes; the box referents are inferred from context and their exact titles remain open. H would need incompatible values
 - 68r lines 01-02 blotted and partly clear; the given name at 07-08 (key output `cchilte`, probably Achille) and the clear "salve" (02, 10) remain uncertain - blocker: illegible; lines 01-02 are blotted on the only image, the given name requires two substitutions and "salve" has no secure interpretation
-- 68r second check partial: 5 of 23 lines plus targeted checks of disputed signs - blocker: not-attempted; the other 18 lines can be second-checked from the images
+- 68r second check partial: 5 of 23 lines plus targeted checks of disputed signs (and Brice Dudout's blind sign check of ten places, 25 Nov 2026; its six changes adopted 1 Dec 2026) - blocker: not-attempted; the other 18 lines can be second-checked from the images
 - One-word values (q, o, bb, c, S, b, g1, p+) and the weak units mo, gr, bu - blocker: too-short; about 1,200 units in this key; any further letter in it would test them
 
 ## Escalation
@@ -117,6 +172,8 @@ Work by Claude Code agents (Claude Fable, Claude Opus): transcription, the volum
 
 | File | Content |
 |---|---|
+| `corrections_2026-12-01.tsv`, `apply_corrections_2026-12-01.py` | the six transcription corrections of 1 Dec 2026 and the script that applies them to a copy and regenerates the outputs |
+| `corrected_2026-12-01/` | the corrected transcriptions, `reading-words.tsv`, decryptions, running texts and English of 298 and 68r (generated; the text in force) |
 | `aaymeloglu/key.json` | the key: every unit with its value, grade, supporting words, confidence, leave-one-out value |
 | `aaymeloglu/transcription-298.tsv`, `aaymeloglu/transcription-68r.tsv`, `aaymeloglu/transcription-198r.tsv` | one row per segment (cipher, clear, raised), alternatives kept |
 | `aaymeloglu/audit/heldout-8211/` | the held-out test: pre-registration, passages, frozen transcription, scorer (as run, with the contributor's local paths; `lib6.py` names the 8214 transcriptions `transcription.tsv`, `-68r`, `-198r`), results |

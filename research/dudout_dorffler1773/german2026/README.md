@@ -61,7 +61,14 @@ D. Bourdeau found that the lines I aligned for 19/102 p. 470L lack the first 7-8
 - One reader family (Gemini) made the transcription. No person has read it against the images.
 - The clerk's decryptions were re-read with the cipher, so the strip test has 415 test lines where the whole-page test had 422.
 - 3.1% of numbers have no value under the table plus additions.
-- The original key has not been found. Riksarkivet Chifferklaver (SE/RA/202) is not digitized.
+- Original key (added 1 Dec 2026): the original key, "Clavis Positiva et Resolutiva mit Resident Dörfler", is held by Riksarkivet in Chifferklaver vol. 3, III:20; Mike German (steps-re) found and transcribed it (https://github.com/steps-re/dorffler-cipher, `data/key_original.json`; reported in PR #742, 24 Nov 2026). Since 2 Dec 2026
+  the transcription is copied here with his permission, CC BY 4.0, from his commit 5916c9a (sha256 c75edf5c2b34e944...):
+  `../original_key/key_original.json`. Nulls are 1-13, 155 and 349 and up (so 10 is a null, not e). Rerun here on 2 Dec 2026
+  with `scripts/evaluate.py` on this folder's transcription (`../original_key/evaluation_2026-12-02.txt`): the original key
+  gives 75.8% on the held-out half against 73.9% for C04 + fills and 71.6% for C04 (shuffled original keys 14.2%, best of
+  200 17.4%). His figures, not checked here: of the 21 blind fills, 17 match the original, 3 differ only in spelling and 1
+  is wrong (148 is "ation", not "an"); his later digit re-read (76.3%) is on a newer transcription not in this repository.
+  (This line said until 1 Dec 2026 that the original key had not been found, and until 2 Dec 2026 that it was cited, not copied.)
 
 ## Reproduce
 ```

@@ -1,0 +1,17 @@
+G['288']={
+ '?1506':('D','tout',''),'?1436':('D','-t',''),'?2858':('D','doute',''),
+ '?1554':('D','uni-','key value is T'),'?2838':('D','dire',''),
+ '?3033':('D','éclat','key value éclate- (T), other value eclat'),
+ '?1337':('D','un','key value son, other value un'),
+ '2782':('B','dent-','dent-is-te; the slot lies between -den- (2781a) and départ (2783)'),
+ '?2265a':('D','-ç-','key value of 2265 is T'),
+ '3206a':('B','-fr-','af-fr-eux; the slot lies between fra- (3205) and -f- (3207b)'),
+ '?484':('D','ne','key value -né, used for ne throughout; an extra upright stroke after the group'),
+ '2484c':('B','cor-','cor-romp-u; No 274 has 2484 cordon'),
+ '1341':('B','-sonn-','em-p-oi-sonn-er; the slot lies between son (1337) and sont (1342)'),
+ '?2103':('D2','appren-','if the last digit is 5: 2105 = appren- (P); 2103 itself has no key value (applanir in batch 1)'),
+ '?2255d':('B','Bret-','Bret-eu-il; the slot lies between Breslau (2254) and Britannique (2256); No 286 has 2215 Bre-'),
+ '?3131':('D','établi-','second digit written over'),
+ '?3053':('D','elle','last digit written over'),
+ '?880':('D','Prussienne',''),'?2212b':('D','-blo-','the under-letter has a long flourish'),
+}

@@ -1,0 +1,51 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+P1.01	c	s	#	unread
+P1.01	t7	{t7}	#	no-value
+P1.06	p+ a1 h	speo	spe[s]	marked
+P1.07	Y Q h	eio	ei[s]	marked
+P1.07	.	{.}	#	no-value
+P1.07	a6 y n9 K13 q4 r	pinguiribus	pingui[o]ribus	marked
+P1.08	W14	{W14}	#	no-value
+P1.08	K	{K}	[ad]	marked
+P1.08	h F P	oad	[pacem?]	marked
+P1.09	p+ d5 e1 L9 p+ d+	smicitism	amicitiam	polyphony
+P1.12	n2	Caesar	Caesar[is]	marked
+P1.13	F y 13	ansa	ansa[m]	marked
+P1.13	o7 d5 g F L2 R	dimitatur	dimi[t]tatur	marked
+P1.13	p+ S Z	sut	aut	polyphony
+P1.14	P	d	[a]d	marked
+P1.14	e3 j hash f5 F	coloquia	co[l]loquia	marked
+P1.14	18 a1 f8	sepeque	s[a]epeque	marked
+P1.15	e3 y 17 p+ K13 hash	consisrio	cons[il]iario[s]	marked
+P1.15	n2	Caesar	Caesar[is]	marked
+P1.19	d5 x5 h y8 r	miliones	mi[l]liones	marked
+P1.19	Cd [ L2 x5 n_ Y	obtulise	obtuli[s]se	marked
+P1.22			[invento],	added
+P2.02	e3 F- Q n_ V Cd y2 r	comisionis	co[m]mi[s]sionis,	marked
+P2.02	o7	di	d[ix]i[t]	marked
+P2.03	o7 r e7 n_ S	discesu	disce[s]su	marked
+P2.03	w K8 z K3 h	fratrio	fratri[s]	marked
+P2.05	hash K4 W	orum	[li]orum,	marked
+P2.05	C1 4 lam 7	offet	off[err]et	marked
+P2.05	d5 x5 C y8 d+	milionem	mi[l]lionem	marked
+P2.06	d5 x5 C y8	milione	mi[l]lione	marked
+P2.07	bn	{bn}	#	no-value
+P2.07	d5 x5 C y3	milionu	mi[l]lion[e]	marked
+P2.08	x3 S z K9 C	lautreo	Lautre[c]	marked
+P2.08	d5 x5 hash y8	milione	mi[l]lione	marked
+P2.08	h [	ob	ob[la]-	marked
+P2.12	d5 x5 hash y8 r	miliones	mi[l]liones	marked
+P2.13	d8	o	#	unread
+P2.13	K5	Regem Gallorum	Re[gi]	marked
+P2.15	n2	Caesar	Caesar[e]	marked
+P2.15	d5 g Q L2	mititu	mi[t]titu[]	marked
+P2.16	b6	{b6}	#	no-value
+P2.17	C K3	ori	or[a]	marked
+P2.17	y6	Pontificem	Pontific[is]	marked
+P2.19	o7 r 1 Y d5 y4 K9	disseminare	disseminar[i]	marked
+P2.19	K9	re	#	unread
+P2.20	lam dia x9 17 F	ellesia	e[cc]lesia	marked
+P2.20	d4	Galli	Galli[cana]	marked
+P2.21	y6	Pontificem	Pontific[is]	marked
+P2.22	d4	Galli	#	unread

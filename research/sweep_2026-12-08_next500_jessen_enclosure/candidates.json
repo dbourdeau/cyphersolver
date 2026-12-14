@@ -1,0 +1,82 @@
+[
+  {
+    "year": 1704,
+    "date": "Around August 1704 (filing context)",
+    "title": "Unsigned Latin numerical cipher filed between Jessen’s August 1704 dispatches",
+    "correspondents": "Author and recipient unidentified. Filed with Thomas Balthasar von Jessen’s Kraków correspondence to Frederick IV of Denmark.",
+    "place": "Polish diplomatic correspondence held in Copenhagen; exact origin unverified.",
+    "language": "Latin clear text intermixed with numerical cipher",
+    "region": "Poland-Lithuania",
+    "period": "1701-1800",
+    "shelfmark": "Danish National Archives, Tyske Kancelli, Udenrigske Afdeling, Polen B no. 27 (71-27), image set 262319, frame 290 right and frame 291 both sides",
+    "folio_note": "Three manuscript pages from the first sustained numerical line on frame 290 right through the short final line on frame 291 right. Frame 290 left and 292 left show reflected ink from versos. The preceding dispatch closes and is signed on frame 289 right. A separately titled signed dispatch begins on frame 292 right.",
+    "cls": "C",
+    "status": "Three manuscript pages preserve a dense, visually verified unglossed cipher. No exact reading was located in the corresponding August duplicate run, the adjacent items or indexed sources. Authorship and date remain unverified.",
+    "why": "A physically distinct near-full numerical cipher among Danish diplomatic papers on Poland, with Latin clear text and related annotated ciphers nearby.",
+    "importance": 3,
+    "solvability": 3,
+    "difficulty": 3,
+    "score_note": "Clear recurring numerical groups and Latin cribs. Neighboring German dispatches have annotated numerical groups whose applicability is unverified.",
+    "verify": "Transcribe the three pages, reconstruct candidate mappings from the annotated August Jessen witnesses, and test on the Latin wording while checking the Jessen envoy papers for an exact parallel.",
+    "access": "online",
+    "needs_archive_scan": "no",
+    "seen": "image",
+    "source": "Danish National Archives, German Chancellery diplomatic reports from Poland, T.K.U.A. Polen B no. 27 1703–1704",
+    "links": [
+      {
+        "label": "Opening cipher page, frame 290 right",
+        "href": "https://api.rigsarkivet.dk/ao/v1/images/49100116"
+      },
+      {
+        "label": "Continuation and ending, frame 291",
+        "href": "https://api.rigsarkivet.dk/ao/v1/images/49100117"
+      },
+      {
+        "label": "Official archival viewer at frame 290",
+        "href": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=19852725#262319,49100116"
+      },
+      {
+        "label": "Separate duplicate-volume finding aid",
+        "href": "https://daisy.rigsarkivet.dk/arkivserie_detaljer?heid=11852615&henid=11852615"
+      },
+      {
+        "label": "Duplicate August Jessen dispatches, frame 118",
+        "href": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=19852729#261461,48926768"
+      }
+    ],
+    "vetting": {
+      "date": "2026-12-08",
+      "by": "dbourdeau with Codex",
+      "seen": {
+        "kind": "scan",
+        "where": "https://api.rigsarkivet.dk/ao/v1/images/49100116",
+        "extent": "Frames 290 right and 291 left/right carry approximately 85–90 lines across three pages; no visible addressee, signature or dateline.",
+        "cipher": "Opening line reads approximately 979.374.565.856.561.1052.28.1168.35.1085.150. A final short line reads 28.368.472.522.958.958.1010.13.1074.6.1102. Printed fragments in the cipher include Latin phrases such as 'ulla unquam tempore', 'sive coniunctim sive separatim', and 'per expressum'."
+      },
+      "prior_art": {
+        "decode": "Indexed DECODE and repository queries did not identify an exact witness or reading. DECODE R7524 is a separately attributed 1714 Mniszech cipher.",
+        "tomokiyo": "Cryptiana and the Bourdeau solution index do not identify the exact Latin witness.",
+        "lasry": "No exact result in indexed historical cipher literature and HistoCrypt/Lasry searches for August 1704 Jessen, Latin and Poland.",
+        "edition": "No exact result for the Latin clear-text fragments, August 1704 Danish diplomatic editions or Jessen's Kraków correspondence. Polish scholarship known to cite other, dated dispatches does not establish a reading of this anonymous item.",
+        "literature": "The previous repository sweep flagged this exact Latin item without promotion. The separately available August duplicate run now confirms the adjacent German reports and provides a comparator for the Latin item."
+      },
+      "key_check": "Contemporary annotated German scripts on either side of this item are potential crib material; shared code system has not been established. No exact key identified. The separate Jessen mission archive coverage is 1703–1708 and does not have a public image link from its finding-aid page.",
+      "duplicates": "In digital original set 262319, the preceding 16 August signed dispatch ends at 289 right and the 23 August main starts at 292 right. Their exact fully interlinear duplicates survive consecutively in set 261461 frames 118 right–120 right and 121 right–124 right, without this Latin text inserted. The 23 August postscript and 16 August nearby Latin documents differ in their openings and formatting. The alternative original set 261419 contains Meuschen correspondence in the inspected chronological batches. No exact duplicate surfaced.",
+      "searches": [
+        {
+          "query": "TKUA Polen B 27 / 262319 / 49100116 / 49100117 and 979 374 565 856",
+          "result": "Verified exact original digitized cipher with no exact project catalogue match."
+        },
+        {
+          "query": "261461 duplicate series frames 114–124, with neighboring original frames 284–298",
+          "result": "Exact annotated parallel German dispatches. No matching Latin enclosure in that run."
+        },
+        {
+          "query": "Jessen August 1704 Latin cipher DECODE, Cryptiana, HistoCrypt and contemporary Latin text phrases",
+          "result": "No identified exact text or reading resulting from searches."
+        }
+      ],
+      "verdict": "open"
+    }
+  }
+]

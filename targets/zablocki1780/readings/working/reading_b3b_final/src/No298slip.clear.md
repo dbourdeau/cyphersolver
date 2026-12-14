@@ -1,0 +1,1 @@
+- One clear line at the head of the slip, before the cipher: "Ayant l'honneur d'adresser a Votre Excellence". The sentence runs straight on into the cipher. Not transcribed here; the header gives it in full as above. The header notes: no place, no number, no signature in clear, and the address is to a minister, not to the King.

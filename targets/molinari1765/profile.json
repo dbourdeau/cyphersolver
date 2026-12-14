@@ -1,0 +1,190 @@
+{
+ "schema_version": 1,
+ "target": "molinari1765",
+ "title": "Consul J. A. Molinari's letters from Tunis, 1764-1770: a French 3-digit code run together with nulls 0 and 9 (Riksarkivet R0003585, lead 2260)",
+ "documents": [
+  {
+   "id": "R0003585",
+   "read": "not read",
+   "shelfmark": "Stockholm, Riksarkivet, Diplomatica Turcica, bihang Tunisica, SE/RA/2119/2119.7/2 (image series R0003585), 19 cipher pages between images 00062 and 00366",
+   "date": "Tunis, 1764-1765 and July 1770",
+   "year": 1765,
+   "country": "Tunisia",
+   "route": "Johan Adam Molinari (Tunis) -> the Kanslipresident (Stockholm)",
+   "places": {
+    "from": "Tunis",
+    "to": "Stockholm"
+   },
+   "language": "French",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Each letter was sent twice and at least one copy carries an interlinear French decipherment (lead 2260 vetting, 6 Nov 2026)",
+    "partial": false
+   },
+   "length": {
+    "tokens": 3108,
+    "unit": "code groups",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "good",
+    "notes": "Two AI readers by the contributor, 13,350/13,361 digits agree; not compared with the images here."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator",
+   "syllabic"
+  ],
+  "summary": "Three-digit groups [1-6][1-9][1-7] run together without separators, a French syllable and word nomenclator; single digits 0 and 9 inserted freely as nulls between groups (seen by comparing the original and the chancery duplicate of 7 July 1770).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 289,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "contiguous"
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Interlinear French decipherments on at least one copy of each letter in the same volume",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "tools": [
+   "contributor's tunis_1765.py (not run here)"
+  ],
+  "human_role": "Viktor Kvant (contributor) directed AI agents that transcribed 19 page crops, rebuilt the key from the glossed lines and tested it on a glossed page held out; the maintainer review (round 28) filed the work.",
+  "models": [
+   "AI agents run by the contributor (models not named in his deposit); maintainer review by Claude (AI agent) for Daniel Bourdeau, round 28"
+  ],
+  "first_date": "2026-12-09",
+  "last_date": "2026-12-09"
+ },
+ "solution": [
+  {
+   "date": "2026-12-07",
+   "kind": "transcription",
+   "what": "19 crops transcribed by two AI readers, 13,350/13,361 digits agree (contributor's record, Zenodo 10.5281/zenodo.25002876).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "key from source",
+   "what": "289 code values rebuilt by EM from the glossed lines (22 anchors found automatically); held-out glossed page 00172 decoded at SM 0.9441 against its gloss (z +20.28, his figures).",
+   "technique": [
+    "EM alignment",
+    "plaintext matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "reading",
+   "what": "In the letter of 7 July 1770 (00364R and its duplicate 00366R) the codes 142 673 123 331 155 517 384 594 557 617 665 364 275 read 'et que le Bey a toute l'autorité' where the clerk's gloss has 'et que le Bey manque d'autorité' (his reading; 384, 594, 557 carry his confidence 0.86-0.99).",
+   "technique": [
+    "key matching"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Round 31: his key replayed with own code (replay/replay_nulls.py): a 0 or 9 at a code boundary is a null (codes start with 1-6), so the segmentation is fixed. On his 19 files: 4,182 codes (his 3,108 are those in his aligned sub-blocks); decode against the gloss of the same page SequenceMatcher 0.87-0.97 on the fully glossed pages (held-out 00172L/R 0.917, 0.928), 0.749 on 00364R and 0.414 on 00150L where the gloss stops before the digits; 2-9 codes a page unvalued.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Round 31: 00364R last row opened at full resolution (IIIF region): '...275,0142,673,123,331,155,517,384,594,557,617,665,364,275' as he transcribed it; with his values 'et que le Bey a toute l'autorité' against the gloss 'manque d'autorité'. 00366R not opened.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Round 37 (N12): 00366R (the chancery duplicate of 7 July 1770) last row opened at full resolution (IIIF region 2800,2140,1800,140): '3141372765572750142673123331155517384594557617665364902757860.', so ...142 673 123 331 155 517 384 594 557 617 665 364 [9 0] 275 [7860] as Kvant transcribed it. The three rebuilt groups of the correction (384, 594, 557) are on the duplicate too.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "transcription",
+   "what": "Round 37 (N13, part): the interlinear gloss of 00011 left foot, 00011 right and 00012 left transcribed from the images (reading/glosses_00011_00012.txt, 28 gloss lines, 317 words, none unread; two doubtful words on 00012L line 5). reading/count_glosses.py counts the glosses as the reading by words: with Kvant's 15 glossed pages (his klartext column) 2,009 gloss words, all read. The other glossed pages (64, 70-71, 107, 109-110, 116-119, 132, 139-141; 111-114 are the glossed duplicate of 107-110) not transcribed.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "read from existing decipherment",
+  "method_basis": "Every letter has an interlinear decipherment of the time on one of its two copies; the key rebuilt from them adds a correction to one gloss.",
+  "first_break": false,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "kvant",
+    "role": "solution",
+    "note": "transcription of 19 pages, key rebuilt from the glosses, the 0/9 nulls, the correction of the gloss of 7 July 1770, with AI agents",
+    "date": "2026-12-09",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1560"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "glosses of the glossed pages 64, 70-71, 107, 109-110, 116-119, 132, 139-141 not transcribed (11-12 done 10 Dec 2026; 111-114 are the glossed duplicate of 107-110); the reading is counted by page for 18 glossed pages (2,009 words), not yet by letter",
+    "blocker": "workable"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "R0003585",
+    "label": "The 19 transcribed pages (gloss and digits per line, his files)",
+    "transcription": "contributor_kvant/D/R0003585_00364_R.tsv",
+    "language": "fr",
+    "state": "not prose",
+    "note": "Each file of contributor_kvant/D holds per line the interlinear French gloss and the digits; only 00364R is named here. Not yet a counted reading.",
+    "summary": "Molinari reports on Tunis during the French blockade and bombardment of July 1770: the public and the Divan complain that the Divan was not consulted, the clerk's gloss saying the Bey lacks authority where the codes say he holds it all."
+   }
+  ],
+  "key_file": "contributor_kvant/nyckel_tunis_1765.tsv",
+  "notes": "Issue #1560 by Viktor Kvant (Precatio), on lead 2260 (closed by vetting on 6 Nov 2026 as read: a glossed copy of each letter)."
+ }
+}

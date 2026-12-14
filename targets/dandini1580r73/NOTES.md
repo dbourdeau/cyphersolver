@@ -67,11 +67,28 @@ has N.S.re where his 144^ gives M.S., V.S. three times where his 824^ gives N.S.
 monaca" for "per la monaca". f. 89r has no copy and stays holed (32 illegible groups, five open codes). v2_score:
 plain 0.692, explicit holes 0.769, hole rate 0.088. Keeps read, grade B.
 
+## Issue #1650 (9 Dec 2026, Jason Alan Merchant)
+
+Jason Alan Merchant (@jasonm-ai) proposed three changes to `texts/R73_reading.md`. Checked here:
+
+- "de [?secretezza]" -> "dese credenza". Lasry's file (`decode/DOC_R72_D3191_3191.txt`) gives the letters
+  d e s e c r e d e n z a after 300^; "secretezza" was a guess not carried by the figures. Adopted.
+- 866^ = come. R72 (targets/dandini1580) shares the nomenclator; its parse decoded with the R72 letter key, set
+  against the contemporary decipherment, gives "fatto <866^> vien detto" where the clerk writes "come vien detto".
+  In R73 the phrase "[866] fano talvolta li servitori amorevoli" reads naturally as "come fanno". Adopted as a
+  supplied value, marked [come]; the following letters f a n o were "[?fanno]" and are now written as the figures give them.
+- 766^ = quando. In R72 "onde <766^> bene" stands where the clerk writes "quando". R73 "abraciar la pratica et
+  [quando] [324] si ..." fits. Adopted as a supplied value, marked [quando].
+
+Recount (v10_relabel): 278 words, 34 holes, 0.891 (was 0.885). Still read in part; the remaining holes are the
+illegible groups and three single-occurrence codes.
+
 ## Remaining gaps
 
 - 32 illegible groups - blocker: illegible; damaged paper and bleed-through, transcription marks them "?"
-- nomenclator groups 866^, 466^, 766^, 324^, 300^ - blocker: no-key-material; one occurrence each, no clear copy of the
-  f. 89r section, not filled by Lasry
+- nomenclator groups 466^, 324^, 300^ - blocker: no-key-material; one occurrence each, no clear copy of the
+  f. 89r section, not filled by Lasry. 866^ (come) and 766^ (quando) are placed from R72's contemporary decipherment
+  (issue #1650) but stay marked as supplied, since no decipherment of R73 confirms them
 
 ## Escalation
 

@@ -89,6 +89,20 @@ onto shuffled ciphertext -4.171 (z 86.1); pass.
 - Whether this letter's cipher is the same as Sokoliński's: not tested (his originals were not seen). The nr 1115
   copy and the AR dz. V letters would show it, and the key here would then read them.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py smolensk1633` apply key.tsv to `transcription.txt` (decipher.py's rule: the
+first value of each sign, D = X.) and compare it with the cipher part of `reading.md`. The letter is one run, because
+reading.md joins the words broken at line ends and its lines do not follow the cipher lines; the clear heading and close
+are left out on both sides; words are counted over cipher words. 238 of 316 cipher words are the key's output (75.3%),
+64 more differ only by i/y (the key gives i for sign 4, the reading prints y where Polish has it: 95.6%), and one by
+the u/w of t0/+0 that key.tsv declares. The other 13 differed with no mark: signs the reading drops (*cz[ę]sto* for
+*czeęsto*, *[r]zetelnie* for *srzetelnie*, *cię[ż]kie* for *cieszkie*, *pomoc[y]* for the key's *pomoci i*), signs
+corrected from sense (*W.X.[M].* where the M is the p-sign, *[i]akob[y]* for *takobt*, *iaw[ne]* for *iawen*, *pew[ne]y*
+for *peweni*, *zgini[e]nia*, *godzin[ę]*, *wielkie[y]*, *pańskie[y]*) and one expansion (*Mci[wemu]* for *mci*). Most are
+the [?] words of reading.tsv. 13 brackets were added to `reading.md`, with a header note; no letter changed, and the
+replay now finds every difference marked. The page's quotation carries the same marks.
+
 ## Remaining gaps
 - f1r.13 last word, signs 7/.5^.+.7/.8.4.8.6.4.1?.9 (+ f1r.14 6.t.4.6): decodes p-o-s-p-e-i-e-c-i-b-a | czyć, no
   word; probably "(o)baczyć" with a miswritten or misread first half - blocker: illegible; the small 1 and the crosses

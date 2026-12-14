@@ -1,0 +1,70 @@
+[
+  {
+    "year": 1679,
+    "date": "29 March 1679",
+    "title": "Göran Sperling to Charles XI from Malmö, 29 March 1679, with numerical cipher",
+    "correspondents": "Göran (Jöran) Sperling → Charles XI of Sweden",
+    "place": "Malmö",
+    "language": "Swedish",
+    "region": "Scandinavia",
+    "period": "1651-1700",
+    "shelfmark": "Riksarkivet, Kollegiers m fl, landshövdingars, hovrätters och konsistoriers skrivelser till Kungl Maj:t, Skåne, Halland och Blekinge, SE/RA/1134/12/1/9, AID R0003391, frames 172r–173l, signed dispatch of 29 March 1679",
+    "source": "Riksarkivet, Sweden",
+    "folio_note": "Frames 172 right to 173 left. The report is dated Malmö 29 March 1679 in the heading and signed closing. The two coded blocks are on frame 173 left.",
+    "cls": "B",
+    "importance": 3,
+    "solvability": 3,
+    "difficulty": 3,
+    "access": "image",
+    "needs_archive_scan": "no",
+    "seen": "scan",
+    "status": "Open numerical cipher in a dated Swedish military dispatch.",
+    "why": "Sperling reports to the king on intelligence from near Rostock and Danish movements around Landskrona and Helsingborg. Two separate bare blocks carry the concealed parts of the report.",
+    "score_note": "Several neighboring reports have period readings. They offer cribs for code reconstruction across the series.",
+    "verify": "Use dated period readings from the same archive unit to reconstruct and test the numerical nomenclator. Check any further copy of this exact report.",
+    "links": [
+      {
+        "label": "Riksarkivet viewer, dated opening",
+        "href": "https://sok.riksarkivet.se/bildvisning/R0003391_00172"
+      },
+      {
+        "label": "Archive scan, dated opening",
+        "href": "https://lbiiif.riksarkivet.se/arkis!R0003391_00172/full/max/0/default.jpg"
+      },
+      {
+        "label": "Archive scan, cipher passages and signed close",
+        "href": "https://lbiiif.riksarkivet.se/arkis!R0003391_00173/full/max/0/default.jpg"
+      },
+      {
+        "label": "Riksarkivet volume manifest",
+        "href": "https://lbiiif.riksarkivet.se/arkis!R0003391/manifest"
+      }
+    ],
+    "vetting": {
+      "date": "2026-12-08",
+      "by": "dbourdeau with Codex",
+      "verdict": "open",
+      "seen": {
+        "kind": "scan",
+        "where": "https://lbiiif.riksarkivet.se/arkis!R0003391_00173/full/max/0/default.jpg",
+        "extent": "Frames 172 right to 173 left. The report is dated Malmö 29 March 1679 in the heading and signed closing. The two coded blocks are on frame 173 left.",
+        "cipher": "Two bare runs of around two lines each, embedded in the clear report at 173 left. One starts 300·226·81·182·127·34·82·29·119·34·217·272·39·62·85·152·130. The later run starts 217·86·85·29·231·328·29·15·111·332·29·303·34·164·140."
+      },
+      "prior_art": {
+        "decode": "No matching reading was identified in exact date and correspondent searches.",
+        "tomokiyo": "Exact correspondent and date searches did not surface an indexed Cryptiana reading.",
+        "lasry": "Exact correspondent and date searches did not surface a modern decipherment.",
+        "edition": "The materials surfaced by the searches discuss the war and Sperling's correspondence without providing a dated cipher reading.",
+        "literature": "Official facsimiles establish the date, author, royal salutation, and distinct unread numerical extent."
+      },
+      "key_check": "No complete corresponding numerical key was identified in project or public indices. Period glosses in distinct neighboring letters provide reconstruction material.",
+      "duplicates": "The 25 March bare doublet at 170 right–171 left has a different opening and matching period-glossed source at 171 right–172 left. The 31 March doublet beginning at 173 right has distinct content and a separately glossed opening at 174 right. No corresponding clear or annotated witness for 29 March appeared in the contiguous set or the exact catalogue search.",
+      "searches": [
+        {
+          "query": "Göran Sperling, Karl XI, Malmö, 29 March or 29 mars or 29 Martii 1679, chiffer, R0003391_00172 and R0003391_00173",
+          "result": "Exact worktree and dated public searches located no duplicate catalogue case and no published reading of the two numerical passages."
+        }
+      ]
+    }
+  }
+]

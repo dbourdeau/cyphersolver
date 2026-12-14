@@ -769,6 +769,33 @@
    "kind": "verification",
    "what": "Decrypt audit, marking, no letter changed: 9 places bracketed in bare/P1_it.txt, P2_it.txt, readings/L01_it.txt and L35_it.txt; 27 re-read-digit stars carried from the decode files into 23 words of eight readings/L*_it.txt files; 12 clear words re-cased from capitals in P1, P2 and P4; 5 places where a decoded letter or code group is not printed are stated in header lines instead; a header line added to 13 files stating the marks and what 'normalized' covers. The generating scripts were not changed, so a re-run would remove the marks.",
    "result": "partial"
+  },
+  {
+   "date": "2026-11-16",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "Clear Italian around the cipher runs of ff. 25r, 26r, 28v, 56r-57r, 63r and 70v transcribed sentence by sentence (readings/clear_context_533.md and .tsv), after the review of pull request #665 listed these six entries as decoded, not read. Pass B by a separate AI agent from image crops only, blind to every transcription and to the decoded words (readings/verify/clear_passB_blind_2026-11-16.md); pass A by the packaging agent, made after pass B and knowing the decoded words (agreement an upper bound). Clear words agreed and sure: 25r 37 and 20 of 39; 26r 25 and 17 of 31; 28v 13 and 4 of 19; 56r-57r 37 and 14 of 45; 63r 10 and 6 of 11; 70v 20 and 7 of 27. No sentence containing a run builds with only scattered holes; two clauses read (26r 'Vorrei che V.S. ... mi mandassi ... relatione del'; 57r 'che V.S. haveva scritto per ... viaggio a Dusseldorf'). The six entries stay decoded, not read. Key and cipher words unchanged. Lower 45% of f. 56v fetched once from Penn at full size. No person has checked.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-24",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Write-up check by the integration round of 24 Nov 2026 (AI agent, for the maintainers): skill section 0a gate applied to NOTES. Measured share 30 of 87 Cosimo cipher words sure (34.5%), 42 of 87 with context-only values. Most gaps carry an outside blocker, but about 50 pages of bare System B in Codex 534 ff. 1-113 are online and marked not-attempted, readable with key v3. Gap workable from online material, so no page: folder stays in progress. Next step: decode the bare 534 passages listed in bare/bare_passages.md with key v3 and see whether they add values for the unread 533 runs and codes.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Follow-ups to the decrypt audit (Andrew Beling, with AI agents; no person has checked): L35 35r a letters corrected to d e l a for the groups 46 21 55 11, which realigned six validation.tsv pairs; make_texts.py now keeps existing reading files, so a re-run leaves the audit's marks (run twice, no change); della in 35r a recounted as supplied in readings/words_533_strict.tsv: 29 of 87 sure (0.333), L35 5 of 15. docs/_validate.py not rerun.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -933,11 +960,11 @@
     "decryption": "readings/L35_decode.txt",
     "state": "read in part",
     "language": "it",
-    "summary": "'fussi disgustato del [..] della corte'; 'per mezo della donna(?) di camera favorita della [14]': through the favourite lady of the bedchamber.",
+    "summary": "'fussi disgustat[o] del [..] del[l]a corte'; 'per mezo [d]ell[a] d[o]n[n]a(?) di camera favorita dell[a] [14]': through the favourite lady of the bedchamber.",
     "reading": "readings/L35_it.txt",
     "translation": "readings/L35_en.txt",
-    "read_share": 0.4,
-    "note": "Sure words only, from the contributor's readings/words_533_strict.tsv: 6 of 15. The contributor's figure was 0.73: Share of cipher groups in runs that read as Italian words; an estimate from readings/runs_533.tsv.",
+    "read_share": 0.333,
+    "note": "Sure words only, from the contributor's readings/words_533_strict.tsv: 5 of 15 (6 of 15 before the recount of 27 Nov 2026, which moved della in 35r a from sure to supplied). The contributor's figure was 0.73: Share of cipher groups in runs that read as Italian words; an estimate from readings/runs_533.tsv.",
     "reading_review": {
      "grade": "B",
      "by": "integration review of PR #665 (AI agent, for the maintainers); not a person",
@@ -1078,9 +1105,9 @@
     }
    }
   ],
-  "fraction_read": 0.345,
+  "fraction_read": 0.333,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Cosimo's 35 runs only (Codex 533), counted by words (README Conventions): 30 of 87 words sure (34.5%), every letter from frozen key v3 with no context-only value, no letter supplied or replaced by sense, no doubt mark and no unread group; 42 of 87 (48.3%) with the context-only values ww = o and 62 = q. Word list and rule: readings/words_533_strict.tsv. Daniel Bourdeau's review counts 37 of 87 and 51 of 87; the difference is the seven words with a supplied or replaced letter, which his count admits. By groups: 40.2% of the 403 groups lie in runs read whole and 318 of the 401 groups in decode/decode_rec2_v3ctx.tsv (79.3%) take a letter value. Our earlier figure, about 60% of groups read as Italian, was our estimate between those two. The bare 1694 passages are not included.",
+  "fraction_read_source": "Cosimo's 35 runs only (Codex 533), counted by words (README Conventions): 29 of 87 words sure (33.3%), every letter from frozen key v3 with no context-only value, no letter supplied or replaced by sense, no doubt mark and no unread group; 41 of 87 (47.1%) with the context-only values ww = o and 62 = q. Word list and rule: readings/words_533_strict.tsv. Daniel Bourdeau's review counts 37 of 87 and 51 of 87; the difference is the eight words with a supplied or replaced letter, which his count admits. By groups: 40.2% of the 403 groups lie in runs read whole and 318 of the 401 groups in decode/decode_rec2_v3ctx.tsv (79.3%) take a letter value. Our earlier figure, about 60% of groups read as Italian, was our estimate between those two. The bare 1694 passages are not included. Recount of 27 Nov 2026: L35 35r a della moved from sure to supplied (its four groups give d e l a); before it, 30 and 42 of 87 (0.345).",
   "codes_open": {
    "open": 13,
    "total": "unknown",
@@ -1116,6 +1143,11 @@
     "item": "About 50 pages of bare System B in Codex 534 ff. 1-113",
     "blocker": "not-attempted",
     "detail": "Listed in bare/bare_passages.md; outside this package; readable with key v3."
+   },
+   {
+    "item": "Clear text around the runs of Codex 533 ff. 25r, 26r, 28v, 56r-57r, 63r and 70v (transcribed 16 Nov 2026, most words doubtful)",
+    "blocker": "illegible",
+    "detail": "Needs a palaeographer before those entries can be read; readings/clear_context_533.md."
    }
   ],
   "notes": "Montauti read Cosimo's letters at the time; the recipient's interlines in Codex 534 read the secretariat's own letters in this cipher. No decipherment of Cosimo's runs or of the bare 1694 passages was found. What is new: the reconstruction of the key from the interlines, the held-out test, the double transcription of Codex 533 and the first reading of Cosimo's cipher. ww = o and 62 = q are context-only values kept apart (key/CONTEXT_VALUES.md)."

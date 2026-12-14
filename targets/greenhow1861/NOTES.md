@@ -1,9 +1,25 @@
 # Rose Greenhow, letter in cipher on mourning paper, 1861: side 1 read in part with the 1864 key (catalogue 644)
 
 Status: read in part. Side 1 decodes with the 1864 Greenhow key (NARA M1091 image 0484) into coherent sentences
-between paper losses; side 2 and the numeral fragment are not read. No earlier decipherment of this letter was found
-(bounded search, below). Contributed by WAINUT (https://github.com/WAINUTAI), 27 Oct 2026; the work was done with AI
+between paper losses; side 2 survives in fragments. A separately catalogued interpretation supplies the date and damaged place names. The numeral scrap remains unresolved. The modern keyed reading was contributed by WAINUT (https://github.com/WAINUTAI), 27 Oct 2026; the work was done with AI
 language-model agents, and side 1 and the key were each read twice, independently, on the NARA images.
+
+The International Spy Museum printed **MCLELAND** as the reading of eight signs on this same leaf in its 2012 teaching guide, pp. 63–65 and 71. It identifies the spelling as Greenhow’s. The guide reproduces the leaf and key. WAINUT later supplied the extended keyed reading credited above. [Facsimile and exercise](https://s3.amazonaws.com/spy-museum/files/resources/from-ballroom-to-battlefield.pdf#page=64) · [Answer](https://s3.amazonaws.com/spy-museum/files/resources/from-ballroom-to-battlefield.pdf#page=72)
+
+## A separate manuscript interpretation, identified 6 Dec 2026
+
+NARA files an unsigned handwritten interpretation separately from the cipher. It is headed **31st July**. The sheet supplies the order, places and sense of the attack warning, investigation of the alarm and cavalry movement. The shared sequence identifies it with the mourning-paper letter. The year 1861 comes from the seized correspondence. Neither the name of the interpreter nor the date on which the sheet was written is established. [Interpretation, RG 59, NAID 1634041](https://catalog.archives.gov/id/1634041) · [Original cipher, NAID 1634036](https://catalog.archives.gov/id/1634036)
+
+The complete [separate interpretation](interpretation_1634041.txt) follows the manuscript line breaks. It spells the name Mc Clelland. Faint strokes after “dont” could be an erasure and cannot be securely read.
+
+| Point of comparison | Surviving evidence |
+|---|---|
+| Attack warning | The separate sheet explicitly names Edwards Ferry and Baltimore, in that order. The corresponding ends of both names survive on side 1. |
+| Investigation | The inquiry into who gave the alarm immediately follows in both accounts. |
+| Cavalry | The sheet identifies a troop leaving that morning for Harpers Ferry. The cipher preserves parts of the unit and place name. |
+| Reverse | The closing request on the sheet ends in *for re-organizing*. This supports Dudout’s reading of the surviving *ganising* on side 2. The intervening text remains fragmentary. |
+
+Andrew Beling and AI agents located and checked the sheet. A second reader transcribed it before seeing the proposed match. The DB’s earlier bulk archive inventory already lists 1634041 by title. The new identification connects that item with its ciphertext. The sheet omits or changes wording on the cipher leaf, including the clear fragment *Myste…*. The interpretation’s *will start* also differs from the surviving *…nt* on the leaf. Its account supplies readings across losses while preserving the distinction between the two witnesses. WAINUT independently applied the 1864 key in October 2026. Brice Dudout verified that transcription and corrected the final fragment in November. No link was found to the separate numeral scrap.
 
 ## The document
 
@@ -65,11 +81,9 @@ Corrections from the second reading, applied:
 - **SIMULTANEOU[S]**: no S-sign is written; the word ends in the struck-8 U and a dot, then the clear "fr...".
 - **EFF[O]RT**: no O-sign; line 10 ends E F F at the ruled border and line 11 starts R T.
 - **GR[EA]T**: G, R and T are clear; E and A sit on cracks and are uncertain.
-- **"[Edwa]rds Ferr[y]"**: only R d S - F E R R is on the paper, and the d is uncertain. "Edwards Ferry" is a
-  conjecture. **"[Bal]timore"**: TIMORE is clean; "Bal" is a conjecture.
-- **HARPE[R'S F]ERRY**: line 16 ends H A R P E at the edge; line 17 starts after a loss with E R R Y. The restoration
-  is plausible, not read.
-- **A TRO[OP O]F CAVALRY**: A T R O, a loss, F, then CA|VALRY; "troop of" is a conjecture that fits the loss.
+- **"[Edwa]rds Ferr[y]"**: only R d S - F E R R is on the paper, and the d is uncertain. "Edwards Ferry" was supplied from context in October and is explicit on the separate sheet. **"[Bal]timore"**: TIMORE is clean; "Bal" was conjectural on the leaf and is confirmed by the separate sheet.
+- **HARPE[R'S F]ERRY**: line 16 ends H A R P E at the edge; line 17 starts after a loss with E R R Y. The separate witness names Harpers Ferry.
+- **A TRO[OP O]F CAVALRY**: A T R O, a loss, F, then CA|VALRY; the separate witness gives "A troop of cavalry".
 
 Measured: with every supplied letter and conjecture counted as a hole, 0.492 of the words read as sense: 30 whole
 words and 31 holes in the reading body (`research/reading_audit/v10_relabel.py`, `share`; recounted 14 Nov 2026 after
@@ -100,7 +114,7 @@ maximum of 5.)
 
 - Not new as a method: the Rosenbach applied the same family of key to another Greenhow note in 2011, and the North
   Carolina State Archives hold a copy of the key (Greenhow Papers 1863-64).
-- No decipherment of this letter was found: the NARA record has no scope note and no decipherment; the LoC/WDL and
+- In the October investigation, no decipherment of this letter was found: the NARA record has no scope note and no decipherment; the LoC/WDL and
   Santa Clara copies give none; phrase searches ("hourly expected", "who gave the alarm", "panic is great",
   "simultaneous" with Greenhow) found nothing.
 - Print (review, 27 Oct 2026): the archive.org texts of the Official Records Ser. II vol. 2 (the Greenhow case papers,
@@ -122,14 +136,18 @@ maximum of 5.)
   Papers CXXIX".
 - status: side 1 decodes with that key into sentences (attack hourly expected, simultaneous attack, who gave the
   alarm, a troop of cavalry, Harper's Ferry); side 2 and the numeral scrap are not read.
-- date: LoC/WDL and Santa Clara date the letter 23 Aug 1861 (the seizure); the text fits late July to August 1861.
-- Suggested status: read in part, key identified; no earlier decipherment found.
+- date: LoC/WDL and Santa Clara date the letter 23 Aug 1861 (the seizure); the separate interpretation gives 31 July, and the seizure context supplies 1861.
+- Suggested status: read in part with the 1864 key; a separate archival interpretation confirms the damaged names and the date.
+
+## Transcription doubts
+
+- Faint strokes (interpretation 1634041, after “dont”) - read: [faint marks]; checked: image, transcription; independent image readers could not distinguish an erased word from stray pen strokes. The corresponding cipher is damaged.
 
 ## Remaining gaps
 
 - Side 1, paper losses (al[l], acti[vi]ty, atta[ck], [b]e, Ferr[y], eff[o]rt, tro[op o]f, [th]is, Harpe[r's F]erry) - blocker: illegible; lost with the paper, restorations marked.
 - Side 1, torn clear words (myste.., a.., u.., l..) and the heading "P 31 ?" - blocker: illegible.
-- Side 1, "Edwards Ferry" and "Baltimore" - blocker: illegible; conjectures only.
+- Side 1, "Edwards Ferry" and "Baltimore" - blocker: illegible; letters missing on the cipher leaf; both names explicit on the separate sheet.
 - Side 2 - blocker: illegible; two ink lines, fragments only (gr..e, tim.., bo.., [or]ganising). Line 2 re-read on
   the image on 14 Nov 2026 (`VERIFY_dudout_20261114.md`): GANISING, not GANI[Z?][?]ING.
 
@@ -154,7 +172,7 @@ The read share of side 1 was recounted: 0.492 (see "Measured" above). No key cor
 
 - [x] siblings: Jordan's letter to "Rachel" (`../jordan1861/`) reads with the same key; NARA 1634043 (clear draft,
   10 Aug 1861) read for context.
-- [x] clear-pages: no clear copy of this letter on the NARA images; 1634043 is not one.
+- [x] clear-pages: 1634041 is the separate interpretation; 1634043 concerns another message.
 - [x] known-keys: the 1864 key (M1091 image 0484) fits; image 0483 tested and does not.
 - [x] print: OR Ser. II vol. 2 (Greenhow case, pp. 561-577), Pinkerton 1883, Greenhow 1863 searched: not printed;
   Fishel and Blackman by web search only (full text not reachable).
@@ -170,8 +188,7 @@ The read share of side 1 was recounted: 0.492 (see "Measured" above). No key cor
 - Side 2 counted: 17 signs read (`ciphertext_side2.txt`), no clear words; fills the two "unknown" profile fields.
 - Reading re-read against `decryption_side1.txt` and image 1 (lines 4-9 sign by sign): grade **B**, not A. The
   sentences cohere, but 9 of 15 carry losses or conjectures.
-- Method unchanged: no decipherment of this letter existed, so "read after matching with key from external sources"
-  stands.
+- The October reader had no decipherment in hand and applied the 1864 key independently. The separate archival interpretation was identified in December.
 
 ## Files
 

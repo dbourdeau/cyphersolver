@@ -1,0 +1,77 @@
+# Decryption of every cipher item in W 004 (Msc. VI) Nr. 119 with key.tsv, unedited output of scripts/decrypt.py.
+# id, image+side+line, figures as transcribed, then pairs=letters -> letters (runs) or [word] (code numbers).
+R01  022L24    4510 281519 18                           45=K 10=A 28=Y 15=S 19=E 18=R  ->  KAYSER
+R02  022R21    106480 3619641219181 7                   10=A 64=V 80=F 36=N 19=E 64=V 12=B 19=E 18=R 17=G  ->  AVFNEVBERG
+R03  023L14    306416451918                             30=D 64=V 16=C 45=K 19=E 18=R  ->  DVCKER
+R04  023L14-15 1822301386166010|64181936                18=R 22=O 30=D 13=I 86=? 16=C 60=H 10=A 64=V 18=R 19=E 36=N  ->  RODI<86>CHAVREN
+R05  023L17    45191336                                 45=K 19=E 13=I 36=N  ->  KEIN
+R06  052R20    4510191519 18                            45=K 10=A 19=E 15=S 19=E 18=R  ->  KAESER
+R07  052R21    181936441936                             18=R 19=E 36=N 44=T 19=E 36=N  ->  RENTEN
+R08  053L1     101818191544                             10=A 18=R 18=R 19=E 15=S 44=T  ->  ARREST
+R09  053L2     3318221215441936                         33=P 18=R 22=O 12=B 15=S 44=T 19=E 36=N  ->  PROBSTEN
+R10  053L2     162250501936                             16=C 22=O 50=L 50=L 19=E 36=N  ->  COLLEN
+R11  053L3-4   361964|1222641842                        36=N 19=E 64=V 12=B 22=O 64=V 18=R 42=Q  ->  NEVBOVRQ
+R12  053L5     1622103013644422181319                   16=C 22=O 10=A 30=D 13=I 64=V 44=T 22=O 18=R 13=I 19=E  ->  COADIVTORIE
+R13  053L5     5664                                     56=Z 64=V  ->  ZV
+R14  053L6     162250501936                             16=C 22=O 50=L 50=L 19=E 36=N  ->  COLLEN
+R15  053L7     501912121944                             50=L 19=E 12=B 12=B 19=E 44=T  ->  LEBBET
+R16  053L8     44223044                                 44=T 22=O 30=D 44=T  ->  TODT
+R17  053R2     24643615441918                           24=M 64=V 36=N 15=S 44=T 19=E 18=R  ->  MVNSTER
+R18  111R16    642218                                   64=V 22=O 18=R  ->  VOR
+R19  111R16-17 1050501915 4460641944 4610|15            10=A 50=L 50=L 19=E 15=S 44=T 60=H 64=V 19=E 44=T 46=W 10=A 15=S  ->  ALLESTHVETWAS
+R20  111R17    461951719                                <odd: 461951719>
+R21  111R17-18 462250 6419|181544191936                 46=W 22=O 50=L 64=V 19=E 18=R 15=S 44=T 19=E 19=E 36=N  ->  WOLVERSTEEN
+R22  111R19-20 501913301936 2464151519 36 44606419|44   50=L 19=E 13=I 30=D 19=E 36=N 24=M 64=V 15=S 15=S 19=E 36=N 44=T 60=H 64=V 19=E 44=T  ->  LEIDENMVSSENTHVET
+R23  111R20    15191336 4613 15                         15=S 19=E 13=I 36=N 46=W 13=I 15=S  ->  SEINWIS
+R24  111R21    16222413151510181313                     16=C 22=O 24=M 13=I 15=S 15=S 10=A 18=R 13=I 13=I  ->  COMISSARII
+R25  111R22    1522505019 36221760 462250               15=S 22=O 50=L 50=L 19=E 36=N 22=O 17=G 60=H 46=W 22=O 50=L  ->  SOLLENOGHWOL
+R26  113R3-4   131544|5664                              13=I 15=S 44=T 56=Z 64=V  ->  ISTZV
+R27  125R4     4622505019                               46=W 22=O 50=L 50=L 19=E  ->  WOLLE
+R28  125R5     461318 461319301918                      46=W 13=I 18=R 46=W 13=I 19=E 30=D 19=E 18=R  ->  WIRWIEDER
+C01  021R5     26                                       [Chur Cölln]
+C02  022L23    26                                       [Chur Cölln]
+C03  022R11    40                                       [Franckreich]
+C04  022R18    9                                        [Bischoff zu Straßburg]
+C05  022R18    83                                       [Prince Guil.me von Fürstg]
+C06  022R22    95                                       [Völcker]
+C07  022R23    26                                       [Chur Cölln]
+C08  022R23    14                                       [Bischoff zu Paderborn]
+C09  022R24    26                                       [Chur Cölln]
+C10  022R26    26                                       [Chur Cölln]
+C11  022R27    62                                       [Hertzog von Lotteringen]
+C12  022R29    26                                       [Chur Cölln]
+C13  022R29    14                                       [Bischoff zu Paderborn]
+C14  022R29    58                                       [Hertzog zu Zell]
+C15  022R29    20                                       [Bischoff zu Osnabrück]
+C16  023L2     14                                       [Bischoff zu Paderborn]
+C17  023L12    9                                        [Bischoff zu Straßburg]
+C18  023L13    83                                       [Prince Guil.me von Fürstg]
+C19  023L13    94                                       [tractaten]
+C20  023L16    57                                       [garnison]
+C21  023L17    53                                       [gelt]
+C22  027L17    26                                       [Chur Cölln]
+C23  027L24    26                                       [Chur Cölln]
+C24  052R21    9                                        [Bischoff zu Straßburg]
+C25  052R21    97                                       [undt]
+C26  052R21    83                                       [Prince Guil.me von Fürstg]
+C27  053L3     97                                       [undt]
+C28  053L7     83                                       [Prince Guil.me von Fürstg]
+C29  053L7     78                                       [oder]
+C30  053R1     14                                       [Bischoff zu Paderborn]
+C31  111R16    114                                      [Commissarius]
+C32  111R16    115                                      [[?Düren]]
+C33  111R16    112                                      [Caplirs]
+C34  111R17    113                                      [de Grana]
+C35  111R19    109                                      [Reichs Vice Cantzler]
+C36  111R19    111                                      [Heister]
+C37  111R20    97                                       [undt]
+C38  111R21    109                                      [Reichs Vice Cantzler]
+C39  111R21    97                                       [undt]
+C40  111R21    110                                      [montecuculi]
+C41  113R3     83                                       [Prince Guil.me von Fürstg]
+C42  125R1     108                                      [Ob. Hoff Cantzler]
+C43  125R1     109                                      [Reichs Vice Cantzler]
+C44  125R1     110                                      [montecuculi]
+C45  125R1     111                                      [Heister]
+C46  125R3     26                                       [Chur Cölln]
+# letter pairs 211, of which in the alphabet 205

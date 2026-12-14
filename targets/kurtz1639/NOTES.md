@@ -2,6 +2,13 @@
 
 Status: in progress (all nine letters read as of 23 Oct 2026, eight of them read in part by the cipher-words-only count of 16 Nov 2026; key checked against Mírka's table; site page and ledgers still to be brought up to date)
 
+5 Dec 2026, pairs file rebuilt (Claude Opus 5.5): `docs/_reading_verdict.py` found `validation.tsv` (11 Oct) still on
+the key of before the 22-23 Oct corrections: 606 of 17,661 read tokens differed from `key.json` (#s-long read t 240
+times, 38 read g 239 times, #dot, Δ, m). `mk_validation.py` rerun: 22,688 tokens, every compared token now the key's
+value. `docs/_validate.py --write` rerun on it (the 11 Oct pass had been measured on the old key): pass again, reading
+-2.288 per letter; random keys -4.923 (z 7.4); best key fitted to shuffled ciphertext -3.197 (z 50.2); annealer on the
+real text from random keys -2.851. Nothing else changed.
+
 23 Oct 2026, re-read r2c (REREAD_BRIEF, Claude Opus 5.5): **R3813 and R3814 read**; every letter now reads.
 DECODE R3813 and R3814 carry Jakub Mírka's key reconstruction (an Excel sheet and a handwritten table, Nov 2022), listed
 under the images and never opened before. It is a key, not a decipherment. Our key agrees with it in structure; the two

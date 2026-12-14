@@ -1,0 +1,21 @@
+# UNITÉ 90v.1
+
+## Record chains_all.json : 90v.1
+- style: "Arabic-letter-like invented signs: ﻟ-hook (= alif), cup (= waw), house-shape (= ha'), Pi-bar (= fa'), fork (= ha'), triangle on a stand (= ra'), r-hook (= ta'), a هو-like loop pair (= shin), 3-hook (= ya'), crossed x (= lam); one red Arabic letter over every sign"
+- red_gloss: true
+- technique_note: "Introduced at 90r l.13: وكتبت له اسبغ الله ظلاله وقد كثرت الهموم على[ي] ('and I wrote to him, may God extend his shade, when worries had grown many upon me'). After the block, 90v l.7: البيتان من نظمي وهما ('the two verses are of my own composition, and they are')."
+- notes: "Clean."
+- fit_check: "fits exactly: 72 signs = 72 letters (with اما; 71 with ما); 19 groups = 19 words (words broken over line ends: غربتاه, وحشتاه, ليت). Red gloss = plaintext; the repeated ووا is enciphered identically three times (cup, cup, ﻟ-hook)."
+- answered: "yes"
+- plaintext.text: "فواحسرتاه ووا غربتاه ووا وحشتاه ووا اسفاه / لقد صنع الدهر بي ما ترى فيا ليت شعري [ا]ما قد كفاه"
+
+## Ligne keys_eye/REPORT.md
+| 90v.1 | 72 | 72 | 72 | 20 | 4 | 100.0% / 100.0% (68 occ.) | 72/72 | consistent: the recurring invocations and individual signs agree throughout. |
+
+## keys_eye/90v.1.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 72
+- letters: 72
+- measures: {"signs_total": 72, "letters_total": 72, "aligned_pairs": 72, "shapes": 20, "singleton_shapes": 4, "repeated_occurrences": 68, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "consistent: the recurring invocations and individual signs agree throughout."
+- notes: "The scribe separates فوا from حسرتاه with a dotted divider. Written l.9 visibly has the upright of اما before ما, as the red and black readings require."

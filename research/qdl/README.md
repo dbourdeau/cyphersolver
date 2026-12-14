@@ -101,3 +101,29 @@ Seen and left out:
 
 Not reached: page-level image screening of the 23,753 hit pages (handwritten code groups have no OCR); Arabic and
 Persian search terms; Mss Eur F126 (Pelly papers) beyond the one decoded 1875 telegram.
+
+## Arabic and wider pass (2 Dec 2026)
+
+Run from a Claude in Chrome tab already past the Cloudflare check (the built-in browser pane stays on the check and
+may not be used here). Same-origin `fetch()` of `/en/search/site/<query>`, 2 workers, 0.5 s apart.
+
+- **There is no Arabic-script search.** `/ar/search/site/...` returns 404, and Arabic terms (شفرة, رمز, مشفر) return
+  "no results" on `/en`. Transliterated terms (mu'amma, ta'miya, 'ilm al-jafr, cryptology, encryption) return 0 or
+  noise: QDL text search covers English catalogue text and typed English page OCR only. Arabic-script ciphers can be
+  found here only through English descriptions.
+- **41 phrase queries, 1,804 records, all dates** (Arabic cipher/cypher/code, "in cipher/cypher", decipher*,
+  "key to the cypher", numerical code, coded letter/message, magic square, abjad, talisman, invisible ink, cryptograph*,
+  "in figures" ...). Counts per phrase are in the harvest state only (not kept). Searches capped at 30 pages each, so
+  the large phrases ("in cypher" 1,776 records, "in figures" 3,345) are only partly paged.
+- **Result: nothing new.** The "Arabic cipher/cypher" hits are noise: Shakespear 1914 saying he has no Arabic cypher
+  (R/15/2/31 f. 224r; PS/10/387/1), an Arab-revolt telegram with an OCR-split "cypher able" (PS/10/602 f. 116r), a
+  Draft telegram marked Secret Cypher (PS/10/482 f. 148r), frontier reports (PS/10/1249, PS/12/2071).
+- **Pre-1900 items with cipher in the description (19 records), all already known or not cipher:** Morier 1808
+  (IOR/L/PS/9/67/18-21, solved, cat. 2649); Harford Jones 1798-1802 (PS/9/76/49, /212, /214, /217; cat. 1533);
+  Willock 1824 and Mu'tamid 1827 (PS/9/69/164, PS/9/71/128; translations, no ciphertext); Pelly 1873-75 (Mss Eur
+  F126/39, /71, /86: cipher administration and one telegram with its decoded copy); R/15/1/10 ff. 66-70 (1808,
+  translation only); R/15/1/134 f. 32 (1852, Armenian cursive); R/15/1/3 p. 138 (1786, a table of figures, not cipher).
+- Arabic manuscripts in the same index (BL Or., Delhi Arabic, Add MS) matched only abjad, magic squares and talismans
+  (e.g. Or 5591, Delhi Arabic 110 and 1897): numerology and astrology, not cryptography; none is a cipher text.
+- Still not done: image-level screening of handwritten pages (no OCR, so invisible to search); paging "in cypher"
+  and "in figures" past 30 pages; Persian-language letters whose catalogue entry does not mention cipher.

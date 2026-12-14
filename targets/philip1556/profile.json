@@ -1,0 +1,222 @@
+{
+ "schema_version": 1,
+ "target": "philip1556",
+ "title": "Philip II to Juana of Austria, Brussels, 30 July 1556: Luo's cipher G panel aligned with Lobo Cabrera's quotation, opening and close read",
+ "documents": [
+  {
+   "id": "ags-est-leg513-20-23",
+   "read": "read in part",
+   "shelfmark": "AGS, Estado, Negociación de Flandes, leg. 513, docs. 20-23 (panel printed by Luo 2025, p. 113)",
+   "date": "30 July 1556",
+   "year": 1556,
+   "country": "Spain",
+   "route": "Brussels -> Juana of Austria, regent of Spain",
+   "places": {
+    "from": "Brussels",
+    "to": "Valladolid (regent's court)"
+   },
+   "language": "Spanish",
+   "pages": "unknown",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Partial: Lobo Cabrera 2020, p. 165, n. 644, quotes about 45 words of the dispatch (lines c05-c10 of the panel). No contemporary decipherment seen."
+   },
+   "length": {
+    "tokens": 237,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "facsimile panel in Luo 2025 (Estudios Románicos 34, p. 113), 150 dpi",
+    "image_quality": "poor"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Luo's cipher G (1556): Arabic-numeral bases give the vowel (9 8 7 6 10 = a e i o u; S 4 3 Z I), dots and strokes give the consonant; homophonic letters (ot = n, u+ = l, ∞/no = e, ꝛo = a, yo: = r); doubles λe = ll, λu = rr; dotted nulls; Latin-looking code words (notug3 embaxador, Et Francia, rand Vuestra, effe aviso, Dar duque, potens Su Magestad, dum galera). Same system as Tomokiyo's 'Suarez de Figueroa cipher (1556)' and Meister p. 217.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 67,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "names",
+    "places",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Lobo Cabrera 2020 p. 165 n. 644 (quotation of lines c05-c10 in clear); Luo 2025 (key table and panel, no plaintext); Tomokiyo, Cryptiana spanish3.htm (same system from Figueroa's letters); Meister 1906 p. 217.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "published key",
+   "known plaintext"
+  ],
+  "attack": "published key",
+  "first_date": "2026-12-09",
+  "last_date": "2026-12-09",
+  "human_role": "Brice Dudout chose the lead and set the rules (frozen key and timestamped pre-registration before a single held-out measurement); the Lobo Cabrera page was read in his browser by the coordinating agent. AI agents transcribed, aligned, built the key and wrote up.",
+  "models": [
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-09",
+   "kind": "literature search",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Luo's cipher G identified with Tomokiyo's Figueroa cipher of 1556 and Meister p. 217; glossed Figueroa letters AGS Estado 1385/39 and 1385/41-42 confirm potens = su Magestad, dum = galeras.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "Luo's table applied to the 12-line panel; control words Alburquerque, Navarra, Alteza and five nomenclator codes fall out.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Lobo Cabrera's quotation aligned with lines c05-c10; corrected tt = no, δ = s, W = lu, θ = pro, mφ = c.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Key G frozen and DigiCert-timestamped, one measurement on glossed Figueroa passages (178 chars): 0.747 vs 200 controls max 0.444.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Key G2 (Figueroa hand) frozen and timestamped for AGS Estado 1385/45; not run, the held-out gloss had only 115 characters (minimum 150 fixed in advance).",
+   "result": "failed"
+  },
+  {
+   "kind": "control",
+   "what": "Maintainer review (round 27): reading recounted (about 80 of 95 sure, 0.84); key file found inconsistent (tt and θ each listed twice with different values); method and first_break corrected; facsimile not reachable, so transcription not checked on the image.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "read with known key",
+  "method_basis": "Luo's published table of cipher G, the key identified for Juana of Austria's regency correspondence and printed with this panel, applied to the panel; half the panel (c05-c10) aligned with Lobo Cabrera's printed quotation. The key is not validated by a held-out test (one measurement failed).",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "fraction_read": 0.82,
+  "fraction_read_method": "estimated",
+  "fraction_read_source": "Daniel's rule: about 93 cipher words, 76 certain, 8 probable, 9 unresolved (0.82). About 47 of the certain words are controlled by Lobo Cabrera's known plaintext (c05-c10); the blind share elsewhere is about 29 of 46 (0.63).",
+  "first_break": false,
+  "verification": [
+   "historical consistency",
+   "key confirms"
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "panel transcribed, aligned with Lobo Cabrera, opening and close read; system identified with Tomokiyo's and Meister's; key not validated",
+    "date": "2026-12-09"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "lead #4733 with the Luo panel and the Lobo Cabrera reference",
+    "date": "2026-12-08"
+   },
+   {
+    "who": "luo",
+    "role": "key or decipherment used",
+    "note": "reconstructed table of cipher G and facsimile panel",
+    "source": "W. Luo, Estudios Románicos 34 (2025), pp. 105-114, doi:10.6018/ER.615151"
+   },
+   {
+    "who": "tomokiyo",
+    "role": "identification",
+    "note": "provisional reconstruction of the Suarez de Figueroa cipher (1556) and its identification with Meister p. 217",
+    "source": "https://cryptiana.web.fc2.com/code/spanish3.htm"
+   },
+   {
+    "who": "lobocabrera",
+    "role": "prior solution",
+    "note": "printed quotation of the dispatch (lines c05-c10), used as known plaintext for alignment",
+    "source": "M. Lobo Cabrera, Doña Juana de Austria. La princesa gobernadora (EdUVa, 2020), p. 165, n. 644"
+   },
+   {
+    "who": "meister",
+    "role": "key or decipherment used",
+    "note": "Cardinal of Burgos–Philip II cipher fragment, same system",
+    "source": "A. Meister, Die Geheimschrift im Dienste der päpstlichen Kurie (1906), p. 217"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "c01 cüy+ and ∓, c03 unresolved run and ra, c05 ẋ",
+    "blocker": "illegible",
+    "detail": "Only Luo's printed panel (about 22 px per line); leg. 513 not on PARES; extent unknown."
+   },
+   {
+    "item": "eight probable words (y de lo, verá, tenido, Mosiur, quantidad, intentar, fronteras, inconveniente)",
+    "blocker": "illegible",
+    "detail": "Resolution of the printed panel; the key file must also be made consistent."
+   },
+   {
+    "item": "docs. 20-23 beyond the panel, possible contemporary decipherment",
+    "blocker": "needs-physical-access",
+    "detail": "AGS Estado leg. 513 is not digitised."
+   },
+   {
+    "item": "unedited decryption, consistent key file, timestamp files",
+    "blocker": "not-attempted",
+    "detail": "Asked of the contributor (round 27)."
+   }
+  ],
+  "notes": "Maintainer review 9 Dec 2026 (round 27): status in progress; method set to read with known key and first_break to false; recount about 80/95 sure (0.84), the contributor's 0.82 kept; key file has duplicate signs with different values (tt, θ); no unedited decryption; timestamp files not in the repository."
+ }
+}

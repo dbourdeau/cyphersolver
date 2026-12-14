@@ -2,10 +2,15 @@
 
 Source: BnF fr. 3091 no. 23, image btv1b9060253s_c051.jpg, right page. Key: Lasry (fr. 3040). Aliases per AGENT_BRIEF; `?` = sign outside the key (see notes), `!` = 'pencil' sign.
 
+Marks added 1 Dec 2026: in the reading column, [x] is a letter or word the reading gives where the key gives other
+letters or none (`no[s]tre` where the key gives *novstre*, `[f]antasie` for *iantasie*), or the letter beside one the
+key gives and the reading leaves out (`qu[e] avecques` for *qvee avecqves*). `python docs/_replay.py gramont1529`
+lists each against the key. No letter of the reading was changed.
+
 | L | aliases | decoded | reading |
 |---|---|---|---|
 | L01 | `8 L s g i d v n B l 4 W T b n R e X n s c t W 8 d 4 W y b n R` | nesoitpvblie&qvevovscontentiezqve | ne soit publié, et que vous contentiez que |
-| L02 | `l W & # A + o # W T C R n l z b n 4 l R e r v l H 4 r H l W` | le<P>madame&cevlxqvilevrplairale | le <P=Roy?>, Madame et ceulx qu'il leur plaira (a?) le |
+| L02 | `l W & # A + o # W T C R n l z b n 4 l R e r v l H 4 r H l W` | le<P>madame&cevlxqvilevrplairale | le <P=Roy?>, Madame et ceulx qu'i[l] leur plaira (a?) le |
 | L03 | `s H J C 7 W 8 d s W e l R # L 8 d ~ f 4 W v A r d J r o Y + R` | saichentsevlementiepartiraide | saichent seulement. [null] Je partirai de- |
 | L04 | `# A i 8 v X e r # L 8 H = W r o v R r q e s W l H q e 4 W` | mainpovrmenalleraperovselaovie | main pour m'en aller a Perouse, la ou je |
 | L05 | `l L + X J B s d r q k e R r T W 8 C 7 R # J 8 J W v o 8 C W H k` | ledoibstrovver&encheminiepanceav | le doibs trouver, et en chemin je pance av- |
@@ -13,7 +18,7 @@ Source: BnF fr. 3091 no. 23, image btv1b9060253s_c051.jpg, right page. Key: Lasr
 | L07 | `4 H Y F o i C d n X y r R c # W 8 + H d 4 X 8 s H 8 X e s d r R` | iaifaictvozreconmendationsanovstre | J'ai faict voz recommendations a noustre [= nostre] |
 | L08 | `+ J C d s H i 8 C t v W r R T l e Y H Y # q 8 d r R k q y` | dictsainctpere&lviaimontrevoz | dict sainct pere, et luy ai montré voz |
 | L09 | `l W E r R s v X e r C R b n W = R s L s t q i R 8 d B q N` | lettrespovrceqvellesestoientbonn | lettres, pour ce qu'elles estoient bonn- |
-| L10 | `L s H C L s F 4 8 s T C r X Y W y b n J l W s H R k o k S 4` | esacesfins&croiezqvilesaevavssi | es a ces fins; et croiez qu'il les a eu[es] aussi |
+| L10 | `L s H C L s F 4 8 s T C r X Y W y b n J l W s H R k o k S 4` | esacesfins&croiezqvilesaevavssi | es a ces fins; et croiez qu'i[l] les a eu[es] aussi |
 | L11 | `G r H 8 d c d R 8 t R # L 8 d b e 4 l W n t W 8 s H k 4 W` | grantcontentementqvilevtensavie | grant contentement qu'il eut en sa vie |
 | L12 | `+ L C 7 q s W ~ T 8 L d 4 R 8 + r H b e W H k q e s ~ s 4` | dechose&netiendraqveavovssi | de chose, et ne tiendra que a vous si |
 | L13 | `8 W l n Y F H i C d R s F o J r W R 8 d i W r R # L 8 d t X e` | nelvifaictesfaireentierementtov | ne luy faictes faire entierement tou- |
@@ -32,8 +37,8 @@ Source: BnF fr. 3091 no. 23, image btv1b9060253s_c051.jpg, right page. Key: Lasr
 | L26 | `A + n L r d J c # R 8 t l L v r 4 8 C L + q r H 8 G W s k q e` | adverticonmentleprincedorangesvov | adverti comment le prince d'Orange s(e) vou- |
 | L27 | `l X i t # q Y W N L r A k W C b e L s l L s ? + R r L # W C t` | loitmoienneravecqvesles?deremect | loit moienner avecques les [⊞ = Florentins?] de remect- |
 | L28 | `r W l R ! H l W s d H + L F l q r W 8 C L c # R 4 l s X n l` | rele?alestadeflorenceconmeilsovl | re le [▯ = Pape? / Medicis?] a l'esta(t) de Florence comme il soul- |
-| L29 | `X i d T b n i l y B A 4 = o S W 8 d v J s W f l i H q r` | oit&qvilzbaillassentpiseliaor | oit, et qu'ilz baillassent Pise, Li(?)orne |
-| L30 | `8 L ~ T H r W d J X W 8 t r R l L s # o 4 8 s + R ? b e i` | ne&aretioentrelesmainsde?qvi | [= Livourne], et a[r]retioent(?) entre les mains de [Ꝭ = l'Empereur?] qui |
+| L29 | `X i d T b n i l y B A 4 = o S W 8 d v J s W f l i H q r` | oit&qvilzbaillassentpiseliaor | oit, et qu'ilz baillassent Pise, L[i](?)or[ne] |
+| L30 | `8 L ~ T H r W d J X W 8 t r R l L s # o 4 8 s + R ? b e i` | ne&aretioentrelesmainsde?qvi | [= Livourne], [e]t a[r]retio[ent](?) entre les mains de [Ꝭ = l'Empereur?] qui |
 | L31 | `W s d C 7 q s W G r A 8 + W # R 8 d c d r H 4 r W A C L` | estchosegrandementcontraireace | est chose grandement contraire a ce |
 | L32 | `b n R l L + 4 C d ? A C H P J d k l W A n R C b e R s l L !` | qveledict?acappitvleavecqvesle? | que ledict [Ꝭ] a cappitulé avecques le [▯]. |
 

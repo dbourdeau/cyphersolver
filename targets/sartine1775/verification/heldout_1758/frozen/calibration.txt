@@ -1,0 +1,17 @@
+# Calibration of measure.py on the 1775 material (in-sample), K=200, seed 1, 10 Dec 2026, before the 1758 plan.
+# First version (minlen 4, no spanning rule) for the record: value-shuffled keys max 0.67 against true 0.66 on 26 June -> rejected.
+file	upstream/targets/sartine1775/transcriptions/1775-06-26_cipher_settled.txt
+tokens	3078	scorable	3075	known_in_key	2913	coverage	0.9473
+S	0.3428
+value_shuffle	max	0.1174	p99	0.1158	mean	0.0797	sd	0.0147	z	18.0	K	200	seed	1
+order_shuffle	max	0.0978	p99	0.0970	mean	0.0797	sd	0.0067	z	39.0	K	200	seed	2
+file	upstream/targets/sartine1775/transcriptions/1774-10-24_cipher_settled.txt
+tokens	226	scorable	224	known_in_key	221	coverage	0.9866
+S	0.4522
+value_shuffle	max	0.1469	p99	0.1403	mean	0.0797	sd	0.0263	z	14.2	K	200	seed	1
+order_shuffle	max	0.1409	p99	0.1357	mean	0.0849	sd	0.0265	z	13.9	K	200	seed	2
+file	upstream/targets/sartine1775/transcriptions/1775-08-14_cipher_settled.txt
+tokens	1176	scorable	1164	known_in_key	1164	coverage	1.0000
+S	0.3917
+value_shuffle	max	0.1456	p99	0.1170	mean	0.0834	sd	0.0168	z	18.3	K	200	seed	1
+order_shuffle	max	0.1261	p99	0.1174	mean	0.0882	sd	0.0116	z	26.1	K	200	seed	2

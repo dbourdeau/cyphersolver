@@ -18,8 +18,9 @@ established.
 
 Fagel key bundle: of R2842-R2852, only R2846, R2848, R2850 and R2851 were examined against R1893 (21 Sept 2026);
 R2842-R2845 and R2847 were seen only as thumbnail montages, R2849 as a thumbnail, and R2852 was never fetched
-(`fetch_key_thumbnails.py` loops 2842-2851). The bundle is not fully checked; testing its keys against WAINUT's
-rebuilt values (e.g. 444B van, 973B en) is the obvious next step.
+(`fetch_key_thumbnails.py` loops 2842-2851). On 22 Oct 2026 WAINUT (LcCompany) reported testing R2842, R2843,
+R2844, R2845, R2847 and R2849 against their 527 most confident rebuilt code values, with no fit (section "WAINUT's
+report on the remaining 1793 keys" below; contributor's report, not checked here). R2852 was only sampled.
 
 Split on 14 Oct 2026 from `vanreede1787` under the one-key rule (George Lasry, 14 Oct 2026): one entry per key. The old
 entry (catalogue 231) joined Arend Willem van Reede's despatches of 1787–88, which are in William V's 1782 Grand
@@ -60,10 +61,11 @@ Closed until a key or a deciphered copy turns up (Staten-Generaal secret files, 
 - 2026-10-14: split from `vanreede1787`; the R1893 files moved here.
 - 2026-10-21: PR #66 (WAINUT) merged: code rebuilt from 44 pairs in inv. 6695, R1893 decoded in part (proposal);
   reviewed, status lines, shelfmark and Fagel-bundle coverage reconciled above.
+- 2026-10-22: WAINUT report on the PR #66 thread: R2842-R2845, R2847, R2849 tested against the rebuilt code, no fit.
 
 ## Remaining gaps
 
-- R1893 (24 Mar 1793, 696 tokens) - blocker: no-key-material; different three-digit overmarked code, 513 distinct forms; keys R2846, R2848, R2850, R2851, R2243 tried; WAINUT's code rebuilt from inv. 6695 (PR #66) gives a partial proposal (0.599 leave-one-out exact), not a reading; R2842-R2845, R2847, R2849, R2852 not examined in detail
+- R1893 (24 Mar 1793, 696 tokens) - blocker: no-key-material; different three-digit overmarked code, 513 distinct forms; keys R2846, R2848, R2850, R2851, R2243 tried; WAINUT's code rebuilt from inv. 6695 (PR #66) gives a partial proposal (0.599 leave-one-out exact), not a reading; R2842-R2845, R2847, R2849 tested by WAINUT against the rebuilt code on 22 Oct 2026, no fit (machine reading of the keys, not checked by eye; not checked here); R2852 only sampled
 
 ## Escalation
 
@@ -158,6 +160,15 @@ formulaic sequences. A quick web search found no edition of the letter. **Not se
 Files: `wainut/check.py`, `em.py`, `letters.json` (pair list with scans), `runs.json` (aligned runs; the clear text
 is model transcription, not checked word by word), `code_marks.json`, `loo_marks.tsv`, `r1893_reading.tsv`,
 `r1893_edition.md`.
+
+## WAINUT's report on the remaining 1793 keys (22 Oct 2026)
+
+[Contributor's report, not checked here.] On 22 Oct 2026, after PR #66 was merged, LcCompany (for WAINUT) reported
+on the thread (https://github.com/dbourdeau/cyphersolver/pull/66, comment of 22 Oct 2026) that they had tested the
+remaining 1793 Fagel keys R2842, R2843, R2844, R2845, R2847 and R2849 against R1893. Each key was read with a vision
+model and scored against WAINUT's 527 most confident code values: 0-3 matches per key, the same level as a control
+with shifted numbers, so none of these keys is R1893's code. The machine reading of the keys was not checked by eye,
+and R2852 was only sampled. No files were contributed for this test.
 
 ## Brice Dudout's report (email of 27 Oct 2026)
 

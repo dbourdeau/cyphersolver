@@ -180,10 +180,11 @@
   "attack": "none",
   "human_role": "Brice Dudout set the rules (criterion fixed and hashed before decoding). An AI agent transcribed, screened the code books and wrote the sheets. No human check of the transcription.",
   "models": [
-   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout",
+   "OpenAI Codex (December source checks)"
   ],
   "first_date": "2026-11-14",
-  "last_date": "2026-11-14"
+  "last_date": "2026-12-11"
  },
  "solution": [
   {
@@ -218,6 +219,22 @@
    "kind": "verification",
    "what": "Integration check: the four Portal IIIF images (1500 px) fetched again and every word of the four transcriptions compared with the image (42, 96, 30 and 45 body words): all agree, including the three overstrikes left as alternatives and the two pencil glosses of 1916. Word counts recounted from transcription.txt: 42 / 96 / 30 with the operators' checks. The code book lists on archive.org were not re-downloaded; the coverage table is the contributor's.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "Stubbe 1919 excludes the three five-letter tokens and both halves of GLADSOMELY by printed consecutive entries. ABC fourth-edition high word overlap fails the phrase test. Compared 106 OCR files, 1880 Ager entries, contemporary travel reports and Zevely’s September letter. No target codeword gained a secure reading.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Round-36 integration (PR #1780): filed minimumnz's source checks; the Stubbe exclusion confirmed on length from the transcription (many 1923 code words are neither 5 nor 10 letters); Stubbe/ABC page images, newspaper chronology, Zevely letter and OCR manifest not re-checked (LOC PDF too large to open here; Portal and archive.org data servers refused by this session's proxy). Nothing decoded.",
+   "result": "ruled out"
   }
  ],
  "outcome": {
@@ -252,11 +269,18 @@
     "role": "transcription",
     "note": "full transcription of the four telegrams and code book screening",
     "date": "2026-11-14"
+   },
+   {
+    "who": "minimumnz",
+    "role": "verification",
+    "note": "traced the April itinerary and tested Stubbe, ABC and Ager against the three wires with OpenAI Codex",
+    "date": "2026-12-11",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1778"
    }
   ],
   "gaps": [
    {
-    "item": "code book not identified (ABC 6th, Western Union Universal, Marconi 1919, Wright 1902, Berne vocabulary not on archive.org; HathiTrust full text not reachable by script); a private Sinclair code is possible",
+    "item": "Code book unidentified. Stubbe (1919) and the ABC 6th edition (five-letter words) fail the direct-reading test; ABC 4th edition fails on sense. Western Union Universal, Marconi 1919, Peterson, Lombard, Scott's, Wright 1902, a private Sinclair list and contemporary plaintext copies (Rice MS 1052 box 22) remain to check.",
     "blocker": "no-key-material"
    },
    {

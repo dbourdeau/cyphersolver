@@ -258,7 +258,8 @@
    "kind": "verification",
    "what": "Marked the 13 emended letters of key.json in clair331_reading.md, each in [ ] inside its word, and printed 'partite' as '[partite]'; no letter changed. Header line corrected: the letters are those of reading_emended.txt, not of the decode alone. Audit script: 16 of 97 words depart (the clear margin sums). v2_score hole rate 0.092 before, 0.208 after (a word with a bracketed letter counts as a hole); read_share not changed.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-01", "kind": "control", "what": "Key replay added (replay.py, docs/_replay.py): key.json's alphabet applied to ciphertext_rechecked.txt (decode.py's literal rule) and compared with clair331_reading.md, the account as one run; key.json's 13 emendations not applied; the clear margin sums left out of the reading; D, Q, S2 open codes and holes. 74 of 87 reading words exact (85.1%), the other 13 differ with the reading's own marks (the 13 emendations and [partite]); 381 of 395 valued signs exact, 14 marked; none unmarked, so no bracket added. Replay: reproduces. Weak as a check: the alphabet was recovered from this same ciphertext.", "result": "worked"}
  ],
  "outcome": {
   "validation": {

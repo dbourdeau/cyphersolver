@@ -1,6 +1,6 @@
 # Charles of Egmond, BnF français 3015 no. 8
 
-Status: read, with minor uncertainties retained. Already solved by George Lasry in 2023 (key on cryptiana GL.htm §2; he pointed this out on 21 Sept 2026): this reading is an independent re-solution, not a first reading.
+Status: independently re-solved, with minor uncertainties retained. Gédéon Busken Huet and Jacobus Simon van Veen published the decipherment in 1899. George Lasry recovered the key in 2023 (Cryptiana, GL.htm §2). The project found both earlier readings after its own recovery. [Earlier edition and comparison](PRIOR_DECIPHERMENT.md).
 **22 Oct 2026, reading audit:** the ciphered address (three lines, "A mon bon cousin / Monsieur le grant maistre / de France") is *not prose* in profile.json; the letter body reads.
 
 
@@ -285,3 +285,16 @@ reading gives Arnhem, apparently 18 July, without a year. Recipient and ambassad
 are identified only by the titles actually in the cipher.
 
 The write-up surfaces pass docs/_check_writeup.py egmond; the profile validates. The local page was inspected in the browser, including the full reading table. The decoder confirms edition-to-token fidelity and both insertion anchors. These software checks do not establish an independent historical control.
+
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py egmond` apply audited_key.json to `body_revision3.txt` with the two raised
+insertions put in at decode_audited.py's anchors (its rule: one label, one value, X F O K U null), and compare it with
+the prose reading `texts/letter-body_reading.md`; the ciphered address is a second run, with the labels and values of
+address_audited.json, against the address the reading prints last. Body and address are each one run, because the
+prose joins the lines. 669 valued signs (the nulls give nothing); 143 of 144 words of the reading were the key's
+output (99.3%). The one difference had no mark: *vouloir* (line 3) where the key gives *uoulloir*, as READING.md and
+complete_raw_reading.txt have it. One bracket was added to the reading (*vou[l]oir*) with a sentence in its header; no
+letter changed, and the replay now finds every difference marked. The kept raw forms (*sueis*, *vouellu*, *cosidere*,
+*auir*, *aulc*, *en ce ce faisant*) are the key's output. Limit of the check: the key was inferred from this letter and
+the reading was made from its output, so the replay shows that the prose changes no letter, not that the key is right.

@@ -1,0 +1,52 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "albornoz1648 cat. 4138 (Onate to Albornoz, Naples 20 Oct 1648, OSUNA CT.8 D.5 frames 270-275): key K2+K2b unchanged, lex",
+ "measured_at": "2026-12-09T18:50:37Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "c760174a7ba0eb9f3d6cbc1ddc0f7ab37eaae5fd267a441f807162190a5beeb3",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "92fe1fbb07f0c9e068cee37759bba210950fe5dc0e44b8853a1a2813490ff868",
+  "key.tsv": "d6c0f662c7936c4d39b6ffba3c756b0e96c56e4d30320e35ad9652330835fddf",
+  "holdout.txt": "b0f5bf20828cbf7f19ef6ce3bdfe738dae74a461632d033518accaffb5c40dce",
+  "lexicon.txt": "669fd25b7ba42abfd863e0c424f935c6e6ddd7d4d86ea07cca90ca0c11f8dd5a"
+ },
+ "git": {
+  "manifest_commit": "7361b8dba5fac0bf7a25ea6bba5fa3ca87a8a6f8",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-09T18:50:24Z"
+  },
+  "head_at_measure": "7361b8dba5fac0bf7a25ea6bba5fa3ca87a8a6f8"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.9.6",
+ "metric": "lex",
+ "groups": 799,
+ "coverage": 0.8385,
+ "score": 0.4567,
+ "controls": {
+  "n": 200,
+  "seed": 1648,
+  "best": 0.2608,
+  "p95": 0.235,
+  "mean": 0.1767,
+  "sd": 0.0359,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 7.8,
+ "criterion": {
+  "threshold": 0.85,
+  "margin": 0.3,
+  "bar": 0.85
+ },
+ "verdict": "NOT VALIDATED"
+}

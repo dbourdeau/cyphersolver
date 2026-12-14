@@ -162,6 +162,19 @@ the readings then in NOTES gave 47/91 = 0.516).
 depeschera … dedans deux jours **le doien**; **la protection**; Mons. **Cassin**; **vostre** […];
 **Mr le [τ] mon maistre**; **j'ay veu ung advis qui confirme**; signature **Baron**.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py orbais` apply decode62.py's key (KEY, the per-group ꝥ = l, and its UNREAD
+code signs; the same table as `texts/key.md`) to `no62_cipher.txt` and compare it with the cipher runs of
+`texts/no62_reading.md`. The reading does not mark the runs in its text, so each run is taken from it by the clear words
+around it (as its Notes list them), one run per passage (S1, S2, C, P, Cas, V, G, H, I, Sig); clear text is left out on
+both sides, and the unread groups C and V2 are holes on both sides. All 75 valued signs give the reading's letters;
+five are open codes or unread groups. Over the 17 words of the runs, 15 were the key's output and 2 differed with no
+mark: *Cassin*, where the five signs give *casin*, and *Monsieur*, where the code sign ⌘ gives *Mr*. They are now
+*Ca[s]sin* and *M[onsieu]r* in the reading, with a note under its Conventions; no letter changed. The replay now finds
+every difference marked. Weakness: several values (6, 8, ɸ, ⋕, x) were set from this letter's own clear context (K in
+decode62.py), so for those signs the check is circular.
+
 ## Remaining gaps
 
 - S1 first sign `Ƃ` (subject of "depeschera": Sa Sainteté? il?) - blocker: no-key-material; a single code sign, no entry in Tomokiyo's table and not on the aligned part of fr. 4715 f. 2

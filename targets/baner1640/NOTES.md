@@ -170,6 +170,21 @@ sentence that the copy drops a 12 from Espionen now says Neal's transcription dr
 14 of 57). Hole rate of the reading file (`research/reading_audit/v2_score.py`, de): 0.147 before, 0.171 after;
 the text was already read in part, and `read_share` was not changed.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py baner1640` apply key.json and key_codeletters.tsv to `ct_neal.txt` with
+decode.py's rule and compare the output with `APUG568-239_reading.md`, the letter as one run (the seven spans run on
+into clear text; the reading's clear words in ⟨ ⟩ are left out). The tokens of decode.py's UNREAD spans (the corrupt
+name in S2, "eisen o vi rechte", "o ?" and the stray e in S5) are holes, one per span, as the reading's […] and [?];
+the nine open codes are holes; decode.py's EMEND (93 read n) is not applied, since it is an emendation. The reading
+keeps the five letter codes as [766] etc., so they count as unread. Of 252 units, 245 give the reading's letter, one
+differs with a mark, six are unread and 13 are open. Over the 53 words of the reading in the cipher passages: 41 are
+the key's output (77.4%), 5 differ with a mark (d[i]e, Schlesie[n], [M]arche from 16 Nov, the partial [?sich]) and 7
+are unread; one word ([?er]) has no sign behind it. Only one difference had no mark: *dass*, where the key gives
+*das*. It is now *da[ss]* in the reading, with a note in its header; no letter changed. The replay now finds every
+difference marked. Weakness: the key was rebuilt from this one letter, so this is a check of consistency between key,
+transcription and reading.
+
 ## Remaining gaps
 
 - S2 name after "Johann" (11 tokens, read "ohrspacbuet", plus the lone n after [513]) - blocker: needs-physical-access; the figures are confirmed on the manuscript and every value is fixed by other words (12 = p since 5 Oct), so the only known copy is corrupt; the sent original or a register copy in Banér's papers (Riksarkivet) is needed and is not digitised.

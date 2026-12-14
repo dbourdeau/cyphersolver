@@ -1,0 +1,213 @@
+{
+ "schema_version": 1,
+ "target": "hacki1668",
+ "title": "Père Michel Antoine Hacki to Queen Christina, October 1668 - April 1669 (Montpellier H 258; catalogue 1169)",
+ "documents": [
+  {
+   "id": "H258_t4_ff313-352_bis1_ff55-60",
+   "read": "not read",
+   "shelfmark": "Montpellier, BU historique de médecine, H 258 t. 4, ff. 313-352 (Foli@ 3642) and H 258 bis vol. 1, ff. 55-60 (Foli@ 3648): thirteen letters with no period decipherment and two unglossed passages of glossed letters",
+   "date": "1668-10-31 to 1669-04-19",
+   "year": 1668,
+   "country": "Poland",
+   "route": "Père Michel Antoine Hacki (Warsaw, Danzig, Ląd, Kalisz, Breslau, Piotrków, Bydgoszcz, Thorn) -> Queen Christina (Rome)",
+   "places": {
+    "from": "Warsaw",
+    "to": "Rome"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "separate folio"
+    ],
+    "source": "Period glosses between the lines on other letters of the series (t. 4 ff. 316, 323-326, 338-339, 344; bis ff. 55-56) and, as reported by the contributor, clear copies on t. 4 ff. 329r-v (of 16 Nov 1668) and 345r-v (of 18 Jan 1669); the thirteen letters counted here have none",
+    "partial": true
+   },
+   "length": {
+    "tokens": 4139,
+    "distinct": 10,
+    "unit": "symbols",
+    "measured": true,
+    "file": "unglossed_13_letters_runs.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Foli@ IIIF scans of the microfilm (contributor)",
+    "image_quality": "unknown",
+    "notes": "Contributor's transcription; not compared with the manuscript here (Folia refused by this session's network proxy)"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "French text with digit runs: two-digit codes over the digits 0,1,2,4,5,6,7,9 for letters (with homophones), syllables and small words; three-digit nomenclator codes 102-415 in alphabetical blocks, each followed by a null 3 or 80-88; the digits 3 and 8 occur only in nulls, so runs divide without ambiguity (Dudout #1135; Kvant PR #1645).",
+  "symbol_kind": "digits",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names",
+    "places",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "unknown",
+  "word_division": "none",
+  "digit_groups": {
+   "width": "2-3",
+   "separation": "contiguous"
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Period glosses and clear copies of other letters of the series in H 258 t. 4 and bis vol. 1; Arckenholtz t. III (1759) prints only extracts and paraphrases of the summer-1668 despatches. No decipherment of the thirteen letters known.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "first_date": "2026-12-01",
+  "last_date": "2026-12-10",
+  "human_role": "Brice Dudout found the series online and reported the glosses and two failed tests of his own key (#1135); Viktor Kvant (contributor) filed a key from the glosses and clear copies and a decode of the unglossed letters, made with AI agents (PR #1645). The maintainer review (round 32) checked the files only.",
+  "models": [
+   "contributor's AI agents (not named in the PR)",
+   "Claude Opus 5.5 (project review, round 32)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-01",
+   "kind": "access",
+   "what": "Brice Dudout (#1135): H 258 t. 4, bis vol. 1 and t. 9 found on Foli@; glossed letters and letters without decipherment listed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Brice Dudout (#1135): key rebuilt from the glosses (88 codes) tested twice on held-out letters, each a single pre-registered measurement (RFC 3161): 0.709 and 0.764 letter accuracy, best of 200 shuffled keys 0.316 and 0.295; under the 0.85 bar, key not claimed.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching",
+    "key-structure hypothesis"
+   ],
+   "what": "Viktor Kvant (PR #1645): key from seven glossed or clear-copied letters (177 runs): 62 two-digit codes, 10 nulls, 71 three-digit codes; 32 of them valued from alphabetical position and context (AC).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Viktor Kvant: leave-one-letter-out on the seven training letters, pooled 0.8448 of characters (per letter 0.77-1.00); French lexicon coverage of the 162 pure two-digit unglossed runs 0.7939 against at most 0.4052 for 200 shuffled keys.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "reading",
+   "what": "Viktor Kvant: decode of thirteen letters with no decipherment and two unglossed passages (537 runs): 522 runs called sure (426 witnessed codes only, 96 with AC codes), 4 probable, 5 unresolved, 6 cut in the gutter.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Maintainer review (round 32): replay of every run against the key consistent; 103 decoded tokens rest on AC values (94 nomenclator words); README validation figures differ from lolo_validation.json for three letters; manuscript not checked (Folia refused by this session's network proxy). Not counted by the read bar yet: no word-level file.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Round 33 (PR #1673): word-level file words_13_letters.tsv and verify_and_validate.py run here: 537 runs and 870 words replay with 0 mismatches; LOLO pooled 0.8448, lexicon coverage 0.814 vs 0.431. Count 753 of 870 (86.6%) witnessed, 102 AC, 4 P, 5 U, 6 gutter as holes. His image check: 16 Nov 1668 has a period clear copy (329r-v) covering 328r l. 1 to 328v l. 10. Folia refused by the session's network proxy, so nothing compared with the manuscript.",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key rebuilt from the period interlinear glosses and clear copies of other letters of the same series in the same volume, applied to the letters without decipherment; 32 codes valued only from alphabetical position and context.",
+  "first_break": false,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "none"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "kvant",
+    "role": "solution",
+    "note": "Viktor Kvant (GitHub Precatio, ORCID 0009-0005-3886-6007, Tydverk): key from the glosses and clear copies, two clear copies found (ff. 329, 345), decode of thirteen letters, with AI agents",
+    "date": "2026-12-09",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1645"
+   },
+   {
+    "who": "dudout",
+    "role": "identification",
+    "note": "Brice Dudout: H 258 located on Foli@, glossed and unglossed letters listed, system described, two failed key tests (#1135)",
+    "date": "2026-12-01",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1135"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Word-level count of each letter",
+    "blocker": "workable",
+    "detail": "the decode is counted in runs; a reading file with one row per cipher word and the source of each value is needed"
+   },
+   {
+    "item": "32 codes valued from alphabetical position and context (103 tokens)",
+    "blocker": "workable",
+    "detail": "holes until a gloss, clear copy or period key supports them; t. 9 and the clear copies not yet searched"
+   },
+   {
+    "item": "Manuscript check of transcription, glosses, clear copies (ff. 329, 345) and folio list",
+    "blocker": "workable",
+    "detail": "Folia refused by this session's network proxy; conflicts with #1135 on ff. 313, 317, bis 57 and on 16 Nov 1668"
+   },
+   {
+    "item": "Codes 146, 162, 294, 409 unvalued; 25, 125, 279, 400 probable",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "Six runs cut in the gutter",
+    "blocker": "not-attempted",
+    "detail": "to be confirmed on the images"
+   }
+  ]
+ }
+}

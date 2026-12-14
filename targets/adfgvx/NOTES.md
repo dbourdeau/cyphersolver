@@ -25,7 +25,9 @@ scattered comments and no table has ever been published.
 **The keys, machine-readable.** `keys.json` has all fourteen. Three of them do not survive a naive
 read of Lasry's PDF: their substitution squares contain runs of hyphens for unrecovered cells, and the
 PDF text layer collapses those runs into en- and em-dashes, leaving squares of 34 or 35 characters
-instead of 36. Expanding the dashes back to the length that makes 36 recovers all three.
+instead of 36. Read typographically, each en dash is two cells and each em dash three, which makes 36 in all three
+(corrected 9 Dec 2026, issue #1544 by Craig Vander Galien: the first expansion here had put one cell at the first run and
+the rest at the second, shifting part of each square by one cell; see the dated section below).
 
 **The transposition convention, settled.** Two readings of the key numbers are possible: `perm[i]` is
 the column emitted i-th, or `perm[i]` is the position at which column i is emitted. Both round-trip
@@ -88,8 +90,8 @@ more than the "12-13" this file assumed, and they did it by the method Norbert s
 remove up to 5 characters at two different positions, exhaustive search with an n-gram value function"*.
 Lasry also recovered a **sixteenth key** (comment 50), missing from the published list of fourteen: the CHI key
 of 13 November 1918, transposition word **CMBLAKOHIDENFJGP** (length 16), found by solving the two-part message
-FFVXV + AFAFF jointly. Its substitution square is rebuilt here from that plaintext (`key16.py`, 24 of 36 cells,
-digits and M Q Y unrecovered) and added to `keys.json` as the fifteenth entry.
+FFVXV + AFAFF jointly. Its substitution square is rebuilt here from that plaintext (`key16.py`; 22 of 36 cells
+after the 9 Dec 2026 correction, digits and J M Q Y unrecovered) and added to `keys.json` as the fifteenth entry.
 
 The table nobody published, in the order of the list:
 
@@ -205,3 +207,23 @@ Keys applied by `verify181.py` (our own, not his scripts): the Nov 1-3 transposi
 columns by rank; the inverse reading gives noise). Plaintexts are German telegram style (p0924 on Odessa/Nikolajew and
 Eisenbahnlage; p110D to OHL with file numbers Ia 104660, 11118; p190G on the link to Armee Mackensen). Not checked
 against the Childs page images; his transcription is the typed log. Novelty query with Lasry pending (his note).
+
+## 9 Dec 2026: three squares shifted by one cell, and two CHI cells (issue #1544, Craig Vander Galien)
+- **The three squares with runs.** In Lasry's key list (`keys.txt`, the PDF text layer) the runs of unrecovered cells
+  are printed as hyphens, en dashes and em dashes. Read as en dash = two cells and em dash = three, the squares are
+  Nov 13-15 length 20 `JZLH-R--S-T-MKDWU-V-B-P--FAO-GIX-CNE`, Nov 13-15 length 16
+  `H--BMUF15PX0DJLR----S6VONKZ-AWITEGC-` and Nov 16-18 / Dec 7-9 `WG-EITNHUB2R--FDZJS---PY-VQL-1OAXMKC`. `keys.json`
+  had expanded them differently (one cell at the first run, the rest at the second), which shifts every cell between
+  the two runs by one. Checked here: with the corrected length-20 square, Childs p. 187 item C (`verify181.py` p190G)
+  decrypts to BITTE X SOFORT X BE?CHEID X OB X VERPINDUNG X ?IS X ARMEE X MAKENSEN X EINWA?DFREI X; with the old square
+  it gives no words. `verify181.py` already used the corrected layout (`sq2`). The length-16 layout agrees cell for cell
+  with Norbert's full square in comment 24 of the 2017 thread (H23BMUF15PX0DJLR4789S6VONKZQAWITEGCY). The third was
+  not tested on a message. `keys.json` entries 8, 9 and 10 corrected.
+- **CHI square (entry 15).** X stood in two cells, GD and VF. Decrypting FFVXV + AFAFF with the square: GD gives the X
+  of *FASSEN X WICHTIGES*, *BEICET X REST* and *SCHRIFTLICH X NACHCHEF*; VD (J) and VF (X) occur only in the four
+  letters after NACHCHEF (JXJX), which are filler with no other support. VD and VF are now open: 22 of 36 cells.
+- **Re-run.** `blocks.py`'s search (up to two block edits of 1-5 letters at group boundaries, German quadgrams) run
+  again with the four corrected squares on every message (scratch run, 9 Dec 2026; the committed `blocks_out.txt` is
+  the earlier run): only the CHI pair reads (p. 187 FFVXV -4.45, AFAFF -5.39); every open message stays at noise
+  (best -7.27, p. 170, length 16; a reading here scores about -5.4 or better). So "none fits" stands for these three
+  keys too. The contributor reports the same from his own re-run.

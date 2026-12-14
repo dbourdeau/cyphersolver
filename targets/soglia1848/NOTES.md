@@ -104,3 +104,22 @@ Nothing could be read; the windows are narrower.
 
 **23 Oct 2026, verification 5 (plain bar; research/reading_audit/VERIFY5_BRIEF.md)**: texts/plaintext.md's heading renamed '## Reading' and '## English' added before the translation (the sweep had scored plaintext_guess.txt): body plain 0.727, explicit 1.0. Rescored with research/reading_audit/v2_score.py (plain word-list share and explicit-hole share); both figures are in each entry's reading_review note. Keeps read.
 
+## Key file and decoder reconciled (10 Dec 2026, audit note of issue #1444)
+
+The audit of 7 Dec 2026 (`research/audit_frostbyrne_2026-12-07/README.md`) found that `key.json` and `decode.py`
+disagreed on 44 and 8247. Compared cell by cell, they differed in more: `decode.py` carried its own copy of the table,
+with 44 = e, 60 = il and 8429 = Padre, and the ten context code readings; `key.json` (the key file named in the profile)
+had 44 = et, lacked 60 and 8429, and gave 8247 as `[dispaccio]`, a first guess that the rank model above rules out and
+that the reading had long since replaced by *foglio*.
+
+- **44** occurs once in the message, in *le commetteva* (`41 21 16 46 11 96 44 69 70 09 26`). With 44 = et the groups
+  give *commetteva*, the spelling of the reading; with 44 = e (a homophone of 21) they gave *commeteva*, which the
+  reading had corrected without a mark. 44 = et is adopted: a singleton cell (grade I), resting on this one word. The
+  word is read either way; no count changes.
+- **8247** is *foglio*, a context reading (grade I), as in the reading; *dispaccio* is withdrawn from the key file.
+- `key.json` now holds the dinomes (60 = il added, 44 = et) and the nine firm code words (8429 Padre added);
+  `key_context.json` holds the ten code words read from context (grade I). `decode.py` reads both files instead of its
+  own copy. `plaintext_raw.txt` (which still showed `(dispaccio)`) and `plaintext_guess.txt` were regenerated; the
+  only changes are *commetteva* and `[8247]` in the raw file. `dec.py` and `codefill.py`, older tools that read
+  `key.json`, now see 8429 as an anchor and no longer see 8247.
+- The page's table and legend were corrected (44 = et; the legend no longer says the cipher writes *commeteva*).

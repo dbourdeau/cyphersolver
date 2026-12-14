@@ -97,6 +97,19 @@ of talc; Attractio Astri Mundi and the seed water; the vitrified stone; flowers 
 text also shows a slip in the cipher: p. 60 enciphers "lutire das Glas No. S.", but the luted glass is P
 (p. 24 legend, and "No. P." in clear on p. 61). Several Kurrent words in the clear text are marked (?).
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py mellon136` apply the p. 83 key (decode.py's GRID and ligature table) to
+`transcription.txt` and compare it with the ‹ › passages of `reading.txt`, page by page. transcription.txt already
+writes each sign as its key value, so the replay checks that the published reading follows the sign-by-sign
+transcription; it does not re-derive the key. Clear script inside the passages (A. B. C., Spiritus, the ☉ of
+"Sonne") anchors the alignment. 370 of 376 cipher words are the key's output (98.4%); one is the unread gutter word
+*dig{?}* and the vessel sign on p. 24 is an open code. The other five differed with no mark: a ligature letter the
+reading leaves out (*Glä[s]er* for the key's *glässer*, *[k]leinste* and *[K]ugel* for *ck*-), a letter supplied
+(*se[t]ze* for *seze*) and a word the cipher does not carry (p. 75 *[in] eine Fuge*; the cipher has *eine fuge*).
+Six brackets were added to `reading.txt` (*mache[n]* too, since the alignment hangs the added *in* on it), with a
+header note; no letter changed, and the replay now finds every difference marked.
+
 ## Remaining gaps
 
 - p. 24, No. M.: "ist ein gläserner {?}", one sign, probably a pictographic or alchemical vessel sign, not in the

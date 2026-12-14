@@ -1,0 +1,9 @@
+# Addendum to key.tsv (k-sfondrati1583-cg12), 1 Dec 2026. key.tsv itself is left as tested in #1023 (blob 8d83fa7d).
+# Decision by Daniel Bourdeau, 1 Dec 2026: add Brice Dudout's cursive N = m (held-out MSS 771 item 15: 18/24 N-words),
+# bare N = me, and the large looped l (written ℓ, not l~) = d (probable), as accepted by the key's author tttzqw (#1017, 29 Nov 2026).
+# decrypt.py loads key.tsv, then this file. Bare ℓ is given its own EXACT_CORE row (merced), as bare 15 = x is.
+section	token	value	occurrences_2077	occurrences_2518	grade	notes
+BASE_CONSONANT	N	m	0	0	G2_confirmed_oos	Cursive N, second m beside 22 (Dudout, held-out MSS 771 item 15: 18/24 N-words read with m, 0/24 with n; rank 1 of 201)
+EXACT_CORE	N	me	0	0	G2	Bare N = Ne ligature (Dudout)
+BASE_CONSONANT	ℓ	d	0	0	G3_probable	Large looped l (MSS 518 f. 3 item 6, 4x; MSS 771 item 15 p. 1 L3-L4); 3/4 read only through restorations
+EXACT_CORE	ℓ	d	0	0	G3_probable	Bare looped l = d (merced), same evidence as the BASE_CONSONANT row

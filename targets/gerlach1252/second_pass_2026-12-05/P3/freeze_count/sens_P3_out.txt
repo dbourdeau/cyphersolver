@@ -1,0 +1,38 @@
+recount from body: words 969, holes 29, read 940, need ceil(0.95 x 969) = 921
+read words 940
+moderate: 27 words; without them 940 - 27 = 913 / 969 = 94.22% (fails, 8 short)
+    145.06 uirte; 145.24 nebel; 146.08 konnet; 146.15 nemet; 147.06 precipitatio; 147.15 und; 148.11 solis; 149.01 linden; 149.21 oder; 149.22 dreisigck; 150.03 neun; 150.06 gluen; 150.07 hinwegck; 150.14 uormeren; 150.15 soll; 150.18 christi; 150.19 itztgemelten; 151.04 uermeldet; 152.02 stehen; 152.04 zehen; 152.21 kreftiger; 152.23 dancket; 153.03 precipi; 153.10 den; 153.12 marmel; 153.20 puluerr; 153.21 teil
+u call (4U for 4L/4R): 20 words; without them 940 - 20 = 920 / 969 = 94.94% (fails, 1 short)
+    150.06 feur; 150.19 uon; 150.23 zusamen; 151.04 zuuor; 151.07 puluer; 151.09 uormeldet; 151.13 feur; 151.19 uirten; 151.22 gluhe; 152.04 puluer; 152.05 hundert; 152.07 uor; 152.11 puluers; 152.16 uor; 152.21 zur; 153.08 uon; 153.10 uon; 153.11 puluer; 153.20 puluerr; 153.22 puluer
+4R>4U: 17 words; without them 940 - 17 = 923 / 969 = 95.25% (passes)
+    151.04 zuuor; 151.07 puluer; 151.09 uormeldet; 151.13 feur; 151.19 uirten; 151.22 gluhe; 152.04 puluer; 152.05 hundert; 152.07 uor; 152.11 puluers; 152.16 uor; 152.21 zur; 153.08 uon; 153.10 uon; 153.11 puluer; 153.20 puluerr; 153.22 puluer
+SEVEN>-: 5 words; without them 940 - 5 = 935 / 969 = 96.49% (passes)
+    150.06 gluen; 150.07 hinwegck; 150.19 itztgemelten; 152.02 stehen; 152.23 dancket
+#>4X: 4 words; without them 940 - 4 = 936 / 969 = 96.59% (passes)
+    151.24 fix; 152.01 fix; 152.02 fix; 152.09 fix
+SEVEN>SEVENX: 3 words; without them 940 - 3 = 937 / 969 = 96.70% (passes)
+    147.06 precipitatio; 150.05 precipitat; 153.03 precipi
+p call (SEVENX/SEVEN): 3 words; without them 940 - 3 = 937 / 969 = 96.70% (passes)
+    147.06 precipitatio; 150.05 precipitat; 153.03 precipi
+4L>4U: 3 words; without them 940 - 3 = 937 / 969 = 96.70% (passes)
+    150.06 feur; 150.19 uon; 150.23 zusamen
+SIG>ARW: 3 words; without them 940 - 3 = 937 / 969 = 96.70% (passes)
+    150.06 gluen; 150.07 hinwegck; 150.19 itztgemelten
+OL>OAR: 3 words; without them 940 - 3 = 937 / 969 = 96.70% (passes)
+    152.17 konnet; 152.21 kreftiger; 152.23 dancket
+k call (OAR): 3 words; without them 940 - 3 = 937 / 969 = 96.70% (passes)
+    152.17 konnet; 152.21 kreftiger; 152.23 dancket
+4U>4L: 2 words; without them 940 - 2 = 938 / 969 = 96.80% (passes)
+    144.10 also; 149.01 linden
+HASH>H: 2 words; without them 940 - 2 = 938 / 969 = 96.80% (passes)
+    145.24 nebel; 150.03 neun
+i call (DOT for THE): 2 words; without them 940 - 2 = 938 / 969 = 96.80% (passes)
+    149.22 dreisigck; 150.18 christi
+THE>DOT: 2 words; without them 940 - 2 = 938 / 969 = 96.80% (passes)
+    149.22 dreisigck; 150.18 christi
+STAR>HASH: 1 words; without them 940 - 1 = 939 / 969 = 96.90% (passes)
+    146.15 nemet
+HASH>PST: 1 words; without them 940 - 1 = 939 / 969 = 96.90% (passes)
+    147.06 precipitatio
+HB>PLUS: 1 words; without them 940 - 1 = 939 / 969 = 96.90% (passes)
+    152.04 zehen

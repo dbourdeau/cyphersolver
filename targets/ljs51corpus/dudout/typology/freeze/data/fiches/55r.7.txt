@@ -1,0 +1,22 @@
+# UNITÉ 55r.7
+
+## Record chains_all.json : 55r.7
+- style: "cursive pseudo-letter signs: inverted U / U, ٤ and ٩, ح-hook, sin 'س', m-arch, 'لل', ﻫ, T, H-bar, box on stem; dividers a dotted stem"
+- red_gloss: false
+- technique_note: "intro 55r l.4-6: ثم كتبت له بيتين قد من عقدين [?] فيهما جناس غيرت منهما حللت قتل الصب وهو محرم وكتبته حللت قتلي وهو غير محلل لما فيه من الالف واللام ليصعب حله = 'I wrote him two verses with jinas; I changed in them «you made lawful the killing of the lover while in ihram» and wrote «you made lawful my killing though it is not lawful», because of the alif-lam in it, to make it harder'; after it l.13: فحلهما سريعا وارسلهما وهما"
+- notes: "The plaintext is the altered wording the compiler describes (قتلي ... غير محلل, not قتل الصب ... محرم). Not recounted sign by sign on every line; within 1 of the letters."
+- fit_check: "fits: 75 signs by eye (segmenter 77; one sign split into two boxes on l.10 and a box beside the end divider on l.12) vs 74 letters; about 18 groups vs 18 words."
+- answered: "yes"
+- plaintext.text: "فعلام تعتمدين قتل متيم افما نهاك يا سعاد نهاك / حللت قتلي وهو غير محلل فبطرفك الفتاك من افتاك"
+
+## Ligne keys_eye/REPORT.md
+| 55r.7 | 74 | 74 | 74 | 20 | 7 | 97.0% / 100.0% (67 occ.) | n/a | consistent: 74 = 74 (record 75), 18 groups = 18 words; the Ω-arch writes ف (6) and ق (2), one skeleton; ر and ه two shapes each |
+
+## keys_eye/55r.7.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 74
+- letters: 74
+- measures: {"signs_total": 74, "letters_total": 74, "aligned_pairs": 74, "surplus_signs": 0, "dropped_letters": [], "shapes": 20, "singleton_shapes": 7, "singletons": ["S12", "S15", "S16", "S17", "S18", "S19", "S20"], "repeated_occurrences": 67, "consistency_letter": 0.9701, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ه": ["S10", "S15"], "ر": ["S17", "S20"]}, "shapes_with_two_or_more_letters": {"S1": {"ف": 6, "ق": 2}}}
+- verdict: "consistent: 74 signs = 74 letters, 18 groups = 18 words; one letter per shape except the Ω-arch, which writes ف (6) and ق (2), one skeleton; ر two shapes (ladder in غير, ═ in فبطرفك), ه two"
+- notes: "Rows 7-12 of image 0084_0114: by eye 12 + 11 + 14 + 11 + 13 + 13 = 74 (record l.7 13, total 75): signs = letters. ف and ق share the Ω-arch (فعلام, افما, فبطرفك x2, الفتاك, افتاك; قتل, قتلي): a skeleton cipher there, the one letter-level break. و (Wo, a large open c-bowl, twice in وهو) and ن (Nw, a small ω, 4x) are kept apart by shape (m_nun_waw.png). ه has two shapes (two-eyed ﻫ in نهاك x2; Hq in وهو), kept apart; merged they would add no break."
+- fit_against_record_wording: {"record_text": "فعلام تعتمدين قتل متيم افما نهاك يا سعاد نهاك حللت قتلي وهو غير محلل فبطرفك الفتاك من افتاك", "record_letters": 74, "cipher_form_letters": 74, "letters_matching_in_order": 74, "differences_cipher_vs_record": [], "record_words": 18}

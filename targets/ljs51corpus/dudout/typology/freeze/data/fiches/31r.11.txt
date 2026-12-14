@@ -1,0 +1,21 @@
+# UNITÉ 31r.11
+
+## Record chains_all.json : 31r.11
+- style: "ornamental signs: lam-alif loops (single and joined pairs), hat with dots (like a dotted nun), crosses and knots with dots, X with dots, triple loop (hhh), zigzag 'mountains', triangle-loop, a table on a stem; dotted stem dividers"
+- red_gloss: false
+- technique_note: "31r l.9-10: wa-katabtu [li-]l-makhdum al-'Ala'i basata llahu zilalahu baytayn qad bayyantu [?] fihima jinas yumtahan bihima fi l-hall = 'I wrote to my lord al-Ala'i two verses with a pun (jinas) in them, to be tested with in solving'; 31v l.4: fa-hallahuma wa-arsalahuma wa-huma = 'he solved them and sent them back, and they are'; 31v l.7-8 explains the pun: al-ula min 'iyadat al-marid wa-l-thaniya min al-sila wa-l-thalitha min al-'awd = 'the first (aadu) from visiting the sick, the second from keeping ties, the third from returning'"
+- notes: "Segmenter line numbers on 31v are shifted (it reads verse line 31v l.6 as cipher, 19 'signs'). Repeated sign runs on 31v l.1-2 likely carry the thrice-repeated عادوا. Small ring near the end of 31r l.11 taken as a speck."
+- fit_check: "signs > letters, near fit: 59 signs by eye vs 56 letters (1.05); about 13 word groups vs 13 words: fits on words. The surplus is within the doubt over joined lam-alif pairs and the triple loop (each counted as the segmenter boxes them where it saw them; joined pairs counted as two). The segmenter saw only 31r l.11 and l.13 (10 and 8) and classes 31r l.12 and 31v l.1-3 as Arabic; those are counted by eye."
+- answered: "yes"
+- plaintext.text: "مرضت لله قوم ما فيهم من جفاني / عادوا وعادوا وعادوا على اختلاف المعاني"
+
+## Ligne keys_eye/REPORT.md
+| 31r.11 | 56 | 56 | 56 | 16 | 5 | 100.0% / 100.0% (51 occ.) | n/a | consistent; 31r l.14 sign is the inserted ا of the first عادوا |
+
+## keys_eye/31r.11.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 56
+- letters: 56
+- measures: {"signs_total": 56, "letters_total": 56, "words": 13, "groups": 12, "aligned_pairs": 56, "surplus_signs": 0, "dropped_letters": 0, "shapes": 16, "singleton_shapes": 5, "singletons": ["S13", "S16", "S2", "S3", "S7"], "repeated_occurrences": 51, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "key consistent: 56 signs = 56 letters, 51/51 repeated occurrences, 16 shapes for 16 letters, no homophones; the single sign on 31r l.14 is the ا of the first عادوا, written under the line as an insertion."
+- notes: ["Text as enciphered = the record's: مرضت لله قوم ما فيهم من جفاني / عادوا وعادوا وعادوا على اختلاف المعاني. عادوا is spelled the same three times (ع ا د و ا: Mt Hd Wl Xd Hd), as the record expected from the repeated runs.", "31r l.14: the single dotted-zigzag sign stands below l.13 directly under the space between Mt and the following loop (31r_l13.png): it is the omitted ا of the first عادوا, read in that place (in the alignment it is placed inside l.13).", "Lam-alif loops are letters, not ligatures: the single loop is م (6 times), the joined pair is ل (5 times, لله twice). ف and ق are told apart by dots (hollow cross with or without four dots).", "Counts by eye: 31r l.11 10, l.12 10, l.13 8 + l.14 1; 31v l.1 11, l.2 9, l.3 7 = 56 (record 59). 12 dividers for the 12 word ends inside the text."]

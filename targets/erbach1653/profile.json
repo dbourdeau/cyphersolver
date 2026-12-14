@@ -272,6 +272,12 @@
    "kind": "verification",
    "what": "Gap lines for letter 004 restated from what the files show. The [X] places are the transcription's mark for an ink blot or deliberate deletion on the film: blocker illegible. The five letters with no pair in ct_004.txt (the pairs run on with no gap, divider or [X]; the reading marks them as the writer's omissions, not re-checked on the film for this purpose) and the [..] before 'itum' (it follows the writer's divider directly, so nothing is missing in the transcription) are no longer listed as open pieces with a blocker; they still count as holes in the read share. The earlier needs-physical-access line is withdrawn.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "control",
+   "what": "Key replay added (replay.py, docs/_replay.py): key.txt applied with decode.py's rule to ct_003.txt, ct_004.txt and ct_006.txt, against reading_004.md and reading_003_006.md, each letter as one run; clear text left out on both sides, [X] blots holes, the reading's ⟨x⟩ slip marks taken as marked. Pairs: 589 of 610 give the reading's letter, 19 marked, 2 under blots. Words of the reading in the cipher passages: 70 of 99 the key's output (70.7%), 21 marked, 8 unread. Seven words differed with no mark: two ⟨x⟩ marks beside the slip they meant (consci⟨e⟩n⟨t⟩iam, consi⟨l⟩iis), mutatio⟨n⟩es with the e unmarked, the slip rt for et, and soll, subditorum, befahren carrying a letter no pair gives. Marks widened to con⟨s⟩ci⟨ent⟩iam, cons⟨il⟩iis, mutatio⟨ne⟩s and added as ⟨e⟩t, so[ll], subditoru[m], befa[h]ren, with a note in each reading file; no letter changed. Now every difference is marked (replay: reproduces). The key was rebuilt from this text, so this is a consistency check.",
+   "result": "worked"
   }
  ],
  "outcome": {

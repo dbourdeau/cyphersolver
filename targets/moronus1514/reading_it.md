@@ -1,0 +1,16 @@
+# Reading of HHStA Wien, RK Maximiliana 42-1-9-3, fol. 452r, as Italian sentences (project reading, 8 Dec 2026).
+# Made from contributor_jaeger/decryption.txt (the unedited output of contributor_jaeger/key.tsv) and the
+# contributor's reading contributor_jaeger/reading-it.txt; only the marks differ from his file.
+# Spelling as in the cipher; abbreviations of the slip kept (N. S. = Nostro Signore, S. S.ta = Sua Santita,
+# Ces. M.ta = Cesarea Maesta, S. M.ta = Sua Maesta). Word division, capitals and punctuation supplied.
+# Null words and the struck-through code word "mag" (l. 11) are left out.
+# Marks:
+#   <..>     letters or words lost in the cipher at the torn edge or in the stain, given by the clear-text slip
+#            fol. 451 (42-1-9-2), the plain text of this same message written beside it: a hole (the cipher sign is
+#            lost; the project counts supplied words as holes, decision of 8 Dec 2026).
+#   [x]      a letter whose sign occurs once and was valued from the sense only (zp° = n in nostre): a hole.
+#   [?word]  value from sense only, lost on the slip as well: a hole.
+# Cipher words: 127; holes 11 (7 slip-supplied words, [n]ostre, [?denari], [?quel]li, [?Regio]); read 116 of 127 (91.3%).
+# (Counting the slip-supplied words as read would give 123 of 127, 96.9%.)
+
+Intendemo N. S. tractare de franchirse Modena et Regio con lassare ad la Ces. M.ta Parma et Piasenza, et con alchune conditione tra loro. Se cosi e, ni pare gli dicate in nome [n]ostre che S. S.ta ne uoglia hauere per ricomandati, et pensi quanto sia meglio per la sede apostolica et per li particulari de S. S.ta che noi habiamo esse Ci<tta> cha che altro cha noi le habia, sapendo che et noi et il stato siamo et sempre sarem<o> a sua dispositione. Et ni pare gli of<fe>riati qualche adiuto de [?denari] in term<ini> honesti per dare ala Ces. M.ta in loco <de> [?quel]li gli daria il Duca de Ferrara per hauere Modena <et> [?Regio] da S. M.ta. Et questa praticha stringetela molto et aduisatene subi<to>.

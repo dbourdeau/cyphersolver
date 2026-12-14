@@ -1,0 +1,21 @@
+# UNITÉ 37r.1
+
+## Record chains_all.json : 37r.1
+- style: "numeral- and letter-like signs: V, 5-loop, open box, spiral (ha), pi, 2-with-stem, double slash, ha-like hook, figure-8, X, shin-like comb, 'sa' ligature, kaf-like sign, sin-like stroke, long bracket, fish-like loop; dividers a dotted stem (three dots over a vertical stroke); some signs serve two letters (V = alif and dal; ha-hook = ba and ya)"
+- red_gloss: true
+- technique_note: "37r l.5: فكتبت عليها من راس القلم لسهولتها وهي = 'so I wrote on it (the letters, i.e. the red gloss over the signs) straight from the head of the pen, because of its ease, and it is'. 36v l.13 before it: فكتبتها وارسلتها الى بين يديه وكتبت تحتها الجواب ('I wrote it and sent it into his presence, and I wrote the answer beneath it')."
+- notes: "Segmenter overcounts (14/17/14/9): it counts the dotted dividers' stems and the final line-end dividers. 36v (image 77) ends with Arabic l.13 'wa-katabtu tahtaha al-jawab' and a catchword at bottom left that reads like 'سر' (does not match the first sign of 37r); images 77 and 78 show the fore-edge on opposite sides. Answered = yes for the signs present (all 49 read by the red gloss and the plaintext); but the cipher covers only the last 11 words of the 19-word plaintext, so its start may be lost."
+- fit_check: "fits exactly on the enciphered part: 49 signs by eye = 49 letters, 11 dividers (each word closed by a dotted stem, incl. line ends) = 11 words; the red gloss gives one letter per sign. The first 24 letters of the plaintext (قد قيل للعبد ان سيده في صدر هذا, 8 words) have no signs on f. 37r: either the start of the cipher stood on a lost leaf between 36v and 37r, or the compiler copied only the end. Page-pass draft 'فطلبه' is 'قد طلبه' on the master, 'لعشيه' is 'العشيه'."
+- answered: "yes"
+- plaintext.text: "قد قيل للعبد ان سيده في صدر هذا النهار قد طلبه / فاقبل العبد نحوكم عجلا فلم يجدكم فقبل العشيه"
+
+## Ligne keys_eye/REPORT.md
+| 37r.1 | 49 | 49 | 49 | 17 | 6 | 90.7% / 93.0% (43 occ.) | 48/49 (skeleton 49/49) | consistent with two two-letter signs (V = ا/د, hook = ب/ي) as the style note says; فقبل confirmed |
+
+## keys_eye/37r.1.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 49
+- letters: 49
+- measures: {"signs_total": 49, "letters_total": 49, "words": 11, "groups": 11, "aligned_pairs": 49, "surplus_signs": 0, "dropped_letters": 0, "shapes": 17, "singleton_shapes": 6, "singletons": ["S11", "S12", "S16", "S17", "S5", "S7"], "repeated_occurrences": 43, "consistency_letter": 0.907, "consistency_skeleton": 0.93, "letters_with_two_or_more_shapes": {}}
+- verdict: "consistent with a two-letter sign: 49 signs = 49 letters, 11 groups = 11 words; 15 of 17 shapes take one letter; V writes ا (6) and د (3), and the hook ﺞ writes ب (4) and the ي of العشيه (1), both as the record's style note says; letter 90.7%, skeleton 93.0% over repeated shapes because of V. Red gloss 48/49 by letter, 49/49 by skeleton."
+- notes: ["Enciphered part only: النهار قد طلبه فاقبل العبد نحوكم عجلا فلم يجدكم فقبل العشيه (the last 11 of the 19 words of 37r l.6-7). Counts by eye 12, 15, 14, 8 = 49, as the record.", "فقبل (record correction from فقيل) is confirmed by the cipher: its third sign is the ب-hook ﺞ, and the red over it is a bar with one dot below (ب).", "The red over the ي of العشيه is also a bar with one dot below (ب form) over the same hook sign: the glosser wrote the sign's usual value, so this is the one letter-level disagreement (skeleton agrees). The record's gloss list gives ي there and ي for فقبل's ب: both are ب-form in red on the master.", "The red over ⊔ in النهار is a small loop (ں), read ن (the same sign is ن with a clear red ن in نحوكم).", "Look-alike check: the three ق signs (l.1, l.2, l.3) are the same stem-with-left-loop; V for ا and V for د are not distinguishable by eye."]

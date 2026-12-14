@@ -1,0 +1,21 @@
+# UNITÉ 78v.13
+
+## Record chains_all.json : 78v.13
+- style: "boxy signs: H in a box, a box with a middle bar, U, A, H, T, a Y, S-shaped loops, a 6-like loop, a C with a bar; dividers a stroke with three dots above"
+- red_gloss: false
+- technique_note: "78v l.11-12: ومما كتبته له اسبغ الله ظلاله وادعى الشيخ احمد صباعه [?] بعد حله فكسه [?] له مرة ثانية بعد مدة طويلة فحله حلا ثانيا ('and of what I wrote for him, may God extend his shade, ... the shaykh Ahmad Siba'a [?] after solving it; he enciphered it for him a second time after a long while and he solved it a second time'). After the block, 79r l.2: وهو فديم [?] (the second word not certain: قديم/فديم); l.4 introduces the next item: ومن ذلك الذي حله مرتين."
+- notes: "The draft attached 79r l.1-2 to a block from 78v, correctly; the block starts at the foot of 78v (one line). Clean page."
+- fit_check: "fits: 39 signs vs 41 letters; 11 groups vs 10 words. Group by group equal for فبت (3), عينيها (6), ومن (3), عجب (3), اني (3), اقبل (4), اسيافا (6), دمي (3); الثم is written as 1 + 3 (a lone first sign, then three), and the word before دمي has 4 signs against فاسفكن (6) on the page: the cipher's word is shorter (e.g. تسفك / فسفك), which accounts for the whole difference."
+- answered: "yes"
+- plaintext.text: "فبت الثم عينيها ومن عجب اني اقبل اسيافا سفكن دمي"
+
+## Ligne keys_eye/REPORT.md
+| 78v.13 | 39 | 39 | 39 | 17 | 8 | 96.8% / 96.8% (31 occ.) | n/a | partly consistent: the squared H with a closed foot is read ث in الثم and ل in اقبل; an additional stacked box also takes ل. |
+
+## keys_eye/78v.13.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 39
+- letters: 39
+- measures: {"signs_total": 39, "letters_total": 39, "aligned_pairs": 39, "shapes": 17, "singleton_shapes": 8, "repeated_occurrences": 31, "consistency_letter": 0.967741935483871, "consistency_skeleton": 0.967741935483871, "letters_with_two_or_more_shapes": {"ل": ["S5", "S6"]}}
+- verdict: "partly consistent: the squared H with a closed foot is read ث in الثم and ل in اقبل; an additional stacked box also takes ل."
+- notes: "The two signs after the final divider of 78v l.13 are a small bracket and the U-shape, read وم. The left-cell box opening 79r l.1 gives the final ن of ومن. Alif of الثم is a T with paper loss. The last group on 79r l.2 ends before the dotted divider and the clear وهو قديم. The squared signs are distinguished by which sides close, where the crossbar falls and whether legs protrude; the line-1 I-bar for ق has a central stroke."

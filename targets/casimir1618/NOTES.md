@@ -1,6 +1,6 @@
 # Ernst Casimir's cipher keys, KHA A23-311 (1590s-1627)
 
-Status: in progress (keys inventoried; the 1594 cipher letter attempted, open: its key is not in the folder)
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked) (keys inventoried; the 1594 cipher letter attempted, open: its key is not in the folder)
 
 ## Source
 
@@ -31,7 +31,10 @@ substitution solve against Dutch (`lang` nl model), or a search of the other alp
 
 No ciphertext on DECODE or in the catalogue names Ernst Casimir, Willem Lodewijk or Frederik Hendrik. Candidates to
 test the numeric keys against: Riksarkivet R4284 (Camerarius 1628), R4306 (1632), R4333-R4337 (Rusdorff 1628).
-Not yet done.
+Done 25 Oct 2026: the eight numeric keys (023, 046, 051, 057, 059, 068, 071, 084) were transcribed to `key_*.tsv` and
+tested on R4284 and R4306 (`../riksarkivet1628/test_casimir_keys.log`: -4.6 to -8.6 per char, gibberish); Rusdorff
+R4333-37 use numbers above 100, beyond every A23-311 letter key, so they are ruled out without a full transcription
+(`../riksarkivet1628/NOTES.md`). None fits. These keys are not the key of the 1594 letter, which is in signs.
 
 ## Solve attempts (25 Oct 2026)
 
@@ -101,3 +104,22 @@ originals found. The recipient is unnamed, so his own archive cannot be searched
 
 Blocker for scan 027: needs-physical-access (KHA A22-278 and the geheimschrift files; KHA research request via
 koninklijkeverzamelingen.nl "Onderzoek aanvragen").
+
+## Transcription doubts
+- S01 / S21 (run 2, side by side) - read: two signs; checked: image (`crops/rc_*`), transcription; S01 has a straight stem, S21 a stem bent into a flag. Kept apart.
+- S18 / S23 - read: two signs; checked: image; one open bowl with a hook against two open bowls. Kept apart.
+- S10 / S11 - read: two signs; checked: image; looped curl against a closed small 8. Kept apart.
+- S24 -> S05, S33 -> S10 (moderate confidence), S31 -> S32 - checked: image; merged in `cipher_027_v2.txt` (`recheck_027.md`).
+- S30 - checked: image; not a sign (top stroke of the S21 before it), deleted.
+- No decode exists to check any of these against, so each stays a transcription judgement.
+
+## Remaining gaps
+- scan 027, all cipher runs (259 signs) - blocker: no-key-material; no key in A23-311 fits (sheets 003, 016, 028, 029 and the 1590s alphabets 012, 017, 030, 031, 040 tried) and ciphertext-only solves in Dutch, French and German do not read; the key or a clear copy may be in KHA A22-278 (1594 outgoing letters) or the A22 geheimschrift files (A22-51, -191, -195), none scanned (needs-physical-access), or in Tresoar 323 inv. 5592.52, the list explaining the cipher Willem Lodewijk and the Gedeputeerde Staten of Friesland used, c. 1593 (catalogue 2713, vetted 14 Nov 2026: not digitised, scan count 0).
+
+## Escalation
+- [x] siblings: every sheet of A23-311 inventoried (`inventory.md`); the 028 key shares the word signs; KHA A22 searched through the catalogue API (`kha_a22_hits.json`): the only scanned 1594 item, A22-19-79, is another letter.
+- [x] clear-pages: no clear copy or interlinear decipherment on scan 027 or elsewhere in the folder.
+- [x] known-keys: 028 applied straight (-6.0 per char); 003, 016, 029 compared; 012, 017, 030, 031, 040 mapped and tested (-4.6 to -6.5 as matched); the eight numeric keys are for other letters.
+- [x] print: no reading of this letter is known; not on DECODE, not in the catalogue before this folder.
+- [x] key-rebuild: free anneals (nl-1600 -2.29, fr-1600-letters -2.31, de-modern -2.77) and 777 crib placements (best -3.13): nothing readable.
+- [n/a] retry: no key or partial key exists to rerun the runs with.

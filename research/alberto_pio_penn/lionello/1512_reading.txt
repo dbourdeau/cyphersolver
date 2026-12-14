@@ -1,0 +1,87 @@
+# ROUND 8 VERSION (v5), 6 Dec 2026, main agent (AI); not checked by a person. Same reading as reader2 (round 7) below,
+# with the class of five words changed by the third blind look at the disputed r signs (key r7 unchanged; strict decode
+# p1512/strict_decode_1512_r8.txt): terre (227.04), avisarebeno (228.02), pensa (228.08), pensi (228.28) become class A
+# (their r sign is now settled small = e, so the strict decode gives the word); hauess (227.12) becomes class C (its r
+# sign is now unsettled: "hau?ss"). Other words with a re-called sign keep their class (see NOTES_lionello_r8.md).
+# Counts: A 460, B 1, C 224, unread 129 (round 7: 457, 1, 227, 129). Notes after || are reader2's round-7 notes.
+#
+# Lionello Pio to Alberto Pio, "penultimo di dicembre 1512" (Penn Ms. Coll. 637 pp. 227-229)
+# Second reader (reader2), 6 Dec 2026. Worked only from strict_decode_1512_r7.txt and KEY_r7.json.
+#
+# Marks:  plain word = class A (strict decode gives it; period spelling only)
+#         {word}     = class B (fixed group)
+#         [word?:t]  = class C, with t = kind of freedom:
+#                      v  = a sign value changed (dropped second value or departure from key; V read r/e, s read e, k read i ...)
+#                      g  = a guess at a '?' sign
+#                      ab = abbreviation or an omitted letter supplied (S.V., per, quando, processo ...)
+#                      sp = only a word split or join, letters unchanged
+#                      (several codes = several freedoms)
+#         [...]      = unread; a possible reading, if any, is in the note only and is NOT counted as read
+#         A-forms kept verbatim but of unsure meaning are followed by (*)
+# Each line:  id | reading || notes
+
+p227.01 | La [S.V.?:ab] mi [...] che la non po [credere?:v] quollo ha || #wadws = scuico: context wants "scrive", needs 3 changes, left unread. credere: s->e, V->e.
+p227.02 | [deposto?:v,ab] questo [sagurato?:g] nel suo [esamino?:g] [allegando?:sp] no li [...] [...] || deposto: V->e, ## read st (weak). sagurato = sciagurato, %->g. "p?mr re umrr" unread.
+p227.03 | simil chel duca di [...] [...] alchuno [mal?:g] [...] in || qVkk%ak%c (9 signs) perhaps begins "Ferrar-", not forced. 3H%##c "?n?sse" unread. GpayGs unread.
+p227.04 | [Carpi?:g] per [esser?:v] le terre vicine in man di [...] et [...] [...] [...] || Carpi: two ? signs. esser: s->e, V->e. "n?o s", "uc?sar em e??h" unread (accusar? not forced).
+p227.05 | li nominato [nel?:v] [processo?:ab] no li pareno di [...] animo cho pres [...] || nel: V->e. "t?sso" (tosso/tutto?) unread. V##sks "mssoro" unread (essoro?).
+p227.06 | [machinare?:sp] contra [V.S.?:ab] in [vero?:v] anchio sono [...] et son del [parer?:v] || machinare: "ma chinare" joined. "in umre": V->e gives "uere"; vero needs another change (weak). ###s unread. parer: a->e departure.
+p227.07 | epsa che [almanco?:v] de Misere Ianne [...] et [Michele?:v] Angelo || almanche->almanco departure (weak). "bartssa" (Bart-?) unread name. Michele: k->l departure.
+p227.08 | non potrei [mai?:g] [...] de [Misere?:v,g] [Hectore?:v] no dico [cussi?:ab] [...] || mai: %->a. "pnoar" unread (provar?). VdpVk = Mi?mr, Misere needs p->s and V->e (weak). Hectore: "hcutore", 2 changes, supported by p228.19 "hnctore". "tnndolo" unread (tenendolo?).
+p227.09 | io homo di pesima sort et [nemico?:v] [grande?:sp] di [V.S.?:ab] ilquale [...] || nemico: V->e. "?o s ss?d" unread.
+p227.10 | do maturo el [...] [...] li [...] li occhii et no li lasse con || "do maturo" (*) meaning unclear. "prio ?" unread, "aecrbael?" unread.
+p227.11 | [...] tutto quollo [...] per questo se po [dubitare?:g] di [qualche?:g] cosa || "sn??are" unread. "doumrec" unread (dovere?). dubitare: two ? signs.
+p227.12 | et anche el duca [hauess?:g] [consentito?:v] per [ruinare?:v] in tutto [Carpi?:v] e [...] || consentito: k->i (dropped value). ruinare: V dropped/read as e ("ruinaere"). Carpi: t->i departure (strong context). ACII unread.
+p227.13 | [no lo?:sp] godendo [lui?:g] che anche la [S.V.?:ab] no lo [potesse?:ab] godere [como?:g] quollo || potesse: "potss", vowels supplied.
+p227.14 | che credo [pensa?:g] piu alli damni di [V.S.?:ab] che del [...] altra [persona?:ab,sp] || "alchunme" unread. persona runs into p227.15 "sona".
+p227.15 | et [tengo?:v] per [...] che no porta a [persona?:ab] del mondo [tanto?:g] odio [...] || tengo: w->e departure (decode TCNGO). "?mro" unread (fermo/certo?). "mnto" unread.
+p227.16 | [a lei?:sp] siche questo me [fa?:g] [...] anche in [qualche?:g,ab] [dubio?:v] et [tanto?:g] piu || "se?re" unread (sperare/servire?). dubio: d->u departure.
+p227.17 | che [novamente?:v] questui [...] tutto [el?:v] [processo?:ab] [excepto?:g] che ha negato || novamente: V->e. "aussre?" unread. el: V->e.
+p227.18 | Misere Rainaldo non [essere?:ab] [mai?:g] interuenuto a quollo [...] [benche?:ab] una || "trcu?tso" unread.
+p227.19 | [volta?:g] [havia?:v] negato tutto quollo [havea?:g,v] dicto [prima?:g] et [sempre?:ab] dar || haudia: t->? (extra d), weak. h?u?ma: weak. sempre: p supplied.
+p227.20 | poi e [...] et [essa?:ab] de [volere?:g] [essare?:ab] al [parangone?:v] cum tutto et [questo?:g] || "ss??lo" unread. parangone: m->n departure (decode "parahgone"). essare = essere (Emilian).
+p227.21 | [...] [...] [...] et [...] la [S.V.?:ab] [...] che no [...] [...] || "dianna d? g?atr?" unread (a name?). "pr?h?" unread. "diae", "sedoua ricerua" unread.
+p227.22 | [...] il [cardinale?:v] [ne lo?:sp] [...] ciepo(*) gli dico che no saio che lo [...] || "rene" (end of a word from p227.21) unread. cardinale: extra n dropped. "a?u" unread (avu?). ciepo: word or name not identified.
+p227.23 | ciepo(*) sia stato [...] il [...] [...] [perche?:ab] [...] [quelli?:g] [cavalli?:g,v] || "ricmr?m?to" unread (ricercato? weak). "caur s?" unread. "QN" here unread. cavalli: decode "ca?uali", weak but recurs at p228.07 with "ducento".
+p227.24 | [...] [...] in [modenese?:v] li [...] di [V.S.?:ab] li [scripsoro?:g,ab] [...] || modenese: V->e. "iagnti" unread (agenti? weak). scripsoro: "scr?psoro".
+p227.25 | [...] et [ricercandolo?:v] [...] [...] et [...] gli [rispose?:g,ab] || ricercandolo: V->e. "selr??u?", "dsss", "s s r" unread. rispose weak.
+p227.26 | [molto?:v] [gratamente?:v] [offerendo?:g,ab] sie et [pregandolo?:v] li uolessore [avisare?:v] || molto: t->l departure. gratamente: V->e. offerendo: "o??orndo". pregandolo: "preganndolre", weak. avisare: V->a departure.
+p227.27 | tutto quello [...] [...] [fu?:g] [ricercato?:g,v] [benche?:ab] huno e [...] || "acuam?smu?", "pr?umsso" unread.
+p227.28 | [venuto?:v] et [cosi?:v] [V.S.?:ab] no ha [havuta?:g] [...] et [si?:g] [lhauara?:v] [...] [...] || venuto: s->e. cosi: k->i. lhauara: "lhauara" (l'avara?) unread meaning; consin r ta unread.
+p227.29 | la [mia?:v] [lettera?:ab] gli [scripsi?:g,v] no [...] altro che la [...] || mia: b->i (dropped value). lettera: "lra". "ucra" unread (cura?). "adu?sg?a" unread.
+p228.01 | [che?:g] [si?:g] li [mannava?:v] il [processo?:ab] et che [el?:g] [provisione?:g] sa [haveano?:g] [...] || mannava: m->v departure (decode "mannaha"). g?ms?? unread.
+p228.02 | Misere [Michele?:g] et il [...] la avisarebeno no [sapendo?:sp,ab] [...] quello || "sactore" unread (fattore?). avisarebeno: V->e. "bo" unread.
+p228.03 | uolessoro sare [essendo?:ab] loro a [Carpi?:g] et io qui doue no mi sono [mai mosso?:sp] ||
+p228.04 | [...] no sia [stato?:g] [...] [...] [...] [...] annar la et [anche?:g] [per?:ab] non || "paendoe" unread. "noc?ss?" unread (necessario?). "rpo ?l mpo" unread.
+p228.05 | li [accrescere?:g] [...] dala [quale?:g] mi guardo [quanto?:ab] io posso [si?:g] [...] che || "ssc" unread. "pnndo" unread.
+p228.06 | [la?:g] [S.V.?:ab] ne ha [...] la [...] in altri loci che questa [de?:g] [...] [...] li [...] || "tanme", "e?", "qu?a s", "?bc" unread.
+p228.07 | [...] et [perche?:ab] la dice non si [debbe?:ab] [tenere?:ab] [per?:ab] ducento [cavalli?:g,v] la || "rsmramare" unread. tenere: "tere".
+p228.08 | pensa bene [quando?:ab] [si?:g] [fosse?:g,ab] [soccorso?:ab] dentro la [terra?:v] ma [havendo?:v] il suspecto || pensa: V->e. soccorso: "succuro", weak. terra: "trrua", weak. havendo: "hauando", a->e departure.
+p228.09 | [dentro?:g] [...] [fora?:g] no scio como la se [debbe?:ab] [defendere?:g,v] cum octo [...] [...] [...] || "erdi" unread. defendere: "do?sndre", s->e. "on dau?e balisre" unread (balestre?).
+p228.10 | [...] [...] no [si?:g] [doverebbe?:ab] [fidare?:g] a [simple?:g] [...] [...] [per essere?:sp,g] tutti [...] || "ri diqu?al?" unread. "?m prsa" unread. "pcren" unread.
+p228.11 | [...] delli nominati io [per me?:ab,sp] no ho [venuto?:v] cosa alchuna et lo [dimostra?:g,ab] || "ei" (end of word) unread. venuto: V->n; perhaps "veduto", weak.
+p228.12 | a no [essermi?:ab] mai [partito?:v] di qui di cassa [mia?:g] [chio?:g] posso [dire?:v] essere || partito: b->i. dire: "diue", departure.
+p228.13 | ala canpagna [...] e che [tenea?:v] le spie [fora?:g] [per?:ab] potere [annare?:g] || "uroe" unread. tenea: V->e.
+p228.14 | a [...] [quando?:ab] [fosse?:g,ab] stato [bisogno?:ab] et {perche} la [S.V.?:ab] me [...] anchor [che se?:sp] || "ca?upi" unread (Carpi? weak). "diuee" unread (dice?). wM# = ches, runs into p228.15.
+p228.15 | [facia?:g] [metere?:v,g] le mane adosso alli [accusati?:g] stanno [...] [questui?:v,g] [...] || "?orto" unread (forte?). "re" + "mt?endo" unread.
+p228.16 | [...] [...] cosa a e [essendo?:ab] in facto de questo [ringratio?:g] [V.S.?:ab] et [gli?:g] || "mt?endo" unread. "lea" unread.
+p228.17 | [rispondo?:g] che anchor che questui stia [...] et [voglia?:v] stare al parangon || "?orto" unread. voglia: "uoglria", extra r.
+p228.18 | [io no?:sp] posso [credere?:ab] [como?:g] di sopra gli ho dicto male del alchuni [nominati?:v] || nominati: "nominutr", u->a, r->i.
+p228.19 | [excepto?:g,v] [di?:g] Misere [Hectore?:v] [il quale?:v,sp] [essendo?:v] prete no [ardiria?:g,v] mai de retinerlo || all "V/H/m" vowel slips as noted in decode. ardiria: "ardi?er", weak.
+p228.20 | cosa [quando?:ab] pur [V.S.?:ab] [volesse?:g,ab] se [facesse?:g,ab] [oltra?:v] la licentia che [gli voria?:sp] || oltra: "oltsa", s->r departure.
+p228.21 | del [...] le [...] [credere?:ab] se [qualchuno?:g] [fosse?:g,ab] [...] [...] et [...] [...] [...] || "para", "da?", "?m praato", "ma lr? dll?" unread.
+p228.22 | [nominati?:v,g] hauendo il [parentato?:sp] grande che tutto se [...] arme et || "mt?re?noin" unread (metereno in? weak).
+p228.23 | [potrebeno?:g] [fare?:g,v] [qualche?:g] cosa che [tornarebbe?:v] in damno a [V.S.?:ab] et [...] [...] || tornarebbe: "tornarpbe", p->e. "d mllialtrp" unread (de molti altri?).
+p228.24 | [...] essendo [guardata?:sp] la [terra?:ab] [...] quello la [...] [...] || "assu?i?no", "altra?ot?di", "uoree s" unread.
+p228.25 | [facesse?:g,ab] uolendo che li [...] che la piu parto(*) [serebeno?:g] in [favore?:g] loro la || "nrri" unread. parto = parte?
+p228.26 | guardassoro siche [per me?:ab,sp] no la saprebe como [...] la sera contenta [per?:ab] || "??re" unread (fare?).
+p228.27 | [...] satisfactione [dare?:v] questa cura ad altri che [a me?:sp] no uolendo gia || "eia" unread.
+p228.28 | [per?:ab] questo che la pensi chio sia [per?:ab] manchare di quello chio posso et [adesso?:v] ||
+p228.29 | et [per?:ab] [...] in tutti li [...] che sono [necessarii?:v] et [periculosi?:ab] de [V.S.?:ab] [...] || "seero" unread. "cgsi" unread (casi? needs g->a). "ess / iosro" unread.
+p228.30 | [...] in questi paesi et chio sia [...] [...] da chi [...] [...] io [...] || "iosro", "riuerc ato", "?amra prle?", "seroclsi" unread.
+p228.31 | [obediente?:v] como [se lei?:v,sp] [me?:ab] [comandasse?:ab] de bocha et [seria?:v] obediro no potro [havere?:g] || "selio m" weak. comandasse: "comannass".
+p228.32 | [carico?:v] ne da [V.S.?:ab] ne da [altri?:g] il [...] no po [fare?:g] altro [...] [...] || "carrpco" weak. "roumre" unread (romore?). "e?cm?no alps" unread.
+p229.01 | a questui [per?:ab] essere ito dreto a mons di gursa mannato da Misere [Michele?:ab,sp] || "mons di gursa": decode exact = Monsignore di Gurk. Michele: "miche" + "le"? the next line starts "PR".
+p229.02 | [per?:ab] quelle doe coso [V.S.?:ab] gli [ha?:v] scripto [perfin?:ab] qui si e [...] non essere [ritrovato?:g,v,sp] || "ndicto" unread. ritrovato: "r? / frouato", G->t.
+p229.03 | cosa alchuna in questui [...] [qualchuno?:g] [...] [...] in [...] || "ac?o", "uos mt?a", "?ug?" unread.
+p229.04 | [ritornato?:g] [che?:g] seia il [...] se [fara?:g] [examinare di?:g,sp] nouo || "roumr" unread (romore?).

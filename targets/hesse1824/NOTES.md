@@ -81,6 +81,19 @@ All 169 signs have a value; every one of the 38 words reads. Of the signs, 158 d
 one-sign correction of a copy slip (93.5% as written, 100% with the slips corrected). Grades: the whole text
 H except "Lisching" (C: reads cleanly, person not identified) and the heading's addressee (not read).
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py hesse1824` apply decrypt.py's table (key bcdefg, shifts +2..+7, no wrap) to
+`ct.txt` as written, without the SLIPS corrections, and compare it with the line-by-line reading in `reading.txt`,
+where {x} marks a letter corrected from a copy slip. The one thing taken from SLIPS is the key phase: the sign left out
+in `zss_kkw` takes a key letter and gives nothing. A unit is a sign under its key letter. Result: 158 of 169 signs give
+the reading's letter (the count above), 10 differ with a mark, and one (`d` under key d in `ntldkt`) falls before the
+start of the table and has no value. 26 of 35 words are the table's output and 9 differ, all marked. Three marks sat on
+the wrong letter and were moved, with no letter changed: *wo{n}icht* to *won{i}cht* (the third sign gives n as written;
+the omitted sign is the i), *fra{g}en* to *fr{ag}en* (the transposed pair gives *frh?en*), *die{s}{e}s* to *di{e}{s}es*
+(as written *diooes*). The same three were moved in the line-by-line block of the page. `HCP513_reading.md`, the
+sentence version, carries no marks and points to reading.txt for them.
+
 ## Remaining gaps
 
 None in the cipher. The heading's addressee ("A?ud", in clear, Kurrent) is not read with confidence, and the

@@ -1,0 +1,84 @@
+# CLE CHARISIUS v3 — Brice Dudout with Claude, 03/12/2026 (agent 🔓 Opus 5.5). Figée AVANT toute ouverture du contenu de R3.
+# Base : v2 (EXISTING-BASED, gloses d'époque des pages de construction 261383 v200g v223d v224d v238d v240d v242g v246d v251g v251d).
+# Ajouts/changements du 03/12 selon la consigne de Brice (« les lectures proposées par Fable s'intègrent directement, sans planche ») :
+#   source « Fable non relu » = run Fable 5.2 images 02/12 (RESULTAT-fable-images-0212.md, CODES-PROPOSES.tsv) ou 1er passage
+#   (RESULTAT-fable-avance-0212.md) ; ces lectures portent sur des gloses d'époque (construction ou R1 grillée, permis pour construire).
+#   source « glose v2 » = inchangé depuis v2. Source « famille » : AUCUN ajout (voir DECISIONS-v3.md : nomenclateurs discordants).
+# MODÈLE (inchangé, règles d'indicateurs de Fable confirmées et rendues explicites) : 24 lettres (i=j, u=v), séries
+#   A : a=5…z=28 ; B : a=4…z=27 ; C : a=3…z=26, le a de C s'écrit 34 (34 = a + passage en C, même en milieu de mot).
+#   Indicateurs purs (sans lettre) : 1,2,3 → A ; 35-38 → B ; 30-33, 39 → C. La série PERSISTE sur les mots suivants et passe
+#   la fin de ligne (Fable : 38.7.8.24.12.22.22.8 = « de witte », C-v238d-b01) jusqu'au prochain indicateur. Série de départ : A.
+# Format : serie / indic / special / code<TAB>nombre<TAB>gloses séparées par |<TAB>source
+serie	A	5
+serie	B	4
+serie	C	3
+indic	1	A
+indic	2	A
+indic	3	A
+indic	35	B
+indic	36	B
+indic	37	B
+indic	38	B
+indic	30	C
+indic	31	C
+indic	32	C
+indic	33	C
+indic	39	C
+special	34	a	C
+code	57	amsterdam	Fable non relu (sûr ; C-v251g, R1-v247g)
+code	62	acceptere	Fable non relu (probable ; glose R1-v250d)
+code	91	accorde|accordere	glose v2 + variante Fable
+code	92	accorderet	glose v2
+code	99	affection	Fable non relu (probable ; glose R1-v250d)
+code	102	af|aff	glose v2
+code	126	armee	glose v2
+code	136	assistence	glose v2
+code	137	assistere	glose v2
+code	138	at	glose v2
+code	339	commissarier	glose v2
+code	343	communicere	glose v2
+code	358	continuere	Fable non relu (probable ; C-v242g-b04b, C-v251g-b03a) — NOUVEAU
+code	366	contribuere	glose v2
+code	381	korrespondence|correspondence	glose v2
+code	403	danske	glose v2
+code	422	dage	Fable non relu (probable ; C-v246d-b03b) — NOUVEAU
+code	429	de	glose v2
+code	430	den|dend	Fable non relu (probable ; C-v246d-b04b, R1-v250d)
+code	431	det|at	glose v2
+code	432	denne|dens	glose v2 (construction C-v242g ×2) ; 464 écarté, voir DECISIONS-v3.md
+code	438	deputerede	Fable non relu (probable ; glose R1-v247g)
+code	492	engelland|engeland	glose v2
+code	494	engelske	glose v2
+code	497	engeland	glose v2
+code	567	frankrig|franckrig	glose v2
+code	569	franske|franzoske	glose v2 + variante Fable
+code	574	fyen	glose v2
+code	747	holland	glose v2 ; « 547 » de R1 = 747 mal relu (Fable), aucune entrée 547
+code	774	haag|haagske	glose v2
+code	775	hand|han	Fable non relu (sûr ; remplace « land » de v2 ; = glose R1 « Hand »)
+code	776	hans	glose v2
+code	777	hannem	Fable non relu (remplace « sammen » de v2 ; conflit de lecteurs déclaré)
+code	798	her	Fable non relu (probable ; remplace « der|de » de v2)
+code	799	herfra|herfraa	Fable non relu (probable ; remplace « sverrig » de v2, 1583 = sverrig)
+code	803	herr|herre	glose v2
+code	812	jeg	glose v2
+code	872	jeg	glose v2
+code	888	ingen	glose v2
+code	902	interesseret|interessere	glose v2 + variante Fable
+code	907	keiser|keiserlige	glose v2
+code	947	kiobenhaffn	glose v2
+code	977	kongen|konge	glose v2
+code	1126	majestet|majestetis	glose v2
+code	1137	med	Fable non relu (probable ; C-v246d, C-v251d, R1-v250d)
+code	1150	mig	Fable non relu (probable ; C-v251g-b05b, C-v251d-b02a) — NOUVEAU
+code	1151	min	glose v2
+code	1155	ministre|minister	glose v2 + variante Fable
+code	1156	ministros|ministres|ministers	glose v2 + variante Fable
+code	1236	om	glose v2
+code	1250	ordre	Fable non relu (probable ; C-v251d-b03a) — NOUVEAU
+code	1354	proviant	glose v2
+code	1454	regiering	glose v2
+code	1474	resident	glose v2
+code	1583	sverrig|sverig	glose v2
+code	1788	tractat|tractater	Fable non relu (probable ; glose R1-v247g)
+code	1827	forsikre	glose v2 (Fable : à vérifier, conservé tel quel)

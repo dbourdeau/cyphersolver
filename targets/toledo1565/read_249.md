@@ -50,7 +50,9 @@ y la Christiandad ha menester. de Micina a 16. de Jullio. 1565.
 
 ## Decipherment in context
 
-Deciphered words in italics; editorial word division and punctuation.
+Deciphered words in italics; editorial word division and punctuation. [x] inside an italic word (added 1 Dec
+2026, from the key replay, docs/_replay.py) marks a letter the reading gives where the figures give another or none
+(*tie[m]po* for the figures' *tienpo*, *[(H)]elas* for *elas*). No letter of the reading was changed.
 
 > S. C. R. M.
 >
@@ -58,8 +60,8 @@ Deciphered words in italics; editorial word division and punctuation.
 > para que pueda ver muy particularmente todo lo que scrive, que es harto más apretado de lo que yo pensé,
 > sabiéndole *entrado el socorro*. Este que ha traído estas últimas cartas dize que oyó salva de artillería de las
 > galeras del Armada, y devía de ser *la llegada de los* navíos que comparescieron a *Cabo Bono*, que creo cierto
-> son los de *Argel*. Y si huviera embiado *las galeras con la gente a la Goleta*, huviera llegado *a mal tiempo*.
-> *(H)elas* detenido hasta agora esperando *respuesta del Maestre*, porque si me scriviera que havía *forma de ponelle
+> son los de *Argel*. Y si huviera embiado *las galeras con la gente a la Goleta*, huviera llegado *a mal tie[m]po*.
+> *[(H)]elas* detenido hasta agora esperando *respuesta del Maestre*, porque si me scriviera que havía *forma de ponelle
 > más gente por* tierra, no quedara por *falta* dellas; pero él *pide más de la* que yo *agora le puedo* dar, y ansí
 > *partirán* las galeras *mañana*. N. S. guarde la vida de V. M. por tan largos años como sus criados desseamos y la
 > Christiandad ha menester. De Micina, a 16 de julio 1565.

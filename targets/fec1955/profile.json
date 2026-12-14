@@ -1,0 +1,137 @@
+{
+ "schema_version": 1,
+ "target": "fec1955",
+ "title": "Free Europe Committee telex NYC-128, New York to Munich, 27 July 1955: coded control balances (Blinken OSA, HU OSA 298-1-2, record 45952; catalogue 7130)",
+ "documents": [
+  {
+   "id": "NYC-128",
+   "read": "not read",
+   "shelfmark": "Blinken OSA Archivum, HU OSA 298-1-2, NYC-128, record 45952, frame 92/92_0456_01",
+   "date": "27 July 1955",
+   "year": 1955,
+   "country": "United States",
+   "route": "New York -> Munich",
+   "places": {
+    "from": "New York",
+    "to": "Munich"
+   },
+   "language": "English",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ],
+    "source": "Two of the amounts ($145.83, $170.22) are given in clear in Koller's reply MUN-196 (record 41425), per the contributor."
+   },
+   "length": {
+    "tokens": 87,
+    "unit": "code groups",
+    "measured": true,
+    "file": "reading.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Blinken OSA IIIF scan; two blind AI readers (Viktor Kvant's agents); not checked against the scan here (host refused)",
+    "image_quality": "unknown"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "homophonic"
+  ],
+  "summary": "Digit code: three code words per digit (one seen for 6), PEREZ for cents, unit words for $, hundred, thousand, 00,000, million.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 29,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Sibling telexes of 1955 carry pen decodings of their amounts; NYC-128 itself has none (contributor).",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Viktor Kvant ran AI agents that transcribed the telex and its siblings, built the digit table and ran a pre-registered held-out test; the round-33 review (an AI model) checked the replay, the arithmetic and the holdout record.",
+  "models": [
+   "unknown (Viktor Kvant's AI agents)",
+   "Claude Opus 5.5 (review)"
+  ],
+  "first_date": "2026-12-10",
+  "last_date": "2026-12-10"
+ },
+ "solution": [
+  {
+   "date": "2026-12-10",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Viktor Kvant: digit table built from pen decodings on nine sibling telexes, a coded five-term sum (MUN-153) and two clear amounts in MUN-196.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Viktor Kvant: pre-registered held-out test on MUN-10 and MUN-5 (11 groups): 1.000, best control 0.545, validated (RFC 3161).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Round-33 review: replay 87/87, identities A-B=C and CF_MU-CF_NY=DIFF true; 7 values fixed only by arithmetic on NYC-128 and MUN-146; the scans are refused by this session's network proxy, so nothing compared with the archive.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Digit table rebuilt from the pen decodings of sibling telexes in the same series and the clear amounts of the reply MUN-196.",
+  "first_break": true,
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "none"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "kvant",
+    "role": "solution",
+    "note": "digit table from the 1955 sibling telexes and decode of the eleven amounts of NYC-128, with a pre-registered held-out test, with AI agents",
+    "date": "2026-12-10",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1703"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "NYC-128 and its witnesses against the scans",
+    "blocker": "workable",
+    "detail": "Blinken OSA hosts refused by this session's network proxy"
+   }
+  ]
+ }
+}

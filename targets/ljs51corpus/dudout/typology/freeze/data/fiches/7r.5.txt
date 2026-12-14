@@ -1,0 +1,21 @@
+# UNITÉ 7r.5
+
+## Record chains_all.json : 7r.5
+- style: "geometric simple signs: hearts/'ص' hooks, bars, 'م'-like combs, triangles, crossed signs; dotted-alif dividers; black ink, no red"
+- red_gloss: false
+- technique_note: "7r l.9: 'فحللته وهو' (I solved it, and it is). Nothing on the technique"
+- notes: "The verse as read: 'هو العيش في الدنيا ولابد من هذا يغلب صفوا ويكدر'; last words doubtful."
+- fit_check: "signs > letters: 51 signs vs 38 letters (ratio 1.34, +13); dividers+1 = 12 groups vs 10 words (+2). Hypothesis: the line is only one hemistich or half a bayt (its sense is incomplete: 'life in this world... must be [clear and] troubled'), the rest of the verse not written or on a line I did not find; the word groups are closer to the word count than the letters. Not forced."
+- answered: "partial"
+- plaintext.text: "هو العيش في الدنيا ولابد من هذا يغلب صفوا او يكدر"
+
+## Ligne keys_eye/REPORT.md
+| 7r.5 | 44 | 44 | 44 | 19 | 8 | 97.2% / 100.0% (36 occ.) | n/a | consistent: the whole of l.10 plus a closing مشربا; S5 = ع and غ; قذا for هذا |
+
+## keys_eye/7r.5.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 44
+- letters: 44
+- measures: {"signs_total": 44, "letters_total": 44, "aligned_pairs": 44, "surplus_signs": 0, "dropped_letters": 0, "shapes": 19, "singleton_shapes": 8, "singletons": ["S1", "S13", "S14", "S15", "S16", "S17", "S18", "S20"], "repeated_occurrences": 36, "consistency_letter": 0.972, "consistency_skeleton": 1.0, "shapes_with_two_or_more_letters": {"S5": {"ع": 1, "غ": 1}}, "letters_with_two_or_more_shapes": {"ب": ["S11", "S15"], "ر": ["S17", "S18"]}, "dividers": 13, "groups": 13, "words": 13}
+- verdict: "key consistent: 44 signs = 44 letters of the cipher's text, 13 groups = 13 words (ولابد written as two groups ولا | بد), one letter per shape at skeleton level (S5 = ع in العيش and غ in يغلب); homophones ب (S11, S15), ر (S17, S18); the cipher is the whole line plus a last word مشربا"
+- notes: "Rows 7r l.5-8 on image 0084_0018. Signs per row 12,12,10,10 = 44 (record 13,13,11,14 = 51; the segmenter split the heart+ring and 6-shapes); dividers 3,4,3,3 = 13 (record 11; row 8 ends with a divider). Corrections: (1) the plaintext is the whole of l.10 and fits exactly; the record's 'signs > letters' hypothesis (a missing hemistich) is wrong. (2) The word after من is قذا (S13 S14 S3), not هذا: ه is S1 (in هو) and S13 is a different sign; the page has a dotted ق/ف with tanwin (قذًا 'a mote'), giving 'Such is life in this world: there must be some mote that overcomes its clearness or troubles it'. (3) ولابد is enciphered as two groups ولا | بد. (4) The cipher adds a fifth group after يكدر: S12 S7 S18 S11 S3 = م ش ر ب ا, مشربا, the word written small above مترجما in the next heading (l.11, 'وكتب لي فخر الدين عثمان مشربا مترجما'); it may be a label for the kind of cipher rather than part of the verse. Not in the record's plaintext. (5) The ك of يكدر is a U (S20) added above the π in browner ink, apparently a later insertion; keyed as a sign. Label S19 is not used."

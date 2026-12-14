@@ -1,0 +1,25 @@
+# Local values for the Lear 1807 readings added on 3 Dec 2026 (issue #1138), in the format of
+# beling/round_2026-11-14_lear1807/local_values.tsv. That file is Andrew Beling's and is listed in his beling/SHA256SUMS.txt,
+# so it is not edited; these rows extend it for texts/lear_18071108_reading.txt and texts/lear_18071231_reading.txt only.
+# LOCAL to the Lear 1807 readings: entered in no key file; key v5 (beling/round_2026-11-11/code16_key_v5.tsv) is unchanged.
+# basis 1793 = the clear text of Pinckney to Jefferson, 15 Aug 1793 (PTJ 26:673-675, Founders Online Jefferson 01-26-02-0620) aligned
+#   with its coded groups on NARA M30 roll 2 frames 0135-0136, and the interlinears of frames 0148 (25 Sep 1793), 0178-0179
+#   (25 Nov 1793), 0183 (17 Dec 1793) and 0305; proposed by Willy Nilsson, with OpenAI Codex (issue #1138, 1 Dec 2026); checked
+#   against Founders Online and the NARA images by Andrew Beling (issue #1138, 3 Dec 2026), who quotes the clear words at every
+#   place; the positions checked here against transcription/pinckney_m30.tsv. Not seen by our session (Founders Online bot check).
+#   Decision by Daniel Bourdeau, 3 Dec 2026: Andrew Beling's check accepted as the outside verification.
+# A cut inside a two-group word (1324 494, 1318 1466, 1232 180) is inferred, not written in any source.
+# Also from the 1793 text, not a new value: 894 = only has a second witness on frame 0136 L3 ("ben-ef-it-ing only", 1232 1362 134 894),
+#   besides the pencil of 1808 (P7).
+group	value	basis	where	note
+7	notwithstanding	1793	P1, P6	frame 0135 line 14 g12: "situation, notwithstanding all the deductions"
+1232+180	effect	1793	P2	frame 0136 R5 g14-15: "the full effect of the treaty of peace"; frame 0305 before "upon the court of Spain"; kept as one two-group value
+1232	ef	1793	P2	frame 0136 L3: 1230 1232 1362 134 = ben-ef-it-ing ("materially benefiting"); the cut is inferred
+180	fect	1793	P2, P3	follows from 1232 = ef in "effect"; in P3 "[?af:1477]fect-ed" ("affected"), 1477 = af a conjecture (one occurrence, no gloss)
+1324	ged	1793	P3	frame 0135 line 4 g3-4: 1488 1324 = ur-ged ("I have urged every thing"); the cut 1324 / 494 is inferred
+827	country	1793	P6	194 827 = "this country", frame 0135 lines 10, 15 and 26
+61	occasion	1793	P6	frame 0135 line 17: 616 194 61 = "on this occasion, prudence"
+1318	dre	1793	P6	frame 0148: 1318 1466 under the gloss "drew"; the cut 1318 / 1466 is inferred
+731	count	1793	P6	frames 0178-0179: 616 936 731 1518 = "on account of the algerines"
+264	where	1793	P5	frames 0178 and 0183: 264 1527 = "whereby"
+489	ie(s)	1793 (doubtful)	P5	frame 0136 L12: "their treat-[489] I told him" (treaties); in Lear P5 800 = s follows it ("difficult-[489]-s"), so 489 is "ie" or "ies": the division is not fixed, and the reading keeps [?ie:489]

@@ -63,9 +63,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "No decipherment or clear copy of R9241 known (Forbes ii, CSP Foreign vi, La Ferrière i-ii searched); the key is Tomokiyo's reconstruction from other de Foix letters.",
-   "found": "unknown",
+   "exists": "in print",
+   "where": "Stevenson, Calendar of State Papers, Foreign Series, Elizabeth, vol. VII (1870), p. 16, no. 47: the intercepted copy, 'Passages in cipher, now first deciphered'; an English summary of the deciphered passages (the garden conversation with Throckmorton, the four French hostages), with gaps, no French text, no key, decipherer not named (as reported by Larry Beck, PR #27, 20 Nov 2026; the page was not opened here). A summary, not a text. The earlier searches covered Forbes ii, CSP Foreign vi and La Ferrière i-ii, not CSP Foreign vii. No clear copy known; the key is Tomokiyo's reconstruction from other de Foix letters.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -279,6 +279,12 @@
    "technique": ["other"],
    "what": "Method restored: key obtained by matching Paul de Foix's 1565 cipher (Tomokiyo; Beck's independent key agrees) (read after matching with key from external sources); text not read, class stays not read. The 22-24 Oct reading audit had set the method to not solved because the class was not read; George Lasry (24 Oct 2026) separates the two.",
    "result": "partial"
+  },
+  {
+   "date": "2026-11-20",
+   "kind": "literature search",
+   "what": "Prior art found by Larry Beck (PR #27, 20 Nov 2026; recorded here 1 Dec 2026): Stevenson, CSP Foreign Eliz. vol. VII (1870), p. 16 no. 47, 'Passages in cipher, now first deciphered', an English summary of the deciphered passages with gaps, no French and no key. Found after the Oct 2026 readings and not used for them; the earlier print search had covered vol. VI only. prior_solution set to 'in print'. The summary is not yet compared with passages (1)-(4); the page was not opened here (archive.org unreachable from this session). His June/July 1562 evidence for plain 3 = s and single l recorded in NOTES as his, not checked; the letter's date left unchanged.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -326,6 +332,13 @@
     "who": "tomokiyo",
     "role": "key or decipherment used",
     "note": "reconstruction of Paul de Foix's 1565 cipher (henryiii.htm#Foix0), the key of R9241"
+   },
+   {
+    "who": "beck",
+    "role": "pointer",
+    "note": "found the earlier printed decipherment (Stevenson, CSP Foreign Eliz. vol. VII, 1870, p. 16 no. 47, an English summary of the passages) after the readings of Oct 2026; also June and July 1562 evidence for plain 3 = s and single l (his, not checked here)",
+    "date": "2026-11-20",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/27"
    }
   ],
   "fraction_coherent": 0.0,

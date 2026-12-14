@@ -217,3 +217,15 @@ cipher run in the clear part of f. 406 was first placed near "pour le regard du 
 The contemporary clear copies in Brienne 13 are in effect the decipherment of the time; they were located by Arya
 Sanketbhai Patel through Berger de Xivrey's citations (PR #7). Berger de Xivrey, t. III (1846), was not re-checked
 here. We know of no printed decipherment of ff. 406 and 410; Tomokiyo published the key, not readings of these leaves.
+
+## Blind human shape check of 28 Nov 2026 (issue #1061, Brice Dudout with Claude)
+
+Source: one of five plates, each showing only the framed sign and reference shapes with no reading or gloss and 3 hidden controls (all controls passed on all five plates). The selection rule and what each answer would change were hashed before the thumbnails were made; the answers are kept unedited with their SHA-256 (the hashes are with the contributor, not in the repo). The plates were made by Claude; the shape answers are by Brice Dudout. This only settles what the sign looks like. It is not a validation of a key, and whether to change a reading is the maintainers' decision, so the reading, key and counts below were NOT changed by this entry.
+
+- Transcription `beling/transcription/round2/f410v_cipher.tsv` (Gallica, BnF fr. 16093, f. 410v). Confirmed: l.12 rank 6 and l.16 rank 11 are **a~**; l.29 rank 41, at the binding, is **uy**.
+- Not settled: both '4?' of l.5 (ranks 23 and 37) match none of 4, a~ or +; the struck one may be a deletion stroke.
+- The gain is marginal (3 signs of 6,238). The point is that a human eye can separate a~ from c and 4, and uy from y and yy, on this page. The transcription file was not edited here.
+
+**Decision by Daniel Bourdeau, 1 Dec 2026 (issue #1061): no change.** The three confirmed signs agree with the transcription as it
+stands; the two "4?" of l.5 stay open. Transcription, reading and counts unchanged. Recorded by Claude (AI agent) for Daniel
+Bourdeau.

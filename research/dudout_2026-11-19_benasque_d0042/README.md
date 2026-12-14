@@ -57,9 +57,34 @@ years, which is itself a question.
   sheet, so not a lead"); the lead's `status` carries both failed tests.
 - No target folder, no catalogue entry, no promotion. The D/0042 sheet is a key leaf, not a document with ciphertext,
   so it has no row of its own; the catalogue notes of 2860, 2861 and 2864 carry what was found.
-- A final test on page 2 is possible. The corrected sign identifications are frozen and hashed first, the transcription
+- A final test on page 2 was possible (it was run on 19 Nov 2026 and failed: see below). The corrected sign identifications are frozen and hashed first, the transcription
   is done in two blind passes, and the result is reported whichever way it goes. A pass would validate that corrected
   version, not the 0.812.
+
+## Third test, page 2 (19 Nov 2026, after the merge of PR #801)
+
+Brice Dudout, comment on PR #801 after the merge (19 Nov 2026,
+https://github.com/dbourdeau/cyphersolver/issues/801). [contributor's report, not checked here: no file of this test is
+in the repository.]
+
+- **Key v3**, built from pages 1 and 3 only: the lx form = n, the "LL" form = i, barred epsilon = f; the a/e ambiguity
+  of z+ settled by a fixed character-trigram rule. Frozen by SHA-256 before the strips of page 2 were cut. Beta kept as
+  "y" (it aligns with the conjunction "y" 29 times out of 29 on pages 1 and 3, so the earlier "separator" note was
+  wrong) and 66 as "s"; the separator variant was pre-registered as a secondary measure and gives the same result.
+- **Measure.** Two blind transcription passes, arbitrated blind; 1,046 cipher tokens scored once against the marginal
+  decipherment: letter accuracy **0.756** against 0.370 for the best of 200 shuffled tables. **Failed** at the 0.85
+  bar (the +0.30 margin over the controls is cleared). By the #728 rule, 146 of 262 words certain (55.7%).
+- **Post hoc, not counted.** Most of the loss is put down to the transcription of the gloss (gloss lines in darker ink
+  taken for the letter's own plaintext), most of the rest to the a/e ambiguity. The 1544 letter already uses the
+  sheet's code words with the sheet's meanings ({pam} Flandes, {vim} aca, {vom} alla, {bum} su magestad, {vum} que),
+  while Granvela is spelled out: compatible with the alphabet and the frame of the nomenclator being in use by 1544
+  and D/0042 a later copy or update (the contributor's hypothesis, not a result).
+- **All three cipher pages of D/0004 are now spent**; the contributor stops and does not claim the key. The lead's
+  `status` and `verify` in `research/leads.json` (id 2958) say so.
+
+| test | portion | letter accuracy | best of 200 shuffled | result |
+|---|---|---|---|---|
+| 19 Nov, third | page 2 (1,046 cipher tokens, two blind passes, arbitrated blind), key v3 | 0.756 | 0.370 | **failed** (bar 0.85) |
 
 Asked of the author (issue #779): the two pre-registrations and hashes, the score files and the single-pass
 transcription of the sheet, in a dated folder under `research/`.

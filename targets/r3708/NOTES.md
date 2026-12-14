@@ -89,6 +89,19 @@ Code numbers, from context here and on ff. 62 and 131:
 Who the letter goes to is open: "vous" is someone who took offence at what was written to 24, so a person close to
 Nevers rather than the duke himself.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py r3708` apply decode.py's key (KEY plus the values this letter added, ADDED)
+to `ciphertext.txt` and `ciphertext_f139.txt` and compare it with the letters column of `reading.tsv` and
+`reading_f139.tsv`, one run per cipher run (24 runs: R01-R18 and F01-F06). The signs are polyphonic, so the first
+candidate letter is the value and the others are declared as polyphony; 'S^t' and the code numbers are left out on
+both sides. With the declared polyphony every one of the 332 valued signs gives the reading's letter (294, 88.6%, are
+the first candidate, e.g. 9 = a in *artillerye* but r in *Montmorency*), and 23 of the 25 words of the reading are
+the key's output. The other two differed with no mark: the letters decode.py reads from context only, the sign + and
+the pair 2 t in R08 (*curezandr[eet]benoist*) and 1o in R14 (*nu[i]ly*). 2 brackets were added to the letters column
+of `reading.tsv`, with a header note (decode.py now skips '#' lines there; its counts are unchanged). No letter
+changed, and the replay now finds every difference marked. The prose in `texts/f133_reading.md` is not bracketed.
+
 ## Remaining gaps
 
 - R08 "curez St André **et** St Benoist": the signs `+` (e) and `2 t` (et) occur only here; read from context.

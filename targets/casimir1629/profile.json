@@ -146,6 +146,15 @@
    "kind": "verification",
    "what": "Compared with the neighbouring cipher pieces: lead 2189 (Oxenstierna, same volume, Latin; t = 15, 46) and lead 2190 (Clm 10380, 3-4 digit nomenclator) are other systems, and so is targets/camerarius1621 (4-digit code).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Cross-reference only (Brice Dudout, PR #549 comment, 2 Dec 2026; his report, not checked here): this key.tsv, frozen as published, decodes Camerarius's letter of 6/16 Jan 1627 in the Swedish correspondence (Riksarkivet R0003234 images 60-64 against the glosses of 66-70) at 0.900 of 271 gloss letters against 0.380 for shuffled keys. Recorded in camerarius1630 with a cross-reference here (decision by Daniel Bourdeau, 3 Dec 2026); nothing changes in this target.",
+   "result": "worked"
   }
  ],
  "outcome": {

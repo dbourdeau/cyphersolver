@@ -1,6 +1,6 @@
 # Nicodemo Tranchedini (and Boccaccino Alamanni), Florence, to Francesco Sforza, 27-29 Nov 1446 and 19-22 Feb 1448 (BnF italien 1583 ff. 134, 139; DECODE R7905, R7908; italien 1585 ff. 28, 30), catalogue 1308 and lead 1317
 
-Status: in progress. Leaves identified, the cipher located (two of the five leaves of the lead) and f. 139 transcribed once (778 signs, rough); no reading yet. Opened 4 Nov 2026 (Claude Sonnet 5.5). Since 14 Nov 2026: the key sheet DECODE R5318 ("Nicodemus") is this key by the contributor's record (Brice Dudout, PR #630), and the two letters of Feb 1448 (lead 1317, reserved for Brice Dudout; PR #625) are kept here as the same key in a later state (`dudout1448/`). f. 139 is decoded in part, not read.
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked). Leaves identified, the cipher located (two of the five leaves of the lead) and f. 139 transcribed once (778 signs, rough); no reading yet. Opened 4 Nov 2026 (Claude Sonnet 5.5). Since 14 Nov 2026: the key sheet DECODE R5318 ("Nicodemus") is this key by the contributor's record (Brice Dudout, PR #630), and the two letters of Feb 1448 (lead 1317, reserved for Brice Dudout; PR #625) are kept here as the same key in a later state (`dudout1448/`). f. 139 is decoded in part, not read.
 
 ## What the five DECODE records of the lead really are (images seen 4 Nov 2026)
 
@@ -263,6 +263,7 @@ tested (R5318 against Lasry's table sign by sign) and is left to the maintainers
 - [x] key-rebuild: attempted; solvers fail held-out controls (solver.py, solver2.py, heldout.py); content words are nomenclator signs (cribs.py)
 - [x] siblings and clear-pages, 14 Nov 2026 (issue #616, PR #625, Brice Dudout): the same envoy's letters of 19 and 22 Feb 1448 (BnF ital. 1585 ff. 28, 30; lead 1317) have later clear copies beside them (ff. 27, 29) with a few word signs left blank; table built on f. 28, held-out f. 30 at 0.650 (partial by his thresholds); the table does not read f. 139 (joining rule not met)
 - [ ] retry, open since 14 Nov 2026: match the 301 unmatched f. 139 shapes and the f. 30 shapes against R5318 on its image, decode, count by words; measure R5318 on a fresh letter of lead 1317
+- [x] DECODE queue (12 Dec 2026, review of issue #616): `decode_updates/queue.json` entry `tranchedini1446` for R7905 (f. 134, proposed Partially decrypted: contemporary gloss over most runs; to be confirmed) and R7908 (f. 139, Non-decrypted), key R5318, with the sibling records and the f. 134 and f. 139 sign transcriptions attached; not sent.
 - [x] retry (5 Nov): f. 134 transcribed (duca, Fiorentini, compagnie), f. 139 relabelled with them and l (z 4.0, 62% of signs valued); 301 signs open
 
 ## For visconti1446 (not edited there)

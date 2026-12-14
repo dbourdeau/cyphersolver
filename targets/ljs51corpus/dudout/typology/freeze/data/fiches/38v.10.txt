@@ -1,0 +1,22 @@
+# UNITÉ 38v.10
+
+## Record chains_all.json : 38v.10
+- style: "hooked-bar and hourglass signs: hourglass (dotted and plain), long open bracket, ha-like hook, figure on two legs, zeta-hook, '4-ayn' sign, double slash, sigma/epsilon shapes, t-loop, s-curl; dividers a dotted stem (sometimes at line start)"
+- red_gloss: false
+- technique_note: "intro 38v l.8-9: وكتب لي الشيخ بدر الدين الجولاني المذكور من نظمه ('Badr al-Din al-Jawlani wrote for me, of his own verse'); after it 39r l.6: فحللته في الحال من راس القلم لسهولته وهي = 'I solved it at once, straight from the pen, because of its ease, and it is'"
+- notes: "The verse praises 'the learned Taj al-Din, son of al-Duraihim' as the one God granted 'the solving of the enciphered' (حل المترجم): i.e. Ibn al-Duraihim the cryptologist. The page-pass draft's marginal 'رحمه [?]' is the end of this word, not a blessing. First word written with one dot below (ابا); ايا ('O') would fit the sense but is not what is written. 38v l.13 has a smudged/erased patch at the right before the first group. Segmenter missed 38v l.11 (classed arabic)."
+- fit_check: "fits exactly: 89 signs by eye = 89 letters (with الدريهم, 7 letters); 24 word groups = 24 words and every group length equals its word length in order (3,5,2,3,4,3,3,2,4,4,2,7 / 3,2,4,4,4,5,2,5,3,5,3,7), which also confirms the 7-letter last word الدريهم. One sign per letter."
+- answered: "yes"
+- plaintext.text: "ابا [?] سايلي عن سيد وابن سيد ومن قد حباه الله حل المترجم / ومن قد كساه الله حسنا وبهجة هو الحبر تاج الدين نجل الدريهم"
+
+## Ligne keys_eye/REPORT.md
+| 38v.10 | 89 | 89 | 89 | 16 | 1 | 98.9% / 98.9% (88 occ.) | n/a | consistent; first word ايا in the cipher (record ابا); ق and ك share one sign |
+
+## keys_eye/38v.10.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 89
+- letters: 89
+- measures: {"signs_total": 89, "letters_total": 89, "words": 24, "groups": 24, "aligned_pairs": 89, "surplus_signs": 0, "dropped_letters": 0, "shapes": 16, "singleton_shapes": 1, "singletons": ["S5"], "repeated_occurrences": 88, "consistency_letter": 0.989, "consistency_skeleton": 0.989, "letters_with_two_or_more_shapes": {}}
+- verdict: "consistent: 89 signs = 89 letters, 24 groups = 24 words; 16 shapes, 15 take one letter; the ш-comb writes ق twice (قد, قد) and ك once (كساه). Letter 98.9%, skeleton 98.9%. First word as enciphered ايا: the hourglass is ي in all its other six uses, so the cipher has ايا ('O'), not the page's ابا."
+- notes: ["Counts by eye 10, 10, 9, 8, 10, 12, 11, 10, 9 = 89, as the record; 38v l.12, l.13 and 39r l.3 open with a divider; 38v l.13 has an erased patch before it (no signs).", "The ل sign is drawn as an open ح-curve (سايلي, الله on 38v, الدين) and with a notch (Ꜫ: حل, المترجم, الله on 39r, الحبر, الدريهم, نجل); the forms grade into each other and are taken as one shape.", "The record's ابا is ايا in the cipher (record note: ايا fits the sense). Fit against the record's wording (ابا): letter 97.7%. الدريهم confirmed (7 signs)."]
+- fit_against_record_wording: {"signs_total": 89, "letters_total": 89, "words": 24, "groups": 24, "aligned_pairs": 89, "surplus_signs": 0, "dropped_letters": 0, "shapes": 16, "singleton_shapes": 1, "singletons": ["S5"], "repeated_occurrences": 88, "consistency_letter": 0.977, "consistency_skeleton": 0.989, "letters_with_two_or_more_shapes": {}}

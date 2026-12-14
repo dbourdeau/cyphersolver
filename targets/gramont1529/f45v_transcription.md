@@ -4,17 +4,22 @@ Source: `full/btv1b9060253s_c050.jpg`, left page (x about 0.17-0.50). Crops are 
 The page is wholly in cipher, **34 lines**, running on from f. 45r (it opens mid-sentence: "& confesser qu'il...") and continuing on f. 46r ("& combien que pour ...").
 Key: Lasry, BnF fr. 3040. The `|` marks are the scribe's separator strokes. `~` is the "-o-" null, which is nearly always drawn filled here ("-●-"). `f` is the "4-with-flag" null (see the notes). `<P>` is the heart sign. `!` is an unknown sign.
 
+Marks added 1 Dec 2026: in the reading column, [x] is a letter or word the reading gives where the key gives other
+letters or none (`no[s]tre` where the key gives *novstre*, `[f]antasie` for *iantasie*), or the letter beside one the
+key gives and the reading leaves out (`qu[e] avecques` for *qvee avecqves*). `python docs/_replay.py gramont1529`
+lists each against the key. No letter of the reading was changed.
+
 | Line | aliases | decoded | reading |
 |---|---|---|---|
 | L01 | `T c F W S R r | b n 4 l | C g G 8 X 4 S q J t | d r W s B 4 R 8 b n R C W b e` | &confesserqvilcognoissoittresbienqveceqv | & confesser qu'il cognoissoit tres bien que ce qu- |
 | L02 | `R | l g 8 v q k r C 7 H S g i d | l W + J C t | c s 4 l W R s d g 4 t` | elonpovrchassoitledictconsileestoit | e l'on pourchassoit le dict consile [= concile] (e?) estoit |
 | L03 | `v X k r l W | r n J 8 W r | T b e 4 l W s d g i t | + R s l i B W r R` | povrlerviner&qvilestoitdeslibere | pour le ruiner, & qu'il estoit deslibere |
-| L04 | `W 8 l H C X r + o 8 d | R 8 k g Y | t X k d W s F g i s ~ | f s A U R s t L r` | enlacordantenvoitovtesfoissarrester | en l'accordant en voi(?) toutesfois s'arrester |
+| L04 | `W 8 l H C X r + o 8 d | R 8 k g Y | t X k d W s F g i s ~ | f s A U R s t L r` | enlacordantenvoitovtesfoissarrester | en l'a[c]cordant en voi(?) toutesfois s'arrester |
 | L05 | `s n r o e C k 8 R s | v H r t 4 C n l H r 4 d W y | v g e r l R + 4 F ~ f` | svravcvnesparticvlaritezpovrledif | sur aucunes particularitez pour le dif- |
-| L06 | `F W r R r | T b e W l R + L l o Y | l e Y s n C f C R + H s d | W 8 r g` | ferer&qveledelailvisvccedastenro | ferer & que le de(e)lai lui succedast en ro- |
+| L06 | `F W r R r | T b e W l R + L l o Y | l e Y s n C f C R + H s d | W 8 r g` | ferer&qveledelailvisvccedastenro | ferer & que le d[e](e)lai lui succedast en ro- |
 | L07 | `n v d k r R | ~ T b e W v k 4 s | b n L 4 W l o S R e r g 4 s + W` | vptvre&qvepvisqveielassevroisde | upture; & que puis que je l'asseurois de |
 | L08 | `l H B g N R k X l n 8 d R + e & | T + L l A # 4 d J R b e J l` | labonnevolvntedv<P>&delamitieqvil | la bonne volunte du <P> & de l'amitie qu'il |
-| L09 | `l n Y v X r t q 4 d | i l s | s W k g e l X J t + n d g e t 4 W C d` | lviportoitilssevovloitdvtovtiect | lui portoit, il se vouloit du tout iect- |
+| L09 | `l n Y v X r t q 4 d | i l s | s W k g e l X J t + n d g e t 4 W C d` | lviportoitilssevovloitdvtovtiect | lui portoit, il [s]e vouloit du tout iect- |
 | L10 | `L r | W 8 d r R s L s B r H s | T s W F 4 R r W 8 l e Y s W n l ~` | erentresesbras&sefierenlvisevl | er entre ses bras & se fier en lui seul. |
 | L11 | `T v X e r C R b e W l R d L # v s | 8 W v g r d R + L # R C d r L` | &povrceqveletempsneportedemectre | & pource que le temps ne porte de mectre |
 | L12 | `+ 4 F i + H 8 C R | ~ 4 l W s d | c t W 8 d | # A J s b n R l H k g` | difidanceilestcontentmaisqvelavo | difidance, il est content, mais que la vo- |
@@ -27,9 +32,9 @@ Key: Lasry, BnF fr. 3040. The `|` marks are the scribe's separator strokes. `~` 
 | L19 | `c # L 4 l e W U H R s d r W | H F o Y r R C H r 4 l k R g 4` | conmeilverraestreafairecarilveoi | comme il verra estre a faire, car il veoi- |
 | L20 | `t b k W l H c v l R z i g 8 + R s G W 8 s H b n J l g 8 A` | tqvelaconplexiondesgensaqvilona | t que la complexion des gens a qui l'on a |
 | L21 | `H F ~ f F H 4 r R | v g r d R C W l A | T v l n s G r H 8 + R` | affaireportecela&plvsgrande | affaire porte cela & plus grande |
-| L22 | `C 7 g s W | f k X n s ~ s C H n R y b e R 4 W n g k R s H Y s g` | chosevovsscavezqveievovesaiso | chose. Vous scavez, que je vous(?) ay so- |
-| L23 | `n e W 8 t | W s C r 4 v d | b k W | W H n R C b n L s B X N W s v H r` | vventescriptqveeavecqvesbonnespar | uvent escript, que avecques bonnes par- |
-| L24 | `f = W s | k X n s H e r R y + W l n Y C W b e R k g n s` | llesvovsavrezdelviceqvevovs | olles vous aurez de lui ce que vous |
+| L22 | `C 7 g s W | f k X n s ~ s C H n R y b e R 4 W n g k R s H Y s g` | chosevovsscavezqveievovesaiso | chose. Vous scavez, que je vou[s](?) ay so- |
+| L23 | `n e W 8 t | W s C r 4 v d | b k W | W H n R C b n L s B X N W s v H r` | vventescriptqveeavecqvesbonnespar | uvent escript, qu[e] avecques bonnes par- |
+| L24 | `f = W s | k X n s H e r R y + W l n Y C W b e R k g n s` | llesvovsavrezdelviceqvevovs | [o]lles vous aurez de lui ce que vous |
 | L25 | `n g e l + r W y | ~ T 8 R C r H 4 G 8 R y | v g 4 8 d b e 4 l` | vovldrez&necraignezpointqvil | vouldrez; & ne craignez point qu'il |
 | L26 | `R 8 n e W 4 = R F H 4 r R H n C e 8 F g 8 + W # R 8 t | 8 Y v r g F` | envveillefaireavcvnfondementniprof | en vueille faire aucun fondement ni prof- |
 | L27 | `F 4 d | A k W C b n R s l R + 4 C t | ! C H r 4 l 8 L d H s C 7 R` | fitavecqvesledict?carilnetasche | fit avecques le dict [sign !], car il ne tasche |

@@ -1,0 +1,56 @@
+[
+ {
+  "year": 1940,
+  "date": "1940-06-24",
+  "title": "Slovak diplomatic cipher telegram to Belgrade, HCPortal 89",
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "language": "Slovak presumed",
+  "correspondents": "Országh → Slovak legation in Belgrade",
+  "place": "Bratislava → Belgrade",
+  "shelfmark": "Slovenský národný archív, Ministry of Foreign Affairs telegram dated 24 June 1940, HCPortal 89 (6625 in metadata; 6627 on sheet)",
+  "source": "Slovak National Archive photographs via Historical Cryptology Portal",
+  "folio_note": "Six typed lines of grouped letters after 24 182, headed Légation Slovaque and Beograd. Dated 24 VI 40 by hand. The typed footer bears Országh and 6627.",
+  "cls": "C",
+  "importance": 2,
+  "solvability": 3,
+  "difficulty": 4,
+  "status": "Exact scan inspected. The archive marks the record Not solved. No running plaintext appears on the sheet.",
+  "why": "An extended outgoing cipher witness, indexed under economic negotiations with Yugoslavia, without a clear companion on the public record.",
+  "score_note": "Six typed lines of grouped letters after 24 182, headed Légation Slovaque and Beograd. Dated 24 VI 40 by hand. The typed footer bears Országh and 6627.",
+  "verify": "Search both registry readings before comparing diplomatic editions. The catalogue calls it 6625/1940, while the photographed footer reads 6627.",
+  "links": [
+   {
+    "label": "HCPortal record",
+    "href": "https://crypto.hcportal.eu/dashboard/cryptograms/89"
+   },
+   {
+    "label": "Original telegram scan",
+    "href": "https://api.hcportal.eu/media/237/conversions/60601655394613-large.jpg"
+   }
+  ],
+  "vetting": {
+   "date": "2026-12-08",
+   "by": "Codex archival research",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://api.hcportal.eu/media/237/conversions/60601655394613-large.jpg",
+    "extent": "Six typed lines of grouped letters after 24 182, headed Légation Slovaque and Beograd. Dated 24 VI 40 by hand. The typed footer bears Országh and 6627.",
+    "cipher": "Mostly five-letter groups beginning pokpe ioqra paoja rebaz under routing group 24 182."
+   },
+   "prior_art": {
+    "edition": "The portal record offers only this image and a catalogue subject about economic negotiations with Yugoslavia.",
+    "literature": "Exact registry, route, sender and codeword searches produced no published running reading.",
+    "decode": "No equivalent item or reading located by paired registry labels and opening groups.",
+    "tomokiyo": "No exact Cryptiana reading surfaced by registry or opening anchors.",
+    "lasry": "No published Lasry reading surfaced for this exact number and route."
+   },
+   "key_check": "No key is linked on the exact record or visible on the sheet.",
+   "duplicates": "Checked both registry variants and the exact HCPortal number. The two registry labels refer to the same photographed object."
+  },
+  "access": "image",
+  "seen": "scan",
+  "needs_archive_scan": "no"
+ }
+]

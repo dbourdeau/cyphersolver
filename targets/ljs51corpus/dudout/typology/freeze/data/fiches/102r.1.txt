@@ -1,0 +1,22 @@
+# UNITÉ 102r.1
+
+## Record chains_all.json : 102r.1
+- style: "numeral- and letter-like glyphs: inverted V ٨ (= alif), U (= ya'), H-slash // (= ha'), long ba-stroke (= jim), 4-cross (= ta'), b-loop (= qaf), 'ayn-hook (= waw), small flat ha (= lam), 9-loop (= dal), triangle (= nun), d-loop (= zay), curly sin (= ra'); divider = dotted alif stroke; no red gloss"
+- red_gloss: false
+- technique_note: "101v l.11-13 (introduction), exactly: وكذلك اعطاني المولى شهاب الدين الصفدي ما ترجمه / له المخدوم المشار اليه وعجز عن حله صحبة المترجم / الاول وذكر ان البيتين لمعز الدوله وهو ('likewise al-Mawla Shihab al-Din al-Safadi gave me what the aforementioned makhdum had enciphered for him, which he had been unable to solve, together with the first cipher; he said the two verses were by Mu'izz al-Dawla, and it is'); no formula after the names. 102r l.7: فحللته سريعا مع صعوبته ولم يكن به ميم ولا اداة تعريف وهو ('I solved it quickly despite its difficulty; there was no mim in it and no definite article, and it is'): checked, the verse has neither. 102r l.10 gloss: قويق نهر حلب ('Quwayq is the river of Aleppo')."
+- notes: "Clean; the 102r stain covers the top of l.1 left without hiding signs."
+- fit_check: "fits (72 signs vs 70 letters; 18 groups = 18 words). Group by group every word fits except two, each one sign longer, recorded as the cipher's form: (1) جاوز is 5 signs, the first being the 4-cross that is the ta' of رايت: cipher تجاوز; (2) بشفين is 6 signs ending in the H-slash that is the ha' of حده, له, فشبهته, لديه: cipher probably بشفتيه ('with his two lips'). With both the cipher text has 72 letters = 72 signs. Read through: ٨ = ا, U = ي (رايت, قويقا, في, جريه, وضجيج, لديه, خليج), H = ه, long stroke = ج (تجاوز, زجل, جريه, وضجيج x2, جالسا, خليج)."
+- answered: "yes"
+- plaintext.text: "رايت قويقا اذ جاوز حده له زجل في جريه وضجيج / وكان ثعال[?] جالسا بشفين فشبهته نحرا لديه خليج"
+
+## Ligne keys_eye/REPORT.md
+| 102r.1 | 72 | 72 | 72 | 24 | 8 | 98.4% / 98.4% (64 occ.) | n/a | partly consistent: و in قويقا and س in جالسا share the same looped form. Other repeated shapes remain consistent. |
+
+## keys_eye/102r.1.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 72
+- letters: 72
+- measures: {"signs_total": 72, "letters_total": 72, "aligned_pairs": 72, "shapes": 24, "singleton_shapes": 8, "repeated_occurrences": 64, "consistency_letter": 0.984375, "consistency_skeleton": 0.984375, "letters_with_two_or_more_shapes": {"ر": ["S1", "S16"], "و": ["S6", "S9"]}}
+- verdict: "partly consistent: و in قويقا and س in جالسا share the same looped form. Other repeated shapes remain consistent."
+- notes: "The group after اذ begins at the far left of 102r.1 with the crossed ت and bowl ج, continuing on row 2 as اوز: تجاوز. The six signs at the transition from row 4 to 5 support بشفيره, and the following comparison is بحرا, confirmed by the repeated ب in فشبهته. ثعال is retained tentatively. The loop on the 2-shaped sign of قويقا and جالسا varies in the height of its tip; both have a closed eye, upper bar and bent foot. No red gloss."
+- fit_against_record_wording: {"note": "The cipher supports تجاوز for جاوز, بشفيره for بشفين, and بحرا for نحرا."}

@@ -1,0 +1,32 @@
+{
+  "3868": {
+    "date": "2026-12-06",
+    "by": "Andrew Beling (ajbeling), with AI agents",
+    "lead_updates": {
+      "title": "Lunisolar calendar, fragments 1+1a, column ii, line 1",
+      "folio_note": "Upper edge of fragment 1, line 1 in the joined 1+1a column ii (Jacobus, Table 4)."
+    },
+    "seen": {
+      "kind": "scan",
+      "where": "https://www.deadseascrolls.org.il/explore-the-archive/image/B-480507",
+      "extent": "Israel Antiquities Authority, plate 896 fragment 1, recto. Jonathan Ben-Dov identifies this precise photograph as edition fragment 1 in fig. 6.3. Inspected the whole recto and a native 900 × 1650 pixel region of its 924 nm image at the upper broken edge, oriented against the museum viewer.",
+      "cipher": "At the top, several dark strokes run up to the broken edge. The row immediately below has darker, substantially more complete signs. There is no interlinear clear rendering of the disputed numeral. The traces do not independently establish the full first line."
+    },
+    "prior_art": {
+      "decode": "The live DECODE lookup for 4Q317, IAA 896-1 and Lunisolar Calendar returned zero rows for each. The IAA independently identifies the photographed fragment.",
+      "tomokiyo": "A search for 4Q317 on Tomokiyo’s Cryptiana site did not locate a reading. The relevant material appears in the Dead Sea Scrolls editions.",
+      "lasry": "Tomokiyo’s index of George Lasry’s solutions has no occurrence of Qumran. A search for the manuscript identifier with Lasry, HistoCrypt and Cryptologia found no reading of this line there.",
+      "edition": "Helen R. Jacobus, Qumran Calendars and the Creation (2013), p. 82, table 4, places fragment 1 at line 1 of joined fragments 1+1a column ii. Her commentary on pp. 89–90 heads that entry fragment 1 column i line 1. Both entries discuss day four and eleven obscured parts. Jacobus attributes the restoration to Martin Abegg (Dead Sea Scrolls Reader 4, pp. 58–59) and reports that García Martínez and Tigchelaar (Study Edition 2, pp. 672–673) left it unrestored. https://www.academia.edu/4717689/Qumran_Calendars_and_the_Creation_A_Study_of_4QcryptA_Lunisolar_Calendar_4Q317_",
+      "literature": "Mladen Popović, The Emergence of Aramaic and Hebrew Scholarly Texts (2010), p. 95 and n. 35, reproduces Abegg’s translation at 1+1a ii 1 with the fourth day in brackets. Qumran-Digital also assigns the damaged number to 1+1a ii 1 and credits an antecedent text of Abegg. These attest the locus and transmission of the reconstruction. Ben-Dov’s 2024 chapter, fig. 6.3 and p. 96, reports a revised transcription in preparation but gives no replacement reading of line 1."
+    },
+    "key_check": "The Cryptic A to Hebrew correspondences are already used in Jacobus’s edition and the Qumran-Digital transcription. The question is which letters survive on torn parchment. The lunar sequence accords with four and eleven but cannot supply physical confirmation of the whole numeral.",
+    "duplicates": "The current DB leads file contains one shelfmark 4Q317, lead 3868. known.py found that lead, its intake and the Dec. 5 vetting discussion. The separate 1a column i begins at line 18 in Qumran-Digital. The two labels for the disputed passage refer to the same line on fragment 1.",
+    "searches": [
+      {"query": "4Q317 fragment 1 column ii day four eleven Martin Abegg Jacobus", "result": "Jacobus table 4 and her appendix commentary identify the same first line. Popović already printed Abegg’s translation at the joined-column locator."},
+      {"query": "4Q317 IAA 896 fragment 1 plate Jacobus Ben-Dov", "result": "Ben-Dov fig. 6.3 links edition fragment 1 specifically to IAA 896-1, photograph B-480507."},
+      {"query": "Ben-Dov Ratzon Diengott 4Q317 new reconstruction eleven edition fragment 1", "result": "Ben-Dov reports work on a revised transcription. Qumran-Digital displays a partly restored eleven and traces at 1+1a ii 1. No published alternative resolving those traces surfaced."}
+    ],
+    "verdict": "partly_read",
+    "closed": "The earlier locator question is answered by Jacobus’s table 4 and by Popović’s explicit placement of Abegg’s translation at 1+1a ii 1. Abegg reconstructed day four and eleven obscured parts. Jacobus considered the sequence plausible and the visible traces insufficient for a secure reconstruction. The surviving first-line signs remain disputed."
+  }
+}

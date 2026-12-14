@@ -1,0 +1,2 @@
+Déclaration avant lecture : L25 porte 13 signes de chiffre hors crochets (absents du premier test) ; ils comptent, selon la règle « seuls les crochets sont exclus ».
+Correction de forme avant lecture : dec_v3.py (gelé, non modifié) ne décode que les lignes dont l'étiquette commence par « L » ; la ligne V01 du verso a donc été décodée en la passant sous l'étiquette L99 puis renommée V01 (DECODE-TEST3-V01.txt), et ajoutée à lecteur3/CHAINE.txt. Clé et règle de décodage inchangées. Second gel ci-dessous.

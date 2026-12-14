@@ -1,0 +1,3 @@
+# Translation (partial; only the read parts)
+7102 (24 May 1911): Try to prevent Félix Díaz from going to the governorship of Oaxaca ("vaya gobierno Oaxaca Félix Díaz"). We must support Benito Juárez. (Revised in the round-32 review.)
+7103 (24 May 1911, Mexico to El Paso): Number 4 instructs Barra to make known to you the plan [of elections]: on its receipt the [Executive] will present to Congress [an initiative] of convocation; [three] months later [it is to be issued] ... [minimum] [legal?] ... five November primaries, two weeks later secondaries, revision etc., fifteen [December] [declaration]. Accepts Hernandez. (Revised in the round-32 review: the whole cipher is decoded; words in [ ] are holes.)

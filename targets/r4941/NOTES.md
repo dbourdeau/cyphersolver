@@ -1,6 +1,6 @@
 # Keresdi Bethlen collection, letter of 1648 in a different substitution, DECODE R4941 (Keresdi_Bethlen_15-05)
 
-Status: in progress
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked)
 
 Split on 14 Oct 2026 from `targets/transylvania1645/` under the one-key rule (George Lasry, 14 Oct 2026). R4941 is
 in the same Keresdi_Bethlen_15 series as R4937-R4942, but its cipher is a different substitution: the alphabet family
@@ -21,6 +21,19 @@ checkout under `C:\Users\dbour\cypher\transylvania1645\` (`IMG_R4941_*`). Metada
   family mapping does not fit. Long-s/f and g/q are suspected transcription confusions. `attack.py` reads its input
   from its own folder, so to rerun it copy the extract back or pass a path; its `sys.path` points at `targets/`, not
   the repository root, and needs fixing for `lang`.
+
+## 7 Dec 2026: the R4939 key fits (write-up pass, stopped before writing)
+
+- All four images viewed. p.1: clear Hungarian with runs of cipher letters set in the lines. p.2: end of the letter,
+  dated "9 Obris 1648", signed "Rakoczy Sigmond", then a short postscript with more cipher. p.3: clear Hungarian in
+  another hand. p.4: address to Ferenc Bethlen of Keresd and Andreas Klobusiczki, envoys to Poland; archivist's label
+  "Titkos betűs írás másolattal".
+- The R4939 key (`targets/transylvania1645/R4939_key.md`, Zsigmond Rákóczi's other 1648 alphabet) applied by hand to
+  three p.1 runs read off the image (not `R4941-extract.txt`, which has g written q throughout) gives Hungarian:
+  `bglyppmtdabfghibrsmsgmxbmagebtibrsmsgmxhmssom` -> `iehoccasumivelbiztateakiamegisbiztateaklattya`;
+  `gaigzbayuygt...` -> `emberimodo...`; `eghimssomadzmaug...` -> `...allapatok...`. Not yet checked letter by letter.
+- So R4941 is probably in the same key as R4939, which under the one-key rule means they belong together, and the
+  target is workable: transcribe the runs from the images, decode with the R4939 key, fix look-alikes (q/g, r/t/long s/x).
 
 ## Next work
 

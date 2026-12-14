@@ -1,0 +1,17 @@
+2026-12-05T13:45:06Z
+inputs:
+137c3e1e11621256dc227ff94940f596d8cda2d6f6efd725013fe4edb808a6bb  /home/claude/nearmiss_5Dec/_scorer/combine.py
+4afa1ddd772cf4b02046efe3e1dca1b57577bd88762390a49a0d85a4a3035a82  /home/claude/nearmiss_5Dec/paulmyer_bare/readers/paulmyer_bare_fable.txt
+f56da76ab467bb2ab2ac828145c69845190be33395c6c566ed6a3a18defd5b63  /home/claude/nearmiss_5Dec/paulmyer_bare/readers_in/paulmyer_bare_gemini.txt
+c738c290ea3de65c0325ae4329c428a0b44480018150d9396c0a76b034ee8a93  /home/claude/nearmiss_5Dec/paulmyer_bare/readers_in/paulmyer_bare_astra.txt
+command: python3 -I combine.py --align difflib --lines content --names Fable,Gemini,Astra
+md5:
+cb3dc2ea1ed6c65f66a74d330b636b19  /home/claude/nearmiss_5Dec/paulmyer_bare/score/s1_combine/COMBINED.txt
+7cb5ee68ee4f7455a09e6e5c1e7c1f73  /home/claude/nearmiss_5Dec/paulmyer_bare/score/s1_combine/AGREE.tsv
+4f31a444b538e43e3d1b9a6f88a9e6f9  /home/claude/nearmiss_5Dec/paulmyer_bare/score/s1_combine/COLUMNS.tsv
+1930c0d9dc09fe1a8ed85239fcf11086  /home/claude/nearmiss_5Dec/paulmyer_bare/score/s1_combine/COMBINE_RUN.txt
+sha256:
+db74048e5e297314754c7cec4ac2be3a190eb47561891d7de9213c3737fa60fc  /home/claude/nearmiss_5Dec/paulmyer_bare/score/s1_combine/COMBINED.txt
+8e21225362b15f7895dc0843b6bb32463143d8c684b3dbda0798514d6b70699d  /home/claude/nearmiss_5Dec/paulmyer_bare/score/s1_combine/AGREE.tsv
+a153150738b0c08dafb3620157fd3f1e5319f445c3efc9ffcc9c3305b6b1ebee  /home/claude/nearmiss_5Dec/paulmyer_bare/score/s1_combine/COLUMNS.tsv
+788ff2c055c095984a70999490d3c014cc4f79546bb5e1e783a75483cb65bd49  /home/claude/nearmiss_5Dec/paulmyer_bare/score/s1_combine/COMBINE_RUN.txt

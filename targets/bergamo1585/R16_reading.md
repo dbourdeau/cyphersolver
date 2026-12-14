@@ -10,6 +10,8 @@ names are given as the key words (70 "Ambasciatore di" + 18 "Duca di Ferrara"). 
 the key's u|v where Italian has a consonant; the clerk's spelling (single consonants, "aleenatione") is kept. No
 contemporary decipherment survives on the record; the clear covering letter of the same day (D984-D987, "con cifra
 duplicata") does not repeat the cipher. `[?word]` = partly carried, `[…]` = unread.
+`[x]` (added 1 Dec 2026) = a letter beside a word of the key that the reading leaves out: `Ambasciator[e]` where code 70
+gives "Ambasciatore di" (`python docs/_replay.py bergamo1585` lists each against the key).
 
 ## Reading
 
@@ -18,7 +20,7 @@ duplicata") does not repeat the cipher. `[?word]` = partly carried, `[…]` = un
 Hogi il Duca di Guisa mi ha mandato a dire per questi Ambasciatore di Duca di Ferrara che egli hora tiene per fermo che
 il Re Christianissimo deba fare la pace con gli Heretici come prima havera riscoso quanti si deve vendere per la bola,
 ma che eso Duca di Guisa non vi aconsentira mai, et che ha anco scrito quelli che vole rispondere al Re Christianissimo
-se gli fara moto di quanti, et l'ha fato vedere ad eso Ambasciatore; sogiongendo eso Ambasciatore che quelli che era
+se gli fara moto di quanti, et l'ha fato vedere ad eso Ambasciator[e]; sogiongendo eso Ambasciator[e] che quelli che era
 scrito conteneva in sustanza che eso Duca di Guisa non poteva ne voleva aconsentire a deta pace. Che il Re
 Christianissimo habia pur questi pensiero conprendo al presente essere creduto anco da altri et masime da questi
 prelati dela congreg. Mi viene apreso hora riferito da personagio di molta autorita havere inteso da un gentilhuomo

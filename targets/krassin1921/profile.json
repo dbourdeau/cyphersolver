@@ -187,6 +187,30 @@
    "kind": "verification",
    "what": "Read share recounted over cipher words only (README Conventions, 16 Nov 2026), holes by words, sure words only, a letter corrected in a rebuilt key a hole. Both messages are wholly cipher. By hand on the contributor's word breaks in translation.md: Nr 451 95 of 109 words read (87.2%), 14 holes (seven words on the off-table pairs 28 x3, 77 x2, 91 and 14, and seven with a wrong, empty or unknown letter); Nr 523 41 of 47 (87.2%), 6 holes (numbers 16 and 76 53 18, four words with a wrong letter). Both under the 95% bar, so read in part; the earlier 0.982 and 0.969 counted digit pairs. translation.md carries both messages and the English, so v10_relabel.py (0.913, not split) cannot reproduce the figure.",
    "result": "partial"
+  },
+  {
+   "date": "2026-11-11",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Harumi-Matsuba (issue #370, comment after close): Nr 523 is headed 14 June 1921, so the pair [16] in 'letter of [16] June' cannot be the plain number 16; reading 1x as the digit x gives 'letter of 6 June', which fits, but the only other pair of that form is [18] in the hours, so it cannot be checked. Not settled; contributor's report.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-11",
+   "kind": "literature search",
+   "what": "Harumi-Matsuba (issue #370, comment after close): Dokumenty vneshnei politiki SSSR vol. 4 found only on paper at the National Diet Library (no digitised copy), Bol'shevistskoe rukovodstvo (1996) a catalogue record only, Sovetsko-germanskie otnosheniia (1971) no holding; whether the texts are printed is not known. Lenin's letter to Lutovinov of 30 May 1921 and his note of June 1921 fit the persons and dispute but are not the plaintext. No new material on the off-table pairs.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Issue #1919 (ajbeling): AI agents compared Nr 523 (all 575 digits) and the first 285 digits of Nr 451 with the NARA frames 0432 and 0427, read blind before the repository files; agree on every digit; the last digit of Nr 523 group 5 (00606) reads 6 or 8 on the film, 6 kept (gives в). No person checked the images. Transcription and counts unchanged.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -216,13 +240,20 @@
     "note": "system, table, transcriptions and reading of Krassin's Nr 451 and Lutowinoff's Nr 523; issue #370; repository Harumi-Matsuba/soviet1921-public",
     "date": "2026-11-10",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/370"
+   },
+   {
+    "who": "ajbeling",
+    "role": "verification",
+    "note": "AI agents compared the passage with the images; no person checked the images. AI-assisted image check of the NARA M316 roll 43 frames (0432: all 575 digits of Nr 523; 0427: the first 285 of 1,600 digits of Nr 451), read blind before the repository files, with a second AI reader on 190 digits; agrees on every digit, one digit of Nr 523 group 5 doubtful (6 kept)",
+    "date": "2026-12-11",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1919"
    }
   ],
   "gaps": [
    {
     "item": "pairs 16 and 76 53 18 in Nr 523 (the day of a letter, a number of hours)",
     "blocker": "too-short",
-    "detail": "numbers occur once each in two messages; how digits are written cannot be fixed"
+    "detail": "numbers occur once each in two messages; how digits are written cannot be fixed; the contributor's 1x = digit x would give 'letter of 6 June' (fits the 14 June heading), untestable"
    },
    {
     "item": "off-table pairs 28 (x3), 77 (x2), 91 and 14 in Nr 451",
@@ -242,7 +273,7 @@
    {
     "item": "Soviet document editions, HW 12 and RG 457 for a calibration text",
     "blocker": "needs-physical-access",
-    "detail": "not online"
+    "detail": "not online; DVP SSSR vol. 4 is on paper at the National Diet Library, no digitised copy found (contributor, 11 Nov 2026)"
    }
   ],
   "notes": "Table, transcriptions and reading by Harumi-Matsuba; checked by the project with its own decoder against his transcriptions, not against the images. 1,029 of 1,052 pairs read as sense. 16 Nov 2026: counted over cipher words (words, not digit pairs) the two messages read at 87.2% each, so the extent is partial.",

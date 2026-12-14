@@ -1,0 +1,105 @@
+# charles1677 — notes
+
+Contributed by Brice Dudout (PR #1563), with Claude agents; lead: catalogue 454 (Daniel Bourdeau, Riksarkivet sweep).
+Outcome (maintainer review, 9 Dec 2026, round 28): key recovered based on adjacent plaintext (the contemporary sheet);
+read in part, 88 of 94 cipher words (0.936); every remaining hole is blocked from outside (see Remaining gaps).
+
+**Document.** Riksarkivet, Stockholm, Originaltraktater med främmande makter, Tyskland II (Kejsaren), Fredsfördrag med tillägg,
+SE/RA/25.3/4/II/7/B, item b: full power of Charles XI for Bengt Oxenstierna and Johan Paulin Olivecrantz (spelt "Johannem Paulin Olive Krantz" in the
+1677 power, "Johannis Paulin Olive Krantz" in 1676), Swedish plenipotentiaries at the congress of Nijmegen, "in castris Nostris
+ad Nääs", 6 May 1677. Latin, 3 pages, sealed, signed *Carolus*, countersigned (hand not identified). Catalogue entry 454. Item a in the same folder is the clear full power of
+12 April 1676 (Stockholm), which serves as a formula crib.
+
+**Images.** Reproduction ordered from Riksarkivet by Brice Dudout, received 9 Dec 2026 (6 TIFF, 0001–0006: 0001 folder cover,
+0002–0003 the 1676 power, 0004 left: a loose sheet; its date "6 Maij 1677" is in pencil, in a later hand (probably an archivist), not a date of the time; 0004 right and 0005: the 1677 power; 0006 back cover).
+Original in the Swedish National Archives (Riksarkivet), SE/RA/25.3/4/II/7/B. No image is included in this tree.
+
+**Cipher.** 445 numbered groups (1–3 figures, plus one written 1296) in nine passages inside the clear Latin, 169 distinct
+groups (transcription_charles1677.tsv). Without the two groups 185.445 of P8a, which the sheet does not give, 443 groups and
+168 distinct: the alignment and the counts below use these 443. A syllabic nomenclator with homophones: single letters, two- and three-letter syllables (ss, st, chi, iu, idu, eui,
+yri), many nulls. Large parts follow alphabetical order (200 m, 201 ma, 202 me, 203 mi, 204 mo, 207 n, 208 na, 209 ne, 210 ni,
+211 no, 212 nu; 277 p, 278 pa, 279 pe, 283 po, 284 pr; 289 r, 290 ra, 291 re, 292 ri, 293 ro; 310 te, 311 ti, 312 to, 318 tu),
+with homophones elsewhere in the range (e.g. a = 11, 42, 72, 137; e = 76, 110; u = 322, 342). No Swedish chancery key of the 1670s
+is online (SE/RA/202 Chifferklaver not digitised), so the key was not checked against an archive key.
+
+**Plaintext of the time.** The loose sheet (0004 left) gives the Latin of every passage, with the clear words of the document
+underlined between them. The cipher follows the sheet letter by letter, including its odd spellings (Electi for Electum,
+Wirtembarga Esitackae), except where noted in reading_charles1677.md (ac for et; the Lusatia/Marchia Sclavonica clause the sheet
+skips; penitus; 185.445). Re-read on the image, the sheet's last line has "reducta speciali fœdere" (no -que); slip.txt and
+slip_full.txt normalise it to "specialique", which is what the cipher has. The frozen validation files keep the normalised form.
+
+**Method.** Transcription of the figures by an AI agent from full-resolution crops (sips), doubtful groups marked ?. Key built
+by aligning the cipher on the sheet (scripts/em_align.py, scripts/em_full.py: dynamic programming with key costs and majority
+re-estimation, starting from hand alignments of the opening lines). Pre-registered held-out test (validation/): table built on
+v4.L01–L14 only; held-out = v5.L01–L02 and P2–P8 (156 groups, 222 letters of the sheet), chosen before any alignment
+(HOLDOUT-CHOICE.md, RFC 3161 timestamp DigiCert 2026-12-09 07:01:53 GMT); PREREG frozen and timestamped 07:14:18 GMT; one run.
+**Result: S = 0.581 (Levenshtein similarity), best of 200 shuffled keys 0.131 (mean 0.069); threshold 0.85 not met (FAIL).**
+Cause: homophony; only 69 % of the held-out groups had been seen in training. Most misses are unseen groups; three training values were wrong or
+incomplete in the held-out text (66 ca for c, 33 cri for c, 84 er for et). The key does not pass the bar on its own. The class therefore
+rests on the contemporary sheet: key recovered based on adjacent plaintext.
+
+**Counts** (scripts/reading.py, alignment_full.tsv): 443 groups (P8a excluded); 345 groups carry a value seen at least twice, 63 a value seen
+once, 28 nulls, 7 conflicts. Words: 44 sure, 39 probable, 4 restored, 6 unresolved, of 93.
+
+**Prior art** (checked 9 Dec 2026): not on DECODE (search to run there: "Nijmegen", "Nimwegen", "Oxenstierna", "Olivecrantz",
+"Karl XI"); no Cryptiana page; no Lasry item; no target or PR in this repository. Not checked: whether the 1677 power is
+printed in clear in *Actes et mémoires des négociations de la paix de Nimègue* (1679–1680) or in Dumont, *Corps universel
+diplomatique* VII/1 (with the Swedish–Imperial treaty of 5 Feb 1679), and the copies in Bodleian, MS Clarendon 110.
+
+**History.** In May 1677, at war with Denmark and Brandenburg and allied to France, Charles XI empowered his Nijmegen envoys to
+treat with the Emperor and his allies. The cipher does not hide a plan for a separate peace: the same power says in clear that the
+envoys may conclude "vel cum Omnibus conjunctim vel cum Singulis seorsim" (with all together or with each one separately; image
+0005 right, AI reading). What is enciphered is every mention of the Emperor, with his full title, and the bases of the peace: the
+laws of the Peace of Westphalia, Sweden's share and rights, and a special treaty to confirm it. The clear power of 12 April 1676
+(0002–0003, AI reading, not checked by a person) names the Emperor in clear with a short title and has neither "solum", nor
+Westphalia, nor a special treaty. "solum" (P2) is given by the sheet; with our key alone it is only probable.
+
+validation/SHA256SUMS also covers em_align.py, align.py, slip.txt and slip_train.txt, which are in scripts/ (same bytes).
+
+## Maintainer review (9 Dec 2026, round 28)
+
+- key.tsv was applied to transcription_charles1677.tsv by an independent script: the output agrees with
+  decryption_charles1677.txt line for line, and every passage builds its Latin clause in the clear frame.
+- Read bar: the contributor's 0.98 counted the sheet's words plus the cipher's additions as read. Recounted here by words,
+  with the holes the conventions require: the four words outside the sheet that rest on one group seen only once, valued
+  from the printed style of Leopold I's title or from the order of the key (the second Superioris 353 up, Inferioris
+  90 f, Sclavonicae 167 c, penitus 318 tu), P8a 185.445 (counted as one word, extent unknown) and the writer's slip in
+  the first Superioris (179 for 279). 88 of 94 = 0.936: read in part. Words the sheet gives and the cipher spells letter
+  for letter count as read even when a group occurs once: the sheet, not the key, is the evidence for them.
+- The key was fitted to the passages it reads (there is no other text in this key), and the pre-registered held-out
+  test failed (S 0.581, threshold 0.85; timestamps checked with `openssl ts`: 07:01:53 and 07:14:18 GMT). The class
+  therefore rests on the sheet: key recovered based on adjacent plaintext.
+- Prior art: catalogue 454 says not on DECODE and no decipherment noted; nothing in the repository. The printed
+  *Actes et mémoires de la paix de Nimègue* and Dumont were not checked (contributor's note); a print of the power would
+  give the clear text, not the key.
+- No image is in the tree (a Riksarkivet reproduction ordered by Brice Dudout); the figures were not compared with
+  the images here.
+- English translation added (translation_charles1677.md); profile made valid (method and enum names).
+- Statistical check (`docs/_validate.py`, la-letters model, validation.tsv from the alignment): pass (key -2.424 per
+  letter, random keys at best -3.883, shuffled refits at best -2.527). It shows that the alignment is not chance; it
+  does not replace the failed held-out test, because the key was fitted to the same text.
+
+## Transcription doubts
+
+- 158 (v4.L05), first read 15θ - read: 158; checked: image (contributor, enlarged crop), decode (gives ge in Regem, as on the sheet); images not seen in the review.
+- 208? (v5.L01, twice) - read: 208 (na); checked: image (contributor, marked ?), decode (Naonis, Salinarum, as on the sheet); images not seen in the review.
+- 84? (v5.R03-05) - read: 84 (er, for et); checked: image (contributor, marked ?), decode (et jura, as on the sheet); images not seen in the review.
+- 1296? (v4.L11, written without a dot) - read: one group valued lan, probably two groups 129.6; checked: image (contributor, marked ?), decode (the lan of Landtgravium, as on the sheet); images not seen in the review.
+
+## Remaining gaps
+
+- Lusatia clause outside the sheet (P1, v4.L13-v5.L01): the second Superioris, Inferioris, Sclavonicae - blocker: needs-physical-access; each rests on one group seen only once (353, 90, 167); the Swedish chancery key registers (Riksarkivet SE/RA/202, Chifferklaver) are not digitised.
+- P7, penitus (318 tu, seen once) - blocker: needs-physical-access; not on the sheet; same key registers.
+- P8a, 185.445 - blocker: needs-physical-access; not on the sheet, 445 occurs once; extent unknown.
+- v4.L08, the first Superioris (179 for 279) - blocker: illegible; a writer's slip, clear on the image; the sheet gives the word.
+
+## Escalation
+
+- [x] siblings: item a of the same folder (the clear power of 12 April 1676) read as a formula crib; no other cipher in
+  this key in the folder.
+- [x] clear-pages: the loose sheet with the plaintext of every passage is the clear page, used.
+- [x] known-keys: no Swedish chancery key of the 1670s is online (SE/RA/202 not digitised); none on DECODE.
+- [n/a] print: a printed text of the power (*Actes et mémoires de la paix de Nimègue*, 1679-80; Dumont VII/1; not
+  checked) would give its clear Latin, which the sheet already gives, not the values of 353, 90, 167, 318, 185 and 445.
+- [x] key-rebuild: the key was rebuilt by EM alignment on the sheet; the partly alphabetical order supports 318 tu.
+- [n/a] retry: no other text in this key survives here to give the single groups a second occurrence.

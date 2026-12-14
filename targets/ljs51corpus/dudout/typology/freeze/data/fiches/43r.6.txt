@@ -1,0 +1,22 @@
+# UNITÉ 43r.6
+
+## Record chains_all.json : 43r.6
+- style: "numeral-like signs (2, 4, 5, 8, 9, 7/V), H, triangle, comb, double box, triple bar, '<', kaf-like hook; dividers bare three-dot clusters"
+- red_gloss: false
+- technique_note: "intro 43r l.5: وكتب ايضا بالشرح ('he also wrote, with the sharh' = with an explanation/solution; shadda on the shin); no sentence between cipher and plaintext"
+- notes: "Segmenter counts the triple bar on l.7 as three signs and a 2 on l.6 as a divider."
+- fit_check: "fits within 1: 35 signs by eye vs 34 letters; 9 groups = 9 words; all groups equal their word length (4,5,2,3,3,4,3,4,6) except زمانا, whose group has 6 signs (two similar 5/8-like signs side by side: a doubled sign or a null). Substitution consistent elsewhere (nun = 5-sign in زمانا, نعم, ولكن; lam = 2 in هل, فقال, ولكن, القليل)."
+- answered: "yes"
+- plaintext.text: "سالت زمانا هل بفك جود فقال نعم ولكن القليل"
+
+## Ligne keys_eye/REPORT.md
+| 43r.6 | 35 | 34 | 34 | 17 | 9 | 100.0% / 100.0% (25 occ.) | n/a | consistent; one surplus sign (ن doubled in زمانا); third word بيك in the cipher (∇ = ي), not بفك |
+
+## keys_eye/43r.6.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 35
+- letters: 34
+- measures: {"signs_total": 35, "letters_total": 34, "words": 9, "groups": 9, "aligned_pairs": 34, "surplus_signs": 1, "dropped_letters": 0, "shapes": 17, "singleton_shapes": 9, "singletons": ["S1", "S12", "S14", "S15", "S17", "S4", "S5", "S8", "S9"], "repeated_occurrences": 25, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "consistent: 35 signs, 34 letters, 9 groups = 9 words; one letter per shape, one shape per letter; one surplus sign (the 8-loop ن written twice in زمانا, as the record says); the cipher's third word is بيك (∇ = ي as in القليل), not the record's بفك"
+- notes: ["Rows 6-8 of image 0084_0090: 13 + 12 + 10 = 35, as the record. Each row runs further left than the segmenter's line box (ح at the end of l.6, V-on-base at the end of l.7).", "Third word: the cipher group is ح ∇ H. ∇ is ي in القليل and ف is the angle < in فقال, so the enciphered word reads بيك ('in you', colloquial for بك), not بفك; the clear line 9 is written فبك with dots that can be taken either way. Keyed as بيك; against the record's بفك one sign breaks (fit_against_record_wording).", "The five alifs are one sign drawn with an open or a closed head (cmp_alif.png, cmp_alif2.png)."]
+- fit_against_record_wording: {"signs_total": 35, "letters_total": 34, "words": 9, "groups": 9, "aligned_pairs": 34, "surplus_signs": 1, "dropped_letters": 0, "shapes": 17, "singleton_shapes": 9, "singletons": ["S1", "S12", "S14", "S15", "S17", "S4", "S5", "S8", "S9"], "repeated_occurrences": 25, "consistency_letter": 0.96, "consistency_skeleton": 0.96, "letters_with_two_or_more_shapes": {"ف": ["S10", "S15"]}}

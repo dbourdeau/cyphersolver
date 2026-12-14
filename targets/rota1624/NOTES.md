@@ -66,6 +66,21 @@ catalogue entry describes it (g34 the Palatine, his wife laughing at the proposa
 Measured (decode.py): 144 cipher tokens = 79 letter groups + 25 code numbers + 40 single signs. Read: 72 letter groups
 and 18 signs = 90 of 144 = 62.5%.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py rota1624` apply `decode.py`'s own tables (letter groups `L`, including the
+plausible 20 = n and 70 = o; word signs `S`) to `transcription.txt` and compare the result with `reading.txt`. The
+letter is one run (the reading's paragraphs do not follow the leaf's lines) and the clear text is kept only to anchor
+the alignment. Ticked and barred numbers, code 64, numbers after a prefix g/c/m, letter groups `L` does not list and the
+signs with no value ({x} {n} {r} {pt} {~}, the prefixes) are open codes; in the reading `g[34]`, `[49']` and `{x}` are
+holes. Words are counted over the reading.
+
+All 90 valued units (72 letter groups and 18 signs) are the key's output, and 39 of the 41 reading words they fall in
+are exact; 54 open-code units are not counted. The two differences had no mark: *etc.* twice where the sign & gives
+*et*. Brackets added in `reading.txt`, no letter changed: *et[c].* twice, with a line on the new [x] marks under its
+Conventions. The replay now finds every difference marked. The check is weak: the key was recovered from this same leaf
+through its clear text, and only 41 words carry a valued cipher token.
+
 ## Remaining gaps
 
 - 25 code numbers (ticked numbers standing alone 49', 81', 28', 93', 68', 80', 64', 85', 51', 94', the bare 64, and the numbers after g, c, m: g 34, g 37, g 24, g 27, g 57, c 94, c 85, c 34, c 84, m 34) - blocker: no-key-material; no key or decipherment for this code is known, the neighbouring leaves are in clear, and each code occurs once or twice on a single page (the number 34 four times, after g, c and m)

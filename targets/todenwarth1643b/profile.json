@@ -1,0 +1,188 @@
+{
+ "schema_version": 1,
+ "target": "todenwarth1643b",
+ "title": "Wolff von Todenwarth 1643, table B: Johann Jacob Wolff von Todenwarth to Landgrave Georg II of Hesse-Darmstadt, Vienna, 22 November 1643 (HStAD E 8 A 208/3; catalogue 2031): ciphered words in clear German with a contemporary interlinear decipherment, in a table different from 15 November",
+ "documents": [
+  {
+   "id": "hstad-e8a-208-3-11351",
+   "read": "not read",
+   "shelfmark": "Hessisches Staatsarchiv Darmstadt, HStAD E 8 A 208/3 (Konvolut 143), scan 11351",
+   "date": "22 November 1643",
+   "year": 1643,
+   "country": "Austria",
+   "route": "Vienna -> Darmstadt (Johann Jacob Wolff von Todenwarth -> Landgrave Georg II of Hesse-Darmstadt)",
+   "places": {"from": "Vienna", "to": "Darmstadt"},
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Interlinear decipherment by a second hand over most of the 17 ciphered words (D7, D8 and D15 have none); several glosses are hard to read."
+   },
+   "length": {
+    "tokens": 112,
+    "unit": "symbols",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "volunteer scans by a member of the Hessische familiengeschichtliche Vereinigung e. V. (HfV), Darmstadt; display not authorised, no image in the repository",
+    "image_quality": "fair",
+    "notes": "One reader; D1-D4 partly under an ink blot."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Letter cipher inside clear German, as on 15 November but with a different table: 7 = s, 8 = t, triangle = a (on 15 November, 7 = t and r = e). Too short to rebuild beyond seven values.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Interlinear decipherment by a second hand, contemporary, over almost every ciphered word. Nothing on this letter in DECODE, Tomokiyo or Lasry's pages, nor any edition found (catalogue 2031 vetting, 3 Nov 2026; web search 23 Nov 2026).",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Brice Dudout obtained the volunteer's scans and set the rules (no image; 95% rule; pre-registration). A Claude Opus 5.5 agent transcribed, built the partial key from the glosses and wrote the notes. No person has checked the transcription.",
+  "models": [
+   "Claude Opus 5.5 (Anthropic), agent run by Brice Dudout (transcription, key from the glosses, notes)"
+  ],
+  "first_date": "2026-11-23",
+  "last_date": "2026-11-23"
+ },
+ "solution": [
+  {
+   "date": "2026-11-23",
+   "kind": "access",
+   "what": "20 one-page scans of the file received from a volunteer, a member of the HfV (Darmstadt); 37 more on 24 Nov (no further cipher). Display not authorised.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-23",
+   "kind": "transcription",
+   "what": "Ciphered words and their interlinear glosses transcribed by one reader (Claude Opus 5.5 agent) from bitonal scans; transcription frozen by SHA-256 before any count.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-23",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching",
+    "manual reconstruction"
+   ],
+   "what": "Table B from the glossed pairs of this letter: a = triangle, s = 7, t = 8 confirmed by two or more glossed words; i, n, o, e from 'kosten' and 'amnistiam' only. Different from table A (7 = t there), hence a separate entry under the one-key rule. Our key supports about 15% of the signs; the rest rests on the glosses.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-23",
+   "kind": "control",
+   "what": "Pre-registered floor of 300 readable cipher signs for a held-out test: the two letters have about 264 in all (152 + 112), so no measure was run.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-11-23",
+   "kind": "literature search",
+   "what": "Catalogue 2031 dates the ciphered report from Vienna to October 1643 (finding aid). The 57 scanned pages hold no October cipher; the two ciphered letters are dated 15 and 22 '9bris' (November) 1643. The 37 later scans (11411-12000) have no cipher and no gloss.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The contemporary interlinear decipherment (a second hand's clear written between the lines) is adjacent plaintext; the partial key in key.tsv was built only from those glossed pairs. No new text is claimed: the clear of the ciphered words is the contemporary hand's, and the text does not reach the 95% read bar on our own key.",
+  "contribution": [
+   "transcription",
+   "sender or date identified",
+   "catalogue correction"
+  ],
+  "first_break": false,
+  "verification": [
+   "contemporary decipherment",
+   "key confirms"
+  ],
+  "provenance": "project",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "the interlinear decipherment by a second hand, 1643",
+    "date": "1643"
+   },
+   {
+    "who": "hfv",
+    "role": "pointer",
+    "note": "scans of the file taken by a member of the association as a volunteer, Nov 2026; display not authorised; the volunteer's name will be added if he agrees (credit pending)",
+    "date": "2026-11-23"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "cipher, glosses and clear context transcribed (Claude Opus 5.5 agent); partial key from the glosses",
+    "date": "2026-11-23"
+   },
+   {
+    "who": "dudout",
+    "role": "identification",
+    "note": "writer (Johann Jacob Wolff von Todenwarth) and date (November, not October, 1643) identified; the contemporary decipherment found",
+    "date": "2026-11-23"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Table B: only a, s, t sure; i, n, o, e from one word each",
+    "blocker": "too-short"
+   },
+   {
+    "item": "D7, D8, D15 have no sure gloss; D1-D4 partly under an ink blot",
+    "blocker": "illegible"
+   },
+   {
+    "item": "Other original letters of Wolff and any key sheet (asked of the volunteer)",
+    "blocker": "needs-physical-access"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "hstad-e8a-208-3-11351",
+    "label": "Wolff von Todenwarth 1643, table B",
+    "transcription": "transcription.txt",
+    "state": "decoded, not read",
+    "note": "Clear and glosses are in the transcription; no reading file: the content is the contemporary decipherment's."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image or derivative in the repository (volunteer scans, display not authorised). Credit pending: the volunteer's name is added only with his agreement."
+ }
+}

@@ -170,6 +170,12 @@
       "technique": ["plaintext matching"],
       "what": "v6 spelling check (23 Oct 2026, research/reading_audit/v6_spelling_files.txt): R902_reading.md ('spelling is normalised') aligned letter by letter with the decode (measure_tr.py --text; v6_charalign.py --keep-accents --keep-uv-ij): aussÿ, arrete(z), relaché, naitre, interets, incroiable, afermie, Luben, Stetin restored; accents and u/v, i/j as before; no word changed. Rescored with research/reading_audit/v2_score.py: R902_reading.md plain 0.771 -> 0.729, explicit holes 0.896 -> 0.896. The plain share falls with period spelling against a modern word list; the explicit-hole share, the bar for period spelling, is unchanged or the change comes from the new header lines in files without a '## Reading' heading. No state changes.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "control",
+      "what": "Key replay added (replay.py, docs/_replay.py): the R639 table applied to tr/R902_p277.txt, tr/R902_p278_l01-09.txt and tr/R902_p278_l10-18.txt by measure_tr.py's rule (decode_tr.py's table, 89 = Et, TRUNC for underlined numbers, nulls and fillers give nothing), the transcription taken as written (CORR not applied), against R902_reading.md (p. 277, p. 278 lines 1-9) and the continuous text of R902_p278_reading.md (lines 10-18), each one run. 466 of 518 words of the reading are the key's output (90.0%), 12 unread. The other 40 were all unmarked before: the CORR corrections (dernier[es], ma[ni]ere, [des] articles, vou[s] [rend]re, [qua]litez, pre[ju]gez), underlined groups outside TRUNC read as a first syllable (atten[d]ent, con[f]ian[c]e, ob[s]erver), code-word articles dropped (du [R]oy for du le Roy), 320 On read o[u], spellings (Gorlit[z], [Rehnskiöld]) and supplied words (franche[m]ent [en] avril, revenoit [de] che[z]). 90 brackets added (81 in R902_reading.md, 9 in R902_p278_reading.md), with a header note in each; no letter of the reading changed. Now every difference is marked (replay: reproduces).",
+      "result": "worked"
     }
   ],
   "outcome": {

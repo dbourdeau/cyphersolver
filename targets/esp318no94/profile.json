@@ -62,9 +62,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "No decipherment in the volume or in print (Parisi, Galende Diaz, Tomokiyo, Quirantes); Brackx found none either.",
-   "found": "not found",
+   "exists": "online",
+   "where": "Paolo Rosson (GitHub pangoleen), https://github.com/pangoleen/cipher-readings/blob/main/espagnol-318/README.md, status line 4 Oct 2026 (README date; commit history not checked): sign alphabet rebuilt from the letter (44 signs for 20 letters), 36 of 100 code words given values; listed by Tomokiyo; independent of Brackx (21 Oct 2026) by both accounts; reported in issue #62 on 23 Oct 2026, after the entry here was written. No decipherment in the volume or in print (Parisi, Galende Diaz, Tomokiyo, Quirantes).",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -158,7 +158,8 @@
   {"date": "2026-10-23", "kind": "sibling key", "what": "Bergenroth's Gran cifra list (BNE MSS 20.211/52), thought not online, read from Arturo Quirantes's 2018 photocopy and transcription of the sheet (about 75 code groups, texts/bergenroth_gran_cifra_codes.tsv) and compared with no. 94 (research/reading_audit/b27_esp94_berg.py): 1 of 12 comparable firm readings agrees (mny/muy = de), 11 differ (que qa/raz, se qag/pix, no pif/quem, lo nyb/pux, como lux/mad, por pat/rau ...). Not this letter's code. Six open no. 94 groups share a Bergenroth spelling (nnl era, li aun, nym en, luy capitan, nen para, nol es): not adopted, flagged for review.", "result": "failed"},
   {"date": "2026-10-23", "kind": "verification", "what": "Partial reading scored (b17_score.py, es): 0.157 clean (13/83), explicit holes 0.253 (21/83). The holes are mostly code groups without a key. Kept decoded, not read.", "result": "partial", "technique": ["language-model scoring"]},
   {"date": "2026-10-23", "kind": "reading", "technique": ["plaintext matching"], "what": "v6 spelling check (23 Oct 2026, research/reading_audit/v6_spelling_files.txt): no94_partial_reading.md (Brackx's normalised spelling) aligned letter by letter with his decipherment's P: lines (no94_decryption.md; v6_charalign.py): editorial accents off, Puertocarero, canpo, elecion, Ugo, ANYMA, QUISSO as the clerk's clear text and the key letters give them; code words keep his labels; no word changed. Rescored with research/reading_audit/v2_score.py: texts/no94_partial_reading.md plain 0.163 -> 0.163, explicit holes 0.263 -> 0.263. The plain share falls with period spelling against a modern word list; the explicit-hole share, the bar for period spelling, is unchanged or the change comes from the new header lines in files without a '## Reading' heading. No state changes.", "result": "worked"},
-  {"date": "2026-10-24", "kind": "verification", "technique": ["other"], "what": "Method restored: key obtained by Michael Brackx's ciphertext-only annealing of the homophonic alphabet (key recovered from ciphertext-only); text not read, class stays not read. The 22-24 Oct reading audit had set the method to not solved because the class was not read; George Lasry (24 Oct 2026) separates the two.", "result": "partial"}
+  {"date": "2026-10-24", "kind": "verification", "technique": ["other"], "what": "Method restored: key obtained by Michael Brackx's ciphertext-only annealing of the homophonic alphabet (key recovered from ciphertext-only); text not read, class stays not read. The 22-24 Oct reading audit had set the method to not solved because the class was not read; George Lasry (24 Oct 2026) separates the two.", "result": "partial"},
+  {"date": "2026-12-01", "kind": "literature search", "what": "Prior work recorded: Paolo Rosson's reading of no. 94, published online 4 Oct 2026 (pangoleen/cipher-readings, espagnol-318/README.md; listed by Tomokiyo), reported by him in issue #62 on 23 Oct 2026, before Brackx's of 21 Oct and independent of it; found after the entry here was written and not used for it. prior_solution set to 'online', found 'after reading'. His README read 1 Dec 2026 (44 signs for 20 letters, 36 of 100 code words; writer Juan de Lanuza; original key 'Cifra del visorrey' at RAH 9/15 ff. 1-6; his findings, not checked). The two keys not yet compared.", "result": "partial"}
  ],
  "outcome": {"validation": {"date": "2026-10-21", "model": "es-golden-age", "file": "validation.tsv", "tokens": 3127, "types": 58, "tokens_per_type": 53.91, "score": -2.351, "nulls": {"random keys": {"n": 200, "mean": -4.578, "sd": 0.279, "max": -3.962, "z": 8.0, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.154, "sd": 0.029, "max": -3.12, "z": 27.5, "p": 0.1429}}, "power": -2.374, "verdict": "pass", "notes": "claimed per-occurrence score -2.351; polyphony 0.0; 269 unread tokens left out; annealer on the real text from random keys reached -2.374"}, 
   "method": "key recovered from ciphertext-only",
@@ -217,6 +218,13 @@
     "who": "bergenroth",
     "role": "pointer",
     "note": "his Gran cifra reconstruction (muy = de; BNE MSS 20.211/52, via Quirantes 2018) agrees with mny = de"
+   },
+   {
+    "who": "rosson",
+    "role": "prior solution",
+    "note": "earlier, independent reading of no. 94 published online 4 Oct 2026 (pangoleen/cipher-readings, espagnol-318): sign alphabet rebuilt from the letter, 36 of 100 code words; writer identified as Juan de Lanuza, original key located at RAH 9/15; found here after the entry was written, not used",
+    "date": "2026-10-04",
+    "source": "https://github.com/pangoleen/cipher-readings/blob/main/espagnol-318/README.md"
    }
   ],
   "notes": "Status: in progress. The content (Seminara and its aftermath, Portocarrero's death, Hugo de Cardona's faction, 800 peones, a proposed election among the captains) is readable in outline; single words stay provisional. 22 Oct 2026, reading audit: no. 94 decoded, not read (about 90 code groups open, holes in most sentences); class read in part -> not read, method -> not solved; the ciphertext-only alphabet stands.",

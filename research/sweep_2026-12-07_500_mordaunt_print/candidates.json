@@ -1,0 +1,59 @@
+[
+  {
+    "year": 1659,
+    "date": "15 April 1659",
+    "title": "Unknown correspondent (possibly Silius Titus) to John Mordaunt, 15 April 1659 (coded meeting place and participant)",
+    "correspondents": "Unknown writer, possibly Silius Titus, to John Mordaunt",
+    "place": "England likely",
+    "language": "English",
+    "region": "England",
+    "period": "1651-1700",
+    "shelfmark": "John Rylands Research Institute and Library, English MS 55 (Spencer 19140), Coate edition no. 13",
+    "folio_note": "Coate pp. 6–7, no. 13. The Historic Manuscripts Commission transcribes the same item under Lord Braye's manuscripts, p. 192. Manuscript page or folio number was not independently confirmed.",
+    "cls": "C",
+    "status": "Two scholarly editions preserve the same unglossed code groups for a royalist courier, a meeting place and a participant. Coate gives contextual hypotheses for two values.",
+    "why": "The remaining groups identify where Mordaunt met another participant in Restoration negotiations and who attended.",
+    "importance": 2,
+    "solvability": 2,
+    "difficulty": 3,
+    "score_note": "The residual consists of two small spans and a repeated bearer code. Complete reading depends on a matching key or correspondence.",
+    "verify": "Collate the manuscript, examine potential Titus and Massey cipher material, and compare the documented 1659 negotiations with an independently aligned reading.",
+    "source": "Historic Manuscripts Commission, Tenth Report, Appendix VI (1887), p. 192, and Mary Coate, The Letter-Book of John Viscount Mordaunt, 1658–1660 (1945), no. 13.",
+    "seen": "image",
+    "access": "online",
+    "needs_archive_scan": "no",
+    "access_note": "Exact group sequences are printed in both public editions. The original Rylands letter-book was not visually collated.",
+    "links": [
+      {"label": "HMC p. 192, full letter with figures", "href": "https://archive.org/download/manuscriptsofmar00grea_0/page/n201/mode/1up"},
+      {"label": "Coate p. 6, no. 13 title and date", "href": "https://archive.org/download/in.ernet.dli.2015.227199/page/n27/mode/1up"},
+      {"label": "Coate p. 7, figures and editorial note", "href": "https://archive.org/download/in.ernet.dli.2015.227199/page/n28/mode/1up"},
+      {"label": "Tomokiyo's Charles II and royalist cipher survey", "href": "https://cryptiana.web.fc2.com/code/charlesii.htm"},
+      {"label": "Hyde–Barwick key transcription", "href": "https://github.com/dbourdeau/cyphersolver/blob/main/targets/hyde/barwick_key.py"},
+      {"label": "Brown's later study of the Rylands manuscript", "href": "https://doi.org/10.7227/BJRL.94.2.2"}
+    ],
+    "vetting": {
+      "gate": 1,
+      "date": "2026-12-07",
+      "by": "dbourdeau with Codex",
+      "seen": {
+        "kind": "transcription",
+        "where": "https://archive.org/download/manuscriptsofmar00grea_0/page/n201/mode/1up",
+        "extent": "Full HMC letter and Coate abstract visually checked. Six group occurrences and five distinct values. The principal remaining span consists of two values for a place or related phrase and two for a person or title.",
+        "cipher": "The bearer is identified twice as 120. The writer regrets missing a meeting at 582.147 where Mordaunt and 95.365 were present. SHA-256 of the six groups joined by single spaces, with no trailing newline, is 9be1e61f2a5ee67eba08fd8c9e10ec09954590e88a7325bca64d8561b8f6b2d4."
+      },
+      "prior_art": {
+        "decode": "Exact date, sender hypothesis, Rylands shelfmark and cipher values checked against project ledgers and indexed DECODE searches. No matching exact record or reading surfaced.",
+        "tomokiyo": "The Charles II and Wallis surveys give other Mordaunt interception history and Massey's later numerical key structure. Neither gives an exact reading of this April 1659 letter.",
+        "lasry": "No exact dated cryptanalytic reading was found in targeted correspondent, shelfmark and cipher group searches.",
+        "edition": "HMC prints the entire text with the five numerical values unglossed. Coate repeats the groups, says the key was not found, and reports a search for the referenced March 16 dispatch in the Clarendon, Nicholas and Mordaunt papers. She suggests that Titus may be the writer, that 365 may refer to Waller, and points to Massey using 120 for himself in a March 1660 letter to Hyde.",
+        "literature": "The HMC text and the later edition have the same cipher values in the same roles. Brown's bibliographical study concerns the preparation and incompleteness of the letter-book. The contemporary related documents cited by Coate establish context and possible identities."
+      },
+      "key_check": "The published Hyde–Barwick direct lookups for 120 / 582 147 / 95 365 yield se / Fleet er / ja resist and do not fit the HMC syntax. Tomokiyo's published reconstruction image of the 1660 Massey–Hyde alphabet covers only figures 1–43. The few printed vocabulary examples alongside it also lack the exact target groups. A conservative OCR match against the aligned Hillier Titus material of 1648 establishes no independent mapping for the five values and cannot exclude the 1648 cipher conclusively.",
+      "duplicates": "The 1887 HMC text and 1945 Coate abstract are two publications of one item, counted together. Existing catalogue 472 and closed leads 909 and 975 concern different correspondents, dates and manuscript holdings.",
+      "searches": [
+        {"query": "Mordaunt Titus Massey 15 April 1659 582 147 95 365 English MS 55", "result": "Two complementary editions and Coate's contextual hypotheses. No confirmed place or participant lookup found."}
+      ],
+      "verdict": "open"
+    }
+  }
+]

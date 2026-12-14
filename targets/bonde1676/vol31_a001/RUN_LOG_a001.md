@@ -1,0 +1,9 @@
+# a001: run log extract (lines about a001 from the session's RUN_LOG.md, 10 Dec 2026 UTC, copied unchanged)
+# No RUN_RECORD.tsv was kept for this run: model id and effort of the agents that transcribed, decoded and read blind were not recorded in the log. That is a gap in our record.
+
+- 12:38 FREEZE a001 tx md5 9d3fdb3b1adea06d3061d616bc099d6d + KEY_v10 copy (f780c0f3) stamped, manifest 3a9a9e76...
+- 12:38 PRIOR_ART v1.0 stamped 5f5340a8...
+- 12:38:44 decode a001 (first pass) -> 12/12 units S; stamped 12:39:03 (09f0422f...); ledger+controls stamped 12:39:48 (55a4e6e7...): key shuffle 0/5000 both seeds; ciphertext shuffle 0/5000, rank 1 of 5001, both seeds
+- 12:41 PRIOR_ART v1.1: V31-02 memorial = copy of GLOSSED R0003797 262R ff. -> not a candidate. stamped ba8e0916...
+- 12:55:00 a001 blind-reader input (/home/claude/trackB/a001_blind_in_v1_0, manifest d3750985...), 300 dpi PNG crops + READING_BRIEF.txt; no transcription included.
+- 2026-12-11: PR package assembled and stamped by an AI agent (claude-opus-5-5, session https://claude.ai/code/session_01P5UF3myhVjFtgU9vTMj1qn); decode, ledger and controls re-run with scripts/ (relative paths): byte-identical.

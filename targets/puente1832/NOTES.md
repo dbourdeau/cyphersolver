@@ -33,6 +33,24 @@ out of both numerator and denominator. Holes by words, as `v10_relabel.py` count
 (oc[?], c[?], pr[?], [?]s, and c[?]m[?], which has two holes) and four supplied letters (S[r], dificulta[d], d[a], r[ecurs]os) = 25 holes; "149 words" is v10's unit (read words plus hole count); **0.86 -> 0.832 (124 of 149)**.
 The class stays read in part. Remaining gaps and Escalation unchanged.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py puente1832` apply `decode.py`'s vowel-mask KEY (- a, i e, x i, . o; u and
+the consonants as written; capital X a real x) to `transcription.txt` and compare the result with `reading.txt`. The
+page is one run (the reading's sentences do not follow the 22 lines); V.E. is clear and kept as an anchor; the dateline
+is left out on both sides. A [?] and a bracketed group of the transcription ([r], [-], [icurs]) are open; in the reading
+[?] is a hole. Words are counted over the 132 cipher words that carry a value.
+
+123 of 132 cipher words are exactly the key's output (93.2%); 4 differ with a mark, 5 fall in unread stretches, and 15
+[?] signs are open; units 511 of 513 valued signs exact. Two differences had no mark: *impondrá a V.E.*, where the
+cipher has no *a* after *xmp.ndr-*, and *r[ecurs]os*, whose first *r* the alignment puts in the bracket. Marks added in
+`reading.txt`, no letter changed: impondr[á] [a] (the alignment takes the cipher's final *-* for the inserted *a*, so
+the bracket covers both) and [recurs]os, with a header and a "## Reading" heading above the text (v2_score reads only
+the body, so its word count stays 148). The replay now finds every difference marked. The two new holes take the
+v10 count from 124 of 149 to 122 of 149 (0.819; read_share in the profile not yet re-run). The check is weak: only the
+vowels are enciphered, so the consonants of the transcription are the plaintext's own letters, and the key was
+recovered from this page.
+
 ## Remaining gaps
 - line 4 (five words) and the end of line 3 ("que oc...") - blocker: illegible; cursive vowel marks run together, single scan
 - words in lines 5, 8, 10, 14, 17, 19 and the Sr. named in line 10 - blocker: illegible; single scan

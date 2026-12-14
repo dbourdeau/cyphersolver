@@ -49,7 +49,7 @@ Files: `transcription.txt` (both copies, groups line by line), `decryption.txt` 
 
 ## Method and prior work
 
-Method: (1) the key was rebuilt by crib. A ciphered troop list in the file (fols. 73 and 82) was aligned with its clear draft (fol. 74); totals and officers’ names fixed the numbers and the first values, then the alphabetical structure of the table. (2) The key was frozen (SHA-256 fingerprint recorded) and applied to pages never opened before: a German letter to von Müllern (fol. 100, 93% of words recognised) and two pages of a letter to the King (fols. 78v and 79r, 96%). By the same measure, control keys (permuted values, shuffled groups) reach at most 77–80%. (3) Charles XII’s letter was read by comparing the two copies. (4) Brice Dudout checked the doubtful numbers blind on the image (16 points).
+Method: (1) the key was rebuilt by crib. A ciphered troop list in the file (fols. 73 and 82) was aligned with its clear draft (fol. 74); totals and officers’ names fixed the numbers and the first values, then the alphabetical structure of the table. (2) The key was frozen (SHA-256 fingerprint recorded) and applied to pages never opened before: a German letter to von Müllern (fol. 100, 93% of words recognised) and two pages of a letter to the King (fols. 78v and 79r, 96%). By the same measure, control keys (permuted values, shuffled groups) reach at most 77–80%. (3) Charles XII’s letter was read by comparing the two copies. (4) Brice Dudout checked the doubtful numbers blind on the image (16 points), on two sheets that AI agents built and scored (see "Sign checks" below).
 
 Prior work, checked on 27 October 2026: Daniel Bourdeau’s catalogue lists no. 599 as open, not attempted. We found no edition of this letter: not in Konung Karl XII:s egenhändiga bref (Carlson, 1893, autograph letters only), nor in the Handlingar rörande Skandinaviens historia, nor by web search (Swedish, English, German). The Historiska handlingar volumes and the Riksarkivet registers are not searchable online. What we present is a reading of the Stade cipher copies. The Rådet’s clear copy is probably kept in the Riksarkivet; we have not consulted it.
 
@@ -118,6 +118,10 @@ words printed outside brackets; these 13 words stay unmarked in the text. No let
 the page, "334 values" (twice) became "339 values" and "spelling of the copies kept" became "spelling normalised
 (doubled consonants, å, ä, ö)".
 
+## Verification 12 Dec 2026 (ajbeling, issue #1955)
+
+AI agents compared the Rådet copy, fol. 83r, L01-L08 with the image: L01-L04 (47 groups) were transcribed before the transcription was opened, L05-L08 (47 of 49 groups; the last two of L08 fell outside the crop) blind by a second agent; all groups agree with `transcription.txt` (65 in L03, the [B.B.] after 43 in L02, 345 337 in L08, the overwritten 8 in 32 58). One difference in a file: the clear word after 705 in L04 reads *oss* (o + a looped ß-like sign), as in `reading.md` and in the envoys' copy (*med oss*); `decryption.txt` had [och] and now reads [oss ?]. No cipher group changes. The clear text, the probable values and the envoys' copy were not covered. No person checked the images.
+
 ## Remaining gaps
 
 - group 212 in `bo-s-tag-are-i-212-t` (Rådet copy) and the garbled `slores` - blocker: no-key-material; no table of this cipher survives in the file, 212 is the first ending of the table and the clear text before it is poorly read
@@ -133,3 +137,7 @@ The rest of the Stade file (Rep. 5a Nr. 670) holds further cipher letters not co
 - [x] print: 27 Oct 2026, Carlson's autograph letters, Handlingar rörande Skandinaviens historia and a web search in Swedish, English and German found no edition; not repeated in this recount
 - [x] key-rebuild: the key was rebuilt from the ciphered troop list and its clear draft, then the alphabetical order of the table
 - [n/a] retry: the probable values rest on the table's alphabetical position and the sense, with no further text to test them on; not rerun in this recount
+
+## Sign checks: moved from human_check (19 Nov 2026)
+
+Daniel Bourdeau's review of PR #789 (19 Nov 2026) asked who prepared the sheets behind `outcome.human_check`, which the schema defines as a check against the image without AI help. Here AI agents prepared them: they chose the places, cut the images, built the two HTML sheets (C01, 5 places, and C03, 11 places, both 27 Oct 2026) and scored the answers; Brice Dudout, the contributor of the reading, only answered. The record therefore moves to `outcome.sign_check`, two sheets. C01: [B.B.] confirmed, 58, 61. 43. and 838 as read, and a clear word answered "wirl ?" (read wil(l)); its options were candidate numbers and words, not only shapes. C03: 108, 43, 68, 160, 169 and 25 as the reading needs; at four places the copy has another number than the sense wants (179 for 149, 296 for 269, 31 for 35, 108 for 908), the clerk's slips listed above; one answer "other" (689 and another digit). Neither sheet had a control and no selection rule was written apart, so neither meets the level "AI decipherment, human-checked on a sample of signs". A later sheet (T, 18 Nov 2026: 10 numbers and 2 controls, all answered as expected) is in the contributor's working folder; it is not recorded here, because its rule and answers are not in the repository.

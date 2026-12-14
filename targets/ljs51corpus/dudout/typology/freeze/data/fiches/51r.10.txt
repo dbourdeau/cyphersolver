@@ -1,0 +1,23 @@
+# UNITÉ 51r.10
+
+## Record chains_all.json : 51r.10
+- style: "small cursive numeral- and letter-like signs (same family as 50v.1): ha-loop, kaf-sin 'كس', ى, 3/٣, ٢, triangle-cup, ٧, lam-alif-like 'لا'; dividers a dotted stem; every line ends with a divider"
+- red_gloss: false
+- technique_note: "intro 51r l.8-9: ثم كتبت بعد هذا البيت المفرد [?] للغز صاحب الجامع في اللغة لانها قريبة في معنى الغيبة ولانها مشكلة وهما; after it 51v l.3: واسقطت الفي الاطلاق فحله وهو = 'I dropped the two alifs of itlaq (the rhyme-lengthening alifs); he solved it, and it is'"
+- notes: "The phrase on 51v l.3 reads الفي الاطلاق (dual, 'the two itlaq alifs'), not 'الف لا في الاطلاق' as in the page-pass draft; it matches the two alifs written apart at the verse ends. Worm holes at the left margin of 51v l.1-6."
+- fit_check: "fits: 70 signs (segmenter, not recounted) vs 68 letters without the two itlaq alifs (70 with them); 19 words, 20 groups; dividers 22 including line-end dividers."
+- answered: "yes"
+- plaintext.text: "احين علمت انك نور عيني واني لا ارى حتى اراك / جعلت مغيب شخصك عن عياني يغيب كل مخلوق سواك"
+- style de la chaîne citée 50v.1: "small cursive numeral- and letter-like signs: 7/V, 3-like, kaf-sin 'كس', ha-loop, 'ى', inverted U, '٢', triangle-cup, long flat bar; dividers a dotted stem; line ends with a divider"
+
+## Ligne keys_eye/REPORT.md
+| 51r.10 | 68 | 68 | 68 | 19 | 5 | 100.0% / 100.0% (63 occ.) | n/a | consistent: 68 = 68 (the two itlaq alifs not enciphered; record 70), 19 groups = 19 words, one letter per shape; ا / و near twins told apart by the cap |
+
+## keys_eye/51r.10.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 68
+- letters: 68
+- measures: {"signs_total": 68, "letters_total": 68, "aligned_pairs": 68, "surplus_signs": 0, "dropped_letters": [], "shapes": 19, "singleton_shapes": 5, "singletons": ["S12", "S15", "S17", "S18", "S19"], "repeated_occurrences": 63, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}, "shapes_with_two_or_more_letters": {}}
+- verdict: "consistent: 68 signs = 68 letters, 19 groups = 19 words; one letter per shape and one shape per letter"
+- notes: "Rows 51r l.10-13 (image 0084_0106) and 51v l.1-2 (image 0084_0107). By eye 11 + 11 + 12 + 12 + 11 + 11 = 68 signs (record 70 from the segmenter): the two itlaq alifs are not enciphered, as the compiler says (واسقطت الفي الاطلاق); 19 groups (the record's 20 / 22 counted line-end dividers). The first sign of 51v l.1 (ع of عن, x 1450-1500) lies right of the usual text block. ا (Lp, cap to the right) and و (Wl, cap curving up-left) are near twins told apart by the cap (m_alif_waw.png); ك is a loop-headed ے (Kl) and م a hook-headed ے (Mh). Not the 50v.1 alphabet: the same stock of shapes takes other letters (Js = ق here, ج there; Dh = ي here, ا there)."
+- fit_against_record_wording: {"record_text": "احين علمت انك نور عيني واني لا ارى حتى اراك جعلت مغيب شخصك عن عياني يغيب كل مخلوق سواك", "record_letters": 68, "cipher_form_letters": 68, "letters_matching_in_order": 68, "differences_cipher_vs_record": [], "record_words": 19}
