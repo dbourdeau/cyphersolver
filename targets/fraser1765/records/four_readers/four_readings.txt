@@ -1,0 +1,152 @@
+# Four blind readings of the Fraser 1765 cipher postscript, aligned unit by unit (17 Nov 2026, final-text worker).
+# Readers: SA, SB = the solver's two blind helpers (output/fraser1765_2026-11-17/helper_crops/helperA|B/transcription_*.txt);
+#          VA, VB = the verifier's two blind helpers (output/fraser1765_verify_2026-11-17/helpers/helperA|B.txt).
+# Notation per reader: one unit per space-separated token. A bare letter = the reader's reading, not marked doubtful.
+# [a/b/..] = the reader marked this unit doubtful (inline bracket, "[x?]", or a note naming that letter); first = their
+# first choice. A unit may hold two letters where a reader saw two signs (e.g. tt, hl, ov, kh, an, in).
+# "-" = the reader has no letter in this unit. Capitals are written lower case; J is the same letter as I.
+# Interlinear letters (P1L05 w2 v; P1L13 w1 o) are included at the place three readers put them.
+# A doubt between capital I and J is not a doubt (same letter); SA and SB wrote J at P1L08.6.
+# Only notes about a particular letter count as marks; general remarks ("many v could be o") do not.
+# Fields: slot | line.word | SA | SB | VA | VB | sense (what the context suggests) | accept (mechanical forms accepted
+# as a word of the period, a name, or a split/abbreviated part whose other half is on the page)
+1|P1L01.1|l y m [v/o] [p/s]|l y m [v/o] [p/s]|[q/l] y m [v/o] p|[q/l] y m [v/o] p|after|after
+2|P1L01.2|b [p/q] [n/r] m n i c|b p n m n i c|b p n m n i c|b p [n/r] m n i c|writing|writing
+3|P1L01.3|m o n [k/h]|m o n [k/h]|m o n [k/p]|m o n [k/p]|this|this
+4|P1L01.4|[tt/w/u] v m m v p|[u/tt] v m m v [p/k]|u [v/o] m m [v/o] p|u [v/u] m m [v/o] p|letter|letter
+5|P1L01.5|n|n|n|n|I|i
+6|P1L01.6|x n [k/h] [r/v] [g/q] m g o [ov/ou] x|x n k r g m g o o x|x n k r [g/q] m g o [v/o] x|x n k r [q/g] m g o v x|dispatched|dispatched
+7|P1L02.1|q [i/']|q [i/']|[q/g] i|[q/g] i|an|an
+8|P1L02.2|n [s/o] x n q i|n [e/o/s] x n q i|n i x n q i|n i x n q i|Indian|indian
+9|P1L02.3|[h/k] y [y/f]|[h/k] y y|h [y/g] y|h y y|off|off
+10|P1L02.4|b [n/r] m o|b [n/r] m o|b [n/r] m o|b n m o|with|with
+11|P1L02.5|n n|[n/r] [n/r]|n n|n n|it|it
+12|P1L02.6|w [l/b] m|w l m|w l [m/n]|w l m|but|but
+13|P1L02.7|b [q/g] k|b q k|b q k|b q k|was|was
+14|P1L02.8|[k/h] h h [s/o]|k k h [o/d]|k k h [w/v]|k [k/h] h [v/o]|soon|soon
+15|P1L02.9|n i [g/q] [h/k] [p/s] t|n i g h p t|n i [y/g] h p t|n i [g/y] [h/k] [p/f] t|inform-|inform
+16|P1L03.1|[v/o] x|v x|v x|v x|-ed|ed
+17|P1L03.2|m o g m|m o [q/g] m|m o q m|m o q m|that|that
+18|P1L03.3|m o v p o|m o v p o|m o [v/o] p [o/v]|m o v p v|there|there
+19|P1L03.4|b v p o|b v p o|b [v/u] p [v/o]|b v p v|were|were
+20|P1L03.5|h m o v p [k/h]|h m o v p k|h m o [v/o] p k|h m o v p k|others|others
+21|P1L03.6|b q n m n i [o/e/c]|b q n m n i o|b q n m n i [e/o]|b q n m n i [e/o]|waiting|waiting
+22|P1L03.7|m h|m [h/k]|m h|m [h/k]|to|to
+23|P1L03.8|m [g/q] [s/o] o|m g s o|m q s [v/o]|m q s v|take|take
+24|P1L04.1|[n/wn] m|[n/wn] m|[n/w] m|[n/w] m|it|it
+25|P1L04.2|y p [hl/kl] t|y p h [t/b]|y p [h/l] t|y [p/k] h t|from|from
+26|P1L04.3|o [n/r/x] t|o [n/?] t|o [h/n] t|o [h/k] t|him|him
+27|P1L04.4|n|n|n|n|I|i
+28|P1L04.5|u l [g/q] [s/o] n u f|u l g s n u [f/s]|u l g s n u f|u l g s n u [f/p]|luckily|luckily
+29|P1L04.6|o q x|o q x|o q x|o q x|had|had
+30|P1L04.7|n l [k/h] m|n l k m|n l k m|n l k m|just|iust
+31|P1L04.8|m n [t/l] o|m n t o|m n [l/t] o|m n [l/t] [v/o]|time|time
+32|P1L05.1|m h|m h|m h|m h|to|to
+33|P1L05.2|[p/s] v g h [c/e] v p|h o g h e v p|[p/f] [v/o] g h e v p|[h/p] v g h e v p|recover|recover
+34|P1L05.3|n m|n m|n m|n m|it|it
+35|P1L05.4|w v y [h/k] p o|w v y h p o|w [v/o] y h p [o/v]|w v y h p [v/o]|before|before
+36|P1L05.5|[a/u] m|a m|[a/u] m|[a/n] m|it|it
+37|P1L05.6|y o [u/n] [u/w]|y o u u|y v u u|y [v/o] u u|fell|fell
+38|P1L05.7|n [i/r]|n i|n i|n i|in|in
+39|P1L05.8|m h|m h|m h|m h|to|to
+40|P1L05.9|m o [u/v] n p|m o v [n/r] p|m o [v/u] n p|m o [v/u] [n/r] p|their|their
+41|P1L06.1|o q i x [k/h]|o q i x k|o q i x h|o q i x h|hands|hands
+42|P1L07.1|[h/st/sk] o b|[h/s] o b|m o b|m o b|the (conjecture)|the
+43|P1L07.2|k [g/q] l [an/on/au] h l k|k g l [an/on/am] h l k|k g l [an/xn/au] h l k|k q l [m/a] h l k|Sautous (Sauteurs)|sautous
+44|P1L07.3|[k/h] h l k|k h l k|k h l k|k h l k|Pous (conjecture: Potawatomi)|pous
+45|P1L07.4|[h/b] y|h y|h y|h y|of|of
+46|P1L07.5|k m|k m|k m|k m|St|st
+47|P1L07.6|n h k o [x/v] o|n h k o [v/o] o|n h k [v/o] x [o/v]|n h k [v/o] [x/a] o|Joseph|ioseph
+48|P1L08.1|q i x|q i x|q i x|q i x|and|and
+49|P1L08.2|[r/v] q p [u/n] m|[r/v] g p u m|r q p - m|[r/v] q p - m|part|part
+50|P1L08.3|[h/b] y|h y|h y|h y|of|of
+51|P1L08.4|k v [e/c] v p q u|k v [e/c] v p q u|k v [e/c] v p q u|h v [e/c] v p q u|several|several
+52|P1L08.5|h m o v p|h m o v p|h m o v p|h m o v p|other|other
+53|P1L08.6|i [q/g] m n h i k|i q m n h i k|i q m n h i k|i [q/g] m n h i k|nations|nations
+54|P1L09.1|g q t o|g q t o|g q t v|g q t v|came|came
+55|P1L09.2|o v p o|o v p o|o v p v|o v p v|here|here
+56|P1L09.4|q i x|q i x|q i x|q i x|and|and
+57|P1L09.5|q y m v p|q y m v p|q y m [v/o] p|q y m v p|after|after
+58|P1L09.6|c [u/v] m m n i c|c v m m n i c|c [v/u] m m n i c|c [v/u] m m n i c|getting|getting
+59|P1L09.7|x p l i [s/f]|x p l i s|x p l i s|x p l i s|drunk|drunk
+60|P1L10.1|m [k/h] h [s/a]|m h h s|m h h [s/r]|m h h [s/r]|took|took
+61|P1L10.2|q u [u/w]|q u w|q u [w/v]|q u w|all|all
+62|P1L10.3|f f|[f/t] f|[t/f] f|[t/f] f|my|my
+63|P1L10.4|t v i|t v i|t [w/v] i|t v i|men|men
+64|P1L10.5|r p i [k/h] h i v p [k/h]|r p i k [kh/hh] i v p k|r p i k h i v p k|r p i k h i v p k|prisoners|prisoners
+65|P1L10.6|n|n|n|n|I|i
+66|P1L10.7|[v/o] k [g/q] [g/q] [r/v] v x|v [k/h] g g r v x|v k g q r v x|v k g [q/g] r v x|escaped|escaped
+67|P1L10.8|f f [k/h] v u y|[f/t] f k v u y|[t/f] f k [v/o] u y|[t/f] f k v u y|myself|myself
+68|P1L11.1|w l m|w l m|w l m|w l m|but|but
+69|P1L11.2|o v [q/g] p n i c|o v q p n i c|o v q p n i c|o v q p n i c|hearing|hearing
+70|P1L11.3|m o g m|m o q m|m o q m|m o q m|that|that
+71|P1L11.4|m o v f|m o v [f/s]|m o [v/u] f|m o v [f/p]|they|they
+72|P1L11.5|b v p v|b v p v|b [o/v] p [v/o]|b v p v|were|were
+73|P1L11.6|c [h/k] n i c|c h n i c|c h n i c|c h n i c|going|going
+74|P1L11.7|m h|m h|m h|m h|to|to
+75|P1L11.8|[r/v] l m|r l m|r l m|r l m|put|put
+76|P1L12.1|m o v t|m o v t|m o [v/u] t|m o v t|them|them
+77|P1L12.2|m h|m h|m h|m h|to|to
+78|P1L12.3|a v [q/g] m o|a v g m o|a v q m o|a v q m o|death|death
+79|P1L12.4|n|n|n|n|I|i
+80|P1L12.5|c q [e/c] v|c q e [v/w]|c q e v|c q e v|gave|gave
+81|P1L12.6|t [f/s] o v [u/v] y|[f/t] f [v/o] v u y|t [b/s] - v u y|[t/f] [s/b] - v u y|myself|myself
+82|P1L12.7|[l/b] r|l r|l r|l r|up|up
+83|P1L12.8|m h|m h|m h|m h|to|to
+84|P1L12.9|m o v t|m o v t|m o v t|m o v t|them|them
+85|P1L12.10|m h|[m/in] h|[m/in] h|[in/m] h|to|to
+86|P1L13.1|[k/h] o q p o|[h/k] o q p o|[k/h] o q p [w/u]|[h/k] o q p w|share|share
+87|P1L13.2|m o v|m o v|m o [v/o]|m o v|the|the
+88|P1L13.3|y a m v|y a m v|y a m v|y a m v|fate|fate
+89|P1L13.4|o y|o y|o y|o y|of|of
+90|P1L13.5|[f/t] f|[f/t] f|t f|t f|my|my
+91|P1L13.6|r h [h/k] p|r h h p|r h h p|r h h p|poor|poor
+92|P1L13.7|t v i|t v i|t v i|t v i|men|men
+93|P1L13.8|[k/h] p|h p|h p|h p|or|or
+94|P1L13.9|v i a v [g/q] [e/c] h l p|v [i/r] a v g e h l p|v i a v g [e/c] h l p|v i a v [g/q] e h l p|endeavour|endeavour
+95|P1L14.1|m h|m h|m h|m h|to|to
+96|P1L14.2|[k/h] q|k [q/g]|k q|k q|sa-|sa
+97|P1L14.3|m n k y f|m n k y f|m n k y f|m n k y [p/f]|-tisfy|tisfy
+98|P1L14.4|m o v t|m o v t|m o v t|m o v t|them|them
+99|P1L14.5|[w/m/h] f|h f|w [f/p]|w [f/p]|by|by
+100|P1L14.6|m o n k|m o n k|m o n k|m o n k|this|this
+101|P1L14.7|k m v [r/v]|k m v r|k m v r|k m v r|step|step
+102|P1L14.8|n|n|n|n|I|i
+103|P1L14.9|u l [g/q] [s/o] n u f|u l g s n u f|u l g s n u f|u l g s n u [f/p]|luckily|luckily
+104|P1L15.1|r p v [k/h] v p [e/c] v x|r p v k v p e v x|r p v k v p e v x|r p v k v p e v [x/a]|preserved|preserved
+105|P1L15.2|m o u n p|m o v n p|m o v n p|m o v n p|their|their
+106|P1L15.3|u n e v k|u n e v k|u n e v k|u n e v [k/h]|lives|lives
+107|P1L15.4|q i x|q i x|q i x|q i x|and|and
+108|P1L15.5|[w/?] p h l [c/e] o m|[n/a] p h l c o m|w p h l c o m|w p h l c o m|brought|brought
+109|P1L15.6|m o [v/b] t|m o v [t/l]|m o [v/b] t|m o [v/b] t|them|them
+110|P1L15.7|m h|m h|m h|m h|to|to
+111|P1L16.1|q|q|q|q|a|a
+112|P1L16.2|x n k x h k [nmn/mn] h i|x n k [r/x] h k nmn h i|x n k [x/a] h k nmn h i|x n k x h k [nmn/nmu] h i|disposition|disposition
+113|P1L16.3|y h p|y h p|y h p|y h p|for|for
+114|P1L16.4|k v q [q/g] u|k v q q v|k v q [g/q] [v/u]|k v [q/g] [g/q] [v/u]|peace|peace
+115|P1L16.5|m o v f|m o v f|m o v f|m o v f|they|they
+116|P1L16.6|b [q/g] n m|b q n m|b q n m|b q n m|wait|wait
+117|P1L16.7|m h|m h|m h|m h|to|to
+118|P2L01.1|o v q p|o v q p|o v q p|o v q p|hear|hear
+119|P2L01.2|h y|h y|h y|h y|of|of
+120|P2L01.3|[t/l] p|t p|t p|t p|Mr|mr
+121|P2L01.4|[g/l/s] p h [c/e] q i|[l/g] p h c q i|g p h c q i|g p h c q i|Crogan (Croghan)|crogan
+122|P2L01.5|[q/g] p p n [e/c] q u|q p p n e q u|q p p n e q u|q p p n e q [u/v]|arrival|arrival
+123|P2L01.6|q m|q m|q m|q m|at|at
+124|P2L01.7|m o v|m o v|m o v|m o v|the|the
+125|P2L01.8|h [q/g] l|h q l|n q l|h q l|Oua-|oau
+126|P2L02.1|w q q c v|w q q c v|w q q c v|w q [q/g] c v|-bache|bache
+127|P2L02.2|q i x|q i x|q i x|q i x|and|and
+128|P2L02.3|c h|c h|c h|c h|go|go
+129|P2L02.4|q y m v p b q p x k|q y m v p b q p x k|q y m o p b q p x k|q y m v p b q p [x/a] k|afterwards|afterwards
+130|P2L02.5|m h|m h|m h|m h|to|to
+131|P2L02.6|m o v|m o v|m o v|m o v|the|the
+132|P2L02.7|[o/d/q] v i x v|o v i x v|p v i x v|p v i x [v/o]|rende-|rende
+133|P2L03.1|[c/e] h l k|[c/e] h l k|[e/c] h l k|e h l k|-vous|vous
+134|P2L03.2|b n m o|b n m o|b n m o|b n m o|with|with
+135|P2L03.3|m o v|m o v|m o v|m o v|the|the
+136|P2L03.4|p v k m|[p/f] v k m|p v k m|p v k m|rest|rest
+137|P2L03.5|n c h|n c h|n c h|n c h|I go|igo
+138|P2L03.6|q u h i c|q u h i c|q u h i c|q u h i c|along|along
+139|P2L03.7|b n m o|b n m o|b n m o|b n m o|with|with
+140|P2L04.1|m o v t|m o v t|m o v t|m o v t|them|them

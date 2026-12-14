@@ -1,0 +1,54 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "medici_2310 (cat. 2310) H1: ciphertext-only key fitted on MAP LXXII doc. 213r -> untouched blind doc. 214r (845 tokens)",
+ "measured_at": "2026-12-13T13:10:09Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "d8417326b037087509369b85854ab6644dc3f3a9e30db77809cbbe2383a9b727",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "637d36f92905a872ea5aa14e883df0dce4ef8ac16ebeb9a5a595044b2a84c939",
+  "key_v1.tsv": "404c8283034bb933362819369e3cda23fd11fb4a1cb2b555bb4affeb523e7ad7",
+  "holdout_v1.txt": "fb2e736c94115b04f3b8d0d50ed984485db3d99e32c3d20173d1304c758e730a",
+  "lexicon_it_v1.txt": "00198a5ddba46aa59b9fa76f916455b633649db80378286f3618057b8d6158d9",
+  "d214_blind_passA.txt": "82a7d22dfb4b1ba34bf1b2b98c1ab6f0d99c512c231e9ca9ddb646378a95ecea",
+  "d214_blind_passB.txt": "efd391302f12320ff8037707a3daaa3b87a7521903c620d9b3edd8f649f977da"
+ },
+ "git": {
+  "manifest_commit": "e6a55bcafbf7cc884c5cb33073cc172c9853bcfa",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-13T13:10:05Z"
+  },
+  "head_at_measure": "e6a55bcafbf7cc884c5cb33073cc172c9853bcfa"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.15.2",
+ "metric": "lex",
+ "groups": 844,
+ "coverage": 0.9751,
+ "score": 0.3707,
+ "controls": {
+  "n": 200,
+  "seed": 20261213,
+  "best": 0.1088,
+  "p95": 0.0839,
+  "mean": 0.039,
+  "sd": 0.0222,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 14.91,
+ "criterion": {
+  "threshold": 0.35,
+  "margin": 0.2,
+  "bar": 0.35
+ },
+ "verdict": "VALIDATED"
+}
