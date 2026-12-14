@@ -35,36 +35,55 @@ WIRES = json.loads(read("wires.json"))
 HELD = json.loads(read("held.json"))
 
 
-def decode(n, witness="cipher"):
-    """Yield each dinome with both coordinates (body group.digit, starting at 1)."""
-    w = WIRES[n]
-    prefix = "B_" if witness == "B" else ""
-    order, fill = w[prefix + "order"], w[prefix + "fill"]
+def groups(n, witness="cipher"):
+    return " ".join(
+        s for s in read(f"texts/{n}/{witness}.txt").splitlines() if not s.startswith("#")
+    ).split()
+
+
+def unwrap(fields, w):
+    """Preserve raw addresses. An inserted or replaced reading has an explicit label."""
+    chunks = [(str(i), value) for i, value in enumerate(fields, 1)]
+    # Edit addresses count the opener. The chunks above count only the body.
+    edits = w.get("edits", "").split()
+    for op in sorted(edits, key=lambda s: int(re.match(r".(\d+)", s)[1]), reverse=True):
+        action, j, count, supplied = re.fullmatch(r"([DIR])(\d+)(?:\+(\d+))?(?:=(.*))?", op).groups()
+        pos, count = int(j) - 1, int(count or 1)
+        values = supplied.split(",") if supplied else ["?????"] * count
+        edited = [(f"{action}{j}:{i}", v) for i, v in enumerate(values, 1)]
+        if action == "D":
+            del chunks[pos-1:pos-1+count]
+        elif action == "I":
+            chunks[pos:pos] = edited
+        else:
+            chunks[pos-1:pos] = edited
+    payload = []
+    for i, (g, field) in enumerate(chunks):
+        assert re.fullmatch(r"[0-9?]{5}", field), (g, field)
+        if i in (len(chunks)-3, len(chunks)-2):
+            continue
+        payload.append([(c, f"{g}.{d}") for d, c in enumerate(field, 1) if i >= 10 or d != 3])
+    if "alignment" in w:
+        it, payload = iter(payload), []
+        for step in w["alignment"]:
+            if step == "D":
+                next(it)
+            elif step == "M":
+                payload.append(next(it))
+            else:
+                assert step == "I"
+                payload.append([("?", "gap")] * (4 if len(payload) < 10 else 5))
+        assert next(it, None) is None
+    seq = [d for chunk in payload for d in chunk]
+    for shift in reversed(w.get("shifts", "").split()):
+        pos, delta = map(int, shift.split("/"))
+        seq[pos:pos+max(0, delta)] = [("?", f"gap{pos}")] * max(0, -delta)
+    return seq
+
+
+def invert(seq, order, fill, limit=None):
     width = len(order)
     assert sorted(order) == list(range(width)) and 0 <= fill <= 4
-    text = read(f"texts/{n}/{witness}.txt")
-    opener, *fields = " ".join(s for s in text.splitlines() if not s.startswith("#")).split()
-    assert int(opener[0]) % 2 == 0
-    body = []
-    for g, field in enumerate(fields, 1):
-        if n == "654" and g in (38, 39):
-            assert fields[35:39] == ["34142", "82613"] * 2
-            continue
-        if n == "538" and g == 47:
-            assert fields[45:48] == ["11333", "?????", "16130"]
-            continue
-        if field == "-":
-            field = "?????"
-        if n == "538" and g == 61:
-            assert field == "1929035730"
-        else:
-            assert len(field) == 5
-        body.extend((c, f"{g}.{d}") for d, c in enumerate(field, 1))
-    seq = [
-        item
-        for i, item in enumerate(body)
-        if not (i < 50 and i % 5 == 2) and not len(body) - 15 <= i < len(body) - 5
-    ]
     seq = seq[: len(seq) - fill]
     size = len(seq)
     assert size % 2 == 0
@@ -72,8 +91,34 @@ def decode(n, witness="cipher"):
     positions = (i for col in order for i in range(col, size, width))
     for pos, item in zip(positions, seq, strict=True):
         row[pos] = item
-    for (a, x), (b, y) in zip(row[::2], row[1::2], strict=True):
-        yield x, y, a + b, KEY.get(a + b, "?")
+    for i, ((a, x), (b, y)) in enumerate(zip(row[::2], row[1::2], strict=True)):
+        yield x, y, a + b, KEY.get(a + b, "?") if limit is None or i < limit else "?"
+
+
+def decode(n, witness="cipher"):
+    """Yield each dinome with both coordinates (body group.digit, starting at 1)."""
+    w = WIRES[n]
+    prefix = "B_" if witness == "B" else ""
+    opener, *fields = groups(n, witness)
+    assert (
+        opener[0] in "02468"
+        or (n in ("147", "240") and opener == "?????")
+        or (n == "177" and opener == "94602")
+    ), (n, opener)
+    if n == "654":
+        assert fields[35:39] == ["34142", "82613"] * 2
+        w = dict(w, edits="D39+2")
+    if n == "538":
+        assert fields[45:48] == ["11333", "?????", "16130"] and fields[60] == "1929035730"
+        w = dict(w, edits="D48 R62=19290,35730")
+    seq = unwrap(["?????" if x == "-" else x for x in fields], w)
+    if n == "538":
+        # Both halves of the ten-digit field are on the same physical group.
+        for i, (v, address) in enumerate(seq):
+            if address.startswith("R62:"):
+                part, offset = map(int, address[4:].split("."))
+                seq[i] = v, f"61.{5 * (part - 1) + offset}"
+    return invert(seq, w[prefix + "order"], w[prefix + "fill"], w.get("limit"))
 
 
 def collate(primary):
@@ -137,6 +182,8 @@ def decrypt(write=False):
     for n in WIRES:
         tape = list(decode(n))
         literal = "".join(t[3] for t in tape)
+        assert len(tape) == int(WIRES[n]["test"]["pairs"]), n
+        assert literal.count("?") == int(WIRES[n]["test"]["missing"]), n
         prefix = f"texts/{n}/"
         if n in HELD:
             sample = tape[165:235] if n == "627" else tape
@@ -172,6 +219,8 @@ def words(n):
                 continue
             old, mark, proposal = split
             head = "«" if old.startswith("«") else ""
+            if proposal.startswith("«"):
+                head, proposal = "«", proposal[1:]
             core = proposal.rstrip(".,»")
             suffix = proposal[len(core) :]
             if core == ":":
@@ -201,6 +250,10 @@ def edition(n, literal):
         .replace(" via the plenipotentiary in Riga", " через полпреда в Риге")
         .replace("To Kopp, Berlin", "Коппу, Берлин")
         .replace("number absent", "без номера")
+        .replace("Berlin", "Берлин")
+        .replace("Moscow", "Москва")
+        .replace("Riga", "Рига")
+        .replace("August", "августа")
         .replace("No.", "№")
         .replace("April", "апреля")
         .replace("May", "мая")
@@ -216,15 +269,70 @@ def edition(n, literal):
         .replace("July", "июля")
     )
     ru = " ".join(x[1] for x in items).strip().replace(" \n ", "\n\n")
-    return f"⟨{header}⟩\n\n{ru}\n\n⟨{end}⟩\n", items
+    return f"⟨{header}⟩\n\n{ru}\n" + (f"\n⟨{end}⟩\n" if end else ""), items
+
+
+def supplements(write):
+    """Parallel receptions and later image checks never enter the primary counts."""
+    out = ["witness\tdoc\tpairs\tliteral"]
+    for k, w in json.loads(read("copies.json")).items():
+        fields = w["groups"].split()[1:]
+        tape = list(invert(unwrap(fields, w), w["order"], w["fill"]))
+        assert w["order"] == WIRES[w["doc"]]["order"]
+        out.append("\t".join([k, w["doc"], " ".join(t[2] for t in tape), "".join(t[3] for t in tape)]))
+    project("copies.tsv", "\n".join(out) + "\n", write)
+
+    out = ["doc\tedits\tpair\tprimary\talternative\toutput"]
+    for n, ops in (("327", "R16=44390 R18=00529 R25=43480"),
+                   ("534", "R26=07183 R31=46218 R43=52224"),
+                   ("354", "D37 D52")):
+        w = WIRES[n]
+        fields = groups(n)[1:]
+        alt = invert(unwrap(fields, {"edits": ops}), w["order"], w["fill"])
+        for i, (a, b) in enumerate(zip(decode(n), alt, strict=True), 1):
+            if a[2] != b[2]:
+                out.append(f"{n}\t{ops}\t{i}\t{a[2]}\t{b[2]}\t{b[3]}")
+    project("alternatives.tsv", "\n".join(out) + "\n", write)
+
+
+def state(n, counts):
+    if n in ("181", "269"):
+        return "decoded, not read"
+    if counts["read_share"] >= .95 or (counts["cipher_words"] < 40 and counts["holes"] <= 2):
+        return "read"
+    return "read in part"
+
+
+def check_index(counts):
+    index = list(csv.DictReader(read("catalogue.tsv").splitlines(), delimiter="\t"))
+    assert len(index) == len(counts) == 109
+    assert {r["doc"] for r in index} == set(counts)
+    individual = set()
+    for row in index:
+        n = row["doc"]
+        w, c = WIRES[n], counts[n]
+        ids = list(map(int, row["catalogue"].split(", ")))
+        assert ids == w["catalogue"]
+        assert (669 in ids) == any(s.startswith("M316") for s in w["sources"])
+        individual.update(set(ids) - {669})
+        assert row["primary"] == w["witness"] and row["extent"] == w["extent"]
+        assert row["order"].split()[0] == w["code"] and int(row["width"]) == len(w["order"])
+        assert int(row["fill"]) == w["fill"] and row["state"] == state(n, c)
+        assert (int(row["words"]), int(row["holes"])) == (c["cipher_words"], c["holes"])
+        assert float(row["read_share"]) == c["read_share"]
+    assert len(individual) == 67
+    assert sum(r["extent"] == "continuous" for r in index) == 75
 
 
 def audit(write=False):
+    supplements(write)
     counts = {}
     for n, literal in decrypt(write).items():
         ru, items = edition(n, literal)
         project(f"texts/{n}/ru.txt", ru, write)
-        assert read(f"texts/{n}/en.txt").strip()
+        en = read(f"texts/{n}/en.txt")
+        assert en.strip() and en.count("[") == en.count("]"), n
+
         total = sum(kind in ("literal", "hole") for _, _, kind in items)
         holes = sum(kind == "hole" for _, _, kind in items)
         share = round(1 - holes / total, 6)
@@ -234,12 +342,14 @@ def audit(write=False):
     holes = sum(r["holes"] for r in counts.values())
     print(f"{total - holes}/{total} words, {holes} holes")
     if not write:
+        check_index(counts)
         outcome = json.loads(read("profile.json"))["outcome"]
         assert set(counts) == {t["doc"] for t in outcome["texts"]}
         for t in outcome["texts"]:
             c = counts[t["doc"]]
             assert all(t[k] == v for k, v in c.items())
-            assert t["state"] == ("read" if c["read_share"] >= 0.95 else "read in part")
+            assert t["state"] == state(t["doc"], c)
+            assert bool(t.get("floor_used")) == (t["state"] == "read" and c["read_share"] < .95)
         assert outcome["fraction_read"] == round(1 - holes / total, 6)
         for line in read("SHA256SUMS.txt").splitlines():
             expected, name = line.split("  ", 1)
