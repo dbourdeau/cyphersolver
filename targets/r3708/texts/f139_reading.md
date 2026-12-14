@@ -5,7 +5,7 @@
   Paris. Ce 9 juing 1588"), Gallica view 234 (f. 139v blank, view 235). Not a DECODE record. Same hand and monogram.
 * One page, six cipher runs and code numbers 9, 10, 11, 24, 38 (three times), 79, 98, 107. A contemporary hand wrote
   the plaintext over every run and over most code numbers.
-* The key read all 106 signs as it stands (`python targets/r3708/decode.py f139`), and each reading matches the gloss. This is
+* The key read all 107 signs as it stands (`python targets/r3708/decode.py f139`), and each reading matches the gloss. This is
   an independent check on the key: the glosses were not used to build it.
 
 > C'est chose veritable que le prevost des Marchans s'est retourné mettre en la Bastille. Je n'ay peu descouvrir au

@@ -1,0 +1,47 @@
+Strict key: 125 codes, 1 conflicting codes excluded.
+Excluded: 3883 烟/煙
+2199 before any merge (3163 excluded from body score)
+pos	code	period clear	strict Hong	prior source	status
+1	3163	洪	□		marker
+2	0022	丹	□		uncovered
+3	0678	京	□		uncovered
+4	2986	材	□		uncovered
+5	3362	料	□		uncovered
+6	3493	會	會	7150,t331	exact
+7	1684	已	□		uncovered
+8	4423	畢	□		uncovered
+9	4277	章	竣	t331	conflict
+10	4485	祖	□		uncovered
+11	4403	申	□		uncovered
+12	1046	楊	□		uncovered
+13	3874	熙	□		uncovered
+14	2972	本	□		uncovered
+15	3381	日	日	7150,t331	exact
+16	1692	回	□		uncovered
+17	0473	俄	□		uncovered
+18	1800	報	□		uncovered
+19	0781	告	告	t331	exact
+20	5311	續	□		uncovered
+21	1353	寄	□		uncovered
+22	5754	蔭	□		uncovered
+23	0652	冬	□		uncovered
+2199: 3/22 exact, 4/22 covered; null max 2; 0/4999 reach observed; adjusted p=0.0002; distinct donor wires=True; threshold pass=False.
+2049 old 2199-only projection: 洪丹京材料會□□□□□□□□□□□□□□□□本□□□□□□□□□□□□祖申□□□□楊熙□□□□□□□□□□□蔭□
+2049 strict Hong-only projection: 洪□□□□會□□□□商□□□次館□□□□現□□□□三□開□□二等參贊□□□三等□□□□□□□□□□商□□□□□□
+2049 combined projection: 洪丹京材料會□□□□商□□□次館□□□□現□本□□三□開□□二等參贊□祖申三等□□楊熙□□□□□□商□□□□蔭□
+2049 additions only (projected, no running clear reference)
+11	0839	商	7150
+15	2772	次	t331
+16	7644	館	t331
+21	4152	現	t331
+26	0004	三	7150,t331
+28	7086	開	7150
+31	0711	二	t331
+32	5878	等	t331
+33	0083	參	t331
+34	6421	贊	7150,t331
+38	0004	三	7150,t331
+39	5878	等	t331
+50	0839	商	7150
+2049: 12 prior + 13 added positions (of 56).
+Source collision: 4277 Sa 2199=章 Hong=竣 2049 positions []

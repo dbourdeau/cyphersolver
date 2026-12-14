@@ -1,4 +1,4 @@
-# Unidentified → Unidentified, Undated, BnF Français 3575 — f56r
+# Ventadour → Montmorency, December 1593 or later, BnF Français 3575 — f56r
 
 Status: no write-up of our own (result by George Lasry, presented on docs/fr3575f56.html)
 
@@ -19,6 +19,12 @@ This result is George Lasry's, obtained with ChatGPT Astra 6 and Anthropic Opus 
 - Ciphertext: 782 elements, 774 identified (99.0%)
 - Contents: The proposed surrender of the château of Clermont to the comte de Montgomery, the danger of alienating the religious party, and a recommendation for a judicial appointment.
 - Method category (our classification): key recovered from ciphertext-only; extent: complete
+
+## Writer, recipient and date (f. 56v)
+
+The back of the leaf (BnF Français 3575, f. 56v; Gallica view 117) carries the address "Monsieur / Monsieur le duc de Montmorency, pair et connestable de France" and a docket along the margin, "Mr de Ventadour", with an old number ("n° 8 … 845"). The recipient is therefore Henri I de Montmorency as Constable of France, an office he held from December 1593, and the docket names the Duke of Ventadour as the writer. Both were checked on the image on 14 December 2026. The letter is accordingly dated December 1593 or later; the earlier guess of c.1560s-70s does not fit. The exact year is not fixed: the letter's reference to electing a first president suggests the Toulouse parlement, whose first presidents changed in 1597 and 1600, but that is an inference.
+
+Lasry's reading is unchanged. A letter-by-letter comparison with an independent transcription of ours (two readers, November 2026) agrees with his text except at two groups both our readers had missed ("Leedict", line 5; "l'es[l]ection", line 14), where his reading is right; three letters he gives in brackets (the final t of "n'es[t]", "rvineroi[t]" and "escrip[t]", groups 35, 35 and 57) are legible on the image. The two cipher runs on f. 43r (fr. 3575 no. 29) are a different system, as Brice Dudout showed in issue #1123, and remain unread.
 
 ## His entry, as sent (excerpts and translations)
 
