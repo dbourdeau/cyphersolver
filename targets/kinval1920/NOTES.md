@@ -14,7 +14,7 @@ The report describes a brigade clearing Ozeryany, Chernichi and Turov after a sh
 - [W2](W2.txt), [pp. 64–65](https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=64), no. 31. The Hughes copy has 64 and 106 groups. After the first two groups of p. 65 it skips g66–74, counting from zero. Its platoon number and time agree with A. Agreement may reflect copying.
 - [W3](W3.txt), [p. 63](https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=63), no. 30. The Bieniakonie relay 38 says 41 groups. Only 37 numeric groups are visible after the dashes. They align to g142–178 and differ from A at four digits.
 
-The first pass used W2 with nine groups restored from A and two readings shared by A and W3. That gave 38/85. A fresh transcription from the scans, made before consulting that pass, gives **45/85** on A. The seven gains are тысячу, оперативная, армии, короткаго, которые, оставлен and четвертаго. W3 gives **триста** at g152–154, hence **46/85** if that one variant is adopted. The edition counts A alone.
+The first pass used W2 with nine groups restored from A and two readings shared by A and W3. That gave 38/85. A fresh transcription from the scans, made before consulting that pass, gives **45/85** on A. The seven gains are тысячу, оперативная, армии, короткаго, которые, оставлен and четвертаго. W3 gives **триста** at g152–154, hence **46/85** if that one variant is adopted. The edition counts A alone. The write-up page shows 45/85 (A alone, the profile figure); the 46/85 printed by `docs/_replay.py` takes the p. 63 variant (W3).
 
 ## Alphabet and additive
 

@@ -182,6 +182,12 @@
         "role": "solution",
         "date": "2026-12-13",
         "note": "Directed the transcription, matching of the alphabet, recovery of the additive and partial reading of Kinval II."
+      },
+      {
+        "who": "gemini4carbon",
+        "role": "key or decipherment used",
+        "date": "2026-12-13",
+        "note": "The Russian Wikipedia corpus assembled by tttzqw with Gemini 4 Carbon (for stomoniakov1921) supplies the Cyrillic language model of the validator."
       }
     ],
     "texts": [
@@ -203,7 +209,15 @@
         "cipher_words": 85,
         "holes": 40,
         "read_share": 0.529412,
-        "note": "Manuscript alone. The p. 63 variant gives 46/85. The signature, unit numbers and serial remain conjectural."
+        "note": "Manuscript alone. The p. 63 variant gives 46/85. The signature, unit numbers and serial remain conjectural.",
+        "reading_review": {
+         "grade": "B",
+         "by": "PR review of #2247 (AI agent, for the maintainers); not a person",
+         "reader_kind": "model",
+         "independent": true,
+         "date": "2026-12-14",
+         "note": "Read reading.md/translation.md as Russian: a coherent operational report (19th Brigade clears Ozeryany, Chernichi and Turov of Balakhovich's men; Turov left by the Poles; unit positions), 45 of 85 words exact on A (53%), the rest bracketed, as stated. replay.py and docs/_replay.py reproduce the counts; the first group decodes by hand to наш тад. Page 59 of the WBH scan agrees with A.txt in the rows compared. Not re-read: W2/W3, the 26 = ц conjecture, signature. B."
+        }
       }
     ],
     "gaps": [
