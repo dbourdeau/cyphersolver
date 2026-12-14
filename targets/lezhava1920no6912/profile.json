@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "target": "lezhava1920no6912",
+  "title": "Lezhava’s message about Solomon in Chicherin’s SALAMBO dispatch 6912, 26 October 1920",
+  "documents": [
+    {
+      "id": "6910",
+      "read": "not read",
+      "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 6, f. 831 lower, PDF p. 131",
+      "date": "26 October 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Georgy Chicherin, Moscow to Viktor Kopp, Berlin, as catalogued; the cipher body names Lezhava and Solomon and gives number 396",
+      "places": {"from": "Moscow", "to": "Berlin"},
+      "language": "Russian in Latin transliteration",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {"location": ["none"], "source": "The clear service numbers, date and closing surname surround the cipher body."},
+      "length": {"tokens": 127, "distinct": 22, "unit": "letters", "measured": true, "file": "ciphertext.txt"},
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=131",
+        "image_quality": "good",
+        "notes": "The literal copy has 127 visible letters in 26 groups, including four-letter LLTS and three-letter IIQ. The separate 128-position fit inserts a mask into LLTS."
+      }
+    }
+  ],
+  "system": {
+    "types": ["transposition"],
+    "summary": "A provisional 13-column transposition on 127 visible letters or a conditional 128-position layout.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 22,
+    "diacritics": {"used": false},
+    "homophones": {"used": false},
+    "nomenclator": {"present": false},
+    "nulls": {"present": "unknown"},
+    "key_order": "not applicable",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12",
+    "human_role": "Andrew Beling directed the source work, key recovery and provisional edition with AI agents.",
+    "models": ["Sol high"],
+    "attack": "ciphertext-only",
+    "inputs": ["images", "transcription", "cleartext context"],
+    "prior_solution": {"exists": "unknown", "found": "not found", "used": false},
+    "tools": ["Ragged-column simulated annealing", "Four-gram score for historical Russian transliteration", "Fixed-order positional replay"]
+  },
+  "solution": [
+    {"date": "2026-12-12", "kind": "transcription", "what": "Freeze all 127 visible letters in the lower panel and preserve the two short groups.", "result": "worked"},
+    {"date": "2026-12-12", "kind": "solver", "technique": ["simulated annealing", "language-model scoring"], "what": "Screen widths 11–30 and obtain related candidate width-13 orders for the literal and normalized layouts.", "result": "worked"},
+    {"date": "2026-12-12", "kind": "control", "what": "Refit 19 literal and 39 normalized same-width shuffles and audit all 128 possible insertion offsets at the fixed normalized order.", "result": "worked"},
+    {"date": "2026-12-12", "kind": "reading", "what": "Freeze the normalized projection reading and compare supported names, internal number and open KAS fragment against the literal layout.", "result": "partial"}
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "The order was fitted to the cipher letters using a historical transliteration score. An alternate length incorporates a single unknown; the service digits may suggest the length but supply no body wording.",
+    "key_file": "key.json",
+    "key_evidence": "Both preserved orders round-trip. At selected width 13, both manuscript layouts outscore all of their matched shuffled refits. The separately tested layouts reuse the same source glyphs. The normalized mask has no corresponding visible glyph.",
+    "contribution": ["transcription", "key recovered"],
+    "verification": ["matched control"],
+    "validation": {
+      "date": "2026-12-12",
+      "verdict": "weak",
+      "model": "retrospective selected-width Russian transliteration score on both layouts",
+      "file": "recovery/shortlist.tsv",
+      "tokens": 128,
+      "score": 1.532854,
+      "notes": "The normalized score exceeds all 39 shuffled refits (maximum 0.329512). The 127-letter fit scores 1.255820 against a maximum 0.293288 among 19. The controls share their seed formula and condition on width selection."
+    },
+    "provenance": "contributed",
+    "credits": [
+      {"who": "bourdeau", "role": "identification", "date": "2026-12-08", "note": "Identified the exact dispatch and its lower-panel boundary in the Warsaw intercept.", "source": "https://cyphersolver.com/solve/6910.html"},
+      {"who": "ajbeling", "role": "transcription", "date": "2026-12-12", "note": "With AI agents, produced the 127-letter transcription and documented the short groups.", "source": "evidence/literal-groups.tsv"},
+      {"who": "ajbeling", "role": "solution", "date": "2026-12-12", "note": "With AI agents, recovered and tested the provisional width-13 order for this dispatch. Credit concerns key recovery.", "source": "RECOVERY.md"}
+    ],
+    "gaps": [
+      {"item": "The object KAS and type of support", "blocker": "workable", "detail": "Both orders give KAS with no attested expansion. The financial interpretation and three stray letters remain open."},
+      {"item": "Length and missing position", "blocker": "workable", "detail": "The 128th position and its location are inferred from the model. The literal source has 127 visible letters."},
+      {"item": "People and provenance", "blocker": "workable", "detail": "Solomon’s identity, the administrative function of 396 and the location of an independent clear copy remain open."}
+    ],
+    "texts": [
+      {
+        "doc": "6910",
+        "label": "Lezhava’s message in SALAMBO dispatch 6912",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": ["ciphertext.txt", "evidence/normalized-wire.txt"],
+        "decryption": ["evidence/literal-projection.txt", "decryption.txt"],
+        "reading": "reading-ru.md",
+        "translation": "translation.md",
+        "summary": "Both fits name Solomon and Lezhava and give body number 396. The normalized fit supports a statement about sending special support. The object KAS remains open.",
+        "note": "The frozen segmentation has 17 exact occurrences on the normalized stream, with 11 shared by both. These counts include protocol and give no whole-text read share."
+      }
+    ]
+  }
+}

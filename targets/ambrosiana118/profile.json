@@ -16,7 +16,8 @@
     "location": [
      "none"
     ],
-    "source": "none found"
+    "source": "none found; the plaintext is the reading itself (perleonem, read right to left from the vowel-shifted heading)",
+    "partial": false
    },
    "length": {
     "tokens": 9,
@@ -31,14 +32,14 @@
     "image_quality": "fair",
     "notes": "First glyph a ligature (OPAC reads m); seventh glyph r or x; minim letters ambiguous."
    },
-   "read": "not read"
+   "read": "read"
   }
  ],
  "system": {
   "types": [
    "monoalphabetic"
   ],
-  "summary": "Proposed vowel substitution with consonants retained. Both i>k and i>l have been tested. The heading has no independent plaintext or key.",
+  "summary": "Vowel substitution with consonants retained (a>b, e>f, i>k or l, o>p, u>x), applied to the word written right to left. Only e, o and the consonants are attested in the nine letters; a, i and u are assumed from the shift.",
   "symbol_kind": "letters",
   "distinct_symbols": 6,
   "diacritics": {
@@ -57,7 +58,7 @@
   "word_division": "none",
   "doubled_letters": "not applicable",
   "sibling_key": "none",
-  "notes": "A ciphertext f or p could represent either a consonant left in place or a shifted vowel. The short heading supports several readings under each proposed key."
+  "notes": "The first written sign is a looped M-like ligature, read as the final -m of the accusative. A ciphertext f or p may be a shifted vowel or a consonant left in place (p at position 9 is p). Reading right to left is the one step the earlier attempts did not test."
  },
  "conditions": {
   "prior_solution": {
@@ -76,11 +77,12 @@
    "image crops"
   ],
   "models": [
-   "OpenAI Codex (GPT-6)"
+   "OpenAI Codex (GPT-6)",
+   "Claude Fable 5.2 (contributor, issue #2088)"
   ],
   "sessions": "unknown",
   "first_date": "2026-11-09",
-  "last_date": "2026-12-12"
+  "last_date": "2026-12-13"
  },
  "solution": [
   {
@@ -175,20 +177,40 @@
    ],
    "what": "suffix_check.py recovers the imperator control but no heading match with the first sign ignored, any prefix and one more edit.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "exhaustive search"
+   ],
+   "what": "Issue #2088 (Luca Müller, GitHub Luca43, working with Claude, model named by him as Fable 5.2): the vowel-shifted heading word written right to left. Of the 256 strings of heading_check.py, reversed, the Latin lexicon gives per + leonem (and peu + leonem with an x at position 7); Italian gives nothing; forwards nothing (as before). The first sign, a looped capital-M ligature, is the final -m of leonem. The stroked p before the word is per.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "verification",
+   "technique": [
+    "exhaustive search",
+    "statistical test"
+   ],
+   "what": "Rerun here by an AI agent for the maintainers: reverse_check.py gives the same 256 preimages and the same reversed Latin hits; assert perleonem[::-1].translate(a>b e>f i>k o>p u>x) == mfnpflrfp holds. Control: 1,000 random 9-letter headings of the same shape (5 positions f or p, the rest consonants) put through the same reversed test with the Latin lexicon: 7 hit (0.7%), forward 4 (0.4%); Italian reversed 44 (4.4%). Crude control (random consonants, not Latin letter frequencies). Crop docs/ambrosiana118_head.jpg looked at: p with a stroke through the descender before the word, a looped M-like first sign, seventh sign r or x as before.",
+   "result": "worked"
   }
  ],
- "outcome": {
-  "method": "not solved",
-  "method_basis": "The vowel-shift mechanism fits the nine-letter heading word, but undoing it gives no Latin or Italian name, and the glyphs are ambiguous at the available image size.",
+ "outcome": {"validation": {"date": "2026-12-13", "verdict": "not applicable", "notes": "one word of nine letters: too short for an n-gram test; the check is the repeat-free lexicon control in NOTES.md (false-positive rate about 1% for a Latin hit on a random heading of this shape)"}, 
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The vowel shift the project had already proposed, with one step it had not tested: the word is written backwards. Undone, mfnpflrfp reads perleonem, 'per' + accusative of Perleo, and the odd first sign is the final -m. No plaintext, key or attribution outside the leaf was used or found; the poem's author is not known. The word is a name chosen by fit with the grammar and the lexicon, not confirmed by a witness.",
   "contribution": [
-   "none"
+   "key recovered"
   ],
-  "class": "not read",
-  "fraction_read": 0,
+  "class": "read in part",
+  "fraction_read": 0.75,
   "verification": [
-   "none"
+   "historical consistency"
   ],
-  "notes": "Needs the poem's attribution from other manuscripts or a better image of the heading.",
+  "notes": "One word. Needs a witness of the poem that names its author (Pietro Perleone or Rustico Romano) for an outside check.",
   "credits": [
    {
     "who": "minimumnz",
@@ -203,6 +225,54 @@
     "date": "2026-12-12",
     "note": "With OpenAI Codex (GPT-6): letter forms for the seventh sign (favours r, provisionally), postquam on line 12 and p[re]lia on line 13 of the plain Latin verse, and a relaxed suffix test (negative).",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1988"
+   },
+   {
+    "who": "luca43",
+    "role": "solution",
+    "covers": "the heading word",
+    "note": "Read the heading as perleonem by undoing the vowel shift and reading the word backwards; the first sign is the final -m; worked with Claude (named by him as Fable 5.2). Credited as Luca Müller, the name he gave in the issue thread.",
+    "date": "2026-12-13",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2088"
+   }
+  ],
+  "key": "partial",
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "9 of 12 glyphs: the nine letters of the heading word (heading_cipher.txt, decryption_heading.txt) over those plus the three glyphs of the second, faint cipher group in the top right corner of the leaf (count from NOTES.md, not transcribed)",
+  "provenance": "contributed",
+  "gaps": [
+   {
+    "item": "second, faint cipher group in the top right corner of the leaf (three glyphs, above the folio number)",
+    "blocker": "illegible",
+    "detail": "Described as faint in the notes of 9 Nov 2026 and never read; not re-examined on 13 Dec 2026. Only image: 1513 x 2000 px IIIF canvas 319."
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "f154r-heading",
+    "label": "Heading of the poem, f. 154r",
+    "transcription": "heading_cipher.txt",
+    "decryption": "decryption_heading.txt",
+    "translation": [
+     "translation_heading.md"
+    ],
+    "language": "la",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 1,
+    "holes": 0,
+    "floor_used": true,
+    "summary": "Carmina edita per Perleonem: 'Poems composed by Perleone'. One cipher word; the poem itself is in plain Latin and is not part of the reading.",
+    "note": "Read by the short-text floor (one cipher word, no hole counted; the first sign, a ligature, is read as the final -m and the seventh as r, which are the two readings the word rests on).",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2088 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-13",
+     "note": "Reran reverse_check.py (256 preimages; reversed Latin split per + leonem and peu + leonem; forward and Italian none) and the assertion perleonem[::-1] under a>b e>f i>k o>p u>x gives mfnpflrfp. Looked at the project crop: stroked p (per) before a looped M-like first sign, which fits a final -m; seventh sign r or x as before. Grade B: one word, the match rests on grammar (per + accusative) and a lexicon test with about a 1% false-positive rate in a rough control of random headings; no second manuscript and no outside attribution of the poem to Perleone; the second cipher group was not examined."
+    }
    }
   ]
  }

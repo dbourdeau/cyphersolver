@@ -1,0 +1,10 @@
+# Vetting, dbourdeau (2026-12-12)
+
+Reviewed with Codex (GPT-6). Relay headers and terminal signatures distinguish four messages over seven sheets. Two forms each contain the end of one telegram and the start of another. The 5 July relay date on 600 is distinct from the original date.
+
+| ID | Reference | Scope |
+|---|---|---|
+| 9000 | I.301.8.660, part 2, PDF 36–37, Funkspruch 597 | Open. Polish intercept, PDF 36–37, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Handwritten relay 33, Berlin w 208. Two sheets of five-digit groups start 28064 11220 41744 and close 65677 80390 over Kopp. The next sheet begins relay 35 with a different word count and original number. |
+| 9001 | I.301.8.660, part 2, PDF 38–39, Funkspruch 599 | Open. Polish intercept, PDF 38–39, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Relay 35, Berlin w 109. Five-figure groups start 86042 83784 00902 03505. The upper three lines on 39 finish with 23130 84067 61849 and Kopp. The repeating request or transmission mark by the date is unclear. Relay 36 below starts a separate wire. |
+| 9002 | I.301.8.660, part 2, PDF 39–41, Funkspruch 600 | Open. Polish intercept, PDF 39–41, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Relay 36, Berlin w 188. Five-figure traffic begins on the lower part of 39 with 75737 91325 01786. Sheet II includes 00100 31356. Sheet III closes 85731 95900 and Kopp. The outer 5/7 and inner 4 July dates refer to different stages of the same wire. The original date governs here. The next relay begins below the signature on 41. |
+| 9003 | I.301.8.660, part 2, PDF 41–42, Funkspruch 596 | Open. Polish intercept, PDF 41–42, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Relay 37, Berlin w 174. The lower message starts 02864 03174 18970, continues on 42 and ends with 68646 37716 and an overwritten group before Kopp. Despite the earlier serial this follows 600 on the same sheet. A new Berlin header and independent word count separate the messages. |
