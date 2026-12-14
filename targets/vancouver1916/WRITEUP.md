@@ -26,7 +26,7 @@ The General Staff of the Indian Army prepared translations in September 1916. A.
 
 ## A request for a fast steamer
 
-Farther into the same file there is a cable signed SAMKEE, addressed to Hong Kong. The printed groups vary from two to six digits. In the middle of them, four-digit units pick out 武生, 小生 and 女旦, three theatrical roles. Then comes a deadline.
+Farther into the same file there is a cable signed SAMKEE, addressed to Hong Kong. The reading is probable after two editorial changes to the digits. We omit the doubtful mark at position 28 and supply a zero before positions 57–59. The printed groups vary from two to six digits. In the middle of them, four-digit units pick out 武生, 小生 and 女旦, three theatrical roles. Then comes a deadline.
 
 > 同赴快船來。遲則大悞。
 >

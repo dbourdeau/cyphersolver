@@ -1,0 +1,5 @@
+# 6423 (disp. 57524, 8 Dec 1920): reading
+
+## Reading
+
+Z armji [Petlury] odtransportowano w […] kraju do dnia 2 grudnia: […] […] oficerów […] […] żołnierzy oraz: […] […] karabinów 40 […] kulomiotów […] dział 4 […] […] [7] 20 [bag?neetów] [497] szabel 19 aut [ciężarowych] i 2 pancerne. Dalsze liczby będą podawan[e], z 2-go i […]-go dywizji Bałachowicza odtransportowa[no]: […] […] oficerów i […] […] […] żołnierzy […] […]o od [nich]: […] […]ł 30 […]ów i […]0 […]. Femina // Dnia [4] grudnia […]a granicę 1-go dywizja Bałachowi[cza] w składie: […]0 oficerów [16][…] żołnierzy 4 […] […] i […] dział. Rozbro[jenie] [ukończenie]. Delegacja sowiec[ka] w Mińsku […]yła […] [10] 2 protest […] […]mu […]eniu się i [mi]anowaniu łącznikowych delegatów sowiec[…] oraz nie […] […] […] […]ów […] i […] "instrukc[j]i dla [łącznikowych]", […]jąc się na […] […] […], […] […]nie […] i […]u i na […]e […]owania delegatów przez wojskowych i […] […]ą. Naczdow wy[…]o do armji […] […]iego […] […][egania] […]ów […] i [7] oraz przeprowadzania śledztwa w […]ych [wypadkach]. [Wynik] […] […] […] będzie [podany]

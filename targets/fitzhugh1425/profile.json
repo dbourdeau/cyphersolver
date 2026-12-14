@@ -1,0 +1,227 @@
+{
+ "schema_version": 1,
+ "target": "fitzhugh1425",
+ "title": "Cipher line on the rear leaf of the Fitzhugh Chronicle, Parker Library MS 96, f. 239r (catalogue 3805)",
+ "documents": [
+  {
+   "id": "ccc96-f239r",
+   "shelfmark": "Cambridge, Corpus Christi College, Parker Library MS 96, modern f. 239r (James f. 240), canvas 483",
+   "year": 1425,
+   "date": "undated annotation in a codex copied c. 1425",
+   "country": "England",
+   "language": "unknown",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No gloss on the leaf; James 1912, Bischoff 1954 and Sutton and Visser-Fuchs print the signs without a reading."
+   },
+   "length": {
+    "tokens": 22,
+    "distinct": 15,
+    "unit": "symbols",
+    "measured": true,
+    "file": "signs.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Parker Library IIIF image 096_239_R_TC_46, region crops at 2-3x",
+    "image_quality": "good",
+    "notes": "Struck-p stroke counts 3, 2, 2, 4, 3 below the bowl (4, 3, 3, 5, 4 counting the bowl foot). Dots between signs dropped in signs.txt; the dotted form is in NOTES.md."
+   },
+   "read": "not read",
+   "route": "unknown",
+   "pages": 1
+  }
+ ],
+ "system": {
+  "types": [
+   "unknown"
+  ],
+  "summary": "Struck-letter vowel signs (p/q struck through 1-5 times, the system Bischoff cites from Porta and Schwenter) mixed with letter-like signs that are neither plain nor shifted; possibly a vox magica in part.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 15,
+  "diacritics": {
+   "used": "unknown"
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "not found",
+   "used": false,
+   "where": "Catalogue 3805 vetting (23 Nov 2026): DECODE, Cryptiana, Lasry GL index, James, Sutton and Visser-Fuchs: no reading. 13 Dec 2026: James p. 184, Bischoff 1954 and Sutton re-read; web searches for gharazy/harazy: nothing."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Daniel Bourdeau set the goal (solve catalogue 3805).",
+  "models": [
+   "claude-opus-5-5",
+   "claude-fable-5-2"
+  ],
+  "tools": [
+   "Parker Library IIIF images",
+   "lang la-letters and en-modern models",
+   "lang la-gutenberg, la-latlib-letters, en-gutenberg, en-1640s-history corpora",
+   "work/isomorph_search.py"
+  ],
+  "first_date": "2026-12-13",
+  "last_date": "2026-12-13"
+ },
+ "solution": [
+  {
+   "kind": "access",
+   "what": "Fetch the full leaf and region crops of the cipher and numeral rows from the Parker IIIF server by curl.",
+   "result": "worked",
+   "date": "2026-12-13"
+  },
+  {
+   "kind": "transcription",
+   "what": "Transcribe the line at 2-3x: 22 signs, 15 distinct (signs.txt); the numeral row 1-10 below (numerals.txt).",
+   "result": "worked",
+   "date": "2026-12-13"
+  },
+  {
+   "kind": "literature search",
+   "what": "Read James 1912 p. 184, Bischoff 1954 pp. 22-27 and Sutton and Visser-Fuchs; Bischoff p. 27 gives the q/p struck 1-5 times for the vowels (Porta, Schwenter). Web searches for gharazy, harazy, gharazi.",
+   "result": "partial",
+   "date": "2026-12-13"
+  },
+  {
+   "kind": "hypothesis",
+   "technique": [
+    "key matching",
+    "language-model scoring",
+    "exhaustive search"
+   ],
+   "what": "Struck p = a e i o u by strokes (both counting rules, then all 5^5 vowel values), other signs as plain letters with every variant reading; scored with la-letters and en-modern.",
+   "result": "failed",
+   "date": "2026-12-13"
+  },
+  {
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ],
+   "what": "All Caesar shifts of the non-struck signs over 23- and 26-letter alphabets; previous/next-letter (Bonifatian) rules.",
+   "result": "failed",
+   "date": "2026-12-13"
+  },
+  {
+   "kind": "solver",
+   "technique": [
+    "repeat/pattern analysis",
+    "exhaustive search"
+   ],
+   "what": "Isomorph search of the whole line as an injective substitution (vowels fixed and free, forward and reversed, sign variants) over about 29M letters of Latin and English: zero hits.",
+   "result": "failed",
+   "date": "2026-12-13"
+  },
+  {
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "Read the g-like and y-like signs as the numerals 8, 4, 5 of the row below, as vowels or as alphabet positions.",
+   "result": "failed",
+   "date": "2026-12-13"
+  },
+  {
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "contextual inference"
+   ],
+   "what": "Cribs from the leaf (Jeruax/Joreuall, Henry and William Fitzhugh, Johannes Bromton, the Latin verses, the English couplet) against the line's repeat pattern.",
+   "result": "failed",
+   "date": "2026-12-13"
+  },
+  {
+   "kind": "literature search",
+   "what": "Bischoff no. 137 read in full (p. 16): James's letters p3 p2 l a p2 e d ff . p4 . g . g g gharazy p3 ar, 'probably combined with letter exchange', 'ungedeutet'; nos. 150 and 156 for 15th-c. number keys.",
+   "result": "partial",
+   "date": "2026-12-13"
+  },
+  {
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ],
+   "what": "James's letters under every affine map over seven Latin and consonant-only alphabets, vowels fixed, sign variants.",
+   "result": "failed",
+   "date": "2026-12-13"
+  },
+  {
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "key matching",
+    "repeat/pattern analysis"
+   ],
+   "what": "Dotted signs as the numerals of the row below under 1-9 = a e i o u l m n r: G . X . G = non, line = i e l d e e r ff o Y non harazy i ar; corpus pattern search for ie?de??ffo?non in English, French and Latin: 0 hits; plain e, a, r unexplained.",
+   "result": "failed",
+   "date": "2026-12-13"
+  },
+  {
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "contextual inference"
+   ],
+   "what": "heresy/charity for harazy, yield/elder, Richard of Gloucester's mottoes, garde la foy as an anagram.",
+   "result": "failed",
+   "date": "2026-12-13"
+  },
+  {
+   "kind": "control",
+   "what": "Independent attempt by a fresh agent from the images and printed transcriptions only: transcription agrees with James; the g signs are letters, not numerals; no reading under shifts, atbash, following-consonant, abbreviation, numeral or note-letter systems; judged more likely a pen trial than a message.",
+   "result": "failed",
+   "date": "2026-12-13"
+  },
+  {
+   "kind": "solver",
+   "technique": [
+    "hill climbing",
+    "language-model scoring"
+   ],
+   "what": "Substitution solver on the consensus transcription (struck-p vowels fixed, consonants free; five variants; Latin, English, French): chance fits only, different in each language.",
+   "result": "failed",
+   "date": "2026-12-13"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "method": "not solved",
+  "key": "partial",
+  "method_basis": "The vowel signs follow the struck-letter system, but the remaining 17 signs are neither plain nor shifted letters, and 22 signs with no sibling text cannot fix a substitution.",
+  "contribution": [
+   "none"
+  ],
+  "verification": [
+   "none"
+  ],
+  "gaps": [
+   {
+    "item": "the whole line (22 signs): consonant signs unexplained",
+    "blocker": "too-short"
+   }
+  ],
+  "notes": "Attempted, open. The vowel system is identified (q/p struck 1-5 times); the rest is unread."
+ }
+}

@@ -1,0 +1,5 @@
+# 5654 · Álvaro Obregón → Venustiano Carranza · 1916-05-04
+
+[FAPECFT, UNM item 501, PDF pp. 44–45](https://econtent.unm.edu/digital/api/collection/fapecft/id/501/download#page=44)
+
+Como aclaración y para que pueda usted tomarlo en cuenta al ⟦estudiar el memorándum [do]⟧ que hemos estado ⟦tratando,⟧ me permito informar a usted que ⟦[la] conferencia tenida con Gral. Scott⟧ anteayer fué ⟦de carácter privado y privado⟧ fué el acuerdo ⟦[tenido] para someter ante ambos gobiernos el proyecto de declaraciones⟧ que los mismos ⟦gobiernos deberán⟧ hacer, pero sin que ⟦revista formalidades de convenio oficial,⟧ pues siempre he creído que ⟦no debemos [aceptar] [condiciones]⟧ para ⟦la retirada de las fuerzas americanas,⟧ porque equivaldría a ⟦sancionar la [invasión] que⟧ llevaron a cabo. ⟦Esas declaraciones,⟧ en la parte relativa ⟦a las consideraciones⟧ que se tuvieron presentes, podrán ⟦ser hechas por am-⟧ ⟦bos [gobiernos]⟧ o por ⟦el [Gral.] Scott y por mí,⟧ como ⟦representantes de ellos y⟧ encargados de llevar ⟦a cabo las conferencias.⟧ Respetuosamente. Srio. de Guerra y Marina, Gral. Álvaro Obregón.
