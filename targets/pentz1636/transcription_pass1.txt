@@ -1,0 +1,81 @@
+# Blind Reader A — Danish Rigsarkivet catalogue #2543
+# Christian Pentz, Vienna 26 Mar / 5 Apr 1636
+# Sources read: crop_37R_top.png, crop_37R_bot.png, crop_38L_cipher.png
+# Conventions:
+#   - Cleartext words in {...}
+#   - Cipher numeric tokens separated by single spaces; clearly written dots preserved as '.'
+#   - Uncertain digits/tokens marked with '?' and noted in comments
+#   - Overlap between crop_37R_top.png and crop_37R_bot.png (P37R_L09, P37R_L10) deduplicated
+#   - Non-cipher cleartext lines omitted (noted in comments)
+
+# --- Folio 37R (crop_37R_top.png & crop_37R_bot.png) ---
+
+P37R_L01: 62 64 . 34 33 17 . 226 {x?} {betreffend habe ich}
+# Note L01: 17 has a slight bottom ligature up to 7 (no top arch of 2). 226 has two faint dots above the 2s and a small x-like mark/suffix tucked under the overhanging arch of 6.
+
+P37R_L02: {sowoll auß} 13 12? 41 46 42 168 . 13 56
+# Note L02: 12? first digit is a narrow downstroke curving up-right into 2 (visually closer to 12 than 22, though slightly ambiguous).
+
+P37R_L03: 38 40 45 42 {noch, nicht} 62 63 36 33 21
+# Note L03: descender of 'ß' from L02 passes left of 45; overhanging arch of 6 in 36 touches the top of the first 3 in 33.
+
+P37R_L04: 30 24 21 33 17 25 18 15 33 17 {Thun Wirt}
+# Note L04: 25 starts with wide curved 2; 18 and 15 start with straight narrow 1.
+
+P37R_L05: {ein solches ehr} 62 33 29 17 29 31 33 . 21
+# Note L05: 1 in 31 carries a clear superscript dot.
+
+P37R_L06: 33 37 15 33 . 34 29 33 17 22 23 33 .
+# Note L06: 15 has straight 1 + looped 5; 17 has straight 1 ligatured up to 7.
+
+P37R_L07: 22 25 33 21 . 28 24 33 21 30 37 15 23
+# Note L07: first 21 has a superscript dot over 1 followed by '.'. 25 and 28 have wide curved 2; 15 has straight 1.
+
+P37R_L08: 33 17 . 22 . 33 29 17 {auß Rathen? fehle? aber}
+# Note L08: small dot visible at baseline between 22 and 33; small apostrophe-like mark floating above the gap between 29 and 17.
+
+P37R_L09: {nicht allein} 226 62 29 17 . 29 33 21 19?
+# Note L09: descender from L08 crosses the first 3 of 33. Final token 19? has a narrow straight-ish first stroke with a clear superscript dot (characteristic of Pentz's 1) and a slight bottom flick; possibly 29 if cramped.
+
+P37R_L10: 33 23 24 24 16 {besonder Weite.? ein mehrers}
+# Note L10: faint dot/dash between 16 and {besonder}. Overlap with crop_37R_bot.png deduplicated here.
+
+P37R_L11: 8 . 9 . 32 29 25 85 {einen beste} 62 33 . 29 .
+# Note L11: 8 and 9 are clearly separated by baseline dots ('8 . 9 .').
+
+P37R_L12: 17 . 31 37 . 17 31 14 {Ihn [above struck-through word]} 34 29 22 33 16
+# Note L12: both 31s carry a superscript dot over 1; 14 starts with a straight 1. Immediately after 16 at the right margin is an exclamation-like punctuation mark ('!' or ';').
+
+P37R_L13: {hatte? gemacht.} 62 34 29 33 {von} 168 .
+
+# [3 intervening pure-cleartext lines on 37R omitted: "Verwundern sich sehr...", "nichts gedacht wirt sed hoc studio fit wie", "ich in meinen vorigen geschrieben. Ich möchte"]
+
+P37R_L14: {Wünsche daß} . 23? . 22? . 43 57 46 41 . 42 57
+# Note L14: 23? and 22? have narrow hooked first digits visually between 2 and 1 (could be 13 . 12 . or 23 . 22 .). 41 has a superscript dot over 1 and a small dash/dot before 42.
+
+P37R_L15: 46 70 54 56 {Wider bei eurer Mt.}
+# Note L15: descender of 'ß' from L14 meets the top-right of 7 in 70 (clearly 70, not 40).
+
+# [Bottom partially visible line on crop_37R_bot.png is pure cleartext]
+
+# --- Folio 38L (crop_38L_cipher.png) ---
+
+P38L_L01: {Ich hore} 165? {kompt auß Holland anhero}
+# Note 38L_L01: third digit of 165? is a small raised 5-like glyph tucked beside the top of 6.
+
+# [1 intervening pure-cleartext line on 38L omitted: "welche woll wiste was ehr hie machen soll"]
+
+P38L_L02: {wirt woll den unsern} 62 34 29 33 17
+
+P38L_L03: 22 23 33 {nicht gemeinete? seind in tertio?}
+
+P38L_L04: {aus?} . 13 . 11 . 41 42 57 54? 60 61 . 168 .
+# Note 38L_L04: 11, 41, and 61 carry superscript dots over 1. In 54?, the first digit (5) is thickened/overwritten (possibly over 4 or 3). Between 61 and 168 there are two small dots ('. .').
+
+# [Remaining 4 lines on crop_38L_cipher.png are pure cleartext / valediction]
+
+# --- Summary Counts ---
+# P37R cipher-bearing lines: 15 (numeric tokens: 120)
+# P38L cipher-bearing lines: 4 (numeric tokens: 18)
+# Total cipher-bearing lines: 19
+# Total numeric tokens: 138

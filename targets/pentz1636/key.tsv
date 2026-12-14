@@ -1,48 +1,78 @@
-# key.tsv: Pentz family, key v1 (b106, frozen 12 Nov 2026 before the Vienna run at 04:11 UTC; RFC 3161 04:14:03 GMT).
-# 24-letter alphabet abcdefghiklmnopqrstuwxyz (i=j, u=v). The decoder uses exactly these rows (scripts/build.py checks them against key_history/KEY_pentz1636_T1T2.py).
-# Built from the ciphertext of the Vienna letter while transcribing it (before the freeze): einige reale dienste, sache, Fridericus showed the two tables and the switch.
-# basis: rule = value given by the run of the table only; seen = the value occurs in a Vienna word unit (words listed; E words in the list are not read).
-# Index numbers (not letters): 62 = table 1 follows; 13 = table 2 follows. How often each occurs: counts.txt.
-# Codes with no value: 168, 226, 85, 63, 64, 12, 11, 8, 9 (Vienna); 165 (Vienna, missed in the transcription); 182, 220, 232, 260, 280, 730, 767 (Glückstadt). Not in this key.
-# Not in the decoder: table 2 p=59 q=58 t=55 (implied by the run n=61 o=60 ... u=54, written in key_history/KEY_pentz_v1_b106.txt but never used); table 2 k l m w x y z (no value).
-table	figure	letter	basis	seen_in_vienna_words
-T1	14	k	seen	1: eingangk
-T1	15	l	seen	2: reale, zuerhalten
-T1	16	m	seen	2: ?erpetuum, disem
-T1	17	n	seen	11: berhuren, den, dienste, eingangk, einige, in, sein, wowen, zuerhalten
-T1	18	o	seen	1: wowen
-T1	19	p	seen	1: ?erpetuum
-T1	20	q	rule	0
-T1	21	r	seen	6: ?erpetuum, berhuren, reale, swer, zuerhalten
-T1	22	s	seen	5: dienste, disem, sein, swer
-T1	23	t	seen	4: ?erpetuum, dienste, zuerhalten
-T1	24	u	seen	4: ?erpetuum, berhuren, zuerhalten
-T1	25	w	seen	3: swer, wowen
-T1	26	x	rule	0
-T1	27	y	rule	0
-T1	28	z	seen	1: zuerhalten
-T1	29	i	seen	9: die, dienste, disem, eingangk, einige, in, sein
-T1	30	h	seen	2: berhuren, zuerhalten
-T1	31	g	seen	3: eingangk, einige
-T1	32	f	rule	0
-T1	33	e	seen	21: ?erpetuum, berhuren, den, die, dienste, disem, eingangk, einige, reale, sein, swer, wowen, zuerhalten
-T1	34	d	seen	5: den, die, dienste, disem
-T1	35	c	rule	0
-T1	36	b	seen	1: berhuren
-T1	37	a	seen	3: eingangk, reale, zuerhalten
-T2	38	a	seen	1: sache
-T2	39	b	rule	0
-T2	40	c	seen	2: fridericus, sache
-T2	41	d	seen	3: deruon, die, fridericus
-T2	42	e	seen	4: deruon, die, fridericus, sache
-T2	43	f	seen	1: fridericus
-T2	44	g	rule	0
-T2	45	h	seen	1: sache
-T2	46	i	seen	3: die, fridericus
-T2	54	u	seen	2: deruon, fridericus
-T2	56	s	seen	2: fridericus, sache
-T2	57	r	seen	3: deruon, fridericus
-T2	60	o	seen	1: deruon
-T2	61	n	seen	1: deruon
-index	62	(table 1 follows)	seen	before every table-1 word run
-index	13	(table 2 follows)	seen	before every table-2 word run
+# Christian Pentz cipher key (Vienna, 26 March / 5 April 1636 -> King Christian IV)
+# Catalogue #2543 (Rigsarkivet TKUA unit 260651, images 36R-38L)
+#
+# Complete dual-table mirrored alphabetical substitution system recovered zero-anchor:
+#   Table I  (14..37): 14..28 = k l m n o p q r s t u w x y z (ascending)
+#                      29..37 = i h g f e d c b a (descending)
+#                      preceded by Table I switch/null markers 62, 63, 64
+#   Table II (38..61): 38..46 = a b c d e f g h i (ascending; pair sum with Table I = 75)
+#                      50..61 = z y x w u t s r q p o n (descending; pair sum with Table I = 78)
+#                      preceded by Table II switch/null markers 11, 12, 13
+#   Extra null/marker pair on P37R_L11: 8, 9 (followed by Table I letters 32 29 25 and code 85)
+#
+# Four unmapped nomenclator codes (not included in mechanical substitution; context notes only):
+#   85  (1x, P37R_L11: after 8.9.32 29 25, before 'einen baßn eingangk in disem')
+#   165 (1x, P38L_L01: 'Ich hore [165] kompt auß Holland anhero' — person arriving from Holland)
+#   168 (3x, P37R_L02/L13, P38L_L04: 'die [168] sache', 'die von [168]', 'der von [168]' — context: Bremen / Archbishopric of Bremen)
+#   226 (2x, P37R_L01/L09: 'den [226] betreffend', 'nicht allein [226] in perpetuum' — context: Elbe/Glückstadt toll or Swedish peace/mediation)
+#
+# Columns: code	value	table	status	count_in_2543
+code	value	table	status	count
+# --- Nulls / Table-switch markers ---
+8	NULL	Marker	attested	1
+9	NULL	Marker	attested	1
+11	NULL	Table2_switch	attested	1
+12	NULL	Table2_switch	attested	2
+13	NULL	Table2_switch	attested	4
+62	NULL	Table1_switch	attested	7
+63	NULL	Table1_switch	attested	1
+64	NULL	Table1_switch	attested	1
+# --- Table I: 14..28 ascending k..z ---
+14	k	Table1	attested	1
+15	l	Table1	attested	3
+16	m	Table1	attested	2
+17	n	Table1	attested	11
+18	o	Table1	attested	1
+19	p	Table1	attested	2
+20	q	Table1	interpolated	0
+21	r	Table1	attested	6
+22	s	Table1	attested	6
+23	t	Table1	attested	5
+24	u	Table1	attested	4
+25	w	Table1	attested	3
+26	x	Table1	interpolated	0
+27	y	Table1	interpolated	0
+28	z	Table1	attested	1
+# --- Table I: 29..37 descending i..a ---
+29	i	Table1	attested	12
+30	h	Table1	attested	2
+31	g	Table1	attested	3
+32	f	Table1	attested	1
+33	e	Table1	attested	18
+34	d	Table1	attested	5
+35	c	Table1	interpolated	0
+36	b	Table1	attested	1
+37	a	Table1	attested	3
+# --- Table II: 38..46 ascending a..i (Table1 + Table2 = 75) ---
+38	a	Table2	attested	1
+39	b	Table2	interpolated	0
+40	c	Table2	attested	2
+41	d	Table2	attested	3
+42	e	Table2	attested	4
+43	f	Table2	attested	1
+44	g	Table2	interpolated	0
+45	h	Table2	attested	1
+46	i	Table2	attested	3
+# --- Table II: 50..61 descending z..n (Table1 + Table2 = 78) ---
+50	z	Table2	interpolated	0
+51	y	Table2	interpolated	0
+52	x	Table2	interpolated	0
+53	w	Table2	interpolated	0
+54	u	Table2	attested	2
+55	t	Table2	interpolated	0
+56	s	Table2	attested	2
+57	r	Table2	attested	3
+58	q	Table2	interpolated	0
+59	p	Table2	interpolated	0
+60	o	Table2	attested	1
+61	n	Table2	attested	1

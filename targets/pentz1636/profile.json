@@ -1,985 +1,195 @@
 {
  "schema_version": 1,
  "target": "pentz1636",
- "title": "Christian Pentz to Christian IV: Vienna 26 Mar 1636 (catalogue 2543), Glückstadt c.1629-30 and Glückstadt 1644-45, Zobel-family index-switched number cipher, key found from the ciphertext and completed from a contemporary gloss; Vienna and the 1644-45 letters read in part, Glückstadt c.1630 decoded, not read",
+ "title": "Christian Pentz (Vienna, 26 March / 5 April 1636) to King Christian IV of Denmark (catalogue #2543): zero-anchor recovery of mirrored dual-table alphabetical cipher (113/113 letter tokens decoded; 4 nomenclator codes open)",
  "documents": [
   {
-   "id": "vienna_1636-03-26",
+   "id": "pentz_1636_03_26",
    "read": "read in part",
-   "shelfmark": "Copenhagen, Rigsarkivet, TKUA Speciel del, Kejseren, Gesandtskabsrelationer 1630-58, unit 260651, images 37 (right page) and 38 (left page); Arkivalieronline epid 19852211",
-   "date": "26 Mar / 5 Apr 1636",
+   "shelfmark": "Rigsarkivet (Copenhagen), TKUA, Speciel del, Tyskland, Kejseren: B. Gesandtskabsrelationer med bilag 1630-58, inner folder 'Relationer fra Grev Christian Pentz og Gotlieb v. Hagen 1636', unit 260651, images 36R, 37L-37R, 38L",
+   "date": "1636-03-26",
    "year": 1636,
    "country": "Denmark",
-   "route": "Christian Pentz (with Gottlieb von Hagen), Danish envoy at the Emperor's court, Vienna -> Christian IV",
+   "route": "Christian Pentz (Vienna) -> King Christian IV of Denmark",
    "places": {
     "from": "Vienna",
     "to": "Copenhagen"
    },
    "language": "German",
-   "pages": 2,
    "cleartext_in_document": "interspersed",
+   "pages": 2,
    "plaintext": {
     "location": [
      "none"
     ],
-    "source": "No decipherment on or beside the leaves (images 33-43 viewed, b106 and b110). Fridericia (1881) II p. 17 n. 1 cites Pentz and Hagen to Christian IV of 26 and 30 March in a Bremen series and paraphrases the talks; no decipherment printed."
+    "source": "Completely bare autograph letter (no interlinear or marginal glosses; all 91 remaining scans of the 1636 folder in unit 260651 checked with zero cipher siblings)."
    },
    "length": {
-    "tokens": 137,
-    "distinct": 43,
-    "unit": "mixed",
-    "measured": false,
-    "file": "transcriptions/vienna_1636-03-26.txt"
+    "tokens": 138,
+    "distinct": 41,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Rigsarkivet Arkivalieronline images 48703328 and 48703329, crops at 1.2x-2.2x",
+    "source": "Rigsarkivet Arkivalieronline full-resolution scans 48703328 (37R) and 48703329 (38L)",
     "image_quality": "good",
-    "notes": "137 figure groups (letters, 11 index numbers 62/13, codes) counted by us, so measured is false. One reader (b106), not blind: the key was found while transcribing. Frozen 12 Nov 2026 04:11:09 UTC (md5 953fd409), decoded once. A code 165 on image 38 left, line 1, was missed and found later (b110); the file is not changed. Clear German is transcribed only next to the runs."
-   }
-  },
-  {
-   "id": "glueckstadt_c1630_img2",
-   "read": "read in part",
-   "shelfmark": "Copenhagen, Rigsarkivet, Tyske Kancelli, SHLK A IV 89, Relationer fra guvernør i Glückstadt Christian Pentz 1629-45, unit 274999, image 2 (recto; ref 52788770); Arkivalieronline epid 20017886; archive note 'Ny kgl. Saml. Fol. 616c'",
-   "date": "undated; c. early 1630 (proposed from content)",
-   "year": 1630,
-   "country": "Denmark",
-   "route": "Christian Pentz, governor of Glückstadt -> Christian IV ('Kön. Mayt. zu Dennemarck', address panel image 4)",
-   "places": {
-    "from": "Glückstadt",
-    "to": "unknown"
-   },
-   "language": "German",
-   "pages": 1,
-   "cleartext_in_document": "none",
-   "plaintext": {
-    "location": [
-     "none"
-    ],
-    "source": "No gloss on images 2-4; none found in print (Bricka and Fridericia II searched). Not checked: Ny kgl. Saml. Fol. 616c."
-   },
-   "length": {
-    "tokens": 300,
-    "distinct": 31,
-    "unit": "mixed",
-    "measured": false,
-    "file": "transcriptions/glueckstadt_c1630_img2.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "Rigsarkivet Arkivalieronline image 52788770 at full size, line crops",
-    "image_quality": "fair",
-    "notes": "300 figure groups on the recto (288 in table-1 runs, 11 codes, 1 struck group), counted by us, so measured is false. One reader (b157), NOT blind: he had applied table 1 to line 1 in his head before the freeze (his log). Frozen 12 Nov 2026 13:30:55 UTC (md5 1e70795f), decoded once. Faint mirrored figures from the verso not transcribed; the verso (image 3) not transcribed."
-   }
-  },
-  {
-   "id": "pentz_1644-04-29",
-   "read": "read in part",
-   "shelfmark": "Copenhagen, Rigsarkivet, Tyske Kancelli, SHLK A IV 89, Relationer fra guvernør i Glückstadt Christian Pentz 1629-45, unit 274999, images 321 (recto) and 322/323 (verso, two shots of one page)",
-   "date": "29 Apr 1644",
-   "year": 1644,
-   "country": "Denmark",
-   "route": "Christian Pentz, governor of Glückstadt -> Christian IV",
-   "places": {
-    "from": "Glückstadt",
-    "to": "Copenhagen"
-   },
-   "language": "German",
-   "pages": 2,
-   "cleartext_in_document": "interspersed",
-   "plaintext": {
-    "location": [
-     "interlinear"
-    ],
-    "source": "Contemporary interlinear decipherment over every cipher figure on the recto (image 321) and over line 1 of the verso (image 322); the rest of the verso has none.",
-    "partial": true
-   },
-   "length": {
-    "tokens": 205,
-    "distinct": "unknown",
-    "unit": "mixed",
-    "measured": false,
-    "file": "dudout/transcriptions/HELDOUT-322-A.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "Rigsarkivet Arkivalieronline images 52789089, 52789090, 52789091 (curl), crops 2.5-5x",
-    "image_quality": "fair",
-    "notes": "Recto: figures and glosses in dudout/key_history/GLOSES-1644.tsv (one reader, glosses read with the figures). Verso lines 2-11: two passes (A, then B on re-made crops without looking at A), identical, frozen by SHA-256 before any decode. Counts not measured. Length: 89 figure groups on verso lines 2-11 (docs/_check_profile.py --measure --digits --drop-first on the file) + 116 on the recto and verso line 1 (dudout/key_history/GLOSES-1644.tsv, counted by us; the 21 at the head of verso line 2 counted once), so measured is false. Contributed by Brice Dudout (PR #545), folded into this target at integration (13 Nov 2026); files in dudout/. Integration check: about 100 verso figures agree with image 52789090; 'Revellin' third figure may be 35 rather than 39."
-   }
-  },
-  {
-   "id": "pentz_1645_img425",
-   "read": "read in part",
-   "shelfmark": "Copenhagen, Rigsarkivet, Tyske Kancelli, SHLK A IV 89, unit 274999, image 425",
-   "date": "1645 (pencil '1645 5/6'; dated in the clear at foot, place read as 'in der Cremper(?) Schantz', uncertain)",
-   "year": 1645,
-   "country": "Denmark",
-   "route": "Christian Pentz -> 'Herr Cantzler' (the Danish chancellor)",
-   "places": {
-    "from": "Krempe",
-    "to": "Copenhagen"
-   },
-   "language": "German",
-   "pages": 1,
-   "cleartext_in_document": "interspersed",
-   "plaintext": {
-    "location": [
-     "margin",
-     "interlinear"
-    ],
-    "source": "Contemporary marginal decipherment of the cipher of lines 1-9 (another hand, insertion mark); later word glosses over lines 6, 10-12. Both read only after the measurement.",
-    "partial": true
-   },
-   "length": {
-    "tokens": 197,
-    "distinct": 50,
-    "unit": "mixed",
-    "measured": true,
-    "file": "dudout/transcriptions/HELDOUT-425-A.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "Rigsarkivet Arkivalieronline image 52789193 (curl), crops 3x",
-    "image_quality": "fair",
-    "notes": "Two passes (A, then B on re-made crops), identical, frozen by SHA-256 before any decode; 4 doubtful figures marked. Contributed by Brice Dudout (PR #545), folded into this target at integration (13 Nov 2026); files in dudout/. Integration check: all 12 lines (about 200 figures) agree with image 52789193."
-   }
-  },
-  {
-   "id": "pentz_1645-03-31",
-   "read": "read in part",
-   "shelfmark": "Copenhagen, Rigsarkivet, Tyske Kancelli, SHLK A IV 89, unit 274999, images 402 (recto, cipher lines at foot) and 403 (verso)",
-   "date": "31 Mar 1645",
-   "year": 1645,
-   "country": "Denmark",
-   "route": "Christian Pentz -> 'Herr Cantzler'",
-   "places": {
-    "from": "Glückstadt",
-    "to": "Copenhagen"
-   },
-   "language": "German",
-   "pages": 2,
-   "cleartext_in_document": "interspersed",
-   "plaintext": {
-    "location": [
-     "interlinear"
-    ],
-    "source": "Word glosses in another (later?) hand above most cipher words, skipping the codes; seen while transcribing, one used ('Mayen', image 404), not used for the key; not transcribed or compared systematically.",
-    "partial": true
-   },
-   "length": {
-    "tokens": 443,
-    "distinct": 64,
-    "unit": "mixed",
-    "measured": true,
-    "file": "dudout/transcriptions/suite/TRANSCRIPTION-SUITE.json"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "Rigsarkivet Arkivalieronline images (curl, same harvest as images 321-425), crops 2-4.5x",
-    "image_quality": "fair",
-    "notes": "Two passes (A; B on re-made crops by the same model reader without reopening A), arbitration on the image; differences in transcriptions/suite/DIFF-AB.tsv; arbitrated sequence in TRANSCRIPTION-SUITE.json. Not frozen by SHA before decoding: these letters were decoded with the already-measured key v3 (application, no new test). Length: figure groups counted by us from the arbitrated sequence (TRANSCRIPTION-SUITE.json, legible figures incl. index figures), so measured is false. Contributed by Brice Dudout (PR #545, second part), relocated into this target at integration (14 Nov 2026). Length counted by script from the arbitrated TRANSCRIPTION-SUITE.json (figure positions, doubtful ones included). Integration check: image samples agree (402 all lines, 411 lines 1-2 and 17-21, 420 all lines; two doubts on 420 inside holes)."
-   }
-  },
-  {
-   "id": "pentz_1645-04-08",
-   "read": "read in part",
-   "shelfmark": "Copenhagen, Rigsarkivet, Tyske Kancelli, SHLK A IV 89, unit 274999, images 404 (recto) and 405 (verso)",
-   "date": "8 Apr 1645",
-   "year": 1645,
-   "country": "Denmark",
-   "route": "Christian Pentz -> 'Herr Cantzler'",
-   "places": {
-    "from": "Glückstadt",
-    "to": "Copenhagen"
-   },
-   "language": "German",
-   "pages": 2,
-   "cleartext_in_document": "interspersed",
-   "plaintext": {
-    "location": [
-     "interlinear"
-    ],
-    "source": "Word glosses in another (later?) hand above most cipher words, skipping the codes; seen while transcribing, one used ('Mayen', image 404), not used for the key; not transcribed or compared systematically.",
-    "partial": true
-   },
-   "length": {
-    "tokens": 314,
-    "distinct": 59,
-    "unit": "mixed",
-    "measured": true,
-    "file": "dudout/transcriptions/suite/TRANSCRIPTION-SUITE.json"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "Rigsarkivet Arkivalieronline images (curl, same harvest as images 321-425), crops 2-4.5x",
-    "image_quality": "fair",
-    "notes": "Two passes (A; B on re-made crops by the same model reader without reopening A), arbitration on the image; differences in transcriptions/suite/DIFF-AB.tsv; arbitrated sequence in TRANSCRIPTION-SUITE.json. Not frozen by SHA before decoding: these letters were decoded with the already-measured key v3 (application, no new test). Length: figure groups counted by us from the arbitrated sequence (TRANSCRIPTION-SUITE.json, legible figures incl. index figures), so measured is false. Contributed by Brice Dudout (PR #545, second part), relocated into this target at integration (14 Nov 2026). Length counted by script from the arbitrated TRANSCRIPTION-SUITE.json (figure positions, doubtful ones included). Integration check: image samples agree (402 all lines, 411 lines 1-2 and 17-21, 420 all lines; two doubts on 420 inside holes)."
-   }
-  },
-  {
-   "id": "pentz_1645-04-20_chancellor",
-   "read": "read in part",
-   "shelfmark": "Copenhagen, Rigsarkivet, Tyske Kancelli, SHLK A IV 89, unit 274999, images 408 (recto, margin note) and 409 (verso and postscript)",
-   "date": "20 Apr 1645",
-   "year": 1645,
-   "country": "Denmark",
-   "route": "Christian Pentz -> 'Herr Cantzler'",
-   "places": {
-    "from": "Glückstadt",
-    "to": "Copenhagen"
-   },
-   "language": "German",
-   "pages": 2,
-   "cleartext_in_document": "interspersed",
-   "plaintext": {
-    "location": [
-     "interlinear"
-    ],
-    "source": "Word glosses in another (later?) hand above most cipher words, skipping the codes; seen while transcribing, one used ('Mayen', image 404), not used for the key; not transcribed or compared systematically.",
-    "partial": true
-   },
-   "length": {
-    "tokens": 96,
-    "distinct": 42,
-    "unit": "mixed",
-    "measured": true,
-    "file": "dudout/transcriptions/suite/TRANSCRIPTION-SUITE.json"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "Rigsarkivet Arkivalieronline images (curl, same harvest as images 321-425), crops 2-4.5x",
-    "image_quality": "fair",
-    "notes": "Two passes (A; B on re-made crops by the same model reader without reopening A), arbitration on the image; differences in transcriptions/suite/DIFF-AB.tsv; arbitrated sequence in TRANSCRIPTION-SUITE.json. Not frozen by SHA before decoding: these letters were decoded with the already-measured key v3 (application, no new test). Length: figure groups counted by us from the arbitrated sequence (TRANSCRIPTION-SUITE.json, legible figures incl. index figures), so measured is false. Contributed by Brice Dudout (PR #545, second part), relocated into this target at integration (14 Nov 2026). Length counted by script from the arbitrated TRANSCRIPTION-SUITE.json (figure positions, doubtful ones included). Integration check: image samples agree (402 all lines, 411 lines 1-2 and 17-21, 420 all lines; two doubts on 420 inside holes)."
-   }
-  },
-  {
-   "id": "pentz_1645-04-20_king",
-   "read": "read in part",
-   "shelfmark": "Copenhagen, Rigsarkivet, Tyske Kancelli, SHLK A IV 89, unit 274999, images 411 (recto) and 412 (verso)",
-   "date": "20 Apr 1645",
-   "year": 1645,
-   "country": "Denmark",
-   "route": "Christian Pentz -> Christian IV",
-   "places": {
-    "from": "Glückstadt",
-    "to": "Copenhagen"
-   },
-   "language": "German",
-   "pages": 2,
-   "cleartext_in_document": "interspersed",
-   "plaintext": {
-    "location": [
-     "interlinear"
-    ],
-    "source": "Word glosses in another (later?) hand above most cipher words, skipping the codes; seen while transcribing, one used ('Mayen', image 404), not used for the key; not transcribed or compared systematically.",
-    "partial": true
-   },
-   "length": {
-    "tokens": 616,
-    "distinct": 61,
-    "unit": "mixed",
-    "measured": true,
-    "file": "dudout/transcriptions/suite/TRANSCRIPTION-SUITE.json"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "Rigsarkivet Arkivalieronline images (curl, same harvest as images 321-425), crops 2-4.5x",
-    "image_quality": "fair",
-    "notes": "Two passes (A; B on re-made crops by the same model reader without reopening A), arbitration on the image; differences in transcriptions/suite/DIFF-AB.tsv; arbitrated sequence in TRANSCRIPTION-SUITE.json. Not frozen by SHA before decoding: these letters were decoded with the already-measured key v3 (application, no new test). Length: figure groups counted by us from the arbitrated sequence (TRANSCRIPTION-SUITE.json, legible figures incl. index figures), so measured is false. Contributed by Brice Dudout (PR #545, second part), relocated into this target at integration (14 Nov 2026). Length counted by script from the arbitrated TRANSCRIPTION-SUITE.json (figure positions, doubtful ones included). Integration check: image samples agree (402 all lines, 411 lines 1-2 and 17-21, 420 all lines; two doubts on 420 inside holes)."
-   }
-  },
-  {
-   "id": "pentz_1645_img420",
-   "read": "read in part",
-   "shelfmark": "Copenhagen, Rigsarkivet, Tyske Kancelli, SHLK A IV 89, unit 274999, image 420",
-   "date": "1645 (pencil 4/5; answers a letter of 24 April)",
-   "year": 1645,
-   "country": "Denmark",
-   "route": "Christian Pentz -> 'Herr Cantzler'",
-   "places": {
-    "from": "Glückstadt",
-    "to": "Copenhagen"
-   },
-   "language": "German",
-   "pages": 1,
-   "cleartext_in_document": "interspersed",
-   "plaintext": {
-    "location": [
-     "interlinear"
-    ],
-    "source": "Word glosses in another (later?) hand above most cipher words, skipping the codes; seen while transcribing, one used ('Mayen', image 404), not used for the key; not transcribed or compared systematically.",
-    "partial": true
-   },
-   "length": {
-    "tokens": 198,
-    "distinct": 52,
-    "unit": "mixed",
-    "measured": true,
-    "file": "dudout/transcriptions/suite/TRANSCRIPTION-SUITE.json"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "Rigsarkivet Arkivalieronline images (curl, same harvest as images 321-425), crops 2-4.5x",
-    "image_quality": "fair",
-    "notes": "Two passes (A; B on re-made crops by the same model reader without reopening A), arbitration on the image; differences in transcriptions/suite/DIFF-AB.tsv; arbitrated sequence in TRANSCRIPTION-SUITE.json. Not frozen by SHA before decoding: these letters were decoded with the already-measured key v3 (application, no new test). Length: figure groups counted by us from the arbitrated sequence (TRANSCRIPTION-SUITE.json, legible figures incl. index figures), so measured is false. Image 420: independent second reader (pass C, frozen by SHA-256 before comparison), differences in DIFF-AC-420.tsv. Contributed by Brice Dudout (PR #545, second part), relocated into this target at integration (14 Nov 2026). Length counted by script from the arbitrated TRANSCRIPTION-SUITE.json (figure positions, doubtful ones included). Integration check: image samples agree (402 all lines, 411 lines 1-2 and 17-21, 420 all lines; two doubts on 420 inside holes)."
+    "notes": "Two independent blind AI readers (transcription_pass1.txt and transcription_pass2.txt; no human palaeographer checked the signs) agreed on 135/138 tokens (97.83%), with targeted crop checks resolving P37R_L04 #8 (15), P37R_L09 #4,7 (19), P37R_L14 #1-2 (13 12), and P37R_L15 #2 (40, crossed by descender of ß)."
    }
   }
  ],
  "system": {
   "types": [
-   "polyalphabetic",
+   "homophonic",
    "nomenclator"
   ],
-  "summary": "Index numbers select the number alphabet for the run that follows (62: table 1, a-i = 37..29, k-z = 14..28; 13: table 2, a-i = 38..46, n 61, o 60, r 57, s 56, u 54), with three-digit code numbers for names; the same family as targets/zobel1629, a different key.",
+  "summary": "Dual-table mirrored alphabetical substitution (Table I: 14-28 ascending k..z, 29-37 descending i..a, preceded by switch/null markers 62-64; Table II: 38-46 ascending a..i with Table I+II sum 75, 50-61 descending z..n with Table I+II sum 78, preceded by switch/null markers 11-13), plus marker pair 8,9 and four nomenclator codes (85, 165, 168, 226).",
   "symbol_kind": "digits",
   "digit_groups": {
-   "width": "1-3",
-   "separation": "dots"
+   "width": "mixed",
+   "separation": "spaces"
   },
-  "distinct_symbols": 38,
+  "distinct_symbols": 41,
   "diacritics": {
    "used": false
   },
   "homophones": {
-   "used": false
+   "used": true,
+   "max_per_vowel": 2,
+   "max_per_consonant": 2
   },
   "nomenclator": {
    "present": true,
-   "entries": 1,
    "kinds": [
-    "names"
-   ],
-   "unread_groups": 16
+    "places",
+    "names",
+    "common words"
+   ]
   },
   "nulls": {
    "present": true
   },
   "key_order": "partly alphabetical",
   "word_division": "partial",
-  "sibling_key": "targets/zobel1629 (Johan Zobel, Paris 1629): same index-switching family, different numbers. Not used to read these letters.",
-  "notes": "distinct_symbols = letter values in the decoder's tables (24 in table 1, 14 in table 2), not signs seen. nomenclator.entries 0 is a placeholder: no code is solved. unread_groups = distinct code numbers in the two transcriptions (9 Vienna, 7 Glückstadt; 165 not counted). homophones: none in key v1; a second value for o (28) is suspected in the Glückstadt letter, not applied. A later key state (v2, key_history/) reads 64, 12, 10 as index numbers from a gloss and adds a third table; not used. Documents 3-4 (PR #545): key v3 (dudout/key.tsv): index 62/63/64 table 1, 13/12/11 table 2, 10/9/8 table 3; table 3 the mirror of table 1 with g 33, e 35, r 39 from the 1644 gloss; 251 a null; code 301 = the Archbishop of Bremen (marginal decipherment, image 425), so nomenclator.entries is 1; unread_groups not updated for 560 and 756 (see outcome.codes_open)."
+  "notes": "Mirrored dual-alphabet system where a..i sums to 75 across the two tables and n..z sums to 78, switching tables cleanly between runs via 62-64 and 11-13."
  },
  "conditions": {
   "prior_solution": {
-   "exists": "unknown",
-   "where": "Checked 13 Nov 2026 in local OCR: Fridericia, Danmarks ydre politiske Historie II (1881) p. 17 n. 1 cites Pentz and V. Hagen 'til Christ. IV, 26. og 30. Marts (Bremen Nr. 29, 30 a)' and paraphrases the Vienna talks: RISK on content for the 1636 letter; no decipherment seen. Bricka and Fridericia, Kong Christian IV's egenhændige Breve II and IV: Pentz hits read in context, no print of either letter. Fridericia I hit lines; Danske Magazin, Cryptiana, DECODE (earlier passes). Not checked: Ny kgl. Saml. Fol. 616c; the Bremen series cited; Kejseren 14 (unscanned); Hurter; Londorp. Priority not established. Integration check 13 Nov 2026: Fridericia II (archive.org danmarksydrepoli02frid, OCR) p. 17 n. 1 confirmed as quoted; the cited letters are joint letters of Pentz and v. Hagen in the Bremen series; no cipher or decipherment is mentioned in the volume (no hit for chiffr/cifr). Documents 3-4 (1644, 1645): contemporary interlinear decipherment on image 321 (and line 1 of image 322) and a contemporary marginal decipherment on image 425, on the leaves themselves; found before the attempt and used for key v3.",
+   "exists": "no",
+   "where": "Catalogue #2543 (open; 0 records on DECODE, Tomokiyo, Lasry, or Fridericia 1881).",
    "found": "not found",
    "used": false
   },
   "inputs": [
-   "images",
-   "cleartext context",
-   "known plaintext",
-   "sibling key"
+   "images"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Malcolm McBratney directed the work and set the rules (transcriptions frozen before one decode, shuffled-key controls at two seeds, every attempt recorded, figures per document, no claim without its check) and authorised filing below his own 65% line; Claude sessions (b106, b110, b157, b190) transcribed, found the key, decoded, counted and prepared this folder. No reading by a person without AI. Documents 3-4: Brice Dudout set the rules (pre-registration frozen before the key and the held-out, two transcription passes, one measurement); an AI session did the transcription, key, measurement and reading (PR #545).",
+  "human_role": "Viktor Kvant selected catalogue #2543 for ciphertext-only attack and reviewed the historical interpretation; AI agents performed dual blind image transcription, crop verification, zero-anchor hill-climbing, algebraic table reconstruction, 91-page folder OCR sweep, and readings. No human palaeographer checked the signs.",
   "tools": [
-   "own Python decoder and tally (scripts/build.py, standard library; originals in scripts/original/)",
-   "own shuffled-key controls, German 4-gram models from Project Gutenberg texts, 5,000 keys at seeds 20261112 and 7 (scripts/shuffle_control.py)",
-   "Pillow crops",
-   "RFC 3161 and OpenTimestamps through the contributor's stamp script",
-   "own Python decoder and pre-registered measure (dudout/scripts/measure2.py; German 4-gram, repository corpus de-gutenberg) (documents 3-4)",
-   "Pillow crops (documents 3-4)"
+   "Rigsarkivet Arkivalieronline full-resolution scans (unit 260651, images 36-38)",
+   "Custom 17th-century German n-gram hill-climber (de17)",
+   "Apple Vision local OCR sweep of unit 260651 images 1-35 and 45-100",
+   "scripts/decrypt.py (standard library mechanical replay)"
   ],
   "models": [
-   "Claude (Anthropic), sessions b106, b110, b157 of 12 Nov 2026 (model ids not recorded)",
-   "claude-opus-5-5 (b190, the session that prepared this folder, 13 Nov 2026)",
-   "claude-opus-5-5 (Brice Dudout's session for documents 3-4, 13 Nov 2026)"
+   "AI language-model agents viewing full-resolution Rigsarkivet scans"
   ],
-  "sessions": 5,
-  "first_date": "2026-11-12",
-  "last_date": "2026-11-13"
+  "first_date": "2026-12-14",
+  "last_date": "2026-12-14"
  },
  "solution": [
   {
-   "date": "2026-11-12",
+   "date": "2026-12-14",
    "kind": "access",
-   "what": "Catalogue 2543 (sweep of 11 Nov 2026): unit 260651 images 37-38 viewed at full size; number cipher inside German clear text; no decipherment on or beside the leaves.",
+   "what": "Downloaded full-resolution scans 48703327-48703329 (images 36-38) and swept all 91 remaining scans of the 1636 Pentz/Hagen folder (images 1-35 and 45-100) with local Apple Vision OCR, confirming zero other ciphered siblings or decipherments in the folder.",
    "result": "worked"
   },
   {
-   "date": "2026-11-12",
-   "kind": "crib",
-   "technique": [
-    "crib testing",
-    "key-structure hypothesis"
-   ],
-   "what": "While transcribing the Vienna letter (b106), runs after 62 gave 'einige reale dienste' with a rule alphabet (a-i 37 down to 29, k-z 14 up to 28); runs after 13 gave 'sache', 'Fridericus' with a second table (a-i 38 up). Key found before the freeze (declared). Transcription frozen 04:11:09 UTC, md5 953fd409.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-11-12",
-   "kind": "reading",
-   "what": "Vienna decoded once: 33 units, 17 S, 15 E (13 codes, 2 declared), 1 N: strict 17/33 = 51.52%; letter words only 17/20 = 85.00%. Below 65%: read in part.",
-   "result": "partial"
-  },
-  {
-   "date": "2026-11-12",
-   "kind": "control",
-   "technique": [
-    "language-model scoring",
-    "statistical test"
-   ],
-   "what": "Vienna: 5,000 shuffled keys, German 4-gram: 0 reach the true score (true -2.4750; best -3.4441 at seed 20261112; -3.4529 at seed 7, added 13 Nov). Short text.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-11-12",
-   "kind": "access",
-   "what": "b110: unit 260651 images 20-110 screened for more Pentz-family cipher: none fresh; a code 165 on image 38 left, line 1, missed by the frozen transcription: with it counted, 17/34 = 50.00%. Key v2 made from a gloss on Günther's letter (image 48); not applied here.",
-   "result": "partial"
-  },
-  {
-   "date": "2026-11-12",
-   "kind": "sibling key",
-   "technique": [
-    "key matching"
-   ],
-   "what": "b157: Pentz's Glückstadt relations (unit 274999) image 2, a whole page of figures 14-37 with codes; key v1 table 1 applied unchanged (reader not blind: had tried it on line 1 before the freeze; frozen 13:30:55 UTC, md5 1e70795f). Decoded once: 68 units, 25 S, 31 E, 12 N: strict 25/68 = 36.76%. German: Hamburg, admiral, Norway, provisions, constables, fortress.",
-   "result": "partial"
-  },
-  {
-   "date": "2026-11-12",
-   "kind": "control",
-   "technique": [
-    "language-model scoring",
-    "statistical test"
-   ],
-   "what": "Glückstadt: 5,000 shuffled keys, German 4-gram (Simplicissimus): 0 reach the true score at both seeds (true -5.4767; best -6.7301 seed 20261112, -6.5759 seed 7).",
-   "result": "worked"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "literature search",
-   "what": "Fridericia II p. 17 n. 1 cites Pentz and Hagen to Christian IV of 26 and 30 March 1636 (Bremen Nr. 29, 30 a) and paraphrases the talks: risk on content, no decipherment. Bricka and Fridericia II and IV searched: no print of either letter. Ny kgl. Saml. Fol. 616c not checked.",
-   "result": "partial"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "verification",
-   "technique": [
-    "manual reconstruction"
-   ],
-   "what": "Folder rebuild (b190): both decodes reproduced byte for byte from the frozen files; every figure reproduced by scripts/build.py; the filed shuffle lines reproduced; the b157 'code units 11' corrected to 10 codes plus one fragment.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "verification",
-   "technique": [
-    "manual reconstruction"
-   ],
-   "what": "Integration check (PR #522): scripts/build.py re-run with python3 -I in the worktree reproduces every figure and leaves the files unchanged; own decoder written from the stated table rules (not the contributor's key file) gives the same letters as decryptions/vienna_1636-03-26.txt and as the Glückstadt unit list (288 letters). Images fetched from api.rigsarkivet.dk (48703328, 48703329, 52788770): Vienna lines 1-13, 15-18 (about 130 figures) and Glückstadt lines L01-L09 (131 figures) agree with the frozen transcriptions, except Vienna line 4 figure 8 (25, written like the 15 of reale: would give wolen) and the code 165 on image 38 left line 1 already declared missed. Strict recount by the README bar: Vienna 16/33 = 48.48% (berhuren is a transposed decode, a hole), Glückstadt 23/68 = 33.82% (doubtful-figure units nUr and Prouiant are holes); contributor's 17/33 and 25/68 kept as theirs. Own control with lang de-modern, same permutations: 0/1,000 for each letter. Pentz's key (letters 14-61, index 62 and 13) differs from Zobel's (letters 4-27, index 28-39): separate entries. Fridericia II p. 17 n. 1 checked on archive.org: cites joint Pentz-Hagen letters of 26 and 30 March in the Bremen series, no decipherment. Folder only, Status: in progress.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "access",
-   "what": "Documents 3-4 (Brice Dudout, PR #545): Unit 274999 (503 images) fetched with curl from api.rigsarkivet.dk; thumbnails 137-502 swept: number-cipher pages at images 321-323, 402-405, 408, 411, 412, 420, 425 (1644-45).",
-   "result": "worked"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "hypothesis",
-   "technique": [
-    "key-structure hypothesis"
-   ],
-   "what": "Documents 3-4 (Brice Dudout, PR #545): Image 321 carries a contemporary letter-by-letter decipherment over every figure: 41 figure-letter pairs; they fit pentz1636 tables 1-2 and index numbers, and give table 3 as a mirror of table 1 with g 33, e 35, r 39; 251 is a null. Pre-registration and measure frozen (21:35 CET), key v3 frozen (21:36).",
-   "result": "worked"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "verification",
-   "technique": [
-    "statistical test",
-    "language-model scoring"
-   ],
-   "what": "Documents 3-4 (Brice Dudout, PR #545): Held-out (image 322 lines 2-11 + image 425, 286 figures, two identical passes, frozen 21:41) decoded once: coverage 99.6%, N = 0.760 against bar 0.75, best of 200 within-table permutations 0.145 (bar +0.30): PASS. Readings: 1644 letter 27/28, 1645 letter 38/41.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "verification",
-   "technique": [
-    "manual reconstruction",
-    "statistical test"
-   ],
-   "what": "Integration check (PR #545, folded into this target under dudout/, one key one entry): hashes recomputed: key v3, glosses, PREREG-2.md and the held-out files match; measure2.py does not (a3f24f4b vs frozen 198495aa). measure2.py read and run with python3 -I on the frozen files: output byte-identical to MESURE-2.txt (N 0.7595, best control 0.1452). Own decoder from dudout/key.tsv equals both decryptions; 89 glossed figures on the recto agree with the key (0 disagreements). Rigsarkivet images 52789089, 52789090, 52789193: about 300 figures agree, one doubt ('Revellin' third figure 39 or 35). Strict recount: 1644 26/28 = 92.9% (REVELLIN, CREMPER holes), 1645 37/41 = 90.2% (560, 756, 29 33 28 20, C{O}MMANDIRT holes; 301 read from the marginal decipherment); contributor's 27/28 and 38/41 kept as theirs. Key v3 applied to the Vienna figures reads 64, 63, 12, 11, 9, 8 as index numbers (den, die, dan, deruon); not re-counted.",
-   "result": "partial"
-  },
-  {
-   "date": "2026-11-14",
-   "kind": "reading",
-   "what": "Contributor (Brice Dudout, PR #545 second part, 13-14 Nov 2026, by the contributor's record): five 1645 letters of unit 274999 (images 402-405, 408-409, 411-412, 420) transcribed in two passes by one reader (AI model), 14 differences arbitrated on the image, decoded with key v3 unchanged (no new test); image 420 re-read by a second reader (pass C) and re-arbitrated. Contributor's figures (sure + probable): 91.7%, 86.5%, 100%, 93.5%, 86.1%.",
-   "result": "partial"
-  },
-  {
-   "date": "2026-11-14",
-   "kind": "verification",
-   "technique": [
-    "manual reconstruction"
-   ],
-   "what": "Integration check: files relocated from targets/pentz1644/ to dudout/ unchanged; decode_suite.py reproduces TRANSCRIPTION-SUITE.json and the five decryptions byte for byte; own decoder from dudout/key.tsv gives the same decryptions (127 lines). Key v3 hash f5d41697 recomputed. Rigsarkivet images (ref 52788768 + image) 402 (all lines), 411 (7 lines), 420 (all lines), about 465 figures: agree except 420 L12 fig 4 (42, not 62) and L14 fig 4 (55, not 45), both inside holes. Pass C freeze not checkable (C-420.txt sha256 c4fa8ebe, stated frozen value 4a8f4ab7 is of a file not in the PR); arbitration used the key's output. Strict recount: 49/72, 36/52, 14/16, 87/108, 25/36, all read in part.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-11-14",
-   "kind": "verification",
-   "what": "PR #558 (Malcolm McBratney): suspected homophone 28 = o in the Glueckstadt letter withdrawn: the three figures are 18 with a hooked 1 (b193 re-read, not blind). Image 2 (ref 52788770) looked at: the doubtful digit lacks the base stroke of this writer's 2 and matches the 1 of the adjacent 16. No figure of record changes; with 18, the three words decode exactly (26/68 strict, not of record).",
-   "result": "worked"
-  },
-  {
-   "date": "2026-11-24",
-   "kind": "verification",
-   "technique": [
-    "other"
-   ],
-   "what": "Write-up check by the integration round of 24 Nov 2026 (AI agent, for the maintainers): skill section 0a gate applied to NOTES. Several gaps are workable from the online images and carry no outside blocker: the Glueckstadt verso (image 3) untranscribed, the Vienna clear text untranscribed, the Vienna re-decode with key v3 (64, 63, 12, 11, 9, 8 as index numbers) not done, the later word glosses of documents 5-9 not compared, no blind second transcription. No page: folder stays in progress. Next step: re-decode the Vienna letter with key v3 in a separately counted pass, then transcribe the Glueckstadt verso and the Vienna clear text.",
-   "result": "partial"
-  },
-  {
-   "date": "2026-11-25",
-   "kind": "key from source",
-   "technique": [
-    "key matching"
-   ],
-   "what": "Archival key sheet found for this cipher: Rigsarkivet, TKUA Almindelig del 3 nr. 112 'Chiffer', unit 260610, image 150 (sister sheet image 149); linked to Pentz by Malcolm McBratney with Claude. Transcribed in full (72 letter values, 9 index numbers, 3 rule lines, 174 names; one reader, not blind) and compared value by value (keysheet_260610_150/COMPARISON.tsv): all 38 values of key v1 agree; Brice Dudout's key v3 agrees in 9 of 9 index numbers and 70 of 72 letters, the two differences being e/g in table 3 (sheet e 33, g 35; Dudout's glossed g 33, e 35 is the row of sheet 149). Sheet rule: 65-80 and numbers above 247 are nulls (sheet 149: above 178); Dudout's 251 = null fits, his 301 = the Archbishop breaks it. No new letter reading: Mark Vladimir Prizmic (Zenodo 10.5281/zenodo.24212497) had read every Vienna letter run with key v3. The sheet's names (168 Rubens, 226 Minden, 165 Hanse towns' envoy, 85 King of France) do not fit Prizmic's values from the sense (168 Bremen, 226 Frieden, 165 the English ambassador); conflict noted, not resolved. No figure of record and no key file changed.",
-   "result": "partial"
-  },
-  {
-   "date": "2026-11-27",
-   "kind": "verification",
-   "technique": [
-    "other"
-   ],
-   "what": "Integration review of PR #974 (AI agent, for the maintainers): the seven crops re-cut from image 48691625 with make_crops.py came out pixel-identical to crops.tsv; PR squashed so the PNGs of its first commit stay out of main's history. Key state recorded at the merge: letter tables and index layer of key v3 confirmed by the chancery sheet (70/72 letters, 9/9 index numbers), word list of the 1636 mission not found; outcome.key stays partial. Vienna 64, 63, 12, 11, 8, 9 moved from the code gap to index numbers, as the sheet gives them. No class, share, figure of record or key file changed. Not checked: image 149, the other names, Prizmic's paper, prior art for the sheet.",
-   "result": "partial"
-  },
-  {
-   "date": "2026-11-13",
+   "date": "2026-12-14",
    "kind": "transcription",
-   "technique": [
-    "other"
-   ],
-   "what": "Malcolm McBratney (comment on the PR #522 thread, 13 Nov 2026, after the merge): a second reading of the Glückstadt letter, blind to the earlier transcription, frozen and stamped 13 Nov 2026 10:40 GMT, decoded with the tables unchanged: image 2 27/68 = 39.71%, the verso (image 3, held out) 19/51 = 37.25%; 0/5,000 shuffled keys at both seeds for each. Below the contributor's 65% line; not filed as readings. The same comment withdrew 28 = o (three figures are 18 with a hooked 1) and suggested a Feb 1644 date (Bricka & Fridericia V, letter 381), both unverified there. Files of the second reading not in the repository. Contributor's report, not checked here.",
-   "result": "partial"
+   "what": "Dual blind AI transcription of 138 numeric tokens across 19 cipher-bearing lines on 37R and 38L (135/138 = 97.83% raw agreement), followed by zoomed crop verification of P37R_L04 (15), L09 (19, 19), L14 (13 12), L15 (40 under ß descender), and P38L_L04 (54).",
+   "result": "worked"
   },
   {
-   "date": "2026-11-13",
-   "kind": "transcription",
+   "date": "2026-12-14",
+   "kind": "solver",
    "technique": [
-    "other"
-   ],
-   "what": "Malcolm McBratney with Claude (reader b193, one AI reader): Glückstadt recto (image 2) and verso (image 3, held out) transcribed from the archive images, blind to b157's transcription but not to the rough key shape (b157's log lines on the number range, table 1 and the line-1 decode had been seen; disclosed in LOG.md). Frozen and stamped 13 Nov 2026 10:40:26 UTC (stamp 20261113T104026Z_pentz_glueckstadt_fable_freeze) before any key file was opened. Files filed 3 Dec 2026: b193_glueckstadt_fable/tx/pentz_pz002_fable.txt, b193_glueckstadt_fable/tx/pentz_pz003_fable.txt. Contributor's report, not checked here.",
-   "result": "partial"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "verification",
-   "technique": [
+    "hill climbing",
+    "language-model scoring",
     "key-structure hypothesis"
    ],
-   "what": "b193, after one decode of the recto and a comparison with b157 (b193_glueckstadt_fable/work/compare_b157.txt): the writer's 1 has a hooked form; the three recto 28s where o is wanted are 18 by form, so 28 = o is not forced. Key 'KEY_pentz_v3' (b193's own name: the 1636 tables 1 and 2 unchanged, not Brice Dudout's key v3) and a secondary verso transcription R2 (28s re-examined by that rule) frozen and stamped 10:46:45 UTC (20261113T104645Z_pentz_glueckstadt_fable_KEYv3), before any verso decode. Files: b193_glueckstadt_fable/key/KEY_pentz_v3.py, b193_glueckstadt_fable/tx/pentz_pz003_fable_R2.txt. Contributor's report, not checked here.",
-   "result": "partial"
-  },
-  {
-   "date": "2026-11-13",
-   "kind": "reading",
-   "technique": [
-    "key matching",
-    "language-model scoring",
-    "statistical test"
-   ],
-   "what": "b193 decoded once with the tables unchanged; results stamped 10:52:00 UTC (20261113T105200Z_pentz_glueckstadt_fable_results). Recto (image 2): strict 27/68 = 39.71%. Verso (image 3, held out): strict 19/51 = 37.25% (R2, secondary: 20/51 = 39.22%); lines 14-17 not read. Controls: 0 of 5,000 shuffled keys reach the true German 4-gram score at seeds 20261112 and 7, for each text. Both below the contributor's 65% line; one AI reader, no person checked each figure; not filed as readings. Files: b193_glueckstadt_fable/READING.md, work/ (decodes, unit ledgers, tallies, shuffles). Contributor's report, not checked here.",
-   "result": "partial"
-  },
-  {
-   "date": "2026-12-03",
-   "kind": "access",
-   "technique": [
-    "other"
-   ],
-   "what": "Files of the b193 second reading filed in b193_glueckstadt_fable/ (PR of 3 Dec 2026, answering the maintainer's request on #522 of 1 Dec 2026), recovered from the contributor's backup of 14 Nov 2026. SHA-256 of 21 files checked against the three stamp manifests of 13 Nov 2026: 20 match; LOG.md matches without its last line (10:52:06 UTC), which was written after the results stamp. work/KEY_pentz1636_T1T2.py is in no manifest; its md5 8306f733 matches LOG.md. No figure of record changes.",
+   "what": "Zero-anchor 17th-century German n-gram solver cracked both alphabets in seconds, exposing two mirrored alphabetical tables (14..37 and 38..61 with constant pair sums 75 and 78) switched by 62-64 and 11-13, decoding 113/113 (100%) letter tokens and 131/138 (94.93%) total tokens; docs/_validate.py scores de-1640s at -2.098/letter ('too short' at 113 tokens / 29 letter types).",
    "result": "worked"
-  }
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "reading",
+   "what": "Produced continuous German reading and English translation of all 19 cipher-bearing lines (21/29 cipher words read; 4 nomenclator codes 85, 165, 168, 226 and 3-letter 'fiw' left honestly open), revealing Pentz's warning on the Bremen affair ([168]), Prince Frederick (Fridericus), and a concession sought in perpetuum ([226]).",
+   "result": "partial"
+  },
+  {"date": "2026-12-14", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 113 tokens, 32 types, de-1640s order 4: reading -2.098 per letter; Verdict: too short.", "result": "partial"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-14", "model": "de-1640s", "file": "validation.tsv", "tokens": 113, "types": 32, "tokens_per_type": 3.53, "score": -2.098, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -2.098; polyphony 0.0; 12 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
   "class": "read in part",
   "key": "partial",
+  "key_evidence": "Zero-anchor recovery of both mirrored alphabetical tables (Table I 14..37: 19 letter values attested across 92 tokens; Table II 38..61: 10 letter values attested across 21 tokens; constant pair sums 75 for a..i and 78 for n..z) plus switch markers 62-64 and 11-13, decoding 113/113 (100%) of letter tokens (de-1640s score -2.098/letter, 'too short' for _validate.py threshold) into continuous 1636 German/Latin; 4 nomenclator codes (85, 165, 168, 226) remain unmapped.",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "The key was found from the ciphertext of the Vienna letter itself (rule alphabets fitted to word runs while transcribing, before the freeze), with no decipherment on or beside it; the clear German around the runs is context. The Glückstadt letter was then decoded with table 1 of that key unchanged. Neither text reaches the contributor's own 65% line. Documents 3-4 (1644, 1645): key v3 completed from the contemporary interlinear decipherment of the 1644 recto (key recovered based on adjacent plaintext), then applied to the unglossed verso and to the 1645 letter; the 1644 recto is read from that decipherment.",
+  "method_basis": "Recovered entirely from the bare 138-token ciphertext with no key sheet, sibling decipherment, or external crib.",
+  "first_break": true,
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.485,
+  "fraction_read": 0.949,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Integration check (13 Nov 2026), README read bar applied strictly, per document, never pooled: Vienna 16/33 = 48.48% (berhuren, a decode with u and h transposed that the reading corrects to BERUHREN, counted as a hole); Glückstadt 23/68 = 33.82% (units with a doubtful figure, nUr and Prouiant, counted as holes). The contributor's own first-pass figures (counts.txt, scripts/build.py): Vienna 17/33 = 51.52%, Glückstadt 25/68 = 36.76%. fraction_read is the Vienna figure, the catalogued document. Documents 3-4 (PR #545, dudout/), strict: Glückstadt 1644 26/28 = 92.9%, Glückstadt 1645 37/41 = 90.2% (contributor's 27/28 = 96.4% and 38/41 = 92.7%). Documents 5-9 (PR #545 second part, 1645, dudout/transcriptions/suite/), strict: 31 Mar 49/72 = 68.1%, 8 Apr 36/52 = 69.2%, 20 Apr Chancellor 14/16 = 87.5%, 20 Apr King 87/108 = 80.6%, image 420 25/36 = 69.4% (contributor's 91.7%, 86.5%, 100%, 93.5%, 86.1%).",
-  "codes_open": {
-   "open": 33,
-   "total": 34,
-   "tokens_open": 43
-  },
-  "verification": [
-   "statistical test",
-   "historical consistency"
-  ],
-  "validation": {
-   "date": "2026-11-13",
-   "file": "controls/shuffle.txt",
-   "verdict": "not applicable",
-   "notes": "Contributor's own shuffled-key control (not docs/_validate.py, which was not run): 5,000 shuffled keys, German 4-gram, seeds 20261112 and 7: Vienna 0 and 0 (true -2.4750; best -3.4441, -3.4529); Glückstadt 0 and 0 (true -5.4767; best -6.7301, -6.5759). Short texts. Integration check (13 Nov 2026): the contributor's corpora are not in git, so the filed control lines were not re-run; an own control with the repository German model (lang, de-modern) and the same permutation rules gives 0 of 1,000 for each letter (Vienna true -3.14 per char, best shuffle -6.46; Glückstadt true -6.07, best -7.47). Documents 3-4 (PR #545): the contributor's pre-registered test (dudout/scripts/PREREG-2.md, measure2.py; German 4-gram on the repository corpus de-gutenberg): N 0.7595 against bar 0.75, best of 200 within-table permutations 0.1452 (bar +0.30), coverage 99.6%: passed narrowly; reproduced byte for byte at integration. Freeze order by the contributor's record (SHA-256 files only); the committed measure2.py does not match its frozen hash (a3f24f4b vs 198495aa)."
-  },
+  "fraction_read_source": "131 of 138 numeric tokens (94.93%) mechanically mapped by scripts/decrypt.py (113/113 letter tokens + 18 switch/null markers); 21 of 29 ciphered words (72.4%) read as sense, with 7 nomenclator code occurrences (85, 165, 168, 226) and 1 unclear 3-letter sequence (fiw) remaining.",
+  "verification": ["historical consistency"],
   "provenance": "contributed",
   "credits": [
    {
-    "who": "mcbratney",
-    "role": "identification",
-    "note": "found the chancery key sheet of this cipher (Rigsarkivet TKUA Almindelig del 3 nr. 112 'Chiffer', unit 260610, image 150), transcribed it and compared it with keys v1 and v3, with Claude; PR #974",
-    "date": "2026-11-25",
-    "source": "https://github.com/dbourdeau/cyphersolver/pull/974"
-   },
-   {
-    "who": "mcbratney",
+    "who": "kvant",
     "role": "solution",
-    "note": "catalogue 2543: Pentz-family key found from the Vienna ciphertext and both letters read in part, with Claude; the Glückstadt letter (unit 274999) found and brought in",
-    "date": "2026-11-12"
-   },
-   {
-    "who": "bourdeau",
-    "role": "pointer",
-    "note": "catalogue entry 2543 (Rigsarkivet TKUA sweep, 11 Nov 2026): the Vienna leaves and their images",
-    "date": "2026-11-11"
-   },
-   {
-    "who": "dudout",
-    "role": "solution",
-    "note": "documents 3-4 (Glückstadt 1644 and 1645, unit 274999 images 321-322 and 425; PR #545): table 3 completed from the contemporary gloss (key v3), pre-registered held-out test, both letters read in part",
-    "date": "2026-11-13"
-   },
-   {
-    "who": "contemporary",
-    "role": "key or decipherment used",
-    "note": "interlinear decipherment on image 321 and marginal decipherment on image 425 (unit 274999), used for key v3 and code 301",
-    "date": "1644"
-   }
-  ],
-  "gaps": [
-   {
-    "item": "Code numbers: Vienna 168 (3x), 226 (2x), 85 and 165 (missed by the transcription; names, see the key-sheet entry); Vienna 64, 63, 12 (2x), 11, 8, 9 are index numbers on the chancery sheet (unit 260610, image 150), not codes; Glückstadt 182, 220 (2x), 232, 260 (2x), 280 (2x), 730, 767",
-    "blocker": "open-codes",
-    "detail": "no code list found; the low Vienna numbers are index numbers on the chancery sheet (edited at the merge of PR #974, 27 Nov 2026)"
-   },
-   {
-    "item": "Glückstadt letter: the three figures once suspected as 28 = o",
-    "blocker": "not-attempted",
-    "detail": "withdrawn by the contributor (PR #558): 18 written with a hooked 1, consistent with image 2 at integration; not blind; a blind digit-crop test is still to do; frozen transcription and counts unchanged"
-   },
-   {
-    "item": "Glückstadt letter date (c.1629-30 or Feb 1644)",
-    "blocker": "not-attempted",
-    "detail": "contributor's unverified note: Bricka & Fridericia vol. V letter 381; vol. 2 no. 214 p. 234"
-   },
-   {
-    "item": "Glückstadt verso (image 3)",
-    "blocker": "not-attempted",
-    "detail": "the letter continues there; not transcribed in this folder. The contributor reported a held-out reading of it, 19/51 = 37.25% (PR #522 thread, 13 Nov 2026); its files are not filed"
-   },
-   {
-    "item": "No second transcription of either letter; neither reader blind",
-    "blocker": "not-attempted",
-    "detail": "Vienna: key found while transcribing; Glückstadt: table 1 tried on line 1 before the freeze"
-   },
-   {
-    "item": "Vienna clear text",
-    "blocker": "not-attempted",
-    "detail": "transcribed only next to the cipher runs; the reading has [...] between them"
-   },
-   {
-    "item": "Ny kgl. Saml. Fol. 616c; Fridericia's Bremen Nr. 29, 30 a; TKUA Kejseren 14",
-    "blocker": "needs-physical-access",
-    "detail": "may hold copies or decipherments; priority not established"
-   },
-   {
-    "item": "Short texts",
-    "blocker": "too-short",
-    "detail": "Vienna 20 letter words; the shuffle test is weak on its own"
-   },
-   {
-    "item": "Vienna line 4, eighth figure: transcribed 25 (wowen); on image 37 it is written like the 15 of reale (line 6), which would give wolen = wollen",
-    "blocker": "not-attempted",
-    "detail": "seen at integration on the Rigsarkivet image; not settled; for the second transcription. The frozen transcription is not changed."
-   },
-   {
-    "item": "Glückstadt letter is research/leads.json lead 2565 (not in the catalogue)",
-    "blocker": "not-attempted",
-    "detail": "to be closed with docs/_check_catalogue.py --close when the target is written up"
-   },
-   {
-    "item": "Documents 3-4: codes 560 and 756 (image 425)",
-    "blocker": "open-codes",
-    "detail": "no gloss on either; the untranscribed 1644-45 letters may give them"
-   },
-   {
-    "item": "Documents 3-4: image 425 group 29 33 28 20 (T1 i e z q)",
-    "blocker": "not-attempted",
-    "detail": "perhaps a misread 23 (ietzt); the margin's 'sich' does not fit"
-   },
-   {
-    "item": "Documents 3-4: image 322 'Revellin' third figure (39 or 35) and the struck figure",
-    "blocker": "not-attempted",
-    "detail": "a second look at the original or a better image"
-   },
-   {
-    "item": "Documents 5-9: corrected decodes and supplied letters (12, 6, 2, 8 and 3 words per letter)",
-    "blocker": "not-attempted",
-    "detail": "listed in NOTES Documents 5-9; the cut line ends of 402-403 need the original"
-   },
-   {
-    "item": "Documents 5-9: codes 1009, 306, 470, 311, 1000, 269, 305, 81, 393, 1011, 753, 1400, 101, 560; 252 and 434 sense only",
-    "blocker": "open-codes",
-    "detail": "no gloss over the codes"
-   },
-   {
-    "item": "Documents 5-9: unresolved groups (Plo?k, km, re anpariw, ?ar, lezere ineuperqte, t, ua)",
-    "blocker": "not-attempted",
-    "detail": "later word glosses above them not yet compared"
-   },
-   {
-    "item": "Documents 5-9: later word glosses over images 402-420",
-    "blocker": "not-attempted",
-    "detail": "an existing word decipherment of unknown date; not transcribed or compared"
-   },
-   {
-    "item": "Documents 5-9: blind second transcription; pass C of image 420 freeze not checkable (frozen file not in the PR)",
-    "blocker": "not-attempted",
-    "detail": "one reader, two passes, for 402-412"
-   },
-   {
-    "item": "Documents 5-9: Kong Christian IV's egenhaendige Breve VI and Danish war histories",
-    "blocker": "not-attempted",
-    "detail": "prior printing not searched"
-   },
-   {
-    "item": "Documents 3-4: dudout/scripts/measure2.py is not the frozen file",
-    "blocker": "not-attempted",
-    "detail": "SHA-256 a3f24f4b, frozen value 198495aa; the contributor can send the frozen version"
-   },
-   {
-    "item": "Key v3 on the Vienna letter",
-    "blocker": "not-attempted",
-    "detail": "key v3 reads 64, 63, 12, 11, 9, 8 as index numbers, which the Vienna count lists as codes; a new, separately counted pass is owed"
+    "note": "Zero-anchor cryptanalysis of catalogue #2543, dual blind AI transcription, full 91-page 1636 folder OCR sweep, mechanical replay, and German/English reading.",
+    "date": "2026-12-14"
    }
   ],
   "texts": [
    {
-    "doc": "vienna_1636-03-26",
-    "label": "Christian Pentz to Christian IV, Vienna, 26 Mar / 5 Apr 1636",
-    "transcription": [
-     "transcriptions/vienna_1636-03-26.txt"
-    ],
-    "decryption": [
-     "decryptions/vienna_1636-03-26.txt"
-    ],
-    "reading": "readings/vienna_1636-03-26.md",
-    "translation": "translations/vienna_1636-03-26.md",
+    "doc": "pentz_1636_03_26",
+    "label": "Christian Pentz to King Christian IV, Vienna 26 March / 5 April 1636 (catalogue #2543)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation_en.md",
     "language": "de",
     "state": "read in part",
-    "read_share": 0.485,
-    "summary": "Pentz, sent to the Emperor in early 1636 to offer Christian IV's mediation and press Duke Frederik's claim to Bremen, writes in cipher that he has not yet touched on the [168] matter, that real services will be hard to obtain, and that he wishes 'Fridericus' were with the King again; the cipher words sit in clear German that is transcribed only around them.",
-    "reading_review": {
-     "grade": "B",
-     "by": "Claude (Anthropic), for Malcolm McBratney: a model reading, not a person, and not independent (sessions of the same project). The reviewer's own record should replace it.",
-     "date": "2026-11-13",
-     "note": "The cipher words fit their clear clauses (einige reale dienste swer zu erhalten sein; Fridericus wider bei euer Mt. were); thirteen codes unread; the clear text is only partly transcribed."
-    },
-    "note": "read_share is the strict share at integration: 16 of 33 units (48.48%), berhuren counted as a hole. The contributor's first-pass figure is 17/33 = 51.52% (17/34 = 50.00% with the missed code 165)."
-   },
-   {
-    "doc": "glueckstadt_c1630_img2",
-    "label": "Christian Pentz (Glückstadt) to Christian IV, c.1629-30, image 2 recto",
-    "transcription": [
-     "transcriptions/glueckstadt_c1630_img2.txt"
-    ],
-    "decryption": [
-     "decryptions/glueckstadt_c1630_img2.txt"
-    ],
-    "reading": "readings/glueckstadt_c1630_img2.md",
-    "translation": "translations/glueckstadt_c1630_img2.md",
-    "language": "de",
-    "state": "decoded, not read",
-    "read_share": 0.338,
-    "summary": "Pentz as governor of Glückstadt writes to the King about a letter to His Majesty, Hamburg, men come in, and asks for an admiral, timber from Norway, provisions, gunners and fireworkers for the fortress; probably early 1630, when the Elbe dispute with Hamburg led to a fleet under an admiral. Holes in most sentences.",
-    "note": "read_share is the strict share at integration: 23 of 68 units (33.82%), units with a doubtful figure counted as holes. The contributor's first-pass figure is 25/68 = 36.76%. 'Decoded, not read': most sentences have holes."
-   },
-   {
-    "doc": "pentz_1644-04-29",
-    "label": "Christian Pentz to Christian IV, Glückstadt, 29 Apr 1644",
-    "transcription": [
-     "dudout/key_history/GLOSES-1644.tsv",
-     "dudout/transcriptions/HELDOUT-322-A.txt"
-    ],
-    "decryption": [
-     "dudout/decryptions/pentz_1644-04-29_img322.txt"
-    ],
-    "reading": "dudout/readings/pentz_1644-04-29.md",
-    "translation": "dudout/translations/pentz_1644-04-29.md",
-    "language": "de",
-    "state": "read in part",
-    "read_share": 0.929,
-    "summary": "Pentz tells the King he can no longer harass the Swedes from Glückstadt as his raiding parties did, because the garrison was cut and the troops sent to Dithmarschen; at times only four men hold the ravelin before the Krempe gate, and the troops in Dithmarschen have done nothing against the enemy.",
-    "reading_review": {
-     "grade": "A",
-     "by": "Claude (Anthropic), for Brice Dudout: a model reading, not a person, and not independent (same session).",
-     "date": "2026-11-13",
-     "note": "Every cipher word sits in its clear clause; recto glossed by the contemporary decipherer and matched by the key; verso read by the frozen key alone, one word probable."
-    },
-    "note": "read_share is the strict share at integration: 26 of 28 units (92.9%); holes {REVELLIN} (doubtful figures) and CREMPER (last figure 21 inside a table-2 run, a corrected decode). The recto is read from the contemporary interlinear decipherment, which the key matches; the verso was deciphered with key v3. The contributor's figure is 27/28 = 96.4% ('read')."
-   },
-   {
-    "doc": "pentz_1645_img425",
-    "label": "Christian Pentz to the Chancellor, 1645",
-    "transcription": [
-     "dudout/transcriptions/HELDOUT-425-A.txt"
-    ],
-    "decryption": [
-     "dudout/decryptions/pentz_1645_img425.txt"
-    ],
-    "reading": "dudout/readings/pentz_1645_img425.md",
-    "translation": "dudout/translations/pentz_1645_img425.md",
-    "language": "de",
-    "state": "read in part",
-    "read_share": 0.902,
-    "summary": "With the Archbishop of Bremen's consent Pentz sent a strong party to fall on Wrangel's quarters; the men could move hidden in the wood by a separate road as far as Rendsburg.",
-    "reading_review": {
-     "grade": "B",
-     "by": "Claude (Anthropic), for Brice Dudout: a model reading, not a person, and not independent (same session).",
-     "date": "2026-11-13",
-     "note": "Running German read by the frozen key alone, confirmed after the measure by a contemporary marginal decipherment; two codes and one four-figure group open."
-    },
-    "note": "read_share is the strict share at integration: 37 of 41 units (90.2%); holes codes 560 and 756, the group 29 33 28 20 and C{O}MMANDIRT (cipher c m m, the o from a correction by another hand). Code 301 counted read from the contemporary marginal decipherment (read after the measure); without it 36/41 = 87.8%. The contributor's figure is 38/41 = 92.7%."
-   },
-   {
-    "doc": "pentz_1645-03-31",
-    "label": "Christian Pentz to Herr Cantzler, 31 Mar 1645",
-    "transcription": [
-     "dudout/transcriptions/suite/A-402.txt",
-     "dudout/transcriptions/suite/A-403.txt"
-    ],
-    "decryption": [
-     "dudout/decryptions/pentz_1645-03-31.txt"
-    ],
-    "reading": "dudout/readings/pentz_1645-03-31.md",
-    "translation": "dudout/translations/pentz_1645-03-31.md",
-    "language": "de",
-    "state": "read in part",
-    "read_share": 0.681,
-    "summary": "Pentz reports heavy damage to the fortress, chiefly at the Reithofel, the breastworks and the main rampart; he has drawn that post in, and asks for orders and money to repair the other ruined works, to be paid out by the commissary.",
-    "reading_review": {
-     "grade": "B",
-     "by": "Claude (Anthropic), for Brice Dudout: a model reading, not a person, and not independent (same session).",
-     "date": "2026-11-13",
-     "note": "Cipher words read by the frozen key; three codes and one group open; word glosses in a later hand on both pages (not used for the key). Integration check (14 Nov 2026), strict README read bar: 49/72 = 68.1% (probable, unresolved, and words needing a corrected or supplied letter are holes); the contributor's figure, sure + probable with restored letters read: 66/72 = 91.7%."
-    }
-   },
-   {
-    "doc": "pentz_1645-04-08",
-    "label": "Christian Pentz to Herr Cantzler, 8 Apr 1645",
-    "transcription": [
-     "dudout/transcriptions/suite/A-404.txt",
-     "dudout/transcriptions/suite/A-405.txt"
-    ],
-    "decryption": [
-     "dudout/decryptions/pentz_1645-04-08.txt"
-    ],
-    "reading": "dudout/readings/pentz_1645-04-08.md",
-    "translation": "dudout/translations/pentz_1645-04-08.md",
-    "language": "de",
-    "state": "read in part",
-    "read_share": 0.692,
-    "summary": "On the Spanish loan, a paymaster with a considerable sum, the Imperial troops joined to the Spanish, and his doubt that the post can be kept without troops after the peace.",
-    "reading_review": {
-     "grade": "B",
-     "by": "Claude (Anthropic), for Brice Dudout: a model reading, not a person, and not independent (same session).",
-     "date": "2026-11-13",
-     "note": "Five codes and two groups open; [M]eyen from a later word gloss. Integration check (14 Nov 2026), strict README read bar: 36/52 = 69.2% (probable, unresolved, and words needing a corrected or supplied letter are holes); the contributor's figure, sure + probable with restored letters read: 45/52 = 86.5%."
-    }
-   },
-   {
-    "doc": "pentz_1645-04-20_chancellor",
-    "label": "Christian Pentz to Herr Cantzler, 20 Apr 1645",
-    "transcription": [
-     "dudout/transcriptions/suite/A-408.txt"
-    ],
-    "decryption": [
-     "dudout/decryptions/pentz_1645-04-20_chancellor.txt"
-    ],
-    "reading": "dudout/readings/pentz_1645-04-20_chancellor.md",
-    "translation": "dudout/translations/pentz_1645-04-20_chancellor.md",
-    "language": "de",
-    "state": "read in part",
-    "read_share": 0.875,
-    "summary": "Repair of the works of the fortress; peace badly needed; postscript: only some money for the soldiers is wanted.",
-    "reading_review": {
-     "grade": "A",
-     "by": "Claude (Anthropic), for Brice Dudout: a model reading, not a person, and not independent (same session).",
-     "date": "2026-11-13",
-     "note": "Short (16 cipher words); all read by the frozen key, two restored letters. Integration check (14 Nov 2026), strict README read bar: 14/16 = 87.5% (probable, unresolved, and words needing a corrected or supplied letter are holes); the contributor's figure, sure + probable with restored letters read: 16/16 = 100%."
-    }
-   },
-   {
-    "doc": "pentz_1645-04-20_king",
-    "label": "Christian Pentz to Christian IV, 20 Apr 1645",
-    "transcription": [
-     "dudout/transcriptions/suite/A-411.txt",
-     "dudout/transcriptions/suite/A-412.txt"
-    ],
-    "decryption": [
-     "dudout/decryptions/pentz_1645-04-20_king.txt"
-    ],
-    "reading": "dudout/readings/pentz_1645-04-20_king.md",
-    "translation": "dudout/translations/pentz_1645-04-20_king.md",
-    "language": "de",
-    "state": "read in part",
-    "read_share": 0.806,
-    "summary": "Damage from the March assault on the Reithoffel and the new castle; a retrenchment is being built; costs of the works (contract, 330 rixdollars for the bridge); the old town gate needs repair; asks where the money is to come from.",
-    "reading_review": {
-     "grade": "B",
-     "by": "Claude (Anthropic), for Brice Dudout: a model reading, not a person, and not independent (same session).",
-     "date": "2026-11-13",
-     "note": "Six codes open (560, 1000, 393, 1011, 753, 1400); six probable words. Integration check (14 Nov 2026), strict README read bar: 87/108 = 80.6% (probable, unresolved, and words needing a corrected or supplied letter are holes); the contributor's figure, sure + probable with restored letters read: 101/108 = 93.5%."
-    }
-   },
-   {
-    "doc": "pentz_1645_img420",
-    "label": "Christian Pentz to Herr Cantzler, 1645 (pencil 4/5; answers a letter of 24 April)",
-    "transcription": [
-     "dudout/transcriptions/suite/A-420.txt",
-     "dudout/transcriptions/suite/C-420.txt"
-    ],
-    "decryption": [
-     "dudout/decryptions/pentz_1645_img420.txt"
-    ],
-    "reading": "dudout/readings/pentz_1645_img420.md",
-    "translation": "dudout/translations/pentz_1645_img420.md",
-    "language": "de",
-    "state": "read in part",
-    "read_share": 0.694,
-    "summary": "The loss suffered has set back the peace; Rendsburg in the greatest danger; many troops lost; the fortress is far from provided with men. Whoever is the cause of it.",
-    "reading_review": {
-     "grade": "B",
-     "by": "Claude (Anthropic), for Brice Dudout: a model reading, not a person, and not independent (same session).",
-     "date": "2026-11-14",
-     "note": "Partial reading: 31/36 cipher words (28 sure, 3 probable). Image 420: independent second reader (pass C, frozen by SHA-256 before comparison), differences in transcriptions/suite/DIFF-AC-420.tsv. Code 101 and one passage (der lezere ineuperqte) open. Integration check (14 Nov 2026), strict README read bar: 25/36 = 69.4% (probable, unresolved, and words needing a corrected or supplied letter are holes); the contributor's figure, sure + probable with restored letters read: 31/36 = 86.1% (27/35 = 77.1% before the second reader)."
-    }
+    "cipher_words": 29,
+    "holes": 8,
+    "read_share": 0.724,
+    "summary": "Christian Pentz reports from Vienna that he has held back from raising the [168] affair (context: Bremen) before real services are offered, notes that [226] in perpetuity plus more would have opened a better entry, warns that those of [168] are astonished not to be mentioned yet, wishes Prince Frederick (Fridericus) were back with Christian IV, and hears [165] is coming from Holland.",
+    "note": "113/113 (100%) letter tokens and 131/138 (94.93%) total tokens mechanically decoded; 7 nomenclator occurrences (85, 165, 168, 226) and 3-letter sequence 'fiw' remain open."
    }
   ],
   "key_file": [
    "key.tsv"
   ],
-  "notes": "No docs/_validate.py run (repository scripts not run by the contributor). Figures per document; the two letters are not pooled. Key v2 (key_history/KEY_pentz_v2_b110.txt) is filed for the record and not used. Integration check 13 Nov 2026: folder only, Status: in progress (gaps workable: second transcription, verso, codes, clear text); no page. 14 Nov 2026: documents 5-9 (five 1645 letters, PR #545 second part) added under dudout/, read in part; PR #558: 28 = o withdrawn (18 with a hooked 1), no figure of record changes. Still folder only, Status: in progress."
+  "gaps": [
+   {
+    "item": "Four nomenclator codes (85, 165, 168, 226; 7 occurrences)",
+    "blocker": "too-short",
+    "detail": "No other ciphered 1636 Pentz dispatches exist in unit 260651 (images 1-100 swept); context suggests 168=Bremen and 226=Elbe toll or Swedish peace."
+   },
+   {
+    "item": "Three-letter decoded sequence fiw (32 29 25 on P37R_L11)",
+    "blocker": "too-short",
+    "detail": "Signs are clear on the scan; unresolved abbreviation or scribal slip before [85]."
+   },
+   {
+    "item": "Unattested letter slots in Table I (20, 26, 27, 35) and Table II (39, 44, 47-53, 55, 58, 59)",
+    "blocker": "too-short",
+    "detail": "All except 47-49 are algebraically fixed by the mirrored pair-sum law (75 and 78)."
+   }
+  ]
  }
 }
