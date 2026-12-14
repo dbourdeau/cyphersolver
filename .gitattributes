@@ -1,11 +1,4 @@
-# Hash-frozen material (pre-registered transcriptions, timestamped files, MANIFEST.sha256 folders) is checked out
-# byte for byte: Git's line-ending conversion on Windows (core.autocrlf) would change the files and break their
-# recorded hashes (targets/delastelle1893/frozen stopped the site build, 9 Dec 2026).
-**/frozen/** -text
-**/*[-_]frozen/** -text
-**/timestamps/** -text
-**/stamps/** -text
-**/stamps_*/** -text
+
 
 # hashed:start (tools/frozen_attributes.py --write; do not edit by hand)
 lang/* -text
@@ -71,6 +64,9 @@ targets/aerssens1607/dudout/test/* -text
 targets/albornoz1646/identification/* -text
 targets/albornoz1648/contributor_dudout_4138/verification/* -text
 targets/alcudia1837/verification/* -text
+targets/alessandrosforza1452/verification/blind_F/* -text
+targets/alessandrosforza1452/verification/blind_G/* -text
+targets/alessandrosforza1452/verification/freeze/* -text
 targets/alifuad1921/* -text
 targets/alifuad1921/checks/* -text
 targets/alifuad1921/ciphertext/* -text
