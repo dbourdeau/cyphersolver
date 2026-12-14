@@ -470,9 +470,12 @@ def lasry_report_html(page):
     return (f'{LR_START}\n<section class="lreport">\n<h2 id="lasry-report">George Lasry&rsquo;s decipherment</h2>\n'
             + '\n'.join(out) + f'\n</section>\n{LR_END}\n')
 
+def writeup_credits(p):
+    return [c for c in (p.get('credits') or []) + (p.get('page_credits') or []) if c.get('who') in CONTRIB]
+
 def lead_contributors(p, order=None):
     """The people the hero names after 'Contributed by' (provenance contributed) or 'With' (mixed), in display order."""
-    cs = [c for c in p.get('credits') or [] if c.get('who') in CONTRIB]
+    cs = writeup_credits(p)
     if order is None:
         order = sorted(dict.fromkeys(c['who'] for c in cs),
                        key=lambda w: (CONTRIB[w]['kind'] != 'person', min(CR.ROLES.index(c['role']) for c in cs if c['who'] == w)))
@@ -481,7 +484,7 @@ def lead_contributors(p, order=None):
 
 def credits_html(p):
     """The hero's credits line: everyone credited on the page's target(s), grouped by person, linked to contributors.html."""
-    cs = [c for c in (p.get('credits') or []) + (p.get('page_credits') or []) if c.get('who') in CONTRIB]
+    cs = writeup_credits(p)
     if not cs: return ''
     people = {}
     for c in cs:
@@ -1637,16 +1640,16 @@ CITE_ROLES = [r for r in CR.DIRECT if r not in ('pointer', 'historical research'
 def cite_authors(page):
     """The authors a citation names. A contributed or mixed result names only the people on the hero's
     'Contributed by' / 'With' line who have a citable role (the page's author only if named there, user's rule
-    1 Dec 2026). Otherwise the page's author and every person who contributed directly to its target(s)."""
+    1 Dec 2026). Otherwise cite direct contributors to the page and its targets before the page author."""
+    cs = [c for c in writeup_credits(page) if c.get('role') in CITE_ROLES and CONTRIB[c['who']]['kind'] == 'person']
     lead = lead_contributors(page)
     if lead:
-        cited = [w for w in lead if any(c.get('who') == w and c.get('role') in CITE_ROLES for c in page.get('credits') or [])] or lead
+        cited = [w for w in lead if any(c['who'] == w for c in cs)] or lead
         return list(dict.fromkeys(plain(CONTRIB[w]['name']) for w in cited))
     own = plain(page.get('author', 'Daniel Bourdeau'))
-    cs = [c for c in page.get('credits') or [] if c.get('role') in CITE_ROLES and CONTRIB.get(c.get('who'), {}).get('kind') == 'person']
     order = sorted({c['who'] for c in cs}, key=lambda w: (min(CITE_ROLES.index(c['role']) for c in cs if c['who'] == w), CONTRIB[w]['name']))
     names = [n for n in dict.fromkeys(plain(CONTRIB[w]['name']) for w in order) if n not in own]
-    return names + [own] if page.get('provenance') == 'contributed' else [own] + names
+    return names + [own]
 
 def _commit():
     """Short hash of the commit the site is built from, for 'Cite this page' (a page changes under one URL)."""
