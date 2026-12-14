@@ -7429,6 +7429,22 @@
    "note": "mfnpflrfp reads perleonem; one word, no outside check; targets/ambrosiana118/key.tsv."
   },
   {
+   "id": "k-lematin1895-m",
+   "label": "M. notices, Le Matin January 1895: mixed-alphabet substitution, u written x or z (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Cyphersolver (Claude Opus 5.5)",
+   "year": 1895,
+   "note": "Recovered from osaplej (janvier, after day numbers) and the pattern of yfxofxjv (toujours); targets/lematin1895m/key.tsv."
+  },
+  {
+   "id": "k-lematin1895-l13",
+   "label": "L. 13 notices, Le Matin 1895-96: Atbash (a = z, b = y, ... m = n)",
+   "kind": "rebuilt here",
+   "by": "Cyphersolver (Claude Opus 5.5)",
+   "year": 1895,
+   "note": "Atbash, recognised from the groups (Elfh zeva ov = Vous avez le); targets/lematin1895l13/decrypt.py."
+  },
+  {
    "id": "k-lematin1895-bb",
    "label": "B. B. notices, Le Matin 1895: Caesar shift 15 (plain a = cipher p)",
    "kind": "rebuilt here",
@@ -12295,6 +12311,18 @@
    "note": "one word, nine letters of nine; no outside witness"
   },
   {
+   "key": "k-lematin1895-m",
+   "target": "lematin1895m",
+   "how": "rebuilt from",
+   "note": "read in part: 46 of 51 cipher words (219 letters) in two notices, 13 and 19 Jan 1895; the other 5 after a one-letter correction of the print; statistical test pass"
+  },
+  {
+   "key": "k-lematin1895-l13",
+   "target": "lematin1895l13",
+   "how": "rebuilt from",
+   "note": "read: 35 of 37 cipher words (139 letters) in two notices, 13 Dec 1895 and 13 Jan 1896, 2 one-letter slips marked; statistical test pass"
+  },
+  {
    "key": "k-lematin1895-bb",
    "target": "lematin1895auffay",
    "how": "rebuilt from",
@@ -14477,6 +14505,14 @@
   {
    "source": "s-cyphersolver",
    "key": "k-lematin1895-bb"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-lematin1895-m"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-lematin1895-l13"
   },
   {
    "source": "s-cyphersolver",
