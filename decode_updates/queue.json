@@ -1,6 +1,25 @@
 {
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE.",
  "targets": {
+  "fitzhugh1425": {
+   "writeup": null,
+   "cite": "M. R. James, A Descriptive Catalogue of the Manuscripts in the Library of Corpus Christi College, Cambridge, vol. I (1912), p. 184 (signs printed, no reading); B. Bischoff, 'Übersicht über die nichtdiplomatischen Geheimschriften des Mittelalters' (1954), p. 27 (the q/p struck 1-5 times for the vowels); attempted here 13 Dec 2026 (targets/fitzhugh1425/NOTES.md).",
+   "records": {},
+   "key": {
+    "none": "No key known; the vowel signs follow the struck-letter system (p/q struck 1-5 times = a e i o u), the other signs are unexplained."
+   },
+   "new_records": [
+    {
+     "shelfmark": "Cambridge, Corpus Christi College, Parker Library MS 96, modern f. 239r (James f. 240), IIIF canvas 483 (https://stacks.stanford.edu/image/iiif/vd272wq5988/096_239_R_TC_46/full/full/0/default.jpg)",
+     "what": "One undated line of cipher (22 signs) on the rear leaf of the Fitzhugh ('Brompton') Chronicle, copied c. 1425 for William, 4th Lord Fitzhugh, later at Jervaulx Abbey; on the same leaf the verses 'Sunt tria gaudia ...', the name Jeruax twice, a row of numerals 1-10, an English couplet and the names R. Gloucestr and Henry ffytzhugh. Five signs are a p struck through 2-4 times (vowels in the Porta/Schwenter system); the rest (including 'gharazy ... ar') are unread. Language unknown. Not read: attempted 13 Dec 2026, no reading under the struck-vowel key, shifts, following-letter rules or isomorph search.",
+     "status": "Not decrypted",
+     "transcription": [
+      "targets/fitzhugh1425/signs.txt"
+     ]
+    }
+   ],
+   "reading_not_needed": true
+  },
   "cobe1644": {
    "writeup": "https://cyphersolver.com/cobe1644.html",
    "cite": "Craig Vander Galien, edition of the ciphered Pronota, Hesse-Darmstadt 1644: v1.0.0 (transcription, letter key from the ciphertext alone, partial reading; Zenodo 10.5281/zenodo.25074616) and v1.1.0 (the contemporary clear copy in HStAD E 8 A Nr. 212/2 transcribed and collated with every cipher slot), GitHub CraigVG/cobe-1644-pronota-cipher, all versions Zenodo 10.5281/zenodo.25074615, CC BY 4.0; checked here 11 Dec 2026 (targets/cobe1644/NOTES.md, issue #1792).",
