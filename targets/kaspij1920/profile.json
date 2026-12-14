@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "kaspij1920",
-  "title": "Kaspij, November 1920. Supplies on the Caspian and a report of new call signs (catalogue 9553 Part 2 and 8537)",
+  "title": "Kaspij, November–December 1920. Caspian supplies and radio call signs (9553 Part 2, 8537 and 8540)",
   "documents": [
     {
       "id": "61-II",
@@ -64,6 +64,37 @@
         "image_quality": "fair",
         "notes": "All 48 numeric fields including the repeated closing, against 56 announced. The two clear references delimit three cipher runs. See NOTES on field 35."
       }
+    },
+    {
+      "id": "162",
+      "read": "not read",
+      "shelfmark": "CAW-WBH, Division II NDWP, I.301.8.665/2, PDF 111–112, ff. 250–251, Catalogue 8540 · circular 1307 · 162/op",
+      "date": "19 December [1920], 20.30, station 5 at 22.15",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "BAK in the heading. Circular transmission, intercepted by station 5.",
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No reading on these sheets. A different Bureau sheet names Ostrowski."
+      },
+      "length": {
+        "tokens": 168,
+        "distinct": 151,
+        "unit": "code groups",
+        "measured": true,
+        "file": "162.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=111",
+        "image_quality": "fair",
+        "notes": "Count 85 32 as one field and the incomplete 2.... as one of 168. The heading gives 188. Two loss notes and one interference note. See NOTES for 1307 versus catalogue 1807 and the disputed digits."
+      }
     }
   ],
   "system": {
@@ -76,7 +107,7 @@
       "width": "5",
       "separation": "mixed"
     },
-    "distinct_symbols": 44,
+    "distinct_symbols": 54,
     "diacritics": {
       "used": false
     },
@@ -91,14 +122,14 @@
     },
     "key_order": "unknown",
     "word_division": "none",
-    "notes": "Count distinct complete numeric pairs in the two claimed passages. The vote gives duplicate values at 71/72, 84/85 and 92/99. They may reflect errors in the copies. No systematic use of homophones established."
+    "notes": "Count distinct complete numeric pairs in all three documents, using the alignment in 162-raw.tsv. The vote gives duplicate values at 71/72, 84/85 and 92/99. They may reflect errors in the copies. No systematic use of homophones established."
   },
   "conditions": {
     "prior_solution": {
       "exists": "unknown",
       "found": "not found",
       "used": false,
-      "where": "For the two claimed passages. The Bureau read Part 1 of radio 61. That text establishes the join. No matching reading located for Part 2 or 109. The Baku 1971 collection remains unchecked."
+      "where": "The Bureau read Part 1 of radio 61. That text establishes the join. No matching reading located for Part 2, 109 or 162/op. The Baku 1971 collection remains unchecked."
     },
     "inputs": [
       "images",
@@ -149,6 +180,18 @@
       "kind": "control",
       "what": "Ran the Russian validator on each whole passage separately. Both passed, also with the suspected figures masked. The body of 109 alone was too short. The alternative 59274 gave an underdetermined result.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "transcription",
+      "what": "Collated both sheets of 1307 and two transcriptions. Retained 66401 and 50144. Kept the interrupted runs separate and four internal digits unpaired.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "control",
+      "what": "Applied the existing table to 162/op. Both transcriptions passed separately with the possible figures and full closing masked. The other messages support Ostrovsky. The precise station assignments and closing remain decoded, not read.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -156,7 +199,7 @@
     "key": "partial",
     "key_file": "key.tsv",
     "method": "key recovered based on adjacent plaintext",
-    "method_basis": "Rebuilt pair values from Russian interlinears by the Polish Cipher Bureau on other messages in the same file. Used one table unchanged on both texts.",
+    "method_basis": "Rebuilt pair values from Russian interlinears by the Polish Cipher Bureau on other messages in the same file. Used one table unchanged on all three texts.",
     "key_evidence": "I.301.8.665/2 p. 13, /3 pp. 113–114 and 119, /4 p. 1. Comparison on /3 p. 90.",
     "contribution": [
       "transcription",
@@ -195,14 +238,14 @@
       },
       "power": -3.323,
       "verdict": "pass",
-      "notes": "Radio 61 Part 2 alone. The separate whole-radio 109 test in 109-validation.tsv passes at −3.236 against a best shuffled refit of −3.496. See validate_ru.py and NOTES. Both tests are retrospective."
+      "notes": "Radio 61 Part 2 alone. The separate whole-radio 109 test in 109-validation.tsv passes at −3.236 against a best shuffled refit of −3.496. See validate_ru.py and NOTES. 162-validation.tsv also passes alone, including a separate test without figures or closing. All tests are retrospective."
     },
     "credits": [
       {
         "who": "vandergalien",
         "role": "solution",
         "date": "2026-12-13",
-        "note": "AI-assisted partial readings of catalogue 9553 Part 2 and 8537."
+        "note": "AI-assisted partial readings of catalogue 9553 Part 2 and 8537. Transcription and provisional decode of 8540."
       },
       {
         "who": "contemporary",
@@ -213,7 +256,7 @@
     "fraction_read": 0.387097,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "replay.py compares 61-II-words.tsv and 109-words.tsv with every cipher passage in the Russian readings and the unedited output. Count each changed word, the join, each unknown number and the unresolved predicate as a hole. Word boundaries are editorial.",
+    "fraction_read_source": "replay.py compares 61-II-words.tsv and 109-words.tsv with every cipher passage in the Russian readings and the unedited output. Count each changed word, the join, each unknown number and the unresolved predicate as a hole. Word boundaries are editorial. The separate 18/71 estimate for 162/op is excluded as decoded, not read.",
     "texts": [
       {
         "doc": "61-II",
@@ -246,6 +289,22 @@
         "cipher_words": 20,
         "holes": 11,
         "read_share": 0.45
+      },
+      {
+        "doc": "162",
+        "label": "Catalogue 8540 · circular 1307 · 162/op · 19 December [1920]",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "162.txt",
+        "decryption": "162-raw.tsv",
+        "reading": "162-ru.md",
+        "translation": "162-en.md",
+        "cipher_markup": "⟦⟧",
+        "summary": "The circular appears to announce new call signs for field radio stations of the [11th] Army. The station list and assignments remain unresolved.",
+        "note": "Draft only. The four breaks have unknown extent. Estimate 18 exact words out of 71, excluded from the reading total. Only the first surname has separate support in the closing.",
+        "cipher_words": 71,
+        "holes": 53,
+        "read_share": 0.253521
       }
     ],
     "gaps": [
@@ -277,7 +336,17 @@
       {
         "item": "Group counts and service marks",
         "blocker": "needs-physical-access",
-        "detail": "The surviving counts disagree with both headings. A sender copy or separate reception is needed to settle the difference."
+        "detail": "The surviving counts disagree with the November headings. A sender copy or separate reception is needed to settle the difference."
+      },
+      {
+        "item": "162/op, interrupted runs and date",
+        "blocker": "illegible",
+        "detail": "Two loss notes, interference and a partial field of unknown extent. No second copy located to restore the lost text or fix the time."
+      },
+      {
+        "item": "162/op, station assignments and closing",
+        "blocker": "no-key-material",
+        "detail": "No verified figure or call-sign table. The second surname differs from 8/op. No parallel confirms the offices or place names."
       }
     ]
   }

@@ -1,4 +1,4 @@
-"""Rebuild the gloss table, replay every field and measure the two marked texts."""
+"""Rebuild the gloss table, replay every field and measure the marked texts."""
 from collections import Counter, defaultdict
 from hashlib import sha256
 from pathlib import Path
@@ -7,7 +7,7 @@ import re
 import sys
 
 HERE = Path(__file__).resolve().parent
-DOCS = {'61-II': 'validation.tsv', '109': '109-validation.tsv'}
+DOCS = {'61-II': 'validation.tsv', '109': '109-validation.tsv', '162': '162-validation.tsv'}
 DIVIDED = False
 POLYPHONY = {}
 SOURCES = dict(key='key.tsv', transcription=', '.join(d+'.txt' for d in DOCS),
@@ -60,12 +60,26 @@ def groups(doc):
         if line.startswith('# nr ') and line.endswith('/op'):
             refs.append(line[2:])
             parts.append([])
+        elif line.startswith('# break:'):
+            assert doc == '162'
+            parts.append([])
         elif line and not line.startswith('#'):
             parts[-1].extend(line.split())
     assert refs == (['nr 141/op', 'nr 101/op'] if doc == '109' else [])
-    assert list(map(len, parts)) == {'61-I':[186], '61-II':[100], '109':[11,25,12]}[doc]
-    assert all(re.fullmatch('[0-9?]{5}', g) for part in parts for g in part)
+    assert list(map(len, parts)) == {'61-I':[186], '61-II':[100], '109':[11,25,12], '162':[108,24,5,6,25]}[doc]
+    fields = [g for part in parts for g in part]
+    short = {i:g for i,g in enumerate(fields,1) if len(g) != 5}
+    assert short == ({1:'8532', 132:'82'} if doc == '162' else {})
+    assert all(re.fullmatch('[0-9?]+', g) for g in fields)
     return parts
+
+
+# Single digits, numbered from one in each run. See NOTES for the alignment assumptions.
+SINGLES = {0: (3,176), 2: (1,), 3: (1,)}
+# One-based ranges in the aligned runs, including single digits. Run five from
+# slot 22 on includes the office and both names. Drop it all in the masked test.
+MASK_162 = {1: [(119,120),(141,144),(149,156),(213,220),(247,250),(263,271)],
+            2: [(22,25),(35,42)], 4: [(1,3)], 5: [(1,5),(16,63)]}
 
 
 def units(doc, variant=None):
@@ -73,26 +87,49 @@ def units(doc, variant=None):
     k = key()
     field = 0
     for seg, part in enumerate(groups(doc)):
-        if seg:
+        if seg and doc == '162':
+            yield field, '2????' if seg == 4 else 'break', None, 'break'
+        elif seg:
             yield field, ('141/op', '101/op')[seg-1], None, 'clear'
         if variant and doc == '109' and seg == 1:
             assert part[23] == '52274'
             part[23] = variant
+        nfields = len(part)
+        if doc == '162' and seg == 3:
+            assert part[-1] == '2????'
+            part = part[:-1]  # this field itself marks the fourth break
+        if doc == '162' and variant == 'alternate':
+            if seg == 1:
+                assert part[16] == '66401'
+                part[16] = '66407'
+            if seg == 4:
+                assert part[10] == '50144'
+                part[10] = '50444'
         digits = ''.join(part)
-        ps = [digits[i:i+2] for i in range(0, len(digits), 2)]
+        singles = SINGLES.get(seg, ()) if doc == '162' and variant != 'straight' else ()
+        origin = [field+j for j,g in enumerate(part,1) for _ in g]
+        ps, starts = [], []
+        j = 0
+        while j < len(digits):
+            starts.append(origin[j])
+            ps.append(digits[j:j+(1 if j+1 in singles else 2)])
+            j += len(ps[-1])
         stops = {j for i in range(len(ps)-1) if ps[i:i+2] == ['14','20'] for j in (i,i+1)}
         for i, p in enumerate(ps):
             role = 'text'
             if i in stops:
                 role = 'separator'
+            elif doc == '162' and seg == 4 and i >= len(ps)-3:
+                assert ps[-3:] == ['??','20','0']
+                role = 'end?'
             elif len(p) == 1:
-                assert p == '0'
+                assert doc == '162' or p == '0'
                 role = 'single'
             elif doc == '61-II' and i >= len(ps)-2:
                 assert ps[-2:] == ['?4','20']
                 role = 'end?'
-            yield field + 1 + 2*i//5, p, k.get(p) if role in ('text','end?') else None, role
-        field += len(part)
+            yield starts[i], p, k.get(p) if role in ('text','end?') else None, role
+        field += nfields
 
 
 def raw(doc):
@@ -113,7 +150,17 @@ def validation(doc, variant=None, nofig=False, body=False):
         stream = stream[:next(i for i,u in enumerate(stream) if u[1] == '101/op')]
     ps = [u[1] for u in stream]
     mask = set()
-    if nofig:
+    if nofig and doc == '162':
+        assert variant != 'straight'
+        run, slot = 1, 0
+        for i, (_, _, _, role) in enumerate(stream):
+            if role == 'break':
+                run, slot = run+1, 0
+                continue
+            slot += 1
+            if any(lo <= slot <= hi for lo,hi in MASK_162.get(run, ())):
+                mask.add(i)
+    elif nofig:
         for seq in (['66 82 66 23','66 20'] if doc == '61-II' else ['66 33 66 39']):
             pat = seq.split()
             start, = [i for i in range(len(ps)) if ps[i:i+len(pat)] == pat]
@@ -144,6 +191,16 @@ def files(build=False):
     join = plain('61-I')[-5:] + plain('61-II')[:6]
     assert join == 'направления'
     print('Across the forms', join)
+    # 665/4 p. 8, end of 8/op. Start at 93852, stop before the separator.
+    eight = '93852 27193 74856 64040 66931 54085 85997 17785 77199 37414'.replace(' ', '')[:-2]
+    other = [eight[i:i+2] for i in range(0,len(eight),2)]
+    closing = [p for _,p,_,role in units('162') if role == 'text'][-23:]
+    closing.insert(16, '--')  # comparison only, never inserted in the transcription
+    matches = sum(a == b for a,b in zip(other,closing,strict=True))
+    assert other[:10] == closing[:10] and matches == 21
+    for label, pairs in [('8/op',other), ('162/op',closing)]:
+        print(label, ' '.join(pairs), ''.join(k.get(p,'·') for p in pairs))
+    print('Closing matches', matches, '/', len(other))
 
 
 def segments():
@@ -154,9 +211,13 @@ def segments():
         if doc == '109':
             assert [len(c.split()) for c in chunks] == [4,12,4]
             assert re.findall(r'\bnr [0-9]+/op', reading_file) == ['nr 141/op','nr 101/op']
-        stream = [(p,v) for _,p,v,r in units(doc) if r == 'text']
+        roles = ('text','single','break') if doc == '162' else ('text',)
+        stream = [(p,v) for _,p,v,r in units(doc) if r in roles]
         pos = 0
         for i, ((raw_word, edited), word) in enumerate(zip(rows(doc+'-words.tsv'),words,strict=True),1):
+            if raw_word == '-':
+                assert (doc,i,word) == ('162',8,'[с?]')
+                raw_word = ''  # supplied preposition, no cipher position
             span = stream[pos:pos+len(raw_word)]
             assert raw_word == ''.join(v or '·' for _,v in span), (doc,i,raw_word,span)
             assert edited == word, (doc,i,edited,word)
@@ -173,8 +234,16 @@ def mechanical():
 
 
 def reading():
-    return {f'{doc}.{i}': ''.join(LATIN.get(c,c) for c in word.lower())
-            for doc,i,_,word in segments()}
+    out = {}
+    for doc, i, span, word in segments():
+        if doc == '162' and word == '[…]':
+            # One unread word can cover several known and unknown units.
+            # Give each position its own replay hole, keeping one word.
+            value = '#' * sum(len(LATIN[v]) if v else 1 for _,v in span)
+        else:
+            value = ''.join(LATIN.get(c,c) for c in word.lower())
+        out[f'{doc}.{i}'] = value
+    return out
 
 
 def measure(doc):
@@ -195,9 +264,13 @@ if __name__ == '__main__':
             gs = [g for part in groups(doc) for g in part]
             assert d['length']['tokens'] == len(gs) and d['length']['distinct'] == len(set(gs))
             assert t['doc'] == doc and t.items() >= measure(doc).items()
+            if t['state'] == 'decoded, not read':
+                continue
             total += t['cipher_words']
             holes += t['holes']
+        assert prof['system']['distinct_symbols'] == len({
+            p for doc in DOCS for _,p,_,_ in units(doc) if len(p) == 2 and p.isdigit()})
         assert out['fraction_read'] == round(1-holes/total,6)
         for digest, name in rows('SHA256SUMS.txt'):
             assert sha256(text(name).encode('utf-8')).hexdigest() == digest, name
-        print('Whole texts',total-holes,'/',total,'and manifest verified.')
+        print('Counted readings',total-holes,'/',total,'and manifest verified.')

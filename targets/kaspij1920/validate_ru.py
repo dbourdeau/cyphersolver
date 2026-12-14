@@ -48,8 +48,16 @@ if __name__ == '__main__':
         with TemporaryDirectory() as tmp:
             for doc, opts in [('61-II', dict(nofig=True)), ('109', dict(nofig=True)),
                               ('109', dict(body=True)), ('109', dict(variant='59274')),
-                              ('109', dict(variant='5?274')), ('109', dict(variant='5?274', nofig=True))]:
+                              ('109', dict(variant='5?274')), ('109', dict(variant='5?274', nofig=True)),
+                              ('162', dict(variant='straight')), ('162', dict(variant='alternate')),
+                              ('162', dict(nofig=True)), ('162', dict(variant='alternate', nofig=True))]:
                 path = Path(tmp)/'alternate.tsv'
                 path.write_text('\n'.join(replay.validation(doc, **opts))+'\n',encoding='utf-8')
                 result = validator.validate(replay.HERE.name, pairs=path)
                 validator.show(f'{doc} {opts}', result)
+                if doc == '162':
+                    assert result['verdict'] == 'pass'
+                    if opts.get('nofig'):
+                        fake = validator.validate(replay.HERE.name, pairs=path, control=True)
+                        validator.show(f'{doc} {opts} control', fake)
+                        assert fake['verdict'] != 'pass'
