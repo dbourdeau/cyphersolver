@@ -12,11 +12,11 @@
   const fds=[...document.querySelectorAll('.filmdlg')];
   document.querySelectorAll('.filmbtn,.filmcard[data-film]').forEach((fb,i)=>{
     const fd=fb.dataset.film?document.querySelector(`.filmdlg[data-film="${fb.dataset.film}"]`):fds[i]; if(!fd || !fd.showModal) return;
-    const fv=fd.querySelector('video');
-    fb.addEventListener('click',e=>{ e.preventDefault(); fd.showModal(); const b=fd.querySelector('.hv-sound'); if(b) b.click(); });
+    const fv=fd.querySelector('video'), yt=fd.querySelector('iframe[data-src]');   // a YouTube player loads on opening only
+    fb.addEventListener('click',e=>{ e.preventDefault(); fd.showModal(); if(yt) yt.src=yt.dataset.src; const b=fd.querySelector('.hv-sound'); if(b) b.click(); });
     if(bound.has(fd)) return;
     bound.add(fd);
-    fd.addEventListener('close',()=>{ if(fv) fv.pause(); });
+    fd.addEventListener('close',()=>{ if(fv) fv.pause(); if(yt) yt.removeAttribute('src'); });
     fd.addEventListener('click',e=>{ if(e.target===fd || e.target.closest('.film-x')) fd.close(); });
   });
 
