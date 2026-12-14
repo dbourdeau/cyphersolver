@@ -194,7 +194,15 @@
     "floor_used": false,
     "cipher_words": 14,
     "holes": 0,
-    "summary": "Asks whether there is room at the addressee's station to put up a (wireless) aerial fifty yards long."
+    "summary": "Asks whether there is room at the addressee's station to put up a (wireless) aerial fifty yards long.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2290 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-14",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Key rebuilds from MICHAEL (layout MICHAELBDFGKN over ZYXWVUTSRQPO); docs/_replay.py reproduces 14 of 14 words and 62 of 62 letters; the DigiCert time stamp (06:43:45 GMT, 14 Dec 2026) matches the frozen files; transcription compared letter for letter with the scan (IE_MA_CP_05_02_01.pdf, p. 70), including the struck-out group; the decrypt is one coherent English sentence with three typing slips. Dictionary search (run_s.py) not rerun."
+    }
    }
   ],
   "key_file": "key.tsv",
