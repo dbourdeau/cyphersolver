@@ -1,0 +1,304 @@
+{
+  "schema_version": 1,
+  "target": "konsul1921",
+  "title": "Konsul wtoroj, two reports of the 3rd Kazan Rifle Division in Crimea, 19 and 26 April 1921",
+  "documents": [
+    {
+      "id": "A",
+      "read": "read in part",
+      "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.664/5 PDF pp.77–82, fols. 636–641.",
+      "date": "19 April 1921",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "4as a 4oq, Lwów station. The Fourth Army address is conjectural.",
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 150,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/A/tape.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://web.archive.org/web/20200704063054id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_5.pdf#page=80",
+        "notes": "Count aligned slots in the edition including damaged groups. Exclude clear and comparison material. The heading reads 055gr."
+      }
+    },
+    {
+      "id": "B",
+      "read": "read in part",
+      "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.664/5 PDF pp.67–68, 70, 72, 74–76, fols. 626–627, 629, 631, 633–635.",
+      "date": "26 April 1921",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "raf to 2 ua. Feodosiya is corroborated by CAW 632/6 p.80.",
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 72,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/B/tape.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://web.archive.org/web/20200704063054id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_5.pdf#page=67",
+        "notes": "Count aligned slots in the edition including damaged groups. Exclude clear and comparison material. The heading announces 71. The length of the interference gap is unknown."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "superencipherment"
+    ],
+    "summary": "Subtract 188797 or 334255 from a six-digit group modulo one million. Read three pairs in the КОМАНДИР table.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "keyword-derived",
+    "word_division": "none"
+  },
+  "conditions": {
+    "attack": "key from archive",
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "No matching translation found in 5,089 screened pages or in print. The Bureau had both components. Its use of them on these wires is unknown."
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context",
+      "key from archive"
+    ],
+    "human_role": "Craig Vander Galien reviewed this reading.",
+    "models": [
+      "Google Gemini",
+      "OpenAI Codex"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-14",
+      "kind": "hypothesis",
+      "what": "The indicator КОНСУЛ with earlier settings did not read either relay.",
+      "result": "failed",
+      "technique": [
+        "key-structure hypothesis",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "transcription",
+      "what": "Separated two reports and aligned the two manuscript receptions of the later report. Set B aside for the fit to A.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "key from source",
+      "what": "Tested the Море additive and nearby values on A. Subtracting whole numbers retains carries between pairs.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "solver",
+      "what": "Simulated annealing on A gave 26 of 29 cells. The Bureau’s construction with КОМАНДИР resolves the other three.",
+      "result": "worked",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "control",
+      "what": "Fixed alternation gives 116 of 117 valid pairs on the p.68 prefix. Checked random alphabets and within-phase group shuffles with repeated and disputed fields masked.",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "control",
+      "what": "Shuffled keyword winners usually chose the same keyword. That comparison gives no support for transfer.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "reading",
+      "what": "Rechecked B61 as 481003 and retained the A63 relay variant. The literal counts are unchanged.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "verification",
+      "what": "The whole-text score passes but so does a synthetic control. A follow-up on B alone distinguishes the two.",
+      "result": "partial",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "key_file": "key.json",
+    "method": "read after matching with key from external sources",
+    "method_basis": "The Bureau’s Море additive fits A. An alphabet fitted to A identifies КОМАНДИР under the Bureau’s eight-column rule. The resulting key also reads the heading of B.",
+    "key_evidence": "CAW I.301.8.631/1 pp.47 and 80 give the rule, 631/3 pp.48–49, 70 and 77 the additive. CAW 632/6 p.80 links raf to Feodosiya.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "statistical test",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "new cipher with solution",
+        "date": "2026-12-14",
+        "note": "AI-assisted transcription, key reconstruction and partial reading."
+      },
+      {
+        "who": "polish-cipher-bureau-1920",
+        "role": "key or decipherment used",
+        "source": "https://web.archive.org/web/20200703141720id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_631_3.pdf#page=49",
+        "note": "CAW I.301.8.631/1 pp.47 and 80 give the rule, 631/3 pp.48–49, 70 and 77 the additive. CAW 632/6 p.80 links raf to Feodosiya."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "A",
+        "label": "A · Lwów 641, relay 1875 · 19 April 1921",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "texts/A/tape.txt",
+        "decryption": "texts/A/decode.tsv",
+        "reading": "texts/A/ru.txt",
+        "translation": "texts/A/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "A regiment has concentrated in an area whose name is damaged. The positions that follow include Dzhankoy and Neumann. The divisional chief of staff signs as Sergeyev.",
+        "cipher_words": 72,
+        "holes": 47,
+        "read_share": 0.347222,
+        "note": "Estimated divisions across the whole cipher body. Count each uncertain or supplied word and each gap of unknown extent as one hole."
+      },
+      {
+        "doc": "B",
+        "label": "B · no. 28, 489/rw and 490/rw · 26 April 1921",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "texts/B/tape.txt",
+        "decryption": "texts/B/decode.tsv",
+        "reading": "texts/B/ru.txt",
+        "translation": "texts/B/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "The heading names the third Kazan division and Feodosiya. After the map scale the narrative and signature are decoded, not read. Only two isolated words count there.",
+        "cipher_words": 34,
+        "holes": 21,
+        "read_share": 0.382353,
+        "note": "Estimated divisions across the whole cipher body. Count each uncertain or supplied word and each gap of unknown extent as one hole."
+      }
+    ],
+    "fraction_read": 0.358491,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "38 literal tokens in 106 estimated cipher words in words.tsv, including both damaged endings. Clear fields and duplicates excluded.",
+    "validation": {
+      "date": "2026-12-14",
+      "model": "ru-caw",
+      "file": "validation.tsv",
+      "tokens": 599,
+      "types": 29,
+      "tokens_per_type": 20.66,
+      "score": -3.547,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -6.387,
+          "sd": 0.305,
+          "max": -5.439,
+          "z": 9.3,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -4.478,
+          "sd": 0.044,
+          "max": -4.416,
+          "z": 21.3,
+          "p": 0.1429
+        }
+      },
+      "power": -3.526,
+      "verdict": "pass",
+      "notes": "Both wires in full. The artificial control also passes, a false positive. On B alone the reading passes and its artificial control fails. See NOTES.md and ru_validate.py."
+    },
+    "gaps": [
+      {
+        "item": "A1–33 and B1–39, addresses, report labels and dates",
+        "blocker": "too-short",
+        "detail": "Clipped forms and damaged abbreviations have no full parallel. The Fourth Army address remains conjectural."
+      },
+      {
+        "item": "A34–61, possible Kerch passage and the object of the report on the Greens",
+        "blocker": "illegible",
+        "detail": "Both impressions preserve repeated groups and the same interference break."
+      },
+      {
+        "item": "A62–105, regiment number, first location and parts of the unit list",
+        "blocker": "illegible",
+        "detail": "Invalid pairs and a dotted group survive in the copies. The later literal Dzhankoy cannot settle the earlier spelling."
+      },
+      {
+        "item": "A106–150, remaining dispositions and second signature",
+        "blocker": "too-short",
+        "detail": "The damaged place names and partial titles lack a parallel that identifies the missing words."
+      },
+      {
+        "item": "B40–60, narrative",
+        "blocker": "illegible",
+        "detail": "Both receptions lose text to interference and disagree where they overlap. The extent of loss is unknown."
+      },
+      {
+        "item": "B61–72, signature",
+        "blocker": "illegible",
+        "detail": "The other receipt loses most of the closing groups. No intact parallel establishes either name."
+      }
+    ]
+  }
+}
