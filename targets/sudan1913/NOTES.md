@@ -1,0 +1,37 @@
+# Phipps to Slatin, 12 May 1913
+
+Status in progress. The entry records a recovered key based on the adjacent clear copy. The clerk’s text supplies words that the key alone cannot establish.
+
+The [Abbas Hilmi II papers](https://n2t.durham.ac.uk/ark:/32150/t1mh128nf091.html) preserve the enciphered telegram and a separate contemporary clear copy. The clerks supplied the plaintext. Daniel Bourdeau and an AI reader identified the pair in the [Durham survey](https://github.com/dbourdeau/cyphersolver/tree/main/research/sweep_2026-11-15_wave15_arabic2), lead 2900. Andrew Beling and AI agents recovered the reciprocal exchanges by comparing the two witnesses. Sol high is an AI model used for the independent image checks. The originals are held by Durham University Library and credited to the Mohamed Ali Foundation. The frame numbers below start at zero.
+
+| Message | Enciphered copy | Clear copy |
+| --- | --- | --- |
+| 499, Phipps at Khartoum to Slatin in Cairo, 12 May 1913 | HIL/65/157–158, lower right and lower centre on [manifest frame 42](https://iiif.durham.ac.uk/manifests/trifle/32150/t1/mh/12/t1mh128nf091/canvas/t1txw42nk54n), zero-based | HIL/65/160, upper centre on [frame 43](https://iiif.durham.ac.uk/manifests/trifle/32150/t1/mh/12/t1mh128nf091/canvas/t1tft849201d), with continuation HIL/65/159, upper left on frame 43 |
+
+## What the key gives
+
+The [cipher](ciphers/499.txt) has three runs of 25, 50 and 45 letters. Their [literal output](decryptions/499.txt) and the [clear passage](clear/499.txt) support 17 exact cipher words of 24. The [marked text](reading_499.md) brackets the seven discrepancies. These counts exclude three apparent edge strings, Z, WPYZ and QRS. They have normal substitution values and may be padding. A separate alignment leaves one more unmatched letter within B. Its location is ambiguous. We retain all symbols and assign no fixed null value.
+
+Aligning positions 2–45 of run C to the copy gives 44/44 agreements under twelve swaps. That table gives 58/66 by longest common subsequence on A and B, against a best of 31 among 2,000 random reciprocal assignments. This comparison is within the same message. H and Y were the only letters left. Pairing them by elimination gives the letter h in Matthew. It is a later extension. The [key](key.tsv) has thirteen pairs. The separate cold fit including H/Y scored 57/66 on A and B from that transcription. The other May telegram uses a [different key](../sudan1913no286/NOTES.md).
+
+The repository’s English model rates this short sample **weak**. The 120 input letters include all extra edge letters. The mechanical replay counts the three edge strings as exact, giving 20/27, with every disagreement marked. Neither the model score nor alignment establishes the identity of the extra letters.
+
+## Transcription doubts
+
+- 499-a.15 (v or w) - read: v - checked: image, decode, transcription. The end of xomsv has one narrow final trough and a rising exit comparable to the final v of fzwuv on the same line. Retain w as possible.
+- 499-b.13 (g or j) - read: g - checked: image, decode, transcription. In fjgjr the middle descending character has a looped head and no visible dot. The two flanking j shapes are dotted.
+- 499-b.35 (r or s) - read: r - checked: image, decode, transcription. The final stroke in njdlr is short and climbs off the baseline like the last letter of fjgjr. The longer s in wsxns starts with a separate hook. Weak preference.
+- 499-b.38 (v or o) - read: v - checked: image, decode, transcription. In vlvsz the third character has an unclosed top and an ascending exit. Nearby v shapes provide a better comparison than the closed round form.
+- 499-b.50 (r or s) - read: r - checked: image, decode, transcription. The end of xvbsr repeats the rising short final stroke of njdlr, immediately after a fuller s. Weak preference.
+- 499-c.24 (v or u) - read: v - checked: image, decode, transcription. The fourth letter of dcgvp is tightly joined and looks closer to v in xwmrv on the next line. The two letters share a narrow trough in this hand.
+
+## Remaining gaps
+
+- Seven words - blocker: workable. Matthew, from, promotion, Wills, sending, Sea and the opening to of run C require comparison with a further copy.
+- Edge letters - blocker: too-short. The three strings are too few to infer a general rule.
+
+## Replication and credit
+
+Run `python3 -IB replay.py` here. From the repository root run `python3 docs/_replay.py sudan1913 --check` and `python3 docs/_validate.py sudan1913`. The [original calculations](verification/README.md) and [independent reading](evidence/cold/NOTES-FROZEN.md) cover both telegrams. This folder preserves the joint experiment once. [The initial inputs](evidence/first-input.json) allow `python3 -IB compare_cold.py` to reproduce the archived comparison even after the second transcription was revised. The December 6 trial did not solve the February 1914 telegram. The [initial collation](evidence/collation.tsv) and [first adjudication](evidence/qa2-image.tsv) are historical records, superseded for telegram 286 by its own notes.
+
+Brice Dudout’s [PR #1025](https://github.com/dbourdeau/cyphersolver/pull/1025) concerns the eight groups of HIL/64/400 on 9 January 1909. That reconstruction relied on November 1908 and January 1909 pairs. Its registered held-out aggregate missed the declared bar, 0.3051 against 0.85. It bears on the broader Sudan traffic, with its own witness set, result and credit. [Integrated 1909 record](https://github.com/dbourdeau/cyphersolver/tree/main/targets/sirdar1909).
