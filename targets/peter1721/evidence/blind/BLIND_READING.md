@@ -1,0 +1,11 @@
+# Blind reading before comparison
+
+The unrestricted letter regrouping below comes from the statistical output and the handwriting. No corresponding printed text or key has been consulted. I infer the plain Russian because the raw fit already reads long phrases such as “герцогу отданы были того ради по получении сего” and “цесарскому послу”. Square brackets mark characters supplied or unresolved. The labelled changes underneath are hypotheses.
+
+> Герцогъ го[л]стинскои протестацію подалъ о Бремене и Фердене, яко суксесоръ короны швецкои. В чемъ и мы с своеи стороны способствова[т(ь)] ему готовы, чтобъ оные пров[и]нции ему герцогу отданы были, того ради по получении сего о семъ [за/жа] конфиденцію обяви цесарскому послу, что[б] онъ двору своему сие наше желание донесъ и вамъ бы свои советъ далъ, какъ вамъ в томъ деле поступит[ь], дабы мы такие указы к вамъ прислат[ь] могли.
+
+- The statistical bijection treated distinct tall and short oval shape labels as distinct plaintext. Context makes both `0` and `o` candidates for `в`. The tall form permits six local checks across separate clauses, including the repeated “вамъ” and the stem “советъ.” This is a shape/assignment hypothesis, not proof of intentional homophones.
+- `f=ш` gives “швецкои” and “наше.” `&=я` gives “яко” and “обяви.” `n=ю` gives two instances of the ending “-цію.” `2=ж` gives “желание.” `p=з` would give “за конфиденцію” and the z sound in “указы.” The surrounding low-confidence signs in the latter word stay open.
+- The small superscripts may carry l. 1 suffix `л`, l. 4 `т`, and l. 8 `б`, because the image shows the corresponding small `4`, `r`, and `+`-like marks. The spelling “Голстинскои,” the infinitive, and “чтоб” guide the placement. The baseline fit omits the superscripts.
+- The baseline has “поступитг” and “прислатг.” The terminal zigzag classification needs review for these infinitives. The restored soft sign in the displayed reading comes from grammar. The T-shaped terminal signs are not themselves missing. At `m#Spc #0SSq`, compare the two `S`-like signs with 5 before accepting the restored “указы к вамъ.”
+- The letter `и` in “пров[и]нции” is supplied under the ink blot. It does not count as a deciphered sign.
