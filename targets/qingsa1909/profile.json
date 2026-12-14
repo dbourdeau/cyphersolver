@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "target": "qingsa1909",
+  "title": "Sa Yintu to the Qing Foreign Ministry, St Petersburg telegram 2049 (catalogue 7155)",
+  "documents": [
+    {
+      "id": "fhac-7155-2049",
+      "read": "not read",
+      "shelfmark": "First Historical Archives of China, Late Qing International Conference Archives (晚清國際會議檔案), vol. 9, part 9, item 13, pp. 4974–4975, PDF pp. 10–11, control 2049.",
+      "date": "Xuantong 1, seventh lunar month, day 17 (receipt)",
+      "year": 1909,
+      "country": "China",
+      "route": "Sa Yintu, St Petersburg, to the Qing Foreign Ministry, Peking",
+      "places": {
+        "from": "St Petersburg",
+        "to": "Beijing"
+      },
+      "language": "Chinese",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 55,
+        "distinct": 48,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_2049_body.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Original 2049 numeric form, archival facsimile PDF p. 11. Andrew Beling with AI agents.",
+        "image_quality": "fair",
+        "notes": "Original and corrected numeric rows are retained. The 55-group body excludes the public 洪 designator. Row 9 group 3 favors 74030. The date alternative at row 6 group 2 is kept separate."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "code"
+    ],
+    "summary": "A digit stream transmitted in five-digit groups. Repacking in fours aligns control 2199 to its period clear text, one character per group in the observed pair.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 48,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": "unknown"
+    },
+    "nomenclator": {
+      "present": "unknown"
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "not applicable",
+    "word_division": "none",
+    "sibling_key": "Control 2199, t331, Hong H1 from 7150, and the Paris 7157 quotation. The two later cross-message additions are scoped to documented 7150 and 7158 comparisons."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "No prior running clear copy or reading of 2049 found. The period clear sheet belongs to separate dispatch 2199.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context",
+      "known plaintext",
+      "published key"
+    ],
+    "attack": "known plaintext",
+    "human_role": "Andrew Beling directed and curated the contribution. AI agents transcribed the images, produced the comparison and ran the replays.",
+    "models": [
+      "Sol high"
+    ],
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12"
+  },
+  "solution": [
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "Repack the two transmitted digit streams in fours and align all 23 positions of control 2199 with its separate period clear sheet. The first transfer gave 12/56 including the public designator.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "what": "Frozen t331 C and H1 A maps matched 3/22 on control 2199, below the four-match rule. Public Taiwan and Mainland tables matched only the designator. All earlier logs are retained.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "what": "Independent Sol high image review favors 68244 at 2199 row 2 group 2. The frozen Hong comparison gives 4/22 exact on the corrected donor, with a shuffled maximum of two. The previous 3/22 miss and the 54485 preference are reproduced separately.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "key from source",
+      "what": "Align the corrected 2199 donor with its period clear text and apply bounded Hong and Paris values to 2049. Reserve 章 and 申 as digit-sensitive and preserve the contextual gaps. The body has no running reading.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "key from source",
+      "what": "Add 2420 → 派 and 6981 → 電 from the corrected 7150 comparison and related facsimiles, with source-specific alternatives retained. Keep 7171 → 除 as a local docket proposal.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "what": "The Shanghai literal reply and masked test with its spacing both yield zero clean anchored offsets. The shorter conjectural spacing is a separate comparison.",
+      "result": "failed"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "method": "key recovered based on plaintext from external sources",
+    "method_basis": "The separate period clear form of 2199 supplies local alignments. The earlier Hong and Paris alignments, the corrected 7150 comparisons and the Shanghai witnesses support the deposited values. The key projects fragments of 2049.",
+    "key_evidence": "The corrected baseline projects 30 of 55 body positions. Two cross-message values raise the deposited key to 32. The docket-only 7171 → 除 raises a separate branch to 33. On the baseline alone, either digit-sensitive name value gives 31 and both give 32. The 2199 sensitivity result is 4/22 exact after the original 3/22 miss. Five Paris values account for seven 2049 positions.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "codes_open": {
+      "open": 21,
+      "total": 48,
+      "tokens_open": 23
+    },
+    "verification": [
+      "matched control",
+      "historical consistency",
+      "independent verification"
+    ],
+    "provenance": "mixed",
+    "credits": [
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-12",
+        "note": "With AI agents, transcribed and collated the 2049 and 2199 numeric forms and the separate 2199 clear sheet, including the corrected 68244 and the clear name 彬熙."
+      },
+      {
+        "who": "ajbeling",
+        "role": "key corrected",
+        "date": "2026-12-12",
+        "note": "With AI agents, corrected 1684 → 已 to 1682 → 已 in the 2199 donor, assembled the baseline key and checked the two later cross-message additions with the 7150 and 7158 witnesses."
+      },
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/1873",
+        "note": "Published the aligned Paris 7157 cipher and period quotation. Five of its assignments supply seven body positions in the 2049 replay."
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "Qing clerks supplied the 2199 clear form, Copenhagen and Shanghai dockets, and the related quotation and reply used to assess the evidence."
+      },
+      {
+        "who": "bourdeau",
+        "role": "key or decipherment used",
+        "note": "Earlier t331 Hong values and the 8 December catalogue survey identifying the companion dispatch and shared opening."
+      },
+      {
+        "who": "fhac",
+        "role": "pointer",
+        "date": "2008",
+        "note": "Edited and published the original per-dispatch witnesses, wrappers and docket in facsimile."
+      }
+    ],
+    "key_file": "key.tsv",
+    "gaps": [
+      {
+        "item": "23 open groups in the deposited projection",
+        "blocker": "open-codes",
+        "detail": "7171 → 除 is confined to the 2049 docket branch. 1201 → 工, 6671 → 通, 6938 → 譯, the date numeral and the preferred 0305 remain open."
+      },
+      {
+        "item": "Digit-sensitive 章, 申 and 日",
+        "blocker": "illegible",
+        "detail": "2199 rows 2 and 3 allow different numerals for 章 and 申. The 2049 date alternative for 日 stays outside the coverage counts."
+      },
+      {
+        "item": "No surviving running plaintext for 2049 located",
+        "blocker": "workable",
+        "detail": "The docket summarizes 2049 and the period clear form belongs to separate dispatch 2199."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "fhac-7155-2049",
+        "transcription": [
+          "verification/correction/sa_2049_rows.txt",
+          "transcription_2049_body.txt"
+        ],
+        "decryption": "decryption_2049.txt",
+        "reading": "reading_2049.txt",
+        "translation": "translation.md",
+        "language": "zh",
+        "state": "decoded, not read",
+        "cipher_words": 55,
+        "holes": 23,
+        "summary": "The projection names the Copenhagen materials congress and provides fragments of the delegates’ roster, including 彬熙. The body remains fragmentary.",
+        "note": "32/55 groups have deposited values, including cross-message 派 and 電. The public 洪, the local 除, the digit-sensitive names and contextual proposals are outside this count."
+      }
+    ]
+  }
+}
