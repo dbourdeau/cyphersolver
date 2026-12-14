@@ -114,13 +114,23 @@ async function reader(page){
         s.title=[t.g,t.p].filter(Boolean).join(' → ')
         return s
       })
+      // Word breaks follow cipher-reveal.js: "w" marks the first token of a word, and a clear phrase stands alone.
+      const toks=dec.tokens, glyphs=toks.filter(t=>t.g)
+      const phrase=t=>t.cls==='plain'&&!t.g&&[...String(t.p??'').trim()].length>1
+      const marked=toks.filter(t=>t.w).length*12>=glyphs.length
+      const vals=glyphs.filter(t=>t.cls!=='null'&&String(t.p??'').trim())
+      const perGroup=!marked&&vals.reduce((a,t)=>a+[...String(t.p)].length,0)/Math.max(1,vals.length)>=3.5
+      const gap=toks.map((t,i)=>i>0&&!/\s$/.test(String(toks[i-1].p??''))&&!/^\s/.test(String(t.p??''))&&(phrase(t)||phrase(toks[i-1])||((marked||perGroup)&&(t.w||perGroup))))
+      // Signs longer than one character (IV, 10, 108) are set apart, or a run of them cannot be told apart.
+      const wide=glyphs.filter(t=>[...t.g].length>1).length*5>=glyphs.length
+      passage.classList.toggle('x-wide',wide)
       let last=-1
       function draw(){
         const pos=+range.value
         for(let i=Math.max(0,Math.min(pos,last));i<(last<0?spans.length:Math.max(pos,last));i++){
           const t=dec.tokens[i]
-          spans[i].textContent=(t.w && i && !/\s$/.test(dec.tokens[i-1].p||'')?' ':'')+(i<pos?(t.p??t.g):(t.g||t.p||''))
-          spans[i].className=t.g&&i<pos?'x-resolved':''
+          spans[i].textContent=(gap[i]?' ':'')+(i<pos?(t.p??t.g):(t.g||t.p||''))
+          spans[i].className=[t.g&&(i<pos?'x-resolved':'x-sign'),gap[i]&&'x-gap'].filter(Boolean).join(' ')
         }
         last=pos
         followLine?.(Math.max(0,pos-1))
