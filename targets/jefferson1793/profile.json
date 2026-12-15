@@ -244,7 +244,7 @@
    "technique": [
     "statistical test"
    ],
-   "what": "Held-out test run once (23:53:52 EST): of 72 groups, 37 had a key value and 33 matched the clear file copy (0.892), coverage 0.458; 1,000 shuffled keys: best 11, p <= 0.001. Pass bar (precision >= 0.80, p <= 0.01) met.",
+   "what": "Held-out test run once (23:53:57 EST, the local file time listed in NOTES.md; the files in test/ carry no time): of 72 groups, 37 had a key value and 33 matched the clear file copy (0.892), coverage 0.458; 1,000 shuffled keys: best 11, p <= 0.001. Pass bar (precision >= 0.80, p <= 0.01) met.",
    "result": "worked"
   },
   {
@@ -287,9 +287,15 @@
   ],
   "credits": [
    {
+    "who": "gtaylorjr",
+    "role": "key or decipherment used",
+    "note": "George Taylor Jr.'s interlinear decipherments of Pinckney's letters of 5, 10 and 27 Apr 1793 (M30 roll 2), the words of the reading",
+    "date": "1793"
+   },
+   {
     "who": "contemporary",
     "role": "key or decipherment used",
-    "note": "George Taylor Jr.'s and Thomas Jefferson's interlinear decipherments on Pinckney's letters, and the State Department's clear file copy of Jefferson's letter of 1 Jan 1793",
+    "note": "Jefferson's interlinear decipherment of the first sentence of Pinckney's letter of 27 Apr 1793, and the State Department's clear file copy of Jefferson's letter of 1 Jan 1793",
     "date": "1793"
    },
    {

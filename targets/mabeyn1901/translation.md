@@ -18,3 +18,9 @@ These 12 telegrams (`Dec 1898 - Oct 1902`, Koc University `HPBK`) preserve offic
 
 - **HPBK 660 (11 Dec 1898, Edition 1 bare):** Reply to a cipher telegram from Yemen expressing satisfaction with enclosed reports, referring to administrative efforts (`مساعي`), rebels (`شقي`), expenditure (`صرف`), and strict vigilance (`ايدلمامسنه دقت ايدلمسي`), signed by First Secretary Tahsin.
 - **HPBK 563 and HPBK 569 (15 Feb 1900, Edition 1 bare, linear and grid copies of the same telegram):** Imperial telegram from Yildiz to Yemen Vilayet concerning ongoing provincial operations (`ايديلكده اولدي`, `دركار اولمقله برابر`), degree and known circumstances (`درجه`, `معلوم`), and daily reporting (`اولديغندن يوميا`), signed by First Secretary Tahsin.
+
+## Newly Discovered HPBK System A Siblings (Stage 11, Decoded Strictly From Pre-Frozen `key.tsv`)
+- **HPBK 550 (13 Apr 1902, bare, Ed.2 `Utarid-sabah` `+18`):** Partial decode (`10/28` groups anchored in pre-frozen `key.tsv`); telegram to Yemen Vilayet and 7th Army Marshalcy.
+- **HPBK 595 (21 Feb 1901, bare purple ink, Ed.1 `Sems-sabah` `+0`):** Duplicate dispatch of `HPBK 600` addressed to the 7th Army Marshalcy (`25/30` groups anchored in pre-frozen `key.tsv`; `27/30` exact groups / `147/150` exact digits matching `HPBK 600`), concerning preventing the escape of prisoners Ziya, Said, and Ferdi from Sanaa.
+- **HPBK 772 (18 Dec 1898, bare, Ed.1 `Sems-sabah` `+0`):** Partial decode (`6/25` groups anchored in pre-frozen `key.tsv`); early Ed.1 telegram from Yildiz to Yemen Vilayet.
+- **HPBK 663 (1902, glossed, Ed.2 `Utarid-sabah` `+18`):** Pre-registered held-out test sheet (`15/57` groups anchored in pre-frozen `key.tsv`; unmasked clerk glosses describe Italian and British warships patrolling the Mocha coast, arms and ammunition smuggling, 300 camels, and 300 antique cannons in the Mocha fortress).

@@ -1,0 +1,100 @@
+{
+ "folios": {
+  "86r": {
+   "positions": 1656,
+   "covered_figures": 1515,
+   "unresolved_units": 73,
+   "score_with_beam": -2.136536005255259,
+   "score_with_cipher_only_boundaries": -2.243715186957417
+  },
+  "86v": {
+   "positions": 1720,
+   "covered_figures": 1549,
+   "unresolved_units": 92,
+   "score_with_beam": -2.087652739944067,
+   "score_with_cipher_only_boundaries": -2.201340959476681
+  },
+  "87r": {
+   "positions": 1695,
+   "covered_figures": 1543,
+   "unresolved_units": 84,
+   "score_with_beam": -2.235912188630017,
+   "score_with_cipher_only_boundaries": -2.448136911871749
+  },
+  "87v": {
+   "positions": 379,
+   "covered_figures": 328,
+   "unresolved_units": 33,
+   "score_with_beam": -2.2908424546764588,
+   "score_with_cipher_only_boundaries": -2.452938138115213
+  }
+ },
+ "sealed_87rv": {
+  "within_line_unit_shuffle": {
+   "observed": -2.245574874053101,
+   "shuffles": 999,
+   "median": -4.127145094896736,
+   "maximum": -3.8995773255785866,
+   "at_least_observed": 0,
+   "permutation_p_plus_one": 0.001
+  },
+  "within_line_raw_figure_shuffle_resegmented": {
+   "observed": -2.245574874053101,
+   "shuffles": 99,
+   "median": -3.3519815275940936,
+   "maximum": -3.1576755640778913,
+   "at_least_observed": 0,
+   "permutation_p_plus_one": 0.01
+  }
+ },
+ "plant_known_partition": {
+  "train_code_frequency_weighted_correct": 1.0,
+  "held_Levenshtein_edits": 0,
+  "held_positions_including_barriers": 882,
+  "held_edit_accuracy": 1.0,
+  "held_example_decoded": "amaglinterueniual?oppositoperchecon",
+  "held_example_true": "amaglinterueniual?oppositoperchecon"
+ },
+ "plant_from_raw_digits": {
+  "train_code_frequency_weighted_correct": 0.9988584474885844,
+  "held_Levenshtein_edits": 0,
+  "held_positions_including_barriers": 882,
+  "held_edit_accuracy": 1.0,
+  "held_example_decoded": "amaglinterueniual?oppositoperchecon",
+  "held_example_true": "amaglinterueniual?oppositoperchecon"
+ },
+ "refit_nulls": {
+  "em-07": {
+   "fit": "em-07.100000.1.15521330.1.txt",
+   "held_lm": -2.750462865571776
+  },
+  "nullunit0": {
+   "fit": "nullunit0.100000.1.15521330.1.txt",
+   "held_lm": -3.6599425805435213
+  },
+  "nullunit1": {
+   "fit": "nullunit1.100000.3.15523348.1.txt",
+   "held_lm": -3.867904041371237
+  },
+  "nullunit2": {
+   "fit": "nullunit2.100000.9.15529402.1.txt",
+   "held_lm": -3.610271819190834
+  },
+  "nullunit3": {
+   "fit": "nullunit3.100000.5.15525366.1.txt",
+   "held_lm": -3.2449593943415467
+  },
+  "nullunit4": {
+   "fit": "nullunit4.100000.7.15527384.1.txt",
+   "held_lm": -3.6727542953141405
+  },
+  "nullunit5": {
+   "fit": "nullunit5.100000.3.15523348.1.txt",
+   "held_lm": -3.7030184708278755
+  },
+  "rawnull": {
+   "fit": "rawnull.100000.9.15529402.1.txt",
+   "held_lm": -4.310898827044516
+  }
+ }
+}

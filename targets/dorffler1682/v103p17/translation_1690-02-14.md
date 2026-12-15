@@ -1,0 +1,1 @@
+*... that this Diet will come to a conclusion.* Here the Crown Hetman is now in league with the Sapiehas, the Crown Marshal, the Voivode of Posen and the Voivode of Płock, and with others besides. It will be a great wonder if the King can thwart them all and bring the Diet to its end. *In that case the marriage of Prince James might fall through as well.*

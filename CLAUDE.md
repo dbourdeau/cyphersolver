@@ -36,7 +36,9 @@ letter read; only scattered codes or externally blocked pieces open). Record the
 **"Read in part" is a stopping point only when every unread piece has an outside blocker** (no key material,
 too short, illegible, needs physical access). Otherwise keep going: work through the escalation steps in the
 writeup skill (section 0a: siblings, clear pages, known keys, print, key rebuild, retry) and aim for a full
-reading. The checker and the Stop hook enforce the `## Remaining gaps` and `## Escalation` sections in NOTES.md.
+reading. The one exception is the "read in part, open avenues" tier (README Conventions, 9 Dec 2026): at 80% of
+words read or more (measured, no counted document under 60%), with key evidence from outside the text and the cheap
+escalation steps done, the target may be written up with `workable` gaps and an "Open avenues" section, and stays open. The checker and the Stop hook enforce the `## Remaining gaps` and `## Escalation` sections in NOTES.md.
 
 If a target is genuinely not finished, or deliberately not written up (found solved by others with nothing added
 here), put `Status: in progress` or `Status: no write-up` in the first forty lines of its `NOTES.md`.
@@ -64,7 +66,7 @@ New finds are leads, not catalogue entries. Sweeps write `research/<sweep>/candi
 `research/COVERAGE.md` lists what is still unswept: check it before choosing a sweep, and remove a row when a sweep closes it.
 `research/README.md` indexes every research folder by area and kind: run `python research/_index.py` after adding one.
 A lead enters the catalogue only through `python docs/_check_catalogue.py --promote <id>`, which refuses it until its
-`vetting` block meets the vetting bar in README Conventions: ciphertext seen, prior art searched in DECODE, Tomokiyo,
+`vetting` block meets the vetting bar in README Conventions: ciphertext seen, prior art searched in DECODE, Tomokiyo, ww1ciphers.com (WWI-era messages),
 Lasry, the edition and the literature, keys recorded (a key in the volume, in the collection or in print does not block a lead with no known decipherment;
 record it in `vetting.key_in_volume` or `vetting.key_held`), duplicates searched, verdict `open`. Never add an entry to
 `catalogue.json` by hand or by script around the gate. `python docs/_check_catalogue.py` must print `result: valid`

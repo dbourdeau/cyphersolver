@@ -1,0 +1,97 @@
+# Fabian von Fersen to Karl XI from Malmö, 4 and 9 June 1677: German letter cipher on a cyclic 3x8 grid (catalogue 5786 and 5787)
+
+Stockholm, Riksarkivet, *Kollegiers m.fl., landshövdingars, hovrätters och konsistoriers skrivelser till Kungl. Maj:t,
+Skåne, Halland och Blekinge*, SE/RA/1134/12/1/7 (image series R0003389, Public Domain Mark):
+
+| catalogue | images | date | cipher groups (measured) |
+|---|---|---|---|
+| 5786 | 00369R, 00370, 00371L | Malmö, 4 June 1677 | 1,333 |
+| 5787 | 00367R-00368L | Malmö, 9 June 1677 | 383 |
+
+Both entries were vetted and promoted on 8 Dec 2026 (batch 5 of scan-backed ciphers) as open: no key, no gloss, no clear
+copy. Fabian von Fersen, governor of Malmö, writes to the king during the Scanian War, days before the Danish siege of
+Malmö. The letters are partly in clear German; the secret passages are in dot-separated numbers.
+
+**Solution contributed by Viktor Kvant (GitHub Precatio, with AI agents), issue #1566, 9 Dec 2026**, with a Zenodo
+deposit: 10.5281/zenodo.25002800 (downloaded 9 Dec 2026, SHA256SUMS checked; the PDF report is not copied here). The
+deposit also covers three cipher systems of Göran Sperling (Malmö 1677-1679, catalogue 5665, 5666, 5704, 5517-5519,
+5871-5873, 5891, 5973, 5974): different keys, not part of issue #1566 and not filed or reviewed here.
+
+## The system (his reconstruction, checked here)
+
+- Two-digit groups 12-99, columns 2-9 of three blocks (12-39, 42-69, 72-99), three rows each: a 3x8 grid of 24 letters
+  (triplets QRS GHI XYZ NOP DEF TUW KLM ABC by column), the same grid in every block shifted cyclically by five columns.
+  Every letter has three homophones (e.g. e = 26, 59, 84).
+- Nulls: 7, 8, 9 and every two-digit group ending in 0 or 1 (21 in all); they stand mostly between words.
+- Three-digit groups 100-389: a German word nomenclator, 47 codes used, 8 graded probable by him (all eight holes in the readings); homophones for
+  *undt* (115, 365), *uns* (112, 372), *zu* (108, 389).
+- `key.tsv` is his key in one file (letters, nulls, codes with his grade).
+
+## Checked here (round 28, 9 Dec 2026)
+
+- **Key replay.** `key.tsv` on the transcription (`fersen_replay` logic, now `mk_validation.py` and `replay.py`)
+  reproduces his mechanical decryption on all 94 lines: 1,716 groups, none without a value. `decryption_5786.txt`,
+  `decryption_5787.txt` are that output, unedited.
+- **docs/_replay.py**: two letters his reading changed without a mark: `regiements` (the key's output, kept as written
+  in the reading) and `abgnpresset` (read `abg[e]presset`, now marked). After that: reproduces, every difference marked.
+- **Statistical test** (`docs/_validate.py`, model de-modern; de-1640s could not be built here, its corpus host is
+  blocked): reading -2.328 per letter, random keys -6.000 (z 14.9), shuffled refit -4.054 (max -4.016): pass.
+- **Image spot check**: lines 367R L01-L04 and 369R L01-L04 (first four cipher lines of each letter) against the IIIF
+  images at full size: every group agrees (98.66.15.74.42.7.32 / 59.23.88.50.41.65.17.44.22.64.76.8.19.48.80.31 / ...).
+- **Recount by the read bar** (probable words, supplied and corrected letters are holes): 5786, 263 cipher words,
+  252 read, read share 0.958; 5787, 93 cipher words, 90 read, 0.968 (`research/reading_audit/v10_relabel.py`). His own counts were 257
+  sure + 7 probable of 264 and 92 + 1 of 93, with the supplied letters counted as read. Both letters stay above 95%.
+- **Held-out claim.** He built the key by annealing on 5786 alone and scored the frozen key on 5787 (z = +17.21 raw,
+  +30.33 after regularising the grid). Nothing was frozen in this repository before the measurement, so the order
+  rests on his record (README Conventions, 27 Nov 2026); the reading does not depend on it. The regular grid structure
+  that came out of the annealer, and the German prose on both letters, are the evidence.
+
+Outcome: **key recovered from ciphertext-only**, class read (both letters), key recovered, codes open 0 (8 probable).
+
+## Prior art
+
+None known. The catalogue vetting of 8 Dec 2026 searched the repository, DECODE and the obvious queries and found no key
+or decipherment; a published letter from the king to von Fersen of 2 Dec 1676 carries an interlinear reading, but no key
+table for the incoming German letters. No printed edition of these two letters was searched here (the Scanian War
+correspondence in *Handlingar rörande Skandinaviens historia* or similar has not been checked). The key was recovered
+the day after the entries were published.
+
+## Remaining gaps
+
+- 8 probable nomenclator values (123 ent, 135 Braunschweig, 164 Dessein, 173 Express, 255 Lüneburg, 259 Major, 323
+  Resolution, 381 wohl), each seen once or twice; all eight are holes in the readings (seven in 5786, one in 5787) - blocker:
+  open-codes; no other letter in this key is known, context alone narrows them
+- Six letters the writer left out or miswrote (s[o], h[o]ffen, [ge]fochten, abg[e]presset, [m]eine, woll[e]) - blocker:
+  illegible; read as written on the manuscript, counted as holes
+
+## Escalation
+
+- [ ] siblings: the neighbouring leaves of R0003389 were not opened here; Sperling's later letters in R0003390-1 use
+  other keys (his deposit).
+- [n/a] clear-pages: the clear passages of both letters are used as context only; no decipherment exists.
+- [n/a] known-keys: no key of von Fersen's is known; the king's letter of 2 Dec 1676 has an interlinear reading in another
+  system (vetting note).
+- [ ] print: Scanian War editions not searched.
+- [x] key-rebuild: the grid is complete (72 cells, every letter three homophones); the nomenclator holds the 47 codes used.
+- [x] retry: every probable code re-read in context by him; no new value found here.
+
+## Transcription doubts
+
+- 75 (368L L13) - read: 75 (t in *sturtze*); checked: image (his enlarged crop), decode; his record, not re-checked here
+- 35 (367R L06) - read: 35 (p), as written; checked: image (his crop), decode; the sense wants m (*meine*): a writer's slip, a hole
+- 28 (370 L07), 64 (370 L54), 54 (368L L02) - read: as written; checked: image (his crops), decode; slips for *so*, *hoffen*, *wolle*, holes
+- three A/B one-token differences (369R-370) - read: as adjudicated; checked: image (his crops), decode (the replayed words read), transcription (two readers)
+- 367R L01-L04, 369R L01-L04 - read: as transcribed; checked: image (IIIF full size, here), decode (schwanwedel als er am mitwoche; sindt sehr starck an infanterie); all groups agree
+
+## Credits
+
+Viktor Kvant (Precatio), with AI agents: transcription of five pages, ciphertext-only key recovery, nomenclator, readings
+and English translations. Catalogue 5786 and 5787 were found and vetted by the project (dbourdeau, 8 Dec 2026).
+
+## Sources
+
+- Riksarkivet R0003389, images 00367-00371: `https://lbiiif.riksarkivet.se/arkis!R0003389_00369/full/max/0/default.jpg`
+  (and _00367, _00368, _00370, _00371); manifest `https://lbiiif.riksarkivet.se/arkis!R0003389/manifest`.
+- Viktor Kvant, *Four Swedish Chancery Cipher Systems from Besieged Malmö during the Scanian War (1677-1679)*, Zenodo,
+  9 Dec 2026, doi:10.5281/zenodo.25002800 (files in `contributor_kvant/`).
+- Issue #1566: https://github.com/dbourdeau/cyphersolver/issues/1566

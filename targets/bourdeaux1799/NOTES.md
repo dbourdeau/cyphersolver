@@ -135,6 +135,8 @@ the table.** The book is not in this repository.
 
 Free as far as checked on 4 Dec 2026 (origin/main 0bf2c7e342): nothing for inv. 363 in catalogue.json, research/leads.json, targets, or the PRs and issues. See the PR text.
 
+Re-checked in the maintainer review of 8 Dec 2026 (issue #1516): inv. 363 and inv. 252-256 are not in the local DECODE list (`research/nationaal_archief/decode_dutch.json`: the 2.01.08 records are R1943, inv. 325, and R1944-R1946, inv. 257) nor in Cryptoole (inv. 257 and 318 only). Brice Dudout is therefore credited `new cipher` for bringing these volumes in (CONTRIBUTING "How credit is recorded", #969); not `new cipher with solution`, since no document is read.
+
 ## Transcription doubts
 
 - 633+ (0224R, group 1) - read: 633 with mark + (marked `633+?` in the transcription); checked: decode only (the reading file asks whether the mark is v or +); no image in the repository, unresolved

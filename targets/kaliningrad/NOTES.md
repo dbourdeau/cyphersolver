@@ -1,6 +1,6 @@
 # The Kaliningrad bottle post — the blocker is transcription, not cryptanalysis
 
-Status: in progress. Updated 8 Dec 2026 (issue #1402, Anton Zaytsev; PR #1464, Craig Vander Galien): a full transcription and a claimed plaintext (the GDR song "Einheitslied") are filed under `contributor_antalez/`, and a positional key for the six squares under `contributor_craigvg/`; neither is checked against the lyrics here (sections below). The text under this line is the state of 15 Sep 2026.
+Status: in progress. Updated 8 Dec 2026 (issue #1402, Anton Zaytsev; PR #1464, Craig Vander Galien): a full transcription and a claimed plaintext (the GDR song "Einheitslied") are filed under `contributor_antalez/`, and a positional key for the six squares under `contributor_craigvg/`; neither is checked against the lyrics here (sections below). On 9 Dec 2026 (issue #1402) Vander Galien reported a run of the filed verifier on the published lyrics and a retrospective held-out test on S4-S6 (recorded below). On 11 Dec 2026 (PR #1790) his held-out scripts, frozen key and scores were filed under `contributor_craigvg/heldout/` and re-run in review (section below). The text under this line is the state of 15 Sep 2026.
 
 Found in 2015 by roadworkers at Baltiysk, the former Pillau, in a brown Soviet-era bottle: two sheets
 of lined notebook paper in blue ink, roughly a thousand characters in seven sections. It is number 19
@@ -134,12 +134,95 @@ Outcome as recorded: method "key recovered based on plaintext from external sour
 check above is done and the read bar is measured on words (holes: probable, corrected and supplied tokens, the 36 absent cells and the
 unknown sign count). No page is written; the maintainer's decision is whether "read in part" is reached once the lyrics are checked.
 
+**Issue #1402, comment of 8 Dec 2026 (round 26).** Craig Vander Galien posted the same key on the issue, with his repository
+github.com/CraigVG/baltiysk-bottle-post-key (commit 7bcfec7; Zenodo 10.5281/zenodo.24912058). Compared with what is filed in
+`contributor_craigvg/`: the same key, figures and caveats (938/978 on the reconstructed wording, 391/402 on the published lyrics plus
+title, the pass-11 deviation); the repository adds control and witness scripts (`code/controls.py`, `witnesses.py`, `synodal.py`),
+not filed and not run (they fetch the lyrics). Nothing new to record; the lyrics host is still refused through the review proxy
+(8 Dec 2026), so the check above stays open. Zaytsev has not answered on the issue; the section-size question put to him is
+answered by the cuts in `alignment.tsv`.
+
+**Issue #1402, comment of 9 Dec 2026, 07:07Z (round 28): the verifier run and a held-out test, by Craig Vander Galien.**
+Answering our request of 8 Dec (run `verify.py`; fix the key on S1-S3 and score S4-S6 on the published lyrics with no
+wording changes), he reports:
+
+- `contributor_craigvg/verify.py`, run unchanged with the lyrics fetched: exit 0, verses SHA-256 `a2d6357e...d2373`
+  (the digest the script pins), output identical to the filed `alignment.tsv`; 402/978 on the published text with the
+  corrected key, 938/978 on the reconstructed wording. Since the script asserts the per-square figures, exit 0 means
+  the published lyrics give exactly the filed table (published, corrected key: 161, 104, 49, 66, 17, 5).
+- A fit of route, training gap places and a single stride deviation on S1-S3 alone, against the published text with no
+  wording changes: training optimum 320/497, and the frozen permutation is the filed corrected key (pass-11 deviation
+  included). Then S4-S6 at fixed positions: 66/169, 17/169, 11/143 (S6's 26 missing cells put at the end, his
+  pre-stated convention; 5/143 with the filed two-row gap); S4-S6 94/481, against a maximum of 69 in 10,000 random
+  shared permutations and 10,000 row/column shuffles, and 42/481 for a public-domain song (*Zwei Königskinder*).
+- A local alignment (Smith-Waterman, affine gaps) of each held-out square, deciphered with the frozen key, against the
+  whole published song, no new key parameters: S4 157 of 169 columns matched (92.9%), S5 163 of 169 (96.5%), both
+  above every one of 10,000 random-key and row/column controls; S6 only with the filed damage placement (121 of 164
+  columns, conditional). S4 and S5 are consecutive stretches of verse 2 into verse 3, shifted by an extra *Einheit*
+  (seven letters) in S4 and a one-letter longer possessive in S5: the weak fixed-position scores come from these
+  shifts, the same edits the reconstructed wording carries.
+- His own caveats, kept: the route family, the segmentation and the earlier results were known before the S1-S3 fit,
+  so this is retrospective corroboration, not a blind test; the original 938 is not blind either; no edition was found
+  that prints the wording of the sheets.
+
+**Checked here (offline; the lyrics host still returns 403 through the review proxy, 9 Dec 2026).** The SHA-256 of
+the corrected key as 169 zero-based cell indices (bytes, in visiting order, from `verify.py`'s `key(slip=(11, 3, 1))`)
+is `34456ea2...c504`, the hash he gives for the permutation frozen after the S1-S3 fit; so the training fit did
+select the filed key, deviation included. The fixed-position held-out figures for S4 (66), S5 (17) and S6 with the filed
+gap (5) are the ones `verify.py` asserts for the published text, so they follow from the filed table and his run. Not
+checked: the S1-S3 fit, the controls and the local alignments (scripts, pre-registration, frozen key and outputs are
+not filed; he offers them), and the alignment figures themselves. The pre-registration has no timestamp on record
+here (no issue comment or RFC 3161 token before the result), so it carries no weight beyond his statement, as he says.
+
+**What it changes.** The match of the key against the song is now attested by a run of the filed verifier on the
+published lyrics, by the contributor and not repeated here. The pass-11 deviation is no longer only a parameter set from
+S4 and S5: a fit on S1-S3 alone selects it. S4 and S5 read as the song with the copying changes already in the
+reconstructed wording; S6 depends on where its damage lies. Still open, and blocking a write-up: the read bar measured on
+words (absent cells, the copying changes and the disputed signs as holes) against a text we cannot hold or show, the
+scripts behind the new figures, and the dotted groups. Class stays "not read", status in progress.
+
+**Issue #1402, comment of 10 Dec 2026, 18:26Z (round 34): a word audit and two checks on S6, by Youngwoo Yoon
+(GitHub yyw0220-rgb, with OpenAI ChatGPT (GPT-6)).** He reproduced Vander Galien's verifier from Anton Zaytsev's
+transcription and the song (his TSV byte-identical to the filed one) and posted a script that prints one line per
+published word from the filed `contributor_craigvg/alignment.tsv` and a list of word lengths he took from the
+verifier's normalised reference (no lyrics in the script). His figures and what was checked here:
+
+- **Word count.** 122 of the 170 published tokens that the squares reach (title, the omitted word and the truncated
+  last token included) are fully supported: every letter present and agreeing, no copying change; 121 if the first
+  extra repeat is taken as a different one. P171-205 (35 tokens) lie outside the squares. Against the edited
+  reference, 126 of 171. **Checked here:** the SHA-256 of the filed `alignment.tsv` is the one his script asserts
+  (`d494faaa...8727`); his script, run in `contributor_craigvg/`, prints 207 lines, 122 marked fully supported, 13 with
+  a missing cell, 23 with a disputed letter, 5 changed in the reference, 1 omitted, 35 outside. The 938 and 402 of 978
+  figures recomputed from the TSV columns (reconstructed: 401 + 537 match; published: 402). **Not checked:** the 171
+  word lengths (they come from the lyrics, which this session cannot fetch), so the word boundaries are his.
+- **By the read bar** this is 122 of 205 published words of the song (59.5%), or 122 of 170 within the squares
+  (71.8%): under 95% either way. The class stays "not read" (the reading is a song identification with absent cells,
+  copying changes and disputed letters; no reading of the sheets' own wording is claimed).
+- **Check 1, the 2015 witness.** The d3.ru transcription of 14 July 2015 (antalez/baltiysk-bottle-note,
+  `transcript/earlier/d3ru_2015.txt`) ends "iwêrw wurieheu", v3.4 line 25 "iwêrw wrireheu". **Checked here:** both
+  texts as he quotes them (the 2015 file fetched from GitHub). On the 688 px photograph filed here
+  (`Kaliningrad-Cryptogram-2.png`, enlarged) the second letter of the last word has a u/n shape before the r-form,
+  which looks more like 2015's "wur..." than "wri...", but the image is too small to settle it. His score change (S6
+  cells 163-165, 13 of 13 on the row instead of 10) needs the lyrics and was not checked.
+- **Check 2, a copying slip on line 24.** Of 11,494 single moves within a row (one letter set aside, an unknown
+  inserted, key and gaps fixed), exactly two gain six matches, both on S6 row 8 (line 24, "aifredlnumfdr"): set aside
+  the f at column 11 and insert at column 4 or 5. Retrospective, chosen after search; needs the lyrics; not checked here.
+- He keeps the baseline for classification (witness alone 941, slip alone 944, both 947 of 978 on the edited
+  reference; only the slip adds whole words, P141, 147, 168) and certifies neither. Recorded; the count above uses
+  the baseline.
+
+## Held-out scripts filed (PR #1790, 11 Dec 2026)
+
+Craig Vander Galien filed `contributor_craigvg/heldout/` (fit on S1-S3, score S4-S6, controls; `PREREG.md`, `RESULTS.md`, `ALIGNMENT.md`). Review re-run, with the lyrics host reachable this time: the song text hash matched; `heldout.py train` rebuilt `frozen_key.json` byte for byte and `frozen_key.sha256` matches; `heldout.py score` gave identical `heldout_scores.json` (only the control web page hash differs, as his README says); the Python form of the scorer reproduced scores, matches and spans of all six cases in `alignment_scores.json`. Not re-run: the random-key and wrong-song controls (compiled scorer, no compiler here). No lyrics are committed. The test is retrospective and the pre-registration has no outside timestamp. The word count stays 122 of 205, so the class stays "not read".
+
 ## Remaining gaps
 
 - Check of the claimed plaintext (lyrics of "Einheitslied" against the six sections) - blocker: not-attempted (lyrics host blocked from the review environment; text copyrighted)
 - Section sizes: resolved by the cuts inside lines in `contributor_craigvg/alignment.tsv` (8 Dec 2026)
-- Run `contributor_craigvg/verify.py` and a held-out test of the key (fix the schedule on S1-S3, score S4-S6 on the published lyrics, no wording edits) - blocker: not-attempted (lyrics host blocked from the review environment)
-- Pass-11 deviation unexplained, a fitted parameter - blocker: not-attempted
+- Run of `contributor_craigvg/verify.py`: done by Vander Galien on the published lyrics (issue #1402, 9 Dec 2026; exit 0, 402 and 938 of 978); the lyrics host opened in the PR #1790 review (11 Dec 2026), where the held-out scripts were re-run, but `verify.py` itself was not re-run - blocker: none (workable)
+- Held-out test (key fixed on S1-S3, S4-S6 on the published lyrics): run by Vander Galien, retrospective (S4 92.9%, S5 96.5% in local alignment; S6 conditional on the damage placement); scripts, frozen key and scores filed in PR #1790 (`contributor_craigvg/heldout/`, 11 Dec 2026): `heldout.py train` rebuilt `frozen_key.json` byte for byte (matches `frozen_key.sha256`), `score` gave identical scores, and the Python alignment reproduced the six cases in `alignment_scores.json`; the random-key and wrong-song controls need the compiled C++ scorer and were not re-run - blocker: none (needs a C++ compiler)
+- Pass-11 deviation: selected by a fit on S1-S3 alone (frozen permutation hash checked here); its cause on the sheet unexplained - blocker: not-attempted
+- Read bar measured on words, against the published lyrics with the copying changes as holes - blocker: none yet; a word audit by Youngwoo Yoon (issue #1402, 10 Dec 2026) gives 122 of 170 published tokens within the squares fully supported (122 of 205 for the whole song), reproduced here from the filed alignment; his word lengths were checked against the published song in the PR #1790 review (11 Dec 2026) and agree
 - 36 absent cells (S1 3, S3 7, S6 26) and 40 disputed signs - blocker: needs-physical-access (originals, S. I. Aleshnikov, BFU)
 - Letter order inside each square: a key is proposed (PR #1464), unverified here; see above
 - Dotted consonant groups (nine) - blocker: no-key-material
@@ -152,4 +235,4 @@ unknown sign count). No page is written; the maintainer's decision is whether "r
 - [ ] known-keys: n/a
 - [ ] print: lyrics of Einheitslied (Keller / Asriel) not seen here
 - [x] key-rebuild: the order inside the squares, proposed by Vander Galien (PR #1464), not yet checked against the lyrics
-- [ ] retry: after the check of the lyrics
+- [ ] retry: after the check of the lyrics (contributor's verifier run and held-out test of 9 Dec 2026 recorded; scripts and a word count owed)

@@ -1,0 +1,37 @@
+# H: blind second check reader (AI agent, Claude Opus), 9 Dec 2026; given only the page images, the sign names and the frozen key_K0; not the claimed reading.
+H_4297_transcription.txt  -- blind second transcription, 9 Dec 2026
+Source: AHI 271-4-3 (59) PDF p. 1 (cipher) and p. 2 (address panel, no cipher), full-resolution page images.
+Line numbering: p1 body lines counted from "Com o Officio que V.Ex.a me dirigio..." = L1
+(the heading "Ill.mo e Ex.mo Sr" is not counted; add 1 if it is).
+Tokens separated by spaces; the written dots between groups are not repeated; written commas kept as ",".
+Doubtful groups: written{?alternative}.
+
+CLEAR BEFORE (p1 L11-L12): "...Por ultimo, direi que nao tendo eu encontrado aqui as / difficuldades que suscitou alli o seu Collega,"
+p1 L12 (end of line): lz{?bz} 7
+p1 L13 (start of line): [PLUS] xz lr [LOOP] pl 4 bb{?lb} [COMB] ,
+CLEAR BETWEEN (p1 L13-L14): "estou em vespera de ultimar / o negocio"
+p1 L14 (after "o negocio"): [LOOP] [HASH] gb , 6 , [SECT] [PHI] [CROSSY] 4 3 xz hl or , 22 [DASHC] , dl [CROSSY]
+p1 L15 (start of line): or rl{?nl} 4 hr
+CLEAR AFTER (p1 L15-L16): "Deos Guarde a V.Ex.a Londres em 30 de Ou- / tubro 1827"
+
+Counts: 30 groups (L12: 2, L13: 8, L14: 16, L15: 4); 3 doubtful (lz/bz, bb/lb, rl/nl).
+No other cipher found: p1 top has faint offset/show-through clear text and a faint margin note (both clear script, no dotted groups); p2 is the address panel (clear French) with a torn clear-text fragment.
+
+Ink notes:
+- L12 lz{?bz}: single looped ascender running into z, no closed/filled bowl.
+- L12 7: matches the 4298 digit 7; no dot after it (line end).
+- L13 bb{?lb}: first letter heavy, its lower part filled with ink (like the filled-bowl b of 4298 "bz"); second letter a clear open-bowl b. If the fill is a blot, the first letter is l.
+- L13 [COMB]: three short verticals between top and bottom bars.
+- L14 [HASH]: two parallel slanted ascenders crossed by hatching.
+- L14 [PHI]: closed loop with long diagonal through it. [CROSSY] (twice): open hooked stroke crossed by a long descending diagonal, no closed loop.
+- L14 4: heavier than the 4s in L13/L15, top triangle closed and the upright extended with a small flag; still read as digit 4.
+- L14 [DASHC]: bar ending in a heavy blob whose bottom sits on the bar and which rises above it; not hanging below, so not [HOOK].
+- L15 rl{?nl}: one minim with lead-in hook, shoulder, then looped l; only one minim before the l stem.
+- L15 hr: looped ascender with h-shoulder, then r; not lr.
+
+SECOND LOOK (added after decoding; original lines above unchanged)
+- p1 L14, 8th group, transcribed "4": I would now write 4{?BOXHASH}. Reason: before decoding I had already noted
+  that this sign is unlike the plain 4s of L13 and L15 (heavier ink, top closed into a small box/triangle, upright
+  continued above with a small flag/cross-bar at the top). SIGNS.md describes [BOXHASH]
+  in 4297 as "small box on a descending stem with a cross-bar at top", which fits that ink. The decode also
+  suggested it (n is wanted, not e), so this second look is NOT independent of the language.

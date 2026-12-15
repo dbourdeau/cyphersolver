@@ -11,3 +11,5 @@
 - 5 Nov, reader review (Claude Sonnet 5.5): fetched the 13 images again, cut them into half-pages and compared every line with the transcription. 21 groups corrected: 633->635, 329->529 (x3), 303->305, 341->541 (x2), 30->50, 382->582 (x2), 381->581, 303->503, 533->535, 533->553, 255->235 and 301->501 in six places (the hand's 5 has a flat top; cell 301 stays 'trou' where the sense is trouver). Same 301->501 slip fixed in cat. 1389 f.70v.
 - Cells settled from this letter: 656 = q, 505 = am, 9 = possession, 289 = os (overrides copied to 1389, 1390, 1391).
 - Wrote reading.md, reading_en.md, reading_notes.md; 23 groups unread (the Sulpicians' groups on f.64r are the largest piece, 10). Class changed from 'not read' to 'read' (99.4%); profile.json updated and valid. Not done: outside reader, write-up page, README row, DECODE queue.
+
+- 10 Dec 2026 — Checked Dudout’s readings at ff.60v, 63v and 66r against the manuscript and both key tables. Adopted 509 and 586 in the transcription and restored 161 = obstacle in the shared key. The August occurrence in séduisantes remains conjectural. Regenerated the April 8 numeric export from the accepted transcription.

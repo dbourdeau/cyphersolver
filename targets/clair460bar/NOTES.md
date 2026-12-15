@@ -107,6 +107,25 @@ and Lasry's own) = 0.946 sure only, 0.953 sure + probable (Lasry: 0.949). Whole 
 of « Roquemis » turns a word Lasry counted as read into a probable one, so the strict share does not rise. Class
 unchanged (read in part).
 
+## Blind check of seven interlinear holes (William L. L. Williams V, 14 Dec 2026)
+
+Google Gemini proposed filling seven unread groups on p. 286 from the period interlinear decipherment (Gallica IIIF v3,
+btv1b90007103, view 149). Claude checked each against the image and built a forced-choice sheet (sheet CL): one boxed word
+per question, four options plus "Can't tell", three hidden controls (« Vandosme », « commerce », and a gloss on
+Clairambault 357). The answer key was stored with its SHA-256 before the sheet went out (`williams_blindcheck_20261214/`).
+Reader 1 (William L. L. Williams V): controls 3/3.
+
+- Confirmed and applied in `dudout/reading.md`: « S.t » and « dongnon » (p. 286 l. 1; the gloss reads « au du dongnon », the
+  comte du Daugnon; Lasry's « duc » is kept), « aussitost » (l. 7; one word with a filler stroke, so « aussi ? » becomes one
+  word), « de Conty » (l. 8), « Icy » (l. 11, written « Jcy »). This settles « de Conty » and « Icy » from the 29 Nov list.
+- Rejected, left unread: « pour les » (l. 5; the reader chose « leur ») and « de l'ar- » (l. 6; the reader chose « las »;
+  the last letter sits at the edge of the crop).
+- Not applied: Gemini's cleartext « et quilz » on p. 287 (outside the deciphered passages), its separate reading file and its
+  change to contributors.json.
+
+Count, deciphered passages (same strict measure): 408 words, 15 unread groups, 3 doubtful = 0.956 sure only, 0.961 sure +
+probable. Whole text 0.996, unchanged. The state is left for the maintainers.
+
 ## Remaining gaps
 
 - pp285-287: 79 of 1,218 visible elements unidentified (the [?] groups in the deciphered runs) - blocker: no-key-material; no value in his 94-symbol key.

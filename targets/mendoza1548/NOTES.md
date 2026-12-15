@@ -1,6 +1,6 @@
 # mendoza1548: Diego Hurtado de Mendoza to Antoine Perrenot de Granvelle, bishop of Arras, Rome, 29 May 1548 (BNE MSS/20212/29/1)
 
-Status: in progress (14 Nov 2026: read in part, 0.856 of words by the strict count after PR #570; 34 supplied words can still be worked from the other five letters under MSS/20212/29; no page yet).
+Status: in progress (write-up sweep, 9 Dec 2026: one letter, 202 of 236 words read by the strict count (0.856), under the 95% bar; the profile's fraction_read 0.986 is the share of tokens with a value (692 of 702), not of words. Many of the 34 supplied words are places where the decode gives other syllables (L06 *co fo* under *[Yo] [no]*), not only unseen vowel marks, so more pairs from the sibling letters MSS/20212/29/2-6 can still change them: no page yet.)
 Next step (24 Nov 2026 write-up pass, no page): open the other five letters MSS/20212/29/2-6 on BNE Digital for the same cipher and retry the 34 supplied words and the 10 unread sign types against them.
 
 Catalogue #1268. Madrid, Biblioteca Nacional de España, MSS/20212/29/1 (BNE Digital bdh0000172694, the first of six
@@ -168,11 +168,11 @@ Not checked here: the BNE image; MSS/7919/75.
 
 ## Escalation
 
-Added 14 Nov 2026 when the letter was reclassed read in part; none of these was worked today.
+Added 14 Nov 2026 when the letter was reclassed read in part; none of these was worked that day. Write-up sweep, 9 Dec 2026: siblings and retry tried and blocked (BNE Digital refused by the session's network); known-keys noted below.
 
-- [ ] siblings: the other five letters under MSS/20212/29/1-6 not opened for the same cipher
+- [ ] siblings: the other five letters under MSS/20212/29/1-6 not opened for the same cipher (9 Dec 2026: bdh.bne.es and bdh-rd.bne.es refused by the write-up session's network)
 - [x] clear-pages: the decipherment between the lines is used; MSS/7919/75 (first part of the letter) not seen
-- [ ] known-keys: other Mendoza and Granvelle keys of the 1540s not tried
+- [ ] known-keys: other Mendoza and Granvelle keys of the 1540s not tried. The Imperial Cipher of 1544-1554 read in `targets/gonzaga1549/` (Bertomeu Masiá's reconstruction, extended there) is the same chancery syllabary by that folder's note; a value-by-value comparison needs the images, because the two folders name the signs differently (9 Dec 2026, not done)
 - [ ] print: editions of Mendoza's correspondence not searched for this letter
 - [ ] key-rebuild: the 10 unread sign types and the two-valued vowel tokens not worked further
 - [ ] retry: the 34 supplied words not retried

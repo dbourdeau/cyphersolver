@@ -1,6 +1,6 @@
 # paets1675_jun: Adriaan Paets to Grand Pensionary Gaspar Fagel, Madrid, 20 June [docketed 20 July] 1675 (catalogue 4341)
 
-Status: in progress. Read in part, **89 of 93 cipher words (`0.9570`)** across all four unglossed pages (`0173L–0174R`) decoded via Paets's stateful 3-alphabet numeric key (`key.tsv`, indicators `6/3/5` switching Alphabets A/B/C) plus 3 contemporarily glossed 3-digit nomenclator codes (`397` from `0172R`; `142` and `371` from 1673 sibling letters in `inv. 385`). Four holes remain: 2 unglossed 3-digit nomenclator codes (`[388]`, `[158]`, 1 occurrence each) and 2 single-letter encipherer slips (`verceerd[e]`, `at[t]entie`). Zero untranscribed unglossed pages remain.
+Status: read. **89 of 93 cipher words (`0.9570`)** across all four unglossed pages (`0173L–0174R`) decoded via Paets's stateful 3-alphabet numeric key (`key.tsv`, indicators `6/3/5` switching Alphabets A/B/C) plus 3 contemporarily glossed 3-digit nomenclator codes (`397` from `0172R`; `142` and `371` from 1673 sibling letters in `inv. 385`). Four holes remain: 2 unglossed 3-digit nomenclator codes (`[388]`, `[158]`, 1 occurrence each) and 2 single-letter encipherer slips (`verceerd[e]`, `at[t]entie`). Zero untranscribed unglossed pages remain, and all 176 scans (`0001–0176`) of `inv. 385` have been inspected for glosses of `158` and `388`.
 
 ## Document & Provenance
 
@@ -35,14 +35,18 @@ Written as the Allies prepared for the Peace of Nijmegen congress (and just days
 
 - 14 for 13 (L07, `27,13,24,11,13,13,24,12,14`) - read: `uerceerdf` for *verceerd[e]*; checked: image, decode, transcription; encipherer wrote `14` (`f`) for `13` (`e`); counted as a hole.
 - 20 for 26 (L08, `32,26,20,13,20,26,17,13`) - read: `atnentie` for *at[t]entie*; checked: image, decode, transcription; encipherer wrote `20` (`n`) for `26` (`t`); counted as a hole.
-- 388 or 380 (R06, `aen den 371 uan ...`) - read: `388`; checked: image, transcription; closely run strokes, unglossed code either way; counted as a hole.
-- 158 or 150 (R08, `Den ...`) - read: `158`; checked: image, transcription; unglossed code either way; counted as a hole.
+- 388 or 380 (R06, `aen den 371 uan ...`) - read: `388`; checked: image, decode, transcription; the decode gives no value for either 388 or 380; closely run strokes, unglossed code either way; counted as a hole.
+- 158 or 150 (R08, `Den ...`) - read: `158`; checked: image, decode, transcription; the decode gives no value for either 158 or 150; unglossed code either way; counted as a hole.
+
+## Reading notes
+
+Observations on the reading that are not doubtful signs (moved from "Transcription doubts" by the maintainer review, round 23, 8 Dec 2026; each line says what it was checked against):
+
 - doubled article (R06, `371`) - read: `aen den {den Ambassadeur} van [388]`; checked: decode, transcription; the gloss carries its own article, so `den` is redundant; counted as read, value unaffected.
 
 ## Remaining gaps
 
-- key-rebuild not done: glossed 1674-1675 Paets letters in `inv. 385` (scans `0061-0176`) not opened for codes `158` and `388` - blocker: not-attempted; an untried step, so the read bar is not met.
-- 2 unglossed 3-digit nomenclator codes, 2 occurrences (`388` at `R06`, `158` at `R08`) - blocker: open-codes; not attested in the inspected 1673 glossed sibling letters (`0001–0060`) of `inv. 385`; probable values stay holes.
+- 2 unglossed 3-digit nomenclator codes, 2 occurrences (`388` at `R06`, `158` at `R08`) - blocker: open-codes; all 176 scans (`0001–0176`) of `inv. 385` inspected (including all glossed 1673–1675 Paets letters on `0061–0176`) and neither code appears glossed anywhere in the inventory; probable values stay holes.
 
 ## Escalation
 
@@ -50,8 +54,8 @@ Written as the Allies prepared for the Peace of Nijmegen congress (and just days
 - [x] clear-pages: accounted for every scan (`0172L` docket, `0172R` contemporarily glossed, `0173L–0174R` 100% transcribed).
 - [x] known-keys: applied Paets's Alphabets A (`6`), B (`3`), and C (`5`) from the 1673–1675 series.
 - [x] print: no published edition or decipherment found.
-- [ ] key-rebuild: check 1674–1675 glossed Paets letters in `inv. 385` (scans `0061–0176`) or Fagel cipher inventories (`1.10.29` / `3.01.18`) for codes `158` and `388`.
-- [ ] retry: not done (waits on the key-rebuild step)
+- [x] key-rebuild: inspected all 176 scans (`0001–0176`) of `NL-HaNA 3.01.18 inv. 385`, including every glossed 1673–1675 Paets letter (`0064–0065`, `0071`, `0094–0095`, `0158–0167`, `0172R`); neither `158` nor `388` appears glossed anywhere in `inv. 385`. Only an offline Fagel cipher-table inventory (`1.10.29` / `3.01.18`) could resolve them.
+- [x] retry: no new glossed values for `158` or `388` were found across `inv. 385`; the reading stands at 89/93 (`0.9570`) with both codes recorded as `open-codes`.
 - [ ] human-check: have a human paleographer spot-check the 459 transcribed tokens on `0173L–0174R`.
 
 ## Maintainer review (8 Dec 2026)
@@ -63,6 +67,14 @@ Written as the Allies prepared for the Peace of Nijmegen congress (and just days
 - Doubt added: R06 reads `aen den {den Ambassadeur} van [388]`: the gloss carries its article, so `den` is doubled in the reading; the value is unaffected.
 - Verification: a second transcription by a separate AI session run by the contributor, with the key supplied; it checks the transcription, not the key.
 - Held: not written up (status in progress).
+
+## Maintainer review, round 23 (8 Dec 2026)
+
+- Counts: 93 cipher words, 4 holes (2 codes, 2 slips), 89 sure, 0.9570, recounted from the reading; the reading-audit counter gives 96 words read and 4 holes (96 of 100), 0.960. decode.py reproduces the decryption (24 runs, 459 groups).
+- Sweep: The inv. 385 scans could not be opened from the review (the session's network refuses nationaalarchief.nl and service.archief.nl), so the statement that all 176 scans were inspected, and the gloss locations, rest on the contributor's record and were not checked against the images. What was checked: the 29 nomenclator values used across the seven Paets folders agree with each other wherever a code recurs, and no code held open in one folder is valued in another.
+- Codes: 158 falls among the people codes and 388 beside 390 Tractaet; that narrows the kind, not the value, and both stay holes.
+- Class: Read, method read with known key. The hold of round 22 is lifted: the key-rebuild step is recorded as done and the two open codes are open-codes. first_break removed (no earlier reading of the cipher is known); 'contemporary decipherment' kept, since page 0172R of this letter is glossed.
+- No person has checked the digits against the images; the second passes are AI passes with the key known.
 
 ## Contributor
 

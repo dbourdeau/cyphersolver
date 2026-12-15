@@ -1,0 +1,11 @@
+# Preserve the signed November files and the local test inputs byte for byte.
+*.tsv -text
+*.txt -text
+*.json -text
+*.md -text
+*.py -text
+# These three tables were sealed with CRLF. In PREDICTIONS the last tab
+# is required when the tenth column (the optional digit note) is empty.
+KEY_FROZEN.tsv whitespace=cr-at-eol
+test/evidence_pairs.tsv whitespace=cr-at-eol
+test/PREDICTIONS.tsv whitespace=cr-at-eol,-blank-at-eol

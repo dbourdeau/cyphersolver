@@ -1,6 +1,6 @@
 # Magnus Stenbock (prisoner in Copenhagen) and Peter Malmberg, cipher correspondence 1713-1717 (catalogue 455)
 
-Status: in progress (unblocked 27 Oct 2026: Erlund's 1732 manuscript with the key and decipherments is online, Riksarkivet R0000422, per Brice Dudout)
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked) (unblocked 27 Oct 2026: Erlund's 1732 manuscript with the key and decipherments is online, Riksarkivet R0000422, per Brice Dudout)
 
 Attempted 26 Oct 2026. No ciphertext could be reached online, so nothing has been transcribed or read. This session
 located the letters, which the catalogue entry had not done. It also found that the cipher was broken at the time by
@@ -68,6 +68,13 @@ letters, the escape contract among them. Stenbock's own enciphered petition to C
 different code that Erlund only partly glossed. Dudout has rebuilt it and read about forty passages Erlund left as dots,
 but only about a third of the values are certain so far. Not yet checked here. Next: fetch R0000422 through the
 Riksarkivet IIIF, transcribe Lit. F and one glossed letter, and compare with Dudout once he publishes.
+
+## The petition's code is the code of Stenbock's letters to Ulrika Eleonora (11 Dec 2026)
+
+Viktor Kvant's key for Stenbock's 1714 letters to Princess Ulrika Eleonora (Riksarkivet K 255, A0073659), which carry a
+period interlinear decipherment, agrees with 34 of the 45 sure one-word values of Brice Dudout's petition reading that it
+shares (the rest are spellings or EM values of that key): the petition is in the same code. See `targets/stenbock1714`
+(`replay/replay.out`). That key may raise the petition's share of sure groups; nothing in `dudout/` was changed.
 
 ## Remaining gaps
 

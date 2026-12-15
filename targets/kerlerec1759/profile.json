@@ -268,6 +268,30 @@
    ],
    "what": "Decision by Daniel Bourdeau, 1 Dec 2026: Andrew Beling's ten gutter restorations (PR #655 thread, 15 Nov 2026) bracketed as supplied text in reading_fr_206.txt, reading_fr_215.txt and readings/no206_1759-07-03.md, no215_1759-09-17.md: chif[f]re, sévè[re]s, long[u]es, [pas]ser, mili[t]aire, éparg[ne]r, [m]oi, pruden[te], cet[te] (no. 206) and [mo]ment (no. 215). Each of the ten was unbracketed and counted read before, and none was among the slip restorations already counted as holes, so the strict count over the coded text drops by ten: before 558/585 (206 279/295, 207 100/103, 215 179/187), after 548/585 = 0.937 (206 270/295 = 0.915, 207 100/103, 215 178/187 = 0.952). The decision's expected 549/585 is Andrew Beling's nine-word figure (206 271 without chiffre); with chif[f]re, the tenth restoration the decision names, it is 548. measure_reading.py (clear lines included): 718/743 -> 708/743 (206 371 -> 362 of 387, 215 218 -> 217 of 223; reading_measurements.json regenerated). Class unchanged (read in part, already under the read bar).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "access",
+   "what": "Write-up sweep: tried the ANOM IIIF route (recherche-anom.culture.gouv.fr, plain curl, the route that worked on 24 Nov 2026) to transcribe further glossed despatches for codes 107 and 209 and the nine codes on Pusch's values alone; the host was refused by this session's network policy (HTTP 403 from the proxy).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Write-up sweep: counts taken from the record of 1 Dec 2026 (no. 206 270 of 295, no. 207 100 of 103, no. 215 178 of 187; 548 of 585, 0.937). Remaining gaps re-labelled: gutter losses and the open codes need-physical-access (microfilm, leaves, or the ANOM server unreachable here), the 300 group no-key-material; NOTES.md given a Transcription doubts section from readings/RECONCILE.md and DOUBTS.md. Status set to read in part and written up.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Claims review of the page (separate reader) applied: 1,055 of 1,068 groups on clerks' values (11 on Pusch alone, 2 without value), the freeze order of the held-out keys, 492/473 pairs from key/pairs_build.tsv, Villiers pages, 'nearly half' the Choctaw, hero wording and chip, parts basis and key_file updated, reasons stated why 207 and 215 stay read in part; network-blocked gaps now say the ANOM images are public and only this session's proxy refused them.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Moved to the 'read in part, open avenues' tier (owner's decision of 9 Dec 2026): cipher_words and holes per despatch (295/25, 103/3, 187/9; 548 of 585); key evidence from the clerks' glosses of twelve other despatches and the held-out test; the gaps on the public ANOM images relabelled workable.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -304,7 +328,7 @@
    "transcription",
    "key extended or corrected"
   ],
-  "key_file": "key/key_manuscript.tsv",
+  "key_file": "key/key_used_1759_followup.tsv",
   "texts": [
    {
     "doc": "206",
@@ -322,8 +346,10 @@
      "date": "2026-11-14",
      "note": "PRELIMINARY: author's self-check, not a reviewer's grade. For a maintainer to confirm or replace. Recorded by Andrew Beling's own AI agents (the working agent; not a person) before the rule of 14 Nov 2026, and merged in #586. Normalised French read against the English and the raw decode; doubtful groups rechecked on the image. A second AI agent of ours, not shown the readings, confirmed 30 of 30 key pairs and 42 of 42 sampled groups on the captures and reran the test; its corrections are applied. Not an outside check."
     },
-    "read_share": 0.9153,
-    "note": "Strict count over the coded text only: 270 of 295 words (decision by Daniel Bourdeau, 1 Dec 2026: the ten gutter restorations bracketed as holes; 279 of 295 before). The clear opening and closing lines and editorial identifications are left out; words restored over an encoding slip or across the gutter count as holes. measure_reading.py (clear lines included) gives 362 of 387 (reading_measurements.json)."
+    "read_share": 0.915,
+    "note": "Strict count over the coded text only: 270 of 295 words (decision by Daniel Bourdeau, 1 Dec 2026: the ten gutter restorations bracketed as holes; 279 of 295 before). The clear opening and closing lines and editorial identifications are left out; words restored over an encoding slip or across the gutter count as holes. measure_reading.py (clear lines included) gives 362 of 387 (reading_measurements.json).",
+    "cipher_words": 295,
+    "holes": 25
    },
    {
     "doc": "207",
@@ -341,8 +367,10 @@
      "date": "2026-11-14",
      "note": "PRELIMINARY: author's self-check, not a reviewer's grade. For a maintainer to confirm or replace. Recorded by Andrew Beling's own AI agents (the working agent; not a person) before the rule of 14 Nov 2026, and merged in #586. Normalised French read against the English and the raw decode; doubtful groups rechecked on the image. A second AI agent of ours, not shown the readings, confirmed 30 of 30 key pairs and 42 of 42 sampled groups on the captures and reran the test; its corrections are applied. Not an outside check."
     },
-    "read_share": 0.9709,
-    "note": "Strict count over the coded text only: 100 of 103 words (unchanged by the decision of 1 Dec 2026). The clear opening and closing lines and editorial identifications are left out; words restored over an encoding slip or across the gutter count as holes. measure_reading.py (clear lines included) gives 129 of 133 (reading_measurements.json)."
+    "read_share": 0.971,
+    "note": "Strict count over the coded text only: 100 of 103 words (unchanged by the decision of 1 Dec 2026). The clear opening and closing lines and editorial identifications are left out; words restored over an encoding slip or across the gutter count as holes. measure_reading.py (clear lines included) gives 129 of 133 (reading_measurements.json). Stays read in part although over 95%: the gutter marks at the line ends of f. 97v (at least 2 groups) are of unknown extent and each counts as one word only.",
+    "cipher_words": 103,
+    "holes": 3
    },
    {
     "doc": "215",
@@ -360,25 +388,37 @@
      "date": "2026-11-14",
      "note": "PRELIMINARY: author's self-check, not a reviewer's grade. For a maintainer to confirm or replace. Recorded by Andrew Beling's own AI agents (the working agent; not a person) before the rule of 14 Nov 2026, and merged in #586. Normalised French read against the English and the raw decode; doubtful groups rechecked on the image. A second AI agent of ours, not shown the readings, confirmed 30 of 30 key pairs and 42 of 42 sampled groups on the captures and reran the test; its corrections are applied. Not an outside check."
     },
-    "read_share": 0.9519,
-    "note": "Strict count over the coded text only: 178 of 187 words (decision by Daniel Bourdeau, 1 Dec 2026: [mo]ment bracketed as a gutter restoration; 179 of 187 before). The clear opening and closing lines and editorial identifications are left out; words restored over an encoding slip or across the gutter count as holes. measure_reading.py (clear lines included) gives 217 of 223 (reading_measurements.json)."
+    "read_share": 0.952,
+    "note": "Strict count over the coded text only: 178 of 187 words (decision by Daniel Bourdeau, 1 Dec 2026: [mo]ment bracketed as a gutter restoration; 179 of 187 before). The clear opening and closing lines and editorial identifications are left out; words restored over an encoding slip or across the gutter count as holes. measure_reading.py (clear lines included) gives 217 of 223 (reading_measurements.json). Stays read in part although over 95%: the gutter marks at the line ends of f. 111v (at least 7 groups) are of unknown extent and each counts as one word only.",
+    "cipher_words": 187,
+    "holes": 9
    }
   ],
   "gaps": [
    {
     "item": "Groups lost in the binding gutter at line ends of ff. 81v, 97v and 111v (at least 18, 2 and 7)",
     "blocker": "needs-physical-access",
-    "detail": "No duplicate copy in C13A 41 or 42; the Library of Congress LCRP microfilm (reel 48) or the leaf itself would restore them."
+    "detail": "No duplicate copy in C13A 41 or 42; the Library of Congress LCRP microfilm (reel 48) or the leaf itself would restore them. Each gutter mark counts as one word, its extent unknown."
    },
    {
     "item": "Codes 107 and 209 in no. 206 have no value in the clerks' pairs (12 glossed despatches) or in Pusch's table",
-    "blocker": "open-codes",
-    "detail": "Context suggests surpris and o(ter) (readings/DOUBTS.md); marked as holes. 591 was settled in the follow-up of 14 Nov 2026 (autorite)."
+    "blocker": "workable",
+    "detail": "Context suggests surpris and o(ter) (readings/DOUBTS.md); marked as holes. The further glossed despatches listed by Pusch are on the ANOM IIIF server. The ANOM images are public; only this session's proxy refused them (9 Dec 2026)."
    },
    {
-    "item": "11 groups of nos. 206/207/215 (9 codes: 61, 225, 253, 368, 486, 513, 540, 580, 666) still rest on Pusch's values alone",
-    "blocker": "not-attempted",
-    "detail": "None of the nine occurs in the ten glossed despatches transcribed so far; Pusch lists about 18 more glossed despatches in C13A 39-43 (key/clerks_followup.md)."
+    "item": "11 groups of nos. 206/207/215 (9 codes: 61, 225, 253, 368, 486, 513, 540, 580, 666) still rest on Pusch's printed values alone (counted as read with that key)",
+    "blocker": "workable",
+    "detail": "None of the nine occurs in the ten glossed despatches transcribed so far; the about 18 further glossed despatches (C13A 39-43) are on the ANOM IIIF server. The ANOM images are public; only this session's proxy refused them (9 Dec 2026)."
+   },
+   {
+    "item": "The group 300 at the end of no. 206 f. 81v l. 8: numeral or code 300 (France)",
+    "blocker": "no-key-material",
+    "detail": "form does not decide (numerals are written plainly among the code groups); no decipherment of no. 206 of the time exists to settle it; counted as a hole."
+   },
+   {
+    "item": "No. 72 (C13A 39 ff. 105v-106v) only half transcribed; follow-up key-building pages had one full pass plus a digit check, not two independent passes",
+    "blocker": "workable",
+    "detail": "The ANOM images are public; only this session's proxy refused them (9 Dec 2026)."
    }
   ],
   "first_break": "unpublished prior",
@@ -388,16 +428,16 @@
     "label": "Manuscript key",
     "method": "key recovered based on adjacent plaintext",
     "extent": "partial",
-    "basis": "452 group pairs (164 codes) from the clerks' decipherments of nos. 194 and 228, cut into per-code pieces with Pusch's table as the aligner's dictionary."
+    "basis": "492 code groups of nos. 194 and 228 (key/pairs_build.tsv; 473 with the clerk's plain text, 443 aligned as matches), 164 codes, cut into per-code pieces with Pusch's table as the aligner's dictionary."
    },
    {
     "label": "Text of nos. 206, 207, 215",
     "method": "read with known key",
     "extent": "partial",
-    "basis": "Clerks' values for about 80% of the groups, Pusch 2008 values alone for 220 of 1,068; gutter losses and three unknown codes."
+    "basis": "After the follow-up of 14 Nov 2026: 1,055 of the 1,068 groups on values the clerks wrote (twelve glossed despatches), 11 groups (9 codes) on Pusch 2008 values alone, 2 codes (107, 209) without value; gutter losses."
    }
   ],
-  "notes": "Lead 1207. First full text and translation of three Kerlérec cipher despatches of 1759 that carry no period decipherment; Pusch 2008 summarised the content of nos. 206 and 207 but printed no text. After the follow-up of 14 Nov 2026 (ten more glossed despatches), 1,057 of 1,068 groups decode with values attested in the clerks' glosses; 11 rest on Pusch's values alone.",
+  "notes": "Lead 1207. First full text and translation of three Kerlérec cipher despatches of 1759 that carry no period decipherment; Pusch 2008 summarised the content of nos. 206 and 207 but printed no text. After the follow-up of 14 Nov 2026 (ten more glossed despatches), 1,055 of 1,068 groups decode with values the clerks wrote; 11 rest on Pusch's printed code book alone and 2 (codes 107, 209) have no value.",
   "validation": {
    "date": "2026-11-14",
    "model": "fr-modern",
@@ -430,6 +470,13 @@
   },
   "fraction_read": 0.9368,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Integration check, 14 Nov 2026, strict count over the coded text of reading_fr_206/207/215.txt: 557 of 585 words (206: 278/295, 207: 100/103, 215: 179/187); a word in brackets, a word with a restored part and a word restored over an encoding slip (readings/DOUBTS.md) are holes; clear lines not counted. The contributor's count, measure_reading.py, is 717 of 744 words with the clear lines included. Follow-up 14 Nov 2026: code 591 filled (autorite), one more word in no. 206: 558 of 585; measure_reading.py now 718 of 743. Decision by Daniel Bourdeau, 1 Dec 2026: Andrew Beling's ten gutter restorations bracketed as supplied text and counted as holes: 548 of 585 (206: 270/295, 207: 100/103, 215: 178/187); measure_reading.py 708 of 743."
+  "fraction_read_source": "Integration check, 14 Nov 2026, strict count over the coded text of reading_fr_206/207/215.txt: 557 of 585 words (206: 278/295, 207: 100/103, 215: 179/187); a word in brackets, a word with a restored part and a word restored over an encoding slip (readings/DOUBTS.md) are holes; clear lines not counted. The contributor's count, measure_reading.py, is 717 of 744 words with the clear lines included. Follow-up 14 Nov 2026: code 591 filled (autorite), one more word in no. 206: 558 of 585; measure_reading.py now 718 of 743. Decision by Daniel Bourdeau, 1 Dec 2026: Andrew Beling's ten gutter restorations bracketed as supplied text and counted as holes: 548 of 585 (206: 270/295, 207: 100/103, 215: 178/187); measure_reading.py 708 of 743.",
+  "fraction_read_unit": "words",
+  "codes_open": {
+   "open": 2,
+   "total": 700,
+   "tokens_open": 2
+  },
+  "key_evidence": "The key comes from outside the three despatches: the Marine clerks' interlinear decipherments of twelve other Kerlérec despatches (nos. 72, 86, 87, 91, 103, 135, 145, 194, 226, 228, 236, 245), cut into code-and-word pairs, with Pusch's printed code book (2008) for 11 groups. Held-out test on no. 228 ff. 48v-49r (253 groups, not used to build the key): the follow-up clerks-only key gives the clerk's word for 237 of 253 (93.7%; 200 shuffled keys at most 18.6%)."
  }
 }

@@ -95,6 +95,14 @@ by hand. Limitation: the text inside a mark is never checked against anything; a
 (heldout_test.py needs both arguments; with them it prints 138/164 in the frozen key, 111 matching the gloss, shuffled
 mean 25.5, maximum 36.)
 
+
+## Merge with hopken1735 considered (10 Dec 2026)
+
+The maintainer asked whether `hopken1739` (R0003582) and `hopken1735` (R0003581) should be one target, on the rule
+one key, one folder: merge only if they share a key. They do not, on present evidence: of the 122 groups valued in
+both key tables, 58 agree (hopken1735 1000 = k, here c; 1021 = f, here fensive; `targets/hopken1735/NOTES.md`). Same code family, different key state, so the
+two folders stay separate. Revisit if a revised key shows the disagreements are fitting errors.
+
 ## Remaining gaps
 
 - The French-glossed leaves 258, 259 and 261 are now transcribed (10 Nov 2026, see Escalation) but the key built from them
@@ -109,6 +117,12 @@ mean 25.5, maximum 36.)
   building (X).
 - The 257 left-page dialogue breaks off ("Celle-ci fait ..."); its continuation was not located.
 - The speaker tags 1440 and 1529 are not decoded; B = Villeneuve is a proposal from the content.
+
+- Image 139 (I/9/24): the digit pairs `1098/1998` and `1606/1608` remain disputed. The Swedish
+  gloss for *bref* supports the preferred 1098.
+- Image 139: the preferred tape leaves `1188`, `1385`, `1606` and `1628` without direct values.
+  The two mixed values and all expansions remain marked. Maintainer reading review is pending.
+
 
 ## Escalation
 
@@ -235,3 +249,29 @@ lose their French places; if the four places are 1501 and 1524 misread, as Praba
 changes there, not the key, and those words return to the key count. That needs a look at the images (255 r06, 255 r07,
 256 r32, 260 h11), not done here. Class unchanged (read in part, through the gloss); the 263 postscript decodes `1021=f`
 in place of `fensive` and stays decoded, not read. Credit: Prabal Gupta, key corrected (issue #924, PR #1142).
+
+## Addendum: bare Swedish passage, 1/12 July 1738 (Riksarkivet image 139)
+
+The opening at National Archives of Sweden, Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/24,
+catalogue 2245, carries 119 cipher groups across eleven left-page lines. The right page adds the date, Pera in
+Constantinople, and the Höpken and Carlson signatures. The published first-system key gives 113 direct groups
+on the preferred tape, with 112 independent of the disputed digits. The envoys infer that the Emperor and
+the Porte may make a separate peace. The 39 exact words of 53 come from the existing key and reviewed signs.
+Marking the remaining 14 words keeps the proposed reading provisional pending maintainer review.
+[Image](https://sok.riksarkivet.se/bildvisning/R0003590_00139) · [Evidence and replay](addendum_2026-12-12_image139/METHOD.md) · [Swedish](addendum_2026-12-12_image139/reading_sv.md) · [English](addendum_2026-12-12_image139/reading_en.md)
+
+### Transcription doubts
+
+- Line 5 group 5, `1098/1998`. The first interior figure is ambiguous. The independent Swedish gloss
+  *bref* at 034R_r07 supports 1098 followed by 1021. Retain both digit readings and mark *br[e]f*.
+- Line 6 group 2, `1606/1608`. The frozen digit readings diverge. The alternate 1608 would give the attested
+  *armeen* sequence. Retain the disputed figure and mark *[ar]meen* in the reading.
+- Line 9 group 10, `1437/1457`. The third glyph matches the 3 of 1632 on the same line. The coordinating
+  crop check and the first blind pass favor 1437. Preserve the second reader’s original 1457.
+- The two clear phrases and the supralinear marks are compared in the addendum. Both readers retain 1628,
+  and the suggested repair *[em]elan* remains marked.
+
+Credit for the existing key and prior survey remains with WAINUT, and the Swedish gloss values and corrections
+with Prabal Gupta and Daniel Bourdeau. Andrew Beling directed the new work. GPT-6.2 Sol (high) transcribed and
+prepared the new reading, and GPT-6.3 Astra (high) coordinated and checked the disputed digits. The earlier
+holdings, readings and aggregate counts apply with their original scope.

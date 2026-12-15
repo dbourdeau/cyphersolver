@@ -1,0 +1,213 @@
+{
+ "schema_version": 1,
+ "target": "wessel1771",
+ "title": "Teodor Wessel, cipher letter of 24 March 1771 (6 articles, Bar Confederation; AP Łódź 39/592/0/1.4/142): dotted pigpen substitution, key learned from the glossed reply of 10 April, read in part",
+ "documents": [
+  {
+   "id": "apl-bartoszewicz-142-24mar1771",
+   "read": "read in part",
+   "shelfmark": "Archiwum Państwowe w Łodzi, Archiwum rodziny Bartoszewiczów, Teki Wessla, 39/592/0/1.4/142, scans 26-29 (left column); catalogue 4981",
+   "date": "24 March 1771",
+   "year": 1771,
+   "country": "Poland (Bar Confederation)",
+   "route": "probably Teodor Wessel -> an unidentified correspondent",
+   "language": "Polish",
+   "pages": 4,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "The reply of 10 April 1771 on the right half of the same scans (6 'Ad' sections) has the clear Polish written line by line next to its own cipher lines; the same pigpen key is used. This is a clear text of another letter, not of the 24 March letter itself.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 1379,
+    "distinct": 31,
+    "unit": "symbols",
+    "measured": false,
+    "file": "transcriptions/consensus_decrypt.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Scans of the Archiwum Państwowe w Łodzi (szukajwarchiwach.gov.pl), not reproduced",
+    "image_quality": "fair",
+    "notes": "Two independent passes (Claude Opus 5.5) on each half of the left column, agreement about 94 % of the lines at letter level, then a third targeted pass (Claude Sonnet 5.5) on the 84 diverging places and on the signs r, D**, U**, and an arbitration (majority, else third pass if 'high' confidence, else first pass). Dot counts (0, 1, 2) are the main source of error. Not checked by a person."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "homophonic"
+  ],
+  "summary": "Pigpen (Freemason-type) substitution with 13 shapes and 0, 1 or 2 dots, one sign per letter; some letters have two signs (c = 7*, l = 7**; i = O**, j = O**; s = U*, ś = U*; z = D, ż = D), no diacritics, no nulls seen.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 31,
+  "diacritics": {
+   "used": true,
+   "note": "0, 1 or 2 dots inside the pigpen shape select the letter"
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept",
+  "sibling_key": "Same file (39/592/0/1.4/138) holds Lasocki's numerical systems A and B (target lasocki1771); this is a different, pigpen system."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The right half of each scan carries the clear reply of 10 April; no decipherment of the 24 March column was found in the checked catalogue (4981) and targets of dbourdeau/cyphersolver on 9 Dec 2026. Konopczyński and Pułaski (Teki Teodora Wessla) not consulted for this text.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "crib"
+  ],
+  "attack": "crib",
+  "human_role": "Brice Dudout chose the series, fixed the rules (pre-registration with RFC 3161 token, strict word count) and ordered the corrections. AI agents transcribed, built the key, decoded and read. No person has checked any of it.",
+  "tools": [
+   "python scripts (build_key.py, decode.py, arbitre.py)"
+  ],
+  "models": [
+   "Claude Opus 5.5 (Anthropic): transcription passes on the cipher column, reading",
+   "Claude Sonnet 5.5 (Anthropic): crib-pair transcription of the right column, third targeted pass, coordination"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-09",
+  "last_date": "2026-12-09"
+ },
+ "solution": [
+  {
+   "date": "2026-12-09",
+   "kind": "access",
+   "what": "19 scans of catalogue ids 4937-4939, 4980, 4981 downloaded from photos.szukajwarchiwach.gov.pl (1 request every 8 s). Images kept private; none in this PR.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "statistics",
+   "what": "Looked at the cipher: Pigpen shapes (13 shapes, dots 0-2). The clear Polish of the reply of 10 April sits next to its sign lines with matching word lengths.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "transcription",
+   "what": "First transcription round with one dot only per sign: the crib votes gave one sign for several letters (a and i both O*), so the round was rejected. Second round with 0/1/2 dots (spec SPEC-GLYPHES.md).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "key matching"
+   ],
+   "what": "Key learned by majority vote over word-by-word pairs (same number of signs and letters) from the glossed right column of s26-s29 (crib-pairs/). 24 signs, build_key.py.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Pre-registration (key, transcriptions, rule) with DigiCert RFC 3161 tokens before the reading. The reading was done on the cipher column (24 March) which was not used to build the key. No formal measure S was run: no Polish lexicon offline, no 200 permuted keys. Candid: 20 lines of the first decoding were seen before the freeze.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "transcription",
+   "what": "Two independent passes on the 24 March column, third targeted pass on diverging tokens and on r, D**, U**, arbitration (arbitre.py): 84 diverging places, 77 settled by two of three, 7 kept from pass 1.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "reading",
+   "what": "Reading by an independent model reader on the arbitrated decoding, strict rule: 252 words, 173 certain (68.7 %), 68 probable, 10 restored, 1 unresolved. Three signs added to the key (bare r = p, D** = f, U** = h) after the first reading.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The clear Polish of the reply of 10 April, written beside its cipher lines on the same scans, gave the key; the letter of 24 March, not used for the key, reads as Polish with 68.7 % of words certain.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.687,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "Strict count in reading.md: 173 certain of 252 words (probable, restored and unresolved words are holes); 95.6 % when probable words are counted.",
+  "first_break": false,
+  "verification": [],
+  "validation": {
+   "date": "2026-12-09",
+   "verdict": "not applicable",
+   "notes": "No formal pre-registered measure was run (no Polish lexicon, no permuted-key controls); the key comes from the clear text beside the cipher and was not fitted on the 24 March column. See NOTES.md."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "Key learned from the glossed reply of 10 April, three-pass transcription, decoding and reading of the 24 March letter, with Claude Opus 5.5 and Sonnet 5.5 agents; not checked by a person. Scans: Archiwum Państwowe w Łodzi, not reproduced.",
+    "date": "2026-12-09",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1643"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "68 probable words (one lost or extra dot, or a mirrored C/D sign): under the 95 % bar",
+    "blocker": "not-attempted",
+    "detail": "the scans are public (szukajwarchiwach.gov.pl): a blind human check of the dot counts on the doubtful signs"
+   },
+   {
+    "item": "10 restored words (an illegible sign each) and 1 unresolved word (article 6)",
+    "blocker": "not-attempted",
+    "detail": "check the signs on the full-resolution scans; the referent of the unresolved word is not identified"
+   },
+   {
+    "item": "The reply of 10 April (right column) and the French letter on scans 35-37 are not read here",
+    "blocker": "not-attempted",
+    "detail": "same key; the reply carries its own clear text"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "apl-bartoszewicz-142-24mar1771",
+    "label": "24 March 1771, six articles (scans 26-29, left column)",
+    "transcription": "transcriptions/consensus_decrypt.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "pl",
+    "state": "read in part",
+    "read_share": 0.687,
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.5 (model reader, not independent of the decoding session)",
+     "date": "2026-12-09",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "Coherent but normalised (word division, spelling, diacritics restored)."
+    },
+    "summary": "Instructions from the Bar Confederation circle: insist at the Senate against the old opinion, console Dzierzanowski and have him write to Pulaski and Walewski, gather well-meaning people at Presov with the Ordynat and the voivode's wife of Belz, and keep away from projects and decoys. The reply of 10 April confirms articles 1, 4, 5 and 6.",
+    "note": "Words marked {probable} need a corrected sign; [restored] and unresolved are holes."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image or crop in the repository. Piasecki letters of the same file (catalogue 4937-4939, 4980) are not pigpen: syllable transposition, not treated."
+ }
+}

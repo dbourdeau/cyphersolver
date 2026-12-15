@@ -203,37 +203,6 @@
     "image_quality": "fair",
     "notes": "Two blind shape passes by separate Claude sub-agents, arbitrated on the image by a third (shape only, no values, no clear text); PARES images about 1000 px wide. Since 15 Nov 2026 the transcription is ARB8e: the shape pairs 7/y and 8/ȣ separated on the images, groupings and splits decided by Brice Dudout on shape sheets 312b-312e (each with controls from the 1547 clear copy, passed), and blind re-labels of the split classes by sub-agents (shape only); each state frozen by SHA-256 before decoding."
    }
-  },
-  {
-   "id": "1380_7-8",
-   "read": "not read",
-   "shelfmark": "AGS, Estado, legajo 1380, ff. 7-8 (PARES 3563861)",
-   "date": "1548-08-20",
-   "year": 1548,
-   "country": "Italy",
-   "route": "Gómez Suárez de Figueroa, Genoa -> the Duke of Alba",
-   "places": {
-    "from": "Genoa",
-    "to": "unknown"
-   },
-   "language": "Spanish",
-   "cleartext_in_document": "separate passages",
-   "plaintext": {
-    "location": [],
-    "source": "none beside the cipher; the letter has a clear opening, closing and address",
-    "partial": false
-   },
-   "length": {
-    "tokens": 2037,
-    "distinct": "unknown",
-    "unit": "symbols",
-    "measured": false
-   },
-   "transcription": {
-    "by": "llm from images",
-    "image_quality": "fair",
-    "notes": "Five images transcribed sign by sign by AI readers and collated by the contributor (Craig Vander Galien, issue #1386): 2,037 cipher signs, 17 nomenclator items, 8 nulls in cvg_1548/tokens_final.tsv; not compared with the images here (PARES not reachable)."
-   }
   }
  ],
  "system": {
@@ -358,27 +327,9 @@
    "result": "partial"
   },
   {
-   "date": "2026-12-05",
-   "kind": "transcription",
-   "what": "Contributor's collated sign ledger of AGS Estado 1380, ff. 7-8 (Figueroa to Alba, 20 Aug 1548; five images, 2,037 cipher signs) with the Imperial-cipher key and its Spanish adaptations, a Spanish reading text and an English translation; nine positions carry uncertainty marks (issue #1386, Zenodo 10.5281/zenodo.24907480).",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "kind": "verification",
-   "what": "Maintainer replay (replay/replay_1548.py): his frozen key with the 1548 overlay applied to his ledger gives the printed reading in 100 of 109 lines exactly, length-weighted ratio 0.996; four signs have no value (three physical gaps, one unattested codeword). Against this folder's K4.tsv his key shares 23 labels, 19 with the same value (the label vocabularies differ). Ledger not compared with the images.",
-   "technique": [
-    "key matching"
-   ],
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-07",
-   "kind": "verification",
-   "what": "Contributor's recount of the 1548 Figueroa-to-Alba letter (issue #1386, 7 Dec 2026): 852 cipher words, 822 sure, 1 probable, 27 restored, 2 unresolved, 96.48% sure by his count. Recorded as his figure; not recomputed here, PARES images not reachable; class of the 20-record target unchanged.",
-   "technique": [
-    "key matching"
-   ],
+   "what": "Round 26 (issue #1386): the 1548 letter to Alba (AGS Estado 1380, ff. 7-8; Craig Vander Galien's edition) moved with its files and three steps to targets/eraso1552/ (folder figueroa1548/), because it is in the same Imperial cipher of 1544-1554 with the same frozen key as the Eraso memorandum (one key, one entry). It stays an item of catalogue entry 744.",
    "result": "worked"
   }
  ],
@@ -502,17 +453,6 @@
     "language": "es",
     "summary": "Loss of Bonifacio; French plans to arm up to 40 galleys and call the Algiers galleys; galleys of Naples and Sicily sent for after a report of the viceroy [...] de Vega; a ceremony in the cathedral to give the Prince a standard (the saint's name is a hole); money taken a cambio.",
     "note": "Strict reading count on the ARB8e transcription (sure / probable / supplied / unread words, Daniel's 95% rule; holes counted by words, 703 unread words sized from the decode, recount of 15 Nov 2026): 42% (1,248 of 2,949 words) sure only, 74% with probable words; docs/_check_reading.py clean share 0.346 (15 Nov 2026). Most read words depend on shape confusions of this hand, on post-validation conjectures for unlabelled signs or on the candidate shape-split labels of validation/img04/K5.tsv (NOTES.md)."
-   },
-   {
-    "doc": "1380_7-8",
-    "label": "Figueroa to Alba, Genoa, 20 Aug 1548 (cvg_1548)",
-    "transcription": "cvg_1548/tokens_final.tsv",
-    "decryption": "cvg_1548/plaintext_final.txt",
-    "reading": "cvg_1548/spanish.md",
-    "state": "decoded, not read",
-    "language": "es",
-    "summary": "Figueroa weighs Andrea Doria's part in securing Genoa before Prince Philip arrives and the troops available for the guard.",
-    "note": "The contributor's reading with nine marked uncertain positions; no word counted by the 19 Nov rule; the ledger is not compared with the images."
    }
   ]
  }

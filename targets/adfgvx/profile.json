@@ -197,7 +197,8 @@
    "what": "Consistency pass (cl): the closed item (p. 217) was still a bullet in NOTES Remaining gaps, which the checker reads as an open gap without a blocker; restated below the list as Closed. outcome.gaps unchanged (it already lists only the open pieces).",
    "result": "worked",
    "technique": ["statistical test"]
-  }
+  },
+  {"date": "2026-12-09", "kind": "verification", "technique": ["key matching", "language-model scoring"], "what": "Issue #1544 (Craig Vander Galien): keys.json squares 8, 9 and 10 had their runs of unrecovered cells expanded one cell off (en dash = 2 cells, em dash = 3 in Lasry's list); corrected. The corrected length-20 square decrypts Childs p. 187 item C (BITTE X SOFORT X ... ARMEE X MAKENSEN X EINWA?DFREI), the old one did not. CHI square: VD (J) and VF (X, X was also GD) attested only in the filler after NACHCHEF, now open (22 of 36 cells). blocks.py search re-run with the four corrected squares on all messages: only the CHI pair reads; no open message fits.", "result": "worked"}
  ],
  "outcome": {
   "method": "read with known key",
@@ -223,6 +224,7 @@
   ],
   "notes": "Nothing read here that the 2017 readers had not read; the thread consolidated and the sixteenth key rebuilt. Ten messages remain open, needing the Childs originals or an unlisted key. Split into outcome.parts per period key on 14 Oct 2026 (one key per entry, parts because the messages form one filed set): 9 solved, 3 partial, 10 open. 22 Oct 2026, reading audit: the readings table split into two entries, the nine messages that read (state read) and the thirteen partial or open ones (decoded, not read); class already solved -> read in part, fraction_read 0.49 by letters. 23 Oct 2026 (b24): p. 217 read from the decipherment reported in Sept 2026 ('prinz', keyword TRUPPENVERSCHIEBUNG), verified here as known plaintext (85 pairs, one-to-one); VGADA's 2017 reading checked letter by letter (20 of Baertl's letters against the cells): stays partial.",
   "credits": [
+   {"who": "vandergalien", "role": "key corrected", "date": "2026-12-09", "source": "https://github.com/dbourdeau/cyphersolver/issues/1544", "note": "found that keys.json squares 8, 9 and 10 were expanded one cell off and that the CHI square's VD and VF rest only on filler; corrected"},
    {
     "who": "lasry",
     "role": "key or decipherment used",
@@ -296,7 +298,7 @@
     "records": "Childs p. 187 (FFVXV; p. 191) and the unnumbered AFAFF continuation",
     "method": "read with known key",
     "extent": "complete",
-    "basis": "2 solved. Key recovered by Lasry in the 2017 thread (comment 50) from the two-part message jointly, not on the published list; its square rebuilt here from his plaintext (24 of 36 cells); both parts re-derived blind by blocks.py."
+    "basis": "2 solved. Key recovered by Lasry in the 2017 thread (comment 50) from the two-part message jointly, not on the published list; its square rebuilt here from his plaintext (22 of 36 cells after the 9 Dec 2026 correction); both parts re-derived blind by blocks.py."
    },
    {
     "label": "key of 22-24 Nov 1918",

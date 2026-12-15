@@ -1,0 +1,290 @@
+{
+ "schema_version": 1,
+ "target": "silva1759",
+ "title": "Manuel da Silva SJ to Pedro Barredo SJ, coded letter of orders, certified copy, Tellicherry 1759 (BNP PBA. 614, ff. 33r-34v)",
+ "documents": [
+  {
+   "id": "PBA614_f33r-34v",
+   "shelfmark": "Biblioteca Nacional de Portugal, PBA. 614 (Pombalina, Cartas diversas), ff. [33r-34v], BND scans pba-614_0067 to 0070",
+   "date": "1759",
+   "year": 1759,
+   "country": "Portugal",
+   "route": "Manuel da Silva SJ -> Pedro Barredo SJ (copy certified at Tellicherry, 2 Dec 1759)",
+   "language": "Portuguese and Latin",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None found",
+    "partial": false
+   },
+   "length": {
+    "tokens": 852,
+    "distinct": 411,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription_v1.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BND native master scans pba-614_0067.jpg to pba-614_0070.jpg (frames.tsv)",
+    "image_quality": "good",
+    "notes": "Complete diplomatic transcription of all four pages (ff. 33r-34v, all 7 cipher sections and clear framing text) in transcription_v1.txt and diplomatic_rows.tsv via two isolated zero-context passes (Pass A forward, Pass B reverse) reconciled on 6x crops; contributor checked BND scans pba-614_0063..0073 directly (outcome.human_check); no independent second reader yet."
+   },
+   "read": "not read"
+  }
+ ],
+ "system": {
+  "types": [
+   "undetermined"
+  ],
+  "summary": "Per line: a margin letter, a graphic prefix, numerals (including zero runs), short syllables or digit-split Latin words, and a right-hand Latin catchword, across seven sections (Maim, Maim Reverso, Goa, Lx.a, Franca, Hispanha, Inglaterra) with Prova blocks; the clear text cites the margin letters as references ('Letra D (vide Maim)'), and Maim Reverso repeats Maim clauses without their catchwords. System open: a code or nomenclator is the main hypothesis. Substitution tests are underdetermined: cardinality-matched synthetic controls (homophonic K=89/61, 9-symbol) recover 0/20 (PR #1611, re-run).",
+  "symbol_kind": "digits and letters",
+  "key_order": "unknown",
+  "word_division": "unknown",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": true,
+   "note": "Overbars, tildes (u_tilde), superscript o (8.o), and graphic prefixes (/, //, ), (, integral, infinity loop) appear across the 29 main lines."
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": "unknown"
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found: DECODE (known.py), Cryptiana, Lasry and web search (catalogue vetting, 5 Nov 2026); Monita Secreta (#59382), Marino (2023), and Jesuit-catalogue searches (issue #1493 and 8 Dec 2026 follow-up)",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "tools": [
+   "BND (Biblioteca Nacional Digital)",
+   "order-4 character LM simulated annealer (pt-modern, la-letters) with matched synthetic positive controls",
+   "Giuseppe Marino (2023) Hispania 83(274) e036 (Bernardo de Angelis RAH key)"
+  ],
+  "sessions": 4,
+  "first_date": "2026-12-08",
+  "last_date": "2026-12-09",
+  "human_role": "impossiblebearclaw ran the tests, transcribed ff. 33r-34v with an LLM from the images, checked BND scans pba-614_0063..0073 (including removal slip 0065-0066 and ff. 33r-34v doubts), and reported the results (issue #1493, PRs #1515, #1611, and post-#1623 follow-up); the project filed and reviewed the reports, re-ran the PR #1611 control script (figures reproduce), and has not checked the transcription against the scans.",
+  "models": [
+   "Google Gemini"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-08",
+   "kind": "transcription",
+   "what": "Contributor transcribed the clear framing text and four sections (Maim, Maim Reverso, Goa, Lx.a) as a training slice, holding back Franca, Hispanha and Inglaterra (issue #1493); the transcription is not filed.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Substitution / homophonic / polyalphabetic annealing on the 84 non-zero digits of 20 training lines with order-4 Portuguese and Latin letter models: Portuguese -2.571 vs shuffled best -2.511 (z +0.78), Latin -1.132 vs -1.037 (z +0.60). Shuffled-ciphertext controls only, no matched synthetic control.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "hypothesis",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "Acrostics and marginal capitals (EDHIXFGAC, IPMONB, NMSBPOI, S8R8E, NVRAFDVR) in both directions and under 26 Caesar shifts; digit infixes in Latin cover words tested for offset, syllable and word-length rules: nothing.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "hypothesis",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "'Prova' blocks tested by casting out nines and subset sums of line totals (Maim 133 vs Maim Reverso 126; Goa 132 vs Prova 83; no subset of Goa line sums gives 734 or 724): no match.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "literature search",
+   "what": "Monita Secreta (Project Gutenberg #59382) searched as a possible book key: Latin phrases and 14 of 19 catchwords absent. Contributor also raised authenticity questions (Goa arrests of Sept 1759 before the Dec 1759 certificate; 'Provincia da India'; names not in Jesuit catalogues searched; Pombaline clear words).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Project review of issue #1493: filed as attempted, open. Not closed: no matched control (shuffled ciphertext only, 84 digits), three sections untested, no transcription filed, code hypothesis and the catalogue's key candidates (BNP COD. 10566//3, de Angelis key at the RAH) untried. Authenticity points not verified and not decisive (a letter found inside another could predate the arrests). BND scans not re-opened (host blocked from this session).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "transcription",
+   "what": "Full diplomatic transcription of all four pages (ff. 33r-34v, all 7 cipher sections and clear framing text) via two isolated zero-context passes (Pass A forward, Pass B reverse) on 4x crops reconciled on 6x crops (transcription_v1.txt, diplomatic_rows.tsv, frames.tsv).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "hypothesis",
+   "technique": [
+    "repeat/pattern analysis",
+    "key-structure hypothesis"
+   ],
+   "what": "Tested catchwords-as-plaintext across all 29 main lines (0 exact repeated catchwords, only one repeated multi-digit group '53'; r=-0.0535 digit_count vs catchword_len, r=-0.0295 digit_sum vs a1z26, 4/29 mod-9 matches vs 3.2 random): no deterministic row-to-catchword rule.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "literature search",
+   "what": "Compared Bernardo de Angelis's 1601 Cifra nova Indiae Orientalis (RAH Madrid, via Marino 2023: 4-to-6-row 41..62 polyalphabetic grid + semantic cover dictionary + Prova sample) and checked BNP COD. 10566//3 (Faro 1759 Cifra de Nomes antigos: confirmed in Horizon catalogue, not digitised on BND): de Angelis does not match; COD. 10566//3 requires physical access.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "control",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Matched synthetic positive controls (20 Portuguese + 20 Latin passages at N_train=84, N_full=143, N_tokens=207, K_obs=61) vs real streams and 20 shuffled controls: standard 1-to-1 monoalphabetic Portuguese substitution recovers 64.4% mean (max 100%) at N=143 and 60.1% (max 100%) at N=207 (ruled out with proven power; real z=+1.83/+2.15); 9-symbol compressed (12.4-14.6%) and 61-type homophonic (12.9% PT, 7.7% LA) remain underdetermined.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Project review of PR #1515 (round 24): contributor's commit had dropped the five round-23 solution steps and the round-23 review from NOTES; restored. Transcription filed (852 tokens, 411 distinct, measured) but not checked against the images here (BND host refused by this session's proxy). The stream counts N_tokens = 207 / K_obs = 61 do not follow from diplomatic_rows.tsv as filed (a plain split of the digit and cover-word fields of the 29 main lines gives 149 tokens, 89 types; the 143 non-zero digits do reproduce), so distinct_symbols is reset to unknown. The synthetic-control figures are reported, not reproducible: no solver, corpus or control script was filed. Mean recovery of 60-64% at N = 143/207 means a third or more of matched controls fail, so a failed run on the real stream lowers, but does not rule out, a 1-to-1 Portuguese substitution; and the layout (margin letters cited in the clear text as 'Letra D (vide Maim)', catchwords, Prova blocks) points to a code, where a substitution test says little. System fields set by the contributor without evidence (homophones, nomenclator, nulls, word division) reset to unknown. Outcome unchanged: not solved, attempt open; siblings in PBA. 614 still unopened.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "control",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Filed deterministic tokenization (token_streams.tsv) and portable reproduce_controls.py (full corpus alphabet including j/y, zero hardcoded paths) deriving plain_149 (149/89 = 1.67 tok/type), decomposed_207 (207/61 = 3.39 tok/type), and non-zero digits (143 full, 84 train). Seeded 20 PT + 20 LA matched controls (>=80% pass rate): plain_149 PT 1-to-1 8/20 (mean 0.571, median 0.584, real z=-1.55), decomposed_207 PT 1-to-1 9/20 (mean 0.657, median 0.732, real z=+0.74) and LA 1-to-1 13/20 (mean 0.725, median 0.988, real z=+1.04), nz_digits_143 PT 5/20 (mean 0.489) and LA 8/20 (mean 0.500); K=89/61 homophonic and 9-symbol compressed 0/20 (underdetermined); K=89/61 also exceed 1-to-1 letter cardinality by pigeonhole principle.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "access",
+   "what": "Swept BNP PBA. 614 (bib 2069015 CONTEM across all 443 folios + neighboring BND scans), BNP Horizon Pombalina + cifra (RESMAN), and Catalogue #2267 (BNP COD. 2356, Goa Vedor da Fazenda 1745-49, not digitised): PBA. 614 ff. 33r-34v is the sole PBA. cipher record; scan pba-614_0065 immediately before f. 33r is a removal slip reading 'Foi retirado um documento / fl. 31-32'.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference",
+    "repeat/pattern analysis"
+   ],
+   "what": "Settled F03 (continuous 876341502 with internal 0/inf loop extracted into zero_blocks), M06 (graphic J prefix and + separator), and MR03 (001 in block row) on 12x crops; documented full Maim (M01-M09) <-> Maim Reverso (MR01-MR07) interleaved clause serialization (MR01=M01+M03+M05, MR02=M02[Letra D]+M04, MR03=M06+M09, MR04=M08, MR05-07=margin index) and mapped clear-text Letra D/I B/E references to M02, G01/G06, and L05 (6/6 Vide Literam pointers external).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Project review of PR #1611 (round 30). Re-ran reproduce_controls.py --full (39 s): every figure in the PR reproduces exactly (e.g. plain_149 PT 1-to-1 8/20, mean 0.571; decomposed_207 LA 1-to-1 13/20, mean 0.725; homophonic K=89/61 and 9-symbol 0/20); token_streams.tsv reproduces from diplomatic_rows.tsv (149/89, 207/61, 143/9, 84/9). Reading of the controls corrected: the 1-to-1 controls encipher 149/207/143-letter passages with 18-22 cipher types, while the real streams have 89, 61 and 9 types, so they are matched in length only; a 1-to-1 letter substitution of these streams is excluded by cardinality (89 and 61 types are too many, 9 too few), and the 1-to-1 pass rates carry no weight on this document. The cardinality-matched controls (homophonic K=89/61, 9-symbol) recover 0/20: substitution tests on this stream remain underdetermined, no negative result. The bijective search starts from the top-K corpus letters and can never assign a letter outside them (small bias in favour of the controls). Fixes: reproduce_controls.py no longer writes to the repository's data/ folder by default; verify_2261.py no longer freezes NOTES.md and profile.json (maintainer-edited records), keeping the append-only check on solution[:11]. Not checked here (BND host refused by this session's proxy): the 12x crops, the 443-folio CONTEM sweep and the removal slip; frames.tsv labels pba-614_0066 'f. 32v (boundary)' (766x443 px), which does not fit 'ff. 31-32 removed' with the slip on 0065. The Maim / Maim Reverso alignment and the clause references (D -> M02, I B -> G01/G06, E -> L05) check out against diplomatic_rows.tsv; two of the six 'Vide Literam' notes point to symbols that do occur on these pages ('inf in 8': margin 8 of L02/L04; 'O in G e tandem L': margins G of M07 and L of H01), so 'all 6/6 external' is not supported. In the alignment, M06 '+' stands where MR03 has '001', so '+' may be a cipher sign rather than a separator. Outcome unchanged: not solved, attempt open.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "access",
+   "what": "Verified BND scans pba-614_0063..0073 directly (human_check): confirmed 0065 (765x437) and 0066 (766x443) are recto ('Foi retirado um documento / fl. 31-32') and blank verso of the same blue-ruled removal slip (relabelled in frames.tsv), 0063-0064 are f. 30r-30v (French manifesto, 1783), 0071-0072 are f. 35r-35v (Fr. Giacinto di S.ta Teresa, Surat, 28 Jan 1760), and 0073 is f. 36r (Gov. Louet at Mahe = 'a Maij ce 27. juin 1760' to Viceroy Conde da Ega, identifying 'S.r Lute Gor de Maim' in Velloso's certificate).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "hypothesis",
+   "technique": [
+    "repeat/pattern analysis",
+    "key-structure hypothesis"
+   ],
+   "what": "Tested Maim (M01-M09 excl. M07) <-> Maim Reverso (MR01-MR04) symbol-by-symbol transformation (27 == 27 non-zero digit count parity when MR03 '001' is counted: 22 head + 5 tail '2-22-52' = 27 vs 27 baseline / 28 if M04='751', sum 120 vs 121, multiset differs by {1,4} vs {2,2}; M04 visual check confirms horizontal top bar '751' and t-l ligature 'dant lus'; M06 '+' <-> MR03 '001'; MR04 opens with 'Z' = margin of M04) and tested all 4 internal Vide Literam / Prova pointers (F03 'inf in 8 / 142' vs L02/L04/Franca, L05 'B. in Lowas' vs G06/I01/Lx.a, H04 'Prova in O' vs G04/Hispanha/1757, I02 'O in G e tandem L / Dem 3' vs G04/M07/H01/Inglaterra): no deterministic arithmetic or positional rule.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "control",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Updated reproduce_controls.py anneal_sub(bijective=True) to swap across the full corpus alphabet (removing top-K bias) while keeping stdout-by-default. Re-ran 20 PT + 20 LA controls: cardinality-matched homophonic (K=89/61) and 9-symbol compressed recover 0/20 (underdetermined); length-only 1-to-1 pass rates drop as expected (plain_149 PT 5/20 mean 0.460, LA 5/20 mean 0.431; decomposed_207 PT 9/20 mean 0.613, LA 9/20 mean 0.566; nz_digits_143 PT 4/20 mean 0.485, LA 6/20 mean 0.405).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Project review of PR #1637 (round 32). verify_2261.py and reproduce_controls.py --verify pass; reproduce_controls.py --full (30 s) reproduces every figure of the follow-up (plain_149 PT 1-to-1 5/20 mean 0.460, decomposed_207 LA 9/20 mean 0.566, homophonic K=89/61 and 9-symbol 0/20). The full-alphabet bijective swap is correct and lowers the length-only 1-to-1 rates slightly; cardinality-matched controls stay 0/20, substitution tests underdetermined. Removal-slip foliation (0065/0066 recto and blank verso, ff. 31-32) accepted as the contributor's report; Louet of Mahé as 'S.r Lute Gor de Maim' recorded as the contributor's identification; neither seen here (BND refused by the proxy). The 27 == 27 parity rests on choices made after looking (M07 omitted, 001's 1 counted, /51 not 751) and is not evidence of a rule; the Vide Literam / Prova mod-9 tests have no control and many candidate rows. Outcome unchanged: not solved, attempt open.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "none",
+  "method": "not solved",
+  "method_basis": "No key, crib or decipherment. Full four-page transcription filed; catchword-as-plaintext, de Angelis comparison (via Marino 2023), acrostic, Prova arithmetic, Monita Secreta and substitution tests gave nothing; the substitution controls (reproduce_controls.py, re-run) are underdetermined at matched cardinality, so they give no negative result. External codebook and BNP COD. 10566//3 open.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0,
+  "gaps": [
+   {
+    "item": "External codebook or nomenclator key for the 29 indexed clauses (ff. 33r-34v); ff. 31-32 immediately preceding f. 33r were physically removed from PBA. 614 (removal slip on pba-614_0065-0066)",
+    "blocker": "no-key-material"
+   },
+   {
+    "item": "BNP COD. 10566//3 (Faro college 1759 Cifra de Nomes antigos) and Catalogue #2267 (BNP COD. 2356, Goa Vedor da Fazenda 1745-49), not digitised on BND",
+    "blocker": "needs-physical-access"
+   },
+   {
+    "item": "Independent second-reader check of transcription_v1.txt / diplomatic_rows.tsv against the BND scans",
+    "blocker": "not-attempted",
+    "detail": "Contributor checked pba-614_0063..0073 (human_check), but BND image host is refused by the review session's proxy"
+   }
+  ],
+  "credits": [
+   {
+    "who": "impossiblebearclaw",
+    "role": "solution",
+    "note": "Attempt, not solved: full four-page diplomatic transcription, 7-section code-route and de Angelis/COD. 10566//3 checks, and matched synthetic positive controls on catalogue 2261 (issue #1493 and follow-up)",
+    "date": "2026-12-08",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1493"
+   },
+   {
+    "who": "impossiblebearclaw",
+    "role": "transcription",
+    "note": "Full diplomatic transcription of ff. 33r-34v (transcription_v1.txt, diplomatic_rows.tsv) via isolated dual-pass 4x/6x workflow",
+    "date": "2026-12-08"
+   }
+  ],
+  "provenance": "contributed",
+  "verification": [
+   "none"
+  ],
+  "human_check": {
+   "by": "impossiblebearclaw",
+   "date": "2026-12-09",
+   "passage": "BND scans pba-614_0063 to 0073 (ff. 30r-36r, including removal slip 0065-0066 and ff. 33r-34v)",
+   "result": "confirmed",
+   "note": "Directly inspected BND scans pba-614_0063..0073: confirmed 0065-0066 are recto/blank verso of the blue-ruled removal slip for ff. 31-32, 0063-0064 are f. 30r-30v, 0071-0072 are f. 35r-35v (Surat, 28 Jan 1760), 0073 is f. 36r (Gov. Louet at Mahe, 27 Jun 1760), and verified ff. 33r-34v doubts (M04 751/dant lus ligature, M06 +, MR04 Z, F03 876341502). Contributor's report (PR #1637); whether the inspection was made without AI help is not stated, and the frames were not seen in the round-32 review (BND host refused by the review session's proxy). Not a second reader of the transcription."
+  }
+ }
+}

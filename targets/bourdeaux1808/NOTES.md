@@ -87,6 +87,10 @@ Output: `score=0.8889 mots_decodes=72 groupes=383 mots_clair=282 ctrl_max=0.3934
   decode only; may be one mark misread; to check on the image
 - Other doubts of the passes: `dudout/inv319-fr/transcriptions/A-TRANCHER-319.txt` and the arbitration files.
 
+## Prior art and credit
+
+Checked in the maintainer review of 8 Dec 2026 (issue #1516): inv. 319 is not in catalogue.json, research/leads.json, any other target, the local DECODE list (`research/nationaal_archief/decode_dutch.json`: the 2.01.08 records are R1943, inv. 325, and R1944-R1946, inv. 257) or Cryptoole (inv. 257 and 318 only). Brice Dudout is therefore credited `new cipher` for bringing the volume in (CONTRIBUTING "How credit is recorded", #969); not `new cipher with solution`, since no document is read.
+
 ## Remaining gaps
 
 - MED and LOW codes not validated: blocker `no-key-material` (more pairs from inv. 319 would test them).

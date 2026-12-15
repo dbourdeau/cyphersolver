@@ -1,0 +1,14 @@
+# How the transcription was made and checked
+
+All readers were AI sessions (Claude) given only crops of the cipher lines of one page, with no key, no decode and no other file. They were told to leave out the decipherment written between the lines, but it is on the crops, so they were not blind to the German; the freeze shows only that no digit was changed afterwards.
+
+1. Before any reading it was written down that image 209 right (the despatch to the King) is the counted text and image 206 right (the despatch of the same day to the Chancellor, with the same passage) a witness: it could show that a doubtful group on 209 was a reader's misreading, and could not repair a group the ink of 209 has wrong.
+2. Readers A and B each transcribed the 7 cipher lines of image 209 (138 groups). Their first readings agree at all 138, so no third pass was made. Seven groups carry a second reading one of them thought possible. Files: `work/blind/A.txt`, `B.txt`.
+3. Two other readers, who never saw image 209, did the same for image 206: `work/witness-206/blind/A.txt`, `B.txt`. Their first readings also agree at all 138 groups, and give the same 138 groups in the same order as the readers of image 209 (`python3 work/witness-206/compare.py`). No slash alternative falls on the same group on both pages. One doubt is shared: all four readers note that 346 (*Wien*) is written close and could be 34 and 6; all four read 346.
+4. Rule, fixed before decoding: the first reading of a group is the one most readers gave first; every other reading either reader gave is kept after a slash (`work/blind/consensus.py`). That text was frozen: `work/transcription.txt`, SHA-256 `89c6cdaa3dac4ab7e88d7776da1e2a138d87dffeaeb10da94ff5dc7b87bc75e9`.
+5. The key was applied. No edit was needed (`work/edits.tsv` is empty): no reader's second reading is taken and no digit is changed.
+6. Two independent AI reviewers (Codex; Gemini 4 Neon through Antigravity) read the files against the images, read-only. Each first read 24 groups of image 209 from the image on its own (the first twelve of line 1, the last twelve of line 3, which hold the hole); all 24 agree with the frozen text for both. Both read 58 and 172 at the hole on both pages. Both recounted 45 of 46 and would mark no further hole. Their corrections to the write-up are applied: the hand between the lines has *enthaltenden*, not *aufhaltenden*; the shared doubt at 346; place and date from the close of the despatch (image 211).
+
+`python3 work/verify.py` (run from this folder) checks the hash, that the letters of `work/words.txt` are exactly the key output, and the word counts (`work/counts.json`).
+
+Independent transcription: Mike German's one-pass transcription (a model reading strips of the page) agrees at 132 of 138 groups on image 209 and 128 of 138 on image 206 (NOTES.md, Transcription doubts).

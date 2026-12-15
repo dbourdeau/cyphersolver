@@ -1,0 +1,197 @@
+{
+ "schema_version": 1,
+ "target": "chateauneuf1699",
+ "title": "Châteauneuf to Louis XIV, Adrianople, 15 March 1699 (CADN 166PO/A/6 f. 148v; catalogue 7127): the 38 groups whose period gloss ran ahead of the numbers",
+ "documents": [
+  {
+   "id": "7127",
+   "read": "read",
+   "shelfmark": "Centre des Archives diplomatiques de Nantes, 166PO/A/6 (Constantinople, Series A), dispatch of 15 March 1699, ff. 148r-149v, cipher lines 5-7 of f. 148v",
+   "date": "15 March 1699",
+   "year": 1699,
+   "country": "Ottoman Empire (Adrianople)",
+   "route": "Adrianople -> Louis XIV",
+   "places": {
+    "from": "Edirne",
+    "to": "Versailles"
+   },
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "The period decipherment written over f. 148v, displaced: the words for cipher lines 5-7 stand above lines 3-4 (contributor's description, issue #1743).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 38,
+    "unit": "code groups",
+    "measured": true,
+    "file": "groups_f148v.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Youngwoo Yoon with OpenAI ChatGPT (GPT-6), from the Archives diplomatiques viewer (issue #1743); line 5 agrees 9 of 10 groups with the catalogue vetting's independent reading; not checked against the scan here (host refused by this session's network proxy)",
+    "image_quality": "unknown"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator"
+  ],
+  "summary": "Numerical syllabary with word groups (letters, syllables and words in one number range); 53 and 54 both s. Read here only through the period gloss; not the 1691-94 code of chateauneuf1691.",
+  "symbol_kind": "digits",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "none",
+  "notes": "Values attested in the glossed text quoted in issue #1743: 2 a, 14 e, 50 r, 53 s, 54 s, 59 u, 86 me, 98 re, 104 ga, 195 le, 198 se, 202 de, 232 du, 256 ne, 290 moufty, 347 qui."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "the period decipherment written on f. 148v itself, displaced above cipher lines 3-4",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Youngwoo Yoon chose catalogue 7127, directed ChatGPT on the scans and posted the transcription, the alignment and the cross-checks on ff. 139r-v (issue #1743). The review checked the alignment for consistency; it could not open the scans.",
+  "tools": [
+   "image comparison and alignment (contributor)",
+   "consistency check of the aligned values (review)"
+  ],
+  "models": [
+   "OpenAI ChatGPT (GPT-6) (contributor)",
+   "claude-opus-5-5 (review)"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-10",
+  "last_date": "2026-12-10"
+ },
+ "solution": [
+  {
+   "date": "2026-12-10",
+   "kind": "transcription",
+   "what": "Contributor (issue #1743): cipher lines 4-7 of f. 148v transcribed (15 + 15 + 8 groups in lines 5-7); 95 against the catalogue's 96 in line 5; last group of line 5 cut at the binding.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Contributor: the gloss above lines 3-4 belongs to lines 5-7 (the decipherer ran ahead); aligned word by word to the groups.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "control",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Contributor: glossed runs on ff. 139r and 139v give 232 290 347 = du moufty qui and 202 = de, matching the alignment (made after viewing the target).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Review (round 34): the aligned values are consistent across every glossed run quoted (50 r, 53 s, 54 s, 86 me, 98 re, 198 se, 202 de, 232 du, 256 ne ...); 54 = s makes 'dessein[s]' unbracketed; line 5 agrees 9 of 10 groups with the catalogue vetting's independent transcription. Scans not opened (host refused).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "reading",
+   "what": "'mes instances et gagner le temps de mettre ses desseins à exécution à l'égard du moufty qui n'[aura rien à dire]': 17 of 18 cipher words read, 1 hole (the supplied 20[2]).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "partial",
+  "method": "read from existing decipherment",
+  "contribution": [
+   "none"
+  ],
+  "fraction_read": 0.944,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md: 18 cipher words in the 38 groups; 17 read; 1 hole (de, 20[2], cut at the binding); read under the short-text floor.",
+  "verification": [
+   "contemporary decipherment",
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "notes": "Status in progress: the transcription and the place of the gloss are the contributor's (AI-assisted) and were not compared with the scan here (host refused by this session's network proxy).",
+  "gaps": [
+   {
+    "item": "the transcription and the position of the gloss against the scan (f. 148v, ff. 139r-v)",
+    "blocker": "workable",
+    "detail": "archivesdiplomatiques.diplomatie.gouv.fr is refused by this session's network proxy"
+   },
+   {
+    "item": "20[2] at the end of line 5",
+    "blocker": "illegible",
+    "detail": "cut at the binding; counted as a hole"
+   },
+   {
+    "item": "the clear original in the Turquie political correspondence",
+    "blocker": "workable",
+    "detail": "not searched"
+   }
+  ],
+  "credits": [
+   {
+    "who": "yoon",
+    "role": "solution",
+    "date": "2026-12-10",
+    "note": "issue #1743: transcription and alignment of the displaced period gloss, with OpenAI ChatGPT (GPT-6)"
+   }
+  ],
+  "key_file": "alignment.tsv",
+  "texts": [
+   {
+    "doc": "7127",
+    "label": "CADN 166PO/A/6 f. 148v, cipher lines 5-7, 15 March 1699",
+    "transcription": [
+     "transcription_f148v.txt"
+    ],
+    "decryption": [
+     "decryption_f148v.txt"
+    ],
+    "summary": "Châteauneuf, writing of the meagre success of his representations, speaks of gaining time to carry out his (unnamed) plans concerning the mufti, who will have nothing to say against the decision.",
+    "language": "fr",
+    "reading": "reading.md",
+    "translation": "reading.md",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (round-34 maintainers' review agent)",
+     "date": "2026-12-10",
+     "note": "Read the aligned French with line 4 and the clear continuation: one coherent sentence. The reading is the period gloss as the contributor transcribes and places it; checked for consistency of the code values, not against the scan."
+    },
+    "read_share": 0.944,
+    "cipher_words": 18,
+    "holes": 1,
+    "floor_used": true,
+    "state": "read"
+   }
+  ]
+ }
+}

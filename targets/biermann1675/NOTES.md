@@ -1,6 +1,6 @@
 # Biermann copybook 1675 (Unsolved Catalogue no. 465)
 
-Status: in progress (every image-55 letter to Høeg and Meyercron read, eleven here and 26 by Brice Dudout in `dudout/`; Gioë in England: 12 January and five more letters read in part, Schröder 19 and 23 January read in part, and Reetz in Madrid, 24 June, read in part with its own key, see `minimumnz/`; the other Gioë, Schröder and Reetz letters and the letters without a key open)
+Status: in progress (write-up sweep, 9 Dec 2026: no write-up. The profile's fraction_read 0.996 is document A alone, 262 of 263 tokens of the 23 March letter to Meyercron. By document: 27 image-55 (K55) letters to Høeg and Meyercron read (their read_share is the decoder's token share, 0.976-1.000, not yet recounted by words); under the 95% bar: Gioë 12 Jan 44 of 49 words, the six minimumnz letters to Gioë and Schröder 0.796-0.940, Dudout's ten Gioë letters 451 of 515 and Schröder/Meyercrone 79 of 100, Reetz 24 June 203 of 237 (its own working key), Liliencron 2,474 of 3,017 (0.820, the contributor's ledger replayed; decoded, not read here); Gioë 9 March - 24 June and Schröder 30 Jan / 6 Feb not attempted; Lindenow, Gioë in Moscow, Lincker, Meyercron 2 Jan, Høeg and Lente 21 June keyless. The folder holds three keys (K55, the Reetz working key, the Liliencron key): before any write-up it has to be split by key (one key, one entry), the K55 letters being the candidate for a page.)
 
 Conrad Biermann's copybook of outgoing letters from the Danish German Chancery (Tyske Kancelli, Udenrigske
 Afdeling) to Danish envoys abroad, 1675: Rigsarkivet, TKUA Almindelig del, "Conrad Biermanns kopibog over
@@ -192,6 +192,21 @@ and re-run `replay/replay_liliencron.py` is the maintainer's call; nothing was f
 reached). State: read in part by his count (82.00% sure, no dispatch over 0.95 except 16 February under the short-text exception); no
 class change here because we hold neither the word list nor v1.1.0.
 
+**Round 26 (8 Dec 2026): v1.1.0 filed and the word count replayed.** The contributor published the v1.1.0 word ledger and a counter
+(`counts/` at commit a375377). Filed: the v1.1.0 `documents/` (alignments, witnesses, German and English texts, `coverage.tsv`,
+`inventory.tsv`; the 22 May apparatus still left out), `key/` (KEY.md and the new `after-freeze.tsv` of contextual proposals),
+`PRIOR_ART.md`, and `counts/word_ledger.tsv` with his README; the v1.0 files are replaced (git history keeps them). His counter was
+not run. Our replays: `replay/replay_liliencron_words.py` (output `.out`) gives **2,474 of 3,017 cipher words sure (82.00%)**,
+277 probable, 186 restored, 80 unresolved (his first count 2,285, 75.74%, from the `base_grade` column); every dispatch agrees with
+`coverage.tsv`; every span start and end exists in that dispatch's alignment. Best dispatches: 13 April 44/47 (93.62%), 25 May
+54/60, 20 April 93/105; 16 February 12/13 (the short-text floor of README Conventions would admit it, 13 words with one hole;
+the hole is the name code 104). `replay/replay_liliencron.py`, adapted to the new statuses (`reviewed sign` mapped; `reviewed
+word` and `probable` not), gives 11,077 slots, 10,694 mapped (96.54%), agreeing with `coverage.tsv` for all 26 dispatches; all
+10,490 `inherited` slots carry the value of key v3.0 (126 differ only by a written umlaut). This checks the ledger against the
+edition's own files, not the witnesses against the Rigsarkivet images. State: read in part (82.00%) by a replayed count; the
+holes are codes and syllables of the unrecovered Liliencron key (blocker: no-key-material, as he says: a key sheet in TKUA
+Chiffernøgler or the copybook drafts 1-130/1-131 would settle most). The target stays in progress for its other correspondents.
+
 ## Remaining gaps
 
 - Letters under the image-55 key to Gioë in England and Schröder not yet read: Gioë 9 March, 27 April, 4 May, 15 May, 22 May, 1 June, 5 June, 11 June and 24 June (the survey lists cipher on most of them), Schröder 30 January (2 lines) and 6 February (3 lines) - blocker: not-attempted; every Høeg and Meyercron letter of this family is read (eleven here, 26 more in `dudout/`), the Gioë letters of 12, 23, 30 January, 6 and 13 February and the Schröder letters of 19 and 23 January are read in part (below), so these are what is left of it.
@@ -367,7 +382,7 @@ For the Reetz letter of 24 June 1675 (issue #1303; read: as the contributor tran
 - [x] print: web searches 26 Oct 2026 (Biermann 1675 cipher; Meyercron 1675 despatches; Just Høeg 1675 letters; Danish diplomatic ciphers): no edition of these letters or their ciphers found. Not on DECODE, Tomokiyo or Lasry.
 - [x] key-rebuild, Reetz family: done in part by the contributor (minimumnz, issue #1303), whose working key reads the 24 June letter at 203 of 237 sure words; the construction from the February and March letters (83, then 106, then 124 entries) was supplied on 5 Dec 2026 and replayed in round 14: `minimumnz/reetz_early/`. Not yet: a key for the other keyless families and a held-out test of the Reetz key on a letter that did not shape it.
 - [ ] key-rebuild: not yet for the other families (image-55 gaps from use, now with six more letters of Gioë and Schröder read in `minimumnz/`: 123, 163, 273, 419, 279 have contexts in `new_values.tsv`; ciphertext-only rebuild for the keyless families).
-- [ ] retry: not yet.
+- [ ] retry: not yet. Write-up sweep, 9 Dec 2026: the open K55 codes (123, 163, 273, 419, 279, the open squares) were not retried: they need the Gioë originals (Rigsarkivet received reports 63-57, legation copybook 63-142) or the untranscribed Gioë letters of 9 March - 24 June, and no scan was at hand in the session (Rigsarkivet hosts refused by the session's network).
 
 ## Files
 

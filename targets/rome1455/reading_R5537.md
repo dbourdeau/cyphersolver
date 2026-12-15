@@ -1,0 +1,16 @@
+# R5537: reading, one manuscript line per line (L01-L11); plain letters = the frozen key (Prabal Gupta's R5523 key) plus the values listed in the notes; {+x} a letter supplied or changed by the reader; «X» a sign left out as a null or mark (sign label as transcribed); [·] one unread sign inside a word; [...] one unread word, [... n] n unread words; ? after a word = doubtful; { } clear text in ordinary script
+L01 {Illustrissime princeps} «+». [?Perchè] ogni chossa con lo tempo {+s}i sole fare, mi «+»
+L02 [... 2] se per la S.V. tentass{+e} pratica con [?Iacobo] P«#»iceni-
+L03 -no, perchè vedo le facende sue fin a qui non sucedere co{+me}? [?le] spera-
+L04 -va, lui et altri è mal contento, niuno seria [?megliore] a questo [?d'Antonio]
+L05 da Pesoro, el quale, se la S.V. la ca{+c}ciasse? fin a [...], non [?serebe] fo{+r}se «+»«+»
+L06 mal facto. Considerate le fraude si pono [?machinare] ogni giorno con«+»-
+L07 -{+t}ra el stato [?vostro] ed e'l figlioli vos{+t}ri, le quale a preoccuparle se
+L08 [... 2] questo dico, [?fa«phi»cendo] s{+e}cretamente, e poi discaricando «H»
+L09 la s{+o}mma, onde a la S.N.? succedesse meglio, {+h}avendelo sempre appa{+r}e-
+L10 -gia{+t}o? n{+e} li [?bisogni], come fano gli nimici de la S.V. «+» a Roma. Data a dì «+»
+L11 {+v}ii? de magio, «+» presente.
+Subscription {Dominationis Vestre servus fidelis} (followed by a short mark not read)
+
+Notes: Values beyond the frozen key that this reading uses, as graded in key.json post_freeze (sure unless marked probable or guess): 8 = e; 2+o = u/v; 1 = g; gl = r (guess); gam = t (probable); gam^ = t (probable); f = q; r = g; dia = q; the dot = a point; p+ = m; sign 2 alone = b; + = null or mark, and + = b (probable second value: serebe); "cc" (pi s) = ch; phi and H = nulls (probable). The thin strokes (sl) are word dividers and are not written. Everything else that the sense needs is marked {+x}: {+s}i (the marked sign btu); tentass{+e} (the marked sign eqd); co{+me}? (nothing is missing in the signs; "co" may be a shortening of "come"); ca{+c}ciasse? (an e read c; "l'acarezasse" is the other possibility); fo{+r}se (y read r, a guess); {+h}avendelo (sign o read h, a guess); -{+t}ra (sign ? read t); vos{+t}ri (p+ read t); s{+e}cretamente and s{+o}mma and n{+e} (a letter supplied); appa{+r}egia{+t}o? (y read r, r read t; "apparegiato" for apparecchiato is a guess); {+v}ii? (sign u, a in the key, read v). «+» is a null or mark (the opening cross, line ends, the marks before the day and before "presente"); if the + before the day is the numeral x, the day is xvii, not vii; «#» is a null inside the name Picenino. Hole sizes in words are estimates from the number of unread signs at about 5 signs a word (L02 10 signs: 2 words; L05 4 signs: 1 word; L08 8 signs: 2 words). "S.N." is written so; whether it is a slip for "S.V." or means the Pope is not settled. The date is written in cipher: "a Roma. Data a dì [v]ii de magio, presente" = Rome, 7 (or 17) May of the present year (1455, inferred from the matter shared with R5535).
+Correction of 10 Dec 2026 (transcription_corrections.tsv): L06 sign 39 re-read on the image as s, not o, so "machinare" is written by s s = c h (the second value s = h, probable) with no supplied letter.

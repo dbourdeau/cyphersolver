@@ -1,0 +1,3 @@
+*König-Georg-Stift, 13 June 1913.*
+
+Dear Mieze, thank you so much for your sweet little letter, darling, with the address of the young couple who are to be married. There are still a lot of people here. At any rate, every seat at table is still taken. Tomorrow afternoon I mean to have someone fetch my travelling basket. On Sunday [written “Sonntach”] evening, [probably “God willing”], I’ll go home after supper and get ready for the new week. I’m glad I can come and see you as early as *four* on the *sixteenth*. Perhaps by then you’ll have *a* cup of coffee ready for your Fly. Your faithful “Fly” sends greetings and a fond kiss and looks forward to seeing you again.

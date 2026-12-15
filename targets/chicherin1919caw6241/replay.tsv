@@ -1,0 +1,145 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+opening	opening:1 opening:2 opening:3 opening:4 opening:5 opening:6 opening:7 opening:8 opening:9	aug{opening:4}iskoe	ang[l]iskoe	marked
+opening	opening:10	p	####################	unread
+opening	opening:30 opening:31 opening:32 opening:33	s{opening:31}op	s[t]op	marked
+opening	opening:34 opening:35 opening:36 opening:37 opening:38	obme{opening:38}	obme[n]	marked
+opening	opening:39 opening:40	su	################################################################################################	unread
+opening	opening:135 opening:136 opening:137 opening:138 opening:139 opening:140 opening:141 opening:142 opening:143	{opening:135}ela{opening:139}elna	[jelatelna]	marked
+opening	opening:144 opening:145	no	########################################################################	unread
+opening	opening:216 opening:217 opening:218 opening:219 opening:220 opening:221	hesi{opening:220}c	[mesiac]	marked
+opening	opening:226	o	#######################################################################################################	unread
+opening	opening:333 opening:334	us	################################################################################################################################################################	unread
+opening	opening:497	{opening:497}	##################################################	no-value
+opening	opening:551	{opening:551}	#############################################################################################################################	no-value
+body	body:8 body:9 body:10 body:11 body:12 body:13 body:14	poznait	#######	unread
+body	body:15 body:16 body:17 body:18 body:19 body:20 body:21	siochno	[srochno]	marked
+body	body:22 body:23 body:24 body:25 body:26 body:27	vromia	vremia	polyphony
+body	body:28 body:29 body:30 body:31 body:32 body:33	rabaty	rab[o]ty	marked
+body	body:34 body:35 body:36 body:37 body:38 body:39 body:40 body:41 body:42 body:43 body:44	axcrikaneev	am[e]rikancev	marked
+body	body:56 body:57 body:58 body:59 body:60 body:61 body:62	poslanm	poslano	polyphony
+body	body:64 body:65 body:66 body:67 body:68 body:69 body:70 body:71	osijovym	osipovym	polyphony
+body	body:85 body:86 body:87 body:88 body:89 body:90 body:91 body:92 body:93 body:94	cotksgelem	rotkegelem	polyphony
+body	body:115 body:116 body:117 body:118 body:119 body:120 body:121 body:122 body:123 body:124	oruxeuberg	gruze[n]berg	marked
+body	body:150 body:151	ko	po	polyphony
+body	body:152 body:153 body:154 body:155 body:156 body:157 body:158	pihtsot	piatsot	polyphony
+body	body:159 body:160 body:161 body:162 body:163 body:164 body:165	tysiaeh	tysiach	polyphony
+body	body:180 body:181 body:182 body:183 body:184 body:185 body:186 body:187 body:188 body:189 body:190	cennostaaml	cennostiami	polyphony
+body	body:195 body:196 body:197 body:198 body:199 body:200	shvody	shvedy	polyphony
+body	body:201 body:202 body:203 body:204 body:205 body:206	dsljny	doljny	polyphony
+body	body:207 body:208 body:209 body:210 body:211 body:212 body:213 body:214 body:215 body:216 body:217 body:218	zuaehitclnye	z[n]achit[e]lnye	marked
+body	body:225 body:226 body:227 body:228 body:229 body:230 body:231 body:232 body:233	esailstun	[eskilstun]	marked
+body	body:234	y	x	polyphony
+body	body:236 body:237 body:238 body:239 body:240 body:241 body:242	pcredat	p[e]redat	marked
+body	body:244 body:245 body:246 body:247 body:248 body:249 body:250 body:251 body:252 body:253 body:254 body:255	gollandbiurs	gollandbiur[o]	marked
+body	body:262 body:263 body:264 body:265 body:266 body:267 body:268	framxii	fra[n]cii	marked
+body	body:281 body:282 body:283 body:284 body:285 body:286	cheruz	cherez	polyphony
+body	body:288 body:289 body:290 body:291 body:292	reuka	[reiha]	marked
+body	body:293	m	x	polyphony
+body	body:294 body:295 body:296 body:297 body:298 body:299 body:300 body:301	ivedomio	[u]vedomiv	marked
+body	body:303 body:304 body:305 body:306 body:307 body:308 body:309 body:310 body:311 body:312	ghllandiip	gollandiiu	polyphony
+body	body:318 body:319 body:320 body:321 body:322 body:323 body:324 body:325 body:326	koeentern	komintern	polyphony
+body	body:329 body:330 body:331 body:332 body:333 body:334 body:335 body:336	prineipe	principe	polyphony
+body	body:339 body:340 body:341 body:342 body:343 body:344 body:345 body:346 body:347	ariniatik	priniatie	polyphony
+body	body:348 body:349 body:350 body:351 body:352 body:353 body:354 body:355 body:356 body:357 body:358	nezevihimyh	nezavisimyh	polyphony
+body	body:359 body:360 body:361	dey	[b]ez	marked
+body	body:362 body:363 body:364 body:365 body:366 body:367 body:368	pravayo	pravogo	polyphony
+body	body:369 body:370 body:371 body:372 body:373 body:374 body:375 body:376 body:377 body:378 body:379 body:380 body:381 body:382	kautstianskooo	kautskianskogo	polyphony
+body	body:390 body:391 body:392 body:393	poki	poka	polyphony
+body	body:394 body:395 body:396 body:397 body:398 body:399 body:400 body:401	zdnimaes	zanimaet	polyphony
+body	body:402 body:403 body:404 body:405 body:406 body:407 body:408 body:409 body:410 body:411 body:412 body:413 body:414	oyjsdatelnuiu	vyjidatelnuiu	polyphony
+body	body:427 body:428 body:429 body:430 body:431 body:432 body:433 body:434 body:435 body:436	oolojnenii	oslojnenii	polyphony
+body	body:437 body:438 body:439 body:440 body:441 body:442	vuutri	vnutri	polyphony
+body	body:443 body:444 body:445 body:446 body:447 body:448 body:449 body:450 body:451 body:452 body:453 body:454 body:455 body:456	germkomunistcv	germkomunistov	polyphony
+body	body:459 body:460 body:461 body:462 body:463 body:464 body:465	kotoryk	kotoryh	polyphony
+body	body:470 body:471 body:472 body:473 body:474 body:475 body:476 body:477 body:478 body:479 body:480 body:481	zakliichenia	zakli[u]chenia	marked
+body	body:497 body:498 body:499 body:500 body:501 body:502 body:503 body:504 body:505 body:506 body:507 body:508	nhzavusimeam	nezavisimcam	polyphony
+body	body:514 body:515 body:516 body:517 body:518	otvct	otv[e]t	marked
+body	body:524 body:525	iu	ih	polyphony
+body	body:561 body:562 body:563 body:564 body:565 body:566 body:567	olrtiia	partiia	polyphony
+body	body:586 body:587 body:588 body:589 body:590 body:591	lieano	lichno	polyphony
+body	body:593 body:594 body:595 body:596 body:597 body:598 body:599 body:600 body:601	rakooskci	rako[v]skii	marked
+body	body:603 body:604 body:605 body:606 body:607 body:608 body:609 body:610 body:611 body:612 body:613	palnomochii	polnomochii	polyphony
+body	body:614 body:615 body:616 body:617 body:618 body:619 body:620 body:621 body:622 body:623	poruchedii	poruchenii	polyphony
+body	body:626 body:627 body:628 body:629 body:630 body:631	divali	davali	polyphony
+body	body:653 body:654 body:655 body:656 body:657 body:658 body:659 body:660 body:661 body:662	saravitsia	[spravitsia]	polyphony
+body	body:663 body:664 body:665 body:666 body:667 body:668	chercz	cher[e]z	marked
+final	final:1	{final:1}	######################################	no-value
+final	final:40 final:41 final:42 final:43 final:44 final:45 final:46 final:47 final:48	peteresku	#########	unread
+final	final:50 final:51 final:52 final:53 final:54 final:55 final:56	jivsh{final:55}{final:56}	[jivshih]	marked
+final	final:59	{final:59}	######	no-value
+final	final:65	{final:65}	#	no-value
+final	final:70 final:71 final:72 final:73 final:74	dilmy	filmy	polyphony
+final	final:76 final:77 final:78 final:79 final:80 final:81	stokgo	########	unread
+final	final:84 final:85	er	###############	unread
+final	final:91 final:92 final:93 final:94 final:95 final:96 final:97 final:98 final:99 final:100 final:101 final:102 final:103 final:104 final:105	kaiudsiashvsdam	#######	unread
+final	final:106 final:107 final:108 final:109	sto{final:109}	sto[p]	marked
+final	final:110 final:111 final:112 final:113 final:114 final:115	{final:110}he{final:113}ez	[c]he[r]ez	marked
+final	final:116 final:117 final:118 final:119 final:120 final:121 final:122 final:123	e{final:117}nskuiu	[finskuiu]	marked
+final	final:124 final:125 final:126 final:127 final:128 final:129 final:130	granreu	grani[c]u	marked
+final	final:131 final:132 final:133 final:134 final:135 final:136 final:137 final:138 final:139 final:140 final:141 final:142 final:143	prodvv{final:137}ls{final:140}vi{final:143}	prodov[o]ls[t]vi[e]	marked
+final	final:144 final:145 final:146 final:147 final:148 final:149 final:150 final:151 final:152 final:153 final:154	{final:144}edikamenty	[m]edikamenty	marked
+final	final:155 final:156 final:157 final:158 final:159 final:160 final:161 final:162 final:163	razressim	razres[h]im	marked
+final	final:164 final:165 final:166 final:167	{final:164}do{final:167}	[stop]	marked
+final	final:169 final:170 final:171 final:172 final:173 final:174 final:175 final:176 final:177 final:178 final:179 final:180 final:181 final:182	g{final:170}{final:171}singforskii	g[el]singforskii	marked
+final	final:183 final:184 final:185 final:186 final:187 final:188 final:189	rassved	rassvet	polyphony
+final	final:190 final:191 final:192 final:193 final:194 final:195 final:196 final:197 final:198 final:199 final:200	s{final:191}oo{final:194}hc{final:197}{final:198}et	[soobshchaet]	marked
+final	final:212 final:213 final:214 final:215 final:216 final:217 final:218 final:219 final:220 final:221	dodrov{final:218}bc{final:221}	do[b]rov[o]lc[y]	marked
+final	final:222 final:223 final:224 final:225	id{final:224}{final:225}	[idut]	marked
+final	final:229 final:230 final:231 final:232 final:233 final:234 final:235	murmanx	murmana	polyphony
+final	final:242 final:243 final:244	scv	#########	unread
+final	final:251	{final:251}	########	no-value
+final	final:268 final:269	ia	[n]a	marked
+final	final:270 final:271 final:272 final:273 final:274 final:275	za{final:272}ro{final:275}	za[p]ro[s]	marked
+final	final:277	m	########	unread
+final	final:288 final:289 final:290 final:291 final:292 final:293 final:294 final:295 final:296	omgliiski	[a]ngliiski	marked
+final	final:297 final:298 final:299 final:300 final:301 final:302 final:303 final:304 final:305 final:306	dv{final:299}et{final:302}ch{final:305}e	dv[o]et[o]ch[i]e	marked
+final	final:307 final:308 final:309 final:310 final:311 final:312 final:313 final:314 final:315 final:316	wavelpmgth	wavel[e]ngth	marked
+final	final:317 final:318 final:319 final:320	pive	[f]ive	marked
+final	final:321 final:322 final:323 final:324 final:325 final:326 final:327 final:328	thous{final:326}nd	thous[a]nd	marked
+final	final:329 final:330 final:331 final:332 final:333 final:334	{final:329}et{final:332}rs	[m]et[e]rs	marked
+final	final:339 final:340 final:341 final:342 final:343	eower	[p]ower	marked
+final	final:352 final:353 final:354 final:355 final:356 final:357 final:358 final:359	a{final:353}te{final:356}na{final:359}	a[n]te[n]na[e]	marked
+final	final:360 final:361 final:362 final:363	fzom	f[r]om	marked
+final	final:373 final:374 final:375 final:376 final:377 final:378 final:379	hu{final:375}drad	hu[n]dred	marked
+final	final:380	{final:380}	#####	no-value
+final	final:385 final:386 final:387 final:388 final:389 final:390 final:391 final:392 final:393	k{final:386}lowatts	k[i]lowatts	marked
+final	final:399 final:400 final:401 final:402 final:403 final:404	damoed	dam[p]ed	marked
+final	final:405 final:406 final:407 final:408	si{final:407}e	[size]	marked
+final	final:409 final:410	o{final:410}	[of]	marked
+final	final:411 final:412 final:413 final:414 final:415 final:416 final:417 final:418	an{final:413}ennae	an[t]ennae	marked
+final	final:419 final:420 final:421 final:422 final:423 final:424 final:425	hu{final:421}dred	hu[n]dred	marked
+final	final:432 final:433 final:434 final:435	ti{final:434}e	ti[m]e	marked
+final	final:436 final:437	o{final:437}	[of]	marked
+final	final:438 final:439 final:440 final:441 final:442 final:443 final:444	ue{final:440}ding	[s]e[n]ding	marked
+final	final:445 final:446 final:447 final:448 final:449	pre{final:448}s	pre[s]s	marked
+final	final:450 final:451 final:452 final:453	uews	[n]ews	marked
+final	final:454 final:455 final:456 final:457 final:458 final:459	adroad	a[b]road	marked
+final	final:460 final:461 final:462 final:463	f{final:461}om	f[r]om	marked
+final	final:464	{final:464}	###	no-value
+final	final:467 final:468 final:469 final:470 final:471 final:472	{final:467}hirty	[t]hirty	marked
+final	final:475 final:476 final:477 final:478 final:479	{final:475}even	[s]even	marked
+final	final:480 final:481 final:482 final:483	drom	from	polyphony
+final	final:484 final:485 final:486 final:487	cmef	###	unread
+final	final:484 final:485 final:486 final:487	cmef	####	unread
+final	final:491 final:492 final:493 final:494	{final:491}il{final:494}	[t]il[l]	marked
+final	final:501 final:502 final:503 final:504	f{final:502}om	f[r]om	marked
+final	final:515 final:516 final:517	{final:515}wo	[t]wo	marked
+final	final:518	{final:518}	###	no-value
+final	final:521 final:522 final:523 final:524	{final:521}rom	[f]rom	marked
+final	final:528	t	###	unread
+final	final:531 final:532 final:533 final:534 final:535 final:536	thrrty	thirty	polyphony
+final	final:541	a	##############	unread
+final	final:561 final:562 final:563 final:564 final:565 final:566 final:567 final:568	europe{final:567}n	europe[a]n	marked
+final	final:569 final:570 final:571 final:572	{final:569}im{final:572}	[t]im[e]	marked
+final	final:577 final:578 final:579 final:580 final:581 final:582 final:583 final:584	ka{final:579}{final:580}pite	za[ku]pite	marked
+final	final:590 final:591 final:592 final:593 final:594 final:595 final:596	jurn{final:594}l{final:596}	jurn[a]l[y]	marked
+final	final:599 final:600 final:601 final:602	{final:599}ssm	[vsem]	marked
+final	final:603 final:604 final:605 final:606 final:607 final:608 final:609 final:610 final:611	obl{final:606}{final:607}tiam	obl[as]tiam	marked
+final	final:617 final:618 final:619 final:620 final:621 final:622 final:623	tehn{final:621}k{final:623}	tehn[i]k[i]	marked
+final	final:624 final:625 final:626 final:627 final:628 final:629 final:630 final:631	me{final:626}ieiny	me[d]i[c]iny	marked
+final	final:632	o	###	unread
+final	final:635 final:636	oo	[p]o	marked
+final	final:637 final:638 final:639 final:640 final:641 final:642 final:643 final:644 final:645 final:646 final:647 final:648	radiotehnik{final:648}	radiotehnik[e]	marked
+final	final:650 final:651 final:652 final:653 final:654 final:655 final:656 final:657 final:658 final:659 final:660 final:661	{final:650}an{final:653}elarsk{final:660}{final:661}	[k]an[c]elarsk[ie]	marked
+final	final:662 final:663 final:664 final:665 final:666 final:667 final:668 final:669 final:670 final:671 final:672 final:673 final:674 final:675	prinadlejnost{final:675}	prinadlejnost[i]	marked

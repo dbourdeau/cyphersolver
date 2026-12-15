@@ -1,0 +1,52 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v2.json",
+ "name": "sapieha1733 (cat. 4833) H2 - Blind Holdout on pp. 194-195 (1 August 1733) with frozen 21-code pp. 197-198 key_v2",
+ "measured_at": "2026-12-10T08:29:12Z",
+ "manifest": "MANIFEST_v2.sha256",
+ "manifest_sha256": "3689f33d85c47a229961ec4d6edb71425e4bb0d11f235a4a9cc2d8bc2620eb60",
+ "frozen_files": {
+  "PROTOCOL_v2.json": "10387869d4ed46f39edb8df2365c55b59e25c98e37a6ec7e875151b4475e4e95",
+  "key_v2.tsv": "75f6ef23bbcd62acc3b73e95296c1240b25e83492bb7240b12d7d6e7d2fec948",
+  "holdout_v2.txt": "10934f001ec9be5a266b744151a338781c1f95f753a9e6e1577d40cd8e4f2ae6",
+  "lexicon_v1.txt": "23914696005a77f058b3ba1458b0ce04f26c6be60bc2ca7a221baf4d3219240b"
+ },
+ "git": {
+  "manifest_commit": "60a4e57d09fef90a3cbf89d08eaeaa5dd39e5601",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v2.sha256.tsr",
+   "time": "2026-12-10T08:29:04Z"
+  },
+  "head_at_measure": "60a4e57d09fef90a3cbf89d08eaeaa5dd39e5601"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.12.10",
+ "metric": "lex",
+ "groups": 380,
+ "coverage": 0.9921,
+ "score": 0.5093,
+ "controls": {
+  "n": 9999,
+  "seed": 4833,
+  "best": 0.1406,
+  "p95": 0.0557,
+  "mean": 0.0191,
+  "sd": 0.0198,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.0001,
+ "z": 24.73,
+ "criterion": {
+  "threshold": 0.55,
+  "margin": 0.25,
+  "bar": 0.55
+ },
+ "verdict": "NOT VALIDATED"
+}

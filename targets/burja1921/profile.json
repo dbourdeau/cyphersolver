@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "target": "burja1921",
+  "title": "Burja, radio 184 to the communications commissar, 11 February 1921 (CAW, catalogue 9606)",
+  "documents": [
+    {
+      "id": "9606",
+      "read": "read in part",
+      "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.658/3 pp.49–50, 133–135",
+      "date": "11 February 1921",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "ATH to BAK, received by Polish field station 24",
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 134,
+        "unit": "code groups",
+        "file": "wire.txt",
+        "measured": true
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703141616id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_658_3.pdf#page=49",
+        "image_quality": "fair",
+        "notes": "Count all visible cipher fields, including irregular groups and repetitions."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "syllabic"
+    ],
+    "summary": "A table of Russian letters and syllables. Read pairs across the written triples. The continuation changes alignment at a dotted group.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true,
+      "per_letter": {
+        "я": 2,
+        "ю": 2
+      }
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "none"
+  },
+  "conditions": {
+    "attack": "key from archive",
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "The Polish Cipher Bureau had the key in CAW 631/4 p.59. No matching decipherment located. See PRIOR_ART.md."
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context",
+      "key from archive"
+    ],
+    "human_role": "Craig Vander Galien is responsible for the reading.",
+    "models": [
+      "Google Gemini",
+      "OpenAI Codex"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-14",
+      "kind": "hypothesis",
+      "what": "Initial survey produced a fragment. A three-place mask for 7885 shifted every following pair.",
+      "result": "partial",
+      "technique": [
+        "key matching",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "transcription",
+      "what": "Rechecked the intercept and the table in CAW 631/4 p.59. Collated both forms with the Hughes relay and retained irregular lengths.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "key from source",
+      "what": "The Hughes relay spells out burja. The named table gives the address, dates and names before the dotted group.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "reading",
+      "what": "By order of the political section, Communists are being sent on 12 February. The list includes Dmitriev, Bocharnikov and Kozlov. The close breaks up after the list.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "verification",
+      "what": "Whole-wire Russian four-gram test with the unedited values. Verdict underdetermined.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "key_file": "key.tsv",
+    "method": "read after matching with key from external sources",
+    "method_basis": "Read with a key from the Polish Cipher Bureau’s key book, CAW 631/4 p.59. The Hughes relay spells out burja. The named table gives the address, dates and names before the dotted group.",
+    "key_evidence": "https://web.archive.org/web/20200703131815id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_631_4.pdf#page=59",
+    "contribution": [
+      "transcription"
+    ],
+    "verification": [
+      "key confirms",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-14",
+        "note": "AI-assisted transcription and partial reading."
+      },
+      {
+        "who": "bourdeau",
+        "role": "identification",
+        "date": "2026-12",
+        "note": "WBH survey and catalogue entry 9606."
+      },
+      {
+        "who": "polish-cipher-bureau-1920",
+        "role": "key or decipherment used",
+        "source": "https://web.archive.org/web/20200703131815id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_631_4.pdf#page=59",
+        "note": "Contemporary solved table, CAW I.301.8.631/4 p.59."
+      },
+      {
+        "who": "gemini4carbon",
+        "role": "pointer",
+        "date": "2026-12",
+        "note": "Russian Wikipedia sample for validation via tttzqw and the Stomoniakov target."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "9606",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2402 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-15",
+          "note": "Key sheet 'Burja' (CAW I.301.8.631/4 p.59, fol. 359) opened: rows 0, 1, 2 of key.tsv agree with the sheet. Wire (658/3 p.49): first 6 lines compared with wire.txt: agree. replay.py and _replay.py --check reproduce 19/33 words. Pairs 29 02 38 06 43 27 22 give комиссару from the key sheet unchanged. Reads as sense: order of the political section, three named Communists sent to the front on 12 February, a radio station. The language test is underdetermined (as stated); the evidence is the external key."
+        },
+        "label": "Burja, radio 184 to the communications commissar",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "wire.txt",
+        "decryption": "decode.tsv",
+        "reading": "ru.txt",
+        "translation": "en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "By order of the political section, Communists are being sent on 12 February. The list includes Dmitriev, Bocharnikov and Kozlov. The close breaks up after the list.",
+        "cipher_words": 33,
+        "holes": 14,
+        "read_share": 0.575758,
+        "note": "The word count uses the whole body. See words.tsv for estimated boundaries and holes of unknown extent."
+      }
+    ],
+    "fraction_read": 0.575758,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "19 literal words and 0 marked one-digit repairs in 33 estimated cipher words in words.tsv. Clear matter and punctuation excluded.",
+    "validation": {
+      "date": "2026-12-14",
+      "model": "ru-caw",
+      "file": "validation.tsv",
+      "tokens": 199,
+      "types": 63,
+      "tokens_per_type": 3.16,
+      "score": -3.025,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -5.002,
+          "sd": 0.162,
+          "max": -4.58,
+          "z": 12.2,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.062,
+          "sd": 0.051,
+          "max": -2.994,
+          "z": 0.7,
+          "p": 0.4286
+        }
+      },
+      "power": -2.971,
+      "verdict": "underdetermined",
+      "notes": "Uncorrected table output for the whole wire. One editorial boundary at the dot in group 96. Straight pairing also gives underdetermined."
+    },
+    "gaps": [
+      {
+        "item": "Between February and the list of names",
+        "blocker": "too-short",
+        "detail": "The same anomalous preposition and broken words occur on all copies. Related translations cannot supply the object."
+      },
+      {
+        "item": "After Kozlov through the interference",
+        "blocker": "illegible",
+        "detail": "A dotted place, two-digit group and an interruption leave the extent and the boundary uncertain."
+      },
+      {
+        "item": "The last twenty groups",
+        "blocker": "illegible",
+        "detail": "A second dot and a long group occur in all copies. The possible office formula differs at two pairs. There is no independent reception to restore the close."
+      }
+    ]
+  }
+}

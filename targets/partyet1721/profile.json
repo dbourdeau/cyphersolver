@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "target": "partyet1721",
- "title": "Partyet 1721 (catalogue 541): the French consul at Cadiz to the Conseil de Marine, 7 April 1721, cipher passage read",
+ "title": "Partyet 1721 (catalogue 541): the French consul at Cadiz to the Conseil de Marine, 7 April 1721, cipher passage read in part",
  "documents": [
   {
    "id": "an-ae-b-i-226-f92v",
-   "read": "read",
+   "read": "read in part",
    "shelfmark": "Archives nationales, AE/B/I/226, fols. 92v-93",
    "date": "7 April 1721",
    "year": 1721,
@@ -148,10 +148,26 @@
    "kind": "verification",
    "what": "Round-12 record of issue #938 (Brice Dudout's reply, 1 Dec 2026). From main: key.tsv hashes to 675e41bd...a6cc and holds 212, 106, 392; transcription.txt has 78 positions = 77 legible + the damaged 4?. Recorded: at least one further group is hidden in the binding after 141.96 (not transcribed); the maintainer's label is '68 of 77 legible, damaged group apart'; the author's breakdown of the 9 legible groups outside exact passages (dernie{r} 4, déci{dé} 2, 212, 106, 392 absent from the frozen key_v1.tsv) and his expectation of 71/78 with the published key are claims. The replay tool and verify_all.py are not on main; no proof claim is made. No image re-read.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "exhaustive search"
+   ],
+   "what": "Replay written here (replay/replay.py, output replay/replay.out): key.tsv (SHA-256 675e41bd...a6cc) on the 77 legible groups of transcription.txt against reading.md. 71 of 77 legible groups have a key value and sit in a word read exactly (the other 6 are the legible groups of dernie{r} and déci{dé}), Brice Dudout's expected figure; with only the rows above key.tsv's 'attested after the freeze' line (our approximation of key_v1.tsv, not in the repository) 68 of 77, short 212, 106, 392. Segmentation by dynamic programming over every value of every group: no exact alignment; the best leave 2 letters of the reading that no group gives, in exactly one alignment (unique division): the second m of incessamment (385.285 gives incessament) and the second a of ayant (7.240.38.44 gives aynt). Both are unmarked; counted as holes they give 31 of 35 words, beyond the short-text floor (2), i.e. read in part. Not reclassed: the image check (a group missed after 240?) is refused by this session's network (workable) and the spelling question is the maintainer's.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Strict hole rule applied to the replay result (maintainer's ruling, delegated to the coordinator): the two letters that no group gives (second m of incessamment, second a of ayant) are holes and are now marked in decryption.txt and reading.md. 31 of 35 cipher words sure (0.886), 4 holes, beyond the short-text floor of 2; class read -> read in part. The image check (a 7 missed after 240?) stays workable, blocked only by this session's network; the spelling question (incessament as the writer's spelling) is recorded.",
+   "result": "partial"
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
   "method": "read with known key",
   "method_basis": "Table rebuilt from contemporary decipherments of sibling letters in the same register, validated on held-out glossed letters.",
@@ -159,9 +175,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.943,
+  "fraction_read": 0.886,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Cipher words only, sure words only (18 Nov 2026): 33 of 35 cipher words certain; the 2 probable words (endings lost in the binding) are holes. Before: 35 of 35 (1.0). Floor for short texts (README, 19 Nov 2026): an-ae-b-i-226-f92v (33/35) under 40 cipher words with at most 2 holes, so read; every document is now read and the class stays read.",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "Cipher words only, sure words only, strict hole rule (10 Dec 2026): 31 of 35 cipher words; holes: dernie{r} and déci{dé} (endings lost in the binding) and ayant and incessamment, each with one letter that no group gives (the replay of 10 Dec 2026). 4 holes under 40 cipher words, beyond the floor for short texts (at most 2), so read in part. Before: 33 of 35 (18 Nov 2026), read by the floor (19 Nov 2026); 35 of 35 (28 Oct 2026).",
   "first_break": true,
   "verification": [
    "contemporary decipherment",
@@ -184,7 +201,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "fr",
-    "state": "read",
+    "state": "read in part",
     "summary": "It is said that the latter does not act as he should for the good of the service; to be decided shortly, both sides having written to Madrid.",
     "reading_review": {
      "grade": "A",
@@ -192,14 +209,27 @@
      "date": "2026-10-31",
      "note": "Read as sentences 31 Oct 2026: the 35-word cipher passage is one coherent sentence pair joining the clear text on both sides; two endings lost in the binding, no hole."
     },
-    "read_share": 0.943,
-    "floor_used": true,
+    "read_share": 0.886,
+    "floor_used": false,
     "cipher_words": 35,
-    "holes": 2,
-    "note": "18 Nov 2026, cipher words only, sure words only: 33 of 35 cipher words sure (94.3%); dernie{r} and déci{dé}, endings lost in the binding, are holes. Before 1.0. 19 Nov 2026, floor for short texts (README): 35 cipher words, 2 holes; under 40 cipher words with at most 2 holes, so read (the floor is used)."
+    "holes": 4,
+    "note": "18 Nov 2026, cipher words only, sure words only: 33 of 35 cipher words sure (94.3%); dernie{r} and déci{dé}, endings lost in the binding, are holes. Before 1.0. 19 Nov 2026, floor for short texts (README): 35 cipher words, 2 holes; under 40 cipher words with at most 2 holes, so read (the floor is used). 10 Dec 2026, strict hole rule (maintainer's ruling, delegated): the replay found two letters that no group gives, the second m of incessamment (385.285 gives incessament) and the second a of ayant (7.240.38.44 gives aynt); both count as holes, 31 of 35 cipher words (88.6%), 4 holes, beyond the floor: read in part. Workable: the image check for a group missed after 240."
    }
   ],
   "key_file": "key.tsv",
-  "provenance": "contributed"
+  "provenance": "contributed",
+  "key_evidence": "The table was rebuilt only from the contemporary interlinear decipherments of five neighbouring Partyet letters, frozen, and tested on held-out glossed letters of Jan-Feb 1721: about 235 covered numbers, no disagreement (Brice Dudout); 392 = service attested in three glossed letters of 1725 and 1730.",
+  "gaps": [
+   {
+    "item": "dernie{r} and déci{dé}: the binding group after 141.96 and the damaged 4?",
+    "blocker": "illegible",
+    "detail": "the binding hides them"
+   },
+   {
+    "item": "ayant and incessamment: one letter each that no group gives",
+    "blocker": "workable",
+    "detail": "image check (a 7 missed after 240? incessament as the writer's spelling); the Archives nationales viewer is refused by this session's network only"
+   }
+  ]
  }
 }

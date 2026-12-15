@@ -1,0 +1,57 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "ralamb1657 bare letter images 63-64 (Silistria, 1/11 May 1657) out-of-sample test of existing 2026-11-06 key",
+ "measured_at": "2026-12-14T15:41:09Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "175ff9ea2cd287400e867631d815b06b740e2ebd33b5f9193890282736d2fa23",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "aca958ab9e7ac07d35bb679a7add197974958de80e27e31be056e17debbfa610",
+  "key_v1.tsv": "c5561cd6bb6c8af3f1e10198bf13be8b8e350bb5d304949e507334ce71a110c6",
+  "holdout_063.txt": "971eaf5fba3d6d903e422b92c4ab055964f460a4e2cd528bec0dd741e8228a2a",
+  "../../karl12_1706_rehnskiold/verification/lexicon_sv_v1.txt": "8da0d7786ffe646bbc9940a7b5075289acb619ff50dd9fc27d4797bd3fe918a1",
+  "../transcription_063.txt": "2b83f20bc30013c97eb0a84ce3d8ea13ae46d8b13b7464ea7c12b92bdbf9e65a",
+  "../transcription_063_pass1.txt": "657b9a9151fd940d81a059914fb26297296157979156c5e215222d7c562c74a4",
+  "../transcription_063_pass2.txt": "0dcb5ac9b37999f9831bd160ba20a1a2c1c68c50a9b80cacca76de424fb53095"
+ },
+ "git": {
+  "manifest_commit": "0dce4fa41e25622593205d7051998313b0a491ae",
+  "manifest_commit_on_remote": [
+   "fork/ralamb1657-img063-silistria"
+  ],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-14T15:40:51Z"
+  },
+  "head_at_measure": "0dce4fa41e25622593205d7051998313b0a491ae"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.15.2",
+ "metric": "lex",
+ "groups": 220,
+ "coverage": 0.85,
+ "score": 0.3476,
+ "controls": {
+  "n": 200,
+  "seed": 1657,
+  "best": 0.2353,
+  "p95": 0.1337,
+  "mean": 0.0542,
+  "sd": 0.0409,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 7.18,
+ "criterion": {
+  "threshold": 0.45,
+  "margin": 0.2,
+  "bar": 0.45
+ },
+ "verdict": "NOT VALIDATED"
+}

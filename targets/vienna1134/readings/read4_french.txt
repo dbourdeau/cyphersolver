@@ -1,0 +1,152 @@
+# ÖNB Cod. 1134, hand 2, fourth pass (read4): the French charm and recipe text of 85r lower block (c179), 85v (c180)
+# and 88r (c185), with the new Old French model fro-1200 (lang/models.json) and tools/frodecode.py.
+#
+# Method. Every word marked mid or low in read3_c179_c180.txt (c179, c180) and in passes E/H/I (c185) was written as a
+# token for tools/frodecode.py (input work/fro_in.txt, output work/fro_out.txt, extra runs in this file's notes). Each
+# letter of a doubtful word is expanded to its census confusions (readings/g2_census.md: l->t/d/s, t->l/s/c, s->t/f/l,
+# f->s, e->d/o, d->e/l, o->e, a->r (free after o), n<->u, c->t, b->h, g->d), each alternative with a log-penalty from the
+# measured pair accuracy; '?' = any letter. Candidates are ranked by fro-1200 in the line context + the penalties + a
+# lexicon bonus (readings/lex_fro.txt: 1,447 charm and recipe words, from the two recipe collections in fro-1200 and a
+# hand list) + the word's frequency in the fro-1200 corpora.
+# A proposal was accepted only when the crop agreed (sign count, tall/short, bowl/stem, the census shape rules). Crops:
+# work/census/g179_Lnn.png and g180_Lnn.png (2.5x grid crops of the deskewed masters); 88r: work/r4/*.png made with
+# tools/blk.py from img/max/DTL_8053086_185.jpg.
+#
+# Format: cNNN Lnn | transliteration | reading | English | confidence | changed?
+# Confidence is per word inside the field: high / mid / low (unread stretches count as low). {LM} marks a word that
+# the language model ranked into place rather than one read from the shapes alone; it is accepted only after the crop check.
+# 7 = et sign; ♀ = o variant; Y = fork sign (final s); 8 = free-standing de; 9 = con-.
+
+## c179 (85r lower block)
+c179 L01 | t o t e s f e v r e s g a r : r . a p~ m [?] [?] [?] d [e] | Totes fevres garir. A pre[miers?] de | To cure all fevers. First ... | high totes fevres garir, a; low p~m???, de. frodecode ranks "premier" first for p~m??? (Denis: "a premieres") but the census measures the 4th-5th signs as l/d + s, which "premier" does not fit: not accepted | no
+c179 L02 | s : [?] [l] [e] ... c h o s e s b : [s] [?] [s] [d] [s] [?] [e] | Si [croit?] ... choses bis ... | If ... things twice ... | mid si, choses, bis; low rest. LM ranks "ele" for ?le and "les/ses" + "esse/elle" after bis: no proposal fits Denis's "ter dites" and none was accepted | no
+c179 L03 | 7 d e n o s t~ r e d a m e 7 d e s s a : n s 7 d e s [a] | et de nostre dame et des sains et de sa[...] | and of Our Lady and of the saints and of [his/her] ... | high (LM prefers "la" over "sa" for the last word; the sign is a Y/s-form, kept "sa") | no
+c179 L04 | [blot] a v e . [I] : . n [o m] e p a t~ : s 7 . f . 7 . s . s . | [...] Ave. In nomine patris et f(ilii) et s(piritus) s(ancti). | Hail [Mary]. In the name of the Father and of the Son and of the Holy Spirit. | high | no
+c179 L05 | [blot] [b] a t [d/e] e m a r : e [I] . v : : . p a t~ . 7 a v [e] | [...] marie ... vii pater et ave | ... Mary ... seven Paters and Aves | high marie, pater, et, ave; mid vii; low the 5-sign word before marie (LM: "balde", no sense; "beate" does not fit the order of the signs) | no
+c179 L06 | . v : : . a o u [r] e [d] m : . 7 . v . p a t~ . 7 a v [e] | vii, aoure d(o)mi(ni)(?) et v pater et ave | seven, worship the Lord(?), and five Paters and Aves | high counts and prayers; mid aoure (LM top "aouree/aoure[d]"); low dm: | no
+c179 L07 | l e b e n o [:] t e g : s 7 d e l e s a : n [e] [?] s a g~ 7 | le benoite g[i]s(?) et de le sain[..] sa[n]g(?) et | the blessed ... and of the holy ... blood(?) and | mid le, benoite (LM top), et de le; low g:s (LM: "dit", needs g->d, rejected: the sign has the closed g loop on the crop), sa:n??, sag~ | no
+c179 L08 | p a m : o~ 7 d e l e s a [?] [?] e m o r t b : l g e : | ... et de le ... mort ... | ... and of the ... death ... | mid; low pam:o~, sa??e (LM "faire": the first sign is the s with a mid bar, not f; not accepted), b:lge: | no
+c179 L09 | v [?] e s v u l t g a r : r : d o : t a p [?] [?] [d] [s] [e] 7 | ...es vult garir doit a... et | whoever wants to cure [it] must ... and | high vult garir doit; low v?es, ap???se (no Old French word ranks with a plausible penalty) | no
+c179 L10 | d : v d e s [?] [g] c a [d] [d] r 7 d e s g~ c o r [s] e 7 d : v | Diu des... ... et de s(an)g(?) ... et Diu | God ... and of [the] blood(?) ... and God | mid Diu, de, et; low rest (LM: nothing below -14 per word) | no
+c179 L11 | l [e] s : g a t d e l t v : e 7 c a t o u~ : g a d [:] | les ... vie{LM} et ... | the ... life and ... | low les:, gat, delt, catou~:gad:; mid vie{LM}: frodecode's top reading of v-:-e (-0.9, next -5.7); on g179_L11 the word is three signs, raised-stem v, the colon i, and a bowl with an arched top (e by the census rule 4), so the crop agrees | yes, LM
+c179 L12 | a [e] d : v l e p a r l e v~ t u d e l p [a] v [t/s] 7 | ... Diu, le ... par le vertu del ... et | ... God ... by the power of the ... and | mid; low the first word and delp?v? (LM: "despant", needs l->s; not accepted) | no
+c179 L13 | l e v~ t u d e l a g l o : [?] [l] e [I] . m . l a m e [...] | le vertu de la glo[ire](?) ... la me[re] | the power of the glory ... the mother(?) | high le vertu de la; mid glo:?le (LM does not reach "gloire": the written form has l before e); low rest | no
+c179 L14 | b e l s [?] [?] 7 d e t o t e s s a [: n t] e s 7 p~ l [e] [I] | bels(?) ... et de totes saintes et par le ... | ... and of all the [female] saints and by the ... | mid totes saintes (LM top for sa:ntes), et par le; low bels?? (LM: "bestes"/"belles" tie; not checked further, left) | no
+c179 L15 | d : v [t] o s s t 7 p~ l e v~ t u d e l e s [a] : t | Diu ... et par le vertu de le s(ain)t[...] | God ... and by the power of the holy ... | high formula; low [t]osst, s[a]:t (LM "fait": no f on the crop) | no
+c179 L16 | m o r [t] 7 v : [t/s] 7 p~ l e v~ t u d e l e [?] [?] . v | mort et vi[t] et par le vertu de le ... v | death and life(?) and by the power of the ... | mid mort; low vi? (LM: uis -3.1, uif -3.6, uit -4.8; on g179_L16 the last sign is the same flagged stem as the t of "mort", so t is kept and "vif" is not accepted) | no
+c179 L17 | [f] [?] c s~ t e s p~ [r] : t 7 p~ l e v~ t u d e | ... s(ain)t esp(er)it et par le vertu de [85v] | ... Holy Spirit and by the power of [85v] | high formula; mid esperit; low [f]?c | no
+
+## c180 (85v)
+c180 L01 | [D] : m e d o : n t [s/l] a [?] [?] [?] [l] e [?] [s] [t] o v | Di[u] me doint [s/l]a ... | God grant me his/the ... | mid Diu me doint (LM top "doint"); low the rest (LM prefers "la" for [s/l]a: unresolved, the sign is a Y-fork) | no
+c180 L02 | : : v e~ l o~ [?] t 7 [g] v [?] l [t] 7 a v e [r] e u [l] [o] [s/t] [e] o | ... et ... et ave ... | ... and ... and Hail ... | high ave; low rest (LM: "sont/soit" for lo~?t needs l->s; not accepted) | no
+c180 L03 | n o [l] l o r 7 [?] [?] [l] [?] [e] : t e~ l a n o r | ... lor ... en l'anor | ... their ... in honour | mid lor, en l'anor; low rest | no
+c180 L04 | [l] a t . d : t . 7 l : n e t a d e s : v : : . p a t~ 7 | ... dit. Et li ... des vii pater et | ... says. And he ... seven Paters and | mid dit, et li, des; low lat, neta | no
+c180 L05 | . v . p a t~ . 7 . v . a v e . v : : . ♀ a v | v pater et v ave, vii ... | five Paters and five Aves, seven ... | high counts; low ♀av | no
+c180 L06 | ♀ d e l [?] [e~] [t] d : t . a p [r] t . r v a | [?] a t v [:] n ♀ r t~ | ... dit ... | ... says ... | high dit; low rest | no
+c180 L07 | l o : n e [D] : . : . : [D] n o : t d [e] l o ... | lo(?) ... [?]noit ... | low; mid noit | no
+c180 L08 | [I] : [n] e . p . 7 . f . 7 . s . 7 . s . p a t~ ... d : r a | In n(omin)e p. et f. et s. et s. Pater ... dira | In the name of the Father and of the Son and of the Holy Spirit. Pater ... he shall say | high formula; mid dira (LM top, -5.5 against -17) | no
+c180 L09 | . a v e . e l n o m d e l p e r e 7 d e l . | Ave. El nom del pere et del | Hail [Mary]. In the name of the Father and of the | high | no
+c180 L10 | [f] v e l e o : a ... e~ l a n ♀ r ... a n ♀ [t] e [?] : | ... en l'anor ... | ... in honour ... | mid en l'anor; low rest | no
+c180 L11 | ' a t o t e s [?] a l e Y [D] : l e d t [?] ... e~ | a totes [?]ales ... | to all ... | mid a totes; low rest. LM top "males" (-9.5) rejected: on g180_L11 the first sign of the word is a tall flagged stem (s/f/t/l class), not the m box | no
+c180 L12 | c h ♀ [?] d e l e [?] e t d : t . a p~ Y : [?] ... | ... dit ... | ... says ... | high dit; low rest | no
+c180 L13 | c ♀ [t] e~ l a n ♀ r l e . p . 7 l e . f . 7 | ... en l'anor le P(ere) et le F(il) et | ... in honour of the Father and the Son and | mid-high | no
+c180 L14 | d a m e 7 t o s s a : s 7 t o t e s | dame et tos sai(n)s et totes [saintes] | Our Lady and all the saints and all [the female saints] | high dame, et, totes; mid tos sais (LM prefers "les fait"/"tot": not accepted, the vowel is o and there is no f) | no
+c180 L15 | ɔ : t p a [?] [e] : 7 . v : : : . ♀ a v . a p [t] [d/e] : | ...it pa... et viii ... a... | low | no
+c180 L16 | [e] [D] : n o : t ... [s] : ... . v . : : . p : [d] e a | ...noit ... v ... | low | no
+c180 L17 | a b [?] e l e Y . v . d e v a~ t l e [g] [a] l [e] | abeles(?) . v . devant le ... | the bees(?) ... five ... before the ... | mid devant; low abeles (LM does not settle the third sign), [g]al[e] | no
+c180 L18 | l a p a [t~ ?] l e d : v [?] a t t e : . | la pa[ter?] ... le Diu ... | ... of God ... | mid le Diu; low rest | no
+c180 L19 | [?] e~ l~ o n ♀ r . 7 . : : . d e v a~ t | en l'onor et ii(?) ... devant | in honour ... and ... before | mid | no
+c180 L20 | b o~ ♀ n ♀ r 7 l ♀ Y [?] a : [D] 7 t o t e s | bon(?) onor et los ... et totes | good(?) honour and praise ... and all | mid; LM prefers "les" for l♀Y, but the vowel is the ♀ o-sign: "los" kept | no
+c180 L21 | l a~ m e 7 m e l [?] e [l] 7 a~ m e [l] e ... | l'anme et ... l'anme ... | the soul and ... the soul ... | mid l'anme. LM top "dame" (l->d) rejected: on g180_L21 the first sign is a tall narrow stem with a small foot hook (l, rule 1), not the wide d with a straight entry into a bowl | no
+c180 L22 | [l] Δ d : g~ d : g~ d : [?] : v v a : s v a : l | ... | low; not read (LM: "dei dei..." from g->d, not accepted) | no
+c180 L23 | [l] a p~ 7 [t] [e] ... c [l] u ... . 7 . p v : [s] | ... et puis | ... and then | mid et puis; low rest | no
+c180 L24 | . c [l] l a n o r d e l . p . 7 d e l . f . | ... l'anor del P(ere) et del F(il) | ... in honour of the Father and of the Son | high del p. et del f., mid l'anor | no
+c180 L25 | e t a Y [?] a l e d : v p~ l a p [a] [?] [o] ... | ... le Diu par la p... | ... God, by the ... | mid Diu par la; low rest. LM "etre" and "male" rejected: on g180_L25 the fourth sign of e-t-a-? is the Y-fork (s, not r) and the next word has no m box | no
+c180 L26 | d e v a~ t d : t l ♀ r d o : t [l] [?] ... | devant dit lor doit ... | the aforesaid ... must ... them | mid-high | no
+c180 L27 | a e~ n e v a~ t [?] ... n e l o r l o : t n o : [r e] | a ... ne lor loit noi[re] | ... it is not allowed to harm them(?) | mid; LM prefers "soit" for lo:t (needs l->s), read3's measured l kept; "noire" LM top (-4.4) | no
+c180 L28 | n e p~ n o : t n e d ♀ r ... | ne par noit ne d... | neither by night nor ... | high ne par noit ne; low d♀r | no
+c180 L29 | : o l e t t l : . p . 7 [f] : . [black E] l . v . | ... p(ere) et f(il) ... | low | no
+c180 L30 | c a t p ♀ . p~ a . a [t] ... [t] . [l] e : a ... | ... | low; not read | no
+c180 L31 | . a r ♀ p l a~ . b d u [l] : ♀ : c l u a t | ... | low; not read | no
+c180 L32 | [faint] ... [black z] ... | ... | low; not read | no
+c180 L33 | [not re-examined] | ... | low; not read | no
+
+## c185 (88r): words read high/mid/low per line from passes E, H and I, re-ranked here. Unread stretches are counted
+## as low words, estimated from the glyph groups (about 14 words a line). "dipl." strings are in transcription_E/H/I.md.
+c185 L01 | ʔn~ ꞁ?z ꝼ z σ^∂ . b ꞁ z σ~ ʔ u ∂ u ɥ ∂ . ꞁ ꝍ σ~ ʔ u ∂ u ɥ ∂ z n z ʰ ꝍ ꞁ ∂ 8 ꝍ ꞁ : u ∂ ʰ .:. ʔꝍ~ 8 z ꝼ ʔ ∂ ꞩ : | Por la face. Blanc puevre, lonc puevre ana et oile de oliue et .:. Por de a[s]pe si- | For the face: white pepper, long pepper in equal parts, and olive oil ... For ... | high 13 (por blanc puevre lonc puevre ana et oile de oliue et por de), mid 2 (la face), low 2 (aspe, si-) | no
+c185 L02 | ꝼ: 8 σ ꞁ ∂ u g n~ . 9z z:ɥ∂ 8ꝍꞁ∂ . ʔ∂~ σ:ɥ∂ ꝗ~ u z~ ꝼ ꞁ u ꞁ : ꝍʔ ʰ b z σ~ ꞁσ ∂~ ꝼ ʰ ꞩ : ∂ꞁ | -fi de c[..]gn. Contra aire(?) gote. Pren cire qua[n..] ... et blanc ... et si .. | ... Against ... gout. Take wax ... | high 6 (de contra gote pren cire et), mid 3 (et blanc, si), low 6 (cie?gn, aire [LM top, sense open], qua~, 3 unread) | no
+c185 L03 | zꝍzσ ʰ ꝼ σ ? ꞩ ꝍ u ∂ σ . 9z ꞩz ʮ ∂ ʔ : ꞩ ꞩ : ∂ ɥ ʰ ʔ^ ꞁ∂ ʔ : ∂ ɥ ∂ . ʔn~ σ^∂ ꝼꝍ 8 z u ∂ ꞩ z u : n ∂ | [..] et [..] . Contra sa?e pissier et por le piere. Pren [..] de aue sauine(?) | ... Against ... pissing and against the stone. Take ... with water, savin(?) | high 9 (et contra pissier et por le piere pren de aue — de aue as 2), mid 0, low 6 (2 unread at start, sa?e [LM "sale", no sense], [..] after pren, sauine [LM top -12.2, the 5th sign still open]) | no
+c185 L04 | ꞁ ꝍ u ∂ u ɥ ∂ z ꝼ ꝼ ∂ z ʔ ∂ ʔ ꝼ : ʰ ʰ ꞁ ∂ ꝼ ∂ : ꞩ ꝼ^∂ ʰ ꝍ u ∂ ꝼ z ꞁ ∂ ʔ : [struck] ∂ . ꞩ : ꞁ ∂ ꞩ σ u : ꞩ ∂~ z u ∂ ʰ | lo{nc p}uevre(?) [..] et [..] et ouef a le(?) pie[..] . si les cuis en aue et | ... and egg ... then cook them in water and | high 9 (et et si les cuis en aue et), mid 1 (ouef), low 7 | no
+c185 L05 | 8 ꞁ z u ∂ . ꞩ: ʔ ꞁz ꝼ ∂ . z u ɥ σ ꞩ ∂ ꞁ ∂ 8 ꝼ ꝍ z~ ꝼ ʮ : ꞁ∂ ɯ∂ ꞩ ∂^ : . : ꞁ u u ∂ ∂ ꞁ ∂~ ɯ : ꞩ ꞩ : ꞁ u : 8 ∂ t | de laue . si p[..] . a[u]ec(?) sel de forment le me[s?] ... mis si [..] de [..] | of the water. Then ... with(?) salt, of wheat ... put ... | high 4 (de laue si de), mid 5 (sel, forment [LM top -1.8], le, mis, si), low 7 | no
+c185 L06 | ꝺ ꝼ u ∂ ꞁ∂ n ʰ^∂ ∂ z n : ʔ : ∂ t ʰ ∂ 8 ꝼ : ꝍ ꝍ z ꞁ z u : ∂ ꞁ ʰ ꞁ∂ ɯ∂ σ ꝼ z t ʔ ʰ ꞁ∂ ʮ z u ꝍ u z | [..] le [..] piet et [..] de [..] [..] et le me[..] [..] et le sauour | ... foot(?) and ... and the ... and the savour | high 6 (le piet et de et le), mid 3 (et le, sauour [LM top -10.2, next -15]), low 7 | no
+c185 L07 | ꞁz z ꞁ∂ ꞁ∂ σ∂ ꝼ z u ∂ . 9z ꞁz b z h ∂ ꞁ . ʔꝍ~ b ɥ : u ∂ 8 ꝼ ∂ : ꞁ ∂ ʰ ꞁ^ꝍ ꞩ : u ∂ ∂ ꞁ u ɯ z ꞩ ∂ ꝺ u ʰ | la [..] le [..] aue . Contra la [..] . Por [..] de f[..]e et [..] et | ... water. Against the ... For ... of ... and ... and | high 6 (aue contra la por de et), mid 2 (la, le), low 8 (incl. taheel, b4iue, feile: LM "feite/foile", not checked) | no
+c185 L08 | ꞁ∂ ũ σ z 8 ꞩ : z ∂ z ꞁ ʰ 8 b ꞁ z σ~ ʔ u ∂ u ɥ ∂ ʰ 8 ꞁ ꝍ u ∂ ꝼ^re n z ꝼ b z u ꞩ : ꞩ z : 8 t ꝍ t .:. b ∂ z h | [..] de [..] et de blanc puevre et de lo[nc p]uevre(?) [..] si [..] de tot .:. [..] | ... and of white pepper and of long pepper(?) ... of all ... | high 10 (de et de blanc puevre et de si de tot), mid 0, low 6 (louere: LM top "tendre", rejected as sense-free; 5 unread) | no
+c185 L09 | ∂ꞁ ꞩ: ꞁ∂ σu:ꞁ ∂ꞁ ꝼ∂u ʰ ꞁ∂ ꝼ∂u ∂ɯ^: ꞩ: ɯ∂ ꝼ^9 ꞁ∂ ɯꝍꞩ: hꝍ ɯꝍ: h∂t σꝼzt 8 u:∂ꝼ ꞁ∂ ɯ:∂z ʰ | [∂ꞁ] si le cuit [∂ꞁ] feu et le feu demi(?) si me[..] [..] le [..] [..] [..] de [..] le [..] et | ... let it cook ... on the fire and the fire ... | high 7 (si le cuit et le si de), mid 3 (feu x2 [LM: feu top on the 2nd, "son" on the 1st], le), low 9 | no
+c185 L10 | σzt tu ɯ∂ ꞩ ꞩzuꝼ^∂ ꞩ: ꞁ∂ σz∂ ʰ ꞁ∂ σu∂uɥ∂ bꝍ~ ʮ: ꞩ:ꞁ bu∂t ꞩ: ꝍz zꞁzt ꞁꝍ∂t | ca[u]t(?) [..] [..] [..] si le ca[u]d(?) et le cuevre bon(?) [..] si l[i] bu[e]t(?) si or [..] [..] | hot ... then heat it and cover it ... let him drink ... | high 4 (si le et le), mid 2 (cuevre, si), low 9 (LM: "cas"/"tre" for c-a-t/c-a-d: the Picard "caut/caud" with u not written is kept as the sense reading, low) | no
+c185 L11 | (E/H l.11) | Pren pom(?) de betone [..] [..] de [..] si le boi[ue] [..] uin . si garra . ℞ | Take ... of betony ... let him drink it ... wine; and he will be healed. | high 10 (pren de betone de si le boi uin si garra), low 5 | no
+c185 L12 | ʔu ʔ^ 8 ꞩ?zt ʰ u:υ ʰ z ʰꝍ~ 8 ꝍzt ʰzhut ꞩ: ꞁ∂ bꝍ: ʰ u∂ ꞁu∂ꝍ∂ɯzt ꞩ: 8zɥz . | Por [..] de [..] et uin et a[b]on(?) de [..] [..] si le boi[ue] [..] [..] si garra. | For ...: ... and wine and ... of ...; let him drink it ...; and he will be healed. | high 11 (por de et uin et de si le boi si garra), low 6 | no
+c185 L13 | ʔɥ~ ʔꝍ~ ʰ∂tꝍυ∂ ʔꝼ^ zʔ∂ ꞩ: ∂ꞁ σu:ꞩ z~ ꞩz σu: ꞩ:ꞁ∂ ∂ bꝍ: σzt^ ꞩ: 8zɥz . ꝍz ꞁ∂ | Pren po[n](?) betone [..] [..] si [..] cuis en(?) [..] [..] boi[ue] ca[u]t si garra. Contra le | Take ... betony ... cook it in ...; let him drink it hot; and he will be healed. Against the | high 8 (pren betone si cuis boi si garra le), mid 3 (en, contra, caut [LM top "caut" -5.2 when the u is given, "tat" without]), low 6 | no
+c185 L14 | ɯzꞁ ∂ꞁ ʔ:ꞩɥꞁz ꞁσ∂ ʰ ꞁꝍꝼ ʰ zʔ:uz∂ . ʔn~ ʰꝍ∂ꞁ^ ʰ Yꝍzꝍzt ʰ ꞁ∂zzuꞁ: ꞁ∂ ꞩ: ∂zꞁ | mal [∂ꞁ] pis[..] [..] et [..] et [..] . Pren [..] et [..] et [..] le [..] si [..] | [Against the] ... complaint ... Take ... | high 6 (mal et et pren et et), mid 2 (le, si), low 8 (pis-: LM "pisvsa", nothing) | no
+c185 L15 | σu:ꞩ ∂~ zu∂ zʔꞁ^ ꞁ∂ σꝼꞁ∂ ʰ ɯ∂ zꞁ∂uσ~ꝍz .:. ʔꝍ~ ʰ ɯ∂ ∂ꝼ^ σꞁꞁσ ʰ ꞁ∂ bꝍ: σzꝼꞁ | cuis en aue ap[res](?) le [..] et me[..] [..] .:. Por [..] et me[..] [..] [..] et le boi[..] [..] | Cook it in water, afterwards(?) the ... For ... and let him drink ... | high 8 (cuis en aue le et por et et), mid 2 (le boi), low 8 | no
+c185 L16 | (E/H l.16) | [..] et [..] . ℞ . Por [..] [..] [..] piet de caual . et . si [..] cu[i]s en aue | ... For ...: horse's foot (coltsfoot) ... and ... cook it in water | high 9 (et por piet de caual et si en aue), mid 1 (cuis), low 6 | no
+c185 L17 | zuꝍσ ꝍz8∂ ʰ σꝍ∂z σ∂ꞁꞩ^ zu∂ bꝍz ꞁzt ꝍ~ 8 ꞩꝍ∂t ʰ ꞁ∂ bꝍ: σz∂ . ʔ: ꝍz ꝍY | auoc orge et [..] [..] aue [..] [..] de so[e]t(?) et le boi ca[u]d(?) . pi[..] [..] [..] | with barley and ... water ... and let him drink it hot ... | high 8 (orge et aue de et le boi), mid 1 (auoc), low 8 (coda, celt [LM "cest", not checked], bor, lato~, soet, caud, 2 unread) | no
+c185 L18 | bꞩ∂Y . σu:ꞩ bztn∂ ʰ ɯ∂ ꞩ:ʔ . ꝍz σ:ꞁuzt ∂~ɯ:u∂^z:ɥ . ɯ∂∂ ∂~ z:ꞩ :.: ꝍz | [..] . cuis batue(?) et [..] [..] . or [..] en [..] . [..] en [..] | ... cook ... beaten(?) and ... | high 3 (cuis et en), mid 2 (batue [LM top -8.3, next -16], en), low 9. LM "bled/bles" for the first word rejected: on work/r4/L18a.png the second sign is an arched h-like stroke, not the narrow l | no
+c185 L19 | (E/I l.19) | et .i. noit(?) ap[res] le sue(?) .:. Por [..] et puet(?) en [..] et ap[..] [..] si [..] .:. | and one night after ... For ... and ... in ... | high 6 (et i le por et en), mid 2 (apres, puet [LM top -0.1]), low 7 (noit/uoit tie in the LM) | no
+c185 L20 | (E l.20) | et .:.:. [..] . [..] [..] [..] et [..] . Por [..] [..] [..] | ... | high 3, low 9 | no
+c185 L21 | (E l.21) | [..] pure(?) et [..] [..] et de pur[..]e de [..] de cier(?) auoc(?) le . si b[oiu]e en [..] | ... and of purée(?) ... let him drink it in ... | high 8 (et et de de de le si en), mid 1 (boive), low 7 | no
+c185 L22 | ꝍz zɥ∂ꝍz 8 ꝍɥ:n∂ . 9ɯ∂∂∂ nꝍ:zꞁ ꝑσ∂: ∂Y ʰ 8 zꞁɯz∂∂Y . ℞ . ꝍꝍ~ | Contra ardor de orine . [9]mede(?) [..] [..] [..] et de almandes . ℞ . Contra | Against burning of the urine: ... and of almonds. ℞. Against | high 7 (contra ardor de orine et de contra), mid 1 (almandes, LM top -17.2, next -22), low 4 | no
+c185 L23 | ꞁ∂ ɥꝍY∂ . ʔ∂~ u:∂ 8 ∂ꝍ~σ ʰ 8 bꞁ∂ꞩ ꞩꝍ8^ ʰ ɯ:ꞩ∂∂ꝼ 8 ꝍ∂ꝼ ʰ buɥ∂ 8 ɯz! | le rose . Pren uie(?) de [..] et de bles [..] et mi[o]e[l](?) de oef et bure de mai | [Against] erysipelas. Take ... of ... and of wheat ... and egg yolk(?) and May butter | high 13 (le rose pren de et de bles et de oef et bure de mai), low 4. On work/r4/L23m.png the word before "de oef" is five signs m, :, a small loop, ∂, a tall sign: "mioel" (yolk, Old French moiel/mioel) is the shape fit, but fro-1200 prefers "miel" (4 letters, does not fit the count) and its corpora do not have "moiel d'oef": left low. LM "dont" for ∂ꝍ~σ rejected (the last sign is the barred c-bowl on L23a.png, not t); "son" for ꞩꝍ8^ rejected (the third sign is the 8/g with a superscript) | no
+c185 L24 | (E l.24) | si [..] [..] [..] et [..] [..] [..] [..] si [..] et [..] [..] . ℞ . Contra | ... | high 4, low 10 | no
+c185 L25 | ꞁσ∂ꞩ ꝍꝼ∂ɥ . 9ʒ ꝼꝍuꞁz∂ . ʰ . : zꝍ ʰ 8 : ʔɥ zꝼzu∂ ꞩ∂ʔ∂ꞁꝍ8u . ℞ ʔ:zu∂ꝍ: ʰꞩ | [..] [..] . con[..] . et . [..] et de [..] [..] [..] . ℞ . [..] et [..] | ... | high 3 (et et de), low 9 (LM "confoudre" for 9foulae needs l->d: not accepted) | no
+c185 L26 | ʔ∂Y . ꞁʰ∂ : ʔzɯ . ʰ . 9 z ʰ σꝍꞁɥz ʰ b:ꞁ∂ . ℞ . ꝍz z∂Yꝺꞁ z∂~σ∂ꞁz : . ʔɥ~∂∂ | pes(?) . [..] . [..] . et . Contra f[leume](?) et col[r]a(?) et bile . ℞ . Contra [..] [..] . Pren[..] | ... Against phlegm(?), choler(?) and bile ... | high 5 (et contra et et contra), mid 2 (bile [LM top -12.3], pren), low 7 | no
+c185 L27 | (E l.27) | [..] la blance(?) [..] . Contra [..] . [..] [..] | ... the white ... Against ... | high 2, low 6 | no
+c185 L28 | (E l.28) | et [..] [..] [..] [..] [..] [..] si garat(?) [..] et [..] Por(?) | ... | high 3, low 10 | no
+c185 L29 | ɯ:ꞁ∂ ʔ∂~ ꞩz8∂ zυz ʰ ꞁ∂^ ʰ ꝺz∂: Yuσu 9u:ꝍꝍ z∂ zσσ∂ꞩ ::: . zσσ∂ꞩ + | mile(?) Pren sage ana et le et [..] [..] [..] [..] acces ::: . acces + | ... take sage in equal parts and ... "acces" three times, "acces", cross | high 9 (pren sage ana et le et acces iii acces), low 5 (LM ranks "mise" for m:le; "miel" is not reached; nothing accepted) | no
+c185 L30 | σꝍꞁ:∂ ! ∂:uɯσ ʰ . ꞩ: . ʰ ꝍ▬n∂~ ꞁub.. ꞁuuz ꞩ^ ꝍz∂u∂ꞁ∂ ʰ 9uɯzꞁꝼ ꞩ∂.. uzꞁ:ꞁꞩ ℞ . | colie(?) [..] et . si . et [..] [..] [..] [..] [..] et con[..] [..] [..] ℞ . | ... | high 4 (et si et et), low 10 (colie: LM top -12.1, not checked against the crop, kept low) | no
+c185 L31 | ∂ꞁ^o . zσσ 9Y∂z: . ɯ: . ʔꞁz zυz ʰ . ʰ . ꞁzʔ ꞁ∂:ꝍ ʔ8 Ybz∂ :: ꞁ .:. ʔꝍ~ ꝍz ʰ z ꞩꝍ | [..] . acc[es] [..] . mi . pl[.](?) ana et . et . [..] [..] [..] [..] .:. Por [..] [..] | ... | high 5 (acc(es) mi ana et et), mid 1 (por), low 8 | no
+c185 L32 | (E l.32) | et apre[s](?) [..] [..] :::. et le [..] et [..] et [..] | ... | high 5, low 6 | no
+c185 L33 | (E/I l.33) | not read | ... | low 14 | no
+c185 L34 | ʔꝍꞁz : σ : ʰ ꞩꝍ ʰ ꞁzσꞩꞁꝍꝍꞁ ʰ 8 ʔ~ z ʰ ∂σꝍ: bꝍ:∂ ʔʰ:Y ʰ . ꝼ . ʰ . Y . Y | [..] et [..] et [..] et [..] [..] boie p[u]is(?) et . f . h . s . s | ... let him drink ... then(?) and f h s s | high 5 (et et et de et), mid 1 (boie: LM "beie"/"boie" tie), low 6 (letter string counted as one low item) | no
+c185 L35 | : . ʔꞁuσ: ϙ ∂ꞁzt ꞁbu ʰ ꞁbu^∂ ꞁ ʰ zꞁʔ∂ ʰ ∂ 9ʔ ʰ ꞩ ∂ꞁzt ꞁ:bu~ ʔꞁz : ʰ : ꞁꞩ | [..] . [∂ꞁzt ꞁbu] et [..] et [..] et [..] et [..] [∂ꞁzt ꞁbu] [..] | ... (a charm formula written twice) | high 4, low 10 (LM: "elat/etat thu" for the formula; no Old French or Latin sense, nothing accepted) | no
+c185 L36 | (E l.36) | [..] et [..] si [..] . ℞ . [..] [..] | ... | high 2, low 10 | no
+c185 L37 | (E/I l.37) | de [..] et [..] et [..] et [..] [..] + | ... | high 4, low 8 | no
+c185 L38 | ∂Y ꞁ∂Y ! ʰ∂Y ʰ .. ∂Y Y ʔ: ∂Y ꝍɯ∂ : ꝍz zꞁuzY ꞩ: ꞁ∂Y σzt 8zɥ:ꞩz . 8u: . ꝍztzꝼ | [..] les [..] et [..] pies (c)ome(?) . or [..] si les [..] gari[r]a(?) . de ui(?) . [..] | ... the ... feet(?) ... and he will be healed(?) ... | high 4 (les et si les), mid 1 (pies), low 8 (gari?a: LM garisa -16.8 / garita -17.4, neither a form; "garira" by sense stays low) | no
+c185 L39 | (E l.39) | [..] . ℞ . et [..] . et . de [..] et le [..] .:. et [..] et demi(?) Por(?) [..] et | ... | high 6, low 7 | no
+c185 L40 | :∂: ɯꝍꞁꝍ ʰ : ꞁ∂ ℞ ꞩY): ∂ꝼ . ℞ ʰ ∂ꞁ ꞁ∂ꞩ: ꞁ∂ uzzY∂ꞁz uꝍ:ꞁ:∂ɥ . :. nꝍ:ʰ | [..] [..] et : le ℞ [..] . ℞ et [..] [..] le ua[i]ssel(?) [..] .:. noit(?) | ... the vessel(?) ... | high 3 (et le et), mid 1 (le), low 6 | no
+c185 L41 | (E l.41) | [..] co(m)mande(?) .:. [..] [..] [..] et boi[..] et [..] et les [..] | ... | high 3 (et et les), mid 1 (boi..), low 7 (comande: LM top -7.3, sense open) | no
+
+## Measured
+Counting: c179 and c180 word totals are read3's (sign groups between spaces, unread stretches included); c185 totals are
+the per-line counts above (unread stretches estimated at about 14 words a line). "Read" = high + mid.
+LM words = words placed by the language model and accepted after the crop check; they are included in high/mid/low.
+
+| page | words | high | mid | low (incl. unread) | read (high+mid) | LM words accepted |
+|---|---|---|---|---|---|---|
+| c179 (85r lower block) | 144 | 61 | 34 | 49 | 95 = 66% (read3: 94 = 65%) | 1 (vie, L11) |
+| c180 (85v) | 225 | 40 | 62 | 123 | 102 = 45% (unchanged) | 0 |
+| c185 (88r) | 589 | 245 | 43 | 301 | 288 = 49% | 0 |
+
+c185 has no earlier word count to compare with: passes E/H/I counted letters (H: about 26% of letters confident, about 32%
+with the likely words). The 49% here is a word share and counts the short function words (et, de, si, le), which are
+most of the high words. None of the three pages meets the read bar (95%).
+
+LM rankings that confirmed an existing reading without changing it (not counted as LM words): fro-1200 ranks first
+benoite (c179 L07), saintes (c179 L14), doint (c180 L01), dira (c180 L08), noire (c180 L27), forment (c185 L05),
+sauour (c185 L06), batue (c185 L18), puet (c185 L19), almandes (c185 L22), bile (c185 L26), caut (c185 L13, when the u
+is supplied), colie (c185 L30), comande (c185 L41).
+
+## Changes
+Against read3_c179_c180.txt (c179, c180) and transcription_E/H/I.md (c185):
+1. c179 L11: "v : e" (unread) -> vie{LM} (life), mid. fro-1200 ranks it first (-0.9 against -5.7); the crop (g179_L11,
+   x 860-960) shows three signs, a raised-stem v, the colon i and an arched-top bowl (e), as the word needs.
+2. Rejected after the crop check (LM proposal, image disagrees): c180 L21 "dame" for l'anme (first sign narrow l);
+   c180 L11 "males" (first sign a tall flagged stem, no m); c180 L25 "etre" (fourth sign is the Y-fork) and "male" (no m);
+   c185 L18 "bled/bles" (second sign arched, not l); c185 L23 "dont" (final sign is a barred c, not t) and "son" (third
+   sign is the 8/g with a superscript); c179 L16 "vif" (the last sign matches the t of "mort" on the same line).
+3. Not accepted without an image check (LM top, but needs a penalised substitution or gives no sense): premier (c179 L01),
+   la for sa (c179 L03), dit for g:s (c179 L07), faire (c179 L08), fait (c179 L15), soit/sont (c180 L02, L27), les fait
+   (c180 L14), tendre (c185 L08), cest (c185 L17), confoudre (c185 L25), mise (c185 L29), elat thu (c185 L35).
+4. c185 L23: new candidate mi[o]e[l] (egg yolk, Old French moiel/mioel) before "de oef", from the five-sign count on the
+   crop; held low because the model prefers "miel" and its corpora do not attest the form.
+5. Tools and data added: lang model fro-1200 (lang/models.json, 9 new sources in lang/sources.json), tools/frodecode.py,
+   readings/lex_fro.txt, work/fro_in.txt and work/fro_out.txt (the full candidate lists).

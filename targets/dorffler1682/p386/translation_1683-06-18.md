@@ -1,0 +1,5 @@
+[?the Lithuanian] Master of the Horse Sapieha signed with this clause, that the Swedish troops should be allowed no passage through Lithuania. *In doing so he used these words, that* [?there] they had even then been dreaming of the devil.
+
+*He therefore held it most advisable that* Your Royal Majesty should have it [?spread about] and proclaimed everywhere that *You* meant to come to the help of the Crown of Poland against the Turk with a considerable force. *The* King of Poland, *taking his ground* on such reports, or on a letter if Your Royal Majesty *were to write* so to him Yourself, could *then* the more easily [?] bring the Lithuanians to allow such a march through unhindered. *Afterwards, once the* troops were in Poland, [?a] report could be *put about that they*, the Elector having taken up arms against Your Royal Majesty together with Denmark, must turn back again and meet the enemy's invasion. *Under this pretext, he thought,* the expedition to Prussia could go forward.
+
+*Tomorrow he will go out with me to Villa Nova;* there I shall learn how the King is minded

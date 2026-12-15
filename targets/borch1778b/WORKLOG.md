@@ -1,0 +1,9 @@
+# WORKLOG - `borch1778b` (Catalogue #4555)
+
+- **Stage 01:** Audited Catalogue `#4555` (0 competing GitHub hits), verified `C:\cyphersolver` read-only baseline, extracted August 1778 historical context from Kurkowski (2021), AGAD t. 24, and Noyes (2021).
+- **Stage 02:** Rendered `pp. 633-634` at 300 DPI (`frames.tsv`), verified page boundaries (`p. 632` / `p. 635`), sliced 12 high-zoom 4x bands, ran dual zero-context passes (`687/695 = 98.85%` agreement), reconciled all discrepancies at 6x zoom, locked `transcription_v1.txt`.
+- **Stage 03:** Proved 7-prefix null family (72 tokens across 32 distinct codes, 0 in `borch1778`), scanned `pp. 518-519` crib (`314=Monsieur`, `662=gi`, `526=h`), corrected 4 sibling values (`668=bo`, `631=hu`, `516=he`, `526=h`), anchored `n>=2` extensions (`677/695 = 97.41%` decoded).
+- **Stage 04-05:** Ran `docs/_validate.py` (`fr-modern`, full + `--control` + sibling-only), 9,999-control 7-prefix null permutation test, `docs/_check_reading.py`, and `docs/_replay.py --check` (`0` unmarked diffs).
+- **Stage 06:** Generated `reports/VISUAL_PROOF_SHEET.png` outside bundle, assembled clean bundle + `verify_4555.py` + `SHA256SUMS.txt` + `submission/borch1778b_impossiblebearclaw.zip`, and passed all 6 final gates.
+- **Stage 07:** Upgraded 4 truncated sibling key values (`25=ou`, `64=ja`, `624=ci`, `148=a`), re-segmented `Monsieur Ennin exc[?588]té` (Pierre-Michel Hennin), and documented cursive numeral codewords (`Xe=un`, `far.=deux`).
+- **Stage 08 (Post-#1505 Follow-Up):** Synced merged `#1505` baseline (shared key v3, `decode_v2.txt`, `91.5%` word-level share / `23` holes in `249` words), verified all 5 marked places and all 12 blotted/smudged spots at 15x zoom (`reports/FIVE_MARKED_AND_BLOTS_15X.png`), reconciled pre-frozen vs v3 7-prefix null permutation tests, updated `verify_4555.py` and `SHA256SUMS.txt`, and re-passed all 6 gates.

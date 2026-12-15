@@ -15,6 +15,12 @@ ATLAS = ROOT / 'docs' / 'atlas.json'
 
 # places added with the 25 Oct 2026 backfill (lat, lon); names are what the atlas shows
 NEW_PLACES = {
+    'Kiel': [54.323, 10.123],  # dresden1913: S.M.S. Dresden, sent from Kiel to the Adriatic, radios Berlin through Neumünster, 10 Apr 1913
+    'Ankara': [39.93, 32.86],  # alifuad1921: Ali Fuad's report from Moscow to Ankara, 1921
+    'New Orleans': [29.951, -90.072],  # hyde1818: Hyde de Neuville at Washington to the consul at New Orleans, 26 Jan 1820
+    'Qaen': [33.726, 59.184], 'Isfahan': [32.655, 51.668],  # kain1915: telegram from Kain (Qaen) to the German consulate at Isfahan, about 27 Jul 1915
+    'Anklam': [53.856, 13.689],  # tocht1676: Van der Tocht at the headquarters near Anklam to Fagel, 21/31 Aug 1676
+    'Bourg-sur-Gironde': [45.041, -0.559],  # colbert1650: relation dated Bourg, 12 Sept 1650
     'Mobile, Alabama': [30.695, -88.040], 'Tuscumbia, Alabama': [34.731, -87.703],  # maury1864: Maury at Mobile to Beauregard at Tuscumbia, 13 Nov 1864 (both places are on the telegram form)
     'Sanaa': [15.369, 44.191],  # hpbk1896: Yildiz Palace telegrams to the Yemen vilayet (seat at Sanaa)
     'Carillon': [43.842, -73.388],  # montcalm1758c: Montcalm at the camp of Fort Carillon (Ticonderoga), 1 Sep 1758
@@ -39,6 +45,7 @@ NEW_PLACES = {
     'Monte Estoril': [38.705, -9.397], 'Oran': [35.697, -0.633], 'Bussaco': [40.3775, -8.3692], 'Sintra': [38.7876, -9.3906],  # Portuguese royal telegrams 1903-10
     'Martinique': [14.602, -61.071],  # Fort-Royal (Fort-de-France), seat of the governor and intendant of the Windward Islands
     'Mexico City': [19.433, -99.133],  # US legation, Ellis 1836-39
+    'Monterrey': [25.671, -100.309],  # Madero family, 1910 (madero1910)
     'Batavia': [-6.13, 106.81],  # batavia1800: Batavia (today Jakarta), seat of the Governor-General
     'Fürstenau': [49.664, 9.003],  # Schloss Fürstenau, Michelstadt (Odenwald)
     'Potsdam': [52.391, 13.065], 'Emmerich': [51.835, 6.245], 'Lyon': [45.764, 4.836], 'Prague': [50.088, 14.42], 'Breslau': [51.11, 17.03], 'Danzig': [54.35, 18.65],
@@ -52,6 +59,7 @@ NEW_PLACES = {
     'Saint-Aignan': [47.269, 1.376], 'Châlons': [48.957, 4.363], 'Brouage': [45.862, -1.069], 'Randan': [46.017, 3.355],
     'Hof': [50.313, 11.912], 'Monaco': [43.733, 7.417], 'Basle': [47.559, 7.588], 'Bolton Castle': [54.322, -1.954],
     'Greenwich': [51.477, 0.0], 'Nonsuch': [51.35, -0.235], 'Dorking': [51.232, -0.331], 'Jargeau': [47.863, 2.128],
+    'Béziers': [43.344, 3.216],
     'Saumur': [47.26, -0.077], 'Angers': [47.473, -0.554], 'Strasbourg': [48.573, 7.752], 'Noirmoutier': [47.0, -2.25],
     'Sondrio': [46.17, 9.872], 'Compiègne': [49.418, 2.826], 'Agen': [44.203, 0.616], 'Landriano': [45.311, 9.26], 'Locate': [45.351, 9.226],
     'Jackson, Mississippi': [32.299, -90.185], 'Richmond, Virginia': [37.541, -77.436], 'Manassas': [38.751, -77.475],
@@ -64,6 +72,13 @@ NEW_PLACES = {
     'Manila': [14.5995, 120.9842], 'Fort Leavenworth': [39.3558, -94.9170],  # mauborgne1915: Manila to the Army Signal School, 1915
     'Amiens': [49.894, 2.296],  # acciaiuoli1513: the French court at Amiens, October 1513
     'Utrecht': [52.091, 5.122],  # dumas1777: Dumas's first report to the Committee, dated from Utrecht, 30 April 1776
+    'Great Barrington, Massachusetts': [42.196, -73.362], 'Canaan, Connecticut': [42.027, -73.329],  # briggs1905: postcard postmarked Great Barrington to Briggs at Canaan, 12 Aug 1905
+    'Celaya': [20.5235, -100.8157],  # obregon1923: Obregón at Celaya, Guanajuato, to Serrano in Mexico City, 14 Nov 1923
+    'Agua Prieta': [31.3267, -109.5480],  # calles1916: Calles at Agua Prieta, Sonora, to Obregón at Ciudad Juárez, 10 May 1916
+    'Ciudad Juárez': [31.6904, -106.4245],  # calles1916, carranza1916, gonzalez1916: Obregón's headquarters in May 1916
+    'Oaxaca': [17.0732, -96.7266],  # castro1916: Castro at Oaxaca
+    'Durango': [24.0277, -104.6532],  # gonzalez1916: the governor's telegram No. 8 to Obregón, 8 May 1916
+    'Deutschlandsberg': [46.8133, 15.2167],  # deutschlandsberg1901: postcard posted at Deutsch-Landsberg, 29 July 1901
 }
 # words in a route that stand for a gazetteer place
 ALIASES = {
@@ -136,6 +151,7 @@ def sync(pages=None):
     drawn = {l['slug'] for l in hand}; gen = []; used = set()
     for f, p in profiles():
         slug = f.parent.name
+        if slug not in pages: slug = slug.replace('_', '-')   # page slugs use '-' where folders use '_' (paets1673_feb)
         if slug not in pages or slug in drawn: continue
         for d in p.get('documents') or []:
             a, b = ends_of(d, names); y = year_of(d)

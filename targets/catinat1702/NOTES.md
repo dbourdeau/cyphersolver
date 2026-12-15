@@ -34,7 +34,9 @@ lieutenant general was in Italy (Mantua) in 1702 (Tomokiyo, thread comment 20, a
 - `research_found.md`: the archive and print search (sources searched, negatives included).
 
 ## Statistics (2016 thread, recomputed)
-186 distinct, 64 singletons, IC 0.0086. Top: 50 x18, 28 x17, 22 x14, 13 x14, 30 x12, 84 x11, 393 x10. 252 tokens are
+185 distinct, 63 singletons, IC 0.0087 (recounted from `tokens.json` on 7 Dec 2026, after the two image corrections;
+the first count, 186 / 64 / 0.0086, was made before them). Top: 50 x18, 28 x17, 13 x15, 22 x14, 30 x12, 84 x11,
+393 x10, 14 x10. 252 tokens are
 <= 99, in 141 runs of 1-6. Two long repeats give the homophones 10=17, 22=277, 101=350 (Thomas, Tomokiyo).
 
 ## What was tried (all failed or inconclusive)
@@ -54,7 +56,7 @@ distribution. A sibling is the realistic route.
 
 ## Remaining gaps
 The whole despatch (591 figures) is unread. Blocker: **no key material**. No sibling letter, key sheet or clear copy has
-been found, and a ciphertext-only attack on a nomenclator with 186 distinct groups in 591 tokens fails on matched
+been found, and a ciphertext-only attack on a nomenclator with 185 distinct groups in 591 tokens fails on matched
 controls.
 
 ## Escalation

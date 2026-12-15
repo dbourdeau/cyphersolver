@@ -2,7 +2,7 @@
 
 Catalogue 4317 · The National Archives, SP 53/10/99 · Anne Percy, Countess of Northumberland
 
-**Reading recovered across both ciphered pages, including the postscript.** William K. Boyd had already printed the substance of all the passages in 1907. He labels the letter “Cipher, deciphered.” The catalogue’s earlier suggestion that Lasry, Biermann and Tomokiyo cited a clear-text passage can be corrected: their note 325 quotes the disclosure of the queen’s servants, which falls inside the first cipher block. [Manuscript photographs, Scott, PDF pp. 340–342](https://theses.gla.ac.uk/8463/1/2017ScottPhD.pdf#page=340) · [Boyd, Calendar of the State Papers Relating to Scotland, vol. V, no. 282, pp. 250–252](https://electricscotland.com/history/records/Calendar_of_the_State_Papers_Relating_to05.pdf#page=282) · [Lasry et al., note 325](https://doi.org/10.1080/01611194.2022.2160677)
+**Reading recovered across both ciphered pages, including the postscript; method: key recovered from external plaintext.** William K. Boyd had already printed the substance of all the passages in 1907. He labels the letter “Cipher, deciphered.” Boyd’s printed decipherment existed before this work and was consulted to resolve doubtful letters, abbreviated expressions and references, so the outcome is recorded as a key recovered with external plaintext, not from the ciphertext alone (decided 15 Dec 2026; the profile first said ciphertext-only). The catalogue’s earlier suggestion that Lasry, Biermann and Tomokiyo cited a clear-text passage can be corrected: their note 325 quotes the disclosure of the queen’s servants, which falls inside the first cipher block. [Manuscript photographs, Scott, PDF pp. 340–342](https://theses.gla.ac.uk/8463/1/2017ScottPhD.pdf#page=340) · [Boyd, Calendar of the State Papers Relating to Scotland, vol. V, no. 282, pp. 250–252](https://electricscotland.com/history/records/Calendar_of_the_State_Papers_Relating_to05.pdf#page=282) · [Lasry et al., note 325](https://doi.org/10.1080/01611194.2022.2160677)
 
 ## The cipher passages in manuscript order
 
@@ -20,7 +20,7 @@ This is a modern-English rendering. The reconstructed alphabet supplies the cont
 
 ## How to check the reading
 
-I transcribed the signs from Scott’s photographs and searched substitution keys using English four-letter sequences trained on a portion of Scott’s thesis. The search allowed more than one sign per letter. It yielded the Lord Seaton and Flanders passage before I consulted Boyd’s entry. The same substitution reads across changes of subject and over manuscript line breaks. The following examples use the sign labels in [the line-by-line working transcription](alignment.txt).
+I transcribed the signs from Scott’s photographs and searched substitution keys using English four-letter sequences trained on a portion of Scott’s thesis. The search allowed more than one sign per letter. It yielded the Lord Seaton and Flanders passage before I consulted Boyd’s entry (the author’s statement; it cannot be checked). Boyd was then consulted on 7 Dec 2026 for the doubtful letters and references. The same substitution reads across changes of subject and over manuscript line breaks. The following examples use the sign labels in [the line-by-line working transcription](alignment.txt).
 
 | Location | Signs | Literal output | Reading |
 |---|---|---|---|
@@ -42,4 +42,14 @@ Boyd gives the contents in modernized and sometimes rearranged form. The manuscr
 - ?, y and overwritten forms (especially page one, rows 10, 12, 15 and 18, and the folded postscript) - read: uncertain; checked: image, decode, Boyd; the diplomatic reading brackets editorial restorations. The alignment preserves the rough working shapes.
 - e/b, c/o and O/X (both pages) - read: provisional where the transcript produces a malformed word; checked: image, decode, Boyd; consult the literal output alongside the edited reading.
 
-The entire ciphertext was available during reconstruction. A prospective held-out test on this letter is unavailable. Boyd corroborates the message independently. The scored replay treats the word for the queen as an expansion and the unidentified man's sign as a hole.
+The entire ciphertext was available during reconstruction. A prospective held-out test on this letter is unavailable. Boyd’s printed decipherment was available throughout and was used, so it corroborates the message but is not independent of the reading. The scored replay treats the word for the queen as an expansion and the unidentified man's sign as a hole.
+
+## Remaining gaps
+
+- The circled-cross person sign (page one, row 17) is unnamed here and in Boyd; blocker: no identification in the sources seen.
+- 32 of 341 scored words carry editorial marks in the replay (restorations, contextual expansions such as the queen's sign); they rest on Boyd's printed account and the context, not on a clean sign value.
+- Scott's thesis photographs are the only images seen; the original in TNA SP 53/10/99 was not consulted.
+
+## Escalation
+
+Steps taken: transcription from Scott's photographs, annealing search with English four-letter scores, a statistical validation (docs/_validate.py), comparison with Boyd. Siblings, clear pages and known keys: the clear English around the cipher and Boyd's calendar were used; no sibling key is known for this letter. Nothing further is open that outside material would settle.

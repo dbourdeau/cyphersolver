@@ -7,6 +7,9 @@ Each source is resolved to lang/corpora/<id>.txt (git-ignored). A recipe may giv
     dta        [ids]      Deutsches Textarchiv plain text (book/download_txt/<id>), cookie gate passed, markup cleaned
     local      [globs]    files a target already downloaded, relative to the repository root
     dehyphenate true      join words hyphenated across line breaks (raw OCR)
+    lines      [a, b]     keep only lines a..b (1-based, inclusive) of each fetched part: cuts a modern
+                          introduction, glossary or apparatus off an edition's OCR, or one article out of a journal volume
+    drop_latin true       drop OCR lines that read as Latin (facing or footnoted Latin originals in vernacular editions)
 'local' is tried first, so nothing is downloaded twice. Because corpora are git-ignored they exist only in the
 checkout that fetched them: set CYPHER_CORPUS_ROOTS (os.pathsep-separated) to search other checkouts too.
     python -m lang.corpora                 # status of every source
@@ -65,6 +68,24 @@ def _local(globs):
     return None
 
 
+LATIN_WORDS = set('quod quia autem enim eius ejus atque ergo dixit ait sed nobis vobis illis dominus domini deus dei '
+                  'tibi mihi sicut erat esse etiam vero igitur ab ex quae quam quoque nam omnes omnia eorum illum '
+                  'ipse ipsa ipsum eum eam dicens'.split())   # not est, qui, non, cum, in: Old French has them
+VERNACULAR_WORDS = set('li lo la le les del des ke ki si ne mais tot tote totes uos vos nos il ele cil cele sa son ses '
+                       'por pur cest ceste mult molt ont unt fu fut'.split())
+
+
+def drop_latin(t):
+    keep = []
+    for line in t.split(chr(10)):
+        w = re.findall(r"[a-zäöüéèàç]+", line.lower())
+        lat = sum(x in LATIN_WORDS for x in w)
+        ver = sum(x in VERNACULAR_WORDS for x in w)
+        if not (lat >= 2 and lat > 2 * ver):
+            keep.append(line)
+    return '\n'.join(keep)
+
+
 def fetch(sid, force=False):
     out = os.path.join(STORE, sid + '.txt')
     if os.path.exists(out) and not force:
@@ -81,6 +102,11 @@ def fetch(sid, force=False):
             parts.append(_get(u))
         for i in src.get('dta', []):
             parts.append(_get_dta(i))
+    if src.get('lines'):
+        a, b = src['lines']
+        parts = ['\n'.join(p.split(chr(10))[a - 1:b]) for p in parts]
+    if src.get('drop_latin'):
+        parts = [drop_latin(p) for p in parts]
     if src.get('dehyphenate'):
         parts = [re.sub(r'-\s*\n\s*', '', p) for p in parts]   # OCR text: join words split at line ends
     if not parts:

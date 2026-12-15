@@ -1,5 +1,7 @@
 # Le Tellier -> Marquis de Castelnau, 12 May 1657 — tracker item #15
 
+Status: attempted, open (15 Sept 2026; status line added 9 Dec 2026). Not deciphered: the Le Tellier-Colbert 1650 table gives gibberish and the alphabetical-syllabary offset search scores as noise; 202 tokens are too short without a known plaintext.
+
 Not to be confused with `targets/letellier1644/`: Le Tellier to Marca, 26 April 1644 (BnF Baluze 103 f. 50), a
 different cipher (Tomokiyo's Le Tellier-Marca table of 1644), with its own page letellier1644.html.
 

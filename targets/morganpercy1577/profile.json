@@ -66,7 +66,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in print",
-   "where": "Boyd (1907), no. 282.",
+   "where": "Boyd (1907), no. 282, printing the substance of every cipher passage; consulted on 7 Dec 2026 for doubtful letters and references.",
    "found": "during attempt",
    "used": true
   },
@@ -153,8 +153,8 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.478; polyphony 0.0; 8 unread tokens left out; annealer on the real text from random keys reached -3.705"
   },
-  "method": "key recovered from ciphertext-only",
-  "method_basis": "The sign search recovered continuous English before consultation of Boyd’s text. Boyd supplied or confirmed doubtful words and historical references.",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "Boyd (1907) had already printed the substance of every cipher passage and was consulted on 7 Dec 2026 for doubtful letters, abbreviated expressions and references. The sign search had by then produced the Lord Seaton and Flanders passage (the author's statement; not independently checkable), but the whole letter was available during reconstruction and Boyd's printed decipherment was used to resolve doubtful letters, so the key is recorded as recovered with external plaintext, not from the ciphertext alone.",
   "contribution": [
    "transcription",
    "key recovered",
@@ -166,12 +166,17 @@
    "key confirms",
    "statistical test"
   ],
-  "notes": "All passages have an earlier printed decipherment. No prospective holdout.",
+  "notes": "All passages have an earlier printed decipherment (Boyd, 1907), which was consulted during the work. No prospective holdout. Method changed from ciphertext-only to external plaintext on 15 Dec 2026 at the maintainer's decision, because the printed decipherment was used.",
   "credits": [
    {
     "who": "boyd",
     "role": "key or decipherment used",
-    "note": "Published the sense of all the cipher blocks in Calendar V, no. 282 (1907)."
+    "note": "Published the sense of all the cipher blocks in Calendar V, no. 282 (1907); consulted for doubtful letters and references."
+   },
+   {
+    "who": "jadescott",
+    "role": "transcription",
+    "note": "Manuscript photographs and transcription of the clear text, Glasgow PhD thesis (2017), PDF pp. 340-346; the cipher blocks are placeholders there."
    }
   ],
   "texts": [

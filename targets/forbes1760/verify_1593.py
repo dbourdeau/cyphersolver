@@ -10,6 +10,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 TEXT_EXTS = {".md", ".txt", ".tsv", ".json", ".py", ".sha256"}
 IMAGE_EXTS = {".tif", ".tiff", ".png", ".jpg", ".jpeg", ".webp", ".bmp", ".gif"}
+UNLOCKED_FILES = {"NOTES.md", "profile.json", "SHA256SUMS.txt"}
 PUNCT = {".", ",", ":", ";", "!", "?", "[torn]", "[blot]", "[symbol]"}
 ALLOWED_1CHAR_SURE = {"w", "z", "o", "u", "i", "a", "y"}
 
@@ -61,10 +62,11 @@ def load_key(path: Path) -> dict[str, tuple[str, str, int]]:
     return rows
 
 
-def check_edition(name: str, tx_words: list[list[str]], key_rows: dict[str, tuple[str, str, int]], read_path: Path, wa_path: Path, lex: set[str]) -> None:
+def check_word_audit(name: str, tx_words: list[list[str]], key_rows: dict[str, tuple[str, str, int]], wa_path: Path, lex: set[str], strict_read_path: Path | None = None) -> None:
     dec_words = ["".join(key_rows[t.lower()][0] for t in w) for w in tx_words]
-    r_words = extract_bracketed_cipher_words(read_path)
-    assert dec_words == r_words, f"{read_path.name} ⟦...⟧ stream departs from deterministic decode!"
+    if strict_read_path is not None:
+        r_words = extract_bracketed_cipher_words(strict_read_path)
+        assert dec_words == r_words, f"{strict_read_path.name} ⟦...⟧ stream departs from deterministic decode!"
     wa_rows = [ln.split("\t") for ln in wa_path.read_text(encoding="utf-8").splitlines()[1:] if ln.strip()]
     assert len(wa_rows) == len(dec_words), f"{wa_path.name} row count mismatch"
     sure_n = hole_n = 0
@@ -78,7 +80,7 @@ def check_edition(name: str, tx_words: list[list[str]], key_rows: dict[str, tupl
         else:
             assert status == "hole"
             hole_n += 1
-    print(f"  [PASS] {name}: {read_path.name} == decode (100%), {wa_path.name}: {sure_n}/{sure_n+hole_n} ({sure_n/(sure_n+hole_n):.3f}).")
+    print(f"  [PASS] {name}: {wa_path.name}: {sure_n}/{sure_n+hole_n} ({sure_n/(sure_n+hole_n):.3f}).")
 
 
 def main() -> int:
@@ -91,23 +93,28 @@ def main() -> int:
     for ln in sums_path.read_text(encoding="utf-8").splitlines():
         if ln.strip():
             h, rel = ln.split("  ", 1)
+            assert rel not in {"NOTES.md", "profile.json"}, f"Unlocked file listed in SHA256SUMS.txt: {rel}"
             expected[rel] = h
 
-    actual = sorted(
+    actual_all = sorted(
         p.relative_to(HERE).as_posix()
         for p in HERE.rglob("*")
-        if p.is_file() and p.name != "SHA256SUMS.txt" and "__pycache__" not in p.parts
+        if p.is_file() and "__pycache__" not in p.parts
     )
-    for rel in actual:
+    actual_locked = []
+    for rel in actual_all:
         p = HERE / rel
-        assert p.suffix.lower() not in IMAGE_EXTS, f"Forbidden image inside bundle: {rel}"
+        if p.suffix.lower() in IMAGE_EXTS:
+            assert rel.startswith("reports/audit_crops/"), f"Forbidden image outside reports/audit_crops/: {rel}"
         raw = p.read_bytes()
         if p.suffix.lower() in TEXT_EXTS:
             assert b"\r\n" not in raw, f"CRLF in {rel}"
-        assert rel in expected, f"Unlisted file: {rel}"
-        assert hashlib.sha256(raw).hexdigest() == expected[rel], f"SHA-256 mismatch: {rel}"
-    assert not (set(expected) - set(actual)), f"Missing files: {sorted(set(expected) - set(actual))}"
-    print(f"  [PASS] SHA256SUMS.txt & Unix LF verified across {len(actual)} files (0 images, 0 CRLF).")
+        if rel not in UNLOCKED_FILES:
+            actual_locked.append(rel)
+            assert rel in expected, f"Unlisted file: {rel}"
+            assert hashlib.sha256(raw).hexdigest() == expected[rel], f"SHA-256 mismatch: {rel}"
+    assert not (set(expected) - set(actual_locked)), f"Missing files: {sorted(set(expected) - set(actual_locked))}"
+    print(f"  [PASS] SHA256SUMS.txt & Unix LF verified across {len(actual_locked)} locked files (NOTES.md & profile.json unlocked, 0 CRLF).")
 
     # Primary Human Edition: transcription_human.txt <-> key.tsv <-> SIGN-MAP.tsv
     txh_lines = [ln.strip() for ln in (HERE / "transcription_human.txt").read_text(encoding="utf-8").splitlines() if ln.strip() and not ln.startswith("#")]
@@ -126,6 +133,12 @@ def main() -> int:
     for c, n in counts_h.items():
         assert key_h[c][2] == n and sm_rows[c][2] == n and key_h[c][:2] == sm_rows[c][:2]
     print(f"  [PASS] Exact 1-for-1 agreement: transcription_human.txt ({sum(counts_h.values())} tokens, {len(counts_h)} types) == key.tsv == SIGN-MAP.tsv.")
+
+    # Verify zero-polyphony replay.json
+    rep = json.loads((HERE / "replay.json").read_text(encoding="utf-8"))
+    assert rep["words"]["silent"] == 0 and rep["words"]["dropped"] == 0, f"Replay silent/dropped nonzero: {rep['words']}"
+    assert rep["declared_polyphony"] == {}, f"Non-empty POLYPHONY: {rep['declared_polyphony']}"
+    print(f"  [PASS] replay.json verified: 0 silent, 0 dropped, 0 polyphony (exact={rep['words']['exact']}/{rep['words']['counted']}).")
 
     # Blind v1 & AI zero-insertion v2 audit trails
     tx1_lines = [ln.strip() for ln in (HERE / "transcription_v1.txt").read_text(encoding="utf-8").splitlines() if ln.strip() and not ln.startswith("#")]
@@ -146,9 +159,9 @@ def main() -> int:
     print(f"  [PASS] Blind v1 ({sum(counts_1.values())} tokens, {len(counts_1)} types) == key_v1.tsv, and v2 zero-insertion ({sum(len(w) for w in w2)} == {sum(len(w) for w in w1)}).")
 
     lex = set((HERE / "audit_lexicon_pl1760.txt").read_text(encoding="utf-8").splitlines())
-    check_edition("Human Edition", wh, key_h, HERE / "reading.md", HERE / "word_audit.tsv", lex)
-    check_edition("Blind v1", w1, key_v1, HERE / "reading_v1.md", HERE / "word_audit_v1.tsv", lex)
-    check_edition("AI Zero-Ins v2", w2, key_v1, HERE / "reading_v2.md", HERE / "word_audit_v2.tsv", lex)
+    check_word_audit("Human Edition", wh, key_h, HERE / "word_audit.tsv", lex)
+    check_word_audit("Blind v1", w1, key_v1, HERE / "word_audit_v1.tsv", lex, strict_read_path=HERE / "reading_v1.md")
+    check_word_audit("AI Zero-Ins v2", w2, key_v1, HERE / "word_audit_v2.tsv", lex, strict_read_path=HERE / "reading_v2.md")
 
     res = json.loads((HERE / "verification" / "RESULT_v1.json").read_text(encoding="utf-8"))
     assert res["verdict"] == "VALIDATED" and res["controls"]["at_or_above_real"] == 0

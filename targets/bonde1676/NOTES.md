@@ -1,6 +1,9 @@
 # Bonde and Lillieroot to Louis XIV (6/16 Oct 1676) and Bonde to Charles XI (24 Nov/4 Dec 1677): one number table (Riksarkivet, Diplomatica Gallica; catalogue 2317)
 
-Status: read in part, contributed. No claim of a first reading (see Prior art).
+Status: read in part, contributed. No claim of a first reading (see Prior art). A contemporary decipherment of the memorial
+exists in Riksarkivet, Allmänna Fredskongresser vol 31 (found 10 Dec 2026; see "A contemporary decipherment of the memorial").
+A short sister letter in the same volume (Bonde to Bengt Oxenstierna, 28 Jul/7 Aug 1676, `vol31_a001/`) was decoded in full
+with KEY_v10 (12 of 12 words, PR #1779); not pooled.
 
 **Two documents, one key (decided at integration, 12 Nov 2026).** The contributor filed two folders (PR #486 `bonde1676`, the
 French memorial, read with key v3; PR #485 `bonde1677`, a Swedish despatch, read with key v9). v9 is the same number table as
@@ -341,6 +344,8 @@ reading is the first-test reading under v2; the clear text of 488R-490L is trans
 
 ## Prior art (checked 12 Nov 2026): priority not established
 
+- **Corrected 10 Dec 2026:** a contemporary decipherment of the memorial was found after our reading (next section).
+  The list below is kept as checked on 12 Nov 2026.
 - Not found in: LIBRIS; archive.org metadata and full text (32 phrase queries, clear and decoded); Google Books feed;
   Runeberg; Litteraturbanken; Recueil des instructions II, Suède (Geffroy 1885), full text; Varenius' review of
   Trolle-Bonde D.2 (Historisk tidskrift 1901); Wimarson, "En ifrågasatt diversion mot Danmark 1676-1677" (Historisk
@@ -352,6 +357,70 @@ reading is the first-test reading under v2; the clear text of 488R-490L is trans
   clear. Either could hold the text.
 - Wimarson (Sveriges krig II, p. 6 n.) notes that some of Horn's ciphered letters of autumn 1675 were left wholly
   undeciphered. Our inference: historians used this volume from its clear text and glosses.
+
+## A contemporary decipherment of the memorial: RA, Allmänna Fredskongresser vol 31 (added 10 Dec 2026)
+
+By an AI agent for the contributor (Malcolm McBratney); no person checked each word by hand.
+
+**Correction to "Prior art (checked 12 Nov 2026)".** A copy of this memorial, with a contemporary interlinear French
+decipherment over the cipher, is in Riksarkivet, Allmänna Fredskongresser vol 31 (letters from Carl Bonde to the Swedish
+ambassadors at Nijmegen, 1676-1678), pp. 69-76 of the scan supplied by Riksarkivet (order RA-FF 2026/099360, 10 Dec 2026;
+PDF sha256 d079c8d9c3633ca7db7a706e721b53b17c0806a82a2138a6d41425754a523ad3). The figures are the same as on f.306r-311r
+here (e.g. vol 31 p.69 "...151.101.79.81.58.97.121.73 pour 23.124.37.79.85.62" = `transcriptions/f306r_321R.txt` R3).
+The memorial was therefore deciphered at the time, and our reading is not a first one. The volume was not digitised
+when we checked prior art ("The sister volumes are not digitised"); our earlier priority wording was wrong.
+
+**What the gloss shows about our reading.** One reader (an AI agent) transcribed the gloss and froze it (md5
+7c131340c2879f3bd0856724c5aa0757, 10 Dec 2026 12:50:20 UTC, RFC 3161 Sectigo; token in
+`gloss_vol31/timestamps/freeze_20261210T125020Z/`) before opening our reading, then aligned it word by word with
+`gloss_vol31/compare_gloss_global.py`:
+- 926 gloss words against 930 words of our cipher reading: 856 identical + 21 spelling variants = 877/926 = 94.71%.
+- After sorting the residue (`gloss_vol31/JUDGED_DISAGREEMENTS_v1_0.md`): no difference in sense. Nine one-word variants
+  (la/le, ses/les, ses/ces, ses/des, le/se, affermir/affermer, malheureuse/malheureux, "à la grandeur" / "a discretion a
+  grandeur"); the figures, read with values attested by the 1675 gloss, support our reading in seven; two are undecided.
+- The gloss gives three word codes we left unread: 463 = reputation, 267 = alliance, 324 = discours; it confirms 314 =
+  Danemarc; and it writes no word for 173, 175, 176, 178, 240, 245 (consistent with nulls). These values are attested by
+  the gloss only and are recorded here only: `key.tsv`, the decryptions, the reading and every filed figure are unchanged.
+
+**Reproducing.** `python3 -I gloss_vol31/compare_gloss_global.py [reading.md]` (paths relative to the script). The filed
+table `COMPARE_GLOBAL_v1_0.tsv` was made against the reading as filed in #453 (md5 255ae6e411e2384238922f4da33221df);
+run against `readings/memorial_1676-10-06.md` as it stands on main (md5 0287091a5673f0d8af0c26f09574ed56) the output is
+the same except for that md5 line. `JUDGED_DISAGREEMENTS_v1_0.md` names the script as `scripts/compare_gloss_global.py`;
+it is in `gloss_vol31/` (the file is kept as stamped).
+
+**Status.** The key method is unchanged (the key came from the 1675 gloss of R0003797, not from vol 31). Our reading now
+stands as an independent check against the period decipherment; the priority wording is withdrawn.
+
+Caveats (from the judged list): one reader; the gloss was transcribed from 150 dpi renders, with first and last figures
+only as anchors from p.70R on, so a difference between the figures of the two copies is seen only where the gloss and our
+reading disagree (71/C24 is the one candidate). Images in `gloss_vol31/` are crops of the Riksarkivet PDF rendered locally;
+`IMAGE_HASHES.txt` gives their sha256 as local integrity checks only.
+
+## A sister letter read with KEY_v10: Bonde to Bengt Oxenstierna, 28 Jul/7 Aug 1676 (vol31_a001/, added 11 Dec 2026)
+
+By AI agents for the contributor (Malcolm McBratney); no person checked it by hand. Full record: `vol31_a001/NOTES.md`.
+
+Riksarkivet, Allmänna Fredskongresser vol 31, file vol_31_01 p.1 (the scan of order RA-FF 2026/099360): Carl Bonde (Paris) to
+Bengt Oxenstierna (Nijmegen), Swedish, four bare cipher lines (82 numbers) in clear text, no gloss. Transcribed and frozen
+(md5 9d3fdb3b, 10 Dec 2026 12:38:06 UTC, RFC 3161 Sectigo) before one decode with KEY_v10 unchanged (frozen 12 Nov 2026):
+**12 of 12 word units read, strict 100.00%** ("esperera uti så swåre och farlige coniuncturer fäderneslandet kunna endast
+therigenom salueras"). No holes, no emendations. Shuffled keys 0 of 5,000 and shuffled ciphertext rank 1 of 5,001 at seeds
+20261112 and 7. Blind second transcription (isolated agent, images only): 82 of 82 numbers identical. Caveats: one sentence
+only; 30 of the 82 numbers carry context values (F, P, Q) and 11 of the 12 read units use one; counting the doubtful figures
+as holes gives 8 of 12 = 66.67%. **Prior art: RISK on content.** Wimarson II pp.176 and 305 summarise the envoys' talks of
+July-August 1676 from their despatches to the King; no decipherment of these figures was found (`vol31_a001/PRIOR_ART.md`).
+
+Integration check (round 36, 10 Dec 2026; by an AI agent for the maintainer, not a person). KEY_v10 md5 f780c0f3 is the file
+on main since 13 Nov 2026 (git), so the key predates the letter. The Sectigo token of 12:38:06 UTC verifies against
+`timestamps/freeze_tx_*/MANIFEST.sha256`, whose sha256 values match `transcription/a001_V31-01.txt`, `FREEZE_a001.txt` and
+`despatches/keys/KEY_v10.tsv`; the decode token (12:39:48 UTC) is later. `scripts/decode_a001.py` re-run with `python3 -I`:
+decryption and ledger byte-identical. `scripts/controls_a001.py` re-run on the four Gutenberg texts of `despatches/controls/CORPUS.txt`
+(downloaded, sha256 as asserted, not committed): output byte-identical to `controls/controls_a001.txt`. Lines 1 and 4 (37 of 82 numbers) compared with the crops `second_transcription/line1.png` and `line4.png`: all
+agree; lines 2 and 3 not compared. Reading reviewed as one coherent Swedish sentence (grade B: unspaced decryption, word
+division in the reading). Counted: 12 read of 12 total cipher words, no holes; profile `outcome.texts` entry state "read".
+The letter is not pooled into the target's fraction_read (71.79%) and does not change the class (read in part). The
+`decode_ledger_controls_*` manifest names a STAMP_LOG.txt that is filed as `covered/STAMP_LOG.txt` (timestamps/README.md);
+recorded in `tools/hash_exceptions.json`.
 
 ## Integration check (12 Nov 2026)
 
@@ -451,6 +520,15 @@ Catalogue 2317 still lists 114 left as bare, "a different code, groups 1-246", a
 - [n/a] retry: a rerun of the memorial with v9 was not made; v3 is the frozen test, and values proposed after it are listed in holes.md
 
 ## Files
+
+- `gloss_vol31/` (added 10 Dec 2026): the frozen transcription of the contemporary decipherment in RA Allmänna
+  Fredskongresser vol 31 pp.69-76 (`GLOSS_TX_v1_0.txt`, `FREEZE_GLOSS.txt`, freeze token in `timestamps/`), the word
+  alignment (`compare_gloss_global.py`, `COMPARE_GLOBAL_v1_0.tsv`), the judged list, image crops and `IMAGE_HASHES.txt`.
+
+- `vol31_a001/` (added 11 Dec 2026): Bonde to Bengt Oxenstierna, 28 Jul/7 Aug 1676 (RA Allmänna Fredskongresser vol 31 p.1),
+  read with KEY_v10: frozen transcription, decode and ledger scripts (relative paths, `../despatches/scripts/build.py`
+  unchanged), decryption, ledger, reading, English (AI-made), doubts, blind second transcription with crops and alignment,
+  controls, `PRIOR_ART.md` (RISK on content), timestamp tokens, `NOTES.md` with the figures.
 
 - `despatches/` (added 13 Nov 2026): ten despatches of 1676-1678 read with key states v3-v10, one folder per despatch
   (`transcriptions/` frozen page files; `segmentation.txt` and `doubts.md` as md5-checked blocks), `manifest.tsv`, `keys/`

@@ -1,0 +1,215 @@
+{
+ "schema_version": 1,
+ "target": "seure1559",
+ "title": "Michel de Seure to Henri II, Lisbon, early 1559 (BnF NAF 6638, nos. 4-5): seure1558 key family; one block deciphered in the volume, letter no. 5 transcribed but not read",
+ "documents": [
+  {
+   "id": "naf6638-no4-f041",
+   "read": "read",
+   "shelfmark": "BnF, NAF 6638 (19th-century copy of St Petersburg ms. 110), no. 4, page 29 (Gallica image 41), original f. 10a",
+   "date": "early 1559",
+   "year": 1559,
+   "country": "France",
+   "route": "Lisbon -> Henri II",
+   "places": {
+    "from": "Lisbon",
+    "to": "French court"
+   },
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate paragraph"
+    ],
+    "source": "The copy gives the clear text right after the cipher block ('Par ou Vostre Majesté peult veoir que l'occasion ... qui va maintenant'), copied from the original."
+   },
+   "length": {
+    "tokens": 262,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription_f041_f047-f052.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica btv1b525105423, image 41 (IIIF full/max, 2207 px)",
+    "image_quality": "good"
+   }
+  },
+  {
+   "id": "naf6638-no5",
+   "read": "not read",
+   "shelfmark": "BnF, NAF 6638 (19th-century copy of St Petersburg ms. 110), no. 5, pages 35-43 (Gallica images 47-55), original ff. 12a-14a",
+   "date": "early 1559",
+   "year": 1559,
+   "country": "France",
+   "route": "Lisbon -> Henri II",
+   "places": {
+    "from": "Lisbon",
+    "to": "French court"
+   },
+   "language": "French",
+   "pages": 9,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment in the copy; the clear end of the letter (images 56-59) is a different text. Falgairolle 1897 does not print Seure's nos. 4-5."
+   },
+   "length": {
+    "tokens": 4269,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription_f041_f047-f052.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica btv1b525105423, images 47-55 (IIIF full/max, 2207 px); 53-55 transcribed blind by a second agent",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "The seure1558 cipher (Angus Robinson's key, fr. 3151) as redrawn by a 19th-century copyist: homophonic letters, syllable signs (mw au, s ce, beta si, P que, N qui, R de), word signs (D vostre, B vous), numeral and other nulls (7, 12, 13, 14, 30, 40, 100, M), cancellation triangle. 221 distinct copy codes for Robinson's 118 signs.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 221,
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "diacritics": {
+   "used": false
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "No. 4 block: clear text copied after it in the volume. No. 5: none found (catalogue.json, leads.json, targets/, Falgairolle 1897, Cryptiana unsolved.htm).",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "sibling key",
+   "crib"
+  ],
+  "attack": "sibling key",
+  "first_date": "2026-12-09",
+  "last_date": "2026-12-09",
+  "human_role": "Brice Dudout found the volume in the TAMIS visual sweep and set the rules (blind held-out transcription frozen and timestamped before any decoding; one measurement only). AI agents transcribed, fitted the working table and wrote up.",
+  "models": [
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-09",
+   "kind": "literature search",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Gallica record: NAF 6638 is a copy of St Petersburg ms. 110. Falgairolle 1897 prints Nicot's letters, not Seure's nos. 4-5. No entry in catalogue, leads or targets except our lead 7045.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Signs matched to the seure1558 key: nulls, word and syllable signs, cancellation triangle.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "No. 4 block (262 signs) aligned with the clear copied after it: 0.78 of decoded letters in matching blocks with Robinson's values plus fitted copy classes (post hoc).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing"
+   ],
+   "what": "Copy classes absent from the crib fitted on no. 5 images 47-52 with a 16th-century French character model; isolated words emerge, no sentence read.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Held-out images 53-55 transcribed blind and DigiCert-timestamped (2026-12-09 07:45:30 GMT); power check on training pages: coverage 0.87-0.92 vs best control 0.75-0.80, so the +0.30 bar is out of reach; measurement not run.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "not solved",
+  "method_basis": "The seure1558 key applies; the no. 4 block is read from the decipherment copied in the volume; no. 5 is transcribed but not read, the working table is not validated.",
+  "parts": [
+   {
+    "label": "No. 4 block, image 41",
+    "method": "read from existing decipherment",
+    "extent": "complete",
+    "basis": "clear text copied after the cipher in NAF 6638; our decode agrees at 0.78 (crib, post hoc)"
+   },
+   {
+    "label": "No. 5, images 47-55",
+    "method": "not solved",
+    "extent": "none",
+    "basis": "transcribed (4,269 signs); working decode unvalidated"
+   }
+  ],
+  "contribution": [
+   "transcription"
+  ],
+  "first_break": false,
+  "verification": [
+   "key confirms"
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "note": "found in the TAMIS visual sweep, 7 Dec 2026; lead 7045 (issue #1519)"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "images 41 and 47-55 transcribed (two agents, held-out pages blind); seure1558 key identified; no. 4 block aligned with its copied clear; no. 5 not read",
+    "date": "2026-12-09"
+   },
+   {
+    "who": "robinson",
+    "role": "key or decipherment used",
+    "note": "seure1558 key and sign shapes (fr. 3151), applied to the copy",
+    "source": "targets/seure1558 (PR #40)"
+   }
+  ]
+ }
+}

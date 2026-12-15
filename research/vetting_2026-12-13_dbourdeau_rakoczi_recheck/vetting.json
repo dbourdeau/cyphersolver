@@ -1,0 +1,45 @@
+{
+ "10713": {
+  "date": "2026-12-13",
+  "by": "dbourdeau with Codex (GPT-6)",
+  "seen": {
+   "kind": "not online",
+   "where": "https://adatbazisokonline.mnl.gov.hu/adatbazis/ii_-rakoczi-ferenc-fejedelem-leveltara_-emigracioba-vitt-resz/adatlap/15835",
+   "extent": "One leaf. Neighbours in the fascicle: fol. 14-19 and 21-28 are Latin letters of Theodor Lubomirski and his secretary Georgius Reyscher from Lubló and Podolin, 1705-1708, none with a cipher note.",
+   "cipher": "The MNL note reads “részben megfejtetlen titkos jelekkel” (partly in undeciphered secret signs). The manuscript was not inspected."
+  },
+  "prior_art": {
+   "decode": "decode_list.py 'G15' lists 290 DECODE records; the 97 from 'Caps. C. Fasc. 39' carry page numbers 115-347, and their dated records fall on Fasc. 39/a folios (three of 16 Jan 1705 at pp. 232-240 = 39/a fol. 145-150; R902 pp. 277-279 = 39/a fol. 171-172; R922 pp. 346-347 = 39/a fol. 212). None is an undated one-leaf French letter in signs; DECODE describes all of them as numerical. No additional item match in DECODE, HCPortal or Cryptoole by subfile and folio.",
+   "tomokiyo": "The repo copy of Tomokiyo's unsolved list (unsolved.htm) and the cryptiana index page (code/crypto.htm, fetched 11 Nov 2026) were searched for Lubomirski, Rakoczi and Podolin: no entry on either.",
+   "lasry": "The repo copy of Lasry's publication list (targets/esp318/lit/crypt/GL.htm) was searched for Rakoczi, Lubomirski and Hungary: no Rakoczi or Lubomirski entry, and the web search below named no Lasry paper on this archive.",
+   "edition": "No edition can be matched to an anonymous, undated leaf. Thaly's Archivum Rákóczianum is credited by this database on every leaf he deciphered ('Thaly által megfejtett'); this record carries no 'Kiadási információk' field and no such credit.",
+   "literature": "Láng 2015 (real-d.mtak.hu/922, pdftotext): the repertory row C.Rak.260-360 covers 'MOL G 15 Caps. C Fasc 39 (214 fols, about 100 enciphered letters)', the number cipher of the Polish correspondence, 'solved above the ciphers, mostly'; grep for '39/b' and for Lubomirski in the repertory returns nothing. Láng 2018 (archive.org OCR) has no hit for 39/b either. No matching solution found in HistoCrypt or Cryptologia metadata."
+  },
+  "searches": [
+   {
+    "query": "MNL \"G 15 Caps. C. Fasc. 39/b\"",
+    "result": "The MNL note reads “részben megfejtetlen titkos jelekkel” (partly in undeciphered secret signs). The manuscript was not inspected."
+   },
+   {
+    "query": "known.py Fasc. 39/b, 15835, 39/b. 20",
+    "result": "The unfinished 11 November sweep (mnl_2, first row) describes this leaf. No other match in known.py for Fasc. 39/b or the MNL locator in the catalogue or leads. The DECODE Fasc. 39 sequence corresponds to 39/a in the earlier concordance."
+   },
+   {
+    "query": "39/b. 20, Fasc. 39/b, Lubomirski, Reyscher, Rákóczi in DECODE, HCPortal, Cryptoole, Tomokiyo, Lasry and literature indexes",
+    "result": "Collection and name matches only. No reading identified for this folio."
+   },
+   {
+    "query": "\"G 15\" \"39/b. 20\" Rákóczi titkosírás megfejtés",
+    "result": "No matching edition or solution located."
+   },
+   {
+    "query": "Rákóczi cipher letters Lubomirski \"39/b\" deciphered Pápai 1710 Hegedüs",
+    "result": "No reading of this specific leaf located."
+   }
+  ],
+  "key_check": "Not tested, because the ciphertext was not seen. The sign alphabets among DECODE's key records from G 15 Caps. C Fasc. 43-44 are the first to compare.",
+  "key_held": "DECODE holds 76 key records from G 15 Caps. C Fasc. 43-44 (between R549 and R646); which of them, if any, is this leaf's sign alphabet is not known. Not tested.",
+  "duplicates": "The unfinished 11 November sweep (mnl_2, first row) describes this leaf. No other match in known.py for Fasc. 39/b or the MNL locator in the catalogue or leads. The DECODE Fasc. 39 sequence corresponds to 39/a in the earlier concordance.",
+  "verdict": "open"
+ }
+}

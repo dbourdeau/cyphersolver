@@ -9,7 +9,7 @@ the image. Word division and punctuation are mine; spelling follows the figures 
 for f. 90r and named in the notes. f. 89r has no copy: it rests on Lasry's values alone.
 
 Marks: `[…]` unread (illegible group in the transcription, or a stretch of them), `[?word]` partly carried, `[word]`
-supplied, `[866]` a nomenclator group with no value.
+supplied, `[866]` a nomenclator group with no value. `[come]` (866^) and `[quando]` (766^) are values placed from R72's contemporary decipherment, which shares the nomenclator (issue #1650, 9 Dec 2026); Lasry's key has no value for them, so they stay marked.
 
 ## Reading
 
@@ -17,9 +17,9 @@ f. 89r
 
 […] ordinari tra principi, S.S. [?intrometeralo] per a s[u]a […]; con o[?g]ni buon modo, a fine che il matrimonio
 habie [?effetto], et per […] […] che a re[…] è bisogno che N.S. [?sia] certifi[cato] che b[…]ne se il gentilhuomo
-che si [?hora] ne ha parlato sie moso da s[…] [866], [?fanno] talvolta li servitori amorevoli de lor patroni, o pur
-[…] ne tene[va] ordine [?da] S.S. [466]. In questa caso solamente M.S. si moverebe ad abraciar la pratica et [766]
-[324] si […] se di ser[…]. […] acciò l'animo […] s[u]a M.S. overo al […] cons[u]e [300] de [?secretezza] a i altri,
+che si [?hora] ne ha parlato sie moso da s[…] [come] fano talvolta li servitori amorevoli de lor patroni, o pur
+[…] ne tene[va] ordine [?da] S.S. [466]. In questa caso solamente M.S. si moverebe ad abraciar la pratica et [quando]
+[324] si […] se di ser[…]. […] acciò l'animo […] s[u]a M.S. overo al […] cons[u]e [300] dese credenza a i altri,
 che ne scri[?vesse] qua o ne parla[s]se N.S. [?diffusamente], sarebe S.S. intieramente certa di moversi con buon
 fondamento a tratare la pratica; però […]
 

@@ -1,10 +1,10 @@
 # Additional 500 cipher entries
 
-The baseline is commit 08a4e1c83113a057b47373f59e6181df3a6d88ae, with 2,399 catalogue entries. This sweep has added 446 open entries, with 54 promotions remaining. The 407 entries from the previous publication checkpoint are all present. The goal count excludes concurrent work in other chats. Baseline #3835 received a verified scope correction and #2430 received a source and repository tag correction. Neither correction affects the addition count.
+The baseline is commit 08a4e1c83113a057b47373f59e6181df3a6d88ae, with 2,399 catalogue entries. This sweep has added 500 open entries. The 407-entry checkpoint contributes 406 still-open entries. The Paets entry #4332 was removed after its reading merged. The later sweep contributes 94 additional open entries. The goal count excludes concurrent work in other chats. Baseline #3835 received a verified scope correction and #2430 received a source and repository tag correction. Neither correction affects the addition count.
 
 Searches use archival originals, institutional finding aids and scholarly editions. The WWI cipher website is not a lead source for this sweep. Existing aggregate records, same-message copies and documented readings are checked before admission. Reviewed downloads are deleted, while source links and descriptions remain in the research records.
 
-Eighty-six additions have online ciphertext examined. These comprise 65 manuscript scan or facsimile cases and 21 published ciphertext transcription cases. The other 360 use the repository?s archive-access exception. Their source descriptions explicitly identify cipher material. Original scans are still needed to establish passage lengths and check annotations or accompanying plaintext.
+Eighty-nine additions have online ciphertext examined. These comprise 68 manuscript scan or facsimile cases and 21 published ciphertext transcription cases. The other 411 use the repository?s archive-access exception. Their source descriptions explicitly identify cipher material. Original scans are still needed to establish passage lengths and check annotations or accompanying plaintext.
 
 The candidates are in adjacent sweep_2026-12-06_500 folders. The catalogue and merge register give their assigned IDs. Held files record uncertain overlaps, possible parallel readings, broad correspondence groups and inaccessible public facsimiles.
 
@@ -150,3 +150,41 @@ The Paets cipher #4332 left the open catalogue after the concurrent reading merg
 PARES follow-up established existing readings for three London and Rio dispatches and verified three unglossed cipher lines in Alfonso's 12 March 1817 commercial letter to Gracian de Zorrilla. Admitted #4742 from the original scan. [PARES review](../sweep_2026-12-07_500_agi_independencia/README.md#follow-up-in-the-pares-viewer)
 
 Admitted one archive target (#4743) for 13 cipher telegrams in the Japanese Consulate's Dublin packet, NLI MS 22,982/10. Also confirmed printed readings for two English letters and the seven Gaytan fragments. [Source review](../sweep_2026-12-07_500_dublin_telegrams/README.md)
+
+## Checkpoint 447
+
+Added #4744, almost two lines of cipher in Giuseppe Guglielmi's letter to Fabio Chigi from The Hague, 11 September 1646. Two studies identify the passage and omit its wording. Inspection of the Vatican's outgoing register located a mention of a cipher but no table on the relevant leaves. The original cipher folio still needs an archive scan. [Guglielmi and Chigi evidence](../sweep_2026-12-07_500_chigi_ulfeldt/README.md)
+
+## Checkpoint 448
+
+Added #4745, Philip IV's cipher letter to the Infanta of 15 September 1631, from the original archive scan of the copy forwarded to Santa Cruz. The adjacent December 1630 letter has a separate project reading. The recovered Santa Cruz table reads sample groups on the new recto. [Santa Cruz cipher evidence](../sweep_2026-12-07_500_santa_cruz_infanta/README.md)
+
+## Checkpoint 451
+
+Added #4746?4748, three holdings of Romanian Interior Ministry cipher telegrams in Dolj (1912 and 1927) and Ialomi?a (1938). The official finding aids identify the original cipher groups, which require separate scan requests. Each archive unit counts once. [Romanian prefecture evidence](../sweep_2026-12-07_500_romanian_prefectures/README.md)
+
+## Checkpoint 452
+
+Added #4749, one archival target for Coriolano Garzadoro's original cipher reports from Cologne in Vatican Chig. M.III.64, ff. 855?941. Brom records the absence of the decipherment in the packet. A parallel 1603 series has some decipherments that must be compared against individual letters. [Garzadoro evidence](../sweep_2026-12-07_500_garzadoro/README.md)
+
+## Checkpoint 457
+
+Added #4750?4754, two public Hague-era wires and three separate nineteenth-century Romanian archive targets. The 5 August Br?tianu dispatch has 53 unglossed groups. The longer Sturdza wire is limited to its unresolved text, with at least 16 of 22 groups unmatched. The Constantinople and Vienna telegrams and the Interior Ministry note still need scans. [Romanian diplomatic evidence](../sweep_2026-12-07_500_romanian_diplomatic/README.md)
+
+## Checkpoint 458
+
+Added #4755, the original Catargiu cipher telegrams to Prince Carol from June?July 1873. The official Royal House inventory separates the telegrams from a companion report. One archive group was counted. [Catargiu evidence](../sweep_2026-12-07_500_catargiu/README.md)
+
+## Checkpoint 478
+
+Added twenty archive targets requiring scans. The twelve interwar Romanian holdings (#4756-4767) identify four individual telegrams and eight cipher groups. The French diplomatic archive records (#4768-4769) identify the Spanish government to Fernando Po traffic and a Yugoslavia consular cipher group. Six exact Romanian archival messages (#4770-4775) cover the Banffy, Pallady, Wlassicss, Bellu, Campineanu and Bratianu items. Each archival group counts once. Possible parallel readings from the Marza, Ghica and Bessarabian holdings remain outside this count. No manuscript files were retained.
+
+[Romanian interwar records](../sweep_2026-12-07_500_romanian_interwar/README.md), [French diplomatic records](../sweep_2026-12-07_500_lacourneuve_telegrams/README.md), and [named Romanian archival items](../sweep_2026-12-07_500_romanian_named_wires/README.md)
+
+## Checkpoint 500
+
+Promoted #4776-4797, twenty-two exact archival cipher targets. The final batch covers Romanian telegrams and orders, four Brazilian telegrams, five Tunis Residency files, one Portuguese Overseas Ministry bundle and the partly ciphered Lund diary group. Each of the sixteen archival groups counts once. Six records identify individual documents. All twenty-two require archive scans. The [final evidence notes](../sweep_2026-12-07_500_last_archive_units/README.md) give scope, comparison material and the held cases.
+
+The audit traces every counted ID to the intake register and confirms that all 500 are open with dated vetting records, disjoint from the active leads, and have no matching normalized shelfmark in the open catalogue. The 89 online entries comprise 53 scans, 15 facsimiles and 21 published transcriptions. The other 411 use the archive-access provision. The validator found zero problems, and the repository renderer produced all 500 solve pages in memory with matching titles and canonical links. GitHub main holds 458 of these entries at this checkpoint. The 42 entries #4756-4797 are on the local follow-up branch.
+
+The resumed Nordic, Moldovan and Hague checks removed 31,002,109 bytes of reviewed previews. The selected final-batch official descriptions were inspected without retaining source media.

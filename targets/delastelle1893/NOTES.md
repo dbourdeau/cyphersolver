@@ -1,8 +1,12 @@
 # delastelle1893: Delastelle's final challenge in *Cryptographie nouvelle* (1893), a trifid with two key rounds, read from its own crib
 
+Status: read, written up 9 Dec 2026 (docs/delastelle1893.html): key recovered from the adjacent plaintext of sentence 1 (re-enciphers its 111 signs exactly); sentence 2 read, 18 of 18 cipher words.
+
 **AI reading.** AI agents (Claude Opus 5.5, run by Brice Dudout) transcribed the page images, recovered the key and
-read the text. No person has read the page images or checked the transcription against them. The reading has not been
-reviewed: `reading_review` is left for the reviewer.
+read the text. No person has read the page images or checked the transcription against them. On 9 Dec 2026 a second
+AI agent (Claude Opus 5.5, write-up sweep) compared all eight cipher lines with the crops in `images/` sign by sign,
+found no difference, decoded both sentences again with its own trifid routine from `key.tsv`, and recorded the
+`reading_review`.
 
 ## Documents
 
@@ -10,7 +14,7 @@ reviewed: `reading_review` is left for the reviewer.
   (Paris, P. Dubreuil, 1893), pp. 54-57: « Exercices » and the final challenge (p. 56, end on p. 57).
 - Copy used: Bibliothèque Sainte-Geneviève, digitized on archive.org as `BR43743` (duplicate `BSGBR43743bis`),
   Public Domain Mark 1.0. Page 56 = `BSG_BR43743_080.jpg`, p. 57 = `_081.jpg` (printed page = image number - 24).
-  The largest image on archive.org is 1200 px high (150 ppi). Three crops of p. 56 are in `images/`.
+  The largest image on archive.org is 1200 px high (150 ppi). Four crops of p. 56 are in `images/` (the two sentences, the printed translation of sentence 1 and exercise 8).
 - First publication: Delastelle serialized « Cryptographie nouvelle » in *Les Tablettes du chercheur* (P. Dubreuil),
   1892 p. 308-310 and 1893 p. 24, 37, 54, 69, 81, 130, 140, 147 (Géraud-Steward & Naccache, below). The 1893 volume
   (Gallica ark:/12148/bpt6k5816309t) carries the exercises and the final challenge. The brochure was built from these
@@ -24,7 +28,7 @@ repeated in sentence 1 and leaves no trace in the cipher.
 
 ## Historical context
 
-Félix-Marie Delastelle (Saint-Malo 1840 - Saint-Ideuc 1902) was an official of the French tobacco administration and
+Félix-Marie Delastelle (Saint-Malo 1840 - Saint-Ideuc 1902; these facts after Géraud-Steward & Naccache) was an official of the French tobacco administration and
 an amateur of mathematical and puzzle journals. He is known for the « bifide » and « trifide » ciphers. The trifid is
 usually dated to his posthumous *Traité élémentaire de cryptographie* (Gauthier-Villars, 1902). This brochure of
 1893 already sets it out with a 27-sign alphabet of three digits (1-3), with `+` as the word separator. It also gives
@@ -65,7 +69,10 @@ Steps (pre-registered, `tests/PREREGISTRATION.md`):
    an equality between two unknowns (sign, position). Union-find merges them, and a pair is impossible when two signs
    are forced onto the same code. Over all uniform pairs and alternating pairs up to 20 (241,081
    combinations), exactly one pair has no collision: (5, 4) then 7. Its 81 unknowns fall into three classes, so the
-   alphabet is wholly fixed. It re-enciphers sentence 1 exactly, 111 of 111 signs.
+   alphabet is wholly fixed. It re-enciphers sentence 1 exactly, 111 of 111 signs. Departure from the freeze: the frozen
+   plan (`frozen/PREREG.md`) allowed this fall-back with uniform groupings only; it was extended to alternating groupings
+   after the freeze, still on sentence 1 alone and before sentence 2 was touched (`tests/PREREGISTRATION.md`). The key
+   found is an alternating one.
 4. Sentence 2 decoded once with that key, by a script that checks the freeze hashes first.
 
 Run from the repository root:
@@ -78,8 +85,9 @@ minutes).
 >
 > The new cryptography seems to me to give the lie to this assertion by the author of *The Gold-Bug*.
 
-18 cipher words, all certain: read share 1.00. The text is 104 signs, under the 300 characters of the README read bar.
-The key is checked independently by the exact re-encipherment of the 111 signs of sentence 1.
+18 cipher words, all certain, no holes: read share 1.00, so the 95% bar is met outright. The text, 104 signs, is under
+the 300 characters the pre-registration set as the minimum for a statistical language test, so the check that matters
+is the exact re-encipherment of the 111 signs of sentence 1.
 
 So the challenge falls to the very attack Delastelle said two key rounds prevent: a known plaintext. The weakness is
 that both rounds use the same alphabet, so they only permute digits.
@@ -89,11 +97,14 @@ that both rounds use the same alphabet, so they only permute digits.
 - none: both sentences were read by an AI agent on crops of p. 56 enlarged 2.6× (`images/`). The print is clean and
   no sign was flagged. The decode is a check: one wrong sign in sentence 1 would have broken the exact constraint
   solution, and one in sentence 2 would show as a garbled block of up to 7 signs. Checked: image, decode. Not checked
-  by a person.
+  by a person. Second check, 9 Dec 2026: the eight cipher lines (111 + 104 signs) compared with `images/p56_sentence1.jpg`
+  and `p56_sentence2.jpg` by a second AI agent, no difference; an independent decoder written for the check gives the
+  same two sentences and re-enciphers sentence 1 exactly.
 
 ## Prior work (searched 28-29 Nov 2026)
 
 - This repository: no target, catalogue or lead entry, and no pull request mentioning Delastelle.
+- DECODE basic search on 9 Dec 2026 (de-crypt.org RecordsList, searchtype =) for Delastelle, trifid, trifide, "Cryptographie nouvelle" and "Traité élémentaire": no record (control: Charost returns R2734).
 - Web: no published solution of the challenge was found. R. Géraud-Steward and D. Naccache, « On the tracks of
   Félix-Marie Delastelle » (University of Tartu repository), give his life and his articles but do not discuss the
   exercises.

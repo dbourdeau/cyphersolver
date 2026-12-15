@@ -231,6 +231,24 @@
    "technique": [
     "manual reconstruction"
    ]
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "PR #1776 (gokalpselamet, with Claude Code): nine two-page System B telegrams found to have cipher on a second page that frames.tsv and the transcription leave out (eight here, 483 in hpbk1901); page 2 of HPBK 533 (Koç 532) transcribed, 18 rows and 158 cells, converted to this folder's digit convention by convert_533.py, with the unedited key.tsv output; an independent second reading of the 13 front rows of 533: 105 of 115 cells agree after the riq'a 2/3 convention (the reader writes ٢ where the folder has ٣ in 52 of 53 two-digit cells). Review: row counts, the absent 495 codes, the 105/10 comparison and the 106/128 clerk-against-key count reproduced; 692 is in key.tsv (لر), contrary to the PR; Brice Dudout adds 527's page 2 (image 526). Images not checked here (Koç server refused to the review session).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Follow-up to PR #1776 (gokalpselamet): page 2 of HPBK 533 (Koç 532) split into words from the unedited key.tsv output, gokalpselamet/reading_533_page2.md, with an English translation. 47 cipher words, 31 read, 16 holes (0.660), every sentence with at least one hole, so the entry is \"decoded, not read\" and not counted. It continues page 1: agents coming to turn the Muslims against the Caliphate are to be stopped and not admitted, even with the permission of [the Sublime Porte: open code 429, glossed باب عالى by the clerk]. Doubts: code 682 read سي where the sense wants سه (twice), 42 ق where كيفيتله wants ف, 777/722 against the negative that زنهار wants, and 711, 712, 714 at the end.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -265,6 +283,13 @@
     "note": "resolved the '49' conflict of PR #702 by separating riq'a 2, 3 and 4 (39 = lam, 49 = sad, 33 = ya)",
     "date": "2026-12-05",
     "source": "PR #1317 (dbourdeau/cyphersolver)"
+   },
+   {
+    "who": "selamet",
+    "role": "transcription",
+    "date": "2026-12-10",
+    "covers": "HPBK 533 page 2 (transcribed); found the second pages of eight telegrams",
+    "note": "PR #1776, with Claude Code: found the untranscribed second pages, transcribed page 2 of HPBK 533 and gave a second reading of its front page."
    }
   ],
   "key": "partial",
@@ -308,7 +333,12 @@
    {
     "item": "System A (cat. 2647, 12 sheets of five-digit groups)",
     "blocker": "no-key-material",
-    "detail": "Not attempted in PR #1317."
+    "detail": "Not attempted here (PR #1317); worked in mabeyn1901."
+   },
+   {
+    "item": "second pages of HPBK 495, 533, 1761, 498, 518, 524, 536, 623 (Koç images 494, 532, 1760, 497, 517, 523, 535, 622) and 527 (image 526)",
+    "blocker": "workable",
+    "detail": "round 36: found by gokalpselamet (PR #1776) and Brice Dudout (527); not in frames.tsv, the transcription or the word counts; page 2 of 533 transcribed (158 cells) with the unedited key output, and split into words (gokalpselamet, 11 Dec 2026: 31 of 47 cipher words, 16 holes, every sentence with a hole, so \"decoded, not read\"; not counted); the images are public, refused only to the review session"
    }
   ],
   "texts": [
@@ -368,6 +398,22 @@
      "note": "Sibling sheets read with the frozen table: coherent with holes (576 matches the date of clear sheets 726 and 764 on Fersan Island, a check the contributor made after the holdout). Doubtful: the same open codes and debris; 533's missionary-patron summary rests on a 25-word sure base."
     },
     "summary": "Three sibling telegrams of 1898-1901 in the same table (533 is given as Cat. 2575 (1898), which may be only the catalogue's date), one mentioning troops on Fersan Island."
+   },
+   {
+    "doc": "hpbk-533-p2",
+    "label": "HPBK 533 page 2 (Koç image 532; cat. 2575)",
+    "transcription": "gokalpselamet/transcription_533_page2.txt",
+    "decryption": "gokalpselamet/decode_533_page2.txt",
+    "reading": "gokalpselamet/reading_533_page2.md",
+    "translation": "gokalpselamet/reading_533_page2.md",
+    "state": "decoded, not read",
+    "language": "ota",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 47,
+    "holes": 16,
+    "read_share": 0.6596,
+    "summary": "Second page of HPBK 533, continuing page 1's report on agents sent to turn the Muslims against the Caliphate: any coming for that purpose are to be stopped at once and not let in again, even with the permission of [the Sublime Porte; code 429 is open in the key, the clerk glosses it باب عالى], and the matter is to be laid before the Sublime Threshold for an exalted reply. Words split from the unedited key output; every sentence keeps a hole.",
+    "note": "Proposed by gokalpselamet (follow-up to PR #1776); not counted in fraction_read until a reviewer records a reading_review."
    }
   ]
  }

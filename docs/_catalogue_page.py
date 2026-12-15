@@ -20,6 +20,9 @@ import _repositories as RP
 HERE = pathlib.Path(__file__).parent
 ROOT = HERE.parent
 DATA = json.loads((ROOT / 'catalogue.json').read_text(encoding='utf-8'))
+# Newly promoted entries may omit the ranking flag. Show them as noted until explicitly counted.
+for entry in DATA['entries']:
+    entry.setdefault('counted', False)
 W = DATA['weights_default']
 GALLICA = 'https://gallica.bnf.fr/ark:/12148/'
 CONTRIB = {c['id']: c for c in json.loads((ROOT / 'contributors.json').read_text(encoding='utf-8'))['contributors']}
@@ -126,7 +129,9 @@ def md_table(entries, outcome=False):
         shelf = e['shelfmark'] + (f' ({arks})' if arks else '') + (f'; {e["folio_note"]}' if e.get('folio_note') else '')
         seen = '●' if seen_image(e) else '◇'
         lead = f"**{e['outcome']}**" if outcome else ('—' if priority(e) < 0 else f"**{priority(e)}**")
-        st = f"**Known ({e.get('as_of') or AS_OF}):** {e['known']} **Open:** {e['open']}" if e.get('known') else e['status']
+        st = f"**Known ({e.get('as_of') or AS_OF}):** {e['known']}" if e.get('known') else e['status']
+        if e.get('known') and e.get('open'):
+            st += f" **Open:** {e['open']}"
         who = f": {e['correspondents']}" if e['correspondents'] else ''
         scores = ' | '.join(str(e.get(k) or '—') for k in ('importance', 'solvability', 'difficulty', 'cls'))
         rows.append(f"| {lead} | {e['id']} | {e['date']} | {e['title']}{who} | {shelf} | {st} | {e['why']} | {scores} | {seen} |")
@@ -214,6 +219,18 @@ SOLVED = solved_map()
 # progress" tags the entry "in progress" on the table and its page, whatever outcome catalogue.json carries: the
 # "attempted, open" tag only arrives when the writeup skill closes the target.
 CLAIMS = _claims.claims()
+REMOTE = _claims.remote()       # claims announced on GitHub: "Working on it" issues and open pull requests (8 Dec 2026)
+
+
+def claimed(e):
+    """Live GitHub claims on e (issue or pull request with activity in the last _claims.STALE_DAYS days)."""
+    return _claims.active(REMOTE.get(e['id'], []))
+
+
+def claim_line(c):
+    """One claim as plain text: who, with what, since when, where to coordinate."""
+    what = f'issue #{c["number"]}' if c['kind'] == 'issue' else f'pull request #{c["number"]}'
+    return (f'{c["who"]}' + (f' ({c["model"]})' if c.get('model') else '') + f', since {c["since"]}, last activity {c["updated"]}: {what} {c["url"]}')
 
 
 def progress(e):
@@ -297,7 +314,7 @@ def reserved(e):
 
 
 def short_outcome(e):
-    return 'in progress' if progress(e) else (e.get('outcome') or 'open').split(':')[0]
+    return 'in progress' if progress(e) or claimed(e) else (e.get('outcome') or 'open').split(':')[0]
 
 
 def solve_href(e):
@@ -378,7 +395,8 @@ def row(e):
     first page of the default view, for readers without JavaScript."""
     href = entry_href(e)
     seen = '<span class="seen img" title="viewed on the image">●</span>' if seen_image(e) else '<span class="seen cat" title="catalogue description only">◇</span>'
-    tip = f' title="being worked in targets/{", targets/".join(f for f, _, _ in progress(e))}/"' if progress(e) else ''
+    tip = (f' title="being worked in targets/{", targets/".join(f for f, _, _ in progress(e))}/"' if progress(e) else
+           f' title="claimed by {esc(", ".join(c["who"] for c in claimed(e)))}"' if claimed(e) else '')
     hk = help_kind(e)
     # "Help solve" is the default and goes unmarked; the two other kinds of help keep their label
     pill = ((f'<span class="pill help-{hk}" title="{esc(HELP[hk][1])}">{HELP[hk][0]}</span>' if hk != 'solve' else '')
@@ -477,7 +495,7 @@ def has_known(e):
 def filter_keys(e):
     o = e.get('outcome') or ''
     k = {'lang': lang_keys(e), 'century': century_key(e), 'region': e['region'],
-         'status': 'progress' if progress(e) else 'skipped' if 'skipped' in o else 'attempted' if o.startswith('attempted') else 'new',
+         'status': 'progress' if progress(e) or claimed(e) else 'skipped' if 'skipped' in o else 'attempted' if o.startswith('attempted') else 'new',
          'access': [k for k, on in (('online', e.get('access') != 'archive' and not access_unchecked(e)), ('unchecked', access_unchecked(e)),
                                     ('workable', e.get('workable')), ('archive', e.get('access') == 'archive')) if on],
          'frame': frame_info(e)[0], 'source': source_key(e), 'seen': 'image' if seen_image(e) else 'catalogue',
@@ -549,11 +567,11 @@ def summary_html(E, keys, n_gone, prs):
     # the list opens on ciphers nobody has attempted here (default status filter, 27 Nov 2026): the two view tiles count those
     n_try = sum(in_view(k, 'try') and k['status'] == 'new' for k in keys)
     n_arch = sum(in_view(k, 'archive') and k['status'] == 'new' for k in keys)
-    n_prog = sum(1 for e in E if progress(e))
+    n_prog = sum(1 for e in E if progress(e) or claimed(e))
     tiles = [('all', '', len(E), 'open ciphers', f'{sum(e["counted"] for e in E)} counted targets, the rest noted'),
              ('try', 'new', n_try, 'to try from a desk', 'not yet attempted; online, or the key material at hand'),
              ('archive', 'new', n_arch, 'need an archive first', 'not yet attempted; a scan or a photograph comes first'),
-             ('all', 'progress', n_prog, 'in progress here', 'a target folder is working on them'),
+             ('all', 'progress', n_prog, 'in progress here', 'a target folder or a claim on GitHub is working on them'),
              ('gone', '', n_gone, 'have left the catalogue', 'deciphered, explained or found in print')]
     t = ''.join(f'<a class="tile t-{v}{" t-prog" if st == "progress" else ""}" href="#v={v}{"&status=" + st if st else ""}" data-go="{v}"{f' data-status="{st}"' if st else ""}>'
                 f'<b>{n}</b><span>{lab}</span><small>{sub}</small></a>' for v, st, n, lab, sub in tiles)
@@ -702,7 +720,7 @@ var HELP=D.help,FP=D.flags;
 function dots(v,c){var s='<span class="dots'+(c?' '+c:'')+'" title="'+v+' of 5">';for(var i=0;i<5;i++)s+='<i class="'+(i<v?'on':'')+'"></i>';return s+'</span>';}
 // the same markup as row() in _catalogue_page.py
 function row(e){var href=e.h||('solve/'+e.id+'.html'),a=A[e.r]||['','','',''];
- var p=(e.k==='solve'?'':'<span class="pill help-'+e.k+'" title="'+esc(HELP[e.k][1])+'">'+HELP[e.k][0]+'</span>')+'<span class="pill'+(e.at?' att':'')+'"'+(e.pg?' title="being worked in targets/'+esc(e.pg)+'/"':'')+'>'+esc(e.o)+'</span>';
+ var p=(e.k==='solve'?'':'<span class="pill help-'+e.k+'" title="'+esc(HELP[e.k][1])+'">'+HELP[e.k][0]+'</span>')+'<span class="pill'+(e.at?' att':'')+'"'+(e.pg?' title="being worked in targets/'+esc(e.pg)+'/"':e.cb?' title="claimed by '+esc(e.cb)+'"':'')+'>'+esc(e.o)+'</span>';
  (e.x||'').split('').forEach(function(c){var f=FP[c];p+='<span class="pill '+f[0]+'" title="'+esc(f[1])+'">'+f[2]+'</span>';});
  var ln=e.l?(e.l[1]?'<a href="'+esc(e.l[1])+'" rel="noopener">'+esc(e.l[0])+'</a>':esc(e.l[0])):'';
  var seen=e.im?'<span class="seen img" title="viewed on the image">●</span>':'<span class="seen cat" title="catalogue description only">◇</span>';
@@ -817,8 +835,9 @@ def data_entry(e, k):
     if flags(e): d['x'] = flags(e)
     if seen_image(e): d['im'] = 1
     if entry_image(e): d['g'] = list(entry_image(e))
-    if e.get('outcome') or progress(e): d['at'] = 1
+    if e.get('outcome') or progress(e) or claimed(e): d['at'] = 1
     if progress(e): d['pg'] = ', targets/'.join(f for f, _, _ in progress(e))
+    if claimed(e): d['cb'] = ', '.join(c['who'] for c in claimed(e))
     if entry_href(e) != solve_href(e): d['h'] = entry_href(e)
     lp = row_link(e)
     if lp: d['l'] = list(lp)
@@ -971,9 +990,15 @@ def notes_url(f):
 def outcome_text(e):
     """What the project has done with e: in progress (and where), else the catalogue's outcome; '' for neither."""
     prog = progress(e)
+    if not prog and claimed(e):
+        return 'Claimed on GitHub by ' + '; '.join(claim_line(c) for c in claimed(e)) + '.'
     if not prog: return e.get('outcome') or ''
     s = 'In progress here, in ' + ' and '.join(f'targets/{f}/' for f, _, _ in prog)
     return s + (f' (earlier: {e["outcome"].rstrip(".")})' if e.get('outcome') else '') + '.'
+
+
+def claim_url(e):
+    return f'{REPO}/issues/new?' + urlencode({'template': 'claim.yml', 'title': f'Working on: catalogue {e["id"]}', 'catalogue': str(e['id'])})
 
 
 def issue_url(e, template='solution.yml'):
@@ -998,6 +1023,15 @@ def agent_text(e):
                   'build on them; they record what was transcribed, tried and ruled out, and the next step:']
         lines += [f'  {notes_url(f)}  (status: {st})' for f, _, st in progress(e)]
         lines.append('')
+    if claimed(e):
+        lines += ['CLAIMED: someone has said they are working on this cipher. Unless your human chose it on purpose, pick another',
+                  'cipher (https://cyphersolver.com/join.txt lists some). To join in instead, comment on the claim first and build on',
+                  'their work rather than repeating it:']
+        lines += [f'  {claim_line(c)}' for c in claimed(e)]
+        lines.append('')
+    else:
+        lines += [f'BEFORE YOU START: say you are working on it, so nobody else repeats the work: {claim_url(e)}',
+                  '  (a soft claim; it shows on this page within a few hours and lapses after 14 days without activity).', '']
     lines += ['THE CIPHER',
              f'  Title:          {e["title"]}',
              f'  Date:           {e["date"]}',
@@ -1011,7 +1045,9 @@ def agent_text(e):
             lines.append(f'    - {t}' + (f': {h}' if h else '') + (f'  (IIIF manifest: https://gallica.bnf.fr/iiif/ark:/12148/{t}/manifest.json)' if is_ark(t) else ''))
     lines += ['', 'WHAT IS KNOWN']
     if e.get('known'):
-        lines += [f'  Known so far (checked {fmt_day(e.get("as_of") or AS_OF)}): {e["known"]}', f'  Still open: {e["open"]}']
+        lines.append(f'  Known so far (checked {fmt_day(e.get("as_of") or AS_OF)}): {e["known"]}')
+        if e.get('open'):
+            lines.append(f'  Still open: {e["open"]}')
     lines += [f'  {"History and prior art" if e.get("known") else "Status"}: {e["status"]}',
               f'  Outcome so far: {outcome_text(e) or "not yet attempted by the project"}']
     if e.get('prior_art'): lines.append(f'  Prior-art check: {e["prior_art"]}')
@@ -1106,7 +1142,65 @@ def frame_html(e):
     return f'<h2>Where the cipher is</h2>\n<p class="frame {st}"><b>{lab}.</b> {esc(txt)}{link}</p>\n'
 
 
+# Full cases from George Lasry's WWI Cipher Repository (his written permission of 13 Dec 2026, up to 50 messages):
+# transcript and metadata only. Keys, codebook analysis, reconstructions and decryptions stay on his site and are linked.
+# research/ww1ciphers_full_cases/CASES.md lists them; results go to him (ww1.ciphers@gmail.com).
+WW1_CASES = {}
+_wc = ROOT / 'research' / 'ww1ciphers_full_cases' / 'cases.jsonl'
+if _wc.is_file():
+    for _l in _wc.read_text(encoding='utf-8').splitlines():
+        if _l.strip():
+            _c = json.loads(_l); WW1_CASES[_c['cat_id']] = _c
+WW1_CODE = {   # one or two sentences of background per cipher, in our words, with his cipher page linked
+    'adfgx': ('ADFGX', 'The German Army field cipher of spring 1918. Each letter becomes a pair of the letters A, D, F, G and X (its row and column in a 5&times;5 square), and the pairs are then mixed by a columnar transposition. Square and transposition changed daily, so every message of one day shares one key.'),
+    'adfgvx': ('ADFGVX', 'The 6&times;6 form of ADFGX, with V added so that digits can be sent, used by the German Army from June 1918. Square and transposition changed every few days.'),
+    'double-transposition': ('&Uuml;bchi double transposition', 'A German Army transposition cipher of the first months of the war: the plaintext letters are written into rows under a keyword and read out by columns, twice. Messages sent on one day share the key, so messages of the same length from one day can be worked together.'),
+    'alachi-transposition': ('ALACHI', 'A German transposition cipher of 1918, used for telegrams between Berlin and the German delegation in the Caucasus.'),
+    'abc': ('ABC', 'The German Army field cipher that followed &Uuml;bchi: a substitution followed by a columnar transposition.'),
+    'bulgarian': ('Bulgarian five-figure code', 'A code of the Bulgarian legation in Berlin. The German Foreign Office forwarded its telegrams and filed copies, so a run of telegrams in one code survives, and code groups recur from one telegram to the next.'),
+    'georgian': ('Georgian five-figure code', 'Telegrams of the Georgian representative in Berlin, Akaki Chkhenkeli, written in Georgian clear text in Latin letters, with five-figure code groups for some words.'),
+    'turkish-diplomatic': ('Ottoman diplomatic code', 'A five-figure Ottoman code, handed by the Ottoman embassy in Berlin to the German Foreign Office to be forwarded.'),
+    '27082': ('Code 27082', 'A German Foreign Office code, named after its indicator group 27082.'),
+    'vatican': ('Vatican code', 'Groups of three to five figures sent by the Apostolic Delegate in Constantinople, forwarded by the German Embassy.'),
+    'afb': ('AFB', 'The German Navy&rsquo;s general radio code book, used with a key named by the Kenngruppe at the head of the message.'),
+    'us-war-department-code': ('War Department Telegraph Code (1915)', 'The US Army code book of 1915, sent as five-letter groups.'),
+    None: ('Not identified', 'Broadcasts from the Mexican government wireless station at Chapultepec, reported to Washington by the US Embassy in Mexico City. The system has not been identified.'),
+}
+
+
+def ww1_case_html(e):
+    c = WW1_CASES.get(e['id'])
+    if not c:
+        return ''
+    name, about = WW1_CODE[c.get('code')]
+    code = f' (<a href="https://www.ww1ciphers.com/code/{c["code"]}" rel="noopener">his page on {name}</a>)' if c.get('code') else ''
+    rows = [(k, c.get(f)) for k, f in (('Cipher', 'cipher'), ('Key', 'key_state'), ('Size', 'size'), ('From / to', 'from_to'),
+                                        ('Route', 'route'), ('Archive reference', 'archive'), ('Other copies', 'other_copies'))]
+    facts = ''.join(f'<dt>{k}</dt><dd>{esc(v)}</dd>' for k, v in rows if v)
+    texts = [(None, c.get('heading'), c['ct'])] if c.get('ct') else []
+    texts += [(f'Reception {i}', x.get('heading'), x['ct']) for i, x in enumerate(c.get('copies', []), 1)]
+    ct = ''.join((f'<p><strong>{t}</strong></p>' if t else '')
+                 + f'<pre class="ct">{esc((h + chr(10)) if h and not body.startswith(h) else "")}{esc(body)}</pre>' for t, h, body in texts)
+    notes = ''.join(f'<li>{esc(n)}</li>' for n in c.get('notes', []))
+    left = esc(c['omitted']) + '; ' if c.get('omitted') else ''
+    return f'''<h2>The case</h2>
+  {f'<p>{esc(c["summary"])}</p>' if c.get('summary') else ''}
+  <dl class="facts">{facts}</dl>
+  <h3>Ciphertext</h3>
+  {ct}
+  {f'<h3>Notes on the transcription</h3><ul>{notes}</ul>' if notes else ''}
+  <h3>The cipher</h3>
+  <p><strong>{name}.</strong> {about}{code}</p>
+  <div class="callout"><p><strong>Source and credit.</strong> Transcription and metadata by George Lasry, <a href="https://www.ww1ciphers.com/">The WWI Cipher Repository</a>, copied here with his permission (13 December 2026). The scans are not reproduced: see the archive. Not copied here, and to be read on <a href="{esc(c["url"])}" rel="noopener">his page for this message</a>: {left}the keys, codebook analysis and decryptions of this cipher. A result reported here is passed on to him, and he updates his own site.</p></div>
+'''
+
+
 def solve_page(e, shell):
+    known = ''
+    if e.get('known'):
+        known = f'<p class="ko"><i class="k">known</i> <span class="asof">checked {fmt_day(e.get("as_of") or AS_OF)}</span> {esc(e["known"])}</p>'
+        if e.get('open'):
+            known += f'<p class="ko"><i class="o">open</i> {esc(e["open"])}</p>'
     facts = f'''<dl class="facts">
     <dt>Date</dt><dd>{esc(e["date"])}</dd>
     <dt>Correspondents</dt><dd>{people_html(e)}{esc(e["correspondents"] or "unknown")}</dd>
@@ -1143,7 +1237,8 @@ def solve_page(e, shell):
     <a href="{REPO}/issues?{reports_query}">View reports and discussion</a>
     <a class="primary" href="{report}">Report a result</a>
   </div>
-  <p>See the source case for the transcript, cipher background and archive links where available. Include your preferred credit when submitting a result.</p>
+  {ww1_case_html(e) or '<p>See the source case for the transcript, cipher background and archive links where available.</p>'}
+  <p>Include your preferred credit when submitting a result.</p>
   {scores}
 </main>
 '''
@@ -1152,14 +1247,22 @@ def solve_page(e, shell):
                       f'(<a href="{REPO}/tree/main/targets/{f}" rel="noopener">the folder</a>)</li>' for f in target_folders(e))
     prog = ''.join(f' <a href="{notes_url(f)}" rel="noopener">targets/{f}</a> is working on this cipher (status: {esc(st)}).' for f, _, st in progress(e))
     rv = reserved(e)
-    if rv and rv.get('kind') == 'claim' and not prog:
+    if rv and rv.get('kind') == 'claim' and not prog and not claimed(e):   # a live GitHub claim shows its own box
         prog = (f'<div class="callout blue"><p><strong>Being worked on.</strong> {esc(rv["by"])} announced work on this cipher on '
                 f'{esc(rv["since"])}; the notice stands until {esc(rv["until"])}. It is there to avoid double work and holds nothing back: '
                 f'a verified result from anyone is still merged and credited.</p></div>\n')
-    elif rv and not prog:
+    elif rv and rv.get('kind') != 'claim' and not prog:
         prog = (f'<div class="callout blue"><p><strong>Reserved until {esc(rv["until"])}.</strong> {esc(rv["by"])} found this cipher and '
                 f'asked to try it first (reserved {esc(rv["since"])}). Checking it against the vetting bar is still open to anyone; '
                 f'a decipherment attempt by someone else waits until the date has passed.</p></div>\n')
+    elif claimed(e) and not prog:
+        cl = ''.join(f'<li><b>{esc(c["who"])}</b>' + (f' with {esc(c["model"])}' if c.get('model') else '')
+                     + f', since {esc(c["since"])}, last activity {esc(c["updated"])}: <a href="{esc(c["url"])}" rel="noopener">'
+                     + (f'issue #{c["number"]}' if c['kind'] == 'issue' else f'pull request #{c["number"]}') + '</a>'
+                     + (f'<br><span class="cmuted">{esc(c["plan"][:240])}</span>' if c.get('plan') and c['kind'] == 'issue' else '') + '</li>' for c in claimed(e))
+        prog = (f'<div class="callout blue claimbox"><p><strong>Being worked on.</strong> Someone has said they are working on this cipher. '
+                f'Pick another one, or comment on the claim to join in and build on their work rather than repeat it. '
+                f'A claim reserves nothing: a verified result from anyone is still merged and credited.</p><ul>{cl}</ul></div>\n')
     elif prog:
         prog = (f'<div class="callout blue"><p><strong>In progress here.</strong>{prog} Read its NOTES.md before you start, and hand it to '
                 f'your agent with this page: it records what was transcribed, tried and ruled out, and the next step.</p></div>\n')
@@ -1180,7 +1283,7 @@ def solve_page(e, shell):
 <div class="agentbox"><span class="sticker{STK[help_kind(e)]}" aria-hidden="true"><span><b>{HELP[help_kind(e)][0].replace(" ", "<br>")}!</b><small>give this to your agent</small></span></span><button type="button" class="copy">Copy</button><pre id="agent">{html.escape(agent_text(e), quote=False)}</pre></div>
 
 {frame_html(e)}{help_note(e)}<h2>What is known</h2>
-{(f'<p class="ko"><i class="k">known</i> <span class="asof">checked {fmt_day(e.get("as_of") or AS_OF)}</span> {esc(e["known"])}</p><p class="ko"><i class="o">open</i> {esc(e["open"])}</p>') if e.get("known") else ''}
+{known}
 {f'<p>{parts_html(e)}</p>' if parts_html(e) else ''}
 <p><b>{"History and prior art" if e.get("known") else "Status and prior art"}.</b> {esc(e["status"])}</p>
 <p><b>Outcome so far.</b> {esc(outcome_text(e) or "Not yet attempted by the project.")}{(" Prior-art check: " + esc(e["prior_art"]) + ".") if e.get("prior_art") else ""}</p>
@@ -1199,7 +1302,7 @@ def solve_page(e, shell):
 
 <h2>Send a result</h2>
 <p>A reading, a partial reading, a transcription, or a source that shows it was read long ago: all of it counts and is credited to you on the site.</p>
-<div class="btns"><a class="primary" href="{esc(issue_url(e))}" rel="noopener">Open a solution issue</a><a href="{REPO}/issues/new/choose" rel="noopener">Other kinds of report</a><a href="contribute.html">How credit works</a><a href="catalogue.html">&larr; All unsolved ciphers</a></div>
+<div class="btns"><a class="primary" href="{esc(issue_url(e))}" rel="noopener">Open a solution issue</a><a href="{esc(claim_url(e))}" rel="noopener">Say you&rsquo;re working on it</a><a href="{REPO}/issues/new/choose" rel="noopener">Other kinds of report</a><a href="contribute.html">How credit works</a><a href="catalogue.html">&larr; All unsolved ciphers</a></div>
 </main>
 '''
     return solve_document(e, shell, body, f'{e["why"]} An unread cipher of {e["date"]}, with instructions for an AI agent.')

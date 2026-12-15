@@ -1,0 +1,45 @@
+part	line	word	cipher	signs (first listed)	key output	other outputs of listed signs	reading	class
+salutation	salutation		A.	A=m	m		M.	initial (outside the count)
+salutation	salutation		e.	e=l	l		l.	initial (outside the count)
+salutation	salutation		g.	g=g	g		g.	initial (outside the count)
+salutation	salutation		C.	C=c	c		C.	initial (outside the count)
+message	1	1	Bfn	B=b f=i n=n	bin		Bin	exact
+message	1	2	ulhtl	u=h l=e h=u t=t l=e	heute		heute	exact
+message	1	3	Nmcuafttmg[a|o]	N=n m=a c=c u=h a=m f=i t=t t=t m=a g=g a|o=m	nachmittagm	nachmittags	Nachmittag[s]	second listed sign
+message	2	4	ha	h=u a=m	um		um	exact
+message	2	5	lfn	l=e f=i n=n	ein		ein	exact
+message	2	6	U[h|f]r	U=h h|f=u r=r	hur	hir	[Uhr]	context
+message	2	7	fn	f=i n=n	in		in	exact
+message	2	8	Tfttefng	T=t f=i t=t t=t e=l f=i n=n g=g	tittling		Tittling	exact
+message	2	9	ght	g=g h=u t=t	gut		gut	exact
+message	3	10	mnglksaaln	m=a n=n g=g l=e k=k s=o a=m a=m l=e n=n	angekommen		angekommen	exact
+message	3	11	hn[d|r]	h=u n=n d|r=d	und	unr	und	exact
+message	3	12	olndl	o=s l=e n=n d=d l=e	sende		sende	exact
+message	3	13	dfr	d=d f=i r=r	dir		dir	exact
+message	3	14	[mlin|nlih|nhr]	m=a l=e i=f n=n	aefn		[…]	unread
+message	3	15	^alfn^	a=m l=e f=i n=n	mein		\mein/	exact
+message	4	16	Eflbculn	E=l f=i l=e b=b c=c u=h l=e n=n	liebchen		Liebchen	exact
+message	4	17	dfl	d=d f=i l=e	die		die	exact
+message	4	18	bl[a|o]tln	b=b l=e a|o=m t=t l=e n=n	bemten	besten	be[s]ten	second listed sign
+message	4	19	Grh"ool.	G=g r=r h"=ü o=s o=s l=e	grüsse		Grüsse.	exact
+message	4	20	Wfl	W=w f=i l=e	wie		Wie	exact
+message	4	21	glut	g=g l=e u=h t=t	geht		geht	exact
+message	4	22	l[o|a]	l=e o|a=s	es	em	es	exact
+message	4	23	dfr.	d=d f=i r=r	dir		dir.	exact
+message	4	24	Um[a|o]t	U=h m=a a|o=m t=t	hamt	hast	Ha[s]t	second listed sign
+message	5	25	dh	d=d h=u	du		du	exact
+message	5	26	rlcut	r=r l=e c=c u=h t=t	recht		recht	exact
+message	5	27	Zlftemng.	Z=z l=e f=i t=t e=l m=a n=n g=g	zeitlang		Zeitlang.	exact
+message	5	28	F	F=i	i		I	exact
+message	5	29	kfaa	k=k f=i a=m a=m	kimm		kimm	exact
+message	5	30	ocusn	o=s c=c u=h s=o n=n	schon		schon	exact
+message	5	31	wfldlr.	w=w f=i l=e d=d l=e r=r	wieder		wieder.	exact
+message	5	32	Bluh"t	B=b l=e u=h h"=ü t=t	behüt		Behüt	exact
+message	5	33	dfcu	d=d f=i c=c u=h	dich		dich	exact
+message	6	34	Gstt.	G=g s=o t=t t=t	gott		Gott.	exact
+closing	6		F.	F=i	i		I.	initial (outside the count)
+closing	6		G.	G=g	g		G.	initial (outside the count)
+closing	6		[&|h]	&|h=?	?	u	[…]	initial (outside the count), unread
+closing	6		[N|M].	N|M=n	n	a	[…].	initial (outside the count), unread
+closing	6		[H|X|K].	H|X|K=u	u	k x	[…].	initial (outside the count), unread
+closing	6		A.	A=m	m		M.	initial (outside the count)

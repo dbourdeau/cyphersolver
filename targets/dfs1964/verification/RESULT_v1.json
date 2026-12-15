@@ -1,0 +1,52 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "dfs1964 H1: Pure training-witnessed key (82 codes from 7 sibling pairs) -> untouched held-out Oaxaca pair (item 42550 img_45/46, 8 June 1964)",
+ "measured_at": "2026-12-10T09:47:56Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "5b8217fcfa5851d2d2898732b661ffa1e8e5927e9091f9e76625ce28519a1eef",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "4168d69b10197bb4e15170a26335d5282bf288b877b2a4ee53fd4ca75451c3bc",
+  "key_v1.tsv": "a74fd941ca2a362862cae3d30801f80a31c76f2abc77dd88608c32b217a883ca",
+  "holdout_v1.txt": "c1a1791f11f17005b226d1dc801be54b00c38a992ee0e473794e5dbc99ae8ac8",
+  "reference_v1.txt": "1ed94456653cd4cfad2f98136fc6bfc30ff43f4b4f3c67e22f8b08bbd7b16e25"
+ },
+ "git": {
+  "manifest_commit": "6aa5efd776502739d08098f10170513f1e4617af",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-10T09:47:54Z"
+  },
+  "head_at_measure": "6aa5efd776502739d08098f10170513f1e4617af"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.15.2",
+ "metric": "char",
+ "groups": 177,
+ "coverage": 0.9887,
+ "score": 0.9429,
+ "controls": {
+  "n": 200,
+  "seed": 19641,
+  "best": 0.3314,
+  "p95": 0.2571,
+  "mean": 0.1833,
+  "sd": 0.0486,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 15.64,
+ "criterion": {
+  "threshold": 0.75,
+  "margin": 0.3,
+  "bar": 0.75
+ },
+ "verdict": "VALIDATED"
+}

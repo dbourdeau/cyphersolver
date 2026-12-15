@@ -1,0 +1,67 @@
+# Repeated signs on folio 741
+
+The only apparent immediate repetition in the previous sign stream came from entering one drawn sign twice. After checking the opposite face, the current transcription of Medici 733 has **zero identical signed forms among 613 adjacent pairs** where both positions are classified and on the same manuscript line. The other positions and line boundaries limit this observation. The letter remains unread.
+
+## Two joins on recto line 12
+
+At r12.8–9 a single horizontal runs through a slanted stroke and ends in an upright on the right. The slant and the terminal can be compared with r6.18 and r9.32. The pair of dots below the terminal is darker on the verso. Turn to the verso in its normal orientation and the dots sit immediately after *mille ducati* and before *Il che* in the sentence about the requested loan. They are punctuation on that face. We retain the existing family reference r12.9 for the whole sign.
+
+Immediately to the right, r12.10–11 share an upright at the left and one rightward arm. A short detached dash above is darker on the recto. The minims beneath are clearer in the verso writing. We retain r12.10 for this sign and assign it to the overbarred arm at r4.2. At v9.23 the opposite-face ink obscures the upper strokes, making it a weaker comparator. The closely spaced strokes at the left of the first join make its starting boundary less certain. A second model reader described both joins before being shown the proposed corrections and located the colon independently. [741r](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134185) · [741v](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134186) · [Position changes](line12-joins.tsv)
+
+The middle sign at v14.4 also matches r4.2 including the detached overbar. The revisions give 514 classified forms on the recto and 301 on the verso, out of 690 and 418 working positions respectively. The result is **815 of 1,108** in 92 repeated full-shape families. The earlier 771- and 800-position trial inputs retain their original positions. [Previous 815-of-1,110 edition](https://github.com/minimumnz/cyphersolver/tree/17ce4e1a53c795f3d14f67825cac82fb7b1f264e/targets/medici733)
+
+## A limit on strict alternation
+
+On r21.21–24, a crossed angular form occurs at both ends of a four-sign sequence. The two intervening forms are a bracket with a raised curl and a horizontal with two upper ticks. On v6.1–4, an arm on a left upright likewise recurs after two intervening signs. Both spans have four distinguishable bases. In each case three steps bring the reader back to the first form. A strict alternation between two disjoint sets of written forms would put the first and fourth forms in opposite sets. It cannot accommodate either span if every sign advances the alternation once. Systems with shared forms, skipped signs or internal resets remain possible. The [previous statistical fit](LETTER-TESTS.md#a-simpler-two-class-test) measured a tendency for neighboring signs to fall in different classes.
+
+## A control from the following day's letter
+
+The published key for document 734 lets us see when repeated plaintext letters actually produce repeated cipher signs. Its twelve lines contain ten within-line doubled letter pairs. Six of the seven instances of *ss* have one or two intervening nulls (signs with no plaintext value). The seventh, in *messer*, is written as two adjacent copies of the same sign. The transcriptions and key are the earlier contributors’ work. Brice Dudout later compared an independent transcription. [Original submission and credit](https://github.com/dbourdeau/cyphersolver/issues/1159) · [734 sign key](../medici1521/KEY.tsv)
+
+| Written sign sequence | Decoded double | Where it occurs in 734 |
+| --- | --- | --- |
+| J J | ll | *Martelli*, line 2 |
+| I P | tt | *lettere*, line 2 |
+| W N O W | ss | *presso*, line 5 |
+| W O W | ss | *fussi*, line 5 |
+| AA N W | ss | *messere*, line 7 |
+| W W | ss | *messer*, line 8 |
+| W N W | ss | *fussi* and *possibile*, line 9, and *facessi*, line 11 |
+| A M | nn | *Giouanni*, line 11 |
+
+Among 226 neighboring plaintext letter pairs within lines, nulls intervene in 6 of 10 doubles and 4 of 216 unequal pairs. Searching the raw cipher for two identical signs separated by one sign finds 17 windows in 734. In four, the middle sign is a null and the outer signs represent a double. In the other thirteen the middle sign represents a letter. The adjacent *tt* and *nn* use different signs for each copy of the plaintext letter. A separate reconstruction from the published key and sign positions reproduced these counts.
+
+In 733, seven three-sign windows have classified, identical outer signs. Each window has a different outer form. Six middle forms can be classified and all six differ. Two of these middles, r23.9 and v2.27, have an upright on a horizontal base, but only v2.27 has a detached rising curl, as at r5.17. V1.17 remains unassigned. A separate image reading initially grouped r23.9 and v2.27 together and distinguished them after checking the detached strokes on both faces. The seven windows provide no recurring middle sign comparable to N in *W N W*. The two documents use different ciphers. No null or plaintext value follows from these comparisons.
+
+## Reproduce
+
+From the target directory, run the following commands. The image commands use the original scans retrieved by the existing fetch script. The upper panel of each image shows the named face and the lower panel its registered reverse. The analytic script uses same-line positions, excludes bracketed deletions in 734 and keeps its active nulls. For the immediate-repeat baseline, it calculates the exact expected count after shuffling classified signs only among their occupied positions within each line. This gives 9.41 for 733 and 13.78 for 734, compared with observed counts of zero and two. The shuffle removes language structure as well as any cipher-writing habit.
+
+~~~sh
+sh fetch-scans.sh
+python inspect_signs.py . joins.png r12.7 r12.8 r12.9 r12.10 r12.11 --context
+python inspect_signs.py . controls.png r6.18 r9.32 r4.2 v9.23 v14.4
+python inspect_signs.py . four-positions.png r21.21 r21.22 r21.23 r21.24 v6.1 v6.2 v6.3 v6.4
+python doublets.py
+python sign_stream.py --latest
+~~~
+
+## Did the writer rotate through alternate signs for each letter?
+
+One way to hide repeated letters is to give a letter several signs and use them in a fixed order. Folio 741 places a limit on that explanation. With the present transcription and a fresh start allowed on every line, **six drawn forms cannot have a partner in such a rotation**. At least 19 separate rotations, including those of length one, would be needed to account for all 92 classified forms under that rule. These figures constrain the choice of signs. They give no letter values.
+
+Consider a letter written successively as A, B, C, A. Between one A and the next, both B and C must appear, however many other letters or unrelated null signs intervene. Any form absent from a fully transcribed interval between successive As cannot be an alternate for A. Two such intervals with no intervening form in common leave A without any alternate. This test assumes each sign belongs to one value, appears once per turn in that value’s rotation and keeps its place between the occurrences under comparison.
+
+On verso line 5, the right-bowled sign with a foot to the left is recorded at positions 5, 12 and 19. The six intervening signs in the first interval have no full marked form in common with the six in the second. On recto line 12, the angular crossed seven is recorded at positions 22, 28 and 31. The last interval contains a rectangle and a horizontal ending in an upright. Neither form occurs between 22 and 28 in the current copy. A separate image reader recognized the recurring crossed construction, but found the middle occurrence denser and some intervening marks hard to assign. The last bowl on v5 also overlaps ink from the reverse. The table includes a check that discards both disputed positions. [Florence, 741r](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134185) · [741v](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134186)
+
+| Evidence used | Complete recurrence intervals | Pairs excluded, of 4,186 | Forms with no possible partner | Minimum number of cycles established |
+| --- | ---: | ---: | ---: | ---: |
+| Each physical line separately | 26 | 1,589 | 6 | 19 |
+| Cipher lines joined within each section | 31 | 1,723 | 8 | 21 |
+| Each line separately, original high-confidence positions only | 9 | 692 | 1 | 9 |
+| Cipher lines joined, original high-confidence positions only | 10 | 774 | 1 | 10 |
+| Each line separately, omitting r12.28 and v5.19 | 22 | 1,579 | 3 | 18 |
+
+All five tests break at every unclassified position. The joined version also breaks at the turn of the leaf and at the ordinary Italian between v11 and v12. It assumes that the rotation continues across the remaining line ends and that the margins conceal no intervening sign. The original confidence ratings concern the position readings and predate later shape comparisons. The six forms without a partner in the first test are r10.18, r10.19, r10.25, r12.9, r17.5 and r20.17. Each has a recurrence with a fully classified interior, so a previously unseen sign could not supply a missing partner there either.
+
+Run `python cycle_test.py` from the target directory. The script prints a set of mutually incompatible forms for each lower bound. A second model independently reproduced the bounds and pair counts. On generated text that actually cycles through four groups of signs, all ten true within-group pairs pass. On neighboring document 734, **all seven pairs of signs known to represent the same letter fail**. For example, C and R both encode *c*, but line 4 positions 15–18 read `C X E C`, with no R between the two Cs. An excluded pair in 733 could likewise represent the same letter if the writer chose signs freely. A key that reuses forms for different values, resets within the tested intervals, or gives some signs a separate function needs its own test. [734 transcription](../medici1521/transcription-revised.txt) · [734 key](../medici1521/KEY.tsv) · [Reproduction script](cycle_test.py)

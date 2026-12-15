@@ -2,11 +2,11 @@
 
 Status: in progress. Not yet written up: no site page or README row. Read in part, with escalation steps still open (see Remaining gaps and Escalation). The status below is the contributor's.
 
-Triage, 24 Nov 2026 (integration round, AI agent): not written up. 195 of 197 cipher words read as sense (99.0%), over the read bar, but four gaps are `not-attempted` and workable from the online Estense images. Next step: a second reader on the masked strips of rows 16-19 (the third-pass readings that go against the gloss), a full reading of the gloss, and the end of the clear text of c. 50v; then class it again (likely read, with the illegible signs of rows 01, 07, 10, 13, 17 as outside gaps). The Ariosto c. 1 passage is a different cipher and is not part of this target's class. Not the system of ercole1547 (catalogue 2160, PR #933), a sign-and-vowel table: no one-key conflict.
+Triage, 24 Nov 2026 (integration round, AI agent): not written up. 195 of 197 cipher words read as sense (99.0%), over the read bar, but four gaps are `not-attempted` and workable from the online Estense images. Next step: a second reader on the masked strips of rows 16-19 (the third-pass readings that go against the gloss), a full reading of the gloss, and the end of the clear text of c. 50v; then class it again (likely read, with the illegible signs of rows 01, 07, 10, 13, 17 as outside gaps). Ariosto c. 1 is outside the count for this May letter. Not the system of ercole1547 (catalogue 2160, PR #933), a sign-and-vowel table: no one-key conflict.
 
 Status: read in part (3 Nov 2026), as a transcription job. Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera E, Este (d'), Ercole II d'Este, duca di Ferrara, cc. 50-51.
 
-Catalogue 1566 holds three letters in three systems. One key, one entry: this folder has the 1559 letter to Bentivoglio and a note on Ariosto's c. 1, which is not solved, and `targets/alfonso1576` has the 1576 letter.
+Catalogue 1566 covers three letters. This folder covers May 1559. See [ariosto1559](../ariosto1559/NOTES.md) for July and [alfonso1576](../alfonso1576/NOTES.md) for 1576.
 
 Transcription and reading were done by AI language-model agents viewing the images. No human palaeographer has checked them. An independent AI verifier checked the first version; its report is `VERIFY.md`, unchanged, and it covers both folders. This version applies its must-fix list. No independent check has been run on this final version.
 
@@ -59,11 +59,9 @@ The long clear postscript in another hand is given in the reading file. Ercole w
 
 The word *dre a chi* is in the signs. *Dare* is a repair, the key sentence depends on it, and it stays marked. In the gloss the d has a small raised stroke, seen on a crop. It may be a superscript a, which would give *dare* in the decipherer's own hand. It is not plain, so this does not lift the mark.
 
-## Claudio Ariosto, c. 1, 15 Jul 1559: not solved
+## Claudio Ariosto, c. 1, 15 July 1559
 
-Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera A, Ariosto, Claudio, c. 1. It is listed here because it is the third letter of catalogue 1566. It is not a document of this entry, and its key is not this key.
-
-Clear letter announcing the death of His Most Christian Majesty, with a passage of about 35 signs in cipher, between "per quanto" and "la cap.ne della pace non si intende haver luogo col futuro". Mixed Greek and Roman shapes, a triangle, a box, the digits 1 3 in line, and digits above many signs. The Ercole key gives nothing here: `os a?gs l`. The shapes differ and the superscripts have no place in that system. There are no pairs, and the passage is too short for a ciphertext-only attack on a system whose rules we do not know. Stopped. First look only: `transcription_c1_1559-07-15_FIRSTLOOK.txt`, one reader, shapes approximate. The second leaf was not examined at full size.
+The passage follows “per quanto” in the letter announcing the death of His Most Christian Majesty. The May key gave `os a?gs l` on the [first transcription](transcription_c1_1559-07-15_FIRSTLOOK.txt). The [revised transcription and decode](../ariosto1559/NOTES.md#claudio-ariosto-milan-15-july-1559-catalogue-1566-c-1-only) use Brice Dudout's April key. July is **decoded, not read**. Both earlier tests with the April key failed and the proposed sentence informed the revised transcription.
 
 ## Prior art and collision (2-3 Nov 2026): open
 
@@ -79,13 +77,11 @@ Clear letter announcing the death of His Most Christian Majesty, with a passage 
 - The third-pass readings of rows 16-19 go against the gloss and need a second reader - blocker: not-attempted.
 - The gloss has only a first reading - blocker: not-attempted; rows 04, 10, 13 and 14 are incomplete, and whether the hand is the recipient's or his secretary's is open.
 - c. 50v: the end of the clear text was read only for sense - blocker: not-attempted.
-- Ariosto c. 1, about 35 signs - blocker: too-short; no pairs, unknown system.
 - Prior art: ASMo Cifrario, Bentivoglio's correspondence - blocker: needs-physical-access.
 
 ## Escalation
 
 - c. 50r: third pass on masked strips, as above.
-- Ariosto c. 1: this key was tried, and failed. The 1576 key was not a fair test, as the shapes differ. No sibling text was found on the leaf.
 
 ## Image sources (links only; no scans in git; licence CC BY-NC-SA)
 

@@ -1,0 +1,66 @@
+[
+  {
+    "year": 1920,
+    "date": "1920-05-22",
+    "title": "Numeric radio intercept no. 429, 22 May 1920",
+    "correspondents": "Unidentified radio stations, captured and forwarded by Polish radio intelligence to Supreme Command Division II",
+    "place": "Polish–Soviet War front, exact endpoints unidentified",
+    "language": "Numeric ciphertext",
+    "region": "Central Europe",
+    "period": "1901-1950",
+    "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.646, part 3, pencil folio 357, intercept no. 429",
+    "folio_note": "PDF page 101, lower half. The radio header identifies no. 429 and 28 groups. Its footer dates it 22 May. The Polish intake footer for the combined sheet gives 24 May at 10:00. The numbered packet starts after a separate alphabetic transmission and ends before the intake footer.",
+    "cls": "B",
+    "status": "Cipher body visually verified on the original Polish intercept transcript. No exact running reading located in the sources checked.",
+    "why": "An independently numbered radio transmission preserves a substantive numeric cipher body and its original radio and intercept dating.",
+    "importance": 3,
+    "solvability": 2,
+    "difficulty": 4,
+    "score_note": "A bounded 28-group dispatch with some reception gaps noted in the handwritten transcript.",
+    "verify": "Open PDF page 101 and locate no. 429 in the lower half. Verify the opening 41160 28274 93859 02761 and final 40000 group against the scan.",
+    "source": "Central Military Archive, Military Historical Bureau, Warsaw. Zaszyfrowane meldunki z podległych oddziałów do NDWP Oddział II.",
+    "links": [
+      {
+        "label": "Official WBH PDF, page 101, lower message",
+        "href": "https://web.archive.org/web/20200703132114id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_646_3.pdf#page=101"
+      },
+      {
+        "label": "HistoCrypt description of the archival series, section 4.37",
+        "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=6"
+      }
+    ],
+    "seen": "scan",
+    "access": "image",
+    "needs_archive_scan": "no",
+    "vetting": {
+      "date": "2026-12-08",
+      "by": "dbourdeau with Codex",
+      "verdict": "open",
+      "seen": {
+        "kind": "scan",
+        "where": "https://web.archive.org/web/20200703132114id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_646_3.pdf#page=101",
+        "extent": "Part 3 PDF page 101, lower 28-group packet, no. 429. The date and serial repeat in its footer.",
+        "cipher": "41160 28274 93859 02761 … 43778 40000."
+      },
+      "prior_art": {
+        "decode": "No exact indexed matching witness or reading located.",
+        "tomokiyo": "No exact matching published reading located.",
+        "lasry": "No exact matching published reading located.",
+        "edition": "No exact plaintext located in the archival series, or in indexed searches of the serial, date and distinctive groups. Ostanek’s published sample is a different document, part 2 PDF page 92.",
+        "literature": "Grajek describes the archival volume with both alphabetic and numeric traffic. The exact reading for no. 429 was not identified."
+      },
+      "key_check": "This numeric body differs from the adjacent six-letter Orel series and its surviving syllable table. The worked numeric slip at part 3 PDF page 80 has a different number, opener and distinctly patterned digit distribution. No applicable key was established.",
+      "duplicates": "Compared exact opening groups and scoped serial against the working catalogue, research leads and origin/main and visually checked adjacent intercepts.",
+      "searches": [
+        {
+          "query": "\"41160 28274\" \"93859\" cipher 1920",
+          "result": "No exact matching witness or reading surfaced."
+        },
+        {
+          "query": "\"41160\" \"28274\" radiogram Polska Piłsudski maj 1920 nr 429",
+          "result": "No exact matching radiogram or reading surfaced."
+        }
+      ]
+    }
+  }
+]

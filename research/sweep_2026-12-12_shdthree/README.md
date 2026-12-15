@@ -1,0 +1,9 @@
+# French military correspondence in Vincennes
+
+Reviewed with Codex (GPT-6) using the [1905 inventory](https://archive.org/details/inventairesomma01histgoog). The modern descriptions confirm the [Douai billets](https://www.servicehistorique.sga.defense.gouv.fr/ark/1151164) and [Chamlay letter](https://www.servicehistorique.sga.defense.gouv.fr/en/node/1146498). For Sparre, the inventory identifies the item precisely but the call number is reconstructed from the sequence ending in [2320](https://www.servicehistorique.sga.defense.gouv.fr/en/node/1151179) and [2323](https://www.servicehistorique.sga.defense.gouv.fr/ark/1150510). The cited notices do not establish whether a separate reading survives.
+
+| ID | Reference | Scope |
+|---|---|---|
+| 8826 | GR 1 A 2225, Douai billets | Open. The SHD notice confirms the accented reading chiffrés on inventory p. 19. The January–June file also contains student lists. Identify the billets and compare any retained ministerial copies. The inventory gives no individual folios. Count the forwarded billets once, irrespective of their intended final readers. No matching Douai group found. |
+| 8827 | GR 1 A 2319 (inferred), pièce 167, inventory pp. 111–112 | Open. The 289-piece Alsace file ends immediately before GR 1 A 2320. Confirm the number against the register because the OCR garbles the heading. Piece 167 concerns the Polish king’s attitude towards France. The DECODE Sparre references checked concern other dates and manuscripts. This letter is distinguished by its subject and item number. |
+| 8828 | GR 1 A 2538, Papiers de M. de Chamlay, p. 107 | Open. The SHD notice corrects the OCR of both names on inventory p. 263. Compare the recall letter with the foreign ministry minutes. Page 107 refers to the manuscript. The DECODE Croissy hits refer to other records. The preceding travel preparations on p. 105 and the later letters on pp. 235–237 are separate. |

@@ -4,7 +4,7 @@ Each number or drawn sign occupies one slot. A number followed by `"` carries tw
 
 ## Drawn signs
 
-The shapes below are typographic approximations. Follow the linked example to compare the ink. In particular, compare the open foot of INV_T with the crossings of HASH, the top bar of T and the right-facing foot of L. Only frozen letter and syllable assignments count toward strict coverage. Later proposals are marked explicitly.
+The shapes below are typographic approximations. Follow the linked example to compare the ink. In particular, compare the open foot of INV_T with the crossings of HASH, the top bar of T and the right-facing foot of L. Round 5 adds sure sign and syllable assignments at reviewed addresses. Use the disposition and address columns to distinguish accepted values, probable readings, local exceptions and leads. [Key decisions](../evidence/round-5/key_changes.tsv) · [Occurrence grades](../evidence/round-5/slot_ledger.tsv)
 
 | Witness label | Shape | Ink feature | Value and standing | Example |
 |---|---|---|---|---|
@@ -24,27 +24,27 @@ The shapes below are typographic approximations. Follow the linked example to co
 | `G_CURS` | g | Cursive g-like form with descending stroke | y (inherited core) | [009R.16.4](https://api.rigsarkivet.dk/ao/v1/images/48573960) |
 | `Q_CURS` | q | Cursive q-like form with a descending stroke | s (inherited core) | [010R.6.6](https://api.rigsarkivet.dk/ao/v1/images/48573961) |
 | `INV_T` | ⊥ / ┘ | Downstroke ending at a foot projecting left or to both sides | m (inherited core) | [009R.17.4](https://api.rigsarkivet.dk/ao/v1/images/48573960) |
-| `L` | └ | Short upright with foot projecting to the right. The word guther suggests t at 226R.6.5. Compare L followed by INV_T at 254R.26.3-4 | Open | [226R.6.5](https://api.rigsarkivet.dk/ao/v1/images/48574177) |
+| `L` | └ | Short upright with foot projecting to the right. The word guther suggests t at 226R.6.5. Compare L followed by INV_T at 254R.26.3-4 | t (probable) | [226R.6.5](https://api.rigsarkivet.dk/ao/v1/images/48574177) |
 | `HASH` | # | Two downstrokes crossed by two bars | u (inherited core) | [017R.24.2](https://api.rigsarkivet.dk/ao/v1/images/48573968) |
-| `+` | ‡ | One stem with two bars; compare 018L.7.4, 024L.3.7, 038L.18.3 | Open | [018L.7.4](https://api.rigsarkivet.dk/ao/v1/images/48573969) |
+| `+` | ‡ | One stem with two bars; compare 018L.7.4, 024L.3.7, 038L.18.3 | w (sure) | [018L.7.4](https://api.rigsarkivet.dk/ao/v1/images/48573969) |
 | `T` | T | Single downstroke hanging from a top bar | z (inherited core) | [017L.2.1](https://api.rigsarkivet.dk/ao/v1/images/48573968) |
 | `ML` | m̶ | Low, multi-humped sign barred across the middle | p (post-freeze attested) | [018R.3.5](https://api.rigsarkivet.dk/ao/v1/images/48573969) |
 | `P` | P | Single stem with a loop at the head | i (post-freeze attested) | [225L.3.4](https://api.rigsarkivet.dk/ao/v1/images/48574176) |
-| `B` | b | Small bent b-like sign; check the linked June hand | t (development only) | [244L.6.2](https://api.rigsarkivet.dk/ao/v1/images/48574195) |
+| `B` | b | Small bent b-like sign; check the linked June hand | t (frozen development value, former example relabelled L) | [244L.6.2](https://api.rigsarkivet.dk/ao/v1/images/48574195) |
 | `OMEGA` | ω | Rounded double curve open above | x (development only) | [117L.7.5](https://api.rigsarkivet.dk/ao/v1/images/48574068) |
-| `E` | E | Capital E with horizontal arms | e (later candidate) | [010R.2.7](https://api.rigsarkivet.dk/ao/v1/images/48573961) |
-| `Y` | y | Small forked y-like sign | n (later candidate) | [017L.4.6](https://api.rigsarkivet.dk/ao/v1/images/48573968) |
-| `h` | ħ | Crossbar through the ascender of a small h. Earlier copies also called this KGRAPH | o (later candidate) | [039L.4.8](https://api.rigsarkivet.dk/ao/v1/images/48573990) |
-| `CARET` | ∧ | Small peaked stroke | r (later candidate) | [225L.3.6](https://api.rigsarkivet.dk/ao/v1/images/48574176) |
-| `QLOOP` | loop | Small loop on a curved stroke; label provisional | Open | [100L.2.1](https://api.rigsarkivet.dk/ao/v1/images/48574051) |
-| `DIAMOND` | ◇ | Lozenge outline | Open | [143R.4.8](https://api.rigsarkivet.dk/ao/v1/images/48574094) |
-| `X` | × | Two crossing diagonals | Open | [254L.4.4](https://api.rigsarkivet.dk/ao/v1/images/48574205) |
+| `E` | E | Capital E with horizontal arms | e (sure in June), c (probable at the linked January address) | [010R.2.7](https://api.rigsarkivet.dk/ao/v1/images/48573961) |
+| `Y` | y | Small forked y-like sign | n (sure at reviewed addresses), e (probable at the linked January address) | [017L.4.6](https://api.rigsarkivet.dk/ao/v1/images/48573968) |
+| `h` | ħ | Crossbar through the ascender of a small h. Earlier copies also called this KGRAPH | o (sure at reviewed addresses) | [039L.4.8](https://api.rigsarkivet.dk/ao/v1/images/48573990) |
+| `CARET` | ∧ | Small peaked stroke | r (sure) | [225L.3.6](https://api.rigsarkivet.dk/ao/v1/images/48574176) |
+| `QLOOP` | loop | Small loop on a curved stroke; label provisional | t (probable) | [100L.2.1](https://api.rigsarkivet.dk/ao/v1/images/48574051) |
+| `DIAMOND` | ◇ | Lozenge outline | y (lead) | [143R.4.8](https://api.rigsarkivet.dk/ao/v1/images/48574094) |
+| `X` | × | Two crossing diagonals | s (lead) | [254L.4.4](https://api.rigsarkivet.dk/ao/v1/images/48574205) |
 | `0` | 0 | Small oval, transcribed as zero | Open | [254L.5.8](https://api.rigsarkivet.dk/ao/v1/images/48574205) |
 | `DASH` | – | Horizontal stroke | Open | [254L.5.9](https://api.rigsarkivet.dk/ao/v1/images/48574205) |
 
 ## Numbers in the frozen key
 
-The inherited core and the 13 post-freeze-attested revisions are vetted as a partial key. Whole-word expansions are conjectures. The three unobserved interpolations and the three development-only values have weaker evidence. The separate [post-freeze supplement](after-freeze.tsv) lists proposals excluded from the count.
+The inherited core and the 13 post-freeze-attested revisions are vetted as a partial key. This table records the frozen standings. The round-5 decisions above give the current reading of each reviewed occurrence. The three unobserved interpolations and the three development-only values have weaker evidence. The separate [post-freeze supplement](after-freeze.tsv) records the pre-review proposals.
 
 | Number as written | Reading | Standing | Example |
 |---|---|---|---|

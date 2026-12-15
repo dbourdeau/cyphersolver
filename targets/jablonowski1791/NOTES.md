@@ -1,6 +1,6 @@
 # Prince Jabłonowski at Berlin to Stanisław August, 1791-1792 (Cyphersolver catalogue no. 430)
 
-Status: in progress (key recovered and tested; write-up page not yet made).
+Status: in progress (write-up sweep, 9 Dec 2026: not written up). The outcome is a key, not a reading: key v3 (560 codes, S 159, P 59, T 295, N 47) decodes 72.5%, 68.5%, 68.4%, 63.9% and 70.3% of the groups of the five blind 1792 pairs (Nos 5, 7, 8, 9, 10; pooled 2,311 of 3,311, 69.8%), far under the 95% read bar, so the class stays not read and no page is made. The contents themselves are known from Warsaw's decipherments of the time and are cited in print. What is still workable (No 11, the unsurveyed scans, a second check of the `?` groups) needs the AGAD scans on szukajwarchiwach.gov.pl, which this session's network refused.
 
 Made by AI agents (Claude, claude-opus-5-5) on 3-4 Dec 2026. **No person has checked the transcriptions, the key, the
 scores or these notes.**
@@ -134,28 +134,23 @@ Counts are of tokens carrying a `?` mark, by script over each file (not by eye);
 
 ## Remaining gaps
 
-- 295 T and 47 N codes: open codes. More glossed text would raise them; all glossed pages
-  seen have been used.
-- No 11 (15 May 1792, scans 181-182): no Warsaw copy found between scans 146 and 188; not attempted.
-- 1791 bare cipher pages (scans 28-78) and scans 193-277: not surveyed in full; not attempted.
-- The small letters under groups: function not established.
-- Kucharski (2000) not seen (library only); Tomokiyo, Lasry and Zenodo not searched for this code.
-- Transcription doubts: 52 `?` groups in the blind cipher, 10 `?` words in the blind clear copies, 2 in No 12 and the
-  training pages' unmarked doubts are not rechecked on the image (see Transcription doubts). Blocker: none outside;
-  needs a second reader.
-- The proof that the 65% line came before the tests (the brief and its 3 Dec stamp) is outside this folder (see Tests).
-- The tests are not in the 27 Nov 2026 `tools/holdout` format; the next one is to be.
+- 295 T and 47 N codes of key v3 - blocker: open-codes; more glossed text would raise them; all glossed pages seen have been used.
+- No 11 (15 May 1792, scans 181-182): no Warsaw copy found between scans 146 and 188; not transcribed - blocker: needs-physical-access; the AGAD scans (szukajwarchiwach.gov.pl unit 17715882) were refused by the proxy from the write-up session (9 Dec 2026), and no image is shipped in the folder.
+- 1791 bare cipher pages (scans 28-78) and scans 193-277: not surveyed in full - blocker: needs-physical-access; same host refused (9 Dec 2026).
+- The small letters under groups: function not established - blocker: open-codes.
+- Kucharski (2000) not seen - blocker: needs-physical-access; library copy only.
+- Transcription doubts: 52 `?` groups in the blind cipher, 10 `?` words in the blind clear copies, 2 in No 12 and the training pages' unmarked doubts are not rechecked on the image (see Transcription doubts) - blocker: needs-physical-access; a second reader needs the AGAD scans, refused from the write-up session (9 Dec 2026).
+- The proof that the 65% line came before the tests (the brief and its 3 Dec stamp) is outside this folder (see Tests) - blocker: needs-physical-access; held by the contributor, not in the repository.
+- The tests are not in the 27 Nov 2026 `tools/holdout` format; the next one is to be - blocker: needs-physical-access; a new test needs new pairs transcribed from the scans.
 
 ## Escalation
 
-- Siblings: the key is the legation's earlier code. Other legation files of 1789-1791 in that code would add glossed
-  text; none has been worked here.
-- Clear pages: every 1792 despatch with a Warsaw copy can be added to training once scored; the five blind pairs are
-  now spent as tests and could train a v4 to be tested on No 11 and the 1791 bare pages.
-- Known keys: no key table of the time was seen; the cabinet key units ZbPop 445-454 were not searched for this code.
-- Print: Kucharski (2000) pp. 125-128 for the May 1792 despatches.
-- Retry: a second, person check of a sample of transcriptions and of the S values, starting with the `?` groups listed
-  under Transcription doubts.
+- [x] siblings: the key is the legation's earlier code. Checked 9 Dec 2026: `targets/zablocki1780` holds the later Berlin code of 1789-1793 (catalogue 425-427), a different system (three shared values, see Key), so its key does not read these despatches; other legation files of 1789-1791 in the earlier code would add glossed text, none is worked here (AGAD scans unreachable from the write-up session).
+- [x] clear-pages: every glossed page of the unit seen and the five 1792 Warsaw copies were used, the pairs as blind tests; training a v4 on them needs a fresh test text (No 11 or the 1791 bare pages), which needs the scans.
+- [x] known-keys: no key table of the time was seen; the cabinet key units ZbPop 445-454 were not searched for this code (scans unreachable, 9 Dec 2026). Tomokiyo's list of undeciphered ciphers (local copy `unsolved.htm`, 9 Dec 2026) and George Lasry's GL.htm (local copy, `targets/gramont1529/GL.htm`) have no Polish or Jabłonowski entry.
+- [n/a] print: Kucharski (2000) pp. 125-128 for the May 1792 despatches is a library copy only; Kucharski and Nawrot (2000) cite the 1791 despatches (PRIOR_ART.md).
+- [x] key-rebuild: key v3 rebuilt by EM alignment against the decipherments of the time and frozen before the tests (see Key and Tests).
+- [n/a] retry: a person's check of a sample of transcriptions and S values, starting with the `?` groups, needs the AGAD scans, refused by the proxy from the write-up session (9 Dec 2026).
 
 ## Files
 

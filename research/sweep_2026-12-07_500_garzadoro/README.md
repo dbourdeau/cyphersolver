@@ -1,0 +1,7 @@
+# Garzadoro's cipher reports from Cologne
+
+Brom's no. 334 describes original cipher letters in Biblioteca Apostolica Vaticana, Chig. M.III.64, ff. 855?941, from Coriolano Garzadoro to the papal secretariat between 25 January 1601 and 22 January 1605. He states that the decipherment is missing. The folio range counts as one archival target. The message list and the length of the ciphers remain to be established from the originals. [Brom, p. 344 no. 334](https://resources.huygens.knaw.nl/retroapp/service_romeinse_bronnen/KS_14/images/romeinse_bronnen_ks14_344.jpg)
+
+Just reports a few decipherments in the parallel 1603 Cologne series (AAV Nunz. di Colonia 5, ff. 145?221). No match to an individual folio in this packet was established. The published list of the Cologne nunciature series does not include the planned Garzadoro volume. The Li?ge analytical inventory covers the relevant years and remains an avenue for comparison. [Just, p. 258](https://perspectivia.net/servlets/MCRFileNodeServlet/pnet_derivate_00006846/qfiab29-1939_just_nuntiatur.pdf#page=11) ? [Published series list](https://www.goerres-gesellschaft.de/fileadmin/user_upload/Ordner_fuer_Dateien_mit_Schriften/Nuntiaturberichte_aus_Deutschland.pdf#page=1)
+
+A later packet in Chig. M.III.73 was held. Its 6 August 1605 start date matches that of a separate Borghese series that includes decipherments. Separate comparison showed that Panciroli's 2 January 1649 cipher in Chig. A.II.44, f. 2r, has readable text in Chig. A.II.47, f. 210v. Temporary register previews were deleted after review.

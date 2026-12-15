@@ -205,6 +205,16 @@
    ],
    "what": "verify_dedem1799.py: verified 34/34 literal decryption lines, 385/385 alignment identity, and all 636/636 master-key entries against the corpus; applied key_siblings_6_only.tsv (D1, D3-D7) to raw R1895_transcription.txt after automatic framing via 432=..257x (370 body groups), matching 182/202 covered Duplicaat labels directly (90.1%; coverage 202/370 = 54.6%) and aligning 541/608 covered len>=2 letters (89.0%; 39.5% of 1,368 plaintext letters) monotonically to R1895_contemporary.txt vs. 1,000 shuffled keys (mean 122.39, SD 11.85, max 163; z = +35.32, empirical p = 0.000999); checked 7-dispatch annotation consistency across 681 multi-dispatch occurrences (183 HIGH codes at 100.0% + 2 PROB codes 705=, 950~; 444 single-dispatch codes untested across dispatches).",
    "result": "worked"
+  },
+  {
+   "kind": "sibling key",
+   "date": "2026-12-09",
+   "what": "Brice Dudout (PR #1575, lead 7051): the 1799 table applied to the 1803 dispatches of NA 2.01.08 inv. 347. Unchanged it failed a pre-registered test on No. 30 (S 0.696, bar 0.85); extended from Nos. 30 and 26 with their Ministry decipherments (table v2, 754 codes) it passed a pre-registered blind test on No. 29 (S 0.886, 35 runs, shuffled max 0.318), order shown by RFC 3161 stamps (imprints and hashes checked, measurement reproduced at review). Every 1802-1803 dispatch in this code has its decipherment in the volume.",
+   "result": "worked",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ]
   }
  ],
  "outcome": {
@@ -214,7 +224,8 @@
    "transcription",
    "key recovered",
    "sender or date identified",
-   "catalogue correction"
+   "catalogue correction",
+   "key extended or corrected"
   ],
   "class": "already solved",
   "key": "partial",
@@ -301,6 +312,13 @@
     "note": "located and transcribed the contemporary decipherment of No. XVIII (scans 0644-0645), collated all 385 marked code groups across Duplicaat (DECODE R1895) and Prima, transcribed six sibling 1798-1800 Dutch cipher/decipherment dispatches in NL-HaNA 2.01.08 inv. 346 (1,260 groups total), and rebuilt 629 lexical/syllabic + 7 control entries of the 5-series Dutch Constantinople codebook",
     "date": "2026-12-04",
     "source": "PR #1265"
+   },
+   {
+    "who": "dudout",
+    "role": "key corrected",
+    "date": "2026-12-09",
+    "note": "Brice Dudout, with AI agents: the code identified in the 1803 dispatches of inv. 347 (lead 7051), table extended to 754 codes and tested blind on No. 29 (PR #1575)",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1575"
    }
   ],
   "notes": "Resolved from the contemporary Foreign Ministry decipherment on NL-HaNA 2.01.08 inv. 346 scans 0644-0645 (Exh. 17 Aug 1799), correcting DECODE's dispatch date from 26 Aug 1799 (the Duplicaat reception docket) to 10 July 1799 and reconstructing 629 lexical/syllabic + 7 control entries of Van Dedem's 1798-1800 Dutch Constantinople Croiset-style codebook across seven Dutch dispatches in inv. 346 (building on Brice Dudout's 1 Dec 2026 transcription and French/Dutch identification in PR #1252, dudout/)."

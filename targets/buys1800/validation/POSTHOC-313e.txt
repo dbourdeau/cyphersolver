@@ -1,0 +1,6 @@
+# POSTHOC-313e — APRÈS la mesure, sans valeur de verdict (09/12/2026)
+# sans préparation y→ij, table v5 :
+groupes=493 table=574 couverture=0.5436 lettres_clair=1728 lettres_decodees=940 S_mono=0.9489 temoins_max=0.1787 temoins_moy=0.1423 ecart_max=+0.7702 -> PASS
+# table v4 (sûr, avant Fable), avec y→ij :
+groupes=493 table=565 couverture=0.5355 lettres_clair=1728 lettres_decodees=923 S_mono=0.9480 temoins_max=0.1885 temoins_moy=0.1432 ecart_max=+0.7595 -> PASS
+# part du clair couverte par des valeurs placées (≈ S_mono × lettres décodées / lettres du clair) : 0.516

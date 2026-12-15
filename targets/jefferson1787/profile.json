@@ -760,6 +760,27 @@
    "kind": "verification",
    "what": "Recount after a second reader's review: the postscript reading (texts/tj_17870928_print_reading.txt) has 20 cipher words and 11 holes, not 21 and 12: 9 of 20, read_share 0.45 (0.50 with the Adams 1565 once seen). Target about 1,220 words, 56 holes, about 0.95 (unchanged). The group count 1,868 of 1,917 noted as including the 30 press-copy positions (grade M).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Issue #1760 (Youngwoo Yoon, with OpenAI ChatGPT GPT-6): 25 Dec 1788 line 9 split 980.913.537.814.478 = Ke-nt-u-ck-ey and 887.1363 = what is, with 478 = ey from the first Humphreys of 11 Apr 1791 (163.1482.1307.478.1017; 1482 ph, 1307 r, 1017 s); line 5 846.1453.915 = re-cal-[led]; line 10 1266.904.1266.1017 = it-[mer]-it-s.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Checked against key.tsv and the transcriptions (1482 = ph in geographical, 1453 = cal in geographical and call, 846 = re, 1266 = it x13, 887 = what on the 1791 clear sheet) and on the LoC masters 014_0281 (the faint first digit of 478 has the clerk's 4 shape, as the contributor predicted) and 010_0630 (537. 814. 478. then a wider space before 887.1363). 814 = ck, 913 = nt, 915 = led and 904 = mer stay inferred, so holes. 25 Dec 1788 recounted by hand: 11 of 16 words, 0.688 (was 12 of 17, 0.706).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "literature search",
+   "what": "Contributor's report: the Adams Papers Early Access text of the 28 Sep 1787 P.S. (record 3752 of a GitHub snapshot of Founders Online text) matches the adams_ea column at all 33 positions (13 = 581, 16 = 590, 24 = 1565); not checked here (repository not attached to this session). Standalone 495 = ministry in Short to Jay 25 Oct 1789 (editorial column, three times) noted as a candidate for 4 Jul 1787 against Barclay's 495.1243 larger; reading unchanged.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -829,6 +850,13 @@
     "note": "issue #1144: the 33 groups of the 28 Sep 1787 postscript checked against an independent partial key of about 90 values (Barclay 10 Apr 1786 and Carmichael 29 May 1788, from Jefferson's glosses): 11 sure and 1 probable alone, 14 with the transcriber's values; supports 1418 = gi and 1001 = i and the Adams form 1565 = their; one conflict (1209) left open. No claim on the reading",
     "date": "2026-12-02",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1144#issuecomment-7357064610"
+   },
+   {
+    "who": "yoon",
+    "role": "verification",
+    "date": "2026-12-10",
+    "note": "issue #1760: Ke-nt-u-ck-ey across 814.478 (478 = ey from Hum-ph-r-ey-s, 11 Apr 1791, with the prediction that its faint first digit is a 4, confirmed on the image here), re-cal-[led] and it-[mer]-it-s in the 25 Dec 1788 letter; the Adams Early Access forms of the 28 Sep 1787 P.S. from a corpus snapshot (not checked here); 495 = ministry as a candidate; with OpenAI ChatGPT (GPT-6)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1760"
    }
   ],
   "gaps": [
@@ -1081,15 +1109,15 @@
     "reading": "texts/tj_17881225_reading.txt",
     "summary": "Jefferson asks Carmichael what is being concerted between the Spanish court and the Kentucky settlers.",
     "language": "en",
-    "read_share": 0.706,
+    "read_share": 0.688,
     "state": "read in part",
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5",
-     "date": "2026-10-27",
-     "note": "The coded question about the Spanish court and the Kentucky settlers reads; three groups after 'Eden will be' and 814 open."
+     "date": "2026-12-10",
+     "note": "The coded question about the Spanish court and the Kentucky settlers reads. Re-split 10 Dec 2026 (issue #1760): Eden will be re-cal-[led]; our Ke[nt]u[ck]ey; what is [?it]? It [mer]its your in[vestig]ation; holes [led], [nt]/[ck], [?it], [mer], [vestig]."
     },
-    "note": "16 Nov 2026, cipher words only, sure words only, counted by hand on the reading file (it holds the coded words alone; the clear text of the letter is not in it): 12 of 17 words read; Eden's three unread groups (counted as 1 word, an estimate), Kentuck[ians], the lone i?, mer[its] and in[vestig]ation are holes; ? after a word or alone is a doubtful or unread group. Before 0.875 (the figure recorded 24-27 Oct 2026). The tool v10_relabel.py does not read a bare ? as a hole and cannot be given a declaration for these files, so its figure differs."
+    "note": "16 Nov 2026, cipher words only, sure words only, counted by hand on the reading file (it holds the coded words alone; the clear text of the letter is not in it): 12 of 17 words read; Eden's three unread groups (counted as 1 word, an estimate), Kentuck[ians], the lone i?, mer[its] and in[vestig]ation are holes; ? after a word or alone is a doubtful or unread group. Before 0.875 (the figure recorded 24-27 Oct 2026). The tool v10_relabel.py does not read a bare ? as a hole and cannot be given a declaration for these files, so its figure differs. 10 Dec 2026 (issue #1760, Youngwoo Yoon): re-split as Eden re-cal-[led] ... our Ke[nt]u[ck]ey what is [?it]? It [mer]its your in[vestig]ation (478 = ey from Hum-ph-r-ey-s, 1791; its first digit checked on the image as a 4); recounted by hand: 11 of 16 words read, holes recalled, Kentuckey, it, merits, investigation (0.688)."
    },
    {
     "doc": "carmichael_17890126",

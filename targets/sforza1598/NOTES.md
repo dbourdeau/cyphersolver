@@ -47,9 +47,11 @@ Clear or nearly clear leaves, left out: R5481, R5483, R5494, R5525, R5552, R5557
 
 ## Remaining gaps
 All letters unread; no key matched yet. Blocker: none external; work not yet done.
+Family G (catalogue 2634): the key sheet is probably Cremona, Albertoni 97 f. 47 (see "12 Dec 2026" below), but two frozen decoding tests with it missed, so no letter is decoded. Blocker: needs-physical-access (only an 880-px image of f. 47 exists; a better image or the sheet itself is needed to read the signs; the year of the sheet is also open).
 
 ## Escalation
 Not started beyond triage (siblings: cart. 1597 keys; clear passages as cribs).
+Family G: [x] known-keys: the probable sheet Albertoni 97 f. 47 found and tested twice (12 Dec 2026), both tests missed; [ ] a better image of f. 47 not yet seen.
 
 ## 14 Nov 2026: family C (id 2630), first solver pass, no signal
 Nine letters (R5502-R5506, R5514, R5515, R5517, R5518; 12 pages) extracted from the PDFs at native resolution (about 1,750 px wide) to `famC/`
@@ -425,3 +427,19 @@ Not checked: the rows against the DECODE images; the language, clear-text and pl
 
 ## Contributed readings (PR #929, merged 24 Nov 2026)
 24 Nov 2026: PR #929 (prabal-rje) added strictly aligned Italian readings with English translations of R5521, R5523 and R5524 (`outside_prabal-rje_2026-11-19/readings/`). Our review recounted them with its own aligner against `key/*_decode.txt`: R5521 1,126 words, 691 sure (not 693: two words "Re" on page 2 are not given by the decode at their place), 435 holes; R5523 116, 84, 32; R5524 135, 89, 46; with each bare [...] sized from the decode (an estimate) 691 of 1,294, 84 of 135 and 89 of 157. R5521, a letter of Ludovico Sforza from Milan of 20 July (year lead 1492), reads as coherent chancery Italian throughout and agrees on three points with Berzeviczy 1914, no. CLXVII (2 July 1492), which does not print it; R5523 holds as sentences for two thirds; R5524 does not build sentences and stays "decoded, not read" by the review (a model's reading; the rows not checked against the DECODE images). `profile.json` is not yet updated: the texts stay "decoded, not read" and the class, method and parts are unchanged, because R5521 (family P, catalogue 2643) and R5523 (family E, 2632) stand on two keys, and whether to fold them as parts of this target or split them into targets of their own is an owner decision under the one-key rule, to be taken with the three keys of `targets/sforza1597` (PR #928); the owner is also to rule whether the sure words of R5521 pages 2 and 3 (524 of the 691), whose key tables come from the contributor's own frozen read, count as given by the key.
+
+## 8 Dec 2026: family C split off and written up
+Family C (catalogue 2630; R5502-R5506, R5514, R5515, R5517, R5518) has its own key, so it moved to `targets/brandolini1453`
+(one key, one entry): the letters are signed in cipher by Tiberto Brandolini and written to Francesco Sforza from Fosa near the
+Mirandola, January-February 1453. Three image-checked reading passes (7-8 Dec), NOTES, profile, key and full texts are there,
+with the write-up `docs/brandolini1453.html`; catalogue 2630 removed. The family C steps of 14-15 Nov above stay here as the log.
+
+## 12 Dec 2026: probably the period key sheet for family G (Andrew Beling, with AI agents; no person has checked it)
+- Cremona, Biblioteca Statale, ms. Albertoni 97, f. 47 (DECODE R2853, PDF p. 60): "Mli vi februarii Mcccc..ij / Cum Johanne
+  bono de Mortario" (year unclear on the small image: 1452 or 1453 by its place in the register, 1462/63 as three blind readers lean). R5516, R5519 and R5522 are signed "Servitor Johannes Bonus"; R5522 names Messer Tiberto in clear; the sheet's
+  null groups (qq, "cur qn") and the two signs of its note ("quicquid ponetur inter hec duo signa ... nil importat") appear
+  in the letters. Prabal Gupta's ciphertext-only key for the family, compared through two blind readings of R5522, agrees on
+  243 of 357 paired signs (H1); most differences are word, name or null signs on the sheet that his key spells as letters.
+- Two frozen tests of the sheet as a decoding key missed (R5516: 0.086, bar 0.15; R5522: 0.174 and 0.041, bar 0.20 in both
+  arms). The identification rests on the images, not on them, and stays probable until a decode passes. Details, files and caveats: `cremona_key_f47.md`, `cremona_key_f47/`.
+  His files, keys, decodes and credit are unchanged; class and method unchanged.

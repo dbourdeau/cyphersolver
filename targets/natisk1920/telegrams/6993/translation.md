@@ -1,0 +1,1 @@
+[…] An [attempt] to cross the River Styr […] [machine guns …]. An [attempt] by […] units. [The attempt] by the nineteenth [brigade] of the seve[nth] division to cross […] [near Novoselky ended unsuccessfully?]. [Our] units, [after] fruitless […].

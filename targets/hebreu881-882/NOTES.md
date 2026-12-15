@@ -100,24 +100,20 @@ the author's preliminary ones and are to be replaced by the maintainer's.
   - the Ktiv catalogue (microfilm IMHM F 23086).
 
   A study of the script may exist there, so this folder makes no claim of a first transcription.
-- **Related manuscript, not seen**: Zotenberg no. 1294 (formerly Supplément 153, Saint-Martin-des-Champs 105
+- **Related manuscript** (not seen for the first version of this folder; two pages tested on 8 Dec 2026, section
+  below): Zotenberg no. 1294 (formerly Supplément 153, Saint-Martin-des-Champs 105
   bis), described as written in the same hand and the same signs (Latin), including a list of Postel's works.
 
 ## Transcription doubts
 
 - `?` in *choses* (882 p. 1 l. 8) - read: h; checked: image, decode. One occurrence, unresolved.
-- `M`/`K` (both volumes) - read: by the sense where they are confused (881 p. 33 l. 2 `MO` read *[?to]* of *sito*);
-  checked: image, decode, Zotenberg's incipit (OCR). Shapes not yet separated. This one reading leans on Zotenberg's
-  incipit, so it is not an independent test of the key.
+- `M`/`K` (both volumes) - read: by the sense where they are confused (881 p. 33 l. 2 `MO` read *[?to]* of *sito*); checked: image, decode, Zotenberg's incipit (OCR). Shapes not yet separated. This one reading leans on Zotenberg's incipit, so it is not an independent test of the key.
 - `DANRE` (882 p. 1 l. 12) - read: none (decodes `dainre`, no word); checked: image, decode. Unresolved.
-- `?` in the title (882 p. 1 l. 1) - read: d (*A Iersando*); checked: image, decode, Zotenberg's incipit (OCR). The
-  value d for this sign comes from Zotenberg's incipit, not from the text.
+- `?` in the title (882 p. 1 l. 1) - read: d (*A Iersando*); checked: image, decode, Zotenberg's incipit (OCR). The value d for this sign comes from Zotenberg's incipit, not from the text.
 - `A`, pointed V (882 p. 1 l. 8, 17) - read: ai; checked: image, decode (dirai, apprendrai). Two occurrences.
 - `H` (881 p. 33 l. 4) - read: h (*hoc*); checked: image, decode. One occurrence.
-- `·N·` (881 p. 33 l. 5) - read: none (abbreviation between the Hebrew *baʿal teshuvah* and its gloss *penitens*);
-  checked: image, decode. Not resolved.
-- Right margin of 882 p. 1 (level with l. 15), 5-7 signs beginning `DRVICW` - read: none; checked: image, decode. Not
-  transcribed.
+- `·N·` (881 p. 33 l. 5) - read: none (abbreviation between the Hebrew *baʿal teshuvah* and its gloss *penitens*); checked: image, decode. Not resolved.
+- Right margin of 882 p. 1 (level with l. 15), 5-7 signs beginning `DRVICW` - read: none; checked: image, decode. Not transcribed.
 
 ## Validation of the key (maintainer, 8 Dec 2026)
 
@@ -133,14 +129,19 @@ the author's preliminary ones and are to be replaced by the maintainer's.
   page of 882 and a page of 881 not yet seen, freeze the transcription, decode with key.tsv unchanged, and score the
   result by lexicon against shuffled keys.
 - The read bar is not met (84 % and 77 % of words unmarked in the two passages, about 0.5 % of the sign text).
+- `Z06` (1294 p. 7, every occurrence, 776 px image) - read: r in the reading, l in the decryption; checked: image, decode; the blind transcriber warned it could be the sign R, and the decode reads Latin only with r (oligiuibus / origiuibus). Changed after the failed test; unresolved on a better image.
+- open c with an inner bar (1294 p. 7, four times: Noachi twice, Hanochi, Brachmanum) - read: [?ch]; checked: image, decode. Not in key.tsv; candidate only.
+- tall S with a closed upper loop (1294 p. 7, coded P by the transcriber: patino, pitelalum, piblis, apumnolum) - read: [l]; checked: image, decode. Probably the sign Y of key.tsv (l, probable); candidate only.
+- large barred sign (1294 p. 7, where *per* is expected in Persarum) - read: [?Pe]; checked: image, decode. Unresolved.
+- `T`/`D` (1294 p. 9 l. 5, Iudaeorum) - read: [d]; checked: image, decode; the transcriber noted D as possible. Unresolved.
+- `M` for x (1294 p. 9 l. 17, empressam) - read: expressam (unmarked in the reading's text, noted below it); checked: image, decode. x is not in key.tsv.
 
 ## Remaining gaps
 
-- The rest of both volumes: about 245 pages of 882, and the sign text of 881 from p. 33 l. 6 (with the second
-  pagination 1-24) - blocker: not-attempted; transcription work with key.tsv, not cryptanalysis, images on Gallica.
-- Rare signs: h, x, y, z, and the doubts listed above - blocker: too-short; one or two occurrences each in the passages
-  transcribed, more pages are needed.
+- The rest of both volumes: about 245 pages of 882, and the sign text of 881 from p. 33 l. 6 (with the second pagination 1-24) - blocker: not-attempted; transcription work with key.tsv, not cryptanalysis, images on Gallica.
+- Rare signs: h, x, y, z, and the doubts listed above - blocker: too-short; one or two occurrences each in the passages transcribed, more pages are needed.
 - Zotenberg's quotations on the page image; Vajda, Sirat and Secret - blocker: not-attempted; a library check, not yet done.
+- Hébreu 1294: the sign text of pp. 3-29 except pp. 7 and 9 - blocker: not-attempted; transcription work from Gallica (btv1b105468151); the candidate signs ch, a second l and *per* to be settled there.
 
 ## Files
 
@@ -150,7 +151,8 @@ the author's preliminary ones and are to be replaced by the maintainer's.
 
 ## Escalation
 
-- [x] siblings: Zotenberg no. 1294 (Supplément 153) is described as the same hand and signs; not opened.
+- [x] siblings: Zotenberg no. 1294 (Supplément 153) is described as the same hand and signs; opened on 8 Dec 2026, two pages
+  tested (section below).
 - [n/a] clear-pages: no clear copy of either text is known; 881 pp. 1-32 are in clear but are a different work.
 - [x] known-keys: none exists in print or online as far as searched; Zotenberg (1866) gives incipits only.
 - [ ] print: Vajda, Sirat, Secret (Postel's circle), the Ktiv catalogue and the page image of Zotenberg are not
@@ -158,3 +160,59 @@ the author's preliminary ones and are to be replaced by the maintainer's.
 - [x] key-rebuild: table built from 882 p. 1 and checked on 881 p. 33; no re-fit from a second page yet.
 - [ ] retry: transcribe more pages of both volumes (Gallica views f7 onward of 882, f39 onward of 881) and test the
   frozen key on a page not used for the fit.
+
+## Hébreu 1294: the same alphabet, two pre-registered tests (8 Dec 2026)
+
+Zotenberg (1866, no. 1294) describes a third manuscript in the same hand: 1° "Guilelmi Postelli opera, ex
+Bibliotheca Gesneri", a list of Postel's works in Latin "en caractères cryptographiques". The sign text runs from
+p. 3 to about p. 29 (Gallica btv1b105468151); from p. 30 the volume is in clear Latin. The table of `key.tsv` was
+applied to it **unchanged**, on two pages transcribed blind (the transcriber had the sign shapes under neutral codes,
+not the values) and frozen before decoding. Neither test validates the table by its own bar:
+
+| test | page | measure | controls | verdict by the bar |
+|---|---|---|---|---|
+| PREREG-1294 | p. 7 (f12), 776 px image | 0.1458 of 48 words are in a closed list of 46 Latin function words | best of 200 permuted tables 0.1458, mean 0.0100 | **failed** (bar: 0.20 and best control + 0.10) |
+| PREREG-1294b | p. 9 (f14), 1500 px image | 0.3333 of 33 words of four signs or more end in one of 13 Latin endings | 95th percentile of 1000 permuted tables 0.1212, mean 0.0396, max 0.3636 | **indeterminate** (bar: 0.35 and 95th percentile + 0.15) |
+
+Timestamps (RFC 3161, DigiCert, GMT, 8 Dec 2026): PREREG-1294 05:18:57, transcription frozen 05:26:27; PREREG-1294b
+05:31:01, transcription frozen 05:40:10. One measurement each; the bars were not moved. Files, in French, in
+`h1294_validation/` (pre-registrations, hashes, timestamp requests and replies, scripts, results, the frozen
+transcriptions under neutral codes and the code table).
+
+What the tests do and do not show:
+- the first bar was badly designed: a list of short function words can be matched by a permuted table that happens to
+  send a frequent two-sign group to "in" or "et", and a page of book titles has few function words;
+- the second bar is missed by one word: endings in -e for -ae ("doctrine aristotelice"), abbreviations ("pleraq"),
+  words cut at line ends and words run together by the transcriber are Latin words the list of endings does not count;
+- the unedited decoding of p. 9 (`decryption_1294_p009.txt`) is nevertheless continuous Latin: "... iuaeorum clau
+  sorum seu ?? tri buum israel sub tur carum et istaelitarm potiam redactarum his toria", "... pleraq doctrine
+  aristotelice ... placi ta suntcontra sensum". These are titles of works of Postel, as Zotenberg says;
+- p. 7 reads only after one change made after the failed test (one sign read r instead of l, on a low-resolution
+  image); it is given as such in `reading_1294_p007.md`.
+
+So Hébreu 1294 is written in the alphabet of 881 and 882, which Zotenberg had already stated; the table is **not**
+validated on it in the sense of the pre-registrations. Candidate signs seen on these pages, **not added to
+`key.tsv`**: an open c with an inner bar, probably *ch* (Noachi, Hanochi, Brachmanum); a tall S with a closed upper
+loop for *l* (probably the sign Y); a large barred sign where *per* is expected; a short vertical stroke not resolved.
+The first transcriber opened once a contact sheet of thumbnails of other pages of the volume, outside its
+instructions; it reports no use of it.
+
+### Maintainer review of PR #1483 (round 23, 8 Dec 2026)
+
+- Cherry-picked with its author kept. The four RFC 3161 tokens were re-read with `openssl ts -reply`: each imprint
+  matches the file it stamps (PREREG-1294.sha256 05:18:57, GEL-1294.sha256 05:26:27, PREREG-1294b.sha256 05:31:01,
+  GEL-1294b.sha256 05:40:10 GMT; chain not verified). The two result files carry no token of their own. These are the
+  contributor's own kit, not `tools/holdout`, and no freeze was posted to the registry issue.
+- **Both tests are recorded as they came out: PREREG-1294 failed, PREREG-1294b indeterminate.** Neither validates
+  key.tsv on Hébreu 1294; the bars were not moved and are not moved here.
+- The texts of both pages are re-classed "decoded, not read" (they were "read in part"). P. 7 builds sentences only
+  after a change made after its failed test and has about 40 % of its words unmarked; p. 9 has about 57 % and a
+  restoration in every title. Neither meets "coherent sentences with scattered holes". They stay in the profile for
+  checking.
+- Observation made after the tests, not a test: the reading of p. 7 matches, as far as this reviewer recalls it, the
+  printed title of Postel's *De originibus seu de varia et potissimum orbi Latino ad hanc diem incognita aut
+  inconsyderata historia ... Tartarorum, Persarum, Turcarum et omnium Abrahami et Noachi alumnorum origines et
+  mysteria Brachmanum retegente* (Basel, 1553). That would be a clear text for p. 7 from outside the folder; the
+  printed title has not been collated here (to do, escalation step "print").
+- Status stays in progress: the open pieces are untranscribed pages and unconsulted literature, none blocked from
+  outside.

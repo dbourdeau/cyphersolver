@@ -179,6 +179,74 @@ from the review environment, and nine of the promotions rest on values from othe
 **Maintainer decision flagged:** the 95.38% depends on counting the three Swedish spellings as the clear gives them, and on values
 promoted from the French letters; with the older spellings it is 94.65%. The target class (read in part) is unchanged. Page: none yet.
 
+## Riksarkivet K 259 images 87-89: word count replayed and the spelling question checked on the image (issue #1389, 8 Dec 2026, round 26)
+
+After our comment of 7 Dec (open: a replay from his word list; whether values from other letters of the binder and the spelling
+convention are accepted) Craig Vander Galien published the word list and counter (`counts/` at commit b5d5deb). Filed in
+`cvg_87-89/counts/`: `k259.tsv` (411 words, three class columns, the basis and review evidence of each of the 65 promotions),
+`key_attestations.tsv`, `ink_verifications.tsv` and his README. His counter was not run; our own replay is
+`cvg_87-89/replay/replay_counts.py` (output `.out`):
+
+- Tallies: first count 327/411 (79.56%); second pass with the contemporary clear's spellings **392/411 (95.38%)** (9 probable,
+  8 restored, 2 unresolved); with the earlier spellings 389/411 (94.65%). His figures hold.
+- The groups of 409 rows (two are supplied words) were compared with the filed second-pass transcription `documents/87-89_v2.txt`
+  over their spans: 398 agree; the 11 that differ are the announced ink re-reads (87L01.15 212 -> 218; the Ehrensvärd groups
+  257 -> 251 at 87L09, 87R12, 88L11; 88L12.11 563 -> 583, recorded in `ink_verifications.tsv`), five rows offset by our parser
+  dropping the supralinear insertion on 89L05, and one notation difference (111/411). So the word list is the transcription
+  plus the re-reads.
+- Promotions by basis: values attested in the System A French letters of the binder (clear or interlinear gloss) 18 + 6 + 4 + 2;
+  the Swedish clear on 85-86 12; both 13 more in mixed rows; ink re-reads alone 2. The French-letter values are values of the same
+  key (System A) attested by cipher/clear pairs elsewhere in the binder, which is the usual route for a known key; accepted.
+- **The spelling question, checked on the image** (Riksarkivet IIIF A0073297_00086 at full size, 6600 x 4168, fetched 8 Dec 2026):
+  the fair copy reads **"torde göra sina saker"** (86L.04), **"jag gorde om konungens"** (86L.07) and **"nu ei talar om annat än
+  omstöpning af alt"** (86R.09). The three spellings he counts are the clear's own, and the cipher spells them the same way
+  (306 490¨ 107; 306 490 218; 252). Kept as *giöra, giorde, ej* they would be words the manuscript does not write, so the
+  95.38% count is the right one here. Note: his filed `documents/85-86-swedish_v2.txt` has these lines wrong (86L.04 "offra",
+  86L.07 "giorde", 86R.09 "de tala om"); his `swedish.md` parallel and `ink_verifications.tsv` have them right. (9 Dec 2026, issue #1389: corrected in his release v1.0.1, commit b52dfa8, as `documents/85-86-swedish_v3.txt` with an `ERRATA.md`; both copied into `cvg_87-89/` with the same rewording of the review-file line as v2. v2 stays as the frozen input of his checks; he reports that no count or p-value changes. Our image note above has *talar* at 86R.09 where v2 and v3 have *tala*; one letter of the clear, outside the cipher count, not re-checked.) Also seen on the
+  image of 87 (reduced to half size): 87L03 and 87L11 have 251 before 562 578 as the re-reads say; 87L09.12 looks the same but
+  is not certain at that size.
+
+**Result for images 87-89:** 392 of 411 cipher words sure, **95.38%**, over the read bar on the count; open are *[429°?]* at
+87L01.3 (once, unattested), *emedlertid* at 89L09.14 (first numeral 1 or 4), *Aborfors* and the date numeral 724 in the
+dateline, *plåstret* (565 = re elsewhere), the spelling-only cases *ock*, *blef*, *Överste*, *ej* in the continuation, and the
+restored *att*, *med*, *det*, *Samma*, *lika*, *ej*, *förestälte*, *inför* (each counted as a hole). The witnessed part
+87L01-88R12 has 313 of 320 sure; the unwitnessed continuation 79 of 91 (86.81%). This is one letter of the binder; the target as a
+whole stays in progress (other letters read in part or open), so no page is written now. When the target is written up, this
+letter is "read" on the contributor's word list as replayed here, with the transcription spot-checked on images 86 and 87 only.
+
+## Round 37 (10 Dec 2026): Viktor Kvant's 5 Dec keys compared with Dudout's, and a third reading of 90R
+
+Maintainer session, from the issue #1313 and #1594 close-out list (items N28 and N6).
+
+- **His keys of the two ciphers against Dudout's (N28).** The rest of Zenodo 10.5281/zenodo.24869522 (scripts,
+  transcription zip; PDF not fetched) was downloaded and checked against its SHA256SUMS (all match), then not kept; the key
+  files were already in `kvant_90R-93L/zenodo_24869522/` (round 29). `kvant_90R-93L/keycompare_2026-12-10/compare_keys.py`
+  (output `compare_keys.out`, differences in `differences.tsv`) compares value by value, per code present in both keys:
+  - Chiffre n:o 2 (system B), his `c2_nyckel_full.tsv` (194 codes) against Dudout's `key_systemB_c04.json` (265 codes):
+    176 in both; 98 the same value, 46 nested (one value contains the other: 101 continu / nu, 228 ui / qui, 114 on / ont),
+    19 different (e.g. 226 qui / nous, 118 nnentae / vi, 43 uxn / no), 12 a value in one key only, 1 null in both. Where
+    both give a value, 144 of 163 agree or nest (0.883).
+  - Chiffre n:o 1 (system A), his `c1_nyckel_full.tsv` (452 codes) against key_c02 (324): 304 in both; 195 same, 67 nested,
+    21 different, 6 a value in one only, 15 null in both (262 of 283 agree or nest, 0.926); against key_c01 (217): 213 in
+    both; 114 same, 51 nested, 28 different.
+  - Control: his n:o 2 key against key_c02 (the other system): 74 codes in both, 0 the same value, 3 nested.
+  The two reconstructions, made independently, agree on most values; the differences are mostly where his automatic
+  alignment cut a syllable value differently, and a few single values (`differences.tsv`). Nothing in Dudout's keys is
+  changed by this.
+- **Third reading of the 186 places (N6), page 90R only.** `kvant_90R-93L/third_reading_2026-12-10.tsv`: the 37 places of
+  90R read a third time on IIIF crops (full size, bands of five lines at two thirds of full resolution, A0073297_00090):
+  10 as the merged copy, 8 leaning to it, 4 leaning to D, 1 split (90R02 g14 167 as merged, g15 650 as D), 14 not
+  decidable from the scan (the open 3 against 0, 5 against 3, 8 against 9 in this hand: 90R01 g3 is 170 or 173, not 171;
+  90R12 g18 370 or 373; 90R02 g22 703 or 709). 90R13 g14: merged 421 is right; D's 334 there is a one-place shift. The
+  other 149 places (91L-93L) were not read; the 90R-93L count is not re-run (621 of 742 by his marked reading, 641 sure of
+  about 858 with key_c02, unchanged). Even at full IIIF size the shapes leave about two places in five undecided on 90R,
+  so a third reading of the rest is unlikely to settle the count without a better image or a reader at the original.
+- **PR #1851 (minimumnz, 11-12 Dec 2026): a further reading of disputed groups on all six pages** (`sysA_1616/letter90/*-third-reading.tsv`,
+  `replay_third_reading.py`): 69 groups changed in 46 lines of D, 14 rows of D's reading now replay with witnessed values only
+  (`witnessed-reading-gains.tsv`). On 90R it agrees with the round 37 reading at 4 places, decides 6 left open there and
+  differs at 3 (90R05 g2, 90R13 g5, 90R17 g10; see the comparison note at the end of `sysA_1616/letter90/README.md`).
+  The word count is not re-run.
+
 ## Remaining gaps
 
 Each line names its blocker (README Conventions; types in `docs/_check_writeup.py`). Rewritten 27 Nov 2026 at the merge of
@@ -216,14 +284,14 @@ PR #759, from the sections below; nothing in it is new evidence.
 - Chiffer n:o 1, 90R-93L (undated) - blocker: open-codes; the letter reads, and the open values are still workable (a period
   clear would settle most of them). Read in part with key_c02, no period clear found (`sysA_1616/letter90/check_c02/`; 641
   sure and 93 probable of about 858 words, sure 0.747). Open: words on values read by sense here and never met in a clear, on
-  the 30 conjectured values and on 252, 355, 360, 405; the 30 Jan clear on 94-95 is not its decipherment.
+  the 30 conjectured values and on 252, 355, 360, 405; the 30 Jan clear on 94-95 is not its decipherment. Round 32: his marked reading gives 621 read of 742 words (83.7%); his transcription D and the merged copy differ at 186 places (`kvant_90R-93L/compare_D_merged.tsv`), to be read a third time on the image. Round 37: the 37 places of 90R read a third time (`kvant_90R-93L/third_reading_2026-12-10.tsv`: 10 merged, 8 lean merged, 4 lean D, 1 split, 14 undecidable on the scan); the 149 places of 91L-93L not read; the count is not re-run.
 - Chiffer n:o 1, 20/31 Aug 1764 (cipher 112L, 114R, 115, 112R top) - blocker: not-attempted; workable from the files in the
   folder. The contemporary decipherment 116-117 is transcribed twice and key_c02 was tested on it (FAIL at the 0.85 bar,
   `sysA_1616/aug1764/`). English translation of the clear made from its transcription at the PR #1022 integration (27 Nov
   2026, `sysA_1616/aug1764/translation_116-117_en.md`; no image check). Open: no strict count or summary of the letter through
   its clear.
-- Chiffer n:o 1, 87-89 - *Corrected 7 Dec 2026 (issue #1389): it is system A, in Swedish, paired with the fair copy on 85-86 (section at the end); the statement that follows this was wrong.* ~~Not system A (key_c01 and key_c02 give no
-  French on 87L; other hand); no clear identified (94-95 may belong to it)~~; what is open now: a sure-word count of 87-89 by the 19 Nov rule, the continuation 88R12-89R05 with no clear witness, a comparison of the contributor's transcription with the images, and the tables at 218-220 (range-checked only) - blocker: not-attempted.
+- Chiffer n:o 1, 87-89 - *Updated 8 Dec 2026 (round 26): sure-word count replayed, 392 of 411 (95.38%); the open words are listed in the round 26 section; blocker for them: no-key-material (no key sheet of Chiffer n:o 1 and no clear of the continuation 88R12-89R05). The text from here to the end of this item is earlier.* *Corrected 7 Dec 2026 (issue #1389): it is system A, in Swedish, paired with the fair copy on 85-86 (section at the end); the statement that follows this was wrong.* ~~Not system A (key_c01 and key_c02 give no
+  French on 87L; other hand); no clear identified (94-95 may belong to it)~~; what is open now: ~~a sure-word count of 87-89 by the 19 Nov rule~~ (done 8 Dec 2026), the continuation 88R12-89R05 with no clear witness, ~~a comparison of the contributor's transcription with the images~~ (spot-checked on 86 and 87, 8 Dec 2026; not collated), and the tables at 218-220 (range-checked only) - blocker: no-key-material (the tables at 218-220: not-attempted).
 - Other clear pages of the volume - blocker: not-attempted. Read them for any that is a true decipherment (no compositional
   corrections).
 
@@ -720,3 +788,111 @@ letter 91L10.
 still lists 87-89 as open ("attempted, open"); with this the entry narrows to 90R-93L, 104R-105L and the continuation of 87-89
 (entry text is the owner's to change; not changed here). A page would be owed on closing the target.
 
+
+## 90R-93L: Viktor Kvant's reading of 9 Dec 2026 (issue #1594, round 29)
+
+**Contributed by Viktor Kvant (GitHub Precatio, with AI agents, Gemini by his credit line), issue #1594, 9 Dec 2026**: a
+full reading of the undated Chiffer n:o 1 letter 90R-93L (catalogue 1616), made without opening this folder. His files are in
+a gist (gist.github.com/Precatio/0f96b398...) that could not be reached from here; no Zenodo deposit for this reading yet. His
+earlier deposit 10.5281/zenodo.24869522 (5 Dec 2026, Chiffre n:o 1 and n:o 2 keys of K 259, CC BY 4.0) was downloaded and
+its key, plan and result files are now in `kvant_90R-93L/zenodo_24869522/` (SHA256SUMS of the deposit; scripts, transcription
+zip and PDF not copied).
+
+- **Which system.** System A (Chiffer n:o 1), the system of `sysA_1616/letter90/` and key_c02. His 5 Dec key
+  (`c1_nyckel_full.tsv`, 453 groups) applied to this folder's merged transcription `sysA_1616/letter90/c90R-93L_merged.txt`:
+  1,508 of 1,664 groups have a value (0.906); where both keys give a value, the same value at 1,275 of 1,455 (0.876), most
+  differences being where the boundaries of a syllable value were cut (445 mon/n, 678 evous/vous, 590 sue/svede)
+  (`kvant_90R-93L/check_c1_dec5.py`, output `.out`). His new key (490 groups witnessed in 11 letters, plus 30 values by
+  alphabetical order and the 708-733 date series) is not in hand.
+- **His claims.** Two readers of the six pages (1,665 groups); held-out letter 112L+114R-115+112R against its clear
+  116-117: SM 0.911; key from witnessed letters only: 1,614 of 1,665 groups (96.9%), with the 30 additions 1,657 (99.5%);
+  737 sure, 25 probable, 12 holes of 774 cipher words (95.2% sure). Translation and summary in the issue.
+- **The date.** He reads 170.732.727.710 (90R01) as *ce 28 mars* and 221.732.727.709 (90R02) as *du 28 févr.*, so the
+  letter of 28 March 1765. This folder's clears give 720 premier, 721 deux, 726 sept, 729 dix, 709 février, 713 juin
+  (`sysA_1616/letter90/check_c02/README.md`): 727 = huit and 710 = mars follow from those series, and the letter answers one
+  of 28 February. 732 (vingt in his reading) is not met in a clear. Transcription differences to settle on the image: this
+  folder has 171 where he has 170 (90R01 g3) and 703 where he has 709 (90R02); a crop of 90R01 (round 29, IIIF full size)
+  shows the third group as 1-10 or 170 with an unusual 7, not decided.
+- **Count.** This folder's count with key_c02 is 641 sure and 93 probable of about 858 words (0.747 sure). His 737 of 774
+  cannot be checked without his transcription, key and marked reading. Not changed here.
+
+State: unchanged (read in part, open-codes); his files asked for (transcription D, the 490+30 key table, the decryption and
+the marked reading, in a Zenodo deposit or a PR).
+
+## 90R-93L: his files of 9 Dec 2026 (PR #1636, round 32)
+
+Files: `kvant_90R-93L/r31_2026-12-09/` (transcription D, the 490+30 key with provenance, the unedited decryption, the
+marked reading, README, SHA256SUMS).
+
+- **Replay.** The marked reading's groups are exactly the 1,665 groups of his transcription D.
+- **His count:** 742 words, 621 sure (every value witnessed in a gloss), 48 resting on values given only by
+  alphabetical order or the date series, 19 probable, 37 supplied, 17 holes. By the read bar all but the 621 are holes:
+  **621 read of 742 cipher words, 83.7%**. This folder's count with key_c02 was 641 sure of about 858 words (0.747).
+  Either way the letter is under the bar; it stays read in part.
+- **Key provenance.** 447 values witnessed in glosses, 43 witnessed nulls, 28 by alphabetical bracketing, 2 by the date
+  series (727 = 8, 732 = 20). As round 29 found, 727 = huit follows from this folder's clears; 732 = vingt does not.
+- **The two transcriptions differ in many places.** `kvant_90R-93L/compare_D_merged.py` (output `compare_D_merged.tsv`)
+  aligns D with this folder's merged transcription: 1,456 groups agree, 186 places differ (207 groups replaced, 3 added or
+  dropped). Looked at here on the image (IIIF full size, A0073297_00090 right): 90R01 g8 is 583 as in the merged copy,
+  not his 587; 90R01 g3 ends in an open oval, which in this hand can be a 0 or the scribe's open 3 (the merged copy's
+  header: "this scribe writes 3 open (like 0)"), so 170, 171 and 173 are not settled by the shape alone; 90R02 g22 ends in
+  a digit crossed by the scribe's stroke, 709 or 703 not decided. *du 28 février* inside a letter of 28 March fits 709,
+  but the reading should not decide the digit. A third reading of the 186 places, digit by digit on the image, is the
+  next step before either count can be firm.
+
+State: unchanged (read in part, open-codes).
+
+## 12 December 2026 · Three disputed final or middle figures on 90R
+
+The [comparison of 1 and 7](sysA_1616/letter90/README.md#12-december-2026--distinguishing-1-and-7-on-90r)
+favors 367 at 90R17 g10, supporting Kvant's reading of *s'intéresser*.
+Neither 90R05 g2 nor 90R13 g5 is stable across contrast settings.
+The test uses the earlier transcriptions for control labels and the
+public Riksarkivet photograph. The proposed French was known before
+the test. Counts and keys are unchanged.
+
+### 12 December 2026 · 367 in four contemporary decipherments
+
+[Four alignments](sysA_1616/letter90/README.md#12-december-2026--what-does-367-supply-at-90r17)
+leave *interets*, *interet*, *interes*, *interets* under fixed r31
+neighbors. The June stem accounts for both s's in the proposed
+*s'intéresser* at 90R17. The other two D occurrences remain unresolved.
+
+### 12 December 2026 · Proposed 369 at 92R15 g10
+
+The [image test](sysA_1616/letter90/height92.py) favors 369 at a
+position both editions give as 367. C02 now yields *conioncture*
+with merged g11. The value of g11 rests on sense, so *conjoncture*
+remains probable. See the 92R15 comparison at the end of the letter90 README.
+
+### 12 December 2026 · A possible end to the first sentence of 90R
+
+[Replay](sysA_1616/letter90/days90.py) of D with g11 = 368 and g13 = 578?
+gives *je viens de recevoir ces jours passés. En effet…* at 90R03.
+The 101R.01 cipher and 102R.01 clear support *jours*. The first digit
+of g13 is uncertain. See letter90 README for the 1766 usage parallel
+and image comparisons.
+
+### 12 December 2026 · Correction to the date notes
+
+The earlier claim that 732 is absent from a clear overlooked the
+112L13/116.09 alignment cited by Kvant and Vander Galien. The
+[replay](sysA_1616/letter90/date732.py) isolates *cent vingt un* for
+740 732 720. This supports 732 = 20 conditional on the number-word
+boundaries. The May letter complicates the month series. See the
+letter90 README for image coordinates and assumptions.
+
+### 12 December 2026 · Reading order of the additions on 91L
+
+The braces point after 91L03 g19 and 91L13 g17. The
+[replay](sysA_1616/letter90/insertions91.py) restores *laquelle* and
+places *et tout ce que je* after *idées*. Reading 415 as replaced
+gives *on les crut*. Two French words and Swedish *bandet* support
+Vander Galien's *combattre*, conditional on 182 at 91L14 g5.
+
+### 12 December 2026 · 91R16 g17, ministry or public?
+
+[Replay of 439](sysA_1616/letter90/ministry91.py) gives *que le
+ministère se règle* for the merged sequence across lines 16–17.
+Checked the March and June cipher and clear windows. The conflicting
+*op* in letter 96 remains unresolved. No general key change.

@@ -2,8 +2,7 @@
 
 Catalogue #857. Contributed by Michael Brackx (work done with Claude Code under his direction), 29 Oct 2026.
 
-Both cipher passages read: 1473 except two signs, 1474 with two doubtful words; the 1470 sibling /56 transcribed
-only. Every remaining gap has an outside blocker (see Remaining gaps).
+The [1914 edition and sign comparison](decryption/print_1914.md) identify the marquis in /61, support two words in /64, and correct the account of the marriage in /73. In /73, 18 of 20 double strokes fit *o* and all eight undotted A signs fit *l*. The /64 group after *Castilla*, two double strokes in /73, and the final sign of the marquis's title in /61 still need work.
 
 ## Status
 
@@ -14,12 +13,11 @@ only. Every remaining gap has an outside blocker (see Remaining gaps).
   cipher passage (eleven lines, 310 signs, a different cipher) is read. Its plaintext is the clear paragraph at
   the foot of the same page; the key was first read from the interlinear letters, then aligned on that paragraph.
 - **d56**, MSS/20211/56 (bdh0000186631), Dueñas, 12 Nov 1470: a third cipher (numbers and signs, probably
-  syllabic) with a faint modern pencil decipherment; transcribed (`transcription/d56_transcription.md`), not
-  attacked. Not in `profile.json` documents.
+  syllabic) with a faint modern pencil decipherment. The [December trial](decryption/d56_print.md) applies Bertomeu’s numerical values and a new collation of document 35 to the fifteen recto lines. Not in `profile.json` documents.
 - **d61**, MSS/20211/61, the same to the same, Alcalá, 13 March 1473: a sibling in the 1473 cipher of /64, found
   by Brice Dudout (PR #619, 14 Nov 2026). Eighteen runs (279 signs) under interlinear notes; the 1473 key recovers
   0.68 of the note letters against at most 0.40 for shuffled keys, under the 0.85 set beforehand, so the key is
-  not validated by it and no reading is claimed (see d61). Not in `profile.json` documents.
+  not validated by it. The December collation identifies individual passages (see d61). Not in `profile.json` documents.
 
 Prior work: Galende Díaz, "La escritura cifrada durante el reinado de los Reyes Católicos y Carlos V", *Cuadernos
 de Estudios Medievales y Ciencias y Técnicas Historiográficas* 18-19 (1994) 159-178, lists /56 and /73 as ciphered
@@ -31,10 +29,8 @@ decipherment of /64 or /73, but it did not reach the two sources below.
 - DECODE has all three letters, created 26 Aug 2019 with status Decrypted: R1183 (/64), R1177 (/73), and /56 twice (R1174,
   R9530). R1183 and R1177 were opened: no document is listed on the record view, and both say Inline Plaintext: Yes, so the
   status may only reflect the interlinear notes. Not settled.
-- Tomokiyo, "Spanish Ciphers before Accession of King Ferdinand: 1470-1479" (Academia.edu, Nov 2018, file ferdinand1470.pdf):
-  his abstract and blog say he reconstructed several ciphers Ferdinand used in letters to John II in the 1470s, two of them
-  "rather complex". **Not read**: Academia offers it only as a paid download and it is not at that filename on his own site. So
-  whether it treats /64 and /73, and whether its keys agree with `key_1473.md` and `key_1474.md`, is open.
+- Tomokiyo (2018) explicitly treats /64 in §2.2 and /73 with /98 in §2.3. His figures have yet to be collated sign by sign with the project keys.
+- Paz y Meliá (1914) printed the plaintext of /61, /64, /73 and /98. Bautista (2020) gives the shelfmarks for the four edition numbers. See the [source pages, cipher boundaries and disagreements](decryption/print_1914.md).
 
 ## Sources
 
@@ -55,13 +51,13 @@ values both are printed) -> `decryption/d64_decode.txt`. Reading `decryption/d64
 `decryption/d64_en.md`.
 
 **Content.** Ferdinand reports the troops he brings for the relief of Perpignan: his *continos* and men from
-Castile, more than 500 horse from Aragon, the Valencians (some already at Barcelona, the rest within the week),
-800 horse in all with 100 men-at-arms.
+Castile and from Aragon, more than 500 horse in all, and the Valencians (some already at Barcelona, the rest within
+the week), 800 horse in all with 100 men-at-arms.
 
 ## d73 (1474)
 
 **System.** Homophonic letter substitution of its own (not d64's alphabet): bar signs (`-o-`, `-+-`, `o-`),
-dotted signs, a null (`A` without dots), a sign for *qu* (`me`). The `4` sign gives *a*, *r* and *c*: probably
+dotted signs, an undotted `A` first treated as a null (now supported as *l*), a sign for *qu* (`me`). The `4` sign gives *a*, *r* and *c*: probably
 three look-alike signs. Key: `key_1474.md` (counts per sign).
 
 **How it was read.** A 19-sign key read from the interlinear letters alone decoded *no res menos se*, *…matrimoni…
@@ -71,9 +67,7 @@ signs with the paragraph's 325 letters and re-estimates the key (`decryption/d73
 decodes with it (`decryption/d73_decode.txt`). Reading `decryption/d73_reading.md`, English
 `decryption/d73_en.md`.
 
-**Content.** Ferdinand is astonished that the marriage of the infanta Juana, his sister, "no se es rompido" as
-negotiated, and asks that if anyone is sent to Naples on the matter it be Mossèn Santcliment, so that his own
-affairs are handled with the others. (Juana married Ferrante I of Naples in 1476-77.)
+**Content.** Ferdinand is astonished that his half-sister Juana's marriage has yet to be concluded as negotiated. He reminds his father of a promise and asks that Mossèn Santcliment be sent if anyone is to go to the king of Naples on this business. The edition gives *concluido*. K02 reads `concl{u|v}ydo` in the revised trial.
 
 ## d61 (Alcalá, 13 March 1473): a sibling in the 1473 cipher (added 14 Nov 2026, Brice Dudout's session)
 
@@ -95,11 +89,11 @@ glossed runs (232 signs) are under 300, so this is a sibling identification, not
 misses are mostly the 120-ppi transcription (`q`/`qo`, `O` against `o + + o`, `T`/`b`) and signs absent from the
 key.
 
-**Not done.** No reading of /61 is claimed: the notes are a contemporary decipherment (existing), and a reading
+**At the November check.** No reading of /61 was claimed: the notes are a contemporary decipherment (existing), and a reading
 would need a better image to settle the signs. The sign transcribed `FI?` in `R10a` (decoded *barcelona*) stands
 where a struck note seems to read *cadiz* after `p 2 + h` (*cal...*), next to *marques* (the marqués de Cádiz?):
 open. /56 (1470): only 95 of its 372 transcribed signs have a value in the 1473 key (0.26, numbers 8-93 absent), so
-the key does not apply; not decoded.
+the 1473 key does not apply. The [December 1470 trial](decryption/d56_print.md) uses different values.
 
 Files: `transcription/d61_transcription.md` (runs and notes), `decryption/d61_decode.txt` (machine decode, not a
 reading), `check61/` (runs, notes, `score61.py`, result).
@@ -128,23 +122,30 @@ reading), `check61/` (runs, notes, `score61.py`, result).
 - The 1473 key on /73 and /56: different alphabets.
 - A `p` split by shape (hooked top = *o*, plain = *c*) in d64: the plain p also stands for *o* (*ochocientos*,
   *ciento*); dropped.
-- *complido* for *rompido* in d73 on the strength of the cipher's first sign (`2`, *c* elsewhere): the clear text
+- October trial (superseded by the [print comparison](decryption/print_1914.md)): *complido* for *rompido* in d73 on the strength of the cipher's first sign (`2`, *c* elsewhere): the clear text
   and the interlinear letter both give *r*; kept *rompido*.
 
 ## Remaining gaps
 
 - d64 L05, two signs `H C` in `P H C qo` after *de Castilla* (*c-m-?-o*; `C` occurs only here) - blocker: open-codes; sense wants *con migo* or similar
 - d64, the σ-like `6` (*a* in four words, *i/j* in *mios* and *juntos*) and the plain `p` (*c*, *o*, once *a*): values chosen by sense - blocker: illegible; the 1085-px scan does not separate the forms
-- d73, *rompido* (cipher first sign `2`, *c* elsewhere) and *promendo* (so in both texts; sense not settled) - blocker: illegible; a better image would settle the letters
-- d73, the place sign `fi` near *a Napols* (Barcelona in d64) and the signs met once or twice - blocker: too-short
-- d61 (MSS/20211/61), the 18 cipher runs: decoded by machine with the 1473 key, not read; the sign taken as `FI` in `R10a` under a struck note (*cadiz*?) - blocker: illegible; the 120-ppi image does not settle the signs (0.68 of the note letters recovered), and the notes above the runs are a decipherment of the time
+- d73, *[prometido]* at K06: the first sign is transcribed `3` (*b* in the working key; `3°` is *p* elsewhere), so the cipher gives *mebrome{i|t}ido* where the clear paragraph and the 1914 edition have *prometido*; and *[recuerde]* at K05, where the decode has *rec{i|t}erde* (no *u*). Two of the 20 double strokes (after *praticado* in K03 and after *admirado* in K04) do not fit *o* - blocker: needs-physical-access; the 1114-px BNE scan does not separate the shapes, a better reproduction from BNE would
+- d73, `fi` read *[Rey]* in *al [Rey] de Napols* from the edition's wording; it occurs once - blocker: workable; MSS/20211/98 (Bilbao, 5 Aug 1476), in the same cipher by Tomokiyo §2.3 and Bertomeu, is not yet transcribed and could test it and the two December values (`//` = *o*, undotted `A` = *l*)
+- d61 (MSS/20211/61), the 18 cipher runs: decoded by machine with the 1473 key, not read; Paz y Meliá's doc. 46 prints *Caliz* for R09a-R10a, but the last sign (`FI?`) gives *barcelona* with the /64 key where the print needs *z* - blocker: illegible; the 120-ppi image does not settle the signs (0.68 of the note letters recovered in the blind test), and the notes above the runs are a decipherment of the time
+
+## Transcription doubts
+
+- `3` at K06 (first sign of *[prometido]*) - read: `3` (*b*); checked: decode, edition (contributor's collation, Dec 2026); the edition and the clear paragraph need *p* (`3°`), image not re-checked
+- `//` at K03 (after *praticado*) and K04 (after *admirado*) - read: separator; checked: decode; the other 18 double strokes fit *o*; whether all 20 have one shape is open
+- `11` at K01 - read: `11`; checked: transcription; Bertomeu gives 9 and 11 = *o* for this cipher, so it may be the same sign as `//`; image not re-checked
+- d64 σ-like `6` and plain `p` - read: values by sense (13 places); checked: image at 12x, decode; see Remaining gaps
 
 ## Escalation
 
-- [x] siblings: /56 and /73 (Galende 1994) found and transcribed; /73 read
+- [x] siblings: /56 and /73 (Galende 1994) found and transcribed; /73 read; /98 (Bilbao 1476, the /73 cipher) identified in Dec 2026 and not yet transcribed (BNE Digital answered 403 to the contributor)
 - [x] clear-pages: /73's clear paragraph found to be the plaintext; /64 has no clear copy on its three images
-- [ ] known-keys: none in Galende 1994 or the BNE records, but Tomokiyo 2018 reconstructs ciphers of this series and is not yet read
-- [ ] print: Galende 1994 checked, no edition found; Tomokiyo 2018 not read (paid download)
+- [ ] known-keys: Tomokiyo 2018 treats /64 (§2.2, fig. 2) and /73 with /98 (§2.3, fig. 3); his drawn keys have not been compared sign by sign with `key_1473.md` and `key_1474.md`. Bertomeu (pp. 210-212) gives some values for /73 and /98 (2 = *c*, 9 and 11 = *o*), consistent with the December revision
+- [x] print: Paz y Meliá 1914, documents 46, 52, 70 and 111, identified by Bautista’s concordance.
 - [x] key-rebuild: d64 from the notes; d73 aligned on the clear text
 - [x] retry: transcription re-read at 8-16x after each round; decodes re-run without hand corrections
 - [ ] other Ferdinand -> John II letters in MSS/20211 (/57 1471, /80, /82 1475, /99 1476, /105 1477, /120,
@@ -153,10 +154,10 @@ reading), `check61/` (runs, notes, `score61.py`, result).
 
 ## Next steps (ranked)
 
-0. Obtain Tomokiyo 2018 and compare its keys and letter list with this reading; open R1183 and R1177 logged in on DECODE.
-1. Ask BNE for better images of /64 (L05 and the σ- and p-signs) and /73 (*rompido*, *promendo*).
-2. Check the other MSS/20211 letters for cipher in the d64 or d73 alphabet.
-3. /56 (not part of this target's reading): read its pencil decipherment on a better image and rebuild its key.
+0. Compare the signs of Tomokiyo 2018, figs. 2 and 3, with the project keys; open R1183 and R1177 logged in on DECODE.
+1. Ask BNE for better images of /64 (L05 and the σ- and p-signs) and /73 (K03 and K04 double strokes, K06 initial consonant of *prometido*).
+2. Transcribe MSS/20211/98 and test it against the /73 key using doc. 111 as a check.
+3. /56: check the remaining glyphs against the pencil decipherment and Tomokiyo’s fig. 1. The [partial key and trial decode](decryption/d56_print.md) give word-level checks.
 
 ## Files
 
@@ -170,9 +171,38 @@ interlinear notes); `key_1473.md`, `key_1474.md`; `dec1473.py`, `dec1474.py`, `a
 ## Checker output (29 Oct 2026)
 
 - `docs/_check_profile.py ferdinand1473`: valid (4 unknown fields: homophones per letter, nomenclator size, nulls).
+- `docs/_check_reading.py ferdinand1473`, re-run 10 Dec 2026 on the December d73 revision: d64 reading 7/8 sentences clean
+  (readable, holes 0.092); d73 reading 5/8 sentences clean (marginal, holes 0.15). October result below.
 - `docs/_check_reading.py ferdinand1473`: d64 reading 7/8 sentences clean, holes 0.11; d73 reading 3/7 sentences
   clean, holes 0.19 (probably the Catalan-Aragonese spellings *senyor*, *fechos*, *facan*, *bueltas* against
   the Spanish model; not checked). Both translated.
 - `docs/_check_writeup.py ferdinand1473`: INCOMPLETE. Missing: the docs/ write-up surfaces (page, manifest, README
   row, portrait, snip, reveal, keys.json), which are for the maintainer on merge, and the `reading_review` of each
   reading, which is the reviewer's.
+
+## Maintainers' review (round 36, 10 Dec 2026)
+
+PR #1771 (two commits, minimumnz with OpenAI Codex; closes issue #1770) integrated as submitted, with this fixup.
+
+- Reproduced: `dec1474.py` on `transcription/d73_transcription.md` gives `decryption/d73_decode.txt` unchanged, and
+  `dec1474.py --print-test` gives `decryption/d73_print_test.txt`; K02 comes out `concl{u|v}ydo`. The main transcription
+  has 20 `//` tokens and 8 undotted `A` tokens (counted here), and the per-line table in `decryption/print_1914.md`
+  agrees. `dec1470.py` reproduces `decryption/d56_decode_trial.txt`.
+- What changes: the October reading of the clear paragraph (*rompido*, *remede*, *promendo*, *si a ye*) was wrong in
+  places; with `//` = *o* and undotted `A` = *l* the cipher itself gives *concluydo*, *como el*, *Napols*, *de los*,
+  and the sense of the passage reverses (the marriage is not yet concluded). This is a correction of the reading,
+  not of the method: the d73 key was always recovered from the adjacent clear paragraph, and the two new values were
+  set by comparison with the 1914 print and then checked on every other occurrence (18 of 20, 8 of 8).
+- Prior art: Paz y Meliá (1914) printed the plaintext of /61, /64, /73 and /98, so a reading of both passages existed
+  in print 112 years before this one. It was found after the October reading and used only for the December
+  correction. Credited in `profile.json` as a prior solution.
+- Recount (cipher words of the reading files, brackets as holes): d73 77 of 80 (96.3%; holes *[recuerde]*,
+  *[prometido]*, *[Rey]*); d64 94 of 97 (96.9%; holes *[mios]*, *[juntos]*, *c[...]o*); together 171 of 177 (96.6%).
+  The 13 d64 values chosen by sense are not counted as holes (unchanged from the October count). The class stays
+  read in part: d64 has two unread signs and d73 three supplied words, and the known-keys step (Tomokiyo's figures)
+  has been open since November, so `_check_writeup.py` still reports the read-in-part justification incomplete, as
+  it did before this PR.
+- The /56 trial is sign coverage only (288 of 373 positions given a value, 23 of the 33 values inferred from the
+  print); no reading of /56 is claimed or counted.
+- Not checked here: the 1914 edition (Wikimedia answered 429), Bautista (host not reachable from this session),
+  Bertomeu (Scribd) and Tomokiyo; the BNE images were not re-opened.

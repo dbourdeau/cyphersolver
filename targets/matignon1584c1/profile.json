@@ -6,11 +6,11 @@
   {
    "id": "ff151-152",
    "read": "read in part",
-   "shelfmark": "BnF fr. 15568 ff. 151r-152r (Gallica btv1b9063927n; view = folio + 8: f. 151r = view 159 right, f. 151v = view 160 left, f. 152r = view 160 right, endorsement f. 153 = view 161). Images: Source gallica.bnf.fr / BnF",
-   "date": "1584",
+   "shelfmark": "BnF fr. 15568 ff. 151r-152r (Gallica btv1b9063927n; view = folio + 8: f. 151r = view 159 right, f. 151v = view 160 left, f. 152r = view 160 right, endorsement f. 152v = view 161 lower panel). Images: Source gallica.bnf.fr / BnF",
+   "date": "Probably June 1584 (endorsement on f. 152v, day unknown)",
    "year": 1584,
    "country": "France",
-   "route": "Jacques de Matignon (docket f. 153 'M. le mareschal de Matignon ... 1584') -> unknown",
+   "route": "Jacques de Matignon (docket f. 152v 'M. le mareschal de Matignon ... 1584') -> unknown",
    "language": "French",
    "pages": 3,
    "cleartext_in_document": "none",
@@ -36,21 +36,22 @@
   },
   {
    "id": "f24",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "BnF fr. 15567 f. 24r (Gallica btv1b90639282, view 29 right; folio label 30/24). Images: Source gallica.bnf.fr / BnF",
-   "date": "Jan-Mar 1584",
+   "date": "10 January 1584 (endorsement on f. 24v, per Viktor Kvant; not seen in review)",
    "year": 1584,
    "country": "France",
-   "route": "Matignon side (Tomokiyo's Matignon's Cipher-1) -> unknown (facing address leaf: Villeroy, attribution to f. 24 uncertain)",
+   "route": "Matignon -> the court (facing address leaf: Villeroy, attribution to f. 24 uncertain); endorsed on f. 24v 'Memoire en chifre de M. de Matignon / du X.e janvier 1584' (per Viktor Kvant)",
    "language": "French",
    "pages": 1,
    "cleartext_in_document": "separate passages",
    "plaintext": {
     "location": [
-     "interlinear"
+     "interlinear",
+     "separate paragraph"
     ],
     "partial": true,
-    "source": "Period glosses in letters over l. 1 ('court', 'ung', 'bru...', 'beaucoup de gens') and a few short groups over ll. 3-8; they agree with the key's decode."
+    "source": "The ten-line clear paragraph under the cipher block on f. 24r is a period decipherment of it (Viktor Kvant, PR #1720; seen at the Gallica image in the round-34 review): it gives the same text, with a drawn empty box after 'bonne' where the cipher has a smudged span, and is not word for word in every line. Also period glosses over l. 1 ('court', 'ung', 'bru...', 'beaucoup de gens')."
    },
    "length": {
     "tokens": 506,
@@ -223,11 +224,50 @@
    "kind": "verification",
    "what": "Integration review of PR #709: strict share of ff. 151r-152r recounted by whole words (a space-separated word with any {}, [], angle bracket or ? counts as a hole) on texts/reading_marked.txt: sure 373, probable 84, restored 2, unresolved 230 of 689 words, strict 373/689 = 0.541 (filed 377/693 = 0.544: scripts/count_marked.py splits a word with a restored letter, e.g. compa[g]nies, and counts the outer pieces as sure words). The same rule gives E1 44/83 and f. 24 38/93, as filed. Class unchanged.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "key from source",
+   "what": "Viktor Kvant (PR #1720, issue #1721): Tomokiyo's Matignon's Cipher-1 table (key_v1) and a calibrated alphabetic key_v2 (Tomokiyo, f. 24 against its period decipherment, f. 151r ll. 1-8); f. 24 read 89 of 114 words strictly, f. 151r ll. 1-8 62 of 91 (contributor's word table, 0 replay mismatches).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Viktor Kvant's four pre-registered tools/holdout runs, each stamped by RFC 3161: H1 f. 151r ll. 1-8 key_v1 0.5360 vs 0.3551 not validated; H2 f. 151r ll. 9-16 key_v2 0.3619 vs 0.2449 not validated; H3 f. 151v ll. 1-6 (inside Dudout's measured portion C) 0.5813 vs 0.3415, margin 0.240 under 0.25, not validated; H4 f. 151v middle 15 lines, key_v2 unchanged, 0.5151 vs 0.2432, margin 0.272: VALIDATED (margin lowered to 0.20 after H3; passes the old 0.25 too). check.py: 4 results valid.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Maintainer review (round 34): PR #1720's folder matignon1584 merged into this target (one key, one folder): contributor_tydverk/ and verification/. f. 24r seen at the Gallica image: the clear paragraph under the cipher is its decipherment. f. 151v had been decoded in part in this folder since 17-27 Nov (Dudout), so 'untouched' holds for the contributor only. Status stays in progress (ff. 151r-152r strict 0.541; f. 24 89/114).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "what": "PR #1841 (Viktor Kvant): C4 = a / P4 = g split in contributor_tydverk/key.tsv and the transcription (three 4s of f. 24 l. 1 checked at the Gallica image in review: ung plain, beaucoup crossed, gens plain); f. 24 aligned word by word with its period decipherment: 93 of 114 as written, 106 of 114 (93.0%) with the clear text; decodes of f. 151v (170 of 270) and f. 152r (45 of 65), decoded, not read; key_comparison.tsv. verify_replay 0 mismatches; holdout check valid. Counts recomputed from the word tables.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "what": "PR #2033 (minimumnz, Matignon issue #2840, ff. 151-152): Comiac en Quercy read on both faces (R03.22-33 already decodes comiacenquercy under the filed key), looped q distinguished, an unscored working reading in texts/working_reading.md (70 lines, 2,998 positions, 369 local changes, 52 omissions; consistency check only, chosen with the French in view, not a held-out test); the endorsement placed on f. 152v with the date 'probably June 1584'. The 0.541 and the readings of Dudout and Kvant stay as the baseline.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "what": "PR #2031 (minimumnz, Matignon issue #2838, f. 24r): the royal sign of item 19 checked (Q9 OVB proposed, 'que le Roy' for 'que l'on'), D6 proposed for SIG6 at Kvant L08.17 (prudence acoustumee), and [?vous] proposed at 5.32 and 8.4. Proposals in NOTES only: key.tsv, transcriptions, the 106 of 114 count and the gaps are unchanged; chosen after inspection, not a held-out test. Scripts f24/check_roy.py, check_prudence.py, check_vous.py reproduce the strings.",
+   "result": "partial"
   }
  ],
  "outcome": {
   "method": "read with known key",
-  "method_basis": "Tomokiyo's Matignon's Cipher-1 table extended on development lines of ff. 151r-v; five single pre-registered tests: A passed (0.876, holdout/key_frozen.tsv); C (0.767, retest_C/key_C.tsv), D (0.764, fr. 15567 f. 24), E1 (0.743, fr. 15567 f. 54) and E2 (0.450, fr. 3255 f. 85), the last three with key_D.tsv = key.tsv, are below the 0.85 bar.",
+  "method_basis": "Tomokiyo's Matignon's Cipher-1 table extended on development lines of ff. 151r-v; five single pre-registered tests: A passed (0.876, holdout/key_frozen.tsv); C (0.767, retest_C/key_C.tsv), D (0.764, fr. 15567 f. 24), E1 (0.743, fr. 15567 f. 54) and E2 (0.450, fr. 3255 f. 85), the last three with key_D.tsv = key.tsv, are below the 0.85 bar. Round 34 (Viktor Kvant, PR #1720): the clear paragraph of f. 24 is the period decipherment of its cipher; key_v2 (Tomokiyo's table calibrated on f. 24 and f. 151r ll. 1-8) validated on f. 151v in the fourth pre-registered run (H4).",
   "class": "read in part",
   "verification": [
    "matched control"
@@ -247,6 +287,34 @@
     "note": "transcription, key extension and reading of ff. 151r-152r and f. 24; tests A, C, D, E1, E2 (Claude Opus 5.5 for Brice Dudout)",
     "date": "2026-11-17",
     "source": "this folder"
+   },
+   {
+    "who": "kvant",
+    "role": "solution",
+    "note": "f. 24 aligned with its period decipherment and read with Tomokiyo's table (89 of 114 words), f. 151r lines 1-8 read (62 of 91), four RFC 3161 held-out runs on ff. 151r-v (H4 validated), with AI agents",
+    "date": "2026-12-10",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1720 and issue #1721"
+   },
+   {
+    "who": "kvant",
+    "role": "transcription",
+    "note": "f. 151v and f. 152r transcribed and decoded, the C4/P4 split, f. 24 aligned with its period decipherment, with AI agents; PR #1841",
+    "date": "2026-12-11",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1841"
+   },
+   {
+    "who": "minimumnz",
+    "role": "verification",
+    "note": "Comiac en Quercy on both faces, looped q, unscored working reading, docket placed on f. 152v; PR #2033",
+    "date": "2026-12-12",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2033"
+   },
+   {
+    "who": "minimumnz",
+    "role": "verification",
+    "note": "f. 24r: royal sign (Q9 OVB), prudence (D6) and [?vous] proposals, three check scripts; proposals only, no count changed; PR #2031",
+    "date": "2026-12-12",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2031"
    }
   ],
   "contribution": [
@@ -263,7 +331,7 @@
     "state": "read in part",
     "language": "fr",
     "read_share": 0.541,
-    "summary": "Report from Marshal Matignon's side (1584, docket f. 153) on Huguenot moves in Guyenne: the king of Navarre's men gaining a foothold in the province and refusing to give back the towns of surety, the writer's loyalty to the king alone, La Rochefoucauld's arrival beside the king of Navarre, and the king of Navarre's claim that Henri III allowed him to build at Le Boucau, at the mouth of the Adour below Bayonne.",
+    "summary": "Report from Marshal Matignon's side (1584, docket f. 152v) on Huguenot moves in Guyenne: the king of Navarre's men gaining a foothold in the province and refusing to give back the towns of surety, the writer's loyalty to the king alone, La Rochefoucauld's arrival beside the king of Navarre, and the king of Navarre's claim that Henri III allowed him to build at Le Boucau, at the mouth of the Adour below Bayonne.",
     "reading_review": {
      "grade": "B",
      "by": "integration review of PR #709 (AI agent, for the maintainers); not a person",
@@ -273,15 +341,50 @@
    },
    {
     "doc": "f24",
-    "transcription": "f24/transcription.txt",
-    "decryption": "f24/decryption.txt",
-    "reading": "f24/reading.md",
-    "translation": "f24/reading.md",
-    "state": "decoded, not read",
+    "label": "fr. 15567 f. 24r, cipher lines 1-12 (Viktor Kvant's reading)",
+    "transcription": "contributor_tydverk/transcription.txt",
+    "decryption": "contributor_tydverk/decryption_f24.txt",
+    "reading": "contributor_tydverk/reading_f24.txt",
+    "translation": "contributor_tydverk/translation_f24_en.txt",
     "language": "fr",
-    "read_share": 0.409,
-    "summary": "Fragments: a rumour of which many people [speak], the King wants to do..., having a castle surprised, employing [men] in his provinces, 'prudence acoustumee', 'meschans bruictz contre l'honneur du roy'.",
-    "note": "Strict share 38/93 = 0.409 (sure + probable 0.570); held-out ll. 2-10 strict 0.480. Phrases hold, sentences do not."
+    "state": "read in part",
+    "cipher_words": 114,
+    "holes": 8,
+    "read_share": 0.93,
+    "summary": "Matignon reports a rumour that the regiment of Oraizon is to be given to La Marque, who is accused of robberies and of trying to surprise the Chateau du Ha at Bordeaux; he spread evil rumours against the King's honour while passing through the city, and Matignon would have had him arrested had he known first.",
+    "note": "Count after PR #1841 (C4 = a / P4 = g split, word-by-word alignment with the period decipherment, f24_word_alignment.tsv): 93 of 114 words decode as written (81.6%); with the 13 words the clear text gives, 106 of 114 are read (93.0%); 8 holes. Round 34's strict count was 89 of 114. Brice Dudout's earlier decode of this leaf (f24/, strict 38 of 93, decoded, not read) is kept and agrees where it reads (court ici un ... dont beaucoup).",
+    "reading_review": {
+     "grade": "A",
+     "by": "maintainer review (Claude)",
+     "date": "2026-12-10",
+     "note": "Coherent French sentences matching the period decipherment under the cipher; holes at the opening flourish, the smudged span the clear leaves blank, and a few clusters. The repeated a-for-g emendations (ung, gens, regiment) point to a 4-shaped g sign conflated with plain 4 (= a), a key or transcription point to settle."
+    }
+   },
+   {
+    "doc": "ff151-152",
+    "label": "fr. 15568 f. 151v, 30 lines (Viktor Kvant's decode, PR #1841)",
+    "transcription": "contributor_tydverk/transcription_f151v.txt",
+    "decryption": "contributor_tydverk/decryption_f151v.txt",
+    "reading": "contributor_tydverk/reading_f151v.txt",
+    "translation": "contributor_tydverk/translation_f151v_en.txt",
+    "language": "fr",
+    "state": "decoded, not read",
+    "cipher_words": 270,
+    "holes": 100,
+    "note": "Word table reading_f151v_words.tsv: 170 W, 47 W_typo, 53 HOLE (170 of 270 = 63.0%) with the contributor's key.tsv. Holes in most sentences; Dudout's reading of ff. 151r-152r stays the letter's text (review of PR #1841, 11 Dec 2026)."
+   },
+   {
+    "doc": "ff151-152",
+    "label": "fr. 15568 f. 152r, 7 lines (Viktor Kvant's decode, PR #1841)",
+    "transcription": "contributor_tydverk/transcription_f152r.txt",
+    "decryption": "contributor_tydverk/decryption_f152r.txt",
+    "reading": "contributor_tydverk/reading_f152r.txt",
+    "translation": "contributor_tydverk/translation_f152r_en.txt",
+    "language": "fr",
+    "state": "decoded, not read",
+    "cipher_words": 65,
+    "holes": 20,
+    "note": "Word table reading_f152r_words.tsv: 45 W, 6 W_typo, 14 HOLE (45 of 65 = 69.2%); the contributor's 50 of 65 assumes 6 = m / 6^ = p and g3 = z, not checked. Holes in most sentences (review of PR #1841, 11 Dec 2026)."
    }
   ],
   "gaps": [
@@ -301,14 +404,16 @@
     "detail": "transcription: confusable shapes 6/6^, st/long s, rho/looped f, e/z-like 3"
    },
    {
-    "item": "f. 24: ll. 1, 11, 12 pass 2 only; glosses over ll. 3-8, the clear paragraph and the facing address leaf not transcribed",
-    "blocker": "not-attempted"
+    "item": "f. 24: recount of the contributor's word table against the period decipherment under the cipher; the glosses over ll. 3-8 and the facing address leaf",
+    "blocker": "workable",
+    "detail": "the clear paragraph is now transcribed (contributor_tydverk/f24_clear.txt, Viktor Kvant); words it gives count as read once aligned word by word"
    },
    {
     "item": "fr. 15567 f. 54 (decoded, not read, strict 0.530) and fr. 3255 f. 85 (period interlinear decipherment, not transcribed here)",
     "blocker": "not-attempted",
     "detail": "no fresh portion left for a key test (E1 0.743 and E2 0.450 fail the 0.85 bar; files in siblings/); f. 85 has a period decipherment over almost every line, to be transcribed, and f. 54 has period glosses over two lines and some words"
    }
-  ]
+  ],
+  "key_evidence": "Tomokiyo's published Matignon's Cipher-1 table (outside these leaves); the period decipherment of f. 24 written under its cipher; Viktor Kvant's pre-registered H4 on f. 151v with key_v2 (0.5151 against a best control of 0.2432, VALIDATED, RFC 3161), after three failed runs."
  }
 }

@@ -22,6 +22,19 @@ checkout under `C:\Users\dbour\cypher\transylvania1645\` (`IMG_R4941_*`). Metada
   from its own folder, so to rerun it copy the extract back or pass a path; its `sys.path` points at `targets/`, not
   the repository root, and needs fixing for `lang`.
 
+## 7 Dec 2026: the R4939 key fits (write-up pass, stopped before writing)
+
+- All four images viewed. p.1: clear Hungarian with runs of cipher letters set in the lines. p.2: end of the letter,
+  dated "9 Obris 1648", signed "Rakoczy Sigmond", then a short postscript with more cipher. p.3: clear Hungarian in
+  another hand. p.4: address to Ferenc Bethlen of Keresd and Andreas Klobusiczki, envoys to Poland; archivist's label
+  "Titkos betűs írás másolattal".
+- The R4939 key (`targets/transylvania1645/R4939_key.md`, Zsigmond Rákóczi's other 1648 alphabet) applied by hand to
+  three p.1 runs read off the image (not `R4941-extract.txt`, which has g written q throughout) gives Hungarian:
+  `bglyppmtdabfghibrsmsgmxbmagebtibrsmsgmxhmssom` -> `iehoccasumivelbiztateakiamegisbiztateaklattya`;
+  `gaigzbayuygt...` -> `emberimodo...`; `eghimssomadzmaug...` -> `...allapatok...`. Not yet checked letter by letter.
+- So R4941 is probably in the same key as R4939, which under the one-key rule means they belong together, and the
+  target is workable: transcribe the runs from the images, decode with the R4939 key, fix look-alikes (q/g, r/t/long s/x).
+
 ## Next work
 
 1. Inspect all four images; re-transcribe pages 1-2 against full-resolution crops and add pages 3-4.

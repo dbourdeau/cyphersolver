@@ -15,8 +15,8 @@ développées; il n'y aura bientôt plus à se flatter de trouver des ressources
 Monseigneur, à plusieurs des habitants les plus aisés que les animaux d'une seule charrue; la majeure
 
 ## f.55r
-partie des divers habitants n'en ont point du tout. Ces animaux ont servi à suppléer au pain retranché aux troupes; le peuple n'a que quatre onces de pain par jour, sans diverse matière pour se substanter.
-Les Anglois n'en ignorent point; ils se hâtent de saisir une aussi belle occasion pour envahir cette Colonie. Les comestibles, munitions de guerre et toutes diverses choses sont aussi abondantes
+partie des autres habitants n'en ont point du tout. Ces animaux ont servi à suppléer au pain retranché aux troupes; le peuple n'a que quatre onces de pain par jour, sans autre matière pour se substanter.
+Les Anglois n'en ignorent point; ils se hâtent de saisir une aussi belle occasion pour envahir cette Colonie. Les comestibles, munitions de guerre et toutes autres choses sont aussi abondantes
 chez eux que nous en sommes dépourvus; les attaques dont ils nous menacent paroissent des plus assurées. Il n'est
 
 ## f.55v
@@ -29,7 +29,7 @@ J'ai fait faire un recensement très exact des trois gouvernements. Celui de Qu�
 
 ## f.56r
 quante-six hommes; celui de Montréal cinq mille quatre cent cinquante-cinq; celui des Trois-Rivières mille trois cent treize. Encore ne restera-t-il que les infirmes et gens hors d'âge de servir; il faut même
-déduire sur le nombre des milices propres à la guerre les hommes indispensablement nécessaires pour les transports et divers besoins du service.
+déduire sur le nombre des milices propres à la guerre les hommes indispensablement nécessaires pour les transports et autres besoins du service.
 
 Nous avons de plus les huit bataillons des troupes de terre, les quarante compagnies des troupes de la marine qui ne sont pas complètes.
 
@@ -45,7 +45,7 @@ le désir qu'ils avoient d'aller à la poursuite de l'ennemi, rien ne fut capabl
 prit le parti le plus sage en évacuant, faisant sauter ce fort à l'approche de six à sept
 
 ## f.57v
-mille Anglois, et se retirant au poste Machault; il s'y maintient; j'ai les forces et divers secours qui sont à sa proximité pour le soutenir, mais la chose paroît bien difficile.
+mille Anglois, et se retirant au poste Machault; il s'y maintient; j'ai les forces et autres secours qui sont à sa proximité pour le soutenir, mais la chose paroît bien difficile.
 
 3o à la défense de Niagara, qui doit être assiégé par dix mille hommes. Vous avez vu que ce poste et ceux de la belle rivière doivent se secourir mutuellement et s'attacher de préférence à la défense de Niagara
 comme la principale et plus essentielle clef des pays d'en haut.
@@ -79,15 +79,15 @@ La sûreté de cette capitale occupe beaucoup les personnes qui n'entrent point 
 ## f.60r
 ont dans ce moment les plus pressants.
 
-En effet, Monseigneur, il est bien certain que nos frontières et les postes que je veux défendre seront attaqués; il est même à craindre que la plupart succombent à la trop grande supériorité de l'ennemi; mais il est
+En effet, Monseigneur, il est bien certain que nos frontières et les postes que je veux défendre seront attaqués; il est même à craindre que la plupart succomberont à la trop grande supériorité de l'ennemi; mais il est
 de ma politique de faire de mon mieux pour les conserver: leur abandon sonneroit mal à tous égards. 1o Tous nos sauvages, ne voyant plus de François, se verroient dans la nécessité de se joindre aux Anglois; 2o ceux-ci n'étant plus
 occupés au loin, ne seroient plus assujettis à des
 
 ## f.60v
-marches dures et pénibles, à trouver des expédients pour faciliter et accélérer le transport des [?] [?] [?] [?] de leur armée; ils pourroient se réunir et pénétrer avec rapidité aussi avant qu'ils voudroient; 3o enfin, si nous avions
+marches dures et pénibles, à trouver des expédients pour faciliter et accélérer le transport des approvisionement de leur armée; ils pourroient se réunir et pénétrer avec rapidité aussi avant qu'ils voudroient; 3o enfin, si nous avions
 la paix, ils se trouveroient à peu de frais en possession des postes que nous aurions évacués et par conséquent de l'immense étendue de pays qui en dépendent.
 
-Il n'en est pas de même de Québec; je crains bien que les Anglois ont une envie de mesurer et de le
+Il n'en est pas de même de Québec; je crois bien [que] les Anglois ont une envie démesurée de le
 
 ## f.61r
 conquérir; mais 1o il n'est pas bien positif qu'ils aient à souhait tout ce qu'il leur faut pour une aussi importante expédition; 2o je dois naturellement me croire assuré, le Roy ayant été instruit par vous, Monseigneur, et de l'insuffisance
@@ -114,7 +114,7 @@ je ferai constamment de mon mieux, je surveillerai à tout; et ce ne sera qu'à 
 puis-je, Monseigneur, avoir des motifs plus puissants pour désirer l'arrivée de [vos secours] très bon printemps?
 
 1o Des bataillons que j'ai eu l'honneur de vous demander;
-2o des munitions [?] [signe ?];
+2o des munitions, artillerie [signe ?];
 3o des vivres, essentiellement: cet objet, quoique placé le dernier, occupe [et] inquiète les colons et les troupes en général.
 
 J'en fais [signe ?], Monseigneur, mon industrie la plus laborieuse et mes soins continuels; j'ai tiré des Canadiens jusques à leur propre nourriture;
@@ -138,7 +138,7 @@ Il est d'autant plus à désirer que vous ayez prévu, Monseigneur, à faire pas
 Dans quelque état que je puisse être réduit, je ne manquerai jamais de zèle ni de confiance pour la défense de cette Colonie. Je vous supplie, Monseigneur,
 
 ## f.66r
-de vouloir bien assurer sa Majesté qu'il n'est point [?] [?] que je ne surmonte pour empêcher les Anglois de faire aucuns progrès ou pour les leur faire acheter bien cher.
+de vouloir bien en assurer sa Majesté, et qu'il n'est point d’obstacle que je ne surmonte pour empêcher les Anglois de faire aucuns progrès ou pour les leur faire acheter bien cher.
 
 *Je suis avec un très profond respect, Monseigneur, votre très humble et très obéissant serviteur, Vaudreuil.*
 

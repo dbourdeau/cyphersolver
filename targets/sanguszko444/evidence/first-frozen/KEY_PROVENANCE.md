@@ -1,0 +1,5 @@
+# R7532 discovery key, fixed before R7533 replay
+
+A pale annotation in the right column after the French valediction on R7532 folio 249 opens “Proszę oznaymieć mi gdyż ia chcę stanąć / warszawie dwie niedzieli przed Seymem”. It continues following the cipher in the left column. The date, identity and writing medium of this reader are unverified. The key was inferred from the left-side cipher and the facing gloss together, beginning with their opening. The letter appears to omit or repeat several signs. The low-frequency mappings 1 → b and c → g remain particularly tentative. We retain the first mapping, including tentative values, for the cross-letter trial.
+
+The R7515 table is a separate cipher. In the first R7532 cipher word, 45 means i on its table, 88 is unlisted, and k and n name different offices or institutions as whole-word codes. This yields no usable reading under R7515 as written. The frozen working key is the one reconstructed from R7532, not either archive’s physical key sheet.

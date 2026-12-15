@@ -78,9 +78,9 @@
   "models": [
    "claude-sonnet-5-5"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-11-09",
-  "last_date": "2026-11-09"
+  "last_date": "2026-12-07"
  },
  "solution": [
   {
@@ -120,6 +120,12 @@
    ],
    "what": "Word segmentation over a Homer and Xenophon word list with itacism collapsed (ei/eta/iota, oi/upsilon, ai/epsilon, omega/omicron); control on shuffled letters: line 1 beats all 150 shuffles, line 2 beats 149 of 150.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "access",
+   "what": "Write-up: retried the bl.digirati.io manifest for ark vdc_100147463086 (with and without .0x000001); 403 both times. The edition image (lines.png) is the page's cipher snip.",
+   "result": "failed"
   }
  ],
  "outcome": {

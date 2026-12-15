@@ -1,0 +1,22 @@
+measure	count	note
+cipher groups (occurrences)	672	
+  with an uncertain digit (not tested)	3	
+  without a value in key_v2.tsv	44	
+  with a value in key_v2.tsv	625	distinct groups: 193
+    agree	382	
+    agree, letters left over	60	
+    agree, shortened	28	
+    agree, spelling	6	
+    differs	27	
+    undecided	122	
+    decided occurrences that agree (all four agree classes)	476/503	0.946
+    decided occurrences that agree exactly	382/503	0.759
+  distinct groups: agree	156	differs = at least one decided occurrence differs
+  distinct groups: differs	22	differs = at least one decided occurrence differs
+  distinct groups: undecided	15	differs = at least one decided occurrence differs
+  by key source: decipherment pairs 1774-75	570	agree 439, differs 19, undecided 112
+  by key source: checker correction	25	agree 18, differs 2, undecided 5
+  by key source: inferred from context, sure	20	agree 13, differs 4, undecided 3
+  by key source: inferred from context, probable	1	agree 0, differs 0, undecided 1
+  by key source: added after the 1758 test	9	agree 6, differs 2, undecided 1
+key_v2.tsv sha256 (CR removed)	5c7aced014b728b0b516d80bce78f49981902c445162d0f76ce0ecf2bd40327e	

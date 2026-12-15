@@ -1,6 +1,6 @@
 # Charles V to Ferrante Gonzaga, 11 August 1542: every place where the reading leaves the key
 
-Checked on 7 November 2026 on the Estense scans at full size (3,000 by 4,200 pixels), enlarged two to four times.
+Checked on 7 November 2026 on the Estense scans at full size (3,000 by 4,200 pixels), enlarged two to four times. The six places p1.04, p1.10, p1.12, p1.16, p1.18 and p1.19 were looked at again on the Estense scans on 14 December 2026 by minimumnz (with Gemini 4 Neon, an AI check, no person; issue #2295): the signs agree with the table below. The doubts are about the writer's spelling, so none is settled by it.
 
 Each row gives the place, what the signs give under `key.tsv`, what was tried, and the result. The letter model is an order-5 letter model built from *Don Quijote*. It scores the letters around the place, and it knows nothing of grammar. So it is a weak test, and the rows say when it disagrees with the sense.
 
@@ -11,6 +11,7 @@ These places read without a mark. The key gives them, or the scan settled them.
 | Place | Signs | Key gives | Reading | What settled it |
 | --- | --- | --- | --- | --- |
 | p1.12, p1.21, p1.31, p2.15 | g^6 I^2 o, and g^6 S^7 o | caber | haver | The digit on g is a clear 6 on all four, not a 1. g with 6 occurs only in these four words, and every one needs "ha": "como quiera que se pueda haver", "no se puede haver de presente ninguna ayuda", "donde mayor necesidad podrá haver", "para haver otro assiento". No cipher word of the letter needs "ca". So `key.tsv` gives g with 6 as "ha". The letter model prefers "caber" on letters alone. |
+| all 13 uses of s | s with no digit | (doubling) | desse, desse, señaladamente, dessa, necessaria, allá, della, Perpiñán, Navarra, assiento, querríamos, sucediesse, and [?allí] | s is one sign for the four doubled consonants (ss, ll, rr, ñ) and gives no letter of its own; the word supplies it. In 10 uses only one of the four makes a word. In p1.15 (dessa infantería) and p1.25 (della fuere menester, row below) ss and ll both make a word and the syntax chooses. p1.10 is the doubtful [?allí] (row below). Listed 10 Dec 2026 after the audit note of issue #1444. |
 | p1.14, p1.31 | c with no digit at a syllable end | seguridal, necesidal, polra | seguridad, necesidad, podrá | c with no digit is l elsewhere, and d at the end of a syllable in all three places. `key.tsv` says so. The table has no other sign for a d without a vowel. |
 | p1.25 | x^2 s y | de=a | della | The sign s gives ss, ll, rr or ñ. "dessa" needs a noun after it, and none follows. The letter model also prefers "della" (-1.50 against -1.82 per letter). |
 | p2.07 | q^6 S^6 s y | naba=a | Navarra | The sign s gives rr. |
