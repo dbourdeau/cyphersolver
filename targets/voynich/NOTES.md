@@ -538,7 +538,57 @@ An untuned smoke run (seed 1, defaults) was looked at before tuning.
       p_null 0 scores 11. The capped best settings keep p_null at 0.15 to 0.21.
   - Reading, as corrected. With a key of recorded size the cipher fits worse, by about 3 to 5 items of 21 on like
     seeds at the larger caps and more at 150; only the 150 cap reads "does not fit". The loss is real but
-    graded, and part of it is arithmetic. The firmer finding is the nulls. e11 (`e11_PREREG.md`, no nulls and nulls capped at 5%) is registered and was started; it had not finished when this was written and has no result.
+    graded, and part of it is arithmetic. The firmer finding is the nulls. e11 (`e11_PREREG.md`, no nulls and nulls capped at 5%) is registered.
+  - e11, N0 (no nulls at all; `results/e11_N0.json`, 226 trials, 14 Dec): **fits without filler** by the registered
+    rule. 18 of 21 at tuning seed 101; seeds 1 to 5 give 17, 16, 15, 15, 17, mean 16.0, which is exactly the
+    registered threshold (16 or more), so the reading holds by nothing to spare. Missed at seed 101: `b_len_sd`,
+    `c_hapax_types`, `k_jsd_halves`; on other seeds also `d_adj_exact`, `b_len1`, `d_adj_ld1`. So the nulls were a
+    convenience of the b7 fit, and the e9/e10 point that most rare words were filler carries no weight against
+    the cipher. What the tuner did instead: the word list grew from 227 to 1,818 entries (near the top of its range)
+    and `overlap` went to 1; by e10's size formula the table is 60,512 slots, about 5.6 times frozen C7's and
+    about 15 times the largest numbered key in the profiles (3,999). The filler is traded for a much larger key,
+    which makes the e9/e10 cost point stronger, not weaker. (The last two sentences are corrected below.)
+  - Verification of N0 (`v_e11.py`, `results/v_e11.md`, an independent re-implementation of the 21 items): every
+    count and missed list reproduces (seeds 101 and 1 to 5), and the search replays to the stored parameters.
+    Seeds 6 to 10 give 15, 16, 16, 17, 16; the ten-seed mean is 16.0 (sd 0.82), so 16.0 is the generator's level
+    and it sits on the registered threshold: the reading "fits without filler" holds by the rule with no margin
+    (one `c_zipf` flip on seeds 1, 2 or 4 would read "between"). No other seed reaches the tuning seed's 18.
+    Corrections to the reading above:
+    - Size. The table has 1,880 units and 60,160 slots, 55,162 distinct forms. Like for like (distinct forms,
+      frozen C7 has 16,310 over A and B) N0 is 3.4 times frozen C7, not 5.6, and 13.8 times a 3,999-entry key.
+      N0 writes fewer distinct forms than frozen C7 (about 5,600 against 6,768). "At the price of a larger key"
+      is not tested: no run combines p_null 0 with a size cap, and one search ending at 1,818 list words does
+      not show a smaller table cannot reach 16.
+    - What is lost. `k_jsd_halves` is 0.0023 against the manuscript's 0.0624 at every seed: with overlap 1 there
+      is one table for both languages, so the A/B difference is gone (frozen C7 reached it on 4 of 5 seeds).
+      `c_hapax_types` is missed at all 11 seeds (frozen C7 matched it at all five). Against frozen C7's mean of
+      17.6 on seeds 1 to 5, removing nulls costs about 1.6 items.
+    - "Without nulls" is exact (0 of 34,774 tokens at each seed); "without filler" is wider than tested:
+      `p_pool` rose from 0.131 to 0.238, so about one word in four is a re-emission of a recent word, and 96% of
+      hapax are homophone forms of list words. 60.5% of tokens are forms shared by two or more units, so the
+      table cannot be read back; this is inherited from C7's slot grammar.
+    - Deviations: the JSON label says "fits at that size" (same rule); `BASE = 73` is off for these parameters;
+      the registered null-share instrumented run was not done (0 for N0; owed for N5 and frozen C7).
+  - e11, N5 (nulls up to 5%; `results/e11_N5.json`, 226 trials, 14 Dec): **fits without filler** by the registered
+    rule, with margin. 19 of 21 at seed 101 (missed `b_len1`, `b_len_sd`); seeds 1 to 5 give 18, 17, 19, 17, 17,
+    mean 17.6: the same as frozen C7 (19; 17.6). Best p_null 0.040; word list 1,103; homo 40 (at its bound);
+    overlap 0.12; p_pool 0.58.
+    - Check (the verifier's `v_e11.py` run by me on these parameters, rows in `results/v_e11_N5_runs.jsonl`; not
+      a separate agent): all six stored counts and missed lists reproduce. Seeds 6 to 10 give 18, 18, 18, 18, 17;
+      ten-seed mean 17.7. `b_len1` and `b_len_sd` are missed on all 11 seeds; `j_jacc_excess` on 6, `c_zipf` on
+      5. Unlike N0 it keeps the A/B difference (`k_jsd_halves` matched on all 11) and the hapax share. Of the 16
+      older b3 held-out items it matches 12 to 14 (frozen C7: 12 to 14).
+    - Seed 1, instrumented: 1,386 of 34,774 tokens (4.0%) are not from their unit's own list (nulls); 6,753
+      types, 4,839 hapax, of which 3,536 are forms of list words. Table: 1,173 units, 46,920 slots in A, 78,453
+      distinct forms over A and B (frozen C7: 16,310, so 4.8 times). 14,885 tokens (43%) are forms that belong
+      to two or more units.
+    - Reading of e11 as a whole. The fitted cipher's 22% nulls were not needed: 4% does as well on the fit
+      items, and none at all sits on the registered bar but loses the A/B difference and the hapax share. So the
+      e10 line "the firmer finding is the nulls" is withdrawn as an objection to the cipher. Both no-filler fits
+      use a word list of 1,100 to 1,800 entries with 32 to 40 forms each and re-emit a recent word for a quarter
+      to more than half of words (p_pool 0.24 and 0.58, against 0.13); whether a smaller table would do without
+      nulls was not tested. Limits as registered: one cipher shape, one 226-trial search per variant. The
+      registered instrumented null-share figures for frozen C7 are v_e10's (59% of types, 78% of hapax nulls only).
 - Next, not done: the edge-glyph link's dependence on line position as a content-free habit;
   manuscript-length human gibberish (not runnable here).
 
@@ -1045,3 +1095,11 @@ freezes the Italian sample; run it first), `parse_ivtff.py` (IVTFF to TSV; see t
 generator samples), `NOTES_draft.md` (the synthesis agent's draft this file was edited from), `SOURCES.md`
 (the five literature sweeps with strengths and sources). `d1_linebreak.py` (the #1520 line-break check) and
 `contributor_jaeger_linebreak/` (Andreas Jäger's bridge files from #1520).
+
+## Origin dossier (15 Dec 2026)
+
+Where and when the book was made is a separate question from whether it has text. `ORIGIN_DOSSIER.md` collects
+the published evidence and ten checks made on library scans (zodiac cycles scored twice, the castle
+battlements, the Latin-letter notes, month names, dress, vessels, the Arizona radiocarbon report read in
+full); working reports are in `origin/`. Reading: Alpine belt, about 1405 to 1440, weight somewhat on the
+German-speaking side. Comparison composites that contain other libraries' images are kept out of the repository.

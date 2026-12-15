@@ -1,0 +1,22 @@
+# Lennart Torstenson to Prince George I Rákóczi (Camp before Brno, 10 July 1645) — German reading (`R0001382_00083R–00084R`)
+
+Source: Stockholm, Riksarkivet, *Skrivelser till Kristina och förmyndarregeringen för henne*, `SE/RA/1133/1133.08/~/17` (`1645`, image series `R0001382`), enclosure `Bil. N:o 26`, images `00083` right, `00084` left, and `00084` right (`Signatum im Feldlager vor Brünn den 10 Julij Ao. 1645`).
+
+Entirely bare cipher (zero interlinear or marginal glosses). Mechanical letter output is in `decryption_083R_084L.txt` (training) and `decryption_084R.txt` (pre-registered DigiCert RFC 3161 holdout: `lex = 0.8082`, `z = +23.38`, `0/200` controls, `VALIDATED`). In this cipher, German `w` is enciphered as doubled `u` (`uu`); below, word spacing is restored and `uu` is normalized to `w` (with clear-text spans from the manuscript in *italics* and minor spelling/scribal notes in brackets).
+
+## Images 83R–84L (training pages, 910 cipher groups)
+
+> *E. Excell. erinnern sich diesem nechst* guter massen was im nahmen Ihr Koniglich Majeste[t] zu Schweden *undt* auf dero allergnädigsten befehl mit *Ihr F. Dlt* vor eine bündnis aufgerichtet ist. *Solten* gahr nicht zweiffeln es werde von *Ihr Königl. Maj:t* die vonn *Ihr F. Dlt* desiderirende solenne vollnziehung lengst erfolget sein, *[wan]* nicht allerhandt wichtige verhinderungen die *I. F. Dlt* zum theil remonstriret, insonderheit aber höchstgedacht *Ihr Königl. Maj:t* angetrettene königl. regierung ins mittel gekommen, der weg auch sehr weit *undt* unsicher wehre, durch *Ihr Königl. Maj:t an I. F. Dlt gethanes eigen subscribirtes schreiben* w[e]hren [i.e. *führen/wehren*] gleichwohl dieselbe so weit gnugsamb versichert dass sie im geringsten an den erfolg nicht zu dubitiren hetten. *Undt weilen Ihr Königl. Maj:t sich bereits gegen E. Excell. dahin resolviret,* einen expressen [MS: `e[b]pressen`] zu *I. F. Dlt* abzufertigen, wurde derselbe ungezweiffelt in allem solche satisfaction mit sich bringen, daran dieselbe ein sattsahmes gnügen *undt sich* weiter zu beschweren nicht [MS: `kicht`] uhrsache haben *werden. Die* **100** [overbarred plain numeral `100̄`] tausendt reichsthaler als die auf *Ihr Königl. Maj:t* das erste jahr gefallene subsidien werden nunmehro völlig ausgezahlet. *Deßwegen Ihr F. Dlt* vor dieses mahl content zu sein *E. Excell.* gentzlich verhoffen theten, wolten von hertzen gerne alsobalden ein mehrers praestiren, *Ihr F. Dlt aber würden gnedig geruhen,* zu [cons-] zu consideriren die grossen beschwerden die *E. Excell.* bishero bey dero unterhabenden arm[ee]…
+
+## Image 84R (pre-registered untouched holdout page, 464 cipher groups)
+
+> …[arm]ee, da dieselbe anders nicht einem ruin unterworffen *werden wollen,* gehabt und noch hetten; sie seind aber erbötig deroselben sonst nach allen cräften entweder mit einer anzahl volck oder nach iedesmahliger beschaffenheit *undt* erforderender notturft mit der gantzen armee assistence zu erweisen. *Daß vornembste* so hinführo wohl zu beobachten stunde wurde darinnen beruhen, beede armeen so zu versichern das sie vom feinde nicht separiret *werden, besondern iedesmahls* auf bedörffen ungehindert zusammen kommen *undt* einander secundiren *können. E. Excell. wolten hierinnen ihres theils nicht außer acht [lassen] undt die gehorsame confidence zu I. F. Dlt setzen, Sie würden ihres orts auch ein wachsames Auge darauf haben, Daß Ihr Fürstl. Dlt sonsten erachten,* es wehre nohtwendiger gewesen Pressburg neher als Brünn zu attacquiren…
+>
+> *(clear closing on 84R)* …*E. Excell. dahin gestellet seÿn lassen, waß aber von wichtigen rationes dieselbe deßfalls gehabt worden Ihr F. Dlt von dero Herrn abgeordneten mehrers berichtet worden seÿn, undt dieselbe ferners zu consideriren gl. geruhen. Signatum im Feldlager vor Brünn den 10 Julij Ao. 1645.*
+
+### Scribal & orthographical notes
+- `P84L_L14`: `einene[b]pressen` (`107 = b` instead of `x` in *expressen*).
+- `P84L_L20`: `beschuuere[n] kicht` (`61 = k` for `n` in *nicht*).
+- `P84L_L21`: `100` carries a heavy horizontal overbar on the manuscript (`100̄`), distinguishing the plain numeral **100** (*100 tausendt reichsthaler*) from cipher code `100 = e`.
+- `P84L_L31`: `zu cons zu consideriren` — the clerk started *consideriren*, aborted after *cons*, and restarted *zu consideriren*.
+- `H21` (`084R`): `35 = q` in *attacquiren* (first attestation of `q`, added post-holdout to `key.tsv`).
