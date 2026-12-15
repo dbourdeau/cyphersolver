@@ -17,47 +17,50 @@
         "location": [
           "none"
         ],
-        "source": "No decipherment on the scan."
+        "source": "No decipherment on the scan; reading from the key recovered in issue #2213 (reading.md)."
       },
       "length": {
-        "tokens": 259,
+        "tokens": 258,
         "distinct": 29,
         "unit": "symbols",
         "measured": true,
-        "file": "cipher_027_v2.txt"
+        "file": "cipher_027_v3.txt"
       },
       "transcription": {
         "by": "llm from images",
         "source": "cipher_027.txt with ASCII sign labels (signs_027.md)",
         "image_quality": "good",
-        "notes": "Doubtful signs re-checked at full size (recheck_027.md): S24 merged into S05, S33 into S10, S31 into S32, S30 deleted; S01/S21, S18/S23, S10/S11 kept apart. 259 signs, 29 distinct in cipher_027_v2.txt."
+        "notes": "Doubtful signs re-checked at full size (recheck_027.md): S24 merged into S05, S33 into S10, S31 into S32, S30 deleted; S01/S21, S18/S23, S10/S11 kept apart. 259 signs, 29 distinct in cipher_027_v2.txt. 14 Dec 2026: four signs corrected on the scan by a blind human check (cipher_027_v3.txt): run 2 S21 -> S01 (weders), run 3 one S16 removed (voor), run 6 S21 -> S01 and S12 -> S02 (deur)."
       }
     }
   ],
   "system": {
     "types": [
-      "unknown"
+      "monoalphabetic",
+      "nomenclator"
     ],
-    "summary": "Greek-like and invented signs in runs inside clear Dutch; word signs shared with the 028 key (staten, soldaat).",
+    "summary": "Monoalphabetic substitution: 20 letter signs, 7 nulls (mostly at word ends) and two word signs shared with the 028 key (S28 staten, S32 soldaat); Greek-like and invented signs in runs inside clear Dutch.",
     "symbol_kind": "symbols",
-    "distinct_symbols": "unknown",
+    "distinct_symbols": 29,
     "diacritics": {
       "used": "unknown"
     },
     "homophones": {
-      "used": "unknown"
+      "used": false
     },
     "nomenclator": {
       "present": true,
-      "entries": "unknown",
+      "entries": 2,
       "kinds": [
         "common words"
       ],
-      "unread_groups": "unknown"
+      "unread_groups": 0
     },
-    "nulls": "unknown",
+    "nulls": {
+      "present": true
+    },
     "key_order": "unknown",
-    "word_division": "unknown",
+    "word_division": "partial",
     "doubled_letters": "unknown",
     "sibling_key": "unknown",
     "notes": "The folder holds about 26 keys (inventory.md)."
@@ -72,18 +75,19 @@
     "inputs": [
       "images"
     ],
-    "attack": "unknown",
+    "attack": "ciphertext-only",
     "human_role": "Asked to take KHA lead K2 from the sweep.",
     "tools": [
       "Koninklijke Verzamelingen image API",
       "python"
     ],
     "models": [
-      "claude-opus-5-5"
+      "claude-opus-5-5",
+      "Google Gemini (contributor)"
     ],
-    "sessions": 2,
+    "sessions": 3,
     "first_date": "2026-10-24",
-    "last_date": "2026-12-07"
+    "last_date": "2026-12-13"
   },
   "solution": [
     {
@@ -195,16 +199,38 @@
       "kind": "literature search",
       "what": "Write-up check: catalogue 2713 (Tresoar 323 inv. 5592.52, Willem Lodewijk's cipher list of c. 1593, not digitised) recorded as a possible source of the key.",
       "result": "failed"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "solver",
+      "technique": [
+        "key-structure hypothesis",
+        "language-model scoring"
+      ],
+      "what": "William L. L. Williams V with Google Gemini (issue #2213): seven high-frequency signs (S04 S08 S11 S17 S25 S26 S27, 37 tokens, 14.3%) taken as nulls; the remaining 20 letter signs fitted as a one-for-one substitution against period Dutch; all nine runs read and join the clear text on both sides. Earlier anneals had treated the nulls as letters.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "what": "replay.py applies key.json to cipher_027_v2.txt unchanged: 259 of 259 signs valued, decryption.txt; 44 of 47 cipher words read as they decode, three need a transcription change to be checked on the scan.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "verification",
+      "what": "Blind human check on scan 027 (one reader, specimens A/B from the same page, three controls all as expected; key written first, williams_blindcheck_20261214/): run 2 sign = S01 (weders), run 3 two S16 (voor), run 6 S01 S02 (deur, replacing the conjecture aver). cipher_027_v3.txt carries the four corrections; replay.py on it: 258 signs, all 47 cipher words read as the key gives them (1.0, from 0.936). By William L. L. Williams V (with Claude).",
+      "result": "worked"
     }
   ],
   "outcome": {
-    "method": "not solved",
-    "method_basis": "No key in the folder fits and ciphertext-only solves against Dutch, French and German do not read; 259 signs with suspected word signs.",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Key recovered from the ciphertext alone (issue #2213): nulls identified, then a one-for-one substitution fitted; the reading joins the clear text of the letter at every run.",
     "contribution": [
-      "transcription"
+      "none"
     ],
-    "class": "not read",
-    "fraction_read": 0,
+    "class": "read in part",
+    "fraction_read": 1.0,
     "grades": {
       "H": "unknown",
       "C": "unknown",
@@ -212,14 +238,63 @@
       "I": "unknown"
     },
     "verification": [
-      "unknown"
+      "key confirms"
     ],
-    "notes": "Attempted, open: the letter of 5 April 1594 (scan 027) is transcribed by sign labels (259 signs, 29 distinct); no key in KHA A23-311 fits and ciphertext-only solves do not read. The folder's other keys are inventoried and the numeric ones transcribed.",
+    "notes": "Key contributed by William L. L. Williams V with Google Gemini (issue #2213, 13 Dec 2026) and replayed on the project's transcription unchanged. Not yet checked against the scan.",
     "gaps": [
       {
-        "item": "scan 027 cipher runs",
+        "item": "three words (run 2 weaers, run 3 uooor, run 6 abur)",
+        "blocker": "workable",
+        "detail": "Each reads only with a transcription change (S21->S01; one S16 fewer; for run 6, aver is a two-letter conjecture, S12 b to v and S10 u to e); to be checked on the full-size scan."
+      },
+      {
+        "item": "recipient and context",
         "blocker": "no-key-material",
-        "detail": "No key in A23-311 fits; the key or a clear copy may be in KHA A22-278 or A22-51/191/195 (not scanned) or Tresoar 323 inv. 5592.52 (catalogue 2713, not digitised)."
+        "detail": "The recipient is unnamed; the clear copy or key may be in KHA A22-278 or Tresoar 323 inv. 5592.52 (not digitised)."
+      }
+    ],
+    "key": "recovered",
+    "first_break": true,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "reading.md: 47 cipher words, 47 read as they decode (replay: 46 exact, 1 marked) after the 14 Dec 2026 round (PR #2378): weders, voor and deur settled by a one-reader A/B sign check on scan 027; before it 44 read, the three counted as holes. A 47-word text: statistical validation of the one-for-one key is not part of this figure.",
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "williamsv",
+        "role": "solution",
+        "date": "2026-12-13",
+        "note": "issue #2213: key and reading, with Google Gemini; replay checked with Claude",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2213"
+      }
+    ],
+    "key_file": "key.json",
+    "texts": [
+      {
+        "doc": "A23-311 scan 027",
+        "label": "Willem Lodewijk to an officer, Leeuwarden, 5 April 1594",
+        "transcription": [
+          "cipher_027_v3.txt"
+        ],
+        "decryption": [
+          "decryption.txt"
+        ],
+        "reading": "reading.md",
+        "translation": "reading.md",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #2378 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-15",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Dutch letter of 5 April 1594 reads as sentences with no holes (47 of 47 words, replay reproduces: 46 exact, 1 marked); the three doubtful words were settled by a one-reader A/B sign check on scan 027 (PR 2378); scan not re-opened by this review. A for the reading; the blind check is one lay reader. Replaces the grade B review of PR #2214 (14 Dec 2026), which was written for 44 of 47."
+        },
+        "language": "nl",
+        "summary": "The recipient must hold out until the end of June: the wet weather keeps the field unusable and the States' troops will not be ready before May; the reinforcement of soldiers he asks for is put off until he answers better. Run-up to the siege of Groningen, 1594.",
+        "read_share": 1.0,
+        "cipher_words": 47,
+        "holes": 0,
+        "state": "read in part"
       }
     ]
   }

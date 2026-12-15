@@ -1,0 +1,81 @@
+# Blind decode of Rigsarkivet TKIA SHLK A IV 89, unit 274999
+# Decoded strictly from review-agy/blind-transcription.txt using ONLY key image 48691625
+# (Row 1, indices 62/63/64: A=37..I=29, K=14..Z=28; >247 = quiescentes/nulls)
+# Produced before opening any of Astra's files.
+
+=== LITERAL BLIND DECODE: RECTO (52788770) ===
+R01: [margin: 64/67,] FLGNDIGSTERHERICH
+R02: [[240:Brabandt]/NULL(248)/[220:Speir]][NULL(270)/[240:Brabandt]/NULL(290)][NULL(430)/NULL(730)]HABVIER[NULL:260][[220:Speir]/NULL(280)/NULL(290)][S/T]
+R03: BRIEF[F/A]NEVERMAIS
+R04: TGSRIBEN[NULL:260][232:Spanien][[180:Engellendische Flotte]/[190:StralSundt]/NULL(280)/NULL(290)][NULL(767)/NULL(764)]
+R05: [182:OstIndianische Flotte]ABER[L/O]V[R/G]EI[K/N]EA
+R06: [Y/V]DWZRTBE[K/N]ZMENVZ
+R07: [blot]NHAMBVRGIS[T/W/Z]NVR
+R08: DREIAFVSE[N/K/<12>]TANH
+R09: E[R/Z]KZMEN[C/<39>/H]I[N/K]ADMI
+R10: RALBITEICH[H/<38>][O/Z]L
+R11: TXAVSNO[R/V/Y]ZEGE.
+R12: N,MHERV[Y/N/V]D[L/O/P]R[O/Z]VIA
+R13: NTWIEAVCHCONES
+R14: T[F/A]BLESVNDFEV
+R15: RWERVE[W/Z/X][W/T/Z]O[C/<38>/H][Z/O]GST
+R16: [N/K]OTIG[C/<38>/E][E/C/<38>][X/Z/Q/R][T/W][A/D/C/N]SVM
+R17: EZVREIA[R/V]3?[T/E]I[Z/O]N
+R18: DERVESTVNGDER
+R19: DI[S/W]BRINGTIS[[223:Trier]/T]
+R20: WEITER[[129:der in Schweden]/I][Y/V]FZR[X/B/M]I[Z/V/Q][R/X/2?]
+R21: S[O/K]NS[W/T]G[E/C][NULL(310)/H/<38>][E/C/<38>]TA[W/L]H
+R22: IECO[Y/V]FVSDAHER
+
+=== LITERAL BLIND DECODE: VERSO (52788771) ===
+V01: KEIVONALFELDLT
+V02: WILG[blot]ENER[A/F][L/W/O]ST
+V03: I[N/K]EORDERMVSE
+V04: M[T/[223:Trier]]KOXENLASENI
+V05: CHVORWANGEVZNH
+V06: ERTZE[171:Beyer]EM[T/[223:Trier]].HANDT
+V07: BRIF[N/<13>]ECED.EROI
+V08: NTEN[del][T/[223:Trier]]IONMICH
+V09: ZVGVBRNIR[N/K][blot]BE
+V10: [del][R/[221:Heidelberg]]GSTERKETSICH
+V11: SEHRBEFHELEMI
+V12: CGDE[R/X][G/A][T/Z/E]NER[A/F][L/W]M
+V13: AI[O/Z][blot]R [plaintext: guter assistentz biß dahero ge-]
+V14: [plaintext: than,] [E/T][Z/V]S[P/I]EEACO[M/X]ME
+V15: [N/[173:Plooß]][D/<38>][O/K]DIVOS[M/X][A/F]ITA
+V16: [E/<83>/<93>]SS[Z/O]LDADOEINTE
+V17: [N/<12>]DEB[blot]<1>INGERD.IS
+V18: ES [plaintext: recommendyre ich, Euer Maj: Besten/Schutz? [blot]]
+V19: E[M/X]TRESTDIVOT
+V20: Z[C/<39>]RIADOFI[K/N]ALA
+V21: MORTE [plaintext: 14/24 Februar Liander] [later archival hand right: grev Pentz.]
+
+=== BLIND WORKING NOTES (BEFORE READING ASTRA) ===
+1. Key validation: Row 1 of key 48691625 (marked by marginal index 64 at top-left of recto)
+   immediately yields coherent 17th-century German across almost the entire recto and verso,
+   shifting to Romance (Italian/Spanish) phrases in V14-V17 and V19-V21 ("acommendo di vos
+   Maita", "es soldado e intende...", "... divoto criado fin a la morte").
+2. Systematic visual/scribal puzzle observed blind: the digit pair visually reading 28 (=Z)
+   recurs repeatedly in positions that phonologically require O (=18): e.g. R06 ADWZRT,
+   BEKZMEN, VZ[N]; R09 ERKZMEN; V05 VZN HERTZE; V16 SSZLDADO; V20 DIVOTZ. Yet 28 also
+   appears as genuine Z in V06 HERTZE and V09 ZV. Need to re-check 18 vs 28 stroke shapes
+   closely in the manuscript (whether Pentz wrote curved 1s in 18 or genuinely confused 18/28).
+3. Three-digit groups: R02 has 3 consecutive 3-digit groups at start and 2 near end; R04 has 4
+   at end; R05 starts with 182. On key 48691625, >247 are explicitly quiescentes (nulls),
+   which covers 260, 270, 430/730, 767/764, and possibly 248/280/290; however 232 (Spanien)
+   and 182 (OstIndianische Flotte) are <=247 on 48691625 and do not make contextual sense as
+   Spain / East India Fleet between "gsriben" and "aber".
+4. Difficult/garbled spots in blind decode requiring close scrutiny against Astra:
+   - R01 start: FLGNDIGSTER (expect Allergndigster? 32 15 = FL, not AL)
+   - R05: ABER [L/O]V[R/G]EI[K/N]E (expect "aber noch keine" or "aber nur keine"?)
+   - R08: DREI AFVSENT AN H- (clearly "drei tausent", yet R08 pos 5-6 look like 37 32 = AF!)
+   - R10-R12: BITE ICH [H]OLT XAVSNO[R/V/Y]ZEGE.N, MHER VND PROVIANT
+   - R15-R17: RWERVE[...] ... NOTIG ... SVME ZV REIA[R/V]3?[T/E]I[Z/O]N
+   - R20: WEITER [129/I][Y/V]FZR[X/B/M]I[Z/V/Q][R/X/2?] ("weiter informirt"?)
+   - V04: M[T]KOXEN LASEN ("mit komen lasen" — 26 = X where M = 16 expected!)
+   - V06: ERTZE[171]EM[T]. HANDT ("Hertzen ... Handt")
+   - V07: BRIF[N]ECED. ERO ("Brifen ... dero")
+   - V10: [del][R]G STERKET SICH (missing start of "Der Feind" or place/commander name?)
+   - V14-V17: Romance transition after "gethan," and V17 "DEB[blot]<1>INGERD."
+   - V19: E[M/X]TREST DIVOT[O]
+   - V21: plaintext date "14/24 Februar" (dual Julian/Gregorian style!) + signature "Liander"

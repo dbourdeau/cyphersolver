@@ -1,0 +1,268 @@
+{
+ "prereg_sha256": "bdfecb231197d3ba71a7c9a0abe0fcdf11809801f5e1fe20a36335a315b96db4",
+ "pairs": [
+  {
+   "herbal": "f1v",
+   "pharma": "f102r1",
+   "cell": [
+    3,
+    2
+   ],
+   "uncertain": false,
+   "primary": null,
+   "secondary": null,
+   "row": [
+    "ddardsh"
+   ]
+  },
+  {
+   "herbal": "f18v",
+   "pharma": "f102r2",
+   "cell": [
+    3,
+    1
+   ],
+   "uncertain": true,
+   "primary": null,
+   "secondary": [
+    "loeekadag"
+   ],
+   "row": [
+    "loeekadag"
+   ]
+  },
+  {
+   "herbal": "f19r",
+   "pharma": "f102v1",
+   "cell": [
+    2,
+    2
+   ],
+   "uncertain": true,
+   "primary": [
+    "loralody"
+   ],
+   "secondary": [
+    "ypcholdy"
+   ],
+   "row": [
+    "ypcholdy",
+    "loralody",
+    "opchdard"
+   ]
+  },
+  {
+   "herbal": "f23r",
+   "pharma": "f102r2",
+   "cell": [
+    3,
+    1
+   ],
+   "uncertain": false,
+   "primary": null,
+   "secondary": [
+    "loeekadag"
+   ],
+   "row": [
+    "loeekadag"
+   ]
+  },
+  {
+   "herbal": "f32v",
+   "pharma": "f102r2",
+   "cell": [
+    1,
+    2
+   ],
+   "uncertain": true,
+   "primary": null,
+   "secondary": null,
+   "row": [
+    "kodaiig"
+   ]
+  },
+  {
+   "herbal": "f37v",
+   "pharma": "f102r1",
+   "cell": [
+    3,
+    1
+   ],
+   "uncertain": true,
+   "primary": null,
+   "secondary": [
+    "ddardsh"
+   ],
+   "row": [
+    "ddardsh"
+   ]
+  },
+  {
+   "herbal": "f47v",
+   "pharma": "f102r2",
+   "cell": [
+    1,
+    1
+   ],
+   "uncertain": false,
+   "primary": null,
+   "secondary": [
+    "kodaiig"
+   ],
+   "row": [
+    "kodaiig"
+   ]
+  },
+  {
+   "herbal": "f48r",
+   "pharma": "f89v2",
+   "cell": [
+    3,
+    4
+   ],
+   "uncertain": true,
+   "primary": [
+    "daseky"
+   ],
+   "secondary": [],
+   "row": [
+    "opaloiiry",
+    "otaram",
+    "chtchy",
+    "daseky"
+   ]
+  },
+  {
+   "herbal": "f48v",
+   "pharma": "f89v",
+   "cell": [
+    1,
+    4
+   ],
+   "uncertain": true,
+   "primary": null,
+   "secondary": null,
+   "row": null
+  },
+  {
+   "herbal": "f90v2",
+   "pharma": "f100r",
+   "cell": [
+    1,
+    3
+   ],
+   "uncertain": true,
+   "primary": [
+    "otear"
+   ],
+   "secondary": [
+    "otear"
+   ],
+   "row": [
+    "chosaroshol",
+    "sochorcfhy",
+    "otear",
+    "chofary",
+    "sar",
+    "char",
+    "daiindy",
+    "oraro",
+    "chalsain",
+    "soity",
+    "sosam",
+    "dakocth",
+    "sofam"
+   ]
+  },
+  {
+   "herbal": "f90v1",
+   "pharma": "f100r",
+   "cell": [
+    1,
+    3
+   ],
+   "uncertain": true,
+   "primary": [
+    "otear"
+   ],
+   "secondary": [
+    "otear"
+   ],
+   "row": [
+    "chosaroshol",
+    "sochorcfhy",
+    "otear",
+    "chofary",
+    "sar",
+    "char",
+    "daiindy",
+    "oraro",
+    "chalsain",
+    "soity",
+    "sosam",
+    "dakocth",
+    "sofam"
+   ]
+  },
+  {
+   "herbal": "f96v",
+   "pharma": "f99r",
+   "cell": [
+    4,
+    1
+   ],
+   "uncertain": true,
+   "primary": [
+    "tolsasy"
+   ],
+   "secondary": [
+    "yteoldy"
+   ],
+   "row": [
+    "yteoldy",
+    "tolsasy"
+   ]
+  }
+ ],
+ "rules": {
+  "primary": {
+   "mapped": 5,
+   "exact": {
+    "hits": 0,
+    "expected": 0.0,
+    "p": 1.0
+   },
+   "ld1": {
+    "hits": 0,
+    "expected": 0.17,
+    "p": 1.0
+   }
+  },
+  "secondary": {
+   "mapped": 8,
+   "exact": {
+    "hits": 0,
+    "expected": 0.0,
+    "p": 1.0
+   },
+   "ld1": {
+    "hits": 0,
+    "expected": 0.245,
+    "p": 1.0
+   }
+  },
+  "row": {
+   "mapped": 11,
+   "exact": {
+    "hits": 0,
+    "expected": 0.532,
+    "p": 1.0
+   },
+   "ld1": {
+    "hits": 2,
+    "expected": 2.221,
+    "p": 0.95378
+   }
+  }
+ }
+}
