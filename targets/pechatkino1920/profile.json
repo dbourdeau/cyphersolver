@@ -163,7 +163,15 @@
         "cipher_words": 8,
         "holes": 4,
         "read_share": 0.5,
-        "note": "Estimated word boundaries. Every supplied or damaged word counts as a hole."
+        "note": "Estimated word boundaries. Every supplied or damaged word counts as a hole.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2330 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-15",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Very short (8 estimated words). Read ru.txt and en.txt as a sentence: 'The radio station has moved off in order to proceed to Korosten. Chief of radio [...]'. Four strict words (рация, для, следования, начрадио); the verb ending, preposition, destination and signature are bracketed. The width-9 table is inferred; validator too short. Scans not re-read; replay.py reproduced 4/8."
+        }
       }
     ],
     "fraction_read": 0.5,
