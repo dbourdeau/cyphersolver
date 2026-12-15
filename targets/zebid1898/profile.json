@@ -177,7 +177,7 @@
         "plaintext matching",
         "key matching"
       ],
-      "what": "Six cells re-read on the Koç scan (HPBK 688): L02 p16, L05 p16 and L13 p09 24 -> 26; L06 p04 and L14 p06 44 -> 26; L05 p20 44 -> 22 (transcription_fixes_image_only.tsv). Proposed by Google Gemini; checked blind by one human reader (williams_blindcheck_20261214/): each boxed cell was shown beside two cells of the same page that the transcription gives as different values (26 vs 24, 26 vs 44, 22 vs 44), and all six matched the 26 or 22 example; the 26 and 22 controls were correct. With the fixes, 51 = ث (L06 تشبثاتده, L11 كثرتن) fits both places and agrees with the clear copy BOA Y.MTV 185/13; 15 stays open. L05/L13 بيله, L05-L06 بيلرك and L06 تشبثاتده now read; L14 [تدابير] stays a hole (the cipher has تدبير, the clear copy تدابير). 85/92 -> 89/92.",
+      "what": "Six cells re-read on the Koç scan (HPBK 688): L02 p16, L05 p16 and L13 p09 24 -> 26; L06 p04 and L14 p06 44 -> 26; L05 p20 44 -> 22 (transcription_fixes_image_only.tsv). Proposed by Google Gemini; checked blind by one human reader (williams_blindcheck_20261214/): each boxed cell was shown beside two cells of the same page that the transcription gives as different values (26 vs 24, 26 vs 44, 22 vs 44), and all six matched the 26 or 22 example; the 26 and 22 controls were correct, but the third control (L13 p20, 44 in the transcription) was answered \"Neither\" (the reader saw the reference as a CE shape, A as a YE shape, B as an EC shape): the 44 class is a doubt and nothing was changed on it. Three of the six fixes are 44 -> 26 or 22, so for those three the check is weaker than 6 of 6 suggests; the replacement cells are the two examples chosen by one lay reader, with no outside timestamp for the key. With the fixes, 51 = ث (L06 تشبثاتده, L11 كثرتن) fits both places and agrees with the clear copy BOA Y.MTV 185/13; 15 stays open. L05/L13 بيله, L05-L06 بيلرك and L06 تشبثاتده now read; L14 [تدابير] stays a hole (the cipher has تدبير, the clear copy تدابير). 85/92 -> 89/92.",
       "result": "worked"
     }
   ],
@@ -196,7 +196,7 @@
       "key recovered"
     ],
     "fraction_read_method": "measured",
-    "fraction_read_source": "Counted on reading.md by cipher words inside the brackets (14 Dec 2026, after six cells re-read on the scan): 92 words, 3 holes ([چونبج] L02, كچه[?15:م]ا L13, [تدابير] L14): 89/92 = 0.9674. 20 replayed words rest on the polyphonic pairs attested on HPBK 687.",
+    "fraction_read_source": "Counted on reading.md by cipher words inside the brackets (14 Dec 2026, after six cells re-read on the scan): 92 words, 3 holes ([چونبج] L02, كچه[?15:م]ا L13, [تدابير] L14): 89/92 = 0.9674. 20 replayed words rest on the polyphonic pairs attested on HPBK 687. The state stays read in part: the figure crosses 95% on three holes and an open code (15), and the six cells rest on one lay reader's A/B choice with one failed control.",
     "fraction_read_unit": "words",
     "fraction_read": 0.9674,
     "verification": [
@@ -256,7 +256,7 @@
           "grade": "B",
           "by": "maintainer review, round 36 (AI agent, for the maintainers); not a person",
           "date": "2026-12-10",
-          "note": "Re-read against the clear copy BOA Y.MTV 185/13 as transcribed by gokalpselamet (PR #1773; the BOA image was not seen here). 51 of the 67 enciphered words of 3+ letters occur in it word for word; the rest are its rewordings. The two سيله (L05, L13) were read as بيله without a mark; they are now marked [س>ب]يله and counted as holes. Holes: [خونسج] (L02), [س>ب]يله twice (L05, L13), 51 twice (L06, L11), 15 (L13), تدا[ب]ير (L14): 85 of 92 cipher words (0.924), read in part. Abdullah Pasha's reply from Zebid reads as continuous Ottoman.",
+          "note": "Re-read against the clear copy BOA Y.MTV 185/13 as transcribed by gokalpselamet (PR #1773; the BOA image was not seen here). 51 of the 67 enciphered words of 3+ letters occur in it word for word; the rest are its rewordings. The two سيله (L05, L13) were read as بيله without a mark; they are now marked [س>ب]يله and counted as holes. Holes: [خونسج] (L02), [س>ب]يله twice (L05, L13), 51 twice (L06, L11), 15 (L13), تدا[ب]ير (L14): 85 of 92 cipher words (0.924), read in part. Abdullah Pasha's reply from Zebid reads as continuous Ottoman. This note is for the count of 10 Dec 2026 (85 of 92); after the six cells re-read on 14 Dec 2026 (PR #2425) the count is 89 of 92 (0.967) and the changed words (بيله, تشبثاتده, كثرتن) were not re-read by this reviewer.",
           "reader_kind": "model",
           "independent": true
         }
