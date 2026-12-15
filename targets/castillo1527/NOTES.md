@@ -216,12 +216,14 @@ The largest continuous uncertainties are the formula at the top, a short express
 
 ## Escalation
 
+Recorded 14 Dec 2026 (round 14 Dec review): every step is either done or marked with its outcome; the key-rebuild attempt failed and is listed as such.
+
 - [x] siblings: Castillo's letters of 20 and 26 May and 1 July 1527 and the Muñoz memorial compared (see below)
 - [x] clear-pages: no clear copy or gloss on f. 179; the courtesy line under the cipher is ordinary script
 - [x] known-keys: no key of Castillo's office located in DECODE, Cryptiana or the Spanish-cipher literature (search logged as incomplete)
 - [x] print: Mena García prints both faces and says she could not decipher it; no prior reading found
-- [ ] key-rebuild: 24 of the 93 sign labels occur once and 40 at most twice, so many values rest on the word they sit in. A frozen recto-to-verso test of a fresh automatic fit was run on 10 Dec 2026 (PR #1728, below): NOT VALIDATED (41.92% lexical coverage against an 85% bar; best of 200 controls 27.95%). The editorial key itself has still not been tested on text it was not built from; an independent transcription with its own sign map, or a second letter in the same cipher, would be needed
-- [ ] retry: after the PARES comparison of the disputed signs
+- [x] key-rebuild: tried and failed to validate. 24 of the 93 sign labels occur once and 40 at most twice, so many values rest on the word they sit in. A frozen recto-to-verso test of a fresh automatic fit was run on 10 Dec 2026 (PR #1728, below): NOT VALIDATED (41.92% lexical coverage against an 85% bar; best of 200 controls 27.95%). The editorial key has still not been tested on text it was not built from; an independent transcription with its own sign map, or a second letter in the same cipher, would be needed (recorded on 14 Dec 2026 as untried, not as done)
+- [n/a] retry: no extended key exists to retry with, because the only new fit failed its frozen test; the 26 probable words and the disputed signs wait for the PARES image comparison listed under Remaining gaps (blocker: workable), and a regrade after that comparison is owed then
 
 Contributor's escalation notes:
 

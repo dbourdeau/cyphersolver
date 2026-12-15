@@ -606,20 +606,20 @@ project's. Andrew Beling's transcription of the sheet and WAINUT's block reversa
   this folder; no other letter has 780.400), the key sheet has no b-bearing value that is one digit away, and no print
   quotes the sentence, so only a clear copy (the Historical Society of Pennsylvania copybook below) can settle the groups.
   (1457 for "more", 112.10, is no longer a gap: read from Morris's usage, 11 Dec 2026, see "1457 read as more in No. 18".)
-- Other words read from context where Morris's group does not give the word (counted as holes) - blocker: open-codes;
+- Other words read from context where Morris's group does not give the word (counted as holes) - blocker: no-key-material;
   1569 for United States (the one remaining gap in No. 26; the December clerk glosses a parallel occurrence and
   [Morris’s clear letter to Erving the day before](beling/letters/1815-01-27_No26/january_checks.md#a-clear-parallel-one-day-earlier)
   identifies Onís as Spain’s minister to the United States), 209.13 and 572.1101 (No. 19), and the inferred words of the
   PR #200 letters and frame 0039. The key sheet is complete for these numbers: they are slips or private usages of the
-  writer, and each needs another occurrence or a clear copy to settle. Still workable in principle; not worked further.
-- No. 27 (24 March 1815): 1466 after “arrangement of” (key *mut*, no gloss in copy C) and 1407[555]^ (C writes “cypher unintelligible”) - blocker: open-codes; the groups are clear in all copies and no key value or one-digit neighbour gives sense. See the [manuscript comparison](beling/letters/1815-03-24/third_copy.md) (further tests: issue #1855).
+  writer, and each needs another occurrence or a clear copy to settle, and the sheet has no other value to try; the one route left is a clear copy (the Historical Society of Pennsylvania copybook below). Reclassified from open-codes on 14 Dec 2026: nothing in the key remains to be worked.
+- No. 27 (24 March 1815): 1466 after “arrangement of” (key *mut*, no gloss in copy C) and 1407[555]^ (C writes “cypher unintelligible”) - blocker: no-key-material; the groups are clear in all copies and no key value or one-digit neighbour gives sense. See the [manuscript comparison](beling/letters/1815-03-24/third_copy.md) (further tests: issue #1855).
 - No. 27: the first word after “while”, provisionally “those”, overinked in C and not settled by A/B - blocker: illegible.
-- No. 27: “lose [no] time” has no group in A, B or C (the word is confirmed by Erving's own copy but Morris coded nothing for it), and the coded number 1520 gives “seventeen” where C's clear heading gives No. 27 - blocker: open-codes; both are slips of the encoder and stay holes.
+- No. 27: “lose [no] time” has no group in A, B or C (the word is confirmed by Erving's own copy but Morris coded nothing for it), and the coded number 1520 gives “seventeen” where C's clear heading gives No. 27 - blocker: no-key-material; both are slips of the encoder and stay holes.
 - Anthony Morris Family Papers, Historical Society of Pennsylvania, Collection 2018-A - blocker: needs-physical-access;
   HSP's catalogue lists a copybook of letters, 1813-1816, to Monroe and with Erving, and Woolfley cites the collection
   for nearly every dispatch. It may hold clear copies, which would test the readings of Nos. 18, 19 and 28 line by
   line. Not seen, and whether the letters are in clear is unknown.
-- Claiborne's letter of 24 Oct 1805 (`claiborne/`): troops written 1077 603 three times - blocker: open-codes; 1077 is
+- Claiborne's letter of 24 Oct 1805 (`claiborne/`): troops written 1077 603 three times - blocker: no-key-material; 1077 is
   tra on both halves of the code sheet, which has no tro: a substitution by Claiborne's clerk, which no key entry settles.
 - Claiborne's letter of 24 Oct 1805: "arrival" (980 1?0 35) and "leather" (1?37), image 0224 - blocker: illegible; in
   both the digit is a blot under Wagner's gloss (179 riv and 1087 lea would fit).
@@ -820,7 +820,7 @@ and is not the key of this target.
 
 ### Open for this part
 
-Blocked from outside: 1077 for tro- (open-codes), "arrival" and "leather" (illegible); both are under Remaining gaps.
+Blocked from outside: 1077 for tro- (no-key-material), "arrival" and "leather" (illegible); both are under Remaining gaps.
 Workable, listed under Checks not made: the two letters at the Library of Congress, the editors' notes and printed texts
 in a browser, the sheet image at 577, the rest of T260 rolls 7-8. Until those are done this part stays in progress.
 
