@@ -1,0 +1,94 @@
+{
+ "name": "5511v",
+ "method": "visual",
+ "item": 3291,
+ "pages": "18",
+ "source_pdf_sha256": "684385bca1986375ae410e224a0941f40e6bd6dc04474fa5c270ebc6afb491a5",
+ "signs": 216,
+ "train": 130,
+ "reserve": 86,
+ "choice_models": [
+  [
+   "CEED",
+   false
+  ],
+  [
+   "COEN",
+   true
+  ]
+ ],
+ "known_train_reserve": {
+  "QJSV": [
+   -4.142049268912571,
+   -4.252806926882545
+  ],
+  "BZBK": [
+   -4.38921903342799,
+   -4.366696567036385
+  ],
+  "UTLH": [
+   -4.253441703946425,
+   -4.217824243528899
+  ],
+  "ZFLH": [
+   -4.122091411795634,
+   -4.272070721831432
+  ],
+  "JKGM": [
+   -4.220388780068653,
+   -4.082408152347387
+  ],
+  "CEED": [
+   -2.8782138689135026,
+   -2.7052717510350917
+  ],
+  "RBHD": [
+   -3.9521263342566115,
+   -4.169554727022038
+  ]
+ },
+ "native_heads": "COEN",
+ "native_zero": true,
+ "runner_margin_nats": 27.354356572031975,
+ "target": {
+  "observed": [
+   -2.7052717510350917,
+   -2.171589275778726
+  ],
+  "exceedances": [
+   0,
+   0
+  ],
+  "choice_adjusted_ge": 0,
+  "null_max": -3.2469583127734274,
+  "null_mean": -3.5920993000220176,
+  "shuffles": 199
+ },
+ "plant": {
+  "heads": "XPDC",
+  "zero": false,
+  "margin": 97.60327392816549,
+  "correct": 86,
+  "legible": 86,
+  "null": {
+   "observed": [
+    -1.9670516510688982
+   ],
+   "exceedances": [
+    0
+   ],
+   "choice_adjusted_ge": 0,
+   "null_max": -3.156036105786645,
+   "null_mean": -3.6201310254911183,
+   "shuffles": 199
+  }
+ },
+ "literal_by_model": {
+  "CEED-": [
+   "dyriw?hsepequeneiagryckltoreideiteqsprogresi?taitupinqloaqfyniddoquenperiedalcompetentuparqintegrahqgenciqgeneraldefomenteudaqueluitadosuplicoleumpleqrigkalprocedimyulterespesjoestqdeinayqritocolimaqueustudcenosebiun"
+  ],
+  "COEN+": [
+   "dirigirsepequenosagricultoresdeideasprogresi?tasdepinaloaafinindyquenpersonalcompetenteparaintegraragenciageneraldefomentoenaquelestadosuplicoleemplearigualprocedimieltorespectoestadosnayaritycolimaqueustedconocebien"
+  ]
+ }
+}

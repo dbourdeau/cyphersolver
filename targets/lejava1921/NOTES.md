@@ -71,6 +71,16 @@ recovered. The old 1.0 counted letters. `v10_relabel.py` gives 0.864 (3 holes of
 only the bracketed words, because the slipped words are not marked in the reading; no declaration changes that. Taking
 the nine slipped words as read, 18 of 21 (85.7%) is still under the bar.
 
+## Transcription check (issue 2220, 14 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all internal) compared the 167 letters of the lower
+telegram on NARA M316 roll 41 frame 0787 with `m0405.txt`. They agree after two letters read E: the 3rd letter of UCEIS
+and the 5th of ANSKE, which `m0405.txt` already carries as E. The published 11-column order reproduces `decryption.txt`
+letter for letter, and ten typed cells under the nine slipped words agree with the transcription (checked again from
+`m0405.txt` here). Frame 0787 was opened here too: the typed copy shows E in both places (squared E's). This is a check of
+the transcription only; no key value, slipped word or name changes, and the read share stays 9 of 21 words. It is not a
+reading review: the Russian was not read independently.
+
 ## Remaining gaps
 
 - the nine words whose decrypted letters differ from the reading (Fedorovskii, odnovremenno, rasporiazhenie, Litvinovu, uplatu, otdela, kontrvaliuta, pyatdesyat, tysyach) and the three omitted prepositions - blocker: too-short; one 167-letter telegram in a key recovered here, no second copy to check the slipped letters against, and the omitted words are not in the cipher

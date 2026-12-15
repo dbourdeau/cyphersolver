@@ -1,0 +1,108 @@
+{
+ "name": "5767",
+ "method": "visual",
+ "item": 506,
+ "pages": "30-31",
+ "source_pdf_sha256": "8ef8e9c5fdde9293a59923a1d59c6064577c2de68e233118e7bfc29437a28d5f",
+ "signs": 241,
+ "train": 155,
+ "reserve": 86,
+ "choice_models": [
+  [
+   "CEED",
+   false
+  ],
+  [
+   "OHQT",
+   true
+  ]
+ ],
+ "known_train_reserve": {
+  "QJSV": [
+   -4.134259568914951,
+   -4.177381061526563
+  ],
+  "BZBK": [
+   -4.311084435832116,
+   -4.2659021560535875
+  ],
+  "UTLH": [
+   -4.192382508516312,
+   -4.186588718967382
+  ],
+  "ZFLH": [
+   -4.281631555095796,
+   -4.1830073674750885
+  ],
+  "JKGM": [
+   -4.347622637249469,
+   -4.1271063399415215
+  ],
+  "CEED": [
+   -4.095076508714967,
+   -4.182075006140164
+  ],
+  "RBHD": [
+   -4.1572470007795355,
+   -4.0371284323615235
+  ]
+ },
+ "native_heads": "OHQT",
+ "native_zero": true,
+ "runner_margin_nats": 91.8106777877639,
+ "target": {
+  "observed": [
+   -4.182075006140164,
+   -2.0211744686198787
+  ],
+  "exceedances": [
+   106,
+   0
+  ],
+  "choice_adjusted_ge": 0,
+  "null_max": -3.0782349508169085,
+  "null_mean": -3.5571287195066,
+  "shuffles": 199
+ },
+ "plant": {
+  "heads": "GALV",
+  "zero": true,
+  "margin": 106.97615589900249,
+  "correct": 86,
+  "legible": 86,
+  "null": {
+   "observed": [
+    -1.9699955747224565
+   ],
+   "exceedances": [
+    0
+   ],
+   "choice_adjusted_ge": 0,
+   "null_max": -3.111495257810105,
+   "null_mean": -3.4967982430458138,
+   "shuffles": 199
+  }
+ },
+ "literal_by_model": {
+  "CEED-": [
+   "hcifsqwysbbnltfsqrokdbgnesxkg",
+   "mlasdskdcrkqzoporbsuqsglgixqfidbzv?g",
+   "zczuxrckiopoehlffaorbgqwjszsg",
+   "gexzcgqiapfkroobzqwdermobsfuwo",
+   "d?bbfwbjsrsodlfsasaf?ksgcpwxzsp",
+   "robdbkfrceisgxiwfaezvcgfoqsk?gmkmftszlp",
+   "zspoxfgsaoicgknfcdbzv?grbzohpebfjxp",
+   "pxkeeszziuof"
+  ],
+  "OHQT+": [
+   "toyrecibiendofrecuentesquejas",
+   "cometentodaclasedeexcesosyatrypellos",
+   "colgadoalasautoridadesciviles",
+   "suacostumbradarectitudyenergia",
+   "ponerinmediatoremedioaesosmales",
+   "hantenidoquesalirmuchosvecinospacificos",
+   "librarsedelosadropellosdelatfuerzas",
+   "saaquellugar"
+  ]
+ }
+}
