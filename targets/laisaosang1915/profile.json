@@ -291,7 +291,8 @@
    ],
    "what": "Maintainer review of PR #1258 (round 7), Claude (AI agent): the SHA256SUMS of the four rules and five answer files recomputed (all OK); profile check valid; reading check has no hard problem on either target. The counts are the contributor's and were not re-measured from the plates (no image is committed). Judgement kept open: words made sure by plate 150a (bearer, cable, marry, mother, one, take, see on sheets 2-3; 女 on sheet 1) rest on a page whose pre-registered threshold was 12/12 and was lowered after the answers to 11/12 by the contributor himself, and plates 146/146b/146c, which also missed one control, were not integrated earlier; bearer, cable and marry are the u/n/w class of the missed control and are flagged fragile. read_share stays as filed; the class stays read in part.",
    "result": "partial"
-  }
+  },
+  {"date": "2026-12-14", "kind": "verification", "what": "Issue #2186 (Jason Yao, 14 Dec 2026): 16 proposed rows in this target. 2 letter changes applied as douteux; 4 status-only rows unchanged; 10 rows rewrite illisible or sans sens windows (0182 #22; 00304f1 #4, 5, 9, 33, 36-40, five of them re-cut by one letter) and are not applied: a second reader has to re-read them on the scan. Count unchanged: 92 of 117.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -329,7 +330,8 @@
     "note": "telegram 00304, sheet 1: line 6 read to the end and 33 of 40 codes sure after the plates of 30 Nov - 1 Dec 2026 (150a 11/12 with the threshold lowered after the answers, l6-0112 3/3); table unchanged; the reader is the contributor",
     "date": "2026-12-01",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1258"
-   }
+   },
+   {"who": "yao", "role": "transcription", "note": "Two proposed letter re-reads (0182, 0186; issue #2186), applied as doubtful rows; ten further proposed re-reads of unreadable windows (0182, 00304f1) listed, not applied", "date": "2026-12-14", "source": "https://github.com/dbourdeau/cyphersolver/issues/2186", "published": false}
   ],
   "gaps": [
    {
@@ -341,7 +343,8 @@
     "item": "00304 sheet 1 (1 Jan 1915), after the plates of 1 Dec 2026: 7 holes of 40 codes - 之 妹 of the opening (x read freely, r on plate 150a), 秘 (rare code), 設 (contradicted: one letter read e gives 計), 法 (supplied from the sense; u read three times gives 洱), 下 and 電 (probable)",
     "blocker": "illegible",
     "detail": "copying and transmission confusions on the Japanese copy; u/n/w and a/o are not reliably told apart in this hand (女 and 迫 are sure but fragile)"
-   }
+   },
+   {"item": "Issue #2186: ten proposed re-reads of illisible windows (0182 #22; 00304f1 #4, 5, 9, 33, 36-40) and two applied letter changes held as douteux until a second reader has checked the scans", "blocker": "workable"}
   ],
   "texts": [
    {

@@ -1,0 +1,3 @@
+# 5524 · Arnulfo González → Álvaro Obregón · 1916-05-02
+
+Urgent. Apart from the justified [discretion] exercised in dealing with the difficulties that [currently] exist with the United States, the isolation of this place keeps me in absolute ignorance of the state [of the situation]. Even the [news] that [spreads] by word of [mouth] does not reach us here, nor is it enough to form a [judgment] on the case. I do not presume to ask [you] to violate the secrecy [observed] in this matter. As a mark of confidence, I would ask at least to know your personal [opinion] on the subject, in which I take a particular interest. With sincere thanks for what you may be willing to grant me, I also assure you of my respectful obedience.

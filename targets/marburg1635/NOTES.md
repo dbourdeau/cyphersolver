@@ -1,6 +1,18 @@
 # Marburg 1635: cipher passage in a Thirty Years' War letter (DECODE R4500)
 
-Status: in progress (was: read, ≈97% of tokens; nine signs at the end of line 1 open)
+Status: read in part (75 of 92 cipher words, 81.5%).
+
+12 Dec 2026, a second copy with a period decipherment; lines 1-7 recounted from it (Andrew Beling, with AI agents; files in `r4536/`). HStAM 4 d Nr. 1218, image 0248 (Arcinsys hstam_4_d_nr_1218_0248.jpg; DECODE R4536, "Decrypted", listed under "Series" below but not compared before) carries the same cipher text in 17 lines, with German letters written by a decipherer over every sign, the alphabet at the foot, and a French note in the left margin. Two blind AI readers (Claude Opus 5.5) transcribed it one after the other (`r4536/blind/`). A comparison frozen and time-stamped by DigiCert (RFC 3161, 04:52:01 GMT, `r4536/freeze/`) before it was run: the two readers' signs align with `cipher_tokens.txt` at 0.960 and 0.944 identity, against at most 0.450 for 1,000 shuffled sequences (pass mark 0.70 and above every shuffle).
+- **Lines 1-7 are read in part from the period decipherment.** 29 of 46 cipher words read, 17 holes (63.0%). The [strict German reading](r4536/l01-07_de.md), [English translation](r4536/l01-07_en.md) and [word table](r4536/reading_l01-07_strict.txt) mark the gaps. The decipherer wrote the corrected forms `zur`, `zeit`, `der` and `kan` above or over his letters. Their changed letters lack support from the corresponding signs, so all four words count as holes. R4500’s own gloss gives `kann`. The parallel decipherment writes `über` over signs that R4500 does not share, and the two glosses disagree at `observiren`. The marked 9 in `unbekandt` has an attested value of k in the period alphabet and margin note.
+- **The margin note** (both readers): "En dechiffrant il faut bien prendre garde que la lettre d est souventesfois inutile et entresemé seulement pour troubler et tromper le Lecteur comme aussy à mesme fin les mots sont deschirez. Le 9̃ signifie la pluspart un 6' [b] mais quelques fois k ..." (the last letter is a k on the image, read in the cold check of 12 Dec 2026; the blind readers left it as k or &). The decipherer strikes most of the d's he writes.
+- **Key values revised from the historical key** (alphabet read identically by both readers, `r4536/key_comparison.tsv`):
+  1. A (crossed triangle) = **l**, not a. Evidence: alphabet "l A"; the copy's first word group 1 7 6 A 5 0 1 W F is written "die Landts". This confirms the reading "A = l here" of line 1 under Measurement (22 Sept 2026) and takes A out of the a/o homophones of the key. Effect: the L of "die [?L]andts" (l. 1) is carried; l. 3 "A 3 9 1 7" ("agudi") is not settled by the copy, which has other signs there.
+  2. 2 = **r**, not s, with a smaller form for **f**. Evidence: alphabet "r 2" and "f 2" (a smaller form); the decipherer writes r for 2 throughout ("racht", "gehorrigen") and writes f above r in "ich auf" and "allen fal" (l. 12). Effect: the joined "1 2" (= r above) is the null 1 plus 2 = r, so every word with "12" keeps its letter; in R4536 gives "damit ich auf allen fall" where the historical R4500 reading has "aus". The same values give, without normalising, three words the reading above already has where the key's 2 = s does not: "notturft" (l. 8, 9 1 2 2 W), "Churf." (l. 10, 9 1 2 2) and "gehörigen" (l. 13, 4 8 2 2 7, the copy's "gehorrigen").
+  3. 1 = d is **often a null** (margin note; the decipherer strikes his d's). Effect: explains "1 2" without a separate value; no read word changes.
+  4. The marked 9 (9 with a bow or bar) is **mostly b and sometimes k**: alphabet "k 9 with a bar"; margin note; the copy's "unbekandt" has it first as b, then as k. Effect: l. 5 "unbewandt" becomes "unbekandt"; the K of "[K]eiser" (Transcription doubts) is carried.
+  5. The t-shaped sign = **p** and a xi-like sign = b (alphabet). Effect: spelling only ("gepuhrender" for "gebührender"); in l. 8 the copy has a d-shaped s where R4500's transcription has the crossed t ("underlaßen", read above as "unterlassen").
+  All other values (5 a, T c, 1 d, 6 e, 3 g, 4 h, 7 i, q m, 0 n, 8 o, F s, W t, 9 u, M w, 0 with marks z) agree.
+- Count: lines 8-14 retain the earlier tally of 46 words read. Lines 1-7 add 29 of 46, giving 75 of 92 cipher words (81.5%) overall.
 
 20 Nov 2026, CTTS re-transcription (gold-standard pipeline, `research/ctts/README.md`; full record
 `texts/R4500_ctts_test.md`, tokens `texts/R4500_ctts_tokens.txt`). The page was cut into 14 line bands, a blind Fable
@@ -37,10 +49,11 @@ of the signs read.
   Extract". A contemporary hand wrote a decipherment between cipher lines 1–4. That is why DECODE has it as partly
   decrypted. Lines 5–14 have no gloss.
 - **Series.** R4452–R4577 are the same volume: about 120 key sheets (claves of Hesse-Kassel with officers and civil
-  servants, 1635–52) and four ciphertexts (R4452–R4454, R4536 decrypted, R4546). None of the single-row alphabets checked
-  (R4467, R4491, R4520, R4525) is this key. The key was rebuilt here from the text instead.
+  servants, 1635–52) and four ciphertexts (R4452–R4454, R4536 decrypted, R4546). Four single-row alphabets checked earlier (R4467, R4491, R4520, R4525) use other keys. R4536 preserves this cipher’s alphabet.
 
 ## Method
+
+The steps below describe the original reconstruction that yielded lines 8-14. Lines 1-7 are now read in part from the period decipherment on R4536.
 
 1. Token transcription `cipher_tokens.txt` (577 signs, word gaps kept).
 2. Homophonic annealing against `lang` `de-1500s` (spaces, order 5). A free run gave near-German; seeding a few
@@ -50,6 +63,42 @@ of the signs read.
    come out of lines 3–5 with the rebuilt key unchanged, except that it fixes M = w and 8 = o.
 
 ## Key (signs → letters)
+
+The period alphabet at the foot of Hessisches Staatsarchiv Marburg, HStAM 4 d Nr. 1218, image 0248 (DECODE R4536),
+with the decipherer's use of 1 and marked 9 from his French margin note. See `r4536/key_comparison.tsv` for the
+shape comparisons with R4500. Unmapped sign variants remain in the historical table and transcription notes.
+
+| Sign | Value |
+|---|---|
+| 5 | a |
+| xi-like sign | b |
+| T (theta) | c |
+| 1 | d, often null |
+| 6 | e |
+| small 2 | f |
+| 3 | g |
+| 4 | h |
+| 7 | i |
+| marked 9 | b or k |
+| A (crossed triangle) | l |
+| q (4 with cross) | m |
+| 0 | n |
+| 8 | o |
+| X (crossed t in the R4500 notation) | p |
+| rhombus | q |
+| 2 | r |
+| F (d-shaped) | s |
+| W (w-shaped) | t |
+| plain 9 | u |
+| M (marked m) | w |
+| thin 2 on a separate row | x |
+| marked 0 | z |
+
+The R4500 notation uses `X` for the crossed-t form. The blind transcriptions of the second copy use `X` for the
+xi-like form and `t` for the t-shaped form. Their correspondence to R4500 rests on the shapes. The period
+decipherer strikes out many d’s and uses plain 2 for r, so `1 2` can give r after the null is removed.
+
+## Historical R4500 key (before comparison with R4536)
 
 | sign | letter | sign | letter | sign | letter |
 |---|---|---|---|---|---|
@@ -66,7 +115,7 @@ Marked signs (CTTS re-transcription, 20 Nov 2026; the earlier transcription drop
 (6x; plain 9 = b once more, in "Baiern"); 0 with two dots or with a bow = z (2x); triangle with a bar = ll (3x); long s
 with two cross strokes = ss (2x; in l. 5 "o?en" it is unsettled). A hook after `1 2` (3x) is an abbreviation mark.
 
-## Reading (normalised; [..] = conjectural)
+## Historical R4500 reading (normalised; [..] = conjectural)
 
 > ... noch nicht zu vernehmen, [die Landtschaft ...] ... [unleserlich] ..., das kann dieses orths halber observiren,
 > dagegen den selben etwas tentiret werden solte, zumahl nicht unbewandt [was und ob] gebührend zur manutenirung dero
@@ -104,27 +153,23 @@ overlay-free crop of the line band, against the decode, and against `cipher_toke
 - 9~ (l. 6 and l. 9, "?eiser") - read: 9 with bow; checked: image, decode, transcription; the bow is b/w elsewhere, the sense wants K
 
 ## Remaining gaps
-- cipher lines 2-3 decoded, not read - blocker: illegible; re-read 23 Oct 2026 (b30, `texts/R4500_l01-07_reread_log.md`): the gloss is faded and cramped and departs from the signs at "insonderheit" and "observiren"; ll. 4-7 now build a clause (`texts/R4500_l01-07_reading.md`), score 0.00 / holes 0.20, so lines 1-7 stay decoded, not read
 
-- End of line 1 (~9 signs, `W 5 ? 1 7 0 4 5 6`) - blocker: illegible; cramped under the faded gloss on the only scan.
-  CTTS (20 Nov 2026) reads every sign, `W 5 ?9 1 7 0 4 5 6`, with the seventh rho-shaped and doubtful; the decode
-  "ta?d inhae-" still does not build.
-- Two signs of line 2 (after `6 0 0 8`, after `6 0 1`) - blocker: illegible; theta and the d-shaped s are written alike
-  in this hand, CTTS and `cipher_tokens.txt` disagree at both, and the LM prefers the older readings; recorded as
-  doubtful in `texts/R4500_ctts_tokens.txt`.
+- 17 holes in cipher lines 1-7 (blocker: illegible). The R4536 decipherer emends zur, zeit, der and kan over signs that give other letters. The other 13 holes involve doubtful word divisions and spellings, blots, differing signs, or disagreement between the two glosses at observiren. See r4536/reading_l01-07_strict.txt.
+- R4500 end of cipher line 1 (~9 signs) (blocker: illegible). The original R4500 gloss is cramped and faded. The November sign transcription preserves one doubtful sign in this stretch. The R4536 gloss reads Landts Hand; the compound Landtstand remains conjectural.
+- R4500 two signs of cipher line 2 (theta vs d-shaped s) (blocker: illegible). The signs look alike on R4500. The November sign transcription and cipher_tokens.txt differ at both places, and their cross-copy sign correspondences remain unsettled.
+
+The hand and date of R4536 and its note are undetermined. The relationship between the copy's crossed 4 for m
+and R4500's long-bar 4 at `zu?ahl` and `de? Reich` remains unverified on the R4500 scan.
 
 ## Escalation
-- [x] siblings: all 126 records R4452-R4577 of the volume downloaded; no clear copy of this letter
-- [x] clear-pages: the interlinear gloss on lines 1-4 used as crib and control
-- [x] known-keys: sign alphabets R4467, R4491, R4520, R4525 compared; none is this key
-- [x] print: no edition of HStAM 4 d Nr. 1218 found; DECODE has no transcription
-- [x] key-rebuild: homophonic anneal on de-1500s plus hand fixes; key recovered
-- [x] retry: lines 1-2 and the doubtful signs re-viewed at 3-4x zoom; still open
-- [x] retry (23 Oct 2026): gloss of ll. 1-4 re-read and aligned word by word; ll. 4-7 rebuilt as a clause; ll. 1-3 still open
-- [x] retry (20 Nov 2026): sign-level re-transcription in CTTS from the image (blind first pass, overlay-free crops of
-  every doubt): 17 transcription differences, marks recorded and valued (9~ = b/w, 0¨/0~ = z, D‾ = ll, F- = ss); ll. 4-7
-  now build a clause, ll. 1-3 still open (`texts/R4500_ctts_test.md`)
-- [ ] reader review of the corrected ll. 4-7 clause (reading gate) before the class or fraction read is raised
+
+- [x] siblings — identified R4536 as a second copy, with a period decipherment and its alphabet (12 Dec 2026).
+- [x] clear-pages — compared R4500's gloss on lines 1-4 with the parallel decipherment. The witnesses disagree at `observiren`.
+- [x] known-keys — compared four nearby alphabets (R4467, R4491, R4520, R4525) and the period alphabet on R4536.
+- [x] print — no printed edition of this letter found in the earlier search.
+- [x] key-rebuild — original annealing on de-1500s with hand fixes yielded the reading of lines 8-14.
+- [x] retry — reread the R4500 gloss, repeated the sign transcription, then compared the parallel decipherment word by word. The strict count leaves 17 holes.
+- [ ] Independent maintainer reading review of lines 1-7 against R4536.
 
 ## Corrections
 

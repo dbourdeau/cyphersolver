@@ -1,0 +1,269 @@
+{
+ "schema_version": 1,
+ "target": "berleburg1801",
+ "title": "Baron de Reube, Paris, to the Princess of Sayn-Wittgenstein-Berleburg, April-June 1801 (LWL Ber.A M 20, views 006-009; catalogue 2436, system A): German letter cipher with a word code of triplets; letter key recovered and independently reproduced, NOT validated (held-out margin 0.25 < 0.30); decoded, not read; view 009 deciphered at the time",
+ "documents": [
+  {
+   "id": "v006_008",
+   "read": "not read",
+   "shelfmark": "Landesarchiv NRW / Vereinigte Westfälische Adelsarchive, Fürstlich Sayn-Wittgenstein-Berleburgsches Archiv, Ber.A - M 20, views 006-008 (LWL digitisation)",
+   "date": "16 April 1801 (clear dateline 'à Paris ce 16 avril 1801' on view 008)",
+   "year": 1801,
+   "country": "France",
+   "route": "Baron de Reube (Paris) -> the Princess regent of Sayn-Wittgenstein-Berleburg ('Madame', 'Votre Altesse')",
+   "places": {
+    "from": "Paris",
+    "to": "Berleburg"
+   },
+   "language": "German",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of the time for the cipher of 006-008. A few French words stand in clear beside some code groups (assuré, désir de votre altesse, objets de dédommagement, Mémoire ...): clear words of the sentence or a second hand's glosses, not settled; they were not used to build the key."
+   },
+   "length": {
+    "tokens": 589,
+    "distinct": 54,
+    "unit": "mixed",
+    "measured": true,
+    "file": "ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "LWL digitisation of Ber.A M 20 (free online; no licence stated in the METS file, so no image is reproduced here)",
+    "image_quality": "fair",
+    "notes": "One model transcription (Claude Opus 5.5, 9 Nov 2026), the held-out part (007 right, 008) frozen before any attack; an independent blind model transcription from the images (Claude Fable 5.2, 14-15 Dec 2026) agrees except at the doubts listed in NOTES.md. Not checked by a human palaeographer. Token and distinct counts are numbers in the whole file ciphertext.txt (006-009): 589 numbers, 403 of them letter numbers (110-320), 186 in code groups or bare; struck-through number not counted."
+   }
+  },
+  {
+   "id": "v009",
+   "read": "not read",
+   "shelfmark": "Ber.A - M 20, view 009 (view 010 is its verso: closing and signature 'Reube')",
+   "date": "2 June [1801] (date on view 010)",
+   "year": 1801,
+   "country": "France",
+   "route": "Baron de Reube (Paris) -> the Princess regent of Sayn-Wittgenstein-Berleburg",
+   "places": {
+    "from": "Paris",
+    "to": "Berleburg"
+   },
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "German lines written between the cipher lines at the time give the passage in clear (slightly different word order): the passage was deciphered at the time (EXISTING). Transcribed in contemporary_009.txt."
+   },
+   "length": {
+    "tokens": 97,
+    "distinct": 17,
+    "unit": "letters",
+    "measured": true,
+    "file": "ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "LWL digitisation, view 009",
+    "image_quality": "fair",
+    "notes": "97 letter numbers, a dot after each; first number struck through. Third number of 'Moment' read 190 by us and 193 by the second reader."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "code"
+  ],
+  "summary": "Two layers. (1) Letters: 19 three-digit numbers in alphabetical order (110-115 a-f, 180 g, 181 h, 190 i/j, 192 l, 193 m, 196 n, 198 o, 200 p, 214 r, 216 s, 300 t, 312 u/v/w, 320 z; ü written ui), commas inside a word, a dot at the end of a word (on 009 a dot after every number). (2) Words: triplets of small numbers a,b,c (a 1-158, b 2-20, c 1-9), probably page, line and word of a book or table not found; two bare numbers (81, 91) before 'Carolin'.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 19,
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "word_division": "kept",
+  "diacritics": {
+   "used": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "notes": "Distinct symbols counts the letter numbers only. The gaps in the numbering (116-179, 201-213, 217-299) may mean the letters were taken from a larger numbered table. System B of the same file (four-digit code, 1802-1804) is not covered here (NOTES.md)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "View 009 carries its decipherment of the time between the lines. No edition or earlier decipherment of 006-008 found: known.py on Ber.A, Berleburg, Reube, Sayn-Wittgenstein; two web searches; catalogue 2436 and issue #367 (9 Nov 2026).",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Brice Dudout set the protocol (pre-registered held-out portion, frozen key, one measurement, bar 0.85 and +0.30), had the whole file of 234 views harvested and inventoried, asked for the independent blind re-reading by a second model and for this partial reading to be filed. AI agents transcribed, built the key, measured and wrote it. No human palaeographer has checked the transcription.",
+  "tools": [
+   "measurement/scripts/measure.py (the one held-out measurement)",
+   "scripts/decode_a.py",
+   "scripts/count_reading.py"
+  ],
+  "models": [
+   "Claude Opus 5.5 (Anthropic), agent run by Brice Dudout: transcription, key, measurement, reading",
+   "Claude Fable 5.2 (Anthropic), API run on the images only (no key, no reading of ours): independent transcription, key search and reading"
+  ],
+  "first_date": "2026-11-09",
+  "last_date": "2026-12-15"
+ },
+ "solution": [
+  {
+   "date": "2026-11-09",
+   "kind": "literature search",
+   "what": "Prior work: catalogue 2436, targets, leads, known.py (Ber.A, Berleburg, Reube, Wittgenstein), two web searches: nothing beyond the catalogue entry.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-09",
+   "kind": "transcription",
+   "what": "Protocol written and hashed before any transcription; 234 views inventoried; held-out portion H (007 right + 008, 110 letters) designated by a mechanical rule, transcribed and frozen before any attack; attack portion T (006, 007 left, 009) transcribed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-09",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Annealing on T with a French model gave nothing; with a German model it gave German at once (die Handlung erhalten, Unterhandlung, Personen, diejenigen sind). The 19 values follow the alphabet. The lines between the cipher lines of 009 were then recognised as its decipherment of the time.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-09",
+   "kind": "statistics",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Key frozen (KEY.json), then one pre-registered held-out measurement on H (route B, German and French lexicon coverage, 200 permuted-key controls, seed 1801): 0.9636 against a best control of 0.7091, margin 0.2545 < 0.30. Bar not met; H burned; no other portion of system A exists in the file.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "control",
+   "technique": [
+    "exhaustive search",
+    "key-structure hypothesis",
+    "language-model scoring"
+   ],
+   "what": "Independent blind run (Claude Fable 5.2 by API, images only): own transcription; exhaustive search of the 657,800 alphabetically ordered keys on 006-008 alone ranked our key first (-5.344 per symbol against -6.173 for the best of 20 shuffled controls); applied to 009 it gives 97 letters matching the interlinear except one e. Caveats stated by that run: its bigram corpus was a small German text it wrote itself, and it had seen the 009 interlinear before the search.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "reading",
+   "what": "Hand reading of 006-008 merged from both readers: 105 cipher words, 36 sure, 14 probable (zu, ich, Carolin), 3 restored, 52 unresolved (word-code triplets). No sentence without a hole.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The 19 letter values came from annealing with a German language model on the attack portion (006, 007 left, 009); the 009 interlinear of the time then confirmed them. A second model found the same key blind on 006-008 alone. The word code (triplets) is not recovered.",
+  "key_evidence": "Not validated. The only held-out test (pre-registered, H = 007 right + 008, 110 letters) gave 0.9636 against a best control of 0.7091: margin 0.2545 under the 0.30 bar (the lexicon route is permissive on such a short sample). An independent blind search ranked the same key first of 657,800 ordered keys; this is a cross-check, not a validation.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "key_file": "key.tsv",
+  "provenance": "contributed",
+  "fraction_read": 0.343,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.md (scripts/count_reading.py): 006-008, 105 cipher words, 36 sure; 14 probable, 3 restored and 52 unresolved not counted. View 009 (deciphered at the time) not counted.",
+  "verification": [
+   "none"
+  ],
+  "texts": [
+   {
+    "doc": "v006_008",
+    "label": "Reube to the Princess, Paris, 16 April 1801 (views 006-008)",
+    "transcription": "ciphertext.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "state": "decoded, not read",
+    "summary": "Report on Reube's negotiation for the house's indemnity: a payment (Auszahlung) in Carolins, an assurance, a remuneration to the persons with the strongest influence, a sacrifice he advises, a draft (Anweisung) on someone. Holes in every sentence (word code)."
+   },
+   {
+    "doc": "v009",
+    "label": "Reube to the Princess, 2 June [1801] (view 009)",
+    "transcription": "ciphertext.txt",
+    "decryption": "decryption.txt",
+    "contemporary": "contemporary_009.txt",
+    "reading": "reading.md",
+    "language": "de",
+    "state": "decoded, not read",
+    "summary": "Deciphered at the time (EXISTING): Reube will try to gain as much time as possible and asks for haste, the moment being very urgent. Shown as a check of the key; not counted as a new reading."
+   }
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "letter key of system A and partial decode of 006-008, run with AI agents; key not validated (held-out margin 0.25 < 0.30); independently reproduced by a second model",
+    "date": "2026-12-15"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "system A, views 006-009, with the held-out part frozen before the attack; whole file of 234 views inventoried",
+    "date": "2026-11-09"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the German lines written between the cipher lines of view 009, which confirmed the letter key",
+    "date": "1801"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "validation of the letter key",
+    "blocker": "too-short",
+    "detail": "the one held-out portion (110 letters) missed the bar by 0.05 and is burned; system A occurs only on views 006-009 of the 234 views, so no fresh portion is left in this file"
+   },
+   {
+    "item": "word code of triplets a,b,c (about 45 distinct groups; 13,4,3 = zu probable, 4,13,4 = ich to be checked)",
+    "blocker": "no-key-material",
+    "detail": "probably page, line and word of a book or table agreed between Reube and the court; not found in the file; other Berleburg files or letters of Reube with glosses could hold it"
+   },
+   {
+    "item": "the bare numbers 81 and 91 before 'Carolin'",
+    "blocker": "open-codes",
+    "detail": "amounts or code numbers; no second occurrence that settles them"
+   },
+   {
+    "item": "independent human transcription and the doubtful signs",
+    "blocker": "workable",
+    "detail": "the LWL images are online; two model transcriptions only (doubts in NOTES.md)"
+   },
+   {
+    "item": "system B, four-digit code of 1802-1804 (views 002 right, 067-234), about 9,000 groups",
+    "blocker": "no-key-material",
+    "detail": "no code table in the file; two-part code (not alphabetical); about 155 groups have an aligned clear text of the time; not attempted here beyond a pilot (issue #367)"
+   }
+  ],
+  "notes": "Text state 'decoded, not read': no sentence of 006-008 is free of holes, so no reading_review is given (the schema reserves it for read texts). View 009 was deciphered at the time and is shown only as a check of the key."
+ }
+}

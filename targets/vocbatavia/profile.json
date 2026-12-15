@@ -441,6 +441,15 @@
    ],
    "what": "Test of KEY_v2 on the 7 Mar 1643 letter (NA 1.04.02 inv. 1141, scans 0875-0877), the only other system-A letter in the GLOBALISE HTR of inv. 1076-1152, by Brice Dudout with Claude (PR #996 comment, 29 Nov 2026). Frozen with sha256, but not blind: the copy has an interlinear 17th-century gloss and KEY_v2 had been read before transcribing. Five all-number passages (28 groups), KEY_v2 unchanged, every all-number passage counted as system A. L = 0.667, best of 200 shuffled keys 0.185, R (1634 key source) = 0.880: L >= best + 0.30 yes, L >= 0.85 x R no, so the test fails the pass line. Two of the five passages are glossed China and are not system A; the three system-A passages read REALEN, TAYOUAN, IAPAN, 18 of 18 letters agreeing with the gloss. Not a validation: 300 characters are not reached and the system-A corpus of 1623-1643 looks used up. System B stays open.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "1640 postscript (scan 583): 56 of 57 number groups agree, N10 second digit 57 or 59 (copy on scan 617 supports 57); KEY_v2 gives the eleven outputs of decode_1640_firstpass.tsv; seven letter groups with KEY_B_v1 give his listed outputs; four letter-shape variants (td, r/k, lrdgcnlm c, boocde) recorded without changing the frozen v2 transcription; no key change (issue #2241, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -519,6 +528,13 @@
     "note": "VOC Batavia number cipher, letters of 1623, 1634, 1640 and 1643 (NA 1.04.02): found, transcribed, key rebuilt from the 1634 glosses and applied, with AI agents (Claude); PR #996",
     "date": "2026-11-26",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/996"
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: 1640 postscript compared with scan 583, four letter-cipher shape variants noted, no key change",
+    "date": "2026-12-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2241"
    }
   ],
   "fraction_read": 0.537,

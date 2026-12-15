@@ -1,0 +1,9 @@
+# Le Figaro personal notices, 1876–1898
+
+The [Müller index](https://www.apprendre-en-ligne.net/crypto/Figaro/index.php) yielded 4,054 distinct crop paths in the combined results. Of these, 946 had no reading in the result field. Project overlap and filename filters left 390 clippings to inspect. The [candidate file](candidates.json) contains the 150 selected notices, in catalogue order, IDs 8282–8431. See the [review log](../vetting_2026-12-12_dbourdeau_figaro/README.md) for individual observations and hashes.
+
+The unit here is a distinct printed message. Eighty MIG and 23 BMA notices extend the same correspondence already represented in the catalogue. [Dunin, Müller and Schmeh, section 5](https://www.apprendre-en-ligne.net/auteur/articles/HistoCrypt_2024.pdf#page=6) identify the change of heading. The 18 J.N. 22 notices use a different repertoire. The remaining 29 include 24 J, V.T.A., MI, W2 and other headings. Publication dates identify the issues. They do not establish when a message was written.
+
+The selection omits apparent shorthand, uncertain quantities, terse fragments and possible readings. For instance, the 31 December 1889 BMA string may describe sending a New Year greeting. The AVRIL example dated 7 January 1890 appears in the published discussion despite the empty index field. The 12 October 1881 Berami clipping appears in the [earlier 1881 sweep](../sweep_2026-12-08_scans1000_figaro1881/candidates.json). Compare its uncommon letter groups with the three 1882 notices headed 5 before assuming independent systems.
+
+Separate Polish archive checks did not contribute any entries. I.301.8.641 part 1 includes ordinary prose on radio forms. In I.301.8.661 part 1, scan 14 has red interlinear Cyrillic over the five-digit groups. Neither observation settles the rest of those volumes.

@@ -1,0 +1,10 @@
+# Berlin to Moscow, 6–7 July 1921
+
+Reviewed with Codex (GPT-6). Four SWET radiograms in the Polish intercept file. The incomplete capture and repeat of 610 are one item. The lower telegram on page 29 shares its original number and date with catalogue 6250 and is excluded.
+
+| ID | Reference | Scope |
+|---|---|---|
+| 8996 | I.301.8.660, part 2, PDF 28–31, Funkspruch 610 | Open. Polish intercept, PDF 28–31, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Upper block on 28 starts SWET 3467 34255 72835. An interference note follows 31324 76596. The repeat on 31 continues beyond those groups to a final row containing 00125 65550. The repeat has a different forwarding number and reception variants but the same original serial and long shared stretches. Count both copies once. |
+| 8997 | I.301.8.660, part 2, PDF 29, Funkspruch 607 | Open. Polish intercept, PDF 29, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Upper block, relay 56. Eight numeric rows start 2065 85142 97442 and end 22378 19093 01900. Dots mark gaps in row four. The lower block is radiogram 609, already represented by catalogue 6250. Its separate header and signature delimit the upper telegram. |
+| 8998 | I.301.8.660, part 2, PDF 30, Funkspruch 611 | Open. Polish intercept, PDF 30, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Upper block, nine numerical lines. The first row contains 59721 87795 69107. The last ends 60004 83511 44720. A dotted gap interrupts the sixth row. The upper Kopp signature precedes a separate heading for 615. Unlike the lower block the last row has seven groups. |
+| 8999 | I.301.8.660, part 2, PDF 30, Funkspruch 615 | Open. Polish intercept, PDF 30, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Lower block, relay 70. Five-digit groups start 00824 27650 17550. The penultimate line ends 17424 33222 and the last group is 19000. Distinct from the shorter 611 above. A new Berlin heading, fresh count groups and second Kopp signature mark a separate transmission. |

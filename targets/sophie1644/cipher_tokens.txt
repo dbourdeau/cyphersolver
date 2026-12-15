@@ -1,6 +1,7 @@
 # Pure enciphered token stream for HStAD, D 4, 245/1 (sophie1644, Catalogue #2028)
 # Deterministically extracted from transcription.txt (graphic symbols SYM_01..SYM_16 + inline letter-cipher words)
 # Used by docs/_check_profile.py --measure so cleartext German words are excluded from ciphertext counts.
+# Layer-2 (inline letter cipher) words re-read from the frames 13 Dec 2026 by Luca Müller with Claude (issue #2097); they replace the first transcription's tokens (see letter_cipher.tsv). The sign 'ɔ' in L02 is an unread sign. Six corrections of 14 Dec 2026 (issue #2284, D1-D6): SYM_14 added in L03, SYM_13 removed in L04 ('dz'), SYM_17 (capital F) added in L04 and L02.
 
 == L01 | 22 Jan 1649 | 016_L ==
 SYM_09 SYM_12 SYM_14 SYM_10 SYM_11 SYM_02
@@ -8,18 +9,18 @@ SYM_11 SYM_08 SYM_06 SYM_08 SYM_16 SYM_06
 SYM_14 SYM_02
 
 == L02 | 7 Feb 1649 | 020_R & 020_L ==
-SYM_10 SYM_13 SYM_07 SYM_02 eizpk I ckazik
-SYM_01 SYM_10 SYM_11 SYM_02 SYM_13 SYM_01 SYM_02 SYM_01 SYM_09 SYM_02 SYM_02 SYM_15 SYM_10 SYM_15 SYM_07 SYM_07 SYM_07 SYM_08 Kggkltgbf SYM_03 SYM_08 SYM_09 SYM_10 SYM_05 SYM_04 SYM_07
+SYM_10 SYM_13 SYM_07 SYM_02 ciyyk ɔ lKuziK.
+SYM_01 SYM_10 SYM_11 SYM_02 SYM_13 SYM_01 SYM_02 SYM_01 SYM_09 SYM_02 SYM_02 SYM_15 SYM_10 SYM_15 SYM_07 SYM_07 SYM_07 SYM_08 keykliyb SYM_17 SYM_03 SYM_08 SYM_09 SYM_10 SYM_05 SYM_04 SYM_07
 SYM_09 SYM_15 SYM_09 SYM_04
 
 == L03 | 20 Feb 1649 | 015_L ==
 SYM_07 SYM_14 SYM_07 SYM_03 SYM_10 SYM_03 SYM_08 SYM_08 SYM_11 SYM_13 SYM_09 SYM_10 SYM_09 SYM_08 SYM_04 SYM_05 SYM_10 SYM_12 SYM_12 SYM_10 SYM_10
-SYM_11 SYM_10 SYM_14 uer Wgk u Wß dk ugkqgwk scielst.sm. fsb ick. Wibik Wgs u hdg kik doe zggasß Hoot 3ti2 Gjg zgzji8 SYM_09
+SYM_11 SYM_10 SYM_14 ukz wgk zu wgſ ek uiytyguik sdcyielst. sm. fib iek. wibik wgs zu hey hik edc zyguss kedct, ſtiz liÿ zey SYM_14 SYM_09
 
 == L04 | 22 Feb 1649 | 021_L ==
-zisk ciaggt sgcwig SYM_09 SYM_07 SYM_02 SYM_08 SYM_13 SYM_09 SYM_12 SYM_07 SYM_13 SYM_08 Wdgriklig SYM_03 SYM_10 SYM_07 SYM_10 SYM_09 SYM_13 SYM_11 SYM_16 SYM_07
+zik ciuygt sdcwiy SYM_09 SYM_07 SYM_02 SYM_08 luffik SYM_09 SYM_12 SYM_07 SYM_13 SYM_08 SYM_17 weyzikliyb SYM_03 SYM_10 SYM_07 SYM_10 SYM_09 SYM_13 SYM_11 SYM_16 SYM_07
 SYM_09 SYM_14
 
 == L05 | 30 Jul 1649 | 023_L ==
-SYM_08 SYM_01 SYM_10 SYM_01 SYM_13 SYM_10 SYM_02 SYM_05 SYM_13 SYM_01 Wgh zds cggug 41q ilik dk bazik cahmg
+SYM_08 SYM_01 SYM_10 SYM_01 SYM_13 SYM_10 SYM_02 SYM_05 SYM_13 SYM_01 wgſ, zes ciyy ug-tiy. ilik ek buzik cuhmy
 SYM_05 SYM_13

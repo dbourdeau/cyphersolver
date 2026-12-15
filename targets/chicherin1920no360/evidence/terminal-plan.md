@@ -1,0 +1,3 @@
+# Fixed layout test of the six-letter group
+
+Input is the frozen group file, with `OBNACW` as written. Keep the width-24 refit key and the two leading padding offsets 50 and 51 fixed. Test exactly one deletion of each of the six positions in this group and a full-retention control. Compare the same per-slot marginal score as the layout replay. A W-specific preference requires W to win at both offsets and to beat every other one-deletion case by at least 0.005 per slot at each offset. This margin is a diagnostic threshold chosen for this comparison. The key and offsets have already seen the wire. A pass would support the W-deletion modeling choice only. A failure leaves the literal six-letter group and uncertainty in place.
