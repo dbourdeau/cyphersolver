@@ -174,7 +174,15 @@
         "cipher_words": 27,
         "holes": 15,
         "read_share": 0.444444,
-        "note": "Estimated division of the full primary body. Each open field of unknown extent, conjecture, supplied word and bracketed exclusion counts as a hole."
+        "note": "Estimated division of the full primary body. Each open field of unknown extent, conjecture, supplied word and bracketed exclusion counts as a hole.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2334 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-15",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Borderline. Read texts/K7/reading.txt and translation.txt as sentences: an order to leave [Fastov] so as to be in Belaya [Tserkov], and an exchange of two-wheeled carts. 12/27 words, 15 holes; content words приказываю, выехать, Белой, обмен, двуколок are strict, the departure place rests on one reception. Whole-text validator verdict is 'weak'. Scans not re-read; replay.py reproduced."
+        }
       }
     ],
     "fraction_read": 0.444444,
