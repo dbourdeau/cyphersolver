@@ -252,10 +252,10 @@
    "transcription",
    "key extended or corrected"
   ],
-  "fraction_read": 0.846,
+  "fraction_read": 0.895,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "682 read of 806 cipher words of reading_R3764.md (566 of 632), reading_R3767.md (69 of 121) and reading_R3768.md (47 of 53) by count_words.py (COUNTS.json); clear words not counted; words with a supplied or changed letter, a doubtful sign or a reader's guess are holes.",
+  "fraction_read_source": "613 read of 685 cipher words of reading_R3764.md (566 of 632) and reading_R3768.md (47 of 53) by count_words.py (COUNTS.json); R3767 (69 of 121, 57.0%) is recorded as decoded, not read and is not counted; clear words not counted; words with a supplied or changed letter, a doubtful sign or a reader's guess are holes.",
   "verification": ["historical consistency", "statistical test"],
   "provenance": "contributed",
   "gaps": [
@@ -317,6 +317,12 @@
     "translation": "translation_R3764.md",
     "language": "it",
     "state": "read in part",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1966 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-15",
+     "note": "Italian sentences build from the unspaced decryption with holes bracketed; 15th-century spelling; not independent of the key reading."
+    },
     "read_share": 0.896,
     "cipher_words": 632,
     "holes": 66,
@@ -331,8 +337,7 @@
     "reading": "reading_R3767.md",
     "translation": "translation_R3767.md",
     "language": "it",
-    "state": "read in part",
-    "read_share": 0.57,
+    "state": "decoded, not read",
     "cipher_words": 121,
     "holes": 52,
     "summary": "Foot soldiers and money are needed; with two hundred foot (doubtful) the enemy would leave the enterprise for now; the ways to send men and money: by Fosdinovo, a castle (doubtful), Sarzana through the Fregosi, or Lerici through the Catalans; without provision things will go badly. 52 of 121 words rest on signs read after the test (the clerk's A, which falls on the key's S sign; the open S) and are holes.",
@@ -347,6 +352,12 @@
     "translation": "translation_R3768.md",
     "language": "it",
     "state": "read in part",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1966 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-15",
+     "note": "Italian sentences build from the unspaced decryption with holes bracketed; 15th-century spelling; not independent of the key reading."
+    },
     "read_share": 0.887,
     "cipher_words": 53,
     "holes": 6,

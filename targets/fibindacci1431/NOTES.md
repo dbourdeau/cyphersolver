@@ -1,6 +1,6 @@
 # Bindaccio Fibindacci da Ricasoli, Florentine commissioner at Pontremoli, to the Dieci di Balìa, 4 March 1431: a two-page cipher letter read with Gabbrielli's key 5 (DECODE R3764, key R5691)
 
-Status: in progress. Read in part: 682 of 806 cipher words over three letters by the strict count (84.6%): R3764 566 of 632 (89.6%), R3767 69 of 121 (57.0%), R3768 47 of 53 (88.7%).
+Status: in progress. Read in part: 613 of 685 cipher words in R3764 and R3768 by the strict count (89.5%): R3764 566 of 632 (89.6%), R3768 47 of 53 (88.7%). R3767 (69 of 121, 57.0%) is below the 60% floor and is recorded as decoded, not read; with it the three letters count 682 of 806 (84.6%).
 Key state: P. D. Gabbrielli's 19th-century table "Fibindaccius (de) Bindaccius de Ricasolis" (key 5 of his *Chiavi delle cifre*, vol. 1), transcribed twice and applied unchanged in the decryption. The reading proposes two values the table lacks (an open S = d; the sign λ = per), both counted as holes.
 
 ## Added: two letters of the same filza in the same table (R3767, R3768) (read first for these two)
