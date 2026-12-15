@@ -14,6 +14,30 @@
    ],
    "rows": [
     {
+     "target": "**The JULES notices**, two personal notices in Le Matin, Paris, 21 and 23 May 1897, to a woman called *ma grande aimée* and *ma chérie*, p. 4 (Gallica; catalogue #9661-9662, class C)",
+     "date": "May 1897",
+     "landed": "14 Dec 2026",
+     "extent": "17 of 17 cipher words",
+     "result": "**Key recovered from the ciphertext alone**: a Caesar shift of one on single words inside clear French (*hsboef* = *grande*, *tbnfej* = *samedi*). A sweep of every Petite correspondance of Le Matin 1884-1942 with all 25 shifts found no other notice in this key. To *ma grande aimée*, *ma chérie*: *Lundi dîner et toujours t'aimer.* Both notices transcribed from the facsimiles. Statistical test: pass (94 letters, z 5.7). Open: the people.",
+     "where": "[`targets/lematin1897jules/`](targets/lematin1897jules/) · [write-up](https://cyphersolver.com/lematin1897jules.html)"
+    },
+    {
+     "target": "**L. 13 and the man called mon aimé**, two personal notices in Le Matin, Paris, 13 Dec 1895 and 13 Jan 1896, p. 4 (Gallica; catalogue #9659-9660, class C)",
+     "date": "Dec 1895-Jan 1896",
+     "landed": "14 Dec 2026",
+     "extent": "35 of 37 cipher words (short-text floor; 2 marked one-letter slips)",
+     "result": "**Key recovered from the ciphertext alone**: Atbash. A sweep of every Petite correspondance of Le Matin 1893-1897 with Atbash found no other notice in this key. To a man called *mon aimé*: *Je ne sais si nos deux vies seront touj. sépar. ; [m]ais tu as ma plus intime et soucieuse tendr.* Both notices transcribed from the facsimiles. Statistical test: pass (139 letters, z 7.7). Open: the people.",
+     "where": "[`targets/lematin1895l13/`](targets/lematin1895l13/) · [write-up](https://cyphersolver.com/lematin1895l13.html)"
+    },
+    {
+     "target": "**M. M. / M. and the woman he calls adorée**, two personal notices in Le Matin, Paris, 13 and 19 Jan 1895, p. 4 (Gallica; catalogue #9646-9647, class C)",
+     "date": "Jan 1895",
+     "landed": "14 Dec 2026",
+     "extent": "partial (46 of 51 cipher words, 90.2%)",
+     "result": "**Key recovered from the ciphertext alone**: a mixed-alphabet substitution (plain u written x or z), rebuilt from *osaplej* = *janvier* after the day numbers and the pattern of *yfxofxjv* = *toujours*. Read in part: 46 of 51 groups read directly; 5 after a marked one-letter correction of the print (counted as holes). A man to the woman he calls *adorée*: *Es-tu malade ? ... J'irai diman[c]he te vo[i]r. Je t'aime.* Both notices transcribed again from the facsimiles. Statistical test: pass (217 letters, z 6.9). Open: the five slips; the people.",
+     "where": "[`targets/lematin1895m/`](targets/lematin1895m/) · [write-up](https://cyphersolver.com/lematin1895m.html)"
+    },
+    {
      "target": "**S.M.S. Dresden → Admiralstab (\"Pugio Berlin\")**, Verkehrsbuch radio telegram, NARA RG 242 T1022 roll 1126 frame 41 (catalogue 3145)",
      "date": "10 Apr 1913",
      "landed": "13 Dec 2026",

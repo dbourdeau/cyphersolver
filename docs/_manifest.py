@@ -2530,6 +2530,21 @@ PAGES = [
          blurb='Two cipher telegrams from It&ocirc; Miyoji to the Prime Minister, in the National Diet Library&rsquo;s It&ocirc; Hirobumi Papers (344-5 and 344-7), in a reciprocal substitution of katakana. The table was rebuilt from the clear and cipher copies of Sameshima&rsquo;s telegram of 23 August 1896 filed in the same folder; two entries (&#12501; and &#12511;) were fixed from the telegrams themselves. Both read as continuous Japanese: a draft ordinance on the costs of civil administration, and an opinion on an ordinance for occupied territory. Contributed by Craig Vander Galien with AI tools.',
          quote='&ldquo;Lieutenant General Kawakami has asked me to obtain your views.&rdquo;',
          rights='National Diet Library, It&ocirc; Hirobumi Papers (public domain mark); transcription, key and reading by Craig Vander Galien with AI tools'),
+    dict(slug='lematin1895m', label='The M. notices in Le Matin 1895', year='January 1895', footer_date='December 2026', y=1895.04, place='Paris', st='partial', stt='key from the ciphertext',
+         title='The M. notices in Le Matin, January 1895',
+         blurb='Two notices in the personal column of Le Matin, from a man to the woman he calls <em>ador&eacute;e</em>, almost wholly in a mixed-alphabet substitution. The key was rebuilt from the notices alone, starting from <em>janvier</em> after a day number and the pattern of <em>toujours</em>. It reads 46 of the 51 words as printed, and the other five after correcting one letter of the print.',
+         quote='&ldquo;Es-tu malade ? &hellip; J&rsquo;irai diman[c]he te vo[i]r. Je t&rsquo;aime.&rdquo;',
+         rights='Le Matin, Paris, 13 and 19 January 1895, via Gallica (BnF); key and reading by Cyphersolver with Claude Opus 5.5'),
+    dict(slug='lematin1895l13', label='The L. 13 notices in Le Matin 1895-96', year='December 1895&ndash;January 1896', footer_date='December 2026', y=1895.95, place='Paris', st='solved', stt='key from the ciphertext',
+         title='The L. 13 notices in Le Matin, 1895&ndash;1896',
+         blurb='Two notices headed L. 13 in the personal column of Le Matin, addressed to a man called <em>mon aim&eacute;</em>, written wholly in Atbash, the alphabet read backwards. Every word is deciphered: 35 of 37 as printed, two after a one-letter correction.',
+         quote='&ldquo;Je ne sais si nos deux vies seront touj. s&eacute;par.&nbsp;; [m]ais tu as ma plus intime et soucieuse tendr.&rdquo;',
+         rights='Le Matin, Paris, 13 December 1895 and 13 January 1896, via Gallica (BnF); key and reading by Cyphersolver with Claude Opus 5.5'),
+    dict(slug='lematin1897jules', label='The JULES notices in Le Matin 1897', year='May 1897', footer_date='December 2026', y=1897.39, place='Paris', st='solved', stt='key from the ciphertext',
+         title='The JULES notices in Le Matin, May 1897',
+         blurb='Two notices headed JULES in the personal column of Le Matin, to a woman called <em>ma ch&eacute;rie</em>: clear French with the endearments and the days of meeting in a Caesar shift of one. All 17 cipher words are deciphered as printed.',
+         quote='&ldquo;Lundi d&icirc;ner et toujours t&rsquo;aimer.&rdquo;',
+         rights='Le Matin, Paris, 21 and 23 May 1897, via Gallica (BnF); key and reading by Cyphersolver with Claude Opus 5.5'),
     dict(slug='lematin1895auffay', label='The B. B. notices in Le Matin 1895', year='February&ndash;August 1895', footer_date='December 2026', y=1895.63, place='Paris', st='partial', stt='key from the ciphertext',
          title='The B. B. notices in Le Matin, February&ndash;August 1895',
          blurb='Twenty notices in the personal column of Le Matin, from a soldier and the young woman he is courting, with 90 words in cipher among clear French. Each letter is moved 15 places along the alphabet; the shift was recovered from two pattern words of the series, <em>toujours</em> and <em>je t&rsquo;aime</em>. It reads 73 of the 90 words as printed, and 15 more after correcting a printing slip: <em>consign&eacute;</em>, <em>permission</em>, <em>man&oelig;uvre</em>, <em>oncle</em>, <em>m&egrave;re</em>, <em>embrasser</em>, <em>Auffay</em>.',
@@ -5240,6 +5255,9 @@ IMAGES['infantemanuel1723'] = None
 IMAGES['redcode1898'] = ('redcode1898_codebook.jpg', 'The Red Code, page 384, entries 50 to 62: entry 59 is Maine', 'National Archives (NARA), The Cipher of the Department of State (1876), microfilm T1171 roll 1, image 0382 (printed page 384), public domain; catalog.archives.gov')
 IMAGES['figaro1881jeannette'] = ('figaro1881jeannette_notice.jpg', 'The Jeannette notice as printed, Le Figaro, 7 October 1881', 'Le Figaro, 7 October 1881, Biblioth&egrave;que nationale de France, via Gallica; crop by Didier M&uuml;ller (apprendre-en-ligne.net)')
 IMAGES['figaro1882linette'] = ('figaro1882linette_notice.jpg', 'The Linette notice as printed, Le Figaro, 10 October 1882', 'Le Figaro, 10 October 1882, Biblioth&egrave;que nationale de France, via Gallica; crop by Didier M&uuml;ller (apprendre-en-ligne.net)')
+IMAGES['lematin1895m'] = ('lematin1895m_notice.jpg', 'The M. M. and M. notices as printed, Le Matin, 13 and 19 January 1895', 'Le Matin, 13 and 19 January 1895, p. 4, Biblioth&egrave;que nationale de France, via Gallica')
+IMAGES['lematin1895l13'] = ('lematin1895l13_notice.jpg', 'The L. 13 notices as printed, Le Matin, 13 December 1895 and 13 January 1896', 'Le Matin, 13 December 1895 and 13 January 1896, p. 4, Biblioth&egrave;que nationale de France, via Gallica')
+IMAGES['lematin1897jules'] = ('lematin1897jules_notice.jpg', 'The JULES notices as printed, Le Matin, 21 and 23 May 1897', 'Le Matin, 21 and 23 May 1897, p. 4, Biblioth&egrave;que nationale de France, via Gallica')
 IMAGES['lematin1895auffay'] = ('lematin1895auffay_notice.jpg', 'The B. B. notice as printed, Le Matin, 19 August 1895', 'Le Matin, 19 August 1895, p. 4, Biblioth&egrave;que nationale de France, via Gallica')
 IMAGES['figaro1887polyphone'] = ('figaro1887polyphone_5955.jpg', 'The notice of 12 September 1887 as printed, Le Figaro', 'Le Figaro, 12 September 1887, Biblioth&egrave;que nationale de France, via Gallica; crop by Didier M&uuml;ller (apprendre-en-ligne.net)')
 IMAGES['serristori1538'] = None
