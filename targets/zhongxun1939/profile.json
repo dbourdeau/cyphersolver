@@ -146,18 +146,14 @@
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "not a cipher",
   "key": "recovered",
-  "method": "read with known key",
+  "method": "not applicable",
   "method_basis": "The training text prints the keys, the rules and the clear text of its exercises; the replay applies them unchanged.",
   "first_break": false,
   "contribution": [
    "transcription"
   ],
-  "fraction_read": 1.0,
-  "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
-  "fraction_read_source": "decryption.tsv: 12 of 12 groups of the two printed received telegrams (1B, 2B) decrypted to 信仰三民主義",
   "codes_open": {
    "open": 0,
    "total": 12,
@@ -195,7 +191,8 @@
     "reading": "reading.md",
     "translation": "reading.md",
     "language": "zh",
-    "state": "read",
+    "state": "not prose",
+    "note": "A printed exercise telegram of a training text; the clear text 信仰三民主義 is printed as the answer. Not prose and not a message.",
     "read_share": 1.0,
     "summary": "The clear text 信仰三民主義, enciphered with the running key 82495 as a decryption exercise."
    },
@@ -207,7 +204,8 @@
     "reading": "reading.md",
     "translation": "reading.md",
     "language": "zh",
-    "state": "read",
+    "state": "not prose",
+    "note": "A printed exercise telegram of a training text; the clear text 信仰三民主義 is printed as the answer. Not prose and not a message.",
     "read_share": 1.0,
     "summary": "The clear text 信仰三民主義, enciphered by the chained (autokey) method from 6937 as a decryption exercise."
    }
