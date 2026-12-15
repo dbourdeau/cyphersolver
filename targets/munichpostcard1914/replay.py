@@ -19,20 +19,26 @@ HERE = Path(__file__).resolve().parent
 SOURCES = {"transcription": "transcription.txt", "key": "key.json", "reading": "reading.md"}
 DIVIDED = True
 
-# Words in Pavuk's hcp-1080 notes, by row, in the spelling used here. He gave them as tentative (tot?, dät, mir, genieren).
+# Words in Pavuk's hcp-1080 notes, by row, counting tentative readings and spelling variants.
 PAVUK = {
     "01": "mein verl", "02": "die mich sehr freute freue mich", "03": "mutti über erfreut über",
     "04": "man wohl nicht mehr reden ich tät mich", "05": "tod geniren an ihrer stelle mutti",
-    "06": "ich morgen komme hier nur", "07": "bett", "08": "der kälte", "09": "dein sah gestern die",
+    "06": "ich morgen komme hier nur", "07": "bett", "08": "der kälte was", "09": "dein sah gestern die",
     "10": "das bildschön", "11": "vornehm samstag sahen wir", "12": "den der braunschweigs er",
     "13": "ist goldig sie halt eine", "14": "beide aber sehr symbathisch", "15": "schon seit jahren an einer",
     "17": "ich", "18": "viele bussis",
 }
 
-# Where the 2022 solution (Armin Krauß, with Thomas and Norbert) has another wording. It was found after this reading.
-CIPHERBRAIN = {"03.5": "N/Val/z. (???)", "04.5": "reten", "05.2": "tot", "07.4": "Kirche(?) Kriegerl(?)",
-               "09.6": "Dörring Kinder", "13.6": "willi’er(?)", "13.7": "Natter", "14.4": "sympathisch",
-               "16.1": "Rasch", "Margin.1": "Lmirnchi, Zwirnchi"}
+# Compare words, ignoring punctuation and case. Include the later amendments to Krauß's first pass.
+CIPHERBRAIN = {
+    "02.7": "wenn (#9)", "03.1": "Mutti (#9)", "03.3": "erfreudt (#5), erfreut (#9)",
+    "03.5": "N/Val/z. (???) (#9)", "03.6": "kann (#9)", "04.1": "war (#5), man (#9)",
+    "04.5": "reten (#5), reden (#9)", "05.2": "tot", "07.4": "Kirche(?) Kriegerl(?)",
+    "09.6": "Dörring Kinder", "12.2": "Ei(?)lug (#5), Einzug (#7)",
+    "12.4": "braun schweigts(?) (#5), Braunschweig’s (#7)",
+    "13.6": "willi’er(?)", "13.7": "Natter", "14.4": "sympathisch",
+    "15.7": "Herz(?)-Neurose", "16.1": "Rasch", "Margin.1": "Lmirnchi (#5), Zwirnchi (#6)",
+}
 
 
 def read(name):
@@ -97,13 +103,11 @@ def validation():
 
 
 def value_table():
-    """Every sign, the letters read for it, and where each letter other than the first value is read."""
+    """List every occurrence for signs read in more than one way and for the two y signs."""
     text = reading()
     seen = collections.defaultdict(lambda: collections.defaultdict(list))
     for label, (word,) in mechanical():
         letters = plain(text[label])
-        if any(v is None for _, v in word) and len(letters) != len(word):
-            continue
         assert len(letters) == len(word), (label, letters, word)
         for (sign, first), letter in zip(word, letters):
             allowed = {first, *POLYPHONY.get(sign, [])} | ({"j"} if sign == ":" else set())
@@ -112,7 +116,7 @@ def value_table():
     rows = ["sign\tfirst value\tletter read\ttimes\tgroups"]
     for sign in values:
         for letter, at in sorted(seen[sign].items(), key=lambda x: (x[0] != values[sign], x[0])):
-            where = "throughout" if letter == values[sign] and sign != "y" else " ".join(at)
+            where = " ".join(at) if len(seen[sign]) > 1 or sign == "y" else "throughout"
             rows.append(f"{sign}\t{values[sign] or '-'}\t{letter}\t{len(at)}\t{where}")
     return "\n".join(rows) + "\n"
 
@@ -159,5 +163,6 @@ if __name__ == "__main__":
     print(f"{len(table) - len(doubtful)} of {len(table)} cipher groups sure, {len(doubtful)} doubtful, 0 left unread")
     print("Doubtful:", "; ".join(f"{t[0]} {t[3]}" for t in doubtful))
     print(f"{len(first)} sure groups use first values only, {len(table) - len(doubtful) - len(first)} need a second value")
-    print(f"{sum(t[6] == 'yes' for t in table)} of the words were already in Pavuk's notes")
+    print("Sure groups with multiple listed spellings:", sum(t[4] == "sure" and len(t[5].split()) > 1 for t in table))
+    print(f"{sum(t[6] == 'yes' for t in table)} groups have counterparts in Pavuk's notes, including tentative readings")
     print("Symbols:", sum(len(w) for _, (w,) in mechanical()))

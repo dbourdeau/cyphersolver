@@ -6,15 +6,15 @@
 - 5 and 6, Armin Krauß: nearly the whole text, with the note that 3 stands for m and w and 9 for g and k.
 - 7, Thomas: *Samstag sahen wir den Einzug der Braunschweig's*. Comment 8, Krauß: 0 stands for l and z.
 - 9, Thomas: *Freue mich wenn Mutti über 20 Kr erfreut! … kann man wohl nicht mehr reden!*
-- 10, Krauß: *12° in den Zimmern!!* Comment 11, Schmeh: solved.
+- 10, Krauß: *12° in den Zimmern!!* On 24 May Schmeh acknowledged the solution in comment 11.
 
-The [English version](https://scienceblogs.de/klausis-krypto-kolumne/a-coded-postcard-from-1914/) of the post has no comments and still asks for a solution. We found both pages on 15 December 2026 with a web search for the recipient's name. The search of 12 December, made while Google was unavailable, missed them. The full reading here was complete by then, and only *Kr.* was taken from the comments. [NOTES.md](NOTES.md) compares the two.
+The [English version](https://scienceblogs.de/klausis-krypto-kolumne/a-coded-postcard-from-1914/) of the post has no comments and still asks for a solution. We found both pages on 15 December 2026 with a web search for the recipient's name. The search of 12 December, made while Google was unavailable, missed them. The cipher reading preceded the discovery of the comments. We took the clear letters *Kr.* from them. [NOTES.md](NOTES.md) compares the two.
 
-Nothing here is claimed as a first decipherment. This folder adds a sign-by-sign transcription, a key table with every place of each second value, a replay, a translation, and different readings for *Milli Eynatten*, *Recht* and *Zwirndli*.
+Nothing here is claimed as a first decipherment. This folder adds a sign-by-sign transcription, a key table with every place of each second value, a replay, a translation, and a comparison of the proposed *[Milli] [Eynatten]*, *Recht* and *[Zwirndli]* with the earlier readings.
 
 ## Other work and searches
 
-[Catalogue 5475](https://cyphersolver.com/solve/5475.html) described the card as unread apart from [Tomáš Pavuk's partial solution, JOPPA5/hcsolve hcp-1080](https://github.com/JOPPA5/hcsolve/blob/48e850e25723f701fed87fd7fec1f8c95861aee6/ciphers/hcp-1080/SOLUTION.md). His [notes](https://github.com/JOPPA5/hcsolve/blob/48e850e25723f701fed87fd7fec1f8c95861aee6/ciphers/hcp-1080/NOTES.md) give the key, Saturday clause, tentative family name and middle of the health sentence. The October GPT run supplied SAMSTAG. The word table ([words.tsv](words.tsv)) marks the 65 words that his notes already had.
+[Catalogue 5475](https://cyphersolver.com/solve/5475.html) described the card as unread apart from [Tomáš Pavuk's partial solution, JOPPA5/hcsolve hcp-1080](https://github.com/JOPPA5/hcsolve/blob/48e850e25723f701fed87fd7fec1f8c95861aee6/ciphers/hcp-1080/SOLUTION.md). His [notes](https://github.com/JOPPA5/hcsolve/blob/48e850e25723f701fed87fd7fec1f8c95861aee6/ciphers/hcp-1080/NOTES.md) give the key, Saturday clause, tentative family name and middle of the health sentence. The October GPT run supplied SAMSTAG. The word table ([words.tsv](words.tsv)) marks 66 groups with counterparts in his notes, including tentative readings, spelling variants and the unfinished *Mutt=* in row 5.
 
 Google web search was unavailable on 12 Dec; checked with a separate web search engine, Google Books, Cyphersolver, JOPPA5, HCPortal logs.
 

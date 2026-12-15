@@ -60,8 +60,8 @@
     "prior_solution": {
       "exists": "online",
       "found": "after reading",
-      "used": false,
-      "where": "Solved on 20 May 2022 by Armin Krauß, with Thomas and Norbert, in the comments to Klaus Schmeh's post of 19 May 2022: https://scienceblogs.de/klausis-krypto-kolumne/2022/05/19/eine-verschluesselte-postkarte-aus-dem-jahr-1914/ . Found on 15 December 2026 after this reading was complete. Only the clear letters Kr. were taken from it. JOPPA5's partial key and fragments of October 2026 (hcp-1080) were known before the attempt and used: https://github.com/JOPPA5/hcsolve/blob/48e850e25723f701fed87fd7fec1f8c95861aee6/ciphers/hcp-1080/NOTES.md . See PRIOR_ART.md. Live DECODE requires a login."
+      "used": true,
+      "where": "Solved on 20 May 2022 by Armin Krauß, with Thomas and Norbert, in the comments to Klaus Schmeh's post of 19 May 2022: https://scienceblogs.de/klausis-krypto-kolumne/2022/05/19/eine-verschluesselte-postkarte-aus-dem-jahr-1914/ . Found on 15 December 2026 after this reading was complete. We took the clear letters Kr. from that thread. JOPPA5's partial key and fragments of October 2026 (hcp-1080) were known before the attempt and used: https://github.com/JOPPA5/hcsolve/blob/48e850e25723f701fed87fd7fec1f8c95861aee6/ciphers/hcp-1080/NOTES.md . See PRIOR_ART.md. Live DECODE requires a login."
     },
     "inputs": [
       "images",
@@ -70,7 +70,7 @@
       "crib"
     ],
     "attack": "published key",
-    "human_role": "OpenAI GPT-6.3 Astra made the first copy with the SAMSTAG clue in view and used JOPPA5's table for two passages. OpenAI Codex checked the image and prepared the first files. Anthropic Claude Opus 5.5 re-read every row on the scan, corrected the transcription, completed the reading and translation, and found the 2022 solution. No human collation is claimed.",
+    "human_role": "OpenAI GPT-6.3 Astra made the first copy with the SAMSTAG clue in view and used JOPPA5's table for two passages. OpenAI Codex checked the image and prepared the first files. Anthropic Claude Opus 5.5 re-read every row on the scan, corrected the transcription, completed the reading and translation, and found the 2022 solution. OpenAI Codex checked the scan and the earlier solutions in an internal review and marked six more groups doubtful. No human collation is claimed.",
     "models": [
       "OpenAI GPT-6.3 Astra",
       "Anthropic Claude Opus 5.5",
@@ -109,7 +109,7 @@
     {
       "date": "2026-12-15",
       "kind": "reading",
-      "what": "Read the whole card with Pavuk's values and second values for 0, 1, 2, 3 and 9. 101 of 111 cipher groups are sure, ten are marked doubtful, none is unread. Before: 8 of 113.",
+      "what": "Read the whole card with Pavuk's values and second values for 0, 1, 2, 3 and 9. After internal review we count 95 of 111 cipher groups as sure. We mark 16 doubtful and leave none unread. The first version counted 8 of 113 as sure.",
       "result": "worked"
     },
     {
@@ -118,13 +118,13 @@
       "technique": [
         "statistical test"
       ],
-      "what": "control.py: with the key, 50 of 69 groups of four or more signs have a spelling in the German word list. 2,000 keys with the same value sets dealt at random gave 5.8 on average and 24 at most.",
+      "what": "control.py: The key gives a possible German word for 50 of 69 fully valued groups of four or more signs. Two more groups contain blots. With y fixed and vowel and consonant sets shuffled separately, 2,000 keys averaged 5.8 hits and reached at most 24.",
       "result": "worked"
     },
     {
       "date": "2026-12-15",
       "kind": "literature search",
-      "what": "Found the solution published on Cipherbrain on 20 May 2022, after the reading was complete. The two differ in four groups (Milli, Eynatten, Recht, Zwirndli) and in some spellings.",
+      "what": "Found the solution published on Cipherbrain on 20 May 2022, after the reading was complete. See words.tsv for the differences and later amendments, including the disputed names, Recht, the quoted compound and the margin.",
       "result": "worked"
     },
     {"date": "2026-12-15", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 513 tokens, 21 types, de-modern order 4: reading -3.082 per letter; random keys -6.518 (z 8.2); key annealed onto shuffled ciphertext best -4.369 (mean -4.454, z 30.3); annealer on the real text -3.082. Verdict: pass.", "result": "worked"}
@@ -152,14 +152,14 @@
       {
         "who": "pavuk",
         "role": "key or decipherment used",
-        "note": "JOPPA5 hcp-1080. Partial key and 65 of the 111 words, with SAMSTAG credited there to an earlier GPT run.",
+        "note": "JOPPA5 hcp-1080. Partial key and 66 of the 111 groups counting tentative readings and variants, with SAMSTAG credited there to an earlier GPT run.",
         "source": "https://github.com/JOPPA5/hcsolve/blob/48e850e25723f701fed87fd7fec1f8c95861aee6/ciphers/hcp-1080/NOTES.md"
       },
       {
         "who": "thomas_cb",
         "role": "prior solution",
         "date": "2022-05-20",
-        "note": "Comments 7 and 9 on Cipherbrain: Einzug der Braunschweig's, and the sentence on Mutti and the 20 Kr. The main solver in that thread is Armin Krauß (comments 5, 6, 8 and 10), who has no contributors.json entry yet.",
+        "note": "Comments 7 and 9 on Cipherbrain: Einzug der Braunschweig's, and the sentence on Mutti and the 20 Kr. The main solver in that thread is Armin Krauß (comments 5, 6, 8 and 10), who has no contributors.json entry yet. Norbert supplied the opening and closing clues in comment 4.",
         "source": "https://scienceblogs.de/klausis-krypto-kolumne/2022/05/19/eine-verschluesselte-postkarte-aus-dem-jahr-1914/"
       },
       {
@@ -173,6 +173,31 @@
     "key_file": "key.json",
     "gaps": [
       {
+        "item": "Val.",
+        "blocker": "too-short",
+        "detail": "The three signs allow Val., Vaz., Nal. and Naz. It occurs once without an expansion."
+      },
+      {
+        "item": "tät’ and Tod",
+        "blocker": "too-short",
+        "detail": "The strokes also allow dialect dät’ and the spelling tot. Neither form recurs in the same phrase."
+      },
+      {
+        "item": "Second m of komme",
+        "blocker": "illegible",
+        "detail": "The fourth sign resembles both 3 and 5. The sentence favors komme."
+      },
+      {
+        "item": "Kirchenkriegerl",
+        "blocker": "too-short",
+        "detail": "One quoted expression. The initial resembles both 7 and 9. There is no parallel to settle the reading or the joke."
+      },
+      {
+        "item": "Eynatten",
+        "blocker": "too-short",
+        "detail": "The signs favor this surname over Natter, but the y occurs only twice, and 2 and both upright strokes have other values. The card gives no second occurrence."
+      },
+      {
         "item": "Last letters of kann and ungemütlich",
         "blocker": "illegible",
         "detail": "The signs are smeared at the right edge."
@@ -180,7 +205,7 @@
       {
         "item": "I., d., f. and K. in row 1",
         "blocker": "too-short",
-        "detail": "Single letters. The phrase Ich danke für reizende Karte decides them, and the 2022 solution expands them in the same way."
+        "detail": "Single letters. The phrase Ich danke für reizende Karte suggests them, and the 2022 solution expands them in the same way."
       },
       {
         "item": "Törring or Dörring",
@@ -195,12 +220,12 @@
       {
         "item": "Milli, Willi or Mizzi",
         "blocker": "too-short",
-        "detail": "The signs allow all three. Eine asks for a woman's name, which leaves Milli or Mizzi."
+        "detail": "The signs permit all three. The phrase suggests a feminine name but cannot settle the spelling."
       },
       {
         "item": "Zwirndli",
         "blocker": "too-short",
-        "detail": "The signs are clear, but this nickname occurs once and nothing else confirms it."
+        "detail": "The ending favors dli. The fifth sign is heavy and no second occurrence confirms the nickname."
       },
       {
         "item": "Blot at the lower edge",
@@ -208,7 +233,7 @@
         "detail": "The scan ends at the cut. It may be a stain."
       }
     ],
-    "fraction_read": 0.9099099099099099,
+    "fraction_read": 0.8558558558558559,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
     "fraction_read_source": "replay.py: cipher groups without a bracket in reading.md, double-bracket spans only. Clear writing (20 Kr., 12°) is left out.",
@@ -223,11 +248,11 @@
         "language": "de",
         "state": "read in part",
         "summary": "The writer thanks Vera for a card, promises to write to Mutti tomorrow, describes the Törring (or Dörring) children and the Brunswick couple, and complains of a long-standing Herzneurose and of the cold.",
-        "read_share": 0.9099099099099099,
+        "read_share": 0.8558558558558559,
         "cipher_markup": "⟦⟧",
         "cipher_words": 111,
-        "holes": 10,
-        "note": "Ten doubtful groups count as holes: the four single letters of the opening, two words with a smeared last sign, wir/mir, and the names Törring, Milli and Zwirndli. No group is left unread."
+        "holes": 16,
+        "note": "The 16 marked groups are four initials, Val., kann, tät’, Tod, komme, Kirchenkriegerl, Törringkinder, wir, Milli, Eynatten, ungemütlich and Zwirndli. No group is left unread."
       }
     ],
     "first_break": false

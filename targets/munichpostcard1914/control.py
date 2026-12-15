@@ -2,9 +2,9 @@
 
     python targets/munichpostcard1914/control.py
 
-Counts the cipher groups of four or more signs that have at least one spelling in the repository's German word list,
+Counts the fully valued cipher groups of four or more signs that have at least one spelling in the repository's German word list,
 over all listed values. Then repeats the count with the value sets dealt out at random among the same signs: vowels
-among the vowel signs, consonant sets among the consonant signs. 2,000 random keys, fixed seed.
+among the vowel signs, consonant sets among the consonant signs, y fixed. 2,000 random keys, fixed seed.
 """
 import gzip
 import json
