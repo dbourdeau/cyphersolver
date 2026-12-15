@@ -228,3 +228,5 @@ William L. L. Williams V (with Google Gemini and Claude). Gemini proposed fixes 
 - #5974 00212R L04: `dher{+u}ti` -> `dheruti`. Code 39 is u in the key, so the u is not supplied.
 
 Replay: 454 -> 458 of 480 cipher words (94.6% -> 95.4%); no other line changes. Not applied: Gemini's four key changes from glosses on other folios (`key_updates_proposed_unapplied.tsv`, not human-checked) and the candidates in `candidate_fixes_unapplied.tsv`. `profile.json` (read share, credits) is left to the reviewer. Answers and the key written before them: `williams_blindcheck_20261214/`.
+
+Maintainer note on PR #2325 (15 Dec 2026): `profile.json` now records fraction_read 0.954 (the replay count, 458 of 480) with a step and the williamsv credit (verification). The state stays read in part (`Status: in progress`): the 0.954 crosses the 95% line by four words, on two single-reader digit reads (300 and 190) and two removals of supplied-letter marks (måge, dheruti) that no image check covers, and the read bar also needs every letter read: 22 holes and the writer's slips are still named in Remaining gaps. The two digits were not looked at on the Riksarkivet image by the reviewer.
