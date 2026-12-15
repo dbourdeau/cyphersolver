@@ -1,0 +1,19 @@
+{
+  "system": "三字密碼 (three-character code) with 商數表 (quotient table), 1938",
+  "divisor": 9999,
+  "divisor_note": "Agreed between the parties; the instructions say this number can be changed at any time (此數可隨時變化).",
+  "plain_code": "standard Chinese telegraph code, four digits per character (targets/sunyatsen/tw.csv)",
+  "tables_per_page": 6,
+  "table_order": "(1)(2)(3) down the left, (4)(5)(6) down the right; column-1 values run on by ten per table in that order",
+  "rows": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "0"],
+  "sections": {
+    "11": {"first_value": 9380, "images": "P.10-P.20"},
+    "12": {"first_value": 21080, "images": "P.21-P.30"},
+    "16": {"first_value": 234085700, "images": "P.31-P.40"}
+  },
+  "digit_columns": {
+    "note": "Columns 2-8 give, for each of the seven low digits of the quotient (millions down to units), the row in which that digit stands. As filed, every column reads 0-9 down rows 1-0, so the row label is the digit plus one, with 0 for 9.",
+    "row_of_digit": {"0": "1", "1": "2", "2": "3", "3": "4", "4": "5", "5": "6", "6": "7", "7": "8", "8": "9", "9": "0"}
+  },
+  "message_form": "page digit, table digit, 電晶 (remainder, four digits), 電鑰 (eight digits: row of the high part, then the rows of the seven low digits)"
+}
