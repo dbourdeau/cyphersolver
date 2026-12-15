@@ -1,6 +1,6 @@
 # Cardinal Sega's legation, Paris 1593: BnF fr. 3984 nos. 6 and 8 (catalogue no. 20)
 
-Status: in progress (waits on a comparison of Brice Dudout's readings with Tomokiyo, Cryptologia 43(1) 2019)
+Status: no. 8 read (15 Dec 2026, `texts/`, section at the end); no. 6 still open here
 
 Split 20 Oct 2026 from the old `targets/sega1593/`, whose work (17 Sept 2026) was on the Baudouin-Desportes letters
 ff. 186 and 189. That folder is now `targets/desportes1593/`; those letters were deciphered by Paolo Rosson
@@ -50,3 +50,44 @@ He aligned his no. 6 reading line by line on the reading in Tomokiyo's appendix,
 - Priority: Tomokiyo 2019 has the segmentation, the alphabet and the first reading of both items. Brice's own additions are nomenclator values that Tomokiyo leaves as numbers (426 Navarra, 017/617 Infanta, 002 S.S., 007 Spagna, among others) and a translation.
 
 Credited `dudout`, role "verification". Not re-checked here. The article itself is not copied, since it is a paywalled publication.
+
+## no. 8 read and checked on the image (William L. L. Williams V, 15 Dec 2026)
+
+Next step 2 asked for a check of no. 8 on the Gallica images. Done with Google Gemini and Claude.
+
+- **What no. 8 looks like.** Gallica views f42 (f. 22r, 29 lines) and f43 (f. 22v, 5 lines) carry continuous figures
+  only. There are no Latin letters, so the description above (Z separator; D, N, X nulls) does not fit this item. Nulls
+  are a dotted 0 and a crossed 2, 6 or 9.
+- **Transcription.** `texts/no8_transcription.txt`, 1,646 pairs and nulls, by Google Gemini from the 2000 px images.
+  Claude checked L01 figure by figure on the full-size image (no difference). Ten groups (eight nomenclator groups and two
+  letter pairs, L01-L24) were put to William L. L. Williams V as a forced-choice sheet with the answer key stored and
+  hashed first (`williams_blindcheck_20261215/`): 10/10. His one doubt: L06 group 16 (non) looks close to 26; 26 is
+  not in the key, and 16 gives « di non volere ».
+- **Key.** `texts/no8_key.md`: letters as row-column pairs with homophones for the vowels, four nulls, twelve
+  nomenclator groups. Recovered from the ciphertext; it matches what Brice Dudout reports of Tomokiyo 2019 for no. 8
+  (same consonants; 71 = o here, u in Tomokiyo). Tomokiyo 2019 keeps priority for the alphabet and the first reading.
+- **Reading.** `texts/no8_reading.md` and `texts/no8_en.md`. Sega reports the Suresnes conference: the League deputies
+  will not hear of Navarre; Paris, « poco meno che a fato disarmati », extends the truce ten days so as not to be
+  starved; rumour that Navarre will « simularsi catolico »; the Spanish ministers negotiate with the princes and
+  deputies « sempre casa mia et a la mia presenza ». Strict count (v10_relabel.measure): 344 words, 13 holes = 0.964.
+  Holes: groups 45, 30, 33 and the closing 12 06, which the key does not give, and the context-only values Navarra (75),
+  S.S. (34), quanto (25) and a framed 32 (read as Re Cattolico), all left as `[?...]`.
+- **Not done.** No. 6 is not transcribed here. Gemini's check of no. 6 f. 12r against Brice's reading is in the relay
+  bundle and is not applied.
+
+
+## Remaining gaps
+
+- no. 8: groups 45 (L02), 30 (L06), 33 (L23) and the closing 12 06, which the key does not give - blocker: open-codes; values would come from a sibling letter of the same cipher or from Tomokiyo's table (not seen here)
+- no. 8: the context-only values 75 (Navarra), 34 (S.S.), 25 (quanto) and the framed 32 (Re Cattolico), left as `[?...]` - blocker: open-codes; Tomokiyo 2019's appendix (print) is the check, paywalled and not seen here
+- no. 8: one value differs from Tomokiyo as reported by Brice Dudout, 71 = o here, u there - blocker: open-codes; settled only with his table
+- no. 6 (f. 12r) is not transcribed here; Brice Dudout's reading after Tomokiyo 2019 is credited, not re-checked, and Gemini's check of f. 12r in the relay bundle is not applied - blocker: workable; transcribe f. 12r from Gallica and decode with the no. 8 key
+
+## Escalation
+
+- [x] siblings: no. 6 and no. 8 of BnF fr. 3984 are the two items of this cipher; the neighbouring leaves were not paged for more
+- [n/a] clear-pages: no clear or postscript page accompanies no. 8 on f. 22r-v (continuous figures only)
+- [x] known-keys: Tomokiyo 2019's key as reported by Brice Dudout (the consonant table is the same; 71 differs) was compared; the table itself was not seen here
+- [x] print: Tomokiyo 2019 (Cryptologia 43(1)) was compared by Brice Dudout on 4 Nov 2026 (section above); the article and its appendix were not seen here, so 75, 34, 25 and 32 stay open
+- [x] key-rebuild: the key of no. 8 was recovered from the transcription (`texts/no8_key.md`), four nulls and twelve nomenclator groups, and checked on the image and by decryption
+- [x] retry: the unread groups were retried against the context; 45, 30, 33 and 12 06 give no word, 75, 34, 25 and 32 are kept as `[?...]`

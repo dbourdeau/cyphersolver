@@ -1,0 +1,77 @@
+# Thomas Funck (Constantinople, 1711, Riksarkivet 40006065 images 0070L-0070R)
+# Blind holdout replay using ONLY frozen 1711 Perman/Funck/Müllern key (verification/key_v1.tsv).
+# Tokens: 305 across 18 runs; Blind Reader A vs B agreement: 301/305 (98.69%).
+
+RUN_01 (17 codes):
+  CIPHER: 611 668 225 172 172 153 592 61 519 53 746 62 91 36 69 44 22
+  DECODE: med[668]tusendtatareläre[519]atillfyallest
+
+RUN_02 (49 codes):
+  CIPHER: 723 20 38 61 34 247 61 746 62 54 36 69 44 71 56 61 40 38 54 27 45 85 45 61 20 891 204 722 650 36 54 40 61 53 558 444 62 73 36 40 45 664 72 26 54 68 44 27 24
+  DECODE: widtienligetillfällenbegiärdtdetstorvizierenwillöfwerlägeahwadeffterfölgdochosäker[24]
+
+RUN_03 (24 codes):
+  CIPHER: 29 823 38 174 163 742 34 61 604 200 548 38 808 557 551 211 544 283 88 54 40 529 259 290
+  DECODE: [29][823]iti[163][742]ne[604]eraini[808]hwarifråndeingenannanwägaf[259]at
+
+RUN_04 (14 codes):
+  CIPHER: 294 517 80 550 554 150 78 173 34 26 91 34 61 79
+  DECODE: ängenomsk[550]hwilkenportensyanes
+
+RUN_05 (17 codes):
+  CIPHER: 734 26 38 22 53 650 204 26 37 72 35 70 205 34 490 39 440
+  DECODE: utisistaöfwerensnommelseneijhefter
+
+RUN_06 (18 codes):
+  CIPHER: 26 54 68 207 241 504 61 79 138 27 20 204 294 548 74 446 13 589
+  DECODE: säkdethetföres[138]rtenäninp[446]s[589]
+
+RUN_07 (42 codes):
+  CIPHER: 659 725 61 497 78 498 34 53 44 26 138 27 20 61 34 38 34 69 44 734 588 61 85 586 34 53 211 18 85 53 34 55 20 53 36 53 34 62 53 36 69 52
+  DECODE: om[725]efienderfinnnaes[138]rteninleuti[588]etkundnadeutanåtalanfalla
+
+RUN_08 (10 codes):
+  CIPHER: 56 61 35 54 59 20 38 65 53 712
+  DECODE: bemä[59]tigasig
+
+RUN_09 ( 8 codes):
+  CIPHER: 45 61 26 88 61 34 80 61
+  DECODE: deswenske
+
+RUN_10 (22 codes):
+  CIPHER: 79 11 38 61 36 62 259 72 20 175 102 34 71 38 166 742 34 61 207 85 53 276
+  DECODE: s[11]ielf[259]otffamanni[166][742]nedettaalt
+
+RUN_11 ( 5 codes):
+  CIPHER: 26 91 34 61 79
+  DECODE: syanes
+
+RUN_12 (34 codes):
+  CIPHER: 38 517 52 47 107 20 52 126 504 22 54 36 69 52 26 704 564 553 204 761 891 204 553 35 55 577 53 34 56 27 38 34 40 52
+  DECODE: igenomachlatagaförställassåhosiagensomstorviziereniagmå[577]anbringa
+
+RUN_13 (12 codes):
+  CIPHER: 717 553 722 704 504 35 61 34 53 27 891 204
+  DECODE: [717]iagwillsåförmenarstorvizieren
+
+RUN_14 ( 8 codes):
+  CIPHER: 443 61 644 62 18 34 45 207
+  DECODE: [443]epåfunddet
+
+RUN_15 ( 2 codes):
+  CIPHER: 446 92
+  DECODE: [446][92]
+
+RUN_16 ( 5 codes):
+  CIPHER: 722 664 724 204 84
+  DECODE: willoch[724]en[84]
+
+RUN_17 (15 codes):
+  CIPHER: 53 31 705 20 610 603 20 55 36 53 564 45 61 35 539
+  DECODE: apsådantmåstemantålahosdem[539]
+
+RUN_18 ( 3 codes):
+  CIPHER: 504 22 55
+  DECODE: förstå
+
+# Summary: covered=275/305 (90.16%), open=30, SM(ascii)=0.7461, SM(sv åäö)=0.7532
