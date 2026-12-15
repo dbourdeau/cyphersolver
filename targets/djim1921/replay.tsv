@@ -1,0 +1,166 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+1314 pt 12	34 71	akah	####	unread
+1314 pt 28	45 34 75 23 44	acakaearaq	##########	unread
+1314 pt 33	01 68	bcaa	#########	unread
+1314 pt 48	37 44 66 47 14	abaqanboap	#############	unread
+1314 pt 55	45	ac	############	unread
+1314 pt 62	42 13	apaf	####	unread
+1314 pt 64	23 01 75 14 34 30 68 32 34 40 47	arbcaeapakaoaaanakbbbo	######################	unread
+1314 pt 75	34	ak	##	unread
+1314 pt 76	34	ak	#####################	unread
+1314 pt 87	30 42 44	aoapaq	#######	unread
+1314 pt 95	42 44 10	apaqba	#################	unread
+1314 pt 112	23 04 66 89 54 13 14	araqanbdbhafap	###################	unread
+1314 pt 122	45	ac	##	unread
+1314 pt 138	34 30	akao	###########	unread
+1314 pt 144	07 34 71 31	acakahbn	########	unread
+1314 pt 151	15	{15}	##########	no-value
+1314 pt 157	57	ak	##	unread
+1314 pt 159	19	{19}	#################	no-value
+1314 pt 172	44 40	aqbb	#################	unread
+1314 pt 181	55 13	agaf	####	unread
+1314 pt 188	77 13 10 23 10 68	adafbaarbaaa	############	unread
+1314 pt 195	37 31 32 34	abbnanak	########	unread
+1314 pt 207	14 68	apaa	####	unread
+1314 pt 214	71 68	ahaa	###################	unread
+1314 pt 224	45 04 34 10 04 40 31	acaqakbaaqbbbn	##############	unread
+1314 pt 231	02	aa	##	unread
+1314 pt 232	04	aq	#####################	unread
+1314 pt 243	18 89 10 47 22	ambdbaboaf	#####################	unread
+1314 pt 260	48	br	##############	unread
+1314 pt 274	45 75 04 20 14 44 45 13	acaeaqbfapaqacaf	#####################	unread
+1314 pt 285	40 68 30 80	bbaaaoaq	###########	unread
+1314 pt 292	77 13	adaf	#############	unread
+1314 pt 307	52	{52}	###############	no-value
+1314 pt 322	63	{63}	###	no-value
+1314 pt 324	57 10 34 20 04 75 34 66 44 40 47	akbaakbfaqaeakanaqbbbo	######################	unread
+1314 pt 361	40 23 68 40	bbaraabb	###############	unread
+1314 pt 375	57	ak	###############	unread
+Kopp pt 26	53 68 37 80 36 68	baaaabaqbcaa	############	unread
+Kopp pt 32	--	{--}	#	no-value
+Kopp pt 34	77 13 33 30	adafbaao	###############	unread
+Kopp pt 43	15 34 66 47 14	bbakanboap	###########	unread
+Kopp pt 59	45 40 32 13 75	acbbanafae	###################	unread
+Kopp pt 69	14	ap	############################	unread
+Kopp pt 84	45 80	acaq	#############	unread
+Kopp pt 91	40 68	bbaa	###############################	unread
+Kopp pt 108	37 19	abbq	#######	unread
+Kopp pt 117	77	ad	###########	unread
+Kopp pt 123	15 36 68	bbbcaa	##################	unread
+Kopp pt 133	34	ak	#######################	unread
+Kopp pt 146	23 53 57 66	arbaakan	#####################	unread
+Kopp pt 158	--	{--}	##############################	no-value
+Kopp pt 177	14 22 30 22 38	apafaoafbg	###############	unread
+Kopp pt 186	38	bg	##	unread
+Kopp pt 190	--	{--}	#	no-value
+Kopp pt 193	75 60 66 60 77 34 33 80 45 68 32 44	aeafanafadakbaaqacaaanaq	########################	unread
+Kopp pt 206	--	{--}	###########	no-value
+Kopp pt 214	45	ac	##	unread
+Kopp pt 220	14 13	apaf	##################	unread
+Kopp pt 230	14 68 71 14 02 54 54 36	apaaahapaabhbhbc	#################	unread
+Kopp pt 240	--	{--}	#######	no-value
+Kopp pt 245	33 13 75 68 18 36 80 33 80	baafaeaaambcaqbaaq	###################	unread
+Kopp pt 255	14	ap	#########	unread
+Kopp pt 266	45 45 57 75	acacakae	#########	unread
+Kopp pt 271	80	aq	###########	unread
+Kopp pt 278	67	{67}	###############	no-value
+Kopp pt 287	45	ac	##	unread
+Kopp pt 289	35 80 40 40 34 19	baaqbbbbakbq	############	unread
+Kopp pt 296	34	ak	##	unread
+Kopp pt 297	14 68 71	apaaah	#################	unread
+Kopp pt 308	40 57 66 66 13 33 02	bbakananafbaaa	##############	unread
+Kopp pt 316	45	ac	##	unread
+Kopp pt 317	37 19 33	abbqba	#######	unread
+Kopp pt 327	30 68 36 60 10 34 68 66	aoaabcafbaakaaan	################	unread
+Kopp pt 335	75	ae	#####	unread
+Kopp pt 338	7?	{7?}	##########	no-value
+Kopp pt 345	71 75 80 33 80 45	ahaeaqbaaqac	##############	unread
+Kopp pt 353	13 40 23 33 68 45 66 48 15 36 15 48	afbbarbaaaacanbrbbbcbbbr	########################	unread
+Kopp pt 366	80	aq	##############	unread
+Kopp pt 374	37 80 66 47 14 54 38 89	abaqanboapbhbgbd	################	unread
+Kopp pt 382	14	ap	####	unread
+Kopp pt 389	45 80 71 30 80 55 14 44 40 36	acaqahaoaqagapaqbbbc	#####################	unread
+74 pt 24	53	ba	##############	unread
+74 pt 33	80 23 33 13 75	aqarbaafae	#####################	unread
+74 pt 44	14 22	apaf	####	unread
+74 pt 46	55 13	agaf	##########	unread
+74 pt 52	18 10	amba	###########	unread
+74 pt 59	68 45 68 14 36	aaacaaapbc	#############	unread
+74 pt 66	34	ak	##	unread
+74 pt 67	23 10 13	arbaaf	######	unread
+74 pt 70	36 80	bcaq	######	unread
+74 pt 74	--	{--}	####################	no-value
+74 pt 86	71 02 42 48	ahaaapbr	###############	unread
+74 pt 94	36 10 13	bcbaaf	#######	unread
+74 pt 98	01	bc	###################	unread
+74 pt 110	--	{--}	#############	no-value
+74 pt 126	--	{--}	#################	no-value
+74 pt 137	44 36	aqbc	####	unread
+74 pt 139	71 68 14	ahaaap	#############	unread
+74 pt 147	33 89 33 15 18	babdbabbam	#############	unread
+74 pt 155	--	{--}	###########	no-value
+74 pt 162	--	{--}	#	no-value
+74 pt 163	75 10 89 77 34	aebabdadak	###########	unread
+74 pt 174	34 75 89	akaebd	##########	unread
+74 pt 180	23	ar	##########	unread
+74 pt 188	--	{--}	###################	no-value
+74 pt 203	48	br	########	unread
+74 pt 208	15 80	bbaq	###############	unread
+74 pt 217	40 40 68	bbbbaa	######################	unread
+74 pt 229	89	bd	###############	unread
+74 pt 238	36 80	bcaq	#####	unread
+74 pt 247	53 10	baba	###############	unread
+74 pt 256	--	{--}	#############	no-value
+74 pt 264	23 13	araf	###############	unread
+74 pt 272	--	{--}	#	no-value
+74 pt 281	77	ad	############	unread
+74 pt 290	89 40	bdbb	###############	unread
+74 pt 298	--	{--}	########################	no-value
+74 pt 311	--	{--}	###############	no-value
+74 pt 321	18 10 80	ambaaq	#########	unread
+74 pt 331	--	{--}	##########	no-value
+74 pt 338	14 22	apaf	##################	unread
+74 pt 348	75 44	aeaq	###############	unread
+74 pt 356	15	bb	########	unread
+74 pt 361	23 10	arba	##########	unread
+74 pt 367	15 23 44	bbaraq	###################	unread
+74 pt 378	18	am	##	unread
+74 pt 379	36 45 13 10	bcacafba	#########	unread
+74 pt 384	45 10	acba	############	unread
+74 pt 392	--	{--}	#####	no-value
+74 pt 395	45	ac	######################	unread
+74 pt 407	36	bc	#########	unread
+74 pt 413	80 37	aqab	##############	unread
+74 pt 421	13	af	#####	unread
+74 pt 424	15 75 22 66	bbaeafan	#############	unread
+74 pt 431	23 80	araq	####	unread
+74 pt 433	40 89	bbbd	##############	unread
+74 pt 441	--	{--}	############	no-value
+74 pt 449	77	ad	##############	unread
+74 pt 459	30 40	aobb	#########	unread
+74 pt 464	--	{--}	########	no-value
+74 pt 469	48	br	#######	unread
+74 pt 473	36	bc	############	unread
+74 pt 481	77 13 10 30 68 14	adafbaaoaaap	###############	unread
+74 pt 490	--	{--}	#################	no-value
+74 pt 501	77 13 33	adafba	###########	unread
+74 pt 509	14 68 75 13	apaaaeaf	################	unread
+74 pt 518	14	ap	###	unread
+74 pt 520	18 80	amaq	################	unread
+74 pt 529	15 44 75	bbaqae	###################	unread
+74 pt 540	68 30	aaao	############	unread
+74 pt 547	34	ak	##	unread
+74 pt 548	--	{--}	##################	no-value
+74 pt 559	66 66 80 34 75	ananaqakae	##########	unread
+74 pt 564	75	ae	############	unread
+74 pt 573	37	ab	###########	unread
+74 pt 581	45 80	acaq	####	unread
+74 pt 583	45	ac	###########	unread
+74 pt 589	--	{--}	#########	no-value
+74 pt 595	15 36	bbbc	#################	unread
+74 pt 605	23 80 18 68	araqamaa	##############	unread
+74 pt 613	54 36	bhbc	#####	unread
+74 pt 616	89	bd	############	unread
+74 pt 624	36 80	bcaq	###########	unread
+74 pt 630	--	{--}	#######	no-value

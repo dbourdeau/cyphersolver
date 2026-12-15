@@ -1,0 +1,206 @@
+{
+  "1314": {
+    "real": {
+      "date": "2026-12-15",
+      "model": "ru-dvp-vi",
+      "file": "1314.tsv",
+      "tokens": 364,
+      "unread": 35,
+      "types": 35,
+      "tokens_per_type": 10.4,
+      "letters": 284,
+      "polyphony": 0.0,
+      "score": -2.513,
+      "claimed_score": -2.513,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -4.519,
+          "sd": 0.112,
+          "max": -4.167,
+          "z": 17.9,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.593,
+          "sd": 0.039,
+          "max": -3.538,
+          "z": 27.6,
+          "p": 0.1429
+        }
+      },
+      "power": -3.651,
+      "verdict": "pass"
+    },
+    "control": {
+      "date": "2026-12-15",
+      "model": "ru-dvp-vi",
+      "file": "1314.tsv",
+      "tokens": 364,
+      "unread": 0,
+      "types": 35,
+      "tokens_per_type": 10.4,
+      "letters": 361,
+      "polyphony": 0.0,
+      "score": -3.683,
+      "claimed_score": -3.683,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -4.486,
+          "sd": 0.1,
+          "max": -4.261,
+          "z": 8.0,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.681,
+          "sd": 0.034,
+          "max": -3.639,
+          "z": -0.1,
+          "p": 0.5714
+        }
+      },
+      "power": -3.705,
+      "verdict": "fail"
+    }
+  },
+  "Kopp": {
+    "real": {
+      "date": "2026-12-15",
+      "model": "ru-dvp-vi",
+      "file": "Kopp.tsv",
+      "tokens": 353,
+      "unread": 63,
+      "types": 41,
+      "tokens_per_type": 8.61,
+      "letters": 219,
+      "polyphony": 0.0,
+      "score": -2.851,
+      "claimed_score": -2.851,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -4.459,
+          "sd": 0.134,
+          "max": -4.094,
+          "z": 12.0,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.426,
+          "sd": 0.022,
+          "max": -3.399,
+          "z": 25.7,
+          "p": 0.1429
+        }
+      },
+      "power": -3.386,
+      "verdict": "pass"
+    },
+    "control": {
+      "date": "2026-12-15",
+      "model": "ru-dvp-vi",
+      "file": "Kopp.tsv",
+      "tokens": 353,
+      "unread": 0,
+      "types": 41,
+      "tokens_per_type": 8.61,
+      "letters": 350,
+      "polyphony": 0.0,
+      "score": -3.623,
+      "claimed_score": -3.623,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -4.452,
+          "sd": 0.112,
+          "max": -4.143,
+          "z": 7.4,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.577,
+          "sd": 0.028,
+          "max": -3.532,
+          "z": -1.6,
+          "p": 1.0
+        }
+      },
+      "power": -3.607,
+      "verdict": "underdetermined"
+    }
+  },
+  "74": {
+    "real": {
+      "date": "2026-12-15",
+      "model": "ru-dvp-vi",
+      "file": "74.tsv",
+      "tokens": 475,
+      "unread": 175,
+      "types": 37,
+      "tokens_per_type": 12.84,
+      "letters": 118,
+      "polyphony": 0.0,
+      "score": -2.492,
+      "claimed_score": -2.492,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -4.513,
+          "sd": 0.173,
+          "max": -4.16,
+          "z": 11.7,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.126,
+          "sd": 0.06,
+          "max": -3.029,
+          "z": 10.6,
+          "p": 0.1429
+        }
+      },
+      "power": -2.985,
+      "verdict": "pass"
+    },
+    "control": {
+      "date": "2026-12-15",
+      "model": "ru-dvp-vi",
+      "file": "74.tsv",
+      "tokens": 475,
+      "unread": 0,
+      "types": 37,
+      "tokens_per_type": 12.84,
+      "letters": 472,
+      "polyphony": 0.0,
+      "score": -3.665,
+      "claimed_score": -3.665,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -4.474,
+          "sd": 0.094,
+          "max": -4.18,
+          "z": 8.6,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.671,
+          "sd": 0.027,
+          "max": -3.62,
+          "z": 0.2,
+          "p": 0.2857
+        }
+      },
+      "power": -3.688,
+      "verdict": "fail"
+    }
+  }
+}
