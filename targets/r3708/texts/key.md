@@ -12,8 +12,8 @@ or the figure "1" (written like a dotted i) followed by a character. Several sig
 | d | 6, v |
 | e | t, s, 5 |
 | f | 4, f |
-| g | 3, g, 1r (?) |
-| h | 9, 2 (in "chancellier", "hommes") |
+| g | 3, g, 1r (?), bare r (f. 139 "argent a rente", added 14 Dec 2026; r3708/decode.py ADDED) |
+| h | 9, 2 (in "chancellier", "hommes"), q (f. 139 "echevins"; q is also y and r, see the y row and r3708/decode.py) |
 | i | p, bare 1 (f. 131; see note: the old "1n", "1e" are bare 1 + n / e) |
 | j | 3 |
 | l | n, o |

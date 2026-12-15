@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "target": "jaff1883",
+  "title": "Baghdad–Mosul Jaff telegrams of 1883",
+  "documents": [
+    {
+      "id": "wire-10087",
+      "shelfmark": "Ottoman Archives, İrade Dahiliye 903/71772, f. 3, telegram 10087",
+      "date": "October 1883",
+      "year": 1883,
+      "country": "Ottoman Empire",
+      "route": "Baghdad -> Mosul",
+      "language": "Ottoman Turkish",
+      "pages": 1,
+      "read": "not read",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear",
+          "printed edition"
+        ],
+        "source": "Period Ottoman glosses on the form, PDF p. 77. Certified modern English translation faces it on p. 76."
+      },
+      "length": {
+        "tokens": 67,
+        "distinct": 34,
+        "unit": "code groups",
+        "measured": true,
+        "file": "wires/10087-groups.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "PDF facsimile, https://www.kurdipedia.org/files/books/2022/410100.PDF#page=77",
+        "image_quality": "fair",
+        "notes": "Cold AI image collation frozen before pilot/map comparison. Character uncertainties and clear prose islands are preserved separately. No human image review is recorded."
+      }
+    },
+    {
+      "id": "wire-10297",
+      "shelfmark": "Ottoman Archives, İrade Dahiliye 903/71772, f. 4, telegram 10297",
+      "date": "October 1883",
+      "year": 1883,
+      "country": "Ottoman Empire",
+      "route": "Baghdad -> Mosul",
+      "language": "Ottoman Turkish",
+      "pages": 1,
+      "read": "not read",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear",
+          "printed edition"
+        ],
+        "source": "Period Ottoman glosses on the form, PDF p. 79. Certified modern English translation faces it on p. 78."
+      },
+      "length": {
+        "tokens": 52,
+        "distinct": 31,
+        "unit": "code groups",
+        "measured": true,
+        "file": "wires/10297-groups.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "PDF facsimile, https://www.kurdipedia.org/files/books/2022/410100.PDF#page=79",
+        "image_quality": "fair",
+        "notes": "Cold AI image collation frozen before pilot/map comparison. Character uncertainties and clear prose islands are preserved separately. No human image review is recorded."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "Two-digit groups substitute for letters. In the observed sample, a three-digit group replaces the whole name Jaff.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "2-3",
+      "separation": "spaces"
+    },
+    "distinct_symbols": 42,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true,
+      "entries": 1,
+      "kinds": [
+        "names"
+      ]
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "notes": "System measurements concern only this sample. No original key sheet, full code inventory, or explicit null has been identified."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "Period interlinear decipherments on both forms, reproduced in Adela Jaff Khanum, PDF pp. 77 and 79. Certified modern English translations on pp. 76 and 78.",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "known plaintext"
+    ],
+    "attack": "archive decipherment",
+    "human_role": "Andrew Beling directed the work. AI agents carried out the image transcriptions, separable cold comparison and code-map reconstruction. No person is recorded as reviewing the images for this dossier.",
+    "models": [
+      "OpenAI GPT-6.2 Sol (high)", "OpenAI GPT-6.3 Astra (high)"
+    ],
+    "tools": [
+      "rebuild.py",
+      "export_wires.py",
+      "compare_anchors.py"
+    ],
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12"
+  },
+  "solution": [
+    {
+      "date": "2026-12-12",
+      "kind": "statistics",
+      "what": "The initial image-based pilot matched 15 of 15 clear probes. One equivocal gloss was excluded and the maximum among 1,000 shuffled labelings was 5.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "A cold collation froze 67 and 52 groups and corrected five pilot group labels. Both local readings of 85 and all equivocal glosses were preserved.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "key from source",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Aligned each wire to its period interlinear glosses. Built separate partial maps and merged 21 shared and 20 singly attested assignments, leaving 85 open.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "technique": [
+        "key matching",
+        "statistical test"
+      ],
+      "what": "Reciprocal comparison of clear covered groups gave 48/49 and 40/41. The expanded forward shuffle maximum was 17/49. The sole clear disagreement was 85 in each direction.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "prediction",
+      "what": "Five equivocal positions were excluded from scoring. Of these, the proposed value for 55 on wire 10087 derives solely from wire 10297.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "what": "The published 1877 and 1887 charts each matched zero of seven legible fixed anchors. The adjacent original 10596 carries no ciphertext groups. No qualifying third wire surfaced.",
+      "result": "failed"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "method": "read from existing decipherment",
+    "method_basis": "A partial common map is read off the period interlinear glosses (the clerk's decipherment, already on both forms), which also supply the historical readings; the agreement between the two wires is a consistency check of the clerk's work, not a new decryption. The work counts group matches and makes no prose-reading assessment.",
+    "key_evidence": "Each wire’s clear glosses were checked by applying a table derived solely from the other. The result concerns the two glossed wire witnesses.",
+    "key_file": "combined-map.tsv",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "codes_open": {
+      "open": 1,
+      "total": 42,
+      "tokens_open": 2
+    },
+    "verification": [
+      "contemporary decipherment",
+      "matched control"
+    ],
+    "first_break": false,
+    "provenance": "mixed",
+    "credits": [
+      {
+        "who": "contemporary",
+        "role": "prior solution",
+        "date": "1883",
+        "source": "https://www.kurdipedia.org/files/books/2022/410100.PDF#page=77",
+        "note": "Unidentified Ottoman clerk or clerks who put interlinear decipherments on both originals."
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-12",
+        "note": "With AI agents, transcribed numerals and period glosses, corrected pilot labels, rebuilt and cross-checked the partial common map."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Code 85",
+        "blocker": "open-codes",
+        "detail": "The clear interlinear values differ. Both are preserved and the common map has no value."
+      },
+      {
+        "item": "Five equivocal period glosses on 10087",
+        "blocker": "illegible",
+        "detail": "All five stay unscored. The proposal for 55 derives from the other wire only."
+      },
+      {
+        "item": "Independent same-code validation",
+        "blocker": "no-key-material",
+        "detail": "No original codebook or third eligible wire located in the held material."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "wire-10087",
+        "transcription": "wires/10087-groups.txt",
+        "contemporary": "wires/10087-period-glosses.txt",
+        "decryption": "wires/10087-mechanical.txt",
+        "state": "decoded, not read",
+        "language": "ota",
+        "summary": "Baghdad and Mosul correspond about proposed recognition for Jaff leaders.",
+        "note": "This is a group-by-group output from the shared partial map. The historical decipherment is shown separately, with a certified English version in the linked edition."
+      },
+      {
+        "doc": "wire-10297",
+        "transcription": "wires/10297-groups.txt",
+        "contemporary": "wires/10297-period-glosses.txt",
+        "decryption": "wires/10297-mechanical.txt",
+        "state": "decoded, not read",
+        "language": "ota",
+        "summary": "Baghdad and Mosul correspond about proposed recognition for Jaff leaders.",
+        "note": "This is a group-by-group output from the shared partial map. The historical decipherment is shown separately, with a certified English version in the linked edition."
+      }
+    ],
+    "notes": "The class describes the local package, which supplies literal group alignment and partial key evidence. The period reading and certified modern translation are prior work. No images or modern printed translation are included."
+  }
+}

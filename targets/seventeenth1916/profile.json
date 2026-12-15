@@ -197,7 +197,8 @@
    "result": "worked"
   },
   {"date": "2026-11-18", "kind": "verification", "what": "Read share recounted with sure codes only (README rule of PR #728) from the status column of decryption.txt: 69 of 97 codes (0.711); 4 of 4 telegrams under 95%; class read -> read in part.", "result": "partial"},
-  {"date": "2026-11-19", "kind": "verification", "what": "Floor for short texts (README, 19 Nov 2026: under 40 codes, at most 2 holes) applied to the 18 Nov counts: no document qualifies; class stays read in part.", "result": "partial"}
+  {"date": "2026-11-19", "kind": "verification", "what": "Floor for short texts (README, 19 Nov 2026: under 40 codes, at most 2 holes) applied to the 18 Nov counts: no document qualifies; class stays read in part.", "result": "partial"},
+  {"date": "2026-12-14", "kind": "verification", "what": "Issue #2186 (Jason Yao, 14 Dec 2026): 15 proposed rows in this target (5 letter changes counting the added group, 10 status-only). 3 letter changes applied as douteux; 0608a #25 and the omitted group 0608a #26 (raji) not applied (the new letters do not fit the old string; the old line is not in the files). Count unchanged: 69 of 97.", "result": "partial"}
  ],
  "outcome": {"validation": {"date": "2026-10-27", "verdict": "not applicable", "notes": "Chinese plaintext through the telegraph code: the letter n-gram test cannot run on Chinese characters; the readings were checked by sense"}, 
   "class": "read in part",
@@ -217,14 +218,16 @@
     "role": "new cipher with solution",
     "note": "“Seventeenth” table: key and 4 telegram(s) read, with transcriptions, decryptions, Chinese texts and English translations",
     "date": "2026-10-28"
-   }
+   },
+   {"who": "yao", "role": "transcription", "note": "Three proposed letter re-reads (0593, 0601a, 0608a; issue #2186), applied as doubtful rows until a second reader has checked the scans", "date": "2026-12-14", "source": "https://github.com/dbourdeau/cyphersolver/issues/2186", "published": false}
   ],
   "gaps": [
    {
     "item": "doubtful or unread codes",
     "blocker": "illegible",
     "detail": "copying and transmission errors on the Japanese copies"
-   }
+   },
+   {"item": "Issue #2186: fifteen proposed upgrades (3 applied as douteux, 10 status-only, 0608a #25 and the omitted group #26 raji open) held until a second reader has checked the scans; the target stays far under 95%", "blocker": "workable"}
   ],
   "texts": [
    {

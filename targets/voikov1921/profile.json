@@ -167,6 +167,15 @@
       "kind": "verification",
       "what": "Read share recounted over cipher words only (README Conventions, 16 Nov 2026), by hand, word by word, decryption.txt against reading.txt; sure words only, a letter corrected in a key rebuilt here a hole. The telegram is wholly cipher, so nothing was separated. 105 reading words: 63 read as decrypted, 42 holes (11 bracketed or [...], 5 lost-letter words, 26 slipped words). 0.987 -> 0.600; class read -> read in part. v10_relabel.py gives 0.88 because the slipped words are not marked in the reading, so the dry run does not reproduce the figure.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "verification",
+      "technique": [
+        "manual reconstruction"
+      ],
+      "what": "Upper telegram (124 groups, 620 positions) compared with msgA.txt on M316-042-1273: 24-column order reproduces decryption.txt; 54.2 DMAZV possible against DEAZV (only row 8 changes, nomeroe to nomerom, still no Russian word), NUGTE against NWGTE in L3; msgA.txt keeps E; no key change (issue #2240, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -191,6 +200,15 @@
       "historical consistency"
     ],
     "notes": "Key source unknown. Several letters are radio or copying slips, emended in brackets.",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "verification",
+        "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: 620 positions compared with the scan, M for E at 54.2 noted as an alternative, no key change",
+        "date": "2026-12-14",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2240"
+      }
+    ],
     "texts": [
       {
         "doc": "nr1883",

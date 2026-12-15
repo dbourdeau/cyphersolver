@@ -165,7 +165,8 @@
    "result": "worked"
   },
   {"date": "2026-11-18", "kind": "verification", "what": "Read share recounted with sure codes only (README rule of PR #728) from the status column of decryption.txt: 91 of 100 codes (0.91); 2 of 3 telegrams under 95%; class read -> read in part.", "result": "partial"},
-  {"date": "2026-11-19", "kind": "verification", "what": "Floor for short texts (README, 19 Nov 2026: under 40 codes, at most 2 holes) applied to the 18 Nov counts: no document qualifies; class stays read in part.", "result": "partial"}
+  {"date": "2026-11-19", "kind": "verification", "what": "Floor for short texts (README, 19 Nov 2026: under 40 codes, at most 2 holes) applied to the 18 Nov counts: no document qualifies; class stays read in part.", "result": "partial"},
+  {"date": "2026-12-14", "kind": "verification", "what": "Issue #2186 (Jason Yao, 14 Dec 2026): 4 proposed rows in this target (1 letter change, 3 status-only); old values matched. The change is applied as douteux. Count unchanged: 91 of 100.", "result": "partial"}
  ],
  "outcome": {"validation": {"date": "2026-10-27", "verdict": "not applicable", "notes": "Chinese plaintext through the telegraph code: the letter n-gram test cannot run on Chinese characters; the readings were checked by sense"}, 
   "class": "read in part",
@@ -185,14 +186,16 @@
     "role": "new cipher with solution",
     "note": "“Thirteenth” table: key and 3 telegram(s) read, with transcriptions, decryptions, Chinese texts and English translations",
     "date": "2026-10-28"
-   }
+   },
+   {"who": "yao", "role": "transcription", "note": "One proposed letter re-read (0382 #6; issue #2186), applied as a doubtful row until a second reader has checked the scan", "date": "2026-12-14", "source": "https://github.com/dbourdeau/cyphersolver/issues/2186", "published": false}
   ],
   "gaps": [
    {
     "item": "doubtful or unread codes",
     "blocker": "illegible",
     "detail": "copying and transmission errors on the Japanese copies"
-   }
+   },
+   {"item": "Issue #2186: four proposed upgrades held as douteux until a second reader has checked the scans", "blocker": "workable"}
   ],
   "texts": [
    {
