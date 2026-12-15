@@ -74,6 +74,7 @@ transcription.
 ## Limits
 
 - One reader (an agent), on a microfilm 1334 px wide. No human palaeographic check.
+- Image check, 14 Dec 2026 (issue 2233, Craig Vander Galien, with Gemini and OpenAI Codex as tools, all internal): the 17 two-digit letter runs (102 numbers, scans 181-182) compared with the transcription and `key.tsv`; every run gives the published letters. One doubt: the last figure of run 181.03 is 63 or 62, both l in the key, so no letter changes. The 17 runs and 102 numbers were recounted here from `transcription.txt`. He did not repeat the held-out test; `validation.txt` stands. No key or reading change.
 - The held-out part is 13 letters. Clm 10373 (Conrad Paulli / Pawel letters to the Camerarii, 1596-1627) was not looked at.
 
 ## Second document: BSB Clm 10419, Andreas Pawel to Rusdorf, 1622-24 (added 9 Nov 2026)
