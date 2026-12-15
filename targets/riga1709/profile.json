@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "target": "riga1709",
+  "title": "Adam Ludwig Lewenhaupt (Riga) to King Charles XII, 30 January 1706: unglossed six-page cipher dispatch denouncing Governor-General Frölich (Riksarkivet, Livonica II, R0000913)",
+  "documents": [
+    {
+      "id": "R0000913_00377R",
+      "read": "read",
+      "shelfmark": "Riksarkivet (Stockholm), Livonica II, Skrivelser från guvernörer i Riga 1706-1709, SE/RA/2402/2402.1/C/III/122, image R0000913_00377R (opening page of unglossed cipher dispatch)",
+      "date": "30 January 1706",
+      "year": 1706,
+      "country": "Sweden",
+      "route": "Adam Ludwig Lewenhaupt (Riga) -> King Charles XII (Poland/Lithuania)",
+      "places": {
+        "from": "Riga",
+        "to": "Poland"
+      },
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Completely unglossed; companion revised duplicate of 21 October 1705 (images 00375-00377L) carries contemporary interlinear glosses."
+      },
+      "length": {
+        "tokens": 984,
+        "distinct": 30,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_00377R.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF; two independent blind AI readers (1,000/1,001 agreement; 984/984 exact agreement on all numeric groups)",
+        "image_quality": "good",
+        "notes": "Minor right-edge paper tears clip 17 terminal digits (marked ?)."
+      }
+    },
+    {
+      "id": "R0000913_00379L",
+      "read": "read",
+      "shelfmark": "Riksarkivet (Stockholm), Livonica II, Skrivelser från guvernörer i Riga 1706-1709, SE/RA/2402/2402.1/C/III/122, image R0000913_00379L (pre-registered virgin blind holdout page)",
+      "date": "30 January 1706",
+      "year": 1706,
+      "country": "Sweden",
+      "route": "Adam Ludwig Lewenhaupt (Riga) -> King Charles XII (Poland/Lithuania)",
+      "places": {
+        "from": "Riga",
+        "to": "Poland"
+      },
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Completely unglossed; kept unopened until after RFC 3161 key freeze."
+      },
+      "length": {
+        "tokens": 970,
+        "distinct": 27,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_00379L.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF; two independent blind AI readers (970/970 = 100.00% exact agreement, 0 diffs)",
+        "image_quality": "good"
+      }
+    },
+    {
+      "id": "R0000913_00380",
+      "read": "read",
+      "shelfmark": "Riksarkivet (Stockholm), Livonica II, Skrivelser från guvernörer i Riga 1706-1709, SE/RA/2402/2402.1/C/III/122, images R0000913_00380L-00380R (closing pages with enciphered signature and date)",
+      "date": "30 January 1706",
+      "year": 1706,
+      "country": "Sweden",
+      "route": "Adam Ludwig Lewenhaupt (Riga) -> King Charles XII (Poland/Lithuania)",
+      "places": {
+        "from": "Riga",
+        "to": "Poland"
+      },
+      "language": "German",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Completely unglossed; even the closing salutation, signature, place, and date are enciphered."
+      },
+      "length": {
+        "tokens": 1010,
+        "distinct": 33,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_00380.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF; AI transcription from full-resolution cropped halves (00380L 37 lines + 00380R 8 lines)",
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "nomenclator"
+    ],
+    "summary": "Strict 1-to-1 8x3 alphabetical grid monoalphabetic substitution (12-35, stepping +3 down each column, i/j and u/v merged, zero homophones, zero nulls) combined with an alphabetical 3-digit nomenclator (139-418, overbarred in manuscript).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 47,
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "Companion revised duplicate of 21 October 1705 (images 00375-00377L) carries contemporary interlinear glosses; images 00377R-00380R are completely unglossed.",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "sibling key"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Viktor Kvant directed AI agents that performed independent dual blind transcriptions, ciphertext-only 5-gram recovery of 23/23 letters on 00377R, glossed confirmation and 23-code nomenclator extraction on 00375-00377L, two-stage RFC 3161 pre-registration, and one-shot holdout validation on virgin 00379L.",
+    "models": [
+      "Gemini (Viktor Kvant's AI agents)"
+    ],
+    "first_date": "2026-12-15",
+    "last_date": "2026-12-15"
+  },
+  "solution": [
+    {
+      "date": "2026-12-15",
+      "kind": "transcription",
+      "what": "Two independent blind AI readers transcribed unglossed opening page R0000913_00377R (984 numeric groups, 1,000/1,001 total token agreement, 984/984 exact agreement on numeric groups).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "solver",
+      "technique": [
+        "language-model scoring",
+        "simulated annealing"
+      ],
+      "what": "Zero-gloss 5-gram German solver cracked 23/23 letters present on 00377R (bpt = 3.1127) on the first run, exposing the 8x3 alphabetical grid (12-35, +3 per row).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "sibling key",
+      "what": "Independent extraction from companion glossed leaves 00375-00377L confirmed all 23 blind-recovered letters 100%, supplied 34=q (equipage, consequences), and recovered 23 alphabetical 3-digit nomenclators (139-418).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "verification",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Two-stage RFC 3161 pre-registration: key_v1.tsv (47 strictly attested entries) and lexicon_de_v1.txt (85,340 German words from lang/lexicons/de.json.gz) stamped (KEY_FREEZE_v1.sha256.tsr, 2026-12-15T15:02:48Z) and pushed before opening 00379-00380. Dual blind read of virgin 00379L achieved 970/970 = 100.00% agreement; MANIFEST_v1 stamped (15:10:46Z); one-shot measure.py scored lex = 0.8144 vs 200 shuffled controls (best 0.3775, mean 0.1179, z = +10.07, 0/200, p = 0.005, VALIDATED).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 2954 tokens, 31 types, de-1740s order 4: reading -2.024 per letter; random keys -6.347 (z 8.0); key annealed onto shuffled ciphertext best -4.229 (mean -4.255, z 84.2); annealer on the real text -2.024. Verdict: pass.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-15",
+      "model": "de-1740s",
+      "file": "validation.tsv",
+      "tokens": 2954,
+      "types": 31,
+      "tokens_per_type": 95.29,
+      "score": -2.024,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -6.347,
+          "sd": 0.54,
+          "max": -4.755,
+          "z": 8.0,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -4.255,
+          "sd": 0.026,
+          "max": -4.229,
+          "z": 84.2,
+          "p": 0.1429
+        }
+      },
+      "power": -2.024,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -2.024; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.024"
+    },
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "All 23 monoalphabetic letters present on 00377R recovered ciphertext-only via 5-gram German model with zero glosses, confirmed 100% and supplemented with 34=q and 23 nomenclators from companion glossed leaves 00375-00377L, then validated one-shot on virgin blind holdout 00379L.",
+    "key_evidence": "Pre-registered DigiCert RFC 3161 holdout on virgin 00379L (970 groups, 100% blind A/B agreement, 99.90% coverage, lex = 0.8144 vs best control 0.3775, z = +10.07, 0/200 controls, VALIDATED; tools/holdout/check.py valid) and exact mechanical replay across 2,964 numeric groups (99.63% direct key coverage).",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.9778,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "Measured across the three reading files (572 of 585 cipher words read cleanly with 13 unattested 3-digit nomenclator holes left bracketed: 214/219 on 00377R, 171/172 on 00379L, 187/194 on 00380).",
+    "verification": [
+      "matched control",
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "kvant",
+        "role": "solution",
+        "note": "Discovery in Riksarkivet R0000913, dual blind transcriptions, ciphertext-only break of 00377R, glossed nomenclator confirmation, two-stage RFC 3161 holdout validation on virgin 00379L, and reading/translation of 00377R, 00379L, and 00380.",
+        "date": "2026-12-15"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "R0000913_00377R",
+        "label": "Lewenhaupt to Charles XII, opening page (Riga, 30 January 1706, R0000913_00377R)",
+        "transcription": "transcription_00377R.txt",
+        "decryption": "decryption_00377R.txt",
+        "reading": "reading_00377R.md",
+        "translation": "translation_00377R.md",
+        "language": "de",
+        "state": "read",
+        "read_share": 0.9772,
+        "cipher_words": 219,
+        "holes": 5,
+        "reading_review": {
+          "grade": "A",
+          "by": "Viktor Kvant (AI-assisted reading check)",
+          "date": "2026-12-15",
+          "note": "Coherent early-18th-century chancery German throughout; 5 occurrences of 3 unattested nomenclators (287, 244, 240) and minor right-margin tears cleanly marked."
+        },
+        "summary": "Adam Ludwig Lewenhaupt opens his secret report to Charles XII by describing how General-Governor Carl Gustaf Frölich verbally abuses him in the open War Council and demands blind obedience whenever Lewenhaupt, the deputy governor, and the magistrate protest Frölich's beer/salt tolls and double-stamped caroliner coins."
+      },
+      {
+        "doc": "R0000913_00379L",
+        "label": "Lewenhaupt to Charles XII, virgin holdout page (Riga, 30 January 1706, R0000913_00379L)",
+        "transcription": "transcription_00379L.txt",
+        "decryption": "decryption_00379L.txt",
+        "reading": "reading_00379L.md",
+        "translation": "translation_00379L.md",
+        "language": "de",
+        "state": "read",
+        "read_share": 0.9942,
+        "cipher_words": 172,
+        "holes": 1,
+        "reading_review": {
+          "grade": "A",
+          "by": "Viktor Kvant (AI-assisted reading check)",
+          "date": "2026-12-15",
+          "note": "Coherent, dramatic German prose with 969/970 groups decoded directly and only a single unattested nomenclator (254) across the entire page."
+        },
+        "summary": "Lewenhaupt warns Charles XII that Frölich is summoning the Riga City Council and burghers almost daily under threat of heavy fines, imprisonment, and swift military execution to force acceptance of double-stamped 5-öre coins, risking armed resistance and bloodshed ('Mord und Todschlag')."
+      },
+      {
+        "doc": "R0000913_00380",
+        "label": "Lewenhaupt to Charles XII, closing pages & signature (Riga, 30 January 1706, R0000913_00380L-R)",
+        "transcription": "transcription_00380.txt",
+        "decryption": "decryption_00380.txt",
+        "reading": "reading_00380.md",
+        "translation": "translation_00380.md",
+        "language": "de",
+        "state": "read",
+        "read_share": 0.9639,
+        "cipher_words": 194,
+        "holes": 7,
+        "reading_review": {
+          "grade": "A",
+          "by": "Viktor Kvant (AI-assisted reading check)",
+          "date": "2026-12-15",
+          "note": "Coherent German closing reporting Russian Major-General Bauer's raid on Kockenhusen and ending with the enciphered signature 'Adam L. Lewenhaupt, Riga den 30[ten] Januar[y]'; 5 unattested geographical/military nomenclators left bracketed."
+        },
+        "summary": "Lewenhaupt reports that provisions will last only until mid-February, describes Russian Major-General Bauer's burning raid at Kockenhusen and withdrawal before Swedish cavalry at Sunzel, prays for news of Charles XII's victories, and signs 'Adam L. Lewenhaupt, Riga den 30[ten] Januar[y]'."
+      }
+    ],
+    "key_file": "key.tsv"
+  }
+}
