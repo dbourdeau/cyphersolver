@@ -744,6 +744,14 @@
         "date": "2026-12-10",
         "source": "https://github.com/aaymeloglu/unsolved-ciphers/tree/main/dorffler-1690",
         "published": true
+      },
+      {
+        "who": "minimumnz",
+        "role": "solution",
+        "note": "transcription of image 328 right (9 July 1688), decipherment with the original key, German reading and English translation (PR #2413, files in p328/); worked with Gemini 4 Neon (Medium), no person checked the scans",
+        "date": "2026-12-15",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/2413",
+        "published": false
       }
     ],
     "texts": [
@@ -915,7 +923,14 @@
         "read_share": 1.0,
         "cipher_words": 51,
         "holes": 0,
-        "note": "51 cipher words (clear bridges excluded; 295 ekmt counted as 1 cipher word per occurrence): 51 of 51 (1.000) literal as the key gives them with zero slips and zero holes. 223 (wie) occurs in R09 (wie weit), confirming key_corrections.tsv. Transcribed and read by minimumnz with Gemini 4 Neon (Medium); no person checked the scans."
+        "note": "51 cipher words (clear bridges excluded; 295 ekmt counted as 1 cipher word per occurrence): 51 of 51 (1.000) literal as the key gives them with zero slips and zero holes. 223 (wie) occurs in R09 (wie weit), confirming key_corrections.tsv. Transcribed and read by minimumnz with Gemini 4 Neon (Medium); no person checked the scans.",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #2413 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-15",
+          "reader_kind": "model",
+          "note": "Read the German as sentences against the decryption, the key and the translation: it construes. German construes (Gegen mich haben sich die Deputirte vom District ... vernehmen lassen, wann sie könten versichert seyn, dass E. K. Mt. dass Fürstenthumb Curland in ihren Schutz nehmen würden, so wolten sie sich von Pohlen trennen und E. K. Mt. für ihren Lehnsherrn recognosciren). Not a person's check."
+        }
       }
     ],
     "key_file": [
