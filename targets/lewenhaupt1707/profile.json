@@ -1,0 +1,305 @@
+{
+  "schema_version": 1,
+  "target": "lewenhaupt1707",
+  "title": "Adam Ludwig Lewenhaupt (Riga) to King Charles XII, 7 April 1707: bilingual 795-code nomenclator (Riksarkivet, Livonica II, R0000913) extending and validating the lewenhaupt1706 key",
+  "documents": [
+    {
+      "id": "R0000913_00182",
+      "read": "read",
+      "shelfmark": "Riksarkivet (Stockholm), Livonica II, Skrivelser från guvernörer i Riga 1706-1709, SE/RA/2402/2402.1/C/III/122, images R0000913_00181R-00182R (unglossed original, opening spread)",
+      "date": "7 April 1707",
+      "year": 1707,
+      "country": "Sweden",
+      "route": "Adam Ludwig Lewenhaupt (Riga) -> King Charles XII (Altranstädt)",
+      "places": {
+        "from": "Riga",
+        "to": "Altranstädt"
+      },
+      "language": "German",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Images 00181R-00186R are unglossed; a contemporary interlinear-glossed chancery duplicate follows on images 00187R-00190 (00187R corresponds to 00182L and top of 00182R)."
+      },
+      "length": {
+        "tokens": 511,
+        "distinct": 132,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_00182.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF; full-resolution cropped strips of 00182L-00182R",
+        "image_quality": "good"
+      }
+    },
+    {
+      "id": "R0000913_00183",
+      "read": "read",
+      "shelfmark": "Riksarkivet (Stockholm), Livonica II, Skrivelser från guvernörer i Riga 1706-1709, SE/RA/2402/2402.1/C/III/122, images R0000913_00183L-00183R (unglossed original, second spread)",
+      "date": "7 April 1707",
+      "year": 1707,
+      "country": "Sweden",
+      "route": "Adam Ludwig Lewenhaupt (Riga) -> King Charles XII (Altranstädt)",
+      "places": {
+        "from": "Riga",
+        "to": "Altranstädt"
+      },
+      "language": "German",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Images 00183L-00183R are unglossed; contemporary glossed duplicate lies on unopened images 00188-00190."
+      },
+      "length": {
+        "tokens": 555,
+        "distinct": 138,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_00183.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF; full-resolution cropped strips of 00183L-00183R",
+        "image_quality": "good"
+      }
+    },
+    {
+      "id": "R0000913_00185",
+      "read": "read in part",
+      "shelfmark": "Riksarkivet (Stockholm), Livonica II, Skrivelser från guvernörer i Riga 1706-1709, SE/RA/2402/2402.1/C/III/122, images R0000913_00185L-00185R (pre-registered virgin blind holdout spread)",
+      "date": "7 April 1707",
+      "year": 1707,
+      "country": "Sweden",
+      "route": "Adam Ludwig Lewenhaupt (Riga) -> King Charles XII (Altranstädt)",
+      "places": {
+        "from": "Riga",
+        "to": "Altranstädt"
+      },
+      "language": "German",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Images 00185L-00185R are unglossed and were kept strictly unopened (along with 00188-00190) until after RFC 3161 key freeze."
+      },
+      "length": {
+        "tokens": 509,
+        "distinct": 124,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_00185.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF; two independent blind AI readers (503/509 = 98.82% consensus; 6 disagreements masked as ?)",
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "syllabic",
+      "nomenclator"
+    ],
+    "summary": "Double-series alphabetical 1-795 bilingual Swedish/German nomenclator (identical to targets/lewenhaupt1706): two alphabetical letter/digraph series (4-38, 39-79), two alphabetical syllable series (80-261), numbers (228-295), suffixes (304-425), Swedish-keyed bilingual word nomenclator (433-690), and alphabetical proper names (691-795).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 319,
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "alphabetical",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "A contemporary interlinear-glossed duplicate follows on images 00187R-00190 (only 00187R was viewed before key freeze; 00185L-R and 00188-00190 remained unopened); sibling key in targets/lewenhaupt1706.",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Viktor Kvant directed AI agents that identified the 795-code bilingual key match with lewenhaupt1706, transcribed unglossed spreads 00182-00183, corrected 6 key errors and added 33 new codes, pre-registered the 319-code key via DigiCert RFC 3161 before opening virgin spread 00185L-R, and ran dual blind holdout validation.",
+    "models": [
+      "Gemini (Viktor Kvant's AI agents)"
+    ],
+    "first_date": "2026-12-15",
+    "last_date": "2026-12-15"
+  },
+  "solution": [
+    {
+      "date": "2026-12-15",
+      "kind": "sibling key",
+      "technique": [
+        "key matching",
+        "key-structure hypothesis"
+      ],
+      "what": "Matched unglossed Riga dispatch R0000913_00181R-00186R (7 April 1707) to targets/lewenhaupt1706/key.tsv (93.2% baseline coverage on 1,066 groups of 00182-00183); corrected 6 structural errors (10=ck, 52=h, 82=bi, 162=mu, 227=wu, 371=lich) and added 33 new codes attested on 00182-00183 and 00187R (319 entries total).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "verification",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Two-stage DigiCert RFC 3161 pre-registration: key_v1.tsv (319 entries) and lexicon_de_v1.txt stamped (KEY_FREEZE_v1.sha256.tsr, 2026-12-15T15:41:51Z) and pushed before opening virgin spread 00185L-R. Independent dual blind transcription achieved 503/509 = 98.82% consensus (6 diffs masked as ?); MANIFEST_v1 stamped (15:52:33Z); one-shot measure.py scored lex = 0.6369 vs 200 shuffled controls (best 0.2935, mean 0.1754, z = +11.43, 0/200, p = 0.005, VALIDATED).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 1547 tokens, 196 types, de-1740s order 4: reading -2.215 per letter; random keys -4.173 (z 10.0); key annealed onto shuffled ciphertext best -2.718 (mean -2.734, z 61.6); annealer on the real text -2.597. Verdict: pass.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-15",
+      "model": "de-1740s",
+      "file": "validation.tsv",
+      "tokens": 1547,
+      "types": 196,
+      "tokens_per_type": 7.89,
+      "score": -2.215,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -4.173,
+          "sd": 0.196,
+          "max": -3.735,
+          "z": 10.0,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -2.734,
+          "sd": 0.008,
+          "max": -2.718,
+          "z": 61.6,
+          "p": 0.1429
+        }
+      },
+      "power": -2.597,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -2.215; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.597"
+    },
+    "class": "read in part",
+    "key": "partial",
+    "method": "read after matching with key from external sources",
+    "method_basis": "Extended and corrected the 286-code key of targets/lewenhaupt1706 to 319 German entries (6 structural fixes + 33 new codes) on 00182-00183 (+ 00187R), then validated one-shot on unopened unglossed holdout spread 00185L-R.",
+    "key_evidence": "Pre-registered DigiCert RFC 3161 holdout on virgin blind double-read 00185L-R (509 groups, 98.82% A/B consensus, 94.5% coverage, lex = 0.6369 vs best control 0.2935, z = +11.43, 0/200 controls, VALIDATED; tools/holdout/check.py valid) and exact mechanical replay across 1,569 numeric groups.",
+    "contribution": [
+      "transcription",
+      "key extended or corrected"
+    ],
+    "fraction_read": 0.9465,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "Measured across the three reading files using strictly pre-registered key.tsv (442 of 467 cipher words read without holes: 152/153 on 00182, 165/167 on 00183, 125/147 on virgin holdout 00185).",
+    "verification": [
+      "matched control",
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "kvant",
+        "role": "solution",
+        "note": "Discovery in Riksarkivet R0000913, bilingual key extension and 6 structural fixes to lewenhaupt1706, two-stage DigiCert RFC 3161 holdout validation on virgin 00185L-R, and readings/translations.",
+        "date": "2026-12-15"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "R0000913_00182",
+        "label": "Lewenhaupt to Charles XII, opening spread (Riga, 7 April 1707, R0000913_00182L-R)",
+        "transcription": "transcription_00182.txt",
+        "decryption": "decryption_00182.txt",
+        "reading": "reading_00182.md",
+        "translation": "translation_00182.md",
+        "language": "de",
+        "state": "read",
+        "read_share": 0.9935,
+        "cipher_words": 153,
+        "holes": 1,
+        "reading_review": {
+          "grade": "A",
+          "by": "Viktor Kvant (AI-assisted reading check)",
+          "date": "2026-12-15",
+          "note": "100% of legible numeric groups (511/511) decoded cleanly into coherent chancery German; single blotted group in Poloz[ko]."
+        },
+        "summary": "Lewenhaupt explains that Russian seizure of the Danzig post (including King Stanislaus's letter to Prince Wiśniowiecki) forces him to use cipher, and reports Russian forces with Cossacks, Tatars, and infantry assembling at Dünaburg with river barges to threaten Riga."
+      },
+      {
+        "doc": "R0000913_00183",
+        "label": "Lewenhaupt to Charles XII, second spread (Riga, 7 April 1707, R0000913_00183L-R)",
+        "transcription": "transcription_00183.txt",
+        "decryption": "decryption_00183.txt",
+        "reading": "reading_00183.md",
+        "translation": "translation_00183.md",
+        "language": "de",
+        "state": "read",
+        "read_share": 0.988,
+        "cipher_words": 167,
+        "holes": 2,
+        "reading_review": {
+          "grade": "A",
+          "by": "Viktor Kvant (AI-assisted reading check)",
+          "date": "2026-12-15",
+          "note": "Coherent German military report (554/555 numeric groups covered); only one unattested number code (290) and one blotted group."
+        },
+        "summary": "Lewenhaupt reports Russian regiments from Viborg filling Polish Livonia up to Pskov and Muscovites moving toward Vilnius per General Zawisza, compelling him to draw regiments into Riga once the Dvina ice clears."
+      },
+      {
+        "doc": "R0000913_00185",
+        "label": "Lewenhaupt to Charles XII, virgin holdout spread (Riga, 7 April 1707, R0000913_00185L-R)",
+        "transcription": "transcription_00185.txt",
+        "decryption": "decryption_00185.txt",
+        "reading": "reading_00185.md",
+        "translation": "translation_00185.md",
+        "language": "de",
+        "state": "read in part",
+        "read_share": 0.8503,
+        "cipher_words": 147,
+        "holes": 22,
+        "reading_review": {
+          "grade": "B",
+          "by": "Viktor Kvant (AI-assisted reading check)",
+          "date": "2026-12-15",
+          "note": "Fully coherent German prose with 481/503 consensus groups decoded by frozen key_v1.tsv; 14 unattested codes appearing only on this virgin spread are kept bracketed rather than added post-hoc."
+        },
+        "summary": "Lewenhaupt describes pledging his own modest property to Riga burghers to outfit the Åbo County Regiment, reports Field Hetman Sapieha marching from Tilsit into Samogitia, and relates telling Prince Wiśniowiecki to declare himself publicly and strike the Muscovites like Śmigielski."
+      }
+    ],
+    "key_file": "key.tsv"
+  }
+}
