@@ -39,9 +39,9 @@ All work was done on 14 Dec 2026 by AI agents (Claude Opus 5.5) run by Andrew Be
 
 - N on the worn typewriter (YUNLD, NLKZK, ENLVN twice, RBTKN) - read: N; checked: image, decode. N prints as a dense block; M or H are possible shapes. Both readers read N; the decode needs N (n in "sufficient", "mount", "an", "long" and N standing for itself).
 - E in BEQYX - read: E; checked: image, decode. Faint; F less likely. Cipher E gives the u of "suficient"; F (= q) would give "sqficient".
-- Short groups IIVD and PSDP - read: four letters each; checked: image (both readers). See Spelling above.
-- The struck-out group after KKZVL - left out; checked: image. Seven or eight characters under x's, not legible; the text runs on without it ("oomat yours"), so it was a typing slip.
-- The '%' after PSDP - left out; checked: image. A typed sign after the closing dummy.
+- Short groups IIVD and PSDP (line 2, groups 4 and 7) - read: four letters each; checked: image, decode, transcription; both readers counted four letters. IIVD decodes 'yyar' (the end of 'fity', the start of 'yards') and PSDP is the closing dummies brg, so the decode does not need a fifth letter; a letter dropped in typing cannot be excluded for IIVD (see Spelling).
+- Struck-out group after KKZVL (line 1) - read: none, left out; checked: image, decode, transcription; seven or eight characters under x's, not legible to either reader. The decode runs on without it (oomat | yours reads 'room at your'), so it is a typing slip, not text.
+- '%' typed after PSDP (end of line 2) - read: none, left out; checked: image, decode, transcription; not a cipher letter (cipher letters are A-Z only) and the decode ends cleanly in the dummy brg without it; its meaning was not checked.
 
 ## Remaining gaps
 
