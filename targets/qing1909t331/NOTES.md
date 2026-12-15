@@ -177,15 +177,44 @@ telegram and its sibling 洪 telegrams. They are kept as sent in `yao_2026-12-14
 - Seven values in his 7150-print column differ from `hong7150/key_hong7150.tsv` as sent: 0674 交 (外), 0676 亦 (法), 1227 奏 (代), 1907 所 (及), 2974 未 (雖), 6726 邀 (欲), 7620 飭 (電). Two readings of the same print; not looked at.
 - 7143 #82 (6991 written for 6981), 7143 #88, 7158 #78: slips he reads on the scan; the digits to be checked by a person.
 
+## Three further Hong telegrams, 7143, 7156 and 7157 (Craig Vander Galien, PR #1873, landed 14 Dec 2026)
+
+`wires1909/` holds the work of CraigVG (contributors.json `vandergalien`, with OpenAI Codex and Anthropic Claude, 11 Dec 2026):
+transcriptions, decodes, readings and `verify.py` for catalogue 7143 (Shanghai 129, 1 Feb 1909), 7156 (Berlin 1100, 6 Jun 1909)
+and 7157 (Paris 1058, 2 Jun 1909). His own notes are `wires1909/README.md`. They apply this book, one key, to three more
+telegrams; his `wires1909/key.tsv` is a strict selection of 218 values, each labelled 331 (this folder's `key.tsv`) or 7150
+(`hong7150/key_hong7150.tsv`) and adds no value of its own. `key.tsv` here is not changed.
+
+Measured by `python wires1909/verify.py` (rerun by the maintainers' agent on 14 Dec 2026 and equal to the contributor's figures):
+7143 44 of 90 body groups give a strict character (美員為主席, "an American delegate serves as chairman"; one group is `00??`
+and left out); 7156 8 of 34 (no shuffle of the wire reaches 8 in 1999 trials, the maximum is 6); 7157 25 of 71, of which 22 of the
+24 keyed positions that the Ministry of Agriculture's quotation of the wire (vol. 9, printed p. 5221) covers agree at offset
+zero. Shanghai and Berlin together are 52 of 124 (42%): read in part, with the open-codes gap below. 7157 is a key and format
+result only ("decoded, not read"); the quotation is a contemporary plaintext, not our reading. This does not change the
+telegram 331 figures above: `fraction_read` in `profile.json` still counts telegram 331 only.
+
+Checked by the maintainers' agent: all 218 values of `wires1909/key.tsv` equal `key.tsv` or the 7150 key at that code, and the
+labels agree (including 0144 允, 2731 止, 7071 啡 and 7831 嗎, which are `key.tsv` values). Not checked: the transcriptions
+against the facsimile (vol. 7 pp. 3765-3766, vol. 9 pp. 5215 and 5220-5221), and no `reading_review` has been added, because the
+maintainers' agent did not re-read the images; a person or a fresh reader still owes one before the wires count as read.
+
+Open question (not decided): Jason Yao's values for 7143 (`yao_2026-12-14/`, issue #2182) differ from main's at 2731 (比 for 止),
+7071 (非 for 啡) and 7831 (馬 for 嗎), and at 0144 (允 against the 7150 table's 遽); the wires key keeps main's values at all four, so
+the 7143 count would change if his values were adopted. Craig notes that applying the full 331 and 7150 tables, instead of his
+strict selection, would give a few more groups a value (for example 1227 and 1907 in 7143) and raise the counts; not done.
+Next step from his notes, not done: align the other decodes and clear letters filed with Hong telegrams in vols. 7 and 9 with
+their forms and apply the extended table to these three wires.
+
 ## Credits
 
 Catalogue 7153 and the sweep rows were vetted by Daniel Bourdeau with Codex (8 Dec 2026). The decode of item 139 (a 督院電報 form of
 Duanfang's office, the viceroy's yamen, written out on receipt) is the plaintext used.
 
+- Craig Vander Galien (`vandergalien`, with Codex and Claude, PR #1873, 11 Dec 2026): transcription and strict application of this key and the 7150 key to telegrams 7143, 7156 and 7157, with the shuffle test and the Paris comparison (`wires1909/`).
 - Jason Yao (`yao`, with Gemini, 14 Dec 2026): reconciliation of the 118 groups, the unpacking of 2199 and 7154-7157, the key of 243 values for 7143, 7144, 7145, 7148 and 7158, and the scan audit of 13 slips (issues #2175, #2182, #2184; not adopted, see above). eighthball888 (credit name Luxia) audited the first version of the 7143-7158 submission independently and added the Shenbao roster; he is not yet in contributors.json.
 
 ## Files
 
 `transcription.txt`, `key.tsv`, `decode.py` -> `decryption.txt`, `reading.md`; work scripts `ctc.py`, `rad.py`, `anchors.py`,
 `reading.py`, `brute.py`, `hill.py`, `cand.py` (brute/hill/cand need `targets/sunyatsen/lm_zh.json`, untracked, and the
-Unihan file in `unihan/`, git-ignored). Scans in `src/` (git-ignored). `yao_2026-12-14/`: files and checks for the values sent by Jason Yao (not merged).
+Unihan file in `unihan/`, git-ignored). Scans in `src/` (git-ignored). `wires1909/`: telegrams 7143, 7156, 7157 and `verify.py` (PR #1873). `yao_2026-12-14/`: files and checks for the values sent by Jason Yao (not merged).
