@@ -104,7 +104,7 @@ README Conventions now count the read share over the words written in cipher onl
 
 - the unread cipher run after "les Anglois et les autres" and the three ellipses (one inside the first passage, two inside the last run), 4 words counted unread, extent unknown - blocker: open-codes; the files do not say why the decipherer's gloss is missing there, and the groups of no. 25 and no. 26 were never transcribed or aligned to the glossed words
 - the three items the decipherer supplies in round brackets ("et que", "les", "quand les"; five words) - blocker: open-codes; no group is read behind them
-- the names Santriny, Montembelans and Soubise, read only from the gloss - blocker: illegible; the gloss is hard to read at this resolution and the names are uncertain in the palaeography (section 4)
+- the names Santiny (was Santriny), Montembelans and Soutin (was Soubise), read only from the gloss (14 Dec 2026 round: Santiny and Soutin copied from the images by one lay reader, Montembelans open) - blocker: illegible; the gloss is hard to read at this resolution and the names are uncertain in the palaeography (section 4)
 
 ## Escalation
 
@@ -144,3 +144,16 @@ inventory and the cuts between tokens cannot be fixed by eye on this hand, and t
 transcription against (section 4: the key is not tabulated). So no transcription was written; the profile records
 `transcription_missing` with this reason. What unblocks it: build the sign table from the glossed runs of no. 26
 (group against glossed word), then transcribe no. 25 in that table's names and decode it as the check.
+
+## 14 Dec 2026: gloss readings checked against the BnF images
+
+William L. L. Williams V (with Google Gemini and Claude). Gemini proposed readings of the interlinear gloss of no. 26 from the BnF images (`openapi.bnf.fr` IIIF v3, `btv1b9060205q`, canvases f77-f79). Before anything was applied, a human reader copied each boxed gloss word without seeing the proposal (`williams_blindcheck_20261214/`). Applied (`transcription_fixes_image_only.tsv`, column `human_blind_check` says how each row was checked):
+
+- `de Santriny ⟨?⟩` -> `de Santiny` (f77): blind copy "Santi?y", no r. The weakest of the blind-confirmed rows.
+- `l'admiral Soubise ⟨?⟩` -> `l'admiral Soutin` (f78): blind copy "Soutin".
+- `et nous serons [chiffre: … plustost` -> `et nous [chiffre: servir plustost` (f79): blind copy "Et noui feruir" (long s, u for v). The word was misread as clear `serons`.
+- `C'est pourquoy [chiffre: à ce que] ... jusques [chiffre: (les) affaires` -> `jusques [chiffre: à ce que les affaires` (f79), and `extraordinaires … (quand les) affaires` -> `extraordinaires si les affaires` (f79): **not fully blind-confirmed.** "a", "que" and "Si" were copied as proposed; "ce" was copied "Ci/Cu"; both "Les" were copied "Ly". The reader then accepted "Les" (a final s written as one loop) after seeing the proposal. Applied at the contributor's request; please judge from the image.
+
+Not applied (`candidate_fixes_unapplied.tsv`, FC rows): the null padding after *exprez* and the 40-word gloss after *les Anglois et les autres* (not put to a reader), `Nortombelan` (the blind copy read "Mertombelan"), and `requierent` (spelling only). `profile.json` (holes, read share, credits) is left to the reviewer. By the count of the earlier note, the applied rows remove 7 of the 12 holes and leave about 175 of 180 cipher words read (the gloss *servir* joins the run, the two ellipses and `(quand les)` leave it); without the two not-blind rows it would be about 172 of 181.
+
+Maintainer note on PR #2324 (15 Dec 2026): `profile.json` now carries the williamsv credit (verification), a step for this round and the read share 172 of 181 = 0.950 (the conservative count without the two rows not blind-confirmed; the extent stays partial (172 of 181 words): four unread gaps, `et que`, Montembelans and the cipher runs themselves are still open). The check was one lay reader copying boxed gloss words, with answer keys that carry no outside timestamp. Lead, not verified in the edition: the Dutch ships lent to France in 1625 were under Willem de Zoete, Haultain, and were withdrawn in February 1626, so "Soutin" may be the decipherer's spelling of Haultain rather than Soubise.

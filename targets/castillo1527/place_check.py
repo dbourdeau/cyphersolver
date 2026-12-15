@@ -9,33 +9,37 @@ from capacity_check import distance, normalize, pattern_at, sign_evidence
 from replay import rows
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("index", type=Path, help="TopUrbi input/entry-meta.csv")
-    parser.add_argument("--volumes", nargs=5, type=Path, metavar="XML",
-                        help="add components and printed headwords and aliases from all five TEI volumes")
-    args = parser.parse_args()
+def place_names(index, volumes=None):
     names = set()
     ids = set()
-    types = ("Toponym", "Referral", "Correction") if args.volumes else ("Toponym", "Referral")
-    with args.index.open(encoding="utf-8-sig", newline="") as source:
+    types = ("Toponym", "Referral", "Correction") if volumes else ("Toponym", "Referral")
+    with index.open(encoding="utf-8-sig", newline="") as source:
         for row in csv.DictReader(source):
             if row["entrytype"] not in types:
                 continue
             ids.add(row["entry_id"])
             name = row["normname"]
-            if args.volumes:
+            if volumes:
                 names.update(normalize(w) for w in re.findall(r"[^\W\d_]+", name))
             elif name.isalpha():
                 names.add(normalize(name))
-    for volume in args.volumes or ():
+    for volume in volumes or ():
         for entry in ElementTree.parse(volume).iterfind(".//{*}entry"):
             if entry.get("{http://www.w3.org/XML/1998/namespace}id") not in ids:
                 continue
             for orth in entry.findall("./{*}form/{*}orth"):
                 form = "".join(orth.itertext())
                 names.update(normalize(w) for w in re.findall(r"[^\W\d_]+", form))
+    return names
 
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("index", type=Path, help="TopUrbi input/entry-meta.csv")
+    parser.add_argument("--volumes", nargs=5, type=Path, metavar="XML",
+                        help="add components and printed headwords and aliases from all five TEI volumes")
+    args = parser.parse_args()
+    names = place_names(args.index, args.volumes)
     words = rows("word_alignment.tsv")
     starts = {52, 115, 297, 321, 417, 487, 492}
     signs = [s for row in rows("decipherment.tsv") for s in row["reviewed_groups"].split()]

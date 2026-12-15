@@ -191,3 +191,33 @@ these despatches in an appendix is not ruled out.
 - `fetch.py` (one image at a time, 1.6 s apart, User-Agent `WAINUT-research`), `crop.py`, `sheet.py` (these two need Pillow).
 
 Scans and crops are not in git (`.gitignore`); fetch them with `python scripts/fetch.py scans/max max 22 23 75 104 114`.
+
+## Extension: bare runs of images 112–113 and 115–116, and four key updates (15 Dec 2026)
+
+Contributed by [minimumnz](https://github.com/minimumnz) with Gemini 4 Neon (Medium); no person checked the scans.
+Public Riksarkivet IIIF scans (`https://lbiiif.riksarkivet.se/arkis!40008933/manifest`, images 112, 113, 115, 116 at
+full resolution); no ordered reproductions or private agreements; no scans committed.
+
+Transcribed and decoded all bare cipher runs on images 112–113 (the despatch dated Constantinople, 3 June 1657, plus the
+opening of the 12 June 1657 *Duplet* on 113 right) and images 115–116 (the conclusion and *P. S.* of the 12 June 1657
+despatch, where 115 L01 `-kerne` directly completes 114 L30 `sa-` = *sakerne*). WAINUT's `key.tsv`, `key_frozen.tsv`,
+and `104`/`114` files are left untouched so `scripts/check_marks.py` and `scripts/heldout.py` reproduce unchanged; the
+extended table is filed as `key_extended.tsv`.
+
+- **New / corrected key values (`key_extended.tsv`):**
+  - `63 = c`: confirmed in two independent letters (`112 L05` *conseruera*, `113 L13` *assecurationen*).
+  - `61 = q`: `112 L08` *reciproque*.
+  - `97 = o`: closes open code `97` in `key.tsv` (`115 L05` *okunnigheet*, `112 L05` *libero*, and resolves `114 L04` *orden*).
+  - `67 = b`: replaces single-use context value `p` in `key.tsv` (`115 L09` *bref*, `112 L05` *libero*, and `114 L25` *Bassa Silistrie*).
+  - `77 = ö` (beside `y` in `key.tsv`): three more occurrences (`112 L09` *f{ö/y}rbindelse*, `112 L10` *medf{ö/y}rde*, `113 L11` *f{ö/y}robligera*), marked `{ö/y}` as in `reading_114.md`.
+- **Counts (verified by `scripts/reading.py`, exit 0):**
+  - `reading_112_113.md`: 13 runs, **24 words** — 18 verbatim (75.0%), 3 marked `{ö/y}` repairs, 3 binding-fold holes, 0 open codes.
+  - `reading_115_116.md`: 22 runs, **28 words** — 22 verbatim (78.6%), 1 marked repair (`{a/n}net`), 5 binding-fold holes, 0 open codes.
+- **Files added:** `key_extended.tsv`, `transcription_112_113.txt`, `decryption_112_113.txt`, `reading_112_113.md`,
+  `translation_112_113.md`, `transcription_115_116.txt`, `decryption_115_116.txt`, `reading_115_116.md`,
+  `translation_115_116.md`, `WORKLOG.md`.
+
+### Transcription doubts (images 112–113, 115–116)
+
+- `36?` (116 L17) - read: `36?` (*{a/n}net*); checked: image, decode; first digit is `3`, second looks like `6` (`n`) where Swedish *annet* (*annat*, "other than the words") wants `34` (`a`); marked as a repair.
+- `[gutter]` (112 L01, L03, L05; 115 L03, L08, L10, L12; 116 L21) - read: `[...]`; checked: image, decode; groups lost in the binding fold, kept as holes with context proposals (`[?principem]`, `[?tartaros]`, `[?statu]`, `[?god/gemen]`, `[?migh]`, `[?helsning]`, `[?skada]`, `[?efter]`).
