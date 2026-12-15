@@ -32,7 +32,12 @@ four-digit standard telegraph code (電報新編), with no additive.
 with status and emendations), `reading.md` (Chinese text, doubtful codes in {braces}), `translation.md` (English).
 Doubtful letters were re-read on the scans by Brice Dudout in blind panels before publication.
 
+## Proposed re-reads (issue #2186, Jason Yao, 14 Dec 2026)
+
+Jason Yao (`yao`, GitHub y22t19053) listed rows of this target in issue #2186 (14 Dec 2026), re-read on the JACAR scans, with the old and new letters of each; the list for this target is `proposed_rereads_issue2186.tsv`. 19 rows: 10 letter changes are applied and kept `douteux` (0592 #15; 0603 #10; 0616 #17, #22, #28, #30, #31; 0629b #14, #24, #25); 9 rows change only the status. If a second reader confirms them all the count would be 164 of 168 (97.6%) and every telegram of the target would stand at 95% or more (0592 and 0603 included, 0616 at 44/45, 0629b at 36/37), so the target would then read. Four of its six telegrams were under the floor before (reviewer count). The issue also names Wang Tong (王統, alias 津田良夫) behind the signature 統, with sources; those are not recorded here (the citations were not opened). The sure count does not move (145 of 168). Nothing counts as sure here: a second reader has to check the scans, and the issue gives a JACAR coordinate for each row, not a crop for each.
+
 ## Remaining gaps
+- Issue #2186: nineteen proposed upgrades (10 letter changes applied as douteux, 9 status-only) held until a second reader has checked the scans; if confirmed, the target passes (164 of 168) - blocker: workable
 
 - Codes marked doubtful (status "douteux") or unread ([?]) in `decryption.txt` / `reading.md`.
 

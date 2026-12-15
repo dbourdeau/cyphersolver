@@ -281,9 +281,8 @@ forms.
   1775); the 1758 letters and the 1762 pair (22PO/A/5) are used
 - 26 June f. 143r.9 group 8: 361 or 341 (see Transcription doubts) - blocker: illegible; the two blind readers and the
   checker disagree on the scan; images not seen at review
-- The rule of the small figures under groups is not settled - blocker: not-attempted
-- A second reader for the 42 inferred values and the 34 corrections after the check - blocker: not-attempted; each
-  rests on one agent
+- The rule of the small figures under groups is not settled (see Marks under groups: some shorten the value, others fit no simple rule) - blocker: workable; not yet worked, nothing outside the session blocks it
+- A second reader for the 42 inferred values and the 34 corrections after the check - blocker: workable; not yet worked, each rests on one agent
 - A pre-registered held-out test of the values added after the 1758 test and after the 1762 pair - blocker: workable;
   the 1762 pair confirms 232, 308, 424, 599 and 627 and changes 530, but it was read before it was used as a test, and
   the 1762 values themselves have no held-out text; 22PO/A/7 (1776-78) has no images online
@@ -301,7 +300,7 @@ forms.
   1762, cipher with its period decipherment): transcribed by Craig Vander Galien (PR #1889) and a second time blind by
   us; used for key_v3 (12 Dec 2026)
 - [x] clear-pages: the 14 Aug 1775 ff. 158r-159v and the loose f. 103r are the period decipherments and are used
-- [ ] known-keys: no key of the Marine/Algiers consulate series in print or on DECODE was looked for
+- [x] known-keys: checked on 14 Dec 2026 against every other French Marine-era key of this repository (bouille1778, champigny1744, grassebouille1779 incl. code M, kerlerec1759, neufville1779, montcalm1757w, montcalm1758b, montcalm1758i; group in column 1 against value in column 2, 416 groups of `key/key_v3.tsv`, a quick script not kept in the folder): 1 to 416 groups shared depending on the key file, 0 values agree in nearly every file (1 of 172 for champigny1744, 1 of 190 for the code B table of montcalm1758b, by chance); these are other codes, not the one of the Algiers consulate. A web search (Nantes inventory, Archives nationales AE/B/I/136, issues #1619 and #1877) found no key in print or on DECODE for the Algiers series.
 - [x] print: Plantet, Even's inventory, web searches; nothing prints this dispatch (Touili's inventory not seen)
 - [x] key-rebuild: 42 values inferred from context, 34 corrected by the boundary review
 - [x] retry: the 26 June letter re-read with the values from the 1758 letters (`reading_fr_v2.md`)

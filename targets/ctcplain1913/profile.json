@@ -707,7 +707,8 @@
    "result": "worked"
   },
   {"date": "2026-11-18", "kind": "verification", "what": "Read share recounted with sure codes only (README rule of PR #728) from the status column of decryption.txt: 684 of 765 codes (0.894); 11 of 20 telegrams under 95%; class read -> read in part.", "result": "partial"},
-  {"date": "2026-11-19", "kind": "verification", "what": "Floor for short texts (README, 19 Nov 2026: under 40 codes, at most 2 holes) applied to the 18 Nov counts: v4h (16/18), v4k (16/17) read; class stays read in part.", "result": "partial"}
+  {"date": "2026-11-19", "kind": "verification", "what": "Floor for short texts (README, 19 Nov 2026: under 40 codes, at most 2 holes) applied to the 18 Nov counts: v4h (16/18), v4k (16/17) read; class stays read in part.", "result": "partial"},
+  {"date": "2026-12-14", "kind": "verification", "what": "Issue #2185 (Jason Yao, 14 Dec 2026): 71 of his 82 proposed upgrades fall in this target (64 code changes, 7 status-only). Old values matched the files in every row; the new characters equal the CTC table in all 71. 58 code changes are applied as douteux; 6 rows with three or four digit changes are not applied (a crop asked for each); status-only rows change nothing. Five N20 rows have the clerk's ink glosses on the contributor's crop (seen by the maintainers' review), which is independent evidence, but all rows wait for a second reader. Count unchanged: 684 of 765.", "result": "partial"}
  ],
  "outcome": {
   "class": "read in part",
@@ -727,14 +728,16 @@
     "role": "solution",
     "note": "Plain standard telegraph code: key and 20 telegram(s) read, with transcriptions, decryptions, Chinese texts and English translations",
     "date": "2026-10-28"
-   }
+   },
+   {"who": "yao", "role": "transcription", "note": "58 proposed code re-reads on the JACAR scans (N04, N15, N20, N31, N34, V4A, V4C, V4F, V4I; issue #2185), applied as doubtful rows until a second reader has checked them; five N20 rows rest on ink glosses seen on the form; no change to the sure count or the readings", "date": "2026-12-14", "source": "https://github.com/dbourdeau/cyphersolver/issues/2185", "published": false}
   ],
   "gaps": [
    {
     "item": "doubtful or unread codes",
     "blocker": "illegible",
     "detail": "copying and transmission errors on the Japanese copies"
-   }
+   },
+   {"item": "65 proposed re-reads and 7 status-only upgrades (issue #2185) held as douteux until a second reader has checked the scans; 6 rows with three or four digit changes (N34 #41, #48, #49, #166, #181; V4F #20) need a crop each and are not applied", "blocker": "workable"}
   ],
   "texts": [
    {
