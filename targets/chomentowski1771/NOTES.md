@@ -4,6 +4,8 @@
 
 [Literal decryption](decryption_4680.txt) · [Polish excerpts](reading.md) · [English excerpts](translation.md) · [Coordinates and source groups](readings.tsv)
 
+The [four further Wessel letters](../piasecki1771/NOTES.md#wessel) include [5 February, #4679](../piasecki1771/reading_4679.md) and [27 March, #4681](../piasecki1771/reading_4681.md). They use the later Stage 24 grille. To replay #4680 here, use the [earlier tree](https://github.com/dbourdeau/cyphersolver/tree/1d0ed0dfa31aa314d57d61db0b7a77d195520db2) matching the frozen inputs below.
+
 ## Sources and prior work
 
 Archiwum Państwowe w Łodzi, Archiwum rodziny Bartoszewiczów, *Teki Wessla*, 39/592/0/1.4/144, scans 18–19, pencilled pp. 17–18. The heading places the dispatch at Biała in April 1771. The day is probably 2. Scan 19 has a further twenty rows of letter groups and ends with a short clear valediction. The visual pass checked its pencil page number, corner marks, grid and closing. The separate 5 February letter is /144 scans 11–12. The Preszów comparison is /162 scans 2–4, dated 27 March. Antoni Morzkowski and Wessel are the probable parties to that letter. [Archive unit](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6537291) · [Scan 18](https://photos.szukajwarchiwach.gov.pl/b3cabe485197264b6203c7eec54e4be0dd92266f3f6a928c77ec54a1b76ea666_max) · [Scan 19](https://photos.szukajwarchiwach.gov.pl/b6b74a85c67f05dea9e9bcfb195bafa2d61cd14f8f80a75ce972dadbd0cda5a1_max) · [Preszów unit](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6537311)

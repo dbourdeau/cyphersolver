@@ -1,6 +1,6 @@
 # Ernst Casimir's cipher keys, KHA A23-311 (1590s-1627)
 
-Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked) (keys inventoried; the 1594 cipher letter attempted, open: its key is not in the folder)
+Status: read in part (13 Dec 2026, contributed: key recovered, issue #2213; 44 of 47 cipher words; 14 Dec 2026: the three doubtful words settled on the scan, 47 of 47, class left to the reviewer). Before: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked) (keys inventoried; the 1594 cipher letter attempted, open: its key is not in the folder)
 
 ## Source
 
@@ -105,16 +105,54 @@ originals found. The recipient is unnamed, so his own archive cannot be searched
 Blocker for scan 027: needs-physical-access (KHA A22-278 and the geheimschrift files; KHA research request via
 koninklijkeverzamelingen.nl "Onderzoek aanvragen").
 
+## Key recovered (13 Dec 2026, contributed, issue #2213)
+
+William L. L. Williams V, with Google Gemini, recovered the key from the ciphertext alone; replayed here on
+`cipher_027_v2.txt` unchanged with Claude (`replay.py`, `key.json`, `decryption.txt`; reading and translation in
+`reading.md`).
+
+- System: one-for-one substitution, 20 letter signs (S01 d, S02 e, S03 n, S05 l, S06 z, S07 t, S09 i/j, S10 u/v,
+  S12 b, S13 h, S14 p, S15 k, S16 o, S18 c, S19 g, S20 w, S21 a, S22 r, S23 s, S29 m); 7 nulls (S04, S08, S11, S17,
+  S25, S26, S27; 37 tokens, 14.3%), mostly at word ends but not a strict word divider; the two word signs of sheet
+  028 (S28 staten, S32 soldaat). The earlier anneals failed because they gave the nulls letter values.
+- All 259 signs valued. 47 cipher words, 44 read as they decode (0.936, read in part); three need a transcription
+  change, listed below. Every run joins the clear text on both sides (e.g. "[ock der heeren] Staten kriegsvolck
+  voor maio nit [verdick is]").
+- Contents: hold out until the end of June; wet weather keeps the field unusable; the States' troops not ready
+  before May; the reinforcement asked for is put off. Run-up to the siege of Groningen, 1594.
+- S06, S14, S25 and S29 occur once each; their values are fixed by context only.
+- Not checked against the scan by a person. Prior solution: none found (this file's escalation list, DECODE,
+  HistoCrypt proceedings).
+
+## Scan check of the three doubtful words (14 Dec 2026, contributed)
+
+William L. L. Williams V, with Claude. One reader compared each doubtful sign of scan 027 (Koninklijke Verzamelingen
+rendition 168640) with two example signs from the same page, A and B, without seeing which reading each would give,
+and counted the signs of the run 3 group; three control signs (S21 in *haluen*, S01 in run 1, S02 in run 2) came out as
+expected. The key of expected answers was written before the answers (`williams_blindcheck_20261214/`).
+
+- Run 2: the sign matches S01, not S21: *weders*.
+- Run 3: two S16, not three: *voor*.
+- Run 6: the first sign matches S01, not S21, and the second S02, not S12: *deur* (door). The recheck of 25 Oct had
+  changed that S02 to S12; the image does not support it. *aver* (two letters changed) is withdrawn.
+
+`cipher_027_v3.txt` is `cipher_027_v2.txt` with these four corrections (258 signs); `replay.py` now reads it. All 47
+cipher words read as the key gives them (47 of 47; was 44 of 47). The class is left to the reviewer: a second reader of
+the reading is still wanted.
+
 ## Transcription doubts
 - S01 / S21 (run 2, side by side) - read: two signs; checked: image (`crops/rc_*`), transcription; S01 has a straight stem, S21 a stem bent into a flag. Kept apart.
 - S18 / S23 - read: two signs; checked: image; one open bowl with a hook against two open bowls. Kept apart.
 - S10 / S11 - read: two signs; checked: image; looped curl against a closed small 8. Kept apart.
 - S24 -> S05, S33 -> S10 (moderate confidence), S31 -> S32 - checked: image; merged in `cipher_027_v2.txt` (`recheck_027.md`).
 - S30 - checked: image; not a sign (top stroke of the S21 before it), deleted.
-- No decode exists to check any of these against, so each stays a transcription judgement.
+- Run 2 `weaers` (S20 S02 S21 S02 S22 S23) - read: S01 (14 Dec 2026, was S21); checked: image (blind human check against S01 and S21 specimens from the same page), decode: *weders*.
+- Run 3 `uooor` (S10 S16 S16 S16 S22) - read: two S16 (14 Dec 2026, was three; a crop duplicate); checked: image (blind count), decode: *voor*.
+- Run 6 positions 23-24 (`abur`) - read: S01 S02 (14 Dec 2026, was S21 S12; the recheck's S02 -> S12 reverted); checked: image (blind human check against S01/S21 and S02/S12 specimens), decode: *deur* (door, through), replacing the conjecture *aver*.
 
 ## Remaining gaps
-- scan 027, all cipher runs (259 signs) - blocker: no-key-material; no key in A23-311 fits (sheets 003, 016, 028, 029 and the 1590s alphabets 012, 017, 030, 031, 040 tried) and ciphertext-only solves in Dutch, French and German do not read; the key or a clear copy may be in KHA A22-278 (1594 outgoing letters) or the A22 geheimschrift files (A22-51, -191, -195), none scanned (needs-physical-access), or in Tresoar 323 inv. 5592.52, the list explaining the cipher Willem Lodewijk and the Gedeputeerde Staten of Friesland used, c. 1593 (catalogue 2713, vetted 14 Nov 2026: not digitised, scan count 0).
+- none of the 47 cipher words after the scan check of 14 Dec 2026 (the three doubtful words were settled on the image; see Transcription doubts). A second reader of the reading is still wanted before a reading review.
+- the recipient and a clear copy - blocker: no-key-material; the key or a clear copy may be in KHA A22-278 (1594 outgoing letters) or the A22 geheimschrift files (A22-51, -191, -195), none scanned (needs-physical-access), or in Tresoar 323 inv. 5592.52 (catalogue 2713, not digitised).
 
 ## Escalation
 - [x] siblings: every sheet of A23-311 inventoried (`inventory.md`); the 028 key shares the word signs; KHA A22 searched through the catalogue API (`kha_a22_hits.json`): the only scanned 1594 item, A22-19-79, is another letter.

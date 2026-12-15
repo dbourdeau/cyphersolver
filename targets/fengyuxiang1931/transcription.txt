@@ -1,0 +1,25 @@
+# fengyuxiang1931: transcription of the method section "馮玉祥密電譯法" (how Feng Yuxiang's cipher telegrams
+# are read), in Chai Zhijian's report to Chiang Kai-shek of 14 Jan 1931.
+# Source: Academia Historica (國史館), Chiang Kai-shek papers 002-080200-00050-030 (一般資料—民國二十年（一）),
+# 8 images; the method is on P.6 (from "3、馮玉祥密電譯法"), P.7 and P.8. Read on the viewer on 14 Dec 2026.
+# Brush, one hand; the specimen grids are drawn in the text.
+#
+# GRID lines: the specimen code-book page as drawn. Page label, column labels, row labels, cells row by row.
+GRID 78 | cols 3 4 5 | rows 1 2 3 | 1: 大 小 本 | 2: 人 木 入 | 3: 去 來 定
+GRID AE | cols T M | rows B D | B: 一 九 | D: 五 十
+## P.6: "(一) 電台呼號RB" (radio call sign RB).
+## P.6: "(二) 譯碼先橫後直例如" + grid 78 + "木字 7842".
+## P.7: "(三)「一反」字前標有一反字者，即先直後橫例如" + grid 78 + "木字為 7824".
+##      "(四)「二反」字前標有二反者，即將「拐字」之位置倒置例如" + grid 78 + "木字為 8742".
+##      "(五)「三反」字前標有三反者，即將電碼之第三字移置于前例如" + grid 78 + "木字為 4782".
+##      "(六) 如字前同時加「一反」「二反」或「一反」「三反」時，則依次而譯之例如" + grid 78 + "「一反」「三反」木字為 2784".
+## P.8: "(七) 英文以四字為一組，先橫後直，餘之變化如前，以代明碼之數字，而輾轉譯為中文例如" + grid AE + "九字為 AEMB".
+##      "(八) 往返之電報須經三人之手，以三種密本始能譯出，一反二反三反之三個電本，隸三人掌管，個人均不能單獨譯出，電本係自編之石印密本".
+#
+# EX lines: the worked examples as written. marks = the 反 marks written before the character.
+EX 1 | P.6 | grid 78 | marks - | char 木 | code 7842
+EX 2 | P.7 | grid 78 | marks 一反 | char 木 | code 7824
+EX 3 | P.7 | grid 78 | marks 二反 | char 木 | code 8742
+EX 4 | P.7 | grid 78 | marks 三反 | char 木 | code 4782
+EX 5 | P.7 | grid 78 | marks 一反 三反 | char 木 | code 2784
+EX 6 | P.8 | grid AE | marks - | char 九 | code AEMB
