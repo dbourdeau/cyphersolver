@@ -1,0 +1,2 @@
+## Post-freeze fix (recorded 14 Dec 2026, after the K run stopped)
+pf.py did not map cipher J to I as the plan says (pfsa.c did). The K run crashed on O4 (which has J) after the O1 and O2 variants had run. Fix: one line in pf.decrypt (cipher J read as I); the frozen version is kept (in the package: work/pf.py frozen, work/pf_fixed.py fixed). No other change. The O1/O2 results were produced by the frozen code.

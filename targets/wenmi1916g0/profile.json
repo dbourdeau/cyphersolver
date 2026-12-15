@@ -293,7 +293,8 @@
    "result": "worked"
   },
   {"date": "2026-11-18", "kind": "verification", "what": "Read share recounted with sure codes only (README rule of PR #728) from the status column of decryption.txt: 341 of 351 codes (0.972); 1 of 7 telegrams under 95%; class read -> read in part.", "result": "partial"},
-  {"date": "2026-11-19", "kind": "verification", "what": "Floor for short texts (README, 19 Nov 2026: under 40 codes, at most 2 holes) applied to the 18 Nov counts: no document qualifies; class stays read in part.", "result": "partial"}
+  {"date": "2026-11-19", "kind": "verification", "what": "Floor for short texts (README, 19 Nov 2026: under 40 codes, at most 2 holes) applied to the 18 Nov counts: no document qualifies; class stays read in part.", "result": "partial"},
+  {"date": "2026-12-14", "kind": "verification", "what": "Issue #2185 (Jason Yao, 14 Dec 2026): one status-only proposal (0386 #22 heqa); old value matched; not applied, no crop seen here. Count unchanged: 341 of 351.", "result": "partial"}
  ],
  "outcome": {"validation": {"date": "2026-10-27", "verdict": "not applicable", "notes": "Chinese plaintext through the telegraph code: the letter n-gram test cannot run on Chinese characters; the readings were checked by sense"}, 
   "class": "read in part",
