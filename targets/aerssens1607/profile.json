@@ -299,6 +299,13 @@
     "role": "transcription",
     "note": "Document found in BnF fr. 15952, cipher and gloss transcribed, key rebuilt and validated by a pre-registered measurement, both letters read and translated, by Claude agents (Anthropic; one API run for proposals) run by Brice Dudout. Brice Dudout checked 16 sign shapes on a review sheet. Images: Gallica, linked only.",
     "date": "2026-12-07"
+   },
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "note": "Aerssens to Villeroy, BnF fr. 15952, found in his TAMIS sweep of Gallica on 7 Dec 2026 and written up the same day (PR #1441); nothing on fr. 15952 in catalogue.json, research/leads.json or any target before. Vreede (1846, ends in November 1606) and DECODE (no record for 15952, Aerssen(s) or Buzanval) checked empty (comments on issue #1516, 8 and 9 Dec 2026). Recorded as 'new cipher', not 'with solution', as agreed in the maintainer review of 8 Dec 2026 (issue #1516): the 1607 interlinear decipherment means the text was already read.",
+    "date": "2026-12-07",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1516"
    }
   ],
   "gaps": [
