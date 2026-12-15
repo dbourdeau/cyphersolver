@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "target": "kiwer1921",
+  "title": "Kiwer no. 305, Red Army mobilization directive, possibly 27/28 March 1921",
+  "documents": [
+    {
+      "id": "305",
+      "read": "not read",
+      "country": "Soviet Russia",
+      "language": "Russian",
+      "shelfmark": "Centralne Archiwum Wojskowe, Warsaw, NDWP Division II, I.301.8.665/1, PDF pp. 53–58, fols. 52–57.",
+      "date": "27/28 March 1921 (conjectural, including the year)",
+      "year": 1921,
+      "route": "Sender and recipient uncertain. The damaged address includes brigu 8.",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 432,
+        "unit": "code groups",
+        "measured": true,
+        "file": "tape.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=53",
+        "notes": "Visible fields including short and damaged groups. Excludes four apparent repeats and a cut digit. Header and footer announce 487."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "symbol_kind": "digits",
+    "distinct_symbols": 34,
+    "summary": "In each triplet the first two digits select a Russian letter. The last digit is a null. The printed groups usually have five digits.",
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true,
+      "per_letter": {
+        "б": 1,
+        "и": 2,
+        "д": 2,
+        "з": 1,
+        "л": 2,
+        "а": 2,
+        "е": 2,
+        "о": 1,
+        "в": 2,
+        "щ": 1,
+        "ы": 1,
+        "ц": 1,
+        "ь": 1,
+        "н": 1,
+        "с": 2,
+        "х": 1,
+        "п": 1,
+        "м": 1,
+        "э": 1,
+        "к": 1,
+        "ч": 1,
+        "г": 1,
+        "у": 1,
+        "т": 1,
+        "р": 1,
+        "я": 1,
+        "ф": 1
+      }
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "unknown",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "Pencil divisions only. No corresponding plaintext located. CAW I.301.8.645 and 659 are not digitized. See PRIOR_ART.md."
+    },
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "attack": "ciphertext-only",
+    "models": [
+      "Google Gemini",
+      "OpenAI Codex"
+    ],
+    "human_role": "Craig Vander Galien reviewed this reading."
+  },
+  "solution": [
+    {
+      "date": "2026-12-14",
+      "kind": "transcription",
+      "what": "Transcribed the Hughes strips and distinguished the apparent repeated tail from the restart.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "hypothesis",
+      "what": "Tried the indicator КИВЕР as a keyword under the Bureau construction.",
+      "result": "failed",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "solver",
+      "what": "Fitted 34 two-digit values on the initial p. 55 tape alone, using Russian four-letter scores and letter frequencies.",
+      "result": "partial",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "control",
+      "what": "Internal transfer test on pp. 56–58. The fixed key also beats both permutations when p. 58 is omitted. No public freeze.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "verification",
+      "what": "Rechecked the images, applied the sealed key without revision to both tapes and counted separate literal words.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "verification",
+      "what": "Statistical validation (docs/_validate.py) on all runs using the Russian adapter.",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "The fit used p. 55 alone. Zara suggested a structure. No table values were borrowed.",
+    "contribution": [
+      "key recovered",
+      "transcription"
+    ],
+    "verification": [
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "new cipher with solution",
+        "date": "2026-12-14",
+        "note": "Transcription, partial key and literal decode of no. 305."
+      }
+    ],
+    "fraction_read": 0.373737,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "words.tsv counts sure words in the surviving ciphertext only. The denominator is a minimum estimate. No sentence claim.",
+    "texts": [
+      {
+        "doc": [
+          "305"
+        ],
+        "label": "Kiwer no. 305",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "tape.txt",
+        "decryption": "decryption.tsv",
+        "cipher_words": 99,
+        "holes": 62,
+        "read_share": 0.373737,
+        "summary": "A mobilization directive concerning political workers appears to ask for personal details, including name and age.",
+        "note": "See glosses.txt for separate words. Identification of the issuing office and the date remain conjectural."
+      }
+    ],
+    "key_file": "kiwer_sealed_key.json",
+    "validation": {
+      "date": "2026-12-14",
+      "model": "ru-caw",
+      "file": "validation.tsv",
+      "tokens": 639,
+      "types": 33,
+      "tokens_per_type": 19.36,
+      "score": -2.857,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -5.896,
+          "sd": 0.315,
+          "max": -4.945,
+          "z": 9.6,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.822,
+          "sd": 0.064,
+          "max": -3.713,
+          "z": 15.0,
+          "p": 0.1429
+        }
+      },
+      "power": -3.463,
+      "verdict": "pass"
+    },
+    "gaps": [
+      {
+        "item": "Heading, short fields, interference and cut strips",
+        "blocker": "illegible",
+        "detail": "Worn type, tears and incomplete reception. No second complete copy found."
+      },
+      {
+        "item": "Unassigned pairs and uncertain values",
+        "blocker": "no-key-material",
+        "detail": "No matching key sheet or parallel in clear text."
+      },
+      {
+        "item": "Issuer, exact date, order and list wording",
+        "blocker": "too-short",
+        "detail": "Only one damaged wire in this key."
+      },
+      {
+        "item": "Earlier Bureau translation",
+        "blocker": "needs-physical-access",
+        "detail": "CAW I.301.8.645 and 659 have no online scans."
+      }
+    ]
+  }
+}
