@@ -1,0 +1,3 @@
+set -eu
+../archive_pairs_2026-12-12/fit 5 ../wire_release_2026-12-12/rebuild-raion1921no946-1/marginal.bin <"$1.jobs" >"$1.tsv"
+python3 -IB ../intercepts_2026-12-12/summ.py "$1.tsv"
