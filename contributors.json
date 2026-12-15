@@ -2824,6 +2824,30 @@
    "note": "Cataloguer of the Blankenburg manuscripts of the Herzog August Bibliothek (Die Blankenburger Handschriften, Frankfurt am Main 1966); p. 131 reports the cipher in Cod. Guelf. 123 Blank., without a reading."
   },
   {
+   "id": "kremsmuenster-catalogue",
+   "name": "Bibliotheca Cremifanensis manuscript catalogue (Kremsmünster, c. 1903-1913)",
+   "bio": "Kremsmünster's manuscript catalogue (Mayr and Lehner after Hugo Schmid, c. 1903-1913); named the cipher in Codex 381, now Penn LJS 382.",
+   "kind": "historical",
+   "aliases": [
+    "Kremsmünster catalogue",
+    "Bibliotheca Cremifanensis",
+    "CCn 1824"
+   ],
+   "note": "Manuscript catalogue of the Kremsmünster library compiled by Sebastian Mayr and Beda Lehner from Hugo Schmid, c. 1903-1913 (CCn 1824, leaf 101c, item 28): gives the clear title Quinta essentia ad aurum potabile for ff. 57r-60r of Codex 381 (now Penn LJS 382) and says the writing that follows is a cipher, without a reading."
+  },
+  {
+   "id": "cermann",
+   "name": "Regina Cermann",
+   "bio": "Art historian; her 2022 manuscripta.at description traced the lost Kremsmünster Codex 381 to Penn (LJS 382) and marked ff. 57r-60v as secret writing.",
+   "kind": "person",
+   "url": "https://manuscripta.at/?ID=39294",
+   "aliases": [
+    "Cermann",
+    "R. Cermann"
+   ],
+   "note": "Description of Kremsmünster, Codex 381 on manuscripta.at (May 2022): identified the codex with Penn LJS 382, marked ff. 57r-60v as secret writing and placed the book in Bohemia in the 1460s, without a reading of the cipher."
+  },
+  {
    "id": "lelabo_cambrai",
    "name": "Le LABO, Cambrai (bibliothèque patrimoniale)",
    "bio": "Cambrai heritage library: sent scans of the chevalier de Luxembourg's 1710 cipher letter for private use.",
@@ -3078,6 +3102,7 @@
  {
   "id": "chuvalentiknight",
   "name": "Christopher Chu, Raphael Valenti and Kevin Knight",
+  "citation_names": ["Christopher Chu", "Raphael Valenti", "Kevin Knight"],
   "bio": "Solved historical dictionary codes with a neural language model (EMNLP 2020), including Wilkinson's letters.",
   "kind": "person",
   "url": "https://arxiv.org/abs/2010.04746",
@@ -3474,6 +3499,36 @@
   "github": ["eighthball888"],
   "bio": "Independent audit of Jason Yao's readings of the 1902 洪 and 1906 午 code-book telegrams (Shanghai Opium Commission, 1909).",
   "note": "Issues #2182 and #2190 (13-14 Dec 2026): caught the 文 = 2291/2298 collision, 7135 同 against 7131 商, 4864 許 against 4868 詢, unflagged slips in 7152 and the 7152 dispatch date (18 Feb 1909), and added the Shenbao roster of 1 Feb 1909; states he does not work with Jason Yao (both say so; not testable here). Credited by his chosen name, Luxia (GitHub eighthball888)."
+ },
+ {
+  "id": "rijneveld",
+  "name": "Joost Rijneveld",
+  "kind": "person",
+  "url": "https://github.com/joostrijneveld/blue-code-permutations",
+  "github": ["joostrijneveld"],
+  "bio": "Transcribed the Dutch Blue Code intercepts of the Nuboer papers and published the July grid, the kana ordering and a companion corpus (Radboud bachelor thesis, 2013).",
+  "note": "Source of the ciphertext, grid, kana order and checksum corpus used by the bluecode1936 daily-order targets (PRs #2446, #2447, #2448); not a contributor to this repository."
+ },
+ {
+  "id": "carte",
+  "name": "Thomas Carte",
+  "kind": "historical",
+  "url": "https://archive.org/details/collectionoforig01cart/page/n105/mode/2up",
+  "note": "Printed the interlinear decipherment of Digby to Ormonde, 26 September 1645, in A Collection of Original Letters and Papers I (1739), pp. 91–95."
+ },
+ {
+  "id": "warburton",
+  "name": "Eliot Warburton",
+  "kind": "historical",
+  "url": "https://archive.org/details/memoirsofprincer02warbuoft/page/n488/mode/1up",
+  "note": "Printed the 1644 letters to Rupert with cipher groups in Memoirs of Prince Rupert and the Cavaliers (1849), II p. 471 and III pp. 29–30."
+ },
+ {
+  "id": "lois-newby",
+  "name": "Lois Newby",
+  "kind": "person",
+  "url": "https://www.folger.edu/blogs/collation/reconstructing-a-royalist-cipher-key/",
+  "note": "Reconstructed a table for Digby’s April 1645 letter, Folger X.c.125, in “Reconstructing a Royalist Cipher Key” (10 December 2026)."
  }
 ]
 }
