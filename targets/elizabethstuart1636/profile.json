@@ -1,0 +1,209 @@
+{
+ "schema_version": 1,
+ "target": "elizabethstuart1636",
+ "title": "Elizabeth Stuart, Queen of Bohemia, to the Electress Palatine, The Hague, 25 April 1636: a cipher letter in Riksarkivet K 85 (A0073488)",
+ "documents": [
+  {
+   "id": "A0073488_images_76R-77R",
+   "read": "not read",
+   "shelfmark": "Stockholm, Riksarkivet, Svenska drottningars arkivaliesamlingar, SE/RA/710003/02/003/b/K 85 (image series A0073488), images 00076R, 00077L, 00077R (address leaf 00078)",
+   "date": "1636-04-25 (The Hague; year from the content, not written on the page)",
+   "year": 1636,
+   "country": "Netherlands",
+   "route": "Elizabeth Stuart, Queen of Bohemia (The Hague) -> Louise Juliana, Electress Palatine, her mother",
+   "places": {
+    "from": "The Hague",
+    "to": "unknown"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [],
+    "source": "none; the clear French around the cipher passages gives context only",
+    "partial": false
+   },
+   "length": {
+    "tokens": 73,
+    "distinct": "unknown",
+    "unit": "code groups",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "fair",
+    "notes": "Two AI readers, A-B ratio 0.9805, adjudicated by the contributor; 73 cipher blocks and 78 lines counted from his files. Image 00077 compared with the transcription here: the letter, its clear French and the glued cipher blocks are as described. Not compared line by line."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Cipher passages of strings of figures written without separators (two-digit groups 10-72, three special signs x*, ^77 and a lambda) with embedded three-digit groups, and bare three-digit groups for persons and places (122 x11, 111 x5, 121, 259, 123).",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "places"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "none",
+  "digit_groups": {
+   "width": "2-3",
+   "separation": "contiguous"
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "tools": [
+   "contributor's solver (not run here)",
+   "replay/replay_counts.py"
+  ],
+  "human_role": "Viktor Kvant (contributor) found the letter in a sweep of unscreened Riksarkivet volumes, filed a locked plan and a Zenodo deposit; AI agents transcribed and ran the blind test. The maintainer review (round 18) recounted the transcription and looked at the image.",
+  "models": [
+   "Google Gemini through Google Antigravity (transcription and text analysis), with the contributor's own Python scripts (his statement, issue #1562, 9 Dec 2026); maintainer review and replays by Claude (AI agent) for Daniel Bourdeau, round 18"
+  ],
+  "first_date": "2026-12-06",
+  "last_date": "2026-12-07"
+ },
+ "solution": [
+  {
+   "date": "2026-12-06",
+   "kind": "transcription",
+   "what": "Images 00076R, 00077L, 00077R read by two AI readers, 73 cipher blocks, A-B ratio 0.9805 (contributor's record, Zenodo 10.5281/zenodo.24899817).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "solver",
+   "what": "Blind run with a 17th-century French 5-gram model (window 300): 3.6363 bits per character against 3.9455 +/- 0.0633 for 20 shuffled nulls, z 4.88, unstable across seeds (contributor's figures, not re-run); no key.",
+   "technique": [
+    "hill climbing",
+    "statistical test"
+   ],
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "verification",
+   "what": "Maintainer replay of the counts from his files (73 blocks; bare three-digit blocks 122 x11, 111 x5, 121 x3, 259 x3) and a look at image 00077 of the manifest: the letter, clear French and cipher blocks are there.",
+   "technique": [
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "literature search",
+   "what": "No record of K 85 / A0073488 or of this letter in the repository (grep). DECODE, Tomokiyo, Lasry and the editions of the Queen of Bohemia's letters not searched here.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "what": "Dating and attribution evidence from the contributor's comment of 7 Dec on issue #1377 checked against his transcription: the clear lines he quotes are in it (076_R L20 Ratisbonne/Baniere, L24 l'Electrice, L27 fort de Schenk, L30 Arundel; 077_L L03 Arundel, L22 'Elizabeth', L23 'de la Haye ce 25 d'Auril'). The weekdays fit an Old Style date: 25 April 1636 OS is Monday 5 May NS, so 'lundy passé' and 'le mecredy' are 28 and 30 April NS; the surrender of Schenkenschans on 30 April 1636 NS is general knowledge, not checked against a source here. The cipher passages are not read.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "literature search",
+   "what": "Contributor (issue #1377): public OSEO metadata of Akkerman, Correspondence of Elizabeth Stuart vol. II, shows no letter of 25 April / 5 May 1636 to Louise Juliana; printed index not checked.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "access",
+   "what": "Round 31: K 85 (A0073488) thumbnails 00050-00110 and 00073-00075 at 1400 px opened. The folder 'Elisabet af Böhmen' (00073-00078) holds a second letter of Elizabeth on 00074-00075, 'Madame ma chere Seur', de la Haye 25 April, mostly clear, same news (the surrender of Schenkenschans), with bare codes 118, 116, 113 ('c'est 118 de 116 qui va a 113 qui me le dit'). Not transcribed.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "transcription",
+   "what": "N25: the sibling letter of the same day on K 85 images 00074 and 00075 left (Elizabeth to 'Madame ma chere Seur', The Hague, 25 April) transcribed from the IIIF images at 2400 px by an AI session: 56 lines, filed as sibling_00074-00075.txt, with uncertain words marked. Its only cipher is three bare nomenclator numbers on 00074 L14-L15: 'c'est 118 de 116 qui va a 113 qui me le dit'. No glued figure strings.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "crib",
+   "what": "N25: the sibling used as context for cribs. It identifies its addressee: 'ie suis en peine pour vous ma chere Seur, car on me mande que vous ne vous portez les mieux' answers the letter to the mother's 'ie suis extremement en peine pour la chere Seur Madame l'Electrice que vos me mandés ne ce porter des mieus' (00076R L23-L25), so 'ma chere Seur' is the Electress named there (by the matching health remark; her identity as Elizabeth Charlotte, Electress of Brandenburg, is inferred from the family, not checked). The same news is told in clear (Arundel's letters, Schenkenschans surrendered the Wednesday before, the Cleves garrison of about 4,000 asking a passport to Gelderland) and the accusation that she does not want her children restored except by force is reported by '118 de 116 qui va a 113'. These give persons and settings but no plaintext for any cipher block of the main letter: 116 recurs there (00076R L11, alone; inside glued strings on 00076R L16, 00077L L02, 00077R L05), but no role for it follows. No group read.",
+   "technique": [
+    "crib testing",
+    "contextual inference"
+   ],
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "N25: the transcription of 00076R, 00077L and 00077R (contributor_kvant/D) compared with the full-resolution images line by line, cipher blocks digit by digit, by an AI session. The clear French agrees in substance. Digit doubts (his reading -> the image as seen here): 076_R L09 102669? -> 102663; L10 321019 -> 321014; L11 116? -> 116 (clear); L16 1922? -> 1927; L18 130½ -> 13½ (the 0 not seen) and 1553554355?10 -> 155355435610; 077_L L06 the superscript over 25λ210 reads 'tons' rather than his [dans]; P09 2925x*32551949 -> ...1849?; 077_R L04 113160? -> 113166. The contributor's file is kept as filed; the doubts are listed in NOTES.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "none",
+  "method": "not solved",
+  "method_basis": "One letter of 73 cipher blocks; the blind test is below the repository's z 5 bar and unstable, so no key and no reading.",
+  "first_break": false,
+  "contribution": [
+   "transcription",
+   "sender or date identified"
+  ],
+  "verification": [
+   "none"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "kvant",
+    "role": "new cipher",
+    "note": "transcription of three images, historical identification and a blind test of the cipher passages, with AI agents",
+    "date": "2026-12-06",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1377"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the key: one letter of 73 blocks, no sister letters or key sheet known",
+    "blocker": "no-key-material"
+   },
+   {
+    "item": "other volumes of the Swedish queens' archive (and Elizabeth's letters elsewhere in Riksarkivet) not searched for further letters in this nomenclator",
+    "blocker": "not-attempted"
+   },
+   {
+    "item": "prior art (editions of her correspondence, DECODE, Tomokiyo, Lasry)",
+    "blocker": "not-attempted"
+   },
+   {
+    "item": "digit doubts in the cipher blocks between the contributor's transcription and the image (NOTES, Transcription doubts)",
+    "blocker": "needs-physical-access"
+   }
+  ],
+  "texts": [],
+  "key_file": null,
+  "notes": "Issue #1377. Open: identification of the persons behind the bare three-digit groups; the contributor's historical identification (Schenkenschans, Arundel, Banér) is read from the clear French and not re-checked against an edition."
+ }
+}

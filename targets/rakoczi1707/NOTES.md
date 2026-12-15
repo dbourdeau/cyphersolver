@@ -140,6 +140,23 @@ as fillers.
 
 **23 Oct 2026, v6 spelling check (research/reading_audit/v6_spelling_files.txt; REREAD_BRIEF step 3-4: no modern spelling in a reading)**: R902_reading.md said 'spelling is normalised'. Aligned letter by letter with the decode (measure_tr.py --text; v6_charalign.py --keep-accents --keep-uv-ij): aussÿ, arrete(z), relaché, naitre, interets, incroiable, afermie, Luben, Stetin restored; supplied accents and u/v, i/j kept. Explicit holes unchanged (0.896); keeps read.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py rakoczi1707` apply the R639 table to the fresh transcription in `tr/`
+(measure_tr.py's rule: decode_tr.py's table with 89 = Et, the underline rule only for the numbers in TRUNC, nulls
+and measure_tr.py's line-initial and line-final fillers giving nothing) and compare it with `R902_reading.md` (p. 277,
+p. 278 lines 1-9) and the continuous text of `R902_p278_reading.md` (lines 10-18). Each of the three is one run; the
+transcription is taken as written, so measure_tr.py's CORR corrections count as differences. 466 of 518 words of the
+reading are the key's output (90.0%), 12 are unread groups, and the other 40 differed with no mark before: the twelve
+context corrections (*dernier[es]*, *ma[ni]ere*, *[des] articles*, *vou[s] [rend]re*, *[qua]litez*, *pre[ju]gez* for
+the key's *presnegez* ...), underlined groups outside TRUNC read as a first syllable (*atten[d]ent* for *attenirdent*,
+*con[f]ian[c]e* for *Condfiantce*, *ob[s]erver* for *Obligserver*), the article of a code word dropped (*du [R]oy* for
+*du le Roy*, *c[e] Prince* for *cele Prince*), 320 *On* read *o[u]* five times, spellings (*Gorlit[z]*, *Sile[s]ie*,
+*[Rehnskiöld]* for *RheinShiLI*), and words supplied (*franche[m]ent [en] avril*, *revenoit [de] che[z]*). The groups
+the reading drops without a hole are marked beside the gap (*d'a[d]resse* over the unread 92, *d[i]t* for *disot*).
+90 brackets were added (81 in `R902_reading.md`, 9 in `R902_p278_reading.md`), with a header note in each; no letter
+changed, and the replay now finds every difference marked. Two words of the reading carry no group (*[en]*, *[de]*).
+
 ## Remaining gaps
 - R902 p. 277 l. 13-14, the end of the first paragraph (10 groups: 224 264 174 226 37 / 324 125 104 589 4) - blocker: no-key-material; the groups are clearly written and decode to letters that make no word (gi les de gu O pe avec U); possibly a name or a null run; no sibling or print to check against
 - R902 scattered single groups (~25: 85, 8, 120 x2, 297, 363, 129, 436, 860, 95, 92, 9, 194, 589, 121, 129, 264, 89, 27, closing 4/5/567/609) - blocker: no-key-material; each was re-read on the image and the reading stands, but the value gives no sense in context

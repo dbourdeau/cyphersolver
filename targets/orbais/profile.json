@@ -236,6 +236,12 @@
    "what": "Consistency pass (cl): the closed item (no. 62 as a running text) was still a bullet in NOTES Remaining gaps, which the checker reads as an open gap without a blocker; restated below the list as Closed. outcome.gaps unchanged (it already lists only the open pieces).",
    "result": "worked",
    "technique": ["statistical test"]
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "control",
+   "what": "Key replay added (replay.py, docs/_replay.py): decode62.py's KEY, PER_GROUP and UNREAD applied to no62_cipher.txt, against the cipher runs of texts/no62_reading.md, each run taken from the reading by its clear context (the reading does not mark the runs in its text); clear text left out, the unread groups C and V2 holes on both sides. All 75 valued signs give the reading's letters; 5 open. Words: 15 of 17 the key's output; Cassin (signs: casin) and Monsieur (code sign: Mr) differed with no mark, now Ca[s]sin and M[onsieu]r with a note under the reading's Conventions; no letter changed. Now every difference is marked (replay: reproduces). Values graded K were set from this letter's context, so the check is partly circular.",
+   "result": "worked"
   }
  ],
  "outcome": {

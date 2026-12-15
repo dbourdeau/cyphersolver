@@ -1,0 +1,22 @@
+# UNITÉ 83r.13
+
+## Record chains_all.json : 83r.13
+- style: "Hebrew/square-letter-like signs: box-H shapes, U, Pi, a Λ-loop, C-hooks, a hook with a slash, a slash-lam, T-bar, T; dividers a stroke with three dots above"
+- red_gloss: false
+- technique_note: "83r l.8-12: واتفق ان امين الدين المذكور كتب قصة بامر ما فرفع المخدوم العلائي المشار اليه اسبغ الله ظلاله بما سأله وبعد ذلك سال المملوك نظير ذلك فرفع ببعض القصد وكان معذورا ولم يسلم المملوك بالعذر الا فيما بعد فكتبت له على سبيل الانبساط وادلال العبودية على احسانه ومكارم اخلاقه ('Amin al-Din wrote a petition and the master al-'Ala'i granted what he asked; then the mamluk asked the like and received part of it ...; so I wrote to him in a familiar tone'). No solver line; ومما at the end of 83v l.7 introduces the text."
+- notes: "Prose in saj' rhyming in -in (الدين, اللين, التمكين, الصين), a petition in cipher to the master al-'Ala'i."
+- fit_check: "fits: 100 signs vs 101 letters; 24 groups vs 25 words. Group by group equal (2,5,4,5,4,5,[8 = لما لحظته, no divider],5,6,6,2,3,2,4,2,4,7,3,5,[2 for فلك],3,4,4,5): the only letter difference is فلك, 2 signs (the last sign of l.5 and the first of l.6) against 3 letters. The marginal واللين is needed for the count: the cipher's tenth and eleventh groups are بالرضا (6) and واللين (6)."
+- answered: "yes"
+- plaintext.text: "يا ليتني اشبه المزي امين الدين لما لحظته بعينك بالرضا واللين / قد نال ما ساله في غاية التمكين الى اليمن فلك قوي عزمي واما الصين"
+
+## Ligne keys_eye/REPORT.md
+| 83r.13 | 100 | 100 | 100 | 23 | 9 | 100.0% / 100.0% (91 occ.) | n/a | consistent: each repeated shape takes one letter. |
+
+## keys_eye/83r.13.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 100
+- letters: 100
+- measures: {"signs_total": 100, "letters_total": 100, "aligned_pairs": 100, "shapes": 23, "singleton_shapes": 9, "repeated_occurrences": 91, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "consistent: each repeated shape takes one letter."
+- notes: "The riddle reads اما اليمن قد قوي عزمي واما الصين in the cipher; the clear text has الى اليمن and appears to write فقد (the record reads فلك). Both signs of قد agree with the pair in قد نال: one occurs at the far left of row 5 and the other starts row 6. The paper tear on 83r crosses the slash sign of the opening يا but leaves its central pen stroke. No red gloss."
+- fit_against_record_wording: {"note": "The cipher has اما instead of الى and the two-sign قد where the record gives فلك."}

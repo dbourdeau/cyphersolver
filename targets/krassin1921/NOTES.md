@@ -1,9 +1,10 @@
-# krassin1921: Krassin's Nr 451 and Lutowinoff's Nr 523, Berlin to Moscow, 1921 (NARA M316 roll 43; from catalogue 669)
+# krassin1921: Krassin's Nr 451 and Lutowinoff's Nr 523, Berlin to Moscow, 1921 (NARA M316 rolls 42–43, including a third fragment from catalogue 669)
 
 Status: read in part (16 Nov 2026, recounted over cipher words: both messages 87.2%; was read at 0.978 of digit pairs). First written 10 Nov 2026. Contributed by Harumi-Matsuba (issue #370; repository `Harumi-Matsuba/soviet1921-public`,
 commit 5aac683, documents and data CC BY 4.0 per its licence file), who worked with Anthropic Claude (Claude Fable 5.2)
-and used OpenAI Codex as a blind second transcriber and Claude Sonnet as a second judge. **No human has compared the
-transcription with the images**, and the project has not seen the images (the NARA catalogue is refused by this
+and used OpenAI Codex as a blind second transcriber and Claude Sonnet as a second judge. **No person has compared the
+transcription with the images**; an AI reader has, for all of Nr 523 and the first 285 digits of Nr 451 (see Transcription below),
+and the project itself has not seen the images (the NARA catalogue is refused by this
 machine's network proxy on 10 Nov 2026); what the project checked is the key against the contributor's transcription
 (`verify.py`, `VERIFICATION.md`).
 
@@ -11,7 +12,25 @@ Split from `kopp1921` (one key, one entry): this digraphic table with a square t
 from the four-figure table of Kopp and Lutovinov's Nr 417, the Karakhan table and the five-figure SWET traffic, all of
 which stay unread in `kopp1921` and `karakhan1921`.
 
-## The documents
+## Lower block of [M316-042-1267](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-1267.jpg), added 14 December 2026
+
+**Decoded, not read.** The clear signature is LUTOWINOFF STOMONIAKOFF. The sheet heading supplies Berlin to Moscow and 2 June 1921. Nr 459, SWET and 30 Mai belong to the separately signed message above. Dots precede 74907 29565 25716. Their number is no measure of what is missing.
+
+Apply Harumi-Matsuba's unchanged core from issue #370 and read the surviving digit columns as for Nr 451, from right to left, reversing each resulting pair. With stride 49 the boundary advances one digit on alternate rows. The five surviving lines contain 290 slots. Of 120 entirely visible pairs, 115 give letters and one gives a full stop. Pairs 56, 28, 50 and 23 stay open. The other 50 slots include a masked pair and unpaired edges. The row ledger accounts for every slot, numbered from one. Zero secure words. No word denominator or change to the two earlier counts.
+
+The seventh displayed row gives **[28]ии**. The ending occurs with the same pair in Nr 451 and fits the proposed комисс, but it cannot identify the stem. Likewise [50]в does not settle высл[50]ть. Even ряд may cross a word boundary. No key entry changes.
+
+### Layout test
+
+The OCR passage had already been probed before the transcription was fixed. There was no blind layout prediction. Using 20–60 as the stride range, all leading offsets, two directions, two pair orders and two phases gives 13,120 settings. Require at least 100 visible pairs and 90% in the core. There are 510 survivors and 14 distinct multisets of row fragments. Score within rows using Russian trigrams and half-weighted bigrams for isolated runs of two. The best score is −7.38334, the next −8.15956 and the best other stride −9.44813 (53). The 49 tied placements include pads 0 and 4. The ledger uses 4 for end alignment. The full width, absolute rows and size of the loss remain open.
+
+Re-selecting the best layout at every permutation of the letter values gives 0/2,000 as high (best −8.68323). This controls selection on this fragment only. The general four-gram validator reports too short because gaps break all runs after at most three letters.
+
+Run `python targets/krassin1921/replay.py`, `python targets/krassin1921/layout_test.py` and `python targets/krassin1921/validate_1267.py`. The first checks both earlier literal outputs and decryption_1267_02.tsv directly. The generic replay checks the new rows in a reversible Latin encoding because it skips Cyrillic. The latter scripts use Wikipedia text via tttzqw / Gemini 4 Carbon in the Stomoniakov target.
+
+AI disclosure for this addition. Google Gemini located and transcribed the fragment and proposed the layout. OpenAI Codex checked the scan, repeated selection under shuffling and prepared the submission. All model reviews were internal. Credit Craig Vander Galien for this addition and Harumi-Matsuba for the table and earlier readings.
+
+## The documents on roll 43
 
 NARA RG 59, Central Decimal File 1910-29, 861.00, microfilm M316 roll 43 (861.00/8774-8910, NAID 604704577), typed
 copies of radiograms intercepted at the US High Commission, Constantinople, and sent to State by Admiral Mark L. Bristol.
@@ -28,6 +47,9 @@ Transcription: the contributor's, from the NARA catalogue OCR, one digit changed
 group 2: an I typed above the first digit, read 1). A blind second transcription by OpenAI Codex from the images agrees
 on 1,598 of 1,600 digits and 575 of 575 (his figures); one of the two differences is an overstruck digit (digit 182
 of Nr 451, kept as 5, the plaintext wants 7).
+An AI check against the NARA frames (ajbeling, issue #1919: all 575 digits of Nr 523 and the first 285 of Nr 451, read before
+opening the files) agrees with every digit; the last digit of Nr 523 group 5 (00606) can be read 6 or 8 on the film, 6 kept
+(it gives в of "вашэ"). No person has checked the images.
 
 ## The cipher
 
@@ -64,8 +86,8 @@ none as good as the real table in either message (mean 4-gram score real -11.127
 the contributor's ciphertext files it gives both texts identical, pair for pair, to the contributor's reading
 (`decryption_451.txt`, `decryption_523.txt`; compare `reading_*.tsv`). The pair counts in `reading_*.tsv`: Nr 451 764
 pairs, 750 marked read; Nr 523 288 pairs, 279 marked read; together 1,029 of 1,052 (97.8%). The Russian reads as
-sentences in both messages (read through here; see the reading below). The images were not compared: the NARA catalogue
-could not be reached.
+sentences in both messages (read through here; see the reading below). The project did not compare the images (the NARA catalogue
+could not be reached); an outside AI reader did for part (see Transcription).
 
 The project's n-gram validation (`docs/_validate.py`) has no Russian model in `lang/`, so it was not run; the
 contributor's shuffled-table control and the fact that Nr 523, not used to build the table, reads with it, are the
@@ -111,15 +133,44 @@ the holes):
 - Measure declaration: none possible. `translation.md` holds both messages and the English translation in one file, and
   the tool counts it whole (0.913, not split); the hand count is the figure of record.
 
+## 11 Nov 2026: the contributor's follow-up on the open points (issue #370, after close)
+
+Harumi-Matsuba, comment of 11 Nov 2026 on https://github.com/dbourdeau/cyphersolver/issues/370 (`docs/OPEN.en.md` of
+`soviet1921-public`; `contributor_open.md` here refreshed from it on 1 Dec 2026, taken from the repository's main branch
+because the comment cites no commit; the change is two additions, the note on [16] and the section "Printed editions")
+[contributor's report, not checked here]:
+
+- The numbers in Nr 523: the heading is "FUNKSPRUCH Nr 523 VOM 14 JUNI 1921" (frame 0432), so "письмо [16] июня" cannot be
+  the plain number 16. Reading 1x as the digit x gives "letter of 6 June", which fits, but the only other pair of that form
+  is [18] in "через [76][53][18] часов", so it cannot be checked. Not settled.
+- Pairs outside the table (28, 77, 91, 14): no new material.
+- Soviet editions: *Dokumenty vneshnei politiki SSSR* vol. 4 (1921; 1960) is held on paper by the National Diet Library,
+  Japan; no digitised copy was found, so whether these texts are printed is not known. *Bol'shevistskoe rukovodstvo.
+  Perepiska 1912-1927* (1996): catalogue record only; *Sovetsko-germanskie otnosheniia* (1971): no holding found. Lenin's
+  letter to Lutovinov of 30 May 1921 ("Kopp was removed, Stomonyakov has remained") and his note of June 1921 fit the
+  persons and the dispute of both messages, but they are not the plaintext.
+- Human check of the images: not done; it needs a person. An AI reader checked Nr 523 in full and 285 digits of Nr 451 (issue #1919).
+
+## Transcription doubts
+
+- 006?039303 (1267 lower block, line 5) - read: 006?0 39303, checked: image, decode, transcription. A heavy overstrike joins the groups. No digit supplied. Typed I in the numeric runs is taken as 1.
+- Nr 451 digit 182 and Nr 523 group 5 - read: 5 and 00606 as published, checked: image, decode, transcription. See the original reports above and issue #1919 for the extent of the image checks. No new transcription of either message here.
+
 ## Remaining gaps
 
-- Pairs 16 (Nr 523, the day of the letter) and 76 53 18 (Nr 523, a number of hours) - blocker: too-short; numbers occur once each in two messages, no way to fix how digits are written
-- Pairs 28 (three times, read комисс from context), 77 (twice, раб), 91 (once, ц) and 14 (once, taken as an error for 94 д) in Nr 451 - blocker: too-short; outside the 5 x 6 table, values from context only, no further message in this table to confirm them
+- Extent of the opening and row positions in 1267_02 - blocker: too-short. Neither adjacent frame completes the dotted start.
+- Fourth digit of 006?0 - blocker: illegible. The stroke is obscured.
+- 56, 28, 50 and 23 in 1267_02 - blocker: open-codes. No context long enough to value them.
+
+- Pairs 16 (Nr 523, the day of the letter) and 76 53 18 (Nr 523, a number of hours) - blocker: too-short; numbers occur once each in two messages, no way to fix how digits are written (the contributor, 11 Nov 2026: 1x = digit x would give "letter of 6 June", which fits the heading of 14 June, but no second pair can test it)
+- Pairs 28 (three times, read комисс from context), 77 (twice, раб), 91 (once, ц) and 14 (once, taken as an error for 94 д) in Nr 451 - blocker: too-short; outside the 5 x 6 table, values from context only, the third fragment repeats [28]ии without establishing a stem
 - Eleven single wrong letters (Nr 451: то[ф]гого, все[м], бога[]ыи, ревизионо[з], ревизионо[н], высл[50]ть, до[54]лада; Nr 523: опре[о]эленоэ, п[д]ложениэ, окон[ю]ания, ко[у]у) - blocker: illegible; sending or interception errors on the typed sheet, two readers agree on the digits, one (высл[50]ть) is overstruck
-- A human check of the transcription against the NARA frame images - blocker: needs-physical-access; the NARA catalogue is not reachable from the project
-- Printed Soviet editions (Sovetsko-germanskie otnosheniya vol. 2, DVP SSSR IV) and HW 12 / RG 457 for a calibration text - blocker: needs-physical-access; not online
+- A human check of the transcription against the NARA frame images (the remaining 1,315 digits of Nr 451; Nr 523 and the first 285 digits of Nr 451 were checked by an AI reader, no person) - blocker: needs-physical-access; the NARA catalogue is not reachable from the project
+- Printed Soviet editions (Sovetsko-germanskie otnosheniya vol. 2, DVP SSSR IV) and HW 12 / RG 457 for a calibration text - blocker: needs-physical-access; the other editions and archival parallels remain unchecked. DVP IV documents 109–111 checked for 1267_02
 
 ## Escalation
+
+For 1267_02 the search included adjacent frames, OCR runs of three groups in rolls 40–48, the cover and signatures, the published table, DVP IV for 2 June and all surviving row arrangements in the stated range. See PRIOR_ART.md for print limits. The earlier checklist below concerns the two roll 43 messages.
 
 - [x] siblings: the contributor checked the OCR of M316 rolls 40-48 for a number word before the groups and alternating high/low columns; only these two messages were found. Kopp's Nr 417 table and the SWET traffic are other systems (kopp1921)
 - [x] clear-pages: Bristol's covering despatch No. 153 (041-0871/0872) read for kopp1921; no decipherment in the file

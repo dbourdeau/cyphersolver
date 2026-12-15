@@ -18,6 +18,8 @@ scratch and deleted; none are in the repo. Row schema as in `research/archive_sw
 Sources: the MAP filze above were paged by an outside sweep (11 Nov 2026) that the repo's ASF passes did not cover
 (`sweep_2026-11_asf_map_paging` did LXXII-LXXV, XLVIII, CXXXVII). Every row was re-opened on 13 Nov 2026.
 
+The [manuscript dates for Capponi nos. 12 and 14](CAPPONI_DATES.md) are 14 August and 25 June 1486 respectively, as recorded in the Florence inventory.
+
 ## Routes
 
 - ASF MAP IIIF `/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/001000FF/A0000NNN.ptif`: 200.

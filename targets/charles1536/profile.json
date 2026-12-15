@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "charles1536",
- "title": "Charles V to the Empress Isabella, Borgo San Donnino 17 May 1536 (AGS Estado leg. 496 ff. 270-274, DECODE R9957) and to Prince Philip, Cremona 19 June 1543 (AGS Estado leg. 59 ff. 10-14, DECODE R9952)",
+ "title": "Charles V to the Empress Isabella, Borgo San Donnino, 17 May 1536 (AGS Estado leg. 496 ff. 270-274, DECODE R9957)",
  "documents": [
   {
    "id": "R9957",
@@ -13,84 +13,248 @@
    "language": "Spanish",
    "pages": 18,
    "cleartext_in_document": "separate passages",
-   "plaintext": {"location": ["interlinear", "separate paragraph"], "source": "two interlinear glosses on p. 16 and a contemporary decipherment of the pp. 16-17 cipher on pp. 17-18; the whole letter printed by Luo (2021) p. 287", "partial": true},
-   "length": {"tokens": "unknown", "unit": "symbols", "measured": false},
-   "transcription": {"by": "llm from images", "source": "cipher runs of stamps 0001-0014 transcribed sign by sign under the doc. 169 key (texts/R9957_runs_A/B/C.md, 23 Oct 2026); the contemporary decipherment of stamps 0017-0018 (texts/R9957_decifrado_f274.txt). The first-pass trans_p1-9.txt, trans_p10-18.txt (21 Sept) are superseded.", "image_quality": "good", "notes": "Sign labels follow R9957_key169.md; the cipher of stamps 0016-0017 was not re-read sign by sign."}
-  },
-  {
-   "id": "R9952",
-   "shelfmark": "AGS, Estado, leg. 59, ff. 10-14 (DECODE R9952)",
-   "date": "19 Jun 1543",
-   "year": 1543,
-   "country": "Italy",
-   "route": "Charles V (Cremona) to Prince Philip",
-   "language": "Spanish",
-   "pages": 20,
-   "cleartext_in_document": "separate passages",
-   "plaintext": {"location": ["margin", "separate folio"], "source": "marginal decipherments ff. 10-12 and full decipherment ff. 13-14 ('del Emperador a Su Al.')", "partial": false},
-   "length": {"tokens": "unknown", "unit": "symbols", "measured": false},
-   "transcription": {"by": "llm from images", "source": "the contemporary decipherment on ff. 13-14 bis, transcribed line by line from the DECODE images (texts/R9952_decifrado_ff13-14.txt); the cipher of ff. 10-12 not transcribed sign by sign", "image_quality": "good", "notes": "The decipherment gives only the ciphered passages."}
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "separate paragraph"
+    ],
+    "source": "two interlinear glosses on p. 16 and a contemporary decipherment of the pp. 16-17 cipher on pp. 17-18; the whole letter printed by Luo (2021) p. 287",
+    "partial": true
+   },
+   "length": {
+    "tokens": "unknown",
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "cipher runs of stamps 0001-0014 transcribed sign by sign under the doc. 169 key (texts/R9957_runs_A/B/C.md, 23 Oct 2026); the contemporary decipherment of stamps 0017-0018 (texts/R9957_decifrado_f274.txt). The first-pass trans_p1-9.txt, trans_p10-18.txt (21 Sept) are superseded.",
+    "image_quality": "good",
+    "notes": "Sign labels follow R9957_key169.md; the cipher of stamps 0016-0017 was not re-read sign by sign."
+   }
   }
  ],
  "system": {
-  "types": ["homophonic", "syllabic", "nomenclator"],
+  "types": [
+   "homophonic",
+   "syllabic",
+   "nomenclator"
+  ],
   "summary": "R9957: the Isabella-Charles V cipher of 1535-38 (AGS Estado leg. 1.1.1 doc. 169, per Luo 2021 and Tomokiyo): homophonic letters, double letters, syllables as base sign plus vowel stroke or numbers 32-91, codes 92-211, nulls.",
   "symbol_kind": "digits and letters",
   "distinct_symbols": "unknown",
-  "diacritics": {"used": true},
-  "homophones": {"used": true},
-  "nomenclator": {"present": true},
-  "nulls": {"present": true},
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": true
+  },
   "key_order": "unknown",
   "word_division": "none",
   "doubled_letters": "unknown",
-  "notes": "System description taken from Tomokiyo's summary of Luo (2021), not rebuilt here. R9952 uses the Charles V-Prince Philip cipher (Tomokiyo)."
+  "notes": "System description taken from Tomokiyo's summary of Luo (2021) and the key as reproduced by Luo (texts/R9957_key169.md), not rebuilt here. R9952 (Cremona 1543, the Charles V-Prince Philip cipher) was split off to targets/charles1543 on 9 Dec 2026."
  },
  "conditions": {
   "prior_solution": {
    "exists": "in print",
-   "where": "R9957: Luo 2021 (thesis, Universitat de Valencia) p. 287, key AGS Estado leg. 1.1.1 doc. 169; partial contemporary decipherment on the leaves. R9952: contemporary marginal and separate decipherment; key matched by Tomokiyo (cryptiana).",
+   "where": "Luo 2021 (thesis, Universitat de València) pp. 287-290, from the key AGS Estado leg. 1.1.1 doc. 169 (her pp. 603-606); partial contemporary decipherment on the leaves (glosses on p. 16, the decipherment of the last passage on f. 274r).",
    "found": "during attempt",
-   "used": false
+   "used": true
   },
-  "inputs": ["images", "cleartext context", "crib"],
+  "inputs": [
+   "images",
+   "cleartext context",
+   "crib"
+  ],
   "attack": "none",
   "human_role": "Project-level: obtained a DECODE login with privileges and passed its session cookie to the model, set up Claude Code with Opus 5, and posed the problem with /goal. No target-specific intervention recorded.",
-  "tools": ["image viewing", "DECODE API", "subagents", "EM aligner"],
-  "models": ["claude-opus-5"],
+  "tools": [
+   "image viewing",
+   "DECODE API",
+   "subagents",
+   "EM aligner"
+  ],
+  "models": [
+   "claude-opus-5"
+  ],
   "sessions": 1,
   "first_date": "2026-09-21",
-  "last_date": "2026-09-21"
+  "last_date": "2026-12-09"
  },
  "solution": [
-  {"kind": "access", "what": "DECODE metadata for R9952/R9957 via the API; 38 images fetched with the shared cookie.", "result": "worked"},
-  {"kind": "literature search", "what": "Viewed all pages: R9952 is a different letter (Cremona 1543), deciphered in the margins and on ff. 13-14.", "result": "worked"},
-  {"kind": "transcription", "what": "Two subagents transcribed the R9957 cipher passages, pp. 1-9 and 10-18.", "result": "partial"},
-  {"kind": "crib", "technique": ["crib testing", "plaintext matching"], "what": "Found the contemporary decipherment of the pp. 16-17 cipher on pp. 17-18 and two interlinear glosses on p. 16; read the decipherment.", "result": "worked"},
-  {"kind": "solver", "technique": ["EM alignment", "plaintext matching"], "what": "Hard-EM monotone aligner (from balbases1677) of the p. 16-17 tokens against the decipherment.", "result": "failed"},
-  {"kind": "literature search", "what": "Tomokiyo cryptiana page (cached copy) lists R9957 as deciphered and printed in Luo 2021 p. 287, cipher AGS Estado leg. 1.1.1 doc. 169, and R9952 as deciphered in the margin.", "result": "worked"},
-  {"date": "2026-10-22", "kind": "verification", "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): R9957: the first-pass transcriptions (trans_p1-9.txt, trans_p10-18.txt), Luo's 2021 decipherment linked through cryptiana (modern, not copied); R9952: no transcription or decryption in the repository (contemporary decipherment on the images only).", "result": "partial"},
-  {"date": "2026-10-22", "kind": "verification", "what": "Reading audit, per-document pass (George Lasry's sentence test): R9957 is in the repository only as fragments of its contemporary decipherment (Luo's print not copied); R9952 has no text at all. Both relabelled decoded, not read; class kept already solved (R9957 printed by Luo 2021).", "result": "failed", "technique": ["language-model scoring", "statistical test"]},
-  {"date": "2026-10-22", "kind": "access", "what": "Re-read (REREAD_BRIEF, b18): the DECODE record pages of R9952 and R9957 list page images only (20 and 18), no transcription, plaintext, key or comments; all 38 images (main checkout img/) opened. R9952: the full contemporary decipherment is on images P12-P18, P20 (ff. 13-14 bis). R9957: the contemporary decipherment of the last cipher passage is on stamps 0017-0018. Luo's thesis PDF (key doc. 169 pp. 603-606, edition pp. 287-290) was already in the main checkout (caracciolo1537/prior/luo2021.pdf); RODERIC now answers with an Anubis bot check and was not used.", "result": "worked"},
-  {"date": "2026-10-22", "kind": "transcription", "what": "R9952: the decipherment on ff. 13-14 bis transcribed line by line (texts/R9952_decifrado_ff13-14.txt, 1,919 words); it gives only the ciphered passages, marking each return to clear with '/ lo otro claro /'.", "result": "worked"},
-  {"date": "2026-10-22", "kind": "verification", "technique": ["plaintext matching", "key matching"], "what": "R9952: decipherment checked against the figures of ff. 10-12 (images P5, P6, P9, P11): every clear word or phrase left inside the cipher runs falls in the same order and place, and Tomokiyo's code words (go para, pi enemigo, xu dinero) stand where the decipherment has those words. One difference: figures 'dexandolo', decipherer 'dexando'. Not checked sign by sign: no key of this cipher in the repository.", "result": "partial"},
-  {"date": "2026-10-23", "kind": "key from source", "technique": ["key matching"], "what": "R9957: the key AGS Estado leg. 1.1.1 doc. 169 summarised from Luo's images (texts/R9957_key169.md): letters with up to three homophones, syllables as base sign + vowel mark (underline a, + e, # i, p o, o u) or the numbers 32-91, codes 92-211 and graphic signs, dotted signs and numbers from 212 null. Calibrated on stamp 0001: 'se gra[?] e de manera que no se pierda'; a plain a = e, underlined a = da.", "result": "worked"},
-  {"date": "2026-10-23", "kind": "reading", "technique": ["key matching", "contextual inference"], "what": "R9957: the 52 cipher runs of stamps 0001-0014 read sign by sign on crops at 1.6-2.4x native resolution under the doc. 169 key, in three parts (texts/R9957_runs_A.md 0001-0006, _B.md 0007-0011, _C.md 0012-0014), each with its sign transcription, decode and comparison with Luo; about 1,600 words. Key observations (none changed): e+ like a hooked 4, ŧ̲ like ŧ+, the nn sign = ñ, 28 for initial r, L# = zi, dotted signs null. Recorded, not adopted: dinero with 52 on 0005-0006 and 53 on 0007-0014; 5 for b three times (key d); a sign 7° (a[?yu]da, cu[?yo]).", "result": "worked"},
-  {"date": "2026-10-23", "kind": "reading", "technique": ["key matching"], "what": "R9957: run B16 (stamp 0009, about 14 signs: a# L+ 68 1 L ep ·64 4 ŧ# 31 U 9̲ | 50 ŧ+ n ep) gives no sentence under the key; Luo prints no cipher at this place. The two dense blocks on stamp 0011 (B25, B28) only partly carried; two figures on 0013 ([43], [6]) with no value.", "result": "failed"},
-  {"date": "2026-10-23", "kind": "transcription", "what": "R9957: the contemporary decipherment of the last cipher passage (stamps 0017-0018) transcribed line by line (texts/R9957_decifrado_f274.txt); the cipher of stamps 0016-0017 not re-read sign by sign (the code 97, Antonio de Leyva, stands where the decipherment has 'Antonio').", "result": "worked"},
-  {"date": "2026-10-23", "kind": "verification", "technique": ["plaintext matching"], "what": "R9957: decodes compared with Luo 2021 pp. 287-290 run by run (her edition used only as a check, cited not copied): agreement in substance throughout; 14 places where the figures differ are followed (e.g. 'En lo de los cinco mil' for her 'En los', 'pongo' for 'ponpo', 'asientos de trezientos' for 'asi en todo de', 'me embien' for 'ma (sic.) enbien'); 'Gonçalo de Ayora' (stamp 0005) is cipher that she prints as clear.", "result": "worked"},
-  {"date": "2026-10-23", "kind": "reading", "technique": ["language-model scoring"], "what": "Readings and translations written (texts/R9952_reading.md, R9957_reading.md, _en.md; log texts/R9952-R9957_reread_log.md), each aligned word by word with its source (b18_align.py: R9952 1,917/1,919 words carried by the decipherment, R9957 all reading words carried by the run decodes, the clear words around them and the f. 274r decipherment). Clean-sentence share of the reading bodies: R9952 0.683 (1.00 on explicit holes), R9957 0.629 (0.953). Both set read (grade B).", "result": "worked"}
+  {
+   "kind": "access",
+   "what": "DECODE metadata for R9952/R9957 via the API; 38 images fetched with the shared cookie.",
+   "result": "worked"
+  },
+  {
+   "kind": "literature search",
+   "what": "Viewed all pages: R9952 is a different letter (Cremona 1543), deciphered in the margins and on ff. 13-14.",
+   "result": "worked"
+  },
+  {
+   "kind": "transcription",
+   "what": "Two subagents transcribed the R9957 cipher passages, pp. 1-9 and 10-18.",
+   "result": "partial"
+  },
+  {
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "plaintext matching"
+   ],
+   "what": "Found the contemporary decipherment of the pp. 16-17 cipher on pp. 17-18 and two interlinear glosses on p. 16; read the decipherment.",
+   "result": "worked"
+  },
+  {
+   "kind": "solver",
+   "technique": [
+    "EM alignment",
+    "plaintext matching"
+   ],
+   "what": "Hard-EM monotone aligner (from balbases1677) of the p. 16-17 tokens against the decipherment.",
+   "result": "failed"
+  },
+  {
+   "kind": "literature search",
+   "what": "Tomokiyo cryptiana page (cached copy) lists R9957 as deciphered and printed in Luo 2021 p. 287, cipher AGS Estado leg. 1.1.1 doc. 169, and R9952 as deciphered in the margin.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-10-22",
+   "kind": "verification",
+   "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): R9957: the first-pass transcriptions (trans_p1-9.txt, trans_p10-18.txt), Luo's 2021 decipherment linked through cryptiana (modern, not copied); R9952: no transcription or decryption in the repository (contemporary decipherment on the images only).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-10-22",
+   "kind": "verification",
+   "what": "Reading audit, per-document pass (George Lasry's sentence test): R9957 is in the repository only as fragments of its contemporary decipherment (Luo's print not copied); R9952 has no text at all. Both relabelled decoded, not read; class kept already solved (R9957 printed by Luo 2021).",
+   "result": "failed",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-10-22",
+   "kind": "access",
+   "what": "Re-read (REREAD_BRIEF, b18): the DECODE record pages of R9952 and R9957 list page images only (20 and 18), no transcription, plaintext, key or comments; all 38 images (main checkout img/) opened. R9952: the full contemporary decipherment is on images P12-P18, P20 (ff. 13-14 bis). R9957: the contemporary decipherment of the last cipher passage is on stamps 0017-0018. Luo's thesis PDF (key doc. 169 pp. 603-606, edition pp. 287-290) was already in the main checkout (caracciolo1537/prior/luo2021.pdf); RODERIC now answers with an Anubis bot check and was not used.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-10-22",
+   "kind": "transcription",
+   "what": "R9952: the decipherment on ff. 13-14 bis transcribed line by line (texts/R9952_decifrado_ff13-14.txt, 1,919 words); it gives only the ciphered passages, marking each return to clear with '/ lo otro claro /'.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-10-22",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching",
+    "key matching"
+   ],
+   "what": "R9952: decipherment checked against the figures of ff. 10-12 (images P5, P6, P9, P11): every clear word or phrase left inside the cipher runs falls in the same order and place, and Tomokiyo's code words (go para, pi enemigo, xu dinero) stand where the decipherment has those words. One difference: figures 'dexandolo', decipherer 'dexando'. Not checked sign by sign: no key of this cipher in the repository.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-10-23",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "R9957: the key AGS Estado leg. 1.1.1 doc. 169 summarised from Luo's images (texts/R9957_key169.md): letters with up to three homophones, syllables as base sign + vowel mark (underline a, + e, # i, p o, o u) or the numbers 32-91, codes 92-211 and graphic signs, dotted signs and numbers from 212 null. Calibrated on stamp 0001: 'se gra[?] e de manera que no se pierda'; a plain a = e, underlined a = da.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-10-23",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "R9957: the 52 cipher runs of stamps 0001-0014 read sign by sign on crops at 1.6-2.4x native resolution under the doc. 169 key, in three parts (texts/R9957_runs_A.md 0001-0006, _B.md 0007-0011, _C.md 0012-0014), each with its sign transcription, decode and comparison with Luo; about 1,600 words. Key observations (none changed): e+ like a hooked 4, ŧ̲ like ŧ+, the nn sign = ñ, 28 for initial r, L# = zi, dotted signs null. Recorded, not adopted: dinero with 52 on 0005-0006 and 53 on 0007-0014; 5 for b three times (key d); a sign 7° (a[?yu]da, cu[?yo]).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-10-23",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "R9957: run B16 (stamp 0009, about 14 signs: a# L+ 68 1 L ep ·64 4 ŧ# 31 U 9̲ | 50 ŧ+ n ep) gives no sentence under the key; Luo prints no cipher at this place. The two dense blocks on stamp 0011 (B25, B28) only partly carried; two figures on 0013 ([43], [6]) with no value.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-10-23",
+   "kind": "transcription",
+   "what": "R9957: the contemporary decipherment of the last cipher passage (stamps 0017-0018) transcribed line by line (texts/R9957_decifrado_f274.txt); the cipher of stamps 0016-0017 not re-read sign by sign (the code 97, Antonio de Leyva, stands where the decipherment has 'Antonio').",
+   "result": "worked"
+  },
+  {
+   "date": "2026-10-23",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "R9957: decodes compared with Luo 2021 pp. 287-290 run by run (her edition used only as a check, cited not copied): agreement in substance throughout; 14 places where the figures differ are followed (e.g. 'En lo de los cinco mil' for her 'En los', 'pongo' for 'ponpo', 'asientos de trezientos' for 'asi en todo de', 'me embien' for 'ma (sic.) enbien'); 'Gonçalo de Ayora' (stamp 0005) is cipher that she prints as clear.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-10-23",
+   "kind": "reading",
+   "technique": [
+    "language-model scoring"
+   ],
+   "what": "Readings and translations written (texts/R9952_reading.md, R9957_reading.md, _en.md; log texts/R9952-R9957_reread_log.md), each aligned word by word with its source (b18_align.py: R9952 1,917/1,919 words carried by the decipherment, R9957 all reading words carried by the run decodes, the clear words around them and the f. 274r decipherment). Clean-sentence share of the reading bodies: R9952 0.683 (1.00 on explicit holes), R9957 0.629 (0.953). Both set read (grade B).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Write-up sweep: R9952 split off to targets/charles1543 (different cipher; one key, one entry). R9957 read share measured over its cipher words only (clear words in round brackets removed): 1,934 words, 75 holes, 0.963, above the 0.95 bar; method set to read with known key.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "sibling key",
+   "what": "Claims review: looked for a second text in the doc. 169 key to settle B16, the sign 7° and 52/53. DECODE keyword search (Isabel, Isabella, Empress, Emperatriz) gives only R9957 for 1534-39; records R9950-R9965 next to it are other correspondents and years. Luo 2021 (other doc. 169 letters) is not in this checkout (targets/caracciolo1537/prior/ is absent) and roderic.uv.es is refused by the session network. Nothing settled; the read share stays 0.963 (1,934 of 2,009).",
+   "result": "failed"
+  }
  ],
  "outcome": {
-  "method": "read from existing decipherment",
-  "method_basis": "R9952 is read from its contemporary decipherment (ff. 13-14 bis), checked against the clear words and code words of the figures. R9957 is read from the figures with the original key AGS Estado leg. 1.1.1 doc. 169 as reproduced by Luo (2021, pp. 603-606), and its last passage from the contemporary decipherment on f. 274r; Luo's printed decipherment (2021, pp. 287-290) existed before this work and was used only as a check.",
-  "contribution": ["transcription", "sender or date identified", "catalogue correction"],
+  "method": "read with known key",
+  "method_basis": "R9957 is read from the figures with the original key AGS Estado leg. 1.1.1 doc. 169 as reproduced by Luo (2021, pp. 603-606), and its last passage from the contemporary decipherment on f. 274r; Luo's printed decipherment (2021, pp. 287-290) existed before this work and was used only as a check, run by run.",
+  "contribution": [
+   "transcription",
+   "sender or date identified",
+   "catalogue correction"
+  ],
   "class": "already solved",
-  "verification": ["contemporary decipherment"],
-  "notes": "Added on 21 Sept 2026 (nothing read then): R9957 dated Borgo San Donnino 17 May 1536 (not Burgos, not 8 or 18 May); R9952 is a separate 1543 letter to Philip; DECODE image order. Catalogue entry 199 removed; no write-up. 22 Oct 2026, reading audit: neither letter's text is in the repository (R9957 excerpt only, R9952 none); both decoded, not read. Class already solved kept: R9957 is in print (Luo 2021). 23 Oct 2026, re-read (b18): both letters read. R9952 from its contemporary decipherment, transcribed and checked against the figures' clear words; R9957 from the figures with the doc. 169 key (run files texts/R9957_runs_A/B/C.md) and its contemporary decipherment on f. 274r, with Luo 2021 as a check (14 places where the figures differ from her text).",
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "notes": "Added on 21 Sept 2026 (nothing read then): R9957 dated Borgo San Donnino 17 May 1536 (not Burgos, not 8 or 18 May); R9952 is a separate 1543 letter to Philip; DECODE image order. Catalogue entry 199 removed; no write-up. 22 Oct 2026, reading audit: neither letter's text is in the repository (R9957 excerpt only, R9952 none); both decoded, not read. Class already solved kept: R9957 is in print (Luo 2021). 23 Oct 2026, re-read (b18): both letters read. R9952 from its contemporary decipherment, transcribed and checked against the figures' clear words; R9957 from the figures with the doc. 169 key (run files texts/R9957_runs_A/B/C.md) and its contemporary decipherment on f. 274r, with Luo 2021 as a check (14 places where the figures differ from her text). 9 Dec 2026: R9952 split off to targets/charles1543 (one key, one entry: a different cipher, the Charles V-Prince Philip cipher); method set to read with known key (R9957 was read from its figures with the doc. 169 key).",
   "credits": [
-    {"who": "luo", "role": "prior solution", "note": "R9957 deciphered and printed (thesis 2021, p. 287) from its key AGS Estado leg. 1.1.1 doc. 169", "date": "2021", "source": "Luo, El lenguaje cifrado de Isabel de Portugal (1530-1539), thesis, Universitat de València, p. 287"},
-    {"who": "contemporary", "role": "key or decipherment used", "note": "R9952 decipherment in the margins and on ff. 13-14; interlinear glosses on R9957"}
+   {
+    "who": "luo",
+    "role": "prior solution",
+    "note": "R9957 deciphered and printed (thesis 2021, p. 287) from its key AGS Estado leg. 1.1.1 doc. 169",
+    "date": "2021",
+    "source": "Luo, El lenguaje cifrado de Isabel de Portugal (1530-1539), thesis, Universitat de València, p. 287"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "The key AGS Estado leg. 1.1.1 doc. 169 (used through Luo's reproduction), the interlinear glosses on p. 16 and the decipherment of the last passage on f. 274r"
+   }
   ],
   "texts": [
    {
@@ -104,7 +268,7 @@
      "texts/R9957_key169.md"
     ],
     "decryption": "texts/R9957_reading.md",
-    "summary": "Charles V, on his way north from Rome, writes to the Empress Isabella with long cipher passages on Spain's frontier defences and the coming war with France: 25-30,000 German troops for Italy, more raised in Germany and Flanders, the Count of Nassau entering France from the Luxembourg side, and the diversion of the French King's forces. The full decipherment is Wanruo Luo's, printed in her thesis El lenguaje cifrado de Isabel de Portugal (1530-1539) (Universitat de València 2021) p. 287 with the key AGS Estado leg. 1.1.1 doc. 169; cryptiana spanish2C cites it.",
+    "summary": "Charles V, on his way north from Rome, writes to the Empress Isabella with long cipher passages on Spain's frontier defences and the coming war with France: 25-30,000 German troops for Italy, more raised in Germany and Flanders, the Count of Nassau entering France from the Luxembourg side, and the diversion of the French King's forces. The full decipherment is Wanruo Luo's, printed in the thesis El lenguaje cifrado de Isabel de Portugal (1530-1539) (Universitat de València 2021) p. 287 with the key AGS Estado leg. 1.1.1 doc. 169; cryptiana spanish2C cites it.",
     "state": "read",
     "language": "es",
     "reading": "texts/R9957_reading.md",
@@ -112,45 +276,29 @@
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5",
-     "date": "2026-10-22",
+     "date": "2026-10-23",
      "note": "Read 23 Oct 2026 (b18): the cipher runs of ff. 270r-273v read sign by sign from the DECODE images under the key AGS Estado leg. 1.1.1 doc. 169 (as reproduced by Luo 2021, pp. 603-606; texts/R9957_key169.md), sign transcriptions and decodes in texts/R9957_runs_A/B/C.md; the last passage (ff. 273v-274r) from its contemporary decipherment on f. 274r (texts/R9957_decifrado_f274.txt). Luo's edition (pp. 287-290, in copyright) used only as a check, cited not copied; 14 places where the figures differ from her text are followed. Reading body 0.629 clean sentences on _check_reading.py, 0.953 on explicit holes (the word list lacks the period spelling). Open: a tear and one unreadable group in run 1, run B16 (about 14 signs on stamp 0009, no sentence), parts of the dense blocks on stamp 0011, a faded fold on 0013."
     },
-    "read_share": 0.975
-   },
-   {
-    "doc": "R9952",
-    "label": "Charles V to Prince Philip, Cremona, 19 Jun 1543",
-    "summary": "Charles V to Prince Philip on the Farnese offer through the Marqués del Vasto: two million ducats and a yearly census for the investiture of Milan for Ottavio Farnese, Duke of Camerino. Deciphered at the time in the margins of ff. 10-12 and in full on ff. 13-14.",
-    "state": "read",
-    "language": "es",
-    "transcription_missing": "The cipher of ff. 10-12 was not transcribed sign by sign; the text comes from the decipherment of the time on ff. 13-14 bis.",
-    "contemporary": "texts/R9952_decifrado_ff13-14.txt",
-    "decryption": "texts/R9952_reading.md",
-    "reading": "texts/R9952_reading.md",
-    "translation": "texts/R9952_en.md",
-    "reading_review": {
-     "grade": "B",
-     "by": "Claude Opus 5.5",
-     "date": "2026-10-22",
-     "note": "Read 23 Oct 2026 (b18): the contemporary decipherment on ff. 13-14 bis ('del Emperador a Su Al.') transcribed line by line (texts/R9952_decifrado_ff13-14.txt) and checked against the figures of ff. 10-12: every clear word left inside the cipher runs and Tomokiyo's code words (go para, pi enemigo, xu dinero) stand in the same order and place; one disagreement (figures 'dexandolo', decipherer 'dexando'), the figures followed. No key of this cipher in the repository, so the runs between the clear words are not checked sign by sign. Reading body 0.683 clean sentences, 1.00 on explicit holes."
-    },
-    "read_share": 0.996
+    "read_share": 0.963,
+    "note": "9 Dec 2026: read share measured over the cipher words only (the clear words in round brackets left out; research/reading_audit/v10_relabel.measure_text): 1,934 words read and 75 holes, 2,009 cipher words in all, 0.963. The bare […] of run B16 (about 14 signs, no sentence) is counted as one word; its extent in words is unknown, and at up to five words the share stays above 0.95.",
+    "cipher_words": 2009,
+    "holes": 75
    }
   ],
   "gaps": [
    {
-    "item": "R9957: run 1 (a tear after 'bien de', and 'se [?gra…] e'), the dense blocks B25 and B28 on stamp 0011 in part, a faded fold on stamp 0013 (run C2) and a tear on stamp 0014 (run C5); R9952: 'paresce […]' on f. 13 bis v and the last word on f. 14 bis r",
+    "item": "R9957: run 1 (a tear after 'bien de', and 'se [?gra…] e'), the dense blocks B25 and B28 on stamp 0011 in part, a faded fold on stamp 0013 (run C2) and a tear on stamp 0014 (run C5)",
     "blocker": "illegible",
-    "detail": "torn or faded paper and cramped signs at the resolution of the DECODE photographs; R9952's two words are cramped in the decipherer's hand"
+    "detail": "torn or faded paper and cramped signs (B25 and B28 at the resolution of the DECODE photographs)"
    },
    {
     "item": "R9957: run B16 (stamp 0009, about 14 signs), two figures with no value in run C2 ([43], [6]), the sign 7° (a[?yu]da, cu[?yo]) and the value of 52/53 in dinero",
     "blocker": "no-key-material",
-    "detail": "no sentence under the doc. 169 key; no contemporary decipherment of these runs and Luo prints no cipher at B16; no second text in this key in the repository to fix the values"
+    "detail": "no sentence under the doc. 169 key; no decipherment of the time of these runs, and Luo prints no cipher at B16. No second text in this key could be reached to fix the values: DECODE has no other letter in doc. 169 (keyword search and the records next to R9957, 9 Dec 2026); Luo 2021's other doc. 169 letters are not in this checkout and the thesis host (roderic.uv.es) is refused by this session's network. Workable with Luo's other letters in hand."
    }
   ],
   "fraction_read": 1.0,
   "fraction_read_method": "measured",
-  "fraction_read_source": "23 Oct 2026, re-read (b18): both documents of outcome.texts read (2 of 2). The unread pieces inside them (R9957 run B16, about 14 signs; parts of two dense blocks on stamp 0011; a tear and a faded fold; R9952 two cramped words) are named in gaps."
+  "fraction_read_source": "9 Dec 2026: the one document (R9957) read, read share 0.963 over the cipher words. The unread pieces inside it (run B16, about 14 signs; parts of two dense blocks on stamp 0011; a tear and a faded fold) are named in gaps. Before the split (23 Oct 2026) the folder also held R9952, now targets/charles1543."
  }
 }

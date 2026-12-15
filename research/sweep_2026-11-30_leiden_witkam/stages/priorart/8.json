@@ -1,0 +1,23 @@
+{
+ "n": 8,
+ "verdict": "pass",
+ "names": ["Mustafa b. Gamal al-Din Ibn Karama (author of a treatise in the volume, per catalogue)", "Ibn al-Arabi (d. 638/1240), author of Anqa' Mughrib (item 2)", "Ibn Kamal Pasha (d. 940/1533), author of al-Risala al-Kamaliyya (item 3)"],
+ "searches": [
+  {"query": "known.py 'Witkam' 'Or. 944' 'Ibn al-Arabi'", "result": "Witkam hits only on unrelated sweep notes (research/sweep_2026-11-16_arabic_2/part_C.md, islamicmanuscripts.info lapsed). No hit on Or. 944. Ibn al-Arabi hit only research/leads.json: ONB Cod. N.F. 303, Anqa mughrib, secret-alphabet passage not located. Different copy, not a duplicate."},
+  {"query": "decode_search.py 'secret script' 'Arabic' 'Ibn Arabi'", "result": "'secret script': 3 pages, 5 rows, all Western/English/Dutch material (BL Add MS 4136, NL-HaNA 1.05.03 inv. 219, BL Egerton 2550). 'Arabic' and 'Ibn Arabi': 0 rows. Nothing on this volume."},
+  {"query": "grep -i unsolved.htm for 'Or. 944', 'Or.944', 'secret script', 'Ibn Kamal', 'Anqa', 'Witkam', 'Leiden'", "result": "No matches in the Tomokiyo snapshot (817 lines). Nothing under the shelfmark, the authors or the secret-script heading."},
+  {"query": "WebSearch 'Leiden Or. 944 Witkam inventory Ibn al-Arabi Anqa mughrib secret script'", "result": "No description of Or. 944 found. Leiden copy of Anqa' mughrib cited in Berlin records as Voorhoeve Or. 944,2 (with Or. 6875). Witkam Vol. 1 hit concerns Or. 909, a different manuscript. Secret script not linked to this work or this copy."},
+  {"query": "WebSearch 'Ibn al-Arabi Anqa mughrib secret alphabet cipher Arabic manuscript decipherment'", "result": "No published decipherment or letter-cipher table for Anqa' mughrib found. Anqa Publishing page captions 'special coded letters, Berlin 3266' (Staatsbibliothek zu Berlin, Ms. or. oct. 3266): a caption only, no description of the cipher. Mingana copy at Birmingham is a separate witness."},
+  {"query": "WebSearch 'Witkam Leiden Arabic manuscripts secret script section cipher Lasry'", "result": "Witkam's Leiden catalogue (fascicles 1983-1989, Brill) turned up only bibliographic records. No cipher, secret script or Lasry reference in the results."}
+ ],
+ "prior_art": {
+  "decode": "Searched 'secret script' (3 pages, 5 rows, all unrelated Western/Dutch/English items), 'Arabic' and 'Ibn Arabi' (0 rows). Nothing on this volume.",
+  "tomokiyo": "unsolved.htm (817 lines) grepped for Or. 944, Or.944, secret script, Ibn Kamal, Anqa, Witkam, Leiden: no matches. Not listed as solved or open.",
+  "lasry": "No Lasry reference found in the web search on the Leiden catalogue and cipher terms, or in the local grep.",
+  "edition": "Witkam, Inventory of the Oriental Manuscripts of Leiden University Library, vol. 1 (Or. 1-1000), p. 402 is the source of this row. It is a catalogue, not an edition of the text, and it gives only a description of the secret-script section (ff. 44b-45a). Not opened at this item: the Leiden digital collection is behind a challenge page and the printed inventory is not online. The Leiden catalogue entry cited Voorhoeve Handlist p. 15 and CCA/CCO references; not checked.",
+  "literature": "Searched for the Anqa' mughrib letter cipher and Witkam's Leiden catalogue. No decipherment or table found. Berlin Ms. or. oct. 3266 carries 'special coded letters' per an Anqa Publishing caption (not verified in the manuscript). The Birmingham Mingana copy and ONB Cod. N.F. 303 are other witnesses; the ONB lead notes its secret-alphabet passage was not located."
+ },
+ "duplicates": "known.py 'Witkam' 'Or. 944' 'Ibn al-Arabi' run: no hit on the same shelfmark or item. Hits only on unrelated sweep notes and on ONB Cod. N.F. 303 in research/leads.json (a different copy of the same work, not this folio). DECODE 'secret script' 3 pages/5 rows, 'Arabic' 0, 'Ibn Arabi' 0. No duplicate.",
+ "edition_unopened": "The Witkam inventory vol. 1 (2007) would cover this item, but its text is not online and could not be opened. The Leiden digital collection could not be reached past its challenge page.",
+ "notes": "Sibling: ONB Cod. N.F. 303 (research/leads.json) is another copy of Anqa' mughrib with a secret-alphabet passage that was not located, so the same passage may be compared across copies. Berlin Ms. or. oct. 3266 is captioned 'special coded letters' by Anqa Publishing and is the most likely witness to the cipher; not checked in the images. Leiden Or. 944 contains other texts in the collective volume (Ibn Kamal, al-Risala al-Kamaliyya, item 3; Mustafa b. Gamal al-Din Ibn Karama, item 1) that could be checked against the secret-script section. Verdict is pass: nothing found reads or duplicates this specific section."
+}

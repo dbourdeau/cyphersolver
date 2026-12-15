@@ -1,0 +1,21 @@
+# UNITÉ 89v.4
+
+## Record chains_all.json : 89v.4
+- style: "cursive invented signs: a two-legged U (= alif), C with a dot (= nun), loop-cross (= dal), triangle-loop (= ya'), H with knobs (= sin), crossed T (= mim), slanted lam-stroke (= kaf), Pi-loop (= fa'), hooked triangle (= qaf), T with loop (= 'ayn), diamond (= waw), three-legged U with dot loop (= dad); one red Arabic letter over every sign"
+- red_gloss: true
+- technique_note: "89v l.2-3: وكتبت لمن متع الله بشفايه استعطف خاطر الكريم / بعد ما وقع من الانبساط الذي جريت عليه به ولم نحتمل [?] ('and I wrote to one, may God grant him the enjoyment of his recovery, to win back the noble heart after the familiarity that had passed ...'). After the block, l.11: [فحله?] وهي (the first word written compressed, like قدبه/فديه; then وهي, feminine)."
+- notes: "Plaintext runs over the page turn (89v l.12-13, 90r l.1-2). Modern pencil sums in the right margin of 89v."
+- fit_check: "fits exactly: 85 signs = 85 letters; 21 groups = 21 words, group by group (words broken over line ends: مسها, من, تداركوها, اغصانها, ان). Red gloss = plaintext letter for letter; black signs consistent (U = ا, C-dot = ن, loop-cross = د, triangle-loop = ي, H = س, slanted stroke = ك/ل pair as glossed)."
+- answered: "yes"
+- plaintext.text: "عندي حدايق جود من نوالكم قد مسها عطش فليسق / من غرسا / تداركوها وفي اغصانها ورق فلن يعود اخضرار / العود ان يبسا"
+
+## Ligne keys_eye/REPORT.md
+| 89v.4 | 85 | 85 | 85 | 24 | 9 | 100.0% / 100.0% (76 occ.) | 85/85 | consistent: each recurring form keeps the same aligned letter. |
+
+## keys_eye/89v.4.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 85
+- letters: 85
+- measures: {"signs_total": 85, "letters_total": 85, "aligned_pairs": 85, "shapes": 24, "singleton_shapes": 9, "repeated_occurrences": 76, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "consistent: each recurring form keeps the same aligned letter."
+- notes: "Words cross five line breaks. The wide alif includes both an undulating left half and an angular right half. The looped kāf and double-slant lām are distinct."

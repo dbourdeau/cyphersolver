@@ -61,6 +61,20 @@ stays out of both sides. Cipher and clear are told apart by the markup of `readi
   the four unread words, three are the two codes, which have no key material; the fourth is the slipped *Spork*
   (Remaining gaps gains a line for it).
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py wesselenyi1664` apply `key.py` to `transcription.txt` (decode.py's rule: one
+number, one value; codes 60 and 64 are open) and compare line *n* (one cipher run per line, 16 runs) with the *n*-th
+**bold** run of `reading.md`; the clear text between them is left out on both sides. The runs have no word division,
+so words are counted over the reading.
+
+All 241 letter tokens are the key's output, and 36 of the 38 words of the bold runs are exact; the 3 code tokens are
+open. The two differences had no mark: *praesidium* and *Vestrae*, classical spellings where the figures write
+*presidium*, *uestre*. Brackets added in `reading.md`, no letter changed: *pr[a]esidium*, *Vestr[a]e*, with a header line
+for the new [x] marks. The replay now finds every difference marked. 2 bracketed words in about 130 of the reading.
+The check is weak in one way: the key was recovered from this same text (DECODE key R672, found afterwards, has the
+same alphabet), and 9 = p in "Spork" is the key's own entry for the writer's slip.
+
 ## Remaining gaps
 - code 60 ("Dominus Generalis [60]", once) - blocker: no-key-material; not in R672 (60 = Ka there) or in any of the Fasc. 327 Konv. D keys (R676–R690) or Teleki keys R665–R673; a person, probably the imperial commander in the sector (de Souches? not provable)
 - *Spork* (7 9 11 8 15, the writer's slip 9 for 10 = p), counted unread in the cipher-word share of 16 Nov 2026 - blocker: no-key-material; the slip is on the image and the name is plain, but the one-digit-slip rule needs the surviving period key, and the draft's own key does not survive (R672 is a relative)

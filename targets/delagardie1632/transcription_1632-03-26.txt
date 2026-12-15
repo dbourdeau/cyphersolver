@@ -1,0 +1,26 @@
+# Transcription of all unglossed cipher runs in Jakob De la Gardie to Gustav II Adolf, Stockholm, 26 March 1632
+# Archive: Riksarkivet (Stockholm), Skrivelser till konungen, SE/RA/1133/1133.07/8 (Jakob De la Gardie, 1627-1632)
+# Image series: R0000783, images 197R (fol. 195r), 198L (fol. 195v, clear), 198R (fol. 196r), 199L (fol. 196v, clear)
+# Non-comment lines contain ONLY space-separated cipher tokens (clear words and clear numerals "och", "1/2", "D.C.XXVI", "man, Elliest" excluded).
+# On 198R lines 16-17, the 4-digit nomenclator code 2473 is broken across the line margin as "24." / "73."; confirmed unbroken as "2473" on sibling 197L.
+
+# RUN: R1a | 197R_L10-11 | "... Capiteiner och Ryttmästare [R1a] 1/2. och [R1b] D.C.XXVI. [R1c]"
+1103 3328 164 rr 3959 3930
+
+# RUN: R1b | 197R_L11a | after clear "1/2. och", before clear Roman numeral "D.C.XXVI."
+3388 3328
+
+# RUN: R1c | 197R_L11b | after clear Roman numeral "D.C.XXVI."
+3927
+
+# RUN: R2 | 198R_L07-08 | "... uthur Tysklandh [R2] man, Elliest"
+0 2106 3185 229 82 73 77 26 31 98 17 82 72 47 92 26 16 2837 rr 97
+
+# RUN: R3 | 198R_L08-10 | "... man, Elliest [R3] Elliest och at Elfsborgh..."
+ll 20 33 50 44 51 83 91 66 72 22 57 26 31 3185 Ll 26 1420 dg 3506 99 89 92
+
+# RUN: R4 | 198R_L11 | "... på all händelse för [R4] må wara försekrat;"
+43 93 33 2090
+
+# RUN: R5 | 198R_L16-17 | "... och till des förhoppes [R5] sig intet ondt företaga schole."
+tt 26 2473 26 80 86

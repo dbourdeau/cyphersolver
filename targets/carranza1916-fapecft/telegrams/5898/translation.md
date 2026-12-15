@@ -1,0 +1,3 @@
+# 5898 · Álvaro Obregón → Venustiano Carranza · 1916-04-30
+
+I acknowledge your message informing me that you have appointed [Mr.] Adolfo de la Huerta [governor] of Sonora and [ordering me] to appoint a replacement to take charge of [General] Calles’s troops so that he can [accompany] me. General Calles was [with me] yesterday, and I ordered his immediate return to Sonora. I believe that if the difficulties with [the United States] continue, [General] [Calles] must [retain] command of the forces of that state. Having made this clear, I ask you to tell me whether [General] Calles should leave before the international question is settled. Respectfully.

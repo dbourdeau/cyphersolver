@@ -93,6 +93,23 @@ as `[…]`. Score **0.625 on explicit holes**, hole rate 0.091; plain 0.50, the 
 spelling. The sentences hold. Kept read, grade B. It rests on AJ's reconstructed key applied to our transcription;
 there is no contemporary decipherment of R116.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py ormanetto1573` apply `dec_aj.py`'s `decode()` (Devadas's KEY and CODES, the
+zero rule, the word-end stroke) to the image-corrected `r116_cipher_v2.txt` and compare the result with
+`texts/R116_reading.md`, one run per passage (A f. 303r, B f. 304r). Two rules stated under "The key" above and not
+carried by `dec_aj.py` are applied: the lone 3 is *et* (KEY gives *i*), and the dotted 5̇2̇2 / 7̇2̇2 are *qua* / *qui*
+(7̇2̇2 gives *quiete*, where `dec_aj.py` writes *clmete*). 3̇22 is *Italia* only after *tutta*; in *sia [3̇22]
+alterarla* it has no value, as above. The final nulls of A are left out on both sides. In the reading `[…]` is a
+hole and `[?word]` counts as a mark. Words are counted over the reading.
+
+181 of 186 reading words are the key's output (97.3%; 599 of 611 valued signs). Two words are marked: *[?particular]*
+and *[?particolarmente]*, where `dec_aj.py`'s code matcher fires inside the word (*partuttacular*); three are holes
+(the open codes 32, 2̇88, 53) and 3̇22 has no value. The one unmarked difference was *l'o* where the key gives *la o*
+(2̇ 40 + stroke, 0̇3 + stroke). A bracket was added, no letter changed: *l'[o]*, with a dated note above the Reading.
+The replay now finds every difference marked. The check is weak where the key is weak: the code values are Devadas's,
+several single-context, and the reading marks them `[?word]` rather than testing them.
+
 ## Remaining gaps
 
 - 32 and 2̇88 in *se ben dal canto mio l'ho [32] de la buona [2̇88] havuta* (f.303r, 9 tokens) - blocker: no-key-material; one context each, not in R118, no key sheet

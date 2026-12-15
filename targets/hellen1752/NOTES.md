@@ -1,6 +1,6 @@
 # Hellen to Frederick II, 1752–1763
 
-Status: in progress. No cipher plaintext or key has been verified.
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked). No cipher plaintext or key has been verified.
 
 One-key check, 14 Oct 2026 (George Lasry's one-key rule): not split. The 1752 (R1953), 1756 (R1049) and 1763
 (R1045-R1048, R1060, R1061) letters are grouped only provisionally into code families; no key or value has been

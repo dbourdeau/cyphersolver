@@ -1,0 +1,22 @@
+# UNITÉ 53v.6
+
+## Record chains_all.json : 53v.6
+- style: "simple geometric signs: crossed double bar (dal), < (ha), ح-curve (mim), ٥ circle (kaf), H (alif), ٣ (lam), ے/٢ (waw, ba), inverted U; dividers a dotted stem"
+- red_gloss: false
+- technique_note: "intro 53v l.5: ثم كتبت له اسبغ الله ظلاله; after it l.9: فحله وارسله مع قلة حروفه وما فيه الجناس = 'he solved it and sent it in spite of its few letters and the jinas in it'; l.12-13 '... والبيت' introduces the verse"
+- notes: "The segmenter classes l.6 as Arabic (counted by eye: 13 signs, 3 groups) and boxes a divider together with a sign on l.7 (total unchanged). The page-pass draft took the plaintext as not given; 'والبيت' at the end of l.12 introduces it. Worm holes at the left margin l.2-5."
+- fit_check: "fits exactly: 34 signs by eye = 34 letters; 10 groups = 10 words with equal lengths (4,6,3 / 2,3,4,3 / 4,2,3); consistent substitution (ح = <, م = ح-curve, د = crossed bar, ا = H in every word)."
+- answered: "yes"
+- plaintext.text: "حمدك والمدح داب ذي ادب يقوم منه ببعض ما يجب"
+
+## Ligne keys_eye/REPORT.md
+| 53v.6 | 34 | 34 | 34 | 16 | 8 | 96.2% / 96.2% (26 occ.) | n/a | partly consistent: 34 = 34, 10 groups = 10 words; breaks only in the Π-form (ا in داب, ما; ه in منه); ا also has an H-form; ي (٣ with a loop) and ل (plain ٣) differ |
+
+## keys_eye/53v.6.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 34
+- letters: 34
+- measures: {"signs_total": 34, "letters_total": 34, "aligned_pairs": 34, "surplus_signs": 0, "dropped_letters": [], "shapes": 16, "singleton_shapes": 8, "singletons": ["S4", "S7", "S10", "S12", "S13", "S14", "S15", "S16"], "repeated_occurrences": 26, "consistency_letter": 0.9615, "consistency_skeleton": 0.9615, "letters_with_two_or_more_shapes": {"ا": ["S6", "S8"]}, "shapes_with_two_or_more_letters": {"S8": {"ا": 2, "ه": 1}}}
+- verdict: "partly consistent: 34 signs = 34 letters, 10 groups = 10 words; every shape one letter except the Π-form (ا in داب and ما, ه in منه); ا is written with an H-form twice and the Π-form twice"
+- notes: "Rows 6-8 of image 0084_0111: 13 + 12 + 9 = 34, as the record. The ﻬ-sign (٣ with a loop) is ي in all three (ذي, يقوم, يجب) and the plain ٣ is ل (والمدح): two shapes, kept apart (m_3b.png). ح is < twice, م the open ح-bowl five times, د the ═ four times, ب the Ч-on-bar five times. The record's \"ا = H in every word\" holds only at the level of the H/Π family: H with a mid crossbar (والمدح, ادب) and Π with a top crossbar (داب, ما, and ه in منه) are separate shapes by eye; if they are one sign, ا and ه share it."
+- fit_against_record_wording: {"record_text": "حمدك والمدح داب ذي ادب يقوم منه ببعض ما يجب", "record_letters": 34, "cipher_form_letters": 34, "letters_matching_in_order": 34, "differences_cipher_vs_record": [], "record_words": 10}

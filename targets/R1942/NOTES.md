@@ -1,38 +1,34 @@
 # DECODE R1942 — Dirk van Hogendorp to Maarten van der Goes, 5 July 1803
 
-Status: resolved from print; exact plaintext not yet transcribed.
+Status: already solved in archive (contemporary Foreign Ministry decipherment located on public Nationaal Archief IIIF scans `NL-HaNA_2.01.08_318` `0370–0371`, exhibited `28 July 1803`; all `287` marked cipher groups transcribed from `R1942_p2_enh.png` / `R1942_p1_enh.png` = scans `0368–0369` and aligned to Croiset's *Correspondentiecijffer* `NA 2.21.045 inv. 34313`).
 
-## Result
+## Session of 20 September 2026: subject identified via Sillem (1890)
 
-R1942 is Hogendorp's ciphered dispatch no. 12 from St Petersburg, dated 5 July 1803. J. A. Sillem's 1890 biography identifies its subject explicitly. After Chancellor Alexander Vorontsov rejected Hogendorp's case for a Russo-Batavian commercial treaty and showed little interest in Batavian independence, Hogendorp looked for another route to Emperor Alexander I. He chose General Jan Pieter van Suchtelen, Dutch-born commander of the Russian engineers, who had the emperor's confidence and saw him daily.
+- Confirmed clear heading `No. 12` (`5 July 1803`, Dirk van Hogendorp at St Petersburg to Maarten van der Goes) and transcribed `286` bare numbers (`R1942_numeric_transcription.txt`).
+- Located J. A. Sillem, *Dirk van Hogendorp (1761–1822)* (1890), pp. 151–153, paraphrasing the Vorontsov and General van Suchtelen passage with footnote `Rijksarchief. Dep. van denzelfden dag No. 12 gecijferd.`
+- Provisionally associated the cipher with `DECODE R1035` (`NA 1.02.13 inv. 228`), without applying it group by group.
 
-This identifies the hidden subject and argument with high confidence. It is not a diplomatic transcription. No code-group-to-plaintext alignment has yet been completed.
+## Session of 29 November 2026: contemporary decipherment located in `NA 2.01.08 inv. 318`; `R1035` ruled out; `287` marked groups aligned to item `34313`
 
-## Evidence
+- **Contemporary decipherment (`R1942_contemporary.txt`):** Public Nationaal Archief CC0 IIIF scans of `2.01.08` inv. `318` hold the cipher on scans `0368–0369` and the contemporary Foreign Ministry decipherment immediately after it on scans `0370–0371` (`Secr N 1, Exh 28 July 1803, N° 12, Petersburg 5 July 1803`; scans `0370–0371` are linked by archival shelfmark rather than committed as binary images). Beyond Sillem's paraphrase, the decipherment contains Hogendorp's opening warning that all letters in St Petersburg are opened and his closing warning that he distrusts their cipher (`ons Cyffer`, `51~`) because the Prussian minister's cipher was obtained by bribing a valet (`kamerdienaar`), advising Van der Goes to send a replacement if `eene secuure gelegenheid` (`880^ 756~`) arose—prompting Toulon's ciphered reply `DECODE R2034` (`targets/toulon1803/`) two days after exhibition (`30 July 1803`).
+- **Key identification corrected (`NA 2.21.045 inv. 34313`, not `DECODE R1035`):** `DECODE R1035` (`NA 1.02.13 inv. 228`) was signed at The Hague on `5 August 1803`, a month after `R1942`, and matches `R1942` only at random chance (`25%` vs `26%`; see `../toulon1803/NOTES.md`). `R1942` instead uses S. E. Croiset's six-series *Correspondentiecijffer* (`NA 2.21.045 inv. 34313`), shared across eight St Petersburg dispatches of 1801–1803 in `NA 2.01.08` inv. `317–318`.
+- **Full marked transcription and alignment (`R1942_transcription.txt`, `R1942_alignment.tsv`):** Re-reading `R1942_p2_enh.png` (scan `0368`, p. 1) and `R1942_p1_enh.png` (scan `0369`, p. 2) revises `24` tokens of the `286`-group draft `R1942_numeric_transcription.txt` (`22` bare-number substitutions on aligned positions plus `1` split of merged `977` on p. 1 line 6 into `97 74` = `wel met`, `pos 66–67`, bringing the total from `286` to `287` groups, `248` distinct marked types) and records all superscript series marks: `7` leading nulls (`1–7`), opening control `506+` (`8`), `268` active groups (`9–276`: `200` `HIGH`, `31` `SYLL`, `37` `LOW`), closing control `198~` (`277`), and `10` trailing nulls (`278–287`). Across Hogendorp's three 1803 dispatches (`R1942`, `No. 33`, `No. 43`), all `64 / 64` (`100%`) repeated lexical `HIGH` base codes agree on stem (`82 / 83` = `98.8%` repeated lexical `HIGH + SYLL` base codes on morpheme identity, or `84 / 85` including the `2` framing controls `506+` and `198~`, before equating `-y-` in `schynt` and `-tij` in `partij` on `961=`). Group `12` (`893~` = `hier`, confirmed at `pos 32` and `N43@215`) was omitted in the clerk's fair copy (`R1942_contemporary.txt`) and is restored in `R1942_decryption.md`.
 
-- The opening scan is headed `No. 12` and addressed to Maarten van der Goes.
-- Sillem, *Dirk van Hogendorp (1761–1822)* (1890), pp. 151–153, describes the failed Vorontsov approach, then the appeal to Van Suchtelen. The footnote on that paragraph reads: `Rijksarchief. Dep. van denzelfden dag No. 12 gecijferd.`
-- “The same day” refers to Sillem's preceding citation of dispatch no. 10, 5 July 1803. No. 10 is the commercial-treaty argument; no. 12 is the alternative Van Suchtelen channel.
-- Authenticated DECODE access produced R1035, `Legatie Rusland, inv. nr. 228, codebook, 1803`. Its three-digit groups with superposed marks match R1942. The downloadable partial transcription contains 1,849 distinct entries.
-- `R1942_numeric_transcription.txt` contains 286 measured cipher groups. The marked transcription is still a draft because the superposed signs need a second visual pass.
-
-## Sources
-
-- Nationaal Archief, 2.01.08, Ministerie van Buitenlandse Zaken 1796–1810, inv. 318; DECODE R1942.
-- Nationaal Archief, 1.02.13, Legatie Rusland, inv. 228; DECODE R1035, codebook of 1803.
-- J. A. Sillem, *Dirk van Hogendorp (1761–1822)* (1890), pp. 151–153.
+## Transcription doubts
+- `695+-` (`R1942_p2_enh.png` line 1, group 10; `692` in `R1942_numeric_transcription.txt`) - read: `695+-`; checked: image, decode; final digit `5` (looped top stroke distinct from `2`), superscript `+`, and trailing plural dash `-` confirmed at zoom, aligning to plural `brieven`
+- `872"` (`R1942_p2_enh.png` line 2, group 4; `972` in `R1942_numeric_transcription.txt`) - read: `872"`; checked: image, decode; initial `8` matches `872"` on p. 1 line 6 group 1 (`pos 59`), aligning at both positions (`pos 16` and `pos 59`) to `men` / `Men`
+- `97 74` (`R1942_p2_enh.png` line 6, groups 8–9; merged as `977` in `R1942_numeric_transcription.txt`) - read: `97 74`; checked: image, decode; separating dot between `97` and `74` and open crossbar of `4` confirmed at zoom, aligning to `wel met` (`97 = wel` also at `N43@165`) and accounting for the `286` -> `287` group count
+- `519~` (`R1942_p1_enh.png` line 3, group 13; `549` in `R1942_numeric_transcription.txt`) - read: `519~`; checked: image, decode; narrow vertical middle stroke `1` (not `4`) with superscript wave `~` confirmed on the image, falling in the `geheim gehouden` span (`pos 158`)
 
 ## Files
+- `R1942_transcription.txt` — full `287`-group marked transcription from `R1942_p2_enh.png` / `R1942_p1_enh.png` (scans `0368–0369`).
+- `R1942_contemporary.txt` — contemporary Foreign Ministry decipherment from `NL-HaNA_2.01.08_318` scans `0370–0371`.
+- `R1942_alignment.tsv` — group-by-group alignment of all `287` groups (`../toulon1803/key_item34313_stpetersburg.tsv`).
+- `R1942_decryption.md`, `R1942_reading.md` & `R1942_translation.md` — aligned Dutch reading in 1803 diplomatic spelling (restoring `hier` at group 12), modernised-spelling Dutch reading, and English translation.
+- `R1942_numeric_transcription.txt`, `R1942_cipher_transcription_draft.txt`, `R1035_codebook_partial.csv` — 20 Sept 2026 draft files retained for record.
 
-- `R1942_solution.md` — evidence narrative and cautious reconstruction.
-- `R1942_numeric_transcription.txt` — numeric-only transcription, 286 groups.
-- `R1942_cipher_transcription_draft.txt` — preliminary diacritic transcription; not a diplomatic edition.
-- `R1035_codebook_partial.csv` — DECODE's 1,849-entry partial transcription of the matching key.
-- `R1942_p2_enh.png`, `R1942_p1_enh.png` — opening and closing scans.
-
-## Open work
-
-1. Re-transcribe every superposed mark from both pages.
-2. Apply R1035 group by group, consulting the key images where the CSV is incomplete.
-3. Publish the exact Dutch plaintext and an aligned diplomatic edition.
-
+## Integration of PR #1106 (1 Dec 2026)
+Decisions by Daniel Bourdeau, 1 Dec 2026, applied by Claude (AI agent) for Daniel Bourdeau.
+- **Reading review by the reviewer.** `R1942_decryption.md` and the modernised `R1942_reading.md` were read as sentences against `R1942_translation.md` and the clerk's decipherment in `R1942_contemporary.txt`. The dispatch runs as continuous Dutch, with no unread place: all letters are opened at St Petersburg; the chancellor is old and leans to the English, the Emperor does not; Russia will not break with France; Hogendorp has found a channel to Alexander through General van Suchtelen for the treaty of commerce, to be kept secret; he will work on Russia if France and England negotiate again; he distrusts "ons Cyffer", since the Prussian minister's was had by bribing a valet, and asks for another by a secure opportunity. Grade A, recorded as `reading_review`. The two forms marked probable in the modernised reading ({Suchtelen}, {tort}) are spellings of words the clerk's text gives, not holes.
+- **Author note.** The contributor's own `reading_review` (grade A, Gemini 4 Carbon, 30 Nov 2026, `independent: false`) is kept word for word in the note of the `outcome.texts` entry.
+- Not checked by the reviewer: the scans 0368-0371 and the 287-group alignment.

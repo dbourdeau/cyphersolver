@@ -1,0 +1,370 @@
+# qingwu1909: Qing Foreign Ministry 午 (Wu) code book, partial. Code -> character, in three labelled layers:
+#  K1-A / K1-B: frozen key (frozen/K1_wu_key.tsv) from telegram 267 aligned with the Ministry clear copy; A = 2+ agreeing occurrences or clear on the image, B = one occurrence. Passed the held-out tests.
+#  K3-M / K3-S: from a second pair, catalogue 7142 aligned with the Shanghai taotai telegram it forwards (item 8); M = same character at 2+ places, S = one place next to a K1 match. Derived after K1 passed test 2; not itself held-out tested.
+#  K2-I: inferred from repeated contexts in the five telegrams after the K1 test; probable only.
+# The book is a re-ordered telegraph code book; codes are not a shift of the public standard code.
+# Departures from frozen/K1_wu_key.tsv are marked DEPARTS in the evidence column (one: 5880).
+code	character	layer	evidence
+0074	徽	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+0116	再	K1-A	telegram 267 aligned with its clear copy; occurrences 4, agreeing readings 2
+0122	底	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 2
+0123	減	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+0146	函	K3-M	7142 aligned with the taotai telegram (item 8)
+0171	入	K3-S	7142 aligned with the taotai telegram (item 8); K1 has 0771/B
+0172	兩	K1-A	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 2
+0173	內	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 2
+0175	全	K1-B	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 1
+0182	南	K1-A	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 2
+0199	協	K3-S	7142 aligned with the taotai telegram (item 8)
+0200	倘	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+0272	尚	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+0277	偕	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+0290	俱	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+0312	定	K1-B	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 1
+0317	密	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+0351	已	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+0356	已	K2-I	禁烟事已由各國 (7142, as quoted in the Ministry 咨 item 10 p. 25: 禁煙事已由各國協助); x9; K1 0351 = misread
+0392	半	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+0406	開	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+0407	征	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+0411	府	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+0423	拔	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+0444	有	K1-B	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 1
+0454	律	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+0471	得	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+0472	後	K3-S	7142 aligned with the taotai telegram (item 8); K1 has 0632/B
+0473	從	K1-B	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 1
+0480	雖	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+0560	淨	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+0604	若	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+0623	擬	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+0624	毅	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+0631	朝	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+0632	後	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+0640	望	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+0643	期	K1-B	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 1
+0646	有	K3-M	7142 aligned with the taotai telegram (item 8); K1 has 0444/B
+0682	所	K1-A	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 2
+0692	為	K1-A	telegram 267 aligned with its clear copy; occurrences 5, agreeing readings 3
+0711	起	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+0712	江	K1-A	telegram 267 aligned with its clear copy; occurrences 4, agreeing readings 3
+0726	機	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+0769	浙	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+0771	入	K1-B	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 1
+0776	法	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 2
+0849	息	K3-S	7142 aligned with the taotai telegram (item 8)
+0884	地	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+0891	惟	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1001	外	K3-S	7142 aligned with the taotai telegram (item 8)
+1010	亦	K1-A	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 2
+1039	深	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1041	又	K3-S	7142 aligned with the taotai telegram (item 8); K1 has 1766/B
+1052	受	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1066	五	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1067	云	K3-S	7142 aligned with the taotai telegram (item 8)
+1091	力	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+1145	吸	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+1146	下	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1161	北	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1164	塞	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1206	滬	K3-M	7142 aligned with the taotai telegram (item 8)
+1217	源	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1223	東	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+1224	滌	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1280	數	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1305	敢	K3-S	7142 aligned with the taotai telegram (item 8)
+1331	烟	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1335	烈	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1336	荷	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1350	然	K1-A	telegram 267 aligned with its clear copy; occurrences 4, agreeing readings 2
+1386	效	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1393	政	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1395	敝	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1396	蘇	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1424	道	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1431	文	K3-M	7142 aligned with the taotai telegram (item 8)
+1468	我	K3-S	7142 aligned with the taotai telegram (item 8); K1 has 1469/B
+1469	我	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+1484	復	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1492	速	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1528	把	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1562	握	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1593	提	K2-I	請提議專賣 (7152), 提議 x6; T267 B 1893/1193
+1622	建	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1626	廷	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1661	山	K1-A	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 2
+1717	告	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1734	各	K1-A	telegram 267 aligned with its clear copy; occurrences 9, agreeing readings 6
+1735	允	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1; suspect: does not fit its twelve places in 7152, shown (允?) and counted unread
+1742	吉	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1744	否	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1746	否	K3-M	7142 aligned with the taotai telegram (item 8); K1 has 1744/B
+1749	員	K1-A	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 2
+1766	又	K1-B	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 1
+1777	故	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1781	嚴	K1-A	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 2
+1789	嚴	K3-S	7142 aligned with the taotai telegram (item 8); K1 has 1781/A
+1800	但	K1-A	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 1
+1807	似	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 2
+1826	來	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1835	使	K3-S	7142 aligned with the taotai telegram (item 8); K1 has 1826/C
+1846	任	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1853	蒞	K3-S	7142 aligned with the taotai telegram (item 8)
+1854	償	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1866	令	K1-A	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 2
+1873	係	K3-S	7142 aligned with the taotai telegram (item 8); K1 has 1973/B
+1876	伏	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 2
+1877	促	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1882	湖	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+1886	以	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1887	今	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1893	提	K1-B	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 0
+1910	前	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 2
+1911	劉	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+1919	原	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1933	元	K3-S	7142 aligned with the taotai telegram (item 8)
+1934	先	K1-A	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 2
+1944	免	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1955	分	K1-A	telegram 267 aligned with its clear copy; occurrences 4, agreeing readings 2
+1956	切	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1970	前	K2-I	T267 B alt 1970; x7 in targets; K1 1910
+1973	係	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1977	制	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+1988	則	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 2
+2000	如	K1-A	telegram 267 aligned with its clear copy; occurrences 5, agreeing readings 5
+2002	禱	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+2012	幸	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+2013	年	K1-A	telegram 267 aligned with its clear copy; occurrences 7, agreeing readings 6
+2057	福	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+2066	委	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+2071	妨	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 2
+2109	求	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+2125	庶	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+2178	物	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+2188	補	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+2391	趁	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+2592	發	K3-S	7142 aligned with the taotai telegram (item 8)
+2622	盡	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+2623	處	K3-S	7142 aligned with the taotai telegram (item 8); K1 has 2653/B
+2649	的	K3-S	7142 aligned with the taotai telegram (item 8)
+2653	處	K1-B	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 1
+2657	皆	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+2777	因	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+2861	立	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+2863	竭	K3-S	7142 aligned with the taotai telegram (item 8)
+2923	查	K1-A	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 2
+2987	條	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+2990	統	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+2999	林	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+3011	實	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+3021	宣	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+3030	害	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+3032	宜	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+3034	粟	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+3059	此	K1-A	telegram 267 aligned with its clear copy; occurrences 4, agreeing readings 2
+3064	四	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+3076	圖	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+3083	西	K1-B	telegram 267 aligned with its clear copy; occurrences 4, agreeing readings 1
+3086	國	K1-A	telegram 267 aligned with its clear copy; occurrences 13, agreeing readings 11
+3088	運	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+3092	過	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+3101	方	K1-A	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 2
+3103	于	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+3113	無	K1-A	telegram 267 aligned with its clear copy; occurrences 4, agreeing readings 3
+3151	止	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+3187	特	K3-S	7142 aligned with the taotai telegram (item 8)
+3202	禁	K1-A	telegram 267 aligned with its clear copy; occurrences 20, agreeing readings 17
+3203	釐	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+3245	能	K1-A	telegram 267 aligned with its clear copy; occurrences 5, agreeing readings 2
+3266	肯	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+3423	察	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+3437	家	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+3446	俟	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+3458	運	K3-S	7142 aligned with the taotai telegram (item 8); K1 has 3088/B
+3537	要	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+3591	見	K3-S	7142 aligned with the taotai telegram (item 8)
+3602	逾	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+3625	慮	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+3632	酌	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+3695	萬	K2-I	萬國禁烟大會 twice in 7142, 萬國 in 7152; not in T267
+3767	者	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+3773	美	K1-A	telegram 267 aligned with its clear copy; occurrences 5, agreeing readings 2
+3812	本	K3-M	7142 aligned with the taotai telegram (item 8); K1 has 3922/B
+3871	行	K2-I	能實行, 不行; x10; T267 B alternates 3871/3971
+3916	經	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 2
+3922	本	K1-B	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 1
+3926	至	K1-B	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 1
+3971	行	K1-A	telegram 267 aligned with its clear copy; occurrences 7, agreeing readings 5
+4002	報	K3-S	7142 aligned with the taotai telegram (item 8); K1 has 4462/B
+4069	局	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+4110	十	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+4114	最	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+4122	辦	K1-A	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 1
+4127	會	K1-A	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 3
+4128	曾	K3-S	7142 aligned with the taotai telegram (item 8)
+4164	許	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+4173	旨	K1-A	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 3
+4179	昨	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+4181	早	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+4182	明	K1-A	telegram 267 aligned with its clear copy; occurrences 4, agreeing readings 4
+4202	與	K1-A	telegram 267 aligned with its clear copy; occurrences 4, agreeing readings 4
+4207	舉	K3-M	7142 aligned with the taotai telegram (item 8)
+4219	私	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+4222	痼	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+4231	種	K1-A	telegram 267 aligned with its clear copy; occurrences 13, agreeing readings 5
+4260	栽	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+4278	稱	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+4283	稅	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+4304	肅	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+4379	部	K1-A	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 2
+4460	陝	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+4462	報	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1; code collision in frozen K1 (both entries grade B), ambiguous
+4462	暗	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1; code collision in frozen K1 (both entries grade B), ambiguous
+4466	時	K1-A	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 2
+4481	貿	K3-S	7142 aligned with the taotai telegram (item 8)
+4483	諭	K1-B	telegram 267 aligned with its clear copy; occurrences 4, agreeing readings 1
+4492	曉	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+4630	鈞	K1-A	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 2
+4636	阻	K3-S	7142 aligned with the taotai telegram (item 8)
+4646	除	K1-A	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 2
+4657	限	K1-A	telegram 267 aligned with its clear copy; occurrences 11, agreeing readings 1
+4658	降	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+4724	誥	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+4791	輸	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+4800	謂	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+4851	言	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+4871	誡	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+4878	設	K3-S	7142 aligned with the taotai telegram (item 8)
+4880	頒	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1; doubtful: 頒 is 5880 at its first place (see 5880)
+4891	土	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+4911	賣	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+4922	辦	K2-I	議辦專賣 (7152), 無切實辦法 (7147), 舉辦 (7142, p25 paraphrase); K1 4122 = misread
+4942	釋	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+4955	責	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+4962	貴	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+4991	賣	K2-I	專賣 x11 in targets (6107 4991); T267 B read 4991 at 專賣 p33r13; K1 4911 = misread
+5001	是	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+5007	旦	K3-S	7142 aligned with the taotai telegram (item 8)
+5054	正	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+5059	此	K2-I	於此事是否 (7142); x11; T267 B alt 5059 at p29r8
+5076	次	K3-S	7142 aligned with the taotai telegram (item 8)
+5091	日	K3-M	7142 aligned with the taotai telegram (item 8); K1 has 5691/B
+5109	在	K1-A	telegram 267 aligned with its clear copy; occurrences 4, agreeing readings 1
+5112	塵	K3-S	7142 aligned with the taotai telegram (item 8)
+5268	確	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+5323	藥	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+5344	聞	K3-S	7142 aligned with the taotai telegram (item 8)
+5406	開	K3-S	7142 aligned with the taotai telegram (item 8); K1 has 0406/B
+5492	關	K3-S	7142 aligned with the taotai telegram (item 8)
+5691	日	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+5744	龍	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+5800	領	K3-M	7142 aligned with the taotai telegram (item 8)
+5801	苟	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+5880	頒	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1; DEPARTS from frozen K1, which gives 預: the clear copy reads 頒 (告已頒令與止進口; two blind readers and the image)
+5883	須	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+6015	殆	K3-S	7142 aligned with the taotai telegram (item 8)
+6041	片	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+6047	多	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+6066	將	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+6107	專	K1-B	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 1
+6110	乞	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+6131	布	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+6173	既	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+6209	知	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+6213	甚	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+6223	廣	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+6225	當	K1-A	telegram 267 aligned with its clear copy; occurrences 4, agreeing readings 4
+6226	疊	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+6240	短	K1-A	telegram 267 aligned with its clear copy; occurrences 4, agreeing readings 2
+6260	由	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+6271	而	K1-A	telegram 267 aligned with its clear copy; occurrences 4, agreeing readings 4
+6281	甘	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+6310	由	K3-S	7142 aligned with the taotai telegram (item 8); K1 has 6260/B
+6317	署	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+6335	英	K2-I	英人之疑 (7152, echoing T267 釋英人之疑); T267 B 6305/6735
+6371	起	K3-S	7142 aligned with the taotai telegram (item 8); K1 has 0711/B
+6391	自	K1-A	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 2
+6416	隨	K3-S	7142 aligned with the taotai telegram (item 8); K1 has 6446/B
+6446	隨	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+6447	電	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 0
+6449	電	K2-I	昨電 (7152 opening), 來電 (7147); x12; T267 reading 6441/6447
+6480	形	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+6495	難	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+6620	雲	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+6735	英	K1-B	telegram 267 aligned with its clear copy; occurrences 5, agreeing readings 1
+6813	新	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+7013	派	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+7016	滿	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+7036	洋	K2-I	洋藥進口 twice (7152, 7146); K1 7136
+7082	消	K3-S	7142 aligned with the taotai telegram (item 8)
+7117	奉	K1-A	telegram 267 aligned with its clear copy; occurrences 5, agreeing readings 1
+7122	名	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+7131	商	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+7135	同	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+7136	洋	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+7141	口	K1-A	telegram 267 aligned with its clear copy; occurrences 4, agreeing readings 2
+7155	州	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+7177	奉	K3-M	7142 aligned with the taotai telegram (item 8); K1 has 7117/A
+7191	大	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 2
+7198	天	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+7202	疑	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+7210	罌	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+7220	可	K1-A	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 2
+7221	玉	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+7222	理	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+7228	相	K1-A	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 2
+7232	省	K1-A	telegram 267 aligned with its clear copy; occurrences 7, agreeing readings 4
+7274	沉	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+7288	必	K1-B	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 1
+7364	等	K2-I	closing 玉麟等 (7151, 7146); T267 B 7366
+7366	等	K1-B	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 1
+7377	籌	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+7444	看	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+7448	請	K1-A	telegram 267 aligned with its clear copy; occurrences 7, agreeing readings 5
+7472	議	K1-A	telegram 267 aligned with its clear copy; occurrences 8, agreeing readings 6
+7480	語	K3-S	7142 aligned with the taotai telegram (item 8); K1 has 8870/B
+7485	計	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+7510	鴉	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+7550	麟	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+7591	黑	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+7681	河	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+7772	奏	K1-B	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 1
+7813	川	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+7936	榷	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+7997	產	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+8005	斷	K1-B	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 1
+8024	意	K3-M	7142 aligned with the taotai telegram (item 8); K1 has 9020/B
+8101	助	K1-B	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 1
+8121	人	K1-A	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 3
+8173	其	K1-B	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 1
+8176	六	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 2
+8184	尤	K3-S	7142 aligned with the taotai telegram (item 8)
+8223	呈	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+8308	絕	K1-B	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 1
+8394	罪	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+8609	勒	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+8867	情	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+8870	公	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1; code collision in frozen K1 (both entries grade B), ambiguous
+8870	語	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1; code collision in frozen K1 (both entries grade B), ambiguous
+9020	意	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+9137	並	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+9141	一	K1-A	telegram 267 aligned with its clear copy; occurrences 5, agreeing readings 2
+9143	丁	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 2
+9146	三	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+9148	不	K1-A	telegram 267 aligned with its clear copy; occurrences 10, agreeing readings 6
+9154	事	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+9159	餘	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+9162	即	K1-A	telegram 267 aligned with its clear copy; occurrences 5, agreeing readings 2
+9164	中	K1-A	telegram 267 aligned with its clear copy; occurrences 5, agreeing readings 3
+9183	之	K1-A	telegram 267 aligned with its clear copy; occurrences 10, agreeing readings 6
+9205	感	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+9222	未	K1-B	telegram 267 aligned with its clear copy; occurrences 4, agreeing readings 1
+9227	飭	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 2
+9232	未	K3-M	7142 aligned with the taotai telegram (item 8); K1 has 9222/B
+9323	縮	K1-A	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 2
+9455	追	K3-S	7142 aligned with the taotai telegram (item 8)
+9460	迫	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+9467	遽	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+9482	進	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+9498	違	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+9882	隸	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1

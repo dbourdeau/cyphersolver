@@ -1,6 +1,6 @@
 # Damas 1787: the governor of the Windward Islands to the minister of the Navy, Martinique, 2 Nov 1787
 
-Status: read in part (Brice Dudout; Remaining gaps and Escalation written 5 Nov 2026 from these notes; recounted 5 Nov 2026 under the strict 95% rule: 286 of 302 words of the cipher part read = 94.7%, 281 certain + 5 probable; 12 restored from the sense no longer count as read, 98.7% with them; 4 unresolved).
+Status: read in part (Brice Dudout; recounted 3 Dec 2026 under the rule of 19 Nov 2026, sure words only: 285 of 302 cipher words = 94.4%, two words short of the bar; 3 probable, 10 restored, 4 unresolved. Was 281 sure / 286 with probables = 94.7% on 5 Nov 2026; three numbers now come from cipher/clear pairs of the time, see "Three values from pairs of the time").
 
 Contributed by Brice Dudout (Europe chiffrée), 28 Oct 2026. Not in the catalogue. Published write-up:
 https://bdudout.github.io/europe-chiffree/en/documents.html#damas-1787
@@ -16,7 +16,7 @@ In autumn 1787 the Dutch crisis raised fears of a new war with Britain. The gove
 
 “Chiffre du 25 avril 1778” (margin note), i.e. Bouillé’s cipher of 1778–1782: a numerical nomenclator of about 850 numbers, syllabic, with homophones and code names (138 Dominica, 428 Guadeloupe, 752 St Lucia). Checked before reading: the 1779 key covers 92%; most frequent numbers 361, 817, 607, 250 as in Bouillé; “M. le comte de Grasse” enciphered exactly as in 1779.
 
-Key: K6 of `targets/bouille1778` (490 values from the pencil glosses of seven letters of Bouillé, 1779-1780), frozen before validation.
+Key: K6 of `targets/bouille1778` (490 values from the pencil glosses of seven letters of Bouillé, 1779-1780), frozen before validation, plus three values (208, 762, 493) from cipher/clear pairs of the time, recorded in `key.tsv` on 3 Dec 2026 (see below).
 
 ## Validation
 
@@ -24,22 +24,23 @@ K6 frozen, then tested on a held-out letter of the same cipher (Bouillé no. 415
 
 ## Reading
 
-First published decipherment, to our knowledge. Published under Daniel Bourdeau’s rule: 95% of the words read in their sense. Cipher part (463 numbers, 302 words): 298 words read in their sense (98.7%), of which 281 certain (93.0%), 5 probable {x} (1.7%) and 12 restored from the sense [x] (4.0%); 4 unresolved ‹…› (1.3%): ‹269›, ‹464›, ‹686›, ‹190›.
+First published decipherment, to our knowledge. Count of 3 Dec 2026 under the rule of 19 Nov 2026 (README Conventions: only sure words count as read): cipher part (463 numbers, 302 words), 285 sure (94.4%), 3 probable {x}, 10 restored from the sense [x], 4 unresolved ‹…› (‹269›, ‹464›, ‹686›, ‹190›): read in part, two words short of the 95% bar (287). The three numbers 208 = j'ai, 762 = tant and 493 = chacun now come from cipher/clear pairs of the time (key.tsv), so J’ai (2 words), tant and chacune are sure; before: 281 sure, 5 probable, 12 restored.
 
 Files: `transcription.txt`, `decryption.txt`, `reading.md`, `translation.md`, `key.tsv`.
 
 ## Notes
 
 - Context. In September–October 1787 the Prussian intervention in Holland, backed by Britain, raised fears of an Anglo-French war; France backed down at the end of October. Damas does not know it yet: he plans the defence of the islands France held after 1783 (St Lucia, Tobago) and thinks of retaking Dominica, returned to Britain at the peace of 1783 after Bouillé took it in 1778. The artillery he lacks had left with de Grasse’s squadron in 1781–1782; the rest of the name (Saint‹…›) is not written: the encipherer put only the number for “saint”.
-- Probable words {x}, with justification. {entièrement}: ent.788.e.ment, 788 = ièr not attested. {J’ai}: 208, not glossed; same number at the head of Bouillé’s letter no. 259 (“208 l’honneur…”), formula “J’ai”. {affûts}: af.90.s; 241 = af is glossed; 90 not attested. {attendant}: at.te.n.620, 620 = dant not attested.
-- Words restored [x], with justification. [guerre]: 300 (“si la 300 avec l’741 avoit lieu”); 710 = guerre is glossed, 300 would be a homophone; the same phrase recurs below with 710 (“si la guerre survient”). [Angleterre]: 741, the only possible country in 1787 against the “isles angloises”. [tant]: 762, forced by “… que pour ceux qui manquent”. [d’]: 808 (“je n’ai pas reçu 808 ordres”). [lieu]: 644 (“qu’il y ait 644 à craindre”). [et] (×4): 244, always between two coordinated terms (“munitions 244 artillerie”, “sa garnison 244 celle de la Martinique”, “deux cent trente 244 celle de…”). [chacune]: 493.e (“huit cents hommes 493.e sous les armes”). [Tabago] (×2): 831, paired with St Lucia as in the clear part (“Sainte-Lucie et Tabago”).
+- Probable words {x}, with justification. {entièrement}: ent.788.e.ment, 788 = ièr not attested. {affûts}: af.90.s; 241 = af is glossed; 90 not attested. {attendant}: at.te.n.620, 620 = dant not attested.
+- Words restored [x], with justification. [guerre]: 300 (“si la 300 avec l’741 avoit lieu”); 710 = guerre is glossed, 300 would be a homophone; the same phrase recurs below with 710 (“si la guerre survient”). [Angleterre]: 741, the only possible country in 1787 against the “isles angloises”. [d’]: 808 (“je n’ai pas reçu 808 ordres”). [lieu]: 644 (“qu’il y ait 644 à craindre”). [et] (×4): 244, always between two coordinated terms (“munitions 244 artillerie”, “sa garnison 244 celle de la Martinique”, “deux cent trente 244 celle de…”). [Tabago] (×2): 831, paired with St Lucia as in the clear part (“Sainte-Lucie et Tabago”).
 - Unresolved. ‹269›s (“vous verrez par les 269.s que l’on prend dans cette isle”: “measures”, “dispositions”?); ‹464› (“il faut en 464 un approvisionnement”; 464 = “ar” in a 1779 gloss, which gives no sense here); ‹686› (“un approvisionnement de 686 et de boulets”: powder?); ‹190› (“à l’190 de la marine”: arsenal?).
 - Prior work. The inventory marks the piece “ciphered” without summarising the cipher; no decipherment on the images or the neighbouring leaves (store return of 1 November and Foulquier’s letter of 12 November, both in clear); nothing in Daniel Bourdeau’s repository (28 October 2026).
 
 ## Remaining gaps
 
 - Codes 269, 464, 686 and 190 (4 words, each once) - blocker: no-key-material; not glossed in the K6 key (464 = "ar" in a 1779 gloss gives no sense here)
-- The 12 words restored from the sense (guerre 300, Angleterre 741, tant 762, d' 808, lieu 644, et 244 four times, chacune 493.e, Tabago 831 twice) - blocker: no-key-material; the numbers are not attested in K6 and are forced by the syntax
+- The 10 words restored from the sense (guerre 300, Angleterre 741, d' 808, lieu 644, et 244 four times, Tabago 831 twice) - blocker: no-key-material; the numbers are not attested in K6 nor in the pairs of the time and are forced by the syntax
+- The 3 probable words ({entièrement} 788, {affûts} 90, {attendant} 620) - blocker: no-key-material; one number in each word has no attested value (90 checked on the image, 18 Nov 2026: a clear 90, not 99)
 
 ## Escalation
 
@@ -48,5 +49,40 @@ Files: `transcription.txt`, `decryption.txt`, `reading.md`, `translation.md`, `k
 - [x] known-keys: the margin names the "Chiffre du 25 avril 1778"; K6 of targets/bouille1778 covers 92% of the groups and was validated on Bouillé no. 415 (0.894 of words)
 - [x] print: web search 7 Nov 2026 for a printed or online decipherment of this letter (ANOM COL C8 B 16 no. 61, 2 Nov 1787): nothing; the only Damas hits concern 1790-91; not in DECODE (not in the catalogue)
 - [x] key-rebuild: 7 Nov 2026, every key table of this cipher in the repository was searched for the 16 open numbers (bouille1778, grassebouille1779, martinique1778). 269, 686 and 190 have no value anywhere; 464 = ar gives no sense here; 493 = chacun is attested only from the sense of 'cent chacun' in the Grasse-Bouille letter, not from a gloss, so chacune stays restored; 300, 741 and 831 have values only in grassebouille1779's code M, a different cipher; 762 is itself unresolved in martinique1778 f. 19. No restored word could be raised to probable
-- [x] retry: nothing to retry with: the cross-check above gives the unread groups no new value, so the count stays at 286 of 302 (94.7%), one word short of the 95% bar
+- [x] key-rebuild, correction of 3 Dec 2026 (Brice Dudout): two points of the line above do not hold. 762 = tant and 493 = chacun are attested by cipher/clear pairs of the time in Bouillé's code B (C8 A 81 f. 212-213 and C8 A 80 f. 113-115), and 208 = j'ai by C8 A 81 f. 55-56; see "Three values from pairs of the time". J'ai, tant and chacune become sure words
+- [x] retry: nothing to retry with: the cross-check above gives the unread groups no new value, so the count stayed at 286 of 302 (94.7%, certain + probable); after the correction of 3 Dec 2026 the count is 285 sure of 302 (94.4%) under the rule of 19 Nov 2026, two words short of the 95% bar
 
+## Three values from pairs of the time (3 Dec 2026)
+
+Brice Dudout, with Claude Opus 5.5 agents. Bouillé's letters of 1779-1782 in code B survive in some cases with a clear
+copy or a decipherment of the time beside the cipher (ANOM COL C8 A). On 28 Oct 2026 four such pairs were aligned group
+by group to extend K6: K7 was frozen on three of them (SHA-256 23248c6c...99aa) and validated on the fourth, held out
+(C8 A 80 f. 113-115, Bouillé's memoir of 14 Sep 1781, 485 groups, cipher transcribed and frozen before its
+decipherment was opened: words 0.825, characters 0.889 against at most 0.149 / 0.089 for 200 shuffled keys); K8 = K7 +
+that pair (519 values, SHA-256 e0763cb1...7283). Three numbers left open in this letter have a value in those pairs:
+
+| number | value | pair of the time | cipher and clear |
+|---|---|---|---|
+| 208 | j'ai | C8 A 81 f. 55-56, Bouillé no. 624, 4 Mar 1782 (clear copy f. 56) | the cipher opens 208.469... and the clear "J'ai lu toutes les lettres" |
+| 762 | tant | C8 A 81 f. 212-213, Joubert, 4 Apr 1782 (clear copy f. 212) | 636.762.381.303 = "[hôpitau]x, tant des troupes" |
+| 493 | chacun | C8 A 80 f. 113-115, Bouillé, 14 Sep 1781 (decipherment of the time) | 513.81.143.493.361.622.304 = "mettre sur chacun de ces vaisseaux" |
+
+Each value rests on one use in one pair. In Damas they give "J'ai attendu les ordres" (2 words), "tant pour les
+{affûts}" and "huit cents hommes chacune" (493.e; the e is a key value). The three were added to `key.tsv` with their
+source, and `decryption.txt` shows them; the reading is unchanged apart from removing their marks. Nothing else was
+changed: no transcription change, no other number given a value, the restored and probable words above stand. 762
+remains unresolved in martinique1778 f. 19 in that target's own files; this note does not touch them.
+
+Count, sure words only (README Conventions, 19 Nov 2026): 285 sure of 302 cipher words = 0.944 (was 281 = 0.930 sure
+only); 3 probable, 10 restored, 4 unresolved. The class stays read in part: the bar needs 287. The images (ANOM IREL)
+carry no licence and are not included.
+
+### Integration check (3 Dec 2026, maintainer review round 5, PR #1211)
+
+`key.tsv`, `decryption.txt` and `reading.md` agree on the three values, and the marks of the cipher part give 3
+probable and 10 restored words, consistent with 285 sure / 3 / 10 / 4 of 302. The three values fit their sentences
+and agree with the context values 208 = j'ai and 762 = tant already used in `targets/martinique1778` (NOTES there).
+Not in this repository: the three pairs (ANOM C8 A 81 f. 55-56 and f. 212-213, C8 A 80 f. 113-115) as transcribed
+and aligned, and the K7/K8 key files with their hashes (23248c6c..., e0763cb1...); the three values rest on the
+contributor's record until those extracts are committed. Not checked on the ANOM images. Two sure words short of the
+bar; still read in part.

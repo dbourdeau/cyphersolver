@@ -68,9 +68,42 @@ Lasry sent his report on this item as a PDF (`lasry/report/43_francais-3142-du-b
 `research/reading_audit/lasry_pdf_extract.py` into `lasry/report/`. The page shows it at the top.
 Measured: whole text 0.869 (v10_relabel.measure); deciphered passages alone 0.784. His report: 3/3 pages transcribed in part, 3/3 deciphered in part. Outcome: read in part. He translates only the excerpt (`lasry/report/translation_excerpt.md`); no full translation.
 
+## Contemporary decipherment and full reading (Brice Dudout, 29 Nov 2026)
+
+Brice Dudout, with Claude Opus 5.5. The memorandum is mostly in clear, with nine short cipher passages. Folio 62r–v
+(Gallica btv1b9060320r, views 65–66) is a 16th-century plain copy of the **whole** memorandum, clear and cipher parts
+together, so every cipher passage has its plaintext. Files in `dudout/`:
+
+- `decipherment-62rv.md`: transcription of ff. 62r–v.
+- `reading.md`: full reading of ff. 60r–61r (clear parts read on the images, cipher parts from 62r–v), with a list of
+  the probable and unresolved words and the clear-text corrections.
+- `alignment.md`: the nine cipher passages aligned on 62r–v, word by word and letter by letter where the signs are legible.
+  No conflict.
+- `key.md`: key in two layers. Lasry's 17 letter signs are all confirmed; f, g, m, q, x added (inferred, one passage each).
+
+Most of the `[?]` in the current reading are clear text left unread, not cipher. Two clear-text corrections:
+« le **decanat** appartenoyt aux **presentz** » (not « le dernier … aux presbitres »), and « **Je croy que** le cardinal de
+Carpy » (not « car le cardinal »). The gap blocker « no-key-material » did not hold: the key material is f. 62r–v.
+
+Count (dudout/reading.md, 29 Nov 2026), after blind plate 142: 324 words, 310 sure, 7 probable, 7 unresolved: 0.957
+sure, 0.978 sure + probable (before the plate: 309 sure, 7 probable, 8 unresolved, 0.954 / 0.975).
+The content is a contemporary decipherment (existing), so it is credited to the period decipherer; our part is the
+transcription, the alignment and the reading of the clear parts.
+
+Lecture lettre par lettre, Brice Dudout, planche 142 (dubellay1555-lettres-2911): five letters of the clear hands,
+one red-framed letter per question, options drawn from an alphabet of the same hand, neighbours blurred, no whole word
+shown, selection rule hashed before the thumbnails and the answers; hidden controls 3/3 (an earlier plate, 127, had
+1/3 and counted nothing). Results: the 60v initial of « Pirart » is a p, so the name is sure; the 62r letter after
+« ad » is a j, so 62r reads « adjousté » (added) and the 60v word, another hand, goes from unresolved to probable;
+62r « Tirad » begins with a t (the copyist's spelling); the word after « on se » begins with M only and stays
+unresolved; the 62v initial of « peyne » is an I/J with a low loop, not a p, so « peyne » stays probable and the 62v
+word is to be looked at again. The class stays read in part: a letter check does not change a
+class.
+
 ## Remaining gaps
 
 - ff60-61: 84 of 193 transcribed elements unidentified, the rest of the cipher not transcribed in his report - blocker: no-key-material; his key has 17 letter signs; the historical decipherment at ff62r-v is the plaintext he read it from.
+- ff60-61r (our reading, 29 Nov 2026): 7 of 324 words unresolved in the clear hands (a null-like 'vingt', 'cinquante quatorze deux' at the end, a proper name, 'sta', 'mose') and 7 probable - blocker: illegible; all cipher passages have their plaintext in ff. 62r-v (dudout/reading.md).
 
 ## Escalation
 

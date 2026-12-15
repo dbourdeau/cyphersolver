@@ -1,0 +1,38 @@
+1c1,5
+< # zablocki_convert.py v1 (6 Dec 2026). Reader files (packet TEMPLATE format) -> 2-of-N consensus by SCORING_PLAN.md s.6 and
+---
+> # zablocki_convert.py v1.1 (6 Dec 2026). Change from v1 (sha256 14cba0e4...1edb): the loose slip page of the template
+> # (image 102_ZbPop14_s411slip.jpg, piece 298slip) is recognised; v1 stopped on it before reading any reader file. Its page id is
+> # s411S (template 's411slip', or 's411S' in a reader marker) and its lines are labelled s411S01..., as in the 3 Dec frozen copy
+> # CIPHER_No298slip.txt. Nothing else changes.
+> # (v1 header follows) Reader files (packet TEMPLATE format) -> 2-of-N consensus by SCORING_PLAN.md s.6 and
+78a83,88
+> def page_id(text):
+>     """Template page id from a marker or image name: s315R, s316L ...; the loose slip s411slip (or s411S) -> s411S."""
+>     m = re.search(r'(s\d+)(slip|S(?![a-z])|[LR])', text)
+>     if not m: return None
+>     return m.group(1) + ('S' if m.group(2) in ('slip', 'S') else m.group(2))
+> 
+86c96
+<             page = re.search(r'(s\d+[LR])', m.group(1)).group(1); pages[page] = dict(piece=piece, image=m.group(1), lines=[]); continue
+---
+>             page = page_id(m.group(1)); pages[page] = dict(piece=piece, image=m.group(1), lines=[]); continue
+98,100c108,109
+<                 m = re.search(r'(s\d+[LR])', line)
+<                 if not m or m.group(1) not in tpages: sys.exit('STOP: %s: marker names no template page: %s' % (p, line.strip()))
+<                 page = m.group(1)
+---
+>                 page = page_id(line)
+>                 if page is None or page not in tpages: sys.exit('STOP: %s: marker names no template page: %s' % (p, line.strip()))
+187c196
+<     comb = ['COMBINED zablocki1792 (zablocki_convert.py v1; 2-of-%d; readers in order: %s)' % (len(names), ', '.join(names)), '']
+---
+>     comb = ['COMBINED zablocki1792 (zablocki_convert.py v1.1; 2-of-%d; readers in order: %s)' % (len(names), ', '.join(names)), '']
+235c244
+<     log = ['CONVERT_LOG zablocki_convert.py v1; readers in order: ' + ', '.join(names), 'template sha256 ' + hashlib.sha256(open(a.template, 'rb').read()).hexdigest()]
+---
+>     log = ['CONVERT_LOG zablocki_convert.py v1.1; readers in order: ' + ', '.join(names), 'template sha256 ' + hashlib.sha256(open(a.template, 'rb').read()).hexdigest()]
+241c250
+<         hdr = ['# No %s: 2-of-%d consensus of %s (zablocki_convert.py v1). Conventions: _a letter under group; ^ straight; ~ wavy; ? doubtful (kept where 2 agreeing readers carry it); HOLE? = readers did not agree (decodes [?HOLE]); {..} clear words; <scan>CW catchword.' % (pc, len(names), ', '.join(names))]
+---
+>         hdr = ['# No %s: 2-of-%d consensus of %s (zablocki_convert.py v1.1). Conventions: _a letter under group; ^ straight; ~ wavy; ? doubtful (kept where 2 agreeing readers carry it); HOLE? = readers did not agree (decodes [?HOLE]); {..} clear words; <scan>CW catchword.' % (pc, len(names), ', '.join(names))]

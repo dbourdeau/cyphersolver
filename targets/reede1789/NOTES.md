@@ -1,6 +1,6 @@
 # Van Reede's cipher to Princess Wilhelmina, Berlin 1789-95 (KHA A32-545-548)
 
-Status: in progress
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked)
 
 Koninklijk Huisarchief, The Hague, A32 Wilhelmina van Pruisen, inv. A32-542-549: letters of Arend Willem baron van
 Reede, States envoy in Berlin, to Princess Wilhelmina, 1786-1814. Found in the KHA sweep (research/nationaal_archief,

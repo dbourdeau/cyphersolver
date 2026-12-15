@@ -1,0 +1,8 @@
+# Addendum to PROTOCOL_v2.md, written after the held-out was transcribed and settled, before the measurement (3 Dec 2026, 07:17 UTC)
+
+1. Correction: PROTOCOL_v2.md says it was written "about 07:00 UTC"; it was written about 06:44 UTC (key v2 stamp 06:45:12 UTC).
+2. Extent: f. 117r line 8 (after the clear "y puedo decir a V.E.") to f. 117v line 20 (image 122 left), then clear "V.E. servirá continuarme ... Guarde Dios a V.E."; no date or signature on these pages. A stray group "2?" in 121R l5 after "de V.E." (reader A only) is left out. Image 123 right (f. 119r) is a separate undated cipher page in the same style, not used.
+3. Translation: f. 118r-v (images 122 right, 123 left), undated; it starts "puedo decir a V.E. que podra ser ...", continuing the original's clear lead-in, and ends "no se puede creher tal maldad"; its content (Monterrey's orders, Turenne, a rupture with France) fits 1673. The 25 Oct 1673 date rests on the Inventario. Reference = reader A's text without the lead-in; translation differences between the readers (36 word-level, some substantive, e.g. varias/diversas, ajustó/a visto) were NOT settled on the image.
+4. Blindness: both readers were given the extents and cropped only the cipher pages until their cipher files were locked.
+5. Settling: 75 dispute rows settled on the image by a third AI agent who had seen no key, decode or reading: A 27, B 25, other 1, undecided 2 (pivot A, 19 doubt marks against 20), same sign 20. Names unified to the training names (j = f, #obar = #theta, brackets and points dropped; plain z kept, as in training).
+6. Counts before the run: 560 held-out groups, 524 with a code in key v2, 5 of them nulls, 18 codes not in key v2, 2 illegible.

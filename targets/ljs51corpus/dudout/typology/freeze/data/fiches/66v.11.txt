@@ -1,0 +1,22 @@
+# UNITÉ 66v.11
+
+## Record chains_all.json : 66v.11
+- style: "a fourth alphabet: slanted double bar with a crossbar (=H, the most frequent: ha/ta marbuta), H, U on a loop, 8-loop, ^ with a dot below, <, hook+sin, d-loops, theta-box, 4-hook; dividers a stroke with three dots"
+- red_gloss: false
+- technique_note: "intro 66v l.10: ثم كتب لنا اسبغ الله ظلاله ('then he, may God extend his shade, wrote to us'); after it 67r l.3: فحللتها في الحال لسهولتها وهي صفة استفتا ('I solved it at once because it was easy; it is in the form of a request for a legal opinion'); 67r l.6-7: ثم تحيرت فيما اكتبه جوابا لما فيه من الاشكال فكتبته / وكتبت تحته الجواب بما اداني اليه اجتهادي ('then I was at a loss what to write in answer, the question being delicate; I wrote it out and wrote the answer under it, as my judgment led me')"
+- notes: "The master's 'istifta' (a mock legal question about wine and love); the compiler's answer is chain 67r.8. A worm hole and a tear at the left end of 66v l.11 and l.13."
+- fit_check: "fits: 75 signs = 75 letters; 19 word groups = 19 words (يحجم runs over the line end). Every group matches its word: =H = ha/ta marbuta at word end (كفاه, بالقهوة, يهواه, اللذة, دنياه, يغشاه), < = alif, ^. = ya at word start (يهواه, يغتنم, يحجم, يغشاه), hook+sin = ghayn (يغتنم, يغشاه), U-loop = mim (من, ام, يحجم)."
+- answered: "yes"
+- plaintext.text: "ما قولك فيمن ظفرت كفاه بالقهوة والحب وما يهواه / هل يغتنم اللذة [?] من دنياه ام يحجم خوف كاشح يغشاه"
+
+## Ligne keys_eye/REPORT.md
+| 66v.11 | 75 | 75 | 75 | 22 | 7 | 97.1% / 97.1% (68 occ.) | n/a | partly consistent: 75 signs = 75 letters, 19 groups = 19 words; breaks in the hook Hk (ق in قولك, القهوة; ل in هل) and the plain e-loop Ep (ف in فيمن, د in دنياه); ت has two shapes (ᔕ in ظفرت, ayn-hook in يغتنم) |
+
+## keys_eye/66v.11.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 75
+- letters: 75
+- measures: {"signs_total": 75, "letters_total": 75, "aligned_pairs": 75, "surplus_signs": 0, "dropped_letters": [], "shapes": 22, "singleton_shapes": 7, "singletons": ["S10", "S12", "S13", "S18", "S19", "S20", "S21"], "repeated_occurrences": 68, "consistency_letter": 0.9706, "consistency_skeleton": 0.9706, "letters_with_two_or_more_shapes": {"ل": ["S3", "S5"], "ف": ["S7", "S11"], "ت": ["S13", "S18"]}, "shapes_with_two_or_more_letters": {"S3": {"ق": 2, "ل": 1}, "S7": {"ف": 1, "د": 1}}}
+- verdict: "partly consistent: 75 signs = 75 letters, 19 groups = 19 words; breaks in the hook Hk (ق in قولك, القهوة; ل in هل) and the plain e-loop Ep (ف in فيمن, د in دنياه); ت has two shapes (ᔕ in ظفرت, ayn-hook in يغتنم)"
+- notes: "Rows 66v l.11-13 (image 0084_0137) and 67r l.1-2 (image 0084_0138): 14 + 16 + 15 + 15 + 15 = 75, as the record; يحجم runs over the line end. Plain 1x line crops (66v x 150-1600) and 1.5-2x zooms. The =H sign is ha / ta marbuta at word end every time (9), < alif (11), the U-loop mim (7), ^ with a dot ya (6), H nun (4); the sin-teeth-on-a-loop sign is غ in both يغتنم and يغشاه. The e-loops: the three with an inner tick are all ف; the two without it are ف (فيمن) and د (دنياه), kept as one shape; if the tick is not a real difference the e-loop is ف x4, د x1. ت in ظفرت is partly under the tear at the left end of l.11. Record transcription confirmed letter for letter."
+- fit_against_record_wording: {"record_text": "ما قولك فيمن ظفرت كفاه بالقهوة والحب وما يهواه هل يغتنم اللذة من دنياه ام يحجم خوف كاشح يغشاه", "record_letters": 75, "cipher_form_letters": 75, "letters_matching_in_order": 75, "differences_cipher_vs_record": [], "record_words": 19}

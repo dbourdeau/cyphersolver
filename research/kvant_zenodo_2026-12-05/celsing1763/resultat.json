@@ -1,0 +1,240 @@
+{
+  "sekunder": 489.4,
+  "struktur": {
+    "siffror_traning": 3570,
+    "autokorr_012": {
+      "1": 0.9477,
+      "2": 0.8444,
+      "3": 0.9168,
+      "4": 1.2704,
+      "5": 0.9904,
+      "6": 0.8413,
+      "7": 0.9015,
+      "8": 1.218,
+      "9": 1.0617
+    },
+    "autokorr_1": {
+      "1": 0.823,
+      "2": 0.661,
+      "3": 0.7994,
+      "4": 1.6474,
+      "8": 1.565
+    },
+    "efter_0_till_012_andel": 0.7632,
+    "efter_0_fordelning": {
+      "0": 41,
+      "1": 179,
+      "2": 128,
+      "3": 12,
+      "4": 18,
+      "5": 18,
+      "6": 15,
+      "7": 15,
+      "8": 14,
+      "9": 16
+    }
+  },
+  "traning": {
+    "unika_traning": 327,
+    "lasta": 261,
+    "traffade_tokens": 662,
+    "totala_tokens": 846,
+    "traff_andel": 0.7825
+  },
+  "grind_a1_177": {
+    "namn": "00177 (svenska)",
+    "tokens": 170,
+    "tackta": 131,
+    "tackning": 0.7706,
+    "sm": 0.7197,
+    "noll_sm_medel": 0.185,
+    "noll_sm_max": 0.2981,
+    "z_sm": 8.33,
+    "slar_alla_nollor_sm": true,
+    "sprakmodell": "sv17",
+    "bpt": 3.844,
+    "noll_bpt_medel": 4.515,
+    "noll_bpt_sd": 0.2253,
+    "z_bpt": 2.98,
+    "slar_alla_nollor_bpt": true
+  },
+  "grind_a1_189": {
+    "namn": "00189 (svenska Apostille)",
+    "tokens": 139,
+    "tackta": 103,
+    "tackning": 0.741,
+    "sm": 0.6724,
+    "noll_sm_medel": 0.2332,
+    "noll_sm_max": 0.2974,
+    "z_sm": 14.03,
+    "slar_alla_nollor_sm": true,
+    "sprakmodell": "sv17",
+    "bpt": 3.9481,
+    "noll_bpt_medel": 4.7429,
+    "noll_bpt_sd": 0.1649,
+    "z_bpt": 4.82,
+    "slar_alla_nollor_bpt": true
+  },
+  "grind_a1": {
+    "namn": "Grind A1: 00177 + 00189 (svenska)",
+    "tokens": 309,
+    "tackta": 234,
+    "tackning": 0.7573,
+    "sm": 0.6986,
+    "noll_sm_medel": 0.1597,
+    "noll_sm_max": 0.241,
+    "z_sm": 11.43,
+    "slar_alla_nollor_sm": true,
+    "sprakmodell": "sv17",
+    "bpt": 3.8913,
+    "noll_bpt_medel": 4.6472,
+    "noll_bpt_sd": 0.1546,
+    "z_bpt": 4.89,
+    "slar_alla_nollor_bpt": true
+  },
+  "grind_a2": {
+    "namn": "Grind A2: 00190 (franska)",
+    "tokens": 212,
+    "tackta": 94,
+    "tackning": 0.4434,
+    "sm": 0.3151,
+    "noll_sm_medel": 0.1625,
+    "noll_sm_max": 0.2643,
+    "z_sm": 2.32,
+    "slar_alla_nollor_sm": true,
+    "sprakmodell": "fr17",
+    "bpt": 4.858,
+    "noll_bpt_medel": 5.3055,
+    "noll_bpt_sd": 0.2624,
+    "z_bpt": 1.71,
+    "slar_alla_nollor_bpt": false
+  },
+  "grind_b": {
+    "totala_tokens": 1171,
+    "unika_koder": 370,
+    "kanda_koder_freq_ge_5": 76,
+    "bpt": 4.6282,
+    "noll_bpt_medel": 4.6674,
+    "noll_bpt_sd": 0.0507,
+    "z": 0.77,
+    "p_varde": 0.1905,
+    "domare_niva": "ingen",
+    "enbokstav_jamforelse_ratt": 2,
+    "enbokstav_jamforelse_tot": 30,
+    "exempel": [
+      {
+        "kod": "1022",
+        "frek": 7,
+        "blind": "l",
+        "tranad": "a",
+        "ratt": false
+      },
+      {
+        "kod": "1100",
+        "frek": 8,
+        "blind": "t",
+        "tranad": "d",
+        "ratt": false
+      },
+      {
+        "kod": "1123",
+        "frek": 16,
+        "blind": "a",
+        "tranad": "n",
+        "ratt": false
+      },
+      {
+        "kod": "1125",
+        "frek": 5,
+        "blind": "n",
+        "tranad": "n",
+        "ratt": true
+      },
+      {
+        "kod": "1160",
+        "frek": 13,
+        "blind": "f",
+        "tranad": "r",
+        "ratt": false
+      },
+      {
+        "kod": "1204",
+        "frek": 6,
+        "blind": "p",
+        "tranad": "e",
+        "ratt": false
+      },
+      {
+        "kod": "1250",
+        "frek": 10,
+        "blind": "g",
+        "tranad": "e",
+        "ratt": false
+      },
+      {
+        "kod": "1301",
+        "frek": 6,
+        "blind": "h",
+        "tranad": "f",
+        "ratt": false
+      },
+      {
+        "kod": "1355",
+        "frek": 11,
+        "blind": "e",
+        "tranad": "n",
+        "ratt": false
+      },
+      {
+        "kod": "1400",
+        "frek": 5,
+        "blind": "r",
+        "tranad": "l",
+        "ratt": false
+      },
+      {
+        "kod": "1430",
+        "frek": 8,
+        "blind": "l",
+        "tranad": "ö",
+        "ratt": false
+      },
+      {
+        "kod": "1437",
+        "frek": 6,
+        "blind": "n",
+        "tranad": "n",
+        "ratt": true
+      },
+      {
+        "kod": "1457",
+        "frek": 5,
+        "blind": "m",
+        "tranad": "ä",
+        "ratt": false
+      },
+      {
+        "kod": "1514",
+        "frek": 10,
+        "blind": "m",
+        "tranad": "o",
+        "ratt": false
+      },
+      {
+        "kod": "1519",
+        "frek": 6,
+        "blind": "l",
+        "tranad": "t",
+        "ratt": false
+      }
+    ]
+  },
+  "prov_avkodning": {
+    "00177_pred": "fohälsthanenligenpreussiskeenvoyenpreussisnesxinsefterhädötlämnmigenienchskysigunderdenföränattenenagingesådeniennerochickefiatiänligiattöfwertdessförålländedanskaifwitnågontckstnämdeligheteetfrågmförshögatiädhafwafttiganpreussiskeenvoyenenvoyensförhålländerundertdetwtwaritnågobeligitnafhögktfördessochhanänsåsför",
+    "00177_facit": "ochpreussiskeenvoyenrexinsefterdömekunnatlemnamigensamispetzenochskylasigunderdenförewändningattsakenensamtangingemigsåsomdenförsteiordningenedexcelärerockickefinnaotjänligitattöfwersådantdessförhållandewisadanskahofwetnågontaknämlighethwilketframdelesförkonglmajtshögatjänstkundehafwanyttigwärkanpreussiskeenvoyensförhållandeharunderaltdettawaritnogbesynnerligitafhögaktningfördesshofochsomhanansågsför",
+    "00189_pred": "nuenkommmefrågeamenchbetaenblifwitreradännerejsäaraänattagrattwaranönhankommfråndresidentenobeatnågonåaattskuleretieswåraerehantrorinnehållaproposittestaernhafwaigitibetankändkjagejgjoraeswighetomhanmedtroligensökerattfwarellene",
+    "00189_facit": "nupåstundenkommerfranskeambassadeurentillmigochberättarhurusakenblifwitregleradmenhinnerejsägameraänattjagharorsakattwaraaldelesnögdhankomifråntyskaresidentensombetygatnågonåstundanattwiskulleretirerawåramemorialerhwilkahantrorinnehållaprotestationerwihafwatagitsådantibetänkandedokskalljagejgjöraswårighetomhansombegärdermedsökerqwäfjahelaquerellen",
+    "00190_pred": "lenvoyedenescaritsasilesedidenteäensemledpreussisdeenfaederaddejetwenusadentenletefatfenfaitentenmandossetrosedsainsetenfsöknraelpreussisditenfatntsenndereseidenterfasministrerssädesstda",
+    "00190_facit": "lenvoyeextraordredesuedenescaitpassilememoirequilavoitpresenteensembleaveclenvoyededanemarcaussibienquelacopiedunedeclarationdelacourderussieetoitparvenualaconnoissancedeveilestbienvraiqueleteschrifatchineffendiavoitfaitentendreaudroguemandesuedequecespiecessetrouvoiententresesmainsetquilavoitordresdenfairesonraportlenvoyedesuedesaitfortbienqueteschrifatschinnestpascontraireacequilalhonneurderepresenterpuisquilnyapointdexemplequeles"
+  }
+}

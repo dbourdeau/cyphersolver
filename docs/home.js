@@ -1,38 +1,24 @@
-// The home page's live header: the wordmark deciphers itself; the random button opens any write-up.
-(async()=>{
-  const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-  const wait=ms=>new Promise(r=>setTimeout(r,ms));
-
+// Home page controls and shortcuts.
+(()=>{
   // random cipher
   const rb=document.querySelector('.randbtn');
   if(rb) rb.addEventListener('click',async()=>{ try{ const ps=await (await fetch('pages.json')).json();
     location.href=ps[Math.floor(Math.random()*ps.length)].slug+'.html'; }catch(e){ location.href='writeups.html'; } });
 
-  // the wordmark: every letter deciphers out of a run of glyphs, left to right, once. It then stays still: the name
-  // has to be readable, and the decipher panel beside it is the one thing in the hero that keeps moving
-  const wm=document.querySelector('.wordmark .wm');
-  if(wm && !still){
-    const Ls=[...wm.querySelectorAll('.l')], WG='0123456789§¶†‡∴⊕ABDFGKMNQTXZ';
-    const g=()=>WG[Math.random()*WG.length|0];
-    const flip=(l,ms)=>new Promise(res=>{ l.classList.add('enc'); const t0=performance.now(); let last=0;
-      const f=now=>{ if(now-last>55){ l.dataset.g=g(); last=now; }
-        if(now-t0<ms) return requestAnimationFrame(f);
-        l.classList.remove('enc'); l.classList.add('flash'); requestAnimationFrame(()=>requestAnimationFrame(()=>l.classList.remove('flash'))); res(); };
-      requestAnimationFrame(f); });
-    Ls.forEach(l=>{ l.dataset.g=g(); l.classList.add('enc'); });
-    Ls.forEach((l,i)=>setTimeout(()=>flip(l,380+Math.random()*260),300+i*90));
-  }
-
   // the hero video: herovid.js. It waits in a dialog; the film button opens it and plays it from the start with sound,
   // closing it stops it. Without JavaScript, or without <dialog>, the button is a plain link to the file.
-  const fb=document.querySelector('.filmbtn'), fd=document.querySelector('.filmdlg');
-  if(fb && fd && fd.showModal){
-    const fv=fd.querySelector('video');
-    fb.addEventListener('click',e=>{ e.preventDefault(); fd.showModal(); const b=fd.querySelector('.hv-sound'); if(b) b.click(); });
-    fd.addEventListener('close',()=>{ if(fv) fv.pause(); });
+  // the poster shelf (_films_page.py): a card opens the dialog with its data-film id; a card with no dialog stays a link
+  const bound=new Set();
+  const fds=[...document.querySelectorAll('.filmdlg')];
+  document.querySelectorAll('.filmbtn,.filmcard[data-film]').forEach((fb,i)=>{
+    const fd=fb.dataset.film?document.querySelector(`.filmdlg[data-film="${fb.dataset.film}"]`):fds[i]; if(!fd || !fd.showModal) return;
+    const fv=fd.querySelector('video'), yt=fd.querySelector('iframe[data-src]');   // a YouTube player loads on opening only
+    fb.addEventListener('click',e=>{ e.preventDefault(); fd.showModal(); if(yt) yt.src=yt.dataset.src; const b=fd.querySelector('.hv-sound'); if(b) b.click(); });
+    if(bound.has(fd)) return;
+    bound.add(fd);
+    fd.addEventListener('close',()=>{ if(fv) fv.pause(); if(yt) yt.removeAttribute('src'); });
     fd.addEventListener('click',e=>{ if(e.target===fd || e.target.closest('.film-x')) fd.close(); });
-  }
+  });
 
   // On a phone the four reference sections (results, browse, the catalogue queue, contributors) fold to a row each:
   // style.css hides their bodies under html.js until .open. The row is the heading, with a hint of what is inside and
@@ -42,7 +28,7 @@
   [['#scoreboard',s=>{ const b=s.querySelector('.sb-big b'); return b?b.textContent+' keys recovered':''; }],
    ['.browse',s=>{ const m=/([\d,]+) write-ups/.exec(s.textContent); return m?m[1]+' write-ups':''; }],
    ['.catq',s=>{ const m=/^\s*([\d,]+)/.exec((s.querySelector('p')||{}).textContent||''); return m?m[1]+' open':''; }],
-   ['#contributors',()=>'who did what']].forEach(([q,hint])=>{
+   ['#contributors',()=>'sources']].forEach(([q,hint])=>{
     const s=document.querySelector(q), h=s&&s.querySelector('h2'); if(!h) return;
     const name=[...h.childNodes].filter(n=>n.nodeType===3).map(n=>n.textContent).join('').trim(), t=document.createElement('span'), b=document.createElement('button');
     t.className='fold-hint'; t.textContent=hint(s);
@@ -66,4 +52,144 @@
     new IntersectionObserver(es=>bar.classList.toggle('on',!es[0].isIntersecting && es[0].boundingClientRect.top<0)).observe(cta);
   }
 
+})();
+// Keep the community announcement available without covering the page.
+(function(){
+  const KEY='notice-hc2027-v2';
+  try{ if(localStorage.getItem(KEY)==='off' || sessionStorage.getItem(KEY)==='seen') return; }catch(e){}
+  if(new URLSearchParams(location.search).has('nonotice')) return;
+  const base='';
+  // the count comes from the page's own momentum line ("937 of 1,081 taken on so far"), written at each build
+  let solved=937;
+  const mb=[...document.querySelectorAll('.momentum span')].find(x=>/taken on/.test(x.textContent));
+  if(mb){ const n=parseInt(mb.querySelector('b')?.textContent.replace(/[^0-9]/g,''),10); if(n) solved=n; }
+  const wrap=document.createElement('details');
+  wrap.className='hc-notice';
+  wrap.innerHTML=`<summary>Community news &middot; HistoCrypt 2027 submissions</summary>
+    <h2>Thank you, all of you</h2>
+    <p>To everyone who has sent a transcription, a correction, a key, a lead or a review: thank you for being part of this project. Every one of those results carries your work, and you are credited on the <a href="${base}contributors.html">contributors page</a>.</p>
+    <div class="count"><b>${solved}</b><span>solved so far, and counting. ${solved<1000 ? `We are almost at 1,000: only ${1000-solved} to go.` : 'Past 1,000!'}</span></div>
+    <div class="bar" aria-hidden="true"><i style="width:${Math.min(100,solved/10)}%"></i></div>
+    <div class="hc"><strong>Solved a cipher with AI? Submit it to HistoCrypt 2027.</strong> The International Conference on Historical Cryptology (Stockholm, 22&ndash;23 June 2027) has a separate track for AI-assisted cipher solutions. They go in as structured evidence records through the HistoCrypt cipher solution portal, not as papers through EasyChair, and accepted solutions are credited in a joint overview article. Submissions close 22 January 2027. Please submit only your best one to three solutions, so the organizers are not overloaded. <a href="https://histocrypt.kopaldev.de/" target="_blank" rel="noopener">Open the solution portal</a> &middot; <a href="https://histocrypt.org/cfp/" target="_blank" rel="noopener">read the call</a>.</div>
+    <div class="row"><label><input type="checkbox"> Don't show this again</label><button class="ok" type="button">Close</button></div>
+`;
+  wrap.querySelector('.ok').addEventListener('click',()=>{
+    try{
+      if(wrap.querySelector('input').checked) localStorage.setItem(KEY,'off');
+      sessionStorage.setItem(KEY,'seen');
+    }catch(e){}
+    wrap.remove();
+  });
+  document.querySelector('#project').append(wrap);
+})();
+
+// Native horizontal scrolling stays available with touch, trackpad or keyboard.
+(() => {
+  const shelf=document.querySelector('.filmshelf');
+  if(!shelf) return;
+  const rail=shelf.querySelector('ul');
+  const controls=document.createElement('div');
+  controls.className='reel-controls';
+  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+  function arrow(direction,label){
+    const button=document.createElement('button');
+    button.type='button';
+    button.setAttribute('aria-label',label);
+    button.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg>';
+    button.addEventListener('click',()=>{
+      const step=rail.children[1].offsetLeft-rail.children[0].offsetLeft;
+      rail.scrollBy({left:step*Math.max(1,Math.round(rail.clientWidth/step)-1)*direction,
+                     behavior:reduced.matches?'instant':'smooth'});
+    });
+    controls.append(button);
+    return button;
+  }
+  const prev=arrow(-1,'Previous films'), next=arrow(1,'More films');
+  shelf.querySelector('.fs-h').after(controls);
+  const sync=()=>{
+    prev.disabled=rail.scrollLeft<=2;
+    next.disabled=rail.scrollWidth-rail.clientWidth-rail.scrollLeft<=2;
+    controls.hidden=rail.scrollWidth<=rail.clientWidth;
+  };
+  rail.addEventListener('scroll',sync,{passive:true});
+  new ResizeObserver(sync).observe(rail);
+  sync();
+})();
+
+// All four starting lists remain in the document without JavaScript.
+(() => {
+  const grid=document.querySelector('.ws-grid');
+  if(!grid) return;
+  const panels=Array.from(grid.children);
+  if(panels.length<2) return;
+  const tabs=document.createElement('div');
+  tabs.setAttribute('role','tablist');
+  tabs.setAttribute('aria-label','Choose a list of ciphers');
+  tabs.className='start-options';
+  function activate(index){
+    panels.forEach((panel,i)=>{
+      panel.hidden=i!==index;
+      const tab=tabs.children[i];
+      tab.setAttribute('aria-selected',String(i===index));
+      tab.tabIndex=i===index?0:-1;
+    });
+  }
+  panels.forEach((panel,i)=>{
+    const tab=document.createElement('button');
+    tab.type='button';
+    tab.id='start-tab-'+i;
+    tab.textContent=panel.querySelector('h3').firstChild.textContent.trim();
+    panel.id='start-list-'+i;
+    tab.setAttribute('role','tab');
+    tab.setAttribute('aria-controls',panel.id);
+    panel.setAttribute('role','tabpanel');
+    panel.setAttribute('aria-labelledby',tab.id);
+    tab.onclick=()=>activate(i);
+    tab.onkeydown=e=>{
+      const n=panels.length;
+      const target={ArrowLeft:(i+n-1)%n,ArrowRight:(i+1)%n,Home:0,End:n-1}[e.key];
+      if(target===undefined)return;
+      e.preventDefault();
+      activate(target);
+      tabs.children[target].focus();
+    };
+    tabs.append(tab);
+  });
+  grid.before(tabs);
+  activate(0);
+})();
+
+// Contributor pictures are remote. Use initials when the picture is unavailable.
+document.querySelectorAll('.homeboard .who img.av').forEach(img=>{
+  function initials(){
+    const label=img.parentElement?.querySelector('a')?.textContent;
+    if(!label)return;
+    const fallback=document.createElement('span');
+    fallback.className='av ini';
+    fallback.setAttribute('aria-hidden','true');
+    fallback.textContent=label.trim().split(/\s+/).slice(0,2).map(name=>name[0]).join('').toUpperCase();
+    img.replaceWith(fallback);
+  }
+  if(img.complete && !img.naturalWidth) initials();
+  else img.addEventListener('error',initials,{once:true});
+});
+
+// A readable three-column view on phones, with the full standings on demand.
+(() => {
+  const standings=document.querySelector('.homeboard .tw');
+  if(!standings) return;
+  const expand=document.createElement('button');
+  expand.type='button';
+  expand.className='table-switch';
+  standings.id='standings';
+  expand.setAttribute('aria-controls',standings.id);
+  function showColumns(full){
+    standings.classList.toggle('all-columns',full);
+    standings.scrollLeft=0;
+    expand.setAttribute('aria-expanded',String(full));
+    expand.textContent=full?'Show ranks only':'Show all columns';
+  }
+  showColumns(false);
+  expand.onclick=()=>showColumns(!standings.classList.contains('all-columns'));
+  standings.after(expand);
 })();

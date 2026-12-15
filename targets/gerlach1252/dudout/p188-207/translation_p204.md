@@ -1,0 +1,5 @@
+# gerlach1252 translation, p.204 (Wellcome MS.309, scan 0209), from reading_p204.md. Brice Dudout with Claude Opus 5.5, 2 Dec 2026; not checked by a person.
+# Holes as in the reading: (?) after a word whose Italian is probable; [...] unresolved. Historical text only: alchemical recipe of the 16th century.
+
+### p.204 (scan 0209)
+... days afterwards break the vessel; you will find the whole [...] golden. Pound it fine and put it in another luted vessel, and on it put as much oil of vitriol without phlegm as (?) stands a good finger [...] above it, and put it back in the furnace as above for forty days with a wick of eight threads, day and night, so that the fire never fails. And in that term it will be refined, and between two fires, below and above: black, white, red. Then, the forty (?) days passed (?), break the vessel; you will find a hard, breakable matter of twenty-four (?) carats, which (?) is a true and perfect medicine, and from day to day, from hour to hour, it multiplies. And its projection is made on fine cupel (?) silver: one part on twelve refines six to eight ounces into fine gold of twenty-four (?) carats.

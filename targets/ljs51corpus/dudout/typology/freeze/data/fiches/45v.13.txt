@@ -1,0 +1,21 @@
+# UNITÉ 45v.13
+
+## Record chains_all.json : 45v.13
+- style: "ladder (H with three rungs, the commonest: alif), inverted triangle, open box (nun), V, K, T, I-box, crown, S/5-curl, 6-hook, ha-hooks, W; dividers a dotted stem"
+- red_gloss: false
+- technique_note: "intro 45v l.10-12: وكتبت له بعد ان طلبت لاباشر وزارة الشام فابيت ... واستعفيت ('I wrote to him after I had been asked to take up the vizierate of Syria, and refused ... and asked to be excused'); after the cipher 46r l.7: فحل ذلك وارسله وهو ('he solved that and sent it back, and it is')"
+- notes: "The segmenter misses 46r l.3 (classes it arabic). Page-pass draft corrected: باعفاي (not يا عفافي), من الاجر (not بن الاجد), مشقاتها مشتقة حقا من الوزر (a pun on wizara/wizr). Top outer corner of 46r: العاشر (quire number, later hand)."
+- fit_check: "fits exactly: 67 signs by eye = 67 letters; 17 groups = 17 words, every group equal to its word length in order (2,3,5,6,2,5,5,2,5 / 4,3,3,7,5,3,2,5), with words running over line ends (باعفاي, وزارة, الاجر, من). One sign per letter; alif is the ladder throughout."
+- answered: "yes"
+- plaintext.text: "كم حاز مولاي باعفاي من وزارة الشام من الاجر / اعظم بها لكن مشقاتها مشتقة حقا من الوزر"
+
+## Ligne keys_eye/REPORT.md
+| 45v.13 | 67 | 67 | 67 | 19 | 3 | 100.0% / 100.0% (64 occ.) | n/a | consistent: one letter per shape, one shape per letter; record transcription confirmed |
+
+## keys_eye/45v.13.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 67
+- letters: 67
+- measures: {"signs_total": 67, "letters_total": 67, "words": 17, "groups": 17, "aligned_pairs": 67, "surplus_signs": 0, "dropped_letters": 0, "shapes": 19, "singleton_shapes": 3, "singletons": ["S11", "S16", "S17"], "repeated_occurrences": 64, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "consistent: 67 signs = 67 letters, 17 groups = 17 words; one letter per shape, one shape per letter; ز (cup-topped I on a base), ح (cup on a stem) and ر (H on its side) kept apart; ع and ق both V-forms (loops vs inner strokes); record transcription confirmed"
+- notes: ["Row 13 of image 0084_0095 (11) and rows 1-6 of 0084_0096 (11 + 11 + 9 + 10 + 9 + 6) = 67, as the record. Words run over line ends: باعفاي, وزارة, الاجر, من.", "Three I/T-like signs are distinct letters: ز is a cup on a stem standing on a base (حاز, وزارة, الوزر), ح the cup on a stem without a base (حاز, حقا), ر the H on its side (وزارة, الاجر, الوزر) (cmp_zr.png). ع is a V with looped arms, ق a V with strokes inside (cmp_vq.png)."]

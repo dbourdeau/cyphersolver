@@ -1,0 +1,315 @@
+{
+  "schema_version": 1,
+  "target": "claveenrique1927",
+  "title": "Clave Enrique telegrams to Fernando Torreblanca, Cajeme no. 12 (1925) and Nogales no. 30 (1927)",
+  "documents": [
+    {
+      "id": "unm6761-30",
+      "read": "read in part",
+      "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inv. 827 (2), ff. 72–77. UNM 6761, PDF pp. 26–31",
+      "date": "30 April 1927",
+      "year": 1927,
+      "country": "Mexico",
+      "route": "Álvaro Obregón to Fernando Torreblanca for Ing. Francisco A. Salido",
+      "places": {
+        "from": "Nogales, Sonora",
+        "to": "Mexico City"
+      },
+      "language": "Spanish",
+      "pages": 6,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "The office acknowledged decipherment on p. 32 without quoting it. The office text on p. 20 belongs to no. 4."
+      },
+      "length": {
+        "tokens": 578,
+        "distinct": 28,
+        "unit": "code groups",
+        "measured": true,
+        "file": "TRANSCRIPTION.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/6761/download#page=26",
+        "image_quality": "good",
+        "notes": "Two AI transcriptions agree on all 36 runs. The copy includes 28 outside the 27-row key. Clear text is on comment lines."
+      }
+    },
+    {
+      "id": "unm7103-12",
+      "read": "read in part",
+      "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inv. 1099 (1), f. 50. UNM 7103, PDF p. 51",
+      "date": "15 June 1925",
+      "year": 1925,
+      "country": "Mexico",
+      "route": "Enrique Torreblanca to Fernando Torreblanca",
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Page 52 gives a correction and p. 53 acknowledges action. Neither supplies the text."
+      },
+      "length": {
+        "tokens": 97,
+        "distinct": 26,
+        "unit": "code groups",
+        "measured": true,
+        "file": "cajeme/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/7103/download#page=51",
+        "notes": "Six runs. The next telegram on p. 52 specifies the extra guion between the two 14s."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "polyalphabetic"
+    ],
+    "summary": "Clave Enrique. Subtract each two-digit group from the repeating offsets 15, 17, 14, 2 modulo 27. A is 1, Ñ follows N, Z is residue zero. Start again after clear text or guion.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 27,
+    "digit_groups": {
+      "width": "2",
+      "separation": "mixed"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "keyword-derived",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "Nogales no. 30. A contemporary decipherment is attested. No earlier modern reading found. Méndez Reyes (2017) and the full 1993 Boletín remain unchecked. No earlier text of Cajeme no. 12 located. Press files and physical copies remain unchecked.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key",
+      "published key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Craig Vander Galien directed the search. AI tools transcribed the sheets, made the reading and compared the other telegrams. Craig reviewed the Cajeme reading.",
+    "tools": [
+      "Poppler",
+      "Python 3",
+      "Daniel Bourdeau’s Clave Enrique replay of 8 December 2026",
+      "docs/_validate.py",
+      "docs/_replay.py"
+    ],
+    "models": [
+      "OpenAI Codex 6.3 Astra",
+      "Claude Opus 5.5",
+      "Google Gemini (Cajeme transcription and first reading)"
+    ],
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-14"
+  },
+  "solution": [
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "Transcribed the complete cipher and intervening clear text on six sheets. A second AI transcription agreed on every figure. Rechecked the six anomalous groups at higher magnification.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "sibling key",
+      "technique": [
+        "key matching",
+        "plaintext matching"
+      ],
+      "what": "Used NOMA from the pencilled opening of UNM 6782 p. 8. The same address opens UNM 6758 nos. 20 and 22. Continuing through line wraps and internal spaces preserves the phase.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "literature search",
+      "what": "The initial catalogue search missed the published key. Bourdeau’s research replay already gives the same offsets from Colmex SP.B.786 and decrypts other messages, including no. 22. No earlier modern reading of no. 30 located.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "technique": [
+        "contextual inference"
+      ],
+      "what": "Kept all literal errors. Marked six single-figure repairs in Spanish and English. No. 4 explains Indiqué. The clerk’s gloss on no. 20 resolves Salido.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "transcription",
+      "what": "Six runs. The next telegram on p. 52 specifies the extra guion between the two 14s.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "sibling key",
+      "what": "Applied the published four columns unchanged. Omitting the correction loses al general pidiéndole.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "reading",
+      "what": "Checked all 97 groups against the scan. Retained three repairs as holes.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 674 tokens, 90 types, es-modern order 4: reading -2.104 per letter; random keys -7.464 (z 14.2); key annealed onto shuffled ciphertext best -3.513 (mean -3.61, z 18.0); annealer on the real text -2.839. Verdict: pass.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-14",
+      "model": "es-modern",
+      "file": "validation.tsv",
+      "tokens": 674,
+      "types": 90,
+      "tokens_per_type": 7.49,
+      "score": -2.104,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -7.464,
+          "sd": 0.378,
+          "max": -6.532,
+          "z": 14.2,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.61,
+          "sd": 0.084,
+          "max": -3.513,
+          "z": 18.0,
+          "p": 0.1429
+        }
+      },
+      "power": -2.839,
+      "verdict": "pass",
+      "notes": "Both documents, all 42 runs. The 41 boundaries and one out-of-range 28 separate the valued groups."
+    },
+    "class": "read in part",
+    "key": "recovered",
+    "method": "read with known key",
+    "method_basis": "NOMA from the pencilled greeting in UNM 6782 p. 8 is the key Daniel Bourdeau published on 8 December 2026 from Colmex SP.B.786. Cajeme no. 12 names the key and no. 13 supplies the missing reset.",
+    "key_evidence": "Colmex SP.B.786 via the project replay, the pencil glosses on UNM 6758 pp. 1–2, the office text of no. 4 on UNM 6761 p. 20 against pp. 16–19 and the pencilled opening in UNM 6782 p. 8. See witnesses.tsv for literal checks. UNM 7103 p. 52 places the break between two 14s.",
+    "contribution": [
+      "transcription"
+    ],
+    "fraction_read": 0.9302325581395349,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "replay.py counts 104/110 for Nogales (excluding four abbreviations as before) and 16/19 for Cajeme. Nine repairs cost one word each, giving 120/129.",
+    "verification": [
+      "key confirms",
+      "historical consistency",
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "key or decipherment used",
+        "date": "2026-12-08",
+        "note": "Clave Enrique offsets from El Colegio de México SP.B.786, published with Codex in research/sweep_2026-12-08_clave_enrique_replay."
+      },
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-12",
+        "note": "Transcription, reading and translation of the cipher passages of no. 30 with the known key, using Codex and Claude. Also Cajeme no. 12, with Gemini and Codex, 14 December 2026."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Salido (1), para (7), situación (18), interesados (35), el and Banco (36)",
+        "blocker": "needs-physical-access",
+        "detail": "The figures on this copy are legible. A parallel of no. 30 such as the office text mentioned on p. 32 or the sender’s draft would be needed to collate the repairs. Neither was located in the digitised files."
+      },
+      {
+        "item": "Cajeme runs 5–6, opnion, juicdos and kellog",
+        "blocker": "needs-physical-access",
+        "detail": "A sending draft or the office decipherment is needed. No. 13 fixes the break only."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "unm6761-30",
+        "label": "Nogales no. 30, 30 April 1927",
+        "transcription": "TRANSCRIPTION.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "es",
+        "state": "read in part",
+        "cipher_markup": "**",
+        "cipher_words": 110,
+        "holes": 6,
+        "read_share": 0.9454545454545454,
+        "summary": "Obregón asks Salido to seek a decision from the president and finance secretary. He says delay threatens the Hammond and Whitney commitments and the bank still has to make a firm offer.",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #2078 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-13",
+          "note": "Re-read reading.md as Spanish sentences against decryption.txt. Sampled pp. 26, 29 and 31 of UNM 6761 (PDF hash matches) against TRANSCRIPTION.txt: figures agree. Replay reproduces (104 exact, 6 repaired). Coherent prose; six single-figure repairs are plausible. Grade A for the exact words, repairs not independently checkable."
+        }
+      },
+      {
+        "doc": "unm7103-12",
+        "label": "Cajeme no. 12, 15 June 1925",
+        "state": "read in part",
+        "language": "es",
+        "transcription": "cajeme/transcription.txt",
+        "decryption": "cajeme/decryption.tsv",
+        "reading": "cajeme/reading.md",
+        "translation": "cajeme/translation.md",
+        "cipher_markup": "⟦⟧",
+        "summary": "Enrique suggests that Fernando indirectly get a newspaper to ask the unnamed general for his opinion. The reference to Kellogg requires a supplied final g.",
+        "cipher_words": 19,
+        "holes": 3,
+        "read_share": 0.8421052631578947,
+        "note": "All three repairs count as holes. The table is a reconstruction.",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #2278 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-14",
+          "note": "Applied the published table to cajeme/transcription.txt: output matches reading.md; p.51 of UNM 7103 sampled (header, first runs, guion marks) and agrees; 16/19 words firm, three repairs marked. Grade A for the exact words, repairs not checkable."
+        }
+      }
+    ],
+    "key_file": "KEY.tsv"
+  }
+}

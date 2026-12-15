@@ -1,0 +1,279 @@
+{
+ "schema_version": 1,
+ "target": "bourdeaux1808",
+ "title": "Bourdeaux (St Petersburg) to The Hague, 1808 (NA 2.01.08 inv. 319): French legation code, partial key rebuilt from two cipher/clear-copy pairs and validated on one held-out letter (HIGH codes, 72 of 282 words decoded)",
+ "documents": [
+  {
+   "id": "na-20108-319-N05",
+   "shelfmark": "Nationaal Archief, The Hague, 2.01.08 (Ministerie van Buitenlandse Zaken 1796-1810), inv. 319, cipher scans 0537R-0538L-0540R-0541L",
+   "date": "23 Feb 1808",
+   "year": 1808,
+   "country": "Kingdom of Holland",
+   "route": "St Petersburg -> The Hague",
+   "language": "French",
+   "pages": 4,
+   "read": "read",
+   "cleartext_in_document": "none",
+   "places": {
+    "from": "St Petersburg",
+    "to": "The Hague"
+   },
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Period clear copy bound after the cipher (0538R-0539L), transcribed in two passes: dudout/inv319-fr/clairs/. The text is the period's, not a decode by our key.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 593,
+    "unit": "code groups",
+    "measured": true,
+    "file": "dudout/inv319-fr/transcriptions/N05-chiffre.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans of inv. 319 (5000 px), not reproduced",
+    "image_quality": "good",
+    "notes": "Two blind passes by Claude agents and an arbiter, rule frozen first (dudout/inv319-fr/REGLE-ARBITRAGE-319.md). Not checked by a person."
+   }
+  },
+  {
+   "id": "na-20108-319-N09",
+   "shelfmark": "Nationaal Archief, The Hague, 2.01.08 (Ministerie van Buitenlandse Zaken 1796-1810), inv. 319, cipher scans 0553R-0554L-0556R",
+   "date": "4 Mar 1808",
+   "year": 1808,
+   "country": "Kingdom of Holland",
+   "route": "St Petersburg -> The Hague",
+   "language": "French",
+   "pages": 3,
+   "read": "read",
+   "cleartext_in_document": "none",
+   "places": {
+    "from": "St Petersburg",
+    "to": "The Hague"
+   },
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Period clear copy bound after the cipher (0554R-0555L), transcribed in two passes: dudout/inv319-fr/clairs/. The text is the period's, not a decode by our key.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 464,
+    "unit": "code groups",
+    "measured": true,
+    "file": "dudout/inv319-fr/transcriptions/N09-chiffre.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans of inv. 319 (5000 px), not reproduced",
+    "image_quality": "good",
+    "notes": "Two blind passes by Claude agents and an arbiter, rule frozen first (dudout/inv319-fr/REGLE-ARBITRAGE-319.md). Not checked by a person."
+   }
+  },
+  {
+   "id": "na-20108-319-N10",
+   "shelfmark": "Nationaal Archief, The Hague, 2.01.08 (Ministerie van Buitenlandse Zaken 1796-1810), inv. 319, cipher scans 0557R-0558L (held-out letter L319-0557)",
+   "date": "11 Mar 1808",
+   "year": 1808,
+   "country": "Kingdom of Holland",
+   "route": "St Petersburg -> The Hague",
+   "language": "French",
+   "pages": 2,
+   "read": "read",
+   "cleartext_in_document": "none",
+   "places": {
+    "from": "St Petersburg",
+    "to": "The Hague"
+   },
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Period clear copy bound after the cipher (0558R-0559L), transcribed in two passes: dudout/inv319-fr/clairs/. The text is the period's, not a decode by our key.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 387,
+    "unit": "code groups",
+    "measured": true,
+    "file": "dudout/inv319-fr/transcriptions/L319-0557-chiffre.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scans of inv. 319 (5000 px), not reproduced",
+    "image_quality": "good",
+    "notes": "Two blind passes by Claude agents and an arbiter, rule frozen first (dudout/inv319-fr/REGLE-ARBITRAGE-319.md). Not checked by a person."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator",
+   "homophonic",
+   "syllabic"
+  ],
+  "summary": "French-language legation code of the same construction as the Berlin code of 1799-1800 (bourdeaux1799) but a different repertory: numbers of 1-3 digits with a superscript mark (~ \" v : + = or none) naming an alphabetical section (~ A-D, \" D-I, v I-O, none O-S, : S-V, + names and titles); numbers grow inside a section; homophones for frequent words; many syllables; about 1.4 groups per word; preamble and tail of 13-17 groups that look like nulls.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": true,
+   "note": "Section marks written above the number."
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 687,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept",
+  "sibling_key": "Same construction as bourdeaux1799 (Berlin 1799-1800, Dutch) but another repertory: 47 shared codes, no shared value (French against Dutch), and the marks name different sections. Not checked against R1941 (Spaen, 1808)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "catalogue.json, research/leads.json, targets, PRs and issues of dbourdeau/cyphersolver searched 7 Dec 2026 (origin/main 6544bd8076): nothing on inv. 319. The period clear copies exist in the volume itself (that is what the key was rebuilt from).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "crib"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout chose the volume, set the rules (frozen rules, blind second passes, a held-out letter whose HD scans were not opened before the freeze, pre-registered test with a freetsa timestamp) and authorised the model runs. AI agents transcribed, aligned, built the key, measured and wrote up. No person has checked the transcriptions or the key.",
+  "models": [
+   "Claude agents (Anthropic), run by Brice Dudout: transcription passes, alignments, table v0, measurement, write-up",
+   "A Claude model via API (one request): key proposal KEY-FR-v1 with HIGH/MED/LOW classes"
+  ],
+  "first_date": "2026-12-05",
+  "last_date": "2026-12-07"
+ },
+ "solution": [
+  {
+   "date": "2026-12-05",
+   "kind": "access",
+   "what": "Scans 0537-0560 of inv. 319 at 5000 px; the HD scans of 0557-0560 were held back unopened and untranscribed for the held-out test; low-resolution thumbnails covering 0557 and 0558 had been seen on 4 and 5 Dec (nothing transcribed), and the orchestrating agent saw the cipher halves at 900 px to place crop bands before the cipher freeze; the clear-copy pages (0558R, 0559, 0560) were opened only after it. Images kept private; none in this pull request.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "transcription",
+   "what": "Ciphers of N° 5 (593 groups) and N° 9 (464 groups) in two blind passes with an arbiter (agreement 95-100 %); clear copies in two passes.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "crib",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Alignment of each cipher to its clear copy without using marks or numeric order; table v0 (616 codes, 77 HIGH). The section structure (mark = alphabetical section) was found afterwards and checked against 200 random alignments and 200 permuted tables.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "key from source",
+   "what": "A Claude model by API on the two pairs: KEY-FR-v1, 687 codes (170 HIGH, 247 MED, 270 LOW). In-sample, HIGH+MED fell under 0.85, so the pre-registered table is HIGH only (TABLE-FR-v1-HIGH.tsv, 170 codes).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "PREREG-L319-0557 (freetsa 5 Dec 2026 10:05:36 GMT) on N° 10, 11 Mar 1808 (HD scans not opened or transcribed before the key table was frozen): score 0.889, best of 200 permuted keys 0.393 (gap +0.495), 72 decoded words (minimum 40). 383 of 387 groups measured (4 groups with a '*' mark are skipped by the script).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "literature search",
+   "what": "catalogue.json, leads.json, targets, PRs and issues of the repository: nothing on inv. 319.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "verification",
+   "what": "Maintainer review (round 20): replayed the frozen held-out measurement (python3 -I mesure_fr.py ...): score 0.8889, 72 decoded words, best of 200 controls 0.3934, gap 0.4954; the pre-registration, table and script hashes match; the freetsa reply carries digest 4f788ce0... and 5 Dec 2026 10:05:36 GMT (signature chain not verified); the freeze files for the cipher, the clear copy, the rules and the training pairs all check. Class corrected to not read: the validated HIGH key decodes 72 of 282 words and builds no sentences; a text entry for N 10 added as decoded, not read. Not checked: the images and every transcription.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Each cipher letter has its period clear copy bound after it. Code values were aligned from two pairs (N° 5, N° 9) and classed HIGH/MED/LOW; the 170 HIGH codes were validated by one pre-registered held-out test on N° 10 (0.889 on 72 decoded words).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": "unknown",
+  "verification": [
+   "independent clear copy",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-07",
+   "verdict": "pass",
+   "notes": "Contributor's pre-registered held-out test on N° 10 (not docs/_validate.py): score 0.889 >= 0.85, gap +0.495 over the best of 200 permuted keys, 72 decoded words >= 40. The HIGH key decodes 72 of the 282 words of the clear copy: this validates the key's HIGH codes, it is not a reading of the letter. One letter.",
+   "model": "LCS of decoded words against the clear copy",
+   "tokens": 383,
+   "score": 0.889
+  },
+  "provenance": "project",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-07",
+    "note": "Found in his sweep of Nationaal Archief 2.01.08 and brought into the repository (PR #1437): inv. 319 were not in catalogue.json, research/leads.json, any target or DECODE before (DECODE R1943-R1946 are inv. 325 and 257; Cryptoole RU1803-1 is inv. 318). Recorded as \"new cipher\" in the maintainer review of 8 Dec 2026, issue #1516; not \"with solution\", since no document is read."
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "Cipher pages transcribed, key rebuilt, test pre-registered and measured, by Claude agents (including one API request) run by Brice Dudout. Not checked by a person. Scans: Nationaal Archief, 2.01.08 inv. 319, not reproduced.",
+    "date": "2026-12-07"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Only the 170 HIGH codes are validated; MED (247) and LOW (270) codes are not, and the HIGH key decodes about a quarter of the words of a new letter",
+    "blocker": "no-key-material"
+   },
+   {
+    "item": "Validated on one letter; a second held-out letter of inv. 319 is untried",
+    "blocker": "not-attempted"
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image or derivative in the repository. Clear copies of the period are given as transcriptions (dudout/inv319-fr/clairs/). Key licence CC BY 4.0.",
+  "texts": [
+   {
+    "doc": "na-20108-319-n10-0557",
+    "label": "N° 10, St Petersburg, 11 March 1808 (held-out letter, cipher 0557R-0558L)",
+    "transcription": "dudout/inv319-fr/transcriptions/L319-0557-chiffre.txt",
+    "decryption": "dudout/L319-0557-decode-HIGH.txt",
+    "contemporary": "dudout/inv319-fr/clairs/L319-0557-clair.txt",
+    "language": "fr",
+    "state": "decoded, not read",
+    "summary": "Taking of Helsingfors, the campaign against Sweden in Finland, dearth in Livonia, the departure of the Mecklenburg envoy baron von Lützow for Paris and the meeting of the two Emperors (summary of the clear copy; the HIGH key itself decodes 72 of its 282 words and builds no sentences).",
+    "note": "The letter is known from its period clear copy. The validated HIGH codes decode 72 of the 282 clear words; no reading by the key is claimed."
+   }
+  ]
+ }
+}

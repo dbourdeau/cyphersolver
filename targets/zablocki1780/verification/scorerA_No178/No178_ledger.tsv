@@ -1,0 +1,966 @@
+# Ledger for No178. outcome (headline S+P strict): S = hit, E = valued (S/P) but not matched, N = no S/P value.
+# key=key_v7.tsv cipher=cipher_No178.txt clear=clear_No178.txt
+i	line	pos	group	underline	unsure	status	value	norm	outcome_SP	span_SP	text_SP	outcome_SPT	span_SPT	a11_cut
+1	s209R01	1	3078			P	-ente	ente	E			E		
+2	s209R01	2	2141			N			N			N		
+-	s209R01	3	3371			punct(A8)			-			-		
+3	s209R01	4	62			S	il	il	S	0-2	il	S	0-2	
+4	s209R01	5	1235			S	-se	se	S	2-4	se	S	2-4	
+5	s209R01	6	766			S	peut	peut	S	4-8	peut	S	4-8	
+6	s209R01	7	3270			S	fort	fort	S	8-12	fort	S	8-12	
+7	s209R01	8	2231			S	bien	bien	S	12-16	bien	S	12-16	
+8	s209R01	9	1021			S	que	que	S	16-19	que	S	16-19	
+9	s209R01	10	218			S	l'	l	S	19-20	l	S	19-20	
+10	s209R01	11	108			T	inquiet	inquiet	N			S	20-27	
+11	s209R01	12	1551			S	-u-	u	S	27-28	u	S	27-28	
+12	s209R01	13	2735			S	di	di	E			E		
+13	s209R01	14	1021			S	que	que	S	30-33	que	S	30-33	
+14	s209R01	15	1465			P	témoign-	temoign	S	33-40	temoign	S	33-40	
+15	s209R02	1	3000			S	-é	e	S	40-41	e	S	40-41	
+16	s209R02	2	456			S	Mr	mr	S	41-43	mr	S	41-43	
+17	s209R02	3	3308			P	-go-	go	S	43-45	go	S	43-45	
+18	s209R02	4	217			S	-l-	l	S	45-46	l	S	45-46	
+19	s209R02	5	1550			P	-tz-	tz	S	46-48	tz	S	46-48	
+20	s209R02	6	1403			S	sur	sur	S	48-51	sur	S	48-51	
+21	s209R02	7	256			S	les	les	E			E		
+22	s209R02	8	865			T	pro-	pro	N			S	53-56	
+23	s209R02	9	2770			S	de_la	dela	S	60-64	dela	S	60-64	
+24	s209R02	10	514			P	négoci-	negoci	S	64-70	negoci	S	64-70	
+25	s209R02	11	2126			S	-ation	ation	S	70-75	ation	S	70-75	
+26	s209R02	12	2734			S	de	de	S	75-77	de	S	75-77	
+27	s209R02	13	456			S	Mr	mr	S	77-79	mr	S	77-79	
+28	s209R02	14	16a			missing			N			N		
+29	s209R02	15	256			S	les	les	S	82-85	les	S	82-85	
+-	s209R03	1	3378			punct(A8)			-			-		
+30	s209R03	2	1540			S	trouve	trouve	S	85-91	trouve	S	85-91	
+31	s209R03	3	1233			S	sa	sa	S	91-93	sa	S	91-93	
+32	s209R03	4	2317			P	caus-	caus	S	93-97	caus	S	93-97	
+33	s209R03	5	2751			S	dans	dans	S	98-102	dans	S	98-102	
+34	s209R03	6	1337			S	son	son	S	102-105	son	S	102-105	
+35	s209R03	7	3125			S	esprit	esprit	S	105-111	esprit	S	105-111	
+-	s209R03	8	3377			punct(A8)			-			-		
+36	s209R03	9	361			S	mais	mais	S	111-115	mais	S	111-115	
+37	s209R03	10	242			S	le	le	S	115-117	le	S	115-117	
+38	s209R03	11	431			S	Ministère	ministere	S	117-126	ministere	S	117-126	
+39	s209R03	12	2734			S	de	de	S	126-128	de	S	126-128	
+40	s209R03	13	2250			S	Berlin	berlin	S	128-134	berlin	S	128-134	
+-	s209R04	1	3378			punct(A8)			-			-		
+41	s209R04	2	2855			S	donn-	donn	S	134-138	donn	S	134-138	
+42	s209R04	3	2123			S	assez	assez	S	139-144	assez	S	139-144	
+43	s209R04	4	1806			S	a	a	S	144-145	a	S	144-145	
+44	s209R04	5	3100			P	enten-	enten	S	145-150	enten	S	145-150	
+45	s209R04	6	1021			S	que	que	S	153-156	que	S	153-156	
+46	s209R04	7	301			S	lui	lui	S	156-159	lui	S	156-159	
+47	s209R04	8	2138			S	aussi	aussi	S	159-164	aussi	S	159-164	
+48	s209R04	9	482			S	n'	n	S	164-165	n	S	164-165	
+49	s209R04	10	2111			P	approuvé	approuve	S	165-173	approuve	S	165-173	
+50	s209R04	11	741			S	pas	pas	S	173-176	pas	S	173-176	
+51	s209R04	12	3101			P	entière-	entiere	S	176-183	entiere	S	176-183	
+52	s209R04	13	411			S	-ment	ment	S	183-187	ment	S	183-187	
+53	s209R04	14	2334			S	ces	ces	S	187-190	ces	S	187-190	
+54	s209R05	1	2777			P	démarche	demarche	S	190-198	demarche	S	190-198	
+55	s209R05	2	2421			P	commerce	commerce	E			E		
+56	s209R05	3	40			S	-i-	i	S	206-207	i	S	206-207	
+57	s209R05	4	1818			S	-al-	al	S	207-209	al	S	207-209	
+58	s209R05	5	3018			S	-s	s	S	210-211	s	S	210-211	
+59	s209R05	6	2734			S	de	de	S	211-213	de	S	211-213	
+60	s209R05	7	456			S	Mr	mr	S	213-215	mr	S	213-215	
+61	s209R05	8	2			T	He-	he	N			E		
+62	s209R05	9	1766			S	-y-	y	S	217-218	y	S	217-218	
+63	s209R05	10	256			S	les	les	S	218-221	les	S	218-221	
+64	s209R05	11	3020			S	et	et	S	221-223	et	S	221-223	
+65	s209R05	12	1308			S	s'il	sil	S	223-226	sil	S	223-226	
+66	s209R05	13	387		?	missing			N			N		
+67	s209R05	14	3221			S	fait	fait	S	228-232	fait	S	228-232	
+68	s209R06	1	2131			P	attenti-	attenti	S	232-239	attenti	S	232-239	
+69	s209R06	2	587			S	on	on	S	239-241	on	S	239-241	
+70	s209R06	3	2164			S	aux	aux	S	241-244	aux	S	241-244	
+71	s209R06	4	1280			P	sentiment	sentiment	E			E		
+72	s209R06	5	1021			S	que	que	S	253-256	que	S	253-256	
+73	s209R06	6	242			S	le	le	S	256-258	le	S	256-258	
+74	s209R06	7	2428			S	Comte	comte	E			E		
+75	s209R06	8	20c			S	He-	he	S	261-263	he	S	261-263	
+76	s209R06	9	1054			P	-r-	r	S	263-264	r	S	263-264	
+77	s209R06	10	1350			P	Her-	her	E			E		
+78	s209R06	11	2204			P	-be	be	S	266-268	be	S	266-268	
+79	s209R06	12	1053		?	missing			N			N		
+80	s209R06	13	3304			P	-g	g	S	269-270	g	S	269-270	
+81	s209R06	14	1806			S	a	a	S	270-271	a	S	270-271	
+82	s209R07	1	3221			S	fait	fait	S	271-275	fait	S	271-275	
+83	s209R07	2	731			P	paroî-	paroi	S	275-280	paroi	S	275-280	
+84	s209R07	3	1447			S	-tre	tre	S	280-283	tre	S	280-283	
+85	s209R07	4	1806			S	a	a	S	283-284	a	S	283-284	
+86	s209R07	5	2337			S	cet	cet	S	284-287	cet	S	284-287	
+87	s209R07	6	3045			S	égard	egard	S	287-292	egard	S	287-292	
+88	s209R07	7	2751			S	dans	dans	S	292-296	dans	S	292-296	
+89	s209R07	8	240			S	la	la	S	296-298	la	S	296-298	
+90	s209R07	9	3305			S	-ga-	ga	S	298-300	ga	S	298-300	
+91	s209R07	10	1783			P	-ze-	ze	S	300-302	ze	S	300-302	
+92	s209R07	11	1434			P	-t-	t	S	302-303	t	S	302-303	
+93	s209R07	12	1440			S	-te-	te	S	303-305	te	S	303-305	
+94	s209R07	13	2734			S	de	de	S	305-307	de	S	305-307	
+95	s209R08	1	2250			S	Berlin	berlin	S	307-313	berlin	S	307-313	
+96	s209R08	2	70			S	il_y_a	ilya	S	313-317	ilya	S	313-317	
+97	s209R08	3	3408			P	huit	huit	E			E		
+98	s209R08	4	131			S	jour	jour	S	318-322	jour	S	318-322	
+99	s209R08	5	604			S	ou	ou	S	323-325	ou	S	323-325	
+100	s209R08	6	62			S	il	il	S	325-327	il	S	325-327	
+101	s209R08	7	2007			P	-at-	at	E			E		
+102	s209R08	8	1430			missing			N			N		
+103	s209R08	9	2207			P	-bou-	bou	E			E		
+104	s209R08	10	3000			S	-é	e	E			E		
+105	s209R08	11	1806			S	a	a	S	327-328	a	S	327-328	
+106	s209R08	12	1557			S	un	un	S	328-330	un	S	328-330	
+107	s209R08	13	3125			S	esprit	esprit	S	330-336	esprit	S	330-336	
+108	s209R08	14	110b			missing			N			N		
+109	s209R09	1	2735			S	di	di	S	340-342	di	S	340-342	
+110	s209R09	2	3155			P	eux	eux	S	342-345	eux	S	342-345	
+111	s209R09	3	242			S	le	le	S	345-347	le	S	345-347	
+112	s209R09	4	866			S	projet	projet	S	347-353	projet	S	347-353	
+113	s209R09	5	846			S	préten-	preten	E			E		
+114	s209R09	6	1451			T	-tro-	tro	N			E		
+115	s209R09	7	2732			S	d'	d	S	357-358	d	S	357-358	
+116	s209R09	8	1557			S	un	un	S	358-360	un	S	358-360	
+117	s209R09	9	542			S	nouveau	nouveau	S	360-367	nouveau	S	360-367	
+118	s209R09	10	1521			P	Traité	traite	S	367-373	traite	S	367-373	
+119	s209R09	11	2734			S	de	de	S	373-375	de	S	373-375	
+120	s209R09	12	2421			P	commerce	commerce	S	375-383	commerce	S	375-383	
+121	s209R09	13	1806			S	a	a	S	383-384	a	S	383-384	
+122	s209R10	1	2436			S	conclue	conclue	E			E		
+123	s209R10	2	1057			S	-re	re	S	390-392	re	S	390-392	
+124	s209R10	3	3103			S	entre	entre	S	392-397	entre	S	392-397	
+125	s209R10	4	218			S	l'	l	S	397-398	l	S	397-398	
+126	s209R10	5	2186			S	Angleterre	angleterre	S	398-408	angleterre	S	398-408	
+127	s209R10	6	3020			S	et	et	S	408-410	et	S	408-410	
+128	s209R10	7	240			S	la	la	S	410-412	la	S	410-412	
+129	s209R10	8	878			S	Prusse	prusse	S	412-418	prusse	S	412-418	
+-	s209R10	9	3378			punct(A8)			-			-		
+130	s209R10	10	586			T	-som-	som	N			E		
+131	s209R10	11	1235			S	-se	se	S	420-422	se	S	420-422	
+132	s209R10	12	760			P	persuadé	persuade	S	422-430	persuade	S	422-430	
+133	s209R10	13	1055			S	-ra	ra	S	430-432	ra	S	430-432	
+134	s209R11	1	2062			P	aisé	aise	S	432-436	aise	S	432-436	
+135	s209R11	2	411			S	-ment	ment	S	436-440	ment	S	436-440	
+-	s209R11	3	3378			punct(A8)			-			-		
+136	s209R11	4	1021			S	que	que	S	440-443	que	S	440-443	
+137	s209R11	5	2334			S	ces	ces	S	443-446	ces	S	443-446	
+138	s209R11	6	116			S	in-	in	S	446-448	in	S	446-448	
+139	s209R11	7	1577			S	-ve	ve	S	448-450	ve	S	448-450	
+140	s209R11	8	2262			S	-c	c	S	450-451	c	S	450-451	
+141	s209R11	9	1442			S	ti-	ti	S	451-453	ti	S	451-453	
+142	s209R11	10	1620			P	-ves	ves	S	453-456	ves	S	453-456	
+143	s209R11	11	484			S	-né	ne	S	456-458	ne	S	456-458	
+144	s209R11	12	1342			S	sont	sont	S	458-462	sont	S	458-462	
+145	s209R11	13	2838			S	dire	dire	E			E		
+146	s209R11	14	40			S	-i-	i	S	465-466	i	S	465-466	
+147	s209R12	1	3306			S	-ge	ge	S	466-468	ge	S	466-468	
+148	s209R12	2	3018			S	-s	s	S	469-470	s	S	469-470	
+149	s209R12	3	2472			S	contre	contre	S	470-476	contre	S	470-476	
+150	s209R12	4	1204			S	rien	rien	S	476-480	rien	S	476-480	
+151	s209R12	5	2732			S	d'	d	S	480-481	d	S	480-481	
+152	s209R12	6	2063			P	ait	ait	E			E		
+153	s209R12	7	1021			S	que	que	S	486-489	que	S	486-489	
+154	s209R12	8	2472			S	contre	contre	S	489-495	contre	S	489-495	
+155	s209R12	9	218			S	l'	l	S	499-500	l	S	499-500	
+156	s209R12	10	2018b			missing			N			N		
+157	s209R12	11	244		?	missing			N			N		
+158	s209R12	12	1484			S	-tion	tion	S	501-505	tion	S	501-505	
+159	s209R12	13	2737			S	-du	du	S	505-507	du	S	505-507	
+160	s209R13	1	2863			S	droit	droit	S	507-512	droit	S	507-512	
+161	s209R13	2	2732			S	d'	d	S	512-513	d	S	512-513	
+162	s209R13	3	3133a			missing			N			N		
+163	s209R13	4	676			P	-pe-	pe	S	516-518	pe	S	516-518	
+164	s209R13	5	2803			S	des	des	S	518-521	des	S	518-521	
+165	s209R13	6	1634			P	Ville	ville	S	521-526	ville	S	521-526	
+166	s209R13	7	2734			S	de	de	E			E		
+167	s209R13	8	878			S	Prusse	prusse	S	527-533	prusse	S	527-533	
+168	s209R13	9	604			S	ou	ou	S	534-536	ou	S	534-536	
+169	s209R13	10	2266			S	ce	ce	S	536-538	ce	S	536-538	
+170	s209R13	11	2863			S	droit	droit	S	538-543	droit	S	538-543	
+171	s209R13	12	1235			S	-se	se	S	543-545	se	S	543-545	
+172	s209R13	13	1540			S	trouve	trouve	S	545-551	trouve	S	545-551	
+173	s209R13	14	3131			S	établie	etablie	E			E		
+174	s209R14	1	2788			S	depuis	depuis	S	557-563	depuis	S	557-563	
+175	s209R14	2	282			P	long-	long	S	563-567	long	S	563-567	
+176	s209R14	3	1466			S	tems	tems	S	567-571	tems	S	567-571	
+177	s209R14	4	3020			S	et	et	S	571-573	et	S	571-573	
+178	s209R14	5	407			S	même	meme	S	573-577	meme	S	573-577	
+179	s209R14	6	2472			S	contre	contre	S	577-583	contre	S	577-583	
+180	s209R14	7	2023			T	accid-	accid	N			E		
+181	s209R14	8	2770			S	de_la	dela	S	588-592	dela	S	588-592	
+182	s209R14	9	1634			P	Ville	ville	S	592-597	ville	S	592-597	
+183	s209R14	10	2734			S	de	de	S	597-599	de	S	597-599	
+184	s209R14	11	2875			P	Dantzig	dantzig	S	599-606	dantzig	S	599-606	
+185	s209R14	12	3020			S	et	et	S	606-608	et	S	606-608	
+186	s209R14	13	587			S	on	on	S	608-610	on	S	608-610	
+187	s209R15	1	484			S	-né	ne	S	610-612	ne	S	610-612	
+188	s209R15	2	1257			P	sçaura	scaura	E			E		
+189	s209R15	3	1806			S	a	a	S	616-617	a	S	616-617	
+190	s209R15	4	2838			S	dire	dire	S	617-621	dire	S	617-621	
+191	s209R15	5	2123			S	assez	assez	S	621-626	assez	S	621-626	
+-	s209R15	6	3378			punct(A8)			-			-		
+192	s209R15	7	1021			S	que	que	S	626-629	que	S	626-629	
+193	s209R15	8	1288			S	ser-	ser	S	629-632	ser	S	629-632	
+-	s209R15	9	3378			punct(A8)			-			-		
+194	s209R15	10	44			S	je	je	S	633-635	je	S	633-635	
+195	s209R15	11	484			S	-né	ne	S	635-637	ne	S	635-637	
+196	s209R15	12	2845			S	dis-	dis	S	637-640	dis	S	637-640	
+197	s209R15	13	7411		?	missing			N			N		
+198	s209R15	14	2834			P	difficile	difficile	E			E		
+-	s209R16	1	3378			punct(A8)			-			-		
+199	s209R16	2	361			S	mais	mais	S	651-655	mais	S	651-655	
+200	s209R16	3	407			S	même	meme	S	655-659	meme	S	655-659	
+201	s209R16	4	81			missing			N			N		
+-	s209R16	5	3378			punct(A8)			-			-		
+202	s209R16	6	2732			S	d'	d	S	669-670	d	S	669-670	
+203	s209R16	7	3040			P	effectu-	effectu	S	670-677	effectu	S	670-677	
+204	s209R16	8	3017			S	-er	er	S	677-679	er	S	677-679	
+205	s209R16	9	218			S	l'	l	S	679-680	l	S	679-680	
+206	s209R16	10	2017b			missing			N			N		
+207	s209R16	11	244			S	li-	li	S	683-685	li	S	683-685	
+208	s209R16	12	1484			S	-tion	tion	S	685-689	tion	S	685-689	
+209	s209R16	13	2734			S	de	de	S	689-691	de	S	689-691	
+210	s209R17	1	2266			S	ce	ce	S	691-693	ce	S	691-693	
+211	s209R17	2	2863			S	droit	droit	S	693-698	droit	S	693-698	
+212	s209R17	3	3021			S	eu	eu	E			E		
+213	s209R17	4	2320			P	ceci	ceci	S	700-704	ceci	S	700-704	
+214	s209R17	5	530			P	non	non	S	704-707	non	S	704-707	
+215	s209R17	6	744		?	missing			N			N		
+216	s209R17	7	1462			S	tant	tant	S	713-717	tant	S	713-717	
+217	s209R17	8	714			S	par	par	S	717-720	par	S	717-720	
+218	s209R17	9	2706			P	crain-	crain	S	720-725	crain	S	720-725	
+219	s209R17	10	1440			S	-te-	te	S	725-727	te	S	725-727	
+220	s209R17	11	2770a			S	de_l'	del	S	727-730	del	S	727-730	
+221	s209R17	12	3166c			missing			N			N		
+222	s209R17	13	804			S	-port-	port	S	732-736	port	S	732-736	
+223	s209R18	1	2126			S	-ation	ation	S	736-741	ation	S	736-741	
+224	s209R18	2	2734			S	de	de	S	741-743	de	S	741-743	
+225	s209R18	3	537			P	nos	nos	S	743-746	nos	S	743-746	
+226	s209R18	4	701			S	-pro-	pro	S	746-749	pro	S	746-749	
+227	s209R18	5	2737			S	-du	du	S	749-751	du	S	749-751	
+228	s209R18	6	141			P	-it	it	S	751-753	it	S	751-753	
+229	s209R18	7	1230			S	-s	s	S	753-754	s	S	753-754	
+-	s209R18	8	3378			punct(A8)			-			-		
+230	s209R18	9	361			S	mais	mais	S	754-758	mais	S	754-758	
+231	s209R18	10	787			S	plutôt	plutot	S	758-764	plutot	S	758-764	
+232	s209R18	11	714			S	par	par	S	764-767	par	S	764-767	
+233	s209R18	12	2706			P	crain-	crain	S	767-772	crain	S	767-772	
+234	s209R18	13	1440			S	-te-	te	S	772-774	te	S	772-774	
+235	s209R19	1	2770a			S	de_l'	del	S	774-777	del	S	774-777	
+236	s209R19	2	78			S	import-	import	S	777-783	import	S	777-783	
+237	s209R19	3	2126			S	-ation	ation	S	783-788	ation	S	783-788	
+238	s209R19	4	2734			S	de	de	S	788-790	de	S	788-790	
+239	s209R19	5	1506			S	tout	tout	S	790-794	tout	S	790-794	
+240	s209R19	6	1343			T	sorte	sorte	N			S	796-801	
+241	s209R19	7	2803			S	des	des	S	801-804	des	S	801-804	
+242	s209R19	8	374			P	marche	marche	E			E		
+243	s209R19	9	2002			P	an-	an	S	809-811	an	S	809-811	
+244	s209R19	10	2845			S	dis-	dis	S	811-814	dis	S	811-814	
+245	s209R19	11	3018			S	-s	s	S	815-816	s	S	815-816	
+246	s209R19	12	3211b			missing			N			N		
+247	s209R19	13	1060			S	-ri-	ri	S	819-821	ri	S	819-821	
+248	s209R20	1	1021			S	que	que	S	821-824	que	S	821-824	
+249	s209R20	2	1230			S	-s	s	S	825-826	s	S	825-826	
+250	s209R20	3	2732			S	d'	d	S	826-827	d	S	826-827	
+251	s209R20	4	2186			S	Angleterre	angleterre	S	827-837	angleterre	S	827-837	
+252	s209R20	5	1022			S	qui	qui	S	837-840	qui	S	837-840	
+253	s209R20	6	116			S	in-	in	S	840-842	in	S	840-842	
+254	s209R20	7	587			S	on	on	S	842-844	on	S	842-844	
+255	s209R20	8	2732			S	d'	d	S	844-845	d	S	844-845	
+256	s209R20	9	1062			P	Ro-	ro	S	846-848	ro	S	846-848	
+257	s209R20	10	546			S	-nt	nt	S	848-850	nt	S	848-850	
+258	s209R20	11	256			S	les	les	S	850-853	les	S	850-853	
+259	s209R20	12	875			P	Provinces	provinces	S	853-862	provinces	S	853-862	
+260	s209R20	13	2770			S	de_la	dela	S	862-866	dela	S	862-866	
+261	s210L01	1	802			S	Pologne	pologne	E			E		
+262	s210L01	2	3020			S	et	et	S	872-874	et	S	872-874	
+263	s210L01	3	3185			P	fe-	fe	S	874-876	fe	S	874-876	
+264	s210L01	4	1062			P	Ro-	ro	S	876-878	ro	S	876-878	
+265	s210L01	5	546			S	-nt	nt	S	878-880	nt	S	878-880	
+266	s210L01	6	116			S	in-	in	S	880-882	in	S	880-882	
+267	s210L01	7	3000			S	-é	e	S	882-883	e	S	882-883	
+268	s210L01	8	1635			T	-vit-	vit	N			S	883-886	
+269	s210L01	9	2015			P	-able	able	S	886-890	able	S	886-890	
+270	s210L01	10	411			S	-ment	ment	S	890-894	ment	S	890-894	
+271	s210L01	11	240			S	la	la	S	894-896	la	S	894-896	
+272	s210L01	12	1220			missing			N			N		
+273	s210L01	13	3000			S	-é	e	S	900-901	e	S	900-901	
+274	s210L01	14	3101			P	entière-	entiere	S	901-908	entiere	S	901-908	
+275	s210L01	15	2803			S	des	des	S	908-911	des	S	908-911	
+276	s210L01	16	3184			P	-fa-	fa	S	911-913	fa	S	911-913	
+277	s210L02	1	2216			P	Bri-	bri	S	913-916	bri	S	913-916	
+278	s210L02	2	1021			S	que	que	S	916-919	que	S	916-919	
+279	s210L02	3	1230			S	-s	s	S	919-920	s	S	919-920	
+280	s210L02	4	2734			S	de	de	S	920-922	de	S	920-922	
+281	s210L02	5	878			S	Prusse	prusse	S	922-928	prusse	S	922-928	
+-	s210L02	6	3381			punct(A8)			-			-		
+282	s210L02	7	44			S	je	je	S	928-930	je	S	928-930	
+283	s210L02	8	1127			S	remarque	remarque	S	930-938	remarque	S	930-938	
+284	s210L02	9	2734			S	de	de	S	938-940	de	S	938-940	
+285	s210L02	10	784			S	plus	plus	S	940-944	plus	S	940-944	
+286	s210L02	11	3014			S	en	en	S	944-946	en	S	944-946	
+287	s210L02	12	784			S	plus	plus	S	946-950	plus	S	946-950	
+-	s210L02	13	3378			punct(A8)			-			-		
+288	s210L02	14	1041			S	qu'il	quil	S	950-954	quil	S	950-954	
+289	s210L02	15	1233			S	sa	sa	E			E		
+290	s210L02	16	1540			S	trouve	trouve	S	956-962	trouve	S	956-962	
+291	s210L03	1	55			S	ici	ici	S	962-965	ici	S	962-965	
+292	s210L03	2	1557			S	un	un	S	965-967	un	S	965-967	
+293	s210L03	3	733			S	parti	parti	S	967-972	parti	S	967-972	
+294	s210L03	4	2002			P	an-	an	S	972-974	an	S	972-974	
+295	s210L03	5	1442			S	ti-	ti	S	974-976	ti	S	974-976	
+296	s210L03	6	2187			S	Anglois	anglois	S	976-983	anglois	S	976-983	
+-	s210L03	7	3378			punct(A8)			-			-		
+297	s210L03	8	1022			S	qui	qui	S	983-986	qui	S	983-986	
+298	s210L03	9	728			S	parl-	parl	S	986-990	parl	S	986-990	
+299	s210L03	10	2123			S	assez	assez	S	991-996	assez	S	991-996	
+300	s210L03	11	15			T	haut-	haut	N			S	996-1000	
+-	s210L03	12	3378			punct(A8)			-			-		
+301	s210L03	13	1021			S	que	que	S	1000-1003	que	S	1000-1003	
+302	s210L03	14	485			S	-ni	ni	S	1003-1005	ni	S	1003-1005	
+303	s210L03	15	540			S	notre	notre	S	1005-1010	notre	S	1005-1010	
+304	s210L03	16	1521			P	Traité	traite	S	1010-1016	traite	S	1010-1016	
+305	s210L04	1	2732			S	d'	d	S	1016-1017	d	S	1016-1017	
+306	s210L04	2	2066			P	alliance	alliance	S	1017-1025	alliance	S	1017-1025	
+307	s210L04	3	485		?	missing			N			N		
+308	s210L04	4	340			missing			N			N		
+309	s210L04	5	1521			P	Traité	traite	S	1032-1038	traite	S	1032-1038	
+310	s210L04	6	2735			S	di	di	E			E		
+311	s210L04	7	2421			P	commerce	commerce	S	1040-1048	commerce	S	1040-1048	
+312	s210L04	8	2170			S	avec	avec	S	1048-1052	avec	S	1048-1052	
+313	s210L04	9	218			S	l'	l	S	1052-1053	l	S	1052-1053	
+314	s210L04	10	2186			S	Angleterre	angleterre	S	1053-1063	angleterre	S	1053-1063	
+-	s210L04	11	3378			punct(A8)			-			-		
+315	s210L04	12	2231			S	bien	bien	S	1063-1067	bien	S	1063-1067	
+316	s210L04	13	3055			P	éloigne-	eloigne	S	1067-1074	eloigne	S	1067-1074	
+317	s210L04	14	2732			S	d'	d	S	1074-1075	d	S	1074-1075	
+318	s210L04	15	3145			S	être	etre	S	1075-1079	etre	S	1075-1079	
+319	s210L05	1	2734			S	de	de	S	1079-1081	de	S	1079-1081	
+320	s210L05	2	1037			S	quelque	quelque	S	1081-1088	quelque	S	1081-1088	
+321	s210L05	3	1561			T	utile	utile	N			E		
+-	s210L05	4	3378			punct(A8)			-			-		
+322	s210L05	5	2317			P	caus-	caus	S	1095-1099	caus	S	1095-1099	
+323	s210L05	6	1055			S	-ra	ra	S	1100-1102	ra	S	1100-1102	
+324	s210L05	7	1557			S	un	un	S	1102-1104	un	S	1102-1104	
+325	s210L05	8	832			P	préjudic-	prejudic	S	1104-1112	prejudic	S	1104-1112	
+326	s210L05	9	134			S	-ir	ir	S	1113-1115	ir	S	1113-1115	
+327	s210L05	10	1037			S	quelque	quelque	E			E		
+328	s210L05	11	674			S	pa-	pa	S	1117-1119	pa	S	1117-1119	
+329	s210L05	12	1054			P	-r-	r	S	1119-1120	r	S	1119-1120	
+330	s210L05	13	2210			P	-ble	ble	S	1121-1124	ble	S	1121-1124	
+331	s210L05	14	1806			S	a	a	S	1124-1125	a	S	1124-1125	
+332	s210L05	15	240			S	la	la	S	1125-1127	la	S	1125-1127	
+333	s210L05	16	878			S	Prusse	prusse	S	1127-1133	prusse	S	1127-1133	
+-	s210L06	1	3377			punct(A8)			-			-		
+334	s210L06	2	256			S	les	les	S	1133-1136	les	S	1133-1136	
+335	s210L06	3	2187			S	Anglois	anglois	S	1136-1143	anglois	S	1136-1143	
+-	s210L06	4	3378			punct(A8)			-			-		
+336	s210L06	5	2843			T	dissimul-	dissimul	N			E		
+337	s210L06	6	3077			S	-ent	ent	S	1146-1149	ent	S	1146-1149	
+338	s210L06	7	68			S	ils	ils	S	1149-1152	ils	S	1149-1152	
+-	s210L06	8	3378			punct(A8)			-			-		
+339	s210L06	9	885			S	puisse	puisse	S	1152-1158	puisse	S	1152-1158	
+340	s210L06	10	411			S	-ment	ment	S	1159-1163	ment	S	1159-1163	
+341	s210L06	11	3014			S	en	en	S	1163-1165	en	S	1163-1165	
+342	s210L06	12	3124			P	espèce	espece	S	1165-1171	espece	S	1165-1171	
+343	s210L06	13	1230			S	-s	s	S	1171-1172	s	S	1171-1172	
+-	s210L06	14	3378			punct(A8)			-			-		
+344	s210L06	15	3267			P	form-	form	S	1172-1176	form	S	1172-1176	
+345	s210L06	16	3017			S	-er	er	S	1176-1178	er	S	1176-1178	
+346	s210L07	1	636			S	ont	ont	S	1178-1181	ont	S	1178-1181	
+347	s210L07	2	3014			S	en	en	S	1181-1183	en	S	1181-1183	
+348	s210L07	3	763			S	peu	peu	S	1183-1186	peu	S	1183-1186	
+349	s210L07	4	2734			S	de	de	S	1186-1188	de	S	1186-1188	
+350	s210L07	5	1466			S	tems	tems	S	1188-1192	tems	S	1188-1192	
+351	s210L07	6	2803			S	des	des	S	1192-1195	des	S	1192-1195	
+352	s210L07	7	3131			S	établie	etablie	E			E		
+353	s210L07	8	1371			P	-sse-	sse	S	1201-1204	sse	S	1201-1204	
+354	s210L07	9	410			P	-mens	mens	E			E		
+355	s210L07	10	1238			P	so-	so	S	1208-1210	so	S	1208-1210	
+356	s210L07	11	244			S	li-	li	S	1210-1212	li	S	1210-1212	
+357	s210L07	12	2803			S	des	des	S	1212-1215	des	S	1212-1215	
+358	s210L07	13	2751			S	dans	dans	S	1215-1219	dans	S	1215-1219	
+359	s210L07	14	1506			S	tout	tout	S	1219-1223	tout	S	1219-1223	
+360	s210L07	15	256			S	les	les	S	1226-1229	les	S	1226-1229	
+361	s210L07	16	1634			P	Ville	ville	S	1229-1234	ville	S	1229-1234	
+362	s210L08	1	1230		?	missing			N			N		
+363	s210L08	2	701			S	-pro-	pro	S	1235-1238	pro	S	1235-1238	
+364	s210L08	3	838			P	pré-	pre	S	1238-1241	pre	S	1238-1241	
+365	s210L08	4	814			S	pour	pour	S	1242-1246	pour	S	1242-1246	
+366	s210L08	5	2323			S	celui	celui	E			E		
+-	s210L08	6	3378			punct(A8)			-			-		
+367	s210L08	7	1232			S	s'	s	S	1250-1251	s	S	1250-1251	
+368	s210L08	8	3060b			missing			N			N		
+369	s210L08	9	1062			P	Ro-	ro	S	1257-1259	ro	S	1257-1259	
+370	s210L08	10	546			S	-nt	nt	S	1259-1261	nt	S	1259-1261	
+371	s210L08	11	2734			S	de	de	S	1261-1263	de	S	1261-1263	
+372	s210L08	12	1506			S	tout	tout	S	1263-1267	tout	S	1263-1267	
+373	s210L08	13	2421			P	commerce	commerce	S	1267-1275	commerce	S	1267-1275	
+374	s210L08	14	2734			S	de	de	S	1275-1277	de	S	1275-1277	
+375	s210L08	15	802			S	Pologne	pologne	S	1277-1284	pologne	S	1277-1284	
+-	s210L09	1	3378			punct(A8)			-			-		
+376	s210L09	2	240			S	la	la	S	1284-1286	la	S	1284-1286	
+377	s210L09	3	2431			S	con-	con	S	1286-1289	con	S	1286-1289	
+378	s210L09	4	2270			S	-çu	cu	S	1289-1291	cu	S	1289-1291	
+379	s210L09	5	1044			S	quoi	quoi	E			E		
+380	s210L09	6	1134			T	ren-	ren	N			S	1292-1295	
+381	s210L09	7	2266			S	ce	ce	S	1295-1297	ce	S	1295-1297	
+382	s210L09	8	2803			S	des	des	S	1297-1300	des	S	1297-1300	
+383	s210L09	9	374			P	marche	marche	E			E		
+384	s210L09	10	2002			P	an-	an	S	1305-1307	an	S	1305-1307	
+385	s210L09	11	2731			P	-d-	d	S	1307-1308	d	S	1307-1308	
+386	s210L09	12	1230			S	-s	s	S	1313-1314	s	S	1313-1314	
+387	s210L09	13	880			P	Prussienne	prussienne	E			E		
+388	s210L09	14	1230			S	-s	s	S	1317-1318	s	S	1317-1318	
+389	s210L09	15	2060			P	ainsi	ainsi	S	1318-1323	ainsi	S	1318-1323	
+390	s210L10	1	2734			S	de	de	S	1323-1325	de	S	1323-1325	
+391	s210L10	2	1452			P	-tru-	tru	S	1325-1328	tru	S	1325-1328	
+392	s210L10	3	143			P	-ité	ite	S	1328-1331	ite	S	1328-1331	
+-	s210L10	4	3378			punct(A8)			-			-		
+393	s210L10	5	2340			P	ceux	ceux	S	1331-1335	ceux	S	1331-1335	
+394	s210L10	6	2267			S	-ci-	ci	S	1335-1337	ci	S	1335-1337	
+395	s210L10	7	1288			S	ser-	ser	S	1337-1340	ser	S	1337-1340	
+396	s210L10	8	636			S	ont	ont	S	1340-1343	ont	S	1340-1343	
+397	s210L10	9	614			P	obligé	oblige	S	1343-1349	oblige	S	1343-1349	
+398	s210L10	10	3018			S	-s	s	S	1349-1350	s	S	1349-1350	
+399	s210L10	11	2734			S	de	de	S	1350-1352	de	S	1350-1352	
+400	s210L10	12	260			S	leur	leur	S	1352-1356	leur	S	1352-1356	
+401	s210L10	13	2318			T	céde	cede	N			S	1356-1360	
+402	s210L10	14	3017			S	-er	er	S	1359-1361	er	E		
+403	s210L10	15	1506			S	tout	tout	S	1361-1365	tout	S	1361-1365	
+404	s210L11	1	3020			S	et	et	S	1365-1367	et	S	1365-1367	
+405	s210L11	2	2734			S	de	de	S	1367-1369	de	S	1367-1369	
+406	s210L11	3	1235			S	-se	se	S	1369-1371	se	S	1369-1371	
+407	s210L11	4	2466			P	content	content	S	1371-1378	content	S	1371-1378	
+408	s210L11	5	3017			S	-er	er	S	1378-1380	er	S	1378-1380	
+409	s210L11	6	2734			S	de	de	S	1380-1382	de	S	1380-1382	
+410	s210L11	7	2824			P	deven-	deven	S	1382-1387	deven	S	1382-1387	
+411	s210L11	8	134		?	missing			N			N		
+412	s210L11	9	256			S	les	les	S	1389-1392	les	S	1389-1392	
+413	s210L11	10	3216c			missing			N			N		
+414	s210L11	11	3152			S	-eur	eur	S	1396-1399	eur	S	1396-1399	
+415	s210L11	12	1230			S	-s	s	S	1399-1400	s	S	1399-1400	
+416	s210L11	13	2803			S	des	des	S	1400-1403	des	S	1400-1403	
+417	s210L11	14	2187			S	Anglois	anglois	S	1403-1410	anglois	S	1403-1410	
+-	s210L11	15	3381			punct(A8)			-			-		
+418	s210L12	1	2338			S	cette	cette	S	1410-1415	cette	S	1410-1415	
+419	s210L12	2	407			S	même	meme	S	1415-1419	meme	S	1415-1419	
+420	s210L12	3	402			P	méfi-	mefi	S	1419-1423	mefi	S	1419-1423	
+421	s210L12	4	2082			P	-ance	ance	S	1423-1427	ance	S	1423-1427	
+422	s210L12	5	2472			S	contre	contre	S	1427-1433	contre	S	1427-1433	
+423	s210L12	6	2018			P	abord	abord	E			E		
+424	s210L12	7	2186			S	Angleterre	angleterre	S	1434-1444	angleterre	S	1434-1444	
+425	s210L12	8	1235			S	-se	se	S	1444-1446	se	S	1444-1446	
+426	s210L12	9	371			P	manifeste	manifeste	S	1446-1455	manifeste	S	1446-1455	
+427	s210L12	10	2138			S	aussi	aussi	S	1455-1460	aussi	S	1455-1460	
+428	s210L12	11	2732			S	d'	d	S	1460-1461	d	S	1460-1461	
+429	s210L12	12	1557			S	un	un	S	1461-1463	un	S	1461-1463	
+430	s210L12	13	2063			P	ait	ait	E			E		
+431	s210L12	14	2388			P	chose	chose	E			E		
+-	s210L12	15	3377			punct(A8)			-			-		
+432	s210L13	1	256			S	les	les	S	1472-1475	les	S	1472-1475	
+433	s210L13	2	880			P	Prussienne	prussienne	E			E		
+434	s210L13	3	2843			T	dissimul-	dissimul	N			E		
+435	s210L13	4	3077			S	-ent	ent	S	1487-1490	ent	S	1487-1490	
+-	s210L13	5	3378			punct(A8)			-			-		
+436	s210L13	6	1021			S	que	que	S	1490-1493	que	S	1490-1493	
+437	s210L13	7	1237			S	si	si	S	1493-1495	si	S	1493-1495	
+438	s210L13	8	242			S	le	le	S	1495-1497	le	S	1495-1497	
+439	s210L13	9	2313			P	cas	cas	S	1497-1500	cas	S	1497-1500	
+440	s210L13	10	2318			T	céde	cede	N			E		
+441	s210L13	11	630			S	-oit	oit	E			E		
+-	s210L13	12	3378			punct(A8)			-			-		
+442	s210L13	13	1051			S	qu'on	quon	S	1500-1504	quon	S	1500-1504	
+443	s210L13	14	484			S	-né	ne	S	1504-1506	ne	S	1504-1506	
+444	s210L13	15	888			S	pû	pu	S	1506-1508	pu	S	1506-1508	
+445	s210L13	16	1435			S	-t-	t	S	1508-1509	t	S	1508-1509	
+446	s210L14	1	741			S	pas	pas	E			E		
+447	s210L14	2	1387b			P	sui-	sui	S	1512-1515	sui	S	1512-1515	
+448	s210L14	3	1576			P	va	va	S	1515-1517	va	S	1515-1517	
+449	s210L14	4	546			S	-nt	nt	S	1517-1519	nt	S	1517-1519	
+450	s210L14	5	260			S	leur	leur	S	1519-1523	leur	S	1519-1523	
+451	s210L14	6	778			P	plan	plan	S	1523-1527	plan	S	1523-1527	
+-	s210L14	7	3378			punct(A8)			-			-		
+452	s210L14	8	260			S	leur	leur	S	1527-1531	leur	S	1527-1531	
+453	s210L14	9	862			P	procur-	procur	S	1531-1537	procur	S	1531-1537	
+454	s210L14	10	3017			S	-er	er	S	1537-1539	er	S	1537-1539	
+455	s210L14	11	604			S	ou	ou	S	1539-1541	ou	S	1539-1541	
+456	s210L14	12	2026			P	accor-	accor	S	1541-1546	accor	S	1541-1546	
+457	s210L14	13	3017			S	-er	er	S	1547-1549	er	S	1547-1549	
+458	s210L14	14	2123			S	assez	assez	S	1549-1554	assez	S	1549-1554	
+459	s210L14	15	2732			S	d'	d	S	1564-1565	d	S	1564-1565	
+460	s210L14	16	2068			P	alors	alors	E			E		
+461	s210L15	1	2781			T	De-	de	N			E		
+462	s210L15	2	242			S	le	le	S	1568-1570	le	S	1568-1570	
+463	s210L15	3	2421			P	commerce	commerce	S	1570-1578	commerce	S	1570-1578	
+-	s210L15	4	3378			punct(A8)			-			-		
+464	s210L15	5	62			S	il	il	S	1578-1580	il	S	1578-1580	
+465	s210L15	6	1288			S	ser-	ser	S	1580-1583	ser	S	1580-1583	
+466	s210L15	7	630			S	-oit	oit	S	1583-1586	oit	S	1583-1586	
+467	s210L15	8	2068			P	alors	alors	S	1586-1591	alors	S	1586-1591	
+468	s210L15	9	3214			P	facile-	facile	E			E		
+469	s210L15	10	2164			S	aux	aux	S	1596-1599	aux	S	1596-1599	
+470	s210L15	11	2187			S	Anglois	anglois	S	1599-1606	anglois	S	1599-1606	
+471	s210L15	12	2734			S	de	de	S	1606-1608	de	S	1606-1608	
+472	s210L15	13	1057			S	-re	re	S	1608-1610	re	S	1608-1610	
+473	s210L15	14	530			P	non	non	S	1610-1613	non	S	1610-1613	
+474	s210L15	15	2328			P	-cer	cer	S	1613-1616	cer	S	1613-1616	
+475	s210L15	16	1443			P	-to-	to	S	1616-1618	to	S	1616-1618	
+476	s210L16	1	1437			P	-ta-	ta	S	1618-1620	ta	S	1618-1620	
+477	s210L16	2	242			S	le	le	S	1621-1623	le	S	1621-1623	
+478	s210L16	3	411			S	-ment	ment	S	1623-1627	ment	S	1623-1627	
+479	s210L16	4	2164			S	aux	aux	S	1627-1630	aux	S	1627-1630	
+480	s210L16	5	3071			P	engag-	engag	S	1630-1635	engag	S	1630-1635	
+481	s210L16	6	410			P	-mens	mens	S	1636-1640	mens	S	1636-1640	
+482	s210L16	7	866			S	projet	projet	S	1640-1646	projet	S	1640-1646	
+483	s210L16	8	1440			S	-te-	te	S	1646-1648	te	S	1646-1648	
+484	s210L16	9	1230			S	-s	s	S	1648-1649	s	S	1648-1649	
+485	s210L16	10	2170			S	avec	avec	S	1649-1653	avec	S	1649-1653	
+486	s210L16	11	240			S	la	la	S	1653-1655	la	S	1653-1655	
+487	s210L16	12	878			S	Prusse	prusse	S	1655-1661	prusse	S	1655-1661	
+488	s210L16	13	3020			S	et	et	S	1661-1663	et	S	1661-1663	
+489	s210L16	14	2734			S	de	de	S	1663-1665	de	S	1663-1665	
+490	s210L16	15	1173			S	retour	retour	S	1665-1671	retour	S	1665-1671	
+491	s210L16	16	3017			S	-er	er	S	1675-1677	er	S	1675-1677	
+492	s210L17	1	1626		?	missing			N			N		
+493	s210L17	2	240			S	la	la	S	1678-1680	la	S	1678-1680	
+494	s210L17	3	1222			S	Russ-	russ	S	1680-1684	russ	S	1680-1684	
+495	s210L17	4	45			S	-ie	ie	S	1684-1686	ie	S	1684-1686	
+496	s210L17	5	814			S	pour	pour	S	1686-1690	pour	S	1686-1690	
+497	s210L17	6	1232			S	s'	s	S	1690-1691	s	S	1690-1691	
+498	s210L17	7	2024			T	accommod-	accommod	N			S	1691-1699	
+499	s210L17	8	3017			S	-er	er	S	1699-1701	er	S	1699-1701	
+500	s210L17	9	3101			P	entière-	entiere	S	1701-1708	entiere	S	1701-1708	
+501	s210L17	10	411			S	-ment	ment	S	1708-1712	ment	S	1708-1712	
+502	s210L17	11	2170			S	avec	avec	S	1712-1716	avec	S	1712-1716	
+503	s210L17	12	3053			S	elle	elle	S	1716-1720	elle	S	1716-1720	
+-	s210L17	13	3377			punct(A8)			-			-		
+504	s210L17	14	2266			S	ce	ce	S	1720-1722	ce	S	1720-1722	
+505	s210L17	15	484			S	-né	ne	S	1722-1724	ne	S	1722-1724	
+506	s210L17	16	1288			S	ser-	ser	S	1724-1727	ser	S	1724-1727	
+507	s210L18	1	630			S	-oit	oit	S	1727-1730	oit	S	1727-1730	
+508	s210L18	2	741			S	pas	pas	S	1730-1733	pas	S	1730-1733	
+509	s210L18	3	240			S	la	la	S	1733-1735	la	S	1733-1735	
+510	s210L18	4	834			S	premier	premier	S	1735-1742	premier	S	1735-1742	
+511	s210L18	5	3260			P	fois	fois	S	1743-1747	fois	S	1743-1747	
+512	s210L18	6	1021			S	que	que	S	1747-1750	que	S	1747-1750	
+513	s210L18	7	240			S	la	la	S	1750-1752	la	S	1750-1752	
+514	s210L18	8	1222			S	Russ-	russ	S	1752-1756	russ	S	1752-1756	
+515	s210L18	9	45			S	-ie	ie	S	1756-1758	ie	S	1756-1758	
+516	s210L18	10	3020			S	et	et	S	1758-1760	et	S	1758-1760	
+517	s210L18	11	218			S	l'	l	S	1760-1761	l	S	1760-1761	
+518	s210L18	12	2186			S	Angleterre	angleterre	S	1761-1771	angleterre	S	1761-1771	
+519	s210L18	13	3133			S	état	etat	E			E		
+520	s210L18	14	1281			P	sent-	sent	S	1774-1778	sent	S	1774-1778	
+521	s210L18	15	374			P	marche	marche	E			E		
+522	s210L18	16	2002			P	an-	an	S	1783-1785	an	S	1783-1785	
+523	s210L19	1	2734			S	de	de	S	1785-1787	de	S	1785-1787	
+524	s210L19	2	3103			S	entre	entre	S	1787-1792	entre	S	1787-1792	
+525	s210L19	3	3033			P	éclate-	eclate	E			E		
+526	s210L19	4	1230			S	-s	s	S	1796-1797	s	S	1796-1797	
+-	s210L19	5	3381			punct(A8)			-			-		
+527	s210L19	6	3014			S	en	en	S	1797-1799	en	S	1797-1799	
+528	s210L19	7	2130			S	attend	attend	S	1799-1805	attend	S	1799-1805	
+529	s210L19	8	2087			S	-ant	ant	S	1805-1808	ant	S	1805-1808	
+530	s210L19	9	65			S	il_est	ilest	S	1808-1813	ilest	S	1808-1813	
+531	s210L19	10	2332			P	cert-	cert	S	1813-1817	cert	S	1813-1817	
+532	s210L19	11	2060b			P	-ain	ain	S	1817-1820	ain	S	1817-1820	
+533	s210L19	12	1021			S	que	que	S	1820-1823	que	S	1820-1823	
+534	s210L19	13	218			S	l'	l	S	1823-1824	l	S	1823-1824	
+535	s210L19	14	2186			S	Angleterre	angleterre	S	1824-1834	angleterre	S	1824-1834	
+536	s210L19	15	482			S	n'	n	S	1834-1835	n	S	1834-1835	
+537	s210L20	1	1806			S	a	a	S	1835-1836	a	S	1835-1836	
+538	s210L20	2	741			S	pas	pas	S	1836-1839	pas	S	1836-1839	
+539	s210L20	3	3065			S	encore	encore	E			E		
+540	s210L20	4	1137			P	rend	rend	E			E		
+541	s210L20	5	1351			T	très	tres	N			E		
+542	s210L20	6	240			S	la	la	S	1844-1846	la	S	1844-1846	
+543	s210L20	7	1145		?	missing			N			N		
+544	s210L20	8	1235			S	-se	se	S	1851-1853	se	S	1851-1853	
+-	s210L20	9	3378			punct(A8)			-			-		
+545	s210L20	10	2008			S	au	au	S	1853-1855	au	S	1853-1855	
+546	s210L20	11	1385			S	sujet	sujet	S	1855-1860	sujet	S	1855-1860	
+547	s210L20	12	2770			S	de_la	dela	S	1860-1864	dela	S	1860-1864	
+548	s210L20	13	871			P	propos	propos	S	1864-1870	propos	S	1864-1870	
+549	s210L20	14	144			P	-ition	ition	S	1870-1875	ition	S	1870-1875	
+550	s210L20	15	1021			S	que	que	S	1875-1878	que	S	1875-1878	
+551	s210L20	16	240			S	la	la	S	1878-1880	la	S	1878-1880	
+552	s210L21	1	1222			S	Russ-	russ	S	1880-1884	russ	S	1880-1884	
+553	s210L21	2	43		?	missing			N			N		
+554	s210L21	3	1806			S	a	a	S	1886-1887	a	S	1886-1887	
+555	s210L21	4	3221			S	fait	fait	S	1887-1891	fait	S	1887-1891	
+556	s210L21	5	814			S	pour	pour	S	1892-1896	pour	S	1892-1896	
+557	s210L21	6	2223			T	beau	beau	N			E		
+558	s210L21	7	3000			S	-é	e	S	1899-1900	e	S	1899-1900	
+559	s210L21	8	2734			S	de	de	S	1900-1902	de	S	1900-1902	
+560	s210L21	9	710			P	pacifi-	pacifi	S	1902-1908	pacifi	S	1902-1908	
+561	s210L21	10	2264			S	ca-	ca	S	1908-1910	ca	S	1908-1910	
+562	s210L21	11	1484			S	-tion	tion	S	1910-1914	tion	S	1910-1914	
+563	s210L21	12	3303			P	Finckenstein	finckenstein	E			E		
+564	s210L21	13	3053			S	elle	elle	S	1919-1923	elle	S	1919-1923	
+565	s210L21	14	3020			S	et	et	S	1923-1925	et	S	1923-1925	
+566	s210L21	15	240			S	la	la	S	1925-1927	la	S	1925-1927	
+567	s210L22	1	805			S	Porte	porte	S	1927-1932	porte	S	1927-1932	
+568	s210L22	2	2335		?	missing			N			N		
+569	s210L22	3	1806			S	a	a	S	1936-1937	a	S	1936-1937	
+570	s210L22	4	2838			S	dire	dire	S	1937-1941	dire	S	1937-1941	
+571	s210L22	5	1021			S	que	que	S	1941-1944	que	S	1941-1944	
+572	s210L22	6	242			S	le	le	S	1944-1946	le	S	1944-1946	
+573	s210L22	7	2731			P	-d-	d	E			E		
+574	s210L22	8	520			P	-nie	nie	E			E		
+575	s210L22	9	1375b			T	str	str	N			E		
+576	s210L22	10	2852			S	doit	doit	S	1946-1950	doit	S	1946-1950	
+577	s210L22	11	3218			S	faire	faire	S	1950-1955	faire	S	1950-1955	
+578	s210L22	12	240			S	la	la	S	1955-1957	la	S	1955-1957	
+579	s210L22	13	3287			S	frontières	frontieres	E			E		
+580	s210L22	14	3103			S	entre	entre	S	1966-1971	entre	S	1966-1971	
+581	s210L22	15	256			S	les	les	S	1971-1974	les	S	1971-1974	
+582	s210L23	1	3133			S	état	etat	S	1974-1978	etat	S	1974-1978	
+583	s210L23	2	1222			S	Russ-	russ	S	1979-1983	russ	S	1979-1983	
+584	s210L23	3	3018			S	-s	s	S	1984-1985	s	S	1984-1985	
+585	s210L23	4	3020			S	et	et	S	1985-1987	et	S	1985-1987	
+586	s210L23	5	2770			S	de_la	dela	S	1987-1991	dela	S	1987-1991	
+587	s210L23	6	1546			missing			N			N		
+588	s210L23	7	45			S	-ie	ie	S	1996-1998	ie	S	1996-1998	
+-	s210L23	8	3377			punct(A8)			-			-		
+589	s210L23	9	1403			S	sur	sur	S	1998-2001	sur	S	1998-2001	
+590	s210L23	10	242			S	le	le	S	2001-2003	le	S	2001-2003	
+591	s210L23	11	2806			P	désir	desir	S	2003-2008	desir	S	2003-2008	
+592	s210L23	12	1018			S	qu'	qu	S	2008-2010	qu	S	2008-2010	
+593	s210L23	13	1806			S	a	a	S	2010-2011	a	S	2010-2011	
+594	s210L23	14	245			P	-lo-	lo	S	2011-2013	lo	S	2011-2013	
+595	s210R01	1	676			P	-pe-	pe	S	2013-2015	pe	S	2013-2015	
+596	s210R01	2	1563			P	-us	us	S	2015-2017	us	S	2015-2017	
+597	s210R01	3	1806			S	a	a	S	2017-2018	a	S	2017-2018	
+598	s210R01	4	1465			P	témoign-	temoign	S	2018-2025	temoign	S	2018-2025	
+599	s210R01	5	2008			S	au	au	S	2026-2028	au	S	2026-2028	
+600	s210R01	6	2428			S	Comte	comte	E			E		
+601	s210R01	7	20c			S	He-	he	S	2031-2033	he	S	2031-2033	
+602	s210R01	8	1053			S	-r	r	S	2033-2034	r	S	2033-2034	
+603	s210R01	9	1550			P	-tz-	tz	S	2034-2036	tz	S	2034-2036	
+604	s210R01	10	2250c			S	-ber-	ber	S	2036-2039	ber	S	2036-2039	
+605	s210R01	11	3304			P	-g	g	S	2039-2040	g	S	2039-2040	
+606	s210R01	12	2732			S	d'	d	S	2040-2041	d	S	2040-2041	
+607	s210R01	13	2173			missing			N			N		
+608	s210R01	14	1560			S	une	une	S	2046-2049	une	S	2046-2049	
+609	s210R01	15	1145			S	répon-	repon	S	2049-2054	repon	S	2049-2054	
+610	s210R01	16	1235			S	-se	se	S	2054-2056	se	S	2054-2056	
+611	s210R01	17	826			P	préalable	prealable	S	2056-2065	prealable	S	2056-2065	
+612	s210R01	18	1806			S	a	a	S	2065-2066	a	S	2065-2066	
+613	s210R01	19	2266			S	ce	ce	S	2066-2068	ce	S	2066-2068	
+614	s210R02	1	1385			S	sujet	sujet	S	2068-2073	sujet	S	2068-2073	
+-	s210R02	2	3378			punct(A8)			-			-		
+615	s210R02	3	242			S	le	le	S	2073-2075	le	S	2073-2075	
+616	s210R02	4	432			S	ministre	ministre	S	2075-2083	ministre	S	2075-2083	
+617	s210R02	5	301			S	lui	lui	S	2083-2086	lui	S	2083-2086	
+618	s210R02	6	1806			S	a	a	S	2086-2087	a	S	2086-2087	
+619	s210R02	7	1145			S	répon-	repon	S	2087-2092	repon	S	2087-2092	
+620	s210R02	8	2737			S	-du	du	S	2092-2094	du	S	2092-2094	
+621	s210R02	9	1041			S	qu'il	quil	S	2094-2098	quil	S	2094-2098	
+622	s210R02	10	3138			S	étoit	etoit	S	2098-2103	etoit	S	2098-2103	
+623	s210R02	11	81			missing			N			N		
+624	s210R02	12	2734			S	de	de	S	2113-2115	de	S	2113-2115	
+625	s210R02	13	301			S	lui	lui	S	2115-2118	lui	S	2115-2118	
+626	s210R02	14	3014			S	en	en	S	2118-2120	en	S	2118-2120	
+627	s210R02	15	2855			S	donn-	donn	S	2120-2124	donn	S	2120-2124	
+628	s210R02	16	3017			S	-er	er	S	2124-2126	er	S	2124-2126	
+629	s210R02	17	2186			S	Angleterre	angleterre	E			E		
+630	s210R02	18	240			S	la	la	S	2131-2133	la	S	2131-2133	
+631	s210R02	19	1145			S	répon-	repon	S	2133-2138	repon	S	2133-2138	
+632	s210R03	1	1235			S	-se	se	S	2138-2140	se	S	2138-2140	
+633	s210R03	2	2770			S	de_la	dela	S	2140-2144	dela	S	2140-2144	
+634	s210R03	3	2701			S	cour	cour	S	2144-2148	cour	S	2144-2148	
+635	s210R03	4	2734			S	de	de	S	2148-2150	de	S	2148-2150	
+636	s210R03	5	281			S	Londres	londres	S	2150-2157	londres	S	2150-2157	
+637	s210R03	6	3020			S	et	et	S	2157-2159	et	S	2157-2159	
+638	s210R03	7	1041			S	qu'il	quil	S	2159-2163	quil	S	2159-2163	
+639	s210R03	8	3138			S	étoit	etoit	S	2163-2168	etoit	S	2163-2168	
+640	s210R03	9	2231			S	bien	bien	S	2168-2172	bien	S	2168-2172	
+641	s210R03	10	787			S	plutôt	plutot	S	2172-2178	plutot	S	2172-2178	
+642	s210R03	11	1806			S	a	a	S	2178-2179	a	S	2178-2179	
+643	s210R03	12	844			S	présum-	presum	S	2179-2185	presum	S	2179-2185	
+644	s210R03	13	3017			S	-er	er	S	2185-2187	er	S	2185-2187	
+-	s210R03	14	3378			punct(A8)			-			-		
+645	s210R03	15	1018			S	qu'	qu	S	2187-2189	qu	S	2187-2189	
+646	s210R03	16	2068			P	alors	alors	S	2189-2194	alors	S	2189-2194	
+647	s210R03	17	407			S	même	meme	S	2194-2198	meme	S	2194-2198	
+648	s210R03	18	1560			S	une	une	S	2198-2201	une	S	2198-2201	
+649	s210R03	19	1143			P	répan-	repan	E			E		
+650	s210R03	20	1235			S	-se	se	S	2206-2208	se	S	2206-2208	
+651	s210R04	1	833			T	Prince	prince	N			E		
+652	s210R04	2	2137			P	aur-	aur	S	2220-2223	aur	S	2220-2223	
+653	s210R04	3	630			S	-oit	oit	S	2223-2226	oit	S	2223-2226	
+654	s210R04	4	267			S	lieu	lieu	S	2226-2230	lieu	S	2226-2230	
+655	s210R04	5	787			S	plutôt	plutot	S	2230-2236	plutot	S	2230-2236	
+-	s210R04	6	3378			punct(A8)			-			-		
+656	s210R04	7	1018			S	qu'	qu	S	2236-2238	qu	S	2236-2238	
+657	s210R04	8	1560			S	une	une	S	2238-2241	une	S	2238-2241	
+658	s210R04	9	2761			S	déclar-	declar	S	2241-2247	declar	S	2241-2247	
+659	s210R04	10	2126			S	-ation	ation	S	2247-2252	ation	S	2247-2252	
+660	s210R04	11	807			P	positive-	positive	S	2252-2260	positive	S	2252-2260	
+661	s210R04	12	1577			S	-ve	ve	E			E		
+-	s210R04	13	3381			punct(A8)			-			-		
+-	s210R04	14	3371			punct(A8)			-			-		
+662	s210R04	15	456			S	Mr	mr	S	2260-2262	mr	S	2260-2262	
+663	s210R04	16	2205			S	Bi-	bi	S	2262-2264	bi	S	2262-2264	
+664	s210R04	17	1230			S	-s	s	S	2264-2265	s	S	2264-2265	
+665	s210R04	18	2388b			P	cho	cho	S	2265-2268	cho	S	2265-2268	
+666	s210R04	19	3183			S	-f	f	S	2269-2270	f	S	2269-2270	
+667	s210R05	1	1732			P	-w-	w	S	2271-2272	w	S	2271-2272	
+668	s210R05	2	3017			S	-er	er	S	2272-2274	er	S	2272-2274	
+669	s210R05	3	2801			S	der-	der	S	2274-2277	der	S	2274-2277	
+670	s210R05	4	2176			S	avoit	avoit	S	2277-2282	avoit	S	2277-2282	
+671	s210R05	5	848			P	préven-	preven	S	2282-2288	preven	S	2282-2288	
+672	s210R05	6	1551			S	-u-	u	S	2288-2289	u	S	2288-2289	
+673	s210R05	7	714			S	par	par	S	2289-2292	par	S	2289-2292	
+674	s210R05	8	257			S	lettre	lettre	S	2292-2298	lettre	S	2292-2298	
+675	s210R05	9	256			S	les	les	S	2298-2301	les	S	2298-2301	
+676	s210R05	10	2778a			P	dem-	dem	S	2301-2304	dem	S	2301-2304	
+677	s210R05	11	628			P	ois	ois	S	2304-2307	ois	S	2304-2307	
+678	s210R05	12	217			S	-l-	l	S	2308-2309	l	S	2308-2309	
+679	s210R05	13	256			S	les	les	S	2309-2312	les	S	2309-2312	
+680	s210R05	14	1303			S	ses	ses	S	2312-2315	ses	S	2312-2315	
+681	s210R05	15	3245			T	fille	fille	N			S	2315-2320	
+682	s210R05	16	3020			S	et	et	S	2321-2323	et	S	2321-2323	
+683	s210R05	17	1337			S	son	son	S	2323-2326	son	S	2323-2326	
+684	s210R05	18	2408a			missing			N			N		
+685	s210R06	1	1377			T	subsides	subsides	N			E		
+686	s210R06	2	456			S	Mr	mr	S	2334-2336	mr	S	2334-2336	
+687	s210R06	3	2734			S	de	de	S	2336-2338	de	S	2336-2338	
+688	s210R06	4	368a			P	-man	man	S	2338-2341	man	S	2338-2341	
+689	s210R06	5	1373c			T	ste	ste	N			S	2341-2344	
+690	s210R06	6	116			S	in-	in	S	2344-2346	in	S	2344-2346	
+691	s210R06	7	1021			S	que	que	S	2346-2349	que	S	2346-2349	
+692	s210R06	8	1337			S	son	son	S	2349-2352	son	S	2349-2352	
+693	s210R06	9	1173a			P	retour	retour	S	2352-2358	retour	S	2352-2358	
+694	s210R06	10	2137			P	aur-	aur	S	2358-2361	aur	S	2358-2361	
+695	s210R06	11	630			S	-oit	oit	S	2361-2364	oit	S	2361-2364	
+696	s210R06	12	1104			missing			N			N		
+697	s210R06	13	411			S	-ment	ment	E			E		
+698	s210R06	14	267			S	lieu	lieu	S	2364-2368	lieu	S	2364-2368	
+699	s210R06	15	387			N			N			N		
+700	s210R06	16	3020			S	et	et	S	2376-2378	et	S	2376-2378	
+701	s210R06	17	1018			S	qu'	qu	S	2387-2389	qu	S	2387-2389	
+702	s210R06	18	3014			S	en	en	S	2389-2391	en	S	2389-2391	
+703	s210R06	19	2457			S	conséquent	consequent	E			E		
+704	s210R06	20	2266			S	ce	ce	S	2391-2393	ce	S	2391-2393	
+705	s210R07	1	587		?	missing			N			N		
+706	s210R07	2	2826			S	devoit	devoit	S	2395-2401	devoit	S	2395-2401	
+707	s210R07	3	3218			S	faire	faire	S	2401-2406	faire	S	2401-2406	
+708	s210R07	4	2803			S	des	des	S	2406-2409	des	S	2406-2409	
+709	s210R07	5	2016			missing			N			N		
+710	s210R07	6	410			P	-mens	mens	S	2416-2420	mens	S	2416-2420	
+711	s210R07	7	2383			P	chez	chez	S	2420-2424	chez	S	2420-2424	
+712	s210R07	8	301			S	lui	lui	S	2424-2427	lui	S	2424-2427	
+-	s210R07	9	3377			punct(A8)			-			-		
+713	s210R07	10	1506			S	tout	tout	S	2427-2431	tout	S	2427-2431	
+714	s210R07	11	2320			P	ceci	ceci	S	2431-2435	ceci	S	2431-2435	
+715	s210R07	12	1232			S	s'	s	S	2435-2436	s	S	2435-2436	
+716	s210R07	13	3128			S	est	est	S	2436-2439	est	S	2436-2439	
+717	s210R07	14	1614			P	vérifi-	verifi	S	2439-2445	verifi	S	2439-2445	
+-	s210R07	15	3378			punct(A8)			-			-		
+718	s210R07	16	65			S	il_est	ilest	S	2446-2451	ilest	S	2446-2451	
+719	s210R07	17	2734			S	de	de	S	2451-2453	de	S	2451-2453	
+720	s210R07	18	1173a			P	retour	retour	S	2453-2459	retour	S	2453-2459	
+721	s210R07	19	2788			S	depuis	depuis	S	2459-2465	depuis	S	2459-2465	
+722	s210R08	1	242			S	le	le	S	2465-2467	le	S	2465-2467	
+723	s210R08	2	3410			T	9	9	N			S	2467-2468	
+724	s210R08	3	2731		?	missing			N			N		
+725	s210R08	4	2262			S	-c	c	S	2470-2471	c	S	2470-2471	
+-	s210R08	5	3377			punct(A8)			-			-		
+726	s210R08	6	2327			S	cependant	cependant	S	2476-2485	cependant	S	2476-2485	
+727	s210R08	7	44			S	je	je	S	2485-2487	je	S	2485-2487	
+728	s210R08	8	484			S	-né	ne	S	2487-2489	ne	S	2487-2489	
+729	s210R08	9	1637			S	voir	voir	E			E		
+730	s210R08	10	741			S	pas	pas	S	2493-2496	pas	S	2493-2496	
+731	s210R08	11	1507			P	tout_à_fait	toutafait	S	2496-2505	toutafait	S	2496-2505	
+732	s210R08	12	2406			P	claire-	claire	E			E		
+733	s210R08	13	2751			S	dans	dans	S	2510-2514	dans	S	2510-2514	
+734	s210R08	14	2266			S	ce	ce	S	2514-2516	ce	S	2514-2516	
+735	s210R08	15	1022			S	qui	qui	S	2516-2519	qui	S	2516-2519	
+736	s210R08	16	2433			P	concerne	concerne	S	2519-2527	concerne	S	2519-2527	
+737	s210R08	17	1337			S	son	son	S	2527-2530	son	S	2527-2530	
+738	s210R08	18	1810			S	Ac-	ac	S	2530-2532	ac	S	2530-2532	
+739	s210R09	1	2270			S	-çu	cu	S	2532-2534	cu	S	2532-2534	
+740	s210R09	2	3000			S	-é	e	S	2534-2535	e	S	2534-2535	
+741	s210R09	3	62			S	il	il	S	2535-2537	il	S	2535-2537	
+742	s210R09	4	2443			P	confiden-	confiden	S	2537-2545	confiden	S	2537-2545	
+743	s210R09	5	2136			S	auprès	aupres	S	2546-2552	aupres	S	2546-2552	
+744	s210R09	6	2737			S	-du	du	S	2552-2554	du	S	2552-2554	
+745	s210R09	7	1207			S	Roi	roi	S	2554-2557	roi	S	2554-2557	
+-	s210R09	8	3377			punct(A8)			-			-		
+746	s210R09	9	1036	~		P	quelqu'	quelqu	S	2557-2563	quelqu	S	2557-2563	
+747	s210R09	10	1537	~		P	un	un	S	2563-2565	un	S	2563-2565	
+748	s210R09	11	317	~		S	m'	m	S	2565-2566	m	S	2565-2566	
+749	s210R09	12	1806	~		S	a	a	S	2566-2567	a	S	2566-2567	
+750	s210R09	13	2835	~		P	difficulté	difficulte	E			E		
+751	s210R09	14	2174			S	avis	avis	S	2572-2576	avis	S	2572-2576	
+752	s210R09	15	714			S	par	par	S	2576-2579	par	S	2576-2579	
+753	s210R09	16	2203			P	Ba-	ba	E			E		
+754	s210R09	17	217			S	-l-	l	S	2582-2583	l	S	2582-2583	
+755	s210R09	18	257b			missing			N			N		
+-	s210R10	1	3378			punct(A8)			-			-		
+756	s210R10	2	1021			S	que	que	S	2585-2588	que	S	2585-2588	
+757	s210R10	3	2751			S	dans	dans	S	2588-2592	dans	S	2588-2592	
+758	s210R10	4	242			S	le	le	S	2592-2594	le	S	2592-2594	
+759	s210R10	5	881			P	publi-	publi	S	2594-2599	publi	S	2594-2599	
+760	s210R10	6	2262			S	-c	c	S	2599-2600	c	S	2599-2600	
+761	s210R10	7	436			P	mission	mission	E			E		
+762	s210R10	8	2205			S	Bi-	bi	S	2602-2604	bi	S	2602-2604	
+763	s210R10	9	1231			P	-s-	s	S	2604-2605	s	S	2604-2605	
+764	s210R10	10	2387b			missing			N			N		
+765	s210R10	11	3183			S	-f	f	S	2609-2610	f	S	2609-2610	
+766	s210R10	12	1733			P	w-	w	S	2611-2612	w	S	2611-2612	
+767	s210R10	13	3017			S	-er	er	S	2612-2614	er	S	2612-2614	
+768	s210R10	14	2801			S	der-	der	S	2614-2617	der	S	2614-2617	
+769	s210R10	15	484			S	-né	ne	S	2617-2619	ne	S	2617-2619	
+770	s210R10	16	1288			S	ser-	ser	S	2619-2622	ser	S	2619-2622	
+771	s210R10	17	1806			S	a	a	S	2622-2623	a	S	2622-2623	
+772	s210R10	18	741			S	pas	pas	S	2623-2626	pas	S	2623-2626	
+773	s210R10	19	116			S	in-	in	E			E		
+774	s210R11	1	2845			S	dis-	dis	S	2633-2636	dis	S	2633-2636	
+775	s210R11	2	3355		?	missing			N			N		
+776	s210R11	3	3000			S	-é	e	S	2641-2642	e	S	2641-2642	
+777	s210R11	4	3020			S	et	et	S	2642-2644	et	S	2642-2644	
+778	s210R11	5	1022			S	qui	qui	E			E		
+779	s210R11	6	2320		?	missing			N			N		
+780	s210R11	7	484			S	-né	ne	S	2651-2653	ne	S	2651-2653	
+781	s210R11	8	373			P	manqu-	manqu	S	2653-2658	manqu	S	2653-2658	
+782	s210R11	9	1054			P	-r-	r	S	2659-2660	r	S	2659-2660	
+783	s210R11	10	741			S	pas	pas	S	2661-2664	pas	S	2661-2664	
+784	s210R11	11	2734			S	de	de	S	2664-2666	de	S	2664-2666	
+785	s210R11	12	701			S	-pro-	pro	S	2666-2669	pro	S	2666-2669	
+786	s210R11	13	2707			missing			N			N		
+787	s210R11	14	133			P	-ire	ire	S	2671-2674	ire	S	2671-2674	
+788	s210R11	15	1537			P	un	un	S	2674-2676	un	S	2674-2676	
+789	s210R11	16	2328			P	-cer	cer	E			E		
+790	s210R11	17	411			S	-ment	ment	S	2682-2686	ment	S	2682-2686	
+791	s210R11	18	2751			S	dans	dans	S	2686-2690	dans	S	2686-2690	
+792	s210R11	19	218			S	l'	l	S	2690-2691	l	S	2690-2691	
+793	s210R12	1	3124			P	espèce	espece	E			E		
+794	s210R12	2	2770			S	de_la	dela	S	2697-2701	dela	S	2697-2701	
+795	s210R12	3	2430			P	Comtesse	comtesse	E			E		
+796	s210R12	4	2736			S	do-	do	S	2701-2703	do	S	2701-2703	
+797	s210R12	5	3014			S	en	en	S	2703-2705	en	S	2703-2705	
+798	s210R12	6	5			P	ho-	ho	S	2705-2707	ho	S	2705-2707	
+799	s210R12	7	3183			S	-f	f	S	2707-2708	f	S	2707-2708	
+800	s210R12	8	3183			S	-f	f	S	2708-2709	f	S	2708-2709	
+-	s210R12	9	3381			punct(A8)			-			-		
+-	s210R12	10	3371			punct(A8)			-			-		
+801	s210R12	11	2411			S	comme	comme	S	2709-2714	comme	S	2709-2714	
+802	s210R12	12	33			T	J'ai	jai	N			S	2714-2717	
+803	s210R12	13	1540			S	trouve	trouve	S	2717-2723	trouve	S	2717-2723	
+804	s210R12	14	1041			S	qu'il	quil	S	2723-2727	quil	S	2723-2727	
+805	s210R12	15	3138			S	étoit	etoit	S	2727-2732	etoit	S	2727-2732	
+806	s210R12	16	78			S	import-	import	S	2732-2738	import	S	2732-2738	
+807	s210R12	17	2087			S	-ant	ant	S	2738-2741	ant	S	2738-2741	
+808	s210R12	18	1360			S	sous	sous	S	2741-2745	sous	S	2741-2745	
+809	s210R13	1	256			S	les	les	S	2745-2748	les	S	2745-2748	
+810	s210R13	2	2405			S	circonstances	circonstances	S	2748-2761	circonstances	S	2748-2761	
+811	s210R13	3	2043			S	actuel-	actuel	S	2761-2767	actuel	S	2761-2767	
+812	s210R13	4	256			S	les	les	S	2767-2770	les	S	2767-2770	
+813	s210R13	5	2732			S	d'	d	S	2770-2771	d	S	2770-2771	
+814	s210R13	6	3145			S	être	etre	S	2771-2775	etre	S	2771-2775	
+815	s210R13	7	2231			S	bien	bien	S	2775-2779	bien	S	2775-2779	
+816	s210R13	8	103			missing			N			N		
+817	s210R13	9	1403			S	sur	sur	S	2786-2789	sur	S	2786-2789	
+818	s210R13	10	242			S	le	le	S	2789-2791	le	S	2789-2791	
+819	s210R13	11	2863			S	droit	droit	S	2791-2796	droit	S	2791-2796	
+820	s210R13	12	2732			S	d'	d	S	2796-2797	d	S	2796-2797	
+821	s210R13	13	3133a			missing			N			N		
+822	s210R13	14	676			P	-pe-	pe	S	2800-2802	pe	S	2800-2802	
+823	s210R13	15	2803			S	des	des	S	2802-2805	des	S	2802-2805	
+824	s210R13	16	1634			P	Ville	ville	S	2805-2810	ville	S	2805-2810	
+825	s210R13	17	2734			S	de	de	S	2811-2813	de	S	2811-2813	
+826	s210R14	1	202			missing			N			N		
+-	s210R14	2	3378			punct(A8)			-			-		
+827	s210R14	3	320			S	me-	me	S	2824-2826	me	S	2824-2826	
+828	s210R14	4	404			P	mêl-	mel	S	2826-2829	mel	S	2826-2829	
+829	s210R14	5	3020			S	et	et	S	2829-2831	et	S	2829-2831	
+830	s210R14	6	2163			S	autre	autre	S	2831-2836	autre	S	2831-2836	
+831	s210R14	7	3178			P	extreme	extreme	E			E		
+832	s210R14	8	53			S	j'ai	jai	S	2837-2840	jai	S	2837-2840	
+833	s210R14	9	617			P	obten-	obten	S	2840-2845	obten	S	2840-2845	
+834	s210R14	10	1551			S	-u-	u	S	2845-2846	u	S	2845-2846	
+835	s210R14	11	1560			S	une	une	S	2846-2849	une	S	2846-2849	
+836	s210R14	12	2845			S	dis-	dis	S	2849-2852	dis	S	2849-2852	
+837	s210R14	13	1287			P	-ser	ser	S	2852-2855	ser	S	2852-2855	
+838	s210R14	14	1437			P	-ta-	ta	S	2855-2857	ta	S	2855-2857	
+839	s210R14	15	1484			S	-tion	tion	S	2857-2861	tion	S	2857-2861	
+840	s210R14	16	1403			S	sur	sur	S	2861-2864	sur	S	2861-2864	
+841	s210R14	17	2266			S	ce	ce	S	2864-2866	ce	S	2864-2866	
+842	s210R14	18	1385			S	sujet	sujet	S	2866-2871	sujet	S	2866-2871	
+-	s210R14	19	3378			punct(A8)			-			-		
+843	s210R15	1	1022			S	qui	qui	S	2871-2874	qui	S	2871-2874	
+844	s210R15	2	1045			S	quoique	quoique	S	2874-2881	quoique	S	2874-2881	
+845	s210R15	3	3270			S	fort	fort	S	2881-2885	fort	S	2881-2885	
+846	s210R15	4	2701			S	cour	cour	S	2885-2889	cour	S	2885-2889	
+847	s210R15	5	1440			S	-te-	te	S	2889-2891	te	S	2889-2891	
+-	s210R15	6	3378			punct(A8)			-			-		
+848	s210R15	7	1134			T	ren-	ren	N			S	2891-2894	
+849	s210R15	8	3238			P	ferme	ferme	S	2894-2899	ferme	S	2894-2899	
+850	s210R15	9	2327			S	cependant	cependant	S	2899-2908	cependant	S	2899-2908	
+851	s210R15	10	2231			S	bien	bien	S	2908-2912	bien	S	2908-2912	
+852	s210R15	11	2770			S	de_la	dela	S	2912-2916	dela	S	2912-2916	
+853	s210R15	12	1333			missing			N			N		
+854	s210R15	13	3020			S	et	et	S	2924-2926	et	S	2924-2926	
+855	s210R15	14	407			S	même	meme	S	2926-2930	meme	S	2926-2930	
+856	s210R15	15	2770a			S	de_l'	del	S	2930-2933	del	S	2930-2933	
+857	s210R15	16	3000			S	-é	e	S	2933-2934	e	S	2933-2934	
+858	s210R15	17	1063			P	-ru	ru	S	2934-2936	ru	S	2934-2936	
+859	s210R15	18	2733			P	da-	da	E			E		
+860	s210R16	1	1484			S	-tion	tion	S	2938-2942	tion	S	2938-2942	
+-	s210R16	2	3377			punct(A8)			-			-		
+861	s210R16	3	361			S	mais	mais	S	2942-2946	mais	S	2942-2946	
+862	s210R16	4	2411			S	comme	comme	S	2946-2951	comme	S	2946-2951	
+863	s210R16	5	64			T	il_n'a_pas_été	ilnapasete	N			S	2951-2961	
+864	s210R16	6	811			P	possible	possible	S	2961-2969	possible	S	2961-2969	
+865	s210R16	7	2732			S	d'	d	S	2969-2970	d	S	2969-2970	
+866	s210R16	8	3014			S	en	en	S	2970-2972	en	S	2970-2972	
+867	s210R16	9	1540			S	trouve	trouve	S	2972-2978	trouve	S	2972-2978	
+868	s210R16	10	3017			S	-er	er	E			E		
+869	s210R16	11	1557			S	un	un	S	2979-2981	un	S	2979-2981	
+870	s210R16	12	3163a			T	exempl-	exempl	N			S	2981-2987	
+871	s210R16	13	1816			S	ai	ai	S	2987-2989	ai	S	2987-2989	
+872	s210R16	14	1037			S	quelque	quelque	E			E		
+873	s210R16	15	2383			P	chez	chez	S	2991-2995	chez	S	2991-2995	
+874	s210R16	16	256			S	les	les	S	2995-2998	les	S	2995-2998	
+875	s210R16	17	263a			T	Lie	lie	N			E		
+876	s210R16	18	1816			S	ai	ai	S	3002-3004	ai	S	3002-3004	
+877	s210R16	19	1158			P	-res	res	S	3004-3007	res	S	3004-3007	
+-	s210R17	1	3378			punct(A8)			-			-		
+878	s210R17	2	44			S	je	je	S	3007-3009	je	S	3007-3009	
+879	s210R17	3	482			S	n'	n	S	3009-3010	n	S	3009-3010	
+880	s210R17	4	1816			S	ai	ai	S	3010-3012	ai	S	3010-3012	
+881	s210R17	5	741			S	pas	pas	S	3012-3015	pas	S	3012-3015	
+882	s210R17	6	3221			S	fait	fait	S	3015-3019	fait	S	3015-3019	
+883	s210R17	7	2835			P	difficulté	difficulte	S	3019-3029	difficulte	S	3019-3029	
+884	s210R17	8	2732			S	d'	d	S	3029-3030	d	S	3029-3030	
+885	s210R17	9	3014			S	en	en	S	3030-3032	en	S	3030-3032	
+886	s210R17	10	3218			S	faire	faire	S	3032-3037	faire	S	3032-3037	
+887	s210R17	11	835			P	pren-	pren	S	3037-3041	pren	S	3037-3041	
+888	s210R17	12	2740			S	-dre	dre	S	3041-3044	dre	S	3041-3044	
+889	s210R17	13	2483			P	copie	copie	S	3044-3049	copie	S	3044-3049	
+890	s210R17	14	3000			S	-é	e	E			E		
+-	s210R17	15	3378			punct(A8)			-			-		
+891	s210R17	16	2856			S	dont	dont	S	3049-3053	dont	S	3049-3053	
+892	s210R17	17	41			S	j'	j	S	3053-3054	j	S	3053-3054	
+893	s210R17	18	653			P	os-	os	S	3054-3056	os	S	3054-3056	
+894	s210R17	19	423			S	-mettre	mettre	S	3057-3063	mettre	S	3057-3063	
+895	s210R18	1	2164			S	aux	aux	S	3063-3066	aux	S	3063-3066	
+896	s210R18	2	770			P	pieds	pieds	S	3066-3071	pieds	S	3066-3071	
+897	s210R18	3	2734			S	de	de	S	3071-3073	de	S	3071-3073	
+898	s210R18	4	1706			S	VMté	vmte	S	3073-3077	vmte	S	3073-3077	
+899	s210R18	5	242			S	le	le	S	3077-3079	le	S	3077-3079	
+900	s210R18	6	318			S	ma	ma	S	3079-3081	ma	S	3079-3081	
+901	s210R18	7	487			S	nu-	nu	S	3081-3083	nu	S	3081-3083	
+902	s210R18	8	1261b			missing			N			N		
+903	s210R18	9	141			P	-it	it	S	3086-3088	it	S	3086-3088	
+-	s210R18	10	3381			punct(A8)			-			-		
+904	s210R18	11	2141			N			N			N		cut
+905	s210R18	12	2370			N			N			N		cut
+906	s210R18	13	1778			P	Z-	z	E			E		cut
+907	s210R18	14	1808			P	ab-	ab	E			E		cut
+908	s210R18	15	310x			missing			N			N		cut
+909	s210R18	16	1010			T	-cki	cki	N			E		cut
+-	s210R18	17	3381			punct(A8)			-			-		

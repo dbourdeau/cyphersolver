@@ -1,0 +1,9 @@
+# Michał Józef Sapieha, 1718
+
+One archive-only cipher copy for root review. The archival wording, modern holding and known-source checks appear in candidates.json; the wider primary inventory and edition exclusions are in [the Czartoryski follow-up](../sweep_2026-12-07_500_czartoryski_royal/FOLLOWUP.md).
+
+AGAD 1/354/0/5/13857-1 was compared in scans 49–81. The viewer gave “Plik niedostępny” for scan 76. The available pages contain open family letters. Scan 54 shows the end of an open Polish/French personal letter dated 23 December 1718, scan 57 the end of an open letter dated 9 August 1719, and scans 63–81 include open 1720 correspondence. They supply comparison witnesses with no identified connection to the p. 45 cipher. The addressee and cipher extent of the target remain open. [AGAD family archive](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/28290337).
+
+The lead reviewer independently inspected both printed inventory pages and verified the encrypted copy's exact page and author. Two inventory review JPGs totaling 371,181 bytes and five parallel archive composites totaling 2,206,516 bytes were removed after inspection. The public full search card contains the 1718 title, 564-page extent, manuscript number and microfilm. [Full modern archive card](https://opac-bcz.mnk.pl/index.php?KatID=0&plnk=q__Akta+za+Augusta+II+1718&typ=repl).
+
+Root independently viewed Korzeniowski printed pp.116?117 and retrieved the modern native search card KMN18003109, confirming the 1718 volume, 564 pages, Rkps475 IV and MF141. The standalone record URL supplies only a JavaScript shell; use the full native search link in the candidate. Root also checked the current solved index for Sapieha, with no hit. The target remains an archive-access case with unknown exact end and recipient.

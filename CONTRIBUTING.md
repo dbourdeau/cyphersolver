@@ -1,16 +1,16 @@
 # Contributing
 
 This repository is a shared ledger of historical ciphers: what has been deciphered, by whom, and how. The site is
-<https://dbourdeau.github.io/cyphersolver/>; the page for contributors is
-[contribute.html](https://dbourdeau.github.io/cyphersolver/contribute.html), and everyone credited so far is on
-[contributors.html](https://dbourdeau.github.io/cyphersolver/contributors.html).
+<https://cyphersolver.com/>; the page for contributors is
+[contribute.html](https://cyphersolver.com/contribute.html), and everyone credited so far is on
+[contributors.html](https://cyphersolver.com/contributors.html).
 
 ## Six kinds of contribution
 
 | Kind | What to send | Issue form |
 |---|---|---|
 | A solution to a cipher in the ledger | target, documents covered, key, decipherment against the ciphertext, how the key was obtained, prior publication | [Solution](https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml) |
-| A fuller reading of a partial one | the write-up and the gap (from its NOTES.md `## Remaining gaps` or [contributors.html#further](https://dbourdeau.github.io/cyphersolver/contributors.html#further)), the value or reading you propose, the evidence for it | [Fuller reading](https://github.com/dbourdeau/cyphersolver/issues/new?template=further-reading.yml) |
+| A fuller reading of a partial one | the write-up and the gap (from its NOTES.md `## Remaining gaps` or [contributors.html#further](https://cyphersolver.com/contributors.html#further)), the value or reading you propose, the evidence for it | [Fuller reading](https://github.com/dbourdeau/cyphersolver/issues/new?template=further-reading.yml) |
 | A new unsolved cipher | archive, shelfmark, folio, image link, date and correspondents if known, what you know of its status | [New cipher](https://github.com/dbourdeau/cyphersolver/issues/new?template=new-cipher.yml) |
 | A new cipher with its solution | both of the above; say whether an unpublished result may be shown in full | [New cipher with solution](https://github.com/dbourdeau/cyphersolver/issues/new?template=new-cipher-solved.yml) |
 | New ciphers found and vetted by your AI | the sweep folder your agent wrote from `research/SWEEP.md` (what it searched, each ciphered item found; an empty search counts), or the vetting file it wrote from `research/VET.md` (a verdict with its evidence for each lead) | [Leads from an archive](https://github.com/dbourdeau/cyphersolver/issues/new?template=lead-sweep.yml) |
@@ -62,6 +62,30 @@ them in the target's NOTES.md under `## Transcription doubts`
 (`- <sign> (<where>) - read: <reading>; checked: image, decode[, transcription]; <evidence>`, or `- none: <why>`). A
 doubt that stays unresolved keeps its mark (`?52'`, `[4]`). Editing boxes in a tool such as CTTS gives a usable file;
 the checks are what make the transcription accurate (README Conventions).
+
+## Held-out tests and the freeze registry
+
+A held-out test means something only if its files were fixed before the measurement (`tools/holdout/README.md`). Issue
+[#1023](https://github.com/dbourdeau/cyphersolver/issues/1023) is the project's freeze registry. A comment
+carrying a manifest hash, posted and never edited before the result, shows from GitHub's own time that the files were
+fixed before the result was public; with rebase merges, which rewrite every commit, it is the one route that survives a
+merge for contributors. It cannot exclude a trial run before the freeze, and a local manifest is only a notice until its
+files land in a pull request. The rule (decision by Daniel Bourdeau, 28 Nov 2026, written here 1 Dec 2026):
+
+- **One freeze per comment, never edited.** Each result links its freeze by the comment's URL, so two freezes in one
+  comment would share one link. `check.py --online` reads edits from GitHub's edit history: a comment edited at or after
+  the result leaves the order unverified.
+- **Posted before the run**, with the committed manifest path (`targets/<t>/verification/MANIFEST_vN.sha256`) and the
+  manifest's full SHA-256. Before a target folder exists, name the path once the folder is in a pull request.
+- **Say what will be run**: the exact command, and the hashes of the script and of the input. A manifest that replaces
+  an earlier one keeps the superseded manifest and names it inside the new one.
+- **Results go in the pull request, not in the registry**: the result, the manifest and every file it names are committed
+  with the pull request that reports it, and the registry gets at most one line linking that pull request. That keeps
+  the registry easy to scan.
+- **Format.** A freeze made with `tools/holdout/freeze.py`, with its `PROTOCOL_vN.json` and the committed manifest
+  path, is checked by `python tools/holdout/check.py --online`; pass the comment's URL to the measurement with
+  `measure.py PROTOCOL_vN.json --issue-comment=<URL>`. Entries in another format (a manifest listing, `shasum`, a
+  contributor's own kit) are welcome as notices: `check.py` can verify them once they come in the `tools/holdout` format.
 
 ## Searching an archive with your AI
 
@@ -149,12 +173,44 @@ the repository ([`.github/CODEOWNERS`](.github/CODEOWNERS) and the ruleset on `m
 - **A reading merges only with its sources and a `reading_review` graded A or B**, recorded by the reviewer, not by the
   author of the reading. Anything doubtful stays open with a comment saying what is missing; either maintainer can ask
   the other for a second look before a merge.
-- **Nothing merges with a failing check.** "Check write-ups" and "Reading check" are required.
+- **Check both jobs on the current PR revision before merging.** GitHub Actions reports `gate` from Check write-ups
+  and `reading` from Reading check. Both workflows run on every pull request. A change outside the targets can pass
+  the reading job with zero affected targets. When a job is missing, resolve the conflict or authorize the fork
+  workflow as appropriate, then wait for both results.
+- The proposed main-branch ruleset change in issue #719 would require both job names from GitHub Actions. Until
+  maintainers approve and enable it, verify the two results during review.
+- In a reading review, identify who read the text, any model assistance, and the reviewer's relationship to the
+  original reading. Record an AI session acting for a maintainer as a model review. A reviewer's independence
+  requires a separate reader and an account of what material that reader saw.
 - Promotion of a lead to the catalogue stays a separate step after review, never part of a contributor's pull request.
 
 The site rebuild pushes with its deploy key, outside these rules; it changes generated files only. The owner's
 maintainer sessions also push to `main` directly for now, so the owner's own changes to results are bound by this
 section as a convention rather than by the ruleset.
+
+## Historical research and publication
+
+[For historians](https://cyphersolver.com/historians.html) lists open questions and an email route.
+Send a document reference, the question or correction, supporting sources with page or folio numbers
+where possible, and your preferred credit. Independent scholars, students, archivists and groups are welcome.
+Contact us privately before sharing unpublished material. Keep restricted images out of public issues.
+
+A maintainer and the researcher agree on the scope, attribution, author order, venue, timeline and any
+embargo on new work before drafting. Public evidence stays available. Compare earlier editions, cite the
+archive and the decipherment, distinguish AI assistance from human checks and interpretation, and verify
+reproduction permissions. Authors review the text and credits before submission. Independent publication
+with appropriate citations is welcome.
+
+Record substantive interpretation used on the site as an outcome credit with role
+`historical research`, an agreed public name in `contributors.json`, a note and any public source.
+Use `identification` for identifying a person or date and `pointer` for a source lead.
+Credit does not by itself establish authorship or change the reading grade.
+
+Maintain the invitations in `historian_projects.json`. Use a write-up slug with a full text, an existing
+manuscript illustration, an archive URL and separate reading and research statuses. Update the status by
+agreement as a study progresses. Add published work to `publications` with `title`, `authors`, `venue`,
+`year` (text), `url` (prefer an HTTPS DOI link), `abstract` and `projects` (a list of featured slugs).
+Run `python docs/_build_site.py` to refresh links and the publication list.
 
 ## How credit is recorded
 
@@ -162,7 +218,11 @@ Each target's `profile.json` carries `outcome.credits`: who contributed and in w
 cipher with solution, verification, key or decipherment used, prior solution, key corrected, transcription,
 identification, pointer). The ids are in [contributors.json](contributors.json). `outcome.provenance` says whose result
 it is: `project`, `contributed` or `mixed`. The write-up's credits line, the contributors page and the front page's
-top contributors are all built from these fields. `docs/_check_profile.py` checks them.
+top contributors are all built from these fields. `docs/_check_profile.py` checks them. When a folder comes from
+someone's lead (its documents are in the lead row, shelfmark and folios, and the lead is older than the folder), the
+person writing the folder adds the finder's `new cipher` credit, and the maintainers check it at the merge; there is
+no such credit when those documents were already in DECODE, the catalogue, a lead or a target, or deciphered in print
+or on Cryptiana, before the lead (issue #969).
 
 Results contributed from outside are marked as such and are kept out of the figures for the study of how language
 models perform against historical ciphers (`docs/_export_profiles.py` leaves out `contributed`, flags `mixed`).

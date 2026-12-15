@@ -1,6 +1,6 @@
 # BnF Arabe 1966: one line of numerals under a colophon of 732 AH (catalogue 2890)
 
-Status: in progress
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked)
 
 Worked 15 and 16 Nov 2026 in two sessions. **Not solved.** The line was transcribed (23 numerals) and seventeen
 families of system were tested; none gives a reading. What follows is the record, so the next attempt does not repeat it.

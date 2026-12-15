@@ -4,6 +4,9 @@ Deciphered with ASMi Carteggio Sforzesco cart. 1597 no. 14 (DECODE R5314), `key.
 `transcription.txt`, decoder output `decryption.txt`. Cipher in **bold**, clear text in roman around it, word
 division and modern punctuation added. [?] after a word = one sign of uncertain shape; [utinam] = code word with no
 value. u/v rendered by sense.
+[x] (added 1 Dec 2026) = letters the reading gives beside a word the key gives and the reading leaves out: the key's
+label for *stat* is *lo Duca de Milano*, so *del* + *stat* is *del lo Duca de Milano* by the key and *de[l] Duca de
+Milano* here (`python docs/_replay.py contucio1446` lists each against the key).
 
 ## f. 148r lines 22-30
 
@@ -11,10 +14,10 @@ The Signoria will send its own ambassador to Sforza, Ser Pasquale [Malipiero]; t
 Florence too will send another ambassador; they are to meet with the Count. Then:
 
 > ... li quali si abbiano a trovare insieme con la S. V. Et con la prefata V. S. pratticare e intendere quello che sia
-> da fare **tanto per la desfatione del Duca de Milano quanto de la vostra perdeta, et del vostro danno, et de lo
+> da fare **tanto per la desfatione de[l] Duca de Milano quanto de la vostra perdeta, et del vostro danno, et de lo
 > restoro d'essi.** Et precipue mi pare che vorieno **se facesse la pace con [utinam], la quale fatta che fosse,**
 > pocho stimeria el male che potesse fare **lo Re de Ragona[?].** Et vorriano poi che la S. V. **personalmente se
-> trovasse a la disfatione del Duca de Milano.** Et sequira altro non so, voglo havere advisato la S. V. di quello che
+> trovasse a la disfatione de[l] Duca de Milano.** Et sequira altro non so, voglo havere advisato la S. V. di quello che
 > sento.
 
 English:

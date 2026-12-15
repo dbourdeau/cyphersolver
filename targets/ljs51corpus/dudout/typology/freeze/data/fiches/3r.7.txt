@@ -1,0 +1,21 @@
+# UNITÉ 3r.7
+
+## Record chains_all.json : 3r.7
+- style: "invented glyphs (angular hooks, k-like, loops, numeral-like), dotted-alif dividers; same hand as 2v block; no red"
+- red_gloss: false
+- technique_note: "3r l.6: 'وكتبت نحوها بيتين اعرض[?] دمشق على هذه الصورة' (I wrote the like of it, two verses, ... Damascus, in this form). 3r l.11-12: 'وحذفت ياء المتكلم من البيت الاول كي لا يستبدل بها فحل ذلك سريعا' (I dropped the speaker's ya from the first verse so that it not be substituted [for it]; he solved that quickly). 3v l.1-4: 'واستشهاده بهذا البيت وقع في الخاطر وتعريض بانه حلها وفهمها ... فحلها دليل على حل البيتين ثم كتبتهما بخطه الشريف لئلا ... وارسلتهما ومما' (his quoting this verse hints he solved and understood them ... solving it is proof of solving the two verses). 3v l.9-11: 'وتعجبت من سرعة حلهما مع اعتمادنا فيهما من قلة الالفات وغرابة الالفاظ والجناس وحذف الياء' (I marvelled at how fast they were solved though we relied on few alifs, rare words, paronomasia and the dropped ya)"
+- notes: "The two-line text on 3r l.13-14 ('وكتبت ... بلادها بسطت على ...') is compiler's prose, not read in full."
+- fit_check: "fits: 80 signs vs 81 letters (-1); dividers+1 = about 17 groups vs 19 words. The compiler's remark that the speaker's ya was dropped in the first verse is consistent with the lack of ya in the first hemistich. Identification rests on the position after 'ومما' and the matching length; the reading itself is uncertain."
+- answered: "yes"
+- plaintext.text: "سرت نسمة من جلق منذ لتذ سحيرا انها جت لوعتي وبلابل / تذكرنا عهد الحمام بدوحها وتغريد شحرور وسجع بلابل"
+
+## Ligne keys_eye/REPORT.md
+| 3r.7 | 80 | 81 | 80 | 23 | 7 | 98.6% / 100.0% (73 occ.) | n/a | consistent: one alif dropped; S10 = د and once ذ; لية for لتذ, تذكر تعديد for تذكرنا عهد |
+
+## keys_eye/3r.7.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 80
+- letters: 81
+- measures: {"signs_total": 80, "letters_total": 81, "aligned_pairs": 80, "surplus_signs": 0, "dropped_letters": 1, "shapes": 23, "singleton_shapes": 7, "singletons": ["S9", "S14", "S19", "S20", "S21", "S22", "S23"], "repeated_occurrences": 73, "consistency_letter": 0.986, "consistency_skeleton": 1.0, "shapes_with_two_or_more_letters": {"S10": {"ذ": 1, "د": 4}}, "letters_with_two_or_more_shapes": {"ن": ["S4", "S14"], "ذ": ["S10", "S19"], "ا": ["S13", "S18"], "ب": ["S17", "S23"]}, "dividers": 15, "groups": 16, "words": 19}
+- verdict: "key consistent once two record words are corrected from the cipher and the page: 80 signs for 81 letters (one alif dropped), one letter per shape except S10, which is د four times and the ذ of منذ once (skeleton-level agreement; the ذ of تذكر has its own comb S19); homophones ن (S4, S14), ا (S13, S18), ب (S17, S23)"
+- notes: "Rows 3r l.7-11 on image 0084_0010; l.11 holds 9 cipher signs before the naskh 'وحذف ياء'. Signs per row 18,19,17,17,9 = 80 (record 17,19,15,19,10 = 80); dividers 5,3,3,3,1 = 15 (record 16). Row 7 ends with ه and a divider at x 650-700 left of the segmenter box (missed by it). No divider between منذ and لية, between انها and جت, or at the row 9/10 turn between الحمام and بدوحها; these groups are keyed with overrides. Record errors: (1) 'لتذ' is ل ي ه in the cipher (S8 S11 S6: S11 is ي in سحيرا, لوعتي, وتغريد; S6 is ه/ة in نسمة, بدوحها, انها); the page 3v l.5 has two dots under the tooth, so the word is لية (or ليه), not لتذ. (2) 'تذكرنا عهد' is تذكر | تعديد in the cipher (4 + 5 signs, divider after تذكر; S3 ت, S16 ع, S10 د, S11 ي, S10 د), and the page 3v l.7 reads تذكر تعديد (tooth, ع, د, tooth with two dots below, د): 'the cooing of the doves in its trees, the warbling of a blackbird and the song of nightingales remind [us]'. (3) انها has 3 signs (S14 S6 S13): read as ن ه ا with the initial alif not enciphered; S14 occurs once, so ا with ن dropped is equally possible. ن is otherwise the closed ٩ (S4) and و the open Ч (S15), separated at 3x. The compiler's remark that the speaker's ya was dropped in the first verse is not visible here: لوعتي has its ي (S11). S12 in بدوحها looks like two strokes because a paper hole takes its bottom."

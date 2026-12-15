@@ -1,0 +1,18 @@
+{
+  "name": "sapieha1733 (cat. 4834) H1 - Pre-unmasking blind holdout on p. 198 (scan 104) with p. 197-only key_p197_v1",
+  "frozen_utc": "2026-12-10T07:32:03Z",
+  "training_page": "p. 197 (AGAD scan 103)",
+  "holdout_page": "p. 198 (AGAD scan 104, NOT downloaded or viewed at freeze time)",
+  "metric": "lex",
+  "min_word": 4,
+  "min_groups": 2,
+  "threshold": 0.55,
+  "margin": 0.25,
+  "controls": 9999,
+  "seed": 4834,
+  "calibration": {
+    "synthetic_oracle": 0.6329,
+    "synthetic_ctrl_mean": 0.04,
+    "synthetic_ctrl_best_500": 0.1993
+  }
+}

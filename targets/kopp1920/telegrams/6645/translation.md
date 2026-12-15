@@ -1,0 +1,5 @@
+[Continuation] of number [six] [seven] two from [Lapinsky]. [Now], according to information from the [Polish] embassy in [Berlin], Urbanowicz, the [head] of the department of [public] security and [press], [submitted] through Skulski, [for] the consideration of the [government], a [memorandum] [in] [which] [he argues] that the [fears] [connected] with the [stay] of the [future] Russian ambassador in [Warsaw] are [unfounded]. Stop.
+
+Urbanowicz [argues] [that], on the contrary, the [presence] of the [Russian] ambassador in [Warsaw] will make it easier for the [police] to [establish] [contact] between [local] communists and the Russian [authorities], especially [if] the police succeed in introducing [their] trusted persons into the [ranks] of the staff of the future [embassy]. Stop.
+
+The resignation of the [railway] minister [Bartel], contrary to [reports] in the [press], is devoid of [any] [political] [character]; [it] is explained [exclusively] by the [policy] of [reducing] [expenditure] of the new [minister] of finance. Stop. [Lapinsky].

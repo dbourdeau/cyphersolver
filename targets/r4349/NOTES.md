@@ -124,6 +124,18 @@ runners-up. The reading itself, written out as `colophon_reading.md` (one senten
 explicit holes** (plain 0.0: the Latin word list lacks *sequencionarius*, *strengenensi*, *insulensi*, *conuentu*). It
 matches the 1992 Uppsala catalogue word for word. Kept read.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py r4349` apply `decode.py`'s rule to `ciphertext.txt` (one unit per cipher
+letter: b f k p x = a e i o u, consonants as written; the rubricated initial A is clear and only anchors) and compare it
+with `colophon_reading.md`, word for word (the cipher keeps word division). Cipher b, f and p are two-valued under the
+rule itself (b = a or b, f = e or f, p = o or p), so the vowel is the value and the consonant is declared polyphony.
+
+12 of the 17 words are the rule's first output; the other 5 (*liber*, *presens*, *sequencionarius*, *scriptus*, *pro*)
+differ only by a declared consonant value, so 17 of 17 words (124 of 124 letters) reproduce with polyphony. No
+unmarked difference; no bracket added. The check is weak by nature: there is no key table, and 5 of 17 words rest on
+the b/f/p choice that `decode.py` makes by context. The six signs of the slip are not replayed (unread, no key).
+
 ## Remaining gaps
 - the six signs closing the f. 1r slip (ÿ ɑ M ÿ u ꝺ) - blocker: too-short; six signs, no key, no sibling in the same hand, no crib beyond "a signature stands here"
 

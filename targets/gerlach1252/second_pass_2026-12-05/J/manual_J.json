@@ -1,0 +1,111 @@
+{
+ "manual": {
+  "90|19|[?]": "gewis",
+  "90|20|[?]⁹": "zum",
+  "91|7|unuoll[?]omen": "unuolkomen",
+  "96|17|⟨hundrt⟩": "hundert",
+  "97|3|[?]": "der",
+  "99|19|belanget": "belanget"
+ },
+ "read_left": [],
+ "plain_sub": {
+  "91|9|bestendigcg": "bestendigck",
+  "91|15|fila": "fixa",
+  "91|24|fertigcg": "fertigck",
+  "95|11|zuuorhute": "zuuorhuten",
+  "97|8|ungeschmeidigcg": "ungeschmeidigck",
+  "98|22|wercg": "werck"
+ },
+ "hole_show": {
+  "90|20|[?]⁸": "elixir",
+  "91|28|[?]": "corpora",
+  "95|2|wer[?]cl": "werck",
+  "96|17|i[?]r": "iar",
+  "98|3|anp[?]s": "anbos",
+  "93|7|ung": "[?]",
+  "96|20|mie": "[?]",
+  "96|10|lr": "[?]"
+ },
+ "strict_holes": {
+  "91|11|gewich": [
+   "gewicht",
+   "the hand leaves out a letter (decoded *gewich*, signs confirmed); strict rule"
+  ],
+  "91|28|einzugehe": [
+   "einzugehen",
+   "the hand leaves out a letter (decoded *einzugehe*); strict rule"
+  ],
+  "94|18|cra": [
+   "cera",
+   "the hand leaves out a letter (decoded *c=ra*); strict rule"
+  ],
+  "94|19|penetran": [
+   "penetrans",
+   "the hand leaves out a letter (decoded *penetran*); strict rule"
+  ],
+  "95|2|uollentem": [
+   "uollendetem",
+   "the hand leaves out letters (decoded *uollentem*); strict rule"
+  ],
+  "97|15|⟨unulkomenen⟩": [
+   "unuolkomenen",
+   "second pass decodes *unulkomenen* (k settled on the image), but the hand leaves out the o of uol; strict rule"
+  ],
+  "98|4|sclagen": [
+   "schlagen",
+   "the hand leaves out a letter (decoded *sclagen*, signs confirmed); strict rule"
+  ],
+  "98|19|leisigste": [
+   "fleisigste",
+   "the hand leaves out a letter (decoded *leisigste*); strict rule"
+  ],
+  "98|25|dmit": [
+   "domit",
+   "the hand leaves out a letter (decoded *dmit*, HASH confirmed on the image); strict rule"
+  ],
+  "99|11|ingres": [
+   "ingressus",
+   "the word ends short (decoded *ingres*); letters supplied; strict rule"
+  ]
+ },
+ "undecided": {
+  "92|17|procedunt": "CC? (circle filled with ink)",
+  "93|12|nitorem": "H? (H or #, faded at the frame)",
+  "93|14|derhalben": "THE? (oval filled with ink)",
+  "96|24|wenigcg": "ARW? (flat 7 or rising k hook)",
+  "97|28|stund": "SIG? (SIG or ARW)",
+  "99|2|philosophica": "SIX? (6 crossed by a tail, or theta)"
+ },
+ "undec_in_holes": {
+  "90|20|[?]⁸": "THE? (faded, blotched circle; i wanted)",
+  "91|13|derhalben": "CC? (circle filled with ink)",
+  "91|28|[?]": "SEVEN? (7 or SEVENX)",
+  "92|4|uil": "ARW? (arm hidden by the frame)",
+  "92|15|domit": "H? (H or #, faded)",
+  "92|15|procediren": "THE? (blotted at the frame)",
+  "92|21|kanst": "OL? (faded; l or k)",
+  "92|22|feur": "LAM? (LAM or FL)",
+  "92|27|cinabrium": "H? (on the lower frame line)",
+  "93|5|ampliorem": "THREE? (3 or open 8)",
+  "94|11|all": "ARW? (arm turns into the frame)",
+  "94|14|occultiren": "PLUS? (cross or open 4)",
+  "95|11|ungluck": "OL? (l or k)",
+  "96|3|alhir": "EUR? (two shapes written over each other at the frame)",
+  "96|10|lr": "OL? (SIG+7, OAR or OL)",
+  "96|13|wedr": "ARW? (g or de)",
+  "96|21|schwimmen": "THE? (pale, perhaps rubbed out)",
+  "97|13|werdn": "ARW? (g or de)",
+  "97|28|hot": "4U? (cross under a blot)",
+  "98|2|greifen": "H? (blotted; H or 8)",
+  "98|9|wieuill": "H? (H or angular 8)",
+  "98|17|souil": "H? (across the frame; OL or H)"
+ },
+ "pass2_dec": {},
+ "hole_text": {
+  "90|20|[?]⁸": "first pass decoded *elilbr*, second pass *elixbr* (4X settled on the image); sign undecided on the image: THE? (faded, blotched circle; i wanted)",
+  "95|2|wer[?]cl": "first pass decoded *wergcl*, second pass *wergck* (k settled on the image); the hand writes werg=ck, the g is extra",
+  "96|10|lr": "first pass decoded *lr*, unchanged in the second pass; sign undecided on the image: OL? (SIG+7, OAR or OL); no sense",
+  "93|7|ung": "first pass decoded *ung*, unchanged in the second pass; ARW confirmed on the image, the hand writes ung; no sense found",
+  "96|20|mie": "first pass decoded *mie*, unchanged in the second pass; HASH and 7 confirmed on the image; no sense found (nie or nur?)"
+ }
+}

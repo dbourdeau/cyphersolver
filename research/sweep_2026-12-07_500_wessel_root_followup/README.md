@@ -1,0 +1,5 @@
+# Additional Teki Wessla packet: root sweep
+
+Root inspected all 19 scans of Michał Dzierżanowski's correspondence with Teodor Wessel, Łódź State Archives, Bartoszewicz family archive, 39/592/0/1.4/126, official unit 6537271. The scans comprise one digitization target and 18 manuscript images. All material pages were inspected in four numbered composites. The opening letter is in French; the subsequent correspondence is ordinary Polish prose with signatures, dates, annotations, crossed-out text and numerals in their usual contexts. No sustained numeric, geometric or rearranged-syllable cipher passage was identified. No promotion. [Official unit and gallery](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6537271).
+
+`unit126_scan_links.json` preserves the official gallery's numbered image URLs, extracted from its rendered page. After review all 19 downloaded previews and four derived contact sheets were deleted. No original transcription or claim of comprehensive reading of the ordinary prose is made.

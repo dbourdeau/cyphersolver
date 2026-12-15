@@ -1,0 +1,9 @@
+# Second-pass layer of 4 Dec 2026 over the frozen TRANSCRIPTION.tsv and the 1 Dec 2026 layer (transcription_corrections_2026-12-01.tsv); neither is edited.
+# Declared second pass, not blind (SECOND_PASS_OBS.md). group and sign are 1-based on the line of TRANSCRIPTION.tsv with | as group separator.
+# op: replace = the sign at (group, sign) becomes 'new'; delete = the sign is removed; mark_to_sign = the brace mark at the end of the group is read as the sign 'new' (written above the line).
+line	group	sign	op	frame_tx	new	decoded_before	decoded_after
+5	5	3	delete	S16?	-	хъъ	хъ
+8	7	end	mark_to_sign	{sup. flourish}	S17	писа	писал
+15	5	8	replace	S16	S18	разведыъа	разведыва
+15	5	end	mark_to_sign	{sup. y}	S08	разведыва	разведыват
+16	5	10	replace	[...]	S08	происходи[...]ъ	происходитъ

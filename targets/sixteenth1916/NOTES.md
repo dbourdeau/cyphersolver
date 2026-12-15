@@ -32,6 +32,43 @@ four-digit standard telegraph code (電報新編), with no additive.
 with status and emendations), `reading.md` (Chinese text, doubtful codes in {braces}), `translation.md` (English).
 Doubtful letters were re-read on the scans by Brice Dudout in blind panels before publication.
 
+## Proposed re-reads (issue #2186, Jason Yao, 14 Dec 2026)
+
+Jason Yao (`yao`, GitHub y22t19053) listed rows of this target in issue #2186 (14 Dec 2026), re-read on the JACAR scans, with the old and new letters of each; the list for this target is `proposed_rereads_issue2186.tsv`. 19 rows: 10 letter changes are applied and kept `douteux` (0592 #15; 0603 #10; 0616 #17, #22, #28, #30, #31; 0629b #14, #24, #25); 9 rows change only the status. If a second reader confirms them all the count would be 164 of 168 (97.6%) and every telegram of the target would stand at 95% or more (0592 and 0603 included, 0616 at 44/45, 0629b at 36/37), so the target would then read. Four of its six telegrams were under the floor before (reviewer count). The issue also names Wang Tong (王統, alias 津田良夫) behind the signature 統, with sources; those are not recorded here (the citations were not opened). The sure count does not move (145 of 168). Nothing counts as sure here: a second reader has to check the scans, and the issue gives a JACAR coordinate for each row, not a crop for each.
+
 ## Remaining gaps
+- Issue #2186: nineteen proposed upgrades (10 letter changes applied as douteux, 9 status-only) held until a second reader has checked the scans; if confirmed, the target passes (164 of 168) - blocker: workable
 
 - Codes marked doubtful (status "douteux") or unread ([?]) in `decryption.txt` / `reading.md`.
+
+## Read share with sure codes only (18 Nov 2026)
+
+Rule applied as written in PR #728 (owner's decision of 16 Nov 2026, README Conventions "The read share counts cipher words only"): sure only; a probable, inferred or unread unit is a hole. A Chinese telegram is wholly in cipher, and its unit here is the code: one four-figure code is one character, so
+the share is counted in codes, not words (a word is one or two characters; no word count is made). Counted from the
+status column of `decryption.txt`: `ok` and `confirmé:…` are sure; `douteux` (doubtful, the `{x}` of `reading.md`) and
+`illisible` are holes.
+
+| telegram | codes | sure | share | holes | state |
+|---|---|---|---|---|---|
+| 0590 | 25 | 24 | 0.960 | 1 douteux | read |
+| 0592 | 29 | 27 | 0.931 | 2 douteux | read (floor) |
+| 0603 | 25 | 24 | 0.960 | 1 douteux | read |
+| 0616 | 45 | 32 | 0.711 | 13 douteux | read in part |
+| 0629a | 7 | 7 | 1.000 | — | read |
+| 0629b | 37 | 31 | 0.838 | 6 douteux | read in part |
+
+**145 of 168 codes sure (86.3%)**; 3 of 6 telegrams under the bar, so the target goes **read -> read
+in part**. Before, the doubtful codes were counted as read. Many telegrams are short: one doubtful code puts a
+telegram of under 20 codes below 95%. The codes marked `douteux` are counted as they stand; none was re-read on the
+scans for this count. Counted by a script on
+`decryption.txt`; `v10_relabel.py` does not measure Chinese readings.
+
+## Floor for short texts (19 Nov 2026)
+
+README rule of 19 Nov 2026 (owner's decision): a document of fewer than 40 cipher words is read when its holes are at most 5% of its cipher words or at most 2 words, whichever allows more; never for 40 words or more; for Chinese telegraphic codes one code is one word. Applied to the counts of 18 Nov above, nothing recounted, for the documents under 95%:
+
+- 0592: 29 codes, 2 holes -> **read** (floor used)
+- 0616: 45 codes, 13 holes -> stays read in part (40 or more)
+- 0629b: 37 codes, 6 holes -> stays read in part (more than 2 holes)
+
+The class stays **read in part**.

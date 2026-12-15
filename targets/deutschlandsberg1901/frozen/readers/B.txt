@@ -1,0 +1,47 @@
+R1: BR.1 TLBR.0 VD.1 VD.1 LB.0 / VD.0 LBR.0 X(upright with a bottom stroke to the left and a top stroke to the right, one dot in each angle) TL.1 LB.0 TLBR.0 BR.1 LB.0 / TR.0 TLBR.0 TL.1 / TR.1 TLBR.0 LBR.0 TBR.1 VD.1 / VL.0 LB.0 TR.1 {TR.1|TLR.0} LBR.1 VR.0 / TR.0 TLBR.0 {LBR.0|LBR.1} TBR.1 / LB.0 TLBR.0 TR.1 BR.1 TLBR.0 VD.0 LBR.0 TBR.1 LB.0 TR.1
+R2: {LB.1|TLB.1} {TLBR.0|TLB.0} LB.0 BR.1 / TBR.1 BR.0 VD.0 VD.1 / TLBR.0 {LBR.0|TLBR.0} TBR.1 / TLB.0 TLR.0 TR.0 TR.0 LB.0 / BR.1 BR.0 {TLB.1|TLBR.0} LBR.1 / VL.0 TLBR.0 LB.0 LBR.1 LB.0 TL.1 / TR.1 BR.0 {LBR.1|LBR.0} TBR.1 / VL.0 TLBR.0 LB.0 TR.1 / VL.0 LB.0 {TR.1|TR.0} TR.1 / LBR.1 VR.0 / {TR.0|TR.1} TLBR.0 TL.1
+R3: VD.0 LBR.0 TBR.2 TL.1 LB.0 TLBR.0 BR.1 VD.0 VD.1 / X(V shape, point down, with a short bar or blob on top of each arm) BR.1 TLBR.0 {VD.0|VD.1} {VD.1|VD.0} LB.0 TR.1 VR.0 TL.1 / TLB.0 BR.0 TL.1 VD.1 LB.0 {TR.1|TR.2} / TLR.0 TR.1 LB.0 / {TBR.1|TBR.0} LB.0 TBR.1 LB.0 TLBR.0 TR.0 / VD.0 LBR.0 TBR.1 TL.1 TLBR.0 LB.1 VD.1 / X(heavy crossed strokes, like a capital X or K) BR.1 TLBR.0 VD.1 VD.1 LB.0
+R4: TR.0 TLBR.0 VD.1 / TBR.1 LB.0 TL.1 {VU.1|X(like a capital A)} TBR.1 BR.0 LB.1 {VD.0|VD.1} LB.0 TR.1 / X(heavy inverted triangle, nearly filled in) TLB.0 VR.0 VD.1 VD.1 / LBR.1 LB.0 TLBR.0 TR.1 LB.0 / {TR.0|TR.1} BR.0 {TLBR.1|TLB.1} LBR.0 TLBR.0
+NOTES:
+Signs per line (each X(...) and each {a|b} counted as one sign): R1 41, R2 43, R3 46, R4 28.
+Method: read from S1 to S5 plus plain enlargements of those same files (crop and resize only, no sharpening or thresholding). Overlaps were matched on whole words and on measured positions; every seam agreed.
+Dots: a dot is given to the sign in whose angle or opening it sits. A dark knob joined to the start of a stroke is not counted as a dot (undotted signs show such knobs too, for example the first V of R3); where a knob is unusually large the dotted reading is given second in braces.
+Word gaps: split where the blank space is clearly wider than the spacing of the signs around it, not at a fixed width. Figures below are blank columns measured in the 2x pieces, so the splits can be redone with another threshold.
+
+R1 word 2, sign 3: drawn darker than its neighbours. A dot, then an upright with a bottom stroke running left (like BR.1); from the top of the same upright a lighter, speckled top stroke runs right, with a small dot under it (like TL.1). It may be two signs, BR.1 and TL.1, sharing one upright, or a correction. If it is two signs R1 has 42. A clear separate TL.1 follows it.
+R1 word 1, sign 4: faint; dot inside the V, and the tip of the right arm is dark.
+R1 word 5, sign 4: faint; the mark under the left end of the top stroke is a short upright dash, so either a dot or a short left side.
+R1 word 6, sign 3: no dot inside the U; the right side ends at the top in a dark slanted tick.
+R1 between words 4 and 5: a small faint upright mark like a comma, below the line. Not transcribed.
+R1 word 7: the space between sign 3 (TR.1) and sign 4 (BR.1) is a little wider than its neighbours (96 px against 60 to 74) but well short of the word gaps in R1 (161 to 285 px). Read as one word.
+R1 word 7 sits close to the top edge of S5; on the overview nothing is drawn above it.
+
+R2 word 1, sign 1: an L with a dot (two-lobed) in its angle; the top of the upright is under a heavy blot that leans right and could hide a short top stroke.
+R2 word 1, sign 2: a square whose top stroke is broken near the right and whose right side is light and drawn only in its lower half.
+R2 word 3, sign 2: a U with a heavy cap or blot on top of the left side, reaching about half way across. Could be a blot, a short top stroke, or a dot run into the left side (LBR.1).
+R2 word 5, sign 3: top, left and bottom strokes are clear; at the upper right there is a heavy short blob hanging from the top stroke, and the lower right is open. Either a dot in the opening or a partly drawn right side.
+R2 word 7, sign 3: nothing inside the U; a round dot sits on top of the broken right side.
+R2 word 9, sign 1: the < is heavy and blotted, with a spur. The < signs of words 6 and 8 have a thin, faint extension of the upper arm; word 6 also has a small cross tick on that arm.
+R2 word 9, sign 3: faint; the dot is faint too.
+R2 word 11, sign 1: heavy knob at the left end of the top stroke, at the level of the stroke.
+R2 word gaps are less clear cut than in R1. Blank space measured in the 2x pieces: word 1/2 143 px, 2/3 272, 3/4 116, 4/5 142, 5/6 137, 6/7 147, 7/8 125, 8/9 275, 9/10 108, 10/11 109. Spaces inside words run 29 to 94. Doubtful as word gaps: 3/4, 9/10 and 10/11 (words 9 to 11 could be one word, VL.0 LB.0 TR.1 TR.1 LBR.1 VR.0 TR.0 TLBR.0 TL.1, or split only at one of the two places). Inside word 2 the space between BR.0 and VD.0 is 94 px, the widest I left unsplit.
+
+R3 word 2, sign 1: faint. A V with point down; the left arm carries a short bar or blob running to the upper left, the right arm ends in a hook and a small spur. The top is not closed.
+R3 word 2, sign 4: heavy V with a ragged knob on top of the left arm that spreads into the notch; no separate dot.
+R3 word 2, sign 5: small heavy V with the notch filled in, and a small separate dot at the upper right, about a third the size of the usual dots. If the filled notch is a dot as well it is VD.2.
+R3 word 3, sign 4: the dot touches the tip of the left arm.
+R3 word 3, sign 6: the dot is tall and two-lobed, low at the left; possibly two dots.
+R3 word 5, sign 1: top stroke (faint), upright, heavy bottom stroke running down to the left; the dot sits outside the shape, to the right of the upright near the top, between this sign and the following LB.0 and nearer to this one. It is in the angle of neither sign.
+R3 word 7, sign 1: a heavy stroke from upper left down, crossed by a thinner stroke from the upper right, with a branch to the lower right. It stands before BR.1 TLBR.0 VD.1 VD.1 LB.0, as the X sign of word 2 does. The X signs of R3 word 2, R3 word 7 and R4 word 3 may be one and the same sign drawn or blotted differently; I described each as drawn.
+R3 word gaps: 1/2 230 px, 2/3 140, 3/4 244, 4/5 139, 5/6 132, 6/7 148; inside words up to 93.
+R3 ends at the right edge of S5; the last LB.0 is cut by the edge. About 50 px of it show, against 64 to 100 px for the other LB signs, so its bottom stroke is clipped and anything after it is outside the image.
+
+R4 word 2, sign 4: a wedge with point up; a blob sits on the inside of the left leg low down and almost reaches the right leg, so either a dot or a crossbar.
+R4 word 2, sign 7: upright with a bottom stroke that slants up to the right, big dot above it; no right side.
+R4 word 2, sign 8: heavy V, the left arm ends in a round knob; no separate dot. A small speck on the baseline just left of it was ignored, as were two pinpoint specks in the gap between words 2 and 3.
+R4 word 3, sign 1: a small unfilled hole in the middle and a spur at the upper left.
+R4 word 4, sign 5: small; an upright with a short stroke to the right near its foot.
+R4 word 5, sign 1: a nub hangs below the left end of the top stroke, joined to it. The undotted TR signs elsewhere have a plain left end.
+R4 word gaps: 1/2 204 px, 2/3 263, 3/4 147, 4/5 165. Widest spaces left unsplit: word 4 signs 4/5 100 px, word 5 signs 3/4 99 px, word 2 signs 4/5 95 px; the other spaces inside words run 25 to 85.
+R4 word 5, sign 3: smudged, with a grey halo. Left side, top stroke and bottom stroke are clear, dot in the centre; the bottom stroke curves up on the right into a faint partial right side.
+R4 ends in S4 (about a third of the way across); S5 shows only R1 to R3.

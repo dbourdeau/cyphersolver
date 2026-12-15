@@ -91,6 +91,25 @@ full Readable text by folio). The page now shows it at the top. Measured: whole 
 deciphered passages 0.758 (bare ? counted as unread). f54r-f54v build sentences with holes between the deciphered runs;
 ff55r-57r are mostly unread (his status: 2/8 pages transcribed, 1 in part; 3/8 deciphered in part). Outcome: read in part.
 
+## Proposed sign corrections from blind shape checks (issue #1122): awaiting George Lasry
+
+Brice Dudout (with Claude) checked doubtful signs of this reading on blind shape plates (29 and 30 Nov 2026, issue #1122):
+one sign per question, thumbnail options taken elsewhere in the same hand with no value shown, rule and criteria hashed
+before the thumbnails, three hidden controls per plate, all passed (the plates and hashes are with him, not in the
+repository). **Decision by Daniel Bourdeau, 1 Dec 2026:** the proposals are recorded here as a re-reading log, **awaiting
+George Lasry's yes or no**. George Lasry's own report (`lasry/report/readable.md`) is not edited, and no reading, key,
+count or class here is changed until he answers. Recorded by Claude (AI agent) for Daniel Bourdeau; the shapes were not
+looked at here. Credit, if used: "blind shape check, Brice Dudout, plate salviati1525-2911 (plate 131)".
+
+| place | in readable.md | sign seen (blind) | proposed with Lasry's key |
+|---|---|---|---|
+| f. 54r l. 6-7 | fe[?]liuole | L with inner mark = L+7 ("fi", as in "confidente"); next sign ω ("g", as in "guardia") | *figliuole* |
+| f. 54v l. 2 | il[?]cere | Z+n with dot ("vi", as in "vicere" f. 54r l. 8) | *il vicere* |
+| f. 54r l. 9 | la[?]perio[?]rità | 9 + 3 + two dots, the shape of "suo" (f. 54v l. 1); the 7+4 after "perio" stays an extra sign | *la superiorità* |
+
+Effect if accepted: three [?] become words; the class stays read in part (ff. 55r-57r are not transcribed).
+Checked here against the repository: the three places are in `lasry/report/readable.md` as quoted.
+
 ## Remaining gaps
 
 - f54r-f54v: unread groups between the deciphered runs - blocker: no-key-material; 838 elements, 704 identified in his key; no other key or plaintext known; his decipherment is the only one.

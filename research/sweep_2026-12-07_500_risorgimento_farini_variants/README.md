@@ -1,0 +1,19 @@
+# Additional Domenico Farini cipher records
+
+On 7 December 2026, checked the eight assigned `cifrata` archive hits plus the `cfrato` spelling variant discovered in the initial Farini folder review. The native tree and item descriptions were used to check the contemporary drafts and readings. These records are separate from the three proposals in the initial Farini sweep. The museum records provide metadata. Original images and manuscript annotations remain unchecked.
+
+| Unit | Date | Evidence and decision |
+|---|---|---|
+| [705188](https://www.risorgimento.it/bluejay-web/sec/13/705188) | 14 September 1879 | Hold. One written side titled a Farini → Bianchi cipher-letter draft. Same-origin, same-route undated draft 705191 and unqualified letter draft 705190 are placed in September. Compare all three. |
+| [705191](https://www.risorgimento.it/bluejay-web/sec/13/705191) | Undated, filed September 1879 | Hold. Farini → Bianchi cipher-letter draft on one side of a leaf. Same sender, recipient and Courmayeur location as 705188. The month comes from previous arrangement. |
+| [705192](https://www.risorgimento.it/bluejay-web/sec/13/705192) | 19 October 1879 | Hold. Farini → Cairoli draft in Saluggia has two written sides and an addition on the third. Compare 705195, same-route next-day draft, and 705196, dated 20 October in the opposite direction with a reading. |
+| [705195](https://www.risorgimento.it/bluejay-web/sec/13/705195) | 20 October 1879 | Hold. Farini → Cairoli one-side draft from Saluggia. Its title indicates intended cipher, but source image is needed to distinguish ciphertext from a clear preparation or revision of 705192. |
+| [705644](https://www.risorgimento.it/bluejay-web/sec/13/705644) | 18 October 1882 | Hold. Supplied title labels Farini → Baccarini cipher-letter draft. The 14 October Baccarini telegram [705643](https://www.risorgimento.it/bluejay-web/sec/13/705643) has a reading and attached Farini response dated 14 October. Compare that response and the 18 October draft. |
+| [705712](https://www.risorgimento.it/bluejay-web/sec/13/705712) | 5 November 1882 | Candidate. Exact title spells the keyword `cfrato` and identifies one Depretis → Farini telegram. The neighboring [705713](https://www.risorgimento.it/bluejay-web/sec/13/705713) is a separately dated Farini → Depretis cipher draft on 6 November. No same-day corresponding record found. |
+| [705799](https://www.risorgimento.it/bluejay-web/sec/13/705799) | 24 October 1888 | Candidate. The item describes one cipher letter from Saluggia, Farini → Chiavassa. The earlier 705798 is the anonymous incoming 23 October cipher telegram from Rome. The 25, 26 and 27 October messages, 705800–705802, are incoming Chiavassa telegrams. No same-day counterpart is described. |
+| [705846](https://www.risorgimento.it/bluejay-web/sec/13/705846) | 23 May 1889 | Hold. Farini → Chiavassa draft from Santa Marinella. The next unit [705847](https://www.risorgimento.it/bluejay-web/sec/13/705847) is a read same-day Chiavassa → Farini cipher telegram. The draft's physical cipher and the diary appendix remain unverified. |
+| [705962](https://www.risorgimento.it/bluejay-web/sec/13/705962) | Undated, filed October 1890 | Hold. The draft has no named recipient and was dated by prior arrangement. Nearby 705963 and 705964 are October Farini cipher drafts, to Chiavassa and Senator Ghiglieri. Compare these originals and Morelli's 1890 appendix before distinguishing a new message. |
+
+The proposed 1882 and 1888 units fall outside the listed diary and appendix years of Emilia Morelli's edition. Its complete documentary supplements were not available for direct inspection. Exact date, names, archive identity and cipher searches returned no matching reading or key. No archive scans were downloaded.
+
+Rootindependentlyread705712and705799andconfirmedexactspelling,dates,direction,extentandcipherwording.

@@ -1,0 +1,22 @@
+scorer A report: LOO_No111   (key key/key_v6_2_LOO_wo111_180.tsv; cipher <workdir>/zablocki_pairs/P111/align_No111.txt; clear loo_v6_2/clear_No111_forscorer.txt)
+groups: 418 scored, 37 stops/marks counted only {'3371': 2, '3378': 24, '3381': 6, '3374': 1, '3375': 1, '3377': 3}; unsure 0; wavy 0; A11 cut leaves out 9 at the end
+
+R (A5c hit rate, S+P, strict, per despatch, never pooled): 327 / 418 = 78.2%   65% line: MET
+
+stream      class line                fb  wavy  short   |   all   val  hits mchars |    prec    gcov hitrate    ccov
+full        SP    strict              no  in    with    |   418   346   327    996 |   94.5%   82.8%   78.2%   58.3%
+full        SP    strict              no  in    without |   260   188   174    728 |   92.5%   72.3%   66.9%   42.6%
+full        SP    strict              yes in    with    |   418   348   327    996 |   94.0%   83.2%   78.2%   58.3%
+full        SP    strict              yes in    without |   260   190   174    728 |   91.6%   73.1%   66.9%   42.6%
+full        SP    A9+A11 second line  no  in    with    |   406   342   323    988 |   94.4%   84.2%   79.6%   57.8%
+full        SP    A9+A11 second line  no  in    without |   251   187   173    725 |   92.5%   74.5%   68.9%   42.4%
+full        SP    A9+A11 second line  yes in    with    |   406   344   323    988 |   93.9%   84.7%   79.6%   57.8%
+full        SP    A9+A11 second line  yes in    without |   251   189   173    725 |   91.5%   75.3%   68.9%   42.4%
+full        SPT   strict              no  in    with    |   418   380   348   1100 |   91.6%   90.9%   83.2%   64.4%
+full        SPT   strict              no  in    without |   257   219   194    830 |   88.6%   85.2%   75.5%   48.6%
+full        SPT   A9+A11 second line  no  in    with    |   406   375   344   1092 |   91.7%   92.4%   84.7%   63.9%
+full        SPT   A9+A11 second line  no  in    without |   248   217   193    827 |   88.9%   87.5%   77.8%   48.4%
+
+per-status precision, headline line (S+P strict, short in): {"S": {"valued": 286, "hits": 273, "precision": 0.9545}, "P": {"valued": 60, "hits": 54, "precision": 0.9}}
+per-status precision, S+P+T strict, short in: {"S": {"valued": 286, "hits": 271, "precision": 0.9476}, "P": {"valued": 60, "hits": 54, "precision": 0.9}, "T": {"valued": 34, "hits": 23, "precision": 0.6765}}
+class I: no I values in this key, line not produced (never part of R).

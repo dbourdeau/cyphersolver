@@ -1,0 +1,43 @@
+## Z3-53
+v1 (clé figée, reproduit) : mots 1565 ; sûrs 1105 ; probables 198 ; restitués 195 ; irrésolus 67 ; S+P 0.8326
+clé v2 : 1760 valeurs (base 1513, -large 247, K3 0) ; couverture 0.915 (v1 0.891)
+occurrences des nouvelles valeurs : lues (statuts 2-4) {'large': 34} ; fausses (statut 1) {'large': 2}
+v2 : sûrs 1105 ; probables 227 ; restitués 167 ; irrésolus 66 ; S+P 0.8511 ; + restitués 0.9578
+passages : {'ecart base': 10, 'restitue->{probable}': 28, 'ecart base+large': 1, 'irresolu->{probable}': 1, 'ecart large': 1}
+mots restitués v1 où une nouvelle valeur contredit le clair d'époque (écartée, reste [restitué]) : 12
+ex. nouveaux {probable} : ignorois egalement tenus poursuiuitil en penetre conduite proceder dorenauant craignoit egalement exigeoient integrite posesions etant desus mauaises but sembletil cidesus cidesus substance subordone but d integrite posesions executer demain
+ex. écartés : desein etoient non plus necesairement ait etoient sauoit je mieux sauoir intrigues
+groupes nouveaux sous les mots gagnés (par origine) : {'large': 28}
+### détail des mots passés à {probable} (mot du clair : groupe=valeur[origine,statut])
+  + ignorois (restitue) : 2061=igno[large,2] 2823=ois[base,3]
+  + egalement (restitue) : 1470=egal[large,2] 2627=ment[base,3]
+  + tenus (restitue) : 338=tenir[base,4] 436a=us[large,3]
+  x plus : 2826=oit[base,1] 2749=non[large,1]
+  + poursuiuitil (restitue) : 3127=poursuiuit[large,3] 2062=il[base,3]
+  + en (restitue) : 3270=quon[base,4] 2717=n[base,3]
+  + penetre (restitue) : 3066=penetrece[large,4]
+  + conduite (restitue) : 1164=conduitede[large,4]
+  + proceder (restitue) : 3009=pro[base,3] 993=ce[base,3] 1316=der[large,3]
+  + dorenauant (irresolu) : 1261=do[large,3] 3343=ren[base,3] 890=auant[base,3]
+  + craignoit (restitue) : 1221=crai[large,4] 2823=ois[base,2] 431=une[base,2]
+  + egalement (restitue) : 1470=egal[large,2] 2627=ment[base,3]
+  + exigeoient (restitue) : 1682=exigeroi[large,4] 2828=oient[base,3]
+  + integrite (restitue) : 2310a=inte[base,3] 1931=gri[large,3] 308=te[base,3]
+  + posesions (restitue) : 3117=posesion[large,2]
+  + etant (restitue) : 1638=etant[large,3]
+  + desus (restitue) : 1326=desus[large,3]
+  + mauaises (restitue) : 2611=mauais[large,4]
+  + but (restitue) : 970=but[large,3]
+  x sauoit : 188=sil[base,2] 719=a[base,3] 483=uent[large,1]
+  + sembletil (restitue) : 163=sembletre[large,4] 303=t[base,3] 2062=il[base,3]
+  + cidesus (restitue) : 994=ci[base,3] 1326=desus[large,3]
+  + cidesus (restitue) : 994=ci[base,3] 1326=desus[large,3]
+  + substance (restitue) : 249=substancece[large,4]
+  + subordone (restitue) : 247=sub[large,3] 2839=ordona[large,2] 719=a[base,2]
+  + but (restitue) : 970=but[large,3]
+  + d (restitue) : 1247=d[base,3]
+  + integrite (restitue) : 2310a=inte[base,3] 1931=gri[large,3] 308=te[base,3]
+  + posesions (restitue) : 3117=posesion[large,2]
+  + executer (restitue) : 1678=execut[large,4]
+  + demain (restitue) : 1678=execut[large,4] 1300=emain[base,3]
+mots sûrs/probables v1 que l'alignement v2 ne lirait plus : 2 (classe v1 gardée : alignement mesuré)

@@ -1,0 +1,155 @@
+{
+ "3995": {
+  "unvetted": "edition/literature not opened: Gennaro Cassiani's study of the letters of the Oratorian Tommaso Bozio to the duke of Nevers \"ritrovato a Parigi\" (Rivista di storia della Chiesa in Italia 2014/2, from p. 387; vitaepensiero.it answers 403, relbib.de refused) almost certainly covers this piece and must be read for a printed decipherment. Seen 5 Dec 2026 on Gallica IIIF (openapi.bnf.fr, btv1b90075058 f97, native 7441 px, viewed at 3720 px with 1720 px crops): f. 89r headed \"Supp.to\", about 10 lines of figures 10-52 with superscript marks (^, digits, #, =, *) and letter-signs, broken by three clear Italian phrases; no gloss, no decipherment on the leaf. The verso endorsement reads \"Tomaso Bozzi ... 1593 / R.ta il p.o Maggio\": the writer is Tomaso Bozzi (Bozio), Rome, and \"Maggio\" is the reply date (1 May), not a writer \"P. Maggio\" as the lead has it. BnF catalogue (cc577374, via the IIIF manifest): nos. 39-40 \"Lettres de TOMASO BOZZI au duc de Nevers. Rome, 20 fevrier 1593\", no. 41 \"Chiffre. Quelques lignes non chiffrees sont en italien\". DECODE (Nevers, Francais 4687, Gonzague, Maggio), Cryptiana unsolved.htm, GL.htm and nevers.htm: no record of this leaf. Key held, untested: the Italian name/figure ciphers of Nevers in BnF fr. 3995 (Tomokiyo, nevers.htm, e.g. the table used by Nevers, Barberini and Sega in 1590 and 1593). known.py: no duplicate (paleologue1562 is ff. 5v-7v).",
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch french_misc)"
+ },
+ "3999": {
+  "unvetted": "blocked to scripts at memoirevive.besancon.fr: needs Chrome (record page loads, but the image viewer is a JavaScript app behind reCAPTCHA; no IIIF route found, 5 Dec 2026). The Mémoire vive notice of Ms 1591-1595 (fetched 5 Dec 2026) confirms cipher: \"Fol. 218 De Grammont-Fallon au meme ; Anvers, 28 mars 1642 ... Autogr. Passages chiffres\"; fol. 224 Grammont-Fallon, \"du camp, ce 20 juin 1642\", and later Grammont letters (fols. 233-312, 1643-1649) carry no cipher note. The lead reports period glosses on views 338, 348-349 and 448: each leaf must be checked for which passages are glossed (glossed = partly_read). Prior art: DECODE Besançon, Girardot, Grammont 0 records; Cryptiana unsolved/GL no Girardot; Longin 1912 (used in target dole1636) and Crestin's edition of Girardot's Histoire not opened for these letters. known.py: only target dole1636 (Ms 1595 f. 389, another system).",
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch french_misc)"
+ },
+ "4000": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch french_misc)",
+  "verdict": "open",
+  "seen": {
+   "kind": "scan",
+   "where": "BNP Biblioteca Nacional Digital, COD. 11495 (purl.pt/48260, IIIF images cod-11495_0317 to _0321 at permalinkbnd.bnportugal.gov.pt), viewed at the native size the server gives (1089 x 1324 px for _0320, 1072 x 1338 for _0321), 5 Dec 2026; the BNP serves no larger image.",
+   "extent": "Letter of the conde de Tarouca to the conde de Assumar, \"Haya 18 de Março de 1723\", ff. 157-159 (images 0317-0321), signed. Clear Portuguese throughout, then 22 three-digit numbers separated by colons: 9 at the foot of f. 158v (image 0320: 481: 89: 304: 199: 364: 491: 301: 496: 354:) and 13 at the head of f. 159 (image 0321, ending 363: 459: 292:), before the closing formula.",
+   "cipher": "A numeric code of three-digit groups (one two-digit group, 89) forming the last sentence of the letter, which the clear text introduces with \"... me consta certamente\". The digits are written large and are legible at the native size; nothing is written above, below or beside them, and no decipherment or key is on the neighbouring images 0317-0319."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 5 Dec 2026: Tarouca 1 record (R7838, BL Add MS 32301 f 121, Vienna 1736, another document), Assumar 0, Lisboa 0, \"Biblioteca Nacional de Portugal\" 0.",
+   "tomokiyo": "Cryptiana unsolved.htm fetched 5 Dec 2026 (Shift_JIS) and searched for Tarouca, Assumar, Portug: only an unrelated Portuguese mention; no Tarouca letter.",
+   "lasry": "Cryptiana GL.htm (Lasry's solutions) fetched 5 Dec 2026: no Tarouca, Assumar or Hague 1723 item.",
+   "edition": "BNP catalogue record 1839442 (notes: autograph letters, French letters to and from Carteret and Townshend at ff. 222-224) says nothing of cipher or decipherment; web searches 5 Dec 2026 for an edition of the Tarouca-Assumar letters of 1722-23 found none (Doderer, RPM, uses Tarouca's Hague letters to Corte Real, not these).",
+   "literature": "Web search 5 Dec 2026 for Portuguese diplomatic ciphers of João V and Tarouca: only Dinnissen and Araújo's HistoCrypt papers on Portuguese ciphers of 1646 and 1649; nothing on this letter."
+  },
+  "key_check": "No Portuguese code of the 1720s is held in this repository (targets/portugal1667 is a 1667 system) or on DECODE; catalogue 394 (Tarouca to Assumar, Tomo 4, ANTT N-V-28) is not digitised, so no sibling groups to compare.",
+  "duplicates": "known.py \"11495\", \"48260\", \"Assumar\", \"Tarouca\" (5 Dec 2026): only this lead and its sweep rows, and catalogue 392-394 (other volumes: Assumar copy-books 1708-11 and Tomo 4, ANTT). Not a duplicate.",
+  "searches": [
+   {
+    "query": "decode_search.py Tarouca; Assumar; Lisboa; Biblioteca Nacional de Portugal",
+    "result": "Only R7838 (Tarouca, Vienna 1736, BL); nothing for COD. 11495 or this letter."
+   },
+   {
+    "query": "web: \"Tarouca\" \"Assumar\" cartas 1722 1723 cifra Haia edição",
+    "result": "No edition of the 1722-23 letters; Doderer on Tarouca at The Hague (trumpeters), nothing on cipher."
+   },
+   {
+    "query": "web: Portuguese diplomatic cipher 18th century Tarouca Hague decipherment João V",
+    "result": "Only HistoCrypt papers on Portuguese ciphers of 1646/1649; no decipherment of Tarouca's code."
+   },
+   {
+    "query": "BNP catalogue record 1839442 notes for COD. 11495 (id.bnportugal.gov.pt)",
+    "result": "Physical description and contents only; no cipher or decipherment noted."
+   }
+  ]
+ },
+ "4001": {
+  "unvetted": "blocked to scripts at www.siv.archives-nationales.culture.gouv.fr (the FRAN_IR_003828 inventory is loaded by JavaScript; francearchives.gouv.fr answers with a JS/cookie redirect), 5 Dec 2026: needs Chrome to quote the AN description of AF/IV/1684/B pp. 465-467, 476-478, 413-421. Not digitised. The lead paraphrases the inventory (\"intercepted and ministry letters in cipher\"); whether the pieces are ciphertext or the cabinet noir's deciphered copies is not shown. DECODE: Archives nationales, Campochiaro 0 records; \"Gallo\" gives only Naples 1790-93 and BL Add MS 32301 (1814) records, not these. Cryptiana unsolved/GL: no Campochiaro, Gallo or Lebzeltern. known.py \"AF/IV/1684\", \"Campochiaro\": only this lead; \"Lebzeltern\": lead 1726 (Madrid 1765-68), another item.",
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch french_misc)",
+  "lead_updates": {
+   "access": "archive"
+  }
+ },
+ "4002": {
+  "unvetted": "blocked to scripts at www.siv.archives-nationales.culture.gouv.fr (FRAN_IR_053856 is a JavaScript page), 5 Dec 2026: needs Chrome to quote the AN description of AB/XIX/5538 dossier 9 (the lead's \"alphabet of the cipher and three ciphered letters\" is a paraphrase), and Champollion-Figeac, Captivite du roi Francois Ier (1847) was searched only in OCR by the finder; its text must be opened at the Selve letters of Jun 1525 - Feb 1526. Web searches 5 Dec 2026 (\"AB/XIX/5538\"; Selve Madrid 1525 alphabet chiffre Maigret 2013): nothing on the lot. DECODE \"Selve\": R9474, R4245, R4232, R3697 (Georges de Selve, Venice 1535-36, target selve1535), none of 1525. Cryptiana GL.htm has Georges de Selve 1535 only. known.py \"AB/XIX/5538\", \"Jean de Selve\": only this lead.",
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch french_misc)",
+  "lead_updates": {
+   "access": "archive"
+  }
+ },
+ "4003": {
+  "unvetted": "HAB manuscript database (diglib.hab.de) timed out from here and from WebFetch on 5 Dec 2026, so the Otte description could not be quoted at first hand; and the lead's own quotation (\"In den ersten Jahren der Korrespondenz haufiger Geheimschriftpassagen, zum grossten Teil vom Empfanger uber der Zeile dechiffriert\") says most passages carry the recipient's interlinear decipherment, so the lead is partly_read unless unglossed passages are shown; about 860 letters in three volumes, a series rather than one document. The finder has ordered sample scans from the HAB (Nov 2026). DECODE Forstenheuser, \"Herzog August\", Wolfenbüttel: no record of these volumes; Cryptiana: no Forstenheuser; web search: none. known.py \"Forstenheuser\", \"90 Novi\": only this lead.",
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch french_misc)",
+  "lead_updates": {
+   "access": "archive"
+  }
+ },
+ "4004": {
+  "unvetted": "HAB manuscript database (diglib.hab.de) timed out on 5 Dec 2026, so the catalogue entry for 409 Novi was not read at first hand. Its wording as the lead gives it, \"dechiffrirte Depesche in chiffre Hertzberg an Beulwitz, 29 Oct 1785\", points to a deciphered dispatch (a decipherment filed with it would make it read); and the Furstenbund literature (Ranke, Die deutschen Machte und der Furstenbund; Runge 1931 on Hanover in the Furstenbund; Wittichen on Hertzberg) was not opened at 29 Oct 1785. Needs HAB scans. DECODE Beulwitz 0, Hertzberg 1 (BL Add MS 32276, 1762, unrelated); Cryptiana: no Beulwitz or Hertzberg. known.py \"409 Novi\", \"Beulwitz\": only this lead.",
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch french_misc)",
+  "lead_updates": {
+   "access": "archive"
+  }
+ },
+ "4005": {
+  "unvetted": "HAB manuscript database (diglib.hab.de) timed out on 5 Dec 2026; the description as reported (\"De differents systemes de chiffres. Lettres muettes ou la maniere de faire...\") names an 18th-century treatise copy, not a letter, and whether it holds any ciphertext without its clear (rather than worked examples with their plaintext) is not known. Without a look at the leaves neither open nor not_cipher can be given. DECODE Wolfenbüttel: only BL Add MS 32270 records, unrelated. known.py \"389 Novi\": only this lead.",
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch french_misc)",
+  "lead_updates": {
+   "access": "archive"
+  }
+ },
+ "4006": {
+  "unvetted": "blocked to scripts at www.archives57.com (Anubis \"Making sure you're not a bot\" proof-of-work page, 5 Dec 2026): needs Chrome to quote the AD Moselle inventory of D 9 at first hand. The item is a later copy in a made-up file; the heading as the finder read it (\"ecrite en partie en chiffres\") may describe the original only, so it is not shown that ciphertext survives in the copy. Printed edition checked: Berger de Xivrey, Recueil des lettres missives de Henri IV, t. III (archive.org recueildeslettre03henr, letters of 1, 16, 20, 22, 29 Jan 1593) and t. VIII supplement (recueildeslettre08henruoft, 11, 21, 29, 30, 31 Jan 1593): no letter of 25 Jan 1593 to Sobole; t. IX index has Sobole only for other letters. DECODE Metz, Moselle, Sobole: 0. Cryptiana: no Sobole. known.py \"Sobolle\", \"Sobole\": only this lead and an unrelated ostermann1737 mention.",
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch french_misc)",
+  "lead_updates": {
+   "access": "archive"
+  }
+ },
+ "4021": {
+  "unvetted": "images held privately by the finder (Brice Dudout ordered scans for private research, issue #1215, open; Tiroler Landesarchiv has no online images), not seen by the project. The finder reports a partial contemporary interlinear gloss over the two short two-digit homophonic passages (\"seroit sceu ... voya(ge)\"): once seen, each passage is partly_read or read depending on what the gloss leaves. No archive description of the cipher is quoted (the lead's detail is the finder's report), so \"not online\" cannot be used. DECODE Innsbruck, Tiroler, Ramee 0; \"Ancel\" only unrelated records; web search on Ancel, Ramee 1612 Innsbruck: nothing. known.py \"Ramee\", \"Leopoldinum\": only this lead; targets/ancel1577 is another system.",
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch french_misc)"
+ },
+ "3986": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch french_misc)",
+  "verdict": "read",
+  "seen": {
+   "kind": "scan",
+   "where": "Gallica IIIF (openapi.bnf.fr), BnF NAF 1045, btv1b525150297 f61 (f. 30, native 3174 px; whole page at 1587 px and a 1500 x 700 px crop at full resolution of lines 1-8) and f66 (whole page at 1638 px), 5 Dec 2026.",
+   "extent": "f. 30 \"Datum Mgunh [Basel] 19 May 1637\", about 20 lines of German with about 35 cipher words, signed \"F. M.\"; view 66, a full page of German with about 60 cipher words.",
+   "cipher": "Single words in a letter substitution inside clear German (e.g. \"srhwiu\", \"lsexnop\", \"tonfugirl\"); a hand of the time has written the clear word above each one (\"Volck\", \"hundert\", \"Breisach\", \"Mümpelgard\", \"proviant\", \"petarden\"). No cipher word without its gloss was found on either page."
+  },
+  "prior_art": {
+   "decode": "decode_search.py \"NAF 1045\" 5 Dec 2026: R2790 only (f. 1 of the volume, a key); Basel, Weimar: no record of these letters.",
+   "tomokiyo": "Cryptiana describes ff. 1-20 of NAF 1045 (per the finder's README); unsolved.htm and GL.htm fetched 5 Dec 2026: no Basel 1637 letter.",
+   "lasry": "GL.htm fetched 5 Dec 2026: no NAF 1045 or Basel item.",
+   "edition": "No edition known; the decipherment is the contemporary interlinear gloss on the leaves.",
+   "literature": "research/dudout_naf1045_2026-12-04/README.md: key rebuilt from the glosses (basel1637/key.tsv)."
+  },
+  "key_check": "The glosses give the key; the finder's basel1637/key.tsv rebuilds it (nearly reciprocal letter substitution).",
+  "duplicates": "known.py \"NAF 1045\", \"Nouvelles acquisitions françaises 1045\" 5 Dec 2026: only this lead and its sweep folder; no catalogue entry or target.",
+  "closed": "Every cipher word on f. 30 and view 66 carries a contemporary interlinear decipherment (seen at full resolution 5 Dec 2026); the finder found the same on all seven pages, ff. 27, 30-33. Read by its own glosses; its value is the key and a transcription, not a reading."
+ },
+ "3945": {
+  "unvetted": "ASF site archiviodistatofirenze.cultura.gov.it did not answer on 5 Dec 2026 (TCP timeout from here, connection refused to WebFetch), so the MAP LXXII c. 215 image and the filza index were not seen. The only report (issue #1124, open, a side find of the Sassetti check) says the letter has period interlinear glosses (\"Bernardo de' Rossi\", 6 April 1514): when seen, glossed = read or partly_read unless an unglossed part remains. DECODE \"Mediceo avanti\", Rossi: 0; Cryptiana GL/unsolved: no Rossi 1514 letter. known.py \"Bernardo de' Rossi\": only this lead; \"LXXII\" gives catalogue 2389 (Pandolfini docs 307-333) and others, not c. 215.",
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch french_misc)"
+ },
+ "3937": {
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch french_misc)",
+  "verdict": "not_cipher",
+  "seen": {
+   "kind": "transcription",
+   "where": "targets/conde1651/key_names_1652.tsv (110 rows, frames P1370715-717 of the 2026 photographs of AD Dordogne 2 E 1841/18) and targets/conde1651/NOTES.md, \"The Roman-numeral name table\", read 5 Dec 2026; the photographs are not distributed.",
+   "extent": "Three pages: a name table of 110 persons and places coded 17-186 in Roman numerals, and a \"Nombre\" table mapping numbers to capitals A-Z.",
+   "cipher": "A key (names only) with no ciphertext: NOTES.md says none of the letters in the bundle uses it, the 1652 letters there are in clear, and its codes match 0 of 9 known name codes of the 1651 cipher letters."
+  },
+  "prior_art": {
+   "decode": "decode_search.py Condé, Dordogne, Fronde 5 Dec 2026: no Saintonge/Guyenne name table.",
+   "tomokiyo": "Cryptiana unsolved.htm and GL.htm searched for Chambon, Fronde: no hit.",
+   "lasry": "GL.htm: no du Lau or Saintonge key.",
+   "edition": "Brianson (BSHAP 1983) does not have it (contributor's check, targets/conde1651/NOTES.md).",
+   "literature": "None found."
+  },
+  "key_check": "It is itself a key; recorded in targets/conde1651 for testing on any Condé letter of 1651-52 with names as numbers 17-186.",
+  "duplicates": "known.py \"2 E 1841\", \"Chambon\" 5 Dec 2026: target conde1651 (catalogue 1213), which holds the table, and this lead.",
+  "closed": "A name key without ciphertext: no letter in it is known (targets/conde1651/NOTES.md, 23 Nov 2026). The key stays recorded in targets/conde1651/key_names_1652.tsv; a letter found in it would be a new lead."
+ },
+ "1564": {
+  "unvetted": "image host edl-jarvis.cultura.gov.it does not resolve (DNS: non-existent domain, from here and from WebFetch, 5 Dec 2026); the Lodovico record page loads but its Mirador viewer reads the manifest from that host, so cc. 11-14 (12v-13r) were not seen by the project. Contributors' reports (issue #1125, open; PR #1178) give four numeric passages, 115 or 123 digits (not reconciled), no gloss; Capilupi and Muzio keys do not read them. DECODE Estense, Gosellini: 0; \"Gonzaga\": Mantua records only. Cryptiana unsolved/GL: no Gosellini. Web search on Gosellini, Ferrante, 8 May 1555, cifra: nothing (Goselini's Vita of Ferrante, 1574, only). known.py \"Gosellini\": only this lead and CATALOGUE.md text.",
+  "date": "2026-12-05",
+  "by": "dbourdeau, project session 5 Dec 2026 (Claude Opus 5.5 subagent, batch french_misc)"
+ }
+}

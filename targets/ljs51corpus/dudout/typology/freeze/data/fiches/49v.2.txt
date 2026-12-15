@@ -1,0 +1,22 @@
+# UNITÉ 49v.2
+
+## Record chains_all.json : 49v.2
+- style: "pseudo-Arabic letter-like signs (ma-lam ligature 'مال', ta-like 'ط', chevron '^', sin-like 'س/سه', 'ے' tail, lam-ha 'لم'); dividers a dotted stem; each line ends with a divider"
+- red_gloss: false
+- technique_note: "intro 49v l.1: فكتبت (the compiler's own cipher); after it l.9: فحل ذلك سريعا وكتبه وهو = 'he solved it quickly and wrote it, and it is'. 50r l.1-12 discusses the wording: the correspondent proposed 'من ابن دنينير', the compiler argues 'ابن دريهم' (his own name, the diminutive of dirham, matched to Dunaynir) is better in two ways (tanazul; avoiding ta'sis in one verse only)"
+- notes: "Worm hole at right edge by l.2. Show-through ghost writing above l.1-2. l.12 reads like a reply line ('...from Ibn Dunaynir, even if ...'); 50r shows the name in the verse was disputed (Ibn Dunaynir vs Ibn Durayhim), so the cipher may have had a different name than l.12; the count fits l.12 as written. l.13-14 and 50r are prose (ثم كتب هن لفظة او لو كانت فكيف كان اصلح / وهنا بطريق العرض لا الاعتراض في جانبه للملوك)."
+- fit_check: "fits: 85 signs (segmenter; overlay looked plausible line by line, not recounted sign by sign) vs 83 letters for l.10-12 (41 + 42); 19 dividers -> 20 groups vs 20 words. With l.10-11 alone (41 letters, 10 words) signs are 2.1 x letters, so l.12 is taken as the second verse of the plaintext, not prose."
+- answered: "yes"
+- plaintext.text: "تحققت اني عند خدك قطنة وكنت اراني واحدا في المترجم / اذا عرض المرموز فالحل جوهرا من ابن دنينير وان ذكرهم [?]"
+
+## Ligne keys_eye/REPORT.md
+| 49v.2 | 86 | 85 | 85 | 23 | 6 | 100.0% / 100.0% (79 occ.) | n/a | consistent once read from the cipher: verse 2 ends من ابن دنينير او ابن دريهم (the 50r dispute), not وان ذكرهم; also حرك, قطرة (ق inserted), اوحدا, فانحل; 1 surplus margin mark |
+
+## keys_eye/49v.2.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 86
+- letters: 85
+- measures: {"signs_total": 86, "letters_total": 85, "aligned_pairs": 85, "surplus_signs": 1, "dropped_letters": [], "shapes": 23, "singleton_shapes": 6, "singletons": ["S7", "S12", "S19", "S20", "S21", "S22"], "repeated_occurrences": 79, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ع": ["S7", "S20"]}, "shapes_with_two_or_more_letters": {}}
+- verdict: "consistent once the plaintext is read from the cipher: 85 letters on 86 signs (one margin mark surplus), 100% one letter per repeated shape; verse 2 ends من ابن دنينير او ابن دريهم (the two names of the 50r discussion), not وان ذكرهم; also حرك, قطرة, اوحدا, فانحل"
+- notes: "Rows 1-7 of image 0084_0103 (segmenter lines 1-7). By eye 12 + 11 + 12 + 13 + 12 + 12 + 14 = 86 signs (record 85 from the segmenter: 13,10,12,13,12,12,13). Verse 2 as enciphered: اذا عرض المرموز فانحل جوهرا من ابن دنينير او ابن دريهم - l.6-7 have ابن (with a small ٨ set over the compound ب), دنينير over the line end, then two-sign او, ابن again, and دريهم (Two Tt Sy Zg Lc, every letter on its established shape). This is exactly what the compiler and his correspondent argue about on 49v l.13 (ثم كتب هن لفظة او ...) and 50r (Ibn Dunaynir vs Ibn Durayhim). The clear text l.12 on the page has فالحل ... وان د.يهم; the cipher has فانحل (Sn = ن, as in all 10 ن). Verse 1: عند is followed (after the l.1 divider) by a compound margin mark M at the left edge, left unassigned (surplus; it could be a correction or a catch-mark), then حرك on l.2 (H Tt K6: H is the ح of تحققت, Tt is ر in all 9 ر); the clear text on l.10 also reads حرك or خرك, not خدك. The next word has a small ل-hook (the ق shape) written above the ΔΔ: ق inserted + ΔΔ + Tt (ر) + Zg (ه) = قطرة; the page has فطنة/قطنة. اوحدا (not واحدا) in the cipher (A8 So H Two A8) and on the page. ع has two shapes (Cu in عند, Lr in عرض); ل and م one shape each (Y4, Lc). Not checked: whether M is one or two marks (the worm hole cuts it)."
+- fit_against_record_wording: {"record_text": "تحققت اني عند خدك قطنة وكنت اراني واحدا في المترجم اذا عرض المرموز فالحل جوهرا من ابن دنينير وان ذكرهم", "record_letters": 83, "cipher_form_letters": 85, "letters_matching_in_order": 76, "differences_cipher_vs_record": [["replace", "حر", "خد"], ["replace", "ر", "ن"], ["insert", "", "و"], ["delete", "و", ""], ["replace", "ن", "ل"], ["delete", "ا", ""], ["delete", "ب", ""], ["replace", "د", "ذك"], ["delete", "ي", ""]], "record_words": 20}

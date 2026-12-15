@@ -149,6 +149,12 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 1271 tokens, 81 types, fr-1600-letters order 4: reading -2.091 per letter; random keys -4.722 (z 9.9); key annealed onto shuffled ciphertext best -2.968 (mean -3.014, z 25.7); annealer on the real text -2.203. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "what": "Issue #2305 (minimumnz with Gemini 4 Neon, an AI check, no person): the 8 cipher lines of f. 43v (218 tokens: 23, 28, 29, 29, 30, 29, 28, 22) re-read from the Gallica IIIF images and found equal to lasry2022/ctts/transcription/f43c.txt and decryption/f43c.txt; the five shape confusions of the first pass settled as in the file. The recount of the file by the maintainers gives the same 218. The clear date line reads 'Du xxx(e) de Janvier 1586', with 'de' (opened on Gallica, btv1b9061879d f. 48, 14 Dec 2026); NOTES, reading.txt and the page had copied Tomokiyo's wording without it and are corrected. f. 43r, the four doubtful words and the values 36 = et, 84 = lui were not covered.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -202,7 +208,8 @@
   "grades": "unknown",
   "verification": [
    "key confirms",
-   "statistical test"
+   "statistical test",
+   "independent verification"
   ],
   "provenance": "contributed",
   "credits": [
@@ -218,6 +225,13 @@
     "who": "tomokiyo",
     "role": "pointer",
     "note": "described f. 43, its clear date line and its hand (Saint-Luc's, as at f. 35), and published Lasry's key image (cryptiana henryiii.htm, GL.htm)"
+   },
+   {
+    "who": "minimumnz",
+    "role": "verification",
+    "note": "checked the 8 lines of f. 43v against the Gallica images (AI check with Gemini 4 Neon, no person) and found the missing 'de' in the date line",
+    "date": "2026-12-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2305"
    }
   ],
   "gaps": [

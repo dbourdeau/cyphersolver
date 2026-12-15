@@ -1,0 +1,22 @@
+# UNITÉ 86r.9
+
+## Record chains_all.json : 86r.9
+- style: "Arabic-letter-like invented glyphs: a sign shaped like the word هو (= alif, the most frequent), U/hump (= lam), crossed K (= ha'), C with '=' (= dhal), omega-hump (= ya'), loop-hook (= jim), ya-like tail (= ra'), b with flat top (= ha'), 3 (= ba'), box on a stand (= sad), flat sad-shape (= qaf), diamond on a stand (= fa'), loop-pin (= waw), 8 (= ta')"
+- red_gloss: false
+- technique_note: "Introduction 86r l.7-8, transcribed exactly: وكتبت له ما انشد به الشيخ داود تلميذ الشيخ تاج الدين / بن عطا بثغر الاسكندرية في سنة بضع وثلثين وسبع[مية] ('and I wrote to him what al-Shaykh Dawud, pupil of al-Shaykh Taj al-Din ibn 'Ata, recited at the port of Alexandria in the year thirty-odd and seven hundred'). Read at 1.6x and 3.5x on the master: the verb is انشد به (not انشده به); تلميذ is written ٮلميد undotted; the hundreds word is abbreviated: وسبع followed by a small superscript loop (مية-sign) and two end dots, not written out as وسبعمائة. No formula after either name. No فحللته; the plaintext follows the block directly on 86v."
+- notes: "Clean. The plaintext is a dialogue verse (zajal-like, the run-over ends قط ما يبرح and وذا الاصلح are written as short lines under l.4 and l.6)."
+- fit_check: "fits exactly: 89 signs = 89 letters; 23 groups = 23 words. Read through by eye: هو-sign = ا (جراحي, بالدما x2, وقاتلي, ما, فقال, مداوي, ذا, يداويني, وذا, الاصلح x2), omega = ي (هذي, جراحي, طرية, وقاتلي, عيني x2, يبرح, الى, يداويني x2), crossed K = ه/ة (هذي, طرية), C= = ذ (هذي, خذ, ذا, وذا) and د (مداوي, يداويني), 3 = ب, b = ح (جراحي, تصيح, يبرح, يقبح, الاصلح), box-on-stand = ص (نصب, الاصلح), flat sad-shape = ق. Two words differ by one sign, recorded as the cipher's form: فقلت has 3 signs (ق ل ت, no fa': cipher قلت) and جرحي has 5 signs (a lam/nun-like hook before the final ya: cipher جرحني?). They cancel in the total. تصيح is L, J-hook, box, b: the box (plain, without stand) and the J-hook take ص and ي between them, not decided."
+- answered: "yes"
+- plaintext.text: "هذي جراحي طرية بالدما تصيح وقاتلي نصب عيني / قط ما يبرح / فقال خذ لك مداوي قلت ذا يقبح الى جرحني يداويني / وذا الاصلح"
+
+## Ligne keys_eye/REPORT.md
+| 86r.9 | 89 | 89 | 89 | 23 | 6 | 98.8% / 98.8% (83 occ.) | n/a | consistent apart from the anchor-shaped sign for ص in تصيح and ن elsewhere. Opposite-facing brackets distinguish د and ذ. |
+
+## keys_eye/86r.9.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 89
+- letters: 89
+- measures: {"signs_total": 89, "letters_total": 89, "aligned_pairs": 89, "shapes": 23, "singleton_shapes": 6, "repeated_occurrences": 83, "consistency_letter": 0.9879518072289156, "consistency_skeleton": 0.9879518072289156, "letters_with_two_or_more_shapes": {"ي": ["S3", "S15"], "د": ["S11", "S23"], "ص": ["S14", "S18"]}}
+- verdict: "consistent apart from the anchor-shaped sign for ص in تصيح and ن elsewhere. Opposite-facing brackets distinguish د and ذ."
+- notes: "The two orientations of the open bracket distinguish ذ from د on 86r/86v; the last مداوي group and beginning of يداويني have the open-right form. تصيح has rake, anchor, closed square, b-form. At first this sequence resembles other occurrences of ت، ن، ص، ح, but the bare square is distinct from ص on a stand. The written groups support قلت and جرحني."
+- fit_against_record_wording: {"notes": "The supplied plaintext already includes قلت and جرحني; all 89 positions align."}

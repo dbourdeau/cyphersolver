@@ -1,0 +1,72 @@
+[
+ {
+  "year": 1636,
+  "date": "1636-04-25 (Old Style)",
+  "title": "Elizabeth Stuart, Queen of Bohemia, to the Electress Palatine Louise Juliana, The Hague, 25 April 1636: French letter with cipher passages",
+  "correspondents": "Elizabeth Stuart, Queen of Bohemia -> Louise Juliana of Nassau, Electress Palatine",
+  "place": "The Hague",
+  "language": "French",
+  "region": "Low Countries",
+  "period": "1611-1650",
+  "shelfmark": "Stockholm, Riksarkivet, Svenska drottningars arkivaliesamlingar, SE/RA/710003/02/003/b/K 85 (A0073488)",
+  "folio_note": "Images 00076R, 00077L, 00077R; address leaf 00078. 73 cipher blocks in clear French: two-digit groups, three special signs and bare or embedded three-digit groups (122 x11). Transcribed in targets/elizabethstuart1636.",
+  "cls": "C",
+  "status": "Reported by Viktor Kvant (GitHub Precatio), issue #1377, 6 Dec 2026, with a Zenodo deposit (10.5281/zenodo.24899817); filed as an in-progress target (targets/elizabethstuart1636) in PR #1391. His blind test is under his own bar (z 4.88); nothing read. Dating checked against his transcription in round 26 (8 Dec 2026). Not vetted.",
+  "why": "A cipher letter of the Winter Queen to her mother-in-law in the year of Arundel's embassy, unread; any sister letter of the same correspondence could give the table.",
+  "importance": 3,
+  "solvability": 2,
+  "difficulty": 4,
+  "score_note": "Scored by the maintainers on 8 Dec 2026 from the contributor's transcription and the outline check of image 00077",
+  "verify": "Check Nadine Akkerman's edition, The Correspondence of Elizabeth Stuart, Queen of Bohemia, vol. II (1632-1642), for this letter and a decipherment; DECODE, Tomokiyo, Lasry; other cipher letters to Louise Juliana in K 85.",
+  "links": [
+   {
+    "label": "Issue #1377",
+    "href": "https://github.com/dbourdeau/cyphersolver/issues/1377"
+   },
+   {
+    "label": "Riksarkivet IIIF manifest A0073488",
+    "href": "https://lbiiif.riksarkivet.se/arkis!A0073488/manifest"
+   }
+  ],
+  "seen": "image",
+  "source": "GitHub issue #1377 (Viktor Kvant, Precatio), sweep of Riksarkivet volumes; row written by the maintainers",
+  "needs_archive_scan": "no",
+  "access_note": "Riksarkivet IIIF, no login",
+  "prior_art": "known.py on 'K 85', 'A0073488', 'Elizabeth Stuart' (8 Dec 2026): only targets/elizabethstuart1636; the catalogue's Elizabeth Stuart entry is another series. Akkerman's edition, DECODE, Tomokiyo and Lasry not searched."
+ },
+ {
+  "year": 1659,
+  "date": "1659-05-19",
+  "title": "Francesco Maria Santinelli to Queen Christina, Vienna, 19 May 1659: Italian letter with a homophonic number cipher and nomenclator",
+  "correspondents": "Francesco Maria Santinelli -> Queen Christina of Sweden",
+  "place": "Vienna",
+  "language": "Italian",
+  "region": "Central Europe",
+  "period": "1651-1700",
+  "shelfmark": "Stockholm, Riksarkivet, Azzolino collection, SE/RA/710003/04/~/K 413 (Nr 20; R0003475)",
+  "folio_note": "Images 00194R, 00195L, 00195R; 219 cipher tokens (about 155 dot-separated groups up to 150 and 34 three-digit codes above 150). Transcribed in targets/santinelli1659.",
+  "cls": "C",
+  "status": "Reported by Viktor Kvant (GitHub Precatio), issue #1377, 6 Dec 2026, with a Zenodo deposit (10.5281/zenodo.24899817); filed as an in-progress target (targets/santinelli1659) in PR #1391. His blind test fails (z 1.60); nothing read. Date and signature in clear, checked on the image. Not vetted.",
+  "why": "Santinelli's cipher to Queen Christina in the year after Monaldeschi's execution; one letter is too short, sister letters in the Azzolino collection could break it.",
+  "importance": 3,
+  "solvability": 2,
+  "difficulty": 4,
+  "score_note": "Scored by the maintainers on 8 Dec 2026 from the contributor's transcription and the image check of 00195",
+  "verify": "Page the rest of K 413 and the Azzolino volumes for other Santinelli letters in the same table; DECODE, Tomokiyo, Lasry; the Santinelli literature (Bildt's studies of Christina and Azzolino).",
+  "links": [
+   {
+    "label": "Issue #1377",
+    "href": "https://github.com/dbourdeau/cyphersolver/issues/1377"
+   },
+   {
+    "label": "Riksarkivet IIIF manifest R0003475",
+    "href": "https://lbiiif.riksarkivet.se/arkis!R0003475/manifest"
+   }
+  ],
+  "seen": "image",
+  "source": "GitHub issue #1377 (Viktor Kvant, Precatio), sweep of Riksarkivet volumes; row written by the maintainers",
+  "needs_archive_scan": "no",
+  "access_note": "Riksarkivet IIIF, no login",
+  "prior_art": "known.py on 'K 413', 'R0003475', 'Santinelli' (8 Dec 2026): only targets/santinelli1659 and the 11 Nov paging sweep, which sampled K 413 by sheets and missed it. DECODE, Tomokiyo, Lasry and the literature not searched."
+ }
+]

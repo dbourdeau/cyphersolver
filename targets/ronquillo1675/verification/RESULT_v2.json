@@ -1,0 +1,52 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v2.json",
+ "name": "ronquillo1675 system A - second validation, lexical metric: all cipher lines of Brussels 6 April 1675 (AHN Diversos-Colecciones 50, PARES 3688100 images 88-89)",
+ "measured_at": "2026-12-07T15:29:42Z",
+ "manifest": "MANIFEST_v2.sha256",
+ "manifest_sha256": "3af646385b1003665dd98a105540d13c38420d06e45709ebb6061b7aa03c70a3",
+ "frozen_files": {
+  "PROTOCOL_v2.json": "03f8b87a5f188501ef61ca3c46658bac4ac78f48f15e628f6985d41c516033c8",
+  "key_v2.tsv": "e51434204cf3d16946e2fe6b6c05f1a3ee0b74d38d835c54f345b688746543fe",
+  "holdout_v2.txt": "a4d10254d0dd85d3a20edd948ffe53f2ed3dd830b06e9436fe3383b384753a51",
+  "lexicon_es_v1.txt": "669fd25b7ba42abfd863e0c424f935c6e6ddd7d4d86ea07cca90ca0c11f8dd5a"
+ },
+ "git": {
+  "manifest_commit": "962172b0671537fba167e4dd5663a911ed269532",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v2.sha256.tsr",
+   "time": "2026-12-07T15:29:17Z"
+  },
+  "head_at_measure": "962172b0671537fba167e4dd5663a911ed269532"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.9.6",
+ "metric": "lex",
+ "groups": 1252,
+ "coverage": 1.0,
+ "score": 0.4398,
+ "controls": {
+  "n": 200,
+  "seed": 12345,
+  "best": 0.167,
+  "p95": 0.1188,
+  "mean": 0.0795,
+  "sd": 0.023,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 15.68,
+ "criterion": {
+  "threshold": 0.45,
+  "margin": 0.3,
+  "bar": 0.467
+ },
+ "verdict": "NOT VALIDATED"
+}

@@ -20,7 +20,7 @@
    },
    "length": {
     "tokens": 591,
-    "distinct": 186,
+    "distinct": 185,
     "unit": "code groups",
     "measured": true,
     "file": "tokens.json"
@@ -41,7 +41,7 @@
   ],
   "summary": "Numeric nomenclator with figures 3-464, no word division, 43% of tokens below 100 (probably letters); system not established.",
   "symbol_kind": "digits",
-  "distinct_symbols": 186,
+  "distinct_symbols": 185,
   "diacritics": {
    "used": "unknown"
   },
@@ -58,7 +58,7 @@
   "word_division": "none",
   "doubled_letters": "unknown",
   "sibling_key": "none",
-  "notes": "IC 0.0086, matches Feuquieres 1691 petit chiffre (Norbert 2016), not the Grand Chiffre of 1691 (IC about 0.005). Repeats show homophones 10=17, 22=277, 101=350 (Thomas, Tomokiyo 2016)."
+  "notes": "IC 0.0087 (0.0086 before the two image corrections), matches Feuquieres 1691 petit chiffre (Norbert 2016), not the Grand Chiffre of 1691 (IC about 0.005). Repeats show homophones 10=17, 22=277, 101=350 (Thomas, Tomokiyo 2016)."
  },
  "conditions": {
   "prior_solution": {
@@ -112,7 +112,7 @@
    "technique": [
     "frequency analysis"
    ],
-   "what": "186 distinct, 64 singletons, IC 0.0086, 252 tokens at or below 99.",
+   "what": "186 distinct, 64 singletons, IC 0.0086, 252 tokens at or below 99 (recounted 7 Dec 2026 after the two image corrections: 185 distinct, 63 singletons, IC 0.0087).",
    "result": "worked"
   },
   {
@@ -202,6 +202,9 @@
  ],
  "outcome": {
   "method": "not solved",
+  "credits": [
+   {"who": "tomokiyo", "role": "pointer", "note": "Cryptiana louisxiv.htm section 9: statistics, frequent pairs, and the 1690s and 1702 codes ruled out", "date": "2016", "source": "https://cryptiana.web.fc2.com/code/louisxiv.htm#SEC9"}
+  ],
   "method_basis": "Ciphertext-only attempt with a key-structure hypothesis; the controlled search recovers only 35-40% of letters even when the hypothesis is true, and the real decode is gibberish.",
   "contribution": [
    "none"

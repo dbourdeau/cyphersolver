@@ -1,4 +1,4 @@
-Status: in progress (fr. 15573 f. 120 only: sign-by-sign image round on the lines flagged by the b21 re-read; 90.0% of letters read by the 95% rule, up from 88.3%; still under the bar. f. 385 not attempted here.) Next step: f. 385 sign round on views 752-753; values for the code signs E, 15, .u., 4d.
+Status: in progress (fr. 15573 f. 120 only: sign-by-sign image round of 12 Nov 2026, then a blind sign plate of 26 Nov 2026 (`READING-2511.md`); 91.6% of letters read by the 95% rule, up from 88.3% then 90.0%; still under the bar. f. 385 not attempted here.) Next step: f. 385 sign round on views 752-753; values for the code signs E, 15, .u., 4d.
 
 # fr. 15573 f. 120: sign-by-sign image round on r c15-c19, c24-c31, v c03-c05 (Brice Dudout, 12 Nov 2026)
 
@@ -110,3 +110,9 @@ harm that the break-up of this army does to the service of the [King]."
 - Code signs with no value: E (r c15), 15 (r c28), .u. (r c29), 4d (r c30), and those already listed in NOTES.
 - The value hypotheses vbar = comme, g8 = luy, Om = tost, I = Roy, Lp = p rest on this letter only; they are not
   added to the key.
+
+## 26 Nov 2026: blind sign plate
+
+Twelve questions on the doubtful forms above (3/3 hidden controls passed). Six forms are confirmed. Three change: r c09 #15 r -> vbar
+("qu'un {comme}ndement"), r c31 #6 curlo -> 6b ("finances") and v c03 last lambda -> delta ("le tort"). The whole letter now
+reads 91.6% (was 90.0%). Details, files and counts: `READING-2511.md`.

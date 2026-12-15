@@ -1,0 +1,742 @@
+{
+ "_about": "The entries of the cipher iceberg (docs/iceberg.html). Edit this file, not the page: docs/_iceberg_page.py renders the tier sections of the page from it at each site build and checks every entry (a source, a unique id, a live link). Text fields are HTML with entities, as they go into the page. 'body' is a list of paragraphs, 'src' the sources line, 'site' an optional link into this site (its text follows 'On this site: '). 'try' names the hands-on stop of the tier (docs/iceberg-try.js). A tier's y0 and y1 are its top and bottom in scene units (the waterline is 0).",
+ "tiers": [
+  {
+   "n": 1,
+   "name": "Above the water",
+   "y0": 9,
+   "y1": 1,
+   "hid": "everyone-has-heard-of-these",
+   "h": "Everyone has heard of these",
+   "lead": "Seven ciphers from films, true-crime documentaries and school projects. Each one has a second story under it.",
+   "try": {
+    "id": "caesar",
+    "label": "shift a message the way Caesar did"
+   },
+   "items": [
+    {
+     "id": "caesar",
+     "title": "The Caesar cipher",
+     "yr": "1st century BC",
+     "body": [
+      "Suetonius says Julius Caesar wrote confidential letters by putting each letter three places further down the alphabet, D for A. Less often told: Augustus used a shift of one and did not wrap around, writing AA for X."
+     ],
+     "src": "Suetonius, <i>Divus Julius</i> 56.6 and <i>Divus Augustus</i> 88; David Kahn, <i>The Codebreakers</i> (1967), ch. 2.",
+     "site": {
+      "href": "secret.html",
+      "text": "seal your own letter in a real historical cipher"
+     }
+    },
+    {
+     "id": "enigma",
+     "title": "Enigma",
+     "yr": "1932&ndash;1945",
+     "body": [
+      "Bletchley Park gets the credit, but the Polish Cipher Bureau broke Enigma first. In December 1932 Marian Rejewski worked out the wiring of the rotors with permutation theory and documents a German spy had sold to France. Poland handed its methods and replica machines to Britain and France at Pyry in July 1939, five weeks before the invasion."
+     ],
+     "src": "Marian Rejewski, &ldquo;How Polish mathematicians deciphered the Enigma&rdquo;, <i>Annals of the History of Computing</i> 3 (1981); Kahn, <i>Seizing the Enigma</i> (1991)."
+    },
+    {
+     "id": "zodiac",
+     "title": "The Zodiac Killer&rsquo;s ciphers",
+     "yr": "1969&ndash;2020",
+     "body": [
+      "The 408-symbol cipher was read within days in August 1969 by a schoolteacher, Donald Harden, and his wife Bettye. The 340-symbol cipher held out for 51 years, until David Oranchak, Sam Blake and Jarl Van Eycke solved it in December 2020. It was a homophonic substitution whose text had been written out in diagonal steps, which is why ordinary solvers failed."
+     ],
+     "src": "FBI San Francisco statement, 11 December 2020; David Oranchak&rsquo;s announcement of the solution, December 2020."
+    },
+    {
+     "id": "mary",
+     "title": "Mary, Queen of Scots",
+     "yr": "1586",
+     "body": [
+      "Walsingham&rsquo;s decipherer Thomas Phelippes read the cipher letters smuggled to Mary in beer barrels, including her reply approving the Babington plot, and added a forged postscript asking for the names of the conspirators. Her cipher was a nomenclator: an alphabet with extra signs for common words and names. She was executed in February 1587."
+     ],
+     "src": "John Guy, <i>My Heart Is My Own</i> (2004); Kahn, <i>The Codebreakers</i>, ch. 4.",
+     "site": {
+      "href": "hamilton1569.html",
+      "text": "Mary&rsquo;s cipher letter to Archbishop Hamilton, 1569"
+     }
+    },
+    {
+     "id": "voynich",
+     "title": "The Voynich manuscript",
+     "yr": "c. 1404&ndash;1438",
+     "body": [
+      "The vellum was radiocarbon-dated at the University of Arizona in 2009 to between 1404 and 1438, which, with a letter about the book from 1665 or 1666, makes it very unlikely that Voynich himself forged it in the 1910s. Its text behaves like a language in some tests and unlike any language in others. No proposed reading has been accepted."
+     ],
+     "src": "Beinecke Library, Yale, MS 408; René Zandbergen, <i>voynich.nu</i>.",
+     "site": {
+      "href": "voynich.html",
+      "text": "statistical tests on the Voynich text"
+     }
+    },
+    {
+     "id": "codetalkers",
+     "title": "The Navajo code talkers",
+     "yr": "1942&ndash;1945",
+     "body": [
+      "About four hundred Navajo Marines passed messages in the Pacific in a code built on their language, and it was never broken. They were not the first. In October 1918, Choctaw soldiers of the 36th Division were already passing orders by field telephone in the Meuse-Argonne."
+     ],
+     "src": "National WWII Museum; U.S. Army Center of Military History; William C. Meadows, <i>The Comanche Code Talkers of World War II</i> (2002)."
+    },
+    {
+     "id": "kryptos",
+     "title": "Kryptos",
+     "yr": "1990&ndash;",
+     "body": [
+      "Jim Sanborn&rsquo;s sculpture at CIA headquarters has four sections. The first three were solved in the 1990s. In September 2025 two writers found the plaintext of the fourth among Sanborn&rsquo;s papers at the Smithsonian. Sanborn says they did not decipher it, and in November 2025 his Kryptos archive sold at auction for $962,500. The answer has not been published."
+     ],
+     "src": "Bruce Schneier, &ldquo;Part Four of the Kryptos Sculpture&rdquo; (October 2025); RR Auction, sale of November 2025.",
+     "site": {
+      "href": "top25.html",
+      "text": "the top 25 unsolved ciphers"
+     }
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "name": "At the waterline",
+   "y0": 1,
+   "y1": -15,
+   "hid": "the-documentary-layer",
+   "h": "The documentary layer",
+   "lead": "A telegram that helped bring America into a war, a pamphlet about buried gold, a note to a young woman that nobody can read. Famous among people who watch history documentaries, and often told wrongly.",
+   "try": {
+    "id": "pigpen",
+    "label": "write a word in pigpen"
+   },
+   "items": [
+    {
+     "id": "vigenere",
+     "title": "&ldquo;The indecipherable cipher&rdquo;",
+     "yr": "1553",
+     "body": [
+      "The cipher named after Blaise de Vigenère was published by Giovan Battista Bellaso in 1553, with an easy-to-remember key word. Vigenère&rsquo;s own invention, in 1586, was the stronger autokey. Charles Babbage broke the repeating-key cipher around 1854 but never published, and Friedrich Kasiski published a general method in 1863."
+     ],
+     "src": "Bellaso, <i>La cifra del Sig. Giovan Battista Bellaso</i> (1553); Vigenère, <i>Traicté des chiffres</i> (1586); Kahn, ch. 4 and 6."
+    },
+    {
+     "id": "zimmermann",
+     "title": "The Zimmermann telegram",
+     "yr": "1917",
+     "body": [
+      "Germany offered Mexico an alliance against the United States. In Room 40 of the British Admiralty, Nigel de Grey and William Montgomery read it. To hide that Britain was reading American cables, they obtained the copy re-sent in an older code from Washington to Mexico City and showed the Americans that one. The United States entered the war that April."
+     ],
+     "src": "Thomas Boghardt, <i>The Zimmermann Telegram</i> (2012); Kahn, ch. 9.",
+     "site": {
+      "href": "bernstorff1917.html",
+      "text": "Bernstorff&rsquo;s telegram No. 205, 1917"
+     }
+    },
+    {
+     "id": "beale",
+     "title": "The Beale papers",
+     "yr": "1885",
+     "body": [
+      "A Virginia pamphlet printed three number ciphers said to give the place of buried gold. The second reads if each number stands for the first letter of that word in the Declaration of Independence. The other two have never been read. Decoded the same way, the first gives strings like ABFDEFGHIIJKLMMNOHPP, which most cryptanalysts take as the mark of a hoax."
+     ],
+     "src": "James J. Gillogly, &ldquo;The Beale Cipher: A Dissenting Opinion&rdquo;, <i>Cryptologia</i> 4 (1980).",
+     "site": {
+      "href": "top25.html",
+      "text": "the top 25 unsolved ciphers"
+     }
+    },
+    {
+     "id": "dorabella",
+     "title": "The Dorabella cipher",
+     "yr": "1897",
+     "body": [
+      "Edward Elgar sent 87 little semicircles in three lines to Dora Penny, the &ldquo;Dorabella&rdquo; of his Enigma Variations, on 14 July 1897. She never read them, and nobody has since. Elgar was a keen amateur cryptographer, so it may well be a real cipher, perhaps with a private joke in it."
+     ],
+     "src": "Mrs Richard Powell (Dora Penny), <i>Edward Elgar: Memories of a Variation</i> (1937).",
+     "site": {
+      "href": "dorabella.html",
+      "text": "the Dorabella cipher, attempted"
+     }
+    },
+    {
+     "id": "adfgvx",
+     "title": "ADFGVX",
+     "yr": "1918",
+     "body": [
+      "Only six letters, chosen because they sound unalike in Morse. Each letter of the message became a pair of them, and the pairs were then shuffled by a key word. The French cryptanalyst Georges Painvin broke a key of early June 1918 after weeks of work in which, Kahn says, he lost some fifteen kilos. The message showed where Ludendorff would attack next."
+     ],
+     "src": "Kahn, ch. 10; Lasry, Niebel, Kopal, Wacker, &ldquo;Deciphering ADFGVX messages from the Eastern Front of World War I&rdquo;, <i>Cryptologia</i> 41 (2017).",
+     "site": {
+      "href": "adfgvx.html",
+      "text": "twenty-two garbled ADFGVX messages of November 1918"
+     }
+    },
+    {
+     "id": "playfair",
+     "title": "The Playfair cipher",
+     "yr": "1854",
+     "body": [
+      "Invented by Charles Wheatstone and named after his friend Lyon Playfair, who promoted it. It enciphers letters two at a time from a 5&times;5 square, which flattens the letter counts that break simple ciphers. The British used it in the Boer War and the First World War."
+     ],
+     "src": "Kahn, ch. 6."
+    },
+    {
+     "id": "scytale",
+     "title": "The scytale",
+     "yr": "5th century BC?",
+     "body": [
+      "Every textbook calls the Spartan baton the first cipher device: wind a strip round a rod, write along it, unwind. The earliest sources only mention a message stick. The use as a cipher is first described centuries later, and Thomas Kelly argued that the cipher story may be a later invention."
+     ],
+     "src": "Thomas Kelly, &ldquo;The Myth of the Skytale&rdquo;, <i>Cryptologia</i> 22 (1998)."
+    },
+    {
+     "id": "pigpen",
+     "title": "Pigpen",
+     "yr": "1587",
+     "body": [
+      "The grid alphabet sold as the &ldquo;Freemasons&rsquo; cipher&rdquo; was in use long before eighteenth-century lodges took it up. In 1587 a servant of Walsingham wrote from the fleet sent to relieve Sluys in a three-grid pigpen."
+     ],
+     "src": "British Library, Harley MS 287 ff. 39&ndash;40.",
+     "site": {
+      "href": "needham1587.html",
+      "text": "Francis Needham to Walsingham, 1587"
+     }
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Shallow water",
+   "y0": -15,
+   "y1": -32,
+   "hid": "where-the-enthusiasts-swim",
+   "h": "Where the enthusiasts swim",
+   "lead": "The inventors, the first codebreaking manuals and the people who read other people&rsquo;s post. Popular books on cryptography usually get this far.",
+   "try": {
+    "id": "count",
+    "label": "break a cipher by counting its letters"
+   },
+   "items": [
+    {
+     "id": "alkindi",
+     "title": "Al-Kindi and frequency analysis",
+     "yr": "9th century",
+     "body": [
+      "The oldest known description of how to break a cipher by counting letters is in the Baghdad philosopher al-Kindi&rsquo;s <i>Risāla fī istikhrāj al-muʿammā</i>, &ldquo;On deciphering cryptographic messages&rdquo;. The treatise was found in the Süleymaniye library in Istanbul and published in 1987."
+     ],
+     "src": "M. Mrayati, Y. Meer Alam, M. H. at-Tayyan, <i>Arabic Origins of Cryptology</i>, vol. 1 (2003)."
+    },
+    {
+     "id": "alberti",
+     "title": "Alberti&rsquo;s cipher disk",
+     "yr": "1466&ndash;67",
+     "body": [
+      "The architect Leon Battista Alberti described two concentric disks of letters. Turning the inner one every few words changed the cipher alphabet, which is the first polyalphabetic cipher in the West. He also put the numbers 1 to 4 on the disk and used them for code words, then enciphered them with the rest: the first enciphered code."
+     ],
+     "src": "Alberti, <i>De componendis cifris</i> (1466&ndash;67); Kahn, ch. 4."
+    },
+    {
+     "id": "trithemius",
+     "title": "Trithemius&rsquo;s angels",
+     "yr": "1499&ndash;1606",
+     "body": [
+      "The abbot Johannes Trithemius wrote the first printed book on cryptography, the <i>Polygraphia</i> (1518). His <i>Steganographia</i> looked like a manual for sending messages by summoning spirits, and it was put on the Index. In 1996 and 1998 Thomas Ernst and Jim Reeds showed that the number tables of its third book are themselves enciphered messages."
+     ],
+     "src": "Jim Reeds, &ldquo;Solved: The Ciphers in Book III of Trithemius&rsquo;s Steganographia&rdquo;, <i>Cryptologia</i> 22 (1998); Thomas Ernst, <i>Daphnis</i> 25 (1996)."
+    },
+    {
+     "id": "greatcipher",
+     "title": "The Great Cipher of Louis XIV",
+     "yr": "1680s&ndash;1890s",
+     "body": [
+      "Antoine and Bonaventure Rossignol built a code of about 587 numbers for syllables, with traps such as a number that cancels the one before it. Nobody could read the letters written in it for two hundred years, until Étienne Bazeries broke it in the 1890s. His claim that one letter names the Man in the Iron Mask is not accepted by historians."
+     ],
+     "src": "Kahn, ch. 5; Bazeries, <i>Les Chiffres secrets dévoilés</i> (1901)."
+    },
+    {
+     "id": "copiale",
+     "title": "The Copiale cipher",
+     "yr": "18th century",
+     "body": [
+      "A 105-page bound book with about 75,000 handwritten characters, abstract signs mixed with Roman and Greek letters. In 2011 Kevin Knight, Beáta Megyesi and Christiane Schaefer found that the plain Roman letters only marked the breaks between words, while the accented letters and the signs spelled German: the initiation ritual of the Oculists, a secret society whose new members had a hair plucked from their eyebrow as a mock eye operation."
+     ],
+     "src": "Knight, Megyesi and Schaefer, &ldquo;The Copiale Cipher&rdquo;, <i>Proceedings of the 4th Workshop on Building and Using Comparable Corpora</i>, ACL (2011)."
+    },
+    {
+     "id": "vienna",
+     "title": "The black chamber of Vienna",
+     "yr": "18th century",
+     "body": [
+      "In Vienna the post for the embassies went first to the Geheime Kabinets-Kanzlei. The bags arrived at seven in the morning. The letters were opened, copied, resealed and back in the post by about half past nine, and the copies were deciphered at leisure."
+     ],
+     "src": "Kahn, ch. 5."
+    },
+    {
+     "id": "friedman",
+     "title": "Elizebeth Smith Friedman",
+     "yr": "1920s&ndash;1940s",
+     "body": [
+      "She broke the codes of Prohibition rum-runners for the Coast Guard. In the Second World War her unit read the Enigma traffic of German spy networks in South America, while J. Edgar Hoover&rsquo;s FBI took the public credit. Her part was secret until long after her death."
+     ],
+     "src": "Jason Fagone, <i>The Woman Who Smashed Codes</i> (2017)."
+    },
+    {
+     "id": "wheel",
+     "title": "Jefferson&rsquo;s wheel cypher",
+     "yr": "c. 1795",
+     "body": [
+      "Thomas Jefferson described a stack of 36 wooden disks, each with a shuffled alphabet on its rim. The idea was forgotten, reinvented by Étienne Bazeries in 1891, and adopted by the U.S. Army as the M-94 in 1922, more than a century after Jefferson."
+     ],
+     "src": "Kahn, ch. 7; Library of Congress, Jefferson Papers.",
+     "site": {
+      "href": "jefferson1787.html",
+      "text": "Jefferson&rsquo;s Code No. 11, 1786&ndash;1791"
+     }
+    },
+    {
+     "id": "venona",
+     "title": "Venona",
+     "yr": "1943&ndash;1980",
+     "body": [
+      "A one-time pad is unbreakable if each page is used once. In 1942 a Soviet factory under wartime pressure printed some pages twice. U.S. Army codebreakers, starting in 1943, used the repeats to read parts of about three thousand messages, which exposed Klaus Fuchs, the Rosenbergs and the Cambridge spies. The programme stayed secret until 1995."
+     ],
+     "src": "Robert L. Benson, <i>The Venona Story</i>, NSA Center for Cryptologic History (2001)."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Deep water",
+   "y0": -32,
+   "y1": -50,
+   "hid": "the-cipher-that-ran-europe",
+   "h": "The cipher that ran Europe",
+   "lead": "For about four hundred years, kings, popes and ambassadors used one kind of cipher. Hardly anyone outside the field knows its name: the nomenclator.",
+   "try": {
+    "id": "nomenclator",
+    "label": "encipher a line with a real key of 1565"
+   },
+   "items": [
+    {
+     "id": "nomenclator",
+     "title": "The nomenclator",
+     "yr": "c. 1400&ndash;1850",
+     "body": [
+      "A cipher alphabet, often with several signs for each common letter, joined to a list of code signs for names, places and frequent words: the Pope might be 22, the King of Spain a triangle. Nearly every enciphered letter in Europe&rsquo;s archives from these centuries uses one. Each ambassador usually had his own, and a lost key can leave a whole embassy&rsquo;s letters unread."
+     ],
+     "src": "Kahn, ch. 3; Beáta Megyesi et al., &ldquo;Historical Cryptology&rdquo;, ch. 3 of Bernhard Esslinger, <i>Learning and Experiencing Cryptography with CrypTool and SageMath</i> (2023).",
+     "site": {
+      "href": "key-evolution.html",
+      "text": "how cipher keys changed, 1400 to 1949"
+     }
+    },
+    {
+     "id": "mantua",
+     "title": "The first homophones",
+     "yr": "1401",
+     "body": [
+      "The oldest known key that gives several signs to the same letter was made in Mantua in 1401 for correspondence with one Simeone de Crema. Each vowel has extra signs, so that counting letters no longer gives the vowels away. Codebreaking by frequency must already have been a threat in Italy by then."
+     ],
+     "src": "Aloys Meister, <i>Die Anfänge der modernen diplomatischen Geheimschrift</i> (1902); Kahn, ch. 3.",
+     "site": {
+      "href": "mutiliana1428.html",
+      "text": "Forlì to Gianfrancesco Gonzaga, 1428"
+     }
+    },
+    {
+     "id": "soro",
+     "title": "Giovanni Soro of Venice",
+     "yr": "1506&ndash;1544",
+     "body": [
+      "Venice appointed Soro cipher secretary in 1506, and he is often called the first great Western cryptanalyst. He read the ciphers of Milan, the Empire and the Pope. Venice kept its cipher secretaries in the Doge&rsquo;s Palace and trained their successors there."
+     ],
+     "src": "Kahn, ch. 3; Paolo Preto, <i>I servizi segreti di Venezia</i> (1994)."
+    },
+    {
+     "id": "viete",
+     "title": "Viète and the sorcery complaint",
+     "yr": "1590",
+     "body": [
+      "François Viète, one of the founders of algebra, read Spanish cipher letters for Henri IV. When Philip II found out, he complained to the Pope that the French could only have done it by black magic. The Pope&rsquo;s own cipher office had been reading Spanish letters too, and nothing came of it."
+     ],
+     "src": "Kahn, ch. 4."
+    },
+    {
+     "id": "rossignol",
+     "title": "Rossignol at Réalmont",
+     "yr": "1628",
+     "body": [
+      "During the siege of the Huguenot town of Réalmont, a young mathematician, Antoine Rossignol, deciphered an intercepted letter the same day. It said the town was out of munitions. The town surrendered and Richelieu took Rossignol into his service. He and his son founded the French tradition of state cryptology."
+     ],
+     "src": "Kahn, ch. 5.",
+     "site": {
+      "href": "richelieu.html",
+      "text": "Cardinal Richelieu to Rancé, 1629"
+     }
+    },
+    {
+     "id": "wallis",
+     "title": "John Wallis",
+     "yr": "1643&ndash;1703",
+     "body": [
+      "The Oxford mathematician who gave us the symbol &infin; deciphered intercepted letters for Parliament from 1643, and later for William III. When Leibniz asked for Hanoverians to be trained, Wallis held back, so as not to let the art leave England."
+     ],
+     "src": "Philip Beeley and Christoph Scriba (eds.), <i>The Correspondence of John Wallis</i> (2003&ndash;); Kahn, ch. 5."
+    },
+    {
+     "id": "deciphering",
+     "title": "England&rsquo;s Deciphering Branch",
+     "yr": "1716&ndash;1844",
+     "body": [
+      "For more than a century the decipherers to the King were the Willes family. Edward Willes became Bishop of Bath and Wells and kept the work, and so did his sons. The branch was closed in 1844 after it came out that the post office had opened the letters of the Italian exile Giuseppe Mazzini."
+     ],
+     "src": "Kenneth Ellis, <i>The Post Office in the Eighteenth Century</i> (1958)."
+    },
+    {
+     "id": "argenti",
+     "title": "The Argenti, papal cipher secretaries",
+     "yr": "c. 1590&ndash;1605",
+     "body": [
+      "Giovanni Battista Argenti and his nephew Matteo made the Pope&rsquo;s ciphers in the late sixteenth century. Matteo left a long manual describing papal practice: alphabets mixed by a key word, nulls, and code words for the names of popes and princes."
+     ],
+     "src": "Aloys Meister, <i>Die Geheimschrift im Dienste der päpstlichen Kurie</i> (1906); Kahn, ch. 3.",
+     "site": {
+      "href": "vatican.html",
+      "text": "Cardinal Farnese to the nuncio Poggio, 1542"
+     }
+    },
+    {
+     "id": "scovell",
+     "title": "The Great Paris Cipher",
+     "yr": "1811&ndash;1813",
+     "body": [
+      "Napoleon&rsquo;s armies in Spain used a code of about 1,400 numbers. George Scovell, an officer on Wellington&rsquo;s staff, rebuilt it from captured letters, and by the end of 1812 Wellington could read the letters between King Joseph and his marshals."
+     ],
+     "src": "Mark Urban, <i>The Man Who Broke Napoleon&rsquo;s Codes</i> (2001).",
+     "site": {
+      "href": "napoleon.html",
+      "text": "King Joseph to Napoleon, December 1812"
+     }
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "name": "The abyss",
+   "y0": -50,
+   "y1": -68,
+   "hid": "where-the-archives-are",
+   "h": "Where the archives are",
+   "lead": "Letters sealed in the sixteenth century are still being read for the first time, some of them in this decade. The work is slow: find the letter, transcribe every sign, then rebuild a key that no one has seen for four hundred years.",
+   "try": {
+    "id": "climb",
+    "label": "watch a search rebuild a lost key"
+   },
+   "items": [
+    {
+     "id": "unread",
+     "title": "The unread letters",
+     "yr": "today",
+     "body": [
+      "Nobody knows how many enciphered letters lie in Simancas, the Vatican, Venice, Vienna, Paris and London, because nobody has counted them. Many were never deciphered, or their decipherment is lost. The DECODE database, built up at Uppsala since the late 2010s, is the first attempt to gather them, with images and keys."
+     ],
+     "src": "Megyesi et al., &ldquo;Decryption of historical manuscripts: the DECODE project&rdquo;, <i>Cryptologia</i> 44 (2020).",
+     "site": {
+      "href": "catalogue.html",
+      "text": "the catalogue of open ciphers"
+     }
+    },
+    {
+     "id": "marylost",
+     "title": "Mary Stuart&rsquo;s lost letters",
+     "yr": "2023",
+     "body": [
+      "In the Bibliothèque nationale de France, George Lasry, Norbert Biermann and Satoshi Tomokiyo found 57 cipher letters filed as Italian documents. They were Mary&rsquo;s letters from captivity to the French ambassador Castelnau, 1578&ndash;1584. A computer search recovered the key, and hand work did the rest."
+     ],
+     "src": "Lasry, Biermann, Tomokiyo, &ldquo;Deciphering Mary Stuart&rsquo;s lost letters from 1578&ndash;1584&rdquo;, <i>Cryptologia</i> 47 (2023)."
+    },
+    {
+     "id": "charlesv",
+     "title": "Charles V&rsquo;s letter to Saint-Mauris",
+     "yr": "1547 / 2022",
+     "body": [
+      "A cipher letter of the Emperor to his ambassador in France had sat in the Bibliothèque Stanislas in Nancy. In 2022 Cécile Pierrot and the historian Camille Desenclos deciphered it. It mentions rumours of a plot to murder Charles."
+     ],
+     "src": "Inria and CNRS press release, 23 November 2022."
+    },
+    {
+     "id": "ljs51",
+     "title": "A lost solution, found again",
+     "yr": "c. 1330&ndash;1370 / 2026",
+     "body": [
+      "Penn LJS 51 is a Mamluk secretary&rsquo;s own account of the cipher verses he traded with colleagues: a message in an alphabet made up for the occasion, then his solution. On the last page, Ibn al-Qabāqibī&rsquo;s seven lines of 22 signs stand without one, because the book breaks off. This site rebuilt the key from five red letters, a repeated word and the metre: two love verses, one damaged word unread."
+     ],
+     "src": "University of Pennsylvania, Kislak Center, LJS 51, f. 106v (OPenn); corrections by Alan Elbaum, 23 November 2026.",
+     "site": {
+      "href": "qaysarani1350.html",
+      "text": "Ibn al-Qabāqibī&rsquo;s cipher verses, the full write-up"
+     }
+    },
+    {
+     "id": "cryptiana",
+     "title": "Cryptiana",
+     "yr": "2000s&ndash;",
+     "body": [
+      "Satoshi Tomokiyo&rsquo;s website is one person&rsquo;s reference work of hundreds of historical keys and decipherments, from Renaissance Italy to the American Revolution. On it, &ldquo;undeciphered&rdquo; means that no decipherment of the time survives, not that nobody has read the letter."
+     ],
+     "src": "Satoshi Tomokiyo, <i>Cryptiana: Articles on Historical Cryptography</i>."
+    },
+    {
+     "id": "metaheur",
+     "title": "Hill-climbing the past",
+     "yr": "2018",
+     "body": [
+      "Ciphertext-only attacks now use search methods such as hill-climbing and simulated annealing: guess a key, score the decryption against a language model, change the key slightly, keep what scores better. George Lasry&rsquo;s thesis set this out for transposition ciphers, ADFGVX, the Hagelin M-209, the Chaocipher, Enigma and Playfair. The same approach read the Mary Stuart letters."
+     ],
+     "src": "George Lasry, <i>A Methodology for the Cryptanalysis of Classical Ciphers with Search Metaheuristics</i>, Kassel University Press (2018).",
+     "site": {
+      "href": "glossary.html",
+      "text": "how each cipher was solved, and the terms used"
+     }
+    },
+    {
+     "id": "chaocipher",
+     "title": "The Chaocipher",
+     "yr": "1918&ndash;2010",
+     "body": [
+      "John F. Byrne, a friend of James Joyce, built a cipher device in a cigar box and tried for decades to sell it to the U.S. Navy and State Department, publishing challenge texts no one could break. His family gave the device to the National Cryptologic Museum, and Moshe Rubin published how it worked in 2010."
+     ],
+     "src": "Moshe Rubin, &ldquo;Chaocipher Revealed: The Algorithm&rdquo; (2010); John F. Byrne, <i>Silent Years</i> (1953)."
+    },
+    {
+     "id": "telegraph",
+     "title": "Telegraph codebooks",
+     "yr": "1870s&ndash;1930s",
+     "body": [
+      "Telegrams were charged by the word, so merchants bought codebooks in which one word stood for a whole phrase. The wool dealer Frank Primrose sent his agent the code word BAY; it arrived as BUY, and the purchases that followed cost him a large sum. In <i>Primrose v. Western Union</i> (1894) the Supreme Court held the company was liable only for the cost of the telegram."
+     ],
+     "src": "<i>Primrose v. Western Union Telegraph Co.</i>, 154 U.S. 1 (1894).",
+     "site": {
+      "href": "sunyatsen.html",
+      "text": "the Swatow telegram to Sun Yat-sen, 1916"
+     }
+    },
+    {
+     "id": "confederate",
+     "title": "The Confederacy&rsquo;s Vigenère",
+     "yr": "1861&ndash;1865",
+     "body": [
+      "The South used the Vigenère cipher with a handful of key phrases, among them MANCHESTER BLUFF, COMPLETE VICTORY and COME RETRIBUTION, and often left the word breaks in. Union telegraphers read much of it."
+     ],
+     "src": "Kahn, ch. 7.",
+     "site": {
+      "href": "johnston1863.html",
+      "text": "Johnston to Seddon during the siege of Vicksburg, 1863"
+     }
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "name": "The trench",
+   "y0": -68,
+   "y1": -88,
+   "hid": "older-than-the-codebooks",
+   "h": "Older than the codebooks",
+   "lead": "Tombs, clay tablets, scripture, poems and swords. The first secret writing is older than the word &ldquo;cipher&rdquo;, and much of it was not hiding anything from enemies.",
+   "try": {
+    "id": "atbash",
+    "label": "turn the alphabet round, as in Jeremiah"
+   },
+   "items": [
+    {
+     "id": "khnumhotep",
+     "title": "The tomb of Khnumhotep II",
+     "yr": "c. 1900 BC",
+     "body": [
+      "In a tomb at Beni Hasan in Egypt, a scribe wrote part of the inscription with unusual hieroglyphs in place of the ordinary ones. It was meant to impress, not to hide anything, but Kahn calls it the first deliberate transformation of writing, where the history of cryptology begins."
+     ],
+     "src": "Kahn, ch. 2."
+    },
+    {
+     "id": "glaze",
+     "title": "A potter&rsquo;s secret recipe",
+     "yr": "c. 1500 BC",
+     "body": [
+      "A small cuneiform tablet from Seleucia on the Tigris gives a formula for pottery glaze. The scribe wrote the signs in their rarest sound values, apparently to keep a trade secret from rivals."
+     ],
+     "src": "Kahn, ch. 2."
+    },
+    {
+     "id": "atbash",
+     "title": "Atbash in the Book of Jeremiah",
+     "yr": "6th century BC",
+     "body": [
+      "Atbash swaps the first letter of the Hebrew alphabet with the last, the second with the second-to-last, and so on. In Jeremiah, &ldquo;Sheshach&rdquo; (25:26, 51:41) is Babel written in Atbash, and &ldquo;Leb Kamai&rdquo; (51:1) is Kasdim, the Chaldeans."
+     ],
+     "src": "Kahn, ch. 2; standard commentaries on Jeremiah."
+    },
+    {
+     "id": "kamasutra",
+     "title": "Secret writing in the Kama Sutra",
+     "yr": "c. 3rd century",
+     "body": [
+      "Vatsyayana&rsquo;s list of the 64 arts includes <i>mlecchita-vikalpa</i>, the art of secret writing. A later commentator describes a substitution in which letters are swapped in pairs."
+     ],
+     "src": "Kahn, ch. 2."
+    },
+    {
+     "id": "mamluk",
+     "title": "Ciphers of the Mamluk chancery",
+     "yr": "14th century",
+     "body": [
+      "Ibn ad-Durayhim (1312&ndash;1361) wrote a treatise with tables of letter frequency and a worked example of breaking a cipher. It survives because al-Qalqashandi copied it into his chancery manual in 1412. Secretaries of the period also wrote love poems in cipher and set them to each other as puzzles, like the leaf of Penn LJS 51 drifting in the abyss."
+     ],
+     "src": "Mrayati, Meer Alam, at-Tayyan, <i>Arabic Origins of Cryptology</i>, vol. 2&ndash;3; al-Qalqashandi, <i>Ṣubḥ al-aʿshā</i>.",
+     "site": {
+      "href": "qaysarani1350.html",
+      "text": "Ibn al-Qabāqibī&rsquo;s cipher verses, about 1330&ndash;1370"
+     }
+    },
+    {
+     "id": "benedict",
+     "title": "An antipope&rsquo;s cipher letters",
+     "yr": "1399&ndash;1403",
+     "body": [
+      "During the Great Schism, Benedict XIII, the Avignon pope, wrote to his confidant in Barcelona in cipher. Aloys Meister reported the letters in 1906 without a decipherment. A Barcelona canon, Puig y Puig, deciphered and printed them in 1920, and the book was then largely forgotten."
+     ],
+     "src": "Sebastián Puig y Puig, <i>Pedro de Luna, último papa de Aviñón</i> (1920).",
+     "site": {
+      "href": "benedict1399.html",
+      "text": "Benedict XIII&rsquo;s cipher letters to Francesc Climent"
+     }
+    },
+    {
+     "id": "equatorie",
+     "title": "Chaucer&rsquo;s cipher?",
+     "yr": "1393",
+     "body": [
+      "A Middle English treatise on an astronomical instrument, the <i>Equatorie of the Planetis</i>, has short passages in a cipher alphabet. In 1955 Derek Price attributed it to Chaucer, which would make them Chaucer&rsquo;s ciphers. Kari Anne Rand has since argued convincingly that the author was the monk John Westwyk."
+     ],
+     "src": "Kari Anne Rand, &ldquo;The authorship of The Equatorie of the Planetis revisited&rdquo;, <i>Studia Neophilologica</i> 87 (2015); Cambridge, Peterhouse MS 75.I."
+    },
+    {
+     "id": "lingua",
+     "title": "Hildegard&rsquo;s unknown language",
+     "yr": "12th century",
+     "body": [
+      "Hildegard of Bingen wrote down a <i>Lingua ignota</i> of about a thousand invented words, with its own alphabet of 23 letters. It is not a cipher, but it is one of the oldest constructed languages and secret alphabets known, and its purpose is still debated."
+     ],
+     "src": "Sarah Higley, <i>Hildegard of Bingen&rsquo;s Unknown Language</i> (2007)."
+    },
+    {
+     "id": "witham",
+     "title": "The sword inscriptions",
+     "yr": "c. 1250&ndash;1330",
+     "body": [
+      "Medieval swords sometimes carry strings of letters inlaid in the blade that spell no word, like the eighteen gold letters on the River Witham sword in the British Museum. They are often read as the first letters of the words of a prayer. None has a sure reading."
+     ],
+     "src": "British Museum, 1858,1116.4.",
+     "site": {
+      "href": "witham1250.html",
+      "text": "the River Witham sword inscription, attempted"
+     }
+    },
+    {
+     "id": "rok",
+     "title": "Cipher runes",
+     "yr": "c. 800",
+     "body": [
+      "The Rök runestone in Sweden carries the longest runic inscription known, and parts of it are in cipher runes: runes replaced by their position in the rune row, and passages written in an older alphabet."
+     ],
+     "src": "Rundata, Ög 136; Per Holmberg et al., &ldquo;The Rök Runestone and the End of the World&rdquo;, <i>Futhark</i> 9&ndash;10 (2020).",
+     "site": {
+      "href": "rok800.html",
+      "text": "the cipher runes of the Rök stone"
+     }
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "name": "The bottom",
+   "y0": -88,
+   "y1": -112,
+   "hid": "what-nobody-has-read",
+   "h": "What nobody has read",
+   "lead": "Writing systems whose language is lost, books in unknown scripts, and the letters in archives that no one has read yet. Some may never be read. One of them was, in 2022.",
+   "try": {
+    "id": "draw",
+    "label": "draw a letter nobody has read"
+   },
+   "items": [
+    {
+     "id": "lineara",
+     "title": "Linear A",
+     "yr": "c. 1800&ndash;1450 BC",
+     "body": [
+      "The Minoan script of Crete. Many signs can be sounded out with the values of the later Linear B, so the texts can be pronounced roughly, but the language behind them is unknown."
+     ],
+     "src": "John Younger, <i>Linear A Texts in Phonetic Transcription</i>; Ester Salgarella, <i>Aegean Linear Script(s)</i> (2020)."
+    },
+    {
+     "id": "indus",
+     "title": "The Indus script",
+     "yr": "c. 2600&ndash;1900 BC",
+     "body": [
+      "Several thousand inscribed seals and objects, most of them only about five signs long. There is no bilingual text and no agreement on the language, and some scholars have argued that the signs are not writing at all."
+     ],
+     "src": "Asko Parpola, <i>Deciphering the Indus Script</i> (1994); Farmer, Sproat and Witzel, <i>EJVS</i> 11 (2004)."
+    },
+    {
+     "id": "rongorongo",
+     "title": "Rongorongo",
+     "yr": "15th century?",
+     "body": [
+      "About two dozen inscribed wooden objects from Rapa Nui (Easter Island). In 2024 radiocarbon dating put the wood of one tablet in the fifteenth century, before European contact, which supports an independent invention of writing on the island."
+     ],
+     "src": "Silvia Ferrara et al., &ldquo;The invention of writing on Rapa Nui&rdquo;, <i>Scientific Reports</i> 14 (2024)."
+    },
+    {
+     "id": "phaistos",
+     "title": "The Phaistos disc",
+     "yr": "c. 1700 BC?",
+     "body": [
+      "A clay disc from Crete with about 240 signs stamped in a spiral, found in 1908: some of the earliest printing with movable stamps. There is only one such text, which is probably too little ever to read it."
+     ],
+     "src": "Yves Duhoux, <i>Le disque de Phaestos</i> (1977)."
+    },
+    {
+     "id": "rohonc",
+     "title": "The Rohonc Codex",
+     "yr": "surfaced 1838",
+     "body": [
+      "A book of 448 pages in an unknown script, with pictures, given to the Hungarian Academy of Sciences in 1838. Many readings have been proposed and none accepted, and its date and origin are disputed."
+     ],
+     "src": "Benedek Láng, &ldquo;Why Don&rsquo;t We Decipher an Outdated Cipher System? The Codex of Rohonc&rdquo;, <i>Cryptologia</i> 34 (2010)."
+    },
+    {
+     "id": "elamite",
+     "title": "Linear Elamite, read",
+     "yr": "2022",
+     "body": [
+      "For a century this script of ancient Iran was counted among the undeciphered. In 2022 François Desset and colleagues published a decipherment built on silver vessels with royal names. Not every detail is accepted, but it shows that &ldquo;undeciphered&rdquo; can end."
+     ],
+     "src": "Desset, Tabibzadeh, Kervran, Basello, Marchesi, &ldquo;The Decipherment of Linear Elamite Writing&rdquo;, <i>Zeitschrift für Assyriologie</i> 112 (2022)."
+    },
+    {
+     "id": "open",
+     "title": "The letters no one has read yet",
+     "yr": "now",
+     "body": [
+      "This site keeps a ledger of historical cipher letters and what became of them: <span data-ib=\"pages\">924</span> write-ups so far, and <span data-ib=\"open\">2,195</span> vetted ciphers in the catalogue still open. Each of them is a small light in the ice, warm where the text has been deciphered and cold where it has not, and the cold ones crowd down here. Click one to see what it is.",
+      "The lights on the sea floor are <span data-ib=\"leads\">355</span> more: candidates that archive sweeps have turned up and nobody has checked yet."
+     ],
+     "src": "The catalogue on this site, built from DECODE, Cryptiana, archive catalogues and our own sweeps.",
+     "site": {
+      "href": "catalogue.html",
+      "text": "pick an open cipher from the catalogue"
+     }
+    }
+   ]
+  }
+ ]
+}

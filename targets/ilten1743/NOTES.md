@@ -71,6 +71,32 @@ Plain-bar check: both entries pointed at `reading.md` (two letters, German clear
 `mar29_reading.md`, the German sentence with its three French runs (explicit 1.0; a mixed-language sentence the word
 lists cannot score, judged as a reader). Both keep read.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py ilten1743` apply the table (`key1743/decode_*.tsv`) to
+`ciphertext_feb26.txt` and `ciphertext_mar29.txt` and compare it with `feb26_reading.md` and `mar29_reading.md`, each
+letter as one run. The rule is decode1743.py's, with the table's own notes: blank numbers are nulls, 101 cancels the
+group before it, 453 repeats it, and 75? (digit lost) is an open code. The German clear text is left out on both sides.
+
+Many table entries list several forms ("au, x", "bon, ne, s", "general, aux", "france, ois", "ex-excellence"), and the
+table does not say which one a letter means. The adapter takes the listed form nearest the reading, and never a form
+the entry does not list. 53 of the 223 groups have such a choice, and for 23 of them the form taken is not the first
+one listed. This makes the check weaker than on a one-value key: an ending such as *instruction[s]* or *bonne* cannot
+fail. The second readings in the key files' note column (459 *fort* "? sort", long s against f) are declared as
+polyphony; *sorte* is the one word that uses one.
+
+Result: 142 of 152 words of the readings are the table's output (93.4%; 95.4% with i/y, *pais* read *pays*, and the
+declared *fort/sort*). 7 words differ in their letters, and 7 more places leave out a letter the table gives. None was
+marked before. 14 brackets were added (11 in `feb26_reading.md`, 3 in `mar29_reading.md`), no letter changed:
+- doubled consonants the cipher writes once: *ra[p]port* (ra-port), *au[s]si* twice (au-si);
+- letters supplied or changed: *subsist[a]nce* (subsi-ste-n-ce), *fere[z]* (f-er-es), *[mê]me* (750 is *me*),
+  *envoy[é]e* (259 is *envoy, e*);
+- a letter of the table left out, marked on the letter beside it: *D[u]* and *d[u]* three times (172 is *Duc*),
+  *dout[o]it* (doute-oit), *q[u]'il* (afinque-il), *d'[ê]tre* (de-et-re), and *d[e]s trouppes* (453 repeats *trouppes*;
+  the reading has it once).
+`reading.md`, which holds both letters with the clear text and notes, is not bracketed; its notes already name 172,
+453 and 101.
+
 ## Remaining gaps
 
 - Letter 1 p. 74 l. 3: group 75? (last digit lost in the binding; 751, a null, fits the stroke) and the 283 (r)

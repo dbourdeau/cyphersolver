@@ -1,0 +1,63 @@
+"""The results ledger (results.json, docs/_results.py): the README tables are written from it and stay in step."""
+import copy, pathlib, sys, unittest
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / 'docs'))
+import _results as R
+
+
+class Ledger(unittest.TestCase):
+    def test_records_are_well_formed(self):
+        self.assertEqual(R.problems(), [])
+
+    def test_readme_tables_match_the_ledger(self):
+        self.assertFalse(R.sync_readme(check=True), 'README.md Results tables differ from results.json: run python docs/_results.py')
+
+    def test_readme_round_trip(self):
+        # what the README shows parses back to the ledger: nothing is lost by writing the tables from the JSON
+        data, bad = R.from_readme()
+        self.assertEqual(bad, [])
+        self.assertEqual(data, R.load())
+
+    def test_rows_carry_links(self):
+        rows = R.rows()
+        self.assertEqual(len(rows), sum(len(s['rows']) for s in R.load()['sections']))
+        row = next(r for r in rows if 'write-up](' in r['where'] and 'targets/' in r['where'])
+        self.assertTrue(row['slugs'] and row['folders'] and row['dirs'])
+        self.assertIn(row['key'], R.KEYS)
+
+
+class Add(unittest.TestCase):
+    def setUp(self):
+        self.data = {'sections': [dict(key=k, heading=R.HEADING[k], intro='', rows=[],
+                                       columns=['Target', 'Date', 'State', 'Where'] if k == R.ACTIVE else
+                                       ['Target', 'Date', 'Landed', 'Extent', 'Result', 'Where']) for k in R.KEYS]}
+        self.rec = dict(target='**A → B**', date='1600', landed='2 Dec 2026', extent='partial', result='Half read.',
+                        where='[`targets/ab1600/`](targets/ab1600/) · [write-up](https://cyphersolver.com/ab1600.html)')
+
+    def test_add_goes_to_the_head(self):
+        R.add(self.data, 'ct', dict(self.rec, where='[`targets/zz/`](targets/zz/)'))
+        R.add(self.data, 'ct', self.rec)
+        self.assertEqual([r['target'] for r in R.section(self.data, 'ct')['rows']], ['**A → B**', '**A → B**'])
+        self.assertIn('ab1600', R.section(self.data, 'ct')['rows'][0]['where'])
+        self.assertEqual(R.problems(self.data), [])
+
+    def test_add_replaces_the_same_page_and_moves_it(self):
+        R.add(self.data, 'notsolved', dict(self.rec, extent='&mdash;'))
+        gone = R.add(self.data, 'known', dict(self.rec, extent='complete'))
+        self.assertEqual(len(gone), 1)
+        self.assertEqual(R.section(self.data, 'notsolved')['rows'], [])
+        self.assertEqual(R.section(self.data, 'known')['rows'][0]['extent'], 'complete')
+
+    def test_add_refuses_wrong_fields(self):
+        before = copy.deepcopy(self.data)
+        with self.assertRaises(SystemExit):
+            R.add(self.data, 'active', self.rec)
+        self.assertEqual(self.data, before)
+
+    def test_a_cell_cannot_break_the_table(self):
+        R.add(self.data, 'ct', dict(self.rec, result='a | b'))
+        self.assertTrue(R.problems(self.data))
+
+
+if __name__ == '__main__':
+    unittest.main()

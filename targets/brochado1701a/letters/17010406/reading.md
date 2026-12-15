@@ -1,0 +1,1 @@
+*(Aqui chegou sabbado a noite hum proprio com)* hum proiecto de liga *(q logo)* se asignou *(nam sey como se tomara)* nesa corte *(e na)* europa *(nestes termos V.S. tera bem que)* ouuir *(e nos teremos)* contra nos o uingatiuo [139]. […] *(O que me da mais pena he o pouco modo e aparelho que ha)* na nosa terra pera nos defendermos de grandes frotas e de [?muntas] bombas.

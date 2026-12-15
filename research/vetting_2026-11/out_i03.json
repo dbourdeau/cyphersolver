@@ -1,0 +1,58 @@
+{
+ "3966": {
+  "date": "2026-12-02",
+  "by": "claude leads review India batch i03",
+  "seen": {
+   "kind": "transcription",
+   "where": "IHRC Proceedings of Meetings vol. XVIII, paper 19, O. P. Bhatnagar, 'A Few Letters of Lord William Bentinck', archive.org in.ernet.dli.2015.281556, djvu text (offset about 388,000-390,100) read in context 2 Dec 2026",
+   "extent": "One specimen of about 40 number groups (9, 59, 54, 67, 66 ... 53, 70, 85, 47, 79, 50, 84, 90, 37, 100) is printed, with a clear-text run between the two blocks. Bhatnagar says the Bentinck-to-Grenville letter of 1 Dec 1806 is very long, 'goes on merely in figures', and that at least half a dozen letters of the twelve are in code.",
+   "cipher": "Editor's words: the letter 'has been written in peculiar code, a specimen of which is as follows'; the letter is a copy that bears Bentinck's autograph. The specimen mixes numbers 8-120 with the clear words 'the last despatch which sailed from here on the 18th of October will have acquainted you with the'. Bhatnagar did not decipher it: he asks whether a key exists and appeals to those with Bentinck's private papers. No decipherment is printed. The original (Imperial Library, Calcutta, now National Library of India) was not seen; only the printed specimen was. I decoded the specimen with the repo's Barlow 1807 key (targets/barlow1807/key.tsv, with 58=m, 80=c, 99=b) and got gibberish (vtavsvie..., vnrortuna), so it is not the same table."
+  },
+  "prior_art": {
+   "decode": "known.py run on Bentinck, Grenville, Madras (the harvested DECODE dump that known.py searches): no DECODE record for Bentinck to Grenville; the only Grenville hit is catalogue 1245 (Barlow 1807). The live DECODE site was not queried.",
+   "tomokiyo": "Web searches (3 on 2 Dec 2026) for Bentinck, Grenville and cipher turned up no cryptiana page on a Bentinck cipher letter; the earlier grep of cryptiana unsolved.htm for the names also found none.",
+   "lasry": "No Bentinck or Grenville item in Lasry's GL.htm list (earlier grep, 2 Dec 2026) and no Lasry paper on Madras Governor ciphers turned up in the web searches.",
+   "edition": "Opened the printed paper itself (no decipherment). Also opened HMC Dropmore (Grenville papers) vols VII, VIII, IX, X full text from archive.org and grepped Bentinck, Barlow and cipher: no 1806 Bentinck letter to Grenville is calendared and no decipherment appears. Not opened: Nottingham University Library catalogue for the Bentinck papers (Pw Jb, Governor of Madras 1803-07, 763 items), an archive catalogue not an edition.",
+   "literature": "Web searches: 'Bentinck Grenville 1806 Madras letter in cipher Bhatnagar Imperial Library', 'Bentinck papers Nottingham Pw Jb Madras 1806 cipher key Grenville Dropmore', 'Lord William Bentinck Thomas Grenville correspondence numerical code deciphered': no reading or study found; results were only catalogue records."
+  },
+  "key_check": "No key held. Barlow 1807's key (catalogue 1245, targets/barlow1807) was tested on the printed specimen and reads gibberish, so it is a different table, and the number range differs (8-120 here, 2-99 plus 4-digit groups in Barlow). A key or clear copy may be among the Bentinck papers at Nottingham (Pw Jb) or the Grenville papers at the BL; those catalogues were not opened and cannot be consulted from here.",
+  "duplicates": "known.py on Bentinck and Grenville: only catalogue 1245 (Barlow to Grenville 12 Feb 1807, scans on Commons), a different writer, date and cipher table (tested above), so not a duplicate; the other Bentinck hits are the Dutch Bentinck family.",
+  "searches": [
+   {
+    "query": "Bentinck Grenville 1806 Madras letter in cipher code Bhatnagar Imperial Library",
+    "result": "No page on Bhatnagar's letters or on a Bentinck cipher; only East India Company abstracts of Madras letters 1801-06 (login) and a Commons record of Barlow 1807."
+   },
+   {
+    "query": "Bentinck papers Nottingham Pw Jb Madras 1806 cipher key Grenville Dropmore",
+    "result": "Confirms Pw Jb holds Bentinck's Madras period (763 items, Nottingham); no mention of a cipher key or of Grenville letters in code."
+   },
+   {
+    "query": "Lord William Bentinck Thomas Grenville correspondence numerical code deciphered",
+    "result": "Nothing on Bentinck and Grenville ciphers or a decipherment; unrelated BL catalogue records of Grenville letters 1808-26."
+   },
+   {
+    "query": "HMC Dropmore vols VII-X full text (archive.org) grep Bentinck, cipher",
+    "result": "No 1806 Bentinck-to-Grenville letter calendared; Bentinck appears only in political passing mentions; no decipherment."
+   }
+  ],
+  "verdict": "open"
+ },
+ "3967": {
+  "unvetted": "Printed edition shows no ciphertext: Poona Residency Correspondence vol. 5 (IA in.ernet.dli.2015.35725), no. 74 p. 109, prints two lines of Elphinstone to Haliburton, 11 Dec 1804, then '(Rest of the letter is in cypher)' and omits the rest, with no figures and no decipherment. The original's holding is not stated in the volume (it names no repository for the Nagpur letters); NAI Foreign Dept Secret Consultations Dec 1804 is a guess and Abhilekh Patal needs a login. A description that only says the rest is in cypher does not show the document itself survives in cipher."
+ },
+ "3968": {
+  "unvetted": "Editor's summary only: Nagpur Residency Records vol. I (IA in.ernet.dli.2015.62975), letter no. 21, Mercer to Governor-General, Camp near Hamirgarh 4 Jul 1806, says 'A part of the letter is in code figures and cannot be understood'; the printed text is four plain paragraphs with no figures, so no ciphertext is shown. The originals are in the Central Provinces Secretariat Old Residency Records (Nagpur, per the foreword) but this letter's file is not named and no scan is known; needs the original (Madhya Pradesh/Nagpur record room or NAI copy) to see whether figures survive."
+ },
+ "3969": {
+  "unvetted": "No ciphertext shown: Nagpur Residency Records vol. II (IA in.ernet.dli.2015.62976) p. 341-342, Mercer to Minto 11 Dec 1807, prints '(In figures)' as a placeholder in the translation of Holkar's propositions (also at p. 63, Sambalpur Affairs); the editor gives neither the figures nor a decipherment, and the passages look like single words or names inside a translated paper, not a cipher letter. The original is not located (Central Provinces Secretariat Old Residency Records, Nagpur, file not named); too small and not seen."
+ },
+ "3970": {
+  "unvetted": "No ciphertext printed: Sarkar's translation of Madec's Memoire (Bengal Past and Present vol. 55, IA in.ernet.dli.2015.501565, after para [44]) says only 'the following letter from M. Chevalier written in cypher, dated 12th February, 1773. [Omitted.]'. The source is Madec's own Memoire (Paris manuscript, repository not named) and the letter may be copied there in cipher or in clear. Unopened editions that may print it: Vignes/Deloche, Memoire de Rene Madec (Pondicherry 1983, in the Defense digital library bibliotheques-numeriques.defense.gouv.fr) and Barbe 1894; two web searches found no cipher text or decipherment."
+ },
+ "3971": {
+  "unvetted": "Original's holding not stated, so no archive can be asked: Colebrooke, Life of Mountstuart Elphinstone vol. I (IA in.ernet.dli.2015.210621) p. 106-107 prints, in a letter to E. Strachey of 18 Dec 1803 (after Gawilghur), only 13 groups: 'go over 21, 43, 78, 88, 116, 98, 15 - like a 32, 31, 86, 118, 18, 88. I use your own cypher.' The biographer does not decode them, and the letters came from Lord Elphinstone in 1884 with no present location given (BL Mss Eur F88 is a guess, not checked). Too short to treat as an open cipher without the original."
+ },
+ "3972": {
+  "unvetted": "Calendar entry only, and NAI is the blocker: Descriptive List of Secret Dept Records vol. II (IA descriptivelisto030631mbp) carries the footnote 'Letter is mostly in cypher' after the entry for Mostyn's report on St Lubin at Poona (the dagger sits at No. F, 21 May 1777, 3 pp; the 20 May letter is the enclosure no. 4/G), Secret Consultation 17 Jul 1777. The original at the National Archives of India is only viewable on the Abhilekh Patal portal, which needs a login or Chrome: needs Chrome: https://abhilekh-patal.in (search Foreign Secret Consultations 17 Jul 1777 No. 2). Separate BL Mss Eur C221 Hornby/Mostyn/Lewis lead exists; Forrest Selections not opened. Web search found no reading."
+ }
+}

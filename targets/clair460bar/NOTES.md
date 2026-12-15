@@ -78,6 +78,54 @@ Lasry sent his report on this item as a PDF (`lasry/report/48_clairambault-460-b
 `research/reading_audit/lasry_pdf_extract.py` into `lasry/report/`. The page shows it at the top.
 Measured: whole text 0.996 (v10_relabel.measure); deciphered passages alone 0.946. Deciphered passages 0.946, below the 0.95 bar. Outcome: read in part. He translates only the excerpt (`lasry/report/translation_excerpt.md`); no full translation.
 
+## Letter-by-letter check of the period interlinear (Brice Dudout, 29 Nov 2026)
+
+Lecture lettre par lettre de l'interligne d'époque, Brice Dudout, planches 138 et 143 clair460bar ; résultat de George Lasry.
+Brice Dudout, with Claude Opus 5.5. Images: Clairambault 460 = Gallica btv1b90007103, view 148 (pp. 284|285) and view 149
+(pp. 286|287), Source gallica.bnf.fr / BnF. The period interlinear decipherment is present on all three pages; most of
+Lasry's `?` lie at the gutter fold (line starts of p. 285, line ends of p. 286) and are not visible on the Gallica images
+either. Nine places of the interlinear that can be seen were put on blind letter plates: one red-framed letter per
+question, neighbours blurred, options drawn from an alphabet of the same hand (2 or 3 examples per shape, look-alikes
+included), no letter value and no whole word shown; selection rule hashed before the thumbnails and the answers. Plate 138
+(clair460bar-lettres2-2911, 18 letters) and plate 143 (clair460bar-lettres3-2911, 10 letters, alphabet revised after 138):
+hidden controls **3/3** on each. An earlier plate (137) had 2/3 and counts nothing.
+
+Changes, in `dudout/reading.md` (Lasry's text otherwise unchanged, his file `lasry/report/readable.md` untouched):
+- p. 285 l. 2–3 « espace de te- / ? sans » → « espace de **temps** / sans »: t and m confirmed, the word is whole at the end
+  of line 2; one hole filled (sure).
+- p. 285 l. 1 « ? pour Don Louis de Haro » → « …dre? pour … »: e (138) and r (143) confirmed; the start is in the fold, so
+  probable only.
+- p. 287 « Roquemis qui » → « Roquebia? qui »: e, b, a confirmed; the sign read as m is a b. The name is not attested in print
+  (search of 29 Nov 2026), so probable.
+- p. 287 « que les na- »: « les » confirmed (final s). The initial of the next word was chosen twice as a q-like descender
+  shape, which fits neither Lasry's « naviles » nor the guess « peuples »; Lasry's word is kept.
+- Not settled: « Thomas » (p. 286 heading; the h chosen twice as z), « de Conty », « Icy », « …lier », « dessein/dernier ».
+
+Count, deciphered passages (strict measure of lasry_pdf_profile, a doubtful word counted as unread): Lasry 407 words,
+22 unread groups, 1 doubtful = 0.946; with the plates 408 words, 20 unread groups, 3 doubtful (« …dre? », « Roquebia? »
+and Lasry's own) = 0.946 sure only, 0.953 sure + probable (Lasry: 0.949). Whole text 0.996, unchanged. The correction
+of « Roquemis » turns a word Lasry counted as read into a probable one, so the strict share does not rise. Class
+unchanged (read in part).
+
+## Blind check of seven interlinear holes (William L. L. Williams V, 14 Dec 2026)
+
+Google Gemini proposed filling seven unread groups on p. 286 from the period interlinear decipherment (Gallica IIIF v3,
+btv1b90007103, view 149). Claude checked each against the image and built a forced-choice sheet (sheet CL): one boxed word
+per question, four options plus "Can't tell", three hidden controls (« Vandosme », « commerce », and a gloss on
+Clairambault 357). The answer key was stored with its SHA-256 before the sheet went out (`williams_blindcheck_20261214/`).
+Reader 1 (William L. L. Williams V): controls 3/3.
+
+- Confirmed and applied in `dudout/reading.md`: « S.t » and « dongnon » (p. 286 l. 1; the gloss reads « au du dongnon », the
+  comte du Daugnon; Lasry's « duc » is kept), « aussitost » (l. 7; one word with a filler stroke, so « aussi ? » becomes one
+  word), « de Conty » (l. 8), « Icy » (l. 11, written « Jcy »). This settles « de Conty » and « Icy » from the 29 Nov list.
+- Rejected, left unread: « pour les » (l. 5; the reader chose « leur ») and « de l'ar- » (l. 6; the reader chose « las »;
+  the last letter sits at the edge of the crop).
+- Not applied: Gemini's cleartext « et quilz » on p. 287 (outside the deciphered passages), its separate reading file and its
+  change to contributors.json.
+
+Count, deciphered passages (same strict measure): 408 words, 15 unread groups, 3 doubtful = 0.956 sure only, 0.961 sure +
+probable. Whole text 0.996, unchanged. The state is left for the maintainers.
+
 ## Remaining gaps
 
 - pp285-287: 79 of 1,218 visible elements unidentified (the [?] groups in the deciphered runs) - blocker: no-key-material; no value in his 94-symbol key.

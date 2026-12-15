@@ -141,6 +141,12 @@
    "what": "Reading audit, per-document pass (George Lasry's sentence test): reading.txt (all 31 passages) reads; Rieber's 2022 comment, a pointer with partial entries, and the 2022 p. 24 pointer (nothing of either in the repository) left out of outcome.texts; reading_review A on the project's reading. Claim unchanged.",
    "result": "worked",
    "technique": ["language-model scoring", "statistical test"]
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "control",
+   "what": "Key replay added (replay.py, docs/_replay.py): the p. 83 key (decode.py GRID and ligatures) applied to transcription.txt, against the cipher passages of reading.txt page by page, clear script as anchors. transcription.txt writes signs as key values, so this checks the reading against the transcription. 370 of 376 cipher words are the key's output (98.4%), 1 unread (dig{?}), 1 open code (p. 24 vessel sign). Five differences were unmarked: Glä[s]er for the key's glässer, [k]leinste and [K]ugel for ck-, se[t]ze for seze, and p. 75 [in] eine Fuge where the cipher has eine fuge. Six brackets added to reading.txt (mache[n] too, for the alignment) with a header note; no letter changed. Now every difference is marked (replay: reproduces).",
+   "result": "worked"
   }
  ],
  "outcome": {

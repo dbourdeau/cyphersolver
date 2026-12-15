@@ -1,5 +1,7 @@
 # The WW2 censorship-manual steganograms — attempted 15 September 2026, blocked on image resolution
 
+Status: attempted, open (15 Sept 2026; status line added 9 Dec 2026). Not read: the map's +11 shift direction is fixed from the one published fragment, but the Morse pen marks are at the resolution limit of every public image. Reopens with a high-resolution scan of TNA KV 2/2424 pp. 14 and 17.
+
 Schmeh's Top 50 No. 33. A British postal-censorship training manual, The National Archives **KV 2/2424**
 (scan on Schmeh's blog as `Censor-Manual-WW2.pdf`, 18 page-spread images), gives worked examples of hidden
 messages. Two examples state their plaintext but not the mechanics, and nobody has published the readings:

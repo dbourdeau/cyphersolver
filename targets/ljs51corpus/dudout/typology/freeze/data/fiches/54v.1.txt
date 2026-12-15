@@ -1,0 +1,22 @@
+# UNITÉ 54v.1
+
+## Record chains_all.json : 54v.1
+- style: "letter- and numeral-like signs: H (jim), Π (ha), T (zay), ٥ (ya), ٣ (lam), long triangle (ayn), sin-with-dot (mim), sin-cup (waw), triangle on a stem (ha), < (alif), ط (ta); dividers a dotted stem"
+- red_gloss: true
+- technique_note: "intro 54r l.10-13: ثم كتبت له بيتين من قصيد لي فيهما التزام جيمات في اولها ووسطها وآخرها ... وليس في البيتين سوى ثلث الفات منها الفا التاسيس فليس فيهما في نفس الامر سوى الف واحدة = 'two verses of a poem of mine binding myself to jims at their start, middle and end; only three alifs in the two verses, two of them alifs of ta'sis, so in fact only one'; after it 54v l.5: فحلها وذكر انه ما ورد اصعب منهما وهما = 'he solved it and said nothing harder than these two had come to him, and they are'"
+- notes: "Clean page; worm hole at the left margin."
+- fit_check: "fits exactly: 44 signs by eye = 44 letters = 44 red letters; 13 groups = 13 words, each equal to its word length. Three alifs (محجاج, وما, هاج), as the compiler says; jims at start, middle and end of both verses."
+- answered: "yes"
+- plaintext.text: "جزيل علم وحجى ذو منطق محجاج / جعلت نهجي مدحه وما له من هاج"
+
+## Ligne keys_eye/REPORT.md
+| 54v.1 | 44 | 44 | 44 | 15 | 4 | 97.5% / 100.0% (40 occ.) | 44/44 | consistent: 44 = 44 = 44 red, 13 groups = 13 words; one sign writes ذ (ذو) and د (مدحه), the only break; 7 ج all the H-sign, 3 alifs |
+
+## keys_eye/54v.1.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 44
+- letters: 44
+- measures: {"signs_total": 44, "letters_total": 44, "aligned_pairs": 44, "surplus_signs": 0, "dropped_letters": [], "shapes": 15, "singleton_shapes": 4, "singletons": ["S2", "S11", "S12", "S14"], "repeated_occurrences": 40, "consistency_letter": 0.975, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}, "shapes_with_two_or_more_letters": {"S9": {"ذ": 1, "د": 1}}}
+- verdict: "consistent: 44 signs = 44 letters = 44 red letters, 13 groups = 13 words; red 44/44; one letter per shape except the ن-like hook Sn, which writes ذ (ذو) and د (مدحه), one skeleton"
+- notes: "Rows 1-4 of image 0084_0113: 11 + 11 + 12 + 10 = 44, as the record. Seven ج, all the H-sign; three alifs (محجاج, وما, هاج), all the angle <; the compiler's count holds. Sn (ن-like hook on a flat base) is ذ in ذو and د in مدحه: the one letter-level break, at skeleton level consistent (د/ذ written with one sign, as in 3r.7 and 19r.7)."
+- fit_against_record_wording: {"record_text": "جزيل علم وحجى ذو منطق محجاج جعلت نهجي مدحه وما له من هاج", "record_letters": 44, "cipher_form_letters": 44, "letters_matching_in_order": 44, "differences_cipher_vs_record": [], "record_words": 13}

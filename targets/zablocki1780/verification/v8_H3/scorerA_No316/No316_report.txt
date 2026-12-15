@@ -1,0 +1,43 @@
+scorer A report: No316   (key key_v8.tsv; cipher cipher_No316.txt; clear clear_No316.txt)
+groups: 606 scored, 39 stops/marks counted only {'3371': 2, '3380': 6, '3378': 21, '3381': 7, '3382': 1, '3383': 1, '3377': 1}; unsure 27; wavy 0; A11 cut leaves out 4 at the end
+
+R (A5c hit rate, S+P, strict, per despatch, never pooled): 513 / 606 = 84.7%   65% line: MET
+R with glimpsed lines removed (A12): 462 / 543 = 85.1%   65% line: MET
+K (A7): S+P precision, short values out = 0.9340; A7 shuffle max = 0.1055 -> KEY CARRIES OVER
+
+stream      class line                fb  wavy  short   |   all   val  hits mchars |    prec    gcov hitrate    ccov
+full        SP    strict              no  in    with    |   606   544   513   1667 |   94.3%   89.8%   84.7%   74.5%
+full        SP    strict              no  in    without |   365   303   283   1278 |   93.4%   83.0%   77.5%   57.1%
+full        SP    strict              yes in    with    |   606   553   511   1670 |   92.4%   91.2%   84.3%   74.6%
+full        SP    strict              yes in    without |   362   309   284   1284 |   91.9%   85.4%   78.5%   57.4%
+full        SP    A9+A11 second line  no  in    with    |   598   542   513   1667 |   94.7%   90.6%   85.8%   74.5%
+full        SP    A9+A11 second line  no  in    without |   357   301   283   1278 |   94.0%   84.3%   79.3%   57.1%
+full        SP    A9+A11 second line  yes in    with    |   598   551   511   1670 |   92.7%   92.1%   85.5%   74.6%
+full        SP    A9+A11 second line  yes in    without |   354   307   284   1284 |   92.5%   86.7%   80.2%   57.4%
+full        SPT   strict              no  in    with    |   606   556   520   1708 |   93.5%   91.8%   85.8%   76.3%
+full        SPT   strict              no  in    without |   365   315   290   1319 |   92.1%   86.3%   79.5%   58.9%
+full        SPT   A9+A11 second line  no  in    with    |   598   554   520   1708 |   93.9%   92.6%   87.0%   76.3%
+full        SPT   A9+A11 second line  no  in    without |   357   313   290   1319 |   92.7%   87.7%   81.2%   58.9%
+A12_netted  SP    strict              no  in    with    |   543   491   462   1520 |   94.1%   90.4%   85.1%   73.5%
+A12_netted  SP    strict              no  in    without |   327   275   257   1175 |   93.5%   84.1%   78.6%   56.9%
+A12_netted  SP    strict              yes in    with    |   546   498   460   1523 |   92.4%   91.2%   84.2%   73.7%
+A12_netted  SP    strict              yes in    without |   329   281   258   1181 |   91.8%   85.4%   78.4%   57.1%
+A12_netted  SP    A9+A11 second line  no  in    with    |   535   489   462   1520 |   94.5%   91.4%   86.4%   73.5%
+A12_netted  SP    A9+A11 second line  no  in    without |   319   273   257   1175 |   94.1%   85.6%   80.6%   56.9%
+A12_netted  SP    A9+A11 second line  yes in    with    |   538   496   460   1523 |   92.7%   92.2%   85.5%   73.7%
+A12_netted  SP    A9+A11 second line  yes in    without |   321   279   258   1181 |   92.5%   86.9%   80.4%   57.1%
+A12_netted  SPT   strict              no  in    with    |   543   501   468   1558 |   93.4%   92.3%   86.2%   75.4%
+A12_netted  SPT   strict              no  in    without |   327   285   263   1213 |   92.3%   87.2%   80.4%   58.7%
+A12_netted  SPT   A9+A11 second line  no  in    with    |   535   499   468   1558 |   93.8%   93.3%   87.5%   75.4%
+A12_netted  SPT   A9+A11 second line  no  in    without |   319   283   263   1213 |   92.9%   88.7%   82.5%   58.7%
+
+per-status precision, headline line (S+P strict, short in): {"S": {"valued": 408, "hits": 395, "precision": 0.9681}, "P": {"valued": 136, "hits": 118, "precision": 0.8676}}
+per-status precision, S+P+T strict, short in: {"S": {"valued": 408, "hits": 395, "precision": 0.9681}, "P": {"valued": 136, "hits": 118, "precision": 0.8676}, "T": {"valued": 12, "hits": 7, "precision": 0.5833}}
+
+controls (K = S+P precision short out; R = S+P hit rate strict): mean / max / p95 / rank of real
+  A7_key_shuffle_seed20261203        K 0.0776 / 0.1055 / 0.0921 / 1 of 101   R 0.1184 / 0.1568 / 0.1452 / 1 of 101
+  A14a_key_shuffle_seed20261112      K 0.0777 / 0.1132 / 0.0936 / 1 of 5001   R 0.1166 / 0.1881 / 0.1436 / 1 of 5001
+  A14a_cipher_shuffle_seed20261112   K 0.1759 / 0.2145 / 0.1914 / 1 of 5001   R 0.2568 / 0.2888 / 0.2706 / 1 of 5001
+  A14a_key_shuffle_seed7             K 0.0778 / 0.1101 / 0.0933 / 1 of 5001   R 0.1167 / 0.1832 / 0.1419 / 1 of 5001
+  A14a_cipher_shuffle_seed7          K 0.1754 / 0.2112 / 0.1914 / 1 of 5001   R 0.2566 / 0.2838 / 0.2706 / 1 of 5001
+class I: no I values in this key, line not produced (never part of R).

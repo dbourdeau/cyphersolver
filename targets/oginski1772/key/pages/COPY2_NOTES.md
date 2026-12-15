@@ -1,0 +1,10 @@
+# Second copy of card N. 54 (ZbPop 454, folios 31-35), checked 3-4 Dec 2026
+Pointer: Brice Dudout (PR #1228). Located at szukajwarchiwach list positions hash 28-31 (= scans 27-30), pencil folios 31, 32, 33, 35, directly after the Psarski Spa key (hash 23-26; its "Obserwacye" on hash 26). One AI reader, full-size images (3500 px).
+- hash 28 (fol. 31): letters a 44.45.46.47, ą 49.50.51, b 52.53.54, c 55.56.57, d 59.60 ...; syllables from 200; words 900-~1050. Top edge torn; no title survives.
+- hash 29 (fol. 32): letters T-Z, syllables, words 920-1132.
+- hash 30 (fol. 33): words 1133-1675 (used here for 995-1350 single-copy values; 1133-1350 read, 995-1132 on fol. 31-32 not yet compared entry by entry).
+- hash 31 (fol. 35): words 1676-2044, numbers 2400-2434+, places and persons to 5327, and "Obserwacye": 1° every 8 and every number containing 8 null; 2° 1-44, 130-200, 506-900, 2045-2400 null; 3° 2472-2511, 2538-2624, 2632-4125, 4256-5112 null; 4° "Cyfra kończy się na liczbie 5327, za tym wszystkie po niey idące są nieważne"; 5° strokes before a group cut letters at the start, letters a b c d under a group cut at the end.
+- Folio 34 not seen in the list (pencil numbering jumps 33 -> 35 on the images seen); not checked further.
+Card number: the first copy (hash 14, scan 13) carries "54" in large figures under the title "Cyfra z Dworem, z JmPanem Ogińskim w Wiedniu y z JmPanem Burzyńskim w Angliy y Hollandyi" (crop kept in the stamped evidence, not reproduced here); pencil folio 17/19 at right. The second copy's top is torn; no number seen.
+Differences from copy 1 (key_v4 uses copy 2 where copy 1 was torn or doubtful): 1161 copy 1 "eh", copy 2 "ego"; 1307 copy 1 "iałowity", copy 2 "iadowity"; 1690 copy 1 "osie", copy 2 "oscie"; 1135 copy 1 "dworaki", copy 2 "dwoiaki" (not changed, left as is: both readings uncertain).
+The 5327 end rule: copy 1 (h14 Obserwacye, read 3 Dec) has 4 rules and no end rule, and its persons list (h19) runs to 5400 with the Ogiński-only list 540-576. Copy 2 ends at 5327. key_v4 keeps codes 5328-5400 (copy 1), flagged; no test text used a code above 5327 except s285R (French series).

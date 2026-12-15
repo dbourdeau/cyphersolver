@@ -1,0 +1,11 @@
+# English translation
+
+Extracted from the first frozen editorial reading. The span ledger preserves the literal letters and marks every restoration or open span. [Frozen reading](evidence/frozen-reading.md) · [Span ledger](evidence/frozen-spans.tsv)
+
+A newspaper whose title is projected as **DASHIDESHEFOLK** reports on 30 July a conversation between Pinsker and the recipient. According to the account relayed in the telegram, the recipient said that Poale Zion was on their side and that there were tensions with the Bund. The reported remarks go on to portray the Jewish bourgeoisie as their greatest danger in their fight against counterrevolution, claim that Russian merchants had gone to the countryside and that the speculators were all Jews, and say that even pogroms had not won over the Jewish bourgeoisie. The account ends by claiming that Russian Jewry was doomed to disappear.
+
+The telegram’s writer objects that the recipient said nothing about the Jewish communist movement led by the party’s Jewish sections. The writer expects the bourgeois press to use several remarks, especially the later ones, against them and asks the recipient in particular to refute the final paragraph in print.
+
+The writer then discusses cipher staff. Radek reportedly considers the person whose name projects as **JIBEIKO** personally honest, but the person is said to be outside the party. The writer says people in that position should not be entrusted with encipherment and suggests taking on Zhenya **IOHELIA** [name uncertain], who is said to have done cipher work there. In general, the writer calls for employing communists in positions requiring full trust. In a separate paragraph the writer asks whether the recipient has information explaining the surprisingly limited activity of the French fleet during the capture of Perekop and Henichesk.
+
+The first passage attributes the antisemitic generalizations to the interview as relayed by the telegram. The first literal STOP closes that passage. The subsequent response criticizes the omission of Jewish communist activity, anticipates hostile coverage and requests a published denial. It does not explicitly name which earlier words the final paragraph contained beyond their order in this copy.

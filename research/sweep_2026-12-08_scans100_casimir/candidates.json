@@ -1,0 +1,178 @@
+[
+  {
+    "year": 1632,
+    "correspondents": "Johan Casimir, Count Palatine of Pfalz-Zweibrücken → Gustav II Adolf of Sweden",
+    "place": "Stockholm",
+    "language": "German",
+    "region": "Scandinavia",
+    "period": "1611-1650",
+    "shelfmark": "Swedish National Archives, Skrivelser till Gustav II Adolf, SE/RA/1133/1133.07/~/27, R0002222, fols. 148r–v, frames 150–151; repeat at fols. 144r–v",
+    "cls": "C",
+    "importance": 3,
+    "solvability": 3,
+    "difficulty": 3,
+    "access": "image",
+    "needs_archive_scan": "no",
+    "seen": "scan",
+    "source": "Swedish National Archives, Skrivelser till Gustav II Adolf, volume 27",
+    "date": "21 January 1632",
+    "title": "Johan Casimir to Gustav II Adolf, ciphered Stockholm dispatch of 21 January 1632",
+    "folio_note": "Original archival frames 150 right–151 left (folio 148r–v), followed by the date and subscription on 151 right. Repeat witness on 146 right–147 left (folio 144r–v) begins with an earlier docket date. Both closing datelines give Stockholm, 21 January 1632.",
+    "status": "Two substantially unglossed witnesses of the same report. Both contain the same sequence of two-, three- and four-digit groups in German prose. No exact reading was located. The published 1629 Casimir–Camerarius table fails on the opening.",
+    "why": "A substantial wartime dispatch from the Count Palatine to the king, with two independently readable manuscript witnesses of its cipher and related re-enciphered material in the same file.",
+    "score_note": "Two digitized versions help establish numbers. Comparison with the March parallel versions may furnish cribs; the published 1629 table fails on the opening.",
+    "verify": "Collate the two January witnesses and align the enciphered and partly glossed versions of the separate letter of 5 March, frames 162–169, to see whether they supply a January key.",
+    "links": [
+      {
+        "label": "Swedish National Archives viewer, original opening",
+        "href": "https://sok.riksarkivet.se/bildvisning/R0002222_00150"
+      },
+      {
+        "label": "Original opening cipher",
+        "href": "https://lbiiif.riksarkivet.se/arkis!R0002222_00150/full/1800,/0/default.jpg"
+      },
+      {
+        "label": "Original continuation and signed closing",
+        "href": "https://lbiiif.riksarkivet.se/arkis!R0002222_00151/full/1800,/0/default.jpg"
+      },
+      {
+        "label": "Duplicate opening cipher",
+        "href": "https://lbiiif.riksarkivet.se/arkis!R0002222_00146/full/1800,/0/default.jpg"
+      },
+      {
+        "label": "Duplicate continuation and dated closing",
+        "href": "https://lbiiif.riksarkivet.se/arkis!R0002222_00147/full/1800,/0/default.jpg"
+      },
+      {
+        "label": "Separate 5 March dispatch, first code system",
+        "href": "https://lbiiif.riksarkivet.se/arkis!R0002222_00163/full/1800,/0/default.jpg"
+      },
+      {
+        "label": "5 March duplicate with glosses and alternate system",
+        "href": "https://lbiiif.riksarkivet.se/arkis!R0002222_00167/full/1800,/0/default.jpg"
+      },
+      {
+        "label": "Published 1629 Casimir–Camerarius cipher",
+        "href": "https://cyphersolver.com/casimir1629.html"
+      },
+      {
+        "label": "1629 key table tested",
+        "href": "https://raw.githubusercontent.com/dbourdeau/cyphersolver/main/targets/casimir1629/key.tsv"
+      }
+    ],
+    "vetting": {
+      "date": "2026-12-08",
+      "by": "dbourdeau with Codex",
+      "verdict": "open",
+      "seen": {
+        "kind": "scan",
+        "where": "https://lbiiif.riksarkivet.se/arkis!R0002222_00150/full/1800,/0/default.jpg",
+        "extent": "Both copies inspected at 1450 px and adjoining letters compared. Cipher is on two facing sides in each witness. A tally of about twenty lines includes mixtures of figures and words.",
+        "cipher": "The more legible opening agrees with the paler copy, beginning 55·36·42·27·45 and recurring in the sequence through 503 and 1200. Numerals are dotted and interspersed with clear German. No decipherment accompanies the letter in either witness."
+      },
+      "prior_art": {
+        "decode": "No exact record or key surfaced in indexed searches for Casimir / Johann / Johan, exact date, recipient and R0002222.",
+        "tomokiyo": "No reading for 21 January 1632 in the Cryptiana queries or Bourdeau index. Casimir’s 1629 Camerarius report is separate.",
+        "lasry": "Indexed HistoCrypt and Lasry searches found no exact case or reading.",
+        "edition": "Exact calendar date searches in Swedish, English and German, including AOSB and published Casimir correspondence, yielded no matching reading. Nearby 10 January report is separate and the dated 21 January postscript gives subsidy terms rather than reproducing the core letter.",
+        "literature": "Searches surfaced the 1629 Camerarius cipher and catalogue #453, the distinct 24 March 1631 report. The physical sender’s papers and Chifferklaver key collection were not collated in full."
+      },
+      "key_check": "The complete published 1629 Casimir–Camerarius key was tested on the opening with no coherent German and leaves, among others, 503 and 1200 unassigned. It has no attested nomenclator. The 5 March 1632 companion text uses a different selection of numerical groups in its glossed copy than in its bare copy, which may help reconstruct the latter system. No finished 1632 table was located.",
+      "duplicates": "Original and duplicate counted together because the opening text and numerical sequence agree and both closings read Stockholm, 21 January 1632. Compared adjacent distinct 10 January letters, 21 January addendum and 30 January French letter on frames 145–157. #453 is an archive-only duplicate of a 24 March 1631 report, a different date and witness. No matching case in local catalogue, lead index or public writeup search.",
+      "searches": [
+        {
+          "query": "Johan/Johann Casimir, 21 January/21 januari/21 Januar 1632, Gustav Adolf, and R0002222",
+          "result": "Verified two archive witnesses and no indexed reading. The 24 March 1631 item has a separate shelfmark."
+        },
+        {
+          "query": "Casimir1629 published key table and 1632 opening groups",
+          "result": "Tested mechanically and rejected for this opening."
+        }
+      ]
+    }
+  },
+  {
+    "year": 1632,
+    "correspondents": "Johan Casimir, Count Palatine of Pfalz-Zweibrücken → Gustav II Adolf of Sweden",
+    "place": "Stockholm",
+    "language": "German",
+    "region": "Scandinavia",
+    "period": "1611-1650",
+    "shelfmark": "Swedish National Archives, Skrivelser till Gustav II Adolf, SE/RA/1133/1133.07/~/27, R0002222, fols. 170–171, frames 172–173",
+    "cls": "C",
+    "importance": 3,
+    "solvability": 3,
+    "difficulty": 3,
+    "access": "image",
+    "needs_archive_scan": "no",
+    "seen": "scan",
+    "source": "Swedish National Archives, Skrivelser till Gustav II Adolf, volume 27",
+    "date": "12 March 1632",
+    "title": "Johan Casimir to Gustav II Adolf, three cipher rows in the postscript of 12 March 1632",
+    "folio_note": "The file’s heading and closing date identify the postscript on frame 172 right through 173 right, folios 170–171. All visible cipher is mid-page on frame 173 right.",
+    "status": "Three long lines have no legible gloss, containing approximately fifty dotted number groups. No matching clear copy or exact reading was identified. The published 1629 Casimir–Camerarius key fails on the passage.",
+    "why": "The prince’s heavily revised postscript to Gustav II Adolf preserves a discrete cipher passage in the middle of its discussion of finances. The same volume holds partial readings of other messages to the king.",
+    "score_note": "Three legible cipher lines, German prose context and related March archival material. A matching key remains to be reconstructed.",
+    "verify": "Transcribe frame 173 right and compare it with the 5 March witnesses and 21 January copies in the same volume. Locate a sent fair copy of the 12 March draft if extant.",
+    "links": [
+      {
+        "label": "Swedish National Archives viewer, cipher page",
+        "href": "https://sok.riksarkivet.se/bildvisning/R0002222_00173"
+      },
+      {
+        "label": "Postscript heading and date",
+        "href": "https://lbiiif.riksarkivet.se/arkis!R0002222_00172/full/1800,/0/default.jpg"
+      },
+      {
+        "label": "Three unglossed rows and closing date",
+        "href": "https://lbiiif.riksarkivet.se/arkis!R0002222_00173/full/1800,/0/default.jpg"
+      },
+      {
+        "label": "Earlier 5 March text for comparison",
+        "href": "https://lbiiif.riksarkivet.se/arkis!R0002222_00163/full/1800,/0/default.jpg"
+      },
+      {
+        "label": "Alternate 5 March copy with period glosses",
+        "href": "https://lbiiif.riksarkivet.se/arkis!R0002222_00167/full/1800,/0/default.jpg"
+      },
+      {
+        "label": "Published 1629 Casimir–Camerarius cipher",
+        "href": "https://cyphersolver.com/casimir1629.html"
+      },
+      {
+        "label": "1629 key table tested",
+        "href": "https://raw.githubusercontent.com/dbourdeau/cyphersolver/main/targets/casimir1629/key.tsv"
+      }
+    ],
+    "vetting": {
+      "date": "2026-12-08",
+      "by": "dbourdeau with Codex",
+      "verdict": "open",
+      "seen": {
+        "kind": "scan",
+        "where": "https://lbiiif.riksarkivet.se/arkis!R0002222_00173/full/1800,/0/default.jpg",
+        "extent": "Read the March postscript across frames 172–173 at 1540 px. Three consecutive mixed lines at center of folio 171 contain about 50 cipher groups.",
+        "cipher": "Opening 393·85·35·36·61·35·36·55·50·28; last line begins 892·52·73·30. Groups are dot-separated with two- and three-digit values. Mostly clean lower letters, with pen cancellations in neighboring prose and no interlinear decipherment over the numbers."
+      },
+      "prior_art": {
+        "decode": "Indexed DECODE searches by date, title and sender found no exact match.",
+        "tomokiyo": "Cryptiana and the Bourdeau index did not identify the exact postscript. Casimir’s published 1629 key is a different witness.",
+        "lasry": "Indexed Lasry and HistoCrypt searches did not identify the postscript.",
+        "edition": "Exact date searches in Swedish and German, together with AOSB, found no edition matching the cipher-bearing postscript. The formal 10 March letter and different-dated French material nearby are independent.",
+        "literature": "The official manuscript, dated in its heading and conclusion, is positive evidence for the three numeric lines. The unsigned postscript is assigned by filing, its reference to his recent letter, and the continuous correspondence around it."
+      },
+      "key_check": "The published 1629 Casimir–Camerarius table was applied to the three rows using a provisional transcription. It leaves high groups such as 393, 364 and 892 unassigned and produces no coherent reading. The 5 March material has an available glossed alternate witness to help reconstruct the system, but the applicable 1632 table is not established.",
+      "duplicates": "Exact source distinct from the 21 January dispatch and all 5 and 10 March witnesses in this volume. Frame 174–175 left holds notes and arithmetic, while 175 right opens the next French dispatch. No exact project catalogue, lead, case writeup or clear-text copy was located.",
+      "searches": [
+        {
+          "query": "Johan/Johann Casimir, 12 March / 12 mars / 12 März 1632, Gustav Adolf, and R0002222",
+          "result": "No exact existing cipher reading or duplicate surfaced."
+        },
+        {
+          "query": "Casimir1629 published key table and 12 March 1632 postscript numbers",
+          "result": "Tested mechanically without coherent output."
+        }
+      ]
+    }
+  }
+]

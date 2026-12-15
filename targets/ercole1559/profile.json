@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "ercole1559",
- "title": "Ercole II d'Este to Cornelio Bentivoglio, 28 May 1559, cc. 50-51 (catalogue 1566): transcription job on a contemporary interlinear decipherment, read in part; Ariosto c. 1 not solved",
+ "title": "Ercole II d'Este to Cornelio Bentivoglio, 28 May 1559, cc. 50-51 (catalogue 1566): transcription job on a contemporary interlinear decipherment, read in part",
  "documents": [
   {
    "id": "ercole-1559-05-28",
@@ -136,7 +136,7 @@
   {
    "date": "2026-11-03",
    "kind": "control",
-   "what": "Ariosto c. 1: this key gives nothing on about 35 signs. Stopped.",
+   "what": "Ariosto c. 1: the May key failed on the first transcription. See ariosto1559 for the later decode with the April key (decoded, not read).",
    "result": "failed"
   },
   {
@@ -176,6 +176,13 @@
     "role": "transcription",
     "note": "all cipher of c. 50r, from Lodovico images",
     "date": "2026-11-03"
+   },
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "note": "lead row 19 of research/dudout_leads_2026-10-29/candidates.json, merged as catalogue 1566 on 29 Oct 2026; the folder's documents are in that lead (credit for the lead's finder, issue #969)",
+    "date": "2026-10-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/969"
    }
   ],
   "gaps": [
@@ -203,11 +210,6 @@
     "item": "c. 50v, end of the clear text",
     "blocker": "not-attempted",
     "detail": "Read only for sense."
-   },
-   {
-    "item": "Ariosto c. 1, 15 Jul 1559, about 35 signs",
-    "blocker": "too-short",
-    "detail": "No pairs, unknown system; not this key."
    },
    {
     "item": "Prior art: ASMo Cifrario, Bentivoglio's correspondence",

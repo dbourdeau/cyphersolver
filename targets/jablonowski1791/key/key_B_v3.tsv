@@ -1,0 +1,563 @@
+# key_B_v3: System B code (one-part alphabetical nomenclator) as used by S. P. Jabłonowski, Berlin 1791-92. Built 3 Dec 2026 by EM alignment of the cipher groups to the Warsaw interlinear decipherments of the time (training/*.txt, scripts/em_align_ab.py, scripts/build_key.py). Made by AI agents; no person has checked it.
+# status: S = modal aligned value seen >=3 times in >=2 passages with share >=0.6; P = seen >=2 times, share >=0.5; T = proposal (one aligned place, or no agreement); N = seen, aligned to nothing (null or punctuation candidate). Alphabetical audit: S/P values off the longest alphabetical run in their code section are set to T (column audit=off). Only S and P are scored.
+code	value	status	n_seen	n_modal	n_passages_modal	other_values	audit	evidence
+70		N	39	37	18	s:1;reinouie:1		s016L#45=-; s016L#98=-; s016L#170=-; s016R#76=-; s018L-e#51=-; s019R-a#32=-; s019R-a#110=-; s019R-b#51=-; s020L#58=-; s020L#147=-; s020L#148=-; s020L#231=-; s020R#10=-; s020R#186=-; s020R#244=-; s021L-a#23=-; s021L-b#31=-; s021L-b#32=-; s021R-a#97=-; s021R-a#122=s; s022L-c#13=-; s023R-a#31=-; s023R-a#85=-; s023R-a#161=-; s035R-b#26=-; s035R-b#68=-; s035R-b#103=-; s131L-a#66=-; s131R-a#15=-; s131R-a#57=-; s131R-a#58=-; s132R#116=-; s036L#7=reinouie; s036L#39=-; s036L#72=-; s024L#39=-; s024L#92=-; s024L#150=-; s024L#271=-
+72		N	2	2	2			s038R-a#86=-; s130R-a#32=-
+75		N	73	60	22	heurjenair:1;ourg:1;cestau:1;ememeeta:1;reede:1;itaucun:1;ssurmo:1;ntentce:1;tdivin:1;ncorrosifd:1;evilleavec:1;binsa:1;e:1		s016L#5=-; s016L#19=-; s016L#37=heurjenair; s016L#142=-; s016R#58=-; s018L-b#8=-; s018L-b#29=-; s018L-b#47=-; s018L-b#61=-; s018L-e#38=-; s019R-a#17=-; s019R-a#65=ourg; s019R-b#39=-; s019R-b#42=-; s019R-b#47=-; s020L#91=-; s020L#107=-; s020L#174=-; s020R#132=-; s021L-a#7=-; s021L-b#12=-; s021R-a#57=-; s021R-a#82=-; s021R-a#169=-; s022L-b#33=-; s022L-b#49=-; s022L-b#57=cestau; s023R-a#12=-; s023R-a#41=-; s023R-a#108=-; s023R-a#131=-; s023R-b#55=-; s023R-b#80=-; s035R-a#22=-; s035R-a#31=-; s035R-a#47=-; s035R-a#57=ememeeta; s035R-b#3=reede; s035R-b#16=-; s035R-b#42=-; s035R-b#59=-; s035R-b#78=-; s035R-b#84=-; s035R-b#117=-; s035R-b#129=-; s038R-a#11=-; s038R-a#25=-; s038R-a#40=-; s038R-a#65=-; s038R-a#95=-; s038R-a#111=-; s038R-a#122=itaucun; s130R-a#64=ssurmo; s130R-a#81=ntentce; s131L-a#11=-; s131L-a#31=-; s131L-a#41=-; s131R-a#38=-; s132R#38=-; s132R#41=-; s132R#71=tdivin; s132R#79=ncorrosifd; s132R#95=evilleavec; s132R#104=binsa; s036L#30=-; s036L#51=-; s036L#62=-; s024L#60=-; s024L#80=-; s024L#109=-; s024L#118=-; s024L#178=e; s024L#220=-
+78		N	8	7	5	mont:1		s016L#99=-; s016L#171=-; s020L#149=-; s020R#11=-; s020R#187=-; s023R-a#144=-; s023R-b#2=mont; s024L#46=-
+79	etpuis	T	1	1	1			s016L#30=etpuis
+118		N	1	1	1			s036L#66=-
+178	tre	T	1	1	1			s023R-b#1=tre
+224	i	T	1	1	1			s024L#45=i
+233	rainte	T	1	1	1			s024L#151=rainte
+237	ayan	T	1	1	1			s023R-b#0=ayan
+254		N	2	1	1	tocki:1		s023R-a#0=-; s023R-a#86=tocki
+271		N	1	1	1			s024L#272=-
+288	tie	T	1	1	1			s024L#119=tie
+301_b	pen	T	1	1	1			s020R#235=pen
+360	p	T	7	3	3	:2;pis:1;pers:1		s016R#63=-; s018L-e#7=pis; s020L#9=p; s021R-a#41=p; s021R-a#167=pers; s021R-a#196=-; s038R-a#115=p
+370	pa	S	3	3	3			s020R#183=pa; s023R-a#123=pa; s023R-b#29=pa
+371	par	S	20	19	11	pl:1		s016L#68=par; s016R#2=par; s016R#7=par; s018L-b#35=par; s018L-b#38=par; s018L-b#51=par; s018L-c#0=par; s018L-c#18=par; s019R-a#34=par; s020R#90=par; s020R#110=par; s023R-a#149=par; s130R-a#48=par; s130R-a#84=pl; s131R-a#17=par; s131R-a#41=par; s131R-a#69=par; s024L#7=par; s024L#99=par; s216R#30=par
+373_a	pai	T	4	4	4		off	s016L#80=pai; s019R-a#99=pai; s020L#223=pai; s024L#134=pai
+376	pas	T	16	13	11	:2;paspu:1	off	s016R#52=pas; s018L-a#11=pas; s019R-a#72=pas; s019R-a#86=pas; s019R-b#67=pas; s020L#97=pas; s020R#43=pas; s021L-b#18=pas; s021R-a#174=-; s023R-a#97=pas; s038R-a#101=pas; s132R#100=-; s036L#43=pas; s036L#56=pas; s024L#50=paspu; s024L#258=pas
+377	passe	T	1	1	1			s036L#38=passe
+378	part	P	2	2	2			s021R-a#56=part; s130R-a#58=part
+379	particu	T	1	1	1			s022L-b#12=particu
+379_b	parti	P	2	2	2			s021R-a#107=parti; s036L#71=parti
+380	pe	P	2	2	2			s020L#106=pe; s023R-b#79=pe
+381	pen	T	1	1	1			s131L-a#5=pen
+382	per	T	1	1	1			s016L#93=per
+383	perd	T	1	1	1			s131L-a#49=perd
+385	personne	S	3	3	2			s020R#84=personne; s020R#243=personne; s038R-a#120=personne
+386	peu	S	12	11	8	:1		s018L-e#59=peu; s019R-b#59=peu; s020L#152=peu; s020L#164=peu; s020L#186=peu; s020L#226=peu; s022L-b#26=peu; s023R-a#133=peu; s035R-b#92=peu; s132R#98=-; s036L#54=peu; s024L#200=peu
+388	plus	P	10	5	5	plu:2;:2;plusc:1		s016L#62=plusc; s019R-b#32=plu; s022L-a#11=-; s023R-a#51=plus; s035R-a#44=plus; s035R-b#132=plus; s131L-a#63=plus; s132R#23=plu; s132R#92=-; s024L#231=plus
+388_b	pl	T	3	2	1	peseull:1	off	s020R#47=pl; s020R#192=pl; s035R-b#139=peseull
+389	ple	T	1	1	1			s131L-a#17=ple
+389_b	ple	T	1	1	1			s020L#66=ple
+390	pourtant	T	1	1	1			s024L#124=pourtant
+391	potentier	T	1	1	1			s016R#33=potentier
+395	port	S	4	3	3	:1		s020R#144=port; s021L-b#16=port; s022L-a#4=-; s023R-a#67=port
+396	pos	S	6	4	4	po:1;pasmanqu:1		s016R#64=pos; s018L-a#13=pos; s018L-b#64=pos; s019R-b#56=pos; s132R#20=po; s132R#84=pasmanqu
+396_a	po	T	3	2	2	popu:1	off	s020L#42=po; s020L#211=popu; s131R-a#75=po
+397	pour	S	23	19	12	:3;prishier:1		s016L#131=pour; s016L#139=pour; s016L#149=pour; s018L-b#56=pour; s018L-e#31=pour; s019R-a#12=pour; s020L#49=pour; s020L#94=pour; s020L#140=pour; s020L#192=pour; s020R#128=pour; s020R#237=pour; s020R#250=pour; s021R-a#83=pour; s021R-a#119=-; s021R-a#192=-; s022L-b#55=pour; s022L-b#61=-; s023R-a#137=pour; s035R-b#20=pour; s132R#67=pour; s132R#105=prishier; s216R#59=pour
+397_a	pou	T	4	2	2	:1;minable:1	off	s019R-b#65=pou; s021R-a#22=pou; s023R-b#103=-; s131R-a#92=minable
+397_b	pourlas	T	1	1	1			s021R-a#117=pourlas
+398	pourtant	T	1	1	1			s020L#93=pourtant
+399	pre	S	10	8	7	:1;preve:1		s016L#82=pre; s018L-b#17=pre; s020L#74=pre; s020L#85=pre; s022L-a#8=-; s022L-b#5=pre; s023R-b#38=pre; s023R-b#88=preve; s130R-a#36=pre; s024L#225=pre
+400	pres	T	1	1	1			s022L-b#27=pres
+401	premier	T	1	1	1			s020R#204=premier
+402	prejudic	T	1	1	1			s021R-a#19=prejudic
+405		N	1	1	1			s022L-b#35=-
+408	prince	T	2	1	1	:1		s021R-a#96=prince; s023R-b#8=-
+412_e	pri	T	1	1	1			s023R-b#85=pri
+413	pro	S	6	6	6			s016L#146=pro; s018L-e#19=pro; s020L#123=pro; s020R#234=pro; s038R-a#67=pro; s036L#21=pro
+414	projet	P	2	2	1			s018L-e#2=projet; s018L-e#41=projet
+415	promis	T	1	1	1			s024L#3=promis
+416	propos	T	1	1	1			s021R-a#45=propos
+417	pi	T	3	3	3		off	s018L-e#34=pi; s020L#184=pi; s035R-a#16=pi
+418_c	pru	T	1	1	1			s020R#99=pru
+420		N	4	4	4			s016L#31=-; s018L-b#25=-; s020L#128=-; s131L-a#23=-
+422		N	1	1	1			s019R-a#75=-
+424		N	3	3	3			s020L#212=-; s132R#6=-; s024L#51=-
+428	qu	S	5	5	5			s016L#32=qu; s020L#112=qu; s021R-a#4=qu; s036L#18=qu; s024L#212=qu
+429	quoi	T	1	1	1			s019R-b#18=quoi
+432	quant	T	1	1	1			s016L#0=quant
+433	que	S	50	42	20	:4;eleurbon:1;quisetrou:1;quevotre:1;quemr:1		s016L#36=eleurbon; s016L#78=que; s016L#122=que; s016L#163=que; s016R#24=que; s018L-b#69=que; s018L-c#3=que; s019R-a#78=que; s019R-b#7=que; s019R-b#14=que; s019R-b#43=que; s019R-b#52=que; s020L#124=que; s020L#158=que; s020L#169=que; s020L#176=que; s020L#185=que; s020L#203=que; s020L#235=que; s020R#92=que; s020R#133=que; s020R#139=que; s020R#156=que; s021L-b#13=que; s021R-a#21=que; s021R-a#137=-; s023R-a#44=que; s023R-a#92=que; s023R-a#109=que; s023R-a#116=que; s023R-a#132=que; s023R-a#152=que; s023R-b#22=que; s023R-b#102=quisetrou; s035R-a#23=que; s035R-a#58=-; s035R-b#119=que; s035R-b#133=que; s038R-a#52=que; s130R-a#11=quevotre; s130R-a#76=-; s131L-a#92=que; s131R-a#19=quemr; s131R-a#34=que; s132R#26=que; s132R#102=-; s024L#21=que; s024L#125=que; s024L#242=que; s216R#21=que
+434	quel	T	1	1	1			s216R#20=quel
+435	quelle	T	1	1	1			s016R#9=quelle
+436	quil	T	8	8	6		off	s016R#61=quil; s016R#66=quil; s021R-a#12=quil; s022L-b#37=quil; s035R-b#48=quil; s036L#69=quil; s024L#130=quil; s024L#237=quil
+437	quelle	S	4	4	3			s020R#106=quelle; s020R#136=quelle; s021L-a#8=quelle; s035R-b#60=quelle
+438	quelque	S	5	4	4	eveuxroux:1		s016L#140=quelque; s020R#216=quelque; s021L-b#6=quelque; s038R-a#77=quelque; s132R#125=eveuxroux
+439	question	T	1	1	1			s020L#162=question
+439_b	ques	T	1	1	1			s018L-e#18=ques
+440	qui	S	27	24	15	quelo:1;:1;quelquesau:1		s016L#105=qui; s018L-e#63=qui; s019R-a#5=qui; s019R-a#94=qui; s019R-a#101=qui; s020L#132=qui; s020L#199=qui; s020L#255=qui; s020R#86=qui; s020R#127=qui; s021L-a#0=qui; s021R-a#48=qui; s021R-a#200=quelo; s022L-b#22=qui; s022L-b#30=qui; s023R-b#48=qui; s035R-b#5=qui; s038R-a#12=qui; s038R-a#96=qui; s130R-a#5=qui; s130R-a#46=qui; s131L-a#0=qui; s131R-a#89=-; s132R#43=qui; s132R#57=qui; s132R#96=quelquesau; s024L#267=qui
+443	quon	S	15	13	7	:2		s016R#19=quon; s016R#46=quon; s018L-e#58=quon; s019R-a#51=quon; s019R-a#57=quon; s019R-a#66=quon; s020L#22=quon; s020L#45=quon; s020L#84=quon; s020R#40=quon; s020R#176=quon; s021R-a#127=-; s023R-a#57=quon; s216R#36=quon; s216R#67=-
+444		N	1	1	1			s016L#135=-
+445	r	S	32	29	15	raux:1;resjaco:1;rpou:1		s016L#54=r; s016L#153=r; s016R#57=r; s018L-c#13=raux; s019R-a#106=r; s020L#100=r; s020L#168=r; s020L#196=r; s020L#230=r; s020L#253=r; s020R#26=r; s020R#50=r; s020R#54=r; s020R#59=r; s020R#114=r; s020R#116=r; s021R-a#81=r; s021R-a#87=r; s022L-b#8=r; s022L-b#14=r; s023R-a#65=r; s023R-b#91=r; s035R-b#23=r; s131R-a#35=r; s132R#7=r; s132R#9=r; s132R#103=resjaco; s132R#109=rpou; s036L#61=r; s024L#9=r; s024L#160=r; s216R#43=r
+446	ra	S	11	11	8			s018L-e#53=ra; s020R#75=ra; s020R#180=ra; s020R#213=ra; s021L-a#12=ra; s023R-a#4=ra; s035R-b#111=ra; s038R-a#37=ra; s038R-a#73=ra; s130R-a#61=ra; s036L#20=ra
+447	raison	T	1	1	1			s018L-b#36=raison
+447_c	rai	P	2	2	2			s024L#83=rai; s216R#52=rai
+448	rang	P	3	2	1	ran:1		s023R-a#77=rang; s023R-a#141=rang; s132R#15=ran
+449	rang	T	1	1	1			s023R-a#105=rang
+450	rapport	S	5	5	3			s019R-b#60=rapport; s022L-b#11=rapport; s024L#12=rapport; s024L#73=rapport; s024L#244=rapport
+451	re	S	29	26	15	remaisje:1;roidon:1;reflechi:1		s016L#65=re; s018L-c#9=re; s019R-a#8=re; s019R-a#42=re; s020L#121=re; s020R#35=re; s020R#52=re; s020R#212=re; s020R#215=re; s021L-a#13=re; s021L-a#22=re; s021R-a#90=re; s021R-a#136=remaisje; s021R-a#162=roidon; s023R-b#44=re; s035R-a#25=re; s035R-a#51=reflechi; s035R-b#90=re; s038R-a#30=re; s130R-a#51=re; s131L-a#38=re; s036L#45=re; s024L#66=re; s024L#114=re; s024L#187=re; s024L#195=re; s024L#217=re; s024L#236=re; s024L#239=re
+451_a	re	T	1	1	1			s216R#10=re
+452	respuis	T	1	1	1			s018L-b#24=respuis
+456_c	re	P	3	2	2	:1		s023R-b#9=re; s035R-b#0=-; s024L#96=re
+457_e	rel	T	1	1	1			s038R-a#19=rel
+458	rele	T	1	1	1			s023R-b#4=rele
+463	rep	T	1	1	1			s035R-a#8=rep
+464	repon	S	6	5	5	rs:1		s018L-a#1=repon; s019R-b#3=repon; s020L#60=repon; s022L-b#41=repon; s023R-a#90=repon; s035R-a#60=rs
+466	repro	T	2	1	1	repris:1		s018L-c#15=repro; s023R-a#54=repris
+467	represent	T	1	1	1			s021R-a#9=represent
+469	rest	P	2	2	2			s018L-b#67=rest; s020L#114=rest
+469_a	rieu	T	2	1	1	re:1		s021R-a#202=rieu; s130R-a#19=re
+470	ri	S	4	4	4			s018L-e#35=ri; s038R-a#103=ri; s131L-a#28=ri; s024L#25=ri
+471	rien	P	2	2	2			s020R#21=rien; s023R-a#35=rien
+471_a	rie	T	1	1	1			s020R#185=rie
+472	roi	S	3	3	3			s016L#21=roi; s021R-a#59=roi; s022L-b#21=roi
+473	roit	S	6	4	4	lestcelle:1;roitfort:1		s016L#119=roit; s020R#129=roit; s021R-a#173=lestcelle; s023R-a#138=roit; s035R-b#51=roitfort; s024L#166=roit
+473_a	resse	T	2	1	1	roi:1		s021R-a#158=resse; s038R-a#10=roi
+476	ron	P	4	2	2	ront:1;rond:1		s020L#141=ront; s020R#165=ron; s131R-a#4=rond; s024L#76=ron
+476_a	ro	T	2	1	1	reraux:1		s035R-b#11=ro; s132R#88=reraux
+481	sgra	T	1	1	1			s021R-a#186=sgra
+482	s	S	112	102	24	:9;smecontens:1		s016L#18=s; s016L#49=s; s016L#81=s; s016L#111=s; s016L#124=s; s016L#127=s; s016L#130=s; s016L#136=s; s016L#166=s; s016L#178=s; s016R#10=s; s016R#29=s; s016R#44=s; s018L-b#7=s; s018L-b#28=s; s018L-c#11=s; s018L-e#3=s; s018L-e#21=s; s018L-e#23=s; s018L-e#33=s; s018L-e#42=s; s018L-e#55=s; s019R-a#3=s; s019R-a#28=s; s019R-a#109=s; s019R-b#10=s; s019R-b#28=s; s019R-b#38=s; s019R-b#50=s; s020L#2=s; s020L#28=s; s020L#31=s; s020L#39=s; s020L#44=s; s020L#53=s; s020L#120=s; s020L#125=s; s020L#131=s; s020L#134=s; s020L#179=s; s020L#224=s; s020L#234=s; s020R#16=s; s020R#85=s; s020R#142=s; s020R#159=s; s020R#169=s; s020R#173=s; s020R#175=s; s020R#253=s; s021L-b#10=s; s021L-b#26=s; s021R-a#11=s; s021R-a#25=s; s021R-a#47=s; s021R-a#71=s; s021R-a#76=s; s021R-a#145=-; s021R-a#159=-; s021R-a#189=-; s021R-a#191=-; s022L-b#31=s; s023R-a#75=s; s023R-a#96=s; s023R-a#115=s; s023R-a#155=s; s023R-b#24=s; s023R-b#27=s; s023R-b#32=s; s023R-b#54=s; s023R-b#101=smecontens; s035R-a#27=-; s035R-a#35=s; s035R-a#49=s; s035R-b#15=s; s035R-b#77=s; s035R-b#99=s; s035R-b#101=s; s038R-a#34=s; s038R-a#55=s; s038R-a#85=s; s130R-a#3=s; s130R-a#10=s; s130R-a#35=s; s130R-a#67=-; s131L-a#21=s; s131L-a#26=s; s131R-a#61=s; s131R-a#77=s; s132R#16=s; s132R#22=s; s132R#34=-; s132R#94=s; s132R#126=-; s132R#128=-; s036L#50=s; s036L#68=s; s024L#23=s; s024L#33=s; s024L#54=s; s024L#56=s; s024L#103=s; s024L#122=s; s024L#129=s; s024L#135=s; s024L#155=s; s024L#211=s; s024L#223=s; s024L#245=s; s216R#22=s; s216R#28=s; s216R#58=s
+483	ss	T	8	4	3	s:1;soidisant:1;sbienquec:1;sataill:1	off	s016L#70=s; s018L-e#12=ss; s023R-b#11=ss; s023R-b#61=ss; s038R-a#4=soidisant; s131R-a#93=sbienquec; s132R#119=sataill; s024L#234=ss
+484	s	S	14	14	10			s016L#57=s; s016L#106=s; s018L-b#1=s; s018L-b#13=s; s018L-e#64=s; s019R-a#104=s; s020L#256=s; s021R-a#60=s; s023R-a#58=s; s023R-a#139=s; s035R-b#87=s; s131R-a#24=s; s131R-a#31=s; s024L#268=s
+485	sa	S	9	7	7	:2		s021L-a#17=sa; s021R-a#156=-; s022L-b#44=sa; s023R-a#127=sa; s131L-a#72=sa; s131R-a#82=-; s132R#69=sa; s036L#26=sa; s216R#47=sa
+486	sans	S	6	5	4	s:1		s019R-a#100=sans; s021L-b#11=sans; s035R-b#102=sans; s035R-b#112=s; s035R-b#118=sans; s024L#185=sans
+486_a	san	T	5	5	5		off	s016L#16=san; s016R#42=san; s018L-b#26=san; s020L#129=san; s131L-a#24=san
+487	sant	T	1	1	1			s016L#71=sant
+488	satisf	S	3	3	2			s016L#14=satisf; s016L#73=satisf; s016R#40=satisf
+489	saxe	P	3	2	2	stvraiaus:1		s018L-a#8=saxe; s021R-a#37=saxe; s021R-a#121=stvraiaus
+490	sse	T	1	1	1			s130R-a#20=sse
+490_a	savoi	T	2	2	2		off	s019R-a#52=savoi; s023R-a#95=savoi
+491_b	seco	T	1	1	1			s016L#2=seco
+491_c	sec	T	1	1	1			s018L-e#49=sec
+493	se	S	28	24	15	:1;svague:1;s:1;sedetacher:1		s016L#156=se; s016L#169=se; s018L-a#2=se; s018L-e#56=se; s019R-b#29=se; s020L#61=se; s020L#143=se; s020L#155=se; s020R#39=se; s020R#218=se; s021R-a#182=-; s022L-b#17=se; s022L-b#32=se; s022L-b#42=se; s022L-b#54=svague; s035R-b#49=se; s035R-b#72=se; s035R-b#106=se; s038R-a#13=se; s130R-a#38=se; s131L-a#68=se; s132R#28=se; s036L#37=se; s024L#107=se; s024L#165=se; s216R#32=se; s216R#37=s; s216R#60=sedetacher
+494	sembl	P	4	2	2	sem:1;sembloi:1		s019R-a#38=sembl; s021R-a#203=sem; s023R-a#118=sembl; s038R-a#97=sembloi
+495	sa	T	1	1	1			s130R-a#16=sa
+495_a	sen	S	3	3	3			s019R-a#22=sen; s035R-b#33=sen; s131L-a#9=sen
+496_c	senti	T	1	1	1			s020L#245=senti
+497	semaine	T	1	1	1			s036L#67=semaine
+498	se	T	1	1	1			s019R-a#62=se
+498_a	ser	T	1	1	1			s021R-a#28=ser
+500	ses	S	6	5	5	son:1		s016L#13=ses; s020R#251=ses; s035R-b#81=son; s038R-a#49=ses; s130R-a#55=ses; s036L#48=ses
+501	si	S	19	15	10	sim:1;sporte:1;squepou:1;souv:1		s016L#116=si; s018L-b#44=si; s019R-a#7=si; s019R-a#23=si; s020L#64=sim; s020L#72=si; s020L#136=si; s020L#187=si; s020R#23=si; s020R#49=si; s021L-a#18=si; s021R-a#177=sporte; s023R-a#42=si; s023R-b#97=squepou; s035R-b#34=si; s131R-a#65=si; s132R#89=souv; s024L#152=si; s024L#198=si
+502	sion	T	2	1	1	silemom:1		s020R#236=sion; s021R-a#146=silemom
+502_b	si	T	1	1	1			s016L#117=si
+503	st	T	1	1	1			s020R#241=st
+503_b	st	T	1	1	1			s023R-a#28=st
+505	son	P	2	2	2			s023R-b#92=son; s024L#11=son
+505_a	so	T	2	2	2		off	s020L#250=so; s021R-a#91=so
+507_c	soli	T	1	1	1			s016L#151=soli
+508	son	S	4	4	2			s020R#140=son; s020R#149=son; s020R#238=son; s024L#116=son
+510	sont	T	2	1	1	quilpousse:1		s035R-b#74=sont; s131L-a#99=quilpousse
+512	sort	T	1	1	1			s024L#144=sort
+513	sous	P	2	2	2			s035R-b#91=sous; s132R#47=sous
+513_a	sou	T	5	3	3	s:1;sserj:1	off	s021L-b#19=sou; s021R-a#166=s; s035R-b#37=sou; s132R#111=sserj; s024L#202=sou
+514	sup	T	3	3	3		off	s016R#62=sup; s018L-b#63=sup; s020R#191=sup
+515	suj	P	2	2	2			s016L#29=suj; s022L-b#48=suj
+516	suite	T	3	1	1	seroitd:1;sui:1		s021R-a#7=suite; s035R-a#56=seroitd; s130R-a#2=sui
+516_b	sui	P	2	2	2			s019R-a#2=sui; s020R#163=sui
+517	sur	S	12	11	9	lettreque:1		s018L-e#4=sur; s019R-a#79=sur; s020L#33=sur; s020R#146=sur; s020R#155=sur; s021R-a#17=sur; s021R-a#38=sur; s023R-b#65=sur; s038R-a#91=sur; s130R-a#68=lettreque; s131R-a#78=sur; s132R#30=sur
+524		N	3	3	3			s018L-b#12=-; s020L#142=-; s132R#13=-
+525	t	S	54	48	18	rdelaseine:1;taux:1;tofficier:1;ttenbourg:1;teracesoup:1;ourduc:1		s016L#10=t; s016L#26=t; s016L#75=t; s016R#51=t; s018L-c#7=t; s018L-c#22=rdelaseine; s018L-e#60=t; s019R-a#16=t; s019R-a#50=t; s019R-a#53=t; s019R-a#60=t; s019R-a#71=t; s019R-a#76=t; s019R-b#19=t; s019R-b#34=t; s020L#43=t; s020L#63=t; s020L#153=t; s020L#165=t; s020L#227=t; s020R#82=taux; s020R#95=t; s020R#138=t; s020R#152=t; s020R#166=t; s020R#184=t; s021R-a#14=t; s021R-a#62=t; s021R-a#101=t; s021R-a#104=tofficier; s021R-a#114=ttenbourg; s021R-a#141=teracesoup; s021R-a#148=ourduc; s023R-a#49=t; s023R-a#134=t; s023R-b#16=t; s023R-b#21=t; s023R-b#76=t; s035R-b#18=t; s035R-b#63=t; s038R-a#8=t; s038R-a#15=t; s038R-a#45=t; s038R-a#60=t; s038R-a#99=t; s130R-a#6=t; s131L-a#18=t; s131R-a#50=t; s132R#25=t; s132R#99=t; s024L#68=t; s024L#139=t; s024L#141=t; s024L#201=t
+526	ta	S	8	5	4	to:1;:1;lafranceet:1		s018L-e#6=ta; s020L#86=to; s021L-b#4=ta; s021R-a#42=ta; s021R-a#187=-; s023R-a#15=ta; s023R-a#100=ta; s216R#62=lafranceet
+527	tan	T	2	1	1	tant:1		s018L-e#22=tan; s018L-e#57=tant
+528	tard	T	1	1	1			s036L#57=tard
+529	te	S	32	27	17	t:2;tte:1;tai:1;teusepo:1		s016L#17=te; s016R#6=te; s016R#43=te; s018L-b#40=te; s018L-e#20=te; s018L-e#50=te; s019R-a#6=tte; s019R-a#27=te; s020L#10=te; s020L#68=te; s020L#111=tai; s020L#118=te; s020R#9=te; s020R#125=te; s020R#177=te; s021L-a#4=te; s021L-b#24=te; s021R-a#199=t; s022L-b#52=teusepo; s022L-c#12=te; s038R-a#54=te; s038R-a#90=te; s038R-a#116=te; s130R-a#7=te; s131L-a#56=te; s132R#21=te; s036L#15=te; s024L#37=te; s024L#149=t; s024L#194=te; s024L#219=te; s216R#40=te
+530	tems	P	2	2	2			s016L#141=tems; s036L#36=tems
+531	ten	S	7	6	4	:1		s020R#124=ten; s021R-a#115=-; s038R-a#61=ten; s038R-a#109=ten; s036L#14=ten; s024L#32=ten; s024L#197=ten
+532	tend	S	3	3	3			s023R-a#60=tend; s035R-b#89=tend; s036L#33=tend
+532_a	ten	T	1	1	1			s024L#140=ten
+533	term	T	1	1	1			s035R-a#42=term
+533_a	ter	P	3	2	2	tlesdemar:1		s016L#148=ter; s021R-a#163=tlesdemar; s023R-a#40=ter
+534	terre	P	3	2	2	tpeters:1		s020L#20=terre; s132R#11=terre; s132R#115=tpeters
+534_b	ter	T	1	1	1			s038R-a#104=ter
+535	ti	S	11	9	7	:2		s020L#145=-; s021L-b#27=ti; s022L-c#3=-; s023R-a#124=ti; s023R-b#30=ti; s035R-b#123=ti; s131L-a#29=ti; s132R#76=ti; s024L#77=ti; s024L#87=ti; s024L#252=ti
+536	tion	S	13	11	8	zluino:1;tcomposeru:1		s016R#28=tion; s019R-a#45=tion; s019R-b#27=tion; s020L#38=tion; s020L#52=tion; s020L#214=tion; s021R-a#43=tion; s021R-a#93=tion; s023R-b#47=tion; s023R-b#100=zluino; s038R-a#110=tion; s132R#78=tcomposeru; s024L#228=tion
+536_x	tinuer	T	1	1	1			s022L-c#2=tinuer
+537	to	S	4	3	3	tow:1		s019R-b#33=to; s020L#183=to; s035R-a#10=tow; s132R#24=to
+538	tzb	T	1	1	1			s022L-a#3=tzb
+540	tout	S	4	3	3	testanisl:1		s019R-a#80=tout; s020L#34=tout; s021R-a#149=testanisl; s024L#27=tout
+540_a	tou	T	1	1	1			s020R#53=tou
+542	tra	T	1	1	1			s216R#6=tra
+543_a	trait	T	2	1	1	tisfait:1		s020R#97=trait; s130R-a#72=tisfait
+544	tran	T	1	1	1			s020L#27=tran
+545	tranquil	T	1	1	1			s016L#129=tranquil
+547	te	T	2	1	1	tre:1		s023R-b#6=te; s024L#69=tre
+548	tres	S	6	6	6			s016L#72=tres; s019R-a#21=tres; s035R-b#32=tres; s130R-a#53=tres; s131R-a#45=tres; s024L#104=tres
+552	trouble	T	1	1	1			s038R-a#33=trouble
+554	trouve	P	2	2	2			s018L-b#3=trouve; s216R#42=trouve
+556	tu	S	7	6	6	onelleafai:1		s018L-e#36=tu; s020L#241=tu; s021L-a#21=tu; s023R-a#159=tu; s038R-a#18=tu; s132R#77=onelleafai; s024L#189=tu
+559	u	S	23	19	13	:2;urluimai:1;usfrappant:1		s016L#41=u; s018L-c#6=u; s020L#201=u; s021R-a#27=u; s021R-a#130=-; s021R-a#157=-; s022L-b#18=u; s022L-b#53=urluimai; s023R-a#70=u; s023R-b#10=u; s035R-b#12=u; s035R-b#62=u; s130R-a#85=usfrappant; s131L-a#46=u; s131L-a#50=u; s131L-a#69=u; s131R-a#27=u; s132R#59=u; s024L#63=u; s024L#106=u; s024L#227=u; s024L#260=u; s216R#33=u
+573_x		N	1	1	1			s035R-a#9=-
+600	u	T	2	1	1	ut:1		s016R#74=u; s018L-b#11=ut
+602	v	T	1	1	1			s020R#164=v
+603	uensontme	T	1	1	1			s022L-b#59=uensontme
+606	ur	T	1	1	1			s035R-b#46=ur
+606_e	urewar	T	1	1	1			s019R-a#15=urewar
+607	ve	S	10	9	8	:1		s016L#40=ve; s018L-a#15=ve; s018L-b#10=ve; s018L-c#10=ve; s018L-e#17=ve; s035R-b#61=ve; s132R#58=ve; s024L#62=ve; s024L#188=ve; s216R#39=-
+608	venir	T	1	1	1			s035R-b#38=venir
+609_b	ven	T	1	1	1			s035R-b#96=ven
+610	vent	S	3	3	3			s021L-b#20=vent; s036L#55=vent; s024L#203=vent
+611		N	5	2	2	ver:2;usqu:1		s016L#52=-; s021L-a#15=ver; s021R-a#79=-; s023R-a#3=ver; s132R#112=usqu
+614	vi	S	5	4	4	xpiedsch:1		s021L-b#23=vi; s130R-a#34=vi; s132R#62=vi; s132R#121=xpiedsch; s024L#240=vi
+615	vienne	S	4	4	3			s016R#1=vienne; s018L-b#34=vienne; s018L-b#60=vienne; s019R-a#102=vienne
+616	un	S	12	10	5	unemissair:1;urladm:1		s018L-e#25=un; s020R#96=un; s020R#153=un; s022L-b#10=un; s023R-b#63=un; s131R-a#79=unemissair; s132R#86=urladm; s024L#156=un; s024L#170=un; s024L#179=un; s024L#191=un; s024L#213=un
+617	une	S	8	7	6	ucred:1		s016L#85=une; s022L-b#40=une; s023R-a#53=une; s038R-a#88=une; s131R-a#8=une; s131R-a#63=une; s036L#1=ucred; s024L#143=une
+617_a	untorateu	T	1	1	1			s018L-c#21=untorateu
+618	vo	P	3	2	2	uelobje:1		s019R-a#43=vo; s021R-a#129=uelobje; s023R-b#45=vo
+620	votre	S	10	9	6	v:1		s019R-a#10=votre; s019R-a#30=v; s020L#150=votre; s020R#28=votre; s020R#104=votre; s020R#161=votre; s020R#195=votre; s023R-a#1=votre; s035R-b#40=votre; s024L#162=votre
+622	voir	T	6	6	5		off	s020L#157=voir; s023R-a#63=voir; s035R-b#8=voir; s131L-a#80=voir; s024L#52=voir; s024L#123=voir
+622_a	voi	T	3	2	2	voy:1	off	s018L-b#43=voi; s019R-a#84=voy; s036L#64=voi
+623	voit	T	1	1	1			s019R-b#66=voit
+624	voient	T	2	1	1	ventavienn:1		s021R-a#23=voient; s023R-b#104=ventavienn
+624_b	voie	T	1	1	1			s035R-a#2=voie
+625_a	vou	P	2	2	2			s016R#53=vou; s020R#198=vou
+626	ulumef	T	2	1	1	vrai:1		s021R-a#125=ulumef; s132R#53=vrai
+626_b	vr	T	1	1	1			s216R#18=vr
+627	vre	T	1	1	1			s132R#63=vre
+628	vu	T	1	1	1			s020R#44=vu
+632		N	1	1	1			s035R-a#11=-
+634	x	S	4	4	2			s016L#42=x; s016L#90=x; s024L#64=x; s024L#261=x
+636	y	S	9	9	8			s016R#69=y; s018L-b#2=y; s019R-a#83=y; s020L#23=y; s020L#46=y; s020R#119=y; s023R-a#37=y; s132R#14=y; s024L#249=y
+637	z	T	1	1	1			s130R-a#25=z
+638	z	S	4	4	4			s020R#247=z; s022L-c#5=z; s035R-a#13=z; s038R-a#9=z
+640	a	S	68	55	18	:3;accroireq:1;aspour:1;aireche:1;aass:1;eloisir:1;llevouloit:1;ad:1;angementle:1;ailsestre:1;alle:1		s016L#8=a; s016L#27=a; s016L#112=a; s016L#173=a; s016R#21=a; s019R-a#19=a; s019R-a#48=a; s019R-a#63=a; s019R-b#5=a; s020L#25=a; s020L#77=a; s020L#88=a; s020R#27=a; s020R#42=a; s020R#181=a; s020R#223=a; s021R-a#5=a; s021R-a#66=a; s021R-a#69=a; s021R-a#128=accroireq; s021R-a#150=aspour; s021R-a#164=-; s022L-b#2=a; s022L-b#15=a; s022L-b#25=a; s022L-b#38=a; s022L-b#46=a; s023R-a#36=a; s023R-a#38=a; s023R-a#50=a; s023R-a#62=a; s023R-a#80=a; s023R-b#12=a; s023R-b#49=a; s023R-b#99=aireche; s035R-a#3=a; s035R-b#4=a; s035R-b#30=a; s035R-b#45=aass; s035R-b#80=a; s035R-b#93=a; s035R-b#140=eloisir; s038R-a#27=a; s038R-a#42=a; s038R-a#56=a; s038R-a#125=llevouloit; s130R-a#13=a; s130R-a#18=ad; s130R-a#22=a; s130R-a#26=a; s130R-a#83=angementle; s131L-a#1=a; s131L-a#43=a; s131L-a#90=a; s131L-a#96=ailsestre; s131R-a#0=a; s131R-a#52=a; s131R-a#96=a; s132R#35=-; s132R#81=-; s132R#107=alle; s036L#42=a; s024L#2=a; s024L#15=a; s024L#131=a; s024L#158=a; s024L#161=a; s024L#255=a
+641	ab	P	2	2	2			s035R-a#37=ab; s131L-a#8=ab
+642	able	T	1	1	1			s018L-b#19=able
+643	ac	S	8	6	6	afait:1;acc:1		s019R-a#4=ac; s020L#240=ac; s021R-a#134=afait; s023R-a#158=ac; s038R-a#74=ac; s130R-a#4=ac; s024L#193=ac; s024L#215=acc
+644	acce	T	1	1	1			s021R-a#40=acce
+647	accord	T	1	1	1			s020L#47=accord
+648	ad	T	1	1	1			s016L#118=ad
+649	af	T	1	1	1			s016R#4=af
+650	affaire	S	4	4	4			s023R-a#74=affaire; s035R-b#76=affaire; s024L#210=affaire; s216R#27=affaire
+651_a	affi	T	1	1	1			s020R#4=affi
+652	ag	T	1	1	1			s023R-a#112=ag
+654	ai	S	20	16	10	:4		s016L#15=ai; s016L#74=ai; s016L#168=ai; s016R#41=ai; s018L-b#6=ai; s019R-a#69=ai; s019R-b#2=ai; s020L#99=ai; s020L#109=-; s020L#154=ai; s020R#48=ai; s023R-a#34=ai; s023R-a#89=ai; s023R-b#19=ai; s023R-b#58=ai; s023R-b#84=ai; s038R-a#98=-; s130R-a#79=-; s024L#49=-; s024L#235=ai
+655_a	as	T	1	1	1			s132R#113=as
+657	al	S	3	3	3			s018L-b#18=al; s132R#1=al; s216R#46=al
+663	ami	T	1	1	1			s024L#117=ami
+664	an	S	3	3	3			s016R#16=an; s038R-a#92=an; s024L#264=an
+665	ance	T	1	1	1			s020R#57=ance
+667	ant	S	7	6	5	aiciun:1		s019R-b#57=ant; s019R-b#61=ant; s020L#191=ant; s020R#222=ant; s038R-a#1=aiciun; s036L#34=ant; s024L#184=ant
+669	angleterr	T	1	1	1			s024L#177=angleterr
+671_b	app	T	1	1	1			s131L-a#77=app
+672	apprendre	T	1	1	1			s023R-b#34=apprendre
+673	appri	T	1	1	1			s019R-a#61=appri
+676	ar	S	5	4	3	asau:1		s021R-a#112=ar; s021R-a#161=asau; s023R-a#104=ar; s023R-a#140=ar; s038R-a#58=ar
+678_a		N	1	1	1			s132R#33=-
+679	arrive	T	1	1	1			s036L#60=arrive
+680	article	S	3	3	3			s019R-a#93=article; s019R-b#16=article; s020L#160=article
+682	assez	P	2	2	2			s021L-b#8=assez; s038R-a#50=assez
+683	assi	P	2	2	2			s016L#86=assi; s022L-c#9=assi
+686	assur	P	3	2	2	pliesurmo:1		s016R#22=assur; s131L-a#97=pliesurmo; s024L#16=assur
+687	at	S	6	6	5			s022L-b#51=at; s023R-a#59=at; s035R-b#88=at; s038R-a#108=at; s036L#13=at; s036L#32=at
+688	ation	S	3	3	3			s020L#208=ation; s021R-a#10=ation; s024L#128=ation
+689	au	S	20	17	13	aupleni:1;augu:1;ellesque:1		s016L#1=au; s016R#32=aupleni; s016R#34=au; s018L-b#66=au; s020L#113=au; s020L#205=au; s020L#215=au; s020R#120=au; s020R#239=augu; s021R-a#172=ellesque; s022L-b#20=au; s023R-a#156=au; s035R-b#36=au; s035R-b#113=au; s038R-a#72=au; s038R-a#105=au; s130R-a#52=au; s132R#45=au; s036L#19=au; s024L#262=au
+690	avant	T	1	1	1			s021R-a#108=avant
+690_a	avanie	T	1	1	1			s024L#19=avanie
+691	avantage	P	2	2	1			s024L#105=avantage; s024L#259=avantage
+693	aussi	T	5	4	4	aire:1	off	s018L-a#12=aussi; s021R-a#126=aire; s035R-b#19=aussi; s038R-a#112=aussi; s131R-a#39=aussi
+694	autant	T	1	1	1			s024L#230=autant
+694_c	aut	T	1	1	1			s018L-b#23=aut
+695	avec	S	15	14	8	:1		s018L-b#21=avec; s018L-b#30=avec; s018L-b#48=avec; s020L#11=avec; s020L#35=avec; s020L#126=avec; s020R#36=avec; s020R#46=avec; s022L-c#4=avec; s023R-a#20=avec; s023R-a#126=avec; s131R-a#36=avec; s132R#39=avec; s132R#124=-; s024L#90=avec
+696	avi	T	1	1	1			s020R#141=avi
+697	avoi	S	8	6	6	aitdecette:1;al:1		s019R-a#59=avoi; s020L#135=avoi; s020R#137=avoi; s021R-a#13=avoi; s035R-a#34=avoi; s130R-a#66=aitdecette; s024L#154=avoi; s216R#13=al
+699	avoir	S	7	5	5	au:2		s016L#24=avoir; s016R#70=avoir; s020L#96=avoir; s020R#130=avoir; s035R-a#29=au; s035R-b#65=avoir; s024L#24=au
+699_a	avoi	T	1	1	1			s016R#50=avoi
+700		N	7	7	6			s018L-c#14=-; s019R-a#25=-; s019R-a#98=-; s020R#83=-; s035R-a#46=-; s035R-b#110=-; s132R#110=-
+700_a		N	1	1	1			s018L-e#27=-
+701	brun	T	1	1	1			s132R#127=brun
+704		N	1	1	1			s023R-b#3=-
+706	b	S	3	3	3			s020R#74=b; s038R-a#36=b; s130R-a#60=b
+707	b	T	2	1	1	bock:1		s035R-b#10=b; s130R-a#27=bock
+708	ba	P	4	2	1	bourg:1;nspournous:1		s038R-a#38=ba; s038R-a#68=ba; s132R#118=bourg; s216R#68=nspournous
+709	baron	P	2	2	2			s131L-a#36=baron; s024L#94=baron
+709_b	bar	T	1	1	1			s131R-a#33=bar
+712	beau	T	1	1	1			s038R-a#89=beau
+713	beaucoup	T	1	1	1			s216R#54=beaucoup
+715	bi	S	5	4	4	bourgda:1		s016L#48=bi; s016R#15=bi; s018L-b#5=bi; s021R-a#75=bi; s131R-a#87=bourgda
+716	bien	S	3	3	3			s016L#44=bien; s020R#201=bien; s035R-b#64=bien
+717	ble	S	6	5	4	bleaux:1		s019R-a#24=bleaux; s023R-a#125=ble; s035R-b#35=ble; s035R-b#83=ble; s038R-a#69=ble; s024L#199=ble
+718	bon	P	3	2	2	bo:1		s019R-a#26=bon; s019R-a#88=bo; s020R#171=bon
+718_a		N	2	1	1	bour:1		s021R-a#116=-; s038R-a#62=bour
+719	bonheur	T	1	1	1			s132R#54=bonheur
+723		N	7	7	7			s016L#63=-; s016R#27=-; s020R#77=-; s021L-a#3=-; s023R-a#25=-; s130R-a#29=-; s024L#216=-
+724	ca	S	3	3	3			s020L#193=ca; s021R-a#26=ca; s024L#226=ca
+726_b	cas	T	1	1	1			s216R#7=cas
+731	car	S	5	5	5			s019R-b#22=car; s020L#117=car; s023R-b#15=car; s036L#63=car; s024L#192=car
+734	ce	S	33	31	15	che:1;:1		s016L#28=ce; s016L#77=ce; s016L#104=ce; s016L#162=ce; s016R#18=ce; s018L-b#27=ce; s020L#130=ce; s020L#182=ce; s020L#222=ce; s020L#254=ce; s020R#102=ce; s021R-a#95=ce; s021R-a#165=che; s022L-b#6=ce; s022L-b#47=ce; s023R-a#45=ce; s038R-a#114=ce; s131L-a#10=ce; s131L-a#25=ce; s131L-a#79=ce; s131L-a#91=ce; s131R-a#12=ce; s131R-a#53=ce; s132R#42=ce; s036L#17=ce; s024L#20=-; s024L#35=ce; s024L#53=ce; s024L#133=ce; s024L#164=ce; s024L#233=ce; s216R#9=ce; s216R#48=ce
+735	cela	S	3	3	2			s019R-b#6=cela; s023R-a#117=cela; s023R-a#136=cela
+736	celle	T	2	1	1	le:1		s020L#220=celle; s022L-a#0=le
+737	celui	T	1	1	1			s020R#147=celui
+738	ch	S	7	7	6			s016L#50=ch; s020R#56=ch; s020R#62=ch; s021R-a#111=ch; s035R-a#7=ch; s038R-a#57=ch; s024L#263=ch
+739	che	S	4	3	3	chez:1		s018L-c#17=che; s019R-a#107=chez; s023R-a#8=che; s038R-a#76=che
+740	cher	T	2	1	1	quonbasela:1		s020R#5=cher; s216R#63=quonbasela
+741	ceux	T	1	1	1			s132R#56=ceux
+742_b	cher	T	1	1	1			s020L#181=cher
+743	cest	T	2	2	2		off	s020R#245=cest; s131L-a#12=cest
+743_c	c	T	1	1	1			s020R#93=c
+744	cet	T	2	2	2		off	s019R-b#15=cet; s023R-a#103=cet
+745	cette	T	5	2	2	cononnaur:1;cequi:1;cetteconfi:1		s021L-a#5=cette; s021R-a#143=cononnaur; s021R-a#194=cequi; s130R-a#74=cetteconfi; s024L#224=cette
+748	cest	T	1	1	1			s038R-a#87=cest
+749	chez	S	6	6	3			s016L#109=chez; s019R-b#36=chez; s019R-b#40=chez; s019R-b#45=chez; s019R-b#48=chez; s023R-b#52=chez
+749_a	che	T	1	1	1			s016R#75=che
+750	chi	T	2	1	1	sequonm:1		s020R#38=chi; s035R-a#54=sequonm
+751_c	cho	S	9	7	4	choffsw:1;cionttou:1		s016L#12=cho; s016L#114=cho; s016L#155=cho; s019R-b#17=cho; s020R#108=cho; s020R#217=cho; s021R-a#77=choffsw; s021R-a#175=cionttou; s130R-a#54=cho
+752	ci	S	10	8	5	ces:1;cteher:1		s020L#122=ci; s020L#225=ci; s021R-a#64=ci; s021R-a#85=ci; s021R-a#198=ces; s022L-a#1=cteher; s130R-a#37=ci; s131R-a#56=ci; s024L#57=ci; s024L#136=ci
+753	co	S	4	3	3	peters:1		s016R#14=co; s035R-a#15=co; s131R-a#86=peters; s024L#36=co
+754	com	S	4	4	4			s020L#8=com; s021L-b#15=com; s023R-a#122=com; s035R-b#82=com
+758_c	comme	P	2	2	2			s020L#71=comme; s020R#12=comme
+760	commission	T	1	1	1			s019R-a#11=commission
+763	communique	T	1	1	1			s016R#56=communique
+765	comte	T	9	4	4	:2;comteschul:2;cte:1		s020R#226=comte; s021R-a#185=-; s023R-a#22=comte; s023R-b#73=comte; s035R-a#6=cte; s038R-a#3=-; s130R-a#44=comteschul; s131L-a#83=comteschul; s024L#59=comte
+765_b	com	T	2	1	1	nenepeut:1		s131L-a#16=com; s132R#83=nenepeut
+766	con	S	11	9	7	:1;com:1		s016L#150=con; s016R#35=con; s020L#249=con; s020R#123=con; s020R#230=con; s021R-a#168=-; s022L-c#1=con; s023R-b#5=com; s131R-a#64=con; s024L#31=con; s024L#251=con
+770	conference	T	1	1	1			s023R-a#19=conference
+771	confiance	P	3	2	2	ce:1		s131L-a#52=confiance; s131L-a#61=ce; s024L#175=confiance
+771_b		N	1	1	1			s131R-a#49=-
+775	conseil	S	3	3	3			s018L-e#28=conseil; s020R#150=conseil; s024L#157=conseil
+775_c		N	1	1	1			s132R#75=-
+1036_b	inist	T	1	1	1			s132R#87=inist
+1050	contre	T	1	1	1			s023R-b#94=contre
+1050_b	colitheh	T	1	1	1			s035R-b#137=colitheh
+1051	cettedupl	T	1	1	1			s021R-a#152=cettedupl
+1051_b	co	T	1	1	1			s024L#147=co
+1058	croi	T	7	5	4	croyentqu:1;contrai:1	off	s016L#34=croyentqu; s016L#165=croi; s020L#233=croi; s020R#15=croi; s021R-a#135=contrai; s024L#121=croi; s024L#222=croi
+1058_a	cro	T	1	1	1			s038R-a#75=cro
+1059	cour	S	5	5	4			s018L-b#32=cour; s018L-b#58=cour; s020L#171=cour; s020R#168=cour; s038R-a#48=cour
+1059_a	cou	T	1	1	1			s216R#17=cou
+1060	cu	T	1	1	1			s038R-a#106=cu
+1064	cr	P	2	2	2			s035R-b#70=cr; s131R-a#26=cr
+1065	credit	T	1	1	1			s131L-a#15=credit
+1068	cu	S	3	3	3			s023R-b#78=cu; s038R-a#84=cu; s036L#46=cu
+1070	colonel	T	1	1	1			s021R-a#74=colonel
+1073	cded	T	1	1	1			s131R-a#73=cded
+1074		N	3	3	3			s016L#4=-; s022L-b#65=-; s131R-a#5=-
+1075	d	S	21	20	11	ilgagned:1		s018L-e#24=d; s018L-e#29=d; s020L#40=d; s020L#101=d; s020L#172=d; s020R#3=d; s020R#219=d; s022L-b#9=d; s023R-a#52=d; s023R-b#33=d; s035R-a#36=d; s038R-a#82=d; s131R-a#7=d; s036L#0=ilgagned; s036L#59=d; s024L#5=d; s024L#18=d; s024L#29=d; s024L#167=d; s024L#190=d; s024L#229=d
+1076	da	T	1	1	1			s021L-a#9=da
+1077	dans	S	15	12	9	descontemp:1;:1;diffici:1		s016L#157=dans; s020L#236=dans; s020R#202=dans; s023R-a#5=dans; s035R-b#135=descontemp; s038R-a#31=dans; s130R-a#15=dans; s131R-a#98=-; s036L#11=dans; s024L#10=dans; s024L#132=dans; s024L#142=dans; s216R#4=diffici; s216R#25=dans; s216R#44=dans
+1078	dant	T	1	1	1			s131L-a#6=dant
+1080	de	S	108	100	25	:3;debischo:2;detr:1;del:1;depu:1		s016L#47=de; s016L#53=de; s016L#76=de; s016L#103=de; s016L#133=de; s016L#152=de; s016R#0=de; s016R#12=de; s016R#59=de; s018L-a#3=de; s018L-a#7=de; s018L-b#33=de; s018L-b#37=de; s018L-b#42=de; s018L-b#59=de; s018L-e#9=de; s018L-e#43=de; s018L-e#48=de; s019R-a#9=de; s019R-a#29=de; s019R-a#40=de; s019R-a#54=de; s019R-a#87=de; s019R-b#35=de; s019R-b#44=de; s019R-b#62=de; s020L#7=de; s020L#19=de; s020L#209=de; s020L#216=detr; s020L#219=de; s020L#221=de; s020L#248=de; s020L#252=de; s020R#19=de; s020R#71=de; s020R#98=de; s020R#100=de; s020R#103=de; s020R#112=de; s020R#121=de; s020R#148=de; s020R#160=de; s020R#197=de; s020R#227=del; s021L-a#16=de; s021L-b#3=de; s021R-a#3=de; s021R-a#30=de; s021R-a#32=de; s021R-a#36=de; s021R-a#54=de; s021R-a#63=de; s021R-a#72=de; s021R-a#80=de; s021R-a#84=de; s021R-a#86=de; s021R-a#94=de; s021R-a#110=de; s021R-a#142=-; s022L-b#7=de; s022L-b#43=de; s022L-c#0=de; s023R-a#14=de; s023R-a#17=de; s023R-a#23=de; s023R-a#99=de; s023R-a#102=de; s023R-a#129=de; s023R-b#87=de; s035R-b#2=de; s035R-b#22=de; s035R-b#39=de; s035R-b#53=de; s035R-b#66=de; s038R-a#6=de; s038R-a#21=de; s130R-a#24=-; s130R-a#57=de; s130R-a#59=de; s130R-a#73=de; s131L-a#37=de; s131L-a#40=de; s131L-a#88=debischo; s131R-a#11=de; s131R-a#22=de; s131R-a#30=de; s131R-a#72=-; s132R#5=depu; s132R#27=de; s132R#48=de; s132R#55=de; s036L#16=de; s036L#28=debischo; s036L#47=de; s024L#34=de; s024L#95=de; s024L#98=de; s024L#101=de; s024L#115=de; s024L#146=de; s024L#174=de; s024L#205=de; s024L#246=de; s216R#15=de; s216R#16=de; s216R#41=de; s216R#61=de
+1083_a	def	T	1	1	1			s018L-c#20=def
+1084	d	T	4	1	1	:1;dela:1;dessusde:1		s022L-a#10=d; s132R#114=-; s024L#84=dela; s216R#64=dessusde
+1085	demande	T	1	1	1			s021L-a#6=demande
+1086	demarche	T	1	1	1			s020R#158=demarche
+1089_b	depe	T	1	1	1			s023R-a#7=depe
+1090	de	T	2	1	1	:1		s021R-a#65=de; s216R#1=-
+1091	devoi	T	1	1	1			s023R-a#154=devoi
+1092	des	S	28	22	14	:1;lationsla:1;despuis:1;dest:1;delaterrem:1;d:1		s016L#11=des; s016L#176=des; s018L-b#4=des; s018L-c#8=des; s018L-e#1=des; s018L-e#15=des; s018L-e#40=des; s018L-e#61=des; s020L#50=des; s020L#202=des; s020R#170=des; s021L-b#2=-; s021R-a#8=des; s021R-a#44=des; s023R-a#73=des; s035R-b#94=des; s035R-b#136=lationsla; s038R-a#47=des; s130R-a#8=des; s131L-a#19=des; s131L-a#22=despuis; s132R#12=dest; s132R#18=des; s132R#19=des; s132R#46=des; s132R#91=delaterrem; s024L#74=d; s216R#55=des
+1096_a	devoi	T	1	1	1			s020L#178=devoi
+1096_b	devo	T	1	1	1			s016L#125=devo
+1097	di	S	14	13	9	dic:1		s016L#9=di; s016L#25=di; s019R-a#49=di; s020R#34=di; s020R#81=di; s020R#214=di; s021L-a#2=dic; s021R-a#103=di; s023R-a#48=di; s023R-b#20=di; s035R-b#125=di; s038R-a#14=di; s038R-a#44=di; s024L#218=di
+1100	dignite	P	2	2	2			s023R-a#128=dignite; s132R#50=dignite
+1103	dispos	T	1	1	1			s216R#56=dispos
+1103_c	dis	P	3	2	2	ily:1		s020R#22=dis; s038R-a#0=ily; s131L-a#14=dis
+1105_a		N	1	1	1			s132R#73=-
+1106	do	S	6	4	3	:1;desaffa:1		s016L#22=do; s016L#55=do; s016R#67=do; s018L-e#44=do; s020R#31=-; s131R-a#90=desaffa
+1107		N	1	1	1			s035R-b#52=-
+1108	donne	S	8	6	6	donna:1;donnes:1		s016R#30=donne; s019R-a#95=donne; s020L#24=donna; s023R-a#64=donne; s130R-a#14=donnes; s131R-a#67=donne; s024L#159=donne; s216R#23=donne
+1109	dont	S	5	4	2	:1		s020R#207=dont; s020R#228=dont; s023R-b#37=dont; s023R-b#71=dont; s038R-a#29=-
+1109_b		N	1	1	1			s020R#240=-
+1110	dre	P	2	2	2			s018L-b#16=dre; s021R-a#70=dre
+1111	droit	P	4	2	2	:1;duit:1		s020R#135=droit; s023R-b#40=droit; s132R#61=-; s036L#23=duit
+1112	du	S	19	15	13	:3;delaplu:1		s016L#43=du; s016L#137=du; s016R#72=du; s019R-b#4=du; s020L#17=du; s020L#105=du; s020R#55=du; s021L-b#25=du; s021R-a#181=-; s021R-a#184=delaplu; s021R-a#195=-; s022L-c#10=du; s023R-a#91=du; s038R-a#35=du; s130R-a#56=du; s131L-a#35=du; s132R#52=du; s036L#22=-; s216R#8=du
+1113	du	T	1	1	1			s131R-a#71=du
+1116	e	S	5	5	5			s016L#60=e; s016R#23=e; s018L-e#16=e; s019R-a#14=e; s131R-a#21=e
+1117	e	S	61	52	22	entsurla:1;ergfaitunm:1;essusainsi:1;ebaron:1;ecomtesse:1;ellendorf:1;er:1;eestdesi:1;est:1		s016L#88=e; s016L#91=e; s016L#97=e; s016R#65=e; s018L-b#65=e; s018L-b#68=e; s018L-c#2=e; s018L-e#13=e; s019R-a#39=e; s019R-a#90=e; s019R-b#24=e; s020L#48=e; s020L#115=e; s020R#18=e; s020R#145=e; s020R#190=e; s020R#205=e; s020R#221=e; s020R#242=e; s020R#249=e; s021L-b#17=e; s021R-a#204=entsurla; s022L-a#5=ergfaitunm; s022L-a#13=essusainsi; s022L-c#6=e; s023R-a#29=e; s023R-a#56=e; s023R-a#68=e; s023R-b#14=e; s023R-b#62=e; s023R-b#70=e; s023R-b#86=e; s035R-a#17=e; s035R-a#21=e; s035R-a#40=e; s035R-b#1=ebaron; s035R-b#47=e; s035R-b#95=e; s035R-b#97=e; s035R-b#124=e; s035R-b#128=e; s038R-a#2=e; s038R-a#5=ecomtesse; s038R-a#83=e; s038R-a#94=e; s130R-a#21=e; s131L-a#39=e; s131L-a#65=e; s131L-a#98=ellendorf; s131R-a#14=e; s131R-a#29=e; s131R-a#68=e; s131R-a#84=er; s132R#2=e; s132R#120=eestdesi; s036L#6=e; s024L#17=e; s024L#89=e; s024L#97=e; s024L#145=e; s216R#3=est
+1117_a		N	1	1	1			s216R#14=-
+1119	ef	T	1	1	1			s021R-a#99=ef
+1122	el	S	5	5	4			s018L-e#37=el; s020L#242=el; s020L#246=el; s020R#248=el; s023R-a#160=el
+1123	elle	S	6	4	2	esplus:1;elles:1		s020R#208=elle; s038R-a#26=elle; s038R-a#41=elle; s038R-a#71=elle; s132R#80=esplus; s036L#52=elles
+1124_c	elect	T	2	2	2		off	s018L-a#5=elect; s021R-a#34=elect
+1127	empereur	P	2	2	2			s023R-b#42=empereur; s038R-a#23=empereur
+1127_d	empe	T	1	1	1			s020R#107=empe
+1129	em	T	8	4	4	emo:1;esamba:1;ermanoccu:1;ejacobinqu:1	off	s016L#120=em; s020R#143=em; s022L-a#7=emo; s023R-a#106=em; s035R-b#109=esamba; s035R-b#138=ermanoccu; s131R-a#32=em; s131R-a#80=ejacobinqu
+1130	en	S	24	20	12	:1;eno:1;edonneroit:1;entionsque:1		s016L#67=en; s016L#145=en; s018L-b#15=en; s018L-b#39=en; s018L-e#65=en; s019R-a#33=en; s019R-a#37=en; s019R-a#67=en; s020L#3=en; s020L#102=-; s020L#161=en; s020R#88=eno; s021R-a#98=en; s022L-b#23=en; s023R-a#27=en; s023R-b#31=en; s035R-a#1=en; s035R-a#41=en; s035R-a#55=edonneroit; s038R-a#124=entionsque; s036L#31=en; s024L#6=en; s024L#85=en; s024L#176=en
+1131	encor	S	4	4	4			s016L#61=encor; s016R#71=encor; s023R-a#143=encor; s036L#44=encor
+1132	enfin	P	2	2	2			s023R-a#145=enfin; s023R-b#81=enfin
+1133	entre	T	1	1	1			s024L#82=entre
+1133_b	ent	S	3	3	3			s016L#121=ent; s023R-a#107=ent; s035R-b#116=ent
+1136	envoy	P	2	2	2			s021R-a#67=envoy; s024L#168=envoy
+1139	er	S	19	17	10	elameparo:1;erpo:1		s020L#56=er; s020L#146=er; s020R#8=er; s020R#194=er; s021R-a#68=er; s023R-a#78=er; s023R-a#142=er; s035R-b#25=er; s035R-b#56=er; s035R-b#122=er; s038R-a#81=er; s131L-a#78=er; s131R-a#94=elameparo; s132R#31=er; s132R#85=erpo; s036L#58=er; s024L#78=er; s024L#88=er; s024L#169=er
+1141	es	S	16	15	8	espri:1		s016R#31=es; s016R#37=es; s019R-a#74=espri; s020L#14=es; s020L#18=es; s020L#57=es; s020L#244=es; s021R-a#16=es; s021R-a#20=es; s021R-a#53=es; s022L-b#29=es; s023R-a#79=es; s035R-a#43=es; s024L#79=es; s024L#209=es; s216R#24=es
+1142	est	S	16	14	11	:2		s016L#107=est; s016R#3=est; s018L-a#10=est; s020L#247=est; s020L#257=est; s021L-b#1=est; s021R-a#106=est; s021R-a#124=-; s022L-b#24=est; s035R-b#79=est; s035R-b#131=est; s131R-a#25=est; s132R#44=-; s036L#10=est; s036L#70=est; s024L#269=est
+1143	et	S	23	20	14	ett:1;econstitu:1;esallarma:1		s016L#87=ett; s016L#92=et; s018L-b#41=et; s018L-e#47=et; s019R-a#77=et; s020L#32=et; s020L#67=et; s020L#175=et; s020L#200=et; s020R#1=et; s020R#66=et; s022L-c#8=et; s023R-a#76=et; s023R-b#25=et; s035R-b#43=et; s131L-a#85=et; s132R#17=et; s132R#51=et; s132R#64=et; s132R#72=econstitu; s024L#13=et; s216R#49=et; s216R#66=esallarma
+1144	ete	S	5	5	5			s016L#113=ete; s019R-a#20=ete; s020L#15=ete; s021R-a#51=ete; s035R-b#31=ete
+1145	etoi	S	8	7	6	entdusej:1		s016R#38=etoi; s019R-b#9=etoi; s020L#62=etoi; s020R#94=etoi; s020R#151=etoi; s021R-a#61=etoi; s021R-a#147=entdusej; s023R-b#75=etoi
+1145_a	eto	T	1	1	1			s019R-b#11=eto
+1146	etre	S	10	10	5			s016L#58=etre; s016L#128=etre; s020L#0=etre; s020L#103=etre; s023R-a#120=etre; s023R-a#135=etre; s131R-a#44=etre; s024L#30=etre; s024L#186=etre; s024L#257=etre
+1148	ent	T	7	6	5	ecelaassur:1	off	s016L#35=ecelaassur; s016R#39=ent; s018L-b#14=ent; s020L#54=ent; s130R-a#50=ent; s024L#241=ent; s024L#254=ent
+1151	etabli	T	2	2	2		off	s018L-e#11=etabli; s019R-a#105=etabli
+1152	etat	T	1	1	1			s018L-e#30=etat
+1152_a	eta	T	1	1	1			s132R#3=eta
+1153	eur	S	5	4	4	:1		s016L#161=eur; s018L-a#6=eur; s021R-a#35=eur; s038R-a#63=-; s131R-a#6=eur
+1154	eu	T	4	4	4		off	s016L#174=eu; s022L-b#39=eu; s023R-b#50=eu; s131L-a#2=eu
+1155	eux	S	4	4	3			s019R-b#41=eux; s019R-b#46=eux; s131R-a#74=eux; s132R#40=eux
+1157	exempl	T	1	1	1			s018L-c#1=exempl
+1157_a	exemp	T	1	1	1			s020L#37=exemp
+1159	expliqu	T	1	1	1			s016L#59=expliqu
+1160	eflat	T	1	1	1			s216R#38=eflat
+1162_c	ex	T	2	1	1	:1		s038R-a#113=ex; s130R-a#71=-
+1167	er	T	5	1	1	ensuiteque:1;ef:1;erains:1;esf:1		s021R-a#78=er; s035R-a#52=ensuiteque; s131R-a#3=ef; s132R#90=erains; s024L#75=esf
+1168	etfl	T	1	1	1			s022L-b#50=etfl
+1171		N	5	2	2	toittout:1;fairel:1;faire:1		s021R-a#133=toittout; s021R-a#193=-; s023R-b#105=-; s131R-a#1=fairel; s024L#204=faire
+1172	fait	S	13	10	9	faire:1;fairevaloi:1;fortsqui:1		s016L#108=fait; s020R#0=fait; s021R-a#15=fait; s021R-a#52=fait; s021R-a#151=faire; s022L-b#4=fait; s035R-a#39=fait; s035R-b#7=fait; s038R-a#43=fait; s038R-a#126=fairevaloi; s131L-a#76=fait; s132R#82=fortsqui; s024L#270=fait
+1173	fille	T	1	1	1			s038R-a#16=fille
+1174_b	fi	T	3	2	2	figu:1	off	s035R-b#55=fi; s038R-a#7=fi; s038R-a#28=figu
+1176	faut	P	2	2	2			s016L#144=faut; s035R-b#86=faut
+1180	fe	S	4	3	3	fet:1		s016R#5=fet; s021R-a#100=fe; s023R-a#69=fe; s035R-b#50=fe
+1185	finck	T	2	1	1	fin:1		s023R-a#24=finck; s023R-a#147=fin
+1185_a	fi	S	4	4	3			s016L#89=fi; s016L#147=fi; s020L#190=fi; s020R#7=fi
+1187	fort	T	2	1	1	onsieurbas:1		s016L#167=fort; s132R#93=onsieurbas
+1188	sprojetstr	T	1	1	1			s216R#65=sprojetstr
+1188_b	fran	T	1	1	1			s020R#37=fran
+1189	francois	T	1	1	1			s038R-a#24=francois
+1190_b	fre	T	1	1	1			s038R-a#51=fre
+1191_a	fo	T	2	1	1	squejenema:1		s019R-b#30=fo; s022L-b#63=squejenema
+1192		N	2	1	1	fois:1		s018L-e#8=-; s021L-b#7=fois
+1193	fu	P	3	2	2	:1		s020L#29=fu; s035R-b#17=fu; s131L-a#45=-
+1195	g	S	10	9	7	axei:1		s018L-e#45=g; s020L#5=g; s020L#188=g; s020L#206=g; s021L-a#19=g; s021R-a#118=axei; s023R-b#59=g; s035R-b#114=g; s038R-a#64=g; s131R-a#47=g
+1196	ga	T	1	1	1			s038R-a#118=ga
+1197	gage	T	1	1	1			s020L#83=gage
+1198_b	gne	S	4	4	4			s020R#179=gne; s021L-a#11=gne; s131L-a#58=gne; s131R-a#66=gne
+1200_b	garant	T	1	1	1			s020R#154=garant
+1205	ge	T	8	8	6		off	s018L-b#46=ge; s018L-b#54=ge; s020L#30=ge; s020L#166=ge; s020R#113=ge; s132R#8=ge; s036L#27=ge; s024L#265=ge
+1206_a	genera	T	1	1	1			s020L#51=genera
+1206_b	gens	T	2	1	1	generaux:1		s018L-e#62=gens; s035R-a#45=generaux
+1207_a	gr	T	1	1	1			s016R#36=gr
+1208	general	T	1	1	1			s020R#73=general
+1210_c	srecherche	T	1	1	1			s022L-b#60=srecherche
+1212	go	T	1	1	1			s018L-c#5=go
+1213	grand	T	3	1	1	gd:1;:1		s020L#13=grand; s020R#72=gd; s022L-a#12=-
+1213_b	gra	P	2	2	2			s019R-b#26=gra; s021L-b#22=gra
+1218		N	1	1	1			s024L#248=-
+1220		N	1	1	1			s035R-b#105=-
+1222	hier	T	1	1	1			s021R-a#109=hier
+1223	ho	T	5	2	2	hom:2;hor:1		s016L#134=hor; s020R#210=ho; s024L#112=ho; s024L#171=hom; s024L#180=hom
+1388	j	T	1	1	1			s024L#40=j
+2000	il	T	4	2	2	:2	off	s035R-b#29=il; s131L-a#34=-; s131R-a#55=-; s216R#29=il
+2001	i	S	14	13	10	jour:1		s016L#115=i; s016L#160=i; s020L#55=i; s020R#65=i; s020R#79=i; s020R#193=i; s021L-a#10=i; s021R-a#176=jour; s022L-c#11=i; s023R-a#148=i; s035R-b#71=i; s130R-a#31=i; s036L#5=i; s216R#12=i
+2002	j	S	7	6	5	ilextr:1		s019R-b#8=j; s020R#188=j; s023R-a#110=j; s035R-a#0=j; s130R-a#65=ilextr; s024L#81=j; s024L#153=j
+2003	ja	P	3	2	2	jusqua:1		s016R#13=ja; s019R-a#55=ja; s131R-a#85=jusqua
+2004	jai	S	6	5	4	jaj:1		s020L#108=jaj; s020R#80=jai; s023R-a#146=jai; s035R-a#24=jai; s035R-a#50=jai; s035R-b#6=jai
+2005	jamaisdans	T	2	1	1	:1		s035R-b#134=jamaisdans; s131R-a#20=-
+2007	je	S	30	23	12	:2;iencontre:1;ismarre:1;icitequi:1;jescais:1;jenaiete:1		s016L#38=iencontre; s016L#164=je; s018L-b#62=je; s019R-a#0=je; s019R-b#0=je; s020L#73=je; s020L#177=je; s020L#232=je; s020R#13=je; s020R#30=-; s020R#229=je; s021R-a#140=ismarre; s021R-a#154=icitequi; s022L-b#34=jescais; s023R-a#32=je; s023R-a#87=je; s023R-a#93=je; s023R-a#153=je; s023R-b#17=je; s023R-b#56=je; s023R-b#82=je; s035R-a#32=je; s130R-a#0=je; s130R-a#33=je; s130R-a#77=jenaiete; s131R-a#59=je; s024L#47=-; s024L#61=je; s024L#120=je; s024L#221=je
+2008	il	S	23	21	12	iquonavo:1;jourlalech:1		s016L#6=il; s016L#143=il; s018L-b#0=il; s018L-b#9=il; s019R-a#18=il; s019R-a#46=il; s019R-a#91=il; s021L-b#0=il; s021R-a#0=il; s021R-a#123=iquonavo; s022L-b#0=il; s023R-a#16=il; s023R-a#71=il; s035R-b#13=il; s035R-b#85=il; s130R-a#82=jourlalech; s131L-a#42=il; s131R-a#16=il; s131R-a#43=il; s024L#0=il; s024L#110=il; s024L#207=il; s216R#2=il
+2009	ils	S	3	3	3			s016L#33=ils; s021L-b#5=ils; s023R-a#101=ils
+2010	ici	T	9	7	7	:1;insi:1	off	s016L#175=ici; s019R-a#56=ici; s020L#173=ici; s020R#45=ici; s035R-a#18=-; s035R-a#28=ici; s131L-a#4=ici; s131R-a#46=insi; s131R-a#62=ici
+2010_a	ic	T	1	1	1			s035R-a#12=ic
+2011	ilya	T	1	1	1			s018L-e#0=ilya
+2015	im	S	4	4	4			s019R-b#55=im; s020L#41=im; s023R-a#111=im; s023R-b#28=im
+2019	instruc	T	1	1	1			s016R#26=instruc
+2020	in	S	12	8	5	ir:2;inuation:1;itduneman:1		s020L#21=in; s020L#198=in; s023R-a#30=in; s023R-a#113=in; s023R-a#121=in; s023R-b#96=inuation; s035R-b#121=in; s038R-a#119=in; s131R-a#10=in; s132R#66=ir; s036L#3=itduneman; s216R#19=ir
+2021_h	irela	T	1	1	1			s022L-a#9=irela
+2022	intention	T	1	1	1			s020R#174=intention
+2022_e	intee	T	1	1	1			s132R#70=intee
+2023	interet	T	1	1	1			s020R#252=interet
+2023_a	intere	P	2	2	2			s021L-b#9=intere; s035R-b#100=intere
+2023_b	inter	T	1	1	1			s016L#159=inter
+2024_b	i	T	1	1	1			s020L#217=i
+2026	join	T	1	1	1			s131R-a#60=join
+2027	ion	T	1	1	1			s023R-b#26=ion
+2028	ir	S	4	3	3	idoitpouss:1		s020R#200=ir; s021R-a#89=ir; s023R-b#69=ir; s131R-a#83=idoitpouss
+2029	jour	T	3	2	2	inte:1	off	s021R-a#183=inte; s130R-a#42=jour; s024L#55=jour
+2029_a	jou	T	1	1	1			s023R-a#39=jou
+2030	ition	P	2	2	2			s021R-a#46=ition; s216R#57=ition
+2030_b	iti	T	1	1	1			s018L-a#14=iti
+2030_c	it	T	7	6	4	iresabo:1	off	s016L#23=it; s016L#56=it; s016L#84=it; s016R#68=it; s020L#87=it; s020R#109=it; s131R-a#91=iresabo
+2032	justice	T	1	1	1			s023R-a#151=justice
+2032_b	justi	T	1	1	1			s035R-b#54=justi
+2034	jusqu	T	2	1	1	isseassez:1		s131R-a#51=jusqu; s131R-a#95=isseassez
+2036		N	4	4	3			s020R#64=-; s020R#78=-; s023R-a#26=-; s130R-a#30=-
+2037	l	S	9	7	5	lonenafa:1;:1		s020L#69=l; s020L#119=l; s020L#194=l; s021L-b#30=l; s022L-b#19=l; s023R-a#10=l; s038R-a#79=l; s038R-a#121=lonenafa; s132R#122=-
+2039	l	S	30	25	14	:2;laparusa:1;lonmaassur:1;laroutedel:1		s016L#158=l; s016R#20=l; s018L-a#4=l; s018L-e#10=l; s019R-a#58=l; s019R-a#73=l; s019R-a#92=l; s020L#98=l; s020L#159=l; s020L#204=l; s020L#243=l; s021R-a#33=l; s021R-a#39=l; s021R-a#88=l; s021R-a#138=-; s022L-a#6=-; s022L-b#1=l; s022L-b#28=l; s023R-b#13=l; s023R-b#41=l; s023R-b#83=l; s035R-a#33=l; s035R-b#57=l; s035R-b#120=l; s038R-a#22=l; s130R-a#70=laparusa; s131L-a#93=lonmaassur; s132R#106=laroutedel; s036L#12=l; s216R#45=l
+2040	la	S	42	38	19	le:1;loyaute:1;lo:1;:1		s016L#154=la; s018L-a#0=la; s018L-b#31=la; s018L-b#49=la; s018L-b#57=la; s019R-a#35=la; s019R-a#41=la; s019R-a#96=la; s019R-b#20=la; s020L#78=la; s020L#81=la; s020L#89=la; s020L#104=la; s020L#170=la; s020L#180=la; s020L#213=la; s020R#6=la; s020R#61=la; s020R#67=la; s020R#111=la; s020R#203=la; s020R#233=la; s021L-b#21=la; s021R-a#6=la; s021R-a#120=le; s021R-a#190=loyaute; s023R-a#150=la; s023R-b#35=la; s023R-b#43=la; s035R-a#14=la; s035R-a#59=lo; s035R-b#69=la; s130R-a#49=la; s131L-a#51=la; s131L-a#59=la; s131L-a#62=la; s132R#10=la; s132R#36=-; s132R#68=la; s036L#65=la; s024L#38=la; s216R#50=la
+2041_b	lais	T	1	1	1			s021R-a#31=lais
+2041_c	lai	T	1	1	1			s016L#64=lai
+2042	le	S	63	54	21	:4;lentouenfo:1;les:1;larepon:1;lent:1;ldansle:1		s016L#20=le; s016L#100=le; s016L#132=le; s018L-c#4=le; s018L-c#19=le; s018L-e#5=le; s018L-e#32=le; s018L-e#67=lentouenfo; s019R-b#53=le; s020L#70=le; s020L#80=le; s020L#237=le; s020R#25=le; s020R#51=le; s020R#91=le; s020R#117=le; s020R#134=le; s020R#167=le; s020R#225=le; s021L-a#14=le; s021L-b#28=le; s021R-a#18=les; s021R-a#58=le; s021R-a#73=le; s021R-a#102=le; s021R-a#178=le; s022L-b#62=-; s022L-c#7=le; s023R-a#11=le; s023R-a#13=le; s023R-a#21=le; s023R-a#66=le; s023R-a#72=le; s023R-a#82=le; s023R-b#7=-; s023R-b#66=le; s035R-a#5=le; s035R-a#53=larepon; s035R-b#21=le; s038R-a#20=le; s038R-a#117=le; s130R-a#40=le; s130R-a#43=le; s131L-a#13=le; s131L-a#47=le; s131L-a#70=le; s131L-a#74=le; s131L-a#82=le; s131R-a#2=-; s131R-a#70=le; s132R#60=lent; s132R#123=-; s036L#8=le; s036L#24=le; s036L#35=le; s024L#8=le; s024L#58=le; s024L#72=le; s024L#93=le; s024L#100=le; s024L#137=le; s216R#5=ldansle; s216R#34=le
+2043	les	S	23	18	11	:2;lespuis:1;lesins:1;l:1		s016R#8=les; s016R#25=les; s016R#48=les; s016R#55=-; s018L-b#22=les; s019R-b#23=les; s020L#12=les; s020L#36=les; s020L#116=les; s020L#127=lespuis; s020L#197=les; s020R#157=les; s021R-a#29=les; s023R-a#98=les; s023R-b#95=lesins; s035R-b#75=les; s035R-b#108=l; s038R-a#32=les; s132R#32=-; s024L#126=les; s024L#243=les; s024L#250=les; s216R#26=les
+2044	lettre	S	4	3	3	anceet:1		s020L#79=lettre; s020R#206=lettre; s130R-a#17=lettre; s130R-a#75=anceet
+2045	leur	P	3	2	2	celajeleur:1		s016L#39=celajeleur; s132R#49=leur; s024L#208=leur
+2047	li	S	5	4	3	lyadesur:1		s020L#4=li; s020L#251=li; s021R-a#197=lyadesur; s023R-b#60=li; s038R-a#80=li
+2048	liberteaux	T	3	1	1	liberte:1;le:1		s019R-a#97=liberteaux; s019R-b#63=liberte; s023R-b#72=le
+2050		N	2	1	1	engenera:1		s130R-a#28=-; s130R-a#78=engenera
+2051	lieu	S	4	4	4			s020R#131=lieu; s023R-b#51=lieu; s131L-a#3=lieu; s024L#28=lieu
+2051_a	lie	T	2	2	2		off	s020R#58=lie; s022L-b#13=lie
+2053	lo	S	5	4	4	:1		s016R#73=lo; s020R#199=lo; s021R-a#113=lo; s022L-a#14=-; s038R-a#59=lo
+2056_a	lon	T	1	1	1			s035R-b#14=lon
+2057_a	lor	T	1	1	1			s216R#51=lor
+2058	lui	S	15	14	11	lefond:1		s016R#49=lui; s019R-b#1=lui; s020R#33=lui; s021R-a#49=lui; s022L-b#16=lui; s022L-b#56=lefond; s023R-a#88=lui; s023R-b#18=lui; s023R-b#57=lui; s035R-b#67=lui; s131L-a#55=lui; s131L-a#75=lui; s131R-a#37=lui; s024L#65=lui; s024L#91=lui
+2058_a	lu	T	6	4	4	tdecette:1;lassezco:1	off	s016R#54=lu; s019R-a#44=lu; s021R-a#92=lu; s021R-a#131=tdecette; s023R-b#46=lu; s130R-a#80=lassezco
+2060		N	3	3	2			s020L#65=-; s024L#172=-; s024L#181=-
+2061	m	S	11	8	5	mblep:1;majestem:1;ordencel:1		s016L#7=m; s019R-a#47=m; s020R#87=m; s020R#209=m; s021R-a#160=mblep; s035R-b#44=m; s130R-a#12=majestem; s131L-a#95=ordencel; s024L#1=m; s024L#14=m; s024L#111=m
+2062	ma	S	8	8	7			s016L#94=ma; s018L-e#54=ma; s020L#59=ma; s020R#60=ma; s023R-a#6=ma; s023R-a#18=ma; s131L-a#27=ma; s024L#86=ma
+2064	majeste	S	11	10	7	mte:1		s019R-a#31=mte; s020L#151=majeste; s020R#29=majeste; s020R#105=majeste; s020R#162=majeste; s020R#196=majeste; s022L-b#45=majeste; s023R-a#2=majeste; s035R-b#41=majeste; s131L-a#73=majeste; s024L#163=majeste
+2065		N	1	1	1			s132R#37=-
+2065_a	mai	T	1	1	1			s035R-a#48=mai
+2066	malheureu	T	1	1	1			s035R-b#104=malheureu
+2068	man	T	2	1	1	:1		s021R-a#2=man; s132R#101=-
+2069	maniere	S	4	3	3	:1		s016R#60=maniere; s023R-b#36=maniere; s131R-a#9=maniere; s036L#2=-
+2071	marechal	P	2	2	1			s023R-a#83=marechal; s023R-a#130=marechal
+2072	marque	T	1	1	1			s131L-a#64=marque
+2072_a	marqu	T	1	1	1			s024L#183=marqu
+2074	mais	T	7	5	4	:1;moinso:1	off	s016R#45=mais; s019R-b#58=mais; s020L#92=mais; s021R-a#153=-; s022L-b#58=moinso; s131L-a#53=mais; s131L-a#81=mais
+2074_b		N	4	3	3	maisjedois:1		s020R#32=maisjedois; s020R#232=-; s022L-b#36=-; s024L#4=-
+2076	maitre	T	1	1	1			s023R-b#93=maitre
+2077	me	S	26	23	14	missione:1;ment:1;mefian:1		s018L-b#52=me; s018L-e#46=me; s018L-e#66=me; s019R-a#1=me; s020L#195=me; s020R#14=me; s020R#115=me; s020R#122=me; s021L-a#1=me; s021R-a#1=me; s021R-a#132=missione; s023R-a#47=me; s023R-b#67=me; s038R-a#102=me; s130R-a#1=me; s130R-a#47=me; s131L-a#33=ment; s131L-a#60=mefian; s131R-a#40=me; s132R#29=me; s024L#67=me; s024L#138=me; s024L#173=me; s024L#182=me; s024L#206=me; s024L#238=me
+2078	mes	T	3	3	3		off	s035R-b#9=mes; s131L-a#30=mes; s036L#25=mes
+2079	meme	S	5	5	5			s018L-e#39=meme; s022L-b#3=meme; s130R-a#41=meme; s131L-a#86=meme; s024L#71=meme
+2080	ment	S	21	18	10	ments:1;:1;men:1		s016L#66=ment; s016L#102=ment; s018L-b#20=ment; s018L-b#55=ment; s018L-e#14=ment; s020L#156=ment; s020L#207=ment; s020L#218=ment; s020L#239=ment; s020R#126=ments; s021R-a#180=-; s035R-b#98=men; s035R-b#107=ment; s035R-b#115=ment; s038R-a#70=ment; s130R-a#39=ment; s131L-a#48=ment; s131L-a#71=ment; s024L#108=ment; s024L#266=ment; s216R#35=ment
+2082	moi	S	5	4	4	jeluiailui:1		s019R-a#70=moi; s020R#178=moi; s130R-a#69=jeluiailui; s131L-a#57=moi; s024L#70=moi
+2083_b		N	3	3	3			s020L#76=-; s023R-a#55=-; s131R-a#81=-
+2085	mr	T	10	5	5	monsieur:2;monsi:1;:1;mrha:1	off	s016L#46=mr; s016R#11=mr; s019R-a#13=monsi; s020R#224=monsieur; s023R-a#81=monsieur; s035R-a#4=mr; s130R-a#23=mr; s131L-a#87=mr; s132R#117=-; s024L#247=mrha
+2087	mon	S	3	3	3			s020R#246=mon; s131L-a#7=mon; s216R#11=mon
+2090	mo	T	6	4	4	mpre:1;moment:1	off	s016L#101=mo; s018L-c#12=mo; s020L#238=mo; s021R-a#179=mpre; s023R-b#68=mo; s131R-a#54=moment
+2092_b	mot	P	2	2	2			s019R-b#54=mot; s023R-b#64=mot
+2093	moins	T	1	1	1			s016L#138=moins
+2094	mi	T	7	5	5	oitpaschoi:1;mise:1	off	s019R-b#25=mi; s020L#1=mi; s020R#69=mi; s021R-a#144=oitpaschoi; s035R-a#26=mise; s035R-b#126=mi; s038R-a#78=mi
+2095	ministere	T	2	2	2		off	s035R-a#30=ministere; s036L#9=ministere
+2096	ministre	T	5	4	3	magnepou:1	off	s023R-a#46=ministre; s023R-a#157=ministre; s131L-a#20=ministre; s132R#108=magnepou; s024L#214=ministre
+2098	mour	T	1	1	1			s132R#65=mour
+2100	mu	T	2	1	1	:1		s020R#24=mu; s023R-b#89=-
+2101	n	T	1	1	1			s016L#126=n
+2102	n	S	12	8	7	nd:1;:1;nqueraipas:1;ns:1		s016L#3=nd; s019R-b#12=n; s020L#16=n; s020L#82=n; s020L#137=-; s020R#101=n; s022L-b#64=nqueraipas; s023R-b#39=n; s038R-a#53=n; s131R-a#23=n; s131R-a#88=ns; s024L#148=n
+2103	n	S	10	8	7	nellest:1;:1		s018L-a#9=n; s019R-a#68=n; s019R-a#82=n; s020L#95=n; s020R#41=n; s021R-a#171=nellest; s023R-a#33=n; s036L#41=n; s024L#48=-; s024L#256=n
+2104	na	S	4	4	3			s018L-b#45=na; s018L-b#53=na; s021L-a#20=na; s038R-a#17=na
+2106	nation	P	2	2	2			s020R#70=nation; s132R#0=nation
+2107	ne	S	23	20	12	:2;nruminefu:1		s016L#95=ne; s016R#47=ne; s019R-b#13=ne; s019R-b#64=ne; s020L#6=ne; s020L#138=ne; s020L#163=ne; s020L#167=ne; s020L#229=ne; s020R#20=ne; s020R#172=ne; s021L-b#14=ne; s021R-a#155=ne; s021R-a#201=nruminefu; s023R-a#94=ne; s038R-a#93=ne; s038R-a#100=ne; s038R-a#107=ne; s132R#74=-; s132R#97=-; s036L#53=ne; s024L#232=ne; s216R#53=ne
+2108_a	negoci	T	1	1	1			s020L#144=negoci
+2111	nt	T	1	1	1			s020R#89=nt
+2112	nomme	T	1	1	1			s131L-a#32=nomme
+2112_a	ndro	T	1	1	1			s016L#83=ndro
+2113	non	S	4	3	3	nonse:1		s016R#17=non; s023R-a#43=non; s131L-a#44=nonse; s131L-a#67=non
+2113_a	no	T	5	3	1	nois:2	off	s020L#75=nois; s020R#68=no; s020R#118=no; s020R#211=no; s020R#231=nois
+2114	ni	T	7	4	4	nick:1;nde:1;nifian:1	off	s020L#189=ni; s020R#76=nick; s021R-a#188=nde; s023R-b#90=ni; s035R-b#24=ni; s130R-a#62=ni; s131R-a#48=nifian
+2115	notre	S	4	4	4			s016L#79=notre; s020L#210=notre; s020R#182=notre; s021R-a#55=notre
+2115_b	not	T	1	1	1			s035R-a#20=not
+2116	nos	T	1	1	1			s020L#26=nos
+2116_a	no	T	1	1	1			s024L#113=no
+2117	nou	S	11	11	7			s016L#110=nou; s016L#123=nou; s019R-a#108=nou; s019R-b#37=nou; s019R-b#49=nou; s020L#133=nou; s021R-a#24=nou; s023R-b#23=nou; s023R-b#53=nou; s024L#22=nou; s024L#102=nou
+2119	nouvelle	P	2	2	2			s016L#177=nouvelle; s036L#49=nouvelle
+2119_c	nouveau	T	1	1	1			s018L-e#26=nouveau
+2120	nu	P	3	2	2	voientf:1		s023R-b#98=voientf; s035R-b#127=nu; s024L#253=nu
+2121	nt	T	9	9	7		off	s016L#96=nt; s019R-a#36=nt; s019R-a#103=nt; s019R-b#31=nt; s020L#139=nt; s038R-a#39=nt; s131R-a#13=nt; s131R-a#76=nt; s132R#4=nt
+2121?	ntsemblant	T	1	1	1			s018L-e#68=ntsemblant
+2123		N	3	1	1	no:1;non:1		s018L-c#16=-; s019R-a#89=no; s020R#2=non
+2124	nesauro	T	1	1	1			s021R-a#139=nesauro
+2125	oblig	S	4	4	3			s020R#17=oblig; s020R#220=oblig; s131R-a#28=oblig; s024L#127=oblig
+2127	oc	T	1	1	1			s023R-b#77=oc
+2128	occasion	T	1	1	1			s020L#228=occasion
+2129	ofswer	T	1	1	1			s016L#51=ofswer
+2132		N	1	1	1			s021R-a#105=-
+2132_a	officie	P	2	2	2			s021L-b#29=officie; s023R-a#9=officie
+2133	oi	P	2	2	2			s016L#69=oi; s023R-a#114=oi
+2134	oit	S	6	6	4			s019R-a#85=oit; s023R-a#61=oit; s023R-a#119=oit; s131R-a#18=oit; s131R-a#42=oit; s216R#31=oit
+2139	on	S	10	8	8	eauxpret:1;esontdacc:1		s016L#172=on; s018L-e#52=on; s019R-a#81=on; s021R-a#170=on; s035R-b#130=on; s038R-a#46=on; s038R-a#123=eauxpret; s131L-a#54=on; s131L-a#94=esontdacc; s036L#40=on
+2140	ordre	T	2	1	1	ons:1		s130R-a#9=ordre; s024L#26=ons
+2141	ont	T	2	1	1	:1		s021R-a#50=ont; s022L-a#2=-
+2143	opinion	T	1	1	1			s035R-b#58=opinion
+2146_b	ord	T	1	1	1			s035R-a#38=ord
+2149	os	P	3	2	2	owsk:1		s020R#63=owsk; s020R#189=os; s024L#196=os
+2151	ou	T	2	1	1	:1		s020L#110=ou; s036L#4=-
+2152	ou	P	2	2	2			s035R-b#73=ou; s038R-a#66=ou
+2157		N	1	1	1			s216R#0=-
+2158		N	1	1	1			s036L#73=-
+2159		N	1	1	1			s035R-b#27=-
+2160		N	1	1	1			s035R-b#28=-
+2163		N	1	1	1			s024L#44=-
+2179		N	1	1	1			s036L#74=-
+2234	e	T	1	1	1			s024L#41=e
+2484	dela	T	1	1	1			s035R-a#19=dela
+2874	n	T	1	1	1			s024L#42=n
+3744	hertzberg	T	1	1	1			s023R-b#74=hertzberg
+3754	petersb	T	2	1	1	pocrife:1		s019R-a#64=petersb; s131R-a#97=pocrife
+3756	po	T	1	1	1			s023R-a#84=po
+3756_d	ckijavoi	T	1	1	1			s130R-a#63=ckijavoi
+3759	russie	S	3	3	3			s018L-b#50=russie; s019R-b#21=russie; s020L#90=russie
+3766	embourg	P	2	2	2			s130R-a#45=embourg; s131L-a#84=embourg
+3767	fswerder	P	2	2	2			s131L-a#89=fswerder; s036L#29=fswerder
+3781	a	T	1	1	1			s024L#43=a

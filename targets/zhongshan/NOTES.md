@@ -1,5 +1,7 @@
 # Telegrams from the sunken Zhongshan (c.1938) — no corpus, and the premise was wrong
 
+Status: attempted, open (status line added 9 Dec 2026). Blocked at the source: only a five-group opening of the 891 telegrams has been published (read here in the standard Chinese telegraph code); the museum's corpus is not online.
+
 The gunboat *Zhongshan* was sunk by Japanese aircraft in 1938. In October 2008 the Zhongshan Warship
 Museum published a call for help with encrypted telegrams recovered from her; by 2009, **352 of 891**
 had been read.

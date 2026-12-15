@@ -1,0 +1,680 @@
+{
+ "schema_version": 1,
+ "target": "gameiro1824",
+ "title": "Brazilian legations in London and Vienna, 1824-1829 (AHI 271-4-3, 233-1-3; catalogue 4298, 4316, 4296, 4297): one homophonic key rebuilt from a later pencil decipherment; three passages already printed in 1922-25, the fourth (30 Oct 1827) read here; two more pieces in the same key (20 May 1825, Vienna 8 Oct 1829) from Brice Dudout",
+ "documents": [
+  {
+   "id": "4298",
+   "read": "read",
+   "shelfmark": "Arquivo Histórico do Itamaraty, Rio de Janeiro, Secretaria dos Negócios Estrangeiros do Império, Legação em Londres, 271-4-3 (51) [archive title dated 2 Nov 1826], dispatch no. 8; cipher on PDF pp. 3-4, 16 lines",
+   "date": "2 Nov 1824",
+   "year": 1824,
+   "country": "Brazil",
+   "route": "Felisberto Caldeira Brant Pontes and Manuel Rodrigues Gameiro Pessoa, London -> Antônio Teles da Silva (Marquês de Resende), Brazilian legation, Vienna",
+   "places": {
+    "from": "London",
+    "to": "Vienna"
+   },
+   "language": "Portuguese",
+   "cleartext_in_document": "separate passages",
+   "length": {
+    "tokens": 268,
+    "unit": "mixed",
+    "measured": true,
+    "file": "scripts/settled.py"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "AHI digitized PDF on atom.itamaraty.gov.br (link in catalogue entry 4298)",
+    "image_quality": "good",
+    "notes": "Two AI readers (T1, and a blind T2 that saw only the images and a naming brief) transcribed sign by sign; differences settled on the image (scripts/settled.py). Both readers also read the pencil separately."
+   },
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "printed edition"
+    ],
+    "source": "A pencil decipherment letter by letter above the cipher lines on both pages (unknown hand and date; parts of lines 8, 12-13 and 15 too faint to align); and Arquivo Diplomático da Independência vol. 2 (Rio de Janeiro, 1922-25) p. 137, in small capitals, which omits 'emfim, Portugal'."
+   }
+  },
+  {
+   "id": "4316",
+   "read": "read",
+   "shelfmark": "Arquivo Histórico do Itamaraty, Rio de Janeiro, Secretaria dos Negócios Estrangeiros do Império, Legação em Londres, 271-4-3 (10), dispatch no. 11; cipher postscript on PDF p. 3, 3 lines",
+   "date": "7 Feb 1825",
+   "year": 1825,
+   "country": "Brazil",
+   "route": "Manuel Rodrigues Gameiro Pessoa and Felisberto Caldeira Brant Pontes, London -> Marquês de Resende, Vienna",
+   "places": {
+    "from": "London",
+    "to": "Vienna"
+   },
+   "language": "Portuguese",
+   "cleartext_in_document": "separate passages",
+   "length": {
+    "tokens": 35,
+    "unit": "mixed",
+    "measured": true,
+    "file": "scripts/settled.py"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "AHI digitized PDF on atom.itamaraty.gov.br (link in catalogue entry 4316)",
+    "image_quality": "good",
+    "notes": "Two AI readers (T1, and a blind T2 that saw only the images and a naming brief) transcribed sign by sign; differences settled on the image (scripts/settled.py)."
+   },
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Arquivo Diplomático da Independência vol. 2 (1922-25) p. 201."
+   }
+  },
+  {
+   "id": "4296",
+   "read": "read",
+   "shelfmark": "Arquivo Histórico do Itamaraty, Rio de Janeiro, Secretaria dos Negócios Estrangeiros do Império, Legação em Londres, 271-4-3 (12), dispatch no. 13; cipher on PDF p. 3, 8 lines",
+   "date": "18 Apr 1825",
+   "year": 1825,
+   "country": "Brazil",
+   "route": "Manuel Rodrigues Gameiro Pessoa, London -> Marquês de Resende, Vienna",
+   "places": {
+    "from": "London",
+    "to": "Vienna"
+   },
+   "language": "Portuguese",
+   "cleartext_in_document": "separate passages",
+   "length": {
+    "tokens": 130,
+    "unit": "mixed",
+    "measured": true,
+    "file": "scripts/settled.py"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "AHI digitized PDF on atom.itamaraty.gov.br (link in catalogue entry 4296)",
+    "image_quality": "good",
+    "notes": "Two AI readers (T1, and a blind T2 that saw only the images and a naming brief) transcribed sign by sign; differences settled on the image (scripts/settled.py)."
+   },
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Arquivo Diplomático da Independência vol. 2 (1922-25) p. 248 (spelling vae, amizade)."
+   }
+  },
+  {
+   "id": "4297",
+   "read": "read",
+   "shelfmark": "Arquivo Histórico do Itamaraty, Rio de Janeiro, Secretaria dos Negócios Estrangeiros do Império, Legação em Londres, 271-4-3 (59), dispatch no. 48; two short cipher passages on PDF p. 1, 4 lines",
+   "date": "30 Oct 1827",
+   "year": 1827,
+   "country": "Brazil",
+   "route": "Manuel Rodrigues Gameiro Pessoa (Visconde de Itabayana), London -> Marquês de Resende, Vienna",
+   "places": {
+    "from": "London",
+    "to": "Vienna"
+   },
+   "language": "Portuguese",
+   "cleartext_in_document": "separate passages",
+   "length": {
+    "tokens": 30,
+    "unit": "mixed",
+    "measured": true,
+    "file": "scripts/settled.py"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "AHI digitized PDF on atom.itamaraty.gov.br (link in catalogue entry 4297)",
+    "image_quality": "good",
+    "notes": "Two AI readers (T1, and a blind T2 that saw only the images and a naming brief) transcribed sign by sign; differences settled on the image (scripts/settled.py). Checked after the freeze by two more AI readers (C, the cold checker, and H, blind): transcription/check_4297/, scripts/check_4297.py."
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found: not in the 1922-25 edition (its index lists Itabayana to Resende from 1 Dec 1827 only) and none on the two pages."
+   }
+  },
+  {
+   "id": "AHI-271-4-3-18",
+   "read": "read",
+   "shelfmark": "Arquivo Histórico do Itamaraty, Rio de Janeiro, Legação em Londres, 271-4-3 (18) [AtoM Lon-Desp_271-4-3_1825-05-20], dispatch no. 16; cipher P1 lines 2-20 and P2 line 1",
+   "date": "20 May 1825",
+   "year": 1825,
+   "country": "Brazil",
+   "route": "Manuel Rodrigues Gameiro Pessoa, London -> Marquês de Resende, Vienna",
+   "places": {
+    "from": "London",
+    "to": "Vienna"
+   },
+   "language": "Portuguese",
+   "cleartext_in_document": "separate passages",
+   "length": {
+    "tokens": 422,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription/oficio16_1825/CONS_18.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "AHI digitized PDF on atom.itamaraty.gov.br (taken privately; no image published)",
+    "image_quality": "good",
+    "notes": "Two blind AI readers (Claude Opus); 7 disagreements settled on the full-resolution image."
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the three pages; not looked for in the 1922-25 edition."
+   }
+  },
+  {
+   "id": "AHI-233-1-3-23",
+   "read": "read",
+   "shelfmark": "Arquivo Histórico do Itamaraty, Rio de Janeiro, Legação em Viena, Ofícios Reservados 233-1-3 (23) [AtoM ComLegEx-Vie-Ofic_233-1-3_1829-10-08], Secreto no. 1, paragraph II cipher on PDF p. 5",
+   "date": "8 Oct 1829",
+   "year": 1829,
+   "country": "Brazil",
+   "route": "Marquês de Maceió, Vienna -> Marquês de Aracati, Rio de Janeiro",
+   "places": {
+    "from": "Vienna",
+    "to": "Rio de Janeiro"
+   },
+   "language": "Portuguese",
+   "cleartext_in_document": "separate passages",
+   "length": {
+    "tokens": 333,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription/vienna_1829/CONS_23.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "AHI digitized PDF on atom.itamaraty.gov.br (taken privately; no image published)",
+    "image_quality": "good",
+    "notes": "Two blind AI readers; one point settled (8.1, not 81)."
+   },
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Period decipherment of the same paragraph in the same file, PDF pp. 9-10, headed \"Decifrado\" (hand unknown, bleed-through and strike-outs); read after the decode; shorter than the cipher in one clause.",
+    "partial": true
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "monoalphabetic"
+  ],
+  "summary": "Homophonic substitution of Portuguese letters: most letters have a one- or two-digit number, a pair of Latin letters and a drawn symbol; a dot between groups and a comma or semicolon at many word ends; a mark after -ão for the nasal; groups at the start and end of 4298 and one at the end of 4296 read by neither the pencil nor the print, taken as padding.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 70,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true,
+   "count": 7
+  },
+  "key_order": "random",
+  "word_division": "partial",
+  "notes": "symbol_kind: digits, letter pairs and drawn symbols (the schema has no three-way value). distinct_symbols = rows of key/key_v1.tsv: 60 letter signs, 2 nasal marks, 7 nulls, 1 unread. The nulls are an inference: the groups have no reading in the pencil or the print."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "4298, 4316 and 4296: Arquivo Diplomático da Independência vol. 2 (Ministério das Relações Exteriores, Rio de Janeiro, 1922-25; facsimile FUNAG, Brasília 2018) pp. 137, 201, 248, the cipher passages in small capitals; 4298 also carries a pencil decipherment above the cipher (unknown hand and date). 4297: no earlier reading found. The pencil was the training data of the key; the edition was found and opened after the key was frozen and measured.",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context",
+   "published reading"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling chose the target and set the rules (blind double transcription, frozen and timestamped held-out test, credit for earlier readers); no person checked the transcriptions, the key or the readings.",
+  "tools": [
+   "Python (scripts/build_key.py, scripts/measure.py, scripts/key_v1.py, scripts/check_4297.py)",
+   "PIL (crops)",
+   "openssl ts (RFC 3161 timestamp)"
+  ],
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "sessions": 2,
+  "first_date": "2026-12-09",
+  "last_date": "2026-12-09"
+ },
+ "solution": [
+  {
+   "date": "2026-12-09",
+   "kind": "transcription",
+   "what": "Two AI readers (one blind) transcribed the four cipher passages and, separately, the pencil over 4298; differences settled on the image.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Key K0: a sign takes a letter from 4298 only where both readings of the pencil agree on it; ties give no value (scripts/build_key.py); frozen with the test protocol and stamped by an RFC 3161 authority (DigiCert, 08:57:59 GMT; FreeTSA answered HTTP 500).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Test 1: key from p. 3 of 4298 against the pencil of p. 4: accuracy 0.983 on 68 groups (coverage 0.882), shuffled-key 99th percentile 0.217; passed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Test 2: K0 on 4316, 4296 and 4297 pooled: coverage 0.831 (bar 0.85), word share 0.556 (bar 0.70, shuffled 99th percentile 0.235); missed. Not blind: 4316 had been decoded by eye before the freeze. Signs absent from the agreed pencil were dropped, which breaks words; after the freeze every covered group agreed with the reading (162 of 162).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "literature search",
+   "what": "Arquivo Diplomático da Independência vol. 2 (1922-25) found after the freeze: it prints 4298 (p. 137), 4316 (p. 201) and 4296 (p. 248) deciphered; 4297 is not in it.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "Readings of all four; key v1 (key/key_v1.tsv) takes each sign's value from them. 4316 and 4296 agree word for word with the print; 4298 too, except that the cipher has 'emfim, Portugal', which the print leaves out. 4297 reads 'Tatischeff' and 'com o Principe de Lieven'.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "what": "Cold check by an AI agent that built none of the package: every script rerun twice from clean copies with identical output; the stamp and manifest verified; 4297 re-transcribed from the image by the checker and by a further blind reader (28 of 30 groups identical; all three readings decode alike under K0 once the one disputed sign is settled on the ink); the 4298 correction and the three printed pages checked; one dropped word ('As', 4298 line 1) restored in scripts/reading.py.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 462 tokens, 69 types, pt-modern order 4: reading -2.136 per letter; random keys -7.05 (z 11.5); key annealed onto shuffled ciphertext best -3.579 (mean -3.671, z 30.1); annealer on the real text -3.127. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "kind": "control",
+   "date": "2026-12-09",
+   "what": "Maintainer review of PR #1583 and issue #1584: the DigiCert RFC 3161 reply's imprint equals the SHA-256 of freeze/brazil1825_v1.sha256 (015aee5d...cdf09, 08:57:59 GMT 9 Dec 2026) and the seven repository files it names still match (the two word lists are not committed); test 1 passed and test 2 missed as reported. The four readings read as Portuguese sentences (reading reviews A); 99 read of 100 cipher words. The print (funag.gov.br) and the AHI scans (atom.itamaraty.gov.br) could not be reached from the review session, so the prior-art pages and the transcription were not rechecked on the images here.",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "kind": "transcription",
+   "date": "2026-12-09",
+   "what": "Blind double transcription of AHI 271-4-3 (18) and 233-1-3 (23) (Claude Opus, no key); disagreements settled on the images.",
+   "result": "worked"
+  },
+  {
+   "kind": "statistics",
+   "date": "2026-12-09",
+   "what": "Registered measure of key_v1 on AHI 271-4-3 (18): word share 0.743 (names mapped) / 0.635 (raw) against a 0.85 bar; best of 200 shuffled keys 0.20. Missed the bar; the text reads as Portuguese. Post hoc check of 233-1-3 (23): 0.717 against 0.29.",
+   "result": "partial",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "kind": "verification",
+   "date": "2026-12-09",
+   "what": "Maintainer review (round 32): AHI 271-4-3 (18) and 233-1-3 (23) decoded again with the key (raw decryptions regenerated); readings made with marks: (18) opening groups taken as padding as in 4298, pe = d from the sense, 'publica' as the key gives it, 83 of 85 words; (23) seven words from the period decipherment where the cipher departs from the key, 77 of 80 words.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-09",
+   "model": "pt-modern",
+   "file": "validation.tsv",
+   "tokens": 462,
+   "types": 69,
+   "tokens_per_type": 6.7,
+   "score": -2.136,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.05,
+     "sd": 0.428,
+     "max": -6.02,
+     "z": 11.5,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.671,
+     "sd": 0.051,
+     "max": -3.579,
+     "z": 30.1,
+     "p": 0.1429
+    }
+   },
+   "power": -3.127,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.051; polyphony 0.022; 1 unread tokens left out; annealer on the real text from random keys reached -3.127"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key rebuilt from the later pencil decipherment over 4298 (unknown hand and date) and completed from readings that agree with the 1922-25 print of 4316 and 4296; 4297, which no one had read, is read with that key.",
+  "parts": [
+   {
+    "label": "4298, 4316, 4296 (1824-1825)",
+    "method": "read from existing decipherment",
+    "extent": "complete",
+    "basis": "Pencil decipherment on 4298 and the 1922-25 print (ADI vol. 2 pp. 137, 201, 248); our reading adds only 'emfim, Portugal' in 4298, which the print omits."
+   },
+   {
+    "label": "4297 (30 Oct 1827)",
+    "method": "key recovered based on adjacent plaintext",
+    "extent": "complete",
+    "basis": "22 of 30 groups from the frozen 4298 key; 8 from values fixed after the freeze from 4298, 4316 and 4296 (two of them, 3 = c and lb = f, seen only once elsewhere)."
+   },
+   {
+    "label": "AHI 271-4-3 (18), 20 May 1825",
+    "method": "key recovered based on adjacent plaintext",
+    "extent": "complete",
+    "basis": "gameiro1824 key unchanged plus 62 = h and VV = h; 83 of 85 cipher words read (opening groups taken as padding as in 4298; one sign pe, valued d from the sense, and the last letter cut at the binding are holes). The registered measure missed its bar (0.743 < 0.85)."
+   },
+   {
+    "label": "AHI 233-1-3 (23), 8 Oct 1829, paragraph II",
+    "method": "key recovered based on adjacent plaintext",
+    "extent": "complete",
+    "basis": "The 1824 key unchanged (plus 36 v, 34 f, 42 z from the period decipherment) decodes the paragraph; the period decipherment on PDF pp. 9-10, read after the decode, gives seven words where the cipher departs from the key; 77 of 80 cipher words read."
+   }
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "catalogue correction",
+   "key extended or corrected"
+  ],
+  "first_break": false,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "Cipher words of the six readings: 4298, 4316, 4296, 4297 (decryption/*.txt) 99 of 100, the hole 'publica' (4298), whose last letter is not on the scan; AHI 271-4-3 (18) 83 of 85 (reading/oficio16_1825.txt); AHI 233-1-3 (23) 77 of 80 (reading/vienna_1829.txt; 70 as the key gives them, 7 from the period decipherment; 70 of 80 counted strictly). Total 259 of 265. The padding groups of 4298, 4296 and (18) are not words.",
+  "fraction_read": 0.977,
+  "verification": [
+   "contemporary decipherment",
+   "statistical test",
+   "historical consistency"
+  ],
+  "gaps": [
+   {
+    "item": "4298: the 15 padding groups at the start (8) and end (7) of the cipher, and 4296: the final group 20",
+    "blocker": "open-codes",
+    "detail": "read by neither the pencil nor the print; taken as nulls, which is an inference"
+   },
+   {
+    "item": "4298 line 12: last letter of 'publica'",
+    "blocker": "illegible",
+    "detail": "beyond the edge of the scan"
+   },
+   {
+    "item": "AHI 271-4-3 (18): the sign pe (read d from the sense, once); the opening groups fm, 6, df rm WAVE, 14 taken as padding",
+    "blocker": "open-codes",
+    "detail": "pe occurs only here; the padding is an inference from the opening of 4298"
+   },
+   {
+    "item": "AHI 271-4-3 (18): last letter of 'Janeiro'",
+    "blocker": "illegible",
+    "detail": "cut at the binding (contributor's note; images not public)"
+   },
+   {
+    "item": "AHI 233-1-3 (23): 'separar', the second 'servir' (a clause the period decipherment leaves out) and group 41 ('fiz..ão')",
+    "blocker": "open-codes",
+    "detail": "the cipher has 4.44 (es) where the sense wants se; 41 has no value elsewhere"
+   }
+  ],
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-09",
+    "note": "Andrew Beling, with AI agents: transcription, the key rebuilt and tested, the first reading of 4297 (30 Oct 1827), and the passage of 4298 that the 1922-25 print omits. Prior-art finding for 4298, 4316 and 4296 in issue #1584.",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1583"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-06",
+    "note": "Daniel Bourdeau's catalogue sweep of the AHI London legation series found and described the four cipher passages (catalogue 4296, 4297, 4298, 4316)."
+   },
+   {
+    "who": "adi-editors",
+    "role": "prior solution",
+    "date": "1922-1925",
+    "note": "Arquivo Diplomático da Independência vol. 2, Grã-Bretanha (Ministério das Relações Exteriores, Rio de Janeiro, 1922-25; facsimile FUNAG 2018) prints 4298 (p. 137), 4316 (p. 201) and 4296 (p. 248) with the cipher deciphered; used to check the readings after the key was frozen.",
+    "published": true,
+    "covers": "4298, 4316, 4296",
+    "source": "https://funag.gov.br/biblioteca-nova/produto/loc_pdf/748/29/arquivo_diplomatico_da_independencia_-_volume__ii._gra_bretanha"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Not shown to be of the time: the pencil decipherment written letter by letter above the cipher of 4298 (hand and date unknown; it agrees with the 1922-25 print and may be the editors' working copy, which is not proven). The key's training data.",
+    "published": false,
+    "covers": "4298"
+   },
+   {
+    "who": "ajbeling",
+    "role": "key or decipherment used",
+    "date": "2026-12-09",
+    "note": "The gameiro1824 key (PR #1583) was applied unchanged to two more AHI pieces."
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "date": "2026-12-09",
+    "note": "AHI 271-4-3 (18) and 233-1-3 (23): images taken at the AHI (not published), two blind AI transcriptions each, the key applied, readings and the registered measure on (18); with Claude Opus agents.",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1642",
+    "covers": "AHI-271-4-3-18, AHI-233-1-3-23"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "2026-12-09",
+    "note": "The period decipherment of AHI 233-1-3 (23), PDF pp. 9-10, headed \"Decifrado\" (hand unknown), gives seven words where the key and the cipher disagree.",
+    "published": false,
+    "covers": "AHI-233-1-3-23"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "4298",
+    "label": "4298, no. 8, 2 Nov 1824",
+    "transcription": [
+     "scripts/settled.py",
+     "transcription/T1_4298.txt",
+     "transcription/T2_transcription.txt"
+    ],
+    "decryption": "decryption/4298.txt",
+    "translation": "translation/4298.md",
+    "language": "pt",
+    "state": "read",
+    "read_share": 0.983,
+    "cipher_words": 59,
+    "holes": 1,
+    "cipher_markup": "⟦⟧",
+    "summary": "News from Lisbon ends the hope of reconciliation: João VI wants to be Emperor of Brazil, Pedro to be Regent, the Constitution abolished and Brazil to take half of Portugal's public debt; Portugal wants war, and Brazil will oblige.",
+    "note": "The print (ADI vol. 2 p. 137) reads '... de Portugal. Quer guerra ...', leaving out 'emfim, Portugal'.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 29)",
+     "date": "2026-12-09",
+     "reader_kind": "model",
+     "note": "Read decryption/4298.txt as Portuguese sentences against the group decode (decode_v1.txt) and the translation: coherent throughout ('As noticias que recebemos de Lisboa são taes que nos tirão a esperança de reconciliação; El Rei quer ser Imperador do Brasil ...; emfim, Portugal quer guerra, e o Brasil lhe fará a vontade'). One hole (public[a], beyond the scan edge); the padding groups are outside the words. The 1922-25 print was not reopened here (funag.gov.br unreachable from the review session); images not seen by this reviewer."
+    }
+   },
+   {
+    "doc": "4316",
+    "label": "4316, no. 11, 7 Feb 1825",
+    "transcription": [
+     "scripts/settled.py",
+     "transcription/T1_others.txt",
+     "transcription/T2_transcription.txt"
+    ],
+    "decryption": "decryption/4316.txt",
+    "translation": "translation/4316.md",
+    "language": "pt",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 6,
+    "holes": 0,
+    "floor_used": true,
+    "cipher_markup": "⟦⟧",
+    "summary": "Postscript: the legation expects to break off the negotiation with Portugal's plenipotentiary in London the next day (the legation's no. 40 of 10 Feb 1825 to Carvalho e Mello, ADI vol. 2 p. 201, gives the reasons).",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 29)",
+     "date": "2026-12-09",
+     "reader_kind": "model",
+     "note": "Read the postscript: 'Contamos de romper amanham a negociação', a complete sentence; the frozen key alone gave 'contamos e romper amanam a egocasao' (RESULT_v1.json), the gaps filled from values of 4298. No hole."
+    }
+   },
+   {
+    "doc": "4296",
+    "label": "4296, no. 13, 18 Apr 1825",
+    "transcription": [
+     "scripts/settled.py",
+     "transcription/T1_others.txt",
+     "transcription/T2_transcription.txt"
+    ],
+    "decryption": "decryption/4296.txt",
+    "translation": "translation/4296.md",
+    "language": "pt",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 29,
+    "holes": 0,
+    "floor_used": true,
+    "cipher_markup": "⟦⟧",
+    "summary": "The continental powers are jealous of the influence Britain will gain in America, and so now court the Emperor of Brazil.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 29)",
+     "date": "2026-12-09",
+     "reader_kind": "model",
+     "note": "Read decryption/4296.txt: one coherent sentence on the continental powers' jealousy of British influence in America ('e he por isso que desejão agora a amisade do nosso amo'); the frozen key alone gave the skeleton (RESULT_v1.json). The final group 20 is taken as a null."
+    }
+   },
+   {
+    "doc": "4297",
+    "label": "4297, no. 48, 30 Oct 1827",
+    "transcription": [
+     "scripts/settled.py",
+     "transcription/check_4297/C_4297.txt",
+     "transcription/check_4297/H_4297.txt"
+    ],
+    "decryption": "decryption/4297.txt",
+    "translation": "translation/4297.md",
+    "language": "pt",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 6,
+    "holes": 0,
+    "floor_used": true,
+    "cipher_markup": "⟦⟧",
+    "summary": "Itabayana tells Resende that, without the difficulties the Russian ambassador in Vienna (Tatishchev) raised there, he is about to conclude the business with the Russian ambassador in London, Prince Lieven; his no. 51 of 1 Dec 1827 (ADI vol. 2 p. 417) sends Resende the notes exchanged with Lieven on the recognition of the Empire.",
+    "note": "First reading. 8 of the 30 groups rest on values fixed after the freeze (verification/CHECK_4297.txt).",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 29)",
+     "date": "2026-12-09",
+     "reader_kind": "model",
+     "note": "Read the two cipher pieces in their clear frame: 'o seu Collega, Tatischeff, estou em vespera de ultimar o negocio com o Principe de Lieven' builds with the clear words around it; 22 of 30 groups from the frozen key, the other 8 from values fixed after the freeze from 4298, 4316 and 4296 (two of them seen only once elsewhere). The names fit the next dispatch printed in ADI vol. 2 p. 417 (not checked here). No hole."
+    }
+   },
+   {
+    "doc": "AHI-271-4-3-18",
+    "label": "AHI 271-4-3 (18), no. 16, 20 May 1825",
+    "transcription": [
+     "transcription/oficio16_1825/CONS_18.txt",
+     "transcription/oficio16_1825/T_A_18.txt",
+     "transcription/oficio16_1825/T_B_18.txt"
+    ],
+    "decryption": "decryption/oficio16_1825.txt",
+    "reading": "reading/oficio16_1825.txt",
+    "translation": "translation/oficio16_1825.md",
+    "language": "pt",
+    "state": "read",
+    "read_share": 0.976,
+    "cipher_words": 85,
+    "holes": 2,
+    "cipher_markup": "⟦⟧",
+    "summary": "Gameiro Pessoa reports Brant's departure and Lisbon's decision to recognise Pedro as Emperor of Brazil by a royal diploma, carried by Sir Charles Stuart with claims for commercial favours and an indemnity, and naming Pedro heir to the Portuguese crown; the diploma is not to be made public before its delivery in Rio.",
+    "note": "Not in the catalogue. The opening groups fm, 6, df rm WAVE, 14 are taken as padding, as in 4298 (an inference); [d]e (sign pe, once) and Janeir[o] (cut at the binding) are the holes. The contributor's 'publicada' is read as written, 'publica'.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 32)",
+     "date": "2026-12-09",
+     "reader_kind": "model",
+     "note": "Read decryption/oficio16_1825.txt (raw key output) against reading/oficio16_1825.txt: one coherent Portuguese period that continues the clear 'a partida do ... General Brant,' ('e a resolução que tomou ElRei Fidelissimo de reconecer por hum diploma seu ao nosso amo como Imperador do Basil ...'); clerk's spellings basil, reconecer kept. Holes: [d]e, Janeir[o]. Images not seen by this reviewer (AHI scans held privately by the contributor)."
+    }
+   },
+   {
+    "doc": "AHI-233-1-3-23",
+    "label": "AHI 233-1-3 (23), Vienna, 8 Oct 1829, paragraph II",
+    "transcription": [
+     "transcription/vienna_1829/CONS_23.txt",
+     "transcription/vienna_1829/T_A_23.txt",
+     "transcription/vienna_1829/T_B_23.txt"
+    ],
+    "decryption": "decryption/vienna_1829.txt",
+    "reading": "reading/vienna_1829.txt",
+    "translation": "translation/vienna_1829.md",
+    "language": "pt",
+    "state": "read",
+    "read_share": 0.9625,
+    "cipher_words": 80,
+    "holes": 3,
+    "cipher_markup": "⟦⟧",
+    "summary": "Maceió in Vienna to Aracati in Rio: the departure of S.M.F. for Brazil has shocked the Austrian court, which can now use it, without risk, to make promises and blame the Emperor's agents, casting doubt on Pedro's trust in Vienna. The Vienna legation still used the London nomenclator of 1824.",
+    "note": "Seven words (chocou, sem twice, servir, sobre, nosso, teve) are given by the period decipherment where the cipher departs from the key (4.44 for se, 1.9 and 3.6 possibly for 19 and 36); [separar], the second [servir] and [fiz..ão] are the holes. Count: 77 of 80, of which 70 as the key gives them and 7 from the period decipherment; 70 of 80 counted strictly.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 32)",
+     "date": "2026-12-09",
+     "reader_kind": "model",
+     "note": "Read decryption/vienna_1829.txt (raw key output) against reading/vienna_1829.txt and the contributor's transcription of the period decipherment: one coherent Portuguese sentence; the key gives 70 of 80 words as written, the decipherment seven more; three holes in the clause the decipherment leaves out and at group 41. Images not seen by this reviewer."
+    }
+   }
+  ],
+  "key_file": [
+   "key/key_v1.tsv",
+   "scripts/key_K0.json"
+  ]
+ }
+}

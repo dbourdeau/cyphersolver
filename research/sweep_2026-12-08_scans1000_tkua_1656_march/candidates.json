@@ -1,0 +1,78 @@
+[
+  {
+    "year": 1656,
+    "date": "7 March 1656",
+    "title": "Hague dispatch to the Resident, 7 March 1656, with unresolved numerical code groups",
+    "correspondents": "Unidentified Hague correspondent → the Resident (probably Peder Charisius)",
+    "place": "The Hague",
+    "language": "German",
+    "region": "Scandinavia",
+    "period": "1651-1700",
+    "shelfmark": "Rigsarkivet, TKUA Speciel del, Nederlandene B.44, Gesandtskabsrelationer 1646–59, Arkivalieronline unit 261381, frames 522r–523r",
+    "source": "Rigsarkivet, Arkivalieronline",
+    "folio_note": "Frame 522 right begins the letter and addresses ‘Herr Resident’. The message continues over both sides of frame 523, with numerical groups on the left and the signed date ‘Hage den 7. Martij 1656’ on the right.",
+    "cls": "B",
+    "importance": 2,
+    "solvability": 2,
+    "difficulty": 3,
+    "access": "image",
+    "needs_archive_scan": "no",
+    "seen": "scan",
+    "status": "Several unresolved word/name code clusters in an otherwise clear German dispatch. The signature is visible and its reading is uncertain.",
+    "why": "The text reports on the Dutch and Swedish diplomatic situation and uses bare numerical groups for noteworthy parties and places. The neighboring same-series code documents show local systems and may help test the remaining word/names.",
+    "score_note": "About a dozen visible code groups, including several three-digit values and a recurring 91. Retain as one message, with limited ciphertext and an uncertain sender.",
+    "verify": "Read the signature against names in the series, collate a clear version if one survives among Charles X Gustav diplomacy records, and compare word code 91 with the interlinear gloss in frame 444 right.",
+    "links": [
+      {
+        "label": "Danish National Archives viewer, frame 523",
+        "href": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=19852699#261381,48902613"
+      },
+      {
+        "label": "Cipher and dated closing",
+        "href": "https://api.rigsarkivet.dk/ao/v1/images/48902613"
+      },
+      {
+        "label": "Opening, addressed to the Resident",
+        "href": "https://api.rigsarkivet.dk/ao/v1/images/48902612"
+      },
+      {
+        "label": "Related letter in clear and cipher",
+        "href": "https://api.rigsarkivet.dk/ao/v1/images/48902534"
+      },
+      {
+        "label": "Official inventory, Nederlandene B.44",
+        "href": "https://daisy.rigsarkivet.dk/fysiske_enheder_liste?id=12832059&m2rid=12832059"
+      },
+      {
+        "label": "Prior work on the separate 4 April postscript",
+        "href": "https://github.com/dbourdeau/cyphersolver/pull/1163#issuecomment-7357762472"
+      }
+    ],
+    "vetting": {
+      "date": "2026-12-08",
+      "by": "dbourdeau with Codex",
+      "verdict": "open",
+      "seen": {
+        "kind": "scan",
+        "where": "https://api.rigsarkivet.dk/ao/v1/images/48902613",
+        "extent": "Original letter inspected in frames 522–523. Enlarged the cipher and signed date and checked the separate next leaf. The first groups on the left follow clear references to instructions, correspondence and Dutch mediation.",
+        "cipher": "Bare substitutions embedded in German syntax, including 500·662 after ‘wegen der’, 548 and 91, then 467 and 566, and a later ‘337en 250; 54; in 193; wegen 119’ plus 702. No interlinear or marginal equivalents for these clusters. The ciphertext is short and primarily appears to represent names or words."
+      },
+      "prior_art": {
+        "decode": "No indexed record found with exact date, archive image or Recipient/Charisius search.",
+        "tomokiyo": "Exact shelfmark and person/date searches found no match in the Cryptiana index.",
+        "lasry": "No match for the 7 March 1656 dispatch in exact date, Charisius or Danish Hague searches.",
+        "edition": "No matching text from exact date searches, the Danish chancery edition or the indexed Dutch States General inventory. Neither provides the running text of this letter.",
+        "literature": "Repository reports for PR 1163 describe the separate dated postscript on frame 524 and the partly interlinear cipher on 444 right. Joined words on 523 are visible and unlabeled."
+      },
+      "key_check": "The States General table on images 442–443 ends its shown name list at 289 and cannot supply the clusters 500·662, 548, 467 or 702. The indicator-alphabet experiment in PR 1163 used frame 524. The visible groups on frame 523 appear mostly to be nomenclator codes, and no applicable word list was established for them.",
+      "duplicates": "The catalogue’s #2542 is the same bound unit’s Peder Charisius dispatch of 7 June 1655 on frame 441, with geometrical signs and another addressee. Frame 524 is headed 4 April 1656 and preserves different cipher, so it is a distinct manuscript item. No exact entry located in the current catalogue or research leads.",
+      "searches": [
+        {
+          "query": "261381, 48902612 and 48902613; Peter/Peder Charisius, 7 March / Martii / marts 1656, cipher/chiffer/cijfer and Hague/Haag",
+          "result": "No exact reading or catalogue hit; the Danish National Archives image shows the signed date and bare numerical substitutions."
+        }
+      ]
+    }
+  }
+]

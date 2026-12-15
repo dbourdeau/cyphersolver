@@ -1,0 +1,17 @@
+# NARA M1486 Roll 83 f.0754 — Contemporaneous Clear Russian Decipherment of Circular No. 4945 (22 Feb 1895, f.0732)
+# Aligned to Lit. A W=24 2-row blocks matching bare_0732_ct.txt (24 + 24 + 12 = 60 bigrams = 60 triples).
+# Verification vs key375_v2.json: 31/31 clean pure-anchor hits (0 conflicts on clean blocks).
+# Notes:
+#   (1) f.0732 is an incomplete Page 1 (60 triples + 2 stray trailing digits '55' starting triple 60 on the unfilmed verso).
+#       Thus B03 represents columns 0..11 of a W=24 block (B03_R1[0..11]='ока-благовол', unfilmed B03_R1[12..23]='ите-возврати',
+#       B03_R2[0..11]='ть-с-верным-').
+#   (2) B02_R2[4..8]='с.г.-' is locked because B02[7] (cls=2, code=436) cannot be 'ло' (already twice-confirmed at 870, and
+#       0 non-'е' homophones exist across 598 codes); B02_R2[15..20]='какого' is confirmed by 692='еа', 600='во', 569='аг', 572='го'.
+#   (3) Explicitly quarantined single-cell clerk slip (1 cell):
+#       - k=57 (B03[9], cls=2, code=404): key375_v2='ва' (pair_0758_pt.txt) vs expected 'вы' in 'благовол / верным'.
+B01_R1: к л ю ч - т р и с т а - в о с е м д е с я т - п
+B01_R2: е р в ы и - в о и д е т - в - в с е о б щ е е -
+B02_R1: у п о т р е б л е н и е - с - п е р в а г о - и
+B02_R2: ю л я - с . г . - п о с л е - к а к о г о - с р
+B03_R1: о к а - б л а г о в о л
+B03_R2: т ь - с - в е р н ы м -

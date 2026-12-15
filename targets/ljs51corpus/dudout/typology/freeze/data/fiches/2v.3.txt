@@ -1,0 +1,21 @@
+# UNITÉ 2v.3
+
+## Record chains_all.json : 2v.3
+- style: "invented glyphs (angular hooks, k-like, loops, numeral-like), dotted-alif dividers; black ink, no red"
+- red_gloss: false
+- technique_note: "2v l.1-2: 'وكتب نحوهما الجواب بشيء من نظم البليغ ... فيهما غاية الصدق' (and wrote the like of them as an answer, something from the verse of the eloquent ...). 2v l.8-13: 'فحللتهما سريعا لسهولتهما فاول ما انحل الياء ثم النون ثم الالف ثم الميم ثم الثاء ثم الكاف ثم العين ثم اللام ثم الفاء ثم الباء ثم القاف ثم الصاد والواو والجيم ثم الخاء والراء ثم الهاء والذال ثم الدال والشين ثم الضاد والحاء' (solved quickly; order in which the letters fell: ya, nun, alif, mim, tha, kaf, ayn, lam, fa, ba, qaf, sad+waw+jim, kha+ra, ha+dhal, dal+shin, dad+ha). 3r l.1-3: 'حذفت التاء الواحدة في التمني وهي من افصح اللغات لقوله تعالى نارا تلظى تنزل الملائكة وامثاله فكتبتهما' (I dropped the single ta in al-tamanni, among the most eloquent usages, as in the Quranic 'narā talaẓẓā', 'tanazzalu al-malā'ika'; so I wrote them)"
+- notes: "Two verses (bayt, two hemistichs on two lines). Page-pass said 86 signs; the segmenter and the overlay agree on 68."
+- fit_check: "signs > letters, nearly fits: 68 signs vs 65 letters (+3); dividers+1 = 18 groups vs 17 words (+1). Mismatch small; a doubtful first word or a dropped/added hamza-ya would account for it. The compiler's note on 3r l.1 (one ta dropped) would make the plaintext shorter, not longer, but no 'tamanni' occurs in this verse, so the note may refer to the 3r block instead."
+- answered: "yes"
+- plaintext.text: "لبي بجواك شاهد صلف تخبرني عنك فوق ما نصف / فلا تكلف ايضاح معذرة اني بما تدعيه معترف"
+
+## Ligne keys_eye/REPORT.md
+| 2v.3 | 67 | 67 | 67 | 25 | 8 | 100.0% / 100.0% (59 occ.) | n/a | consistent: 17 groups = 17 words; قلبي, بنجواك, يخبرني |
+
+## keys_eye/2v.3.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 67
+- letters: 67
+- measures: {"signs_total": 67, "letters_total": 67, "aligned_pairs": 67, "surplus_signs": 0, "dropped_letters": 0, "shapes": 25, "singleton_shapes": 8, "singletons": ["S6", "S10", "S14", "S16", "S21", "S23", "S24", "S25"], "repeated_occurrences": 59, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "shapes_with_two_or_more_letters": {}, "letters_with_two_or_more_shapes": {"ل": ["S2", "S14"], "ي": ["S4", "S18"], "ن": ["S5", "S21"]}, "dividers": 17, "groups": 17, "words": 17}
+- verdict: "key consistent: 67 signs = 67 letters, 17 groups = 17 words, one letter per shape, with the cipher's forms قلبي, بنجواك, يخبرني; homophones ي (S4, S18), ن (S5, S21), ل (S2, S14)"
+- notes: "Rows 2v l.3-7 on image 0084_0009 (segmenter line 2 is naskh 'فيهما غاية الصدق', not cipher). Signs per row 17,14,13,13,10 = 67 (record 16,14,14,13,11 = 68); dividers 3,5,3,4,2 = 17 (record 17). Three words differ from the record: (1) first group has 4 signs, ring-angle-٢-ط = ق ل ب ي: the word is قلبي, not لبي (the ل S2 and ب S3 recur in فلا/تكلف and بما); (2) second group has 6 signs ب ن ج و ا ك: بنجواك, not بجواك (U = ن as in عنك, اني; looped Λ = ا throughout); (3) the fifth group starts with S4, which is ي in قلبي, ايضاح, اني, not ت (ت is S22 in تكلف, تدعيه, معترف): يخبرني, which also agrees with the masculine شاهد. د (S12, cup head) and ص (S13, three teeth) and the two loop-headed ے (S21 ن smooth, S22 ت with a tooth) were separated at 3-4x. S14 is a rounded bracket where every other ل is the sharp angle S2; kept apart as a variant. The solver's note (ya fell first, then nun, then alif) is compatible: ا 8, ي 6, ف 6, ن 5 are the commonest letters. The compiler's remark on 3r l.1-3 about a dropped ta in 'al-tamanni' does not apply here (no such word in the verse)."

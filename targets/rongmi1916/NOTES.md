@@ -1,6 +1,6 @@
 # 容密 (Rongmi), 14 numeric telegrams of June-July 1916 (Huang Xing's circle, Tokyo <-> Shanghai), JACAR
 
-Status: read (Brice Dudout, Wenmi, published 19 Oct 2026; 14 telegrams, 1306 cipher groups: 1198 certain, 55 probable, 48 unresolved, 6 illegible; 95.9% read as sense).
+Status: read in part (Brice Dudout, Wenmi, published 19 Oct 2026). The strict count is 1,198 of 1,306 cipher groups (91.7%), with 6 of 14 telegrams below the reading threshold.
 
 Contributed by Brice Dudout (Wenmi, https://bdudout.github.io/wenmi/ ; repository https://github.com/bdudout/wenmi, CC BY 4.0), with Claude Opus 5.5 agents. Published on the Wenmi site: https://bdudout.github.io/wenmi/en/rongmi.html (key, telegrams,
 translations), with the article https://bdudout.github.io/wenmi/en/juin1916.html and the method page
@@ -110,7 +110,28 @@ concerned, 8012 in N25, read in neither case; the swap 8102 gives 一, so N25 no
 1198 certain, 55 probable ({x}), 48 unresolved (〔x〕), 6 illegible, of
 1306 cipher groups: 95.9% read as sense. Status of the groups in decryption.txt: 1198 ok, 103 doubtful, 5 illegible.
 
+## Ten proposed digit re-reads (issue #2176, Jason Yao, 14 Dec 2026)
+
+Jason Yao (`yao`, GitHub y22t19053) re-read ten groups on the JACAR scans at 3.5x (B03050089200, PDF pp. 8, 10, 47, 53-54) and sent the changed rows, a replay script and one crop per group in the issue (the crops stay in the issue; none was opened for this note). A first list of eleven was cut to ten by his own check: at N02 #30 the scan reads 二三一七 (2317), as Dudout had it. The rows are applied in `transcription.txt` and `decryption.txt` and kept `douteux`, so the measured count above does not move (1198 of 1306, checked after the edit):
+
+| telegram | # | old group | new group | code | character | status here |
+|---|---|---|---|---|---|---|
+| N02 | 21 | 3249 | 2249 | 3127 | 法 | douteux (proposed) |
+| N02 | 27 | 4663 | 4603 | 5502 | 萬 | douteux (proposed) |
+| N02 | 62 | 4663 | 4603 | 5502 | 萬 | douteux (proposed) |
+| N02 | 69 | 1155 | 1550 | 2480 | 日 | douteux (proposed) |
+| N02 | 70 | 0864 | 8764 | 0668 | 可 | douteux (proposed) |
+| N12 | 3 | 8118 | 8813 | 0712 | 呂 | douteux (proposed) |
+| N12 | 10 | 4651 | 8654 | 0578 | 千 | douteux (proposed) |
+| N12 | 11 | 9?26 | 1926 | 2894 | 機 | douteux (proposed) |
+| N12 | 31 | 2011 | 2081 | 2949 | 款 | douteux (proposed) |
+| N08 | 4 | 1180 | 1880 | 2750 | 械 | douteux (proposed) |
+
+What was checked: the old groups are exactly what the files held; the key gives the new codes and characters (recomputed for all ten); nine of the ten codes already stand elsewhere in these telegrams for the same character, and 0578 千 has no other row yet. What was not: the scans. Why they stay doubtful: each change moves a group toward the word the sentence asks for (步槍八千, 機關槍, 卽日可以起運), four are not one-digit changes, and his re-read was made with the decoding in view, while the counted ones come from Dudout's blind re-read. The same trap as a sign changed after decoding (alcudia1837). If a second reader confirms them, N02 reads 90/93 (96.8%), N12 82/82, N08 46/46 and the sure count becomes 1208 of 1306 (92.5%), with 5 of 14 telegrams under 95% instead of 6; `reading.md` would then take 〔戸徂〕 as 日可 and the three probable braces would become sure. `reading.md` and `translation.md` are unchanged for now. His other claim, the date stamp 大正5年6月6日 on the N02 header (PDF p. 7L), is not applied: the header still says "June 1916 (day not read)" until the stamp is seen. The 41 restorations of 〔x〕 and □ in his first message were not repeated in this reply (withdrawn or to come with data). Credit: digits and readings stay Dudout's; Yao is credited for the proposed re-reads.
+
 ## Remaining gaps
+
+- Ten proposed digit re-reads (issue #2176) held as `douteux` - blocker: workable; a second reader to check the ten crops on the JACAR scans
 
 - 48 characters kept as 〔x〕 (decoded value not understood), mostly N36 and V4B - blocker: illegible; one-digit uncertainties on the police copies (一/二/三) or names, to be re-read on the scans
 - 6 illegible groups (N12, N21, V4B) - blocker: illegible; digit unreadable on the copy
@@ -128,3 +149,33 @@ concerned, 8012 in N25, read in neither case; the swap 8102 gives 一, so N25 no
 None known for these texts: they are not in Hsueh Chun-tu's edition of Huang Xing's 1916 drafts, which has nothing
 between 8 and 20 June, nor found online (Wenmi, Juin 1916 article). 黃興集 and Li Yuanhong's correspondence not yet
 checked. The key is a reconstruction: no historical copy of the 容密 book has been found.
+
+## Read share with sure codes only (18 Nov 2026)
+
+Rule applied as written in PR #728 (owner's decision of 16 Nov 2026, README Conventions "The read share counts cipher words only"): sure only; a probable, inferred or unread unit is a hole. A Chinese telegram is wholly in cipher, and its unit here is the code: one four-figure code is one character, so
+the share is counted in codes, not words (a word is one or two characters; no word count is made). Counted from the
+status column of `decryption.txt`: `ok` and `confirmé:…` are sure; `douteux` (doubtful, the `{x}` of `reading.md`) and
+`illisible` are holes.
+
+| telegram | codes | sure | share | holes | state |
+|---|---|---|---|---|---|
+| N11 | 58 | 57 | 0.983 | 1 douteux | read |
+| N12 | 82 | 78 | 0.951 | 4 douteux | read |
+| N14 | 47 | 47 | 1.000 | — | read |
+| N19b | 143 | 136 | 0.951 | 7 douteux | read |
+| N21 | 107 | 99 | 0.925 | 7 douteux, 1 illisible | read in part |
+| N28 | 18 | 18 | 1.000 | — | read |
+| N36 | 58 | 39 | 0.672 | 19 douteux | read in part |
+| V4B | 265 | 231 | 0.872 | 30 douteux, 4 illisible | read in part |
+| N02 | 93 | 85 | 0.914 | 8 douteux | read in part |
+| N08 | 46 | 45 | 0.978 | 1 douteux | read |
+| N19a | 17 | 17 | 1.000 | — | read |
+| N24 | 200 | 192 | 0.960 | 8 douteux | read |
+| N25 | 113 | 104 | 0.920 | 9 douteux | read in part |
+| V4D | 59 | 50 | 0.847 | 9 douteux | read in part |
+
+**1198 of 1306 codes sure (91.7%)**; 6 of 14 telegrams under the bar, so the target goes **read -> read
+in part**. Before, the doubtful codes were counted as read. Many telegrams are short: one doubtful code puts a
+telegram of under 20 codes below 95%. The codes marked `douteux` are counted as they stand; none was re-read on the
+scans for this count. Counted by a script on
+`decryption.txt`; `v10_relabel.py` does not measure Chinese readings.

@@ -132,6 +132,21 @@ Gap closed: "n23, ff. 35r-v beyond the sample: not transcribed".
 DECODE R9453 lists the record as a key; the copy and its key were not connected to a reading there. No printed text
 found (Tomokiyo nevers.htm and GL.htm, Mémoires de Nevers index checked 21 Sept 2026).
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py bienvenut1590` apply the key slip f. 36r (`key.txt`, one number one name) to
+the 26 code numbers of `texts/n23_transcription.md` and compare it with `texts/n23_decryption.md`, as one run, the
+clear text kept only to anchor the alignment ('&' written 'et', as the reading expands it). The slip's dual entries
+take the first name as the value and the second (Provence & Daulphiné for 15, Picardie for 17) as declared polyphony.
+Of the 68 words of the reading on the codes, 58 are the slip's output (85.3%; 20 of 26 codes exact); the other ten
+differ inside the reading's own code brackets: an article dropped (*[Pape]* for *Le Pape*), *Monsieur* for the slip's
+*Monsr* (53, 35), and the second name of 15 and 17 (*[Provence et Daulphiné]*, *[Picardie]*). One difference was
+unmarked: at 35r.10 the copy has *a 1.*, the slip *Le Roy d'Espaigne*, and the reading *au [Roy d'Espaigne]*. The bracket
+was widened to *[au Roy d'Espaigne]* (no letter changed) and the header of n23_decryption.md says so; a bracket inside
+the word (*a[u]*) would have counted as a hole in the read-share measure (v10_relabel), the widened one does not
+(963 words, 0 holes, 4 doubtful, as before). The replay now finds every difference marked. The check is weak where it
+matters least: the clear text is not compared, only the 26 codes.
+
 ## Remaining gaps
 
 - ~~n23, ff. 35r-v beyond the sample: not transcribed~~ - closed 26 Oct 2026: transcribed in full (texts/n23_transcription.md) and read; second pass 27 Oct 2026, read_share 0.996. Left: 4 doubtful words and the heading (35r.11, 35r.29, 35v.5, 35v.12, 35v.20), the dual key values at 35r.28 (15) and 35v.33 (17), and the unidentified names Roccas and Vier (35r.22)

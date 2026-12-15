@@ -1,5 +1,7 @@
 # SP 53/16 nos. 78 and 79 (1585?) and SP 53/22 f. 52 — attempted 2026-09-16 and 2026-09-15 (second session), not solved
 
+Status: attempted, open (third session 16 Sept 2026; status line added 9 Dec 2026). Not deciphered: homophonic and alphabetical-block attacks in five languages, with matched controls, find no language in Tomokiyo's transcriptions of SP 53/16 nos. 78-79 and SP 53/22 f. 52; no images or keys are available.
+
 The unsolved residue of the Mary Queen of Scots cipher papers on Tomokiyo's list ("More Undeciphered Letters
 Related to Mary, Queen of Scots"). All three ciphertexts are Tomokiyo's transcriptions (`SP53_16_78.txt`,
 `SP53_16_79.txt`, and f. 52 inline in `mary.htm`), downloaded 2026-09-16 and live. No images are available:

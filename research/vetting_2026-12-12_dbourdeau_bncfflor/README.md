@@ -1,0 +1,12 @@
+# Vetting, dbourdeau (2026-12-12)
+
+Reviewed with Codex (GPT-6) using [combined OCR](https://archive.org/download/MazzatintiInventariVols789/MazzatintiALL_djvu.txt) of the printed inventories. Volumes IX, X and XI appear in this file. Manuscript inspection remains pending. Compare the Lanfredini originals with keys 16 and 23 in the Gabbrielli index before attempting recovery.
+
+| ID | Reference | Scope |
+|---|---|---|
+| 8726 | II.II.225, pp. 239 ff. | Open. A copy in a miscellany from the Rinuccini collection. OCR renders the surname Strofi. Verify the name and Florentine calendar dating against the manuscript. The letter follows the Chiusi material and precedes the separate agreement at p. 257. DECODE Carte Strozziane references concern other holdings. |
+| 8727 | II.II.422, second of three letters to Farnese | Open. An unfoliated seventeenth-century copy. The inventory explicitly singles out the middle letter of 23 June, 13 July and 18 July. It does not separately identify the sender. The preceding letters from Farnese to Santa Croce run in the opposite direction. Magliabechiano XXXVII.152 is an earlier reference to the same file. |
+| 8728 | II.II.510, f. 92 | Open. The volume includes letters to a nuncio and to the bishop of Adria. Neither recipient nor language can be assigned to f. 92 from the notice alone. The year marks the collection start. Acquisition 643587. The adjacent correspondence to the bishop in II.II.511 has different authors and dates. |
+| 8729 | II.III.433, Magliabechiano VIII.1403 | Open. The text headed Pratica tenuta da Niccolò Capponi precedes letters of May and June 1528. The date is approximate. Strozzi 1063 is the provenance number. Separate from the later letters in this volume. Project #2554–2557 and #4454 concern Piero Capponi in another period. |
+| 8730 | II.IV.53, Magliabechiano XV.32, second sequence, f. i | Open. The recipe group precedes the surgical text at ff. ii–ci. Verify the first leaf of this second numbering sequence. The sorting year comes from the following colophon. One case for the group. Exclude the surgical treatise, later alphabets and the separate recipe near the end of the volume. |
+| 8731 | II.V.20, unfoliated | Open. The originals are grouped together. The recipient is carried forward from II.V.19. The following volume names Lanfredino Lanfredini, a different person. Project #2379 is a 1488 letter from Lorenzo de’ Medici. Entry #2333 is a Lyon letter from 1537. Count the originals here once. |

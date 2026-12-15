@@ -1,0 +1,517 @@
+{
+ "schema_version": 1,
+ "target": "rome1455",
+ "title": "Four cipher letters from Rome to Francesco Sforza on Jacopo Piccinino and the Church, May-October 1455 (ASMi cart. 1598, family E)",
+ "documents": [
+  {
+   "id": "R5535",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 61 (DECODE R5535)",
+   "date": "6 May 1455, Rome",
+   "year": 1455,
+   "country": "Italy",
+   "route": "Rome -> Milan",
+   "language": "Italian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Deciphered here."
+   },
+   "length": {
+    "tokens": 605,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_R5535.txt",
+    "distinct": 52
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "by eye from enlarged crops of the DECODE image (about 1,800 px wide)",
+    "image_quality": "fair",
+    "notes": "two transcriptions, the second blind; differences settled on the image (by the lead reader); clear address and subscription left out of the tokens."
+   },
+   "read": "read in part"
+  },
+  {
+   "id": "R5537",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 63 (DECODE R5537)",
+   "date": "7 or 17 May [1455], [Rome]",
+   "year": 1455,
+   "country": "Italy",
+   "route": "[Rome] -> Milan",
+   "language": "Italian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Deciphered here."
+   },
+   "length": {
+    "tokens": 630,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_R5537.txt",
+    "distinct": 55
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "by eye from enlarged crops of the DECODE image (about 1,800 px wide)",
+    "image_quality": "fair",
+    "notes": "two transcriptions, the second blind; differences settled on the image (by the lead reader); clear address and subscription left out of the tokens."
+   },
+   "read": "read in part"
+  },
+  {
+   "id": "R5520",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 46 (DECODE R5520)",
+   "date": "10 July [1455], Rome",
+   "year": 1455,
+   "country": "Italy",
+   "route": "Rome -> Milan",
+   "language": "Italian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Deciphered here with the R5523 key; first decoded by Prabal Gupta with a page key (targets/sforza1598/outside_prabal-rje_2026-11-19/r5520.md)."
+   },
+   "length": {
+    "tokens": 950,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_R5520.txt",
+    "distinct": 58
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "by eye from enlarged crops of the DECODE image (about 1,800 px wide)",
+    "image_quality": "fair",
+    "notes": "two transcriptions, the second blind; differences settled on the image (by a third blind reader); clear address and subscription left out of the tokens."
+   },
+   "read": "read in part"
+  },
+  {
+   "id": "R5541",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 67 (DECODE R5541)",
+   "date": "[day not read] October [1455], Rome",
+   "year": 1455,
+   "country": "Italy",
+   "route": "Rome -> Milan",
+   "language": "Italian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Deciphered here with the R5523 key; first decoded by Prabal Gupta with a page key (targets/sforza1598/outside_prabal-rje_2026-11-19/r5541.md)."
+   },
+   "length": {
+    "tokens": 1257,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_R5541.txt",
+    "distinct": 52
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "by eye from enlarged crops of the DECODE image (about 1,800 px wide)",
+    "image_quality": "fair",
+    "notes": "two transcriptions, the second blind; differences settled on the image (by a third blind reader); clear address and subscription left out of the tokens."
+   },
+   "read": "read in part"
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Homophonic substitution of about 60 sign shapes (divide-like bars with one dot, infinity, omega, pi, beta, capped and barred loops, crossed q and p, 8 with an X or a stroke), two to six signs for the vowels, nulls, abbreviation points (.S.V.), and in two letters thin strokes between words.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 72,
+  "homophones": {
+   "used": true
+  },
+  "nulls": {
+   "present": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "partial",
+  "sibling_key": "targets/sforza1598 R5523 (Prabal Gupta)",
+  "notes": "Several signs carry a probable second value (key.json second_values); the scans do not separate every look-alike pair.",
+  "diacritics": {
+   "used": true
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No decipherment on the leaves or in DECODE (status N/A); none in print found (Pastor; Calendar of State Papers, Milan; web searches, 9 Dec 2026); not seen: Margaroli 1992 and ASMi Potenze Estere, Roma, 1455. R5520 and R5541 were decoded first by Prabal Gupta with a key fitted to each page (pull request 825; a gloss and partial English text on his public pages); not used here.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Andrew Beling set the task and the rules (test written and stamped before decoding, two transcriptions with a blind second, settlement on the image). AI agents transcribed, carried the key to sign shapes, ran the tests, read and wrote. No person has checked the transcription, the key or the reading against the images.",
+  "tools": [
+   "Python (PIL crops; test/*.py)",
+   "openssl ts and the DigiCert time-stamp service"
+  ],
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "first_date": "2026-12-09",
+  "last_date": "2026-12-09"
+ },
+ "solution": [
+  {
+   "kind": "transcription",
+   "what": "R5523 transcribed blind in a neutral sign list and aligned with Prabal Gupta's page-local labels (test/map_labels.py): 45 shapes; his decode reproduced at 0.95.",
+   "result": "worked"
+  },
+  {
+   "kind": "transcription",
+   "what": "R5535 and R5537: two transcriptions (the second blind), 0.934 and 0.884 agreement, 114 differences settled on the image.",
+   "result": "worked"
+  },
+  {
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Frozen test (DigiCert stamp before decoding): R5523 key unchanged on R5535 (z 9.3) and R5537 (z 9.8), both above all 1,000 shuffled keys and the pre-written half-gap mark.",
+   "result": "worked"
+  },
+  {
+   "kind": "transcription",
+   "what": "R5520 and R5541: two blind transcriptions (0.889, 0.898), 236 differences settled on the image by a third blind reader.",
+   "result": "worked"
+  },
+  {
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Addendum test (stamped before decoding): same key on R5520 (z 11.1) and R5541 (z 11.7), both pass; with the first round's added values z 17.8 and 18.2.",
+   "result": "worked"
+  },
+  {
+   "kind": "reading",
+   "technique": [
+    "contextual inference",
+    "manual reconstruction"
+   ],
+   "what": "Two readings of R5535/R5537 compared and settled; R5520 and R5541 read; 20 values added or corrected after the tests and graded sure/probable against every occurrence (key.json post_freeze).",
+   "result": "partial"
+  },
+  {
+   "kind": "literature search",
+   "what": "Print and online editions of the Milanese despatches from Rome, 1455, and Pastor: no edition of these letters found.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 3225 tokens, 57 types, it-cinquecento order 4: reading -2.245 per letter; random keys -4.473 (z 6.8); key annealed onto shuffled ciphertext best -3.029 (mean -3.048, z 59.3); annealer on the real text -2.342. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Maintainer review (round 31, PR #1621): both RFC 3161 replies verified against their manifests (OpenSSL OK) and verify_freeze.py reports 0 differences; readings read as Italian and graded B; the word share 649 of 743 (0.873) found to count words resting on probable/guess-graded values and probable second values as read (about 110 tokens of probable/guess signs), so it is an upper bound. Status set to in progress.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Three settled signs that a sampled check had found probably wrong were re-read on 3x crops of the DECODE images by the lead agent and a blind helper agent (crops and sign list only): R5537 L06 sign 39 is s, not o (both; helper 88%); R5520 L01 sign 26 is the divider sl, not 1 (both lean sl; helper 60%); R5541 L19 sign 61 stays p (both; helper 75%), not e. The two corrections are in transcription_corrections.tsv; the frozen transcriptions are unchanged.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "reading",
+   "technique": [
+    "other"
+   ],
+   "what": "Strict recount (count_words_strict.py): each reading line aligned with its signs under key.json; words resting on a value graded probable or guess, or on a probable second value, or leaving out a sign with a letter value or with no value, marked [?word] and counted as holes: 584 of 743 cipher words (R5535 94/127, R5537 94/123, R5520 169/209, R5541 227/284), against 650 by the earlier count.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "language-model scoring"
+   ],
+   "what": "Check of the two probable values that also occur in the sister letter R5523 (not a held-out test: R5523's decode had been seen): with every other sign at key.json values, 2 alone = b ranks 12th of 20 letters on its 4 R5523 tokens (n, m, r ahead) and s = h after a c-sign ranks 4th (i, o, e ahead); on the four letters both rank first (internal). Neither value is promoted.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "literature search",
+   "what": "Searched for clear copies and print: no online reproduction of ASMi Potenze Estere, Roma, cart. 41-42 found (the archive's own site did not answer on 10 Dec 2026); no edition or calendar of the Milanese despatches from Rome under Calixtus III found (Pastor's Ungedruckte Akten prints others; the Carteggio degli oratori sforzeschi alla corte pontificia reaches Nicholas V); F. Senatore's guide to the Calixtus III correspondence (Revista Borja 2) not read. The 208 Sforza key records of ASMi cart. 1591, 1597 and 1598 on DECODE were not screened against family E's signs (images not reached).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Second independent check (an AI agent of ours, Claude Opus 5.5, with a blind helper agent that saw only crops and the sign list): count_words_strict.py rerun on a clean copy and R5537 checked word by word against signs and grades; two words that leave out a sign were found counted as read (R5535 'Leva«ast»nte', ast = e in key.json; R5541 'mol«8xs»te', 8xs with no value) and are now holes, giving 584 of 743. The three re-read signs agree on the image: R5537 L06 sign 39 s (helper 80%), R5520 L01 sign 26 sl (helper 60%, 1 35%), R5541 L19 sign 61 p (helper 85%). Summary points that rest on holes are marked (?).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "key from source",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Planned test A (PROTOCOL_v2, stamped 04:07:33 GMT; amendment with a shuffled-key null stamped 04:43:54 GMT, both before any sheet was opened): all 208 Sforza key records of ASMi cart. 1591, 1597 and 1598 on DECODE screened for family E's alphabet (a = o or T, e = bar with a dot above, i = infinity). None carries it; the closest sheet agrees on 2 of the 29 frozen shapes and disagrees on 3 (10,000 shuffles: maximum 2, 10% reach 2), under the marks of 8 and 15. No value is confirmed or contradicted.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "sibling key",
+   "technique": [
+    "other"
+   ],
+   "what": "Planned test B: the four unsorted letters next to these in cart. 1598 (nos. 62 and 64-66) looked at whole and enlarged for family E's alphabet; all four are in other ciphers (one dated 1452), so no held-out letter was found and nothing was decoded.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Maintainers' review of PR #1685 (round 33): the strict count (584 of 743, 78.6%) and the upper bound (650 of 743) reproduced with count_words_strict.py --check and count_words.py --check; both RFC 3161 replies of the follow-up verify. Under the 80% of the open-avenues tier; status in progress kept, no page.",
+   "technique": [
+    "statistical test"
+   ],
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-09",
+   "model": "it-cinquecento",
+   "file": "validation.tsv",
+   "tokens": 3225,
+   "types": 57,
+   "tokens_per_type": 56.58,
+   "score": -2.245,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -4.473,
+     "sd": 0.326,
+     "max": -3.626,
+     "z": 6.8,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.048,
+     "sd": 0.014,
+     "max": -3.029,
+     "z": 59.3,
+     "p": 0.1429
+    }
+   },
+   "power": -2.342,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.245; polyphony 0.0; 33 unread tokens left out; annealer on the real text from random keys reached -2.342"
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The key is Prabal Gupta's, recovered by him from the ciphertext of the sister letter R5523; applied unchanged it passed two frozen tests on these four letters before any reading. 20 values were then added or corrected from the four letters themselves and graded (key.json post_freeze); words resting on a value graded probable or guess, or on a probable second value, are holes, as are words with any letter supplied beyond key.json.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected",
+   "sender or date identified"
+  ],
+  "fraction_read": 0.786,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "read words over cipher words of reading_*.md by the strict count (count_words_strict.py, COUNTS_strict.json): 584 of 743; holes are unread, doubtful and supplied words (count_words.py) and the words that rest on a value graded probable or guess or on a probable second value, or that leave out a sign with a letter value or with no value (marked [?word] in the readings, listed in probable_words.tsv). The earlier count without those words (COUNTS.json) was 650 of 743, an upper bound.",
+  "verification": [
+   "matched control",
+   "statistical test",
+   "historical consistency"
+  ],
+  "key_file": "key.json",
+  "texts": [
+   {
+    "doc": "R5535",
+    "label": "R5535, cart. 1598 no. 61, 6 May 1455, Rome",
+    "transcription": "transcription_R5535.txt",
+    "decryption": "decryption_R5535.txt",
+    "reading": "reading_R5535.md",
+    "translation": "translation_R5535.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.74,
+    "cipher_words": 127,
+    "holes": 33,
+    "summary": "the writer reports that the marquis (?) of Ventimiglia and Antonio da Pesaro have arrived and that Antonio is pressing to have Count Jacopo Piccinino taken into the Church's pay, warns that Piccinino is eager to face the Duke's men-at-arms and that the Catalans hope to make themselves lords of Italy (?), and advises the Duke to stay on guard.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 31), not the author of the reading",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-09",
+     "note": "Read reading_R5535.md line by line against translation_R5535.md: the letter construes as Italian from the arrival of the marquis of Ventimiglia and Antonio da Pesaro to the date 'Data a Roma, .vi. maii ... M.CCCC.LV.'; the Piccinino affair and 'Catelani ... sperano de farse signori d'Italia' read as sentences. Holes: eight unread words (a run of four in L10), ten words with a supplied letter, 'labirinthi?' doubtful. Grade B: coherent, but holes in most lines and words resting on probable or guess values are not marked (see NOTES Review). Images not seen."
+    }
+   },
+   {
+    "doc": "R5537",
+    "label": "R5537, cart. 1598 no. 63, 7 or 17 May [1455], [Rome]",
+    "transcription": "transcription_R5537.txt",
+    "decryption": "decryption_R5537.txt",
+    "reading": "reading_R5537.md",
+    "translation": "translation_R5537.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.764,
+    "cipher_words": 123,
+    "holes": 29,
+    "summary": "the writer suggests that the Duke secretly (?) open talks with Jacopo Piccinino, who is disappointed in his affairs, through Antonio (?) da Pesaro, and warns him of the frauds that can be devised (?) every day against (?) his state and his sons.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 31), not the author of the reading",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-09",
+     "note": "Read reading_R5537.md against translation_R5537.md: the advice to open talks with Piccinino through Antonio da Pesaro and the warning of plots against the state and the sons construe as Italian; L08-L10 ('discaricando la somma ... S.N.?') stay obscure. Holes: five unread words, five doubtful, ten with a supplied letter, the day vii/xvii. Grade B: coherent, but holes in most lines and words resting on probable or guess values are not marked (see NOTES Review). Images not seen."
+    }
+   },
+   {
+    "doc": "R5520",
+    "label": "R5520, cart. 1598 no. 46, 10 July [1455], Rome",
+    "transcription": "transcription_R5520.txt",
+    "decryption": "decryption_R5520.txt",
+    "reading": "reading_R5520.md",
+    "translation": "translation_R5520.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.809,
+    "cipher_words": 209,
+    "holes": 40,
+    "summary": "the writer warns that the Pope is ruled (?) by the Camerlengo (?) and by the King of Aragon's secretary, who with the Venetians' consent are working to have Piccinino hired by the Church (?) as a standing adversary (?) of the Duke and to keep the Duke's and the Florentines' troops from moving, and advises that, if (?) Siena comes to terms with Florence (?), those troops should openly feign (?) attacks on Piccinino to expose the fraud.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 31), not the author of the reading",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-09",
+     "note": "Read reading_R5520.md against translation_R5520.md: the Pope ruled by the Camerlengo and the King of Aragon's secretary, the plan to put Piccinino in the Church's pay, and the feint against him construe as sentences, with the date Rome, 10 July. Holes are scattered: five unread words and eighteen with a supplied letter. Grade B: coherent, but holes in most lines and words resting on probable or guess values are not marked (see NOTES Review). Images not seen."
+    }
+   },
+   {
+    "doc": "R5541",
+    "label": "R5541, cart. 1598 no. 67, [day not read] October [1455], Rome",
+    "transcription": "transcription_R5541.txt",
+    "decryption": "decryption_R5541.txt",
+    "reading": "reading_R5541.md",
+    "translation": "translation_R5541.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.799,
+    "cipher_words": 284,
+    "holes": 57,
+    "summary": "the writer reports that the Venetians at Rome resent the Duke's marriage alliance with the King of Aragon, say they will begin the war within eight (?) months if the King lives, are seeking a pact (?) with the King of France and passage through Savoy into Lombardy (?), and joke that the Duke's son Galeazzo (?) is to go to Venice, and that the Bishop (?) of Pavia confirms their discontent.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 31), not the author of the reading",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-09",
+     "note": "Read reading_R5541.md against translation_R5541.md: the Venetians' resentment of the Aragon marriage alliance, messer Petro da Vicenza, war within eight months and the French pact construe as Italian. Holes: unread signs inside several words ('[·][·][·]geno', '[·][·][·]tamente'), supplied letters, the day and the month read with two letters supplied. Grade B: coherent, but holes in most lines and words resting on probable or guess values are not marked (see NOTES Review). Images not seen."
+    }
+   }
+  ],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "Andrew Beling, with AI agents: key carried to sign shapes, two frozen transfer tests passed, four letters read in part",
+    "date": "2026-12-09"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "note": "Andrew Beling, with AI agents: two transcriptions of each letter, the second blind, settled on the image",
+    "date": "2026-12-09"
+   },
+   {
+    "who": "prabal",
+    "role": "key or decipherment used",
+    "note": "Prabal Gupta's R5523 key, recovered from the ciphertext alone (pull request 825), applied unchanged in the tests",
+    "date": "2026-11-19",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/825"
+   },
+   {
+    "who": "prabal",
+    "role": "prior solution",
+    "note": "first decoded R5520 and R5541 from the ciphertext alone, with a key fitted to each page, and gave a gloss and partial English text of both (targets/sforza1598/outside_prabal-rje_2026-11-19/r5520.md, r5541.md); not used here",
+    "date": "2026-11-19",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/825"
+   },
+   {
+    "who": "decode",
+    "role": "pointer",
+    "note": "DECODE records R5520, R5523, R5535, R5537 and R5541 (owner Mark Knowles): images of Archivio di Stato di Milano, Carteggio Sforzesco cart. 1598 nos. 46, 49, 61, 63, 67; no image is included here"
+   },
+   {
+    "who": "bourdeau",
+    "role": "identification",
+    "note": "grouped R5520, R5523, R5535, R5537 and R5541 as sign family E (catalogue 2632) and reviewed the R5523 reading (pull request 929)",
+    "date": "2026-11-14"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "66 words of 743 that rest on probable or guess values or probable second values, or leave out a sign with a letter value or none (ast, 8xs, o) (2 = b, s = h, u = h, bt = l, q = b, p = t/o, gl = r, a, B^, gam, k^, phi): [?word] in the readings",
+    "blocker": "open-codes",
+    "detail": "values fitted on these four letters only; no Sforza key sheet of ASMi cart. 1591, 1597, 1598 on DECODE carries this alphabet and the neighbouring unsorted letters are in other ciphers (10 Dec 2026, test/followup_2026-12-10/KEYSHEET_SCREEN.md); a clear copy in ASMi Potenze Estere, Roma, cart. 41-42 would still test them; see NOTES.md Remaining gaps"
+   },
+   {
+    "item": "93 unread, doubtful or supplied words, mostly at signs with no value (y, single shapes) or with a value that does not read",
+    "blocker": "open-codes",
+    "detail": "see NOTES.md Remaining gaps"
+   },
+   {
+    "item": "the day of R5537 (vii or xvii) and of R5541",
+    "blocker": "illegible",
+    "detail": "one sign each"
+   },
+   {
+    "item": "the writer's name; the year of R5537, R5520 and R5541 (1455 inferred)",
+    "blocker": "needs-physical-access",
+    "detail": "ASMi Potenze Estere, Roma, cart. 41-42 (1454 to November 1455): no online reproduction found; no edition of the Milanese despatches from Rome under Calixtus III found"
+   }
+  ],
+  "notes": "Family E of catalogue 1311 / targets/sforza1598 (catalogue 2632). R5523 stays with Prabal Gupta's folder; its move here is for the maintainers.",
+  "key_evidence": "Prabal Gupta's key of the sister letter R5523 (DECODE R5523, PR 825), recovered there from the ciphertext alone, applied unchanged in two frozen tests stamped by RFC 3161 before decoding: R5535 -2.97 and R5537 -2.67 against shuffled-key maxima of -3.85 and -3.88; R5520 -2.67 and R5541 -2.56 against -3.94 and -3.93. The values added after the tests have no evidence from outside the four letters: a check on R5523 of the two that occur there (2 = b, s = h after a c-sign) did not rank them first (test/followup_2026-12-10/). A screen of all 208 Sforza key records of ASMi cart. 1591, 1597 and 1598 on DECODE under a stamped plan found no key of this family (closest sheet 2 of 29 shapes, within shuffles), and the four unsorted letters next to these are in other ciphers (10 Dec 2026)."
+ }
+}

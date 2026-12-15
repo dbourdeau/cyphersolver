@@ -1,0 +1,117 @@
+{
+ "3953": {
+  "date": "2026-12-02",
+  "by": "claude leads review India batch i01",
+  "seen": {
+   "kind": "not online",
+   "where": "National Register of Private Records no. 1, part III (1972), item 1203, read in the archive.org full text (mpl.352.387.54.nat.6058); the letter itself was not found online",
+   "extent": "unknown: the register says only \"a portion of the letter\"; the collection (Purohit Swarup Narain, Sikar) was not located",
+   "cipher": "Register item 1203: \"A portion of the letter is in code language which could not be deciphered\"; no decipherment is mentioned. Neighbouring items 1202, 1204 and 1205 carry no mention of code."
+  },
+  "searches": [
+   {
+    "query": "\"Rao Raja Lachhman Singh\" Sikar Amir Khan loan letter code deciphered Purohit Ram Chandra",
+    "result": "Only background on Lachhman Singh of Sikar and Amir Khan of Tonk (Amirnamah, Rajasthan History Congress); nothing on this letter, its code or a reading."
+   },
+   {
+    "query": "Rajasthan Sikar Shekhawati letters secret code language cipher Jaipur Maratha Pindari Amir Khan 1816 decipherment",
+    "result": "Background on Amir Khan only (Dawn, Leiden thesis, Jignasa article on the Amirnamah); no hit on any cipher or code in Shekhawati letters."
+   },
+   {
+    "query": "National Register of Private Records Rajasthan \"Purohit Swarup Narain\" Sikar collection letters Rao Raja Lachhman Singh",
+    "result": "The register entry itself is not indexed; only Tod and unrelated BL Khetri/Sikar files. No present location for the collection found."
+   }
+  ],
+  "prior_art": {
+   "decode": "known.py searches the harvested DECODE dump (summary list plus about 2,400 full records, Sept 2026) only; the live database was not queried. Searched Sikar, Lachhman Singh, Amir Khan, Purohit and the register item: only this lead and its sweep notes match.",
+   "tomokiyo": "cryptiana unsolved.htm fetched 2 Dec 2026 and grepped for Sikar, Lachhman, Amir Khan, Rajasthan, Pindari: no line matches, so the page does not list it. ",
+   "lasry": "cryptiana GL.htm fetched 2 Dec 2026 and grepped for Sikar, Lachhman, Amir Khan, Rajasthan, Jaipur: no line matches. ",
+   "edition": "The register is the only calendar of the collection and I read item 1203 and its neighbours (1198-1209) in full: it summarises the letter and states the code was not deciphered; it prints no text. No other edition of the Purohit papers found.",
+   "literature": "Three web searches (names; Sikar/Shekhawati code; the register) found no study or reading of a code in these letters."
+  },
+  "key_check": "No key anywhere: none held here, none on DECODE, none mentioned in the register. The earlier Jaipur letter-swap and number tables in the sweep key_leads.json are only first tests, not shown to apply. The letter could not be looked at.",
+  "duplicates": "known.py on Sikar, Lachhman Singh, Amir Khan: only this lead and the sweep notes; no catalogue entry or target for the Purohit collection.",
+  "verdict": "open"
+ },
+ "3954": {
+  "unvetted": "Cluster, not one document: Add MS 45417 describes runs of letters \"passim\" (Wheler ff. 21-218, Macpherson ff. 85-249, Macartney and Williams ff. 102-103, Davidson, Sadleir ff. 102-105) as \"Partly cipher\" without naming any single letter, folio or extent as cipher. The vetting brief keeps such a cluster unvetted until a folio-level list or a look at the volume names a cipher document; Davies on Macartney (1950) is also unopened. Needs the reading room or a folio list."
+ },
+ "3955": {
+  "date": "2026-12-02",
+  "by": "claude leads review India batch i01",
+  "seen": {
+   "kind": "not online",
+   "where": "British Library catalogue record Mss Eur C307/2 (040-002265744), read by curl 2 Dec 2026; no digitised content",
+   "extent": "one undated letter, plus two [?1781] extracts on shipbuilding and indigo; length not stated",
+   "cipher": "Catalogue: \"Untranslated letter in cipher, with key. Nd\"; also \"Unidentified extract from letter, partly in cipher, about shipbuilding and the indigo trade. Another on the same subject, followed by its translation into cipher. [?1781]\"."
+  },
+  "searches": [
+   {
+    "query": "Paul Benfield papers \"Mss Eur C307\" cipher letter key Nawab of Arcot Macartney 1781",
+    "result": "Only the National Archives shelfmark line (letters to Benfield and Wraxall) and unrelated cipher pages; nothing on this cipher or a key."
+   },
+   {
+    "query": "Macartney Madras 1782 cipher Nawab Walajah Umdat-ul-Umara secret letter cypher deciphered Benfield Pigot",
+    "result": "Returned the same BL record and Macartney correspondence entries; no one is named as having deciphered the letter."
+   },
+   {
+    "query": "Paul Benfield Madras 1780s letter in cipher Nawab of Arcot Umdat ul Umara secret correspondence code deciphered historian",
+    "result": "No mention of Benfield or of this letter; general cipher articles only."
+   }
+  ],
+  "prior_art": {
+   "decode": "known.py searches the harvested DECODE dump (summary list plus about 2,400 full records, Sept 2026) only; the live database was not queried. Searched Benfield and C307: only this lead; the C307 hit is an unrelated image name.",
+   "tomokiyo": "cryptiana unsolved.htm fetched 2 Dec 2026 and grepped for Benfield, Madras, Macartney, Arcot, India: no line matches, so the page does not list it. ",
+   "lasry": "cryptiana GL.htm fetched 2 Dec 2026 and grepped for Benfield, Madras, Macartney, Arcot, India: no line matches. ",
+   "edition": "No calendar of the Benfield papers found. The Macartney correspondence of 1781-85 (Davies; Camden) could print copies of the Nawab correspondence in this file, but the letter is unidentified and undated, so it cannot be tied to an edition; not opened.",
+   "literature": "Three web searches (Benfield with C307; Macartney and the Nawab; Benfield and cipher): no study or decipherment."
+  },
+  "key_check": "Catalogue says the letter is \"with key\" in the same file; I could not look at it, so it was not tested. The file also holds an extract followed by its translation into cipher, a plaintext/ciphertext pair that is a crib if it can be seen.",
+  "duplicates": "known.py on Benfield, C307: only this lead. Lead 3954 (Anderson papers) is a different archive; the Macartney links are by period only.",
+  "verdict": "open",
+  "key_in_volume": "Mss Eur C307/2 \"with key\" (catalogue wording); not seen, not tested."
+ },
+ "3956": {
+  "date": "2026-12-02",
+  "by": "claude leads review India batch i01",
+  "seen": {
+   "kind": "not online",
+   "where": "British Library catalogue record IOR/H/332 (040-000004385), read by curl 2 Dec 2026; the lead notes the Digitised Content field is empty",
+   "extent": "pp. 665-7 (3 pages) of a two-volume Home Miscellaneous set; letters of Aug-Nov 1768",
+   "cipher": "Catalogue: \"(13) pp. 665-7, Correspondence between Bengal and Bombay Governments, August to November 1768, Mostly in Cypher.\""
+  },
+  "searches": [
+   {
+    "query": "Bengal Bombay Government correspondence 1768 \"in cypher\" IOR/H/332 Home Miscellaneous Papers concerning Bombay",
+    "result": "Only the catalogue record itself; no other description, calendar or study of the item."
+   },
+   {
+    "query": "East India Company cypher 1768 Bengal Select Committee Bombay Verelst Hyder Ali secret correspondence cipher key Fort William India House Correspondence 1767-1769",
+    "result": "No Company cipher key or study for 1768; related Hyder Ali entries and a BL index entry only."
+   },
+   {
+    "query": "Bombay Secret Consultations 1768 Bengal Select Committee letter in cypher Hyder Ali Marathas Bombay Government Bengal cipher decyphered 1768 Spencer Verelst",
+    "result": "Nothing on a decyphering; the BL Bombay Select Committee volumes for 1764-67 are noted as missing, nothing for 1768 cypher."
+   }
+  ],
+  "prior_art": {
+   "decode": "known.py searches the harvested DECODE dump (summary list plus about 2,400 full records, Sept 2026) only; the live database was not queried. Searched IOR/H/332, Bengal, Bombay, 1768: only this lead and the sweep notes.",
+   "tomokiyo": "cryptiana unsolved.htm fetched 2 Dec 2026 and grepped for Bengal, Bombay, 1768, Company, India: no line matches, so the page does not list it. ",
+   "lasry": "cryptiana GL.htm fetched 2 Dec 2026 and grepped for Bengal, Bombay, 1768, Company, India: no line matches. ",
+   "edition": "No printed calendar of IOR/H/332 found; the volume is a miscellany of Bombay papers and the 3-page item is only catalogued. Bombay Secret Proceedings and Forrest-type selections for 1768 may hold plain copies of the same letters; not opened.",
+   "literature": "Three web searches on the item, the 1768 Company cypher and the Bombay secret proceedings: no literature on this item or its decipherment."
+  },
+  "key_check": "No key seen. IOR/Z/E/4/35/D136 \"Despatches and Letters, Cypher to be used in matters of consequence\" (1768-83, one entry, not digitised; found by BL search 2 Dec 2026) is an index entry that points to the Company cypher of that date; its content was not seen, so it was not tested.",
+  "duplicates": "known.py on IOR/H/332, Bombay, Bengal, 1768: only this lead and sweep notes; no catalogue entry for the same item.",
+  "verdict": "open"
+ },
+ "3957": {
+  "unvetted": "Second set of the same correspondence unopened: the National Library of Wales John Carnac Papers (GB 0210, \"originals, copies and translations ... some in code\", digitised in the British Online Archives edition \"Correspondence of Brigadier-General John Carnac 1760-1769\") may hold decoded or copied Ellis letters; NLW site gave a Cloudflare check and BOA is paywalled, so needs Chrome: https://archives.library.wales/index.php/john-carnac-papers. Also F128/31 does not say which letters are coded. Key at Mss Eur F128/68 (BL record only, not seen). Searches run for Ellis/Carnac code and the BOA edition found no decipherment."
+ },
+ "3958": {
+  "unvetted": "Collection-level mention only: the Mss Eur C221 fonds description says \"partly written in code\" but none of the seven sub-files (C221/1-7) is described as in code and which carries it is unknown; no identifiable cipher document or ciphertext shown, no key. Editions that would cover it were not opened: Gense and Banaji, Third English Embassy to Poona (1934, Mostyn) and Forrest, Bombay Secretariat selections. Needs the sub-file records or a reading-room view."
+ },
+ "3959": {
+  "unvetted": "Prior art unanswered: Ingram, Two Views of British India (1970, Dundas-Wellesley private letters 1798-1801) and Martin, Despatches of the Marquess Wellesley, which print this exchange in clear, were not opened; D623/10 and /11 are catalogued as decoded, Kirkpatrick Mss Eur F228/65 holds a despatch \"with decypher\", and lead 2153 (Minnesota, cipher and decoded copies of the same Wellesley-Melville letters) and lead 3960 (Dundas end) overlap, so this may be a duplicate or already read. Key at D623/41 not seen."
+ }
+}

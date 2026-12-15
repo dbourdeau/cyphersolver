@@ -1,0 +1,489 @@
+{
+ "chain_id": "12v.11",
+ "label": "by-eye key from an external plaintext (the verse found in the poetry corpus), not independently confirmed",
+ "signs": 34,
+ "letters": 34,
+ "cipher_lines": {
+  "12v.11": "S1 S2 S3 S4 | S5 S4 | S6 S4",
+  "12v.12": "S7 S8 S9 S3 S10 | S11 S12 S13 S13 | S6 S14 S15 | S6 S16 S1",
+  "12v.13": "S7 | S10 S2 S4 S1 | S5 S4 S13 S17 | S9 S14 |"
+ },
+ "shapes": [
+  {
+   "label": "S1",
+   "description": "round loop with a dot inside and a top stroke running right (ق-like ring); a third instance in greyer ink at the gutter end of l.12 (output/ljs51/crops/v12/z_row5_end.png)",
+   "crop": "output/ljs51/crops/eye_12v.11/z_v11R.png (first sign after 'والثاني')"
+  },
+  {
+   "label": "S2",
+   "description": "V whose apex is a closed loop (لا-like)",
+   "crop": "output/ljs51/crops/eye_12v.11/z_v11R.png"
+  },
+  {
+   "label": "S3",
+   "description": "letter-like ع",
+   "crop": "output/ljs51/crops/eye_12v.11/z_v11R.png; z_v12R.png"
+  },
+  {
+   "label": "S4",
+   "description": "letter-like ص (loop on a bowl tail)",
+   "crop": "output/ljs51/crops/eye_12v.11/z_v11L.png"
+  },
+  {
+   "label": "S5",
+   "description": "comb ш with three teeth (س without tail)",
+   "crop": "output/ljs51/crops/eye_12v.11/z_v11L.png (after first divider)"
+  },
+  {
+   "label": "S6",
+   "description": "ک: slanting top stroke over a base bar with an upturned end",
+   "crop": "output/ljs51/crops/eye_12v.11/z_v12L.png"
+  },
+  {
+   "label": "S7",
+   "description": "letter-like و",
+   "crop": "output/ljs51/crops/eye_12v.11/z_v12R.png (right sign)"
+  },
+  {
+   "label": "S8",
+   "description": "letter-like ح",
+   "crop": "output/ljs51/crops/eye_12v.11/z_v12R.png"
+  },
+  {
+   "label": "S9",
+   "description": "letter-like ط",
+   "crop": "output/ljs51/crops/eye_12v.11/z_v12R.png; z_v13L.png"
+  },
+  {
+   "label": "S10",
+   "description": "ب: long flat bar with a dot below",
+   "crop": "output/ljs51/crops/eye_12v.11/z_v12R.png; z_v13R.png"
+  },
+  {
+   "label": "S11",
+   "description": "small pointed loop ٥ (teardrop with a hole)",
+   "crop": "output/ljs51/crops/eye_12v.11/z_v12R.png (after divider)"
+  },
+  {
+   "label": "S12",
+   "description": "figure 8: open-topped box over a loop",
+   "crop": "output/ljs51/crops/eye_12v.11/z_v12R.png"
+  },
+  {
+   "label": "S13",
+   "description": "small round ring o",
+   "crop": "output/ljs51/crops/eye_12v.11/z_v12R.png (left two)"
+  },
+  {
+   "label": "S14",
+   "description": "م-like: small loop with a tail down-left",
+   "crop": "output/ljs51/crops/eye_12v.11/z_v12L.png; z_v13L.png"
+  },
+  {
+   "label": "S15",
+   "description": "closed triangle Δ",
+   "crop": "output/ljs51/crops/eye_12v.11/z_v12L.png"
+  },
+  {
+   "label": "S16",
+   "description": "stem with ONE dot on top (a letter sign, ك, not a divider)",
+   "crop": "output/ljs51/crops/eye_12v.11/z_v12L.png (left end)"
+  },
+  {
+   "label": "S17",
+   "description": "angle < (short slanting top stroke over a short base); possibly a small S6",
+   "crop": "output/ljs51/crops/eye_12v.11/z_v13L.png"
+  }
+ ],
+ "inventory": {
+  "signs_total": 33,
+  "dividers": 9,
+  "groups": 9,
+  "group_lengths": [
+   4,
+   2,
+   7,
+   4,
+   3,
+   3,
+   4,
+   4,
+   2
+  ],
+  "shapes": 17,
+  "singleton_shapes": 6,
+  "frequencies": {
+   "S4": 5,
+   "S6": 3,
+   "S13": 3,
+   "S1": 2,
+   "S2": 2,
+   "S3": 2,
+   "S5": 2,
+   "S7": 2,
+   "S9": 2,
+   "S10": 2,
+   "S14": 2,
+   "S8": 1,
+   "S11": 1,
+   "S12": 1,
+   "S15": 1,
+   "S16": 1,
+   "S17": 1
+  },
+  "per_row": {
+   "12v.11": 8,
+   "12v.12": 14,
+   "12v.13": 11
+  },
+  "note_2026_12_01": "superseded by the re-read of 1 Dec 2026: 34 signs (a 34th at the gutter end of l.12, S1); see measures and cipher_lines"
+ },
+ "red_check": null,
+ "verdict": "consistent: 34 signs = 34 letters, 9 groups = 9 words (two words run over a line end: ال|معروف, اكث|م); one letter per sign except S1, which writes ت twice and ث once (dots not distinguished); ي has two signs (S11 teardrop, S13 ring); the cipher stops at رب: the closing يحيى بن أكثما, a repeat of the first hemistich, is not enciphered",
+ "notes": "Plaintext not in the manuscript; found 1 Dec 2026 by isomorph search (solve_12v/), the second verse of the piece whose first verse is 12v.8. Re-read on the master 1 Dec 2026: a 34th sign stands at the gutter end of l.12, a ring with a curl and a top stroke in greyer ink, the form of S1 (output/ljs51/crops/v12/z_row5_end.png); the earlier inventory (33 signs) left it out. Its value ث is what اكثم needs. The stem with one dot (S16) is a letter (ك), not a divider. ابن is enciphered with its alif.",
+ "plaintext_cipher_form": "تقول سل المعروف يحيي ابن اكثم فقلت سليه رب",
+ "plaintext_record": "تقول سل المعروف يحيى بن أكثم / فقلت سليه ربَّ يحيى بن أكثما",
+ "plaintext_source": "Ashaar corpus (aldiwan.net via arbml/Ashaar_dataset), poem of two verses by Abd al-Samad ibn al-Muadhdhal (Abbasid, Basra, d. c. 240/854–5), also https://poetry.dctabudhabi.ae/diwan/poem/53826",
+ "answered": "yes (by the project, from an external source: the manuscript has no plaintext)",
+ "corrections": [],
+ "plaintext_words": [
+  "تقول",
+  "سل",
+  "المعروف",
+  "يحيي",
+  "ابن",
+  "اكثم",
+  "فقلت",
+  "سليه",
+  "رب"
+ ],
+ "alignment": [
+  [
+   "12v.11",
+   1,
+   "S1",
+   "ت",
+   1
+  ],
+  [
+   "12v.11",
+   2,
+   "S2",
+   "ق",
+   1
+  ],
+  [
+   "12v.11",
+   3,
+   "S3",
+   "و",
+   1
+  ],
+  [
+   "12v.11",
+   4,
+   "S4",
+   "ل",
+   1
+  ],
+  [
+   "12v.11",
+   5,
+   "S5",
+   "س",
+   2
+  ],
+  [
+   "12v.11",
+   6,
+   "S4",
+   "ل",
+   2
+  ],
+  [
+   "12v.11",
+   7,
+   "S6",
+   "ا",
+   3
+  ],
+  [
+   "12v.11",
+   8,
+   "S4",
+   "ل",
+   3
+  ],
+  [
+   "12v.12",
+   1,
+   "S7",
+   "م",
+   3
+  ],
+  [
+   "12v.12",
+   2,
+   "S8",
+   "ع",
+   3
+  ],
+  [
+   "12v.12",
+   3,
+   "S9",
+   "ر",
+   3
+  ],
+  [
+   "12v.12",
+   4,
+   "S3",
+   "و",
+   3
+  ],
+  [
+   "12v.12",
+   5,
+   "S10",
+   "ف",
+   3
+  ],
+  [
+   "12v.12",
+   6,
+   "S11",
+   "ي",
+   4
+  ],
+  [
+   "12v.12",
+   7,
+   "S12",
+   "ح",
+   4
+  ],
+  [
+   "12v.12",
+   8,
+   "S13",
+   "ي",
+   4
+  ],
+  [
+   "12v.12",
+   9,
+   "S13",
+   "ي",
+   4
+  ],
+  [
+   "12v.12",
+   10,
+   "S6",
+   "ا",
+   5
+  ],
+  [
+   "12v.12",
+   11,
+   "S14",
+   "ب",
+   5
+  ],
+  [
+   "12v.12",
+   12,
+   "S15",
+   "ن",
+   5
+  ],
+  [
+   "12v.12",
+   13,
+   "S6",
+   "ا",
+   6
+  ],
+  [
+   "12v.12",
+   14,
+   "S16",
+   "ك",
+   6
+  ],
+  [
+   "12v.12",
+   15,
+   "S1",
+   "ث",
+   6
+  ],
+  [
+   "12v.13",
+   1,
+   "S7",
+   "م",
+   6
+  ],
+  [
+   "12v.13",
+   2,
+   "S10",
+   "ف",
+   7
+  ],
+  [
+   "12v.13",
+   3,
+   "S2",
+   "ق",
+   7
+  ],
+  [
+   "12v.13",
+   4,
+   "S4",
+   "ل",
+   7
+  ],
+  [
+   "12v.13",
+   5,
+   "S1",
+   "ت",
+   7
+  ],
+  [
+   "12v.13",
+   6,
+   "S5",
+   "س",
+   8
+  ],
+  [
+   "12v.13",
+   7,
+   "S4",
+   "ل",
+   8
+  ],
+  [
+   "12v.13",
+   8,
+   "S13",
+   "ي",
+   8
+  ],
+  [
+   "12v.13",
+   9,
+   "S17",
+   "ه",
+   8
+  ],
+  [
+   "12v.13",
+   10,
+   "S9",
+   "ر",
+   9
+  ],
+  [
+   "12v.13",
+   11,
+   "S14",
+   "ب",
+   9
+  ]
+ ],
+ "key": {
+  "S1": {
+   "ت": 2,
+   "ث": 1
+  },
+  "S2": {
+   "ق": 2
+  },
+  "S3": {
+   "و": 2
+  },
+  "S4": {
+   "ل": 5
+  },
+  "S5": {
+   "س": 2
+  },
+  "S6": {
+   "ا": 3
+  },
+  "S7": {
+   "م": 2
+  },
+  "S8": {
+   "ع": 1
+  },
+  "S9": {
+   "ر": 2
+  },
+  "S10": {
+   "ف": 2
+  },
+  "S11": {
+   "ي": 1
+  },
+  "S12": {
+   "ح": 1
+  },
+  "S13": {
+   "ي": 3
+  },
+  "S14": {
+   "ب": 2
+  },
+  "S15": {
+   "ن": 1
+  },
+  "S16": {
+   "ك": 1
+  },
+  "S17": {
+   "ه": 1
+  }
+ },
+ "measures": {
+  "signs_total": 34,
+  "letters_total": 34,
+  "aligned_pairs": 34,
+  "surplus_signs": 0,
+  "dropped_letters": 0,
+  "shapes": 17,
+  "singleton_shapes": 6,
+  "singletons": [
+   "S8",
+   "S11",
+   "S12",
+   "S15",
+   "S16",
+   "S17"
+  ],
+  "repeated_occurrences": 28,
+  "consistency_letter": 0.964,
+  "consistency_skeleton": 1.0,
+  "shapes_with_two_or_more_letters": {
+   "S1": {
+    "ت": 2,
+    "ث": 1
+   }
+  },
+  "letters_with_two_or_more_shapes": {
+   "ي": [
+    "S11",
+    "S13"
+   ]
+  },
+  "dividers": 9,
+  "groups": 9,
+  "words": 9
+ }
+}

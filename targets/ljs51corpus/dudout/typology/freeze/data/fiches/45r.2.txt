@@ -1,0 +1,21 @@
+# UNITÉ 45r.2
+
+## Record chains_all.json : 45r.2
+- style: "box-and-stem signs: lollipop, lollipop-hook, gate (box with two bars), open box with hook, Pi, arrow on a stem, H, K-box, I-beam, Lambda, 'w' comb (alif), hooked sin shapes, double cross; dividers a dotted stem"
+- red_gloss: false
+- technique_note: "heading 45r l.1: وهذا البيت ايضا حله عجب وكتبت له بسط الله ظلاله ('this verse too: its solution is a marvel; and I wrote to him ...'); after the cipher l.7: فحله والبيتان من ابيات لابي حامد الغزالي رحمه الله ('he solved it; the two verses are from verses of Abu Hamid al-Ghazali')"
+- notes: "Left margin: later pencil/ink numerals (about 494 and a column of figures), not text. Page-pass draft corrected (ورقا هتوف, فبكاي)."
+- fit_check: "fits exactly: 60 signs by eye = 60 letters (ورقا written without hamza); 15 groups = 15 words, every group equal to its word length (2,4,4,6,3,3,4,2,3 / 5,4,5,6,4,5); ارقها/ارقني and the two ربما agree sign for sign except one homophone for ra. Segmenter misses a stroke sign at the right edge of l.3 (outside its box)."
+- answered: "yes"
+- plaintext.text: "رب ورقا هتوف بالضحى ذات شجو صدحت في فنن / فبكاي ربما ارقها وبكاها ربما ارقني"
+
+## Ligne keys_eye/REPORT.md
+| 45r.2 | 60 | 60 | 60 | 21 | 8 | 100.0% / 100.0% (52 occ.) | n/a | consistent; ي two shapes (cup, hooked P in ارقني); all six ر one shape (no ر homophone); ورقا without hamza |
+
+## keys_eye/45r.2.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 60
+- letters: 60
+- measures: {"signs_total": 60, "letters_total": 60, "words": 15, "groups": 15, "aligned_pairs": 60, "surplus_signs": 0, "dropped_letters": 0, "shapes": 21, "singleton_shapes": 8, "singletons": ["S10", "S13", "S14", "S15", "S16", "S17", "S21", "S9"], "repeated_occurrences": 52, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ي": ["S12", "S21"]}}
+- verdict: "consistent: 60 signs = 60 letters, 15 groups = 15 words; one letter per shape; ي has two shapes (cup x3, hooked P in ارقني); ربما, ارقها/ارقني agree sign for sign; record transcription confirmed (ورقا without hamza)"
+- notes: ["Rows 2-6 of image 0084_0094: 12 + 12 + 11 + 12 + 13 = 60, as the record; the plain stroke at the right edge of l.3 is the ل of بالضحى.", "The record's 'one homophone for ra' is not borne out: all six ر are the lollipop; the two ربما differ in nothing, and ارقني differs from ارقها only in its own letters. The second shape is for ي (the last sign of ارقني, z6L.png).", "The ش of شجو (rounded arch with a crossbar) is close to the ق gate (cmp_gate.png); kept as a separate shape. If one, it would write ق x3 and ش x1 (skeleton break)."]

@@ -1,0 +1,17 @@
+v059g	align 0.798 M=89 wmax 0.325 wmoy 0.273
+v102g	align 0.942 M=86 wmax 0.374 wmoy 0.281
+v189g	align 0.743 M=105 wmax 0.361 wmoy 0.278
+Traceback (most recent call last):
+  File "/private/tmp/claude-502/-Users-bdudout-Documents-CyberRisk-CyberRisk/48b5b555-43ba-4dab-b206-39e14df98bcc/scratchpad/sk/tools/calib2.py", line 15, in <module>
+    ws=[score_align(Pp,w)[0] for w in witnesses(key,20)]
+  File "/private/tmp/claude-502/-Users-bdudout-Documents-CyberRisk-CyberRisk/48b5b555-43ba-4dab-b206-39e14df98bcc/scratchpad/sk/tools/calib2.py", line 15, in <listcomp>
+    ws=[score_align(Pp,w)[0] for w in witnesses(key,20)]
+  File "/private/tmp/claude-502/-Users-bdudout-Documents-CyberRisk-CyberRisk/48b5b555-43ba-4dab-b206-39e14df98bcc/scratchpad/sk/tools/metric.py", line 33, in score_align
+    sc,asg=align(codes,s,key)
+  File "/private/tmp/claude-502/-Users-bdudout-Documents-CyberRisk-CyberRisk/48b5b555-43ba-4dab-b206-39e14df98bcc/scratchpad/sk/tools/align.py", line 53, in align
+    pi,pj,c=B[i][j]
+TypeError: cannot unpack non-iterable NoneType object
+v331d	align 0.873 M=142 wmax 0.304 wmoy 0.264
+v468g	align 0.567 M=67 wmax 0.477 wmoy 0.380
+v497g	align 0.858 M=120 wmax 0.413 wmoy 0.346
+v460g	align 0.833 M=42 wmax 0.400 wmoy 0.308

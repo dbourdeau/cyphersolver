@@ -1,0 +1,290 @@
+{
+  "schema_version": 1,
+  "target": "sacromonte17",
+  "title": "Sacromonte Lead Book 17, Haqiqat al-Injil (the 'Libro mudo'), Granada, found December 1597: plates in an undeciphered cryptic script",
+  "documents": [
+    {
+      "id": "lp17",
+      "shelfmark": "Abadia del Sacromonte, Granada, Libros plumbeos, Lead Book 17 (lp17); Vatican photographs iii, 1-16; editors' photographs on figshare (doi 10.6084/m9.figshare.24138933), files 'XVII 0a' to 'XVII 14b'",
+      "date": "found end of December 1597",
+      "year": 1597,
+      "country": "Spain",
+      "route": "unknown",
+      "language": "unknown",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Only the Arabic seal poem on fol. 1a is in clear (six lines, edition p. 348); it is a cover text, not a parallel of the cryptic plates."
+      },
+      "length": {
+        "tokens": 4123,
+        "unit": "symbols",
+        "measured": false
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Editors' photographs (figshare 24138933), about 3,200 x 3,100 px per plate; only shape groups for fol. 2a and the first line of fol. 3b were assigned (test_title.py, opening_cribs.py); full first-pass shape transcription of all 11 sides by sub-agents, 9 Dec 2026 (transcription_3b.txt ... transcription_8b.txt; 4,123 signs counted by stats.py, gaps, holes and illegible marks excluded)",
+        "image_quality": "good",
+        "notes": "Script sides: fols. 3b, 4a, 4b, 5a, 5b, 6a, 6b, 7a, 7b, 8a and the top of 8b (about 90 lines); fol. 2a has a 12-13 sign inscription in a star; fol. 8b ends with three stars holding one sign each with dots. Signs join along the ruled line, so sign boundaries are not certain; no full transcription was made."
+      },
+      "read": "not read"
+    }
+  ],
+  "system": {
+    "types": [
+      "undetermined"
+    ],
+    "summary": "Angular signs on ruled lines with dot clusters above and below, in the Lead Books' 'Solomonic' setting; whether it encodes Arabic or is pseudo-writing is not established.",
+    "symbol_kind": "symbols",
+    "distinct_symbols": "unknown",
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": "unknown"
+    },
+    "nomenclator": {
+      "present": "unknown"
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "unknown",
+    "word_division": "unknown",
+    "doubled_letters": "unknown",
+    "sibling_key": "none",
+    "notes": "Dots above and below many signs, including three-dot groups above the line, placed as Arabic letter-pointing would be. Same script, per the editors, in lp16 fol. 6a (a crown inscription of 'twenty-two letters') and lp18 fol. 14b (six lines on a Seal of Solomon). The seal poem calls the text 'maqlubat al-'alama' (an inverted sign). In all three places the Lead Books say the meaning is withheld until the End of Time."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "Undeciphered according to van Koningsveld and Wiegers 2024 (pp. 113-115, 348), who incline to pseudo-cryptography; web searches of 16 Nov and 9 Dec 2026 (English, Spanish) found no decipherment.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Project-level: set the goal with /goal ('solve https://cyphersolver.com/solve/2941.html'); no target-specific intervention recorded.",
+    "tools": [
+      "PIL crops, flips and contact sheets",
+      "test_title.py",
+      "opening_cribs.py"
+    ],
+    "models": [
+      "claude-opus-5-5"
+    ],
+    "sessions": "unknown",
+    "first_date": "2026-11-16",
+    "last_date": "2026-12-09"
+  },
+  "solution": [
+    {
+      "date": "2026-11-16",
+      "kind": "literature search",
+      "what": "Arabic sweep 2: edition of 2024 read (ch. 6, edition entry p. 348); DECODE, Tomokiyo, Lasry, Cryptiana searched; no decipherment.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-11-22",
+      "kind": "access",
+      "what": "Located the editors' photographic deposit on figshare (30 images of Book XVII).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-11-22",
+      "kind": "crib",
+      "technique": [
+        "crib testing",
+        "repeat/pattern analysis"
+      ],
+      "what": "Title 'Haqiqat al-Injil' tested against the 13 visible groups of fol. 2a, both directions, with one dropped or two merged groups (test_title.py).",
+      "result": "failed"
+    },
+    {
+      "date": "2026-11-22",
+      "kind": "crib",
+      "technique": [
+        "crib testing",
+        "repeat/pattern analysis"
+      ],
+      "what": "Basmala and title tested on the first line of fol. 3b over 32 segmentations, both directions (opening_cribs.py); title fits were no better than 8,420 of 13,860 control patterns.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "access",
+      "what": "Downloaded all 30 XVII photographs plus XVI 6a, XVI 2a, XVIII 14a and 14b; contact sheet shows script on fols. 3b-8b (11 sides).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "literature search",
+      "what": "Repeat web search in Spanish and English for any decipherment of the Libro mudo since 16 Nov 2026.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "hypothesis",
+      "technique": [
+        "key-structure hypothesis",
+        "manual reconstruction"
+      ],
+      "what": "'maqlubat al-'alama' read literally: fol. 3b viewed flipped top to bottom, rotated 180 degrees and mirrored, compared with the ordinary Solomonic script of lp1 fol. 1a (edition fig. 11).",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "hypothesis",
+      "technique": [
+        "contextual inference"
+      ],
+      "what": "lp18 fol. 14b, the 'six lines' written on a Seal of Solomon in the same script, compared with the six-line Arabic poem on the lp17 fol. 1a seal as a possible bilingual: about 85 signs against about 190 letters, so not a letter-for-letter copy.",
+      "result": "ruled out"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "crib",
+      "technique": [
+        "crib testing",
+        "contextual inference"
+      ],
+      "what": "Closing stars of fol. 8b checked as the cipher form of the closing letters of lp18 (k k h ' h): each star holds a single sign with dots, too little to test.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "transcription",
+      "what": "Line crops of fol. 3b cut at 1.5x; sign-by-sign transcription started and stopped because signs join along the ruled line and boundaries could not be fixed consistently.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "transcription",
+      "what": "Background-flattened groove images of the 11 script sides, ruled lines found by a lattice fit (strips.py): 99 text-line strips (3b 10, 4a 9, 4b 10, 5a 9, 5b 9, 6a 10, 6b 9, 7a 9, 7b 10, 8a 10, 8b 4 text lines).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "statistics",
+      "what": "Line ends on 3b and 4a: lines start flush at the left and end ragged at the right, so the script runs left to right; mirrored, the text is right-justified like Arabic, which fits maqlub as mirror writing. The mirrored signs still do not match linear Kufic letter forms.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "hypothesis",
+      "technique": [
+        "contextual inference"
+      ],
+      "what": "Compared with the pseudo-Iberic cover plates (I and II): those use separated letters, Book XVII joins its signs along the line; a different script.",
+      "result": "ruled out"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "statistics",
+      "technique": [
+        "repeat/pattern analysis"
+      ],
+      "what": "Segmentation-free repeat search: 48-column windows matched by normalised cross-correlation across all strips (repeats.py). First run: every strong match was a binding hole; holes masked and run again. Second run (holes masked): best score 0.47; by eye the only true repeat is a two-sign group (triangle with dot below + tall stroke: 8a l5, 8a l6, 5b l2). Used as a template it gives 3-25 hits depending on threshold, with no clean break between true and false matches, so no word-length crib.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "transcription",
+      "what": "Fol. 3b line 1 re-cut from the full-resolution photograph with the background flattened: about 25-30 signs per line, dots visible, but sign boundaries along the ruled line still ambiguous (tall strokes, triangles and boxes share strokes). Estimated 2,500-3,000 signs over 99 lines; a full hand transcription was not attempted in this session.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "hypothesis",
+      "technique": [
+        "key-structure hypothesis",
+        "manual reconstruction"
+      ],
+      "what": "All 99 text lines cut at full resolution (fullres.py, 395 pieces). Fol. 3b line 2 mirrored, beside lp1 fol. 1a: pairs of tall strokes and tall-tall-triangle groups could be alif-lam and Allah in angularised Solomonic letters. Not yet tested letter by letter.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "crib",
+      "technique": [
+        "crib testing",
+        "manual reconstruction"
+      ],
+      "what": "Mirror-Solomonic test on fol. 3b line 1 (the opening line), mirrored and read right to left at full resolution against the basmala: two dots, a tall stroke with top bar and foot, a triangle with a dot below, a tooth, a tall stroke with a descender. Only the triangle-with-dot could stand for b; the three teeth of s and the loop of m do not follow, so the opening is not a mirrored basmala in Solomonic letters.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "transcription",
+      "what": "Sign scheme SIGNS.md drafted; fol. 3b transcribed sign by sign from the full-resolution cuts by a sub-agent (transcription_3b.txt): 10 lines, 419 tokens, 46 types with dots, 20 without; 66 tokens marked unsure; four recurring shapes not in the scheme (inverted triangle, tall stroke with left or right flag, hanging open triangle). First pass, not checked by a second reader.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "statistics",
+      "technique": [
+        "repeat/pattern analysis",
+        "statistical test"
+      ],
+      "what": "Repeated n-grams on fol. 3b without dots (types 20): rep3 147, rep4 26, against a shuffle of the same signs 115 and 14, undotted Arabic letter shapes (al-Umari, 419-letter windows, 15 types) 218 and 101, and the same Arabic with 15% / 30% random sign errors 158/47 and 118/22. The text has more sequential structure than chance and sits where Arabic would sit under a 25-30% transcription error rate; the test cannot tell a language from a structured pseudo-script.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "transcription",
+      "what": "Fols. 4a, 4b, 5a, 5b, 6a, 6b, 7a, 7b transcribed side by side by sub-agents (two at a time) with SIGNS.md, extended with codes W, FL, FR, VL, P, CR, HH and 14 splitting conventions (transcription_<side>.txt). With 3b: 3,607 signs, 33 types without dots. First passes, not checked by a second reader; density varies by agent (about 17-28 signs per 1000 px).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "statistics",
+      "technique": [
+        "repeat/pattern analysis",
+        "statistical test"
+      ],
+      "what": "Repeats over 3,607 signs (stats.py): rep4 1289 / rep5 453 against shuffle 765 / 94 and undotted Arabic 1950 / 983 (15% error: 1267 / 393; 30%: 867 / 157); 65 distinct repeated 6-sign groups (shuffle 3), 5 of 8 signs, none of 10. Real sequential structure, at the level of Arabic with 15-30% transcription error.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring",
+        "statistical test"
+      ],
+      "what": "Homophonic annealing of the 33 sign types onto 15 undotted Arabic letter classes (solve.py: conditional 5-gram model from three Mamluk corpora, unigram KL penalty; recovers 56-72% of letters on disguised clean Arabic). Text: -2.366 per sign left to right, -2.316 right to left; shuffles -2.44; disguised Arabic -2.29 (0% error) to -2.40 (30%) (calib.py). Controls: disguised Spanish -2.22 and Latin -2.27 score as well or better under the Arabic model (langctl.py), and order-1 / order-2 Markov chains built from the transcription score -2.321 / -2.328 (markovctl.py). The score measures only local sign-to-sign habits; no evidence for Arabic or any language, and the key found means nothing.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring",
+        "statistical test"
+      ],
+      "what": "Fols. 8a (9 lines) and 8b (4 lines) added (transcription_8a.txt, transcription_8b.txt): all 11 sides, 4,123 signs. Rerun: rep4 1602 / rep5 617 against shuffle 936 / 117; solve -2.375 left to right, -2.344 right to left, against -2.322 / -2.348 for order-1 / order-2 Markov chains built from the transcription. The full text scores no better than structured nonsense.",
+      "result": "failed"
+    }
+  ],
+  "outcome": {
+    "method": "not solved",
+    "method_basis": "No crib fits (title, basmala, lp18 seal lines, closing stars); flipping, rotating and mirroring do not yield Solomonic Arabic; no consistent sign list or full transcription could be made from the photographs.",
+    "contribution": [
+      "none"
+    ],
+    "class": "not read",
+    "key": "none",
+    "fraction_read": 0,
+    "verification": [
+      "none"
+    ],
+    "notes": "Next step: a full sign transcription of the 11 script sides with a fixed sign list, then a test of language-like structure (sign count, repeats, entropy) against Arabic in Solomonic letter forms."
+  }
+}

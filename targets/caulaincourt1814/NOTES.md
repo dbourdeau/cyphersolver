@@ -1,6 +1,6 @@
 # Caulaincourt to Napoleon, Congress of Châtillon, 1814: the undeciphered letter of 25 February (AN AF/IV/1676 no. 131) and its keyed siblings
 
-Status: in progress (partial key rebuilt from two contemporary decipherments in the same key; no. 131 not yet read; more siblings need the archive). Verified and corrected at integration on 12 Nov 2026: see "Integration check" below, which replaces several figures first given in this file.
+Status: attempted, open; key extended 13 Dec 2026 (contributed, `key_v2/`: 164 of 229 codes active, 73.9% of the firm groups of no. 131), no. 131 still decoded, not read. Before: relabelled 7 Dec 2026 from "in progress": not being worked (partial key rebuilt from two contemporary decipherments in the same key; no. 131 not yet read; more siblings need the archive). Verified and corrected at integration on 12 Nov 2026: see "Integration check" below, which replaces several figures first given in this file.
 
 Catalogue no. 534, archive request ar-240. Contributed by Jean-Loko (archive visit of 7 Nov 2026, photographs),
 with Claude Code (Claude Opus 5.5 and Sonnet 5.5) for the transcriptions and the key alignment.
@@ -205,9 +205,50 @@ of `research/archives_nationales/`). Not known from the list: the correspondents
 Napoleon's and Bassano's letters to Caulaincourt, which may be in another table), the folios, and whether the pairs are
 separate leaves or interlinear. The numbers go into the Escalation list as items to photograph, nothing more.
 
+## Key v2 (13 Dec 2026, contributed)
+
+William L. L. Williams V, with Google Gemini, rebuilt the alignment of no. 170 with no. 171 by global dynamic
+programming instead of `aligner_multi.py`, whose sequential alignment drifts (example: f970r L01 against n171 f974v L03
+"Il regrète qu'un Contreprojet dans lequel on aurait fait": 81 re, 775 grè, 835 te, 679 qu'un, 189 contre, 494 pro,
+403 jet, 911 dans, 302 le, 499 quel, 415 on, 1077 aurait, 56 fait, thirteen groups for thirteen units, where the old
+table had 775 = un). Reviewed and corrected with Claude. Files in `key_v2/`:
+
+- `key_frozen_v2.tsv`: every firm code of no. 131 with value, tier, frequency, sibling count and evidence.
+  Tiers: T1 (two or more sibling attestations, most agreeing) 82 codes; T2-single (one attestation in no. 130 or
+  no. 170) 77; T3 (settled by an ?[a|b] reading of no. 170 against no. 171) 5; CONTESTED (more sibling attestations
+  disagree than agree; value kept as a proposal, not applied) 14; DISPUTED 1 (28); AMBIG 3; OPEN 47 (codes met only
+  in no. 131). No value is taken from no. 131 alone.
+- `verify_frozen_key.py`: checks the tiers against the committed transcriptions and alignment, then writes
+  `n131_frozen_decode.txt`. Active (T1, T2-single, T3): 164 of 229 codes, 325 of 440 firm groups (73.9%).
+- `n131_overlay_hypotheses_QUARANTINED.md`: 14 values read from no. 131's context only (988 Cha, 555 nt, 483 lon,
+  1083 ma ...). Not in the key; predictions to test on the next sibling.
+
+Points to know:
+- 1064 = heures (f971v L12 "10 1064 45 881" = n171 "10 Heures du matin"); f969v L08 then opens "711 1064" =
+  mal-heurs, so the 1:1 word reading of f969v L07 that gave 28 = les does not hold. 28 is DISPUTED.
+- 775 = gre (T3) assumes that its three places on "j'ai" in no. 170 (f971r L14, f972r L04, f972r L09) are 735 misread
+  (3/7 on the screen photographs). To be checked on the photographs.
+- 706 = gny from f971v L12 "894 706 84" = n171 "Lusigny en", which gives mo-n-ti-gny (Montigny) in no. 131 f892 L01.
+- A recurring la·n·775 (16/89/160/1161 + 200/943 + 775) reads La-n-gre(s) seven times; Langres is in the clear
+  opening.
+- The decode builds no sentence: no. 131 stays decoded, not read. Every group comes from the contributor's phone
+  photographs of a microfilm screen and is unchecked against an image.
+- Frozen before any test on a new sibling: `verification/MANIFEST_v1.sha256`, hash posted on issue #1023 (https://github.com/dbourdeau/cyphersolver/issues/1023#issuecomment-7683204825).
+
+## FranceArchives inventory of plaquette 4/III, read 13 Dec 2026
+
+The page (https://francearchives.gouv.fr/facomponent/e569b2a3fc98fb7877fd81b7baa734e5dffb3e3b) opens in a browser
+with JavaScript. It confirms Brice Dudout's list (issue #612) and adds: no. **132**, 25 Feb 1814, f. 893-894, *Suite
+de la lettre précédente : renseignements sur la marche des ennemis*, the continuation of no. 131 (cipher or clear not
+stated); no. 135, 26 Feb, f. 897-898, troops concentrated between Chaumont and Langres; no. 130 runs to f. 889; nos.
+119 and 121 (f. 863-864, 869) on troop movements from Troyes towards Chaumont and Langres. Pairs marked original
+chiffré and déchiffrement: 103-105 (20 Feb; folios printed 836-834), 114-115, 125-126 (original and déchiffrement),
+128-129, 136-137, 140-141, 145-146, 149-150, 151-152, 153-154, 155-156; no. 144 a lettre chiffrée with no
+decipherment named. No images are offered online.
+
 ## Remaining gaps
 
-- No. 131, the whole cipher (465 groups) - blocker: needs-physical-access; the key is too thin (28.4% of groups take a firm value); more decipherments in the same key are in the same carton (see Escalation)
+- No. 131, the whole cipher (465 groups) - blocker: needs-physical-access; key v2 gives 73.9% of the firm groups an active value but builds no sentence; 47 codes occur only in no. 131; more decipherments in the same key are in the same carton (see Escalation; no. 132 and 128-129 first)
 - The photographs: every transcription here (nos. 130, 131, 170, 171) is unverified - blocker: needs-physical-access; no image exists outside the contributor's phone (48 photographs of the microfilm reader screen, not committed; the AN record has no public images). To do: ask the contributor for the photographs, or for reader exports at the next visit, so that at least a sample of groups can be checked (not yet asked)
 - The no. 131 consensus does not rebuild from the committed files - blocker: needs-physical-access; the cipher-only extracts it was made from are with the contributor, not in the pull request; the 465 groups were confirmed by an independent count
 - No. 172 (6 Mar 1814) - blocker: needs-physical-access; not photographed, starts at f. 977; Fain no. 29 is a candidate for its plaintext

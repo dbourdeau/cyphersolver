@@ -9,7 +9,10 @@ spelling as the figures give it, except *hebt*, where the pairs give *hebf* and 
 has *deezen* where the sign gives *de*, and *is de zaak* before *genoomen*, which has no sign in the cipher and is left
 out.
 
+[x] (added 1 Dec 2026) = letters the reading gives where the key gives other letters or none: *heb[t]*, where
+the pairs give *hebf* (python docs/_replay.py r2242 lists each difference against the key).
+
 ## Reading
 
-Als de brief geleesen hebt, dan genoomen en gebraaden. Zoo het niet verandert, moeten wy niet in de Zee. Als de
+Als de brief geleesen heb[t], dan genoomen en gebraaden. Zoo het niet verandert, moeten wy niet in de Zee. Als de
 Erfprins iets begeert, zoo zulks maar weet: ben tot zijn dienst, dood of zoo te leeven, is het zelfde.

@@ -1,0 +1,21 @@
+# UNITÉ 42r.2
+
+## Record chains_all.json : 42r.2
+- style: "cross (+, alif, the commonest), figure-8 (ha), U (ta), arrow-loop (nun), small ring (ya), comb (ba), 4 (waw/hamza-waw), 3-ayn (lam), '<' (fa), long sin stroke (qaf), double-box, T-bar (ra), m-hook, ring with dot, Sigma; dividers are three-dot clusters without a stem"
+- red_gloss: false
+- technique_note: "intro 42r l.1: وكتب الشيخ شهاب الدين للمخدوم المشار اليه ايضا; no 'fa-hallahu' sentence: the plaintext follows the cipher directly"
+- notes: "A known three-verse piece (أتتني تؤنبني بالبكا ... أمرت الدموع بتأديبها in the usual form); here the last hemistich reads امرت السهاد بتعذيبها, confirmed by the cipher's group lengths (6, 8). The page-pass draft (low confidence) is replaced word by word. Dividers here are bare three-dot clusters. Worm hole at the right edge by l.3."
+- fit_check: "fits exactly: 104 signs by eye = 104 letters; 21 three-dot dividers/word ends = 21 words, every group equal to its word length (5,6,6,5,3,9 / 5,3,5,4,5,4,5,3 / 4,2,7,5,4,6,8). Substitution consistent across words (alif +, ta U doubled in اتتني, ha 8, ya ring); a few letters have two signs (kaf, dal/kaf share a sign)."
+- answered: "yes"
+- plaintext.text: "اتتني تؤنبني بالبكا فاهلا بها وبتانيبها / وقالت وفي قولها حكمة اتبكي بعين تراني بها / فقلت لو استحسنت غيركم امرت السهاد بتعذيبها"
+
+## Ligne keys_eye/REPORT.md
+| 42r.2 | 104 | 104 | 104 | 21 | 6 | 98.0% / 99.0% (98 occ.) | n/a | consistent; one break (the ρ sign writes س and the ك of اتبكي); ك three shapes, ح two |
+
+## keys_eye/42r.2.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 104
+- letters: 104
+- measures: {"signs_total": 104, "letters_total": 104, "words": 21, "groups": 21, "aligned_pairs": 104, "surplus_signs": 0, "dropped_letters": 0, "shapes": 21, "singleton_shapes": 6, "singletons": ["S12", "S18", "S19", "S20", "S21", "S8"], "repeated_occurrences": 98, "consistency_letter": 0.98, "consistency_skeleton": 0.99, "letters_with_two_or_more_shapes": {"ك": ["S8", "S13"], "ح": ["S12", "S18"]}}
+- verdict: "consistent: 104 signs = 104 letters, 21 groups = 21 words; 98.0% / 99.0% over 98 repeated occurrences. The one letter-level break: the ρ sign (س in استحسنت x2, السهاد) writes the ك of اتبكي; the ؤ of تؤنبني takes the و sign (skeleton-level). ك has three shapes (dotted stroke in بالبكا, J-hook in حكمة and غيركم, ρ in اتبكي) and ح two (rounded m, double box); د and ك do not share a sign here (د is a separate ل-shape)."
+- notes: ["Counts by eye 13, 11, 10, 13, 13, 12, 14, 13, 5 = 104, as the record; dividers are bare three-dot clusters.", "Text as enciphered = the record's (اتتني تؤنبني بالبكا ... امرت السهاد بتعذيبها), letter for letter; hamza of تؤنبني written with the و sign.", "The record's remark 'dal/kaf share a sign' is not borne out by eye: the د of السهاد is an upright ل-curve, the ك of حكمة/غيركم a J-hook drawn the other way."]

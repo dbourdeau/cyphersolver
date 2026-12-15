@@ -1,0 +1,168 @@
+{
+ "system": "homophonic substitution with nulls and points; page-local sign labels mapped to shapes",
+ "frozen_key": {
+  "source": "Prabal Gupta's R5523 key (targets/sforza1598/outside_prabal-rje_2026-11-19/key/R5523_p1_key.tsv, pull request 825), carried to shapes by test/map_labels.py; frozen 9 Dec 2026",
+  "values": {
+   "dvt": "e",
+   "o": "a",
+   "e": "o",
+   "rc": "n",
+   "z4": "e",
+   "m": "r",
+   "oo": "i",
+   "s": "c",
+   "B": "s",
+   "p^": "t",
+   "3": "d",
+   "9": "u",
+   "bx": "l",
+   "bt": "s",
+   "8x": "o",
+   "q+": "l",
+   "6": "d",
+   "3d": "p",
+   "2": "l",
+   "q": "o",
+   "pib": "n",
+   "T": "a",
+   "w": "i",
+   "dvb": "a",
+   "dot": "e",
+   "h": "t",
+   "pi": "c",
+   "ii": "h",
+   "+": "r",
+   "8/": "m",
+   "u": "a",
+   "p+": "l",
+   "f": "s",
+   "pt": "i",
+   "eq": "p",
+   "g": "r",
+   "dd": "f",
+   "1": "?",
+   "C": "f",
+   "q^": "o",
+   "ast": "e",
+   "eq2d": "e",
+   "x": "i",
+   "r": "r",
+   "dia": "i"
+  }
+ },
+ "post_freeze": {
+  "8": {
+   "value": "e",
+   "grade": "sure",
+   "note": "inferred 9 Dec 2026 from R5535/R5537; absent from R5523"
+  },
+  "1": {
+   "value": "g",
+   "grade": "sure",
+   "note": "Prabal Gupta's key leaves it unvalued"
+  },
+  "f": {
+   "value": "q",
+   "grade": "sure",
+   "note": "Prabal Gupta's frozen read of R5523 (his key table: s)"
+  },
+  "r": {
+   "value": "g",
+   "grade": "sure",
+   "note": "ours, after the test (his key table: r; his frozen read shows this label mostly as a null, never g)"
+  },
+  "dia": {
+   "value": "q",
+   "grade": "sure",
+   "note": "his frozen read"
+  },
+  "dot": {
+   "value": "",
+   "grade": "sure",
+   "note": "a point (abbreviation or separator); his frozen read mostly null"
+  },
+  "+": {
+   "value": "",
+   "grade": "sure",
+   "note": "a null or mark (opening cross, before year and 'presente'); b twice, probable"
+  },
+  "x": {
+   "value": "o",
+   "grade": "sure",
+   "note": "frozen i; o in 20 of 21"
+  },
+  "p+": {
+   "value": "m",
+   "grade": "sure",
+   "note": "frozen l (0.60); m in 31 of 38"
+  },
+  "2": {
+   "value": "b",
+   "grade": "probable",
+   "note": "alone; frozen l; with following o or w it is u/v; regraded probable on a cold check (b beats s by a hair in the 4-gram model; word evidence: dubito, Iacobo, subito)"
+  },
+  "k": {
+   "value": "g",
+   "grade": "sure",
+   "note": "not in R5523"
+  },
+  "k^": {
+   "value": "g",
+   "grade": "probable",
+   "note": "one token"
+  },
+  "gl": {
+   "value": "r",
+   "grade": "guess",
+   "note": "5 tokens; regraded guess on a cold check (the 4-gram model ranks r fourth over its 5 tokens)"
+  },
+  "gam": {
+   "value": "t",
+   "grade": "probable",
+   "note": "1 token"
+  },
+  "gam^": {
+   "value": "t",
+   "grade": "probable",
+   "note": "1 token"
+  },
+  "B^": {
+   "value": "s",
+   "grade": "probable",
+   "note": "3 tokens"
+  },
+  "a": {
+   "value": "a",
+   "grade": "probable",
+   "note": "5 tokens"
+  },
+  "p": {
+   "value": "t",
+   "grade": "guess",
+   "note": "also o; regraded guess on a cold check (t ranks fifth; o needed 3 times)"
+  },
+  "H": {
+   "value": "",
+   "grade": "probable",
+   "note": "null at word end"
+  },
+  "phi": {
+   "value": "",
+   "grade": "probable",
+   "note": "null"
+  }
+ },
+ "pairs": {
+  "2 o": "u/v",
+  "2 w": "u/v"
+ },
+ "second_values": {
+  "s": "h",
+  "u": "h",
+  "bt": "l",
+  "q": "b",
+  "+": "b",
+  "p": "o",
+  "dd": "p"
+ }
+}

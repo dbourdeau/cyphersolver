@@ -1,0 +1,22 @@
+# UNITÉ 63v.trees
+
+## Record chains_all.json : 63v.trees
+- style: "tree script (qalam mushajjar): each sign a stem with pairs of branches, differing in height and number of branch pairs, a few Y- or V-forked; the trees stand on arcs (2-4 per row) that group them, not by words; one small red Arabic letter over each tree"
+- red_gloss: true
+- technique_note: "63v l.7: فحللته وقد كتبته بالقلم المشجر ليقراه من يعرفه فلا يبلو افشا[?] و ('I solved it, and I have written it in the tree script so that whoever knows it may read it ...')"
+- notes: "Worm holes in rows 2-3 (left half) and a hole on row 1 near the middle; red letters faint in places (row 1 third, row 5 second and third). Whether the tree shapes encode the letters consistently (branch-pair count, fork) is not checked here; the red letters give the alignment tree by tree for anyone who checks it."
+- fit_check: "fits: 79 trees = 79 red letters = 79 letters. Row by row the red letters spell the couplet in order: row 1 = ابري كبير والصغير (15), row 2 = يقول لي اطعن حشاي به وكن (19), rows 3-4 = صنديدا ناديت هذا الاحور فقال لي عندي (16 + 14 = 30), row 5 = بحور وثلثه تقليدا (15). The red letters are therefore a letter-by-letter gloss of the plaintext over the trees; the tree shapes themselves were not classified here."
+- answered: "yes"
+- plaintext.text: "ايري كبير والصغير يقول لي اطعن حشاي به وكن صنديدا / ناديت هذا لا يجوز فقال لي عندي يجوز فنكته [?] تقليدا"
+
+## Ligne keys_eye/REPORT.md
+| 63v.trees | 79 | 79 | 79 | (branch counts) | - | 78/79 trees fit the count rule | 78/79 (3.15 under a tear) | consistent: right branches = abjad word, left branches = place in the word |
+
+## keys_eye/63v.trees.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- rule: {"statement": "Each tree writes one letter by the abjad words: the branches on the viewer's right count the word (1 ابجد, 2 هوز, 3 حطي, 4 كلمن, 5 صعف-, 6 قرشت, 7 ثخذ, 8 -غ), the branches on the viewer's left count the letter's place in that word. ا = 1 left + 1 right (a Y-fork); ب = 2/1, ي = 3/3, ر = 2/6, غ = 3/8.", "order_variant": "Eastern order (قرشت, ثخذ, ضظغ: ش = 3/6, غ = 3/8), except ص = 1/5 (twice), where Eastern سعفص gives 4/5. The Maghribi word صعفض puts ص first, but Maghribi قرست / ظغش would make ش = 3/8 and غ = 2/8, which the trees contradict. So the key uses a mixed order, or the encipherer put ص first in word 5.", "agreement": "78/79 with the tree text (red letters). The one exception is 3.15 (paper torn across its crown: L3 R4 at face value = م; ل = 2/4 if one of the three left strokes is the crown tip). Strict Eastern abjad: 76/79; Maghribi: 76/79.", "side_note": "'left' and 'right' are the viewer's sides of the page."}
+- signs: 79
+- letters: 79
+- measures: {"trees": 79, "red_letters": 79, "rule_agreement": 78, "count_doubts": ["1.7: worm hole over the upper left/right branches; 3/3 from the visible lower branches", "2.7: blot at the crown", "2.9: left 2 (a third short stroke doubtful)", "3.14: tear at the crown", "3.15: tear across the crown: 3 left strokes visible below/above the tear, one of which may be the crown tip (then L2 = ل); at face value L3 R4", "5.1: right branches faint", "5.15: lower stem lost in the paper damage at the row end"]}
+- verdict: "consistent: a branch-count code, not arbitrary shapes. Right branches = abjad word, left branches = place in the word; 78/79 trees fit, the one exception (3.15) is under a tear."
+- notes: ["Stem positions found by vertical projection and checked by eye; detections at x=404 (row 4) and x=525, 363 (row 5) were arc ends or a duplicate and are dropped; the last tree of row 5 (x=203) was missed by the detector and added.", "Crops of every tree: output/ljs51/crops/eye_63v.trees/tree_<row>_<nn>.png and _3x.png; 4x checks z*.png. Contact sheet: output/ljs51/keys/63v_trees_sheet.png.", "The compiler (l.7) calls this al-qalam al-mushajjar; the rule is the tree cipher on the abjad words."]

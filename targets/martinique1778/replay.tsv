@@ -1,0 +1,241 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+f88	110 667 665 754 23 270	d'{667}patience	d'[im]patience	marked
+f88	495 705	{495}re	[ministre]	marked
+f88	491 279 270 126	annonceque	annonc[ées].	marked
+f88	119 568	vu{568}	vu[ide]	marked
+f88	160	quelque	quelque[s]	marked
+f88	494 185	angloises	anglaises,	polyphony
+f88	777	un	un[e]	marked
+f88	268	garnison	garniso[n]	marked
+f88	268 481	garnison{481}	[suffisante]	marked
+f88	453	cent	cent[s]	marked
+f88	594 538 345 754 614 817	efseptctifs	ef[fe]ctifs.	marked
+f88	23 719 509	enverrai	enverra[i]	marked
+f88	509 260	rai{260}	[incessamment]	marked
+f88	705 26 185	re{26}es	ré[glé]es,	marked
+f101	208	{208}	[J'][ai]	marked
+f101	147 1	envoier	envoyer	i/y
+f101	678	{678}	[fin],	marked
+f101	631 270	deffence	d[é]fen[s]e.	marked
+f19	309 815	mois	l'honneur	marked
+f19	265 525	nove	vous	marked
+f19	525 135 651	vembre	envoyer]	marked
+f19	744	subsistance	subsistance[s]	marked
+f19	17 708 817 762 185	exis{762}es	exis[tant]es	marked
+f19	58	{58}	[ceux]	marked
+f19	373	commence	commerce	polyphony
+f19	390 815	{390}is	[mo]is	marked
+f19			de	added
+f19			novembre.	added
+f19	173	peu	peu[t]	marked
+f19	705 270 331 564	recevion	recevion[s]	marked
+f19	603 17 245	{603}ement	[promptement]	marked
+f19	597	nouvelle	nouve[aux]	marked
+f19	182 832 331 709 564 807 245	approvisionnement	approvisionnement[s],	marked
+f19	298 306 496	il{306}roit	[autrement	marked
+f19	485 662 126	{485}{662}que	cela	marked
+f19	126	que	serait]	marked
+f19	636	au	au[x]	marked
+f19	95	sa	s[a]	marked
+f19	95 20	sa{20}	[majesté],	marked
+f19	99 817 438	fussion	fussion[s]	marked
+f19	373	commence	commerce	polyphony
+f19	584	{584}	[égard]	marked
+f70	250	l'	l'honneur	marked
+f70			de	added
+f70			vous	added
+f70	287	etat	envoyer]	marked
+f70	287 163 586	etat{163}{586}	[l]'[é]t[at]	marked
+f70	366	je	[de]	marked
+f70	381	des	[la]	marked
+f70			[de]	added
+f70	822	st-vincent	S[ain]t-Vincent	marked
+f70	718 205 298	aveil	av[r]il	marked
+f70	116 443	may	mai.	i/y
+f70	147 1	envoier	envoyer	i/y
+f70	260	{260}	[incessamment]	marked
+f70	453	cent	cent[s]	marked
+f70	115	{115}	[pour]	marked
+f70	453	cent	cent[s]	marked
+f70	822	st-vincent	S[ain]t-Vincent	marked
+f70	177	{177}	#	no-value
+f70	714	{714}	#	no-value
+f70	545 103 666 195 817 458	iturnissent	[fo]urnissent	marked
+f70	110 17 408 250	d'enousl'	#	unread
+f70	102 801 443 646 817	caraybes	Caraïbes	i/y
+f70	545 1	iter	[mettre]	marked
+f70			[est]	added
+f70	184 1 85 95 770	interobjetsant	inté[r][es]sant	marked
+f114	361 34	devois	dev[a]is	marked
+f114	503 569	parir	par[t]ir	marked
+f114	485	{485}	#	no-value
+f114	250 261 358 699 564	l'{261}phion	l'[Am]phion	marked
+f114			[et]	added
+f114	160	quelque	quelque[s]	marked
+f114	356 883 398	fré{883}te	fré[ga]te[s]	marked
+f114	160	quelque	quelque[s]	marked
+f114	494	anglois	Anglais	polyphony
+f114	801 817 305 135 541 657	rassem{541}ient	rassem[bla]ient	marked
+f114	341 133	torto	Torto[la]	marked
+f114	609	{609}	#	no-value
+f114	211	tout	tou[s]	marked
+f114	208	{208}	[j'ai]	marked
+f114	353	colonie	colonie[s]	marked
+f114	284	elle	elle[s]	marked
+f114	182 669 17 185	approvisionees	approvisio[n]nées	marked
+f114			[pas]	added
+f114	208	{208}	[j'ai]	marked
+f114	147 17	envoie	envoyé	i/y
+f114	705 26 185	re{26}es	ré[gl][é]es,	marked
+f114	607 425 361 587 775	le{425}delaquel	la[qu]e[lle]	marked
+f114			[pas]	added
+f114	296 17	{296}e	[de]	marked
+f114	284	elle	elle[s]	marked
+f114	636 496	auroit	aur[a]it	marked
+f114	453	cent	cent[s]	marked
+f114	580 627 1	supleer	su[p]pléer	marked
+f114	204 251	{204}ai	[j']ai	marked
+f114	147 17	envoie	envoyé	i/y
+f114	250 17 91 449 398 245	l'expetement	l'Expé[ri]ment,	polyphony
+f114	110 296	d'{296}	d'[aucun]	marked
+f114			[et]	added
+f114	731	doit	doi[t]	marked
+f114	731	doit	[tenir]	marked
+f114			#	added
+f114	309	mo	m[o][is].	marked
+f114			[Deux	added
+f114			vaisseaux,	added
+f114			deux	added
+f114			frégates	added
+f114			et	added
+f114			une	added
+f114	309 525 44 398	movette	cor]vette	marked
+f114	636 633 110 479 443	aujourd'huy	aujourd'hui	i/y
+f114	266	et	[à]	marked
+f114	815	is	#	unread
+f114	705 103 817 709 218	reussirois	réussir[a]is	marked
+f114	766 103 206	douze	douz[e]	marked
+f114	206	ze	[cents]	marked
+f114	665 496 81	paroittre	par[aît]	marked
+f114	611	tenu	ten[ir]	marked
+f114	305 496	seroit	ser[a]it	marked
+f114	104 17	1ere	[premi]ère	marked
+f114	328 56	preque	pre[s]que	marked
+f114	16	{16}	[impossible]	marked
+f114	[St Christophe]	{[St}{Christophe]}	[Saint]-[Christophe]	marked
+f114	173	peu	peu[t]	marked
+f114	688	{688}	[a]	marked
+f114	449 754 398 634	petiteisles	petite[s]	marked
+f114	634	isles	[î]les	marked
+f114	822	st-vincent	S[ain]t-Vincent	marked
+f114	831	{831}	#	no-value
+f114	777	un	un[e]	marked
+f114	740 255 162	lonae	lon[gu]e	marked
+f114	374 482	{374}dre	[at][ten]dre	marked
+f114	607	le	le[s]	marked
+f114	817 439 719	snuver	[sa]uver	marked
+f114	284	elle	elle[s]	marked
+f114	576 185	attaquees	attaquée[s],	marked
+f114	185	es	[sans	marked
+f114	409	cour	courir	marked
+f114			le	added
+f114	409 210 791	courant{791}	risque]	marked
+f114	38 103 621 815	voudrois	voudr[a]is	marked
+f114	305 105	seroient	ser[a]ient	marked
+f114	505	e	#	unread
+f114	777	un	[Pour	marked
+f114	777	un	répondre	marked
+f114	[Pour	{[Pour}	à	marked
+f114	repondre ... vous instruire des]	{repondre}{...}{vous}{instruire}{des]}	votre	marked
+f114	63	disposer	dépêche	marked
+f114	63	disposer	du	marked
+f114	63	disposer	octobre	marked
+f114	12 292	ition	et	marked
+f114	292	tion	vous	marked
+f114	292 56	tionque	instruire	marked
+f114	56	que	des]	marked
+f114	208 527 185	{208}faites	[dispos]it[ion]s	marked
+f114	286	qui	qu[e]	marked
+f114	286 443	quiy	[j'ai]	marked
+f114	522	sont	[fai]t[es]	marked
+f114	705 587 754 525	relative	relativ[es]	marked
+f114			[à	added
+f114			la	added
+f114	525	ve	défense]	marked
+f114	556 845 398	fregate	frégate[s]	marked
+f114	777	un	un[e]	marked
+f114	636 633 110 479 443	aujourd'huy	aujourd'hui	i/y
+f114	266	et	[à]	marked
+f114	135	m	[mois],	marked
+f114	651 421	bre{421}	[afin]	marked
+f114	45 105	pourroient	pourr[a]ient	marked
+f114	401	{401}	#	no-value
+f114	60	{60}	#	no-value
+f114	5 398 339 110	attend'	attend[us]	marked
+f114	556 845 398	fregate	frégate[s]	marked
+f114	831	{831}	#	no-value
+f114	284	elle	elle[s]	marked
+f114	449 754 50	peti{50}	peti[ts]	marked
+f114	597	nouvelle	nouvelle[s]	marked
+f114			[et]	added
+f114	618	quand	Quant	polyphony
+f114	636	au	au[x]	marked
+f114	298	il	il[s]	marked
+f114	331 339 776 44	vingt	vingt[-cinq]	marked
+f114	587 775	laquel	laque[l]l[e]	marked
+f114	298	il	il[s]	marked
+f114	705 103 195 295	reunioc	réuni[ront]	marked
+f114			[l'ordre]	added
+f114	250 228 167 1	l'offrcier	l'off[i]cier	marked
+f114	356	fré	fr[ançais]	marked
+f114	250 261 358 699 564	l'{261}phion	l'[Am]phion	marked
+f114	160	quelque	quelque[s]	marked
+f114	556 845 398	fregate	frégate[s]	marked
+f114	344 185	employes	employ[é]es	marked
+f114	231 607 817	ailes	[aux]	marked
+f114	83	circonstance	circonstance[s]	marked
+f114	777	un	un[e]	marked
+f114	214	{214}	#	no-value
+f114	803 167 1	ficier	[of]ficier	marked
+f114	173	peu	peu[t]	marked
+f114			[que]	added
+f114	607	le	l[es]	marked
+f114	607 817 269 817	les{269}s	[mesures]	marked
+f114	607	le	la	polyphony
+f114	832 328	propre	propre[s]	marked
+f114	250 214 803 167 1	l'{214}ficier	l'[of]ficier	marked
+f114	356 246	fréqui	fr[ançais]	marked
+f114	23	en	[qui]	marked
+f114	441	{441}	#	no-value
+f114	714	{714}	#	no-value
+f114	237	{237}	#	no-value
+f114	807 185	nees	#	unread
+f114	425	{425}	#	no-value
+f114	110 147 1	d'envoier	d'envoyer	i/y
+f114	607 607	lele	l[es]	marked
+f114	508 714 398	pi{714}te	[pilote]	marked
+f114			Vous	added
+f114	[Vous jugerez,]	{[Vous}{jugerez,]}	[jugerez]	marked
+f114	419	{419}	[îles]	marked
+f114	645 12 382	foible	f[a]ible	marked
+f114	807 266 763	neetoit	[n]'ét[a]it	marked
+f114	587 775	laquel	laque[l]l[e]	marked
+f114	735	sou	sou[s]	marked
+f114	369 345 699 817 133 358 811	saintchistophe	Saint-Ch[r]istophe	marked
+f114	777	un	un[e]	marked
+f114	284	elle	elle[s]	marked
+f114	315	{315}	#	no-value
+f114	173	peu	peu[t]	marked
+f114	750 17	puise	#	unread
+f114	353 452	colonie{452}	colonie[s]	marked
+f114	185	es	#	unread
+f114	173	peu	peu[t]	marked
+f114	718 817 580 705	assure	assur[é]	marked
+f114	705	re	[que	marked
+f114	60	{60}	je]	marked
+f114	658 801	fera	fera[i]	marked
+f114	348	{348}	#	no-value
+f114	296 17 754	{296}eti	[rien]	marked
+f114	81	tre	trè[s]	marked
+f114	361 525 612 770	devenant	de[v][ie]nt	marked

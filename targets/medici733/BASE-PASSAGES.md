@@ -1,0 +1,94 @@
+# Five recurring bases on the recto of folio 741
+
+On lines 15 and 23, five consecutive signs share their bases in order. Only the first and third also share every observed mark. The sign before the run differs, as does the sign after it. An independent reader checked the marks and the boundaries against the reverse side. Among 250 fully classified windows of five signs, 16 pairs share all five bases. This pair alone has three mark changes. The count includes overlapping windows within longer repeated passages. The words remain unknown.
+
+| Place in run | Base | Recto line 15 | Recto line 23 |
+| --- | --- | --- | --- |
+| 1 | Upper-left corner | r15.8, rising curl | r23.11, rising curl |
+| 2 | Horizontal with shallow central loop | r15.9, two ticks below | r23.12, two ticks above |
+| 3 | Right-projecting arm crossed by a second upright | r15.10, bare | r23.13, bare |
+| 4 | Ring | r15.11, two points below | r23.14, bare |
+| 5 | Horizontal ending in a right upright | r15.12, underline | r23.15, bare |
+
+The reverse writing overlaps the loop and ring on line 15. The marks below both signs remain visible on the recto. High points near r15.10 and between r23.11 and r23.12 come from arches on the preceding lines. To inspect both faces at native coordinates, run the following command from this target directory with the scans listed in [the scan guide](WORKLOG.md).
+
+```sh
+python inspect_signs.py /path/to/scans five.png --passage five_base_variants
+```
+
+## A recurring corner followed by a loop
+
+The same two base shapes can carry several different combinations of marks. These eight examples include three repeats of one fully marked pair, three of another and two of a third. The two parts have their own centers in the ledger. Their use as independent cipher units remains open.
+
+| Corner | Following loop | First position of each pair |
+| --- | --- | --- |
+| Rising curl above | Two ticks below | r4.16, r15.8, v9.26 |
+| Plain | Two ticks below | r15.26, v5.27, v14.19 |
+| Underline projecting left | Two ticks above | r12.13, r15.17 |
+
+The supposed bar over v14.19 appears darker on the opposite face. At r12.13 the lower bar is foreground and the possible high curl belongs to the reverse. At r11.10 a further short stroke at the foot of the upright makes the outline uncertain. At r13.7 a reverse-side stroke crosses the bracket near its lower arm. Neither ambiguous position enters the new pairs. Each group can be inspected with the comparison name from [the passage table](further-passages.tsv). The [independent corner and bracket check](corner-check.tsv) gives 36 observations, including additional combinations, competing assignments and marks shared between lines. For example, the upright on a foot between r7.35 and r8.29 occurs only once on the page. Its attachment is unresolved. At r22.23, the independent observer calls the first sign a corner, while the concordance retains a projecting arm. That example is outside the eight tabulated here.
+
+## Updated sign stream
+
+The [additional assignments](further-shapes.tsv) identify 29 previously unclassified signs. The [correction ledger](revised-shapes.tsv) changes four previous assignments. At v6.12 the two points under the bracket persist on the verso. At r10.16 and v2.9 the lower arm of a bracket distinguishes it from the simpler corner at r15.8. The revised stream identifies **800 of 1,110** foreground positions under 89 full-shape exemplars, leaving 310 open. Coverage is 509/692 on the recto and 291/418 on the verso. The two-lobed horizontal with a raised seven occurs at v7.2, v10.30 and v15.27. The long horizontal and shallow double sag distinguish it from a free-standing double cup.
+
+```sh
+python sign_stream.py --extended > extended.tsv
+python sign_stream.py --bases > bases.tsv
+```
+
+Running the script without an option still reproduces the original 771-assignment stream used for the first letter and mark trials.
+
+## Do the bases alone give Italian?
+
+A trial on the revised stream assigns one Italian letter per base shape and discards its marks. It uses the same 60 restarts, 60,000 proposals and Machiavelli four-gram model as [the full-sign trial](LETTER-TESTS.md). All spans in both comparison tables and the earlier repeat table are masked before fitting and testing. Unclassified and masked units break the language-model context. The patchy manuscript transcription draws on both faces.
+
+| Fit → test | Held-out positions | Log score per position | Mean after shuffling the test rows | One-sided randomization p |
+| --- | ---: | ---: | ---: | ---: |
+| Recto → verso | 238 | −2.965 | −3.139 | .052 |
+| Verso → recto | 424 | −3.254 | −3.340 | .123 |
+
+For each of 999 trials the fitted key stays fixed and its predicted letters are shuffled across the supported places in each test row. Both scores are above their shuffle means. The independently fitted keys agree on just **2 of 36** shared base assignments. The result is sensitive to small changes in the transcription. Before adding the three right-open bracket groups at the end of the supplement and revising r10.16 and v2.9, the shuffle p values were .011 and .009, and only one base assignment agreed.
+
+A second comparison keeps each full sign at its actual position and instead randomizes which full forms share a base. Forms are sorted by total frequency on the unmasked faces. Base labels are shuffled within successive bands of ten forms, and each of 39 alternative groupings is fitted from scratch on each face. For this comparison, every run scores exactly the positions whose full form occurred in training. The observed grouping ranks **18th of 40** fitting the recto and **14th of 40** fitting the verso. Neither comparison establishes that a base carries a particular letter. Rankings depend on the model, the optimizer and the grouping control.
+
+```sh
+python letter_trial/bases.py /path/to/pg56498.txt --group-controls 39
+```
+
+## A twelve-sign passage across the first line break
+
+Read from r1.13 to the end of the line, then continue through the first three signs of r2. All twelve base shapes recur at v5.6–17. A horizontal with a shallow loop and two high strokes comes just before the recto line break. On the verso it comes two places later. Putting that one sign in the corresponding place makes eleven of the twelve full forms agree. The remaining difference is above the right-projecting arm at r1.17 and v5.10. [Recto scan](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134185) · [Verso scan](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134186)
+
+| Part of the passage | Recto | Verso |
+|---|---|---|
+| First four forms | r1.13–16 | v5.6–9, same four forms. One lower dot at r1.14 is faint. |
+| Right-projecting arm | r1.17, rising curl above | v5.10, dots above. One dot is clear and the lower one overlaps writing from the reverse. |
+| Next three forms | r1.18–20, overbarred cup, loop with a foot, crossed cap | v5.11–13, same order |
+| Three forms in differing order | r1.21 loop with high ticks at the line end, then r2.1 bracket, r2.2 seven with dots below | v5.14 bracket, v5.15 seven with dots below, v5.16 loop with high ticks |
+| Last form | r2.3, tall zigzag | v5.17, tall zigzag |
+
+Both immediate flanks differ. A third passage at r10.25–29 gives the crossed cap, bracket, dotted seven, ticked loop and zigzag in the verso order. The preceding round form at r10.24 remains unassigned. The reverse overlaps its left contour, leaving uncertain whether the loop closes. An independent model reader compared the original and reflected faces and recovered the three observed orders. About 50 native pixels of visible paper follow the last recto sign and 145 precede the first sign of the next line. Neither margin shows another foreground sign. The ordering assumes that the scribe continued from one line to the next. [Image comparison tool](inspect_signs.py)
+
+Run `python order_check.py` here. It compares all windows of twelve fully classified signs, joining lines within each face and breaking at the clear Italian passage between v11 and v12. A window containing an unclassified position is excluded. There are 91 eligible windows and 3,721 nonoverlapping pairs. Only this pair contains the same inventory of twelve bases, counting repetitions. Moving the ninth sign to eleventh place gives the verso order. At width 11 the only two inventory matches are overlapping portions of this passage. At width 13 there are none. A separate implementation reproduced the 12-sign counts. The length was selected after inspecting the passage. The count describes this transcription and gives no probability that the phrases have the same meaning.
+
+**A test for a candidate key.** Suppose the two twelve-sign passages read identically, and every full sign always gives one letter or nothing. The differently marked arms must give the same output, since they occupy the same position and everything else is a rearrangement of the same signs. The loop, bracket and dotted seven then have to read identically in both orders. If the loop is silent, that follows immediately. If it gives a letter, each of the two signs it crosses must either be silent or give that same letter. A key giving all three different letters therefore predicts different plaintext in the two passages. The missing key still leaves open which prediction is right. Even three identical letters cannot be rejected on spelling grounds alone. The clear dateline on this very letter contains *xiiij*. [Dateline on 741 bis recto](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134187)
+
+A stricter key can be tested on two short stretches elsewhere on the verso. Suppose, in addition, that the writer used each letter’s alternate signs once each in a fixed rotation, with no reset inside the stretch. In that case two spellings of one letter cannot include two occurrences of one spelling with none of the other in between.
+
+- **v5.4–10.** The dotted arm occurs at both ends. The five intervening forms include no curled arm. If the two twelve-sign passages have identical plaintext, the two arms must therefore both be silent under this stricter key.
+- **v11.6–8.** Two copies of the loop with high ticks surround a single tall zigzag. The bracket and the dotted seven are both absent between the loops. Under the same hypotheses the loop must therefore be silent, or both the bracket and the dotted seven must be silent. The apparent lower ticks on the second loop are stronger on the recto.
+
+These predictions apply to the joint hypotheses of identical readings, fixed letter-or-null values and strict rotation. A writer who chose alternate spellings freely could produce different results. For a direct image comparison run `python inspect_signs.py /path/to/scans check.png v11.6 v11.7 v11.8 v5.4 v5.10 r1.17`. [Earlier rotation test and its control on 734](DOUBLETS.md#did-the-writer-rotate-through-alternate-signs-for-each-letter) · [Verso scan](https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=134186)
+
+### Does the loop disappear in other copies of a phrase?
+
+The change of order makes the marked loop a candidate for a silent sign. To test that suggestion on fresh material, exclude both twelve-sign passages and the five-sign parallel at r10.25–29 from both sides of the comparison. At each remaining occurrence of the loop, remove it and look for the resulting sequence of flanking signs, consecutive and in the same order, on the opposite face. Compare complete forms including their marks. Each source position counts once however many matches it has. Break at unclassified positions, excluded passages, and the Italian between v11 and v12. Ordinary cipher line breaks are continuous as in the twelve-sign search.
+
+| Full signs taken on each side | Loop positions matching / eligible | All other centers matching / eligible |
+|---|---:|---:|
+| One | 0 / 10 | 18 / 456 |
+| Two | 0 / 6 | 0 / 286 |
+| Three | 0 / 3 | 0 / 186 |
+
+The transcript contains 29 copies of the marked loop. After the exclusions, only ten have a known immediate neighbor on either side. None of those ten has its two neighbors together on the other face. Even among other signs the match is rare. The comparison supplies no independent example of the loop dropping out and leaves its value unresolved. A separate implementation reproduced all six counts. Run `python loop_context.py` in this directory.

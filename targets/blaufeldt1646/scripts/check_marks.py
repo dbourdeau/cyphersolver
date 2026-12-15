@@ -2,7 +2,7 @@
 
     python scripts/check_marks.py
 
-1. Rebuilds decryption_<doc>.txt from transcription_<doc>.txt and key_frozen.tsv and compares.
+1. Rebuilds decryption_<doc>.txt from transcription_<doc>.txt and key.tsv and compares.
 2. Runs reading.py check: every departure of reading_<doc>.md from the signs must be marked; prints the word counts.
 3. Runs check_pairs.py: every glossed pair in pairs.tsv must decrypt to its gloss with key_frozen.tsv; the held-out
    comparison (heldout_24853.tsv) is printed.
@@ -18,7 +18,7 @@ ROOT = HERE.parent
 bad = False
 for doc in ('24854',):
     out = subprocess.run([sys.executable, str(HERE / 'decrypt.py'), str(ROOT / f'transcription_{doc}.txt'),
-                          str(ROOT / 'key_frozen.tsv')], capture_output=True, text=True, encoding='utf-8')
+                          str(ROOT / 'key.tsv')], capture_output=True, text=True, encoding='utf-8')
     have = (ROOT / f'decryption_{doc}.txt').read_text(encoding='utf-8')
     if out.returncode or out.stdout.replace('\r\n', '\n').strip() != have.replace('\r\n', '\n').strip():
         print(f'FAIL decryption_{doc}.txt is not what decrypt.py gives', flush=True); bad = True

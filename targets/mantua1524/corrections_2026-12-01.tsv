@@ -1,0 +1,16 @@
+# Project-level corrections to Andrew Aymeloglu's files in aaymeloglu/ (which stay untouched).
+# Decision by Daniel Bourdeau, 1 Dec 2026: adopt Brice Dudout's six transcription changes from his blind sign check of
+# ten doubtful places (issue #697, comment of 25 Nov 2026; a human reader matched each sign to examples of the same hand,
+# shapes only, 3/3 hidden controls). No key value changes; key.json is unchanged.
+# Applied by apply_corrections_2026-12-01.py, which copies aaymeloglu/, rewrites the rows below, recomputes units and key
+# output with the contributor's own verify.py, and regenerates the running texts and decryptions with running_text.py
+# into corrected_2026-12-01/.
+# Columns: leaf, line, seq; text = new transcription of the segment ("-" = unchanged); reading, tier, note = new values
+# in reading-words.tsv. units and key_output are recomputed, never typed here.
+leaf	line	seq	was_text	text	was_reading	reading	was_tier	tier	note
+298r	H1	4	p# i n{m}? i 7 o o 9+ 8 m i 2	p# m i 7 o o 9+ 8 m i 2	Victorie	Victorie	doubt	strict	1 Dec 2026 correction (Dudout blind sign check, 25 Nov 2026): the minim cluster after p# matched to the four-minim m i (as at the end of H1 and on 298r 05), so the key gives Victorie
+68r	05	5	e+ m i ss# 9 p+{?} 9+	e+ m i ss# 9 x 9+	Milano	Milano	lenient	strict	1 Dec 2026 correction (Dudout blind sign check): the blotted sign matched to x (as 68r 15)
+68r	13	6	3 m i 9 m{n}? o	3 m i 9 n o	gian-	gian-	lenient	strict	1 Dec 2026 correction (Dudout blind sign check): two minims, n (as 68r 13 no, 68r 19), so n o, not m o
+68r	14	1	-	-	-netto	-netto	lenient	strict	1 Dec 2026: no sign changed; its units are all A and it was lenient only through 13/6, so giannetto (a jennet) is read
+68r	10	1	s 9+ p# 2 7 p# 2 x m i 8 2	s 9+ p# 2 9 p# 2 x m i 8 2	dove(c)venire	dovea venire	doubt	strict	1 Dec 2026 correction (Dudout blind sign check): the fifth sign matched to 9 (as 68r 11), so the key gives dovea venire and the unexplained c goes
+68r	18	5	i 7 7 2 n o s 9+	i 9 7 2 n o s 9+	facendo	facendo	lenient	strict	1 Dec 2026 correction (Dudout blind sign check): the second sign matched to 9 (as 68r 11), so the key gives facendo

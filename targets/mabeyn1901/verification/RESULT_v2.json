@@ -1,0 +1,52 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v2_663.json",
+ "name": "mabeyn1901 (cat. 2647) H2 - Pre-registered Base-9 Sibling Holdout (HPBK 663, key.tsv)",
+ "measured_at": "2026-12-08T08:34:43Z",
+ "manifest": "MANIFEST_v2_663.sha256",
+ "manifest_sha256": "59f2f4570dc22369b21efa86173732aa2e33d48c90730d66f2b900851a03558d",
+ "frozen_files": {
+  "PROTOCOL_v2_663.json": "cbff89b2317d7584be347229b066d2132f2dc1882ac87708a810b4b2e1c864e2",
+  "key_full_v2_ascii.tsv": "87d8c191a00c23b2259a06fb1daf042a462248775802ced812df2686eb42e083",
+  "holdout_v2.txt": "718499e608fe7f638490e387a5817d6569a9f403b2a31ccdd8882eb847eea8a8",
+  "reference_v2.txt": "37b403874452987bdf7ad219491b570efce5f4665848ce752c8468a7b2f7cbb4"
+ },
+ "git": {
+  "manifest_commit": "d746587550f7b9eda121d10cb055a0a3604f7564",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v2_663.sha256.tsr",
+   "time": "2026-12-08T08:34:36Z"
+  },
+  "head_at_measure": "d746587550f7b9eda121d10cb055a0a3604f7564"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.12.10",
+ "metric": "group",
+ "groups": 57,
+ "coverage": 0.2632,
+ "score": 0.1786,
+ "controls": {
+  "n": 9999,
+  "seed": 2647,
+  "best": 0.125,
+  "p95": 0.0536,
+  "mean": 0.0149,
+  "sd": 0.0186,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.0001,
+ "z": 8.78,
+ "criterion": {
+  "threshold": 0.1,
+  "margin": 0.08,
+  "bar": 0.205
+ },
+ "verdict": "NOT VALIDATED"
+}

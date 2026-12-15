@@ -1,0 +1,22 @@
+# UNITÉ 106r.11
+
+## Record chains_all.json : 106r.11
+- style: "Latin-capital-like glyphs: C (= alif), δ with a tail (= ha'), triangle-8 (= ta'), B and a B-variant (= jim), ٩ on a stem (= kha'), ш with a bar (= sad), Π (= mim), X (= ya'), Z (= waw), r/Γ (= ba'), T (= fa'), A (= lam); divider = three dots over a stroke; written right to left"
+- red_gloss: false
+- technique_note: "106r l.10 (introduction): وكتب لي ('and he wrote to me'), with no name. 106v l.1: [ف]حللته بعد تعب حتى ظننت اني لا اقدر حله وهو ('I solved it after much trouble, until I thought I could not solve it, and it is'). 106v l.3-4, exactly: والصواب افلجت بجيم ولبست افلحت بالحا المهمله وانما / تصحفت فظنها افلحت فقال افلج بحجته وكتب لي ('the correct form is aflajtu, with jim; aflahtu with the undotted ha is a confusion; it was only a misreading by dots (tashif), so he thought it aflahtu, and said: he won with his argument. And there wrote to me [l.5 Ibn al-Qabaqibi]'). The cipher itself has the ha sign (δ) in افلحت, not the jim sign (B): the cipher writer wrote aflahtu."
+- notes: "Clean. The writer is not named (وكتب لي alone). The theme (hujja, ihtijaj) is the jim/ha play the compiler explains."
+- fit_check: "signs > letters (42 vs 38 as the page reads), but fits the cipher's own form exactly: 42 signs = 42 letters of احتج خصمي واحتججت بحجتي افلحت في حججي وخاب المحتجج, 9 groups = 9 words, group by group 4,4,7,5,5,2,4,4,7. Read through: C = ا (احتج, واحتججت, افلحت, وخاب, المحتجج), δ = ح (7 times), B = ج, triangle-8 = ت, X = ي (خصمي, بحجتي, في, حججي), Z = و (واحتججت, وخاب), T = ف (افلحت, في), A = ل (افلحت, المحتجج). The cipher spells doubled jim twice (حججي 'my proofs', المحتجج: B B), which the page writes حجي and المحتج."
+- answered: "yes"
+- plaintext.text: "احج[?] خصمي واحتجت[?] بحجتي افلحت في حجي وخاب المحتج"
+
+## Ligne keys_eye/REPORT.md
+| 106r.11 | 42 | 42 | 42 | 12 | 1 | 100.0% / 100.0% (41 occ.) | n/a | consistent: the left- and right-pointing double lobes distinguish tāʾ and jīm throughout. |
+
+## keys_eye/106r.11.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 42
+- letters: 42
+- measures: {"signs_total": 42, "letters_total": 42, "aligned_pairs": 42, "shapes": 12, "singleton_shapes": 1, "repeated_occurrences": 41, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "consistent: the left- and right-pointing double lobes distinguish tāʾ and jīm throughout."
+- notes: "Adjacent jīm signs in واحتججت, حججي and المحتجج are distinct written occurrences. The black text gives افلحت, using the inclined shaft with a side loop for ḥāʾ. On 106v the compiler expressly corrects that word to افلجت with jīm. The correction is noted separately from the cipher reading."
+- fit_against_record_wording: "42 black signs in nine groups. The doubled jīms visible in the cipher are retained, unlike the abbreviated written forms."

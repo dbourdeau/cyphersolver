@@ -1,0 +1,21 @@
+# UNITÉ 39r.10
+
+## Record chains_all.json : 39r.10
+- style: "geometric signs: lollipop (circle on a stem, the commonest), double bar II, box with a diagonal, diamond and flagged diamond, table on legs, two-note 'n' (circle-and-stem pair joined by a bar), cross with circles, '4-ayn' sign, V, hooked z-sign, t-drop; dividers a dotted stem"
+- red_gloss: false
+- technique_note: "intro 39r l.9: وكتب بدر الدين المذكور لغيره ('the aforementioned Badr al-Din wrote, for someone else'); after it 39v l.6: فحللتها من راس القلم لسهولتها وهي = 'I solved it straight from the pen because of its ease, and it is'"
+- notes: "Page-pass draft corrected: first word جذبت (not جذبتني), فان ابن فضل الله (a name, Ibn Fadl Allah: not 'fa-inna bi-fadl Allah'), دايبه تجري. حيا carries a small ط above (a scribal mark). Segmenter merges/misses 39r l.11-13 (classes them arabic over a 2400-px band)."
+- fit_check: "fits exactly: 87 signs by eye = 87 letters; 23 word groups = 23 words, every group length equal to its word length in order (4,5,5,2,3,5,4,3,3,2,5,4 / 3,3,3,4,3,4,4,3,6,5,4). The cipher's 5-sign group confirms دايبه (5 letters, written with two dots and one dot below). One sign per letter."
+- answered: "yes"
+- plaintext.text: "جذبت دواعي النفس عن طلب المنى وقلت لها كفي / عن الطلب المر / فان ابن فضل الله صار بكفه مدار حيا بالرزق / دايبه تجري"
+
+## Ligne keys_eye/REPORT.md
+| 39r.10 | 87 | 87 | 87 | 25 | 9 | 100.0% / 100.0% (78 occ.) | n/a | consistent, one letter per shape; record text confirmed |
+
+## keys_eye/39r.10.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 87
+- letters: 87
+- measures: {"signs_total": 87, "letters_total": 87, "words": 23, "groups": 23, "aligned_pairs": 87, "surplus_signs": 0, "dropped_letters": 0, "shapes": 25, "singleton_shapes": 9, "singletons": ["S13", "S16", "S2", "S21", "S22", "S23", "S24", "S25", "S6"], "repeated_occurrences": 78, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"و": ["S6", "S16"], "ي": ["S9", "S25"]}}
+- verdict: "consistent: 87 signs = 87 letters, 23 groups = 23 words; one letter per shape over all 78 repeated-shape occurrences (100% / 100%); و has two shapes (diamond, flagged diamond) and ي two (open e-curve x5, flagged triangle once in دايبه)."
+- notes: ["Counts by eye 12, 9, 10, 9, 10, 11, 10, 10, 6 = 87, as the record; 39r l.13 and 39v l.3 open with a divider.", "The record's plaintext is confirmed letter for letter, including جذبت, فان ابن فضل الله and دايبه تجري.", "Look-alike pairs checked at 1.3-2x: ت (e-loop with a closed eye) and ي (open e-curve) are kept apart and never cross; the cross with circles at 39r l.11 is one sign (ط), its right arm's circle is not a lollipop."]

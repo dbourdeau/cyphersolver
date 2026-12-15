@@ -1,0 +1,74 @@
+[
+  {
+    "year": 1631,
+    "date": "15 Sep 1631",
+    "title": "Philip IV to the Infanta, cipher copy forwarded to the Marquis of Santa Cruz",
+    "correspondents": "Philip IV of Spain to the Infanta (full identification to confirm); copy for Álvaro de Bazán, Marquis of Santa Cruz",
+    "place": "Madrid",
+    "language": "Spanish",
+    "region": "Spain",
+    "period": "1611-1650",
+    "shelfmark": "Archivo Histórico de la Nobleza, SANTA CRUZ,C.50,D.214",
+    "folio_note": "PARES 12877198, image 40 cipher recto, image 41 docket. The docket dates the letter and marks this copy for the Marquis of Santa Cruz.",
+    "cls": "B",
+    "status": "Cipher fills nearly the entire recto. No contemporary crib is visible on these two frames. The K6A table from the Santa Cruz correspondence reads sample groups; no matched full reading located.",
+    "why": "A distinct royal letter to an Infanta, preserved with the Spanish governor of Milan's papers as a forwarded copy.",
+    "importance": 3,
+    "solvability": 5,
+    "difficulty": 2,
+    "score_note": "The scan is legible and sample sequences fit a reconstructed period key. Remaining nomenclator values or a parallel copy may be necessary.",
+    "verify": "Transcribe image 40 and apply the existing K6A table plus its documented additions. Seek the matching original or clear draft and confirm the addressee from decoded contents and the docket.",
+    "source": "Archivo Histórico de la Nobleza, PARES 12877198, D.214. Scan frames 40 and 41.",
+    "seen": "image",
+    "access": "online",
+    "links": [
+      {
+        "label": "PARES item description",
+        "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/12877198"
+      },
+      {
+        "label": "Image 40, cipher recto",
+        "href": "https://pares.cultura.gob.es/ParesBusquedas20/VisorController.do?accion=4&nid=12877198&txt_id_imagen=40&txt_rotar=0&txt_contraste=0&appOrigen=&dbCode=40358731"
+      },
+      {
+        "label": "Image 41, dated docket",
+        "href": "https://pares.cultura.gob.es/ParesBusquedas20/VisorController.do?accion=4&nid=12877198&txt_id_imagen=41&txt_rotar=0&txt_contraste=0&appOrigen=&dbCode=40358732"
+      },
+      {
+        "label": "K6A table and different 1630 dispatch",
+        "href": "https://cyphersolver.com/santacruz1630.html"
+      }
+    ],
+    "vetting": {
+      "date": "2026-12-07",
+      "by": "dbourdeau with Codex",
+      "verdict": "open",
+      "seen": {
+        "kind": "scan",
+        "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/12877198, images 40–41 (D.214)",
+        "extent": "One recto of manuscript cipher after a short clear salutation, with a clear docket on the back.",
+        "cipher": "Two-digit and three-digit numbers, groups of letters, and symbols in almost every line on image 40. The docket on image 41 records a dated duplicate and forwarding instructions."
+      },
+      "prior_art": {
+        "decode": "Indexed DECODE searches for the shelfmark, year and Infanta did not identify the exact letter.",
+        "tomokiyo": "Cryptiana and the Satoru project index searches surfaced the distinct 1630 letter or no matching reading for D.214.",
+        "lasry": "Indexed Lasry and HistoCrypt results did not identify D.214 or a matched decipherment.",
+        "edition": "Searched 15 September 1631, Philip IV, the Infanta, and variant Spanish dates. General family-correspondence scholarship surfaced without the precise 1631 witness or reading. PARES labels D.214 as undeciphered; D.201 is the clear reading of D.200 only.",
+        "literature": "Cyphersolver's D.213 entry specifically uses frames 32–38 and cites an incoming letter from Isabella Clara Eugenia to Santa Cruz of 14 February 1631. Neither is this 15 September letter from Philip IV."
+      },
+      "key_check": "A spot check with targets/santacruz1630/key_K6A.tsv reads fan ed 72 pon tor pen 9 as 'que se reconocen', fan 68 as 'que lo', and ven 12 9 he 9 ho 72 as 'el intento re…'. Full reading was outside this scope.",
+      "duplicates": "Former aggregate #725 is absent from the current open catalogue and lead list. Its reading is explicitly scoped to D.213, frames 32–38. D.214 is a separate dated communication and no current open or solved entry matches its exact shelfmark.",
+      "searches": [
+        {
+          "query": "\"12877198\" \"Santa Cruz\" \"C.50\" 213 214 cipher",
+          "result": "Exact archival parent and existing D.213 reading, no D.214 reading."
+        },
+        {
+          "query": "\"15 septiembre 1631\" \"Felipe IV\" infanta carta cifra",
+          "result": "No matching published letter or decipherment located."
+        }
+      ]
+    },
+    "needs_archive_scan": "no"
+  }
+]

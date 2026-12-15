@@ -2,7 +2,7 @@
 
 On 19 November 2026, close-ups of the Lévis volume identified by Brice Dudout confirmed the Marine key and supported 158 of 161 previously missing, doubtful or disputed entries, including all of groups 1–20. The new readings are in `key/levis_detail_concordance.tsv` and `key/levis_second_readings.tsv`. They have not been incorporated into the frozen `key/table_e001295272.tsv`.
 
-Status: in progress (contribution folder only, no site page yet; Daniel is free to write, edit or replace one).
+Status: written up 9 Dec 2026 (docs/montcalm1758i.html; maintainer write-up sweep). The four letters are read in full from the period decipherment as Casgrain printed it (757 of 757 words); the table is matched to them (key state: partial, cells 52, 251, 638 open). The earlier in-progress reason (doubtful cells workable from the letters) was met by the settled cells of 14 Nov and the Lévis readings of 19 Nov 2026.
 
 Contributed by Andrew Beling, with AI agents, 13-14 November 2026. All transcription and testing below was done by
 our own AI agents. The follow-up of 14 Nov (settled cells) was checked in part: on 15 Nov 2026 a second AI agent of ours, not shown the conclusions, re-ran the figures (identical) and compared ten settled cells with the LAC image: five agree, five cannot be told apart at the image's 775 px (all five are cells the table marks only "image permits"); none disagrees.
@@ -91,7 +91,7 @@ its key as "volume ... No. I". So the 1758 code was used by both ministries with
 - The volume: ANOM COL C11E 10 ff.285-290v, "Chiffre ou code de Montcalm et de Vaudreuil au cours des deux années 1757
   et 1758" (New France Archives record 15213), was pointed to as a key lead by the repository's own sweep
   (`research/canada_lac/README.md`, "Key leads"). Brice Dudout transcribed and validated the Vaudreuil table on sheet
-  e001295274 (pull request #268, files in `targets/vaudreuil1759a/dudout/`), as did the repository's `vaudreuil1760`.
+  e001295274 (pull request #268, files now in `targets/vaudreuil1760/cat1388/dudout/`, formerly `targets/vaudreuil1759a/dudout/`), as did the repository's `vaudreuil1760`.
 - Sheet 272 upstream, quoted exactly. `targets/vaudreuil1760/NOTES.md`: "The 10 images hold two tables for
   Vaudreuil/the Marine (1757, two sheets) and the Montcalm table (1758), each as an alphabetical list and a numerical
   list. The numerical sheet that decodes this letter is e001295274 (the second numerical sheet; the first, e001295272,
@@ -270,14 +270,24 @@ finding aids returns 4 records for "Montcalm" (none in F3) and nothing for "COL 
 inventories or its "Autres fonds numérisés". FranceArchives (record 03740afc...) still describes F3 15 as not
 digitised. So the cipher of f.194 is not online.
 
+Later (23-24 Nov 2026): ANOM's viewer now serves the microfilm of F3 15, and Brice Dudout's agents transcribed the
+311 groups of f.194 and ran test (1) blind with the frozen table: 0.8465 agreement with the interlinear decipherment
+against 0.85 fixed in advance (best shuffled table 0.2325), so not confirmed under that protocol; 0.891 with the
+Lévis readings, exploratory. See `targets/montcalm1758c/` and its write-up, docs/montcalm1758c.html (1 Dec 2026).
+
 ## Remaining gaps
 
 - The Lévis copy supplies groups 1–20. After an independent follow-up, groups 52, 251 and 638 still lack two unqualified matching readings. The evidence for 151, 355, 437 and 591 is discussed in the close-up comparison below. The 14 November results above record what the earlier ANOM photograph and Casgrain’s text showed at that time.
-- No second text in the code read: the clear text of F3 15 f.194 (1 Sep 1758) is now transcribed above, but its
-  figures, and the 12 Apr 1759 cipher piece, are not online. blocker: needs-physical-access (ANOM scan of COL F3 15
-  f.194).
+- No second text in the code read. F3 15 f.194 (1 Sep 1758) was transcribed, figures included, on 23-24 Nov 2026 in
+  montcalm1758c, and the blind test there was not confirmed (0.8465 against 0.85). The cipher sheet of Montcalm's
+  12 Apr 1759 note is missing from the C11A copy; the original at the SHD (series A1) is not online and was not
+  requested. blocker: needs-physical-access (SHD A1 original).
+- DECODE: keyword search on 9 Dec 2026 (Montcalm, Massiac, Belle-Isle, Moras, Vaudreuil, Bougainville, Canada, Quebec,
+  Levis, Casgrain, C11E, Colonies) found no record of the table or the letters.
 
-## Sources
+## Transcription doubts
+- doubtful and illegible table cells (138 and 20 in key/table_e001295272.tsv) - read: as frozen; checked: image (two blind passes, 80 cells re-read at integration), decode (Casgrain's letters, results/casgrain_implied_values.tsv), transcription (Lévis copy, key/levis_detail_concordance.tsv); 158 of 161 now have two agreeing readings, 52, 251 and 638 stay marked. The text of the letters does not depend on them (it is Casgrain's)
+- Casgrain's printed figures (letters/*.tr) - read: as printed; checked: transcription against the page images of Casgrain III by the contributor (12 Nov 2026), decode; not rechecked at write-up
 
 See `sources.md`.
 

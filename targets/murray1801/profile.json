@@ -182,6 +182,12 @@
    ],
    "what": "Brice Dudout checked this project's reading of the coded postscript independently and agrees.",
    "result": "worked"
+    },
+  {
+   "date": "2026-12-01",
+   "kind": "control",
+   "what": "Key replay added (replay.py, docs/_replay.py): pairs.tsv applied to the postscript lines of transcription.txt (one group one value, groups of a word joined, clear words kept as anchors), against plaintext.txt. 3 of 3 words and 6 of 6 groups are the key's output; no difference, no bracket added. The passage is six groups and pairs.tsv lists only those six, so the check shows the posted pairs give the posted sentence and no more.",
+   "result": "worked"
   }
  ],
  "outcome": {

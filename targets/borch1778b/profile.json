@@ -1,0 +1,309 @@
+{
+ "schema_version": 1,
+ "target": "borch1778b",
+ "title": "Michał Jan Borch to his father, numeric cipher headed 'Du 7. Aout.', filed in 1778 (catalogue 4555)",
+ "documents": [
+  {
+   "id": "borch-1778-08-07",
+   "read": "read in part",
+   "shelfmark": "Lviv, Vasyl Stefanyk National Scientific Library of Ukraine, fond 13 (Archiwum Borchów z Warklan), rkps 90, fols. 345r-v (Ossolineum DE-22283, facsimile pp. 633-634)",
+   "date": "7 August [1778]",
+   "year": 1778,
+   "country": "Poland-Lithuania",
+   "route": "Uncertain (likely Geneva, Aug 1774; misfiled under Aug 1778 Rome) -> Warsaw (Michał Jan Borch to Chancellor Jan Jędrzej Józef Borch)",
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 695,
+    "distinct": 162,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_v1.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Ossolineum digital facsimile rl_f13_rkps_90.pdf, pp. 633-634 rendered at 300 DPI (frames.tsv)",
+    "corrections": 8,
+    "image_quality": "good",
+    "notes": "Dual independent zero-context 4x passes (Pass A forward, Pass B reverse: 687/695 = 98.85% exact group agreement) reconciled at 6x zoom against borch1778 H2 holdout_v2.txt; interspersed date header and cursive numeral codewords ({far.}, {Mo. qual.}, {Lan qual.}, {Xe}, {pal.}) preserved verbatim."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "18th-century French numeric syllabic nomenclator (codes 2..963) shared with borch1778 (#4554) and 22 July 1777 crib (pp. 518-519), with a newly identified 7-prefix non-valeur null family (7, 70..79, 700..799; 72 tokens across 32 distinct numbers).",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "dots"
+  },
+  "distinct_symbols": 162,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 4,
+   "max_per_consonant": 2
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 166,
+   "kinds": [
+    "syllables",
+    "names",
+    "common words"
+   ],
+   "unread_groups": 16
+  },
+  "nulls": {
+   "present": true,
+   "count": 32
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "sibling_key": "Matched and extended from borch1778 (#4554, rkps 90 pp. 585-590) and same-codex 22 July 1777 interlinear crib (pp. 518-519), which directly glosses 314=Monsieur, 662=gi, and 526=h.",
+  "notes": "677/695 (97.41%) cipher tokens decoded (72 7-prefix nulls + 605 non-null tokens); 18 open tokens (16 distinct codes) left marked [?code] with zero silent emendations."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "sibling key",
+   "crib"
+  ],
+  "attack": "sibling key",
+  "human_role": "Operator impossiblebearclaw orchestrated the workflow and verification gates. Provenance disclosure: pp. 633-634 were previously rendered and transcribed as the H2 sibling test in borch1778 (#4554), so no retroactive holdout freeze was created.",
+  "tools": [
+   "Dual zero-context 4x transcription reconciliation + 6x visual audit",
+   "Sibling key matching (borch1778 #4554) + 22 July 1777 interlinear crib (pp. 518-519)",
+   "9,999-control 7-prefix null permutation test (fr.json.gz)",
+   "Official docs/_validate.py (fr-modern), docs/_check_reading.py, docs/_replay.py",
+   "Standalone verify_4555.py"
+  ],
+  "models": [
+   "Google Gemini"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-08",
+  "last_date": "2026-12-08"
+ },
+ "solution": [
+  {
+   "date": "2026-12-08",
+   "kind": "access",
+   "what": "Verified Catalogue #4555 (0 competing GitHub hits), confirmed page boundaries (p. 632 ends 5 Aug 1778 Rome letter; p. 635 starts 30 Aug 1778 Siena letter), and rendered pp. 633-634 at 300 DPI.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "transcription",
+   "what": "Ran dual isolated zero-context 4x passes (Pass A forward, Pass B reverse: 687/695 = 98.85% exact agreement) and reconciled all discrepancies at 6x zoom.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "crib testing",
+    "contextual inference"
+   ],
+   "what": "Applied sibling borch1778 key, discovered 7-prefix null family (72 tokens across 32 distinct codes, 0 in borch1778), verified 4 sibling corrections (668=bo, 631=hu, 516=he, 526=h), confirmed 314=Monsieur and 662=gi on pp. 518-519 crib, and anchored 9 multi-attested (n>=2) extensions (580=ar, 95=argent, 135=or, 645=ex, 806=pere, 961=qui, 963=quel, 362=jour, 695=fait, plus 663=nu).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "9,999-control frequency-matched 7-prefix null permutation test (fr.json.gz): shared key v3 observed 0.9944 vs control mean 0.972 (sd 0.0088, z=2.55, p_emp=0.0005); pure pre-frozen #4554 key ONLY (key_v2.tsv, zero #4555 fitting) observed 0.9658 vs control mean 0.9487 (sd 0.0111, z=1.56, p_emp=0.0539).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 678 tokens, 152 types, fr-modern order 4: reading -1.894 per letter; random keys -4.07 (z 13.7); key annealed onto shuffled ciphertext best -2.549 (mean -2.572, z 28.2); annealer on the real text -2.476. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Maintainer review, fitting check: of 695 groups, 551 read with the sibling key frozen (RFC 3161) before pp. 633-634 were transcribed; 122 depend on values chosen on this letter (72 nulls, 29 corrected, 21 new), 4 on the 1777 crib. The 97.41% claimed was measured with the key fitted on this text and counted groups; the frozen key alone covered 579/695 groups (83.3%, holdout H2, NOT VALIDATED at its pre-set bar). The nine corrections each give sense in the sibling borch1778 too. Review corrections 10=o, 12=jo, 189=y, 505=os, 651=lui applied to both letters; read share measured by words: 0.915 (23 holes in 249), read in part. docs/_validate.py with the revised key: pass.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction",
+    "statistical test"
+   ],
+   "what": "Stage 08 post-#1505 follow-up: 15x visual check confirmed all 5 marked places in replay.tsv are crisp, unblotted authorial slips on pp. 633-634; logged all 4 opaque ink blots ([1]22, [8]3, 6[3]0, 6[86]) and 8 minor smudges in Transcription doubts; reconciled 7-prefix null permutation tests under both pure pre-frozen #4554 key and shared key v3; updated SHA256SUMS.txt and verify_4555.py.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainer review (round 24, PR #1511): read share by words unchanged, 0.915 (23 holes in 249), read in part; replay reproduces. The image checks of the 5 marked places and 12 blotted groups are the contributor's (proof sheet not submitted; the scans could not be fetched in the review session). The null-test script is not in the repository, so the reconciled figures were not rerun; with the frozen #4554 key alone the 7-prefix null test gives z 1.56, p 0.054, which does not by itself establish the null family.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainer review (round 25) on the Ossolineum facsimile: pp. 633-634 compared line by line with transcription_v1.txt (no digit changed; the 5 marked places and the blotted groups seen; p634_L13 tok 7 read 26, a 0 not excluded, crossed by the descender of 591 above); the interlinear glosses of the 22 July 1777 letter (pp. 518-519) read for the open codes: 588 is glossed ep (668.14.588.10.823.14 = bo e ep o qu e), which gives excepté in Monsieur Ennin exc-ep-té; none of the other open codes occurs there. 250 of 272 cipher words read (0.919): read in part, every gap without key material.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-08",
+   "model": "fr-modern",
+   "file": "validation.tsv",
+   "tokens": 678,
+   "types": 152,
+   "tokens_per_type": 4.46,
+   "score": -1.894,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -4.07,
+     "sd": 0.159,
+     "max": -3.671,
+     "z": 13.7,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.572,
+     "sd": 0.024,
+     "max": -2.549,
+     "z": 28.2,
+     "p": 0.1429
+    }
+   },
+   "power": -2.476,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -1.894; polyphony 0.0; 17 unread tokens left out; annealer on the real text from random keys reached -2.476"
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Sibling key from borch1778 (#4554, PR #1496; key recovered there from the adjacent wrapper decipherment) applied to this letter. Of the 695 groups, 551 take their value unchanged from the sibling key frozen before these pages were transcribed (key_v2, RFC 3161 stamp, holdout H2); 122 depend on values chosen on this letter itself (72 nulls of the 7-prefix family, 29 groups whose sibling value was corrected, 21 groups of new codes), 5 come from the 1777 crib (314=Monsieur, 662=gi, and 588=ep, read on the facsimile in round 25), 17 stay unvalued. The corrections are checked on the sibling, where each also gives sense; the nulls and the new codes are fitted here. Review of 8 Dec 2026 added 10=o, 12=jo, 189=y, 505=os, 651=lui (two to five contexts across both letters).",
+  "contribution": [
+   "transcription",
+   "key extended or corrected",
+   "catalogue correction"
+  ],
+  "fraction_read_method": "measured",
+  "fraction_read_source": "research/reading_audit/v10_relabel.measure_detail on reading.md (cipher words in the white square brackets): 250 words read, 22 holes (17 unvalued groups of 15 codes, 5 supplied words or letters), 272 cipher words, round 25 of 8 Dec 2026",
+  "fraction_read_unit": "words",
+  "fraction_read": 0.919,
+  "codes_open": {
+   "open": 15,
+   "total": 695,
+   "tokens_open": 17
+  },
+  "verification": [
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "impossiblebearclaw",
+    "role": "solution",
+    "date": "2026-12-08",
+    "note": "Applied sibling borch1778 key, discovered 7-prefix null family, extended key from pp. 518-519 crib and n>=2 contexts, and produced reading and translation."
+   },
+   {
+    "who": "impossiblebearclaw",
+    "role": "transcription",
+    "date": "2026-12-08",
+    "note": "Dual zero-context 4x transcription of rkps 90 pp. 633-634 (fols. 345r-v)."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1777-1778",
+    "note": "Contemporary partial wrapper decipherment (rkps 90 p. 589) and 22 Jul 1777 interlinear crib (pp. 518-519) behind the sibling borch1778 key."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1777",
+    "note": "Gloss 'ep' over 588 on the 22 July 1777 letter (rkps 90 p. 519), read on the facsimile in round 25."
+   }
+  ],
+  "key_file": [
+   "key.tsv",
+   "SIGN-MAP.tsv"
+  ],
+  "gaps": [
+   {
+    "item": "15 unvalued codes (17 groups: 458 and 190 twice, 87, 558, 946, 139, 642, 498, 392, 598, 120, 109, 110, 596, 169)",
+    "blocker": "no-key-material",
+    "detail": "No key sheet survives. The only other key material known, the interlinear glosses of the 22 July 1777 letter (pp. 518-519), was read on the facsimile in round 25: it glosses 588 (ep, now applied: excepté) and none of these. All of them lie outside the alphabetical run 680-910, so bracketing gives no value; values fitted from one or two contexts would still count as holes. Left as [?code] in decode_v2.txt and reading.md."
+   },
+   {
+    "item": "5 supplied words or letters (patern[elle], [dents], [ou] for on, p[a]raîtra, [besoin] with 38 written for in)",
+    "blocker": "no-key-material",
+    "detail": "Encipherer's slips (paternles, dense, on for ou, praitra, 38=ju for in), seen as written on the facsimile in round 25; no clear copy of the letter is known."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "borch-1778-08-07",
+    "transcription": "transcription_v1.txt",
+    "decryption": "decode_v2.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "fr",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 272,
+    "holes": 22,
+    "read_share": 0.919,
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (maintainer review)",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-08",
+     "note": "Read against decode_v2.txt: coherent French, 18 unvalued codes and 5 supplied words or letters. Brackets on words the key gives as written (risquons, possible, il y a, y, payons, payer, exorbitament, Ennin) removed; author spelling kept. The contributor's own review (Google Gemini, same session, not independent) graded it A. Round 25 (8 Dec 2026): exc[?588]té now excepté (588=ep from the 1777 crib gloss); groups checked on the facsimile."
+    },
+    "summary": "Michał Jan Borch, on his travels with a companion, begs his father for money: they have lived sparingly, board and lodging are dear, and they know no [?139] there except Monsieur Ennin (probably Pierre-Michel Hennin), who is not one to lend. 250 of 272 cipher words read (0.919)."
+   }
+  ],
+  "notes": "Post-#1457 provenance disclosure: pp. 633-634 were previously transcribed as H2 in borch1778 (#4554); no retroactive holdout freeze was created."
+ }
+}

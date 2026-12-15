@@ -302,7 +302,8 @@
    "what": "Verification 4: wrote texts/p1_reading.md and p1_en.md from decrypt_p1.txt and the clear Dutch under the cipher; v2_score 1.00 on explicit holes (plain 0.25, 1795 spelling).",
    "result": "worked"
   },
-  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 2 of 3 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"}
+  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 2 of 3 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"},
+  {"date": "2026-12-01", "kind": "control", "what": "Key replay added (replay.py, docs/_replay.py): apply.py tokens() (R1892 square K, SIGNS all grades) applied to transcription_p1/p3/p4.txt against texts/p1_reading.md and texts/p3_p4_reading.md (pp. 3-4 one run, the p. 4 interlinear line a run of its own); a pair glued to a note (43(bottom ...), p. 3 l. 11) split from it; the pairs 'fen' the reading leaves as […] after 'die' a hole. 253 of 256 reading words are the key's output (98.8%; 1,010 of 1,014 valued signs). Four unmarked differences bracketed, no letter changed: heb[t] (pairs hebf), [a]ntwoort (pairs yntwoort, the 1-for-4 slip), [de] Sitter (no sign for de) and zelve [n]og (an r the reading leaves out); dated notes added to both readings. Now every difference is marked (replay: reproduces).", "result": "worked"}
  ],
  "outcome": {
   "method": "read after matching with key from external sources",

@@ -34,15 +34,16 @@ def vals(t):
 
 def reading_stream(text):
     R = []
-    for w in re.findall(r'\{[^}]*\}|\[[^\]]*\]|[^\s|,.;:]+', text):
+    for w in re.findall(r'\{[^}]*\}|\[(?:[a-z]{3}|\?)\]|[^\s|,.;:]+', text):
         if w.startswith('{'):
             m = re.fullmatch(r'\{/(\d+)/\}', w)
             R += [(c, True) for c in m.group(1)] if m else [('\x01', False)]
-        elif w.startswith('['):
+        elif re.fullmatch(r'\[(?:[a-z]{3}|\?)\]', w):   # a code group with no value, or [?] standing alone
             R.append(('\x01', False))
-        else:
-            bad = '[' in w
-            R += [(c, not bad) for c in norm(re.sub(r'\[\?\]|\{[^}]*\}', '', w))]
+        else:   # word[?] is doubtful; any other [ ] marks the reader's departure from the key, which the alignment
+                # with the key's decode already sees letter by letter, so the brackets themselves are dropped
+            bad = '[?]' in w
+            R += [(c, not bad) for c in norm(re.sub(r'\[\?\]|\{[^}]*\}|[\[\]]', '', w))]
     return R
 
 

@@ -1,5 +1,7 @@
 # The Koehler cryptograms (Abwehr, New York → Hamburg → Paris, February 1944) — attempted, skipped as intractable
 
+Status: attempted, open (closed from the evidence, 15 Sept 2026; status line added 9 Dec 2026). Not deciphered: the statistics exclude periodic, autokey and natural-language running-key systems; a mixed-tableau running key or a one-time pad remains, with no book and no crib. Reopens with the FBI Koehler file, Kahn's TNA source or the prayer book.
+
 Schmeh's Top 50 No. 47. Five letter-cipher messages (237, 178, 140, 140 and 229 letters; the one headed "137"
 has 140) are quoted in a German teleprinter letter: *An Abwehrleitstelle Frankreich, Paris Funkstelle — Sofort
 vorlegen! — Betr.: Koehler*. David Kahn published them in *Cryptologia* 5(2), April 1981, from a copy in the

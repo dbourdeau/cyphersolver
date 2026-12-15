@@ -1,0 +1,228 @@
+# qinghong1909: Qing 洪 (Hong) code book, partial. Code -> character.
+#  H1-A / H1-B: frozen key (frozen/H1_hong_key.tsv) from catalogue 7150 aligned with its printed text (愚齋存稿 卷23 附 電奏補遺); A = 2+ consistent occurrences, B = one. Passed the held-out test on 7144, 7148, 7153 (7145 undecided).
+#  H1r-*: four codes from the re-derivation on the settled (two-reader) transcription; not separately tested.
+#  DOUBTFUL marks the entries whose code meets a different character elsewhere in 7150 (scripts/selfcheck_7150.py).
+#  Grade B entries can be wrong (e.g. 0005 is 上 in 7150 '上海', H1 kept 球 from a mis-aligned place).
+code	character	layer	evidence
+0001	一	H1-A	3 occurrence(s) in 7150; confirmed by the settled transcription; collision dropped: 增,去
+0002	丁	H1-A	2 occurrence(s) in 7150; confirmed by the settled transcription
+0003	七	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+0004	三	H1-A	3 occurrence(s) in 7150; confirmed by the settled transcription
+0005	球	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription; collision dropped: 上; DOUBTFUL: in 上海 (7150 p. 44 row 5) the print has 上; H1 keeps 球 from one misaligned place
+0009	不	H1-A	5 occurrence(s) in 7150; confirmed by the settled transcription
+0024	主	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+0033	事	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+0044	之	H1-A	4 occurrence(s) in 7150; confirmed by the settled transcription
+0051	乘	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+0075	中	H1-A	3 occurrence(s) in 7150; confirmed by the settled transcription
+0083	參	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+0125	出	H1-A	2 occurrence(s) in 7150; confirmed by the settled transcription
+0144	遽	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription; DOUBTFUL: aligned to 亦 at part 04 p. 46 row 8 (亦允行); 遽 rests on one place
+0150	充	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+0161	又	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+0181	卮	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+0213	公	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+0231	免	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+0240	優	H1-B	1 occurrence(s) in 7150; not confirmed: group unsettled in the second transcription
+0299	到	H1-A	2 occurrence(s) in 7150; confirmed by the settled transcription
+0345	漏	H1-A	2 occurrence(s) in 7150; confirmed by the settled transcription
+0348	債	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+0371	人	H1-A	3 occurrence(s) in 7150; confirmed by the settled transcription
+0385	他	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+0392	以	H1-A	4 occurrence(s) in 7150; confirmed by the settled transcription
+0421	何	H1-A	2 occurrence(s) in 7150; confirmed by the settled transcription
+0426	似	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+0441	德	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+0456	來	H1-A	4 occurrence(s) in 7150; confirmed by the settled transcription
+0469	係	H1-A	2 occurrence(s) in 7150; confirmed by the settled transcription
+0474	後	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+0508	伏	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+0532	偷	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+0553	催	H1-B	1 occurrence(s) in 7150; not confirmed: group unsettled in the second transcription
+0589	心	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription; DOUBTFUL: one place; at part 04 p. 44 row 8 (助我之心) both readers read 3?51/3?71 for 心
+0590	儘	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+0602	加	H1-A	5 occurrence(s) in 7150; confirmed by the settled transcription
+0610	助	H1-A	2 occurrence(s) in 7150; confirmed by the settled transcription
+0624	動	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+0664	准	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+0674	外	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+0676	法	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription; collision dropped: 亦; DOUBTFUL: aligned to 亦 in 7150 (part 04 p. 45 row 7)
+0691	十	H1-A	2 occurrence(s) in 7150; confirmed by the settled transcription
+0701	飭	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+0711	二	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+0714	五	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+0715	云	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+0731	口	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+0733	只	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+0738	可	H1-A	8 occurrence(s) in 7150; confirmed by the settled transcription
+0751	各	H1-A	7 occurrence(s) in 7150; confirmed by the settled transcription
+0752	名	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+0754	同	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+0765	否	H1-A	2 occurrence(s) in 7150; confirmed by the settled transcription
+0812	員	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+0839	商	H1-A	2 occurrence(s) in 7150; confirmed by the settled transcription
+0948	或	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+0949	強	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+1026	將	H1-A	2 occurrence(s) in 7150; confirmed by the settled transcription
+1031	對	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+1074	如	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+1077	好	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+1121	土	H1-B	1 occurrence(s) in 7150; not confirmed: group unsettled in the second transcription
+1175	院	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+1180	進	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+1211	大	H1-A	6 occurrence(s) in 7150; confirmed by the settled transcription
+1218	失	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+1225	奉	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+1227	代	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+1253	年	H1-A	2 occurrence(s) in 7150; confirmed by the settled transcription
+1272	府	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+1332	官	H1-A	2 occurrence(s) in 7150; confirmed by the settled transcription
+1334	定	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+1343	宣	H1-A	2 occurrence(s) in 7150; confirmed by the settled transcription; collision dropped: 奏; DOUBTFUL: aligned to 奏 at part 05 p. 2 row 8
+1347	家	H1-A	2 occurrence(s) in 7150; confirmed by the settled transcription
+1353	宗	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+1358	總	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+1376	實	H1-A	3 occurrence(s) in 7150; confirmed by the settled transcription
+1392	少	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+1402	律	H1-B	1 occurrence(s) in 7150; not confirmed: group unsettled in the second transcription
+1453	布	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+1462	尤	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+1472	廷	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+1682	已	H1-A	4 occurrence(s) in 7150; confirmed by the settled transcription
+1695	因	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+1696	政	H1-B	1 occurrence(s) in 7150; not confirmed: group unsettled in the second transcription
+1709	國	H1-A	18 occurrence(s) in 7150; confirmed by the settled transcription
+1721	土	H1r-A	added when H1 was re-derived from the settled transcription (replaces a one-digit misreading in H1)
+1734	均	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+1810	場	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+1907	及	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+1946	我	H1-A	2 occurrence(s) in 7150; confirmed by the settled transcription
+1950	成	H1-A	2 occurrence(s) in 7150; confirmed by the settled transcription
+2015	抽	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+2019	抵	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+2049	按	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+2121	提	H1-A	4 occurrence(s) in 7150; confirmed by the settled transcription
+2215	操	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+2221	據	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+2225	擬	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+2324	決	H1-B	1 occurrence(s) in 7150; not confirmed: group unsettled in the second transcription
+2328	決	H1r-B	added when H1 was re-derived from the settled transcription (replaces a one-digit misreading in H1)
+2397	洋	H1-A	5 occurrence(s) in 7150; confirmed by the settled transcription
+2410	派	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+2420	所	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+2447	海	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+2497	減	H1-A	2 occurrence(s) in 7150; confirmed by the settled transcription
+2659	激	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+2772	次	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+2774	但	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+2823	特	H1-A	4 occurrence(s) in 7150; confirmed by the settled transcription
+2842	有	H1-A	3 occurrence(s) in 7150; confirmed by the settled transcription
+2851	朝	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+2872	收	H1-A	2 occurrence(s) in 7150; confirmed by the settled transcription; DOUBTFUL: aligned to 上 at part 04 p. 46 row 13
+2876	政	H1r-B	added when H1 was re-derived from the settled transcription (replaces a one-digit misreading in H1)
+2877	放	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+2900	數	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+2933	此	H1-A	3 occurrence(s) in 7150; confirmed by the settled transcription
+2940	歸	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+2942	於	H1-A	3 occurrence(s) in 7150; confirmed by the settled transcription
+2965	為	H1-A	4 occurrence(s) in 7150; confirmed by the settled transcription
+2972	本	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+2974	雖	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription; DOUBTFUL: aligned to 本 at part 05 p. 1 row 8
+3008	果	H1-A	2 occurrence(s) in 7150; confirmed by the settled transcription
+3053	查	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+3149	地	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+3190	業	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+3259	機	H1-A	3 occurrence(s) in 7150; confirmed by the settled transcription
+3288	別	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+3340	殊	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+3381	日	H1-A	2 occurrence(s) in 7150; confirmed by the settled transcription
+3383	旨	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+3384	早	H1-A	2 occurrence(s) in 7150; confirmed by the settled transcription
+3402	愚	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+3419	是	H1-A	3 occurrence(s) in 7150; confirmed by the settled transcription
+3484	更	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+3489	曾	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription; DOUBTFUL: the print has 會 here (three readers of the image; 會 is 3493 elsewhere), not 曾; 曾 is inferred from the different code
+3493	會	H1-A	6 occurrence(s) in 7150; confirmed by the settled transcription
+3501	熱	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+3502	必	H1-A	2 occurrence(s) in 7150; confirmed by the settled transcription; collision dropped: 未; DOUBTFUL: aligned to 未 at part 05 p. 2 row 1 (the checker reads 3502 = 必 in 必可達到)
+3589	者	H1-B	1 occurrence(s) in 7150; not confirmed: group unsettled in the second transcription
+3744	懷	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+3883	煙	H1-A	5 occurrence(s) in 7150; confirmed by the settled transcription
+4006	短	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+4030	相	H1-A	2 occurrence(s) in 7150; confirmed by the settled transcription
+4033	省	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+4055	眾	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+4152	現	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+4154	理	H1-A	3 occurrence(s) in 7150; confirmed by the settled transcription
+4252	百	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+4271	立	H1-A	3 occurrence(s) in 7150; confirmed by the settled transcription
+4334	確	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+4508	禁	H1-A	5 occurrence(s) in 7150; confirmed by the settled transcription
+4656	稅	H1-A	5 occurrence(s) in 7150; confirmed by the settled transcription
+4662	種	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+4801	而	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+4814	說	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+4833	美	H1-A	3 occurrence(s) in 7150; confirmed by the settled transcription
+4875	聖	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+4990	杜	H1-B	1 occurrence(s) in 7150; not confirmed: group unsettled in the second transcription
+5007	與	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+5009	舉	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+5043	要	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+5111	自	H1-A	3 occurrence(s) in 7150; confirmed by the settled transcription
+5134	約	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+5147	紙	H1-A	3 occurrence(s) in 7150; confirmed by the settled transcription
+5180	絕	H1-A	2 occurrence(s) in 7150; confirmed by the settled transcription
+5209	經	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+5271	縱	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+5318	續	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+5331	臣	H1-A	2 occurrence(s) in 7150; confirmed by the settled transcription
+5396	能	H1-A	4 occurrence(s) in 7150; confirmed by the settled transcription
+5471	至	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+5490	候	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+5511	行	H1-A	3 occurrence(s) in 7150; confirmed by the settled transcription; collision dropped: 允; DOUBTFUL: 行 at 現行 (two readers) but aligned to 允 in 亦允行
+5575	英	H1-A	3 occurrence(s) in 7150; confirmed by the settled transcription
+5578	若	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+5645	莫	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+5691	葡	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+5819	藉	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+5822	藥	H1-A	5 occurrence(s) in 7150; confirmed by the settled transcription
+5823	第	H1-B	1 occurrence(s) in 7150; not confirmed: group unsettled in the second transcription
+5833	第	H1r-B	added when H1 was re-derived from the settled transcription (replaces a one-digit misreading in H1)
+5878	等	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+5893	答	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+5952	簡	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+6107	趁	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+6122	重	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+6151	足	H1-A	2 occurrence(s) in 7150; confirmed by the settled transcription
+6369	貨	H1-A	2 occurrence(s) in 7150; confirmed by the settled transcription
+6408	賣	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+6421	贊	H1-A	2 occurrence(s) in 7150; confirmed by the settled transcription
+6611	見	H1-A	2 occurrence(s) in 7150; confirmed by the settled transcription
+6672	造	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+6701	達	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+6708	遞	H1-A	2 occurrence(s) in 7150; confirmed by the settled transcription
+6726	欲	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+6729	還	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+6756	辦	H1-A	3 occurrence(s) in 7150; confirmed by the settled transcription
+6757	然	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+6762	訂	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+6803	詢	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+6811	該	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+6831	語	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+6832	誠	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+6851	論	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+6853	請	H1-A	2 occurrence(s) in 7150; confirmed by the settled transcription; collision dropped: 裁,即; DOUBTFUL: aligned to 即 and 裁 elsewhere in 7150
+6855	諒	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+6931	議	H1-A	5 occurrence(s) in 7150; confirmed by the settled transcription
+6935	譽	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+7021	長	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+7071	非	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+7086	開	H1-A	2 occurrence(s) in 7150; confirmed by the settled transcription
+7174	陸	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+7269	銷	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+7452	頃	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+7457	項	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+7488	願	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+7620	電	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+7767	鬆	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription
+8091	邀	H1-B	1 occurrence(s) in 7150; confirmed by the settled transcription

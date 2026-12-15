@@ -1,0 +1,21 @@
+# UNITÉ 26r.1
+
+## Record chains_all.json : 26r.1
+- style: "short angular signs: check marks, V/K with bar, bar-and-hook, 'mh'-loop, numeral-like 5, 3, 2, d-hook, comb with cross-stroke; dotted stem dividers"
+- red_gloss: false
+- technique_note: "26r l.1 opens with ومن ذلك ايضا ('and of that kind likewise') followed by the first 6 signs; 26r l.8: fa-halaltu dhalika sari'an wa-huwa = 'I solved that quickly, and it is'"
+- notes: "Segmenter line 1 (Arabic) = page l.1 heading + 6 signs counted by eye (signs_per_line[0] is by eye); segmenter lines 2-7 = page lines 2-7. On l.5 the segmenter took a 'Λ' sign for a divider (its count there 10 signs, 4 dividers; by eye 11 and 3)."
+- fit_check: "fits: 74 signs by eye (segmenter misses l.1, which it classes as Arabic because of the heading, and counts one dotted divider on l.2 as a sign; one sign on l.4 boxed twice) vs 75 letters; about 19-20 dividers vs 20 words."
+- answered: "yes"
+- plaintext.text: "لعبدك وعد قد تقدم ذكره فاوله اجر وآخره شكر / وقد جمعت فيك المكارم كلها فما لك عن تاخير مكرمة عذر"
+
+## Ligne keys_eye/REPORT.md
+| 26r.1 | 74 | 75 | 74 | 19 | 3 | 100.0% / 100.0% (71 occ.) | n/a | consistent; ه of وآخره not written |
+
+## keys_eye/26r.1.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 74
+- letters: 75
+- measures: {"signs_total": 74, "letters_total": 75, "words": 20, "groups": 19, "aligned_pairs": 74, "surplus_signs": 0, "dropped_letters": 1, "shapes": 19, "singleton_shapes": 3, "singletons": ["S17", "S19", "S3"], "repeated_occurrences": 71, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "key consistent: 74 signs for 75 letters, 71/71 repeated occurrences one letter per shape, 19 shapes = 19 letters, no homophones; the one dropped letter is the ه of وآخره (enciphered و ا خ ر, then a divider)."
+- notes: ["Text as enciphered: لعبدك وعد قد تقدم ذكره فاوله اجر وآخر[ه] شكر / وقد جمعت فيك المكارم كلها فما لك عن تاخير مكرمه عذر. وآخره has four signs (Fh Ql | Ay XB across the line end) before the divider; Ay is خ again in تاخير.", "Counts by eye: 6, 12, 10, 11, 11, 11, 13 = 74 (record by eye 74). 19 dividers for the 19 word ends inside the text, every one in place (none after the last word).", "The first sign of l.6 (ك of كلها) is faded at the margin; read as the d-hook."]

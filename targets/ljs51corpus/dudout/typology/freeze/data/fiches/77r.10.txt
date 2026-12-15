@@ -1,0 +1,21 @@
+# UNITÉ 77r.10
+
+## Record chains_all.json : 77r.10
+- style: "a denser alphabet of numeral and loop signs: 8, 6, 3/٣, ٢, V, d/ك-like hooks, a flat comb (three bars), a pin with circles, a double bar; dividers a stroke with three dots above"
+- red_gloss: false
+- technique_note: "intro 77r l.8-9: والمترجمات التي وعدت بذكرها منها ما كتبه القاضي صدر الدين ابن قاضي القضاة الحنفي وارسله على هذه الترجمة ('and of the ciphers I promised to mention: what the qadi Sadr al-Din, son of the Hanafi chief qadi, wrote and sent in this cipher'); after the block 77v l.2-4: فحللته في الحال لسهولته وكتبته وارسلته على يد الذي [?] وهو الشيخ برهان الدين القدسي الحنفي امام ملك الامرا بالشام اليوم وهو ('I solved it at once because it was easy, wrote it out and sent it by the hand of ... the shaykh Burhan al-Din al-Qudsi al-Hanafi, imam of the malik al-umara' in Syria today; and it is')."
+- notes: "A small worm hole beside a divider on 77r l.13. Clean otherwise."
+- fit_check: "fits exactly: 85 signs vs 85 letters, 23 groups vs 23 words, group by group equal (5,3,6,3,3,4,3,4,2,2,3,3,4,5,2,4,4,5,4,2,6,4,4)."
+- answered: "yes"
+- plaintext.text: "حبيبي على الدنيا اذا غبت وحشة فيا قمري قل لي متى انت طالع / سروري ان تبقى بخير وغبطة واني من الدنيا بذلك قانع"
+
+## Ligne keys_eye/REPORT.md
+| 77r.10 | 85 | 85 | 85 | 22 | 4 | 98.8% / 98.8% (81 occ.) | n/a | partly consistent: the upright-bowl label takes م three times and ك in بذلك. Two figure-eight variants write ب. |
+
+## keys_eye/77r.10.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 85
+- letters: 85
+- measures: {"signs_total": 85, "letters_total": 85, "aligned_pairs": 85, "shapes": 22, "singleton_shapes": 4, "repeated_occurrences": 81, "consistency_letter": 0.9876543209876543, "consistency_skeleton": 0.9876543209876543, "letters_with_two_or_more_shapes": {"ب": ["S2", "S4"]}}
+- verdict: "partly consistent: the upright-bowl label takes م three times and ك in بذلك. Two figure-eight variants write ب."
+- notes: "The broad open-top ʿayn on l.11 stands between two dividers and supplies ف in فيا. The bent box opening 77r l.13 completes سروري from l.12. A divider after وغبطه marks the break before 77v. The ط-like final shape in بذلك and the م of قمري were compared enlarged: both have a tall left upright and a pointed return across the base. The first ب in حبيبي has a triangular upper loop, the second a narrow oval upper loop."

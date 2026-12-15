@@ -1,0 +1,15 @@
+JOINT K TEST v1.0 (6 Dec 2026): judge instructions. Give these to the reader word for word.
+
+You are judging handwritten signs from an old manuscript, one sign per image. Work only with the files in this folder. Do not open any other file or path, do not search the web, and do not run code that reads anything outside this folder.
+
+REFERENCE.jpg shows sure examples of six letters as this scribe writes them. Each row is one letter (k, g, o, l, h, d), and a letter may have more than one form.
+
+crops/ holds 101 images. Each shows one sign at its centre: neighbouring ink at the edges is not part of it. Take the crops in the order listed in ORDER.txt. For each one, compare the centre sign with the reference sheet and say which of the six letters it is. You must choose one of k, g, o, l, h, d for every image.
+
+Write ANSWERS.tsv with a header line (id, letter, confidence, note) and one row per crop:
+- id: the file name without .png;
+- letter: one of k, g, o, l, h, d;
+- confidence: 1 = guess, 2 = probable, 3 = sure;
+- note: up to ten words on the shape you relied on.
+
+Judge each image on its own shape. Do not try to make the letters spell anything. 101 rows exactly.

@@ -1,0 +1,22 @@
+# UNITÉ 96r.2
+
+## Record chains_all.json : 96r.2
+- style: "angular glyphs: a V with a bar (the most frequent sign, often closing a group: = ka'f/mim of the rhyme -akum?), double bar =, 3, C, loop-hooks, 8, a box on a stem"
+- red_gloss: false
+- technique_note: "96r l.1: ومنه ايضا مع ذلك ارتجالا ('and from him also, with that, impromptu'): the answer in cipher sent by the maqarr with the earlier verses. After the block l.11: فحلها مع ذلك وارسلها ومني [?]. 96v l.3-10: grammatical note on the verse: الاحسن تكرير حرف الجر فالاولى ان يقال باي وجه / وباي درع ولكنه ورد كقول الشاعر وهو من ابيات / كتاب سيبويه ... ومثله قراة حمزة في قوله تعالى ... والارحام بالجر; 96v l.11-13: وكتب لي المقر [?] المخدومي العلاي بسط الله ظلاله / مترجما جواب الابيات المتقدمة وارسله صحبتها ... (introduces the block on 97r)."
+- notes: "Plaintext runs over the page turn; the rhyme -akum (القاكم, اتوقاكم, الاكم, انقاكم, ابقاكم). The grammatical note on 96v quotes the verse's بأي وجه ... وأي درع."
+- fit_check: "fits approximately: 124 signs vs about 128 letters (ratio 0.97); not checked group by group. The difference is within the uncertainty of the unread words on 96v l.1 and of the segmenter count."
+- answered: "yes"
+- plaintext.text: "باي وجه القاكم واي درع اتوقاكم / مالي سوى عفوك يا سيدي فليس للمذنب الاكم / خلاصة الجوهر كنتم لذا من درنحوا [?] انقاكم / فلا تضيعوا عبدكم وارحموا احبابكم الرب وابقاكم"
+
+## Ligne keys_eye/REPORT.md
+| 96r.2 | 128 | 128 | 128 | 22 | 3 | 100.0% / 100.0% (125 occ.) | n/a | consistent: repeated groups resolve در بحر and the blessing احياكم; اتنقاكم is retained in its written sign order. |
+
+## keys_eye/96r.2.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 128
+- letters: 128
+- measures: {"signs_total": 128, "letters_total": 128, "aligned_pairs": 128, "shapes": 22, "singleton_shapes": 3, "repeated_occurrences": 125, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "consistent: repeated groups resolve در بحر and the blessing احياكم; اتنقاكم is retained in its written sign order."
+- notes: "The problematic line reads من در بحر, “from the pearls of the sea.” The three signs of بحر recur independently in عبدكم, وارحموا and الجوهر. The next word starts with three forms for ا ت ن on 96r l.7 before قاكم on l.8 (cf. the opposite middle order ن ت in كنتم). The normal word is انتقاكم, “he chose you”. The first verse gives اتلقاكم and اتوقاكم. In the last verse the wide horizontal double-bar is yāʾ: ا ح ي continues ا ك م on the next line, giving احياكم الرب وابقاكم, “may the Lord give you life and preserve you.” A divider splits ما لي."
+- fit_against_record_wording: "Read through every sign in the four verses, including the three letters in بحر and the long yāʾ at the far left of line 9. The black spellings اتلقاكم and اتنقاكم preserve all their signs; the record had القاكم, a doubtful درنحوا, انقاكم and احبابكم."

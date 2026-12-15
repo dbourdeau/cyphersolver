@@ -1,0 +1,36 @@
+# Corrections layer over trans_final/ (WAINUT's transcription), 1 Dec 2026. Decision by Daniel Bourdeau, 1 Dec 2026:
+# adopt the places where both of Harumi-Matsuba's image readers (Claude Sonnet and OpenAI Codex, blind two-choice or
+# write-what-you-see questions on crops of the Cleveland images) side with his transcription against WAINUT's: the 24
+# rows of matsuba/data/image_check_wainut.tsv with image_supports = "this transcription" (issue #253, comment of
+# 10 Nov 2026; his commit 9f8722f). Located here by aligning matsuba/data/tr1.txt with trans_final/ page by page.
+# trans_final/, reading/, key_final.txt (WAINUT) and matsuba/ (Harumi-Matsuba) are not changed; this file and
+# scripts/corrections_2026-12-01.py are the layer. The images were not looked at here: the judgments are the two AI readers'.
+# page = image number; word = index of the cipher word on the page (0-based, as scripts/parse.py counts them);
+# pos = index of the number in that word; old = WAINUT's token; new = the corrected token(s), comma-separated;
+# row = page and line of the matsuba row; reading_after = the marked reading of the word after the correction
+# (WAINUT's marking conventions, check_marks.py); "=" keeps WAINUT's reading token.
+page	word	pos	old	new	row	reading_after	note
+01	26	0	79	70	p01 L10 one-for-one 70/79	natur[e]	was {r>n}atur[e]: 70 = n, now clean
+02	22	3	79	89	p02 L12 one-for-one 89/79	nat[i]v[e]s	was [?natives]: 89 = u(v) gives natus, natives with omitted i, e: now clean
+02	19	2	41	1	p02 L10 one-for-one 1/41	=	reading token unchanged
+04	26	0	96	90	p04 L12 one-for-one 90/96	{n>d}[e]clar[e]d	was d[e]clar[e]d: 90 = n where declared needs d, now a changed letter (writer's slip)
+07	17	4	98	96	p07 L10 one-for-one 96/98	[e]xcit{d>e}d	was [e]xcit{i>e}d: 96 = d where e is needed, still a changed letter
+07	26	3	37	87	p07 L11 one-for-one 87/37	sition	was sit{a>i}on: 87 = i, now clean
+07	34	3	30	20	p07 L15 one-for-one 20/30	a{o>}n{r>d}	was a{o>}nd: 20 = r where and needs d (as at regard, solicitude, discharged), now a changed letter
+08	9	3		40	p08 L5 span: 40 only in his (inserted before pos 3)	=	reading token unchanged
+08	13	4	2401	2,401	p08 L7 one-for-one 2/24 (WAINUT 2401 read as 24,01; his 2 40.; WAINUT's 401 = e kept)	[e]xcit{m>}e	was [e]xcit[e] with 2401 dropped as a four-digit group: 2 = m dropped, 401 = e; signs dropped only
+10	19	1	9	89	p10 L11 one-for-one 89/9	=	reading token unchanged
+11	27	1	30	80	p11 L13 one-for-one 80/30	r[e]{n>c}[e]nt	was r[e]{d>c}[e]nt: 80 = n in the frozen key (c in the text), still a changed letter
+13	16	0		6	p13 L10 span: 6 only in his (inserted before pos 0)	{v>}m{h>}{f>}ost	was m{h>}{f>}ost: inserted 6 = v dropped; signs dropped only, as before
+14	17	2	152	15,2	p14 L4 span: a separate 2 (WAINUT 152)	=	reading token unchanged
+14	22	3	65	85	p14 L5 one-for-one 85/65	pr[e]s[e]rvation_a{o>}n{n>d}{o>}	was pr[e]s{c>e}[r]vation_a{o>}n{n>d}{o>}: 85 = r, one change fewer; still a changed letter (n>d)
+15	22	4	48	43	p15 L9 one-for-one 43/48	m[e]{?>m}oir	was m[e]{?>m}oi{b>r}: 43 = r, one change fewer; still a changed letter (?>m)
+17	6	6	70	90	p17 L3 one-for-one 90/70	=	reading token unchanged
+17	16	0	104	10,4	p17 L7 span: a separate 4 (WAINUT 104)	{t>}my{o>}	was {?>m}y{o>}: 104 split 10 = t (dropped) and 4 = m; now signs dropped only
+17	29	1	81	51	p17 L12 one-for-one 51/81	charg[e]	was c{t>h}arg[e]: 51 = h, now clean
+17	44	2	831	83,1	p17 L16 span: a separate 1 (WAINUT 831; his 83 1 30.)	=	reading token unchanged
+18	11	2	63	68	p18 L4 one-for-one 68/63	b{v>}l[e]s[s][i]ngs	was b{v>l}[e]{p>s}s[i]ngs: 68 = l, 67 dropped, doubled s supplied; now signs dropped only
+18	22	3	173	73	p18 L9 one-for-one 73/17 (WAINUT 173)	=	reading token unchanged
+18	24	9	96	90	p18 L10 one-for-one 90/96	=	reading token unchanged
+19	5	0	73	78	p19 L3 one-for-one 78/73	=	reading token unchanged
+19	30	0	86	36	p19 L13 one-for-one 36/86	=	reading token unchanged

@@ -1,0 +1,706 @@
+# Cross-table audit: key375_v4 (598 codes) vs dudout/table375_K2.json (680 cells)
+# Overlap: 581 | Agree unique: 572 | Agree in K2 multi-value cell: 5 | Total agree: 577/581 (99.31%) | Disagree: 4
+# Only in v4: 17 (15 from f.0754; 1 I/895 from 5012 k=4; 1 II/112 from 3902 k=103 digit diff vs II/712)
+# Only in K2: 99 (56 from 519; 37 from 4166; 3 from 4166+519; 1 I/292 5015 k=90; 1 I/207 5012 k=66; 1 II/712 3902 k=103)
+# Union: 697 cells. Digit agreement across all 7 letters: 1,430/1,432 triples (99.86%), 4,296/4,298 digits (99.95%).
+# Diagnosis of K2 12 non-е-initial multi-code bigrams (19/31 е* vs 12/31 non-е*):
+#   7 collapse to typos/errata/slips/digit variants: I/н- (199=л-), II/ос (245=ас), II/ыо (268=ыа), II/ве (160=вс), II/да (308=ма), II/ар (728=ур/ар), I/-е (292 vs 293).
+#   5 are genuine non-е homophones in Key 375: I/ач (133,207), II/яп (129,246), II/а- (750,804), I/-- (276,916), II/-- (483,938).
+rank	code	v4_bigram	v4_sources	K2_bigrams	K2_sources	status	notes
+1	001			ем	4166	only_K2	
+1	007	кя	5012	кя	5012	agree_unique	
+1	008	га	5015	га	5015	agree_unique	
+1	009			ср	519	only_K2	
+1	013	н-	5078,3902	н-	3902,5078	agree_unique	
+1	015	ую	4945	ую	4166	agree_unique	
+1	016	оь	3902	оь	3902	agree_unique	
+1	018	ос	5012,3902	ос	3902,5012,519	agree_unique	
+1	020	р-	5078,5015,3902	р-	3902,5015,5078	agree_unique	
+1	021	ес	5078,3902	ес	3902,5078,519	agree_unique	
+1	023	лн	5012	лн	5012	agree_unique	
+1	025	рн	5078,5015	рн	5015,5078	agree_unique	
+1	026	рь	3902	рь	3902	agree_unique	
+1	027	иб	5015	иб	5015	agree_unique	
+1	028	ас	3902	ас	3902,519	agree_unique	
+1	029	ьр	5012	ьр	5012	agree_unique	
+1	031	ею	3902	ею	3902	agree_unique	
+1	032	ра	3902	ра	3902,519	agree_unique	
+1	034	кд	5012	кд	5012	agree_unique	
+1	035	мц	5078	мц	5078	agree_unique	
+1	040	аь	5078	аь	5078	agree_unique	
+1	041	тд	5078	тд	5078	agree_unique	
+1	042			аф	4166	only_K2	
+1	047	гв	5015	гв	5015	agree_unique	
+1	053			ни	4166	only_K2	
+1	056	б-	4945			only_v4	new code from f.0754 (Circular No. 4945)
+1	064	-п	5015,5012	-п	5012,5015,519	agree_unique	
+1	068			дь	4166	only_K2	
+1	069	иц	5078	иц	5078	agree_unique	
+1	070	ан	5078	ан	5078	agree_unique	
+1	072	от	3902,4945	от	3902	agree_unique	
+1	079	нб	5015	нб	5015	agree_unique	
+1	083	вс	3902	вс	3902	agree_unique	
+1	091	фр	5078	фр	5078	agree_unique	
+1	093	хы	5078	хы	5078	agree_unique	
+1	095	ти	5078,5015,3902	ти	3902,5015,5078	agree_unique	
+1	096	ц-	5078	ц-	5078	agree_unique	
+1	097	ич	5012	ич	5012	agree_unique	
+1	107	рз	5078	рз	5078	agree_unique	
+1	108	е-	3902,4945	е-	3902,519	agree_unique	
+1	109	оа	5078,5015,5012,3902	оа	3902,4166,5012,5015,5078,519	agree_unique	
+1	111	ьг	3902	ьг	3902	agree_unique	
+1	122	ця	3902	ця	3902	agree_unique	
+1	123	тп	5078	тп	5078	agree_unique	
+1	126	еп	5012	еп	5012	agree_unique	
+1	130	рс	3902,4945	рс	3902,519	agree_unique	
+1	133	ач	5015	ач	5015	agree_unique	
+1	135	чь	5012,3902	чь	3902,5012	agree_unique	
+1	139	рп	5078,5012	рп	5012,5078	agree_unique	
+1	155	а-	5078,5012,3902,4945	а-	3902,5012,5078,519	agree_unique	
+1	156	ао	5078,5012	ао	5012,5078,519	agree_unique	
+1	162	нд	3902	нд	3902	agree_unique	
+1	165	шб	5078	шб	5078	agree_unique	
+1	167	ео	5015,3902,4945	ео	3902,5015	agree_unique	
+1	168			-ц	4166	only_K2	
+1	169	фх	5078	фх	5078	agree_unique	
+1	173			еу	519	only_K2	
+1	174	тл	5078,5015,3902	тл	3902,5015,5078	agree_unique	
+1	176	и-	5015,3902	и-	3902,4166,5015	agree_unique	
+1	177	иф	3902	иф	3902	agree_unique	
+1	179	-с	5078,5012,3902,4945	-с	3902,4166,5012,5078	agree_unique	
+1	180	ен	5012	ен	4166,5012	agree_unique	
+1	182	ум	3902	ум	3902	agree_unique	
+1	183	мр	5012,3902	мр	3902,5012,519	agree_unique	
+1	185	ин	5078,5012	ин/ип	5012,5015,5078	agree_in_K2_multi	v4 quarantines 5015 k=28 clerk slip (п->н); K2 keeps both
+1	187	ых	5012	ых	5012	agree_unique	
+1	188	иы	5015,5012	иы	5012,5015	agree_unique	
+1	189	яг	3902	яг	3902,4166	agree_unique	
+1	191	с-	5012,3902,4945	с-	3902,4166,5012,519	agree_unique	
+1	193	вв	5012	вв	4166,5012	agree_unique	
+1	199	л-	3902	н-	3902	disagree	dudout p3902 typo ("вашня" for "июля" at 3902 k=24); causes false K2 multi-code bigram I/н-
+1	200	ня	3902	ня	3902	agree_unique	
+1	202	,т	5078	,т	5078	agree_unique	
+1	206			ез	4166,519	only_K2	
+1	207			ач	5012	only_K2	from 5012 k=66 (ач); over-quarantined in v2/v4, genuine non-е homophone alongside I/133
+1	209	пт	5078,5015	пт	5015,5078,519	agree_unique	
+1	213			ии	4166	only_K2	
+1	214	аб	5078	аб	5078	agree_unique	
+1	217	ьь	5078	ьь	5078	agree_unique	
+1	218	ми	3902	ми	3902,4166	agree_unique	
+1	219	ио	5015,3902,4945	ио	3902,5015,519	agree_unique	
+1	221	-г	5015	-г	5015	agree_unique	
+1	225			мв	4166	only_K2	
+1	226	,к	5078	,к	5078	agree_unique	
+1	227	гн	5078	гн	4166,5078,519	agree_unique	
+1	228	аж	5012	аж	5012	agree_unique	
+1	231	оо	5015,3902	оо	3902,5015,519	agree_unique	
+1	239	оы	3902	оы	3902,519	agree_unique	
+1	240	цв	3902	цв	3902	agree_unique	
+1	241	ым	3902	ым	3902	agree_unique	
+1	243	ед	5078,5012	ед	5012,5078	agree_unique	
+1	245			ьд	4166	only_K2	
+1	246			лр	519	only_K2	
+1	249	як	5078	як	5078	agree_unique	
+1	250	рв	5012,3902,4945	рв	3902,5012	agree_unique	
+1	253	ям	5012	ям	5012,519	agree_unique	
+1	256	сь	3902	сь	3902	agree_unique	
+1	257	ся	3902	ся	3902,519	agree_unique	
+1	258	м-	5012,3902	м-	3902,4166,5012,519	agree_unique	
+1	260	ве	5015,3902	ве	3902,5015,519	agree_unique	
+1	263			по	519	only_K2	
+1	266	ем	3902	ем	3902	agree_unique	
+1	269	ьм	3902	ьм	3902	agree_unique	
+1	270	фз	5078	фз	5078	agree_unique	
+1	271	нз	5078	нз	5078	agree_unique	
+1	272	дм	5015	дм	5015	agree_unique	
+1	274	нь	5078,5012	нь	5012,5078	agree_unique	
+1	276	--	5078,5015,3902,4945	--	3902,5015,5078,519	agree_unique	
+1	278	ая	5078	ая	5078	agree_unique	
+1	284	е,	5078	е,	5078	agree_unique	
+1	287	на	5078	на	5078	agree_unique	
+1	288			да	519	only_K2	
+1	291	ыи	5078	ыи	5078	agree_unique	
+1	292			-е	5015	only_K2	from 5015 k=90 digit variant 292 vs 293 (K2-errata line 18)
+1	293	-е	5078,5015,5012,3902,4945	-е	3902,5012,5078,519	agree_unique	
+1	294	ат	3902	ат	3902	agree_unique	
+1	297	ло	5015	ло	5015	agree_unique	
+1	300	нф	5078	нф	5078	agree_unique	
+1	303	ыс	3902	ыс	3902,4166	agree_unique	
+1	304			ир	519	only_K2	
+1	306	,а	5078	,а	5078	agree_unique	
+1	308	уи	5078	уи	5078	agree_unique	
+1	310	тч	5078	тч	5078	agree_unique	
+1	313	ел	3902	ел	3902	agree_unique	
+1	316	мт	3902	мт	3902,4166	agree_unique	
+1	319	ие	5078,5015,3902	ие	3902,5015,5078,519	agree_unique	
+1	320	вп	5078	вп	5078	agree_unique	
+1	325	о-	5078,5015,3902	о-	3902,5015,5078	agree_unique	
+1	326	ол	5078	ол	5078,519	agree_unique	
+1	327	гш	3902	гш	3902	agree_unique	
+1	329	д-	5078	д-	5078	agree_unique	
+1	332	сс	5012	сс	4166,5012	agree_unique	
+1	336	ае	5078,5015,5012,3902,4945	ае	3902,5012,5015,5078,519	agree_unique	
+1	338	бн	5078	бн	5078	agree_unique	
+1	340	ля	5078	ля	5078	agree_unique	
+1	343			цр	519	only_K2	
+1	345	рб	5078,5012	рб	5012,5078	agree_unique	
+1	350	ят	3902	ят	3902	agree_unique	
+1	352	сщ	3902	сщ	3902	agree_unique	
+1	353	дя	3902	дя	3902	agree_unique	
+1	354	ящ	4945			only_v4	new code from f.0754 (Circular No. 4945)
+1	360	-в	3902	-в	3902,519	agree_unique	
+1	361	ищ	5078	ищ	5078	agree_unique	
+1	362	ев	5015,3902	ев	3902,5015	agree_unique	
+1	364	он	5078,3902,4945	он	5078	agree_unique	
+1	367	еб	5078,3902	еб	3902,5078	agree_unique	
+1	368	ор	5015	ор	5015	agree_unique	
+1	369	нм	5012,3902	нм	3902,5012	agree_unique	
+1	370	мз	3902	мз	3902	agree_unique	
+1	371			ер	519	only_K2	
+1	376	хс	5078,5015	хс	5015,5078	agree_unique	
+1	379	яа	3902	яа	3902	agree_unique	
+1	387			-м	519	only_K2	
+1	392	-т	5078,5012,3902	-т	3902,4166,5012,5078,519	agree_unique	
+1	394	мс	5015,4945	мс	5015	agree_unique	
+1	396	ги	5078	ги	5078	agree_unique	
+1	397	ьп	3902	ьп	3902	agree_unique	
+1	400	си	5078,5012,3902,4945	си	3902,5012,5078,519	agree_unique	
+1	403	тз	3902	тз	3902	agree_unique	
+1	405	иа	5078,3902	иа	3902,5078,519	agree_unique	
+1	407	еы	3902	еы	3902	agree_unique	
+1	411			кт	4166	only_K2	
+1	416	еч	5012	еч	5012	agree_unique	
+1	418	-д	3902	-д	3902,519	agree_unique	
+1	419	кь	3902	кь	3902	agree_unique	
+1	422	оп	5078	оп	5078	agree_unique	
+1	427	-и	5078,5015,3902,4945	-и	3902,5015,5078,519	agree_unique	
+1	428	яи	5012,3902	яи	3902,5012	agree_unique	
+1	429	мо	5015,3902	мо	3902,5015,519	agree_unique	
+1	430	ре	3902	ре	3902,519	agree_unique	
+1	432			вк	519	only_K2	
+1	433	ть	5015	ть	5015	agree_unique	
+1	436			аа	4166	only_K2	
+1	447	лх	5078	лх	5078	agree_unique	
+1	449	оя	3902,4945	оя	3902,4166,519	agree_unique	
+1	454	ьо	3902	ьо	3902,519	agree_unique	
+1	455	вт	5012	вт	4166,5012	agree_unique	
+1	456	пы	5078	пы	5078	agree_unique	
+1	458	ое	5012,3902	ое	3902,5012,519	agree_unique	
+1	460	ер	3902	ер	3902	agree_unique	
+1	461	тр	5012,3902	тр	3902,5012	agree_unique	
+1	463	тм	5012	тм	5012	agree_unique	
+1	468	ау	5078	ау	5078,519	agree_unique	
+1	471	ет	5078	ет	5078	agree_unique	
+1	472	ча	5078	ча	5078	agree_unique	
+1	475	.д	5012	.д	5012	agree_unique	
+1	477	ув	3902	ув	3902	agree_unique	
+1	479	ю-	5078	ю-	5078	agree_unique	
+1	480	нр	5078,3902	нр	3902,5078	agree_unique	
+1	482	уо	3902	уо	3902	agree_unique	
+1	483	ч,	5078,5012	ч,	5078	agree_unique	
+1	495	тс	5015,3902	тс	3902,5015	agree_unique	
+1	496			дд	4166	only_K2	
+1	497	ид	5012,3902	ид	3902,5012	agree_unique	
+1	501	е-	3902	е-	3902	agree_unique	
+1	504	еа	5012,3902	еа	3902,5012	agree_unique	
+1	505	дв	5015	дв	5015	agree_unique	
+1	506			цо	519	only_K2	
+1	507	гч	5012	гч	5012	agree_unique	
+1	508	нк	3902	нк	3902	agree_unique	
+1	509	рл	5012	рл	5012	agree_unique	
+1	510	сн	5015	сн	4166,5015	agree_unique	
+1	512	в-	3902,4945	в-	3902,4166,519	agree_unique	
+1	513			еи	519	only_K2	
+1	515	ет	5012	ет	5012,519	agree_unique	
+1	517	сл	5012	сл	5012,519	agree_unique	
+1	522	лв	5078	лв	5078	agree_unique	
+1	523	пи	5078	пи	5078	agree_unique	
+1	524	юа	5078	юа	5078	agree_unique	
+1	525	уе	5015	уе	5015	agree_unique	
+1	526	ыо	5012	ыо	5012	agree_unique	
+1	528	рт	3902	рт	3902	agree_unique	
+1	532			дп	519	only_K2	
+1	535	до	5078	до	5078,519	agree_unique	
+1	537	ик	5078	ик	5078	agree_unique	
+1	540	-ь	5012,3902	-ь	3902,5012	agree_unique	
+1	543	зь	5012	зь	5012	agree_unique	
+1	545			че	519	only_K2	
+1	547	ле	5078,5015	ле	5015,5078	agree_unique	
+1	552	пд	5078	пд	5078	agree_unique	
+1	553	-ф	5078	-ф	5078	agree_unique	
+1	555	ис	5015,3902	ис	3902,5015	agree_unique	
+1	558	те	5012	те	5012	agree_unique	
+1	559	шв	3902	шв	3902	agree_unique	
+1	566	ва	5015,3902	ва	3902,5015	agree_unique	
+1	567	дт	5012	дт	4166,5012	agree_unique	
+1	571	-у	5015,3902	-у	3902,5015	agree_unique	
+1	572	го	5012,4945	го	5012	agree_unique	
+1	583	т-	5078,5015,3902	т-	3902,5015,5078,519	agree_unique	
+1	591			кг	519	only_K2	
+1	592	жо	5078	жо	5078	agree_unique	
+1	594	-я	5078,3902	-я	3902,5078	agree_unique	
+1	595			пн	519	only_K2	
+1	600	во	3902,4945	во	3902,519	agree_unique	
+1	602	пс	3902	пс	3902	agree_unique	
+1	603	св	5078,3902	св	3902,5078,519	agree_unique	
+1	604			се	519	only_K2	
+1	605			н.	4166	only_K2	
+1	607	цч	5078	цч	5078	agree_unique	
+1	609	щ-	3902	щ-	3902	agree_unique	
+1	612	-а	5015,3902	-а	3902,5015	agree_unique	
+1	620			ек	4166	only_K2	
+1	622	ев	5078,3902	ев	3902,5078	agree_unique	
+1	623	со	5012,3902	со	3902,5012	agree_unique	
+1	625	-н	5078,5015,3902	-н	3902,4166,5015,5078	agree_unique	
+1	628	тг	3902	тг	3902,519	agree_unique	
+1	629	мь	3902	мь	3902	agree_unique	
+1	630	тя	5078,5012	тя	4166,5012,5078	agree_unique	
+1	637	ее	5078,5012,3902	ее	3902,5012,5078	agree_unique	
+1	638	зи	3902	зи	3902,519	agree_unique	
+1	640	-ч	5078,5015	-ч	5015,5078	agree_unique	
+1	641	еп	5015	еп	5015	agree_unique	
+1	643	ов	5078	ов	5078,519	agree_unique	
+1	655			вь	519	only_K2	
+1	658	аи	3902	аи	3902	agree_unique	
+1	661	мб	3902	мб	3902	agree_unique	
+1	663	бг	4945			only_v4	new code from f.0754 (Circular No. 4945)
+1	666	ви	3902	ви	3902,4166	agree_unique	
+1	672	ял	5012	ял	5012	agree_unique	
+1	677			нц	4166	only_K2	
+1	681	мл	5012	мл	5012	agree_unique	
+1	682	оч	5078	оч	5078	agree_unique	
+1	683	ар	3902	ар	3902	agree_unique	
+1	684	бо	5012	бо	4166,5012	agree_unique	
+1	686	ла	5012,3902	ла	3902,5012	agree_unique	
+1	689	кб	5012	кб	5012	agree_unique	
+1	692	еа	3902,4945	еа	3902,4166	agree_unique	
+1	693	п-	3902	п-	3902,519	agree_unique	
+1	699	яз	3902	яз	3902	agree_unique	
+1	702			дл	519	only_K2	
+1	703	-х	5078	-х	5078	agree_unique	
+1	705	ри	5012,3902	ри	3902,5012	agree_unique	
+1	706	тх	5015	тх	5015	agree_unique	
+1	722	ал	5078	ал	5078	agree_unique	
+1	726	шт	3902	шт	3902,4166	agree_unique	
+1	732	чо	5078	чо	5078	agree_unique	
+1	735	ке	5078,4945	ке	5078	agree_unique	
+1	736	-щ	3902	-щ	3902	agree_unique	
+1	739	яс	5078,3902	яс	3902,5078	agree_unique	
+1	741	ои	5078,3902	ои	3902,5078	agree_unique	
+1	744	сз	3902	сз	3902	agree_unique	
+1	745	-р	5078,5015,5012	-р	5012,5015,5078	agree_unique	
+1	751	.ь	5015	.ь	5015	agree_unique	
+1	753	нл	5078,5012	нл	4166,5012,5078	agree_unique	
+1	760	ч-	3902	ч-	3902	agree_unique	
+1	763	-л	5015,4945	-л	5015	agree_unique	
+1	764	тт	5078,5012	тт	5012,5078,519	agree_unique	
+1	766	цс	5012	цс	5012	agree_unique	
+1	767			ес	4166	only_K2	
+1	769	дс	3902	дс	3902	agree_unique	
+1	771	ст	5012	ст	4166,5012	agree_unique	
+1	776	ры	5012,3902	ры	3902,5012,519	agree_unique	
+1	777	мп	5012	мп	4166,5012	agree_unique	
+1	778	сю	3902	сю	3902	agree_unique	
+1	781	ив	5015,3902	ив	3902,5015	agree_unique	
+1	787	яв	5078,5012,3902	яв	3902,5012,5078	agree_unique	
+1	797	к-	5078,5015	к-/к.	5015,5078,519	agree_in_K2_multi	K2 has both к- and к.
+1	801	ли	3902	ли	3902	agree_unique	
+1	808	ые	5015	ые	5015	agree_unique	
+1	810			шс	4166	only_K2	
+1	811	рр	5078,5012	рр	5012,5078	agree_unique	
+1	819			яе	519	only_K2	
+1	820	бш	5078	бш	5078	agree_unique	
+1	824	яо	3902	яо	3902	agree_unique	
+1	826	шн	3902	шн	3902	agree_unique	
+1	827	та	3902	та	3902,4166,519	agree_unique	
+1	828	зо	5078,5015	зо	5015,5078	agree_unique	
+1	832	то	3902	то	3902,4166,519	agree_unique	
+1	833			ро	519	only_K2	
+1	842	-з	5078,3902	-з	3902,5078,519	agree_unique	
+1	844	рк	5012	рк	5012,519	agree_unique	
+1	848	-о	5015,5012,3902	-о	3902,5012,5015,519	agree_unique	
+1	853			лч	519	only_K2	
+1	855			из	4166	only_K2	
+1	856			ыт	519	only_K2	
+1	862	ки	5012	ки	5012	agree_unique	
+1	863	пе	3902	пе	3902,519	agree_unique	
+1	864	-б	5078	-б	5078	agree_unique	
+1	871	ь-	5012	ь-	5012	agree_unique	
+1	874			юе	4166	only_K2	
+1	875	вн	5012	вн	5012	agree_unique	
+1	880	д,	5078	д,	5078	agree_unique	
+1	887	-ы	5015	-ы	5015	agree_unique	
+1	895	з-	5012			only_v4	from 5012 k=4 (з-); skipped via "?" in dudout p5012
+1	897	т,	5078	т,	5078	agree_unique	
+1	902	яд	3902	яд	3902	agree_unique	
+1	907			ыа	4166	only_K2	
+1	908	ьш	3902	ьш	3902	agree_unique	
+1	913	гы	3902	гы	3902	agree_unique	
+1	914	ьс	5078	ьс	5078	agree_unique	
+1	915	еш	5015	еш	5015	agree_unique	
+1	916			--	519	only_K2	
+1	923	нн	5078,3902	нн	3902,5078	agree_unique	
+1	933	ом	5012,3902,4945	ом	3902,5012	agree_unique	
+1	937	ц.	5015	ц.	5015	agree_unique	
+1	938	ец	5078	ец	5078	agree_unique	
+1	940	рм	3902	рм	3902,519	agree_unique	
+1	941	тв	5078,3902	тв	3902,5078	agree_unique	
+1	955	ед	3902	ед	3902,4166	agree_unique	
+1	959	ья	5012	ья	5012	agree_unique	
+1	963	су	3902	су	3902,519	agree_unique	
+1	970			ог	519	only_K2	
+1	971	ам	5078	ам	5078	agree_unique	
+1	975	ея	5078	ея	5078	agree_unique	
+1	980	ав	5012,3902	ав	3902,5012	agree_unique	
+1	983	еш	5012	еш	5012	agree_unique	
+1	984	яр	5078	яр	5078	agree_unique	
+1	987	ыю	3902	ыю	3902	agree_unique	
+1	989	юв	5012,4945	юв	5012	agree_unique	
+1	994	чз	5078	чз	5078	agree_unique	
+1	998			шо	4166	only_K2	
+1	999	ы-	5078,3902	ы-	3902,5078,519	agree_unique	
+2	000	тн	5078	тн	5078,519	agree_unique	
+2	006	ея	5012	ея	4166,5012	agree_unique	
+2	008	еа	5078	еа	5078	agree_unique	
+2	012	ор	5015	ор	5015,519	agree_unique	
+2	013	-м	5078,5015,3902	-м	3902,4166,5015,5078	agree_unique	
+2	016	яо	5012,3902	яо	3902,5012	agree_unique	
+2	017			лш	4166	only_K2	
+2	018	юр	5078,3902	юр	3902,5078	agree_unique	
+2	019	еа	5078	еа	4166,5078	agree_unique	
+2	023			фе	519	only_K2	
+2	025	сд	5078	сд	5078,519	agree_unique	
+2	028	-щ	5015	-щ	5015	agree_unique	
+2	033	мл	5078	мл	5078,519	agree_unique	
+2	034	аи	3902	аи	3902	agree_unique	
+2	039	ят	3902	ят	3902	agree_unique	
+2	040	ми	5078	ми	5078	agree_unique	
+2	041	е,	5012	е,	5012	agree_unique	
+2	042			яе	519	only_K2	
+2	049	я-	3902	я-	3902,519	agree_unique	
+2	051	ь-	5015,3902	ь-	3902,5015	agree_unique	
+2	055	ьб	5015	ьб	5015	agree_unique	
+2	056	ц-	5015,3902	ц-	3902,5015	agree_unique	
+2	062	в-	5015,5012,3902	в-	3902,5012,5015	agree_unique	
+2	065			ыо	519	only_K2	
+2	067	ож	5012	ож	5012,519	agree_unique	
+2	069	ды	3902	ды	3902	agree_unique	
+2	071	ее	5078,3902	ее	3902,5078	agree_unique	
+2	072			ьн	4166	only_K2	
+2	073	дт	3902	дт	3902	agree_unique	
+2	075	юд	3902	юд	3902	agree_unique	
+2	079	вн	3902	вн	3902,519	agree_unique	
+2	081	нм	3902	нм	3902,4166	agree_unique	
+2	085	ту	5012,3902	ту	3902,5012	agree_unique	
+2	094			ьм	519	only_K2	
+2	097	тц	3902	тц	3902	agree_unique	
+2	098	ид	5078	ид	5078	agree_unique	
+2	099	еь	5012,3902	еь	3902,5012	agree_unique	
+2	101	ри	5078,3902	ри	3902,5078	agree_unique	
+2	102			чн	519	only_K2	
+2	107			рн	4166	only_K2	
+2	111			жя	519	only_K2	
+2	112	ря	3902			only_v4	from 3902 k=103 digit reading 112 vs dudout 712 (ря)
+2	114	-я	5015	-я	4166,5015	agree_unique	
+2	115	си	5015,3902	си	3902,5015,519	agree_unique	
+2	116	ил	5015	ил	5015	agree_unique	
+2	117	дс	3902	дс	3902	agree_unique	
+2	122	тв	5012,3902	тв	3902,5012,519	agree_unique	
+2	123	еш	3902	еш	3902	agree_unique	
+2	127	ыр	5012	ыр	5012	agree_unique	
+2	128			еу	519	only_K2	
+2	129			яп	519	only_K2	
+2	133	аы	5012	аы	5012	agree_unique	
+2	134	рч	5078	рч	5078	agree_unique	
+2	136			би	4166	only_K2	
+2	144	чт	5078,5012,3902	чт	3902,5012,5078	agree_unique	
+2	145	иь	3902	иь	3902	agree_unique	
+2	147	-о	5078,5015,3902	-о	3902,4166,5015,5078	agree_unique	
+2	150	рд	3902	рд	3902	agree_unique	
+2	151	д-	3902	д-	3902	agree_unique	
+2	152			вл	519	only_K2	
+2	153			тл	519	only_K2	
+2	154	мв	5015	мв	4166,5015	agree_unique	
+2	155	ф-	5012	ф-	5012	agree_unique	
+2	158	нв	5078	нв	5078	agree_unique	
+2	160	вс	5078	ве/вс	5015,5078	agree_in_K2_multi	v4 quarantines 5015 k=51 clerk slip (е->с); K2 keeps both (causes false K2 multi-code bigram II/ве)
+2	170	-б	3902	-б	3902	agree_unique	
+2	171	пл	5078,4945	пл	5078	agree_unique	
+2	173	ср	5078,3902	ср	3902,5078	agree_unique	
+2	177	оа	5078	оа	4166,5078	agree_unique	
+2	179	мт	5015,3902	мт	3902,5015,519	agree_unique	
+2	183	дд	5078	дд	5078	agree_unique	
+2	187	сь	5078,3902	сь	3902,5078	agree_unique	
+2	188	-е	5078,5015,5012,3902	-е	3902,4166,5012,5015,5078	agree_unique	
+2	197	ел	5078	ел	5078	agree_unique	
+2	199	в.	5078	в.	5078	agree_unique	
+2	200	ев	5078,4945	ев	5078	agree_unique	
+2	202	ро	3902	ро	3902	agree_unique	
+2	205			рр	4166	only_K2	
+2	216	лл	5078	лл	5078	agree_unique	
+2	218			ел	519	only_K2	
+2	222	пк	4945			only_v4	new code from f.0754 (Circular No. 4945)
+2	224	ес	4945			only_v4	new code from f.0754 (Circular No. 4945)
+2	227	сн	5012	сн	5012	agree_unique	
+2	231	шв	5015	шв	5015	agree_unique	
+2	242	ис	5012,3902	ис	3902,4166,5012	agree_unique	
+2	245	ас	5012,3902	ос	3902,5012	disagree	already corrected in dudout/K2-errata-2026-11-19.tsv ("ас" not "ос"); causes false K2 multi-code bigram II/ос
+2	246	яп	3902	яп	3902	agree_unique	
+2	249	ео	3902	ео	3902	agree_unique	
+2	252	хс	5078	хс	5078	agree_unique	
+2	253	по	5012	по	5012	agree_unique	
+2	257	яд	3902	яд	3902	agree_unique	
+2	260			зя	519	only_K2	
+2	262	ин	5078	ин	5078	agree_unique	
+2	264	аь	5012	а-	5012	disagree	f.0837 worksheet writes "циркулярь" (ь for ъ, 5012 k=3); dudout p5012 wrote "-"; causes false K2 3rd code for II/а-
+2	266	тт	5012,3902	тт	3902,5012	agree_unique	
+2	268	ыа	5078	ыо	5078	disagree	f.0758 worksheet writes "без-набора" (ыа, 5078 k=47); dudout p5078 wrote "аборочки"; causes false K2 multi-code bigram II/ыо
+2	270	сц	5015	сц	5015	agree_unique	
+2	278	мь	3902	мь	3902	agree_unique	
+2	279	ац	3902	ац	3902	agree_unique	
+2	281	б-	5078	б-	5078	agree_unique	
+2	282	тд	4945			only_v4	new code from f.0754 (Circular No. 4945)
+2	285	вт	3902	вт	3902	agree_unique	
+2	286	тб	5012	тб	5012	agree_unique	
+2	287	ыу	5078	ыу	5078	agree_unique	
+2	295	ир	5078,4945	ир	5078,519	agree_unique	
+2	298	еп	5078	еп	5078	agree_unique	
+2	300	пт	5078	пт	5078	agree_unique	
+2	301	им	5012	им	4166,5012,519	agree_unique	
+2	303	уя	5012	уя	5012	agree_unique	
+2	308	ма	3902	да/ма	3902	agree_in_K2_multi	dudout p3902 typo at 3902 k=71 ("седм/вари"); K2 keeps both (causes false K2 multi-code bigram II/да)
+2	313	,,	5078	,,	5078	agree_unique	
+2	316	нт	5015	нт	4166,5015	agree_unique	
+2	331	ак	5015	ак	5015	agree_unique	
+2	334	.в	5015	.в	5015	agree_unique	
+2	339			ян	519	only_K2	
+2	340			мг	519	only_K2	
+2	346	ее	3902	ее	3902	agree_unique	
+2	357	яа	3902	яа	3902	agree_unique	
+2	359	уо	5078	уо	5078	agree_unique	
+2	360	лп	3902	лп	3902	agree_unique	
+2	362	че	5078	че	5078	agree_unique	
+2	367	оя	5012	оя	5012,519	agree_unique	
+2	369	ер	3902	ер	3902	agree_unique	
+2	374	.и	5015	.и	5015	agree_unique	
+2	377			ец	519	only_K2	
+2	379	гр	4945			only_v4	new code from f.0754 (Circular No. 4945)
+2	382	аб	3902	аб	3902	agree_unique	
+2	384	иг	5078,5012	иг	5012,5078,519	agree_unique	
+2	387	бм	5015	бм	5015	agree_unique	
+2	389	-ч	5078	-ч	4166,5078	agree_unique	
+2	398	ол	5078	ол	5078	agree_unique	
+2	399	ат	5015,3902	ат	3902,5015	agree_unique	
+2	404	ва	5078,3902	ва	3902,4166,5078,519	agree_unique	
+2	406	пя	5078	пя	5078	agree_unique	
+2	407	ен	5012	ен	4166,5012,519	agree_unique	
+2	408	сл	3902	сл	3902	agree_unique	
+2	409	др	5012,3902	др	3902,5012	agree_unique	
+2	412	рв	3902	рв	3902	agree_unique	
+2	413	ая	5012	ая	4166,5012	agree_unique	
+2	415	ек	5012	ек	5012	agree_unique	
+2	418	,е	5078	,е	5078	agree_unique	
+2	421	рк	4945			only_v4	new code from f.0754 (Circular No. 4945)
+2	424	не	5078,5015	не	5015,5078	agree_unique	
+2	425	ои	5078,5012	ои	5012,5078,519	agree_unique	
+2	430	чы	5012,4945	чы	5012	agree_unique	
+2	433	оч	3902	оч	3902	agree_unique	
+2	436	л.	4945			only_v4	new code from f.0754 (Circular No. 4945)
+2	438	но	5078,5015,3902	но	3902,5015,5078	agree_unique	
+2	442	щз	5015	щз	5015	agree_unique	
+2	444	п-	5078,3902,4945	п-	3902,5078	agree_unique	
+2	447			кг	519	only_K2	
+2	448	от	5078,5012,3902	от	3902,5012,5078,519	agree_unique	
+2	450	р-	5078,5015	р-	4166,5015,5078,519	agree_unique	
+2	452	уч	5012	уч	5012	agree_unique	
+2	459	ьв	3902	ьв	3902,519	agree_unique	
+2	462	с-	5078,5012,3902	с-	3902,4166,5012,5078	agree_unique	
+2	464	пу	5078	пу	5078	agree_unique	
+2	465	чр	5015	чр	5015	agree_unique	
+2	472	лн	5078,5015	лн	5015,5078	agree_unique	
+2	473	оь	5012	оь	5012	agree_unique	
+2	474	ад	5078	ад	5078	agree_unique	
+2	478	.е	5012	.е	5012	agree_unique	
+2	479	ие	5078,5012	ие	5012,5078,519	agree_unique	
+2	480	ба	3902	ба	3902	agree_unique	
+2	482	тя	5012,3902	тя	3902,5012,519	agree_unique	
+2	483	--	5078,5015,5012,3902	--	3902,5012,5015,5078	agree_unique	
+2	487	ыс	5012	ыс	5012	agree_unique	
+2	488	ит	5078,3902	ит	3902,5078	agree_unique	
+2	489	вк	5078	вк	4166,5078	agree_unique	
+2	492	у-	5078	у-	5078	agree_unique	
+2	494	вь	3902	вь	3902	agree_unique	
+2	496	ьь	3902	ьь	3902	agree_unique	
+2	499	е-	5012,3902	е-	3902,5012,519	agree_unique	
+2	503	ум	3902	ум	3902	agree_unique	
+2	514	нп	4945	нп	519	agree_unique	
+2	516	ы-	5012	ы-	4166,5012	agree_unique	
+2	518	-л	5078,3902	-л	3902,4166,5078,519	agree_unique	
+2	521			нд	4166	only_K2	
+2	524	ом	5078,3902	ом	3902,5078	agree_unique	
+2	525	рм	5012	рм	5012	agree_unique	
+2	526	ов	4945			only_v4	new code from f.0754 (Circular No. 4945)
+2	528			мю	519	only_K2	
+2	529			юч	519	only_K2	
+2	530	ко	5078	ко	5078	agree_unique	
+2	531	пр	5012	пр	4166,5012	agree_unique	
+2	541	оо	5078,5012	оо	4166,5012,5078,519	agree_unique	
+2	546			пв	519	only_K2	
+2	547	бо	5015	бо	5015,519	agree_unique	
+2	549	зо	5078	зо	5078	agree_unique	
+2	557	ею	3902	ею	3902	agree_unique	
+2	558			сы	519	only_K2	
+2	564	го	3902	го	3902	agree_unique	
+2	565	ьо	3902	ьо	3902,519	agree_unique	
+2	566	уи	5078	уи	5078	agree_unique	
+2	567	м-	5012,3902	м-	3902,5012	agree_unique	
+2	569	аг	3902,4945	аг	3902	agree_unique	
+2	570			ьа	519	only_K2	
+2	574			--/-.	4166	only_K2	K2-only from 4166 k=29,77 (next to uncertain "гто?-????")
+2	580	кс	5078	кс	5078	agree_unique	
+2	581	оз	5078	оз	5078,519	agree_unique	
+2	583			ьц	519	only_K2	
+2	584	гь	5012	гь	5012	agree_unique	
+2	585			ев	4166	only_K2	
+2	586	рь	5078	рь	5078	agree_unique	
+2	588	.-	5012,3902	.-	3902,5012,519	agree_unique	
+2	589	св	5015,5012,3902	св	3902,5012,5015	agree_unique	
+2	590			ет	519	only_K2	
+2	594	мд	5012	мд	5012	agree_unique	
+2	596	-и	5078,5015,3902	--/-и	3902,5015,5078	agree_in_K2_multi	dudout p5015 double-hyphen typo at 5015 k=59 ("нии.--о-в"); K2 keeps both
+2	598	-п	3902	-п	3902	agree_unique	
+2	603	ос	3902	ос	3902,519	agree_unique	
+2	608	мо	5078,5012,3902	мо	3902,5012,5078,519	agree_unique	
+2	611	ть	5012	ть	4166,5012	agree_unique	
+2	613	е.	4945			only_v4	new code from f.0754 (Circular No. 4945)
+2	614			тф	519	only_K2	
+2	617	та	5078,3902	та	3902,5078,519	agree_unique	
+2	620	ью	5015	ью	5015	agree_unique	
+2	622	де	4945			only_v4	new code from f.0754 (Circular No. 4945)
+2	624	рл	5078	рл	5078	agree_unique	
+2	625			чс	4166	only_K2	
+2	628			ею	4166	only_K2	
+2	631	нс	3902	нс	3902	agree_unique	
+2	633			вм	519	only_K2	
+2	634	ру	5015	ру	5015	agree_unique	
+2	637	яь	5015,3902	яь	3902,5015	agree_unique	
+2	638	жи	3902	жи	3902	agree_unique	
+2	643	пн	5078,5015	пн	5015,5078	agree_unique	
+2	648	н-	5078,3902	н-	3902,5078,519	agree_unique	
+2	653	чь	3902	чь	3902	agree_unique	
+2	655	кь	3902,4945	кь	3902	agree_unique	
+2	660	-р	5078,5015,5012,3902	-р	3902,5012,5015,5078,519	agree_unique	
+2	666	рс	5012	рс	5012	agree_unique	
+2	673	иа	5015	иа	5015,519	agree_unique	
+2	674	ст	3902	ст	3902	agree_unique	
+2	676			ау	4166,519	only_K2	
+2	680	л-	5078,5012,4945	л-	5012,5078,519	agree_unique	
+2	682	сб	4945			only_v4	new code from f.0754 (Circular No. 4945)
+2	685	ич	5078,3902	ич	3902,5078	agree_unique	
+2	686			еь	4166	only_K2	
+2	690	ив	5012,3902	ив	3902,5012,519	agree_unique	
+2	692	гя	3902	гя	3902	agree_unique	
+2	694	ез	5015	ез	5015,519	agree_unique	
+2	696	ьт	5015	ьт	5015,519	agree_unique	
+2	698	па	3902	па	3902	agree_unique	
+2	708	во	5078,3902	во	3902,5078,519	agree_unique	
+2	712			ря	3902	only_K2	from 3902 k=103 digit reading 712 vs v4 112 (ря)
+2	715	т-	5078,5012,3902,4945	т-	3902,4166,5012,5078,519	agree_unique	
+2	721	ащ	5015	ащ	5015	agree_unique	
+2	727	тс	3902	тс	3902,519	agree_unique	
+2	728			ар/ур	519	only_K2	K2-only from 519 k=11 (ур) and k=177 (ар, clerk slip); causes false K2 multi-code bigram II/ар
+2	742	ся	3902	ся	3902	agree_unique	
+2	745	чя	5078	чя	5078	agree_unique	
+2	746	вю	5078	вю	5078	agree_unique	
+2	747	ед	3902	ед	3902	agree_unique	
+2	748	еи	5078,3902	еи	3902,5078,519	agree_unique	
+2	750	а-	5015,3902	а-	3902,5015,519	agree_unique	
+2	756	ыи	5012,3902	ыи	3902,5012	agree_unique	
+2	757	ре	3902	ре	3902	agree_unique	
+2	758	вв	5015	вв	5015	agree_unique	
+2	763	шц	3902	шц	3902	agree_unique	
+2	765	гд	5012	гд	5012	agree_unique	
+2	767	он	5015,5012	он	5012,5015	agree_unique	
+2	769	чл	5015	чл	5015	agree_unique	
+2	770	ое	3902	ое	3902	agree_unique	
+2	774			ар	4166	only_K2	
+2	775	ии	5078,3902	ии	3902,5078	agree_unique	
+2	779	мм	3902	мм	3902,519	agree_unique	
+2	782	цт	5012	цт	5012	agree_unique	
+2	784	бш	3902	бш	3902	agree_unique	
+2	793	лр	4945			only_v4	new code from f.0754 (Circular No. 4945)
+2	794			-д	4166,519	only_K2	
+2	795	лв	4945			only_v4	new code from f.0754 (Circular No. 4945)
+2	801			пи	4166	only_K2	
+2	804			а-	4166	only_K2	
+2	807	е-	5012,3902	е-	3902,5012,519	agree_unique	
+2	813	о-	5078,3902,4945	о-	3902,5078,519	agree_unique	
+2	816	нр	5078,5012,3902	нр	3902,5012,5078	agree_unique	
+2	818	бе	5015	бе	5015	agree_unique	
+2	819	к-	5078,3902	к-	3902,5078	agree_unique	
+2	820	фт	3902	фт	3902	agree_unique	
+2	822	вд	3902	вд	3902	agree_unique	
+2	824	-в	5015	-в	4166,5015,519	agree_unique	
+2	825	тч	3902	тч	3902	agree_unique	
+2	830	ге	5012	ге	5012	agree_unique	
+2	832	нн	3902	нн	3902	agree_unique	
+2	833	дм	3902	дм	3902	agree_unique	
+2	836	ле	5012	ле	5012	agree_unique	
+2	839	яг	3902	яг	3902,4166	agree_unique	
+2	841	дг	3902	дг	3902,519	agree_unique	
+2	843	ея	5015	ея	5015	agree_unique	
+2	849	-,	5078	-,	5078	agree_unique	
+2	850	нл	3902	нл	3902	agree_unique	
+2	853	тщ	3902	тщ	3902	agree_unique	
+2	856	ае	5078,5015,5012,3902	ае	3902,4166,5012,5015,5078	agree_unique	
+2	859	со	5078,5015,3902	со	3902,5015,5078,519	agree_unique	
+2	860	сщ	3902	сщ	3902	agree_unique	
+2	864	гч	3902	гч	3902	agree_unique	
+2	865			сг	519	only_K2	
+2	870	ло	3902	ло	3902,4166	agree_unique	
+2	873	на	3902	на	3902,4166	agree_unique	
+2	874	ну	5078	ну	5078	agree_unique	
+2	875	се	5012,3902,4945	се	3902,4166,5012	agree_unique	
+2	876	-с	3902,4945	-с	3902,519	agree_unique	
+2	877			рт	519	only_K2	
+2	880	ет	5078,5012,3902	ет	3902,5012,5078	agree_unique	
+2	881			тр	519	only_K2	
+2	882	и.	5078	и.	5078	agree_unique	
+2	884	дю	5012	дю	5012	agree_unique	
+2	888			ч-	4166	only_K2	
+2	893	ла	5015	ла	5015	agree_unique	
+2	894	и-	5078,5015,3902	и-	3902,5015,5078	agree_unique	
+2	906	аф	3902	аф	3902	agree_unique	
+2	907	ра	5078	ра	5078	agree_unique	
+2	910	ош	3902	ош	3902,519	agree_unique	
+2	911	ве	5015,5012	ве	5012,5015	agree_unique	
+2	915	-г	3902	-г	3902,4166,519	agree_unique	
+2	925	те	3902,4945	те	3902	agree_unique	
+2	934	ди	5078,5015	ди	5015,5078	agree_unique	
+2	938			--	4166	only_K2	
+2	939	тг	3902	тг	3902	agree_unique	
+2	943			.г	4166	only_K2	
+2	944	да	3902	да	3902,519	agree_unique	
+2	947	зд	3902	зд	3902	agree_unique	
+2	948	-н	5078,5015,5012,3902	-н	3902,5012,5015,5078,519	agree_unique	
+2	951			ьп	519	only_K2	
+2	953	ли	5078	ли	5078	agree_unique	
+2	954	гт	5078,3902	гт	3902,5078	agree_unique	
+2	958	-а	5078,5012,3902	-а	3902,4166,5012,5078,519	agree_unique	
+2	962	ы.	5012	ы.	5012	agree_unique	
+2	963	мс	5012	мс	5012	agree_unique	
+2	966	-т	5015,5012,3902,4945	-т	3902,5012,5015,519	agree_unique	
+2	968	зр	3902	зр	3902	agree_unique	
+2	971	дч	5078	дч	5078	agree_unique	
+2	974	ао	5078,5012	ао	4166,5012,5078	agree_unique	
+2	975	уб	5078	уб	5078	agree_unique	
+2	979	бя	5078	бя	5078	agree_unique	
+2	981			уп	519	only_K2	
+2	984	до	5078,5012,3902	до	3902,5012,5078	agree_unique	
+2	985	ня	3902	ня	3902	agree_unique	
+2	988	шю	3902	шю	3902	agree_unique	
+2	989	,к	5078	,к	5078	agree_unique	
+2	990	зи	5078	зи	5078	agree_unique	
+2	991	т.	5015,3902	т.	3902,5015	agree_unique	
+2	996	ио	5015,5012,3902,4945	ио	3902,5012,5015	agree_unique	
+2	997	то	5012,3902	то	3902,5012	agree_unique	

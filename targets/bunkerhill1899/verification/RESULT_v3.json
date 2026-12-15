@@ -1,0 +1,52 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v3.json",
+ "name": "bunkerhill1899 H3: Gutter-repaired Bedford McNeill's Code (1895, leaves 23-775) vs 4 fresh untouched contemporary Bunker Hill pairs (bunkerhill200, 270, 277, 282)",
+ "measured_at": "2026-12-10T09:18:32Z",
+ "manifest": "MANIFEST_v3.sha256",
+ "manifest_sha256": "9cdea7c60bdde2fd35c818d99b8a6bb66e88e55e39b6c9b43ee3825f09ee2429",
+ "frozen_files": {
+  "PROTOCOL_v3.json": "0065e0b18517c8f47ba9a582b40c929ffe9045079d19ac4cf178dec0a3ffd820",
+  "key_v3.tsv": "78a6a189bb258472db20ec580f6e958d46e376f897712b084c8732c0b977fae8",
+  "holdout_v3.txt": "66f19134b6020b9c9bb52650cad9f482265c3d7fae119170b859bc58c9727faa",
+  "reference_v3.txt": "e9611d4b22278df221e3fa609dda74ebd6d603dfaccfd63fd73b061ae7ee9cc8"
+ },
+ "git": {
+  "manifest_commit": "1766c09d4ecb12e2dd8f50b2f26ed7f81412a34a",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v3.sha256.tsr",
+   "time": "2026-12-10T09:18:30Z"
+  },
+  "head_at_measure": "1766c09d4ecb12e2dd8f50b2f26ed7f81412a34a"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.15.2",
+ "metric": "char",
+ "groups": 17,
+ "coverage": 0.8235,
+ "score": 0.7688,
+ "controls": {
+  "n": 200,
+  "seed": 18993,
+  "best": 0.6022,
+  "p95": 0.5323,
+  "mean": 0.4014,
+  "sd": 0.0828,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 4.44,
+ "criterion": {
+  "threshold": 0.7,
+  "margin": 0.3,
+  "bar": 0.9022
+ },
+ "verdict": "NOT VALIDATED"
+}

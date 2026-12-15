@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "krassin1921",
- "title": "Krassin's Nr 451 and Lutowinoff's Nr 523, Soviet figure radiograms Berlin to Moscow, 1921 (NARA M316 roll 43, from catalogue 669): table recovered by Harumi-Matsuba",
+ "title": "Berlin to Moscow, 1921. Krassin Nr 451, Lutowinoff Nr 523 and the Lutowinoff–Stomoniakoff fragment (NARA M316 rolls 42–43, catalogue 669). Table by Harumi-Matsuba",
  "documents": [
   {
    "id": "m316-043-0427",
@@ -68,6 +68,35 @@
     "image_quality": "unknown",
     "notes": "575 digits, one short of 24 x 24; the clear heading names Lutowinoff to Tschitscherin for Litvinov with copies to Chicherin, Molotov and Shlyapnikov, indicator words DWADZAT TCHETYRE (24); a stray '60' typed between lines 9 and 10 is not included."
    }
+  },
+  {
+   "id": "m316-042-1267-02",
+   "read": "not read",
+   "shelfmark": "NARA RG 59, 861.00, M316 roll 42 frame 1267, lower block only",
+   "date": "2 June 1921 (sheet date)",
+   "year": 1921,
+   "country": "Soviet Russia",
+   "route": "Berlin -> Moscow (sheet heading)",
+   "language": "Russian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 58,
+    "unit": "code groups",
+    "measured": true,
+    "file": "ciphertext_1267_02.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-1267.jpg",
+    "image_quality": "fair",
+    "notes": "Dotted start, five surviving lines. The joined groups on line five have one masked overstrike. Clear signatures excluded."
+   }
   }
  ],
  "system": {
@@ -76,7 +105,7 @@
    "transposition",
    "superencipherment"
   ],
-  "summary": "Each Russian letter becomes a digit pair from a 5 x 6 table (first digit 6-9 or 0, second 0-5), the pairs are written row by row into an N x N digit square (N spelled out before the groups) and sent column by column.",
+  "summary": "Each Russian letter becomes a digit pair from a 5 x 6 table (first digit 6-9 or 0, second 0-5), the pairs are written row by row into an N x N digit square (N spelled out before the groups) and sent column by column. The lower block of 042-1267 has no surviving indicator. A 49-digit stride and alternating row phase fit the fragment.",
   "symbol_kind": "digits",
   "distinct_symbols": 10,
   "digit_groups": {
@@ -99,24 +128,26 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "None found by the contributor on 10 Nov 2026 (this ledger, its issues, GitHub, Cryptiana, Tiltman, Chernoperov, web search); the Soviet document editions (Sovetsko-germanskie otnosheniya vol. 2, DVP SSSR IV), TNA HW 12 and NARA RG 457 were not read and may hold the text.",
+   "exists": "unknown",
+   "where": "None found by the contributor on 10 Nov 2026 (this ledger, its issues, GitHub, Cryptiana, Tiltman, Chernoperov, web search); the Soviet document editions (Sovetsko-germanskie otnosheniya vol. 2, DVP SSSR IV), TNA HW 12 and NARA RG 457 were not read and may hold the text. For frame 1267 the table is from Harumi-Matsuba, issue #370. No earlier reading of that block located. See PRIOR_ART.md.",
    "found": "not found",
    "used": false
   },
   "inputs": [
    "images",
    "transcription",
-   "cleartext context"
+   "cleartext context",
+   "sibling key"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Harumi-Matsuba directed the work and decided on publication; Anthropic Claude (Claude Fable 5.2) found the system, recovered the table, made the reading and the documents; OpenAI Codex transcribed the images blind as a second reader and, with Claude Sonnet, judged sampled digits. No human compared the images with the transcription. The project re-ran the decryption with its own code; it has not seen the images.",
+  "human_role": "Harumi-Matsuba directed the work and decided on publication; Anthropic Claude (Claude Fable 5.2) found the system, recovered the table, made the reading and the documents; OpenAI Codex transcribed the images blind as a second reader and, with Claude Sonnet, judged sampled digits. No human compared the images with the transcription. The project re-ran the decryption with its own code; it has not seen the images. For 1267_02 Craig Vander Galien reviewed the result. Google Gemini and OpenAI Codex checked the frame and layout internally.",
   "models": [
    "Claude",
-   "GPT"
+   "GPT",
+   "Google Gemini"
   ],
   "first_date": "2026-11-10",
-  "last_date": "2026-11-10"
+  "last_date": "2026-12-14"
  },
  "solution": [
   {
@@ -187,13 +218,55 @@
    "kind": "verification",
    "what": "Read share recounted over cipher words only (README Conventions, 16 Nov 2026), holes by words, sure words only, a letter corrected in a rebuilt key a hole. Both messages are wholly cipher. By hand on the contributor's word breaks in translation.md: Nr 451 95 of 109 words read (87.2%), 14 holes (seven words on the off-table pairs 28 x3, 77 x2, 91 and 14, and seven with a wrong, empty or unknown letter); Nr 523 41 of 47 (87.2%), 6 holes (numbers 16 and 76 53 18, four words with a wrong letter). Both under the 95% bar, so read in part; the earlier 0.982 and 0.969 counted digit pairs. translation.md carries both messages and the English, so v10_relabel.py (0.913, not split) cannot reproduce the figure.",
    "result": "partial"
+  },
+  {
+   "date": "2026-11-11",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Harumi-Matsuba (issue #370, comment after close): Nr 523 is headed 14 June 1921, so the pair [16] in 'letter of [16] June' cannot be the plain number 16; reading 1x as the digit x gives 'letter of 6 June', which fits, but the only other pair of that form is [18] in the hours, so it cannot be checked. Not settled; contributor's report.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-11",
+   "kind": "literature search",
+   "what": "Harumi-Matsuba (issue #370, comment after close): Dokumenty vneshnei politiki SSSR vol. 4 found only on paper at the National Diet Library (no digitised copy), Bol'shevistskoe rukovodstvo (1996) a catalogue record only, Sovetsko-germanskie otnosheniia (1971) no holding; whether the texts are printed is not known. Lenin's letter to Lutovinov of 30 May 1921 and his note of June 1921 fit the persons and dispute but are not the plaintext. No new material on the off-table pairs.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Issue #1919 (ajbeling): AI agents compared Nr 523 (all 575 digits) and the first 285 digits of Nr 451 with the NARA frames 0432 and 0427, read blind before the repository files; agree on every digit; the last digit of Nr 523 group 5 (00606) reads 6 or 8 on the film, 6 kept (gives в). No person checked the images. Transcription and counts unchanged.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "transcription",
+   "what": "1267_02 only. Checked five lines on the image after OCR exploration. Left one digit masked.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "sibling key",
+   "what": "Applied the unchanged Harumi-Matsuba core. Searched stride, pad, orientation and phase. All 49 winning arrangements share stride 49.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "control",
+   "what": "Reselected layout per permuted table. None of 2,000 equalled the observed score. No secure cipher words.",
+   "result": "partial"
   }
  ],
  "outcome": {
   "class": "read in part",
   "method": "key recovered from ciphertext-only",
   "key": "recovered",
-  "method_basis": "Contributor's method: the table was recovered by annealing on the ciphertext of Nr 451 alone with no crib, and confirmed on Nr 523; the project re-ran the decryption with its own code but did not repeat the search or see the images.",
+  "method_basis": "Contributor's method: the table was recovered by annealing on the ciphertext of Nr 451 alone with no crib, and confirmed on Nr 523; the project re-ran the decryption with its own code but did not repeat the search or see the images. The new fragment alone uses the known table with the Nr 451 orientation and alternating row phase.",
   "contribution": [
    "key recovered",
    "transcription"
@@ -216,18 +289,31 @@
     "note": "system, table, transcriptions and reading of Krassin's Nr 451 and Lutowinoff's Nr 523; issue #370; repository Harumi-Matsuba/soviet1921-public",
     "date": "2026-11-10",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/370"
+   },
+   {
+    "who": "ajbeling",
+    "role": "verification",
+    "note": "AI agents compared the passage with the images; no person checked the images. AI-assisted image check of the NARA M316 roll 43 frames (0432: all 575 digits of Nr 523; 0427: the first 285 of 1,600 digits of Nr 451), read blind before the repository files, with a second AI reader on 190 digits; agrees on every digit, one digit of Nr 523 group 5 doubtful (6 kept)",
+    "date": "2026-12-11",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1919"
+   },
+   {
+    "who": "vandergalien",
+    "role": "transcription",
+    "date": "2026-12-14",
+    "note": "Roll 42 frame 1267, lower block only. Transcription, application of Harumi-Matsuba’s table and odd-stride test. No reading claimed."
    }
   ],
   "gaps": [
    {
     "item": "pairs 16 and 76 53 18 in Nr 523 (the day of a letter, a number of hours)",
     "blocker": "too-short",
-    "detail": "numbers occur once each in two messages; how digits are written cannot be fixed"
+    "detail": "numbers occur once each in two messages; how digits are written cannot be fixed; the contributor's 1x = digit x would give 'letter of 6 June' (fits the 14 June heading), untestable"
    },
    {
     "item": "off-table pairs 28 (x3), 77 (x2), 91 and 14 in Nr 451",
     "blocker": "too-short",
-    "detail": "values from context only (комисс, раб, ц, an error for д); no further message in this table"
+    "detail": "The new [28]ии repeats a suffix of Nr 451. The stem комисс and other values remain conjectural."
    },
    {
     "item": "eleven single wrong letters (seven in Nr 451, four in Nr 523)",
@@ -242,13 +328,28 @@
    {
     "item": "Soviet document editions, HW 12 and RG 457 for a calibration text",
     "blocker": "needs-physical-access",
-    "detail": "not online"
+    "detail": "DVP IV documents 109–111 do not give this block. Other series and archival parallels remain unchecked."
+   },
+   {
+    "item": "1267_02 opening and row positions",
+    "blocker": "too-short",
+    "detail": "Dotted opening of unknown extent. No longer parallel."
+   },
+   {
+    "item": "1267_02 line five",
+    "blocker": "illegible",
+    "detail": "Digit four in 006?0."
+   },
+   {
+    "item": "1267_02 pairs 56, 28, 50 and 23",
+    "blocker": "open-codes",
+    "detail": "Insufficient surrounding letters."
    }
   ],
-  "notes": "Table, transcriptions and reading by Harumi-Matsuba; checked by the project with its own decoder against his transcriptions, not against the images. 1,029 of 1,052 pairs read as sense. 16 Nov 2026: counted over cipher words (words, not digit pairs) the two messages read at 87.2% each, so the extent is partial.",
+  "notes": "Table, transcriptions and reading by Harumi-Matsuba; checked by the project with its own decoder against his transcriptions, not against the images. 1,029 of 1,052 pairs read as sense. 16 Nov 2026: counted over cipher words (words, not digit pairs) the two messages read at 87.2% each, so the extent is partial. The figures above cover 451 and 523 alone. Frame 1267 has no countable words.",
   "fraction_read": 0.872,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Cipher words only (16 Nov 2026), sure words only, counted by hand on the contributor's word breaks in translation.md (both messages are wholly cipher): Nr 451 109 words, 14 holes (7 words on the off-table pairs 28 three times, 77 twice, 91 and 14, and 7 words with a wrong, empty or unknown letter); Nr 523 47 words, 6 holes (the numbers 16 and 76 53 18 and 4 words with a wrong letter); 136 of 156 words read. Before: 0.978, 1,029 of 1,052 digit pairs (the contributor's status column; pairs are not words).",
+  "fraction_read_source": "Cipher words only (16 Nov 2026), sure words only, counted by hand on the contributor's word breaks in translation.md (both messages are wholly cipher): Nr 451 109 words, 14 holes (7 words on the off-table pairs 28 three times, 77 twice, 91 and 14, and 7 words with a wrong, empty or unknown letter); Nr 523 47 words, 6 holes (the numbers 16 and 76 53 18 and 4 words with a wrong letter); 136 of 156 words read. Before: 0.978, 1,029 of 1,052 digit pairs (the contributor's status column; pairs are not words). Excludes the disconnected fragment 1267_02, which has no defensible word denominator.",
   "key_file": "key.tsv",
   "texts": [
    {
@@ -292,7 +393,20 @@
      "note": "Read the decryption as Russian sentences: coherent throughout; two numbers unread and four single wrong letters of a 4/5 confusion shape."
     },
     "note": "16 Nov 2026, cipher words only: 41 of 47 words read (87.2%), counting as holes the off-table pairs, the numbers and the words with a wrong or empty letter (before 0.969, counted over digit pairs). The message is wholly cipher, so nothing was split. Counted by hand on the contributor's word breaks in translation.md; v10_relabel.py cannot reproduce it, because translation.md also holds the other message and the English."
+   },
+   {
+    "doc": [
+     "m316-042-1267-02"
+    ],
+    "label": "Lutowinoff and Stomoniakoff, lower block on M316-042-1267, 2 June 1921",
+    "transcription": "ciphertext_1267_02.txt",
+    "decryption": "decryption_1267_02.tsv",
+    "language": "ru",
+    "state": "decoded, not read",
+    "summary": "Disconnected runs, at most three letters. The clear signatures do not establish the subject.",
+    "note": "Zero secure cipher words. Word boundaries and the number missing cannot be estimated. Excluded from the existing fraction."
    }
-  ]
+  ],
+  "fraction_read_unit": "words"
  }
 }

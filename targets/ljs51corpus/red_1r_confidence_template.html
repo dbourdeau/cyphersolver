@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How sure are you? · 1r.2 (f. 1r)</title>
+<style>
+:root { --ink:#26261f; --paper:#faf8f2; --line:#d6cfc1; --red:#b3261e; --muted:#635f54; --acc:#873b2f; --green:#2e7d32; --amber:#b7791f; --blue:#1f5fa8; }
+* { box-sizing:border-box; }
+html, body { height:100%; }
+body { margin:0; background:var(--paper); color:var(--ink); font:15px/1.4 system-ui,sans-serif; display:flex; flex-direction:column; }
+.top { display:flex; align-items:center; gap:12px; padding:8px 16px; background:#efeadf; border-bottom:1px solid var(--line); flex-wrap:wrap; }
+.top h1 { font:normal 1.25rem Georgia,serif; margin:0; }
+.top .prog { flex:1; min-width:160px; height:10px; background:#e2dccf; border-radius:5px; overflow:hidden; }
+.top .prog i { display:block; height:100%; background:var(--green); width:0; }
+.top button { font:inherit; padding:5px 12px; border:1px solid var(--line); border-radius:6px; background:#fff; cursor:pointer; }
+.top button.primary { background:var(--acc); border-color:var(--acc); color:#fff; }
+.hint { color:var(--muted); font-size:.8rem; }
+#chips { display:flex; flex-direction:column; gap:3px; padding:6px 16px; border-bottom:1px solid var(--line); }
+#chips .lr { display:flex; flex-direction:row-reverse; justify-content:flex-start; gap:3px; align-items:center; }
+#chips .ln { font-size:.7rem; color:var(--muted); width:3.5em; text-align:right; margin-left:6px; }
+#chips b { font:600 .72rem system-ui; min-width:44px; padding:2px 3px; text-align:center; border-radius:4px; border:1px solid var(--line); background:#fff; cursor:pointer; }
+#chips b span { display:block; font:1rem/1 "Amiri","Noto Naskh Arabic",serif; color:var(--red); }
+#chips b.sure { background:#e8f5e9; border-color:#9ccc9f; } #chips b.probable { background:#fff4dc; border-color:#e5c07b; }
+#chips b.guess { background:#fde8e6; border-color:#e9a39b; } #chips b.unread { background:#eee; }
+#chips b.cur { outline:3px solid var(--acc); }
+.main { flex:1; display:grid; grid-template-columns:1fr 440px; min-height:0; }
+.pics { overflow:auto; padding:10px 16px; }
+.pics .ctx { display:block; max-width:100%; border:1px solid var(--line); border-radius:6px; }
+.pics .row { display:flex; gap:10px; margin-top:8px; flex-wrap:wrap; }
+.pics figure { margin:0; } .pics figure img { height:300px; border:1px solid var(--line); border-radius:6px; background:#fff; display:block; }
+.pics figcaption { font-size:.75rem; color:var(--muted); }
+.side { border-left:1px solid var(--line); padding:12px 14px; overflow:auto; background:#fdfcf8; }
+.side h2 { font:normal 1.4rem Georgia,serif; margin:0 0 4px; }
+.src { font-size:.85rem; color:var(--muted); margin-bottom:8px; }
+.choices { display:grid; grid-template-columns:repeat(auto-fill,minmax(120px,1fr)); gap:8px; }
+.ch { border:1px solid var(--line); border-radius:10px; background:#fff; padding:4px 4px 6px; cursor:pointer; text-align:center; position:relative; }
+.ch:hover { outline:2px solid var(--blue); }
+.ch.on { outline:3px solid var(--green); background:#e8f5e9; }
+.ch .L { font:2.6rem/1.15 "Amiri","Noto Naskh Arabic",serif; color:var(--red); }
+.ch .tag { font-size:.65rem; color:var(--muted); text-transform:uppercase; letter-spacing:.04em; }
+.ch img { width:100%; height:80px; object-fit:cover; object-position:top; border-radius:4px; border:1px solid #eee; }
+.ch .exn { font-size:.65rem; color:var(--muted); }
+.ch.ruled { opacity:.45; }
+.ch.ruled::after { content:"you ruled this out before"; position:absolute; top:2px; right:4px; font-size:.55rem; color:var(--red); }
+.conf { display:flex; gap:6px; margin:12px 0 6px; }
+.conf button { flex:1; font:inherit; padding:9px 4px; border:1px solid var(--line); border-radius:8px; background:#fff; cursor:pointer; }
+.conf button kbd { font:.7rem ui-monospace,monospace; color:var(--muted); }
+.conf .sure.on { background:#e8f5e9; outline:3px solid var(--green); } .conf .probable.on { background:#fff4dc; outline:3px solid var(--amber); }
+.conf .guess.on { background:#fde8e6; outline:3px solid var(--red); } .conf .unread.on { background:#eee; outline:3px solid #999; }
+.side textarea { width:100%; font:inherit; font-size:.85rem; min-height:40px; margin-top:6px; }
+.nav { display:flex; gap:8px; margin-top:8px; } .nav button { flex:1; font:inherit; padding:8px; border:1px solid var(--line); border-radius:8px; background:#fff; cursor:pointer; }
+.grp { margin:10px 0 4px; padding:8px; border:1px solid var(--line); border-radius:10px; background:#fff; }
+.grp.conflict { border-color:var(--red); box-shadow:inset 0 0 0 1px var(--red); }
+.grp h4 { margin:0 0 4px; font-size:.85rem; }
+.grp .mem { display:flex; flex-wrap:wrap; gap:4px; direction:rtl; }
+.grp .mm { direction:ltr; width:58px; text-align:center; border:1px solid var(--line); border-radius:6px; padding:2px; cursor:pointer; }
+.grp .mm.me { outline:2px solid var(--acc); }
+.grp .mm img { width:52px; height:52px; display:block; }
+.grp .mm .L { font:1.1rem/1 "Amiri","Noto Naskh Arabic",serif; color:var(--red); }
+.grp .mm .c { font-size:.55rem; color:var(--muted); }
+.grp .mm.sure { background:#e8f5e9; } .grp .mm.probable { background:#fff4dc; } .grp .mm.guess { background:#fde8e6; }
+.grp .say { margin-top:6px; font-size:.85rem; }
+.grp .say b.L { font:1.6rem/1 "Amiri","Noto Naskh Arabic",serif; color:var(--green); vertical-align:middle; }
+.grp button { font:inherit; font-size:.8rem; padding:4px 8px; border:1px solid var(--green); color:var(--green); background:#f1f8f1; border-radius:6px; cursor:pointer; margin-left:6px; }
+#chips b.odd::after { content:"≠"; color:var(--red); font-weight:700; }
+.more { margin-top:8px; } .more summary { cursor:pointer; font-size:.85rem; color:var(--blue); }
+.pad { display:grid; grid-template-columns:repeat(8,1fr); gap:3px; direction:rtl; margin-top:6px; }
+.pad button { font:1.3rem/1.2 "Amiri","Noto Naskh Arabic",serif; padding:2px 0; border:1px solid var(--line); border-radius:5px; background:#fff; cursor:pointer; }
+#help { display:none; position:fixed; inset:0; background:#0007; z-index:20; align-items:center; justify-content:center; }
+#help.on { display:flex; } #help div { background:#fff; border-radius:10px; padding:16px 20px; max-width:660px; }
+</style></head>
+<body>
+<div class="top"><h1>How sure are you? · 1r.2</h1><div class="prog"><i id="bar"></i></div><span id="count" class="hint"></span>
+<label class="hint"><input type="checkbox" id="skip"> skip signs already rated</label>
+<button id="helpb">How</button><button class="primary" id="dl">Download</button></div>
+<div id="chips"></div>
+<div class="main">
+<div class="pics"><img class="ctx" id="ctx" alt="">
+<div class="row"><figure><img id="dc" alt=""><figcaption>colours separated (red ink pink)</figcaption></figure>
+<figure><img id="c" alt=""><figcaption>colour</figcaption></figure>
+<figure><img id="t" alt=""><figcaption>your tracing</figcaption></figure></div></div>
+<div class="side">
+<h2 id="title"></h2><div class="src" id="src"></div>
+<div id="grp"></div>
+<div class="hint">The letter now (green) and the letters that look like it in red ink. Each shows, where there is one, a clearly read example of that letter from elsewhere on the page. Click the one it is.</div>
+<div class="choices" id="choices"></div>
+<details class="more"><summary>another letter</summary><div class="pad" id="pad"></div></details>
+<div class="conf"><button class="sure" data-c="sure">Sure <kbd>1</kbd></button><button class="probable" data-c="probable">Probable <kbd>2</kbd></button><button class="guess" data-c="guess">Guess <kbd>3</kbd></button><button class="unread" data-c="unread">Can't tell <kbd>0</kbd></button></div>
+<textarea id="note" placeholder="note (optional)"></textarea>
+<div class="nav"><button id="prev">← back</button><button id="next">next →</button></div>
+<p class="hint">Click a letter (or keep the green one), then press <b>1</b> sure · <b>2</b> probable · <b>3</b> guess · <b>0</b> can't tell; that moves on. <b>←/→</b> move.</p>
+</div></div>
+<div id="help"><div><h3 style="margin-top:0">Going back over every decision</h3>
+<p>Every sign of 1r.2, with the letter we have for it now and where it came from (your red-letter check, a prediction you judged, a shape match, or its sign group).</p>
+<p>Under the letters you see its <b>sign group</b>: the other places the same sign is drawn, with their letters and your confidence. The same sign is the same letter, so if the group clearly says one letter (a dotless tooth counts toward any dotted tooth in the group), you can take it with one click.</p>
+<p>Next to it are the letters that look like it in red ink (the same shape with other dots, or a near shape), with a clearly read example of each from elsewhere on the page. Keep the letter or click the right one, then say how sure you are:</p>
+<ul><li><b>Sure</b>: I can see it is this letter.</li><li><b>Probable</b>: most likely this letter, one of the look-alikes is possible.</li><li><b>Guess</b>: it might be this letter.</li><li><b>Can't tell</b>: no letter should be fixed here.</li></ul>
+<p>The solver will hold sure letters fixed, weigh probable ones, and only lean on guesses. Saved as you go; Download and send the file to Claude.</p>
+<button onclick="document.getElementById('help').classList.remove('on')">OK</button></div></div>
+<script>
+const DATA = /*DATA*/null;
+const KEY = 'ljs51-1r2-confidence-' + DATA.stamp;
+// ratings from an earlier build of this page carry over (they are keyed by sign)
+if (!localStorage.getItem(KEY)) { const old = Object.keys(localStorage).filter(k => k.startsWith('ljs51-1r2-confidence-')).sort((a, b) => (localStorage.getItem(b) || '').length - (localStorage.getItem(a) || '').length)[0]; if (old) localStorage.setItem(KEY, localStorage.getItem(old)); }
+let st = JSON.parse(localStorage.getItem(KEY) || '{}');
+const save = () => localStorage.setItem(KEY, JSON.stringify(st));
+const $ = id => document.getElementById(id);
+const S = DATA.signs; let i = 0;
+const ALL = ['ا','ب','ت','ث','ٮ','ج','ح','خ','د','ذ','ر','ز','س','ش','ص','ض','ط','ظ','ع','غ','ف','ق','ك','ل','م','ن','ں','ه','و','ي','ئ','ة'];
+$('pad').innerHTML = ALL.map(l => `<button data-l="${l}" lang="ar">${l}</button>`).join('');
+const cur = s => (st[s.id] && st[s.id].letter !== undefined) ? st[s.id].letter : s.letter;
+const W = { sure: 3, probable: 2, guess: 1, unread: 0 };
+const TEETH = 'بتثنيئ';
+const fits = (g, l) => g === l || (g === 'ٮ' && TEETH.includes(l)) || (g === 'ں' && 'نيٮ'.includes(l)) || (l === 'ٮ' && TEETH.includes(g)) || (l === 'ں' && 'ني'.includes(g));
+function groupSays(s) {
+  if (!s.group) return null;
+  const mem = DATA.groups[s.group].map(id => S.find(x => x.id === id));
+  const score = {};
+  for (const m of mem) { const l = cur(m); if (!l) continue; const c = (st[m.id] || {}).conf; const w = c ? W[c] : 1; score[l] = (score[l] || 0) + w; }
+  // fold dotless forms into the dotted letter they agree with, if there is one
+  for (const d of ['ٮ', 'ں']) if (score[d]) { const t = Object.keys(score).filter(l => l !== d && fits(d, l)).sort((a, b) => score[b] - score[a])[0]; if (t) { score[t] += score[d]; delete score[d]; } }
+  const best = Object.entries(score).sort((a, b) => b[1] - a[1]);
+  if (!best.length) return { mem, letter: null };
+  const tot = best.reduce((x, y) => x + y[1], 0);
+  return { mem, letter: best[0][0], share: best[0][1] / tot, other: best.slice(1) };
+}
+function chips() {
+  const rows = {};
+  for (const [k, s] of S.entries()) { const a = st[s.id] || {}; const gs = groupSays(s); (rows[s.id.split('.')[0]] = rows[s.id.split('.')[0]] || []).push(`<b class="${a.conf || ''}${k === i ? ' cur' : ''}${gs && gs.letter && cur(s) && !fits(cur(s), gs.letter) ? ' odd' : ''}" data-k="${k}">${s.id}<span lang="ar">${cur(s) || '·'}</span></b>`); }
+  $('chips').innerHTML = Object.entries(rows).map(([l, bs]) => `<div class="lr"><span class="ln">line ${l}</span>${bs.join('')}</div>`).join('');
+  const n = S.filter(s => st[s.id] && st[s.id].conf).length;
+  $('bar').style.width = (100 * n / S.length) + '%'; $('count').textContent = `${n} of ${S.length} rated`;
+}
+function show() {
+  const s = S[i], a = st[s.id] || {}, L = cur(s);
+  $('title').textContent = `Sign ${s.id}`;
+  $('src').textContent = 'Where the letter came from: ' + s.source + '.';
+  $('ctx').src = `../gloss/img/${s.img}_ctx.png`; $('dc').src = `../gloss/img/${s.img}_dc.png`; $('c').src = `../gloss/img/${s.img}_c.png`;
+  $('t').src = `../group/img/${s.img}_t.png`; $('t').onerror = () => { $('t').onerror = null; $('t').src = `../group/img/${s.img}_s.png`; };
+  const opts = [...new Set([s.letter, ...s.alts, ...(L && L !== s.letter ? [L] : [])].filter(Boolean))];
+  $('choices').innerHTML = opts.map(l => `<div class="ch${l === L ? ' on' : ''}${s.not.includes(l) ? ' ruled' : ''}" data-l="${l}"><div class="tag">${l === s.letter ? 'now' : 'look-alike'}</div><div class="L" lang="ar">${l}</div>` +
+    (s.ex[l] ? `<img src="../gloss/img/${s.ex[l]}_dc.png" alt=""><div class="exn">a clear ${l} on ${s.ex[l]}</div>` : `<div class="exn">no clear example on the page</div>`) + `</div>`).join('') || '<p class="hint">No letter yet: pick one below if you can, or press 0.</p>';
+  const gs = groupSays(s);
+  if (gs) {
+    const bad = gs.letter && L && !fits(L, gs.letter);
+    $('grp').innerHTML = `<div class="grp${bad ? ' conflict' : ''}"><h4>Its sign group: ${gs.mem.length} signs drawn the same (same sign, so same letter)</h4><div class="mem">` +
+      gs.mem.map(m => { const c = (st[m.id] || {}).conf || ''; return `<div class="mm ${c}${m.id === s.id ? ' me' : ''}" data-k="${S.indexOf(m)}"><img src="../group/img/${m.img}_t.png" onerror="this.onerror=null;this.src='../group/img/${m.img}_s.png'" alt=""><div class="L" lang="ar">${cur(m) || '·'}</div><div class="c">${m.id}${c ? ' · ' + c : ''}</div></div>`; }).join('') +
+      `</div><div class="say">${gs.letter ? `The group says <b class="L" lang="ar">${gs.letter}</b> (${Math.round(100 * gs.share)}% of its weight)` + (bad ? ` <b style="color:var(--red)">— this sign has ${L}</b>` : (L === gs.letter ? '' : ` — this sign's ${L} agrees (a dotless form)`)) : 'No letter in the group yet.'}` +
+      (gs.letter && L !== gs.letter ? `<button id="usegrp" data-l="${gs.letter}">use the group's letter</button>` : '') + `</div></div>`;
+  } else $('grp').innerHTML = '<div class="grp"><h4>This sign occurs once (no group)</h4></div>';
+  for (const b of document.querySelectorAll('.conf button')) b.classList.toggle('on', a.conf === b.dataset.c);
+  $('note').value = a.note || '';
+  chips();
+}
+function setLetter(l) { const s = S[i]; st[s.id] = Object.assign(st[s.id] || {}, { letter: l }); save(); show(); }
+function nextIndex(d) { let k = i; for (let n = 0; n < S.length; n++) { k = (k + d + S.length) % S.length; if (!$('skip').checked || !(st[S[k].id] && st[S[k].id].conf)) return k; } return i; }
+function rate(c) { const s = S[i]; st[s.id] = Object.assign(st[s.id] || {}, { conf: c }); if (st[s.id].letter === undefined) st[s.id].letter = s.letter; save(); show(); setTimeout(() => { i = nextIndex(1); show(); }, 180); }
+$('choices').onclick = e => { const c = e.target.closest('.ch'); if (c) setLetter(c.dataset.l); };
+$('grp').onclick = e => { const u = e.target.closest('#usegrp'); if (u) { setLetter(u.dataset.l); return; } const m = e.target.closest('.mm'); if (m) { i = +m.dataset.k; show(); } };
+$('pad').onclick = e => { const b = e.target.closest('button'); if (b) setLetter(b.dataset.l); };
+document.querySelector('.conf').onclick = e => { const b = e.target.closest('button'); if (b) rate(b.dataset.c); };
+$('prev').onclick = () => { i = nextIndex(-1); show(); }; $('next').onclick = () => { i = nextIndex(1); show(); };
+$('chips').onclick = e => { const b = e.target.closest('b[data-k]'); if (b) { i = +b.dataset.k; show(); } };
+$('note').oninput = e => { const s = S[i]; st[s.id] = Object.assign(st[s.id] || {}, { note: e.target.value }); save(); };
+$('helpb').onclick = () => $('help').classList.add('on');
+addEventListener('keydown', e => {
+  if (e.target.tagName === 'TEXTAREA') return;
+  if (e.key === '1') rate('sure'); else if (e.key === '2') rate('probable'); else if (e.key === '3') rate('guess'); else if (e.key === '0') rate('unread');
+  else if (e.key === 'ArrowRight') $('next').click(); else if (e.key === 'ArrowLeft') $('prev').click();
+  else if (ALL.includes(e.key)) setLetter(e.key);
+});
+$('dl').onclick = () => {
+  const out = { what: '1r.2 (f. 1r): every letter decision with the reader\'s confidence', build: DATA.stamp, saved: new Date().toISOString(),
+    signs: S.map(s => { const a = st[s.id] || {}; return { id: s.id, before: s.letter, source: s.source, letter: a.letter !== undefined ? a.letter : s.letter, confidence: a.conf || null, changed: a.letter !== undefined && a.letter !== s.letter, note: a.note || null }; }) };
+  const b = new Blob([JSON.stringify(out, null, 1)], { type: 'application/json' });
+  const x = document.createElement('a'); x.href = URL.createObjectURL(b); x.download = 'ljs51-1r2-confidence.json'; x.click(); setTimeout(() => URL.revokeObjectURL(x.href), 2000);
+};
+if (!Object.keys(st).length) $('help').classList.add('on');
+show();
+</script>
+</body></html>

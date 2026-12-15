@@ -189,7 +189,8 @@
    "result": "worked",
    "technique": ["statistical test"]
   },
-  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 2 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"}
+  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 2 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"},
+  {"date": "2026-12-01", "kind": "control", "what": "Key replay added (replay.py, docs/_replay.py): decode.py's vowel shift (b f k p x = a e i o u, consonants as written, the initial A clear) applied to ciphertext.txt and compared with colophon_reading.md. b, f and p are two-valued under the rule itself (b = a or b, f = e or f, p = o or p), declared as polyphony. 12 of 17 cipher words exact, the other 5 (liber, presens, sequencionarius, scriptus, pro) differ only by the declared consonant values: 100% with polyphony, 124 of 124 letters; no unmarked difference, no bracket added; replay: reproduces. Weak as a check: the rule has no key table, and 5 of 17 words rest on the choice between the two values. The six signs of the slip are unread and not replayed.", "result": "worked"}
  ],
  "outcome": {
   "method": "read with known key",

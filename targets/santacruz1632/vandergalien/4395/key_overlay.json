@@ -1,0 +1,78 @@
+{
+  "name": "Nine D.62 parallel values compiled unchanged from ../parallel_values.tsv",
+  "source_sha256": "91f4569ec679df051b82f726d8bb61e9dc11afe825d24d66788341283a659639",
+  "entries": {
+    "hic": {
+      "value": "confusion",
+      "grade": "P",
+      "kind": "parallel",
+      "d61_location": "p1.01 ab hic 92",
+      "d62_witness": "D62 fr7 first cipher row ab 30 g uc ip D1 e 91",
+      "reason": "re-enciphered with frozen values: la con-fu-si-o-n que"
+    },
+    "7": {
+      "value": "t",
+      "grade": "P",
+      "kind": "parallel",
+      "d61_location": "p1.02 sat ye 7 49 y",
+      "d62_witness": "D62 fr7 second cipher row sat ye ff 49 y",
+      "reason": "ma-es-t-ro-s; ff=t from D70/71"
+    },
+    "72": {
+      "value": "re",
+      "grade": "P",
+      "kind": "parallel",
+      "d61_location": "p1.03 x 72 ex g ip D1 g",
+      "d62_witness": "D62 fr7 third cipher row x 47 ex g ip n e",
+      "reason": "p-re-te-n-si-o-n; 47=re"
+    },
+    "136'": {
+      "value": "exercita",
+      "grade": "P",
+      "kind": "parallel",
+      "d61_location": "p1.03 42 136' 11",
+      "d62_witness": "D62 fr7 third cipher row 95 THu nel 11 29 ax 10",
+      "reason": "de e-xe-r-ci-ta-r; other homophones already in key"
+    },
+    "f": {
+      "value": "l",
+      "grade": "P",
+      "kind": "parallel",
+      "d61_location": "p1.12 95 f 31 K 11 xof",
+      "d62_witness": "D62 fr7 line containing n4 fer 31 K 10 xof",
+      "reason": "de-l cuerpo; duplicate d-el cuerpo"
+    },
+    "h": {
+      "value": "l",
+      "grade": "P",
+      "kind": "parallel",
+      "d61_location": "p5.03 44 95 h 136",
+      "d62_witness": "D62 fr10 last cipher row 44 42 fer 136",
+      "reason": "desamparado de-l exercito; duplicate d-e el exercito"
+    },
+    "19": {
+      "value": "z",
+      "grade": "P",
+      "kind": "parallel",
+      "d61_location": "p2.08 K o ha 46 19 D1",
+      "d62_witness": "D62 fr8 row 6/7 K o ha 46 18 D1",
+      "reason": "e-m-va-ra-ç-o; 18 has both ç and z in key B; normalized to z for D75"
+    },
+    "ol": {
+      "value": "lo",
+      "grade": "P",
+      "kind": "parallel",
+      "d61_location": "p1.14 xel ox 44 ol sit ib ax 11",
+      "d62_witness": "D62 fr7 row beginning v 47 28, xel ox 44 ob sit ib ax 10",
+      "reason": "en to-do lo mi-li-ta-r; ob=lo"
+    },
+    "yes": {
+      "value": "es",
+      "grade": "P",
+      "kind": "parallel",
+      "d61_location": "p2.06 Jug 172 yes 30 g ab",
+      "d62_witness": "D62 fr8 row beginning Jug 172 ye 30 g ab",
+      "reason": "same text, base ye=es; the terminal s may be a stroke on the sign"
+    }
+  }
+}

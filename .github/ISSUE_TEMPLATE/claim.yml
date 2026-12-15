@@ -1,0 +1,45 @@
+name: Working on it
+description: Say which cipher you (or your AI agent) are working on, so others can pick another one or join you.
+title: "Working on: catalogue <number>"
+labels: [claim]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A claim shows on the cipher's page, in the catalogue and on the home page within a few hours (the site rebuilds every six hours).
+        It asks others to coordinate with you here; it reserves nothing, and a verified result from anyone is still merged and credited.
+        A claim with no activity for 14 days stops showing as active: a comment with your progress keeps it alive.
+        When you are done, send the result with the Solution form or a pull request and close this issue.
+  - type: input
+    id: catalogue
+    attributes:
+      label: Catalogue number
+      description: The number of the cipher in the Unsolved Catalogue (on its page, solve/<number>.html). Several numbers can be separated by commas.
+      placeholder: "450"
+  - type: input
+    id: page
+    attributes:
+      label: Or a page on the site
+      description: For a reading left partial or a write-up to check, its address.
+      placeholder: "https://cyphersolver.com/further/<page>.html"
+  - type: input
+    id: who
+    attributes:
+      label: Who is working on it
+      description: Your name, initials or handle, as you would like it shown.
+    validations: {required: true}
+  - type: input
+    id: model
+    attributes:
+      label: Agent and model
+      description: The AI agent and model doing the work, if any (for example "Claude Code, Claude Opus 5.5").
+  - type: textarea
+    id: plan
+    attributes:
+      label: Plan
+      description: What you mean to try first (transcription, a sibling key, a ciphertext-only attack ...), so others can avoid repeating it.
+  - type: dropdown
+    id: time
+    attributes:
+      label: How long
+      options: [A day or two, About a week, Longer]

@@ -42,6 +42,28 @@ Doubtful: single letters on each page (listed in the transcriptions), *fier ni a
 Prior art still to look at: B. Wirtz-Daviau's edition of Chabot's 1529 embassy (may quote Gramont's letters from a
 contemporary decipherment).
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py gramont1529` apply decode.py's key (Lasry's table) to `aliases/f45r.txt` …
+`f47v.txt` and compare it, line by line (171 lines), with the word-divided reading column of the per-page tables
+`f45r_transcription.md` … `f47v_transcription.md`. The rule is decode.py's: one alias, one value; `| ) ~ f` null; `!`,
+`?` and the heart open (25 signs); the alias text in [ ] on f. 47r l. 22 copied through undecoded. `&` is compared as
+*et*. Declared second values, from the key notes: `#` = a as well as m, CON also COM. The prose reading
+`fr3091_no23_gramont.md` is not replayed, because from f. 45v on it is in modernised spelling (*étoit*, *connoissoit*).
+
+5,068 valued signs. Before any new mark, 1,182 of 1,260 words of the reading were the key's output (93.8%; 97.3% with
+i/y, as *luy* for *lvi*, and the declared *com* and *# = a*), 10 differed with a mark the tables already had
+(*[d]ict*, *tr[a]icter*, *m[es]*, *l'esta(t)*) and 24 differed with none. Those 24: a letter the cipher has and the
+reading leaves out (*nostre* three times for the key's *novstre*, *conceue* for *conscevé*, *il se* for *il s se*,
+*vous* for *voves*, *que avecques* for *qvee avecqves*, *-raint* for *rainct*); a letter supplied (*voulsi[s]t*,
+*l'a[c]cordant*, *[o]lles* after *par-*, *s'i[l]* and *qu'i[l]* twice for *si*, *qvi*, *se[s]*, *a[d]venues*,
+*di[f]fidence*, *d[e](e)lai*); a letter changed (*[e]n cas* for *an cas*, *[f]antasie* for *iantasie*); a word supplied
+(*[que] quelque*); and *Livorne* / *arretioent entre* on f. 47r ll. 29-30, where the key gives *liaor|ne* and
+*aretioentre*. 25 brackets were added to the reading column of five tables (f45r 5, f45v 6, f46r 5, f46v 3, f47r 6),
+with a note above each table; no letter changed. The replay now finds every difference marked: 1,189 of 1,257 words
+exact (94.6%), 24 marked, 0 unmarked, 23 open code signs. Limit of the check: where the hand does not separate two
+signs the alias was chosen from context (H or `#` on f. 46r), so the replay does not test those choices.
+
 ## Assumptions for George's review
 
 - His prior-solution credit on this entry rests on his note of 21 Sept 2026 that he decoded all four item-6 letters

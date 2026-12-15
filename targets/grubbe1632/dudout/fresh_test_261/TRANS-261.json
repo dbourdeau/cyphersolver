@@ -1,0 +1,20 @@
+{
+ "image": "R0000791_00261 (Riksarkivet IIIF, PDM 1.0), left page, top: end of the cipher of the letter Grubbe to the King, Torgau 30 Oct 1632 (continuation of 260, whose last groups are '...74,30,50,44,74'). SPOF_2 .../riksarkivet-gaii-2026-11-13/voisins-0312/R0000791_00261.jpg",
+ "made": "2026-12-03 ~00:30 CET, agent Opus 5.5 (fil 🔓), two passes on different crops of the full-resolution image (pass 1: 4 line bands x 2 halves + margin; pass 2: 3 vertical columns + margin x1.3 + 2 zooms). Pass 1 and pass 2 agree on every group except margin row 12 (pass 1 '146', pass 2 '46': the stroke before 46 is plain, while this hand writes 1 N-shaped; 46 kept).",
+ "blindness": "Key not applied to 261 before this freeze. NOT blind to: (a) the images 262-264 seen at preview resolution (1400 px) just before, i.e. a later decipherment sheet (pencil '75a', '75b') that writes out cipher groups of this same letter with letters under them; I did not use it for this transcription and did not open it at full resolution; (b) key.tsv of PR #1187 (known from the PR). Declared.",
+ "order": "Main block line 1 to line 2 up to '79' marked E; then the left-margin column (begins with the same E mark); then back to line 2 from '1252'; then lines 3-7. Clear words between cipher runs are given as strings in 'clear'.",
+ "conventions": "integers; word codes as strings (rr, dg); '?' = group cut by the binding / unreadable; small superscript marks (°, ¨) above 72/74/75 ignored; nomenclators (>=100) kept as integers.",
+ "segments": [
+  {"where": "line 1", "groups": [70,25,17,24,82,79,52,78,75,74,30,99], "clear_after": "så at om"},
+  {"where": "line 1 (end) + line 2 up to E", "groups": [1253,44,74,79,22,74,82,83,74,25,27,22,57,73,79]},
+  {"where": "margin rows 1-5", "groups": [79,65,75,65,30,15,82,25,46,24,15,66,74,30,64,54,55,25], "clear_after": "så som han meener at"},
+  {"where": "margin rows 6-13", "groups": [1253,44,60,79,46,25,75,74,73,66,83,74,27,83,79,70,60,30,75,"rr",15,74,46,31,17,47,25,79]},
+  {"where": "line 2 from 1252", "groups": [1252,44,74,79,22,74,66,75,31,57,51,46]},
+  {"where": "line 3", "groups": [66,65,82,83,74,81,60,15,25,79,46,24,19,72,78,"dg",17,60,50,49,61,30,"?"]},
+  {"where": "line 4", "groups": [97,60,82,66,51,57,74,30,19,74,30,50,66,25,22,65,27,28,51,74,57,"?"]},
+  {"where": "line 5", "groups": [51,25,27,28,51,25,15,82,1253,65,30,46,31,25,74,82,83,72,75,79]},
+  {"where": "line 6", "groups": [82,66,25,79,17,74,44,30,74,15,82,25,60,74,75,25,79,15,65,19]},
+  {"where": "line 7", "groups": [1253,70,25,22,74,27,72,46,82,66,74,22,57,25,30], "clear_after": "Det E.K.M. underdånigst at berätta ..."}
+ ],
+ "notes": ["Line 2: '75' after 66 is underlined with two dots above (reads 75; a 73 is possible).", "Line 3 last group: N-shaped 1 then cut by the binding ('1?').", "Line 4 last group: '5' then a cut second digit ('5?').", "Small 'E' above 1252 (line 2) and before the margin column = insertion mark.", "Small circle above 74 (line 4) and ° above 74/73 (margin row 8) ignored."]
+}

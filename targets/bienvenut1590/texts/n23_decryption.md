@@ -4,7 +4,9 @@ texts/n23_transcription.md. Replaces the 21 Sept 2026 sample of about 90 words. 
 resolved from context: 15 = Provence & Dauphiné where the remedy lies there (35v), "les villes de l'Union" read for the
 ambassadors (35r.28) is not certain, so both values are given there; 17 = Picardie where it is a place (35r.30, 35v.19),
 both values given at 35v.33. Abbreviations expanded silently, struck words left out, spelling kept. (?) after a word =
-reading doubtful at the image (listed in n23_transcription.md); [?] = a word not read. Folio and line in [f. 35r, 8]. -->
+reading doubtful at the image (listed in n23_transcription.md); [?] = a word not read. Folio and line in [f. 35r, 8].
+Widened 1 Dec 2026: at 35r.10 the bracket covers 'au' as well ([au Roy d'Espaigne]), since the copy has 'a 1.' and
+the slip 'Le Roy d'Espaigne': the u is the reader's (python docs/_replay.py bienvenut1590 lists each code against the key). -->
 
 # Bienvenut to "Vostre Altesse", Paris, 28 February 1590 (BnF fr. 3623 no. 23, ff. 35r-v)
 
@@ -18,7 +20,7 @@ veult plus laisser retarder son partement, car elle veult que d'ores en là il a
 sur son gouvernement.
 
 [f. 35r, 8] Elle s'est plainte a moy que parlant au Seigneur Moreo, elle luy avoit faict entendre que se trouvant
-[Monsieur de Nemours] presentement sans maistre elle desireroit qu'il pleust au [Roy d'Espaigne] de s'en vouloir servir,
+[Monsieur de Nemours] presentement sans maistre elle desireroit qu'il pleust [au Roy d'Espaigne] de s'en vouloir servir,
 que s'il luy plaisoit le retirer a son service, et a luy de le moyenner, elle feroit (?) qu'il serviroit avec tant de
 fidelité que sa majesté en auroit tout contentement. Et sur ce elle dict que le Moreo ne luy avoit pas respondu une
 seule parolle, dequoy elle demeura tres indignée, et me dict quasi comme en colere que ce seroit paraventure la bonne

@@ -1,4 +1,4 @@
-Status: in progress
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked)
 
 # Poinsett 1811, Buenos Aires reports "in cipher" (catalogue 640)
 

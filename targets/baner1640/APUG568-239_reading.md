@@ -1,4 +1,4 @@
-<!-- Reading of Banér's letter to Stålhandske, Hof, 29 Dec 1640 (Claude Opus 5.5, 23 Oct 2026), made from reading.md: the seven cipher spans S1-S7 put into sentences with the clear words around them that reading.md quotes (in ⟨ ⟩; the repository does not hold the full clear text of the letter). Word division and capitals; three letters are changed or supplied against the decrypt of key.json on ct_neal.txt, each in [ ]: d[i]e in (decrypt "dein"), Schlesie[n] (decrypt "schlesiei", 93 = i), [M]arche (decrypt "arche"). [508] etc. = code words not read; […] = a run of figures not read (S2: 11 tokens; S5: "eisen o vi rechte", 14 tokens); [?x] = partly carried; [f] in "darau[778]" is not carried. -->
+<!-- Reading of Banér's letter to Stålhandske, Hof, 29 Dec 1640 (Claude Opus 5.5, 23 Oct 2026), made from reading.md: the seven cipher spans S1-S7 put into sentences with the clear words around them that reading.md quotes (in ⟨ ⟩; the repository does not hold the full clear text of the letter). Word division and capitals; three letters are changed or supplied against the decrypt of key.json on ct_neal.txt, each in [ ]: d[i]e in (decrypt "dein"), Schlesie[n] (decrypt "schlesiei", 93 = i), [M]arche (decrypt "arche"). Marked 1 Dec 2026 (key replay, replay.py): da[ss] (decrypt "das"), a letter the reading supplies. [508] etc. = code words not read; […] = a run of figures not read (S2: 11 tokens; S5: "eisen o vi rechte", 14 tokens); [?x] = partly carried; [f] in "darau[778]" is not carried. -->
 
 # Banér to Stålhandske, Hof, 29 December 1640
 
@@ -14,5 +14,5 @@ gegen die [442] ⟨loszugehen⟩.
 
 ⟨So wollt der herr General Major⟩ darau[778] gute acht geben, und sobaldt [?er] [?sich] sein gegen[773] ehender [464]
 au[772] solche [766] […] zu [775] dem [767] [?] ein guten Fürsichtigkeit nachvolgen, ⟨mich aber von zeit zu zeit⟩
-durch Espionen sie ko[770]en, dass sie [?]o[783]en ⟨wie sein undt des feindes gelegenheit sey ... berichten⟩, ⟨damit
+durch Espionen sie ko[770]en, da[ss] sie [?]o[783]en ⟨wie sein undt des feindes gelegenheit sey ... berichten⟩, ⟨damit
 ich ihm inmittelst mit seiner andeutung,⟩ wohin er seinen [M]arche zu richten, entgegen wolten ⟨kommen⟩.

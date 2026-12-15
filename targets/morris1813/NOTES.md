@@ -9,7 +9,9 @@ reversal and frame 0039; Andrew Beling, PR #200 and PR #415: the key sheet and t
 added at the integration of 12 Nov 2026. The state of each text, the counts and the corrections are in
 "Integration check (12 Nov 2026)" below; that section is the latest word where it differs from the older ones.
 The word counts and the state of each text were changed once more on 14 Nov 2026, when the sign 370 was taken as
-punctuation: the figures in force are in "The sign 370 on the image (14 Nov 2026)".
+punctuation: the November figures are in "The sign 370 on the image (14 Nov 2026)", as amended on 22 Nov 2026 (three
+one-digit slips seen on the film: 2,609 words, 62 holes, 0.976) and on 24 Nov 2026 (No. 17 read under the short-text
+floor; "Integration of PR #901" at the end of that section). The [10 December comparison of No. 27](#no-27-compared-with-the-third-copy-10-december-2026) brought the thirteen texts to 48 holes. The [Spanish enclosures](#cevallos-and-the-spanish-enclosures-10-december-2026) reduced that to 42. [Nos. 18 and 24](#relative-and-the-commanders-in-no-24-10-december-2026) brought the count to 38 in 2,610. [Nos. 19 and 28](#the-post-office-and-actual-in-nos-19-and-28-10-december-2026) brought it to 35. The [June triplicate](#the-interlinear-copy-of-no-17-10-december-2026) brought it to 33. The [May dispatch](#two-one-digit-slips-in-no-14-10-december-2026) brought it to 31. The [April duplicate and extract](#two-cipher-slips-in-no-12-10-december-2026) bring it to 29 by the contributor's count; the [round 34 review](#maintainers-review-round-34-10-dec-2026) puts two of those back, so the figure is **2,579 of 2,610 (0.988), 31 holes**. The [closing words of No. 26](#the-closing-words-of-no-26-10-december-2026), checked at the [round 35 review](#maintainers-review-round-35-10-dec-2026), bring it to **2,581 of 2,611 (0.989), 30 holes**. After the one-digit corrections of No. 18 of 11 December 2026 (PR #1858) the count was 2,583 of 2,611 (0.989), 28 holes; ["more" in No. 18](#1457-read-as-more-in-no-18-11-december-2026) brings it to **2,584 of 2,611 (0.990), 27 holes**.
 Sections 1 to 6 are the record of the first contribution (27 Oct 2026), which used the table rebuilt in
 [`../jqa`](../jqa/NOTES.md) and read frame 0039 at 0.678; the reading of frame 0039 was replaced on 31 Oct 2026
 (PR #200, 0.965 of the words).
@@ -242,7 +244,7 @@ changed for sense.
   whose page numbers are used here and in section 6. Google's page numbers are 16 lower (Ebook Central 99 = Google 83).
   - **No. 18, pp. 98-99.** Woolfley calls it a "heavily encoded" dispatch. He quotes three of the coded passages and
     paraphrases the Inquisition one (confessor, papal nuncio):
-    - "Numerous arrests ... daily becoming more universal": his "more" confirms our [?more].
+    - "Numerous arrests ... daily becoming more universal": his "more" confirms our "more" (the word was a [?more] until 11 Dec 2026, see "1457 read as more in No. 18").
     - "The king has indeed thrown himself entirely into the arms of those two classes ... previous to the Revolution in
       1808" (his note 71). Our decode has "these" (292) where he has "those".
     - "there does not, I think, subsist a sufficient understanding between the Spanish and the English cabinets to
@@ -360,6 +362,37 @@ codes; king1797 tested the WE028 sheet of this folder against its own code in bo
 **Catalogue.** Entry 650 had been narrowed on 3 Nov 2026 to No. 18, No. 28 and the despatch on frames 0220-0221. All
 three are read here, so the entry leaves the catalogue.
 
+## Contributor's answer of 2 Nov 2026 (PR #200, after the merge)
+
+[Contributor's report, not checked here, except where said.] Andrew Beling answered the merge comment on 2 Nov 2026
+(https://github.com/dbourdeau/cyphersolver/pull/200, comment of 2 Nov 2026):
+
+- **Clean share, 0.679 against 0.965.** They measure different things. 0.965 is a word count over the `## Reading`
+  section of frame 0039 only (13 of 371 tokens carry a bracket). `_check_reading.py` counts sentences or 12-word chunks
+  over the whole file, notes and intro included, and treats names and figures outside its lexicon as holes: with
+  `--file` it gives 0.679 on the whole file (53 of 78) and, by his run, 0.811 on the Reading section alone (30 of 37).
+  All follow non-blind rereads, so he does not claim the 95 % read bar. He notes `read_share` held his 0.965, not a
+  `v2_score.py` figure (the old 0.678 was `v2_score.py` on the first reading and is not comparable). The counts of record
+  are now the integration figures above (12, 14 and 22 Nov 2026); this note only explains the PR #200 figures.
+- **JQA codes 251 and 257** (the question in the merge comment). M97 roll 13 frames 1056-1057 give 250 some, 251 son,
+  252 sor, 253 sort, 254 sp, 255 spa, 256 Spain, 257 speci, 258 spi (1056 clear, 1057 faint at 255-258; the order is
+  alphabetical). His proposals for `../jqa/code_table.tsv`: **251 = son** (the table's u rests on one group,
+  "universally" at M35 roll 3 frame 0198, right page, line 5, which looks like 451, read with 451 in mind; frame 0173
+  has 1076.251 sea-son, Ford "season"; Morris's Jeffer-son and Madi-son move to 1351 in the rereads); **257 = speci**
+  (the key; frame 0190 line 20 speci-al, frame 0187 spec-ulations, Everett's e-speci-ally), with "soon" at frame 0103
+  (Ford 4:115; 257 with a cross under the middle figure, which by the printed rule doubles the penultimate letter: son
+  -> soon, so son written with a 7) and frame 0188 ("very soon", 257 unmarked) noted as an anomaly of unproven cause.
+  Checked here (1 Dec 2026), files only: `beling/key/` gives the same values; `../jqa/code_table.tsv` has 251 "u
+  (universally)", grade M, and 257 "soon", grade C. **Applied 1 Dec 2026** (decision by Daniel Bourdeau, 1 Dec 2026;
+  section "JQA codes 251 and 257 applied" below).
+- **The 27 Oct digits.** He sent `morris1813_transcription.txt` with all the rereads of `beling/frame39/frame0039_rereads.md`
+  applied (none blind; L20 keeps 652.655.657.654, frame 55 has 652.658.657.654). Filed as
+  `beling/frame39/frame0039_transcription_updated_2026-11-01.txt`, verbatim; the 27 Oct file is left as it is, since
+  the page's mechanical decode of frame 0039 is the 27 Oct one and `decode.py` draws on the JQA table (he advised
+  regenerating the decryption only after the 251/257 decision). Compared here with the 27 Oct file: 24 of the 26 lines
+  differ (lines 3 and 9 identical).
+- He also supplied draft text for the write-up; the page (12 Nov 2026) was written from the integration record instead.
+
 ## Proposed table changes (for `../jqa/code_table.tsv`, not applied)
 
 None is proposed from this page alone. Candidates to test on more Morris text: 670 Florida(s) (JQA 970), 1566
@@ -374,6 +407,26 @@ in the table (a slot inference); it fits here (democratic).
 - The mechanical decode of frame 0039 shown on the page is the first one, of 27 October, made with the rebuilt Adams
   table; the letter decodes use the code sheet file.
 - The mark example on the page corrected: dispose with one stroke, then -it-ion (140 = it).
+
+## JQA codes 251 and 257 applied (1 Dec 2026)
+
+Decision by Daniel Bourdeau, 1 Dec 2026, on Andrew Beling's proposal above. `../jqa/code_table.tsv` now has **251 = son**
+and **257 = speci**, both grade H from the M97 roll 13 code sheet (Beling's transcription, `beling/key/`), and the two
+rows are also in `../jqa/overrides.tsv` so that `consolidate.py` keeps them. The table is not hash-frozen, so it was
+edited in place; `consolidate.py` was not re-run, because on today's sources it does not reproduce the committed table
+exactly (five unrelated rows change spelling). The NARA frames (M97 roll 13 1056-1057, M35 roll 3 0198) were **not
+seen**: catalog.archives.gov was refused by this session's network proxy (403); the values rest on Beling's reading of
+the sheet and on the fits listed above.
+
+`morris1813_decryption.txt` was regenerated with `decode.py`, this time from
+`beling/frame39/frame0039_transcription_updated_2026-11-01.txt`, the digits the reading rests on (Daniel Bourdeau asked
+on #200 that the decryption match the reading); `morris1813_transcription.txt` (27 Oct) is kept unchanged, and
+`decode.py` now writes its input file into the header. Groups with a table value: 506 of 554 (0.913, 27 Oct digits, old
+table) -> 514 of 557 (0.923). With the 27 Oct digits the new table also gives 506 of 554. Morris 1351/1357 now decode
+ie-fer-son (Jefferson), [904]-i-son (Madison) and "as son as" (soon, by the doubling hook) where the old file had soon.
+Word counts are unchanged: `word_share.py` prints the same figures before and after (the letter readings use the key
+sheet file, which already had 251 son and 257 speci), and frame 0039's reading was not changed (350 words, 10 holes):
+all thirteen texts 2,609 words, 62 holes, 0.976. Class unchanged. Credit: Andrew Beling (key correction, PR #200).
 
 ## Independent verification by Brice Dudout (PR #570, 14 Nov 2026)
 
@@ -505,6 +558,40 @@ project has not looked at the three places on the frames for this rule, so the r
 counted as holes. Next step: look at the three places on the frames. If they are confirmed: No. 13 72 of 72, No. 24
 128 of 130 (0.985), 62 holes in 2,609 words (0.976); the class does not change (No. 17 stays at 0.941).
 
+**The three places looked at on the film (Andrew Beling, with AI agents, 22 Nov 2026; `beling/slips_2026-11-22/`).**
+The page has the transcription's number in all three places, on every copy: No. 13 has 510 and 146 on frame 0084
+(coded lines 1 and 2) and on the left leaf of frame 0088; No. 24 has 593 on frames 0220, 0205 and 0196. In 510 the last
+figure is a small oval like the 0s of 1190 and 1060 on the same line, where this hand's 6 has a tall stem (76, 766,
+1060); in 146 the last figure has that stem; in 593 the last figure is an open two-lobed 3 like the 3 of 813 next to it,
+not a closed 8. Second reading blind: a helper agent given only the crops and the question "what number is written"
+read 146 and 146, and 593 on all three copies; on the two tight crops of 510 it read 576 (0084) and 570 (0088), taking
+the middle stroke for a 7, and a second blind helper given the line strips (H and J), which keep the
+comparison figures, read 510 on both copies with high confidence. So 510 rests on one blind reading, of the line strips. On 0196 the clerk's decipherment begins "I am
+inform[ed]" over 101 and has nothing over 593.813.367 (view K). So these are the writer's
+slips, not misreadings here, and the one-digit rule applies: `sour{+ce}`, `vis{+it}`, `{+Si}r` in the readings.
+Recounted with `word_share.py`: No. 13 72 of 72 (1.000), No. 24 128 of 130 (0.985); the thirteen texts 2,609 words,
+62 holes, **0.976** (the twelve letters 2,259 words and 52 holes, frame 0039 by hand 350 and 10, unchanged). The class
+does not change: No. 17 stays at 0.941 and the target stays read in part.
+
+**Integration of PR #901 (maintainers, 24 Nov 2026; owner's decision of 23 Nov 2026).**
+
+- *No. 17 is read under the short-text floor.* It has 34 cipher words and 2 holes ([?present], [?prudent]), 0.941.
+  README Conventions (19 Nov 2026): a text of fewer than 40 cipher words is read when its holes are at most 5% or at
+  most 2 words. Recorded in `profile.json` on its `outcome.texts` entry (`floor_used`, `cipher_words` 34, `holes` 2).
+  The sentences above that say No. 17 "stays read in part" are the state before this decision. The two words stay
+  marked in the reading and stay in the gaps.
+- *The target stays read in part.* Open: which mark 370 is, and the group 575.1060 in No. 19 (both in Remaining gaps).
+  Frame 0039 also stays read in part, as a fragment reread with the clear copies in view.
+- *Figures in force:* 2,609 coded words, 62 holes, 0.976. The 62 are 5 unread or unsettled groups and 57 words guessed
+  or with letters supplied (24 in the PR #200 letters, 23 in the other seven, 10 on frame 0039).
+- *Our own look at the three places.* In round 4 of the review of PR #901 an AI agent for the maintainers (not a
+  person) fetched NARA M31 roll 14 frames 0084, 0088, 0196 and 0220 and cropped them itself: 510 and 146 are on
+  frames 0084 and 0088 as written, 593 is clear on 0220 and less clear on the dark frame 0196. Frame 0205 was not
+  opened, and the rest of the texts was not re-read. This line is added to the `reading_review` notes of Nos. 13 and
+  24, where the sentence of 22 Nov is now marked as the contributor's.
+- *Page and ledgers.* `docs/morris1813.html` re-read against this file and the profile and corrected (No. 17, the
+  hole counts of section 07, the credit for PR #901). The README row now reads 97.6%.
+
 **Credit.** The observation is Brice Dudout's (PR #570). The image check, the count and the change are the
 project's. Andrew Beling's transcription of the sheet and WAINUT's block reversal are as before.
 
@@ -514,22 +601,25 @@ project's. Andrew Beling's transcription of the sheet and WAINUT's block reversa
   meaning is settled: it is the last entry of the punctuation list on both halves of the code sheet (seen 14 Nov
   2026) and is not counted as a word. The mark itself, a small S-like sign with a second curl, like a section sign,
   cannot be named with certainty on the bitonal film; Weber's print of WE028 was not seen.
-- 575.1060 in No. 19, an adverb before "guards" - blocker: open-codes; se with two strokes + ti gives no word, and the
-  three copies agree.
-- Words read from context where Morris's group does not give the word (counted as holes) - blocker: open-codes;
-  1569 for United States (No. 24, No. 26), 593.813 for Sir (No. 24), 145 with a stroke for relative and
-  131 for re (No. 18), 1457, 1040 and 780.400.35 (No. 18), 209.13, 1150 and 572.1101 (No. 19), 1351, 681, 1450, 1037,
-  1167 and 1060.1046 (Cevallos note), 1159 (No. 17), and the inferred words of the PR #200 letters and frame 0039. The
-  key sheet is complete for these numbers: they are slips or private usages of the writer, and each needs another
-  occurrence or a clear copy to settle.
-- Despatch number of the letter of 24 March 1815; one blotted group on frame 0111 - blocker: illegible; the group is
-  1310 or 1320. Copy A's coded number reads seventeen, Copy B's is overwritten. The catalogue's vetting reports a copy on
-  frames 0206-0207 headed No. 27, not compared here.
+- No. 18: "liberal" and "liberality" (780.400.35 twice, 112.01 and 112.04) - blocker: needs-physical-access;
+  checked 11 Dec 2026 (Escalation, retry and print): 780.400.35 occurs only in No. 18 (searched every transcription in
+  this folder; no other letter has 780.400), the key sheet has no b-bearing value that is one digit away, and no print
+  quotes the sentence, so only a clear copy (the Historical Society of Pennsylvania copybook below) can settle the groups.
+  (1457 for "more", 112.10, is no longer a gap: read from Morris's usage, 11 Dec 2026, see "1457 read as more in No. 18".)
+- Other words read from context where Morris's group does not give the word (counted as holes) - blocker: no-key-material;
+  1569 for United States (the one remaining gap in No. 26; the December clerk glosses a parallel occurrence and
+  [Morris’s clear letter to Erving the day before](beling/letters/1815-01-27_No26/january_checks.md#a-clear-parallel-one-day-earlier)
+  identifies Onís as Spain’s minister to the United States), 209.13 and 572.1101 (No. 19), and the inferred words of the
+  PR #200 letters and frame 0039. The key sheet is complete for these numbers: they are slips or private usages of the
+  writer, and each needs another occurrence or a clear copy to settle, and the sheet has no other value to try; the one route left is a clear copy (the Historical Society of Pennsylvania copybook below). Reclassified from open-codes on 14 Dec 2026: nothing in the key remains to be worked.
+- No. 27 (24 March 1815): 1466 after “arrangement of” (key *mut*, no gloss in copy C) and 1407[555]^ (C writes “cypher unintelligible”) - blocker: no-key-material; the groups are clear in all copies and no key value or one-digit neighbour gives sense. See the [manuscript comparison](beling/letters/1815-03-24/third_copy.md) (further tests: issue #1855).
+- No. 27: the first word after “while”, provisionally “those”, overinked in C and not settled by A/B - blocker: illegible.
+- No. 27: “lose [no] time” has no group in A, B or C (the word is confirmed by Erving's own copy but Morris coded nothing for it), and the coded number 1520 gives “seventeen” where C's clear heading gives No. 27 - blocker: no-key-material; both are slips of the encoder and stay holes.
 - Anthony Morris Family Papers, Historical Society of Pennsylvania, Collection 2018-A - blocker: needs-physical-access;
   HSP's catalogue lists a copybook of letters, 1813-1816, to Monroe and with Erving, and Woolfley cites the collection
   for nearly every dispatch. It may hold clear copies, which would test the readings of Nos. 18, 19 and 28 line by
   line. Not seen, and whether the letters are in clear is unknown.
-- Claiborne's letter of 24 Oct 1805 (`claiborne/`): troops written 1077 603 three times - blocker: open-codes; 1077 is
+- Claiborne's letter of 24 Oct 1805 (`claiborne/`): troops written 1077 603 three times - blocker: no-key-material; 1077 is
   tra on both halves of the code sheet, which has no tro: a substitution by Claiborne's clerk, which no key entry settles.
 - Claiborne's letter of 24 Oct 1805: "arrival" (980 1?0 35) and "leather" (1?37), image 0224 - blocker: illegible; in
   both the digit is a blot under Wagner's gloss (179 riv and 1087 lea would fit).
@@ -545,23 +635,33 @@ project's. Andrew Beling's transcription of the sheet and WAINUT's block reversa
   PR #200 the surviving code sheet (M97 roll 13, WE028) is the key
 - [x] print: Manning (1925) vol. 3 searched (nothing); Woolfley (2013) searched in full text on Ebook Central (parts
   of 4 and 11 April 1814 and of Nos. 18, 19 and 24 quoted); *Papers of James Monroe* vol. 7 by Google Books snippets
-  (nothing); two web searches on 12 Nov 2026 (one result reports an annotation in the *Papers of James Madison* that
+  (nothing); a further web search on 11 Dec 2026 for the Inquisition/estancos sentence of No. 18 ("age of toleration and
+  liberality") found no printed text; two web searches on 12 Nov 2026 (one result reports an annotation in the *Papers of James Madison* that
   Erving's letter of 4 December 1814 enclosed a copy and translation of the Cevallos note; the page could not be
   opened). *American State Papers* not read
 - [n/a] key-rebuild: the key is a complete surviving sheet of the code, not a rebuilt table; the open places are
   slips and private usages in the letters, which a rebuild from these texts cannot settle
 - [x] retry: 12 Nov 2026: the two pieces left unread (frames 0115-0116 and 0111) transcribed and decoded; every
   doubtful word of Nos. 18 and 19 regraded against the key values (three more marked as inferred); 593.813 in No. 24
-  compared with 598.813 = Sir in the letter of 24 March 1815
+  compared with 598.813 = Sir in the letter of 24 March 1815; 11 Dec 2026: 1457 and 780.400.35 of No. 18 retried against every other transcription in this
+  folder: 1457 is Morris's usage for "more" (also No. 27, two copies; Woolfley's print agrees) and was regraded as read
+  the same day (maintainers' decision, Daniel Bourdeau); 780.400 occurs nowhere else and stays a hole
 
 ## Checks not made
 
 These are not gaps in the reading (12 Nov 2026):
 
+- JQA table codes 251 and 257 (Andrew Beling's proposal of 2 Nov 2026: 251 = son, 257 = speci, "soon" at JQA frames
+  0103 and 0188 an anomaly): applied to `../jqa/code_table.tsv` on 1 Dec 2026 by decision of Daniel Bourdeau, and
+  `morris1813_decryption.txt` regenerated from the 1 Nov digits; but the M97 roll 13 frame 1056-1057 entries and M35
+  roll 3 frame 0198 are still not seen on the images by the project (catalog.archives.gov refused by the session's
+  proxy, 1 Dec 2026).
+
 - Frames 0036-0038 and 0050-0057 are further coded copies of the letter of 4 January 1814 and its proposal, whose text
-  is known from the clear copies (section 1). Their numerals are not in the repository (working numerals for 0050 and
+  is known from the clear copies (section 1). Their full numerals are not in the repository (working numerals for 0050 and
   0052-0057 still have misreads; 0051 is not transcribed), so the proposal has not been decoded from the code beyond
-  frame 0039.
+  frame 0039, except for the selected passages of 0050, 0054 right and 0055 left collated on 10 Dec 2026
+  (`beling/frame39/collated_groups.txt`, `agents_groups.txt`; minimumnz, PR #1763).
 - Other coded frames of the roll carry a clerk's words above the groups (the catalogue's vetting lists 0028, 0033,
   0066, 0069-0070, 0077-0079, 0206-0207, 0293 and 0316). They were not worked here.
 - The digit rereads on frame 0039 were made with the clear text in view (`beling/frame39/frame0039_rereads.md`); no
@@ -603,6 +703,8 @@ These are not gaps in the reading (12 Nov 2026):
 - `beling/letters/1814-11-20_Cevallos/` and `beling/letters/1814-06-21_No17/` (added at integration, 12 Nov 2026):
   `transcription.txt`, `line_by_line_decode.txt`, `reading.txt`; the first also `translation.txt`
 - `word_share.py`, `word_share.txt`: the share of coded words read in each letter reading, by one rule
+- `beling/slips_2026-11-22/` (22 Nov 2026): the image check of the three one-digit places, `README.md`,
+  `readings.tsv` with the frame links and pixel boxes the two blind readings were cut from (the crops are not committed)
 - `claiborne/` (folded in on 14 Nov 2026 from `targets/claiborne1806`, PR #564 and PR #581, Brice Dudout): `transcription.txt`
   (the groups of the three letters lined up with Wagner's words), `transcription_corrections.tsv` (three corrections seen on
   the images), `we028_check.py` (the code sheet under the block reversal, unchanged, against Wagner's words), `key.tsv` (the
@@ -718,6 +820,136 @@ and is not the key of this target.
 
 ### Open for this part
 
-Blocked from outside: 1077 for tro- (open-codes), "arrival" and "leather" (illegible); both are under Remaining gaps.
+Blocked from outside: 1077 for tro- (no-key-material), "arrival" and "leather" (illegible); both are under Remaining gaps.
 Workable, listed under Checks not made: the two letters at the Library of Congress, the editors' notes and printed texts
 in a browser, the sheet image at 577, the rest of T260 rolls 7-8. Until those are done this part stays in progress.
+
+## No. 27 compared with the third copy, 10 December 2026
+
+Andrew Beling's reading of 24 March 1815 used copies A and B. The third copy identified by the catalogue has a contemporary decipherment between the lines. Its heading reads “No. 27.” In Erving's instructions the annotator writes “under your care until my arrival.” The two other copies both have 572.1001 at “care.” The third copy also supplies “no” in “lose no time” and has 1515 and 1519 where the other copies appeared to have 1575 and 1579. These readings support “ordinary” and “troops” with the existing key. The date of Brent's departure reads 13th in A and 12th in B and C.
+
+Erving enclosed a copy of his 20 February letter with his dispatch of 28 February. It independently confirms “care,” the otherwise missing “no,” and “suitable instructions.” [James Monroe Papers, reel 5, image 1099](https://www.loc.gov/resource/mss33217.005/?sp=1099), [image 1100](https://www.loc.gov/resource/mss33217.005/?sp=1100).
+
+The revised reading has 775 of 778 counted words supported (previously 761); 773 of 778 after the round 34 review (below). Two groups and one conjectural word remain. Across all thirteen Morris texts the existing count is now 2,561 of 2,609. The manuscript references, variants and limits are in the [third-copy comparison](beling/letters/1815-03-24/third_copy.md).
+
+## Cevallos and the Spanish enclosures, 10 December 2026
+
+Erving’s dispatch No. 4 preserves copies of the 20 November 1814 note in Spanish and in English. The National Archives copy is on M31 roll 15, frames 0099–0100. A duplicate in the James Monroe Papers, series 1, reel 5, images 916–917, supplies a second comparison. Both Spanish copies confirm *elevado*, *Mr*, *época*, *tiene*, *el* and *vida*. They also agree on *efectivo* after *reconocimiento* and *confidencialmente* after *conmigo*. Morris’s encoded text goes directly across both positions. The two copies vary elsewhere, including in the opening words of the third paragraph. [Comparison with the coded lines and both translations](beling/letters/1814-11-20_Cevallos/enclosures.md).
+
+The coded reading now has 306 of 306 words supported, previously 300. Across the thirteen Morris texts the combined count after both December comparisons is 2,567 of 2,609 (98.4%). The surviving key still gives literal misfits at several of these positions.
+
+## Relative and the commanders in No. 24, 10 December 2026
+
+The December clerk supplies “U States” in the proposed declaration of war and “relative” before “to Louisiana and Florida.” In 842.145[3], the stroke can remove the n of June. Under I/J and U/V the remaining Jue gives ive, completing relat-ive. The same pair now reads at two sites in No. 18. The court newspaper of 3 December names both of the expedition commanders, Pascual Liñan and Pablo Morillo. The literal Murillo in Morris’s dispatch is retained. [Sources and line comparison](beling/letters/1814-12-30_No24/december_checks.md).
+
+No. 18 has 301 of 308 counted words supported (previously 299). No. 24 has 131 of 131 (previously 128 of 130). Expanding the single bracketed guess for “United States” adds one counted word under word_share.py. Across all thirteen texts 2,572 of 2,610 are supported (38 holes).
+
+## The post office and actual in Nos. 19 and 28, 10 December 2026
+
+No. 19 says the post office “cautiously guards against the introduction of foreign papers.” Group 515 gives *cause* on both halves of the key. The two withdrawal marks remove s and e, leaving *cau* before the intact *ti-ous-ly*. For *actual*, October’s 1150 and May’s 1151 and 1153 all differ by one digit from 1154. Its value *val* gives *ual* under the key’s U/V convention. The reading marks the three corrected syllables. No. 19 moves from 100 to 102 of 104 coded words, and No. 28 from 70 to 71 of 71. The total is 2,575 of 2,610 with 35 gaps. [Manuscripts, key rows and candidate test](beling/letters/1814-10-27_No19/october_may_checks.md).
+
+## Transcription doubts
+
+- 515 or 575 (No. 19, frame 0149, corresponding to 139.08) - read: 575 (515 possible on 0149), *cau* in *cautiously*; checked: image, decode. Its middle digit resembles 1 on 0149; the duplicate on 0147 favours 7; the earlier transcription has 575 in all copies. Both routes give *cautiously* under the one-digit rule.
+
+## The interlinear copy of No. 17, 10 December 2026
+
+The triplicate of the 21 June 1814 dispatch, filed immediately before the duplicate used for the first reading, gives 1310 clearly with *present* above it. At 1306.1159.393 the annotator writes *prudent*. The mark under 1159 removes e from *ved*. Its surviving letters give *ud* in the U/V column. The marked group also supplies *ud* in March’s *loudly*, confirmed by the interlinear on frame 0207. No. 17 now has 34/34 supported cipher words and meets the usual read bar. The thirteen texts have 2,577 of 2,610 supported, with 33 gaps. [Manuscripts, aligned passages and transcription](beling/letters/1814-06-21_No17/june_checks.md).
+
+## Two one-digit slips in No. 14 (10 December 2026)
+
+In the 11 May dispatch the key gives *thr-eat-en* after a one-digit correction of 1058. Two later dispatches repeat the marked sequence for *Louisianna* with 1527 where May has 1327. Noah’s published agreement identifies the agent for the captives at Algiers. The May count is 153/157 and the thirteen-text count is 2,579/2,610. [Manuscript lines, key test, agreement and remaining conjectures](beling/letters/1814-05-11_No14/may_checks.md).
+
+## Two cipher slips in No. 12 (10 December 2026)
+
+The two copies of the 4 April dispatch repeat 767 in *expectation* and 729 in *rendering*. The postscript supplies the intended 764. In March 1815 the clerk glossed the complete sequence with 728 as *rendering*. The whole-word reading *here* remains conjectural. The April reading is 178/179 and the thirteen texts total 2,581/2,610. The Spanish parliamentary minutes identify the 13 March tobacco vote described just before the cipher. [Figures, parallel passages and minutes](beling/letters/1814-04-04_No12/april_checks.md).
+
+## Maintainers' review (round 34, 10 Dec 2026)
+
+PR #1740 (minimumnz with OpenAI Codex) was integrated with its eight commits. Checked: `word_share.py` reproduces the
+per-letter counts; the six Cevallos words, *relative*, *United States* (No. 24), *present*/*prudent* (No. 17) and
+eleven of the No. 27 words now count as read on a clear copy or a contemporary decipherment, as the open-codes gap above has
+asked since 12 Nov ("each needs another occurrence or a clear copy to settle"); the one-digit corrections (*threaten*,
+*Louisianna*, *cautiously*, *actual* x2, *expectation*, *rendering*, *care*) meet the three conditions of the README rule
+(surviving period key, one digit, other groups of the word read) and are marked `{+...}`.
+
+Two changes at review, both in No. 27:
+
+- “lose no time”: no coded copy has a group for the negative. Erving's own copy shows the word was in his letter, but a
+  word supplied where the cipher has nothing is a hole under the read bar; it is now `[no]`.
+- The despatch number: copy A's coded group 1520 is “seventeen”; 27 comes from C's clear heading, not from a group. It
+  stays a hole, now marked with both figures.
+- Also marked *care* as `{+car}e` (572 for 512, the one-digit rule) and restored the `[?word]` convention line that the
+  markdown had stripped of its brackets.
+
+No. 27 is 773 of 778 (0.994). The thirteen texts are **2,579 of 2,610 coded words (0.988), 31 holes**. Class and method
+unchanged: read in part (frame 0039 and the open places of section "Remaining gaps"), read after matching with key from
+external sources.
+
+## The closing words of No. 26 (10 December 2026)
+
+The January triplicate closes with 418 490 1554 364, “peace with Great Britain.” The shapes of 3 and 5 in the line above distinguish the two earlier transcriptions. Both halves of the codebook give this country for 1554. No. 26 now has 46/47 coded words supported. The thirteen-text total moves from the reviewed 2,579/2,610 to 2,581/2,611, with 30 gaps. [Manuscript, earlier readings and key](beling/letters/1815-01-27_No26/january_checks.md).
+
+## The annexation clause in the 4 January 1814 enclosure (10 December 2026)
+
+Frames 0050 and 0055 retain thirteen groups missing at the join between lines 22 and 23 of frame 0039. They include 1416 (*Congress*), the four syllables of *authority*, and 1549 (*United States*). On 0059 and 0060 the writer abbreviates the name *U States*. The plain copy uses singular *province* where the cipher gives plural *provinces*. Other numerical copies also preserve *facilitated*, *intentions*, *Peninsula* and the end of *similar*. The ten marked places and word count on 0039 remain specific to that frame. [Collation, competing digit readings and decoder input](beling/frame39/copies_0039.md).
+
+## Maintainers' review (round 35, 10 Dec 2026)
+
+PR #1763 (minimumnz with OpenAI Codex; it closes the "Working on" notices #1762 and #1768) was integrated with its three
+commits. Checked:
+
+- **No. 26.** The codebook transcription (`beling/key/codebook_M97_13_transcription.csv`) gives sheet entry 54 = Morris
+  1554 = *Great Britain*, both halves agreeing, and entry 254 = Morris 1354 = *sp*; 1569 is *December* and 1549 *United
+  States*. `word_share.py` reproduces `word_share.txt`: No. 26 is 47 coded words, 1 hole (0.979); the twelve letters
+  2,261 words, 20 holes; with frame 0039 (350, 10) the thirteen texts are **2,581 of 2,611 (0.9885, given as 0.989), 30
+  holes**. The denominator grows by one because *Great Britain*, no longer bracketed, counts as two words, as *United
+  States* did at the round 34 review. The digit 5 in 1554 rests on the contributor's comparison with 1356 on the same
+  line and a model reader working without the key; the project did not see frame 0075 (catalog.archives.gov refused
+  by this session's proxy).
+- **Frame 0039, lines 22-23.** The thirteen groups 1416 285 766 300 164 876 1069 49 1389 1069 285 1549 285 on 0050 and
+  0055 left decode with `beling/scripts/decode650.py` to *Congress the au-tho-ri-ty to an[n]-ex to the United States the*,
+  as claimed; 0050 has doubtful digits in 49 and 1389. These groups are not on frame 0039, so they are outside its
+  count (340 of 350, unchanged), and the omission on 0039 is not a hole in that witness. The same holds for the other
+  copies' support of *facilitated*, *intentions*, *Peninsula*, *M and* (L19), *vicinity* and *troops* (0054 right has
+  1167 for 0039's 1187, and 1519 for 1579): they support the context readings of 0039, but the 0039 groups still do not
+  give the words, so those holes stay.
+- **The agents list.** 0055 left spells *king-st-on* and *low-ry*; 0050 has 703 (*dai*) for 793. The clear-text working
+  reading now has commas between the six surnames and follows the manuscript spellings *Pointsett* and *cheli*. The
+  identifications of Stephen Kingston (Bayard papers) and Robert Kelly Lowry (AFSA list) were not checked by the
+  project (govinfo.gov and afsa.org were not fetched here).
+- **Checksums.** `beling/SHA256SUMS.txt` (a working inventory, not one of the frozen manifests read by
+  `tools/frozen_attributes.py`) was updated for the two edited files; the two older mismatches it shows (the readings
+  of 11 April 1814 and 24 March 1815) predate this PR. `tools/frozen_attributes.py --verify`: 0 new mismatches.
+
+Corrections after the claims review of the page (10 Dec 2026):
+
+- **Line 5 of No. 26 is not the end of the letter.** The contributor's section above ("The January triplicate closes
+  with ...") and `beling/letters/1815-01-27_No26/january_checks.md` ("The last four groups ...") call 418 490 1554 364
+  the closing groups; they are the four groups of line 5, before the coded signature. The contributor's file is left
+  as written; this note corrects it.
+- **Dates.** The contributor's commits carried 11 Dec 2026 (New Zealand time); here and in profile.json, WORKLOG.md
+  and the dated letter files they are given as 10 Dec 2026, the date in UTC. `beling/SHA256SUMS.txt` was updated for
+  `letters/1815-03-24/third_copy.md`, the one listed file this touched.
+- **Spelling.** Quotations of the clear manuscript keep its *intire*; the project's English reading of frame 0039
+  writes *entire*. The note on [370] in `morris1813_reading.md` now gives it as the last punctuation mark of the code
+  sheet (since 14 Nov 2026), not an unknown value.
+
+Class and method unchanged: read in part (frame 0039 at 0.971 and the open places of section "Remaining gaps"), read
+after matching with key from external sources.
+
+## Two one-digit emendations in No. 18 (11 December 2026)
+
+The two repairs inside words are 131 → 831 (*re* before *present-ation* with plural marking) and 1040 → 1048 (*end* before *eav-or-ing*). The visible groups are retained in the transcription and literal decode. No. 18 moves from 301 of 308 words to 303 of 308. The whole-word repair “more” remains conjectural. [Manuscript comparisons and codebook controls](beling/letters/1814-09-20_No18/reading.txt).
+
+## 1457 read as more in No. 18 (11 December 2026)
+
+The word at 112.10 ("daily becoming more universal"), written with the group 1457, is no longer bracketed in
+[the reading](beling/letters/1814-09-20_No18/reading.txt). Grade: the writer's usage. In the key 1457 is *mou*, but Morris writes the same
+group for "more" immediately before *cer-tain* (521.264) in both copies of No. 27 (125.00 and 192.04), a word the project counts
+as read there, and Woolfley's print has "more universal" for this very passage (p. 98, Ebook Central). The one-digit alternative
+1451 would also give "more" but is not needed: the group as written, with the usage, is enough. The transcription and the literal
+decode keep 1457 = *mou*. Approved by Daniel Bourdeau (relayed by the coordinator) on the No. 27 precedent. Counts, recomputed with `word_share.py`: No. 18 304 of
+308 coded words (0.987; before 303 of 308, 0.984; holes 5 -> 4: [?liberal], [?liberality], delay[ed], [going]); the twelve letters
+2,261 words and 17 holes (before 18); with frame 0039 (350 words, 10 holes) 2,611 words and 27 holes, 2,584 read, 0.990 (before 28
+holes, 2,583, 0.989). `word_share.txt` and the hash of the No. 18 reading in `beling/SHA256SUMS.txt` are updated.

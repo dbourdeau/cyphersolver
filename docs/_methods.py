@@ -165,6 +165,8 @@ def section_of(heading):
 # pages whose target keeps no profile of its own (famous targets, sub-results filed inside another folder):
 # slug -> (method, extent, one sentence of evidence)
 PAGE_METHOD = {
+    'ljs51-tree-script': (DECIPH, 'complete', 'The manuscript gives the Arabic letter values in red. '
+                         'The existing reading was checked against the branch counts.'),
     'sunintercepts': (CT, 'partial', 'The condenser keys of the Swatow family (consonants rotated, vowel order changed) were '
                       'recovered from the telegrams themselves; there is no decode in the file. The July-November 1916 telegrams, in two other systems, were decoded by Brice Dudout (Oct 2026); the June 1917 ones are open.'),
     'reserva12': (DECIPH, 'complete', 'Xavier de Salas printed a full decipherment in 1931 (Estudis Universitaris Catalans 16); '

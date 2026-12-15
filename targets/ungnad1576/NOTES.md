@@ -1,6 +1,6 @@
 # David Ungnad, Constantinople, 12 March 1576, to Maximilian II: a despatch wholly in cipher
 
-Status: in progress (blocked: the ciphertext is not online; HHStA photographs of Türkei I Kt. 32-3 ff. 199-203 needed)
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked) (blocked: the ciphertext is not online; HHStA photographs of Türkei I Kt. 32-3 ff. 199-203 needed)
 
 Session of 23 September 2026. Catalogue entry 342. Goal set by Daniel: read it to at least 95%.
 

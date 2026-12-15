@@ -2,13 +2,14 @@
 
 Deciphered with `key.txt` from `ct_003.txt` and `ct_006.txt` (raw output `decrypt_003.txt`, `decrypt_006.txt`).
 Deciphered text plain, clear text in *italics*, slips as in `reading_004.md`.
+Mark widened 1 Dec 2026 (key replay, replay.py): mutatio⟨ne⟩s, where the key gives mutationns (the e was unmarked).
 
 ## No. 1, Fürstenau 22 March 1666, to Ludwig VI "à Stokholm" (image 003, refilmed 032)
 
 *... habe also ohne gegebenen befehl oder Veranlassung mich solcher künfftig nicht unterfangen dörffen, welches E.
 Hochf. Durchl. mir gnädigst nachsehen wollen. Daß im übrigen E. Hochf. Durchl.* [blot] uns⟨e⟩rs vorhabens *und
 etlicher Veränderungen, [blot] welche doch nicht benachrichtet[?] werden, gedencken wollen, dardurch werde ich
-veranlaßt[?] Dir* mutatio⟨n⟩es, *so sich unterdessen [struck: bey mir] begeben, und was ich ...*
+veranlaßt[?] Dir* mutatio⟨ne⟩s, *so sich unterdessen [struck: bey mir] begeben, und was ich ...*
 
 "That otherwise [...] our plan and certain changes ... I will report to you the changes that have happened in
 the meantime ..."

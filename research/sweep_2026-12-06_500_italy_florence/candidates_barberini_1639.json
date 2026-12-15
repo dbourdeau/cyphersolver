@@ -1,0 +1,64 @@
+[
+  {
+    "year": 1639,
+    "date": "1639-02-26",
+    "title": "Innocenza Barberini’s cipher letter with missing decipherment, 26 February 1639",
+    "correspondents": "Suor Innocenza Barberini → probably Cardinal Francesco Barberini",
+    "place": "Florence → Rome",
+    "region": "Papacy",
+    "language": "Italian",
+    "period": "1611-1650",
+    "shelfmark": "Biblioteca Apostolica Vaticana, Barb. lat. 10474, f. 206r",
+    "folio_note": "One dated cipher original. Its endorsement records a decipherment on 3 March, but the itemized manuscript study establishes that no decipherment is present in the codex. f. 207r is a separate thank-you note. The public viewer and IIIF manifest did not provide images.",
+    "cls": "C",
+    "access": "archive",
+    "status": "The study confirms a cipher original and establishes that its noted decipherment is absent from the codex. No exact published reading surfaced.",
+    "why": "An exact dated cipher witness remains after comparison with the surviving manuscript decipherments.",
+    "importance": 4,
+    "solvability": 4,
+    "difficulty": 3,
+    "score_note": "Obtain the original and compare clear copies in related papers before attempting a reading.",
+    "verify": "Ask BAV for f. 206r–v and adjacent slips. The same-day reply in the opposite direction is on f. 202r, with f. 200r–201r decipherment. Test key reuse against the established June 1638 witness and earlier exact paired texts.",
+    "links": [
+      {
+        "label": "Primary manuscript study, item 93 and note 104",
+        "href": "https://www.giornaledistoria.net/wp-content/uploads/2026/03/Ivan-PARISI-Una-monaca-di-potere-nel-Seicento-DEF.pdf#page=30"
+      },
+      {
+        "label": "Vatican Library catalogue",
+        "href": "https://opac.vatlib.it/mss/detail/Barb.lat.10474"
+      },
+      {
+        "label": "Separate June 1638 companion in the catalogue",
+        "href": "https://github.com/dbourdeau/cyphersolver/blob/main/catalogue.json#L119416"
+      }
+    ],
+    "source": "Ivan Parisi, Una monaca di potere nel Seicento (2026), p. 30, doc. 93 and note 104",
+    "vetting": {
+      "date": "2026-12-06",
+      "by": "dbourdeau with Codex",
+      "seen": {
+        "kind": "not online",
+        "where": "Biblioteca Apostolica Vaticana, Barb. lat. 10474, f. 206r. Ivan Parisi, Una monaca di potere nel Seicento (2026), p. 30, doc. 93 and note 104.",
+        "extent": "One dated cipher original. Its endorsement records a decipherment on 3 March, but the itemized manuscript study establishes that no decipherment is present in the codex. f. 207r is a separate thank-you note. The public viewer and IIIF manifest did not provide images.",
+        "cipher": "Parisi describes doc. 93 as “O. in cifra f. 206r” and says “nel manoscritto non è presente alcuna decifrazione” in note 104."
+      },
+      "prior_art": {
+        "decode": "No exact DECODE match surfaced for the February 1639 cipher at f. 206r.",
+        "tomokiyo": "No exact Cryptiana reading surfaced for the February 1639 cipher at f. 206r.",
+        "lasry": "No exact Lasry or HistoCrypt reading surfaced for the February 1639 cipher at f. 206r.",
+        "edition": "Parisi's inventory neither reads nor summarizes the ciphertext of doc. 93. Doc. 91 from the same day is a different letter in the opposite direction and survives with a contemporary reading at ff. 200r–201r. Searches by exact folio, date, attribution, and note wording did not identify a separately preserved or published plaintext for doc. 93.",
+        "literature": "Parisi's inventory neither reads nor summarizes the ciphertext of doc. 93. Doc. 91 from the same day is a different letter in the opposite direction and survives with a contemporary reading at ff. 200r–201r. Searches by exact folio, date, attribution, and note wording did not identify a separately preserved or published plaintext for doc. 93."
+      },
+      "key_check": "The codex preserves at least two exact paired controls near this exchange, doc. 91 (f. 202r, clear ff. 200r–201r) and doc. 97 (f. 214r, clear at f. 215r). These are outgoing from the cardinal, so cipher reuse in the incoming direction needs testing with paired Innocenza items such as doc. 84 on ff. 181–182.",
+      "duplicates": "Catalogue 3834 concerns only her distinct 7 June 1638 letter at f. 130r. Exact folio/date checks in the catalogue and research leads yielded no independent finding for f. 206r.",
+      "searches": [
+        {
+          "query": "Innocenza Barberini 26 febbraio 1639 Barb. lat. 10474 f. 206r 3 marzo cipher",
+          "result": "Parisi's inventory neither reads nor summarizes the ciphertext of doc. 93. Doc. 91 from the same day is a different letter in the opposite direction and survives with a contemporary reading at ff. 200r–201r. Searches by exact folio, date, attribution, and note wording did not identify a separately preserved or published plaintext for doc. 93."
+        }
+      ],
+      "verdict": "open"
+    }
+  }
+]

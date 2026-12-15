@@ -1,0 +1,214 @@
+{
+ "schema_version": 1,
+ "target": "seward1867",
+ "title": "William H. Seward to George H. Yeaman, Washington, 12 January [1867], No. 1 cable in the State Department code (WE028, the = 1385)",
+ "documents": [
+  {
+   "id": "seward1867",
+   "read": "read",
+   "shelfmark": "William L. Clements Library, University of Michigan, William H. Seward collection (M-368), additional items; docket ref. M-1275",
+   "date": "12 Jan 1867",
+   "year": 1867,
+   "country": "United States",
+   "route": "William H. Seward, Washington -> George H. Yeaman, Copenhagen",
+   "places": {
+    "from": "Washington",
+    "to": "Copenhagen"
+   },
+   "language": "English",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Senate Report No. 816, 55th Congress, 2d session, 'Naval Station in the West Indies' (1898), p. 4: 'Tell Raaslof haste important.' (quoted from issue #1668; not seen at review)",
+    "partial": false
+   },
+   "length": {
+    "tokens": 15,
+    "distinct": 13,
+    "unit": "code groups",
+    "measured": true,
+    "file": "ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Research copy of the Clements Library scan (duplication order, Nov 2026), not public; not in the repository",
+    "image_quality": "unknown",
+    "notes": "Two AI readers of the contributor, separately. 12 numbers written in words with figures in brackets, and 3 'Cross' written out (15 tokens, 13 distinct counting Cross once). The eleventh number is 1362 in words and (362) in figures; the words are taken."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "syllabic"
+  ],
+  "summary": "The State Department's numerical code of 1,600 numbers for words, syllables and letters (the = 1385; Weber's WE028), used for a whole cable; 'Cross' (for +) doubles the last letter of the preceding group.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "3-4",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 13,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 1600,
+   "kinds": [
+    "syllables",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "sibling_key": "the State Department code sheet as transcribed in ../morris1813/beling/key/codebook_M97_13_transcription.csv (also read bowdoin1806)",
+  "notes": "distinct_symbols = 12 different numbers plus the word Cross. The doubling rule is printed by Weber for WE023-WE026; whether the WE028 sheets carry it was not checked."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "Senate Report No. 816, 55th Congress, 2d session (1898), p. 4, prints the plain text as received by Yeaman on 19 January 1867; Yeaman or the legation decoded it at the time. When the contributor found the print relative to the decode is not stated in issue #1668.",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive",
+   "known plaintext"
+  ],
+  "attack": "key from archive",
+  "human_role": "Andrew Beling ordered the scan and chose the item; AI agents transcribed (two readers), decoded with the repository's table and compared with the 1898 print. No person has checked the numbers against the scan.",
+  "tools": [
+   "check.py (decode, comparison with the print, 1,000 permuted tables)"
+  ],
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-10",
+  "last_date": "2026-12-10"
+ },
+ "solution": [
+  {
+   "date": "2026-12-10",
+   "kind": "transcription",
+   "what": "Andrew Beling (issue #1668): the 12 numbers and 3 Crosses read by two AI readers separately on a research copy of the Clements Library scan; the eleventh written 'thirteen hundred sixty two' in words and '(362)' in figures.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Andrew Beling: the WE028 sheet (morris1813/beling/key, column reading) applied unchanged, with Cross doubling the last letter of the group before it (Weber's remark for WE023-WE026): te L (L) ra (a) S lo F (F) hast E im port ta nt = TELL RAASLOFF HASTE IMPORTTANT. 362 (notify) does not fit; 1362 (ta) does.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "plaintext matching"
+   ],
+   "what": "Compared with the plain text printed in 1898 (Senate Report 816, p. 4, 'Tell Raaslof haste important'): equal with doubled letters collapsed. 1,000 tables made by permuting the readings among the numbers: none gives the printed text (contributor; rerun at review with check.py, seed 1867: 0 of 1,000).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainer review (round 33): filed from issue #1668 as targets/seward1867; check.py written from the issue's table and run; count 3 read of 4 cipher words (the surplus t of import[-t]ant a hole), read under the short-text floor. The scan, the 1898 report and Weber were not seen at review.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "first_break": false,
+  "method_basis": "The State Department code sheet (WE028, NARA M97 roll 13), not named on the cable, was found by Andrew Beling to give all 12 numbers; the result is the plain text printed in 1898. The code was the Department's until mid-1867.",
+  "contribution": [
+   "transcription",
+   "sender or date identified"
+  ],
+  "fraction_read": 0.75,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md: 3 read of 4 cipher words (import[-t]ant a hole); every one of the 12 numbers has its table value.",
+  "codes_open": {
+   "open": 0,
+   "total": 12,
+   "tokens_open": 0
+  },
+  "verification": [
+   "key confirms",
+   "matched control",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-10",
+    "note": "Andrew Beling, with AI agents: the scan ordered, the cable transcribed and decoded with the WE028 sheet, compared with the 1898 print",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1668"
+   },
+   {
+    "who": "ajbeling",
+    "role": "key or decipherment used",
+    "date": "2026-10-31",
+    "note": "Andrew Beling's own transcription of the State Department code sheet (NARA M97 roll 13, targets/morris1813/beling/key)"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the State Department's code sheet itself, NARA M97 roll 13 frames 1056-1057 (Weber, WE028); the plain text as received by Yeaman, printed in Senate Report 816 (1898)"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the surplus t of import[-t]ant (1153 port + 1362 ta)",
+    "blocker": "illegible",
+    "detail": "a slip in the code as written, not a letter that can be read otherwise (no blocker type for a writer's slip)"
+   }
+  ],
+  "key_file": "../morris1813/beling/key/codebook_M97_13_transcription.csv",
+  "texts": [
+   {
+    "doc": "seward1867",
+    "label": "Seward to Yeaman, 12 Jan [1867], No. 1 cable",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.75,
+    "cipher_words": 4,
+    "holes": 1,
+    "floor_used": true,
+    "cipher_markup": "⟦⟧",
+    "summary": "Seward tells Yeaman, the US minister at Copenhagen, to tell Raasloff that haste is important; the contributor notes that Raasloff was the Danish negotiator for the sale of the Danish West Indies (not checked here).",
+    "translation": "reading.md",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 33)",
+     "date": "2026-12-10",
+     "reader_kind": "model",
+     "note": "Four words, a complete instruction; every number gives its table value and the decode matches the 1898 print up to doubled letters. The surplus t of importtant is marked and counted. Read against transcription.txt and decryption.txt, not against the scan (not seen)."
+    }
+   }
+  ]
+ }
+}

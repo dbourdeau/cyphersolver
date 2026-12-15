@@ -1,0 +1,363 @@
+{
+ "schema_version": 1,
+ "target": "wellington1922b",
+ "title": "Three letters of the Wellington network in number-letter groups, 5 Oct - 7 Nov 1922 (CEHM-Carso DCXXI.6.624.1, 7.647.1, 7.657.2): key rebuilt from the plain-text slips filed with them, held out on one letter; red runs of 7.657.2 in a 4-3-2 shift (companion to wellington1922)",
+ "documents": [
+  {
+   "id": "DCXXI.6.624.1",
+   "read": "read in part",
+   "shelfmark": "CEHM-Carso, Fondo DCXXI Archivo de Félix Díaz, DCXXI.6.624.1",
+   "date": "1922-10-05",
+   "year": 1922,
+   "country": "Mexico",
+   "route": "'J.W.Wellington' (typed letter signed in ink, image .0003) -> unknown in our files",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "pages": 2,
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Handwritten pencil slip filed with the letter (image .0001), headed 'Nº 1' and ending 'J. W. Wellington' in the slip writer's own hand: the clear of every group, in order. Used as the crib for the key."
+   },
+   "length": {
+    "tokens": 256,
+    "distinct": 44,
+    "unit": "mixed",
+    "measured": false,
+    "file": "transcription_DCXXI.6.624.1.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "CEHM-Carso viewer images DCXXI.6.624.1.0001-.0003",
+    "image_quality": "good",
+    "notes": "Two blind passes by separate AI agents (T1, T2) and a third that settled their differences on the image (settle/). Signs counted by scripts/signs.py (one number or one letter per sign); docs/_check_profile.py --measure does not split hyphenated number-letter groups, so the count is not from it."
+   }
+  },
+  {
+   "id": "DCXXI.7.647.1",
+   "read": "read in part",
+   "shelfmark": "CEHM-Carso, Fondo DCXXI Archivo de Félix Díaz, DCXXI.7.647.1",
+   "date": "1922 (day and month not recorded in our files)",
+   "year": 1922,
+   "country": "Mexico",
+   "route": "unknown in our files",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "pages": 1,
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Handwritten pencil slip filed with the letter (image .0001): the clear of every group, in order. Held out: not opened by the agent that built the key until after the frozen test ran."
+   },
+   "length": {
+    "tokens": 258,
+    "distinct": 36,
+    "unit": "mixed",
+    "measured": false,
+    "file": "transcription_DCXXI.7.647.1.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "CEHM-Carso viewer images DCXXI.7.647.1.0001-.0002",
+    "image_quality": "good",
+    "notes": "Two blind passes and a settling pass, as for DCXXI.6.624.1; the passes agree on all 258 signs. Typed entirely in red. Signs counted by scripts/signs.py."
+   }
+  },
+  {
+   "id": "DCXXI.7.657.2",
+   "read": "read in part",
+   "shelfmark": "CEHM-Carso, Fondo DCXXI Archivo de Félix Díaz, DCXXI.7.657.2 (CEHM record 91779)",
+   "date": "1922-11-07",
+   "year": 1922,
+   "country": "Mexico",
+   "route": "Wellington (CEHM catalogue) -> unknown in our files",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "pages": 3,
+   "plaintext": {
+    "location": [
+     "separate folio",
+     "margin"
+    ],
+    "source": "Three handwritten slips filed with the letter (images .0001-.0003): the clear of most groups; slip .0001 lists the names of the red runs. Pencil notes in the margins of image .0004 ('apartado / nombres de guerra / dirección en / Tiburcio Cuellar', 'C. P.', 'papá de')."
+   },
+   "length": {
+    "tokens": 784,
+    "distinct": 53,
+    "unit": "mixed",
+    "measured": false,
+    "file": "transcription_DCXXI.7.657.2.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "CEHM-Carso viewer images DCXXI.7.657.2.0001-.0006",
+    "image_quality": "good",
+    "notes": "569 signs of number-letter groups and 215 letters of 19 red runs, by scripts/signs.py. Two blind passes and a settling pass; the passes agree on all 569 number-letter signs (one blot settled as a hyphen) and differ at 11 points in the red runs, all settled but one (L5.42 sign 3, C or G)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "polyalphabetic"
+  ],
+  "summary": "Number-letter groups: homophonic substitution of single letters (A-N for A-N reversed, X/Z swapped, 24-37 for A-N, 02-09 and 8-1 for O-V, 12 for Y); red runs of DCXXI.7.657.2: a shift of 4, 3, 2 repeating over the 27-letter Spanish alphabet.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 60,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "notes": "Hyphens only separate signs. Sign 11 occurs once (DCXXI.7.647.1) and is not in the key. The red runs are the same family as Narváez's key 313 (shifts 3-1-3) with another key, the cycle running on through each run. Distinct signs in the transcription, by scripts/signs.py: 49 in the number-letter groups (46 in the key, plus 11, 844 and 0, which are unread; the key's 49 entries include three rule fills, D, 29 and 34, that do not occur), 60 with the red letters."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Handwritten slips filed with each letter (CEHM-Carso DCXXI.6.624.1 .0001, 7.647.1 .0001, 7.657.2 .0001-.0003) give the clear of most of the groups in order (L5.19-L5.25 of 7.657.2 have no certain slip line); their writer and date are unknown. No reading of these letters in print, in the repository or in any pull request but ours (NOTES.md, Prior work).",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Set as a task for AI agents on behalf of Andrew Beling; AI agents transcribed, built and tested the key, counted and translated. No person has checked any of it.",
+  "tools": [
+   "CEHM-Carso viewer images",
+   "scripts in this folder (key build, frozen held-out tests with permuted-key and shift-triple controls, word counts, decryption)",
+   "FreeTSA RFC 3161 timestamp of the frozen manifest"
+  ],
+  "models": [
+   "Claude Opus 5.5 (Anthropic): main agent, two blind transcribers, a settler and an independent reviewer, separate instances"
+  ],
+  "first_date": "2026-11-28",
+  "last_date": "2026-11-28"
+ },
+ "solution": [
+  {
+   "date": "2026-11-28",
+   "kind": "transcription",
+   "what": "12:02-12:46 EST: two blind transcriptions (T1, T2) of all groups and slips by separate AI agents, hashed before any key work; 12:48-13:10 a third agent settled the differences on the image (settle/, hashed). T1 and T2 agree on 1,082 of 1,083 number-letter signs.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-28",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "key-structure hypothesis",
+    "plaintext matching"
+   ],
+   "what": "About 13:00-13:13 EST: the groups of DCXXI.6.624.1 and 7.657.2 paired with the words of their slips (pairs_L3_L5.tsv) and the key built by majority vote over the aligned letters (scripts/build_key.py, key_v1.tsv); three signs filled by the rules the other signs follow. The slip of DCXXI.7.647.1 not opened.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-28",
+   "kind": "prediction",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Part A, frozen in protocol/PROTOCOL.md (manifest SHA-256 5ab9bcdc...5d8c, FreeTSA 18:15:50 GMT, serial 0x0AC5C396) and run once at 13:16:03 EST: key_v1 on every group of the held-out DCXXI.7.647.1 against its slip. S1 = 0.988 of 258 decoded letters matched; best of 1,000 permuted keys 0.349. Pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-28",
+   "kind": "prediction",
+   "technique": [
+    "key-structure hypothesis",
+    "exhaustive search",
+    "statistical test"
+   ],
+   "what": "Part B, same freeze, run once at 13:16:21 EST: shifts 4-3-2 (taken from four red runs paired with the first four names of slip .0001) on the other 15 red runs of DCXXI.7.657.2. R1 = 0.800 of 165 letters against the best slip line; best of the other 19,682 shift triples 0.606. Pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-28",
+   "kind": "reading",
+   "what": "Post hoc: strict word counts. The alignment script (scripts/count_words.py) gives 47 of 49 words in DCXXI.7.647.1; the marked word division (marked_*.txt, scripts/count_marked.py) gives 48 of 50 (it also counts LOPEZ, split between two groups), 52 of 56 in 6.624.1, 109 of 117 number-letter words and 18 of 35 red-run words in 7.657.2 (later, after the cold check, 108 and 17: JIMENEZ and BARILLAS, names no slip gives, made holes).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-28",
+   "kind": "verification",
+   "what": "14:42-15:07 EST: an independent AI reviewer of ours (Claude Opus 5.5, which did none of the work) read the images itself: 90 of 90 randomly drawn tokens (seed 1922) agree with the settled transcription; RECOGLDO and PARAMD?ICO are the encipherer's typing slips; BARILLAS (cipher) against 'Barrios' (slip) is a real disagreement; the slip's 'J. W. Wellington' is in the slip writer's pencil, a copied signature.",
+   "result": "worked"
+  },
+  {"date": "2026-11-28", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1080 tokens, 46 types, es-modern order 4: reading -2.338 per letter; random keys -7.529 (z 8.3); key annealed onto shuffled ciphertext best -4.027 (mean -4.083, z 44.1); annealer on the real text -2.526. Verdict: pass.", "result": "worked"},
+  {"date": "2026-12-01", "kind": "verification", "what": "Write-up (AI agent, Claude Opus 5.5, for the maintainers): the page docs/wellington1922b.html, ledgers and key web written from NOTES.md and this profile; the word counts rerun with docs/_check_reading.py (225 of 258, as in results/word_counts_marked.txt) and the readings looked through against the decryptions. No DECODE record for the three shelfmarks. The text reviews by OpenAI Codex (29 Nov) are recorded as the contributor's note; the page's separate claims review is still owed. No change to the reading, key or counts.", "result": "worked"}
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The key was rebuilt from the plain-text slips filed with DCXXI.6.624.1 and 7.657.2, used as cribs, and tested frozen on the held-out letter DCXXI.7.647.1 against its own slip; the red-run shift was taken from four runs paired with slip names and tested on the other fifteen. Not an independent break.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "parts": [
+   {
+    "label": "number-letter groups of all three letters",
+    "method": "key recovered based on adjacent plaintext",
+    "extent": "partial",
+    "basis": "key_v1.tsv from the slips of 6.624.1 and 7.657.2; held-out S1 0.988 on 7.647.1 against at most 0.349 for 1,000 permuted keys; 208 of 223 words clean."
+   },
+   {
+    "label": "red letter runs of DCXXI.7.657.2",
+    "method": "key recovered based on adjacent plaintext",
+    "extent": "partial",
+    "basis": "shifts 4-3-2 from four runs paired with slip .0001; held-out R1 0.800 on 15 runs against 0.606 for the next best of 19,682 triples; the 15 test runs were held out of the fit, but their slips had been seen; 17 of 35 words clean."
+   }
+  ],
+  "fraction_read": 0.872,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "225 clean words of 258 word places in the three letters (marked_*.txt, scripts/count_marked.py; results/word_counts_marked.txt): 6.624.1 52 of 56, 7.647.1 48 of 50, 7.657.2 125 of 152 (number-letter 108 of 117, red runs 17 of 35). A word with any changed, supplied, dropped or unknown letter, or a name no slip, margin note or catalogue entry gives (JIMENEZ, BARILLAS), is a hole. The red run THILKERMOROSAS counts as one place; as two or three, 225 of 259 or 260.",
+  "verification": ["statistical test", "contemporary decipherment", "matched control"],
+  "validation": {"date": "2026-11-28", "model": "es-modern", "file": "validation.tsv", "tokens": 1080, "types": 46, "tokens_per_type": 23.48, "score": -2.338, "nulls": {"random keys": {"n": 200, "mean": -7.529, "sd": 0.626, "max": -5.961, "z": 8.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.083, "sd": 0.04, "max": -4.027, "z": 44.1, "p": 0.1429}}, "power": -2.526, "verdict": "pass", "notes": "claimed per-occurrence score -2.338; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached -2.526"},
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "narvaez",
+    "role": "pointer",
+    "note": "the shift system of key 313 (Wellington letter DCXXI.6.588.1, targets/wellington1922), the family the red runs belong to; the 4-3-2 key itself is not his",
+    "date": "2015",
+    "source": "R. Narváez, Documenta & Instrumenta 13 (2015), pp. 107-132; Criptografía diplomática, política y militar en México (1813-1926) (Mexico, 2019), pp. 364-369"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "note": "the groups and slips of three letters from the CEHM images, two blind passes and a settling pass, with AI agents",
+    "date": "2026-11-28",
+    "source": "pull request (this folder)"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "number-letter key and red-run shift rebuilt from the slips filed with the letters and tested frozen on held-out text, with AI agents",
+    "date": "2026-11-28",
+    "source": "pull request (this folder)"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "DCXXI.6.624.1",
+    "reading_review": {"grade": "B", "by": "OpenAI Codex (AI text review)", "date": "2026-11-29", "note": "The run on the trip to Mexico City with Lobato and Corona and the longer clause about the regime's projects are intelligible with the filed clear lead-ins. The decode has defects around PORTRATARAEDE and TOD?. The English line uses bracketed repairs. The remaining clear text and images were outside this review."},
+    "label": "J.W.Wellington, 5 Oct 1922: 11 number-letter groups",
+    "transcription": "transcription_DCXXI.6.624.1.txt",
+    "decryption": "decryption_DCXXI.6.624.1.txt",
+    "reading": "reading_DCXXI.6.624.1.md",
+    "translation": "reading_DCXXI.6.624.1.md",
+    "language": "es",
+    "state": "read in part",
+    "summary": "A journey to Mexico City with Ricardo Lobato and Corona; José Siliceo; groups in Mexico City and Puebla; an envoy of the Junta will bring precise information about 'Bolshevik' projects of the members of the present regime against North American capitalism. Only the groups and the clear words just before each are given; the rest of the clear text is not transcribed.",
+    "note": "52 clean words of 56 (0.929). Holes: MJO for MIO, TRATARAE, BOLSHEVIQUIS, TOD? (an unread sign).",
+    "read_share": 0.929,
+    "cipher_words": 56,
+    "holes": 4,
+    "cipher_markup": "CAPS"
+   },
+   {
+    "doc": "DCXXI.7.647.1",
+    "reading_review": {"grade": "B", "by": "OpenAI Codex (AI text review)", "date": "2026-11-29", "note": "The first two groups give Corona's arrest after a house search and his request for amparo. RECOGLDO and MD?ICO remain holes in the English. The filed reading joins cipher runs to short clear lead-ins and leaves the signer's identity open. No manuscript image check."},
+    "label": "held-out letter, 1922: 11 number-letter groups",
+    "transcription": "transcription_DCXXI.7.647.1.txt",
+    "decryption": "decryption_DCXXI.7.647.1.txt",
+    "reading": "reading_DCXXI.7.647.1.md",
+    "translation": "reading_DCXXI.7.647.1.md",
+    "language": "es",
+    "state": "read in part",
+    "summary": "The arrest of 'our friend Corona', after a search of his house; he applied for amparo and no document was taken; a person leaves for Mexico City; our representative will meet you; the election of a vice-president; a nom de guerre, Mateo López. Only the groups and the clear words just before each are given.",
+    "note": "48 clean words of 50 (0.960); the post hoc alignment script gives 47 of 49 (it skips LOPEZ, split between two groups). Holes: RECOGLDO and MD?ICO, typing slips of the encipherer (35 for 32, 27 for 28, and sign 11).",
+    "read_share": 0.96,
+    "cipher_words": 50,
+    "holes": 2,
+    "cipher_markup": "CAPS"
+   },
+   {
+    "doc": "DCXXI.7.657.2",
+    "reading_review": {"grade": "B", "by": "OpenAI Codex (AI text review)", "date": "2026-11-29", "note": "The opening gives the arrest and search, and later groups support the Junta, the Sierra references, and a new cipher through the Havana contact. Keep Barillas and Jimenez as holes where the slips disagree. The red-letter names contain further repairs. Compared the filed Spanish and English with the mechanical output."},
+    "label": "Wellington, 7 Nov 1922: 48 number-letter groups and 19 red runs",
+    "transcription": "transcription_DCXXI.7.657.2.txt",
+    "decryption": "decryption_DCXXI.7.657.2.txt",
+    "reading": "reading_DCXXI.7.657.2.md",
+    "translation": "reading_DCXXI.7.657.2.md",
+    "language": "es",
+    "state": "read in part",
+    "summary": "An arrest and a search; secret police; the Junta of Mexico City; risings at Acatlán and in the Sierra; Isabel Guerrero at La Malinche, Federico Córdoba, the Peláez movement, Oaxaca, García Vigil and his Congress; a new cipher, and a channel through 'nuestro amigo de La Habana'; the red runs give the names of the slip (Gabriel Barrios, Avelino Gutiérrez, Pomposo Bonilla and others). Only the groups and the clear words just before each are given.",
+    "note": "125 clean words of 152 (0.822): number-letter 108 of 117, red runs 17 of 35. BARILLAS (L5.43) is plain in the cipher but the slip has 'Barrios', and JIMENEZ (L5.28) is against the slip's 'Román J. Mendo[z|za]': both counted as holes.",
+    "read_share": 0.822,
+    "cipher_words": 152,
+    "holes": 27,
+    "cipher_markup": "CAPS"
+   }
+  ],
+  "key_file": [
+   "key_v1.tsv"
+  ],
+  "gaps": [
+   {
+    "item": "Encipherer's typing slips in the number-letter groups: MJO (L3.10), TRATARAE, BOLSHEVIQUIS (L3.11), RECOGLDO (L4.03), MD?ICO (L4.04), CNTEO, DOMICJLIO (L5.06), POLICIACO (L5.10), DU (L5.15), YO (L5.17), DECIRAR (L5.62)",
+    "blocker": "no-key-material",
+    "detail": "The cipher itself has the wrong or a missing sign; the slips give the intended words, which are not supplied."
+   },
+   {
+    "item": "Unread signs: 11 (L4.04), 844 (L3.11, an overtyped hyphen?), 0 (L5.08, '0 3' split by a space)",
+    "blocker": "no-key-material",
+    "detail": "Sign 11 occurs once and is not in the key; the other two are as transcribed."
+   },
+   {
+    "item": "[?ONECIMO] (L5.54)",
+    "blocker": "illegible",
+    "detail": "The cipher gives ONECIMO; the slip's One[cá|sí]mo stays doubtful."
+   },
+   {
+    "item": "Red runs with one or more letters off: JUIS, TOLAS HUELTA, ROLUALDO TLORES, ROLAN, QUIRSZ, QEDRO, POLPOSO, KUCAS, BARRJOS, DHILAPA, LTIS, SEAVELK",
+    "blocker": "no-key-material",
+    "detail": "Typing slips as transcribed; several are a cipher N where the shift gives a letter one off (Ñ meant?, post hoc, not tested); BARRJOS (L5.42) is one letter off the slip's 'Gral. J. Barrios'."
+   },
+   {
+    "item": "Red-run names not matched by any slip word: [?CASTIKLO] (L5.34), [?MOLKANO] (L5.48)",
+    "blocker": "too-short",
+    "detail": "One occurrence each; the slip names (Pedro Castilla, José Mollán) differ by more than one letter."
+   },
+   {
+    "item": "Names that decode cleanly but that no slip gives: [?JIMENEZ] (L5.28, against 'Román J. Mendo[z|za]'), [?BARILLAS] (L5.43, against 'Barrios')",
+    "blocker": "too-short",
+    "detail": "One occurrence each; the cipher and the slip disagree, and nothing else names them."
+   },
+   {
+    "item": "L5.21 (THILKERMOROSAS)",
+    "blocker": "too-short",
+    "detail": "One red run, 14 letters, no words and no slip line."
+   }
+  ],
+  "notes": "Companion to targets/wellington1922 and to the letters1922 folder of pull request #1033 (key 313, which misses on these three letters). The number-letter key is a different system from key 313, and the red runs use another shift key of the same family, so these letters are a target of their own. No file of wellington1922 is changed. No image is committed."
+ }
+}

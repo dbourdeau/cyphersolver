@@ -1,0 +1,20 @@
+{
+ "target": "nevers1593 (Nevers cipher no. 46; Pisany correspondence 1593)",
+ "test": "single held-out measurement of key no. 46 (unchanged) on a letter never used: Pisany to Nevers, Verona, 13 Jan 1593, second expedition",
+ "prereg": ["PREREG.md", "ADDENDUM-1.md"],
+ "key": "gel/key46.txt",
+ "key_source": "dbourdeau/cyphersolver targets/nevers1593/key46.txt at e6e5a5d8c4 (BnF fr. 3995 f. 87; key identified for the Pisany letters by Satoshi Tomokiyo, Cryptiana)",
+ "holdout": "gel/CT-f13.txt",
+ "holdout_source": "BnF fr. 3983 no. 4, f. 13r, Gallica ark:/12148/btv1b9059406b view 27 (IIIF max, sha256 in gel/PROVENANCE.tsv); Source gallica.bnf.fr / BnF; cipher lines from the top of the page to 'Toutesfois je ne viendray' (excluded), 14 lines, 282 groups",
+ "reserved": "rest of f. 13r, f. 13v, first expedition f. 11r-v",
+ "reference": "gel/REF-f13.txt = the office's interlinear decipherment of the same lines (contemporary; content EXISTING)",
+ "transcription": "one pass, figure by figure, frozen before the reference was transcribed and before any decoding; transcriber had the interlinear gloss on the leaf (declared deviation: no two blind passes)",
+ "metric": "character agreement S = difflib ratio 2M/(|dec|+|ref|), normalised a-z, j->i, v->u, y->i; unmarked single digit = null",
+ "command": "python3 -I tools/measure_pisany.py gel/key46.txt gel/CT-f13.txt gel/REF-f13.txt 1593",
+ "controls": "200 keys, values permuted within each series (A, B, D, P), seed 1593",
+ "threshold": "S >= 0.85 and S >= best control + 0.30 and >= 250 groups",
+ "word_agreement": "reported, not decisive",
+ "result_file": "mesure/MESURE-f13.json",
+ "after": "portion burnt after the single measurement; no retroactive change",
+ "timestamp": "manifest hash to be posted on dbourdeau/cyphersolver issue #1023 by the orchestrator before the measurement (PR #1014 convention)"
+}

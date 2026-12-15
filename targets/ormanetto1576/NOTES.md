@@ -20,6 +20,15 @@ readings of the note ("trattato", "Sig.r", "buoni uffici", "sabbato") were abbre
   nunciature staff wrote it; DECODE's "Clementino" is unidentified.
 - Contamination: the reading came from outside on 1 Oct 2026. The leaf's note is the contemporary decipherment, which we took on 21 Sept for a plain message.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py ormanetto1576` apply the cifra ordinaria (`../ormanetto1573/dec_aj.py` KEY and CODES,
+with dec118.py's rule: a two-figure token opening with 0 is the dotted zero, a code group in [ ] named by dec118.py's list)
+to A. Devadas's token list (`texts/R118_tokens_decode.md`) and compare it with `texts/R118_decryption.md`. The letter is one run;
+the six final nulls are left out on both sides. 46 of 46 words and 175 of 175 signs are the key's output (100%), so no bracket
+was needed. This is a weak check: the token list, the key and the plaintext all come from the same reader, and only lines 1-3
+and 5 of the token list were compared with the scan; it shows the three agree, not that the tokens match the page.
+
 ## Remaining gaps
 
 - the year of the letter and the writer "Clementino" - blocker: needs-physical-access; the register of Como's ciphers to Spain or the Spagna 10 index would date it

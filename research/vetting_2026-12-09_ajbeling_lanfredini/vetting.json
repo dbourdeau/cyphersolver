@@ -1,0 +1,56 @@
+{
+  "2379": {
+    "unvetted": "Date, recipient and hand are settled; the cipher is unread and the prior-art check cannot be finished yet. MAP CXXXVII doc. 504 (formerly 509), two leaves, is the original letter of Lorenzo de' Medici to Giovanni Lanfredini, Florentine orator in Rome, of 18 November 1488, written by his secretary Piero Dovizi (Del Piazzo 1956 no. 499); it is not an autograph minute. Blockers: (1) the INSR edition of Lorenzo's letters has no volume yet for August 1488 to February 1489, Del Piazzo's Protocolli (1955) p. 382 has not been opened, and the undated passages to Lanfredini about Perugia in Fabroni 1784, vol. II, pp. 319-320, n. 191, have not been compared with this letter; (2) the archive serves these leaves only 1,272 px wide, below the 1,500 px bar, and c. 509v was not examined; (3) Lanfredini's own register copies and any decipherment filed with them have not been searched. Next: test Gabbrielli keys 16 and 23 (Lanfredini, 1485-86) and the MAP LXXII 178-188 key sheets on the cipher runs.",
+    "date": "2026-12-09",
+    "by": "Andrew Beling (ajbeling), with AI agents",
+    "seen": {
+      "kind": "scan",
+      "where": "Archivio di Stato di Firenze, MAP viewer: c. 509r https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=133573 ; c. 509 bis r (close and signature) https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=133575 ; c. 509 bis v (address and endorsement) https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=133576 . The archive's largest image is 1,272 px wide. c. 509v (id 133574) was not examined in this round.",
+      "extent": "Two leaves (Del Piazzo: cc. 2), numbered 509 and 509 bis on the images; the address side bears the stamp CXXXVII 504. c. 509r is a full page of clear Italian with cipher runs on about nine lines of its lower half. c. 509 bis r has six lines of clear text, the close 'Tenuta insino a questo dì 18' and the name 'Lorenzo de' Medici'. c. 509 bis v has the address 'Magnifico viro maiori meo Iohanni Lanfredino oratori Flor.', with 'Rome' below, and an endorsement with 1488 and the day numbers 20 and 18.",
+      "cipher": "Runs of signs (÷, π, digits and Latin-letter forms) written inline between clear words on c. 509r, in the same ink as the text. No interlinear decipherment is visible on c. 509r at 1,272 px, which is below the 1,500 px bar."
+    },
+    "prior_art": {
+      "decode": "DECODE keyword search for 'Lanfredini' on 6 December 2026 returned 0 records; searches on the shelfmark digits returned only unrelated records. DECODE's keyword search is shallow, so this is weak evidence.",
+      "tomokiyo": "Cryptiana index page fetched 9 December 2026 and searched for Lanfredini, Medici, Florence and Lorenzo: its Florentine items are later (Guicciardini, c. 1590-93) and none concerns this letter.",
+      "lasry": "Tomokiyo's list of George Lasry's decipherments (https://cryptiana.web.fc2.com/code/GL.htm), fetched 9 December 2026: the only Florentine item of Lorenzo's time is Donato Acciaiuoli to Lorenzo, Rome, 13 June 1478 (R4800). Nothing for Lanfredini or 1488.",
+      "edition": "The INSR list of the Lettere di Lorenzo de' Medici goes from vol. XII (to July 1488) to vol. XV (from March 1489), so no edition volume covers 18 November 1488 yet (https://www.insr.it/lettere-di-lorenzo-de-medici/). Del Piazzo 1956 no. 499 is a calendar entry with no text; it cites Del Piazzo's Protocolli (1955) p. 382, not opened. Fabroni, Laurentii Medicis Magnifici vita, vol. II (Pisa 1784), pp. 319-320, n. 191, prints undated passages of Lorenzo to Lanfredini about Perugia and the Baglioni (https://archive.org/details/bub_gb_7_fF2mUKL4MC); not yet compared with this letter.",
+      "literature": "Marco Vito's Vienna workshop paper of 24 February 2023 concerns encrypted letters of 1486-1491 sent to Lorenzo, and his HistoCrypt 2025 paper a Florentine polyalphabetic cipher; neither gives a reading of this outgoing letter. No other study of it was found."
+    },
+    "key_check": "No key tested. Candidates: Gabbrielli, Chiavi delle cifre, vol. 1, keys 16 (1485) and 23 (1486), both headed 'Lanfredinus Johannes orator' (targets/florence1429/gabbrielli_vol1_headings.tsv, headings read by Brice Dudout, issue #610); the MAP LXXII 178-188 and CXIX 115-127 key sheets named in the lead, none labelled Lanfredini.",
+    "duplicates": "known.py on 'CXXXVII 504' (6 December 2026) found only the paging sweep's own record. catalogue.json has no Lanfredini entry; in research/leads.json the only other Lanfredini lead is 2333 (Lyon, 1537), a different letter. Morandini IV p. 270 lists a sibling, CXXXVII 503 (Lorenzo to Lanfredini, 16 November 1488), not compared.",
+    "searches": [
+      {
+        "query": "Del Piazzo 1956, Le lettere di Lorenzo il Magnifico, entry for M. a. P. CXXXVII 504",
+        "result": "No. 499: Lanfredini, 1488 Nov. 18, original, two leaves, CXXXVII 504 ex 509, Protocolli p. 382, hand of Dovizi (ser Piero Dovizi, per the calendar's note 3). Calendar only, no text."
+      },
+      {
+        "query": "Morandini, Mediceo avanti il Principato inventory, vol. IV, filza CXXXVII, Lanfredini",
+        "result": "p. 270: Laurentius de Medicis to Giovanni Lanfredini, Florentie, 1488 Nov. 16, n. 503; Nov. 18, n. 504. No mention of cipher or decipherment."
+      },
+      {
+        "query": "INSR Lettere di Lorenzo de' Medici volume list, 1488-1489",
+        "result": "Vol. XII ends in July 1488 and vol. XV starts in March 1489; no volume for 18 November 1488 has appeared."
+      },
+      {
+        "query": "Fabroni, Laurentii Medicis Magnifici vita, vol. II (1784), full text: Lanfredini, Perugia, 1488",
+        "result": "Note 191, pp. 319-320, prints undated passages of Lorenzo to Lanfredini about the Baglioni and Perugia; not yet compared with c. 509r-v."
+      },
+      {
+        "query": "Cryptiana GL.htm and index: Lanfredini, Medici, Florence, Lorenzo",
+        "result": "Only Acciaiuoli to Lorenzo, Rome, 1478 (R4800), and later Florentine items; nothing for this letter."
+      },
+      {
+        "query": "dbourdeau/cyphersolver issues and pull requests: 2379, Lanfredini",
+        "result": "None on this lead. Issue #610 lists the two Gabbrielli key headings for Lanfredini."
+      }
+    ],
+    "lead_updates": {
+      "date": "18 November 1488 ('Tenuta insino a questo dì 18' on c. 509 bis r; Del Piazzo 1956 no. 499; Morandini IV p. 270)",
+      "title": "Lorenzo de' Medici to Giovanni Lanfredini, orator in Rome, Florence, 18 November 1488: original in Piero Dovizi's hand with sign-cipher runs between clear words, bare",
+      "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza CXXXVII, doc. 504 (formerly 509); two leaves, numbered 509 and 509 bis",
+      "folio_note": "c. 509r: a full page of clear text with cipher runs on about nine lines of its lower half; c. 509v: further runs (sweep count about 6; not re-examined); c. 509 bis r: close 'Tenuta insino a questo dì 18' and the name Lorenzo de' Medici; c. 509 bis v: address to Lanfredini at Rome and endorsement 1488.",
+      "status": "Bare at the archive's 1,272 px (no gloss seen on c. 509r); not transcribed. The cipher runs are written inline in a letter that Del Piazzo assigns to Piero Dovizi's hand.",
+      "verify": "Test Gabbrielli vol. 1 keys 16 and 23 (Lanfredini, 1485-86) and the MAP LXXII 178-188 key sheets on the runs; look for Lanfredini's register copies or decipherments of Lorenzo's letters of 1487-89; compare Fabroni vol. II n. 191 and Del Piazzo's Protocolli p. 382 with the letter; the Lettere di Lorenzo volume for these months has not appeared."
+    }
+  }
+}

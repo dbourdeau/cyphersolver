@@ -5,7 +5,7 @@ as ‹…›; words restored from a faulty copy are in [brackets]. Sense of the 
 
 **T35 - Múzquiz, 25 June 1906, L. A. Guajardo (Jefe Político) to Governor Miguel Cárdenas, Saltillo.** Bentley and ‹…› are
 all accused criminally by an Indian of having forced him, at night and beating him, three of them, to sign an unknown
-document. The accusation is supported by the American commissioner. Bought suit: Bentley ‹…› ‹…›. Ludlow [is] for removing
+document. The accusation is supported by the American commissioner. Bought suit: Bentley ("work") Román Galán and Ludlow, for removing
 the whole Indian camp, to withdraw it from all investigation. If the American commissioners ask for the Indians to stay in
 order to complete the investigation, I ask you to advise me whether I shall assist them.
 

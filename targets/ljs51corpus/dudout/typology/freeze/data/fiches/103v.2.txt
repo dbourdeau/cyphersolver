@@ -1,0 +1,22 @@
+# UNITÉ 103v.2
+
+## Record chains_all.json : 103v.2
+- style: "cup-and-hook glyphs: V with a dot (= kaf), hourglass ⧗ (= lam), cup on a stand (= mim), loop with a tail (= alif), big U-loop (= ha'), small w (= nun), 4-stem (= ta'), crossed 3 (= qaf), T (= ra'), triangle with a loop (= fa'), hook-stem (= dal), long tail (= waw), ʒ (= ha'), H-bar (= ha' of هنا); divider = three dots"
+- red_gloss: false
+- technique_note: "103v l.1 (introduction): وكتب لي ايضا ('and he wrote to me also', the companion from the provinces of 103r). l.7, after the last two signs: فحللتها وهي ('I solved it, and it is'), with a gap between the words. No technique stated."
+- notes: "Water stain at the top of the page above l.1; the rubbed patch on l.6 is the only damage over signs."
+- fit_check: "fits exactly: 57 signs = 57 letters; 17 groups = 17 words, group by group 2,4,2,6 / 2,4,2,4 / 2,3,2 / 3,5,4 / 3,3,6. The cipher has the same form برار as the page (T = ر in its 2nd and 4th place, as in القرار), not بوار. Read through: V-dot = ك (كل x2, كمال, فكن), hourglass = ل (كل x2, كمال, له x2, القرار), cup = م (كمال, تمام x2, ما, دام, سمحا, فما), crossed 3 = ق (انتقاص, قنوعا, القرار)."
+- answered: "yes"
+- plaintext.text: "كل كمال له انتقاص كل تمام له برار / ما دام شي فكن قنوعا سمحا فما هنا القرار"
+
+## Ligne keys_eye/REPORT.md
+| 103v.2 | 57 | 57 | 57 | 19 | 7 | 96.0% / 96.0% (50 occ.) | n/a | partly consistent: the damaged three-sign group provisionally aligned to هنا repeats the same apparent form. Other repeated forms have consistent values. |
+
+## keys_eye/103v.2.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 57
+- letters: 57
+- measures: {"signs_total": 57, "letters_total": 57, "aligned_pairs": 57, "shapes": 19, "singleton_shapes": 7, "repeated_occurrences": 50, "consistency_letter": 0.96, "consistency_skeleton": 0.96, "letters_with_two_or_more_shapes": {"ا": ["S4", "S19"], "ه": ["S5", "S19"], "ن": ["S6", "S19"]}}
+- verdict: "partly consistent: the damaged three-sign group provisionally aligned to هنا repeats the same apparent form. Other repeated forms have consistent values."
+- notes: "The first sign of row 4 has the same eye, projecting bar and two-toothed foot as the س of سمحا. The clear copy at row 8 likewise shows the teeth of س in سرار. The group transcribed هنا in the record lies over an abrasion: three capital-I-like figures are visible, with partial curves and dots below that may be remnants of an earlier writing. Their identities and letter assignments in the damaged area are tentative. No red gloss."
+- fit_against_record_wording: {"note": "The signs and the clear copy support سرار where the corpus transcribed برار. The damaged group aligned with هنا remains tentative."}

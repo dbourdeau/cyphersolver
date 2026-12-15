@@ -1,5 +1,5 @@
 # /212: cipher words of reading_212_entick.txt (entick.py). Clear words are not counted. One row per coded word group (three-number and bare ,2 groups included) and per spelled word (a run of letter groups between clear words; name parts joined by x, + or ~ count as one).
-# read share: 193 of 210 = 0.919; strict (every letter of a name explained by its dictionary line): 143 of 210 = 0.681.
+# read share: 194 of 210 = 0.924; strict (every letter of a name explained by its dictionary line): 144 of 210 = 0.686.
 n	folio	ms_line	kind	groups	reading	read	read_strict	note
 1	1r	1	spelled	1,1	A	yes	yes	1 letter group
 2	1r	1	word	221,25	[?levigate]	no	no	doubtful: Levigate for letter? (Letter is 221,5)
@@ -8,7 +8,7 @@ n	folio	ms_line	kind	groups	reading	read	read_strict	note
 5	1r	2	word	255,4	november	yes	yes	read
 6	1r	2	spelled	213,8 1,1 305,25 1,1 266,63	KARAP	yes	yes	5 letter groups
 7	1r	2	word	309,26	received	yes	yes	read
-8	1r	3	word	180,31	[?heresy]	no	no	doubtful: Heresy for January? (doubtful re-reading: R1 read 188, R2 and R3 180)
+8	1r	3	word	188,31	[188,31]	no	no	unread
 9	1r	7	spelled	1,1 28,1 93,66 398,16 215,23 215,23 1,1 174,7 1,1 161,70 1,1	ABDuLLAH x AGA	yes	no	11 letter groups, 1 not on a line starting with its letter
 10	1r	9	spelled	228,45 123,1 305,25 93,66 187,63 249,48	MERDiN	yes	no	6 letter groups, 1 not on a line starting with its letter
 11	1r	11	spelled	228,45 123,1	ME	yes	yes	2 letter groups
@@ -202,7 +202,7 @@ n	folio	ms_line	kind	groups	reading	read	read_strict	note
 199	3v	20	word	70,24	commerce	yes	yes	read
 200	3v	20	word	359,23	spy	yes	yes	read
 201	3v	22	word	237,18	[?mercifully]	no	no	doubtful: Mercifully for messenger?
-202	3v	23	word	166,71	[?glaver]	no	no	doubtful: Glaver for difficulty? (doubtful re-reading of 106,71)
+202	3v	23	word	106,71	difficultly	yes	yes	read
 203	3v	24	spelled	187,63 249,48	iN	yes	no	2 letter groups, 1 not on a line starting with its letter
 204	3v	24	word	53,36	carry	yes	yes	read
 205	3v	24	word	275,14	people	yes	yes	read

@@ -1,0 +1,79 @@
+[
+  {
+    "year": 1650,
+    "date": "14 December [1650]",
+    "title": "Unidentified correspondent to William, Duke of Hamilton, 14 December [1650]",
+    "correspondents": "Unidentified sender to [William, second Duke of Hamilton]",
+    "place": "Scotland, precise origin unrecorded",
+    "language": "English or Scots",
+    "region": "England",
+    "period": "1611-1650",
+    "shelfmark": "NRS GD406/1/2166",
+    "folio_note": "One letter, Lennoxlove calendar no. 2166, printed p. 390 (PDF p. 408). The year and recipient are supplied by the calendaring editor.",
+    "cls": "C",
+    "status": "Open on archive evidence. The item-specific calendar calls the cipher unread. No exact published reading was found. The manuscript and unidentified sender’s key remain to be checked.",
+    "why": "The dispatch tells the Duke of Hamilton that Parliament has lifted his banishment during the Scottish royalist crisis after Dunbar.",
+    "importance": 3,
+    "solvability": 2,
+    "difficulty": 4,
+    "score_note": "Scored from the archival calendar. The historical event provides context, but the cipher's length, system and exact placement remain unverified.",
+    "verify": "Request all leaves, endorsements and loose papers for GD406/1/2166. Establish the author if possible, confirm the extent and absence of an attached reading, and compare the five GD406/1/2197 key sheets and known 1650 cipher groups.",
+    "links": [
+      {
+        "label": "Hamilton calendar, p. 390, item 2166",
+        "href": "https://era.ed.ac.uk/server/api/core/bitstreams/1f2c3d58-8030-425f-8a63-167d3167eb78/content#page=408"
+      },
+      {
+        "label": "Gardiner, Hamilton Papers, pp. 253–256",
+        "href": "https://upload.wikimedia.org/wikipedia/commons/f/fe/The_Hamilton_papers-_being_selections_from_original_letter_in_the_possession_of_His_Grace_the_Duke_of_Hamilton_and_Brandon%2C_relating_to_the_years_1638-1650_%28IA_hamiltonpapersbe00hamirich%29.pdf#page=265"
+      },
+      {
+        "label": "Burnet, Hamilton Memoirs, pp. 538–541",
+        "href": "https://upload.wikimedia.org/wikipedia/commons/0/0d/The_memoirs_of_the_lives_and_actions_of_James_and_William%2C_Dukes_of_Hamilton_and_Castle-Herald_%28IA_10278792bsb%29.pdf#page=574"
+      },
+      {
+        "label": "Hamilton to Lothian, 26 December, and dated Balfour footnote",
+        "href": "https://deriv.nls.uk/dcn23/7870/78706651.23.pdf#page=87"
+      },
+      {
+        "label": "Project notes on the royal cipher messages of August and September 1650",
+        "href": "https://raw.githubusercontent.com/dbourdeau/cyphersolver/main/targets/hamilton/NOTES.md"
+      }
+    ],
+    "seen": "catalogue",
+    "source": "University of Edinburgh, A Calendar of the Correspondence in the Hamilton Archives at Lennoxlove, p. 390 (PDF p. 408), item 2166.",
+    "repository": "nrs",
+    "access": "archive",
+    "needs_archive_scan": "yes",
+    "vetting": {
+      "date": "2026-12-07",
+      "by": "dbourdeau with Codex",
+      "verdict": "open",
+      "seen": {
+        "kind": "not online",
+        "where": "https://era.ed.ac.uk/server/api/core/bitstreams/1f2c3d58-8030-425f-8a63-167d3167eb78/content#page=408, printed p. 390; identified as item 2166 in the visually checked calendar.",
+        "extent": "One item, partly ciphered. Cipher group count and folio extent are unavailable until the original is seen.",
+        "cipher": "Exact editor’s note: “Partly in cipher, not deciphered”. The editor attributes the reported removal of the banishment act to this letter, with no cipher text printed or separate decipherment named."
+      },
+      "prior_art": {
+        "decode": "Searches for the exact shelfmark, recipient and date found no indexed DECODE record for this dispatch.",
+        "tomokiyo": "Cryptiana and the repository's derivative project cover the four 1650 letters from Charles II, held as GD406/1/10573–10576, with dates in August and September. They do not identify or read this December witness.",
+        "lasry": "Searches for this archival reference and the December banishment dispatch in connection with Lasry, Cryptologia and published cipher results found no reading.",
+        "edition": "Gardiner, Hamilton Papers (1880), pp. 253–256 and the ensuing Appendix, directly checked. The 1650 section ends with September and the four cited royal letters. Burnet, Memoirs (1852), pp. 538–541, directly checked. His account discusses Arran and the Duke's return to the King in January 1651 without printing this dispatch. Kerr–Lothian Correspondence p. 323 n. 1 cites Balfour's Annals IV p. 205 for Parliament's public action on 14 December. The letter printed there is Hamilton to Lothian, 26 December, with the opposite direction and a different date. No further exact edition was found in targeted searches.",
+        "literature": "The William Hamilton DNB entry points to Burnet and the royal exile letters in Gardiner. Its narrative does not identify this exact letter. The matching legislative date in Balfour confirms the event but supplies no cipher reading."
+      },
+      "key_check": "No key applied because the original ciphertext has not been seen. The five GD406/1/2197 keys, catalogued circa 1645, are in the same family archive and may include a relevant system. The Charles II groups reconstructed from the separate 1650 correspondence are only potential comparisons because the December sender is unidentified.",
+      "duplicates": "Checked catalogue, leads, SOLVED_CATALOGUE, public results and exact target notes. The four original royal cipher letters in the Hamilton target are GD406/1/10573–10576 and dated 6, 14, 31 August and 27 September 1650. The public target’s additional archival list does not include /2166. Its cover letter and later parliamentary documents are distinct from this dispatch.",
+      "searches": [
+        {
+          "query": "\"GD406/1/2166\" Hamilton December 1650 banishment Scotland",
+          "result": "No exact printed or online cipher witness surfaced."
+        },
+        {
+          "query": "\"taken off the act of your banishment\" Hamilton 1650 letter",
+          "result": "The legislative event is cited in Kerr–Lothian from Balfour. The separately printed Hamilton–Lothian letter dates 26 December."
+        }
+      ]
+    }
+  }
+]

@@ -36,3 +36,5 @@ Nederlanden · (enemies of the Turkish lands:) 87 van Spaignien int generael · 
 96 Smirna · 97 Negroponte · 98 Modon · 99 Coron · 100 Navarino · 101 Algiers · 102 Tunis. (Christian:)
 103 Candia · 104 Zante · 105 Corfu · 106 Sardinia · 107 Corsica · 108 Messina · 109 Napolis · 110 Livorno ·
 111 Genua · 112 Marsilia · 113 Ragusa · 114 Spalatro · 115 Venetia · 116 de Golff.
+
+**Witness for (43).** In Haga’s dispatch of 27 November 1627, the contemporary decipherment twice writes *den Duijtschen keijser* for (43), in the passages on peace with the emperor and fear of offending him. This establishes the code’s use for the emperor in that dispatch. The adjoining numbers on the photographed key remain inferred. See the [collation and archive scans](../haga1623_1628/NOTES.md#collation-of-the-block-of-27-november-1627).

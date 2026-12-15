@@ -83,7 +83,7 @@ originals of his despatches are to be looked for in Diplomatica Muscovitica, not
 
 ## What remains
 
-- HSH del 30 p. 91 and AOSB I:12 for the letter of 30 July 1634: this settles the one row.
+- **6 December follow-up, lead 2529 closed as read.** The Bayerische Staatsbibliothek digitization of *Handlingar rörande Skandinaviens historia*, vol. 30 (1849), prints the 30 July letter on pp. 91–95. The note on p. 91 explains that italics mark the cipher and that the editor used the Tidö draft where the manuscript's decipherment is illegible. On p. 92 the first italic passage follows the crown's claim of right, matching the upper cipher on frame 129. The next italic passage follows the promise to send the reply. It concerns Pomerania and Brandenburg and spans the lower cipher on 129 and the top of 130. On p. 93 the next italic passage follows the reference to Swedish satisfaction and concerns Brandenburg's hesitation over the Pomeranian succession. The four manuscript runs thus have three printed passages. [Printed letter and editorial note](https://www.digitale-sammlungen.de/en/view/bsb10451813?page=109) · [Frame 129](https://sok.riksarkivet.se/bildvisning/R0001377_00129) · [Frame 130](https://sok.riksarkivet.se/bildvisning/R0001377_00130)
 - The unviewed and unsheeted volumes named above; the eight `1133.07` units with no images through `info.json`.
 - Ericsberg: 311 autograph volumes not sampled (low yield expected: collected single autographs).
 

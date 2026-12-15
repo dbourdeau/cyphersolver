@@ -38,8 +38,8 @@ R72 letter key (C = confirmed in the alignment with the decipherment, M = from t
     i 30 72 24(M)   l 22   m 34 96   n 36   o 38 82   p 40 00(M)   q 90   r 44   s 46   t 28 48
     u/v 50 92   z 11(M; at the head it is a stray "1")   32 (M, rare)
 
-Unread nomenclator groups in R72: 766^, 866^, 030^, 448^ (the clear text gives them as words in context:
-766^ ≈ "come vien detto a V.S.", 866^ ≈ "presuppone"; not pinned).
+Unread nomenclator groups in R72: 766^, 866^, 030^, 448^ (no value in Lasry's D3190; the clear text gives the first two as words in context:
+766^ = quando and 866^ = come, from the alignment with the clerk's decipherment: "onde <766^> bene [non] fusse vero il fatto <866^> vien detto a V.S." against "onde quando bene non fusse vero il fatto come vien detto a V.S."; the earlier gloss, 766^ ≈ "come vien detto a V.S.", 866^ ≈ "presuppone", was off by one place (corrected 9 Dec 2026 from issue #1650, Jason Alan Merchant)).
 
 Measured 14 Oct 2026 (`measure_r72.py`, after `decrypt_r72.py`): 495 of 509 parsed tokens have a value (97.2%):
 473 letter codes, 22 nomenclator groups; open: 2 nomenclator occurrences, code 32, and 11 single digits left over by
@@ -87,3 +87,13 @@ The same affair continues in R73 (8 August 1580), now its own entry.
 - `decrypt_r72.py` (parse + Lasry key; writes `r72_parsed.json`), `r72_tokens.py`, `r72_anneal2.py` (needs the
   it-renaissance corpus from the lang-assets worktree `../cypher-lang`), `measure_r72.py`. Images are not committed
   (ASV); the main checkout's `targets/dandini1580/decode/` holds them, R73's included.
+
+## Issue #1650 (Jason Alan Merchant, @jasonm-ai, 9 Dec 2026)
+
+The issue pointed out that the gloss of 766^ and 866^ above was off. Checked here: decoding the parse of `decrypt_r72.py`
+with the R72 letter key (`texts/key.md`) gives "...onde <766^> bend?iuse uero il fato <866^> uiinegicatl da che
+presqpone...", against the clerk's "onde quando bene non fusse vero il fatto come vien detto a V.S. da chi presuppone";
+so 766^ = *quando* and 866^ = *come* (the *non* is lost in the parse). The two values also read in R73
+(`targets/dandini1580r73`: "da s[é] <866^> fano talvolta li servitori amorevoli", "et <766^> <324^> si ..."). The
+R72 text is the clerk's decipherment and does not change; the two groups are now placed, not valued in a key file.
+

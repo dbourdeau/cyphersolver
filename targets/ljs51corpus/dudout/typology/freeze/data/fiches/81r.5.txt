@@ -1,0 +1,22 @@
+# UNITÉ 81r.5
+
+## Record chains_all.json : 81r.5
+- style: "the same family as 80r.9 and 80v.9 (cursive forms, loops, small dotted circles, Pi, triangles, m-shape) with other letter values ('I changed the letters'); dividers a stroke with three dots above"
+- red_gloss: false
+- technique_note: "81r l.4: فكتبت تمامه وغيرت الحروف ('so I wrote its completion and changed the letters'): the rest of the four verses, enciphered with a changed alphabet. After the block l.11: فحله سريعا [?] وارسله وهو."
+- notes: "A repair thread crosses the right end of l.12-13 of the plaintext. Catchword at the foot: زهر٩ [?]."
+- fit_check: "fits exactly in total: 74 signs vs 74 letters; 17 groups vs 18 words. The first verse is equal group by group (2,3,5,6,3,5,6,4,4); in the second, مزوجا وذلك اوثق (5,4,4) are equal, and the first 23 letters (فلقد باح سلوتي عنك توقيع غدا, 4,3,5,3,5,3) are grouped 6,5,3,6,3 in the cipher: the same letters with dividers placed differently (the break after توقيع agrees)."
+- answered: "yes"
+- plaintext.text: "ان تكن قاتلي بطومار هجر وبشعر العذار قلبي معلق / فلقد باح سلوتي عنك توقيع غدا مزوجا وذلك اوثق"
+- style de la chaîne citée 80r.9: "cursive Arabic-like forms with loops, bowls and small dotted circles (ε with a dot, m-shape, ك-like, a long ب bowl, 2/٢, Lambda, V, a triangle pair): signs drawn from several scripts, as the heading says (seven pens); dividers a stroke with three dots above"
+
+## Ligne keys_eye/REPORT.md
+| 81r.5 | 73 | 74 | 73 | 27 | 11 | 98.4% / 100.0% (62 occ.) | n/a | partly consistent: one short group and its repeated table-shape leave فلقد unresolved. Remaining word alignments use a consistent substitution. |
+
+## keys_eye/81r.5.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 73
+- letters: 74
+- measures: {"signs_total": 73, "letters_total": 74, "aligned_pairs": 73, "shapes": 27, "singleton_shapes": 11, "repeated_occurrences": 62, "consistency_letter": 0.9838709677419355, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ت": ["S3", "S6"], "ق": ["S5", "S19", "S20"], "ب": ["S9", "S21"]}}
+- verdict: "partly consistent: one short group and its repeated table-shape leave فلقد unresolved. Remaining word alignments use a consistent substitution."
+- notes: "A raised ق at row 5 before the divider completes قاتلي; it is placed at the start of this word in the sequence. The copy at row 13 is torn across فلقد باح. The undivided first six shapes of cipher row 8 read table, 2, table, triangle, pear, rising curve against seven letters; the first and third are indistinguishable in the zoom. The alignment assigns the third to ق and leaves د unwritten, an uncertain choice local to the group. No red gloss."

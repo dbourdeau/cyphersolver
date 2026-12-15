@@ -1,4 +1,5 @@
-"""Put the date of each finding into the result tables of README.md and SOLVED_CATALOGUE.md.
+"""Put the date of each finding into the results ledger (results.json, and the README tables written from it) and
+the tables of SOLVED_CATALOGUE.md.
 
 The dates are the ones the site publishes (docs/_dates.json, seeded from the git history by _seed_dates.py):
 the day the finding first landed in the repository. Rows that have no write-up page are dated from the first
@@ -31,7 +32,7 @@ def dir_date(name):
 def row_date(cells):
     """Date a README row from its links: the write-up page first, then the working directory."""
     text = ' | '.join(cells)
-    m = re.search(r'cyphersolver/([a-z0-9]+)\.html', text)
+    m = re.search(r'(?:cyphersolver\.com|dbourdeau\.github\.io/cyphersolver)/([a-z0-9]+)\.html', text)   # either address of the site
     if m and m.group(1) in PAGES: return PAGES[m.group(1)]['first']
     for d in re.findall(r'\]\((?:targets/)?([a-z0-9_]+)/', text):
         if d in PAGES: return PAGES[d]['first']
@@ -85,9 +86,20 @@ def stamp_table(lines, i, header, date_of):
     return rows, j
 
 
-# README: heading above the table -> the word that heads its date column
-import _methods as M
-README_TABLES = {M.SECTION[m]: 'Landed' for m in M.METHODS}   # one table per outcome method
+def stamp_results():
+    """Refresh the "landed" field of every record in results.json whose section has a Landed column, then rewrite the
+    README tables from it. Returns records stamped."""
+    import _results as R
+    data, total = R.load(), 0
+    for sec in data['sections']:
+        if 'Landed' not in sec['columns']: continue
+        for r in sec['rows']:
+            r['landed'] = short(row_date([r.get(f, '') for f in R.fields(sec['columns'])]))
+        print(f'  {sec["heading"][:52]:54} {len(sec["rows"])} rows')
+        total += len(sec['rows'])
+    R.save(data)
+    R.sync_readme(data)
+    return total
 
 # SOLVED_CATALOGUE has no links in its rows, so its targets are matched by name
 CATALOGUE_SLUGS = [
@@ -132,8 +144,8 @@ def stamp_file(path, tables, date_of):
 
 
 if __name__ == '__main__':
-    print('README.md')
-    n1 = stamp_file(ROOT / 'README.md', README_TABLES, row_date)
+    print('results.json (and the README tables)')
+    n1 = stamp_results()
     print('SOLVED_CATALOGUE.md')
     n2 = stamp_file(ROOT / 'SOLVED_CATALOGUE.md', {
         '## 1. Solved or read in full': 'Solved',
