@@ -181,7 +181,8 @@
    "kind": "verification",
    "what": "Project, dating check for the split of numeric1916 (Dan Bourdeau's condition): Dudout's public commits (bdudout/wenmi, UTC) put the 共密 key on 17 Oct 2026 21:35 UTC (partial edition, key C51); Cryptiana's mingmi section (undated; page 'first posted 18 September 2026, last modified 24 October 2026'; Wenmi cites it as 23 Oct 2026) credits the key formulas to Dudout and adds the reading as a renumbered 明密 book. Recovery predates the section; no priority for the project. Wayback holds only a 2 Oct 2026 capture. See NOTES.md, 'Dating and credit'.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-14", "kind": "control", "what": "Issue #2176 (Jason Yao, 14 Dec 2026): the omitted second sheet of N07 (23番紙, JACAR B03050089200 PDF p. 46 left) added to the first (p. 46 right): 84 digits, 21 groups with the prefix 0364 1378, one group across the sheets (his reading, scan not seen here). The 19 payload groups were tried under the Gongmi, Rongmi, Chenmi, Qianmi, N01 and Tangmi keys and plain CTC: no Chinese, as before. N07 stays undecoded; the addressee 関正雄 = Zhao Shen is a hypothesis from an address on the second sheet, not checked.", "result": "failed"}
  ],
  "outcome": {"validation": {"date": "2026-11-05", "verdict": "not applicable", "notes": "plaintext is Chinese telegraph code numbers, no Chinese letter model in lang; the contributor's verify.py random-key and digit-shuffle nulls were rerun here instead on 2026-10-20 (see solution steps)"}, 
   "class": "read in part",
@@ -223,7 +224,8 @@
     "date": "2026-10-23",
     "source": "https://cryptiana.web.fc2.com/code/chinesecrypto_e2.htm",
     "published": true
-   }
+   },
+   {"who": "yao", "role": "transcription", "note": "N07: the omitted second telegraph sheet (issue #2176); N07 stays undecoded", "date": "2026-12-14", "source": "https://github.com/dbourdeau/cyphersolver/issues/2176", "published": false}
   ],
   "texts": [
    {

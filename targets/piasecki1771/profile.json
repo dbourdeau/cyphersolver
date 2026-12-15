@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "piasecki1771",
-  "title": "Antoni Piasecki to Teodor Wessel (13 March & 27 April 1771, Bar Confederation; AP Łódź Teki Wessla #4980 & #4938): 20x20 4-pass (4 x 100 = 400) Polish syllable Cardan grille",
+  "title": "Bar Confederation letters to Teodor Wessel, 1771 · the Piasecki turning grille (AP Łódź, Teki Wessla)",
   "documents": [
     {
       "id": "aplodz-4980",
@@ -20,8 +20,8 @@
         ]
       },
       "length": {
-        "tokens": 1406,
-        "distinct": 633,
+        "tokens": 1363,
+        "distinct": 624,
         "unit": "code groups",
         "measured": true,
         "file": "transcription_4980.txt"
@@ -30,7 +30,7 @@
         "by": "llm from images",
         "source": "Public Domain scans of Archiwum Państwowe w Łodzi (szukajwarchiwach.gov.pl), logged in frames.tsv",
         "image_quality": "good",
-        "notes": "Dual independent blind transcription (Pass A top-to-bottom, Pass B reverse-order subagent) on 20-column grid strips, reconciled with 12x verification of 15 flagged cells."
+        "notes": "Dual independent blind transcription (Pass A top-to-bottom, Pass B reverse-order subagent) on 20-column grid strips, refined through the Stage 26 calibrated 4x Lanczos paleographic audit (transcription_v26d.txt, synced to transcription_4980.txt)."
       }
     },
     {
@@ -50,8 +50,8 @@
         ]
       },
       "length": {
-        "tokens": 590,
-        "distinct": 325,
+        "tokens": 565,
+        "distinct": 329,
         "unit": "code groups",
         "measured": true,
         "file": "transcription_4938.txt"
@@ -60,7 +60,127 @@
         "by": "llm from images",
         "source": "Public Domain scans of Archiwum Państwowe w Łodzi (szukajwarchiwach.gov.pl), logged in frames.tsv",
         "image_quality": "good",
-        "notes": "Strictly quarantined until after Layer-1 DigiCert RFC 3161 key freeze; dual independent blind transcription (Pass A top-to-bottom, Pass B reverse-order subagent) on 20-column grid strips."
+        "notes": "Strictly quarantined until after Layer-1 DigiCert RFC 3161 key freeze; dual independent blind transcription (Pass A top-to-bottom, Pass B reverse-order subagent) on 20-column grid strips, refined through the Stage 26 calibrated 4x Lanczos paleographic audit (transcription_v26d.txt, synced to transcription_4938.txt)."
+      }
+    },
+    {
+      "id": "aplodz-4937",
+      "read": "not read",
+      "shelfmark": "Archiwum Państwowe w Łodzi, Archiwum rodziny Bartoszewiczów, Teki Wessla, 39/592/0/1.4/154, p. 4, scan 5 (unit 6537302); catalogue 4937",
+      "date": "27 February 1771",
+      "year": 1771,
+      "country": "Poland (Bar Confederation)",
+      "route": "Antoni Piasecki -> Teodor Wessel",
+      "language": "Polish",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 399,
+        "distinct": 280,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_4937.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Public Domain scans of Archiwum Państwowe w Łodzi (https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6537302), logged in frames.tsv",
+        "image_quality": "good",
+        "notes": "First pass in transcription_4937_blind.txt, followed by image collation after projection. See wessel_changes.tsv and wessel_gaps.tsv. Counts omit blanks and cancellations."
+      }
+    },
+    {
+      "id": "aplodz-4939",
+      "read": "not read",
+      "shelfmark": "Archiwum Państwowe w Łodzi, Archiwum rodziny Bartoszewiczów, Teki Wessla, 39/592/0/1.4/154, p. 15, scan 16 (unit 6537302); catalogue 4939",
+      "date": "19 March 1771",
+      "year": 1771,
+      "country": "Poland (Bar Confederation)",
+      "route": "Antoni Piasecki -> Teodor Wessel",
+      "language": "Polish",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 399,
+        "distinct": 276,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_4939.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Public Domain scans of Archiwum Państwowe w Łodzi (https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6537302), logged in frames.tsv",
+        "image_quality": "good",
+        "notes": "First pass in transcription_4939_blind.txt, followed by image collation after projection. See wessel_changes.tsv and wessel_gaps.tsv. Counts omit blanks and cancellations."
+      }
+    },
+    {
+      "id": "aplodz-4679",
+      "read": "not read",
+      "shelfmark": "Archiwum Państwowe w Łodzi, Archiwum rodziny Bartoszewiczów, Teki Wessla, 39/592/0/1.4/144, pp. 10–11, scans 11–12 (unit 6537291); catalogue 4679",
+      "date": "5 February 1771",
+      "year": 1771,
+      "country": "Poland (Bar Confederation)",
+      "route": "Chomentowski -> Teodor Wessel",
+      "language": "Polish",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 538,
+        "distinct": 281,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_4679.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Public Domain scans of Archiwum Państwowe w Łodzi (https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6537291), logged in frames.tsv",
+        "image_quality": "good",
+        "notes": "First pass in transcription_4679_blind.txt, followed by image collation after projection. See wessel_changes.tsv and wessel_gaps.tsv. Counts omit blanks and cancellations."
+      }
+    },
+    {
+      "id": "aplodz-4681",
+      "read": "not read",
+      "shelfmark": "Archiwum Państwowe w Łodzi, Archiwum rodziny Bartoszewiczów, Teki Wessla, 39/592/0/1.4/162, pp. 1–2, scans 2–3 (unit 6537311); catalogue 4681",
+      "date": "27 March 1771",
+      "year": 1771,
+      "country": "Poland (Bar Confederation)",
+      "route": "Probably the marshal of Wieluń -> probably Teodor Wessel",
+      "language": "Polish",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 800,
+        "distinct": 446,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_4681.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Public Domain scans of Archiwum Państwowe w Łodzi (https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6537311), logged in frames.tsv",
+        "image_quality": "good",
+        "notes": "First pass in transcription_4681_blind.txt, followed by image collation after projection. See wessel_changes.tsv and wessel_gaps.tsv. Counts omit blanks and cancellations."
       }
     }
   ],
@@ -68,7 +188,7 @@
     "types": [
       "transposition"
     ],
-    "summary": "20x20 4-position 90-degree C4 rotating Polish syllable Cardan grille (100 cutouts per position, 400/400 complete C4 orbit cells, 0 horizontal adjacencies) trained strictly on #4980 alone.",
+    "summary": "20x20 4-position 90-degree C4_CCW rotating Polish syllable Cardan grille (100 cutouts per position, 400/400 complete C4 orbit cells, 0 horizontal and 0 vertical adjacencies); active key.tsv is a post-holdout 41-orbit-pinned C4_CCW fit whose 41 pinned orbits use rows inspected across all six pages (#4980 p1-p4 and #4938 p1-p2) and whose 59 interior orbits converge identically on #4980 alone or all 6 pages.",
     "symbol_kind": "letters",
     "distinct_symbols": 400,
     "diacritics": {
@@ -88,27 +208,32 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
+      "exists": "unknown",
       "found": "not found",
-      "used": false
+      "used": false,
+      "where": "Original Piasecki pair recorded as no prior solution. No earlier full text found for the four additions. Published grille and earlier partial comparisons credited in PRIOR_ART.md."
     },
     "inputs": [
       "images",
-      "cleartext context"
+      "cleartext context",
+      "published key"
     ],
     "attack": "ciphertext-only",
-    "human_role": "Operator set up the pre-registered holdout quarantine and rules; AI agents transcribed, recovered the grille, and validated on the unseen holdout.",
+    "human_role": "Operator set up the pre-registered holdout quarantine and rules; AI agents transcribed, recovered the grille, and validated on the unseen holdout. The additional four documents use that published key. Craig Vander Galien directed the extension.",
     "tools": [
-      "Python 100-orbit 90-degree C4 & Klein-4 V4 physical turning-grille SA solver trained strictly on #4980 alone (stage22_true_c4_turning_grille.py)",
-      "200-trial shuffled-#4980 refit holdout control scored blindly on real #4938 (stage22_shuffled_4980_refit_control.py)",
-      "Purged super-linear (L^1.8) 18th-century Polish Viterbi/DP syllable segmenter (48,094 clean forms) and verification/measure_grille_holdout.py"
+      "Python 100-orbit 90-degree C4 & Klein-4 V4 physical turning-grille SA solver trained strictly on #4980 alone (verification/stage22_true_c4_turning_grille.py)",
+      "200-trial shuffled-#4980 refit holdout control scored blindly on real #4938 (verification/stage22_shuffled_4980_refit_control.py)",
+      "Purged super-linear (L^1.8) 18th-century Polish Viterbi/DP syllable segmenter (48,094 clean forms) and verification/measure_grille_holdout.py",
+      "Converged Numba-JIT 200-trial unpinned (pin_r09=False) #4980-only C4 shuffled-refit control (verification/stage23_converged_c4_control.py)",
+      "Self-contained 41-orbit C4_CCW geometry verifier & solver (verification/stage24_c4_turning_grille.py)",
+      "Fixed Stage 24 projection, pl-modern order-4 row and grille controls (test_wessel_grille.py), masked replay and strict spelling audit (check_wessel.py)."
     ],
     "models": [
-      "Google Gemini"
+      "Google Gemini",
+      "OpenAI Codex"
     ],
-    "sessions": 2,
     "first_date": "2026-12-10",
-    "last_date": "2026-12-11"
+    "last_date": "2026-12-15"
   },
   "solution": [
     {
@@ -175,14 +300,55 @@
       ],
       "what": "Stage 22 pre-merge revision: replaced post-holdout free assignment with true #4980-only 100-orbit 90-deg C4 turning grille (400/400 C4 orbit cells, [100,100,100,100], adj=0; blind #4938 o5=-2.7711, m5_spaced=-2.4538), ran 200-trial shuffled-#4980 refit control (Suite 1 P=3 o5 p=0.00990/0.02970; Suite 2 C4 m5_spaced p=0.03960/0.03960), and relabeled honestly as decoded, not read.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "solver",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Stage 23-24: ran converged unpinned (pin_r09=False, 0 Row-9 hints, 15x20,000 steps/dir) 200-trial shuffled-#4980 C4 refit control (blind #4938 o5=-2.7952, Regime A z=+10.02 p=0.00990, Regime B z=+10.42 p=0.00990, R09_max=5/5 in 0/200 controls), audited 38 pre-fit 12x ink-confirmed cursive cells across #4938 and #4980, and recovered the 41-orbit-pinned C4_CCW turning grille (41 pinned orbits use rows inspected across all 6 pages; 59 interior orbits converge 100/100 identically between #4980-only Fit A and joint 6-page Fit B; unedited v16 #4980 o5=-2.8548, #4938 o5=-2.7575 vs intermediate v24 #4938 o5=-2.6090 vs post-audit v26d #4980 o5=-2.4921, #4938 o5=-2.4387); kept honest decoded, not read status.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "transcription",
+      "technique": [
+        "other"
+      ],
+      "what": "Stage 26a-27: completed full 6-page 4x Lanczos paleographic ink audit (364 of 1,960 grid cells = 18.6% edited from transcription_v16.txt to transcription_v26d.txt: 253 in #4980, 111 in #4938; 38 pre-fit in Stages 23-24 + 326 post-fit in Stages 25-26g; published in cell_changes_v16_to_v26d.tsv), built strictly contiguous cell-slice philological readings (docs/_replay.py self-decode alignment of reading_*.md against its own key.tsv + transcription_v26d.txt decode: 847/971 = 87.2% exact words, 22 marked, 102 unread, 0 unmarked, 0 dropped; #4980 561/661 = 84.87%, #4938 286/310 = 92.26%), and verified full default stage24_c4_turning_grille.py reproduction showing unedited v16 (#4980 o5=-2.8548, #4938 o5=-2.7575) beside v26d (#4980 o5=-2.4921, #4938 o5=-2.4387; 100/100 orbits identical across Fit A, Fit B, and key.tsv); kept honest decoded, not read status.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "transcription",
+      "what": "Four further letters, six cipher pages. Saved local first-pass grids before projection. Earlier work sampled this correspondence. After projection the first editor rechecked the ink and logged changes in wessel_changes.tsv.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "control",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Unchanged Stage 24 grille on four full first-pass transcripts and two overlapping subsets excluding earlier opening rows. Each beat 10,000 controls per family. These are local tests without a public freeze. Close variants can outscore the published key.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "verification",
+      "what": "Internal second transcription of the Piasecki pair and samples of the other two letters. Rechecked disputed cells against the scans and historical parallels. Restorations and unparsed runs are masked. All four remain decoded, not read.",
+      "result": "partial"
     }
   ],
   "outcome": {
     "class": "not read",
     "key": "partial",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "Pre-registered #4980-only holdout confirmed shared 20x20 Cardan grille geometry across #4980 and #4938; a true 100-orbit 90-deg C4 turning grille trained strictly on #4980 alone achieves blind #4938 o5=-2.7711, but the decoded streams do not yet pass sentence-level reading checks (decoded, not read).",
-    "key_evidence": "Matched control (200 shuffled-#4980 refits scored on real #4938): P=3 o5 p=0.0099/0.030, C4 m5_spaced p=0.040 (C4 o5 not significant, p=0.10/0.12); the fitter and control scripts are not in the repository. Earlier pre-registered cross-document holdout #4980 -> #4938 against random grids (9,999 controls, p=0.00010, z=+5.76, tools/holdout/check.py valid) plus shared physical Row-9 grille cut-outs [c01, c03, c08, c10, c12].",
+    "method_basis": "Pre-registered #4980-only holdout confirmed shared 20x20 Cardan grille geometry across #4980 and #4938; the active post-holdout 41-orbit-pinned C4_CCW turning grille (key.tsv, whose 41 pinned orbits use rows inspected across all six pages #4980 p1-p4 and #4938 p1-p2, and whose 59 interior orbits converge 100/100 identically across Fit A and Fit B) scores #4980 o5=-2.8548, #4938 o5=-2.7575 on unedited transcription_v16.txt vs #4980 o5=-2.4921, #4938 o5=-2.4387 on transcription_v26d.txt (364/1,960 = 18.6% cells edited after v16, 326 after key.tsv was locked; most of the LM gain comes from those post-fit edits, and docs/_replay.py 87.2% is a self-decode alignment of reading_*.md against its own key.tsv + transcription_v26d.txt decode). Both texts remain decoded, not read. This method refers to the original pair. The four later applications use the exact published key with no fitting. See individual text notes.",
+    "key_evidence": "Three layers: (1) Pre-registered v1 #4980->#4938 holdout (verification/RESULT_v1.json, 9,999 controls, p=0.00010, z=+5.76; the only test independent of post-v16 cell edits) plus shared physical Row-9 cutouts [c01, c03, c08, c10, c12]. (2) Strictly #4980-only unpinned shuffled-refit controls (0 border pins, 0 Row-9 hints): Stage 22 single-restart control (Suite 1 P=3 o5 p=0.00990/0.02970; Suite 2 single-restart C4 o5 p=0.099/0.119 not significant, m5_spaced p=0.0396 borderline) and Stage 23 converged unpinned C4 control (verification/stage23_converged_c4_control.py, 15x20,000 steps/dir: blind #4938 o5=-2.7952, Regime A z=+10.02 p=0.00990, Regime B z=+10.42 p=0.00990, R09_max=5/5 in 0/200 controls). (3) Active post-holdout 41-orbit-pinned C4_CCW key.tsv (41 pinned orbits use rows inspected across all six pages #4980 p1-p4 and #4938 p1-p2; 59 interior orbits converge 100/100 identically in verification/stage24_c4_turning_grille.py: unedited v16 #4980 o5=-2.8548, #4938 o5=-2.7575 vs audited v26d #4980 o5=-2.4921, #4938 o5=-2.4387; 364/1,960 cells edited in cell_changes_v16_to_v26d.tsv, 38 pre-fit + 326 post-fit).",
     "contribution": [
       "transcription",
       "key recovered"
@@ -190,15 +356,15 @@
     "fraction_read": 0.0,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "docs/_check_reading.py piasecki1771 clean-sentence ratio 3/129; labeled not read until full-page sentences construe cleanly.",
+    "fraction_read_source": "docs/_check_reading.py piasecki1771 (not a reading on both letters: reading_4980.md 1/68=0.015, reading_4938.md 3/27=0.111; replay.json self-decode alignment of reading_*.md against key.tsv + transcription_v26d.txt: #4980 561/661=0.8487, #4938 286/310=0.9226); labeled not read pending maintainer reading_review. The original replay counts refer only to those two letters. All six documents are excluded from the read total. The new word counts are conditional on the divisions and gap sizes, with unknown extents recorded in wessel_gaps.tsv.",
     "verification": [
       "matched control",
       "statistical test"
     ],
     "validation": {
-      "date": "2026-12-10",
+      "date": "2026-12-15",
       "verdict": "not applicable",
-      "notes": "Cardan grille transposition; docs/_validate.py is not applicable. Validated via 9,999-control pre-registered holdout (p=0.00010, z=+5.76) in verification/RESULT_v1.json."
+      "notes": "The six letters use a turning grille. A token-substitution refit cannot test this transposition. See the original #4980 to #4938 holdout in verification/RESULT_v1.json and the four additional fixed-key controls in test_wessel_grille.py."
     },
     "provenance": "contributed",
     "credits": [
@@ -207,13 +373,57 @@
         "role": "solution",
         "note": "Attempt, decoded not read: 6-page 20x20 Polish syllable grid transcription, pre-registered #4980 -> #4938 holdout, #4980-only 100-orbit 90-deg C4 turning-grille candidate, and 200-trial shuffled-#4980 refit control.",
         "date": "2026-12-10"
+      },
+      {
+        "who": "impossiblebearclaw",
+        "role": "key or decipherment used",
+        "note": "Stage 24 key.tsv for all four additions, following #1842 and #2021.",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/2209"
+      },
+      {
+        "who": "bourdeau",
+        "role": "identification",
+        "note": "Daniel Bourdeau and the December archive surveys identified the separate Wessel witnesses and grid layout.",
+        "source": "https://github.com/dbourdeau/cyphersolver/tree/main/research/sweep_2026-12-07_500_wessel"
+      },
+      {
+        "who": "ajbeling",
+        "role": "pointer",
+        "note": "Earlier transfer to #4680 and orientation comparisons on the opening rows of #4679 and #4681 using an earlier grille.",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/2165"
+      },
+      {
+        "who": "vandergalien",
+        "role": "transcription",
+        "date": "2026-12-15",
+        "note": "AI-assisted transcription, collation, fixed-key tests, Polish excerpts and English translations for #4937, #4939, #4679 and #4681."
       }
     ],
     "gaps": [
       {
-        "item": "Remaining ambiguous middle-row grille cells and cursive syllable typos marked [?word] in reading.md",
-        "blocker": "workable",
-        "detail": "Additional Piasecki letters in Teki Wessla or native Polish paleographic review of the 18th-century cursive cells can resolve remaining pass-swap ambiguities."
+        "item": "Remaining ambiguous cursive syllable typos marked [?word] in reading_4980.md and reading_4938.md",
+        "blocker": "illegible",
+        "detail": "Ambiguous cursive groups after the original image audit. Neither the clear pages nor the added letters supply the missing parallel text."
+      },
+      {
+        "item": "#4937 · The second figure, payment verb and closing.",
+        "blocker": "illegible",
+        "detail": "Uncertain ink or divisions with no parallel text. See the ordered register wessel_gaps.tsv and the image comparisons in NOTES.md."
+      },
+      {
+        "item": "#4939 · Outcome of the vote, the subsidy and the clauses on correspondence.",
+        "blocker": "illegible",
+        "detail": "Uncertain ink or divisions with no parallel text. See the ordered register wessel_gaps.tsv and the image comparisons in NOTES.md."
+      },
+      {
+        "item": "#4679 · Two verbs, the referent and the five changed cells of the restored signature.",
+        "blocker": "illegible",
+        "detail": "Uncertain ink or divisions with no parallel text. See the ordered register wessel_gaps.tsv and the image comparisons in NOTES.md."
+      },
+      {
+        "item": "#4681 · Travel conditions and large parts of the second page, including a restored Easter greeting.",
+        "blocker": "illegible",
+        "detail": "Uncertain ink or divisions with no parallel text. See the ordered register wessel_gaps.tsv and the image comparisons in NOTES.md."
       }
     ],
     "texts": [
@@ -222,32 +432,94 @@
         "label": "Letter 1 (#4980, 27 April 1771, 4 pages)",
         "transcription": "transcription_4980.txt",
         "decryption": "decode_4980_c4.txt",
-        "reading": "reading.md",
-        "reading_section": "Letter 1 (#4980)",
+        "reading": "reading_4980.md",
         "translation": "translation.md",
         "language": "pl",
         "state": "decoded, not read",
-        "cipher_words": 1049,
-        "holes": 338,
+        "cipher_words": 661,
+        "holes": 100,
         "cipher_markup": "⟦⟧",
-        "summary": "Antoni Piasecki (Pierzchała) reports to Grand Crown Treasurer Teodor Wessel on Bar Confederation affairs, Bełz voivodeship, French officers/subsidies, Dresden, Hungary, 2,000 and 700 ducats, porcelain, and dispatches to the Ottoman Porte.",
-        "note": "Decoded with #4980-only C4 turning grille (key.tsv); docs/_check_reading.py clean-sentence ratio 3/129; does not yet construe as continuous prose."
+        "summary": "Antoni Piasecki (Pierzchała) reports to Grand Crown Treasurer Teodor Wessel on Bar Confederation affairs, Bełz voivodeship, French officers/subsidies, Dresden, Hungary, 2,000, 500, and 700 ducats, porcelain, and dispatches to the Ottoman Porte.",
+        "note": "Decoded with locked post-holdout 41-orbit-pinned Stage 24 C4_CCW turning grille (key.tsv; 41 pinned orbits from rows across all 6 pages) on transcription_v26d.txt (unedited v16 o5=-2.8548 vs v26d o5=-2.4921; 253 cells edited in cell_changes_v16_to_v26d.tsv); replay.json self-decode alignment 561/661 (0.8487), 0 unmarked; docs/_check_reading.py: not a reading (1/68 sentences)."
       },
       {
         "doc": "aplodz-4938",
         "label": "Letter 2 (#4938, 13 March 1771, 2 pages)",
         "transcription": "transcription_4938.txt",
         "decryption": "decode_4938_c4.txt",
-        "reading": "reading.md",
-        "reading_section": "Letter 2 (#4938)",
+        "reading": "reading_4938.md",
         "translation": "translation.md",
         "language": "pl",
         "state": "decoded, not read",
-        "cipher_words": 418,
-        "holes": 100,
+        "cipher_words": 310,
+        "holes": 24,
         "cipher_markup": "⟦⟧",
         "summary": "Antoni Piasecki writes from Prešov to Teodor Wessel regarding a project submitted in the Chamber, Wieluński, a secret matter of honor, French funds (4,000), Dresden, and the Commander of the Legion.",
-        "note": "Decoded with #4980-only C4 turning grille (key.tsv); docs/_check_reading.py clean-sentence ratio 3/129; does not yet construe as continuous prose."
+        "note": "Decoded with locked post-holdout 41-orbit-pinned Stage 24 C4_CCW turning grille (key.tsv; 41 pinned orbits from rows across all 6 pages) on transcription_v26d.txt (unedited v16 o5=-2.7575 vs v26d o5=-2.4387; 111 cells edited in cell_changes_v16_to_v26d.tsv); replay.json self-decode alignment 286/310 (0.9226), 0 unmarked; docs/_check_reading.py: not a reading (3/27 sentences)."
+      },
+      {
+        "doc": "aplodz-4937",
+        "label": "Antoni Piasecki (#4937, 27 February 1771)",
+        "transcription": "transcription_4937.txt",
+        "decryption": "decode_4937_c4.txt",
+        "reading": "reading_4937.md",
+        "translation": "translation_4937.md",
+        "language": "pl",
+        "state": "decoded, not read",
+        "cipher_words": 206,
+        "holes": 42,
+        "read_share": 0.796,
+        "cipher_markup": "⟦⟧",
+        "summary": "Dresden news, illness, a pension offer and a probable request for secrecy. The later sum and ending are uncertain.",
+        "note": "Read with known key (method only). Unchanged Stage 24 table. Strict words at the proposed divisions, 106 on unflagged first-pass cells and 164 including collation. 42 minimum holes. Replay masks 87 alphabetic cells."
+      },
+      {
+        "doc": "aplodz-4939",
+        "label": "Antoni Piasecki (#4939, 19 March 1771)",
+        "transcription": "transcription_4939.txt",
+        "decryption": "decode_4939_c4.txt",
+        "reading": "reading_4939.md",
+        "translation": "translation_4939.md",
+        "language": "pl",
+        "state": "decoded, not read",
+        "cipher_words": 190,
+        "holes": 49,
+        "read_share": "unknown",
+        "cipher_markup": "⟦⟧",
+        "summary": "A French legion, conditions for entering Poland, the Korczyn assembly and provincial levies. The marshal of Kraków appears to be bound for the Ottoman court.",
+        "note": "Read with known key (method only). Unchanged Stage 24 table. Strict words at the proposed divisions, 103 on unflagged first-pass cells and 141 including collation. 49 minimum holes. Replay masks 145 alphabetic cells. 15 unparsed stretches. Words and holes are minimum counts under the repository convention. Whole-document share unknown."
+      },
+      {
+        "doc": "aplodz-4679",
+        "label": "Chomentowski (#4679, 5 February 1771)",
+        "transcription": "transcription_4679.txt",
+        "decryption": "decode_4679_c4.txt",
+        "reading": "reading_4679.md",
+        "translation": "translation_4679.md",
+        "language": "pl",
+        "state": "decoded, not read",
+        "cipher_words": 209,
+        "holes": 48,
+        "read_share": "unknown",
+        "cipher_markup": "⟦⟧",
+        "summary": "The writer fears a decision could harm the Confederation. The action and the person are uncertain. The encrypted closing probably reads Józef Chomentowski.",
+        "note": "Read after matching with key from external sources (method only). Unchanged Stage 24 table. Strict words at the proposed divisions, 121 on unflagged first-pass cells and 161 including collation. 48 minimum holes. Replay masks 197 alphabetic cells. 30 unparsed stretches. Words and holes are minimum counts under the repository convention. Whole-document share unknown."
+      },
+      {
+        "doc": "aplodz-4681",
+        "label": "Probably the marshal of Wieluń (#4681, 27 March 1771)",
+        "transcription": "transcription_4681.txt",
+        "decryption": "decode_4681_c4.txt",
+        "reading": "reading_4681.md",
+        "translation": "translation_4681.md",
+        "language": "pl",
+        "state": "decoded, not read",
+        "cipher_words": 306,
+        "holes": 71,
+        "read_share": "unknown",
+        "cipher_markup": "⟦⟧",
+        "summary": "Excerpts only. A letter of the sixteenth, opposition to Dzierżanowski and a warning about correspondence. Page 2 is fragmentary.",
+        "note": "Read after matching with key from external sources (method only). Unchanged Stage 24 table. Strict words at the proposed divisions, 170 on unflagged first-pass cells and 235 including collation. 71 minimum holes. Replay masks 378 alphabetic cells. 37 unparsed stretches. Words and holes are minimum counts under the repository convention. Whole-document share unknown."
       }
     ],
     "key_file": "key.tsv"
