@@ -48,3 +48,9 @@ or no results. Site-restricted web searches do not exhaust internal indexes.
 [Faizulin, pp. 264–265, note 41](https://history.org.ua/LiberUA/978-966-02-7562-1/978-966-02-7562-1.pdf#page=264) quotes a Prague report of 27 May on Andrukh and the Kyiv bookshop in C1. Prague gives Авраменко and Petliura, Berlin Абраменко and Konovalets. [DVP SSSR IV, pp. 222–223, doc. 153](https://dvp.sssr.su/IV.pdf) of 18 July connects Colonel Freiberg with Ataman Semenov, supporting the damaged name in C2. These are different texts. The reciprocal 409 exchange belongs to C2 and Berzin’s No. 189 to C3. Neither return was used to fit a key.
 
 Earlier decipherment remains **unknown**. British Soviet decrypts survive in [TNA HW 12/20–25](https://discovery.nationalarchives.gov.uk/details/r/C3086420). Their contents are offline. The [US War Department copies, RG 457 6707N](https://catalog.archives.gov/id/23890165), also remain unchecked.
+
+## Catalogue 9025 · 15 December 2026
+
+The searches included `"инструкции для повстанцев" "Острове" "Лутовинов" 1921`, `"культурно-просветительный кружок" "Волынской"` and `"Ostrogu" "kółko kulturalno-oświatowe" "powstańców" Łutowinow 1921`. Related material on Volhynia gave no matching dispatch. M316-042-0260 and 1270 each shared only an isolated eight-digit string. Neither supplies the damaged passage.
+
+The checks covered DVP SSSR II–VI, Moscow–Berlin, the indexed Russian historical documents, the Polish print index, and the Cyphersolver catalogue, issues and pull requests. No earlier reading emerged. Unindexed Polish translations, British HW 12, other RG 457 files and Soviet office copies remain unchecked at document level. Priority is unknown.

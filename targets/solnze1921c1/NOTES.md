@@ -1,12 +1,14 @@
-# SOLNZE C1 · Kopp and Lutovinov to Moscow, April–June 1921 (669, 6453, 6620, 9227)
+# SOLNZE C1 · Kopp and Lutovinov to Moscow, April–June 1921 (669, 6453, 6620, 9025, 9227)
 
 **Read in part. Key recovered from ciphertext-only.**
 
 On [17 May](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0872.jpg) Lutovinov reported Ivan Andrukh in Kyiv. In No. 384 the six groups `8643 8544 2676 7428 5962 8430` give **андрух**. Later come **киев книгоспилка безаковская улица**. The last number, thirteen, may be an internal serial. The telegram does not establish a house number.
 
-**154 strict word occurrences**, 147 in the original set, including 57 in the reserve and 27 on the unpreviewed S16. [Kopp’s No. 287](https://web.archive.org/web/20200704084659id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_4.pdf#page=29) is catalogue 6453. [No. 380](https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=25), catalogue 6620, is a second reception of V02. Count the message once. V02 gives two strict words, праги and для, out of eight selected literal words. Its other digit pair behaves differently. S06 is fragmentary.
+**164 strict word occurrences**, 147 in the original set, ten in 9025 and seven in 041-0791. The original set includes 57 in the reserve and 27 on the unpreviewed S16. [Kopp’s No. 287](https://web.archive.org/web/20200704084659id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_4.pdf#page=29) is catalogue 6453. [No. 380](https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=25), catalogue 6620, is a second reception of V02. Count the message once. V02 gives two strict words, праги and для, out of eight selected literal words. Its other digit pair behaves differently. S06 is fragmentary.
 
 [Kopp’s No. 175](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-041/M316-041-0791.jpg) adds seven strict words among 17 selected literal words. A woman left Quedlinburg and hopes to return to Germany. The names and the transport number remain doubtful. The upper [Warsaw sheet, catalogue 9227](https://web.archive.org/web/20200706011032id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_663_2.pdf#page=65) is another copy of S03, Kopp’s No. 309 of 28 April. It adds no message or word credit.
+
+[Berlin No. 558](texts/9025/en.txt), dated 23 June, includes **деньги и инструкции для повстанцев идут через их** (“money and instructions for the insurgents pass through their …”). The next word looks like посредничество, but the literal form is посуедничество. The message reports an allegation. It leaves both the intermediary and the government in doubt. Острове does not establish which place the writer meant.
 
 ## Sources and extent
 
@@ -25,8 +27,9 @@ NARA RG 59, Central Decimal File 861.00, M316 rolls 40–48, digital copies in R
 | S16 | [M316-042-1270.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-1270.jpg) [M316-042-1271.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-1271.jpg) | heldout | 27/72 | 45 | read in part | A courier from Prague, a photograph, an address and a request for urgent verification. The repeated spelling Степанеко is retained without identification. |
 | V02 | [M316-042-0868.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0868.jpg) [M316-042-0869.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0869.jpg) [Warsaw](https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=25) | variant_train | 2/19 | 17 | decoded, not read | Two receptions of one message about Viktor. Only праги and для count strictly. The destination has lost its first letter. |
 | 041-0791 | [M316-041-0791.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-041/M316-041-0791.jpg) | external | 7/34 | 27 | read in part | A woman left Quedlinburg and hopes to return to Germany. Her name, occupation, transport number and date are uncertain. |
+| 9025 | [660/3 p. 23](https://web.archive.org/web/20200703190748id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_3.pdf#page=23) [p. 24](https://web.archive.org/web/20200703190748id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_3.pdf#page=24) | later transfer | 10/31 | 21 | read in part | Lutovinov reports money and instructions for insurgents. The intermediary and the government mentioned in the damaged passage are uncertain. |
 
-Across the complete edition **154 of 383 estimated cipher words** (40.2%), 229 holes. This includes strict occurrences inside fragments. Only entries marked read in part are offered as prose. Allegations and proposals are what the senders reported.
+Across the complete edition **164 of 414 estimated cipher words** (39.6%), 250 holes. This includes strict occurrences inside fragments. Only entries marked read in part are offered as prose. Allegations and proposals are what the senders reported.
 
 ## Key and method
 
@@ -66,7 +69,15 @@ The post-selection check on 041-0791 uses the fixed table. Removing training tri
 
 Earlier decipherment remains **unknown**. British Soviet decrypts survive in [TNA HW 12/20–25](https://discovery.nationalarchives.gov.uk/details/r/C3086420). Their contents are offline. The [US War Department copies, RG 457 6707N](https://catalog.archives.gov/id/23890165), also remain unchecked. See [the searches](PRIOR_ART.md).
 
-The Russian adapter to `docs/_validate.py` passed on all 2,483 assigned suffixes (-3.072, best of six shuffled refits -4.144). The artificial control scored -4.131 (weak). This check scores all assigned letters, including fragmentary passages and any mechanical trailer values. The separate transfer tests remove the six-digit ending and break at any damaged pair. For each four-letter window the score is the log probability of its last letter given the first three. Shuffles preserve run boundaries, parity, the order of the two other digits, immediate repeats and block ends in blocks of at most 76. Redeals permute the values of occupied cells. The interior test drops the outer twelve positions at each end and any window touching a repeated or training trigram. A zero exceedance count is a finite-sample result.
+The Russian adapter to `docs/_validate.py` passed on all 2,706 assigned suffixes (-3.052, best of six shuffled refits -4.101). The artificial control scored -4.201 (fail). This check scores all assigned letters, including fragmentary passages and any mechanical trailer values. The original transfer tests remove the six-digit ending and break at any damaged pair. For each four-letter window the score is the log probability of its last letter given the first three. Shuffles preserve run boundaries, parity, the order of the two other digits, immediate repeats and block ends in blocks of at most 76. Redeals permute the values of occupied cells. The interior test drops the outer twelve positions at each end and any window touching a repeated or training trigram. A zero exceedance count is a finite-sample result.
+
+### Later transfer to 9025
+
+In 9025 the heading reads **solo**. The last pairs give C1 without adjustment. The opening and closing groups remain unexplained. The reserve begins at field 149, immediately after тчк. Its five strict words are инструкции, для, идут, три and три. The four exact words with rare cells are постоянную, деньги, повстанцев and через. Cells 02, 58 and 95 had no training occurrences. The internal serial looks like 33.
+
+The [local split](texts/9025/reserve.json) after field 148 predates the route screen on the earlier tape. The first part selected the route. None of 9,999 shuffled refits reached either observed score. For each transcription, none of a further 99,999 refits reached the observed held score. The internal reviewer copied the native pages blind to the initial low-resolution reading. Of the 223 groups, 192 matched exactly. Correcting the transcription changes the held score from 0.5378 to 0.7212. The corrections came after selection. These are within-message comparisons on previously studied material. No public freeze or correction for screening many messages is claimed.
+
+Run `python targets/solnze1921c1/check9025.py DIRECTORY/III.txt` on the DVP text described below. This checks the earlier tape digest and the strict and rare words after the cut. It permutes only reserved groups of equal length and parity, keeping endpoints and immediate repeats fixed. With the route fixed, no shuffle in 10,000 matched the held score. Each held unit scores the log probability of its letters relative to uniform given the preceding two letters. The model uses the first 650,000 characters of DVP III and adds 0.3 to each trigram count. A gap breaks context and costs 1.5.
 
 ## Reading conventions and replay
 
@@ -80,6 +91,7 @@ For the score replay, extract [II](https://dvp.sssr.su/II.pdf), [III](https://dv
 
 ## Transcription doubts
 
+- 9025 (660/3, pp. 23–24) - read: 6477 at 24, 3135 at 64, 6273 at 83, 7476 over 7446 at 109, 1015 at 120, 6264 at 127, 5738 at 147 and 7654 at 222. Checked: image, decode, transcription. The crossed 7 of 6273 gives коз. Keep the overstrike at 109 despite the damaged word. The page break follows 127. The stamp gives 24/25 June. The indicator is solo. Pencil numbers 302, cancelled 228 and 303 lie outside the body.
 - S01 (CAW I.301.8.660/4 p.29 (cat #6453)) - read: see tape.txt and decode.tsv; checked: image, decode. 4?00, 75?7 and 8??1 are overstruck. Retain masks. A crossed-out repeat of 7344 at the start of line 4 adds no field.
 - S02 (NARA M316-042-0256/0257) - read: see tape.txt and decode.tsv; checked: image, decode. The two fades have unknown extent. Split 4884B5946, 64807526 and 49453838. Keep 49?3 and the short ?71. The second sheet says continuation.
 - S03 (NARA M316-042-0260 (+ CAW 663/2 p.65, #9227)) - read: see tape.txt and decode.tsv; checked: image, decode. Keep the six doubtful groups 972?, 96?3, 857?, ?798, 582? and 654? masked.
@@ -94,6 +106,7 @@ For the score replay, extract [II](https://dvp.sssr.su/II.pdf), [III](https://dv
 
 ## Remaining gaps
 
+- 9025 - blocker: illegible. The overstrike at 109 and the corrupt run after связь с leave the parties unidentified. No second reception settles the place or the intermediary.
 - S01, S02, S04 and S06 - blocker: illegible. Overstrikes and fades obscure the verb and date in S01, parts of two reports and the subject in S06. No intact parallel resolves them.
 - S03, S07 and S11 - blocker: too-short. The abbreviated unit and address entries cannot securely identify the people, district or missing continuations.
 - S10 and S16 - blocker: no-key-material. The alias differs in the Prague report. No second text establishes Степанеко or restores the broken courier clause.
@@ -117,4 +130,4 @@ Craig Vander Galien. Daniel Bourdeau and the Cyphersolver project identified the
 
 AI disclosure. OpenAI Codex recovered the keys, proposed readings and prepared the edition. Google Gemini worked on the structural analysis, checked readings and retranscribed selected scans. Claude Code coordinated the work. All model reviews were internal.
 
-Human review: Craig Vander Galien reviewed this reading.
+Human review: Craig Vander Galien reviewed this reading. This statement applies to the earlier edition. The additional reading of 9025 has had internal model review.

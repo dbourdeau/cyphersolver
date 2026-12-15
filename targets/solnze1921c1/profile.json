@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "solnze1921c1",
-  "title": "SOLNZE C1 · Kopp and Lutovinov to Moscow, April–June 1921 (669, 6453, 6620, 9227)",
+  "title": "SOLNZE C1 · Kopp and Lutovinov to Moscow, April–June 1921 (669, 6453, 6620, 9025, 9227)",
   "documents": [
     {
       "id": "S01",
@@ -376,6 +376,40 @@
         "source": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-041/M316-041-0791.jpg",
         "notes": "Count all printed fields including damage and trailers. Clear service text is separate. See NOTES for doubts, dates and continuations."
       }
+    },
+    {
+      "id": "9025",
+      "read": "read in part",
+      "shelfmark": "CAW I.301.8.660/3 pp. 23–24 (cat #9025)",
+      "date": "1921-06-23",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin -> Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 223,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/9025/tape.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://web.archive.org/web/20200703190748id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_3.pdf#page=23",
+        "notes": "Native PDF pages 23–24, 127 and 96 groups. The heading reads solo. The Grudziądz stamp gives 24/25 June."
+      }
     }
   ],
   "system": {
@@ -414,7 +448,7 @@
       "images",
       "transcription"
     ],
-    "human_role": "Craig Vander Galien reviewed this reading.",
+    "human_role": "Craig Vander Galien reviewed the earlier edition. The additional reading of 9025 has had internal model review.",
     "models": [
       "OpenAI Codex",
       "Google Gemini",
@@ -458,13 +492,37 @@
     {
       "date": "2026-12-14",
       "kind": "reading",
-      "what": "154 strict occurrences across the whole edition. Short and damaged passages remain open.",
+      "what": "154 strict occurrences across the earlier edition. Short and damaged passages remain open.",
       "result": "partial"
     },
     {
       "date": "2026-12-14",
       "kind": "verification",
       "what": "The Russian adapter to docs/_validate.py passed on all 2,483 assigned suffixes (-3.072, best of six shuffled refits -4.144). The artificial control scored -4.131 (weak).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "transcription",
+      "what": "The reading uses the last two digits of every field. The earlier copy had 31 different fields, including two masks. The internal review transcribed the native pages before seeing the proposed text.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "control",
+      "what": "No. 558 gives ten strict words on the fixed C1 table. Five fall wholly after field 148. The internal reviewer transcribed the native scans without the first reading.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "reading",
+      "what": "Lutovinov reports money and instructions for insurgents. The intermediary and the government mentioned in the damaged passage are uncertain.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "verification",
+      "what": "The Russian adapter to docs/_validate.py passed on all 2,706 assigned suffixes (-3.052, best of six shuffled refits -4.101). The artificial control scored -4.201 (fail).",
       "result": "worked"
     }
   ],
@@ -475,13 +533,13 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.402089,
+    "fraction_read": 0.396135,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "words.tsv gives 154 strict occurrences in 383 estimated cipher words, including fragments. No clear heading, punctuation group, trailer or duplicate.",
+    "fraction_read_source": "words.tsv gives 164 strict occurrences in 414 estimated cipher words, including fragments. No clear heading, punctuation group, trailer or duplicate.",
     "key": "partial",
     "key_file": "key.json",
-    "key_evidence": "S16 and the Prague report about Ivan Andrukh.",
+    "key_evidence": "S16 and the Prague report about Ivan Andrukh. No. 558 gives ten strict words on the fixed C1 table. Five fall wholly after field 148. The internal reviewer transcribed the native scans without the first reading.",
     "verification": [
       "statistical test",
       "historical consistency"
@@ -677,37 +735,53 @@
         "holes": 27,
         "read_share": 0.205882,
         "note": "7 strict words, 17 selected literal. Estimated word boundaries. Every restoration and uncertain word is a hole."
+      },
+      {
+        "doc": "9025",
+        "label": "9025 · CAW I.301.8.660/3 pp. 23–24 · 1921-06-23",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "texts/9025/tape.txt",
+        "decryption": "texts/9025/decode.tsv",
+        "reading": "texts/9025/ru.txt",
+        "translation": "texts/9025/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "Lutovinov reports money and instructions for insurgents. The intermediary and the government mentioned in the damaged passage are uncertain.",
+        "cipher_words": 31,
+        "holes": 21,
+        "read_share": 0.322581,
+        "note": "10 strict words, 14 selected literal. Estimated word boundaries. Every restoration and uncertain word is a hole."
       }
     ],
     "validation": {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "model": "ru-caw",
       "file": "validation.tsv",
-      "tokens": 2483,
+      "tokens": 2706,
       "types": 99,
-      "tokens_per_type": 25.08,
-      "score": -3.072,
+      "tokens_per_type": 27.33,
+      "score": -3.052,
       "nulls": {
         "random keys": {
           "n": 200,
           "mean": -5.584,
-          "sd": 0.133,
-          "max": -5.202,
+          "sd": 0.134,
+          "max": -5.175,
           "z": 18.9,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -4.174,
-          "sd": 0.019,
-          "max": -4.144,
-          "z": 57.7,
+          "mean": -4.161,
+          "sd": 0.031,
+          "max": -4.101,
+          "z": 35.3,
           "p": 0.1429
         }
       },
-      "power": -3.827,
+      "power": -3.742,
       "verdict": "pass",
-      "notes": "The Russian adapter to docs/_validate.py passed on all 2,483 assigned suffixes (-3.072, best of six shuffled refits -4.144). The artificial control scored -4.131 (weak)."
+      "notes": "The Russian adapter to docs/_validate.py passed on all 2,706 assigned suffixes (-3.052, best of six shuffled refits -4.101). The artificial control scored -4.201 (fail)."
     },
     "gaps": [
       {
@@ -744,6 +818,11 @@
         "item": "Period readings",
         "blocker": "needs-physical-access",
         "detail": "TNA HW 12/20–25 and RG 457 6707N are offline."
+      },
+      {
+        "item": "9025",
+        "blocker": "illegible",
+        "detail": "The overstrike at 109 and the corrupt run after связь с leave the parties unidentified. No second reception settles the place or the intermediary."
       }
     ],
     "class": "read in part"
