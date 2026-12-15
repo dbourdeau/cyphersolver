@@ -167,6 +167,12 @@
    {
     "who": "vandergalien",
     "role": "solution"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "newspaper search, OCR locators and initial tests that led to this notice (as thanked in the pull request text, PR #2405)",
+    "date": "2026-12-15"
    }
   ],
   "fraction_read": 0.5385,
@@ -189,7 +195,13 @@
     "cipher_words": 13,
     "holes": 6,
     "cipher_markup": "**",
-    "summary": "The writer asks about a newspaper request for an address, warns the recipient about friends, urges secrecy and asks that a letter be left unsealed."
+    "summary": "The writer asks about a newspaper request for an address, warns the recipient about friends, urges secrecy and asks that a letter be left unsealed.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2405 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-15",
+     "note": "reading.md read against translation.md and the BnF print: a personal-column warning in abbreviated French (Avez donc pas lu dans Jal, ligne suivants, V. B. donnez adresse a [R.M.C.]; ... mefiez v. bonn. amies; nie touj. demand. preuve; gard. secret; mett. pas cachet lett.). It parses as one telegraphic message; six of thirteen cipher words are holes because endings (adress[e], Initial[e], frer[e], mefi[ez], preuv[e]) and the initials are supplied or uncertain. All 57 figures compared with the scan; key supported by two 18 November notices."
+    }
    }
   ],
   "gaps": [
