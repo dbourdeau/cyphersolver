@@ -414,10 +414,10 @@
    "statistical test",
    "historical consistency"
   ],
-  "fraction_read": 0.464,
+  "fraction_read": 0.026,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Codes given a value by the keys of this target, over the eight telegrams: 176/379 (8572 10/10 with key.tsv; the other seven with key_k0plus.tsv, see their reading-*.md). Only 8572 is read.",
+  "fraction_read_source": "Strict read share over the eight telegrams: 10 of 379 characters (0.026), all in 8572 (8 sure, 2 probable, read by sense 10/10 with key.tsv). The other seven are decoded, not read and are not counted; codes given a value by key_k0plus.tsv over all eight: 176/379 (see their reading-*.md).",
   "key_file": "key.tsv",
   "texts": [
    {
@@ -431,11 +431,11 @@
     "translation": "translation.md",
     "language": "zh",
     "state": "read",
-    "read_share": 0.8,
+    "read_share": 1.0,
     "cipher_words": 10,
-    "holes": 2,
+    "holes": 0,
     "summary": "The three ratified copies have been received. [Lu Zheng]xiang. 3rd day.",
-    "note": "批 and 件 are fixed by the docket alone; 祥 and the day 江 are probable. Short telegram: the docket already gives 7 of its 10 characters. Read under the short-text floor (fewer than 40 cipher words, at most 2 holes): 祥 and 江 are probable, so 2 holes; sure share 0.8.",
+    "note": "批 and 件 are fixed by the docket alone; 祥 and the day 江 are probable. Short telegram: the docket already gives 7 of its 10 characters. Read by sense 10 of 10 characters (8 sure, 2 probable), as in PR #2311 and reading.md; sure share 0.8.",
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5 (the thread's agent, which made the reading), for Brice Dudout",
@@ -443,8 +443,7 @@
      "independent": false,
      "date": "2026-12-14",
      "note": "Read as a sentence against the docket. Not independent: the reader made the reading. A hostile review by a fresh Claude Opus 5.5 agent re-read the figures on the scan and accepted the reading with reservations (sources, 江 probable), all applied. No person has read it. The other maintainer may regrade."
-    },
-    "floor_used": true
+    }
    },
    {
     "doc": [
