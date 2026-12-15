@@ -393,28 +393,22 @@ if __name__ == '__main__':
     if '--build' not in sys.argv:
         prof = json.loads(text('profile.json'))
         out = prof['outcome']
-        total = holes = 0
+        assert out['class'] == 'not read'
         for d, t in zip(prof['documents'],out['texts'],strict=True):
             doc = d['id']
             gs = [g for part in groups(doc) for g in part]
             assert d['length']['tokens'] == len(gs) and d['length']['distinct'] == len(set(gs))
             assert t['doc'] == doc and t.items() >= measure(doc).items()
-            if doc in ('61-II', '109'):
-                assert t['state'] == 'read in part'
-                total += t['cipher_words']
-                holes += t['holes']
-            else:
-                assert t['state'] == 'decoded, not read'
-        # The January report contributes only the clause checked in run 4.
+            assert d['read'] == 'not read' and t['state'] == 'decoded, not read'
+        # Only the three-houses clause in run 4 of the January report counts.
         clause = [w for doc,i,_,w in segments() if doc == '9559' and 93 <= i <= 100]
         assert clause == 'согласно полу[ч]енно[й] инструкции оставля[ю] за портом три дома'.split()
         repairs = sum('[' in w for w in clause)
-        print('9559 three houses', len(clause)-repairs, '/', len(clause))
-        total += len(clause)
-        holes += repairs
+        exact = len(clause) - repairs
+        print('9559 three houses', exact, '/', len(clause))
         assert prof['system']['distinct_symbols'] == len({
             p for doc in DOCS for _,p,_,_ in units(doc) if len(p) == 2 and p.isdigit()})
-        assert out['fraction_read'] == round(1-holes/total,6)
+        assert out['fraction_read'] == round(exact/len(clause),6)
         for digest, name in rows('SHA256SUMS.txt'):
             assert sha256(text(name).encode('utf-8')).hexdigest() == digest, name
-        print('Counted readings',total-holes,'/',total,'and manifest verified.')
+        print('Counted readings',exact,'/',len(clause),'and manifest verified.')

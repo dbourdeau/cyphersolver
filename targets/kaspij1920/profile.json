@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "61-II",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "CAW-WBH, Division II NDWP, I.301.8.665/4, PDF 57–58, Catalogue 9553 · radio 61, Part 2 · Lwów 1508",
       "date": "24 November [1920], relay on the 29th at 22.01",
       "year": 1920,
@@ -36,7 +36,7 @@
     },
     {
       "id": "109",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "CAW-WBH, Division II NDWP, I.301.8.665/4, PDF 41, Catalogue 8537 · radio 109 · Równe 293",
       "date": "28 November 1920, 16.00, reception from 19.30",
       "year": 1920,
@@ -442,11 +442,11 @@
     }
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "not read",
     "key": "partial",
     "key_file": "key.tsv",
     "method": "key recovered based on adjacent plaintext",
-    "method_basis": "Rebuilt pair values from Russian interlinears by the Polish Cipher Bureau on other messages in the same file. Used one table unchanged on every reception.",
+    "method_basis": "Rebuilt pair values from Russian interlinears by the Polish Cipher Bureau on other messages in the same file. Used one table unchanged on every reception. All ten documents are decoded, not read. Only the three-houses clause of 9559 contributes to the word count.",
     "key_evidence": "I.301.8.665/2 p. 13, /3 pp. 113–114 and 119, /4 p. 1. Comparison on /3 p. 90.",
     "contribution": [
       "transcription",
@@ -492,7 +492,7 @@
         "who": "vandergalien",
         "role": "solution",
         "date": "2026-12-13",
-        "note": "AI-assisted partial readings of catalogue 9553 Part 2 and 8537. Transcription and provisional decode of 8540. Port report fragments (9559) and the two receptions of 8533. Both copies of 8530 decoded. Two further witnesses to 139 and a fragment of 140. Provisional decodes of 88 and 126."
+        "note": "AI-assisted decodes of catalogue 9553 Part 2 and 8537. Transcription and provisional decode of 8540. Port report fragments (9559) and the two receptions of 8533. Both copies of 8530 decoded. Two further witnesses to 139 and a fragment of 140. Provisional decodes of 88 and 126."
       },
       {
         "who": "contemporary",
@@ -500,23 +500,23 @@
         "note": "Polish Cipher Bureau, Division II. Interlinear Russian on the related traffic and the reading of radio 61 Part 1."
       }
     ],
-    "fraction_read": 0.428571,
+    "fraction_read": 0.75,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "replay.py checks each word ledger against the Russian and the raw output. Count 61-II (15/42), 109 (9/20) and only the three-houses clause of 9559 (6/8, words 93–100), giving 30/70 exact cipher words. Repairs, doubts, unresolved numbers and the cross-page join are holes. Exclude the signature and all other words of 9559, the remaining drafts and the extra witnesses.",
+    "fraction_read_source": "replay.py checks each word ledger against the Russian and the raw output. Only the three-houses clause of 9559 counts (9559-words.tsv, words 93–100). Six of eight cipher words are exact and two need repairs. The fraction excludes all other words of 9559, radio 61 Part 2, radio 109 and all other drafts and witnesses.",
     "texts": [
       {
         "doc": "61-II",
         "label": "Catalogue 9553 · radio 61, Part 2 · Lwów 1508",
         "language": "ru",
-        "state": "read in part",
+        "state": "decoded, not read",
         "transcription": "61-II.txt",
         "decryption": "61-II-raw.tsv",
         "reading": "61-II-ru.md",
         "translation": "61-II-en.md",
         "cipher_markup": "⟦⟧",
-        "summary": "The continuation completes the word for direction. The place is probably Astrakhan. Horse transport has broken down. How are the troops and population to be supplied?",
-        "note": "Only Part 2 counted. The join and two unread numbers are holes.",
+        "summary": "The continuation completes the word for direction. The place is probably Astrakhan. The draft suggests disrupted horse transport and a question about supplying troops and civilians.",
+        "note": "Excluded from the reading total. The join and two unread numbers are holes. Most of the bread estimate and final request need repairs.",
         "cipher_words": 42,
         "holes": 27,
         "read_share": 0.357143
@@ -525,14 +525,14 @@
         "doc": "109",
         "label": "Catalogue 8537 · radio 109 · Równe 293",
         "language": "ru",
-        "state": "read in part",
+        "state": "decoded, not read",
         "transcription": "109.txt",
         "decryption": "109-raw.tsv",
         "reading": "109-ru.md",
         "translation": "109-en.md",
         "cipher_markup": "⟦⟧",
-        "summary": "The sender reports receiving what appear to be new call signs in November and putting them into effect immediately. The day is uncertain.",
-        "note": "Closing included. Title and surname count separately. The day is a hole. The body alone is too short for the refit test.",
+        "summary": "The draft suggests that new call signs took effect on receipt in November. The day is uncertain.",
+        "note": "Excluded from the reading total. The sentence needs frequent repairs. Closing included. Title and surname count separately. The day is a hole. The body alone is too short for the refit test.",
         "cipher_words": 20,
         "holes": 11,
         "read_share": 0.45

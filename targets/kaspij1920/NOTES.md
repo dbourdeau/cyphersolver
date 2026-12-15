@@ -1,6 +1,6 @@
 # Kaspij, Soviet Caspian radio traffic, November 1920–January 1921
 
-**Read in part.** The Polish Cipher Bureau’s translation breaks off just as a vessel leaves with barges laden with bread. The next form completes the word for “direction” and probably names Astrakhan. It describes disrupted horse transport and asks how to supply troops and civilians. A second telegram reports that what appear to be new call signs went into use as soon as they arrived.
+**Decoded, not read.** The partial key gives fragments of all ten documents. Only the three-houses clause of the Astrakhan port report (9559) enters the reading fraction. The Polish Cipher Bureau’s translation of radio 61 breaks off just as a vessel leaves with barges laden with bread. Part 2 completes the word for “direction” and probably names Astrakhan. The drafts suggest disrupted horse transport and a question about supplies in 61, and a change of call signs in 109.
 
 The documents are Polish intercepts in the Central Military Archive, Warsaw (CAW-WBH), Division II NDWP, I.301.8.665. Page numbers refer to the PDF files. The contemporary glosses on [radio 1564, part 3 p. 119](https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=119) mention the Astrakhan base of the Caspian fleet. Radio 109 itself addresses the communications commissar of Каспморя. The label Kaspij covers naval and associated shipping traffic.
 
@@ -18,6 +18,8 @@ The documents are Polish intercepts in the Central Military Archive, Warsaw (CAW
 
 ## Catalogue 9553, radio 61, 24 November [1920]
 
+**Part 2 is decoded, not read.** Most words in the estimate of bread stocks and the final request need repairs.
+
 The [Bureau’s Polish translation and Russian pencil, part 3 pp. 124–127](https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=124), identify the route as Fort Alexandrovsky to Astrakhan. The seizure was already known to the Bureau. Its translation stops at *w kierunku … (brak końca)* and the interlinear at *курс напра*. See [the Part 1 catalogue report](https://github.com/dbourdeau/cyphersolver/issues/2215). The [first form, part 4 pp. 55–56](https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=55), is included as [context](61-I.txt) with its [mechanical output](61-I-raw.tsv). Neither contributes to the reading score or validation.
 
 The first form requests acknowledgement before continuing. Both forms bear the Lwów station’s no. 1508, the 29th and the same operator, at 21.35 and 22.01. The last two groups on p. 56 are 50991 97199. The [continuation, pp. 57–58](https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=57), begins 74785 95040 47998. The same table gives the join without any change.
@@ -32,6 +34,8 @@ The next letters are астраха·. The reading Астраха[нь?] supplie
 [Transcription](61-II.txt) · [Raw output](61-II-raw.tsv) · [Word alignment](61-II-words.tsv) · [Russian](61-II-ru.md) · [English](61-II-en.md)
 
 ## Catalogue 8537, radio 109, 28 November 1920
+
+**Decoded, not read.** About half the words in the sentence need repairs.
 
 [Part 4 p. 41](https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=41) opens Równe log 293. The header gives 16.00. The 19.30 time is Polish reception. The two clear references divide the cipher into runs of 11, 25 and 12 groups. The middle run gives новие ·озивние полу·ени кжкц ноября | и с того моментц введени в деиствие. Reading позывные requires an initial п and two changes from и to ы. No actual call signs appear in the message.
 
@@ -133,12 +137,12 @@ In 162/op, leave digits 3 and 176 of run 1 and digit 1 of runs 3 and 4 as unpair
 
 Only unchanged cipher words count. Double brackets delimit cipher passages. A bracketed repair, an unread word or an unresolved number counts as a hole. The join counts as a hole on Part 2 even though both halves are clear across the two forms. The word divisions are editorial. The unknown predicate counts as one word, an estimate. Clear routing, reference numbers and probable punctuation are excluded.
 
-| Text | Exact lexical count | Counted in the reading fraction | Holes |
+| Text | Exact lexical count | Exact words in the draft (excluded from the reading fraction) | Holes |
 |---|---|---|---|
 | 61 Part 2 | 15/40 | 15/42 including both numbers | 27 |
 | 109 | 9/15 before the closing, 9/18 with the title and name joined | 9/20 with the title and name separate and the day included | 11 |
 
-The two November texts give 24/62. The three-houses clause in 9559 adds 6/8 (run 4, positions 90–140, words 93–100 of [the ledger](9559-words.tsv), numbered from one). The two repairs count as holes. The reading fraction is **30/70 (42.9%)**. The signature and all other words of 9559 are excluded. Its separate 92/377 figure measures the full decode, including isolated words and seven interruptions of unknown extent. The two 8533 drafts (6/21 and 7/21) are excluded. The separate draft of 162/op has **18 exact words in 71 estimated slots** (25.4%). The 67 proposed slots include the supplied с. Charge one additional hole at each break of unknown extent, for 53 holes in all. Even и changed to й costs a hole. The draft is excluded from the target reading total.
+Only the three-houses clause in 9559 counts (run 4, positions 90–140, words 93–100 of [the ledger](9559-words.tsv), numbered from one). Six words are exact and the two repairs count as holes. The reading fraction is **6/8 (75%)** for that clause alone. The signature and all other words of 9559 are excluded. Its separate 92/377 figure measures the full decode, including isolated words and seven interruptions of unknown extent. The two 8533 drafts (6/21 and 7/21) are excluded. The separate draft of 162/op has **18 exact words in 71 estimated slots** (25.4%). The 67 proposed slots include the supplied с. Charge one additional hole at each break of unknown extent, for 53 holes in all. Even и changed to й costs a hole. The draft is excluded from the target reading total.
 
 Radios 88 and 126 are excluded from the reading fraction. Two internal transcriptions were made separately before comparison. Neither supplied letter values. For these two texts only, maximize the number of assigned pairs less four per isolated digit, allowing up to three such digits and an unmatched final digit. Keep the first equal-scoring path. Retain single digits as gaps. This chooses positions 71 and 286 in 88 and 173 in 126, counted from one. Alignment uses pair membership, without a language score. The existing alignment rule chooses 75 and 286, and 171 respectively. The boundary choices are uncertain. These are retrospective tests, with no registered holdout.
 
