@@ -47688,9 +47688,9 @@
    },
    "outcome": "attempted, open",
    "repository": "estense",
-   "known": "The 1576 letter of Alfonso II (cc. 76-77) was broken ciphertext-only and read (alfonso1576.html) and has left this entry. The 1559 letter to Bentivoglio (cc. 50-51) is read in part from its contemporary gloss (targets/ercole1559/, not yet written up).",
-   "open": "Ercole II to Bentivoglio, 28 May 1559 (cc. 50-51): read in part, gaps in targets/ercole1559/NOTES.md. Claudio Ariosto, 15 Jul 1559 (c. 1): two lines in a Greek-and-Roman symbol cipher, a different system, not solved. No Este key of 1559 held; ASMo Cifrario buste not online.",
-   "as_of": "2026-11-27"
+   "known": "The 1576 letter of Alfonso II (cc. 76-77) was broken ciphertext-only and read (alfonso1576.html) and has left this entry. The 1559 letter to Bentivoglio (cc. 50-51) is read in part from its contemporary gloss (targets/ercole1559/, not yet written up). Ariosto's c. 1 of 15 Jul 1559 was decoded with Brice Dudout's April key (targets/ariosto1559, Craig Vander Galien, PR #2200, 14 Dec 2026): both external tests failed, so it is decoded, not read; there was no blind July test or human palaeographic review, and no July word is checked independently of the proposed sentence.",
+   "open": "Ercole II to Bentivoglio, 28 May 1559 (cc. 50-51): read in part, gaps in targets/ercole1559/NOTES.md. Claudio Ariosto, 15 Jul 1559 (c. 1): decoded, not read (the April key does not read it; a blind July test and a person's check are open). No Este key of 1559 held; ASMo Cifrario buste not online.",
+   "as_of": "2026-12-14"
   },
   {
    "id": 1567,
@@ -73105,9 +73105,9 @@
    "needs_archive_scan": "no",
    "access_note": "scans on DECODE (free login)",
    "ark": "",
-   "known": "Nothing read. prabal-rje decoded R5445 p. 1 (225 signs, 44 labels) (PR #825, 20 Nov 2026; targets/sforza1597/outside_prabal-rje_2026-11-19/), by his statement with the key he recovered from the ciphertext alone on R5516, R5519 and R5522 of cart. 1598 (entry 2634): decoded, not read. Our own decoder reproduces his decodes. Key not confirmed: no key sheet or clear text checks it, in the review of PR #825 his key scores below a hill-climb on the shuffled signs, and the key table is taken from his own frozen read.",
-   "open": "A reading in sentences (the decodes have no word division). The link to the key of entry 2634 rests on the contributor's statement. R5437, R5443, R5444, R5447 and R5467 are not covered. His rows were not compared with the images.",
-   "as_of": "2026-11-20",
+   "known": "Nothing in this entry is read by a contemporary decipherment. Three different keys now touch its six records, so by the one-key-one-entry rule it should be split (a maintainer task through the catalogue route, not done here): R5447 is read with Alessandro Sforza's own key of 1 Aug 1452 (Cremona, Albertoni 97; targets/alessandrosforza1452, frozen test passed in both blind arms, PR #2297; write-up owed); R5437, R5443, R5444 and R5467 are decoded, not read, with Pietro Cotta's key of 1453 from the same manuscript, applied unchanged after pairing by signature (targets/cotta1453b, PR #2306); R5445 was decoded by prabal-rje (PR #825, 20 Nov 2026; targets/sforza1597/outside_prabal-rje_2026-11-19/) with a key he recovered ciphertext-only on R5516, R5519 and R5522 of cart. 1598 (entry 2634): decoded, not read; his key is not confirmed (it scores below a hill-climb on shuffled signs in the review of PR #825).",
+   "open": "A reading in sentences for R5437, R5443, R5444, R5445 and R5467 (the decodes have no word division); the pairing of letters to Cotta's key rests on signature matching by the contributor; the split of this entry into one entry per key; the link of R5445 to the key of entry 2634 rests on the contributor's statement.",
+   "as_of": "2026-12-14",
    "access": "online",
    "vetting_note": "Vetted 6 Nov 2026 on full DECODE PDFs (account cookie): ciphertext seen, all 115 cart. 1597 key sheets viewed, prior art searched; no key matched to this family yet.",
    "vetting": {
@@ -476169,7 +476169,10 @@
     ]
    },
    "repository": "print",
-   "scored": "vetted"
+   "scored": "vetted",
+   "known": "Decoded, not read (targets/kurgan1920, PR #2282, Craig Vander Galien, 14 Dec 2026): the same transmission survives on seven sheets (A585 and six other copies); a six-digit additive from the Bureau's pencil and a KURGAN-keyed number table decode it to spelled-out numbers, two isolated letters and what looks like a name followed by a date; no sentence forms. The same additive appears on other wires (ragEWHeG, #2169 and #2187).",
+   "open": "The purpose of the message and a reading in sentences; no clear text located.",
+   "as_of": "2026-12-14"
   },
   {
    "id": 9515,
