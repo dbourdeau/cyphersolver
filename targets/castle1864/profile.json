@@ -102,7 +102,7 @@
   "outcome": {
     "class": "read in part",
     "key": "recovered",
-    "method": "read after matching with key from external sources",
+    "method": "read with known key",
     "method_basis": "The codes are Myer's printed alphabets (1868 manual, pp. 68 and 107); every group of the 1865 figures is a letter in the four-element table, and the 1864 stroke assignment was found by exhaustive trial.",
     "key_evidence": "Myer's printed tables give every value; two independent readings of the tables agree on all values used.",
     "key_file": "key.tsv",
@@ -166,7 +166,13 @@
       {
         "doc": "1865p366",
         "label": "1865, p366",
-        "state": "decoded, not read",
+        "state": "read",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2268 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-15",
+          "note": "'mattie promised to b[e] my wife': coherent, one letter supplied (b = before in Myer's abbreviation does not fit, so be); key output reproduced by replay.py; the photograph itself was not seen by the reviewer."
+        },
         "language": "en",
         "transcription": "transcription.tsv",
         "decryption": "decryption.txt",

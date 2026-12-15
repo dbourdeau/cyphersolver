@@ -37,7 +37,7 @@ Every check against the photographs below was made by the two AI readers (Claude
 - **What it did:** it applied the key to the transcription by its own script and got `decryption.txt` exactly, with every group giving a letter. It checked 25 key values against the page images of Myer's pp. 68 and 107 (10 of 10 two-element, 15 of 15 four-element), and all matched. It then read each decryption as sentences.
 - **Result:** 1 November 1864, "... malt liquors": A for the fragment only, with nothing supplied. It is the end of a sentence whose start is unread. 1865, p366, "Mattie promised to b[e] my wife": B, coherent but raw. The e of *be* has to be supplied, and Myer's own abbreviation *b* (before) does not fit. 25 August 1865, p369, "bacco": not readable as a sentence, because one word ending is too short to judge.
 - **Point it raised:** in the 1868 manual the two-element code ends words with 3, 33 and 333. Castle's 1864 strokes use the four-element marks (5) and 5-5-5 instead, as noted above under Method. This changes no letter. The 1864 edition of the manual was not checked.
-- This is our own model check, not a person's review. The `reading_review` field is left to the maintainers.
+- This is our own model check, not a person's review. The maintainers' review of PR #2268 (an AI agent, grade B, not a person) is recorded in `reading_review` for 1865 p366, which is therefore state "read" (6 words, 1 hole, short-text floor); 1 November 1864 and p369 stay "decoded, not read".
 
 ## Remaining gaps
 
