@@ -182,6 +182,12 @@
         "role": "new cipher with solution",
         "note": "first break of Class A catalogue #2542 (Peder Charisius, The Hague, 7 June): dual blind transcription, external key extraction from Klingenberg Journal A (unit 673416), RFC 3161 validation, and dating correction pointing to 1664-1665 (Comte d'Estrades as French ambassador)",
         "date": "2026-12-13"
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "Paul von Klingenberg's marginal glosses on cipher passages in his embassy journal A (1665-1667), TKUA Nederlandene, Arkivalieronline unit 673416",
+        "date": "1666-1667"
       }
     ],
     "gaps": [
@@ -214,9 +220,11 @@
         "translation": "reading_en.md",
         "reading_review": {
           "grade": "B",
-          "by": "Viktor Kvant (AI-assisted reading check)",
+          "by": "PR review of #2207 (AI agent, for the maintainers); not a person",
           "date": "2026-12-15",
-          "note": "Coherent German diplomatic dispatch from Peder Charisius (7 June 1655), RFC 3161 holdout validated via Klingenberg Journal A, translated in reading_en.md."
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Integrated German text in reading_en.md builds coherent sentences with 6 holes in 38 cipher words; decryption.txt is raw and normalised in the reading. Replaces the contributor's own self-graded review, which does not count."
         }
       }
     ]
