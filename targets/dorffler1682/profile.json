@@ -744,6 +744,14 @@
         "date": "2026-12-10",
         "source": "https://github.com/aaymeloglu/unsolved-ciphers/tree/main/dorffler-1690",
         "published": true
+      },
+      {
+        "who": "minimumnz",
+        "role": "solution",
+        "note": "transcription of image 390 right (25 June 1683), decipherment with the original key, German reading and English translation (PR #2418, files in p390/); worked with Gemini 4 Neon (Medium), no person checked the scans",
+        "date": "2026-12-15",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/2418",
+        "published": false
       }
     ],
     "texts": [
@@ -915,7 +923,14 @@
         "read_share": 1.0,
         "cipher_words": 35,
         "holes": 0,
-        "note": "35 cipher words across two passages (13 + 22; clear bridges excluded): 35 of 35 (1.000) literal with zero digit slips and zero unknown codes (34 of 35 = 0.971 if loanword Negotiante without German accusative -n is counted strictly). 223 (wie) occurs in R08 (wiedrigen), confirming key_corrections.tsv. Transcribed and read by minimumnz with Gemini 4 Neon (Medium); no person checked the scans."
+        "note": "35 cipher words across two passages (13 + 22; clear bridges excluded): 35 of 35 (1.000) literal with zero digit slips and zero unknown codes (34 of 35 = 0.971 if loanword Negotiante without German accusative -n is counted strictly). 223 (wie) occurs in R08 (wiedrigen), confirming key_corrections.tsv. Transcribed and read by minimumnz with Gemini 4 Neon (Medium); no person checked the scans.",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #2418 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-15",
+          "reader_kind": "model",
+          "note": "Read the German as sentences against the decryption, the key and the translation: it construes. German construes (der Cuhrländische Chwalkowski, welcher letztere mehr einen Espion dess Brandenburgschen Hofs als einen Negotiante für seinen Principal abgiebt; ... bey diesem Hofe was fruchtbarliches verrichtet haben wolten, müste alle Gelegenheit einigen Esclat zu machen ... evitiret werden). It is a short passage (35 words). Not a person's check."
+        }
       }
     ],
     "key_file": [
