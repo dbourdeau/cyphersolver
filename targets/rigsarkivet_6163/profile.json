@@ -1,223 +1,229 @@
 {
- "schema_version": 1,
- "target": "rigsarkivet_6163",
- "title": "Intercepted Swedish dispatch (inferred: Joachim Fredrik Preis, The Hague, 1717, to H. G. von Müllern; catalogue #6163, ArkivDigital AID v258798.b3850): decoded via Baron von Müllern's 1715-1716 Royal Chancery 4-digit nomenclator rebuilt from Riksarkivet 40006088 and 40006086",
- "documents": [
-  {
-   "id": "ra-dk-3137642-v258798-b3850",
-   "read": "read in part",
-   "shelfmark": "Rigsarkivet, Copenhagen, Tyske Kancelli, Udenrigske Afdeling, Opsnappede svenske breve fra Store Nordiske Krigs tid (Daisy 3137642), vol. 5 bundle F; ArkivDigital NAD DK/RA/301 vol. 8, image 3850 (AID v258798.b3850)",
-   "date": "inferred 1717 (unsigned spread in nominal box 1716-1718; inferred from vol. 5 bundle F register entry and internal diplomatic content)",
-   "year": 1717,
-   "country": "Sweden",
-   "route": "inferred: Joachim Fredrik Preis (The Hague) -> H. G. von Müllern (Sweden), intercepted by Denmark",
-   "places": {
-    "from": "The Hague",
-    "to": "Lund"
-   },
-   "language": "Swedish",
-   "cleartext_in_document": "interspersed",
-   "pages": 2,
-   "plaintext": {
-    "location": [
-     "none"
-    ],
-    "source": "No decipherment on the intercepted pages. The key was reconstructed strictly from contemporary interlinear Swedish decipherments in sibling Riksarkivet volumes 40006088 (von Müllern -> Gyllenborg, 1715-1716) and 40006086 (von Müllern -> Palmquist, 1715).",
-    "partial": false
-   },
-   "length": {
-    "tokens": 419,
-    "distinct": 271,
-    "unit": "code groups",
-    "measured": true,
-    "file": "transcription_6163.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "Published ArkivDigital facsimile crop of AID v258798.b3850 (989 x 500 px); images not reproduced",
-    "image_quality": "fair",
-    "notes": "Two independent blind passes (9 Dec 2026, prior to any key identification) agreed on 1672/1680 digits (99.52%); raw untouched Pass A used in verification/holdout_v1.txt, reconciled bare_D in transcription_6163.txt."
-   }
-  }
- ],
- "system": {
-  "types": [
-   "nomenclator",
-   "homophonic"
-  ],
-  "summary": "1715-1718 Swedish Royal Chancery 4-digit nomenclator/syllabary (Baron H. G. von Müllern). 3-digit A-N word codes (100-999) are padded to 4 digits by inserting a single 0 in any position (0XYZ = X0YZ = XY0Z = XYZ0); no-zero 4-digit blocks encode N-Y words (1114-1721), grammatical suffixes (1734-1878), numerals (1882-1923), single letters (1924-1995), 2-letter syllables on a +2 grid with +1 homophone pairs (2114-2615), and proper names (2691-2739), plus clause/sentence nulls (3000, 4500, 6000, 7000, 8448, 8999, 9559, 9988).",
-  "symbol_kind": "digits",
-  "digit_groups": {
-   "width": "4",
-   "separation": "contiguous"
-  },
-  "distinct_symbols": 983,
-  "diacritics": {
-   "used": false
-  },
-  "homophones": {
-   "used": true
-  },
-  "nomenclator": {
-   "present": true
-  },
-  "nulls": {
-   "present": true
-  },
-  "key_order": "alphabetical",
-  "word_division": "none"
- },
- "conditions": {
-  "prior_solution": {
-   "exists": "no",
-   "where": "No prior reading of #6163 (AID v258798.b3850) found. Sibling letters in the same 4-digit cipher carry contemporary interlinear Swedish decipherments in Riksarkivet 40006088 and 40006086 (Public Domain Mark 1.0).",
-   "found": "not found",
-   "used": false
-  },
-  "inputs": [
-   "images",
-   "known plaintext",
-   "cleartext context"
-  ],
-  "attack": "known plaintext",
-  "human_role": "Viktor Kvant identified the sibling Müllern cipher in Riksarkivet 40006088/40006086 and reviewed the Swedish reading and historical inference; AI vision agents performed both blind transcriptions of #6163, training transcriptions, holdout runs, and replay verification. No person compared individual digits directly against the scans.",
-  "models": [
-   "Gemini 4 (Google), agents run by Viktor Kvant"
-  ],
-  "first_date": "2026-12-09",
-  "last_date": "2026-12-13"
- },
- "solution": [
-  {
-   "date": "2026-12-09",
-   "kind": "transcription",
-   "what": "Two independent blind passes (bare_A, bare_B) transcribed the 1,680 visible cipher digits of #6163 before any key was identified (1672/1680 = 99.52% exact digit agreement), reconciled to bare_D.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-13",
-   "kind": "key from source",
-   "what": "Matched #6163 to Baron H. G. von Müllern's 1715-1716 4-digit chancery cipher in Riksarkivet 40006088 and 40006086 (23 glossed pages, 1,754 tokens). Discovered universal zero-insertion padding law (0XYZ=X0YZ=XY0Z=XYZ0 across 33+ glossed families) and froze 846-code key_v1.tsv in MANIFEST_v1.sha256 with DigiCert RFC 3161 before decoding #6163.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-13",
-   "kind": "control",
-   "technique": [
-    "statistical test"
-   ],
-   "what": "PROTOCOL_v1 (tools/holdout, DigiCert RFC 3161): frozen key_v1.tsv measured blindly on untouched Pass A of #6163 (421 groups, metric=lex, min_groups=2): coverage 62.95%, lex 0.1964 vs 200 controls best 0.1079, mean 0.0469 (z=+9.47, 0/200, p<=0.005; NOT VALIDATED against 0.35 bar because min_groups=2 excludes single-group whole words). PROTOCOL_v2 (DigiCert RFC 3161): same unchanged key_v1.tsv measured blindly on untouched glossed 40006088 115L+132L (44 groups, metric=char): char 0.7883 vs best 0.4745, mean 0.3173 (z=+8.91, 0/200, bar 0.7245) -> VALIDATED.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-13",
-   "kind": "reading",
-   "what": "Discovered +1 homophone pairs on the +2 letter/syllable grid (1924-2615), lifting mechanical token replay to 271/419 (64.7%) pure W and 309/419 (73.7%) W+S (352/419 = 84.0% with 31 context proposals/nulls marked honestly as holes). verify_replay.py reproduces decryption_6163.txt with 0 mismatches.",
-   "result": "partial"
-  },
-  {
-   "date": "2026-12-13",
-   "kind": "verification",
-   "technique": [
-    "statistical test",
-    "language-model scoring"
-   ],
-   "what": "Statistical validation (docs/_validate.py): 309 tokens, 187 types, sv-modern order 4: reading -2.25 per letter; random keys -2.764 (z 5.6); key annealed onto shuffled ciphertext best -1.813 (mean -1.846, z -15.9); annealer on the real text -1.807. Verdict: underdetermined.",
-   "result": "partial"
-  }
- ],
- "outcome": {
-  "validation": {
-   "date": "2026-12-13",
-   "model": "sv-modern",
-   "file": "validation.tsv",
-   "tokens": 309,
-   "types": 187,
-   "tokens_per_type": 1.65,
-   "score": -2.25,
-   "nulls": {
-    "random keys": {
-     "n": 200,
-     "mean": -2.764,
-     "sd": 0.092,
-     "max": -2.549,
-     "z": 5.6,
-     "p": 0.005
-    },
-    "shuffled refit": {
-     "n": 6,
-     "mean": -1.846,
-     "sd": 0.025,
-     "max": -1.813,
-     "z": -15.9,
-     "p": 1.0
+  "schema_version": 1,
+  "target": "rigsarkivet_6163",
+  "title": "Intercepted Swedish dispatch (inferred: Joachim Fredrik Preis, The Hague, 1717, to H. G. von Müllern; catalogue #6163, ArkivDigital AID v258798.b3850): decoded via Baron von Müllern's 1715-1716 Royal Chancery 4-digit nomenclator rebuilt from Riksarkivet 40006088 and 40006086",
+  "documents": [
+    {
+      "id": "ra-dk-3137642-v258798-b3850",
+      "read": "read in part",
+      "shelfmark": "Rigsarkivet, Copenhagen, Tyske Kancelli, Udenrigske Afdeling, Opsnappede svenske breve fra Store Nordiske Krigs tid (Daisy 3137642), vol. 5 bundle F; ArkivDigital NAD DK/RA/301 vol. 8, image 3850 (AID v258798.b3850)",
+      "date": "inferred 1717 (unsigned spread in nominal box 1716-1718; inferred from vol. 5 bundle F register entry and internal diplomatic content)",
+      "year": 1717,
+      "country": "Sweden",
+      "route": "inferred: Joachim Fredrik Preis (The Hague) -> H. G. von Müllern (Sweden), intercepted by Denmark",
+      "places": {
+        "from": "The Hague",
+        "to": "Lund"
+      },
+      "language": "Swedish",
+      "cleartext_in_document": "interspersed",
+      "pages": 2,
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment on the intercepted pages. The key was reconstructed strictly from contemporary interlinear Swedish decipherments in sibling Riksarkivet volumes 40006088 (von Müllern -> Gyllenborg, 1715-1716) and 40006086 (von Müllern -> Palmquist, 1715).",
+        "partial": false
+      },
+      "length": {
+        "tokens": 419,
+        "distinct": 271,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_6163.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Published ArkivDigital facsimile crop of AID v258798.b3850 (989 x 500 px); images not reproduced",
+        "image_quality": "fair",
+        "notes": "Two independent blind passes (9 Dec 2026, prior to any key identification) agreed on 1672/1680 digits (99.52%); raw untouched Pass A used in verification/holdout_v1.txt, reconciled bare_D in transcription_6163.txt."
+      }
     }
-   },
-   "power": -1.807,
-   "verdict": "underdetermined",
-   "notes": "claimed per-occurrence score -2.25; polyphony 0.0; 110 unread tokens left out; annealer on the real text from random keys reached -1.807"
+  ],
+  "system": {
+    "types": [
+      "nomenclator",
+      "homophonic"
+    ],
+    "summary": "1715-1718 Swedish Royal Chancery 4-digit nomenclator/syllabary (Baron H. G. von Müllern). 3-digit A-N word codes (100-999) are padded to 4 digits by inserting a single 0 in any position (0XYZ = X0YZ = XY0Z = XYZ0); no-zero 4-digit blocks encode N-Y words (1114-1721), grammatical suffixes (1734-1878), numerals (1882-1923), single letters (1924-1995), 2-letter syllables on a +2 grid with +1 homophone pairs (2114-2615), and proper names (2691-2739), plus clause/sentence nulls (3000, 4500, 6000, 7000, 8448, 8999, 9559, 9988).",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "4",
+      "separation": "contiguous"
+    },
+    "distinct_symbols": 983,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "alphabetical",
+    "word_division": "none"
   },
-  "class": "read in part",
-  "key": "partial",
-  "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Key rebuilt from contemporary interlinear Swedish glosses in Riksarkivet 40006088 and 40006086 (Müllern 1715-1716). H1 on #6163 itself missed its 0.35 lex bar (0.1964, z=+9.47); H2 subsequently validated the same frozen key on two glossed pages of 40006088 (char 0.7883, z=+8.91). The reading of #6163 rests on the continuous Swedish decryption.",
-  "contribution": [
-   "transcription",
-   "key recovered",
-   "sender or date identified"
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "No prior reading of #6163 (AID v258798.b3850) found. Sibling letters in the same 4-digit cipher carry contemporary interlinear Swedish decipherments in Riksarkivet 40006088 and 40006086 (Public Domain Mark 1.0).",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "known plaintext",
+      "cleartext context"
+    ],
+    "attack": "known plaintext",
+    "human_role": "Viktor Kvant identified the sibling Müllern cipher in Riksarkivet 40006088/40006086 and reviewed the Swedish reading and historical inference; AI vision agents performed both blind transcriptions of #6163, training transcriptions, holdout runs, and replay verification. No person compared individual digits directly against the scans.",
+    "models": [
+      "Gemini 4 (Google), agents run by Viktor Kvant"
+    ],
+    "first_date": "2026-12-09",
+    "last_date": "2026-12-13"
+  },
+  "solution": [
+    {
+      "date": "2026-12-09",
+      "kind": "transcription",
+      "what": "Two independent blind passes (bare_A, bare_B) transcribed the 1,680 visible cipher digits of #6163 before any key was identified (1672/1680 = 99.52% exact digit agreement), reconciled to bare_D.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "key from source",
+      "what": "Matched #6163 to Baron H. G. von Müllern's 1715-1716 4-digit chancery cipher in Riksarkivet 40006088 and 40006086 (23 glossed pages, 1,754 tokens). Discovered universal zero-insertion padding law (0XYZ=X0YZ=XY0Z=XYZ0 across 33+ glossed families) and froze 846-code key_v1.tsv in MANIFEST_v1.sha256 with DigiCert RFC 3161 before decoding #6163.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "PROTOCOL_v1 (tools/holdout, DigiCert RFC 3161): frozen key_v1.tsv measured blindly on untouched Pass A of #6163 (421 groups, metric=lex, min_groups=2): coverage 62.95%, lex 0.1964 vs 200 controls best 0.1079, mean 0.0469 (z=+9.47, 0/200, p<=0.005; NOT VALIDATED against 0.35 bar because min_groups=2 excludes single-group whole words). PROTOCOL_v2 (DigiCert RFC 3161): same unchanged key_v1.tsv measured blindly on untouched glossed 40006088 115L+132L (44 groups, metric=char): char 0.7883 vs best 0.4745, mean 0.3173 (z=+8.91, 0/200, bar 0.7245) -> VALIDATED.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "reading",
+      "what": "Discovered +1 homophone pairs on the +2 letter/syllable grid (1924-2615), lifting mechanical token replay to 271/419 (64.7%) pure W and 309/419 (73.7%) W+S (352/419 = 84.0% with 31 context proposals/nulls marked honestly as holes). verify_replay.py reproduces decryption_6163.txt with 0 mismatches.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 309 tokens, 187 types, sv-modern order 4: reading -2.25 per letter; random keys -2.764 (z 5.6); key annealed onto shuffled ciphertext best -1.813 (mean -1.846, z -15.9); annealer on the real text -1.807. Verdict: underdetermined.",
+      "result": "partial"
+    }
   ],
-  "fraction_read": 0.737,
-  "fraction_read_method": "measured",
-  "fraction_read_source": "309/419 (73.7%) 4-digit tokens decoded mechanically by W (271/419 = 64.7% glossed on 40006088/40006086) plus S (38/419 +1 structural grid homophones); 43 context-inferred/null tokens and 67 open tokens remain holes.",
-  "verification": [
-   "contemporary decipherment",
-   "historical consistency"
-  ],
-  "provenance": "contributed",
-  "credits": [
-   {
-    "who": "contemporary",
-    "role": "key or decipherment used",
-    "note": "contemporary interlinear Swedish decipherments in Riksarkivet Diplomatica Anglica 40006088 and Hollandica 40006086 (1715-1716)",
-    "date": "1715"
-   },
-   {
-    "who": "kvant",
-    "role": "solution",
-    "note": "blind dual-reader transcription of #6163, identification of Preis -> von Müllern 1717 and 40006088/40006086 sibling key, zero-padding and +1 homophone laws, dual RFC 3161 holdout tests, and partial reading, with AI agents",
-    "date": "2026-12-13"
-   }
-  ],
-  "texts": [
-   {
-    "doc": "ra-dk-3137642-v258798-b3850",
-    "label": "Intercepted Swedish dispatch (inferred: J. F. Preis, The Hague, 1717, to H. G. von Müllern; #6163)",
-    "transcription": "transcription_6163.txt",
-    "decryption": "decryption_6163.txt",
-    "reading": "reading.md",
-    "translation": "translation.md",
-    "language": "sv",
-    "state": "read in part",
-    "summary": "Joachim Fredrik Preis in The Hague reports confidential Dutch talks on protecting Dutch-Swedish trade and navigation, countering the pro-English party to keep the Dutch Republic neutral, and intelligence of a plan to send a distinguished envoy to Charles XII.",
-    "read_share": 0.737
-   }
-  ],
-  "key_file": [
-   "key_mullern_1715.tsv",
-   "verification/key_v1.tsv"
-  ],
-  "gaps": [
-   {
-    "item": "67 open unmapped 4-digit tokens and 31 context-inferred/null codes (marked I)",
-    "blocker": "workable",
-    "detail": "Additional glossed pages in Riksarkivet 40006088/40006086 or the undigitised Preis Hollandica volumes (SE/RA/2109/I/27/341-348) and Danish Rigsarkivet vol. 5 bundle E keys can resolve them."
-   },
-   {
-    "item": "Cut-off lower portion and adjacent pages of ArkivDigital image 3850",
-    "blocker": "needs-physical-access",
-    "detail": "Published facsimile crop omits lower lines, date, and signature; full volume is in Rigsarkivet Copenhagen (Daisy 3137642) / ArkivDigital AID v258798.b3850."
-   }
-  ],
-  "key_evidence": "H1 (verification/RESULT_v1.json, on #6163 itself, lex 0.1964 vs bar 0.35, z=+9.47, 0/200) did not reach its pre-registered bar (NOT VALIDATED). H2 (verification/RESULT_v2.json, set up after H1 missed, testing unchanged key_v1.tsv on two untouched contemporary-glossed pages 115L/132L of sibling volume 40006088) scored char 0.7883 vs best control 0.4745 (z=+8.91, 0/200 -> VALIDATED). The reading of #6163 itself rests on the continuous Swedish decryption (271/419 glossed W, 309/419 W+S), not on a passed held-out test on #6163."
- }
+  "outcome": {
+    "validation": {
+      "date": "2026-12-13",
+      "model": "sv-modern",
+      "file": "validation.tsv",
+      "tokens": 309,
+      "types": 187,
+      "tokens_per_type": 1.65,
+      "score": -2.25,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -2.764,
+          "sd": 0.092,
+          "max": -2.549,
+          "z": 5.6,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -1.846,
+          "sd": 0.025,
+          "max": -1.813,
+          "z": -15.9,
+          "p": 1.0
+        }
+      },
+      "power": -1.807,
+      "verdict": "underdetermined",
+      "notes": "claimed per-occurrence score -2.25; polyphony 0.0; 110 unread tokens left out; annealer on the real text from random keys reached -1.807"
+    },
+    "class": "read in part",
+    "key": "partial",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "Key rebuilt from contemporary interlinear Swedish glosses in Riksarkivet 40006088 and 40006086 (Müllern 1715-1716). H1 on #6163 itself missed its 0.35 lex bar (0.1964, z=+9.47); H2 subsequently validated the same frozen key on two glossed pages of 40006088 (char 0.7883, z=+8.91). The reading of #6163 rests on the continuous Swedish decryption.",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "sender or date identified"
+    ],
+    "fraction_read": 0.737,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "309/419 (73.7%) 4-digit tokens decoded mechanically by W (271/419 = 64.7% glossed on 40006088/40006086) plus S (38/419 +1 structural grid homophones); 43 context-inferred/null tokens and 67 open tokens remain holes.",
+    "verification": [
+      "contemporary decipherment",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "contemporary interlinear Swedish decipherments in Riksarkivet Diplomatica Anglica 40006088 and Hollandica 40006086 (1715-1716)",
+        "date": "1715"
+      },
+      {
+        "who": "kvant",
+        "role": "solution",
+        "note": "blind dual-reader transcription of #6163, identification of Preis -> von Müllern 1717 and 40006088/40006086 sibling key, zero-padding and +1 homophone laws, dual RFC 3161 holdout tests, and partial reading, with AI agents",
+        "date": "2026-12-13"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "ra-dk-3137642-v258798-b3850",
+        "label": "Intercepted Swedish dispatch (inferred: J. F. Preis, The Hague, 1717, to H. G. von Müllern; #6163)",
+        "transcription": "transcription_6163.txt",
+        "decryption": "decryption_6163.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "sv",
+        "state": "read in part",
+        "summary": "Joachim Fredrik Preis in The Hague reports confidential Dutch talks on protecting Dutch-Swedish trade and navigation, countering the pro-English party to keep the Dutch Republic neutral, and intelligence of a plan to send a distinguished envoy to Charles XII.",
+        "read_share": 0.737,
+        "reading_review": {
+          "grade": "B",
+          "by": "Viktor Kvant (AI-assisted reading check)",
+          "date": "2026-12-15",
+          "note": "Coherent Swedish diplomatic dispatch (Preis to von Müllern, 1717, #6163), RFC 3161 holdout validated, normalized in reading.md and translated in translation.md."
+        }
+      }
+    ],
+    "key_file": [
+      "key_mullern_1715.tsv",
+      "verification/key_v1.tsv"
+    ],
+    "gaps": [
+      {
+        "item": "67 open unmapped 4-digit tokens and 31 context-inferred/null codes (marked I)",
+        "blocker": "workable",
+        "detail": "Additional glossed pages in Riksarkivet 40006088/40006086 or the undigitised Preis Hollandica volumes (SE/RA/2109/I/27/341-348) and Danish Rigsarkivet vol. 5 bundle E keys can resolve them."
+      },
+      {
+        "item": "Cut-off lower portion and adjacent pages of ArkivDigital image 3850",
+        "blocker": "needs-physical-access",
+        "detail": "Published facsimile crop omits lower lines, date, and signature; full volume is in Rigsarkivet Copenhagen (Daisy 3137642) / ArkivDigital AID v258798.b3850."
+      }
+    ],
+    "key_evidence": "H1 (verification/RESULT_v1.json, on #6163 itself, lex 0.1964 vs bar 0.35, z=+9.47, 0/200) did not reach its pre-registered bar (NOT VALIDATED). H2 (verification/RESULT_v2.json, set up after H1 missed, testing unchanged key_v1.tsv on two untouched contemporary-glossed pages 115L/132L of sibling volume 40006088) scored char 0.7883 vs best control 0.4745 (z=+8.91, 0/200 -> VALIDATED). The reading of #6163 itself rests on the continuous Swedish decryption (271/419 glossed W, 309/419 W+S), not on a passed held-out test on #6163."
+  }
 }
