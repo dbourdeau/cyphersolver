@@ -92,6 +92,33 @@ the SHA-256 list); the script was not run and neither file is kept here. The tar
   same address lines. A contact sheet confirms layout and heading, not code-for-code identity, so the gap stays listed.
 - The earlier results (SM 0.7197 on 00177 with the 261-code key, the code-level count above) are kept as history.
 
+## Second held-out page, a bare Duplicat (13 Dec 2026)
+
+Contributed by William L. L. Williams V (GitHub willwilliams111), with Google Gemini; checked with Claude.
+
+- **Page.** R0003897_00041 left (0041L): a bare page, no gloss, 13 rows, 232 four-digit codes and 28 one-digit nulls
+  (`blind_bare_0041L.txt`, `verification/holdout_bare_0041L.txt`). Its original is 0038L, glossed in Stockholm; the gloss
+  of the shared 210-code span is `verification/holdout_reference_0038L.txt`.
+- **The frozen v1 key (Kvant's, RFC 3161 stamp of 13 Dec 2026, before this work) on this page:** coverage 0.862 of the
+  210 codes, SequenceMatcher 0.870 against the 0038L gloss (Swedish letters 0.868), best of 200 shuffled controls
+  0.288, z +16.7; bar 0.80 (the bar of PROTOCOL_v1). **This is a second held-out pass of the v1 key on a page it was not
+  built from.** Like N:o 3, the page has a glossed twin, so it reads nothing new: the class stays "not read".
+- **key v2** (`key_celsing_1763_v2.tsv` = `verification/key_v2.tsv`, 438 entries): v1 plus 18 codes seen at least twice
+  on three further glossed pages (0005L, 0023L, 0117L; `training_new_pages_v2.txt`) and four boundary corrections (1036,
+  1083, 1521, 2134). On 0041L: coverage 0.891, SM 0.879, controls best 0.277, z +18.0. Its freeze
+  (`verification/MANIFEST_v2.sha256`, PROTOCOL_v2 "frozen 03:21:40Z") is the contributor's record only, with no
+  timestamp token, so the v1 figure above is the one that rests on a stamp.
+- **Reproduce:** `python3 targets/celsing1763/verify_replay_v3.py` (checks the v2 manifest, then prints both keys'
+  figures; output reproduced here).
+- **Checked on the images here** (IIIF at 3000 px): 0041L rows 1-3 and 9-12, digit for digit as transcribed; 0038L
+  gloss lines 1-4 as in the reference file, and its first digit rows continue the same code stream as 0041L row 1
+  (code for code over the part compared). The rest of 0041L and the other twin pairs were not checked here.
+- **Twins.** The contributor sampled three Duplicat/original pairs at 2,800-3,200 px (0005L/0007L, 0023L/0025L,
+  0038L/0041L): the same code stream, differing in line breaks, a few one-digit nulls, one copyist slip and three
+  homophone swaps. Checked here for 0038L/0041L only.
+- **Siblings.** Turcica I/11/44-45 (R0003898, R0003899): the manifests, info.json and images return HTTP 400 (contributor,
+  13 Dec 2026); not digitised in open IIIF.
+
 ## Prior art and overlap
 
 - This repository: no target, catalogue entry or lead for R0003897 or SE/RA/2119/2119.1/I/11/43. The `hopken1739`
@@ -112,31 +139,34 @@ the SHA-256 list); the script was not run and neither file is kept here. The tar
 - partial key - blocker: workable; the 420-code key (13 Dec 2026) covers 520 of 566 codes on N:o 3; the 46 rare and
   proper-name codes are open, and the rest of the glossed pages of R0003897 (217 images) are not used; extend the table,
   then test on a page frozen beforehand
-- the unglossed Duplicats and any bare cipher in R0003897 - blocker: workable; his contact-sheet audit says all 21 are
-  copies of glossed originals; checked here for N:o 3 (0016 and 0019) only, not code for code; sample the twins
+- the unglossed Duplicats and any bare cipher in R0003897 - blocker: workable; all 21 reported as copies of glossed
+  originals; three pairs sampled code for code by the contributor (13 Dec 2026), 0038L/0041L checked here in part; no
+  bare-only dispatch is known in R0003897, so a reading of new text needs a sibling volume
 - the 1763 key "Med chiffernyckel" in Celsing's papers (SE/RA/721512/II/II) - blocker: needs-physical-access; not
   digitised per issue #208
 - prior art in DECODE, Tomokiyo, Lasry, editions - blocker: workable; DECODE needs a login, the others not searched
 
 ## Escalation
 
-- [ ] siblings: Turcica I/11/44-45 (Celsing 1764-66, R0003898-R0003899) not opened; the rest of R0003897 not paged.
+- [ ] siblings: Turcica I/11/44-45 (Celsing 1764-66, R0003898-R0003899) return HTTP 400 (13 Dec 2026); not digitised in open IIIF.
 - [x] clear-pages: the interlinear glosses are the clear text of every page worked (his alignment; replayed here).
 - [ ] known-keys: the Celsing keys in SE/RA/721512 not digitised; not compared.
 - [ ] print: not searched.
 - [x] key-rebuild: done 13 Dec 2026 (contributor, 420 codes, frozen holdout on glossed N:o 3 passed its bar); not reproducible from the repository.
-- [ ] retry: on an unglossed page, once the Duplicat pairing is sampled.
+- [x] retry: the v1 key on the bare Duplicat 0041L (13 Dec 2026): SM 0.870 against its original's gloss, bar 0.80.
 
 ## Transcription doubts
 
 - the two digits where his readers disagreed (00009 left and right; resolved by him at 6x zoom) - read: as in corpus D;
   checked: not checked here
 - 00177 rows 1-2, 00189 rows 2-3 - read: as in corpus D; checked: image (11 Dec 2026), agree digit for digit
+- 0041L rows 1-3 and 9-12 - read: as in blind_bare_0041L.txt; checked: image (13 Dec 2026), agree digit for digit
 - the other rows - not checked here
 
 ## Credits
 
 Viktor Kvant (Precatio), with AI agents: transcription (two readers and adjudication), the segmentation rule, the key
-from the glosses, the held-out tests and the blind control. The replay, the code-level count, the note on the gloss rows
+from the glosses, the held-out tests and the blind control. William L. L. Williams V (willwilliams111), with Google
+Gemini and Claude: the bare 0041L transcription and second held-out test, key v2, the twin sampling (13 Dec 2026). The replay, the code-level count, the note on the gloss rows
 running ahead (00176 foot line, 00009 left) and the overlap check were made here (Claude, AI agent, for the maintainer,
 11 Dec 2026).

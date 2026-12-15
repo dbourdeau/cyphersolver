@@ -56,6 +56,12 @@ he filed as sheet v12 in `targets/madero1911/` (PR #1654); the round-32 review (
 
 Catalogue 1462 (Daniel Bourdeau) pointed to the key cards CMXV.16.1557.1 and the typed decipherments CMXV.18.1795.1. Two telegrams of the fonds were read before with other cards of the same box: CMXV.15.1420.3-6 by William Echols with the Hernández card (`../hernandez1911/`, issue #351) and CMXV.18.1770.2-4 by Prabal Gupta with the "Herrera. Moreno." card (`../mexico1911/`, issue #330). This telegram uses neither of those cards.
 
+## One wire of 19 April 1911 in CMXV.16.1561.12-13 (issue 2215, 14 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all internal) pointed to the wire of 19 April 1911 from Francisco Vázquez Gómez (Washington) to Madero, care of Federico González Garza in El Paso, received at 4:08 p.m., which the CEHM lists as partly read (CMXV.16.1561.12-13) and which Vázquez Gómez gives in his *Memorias políticas 1909-1913*, part I, chapter XI (armistice section; antorcha.net, the text was not opened here). With `key.tsv` (the Clave G.A. card, transcribed by Dudout), pairs of the groups IEGBT AZLWF COGLP YTLWO give IE GB TA ZL WF CO GL PY TL WO = *armisticit* (one letter off the memoir's *armisticio*, o written t); PNIBK FIEMS give *de paz* and GOWBT HZOCQ give *trato* (the memoir has *tratos*). Reproduced here by hand from the card. He says the references to Chihuahua, Sonora, Coahuila, peace terms and commissions follow in the same order; that was not checked here.
+
+This is recorded as the sender's version of the wire, decoded in part (three words and *armisticio*), with the rest of the lot open. The telegram is not transcribed in full in this folder, so it is not in the word count above (39 of 41 words) and the class stays read in part. Credit: Craig Vander Galien (pointer to the wire and the memoir, application of the card), Brice Dudout (the card).
+
 ## Remaining gaps
 
 - "Ag": the letters are certain, the person is not identified - blocker: needs-physical-access; the period sources that might name him (the recipients' papers, Narváez 2011 and 2019) were not searched

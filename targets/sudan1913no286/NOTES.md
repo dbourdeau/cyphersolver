@@ -1,6 +1,6 @@
 # The Governor-General’s office to Stack, 16 May 1913
 
-Status in progress. This entry records a key reconstructed from an adjacent clear copy. It does not claim an independent reading.
+Status: in progress. This entry records a key reconstructed from an adjacent clear copy. It does not claim an independent reading.
 
 The [Abbas Hilmi II papers](https://n2t.durham.ac.uk/ark:/32150/t1mh128nf091.html) preserve the enciphered telegram and a separate contemporary clear copy. The clerks supplied the plaintext. Daniel Bourdeau and an AI reader identified the pair in the [Durham survey](https://github.com/dbourdeau/cyphersolver/tree/main/research/sweep_2026-11-15_wave15_arabic2), lead 2900. Andrew Beling and AI agents recovered the reciprocal exchanges by comparing the two witnesses. Sol high is an AI model used for the independent image checks. The originals are held by Durham University Library and credited to the Mohamed Ali Foundation. The frame numbers below start at zero.
 
