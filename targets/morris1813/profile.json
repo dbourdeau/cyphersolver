@@ -1062,6 +1062,12 @@
    "kind": "reading",
    "what": "Regrade of the 1457 group of No. 18 (daily becoming more universal) from [?more] to read, approved by Daniel Bourdeau on the No. 27 precedent: Morris writes 1457 for more in both copies of No. 27 (125.00, 192.04, more certain, counted as read) and Woolfley's print has more universal. Reading file, word_share.txt and the hash in beling/SHA256SUMS.txt updated; word_share.py recomputed. No. 18 303 of 308 (0.984) -> 304 of 308 (0.987); twelve letters 2,261 words 18 -> 17 holes; thirteen texts 2,611 words, 28 -> 27 holes, 0.989 -> 0.990",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "what": "Escalation record for the read-in-part stop rule: all six steps were already recorded; the remaining gaps labelled open-codes (1569, 209.13 and 572.1101 read from context, the No. 27 groups 1466 and 1407, the coded 1520, Claiborne's 1077 for tro-) are encoder slips or private usages that the complete code sheet (WE028) has no other value for, so they were reclassified no-key-material, with the Historical Society of Pennsylvania copybook as the one route left. No new reading and no count changed.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -1284,7 +1290,7 @@
    },
    {
    "item": "other words read from context where Morris's group does not give the word wanted, counted as holes: 1569 for United States (No. 26), 209.13, 572.1101 (No. 19), and the inferred words of the PR #200 letters and frame 0039",
-    "blocker": "open-codes",
+    "blocker": "no-key-material",
     "detail": "the key sheet is complete for these numbers; they are slips or private usages of the writer, and each needs another occurrence or a clear copy to settle"
    },
    {
@@ -1294,7 +1300,7 @@
    },
    {
     "item": "Claiborne, 24 Oct 1805: troops written 1077 603 three times; 1077 is tra on the code sheet, which has no tro",
-    "blocker": "open-codes",
+    "blocker": "no-key-material",
     "detail": "a substitution by Claiborne's clerk; no key entry settles it"
    },
    {
@@ -1304,7 +1310,7 @@
    },
    {
     "item": "No. 27 (24 March 1815): 1466, marked 1407 and the word after while",
-    "blocker": "open-codes",
+    "blocker": "no-key-material",
     "detail": "C leaves the first group unglossed, labels the second cypher unintelligible and has heavy ink over the proposed those. See beling/letters/1815-03-24/third_copy.md."
    }
   ],

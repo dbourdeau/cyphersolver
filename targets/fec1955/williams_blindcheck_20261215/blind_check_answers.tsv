@@ -1,0 +1,12 @@
+sheet	item_no	reader	item	kind	what	answer	expected	this_target
+MF	1	1	m_questa	test	mazzini: Inf. I.5 first word in Mazzini's 1842 edition	Questa	Questa	no (mazzini1859_lugano)
+MF	2	1	f_170	test	fec: MUN-196 clear amount 170.22	ONESEVENZERO PD TWOTWO	ONESEVENZERO PD TWOTWO	yes
+MF	3	1	m_rinova	control	mazzini: Inf. I.6 word (control)	rinova	rinova	no (mazzini1859_lugano)
+MF	4	1	f_100k	test	fec: MUN-9 pencil decode of LOBO SLAVE ARZA	100,000	100,000	yes
+MF	5	1	m_chivi	test	mazzini: Inf. I.8 in 1842 edition	ch' ivi	ch' ivi	no (mazzini1859_lugano)
+MF	6	1	f_diff	test	fec: NYC-128 difference 170.22 in code words	SLAVE SINHA PAUL AND MOGUL BURNS	SLAVE SINHA PAUL AND MOGUL BURNS	yes
+MF	7	1	m_tanta	control	mazzini: Inf. I.7 first word (letter not used by p.216; control)	Tanta	Tanta	no (mazzini1859_lugano)
+MF	8	1	f_18m	test	fec: MUN-9 pencil decode of SANCHO HOWE TUAN ARZA	1,800,000	1,800,000	yes
+MF	9	1	m_chio	test	mazzini: Inf. I.13 in 1842 edition	ch' io	ch' io	no (mazzini1859_lugano)
+MF	10	1	f_145	test	fec: MUN-196 clear amount 145.83	ONEFOURFIVE PD EIGHTTHREE	ONEFOURFIVE PD EIGHTTHREE	yes
+MF	11	1	f_slkm	test	fec: NYC-128 145.83 in code words	SLAVE KIRBY MILNE AND TUAN EBAN	SLAVE KIRBY MILNE AND TUAN EBAN	yes
