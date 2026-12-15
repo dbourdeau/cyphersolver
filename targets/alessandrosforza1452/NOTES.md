@@ -1,6 +1,6 @@
 # alessandrosforza1452: Alessandro Sforza's cipher postscript signed "Idem A. Sfortia" (Milan State Archives, Carteggio Visconteo-Sforzesco cart. 1597 no. 140; DECODE R5447), read with his key of 1 August 1452 in Cremona, ms. Albertoni 97
 
-Status: read with the key of 1 Aug 1452 (reading_review added by the maintainers' PR review); the write-up is owed (`/writeup alessandrosforza1452`). Printed Sforza correspondence of 1452-53 has not been checked for a contemporary decipherment.
+Status: read with the key of 1 Aug 1452, written up 14 Dec 2026 (reading_review B from the maintainers' PR review). Printed Sforza correspondence of 1452-53 has not been checked for a contemporary decipherment.
 
 **Result first.**
 - **Registered test.** The frozen test passed in both blind arms. Character-trigram score of the decode: reader F -2.487, reader G -2.499; none of 1,000 shuffled keys reached either (z 3.4 and 3.3). The pass mark, written and time-stamped by DigiCert at 07:41:45 GMT on 14 Dec 2026 before decoding, was p <= 0.05 in both arms and p <= 0.01 in at least one.
@@ -28,13 +28,13 @@ Status: read with the key of 1 Aug 1452 (reading_review added by the maintainers
 - Inferred: the writer is Alessandro Sforza (signature "Idem A. Sfortia", key heading); the recipient addressed as "Signore" and "Vostra Signoria" is presumably his brother Francesco Sforza; "la Excellentia Sua" (the key's word sign) is then a third person, whose "rocca" is at stake. The date lies after 1 Aug 1452 (the key) and within the war with Venice of 1452-54 is likely, but place and date are not named.
 
 ## Transcription doubts
-- The reading and settlement are one reader's (the building agent, Claude Opus 5.5); the two blind transcriptions are independent of it and of each other.
-- L01: one sign between p and ratiche (F a new shape, G `ooo` = u), left out.
-- L06 "presta, per sera bona": as decoded; the per may be a slip for pero.
-- L09: "l che roi" (F) or "l il che roi" (G), not understood.
-- L15 "a la roca a del la Excellentia": an extra a and "del la" as decoded.
-- Key: the last three alphabet columns' values (et, con, rum) are uncertain; they do not occur in the letter as settled.
-- Images: DECODE's images (letter 1678 x 1422 px; key opening 1754 x 1197 px). DECODE records need a free DECODE account; no image is in this folder.
+- one sign between p and ratiche (L01) - read: left out; checked: image (both blind readers' crops), decode, transcription (F a new shape, G `ooo` = u, so the two disagree); the word reads "pratiche" without it, so it is dropped and not counted as read
+- per (L06 "presta, per sera bona") - read: per as decoded; checked: image (blind readers' crops), decode, transcription (both readers); the per may be a slip for pero, kept as decoded and not emended
+- l che roi / l il che roi (L09, "con l[...]") - read: unread; checked: image (blind readers' crops), decode, transcription (F "l che roi", G "l il che roi"); no word forms, so the stretch stays `[...]`
+- extra a and "del la" (L15, "a la roca a del la Excellentia") - read: as decoded; checked: image (blind readers' crops), decode, transcription (both readers); kept as the scribe's spelling, not emended
+- the last three alphabet columns of the key (et, con, rum) - read: values uncertain; checked: image (key crop), decode; none of these three signs occurs in the letter as settled
+- the double long f with hooked head and the three small round o-signs - read: per (B07) and a, not r (A1.16) and x (A1.20) as both blind readers matched them; checked: image (key crop, in the settlement), decode (sense at all eleven and three places), transcription (both readers); chosen after the frozen test, so 14 words rest on them; a better image of the key page would settle them
+- every sign (whole letter and key) - read: as transcribed; checked: image (the two blind readers, independent of each other and of the settlement), decode, transcription; the settlement and key labels are one reader's (the building agent, Claude Opus 5.5) and no person compared them with the DECODE images (letter 1678 x 1422 px, key opening 1754 x 1197 px; DECODE records need a free account and no image is kept in this folder)
 
 ## Rules of the key, as used
 - One token per sign, compound syllable signs as one token; token to value by `key_albertoni97_alessandro1452.tsv` (position, reader F's token, value, shape); the first position holding a token wins; nulls read as nothing; spans the scribe struck through are dropped; clear text kept apart.
@@ -46,4 +46,9 @@ Status: read with the key of 1 Aug 1452 (reading_review added by the maintainers
 - printed Sforza correspondence of 1452-53 not checked - blocker: needs-physical-access
 
 ## Escalation
-[x] known-keys: the period key found in Albertoni 97 and applied (frozen test passed). [ ] the 1460 key with Alessandro Sforza not compared. [ ] printed correspondence not seen.
+- [x] siblings: the 89 unread Milan cipher records of cart. 1597-1598 were swept for signatures; R5447 is the only one signed by Alessandro Sforza
+- [n/a] clear-pages: the leaf carries no decipherment, only the clear "Post data" and "data ut in litteris hora 18"
+- [x] known-keys: the key of 1 Aug 1452 in Albertoni 97 found and applied (frozen test passed); the key of 26 Oct 1460 with him was not compared
+- [ ] print: printed Sforza correspondence of 1452-53 not checked
+- [n/a] key-rebuild: the key was read from the manuscript, not rebuilt; two sign values were fixed by sense after the test and are listed above
+- [n/a] retry: one stretch of line 9 is unread and no further key material exists to retry it
