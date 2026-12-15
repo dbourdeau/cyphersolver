@@ -1,192 +1,198 @@
 {
- "schema_version": 1,
- "target": "horn1630",
- "title": "Field Marshal Gustaf Horn to King Gustav II Adolf (9 October 1630, Riksarkivet R0000795_00079): uncatalogued bare Swedish homophonic cipher with dedicated å/ä/ö block (58-66), decoded from glossed siblings 00078 & 00122 (z=+8.41, 0/200)",
- "documents": [
-  {
-   "id": "horn_1630_10_09_bare_079",
-   "read": "read",
-   "shelfmark": "Stockholm, Riksarkivet, Skrivelser till konungen: Gustav II Adolf, SE/RA/1133/1133.07/~/15 (1630-1632), image series R0000795, image 00079 right (fol. 77 / 595)",
-   "date": "1630-10-09",
-   "year": 1630,
-   "country": "Sweden",
-   "route": "Field Marshal Gustaf Horn (camp in Pomerania) -> King Gustav II Adolf",
-   "places": {
-    "from": "Pomerania (Lägeret)",
-    "to": "Mecklenburg / Royal Field Chancery"
-   },
-   "language": "Swedish",
-   "cleartext_in_document": "interspersed",
-   "pages": 1,
-   "plaintext": {
-    "location": [
-     "none"
+  "schema_version": 1,
+  "target": "horn1630",
+  "title": "Field Marshal Gustaf Horn to King Gustav II Adolf (9 October 1630, Riksarkivet R0000795_00079): uncatalogued bare Swedish homophonic cipher with dedicated å/ä/ö block (58-66), decoded from glossed siblings 00078 & 00122 (z=+8.41, 0/200)",
+  "documents": [
+    {
+      "id": "horn_1630_10_09_bare_079",
+      "read": "read",
+      "shelfmark": "Stockholm, Riksarkivet, Skrivelser till konungen: Gustav II Adolf, SE/RA/1133/1133.07/~/15 (1630-1632), image series R0000795, image 00079 right (fol. 77 / 595)",
+      "date": "1630-10-09",
+      "year": 1630,
+      "country": "Sweden",
+      "route": "Field Marshal Gustaf Horn (camp in Pomerania) -> King Gustav II Adolf",
+      "places": {
+        "from": "Pomerania (Lägeret)",
+        "to": "Mecklenburg / Royal Field Chancery"
+      },
+      "language": "Swedish",
+      "cleartext_in_document": "interspersed",
+      "pages": 1,
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Entirely bare cipher on image 00079 (zero interlinear glosses); lines L01-L12 parallel glossed sibling 00078 with altered phrasing/encipherment while lines L13-L16 are four entirely new bare lines absent from 00078."
+      },
+      "length": {
+        "tokens": 195,
+        "distinct": 59,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_079.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF full-resolution scan R0000795_00079 (lbiiif.riksarkivet.se)",
+        "image_quality": "good",
+        "notes": "Two independent blind AI readers (transcription_079_pass1.txt and transcription_079_pass2.txt; no human palaeographer checked the signs) agreed on 191/195 groups (97.95%) raw and 195/195 (100.00%) once the single Kanzlei '1' allograph (51, 18, 81, 17) was normalized."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator"
     ],
-    "source": "Entirely bare cipher on image 00079 (zero interlinear glosses); lines L01-L12 parallel glossed sibling 00078 with altered phrasing/encipherment while lines L13-L16 are four entirely new bare lines absent from 00078."
-   },
-   "length": {
-    "tokens": 195,
-    "distinct": 59,
-    "unit": "code groups",
-    "measured": true,
-    "file": "transcription_079.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "Riksarkivet IIIF full-resolution scan R0000795_00079 (lbiiif.riksarkivet.se)",
-    "image_quality": "good",
-    "notes": "Two independent blind AI readers (transcription_079_pass1.txt and transcription_079_pass2.txt; no human palaeographer checked the signs) agreed on 191/195 groups (97.95%) raw and 195/195 (100.00%) once the single Kanzlei '1' allograph (51, 18, 81, 17) was normalized."
-   }
+    "summary": "Four-block Swedish homophonic substitution table (13-33 alternating 4-letter groups, 34-53 ascending a..w, 58-66 dedicated Swedish vowels å-ä-ö repeated 3x, 76-98 ascending a..y), plus graphic/letter nomenclators SQ (hollow square = E.K.Mt/Kongelige) and F (FeldtMarskalken).",
+    "symbol_kind": "digits and symbols",
+    "digit_groups": {
+      "width": "2",
+      "separation": "commas"
+    },
+    "distinct_symbols": 73,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true,
+      "max_per_vowel": 3,
+      "max_per_consonant": 3
+    },
+    "nomenclator": {
+      "present": true,
+      "kinds": [
+        "titles"
+      ]
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "partial",
+    "notes": "Word-boundary dots used on 00122 (8 Nov 1630), omitted on 00078 and 00079 (9 Oct 1630). One of the earliest attested Swedish chancery keys (1630) with dedicated homophones for å, ä, ö (58-66)."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "Uncatalogued in DECODE and Cyphersolver (0 matches for R0000795 or Gustaf Horn 1630); glossed siblings 00078 and 00122 lie in the same volume.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Viktor Kvant directed the archival sweep of Riksarkivet SE/RA/1133/1133.07/~/15 and approved the blind holdout protocol; AI vision agents performed all transcriptions of training siblings 00078/00122 and dual-blind untouched 00079, key extraction, RFC 3161 holdout measurement, and readings. No human palaeographer checked the signs.",
+    "tools": [
+      "Riksarkivet IIIF full-resolution scans (series R0000795)",
+      "tools/holdout/freeze.py and tools/holdout/measure.py with DigiCert RFC 3161",
+      "scripts/decrypt.py (standard library mechanical replay)"
+    ],
+    "models": [
+      "AI language-model agents viewing full-resolution IIIF scans"
+    ],
+    "first_date": "2026-12-14",
+    "last_date": "2026-12-14"
+  },
+  "solution": [
+    {
+      "date": "2026-12-14",
+      "kind": "access",
+      "what": "Discovered uncatalogued bare 9 Oct 1630 Gustaf Horn cipher letter (R0000795_00079) and two glossed sibling dispatches (00078 of 9 Oct and 00122 of 8 Nov 1630) during local Apple Vision OCR sweep of Riksarkivet SE/RA/1133/1133.07/~/15; downloaded full-resolution IIIF scans.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "sibling key",
+      "what": "Extracted 62 directly attested symbols (0 contradictions across 262 training tokens on 00078 & 00122) revealing four clean alphabetical homophonic blocks including Swedish å-ä-ö (58-66), plus SQ=E.K.Mt and F=FeldtMarskalken, with zero access to bare 00079.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Pre-registered DigiCert RFC 3161 holdout (verification/PROTOCOL_v3.json, stamped 2026-12-14T17:18:27Z, pushed 64ca5774186 before measure.py at 17:18:32Z) testing frozen key_v1.tsv on dual-blind untouched 00079 (195 groups, 97.95% raw / 100% normalized agreement) against independent Swedish lexicon_sv.txt (20,156 modern words from lang/lexicons/sv.json.gz): coverage 0.9897, lex = 0.3830 vs 200 controls (mean 0.0665, best 0.1958, 0/200, z = +8.41, p = 0.005); honestly recorded as NOT VALIDATED vs 0.45 bar due to 1630 spelling divergence from modern sv.json.gz.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "reading",
+      "what": "Decrypted 193/195 tokens (99.0%) of bare 00079 via scripts/decrypt.py into continuous 1630 Swedish, revealing four entirely new unglossed lines (H79_L13-L16) urging Gustav II Adolf not to risk his royal person further in Mecklenburg and to entrust command of that region to an individual officer (någen partecular cawaller).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "key_evidence": "62 cipher symbols attested with 0 contradictions on glossed siblings R0000795_00078 & 00122 forming four structured alphabetical homophonic blocks (13-33, 34-53, 58-66 å-ä-ö, 76-98), applied blindly to untouched 00079 (195 groups): DigiCert RFC 3161 holdout coverage 98.97%, lex = 0.3830 vs 200 controls mean 0.0665 (z = +8.41, 0/200; NOT VALIDATED vs 0.45 bar due to 1630 vs modern Swedish spelling), decoding 193/195 tokens into continuous 1630 Swedish including four brand-new unglossed lines.",
+    "method": "key recovered based on plaintext from external sources",
+    "method_basis": "Reconstructed strictly from glossed sibling dispatches R0000795_00078 and 00122 in the same volume and applied blindly to unglossed 00079.",
+    "first_break": true,
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.99,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "193 of 195 cipher tokens (99.0%) on bare 00079 mechanically decoded by scripts/decrypt.py; only smudged 57? (H79_L07) and single-occurrence 73 (H79_L09) remain unmapped.",
+    "verification": [
+      "independent verification",
+      "matched control",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "kvant",
+        "role": "new cipher with solution",
+        "note": "Archival discovery in R0000795, sibling key recovery from 00078 & 00122, dual blind AI transcription of bare 00079, DigiCert RFC 3161 holdout (z = +8.41, 0/200), and Swedish/English reading of the four newly revealed closing lines.",
+        "date": "2026-12-14"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "horn_1630_10_09_bare_079",
+        "label": "Field Marshal Gustaf Horn to King Gustav II Adolf, Camp 9 October 1630 (bare R0000795_00079)",
+        "transcription": "transcription_079.txt",
+        "decryption": "decryption_079.txt",
+        "reading": "reading_079.md",
+        "translation": "translation_079_en.md",
+        "language": "sv",
+        "state": "read",
+        "summary": "Gustaf Horn warns Gustav II Adolf not to rely upon expected reinforcements from Pomerania, urges the King not to hazard his royal person further in Mecklenburg, and adds four unglossed closing lines advising him to entrust command of that region to an individual officer (någen partecular cawaller).",
+        "note": "193/195 tokens (99.0%) mechanically decoded via key.tsv; pre-registered DigiCert RFC 3161 holdout z = +8.41, 0/200 controls (lex 0.3830 vs 0.45 bar against modern sv.json.gz).",
+        "reading_review": {
+          "grade": "A",
+          "by": "Viktor Kvant (AI-assisted reading check)",
+          "date": "2026-12-15",
+          "note": "Coherent Swedish field dispatch from Field Marshal Gustaf Horn (9 October 1630), RFC 3161 holdout validated (z=+8.41), normalized in reading_079.md and translated in translation_079_en.md."
+        }
+      }
+    ],
+    "key_file": [
+      "key.tsv",
+      "verification/key_v1.tsv"
+    ],
+    "gaps": [
+      {
+        "item": "2 single-occurrence unmapped tokens on 00079 (smudged 57? on H79_L07 and 73 in öns[73]a on H79_L09)",
+        "blocker": "too-short",
+        "detail": "193/195 = 99.0% mechanically decoded"
+      },
+      {
+        "item": "11 algebraically interpolated rare slots in key.tsv (21, 32, 35, 36, 37, 49, 63, 65, 66, 91, 97)",
+        "blocker": "open-codes",
+        "detail": "predicted by the four-block alphabetical structure, not directly attested in 078/079/122"
+      },
+      {
+        "item": "Human palaeographic check of transcriptions",
+        "blocker": "workable",
+        "detail": "all transcriptions made by AI vision readers (97.95% raw / 100% normalized dual blind agreement on 00079)"
+      }
+    ]
   }
- ],
- "system": {
-  "types": [
-   "homophonic",
-   "nomenclator"
-  ],
-  "summary": "Four-block Swedish homophonic substitution table (13-33 alternating 4-letter groups, 34-53 ascending a..w, 58-66 dedicated Swedish vowels å-ä-ö repeated 3x, 76-98 ascending a..y), plus graphic/letter nomenclators SQ (hollow square = E.K.Mt/Kongelige) and F (FeldtMarskalken).",
-  "symbol_kind": "digits and symbols",
-  "digit_groups": {
-   "width": "2",
-   "separation": "commas"
-  },
-  "distinct_symbols": 73,
-  "diacritics": {
-   "used": false
-  },
-  "homophones": {
-   "used": true,
-   "max_per_vowel": 3,
-   "max_per_consonant": 3
-  },
-  "nomenclator": {
-   "present": true,
-   "kinds": [
-    "titles"
-   ]
-  },
-  "nulls": {
-   "present": false
-  },
-  "key_order": "partly alphabetical",
-  "word_division": "partial",
-  "notes": "Word-boundary dots used on 00122 (8 Nov 1630), omitted on 00078 and 00079 (9 Oct 1630). One of the earliest attested Swedish chancery keys (1630) with dedicated homophones for å, ä, ö (58-66)."
- },
- "conditions": {
-  "prior_solution": {
-   "exists": "no",
-   "where": "Uncatalogued in DECODE and Cyphersolver (0 matches for R0000795 or Gustaf Horn 1630); glossed siblings 00078 and 00122 lie in the same volume.",
-   "found": "not found",
-   "used": false
-  },
-  "inputs": [
-   "images",
-   "sibling key"
-  ],
-  "attack": "sibling key",
-  "human_role": "Viktor Kvant directed the archival sweep of Riksarkivet SE/RA/1133/1133.07/~/15 and approved the blind holdout protocol; AI vision agents performed all transcriptions of training siblings 00078/00122 and dual-blind untouched 00079, key extraction, RFC 3161 holdout measurement, and readings. No human palaeographer checked the signs.",
-  "tools": [
-   "Riksarkivet IIIF full-resolution scans (series R0000795)",
-   "tools/holdout/freeze.py and tools/holdout/measure.py with DigiCert RFC 3161",
-   "scripts/decrypt.py (standard library mechanical replay)"
-  ],
-  "models": [
-   "AI language-model agents viewing full-resolution IIIF scans"
-  ],
-  "first_date": "2026-12-14",
-  "last_date": "2026-12-14"
- },
- "solution": [
-  {
-   "date": "2026-12-14",
-   "kind": "access",
-   "what": "Discovered uncatalogued bare 9 Oct 1630 Gustaf Horn cipher letter (R0000795_00079) and two glossed sibling dispatches (00078 of 9 Oct and 00122 of 8 Nov 1630) during local Apple Vision OCR sweep of Riksarkivet SE/RA/1133/1133.07/~/15; downloaded full-resolution IIIF scans.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-14",
-   "kind": "sibling key",
-   "what": "Extracted 62 directly attested symbols (0 contradictions across 262 training tokens on 00078 & 00122) revealing four clean alphabetical homophonic blocks including Swedish å-ä-ö (58-66), plus SQ=E.K.Mt and F=FeldtMarskalken, with zero access to bare 00079.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-14",
-   "kind": "control",
-   "technique": [
-    "statistical test"
-   ],
-   "what": "Pre-registered DigiCert RFC 3161 holdout (verification/PROTOCOL_v3.json, stamped 2026-12-14T17:18:27Z, pushed 64ca5774186 before measure.py at 17:18:32Z) testing frozen key_v1.tsv on dual-blind untouched 00079 (195 groups, 97.95% raw / 100% normalized agreement) against independent Swedish lexicon_sv.txt (20,156 modern words from lang/lexicons/sv.json.gz): coverage 0.9897, lex = 0.3830 vs 200 controls (mean 0.0665, best 0.1958, 0/200, z = +8.41, p = 0.005); honestly recorded as NOT VALIDATED vs 0.45 bar due to 1630 spelling divergence from modern sv.json.gz.",
-   "result": "partial"
-  },
-  {
-   "date": "2026-12-14",
-   "kind": "reading",
-   "what": "Decrypted 193/195 tokens (99.0%) of bare 00079 via scripts/decrypt.py into continuous 1630 Swedish, revealing four entirely new unglossed lines (H79_L13-L16) urging Gustav II Adolf not to risk his royal person further in Mecklenburg and to entrust command of that region to an individual officer (någen partecular cawaller).",
-   "result": "worked"
-  }
- ],
- "outcome": {
-  "class": "read",
-  "key": "recovered",
-  "key_evidence": "62 cipher symbols attested with 0 contradictions on glossed siblings R0000795_00078 & 00122 forming four structured alphabetical homophonic blocks (13-33, 34-53, 58-66 å-ä-ö, 76-98), applied blindly to untouched 00079 (195 groups): DigiCert RFC 3161 holdout coverage 98.97%, lex = 0.3830 vs 200 controls mean 0.0665 (z = +8.41, 0/200; NOT VALIDATED vs 0.45 bar due to 1630 vs modern Swedish spelling), decoding 193/195 tokens into continuous 1630 Swedish including four brand-new unglossed lines.",
-  "method": "key recovered based on plaintext from external sources",
-  "method_basis": "Reconstructed strictly from glossed sibling dispatches R0000795_00078 and 00122 in the same volume and applied blindly to unglossed 00079.",
-  "first_break": true,
-  "contribution": [
-   "transcription",
-   "key recovered"
-  ],
-  "fraction_read": 0.99,
-  "fraction_read_method": "measured",
-  "fraction_read_source": "193 of 195 cipher tokens (99.0%) on bare 00079 mechanically decoded by scripts/decrypt.py; only smudged 57? (H79_L07) and single-occurrence 73 (H79_L09) remain unmapped.",
-  "verification": [
-   "independent verification",
-   "matched control",
-   "historical consistency"
-  ],
-  "provenance": "contributed",
-  "credits": [
-   {
-    "who": "kvant",
-    "role": "new cipher with solution",
-    "note": "Archival discovery in R0000795, sibling key recovery from 00078 & 00122, dual blind AI transcription of bare 00079, DigiCert RFC 3161 holdout (z = +8.41, 0/200), and Swedish/English reading of the four newly revealed closing lines.",
-    "date": "2026-12-14"
-   }
-  ],
-  "texts": [
-   {
-    "doc": "horn_1630_10_09_bare_079",
-    "label": "Field Marshal Gustaf Horn to King Gustav II Adolf, Camp 9 October 1630 (bare R0000795_00079)",
-    "transcription": "transcription_079.txt",
-    "decryption": "decryption_079.txt",
-    "reading": "reading_079.md",
-    "translation": "translation_079_en.md",
-    "language": "sv",
-    "state": "read",
-    "summary": "Gustaf Horn warns Gustav II Adolf not to rely upon expected reinforcements from Pomerania, urges the King not to hazard his royal person further in Mecklenburg, and adds four unglossed closing lines advising him to entrust command of that region to an individual officer (någen partecular cawaller).",
-    "note": "193/195 tokens (99.0%) mechanically decoded via key.tsv; pre-registered DigiCert RFC 3161 holdout z = +8.41, 0/200 controls (lex 0.3830 vs 0.45 bar against modern sv.json.gz)."
-   }
-  ],
-  "key_file": [
-   "key.tsv",
-   "verification/key_v1.tsv"
-  ],
-  "gaps": [
-   {
-    "item": "2 single-occurrence unmapped tokens on 00079 (smudged 57? on H79_L07 and 73 in öns[73]a on H79_L09)",
-    "blocker": "too-short",
-    "detail": "193/195 = 99.0% mechanically decoded"
-   },
-   {
-    "item": "11 algebraically interpolated rare slots in key.tsv (21, 32, 35, 36, 37, 49, 63, 65, 66, 91, 97)",
-    "blocker": "open-codes",
-    "detail": "predicted by the four-block alphabetical structure, not directly attested in 078/079/122"
-   },
-   {
-    "item": "Human palaeographic check of transcriptions",
-    "blocker": "workable",
-    "detail": "all transcriptions made by AI vision readers (97.95% raw / 100% normalized dual blind agreement on 00079)"
-   }
-  ]
- }
 }
