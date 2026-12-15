@@ -4,6 +4,8 @@ Henry Debosnys murdered his wife Elizabeth in Essex County, New York, and was ha
 He left four encrypted passages, written in jail. Number 3 on Schmeh's Top 50. Unsolved: nobody has
 published a decryption of a single word (checked September 2026).
 
+Status: attempted, open (nothing is read; transcription and exclusion work only; see Remaining gaps and Escalation).
+
 ## Prior work this project had missed
 
 An earlier version of these notes (15 September 2026) presented the systematic composition of the
@@ -223,14 +225,14 @@ reconstruct two physical leaves:
   top-right pitcher/cup and `516` (`May 16` [1836], Debosnys's stated birth date), and the `.L.M.F.` clasped-hands
   emblem. The self-portrait on `c1.png` (signed `. H. D. Debosnys .` with the same leading-and-trailing period
   framing as `.L.M.F.`) bleeds directly through `c2b.png` behind the 6-glyph collar signature and carries `IX.`
-  at the start of line 3, proving `c1.png` is the severed lower third of the verso of Sheet A — directly below
+  at the start of line 3, indicating that `c1.png` is the severed lower third of the verso of Sheet A — directly below
   `c3.png` (No. 10), which explains why `c3.png` breaks off immediately after `. No 11. (nex page la suite)`.
 * **Sheet B (recto `c4a + c4b`, verso Greek + Latin bleed-through)**: the 20-line `( Greek translation. )` on
   the verso of the cipher verse is stitched from Thomas Moore's own 36-line introductory Greek ode
   (*Ὠιδὴ εἰς Ἀνακρέοντα*, *Odes of Anacreon*): lines 1–6, skipping line 7, lines 8–19, skipping lines 20–34,
   and closing on line 35 (`Ὧδε βιότου γαλήνην ?`, resolving the previously unattributed 20th line). Above the
   signature `Hênêcos Debosnostys` on `c4b.png`, mirror-flipped bleed-through previously read as `"The Lesbian..."`
-  resolves cleanly as Latin **Catullus 58.1–4** — `Illa Lesbia, quam Catullus unam / Plus quam se atque suos
+  reads as Latin **Catullus 58.1–4** — `Illa Lesbia, quam Catullus unam / Plus quam se atque suos
   amavit omnes, / Nunc, &c.` — truncated at Moore's bowdlerised footnote to Ode LVIII. Because that footnote
   and revised front matter occur together in **post-1804 unabridged editions** of Moore's *Odes of Anacreon*
   (or *Poetical Works*), a single printed book accounts for his Anacreon English copies, the 20-line Greek
@@ -289,6 +291,21 @@ exhausted, breaking the cipher now requires an external source: either the unpho
 **`No. 11`** (announced on `c3.png`) in the Essex County Historical Society papers, or an unindexed 1880–1882
 local Franco-American newspaper feuilleton (such as Benjamin Lenthier's *Le Drapeau national* in Glens Falls /
 Plattsburgh, NY, or *Le Courrier des États-Unis*).
+
+## Remaining gaps
+
+- The four passages (No. 9 prose, No. 10, the 20-line verse, the self-portrait slip) are transcribed but unread: no key, no crib and no clear copy - blocker: needs-physical-access; the continuation leaf `No. 11` and any key sheet or clear copy would be in the Essex County Historical Society papers (Brewster Memorial Library).
+- A wider search of 19th-century French popular verse and song as the copied source - blocker: workable; `versesearch.py` is ready and was run on 206 volumes with no outlier above `SHUF_RHYME`.
+- Sektu's 2017 full transcription, which would settle the sign-identity decisions that weaken every test here - blocker: no-key-material; not in the repository, no contact recorded.
+
+## Escalation
+
+- [x] siblings: the four passages share one script; cross-passage alias unification done (15 December 2026 update); no sibling cipher by the same writer is known.
+- [ ] clear-pages: no clear copy of the verse located; `No. 11` and the Essex County papers not yet checked.
+- [x] known-keys: 19th-century shorthand and featural-grid hypotheses (Duployé, Aimé Paris, Prévost-Delaunay) tested and excluded (table in the 15 December 2026 update).
+- [x] print: literary, Masonic, prison and Canadian print corpora searched (206 volumes, 899,658 verse lines); no match.
+- [ ] key-rebuild: nothing reads, so there is no key to extend yet.
+- [ ] retry: to be run when a crib or clear copy turns up.
 
 ## Transcription doubts
 
