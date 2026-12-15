@@ -104,6 +104,11 @@ interpolated rank, and a word-trigram beam search picks the text. On Chu et al.'
 number of known values (about 110 table and 160 dictionary codes), not the language model. More of them are on
 pages we cannot reach: Chu et al.'s Drive scans and spreadsheets are deleted, and the LoC reproductions are not online.
 
+Candidate window (14 Dec 2026, PR #2244; details in WORKLOG): a wider window between anchors puts the true word among
+the top 40 candidates for 38 of 104 held-out dictionary codes instead of 21 (`cand_recall.out`); that recall change is
+the evidence for it. End to end the excerpt moves from 58.4% to 58.8% (`eval_after_sigma.out`). A 0.4-point change on
+485 tokens and one run is a small gain, not a result.
+
 ## Remaining gaps
 
 Everything is open. No page has been read here yet.

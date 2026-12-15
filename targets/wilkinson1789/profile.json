@@ -231,6 +231,9 @@
    "date": "2026-12-14",
    "kind": "solver",
    "what": "decode.py candidate window: sigma = max(1.5 x ranks per position, 2.0, 0.25 x span); the old floor of 2.0 held the window to about +-6 vocabulary ranks between anchors a median 381 ranks apart. Candidate recall on Chu et al.'s held-out LoC 3044-3045 excerpt (cand_recall.py, top 40, codes not in the wordbanks): dictionary codes 21 -> 38 of 104, table codes 19 of 59 unchanged. End to end (decode.py eval, 485 tokens): 58.4 % -> 58.8 %. By William L. L. Williams V (with Google Gemini and Claude), PR #2244.",
+   "technique": [
+    "beam/DP decoding"
+   ],
    "result": "partial"
   }
  ],
