@@ -210,6 +210,14 @@
     "texts": [
       {
         "doc": "7098",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2454 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-15",
+          "note": "Read the Russian as Russian; replay.py and _replay.py --check reproduce 59/116 words with no unmarked change; validate_ru.py passes (-3.491 vs best shuffled refit -3.475) and the control fails as stated; 59% of 69 words literal; the opening list of consular, postal, trade and shipping clauses and the question on Norway build as one text; compared nothing against the Polish scan (not opened), the 31/32 prediction test is the author's record."
+        },
         "label": "7098 · 25 March 1921 · CAW-WBH I.301.8.655/4, PDF pp. 79–81, no. 643, catalogue 7098",
         "language": "ru",
         "state": "read in part",
@@ -229,6 +237,14 @@
       },
       {
         "doc": "S25",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2454 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-15",
+          "note": "Read the Russian as Russian; replay.py and _replay.py --check reproduce 59/116 words with no unmarked change; validate_ru.py passes (-3.491 vs best shuffled refit -3.475) and the control fails as stated; 38% of 47 words literal, most words in [?]; the question about copies of Litvinov's draft and the Norwegian note builds, but the 19-column order was chosen with the phrases in view (NOTES). Compared the first 8 lines of NARA M316-041-0543 with the tape: agree, including the raised 92."
+        },
         "label": "S25 · 20 March 1921 · NARA RG 59, 861.00, M316-041-0543, digital copy RG 64, part of catalogue 669",
         "language": "ru",
         "state": "read in part",

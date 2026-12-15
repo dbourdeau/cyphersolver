@@ -137,7 +137,7 @@ at fixed orders. It cannot choose the length of S25 or confirm a restoration.
 
 Run from the repository root with Python 3.10 or later. NumPy is needed
 for validation. The Russian adapter and the ASCII encoding used by the
-shared comparator follow [ANCHAR](https://github.com/dbourdeau/cyphersolver/pull/2438).
+shared comparator follow [ANCHAR](../anchar1921/NOTES.md).
 The local replay first checks Cyrillic directly. SHA256SUMS.txt covers
 fixed files, excluding the editable profile and the shared replay reports.
 

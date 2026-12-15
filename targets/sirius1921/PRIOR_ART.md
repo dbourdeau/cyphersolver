@@ -21,9 +21,9 @@ The same terms, 7098, 669, I.301.8.655, Kerzhentsev, Chicherin and NKID
 were checked against GitHub issues, pull requests and comments in all
 states. The 655 matches concern other systems. No conflicting claim or
 matching key appeared. Related submissions under 669 include
-[SWET](https://github.com/dbourdeau/cyphersolver/pull/2420),
-[ANCHAR](https://github.com/dbourdeau/cyphersolver/pull/2438) and
-[SOLNZE](https://github.com/dbourdeau/cyphersolver/pull/2342).
+[SWET](../swet1921/NOTES.md),
+[ANCHAR](../anchar1921/NOTES.md) and
+[SOLNZE](../solnze1921c1/NOTES.md).
 Their tables are separate.
 
 Matching runs in the M316 rolls 40–48 OCR and the Polish intercept index
