@@ -515818,6 +515818,271 @@
      }
     ]
    }
+  },
+  {
+   "id": 10779,
+   "counted": true,
+   "year": 1955,
+   "date": "ca. 1945-1964",
+   "title": "James Hampton's notebook, 'St. James: The Book of the 7 Dispensation', in Hamptonese",
+   "correspondents": "James Hampton (1909-1964) (notebook)",
+   "place": "Washington, D.C.",
+   "language": "unknown (invented script, with English words such as REVELATION and ST JAMES)",
+   "region": "Americas",
+   "period": "1951-2000",
+   "shelfmark": "Smithsonian American Art Museum, 2013.90.3; filmed by the Archives of American Art, James Hampton writings, ca. 1950-1964",
+   "folio_note": "About 100 distinct handwritten pages (104 scans with four duplicates on Stamp's page, from the AAA microfilm). The AAA summary describes a 108-page notebook.",
+   "cls": "C",
+   "status": "Schmeh EBL 00003, unbroken. Hampton's own script, about 29,000 tokens in Stamp and Le's transcription, with English headings. No decipherment found. Stamp and Le's hidden-Markov-model study ruled out simple substitution. Commentators propose glossolalia or asemic 'spirit writing', so it may not be a cipher.",
+   "why": "A long mid-20th-century private script by an outsider artist; a reading would explain the Throne of the Third Heaven texts.",
+   "importance": 2,
+   "solvability": 1,
+   "difficulty": 5,
+   "score_note": "Schmeh Encrypted Book List import, 15 Dec 2026 (research/schmeh_ebl/). Scans and a full transcription are online.",
+   "verify": "Check whether the SAAM notebook (2013.90.3, gift of Harry Lowe) and the AAA-filmed notebook are one item or two. Test the Stamp-Le transcription for language structure before any cipher attack.",
+   "links": [
+    {
+     "label": "Stamp, page scans (AAA microfilm)",
+     "href": "https://www.cs.sjsu.edu/faculty/stamp/Hampton/pages.html"
+    },
+    {
+     "label": "Stamp, Hamptonese transcription and key",
+     "href": "https://www.cs.sjsu.edu/faculty/stamp/Hampton/hampton.html"
+    },
+    {
+     "label": "Archives of American Art record",
+     "href": "https://www.aaa.si.edu/collections/james-hampton-writings-7162"
+    },
+    {
+     "label": "Schmeh EBL",
+     "href": "https://scienceblogs.de/klausis-krypto-kolumne/klaus-schmehs-list-of-encrypted-books/"
+    }
+   ],
+   "seen": "image",
+   "source": "Klaus Schmeh, Encrypted Book List, EBL 00003",
+   "prior_art": "Stamp and Le 2005 (HMM study, no reading); Schmeh 2013 and 2019 posts (unsolved); no decipherment in web searches, 15 Dec 2026.",
+   "needs_archive_scan": "no",
+   "ark": "",
+   "scored": "vetted",
+   "access": "online",
+   "vetting": {
+    "date": "2026-12-15",
+    "by": "Claude session 15 Dec 2026 (Claude Opus 5.5), Schmeh EBL import",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://www.cs.sjsu.edu/faculty/stamp/Hampton/jpegFiles/p70.jpg (one of the 104 scans listed at https://www.cs.sjsu.edu/faculty/stamp/Hampton/pages.html, from the Archives of American Art microfilm), viewed 15 Dec 2026",
+     "extent": "p70 viewed in full: a ruled page headed ST JAMES 10 with 25 lines of Hampton's script ending REVELATION; the notebook has about 100 distinct pages, about 29,000 tokens in Stamp and Le's transcription.",
+     "cipher": "Rows of invented signs (looped and hooked forms, repeated signs such as ^^ and ||||, a recurring S-shape followed by ooo), with English only in the heading and the last word. No decipherment written on or with the page."
+    },
+    "prior_art": {
+     "decode": "DECODE keyword search (de-crypt.org RecordsList, 15 Dec 2026) for \"Hampton\": no record. known.py on the title, owner and shelfmark: no catalogue entry or lead.",
+     "tomokiyo": "Tomokiyo, cryptiana unsolved.htm (fetched 15 Dec 2026) grepped for \"Hampton\": no hit.",
+     "lasry": "Lasry GL.htm list (cryptiana.web.fc2.com/code/GL.htm, fetched 15 Dec 2026) grepped for \"Hampton\": no hit.",
+     "edition": "No edition. Stamp and Le published a transcription key and full transcription (SJSU), with no reading.",
+     "literature": "Stamp and Le, \"Hamptonese and Hidden Markov Models\" (2005): HMM analysis, simple substitution ruled out, no reading. Schmeh 2013 and 2019 (Cipherbrain): unsolved. Pause 2021 and Woolfe 2025: possibly spirit writing or asemic. Web search 15 Dec 2026: no decipherment."
+    },
+    "key_check": "No key known. Stamp and Le's symbol key is a transcription alphabet, not a decipherment key.",
+    "duplicates": "known.py \"James Hampton\", \"Hamptonese\", \"Throne of the Third Heaven\": only a mention in research/us_wars (left out there as post-1950); no catalogue entry or lead. Two holding records (SAAM 2013.90.3, AAA writings reel) may describe one notebook; entered once."
+   },
+   "repository": "saam"
+  },
+  {
+   "id": 10780,
+   "counted": true,
+   "year": 1850,
+   "date": "unknown (Schmeh: probably 19th century or older; no evidence the papers existed before 2011)",
+   "title": "The Blitz ciphers, an illustrated book in an invented script said to come from a bombed East London cellar",
+   "correspondents": "unknown (book)",
+   "place": "London (alleged find spot)",
+   "language": "unknown",
+   "region": "England",
+   "period": "unknown",
+   "shelfmark": "Private collection, UK (owner unnamed); photographs on Cipher Mysteries",
+   "folio_note": "Eight photographs online: pages of text in about 50 invented glyphs, geometric diagrams and one large table. Full extent unknown.",
+   "cls": "C",
+   "status": "Schmeh EBL 00014 and Top 50 no. 41, unbroken. Nick Pelling's transcription key and partial transcription of pages 7-8 are online. Pelling thinks it may be a homophonic cipher with a nomenclator and nulls. Others call it a modern fake, and the photos' EXIF dates are 2008-2010. No verified decipherment.",
+   "why": "If genuine, a secret-society or ritual text in a private script; the online pages are enough for statistics.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 4,
+   "score_note": "Schmeh Encrypted Book List import, 15 Dec 2026 (research/schmeh_ebl/). Authenticity and date are unsettled.",
+   "verify": "Transcribe the eight pages with Pelling's key. Test for a homophonic system before any reading, and record the authenticity doubts with any result.",
+   "links": [
+    {
+     "label": "Cipher Mysteries, Blitz ciphers (images, transcription key)",
+     "href": "https://www.ciphermysteries.com/blitz-ciphers"
+    },
+    {
+     "label": "Schmeh, Top 50 no. 41",
+     "href": "https://scienceblogs.de/klausis-krypto-kolumne/2017/03/14/the-top-50-unsolved-encrypted-messages-41-the-blitz-ciphers/"
+    }
+   ],
+   "seen": "image",
+   "source": "Klaus Schmeh, Encrypted Book List, EBL 00014",
+   "prior_art": "Pelling (Cipher Mysteries, 2011 onward): partial transcription, no reading; Schmeh Top 50 no. 41 (2017): unsolved; comment-thread claims unsupported.",
+   "needs_archive_scan": "no",
+   "ark": "",
+   "scored": "vetted",
+   "access": "online",
+   "vetting": {
+    "date": "2026-12-15",
+    "by": "Claude session 15 Dec 2026 (Claude Opus 5.5), Schmeh EBL import",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://ciphermysteries.com/wp-content/uploads/sites/6/2013/12/15308037860_0940462628_o-725x1024.jpg (one of eight photographs on https://www.ciphermysteries.com/blitz-ciphers), viewed 15 Dec 2026",
+     "extent": "One stained leaf viewed in full: two lines of script at the head, a figure of two circles, a triangle and a branching octagon tree with sign labels, a star in a circle, and faint blocks of script in both margins and at the foot. Eight leaves online; full extent unknown.",
+     "cipher": "About 50 invented glyphs, some with colons and doubled strokes, used as labels and running lines. No decipherment on or with the leaf."
+    },
+    "prior_art": {
+     "decode": "DECODE keyword search (de-crypt.org RecordsList, 15 Dec 2026) for \"Blitz\": no record. known.py on the title, owner and shelfmark: no catalogue entry or lead.",
+     "tomokiyo": "Tomokiyo, cryptiana unsolved.htm (fetched 15 Dec 2026) grepped for \"Blitz\": no hit.",
+     "lasry": "Lasry GL.htm list (cryptiana.web.fc2.com/code/GL.htm, fetched 15 Dec 2026) grepped for \"Blitz\": no hit.",
+     "edition": "No edition. Pelling's transcription key and partial transcription of pages 7-8 (Cipher Mysteries) give no reading.",
+     "literature": "Pelling, Cipher Mysteries (2011 onward): possibly homophonic with a nomenclator and nulls, unread. Schmeh, Top 50 no. 41 (14 Mar 2017): unsolved; comment-thread readings unsupported; several commenters call it a modern fake (EXIF dates 2008-2010). Web search 15 Dec 2026: no decipherment."
+    },
+    "key_check": "No key known.",
+    "duplicates": "known.py \"Blitz cipher\": only the HCPortal index record \"The Blitz Ciphers\" (Not solved); no catalogue entry or lead. The catalogue's \"KR Blitz Enigma\" entry (#6206) is unrelated."
+   },
+   "repository": "private"
+  },
+  {
+   "id": 10781,
+   "counted": true,
+   "year": 1898,
+   "date": "1898-1903",
+   "title": "Ernest Rinzi's enciphered journal (Italian, in Rinzi's own symbols)",
+   "correspondents": "Ernest Rinzi (1836-1909), jeweller and miniaturist (journal)",
+   "place": "London",
+   "language": "Italian",
+   "region": "England",
+   "period": "1801-1900",
+   "shelfmark": "University of Illinois Urbana-Champaign, Rare Book & Manuscript Library, Post-1650 MS 0668",
+   "folio_note": "About 175 pages (Gaffney; EBL gives 140). Some pages are online: four on Cipherbrain and about eight on the library's blog.",
+   "cls": "B",
+   "status": "Schmeh EBL 00088, listed solved. Tony Gaffney recovered the substitution key in 2017 (Italian plaintext) and read about seven lines of one page with readers. Some of those readings were disputed, and the order of the numeral signs is tentative. The library wrote in 2020 that a majority of the journal, written in miniature characters, is still unknown. No reading of the bulk is on record.",
+   "why": "A private journal of a London Italian craftsman with a known key; the unread bulk is open to transcription and reading.",
+   "importance": 2,
+   "solvability": 4,
+   "difficulty": 2,
+   "score_note": "Schmeh Encrypted Book List import, 15 Dec 2026 (research/schmeh_ebl/). Most pages need scans from the library.",
+   "verify": "Get the full page images from the Illinois RBML. Apply Gaffney's key (HistoCrypt 2019) and check his disputed readings.",
+   "links": [
+    {
+     "label": "Schmeh 2017, journal and scans",
+     "href": "https://scienceblogs.de/klausis-krypto-kolumne/2017/09/21/a-phantastic-discovery-the-encrypted-journal-of-ernesto-rinzi/"
+    },
+    {
+     "label": "Schmeh 2017, Gaffney's break",
+     "href": "https://scienceblogs.de/klausis-krypto-kolumne/2017/10/10/another-crypto-mystery-solved-tony-gaffney-has-broken-ernest-rinzis-encryption-code"
+    },
+    {
+     "label": "Gaffney and Schmeh, HistoCrypt 2019",
+     "href": "https://ep.liu.se/ecp/158/011/ecp19158011.pdf"
+    },
+    {
+     "label": "Illinois RBML blog, Rinzi",
+     "href": "https://illinoisrbml.tumblr.com/post/167454156024/illinoisrbml-ernest-rinzi-cracking-the-code"
+    }
+   ],
+   "seen": "image",
+   "source": "Klaus Schmeh, Encrypted Book List, EBL 00088",
+   "prior_art": "Gaffney 2017 and Gaffney and Schmeh, HistoCrypt 2019: key recovered, a few lines read; library 2020: majority unknown.",
+   "needs_archive_scan": "no",
+   "ark": "",
+   "scored": "vetted",
+   "access": "online",
+   "vetting": {
+    "date": "2026-12-15",
+    "by": "Claude session 15 Dec 2026 (Claude Opus 5.5), Schmeh EBL import",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://scienceblogs.de/klausis-krypto-kolumne/files/2017/09/Rinzi-Cryptogram-01-290x446.jpg (Schmeh, 21 Sep 2017, from the Illinois RBML scans), viewed 15 Dec 2026; more pages on https://illinoisrbml.tumblr.com/post/167454156024/",
+     "extent": "One ruled page viewed in full: a heading and about 20 lines of very small sign script at the top, a column of sign groups down the left margin, the RINZI stamp in the middle and short sign lines below. About 175 pages in all; roughly a dozen online.",
+     "cipher": "Rinzi's own signs (Greek- and Hebrew-like letters, astrological and other symbols) in running text and in columns. No decipherment written on or with the page."
+    },
+    "prior_art": {
+     "decode": "DECODE keyword search (de-crypt.org RecordsList, 15 Dec 2026) for \"Rinzi\": no record. known.py on the title, owner and shelfmark: no catalogue entry or lead.",
+     "tomokiyo": "Tomokiyo, cryptiana unsolved.htm (fetched 15 Dec 2026) grepped for \"Rinzi\": no hit.",
+     "lasry": "Lasry GL.htm list (cryptiana.web.fc2.com/code/GL.htm, fetched 15 Dec 2026) grepped for \"Rinzi\": no hit.",
+     "edition": "No edition. The library (RBML blog, 12 Mar 2020) says a majority of the journal is still unknown.",
+     "literature": "Schmeh, Cipherbrain 21 Sep and 10 Oct 2017; Gaffney and Schmeh, \"Cryptanalysis of an Early 20th Century Encrypted Journal\", HistoCrypt 2019 (ECP 158): key recovered, Italian, about seven lines of one page read, some readings disputed. Web search 15 Dec 2026: no reading of the rest."
+    },
+    "key_check": "Gaffney's substitution key (2017) is in print; not tested here. It reads a few lines, not the journal.",
+    "duplicates": "known.py \"Rinzi\": research/dpla_smithsonian/README.md left it out in Nov 2026 as broken by Gaffney; under the 3 Nov 2026 rule a key in print does not block the unread bulk. No catalogue entry or lead.",
+    "key_held": "Gaffney's key, Cipherbrain 10 Oct 2017 and HistoCrypt 2019 (ECP 158/011); in print, not tested here. Its reading is on record only for about seven lines of one page; the numeral signs are tentative."
+   },
+   "repository": "uiuc-rbml"
+  },
+  {
+   "id": 10782,
+   "counted": true,
+   "year": 1975,
+   "date": "1975",
+   "title": "Guy de Cointet, A Few Drawings, artist's book of letter blocks and number groups",
+   "correspondents": "Guy de Cointet (1934-1983) (artist's book)",
+   "place": "Venice, California",
+   "language": "English",
+   "region": "Americas",
+   "period": "1951-2000",
+   "shelfmark": "Museum of Modern Art, New York, 1642.2012 (printed edition of 1,000, Sure Company, Venice CA)",
+   "folio_note": "56 pages. A full page-by-page video is on Vimeo (Air de Paris, courtesy Guy de Cointet Society).",
+   "cls": "C",
+   "status": "Schmeh EBL 00113, unsolved (listed by the publisher's name 'Quelle/Source' on the list index; titled A Few Drawings in the entry and the 2022 posts). Readers traced several clear quotations (Mishima, Sacher-Masoch's Venus in Furs, the Durrell-Miller letters). Still unread: the 13x13 letter grid (a turning grille is suspected), the other letter blocks and the number groups. One reader measured an index of coincidence of 0.045 and English-like frequencies, so some blocks may be pseudo-ciphertext.",
+   "why": "The one de Cointet book still open; his other books were enciphered quotations, so the remaining blocks probably hide quoted texts.",
+   "importance": 1,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Schmeh Encrypted Book List import, 15 Dec 2026 (research/schmeh_ebl/). A modern artist's book, not a historical document.",
+   "verify": "Transcribe the open blocks from the Vimeo video. Test the 13x13 grid as a turning grille, and the blocks against the identified source texts.",
+   "links": [
+    {
+     "label": "Vimeo, A Few Drawings (1975), every page",
+     "href": "https://vimeo.com/310600001"
+    },
+    {
+     "label": "Schmeh 2022, An encrypted book by Guy de Cointet",
+     "href": "https://scienceblogs.de/klausis-krypto-kolumne/an-encrypted-book-by-guy-de-cointet/"
+    },
+    {
+     "label": "Schmeh 2022, German post with comments",
+     "href": "https://scienceblogs.de/klausis-krypto-kolumne/2022/01/18/ein-verschluesseltes-buch-von-guy-de-cointet/"
+    },
+    {
+     "label": "MoMA 1642.2012",
+     "href": "https://www.moma.org/collection/works/163394"
+    }
+   ],
+   "seen": "image",
+   "source": "Klaus Schmeh, Encrypted Book List, EBL 00113",
+   "prior_art": "Cipherbrain 2022 comments: quotations identified on some pages; grid and other blocks unread.",
+   "needs_archive_scan": "no",
+   "ark": "",
+   "scored": "vetted",
+   "access": "online",
+   "vetting": {
+    "date": "2026-12-15",
+    "by": "Claude session 15 Dec 2026 (Claude Opus 5.5), Schmeh EBL import",
+    "verdict": "open",
+    "seen": {
+     "kind": "facsimile",
+     "where": "https://scienceblogs.de/klausis-krypto-kolumne/files/2022/01/Cointet-Few-Drawings-2.png (still from the Air de Paris video https://vimeo.com/310600001, reproduced in Schmeh 2022), viewed 15 Dec 2026",
+     "extent": "The 13x13 letter grid page viewed in full (169 letters, then the printed line I WONDER WHERE I HAVE SEEN A PHOTOGRAPH LIKE THAT BEFORE). The book has 56 pages, all shown in the video.",
+     "cipher": "A square of capital letters with no word breaks (first row S A M O L H U X B E G Q R). No decipherment on or with the page."
+    },
+    "prior_art": {
+     "decode": "DECODE keyword search (de-crypt.org RecordsList, 15 Dec 2026) for \"Cointet\": no record. known.py on the title, owner and shelfmark: no catalogue entry or lead.",
+     "tomokiyo": "Tomokiyo, cryptiana unsolved.htm (fetched 15 Dec 2026) grepped for \"Cointet\": no hit.",
+     "lasry": "Lasry GL.htm list (cryptiana.web.fc2.com/code/GL.htm, fetched 15 Dec 2026) grepped for \"Cointet\": no hit.",
+     "edition": "Printed edition of 1,000 (Sure Company, Venice CA, 1975); facsimile reissue Cneai, Paris 2005. No published solution.",
+     "literature": "Schmeh, Cipherbrain 18 Jan 2022 (German and English posts): readers identified quotations on some pages (Mishima, Sacher-Masoch, Durrell-Miller letters); the grid, other letter blocks and number groups unread; one reader suspects pseudo-ciphertext (IC 0.045). Web search 15 Dec 2026: no full solution."
+    },
+    "key_check": "No key known. The keys found for de Cointet's A Captain from Portugal? (1972) are different systems; not tested here.",
+    "duplicates": "known.py \"Cointet\", \"A Few Drawings\": no catalogue entry or lead. MoMA holds it as 1642.2012; the sibling A Captain from Portugal? (1639.2012) is lead 10784, closed as read."
+   },
+   "repository": "moma"
   }
  ]
 }
