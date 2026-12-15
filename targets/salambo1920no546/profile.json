@@ -244,7 +244,15 @@
         "cipher_words": 140,
         "holes": 117,
         "read_share": 0.16428571,
-        "note": "Measured from words.tsv, one slot per editorial word including transmitted punctuation words. Divisions are estimates. All supplies and doubtful boundaries are holes."
+        "note": "Measured from words.tsv, one slot per editorial word including transmitted punctuation words. Divisions are estimates. All supplies and doubtful boundaries are holes.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2274 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-15",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Scope: positions 751-986 only (pri ... kampanii); the other fragments stay decoded, not read. Read words.tsv and reading.md as sentences: the Sejm/Senate election sentence and the National Democrat appeal sentence run as continuous Russian with one or two lost letters per word (8/31 literal, 26/31 close on the scan). Names and the alleged appeal are marked uncorroborated. Scans not re-read by the reviewer; replay.py and passage.py reproduced."
+        }
       }
     ],
     "provenance": "contributed"
