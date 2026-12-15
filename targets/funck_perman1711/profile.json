@@ -126,7 +126,7 @@
     }
   ],
   "outcome": {
-    "class": "already solved",
+    "class": "not read",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
     "method_basis": "Training pages across four 1711 Diplomatica Turcica volumes and the held-out Funck 0070 dispatch carry contemporary Swedish interlinear decipherments; Soft Forward-Backward Semi-Markov EM recovered 242 entries revealing a full boustrophedon key that covers 90.16% of untouched Funck 0070 at char 0.6845 (z = +12.52, 0/200 controls; honestly recorded as NOT VALIDATED against the pre-registered 0.75 bar).",
@@ -175,18 +175,12 @@
         "decryption": "decryption_0070.txt",
         "translation": "translation_0070_en.md",
         "language": "sv",
-        "state": "read in part",
+        "state": "decoded, not read",
         "read_share": 0.625,
         "note": "Pre-registered DigiCert RFC 3161 blind holdout: token coverage 275/305 (90.16%), strict word-level sense reading 65/104 words (62.5%), char 0.6845 vs 200 controls best 0.2797 (z=+12.52, 0/200; NOT VALIDATED vs 0.75 bar). Flagged L13b discrepancy to check ('de swenske' vs AI-read gloss 'de Provinser'); see NOTES.md.",
         "summary": "Thomas Funck reports from Constantinople on warnings delivered to the Grand Vizier regarding Muscovite troops marching into Pomerania through Poland, the security of Charles XII's proposed Ottoman/Tatar escort back through Poland, and representations made via Achmet Aga to both the Sultan and the Grand Vizier.",
         "cipher_words": 104,
-        "holes": 39,
-        "reading_review": {
-          "grade": "B",
-          "by": "Viktor Kvant (AI-assisted reading check)",
-          "date": "2026-12-15",
-          "note": "Coherent Swedish diplomatic passage from 1711 decoded via boustrophedon Swedish Chancery key (RFC 3161 holdout z=+12.52) and translated in translation_0070_en.md."
-        }
+        "holes": 39
       }
     ]
   }
