@@ -1,0 +1,37 @@
+# zhongxun1939: transcription of the cipher exercises in 調查演習：密碼的性質種類編製與使用
+# (Investigation practice: the nature, kinds, compilation and use of ciphers), a stencil-duplicated training text
+# filed in 中央訓練團訓練教材彙輯 (Central Training Corps teaching materials), Chen Cheng papers.
+# Source: Academia Historica (國史館), 陳誠副總統文物 008-011001-00018-020, 11 images, catalogue date 1939.
+# Read on the viewer on 14 Dec 2026. Printed = the duplicated text. Pencil = a student's working, in grey or purple
+# pencil, on the printed sheets.
+#
+# PLAIN: the clear text used in every exercise, printed with its standard telegraph codes (P.4 and later).
+PLAIN 信仰三民主義 | 0207 0111 0005 3046 0031 5030
+#
+# KEY lines: printed keys.
+KEY M1 | P.4 | 直線加減法固定式 (fixed straight-line add/subtract) | 底碼 82495
+KEY M2 | P.6 | 直線加減法連環式 (chained straight-line add/subtract) | 暗碼 6937
+KEY M3 | P.8 | 文體加減法 (text-key add/subtract) | 萬(5502)里(6849)赴(6384)戎(2051)機(2894)
+KEY M4 | P.10 | 複式對照法 (multiple substitution table), 明 0123456789 | row1 2561793804 | row2 4783915026 | row3 7016248359 | row4 1450682793 | row5 6905137248
+## Rules as printed: M1 "預約幾個數目字作為加減的底碼 ... 將電文譯為明碼，和預約的底碼逐碼循環相加，所得得數就是密碼
+##   (以上所舉係譯發電，如譯來電就用減法還原)(附註：加法逢十不進，減法借位不還)". The key runs on digit by digit: P.4 has
+##   8249 5824 9582 4958 2495 8249 written under the codes (printed or pencil cannot be told apart at this size) and a
+##   purple pencil note 加即成密碼.
+## M1, more complex form (P.5-P.6): "各段循環加減，週而復始，即第一段用加法，第二段用減法，第三段復用加法，第四段復用減法，
+##   加減相間" (segments of the key length alternately added and subtracted).
+## M2 (P.6-P.7): the 暗碼 is added to the first code; then the first code is added to the second, the second to the third,
+##   and so on (附註: 連環相加的方法亦可改為連環相減或加減相間，可由雙方自由酌定).
+## M3 (P.8-P.9): a poem or text agreed in advance, put into telegraph code, is the 底碼, added cyclically
+##   (附註: 譯來電時將底碼與電碼循環相減，便為原文的明碼).
+## M4 (P.9-P.10): "將電文先譯成明碼，逐碼按照「明密對照表」譯成密碼，一碼用一項，週而復始循環輪用".
+#
+# EX lines: the exercises. "cipher" is the printed received telegram where there is one; "answer" is the student's
+# pencil working where there is one.
+EX 1B | P.5 | method M1 | direction decrypt | cipher 8446 5935 9587 7994 2426 3279 | printed
+EX 2B | P.7-P.8 | method M2 | direction decrypt | cipher 6134 0318 0116 3041 3077 5061 | printed
+EX 1C | P.5-P.6 | method M1-alternating | direction encrypt | answer 8446 5397 1587 7998 8646 3279 | pencil
+EX 4A | P.10 | method M4 | direction encrypt | answer 6570 1621 6113 4709 9461 | pencil
+## 1C: the student also wrote the key stream 8249 5824 9582 4958 2495 8249 with + and - signs over the segments.
+## 4A: the student wrote five groups under the six characters; the fourth is read 4709 (the last figure could be 1).
+## Exercises with no ciphertext on the page: 1A (encrypt; the 密碼 row is empty), 2A (encrypt; the student wrote only
+## the first group, 6134), 3A (encrypt; the student wrote the poem codes 5502 6849 6384 2051 2894 5502 and no result).

@@ -1,0 +1,305 @@
+{
+  "schema_version": 1,
+  "target": "spens1626",
+  "title": "Sir James Spens (London, September-October 1626) to King Gustav II Adolf (Riksarkivet R0002227): uncatalogued bare Latin period-24 homophonic cipher + nomenclator, DigiCert RFC 3161 blind holdout VALIDATED (z=+17.86, 0/200)",
+  "documents": [
+    {
+      "id": "spens_1626_09_10",
+      "read": "read in part",
+      "shelfmark": "Stockholm, Riksarkivet, Skrivelser till konungen: Gustav II Adolf, SE/RA/1133/1133.07/~/32 (R0002227), images 00054R-00055L",
+      "date": "1626-09-10",
+      "year": 1626,
+      "country": "Sweden",
+      "route": "Sir James Spens (London) -> King Gustav II Adolf",
+      "places": {
+        "from": "London",
+        "to": "Stockholm"
+      },
+      "language": "Latin",
+      "cleartext_in_document": "interspersed",
+      "pages": 2,
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Completely bare cipher letter (zero contemporary glosses)."
+      },
+      "length": {
+        "tokens": 541,
+        "distinct": 107,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_054_055.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF full-resolution scans R0002227_00054 and 00055",
+        "image_quality": "good",
+        "notes": "Transcribed by AI vision agent from high-resolution split crops; no human palaeographer checked the signs."
+      }
+    },
+    {
+      "id": "spens_1626_09_20",
+      "read": "read in part",
+      "shelfmark": "Stockholm, Riksarkivet, Skrivelser till konungen: Gustav II Adolf, SE/RA/1133/1133.07/~/32 (R0002227), images 00056R and duplicate 00057R",
+      "date": "1626-09-20",
+      "year": 1626,
+      "country": "Sweden",
+      "route": "Sir James Spens (London) -> King Gustav II Adolf",
+      "places": {
+        "from": "London",
+        "to": "Stockholm"
+      },
+      "language": "Latin",
+      "cleartext_in_document": "interspersed",
+      "pages": 1,
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Duplicate witness 00057R leaves four cipher runs of 00056R in cleartext (retentus, discessisset, conditionem=250, pecunia non acquirentur=687+letters), while leaving the remaining cipher runs bare."
+      },
+      "length": {
+        "tokens": 104,
+        "distinct": 53,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_056_057.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF full-resolution scans R0002227_00056 and 00057",
+        "image_quality": "good",
+        "notes": "Collated across both witnesses 00056R and 00057R by AI vision agent; no human palaeographer checked the signs."
+      }
+    },
+    {
+      "id": "spens_1626_10_holdout",
+      "read": "read in part",
+      "shelfmark": "Stockholm, Riksarkivet, Skrivelser till konungen: Gustav II Adolf, SE/RA/1133/1133.07/~/32 (R0002227), image 00059R (duplicate of 00058R)",
+      "date": "1626-10",
+      "year": 1626,
+      "country": "Sweden",
+      "route": "Sir James Spens (London) -> King Gustav II Adolf",
+      "places": {
+        "from": "London",
+        "to": "Stockholm"
+      },
+      "language": "Latin",
+      "cleartext_in_document": "interspersed",
+      "pages": 1,
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Completely bare cipher letter, held out untouched until after DigiCert RFC 3161 freeze and measurement."
+      },
+      "length": {
+        "tokens": 206,
+        "distinct": 87,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_059.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF full-resolution scan R0002227_00059",
+        "image_quality": "good",
+        "notes": "Two independent blind AI readers (transcription_059_pass1.txt and transcription_059_pass2.txt; no human palaeographer checked the signs) agreed on 205/206 tokens (99.51%) raw."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "Period-24 three-block homophonic Latin alphabet (20 letters x 3 homophones spaced by +24 across 16-39, 40-63, 64-87, with 4 unused residue slots), paired with a three-digit nomenclator (114-1005) taking Latin superscript case/verb endings.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "mixed",
+      "separation": "commas"
+    },
+    "distinct_symbols": 125,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true,
+      "max_per_vowel": 3,
+      "max_per_consonant": 3
+    },
+    "nomenclator": {
+      "present": true,
+      "kinds": [
+        "names",
+        "places",
+        "titles",
+        "common words"
+      ]
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "partial",
+    "notes": "Three-block period-24 homophonic table (code mod 24 determines the letter) combined with ~67 three-digit nomenclator codes carrying occasional Latin superscript inflectional endings."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "Uncatalogued in Cyphersolver and DECODE (0 matches for R0002227 or Sir James Spens 1626).",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "known plaintext"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Viktor Kvant directed the archival sweep of Riksarkivet SE/RA/1133/1133.07/~/32 and approved the blind holdout protocol; AI agents performed all transcriptions, collation of 056R/057R, mod-24 key recovery, DigiCert RFC 3161 holdout measurement, and readings. No human palaeographer checked the signs.",
+    "tools": [
+      "Riksarkivet IIIF full-resolution scans (series R0002227)",
+      "Latin 4-gram model (lang/cache/la-letters.o4.ns.npy) exhaustive residue solver",
+      "tools/holdout/freeze.py and tools/holdout/measure.py with DigiCert RFC 3161",
+      "scripts/decrypt.py (standard library mechanical replay)"
+    ],
+    "models": [
+      "AI language-model agents viewing full-resolution IIIF scans"
+    ],
+    "first_date": "2026-12-14",
+    "last_date": "2026-12-14"
+  },
+  "solution": [
+    {
+      "date": "2026-12-14",
+      "kind": "access",
+      "what": "Discovered three uncatalogued bare 1626 Latin cipher dispatches from Sir James Spens in London to King Gustav II Adolf (R0002227_00054R-00055L, 00056R/00057R, and 00059R) during local Apple Vision OCR sweep of Riksarkivet SE/RA/1133/1133.07/~/32.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "transcription",
+      "what": "Transcribed Letters 1 & 2 (054R-055L: 541 tokens; 056R collated with duplicate 057R: 104 tokens) and ran two independent blind AI passes on untouched holdout Letter 3 (059R: 205/206 = 99.51% raw agreement). Duplicate 057R revealed four cleartext runs (retentus, discessisset, conditionem=250, pecunia non acquirentur=687+letters).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "solver",
+      "technique": [
+        "key-structure hypothesis",
+        "exhaustive search",
+        "language-model scoring"
+      ],
+      "what": "Identified exact period-24 three-block homophonic structure (16-39, 40-63, 64-87) and solved all 20 active Latin letter classes (60 codes) strictly on Letters 1 & 2 via exact permutation search over the remaining 5 residues under la-letters.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Pre-registered DigiCert RFC 3161 blind holdout (verification/PROTOCOL_v1.json, stamped 2026-12-14T17:48:13Z, pushed 4ab31881b96 before measure.py at 17:48:17Z) testing frozen key_v1.tsv on untouched 059R (151 two-digit letter tokens) against independent lexicon_la.txt (37,769 words from lang/lexicons/la.json.gz): coverage 0.9934, lex = 0.7533 vs 200 controls (mean 0.0601, best 0.1933, 0/200, z = +17.86, p = 0.005, bar 0.45) -> VALIDATED.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "reading",
+      "what": "Decoded 682/685 (99.56%) two-digit letter tokens and 692/851 (81.32%) total tokens across all three letters into continuous 1626 Latin; ~65 three-digit nomenclator codes remain unmapped without an archival key sheet.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "key_evidence": "All 20 active Latin letter classes (60 two-digit homophones across period-24 blocks 16-39, 40-63, 64-87) recovered strictly from Letters 1 & 2 and validated blindly on untouched October 1626 holdout 059R with DigiCert RFC 3161 (coverage 0.9934, lex = 0.7533 vs 200 controls mean 0.0601, z = +17.86, 0/200 -> VALIDATED); plus 2 witness-attested nomenclators (250=conditionem, 687=pecunia); ~65 three-digit nomenclator codes remain open.",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "Duplicate witness 057R left four cipher runs of 056R in cleartext, exposing 12 of 20 period-24 letter classes, and Latin 4-gram scoring on Letters 1 & 2 solved all remaining 8 classes before blind RFC 3161 validation on untouched 059R.",
+    "first_break": true,
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.42,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Cipher words read as sense across the three dispatches: (165-91) + (31-15) + (77-52) = 115 of 273 (42.1%), from the per-text cipher_words and holes. Not the share of numeric tokens mapped (692 of 851, 81.32%, mechanically decoded by scripts/decrypt.py: 682/685 = 99.56% of two-digit letter tokens + 10/166 duplicate-attested three-digit nomenclator occurrences).",
+    "verification": [
+      "independent verification",
+      "matched control",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "kvant",
+        "role": "new cipher with solution",
+        "note": "Archival discovery in R0002227, collation of 056R/057R, full period-24 homophonic Latin key recovery, dual blind AI transcription of 059R (99.51% agreement), DigiCert RFC 3161 blind holdout (z=+17.86, 0/200, VALIDATED), and Latin/English readings.",
+        "date": "2026-12-14"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "spens_1626_09_10",
+        "label": "Sir James Spens to King Gustav II Adolf, London 10 September 1626 OS (R0002227_00054R-00055L)",
+        "transcription": "transcription_054_055.txt",
+        "decryption": "decryption_054_055.txt",
+        "reading": "reading.md",
+        "translation": "translation_en.md",
+        "language": "la",
+        "state": "decoded, not read",
+        "cipher_words": 165,
+        "holes": 91,
+        "read_share": 0.448,
+        "summary": "Spens warns Gustav II Adolf that the Duke of Buckingham is emptying King Charles I's treasury, sabotaging subsidies to Denmark, provoking strife between King and Parliament, and pursuing papist intrigues while Charles I remains childless.",
+        "note": "445/447 (99.55%) two-digit letter tokens decoded; 90 unmapped 3-digit nomenclator occurrences remain open."
+      },
+      {
+        "doc": "spens_1626_09_20",
+        "label": "Sir James Spens to King Gustav II Adolf, London 20 September 1626 OS (R0002227_00056R & 00057R)",
+        "transcription": "transcription_056_057.txt",
+        "decryption": "decryption_056_057.txt",
+        "reading": "reading.md",
+        "translation": "translation_en.md",
+        "language": "la",
+        "state": "decoded, not read",
+        "cipher_words": 31,
+        "holes": 15,
+        "read_share": 0.516,
+        "summary": "Spens warns against the Scottish officer Gordon (a liar and mercenary), advises informing Hugh Mowat (Montaltium), notes money will not be raised for Denmark before month-end, and reports on Marshal Bassompierre's mission and Queen Henrietta Maria's court.",
+        "note": "87/87 (100%) two-digit letter tokens decoded; 15 unmapped 3-digit nomenclator occurrences remain open."
+      },
+      {
+        "doc": "spens_1626_10_holdout",
+        "label": "Sir James Spens to King Gustav II Adolf, London October 1626 (blind holdout R0002227_00059R)",
+        "transcription": "transcription_059.txt",
+        "decryption": "decryption_059.txt",
+        "reading": "reading.md",
+        "translation": "translation_en.md",
+        "language": "la",
+        "state": "decoded, not read",
+        "cipher_words": 77,
+        "holes": 52,
+        "read_share": 0.325,
+        "summary": "Spens warns that Charles I's forced-loan scheme risks stirring up rebellion as hardened subjects refuse money without Parliament, urges Gustav II Adolf to expect no help from England, and advises striking the Poles in Prussia to force the Emperor out of Lower Saxony.",
+        "note": "150/151 (99.34%) two-digit letter tokens decoded; DigiCert RFC 3161 blind holdout VALIDATED (lex=0.7533, z=+17.86, 0/200); 51 unmapped 3-digit nomenclator occurrences remain open."
+      }
+    ],
+    "key_file": [
+      "key.tsv",
+      "verification/key_v1.tsv"
+    ],
+    "gaps": [
+      {
+        "item": "Approximately 65 three-digit nomenclator codes (156 occurrences across the three letters)",
+        "blocker": "needs-physical-access",
+        "detail": "Marginal note on 056R cites originals in Riksarkivet Diplomatica Anglica; only 250=conditionem and 687=pecunia are attested in cleartext on duplicate 057R."
+      },
+      {
+        "item": "Three unmapped two-digit scribal/overwritten tokens (S55L_L23 29? x2, S59R_L25 29, S59R_L22 89)",
+        "blocker": "illegible",
+        "detail": "Context fixes ambitioso, hinc, and rebellionem; unused mod-24 slots 27, 29, 35, 39 are not attested."
+      }
+    ]
+  }
+}

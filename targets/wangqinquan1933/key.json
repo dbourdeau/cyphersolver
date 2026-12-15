@@ -1,0 +1,7 @@
+{
+  "source": "the keys written in the proposal, as transcribed in transcription.txt (GRID, SUB and ADD lines)",
+  "百格法": {"key": "軍密", "left": "2357918406", "top": "4321567098", "rule": "a pair of plain digits rc is replaced by left[r] then top[c]; 前/後/中/端/全 say which pair(s)"},
+  "單碼代替法": {"key": "統密", "plain": "1234567890", "cipher": "4356908127"},
+  "單碼加減法": {"捷密": "+2500", "報密": "-0570", "連密": "+5040", "來密": "-0709", "rule": "digit by digit, no carry, no borrow"},
+  "changing keys": {"捷密": ["+2500 for 20 characters", "+0340 for 30", "-5700 for 20", "-4020 for 50"], "報密": ["+0250 for 30", "-3900 for 40", "+2800 for 50"]}
+}
