@@ -1,0 +1,12 @@
+- 2026-12-14. minimumnz with OpenAI Codex GPT-6. Compared Bezold II nos. 184 and 252 with the opening report of jewels and cash. Kept bagues tentative.
+
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared spacing at 5.26–27 with codes 12 and 33 and a single c. Found examples of both ont and avoient after qu’ils y in Henri IV. Kept the gap. See pair.py and escus.md.
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared 6.27 against 22 labelled S and K signs in lines 1–14. Read S, regenerated the literal output and both joined texts, and archived the earlier page and whole-letter reviews. See escus.md. The double z on line 5 remains unresolved.
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read code 15 as dict after comparing two spelled-out contexts. Updated both languages. See ../dict_code.md.
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Separated the arch in quelque from the short diamonds. Compared all five before u, regenerated the literal row and revised both languages. See ../arches.md.
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Read X-flat as p in s’apelle after measuring the lower arm. See ../x_arms.md.
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Tested both initial values in baiues against the French lexicon and checked La Huguerye and Cotgrave. Kept bagues tentative. See escus.md.
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared the signs after Monsieur de and retained both gaps. Tested Beck’s quoy in two contexts against five volumes of letters. See ../quoy.md.
+- 2026-12-13. OpenAI Codex GPT-6 for minimumnz. Compared the steep hooks after l against 38 examples. Read qu’ilz, gentilzhommes with editorial z. See ../plurals.md.
+- 2026-12-14. OpenAI Codex GPT-6 for minimumnz. Compared all 26 delta forms on lines 1–8 in calignon.py. Changed 8 to D at 7.23. Regenerated the literal text and the continuous readings. The proposed m’a now follows from the key.
+- 2026-12-14. OpenAI Codex GPT-6 for minimumnz. Compared all 23 former a sites on 207r with the short diamond and arch inventory. Changed 14.1 to arch and read qu’il in both languages. The frozen key remains unchanged.

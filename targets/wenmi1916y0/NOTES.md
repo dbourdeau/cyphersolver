@@ -36,6 +36,10 @@ four-digit standard telegraph code (電報新編), with no additive.
 with status and emendations), `reading.md` (Chinese text, doubtful codes in {braces}), `translation.md` (English).
 Doubtful letters were re-read on the scans by Brice Dudout in blind panels before publication.
 
+## Proposed re-reads (issue #2185, Jason Yao, 14 Dec 2026)
+
+Jason Yao (`yao`, GitHub y22t19053) re-read rows of this target on the JACAR scans and listed them in issue #2185 (14 Dec 2026), with the old and new value of each; the full list for this target is `proposed_rereads_issue2185.tsv`. Every old value (code or letters, character, status `douteux`) matched this folder's files before the change. Three rows are proposed to go from `douteux` to ok with no change of letters (0467 #24 gava 悦, 0498 #1 bave 卄, 0498 #102 heru 槪); a crop is in the issue for the first only, and was not seen here. Nothing is changed in the files. If a second reader confirms them the count would be 433 of 456 (95.0%), and the 0467 and 0498 telegrams would need a recount against the floor.
+
 ## Remaining gaps
 
 - Codes marked doubtful (status "douteux") or unread ([?]) in `decryption.txt` / `reading.md`.

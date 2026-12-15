@@ -140,6 +140,12 @@
    ],
    "what": "Audit note of issue #1444 (research/audit_frostbyrne_2026-12-07): the doubling sign s has no single key value. Checked: key.tsv, decryption.txt and contributor_notes.md agree that s is one sign for ss, ll, rr and ñ, the consonant supplied by the word. Its 13 uses against reading.md: 10 admit one consonant only; 2 admit ss or ll and the syntax chooses (p1.15 dessa, p1.25 della); 1 is the doubtful [?allí] (p1.10), already marked. Explained in NOTES, key.tsv header, doubtful_places.md and the page; no count changes.",
    "result": "worked"
+  },
+  {
+   "kind": "verification",
+   "date": "2026-12-14",
+   "what": "Issue #2295 (minimumnz with Gemini 4 Neon, an AI check, no person; reported as a blind transcription): the 8 cipher lines of c. 109v (p2.05, 06, 07, 10, 11, 14, 15, 16; 36+34+30+23+28+13+32+23 = 219 signs) re-read on the Estense scans, no difference from transcription.txt and decryption.txt (the maintainers recounted the 219 and compared the strings line by line); the six marked doubtful places of c. 109r (p1.04, p1.10, p1.12, p1.16, p1.18, p1.19) agree with the signs in doubtful_places.md. The doubts concern the writer's spelling, not the signs, so none is settled and the counts (246 words, 6 marked, 97.6%) stay. Lines p1.07-p1.09, p1.11 and p1.13-p1.31 are not checked on the scan.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -151,7 +157,8 @@
   "class": "read",
   "verification": [
    "key confirms",
-   "historical consistency"
+   "historical consistency",
+   "independent verification"
   ],
   "method": "key recovered from ciphertext-only",
   "key": "partial",
@@ -174,6 +181,13 @@
     "note": "lead row 13 of research/dudout_leads_2026-10-29/candidates.json, merged as catalogue 1560 on 29 Oct 2026; the folder's documents are in that lead (credit for the lead's finder, issue #969)",
     "date": "2026-10-29",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/969"
+   },
+   {
+    "who": "minimumnz",
+    "role": "verification",
+    "note": "checked 8 lines of c. 109v and 6 doubtful places of c. 109r on the Estense scans (AI check with Gemini 4 Neon, no person)",
+    "date": "2026-12-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2295"
    }
   ],
   "gaps": [
