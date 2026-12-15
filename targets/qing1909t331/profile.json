@@ -239,6 +239,12 @@
     "other"
    ],
    "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "literature search",
+   "what": "Escalation print step repeated with a Chinese web search for the 洪字本: secondary literature confirms the Foreign Ministry issued it in 1902 (alongside the 己亥, 宙字, 辰密, 午密 and 申密 books) and prints no table. The open-codes gaps (24 probable groups, 1424, 6981, 2133, 4749) were reclassified no-key-material: the book is in no accessible copy and code-position bracketing and the 7150 key give no further value. Items 109, 120 and 122 listed as the one untried sibling route (workable).",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -331,19 +337,19 @@
   "gaps": [
    {
     "item": "24 probable groups (grade P: context and code position; 麟 7520/7530, 稟 承 堂 憲 示, 例, 盡 力, 京 接 時, 其 意, 代 回 堂, 餘 俟 彙 案 報, 玉), not in the 7150 key; 0240 其 has no 7150 value",
-    "blocker": "open-codes"
+    "blocker": "no-key-material"
    },
    {
     "item": "group 1424 (after 麟等): 得, 後 or 徑 by code position",
-    "blocker": "open-codes"
+    "blocker": "no-key-material"
    },
    {
     "item": "group 6981 (堂憲[…]示): 訓 fits the sense, not the code position",
-    "blocker": "open-codes"
+    "blocker": "no-key-material"
    },
    {
     "item": "group 2133 ([…]次美主席): 此 fits the sense, not the code position",
-    "blocker": "open-codes"
+    "blocker": "no-key-material"
    },
    {
     "item": "group 3720 ([…]代回堂): first figure doubtful; 懇 guessed",
@@ -351,12 +357,17 @@
    },
    {
     "item": "group 4749 (closing group after 玉麟等)",
-    "blocker": "open-codes"
+    "blocker": "no-key-material"
    },
    {
     "item": "contributor's values for the five open groups (1424, 6981, 2133/2933, 3720, 4749), the 15 probable groups he regrades certain, and his conflicts at 2731, 7831 and 7071 (yao_2026-12-14/)",
     "blocker": "workable",
     "detail": "a second reader at the scan for 2933, 6981, 4749, Item 141 col. 2 and the docket summary; a maintainers' ruling on whether dockets and the 2199 brush decode count as parallel texts"
+   },
+   {
+    "item": "items 109, 120 and 122 of the same file: three further 洪 telegrams of the delegation, not transcribed",
+    "blocker": "workable",
+    "detail": "about 100 groups each on Commons PDF part 05 pp. 3-4 and 23-24 (item 109, 122); they could add parallel pairs for some of the 24 probable groups; not done on 14 Dec 2026"
    }
   ],
   "notes": "One key (the Hong book); the plaintext comes from a different telegram in the same book. These values, added to the 7150 key, were tried on three of the delegation's other Hong telegrams (catalogue 7144, 7145 and 7148: items 106, 107 and 131 of vol. 7): the decoded share rose by 7-8 points but the new pairs were no better than chance. Items 109, 120 and 122 were not tried. Catalogue 7150 (Sheng Xuanhuai, item 108), in the same 洪 book, has its clear text in print (愚齋存稿 卷23 附 電奏補遺, 1939; printed witness noted in the 7 Dec 2026 Shanghai sweep; aligned with the cipher by Andrew Beling, issue #1683 and PR #1682): the source of the second key in hong7150/; removed from the catalogue on 10 Dec 2026.",

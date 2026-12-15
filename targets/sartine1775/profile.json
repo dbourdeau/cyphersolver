@@ -436,6 +436,12 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 2972 tokens, 352 types, fr-1750-nospace order 4: reading -1.975 per letter; random keys -3.092 (z 12.5); key annealed onto shuffled ciphertext best -2.214 (mean -2.234, z 16.4); annealer on the real text -2.158. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "sibling key",
+   "what": "Escalation known-keys step: the 416 groups of key_v3.tsv compared group by group with the keys of every other French Marine-era target (bouille1778, champigny1744, grassebouille1779, kerlerec1759, neufville1779, montcalm1757w/1758b/1758i): 0 agreeing values in all but two keys, 1 chance agreement in each of those two (champigny1744: 1 of 172 shared groups; montcalm1758b code B table: 1 of 190). A web search found no key for the Algiers series in print or on DECODE.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -558,12 +564,12 @@
    },
    {
     "item": "The small figures under some groups",
-    "blocker": "not-attempted",
+    "blocker": "workable",
     "detail": "In several clear cases they shorten a value; no rule fits every case."
    },
    {
     "item": "A second reader for the 42 inferred values and the 34 corrections made after the check",
-    "blocker": "not-attempted",
+    "blocker": "workable",
     "detail": "Each rests on one agent of ours."
    },
    {

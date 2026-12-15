@@ -89,13 +89,16 @@ What is said here about its order comes only from the values recovered.
 
 ## Remaining gaps
 
-- 24 probable groups (麟 7530 and 7520, 稟 承 堂 憲 示, 例, 盡 力, 京 接 時, 其 意, 代 回 堂, 餘 俟 彙 案 報, 玉) - blocker: open-codes; each fits the context and the code order but rests on no parallel text and is not in the 7150 key; another 洪 telegram with a clear text could fix some (items 109, 120 and 122 not tried; catalogue 7144, 7145 and 7148, items 106, 107 and 131, tried with these values added to the 7150 key: decoded share up 7-8 points, new pairs no better than chance)
-- group 1424 (after 麟等, before 稟承): candidates 得, 後, 徑 from its code position (彳+6..8) - blocker: open-codes
-- group 6981 (堂憲[…]示): 訓 fits the sense but not the code position (after 議, 言+13); the 7150 key re-aligned after its tests gives 電 (稟承堂憲電示), not tested - blocker: open-codes
-- group 2133 ([…]次美主席): 此 fits the sense but not the code position (扌+9..13) - blocker: open-codes
+- 24 probable groups (麟 7530 and 7520, 稟 承 堂 憲 示, 例, 盡 力, 京 接 時, 其 意, 代 回 堂, 餘 俟 彙 案 報, 玉) - blocker: no-key-material; each fits the context and the code order but rests on no parallel text and is not in the 7150 key; another 洪 telegram with a clear text could fix some (items 109, 120 and 122 not tried; catalogue 7144, 7145 and 7148, items 106, 107 and 131, tried with these values added to the 7150 key: decoded share up 7-8 points, new pairs no better than chance)
+- group 1424 (after 麟等, before 稟承): candidates 得, 後, 徑 from its code position (彳+6..8) - blocker: no-key-material
+- group 6981 (堂憲[…]示): 訓 fits the sense but not the code position (after 議, 言+13); the 7150 key re-aligned after its tests gives 電 (稟承堂憲電示), not tested - blocker: no-key-material
+- group 2133 ([…]次美主席): 此 fits the sense but not the code position (扌+9..13) - blocker: no-key-material
 - group 3720 ([…]代回堂): 懇 guessed; first figure doubtful - blocker: illegible
-- group 4749 (closing group after 玉麟等): 叩 or a day character, neither fits the code position - blocker: open-codes
+- group 4749 (closing group after 玉麟等): 叩 or a day character, neither fits the code position - blocker: no-key-material
 - contributor's values for the five open groups, the 15 probable groups he regrades C, and his 2731/7831/7071 conflicts (`yao_2026-12-14/`, "Values and counts sent by Jason Yao") - blocker: workable; a second reader at the scan for 2933, 6981, 4749, Item 141 col. 2 (虞電悉) and the cursive docket summary (PDF p. 6), and a maintainers' ruling on whether dockets and the 2199 brush decode count as parallel texts
+- items 109, 120 and 122 of the same file (three further 洪 telegrams of the delegation, 28 Jan to 2 Feb 1909; about 100 groups each on Commons PDF pp. 3-4, 23-24 of part 05) - blocker: workable; not transcribed or tried; they could add parallel pairs for some of the 24 probable groups, and are the next step (not done in the 14 Dec 2026 round: a transcription from the scans is hours of work)
+
+Reclassified on 14 Dec 2026: the groups listed above as no-key-material were open-codes. The 洪 book itself is in no print or archive copy found (the escalation print step was repeated on 14 Dec 2026), the code-position bracketing is done and gives candidates only, and the second independent key (hong7150) has no value for them, so nothing in the key can be worked further without a new parallel text; items 109, 120 and 122 are the only untried sibling route, listed apart. The read share is 75.4%, under the 80% of the open-avenues tier, so this stays "read in part" with the page as written.
 
 ## Escalation
 
@@ -107,7 +110,7 @@ What is said here about its order comes only from the values recovered.
   Also tested the form of the 1916 共密/容密/辰密 codes (a public code book with pages, columns and rows renumbered by hand,
   Dudout and Tomokiyo; `targets/chenmi1916/key.md`): for the 洪 values a public-code page does not map to one 洪 page
   (page 17 -> 14 and 16, 39 -> 41 and 44, 71 -> 61 and 71), so the 洪 book is not such a renumbering.
-- [x] print: web searches for a printed decode (edition caption, names, 清季外交史料): none found.
+- [x] print: web searches for a printed decode (edition caption, names, 清季外交史料): none found. Repeated 14 Dec 2026 with a Chinese search for the 洪字本 itself: secondary literature (the 史學月刊 article on telegram secrecy, Zhang Wenyang's list of the Foreign Ministry's code books: 己亥本 1899, 宙字本, 洪字本 1902, 辰密本 1904, 午密本 1906, 申密本 1908) confirms that the Ministry issued the 洪 book in 1902 and gives no table or page of it.
 - [x] key-rebuild: code-position bracketing by radical and stroke count (cand.py) placed the probable groups.
 - [x] retry: every unread group rerun against the extended book; five stay open (each occurs once).
 - [x] siblings, second pass (14 Dec 2026, Jason Yao): telegrams 7154-7157 and 2199 unpacked from five-figure groups and their dockets, the ministry dispatch quoting 7157, and the dockets of 7143-7158 offered as parallels; kept apart in `yao_2026-12-14/`, not merged (see above)
