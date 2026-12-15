@@ -1,4 +1,4 @@
-# Catalogue 6241 · searches through 12 December 2026
+# Catalogue 6241 · searches through 13 December 2026
 
 Prior solution unknown. No earlier edition of Copenhagen series 82 or publication of its D27 order was identified in the material checked. The searches cannot establish priority.
 
@@ -35,3 +35,9 @@ The following searches on 12 December 2026 found context for both reports. None 
 - Google Books searches included “Рассвет” “датские добровольцы” Мурман 1919 Гельсингфорс, “Разсвѣтъ” “Мурманъ” “датскіе” 1919, “датских добровольцев” “Мурман” 1919 and “Danish volunteers” “Murman” Helsingfors 1919. [И. И. Минц, Интервенция на Севере в документах](https://books.google.com/books?id=1lsvZgGBq60C) mentions telegrams about Danish volunteers. [Страх и ожидания](https://books.google.com/books?id=tmtKAAAAMAAJ) mentions opposition to their passage to northern Russia. Neither snippet identifies this item.
 - Searches for “Разсвѣтъ” Гельсингфорс 1919 декабря and “Razsvet” Helsinki 1919 located [Finnish newspaper bibliography, entry 794](https://www.doria.fi/bitstream/handle/10024/175636/Suomen%20Sanomalehdist%C3%B6n%20bibliografia.pdf?isAllowed=y&sequence=1#page=55) and the [Library of Congress holdings, Newspaper 5149](https://guides.loc.gov/russian-newspapers/non-soviet-diaspora). Both span 14 November 1919 to 11 February 1920. The latter lists bound volumes. The [ЦСПИ collection](https://test7.dlibrary.org/ru/nodes/103-rassvet-finlyandiya) covers 14–28 November only. The Finnish digital title requests returned 404. The December issues and the reported item remain unchecked.
 - A further search of current target profiles and open Cyphersolver pull requests for 6241, 41675, I.301.8.653, Chicherin, Litvinov, ROSSIA and D27 found this submission and related traffic. No other target for the same order was identified.
+
+## Radio fragment in the opening
+
+Searches on 12–13 December 2026 included “затухающая” with “позывные” and “позывные знаки” with MSK in Google Books, and позывн and затухающ in DVP II–III. No matching text was identified. Searches for the shelfmark, 41675, the opening groups, Chicherin and Litvinov in DECODE, HCPortal, the JOPPA5 paths and Cyphersolver found the existing target and no additional reading of the opening.
+
+“Moscow MSK spark” led to the [November 1922 Radio Call Book, p. 109](https://www.worldradiohistory.com/Archive-Early-Radio/Call-Book-1922-Nov.pdf#page=111). It lists the Moscow call sign MSK. This later schedule cannot establish the wording, wavelength or timetable of a service in December 1919. British HW 12, the Soviet outgoing copy and the full Polish literature remain unchecked.

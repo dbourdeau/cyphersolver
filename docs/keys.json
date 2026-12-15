@@ -7128,6 +7128,30 @@
    "note": "Signs 01-26, 27-52, 53-78 and 79-00 each count forward through A-Z from R, B, H and D (00 has no value); start letters found by an exhaustive search on telegram 5773 and held out on 5775, 5776, 5778 and 5779. targets/trevino1916/key.tsv."
   },
   {
+   "id": "k-gutierrez1923",
+   "label": "Obregón to Gutiérrez, SP.K-124, 1 Nov 1923: four-row digit table RBG- (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien with AI tools (Google Gemini, OpenAI Codex)",
+   "year": 1923,
+   "note": "Signs 01-26, 27-52, 53-78 each count forward through A-Z from R, B and G (00 follows 99); the fourth row (79-00) has no sign in the telegram and is unknown; start letters found by an exhaustive search on the 173 groups and kept when each half, or the text without Coahuila, is fitted alone. targets/gutierrez1923/key.tsv."
+  },
+  {
+   "id": "k-atoyac1918",
+   "label": "Clave Atoyac, 22 Jan 1918: shifted digit alphabet with three extra vowel signs (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien with AI tools (Google Gemini, OpenAI Codex)",
+   "year": 1918,
+   "note": "Signs 01-26 count forward through the alphabet from 01 = j (18 = a, 26 = i); 34 = a, 38 = e, 48 = o are extra vowel spellings; 26 observed values, all inferred (02, 14 and 17 predicted, not attested); found by annealing and an exhaustive search of 456,976 settings on the Gatica telegram, leaving out its damaged group. targets/atoyac1918/key.tsv."
+  },
+  {
+   "id": "k-aerial1921",
+   "label": "Intercepted telegram, 28 Oct 1921: reciprocal alphabet from the keyword MICHAEL (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling with AI agents (Claude Opus 5.5)",
+   "year": 1921,
+   "note": "Keyword MICHAEL in the period layout MICHAELBDFGKN over ZYXWVUTSRQPO, N standing for itself, no J; both of G.H.Q.'s 1921 set-ups give the same alphabet for this word. Found by a frozen dictionary search (margin 1.15 per quadgram over 20 shuffled controls); keyword-free annealing agrees except for the m/f pair. targets/aerial1921/key.tsv."
+  },
+  {
    "id": "k-lacroix1607",
    "label": "La Croix to Henri IV, Turin 1607: letter signs, syllables and jargon rebuilt from the clerk's interlinear French (key.tsv)",
    "kind": "rebuilt here",
@@ -7427,6 +7451,54 @@
    "by": "Luca Müller with Claude",
    "year": null,
    "note": "mfnpflrfp reads perleonem; one word, no outside check; targets/ambrosiana118/key.tsv."
+  },
+  {
+   "id": "k-lematin1895-m",
+   "label": "M. notices, Le Matin January 1895: mixed-alphabet substitution, u written x or z (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Cyphersolver (Claude Opus 5.5)",
+   "year": 1895,
+   "note": "Recovered from osaplej (janvier, after day numbers) and the pattern of yfxofxjv (toujours); targets/lematin1895m/key.tsv."
+  },
+  {
+   "id": "k-lematin1895-l13",
+   "label": "L. 13 notices, Le Matin 1895-96: Atbash (a = z, b = y, ... m = n)",
+   "kind": "rebuilt here",
+   "by": "Cyphersolver (Claude Opus 5.5)",
+   "year": 1895,
+   "note": "Atbash, recognised from the groups (Elfh zeva ov = Vous avez le); targets/lematin1895l13/decrypt.py."
+  },
+  {
+   "id": "k-lematin1895-bb",
+   "label": "B. B. notices, Le Matin 1895: Caesar shift 15 (plain a = cipher p)",
+   "kind": "rebuilt here",
+   "by": "Cyphersolver (Claude Opus 5.5)",
+   "year": 1895,
+   "note": "Recovered from the pattern words idjydjgh (toujours) and yt ipxbt (je t'aime) of the 1895 B. B. series; targets/lematin1895auffay/decrypt.py."
+  },
+  {
+   "id": "k-vb-schieber-i-720-dresden1913",
+   "label": "Verkehrsbuch Schieber I setting 720, S.M.S. Dresden 1913",
+   "kind": "rebuilt here",
+   "by": "Cyphersolver",
+   "year": 1913,
+   "note": "Slider setting recovered from the ciphertext alone: the only one of 1,000 that puts four of the eight groups on VB entries known from decrypted messages."
+  },
+  {
+   "id": "k-lematin1897-jules",
+   "label": "JULES notices, Le Matin 1897: Caesar shift of one (a = b, b = c, ... z = a)",
+   "kind": "rebuilt here",
+   "by": "Cyphersolver (Claude Opus 5.5)",
+   "year": 1897,
+   "note": "Caesar shift of one, recognised from the groups (hsboef = grande, tbnfej = samedi); targets/lematin1897jules/decrypt.py."
+  },
+  {
+   "id": "k-albertoni97-alessandro1452",
+   "label": "Cipher key with Alessandro Sforza, 1 Aug 1452, Cremona, ms. Albertoni 97 (DECODE R2853)",
+   "kind": "archive key",
+   "by": "Milanese ducal chancery (register of keys, 1444-1466)",
+   "year": 1452,
+   "note": "Heading: 'MccccLij die primo augusti prope Quinzanum / Zifra novissima cum Illustri domino Alexandro Sfortia' (PDF p. 55, right half). Homophonic alphabet of two or three signs a letter, 10 word signs, 6 nulls, 59 vowel-consonant syllables and 34 names. The sign values were read from the images here (targets/alessandrosforza1452/key_albertoni97_alessandro1452.tsv); the last three alphabet columns are doubtful. A second key with him of 26 Oct 1460 (PDF p. 127 right) was not tried."
   }
  ],
  "links": [
@@ -12093,6 +12165,24 @@
    "note": "81 of 96 cipher words; replay 86 of 97 words and 567 of 573 groups equal to the table"
   },
   {
+   "key": "k-gutierrez1923",
+   "target": "gutierrez1923",
+   "how": "rebuilt from",
+   "note": "27 of 27 cipher words; replay 27 of 27 words and 173 of 173 pairs equal to the table"
+  },
+  {
+   "key": "k-atoyac1918",
+   "target": "atoyac1918",
+   "how": "rebuilt from",
+   "note": "45 of 46 cipher words; replay 45 of 46 words equal to the table, the one difference marked"
+  },
+  {
+   "key": "k-aerial1921",
+   "target": "aerial1921",
+   "how": "rebuilt from",
+   "note": "14 of 14 words; 62 of 62 body letters equal to the key's output (replay); keyword found by a frozen dictionary search"
+  },
+  {
    "key": "k-lacroix1607",
    "target": "lacroix1607",
    "how": "rebuilt from",
@@ -12277,6 +12367,42 @@
    "target": "ambrosiana118",
    "how": "rebuilt from",
    "note": "one word, nine letters of nine; no outside witness"
+  },
+  {
+   "key": "k-lematin1895-m",
+   "target": "lematin1895m",
+   "how": "rebuilt from",
+   "note": "read in part: 46 of 51 cipher words (219 letters) in two notices, 13 and 19 Jan 1895; the other 5 after a one-letter correction of the print; statistical test pass"
+  },
+  {
+   "key": "k-lematin1895-l13",
+   "target": "lematin1895l13",
+   "how": "rebuilt from",
+   "note": "read: 35 of 37 cipher words (139 letters) in two notices, 13 Dec 1895 and 13 Jan 1896, 2 one-letter slips marked; statistical test pass"
+  },
+  {
+   "key": "k-lematin1895-bb",
+   "target": "lematin1895auffay",
+   "how": "rebuilt from",
+   "note": "read in part: 73 of 90 cipher words (479 letters) in twenty notices, 1 Feb - 19 Aug 1895, 88 with marked corrections; statistical test pass"
+  },
+  {
+   "key": "k-vb-schieber-i-720-dresden1913",
+   "target": "dresden1913",
+   "how": "rebuilt from",
+   "note": "4 of 8 code groups read; the other four need the codebook"
+  },
+  {
+   "key": "k-lematin1897-jules",
+   "target": "lematin1897jules",
+   "how": "rebuilt from",
+   "note": "read: 17 of 17 cipher words (94 letters) in two notices, 21 and 23 May 1897; statistical test pass"
+  },
+  {
+   "key": "k-albertoni97-alessandro1452",
+   "target": "alessandrosforza1452",
+   "how": "read unchanged",
+   "note": "the letter signed 'Idem A. Sfortia' (ASMi cart. 1597 no. 140, DECODE R5447) read with it: 211 of 213 words are the key's output, 14 of them resting on two sign values fixed after the frozen test; frozen test passed in both blind arms"
   }
  ],
  "sources": [
@@ -14348,6 +14474,18 @@
   },
   {
    "source": "s-cyphersolver",
+   "key": "k-gutierrez1923"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-atoyac1918"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-aerial1921"
+  },
+  {
+   "source": "s-cyphersolver",
    "key": "k-lacroix1607"
   },
   {
@@ -14445,6 +14583,30 @@
   {
    "source": "s-cyphersolver",
    "key": "k-ambrosiana118"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-lematin1895-bb"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-lematin1895-m"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-lematin1895-l13"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-vb-schieber-i-720-dresden1913"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-lematin1897-jules"
+  },
+  {
+   "source": "s-decode",
+   "key": "k-albertoni97-alessandro1452"
   }
  ],
  "unlinked": {
@@ -16289,6 +16451,26 @@
    "key": "k-slater1888-bowell-tupper-1895",
    "target": "macdonald1890",
    "note": "the 1895 offset 2002 does not read the 1890 telegram; Brown's numbers and all 25,000 simple shifts were also tested (NOTES, known-keys)"
+  },
+  {
+   "key": "k-vb-schieber-i-376-kz2208",
+   "target": "dresden1913",
+   "note": "setting 376 and the other period settings (469, 237, 718) give no reading (NOTES, known-keys)"
+  },
+  {
+   "key": "k-trevino1916",
+   "target": "gutierrez1923",
+   "note": "the Treviño RBHD table shares two heads (R, B) but differs on all 16 third-row occurrences; it does not give the reading (NOTES)"
+  },
+  {
+   "key": "k-rubio-clave109",
+   "target": "atoyac1918",
+   "note": "Clave 109 gives inform, rebelde on the first two Gatica groups, not the Atoyac opening (NOTES, known-keys)"
+  },
+  {
+   "key": "k-gowna1920",
+   "target": "aerial1921",
+   "note": "the keyword INTERVAL of the Gowna table was among the six keywords tried in both G.H.Q. set-ups and gives no English (NOTES, known-keys)"
   }
  ]
 }

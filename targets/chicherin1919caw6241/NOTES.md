@@ -1,8 +1,10 @@
 # Chicherin to Litvinov, 17 December 1919 · Copenhagen series 82
 
-Status: read in part (both continuations). Key recovered from ciphertext-only.
+Status: read in part (one radio fragment in the opening and both continuations). Key recovered from ciphertext-only.
 
-The first continuation reports transfers to Reich through Osipov and Rotkegel, funds carried by Gruzenberg and instructions about the Dutch bureau. The Comintern favours admitting the German Independents without their right, Kautskyan wing, but will wait for their official declaration before replying. The last passage denies granting authority to [Kibich?] and Kagan. The opening remains unread.
+The opening gives the radio call sign **MSK** and the word **только** (“only”). The damaged passage mentions a radio station, metres, a damped signal and call signs. Neither the wavelength nor what the station could do is secure in the opening. The earlier isolated words before this passage remain tentative. No connected reading of the first twenty rows is claimed.
+
+The first continuation reports transfers to Reich through Osipov and Rotkegel, funds carried by Gruzenberg and instructions about the Dutch bureau. The Comintern favours admitting the German Independents without their right, Kautskyan wing, but will wait for their official declaration before replying. The last passage denies granting authority to [Kibich?] and Kagan.
 
 The second continuation says that food and medicines will be permitted across the [Finnish?] border. The Helsingfors paper *Rassvet* [reports] that Danish volunteers [are going] to Murman. In answer to an inquiry, the wire switches to English. It gives a wavelength of 5,000 m, power in the antennae of 70 to 100-odd kW, damped spark and an antenna measurement of 100 m. It lists times for sending press news abroad in Middle European time. No hour is secure. The closing instruction is to buy books and journals on science, technology and medicine, works on radio engineering, and stationery.
 
@@ -37,7 +39,15 @@ The [first pass](first/transcription.txt), [scan corrections](collation.tsv) and
 
 There are two receptions and four documents. Only station 11 preserves the second continuation, in F and K. No second reception checks its losses.
 
-The trial opening places M and N on the left, omitting the apparent extra *eltlyd* in N, and F and K on the right after 38 unplaced groups. The first continuation uses M where available, preferring K for M c against e, u against n and fields 130–133, then F at 20, 117, 131 and 133. M ends two groups early. In N omit the false start *oeld*, allow for losses at 48–52 and 113–117 and leave 134–135 empty. In K allow three absent groups after *ainea* and two fields at the dots before *peosx*. The four F readings turn *komitet*, *shvedy*, *povez* and *priniatie* into exact words without changing the proposed text.
+The first continuation uses M where available, preferring K for M c against e, u against n and fields 130–133, then F at 20, 117, 131 and 133. M ends two groups early. In N omit the false start *oeld*, allow for losses at 48–52 and 113–117 and leave 134–135 empty. In K allow three absent groups after *ainea* and two fields at the dots before *peosx*. The four F readings turn *komitet*, *shvedy*, *povez* and *priniatie* into exact words without changing the proposed text.
+
+## Opening · probable restart at station 16
+
+After removing the relay’s extra *eltlyd* in N, both M and N have 70 groups. Two groups near fields 34–38 appear to be a false start. The forms have no deletion mark. The score comparison supports a restart, but the precise two surplus groups are uncertain. The edition replaces fields 35–38 by two blank fields in both copies. This leaves 68 fields, a gap of 40 fields, and the 27 fields preserved by station 11. The composite takes M before N and F before K, using the second copy only where the first has a gap.
+
+[The restart check](check_restart.py) scores only plaintext rows 1–20 under D27. It sums over unknown letters within each row with the Russian model from the Stomoniakov corpus and compares against a uniform alphabet. The best of 70 single omissions gains 1.18 log₁₀ units over no omission. The best of 2,415 pairs, 37–38, gains 57.04. Omitting 35–36, 35 and 37, or 36–37 gains 52.22. These are comparisons of layouts after inspection of the message. They do not establish precisely which groups the operator repeated.
+
+Without the restart, cells 638–640 and 663–667 give *msc* and *kilke* in the earlier edition. With the restart, the fourth signs in fields 125 and 135 of F and 50 of M give *msk*. All five letters of *tolko* also survive. In *me[t]ro[v]* and *zatuc[hai]us[c]h[a]ia* only lost letters are supplied. The phrases for “radio station” and “call signs” require corrections. The English passage in the second continuation and the [later schedule](PRIOR_ART.md#radio-fragment-in-the-opening) cannot fill the opening’s gaps.
 
 ## Second continuation and interference
 
@@ -50,6 +60,9 @@ On both F and the composite, a loss immediately after *sifxa* ranks first. The e
 Scoring only complete four-letter windows had favoured eight swaps in the earlier comparison. Moving empty columns changes which windows count. With the missing letters summed out and fields 20–21 masked, none of the 351 swaps or 200 random orders beats D27 on either input. Exchanging the two entirely lost columns, 2 and 5, produces the sole tie. This tests the order and layout. It cannot recover absent letters.
 
 ## Transcription doubts
+
+- Opening, M p. 114 field 35 - read: ttchu or ttehu. Checked: image, decode, transcription. The loop may be e. Both landing fields are masked. N is a relay of the same reception.
+- Opening, M p. 115 field 66 - read: utsxh. Checked: image, decode, transcription. The small loop belongs to the cursive s in the revised reading. The first pass and N have utosxh. The six-letter group in N is masked.
 
 - Opening (M p. 114, N p. 20) - read: ucivi in M, ncivi in N. Checked: image, decode, transcription. The manuscript's initial stroke resembles u. The service references differ too. Retain both 5292 and 5992 as doubtful.
 - First continuation (K p. 69, fields 18, 31, 34, 44, 47, 60 and 85) - read: xmoer at 31. Checked: image, decode, transcription. The round o matches the typed form. The damaged d/i in t?ts, dots by rp and rh and isolated faint signs stay masked. The position of rh within its group is tentative.
@@ -65,16 +78,16 @@ Scoring only complete four-letter windows had favoured eight swaps in the earlie
 
 | Part | Exact | Corrected | Unread or doubtful | Total |
 |---|---:|---:|---:|---:|
-| Opening, fragments | 4 | 3 | 9 | 16 |
+| Opening, fragments | 5 | 10 | 17 | 32 |
 | First continuation | 75 | 13 | 8 | 96 |
 | Second continuation | 34 | 47 | 28 | 109 |
-| Whole dispatch | 113 | 63 | 45 | 221 |
+| Whole dispatch | 114 | 70 | 53 | 237 |
 
-The whole-text count includes isolated words in damaged passages. All four exact opening words are stops. The 108 holes include each bracketed word and each unsegmented loss, counted once because its word extent is unknown. This is a minimum estimate of losses. The alignment gives one-based inclusive cell ranges by part, with the first continuation labelled body. A word is exact only if each letter occurs at that cell in at least one copy and the interpretation is secure. Separators and clear text are excluded. The replay declares differing received letters as alternatives for the same position. Square brackets in the evidence column mark individual supplies, braces mark doubtful interpretations.
+The whole-text count includes isolated words in damaged passages. Three stops, MSK and tolko are exact in the opening. The former stop at 547–550 now needs a letter. The last gap of the earlier edition is now divided at cell 566 and the radio units are counted separately. The 123 holes include each bracketed word and each unsegmented loss, counted once because its word extent is unknown. This is a minimum estimate of losses. The alignment gives one-based inclusive cell ranges by part, with the first continuation labelled body. A word is exact only if each letter occurs at that cell in at least one copy and the interpretation is secure. Separators and clear text are excluded. The replay declares differing received letters as alternatives for the same position. Square brackets in the evidence column mark individual supplies, braces mark doubtful interpretations.
 
 ## Remaining gaps
 
-- Opening - blocker: needs-physical-access. No surviving overlap secures the join across the missing middle. A longer reception or sender's copy is needed.
+- Opening - blocker: needs-physical-access. No surviving overlap secures the join across the missing middle. Neither copy settles the exact pair of surplus groups, the wording before MSK or the verb after tolko. A longer reception or sender's copy is needed.
 - First continuation - blocker: needs-physical-access. Damage and conflicting receptions leave the run after America, the other marked words, tysiac, reiha, the Swedish name and the final names and instruction uncertain. A clear copy or contemporary decrypt could decide these.
 - Second continuation - blocker: needs-physical-access. Only one reception survives. The placement rests on the likelihood comparison. A further reception or outgoing copy could resolve the unmarked loss, names, power limit and hours.
 
@@ -85,14 +98,16 @@ The whole-text count includes isolated words in damaged passages. All four exact
 - [x] known-keys. All 29 comparison orders scored below D27 on the combined first continuation. The closest was the distinct 27-column order of no. 53.
 - [x] print. Searched the editions and indexes in [PRIOR_ART.md](PRIOR_ART.md). Three works and the December issues of Rassvet remain unread. The British decrypts and Soviet outgoing file were unavailable.
 - [x] key-rebuild. Recovered the order from the ciphertext and applied it anew to each complete trial grid.
-- [x] retry. Enlarged the disputed signs, collated the page turns and tested alternative placements. The unrecovered text stays open.
+- [x] retry. Enlarged the disputed signs, collated the page turns and tested alternative placements. For the opening, compared single and paired omissions without scoring the radio rows. The earlier fragments stay open.
 
 ## Replay and credit
 
 Run `python targets/chicherin1919caw6241/replay.py` and `python docs/_replay.py chicherin1919caw6241 --check` from the repository root. The first checks the [hashes](SHA256SUMS.txt), every station grid, inverse, alignment and word count. Run `python targets/chicherin1919caw6241/check_order.py` with NumPy for the beam and swap checks. The substitution-pair test does not apply to a permutation of positions.
 
+Run `python targets/chicherin1919caw6241/check_restart.py` to compare the opening layouts.
+
 For the second continuation run `python targets/chicherin1919caw6241/check_layout.py /path/to/pg1342.txt` with the [Project Gutenberg text of Jane Austen’s Pride and Prejudice](https://www.gutenberg.org/cache/epub/1342/pg1342.txt). The script checks its SHA-256 after line-ending normalization. The book supplies English letter frequencies only.
 
 Credit the Polish station operators, CAW-WBH, Daniel Bourdeau and the Cyphersolver contributors for the intercepts, archive and catalogue. The work draws on the Stomoniakov tools and [Russian Wikipedia corpus](../stomoniakov1921/NOTES.md) by tttzqw with Gemini 4 Carbon, with credit to the Wikipedia authors under CC BY-SA 4.0.
 
-AI disclosure. Craig Vander Galien directed the work. Codex GPT-6.3 Astra transcribed the sheets, fitted D27, prepared the reading and implemented the replay. Claude Opus 5.5 reviewed the scans and reading and re-derived D27 from the ciphertext. The reading awaits maintainer review.
+AI disclosure. Craig Vander Galien directed the work. Codex GPT-6.3 Astra transcribed the sheets, fitted D27, prepared the reading and implemented the replay. Claude Opus 5.5 reviewed the scans and reading and re-derived D27 from the ciphertext. The model checks are internal reviews. The maintainer review of #2079 refers to the earlier edition. The opening revision awaits review.

@@ -1,0 +1,73 @@
+{
+ "sheet": "MF",
+ "reader": 1,
+ "raw": "CHECK MF (reader 1) | 1=Questa; 2=ONESEVENZERO PD TWOTWO; 3=rinova; 4=100,000; 5=ch' ivi; 6=SLAVE SINHA PAUL AND MOGUL BURNS; 7=Tanta; 8=1,800,000; 9=ch' io; 10=ONEFOURFIVE PD EIGHTTHREE; 11=SLAVE KIRBY MILNE AND TUAN EBAN",
+ "items": {
+  "m_questa": {
+   "answer": "Questa",
+   "expected": "Questa",
+   "kind": "test",
+   "match": true
+  },
+  "f_170": {
+   "answer": "ONESEVENZERO PD TWOTWO",
+   "expected": "ONESEVENZERO PD TWOTWO",
+   "kind": "test",
+   "match": true
+  },
+  "m_rinova": {
+   "answer": "rinova",
+   "expected": "rinova",
+   "kind": "control",
+   "match": true
+  },
+  "f_100k": {
+   "answer": "100,000",
+   "expected": "100,000",
+   "kind": "test",
+   "match": true
+  },
+  "m_chivi": {
+   "answer": "ch' ivi",
+   "expected": "ch' ivi",
+   "kind": "test",
+   "match": true
+  },
+  "f_diff": {
+   "answer": "SLAVE SINHA PAUL AND MOGUL BURNS",
+   "expected": "SLAVE SINHA PAUL AND MOGUL BURNS",
+   "kind": "test",
+   "match": true
+  },
+  "m_tanta": {
+   "answer": "Tanta",
+   "expected": "Tanta",
+   "kind": "control",
+   "match": true
+  },
+  "f_18m": {
+   "answer": "1,800,000",
+   "expected": "1,800,000",
+   "kind": "test",
+   "match": true
+  },
+  "m_chio": {
+   "answer": "ch' io",
+   "expected": "ch' io",
+   "kind": "test",
+   "match": true
+  },
+  "f_145": {
+   "answer": "ONEFOURFIVE PD EIGHTTHREE",
+   "expected": "ONEFOURFIVE PD EIGHTTHREE",
+   "kind": "test",
+   "match": true
+  },
+  "f_slkm": {
+   "answer": "SLAVE KIRBY MILNE AND TUAN EBAN",
+   "expected": "SLAVE KIRBY MILNE AND TUAN EBAN",
+   "kind": "test",
+   "match": true
+  }
+ }
+}

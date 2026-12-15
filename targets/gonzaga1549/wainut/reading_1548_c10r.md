@@ -4,6 +4,6 @@
 
 ## Spanish
 
-Hauemos uisto lo que escriuis sobre las cosas de Genoua°, que nos ha parescido muy prudentemente considerado, y no ay que responder a ello mas de lo que entendereis por lo que el duque [?d'Alua] escriue al Embaxador Figueroa°.
+Hauemos uisto lo que escriuis sobre las cosas de Genoua, que nos ha parescido muy prudentemente considerado, y no ay que responder a ello mas de lo que entendereis por lo que el duque [?d'Alua] escriue al Embaxador Figueroa°.
 
 De lo que ay entendiere del Rey de Francia, de su baxada en Italia, os rogamos que tengais muy particular cuydado de auisarnos, y si fuere cosa cierta y de qualidad° que conuenga y [?serla], despachareis correo a diligencia con ello.
