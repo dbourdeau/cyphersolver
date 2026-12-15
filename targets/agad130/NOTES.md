@@ -190,3 +190,43 @@ Every marked cell, with the reading kept and the ground. A = pass A, B = pass B,
 | `translation.md` | English translation |
 | `contributor_readme.md` | the contributor's summary |
 | `profile.json` | the target profile |
+
+## Scans 2-3: the 17 x 17 grille (follow-up to the scans 5-6 target)
+
+**What it is.** Another letter of the unit (scans 2-3: clear opening, a block of 38 rows of 17 spaced cells, clear end
+with "mon cher Abbé"). The block is a turning grille of 17 x 17 cells, 72 holes plus an unused centre. Grid 1 is on
+scan 2 (rows 0-13 only), grid 2 on scan 3 left (full), grid 3 on scan 3 right (rows 0-6 only). The blank cell at
+(8, 8) on scans 2 and 3 left is the unused centre.
+
+**Where the key comes from.** Sister letter no. 129 of the same series holds three 17 x 17 grids and, on a separate
+leaf in another hand, their period decipherment ("Vous n'ignorez point sans doute le sort du vizir culbuté par la
+faction des Russes à Constantinople… le Roi je sçais cela de bonne part", 969 letters). One blind pass of the three
+grids (a Claude Opus 5.5 agent, no plaintext) and the plaintext gave the grille by hill climbing on the 72 orbits,
+scored by the longest common subsequence with the plaintext. Turn order (0, 1, 2, 3) fails (LCS 162-191 of 300 on
+grid 1); (0, 3, 2, 1) fits (268 of 300). The three grids give the same grille independently, 72 of 72 orbits; every
+orbit holds by a margin of at least 3 (total LCS 855 of 965 letters). The centre is blank in all three grids. 129 is
+not part of this PR (its images are not ours to publish; its reading is the period one).
+This step is not reproducible from the repository: only the resulting `s2-3_key.tsv` is shipped, and the derivation from 129, `measure2.py` and the PREREG2 files are not in the folder. The key of scans 2-3 comes from adjacent plaintext (the period decipherment of 129); the key of scans 5-6 is from the ciphertext alone.
+
+**Pre-registration and measurement.** PREREG2 (frozen before the key touched scans 2-3 and before their new
+transcription passes; SHA-256 manifest timestamped by DigiCert, RFC 3161, 12:27:24 GMT, 14 Dec 2026; not posted on
+#1023). Measure: best French bigram score over 19 pre-declared ways to cut the 38 rows into grids of 17 rows x 4
+starting turns: -2.543 per letter; 1,000 random one-hole-per-orbit grilles with the same maximisation: max -2.894,
+median -2.986; **p < 0.001**. The same test on no. 143 scan 3 does not apply: that block is not laid out on columns
+(another hand, 3 March 1771); it stays unread.
+
+**Declared choices after the measure.**
+1. The score chose starting turn 1; this only rotates the four 72-letter slices of each grid. The reading uses turn 0,
+   the order of 129, the only order that joins the grids ("deja | a' parler", "mieux que de | brouiller"). PREREG2
+   foresaw this choice.
+2. Grids 1 and 3 are partial (14 and 7 rows): the writer used only the top rows, in all four turns. The text runs on
+   without a break at all step and grid joins.
+3. The reading was made by a fresh agent that had not run the measure; a hostile review by another fresh agent
+   downgraded 8 sure letters and 7 probable ones and put three dropped cells back in the count; then one rule was set
+   for all letters read otherwise than written (restored), which moved the four "f-like glyph = t" letters from
+   probable to restored.
+4. The two blind passes are by the same model and agree closely; their agreement is not two independent witnesses.
+
+**Transcription doubts (scans 2-3).** 60 of 646 positions differ between the passes (both readings in
+`s2-3_passes.txt` and in the A|B lines of `s2-3_decryption.txt`). Cells read otherwise than written are listed in
+`s2-3_reading.md` (Weak points).

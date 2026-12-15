@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "agad130",
- "title": "A turning-grille (Fleissner) letter on plurality and bought votes, 22 October 1766?, probably to Father Betański (AGAD 1/338/0/1/130, scans 5-6): grille recovered, read in part",
+ "title": "Turning-grille (Fleissner) letters on plurality, Repnin and bought votes, autumn 1766?, probably to Father Betański (AGAD 1/338/0/1/130, scans 2-3 and 5-6): grilles recovered, read in part",
  "documents": [
   {
    "id": "agad-1-338-130-s5-6",
@@ -36,13 +36,47 @@
     "from": "unknown",
     "to": "unknown"
    }
+  },
+  {
+   "id": "agad-1-338-130-s2-3",
+   "read": "read in part",
+   "shelfmark": "AGAD Warsaw, fonds 338, 1/338/0/1/130, scans 2-3 (a letter of two pages: clear opening, cipher block, clear end)",
+   "date": "autumn 1766? (not stated; the clear part speaks of the Diet in session, the cipher of Repnin and Benoît pressing the King on the Constitution of [17]6[4])",
+   "year": 1766,
+   "country": "Poland",
+   "route": "an unknown writer of the 'republican' party -> probably Father (abbé) Betański ('mon cher Abbé' in the clear part)",
+   "language": "French",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the letter. The key comes from sister letter no. 129 (unit 1/338/0/1/129), whose three grids carry a period plaintext on a separate leaf.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 644,
+    "unit": "symbols",
+    "measured": true,
+    "file": "s2-3_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Two new blind passes by separate Claude Opus 5.5 agents (no key, no reading, cell by cell on a 17-column grid), merged by a mechanical rule frozen before the measurement (disagreement -> '?'); both passes in s2-3_passes.txt.",
+    "image_quality": "fair",
+    "notes": "38 rows of 17 cells: scan 2 rows 0-13 of grid 1, scan 3 left grid 2, scan 3 right rows 0-6 of grid 3; blank unused centre (8,8) in grids 1 and 2. Some cells hold 2-3 letters (ce, ti, ssi). 60 of 646 positions differ between the passes."
+   },
+   "places": {
+    "from": "Warsaw?",
+    "to": "unknown"
+   }
   }
  ],
  "system": {
   "types": [
    "transposition"
   ],
-  "summary": "Turning grille (Fleissner) of 18 x 18 cells with 81 holes, one per orbit under quarter turns; plain French letters, figures and punctuation in the cells. Recto filled through the four positions, read in the order 0, 2, 1, 3 (not a simple turning sequence); verso written through position 0 only, which shows the holes. Six verso marks outside the grille (a false start in position 3); one faint hole (15,15).",
+  "summary": "Turning grille (Fleissner) of 18 x 18 cells with 81 holes, one per orbit under quarter turns; plain French letters, figures and punctuation in the cells. Recto filled through the four positions, read in the order 0, 2, 1, 3 (not a simple turning sequence); verso written through position 0 only, which shows the holes. Six verso marks outside the grille (a false start in position 3); one faint hole (15,15). Scans 2-3 (another letter of the unit): turning grille of 17 x 17 cells, 72 holes, centre unused, the same grille and order as the three grids of letter no. 129; read in the turns 0, 3, 2, 1; the writer used only the top 14 rows (grid 1) and 7 rows (grid 3) of a grid.",
   "symbol_kind": "digits and letters",
   "distinct_symbols": 28,
   "diacritics": {
@@ -69,7 +103,8 @@
   },
   "inputs": [
    "images",
-   "transcription"
+   "transcription",
+   "sibling key"
   ],
   "attack": "ciphertext-only",
   "human_role": "Brice Dudout downloaded the scans from szukajwarchiwach.gov.pl, set the rules (pre-registration, blind passes, hostile reviews, images kept private) and answered the blind shape sheet AG1 (2 target cells, 2 controls, both correct). AI agents transcribed, measured, read and reviewed.",
@@ -149,16 +184,65 @@
    "kind": "verification",
    "what": "Blind shape sheet AG1 answered by Brice Dudout: 2 target cells chosen by a rule frozen before the answers, 2 controls ((5,13) P, (6,7) d), both correct. (2,8): cursive R picked, [R] -> {R} (no Q thumbnail was offered); (17,10): 'et' picked, {et} confirmed. Letters read 387 -> 388 of 407 (0.951 -> 0.953); words read unchanged (50 of 81). Fewer than 8 target signs: not a sign_check.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "sibling key",
+   "technique": [
+    "plaintext matching",
+    "hill climbing"
+   ],
+   "what": "Key for scans 2-3 recovered on sister letter no. 129 (not on 130): one blind pass of its three 17 x 17 grids, period plaintext transcribed (969 letters); hill climbing on the 72 orbits with the longest common subsequence against the plaintext. Turn order (0,1,2,3) fails (LCS 162-191 / 300), (0,3,2,1) fits (268 / 300). The three grids give the same grille independently (72 of 72 orbits; every orbit by a margin of at least 3).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "hypothesis",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "PREREG2 written and its SHA-256 manifest timestamped by DigiCert (RFC 3161) at 12:27:24 GMT, 14 Dec 2026, before the new transcription passes and before the key touched scans 2-3 (not posted on #1023). H3: the 129 grille reads 130 scans 2-3. H4: same for 143 scan 3, if laid out on 17 columns.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "transcription",
+   "what": "Two new blind passes of the scans 2-3 block on a 17-column grid (Claude Opus 5.5 agents); mechanical merge.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "solver",
+   "technique": [
+    "key matching",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "H3, single run of measure2.py: best of 19 pre-declared row divisions x 4 starting turns scores -2.543 per letter (French bigrams) against 1,000 random one-hole-per-orbit grilles with the same maximisation (max -2.894, median -2.986): p < 0.001. The division chosen (scan 2 = top of a grid) is also shown by the blank centre cell. The starting turn chosen by the score (1) only rotates the four 72-letter slices; the reading uses turn 0, the order of 129, the only one that joins the grids (declared in PREREG2).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Reading by sense by a fresh Claude Opus 5.5 agent that had not run the measure (sure / {probable} / [restored] / ‹unresolved›): 0.972 of letters; hostile review by another fresh agent: 0.960; one rule applied after it for every letter read otherwise than written (f-like glyph -> t restored): 722/756 = 0.955 letters, 107/168 = 0.637 words.",
+   "result": "partial"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "The grille is the set of filled cells of the verso, which was written through one position only; confirmed by a pre-registered bigram test against 1,000 random grilles (p < 0.001) and corrected after the test to 81 holes, one per orbit (G0), each correction fixed by the recto.",
+  "method_basis": "The grille is the set of filled cells of the verso, which was written through one position only; confirmed by a pre-registered bigram test against 1,000 random grilles (p < 0.001) and corrected after the test to 81 holes, one per orbit (G0), each correction fixed by the recto. Scans 2-3 (a second block, 17 x 17 turning grille): key recovered from the period decipherment of the sister letter no. 129 of the same series (key recovered based on adjacent plaintext); not reproducible from this repository, because the images and transcription of 129 are not published here and measure2.py and the PREREG2 files are not in the folder.",
+  "parts": [
+   {"label": "Scans 5-6 (one leaf, recto and verso)", "method": "key recovered from ciphertext-only", "extent": "partial", "basis": "grille read off the verso of the letter itself; pre-registered bigram test"},
+   {"label": "Scans 2-3 (17 x 17 turning grille)", "method": "key recovered based on adjacent plaintext", "extent": "partial", "basis": "grille fitted to the period decipherment of the sister letter no. 129 (hill climbing on 72 orbits, 72 of 72 agreeing); only the resulting s2-3_key.tsv is shipped"}
+  ],
   "contribution": [
-   "transcription",
-   "key recovered"
+   "key recovered",
+   "transcription"
   ],
   "provenance": "contributed",
   "verification": [
@@ -172,7 +256,7 @@
   "fraction_read": 0.617,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading.md, counted by hand on 14 Dec 2026: 81 words, 50 sure, 14 with a probable letter, 17 with a restored or unresolved letter (probable words and supplied letters are holes). The pre-registered letter count is 388/407 = 0.953 (sure + probable letters; 0.951 without the human sheet AG1); it does not decide the class.",
+  "fraction_read_source": "reading.md, counted by hand on 14 Dec 2026: 81 words, 50 sure, 14 with a probable letter, 17 with a restored or unresolved letter (probable words and supplied letters are holes). The pre-registered letter count is 388/407 = 0.953 (sure + probable letters; 0.951 without the human sheet AG1); it does not decide the class. Scans 2-3 are counted separately in their own text entry (0.637 of words).",
   "key_file": "key.tsv",
   "texts": [
    {
@@ -199,13 +283,38 @@
      "date": "2026-12-14",
      "note": "Reran decode_grille.py --check (matches); read the decryption as French sentences with the writer's slips; counts recomputed 50/81 and 388/407; scans not opened."
     }
+   },
+   {
+    "doc": [
+     "agad-1-338-130-s2-3"
+    ],
+    "label": "Cipher block of a letter, autumn 1766? (AGAD 1/338/0/1/130, scans 2-3)",
+    "transcription": "s2-3_transcription.txt",
+    "decryption": "s2-3_decryption.txt",
+    "reading": "s2-3_reading.md",
+    "translation": "s2-3_translation.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.637,
+    "cipher_words": 168,
+    "holes": 61,
+    "summary": "Repnin and Benoît asked the King in a private audience to undo the Constitution of [17]6[4] on plurality and to annul the confederation, threatening a public declaration and a re-confederation; the King refuses his ministers; the Austrian General is believed to flatter him; Repnin gave a 'republican' dinner attended by 'our whole party'; the writer awaits Mokronowski.",
+    "note": "Letters: 661 sure, 61 probable, 29 restored, 5 unresolved of 756 (0.955). Words: 107 of 168 with no marked letter (0.637). Key from letter no. 129, not from this letter.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.5 (the fresh reader agent), for Brice Dudout",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-14",
+     "note": "Read as sentences against the translation: coherent French, continuous across the 12 steps and the 3 grids. Not independent: an AI reader in the same thread; the hostile review was made by another fresh Claude Opus 5.5 agent. No person has read the text as sentences. The other maintainer may regrade."
+    }
    }
   ],
   "credits": [
    {
     "who": "dudout",
     "role": "solution",
-    "note": "Brice Dudout, L'Europe chiffrée (https://bdudout.github.io/europe-chiffree/), with Claude Opus 5.5 agents: scans downloaded, rules set, blind shape sheet AG1 answered; transcription, grille, measurement, reading and reviews by the agents",
+    "note": "Brice Dudout, L'Europe chiffrée (https://bdudout.github.io/europe-chiffree/), with Claude Opus 5.5 agents: scans downloaded, rules set, blind shape sheet AG1 answered; transcription, grille, measurement, reading and reviews by the agents; scans 2-3: key recovered on letter no. 129 with its period decipherment (anonymous 18th-century decipherer)",
     "date": "2026-12-14"
    }
   ],
@@ -229,8 +338,13 @@
     "item": "the year of the heading ('17?2') against a content of 1766-67",
     "blocker": "illegible",
     "detail": "third digit not legible, last digit a 2"
+   },
+   {
+    "item": "scans 2-3: 61 of 168 words with a marked letter; the year of the Constitution ([17]6[4]); 'et ‹du› dit aussi'; one #-like cell after 'les vieux'",
+    "blocker": "illegible",
+    "detail": "two blind passes; s2-3_reading.md lists the weak points"
    }
   ],
-  "notes": "Grille recovered from the verso and confirmed by a pre-registered test on the uncorrected 86-mark grille (p < 0.001 against 1,000 random grilles). Read in part: 0.953 of letters by the pre-registered count, crossed narrowly (0.951 without the human sheet, 0.946 counting the two blank holes), but 0.617 of words by the read bar. Declared deviations from the pre-registration: mechanical arbitration of the two passes, third look at 67 cells after the measure, reading by sense by the thread's agent, 81-hole controls against an 86-mark grille, read share on the grille G0 corrected after the measure. Not the key of letter 446 (no. 131, Prabal Gupta, issue #331): rejected on all blocks. 130 scans 2-3 and 143 scan 3 stay unread."
+  "notes": "Grille recovered from the verso and confirmed by a pre-registered test on the uncorrected 86-mark grille (p < 0.001 against 1,000 random grilles). Read in part: 0.953 of letters by the pre-registered count, crossed narrowly (0.951 without the human sheet, 0.946 counting the two blank holes), but 0.617 of words by the read bar. Declared deviations from the pre-registration: mechanical arbitration of the two passes, third look at 67 cells after the measure, reading by sense by the thread's agent, 81-hole controls against an 86-mark grille, read share on the grille G0 corrected after the measure. Not the key of letter 446 (no. 131, Prabal Gupta, issue #331): rejected on all blocks. 143 scan 3 stays unread (not on a column grid; another hand, 1771). Scans 2-3 (added in a follow-up): 17 x 17 grille recovered on sister letter no. 129 (period plaintext), frozen (PREREG2, DigiCert 12:27:24 GMT) and confirmed on 130 by a single test (p < 0.001); read in part, 0.955 of letters, 0.637 of words."
  }
 }
