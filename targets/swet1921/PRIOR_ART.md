@@ -36,3 +36,9 @@ The review compared the GitHub catalogue, existing targets, solved list and rece
 [Krasin’s London telegram of 2 June 1921, with Lenin’s note of 7 June, document 523](https://leninism.su/works/115-conspect/4238-v-i-lenin-i-vchk-chast-1.html?start=5) mentions Joseph France, Mark Watson, a visa and the renewal of relations. [Berlin 528](texts/528/ru.txt) is dated 16 June, refers to Krasin in the third person and asks Litvinov about additional travellers. The London text corroborates the names and purpose. It did not supply the key or the reconstruction. The visit recurs in [604](texts/604/en.txt).
 
 Searches of the diplomatic print index, DVP IV references, indexed Google Books and docs.historyrussia.org used “сенатор Френс Ватсоном”, “Литвинову Френс Ватсоном Лутовинов 16 июня 1921”, “Копп Лутовинов Френс Берлин” and “Joseph France Watson Krasin”. No matching Berlin original located. The archive limits above still apply.
+
+## No. 458 · 15 December 2026
+
+Queries included `"советую ко всем противоположным сведениям" "недоверием" Польша Лутовинов 1921`, `"фактически никто ее не ждет" "сугубым недоверием"` and `"Łutowinow" "Śląska" "Poincaré" "1921" depesza Pepłoński`. No matching text or separate CAW entry was identified. Frame 1267 continues the series. It does not repeat the message on 1268.
+
+The checks covered DVP SSSR II–VI, Moscow–Berlin, the indexed Russian historical documents, the Polish print index, and the Cyphersolver catalogue, issues and pull requests. No earlier reading emerged. Unindexed Polish translations, British HW 12, other RG 457 files and Soviet office copies remain unchecked at document level. Priority is unknown.

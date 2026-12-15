@@ -2,9 +2,9 @@
 
 **Read in part.** On 28 July Moscow asked Berlin to repeat an unreadable dispatch and warned against using four numbered “Svet” passwords. The name **света** is literal. Two words in the warning and one digit of the second number need repair. Earlier messages describe negotiations over the size of the Polish army, a proposed revision of the Treaty of Riga and the risk that the ship Transbalt might be seized. These are reports and opinions of the correspondents.
 
-The same Russian table gives connected passages or fragments in **110 dispatches**. The order and length hidden in the transmitted digits predicted two of them without searching. [421](texts/421/en.txt) reports that Germany has no objection to the departure of Soviet ships. [680](texts/680/en.txt) asks for warehouse space in Petrograd for 20,000 tonnes of food a month. It refers to 670–673. [671](texts/671/en.txt) describes two companies and [672](texts/672/en.txt) lists supplies. In July [645](texts/645/en.txt), [646](texts/646/en.txt) and [647](texts/647/en.txt) carry successive parts of a report on Poland. In August [726](texts/726/en.txt), [727](texts/727/en.txt) and [728](texts/728/en.txt) discuss Upper Silesia.
+The same Russian table gives connected passages or fragments in **111 dispatches**. The order and length hidden in the transmitted digits predicted two of them without searching. [421](texts/421/en.txt) reports that Germany has no objection to the departure of Soviet ships. [680](texts/680/en.txt) asks for warehouse space in Petrograd for 20,000 tonnes of food a month. It refers to 670–673. [671](texts/671/en.txt) describes two companies and [672](texts/672/en.txt) lists supplies. In July [645](texts/645/en.txt), [646](texts/646/en.txt) and [647](texts/647/en.txt) carry successive parts of a report on Poland. In August [726](texts/726/en.txt), [727](texts/727/en.txt) and [728](texts/728/en.txt) discuss Upper Silesia.
 
-The internal review found continuous text with local damage in 75 of the first 109 messages and partial text in 34. The additional 528 is counted here as continuous with local damage. Those categories describe how far the sense can be followed. **5,667 of 7,629 estimated cipher words** are literal under the stricter word count. All 1,962 doubtful or restored words and gaps count against it. Four qualify as read, 104 as read in part and two as decoded, not read. [207](texts/207/ru.txt) has no holes. [411](texts/411/ru.txt) has one in 25. [327](texts/327/ru.txt) and [449](texts/449/ru.txt) use the short-text floor with two holes in ten and one in sixteen respectively. Order 094 recurs on 207 and 609, order 095 on 411, 449 and 180, and order 082 on 327, 147, 204 and 427. A separate image check supplies the two masked words in 327. In 207 the request to repeat numbers 365 and 257 is entirely literal. In 449 the departure of Peters for Moscow on 26 May is literal but the port is supplied. In 411 only the name at the end needs repair. These four readings use a fixed table. They were outside the blind test.
+The internal review found continuous text with local damage in 75 of the first 109 messages and partial text in 34. Nos. 528 and 458 bring the continuous group to 77. Those categories describe how far the sense can be followed. **5,751 of 7,723 estimated cipher words** are literal under the stricter word count. All 1,972 doubtful or restored words and gaps count against it. Four qualify as read, 105 as read in part and two as decoded, not read. [207](texts/207/ru.txt) has no holes. [411](texts/411/ru.txt) has one in 25. [327](texts/327/ru.txt) and [449](texts/449/ru.txt) use the short-text floor with two holes in ten and one in sixteen respectively. Order 094 recurs on 207 and 609, order 095 on 411, 449 and 180, and order 082 on 327, 147, 204 and 427. A separate image check supplies the two masked words in 327. In 207 the request to repeat numbers 365 and 257 is entirely literal. In 449 the departure of Peters for Moscow on 26 May is literal but the port is supplied. In 411 only the name at the end needs repair. These four readings use a fixed table. They were outside the blind test.
 
 ## Messages and witnesses
 
@@ -73,6 +73,7 @@ The table below links to each Russian text, English translation and transcriptio
 | [225](texts/225/ru.txt) · [EN](texts/225/en.txt) · [digits](texts/225/cipher.txt) | 26 May | 669 | 079 · 20 | A son’s illness and two undecipherable messages. | P | 25/33 |
 | [446](texts/446/ru.txt) · [EN](texts/446/en.txt) · [digits](texts/446/cipher.txt) | 28 May | 669 | 038 · 30 | Krasin on funds, possible orders and Akashev’s discretion. | P | 19/64 |
 | [449](texts/449/ru.txt) · [EN](texts/449/en.txt) · [digits](texts/449/cipher.txt) | 28 May | 669 | 095 · 14 | Peters’s departure for Moscow. | C | 15/16 |
+| [458](texts/458/ru.txt) · [EN](texts/458/en.txt) · [digits](texts/458/cipher.txt) | 30 May | 669 | 097 · 25 | Lutovinov discounts reports of war in Poland. | C | 84/94 |
 | [464](texts/464/ru.txt) · [EN](texts/464/en.txt) · [digits](texts/464/cipher.txt) | 30 May | 6273 | 032 · 28 | Heavy industry, French capital and the London terms. | C | 88/94 |
 | [3200/S](texts/3200S/ru.txt) · [EN](texts/3200S/en.txt) · [digits](texts/3200S/cipher.txt) | 2 June | 669 | 049 · 26 | A family message and an order to suspend publication. | C | 28/34 |
 | [522](texts/522/ru.txt) · [EN](texts/522/en.txt) · [digits](texts/522/cipher.txt) | 14 June | 669 | 010 · 29 | The Modesta’s voyage and the reluctance of German shipowners to sail to Petrograd. | C | 57/77 |
@@ -178,7 +179,7 @@ The 22-column order of 554 also fits 654 after removing the marked echo. The 30-
 
 [Ten rows](decimal.txt), numbered 0–9, assign each two-digit group to a decimal digit. Read any indicator quintet as two such pairs followed by a literal digit. The ten early digits usually give an order number and the number of payload digits. The late groups often reverse them. In [the ledger](indicators.tsv) a and c are the first and second early labels, e and b the first and second late labels. Choose the first complete 0xx in a, b, e order. Take c for length if even and in 40–998, otherwise try b if e equals the chosen code, else e. Suffixes like 048b mark different permutations with the same number. The digits name a family and cannot resolve every permutation.
 
-Of 122 witnesses in this edition, 114 agree with the selected order family and 112 with the final length. These figures include copies and orders chosen with the indicators in view. In 346 and 546 both fields give 008 and 046 respectively, yet 018 and 045 read the texts. The Polish 411 gives 094 against 095 at both ends of the American copy. The remaining discrepancies affect 264, 308, 645 and the Polish receptions of 609 and 382. On the locked transcription of 264 both indicators give only ?33. A later scan check is given below. The ending digits of 177 are even but its first digit looks like 9, hence 94602. In 147 and 240 the opener is masked. A single opening digit cannot prove the table.
+Of 123 witnesses in this edition, 115 agree with the selected order family and 113 with the final length. These figures include copies and orders chosen with the indicators in view. In 346 and 546 both fields give 008 and 046 respectively, yet 018 and 045 read the texts. The Polish 411 gives 094 against 095 at both ends of the American copy. The remaining discrepancies affect 264, 308, 645 and the Polish receptions of 609 and 382. On the locked transcription of 264 both indicators give only ?33. A later scan check is given below. The ending digits of 177 are even but its first digit looks like 9, hence 94602. In 147 and 240 the opener is masked. A single opening digit cannot prove the table.
 
 ### Whole-message reserve
 
@@ -206,12 +207,25 @@ The indicators give 003 and 043, with 764 digits twice. An initial 28-column ord
 
 [Repeat the comparison](check528.py) on the stripped stream with one five-digit omission starting at each offset from 40 to 755 by fives, then one terminal fill digit removed. The best score per pair at the four stages was −0.043921, 0.594990, 1.099854 and 0.732966. The last three prefer D101. None of 499 shuffles reached 1.099854 when each was offered the same four orders and all drops. The best shuffled maximum was −1.411557. The controls preserve field lengths, mask positions, ends and adjacent repeats. They condition on the four selected orders and cannot test the earlier search or establish a blind prediction.
 
+### The report on Poland, 30 May
+
+[No. 458](texts/458/en.txt) continues No. 457. Lutovinov doubts reports of war in Poland, warns Chicherin against relying on German sources and says that the views of France and England have drawn closer. The dispatch is dated 30 May. The sheet is dated 24 June. The next part on [frame 1267](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-1267.jpg) refers back to 458.
+
+On the [lower telegram](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-1268.jpg), six counters 00025 through 00150 occur at physical positions 26, 52, 78, 104, 130 and 156. The 172 fields left include the opener. With this numbering the blind scan copy agreed with the OCR at 170 fields. It had 20632 at g17 with 20532 as an alternative. The edition takes 20532 (четыре) and the scan’s 10514 at g143 (pair 372 gives а). At g117 and g156 the raised 3 and 5 yield 39457 and 97455. They give н at pair 382 and ф at 380. The [baseline readings](alternatives.tsv) 29457 and 97450 would give **сяравоции** in place of **франции**. The choice of which line to apply the raised digits to takes the reading into account.
+
+The 94-word estimate follows the division of the damaged stretches **сгрманиеи** and **авантюристскихинтригани**. Each costs one hole of uncertain extent. An underscore joins the words of a tentative expansion inside one bracket. Counting each proposed word separately would give 84/96. The literal count includes the spelled telegram abbreviations and Пуанкаре. The translation of the broken first sentence is tentative.
+
+The [local screen](texts/458/reserve.json) held back fields 115–172 on the earlier OCR. With reserved digits masked, the first 114 fields selected the same 25-column order 097 as 378, with one digit of fill. The unused indicators 1908745824 and 7989415127 both give 097 and 834 digits. The original held score includes 167 mixed pairs and 56 wholly held pairs. No refit in 9,999 or a further 19,999 reached it. Only **на** and **не** were wholly held words in the earlier test. This was a local test on previously studied material. The scan corrections followed selection.
+
+[Check 458](check458.py) scores only the 56 pairs with both digits held. The preceding two letters supply context even when they came from the first part. On the corrected tape the score is 1.6234 per held pair. None of 5,000 shuffles reached it (maximum 0.5797). Only reserved groups of like parity move, preserving endpoints and immediate repeats. The model uses the first 650,000 characters of [DVP III](https://dvp.sssr.su/III.pdf) with 0.3 added to each trigram count. It scores log probability relative to uniform, with a 1.5 penalty and context break at a missing letter value. The separate mean in wires.json uses the usual whole-wire pair model on the same route and shuffles.
+
 ### Whole-body validation
 
-The whole-body check scores 30,896 alphabetic pairs out of 33,249 primary pairs. With 110 message boundaries, the validator sees 33,359 slots. Its 92.6% coverage is a pair count. The profile’s 74.3% is the smaller share of literal words, including the fragments. The mean is −2.548 against a best of −4.590 across 200 random keys and −4.108 across six shuffled refits. This tests the shared substitution conditional on the supplied routes. The [Russian adapter](ru_validate.py) uses the Karmen approach with the Stomoniakov Wikipedia sample and raises the shared scorer’s 5,000-token limit. Unread signs, stops, quotes and boundaries break windows.
+The whole-body check scores 31,305 alphabetic pairs out of 33,666 primary pairs. With 111 message boundaries, the validator sees 33,777 slots. Its 92.7% coverage is a pair count. The profile’s 74.5% is the smaller share of literal words, including the fragments. The mean is -2.545 against a best of -4.592 across 200 random keys and -4.115 across six shuffled refits. This tests the shared substitution conditional on the supplied routes. The [Russian adapter](ru_validate.py) uses the Karmen approach with the Stomoniakov Wikipedia sample and raises the shared scorer’s 5,000-token limit. Unread signs, stops, quotes and boundaries break windows.
 
 ## Transcription doubts
 
+- 458 (M316-042-1268, lower telegram) - read: 20532 at g17 despite a possible 20632, 23641 on line 4, 39457 at g117, 10514 at g143, 97455 at g156 and 23819 at g166. Checked: image, decode, transcription. Count the opener. The third digit at g143 is 5, misread as 6 in OCR. At g166 the I is over an 8. The raised 3 and 5 are taken with the line below. The alternatives and their effects are recorded above.
 Group numbers are one-based after the opener. All early masks remain in the scoring copies. Later observations below explain the brackets.
 
 - 464?3, 569?0 and variants (638) - read: 46403 and 56960 in both copies; checked: image, decode, transcription. CAW p. 40 has 21126 and 08366 for American 91126 and 08266, supporting восем and совершенно. Pair 36 is damaged, but the name Ломан recurs. Neither copy resolves сзалое.
@@ -244,6 +258,7 @@ The following checks use edit numbers including the opener. The raw files preser
 
 ## Remaining gaps
 
+- 458 - blocker: illegible. The damaged passage before Poincaré and the reading of Panafieu lack a second reception. No parallel settles the exact wording of the demobilization report.
 - 638, 305, 627 and 387, damaged words and references - blocker: illegible; Overstrikes and conflicting receptions remain. The four pairs in сзалое are visible, but the intended word is lost. No clear twin fixes the last repairs.
 - 646, 647 and 606, military estimates and the vessel report - blocker: illegible; A short group, typed alterations and conflicting digits interrupt the text. A clean sent copy would settle the remaining readings.
 - 678, 662 and 538, the Riga proposal, the press reference and the Greek approach - blocker: illegible; These Polish impressions have damaged figures and no matching full M316 witness in the comparison. The end of the newspaper passage is especially uncertain.
@@ -268,7 +283,7 @@ The following checks use edit numbers including the opener. The raw files preser
 
 ## Reproduction and credit
 
-From the repository root, with Python and NumPy, run
+For check458.py extract DVP III with `pdftotext -layout` to DIRECTORY/III.txt. From the repository root, with Python and NumPy, run
 
 ```
 python targets/swet1921/replay.py
@@ -276,6 +291,7 @@ python docs/_replay.py swet1921 --check
 python targets/swet1921/heldout.py
 python targets/swet1921/indicators.py
 python targets/swet1921/check528.py
+python targets/swet1921/check458.py DIRECTORY/III.txt
 python targets/swet1921/ru_validate.py
 ```
 
@@ -285,4 +301,4 @@ Credit Craig Vander Galien for this reading. Daniel Bourdeau and the Cyphersolve
 
 AI disclosure. OpenAI Codex recovered the orders and table, transcribed and edited the messages and prepared the translations. Google Gemini independently re-decoded the material and reviewed the evidence. All model reviews were internal.
 
-Human review: Craig Vander Galien reviewed this reading.
+Human review: Craig Vander Galien reviewed this reading. This statement applies to the earlier edition. The additional reading of 458 has had internal model review.

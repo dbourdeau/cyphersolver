@@ -221,6 +221,7 @@ def words(n):
             head = "«" if old.startswith("«") else ""
             if proposal.startswith("«"):
                 head, proposal = "«", proposal[1:]
+            proposal = proposal.replace("_", " ")
             core = proposal.rstrip(".,»")
             suffix = proposal[len(core) :]
             if core == ":":
@@ -285,7 +286,8 @@ def supplements(write):
     out = ["doc\tedits\tpair\tprimary\talternative\toutput"]
     for n, ops in (("327", "R16=44390 R18=00529 R25=43480"),
                    ("534", "R26=07183 R31=46218 R43=52224"),
-                   ("354", "D37 D52")):
+                   ("354", "D37 D52"),
+                   ("458", "R117=29457 R156=97450")):
         w = WIRES[n]
         fields = groups(n)[1:]
         alt = invert(unwrap(fields, {"edits": ops}), w["order"], w["fill"])
@@ -305,7 +307,7 @@ def state(n, counts):
 
 def check_index(counts):
     index = list(csv.DictReader(read("catalogue.tsv").splitlines(), delimiter="\t"))
-    assert len(index) == len(counts) == 110
+    assert len(index) == len(counts) == 111
     assert {r["doc"] for r in index} == set(counts)
     individual = set()
     for row in index:
@@ -321,7 +323,7 @@ def check_index(counts):
         assert (int(row["words"]), int(row["holes"])) == (c["cipher_words"], c["holes"])
         assert float(row["read_share"]) == c["read_share"]
     assert len(individual) == 67
-    assert sum(r["extent"] == "continuous" for r in index) == 76
+    assert sum(r["extent"] == "continuous" for r in index) == 77
 
 
 def audit(write=False):

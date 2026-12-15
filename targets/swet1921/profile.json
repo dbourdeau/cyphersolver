@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "swet1921",
-  "title": "SWET, Berlin and Moscow, April–August 1921 · 110 dispatches under the Russian table (669 and Polish copies)",
+  "title": "SWET, Berlin and Moscow, April–August 1921 · 111 dispatches under the Russian table (669 and Polish copies)",
   "documents": [
     {
       "id": "638",
@@ -3192,6 +3192,35 @@
         "source": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-043/M316-043-0437.jpg",
         "notes": "LUTOVINOV in clear. The short joined field is split as 57018 ??511. Field 101 includes an overstrike."
       }
+    },
+    {
+      "id": "458",
+      "read": "read in part",
+      "shelfmark": "NARA RG 59, 861.00 · M316-042-1268, lower telegram",
+      "date": "30 May 1921",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin to Moscow",
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 171,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/458/cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-1268.jpg",
+        "notes": "Sheet dated 24 June. Count the 171 body fields after the opener, excluding six counters. The primary text includes the raised 3 and 5. See alternatives.tsv for the baseline."
+      }
     }
   ],
   "system": {
@@ -3234,7 +3263,7 @@
       "cleartext context",
       "crib"
     ],
-    "human_role": "Craig Vander Galien reviewed this reading.",
+    "human_role": "Craig Vander Galien reviewed the earlier edition. The additional reading of 458 has had internal model review.",
     "models": [
       "OpenAI Codex",
       "Google Gemini"
@@ -3349,6 +3378,30 @@
       "technique": [
         "language-model scoring"
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "transcription",
+      "what": "The internal review compared OCR and a blind scan transcription, correcting field 143 and applying raised digits at 117 and 156. These readings depend on the image. Both alternatives for the raised digits are replayed.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "control",
+      "what": "No. 458 uses the existing order 097 and one fill digit. Both indicator copies agree with order 097 and length 834. Of 417 pairs, 56 have both digits held out and 167 have one.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "reading",
+      "what": "Lutovinov discounts the prospect of war in Poland, distrusts reports from German sources and says that France and England have drawn closer.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "verification",
+      "what": "The whole-body check scores 31,305 alphabetic pairs out of 33,666 primary pairs. With 111 message boundaries, the validator sees 33,777 slots. Its 92.7% coverage is a pair count. The profile’s 74.5% is the smaller share of literal words, including the fragments. The mean is -2.545 against a best of -4.592 across 200 random keys and -4.115 across six shuffled refits.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -3361,7 +3414,7 @@
     ],
     "method": "key recovered from ciphertext-only",
     "method_basis": "Two differently transposed transmissions of 627 reveal the digit layout. Russian contacts and internal cribs recover the common table without a known plaintext.",
-    "key_evidence": "Locked substitution transfer to 638, 305 and 70 pairs of 627. Orders used without refitting on 678 and 662. See held.json and NOTES. The sealed order bank and predicted lengths recover 421 and 680 without fitting. See indicators.py for the complete reserve including failures.",
+    "key_evidence": "Locked substitution transfer to 638, 305 and 70 pairs of 627. Orders used without refitting on 678 and 662. See held.json and NOTES. The sealed order bank and predicted lengths recover 421 and 680 without fitting. See indicators.py for the complete reserve including failures. No. 458 uses the existing order 097 and one fill digit. Both indicator copies agree with order 097 and length 834. Of 417 pairs, 56 have both digits held out and 167 have one.",
     "contribution": [
       "key recovered",
       "transcription"
@@ -5483,39 +5536,58 @@
         "holes": 18,
         "read_share": 0.797753,
         "note": "Estimated word boundaries. All restored and uncertain words count as holes against the original transcript. See division.txt and NOTES."
+      },
+      {
+        "doc": "458",
+        "label": "No. 458 · catalogue 669",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "texts/458/cipher.txt",
+        "decryption": [
+          "texts/458/literal.txt",
+          "texts/458/pairs.tsv"
+        ],
+        "reading": "texts/458/ru.txt",
+        "translation": "texts/458/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "Lutovinov discounts the prospect of war in Poland, distrusts reports from German sources and says that France and England have drawn closer.",
+        "cipher_words": 94,
+        "holes": 10,
+        "read_share": 0.893617,
+        "note": "The count treats two damaged runs as one hole each. The interlinear corrections form part of the primary transcription. See alternatives.tsv and NOTES."
       }
     ],
-    "fraction_read": 0.742823,
+    "fraction_read": 0.744659,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "5667/7629 estimated cipher words over all primary bodies, including the fragments. Every doubtful or supplied word counts as a hole. Excludes clear matter, punctuation and duplicate receptions. See division.txt and NOTES.",
+    "fraction_read_source": "5751/7723 estimated cipher words over all primary bodies, including the fragments. Every doubtful or supplied word counts as a hole. Excludes clear matter, punctuation and duplicate receptions. See division.txt and NOTES.",
     "validation": {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "model": "ru-caw",
       "file": "validation.tsv",
-      "tokens": 30896,
+      "tokens": 31305,
       "types": 96,
-      "tokens_per_type": 321.83,
-      "score": -2.548,
+      "tokens_per_type": 326.09,
+      "score": -2.545,
       "nulls": {
         "random keys": {
           "n": 200,
-          "mean": -4.875,
+          "mean": -4.877,
           "sd": 0.114,
-          "max": -4.59,
+          "max": -4.592,
           "z": 20.4,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -4.119,
-          "sd": 0.01,
-          "max": -4.108,
-          "z": 158.6,
+          "mean": -4.124,
+          "sd": 0.006,
+          "max": -4.115,
+          "z": 266.4,
           "p": 0.1429
         }
       },
-      "power": -3.543,
+      "power": -3.485,
       "verdict": "pass",
       "notes": "Full primary bodies with fixed routes. Russian Wikipedia model via ru_validate.py. Punctuation and unknown values break windows. The target adapter raises the default scoring cap to cover all wires."
     },
@@ -5569,6 +5641,11 @@
         "item": "528, firms and inner signature",
         "blocker": "illegible",
         "detail": "The joined group and overstrike on frame 0437 have no clear parallel. The names of the firms and experts remain tentative. The outer Lutovinov does not resolve the inner signature."
+      },
+      {
+        "item": "458",
+        "blocker": "illegible",
+        "detail": "The damaged passage before Poincaré and the reading of Panafieu lack a second reception. No parallel settles the exact wording of the demobilization report."
       }
     ]
   }
