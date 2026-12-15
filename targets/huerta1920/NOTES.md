@@ -1,6 +1,6 @@
-# Draft note for Daniel Bourdeau — "huerta1920": two four-row tables of May 1920 in the Obregón papers (DRAFT, not posted)
+# huerta1920 — two four-row tables of May 1920 in the Obregón papers (partial)
 
-**Status: partial, not yet in profile format** (no profile.json, replay.py, controls, English translations). Nothing has been pushed.
+**Status: partial, not yet in profile format** (no profile.json, replay.py, controls, English translations). Contribution status: partial; see Open.
 
 ## What this adds (facts)
 1. **Table T-G-U-Z ("clave de la Huerta")**: four rows starting at signs 01, 27, 53, 79, each counting forward A-Z, starting letters T, G, U, Z. Found on Alvarado's wire of 19 May 1920 (UNM 2522 pp. 1-3: cipher on pp. 1-2, Spanish clear on p. 3; hand-written digits, some 1/7 and 3/5 ambiguities). Then **tested on a separate wire** whose clear text is on the next page: Obregón to de la Huerta, 8 May 1920 (UNM 5830 pp. 2-3, typed digits): **86 of 86 signs read as the clear text** (rows T 31 signs, G 26, U 19, Z 10, all agreeing). The key was written down before 5830 was opened, but not hashed or pushed beforehand, so this is an informal out-of-sample check, not a holdout run under your convention.
