@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "swet1921",
-  "title": "SWET, Berlin and Moscow, April–August 1921 · 109 dispatches under the even table (669 and Polish copies)",
+  "title": "SWET, Berlin and Moscow, April–August 1921 · 110 dispatches under the Russian table (669 and Polish copies)",
   "documents": [
     {
       "id": "638",
@@ -3163,6 +3163,35 @@
         "source": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-044/M316-044-0512.jpg",
         "notes": "Archive transcription with OCR and model assistance. Body fields before edits, excluding opener and service counters. See wires.json for alterations and source links."
       }
+    },
+    {
+      "id": "528",
+      "read": "read in part",
+      "shelfmark": "NARA RG 59, 861.00 · M316-043-0437",
+      "date": "16 June 1921",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin to Moscow",
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 158,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/528/cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-043/M316-043-0437.jpg",
+        "notes": "LUTOVINOV in clear. The short joined field is split as 57018 ??511. Field 101 includes an overstrike."
+      }
     }
   ],
   "system": {
@@ -3311,6 +3340,15 @@
       "kind": "reading",
       "what": "Collate the copies, mark uncertain words and translate separately. The bracketed repairs and a later alternative for 354 do not enter the scoring text.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "solver",
+      "what": "Compare four column orders and single-field omissions on 528. Use the same revised order 003r as French 475, with the original Russian table. The fit uses both texts.",
+      "result": "worked",
+      "technique": [
+        "language-model scoring"
+      ]
     }
   ],
   "outcome": {
@@ -5426,39 +5464,58 @@
         "holes": 20,
         "read_share": 0.672131,
         "note": "Order 096. Estimated divisions. Bracketed repairs and doubtful words count as holes."
+      },
+      {
+        "doc": "528",
+        "label": "No. 528 · catalogue 669",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "texts/528/cipher.txt",
+        "decryption": [
+          "texts/528/literal.txt",
+          "texts/528/pairs.tsv"
+        ],
+        "reading": "texts/528/ru.txt",
+        "translation": "texts/528/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "Senator Joseph France and his secretary Watson ask to enter Russia. The sender seeks Litvinov’s opinion and a decision on other travellers.",
+        "cipher_words": 89,
+        "holes": 18,
+        "read_share": 0.797753,
+        "note": "Estimated word boundaries. All restored and uncertain words count as holes against the original transcript. See division.txt and NOTES."
       }
     ],
-    "fraction_read": 0.742175,
+    "fraction_read": 0.742823,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "5596/7540 estimated cipher words over all primary bodies, including the fragments. Every doubtful or supplied word counts as a hole. Excludes clear matter, punctuation and duplicate receptions. See division.txt and NOTES.",
+    "fraction_read_source": "5667/7629 estimated cipher words over all primary bodies, including the fragments. Every doubtful or supplied word counts as a hole. Excludes clear matter, punctuation and duplicate receptions. See division.txt and NOTES.",
     "validation": {
       "date": "2026-12-14",
       "model": "ru-caw",
       "file": "validation.tsv",
-      "tokens": 30527,
+      "tokens": 30896,
       "types": 96,
-      "tokens_per_type": 317.99,
-      "score": -2.549,
+      "tokens_per_type": 321.83,
+      "score": -2.548,
       "nulls": {
         "random keys": {
           "n": 200,
-          "mean": -4.873,
+          "mean": -4.875,
           "sd": 0.114,
-          "max": -4.588,
-          "z": 20.5,
+          "max": -4.59,
+          "z": 20.4,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -4.124,
-          "sd": 0.006,
-          "max": -4.115,
-          "z": 242.8,
+          "mean": -4.119,
+          "sd": 0.01,
+          "max": -4.108,
+          "z": 158.6,
           "p": 0.1429
         }
       },
-      "power": -3.39,
+      "power": -3.543,
       "verdict": "pass",
       "notes": "Full primary bodies with fixed routes. Russian Wikipedia model via ru_validate.py. Punctuation and unknown values break windows. The target adapter raises the default scoring cap to cover all wires."
     },
@@ -5501,12 +5558,17 @@
       {
         "item": "Ends of 604 and 684",
         "blocker": "no-key-material",
-        "detail": "The second alphabet is unresolved. The last 85 and 201 pairs respectively remain masked. The number of words is unknown."
+        "detail": "The Russian table ends here. The 85 and 201 pairs left masked in this replay have partial German readings under a separate Latin table in swet1921_latin. Some words there remain uncertain."
       },
       {
         "item": "354, the disputed field following 74260",
         "blocker": "illegible",
         "detail": "The image shows two adjacent possible counters. The alternative omission improves three pairs, but no second reception settles the choice."
+      },
+      {
+        "item": "528, firms and inner signature",
+        "blocker": "illegible",
+        "detail": "The joined group and overstrike on frame 0437 have no clear parallel. The names of the firms and experts remain tentative. The outer Lutovinov does not resolve the inner signature."
       }
     ]
   }

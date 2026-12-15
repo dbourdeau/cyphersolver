@@ -305,7 +305,7 @@ def state(n, counts):
 
 def check_index(counts):
     index = list(csv.DictReader(read("catalogue.tsv").splitlines(), delimiter="\t"))
-    assert len(index) == len(counts) == 109
+    assert len(index) == len(counts) == 110
     assert {r["doc"] for r in index} == set(counts)
     individual = set()
     for row in index:
@@ -321,7 +321,7 @@ def check_index(counts):
         assert (int(row["words"]), int(row["holes"])) == (c["cipher_words"], c["holes"])
         assert float(row["read_share"]) == c["read_share"]
     assert len(individual) == 67
-    assert sum(r["extent"] == "continuous" for r in index) == 75
+    assert sum(r["extent"] == "continuous" for r in index) == 76
 
 
 def audit(write=False):
