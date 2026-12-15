@@ -1,0 +1,5 @@
+# English Translation — 12 April 1675 (images 130R–131L)
+
+*(Clear text summary of preceding paragraph: Swedish Ambassador Extraordinary Count Niels Brahe met with the Grand Chancellor upon the latter's return and stated that the King of Sweden could by no means consent to Article 7 of the Danish counter-project concerning the annulment of the Treaty of Gottorp.)*
+
+*(Clear)* He also *(cipher)* **spoke of the marriage of our Princess [Ulrika Eleonora] with the King his master [Charles XI of Sweden] to [39, ?the Grand Chancellor], who declared to him that this matter had no connection with the other, that they must not be mixed together in this way,** *(clear)* and that it seemed to him that this *(cipher)* **manner of making love was not** *(clear)* very *(cipher)* **gallant; the Princess well deserved,** *(clear)* whether by *(cipher)* **her birth** *(clear)* or by *(cipher)* **her personal qualities, that one should make** *(clear)* a *(cipher)* **separate affair of the suit that one** *(clear)* might claim *(cipher)* **to pursue for her hand.**
