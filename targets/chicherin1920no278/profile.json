@@ -59,7 +59,7 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "unknown",
+      "exists": "no",
       "where": "Related ROSSIA readings cover other serials. DVP SSSR II item 239 is a same-day comparison. No exact prior full reading located.",
       "found": "not found",
       "used": false
@@ -122,10 +122,10 @@
     }
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "not read",
     "key": "partial",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "Ciphertext-only optimisation using the period transliteration model and an inherited width and length hypothesis. Russian interpretation and archival comparison followed the fit.",
+    "method_basis": "Ciphertext-only optimisation. The refit's Russian transliteration model was trained on readings of sibling telegrams already in this repository (17 texts, including dispatch 279, ROSSIA 6243; list in evidence/refit/train.log). The width 21 and the 840-cell length come from the first registered search. No key from outside was used. The order is provisional: the controls are 19 shuffled refits, and the anchor checks were proposed from the fitted text. Russian interpretation and archival comparison followed the fit.",
     "key_evidence": "placement-variants.tsv",
     "key_file": [
       "key.json",
@@ -197,7 +197,7 @@
           "reading-ru.md"
         ],
         "translation": "translation.md",
-        "state": "read in part",
+        "state": "decoded, not read",
         "language": "ru",
         "summary": "Fragments concern a Polish agreement with Petliura, Soviet Ukraine's status and an All-Ukrainian Congress of Soviets, and rumours of an attack on Poland.",
         "cipher_words": 144,
