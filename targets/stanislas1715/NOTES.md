@@ -1,7 +1,7 @@
 # Stanislaus Leszczyński (Zweibrücken) to Charles XII, 24 May 1715: a French syllabary of 1-599 with a clear copy of the memorial (Riksarkivet 40008936)
 
 Status: in progress (key recovered from adjacent plaintext by the contributor and replayed here; the separate personal
-letter decrypted and counted: 210 of 239 cipher words read, 87.9%; prior art and print not searched)
+letter decrypted and counted: 222 of 239 cipher words read, 92.9% after the round of 14 Dec 2026 (87.9% before); prior art and print not searched)
 
 Stockholm, Riksarkivet, *Diplomatica Polonica, Brev från polska kungar och kungliga personer*, SE/RA/2115/III/8/326
 (image series 40008936; manifest `https://lbiiif.riksarkivet.se/arkis!40008936/manifest`). King Stanislaus Leszczyński,
@@ -93,10 +93,11 @@ Printed editions of Stanislaus's letters to Charles XII were not searched.
 
 ## Remaining gaps
 
-- the personal letter: 16 words on groups cut by the binding at the gutter of 644 left or unsure (row ends; the image
+- the personal letter: 9 words on groups cut by the binding at the gutter of 644 left or unsure (16 before the 14 Dec 2026 round; row ends; the image
   shows only the first digit or nothing) - blocker: illegible; needs the volume (unbinding or a gutter photograph)
-- the personal letter: 8 words on unvalued groups (89, 106, 122, 198, 242, 258, 355, 369), 2 on misfit values (214, 346),
-  3 with 527 read l - blocker: workable; the other Leszczyński cipher letters of 1714-1716 in Diplomatica Polonica (not
+- the personal letter: 2 words on misfit values (214 *tout*; 346 read *peut* where *souhaite* needs *ha*, 348 unconfirmed on the image),
+  5 with 527 read l (three words and a two-word gap); the nine values added on 14 Dec 2026 from the clear copy of the same
+  letter are adjacent plaintext, not ciphertext-only - blocker: workable; the other Leszczyński cipher letters of 1714-1716 in Diplomatica Polonica (not
   paged), or a slot-by-slot rebuild of the table tested on a passage it was not built from
 - the memorial letter (638-643 left): not counted word by word against its clear copy; the clear memorial 645-649 not
   opened here - blocker: workable
@@ -136,12 +137,14 @@ memorial, the key, the held-out test, the decode of both letters. The replay, th
 count of the personal letter and the English translation were made here (Claude, AI agent, for the maintainer, 10 Dec
 2026).
 
-## 14 Dec 2026: nine key values from the clear copy, seven groups checked on the image
+## 14 Dec 2026: nine key values from the clear copy, six groups checked on the image
 
 William L. L. Williams V (with Google Gemini and Claude). The chancery's clear copy of the personal letter (Riksarkivet 40008936_00636-00637, dated 24 May 1715) gives the plain words at the places where the personal letter has unvalued groups. Nine values added to `key_replay.tsv`, each with its place in the copy: 24 scavoir, 89 assez, 106 ou, 122 la, 198 fu, 242 mo, 258 gi, 355 sans (three places), 369 ce. 198, 242 and 258 also fit the +10 syllable series of the key (fe 168, fi 178, fo 188; ma 212, mi 232; ga 238, ge 248).
 
-Seven groups of Kvant's transcription were checked on the images and are replaced by `replay/replay_stanislas.py` from `transcription_fixes_image_only.tsv` (his deposit under research/ is untouched): 643 H1 297? 242? 522? -> 297 242 522; 643 H12 24? -> 24; 644 V10 505? -> 505; 644 H3 227ᵉ? -> 227ᵉ; 644 H11 346 -> 348 (souhaite). The three groups of 643 H1 carry a stroke through them on the image; they are kept as the opening Mr mon (the clear copy begins "Monsieur mon Frere").
+Six groups of Kvant's transcription were checked on the images and are replaced by `replay/replay_stanislas.py` from `transcription_fixes_image_only.tsv` (his deposit under research/ is untouched): 643 H1 297? 242? 522? -> 297 242 522; 643 H12 24? -> 24; 644 V10 505? -> 505; 644 H3 227ᵉ? -> 227ᵉ. A seventh change, 644 H11 346 -> 348 (making *souhaite*), was taken out of this branch by the PR review (15 Dec 2026): the reviewer could not confirm 8 over 6 on the image (a closed lower bowl with a stroke rising open to the upper right reads at least as well as 6), the lay reader copied 348 blind but the change is the one whose motive is the expected word, and the old transcription said 346. The word stays a marked hole, `sou[346=ha]ite`, and the row is not in `transcription_fixes_image_only.tsv`. The three groups of 643 H1 carry a stroke through them on the image; they are kept as the opening Mr mon (the clear copy begins "Monsieur mon Frere").
 
 Human check (`williams_blindcheck_20261214/`): one reader, without seeing the proposals, copied the eight numbers (one control) and nine words of the clear copy that carry the new key values. All agreed; for 644 H3 the reader saw 227 with a raised mark but not clearly an e.
 
-Count (`replay/count_reading.py`): 210 -> 223 of 239 cipher words (87.9% -> 93.3%); the memorial letter is unchanged. Still holes, on purpose: the ten groups cut by the binding (no other scan of 00644 in the volume), the scribe's omission in nou[s], and the four places where the writer used 527 (s in the key) for l (malheur, malheurs, laquelle, and in the two-word gap of 644 V9). The clear copy shows l there and the image shows 527 plainly, so these are the writer's slips, not transcription errors; they stay marked. The same goes for 214 (tout) in [214=tout]r = detour. `profile.json` is left to the reviewer.
+Count (`replay/count_reading.py`): 210 -> 222 of 239 cipher words (87.9% -> 92.9%; 17 holes; the contributor's 223, 93.3%, counted *souhaite* as read); the memorial letter is unchanged. Still holes, on purpose: the ten groups cut by the binding (no other scan of 00644 in the volume), the scribe's omission in nou[s], and the four places where the writer used 527 (s in the key) for l (malheur, malheurs, laquelle, and in the two-word gap of 644 V9). The clear copy shows l there and the image shows 527 plainly, so these are the writer's slips, not transcription errors; they stay marked. The same goes for 214 (tout) in [214=tout]r = detour. `profile.json` is left to the reviewer.
+
+Maintainer note on PR #2336 (15 Dec 2026): the 644 H11 346 -> 348 change is taken out (see the 14 Dec section), so the personal letter stands at 222 of 239 = 92.9%, read in part. The record of 527 as *s* or *l* (four attestations where the clear copy has *l*) is not counted as read: it is a key claim to decide with the clear copy as evidence, and counting it would give 95.4% while the binding-cut groups remain open. `profile.json` updated: method_basis (the personal letter does have a clear copy, 00636-00637), key_evidence, fraction_read 0.929, a step and the williamsv credit.
