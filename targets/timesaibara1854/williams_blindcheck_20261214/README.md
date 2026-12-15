@@ -1,4 +1,4 @@
-# Human blind check, 14 Dec 2026 (timesaibara1854)
+# One-reader blind check, 14 Dec 2026 (timesaibara1854)
 
 Reader: William L. L. Williams V (reader 1). Prepared with Claude.
 
