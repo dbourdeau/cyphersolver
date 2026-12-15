@@ -178,6 +178,12 @@
    ],
    "what": "Integration check of PR #707 (a model session for the maintainer; no person): FREEZE hashes match; pipeline.py regenerates the key, alignment and full decode byte for byte; held-out H1 0.7377, H2 0.5666, H3 0.6481, shuffles 0 of 10,000, as filed; an own decoder from the key file gives DECODE_fullkey.txt on 67 of 67 lines; the four differences from the Modena reading are in the cipher decode, not only in the margin. The Vienna scan was not seen (private, not online).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "what": "Blind human check of 19 proposed sign corrections (PR #2317, William L. L. Williams V with two unnamed family readers; sheets and keys built by Claude, proposals by Google Gemini from the public Estense images): forced-choice on one boxed sign each, controls all as expected. 17 applied to transcription.txt; A15 (T to 7) rejected 3-0; A18 upheld 2-1; A16 notation only, skipped. Words that change: speranza (closes a hole) and el martes o el miércoles. Count 27 holes in 534 words (0.949), still read in part. A17: only the superscript 13 was asked; the bare 2 that follows is the contributor's reading, not checked. Maintainers opened A09 and A15 on the Estense images and agree. The answer keys were committed after the answers, with no hashes. Gemini's key additions (3^1 = l, 18 = u) not applied.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -202,9 +208,9 @@
    "contemporary decipherment",
    "historical consistency"
   ],
-  "fraction_read": 0.947,
+  "fraction_read": 0.949,
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading.md after the comment corrections: 531 words, 28 holes or bracketed guesses ([...], [?word], [office]); on decryption.txt 18 of 1,302 non-null signs read ? (98.6% given a value).",
+  "fraction_read_source": "reading.md after the blind sign check of 14 Dec 2026 (speranza closes one hole; 'el martes o el miércoles' adds 3 words): 534 words, 27 holes or bracketed guesses ([...], [?word], [office]) = 0.949 (before: 531 words, 28 holes, 0.947); decryption.txt below is of 10 Nov and was not regenerated: on decryption.txt 18 of 1,302 non-null signs read ? (98.6% given a value).",
   "codes_open": {
    "open": 8,
    "tokens_open": 18
@@ -248,7 +254,14 @@
     "note": "lead row 13 of research/dudout_leads_2026-10-29/candidates.json, merged as catalogue 1560 on 29 Oct 2026; the folder's documents are in that lead (credit for the lead's finder, issue #969)",
     "date": "2026-10-29",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/969"
-   }
+   },
+    {
+      "who": "williamsv",
+      "role": "verification",
+      "note": "18 of 19 sign corrections checked blind by human readers (A15 rejected 3-0), with Google Gemini and Claude",
+      "date": "2026-12-14",
+      "source": "https://github.com/dbourdeau/cyphersolver/pull/2317"
+    }
   ],
   "gaps": [
    {
@@ -285,7 +298,7 @@
     "translation": "translation.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.947,
+    "read_share": 0.949,
     "summary": "The imperial ambassador in France (Simon Renard, per the contributor) reports from Paris on 12 July 1549 a French plan, in the name of the Count of Tende, governor of Provence, to take the castle of Nice: 63 soldiers of the garrison bought through two inside men, twelve galleys and 300 soldiers to come under cover of the fort at Antibes. The informant is a Navarrese of Tende's following. Charles V sent this copy to Ferrante Gonzaga, governor of Milan, with his letter of 15 July 1549.",
     "reading_review": {
      "grade": "B",
