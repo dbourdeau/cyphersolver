@@ -426,3 +426,48 @@ Key: Mike German (Steps Ventures), transcription of the original key, CC BY 4.0.
 - **Count:** **35 of 35 cipher words (1.000)** literal as the key gives them, with zero enciphering slips and zero holes.
 - **What it says:** Written from Warsaw ten days into the Ottoman Siege of Vienna: Dörffler reports that because King John III Sobieski cannot easily trust a native Pole with domestic family connections (*Parentellen*) amid the prevailing court factions and intrigues, he is likely to dispatch Colonel Bernig again to Charles XI.
 - **Credit & Image Conditions:** Transcribed, decoded, read, and translated by [minimumnz](https://github.com/minimumnz) with Gemini 4 Neon (Medium). No person checked the scans. Public Riksarkivet IIIF views only (`R0003594_00403`–`00404`, Public Domain Mark 1.0); no scans committed.
+
+
+## 16 December 1689, image 603 right (`p603/`, added 15 Dec 2026)
+
+- **Archive:** Riksarkivet, *Diplomatica Polonica*, `SE/RA/2115/I/19/102` (`R0003596`, catalogue 1773), image `00603` right (28 physical lines incl. clear-bridge line `R18`, 396 code groups, 117 distinct; closing date `Warschau d 16. Decembr. 1689.` and signature `S. Dörffler` on `00604` left; 4 opening cipher lines on `00603` left remain outside this page).
+- **Files:** `p603/transcription_1689-12-16.txt`, `p603/decryption_1689-12-16.txt`, `p603/reading_1689-12-16.md`, `p603/translation_1689-12-16.md`, `p603/decode.py`, `p603/README.md`, `p603/WORKLOG.md`, with `key.tsv` and `key_corrections.tsv` identical to the parent folder.
+- **Count:** **115 of 120 full cipher words (0.958)** (clear bridges and initial `-n` continuation fragment excluded): 111 literal, 4 one-digit slips inside multi-group words counted as read (`[Chur]fürsten`, `sprech[e]n`, `No[t]h`, `[über]fällt`), and 5 holes (`187` for `287` *Dennemarck*, `61` in `kunte[n]`, omitted `ch` in `hö[ch]stnöthigen`, `152` for `225` in `[wir]d`, stray `33` in `selben[s]mittel`). `223=wie` occurs in `R11`, confirming `key_corrections.tsv`.
+- **What it says:** Ahead of the 1690 Warsaw Sejm, Dörffler asks King Charles XI for fresh instructions on Sweden's current posture toward the Elector of Brandenburg now that the Danish conjunctures have passed, and urgently renews his petition (submitted via Abraham Wolters) for extraordinary Diet funds before utmost want and indigence overtake him.
+- **Credit & Image Conditions:** Transcribed, decoded, read, and translated by [minimumnz](https://github.com/minimumnz) with Gemini 4 Neon (Medium). No person checked the scans. Public Riksarkivet IIIF views only (`R0003596_00603`–`00604`, Public Domain Mark 1.0); no scans committed.
+
+
+## 21 January 1689, images 421 right & 422 left–right (`p421/`, added 15 Dec 2026)
+
+- **Archive:** Riksarkivet, *Diplomatica Polonica*, `SE/RA/2115/I/19/102` (`R0003596`, catalogue 1773), images `00421` right (8 lines, 120 groups) and `00422` left–right (5 lines, 70 groups; 190 groups total, 86 distinct; closing date `Warschau d. 21 Jan: 1689` and signature `S. Dörffler` on `00423` left).
+- **Files:** `p421/transcription_1689-01-21.txt`, `p421/decryption_1689-01-21.txt`, `p421/reading_1689-01-21.md`, `p421/translation_1689-01-21.md`, `p421/decode.py`, `p421/README.md`, `p421/WORKLOG.md`, with `key.tsv` and `key_corrections.tsv` identical to the parent folder.
+- **Count:** **62 of 63 cipher words (0.984)** across both cipher blocks of the despatch (Block 1: 35/36, with 1 hole for `15.40` transposed for `40.15` in `[Abt] Hacki` and 2 one-digit slips `o[f]ficia` & `Sch[a]nde` counted as read; Block 2: 27/27 literal = 1.000).
+- **What it says:** Direct two-week sequel to the 7 January 1689 Abbot Hacki despatch (`p416/`). Abbot Hacki has arrived in Warsaw ready to render good offices with Sarnowski, but because Stockholm's promised payments still have not materialized, Dörffler dares not approach them out of shame; in the second block he notes that since all is still quiet over Prince Jakub Sobieski's seat under the canopy (*Sitz unter dem Baldachin*), he hesitates to speak lest oil be poured onto the fire.
+- **Credit & Image Conditions:** Transcribed, decoded, read, and translated by [minimumnz](https://github.com/minimumnz) with Gemini 4 Neon (Medium). No person checked the scans. Public Riksarkivet IIIF views only (`R0003596_00421`–`00423`, Public Domain Mark 1.0); no scans committed.
+
+
+## 9 July 1688, image 328 right (`p328/`, added 15 Dec 2026)
+
+- **Archive:** Riksarkivet, *Diplomatica Polonica*, `SE/RA/2115/I/19/102` (`R0003596`, catalogue 1773), image `00328` right (10 cipher lines, 156 code groups, 78 distinct; clear continuation and dated signature `Warschau d 9 Julij 1688` on `00329` left and right).
+- **Files:** `p328/transcription_1688-07-09.txt`, `p328/decryption_1688-07-09.txt`, `p328/reading_1688-07-09.md`, `p328/translation_1688-07-09.md`, `p328/decode.py`, `p328/README.md`, `p328/WORKLOG.md`, with `key.tsv` and `key_corrections.tsv` identical to the parent folder.
+- **Count:** **51 of 51 cipher words (1.000)** literal as the key gives them, with zero enciphering slips and zero holes (`223=wie` appears in `R09` *wie weit*, independently confirming `key_corrections.tsv`).
+- **What it says:** Amid the 1688 Pilten bishopric dispute, Dörffler reports that the Pilten district deputies—without doubt with the prior knowledge of the Courland ducal envoys—secretly intimated that if assured of Swedish protection for the Duchy of Courland, they would separate from Poland and recognize King Charles XI as their feudal overlord (*Lehnsherrn recognosciren*).
+- **Credit & Image Conditions:** Transcribed, decoded, read, and translated by [minimumnz](https://github.com/minimumnz) with Gemini 4 Neon (Medium). No person checked the scans. Public Riksarkivet IIIF views only (`R0003596_00328`–`00329`, Public Domain Mark 1.0); no scans committed.
+
+
+## 7 January 1689, image 416 right (`p416/`, added 15 Dec 2026)
+
+- **Archive:** Riksarkivet, *Diplomatica Polonica*, `SE/RA/2115/I/19/102` (`R0003596`, catalogue 1773), image `00416` right (14 cipher lines, 224 code groups, 93 distinct; clear closing and dated signature `Warschau d 7 Jan: 1689` on `00417` left).
+- **Files:** `p416/transcription_1689-01-07.txt`, `p416/decryption_1689-01-07.txt`, `p416/reading_1689-01-07.md`, `p416/translation_1689-01-07.md`, `p416/decode.py`, `p416/README.md`, `p416/WORKLOG.md`, with `key.tsv` and `key_corrections.tsv` identical to the parent folder.
+- **Count:** 75 cipher words (clear bridges excluded): 73 literal, 1 one-digit slip inside a multi-group word (`R02` `224` for `124` in `anhe[ro]`, counted as read under the README rule), and 1 hole (`R05` `ver[sprochen]e`, where Dörffler inadvertently wrote clear `sprochen`, crossed it out, and omitted its cipher groups). Read share: **74 of 75 (0.987)**.
+- **What it says:** Dörffler reports that Abbot Michał Antoni Hacki of Oliwa (King John III Sobieski's chief cryptographer) is travelling from Danzig to Warsaw offering secret services to Sweden in expectation of a long-promised reward for himself and Sarnowski, while Commissioner Cuypercroon warns that French ambassador Béthune has summoned Hacki for his intrigues; Dörffler vows to watch Hacki closely to uncover *die Schliche und die arcana Gallicae machinationis* at court, adding that without gifts he will accomplish little.
+- **Credit & Image Conditions:** Transcribed, decoded, read, and translated by [minimumnz](https://github.com/minimumnz) with Gemini 4 Neon (Medium). No person checked the scans. Public Riksarkivet IIIF views only (`R0003596_00416`–`00417`, Public Domain Mark 1.0); no scans committed.
+
+
+## 20 May 1689, image 510 right (`p510/`, added 15 Dec 2026)
+
+- **Archive:** Riksarkivet, *Diplomatica Polonica*, `SE/RA/2115/I/19/102` (`R0003596`, catalogue 1773), image `00510` right (10 cipher lines, 182 code groups, 86 distinct; clear continuation and dated signature `Warschau d 20. Maji 1689.` on `00511` left and right).
+- **Files:** `p510/transcription_1689-05-20.txt`, `p510/decryption_1689-05-20.txt`, `p510/reading_1689-05-20.md`, `p510/translation_1689-05-20.md`, `p510/decode.py`, `p510/README.md`, `p510/WORKLOG.md`, with `key.tsv` and `key_corrections.tsv` identical to the parent folder.
+- **Count:** 59 cipher words (clear bridges excluded): 56 literal, 3 one-digit slips inside multi-group words (`331.18` → `[ein]e`, `114.60.92.18` → `nöthe[n]`, `123.156.214` → `[wie]derumb`). Under the README one-digit-slip rule: **59 of 59 (1.000)**; if `331.18` (where the Stockholm clerk read `331` literally as *von Pohlen* and expanded `18` to *eine*) is counted strictly as a hole: **58 of 59 (0.983)**.
+- **What it says:** Direct three-day sequel to the 17 May 1689 Marienburg treasury despatch (`00502`–`00503`). Dörffler reports that King John III Sobieski's trip to Prussia now looks cancelled, because he has learned that during the past Diet, after the King sent a large sum of collected cash down to Marienburg, Queen Marie Casimire dipped into those monies *inscio Rege* (coded `inscio` + `317` *König*) to finance her intrigues, has now procured the funds again, and had deliberately stalled the King's journey for so long on that account.
+- **Credit & Image Conditions:** Transcribed, decoded, read, and translated by [minimumnz](https://github.com/minimumnz) with Gemini 4 Neon (Medium). No person checked the scans. Public Riksarkivet IIIF views only (`R0003596_00510`–`00511`, Public Domain Mark 1.0); no scans committed.

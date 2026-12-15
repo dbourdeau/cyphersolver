@@ -30,7 +30,12 @@ four-digit standard telegraph code (電報新編), with no additive.
 with status and emendations), `reading.md` (Chinese text, doubtful codes in {braces}), `translation.md` (English).
 Doubtful letters were re-read on the scans by Brice Dudout in blind panels before publication.
 
+## Proposed re-reads (issue #2186, Jason Yao, 14 Dec 2026)
+
+Jason Yao (`yao`, GitHub y22t19053) listed rows of this target in issue #2186 (14 Dec 2026), re-read on the JACAR scans, with the old and new letters of each; the list for this target is `proposed_rereads_issue2186.tsv`. 15 rows: 3 letter changes (0593 #15 luko -> tuko; 0601a #8 juqu -> jugu; 0608a #23 luko -> tuko) are applied and kept `douteux`; 10 rows change only the status. Two rows are not applied: 0608a #25 (gura -> qigu) because the new letters do not fit the old string `diqigura ji` (the old pos 24 `diqi` is unchanged in the table), and 0608a #26 (raji, 碼), a group that the files do not hold; a line for the old reading is asked for. 0591 #23 and #24 stay as they are. If a second reader confirms the rest the count would be 84 of 98 including the added group (85.7%), still far under 95%; 0591, 0593 and 0601a would stay under the floor. The issue also reads 朗西 as Xu Langxi (徐朗西) and 伯英 as Zhang Fang (張鈁), with sources; those are not recorded here (the page-numbered citations were not opened). The sure count does not move (69 of 97). Nothing counts as sure here: a second reader has to check the scans, and the issue gives a JACAR coordinate for each row, not a crop for each.
+
 ## Remaining gaps
+- Issue #2186: fifteen proposed upgrades (3 applied as douteux, 10 status-only, 0608a #25 and the omitted group #26 raji open) held until a second reader has checked the scans; the target stays far under 95% - blocker: workable
 
 - Codes marked doubtful (status "douteux") or unread ([?]) in `decryption.txt` / `reading.md`.
 

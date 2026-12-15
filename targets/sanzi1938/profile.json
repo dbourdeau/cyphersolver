@@ -1,0 +1,272 @@
+{
+ "schema_version": 1,
+ "target": "sanzi1938",
+ "title": "The 三字密碼 (\"three-character code\") and its 商數表 (quotient table): instructions, three worked examples and specimen table, filed with Guo Chan's telegram to Chiang Kai-shek of 31 October 1938 (Academia Historica 002-080102-00083-004)",
+ "documents": [
+  {
+   "id": "ex1",
+   "read": "read",
+   "shelfmark": "Academia Historica (國史館), Chiang Kai-shek papers, 陸軍後勤（八）, item 002-080102-00083-004, P.5, P.9, P.11 (worked example 1)",
+   "date": "1938-10-31",
+   "year": 1938,
+   "country": "China",
+   "route": "worked example in an instruction booklet (no sender or recipient)",
+   "language": "Chinese",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate paragraph"
+    ],
+    "source": "The compiler wrote the clear text, its plain code and the long division beside each example.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 14,
+    "unit": "symbols",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Academia Historica online viewer, member account, read at reading size on 14 Dec 2026",
+    "image_quality": "good",
+    "notes": "Length: cipher side as sent: page digit, table digit, 4-digit 電晶, 8-digit 電鑰 = 14 digits (counted by decode.py's layout, not by --measure, which would count the header comments). See NOTES.md, Transcription doubts: none; every number is checked by the document's own arithmetic."
+   }
+  },
+  {
+   "id": "ex2",
+   "read": "read",
+   "shelfmark": "Academia Historica (國史館), Chiang Kai-shek papers, 陸軍後勤（八）, item 002-080102-00083-004, P.6, P.9, P.23 (worked example 2)",
+   "date": "1938-10-31",
+   "year": 1938,
+   "country": "China",
+   "route": "worked example in an instruction booklet (no sender or recipient)",
+   "language": "Chinese",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate paragraph"
+    ],
+    "source": "The compiler wrote the clear text, its plain code and the long division beside each example.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 14,
+    "unit": "symbols",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Academia Historica online viewer, member account, read at reading size on 14 Dec 2026",
+    "image_quality": "good",
+    "notes": "Length: cipher side as sent: page digit, table digit, 4-digit 電晶, 8-digit 電鑰 = 14 digits (counted by decode.py's layout, not by --measure, which would count the header comments). See NOTES.md, Transcription doubts: none; every number is checked by the document's own arithmetic."
+   }
+  },
+  {
+   "id": "ex3",
+   "read": "read",
+   "shelfmark": "Academia Historica (國史館), Chiang Kai-shek papers, 陸軍後勤（八）, item 002-080102-00083-004, P.7, P.9, P.31 (worked example 3)",
+   "date": "1938-10-31",
+   "year": 1938,
+   "country": "China",
+   "route": "worked example in an instruction booklet (no sender or recipient)",
+   "language": "Chinese",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate paragraph"
+    ],
+    "source": "The compiler wrote the clear text, its plain code and the long division beside each example.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 14,
+    "unit": "symbols",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Academia Historica online viewer, member account, read at reading size on 14 Dec 2026",
+    "image_quality": "good",
+    "notes": "Length: cipher side as sent: page digit, table digit, 4-digit 電晶, 8-digit 電鑰 = 14 digits (counted by decode.py's layout, not by --measure, which would count the header comments). See NOTES.md, Transcription doubts: none; every number is checked by the document's own arithmetic."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "superencipherment"
+  ],
+  "summary": "The standard Chinese telegraph code of the whole message is read as one number and divided by an agreed divisor (9999); the remainder (電晶) is sent as is and the quotient is replaced by its page, table and eight-digit 電鑰 in a 商數表.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 10,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "none",
+  "notes": "The filed 商數表 is a specimen: digit columns in natural order, high parts only in narrow bands around the three examples (NOTES.md, What the filed table is)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The compiler wrote each example's clear text and plain code on the same pages (P.5-P.7).",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "key from archive",
+   "known plaintext"
+  ],
+  "attack": "key from archive",
+  "tools": [
+   "decode.py",
+   "verification/controls_informative.py"
+  ],
+  "human_role": "Andrew Beling chose the archive and set the rules (pace, evidence); AI agents opened the item, transcribed, froze and replayed. No person has checked the transcription yet.",
+  "models": [
+   "Claude Opus 5.5"
+  ],
+  "first_date": "2026-12-14",
+  "last_date": "2026-12-14"
+ },
+ "solution": [
+  {
+   "date": "2026-12-14",
+   "kind": "access",
+   "what": "Catalogue harvest of Academia Historica (drnh_telegrams, 14 Dec) ranked the item; all 40 images opened on the online viewer, one request at a time.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "transcription",
+   "what": "Instructions (P.4, P.9), the three worked examples (P.5-P.7) and the table rows they use (P.11, P.23, P.31) transcribed; table layout recorded from P.10-P.40.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "key from source",
+   "what": "Divisor 9999, table layout and digit rows taken from the instructions and the filed specimen table into key.json; transcription and key frozen by SHA-256 with an RFC 3161 token before any replay.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "reading",
+   "what": "decode.py rebuilds each example's quotient from page, table and 電鑰, multiplies by 9999, adds the 電晶: 3 of 3 quotients and 13 of 13 characters as written on the images.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "control",
+   "what": "Frozen controls (1,000 shuffled tables, divisors 9000-9998) exceeded the frozen bound (best 5 of 13 and 2 of 13, bound 1): the page and table digits fix the leading characters. Post-hoc: no control reproduces a whole example (0 of 3,000; 0 of 2,997).",
+   "technique": [
+    "statistical test"
+   ],
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "literature search",
+   "what": "Web search and the DB repository: no description of the system found; the union-catalogue record is among raw hits in research/asia_sinica/hits.jsonl.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "class": "not a cipher",
+  "key": "recovered",
+  "method": "not applicable",
+  "method_basis": "The document gives the divisor, the table and the clear text of each example; the replay applies them unchanged.",
+  "first_break": false,
+  "contribution": [
+   "transcription"
+  ],
+  "codes_open": {
+   "open": 0,
+   "total": 13,
+   "tokens_open": 0
+  },
+  "verification": [
+   "contemporary decipherment",
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-14",
+   "verdict": "not applicable",
+   "notes": "the clear texts are written on the same pages; the frozen shuffled controls are reported in NOTES.md (Measurement) and failed their bound for a structural reason"
+  },
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the compiler's instructions, worked examples and specimen 商數表 of 1938, filed with Guo Chan's telegram to Chiang Kai-shek (Academia Historica 002-080102-00083-004)",
+    "date": "1938"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "note": "found the item, transcribed the instructions, the three worked examples and the 31-page specimen 商數表 from the archive's images, and rebuilt the examples with the table (14 Dec 2026)",
+    "date": "2026-12-14"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "ex1",
+    "label": "Worked example 1: 國家至上",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.tsv",
+    "reading": "reading.md",
+    "translation": "reading.md",
+    "language": "zh",
+    "state": "not prose",
+    "note": "A worked example of the compiler's 1938 code (a slogan with its table lookup); the clear text is printed on the same page. Not prose and not a message.",
+    "read_share": 1.0,
+    "summary": "A 1938 political slogan used by the compiler to demonstrate the system; the clear text is written on the same page."
+   },
+   {
+    "doc": "ex2",
+    "label": "Worked example 2: 抗戰建國",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.tsv",
+    "reading": "reading.md",
+    "translation": "reading.md",
+    "language": "zh",
+    "state": "not prose",
+    "note": "A worked example of the compiler's 1938 code (a slogan with its table lookup); the clear text is printed on the same page. Not prose and not a message.",
+    "read_share": 1.0,
+    "summary": "A 1938 political slogan used by the compiler to demonstrate the system; the clear text is written on the same page."
+   },
+   {
+    "doc": "ex3",
+    "label": "Worked example 3: 擁護蔣總裁",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.tsv",
+    "reading": "reading.md",
+    "translation": "reading.md",
+    "language": "zh",
+    "state": "not prose",
+    "note": "A worked example of the compiler's 1938 code (a slogan with its table lookup); the clear text is printed on the same page. Not prose and not a message.",
+    "read_share": 1.0,
+    "summary": "A 1938 political slogan used by the compiler to demonstrate the system; the clear text is written on the same page."
+   }
+  ],
+  "key_file": "key.json"
+ }
+}

@@ -72,6 +72,76 @@
     "image_quality": "good",
     "notes": "Two passes (the second on a fresh crop at about 2x) agree; the independent blind check agrees group for group (33/33)."
    }
+  },
+  {
+   "id": "img112_113_jun1657",
+   "read": "read in part",
+   "shelfmark": "Stockholm, Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/2/2 (image series 40008933), images 112-113",
+   "date": "3 June 1657 and the opening of the despatch of 12 June 1657",
+   "year": 1657,
+   "country": "Sweden",
+   "route": "Clas Rålamb and Gotthard Vellingk, Constantinople -> Charles X Gustav",
+   "places": {
+    "from": "Constantinople",
+    "to": "unknown"
+   },
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "pages": 3,
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the scans (no interlinear writing). The key is the key of this target, extended by four values (key_extended.tsv)."
+   },
+   "length": {
+    "tokens": 232,
+    "distinct": 60,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_112_113.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Riksarkivet IIIF images, full resolution (lbiiif.riksarkivet.se, series 40008933): images 112 and 113",
+    "image_quality": "good",
+    "notes": "13 bare cipher runs; contributed by minimumnz with Gemini 4 Neon (Medium); no person checked the scans (PR #2406)."
+   }
+  },
+  {
+   "id": "img115_116_jun1657",
+   "read": "read in part",
+   "shelfmark": "Stockholm, Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/2/2 (image series 40008933), images 115-116",
+   "date": "12 June 1657 (conclusion and postscript)",
+   "year": 1657,
+   "country": "Sweden",
+   "route": "Clas Rålamb and Gotthard Vellingk, Constantinople -> Charles X Gustav",
+   "places": {
+    "from": "Constantinople",
+    "to": "unknown"
+   },
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "pages": 2,
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the scans (no interlinear writing). The key is the key of this target, extended by four values (key_extended.tsv)."
+   },
+   "length": {
+    "tokens": 219,
+    "distinct": 69,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_115_116.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Riksarkivet IIIF images, full resolution (lbiiif.riksarkivet.se, series 40008933): images 115 and 116",
+    "image_quality": "good",
+    "notes": "22 bare cipher runs; contributed by minimumnz with Gemini 4 Neon (Medium); no person checked the scans (PR #2406)."
+   }
   }
  ],
  "system": {
@@ -176,7 +246,25 @@
    "kind": "transcription",
    "what": "Fixes: 75 L03 written as the signs stand (8 . 4) with the gloss-guided variant on its own line and both scores given; 114 L15 93 marked 93?; key exceptions (31 = s once, the cut 7?, the image-22 79 at the fold) listed; frame table of reading_114.md made to copy the marked reading; scripts set UTF-8 output; freeze recorded. No count changed.",
    "result": "worked"
-  }
+  },
+ {
+  "date": "2026-12-15",
+  "kind": "transcription",
+  "what": "Contributed by minimumnz (PR #2406): all bare cipher runs of images 112-113 (13 runs, 232 tokens) and 115-116 (22 runs, 219 tokens) transcribed from the public Riksarkivet scans with Gemini 4 Neon (Medium); no person checked the scans.",
+  "result": "worked"
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "sibling key",
+  "what": "Existing key.tsv applied to the new runs; four values added or corrected in key_extended.tsv from the words the runs form: 63 = c (conseruera, assecurationen), 61 = q (reciproque, once), 97 = o (okunnigheet, libero; closes the open code in 114 L04), 67 = b (bref, libero, Bassa Silistrie; replaces the single-use p), and 77 also standing for o-umlaut. key.tsv, key_frozen.tsv and the 104/114 files are untouched.",
+  "result": "worked"
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "reading",
+  "what": "Decrypted with scripts/decrypt.py (reproduced exactly at the PR review). 112-113: 24 words, 18 verbatim (75.0%), 3 marked repairs, 3 binding-fold holes; 115-116: 28 words, 22 verbatim (78.6%), 1 marked repair, 5 holes; no open codes. Bare runs inside clear Swedish, labelled not prose; scripts/reading.py and scripts/check_marks.py pass.",
+  "result": "worked"
+ }
  ],
  "outcome": {
   "class": "read in part",
@@ -187,9 +275,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.05,
+  "fraction_read": 0.1,
   "fraction_read_method": "estimated",
-  "fraction_read_source": "Two bare images (104, 114; 35 of their 44 cipher words verbatim from the signs) out of about 30 images with number runs seen on the inspected contact sheets of the 132-image volume (sheets of images 49-72, 85-103 and 121-132 not inspected); the glossed letters are not counted. The two bare images are short runs inside clear letters, marked not prose in the texts. A rough estimate from images, not counted groups.",
+  "fraction_read_source": "Four bare image groups (104, 114, 112-113 and 115-116; 35 of the 44 cipher words of 104 and 114, 18 of 24 of 112-113 and 22 of 28 of 115-116 verbatim from the signs) out of about 30 images with number runs seen on the inspected contact sheets of the 132-image volume (sheets of images 49-72, 85-103 and 121-132 not inspected); the glossed letters are not counted. The bare images are short runs inside clear letters, marked not prose in the texts. A rough estimate from images, not counted groups.",
   "verification": [
    "independent verification",
    "contemporary decipherment",
@@ -222,7 +310,15 @@
     "role": "verification",
     "note": "one independent AI reader, blind on a sample of 114, all of 104 and the numbers of 75; no human palaeographer",
     "date": "2026-11-06"
-   }
+   },
+  {
+   "who": "minimumnz",
+   "role": "solution",
+   "note": "bare runs of images 112-113 and 115-116 transcribed, decoded and read in part (not prose), key values 63, 61, 97 and 67 added in key_extended.tsv; worked with Gemini 4 Neon (Medium), no person checked the scans (PR #2406)",
+   "date": "2026-12-15",
+   "source": "https://github.com/dbourdeau/cyphersolver/pull/2406",
+   "published": false
+  }
   ],
   "texts": [
    {
@@ -260,6 +356,30 @@
      "date": "2026-11-06",
      "note": "Checked as one phrase against the clear text around it; the 33 groups agree with the independent blind transcription (VERIFY.md), and the decode with key_frozen.tsv gives every letter except the one 50 = k."
     }
+   },
+   {
+    "doc": "img112_113_jun1657",
+    "label": "Images 112-113, despatch of 3 June 1657 and opening of 12 June 1657: 13 bare runs",
+    "transcription": "transcription_112_113.txt",
+    "decryption": "decryption_112_113.txt",
+    "reading": "reading_112_113.md",
+    "translation": "translation_112_113.md",
+    "language": "sv",
+    "state": "not prose",
+    "summary": "Rakoczi and the Tatars against the Russian, the Porte's promise to preserve them in a free state, a written reciprocal engagement, Vellingk's full powers, and the plenipotence and assurance expected with the despatch of 12 June.",
+    "note": "Not prose: 13 short cipher runs (24 words) set into despatches written in clear Swedish; each run is given with its decode and an English gloss. Words: 18 verbatim from the signs (75.0%), 3 with a marked {o-umlaut/y} change, 3 with a binding-fold hole; no open codes. Counted by scripts/reading.py; no sentence of the cipher is scored, so the entry is labelled not prose rather than read. Four key values rest on these runs (63 = c, 61 = q once, 97 = o, 67 = b)."
+   },
+   {
+    "doc": "img115_116_jun1657",
+    "label": "Images 115-116, conclusion and postscript of the despatch of 12 June 1657: 22 bare runs",
+    "transcription": "transcription_115_116.txt",
+    "decryption": "decryption_115_116.txt",
+    "reading": "reading_115_116.md",
+    "translation": "translation_115_116.md",
+    "language": "sv",
+    "state": "not prose",
+    "summary": "The new Vizier is inexperienced, has not yet admitted the envoy and claims ignorance of the affairs; the king's letter and greeting will be forced on him; the Porte is so changeable that no resolution stands two days, and its counsels follow the reports of the Crimean Khan.",
+    "note": "Not prose: 22 short cipher runs (28 words) set into clear Swedish; each is given with its decode and an English gloss. Words: 22 verbatim from the signs (78.6%), 1 with a marked repair ({a/n}net), 5 with a binding-fold hole; no open codes. 115 L01 completes 114 L30 (sa- + kerne = sakerne). Counted by scripts/reading.py; labelled not prose rather than read."
    }
   ],
   "key_file": [

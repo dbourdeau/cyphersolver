@@ -1,10 +1,13 @@
-"""Transcription of passage No. 9 (c2a.png lines 2-18, c2b.png lines 1-8), 25 lines of prose cipher.
+"""Transcription of passage No. 9 (c2a.png lines 2-18, c2b.png lines 1-8 and line 9 collar signature), 26 lines of cipher.
 
-Read 15 Sept 2026 from 3x half-line crops (glyphs/N9_??a.png, N9_??b.png). Same conventions as
-verse_transcription.py; identity decisions on composites are looser here than in the verse, and the codes
-for rarer composites (anything not in the verse key) are descriptive and may split one sign into two types.
+Read 15 Sept 2026 from 3x half-line crops (glyphs/N9_??a.png, N9_??b.png); updated 15 Dec 2026 from 3x-4x crops
+of c2b.png (duplicate UPS_RING removed on line 24, B3 inside the verso goatee bleed-through corrected to two-ring
+OM2N on line 25, and the 6-glyph collar signature line above .L.M.F. added as line 26; the separate shoulder-line
+paraph STAR2 / '# o >' four glyph-widths right is omitted). Same conventions as verse_transcription.py; identity
+decisions on composites are looser here than in the verse, and the codes for rarer composites (anything not in the
+verse key) are descriptive and may split one sign into two types.
 Pictograms are PIC_*; the clear initials of line 9 are CLEAR_H ... CLEAR_F; the numeral 516 is NUM_516.
-Line 1 of c2a (the heading) and the portrait area are not included.
+Line 1 of c2a (the heading) and the .L.M.F. clasped-hands emblem are not included.
 """
 
 N9 = [
@@ -31,8 +34,9 @@ N9 = [
     "CX EQ_O X ARCH_II N_OX II_ARCH OPLUS CC_BAR_OX V_RING EQ_X XD N_O XD SL(o,o) N_EQ OPLUS BSL(x,x) CARET_O X_O V_II CX N_OX XD Z7 CURL_O JUG_BOX",
     "ALPHA ARCH_DOTS_Z OPLUS SL(o,o) N_EQ V_X VENUS X_DOT HX CC_EQ N_XX PIC_BLOT CC_EQ ARCH_EQ SL(o,o) D_ARROW GAM9 X_BAR_CC CHEV_O XD SL(o,o) ALPHA",
     "N_O XD ARCH_O_EQ EQ_II XD PHI BSL(d,d) EQ_O PM VENUS N_XO XD CC_EQ_O V_DOT PI PIC_FACE XD GAM9 N_Z_O SL(o,p) PHI BSL(o,o) X_RING CC_EQ_X ALPHA N_COLON NOTE_A",
-    "PIC_SUN RHO_T CC_EQ CHEV_DASH OPLUS_DOTS N_XO X N_O SL(x,x) E_BOX UPS_RING UPS_RING V_RING_BAR SL(o,o) TICK_EQ_CC XD N_EQ_DASH HX_B ALPHA CRES_DOT XD XD N_X_COLON UPS BRACE",
-    "N_EQ_III OPLUS XD UPS SL(o,o) ALPHA V_DOT EQ_X SL(t,d) ACUTE_O BAR_II B3 X STAR",
+    "PIC_SUN RHO_T CC_EQ CHEV_DASH OPLUS_DOTS N_XO X N_O SL(x,x) E_BOX UPS_RING V_RING_BAR SL(o,o) TICK_EQ_CC XD N_EQ_DASH HX_B ALPHA CRES_DOT XD XD N_X_COLON UPS BRACE",
+    "N_EQ_III OPLUS XD UPS SL(o,o) ALPHA V_DOT EQ_X SL(t,d) ACUTE_O BAR_II OM2N X STAR",
+    "CC_EQ XD N_EQ SL(o,o) OM2N PM",  # c2b.png collar signature above .L.M.F. (Sektu C2B2 XP NU ZOO OM2N SHI); shoulder paraph STAR2 (# o >) 4 glyph-widths right omitted
 ]
 
 

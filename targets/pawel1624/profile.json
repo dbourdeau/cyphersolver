@@ -163,6 +163,15 @@
    "kind": "reading",
    "what": "Unglossed letter runs of Clm 10419 read with the key: fust (scan 225), bon and ex[p]res (scan 284), ?ura (scan 283). Daniel's count: 15 letters certain, 0 probable, 1 restored, 1 unresolved.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "All 17 two-digit letter runs (102 numbers, scans 181-182) compared with transcription.txt and key.tsv: all give the published letters; 181.03 last figure 63 or 62 (both l in the key); no key change; held-out test not repeated (issue #2233, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -209,6 +218,13 @@
     "role": "transcription",
     "note": "second document, BSB Clm 10419 (Andreas Pawel to Rusdorf): letter runs and glosses of scans 131, 181, 225, 283-284; second held-out test of key.tsv (0.909 vs 0.221); unglossed runs read; date anomaly of scan 40 reported",
     "date": "2026-11-09"
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: 17 letter runs compared with scans 181-182, one 63/62 doubt that changes no letter",
+    "date": "2026-12-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2233"
    }
   ],
   "gaps": [

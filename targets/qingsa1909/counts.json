@@ -1,0 +1,71 @@
+{
+  "telegram": 2049,
+  "catalogue": 7155,
+  "repacked_groups": 56,
+  "body_groups": 55,
+  "marker": {
+    "position": 1,
+    "code": "3163",
+    "reading": "洪"
+  },
+  "lower_bound_body": {
+    "supported": 30,
+    "open": 25,
+    "distinct_codes": 48,
+    "distinct_open_codes": 23
+  },
+  "conditional_shen_body": {
+    "supported": 31,
+    "open": 24
+  },
+  "conditional_zhang_only_body": {
+    "supported": 31,
+    "open": 24
+  },
+  "preferred_digits_body": {
+    "supported": 32,
+    "open": 23
+  },
+  "cross_message_body": {
+    "supported": 32,
+    "open": 23,
+    "distinct_codes": 48,
+    "distinct_open_codes": 21
+  },
+  "cross_message_plus_local_docket_body": {
+    "supported": 33,
+    "open": 22
+  },
+  "with_marker": {
+    "lower_bound": 31,
+    "conditional_shen": 32,
+    "conditional_zhang_only": 32,
+    "preferred_digits": 33,
+    "cross_message": 33,
+    "cross_message_plus_local_docket": 34
+  },
+  "cross_message_positions": [
+    30,
+    47
+  ],
+  "local_docket_position": 46,
+  "additional_2049_positions_from_7157": [
+    9,
+    12,
+    18,
+    24,
+    48,
+    51,
+    52
+  ],
+  "outside_lower_bound": {
+    "35": "章 if 2199 r2c4 starts with 5",
+    "37": "申 if 2199 r3c1 reads 44031",
+    "40": "通",
+    "41": "譯",
+    "10": "工",
+    "49": "工",
+    "25": "廿 or 念",
+    "27": "日 if 2049 r6c2 starts with 3"
+  }
+}

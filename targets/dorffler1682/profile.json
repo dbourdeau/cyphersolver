@@ -290,6 +290,186 @@
         "image_quality": "good",
         "notes": "7 physical cipher lines (R01-R07), 112 code groups, 100% self-contained. Transcribed blindly from 1.5x crops before decoding, with 3x zooms verifying all doubtful digits; all 112 groups decode literally with zero slips and zero holes. Compared post-hoc against Mike German one-pass transcription (p5_lines.jsonl), correcting 26->16 on R07. No person checked the scans."
       }
+    },
+    {
+      "id": "1689-12-16-p603",
+      "read": "read",
+      "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/102 (R0003596), image 603 right (cipher, 28 lines incl. 1 clear bridge line): main cipher page of the despatch of Warsaw, 16 December 1689 (closing and signature on image 604 left; 4 opening cipher lines on 603 left not transcribed here); catalogue 1773",
+      "date": "1689-12-16",
+      "year": 1689,
+      "country": "Poland",
+      "route": "Simon Dörffler (Swedish resident, Warsaw) -> Charles XI",
+      "places": {
+        "from": "Warsaw",
+        "to": "Stockholm"
+      },
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "A contemporary Stockholm chancery interlinear decipherment stands above the cipher lines on image 603 right. Not used to decide the digits and not transcribed as a text here.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 396,
+        "distinct": 117,
+        "unit": "code groups",
+        "measured": true,
+        "file": "p603/transcription_1689-12-16.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF image R0003596_00603 (full size), right-hand page",
+        "image_quality": "good",
+        "notes": "28 physical lines (R01-R28, incl. clear-bridge line R18), 396 code groups. Transcribed blindly from 1.5x crops before decoding, with 3x zooms verifying all doubtful digits and 8 genuine Dörffler scribal slips. Compared post-hoc against Mike German one-pass transcription (p5_lines.jsonl), correcting 23 one-pass transcription errors. No person checked the scans."
+      }
+    },
+    {
+      "id": "1689-01-21-p421",
+      "read": "read",
+      "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/102 (R0003596), images 421 right and 422 left-right (two cipher blocks, 13 lines total): complete cipher text of the despatch of Warsaw, 21 January 1689 (closing and signature on image 423 left); catalogue 1773",
+      "date": "1689-01-21",
+      "year": 1689,
+      "country": "Poland",
+      "route": "Simon Dörffler (Swedish resident, Warsaw) -> Charles XI",
+      "places": {
+        "from": "Warsaw",
+        "to": "Stockholm"
+      },
+      "language": "German",
+      "pages": 3,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "A contemporary Stockholm chancery interlinear decipherment stands above both cipher blocks. Not used to decide the digits and not transcribed as a text here.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 190,
+        "distinct": 86,
+        "unit": "code groups",
+        "measured": true,
+        "file": "p421/transcription_1689-01-21.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF images R0003596_00421, 00422, 00423 (full size)",
+        "image_quality": "good",
+        "notes": "13 physical cipher lines across two blocks (421R01-08: 120 groups; 422L01 & 422R01-04: 70 groups; 190 groups total). Transcribed blindly from 1.5x-2x crops before decoding, with 3x zooms verifying all doubtful digits and 3 scribal slips (15.40 transposed for 40.15 in [Abt] Hacki, 14 for 19 in o[f]ficia, 92 for 91 in Sch[a]nde). Compared post-hoc against Mike German one-pass transcription (p5_lines.jsonl), correcting 7 one-pass errors. No person checked the scans."
+      }
+    },
+    {
+      "id": "1688-07-09-p328",
+      "read": "read",
+      "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/102 (R0003596), image 328 right (cipher, 10 lines): the cipher passage of the despatch of Warsaw, 9 July 1688 (clear continuation and dated signature on image 329); catalogue 1773",
+      "date": "1688-07-09",
+      "year": 1688,
+      "country": "Poland",
+      "route": "Simon Dörffler (Swedish resident, Warsaw) -> Charles XI",
+      "places": {
+        "from": "Warsaw",
+        "to": "Stockholm"
+      },
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "A contemporary Stockholm chancery interlinear decipherment stands above lines R01-R06 (with the gloss for R07-R10 compressed above R05-R06). Not used to decide the digits and not transcribed as a text here.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 156,
+        "distinct": 78,
+        "unit": "code groups",
+        "measured": true,
+        "file": "p328/transcription_1688-07-09.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF image R0003596_00328 (full size, 3976x2692), right-hand page",
+        "image_quality": "good",
+        "notes": "10 physical cipher lines (R01-R10), 156 code groups, unclipped. Transcribed blindly from a 1.5x zoomed crop before decoding; all 156 groups decoded literally on the first pass with zero slips and zero holes. Compared post-hoc against Mike German one-pass transcription (p5_lines.jsonl), correcting 12 one-pass errors. No person checked the scans."
+      }
+    },
+    {
+      "id": "1689-01-07-p416",
+      "read": "read",
+      "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/102 (R0003596), image 416 right (cipher, 14 lines): the cipher passage of the despatch of Warsaw, 7 January 1689 (clear closing and dated signature on image 417 left); catalogue 1773",
+      "date": "1689-01-07",
+      "year": 1689,
+      "country": "Poland",
+      "route": "Simon Dörffler (Swedish resident, Warsaw) -> Charles XI",
+      "places": {
+        "from": "Warsaw",
+        "to": "Stockholm"
+      },
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "A contemporary Stockholm chancery interlinear decipherment stands above lines R01-R14. Not used to decide the digits and not transcribed as a text here.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 224,
+        "distinct": 93,
+        "unit": "code groups",
+        "measured": true,
+        "file": "p416/transcription_1689-01-07.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF image R0003596_00416 (full size, 3870x2672), right-hand page",
+        "image_quality": "good",
+        "notes": "14 physical cipher lines (R01-R14), 224 code groups, unclipped. Transcribed blindly from two cropped strips before decoding, with 3x zooms verifying 295 (E. K. Mt.), 224 (one-digit slip for 124 in anhero), and the struck clear sprochen between 209 and 18 on R05. Compared post-hoc against Mike German one-pass transcription (p5_lines.jsonl): agrees on 224 and R05 and corrects 6 one-pass errors. No person checked the scans."
+      }
+    },
+    {
+      "id": "1689-05-20-p510",
+      "read": "read",
+      "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/102 (R0003596), image 510 right (cipher, 10 lines): the cipher passage of the despatch of Warsaw, 20 May 1689 (clear continuation and dated signature on image 511); catalogue 1773",
+      "date": "1689-05-20",
+      "year": 1689,
+      "country": "Poland",
+      "route": "Simon Dörffler (Swedish resident, Warsaw) -> Charles XI",
+      "places": {
+        "from": "Warsaw",
+        "to": "Stockholm"
+      },
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "A contemporary Stockholm chancery interlinear decipherment stands above lines R01-R08 (with the gloss for R09-R10 compressed above R08). Not used to decide the digits and not transcribed as a text here.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 182,
+        "distinct": 86,
+        "unit": "code groups",
+        "measured": true,
+        "file": "p510/transcription_1689-05-20.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF image R0003596_00510 (full size, 4094x2892), right-hand page",
+        "image_quality": "good",
+        "notes": "10 physical cipher lines (R01-R10), 182 code groups, unclipped. Transcribed blindly from high-resolution crops before decoding, with 2x and 3x zooms verifying 8 flagged groups and all 3 genuine one-digit scribal slips in the ink (R02 331 for 231 in eine, R06 18 for 28 in nothen, R08 123 for 223 in wiederumb). Compared post-hoc against Mike German one-pass transcription (p5_lines.jsonl): agrees on all 3 ink slips and corrects 8 one-pass transcription errors. No person checked the scans."
+      }
     }
   ],
   "system": {
@@ -752,6 +932,46 @@
         "date": "2026-12-15",
         "source": "https://github.com/dbourdeau/cyphersolver/pull/2417",
         "published": false
+      },
+      {
+        "who": "minimumnz",
+        "role": "solution",
+        "note": "transcription of image 603 right (16 December 1689), decipherment with the original key, German reading and English translation (PR #2416, files in p603/); worked with Gemini 4 Neon (Medium), no person checked the scans",
+        "date": "2026-12-15",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/2416",
+        "published": false
+      },
+      {
+        "who": "minimumnz",
+        "role": "solution",
+        "note": "transcription of images 421 right and 422 (21 January 1689), decipherment with the original key, German reading and English translation (PR #2415, files in p421/); worked with Gemini 4 Neon (Medium), no person checked the scans",
+        "date": "2026-12-15",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/2415",
+        "published": false
+      },
+      {
+        "who": "minimumnz",
+        "role": "solution",
+        "note": "transcription of image 328 right (9 July 1688), decipherment with the original key, German reading and English translation (PR #2413, files in p328/); worked with Gemini 4 Neon (Medium), no person checked the scans",
+        "date": "2026-12-15",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/2413",
+        "published": false
+      },
+      {
+        "who": "minimumnz",
+        "role": "solution",
+        "note": "transcription of image 416 right (7 January 1689), decipherment with the original key, German reading and English translation (PR #2412, files in p416/); worked with Gemini 4 Neon (Medium), no person checked the scans",
+        "date": "2026-12-15",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/2412",
+        "published": false
+      },
+      {
+        "who": "minimumnz",
+        "role": "solution",
+        "note": "transcription of image 510 right (20 May 1689), decipherment with the original key, German reading and English translation (PR #2409, files in p510/); worked with Gemini 4 Neon (Medium), no person checked the scans",
+        "date": "2026-12-15",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/2409",
+        "published": false
       }
     ],
     "texts": [
@@ -931,6 +1151,116 @@
           "reader_kind": "model",
           "note": "Read the German as sentences against the decryption, the key and the translation: it construes. German construes (... der König wegen der im Schwange gehenden Factionen und vielerley Practiquen sich nicht leichtlich einem Eingebohrnen, der seine Parentellen hat, vertrauen kan; so dürffte Er woll leichtlich ... den Obristen Bernig ... wieder an E. K. Mt. abschicken). The interlinear ^frieden^ is Dörffler's own correction in the ink. Not a person's check."
         }
+      },
+      {
+        "doc": "1689-12-16-p603",
+        "label": "16 December 1689, cipher on image 603 right (28 lines)",
+        "transcription": "p603/transcription_1689-12-16.txt",
+        "decryption": "p603/decryption_1689-12-16.txt",
+        "reading": "p603/reading_1689-12-16.md",
+        "translation": "p603/translation_1689-12-16.md",
+        "language": "de",
+        "state": "read",
+        "summary": "Ahead of the 1690 Warsaw Sejm, Dörffler asks King Charles XI for fresh instructions on Sweden posture toward the Elector of Brandenburg now that the Danish conjunctures have passed, and urgently renews his petition (sent via Abraham Wolters) for extraordinary Diet funds before want and indigence overtake him.",
+        "read_share": 0.958,
+        "cipher_words": 120,
+        "holes": 5,
+        "note": "120 full cipher words (excluding clear bridges and the initial -n continuation fragment on R01): 111 literal, 4 one-digit slips inside multi-group words counted as read (Churfürsten, sprechen, Noth, überfällt), and 5 holes (187 for 287 Dennemarck, 61 in kunte[n], omitted ch in hö[ch]stnöthigen, 152 for 225 in wird, stray 33 in selben[s]mittel): 115 of 120 (0.958). 223 (wie) occurs in R11, confirming key_corrections.tsv. Transcribed and read by minimumnz with Gemini 4 Neon (Medium); no person checked the scans.",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #2416 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-15",
+          "reader_kind": "model",
+          "note": "Read the German as sentences against the decryption, the key and the translation: it construes. German construes at length (... da E. K. Mt. nicht wissen kunte[n], wessen sie sich eigentlich gegen dem [Chur]fürsten zu versehen hatten ... bitte, dass E. K. Mt. mir dieselben Mittel zu rechter Zeit, ehe die euserste Noth und Dürftigkeit mich [über]fällt, wollen reichen lassen). The count (0.958) clears the 95% bar by one word, and five words do not read as written (see the gaps). Not a person's check."
+        }
+      },
+      {
+        "doc": "1689-01-21-p421",
+        "label": "21 January 1689, both cipher blocks on images 421 right & 422 left-right (13 lines)",
+        "transcription": "p421/transcription_1689-01-21.txt",
+        "decryption": "p421/decryption_1689-01-21.txt",
+        "reading": "p421/reading_1689-01-21.md",
+        "translation": "p421/translation_1689-01-21.md",
+        "language": "de",
+        "state": "read",
+        "summary": "Direct two-week sequel to the 7 January 1689 Abbot Hacki despatch: Dörffler reports that Abbot Hacki has arrived in Warsaw ready to render good offices with Sarnowski, but because Stockholm promised payments still have not arrived, he dares not approach them out of shame; in a second cipher block he adds that since all is still quiet over Prince Jakub Sobieski seat under the canopy, he hesitates to speak lest oil be poured on the fire.",
+        "read_share": 0.984,
+        "cipher_words": 63,
+        "holes": 1,
+        "note": "63 cipher words across both blocks (36 on 421R + 27 on 422L-R; clear bridges excluded): 60 literal, 2 one-digit slips inside words (o[f]ficia, Sch[a]nde, counted as read), and 1 hole (15.40 transposed for 40.15 in [Abt] Hacki): 62 of 63 (0.984). Block 2 is 27 of 27 literal (1.000). Transcribed and read by minimumnz with Gemini 4 Neon (Medium); no person checked the scans.",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #2415 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-15",
+          "reader_kind": "model",
+          "note": "Read the German as sentences against the decryption, the key and the translation: it construes. German construes in both blocks (Vorgestern ist der [Abt] Hacki hier angelangt ... gutte o[f]ficia leisten könte; ... Weil nun von seinem Sitz unter dem Baldachin alles noch stille ist, trage ich Bedencken von dieser Materie zu reden, damit nicht Öhle ins Feuer gegossen werde). Not a person's check."
+        }
+      },
+      {
+        "doc": "1688-07-09-p328",
+        "label": "9 July 1688, cipher on image 328 right (10 lines)",
+        "transcription": "p328/transcription_1688-07-09.txt",
+        "decryption": "p328/decryption_1688-07-09.txt",
+        "reading": "p328/reading_1688-07-09.md",
+        "translation": "p328/translation_1688-07-09.md",
+        "language": "de",
+        "state": "read",
+        "summary": "Amid the 1688 Pilten bishopric dispute, Dörffler reports that the Pilten district deputies—presumably with the knowledge of the Courland ducal envoys—secretly offered to separate from Poland and recognize King Charles XI of Sweden as feudal overlord of the Duchy of Courland if Sweden would take them under its protection.",
+        "read_share": 1.0,
+        "cipher_words": 51,
+        "holes": 0,
+        "note": "51 cipher words (clear bridges excluded; 295 ekmt counted as 1 cipher word per occurrence): 51 of 51 (1.000) literal as the key gives them with zero slips and zero holes. 223 (wie) occurs in R09 (wie weit), confirming key_corrections.tsv. Transcribed and read by minimumnz with Gemini 4 Neon (Medium); no person checked the scans.",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #2413 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-15",
+          "reader_kind": "model",
+          "note": "Read the German as sentences against the decryption, the key and the translation: it construes. German construes (Gegen mich haben sich die Deputirte vom District ... vernehmen lassen, wann sie könten versichert seyn, dass E. K. Mt. dass Fürstenthumb Curland in ihren Schutz nehmen würden, so wolten sie sich von Pohlen trennen und E. K. Mt. für ihren Lehnsherrn recognosciren). Not a person's check."
+        }
+      },
+      {
+        "doc": "1689-01-07-p416",
+        "label": "7 January 1689, cipher on image 416 right (14 lines)",
+        "transcription": "p416/transcription_1689-01-07.txt",
+        "decryption": "p416/decryption_1689-01-07.txt",
+        "reading": "p416/reading_1689-01-07.md",
+        "translation": "p416/translation_1689-01-07.md",
+        "language": "de",
+        "state": "read",
+        "summary": "Dörffler reports that Abbot Michał Antoni Hacki of Oliwa (Sobieski chief cryptographer) is travelling from Danzig to Warsaw offering secret services to Sweden in expectation of a promised reward for himself and Sarnowski, while Commissioner Cuypercroon warns that French ambassador Béthune has summoned Hacki for his intrigues; Dörffler vows to watch Hacki closely to uncover the secrets of French machination at court, adding that he will accomplish little without gifts.",
+        "read_share": 0.987,
+        "cipher_words": 75,
+        "holes": 1,
+        "note": "75 cipher words (clear bridges excluded): 73 literal, 1 one-digit slip inside a multi-group word (R02 224 for 124 in anhe[ro], counted as read), and 1 hole (R05 ver[sprochen]e, where Dörffler wrote clear sprochen, crossed it out, and omitted its cipher groups): 74 of 75 (0.987). Transcribed and read by minimumnz with Gemini 4 Neon (Medium); no person checked the scans.",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #2412 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-15",
+          "reader_kind": "model",
+          "note": "Read the German as sentences against the decryption, the key and the translation: it construes. German construes (Auß Dantzig schreibet der Abt Hacki an mich, dass er auf der Reyse anhe[ro] begriffen sey ... Bethune diesen Abt zu sich beruffen habe, umb sich seiner ... zu gebrauchen ... arcana Gallicae machinationis). The Latin tail is a short genitive phrase. Not a person's check."
+        }
+      },
+      {
+        "doc": "1689-05-20-p510",
+        "label": "20 May 1689, cipher on image 510 right (10 lines)",
+        "transcription": "p510/transcription_1689-05-20.txt",
+        "decryption": "p510/decryption_1689-05-20.txt",
+        "reading": "p510/reading_1689-05-20.md",
+        "translation": "p510/translation_1689-05-20.md",
+        "language": "de",
+        "state": "read",
+        "summary": "Direct three-day sequel to the 17 May 1689 Marienburg treasury despatch: Dörffler reports that Sobieski trip to Prussia now looks cancelled, because Queen Marie Casimire had dipped into the Marienburg cash without the King knowledge (inscio Rege) to fund her intrigues, has now replaced the money, and had stalled the King journey until she could do so.",
+        "read_share": 1.0,
+        "cipher_words": 59,
+        "holes": 0,
+        "note": "59 cipher words (clear bridges excluded): 56 literal, 3 one-digit slips inside multi-group words (331.18 -> [ein]e, 114.60.92.18 -> nöthe[n], 123.156.214 -> [wie]derumb). Under the README one-digit-slip rule: 59 of 59 (1.000); if 331.18 (glossed by the clerk as von Pohlen eine) is counted strictly as a hole: 58 of 59 (0.983). Transcribed and read by minimumnz with Gemini 4 Neon (Medium); no person checked the scans.",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #2409 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-15",
+          "reader_kind": "model",
+          "note": "Read the German as sentences against the decryption, the key and the translation: it construes. German reads as sentences throughout (Im verwichnen Reichstage, als der König [ein]e importante Summe ... hinunter nach Marienburg gesant, soll die Königin ... selbige Gelder inscio König angegriffen haben ...). One reading choice is the PR's own, at R02-R03 (317.331 then 18, where the Stockholm clerk's gloss differs); the PR states it in its count. Not a person's check."
+        }
       }
     ],
     "key_file": [
@@ -997,6 +1327,26 @@
         "item": "[p540] the last group of L02 (31 and a digit in the fold; 314 is Holstein)",
         "blocker": "needs-physical-access",
         "detail": "the digit is hidden in the binding fold of the scan"
+      },
+      {
+        "item": "[p603] five words that do not read as written (187 for 287 Dennemarck; 61 for 28/54 in kunte[n]; ch omitted in hö[ch]stnöthigen; 152.17 for 225.17 in [wir]d; a stray 33 in selben[s]mittel)",
+        "blocker": "no-key-material",
+        "detail": "Dörffler's own enciphering slips of more than one digit or a dropped letter; the key gives the surviving letters"
+      },
+      {
+        "item": "[p603] the four cipher lines at the foot of image 00603 left, which continue the initial -n of R01",
+        "blocker": "not-attempted",
+        "detail": "outside this page; transcribe from the scan"
+      },
+      {
+        "item": "[p421] one word with two letters transposed (15.40.60 'Bat' for 40.15.60 'Abt' in [Abt] Hacki, R02)",
+        "blocker": "no-key-material",
+        "detail": "the groups are sure; the writer's own transposition; the name is clear from the despatch of 7 January (p416)"
+      },
+      {
+        "item": "[p416] one word where Dörffler wrote clear 'sprochen', struck it out and omitted its groups (ver[sprochen]e, R05)",
+        "blocker": "no-key-material",
+        "detail": "the ink has 209 (ver), the struck clear syllable and then 18 (e); the missing groups are supplied from sense"
       }
     ]
   }
