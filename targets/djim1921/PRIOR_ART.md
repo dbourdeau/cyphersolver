@@ -5,7 +5,7 @@ No priority is claimed for any of the seven. Period decrypts may survive.
 
 ## Check for overlapping work on 15 December 2026
 
-The [December survey](../../research/sweep_2026-12-08_scans1000_wbh660_06_next_b/candidates.json) records 785 and 786 on successive pages. The catalogue calls the Moscow message 3064 DJIN. The handwritten heading reads *djim*. The catalogue’s DOCHIM for 786 corresponds to an underlined *dichim* after a crossed-out entry. The opening groups and dates agree. None of 6722, 6723, 6872, 6856, 9126 and 669 carried a conflicting reservation.
+The [December survey](../../research/sweep_2026-12-08_scans1000_wbh660_06_next_b/candidates.json) records 785 and 786 on successive pages. The catalogue calls the Moscow message 3064 DJIN. The handwritten heading reads *djim*. The catalogue’s DOCHIM for 786 corresponds to an underlined *dichim* after a crossed-out entry. The dates, relay numbers and positions on the sheets agree. On 786 the catalogue locator has 20345 76636 where the scan gives 26345 76686. None of 6722, 6723, 6872, 6856, 9126 and 669 carried a conflicting reservation.
 
 Searched current target notes, profiles, transcriptions and survey records for DJIM, DICHIM, DOCHIM, DSCHIM, DSHIN, ДЖИМ, M316-041-0544, 32012 13027 (also 18027), 44358 26345 and 11340 33041. Checked changes to targets since midnight Chicago time. Searched the titles and bodies of all 1,782 visible pull requests through #2491 and 707 issues through #2492 for identifiers, variant names and group runs. Checked the recent serial numbers and catalogue ranges separately, including every open request. No other reading or active claim surfaced. The 6722 in issue #2182 is a cipher group in a Chinese telegram.
 
