@@ -1,0 +1,40 @@
+{
+  "p03_slots_64_74": {
+    "name": "p03 Stage 2 ONLY (slots 64..74)",
+    "matched": 11,
+    "total": 11,
+    "chars": 79,
+    "lm_obs": -5.4149,
+    "lm_null_mean": -5.43619,
+    "lm_null_sd": 0.20168,
+    "lm_z": 0.11,
+    "lm_beats": 4634,
+    "joins_obs": 2,
+    "joins_null_mean": 0.456,
+    "joins_z": 2.56,
+    "joins_beats": 555,
+    "n_trials": 10000,
+    "joined": "Sr. Enri | Mora, G | Orestes, Sr. D | minguez, Ri | os, Motera y | ra y Ri | sa, D. B | Pimier | y otros | mexicano. A- | qui ha llega",
+    "model": "es-modern, order 5, trained with spaces, scored without spaces",
+    "design": "Local experiment with random shuffles, no public freeze. See check_order.py for order 4 and exact verso tests."
+  },
+  "p03_slots_1_74": {
+    "name": "p03 FULL (slots 1..74)",
+    "matched": 74,
+    "total": 74,
+    "chars": 589,
+    "lm_obs": -5.03244,
+    "lm_null_mean": -5.41152,
+    "lm_null_sd": 0.06926,
+    "lm_z": 5.47,
+    "lm_beats": 0,
+    "joins_obs": 6,
+    "joins_null_mean": 1.073,
+    "joins_z": 5.17,
+    "joins_beats": 1,
+    "n_trials": 10000,
+    "joined": "No cabe | duda en q. se tr | abaja fuer | te | mente con | tra Mexi | co, y que | hoy mas que | nunca | menester | desplegar acti | vidad pª que | descubram | os los | haya. Este | mas de los | juaristas se | trabaja aquí pª | cuenta de | la anti | que hace | cion, y del | general San | ta-Anna. | Entre los | personas | q. me citó fi | que | an: un coro | nel mexica | no Flores, un | Carbajal, | al mer | ques de | Sar, un | francés Pelle- | tier y otro | os varios me | xicanos. | generales | y oficiales, | cuyos nom | bres no se | pº dar | me. Hace | dice q. se | me de | nunció á Vi- | dal y Rivas, | al general D | Benito Quija | no, en cuya | casa tienen | sus reunio | nes, pª dar | cuenta de | sus traba | jos, los ind | ividuos si | guientes | D. Santia | go Vicario, el | Cónsul Navarro, | Sr. Enri | Mora, G | Orestes, Sr. D | minguez, Ri | os, Motera y | ra y Ri | sa, D. B | Pimier | y otros | mexicano. A- | qui ha llega",
+    "model": "es-modern, order 5, trained with spaces, scored without spaces",
+    "design": "Local experiment with random shuffles, no public freeze. See check_order.py for order 4 and exact verso tests."
+  }
+}

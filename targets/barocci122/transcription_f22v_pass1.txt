@@ -1,0 +1,8 @@
+# Blind shape-based glyph transcription of #3706 (Bodleian Library, MS. Barocci 122, f. 22v, c. 1280)
+# Transcribed strictly by visual glyph shape before testing any Byzantine cipher alphabet.
+# Diacritics marked after glyph: " (diaeresis), ' (acute), ` (grave), ^ (circumflex), ) (breathing), - (macron).
+# Format: line_id	split	glyphs	notes
+L1	TRAIN	+ M S" Y S` C c H C 8 b S N' Y S L- . q' T O n C Q T N- E-. , C) S C Z^ A D O Y A M	Interlinear above pos 12-15: clear Greek numeral/gloss (looks like stigma+alpha+phi/koppa); E-. clear Greek numeral 5; A=Lambda, D=Delta
+L2	TRAIN	8 b D C' L C C) O T` T O n^ D C O A D' L O n T O n 8? D 8 R H T S" C M C Y' O n D? C) H	Right margin tight at final H
+L3	HOLDOUT	X b O Y D Y N Y' S D- T : M C b R H C M H? O- n R) L S O n K O b Y : X? S O' n	Mid-line faint around pos 19-21; four-dot clusters at pos 12 and pos 32
+L4	HOLDOUT	. L? c H c b R T n L X R K O n c R :	Final short line; ends with three-dot punctuation
