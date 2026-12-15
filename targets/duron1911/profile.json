@@ -152,6 +152,15 @@
    "kind": "sibling key",
    "what": "Decision by Daniel Bourdeau, 1 Dec 2026 (issue #1087), applied by Claude (AI agent) for him: Ashton Allen's three outgoing González Garza documents read with the Hernández card (CMXV.15.1432.4-4, 15.1437.1, 17.1672.2-2) held in siblings/allen/ beside Daniel Jalkut's sibling telegrams; not part of the Durón reading, which is unchanged.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Whole telegram (115 letters = 107 signs) decoded with plain = cipher + 7 from the typed text: same output as dudout/decryption.txt, danlel and ladak still doubtful; the five cipher-n positions that can be t or u are the five already marked; no change (issue #2237, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -184,6 +193,13 @@
     "role": "pointer",
     "note": "catalogue 1462 (the telegram listed as undeciphered); the key cards CMXV.16.1557.1 and the typed list 1795.1",
     "date": "2026-10-28"
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: whole telegram checked with the shift key against the typed text, same output, no change",
+    "date": "2026-12-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2237"
    }
   ],
   "gaps": [

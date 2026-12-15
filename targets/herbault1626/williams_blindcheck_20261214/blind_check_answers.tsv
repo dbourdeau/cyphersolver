@@ -1,0 +1,13 @@
+sheet	item	reader	item_id	fix	answer	expected	verdict
+H	1	1	H04	FA-04	Soutin	Soutin	upheld
+H	2	1	HC1	control	?y (? possibly L)	control: Sy	control ok (S unread)
+H	3	1	H07	FA-07	Et noui feruir	et nous servir (not serons)	upheld
+H	4	1	H02	FA-02	Santi?y	Santiny: no r between t and i	upheld (weak)
+H	5	1	H08	FA-08	CAN'T READ	Si Les	unread
+H	6	1	H03	FA-03	Mertombelan	Nortombelan: N not M, no final s	disagrees
+H	7	1	H06	FA-06	A ?que ??	a ce que Les	partial
+H2	1	1	X4	FA-06	Ci (could also be u)	ce (part of H06)	disagrees
+H2	2	1	X1	FA-08	Si	Si (part of H08)	upheld
+H2	3	1	X3	control	A	a (control, read on sheet H)	control ok
+H2	4	1	X6	FA-06	Ly	Les (part of H06)	disagrees (Ly)
+H2	5	1	X2	FA-08	Ly (same as previous)	Les (part of H08)	disagrees (Ly)

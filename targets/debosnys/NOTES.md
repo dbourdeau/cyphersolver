@@ -4,6 +4,8 @@ Henry Debosnys murdered his wife Elizabeth in Essex County, New York, and was ha
 He left four encrypted passages, written in jail. Number 3 on Schmeh's Top 50. Unsolved: nobody has
 published a decryption of a single word (checked September 2026).
 
+Status: attempted, open (nothing is read; transcription and exclusion work only; see Remaining gaps and Escalation).
+
 ## Prior work this project had missed
 
 An earlier version of these notes (15 September 2026) presented the systematic composition of the
@@ -184,3 +186,131 @@ Reproduce: `python verse_transcription.py`, `python unitstats.py`, `python isomo
 Images: `c1.png` (self-portrait page, 6 lines), `c2a`/`c2b` (No. 9, long prose passage with
 pictograms), `c3.png` (No. 10: 4 cipher lines, then a clear French poem), `c4a`/`c4b` (the monographe
 verse). Line crops: `c1_line*.png`, `crops/verse_*.png`.
+
+## Update, 15 December 2026: four-page corpus, sheet codicology, Bab-el-Oued prison-cipher parallel, and 206-volume verse search
+
+### Four-page transcription and cross-passage alias unification
+
+All four surviving cipher passages are now transcribed and unified in one machine-readable corpus:
+
+* **`c1_transcription.py`** adds the 6 cipher lines beside the self-portrait on `c1.png`: **114 pure cipher
+  glyphs** of **81 types** (61 hapax), plus 6 inline pictograms, the Roman numeral heading `IX.` (`CLEAR_IX`)
+  on line 3, double-underlined `66` (`NUM_66_EQ`) on line 4, and punctuation.
+* **`n9_transcription.py`** fixes two zoomed-crop readings on `c2b.png` and appends line 26, bringing No. 9 to
+  **602 pure cipher glyphs** of **240 types** (162 hapax): on line 24 (`N9[23]`), the duplicated `UPS_RING`
+  after `E_BOX` is reduced to one centered-ring upsilon; on line 25 (`N9[24]`), `B3` inside the dark bleed-through
+  of the verso goatee is the two-ring upsilon **`OM2N`**, identical to glyph 5 of the collar signature directly
+  below it; and line 26 (`N9[25]`) adds the 6-glyph collar signature `CC_EQ XD N_EQ SL(o,o) OM2N PM` above
+  `.L.M.F.` (matching Sektu's `C2B2 XP NU ZOO OM2N SHI`; the separate shoulder-line paraph `STAR2` / `# o >`
+  four glyph-widths to the right is omitted).
+* **`syllsolve.py`** adds cross-file alias unification (`N_EQ -> TCURL`, `BARS_II -> EQ_II`, `STAR2 -> HASH`,
+  `DBLWAVE_XX -> N_EQ_XX`), merging the four passages (`272` verse + `93` No. 10 + `602` No. 9 + `114` `c1`) into
+  **1,081 pure cipher glyphs of 350 unified types (220 hapax)**, plus 59 inline pictograms, numerals and clear
+  initials. Top unified glyphs: `XD` (`88`, `8.14%`), `SL(o,o)` (`39`, `3.61%`), `ALPHA` (`28`, `2.59%`),
+  `SL(t,d)` (`24`, `2.22%`), `N_OX` (`24`, `2.22%`), `N_O` (`22`, `2.04%`), and `TCURL` (`22`, `2.04%`).
+* Two cross-passage structural checks reinforce the French syllabic reading: the 4 cipher lines at the top of
+  No. 10 (`c3.png`) have the exact same nasal-glyph share (`12.9%`) as No. 9 prose, confirming No. 10 top is the
+  cross-page tail of No. 9; and couplet 8 of the verse (lines 15–16) shares a two-glyph rich rhyme
+  (`DSMALL MARS_II`).
+
+Reproduce: `python c1_transcription.py`, `python n9_transcription.py`, `python syllsolve.py stats`.
+
+### Sheet A / Sheet B bleed-through codicology and the 1804+ Moore edition
+
+Horizontal mirror-flips and narrow-window greyscale stretches of the bleed-through across `c1.png`–`c4b.png`
+reconstruct two physical leaves:
+
+* **Sheet A (recto `c2a + c2b`, verso `c3 + c1`)**: `c2a`/`c2b` carries No. 9 (lines 1–26), the female bust
+  labelled `OLUMP.` (from line 12 `ΣΟΦΙΗ ποτ' ἐξ Ὀλύμπου` of Thomas Moore's front-matter Greek ode), the
+  top-right pitcher/cup and `516` (`May 16` [1836], Debosnys's stated birth date), and the `.L.M.F.` clasped-hands
+  emblem. The self-portrait on `c1.png` (signed `. H. D. Debosnys .` with the same leading-and-trailing period
+  framing as `.L.M.F.`) bleeds directly through `c2b.png` behind the 6-glyph collar signature and carries `IX.`
+  at the start of line 3, indicating that `c1.png` is the severed lower third of the verso of Sheet A — directly below
+  `c3.png` (No. 10), which explains why `c3.png` breaks off immediately after `. No 11. (nex page la suite)`.
+* **Sheet B (recto `c4a + c4b`, verso Greek + Latin bleed-through)**: the 20-line `( Greek translation. )` on
+  the verso of the cipher verse is stitched from Thomas Moore's own 36-line introductory Greek ode
+  (*Ὠιδὴ εἰς Ἀνακρέοντα*, *Odes of Anacreon*): lines 1–6, skipping line 7, lines 8–19, skipping lines 20–34,
+  and closing on line 35 (`Ὧδε βιότου γαλήνην ?`, resolving the previously unattributed 20th line). Above the
+  signature `Hênêcos Debosnostys` on `c4b.png`, mirror-flipped bleed-through previously read as `"The Lesbian..."`
+  reads as Latin **Catullus 58.1–4** — `Illa Lesbia, quam Catullus unam / Plus quam se atque suos
+  amavit omnes, / Nunc, &c.` — truncated at Moore's bowdlerised footnote to Ode LVIII. Because that footnote
+  and revised front matter occur together in **post-1804 unabridged editions** of Moore's *Odes of Anacreon*
+  (or *Poetical Works*), a single printed book accounts for his Anacreon English copies, the 20-line Greek
+  splice, `OLUMP.`, and the Catullus verso note.
+
+### Bab-el-Oued military-penitentiary script and `.L.M.F.` (7, 7, 6) parallel
+
+Debosnys inscribed `noüméa` (New Caledonia *bagne*) on `c3.png` and claimed in his jail narrative that he, his
+brother and his father served in the French Foreign Legion (based in Algeria). Two primary French forensic
+studies supply a direct institutional parallel for the mixed stenography-and-rebus format of No. 9:
+
+* **Alexandre Lacassagne, *Les tatouages : étude anthropologique et médico-légale* (Paris, 1881, p. 90,
+  obs. 540)** records among *Bataillons d'Afrique* / Algerian military prisoners an arm tattoo in *"une sorte
+  d'alphabet mystérieux composé de caractères rappelant ceux dont se servent les sténographes"* and notes that
+  in French military penitentiaries — specifically **Bab-el-Oued at Algiers**, which received court-martialed
+  soldiers from the Foreign Legion and *Bataillons d'Afrique* — convicts kept secret prison journals in a
+  special stenography-like alphabet (cf. Cesare Lombroso, *Les palimpsestes des prisons*, 1894, pp. 42–51).
+* The inline pictograms and dotted acronyms of No. 9 match Lacassagne's documented convict rebus grammar:
+  bottle and drinking glasses paired with dotted motto initials (`V. L. E. B. V.`, p. 90), inline star rebuses
+  (*"Enfant du malheur, né sous une mauvaise [étoile]"*, pp. 60, 89), mason's trowel (*Truelle*, fig. 23),
+  messenger dove (p. 62), and clasped right hands (*mains entrelacées*, pp. 62, 96). Under the verified
+  dot-count rule on `N9_09` (`H[4].D[8].D[7].L[6].M[6].F[5] , #` = `Henry(5) Deletnack(9) Debosnys(8)` +
+  `L(7) M(7) F(6)`), Republican `Liberté, Égalité, Fraternité` (`7-7-10`) and Odd Fellows `Amitié, Amour,
+  Vérité` (`6-5-6`) are excluded; exact `(7, 7, 6)` matches among attested convict, fraternal and Masonic
+  triads include `Loyauté–Malheur–Fidèle`, `Liberté–Malheur–Frères`, `Liberté–Martyre–Forçat`, and Latin
+  Masonic `Latomus–Memento–Frater` (or a sworn comrade's three-part name). Émile Laurent (*Les habitués des
+  prisons de Paris*, 1890, pp. 451–457) also documents La Roquette prisoners bound for Nouméa (`l'île Nou`)
+  whose poems show the same spoken `-é/-er` ending conflation seen in Debosnys's clear French poem on `c3.png`.
+
+### Resolution of the `XD` frequency and doubling anomaly
+
+The September 2026 notes flagged two apparent mismatches against a French syllabary: the top glyph (`XD`) was
+too frequent (~9%) and doubled too often. In the unified 1,081-glyph corpus, `XD` occurs **88 times (8.14%)**,
+accounts for **8 of 12** adjacent doubles (`XD XD`), rhymes couplet 2 (`V03–V04`), follows a comma (`V11`
+`, XD`), and appears **`0 / 56` times line-initially** across all four sheets. In 19th-century French verse,
+merging spoken non-initial `/e/–/ɛ/` (lowercase mid-line `et`, `est` plus final `-é, -er, -ez, -ée`, while
+capitalised line-initial `Et`/`É-` takes a separate sign) gives a **7.39%** syllable share and predicts
+**13.2** total adjacent syllable doubles per 1,081 syllables — **6.0** of them `/e/ + /e/` (e.g. *aimé et*,
+*chanté et*), matching both the observed total (12) and the `XD XD` count (8).
+
+### Rhyme-fixed compositional falsification (`SHUF_RHYME`) and 206-volume (`899,658`-line) search
+
+| test | scope / control | result |
+|---|---|---|
+| **Separable featural grids & 19th-c. shorthands** (`onset base × rhyme diacritic`; Duployé, Aimé Paris, Prévost-Delaunay; octosyllabic `onset + rime` demisyllables) | Rhyme-preserving shuffle (`SHUF_RHYME`: verse line-finals fixed, interior shuffled) + rhyme-homomorphism check (9/10 identical final composites and couplet-8 rich rhyme `DSMALL MARS_II` vs ~40% French onset divergence) | **Ruled out**: all compositional models score `-0.64σ` to `+1.87σ` against `SHUF_RHYME`; a noiseless 1,083-syllable planted control with a pinned 6-glyph signature crib reaches only `22.5%` token accuracy |
+| **Contiguous 20-line spoken-syllable EM** | **206 volumes, 899,658 clean verse lines** (9 French *Anacreon* translations, French Moore & *Aeneid* V, Béranger, 36 French/English Masonic songbooks [*La Lire maçonne*, Bazot, Naudot], 48 French *bagne* / guillotine / Nouméa / *complainte* volumes [Lacenaire, Richepin 1881, Vidocq, Lombroso, Laurent, Louise Michel, Gilbert, Millevoye], 37 Quebec / Franco-American volumes [*Le Répertoire national* 4 vols., 1881 *Complainte de Cléophas Lachance* `cihm_28177`, *Courrier des États-Unis* anthologies]) | **Failed**: every real maximum sits inside the 20-trial `SHUF_RHYME` extreme-value envelope |
+| **Skipped-couplet DP subsequence search** | `9,060` French couplet sequences (allowing Debosnys-style line skipping) | **Failed**: no outlier above `SHUF_RHYME` |
+| **Free cross-poem cento coordinate-ascent EM** | $6,931^{10}$ couplet-combination space; planted 10%-noise cento control recovers `8/10` couplets at score `193` | **Failed**: real maximum inside `SHUF_RHYME` null |
+| **No. 10 question-final paragraph search** | `38,739` French question-final passages | **Failed**: no outlier |
+
+Authentic 19th-century French and Quebec sung street *complaintes* and *chansons de bagnards* (`cihm_28177`,
+Alhoy, Laurent) are overwhelmingly short `6–8`-syllable `ABAB` or `AABCCB` stanzas (matching Debosnys's clear
+French poem on `c3.png`), whereas `monographe . verse .` is continuous 12-syllable `AABB` alexandrines. With
+all four photographed sheets transcribed and mainstream literary, Masonic, prison and Canadian print corpora
+exhausted, breaking the cipher now requires an external source: either the unphotographed continuation leaf
+**`No. 11`** (announced on `c3.png`) in the Essex County Historical Society papers, or an unindexed 1880–1882
+local Franco-American newspaper feuilleton (such as Benjamin Lenthier's *Le Drapeau national* in Glens Falls /
+Plattsburgh, NY, or *Le Courrier des États-Unis*).
+
+## Remaining gaps
+
+- The four passages (No. 9 prose, No. 10, the 20-line verse, the self-portrait slip) are transcribed but unread: no key, no crib and no clear copy - blocker: needs-physical-access; the continuation leaf `No. 11` and any key sheet or clear copy would be in the Essex County Historical Society papers (Brewster Memorial Library).
+- A wider search of 19th-century French popular verse and song as the copied source - blocker: workable; `versesearch.py` is ready and was run on 206 volumes with no outlier above `SHUF_RHYME`.
+- Sektu's 2017 full transcription, which would settle the sign-identity decisions that weaken every test here - blocker: no-key-material; not in the repository, no contact recorded.
+
+## Escalation
+
+- [x] siblings: the four passages share one script; cross-passage alias unification done (15 December 2026 update); no sibling cipher by the same writer is known.
+- [ ] clear-pages: no clear copy of the verse located; `No. 11` and the Essex County papers not yet checked.
+- [x] known-keys: 19th-century shorthand and featural-grid hypotheses (Duployé, Aimé Paris, Prévost-Delaunay) tested and excluded (table in the 15 December 2026 update).
+- [x] print: literary, Masonic, prison and Canadian print corpora searched (206 volumes, 899,658 verse lines); no match.
+- [ ] key-rebuild: nothing reads, so there is no key to extend yet.
+- [ ] retry: to be run when a crib or clear copy turns up.
+
+## Transcription doubts
+
+- UPS_RING (No. 9 line 24 / c2b.png line 7, after E_BOX) - read: single UPS_RING; checked: image, decode, transcription; 4x crop without overlay shows one centered-ring upsilon, removing the accidental duplicate in the September 2026 pass (cipher not yet decoded).
+- OM2N (No. 9 line 25 / c2b.png line 8, third sign from end) - read: OM2N; checked: image, decode, transcription; 4x crop through the verso goatee bleed-through shows an upsilon bowl with two tip rings identical to glyph 5 of the collar signature directly below, correcting B3 (cipher not yet decoded).
+- XD (No. 9 line 26 / c2b.png collar signature, second sign) - read: XD; checked: image, decode, transcription; 3x crop without overlay shows the overhead dot above X, matching Sektu's 2017 independent reading XP / `<X DOT>` (cipher not yet decoded).
+- O_CHEV_R_DOT (c1.png line 5, third sign from end) - read: O_CHEV_R_DOT; checked: image, decode, transcription; 3x crop c1_line5.png shows a mid-height ring, right chevron and centered dot spaced as one composite sign rather than baseline punctuation (cipher not yet decoded).
+- ? (verse line 12 / c4a.png line 12, twelfth token under water stain) - read: ? (unresolved); checked: image, decode, transcription; 4x crop glyphs/L12b.png leaves the ink wash too heavy to separate strokes without guessing, so the unresolved `?` and trailing `?` flags on adjacent stained tokens are retained.
