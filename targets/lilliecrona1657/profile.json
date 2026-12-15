@@ -180,13 +180,13 @@
    "result": "partial"
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "kind": "verification",
    "technique": [
     "statistical test",
     "language-model scoring"
    ],
-   "what": "Statistical validation (docs/_validate.py): 5708 tokens, 97 types, sv-modern order 4: reading -3.207 per letter; random keys -6.115 (z 5.5); key annealed onto shuffled ciphertext best -3.269 (mean -3.327, z 3.5); annealer on the real text -2.945. Verdict: pass.",
+   "what": "Statistical validation (docs/_validate.py): 5542 tokens, 82 types, sv-modern order 4: reading -3.243 per letter; random keys -6.964 (z 7.8); key annealed onto shuffled ciphertext best -3.843 (mean -3.868, z 26.8); annealer on the real text -2.904. Verdict: pass.",
    "result": "worked"
   },
   {
@@ -197,43 +197,61 @@
     "other"
    ],
    "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "transcription",
+   "what": "57 image-only transcription fixes (replay/transcription_fixes_A_image_only.tsv, each with its IIIF region and a letter-form reason citing no gloss); 121 gloss-motivated or unclear candidates kept apart in File B. With Kvant's blind key: 778 -> 811 of the original 1,075 words (72.4% -> 75.4%). By William L. L. Williams V (with Google Gemini and Claude).",
+   "technique": [
+    "other"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "solver",
+   "what": "Key revision (key.tsv; the blind key kept as replay/baseline_key.tsv): nulls 1-3, 21-23, 25, 27-30, 51, 53, 57, 109, 500, 508, 600, 700; 1000 = tusend; nine letter values changed (7 z, 14 q, 26 c, 63 c, 64 i, 65 p, 81 z, 85 y, 87 k). Chosen with all pages in view, glosses included: not a blind recovery. With the image-only fixes: 858 of the original 1,075 words (79.8%, revised key, glosses in view). Duplicates check (replay/score_key_on_duplicates.py): 11 of 12 aligned passages closer, 1 unchanged, 0 worse; a consistency check, not a held-out test. By William L. L. Williams V (with Google Gemini and Claude).",
+   "technique": [
+    "other"
+   ],
+   "result": "partial"
   }
  ],
  "outcome": {
   "validation": {
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "model": "sv-modern",
    "file": "validation.tsv",
-   "tokens": 5708,
-   "types": 97,
-   "tokens_per_type": 58.85,
-   "score": -3.207,
+   "tokens": 5542,
+   "types": 82,
+   "tokens_per_type": 67.59,
+   "score": -3.243,
    "nulls": {
     "random keys": {
      "n": 200,
-     "mean": -6.115,
-     "sd": 0.529,
-     "max": -4.764,
-     "z": 5.5,
+     "mean": -6.964,
+     "sd": 0.477,
+     "max": -5.65,
+     "z": 7.8,
      "p": 0.005
     },
     "shuffled refit": {
      "n": 6,
-     "mean": -3.327,
-     "sd": 0.034,
-     "max": -3.269,
-     "z": 3.5,
+     "mean": -3.868,
+     "sd": 0.023,
+     "max": -3.843,
+     "z": 26.8,
      "p": 0.1429
     }
    },
-   "power": -2.945,
+   "power": -2.904,
    "verdict": "pass",
-   "notes": "claimed per-occurrence score -3.235; polyphony 0.0; 8 unread tokens left out; annealer on the real text from random keys reached -2.945"
+   "notes": "claimed per-occurrence score -3.277; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.904. Run on the revised key, which was chosen with all pages in view, glosses included (14 Dec 2026): the z against shuffled ciphertext is not a test of that revision and should not be quoted as evidence for it"
   },
   "class": "read in part",
   "key": "partial",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "The contributor's solver recovered the key from the cipher numbers alone, with no fixed symbols and without the chancery glosses (his locked plan of 4 Dec 2026); the glosses were used only afterwards, as a check. Replayed here; the key is used unchanged in the count.",
+  "method_basis": "The contributor's solver recovered the key (key blind, kept as replay/baseline_key.tsv) from the cipher numbers alone, with no fixed symbols and without the chancery glosses (his locked plan of 4 Dec 2026); the glosses were used only afterwards, as a check. Ciphertext-only figures: 778 of 1,075 words (72.4 %) on his transcription, 811 (75.4 %) with the 57 image-only transcription fixes of 14 Dec 2026. The key was then revised on 14 Dec 2026 (nulls, one value for 1000, nine letters) with all pages in view, glosses included: that revised key reads 858 of 1,075 words (79.8 %), and that figure is not ciphertext-only (it has the character of adjacent plaintext) and is recorded only at the text, not as fraction_read.",
   "key_evidence": "Blind solve 3.549 bits per character against 50 shuffled-ciphertext nulls (best 5.64; contributor); agreement with the independent chancery glosses 0.6622 against shuffled keys (max 0.180 here, 0.3186 his); 778 of 1,075 words read as Swedish sense; the same table as the 1648 Cantersten letters on 65 of 69 frequent codes.",
   "first_break": "unknown",
   "contribution": [
@@ -241,9 +259,9 @@
    "key recovered"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading.txt, replay/count_reading.py (words: holes, stray letters and fragments counted as unread)",
+  "fraction_read_source": "replay/score_on_1075.py: blind key with the 57 image-only transcription fixes, 811 of 1,075 words (holes, stray letters and fragments counted as unread). The revised key (glosses in view, 858 of 1,075, 79.8 %) is the text's read_share, not ciphertext-only",
   "fraction_read_unit": "words",
-  "fraction_read": 0.724,
+  "fraction_read": 0.754,
   "verification": [
    "contemporary decipherment",
    "statistical test"
@@ -256,24 +274,32 @@
     "note": "transcription, blind key, null tests and gloss check, with AI agents; Zenodo 10.5281/zenodo.24869549",
     "date": "2026-12-05",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1314"
+   },
+   {
+    "who": "williamsv",
+    "role": "transcription",
+    "note": "57 image-only transcription fixes and a key revision chosen with the glosses in view (not blind), with Google Gemini and Claude; PR #2309",
+    "date": "2026-12-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2309"
    }
   ],
   "gaps": [
    {
-    "item": "297 holes in the blind decode: words with one wrong letter from key values that absorbed a neighbour's letter, stray letters, fragments",
+    "item": "145 holes after the key revision of 14 Dec 2026 (297 in the blind decode)",
     "blocker": "workable",
-    "detail": "key revision tested on the glossed runs or a held-out page; the 1648 Cantersten table as a check"
+    "detail": "121 File B transcription candidates need a stroke-level check; the revised key needs a test on a page not used to make it"
    },
    {
-    "item": "three groups above 120 (500, 508, 1000)",
+    "item": "groups above 120: 500, 508, 600, 700 as nulls, 1000 as tusend (14 Dec 2026)",
+    "blocker": "workable",
+    "detail": "from position and the clear 60000 on 075; other Lilliecrona letters would test it"
+   },
+   {
+    "item": "duplicate pages 069/087, 071/089, 074/091, 075/092 compared for consistency (14 Dec 2026); which is draft and which fair copy not settled",
     "blocker": "workable"
    },
    {
-    "item": "duplicate pages 069/087, 071/089, 074/091, 075/092 not compared",
-    "blocker": "workable"
-   },
-   {
-    "item": "transcription checked on two lines only; four ?? groups and 47 unsure digits not re-read",
+    "item": "transcription: 57 image-only fixes applied, 121 candidates in File B not settled",
     "blocker": "workable"
    },
    {
@@ -290,9 +316,9 @@
     "reading": "reading.txt",
     "language": "sv",
     "state": "read in part",
-    "read_share": 0.724,
+    "read_share": 0.798,
     "cipher_words": 1075,
-    "holes": 297,
+    "holes": 217,
     "summary": "Lilliecrona reports from Chmielnicki's seat on his conference with the Cossack chancellor Wyhowski, Welling's earlier propositions, Rákóczi's campaign in Poland and his defeat near Międzybóż, the Tatar Khan in the field, Muscovite envoys, and Chmielnicki lying near death.",
     "translation": "translation_en.txt",
     "reading_review": {
@@ -300,7 +326,7 @@
      "by": "Claude (AI model), reading the 17th-century Swedish as sentences while translating it",
      "date": "2026-12-11",
      "reader_kind": "model",
-     "note": "Read all 227 cipher runs of reading.txt as Swedish while translating them (translation_en.txt). The runs are the cipher stretches between gloss and clear lines, so many are pieces of sentences. Where the runs are long (074, 075, 096, 098, 099, 101, 102, 104) they read as coherent sentences: Rakoczi's contempt for Antonio and the Hungarians' violence towards the Cossacks, the Khan in the field with sixty thousand, the envoys to the Turk without audience, the Cossacks' complaints, Chmielnicki near death. B, not A: 165 of the 227 runs carry at least one hole (297 of 1,075 words); most are one wrong letter in a word whose sense is plain (cotakerna, rakcy, förbitterfeet), but pages 087-091 (H rows of 088 and 091 above all) are mostly short fragments with holes whose sense is not recovered, and 'Campid' (075, 092) is not identified. Images and the key not re-checked by the reviewer."
+     "note": "Read all 227 cipher runs of reading.txt as Swedish while translating them (translation_en.txt). The runs are the cipher stretches between gloss and clear lines, so many are pieces of sentences. Where the runs are long (074, 075, 096, 098, 099, 101, 102, 104) they read as coherent sentences: Rakoczi's contempt for Antonio and the Hungarians' violence towards the Cossacks, the Khan in the field with sixty thousand, the envoys to the Turk without audience, the Cossacks' complaints, Chmielnicki near death. B, not A: 165 of the 227 runs carry at least one hole (297 of 1,075 words); most are one wrong letter in a word whose sense is plain (cotakerna, rakcy, förbitterfeet), but pages 087-091 (H rows of 088 and 091 above all) are mostly short fragments with holes whose sense is not recovered, and 'Campid' (075, 092) is not identified. Images and the key not re-checked by the reviewer. This review (11 Dec 2026) predates the key revision and image-only fixes of 14 Dec 2026, which changed reading.txt and translation_en.txt on 146 and 113 lines: the revised text has not been re-read by a reviewer."
     }
    }
   ],

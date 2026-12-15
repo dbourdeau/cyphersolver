@@ -436,6 +436,12 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 2972 tokens, 352 types, fr-1750-nospace order 4: reading -1.975 per letter; random keys -3.092 (z 12.5); key annealed onto shuffled ciphertext best -2.214 (mean -2.234, z 16.4); annealer on the real text -2.158. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "sibling key",
+   "what": "Escalation known-keys step: the 416 groups of key_v3.tsv compared group by group with the keys of every other French Marine-era target (bouille1778, champigny1744, grassebouille1779, kerlerec1759, neufville1779, montcalm1757w/1758b/1758i): 0 agreeing values in all but two keys, 1 chance agreement in each of those two (champigny1744: 1 of 172 shared groups; montcalm1758b code B table: 1 of 190). A web search found no key for the Algiers series in print or on DECODE.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -542,7 +548,8 @@
     "reading": "reading_fr_diplomatic.md",
     "translation": "reading_en_diplomatic.md",
     "cipher_words": 1845,
-    "holes": 152
+    "holes": 152,
+    "reading_review": {"grade": "B", "by": "PR review of #2428 (AI agent, for the maintainers); not a person", "reader_kind": "model", "independent": true, "date": "2026-12-15", "note": "reading_fr_diplomatic.md read against decryption/decode_by_line_v3.txt and reading_en_diplomatic.md: all 12 paragraphs of the second run plus the first run, about 50 of roughly 55 French sentences taken in order, with decode lines checked at ff. 138r-v, 139r, 142v and 147v. About 40 sentences build clear French that the English matches (Spanish armament and its figures, the two tartanes, the instructions to keep clear of the Spaniards); the rest (1.1, 2.1, 4.3, 5.7, 11.1-2 and the first-run sentence) carry unread groups or code spellings that leave the sense partly guessed, and the English notes mark those guesses. Read share recounted from the French file: 1,850 words, 152 holes (unread groups, supplied letters, (?) and (p)), 91.8%, which agrees with 0.918 (the profile's 1,845 words is 5 off). The mechanical sentence check (_check_reading) scores about 40% clean sentences only because period spellings are outside its word list. Scans not opened; transcription not compared with the images. B."}
    }
   ],
   "gaps": [
@@ -558,12 +565,12 @@
    },
    {
     "item": "The small figures under some groups",
-    "blocker": "not-attempted",
+    "blocker": "workable",
     "detail": "In several clear cases they shorten a value; no rule fits every case."
    },
    {
     "item": "A second reader for the 42 inferred values and the 34 corrections made after the check",
-    "blocker": "not-attempted",
+    "blocker": "workable",
     "detail": "Each rests on one agent of ours."
    },
    {

@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "target": "respublika1920",
+  "title": "Respublika, Station 11 form 320, radio 24, 26 October 1920 (year inferred) (catalogue 9602)",
+  "documents": [
+    {
+      "id": "9602",
+      "read": "not read",
+      "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.664/2 PDF p. 68, Station 11 form 320. Catalogue 9602.",
+      "date": "26 October 1920 (year inferred)",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "2lr and 5cq [?]. Probable Dnieper Flotilla traffic.",
+      "language": "Russian",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 66,
+        "unit": "code groups",
+        "measured": true,
+        "file": "tape.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://web.archive.org/web/20200703175823id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_2.pdf#page=68",
+        "notes": "Primary cipher groups only. Excludes service fields and the two (9) loss marks. Two damaged groups counted."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Consecutive pairs within each of three runs divided by (9). Keep unread digits in place.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "none"
+  },
+  "conditions": {
+    "attack": "key from archive",
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "No matching plaintext located. Period capability and incomplete holdings are documented in PRIOR_ART.md."
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context",
+      "key from archive"
+    ],
+    "human_role": "Craig Vander Galien reviewed this reading.",
+    "models": [
+      "OpenAI Codex",
+      "Google Gemini"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-14",
+      "kind": "transcription",
+      "what": "Transcribed all seven rows including damaged digits and both parenthetical marks.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "hypothesis",
+      "what": "An early table copy misplaced codes 26 to 29.",
+      "result": "failed",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "key from source",
+      "what": "The Bureau’s recorded Respublika table fits the unlabelled report. The text does not read as sentences.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "control",
+      "what": "Compared with random alphabets on the complete text and again after the second gap.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "reading",
+      "what": "Counted six words without skipping digits. Withheld the reconstructed translation.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "recovered",
+    "key_file": "key.json",
+    "method": "read after matching with key from external sources",
+    "method_basis": "The Bureau’s recorded Respublika table fits the unlabelled report. The text does not read as sentences.",
+    "key_evidence": "CAW I.301.8.631/2 pp. 13, 35, 52 and 81 give the row. The beginning of this intercept is missing.",
+    "contribution": [
+      "transcription"
+    ],
+    "verification": [
+      "statistical test",
+      "historical consistency",
+      "key confirms"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-14",
+        "note": "AI-assisted transcription, table matching, testing and mechanical decode."
+      },
+      {
+        "who": "polish-cipher-bureau-1920",
+        "role": "key or decipherment used",
+        "source": "https://web.archive.org/web/20200704062805id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_631_2.pdf#page=35",
+        "note": "CAW I.301.8.631/2 pp. 13, 35, 52 and 81 give the row. The beginning of this intercept is missing."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "date": "2026-12-13",
+        "note": "Catalogued 9602 in the kinoklub sweep."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "9602",
+        "label": "Radio 24 · 26 October 1920 (year inferred)",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "tape.txt",
+        "decryption": "decode.tsv",
+        "reading": "ru.txt",
+        "translation": "en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "Six isolated words or groups of words, including an urgent request. The damaged report cannot yet be read as sentences.",
+        "cipher_words": 33,
+        "holes": 27,
+        "read_share": 0.181818,
+        "note": "Fragment glosses only. The missing opening and each (9) count at least once. Larger losses are estimates. See words.tsv."
+      }
+    ],
+    "fraction_read": 0.181818,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "6 literal words of 33 estimated cipher words, from words.tsv. Clear material excluded.",
+    "validation": {
+      "date": "2026-12-14",
+      "model": "ru-caw",
+      "file": "validation.tsv",
+      "tokens": 121,
+      "types": 27,
+      "tokens_per_type": 4.48,
+      "score": -3.308,
+      "nulls": {},
+      "verdict": "too short",
+      "notes": "Complete primary stream via ru_validate.py. Insufficient scored letters. See NOTES.md for separate diagnostic refits."
+    },
+    "gaps": [
+      {
+        "item": "Opening and two interruptions",
+        "blocker": "illegible",
+        "detail": "The station explicitly reports the start missing and marks two gaps of unknown extent."
+      },
+      {
+        "item": "Address, vessel and command",
+        "blocker": "open-codes",
+        "detail": "Out-of-range pairs and uncertain phase leave the vessel and command wording conjectural."
+      },
+      {
+        "item": "Middle and close",
+        "blocker": "illegible",
+        "detail": "Two groups lack digits, a third is disputed and the final run ends on an unmatched digit. No second copy located."
+      }
+    ]
+  }
+}
