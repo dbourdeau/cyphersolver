@@ -257,7 +257,7 @@
     "first_break": true,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "reading.md: 47 cipher words, 44 read as they decode; weaers, uooor and abur counted as holes until checked on the scan.",
+    "fraction_read_source": "reading.md: 47 cipher words, 47 read as they decode (replay: 46 exact, 1 marked) after the 14 Dec 2026 round (PR #2378): weders, voor and deur settled by a one-reader A/B sign check on scan 027; before it 44 read, the three counted as holes. A 47-word text: statistical validation of the one-for-one key is not part of this figure.",
     "provenance": "contributed",
     "credits": [
       {
@@ -282,12 +282,12 @@
         "reading": "reading.md",
         "translation": "reading.md",
         "reading_review": {
-          "grade": "B",
-          "by": "PR review of #2214 (AI agent, for the maintainers); not a person",
-          "date": "2026-12-14",
+          "grade": "A",
+          "by": "PR review of #2378 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-15",
           "reader_kind": "model",
           "independent": true,
-          "note": "Dutch letter of 5 April 1594 reads as sentences with the bracketed holes; replay.py and docs/_replay.py --check reproduce 44 of 47 words exact (93.6%), three marked; the clear text around the runs matches the scan (KHA A23-311 scan 027 opened); the three doubtful words (weders, voor, aver) are not checked on the image. B (read in part)."
+          "note": "Dutch letter of 5 April 1594 reads as sentences with no holes (47 of 47 words, replay reproduces: 46 exact, 1 marked); the three doubtful words were settled by a one-reader A/B sign check on scan 027 (PR 2378); scan not re-opened by this review. A for the reading; the blind check is one lay reader. Replaces the grade B review of PR #2214 (14 Dec 2026), which was written for 44 of 47."
         },
         "language": "nl",
         "summary": "The recipient must hold out until the end of June: the wet weather keeps the field unusable and the States' troops will not be ready before May; the reinforcement of soldiers he asks for is put off until he answers better. Run-up to the siege of Groningen, 1594.",
