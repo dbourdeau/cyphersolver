@@ -267,7 +267,15 @@
         "cipher_words": 159,
         "holes": 91,
         "read_share": 0.427673,
-        "note": "68 of 159 cipher words exact. The original 54-group blind sample and the directed second pass on 153 more groups cover the whole manuscript. Count only exact, non-doubtful words. Clear service text and name markers are excluded. Larger gaps are estimated."
+        "note": "68 of 159 cipher words exact. The original 54-group blind sample and the directed second pass on 153 more groups cover the whole manuscript. Count only exact, non-doubtful words. Clear service text and name markers are excluded. Larger gaps are estimated.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2012 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-15",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Read decryption.txt and reading_ru.md/translation_en.md as sentences: Russian field-staff communique (Dvinsk withdrawal, Southern, South-Eastern, Turkestan, Eastern fronts, British railway mission to Omsk) runs as connected prose; place names and verbs are often bracketed (68/159 exact words), so B not A. Scans not re-read by the reviewer; replay.py reproduced 68/159."
+        }
       },
       {
         "doc": "10616",
@@ -287,7 +295,15 @@
         "cipher_words": 123,
         "holes": 62,
         "read_share": 0.495935,
-        "note": "61 of 123 word positions exact on Lwów alone. Unmatched irregular fields are erased. Each gap counts once in this division of the unspaced text, with extent unknown. Excludes all other parts of the dispatch."
+        "note": "61 of 123 word positions exact on Lwów alone. Unmatched irregular fields are erased. Each gap counts once in this division of the unspaced text, with extent unknown. Excludes all other parts of the dispatch.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2012 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-15",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Read decryption_k1.txt and translation_en_k1.md as sentences: Krasin, the Caucasus rumour, the Azerbaijani and Georgian replies to a proposal against Denikin, with the phrases for non-intervention and good-neighbourly relations present letter for letter; 61/123 exact on Lwow, many bracketed spans. Scans not re-read; replay.py reproduced 61/123."
+        }
       },
       {
         "doc": "10614",
@@ -306,7 +322,15 @@
         "cipher_words": 162,
         "holes": 64,
         "read_share": 0.604938,
-        "note": "98 words stable across the opening and gap choices. Selected grid 104/162, including 9/18 in A, 42/62 in B and 53/82 in C. The bracketed layout choices cost one in B and five in C. Estimates concern the surviving continuation only."
+        "note": "98 words stable across the opening and gap choices. Selected grid 104/162, including 9/18 in A, 42/62 in B and 53/82 in C. The bracketed layout choices cost one in B and five in C. Estimates concern the surviving continuation only.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2012 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-15",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Read decryption_184.txt and translation_en_184.md as sentences: cover note, Rykov on trade and electrification, a condensation of Trotsky's printed 3 Feb 1920 report (section C matches print, no new text claimed), Manych front and Nikolaev/Kherson/Ochakov. 98/162 exact over the whole grid, 48/82 stable on C; layout choices bracketed. Scans not re-read; replay.py reproduced 98/162."
+        }
       }
     ],
     "parts": [
