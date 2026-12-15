@@ -744,6 +744,14 @@
         "date": "2026-12-10",
         "source": "https://github.com/aaymeloglu/unsolved-ciphers/tree/main/dorffler-1690",
         "published": true
+      },
+      {
+        "who": "minimumnz",
+        "role": "solution",
+        "note": "transcription of image 403 right (24 July 1683), decipherment with the original key, German reading and English translation (PR #2417, files in p403/); worked with Gemini 4 Neon (Medium), no person checked the scans",
+        "date": "2026-12-15",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/2417",
+        "published": false
       }
     ],
     "texts": [
@@ -915,7 +923,14 @@
         "read_share": 1.0,
         "cipher_words": 35,
         "holes": 0,
-        "note": "35 cipher words (clear bridges excluded; 295 ekmt counted as 1 cipher word): 35 of 35 (1.000) literal as the key gives them, with zero slips and zero holes. Transcribed and read by minimumnz with Gemini 4 Neon (Medium); no person checked the scans."
+        "note": "35 cipher words (clear bridges excluded; 295 ekmt counted as 1 cipher word): 35 of 35 (1.000) literal as the key gives them, with zero slips and zero holes. Transcribed and read by minimumnz with Gemini 4 Neon (Medium); no person checked the scans.",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #2417 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-15",
+          "reader_kind": "model",
+          "note": "Read the German as sentences against the decryption, the key and the translation: it construes. German construes (... der König wegen der im Schwange gehenden Factionen und vielerley Practiquen sich nicht leichtlich einem Eingebohrnen, der seine Parentellen hat, vertrauen kan; so dürffte Er woll leichtlich ... den Obristen Bernig ... wieder an E. K. Mt. abschicken). The interlinear ^frieden^ is Dörffler's own correction in the ink. Not a person's check."
+        }
       }
     ],
     "key_file": [
