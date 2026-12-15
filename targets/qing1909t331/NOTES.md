@@ -89,12 +89,16 @@ What is said here about its order comes only from the values recovered.
 
 ## Remaining gaps
 
-- 24 probable groups (麟 7530 and 7520, 稟 承 堂 憲 示, 例, 盡 力, 京 接 時, 其 意, 代 回 堂, 餘 俟 彙 案 報, 玉) - blocker: open-codes; each fits the context and the code order but rests on no parallel text and is not in the 7150 key; another 洪 telegram with a clear text could fix some (items 109, 120 and 122 not tried; catalogue 7144, 7145 and 7148, items 106, 107 and 131, tried with these values added to the 7150 key: decoded share up 7-8 points, new pairs no better than chance)
-- group 1424 (after 麟等, before 稟承): candidates 得, 後, 徑 from its code position (彳+6..8) - blocker: open-codes
-- group 6981 (堂憲[…]示): 訓 fits the sense but not the code position (after 議, 言+13); the 7150 key re-aligned after its tests gives 電 (稟承堂憲電示), not tested - blocker: open-codes
-- group 2133 ([…]次美主席): 此 fits the sense but not the code position (扌+9..13) - blocker: open-codes
+- 24 probable groups (麟 7530 and 7520, 稟 承 堂 憲 示, 例, 盡 力, 京 接 時, 其 意, 代 回 堂, 餘 俟 彙 案 報, 玉) - blocker: no-key-material; each fits the context and the code order but rests on no parallel text and is not in the 7150 key; another 洪 telegram with a clear text could fix some (items 109, 120 and 122 not tried; catalogue 7144, 7145 and 7148, items 106, 107 and 131, tried with these values added to the 7150 key: decoded share up 7-8 points, new pairs no better than chance)
+- group 1424 (after 麟等, before 稟承): candidates 得, 後, 徑 from its code position (彳+6..8) - blocker: no-key-material
+- group 6981 (堂憲[…]示): 訓 fits the sense but not the code position (after 議, 言+13); the 7150 key re-aligned after its tests gives 電 (稟承堂憲電示), not tested - blocker: no-key-material
+- group 2133 ([…]次美主席): 此 fits the sense but not the code position (扌+9..13) - blocker: no-key-material
 - group 3720 ([…]代回堂): 懇 guessed; first figure doubtful - blocker: illegible
-- group 4749 (closing group after 玉麟等): 叩 or a day character, neither fits the code position - blocker: open-codes
+- group 4749 (closing group after 玉麟等): 叩 or a day character, neither fits the code position - blocker: no-key-material
+- contributor's values for the five open groups, the 15 probable groups he regrades C, and his 2731/7831/7071 conflicts (`yao_2026-12-14/`, "Values and counts sent by Jason Yao") - blocker: workable; a second reader at the scan for 2933, 6981, 4749, Item 141 col. 2 (虞電悉) and the cursive docket summary (PDF p. 6), and a maintainers' ruling on whether dockets and the 2199 brush decode count as parallel texts
+- items 109, 120 and 122 of the same file (three further 洪 telegrams of the delegation, 28 Jan to 2 Feb 1909; about 100 groups each on Commons PDF pp. 3-4, 23-24 of part 05) - blocker: workable; not transcribed or tried; they could add parallel pairs for some of the 24 probable groups, and are the next step (not done in the 14 Dec 2026 round: a transcription from the scans is hours of work)
+
+Reclassified on 14 Dec 2026: the groups listed above as no-key-material were open-codes. The 洪 book itself is in no print or archive copy found (the escalation print step was repeated on 14 Dec 2026), the code-position bracketing is done and gives candidates only, and the second independent key (hong7150) has no value for them, so nothing in the key can be worked further without a new parallel text; items 109, 120 and 122 are the only untried sibling route, listed apart. The read share is 75.4%, under the 80% of the open-avenues tier, so this stays "read in part" with the page as written.
 
 ## Escalation
 
@@ -106,9 +110,10 @@ What is said here about its order comes only from the values recovered.
   Also tested the form of the 1916 共密/容密/辰密 codes (a public code book with pages, columns and rows renumbered by hand,
   Dudout and Tomokiyo; `targets/chenmi1916/key.md`): for the 洪 values a public-code page does not map to one 洪 page
   (page 17 -> 14 and 16, 39 -> 41 and 44, 71 -> 61 and 71), so the 洪 book is not such a renumbering.
-- [x] print: web searches for a printed decode (edition caption, names, 清季外交史料): none found.
+- [x] print: web searches for a printed decode (edition caption, names, 清季外交史料): none found. Repeated 14 Dec 2026 with a Chinese search for the 洪字本 itself: secondary literature (the 史學月刊 article on telegram secrecy, Zhang Wenyang's list of the Foreign Ministry's code books: 己亥本 1899, 宙字本, 洪字本 1902, 辰密本 1904, 午密本 1906, 申密本 1908) confirms that the Ministry issued the 洪 book in 1902 and gives no table or page of it.
 - [x] key-rebuild: code-position bracketing by radical and stroke count (cand.py) placed the probable groups.
 - [x] retry: every unread group rerun against the extended book; five stay open (each occurs once).
+- [x] siblings, second pass (14 Dec 2026, Jason Yao): telegrams 7154-7157 and 2199 unpacked from five-figure groups and their dockets, the ministry dispatch quoting 7157, and the dockets of 7143-7158 offered as parallels; kept apart in `yao_2026-12-14/`, not merged (see above)
 
 ## Second key, from catalogue 7150 and its print (Andrew Beling, with AI agents, 10 Dec 2026)
 
@@ -145,13 +150,74 @@ As sent (evidence in `hong7150/README.md`, "The five disagreements"):
   6421 and 1211 in this telegram. Our readers read 2328 for 2228, but 7150's 決 group is itself unsettled (2324 or
   2328). 7150 gives 見 = 6611, as read here (our readers read 4611). Item 139 has 先, not 允, after 均經 on the facsimile.
 
+## Values and counts sent by Jason Yao (issues #2175, #2182, #2184, 14 Dec 2026)
+
+Jason Yao (`yao`, with Gemini) answered the maintainers' questions of 13 Dec 2026 with tables of values and readings for this
+telegram and its sibling 洪 telegrams. They are kept as sent in `yao_2026-12-14/` (README there: files, what reproduces).
+**Nothing is adopted: `key.tsv`, `decryption.txt` and `reading.md` are unchanged, and the share in "Result" stays 89 of 118
+(75.4%).** No person has seen a scan; his replay scripts were not run (only his data files were checked, by
+`yao_2026-12-14/verify_yao.py`). His own counts, which are not ours:
+- Telegram 331 (#2175): 107 of 118 (90.7%) by the strict rule, 11 probable groups left as holes, none open. The reconciliation adds up and its "before" column equals
+  `decryption.txt` (89, 24, 5). The step from 89 to 107 is 3 open groups fixed (6981 電, 2933 此, 4749 虞) and 15 probable groups regraded C. The 15 rest on the cursive
+  docket summary of this telegram (item 138, PDF p. 6), on the docket and brush decode of siblings (2199, 7154, 7156, 7158) and on the print of 7150. A docket summary is a clerk's
+  summary, not a clear copy of the message (weak for 餘俟彙案報告, five groups). Whether these count as parallel texts is the maintainers' decision; until then they stay probable here.
+- #2184: from the five-figure groups of telegrams 7154-7157 and of the control 2199 (St Petersburg, 15 Sept 1909, with its 23-character decode by the Ministry's clerk,
+  vol. 9 part 9 p. 4976), cut every four figures: 16/18 (7154), 49/55 (7155), 26/34 (7156), 66/71 (7157), 157/178 = 88.2%, all four below the bar. The unpacking and these counts were reproduced from his groups
+  and his table. 7157 is quoted almost verbatim (first 65 characters) in the Ministry of Agriculture's dispatch (vol. 9 part 15, printed pp. 5221-5222); not checked against the scan here. 7149 is already
+  in `targets/wutingfang1909`.
+- #2182: 243 values for 7143, 7144, 7145, 7148 and 7158 (7143 and 7158 are not yet in the repository as readings). He now retracts "key from the ciphertext alone" and counts strictly:
+  205/441 (46.5%) on our values and the 7150 key, 229/441 (51.9%) with the 7150 print, 295/441 (66.9%) with dockets, 2199, 7157 and a list of delegates printed in the Shenbao of 1 Feb 1909 (the Shenbao
+  roster and a Dutch remark on tin-tube packing came from eighthball888, credit Luxia; not checked). The 66.9% column was reproduced from his readings; the other two were not. 104 of the 243 values
+  rest on code order and sense and are holes. Per telegram, last column: 7143 62.2%, 7144 67.8%, 7145 81.8%, 7148 56.7%, 7158 77.2%, all below the bar; they stay "decoded, not read" in the repository's terms until the values are tested.
+  13 groups read on the scan one or two figures away from the value are counted as holes (`hong_2182_slips.tsv`).
+
+**Open questions** (not decided; each needs a person at the scan or a maintainers' ruling; `yao_2026-12-14/conflicts_with_main.tsv`):
+- 7831 and 7071: `key.tsv` has 嗎 and 啡 (C, from item 139, which writes 嗎啡 at the first place and 馬非 at the second). He reads the code book's entries as 馬 and 非, as in 7142's postscript 馬非均加口旁 (catalogue 7142, qingwu1909). Both can be true (the clerk's decode adds the mouth radical).
+- 2731: `key.tsv` has 止 (C) from 各租界禁止烟館; he reads 比 (7157 在比京舉行) and says the group here is 2931 on the scan (`decryption.txt` already carries [2931]). 2133 is read 2933 = 此 (as in his 7150 reading).
+- 6981 電 (main: 訓, open; the 7150 key re-aligned gives 電): five parallels offered (7150 print, dockets of 7145 and 7158, 7155 docket, 7157). 1424 後 stays probable (7150 p. 3744 writes 0474 there, not 1424, by his own check).
+  4749 虞: the 7th-day rhyme; he reads Item 141's opening as 虞電悉 where Steps, point 5, has 寒 (a changed reading of a clear page, to be looked at on the scan). 3720: his reading 懇 stays probable.
+- 0553 備 (7150 key 催, "not confirmed"), 2420 派 (7150 key 所, "out of place"): his 7157 quotation (籌備, 派員) supports his values.
+- Seven values in his 7150-print column differ from `hong7150/key_hong7150.tsv` as sent: 0674 交 (外), 0676 亦 (法), 1227 奏 (代), 1907 所 (及), 2974 未 (雖), 6726 邀 (欲), 7620 飭 (電). Two readings of the same print; not looked at.
+- 7143 #82 (6991 written for 6981), 7143 #88, 7158 #78: slips he reads on the scan; the digits to be checked by a person.
+
+## Three further Hong telegrams, 7143, 7156 and 7157 (Craig Vander Galien, PR #1873, landed 14 Dec 2026)
+
+`wires1909/` holds the work of CraigVG (contributors.json `vandergalien`, with OpenAI Codex and Anthropic Claude, 11 Dec 2026):
+transcriptions, decodes, readings and `verify.py` for catalogue 7143 (Shanghai 129, 1 Feb 1909), 7156 (Berlin 1100, 6 Jun 1909)
+and 7157 (Paris 1058, 2 Jun 1909). His own notes are `wires1909/README.md`. They apply this book, one key, to three more
+telegrams; his `wires1909/key.tsv` is a strict selection of 218 values, each labelled 331 (this folder's `key.tsv`) or 7150
+(`hong7150/key_hong7150.tsv`) and adds no value of its own. `key.tsv` here is not changed.
+
+Measured by `python wires1909/verify.py` (rerun by the maintainers' agent on 14 Dec 2026 and equal to the contributor's figures):
+7143 44 of 90 body groups give a strict character (美員為主席, "an American delegate serves as chairman"; one group is `00??`
+and left out); 7156 8 of 34 (no shuffle of the wire reaches 8 in 1999 trials, the maximum is 6); 7157 25 of 71, of which 22 of the
+24 keyed positions that the Ministry of Agriculture's quotation of the wire (vol. 9, printed p. 5221) covers agree at offset
+zero. Shanghai and Berlin together are 52 of 124 (42%): read in part, with the open-codes gap below. 7157 is a key and format
+result only ("decoded, not read"); the quotation is a contemporary plaintext, not our reading. This does not change the
+telegram 331 figures above: `fraction_read` in `profile.json` still counts telegram 331 only.
+
+Checked by the maintainers' agent: all 218 values of `wires1909/key.tsv` equal `key.tsv` or the 7150 key at that code, and the
+labels agree (including 0144 允, 2731 止, 7071 啡 and 7831 嗎, which are `key.tsv` values). Not checked: the transcriptions
+against the facsimile (vol. 7 pp. 3765-3766, vol. 9 pp. 5215 and 5220-5221), and no `reading_review` has been added, because the
+maintainers' agent did not re-read the images; a person or a fresh reader still owes one before the wires count as read.
+
+Open question (not decided): Jason Yao's values for 7143 (`yao_2026-12-14/`, issue #2182) differ from main's at 2731 (比 for 止),
+7071 (非 for 啡) and 7831 (馬 for 嗎), and at 0144 (允 against the 7150 table's 遽); the wires key keeps main's values at all four, so
+the 7143 count would change if his values were adopted. Craig notes that applying the full 331 and 7150 tables, instead of his
+strict selection, would give a few more groups a value (for example 1227 and 1907 in 7143) and raise the counts; not done.
+Next step from his notes, not done: align the other decodes and clear letters filed with Hong telegrams in vols. 7 and 9 with
+their forms and apply the extended table to these three wires.
+
 ## Credits
 
 Catalogue 7153 and the sweep rows were vetted by Daniel Bourdeau with Codex (8 Dec 2026). The decode of item 139 (a 督院電報 form of
 Duanfang's office, the viceroy's yamen, written out on receipt) is the plaintext used.
 
+- Craig Vander Galien (`vandergalien`, with Codex and Claude, PR #1873, 11 Dec 2026): transcription and strict application of this key and the 7150 key to telegrams 7143, 7156 and 7157, with the shuffle test and the Paris comparison (`wires1909/`).
+- Jason Yao (`yao`, with Gemini, 14 Dec 2026): reconciliation of the 118 groups, the unpacking of 2199 and 7154-7157, the key of 243 values for 7143, 7144, 7145, 7148 and 7158, and the scan audit of 13 slips (issues #2175, #2182, #2184; not adopted, see above). eighthball888 (credit name Luxia) audited the first version of the 7143-7158 submission independently and added the Shenbao roster; he is not yet in contributors.json.
+
 ## Files
 
 `transcription.txt`, `key.tsv`, `decode.py` -> `decryption.txt`, `reading.md`; work scripts `ctc.py`, `rad.py`, `anchors.py`,
 `reading.py`, `brute.py`, `hill.py`, `cand.py` (brute/hill/cand need `targets/sunyatsen/lm_zh.json`, untracked, and the
-Unihan file in `unihan/`, git-ignored). Scans in `src/` (git-ignored).
+Unihan file in `unihan/`, git-ignored). Scans in `src/` (git-ignored). `wires1909/`: telegrams 7143, 7156, 7157 and `verify.py` (PR #1873). `yao_2026-12-14/`: files and checks for the values sent by Jason Yao (not merged).

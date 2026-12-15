@@ -82,6 +82,11 @@ PAGES = [
          blurb='The last cipher in a Mamluk secretary&rsquo;s book of cipher verses (University of Pennsylvania, LJS 51, f. 106v) lost its solution with the end of the manuscript. Its 22-sign alphabet was recovered from a red gloss over the first five signs, the word for eyelids repeated three times, and the &#7789;aw&#299;l metre. The seven lines are two Arabic love verses; one damaged word is not read. Corrected on 23 November 2026 after Alan Elbaum&rsquo;s review (the sender&rsquo;s name and seven points of reading).',
          quote='I lay awake, though my eyelids are sound, and did not sleep; she slept and did not lie awake, though her eyelids are sick',
          rights='Images: University of Pennsylvania Libraries, LJS 51, public domain, via OPenn'),
+    dict(slug='alessandrosforza1452', footer_date='December 2026', label='Alessandro Sforza postscript 1452', year='undated, after 1 August 1452', y=1452.6, place='Milan State Archives (place not named)', st='solved', stt='external key applied',
+         title='Alessandro Sforza, cipher postscript signed &ldquo;Idem A. Sfortia&rdquo; (after 1 August 1452)',
+         blurb='A cipher postscript signed by Alessandro Sforza: he asks his lord for money to bring his negotiations to an end, says the enemy is right before their eyes on a strong mountain, and asks for orders &ldquo;presto presto&rdquo;. It was read with his own key of 1 August 1452 from the Milanese chancery&rsquo;s key register in Cremona, found by a sweep of unread Milan records; two blind readers and a plan time-stamped before decoding passed the test, and 211 of 213 words are the key&rsquo;s output.',
+         quote='&ldquo;Signore, pensate et conmandate quello havemo a fare, et presto presto.&rdquo;',
+         rights='Letter: Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 no. 140, via DECODE R5447 (image not republished); key: Biblioteca Statale di Cremona, ms. Albertoni 97, via DECODE R2853'),
     dict(slug='brandolini1453', label='Tiberto Brandolini to Francesco Sforza', year='1453', y=1453.1, footer_date='December 2026', place='Fosa &rarr; Milan', st='partial', stt='key from the ciphertext',
          title='Tiberto Brandolini to Francesco Sforza, nine cipher letters (1453)',
          blurb='Nine cipher letters of the condottiere Tiberto Brandolini to Francesco Sforza, written from Fosa (probably Fossa near the Mirandola) in January and February 1453, after he left Venetian service. A homophonic key with word signs and nulls was recovered here from the ciphertext alone and decrypted the other letters out of sample; after three passes against the scans and a mechanical key replay, 65% of the cipher letters read as words under the key, 82% with conjectures.',
@@ -2540,6 +2545,11 @@ PAGES = [
          blurb='Two notices headed L. 13 in the personal column of Le Matin, addressed to a man called <em>mon aim&eacute;</em>, written wholly in Atbash, the alphabet read backwards. Every word is deciphered: 35 of 37 as printed, two after a one-letter correction.',
          quote='&ldquo;Je ne sais si nos deux vies seront touj. s&eacute;par.&nbsp;; [m]ais tu as ma plus intime et soucieuse tendr.&rdquo;',
          rights='Le Matin, Paris, 13 December 1895 and 13 January 1896, via Gallica (BnF); key and reading by Cyphersolver with Claude Opus 5.5'),
+    dict(slug='lematin1897jules', label='The JULES notices in Le Matin 1897', year='May 1897', footer_date='December 2026', y=1897.39, place='Paris', st='solved', stt='key from the ciphertext',
+         title='The JULES notices in Le Matin, May 1897',
+         blurb='Two notices headed JULES in the personal column of Le Matin, to a woman called <em>ma ch&eacute;rie</em>: clear French with the endearments and the days of meeting in a Caesar shift of one. All 17 cipher words are deciphered as printed.',
+         quote='&ldquo;Lundi d&icirc;ner et toujours t&rsquo;aimer.&rdquo;',
+         rights='Le Matin, Paris, 21 and 23 May 1897, via Gallica (BnF); key and reading by Cyphersolver with Claude Opus 5.5'),
     dict(slug='lematin1895auffay', label='The B. B. notices in Le Matin 1895', year='February&ndash;August 1895', footer_date='December 2026', y=1895.63, place='Paris', st='partial', stt='key from the ciphertext',
          title='The B. B. notices in Le Matin, February&ndash;August 1895',
          blurb='Twenty notices in the personal column of Le Matin, from a soldier and the young woman he is courting, with 90 words in cipher among clear French. Each letter is moved 15 places along the alphabet; the shift was recovered from two pattern words of the series, <em>toujours</em> and <em>je t&rsquo;aime</em>. It reads 73 of the 90 words as printed, and 15 more after correcting a printing slip: <em>consign&eacute;</em>, <em>permission</em>, <em>man&oelig;uvre</em>, <em>oncle</em>, <em>m&egrave;re</em>, <em>embrasser</em>, <em>Auffay</em>.',
@@ -3612,18 +3622,18 @@ PAGES = [
          quote='&ldquo;Poor prisoners, press for the exchange.&rdquo;',
          rights='Central Military Archive of the Military Historical Bureau, Warsaw (CAW-WBH), I.301.8.653/2, public PDF, linked in Sources (no scan shown); transcription, column order and reading by Craig Vander Galien with AI tools (PR #2005)'),
     dict(slug='rossia1920', label='Chicherin to Litvinov, ROSSIA 1920', year='1920', y=1920.12, place='Moscow &rarr; Copenhagen', st='partial', stt='key recovered, partial',
-         title='Five ROSSIA telegrams from Chicherin to Litvinov, Moscow to Copenhagen, 1920',
-         blurb='Five Soviet radio telegrams of February to May 1920, copied by Polish intercept stations and filed unread: a single columnar transposition of Russian in Latin letters, four column orders, each recovered from the ciphertext alone. The Daily Herald, Lansbury and Kropotkin; Niessel&rsquo;s recruiting in Germany and the Kleinmichel circle; a ship from Murmansk; whether John Reed can be exchanged. 312 of 653 cipher words are deciphered (47.8%); the rest needs another witness of the same telegrams.',
+         title='Thirty-one ROSSIA telegrams to Litvinov, Moscow to Copenhagen, 1920',
+         blurb='Thirty-one Soviet radio telegrams of February to May 1920 (and a related fragment), copied by Polish intercept stations and filed unread: a single columnar transposition of Russian in Latin letters, with column orders recovered from the ciphertext alone or matched across telegrams. The Daily Herald, Lansbury and Kropotkin; Niessel&rsquo;s recruiting in Germany and the Kleinmichel circle; a ship from Murmansk; whether John Reed can be exchanged. 2,025 of 3,878 cipher words are deciphered (52.2%); the rest needs another witness of the same telegrams.',
          quote='&ldquo;Lansbury presses especially for paper.&rdquo;',
          rights='Central Military Archive of the Military Historical Bureau, Warsaw (CAW-WBH), I.301.8.653, public PDFs; transcriptions, column orders and readings by Craig Vander Galien with AI tools (PR #1890)'),
-    dict(slug='trud1920', footer_date='December 2026', label='Two Soviet TRUD radiograms 1920', year='30 Jun and 3 Jul 1920', y=1920.5, place='Soviet field staffs, as copied in Poland', st='partial', stt='external key matched, partial',
-         title='Two Soviet TRUD radiograms, 30 June and 3 July 1920',
-         blurb='Two Soviet field radiograms of the summer of 1920, copied by Polish radio intelligence and written in digit pairs for Russian letters (the TRUD cipher). The table comes from the Polish cipher office&rsquo;s pencil decipherment of another TRUD message; these two older messages write every number one higher. 34 of 49 cipher words are deciphered: an order from the 12th Army staff to report trophy returns by noon on 1 July, and a report of the 1st Cavalry Army staff that a unit has occupied Gorodishche, Andruseev and Sinev. Nowik quoted the order and passages of the report in Polish in 2004.',
+    dict(slug='trud1920', footer_date='December 2026', label='Soviet TRUD radiograms 1920', year='Jun&ndash;Jul 1920', y=1920.5, place='Soviet field staffs, as copied in Poland', st='partial', stt='external key matched, partial',
+         title='Soviet TRUD radiograms, June&ndash;July 1920 (12th Army and 1st Cavalry Army)',
+         blurb='Two Soviet field radiograms of the summer of 1920, copied by Polish radio intelligence and written in digit pairs for Russian letters (the TRUD cipher). The table comes from the Polish cipher office&rsquo;s pencil decipherment of another TRUD message; these older messages write every number one higher. 58 of 82 cipher words are deciphered (70.7%) in three dispatches, and two further sheets are decoded but not read: an order from the 12th Army staff to report trophy returns by noon on 1 July, and a report of the 1st Cavalry Army staff that a unit has occupied Gorodishche, Andruseev and Sinev. Nowik quoted the order and passages of the report in Polish in 2004.',
          quote='&ldquo;report by 12 o&rsquo;clock on 1 July the returns of trophies&rdquo;',
          rights='Central Military Archive of the Military Historical Bureau, Warsaw (CAW-WBH), I.301.8.667 and 671, public PDFs, linked in Sources (no image shown); transcriptions, table and readings by Craig Vander Galien with AI tools (PR #1979); table from the Polish pencil gloss on no. 6986'),
-    dict(slug='natisk1920', footer_date='December 2026', label='Seven Soviet NATISK radiograms 1920', year='Jul&ndash;Aug 1920', y=1920.6, place='Soviet field staffs, as copied in Poland', st='partial', stt='key from adjacent plaintext',
-         title='Seven Soviet NATISK radiograms, July&ndash;August 1920',
-         blurb='Seven radiograms of Soviet army and cavalry-corps staffs, copied by Polish radio intelligence and written in digit pairs for Russian letters. Polish glosses on the start and end of one of them (no. 6978) gave a table of 30 pairs; with it the rest of that message and three more telegrams are deciphered in part (83 of 234 cipher words), and three further telegrams are decoded but not read. G. D. Gai printed a shorter version of 6978 in 1928.',
+    dict(slug='natisk1920', footer_date='December 2026', label='Ten Soviet NATISK radiograms 1920', year='Jul&ndash;Aug 1920', y=1920.6, place='Soviet field staffs, as copied in Poland', st='partial', stt='key from adjacent plaintext',
+         title='Ten Soviet NATISK radiograms, July&ndash;August 1920',
+         blurb='Ten radiograms of Soviet army and cavalry-corps staffs, copied by Polish radio intelligence and written in digit pairs for Russian letters. Polish glosses on the start and end of one of them (no. 6978) gave a table of 30 pairs; with it, and in three cases with the table shifted, seven telegrams are deciphered in part (128 of 330 cipher words), and three further telegrams are decoded but not read. G. D. Gai printed a shorter version of 6978 in 1928.',
          quote='&ldquo;I request the most [urgent] measures&rdquo;',
          rights='Central Military Archive, Military Historical Bureau, Warsaw (CAW-WBH), I.301.8.648, 669, 670, 671 and 672; transcriptions and readings by Craig Vander Galien with AI tools (PR #1890); table rebuilt from the Polish glosses; G. D. Gai, Na Varshavu! (1928)'),
     dict(slug='kopp1920', footer_date='December 2026', label='Kopp&rsquo;s SALAMBO telegrams 1920', year='30 Nov and 7 Dec 1920', y=1920.92, place='Berlin &rarr; Moscow', st='partial', stt='key from the ciphertext',
@@ -3681,6 +3691,11 @@ PAGES = [
          blurb='Two felicista letters in clear Spanish hide names and key words in two-digit pairs. Narv&aacute;ez published the table in 2015 with the clear of ten runs; the 25 runs he did not print are deciphered here with his table, unchanged: a Michoac&aacute;n landowner offers his hacienda and 80 to 100 armed men, and a nombramiento for Panind&iacute;cuaro is granted with the rank of colonel. All 50 cipher words read: 42 as the key gives them, and eight with a writer&rsquo;s slip of one digit or an overstrike, counted under the one-digit rule since period decipherment slips of the same fondo came to light.',
          quote='&ldquo;el cual se le concedi&oacute; con el grado de coronel&rdquo;',
          rights='Text only: the CEHM-Carso images (Fondo DCXXI, Archivo de F&eacute;lix D&iacute;az, visor.cehm.org.mx) are linked, not reproduced; transcription and reading by Brice Dudout with AI agents'),
+    dict(slug='aerial1921', footer_date='December 2026', label='Intercepted telegram, aerial 1921', year='28 October 1921', y=1921.82, place='Ireland, 2nd Southern Division area (sender and addressee not given)', st='solved', stt='key from the ciphertext',
+         title='Intercepted cipher telegram on a fifty-yard aerial (28 October 1921)',
+         blurb='A 68-letter cipher telegram of the truce, intercepted and typed by the Intelligence Officer of the 2nd Southern Division, I.R.A., into a despatch to G.H.Q. of 29 October 1921. A reciprocal letter alphabet from the keyword MICHAEL was found by a dictionary search under a plan frozen and time-stamped before decoding, 1.15 per quadgram above the best of 20 shuffled controls; all 14 words read, with three typing slips: a question about room at a station for an aerial fifty yards long.',
+         quote='Is there suficient room at your station to mount an aeraial fity yards long?',
+         rights='Military Archives (&Oacute;glaigh na h&Eacute;ireann), Dublin, Collins Papers IE-MA-CP-05-02-01, PDF p. 70 (scan linked, not reproduced); transcription, key and reading by Andrew Beling with AI agents'),
     dict(slug='sanchez1922', label='S&aacute;nchez, Puebla 1922', year='1922', y=1922.03, place='Puebla &rarr; New Orleans', st='partial', stt='read in part',
          title='F. S&aacute;nchez to &ldquo;Jos&eacute; Gonz&aacute;lez&rdquo;, 12 January 1922',
          blurb='Eleven runs of lower-case cipher words in a clear Spanish letter, read with the shift key 313 that the letter names and that Narv&aacute;ez published for another letter of the fondo: the death of a General Landeros, a newspaper &ldquo;El L&aacute;tigo&rdquo; to be printed in Tlaxcala, greetings from friends, a cover address in Puebla, the signature. 23 of 32 cipher words read as typed. Read in part.',
@@ -4075,19 +4090,29 @@ PAGES = [
          blurb='Five numerical telegrams between the Department of State and Robert Frazer Jr., consul at Kobe, on a Japan Chronicle article about a German named August Thyssen. Brice Dudout found them in a sweep of the NARA microfilm and identified the code from the &ldquo;Red&rdquo; marks as the Department&rsquo;s Red Code of 1876; with the codebook and the clerks&rsquo; clear copies 109 of 111 code words read, and two spelled words of the short correction K3 stay open.',
          quote='&ldquo;Chronicle copied article from a Hong Kong newspaper which got it from the Glasgow Post&rdquo;',
          rights='National Archives (NARA), RG 59, 763.72/8789a-8802, microfilm M367 rolls 70, 80-81 (public domain); codebook NARA T1171 roll 1; transcription and code identification by Brice Dudout (PR #561)'),
+    dict(slug='atoyac1918', footer_date='December 2026', label='Two Clave Atoyac telegrams 1918', year='22 January 1918', y=1918.06, place='Mexico City &rarr; Iguala and C. Bravos', st='solved', stt='key from the ciphertext',
+         title='Two Clave Atoyac telegrams to Guerrero, 22 January 1918',
+         blurb='Two outgoing telegrams of 22 January 1918 from a general in Mexico City, headed Clave Atoyac, to Major Leopoldo N. Gatica at Iguala and Colonel Enrique Rodr&iacute;guez at C. Bravos: the first acknowledges the reported defection of Captain Eli[s]eo Pacheco and urges vigilance, the second acknowledges a cipher telegram and urges forceful action against the enemies of order. A shifted digit alphabet with three extra vowel signs was found from the Gatica numbers alone and read the Rodr&iacute;guez telegram unchanged; 45 of 46 cipher words read.',
+         quote='Recomi&eacute;ndole extreme vigilancia y proceda con energ&iacute;a contra los enemigos del orden',
+         rights='Centro de Estudios de Historia de M&eacute;xico, Fundaci&oacute;n Carlos Slim, Fondo DLXXIII (all rights reserved; scans linked, not reproduced); transcription, key and reading by Craig Vander Galien with AI tools'),
     dict(slug='auckland1918', label='Auckland cables 1918', year='Feb&ndash;Mar 1918', y=1918.14, place='Auckland &harr; Washington', st='solved', stt='key recovered from ciphertext-only',
          title='The Auckland cables, February 1918',
          blurb='Two cables between the American Consul-General at Auckland and Washington about an unknown automatic wireless transmitter heard in New Zealand. Both are a Vigen&egrave;re with the key FEBRUARY, found from the repeats in the reply by Brice Dudout and confirmed on the outgoing cable; every word is read.',
          quote='&ldquo;Are automatic wireless stations working between San Francisco and Honolulu on two thousand metre wavelengths?&rdquo;',
          rights='Cables: US National Archives, RG 59, 763.72/9377, M367 roll 83 (public domain); reading by Brice Dudout, Europe chiffr&eacute;e'),
+    dict(slug='gutierrez1923', footer_date='December 2026', label='Obreg&oacute;n to Guti&eacute;rrez 1923', year='1 November 1923', y=1923.84, place='El Fuerte &rarr; San Luis Potos&iacute;', st='solved', stt='key from the ciphertext',
+         title='Obreg&oacute;n to Luis Guti&eacute;rrez, telegram SP.K-124, 1 November 1923',
+         blurb='A very urgent telegram of President &Aacute;lvaro Obreg&oacute;n to General Luis Guti&eacute;rrez, chief of military operations at San Luis Potos&iacute;: from messages received from Coahuila he thinks order may be disturbed there, and asks Guti&eacute;rrez to gather his troops in the city so that they can leave quickly for Coahuila while it stays adequately garrisoned. The start letters of the digit table (RBG-) were found from the numbers alone, and all 27 cipher words read; Enrique Arriola printed part of the message in 1983.',
+         quote='puedan salir Coahuila forma r&aacute;pida y tener fuerzas suficientes',
+         rights='Fideicomiso Archivos Plutarco El&iacute;as Calles y Fernando Torreblanca, Fondo &Aacute;lvaro Obreg&oacute;n, via the University of New Mexico (item 6695, CC BY-NC-ND 4.0); transcription, table and reading by Craig Vander Galien with AI tools'),
     dict(slug='obregon1923', label='Obreg&oacute;n to Serrano 1923', year='1923', footer_date='December 2026', y=1923.87, place='Celaya &rarr; Mexico City', st='solved', stt='key recovered from the ciphertext alone',
          title='&Aacute;lvaro Obreg&oacute;n to Francisco R. Serrano, cipher telegram from Celaya, 14 November 1923',
          blurb='A cipher telegram of the Mexican president to his war minister, kept in an original, a carbon minute and a second original. A one-for-one letter substitution in five-letter groups: the key was fitted to the first 105 letters of 139 and frozen before the last 34 were decoded. All 26 cipher words read as one sentence, reminding Serrano of the resolution that General Cruz not go to Durango. The official holdout measure does not validate the key by itself (34 letters), the site validation passes, and no person has checked the transcription against the scan.',
          quote='Perm&iacute;tome recordarle resoluci&oacute;n de que General Cruz no vaya a Durango',
          rights='Fideicomiso Archivos Plutarco El&iacute;as Calles y Fernando Torreblanca, Archivo Fernando Torreblanca, inv. 786 (5), fols. 241-243, via the University of New Mexico Digital Repository; transcription, key and reading by impossiblebearclaw with Gemini agents (PR #1854)'),
-    dict(slug='claveenrique1927', footer_date='December 2026', label='Obreg&oacute;n to Torreblanca no. 30', year='30 April 1927', y=1927.33, place='Nogales &rarr; Mexico City', st='partial', stt='known key applied',
-         title='Obreg&oacute;n to Torreblanca for Salido, telegram no. 30, 30 April 1927',
-         blurb="A six-sheet telegram of 30 April 1927 from &Aacute;lvaro Obreg&oacute;n at Nogales, Sonora, to Fernando Torreblanca for Ing. Francisco A. Salido, in runs of two-digit figures under a four-column key (the Clave Enrique) published on 8 December 2026. Obreg&oacute;n quotes de Lima, accuses him of delaying, says the Hammond and Whitney commitments are at risk over the Richardson plan, and asks for a decision from President Calles and the finance secretary. 104 of 110 cipher words are exact and six are repaired from context.",
+    dict(slug='claveenrique1927', footer_date='December 2026', label='Obreg&oacute;n to Torreblanca, nos. 12 and 30', year='1925 and 1927', y=1927.33, place='Nogales &rarr; Mexico City', st='partial', stt='known key applied',
+         title='Obreg&oacute;n to Torreblanca: Cajeme no. 12 (15 June 1925) and Nogales no. 30 (30 April 1927)',
+         blurb="A six-sheet telegram of 30 April 1927 from &Aacute;lvaro Obreg&oacute;n at Nogales, Sonora, to Fernando Torreblanca for Ing. Francisco A. Salido, in runs of two-digit figures under a four-column key (the Clave Enrique) published on 8 December 2026. Obreg&oacute;n quotes de Lima, accuses him of delaying, says the Hammond and Whitney commitments are at risk over the Richardson plan, and asks for a decision from President Calles and the finance secretary. In Nogales no. 30, 104 of 110 cipher words are exact and six are repaired from context; a second telegram under the same table, Cajeme no. 12 of 15 June 1925, reads 16 of 19 words (120 of 129 together).",
          quote='&ldquo;Yo no veo qu&eacute; informes pueda dar un Ingeniero Agr&oacute;nomo desconocido de la regi&oacute;n.&rdquo;',
          rights='Fideicomiso Archivos Plutarco El&iacute;as Calles y Fernando Torreblanca (FAPECFT) via the University of New Mexico, item 6761, linked in Sources (no scan shown; CC BY-NC-ND 4.0 on the surrogates); transcription and reading by Craig Vander Galien with AI tools (PR #2078)'),
     dict(slug='nanking1930', footer_date='November 2026', label='Chiang Kai-shek to the Dalai Lama 1930', year='September 1930', y=1930.7, place='Nanking &rarr; Lhasa', st='partial', stt='read in part',
@@ -4378,8 +4403,8 @@ PAGES = [
          blurb='A political letter says the union can impose its terms and describes an escape from execution, drowning and plunder; several named opponents remain uncertain.',
          quote="Les affaires sont en tel termes qu'infalliblement la Ruyne de Espernon s'en ensuivra, ou d",
          author='George Lasry'),
-    dict(slug='fr3575f56', label='Unidentified to Unidentified, Undated', year='undated', y=1600.0, place='BnF Français 3575', st='solved', stt='key from the ciphertext',
-         title='Unidentified to Unidentified, Undated',
+    dict(slug='fr3575f56', label='Ventadour to Montmorency, December 1593 or later', year='1593 or later', y=1600.0, place='BnF Français 3575', st='solved', stt='key from the ciphertext',
+         title='Ventadour to Montmorency, December 1593 or later',
          blurb='The proposed surrender of the château of Clermont to the comte de Montgomery, the danger of alienating the religious party, and a recommendation for a judicial appointment.',
          quote='…pas dans sa lettre et pretend ne povvoir obeir. Vovs scaves de qvelle importance est Cler',
          author='George Lasry'),
@@ -4926,6 +4951,7 @@ IMAGES['piccolomini1646'] = None
 IMAGES['claudiamedici1646'] = None
 IMAGES['mazzinghi1478'] = None
 IMAGES['sarzana1477'] = None
+IMAGES['alessandrosforza1452'] = None
 IMAGES['brandolini1453'] = None
 IMAGES['majesty1624'] = None
 IMAGES['deboli1787'] = None
@@ -5028,6 +5054,9 @@ IMAGES['fiedmond1779'] = ('fiedmond1779_lead.jpg', 'The letter of 19 July 1779 o
 IMAGES['peking1912'] = None
 IMAGES['nanking1930'] = None
 IMAGES['obregon1923'] = None
+IMAGES['gutierrez1923'] = None
+IMAGES['atoyac1918'] = None
+IMAGES['aerial1921'] = None
 IMAGES['vanhalen1840'] = None
 IMAGES['mauborgne1915'] = None
 IMAGES['hofkriegsrat1629'] = ('hofkriegsrat1629_lead.jpg', 'The clear heading and the first cipher lines of p. 1461, from the 1964 halftone plate', 'Donath Regina, Magyar K&ouml;nyvszemle 80 (1964) no. 1, p. 57, plate of ELTE G. 4 Fol. Tom. V p. 1461, via EPA (epa.oszk.hu)')
@@ -5252,6 +5281,7 @@ IMAGES['figaro1881jeannette'] = ('figaro1881jeannette_notice.jpg', 'The Jeannett
 IMAGES['figaro1882linette'] = ('figaro1882linette_notice.jpg', 'The Linette notice as printed, Le Figaro, 10 October 1882', 'Le Figaro, 10 October 1882, Biblioth&egrave;que nationale de France, via Gallica; crop by Didier M&uuml;ller (apprendre-en-ligne.net)')
 IMAGES['lematin1895m'] = ('lematin1895m_notice.jpg', 'The M. M. and M. notices as printed, Le Matin, 13 and 19 January 1895', 'Le Matin, 13 and 19 January 1895, p. 4, Biblioth&egrave;que nationale de France, via Gallica')
 IMAGES['lematin1895l13'] = ('lematin1895l13_notice.jpg', 'The L. 13 notices as printed, Le Matin, 13 December 1895 and 13 January 1896', 'Le Matin, 13 December 1895 and 13 January 1896, p. 4, Biblioth&egrave;que nationale de France, via Gallica')
+IMAGES['lematin1897jules'] = ('lematin1897jules_notice.jpg', 'The JULES notices as printed, Le Matin, 21 and 23 May 1897', 'Le Matin, 21 and 23 May 1897, p. 4, Biblioth&egrave;que nationale de France, via Gallica')
 IMAGES['lematin1895auffay'] = ('lematin1895auffay_notice.jpg', 'The B. B. notice as printed, Le Matin, 19 August 1895', 'Le Matin, 19 August 1895, p. 4, Biblioth&egrave;que nationale de France, via Gallica')
 IMAGES['figaro1887polyphone'] = ('figaro1887polyphone_5955.jpg', 'The notice of 12 September 1887 as printed, Le Figaro', 'Le Figaro, 12 September 1887, Biblioth&egrave;que nationale de France, via Gallica; crop by Didier M&uuml;ller (apprendre-en-ligne.net)')
 IMAGES['serristori1538'] = None

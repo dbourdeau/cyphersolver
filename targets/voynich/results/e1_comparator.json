@@ -1,0 +1,70 @@
+{
+ "T1": {
+  "macer_exact": {
+   "chapters": 77,
+   "label_tokens": 79,
+   "S": 49,
+   "share_in_own_text": 0.62,
+   "null_mean": 0.87,
+   "share_in_other_text": 0.011,
+   "R": 56.16,
+   "p": 0.0004997501249375312
+  },
+  "macer_ld1": {
+   "chapters": 77,
+   "label_tokens": 79,
+   "S": 68,
+   "share_in_own_text": 0.861,
+   "null_mean": 1.81,
+   "share_in_other_text": 0.023,
+   "R": 37.47,
+   "p": 0.0004997501249375312
+  },
+  "pseudo_apuleius_exact": {
+   "chapters": 131,
+   "label_tokens": 163,
+   "S": 138,
+   "share_in_own_text": 0.847,
+   "null_mean": 1.77,
+   "share_in_other_text": 0.011,
+   "R": 78.05,
+   "p": 0.0004997501249375312
+  },
+  "pseudo_apuleius_ld1": {
+   "chapters": 131,
+   "label_tokens": 163,
+   "S": 153,
+   "share_in_own_text": 0.939,
+   "null_mean": 2.82,
+   "share_in_other_text": 0.017,
+   "R": 54.19,
+   "p": 0.0004997501249375312
+  }
+ },
+ "T2": {
+  "macer_heading_in_pseudo_apuleius_exact": {
+   "pairs": 24,
+   "observed": 18,
+   "null_mean": 0.09,
+   "p": 0.0004997501249375312
+  },
+  "macer_heading_in_pseudo_apuleius_ld1": {
+   "pairs": 24,
+   "observed": 21,
+   "null_mean": 0.22,
+   "p": 0.0004997501249375312
+  },
+  "pseudo_apuleius_heading_in_macer_exact": {
+   "pairs": 29,
+   "observed": 18,
+   "null_mean": 0.22,
+   "p": 0.0004997501249375312
+  },
+  "pseudo_apuleius_heading_in_macer_ld1": {
+   "pairs": 29,
+   "observed": 22,
+   "null_mean": 0.47,
+   "p": 0.0004997501249375312
+  }
+ }
+}
