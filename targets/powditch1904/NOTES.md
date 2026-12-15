@@ -10,7 +10,7 @@ Sid thanks Hilda for a postcard and asks her to send another. The card shows *Th
 
 Tomáš Pavuk (JOPPA5) proposed *Dear Linda* and *Sid?* on 30 October 2026. His five values + d, x e, dash a, 2 r and ÷ i stand. The footed peak A occurs in *thanks* and *here*, so it reads h. The three-stroke zigzag W begins *like* and occurs in *would*, so it reads l. The second word A ÷ W + - then reads *Hilda*. The two-stroke V, labelled v, gives n in *thanks*, *send* and *soon*.
 
-A later check of Suzie Morley’s [1901 census transcription for Southwold](https://debenham-ops.org.uk/g0/p210.htm#i6285) places siblings [Hilda Sophia Powditch](https://debenham-ops.org.uk/g0/p210.htm#i6288) and [Sidney Bardwell Powditch](https://debenham-ops.org.uk/g0/p210.htm#i6287) in William Powditch’s household at 50 Stradbroke Road. The names and town support this identification. The handwriting and the identity of the villa remain unverified.
+A later check of Suzie Morley’s [1901 census transcription for Southwold](https://debenham-ops.org.uk/g0/p210.htm#i6285) places siblings [Hilda Sophia Powditch](https://debenham-ops.org.uk/g0/p210.htm#i6288) and [Sidney Bardwell Powditch](https://debenham-ops.org.uk/g0/p210.htm#i6287) in William Powditch’s household at 50 Stradbroke Road. These census names are the main outside support for identifying Hilda and Sid as the correspondents. The handwriting and the identity of the villa remain unverified.
 
 ## Recovering the key
 
@@ -20,7 +20,7 @@ The first four rows supplied the [table](key.json). Keeping one value for Z gave
 
 The initial transfer to rows 5–7 gave *place*, *send* and *Sid*, with an extra dash and several uncertain signs in between. This was a local comparison without a public freeze. A separate reader copied all seven rows without seeing the proposed text. Comparison on the larger scan resolves the dash and gives *soon* using the earlier values.
 
-The [collated transcription](transcription.txt) and [literal decryption](decryption.txt) match by row. P.C. counts as one word each time, including across rows 5 and 6. The strict count is 21 of 24 words. All 80 signs enter the validation file. The unvalued peak leaves 79 letters, below the statistical test’s minimum of 80. Its verdict is “too short”.
+The [collated transcription](transcription.txt) and [literal decryption](decryption.txt) match by row. P.C. counts as one word each time, including across rows 5 and 6. The strict count is 21 of 24 words. All 80 signs enter the validation file. The message is **too short** for statistical validation. The unvalued peak leaves 79 letters split into two runs. The validator scores 73 four-letter sequences and requires 80. The test neither supports nor rejects the reading.
 
 ## Transcription doubts
 

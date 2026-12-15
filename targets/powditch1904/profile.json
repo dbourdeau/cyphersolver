@@ -66,7 +66,7 @@
       "images",
       "crib"
     ],
-    "attack": "ciphertext-only",
+    "attack": "crib",
     "human_role": "OpenAI GPT-6.3 Astra transcribed the card and reconstructed the key. Anthropic Claude Opus 5.5 checked the signs and challenged the reading. OpenAI Codex prepared and tested this submission. No human sign check is claimed.",
     "models": [
       "OpenAI GPT-6.3 Astra",
@@ -125,7 +125,7 @@
     },
     "class": "read in part",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "The likely greeting, repeated signs and English word patterns in rows 1–4 supplied the table. JOPPA5’s Dear Linda and Sid? guesses were seen after copying and before fitting. No key table or clear copy was available.",
+    "method_basis": "We saw Tomáš Pavuk’s guesses Dear Linda and Sid? after copying the card and before fitting the key. We kept his five values + = d, x = e, - = a, 2 = r and ÷ = i. Sid? also suggested r = s, which fits thanks and is. From repetitions and English word patterns we found A = h, W = l, v = n, 7 and N = t, 1 = s, % = f, ∞ = p, o = c, T = y, B = u, Bj = w, | = b, Zf = k and Zr = o. The bare peak remains open. The cribs were guesses from this card. No clear copy or known key was available.",
     "key": "partial",
     "verification": [
       "historical consistency"
@@ -139,7 +139,7 @@
       },
       {
         "who": "pavuk",
-        "role": "transcription",
+        "role": "pointer",
         "note": "30 October 2026. Proposed Dear Linda and Sid? and correctly identified d, e, a, r and i. These guesses were seen before fitting the table.",
         "source": "https://github.com/JOPPA5/hcsolve/blob/48e850e25723f701fed87fd7fec1f8c95861aee6/ciphers/hcp-1482/NOTES.md"
       }
