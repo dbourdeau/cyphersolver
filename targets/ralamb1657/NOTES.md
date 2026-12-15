@@ -158,7 +158,7 @@ verbatim for 114, 4 of 4 for 104.
 - Open codes remaining: 97 (114 L04), 108 (22 L02), 2 (114 L02 gutter), and 28 (63 L11, `owänska[28]`, either an unattested `p` homophone or a scribal slip for `18`) - blocker: open-codes; codes `93` (`p`) and `15` (`x`) are now witnessed in images 63–64 (`wänskap`, `exaggerade`)
 - Scribal slip or re-inking on image 64 L15 (`86` in `{s/d}lätte`, where image 75 glosses `86 = d`) - blocker: needs-physical-access; high-res 4× crop shows a dark re-inked `6` over a lighter loop (likely intended as `80 = s`)
 - Context values `67 p`, `7 z`, `106 a`, and `15 x` - blocker: too-short; each rests on one bare-run word (`passa silistrie`, `uiziren`, `wara`, `exaggerade`; cf. `114 L10 inwexla`)
-- The rest of the volume's bare runs (images 49–62, 65–72, 85–103, 121–132 and image 115) - blocker: not-attempted; images 63–64 are now read
+- The rest of the volume's bare runs (images 49–62, 65–72, 85–103, 121–132 and image 115) - blocker: not-attempted; images 63–64 are now read in part (31 of 33 cipher words, 93.9%)
 - Comparison with DECODE R4201 (Chifferklaver låda II 82, 1657), the Rákóczi cipher of 2119.5/4 (lead 2243) and Cantersten 1648 - blocker: not-attempted; R4201 may be this key
 - Prior art in print - blocker: not-attempted; Callmer's edition of Rålamb's diary (1963) not opened; an appendix of despatches is not ruled out
 - Sign check - blocker: not-attempted; images 104, 114 and 63–64 were checked by independent blind AI readers (no human palaeographer has checked the signs)

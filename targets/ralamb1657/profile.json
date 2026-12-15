@@ -296,14 +296,19 @@
         "reading": "reading_063.md",
         "translation": "translation_063.md",
         "language": "sv",
-        "state": "read",
+        "state": "read in part",
+        "read_share": 0.939,
+        "cipher_words": 33,
+        "holes": 2,
         "summary": "Rålamb's audience with Melek Ahmed Pasha in Silistria (the same letter that describes drinking coffee and sherbet): the Pasha was at first haughty, so Rålamb stood firm on Charles X Gustav's honour, spoke sharply about Swedish friendship or enmity, moved him most by exaggerating Muscovite strength and the Tsar's envoys in Venice, and reports that affairs at the Porte are in poor condition.",
         "note": "31 of 33 cipher words (93.9%) verbatim from the signs via scripts/decrypt.py with key_063.tsv; 1 open/scribal code (28 in owänska[28]) and 1 re-inked scribal slip (86 for 80 in {s/d}lätte). Pre-registered out-of-sample holdout of the pre-existing 6 Nov 2026 key (verification_063/RESULT_v1.json) gave lex = 0.3476, z = +7.18, 0/200 controls (NOT VALIDATED vs 0.45 bar due to newly attested 107 = e and 77 = ö).",
         "reading_review": {
-          "grade": "A",
-          "by": "Viktor Kvant (AI-assisted reading check)",
+          "grade": "B",
+          "by": "PR review of #2332 (AI agent, for the maintainers); not a person",
           "date": "2026-12-15",
-          "note": "Coherent Swedish diplomatic dispatch from Silistria (1/11 May 1657; 31 of 33 cipher words decoded verbatim), normalized in reading_063.md and translated in translation_063.md."
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Read reading_063.md and translation_063.md as sentences against the clear text around the runs; the Swedish builds coherent sentences with two holes (28, 86) in 33 cipher words; the lines break mid-word and the translation normalises them. New key values are learned from the same letter. Replaces the contributor's own self-graded review, which does not count."
         }
       },
       {
