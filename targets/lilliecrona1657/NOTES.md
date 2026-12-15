@@ -1,7 +1,8 @@
 # Gustaf Lilliecrona at Czehryn (Chyhyryn) to Charles X Gustav, June-July 1657: a Swedish letter cipher of 1-109, key recovered blind (Riksarkivet 40006078)
 
 Status: in progress (key recovered from the ciphertext alone by the contributor, with zero glosses; replayed here; the
-decode cut into words and counted: 778 of 1,075 cipher words read, 72.4%; read in part, with workable gaps)
+decode cut into words and counted: 778 of 1,075 cipher words read, 72.4%. Round of 14 Dec 2026: image-only transcription
+fixes and a key revision (revised key, glosses in view) bring it to 858 of 1,075, 79.8%; read in part, with workable gaps)
 
 Stockholm, Riksarkivet, *Diplomatica Muscovitica, Diplomatica Cosacica*, SE/RA/2113/2113.2/1a (1654-1721), image series
 40006078 (manifest `https://lbiiif.riksarkivet.se/arkis!40006078/manifest`, which answers without a login). Twenty pages of
@@ -78,6 +79,46 @@ solver were not kept or run. The target folder was made on 11 Dec 2026 from an o
   *racoci*. About a dozen holes would read; 87 = k also turns one *emot* into *emok*, and 30 = u, 2 = e and 22 = d make
   read words worse. Not adopted: the count above is the blind key unchanged.
 
+## Image-only fixes and key revision (14 Dec 2026)
+
+Contributed by William L. L. Williams V (GitHub willwilliams111), with Google Gemini; checked with Claude.
+
+- **Transcription.** `replay/transcription_fixes_A_image_only.tsv`: 57 changes applied to `transcription.txt`, each with the
+  IIIF region (x,y,w,h on image 40006078_00NNN) and a letter-form reason that cites no gloss and no expected word. The
+  four `??` groups are among them. `replay/transcription_fixes_B_gloss_or_unclear.tsv`: 121 candidates NOT applied
+  (gloss-motivated, low contrast, or look-alike figures such as this hand's 2 and 7, and 109/100).
+- **Key** (`key.tsv`; Kvant's blind key kept unchanged as `replay/baseline_key.tsv`): nulls 1-3, 21-23, 25, 27-30, 51,
+  53, 57, 109, 500, 508, 600, 700; 1000 = *tusend* (the duplicate 075 writes 60000 in clear at the same place); nine
+  letter values changed: 7 z, 14 q, 26 c, 63 c, 64 i, 65 p, 81 z, 85 y, 87 k (most among the candidates listed under
+  Own replay). **These changes were chosen with all pages in view, glosses included**, so the key is no longer blind;
+  the blind key stays the baseline.
+- **Count** (`python3 replay/decode_v3.py --write`, then `python3 replay/count_reading.py`; 227 runs, 0 mismatches) and
+  on the original denominator (`python3 replay/score_on_1075.py`):
+
+| configuration | read of the original 1,075 words | holes |
+|---|---|---|
+| baseline (blind key, his transcription) | 778 (72.4%) | 297 |
+| image-only fixes, blind key | 811 (75.4%) | 263 |
+| image-only fixes, revised key (glosses in view) | **858 (79.8%)** | 145 on 1,003 words (217 on 1,075) |
+
+  67 words of the baseline cut are null clusters under the revised key and are not counted as words any more
+  (`replay/dropped_null_words.tsv`); on the 1,003 words left, 858 read (85.5%).
+- **The two denominators** (`python3 replay/score_on_1075.py`, case b). The share of record stays on the original
+  1,075 words: 858 read, so 217 counted as holes in `profile.json`. Under the revised key the text has 1,003 words:
+  1,075 - 67 pure null clusters - 1 phantom group (#99?) - 4 net word merges and splits = 1,003, with 145 holes. The
+  same 72 words account for the difference in holes: 217 = 145 + 67 + 1 + 4.
+- **Which figure is which.** Ciphertext-only (Kvant's blind key): 72.4%, and 75.4% with the image-only fixes. The
+  79.8% is with the revised key, glosses in view.
+- **Duplicates check** (`python3 replay/score_key_on_duplicates.py`, no gloss used): the 12 aligned passages of
+  069-075 and 087-092 decoded with each key; each key change is enabled only if its code occurs outside the pages held
+  out. Holding out both copies, the two decodes agree more closely in 11 of 12 passages, 1 unchanged, 0 worse. This is a
+  consistency check, not a held-out test: the values were chosen with these pages in view.
+- **Checked on the images here** (14 Dec 2026): six File A rows drawn at random. 500 (087 r10), 103 (102 r20), 12 (105
+  r10), the struck 37 (101 r22) and 33 (091 H22) agree with the image. Two rows where a gloss stroke crosses the figure
+  were taken out of File A and reverted: 069 r11 tok 0 (28, proposed 20; see Transcription doubts) and 098 r1 tok 26
+  (97, proposed 17). Both words are holes again. The other 51 File A rows were not re-checked here.
+- `replay/decode.py` (the blind replay) and `replay/decode.out` are unchanged.
+
 ## Prior art
 
 The repository: no catalogue entry, lead, target or sweep note for 40006078 or Lilliecrona before the deposit (grep, 11
@@ -88,10 +129,10 @@ interpretation of 217 runs, partial and often wrong; the solver did not use it.
 
 ## Remaining gaps
 
-- 297 holes in the blind decode: words with one wrong letter from key values that absorbed a neighbour's letter (28 c for b, 7 t for z, 87 t for k, others), stray letters, fragments - blocker: workable; a key revision tested on the glossed runs or a held-out page, with the 1648 Cantersten table as a check
-- three groups above 120 (500, 508, 1000), probably code words - blocker: workable; few occurrences, the 1648 table and other Lilliecrona letters may give them
+- 145 holes after the revision of 14 Dec 2026 (297 in the blind decode) - blocker: workable; the 121 File B candidates need a stroke-level check on the images, and the key revision a test on a page not used to make it
+- the groups above 120: 500, 508, 600, 700 taken as nulls and 1000 as *tusend* (14 Dec 2026), from position and the clear 60000 of 075 - blocker: workable; other Lilliecrona letters would test it
 - the duplicate pages (069/087, 071/089, 074/091, 075/092): which is draft and which is fair copy, and whether the cipher differs - blocker: workable
-- his transcription checked on two lines only; four `??` groups and 47 unsure digits not re-read - blocker: workable; images are open
+- his transcription: 57 image-only fixes (14 Dec 2026), the four `??` groups among them; six of them and two lines re-checked by the reviewer; 121 candidates in File B not settled - blocker: workable; images are open
 - prior art: DECODE (login), Tomokiyo, Lasry, editions of the 1657 embassy - blocker: not-attempted
 
 ## Escalation
@@ -100,19 +141,24 @@ interpretation of 217 runs, partial and often wrong; the solver did not use it.
 - [x] clear-pages: the chancery glosses of 217 runs compared (gate B, 0.6622, reproduced).
 - [x] known-keys: the 1648 Cantersten table compared word by word (`replay/known_key_1648.py`); not adopted.
 - [ ] print: not searched.
-- [ ] key-rebuild: not done; candidate corrections listed under Own replay.
+- [x] key-rebuild: revision of 14 Dec 2026 (nulls, 1000, nine letter values); chosen with all pages in view, so not blind.
 - [ ] retry: after a key revision.
 
 ## Transcription doubts
 
-- `28` (069 line 11, first group) - read: 28 (decodes c; the word is *begärte*); checked: image (opened here, 11 Dec
-  2026), decode; a clear 28: writer's slip or a b-homophone; stays a hole
+- `28` (069 line 11, first group) - read: 28 (decodes c in the blind key, a null in the revision; the word is *begärte*);
+  checked: image (11 Dec 2026, and again 14 Dec 2026); a contributor reads 20: the second figure is a single oval
+  crossed by a gloss stroke, so 28 or 20 is not settled; kept as 28, a hole
+- `97` (098 line 1, token 26) - read: 97 (o; the word would be *swerige* with 17 = i); checked: image (14 Dec 2026); a
+  gloss stroke crosses the first figure; kept as 97, a hole
 - `#41` (069 line 12) - read: 41 struck through by the writer, decoded f (*conference* needs it); checked: image, decode;
   kept as in D
-- the four `??` groups and 47 groups marked unsure (`37?`, `36?` ...) - none checked here; taken as transcribed
+- the four `??` groups and the groups marked unsure: settled in `replay/transcription_fixes_A_image_only.tsv` (14 Dec
+  2026) where the image is clear; the rest listed in File B
 
 ## Credits
 
 Viktor Kvant (Precatio), with AI agents: transcription (two readers and adjudication), the blind key, the null tests and
 the gloss check. The replay, the word division and count, the statistics and the comparison with the 1648 table were made
-here (Claude, AI agent, for the maintainer, 11 Dec 2026).
+here (Claude, AI agent, for the maintainer, 11 Dec 2026). William L. L. Williams V (willwilliams111), with Google Gemini and
+Claude: the image-only transcription fixes, the key revision and the duplicates check (14 Dec 2026).

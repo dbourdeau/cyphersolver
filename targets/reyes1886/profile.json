@@ -213,6 +213,15 @@
    ],
    "what": "Issue #608 (Brice Dudout): the pair DLI.4.631.1 attests 23 = n and 65 = ñ. Read again on the public CEHM image: the last 25 groups align letter for letter with 'á colocacion del Sr. Lozano' (Sr. spelled out as señor in the cipher). The integration check had recorded both values; the strict count now follows: pendiente and señor count as read, 7 of 12 words (0.583). Groups 12, 20, 40, 53, 82 stay on context alone.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Ten runs R1-R10 (68 groups) compared with transcription_634.txt: all agree; key_frozen.tsv reproduces decryption_634.txt; R8's 13 is group 57 (R8.6), so the comment that said group 52 was corrected; no change to key or reading (issue #2238, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -291,6 +300,13 @@
     "note": "pointed out that the contemporary pair DLI.4.631.1 attests 23 = n and 65 = ñ, so pendiente and señor count as read (7 of 12 words)",
     "date": "2026-11-14",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/608"
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: 68 groups compared with the transcription, group number of the R8 doubt corrected, no change to key or reading",
+    "date": "2026-12-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2238"
    }
   ],
   "texts": [
