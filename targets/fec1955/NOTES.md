@@ -68,23 +68,22 @@ MILLS, YARON, WEBB) still rest on that arithmetic, but every term of it is now c
 
 ## Count
 
-87 cipher words (code words, PEREZ included), 0 holes by the contributor's files; to be confirmed on the image.
+87 cipher words (code words, PEREZ included), 0 holes by the contributor's files; confirmed against the scans on 15 Dec 2026 (section above).
 
 ## Transcription doubts
 
-- none listed by the contributor (two blind readers agree on every word); not checked on the image here (host refused).
+- none listed by the contributor (two blind readers agree on every word); checked on the image on 15 Dec 2026: the telex matches `transcription.txt` word for word (section above).
 
 ## Remaining gaps
 
-- Telex NYC-128 against the scan - blocker: workable; iiif.archivum.org refused by this session's network proxy
-- Sibling witnesses (pen decodings, MUN-196 clear amounts, MUN-146) - blocker: workable; fec.osaarchivum.org refused here
-- Cipher snip for the page - blocker: workable; same hosts
+- Telex NYC-128 against the scan and the sibling witnesses (MUN-196, MUN-9, MUN-146, MUN-153): done on 15 Dec 2026, closed (section above); the Blinken OSA hosts answered
+- Cipher snip for the page - blocker: workable; the scan `fec/92/92_0456_01` is reachable, the crop for the page is not made yet
 
 ## Escalation
 
 - [x] siblings: the contributor used nine pen-decoded telexes and two replies of the same series
 - [x] clear-pages: MUN-196 gives two of the amounts in clear (contributor's transcription)
-- [ ] known-keys: not applicable beyond the series; no printed FEC code known
-- [ ] print: not searched
+- [n/a] known-keys: not applicable beyond the series; no printed FEC code known
+- [ ] print: not searched (a FEC code from print is still unchecked)
 - [x] key-rebuild: every code word of NYC-128 has a value
-- [ ] retry: after the image check
+- [x] retry: the image check of 15 Dec 2026 closed the three listed items; no hole remains

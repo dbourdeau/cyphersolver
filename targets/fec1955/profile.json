@@ -145,9 +145,9 @@
   ],
   "gaps": [
    {
-    "item": "NYC-128 and its witnesses against the scans",
+    "item": "NYC-128 and its witnesses against the scans: done 15 Dec 2026, closed; print not searched (no FEC code known from print)",
     "blocker": "workable",
-    "detail": "Blinken OSA hosts refused by this session's network proxy"
+    "detail": "the cipher snip for the page is not made yet"
    }
   ],
   "fraction_read": 1.0,
@@ -157,6 +157,14 @@
   "texts": [
    {
     "doc": "nyc128",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2463 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-15",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "NYC-128 (27 July 1955, New York to Munich) reads as coherent English sentences with the eleven coded amounts written out and no holes; the telex transcription was compared with the Blinken OSA scan (fec/92/92_0456_01) line by line; the amounts add to the cent and DIFF 170.22 and B 145.83 agree with the clear reply MUN-196; the lexicon-based clean share (0.42) is low only because of figures and telex names."
+    },
     "label": "NYC-128, New York to Munich, 27 July 1955",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
