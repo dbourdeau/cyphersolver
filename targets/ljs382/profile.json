@@ -1,0 +1,299 @@
+{
+  "schema_version": 1,
+  "target": "ljs382",
+  "title": "Graphic cipher in Penn LJS 382",
+  "documents": [
+    {
+      "id": "57r",
+      "read": "not read",
+      "shelfmark": "University of Pennsylvania Libraries, LJS 382, f. 57r, sampled cipher strips",
+      "date": "1460s (internal date 1467 in Cermann); circa 1476 (Penn)",
+      "year": 1467,
+      "country": "Bohemia or Austria",
+      "language": "Latin",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 118,
+        "unit": "symbols",
+        "file": "evidence/previous/solve_latin_colophons_2026-12-12/PENN57R_GLYPHS.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://openn.library.upenn.edu/Data/0001/ljs382/data/web/0264_0118_web.jpg",
+        "notes": "Body calls in seven sampled strips. Coverage is limited to those strips."
+      }
+    },
+    {
+      "id": "57v-58r",
+      "read": "not read",
+      "shelfmark": "University of Pennsylvania Libraries, LJS 382, ff. 57v–58r, sampled cipher runs",
+      "date": "1460s (internal date 1467 in Cermann); circa 1476 (Penn)",
+      "year": 1467,
+      "country": "Bohemia or Austria",
+      "language": "Latin",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 65,
+        "unit": "symbols",
+        "file": "evidence/previous/solve_penn_transfer_2026-12-12/LITERAL.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://bibliophilly.library.upenn.edu/viewer.php?id=LJS+382#page/121/mode/2up",
+        "notes": "Base bodies in 11 independently transcribed groups, excluding separate points."
+      }
+    },
+    {
+      "id": "58v-60r",
+      "read": "not read",
+      "shelfmark": "University of Pennsylvania Libraries, LJS 382, ff. 58v–60r, sampled cipher runs",
+      "date": "1460s (internal date 1467 in Cermann); circa 1476 (Penn)",
+      "year": 1467,
+      "country": "Bohemia or Austria",
+      "language": "Latin",
+      "pages": 4,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 97,
+        "unit": "symbols",
+        "file": "evidence/new/NEW_LITERAL.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://openn.library.upenn.edu/Data/0001/ljs382/data/ljs382_TEI.xml",
+        "notes": "Base bodies from 18 selected groups across four page sides."
+      }
+    },
+    {
+      "id": "60v",
+      "read": "not read",
+      "shelfmark": "University of Pennsylvania Libraries, LJS 382, f. 60v, sampled cipher terms",
+      "date": "1460s (internal date 1467 in Cermann); circa 1476 (Penn)",
+      "year": 1467,
+      "country": "Bohemia or Austria",
+      "language": "Latin",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "The original scribe supplies an adjacent gloss for the dawn word."
+      },
+      "length": {
+        "tokens": 23,
+        "unit": "symbols",
+        "file": "evidence/previous/solve_penn_prior_2026-12-12/F60V_GLYPHS.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://openn.library.upenn.edu/Data/0001/ljs382/data/web/0264_0125_web.jpg",
+        "notes": "Three sampled groups, including the word with the adjacent gloss."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "undetermined"
+    ],
+    "summary": "The same graphic bodies recur in separate Latin words. Part of the cipher behaves as a left-to-right substitution. Several forms and joins remain ambiguous.",
+    "symbol_kind": "symbols",
+    "distinct_symbols": 19,
+    "diacritics": {
+      "used": true,
+      "note": "Dots recur in and beside some bodies. The transcription preserves their vertical levels. Their full function remains open."
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "not applicable",
+    "word_division": "partial",
+    "notes": "The distinct total counts named categories in the f. 57r working lookup. The other fields describe the verified portions of that lookup. Similar B/D and O/N forms and the extent of optional strokes remain open."
+  },
+  "conditions": {
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12",
+    "models": [
+      "Sol high"
+    ],
+    "human_role": "Andrew Beling directed the image collation, transfer testing and evidence review.",
+    "prior_solution": {
+      "exists": "partial",
+      "where": "The f. 60v scribe supplies a lexical gloss. The early Kremsmünster catalogue and Cermann 2022 identify the secret writing. Earlier project notes record the f. 57r lookup. Black 2006 pp. 110–111 remains uninspected.",
+      "found": "during attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "crib"
+    ],
+    "attack": "crib"
+  },
+  "solution": [
+    {
+      "kind": "crib",
+      "what": "Derived a partial f. 57r graphic lookup using visible Latin context and repeated forms.",
+      "result": "partial",
+      "technique": [
+        "crib testing",
+        "repeat/pattern analysis"
+      ]
+    },
+    {
+      "kind": "transcription",
+      "what": "Independently recorded and froze glyph calls on ff. 57v–58r before checking the previous lookup.",
+      "result": "worked"
+    },
+    {
+      "kind": "control",
+      "what": "Applied the f. 57r lookup to the next four page sides and recovered 14 exact word tokens in 18 selected groups.",
+      "result": "worked"
+    },
+    {
+      "kind": "hypothesis",
+      "what": "The long-sweep loop supplies G in MAGIS and LINGVA. The four further folios supplied no secure example of that shape.",
+      "result": "partial",
+      "technique": [
+        "key-structure hypothesis",
+        "contextual inference"
+      ]
+    },
+    {
+      "kind": "control",
+      "what": "Compared three samples on f. 60v with the earlier lookup and considered the scribe's adjacent lexical gloss.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "key_file": "evidence/previous/solve_latin_colophons_2026-12-12/PENN57R_KEY.tsv",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "Visible Latin context and repeated cipher bodies guided the f. 57r lookup. The original lookup was then used on other folios. Candidate values remain in a separate overlay.",
+    "key_evidence": "The unchanged f. 57r lookup yields exact repeated words at new image locations, including AVRVM on each of four further leaves and MELLE on two. The f. 60v clear gloss anchors a separate comparison.",
+    "contribution": [
+      "transcription",
+      "decipherment with ambiguous key"
+    ],
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-12",
+        "note": "Directed the local image checks and reproducible transfer with AI agents.",
+        "source": "https://bibliophilly.library.upenn.edu/viewer.php?id=LJS+382"
+      },
+      {
+        "who": "ajbeling",
+        "role": "new cipher",
+        "date": "2026-12-12",
+        "note": "With AI agents. Brought this previously catalogued manuscript cipher to the repository and tested the partial lookup across the selected passages.",
+        "source": "https://bibliophilly.library.upenn.edu/viewer.php?id=LJS+382"
+      },
+      {
+        "who": "kremsmuenster-catalogue",
+        "role": "prior solution",
+        "note": "Bibliotheca Cremifanensis catalogue (CCn 1824, leaf 101c, item 28): gives the clear title of ff. 57r-60r and identifies the writing after its first line as a cipher; no reading",
+        "date": "c. 1903-1913",
+        "source": "https://manuscripta.at/_scripts/php/cat2pdf.php?cat=CCn1824&ms_code=AT5100-381#page=4"
+      },
+      {
+        "who": "cermann",
+        "role": "prior solution",
+        "note": "manuscripta.at description of Kremsmünster Codex 381: traces the codex to Penn LJS 382 and identifies ff. 57r-60v as secret writing; no reading",
+        "date": "2022",
+        "source": "https://manuscripta.at/?ID=39294"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Full cipher inventory and word divisions on ff. 57r–60v",
+        "blocker": "workable"
+      },
+      {
+        "item": "Stable B/D and O/N distinctions and several glyph joins",
+        "blocker": "workable"
+      },
+      {
+        "item": "Black 2006 catalogue no. 3, pp. 110–111",
+        "blocker": "needs-physical-access"
+      },
+      {
+        "item": "Secure extra instance for the G proposal",
+        "blocker": "workable"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "57r",
+        "label": "Folio 57r · cipher strips",
+        "state": "decoded, not read",
+        "language": "la",
+        "transcription": "evidence/previous/solve_latin_colophons_2026-12-12/PENN57R_GLYPHS.tsv",
+        "decryption": "evidence/previous/solve_latin_colophons_2026-12-12/PENN_RESULTS.txt",
+        "summary": "The graphic alphabet recovers individual words and clauses within the opening Latin section."
+      },
+      {
+        "doc": "57v-58r",
+        "label": "Folios 57v–58r · facing cipher lines",
+        "state": "decoded, not read",
+        "language": "la",
+        "transcription": "evidence/previous/solve_penn_transfer_2026-12-12/LITERAL.tsv",
+        "decryption": "evidence/previous/solve_penn_transfer_2026-12-12/FROZEN_KEY_RESULTS.tsv",
+        "reading": "evidence/previous/solve_penn_transfer_2026-12-12/CANDIDATE_RESULTS.tsv",
+        "summary": "A long-sweep loop supplies the same candidate letter in Latin words on facing pages."
+      },
+      {
+        "doc": "58v-60r",
+        "label": "Folios 58v–60r · 18 sampled groups",
+        "state": "decoded, not read",
+        "language": "la",
+        "transcription": "evidence/new/NEW_LITERAL.tsv",
+        "decryption": "evidence/new/RESULTS.tsv",
+        "summary": "Repeated Latin words extend the f. 57r lookup across four intervening page sides.",
+        "note": "Fourteen complete sampled word tokens count exact. AVRVM is 7 of the 14 and AVRI an eighth form of the same word, so the 14 tokens hold 7 distinct spellings (6 distinct words). The 18 groups do not measure whole-folio coverage."
+      },
+      {
+        "doc": "60v",
+        "label": "Folio 60v · heading and gloss",
+        "state": "decoded, not read",
+        "language": "la",
+        "transcription": "evidence/previous/solve_penn_prior_2026-12-12/F60V_GLYPHS.tsv",
+        "decryption": "evidence/previous/solve_penn_prior_2026-12-12/F60V_RESULTS.txt",
+        "summary": "A clear gloss supports the proposed interpretation of the cipher word for dawn."
+      }
+    ],
+    "notes": "A partial graphic lookup reads isolated words. Repo status records the incomplete continuous text. The 14/18 count applies only to the selected new groups."
+  }
+}
