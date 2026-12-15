@@ -139,6 +139,15 @@
       "kind": "verification",
       "what": "Read share recounted over cipher words only (README Conventions, 16 Nov 2026), holes by words, sure words only, a letter corrected in a rebuilt key a hole. The telegram is wholly cipher. Of the 21 words of reading.txt (the three supplied prepositions included) 9 read as decryption.txt gives them; 9 words carry letters that differ from the decryption (n for s in Fedorovskii, m for s in rasporiazhenie, b for l in uplatu, e for a in otdela, and others) and are holes with the 3 supplied words: 9 of 21 (42.9%), under the 95% bar, so read in part. v10_relabel.py gives 0.864 because it marks only the three supplied words; the slipped words are unmarked in the reading.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "verification",
+      "technique": [
+        "manual reconstruction"
+      ],
+      "what": "167 letters of the lower telegram compared with the typed copy on NARA M316 frame 0787: two E readings (UCEIS 3rd, ANSKE 5th) confirmed, the 11-column order reproduces decryption.txt, ten cells under the slipped words agree; no change to key or reading (issue #2220, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -162,6 +171,15 @@
       "historical consistency"
     ],
     "notes": "Fedorovskii and Litvinov are identified from context, not confirmed.",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "verification",
+        "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: transcription of 167 letters compared with frame 0787, no change to key or reading",
+        "date": "2026-12-14",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2220"
+      }
+    ],
     "texts": [
       {
         "doc": "nr1196",

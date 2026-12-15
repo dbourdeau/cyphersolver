@@ -1,0 +1,24 @@
+O1 K1 -7.417 OXFORD | PGITSAKMFLYFQBNKNDQSSNOWPGWOQNPGNXEFEALIVEDAIUVEKSSUMKHAPGEX
+O1 K2 -5.188 halcyon | REFTODAYSIRISHPAPERSSTOPREPORTREFHLSINKILENFAULEAREAYAOARELI
+O2last K1 -7.391 THURLES | SMTSWIQVPROSNQIRDSYEERRMSDOFMNZVREOHERFIRPGZ
+O2last K2 -5.296 halcyon | DOYOHMETLEAVEFROMOWNERSTOMANOEUVREOVERFIELDS
+O2first K1 -7.056 RATHDOWNEY | ETNENFQDFORWLMICNXIIAAGHNTFENSNAFOSCHFBOOQVX
+O2first K2 -6.033 unadmittably | MEHTHARMTANPARABTOTTIIOFEAEDEOVBTAAILEPIIRWX
+O1+O2last K1 -7.570 OXFORD | PGITSAKMFLYFQBNKNDQSSNOWPGWOQNPGNXEFEALIVEDAIUVEKSSUMKHAPGEX
+O1+O2last K2 -5.226 halcyon | REFTODAYSIRISHPAPERSSTOPREPORTREFHLSINKILENFAULEAREAYAOARELI
+O1+O2first K1 -7.563 OXFORD | PGITSAKMFLYFQBNKNDQSSNOWPGWOQNPGNXEFEALIVEDAIUVEKSSUMKHAPGEX
+O1+O2first K2 -5.982 halcyon | REFTODAYSIRISHPAPERSSTOPREPORTREFHLSINKILENFAULEAREAYAOARELI
+Traceback (most recent call last):
+  File "/Users/sharedprojects/Documents/Shared Projects/Historical Ciphers/output/irish_ciphers_2026-12-14/military1921/run_pf.py", line 35, in <module>
+    (s1, w1), (s2, w2) = kw_test(cts)
+  File "/Users/sharedprojects/Documents/Shared Projects/Historical Ciphers/output/irish_ciphers_2026-12-14/military1921/run_pf.py", line 24, in kw_test
+    k1 = max((pf.multi_score(pf.square(w), cts)[0], w) for w in KW + CTX)
+  File "/Users/sharedprojects/Documents/Shared Projects/Historical Ciphers/output/irish_ciphers_2026-12-14/military1921/run_pf.py", line 24, in <genexpr>
+    k1 = max((pf.multi_score(pf.square(w), cts)[0], w) for w in KW + CTX)
+  File "/Users/sharedprojects/Documents/Shared Projects/Historical Ciphers/output/irish_ciphers_2026-12-14/military1921/pf.py", line 41, in multi_score
+    ds = [decrypt(sq, c) for c in cts]
+  File "/Users/sharedprojects/Documents/Shared Projects/Historical Ciphers/output/irish_ciphers_2026-12-14/military1921/pf.py", line 41, in <listcomp>
+    ds = [decrypt(sq, c) for c in cts]
+  File "/Users/sharedprojects/Documents/Shared Projects/Historical Ciphers/output/irish_ciphers_2026-12-14/military1921/pf.py", line 20, in decrypt
+    (ra, ca), (rb, cb) = pos[a], pos[b]
+KeyError: 'J'

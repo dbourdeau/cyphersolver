@@ -357,7 +357,8 @@
    "result": "worked"
   },
   {"date": "2026-11-18", "kind": "verification", "what": "Read share recounted with sure codes only (README rule of PR #728) from the status column of decryption.txt: 233 of 266 codes (0.876); 7 of 9 telegrams under 95%; class read -> read in part.", "result": "partial"},
-  {"date": "2026-11-19", "kind": "verification", "what": "Floor for short texts (README, 19 Nov 2026: under 40 codes, at most 2 holes) applied to the 18 Nov counts: 0091a (18/20), 0095a (18/20), 0152b (23/25) read; class stays read in part.", "result": "partial"}
+  {"date": "2026-11-19", "kind": "verification", "what": "Floor for short texts (README, 19 Nov 2026: under 40 codes, at most 2 holes) applied to the 18 Nov counts: 0091a (18/20), 0095a (18/20), 0152b (23/25) read; class stays read in part.", "result": "partial"},
+  {"date": "2026-12-14", "kind": "verification", "what": "Issue #2185 (Jason Yao, 14 Dec 2026): 7 of his 82 proposed upgrades fall in this target (4 code changes, 3 status-only). Old values matched the files; the 4 changes are applied as douteux, the status-only rows are not changed; nothing counts as sure until a second reader has checked the scans. Count unchanged: 233 of 266.", "result": "partial"}
  ],
  "outcome": {"validation": {"date": "2026-10-27", "verdict": "not applicable", "notes": "Chinese plaintext through the telegraph code: the letter n-gram test cannot run on Chinese characters; the readings were checked by sense"}, 
   "class": "read in part",
@@ -377,14 +378,16 @@
     "role": "solution",
     "note": "Huang Xing's table: key and 9 telegram(s) read, with transcriptions, decryptions, Chinese texts and English translations",
     "date": "2026-10-28"
-   }
+   },
+   {"who": "yao", "role": "transcription", "note": "Four proposed code re-reads on the JACAR scans (0144a, 0145, 0160a; issue #2185), applied as doubtful rows until a second reader has checked them; no change to the sure count, the key or the readings", "date": "2026-12-14", "source": "https://github.com/dbourdeau/cyphersolver/issues/2185", "published": false}
   ],
   "gaps": [
    {
     "item": "doubtful or unread codes",
     "blocker": "illegible",
     "detail": "copying and transmission errors on the Japanese copies"
-   }
+   },
+   {"item": "Seven proposed upgrades (issue #2185: 4 code changes, 3 status-only) held as douteux until a second reader has checked the scans", "blocker": "workable"}
   ],
   "texts": [
    {

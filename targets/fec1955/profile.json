@@ -101,10 +101,19 @@
    "kind": "verification",
    "what": "Round-33 review: replay 87/87, identities A-B=C and CF_MU-CF_NY=DIFF true; 7 values fixed only by arithmetic on NYC-128 and MUN-146; the scans are refused by this session's network proxy, so nothing compared with the archive.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Archive check from a session that reaches the Blinken OSA hosts: NYC-128 transcription matches the scan word for word; MUN-196 gives $170.22 and $145.83 in clear; MUN-9 pencil decodes LOBO SLAVE ARZA = Dollars 100,000 and SANCHO HOWE TUAN ARZA = 1,800,000; MUN-146 operating figure and the MUN-153 five-term sum read as in KEY.md. Six items confirmed blind by William L. L. Williams V (sheet MF, answer key hashed before the answers), 6/6.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "not read",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Digit table rebuilt from the pen decodings of sibling telexes in the same series and the clear amounts of the reply MUN-196.",
@@ -114,7 +123,9 @@
    "key recovered"
   ],
   "verification": [
-   "none"
+   "contemporary decipherment",
+   "independent clear copy",
+   "independent verification"
   ],
   "provenance": "contributed",
   "credits": [
@@ -124,13 +135,44 @@
     "note": "digit table from the 1955 sibling telexes and decode of the eleven amounts of NYC-128, with a pre-registered held-out test, with AI agents",
     "date": "2026-12-10",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1703"
+   },
+   {
+    "who": "williamsv",
+    "role": "verification",
+    "note": "telex and witnesses checked on the Blinken OSA scans; 6 items confirmed blind, with Google Gemini and Claude",
+    "date": "2026-12-15"
    }
   ],
   "gaps": [
    {
-    "item": "NYC-128 and its witnesses against the scans",
+    "item": "NYC-128 and its witnesses against the scans: done 15 Dec 2026, closed; print not searched (no FEC code known from print)",
     "blocker": "workable",
-    "detail": "Blinken OSA hosts refused by this session's network proxy"
+    "detail": "the cipher snip for the page is not made yet"
+   }
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_source": "reading.md: 87 of 87 code words decoded, 0 holes (v10_relabel.measure 1.0); checked on the Blinken OSA scans 15 Dec 2026",
+  "key_file": "key.tsv",
+  "notes": "15 Dec 2026: NYC-128, MUN-196, MUN-9, MUN-146 and MUN-153 compared with the archive scans (NOTES.md); state proposed for the maintainers to confirm.",
+  "texts": [
+   {
+    "doc": "nyc128",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2463 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-15",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "NYC-128 (27 July 1955, New York to Munich) reads as coherent English sentences with the eleven coded amounts written out and no holes; the telex transcription was compared with the Blinken OSA scan (fec/92/92_0456_01) line by line; the amounts add to the cent and DIFF 170.22 and B 145.83 agree with the clear reply MUN-196; the lexicon-based clean share (0.42) is low only because of figures and telex names."
+    },
+    "label": "NYC-128, New York to Munich, 27 July 1955",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "nyc128_reading.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 1.0,
+    "note": "87/87 code words; the clear amounts in MUN-196 and the pencil decodings agree; checked on the scans 15 Dec 2026."
    }
   ]
  }
