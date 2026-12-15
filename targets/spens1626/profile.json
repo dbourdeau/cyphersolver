@@ -211,7 +211,7 @@
     }
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "not read",
     "key": "partial",
     "key_evidence": "All 20 active Latin letter classes (60 two-digit homophones across period-24 blocks 16-39, 40-63, 64-87) recovered strictly from Letters 1 & 2 and validated blindly on untouched October 1626 holdout 059R with DigiCert RFC 3161 (coverage 0.9934, lex = 0.7533 vs 200 controls mean 0.0601, z = +17.86, 0/200 -> VALIDATED); plus 2 witness-attested nomenclators (250=conditionem, 687=pecunia); ~65 three-digit nomenclator codes remain open.",
     "method": "key recovered based on adjacent plaintext",
@@ -221,9 +221,9 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.813,
+    "fraction_read": 0.42,
     "fraction_read_method": "measured",
-    "fraction_read_source": "692 of 851 total numeric tokens (81.32%) across the three dispatches mechanically decoded by scripts/decrypt.py (682/685 = 99.56% of two-digit letter tokens + 10/166 duplicate-attested three-digit nomenclator occurrences).",
+    "fraction_read_source": "Cipher words read as sense across the three dispatches: (165-91) + (31-15) + (77-52) = 115 of 273 (42.1%), from the per-text cipher_words and holes. Not the share of numeric tokens mapped (692 of 851, 81.32%, mechanically decoded by scripts/decrypt.py: 682/685 = 99.56% of two-digit letter tokens + 10/166 duplicate-attested three-digit nomenclator occurrences).",
     "verification": [
       "independent verification",
       "matched control",
@@ -247,18 +247,12 @@
         "reading": "reading.md",
         "translation": "translation_en.md",
         "language": "la",
-        "state": "read in part",
+        "state": "decoded, not read",
         "cipher_words": 165,
         "holes": 91,
         "read_share": 0.448,
         "summary": "Spens warns Gustav II Adolf that the Duke of Buckingham is emptying King Charles I's treasury, sabotaging subsidies to Denmark, provoking strife between King and Parliament, and pursuing papist intrigues while Charles I remains childless.",
-        "note": "445/447 (99.55%) two-digit letter tokens decoded; 90 unmapped 3-digit nomenclator occurrences remain open.",
-        "reading_review": {
-          "grade": "B",
-          "by": "Viktor Kvant (AI-assisted reading check)",
-          "date": "2026-12-15",
-          "note": "Coherent Latin diplomatic sentences on Baltic negotiations and troop support; unattested nomenclators clearly bracketed in reading.md and translated in translation_en.md."
-        }
+        "note": "445/447 (99.55%) two-digit letter tokens decoded; 90 unmapped 3-digit nomenclator occurrences remain open."
       },
       {
         "doc": "spens_1626_09_20",
@@ -268,18 +262,12 @@
         "reading": "reading.md",
         "translation": "translation_en.md",
         "language": "la",
-        "state": "read in part",
+        "state": "decoded, not read",
         "cipher_words": 31,
         "holes": 15,
         "read_share": 0.516,
         "summary": "Spens warns against the Scottish officer Gordon (a liar and mercenary), advises informing Hugh Mowat (Montaltium), notes money will not be raised for Denmark before month-end, and reports on Marshal Bassompierre's mission and Queen Henrietta Maria's court.",
-        "note": "87/87 (100%) two-digit letter tokens decoded; 15 unmapped 3-digit nomenclator occurrences remain open.",
-        "reading_review": {
-          "grade": "B",
-          "by": "Viktor Kvant (AI-assisted reading check)",
-          "date": "2026-12-15",
-          "note": "Coherent Latin dispatch on Sweden, Denmark, and England; normalized in reading.md and translated in translation_en.md."
-        }
+        "note": "87/87 (100%) two-digit letter tokens decoded; 15 unmapped 3-digit nomenclator occurrences remain open."
       },
       {
         "doc": "spens_1626_10_holdout",
@@ -289,18 +277,12 @@
         "reading": "reading.md",
         "translation": "translation_en.md",
         "language": "la",
-        "state": "read in part",
+        "state": "decoded, not read",
         "cipher_words": 77,
         "holes": 52,
         "read_share": 0.325,
         "summary": "Spens warns that Charles I's forced-loan scheme risks stirring up rebellion as hardened subjects refuse money without Parliament, urges Gustav II Adolf to expect no help from England, and advises striking the Poles in Prussia to force the Emperor out of Lower Saxony.",
-        "note": "150/151 (99.34%) two-digit letter tokens decoded; DigiCert RFC 3161 blind holdout VALIDATED (lex=0.7533, z=+17.86, 0/200); 51 unmapped 3-digit nomenclator occurrences remain open.",
-        "reading_review": {
-          "grade": "B",
-          "by": "Viktor Kvant (AI-assisted reading check)",
-          "date": "2026-12-15",
-          "note": "Coherent Latin holdout passage validated at z=+17.86; normalized in reading.md and translated in translation_en.md with open nomenclators bracketed."
-        }
+        "note": "150/151 (99.34%) two-digit letter tokens decoded; DigiCert RFC 3161 blind holdout VALIDATED (lex=0.7533, z=+17.86, 0/200); 51 unmapped 3-digit nomenclator occurrences remain open."
       }
     ],
     "key_file": [

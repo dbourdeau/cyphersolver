@@ -21,7 +21,7 @@
 
 ## Mechanical coverage
 - **Two-digit letter tokens:** `445/447` (`99.55%`) on `054R–055L`, `87/87` (`100.00%`) on `056R`, `150/151` (`99.34%`) on untouched holdout `059R` = **`682/685` (`99.56%`)** overall.
-- **All numeric tokens (including 3-digit nomenclators):** `692/851` (`81.32%`) mapped (`156` unmapped 3-digit nomenclator occurrences + `3` scribal/unmapped two-digit slips). Classified honestly as **`read in part`** because the ~65 three-digit nomenclator codes remain unmapped without an archival key sheet.
+- **All numeric tokens (including 3-digit nomenclators):** `692/851` (`81.32%`) mapped (`156` unmapped 3-digit nomenclator occurrences + `3` scribal/unmapped two-digit slips). Classified honestly as **`decoded, not read`** (115 of 273 cipher words read as sense, 42.1%; holes in most sentences) because the ~65 three-digit nomenclator codes remain unmapped without an archival key sheet.
 
 ## Transcription doubts
 All transcriptions were made by AI vision agents viewing full-resolution Riksarkivet IIIF scans (`1.7–2.1 MB` per spread); **no human palaeographer has checked the signs**.
