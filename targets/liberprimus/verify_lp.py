@@ -1,34 +1,41 @@
 """Reproducible stdlib-only verifier and statistical control suite for targets/liberprimus.
 
-Verifies from rtkd_master.txt (pinned commit 8ae822e689ed376daceea983412c29c5247d31a7,
-SHA-256 df7eaaa0c92243946803a7a90a7bfdcb36c0eba73f964f3a093c238ab01a5746):
-  1. Complete 75-page / 15,933-rune ledger reconciliation (LP1 17 images, LP2 58 images).
-  2. Exact 2,977 / 2,977 mechanical decryption and re-encryption across all 17 deciphered
+Self-contained checks (always run, zero external files required):
+  1. LP2 p15 (scan 32.jpg) 4x4 grid closed form: 16/16 cells equal |3301 - prime(F+1)|
+     for Fibonacci F in {0, 1, 2, 3, 5, ..., 987} along the outward square spiral from
+     red 3299 at (1, 1), with sign flips 1206 (F = 610) and 4516 (F = 987).
+  2. Scans 66-68 (LP2 pp. 49-51) 256-token (80 + 104 + 72) base-60 payload
+     (texts/lp2_grid256.txt, read from 2014 scans + MIT Dukotah/cicada3301 pixel checks):
+     256 bytes (SHA-256 3b9b07d9...), 161 distinct byte values, H1 = 7.170 bits/byte,
+     0 occurrences of 'f', trailing byte 0x50 (even / composite).
+
+Full transcription checks (run when --rtkd-master <path> or --fetch is supplied;
+rtkd/iddqd has no licence file and is therefore fetched or supplied at pinned commit
+f2267b0c2f1e1d2662806b90b9c3a2953b3a7023 rather than redistributed in this repository,
+SHA-256 e21743ccd9a07f3845d52a329c61b9fa69e9ca6a44ee3ba0db8f28a0d7065004):
+  3. Complete 75-page / 15,933-rune ledger reconciliation (LP1 17 images, LP2 58 images).
+  4. Exact 2,977 / 2,977 mechanical decryption and re-encryption across all 17 deciphered
      runic pages (7 plain Gematria Primus = 1,096 runes; 10 enciphered = 1,881 runes),
      including all 14 literal F (rune 0) passthrough sites.
-  3. Exact statistics on the 12,956-rune open LP2 stream (scans 17-66, 68-72):
+  5. Exact statistics on the 12,956-rune open LP2 stream (scans 17-66, 68-72):
      29 distinct runes, unigram chi^2 = 26.36, IC = 0.034478, 86 lag-1 doublets vs
      446.72 uniform expectation (ratio 0.1925, z = -17.37), flat lags 2..10, and flat
      28 nonzero mod-29 first differences (chi^2 = 41.38, CV = 0.0567).
-  4. T7 adjacent-doublet inter-site gap autocorrelation across the 86 doublets (85 gaps):
+  6. T7 adjacent-doublet inter-site gap autocorrelation across the 86 doublets (85 gaps):
      Pearson r = +0.3800 (permutation p <= 0.002), Spearman rank r = +0.2679.
-  5. Printed word-length order statistic (8-class mutual information MI z against 2,000
+  7. Printed word-length order statistic (8-class mutual information MI z against 2,000
      shuffles, preserving '/' line wraps and '%' page wraps): open LP2 (2,896 words)
-     MI z near 0 vs deciphered Liber Primus prose (694 + 45 = 739 words) MI z > +2.8,
-     showing that LP2 word breaks carry no natural-language length order.
-  6. LP2 p15 (scan 32.jpg) 4x4 grid closed form: 16/16 cells equal |3301 - prime(F+1)|
-     for Fibonacci F in {0, 1, 2, 3, 5, ..., 987} along the outward square spiral from
-     red 3299 at (1, 1), with sign flips 1206 (F = 610) and 4516 (F = 987).
-  7. Scans 66-68 (LP2 pp. 49-51) 256-token (80 + 104 + 72) base-60 payload (0-9A-Za-x):
-     256 bytes (SHA-256 3b9b07d9...), 161 distinct byte values, H1 = 7.170 bits/byte,
-     0 occurrences of 'f', trailing byte 0x50 (even / composite).
+     MI z near 0 vs deciphered Liber Primus prose (694 + 45 = 739 words) MI z > +2.8.
   8. Matched synthetic controls (N = 12,956 over 29-rune Gematria Primus): compares open LP2
      against plain GP prose, periodic Vigenere + F-passthrough, natural-English running key,
      ciphertext autokey, and a two-regime anti-repeat pad.
 
 Usage:
-    python3 verify_lp.py
+    python3 verify_lp.py                           # self-contained offline checks
+    python3 verify_lp.py --fetch                   # fetch pinned rtkd/iddqd commit to temp cache & run all 8 checks
+    python3 verify_lp.py --rtkd-master <file.txt>  # run all 8 checks against a local copy
 """
+import argparse
 import collections
 import hashlib
 import math
@@ -36,10 +43,19 @@ import pathlib
 import random
 import re
 import sys
+import tempfile
+import urllib.request
 
 HERE = pathlib.Path(__file__).resolve().parent
-RTKD_PATH = HERE / 'rtkd_master.txt'
-RTKD_SHA256 = 'df7eaaa0c92243946803a7a90a7bfdcb36c0eba73f964f3a093c238ab01a5746'
+GRID256_PATH = HERE / 'texts' / 'lp2_grid256.txt'
+RTKD_COMMIT = 'f2267b0c2f1e1d2662806b90b9c3a2953b3a7023'
+RTKD_URL = (
+    f'https://raw.githubusercontent.com/rtkd/iddqd/{RTKD_COMMIT}/'
+    'liber-primus__transcription--master/liber-primus__transcription--master.txt'
+)
+RTKD_BYTES = 54478
+RTKD_SHA256 = 'e21743ccd9a07f3845d52a329c61b9fa69e9ca6a44ee3ba0db8f28a0d7065004'
+RTKD_ALT_GRID_PATCHED_SHA256 = 'df7eaaa0c92243946803a7a90a7bfdcb36c0eba73f964f3a093c238ab01a5746'
 CANON256_SHA256 = '3b9b07d9a26e6d55c432d94d2661fdff3c2b348daed06821f2bdb23184a4b290'
 LP2_IDX_SHA256 = '023312066df471005264b9cbe7997cb77d2a9a6a2dc9b3316d22674023af1585'
 
@@ -48,22 +64,12 @@ GP_RUNES = [
     'ᛁ', 'ᛄ', 'ᛇ', 'ᛈ', 'ᛉ', 'ᛋ', 'ᛏ', 'ᛒ', 'ᛖ', 'ᛗ',
     'ᛚ', 'ᛝ', 'ᛟ', 'ᛞ', 'ᚪ', 'ᚫ', 'ᚣ', 'ᛡ', 'ᛠ',
 ]
-GP_NAMES = [
-    'F', 'U', 'TH', 'O', 'R', 'C', 'G', 'W', 'H', 'N',
-    'I', 'J', 'EO', 'P', 'X', 'S', 'T', 'B', 'E', 'M',
-    'L', 'ING', 'OE', 'D', 'A', 'AE', 'Y', 'IA', 'EA',
-]
-GP_PRIMES = [
-    2, 3, 5, 7, 11, 13, 17, 19, 23, 29,
-    31, 37, 41, 43, 47, 53, 59, 61, 67, 71,
-    73, 79, 83, 89, 97, 101, 103, 107, 109,
-]
 GP_IDX = {r: i for i, r in enumerate(GP_RUNES)}
 GP_SET = set(GP_RUNES)
 WORD_BREAKS = frozenset(('-', '.', '&', '$', '§', ' '))
 
 ALPH60 = '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwx'
-AIDX60 = {c: i for i, c in enumerate(ALPH60)}
+AIDX60 = {c: i for c, i in ((ch, idx) for idx, ch in enumerate(ALPH60))}
 
 
 def sieve_primes(limit):
@@ -198,40 +204,117 @@ def decode_poly(runes, key_fn, f_pass):
     return dec
 
 
+def verify_self_contained(primes):
+    """Verify p15 spiral closed form and texts/lp2_grid256.txt without external files."""
+    grid_p15 = [
+        [3258, 3222, 3152, 3038],
+        [3278, 3299, 3298, 2838],
+        [3288, 3294, 3296, 2472],
+        [4516, 1206, 708, 1820],
+    ]
+    fibs = [0, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987]
+    spiral = [
+        (1, 1), (1, 2), (2, 2), (2, 1),
+        (2, 0), (1, 0), (0, 0), (0, 1),
+        (0, 2), (0, 3), (1, 3), (2, 3),
+        (3, 3), (3, 2), (3, 1), (3, 0),
+    ]
+    assert [grid_p15[r][c] for r, c in spiral] == [abs(3301 - primes[f]) for f in fibs]
+    flips = sorted(abs(3301 - primes[f]) for f in fibs if primes[f] > 3301)
+    assert flips == [1206, 4516]
+
+    section_tokens = []
+    cur = []
+    for ln in GRID256_PATH.read_text(encoding='utf-8').splitlines():
+        s = ln.strip()
+        if not s:
+            continue
+        if s.startswith('#'):
+            if cur:
+                section_tokens.append(cur)
+                cur = []
+            continue
+        cur.extend(s.split())
+    if cur:
+        section_tokens.append(cur)
+    assert [len(sec) for sec in section_tokens] == [80, 104, 72]
+    toks_256 = [t for sec in section_tokens for t in sec]
+    assert len(toks_256) == 256 and all(len(t) == 2 and 'f' not in t for t in toks_256)
+    canon_256 = bytes(60 * AIDX60[t[0]] + AIDX60[t[1]] for t in toks_256)
+    assert hashlib.sha256(canon_256).hexdigest() == CANON256_SHA256
+    assert len(set(canon_256)) == 161 and canon_256[-1] == 0x50
+    h1_256 = shannon_entropy(canon_256)
+    assert abs(h1_256 - 7.170) < 0.005
+    return grid_p15, toks_256, canon_256, h1_256
+
+
+def load_rtkd_bytes(args):
+    if args.rtkd_master:
+        p = pathlib.Path(args.rtkd_master)
+        if not p.is_file():
+            raise SystemExit(f'File not found: {p}')
+        return p.read_bytes()
+    if args.fetch:
+        cache = pathlib.Path(tempfile.gettempdir()) / f'rtkd_master_{RTKD_COMMIT[:12]}.txt'
+        if cache.is_file():
+            data = cache.read_bytes()
+            if len(data) == RTKD_BYTES and hashlib.sha256(data).hexdigest() == RTKD_SHA256:
+                return data
+        with urllib.request.urlopen(RTKD_URL, timeout=30) as resp:
+            data = resp.read()
+        sha = hashlib.sha256(data).hexdigest()
+        assert len(data) == RTKD_BYTES and sha == RTKD_SHA256, f'Fetched SHA-256 mismatch: {sha}'
+        cache.write_bytes(data)
+        return data
+    return None
+
+
 def main():
-    raw_bytes = RTKD_PATH.read_bytes()
+    ap = argparse.ArgumentParser(description='Verifier and statistical control suite for targets/liberprimus.')
+    ap.add_argument('--rtkd-master', help='Path to local copy of rtkd/iddqd liber-primus__transcription--master.txt')
+    ap.add_argument('--fetch', action='store_true', help=f'Fetch pinned rtkd/iddqd commit {RTKD_COMMIT[:12]} to OS temp cache')
+    args = ap.parse_args()
+
+    primes = sieve_primes(10000)
+    grid_p15, toks_256, canon_256, h1_256 = verify_self_contained(primes)
+
+    raw_bytes = load_rtkd_bytes(args)
+    if raw_bytes is None:
+        print('=== targets/liberprimus/verify_lp.py: SELF-CONTAINED CHECKS PASSED ===')
+        print('LP2 p15 (32.jpg) 4x4 grid: 16/16 cells = |3301 - prime(F+1)| along outward spiral from red 3299; flips = [1206, 4516]')
+        print(f'LP2 pp. 49-51 (66-68.jpg) base-60 payload: 256 bytes, 161 distinct, H1={h1_256:.3f} bits/byte, ends 0x50')
+        print(f'\nNote: rtkd/iddqd has no licence file and is not bundled in this repository.')
+        print(f'To run all 75-page / 15,933-rune transcription and 5-control checks against pinned commit {RTKD_COMMIT}:')
+        print('  python3 targets/liberprimus/verify_lp.py --fetch')
+        print('  python3 targets/liberprimus/verify_lp.py --rtkd-master /path/to/liber-primus__transcription--master.txt')
+        return 0
+
     sha = hashlib.sha256(raw_bytes).hexdigest()
-    assert len(raw_bytes) == 54478 and sha == RTKD_SHA256, f'Unexpected rtkd_master.txt hash: {sha}'
+    assert len(raw_bytes) == RTKD_BYTES and sha in (RTKD_SHA256, RTKD_ALT_GRID_PATCHED_SHA256), (
+        f'Unexpected rtkd_master.txt hash: {sha}'
+    )
 
     _, body = raw_bytes.decode('utf-8').split('\n\n', 1)
     raw_pages = body.split('%')
     assert len(raw_pages) == 74 and not any(c in GP_SET for c in raw_pages[-1])
     pages73 = raw_pages[:73]
 
-    # Map rtkd page 0..72 -> sequential 2014 scan 00..74 (00.jpg and 02.jpg are Latin title leaves)
     scan_to_rtkd = {(1 if i == 0 else i + 2): i for i in range(73)}
     page_runes = {
         s: ([] if s in (0, 2) else [c for c in pages73[scan_to_rtkd[s]] if c in GP_SET])
         for s in range(75)
     }
 
-    # 1. Ledger assertions
     lp1_runes = sum(len(page_runes[s]) for s in range(17))
     lp2_runes = sum(len(page_runes[s]) for s in range(17, 75))
     lp2_open_runes = [GP_IDX[r] for s in range(17, 73) for r in page_runes[s]]
     lp2_end_runes = sum(len(page_runes[s]) for s in (73, 74))
-    assert lp1_runes == 2797
-    assert lp2_runes == 13136
-    assert len(lp2_open_runes) == 12956
-    assert lp2_end_runes == 180
-    assert lp1_runes + lp2_runes == 15933
-    assert len(page_runes[67]) == 0  # LP2 p50 (scan 67.jpg) is the non-runic base-60 table page
+    assert lp1_runes == 2797 and lp2_runes == 13136 and len(lp2_open_runes) == 12956
+    assert lp2_end_runes == 180 and lp1_runes + lp2_runes == 15933 and len(page_runes[67]) == 0
 
     idx_hash = hashlib.sha256(','.join(map(str, lp2_open_runes)).encode('ascii')).hexdigest()
     assert idx_hash == LP2_IDX_SHA256, f'LP2 stream hash mismatch: {idx_hash}'
 
-    # 2. Exact 2,977 / 2,977 solved-page decryption & round-trip re-encryption
-    primes = sieve_primes(10000)
     divinity_key = [GP_IDX[r] for r in ['ᛞ', 'ᛁ', 'ᚢ', 'ᛁ', 'ᚾ', 'ᛁ', 'ᛏ', 'ᚣ']]
     firf_key = [GP_IDX[r] for r in ['ᚠ', 'ᛁ', 'ᚱ', 'ᚠ', 'ᚢ', 'ᛗ', 'ᚠ', 'ᛖ', 'ᚱ', 'ᛖ', 'ᚾ', 'ᚠ', 'ᛖ']]
 
@@ -268,13 +351,11 @@ def main():
     cipher_solved_count = len(p01) + len(p03_04) + len(p06_09) + len(p14_15) + len(p73)
     assert plain_gp_count == 1096 and cipher_solved_count == 1881
 
-    # 3. Open LP2 (12,956 runes) statistics
     ic_lp2 = index_of_coincidence(lp2_open_runes)
     ic_solved_pt = index_of_coincidence(solved_plain_stream)
     h1_lp2 = shannon_entropy(lp2_open_runes)
     chi2_lp2 = chi2_uniform(lp2_open_runes, 29)
-    assert abs(ic_lp2 - 0.034478) < 1e-6
-    assert abs(chi2_lp2 - 26.36) < 0.05
+    assert abs(ic_lp2 - 0.034478) < 1e-6 and abs(chi2_lp2 - 26.36) < 0.05
 
     doublet_sites = [i for i in range(len(lp2_open_runes) - 1) if lp2_open_runes[i] == lp2_open_runes[i + 1]]
     assert len(doublet_sites) == 86
@@ -283,20 +364,16 @@ def main():
     z_doublets = (len(doublet_sites) - exp_doublets) / sd_doublets
     assert abs(z_doublets - (-17.37)) < 0.05
 
-    # Within-word vs cross-word doublets on open LP2 (preserving '/' and '%' wraps)
     open_pages_raw = [pages73[scan_to_rtkd[s]] for s in range(17, 73) if s != 67]
     lp2_words_clean = extract_words(open_pages_raw)
     assert len(lp2_words_clean) == 2896
     within_pairs = sum(len(w) - 1 for w in lp2_words_clean)
-    within_doublets = sum(
-        1 for w in lp2_words_clean for i in range(len(w) - 1) if w[i] == w[i + 1]
-    )
+    within_doublets = sum(1 for w in lp2_words_clean for i in range(len(w) - 1) if w[i] == w[i + 1])
     cross_pairs = (len(lp2_open_runes) - 1) - within_pairs
     cross_doublets = len(doublet_sites) - within_doublets
     assert (within_doublets, within_pairs) == (63, 10060)
     assert (cross_doublets, cross_pairs) == (23, 2895)
 
-    # Lags 2..10 and 28 nonzero mod-29 first differences
     lag_eq = {
         lag: sum(1 for i in range(len(lp2_open_runes) - lag) if lp2_open_runes[i] == lp2_open_runes[i + lag])
         for lag in range(2, 11)
@@ -315,7 +392,6 @@ def main():
     cv_nz = math.sqrt(sum((diff_cnt[d] - exp_nz) ** 2 for d in range(1, 29)) / 28.0) / exp_nz
     assert abs(chi2_nz - 41.38) < 0.05 and abs(cv_nz - 0.0567) < 0.001
 
-    # 4. T7 adjacent-doublet gap correlation
     gaps = [doublet_sites[i + 1] - doublet_sites[i] for i in range(len(doublet_sites) - 1)]
     assert len(gaps) == 85 and min(gaps) == 6 and max(gaps) == 712
     t7_r = pearson_r(gaps[:-1], gaps[1:])
@@ -332,7 +408,6 @@ def main():
             null_hits += 1
     t7_p = (1 + null_hits) / 5001
 
-    # 5. Word-length order statistic (open LP2 vs deciphered LP prose)
     lp2_wlens = [len(w) for w in lp2_words_clean]
     lp1_words = extract_words([pages73[scan_to_rtkd[1]]] + [pages73[scan_to_rtkd[s]] for s in range(3, 17)])
     lp2_end_words = extract_words([pages73[scan_to_rtkd[73]], pages73[scan_to_rtkd[74]]])
@@ -343,41 +418,18 @@ def main():
     mi_sol, _, _, z_mi_sol, p_mi_sol = permutation_z_mi(solved_wlens, trials=2000, seed=3301)
     assert abs(z_mi_lp2) < 0.5 and z_mi_sol > 2.5
 
-    # 6. LP2 p15 (scan 32.jpg) 16-cell Fibonacci-prime spiral closed form
     p15_nums = [int(x) for x in re.findall(r'\d+', pages73[scan_to_rtkd[32]])]
-    assert len(p15_nums) == 16
-    grid_p15 = [p15_nums[r * 4:(r + 1) * 4] for r in range(4)]
-    assert grid_p15 == [
-        [3258, 3222, 3152, 3038],
-        [3278, 3299, 3298, 2838],
-        [3288, 3294, 3296, 2472],
-        [4516, 1206, 708, 1820],
-    ]
-    fibs = [0, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987]
-    spiral = [
-        (1, 1), (1, 2), (2, 2), (2, 1),
-        (2, 0), (1, 0), (0, 0), (0, 1),
-        (0, 2), (0, 3), (1, 3), (2, 3),
-        (3, 3), (3, 2), (3, 1), (3, 0),
-    ]
-    assert [grid_p15[r][c] for r, c in spiral] == [abs(3301 - primes[f]) for f in fibs]
-    flips = sorted(abs(3301 - primes[f]) for f in fibs if primes[f] > 3301)
-    assert flips == [1206, 4516]
+    assert len(p15_nums) == 16 and [p15_nums[r * 4:(r + 1) * 4] for r in range(4)] == grid_p15
 
-    # 7. Scans 66-68 (LP2 pp. 49-51) 256-byte base-60 payload
-    toks_66 = re.findall(r'[0-9A-Za-z]{2}', pages73[scan_to_rtkd[66]])
-    toks_67 = re.findall(r'[0-9A-Za-z]{2}', pages73[scan_to_rtkd[67]])
-    toks_68 = re.findall(r'[0-9A-Za-z]{2}', pages73[scan_to_rtkd[68]])
-    assert (len(toks_66), len(toks_67), len(toks_68)) == (80, 104, 72)
-    toks_256 = toks_66 + toks_67 + toks_68
-    assert all('f' not in t for t in toks_256)
-    canon_256 = bytes(60 * AIDX60[t[0]] + AIDX60[t[1]] for t in toks_256)
-    assert hashlib.sha256(canon_256).hexdigest() == CANON256_SHA256
-    assert len(set(canon_256)) == 161 and canon_256[-1] == 0x50
-    h1_256 = shannon_entropy(canon_256)
-    assert abs(h1_256 - 7.170) < 0.005
+    rtkd_256 = (
+        re.findall(r'[0-9A-Za-z]{2}', pages73[scan_to_rtkd[66]])
+        + re.findall(r'[0-9A-Za-z]{2}', pages73[scan_to_rtkd[67]])
+        + re.findall(r'[0-9A-Za-z]{2}', pages73[scan_to_rtkd[68]])
+    )
+    # Only 5 pixel-verified base-60 case cells (45=1l, 50=0l, 165=0I, 172=2S, 246=3I) differ between raw rtkd OCR and image-verified grid256
+    diffs_256 = {idx: (rtkd_256[idx], toks_256[idx]) for idx in range(256) if rtkd_256[idx] != toks_256[idx]}
+    assert set(diffs_256.keys()).issubset({45, 50, 165, 172, 246})
 
-    # 8. Matched synthetic controls (N = 12,956 over 29-rune GP)
     rng_ctl = random.Random(20143301)
     pt_pool = list(solved_plain_stream)
     pt_ctrl = [pt_pool[i % len(pt_pool)] for i in range(12956)]
@@ -393,8 +445,7 @@ def main():
 
     rk_ctrl = [(p + k) % 29 for p, k in zip(pt_ctrl, key_stream_pt)]
 
-    ak_ctrl = []
-    prev = 17
+    ak_ctrl, prev = [], 17
     for p in pt_ctrl:
         c = (p + prev) % 29
         ak_ctrl.append(c)
@@ -406,8 +457,7 @@ def main():
         if rng_ctl.random() < p_same:
             ar_ctrl.append(ar_ctrl[-1])
         else:
-            step = rng_ctl.randrange(1, 29)
-            ar_ctrl.append((ar_ctrl[-1] + step) % 29)
+            ar_ctrl.append((ar_ctrl[-1] + rng_ctl.randrange(1, 29)) % 29)
 
     def summarize_stream(name, seq):
         ic = index_of_coincidence(seq)
@@ -444,6 +494,7 @@ def main():
     print(f'  {"Stream":34s} | {"IC":8s} | {"Doublets":8s} | {"NZ-diff chi2":12s} | {"T7 gap r":8s}')
     for name, ic, dbls, c2n, rg in rows:
         print(f'  {name:34s} | {ic:8.6f} | {dbls:8d} | {c2n:12.2f} | {rg:+8.4f}')
+    return 0
 
 
 if __name__ == '__main__':
