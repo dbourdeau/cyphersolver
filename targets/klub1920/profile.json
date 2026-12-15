@@ -192,7 +192,15 @@
         "cipher_words": 67,
         "holes": 29,
         "read_share": 0.567164,
-        "note": "Estimated word boundaries. Each doubtful, supplied or excluded word counts as one hole. See words.tsv."
+        "note": "Estimated word boundaries. Each doubtful, supplied or excluded word counts as one hole. See words.tsv.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2321 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-15",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Read texts/9538/ru.txt and en.txt as sentences: a divisional staff message (arrival at a village south of Dakhnovka, march at dawn to Kalinovka, units moving from Berdichev), signed Ozerov, Kozyrev, Bulanov. The heading and the clause after Miziakov are bracketed; 38/67 words counted by replay.py, which I reproduced. Scans not re-read."
+        }
       },
       {
         "doc": "9599",
@@ -208,7 +216,15 @@
         "cipher_words": 18,
         "holes": 10,
         "read_share": 0.444444,
-        "note": "Estimated word boundaries. Each doubtful, supplied or excluded word counts as one hole. See words.tsv."
+        "note": "Estimated word boundaries. Each doubtful, supplied or excluded word counts as one hole. See words.tsv.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2321 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-15",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Borderline. Short formulaic notice (radio station open for operation, 27 versts south of Berdichev, signed by the radio chief and commissar, enciphered by Bulanov); place and station nouns bracketed, 8/18 strict words (replay.py reproduced). Same key and signature as 9538. Scans not re-read."
+        }
       }
     ],
     "fraction_read": 0.541176,
