@@ -1,11 +1,4 @@
-# Hash-frozen material (pre-registered transcriptions, timestamped files, MANIFEST.sha256 folders) is checked out
-# byte for byte: Git's line-ending conversion on Windows (core.autocrlf) would change the files and break their
-# recorded hashes (targets/delastelle1893/frozen stopped the site build, 9 Dec 2026).
-**/frozen/** -text
-**/*[-_]frozen/** -text
-**/timestamps/** -text
-**/stamps/** -text
-**/stamps_*/** -text
+
 
 # hashed:start (tools/frozen_attributes.py --write; do not edit by hand)
 lang/* -text
@@ -65,11 +58,15 @@ research/vetting_2026-11-18_ajbeling/wicham/key/* -text
 research/vetting_2026-11-23_ajbeling/lead892_rest/* -text
 research/vetting_2026-11-23_ajbeling/lead892_test/* -text
 targets/abel1797/* -text
+targets/aerial1921/work/* -text
 targets/aerssen1598/key1598/measure/* -text
 targets/aerssens1607/dudout/test/* -text
 targets/albornoz1646/identification/* -text
 targets/albornoz1648/contributor_dudout_4138/verification/* -text
 targets/alcudia1837/verification/* -text
+targets/alessandrosforza1452/verification/blind_F/* -text
+targets/alessandrosforza1452/verification/blind_G/* -text
+targets/alessandrosforza1452/verification/freeze/* -text
 targets/alifuad1921/* -text
 targets/alifuad1921/checks/* -text
 targets/alifuad1921/ciphertext/* -text
@@ -80,10 +77,12 @@ targets/amherst1759/verification/* -text
 targets/appleton1823/prereg-leaf2/* -text
 targets/argumedo1921/beling/* -text
 targets/argumedo1921/beling/round2/* -text
+targets/arroyo1865/* -text
 targets/auschwitz1944/blind/sheet-2711/* -text
 targets/auschwitz1944/prereg/* -text
 targets/baldovino1555/verification/* -text
 targets/barlow1812/verification/* -text
+targets/barocci122/* -text
 targets/bazin1573/verification/* -text
 targets/becker1865/dudout/* -text
 targets/becker1865/dudout/sign_check_0112/* -text
@@ -142,6 +141,7 @@ targets/bunkerhill1899/verification/* -text
 targets/buys1800/validation/* -text
 targets/cabrera1916/* -text
 targets/calles1916/* -text
+targets/camerarius1625/verification/* -text
 targets/capilupi1546/dudout/sign_check_2511/* -text
 targets/capilupi1546/dudout/sign_check_2511c/* -text
 targets/cappelli1494/verification/* -text
@@ -160,6 +160,7 @@ targets/carpi1515/verification/r2_2026-11-28/scripts/* -text
 targets/carranza1916/verification/* -text
 targets/castillo1527/* -text
 targets/castillo1527/verification/* -text
+targets/caulaincourt1814/key_v2/* -text
 targets/celsing1763/verification/* -text
 targets/champagne1590/dudout/* -text
 targets/champagne1590/dudout/sign_check_2511/* -text
@@ -200,6 +201,9 @@ targets/condestable1675/verification/heldout2_readings/* -text
 targets/condestable1675/verification/heldout3_readings/* -text
 targets/condestable1675/verification/heldout_readings/* -text
 targets/condestable1675/verification/training/* -text
+targets/cotta1453/verification/blind_B/* -text
+targets/cotta1453/verification/blind_C/* -text
+targets/cotta1453/verification/freeze/* -text
 targets/courtin1657/dudout/measure/* -text
 targets/courtin1657/dudout/plate-0312/* -text
 targets/courtin1657/dudout/plate-0312/scripts/* -text
@@ -345,6 +349,9 @@ targets/idiaquez1577/* -text
 targets/idiaquez1577/donjuan/* -text
 targets/idiaquez1577/dudout/* -text
 targets/idiaquez1577/dudout/sign_check_2511/* -text
+targets/jaff1883/* -text
+targets/jaff1883/evidence/* -text
+targets/jaff1883/wires/* -text
 targets/jones1802/test_plans/1_word_test/* -text
 targets/jones1802/test_plans/2_page_and_position_tests/* -text
 targets/jones1802/test_plans/3_blind_digit_test/* -text
@@ -375,6 +382,7 @@ targets/kain1915/verification/earlier_plan/* -text
 targets/kaliningrad/contributor_craigvg/heldout/* -text
 targets/kanawha1863/freeze/round2/* -text
 targets/karl12_1706_rehnskiold/verification/* -text
+targets/kiwer1921/* -text
 targets/kodst1920/* -text
 targets/kodst1920/texts/* -text
 targets/kopp1920/supplement-771-772/data/* -text
@@ -383,6 +391,9 @@ targets/kun1919/* -text
 targets/lee1813/dudout/planche-2511/* -text
 targets/lee1813/second_reading/* -text
 targets/lewenhaupt1706/protocol/* -text
+targets/ljs382/evidence/new/* -text
+targets/ljs382/evidence/previous/solve_latin_colophons_2026-12-12/* -text
+targets/ljs382/evidence/previous/solve_penn_prior_2026-12-12/* -text
 targets/ljs51corpus/dudout/correspondents/freeze/* -text
 targets/ljs51corpus/dudout/correspondents/freeze/data/* -text
 targets/ljs51corpus/dudout/f22v9/* -text
@@ -417,6 +428,7 @@ targets/maximiliana1510/protocol_deburgo1514/* -text
 targets/mayenne1586c2/dudout/sign_check_2511/* -text
 targets/mayenne1586c2/dudout/sign_check_2511/scripts/* -text
 targets/medici1460_2353/verification/* -text
+targets/medici_2310/verification/* -text
 targets/mendoza1549/dudout/sign_check_2311/* -text
 targets/mendoza1549/dudout/sign_check_2511/* -text
 targets/menzel1633/validation/* -text
@@ -442,6 +454,7 @@ targets/monterrey1675/verification/heldout_readings/* -text
 targets/monterrey1675/verification/training/* -text
 targets/mornay1593/dudout_keytest_1595_1598/gel/* -text
 targets/musty1864/verification/* -text
+targets/nenagh1921/work/* -text
 targets/nevers1593/dudout/heldout_f13r/* -text
 targets/nevers1593/dudout/heldout_f13r/gel/* -text
 targets/nevers1593/dudout/heldout_f13r/tools/* -text
@@ -459,6 +472,7 @@ targets/oginski1772/plr/test_h1/out/* -text
 targets/oginski1772/plr/test_h1/readers/* -text
 targets/orlyk1713/verification/* -text
 targets/osnabruck1633/verification/* -text
+targets/oxfords1921/work/* -text
 targets/paets1673_1674/* -text
 targets/peter1721/* -text
 targets/peter1721/evidence/* -text
@@ -469,10 +483,14 @@ targets/petkum1665/dudout_v7heldout/key/* -text
 targets/petkum1665/nearmiss_5Dec2026/readers_in/* -text
 targets/piasecki1771/verification/* -text
 targets/pinckney1793/beling/round_2026-11-11/* -text
+targets/pinckneydeas1793/test/* -text
 targets/qingwu1909/item10_k4/freeze/* -text
 targets/rakovsky1919/* -text
 targets/ralamb1657/* -text
+targets/receptari1687/evidence/* -text
 targets/reyes1886/* -text
+targets/reyes1890/* -text
+targets/reyes1902/* -text
 targets/rome1455/test/* -text
 targets/rome1455/test/followup_2026-12-10/* -text
 targets/ronquillo1675/verification/* -text

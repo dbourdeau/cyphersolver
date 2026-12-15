@@ -26,7 +26,7 @@ rapporter les principaux poincts de vos depesches. Pour les choses particulieres
 ce qui m'empesche de satisfaire au memoire de mons[ieu]r le card[in]al Bevilacqua en faveur du S[ieu]r
 Horatio Giraldi, pour ce gentilhomme de la maison de Languilara. Il a obtenu, y a desjà quelque temps, les
 lettres de naturalité qu'il a desirées par l'entremise de mons[ieu]r le cardinal de la Valette. Quant à la
-proposition qui vous a esté faite par le S[ieu]r **[chiffre: de Santriny ⟨?⟩]** au nom de ce prétendu comte
+proposition qui vous a esté faite par le S[ieu]r **[chiffre: de Santiny]** au nom de ce prétendu comte
 de **[chiffre: Montembelans ⟨?⟩]**, j'auray de vous et feray responce par une autre lettre particuliere
 avant que l'ordinaire parte.
 
@@ -54,7 +54,7 @@ de ceste religion pretendue refformée estoyent grandement alterés]**.
 
 Vous aurez veu ce que je vous ay cy devant escrit de la **[chiffre: conduitte des Anglois envers nous, et
 comme une partye des vaisseaux hollandois s'estoyent retirez]**. Vous scaurez maintenant que **[chiffre:
-l'admiral Soubise ⟨?⟩ a suivy depuis sept ou huict jours avec le reste de sa flotte; la route des premiers
+l'admiral Soutin a suivy depuis sept ou huict jours avec le reste de sa flotte; la route des premiers
 par l'ordre des estatz et sans permission de Sa Ma[jes]té ny de Mons[ieu]r l'Admiral, et dans la
 conioncture de la conclusion de la paix]**. Je doute mesmes, sy la guerre eust continué, sy les Anglois et
 les autres **[chiffre: …]**.
@@ -70,9 +70,9 @@ sera representé, et scaura bien prendre la resolution convenable au bien de ses
 Je recognois la peine que vous et moy recevons du retardement de noz ordinaires, le dernier porteur de
 v[ost]re despesche du 26[e] du mois passé n'estant arrivé que depuis deux jours. L'on considere aussi que,
 de changer l'antienne voie et prendre celle des Grisons, il s'y trouveroit d'autres longueurs et
-incommoditez, outre la despense. C'est pourquoy **[chiffre: à ce que]** il nous faut continuer ceste mesme
-routte jusques **[chiffre: (les) affaires soyent plus avant declarées]**, et nous serons **[chiffre: …
-plustost de courriers extraordinaires … (quand les) affaires le requerent]**.
+incommoditez, outre la despense. C'est pourquoy il nous faut continuer ceste mesme
+routte jusques **[chiffre: à ce que les affaires soyent plus avant declarées]**, et nous **[chiffre: servir
+plustost de courriers extraordinaires si les affaires le requerent]**.
 
 Je vous baise les humbles les mains, et vous supplie me croire tousjours,
 
