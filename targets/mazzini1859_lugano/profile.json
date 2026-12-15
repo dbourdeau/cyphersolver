@@ -140,6 +140,15 @@
    "kind": "verification",
    "what": "Blind second transcription of p. 216 by an isolated agent from images only: 76/76 cipher tokens agree (p. 192 109/109, not blind). Clear-name comparison after decode: v1.0 36/48, v1.1 47/48.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Key text taken from Mazzini's own edition of Dante: La Commedia di Dante Allighieri illustrata da Ugo Foscolo, completed and published by Giuseppe Mazzini, Londra: P. Rolandi, 1842-43 (Internet Archive bub_gb_XUxSEmz49rkC, Inferno I on PDF pp. 14-17), key_v2_mazzini1842.txt, chosen for its provenance and not by fit. Its lines differ from Gemini's proposed 19th-century text at I.4, I.9, I.10 and I.11, none of which p. 216 uses. Bare p. 216 decodes 58/62 letters (decryption_v65p216_v2_mazzini1842.txt): mariana simoni luig[t] zappa caterina bro|ggi maria fraschi[ccv] gnerri, tutti luga. Held-out p. 192 71/86 = 0.826 (was 60/86), 0/5,000 key and ciphertext shuffles at both seeds. Lines I.5 'Questa', I.7 'Tanta', I.8 'ch' ivi', I.13 'ch' io' and I.6 'rinova' confirmed blind on the 1842 page by William L. L. Williams V (sheet MF), 5/5. Unapplied lead: if the printed '7. 1. 1.13.' stood for '7. 1. I. 1. 13.' (Roman I set as the digit 1), the word would end 'fraschina'; the 1933 print shows a digit 1 there, so this needs Mazzini's autograph.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -179,6 +188,12 @@
     "role": "key or decipherment used",
     "note": "Valeggia's statement, printed in the editors' footnote to vol. 65 p. 192, that the key was the opening verses of the Inferno",
     "date": "2026-12-11"
+   },
+   {
+    "who": "williamsv",
+    "role": "verification",
+    "note": "key text identified as Mazzini's own 1842 Dante edition and checked blind on the page, with Google Gemini and Claude",
+    "date": "2026-12-15"
    }
   ],
   "gaps": [
@@ -214,7 +229,7 @@
     "state": "decoded, not read",
     "read_share": 0.4,
     "summary": "Cover addresses for letters to Mazzini at the end of a letter of late 1859: women's names (Mariana Simoni, [Luigia] Zappa, Caterina Bro[ggi], [Maria Fraschina]), 'tutti' [at Lugano]. First pass 33/62 letters; secondary v1.1 52/62.",
-    "note": "Marked 'decoded, not read' by our own rule: the first pass (figure of record, key v1.0) reads 33/62 letters = 0.532, under our 65% line, and docs/_check_reading.py scores it 'not a reading'. The names read are shown in reading_v65p216.md with every hole; the v1.1 reading (52/62) is secondary and labelled so."
+    "note": "Marked 'decoded, not read' by our own rule: the first pass (figure of record, key v1.0) reads 33/62 letters = 0.532, under our 65% line, and docs/_check_reading.py scores it 'not a reading'. The names read are shown in reading_v65p216.md with every hole; the v1.1 reading (52/62) is secondary and labelled so. 15 Dec 2026: with Mazzini's own 1842 Dante (key_v2_mazzini1842.txt) the bare passage decodes 58/62 letters and the held-out p. 192 71/86; state left for the maintainers (NOTES.md)."
    }
   ]
  }

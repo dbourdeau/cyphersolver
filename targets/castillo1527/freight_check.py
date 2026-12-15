@@ -126,7 +126,12 @@ def main():
     args = parser.parse_args()
 
     signs = [label for row in rows("decipherment.tsv") for label in row["reviewed_groups"].split()]
+    # Keep the inferred t of toneladas out of the test of its only other
+    # occurrence, including the known-letter controls. Preserve word breaks.
     words = rows("word_alignment.tsv")
+    for word in words:
+        if word["first"] == "193":
+            word["status"] = "probable"
 
     if args.corpus:
         text = lm.norm(args.corpus.read_text(encoding="utf-8"), "early", False)
