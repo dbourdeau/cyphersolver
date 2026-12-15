@@ -445,7 +445,7 @@
     "statistical test",
     "repeat/pattern analysis"
    ],
-   "what": "Checked all remaining doubtful glyphs, No. 207's 62 groups, and the pencil insertion 6064 5756 (429-430) on NARA M367 roll 166 frames 0785-0786 (plus Blue C cable [1]772, $173.37 fee, on frame 0789); verified double prefix 1+0+8609 = der Feinde at group 377, proved full entry-level randomization of Code 75 across 240 permutation/block tests (resolving Mendelsohn's 85753->85754 print slip and 85322 = geplant against FO gedraengt), collated No. 205 against Weimar National Assembly Inquiry Aktenstuecke I Nr. 56 and III Nr. 126, and established Code 75 cardinal-date and PA AA routing bounds (RZ 206 / RZ 207; dispatch on [?8] Jan 1917; Dec 1916 -> 1 Jan 1917 statutory candidates led by Mexico) on No. 207.",
+   "what": "Checked all remaining doubtful glyphs, No. 207's 62 groups, and the pencil insertion 6064 5756 (429-430) on NARA M367 roll 166 frames 0785-0786 (plus Blue C cable [1]772, $173.37 fee, on frame 0789); verified double prefix 1+0+8609 = der Feinde at group 377, ran 240 permutation/block tests on Code 75 (no structure found by these tests; proposing a print slip 85753->85754 in Mendelsohn and [?geplant] for 85322, which conflicts with the FO gedraengt), collated No. 205 against Weimar National Assembly Inquiry Aktenstuecke I Nr. 56 and III Nr. 126, and inferred Code 75 cardinal-date and PA AA routing bounds (RZ 206 / RZ 207; dispatch on [?8] Jan 1917; Dec 1916 -> 1 Jan 1917 statutory candidates led by Mexico, a hypothesis) on No. 207.",
    "result": "worked"
   }
  ],
@@ -493,10 +493,16 @@
     "basis": "Bernstorff's 1920 print, collated with Weimar Inquiry Aktenstuecke I Nr. 56 (14 Jan 1917 decipherment) and III Nr. 126"
    },
    {
-    "label": "Nos. 206, 208 and 209 (tel206, tel208, tel209)",
+    "label": "Nos. 206 and 209 (tel206, tel209)",
     "method": "read from existing decipherment",
     "extent": "complete",
-    "basis": "German Foreign Office decipherments, PAAA RZ 201/2178, RZ 201/20380 page 298 and RZ 201/18558 (8 multi-word/header groups of No. 208 still unsplit in key_code75.tsv)"
+    "basis": "German Foreign Office decipherments, PAAA RZ 201/2178 and RZ 201/18558"
+   },
+   {
+    "label": "No. 208 (tel208)",
+    "method": "read from existing decipherment",
+    "extent": "partial",
+    "basis": "German Foreign Office decipherment, PAAA RZ 201/20380 page 298; 8 of 86 groups (header and multi-word/stem groups) still unvalued in key_code75.tsv, 14 holes in 85 counted words (read_share 0.835)"
    },
    {
     "label": "No. 207 (tel207)",
@@ -599,13 +605,13 @@
     "who": "yao",
     "role": "verification",
     "date": "2026-12-15",
-    "note": "checked all remaining doubtful groups and the pencil insertion 6064 5756 (429-430) on NARA M367 roll 166 frames 0785-0786; proved double prefix 1+0+8609 at group 377, print slip 85753->85754 resolving 85322=geplant, and full entry-level randomization of Code 75"
+    "note": "checked all remaining doubtful groups and the pencil insertion 6064 5756 (429-430) on NARA M367 roll 166 frames 0785-0786; proved double prefix 1+0+8609 at group 377, a proposed print slip 85753->85754 that would make 85322 [?geplant] (open: the Foreign Office decipherment has gedrängt), and 240 tests that found no structure in Code 75"
    },
    {
     "who": "yao",
     "role": "historical research",
     "date": "2026-12-15",
-    "note": "collated No. 205 against Weimar Inquiry Aktenstücke I Nr. 56 and III Nr. 126, FRUS 1917 Supp. 1 pp. 83/87, and NARA frame 0789; established Code 75 cardinal-date and PA AA routing bounds (RZ 206/207, 8 Jan dispatch, Dec 1916 -> 1 Jan 1917 statutory candidates led by Mexico) on No. 207"
+    "note": "collated No. 205 against Weimar Inquiry Aktenstücke I Nr. 56 and III Nr. 126, FRUS 1917 Supp. 1 pp. 83/87, and NARA frame 0789; inferred Code 75 cardinal-date and PA AA routing bounds (RZ 206/207, 8 Jan dispatch, Dec 1916 -> 1 Jan 1917 statutory candidates led by Mexico, a hypothesis) on No. 207"
    }
   ],
   "gaps": [
@@ -680,7 +686,7 @@
     "translation": "translation_tel207.md",
     "language": "de",
     "state": "decoded, not read",
-    "summary": "A foreign German legation's telegram No. 2 of [?8] January 1917 in reply to instruction No. 16, reporting on a statute of December 1916 with action on 1 January 1917 (narrowed to Washington's direct relay sphere, led by Mexico's 14 Dec 1916 banking/tax decrees) and stating that after the matter was not raised again with another government and the minister, further opposition was given up. ww1ciphers.com record: https://www.ww1ciphers.com/message/nara-rg59-m367-r166-0785-no207-75 ; codebook: https://www.ww1ciphers.com/code/hat-75",
+    "summary": "A German legation's telegram No. 2 of [?8] January 1917 in reply to instruction No. 16, about a statute of December 1916 taking effect on 1 January 1917; after the matter was not raised again with the government and the minister, further opposition was given up. Only 32 of 62 groups are valued: the legation, the country and the subject are not read (candidates are in NOTES.md, as a hypothesis). ww1ciphers.com record: https://www.ww1ciphers.com/message/nara-rg59-m367-r166-0785-no207-75 ; codebook: https://www.ww1ciphers.com/code/hat-75",
     "note": "32 of 62 groups valued (restoring 16, vom twice, Gesetz, legen); 30 unvalued groups marked 1-for-1 as [nnnn] holes"
    },
    {
@@ -698,14 +704,14 @@
      "date": "2026-12-14",
      "reader_kind": "model",
      "independent": true,
-     "note": "decode_code75.py reproduces 517 of 577 groups with a value (205: 141/147, 206: 129/130, 207: 32/62, 208: 63/86, 209: 152/152). One figure (group 152, 9782) checked on the NARA scan (M367 roll 166, frame 0785). The key for Nos. 207-208 is Lasry's reconstruction, not independently tested here. No. 208 read in part (0.787, an upper estimate: the holes have unknown extent); coherent German sentences about Peking's No. 2, no clear copy to check against."
+     "note": "decode_code75.py reproduces 532 of 577 groups with a value (205: 141/147, 206: 129/130, 207: 32/62, 208: 78/86, 209: 152/152; refreshed after #2467, key now 797 entries). One figure (group 152, 9782) checked on the NARA scan (M367 roll 166, frame 0785). The key for Nos. 207-208 is Lasry's reconstruction, not independently tested here. No. 208 read in part (0.835, 71 of 85 counted words; the Foreign Office decipherment is now in the folder as contemporary_tel208_de.txt); coherent German sentences about Peking's No. 2."
     },
     "summary": "Bernstorff passes on Peking's secret No. 2: the Chinese Foreign Ministry states that China fully agrees with Wilson's peace note (without hinting at a public announcement, which the minister did not press for so as not to provoke Allied counter-pressure) and wishes to participate in the coming peace conference, which he considers useful as a diversion and compensation; he asks authorization to express agreement in principle confidentially and to move Austria-Hungary to do likewise. ww1ciphers.com record: https://www.ww1ciphers.com/message/nara-rg59-m367-r166-0785-no208-75 ; codebook: https://www.ww1ciphers.com/code/hat-75",
     "contemporary": "contemporary_tel208_de.txt",
     "read_share": 0.835,
     "cipher_words": 85,
     "holes": 14,
-    "note": "78 of 86 groups valued by key_code75.tsv; the 8 unvalued groups (header 0229 7759 and six multi-word phrase/stem groups supplied from contemporary_tel208_de.txt, plus 85322 geplant where the Foreign Office has gedrängt) account for 14 explicit word-level holes in 85 counted words (v2_score.py explicit-hole clean sentences 5/7 = 0.714, hole rate 0.095 on 74 body words)"
+    "note": "78 of 86 groups valued by key_code75.tsv; the 8 unvalued groups (header 0229 7759 and six multi-word phrase/stem groups supplied from contemporary_tel208_de.txt, plus 85322, where [?geplant] is only a proposal and the Foreign Office has gedrängt) account for 14 explicit word-level holes in 85 counted words (v2_score.py explicit-hole clean sentences 5/7 = 0.714, hole rate 0.095 on 74 body words)"
    },
    {
     "doc": "tel209",
