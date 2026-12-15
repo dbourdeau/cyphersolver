@@ -42,16 +42,18 @@
     "location": [
      "none"
     ],
-    "source": "none known"
+    "source": "Tomokiyo, Cryptologia 43(1) 2019: preliminary decipherment (not seen here); full reading here, texts/no8_reading.md",
+    "partial": false
    },
    "length": {
-    "tokens": "unknown",
+    "tokens": 1646,
     "unit": "symbols",
-    "measured": false
+    "measured": true,
+    "file": "texts/no8_transcription.txt"
    },
    "transcription": {
-    "by": "published",
-    "notes": "not transcribed here"
+    "by": "llm from images",
+    "notes": "texts/no8_transcription.txt: 34 lines (f. 22r L01-L29, f. 22v L30-L34), 1,646 figure pairs and nulls; made by Google Gemini, line L01 checked figure by figure on the image and 10 sampled groups chosen blind 10/10 (sheet SG)"
    }
   }
  ],
@@ -60,7 +62,7 @@
    "homophonic",
    "nomenclator"
   ],
-  "summary": "Two different ciphers: no. 8 a homophonic substitution with a small nomenclator (Z word separator; D, N, X nulls); no. 6 continuous figures, letters as figure pairs, 3 and 8 nulls, nomenclator numbers framed by nulls (Brice Dudout, unverified here).",
+  "summary": "Two different ciphers. no. 8 (checked on the image, 15 Dec 2026): continuous figures read in pairs, letters by row and column (homophones for a, e, i, o, u), nulls 0', 2+, 6+, 9+ (dotted or crossed), a small two-figure nomenclator (14 et, 17 che, 16 non, 19 per, 15 con, ...). There are no Latin letters on f. 22r-v; the earlier note (Z separator; D, N, X nulls) does not fit this item. no. 6: continuous figures, letters as figure pairs, 3 and 8 nulls, nomenclator numbers framed by nulls (Brice Dudout, unverified here).",
   "symbol_kind": "digits and letters",
   "distinct_symbols": "unknown",
   "diacritics": {
@@ -96,7 +98,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-10-20",
-  "last_date": "2026-10-20"
+  "last_date": "2026-12-15"
  },
  "solution": [
   {
@@ -104,20 +106,32 @@
    "kind": "literature search",
    "what": "Split from the Desportes letters (catalogue 20); recorded Brice Dudout's partial readings and Tomokiyo 2019 as the comparison still to make.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "no. 8 (f. 22r-v) transcribed in figure pairs by Google Gemini from Gallica btv1b9060633d views f42-f43; key recovered from the ciphertext (24 letter pairs, 4 nulls, 12 nomenclator groups) and decoded to continuous Italian on the Suresnes conference. It agrees with Tomokiyo 2019 as reported by Brice Dudout (same consonant table; vowels the same except 71, o here). Claude checked line L01 figure by figure on the full-size image; William L. L. Williams V chose 10 sampled groups blind (eight nomenclator groups and two letter pairs, forced choice, answer key hashed before the answers), 10/10. Reading texts/no8_reading.md: 344 words, 13 holes = 0.964 (v10_relabel.measure); the context-only values (Navarra, S.S., quanto, a framed 32 read as Re Cattolico) are left as [?...].",
+   "result": "partial"
   }
  ],
  "outcome": {
-  "method": "not solved",
-  "method_basis": "Not yet attempted here; outside partial readings wait on a comparison with Tomokiyo 2019.",
+  "method": "read from existing decipherment",
+  "method_basis": "no. 8: key recovered here from the ciphertext and checked on the image; Tomokiyo 2019 gave the alphabet and a preliminary decipherment first. no. 6 not attempted here.",
   "contribution": [
-   "none"
+   "transcription",
+   "key recovered",
+   "catalogue correction"
   ],
-  "class": "not read",
-  "fraction_read": 0,
+  "class": "read in part",
+  "fraction_read": 0.964,
   "verification": [
-   "none"
+   "historical consistency",
+   "independent verification"
   ],
-  "notes": "Status: in progress. Split 20 Oct 2026 from the old targets/sega1593 (now targets/desportes1593).",
+  "notes": "no. 8 read 15 Dec 2026 (texts/). no. 6 still open here (Brice Dudout's reading after Tomokiyo 2019 is credited, not re-checked).",
   "credits": [
    {
     "who": "dudout",
@@ -137,6 +151,29 @@
     "date": "2026-10-23",
     "note": "comparison asked for in NOTES: Brice Dudout's no. 6 reading made before he saw Tomokiyo 2019 (render v14, 22 Oct 2026) agrees with Tomokiyo's appendix reading on 0.975 of letters at aligned places; after 27 transcription corrections taken from Tomokiyo (0/6 confusions) and his values 97 = s, 61 = b, 0.981 (v16). No. 8: same consonant table, vowels the same except 71. Tomokiyo 2019 has priority for segmentation, alphabet and the first reading of both; Brice adds nomenclator values (426 Navarra, 017/617 Infanta, 002 S.S., 007 Spagna) and a translation",
     "source": "https://bdudout.github.io/europe-chiffree/en/sega-1593.html"
+   },
+   {
+    "who": "williamsv",
+    "role": "verification",
+    "date": "2026-12-15",
+    "note": "no. 8 transcribed, decoded and read with Google Gemini and Claude; 10 sampled groups confirmed blind on the image; Tomokiyo 2019 has priority for the alphabet and first reading"
+   }
+  ],
+  "fraction_read_source": "no. 8 only (texts/no8_reading.md, v10_relabel.measure: 344 words, 13 holes); no. 6 is not transcribed here.",
+  "key_file": "texts/no8_key.md",
+  "texts": [
+   {
+    "doc": "no8",
+    "label": "no. 8, f. 22r-v, Paris, 15 May 1593, Sega to Rome",
+    "transcription": "texts/no8_transcription.txt",
+    "decryption": "texts/no8_decryption.txt",
+    "reading": "texts/no8_reading.md",
+    "translation": "texts/no8_en.md",
+    "language": "it",
+    "state": "read",
+    "read_share": 0.964,
+    "summary": "Cardinal-legate Sega reports on the Suresnes conference: the League deputies will not hear of Navarre; Paris, nearly disarmed, extends the truce ten days so as not to be starved; rumour that Navarre will feign conversion; the Spanish ministers negotiate with the princes and deputies in Sega's own house.",
+    "note": "15 Dec 2026: 344 words, 13 holes = 0.964. State left for the maintainers to confirm."
    }
   ]
  }
