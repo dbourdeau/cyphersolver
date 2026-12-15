@@ -27,11 +27,11 @@ c'est pour vous […] juger que, vous fondant d'une part, l'on en faict autant d
 
 J'ay envoyé a Rendan les lettres pour la Royne de Navarre, et croy qu'elle les aura bien tost. [J'ay] receu hier une
 lettre de Villeroy, qui me manda que pour contenter Monsieur du Mayne, a l'instance, prieres et requestes qu'il a
-faicte, son [?edit] a premier de son [?retour], comme aussy se retirent les reistres et Suisses et la reste. Car
+faicte, lon luy a promis de son revenir, comme aussy se retirent les reistres et Suisses et la reste. Car
 [?moy] je croy qu'en deffault qu'il y a de toutes choses, et mesmes d'hommes, il ne pourroit faire au[…];
 neantmoings on se servira de ceste occasion a conclure la paix, et si l'on donne quelque advantage aux Huguenotz,
 l'on se fondera [sur la] rupture de ceste armée, qui nous viendra passer sur le ventre et achever de ruiner ce pauvre
-pays. [Il] si porte bien, [?je suis vostre serviteur]. Je [vous] envoye [?des lettres] de M^r de la Forest.
+pays. [Il] si porte bien, [?je suis vostre serviteur]. Je [vous] envoye des lettres de M^r de la Forest.
 
 Du 28^me octobre 1586.
 
@@ -44,5 +44,9 @@ Du 28^me octobre 1586.
   "Nerac"; the sign after "pour" in "les lettres pour …" is glossed "la Royne de Navarre"; ⊖ is glossed "Huguenotz"
   twice. 73 = d is confirmed ("45 31 73 D" glossed "d'Angleterre").
 - "ne pourroit procurer" is the gloss; the figures under it read "ne s…roict" (sauroict?) and were not settled.
-- The figure line at the end (45 31 73 70 28 47 88 28 …) is glossed only in part ("de M^r de la Forest"); the decode
-  gives "lettre … de … rousse", so "[?des lettres]" is bracketed.
+- The figure line at the end (45 31 73 70 28 47 88 28 …) is glossed in part; the decode gives "lettre … de … rousse".
+  14 Dec 2026: the gloss over the figures begins "lres" (lettres) before "de M^r de la Forest", and "des" before the figures
+  is clear text; both chosen blind (sheets CL and CL2, see NOTES.md), so "des lettres" is no longer bracketed.
+- 14 Dec 2026, f. 167v l. 15 (clear text): "son [?edit] a premier de son [?retour]" re-read as "lon luy a promis de son
+  revenir". "luy" and "revenir" were chosen blind (sheets CLW and CL); "lon" and "promis" are Claude's reading of the same
+  line on the image (not blind-tested); "son" is kept.
