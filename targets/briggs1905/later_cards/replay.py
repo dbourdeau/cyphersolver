@@ -6,6 +6,8 @@ from pathlib import Path
 import sys
 
 HERE = Path(__file__).resolve().parent
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8")  # the Paso Robles sign-off has a triangle
 KEYED_KINDS = {"cipher", "interlinear", "signoff"}
 
 

@@ -1,5 +1,5 @@
 """Key replay adapter for docs/_replay.py, and a direct run: `python replay.py` applies key.json to
-cipher_027_v2.txt unchanged and writes decryption.txt, one line per cipher run: the clear text of the letter in
+cipher_027_v3.txt (v2 with the four human-checked sign corrections of 14 Dec 2026) unchanged and writes decryption.txt, one line per cipher run: the clear text of the letter in
 [ ], '.' for a null, '|' where the transcription has a gap. It prints the counts (259 signs, 29 distinct)."""
 import json, re, pathlib
 from collections import Counter
@@ -7,7 +7,7 @@ from collections import Counter
 HERE = pathlib.Path(__file__).resolve().parent
 DIVIDED = False          # nulls fall mostly, not always, at word ends; words are counted over the reading
 POLYPHONY = {}
-SOURCES = {'key': 'key.json', 'transcription': 'cipher_027_v2.txt', 'reading': 'reading.md'}
+SOURCES = {'key': 'key.json', 'transcription': 'cipher_027_v3.txt', 'reading': 'reading.md'}
 LABEL = 'A23-311 scan 027'
 
 
@@ -16,7 +16,7 @@ def _key():
 
 
 def _runs():
-    lines = (HERE / 'cipher_027_v2.txt').read_text(encoding='utf-8').splitlines()
+    lines = (HERE / 'cipher_027_v3.txt').read_text(encoding='utf-8').splitlines()
     return [re.findall(r'\[[^\]]*\]|S\d\d|\|', l) for l in lines if l.strip()]
 
 
