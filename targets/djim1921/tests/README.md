@@ -7,6 +7,29 @@ order of events rests on the contributors’ record. Earlier work had
 seen these figures and global frequencies. The six initial sign links
 had already been studied on unmasked material.
 
+## Which transcription is used
+
+The forecasts, search controls and grid below describe the original
+transcriptions and the historical column in [the key](../key.tsv).
+[Digit comparisons](digits.tsv) record the previous and current fields,
+one row per disputed digit. Count digit lines, groups and positions from
+one, ignoring clear matter. Pixel centres x and y are measured from the
+upper left of [the scan](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-041/M316-041-0544.jpg).
+The “second” column gives the older visual check of no. 91 where
+available. The first two passes by Carbon appear beside its final call.
+Claude’s low calls abstain. A 1 under
+“tentative” flags an uncertain Codex call. “Main” uses two matching
+calls among the previous transcription, Carbon and Claude. “Shape”
+uses agreement of Claude and the shape check for 3/5, with ? for
+unresolved cases. The current edition uses main where shape is open.
+Codex checked this choice afterwards on fresh shuffled crops.
+
+Replay restores the earlier figures from the comparison before checking
+the original development strings. It checks the historical and current
+majorities separately. No changed digit falls in a forecast pair. The
+current readings use the corrected table, with the original 91 second
+transcription still required to agree at every credited word.
+
 ## Positions and scores
 
 The intervals below use zero-based received pairs, excluding the right
@@ -40,7 +63,7 @@ Only these counted words include a successful prediction of at least
 one of their letters. [Extent](../extent.tsv) gives the precise positions.
 
 - **1314** — вышесказанного, отсутствии, багажа, делать and the second для.
-- **Kopp** — тормозится, газеты, шлите and пока.
+- **Kopp** — тормозится, газеты, Россию, шлите and пока.
 - **74** — план.
 
 The other letters of those words were visible. No entire sentence was
@@ -93,7 +116,7 @@ under two nulls. Each row gives W at the raw winner, then 152 scores
 (integer language score divided by 64 and by the number of letters,
 printed to ten decimal places). F1 pairs from 31403. F2 omits 31403
 and inserts an unknown field after retained field 122. A third pairing
-based on local sign coverage duplicated F1. T is the expanded table,
+based on local sign coverage duplicated F1. T is the historical expanded table,
 Tc omits 07, 32, 35, 53, 54 and 60. Stop 28 interrupts the search score.
 Widths run from 8 to 45. W counts letters covered by words of at least
 six letters occurring at least three times in DVP II–VI.

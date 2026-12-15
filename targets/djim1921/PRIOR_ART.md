@@ -115,3 +115,24 @@ and [12/21](https://discovery.nationalarchives.gov.uk/details/r/C3086420).
 The actual British decrypts, [US RG 457, 6707N](https://catalog.archives.gov/id/23890165)
 and the original Moscow files remain unexamined. A parallel text with
 a conflicting order or different wording would require a new assessment.
+
+## No. 91 and the possible family appeal
+
+On 15 December 2026 I searched for *умоляю вас сообщить*, Шпильрейн,
+Шпильрайн, Старопочтовая and Либкнехт in the diplomatic editions
+above. I also searched the Russian historical document index and the
+web for Копп, Чичерин, Шпильрейну, Софья Либкнехт, 15 марта 1921,
+Sophie Liebknecht, Spielrein, Berlin and Rostow. No parallel text of
+the dispatch surfaced. There is a closely related **lead**.
+
+[Литературное наследство 80 (1971), document 121 and notes, pp. 167–168](https://djvu.online/file/9PaB2wtSpKue9)
+prints Lunacharsky’s report to Lenin of 23 March **1920** about Sophie
+Liebknecht’s wish to bring relatives from Rostov to Berlin. The editors
+also print her letter of **27 April 1921** from Berlin-Steglitz seeking
+help for her brother-in-law Jan Spielrein to travel abroad temporarily.
+The telegram she acknowledges cannot be identified with this one.
+[The German account, p. 64 n. 88](https://mv.rosalux.de/fileadmin/ls_sachsen/dokumente/Publikationen/Einzelpublikationen/Karl_Liebknechts_Schrift__Militarismus_u._Antimilitarismus_._2008._177_S.pdf#page=65)
+uses the same source. [V. P. Odinets, §11 and n. 66](https://mathsoc.pdmi.ras.ru/history/Odynec_2024-2.pdf#page=82)
+confirms the family link and places Jan in Moscow from 1920. His
+presence in Rostov on 15 March is unverified. The printed letters
+supplied no key values or counted words.

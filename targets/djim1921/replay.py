@@ -44,11 +44,51 @@ def replay_key(column):
 
 
 KEYS = {d: replay_key("initial" if d == "1314" else "expanded") for d in ORDERS}
+ARCHIVE = replay_key("historical")
 
 
-def strips(d, second=False):
+def previous_fields(d):
+    """Undo just the recorded changes for the original prediction tests."""
+    lines = [s.split() for s in body(d + "/cipher.txt").splitlines() if s.split()]
+    changes = set()
+    groups = set()
+    split = set()
+    earlier = body("91/second.txt").splitlines() if d == "91" else None
+    for r in rows("tests/digits.tsv"):
+        if r["doc"] != d:
+            continue
+        i, j, k = (int(r[field]) - 1 for field in ("line", "group", "digit"))
+        old, new = r["previous"], r["current"]
+        assert lines[i][j][k] == new[k]
+        if earlier:
+            assert earlier[i].split()[j][k] == r["second"]
+        votes = [old[k], r["Carbon"]]
+        if r["confidence"] != "low":
+            votes.append(r["Claude"])
+        assert votes.count(r["main"]) >= 2
+        assert new[k] == (r["main"] if r["shape"] == "?" else r["shape"])
+        if old[k] != new[k]:
+            assert new[k] == r["Claude"] == r["Codex"] and r["confidence"] != "low"
+            if r["Carbon"] != new[k]:
+                split.add((i+1, j+1, k+1))
+            changes.add((i, j, k))
+            groups.add((i, j))
+            lines[i][j] = lines[i][j][:k] + old[k] + lines[i][j][k+1:]
+    assert split == ({(5, 5, 5), (12, 12, 3)} if d == "Kopp" else {(9, 4, 2), (9, 6, 1)})
+    assert (len(changes), len(groups)) == ((19, 18) if d == "Kopp" else (13, 13))
+    for r in rows("tests/digits.tsv"):
+        if r["doc"] == d:
+            assert lines[int(r["line"])-1][int(r["group"])-1] == r["previous"]
+    return [word for line in lines for word in line]
+
+
+def strips(d, second=False, historical=False):
     """Return the digits to pair, with source field and digit addresses."""
     g = body(d + ("/second.txt" if second else "/cipher.txt")).split()
+
+    if historical and d in ("Kopp", "91"):
+        assert not second
+        g = previous_fields(d)
 
     def digits(fields):
         return [(a, f"{j}.{k}") for j, word in fields for k, a in enumerate(word, 1)]
@@ -79,14 +119,15 @@ def strips(d, second=False):
     return [a[:-1], b[1:-1], c, e[:-8]]
 
 
-def route(d, order=None, gaps=None, second=False):
+def route(d, order=None, gaps=None, second=False, historical=False):
     """Strip checks, pair intact digits and put each column back into place."""
+    key = ARCHIVE if historical and d != "1314" else KEYS[d]
     cols = order or ORDERS[d]["columns"]
     width = len(cols)
     assert sorted(cols) == list(range(width))
     wire = []
     received = 0
-    for strip, lost in zip(strips(d, second), gaps or ORDERS[d]["loss_after_strip"], strict=True):
+    for strip, lost in zip(strips(d, second, historical), gaps or ORDERS[d]["loss_after_strip"], strict=True):
         for (a, x), (b, y) in zip(strip[::2], strip[1::2], strict=True):
             wire.append((received, "--" if d == "91" and "?" in a + b else a + b, x, y))
             received += 1
@@ -101,7 +142,7 @@ def route(d, order=None, gaps=None, second=False):
         kind = ("test" if held else "loss" if rx < 0 else
                 "edge" if d == "91" and rx in (172, 352) else
                 "development" if sign.isdigit() else "masked")
-        cells[pt] = (pt, row, col, rank, ct, rx, first, last, sign, kind, KEYS[d].get(sign, "?"))
+        cells[pt] = (pt, row, col, rank, ct, rx, first, last, sign, kind, key.get(sign, "?"))
     return cells
 
 
@@ -119,7 +160,7 @@ def edition(d):
     a = json.loads(read(f"tests/{d}.json")) if d != "91" else None
     old = {} if d == "1314" else KEYS["1314"] if d == "Kopp" else KEYS["Kopp"]
     if a is not None:
-        assert KEYS[d] == a["table"]
+        assert (KEYS[d] if d == "1314" else ARCHIVE) == a["table"]
     if d == "91":
         second = route(d, second=True)
     if d in ("1314", "Kopp"):
@@ -246,10 +287,10 @@ def grid91():
         assert tail(maxima) == .01
 
 
-def sensitivity91(data, second=False):
+def sensitivity91(data, second=False, historical=False):
     """Exclude pairs touching 33014. Preserve raw and decoded repeats, including the edges."""
     wire = sorted(data, key=lambda t: t[4])
-    key = KEYS["91"]
+    key = ARCHIVE if historical else KEYS["91"]
     guesses = {}
     columns = defaultdict(list)
     for r in rows("tests/91.tsv"):
@@ -338,16 +379,22 @@ def alternatives():
         else:
             assert indices(route(d, [(c - 1) % 16 for c in order])) == orig[1:] + [-1]
     a = json.loads(read("tests/Kopp.json"))
-    affected = [t for t in route("Kopp") if t[8] in {"53", "54"}]
+    fields = previous_fields("Kopp")
+    previous = route("Kopp", historical=True)
+    current = route("Kopp")
+    assert {**vote(previous, a["proposal"]), **KEYS["1314"]} == ARCHIVE
+    assert KEYS["Kopp"] == {s: v for s, v in ARCHIVE.items() if s not in {"35", "53", "59"}}
+    affected = [t for t in previous if t[8] in {"53", "54"}]
     assert len(affected) == 12
     for r, t in zip(rows("Kopp/alternatives.tsv"), affected, strict=True):
-        alt = "3" + t[8][1]
-        assert (int(r["pt"]), r["first"], r["last"], r["locked"]) == (t[0], t[6], t[7], t[8])
-        assert (r["alternative"], r["literal"], r["alternate_value"], r["proposal_letter"]) == (
-            alt, t[10], KEYS["Kopp"][alt], a["proposal"][t[0]])
+        now = current[t[0]]
+        assert (int(r["pt"]), r["first"], r["last"], r["previous_sign"]) == (t[0], t[6], t[7], t[8])
+        assert (r["sign"], r["literal"], r["proposal_letter"]) == (now[8], now[10], a["proposal"][t[0]])
         part, field, offset = t[6].split(".")
-        g = body("Kopp/cipher.txt").split()[[0, 45, 67, 89][int(part[1]) - 1] + int(field) - 1]
-        assert g == r["field"] and g[int(offset) - 1] == "5"
+        i = [0, 45, 67, 89][int(part[1])-1] + int(field) - 1
+        assert r["previous"] == fields[i]
+        assert r["current"] == body("Kopp/cipher.txt").split()[i]
+        assert r["alternative"] == ("34" if t[0] == 129 else "-")
 
 
 def audit():
@@ -384,17 +431,22 @@ def audit():
             total += n
         if d == "91":
             assert [chunk[0][0] for chunk, _, ok in spans if ok] == [
-                0, 33, 103, 121, 132, 146, 178, 202, 213, 264, 307, 313, 373, 405]
+                0, 33, 103, 121, 132, 146, 171, 178, 202, 213, 264, 307, 313, 373, 405]
             tail = sensitivity91(data)
+            old91 = route(d, historical=True)
+            assert all(t[8:] == old91[t[0]][8:] for t in data if t[9] == "test")
+            assert tail == sensitivity91(old91, historical=True)
             assert tail == sensitivity91(route(d, second=True), second=True) == Fraction(1, 2700)
             result.append(f"91: {sure}/{n} words, 7/11 sensitivity, tail {tail} (prior exposure)")
             continue
         a = json.loads(read(f"tests/{d}.json"))
-        hits, attempts, tail = prediction(d, data, a)
+        original = route(d, historical=True)
+        assert all(t[8:] == original[t[0]][8:] for t in data if t[9] == "test")
+        hits, attempts, tail = prediction(d, original, a)
         result.append(f"{d}: {sure}/{n} words, {hits}/{attempts} forecasts, tail {tail}, blind {blind(d, data, a)}")
     assert len(observed) == profile["system"]["distinct_symbols"]
     assert val == [s for s in read("validation.tsv").splitlines() if not s.startswith("#")]
-    assert (counted, total) == (41, 175) and out["fraction_read"] == counted / total
+    assert (counted, total) == (45, 175) and out["fraction_read"] == counted / total
     return "\n".join(result)
 
 

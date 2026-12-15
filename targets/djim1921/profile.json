@@ -58,7 +58,7 @@
         "by": "llm from images",
         "image_quality": "fair",
         "source": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-041/M316-041-0544.jpg",
-        "notes": "Five-figure groups including 86416. The stray 3 at the first break is transcribed separately."
+        "notes": "Five-figure groups including 86416. The stray 3 at the first break is transcribed separately. A fresh comparison corrected 19 digits in 18 groups. The third digit of 75548 remains disputed."
       }
     },
     {
@@ -116,7 +116,7 @@
         "by": "llm from images",
         "image_quality": "fair",
         "source": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-041/M316-041-0544.jpg",
-        "notes": "Includes both copies of a repeated run, six irregular fields and the terminal 29430. Two transcriptions of the same image differ at 22 retained fields."
+        "notes": "Both copies of a repeated run, six irregular fields and the terminal 29430 are included. After correcting 13 groups, 14 retained fields differ from the earlier second transcription of the same image."
       }
     }
   ],
@@ -127,7 +127,7 @@
     ],
     "summary": "DJIM / Dshin uses a shared Russian homophonic table followed by keyed columnar transposition of intact pairs. Each dispatch has its own order.",
     "symbol_kind": "digits",
-    "distinct_symbols": 83,
+    "distinct_symbols": 76,
     "digit_groups": {
       "width": "5",
       "separation": "spaces"
@@ -146,7 +146,7 @@
     },
     "key_order": "unknown",
     "word_division": "none",
-    "notes": "Five-digit transmission fields. Of 83 distinct complete pairs, 35 have initial values and ten more have proposed March values. Orders of 21, 16, 26 and 17 columns. The undated Kopp block and no. 74 have ambiguous layouts. Sign 39 appears to separate expressions."
+    "notes": "Five-digit transmission fields. Of 76 distinct complete pairs, 35 have initial values and seven more have proposed March values. Orders of 21, 16, 26 and 17 columns. The undated Kopp block and no. 74 have ambiguous layouts. Sign 39 appears to separate expressions."
   },
   "conditions": {
     "attack": "ciphertext-only",
@@ -160,10 +160,11 @@
       "transcription",
       "cleartext context"
     ],
-    "human_role": "Craig Vander Galien reviewed 1314, the undated Kopp block and 74. His review of no. 91 is pending.",
+    "human_role": "Craig Vander Galien reviewed the earlier readings of 1314, the undated Kopp block and 74. His review of no. 91 and the new corrections is pending.",
     "models": [
       "OpenAI Codex",
-      "Claude Opus 5.5"
+      "Claude Opus 5.5",
+      "Gemini Carbon"
     ]
   },
   "solution": [
@@ -265,6 +266,24 @@
       "kind": "verification",
       "what": "Revalidate the four full streams together and separately. All real streams pass. The pooled artificial control is weak and no individual control passes.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "transcription",
+      "what": "Compare fresh readings of the typed numerals against the scan, including blind shuffled crops. Correct 18 groups in block 2 and 13 in no. 91. Keep the earlier second copy of no. 91 for comparison.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "reading",
+      "what": "Rebuild the March majorities with the proposals and orders fixed. Withdraw 35, 53 and 59. Four additional words survive the original exclusions and removal of their own votes. All historical forecasts stand. The planned test of no. 91 still failed.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "verification",
+      "what": "Check the corrected full streams together and separately at fixed orders. All four real streams and the pool pass. No current artificial control passes.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -275,7 +294,7 @@
     ],
     "method": "key recovered from ciphertext-only",
     "method_basis": "Fit digits alone with Russian language scores and editorial context. No known plaintext, period key or published decryption supplied the values.",
-    "key_evidence": "On 1314, the undated Kopp block and 74, locally sealed output-symbol predictions matched 18/24, 18/22 and 21/22. Excluding separator 39 as a letter gives 17/24, 16/22 and 21/22. The no. 74 test used the unchanged expanded table. Only no. 74 supplied resolved blind digit checks. No. 91 supplied no values. Its planned test failed. After changing the pairing, two transcriptions gave the same order. Its reserve had prior exposure.",
+    "key_evidence": "On 1314, the undated Kopp block and 74, locally sealed output-symbol predictions matched 18/24, 18/22 and 21/22. Excluding separator 39 as a letter gives 17/24, 16/22 and 21/22. The no. 74 test used the original expanded table. The corrected table preserves every scored position. No. 91 supplied no values. Its planned test failed. After changing the pairing, two transcriptions gave the same order. Its reserve had prior exposure.",
     "contribution": [
       "key recovered",
       "transcription"
@@ -332,11 +351,11 @@
         "reading": "Kopp/ru.txt",
         "translation": "Kopp/en.txt",
         "clear_markup": "⟨⟩",
-        "summary": "Something is being held up. References to a bureau and a newspaper suggest a staffing problem. The inner address, names and title are conjectural.",
+        "summary": "Work is being held up. The message mentions a bureau, a newspaper, Russia and a hospital. The names and the proposed staffing problem are uncertain.",
         "note": "Estimated prose spans. Every bracketed word is a hole. Clear text and service material are excluded.",
         "cipher_words": 50,
-        "holes": 44,
-        "read_share": 0.12
+        "holes": 41,
+        "read_share": 0.18
       },
       {
         "doc": "74",
@@ -373,8 +392,8 @@
         "summary": "Kopp mentions marks and the Berlin cash office. A request for funds and a second appeal concerning travel are candidate interpretations. The encrypted names are uncertain.",
         "note": "Estimated prose spans. All connections in the reconstruction are candidate interpretations. Only unbracketed words agreed by both transcriptions under the conservative sign test count. The literal и in берлинскои represents й.",
         "cipher_words": 67,
-        "holes": 53,
-        "read_share": 0.208955
+        "holes": 52,
+        "read_share": 0.223881
       }
     ],
     "gaps": [
@@ -389,9 +408,9 @@
         "detail": "The typescript loses figures at interference and under an overstrike. No other reception fixes their extent or the empty column."
       },
       {
-        "item": "Kopp, pairs 53 and 54",
+        "item": "Kopp, 75548 at line 4 group 4",
         "blocker": "illegible",
-        "detail": "Heavy type obscures 3 versus 5. Neither context nor the other copies identify the intended digits throughout."
+        "detail": "The third digit could be 3 or 5. The impressions merge. No other copy resolves the disputed pair at position 129."
       },
       {
         "item": "74, broken sequence and ending",
@@ -414,39 +433,39 @@
         "detail": "No surviving table or matching clear text resolves the amount, weak signs, names, address or instructions. Short words cannot decide between alternatives."
       }
     ],
-    "fraction_read": 0.2342857142857143,
+    "fraction_read": 0.2571428571428571,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "41/175 estimated prose spans in 1314/ru.txt, Kopp/ru.txt and 91/ru.txt, measured by replay.py. All bracketed words count as holes. No. 74 is decoded only and excluded (6/89).",
+    "fraction_read_source": "45/175 estimated prose spans in 1314/ru.txt, Kopp/ru.txt and 91/ru.txt, measured by replay.py. All bracketed words count as holes. No. 74 is decoded only and excluded (6/89).",
     "validation": {
       "date": "2026-12-15",
       "model": "ru-dvp-vi",
       "file": "validation.tsv",
-      "tokens": 1574,
-      "types": 45,
-      "tokens_per_type": 34.98,
-      "score": -2.75,
+      "tokens": 1577,
+      "types": 42,
+      "tokens_per_type": 37.55,
+      "score": -2.658,
       "nulls": {
         "random keys": {
           "n": 200,
-          "mean": -4.477,
+          "mean": -4.482,
           "sd": 0.086,
-          "max": -4.216,
-          "z": 20.1,
+          "max": -4.272,
+          "z": 21.3,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -3.691,
-          "sd": 0.013,
-          "max": -3.675,
-          "z": 74.9,
+          "mean": -3.738,
+          "sd": 0.02,
+          "max": -3.721,
+          "z": 54.4,
           "p": 0.1429
         }
       },
-      "power": -3.696,
+      "power": -3.683,
       "verdict": "pass",
-      "notes": "All four streams at fixed orders with the historical encoding of 39 as х. The pooled control is weak (−3.717, z 1.6). No individual control passed. The earlier three-stream control passed, so the validator alone cannot establish the reading."
+      "notes": "All four corrected streams at fixed orders with 39 encoded as х. The pooled artificial control is underdetermined (−3.769, refit z 0.4). No individual control passed. The original three-stream control passed, limiting what this test establishes."
     },
     "class": "read in part"
   }
