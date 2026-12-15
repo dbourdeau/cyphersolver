@@ -1,0 +1,324 @@
+{
+  "schema_version": 1,
+  "target": "sirius1921",
+  "title": "SIRIUS · Chicherin to Kerzhentsev in Stockholm, 20 and 25 March 1921 (7098 and part of 669)",
+  "documents": [
+    {
+      "id": "7098",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH I.301.8.655/4, PDF pp. 79–81, no. 643, catalogue 7098",
+      "date": "25 March 1921",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Moscow to Stockholm",
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 178,
+        "unit": "code groups",
+        "measured": true,
+        "file": "7098/cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://web.archive.org/web/20200703143502id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_655_4.pdf#page=79",
+        "notes": "Visible five-digit groups including checks. Clear matter in angle brackets. Inferred losses excluded."
+      }
+    },
+    {
+      "id": "S25",
+      "read": "read in part",
+      "shelfmark": "NARA RG 59, 861.00, M316-041-0543, digital copy RG 64, part of catalogue 669",
+      "date": "20 March 1921",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Moscow to Stockholm",
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 98,
+        "unit": "code groups",
+        "measured": true,
+        "file": "S25/cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-041/M316-041-0543.jpg",
+        "notes": "Visible five-digit groups including checks. Clear matter in angle brackets. Inferred losses excluded."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "transposition"
+    ],
+    "summary": "A Russian homophonic alphabet in digit pairs, transposed by whole columns in a separate order for each dispatch.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 55,
+    "digit_groups": {
+      "width": "5",
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "unknown",
+    "word_division": "none",
+    "notes": "The five-figure spacing is for transmission. The 55 distinct complete pairs include eight without an assignment. The last zero of 7098 is fill."
+  },
+  "conditions": {
+    "attack": "ciphertext-only",
+    "prior_solution": {
+      "exists": "unknown",
+      "used": false,
+      "where": "No matching publication located. HW 12, RG 457 and foreign ministry files remain unchecked at document level."
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context"
+    ],
+    "human_role": "Craig Vander Galien reviewed this reading.",
+    "models": [
+      "OpenAI Codex",
+      "Google Gemini"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-15",
+      "kind": "transcription",
+      "what": "Set aside the final 16 visible groups of 7098. After a crop showed three border groups, exclude them from scoring. Use all visible S25 groups for development.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "hypothesis",
+      "what": "A core restricted to low numbers omitted frequent signs. The reported two or three missing groups in S25 proved insufficient.",
+      "result": "failed",
+      "technique": [
+        "frequency analysis",
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "solver",
+      "what": "Extend the trial alphabet with 40, 63, 75 and 97. Fit ragged columns and substitution by Russian language scores. Split homophones in 7098 contexts.",
+      "result": "worked",
+      "technique": [
+        "simulated annealing",
+        "contextual inference",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "prediction",
+      "what": "Freeze guesses, assignments and order locally. Score 31 of 32 predictions at the unexposed end of 7098.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "solver",
+      "what": "Transfer the table. Vary the S25 gap and endpoints. Correct an exploratory restart that could change assignments, repeat with a fixed table and retain the 19-column order.",
+      "result": "partial",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "control",
+      "what": "Refit shuffled versions and test planted orders. The length of S25 remains ambiguous.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "reading",
+      "what": "Internal blind retranscription resolves 38 masks and corrects four other digits. Apply the raised 92. Six S25 conflicts remain.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "verification",
+      "what": "Validate all pairs at the stated orders with DVP VI. Compare the fixed substitutions with shuffled refits and the artificial control.",
+      "result": "worked",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ]
+    }
+  ],
+  "outcome": {
+    "key": "partial",
+    "key_file": [
+      "key.tsv",
+      "orders.json"
+    ],
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Recovered the 20-column order and Russian homophones from the figures. Transferred the table to the 19-column message. No period key or matching plaintext supplied the values.",
+    "key_evidence": "Local seal on 7098, 31 of 32 predicted letters. Blind retranscription of the S25 masks, 28 of 32 proposed letters including 28 of 29 assigned. The S25 order used its visible text.",
+    "contribution": [
+      "key recovered",
+      "transcription"
+    ],
+    "verification": [
+      "matched control",
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-15",
+        "note": "AI-assisted transcription, recovery of the substitution and orders, readings and translations."
+      },
+      {
+        "who": "bourdeau",
+        "role": "identification",
+        "date": "2026-12",
+        "note": "Identified the distinct Stockholm dispatches in catalogue 7098 and the M316 series under 669."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "7098",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2454 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-15",
+          "note": "Read the Russian as Russian; replay.py and _replay.py --check reproduce 59/116 words with no unmarked change; validate_ru.py passes (-3.491 vs best shuffled refit -3.475) and the control fails as stated; 59% of 69 words literal; the opening list of consular, postal, trade and shipping clauses and the question on Norway build as one text; compared nothing against the Polish scan (not opened), the 31/32 prediction test is the author's record."
+        },
+        "label": "7098 · 25 March 1921 · CAW-WBH I.301.8.655/4, PDF pp. 79–81, no. 643, catalogue 7098",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "7098/cipher.txt",
+        "decryption": [
+          "7098/literal.txt",
+          "7098/pairs.tsv"
+        ],
+        "reading": "7098/ru.txt",
+        "translation": "7098/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "Chicherin asks about better terms from Norway, then mentions Aschberg’s steamer purchase and Russian workers in Denmark.",
+        "note": "Estimated word divisions. Count each bracketed word once. Clear headings and paragraph signals excluded.",
+        "cipher_words": 69,
+        "holes": 28,
+        "read_share": 0.594203
+      },
+      {
+        "doc": "S25",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2454 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-15",
+          "note": "Read the Russian as Russian; replay.py and _replay.py --check reproduce 59/116 words with no unmarked change; validate_ru.py passes (-3.491 vs best shuffled refit -3.475) and the control fails as stated; 38% of 47 words literal, most words in [?]; the question about copies of Litvinov's draft and the Norwegian note builds, but the 19-column order was chosen with the phrases in view (NOTES). Compared the first 8 lines of NARA M316-041-0543 with the tape: agree, including the raised 92."
+        },
+        "label": "S25 · 20 March 1921 · NARA RG 59, 861.00, M316-041-0543, digital copy RG 64, part of catalogue 669",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "S25/cipher.txt",
+        "decryption": [
+          "S25/literal.txt",
+          "S25/pairs.tsv"
+        ],
+        "reading": "S25/ru.txt",
+        "translation": "S25/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "Chicherin asks about copies of Litvinov’s draft and favours talks in Stockholm over a journey to Norway.",
+        "note": "Estimated word divisions. Count each bracketed word once. Clear headings and paragraph signals excluded.",
+        "cipher_words": 47,
+        "holes": 29,
+        "read_share": 0.382979
+      }
+    ],
+    "gaps": [
+      {
+        "item": "7098, eleven absent groups and group 155",
+        "blocker": "illegible",
+        "detail": "The strip gap after 81 and the blot in 26?15 have no clearer parallel."
+      },
+      {
+        "item": "7098, four anomalous pairs and the notice period",
+        "blocker": "no-key-material",
+        "detail": "No second copy decides the intended letters, 74 or 96. The source breaks off after за счет."
+      },
+      {
+        "item": "S25, interference and last two inferred pairs",
+        "blocker": "illegible",
+        "detail": "Lost groups leave the order of two columns and the 275–277 span unresolved. The first digit of the clear serial is uncertain."
+      },
+      {
+        "item": "S25, six conflicts and seven open pair values",
+        "blocker": "no-key-material",
+        "detail": "No period table or parallel settles the conflicts, 33, 37, 43, 52, 60, 67 or 88. The expansion of норпра remains uncertain."
+      }
+    ],
+    "fraction_read": 0.508621,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "59/116 cipher words with estimated divisions, measured in the Russian texts by replay.py. Count every supply, repair and doubtful word as a hole.",
+    "validation": {
+      "date": "2026-12-15",
+      "model": "ru-dvp-vi",
+      "file": "validation.tsv",
+      "tokens": 658,
+      "types": 47,
+      "tokens_per_type": 14.0,
+      "score": -2.072,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -4.438,
+          "sd": 0.127,
+          "max": -4.04,
+          "z": 18.7,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.491,
+          "sd": 0.013,
+          "max": -3.475,
+          "z": 108.2,
+          "p": 0.1429
+        }
+      },
+      "power": -3.491,
+      "verdict": "pass",
+      "notes": "Both entire streams at fixed orders. Unassigned pairs, losses and the boundary split the DVP VI four-letter windows. No editorial words. The artificial control failed."
+    },
+    "class": "read in part"
+  }
+}

@@ -147,15 +147,44 @@
     "notes": "Verified against the published transcription. See print.txt for the notice and transcription.txt for cipher spans grouped by word."
    },
    "read": "read"
+  },
+  {
+   "id": "7237",
+   "shelfmark": "Le Figaro, Paris, 1884-01-19, personal notices, 18840119-U, catalogue 7237.",
+   "year": 1884,
+   "date": "1884-01-19",
+   "country": "France",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Reinhard (aureleindicia), partial reading with 18840119-U linked in NOTES.md; Daniel Navarro Leiva, full reading with the same key (linked in NOTES.md)."
+   },
+   "length": {
+    "tokens": 37,
+    "distinct": 18,
+    "unit": "symbols",
+    "measured": true,
+    "file": "notices/7237/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1884/18840119-U.jpg",
+    "image_quality": "fair",
+    "notes": "Transcription by David Oranchak (issue #2307); the crop was opened and compared by the maintainers' PR review (AI agent), who found it equal; not opened again for this folder. The first sign of the third group is printed o and read as the digit 0 (l)."
+   },
+   "read": "read in part"
   }
  ],
  "system": {
   "types": [
    "monoalphabetic"
   ],
-  "summary": "Table 42b and its extension 42bis. In the latter, a gives G. The five readings use the digit 0 for L where it occurs. The single initial printed before each body stays outside the key.",
+  "summary": "Table 42b and its extension 42bis. In the latter, a gives G. The five French readings use the digit 0 for L where it occurs. The English notice 7237 adds four 42bis signs (d = k, g = y, h = w, l = x) that the French notices do not use; its printed o is the digit 0. The single initial printed before each body stays outside the key.",
   "symbol_kind": "digits and letters",
-  "distinct_symbols": 20,
+  "distinct_symbols": 24,
   "diacritics": {
    "used": false
   },
@@ -188,7 +217,8 @@
   "human_role": "Andrew Aymeloglu requested the verification and submission. No human sign check claimed.",
   "models": [
    "OpenAI Codex (GPT-6), comparison with scans, scripts, counts and translations",
-   "Gemini 4 Neon, blind transcription and review"
+   "Gemini 4 Neon, blind transcription and review",
+   "Claude Opus 5.5 (David Oranchak), transcription of notice 7237 and an independent re-derivation of the table"
   ],
   "tools": [
    "Python 3",
@@ -196,7 +226,7 @@
    "Cyphersolver repository checks"
   ],
   "first_date": "2026-12-12",
-  "last_date": "2026-12-12"
+  "last_date": "2026-12-14"
  },
  "solution": [
   {
@@ -228,6 +258,21 @@
     "language-model scoring"
    ],
    "what": "Statistical validation (docs/_validate.py): 190 tokens, 34 types, fr-modern order 4: reading -2.287 per letter; random keys -7.087 (z 7.1); key annealed onto shuffled ciphertext best -3.106 (mean -3.314, z 6.1); annealer on the real text -2.778. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "transcription",
+   "what": "Notice 7237 (1884-01-19, U), submitted by David Oranchak in issue #2307 with Claude Opus 5.5: transcribed 'U 58bc he orj6 700 t786 5 he 4750g b73d c6lf h66d.' The maintainers' PR review compared it with the Muller crop (1294x85, opened) and found it equal. Navarro Leiva notes that the printed o is a misprint of the digit 0.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Applied the published 42bis table to 7237: impn wr love all same i wr daily pack next week. Fourteen signs coincide with 42bis in this folder; four (d = k, g = y, h = w, l = x) are added to key.tsv from the same table as Reinhard's reading of the notice (partial, with impn open) and Navarro Leiva's full reading require them. Counted by the folder's rule, impn and the two cut-off wr are holes (three, over the two-hole floor), so 7237 counts as read in part: 8 of 11 words. Oranchak's re-derivation of the table from OCR of 165 sibling notices (8 of 8 restarts equal to Muller's table, in his report; the work files are not in this repository) and his proposal that the printed c of 58bc is a misprint of e (58be = impr, [imprudent]) are recorded, not counted.",
    "result": "worked"
   }
  ],
@@ -262,7 +307,7 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.287; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.778"
   },
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
   "method": "read from existing decipherment",
   "first_break": false,
@@ -274,10 +319,10 @@
    "key confirms",
    "statistical test"
   ],
-  "fraction_read": 0.823529,
+  "fraction_read": 0.806452,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "42 of 51 cipher words. Count each bracketed word as one hole. Exclude clear text.",
+  "fraction_read_source": "50 of 62 cipher words: 42 of 51 in the five French notices and 8 of 11 in 7237. Count each bracketed word as one hole. Exclude clear text.",
   "key_file": "key.tsv",
   "key_evidence": "Published tables linked in NOTES.md. The key file lists only the signs encountered.",
   "provenance": "mixed",
@@ -305,6 +350,13 @@
     "role": "key or decipherment used",
     "source": "https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/CATALOGUE.md",
     "note": "Published the transcription, key and reading used here."
+   },
+   {
+    "who": "oranchak",
+    "role": "transcription",
+    "date": "2026-12-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2307",
+    "note": "transcribed notice 7237 (U, 19 Jan 1884) and applied Muller's table to it, with Claude Opus 5.5; his own re-derivation of the table from OCR of 165 sibling notices agreed with it (an independent check made after the table was published; work files in his repository, not reproduced here)"
    }
   ],
   "texts": [
@@ -432,6 +484,31 @@
     "read_share": 0.818182,
     "note": "9/11 cipher words, 2 holes. Short-text floor used.",
     "floor_used": true
+   },
+   {
+    "doc": "7237",
+    "label": "7237 · 1884-01-19",
+    "state": "read in part",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2307 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-14",
+     "note": "Applied the table to the transcription of the issue and the crop (1294x85, opened by the reviewer): impn wr love all same i wr daily pack next week; ten of eleven groups give words or cut-offs, the first is a hole. The same reading is in Reinhard's CATALOGUE.md (partial, impn open) and in Navarro Leiva's repository. B."
+    },
+    "language": "en",
+    "transcription": "notices/7237/transcription.txt",
+    "decryption": "notices/7237/decryption.tsv",
+    "reading": "notices/7237/reading.txt",
+    "translation": "notices/7237/english.txt",
+    "summary": "[Imprudent] to write. Love all the same. I write daily. Pack next week.",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 11,
+    "holes": 3,
+    "read_share": 0.727273,
+    "note": "8/11 cipher words, 3 holes (impn, wr, wr); over the two-hole short-text floor, so counted as read in part.",
+    "floor_used": false
    }
   ],
   "gaps": [
@@ -453,6 +530,10 @@
    },
    {
     "item": "7249 tenv → [T’envoie], souv → [souvenir].",
+    "blocker": "too-short"
+   },
+   {
+    "item": "7237 impn → [imprudent] (Oranchak proposes 58be for the printed 58bc, impr), wr → wr[ite] twice.",
     "blocker": "too-short"
    }
   ]

@@ -264,7 +264,14 @@
     "note": "the interlinear decipherment written in Stockholm above each cipher row",
     "date": "1764",
     "source": "https://lbiiif.riksarkivet.se/arkis!R0003897/manifest"
-   }
+   },
+    {
+      "who": "williamsv",
+      "role": "key corrected",
+      "note": "bare Duplicat 0041L transcribed, second held-out test and key v2, with Google Gemini and Claude",
+      "date": "2026-12-13",
+      "source": "https://github.com/dbourdeau/cyphersolver/pull/2251"
+    }
   ],
   "gaps": [
    {
@@ -275,7 +282,7 @@
    {
     "item": "the unglossed Duplicats and any bare cipher in R0003897",
     "blocker": "workable",
-    "detail": "the contributor's audit by 24-up contact sheets reports every unglossed Duplicat as a copy of a glossed original; checked here only for N:o 3 (0016 against 0019, same cover and address lines); layout and headings are confirmed by contact sheets, not code for code. Sample the twins before relying on it."
+    "detail": "all 21 reported as copies of glossed originals; three pairs sampled code for code by a contributor (13 Dec 2026), 0038L/0041L checked in part by the contributor with Claude (13 Dec 2026); the v1 key passes on bare 0041L (SM 0.870, bar 0.80); no bare-only dispatch is known in R0003897"
    },
    {
     "item": "the 1763 key with Celsing's draft to Ekeblad (SE/RA/721512/II/II)",
