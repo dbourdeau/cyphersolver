@@ -132,6 +132,10 @@ emended in the count.
 - 99 (p2 line 6, group 7) - read: 99; checked: image, decode, transcription; a stroke from the line above crosses it; blind reader 3: 99 (49 not excluded); b fits responsables.
 - 83 (p2 line 3, group 12) - read: 83; checked: image, decode, transcription; second figure small; h fits aprehendido.
 
+## Image check (issue 2236, 14 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all internal) checked all 20 body lines (211 groups: 141 on page 1, 70 on page 2) against `key.tsv`: his first-pass choices matched 210 of 211, and he agrees with the published 83 (p2 line 3, group 12). His table equals the committed transcription line by line (the 141 + 70 = 211 groups recounted here). On p1 line 2, group 14 he leaves 97 against 17 or 47 open, as above; whether the image gives "fraguado" or "Irapuato" he does not resolve either. No key or reading change. His "human review" is his own check with AI tools, not a second independent reader.
+
 ## Remaining gaps
 
 - descubriose, religión, procedido, aprehender, denuncian, Antonio (one wrong group each) - blocker: no-key-material; three readers agree on the groups; the key is rebuilt, so the one-digit slip rule does not apply, and no period key or other telegram in this key has been found.

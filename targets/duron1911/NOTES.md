@@ -49,6 +49,10 @@ A simple shift on a Spanish alphabet of **29 signs, with ch, ll, ñ and w**: a b
 - [x] key-rebuild: free substitution anneal, then every shift on six alphabets: one key only (29 signs, +22); two methods on the same 107 signs, not two tests
 - [x] retry: the doubtful groups (danlel, ladak, the spacing of VJLLL LYJXY, the four cipher n) retried against the key and the sense, and regraded
 
+## Image check (issue 2237, 14 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all internal) read the whole telegram (3 lines, 115 letters = 107 signs, a 29-sign alphabet with ll as one sign) with plain = cipher + 7 and gets the output of `dudout/decryption.txt`, including "danlel" for {Daniel} and the doubtful ladak. Reproduced here from the typed text in `dudout/transcription.txt`: the same 115 letters, 107 signs and output. He lists the five cipher-n positions that can be t or u (Gmvnc, nwcmc, yntht, ktlln, ntfym): the same five that `decryption.txt` marks (the earlier count was four). The scan was not opened in this check. No key or reading change; the key rule stays not validated (too short).
+
 ## Credits
 
 Brice Dudout's project (AI agents, directed by Brice Dudout): transcription, the preregistered protocol and measure, key recovery, reading and translation. Catalogue 1462 and the pointer to the key cards CMXV.16.1557.1 and the typed list 1795.1: Daniel Bourdeau. The CEHM (Fundación Carlos Slim) holds the original.
