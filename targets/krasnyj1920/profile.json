@@ -157,7 +157,15 @@
         "cipher_words": 38,
         "holes": 12,
         "read_share": 0.684211,
-        "note": "Estimated word boundaries. Each doubtful, supplied or excluded word counts as one hole. See words.tsv."
+        "note": "Estimated word boundaries. Each doubtful, supplied or excluded word counts as one hole. See words.tsv.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2322 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-15",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Short staff report read as sentences from texts/790/ru.txt and en.txt: 'Radio communications as of 22 hours, 11 November' followed by two lists of numbers joined by dashes, signed 'radio chief Zamkov'. 26/38 strict words, but 19 are numerals; the address and the list labels are bracketed. Only the frame is prose; the claim of the PR is correspondingly small. Scans not re-read; replay.py reproduced 26/38."
+        }
       }
     ],
     "fraction_read": 0.684211,
