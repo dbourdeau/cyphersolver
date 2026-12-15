@@ -204,10 +204,17 @@ btv1b9001053r, views 331-332). Claude checked them on the image and kept only th
     CL, reader 1). The decode of 70 28 47 88 28 82 gives « letres ».
   - Controls: « Villeroy » 2 of 2, « aussy » 2 of 2, « retirent » Can't tell (reader 1).
 
-Applied: « son [?edit] a premier de son [?retour] » → « lon luy a promis de son revenir » (« lon » and « promis » are
-Claude's reading of the same line, not blind-tested; « son » kept), and « [?des lettres] » → « des lettres ». English
-updated to match. f. 167 interlinear entry: 397 words, 20 holes = 0.952 (`v10_relabel.measure`; was 393 / 24 = 0.942).
-The state is left for the maintainers.
+- Readers: reader 1 is William L. L. Williams V. Reader 4 is a family member (unnamed) who had not seen sheet CL.
+  Reader 2 (sheet LB) is another family member (unnamed), not reader 1. The keys for CL2 and CLW were re-issued (a box
+  moved) before any answers came back; both versions are in `williams_blindcheck_20261214/keys/`.
+- Second round, 15 Dec 2026 (sheet LB, reader 2, `williams_blindcheck_20261215/`; key stored with its SHA-256 before the
+  sheet went out; shared with latakia1947): « lon » chosen blind (options son / lon / bon); « promis » answered Can't
+  tell (options premier / pareil / promis). Controls on the same sheet 3 of 3.
+
+Applied: « son [?edit] a premier de son [?retour] » → « lon luy a [?promis] de son revenir » (« luy », « revenir » and
+« lon » chosen blind; « promis » not settled by a blind reader and bracketed; « son » kept), and « [?des lettres] » →
+« des lettres ». English updated to match. f. 167 interlinear entry: 396 words, 21 holes = 0.947 (`v10_relabel.measure`;
+was 393 / 24 = 0.942), under the 95% bar, so read in part stays. The state is left for the maintainers.
 
 ## Remaining gaps
 
