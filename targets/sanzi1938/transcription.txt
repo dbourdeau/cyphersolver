@@ -1,0 +1,37 @@
+# sanzi1938: transcription of the three worked examples of the 三字密碼 ("three-character code")
+# Source: Academia Historica (國史館), Chiang Kai-shek papers 002-080102-00083-004 (陸軍後勤（八）), 40 images,
+# item dated 31 Oct 1938. Read on the viewer images on 14 Dec 2026 (Taipei 15 Dec) at reading size.
+# Image numbers are the viewer's P.n. Handwritten throughout (brush for the instructions, pen for the examples).
+#
+# Format of the example lines:
+#   EX <n> | clear <characters> | plain <4-digit standard telegraph codes as written> |
+#   quotient <as written> | remainder <電晶 as written> | page <商數表 page> | table <table on that page> |
+#   section <digits of the quotient table section> | key <8-digit 電鑰 as written>
+# Everything on an EX line is as written on the image. Notes after "##" are ours.
+EX 1 | clear 國家至上 | plain 0948 1367 5267 0006 | quotient 94823157582 | remainder 7588 | page 2 | table 5 | section 11 | key 34268693
+## P.5. The dividend is written 948136752670006 (the four codes run together, leading zero dropped).
+## "發電時以 25 7588 34268693" with arrows: 2 = 商數表頁數, 5 = 商數表頁內表數, 7588 = 電晶, 34268693 = 代商數.
+## The B part of P.5 multiplies back: 94823157582 x 9999 + 7588 = 948136752670006 -> 0948 1367 5267 0006 國家至上.
+EX 2 | clear 抗戰建國 | plain 2123 2069 1696 0948 | quotient 212341925888 | remainder 6836 | page 3 | table 4 | section 12 | key 52036999
+## P.6. Dividend written 2123206916960948. "如上法找出商數例如第三頁第四表之52036999八碼為代表".
+## Receive side on P.6 multiplies back and adds 6836: 2123206916960948 -> 2123 2069 1696 0948 抗戰建國 (電文二完).
+EX 3 | clear 擁護蔣總裁 | plain 2340 6233 5592 4920 5932 | quotient 2340857441669087 | remainder 5019 | page 1 | table 5 | section 16 | key 52770198
+## P.7. Dividend written 23406233559249205932. "如上法找出商數例如第一頁第五表之52770198八碼為代表".
+## Receive side multiplies back and adds 5019: 23406233559249205932 -> 擁護蔣總裁 (電文三完).
+#
+# The quotient table (商數表), P.8-P.40, as seen:
+# P.8 cover 商數表 極密. P.9 商數表說明 (instructions; the three examples are repeated there as A 十一位商數
+#   94823157582 -> 第二頁第五表之34268693, B 十二位商數 212341925888 -> 第三頁第四表之52036999,
+#   C 十六位商數 2340857441669087 -> 第一頁第五表之52770198).
+# Each page holds six tables, numbered (1)(2)(3) down the left and (4)(5)(6) down the right.
+# Each table: column heads 1 to 8 (行); row labels 1 2 3 4 5 6 7 8 9 0 (列).
+# Column 1 holds the part of the quotient above the millions, one value per row, ten consecutive values per table.
+# Columns 2-8 hold one digit per row. On every page read at reading size (P.10, P.11, P.12, P.21, P.31 and the
+#   table of P.23 used below) the digits in columns 2-8 run 0 1 2 3 4 5 6 7 8 9 down rows 1 2 3 4 5 6 7 8 9 0;
+#   on several later pages (e.g. P.23 tables 1-3) columns 2-8 are left blank (seen at lower size only).
+SECTION 11 | images P.10-P.20 (section pages 1-11) | page 1 table 1 row 1 = 9380 | P.11 page 2 table 5 rows 1-0 = 9480-9489
+SECTION 12 | images P.21-P.30 (section pages 1-10) | page 1 table 1 row 1 = 21080 | P.23 page 3 table 4 rows 1-0 = 21230-21239
+SECTION 16 | images P.31-P.40 (section pages 1-10) | page 1 table 1 row 1 = 234085700 | P.31 page 1 table 5 rows 1-0 = 234085740-234085749
+## Column-1 values seen on the read pages run on by ten per table in the order (1)(2)(3)(4)(5)(6), and on by sixty
+## per page (P.10 9380-9439, P.11 9440-9499; P.21 21080-21139, P.22 21140-21199, P.23 21200-21259; P.31
+## 234085700-234085759). Later pages were seen only at low size and are not transcribed.

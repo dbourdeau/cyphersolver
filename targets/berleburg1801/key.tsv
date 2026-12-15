@@ -1,0 +1,31 @@
+# berleburg1801, system A key. kind: letter = a number of the letter cipher (used by scripts/decode_a.py);
+# code = a word-code triplet or bare number (NOT used by the decode; values from context are applied, marked, in reading.md).
+# Origin of the 19 letters: frozen 9 Nov 2026 from the attack portion only (views 006, 007 left, 009; measurement/KEY.json),
+# before the one held-out measurement; reproduced on 14-15 Dec 2026 by an independent blind run (images only) whose ordered-key
+# search on 006-008 ranked this key first of 657,800 monotone keys. The numbers follow the alphabet (110 a ... 320 z).
+code	value	kind	status	occurrences	evidence
+110	a	letter	sure	25	habe, alle, Handlung
+111	b	letter	sure	8	habe, eben, begehrt
+112	c	letter	sure	13	gleich, solche; also k (staercsten = stärksten)
+113	d	letter	sure	16	die, sind, anders
+114	e	letter	sure	70	most frequent sign; eben, eine
+115	f	letter	probable	6	hoffen, auf, Opfer, Einfluss
+180	g	letter	sure	18	-ung, gleich, begehrt
+181	h	letter	sure	24	habe, thun, erhalten
+190	i	letter	sure	35	die, eine; also j (iaehrigen = jährigen); ui = ü
+192	l	letter	sure	18	alle, solche, erhalten
+193	m	letter	probable	3	Remuneration; Moment on 009
+196	n	letter	sure	49	-en, sind, Personen
+198	o	letter	sure	10	solche, hoffen, Opfer
+200	p	letter	probable	2	Personen, Opfer (2 occurrences)
+214	r	letter	sure	27	erhalten, dieser, bringen
+216	s	letter	sure	26	sind, dieser, solche
+300	t	letter	sure	18	thun, erhalten, izt
+312	u	letter	sure	26	u, v and w: thun, auf, Anweisung, Auszahlung, werde (009)
+320	z	letter	sure	9	zu, Zusage, Auszahlung, izt, Einfluss
+13,4,3	zu	code	probable	8	context: 5 times before an infinitive (erfüllen, thun, erhalten, bringen) and before Erreichung
+4,13,4	ich	code	to be checked	4	context only: "eben habe _ die ...", "_ habe", "_ ... anders anrathen"; 007g-10 read 4,13?,4
+86,5,2	?	code	unresolved	3	next to the French words assuré / Prouver / prouvé on the page (auxiliary, or those words gloss it): not settled
+81	?	code	unresolved	1	bare number before "caralin" (Carolin, a gold coin): an amount?
+91	?	code	unresolved	2	bare number before "caralin" and after "eine Anweisung auf <<90,6,6>>": an amount?
+other triplets	?	code	unresolved		about 45 distinct triplets a,b,c (a 1-158, b 2-20, c 1-9): page/line/word of a book or table? source not found
