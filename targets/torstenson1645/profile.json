@@ -1,559 +1,598 @@
 {
- "schema_version": 1,
- "target": "torstenson1645",
- "title": "Lennart Torstenson, Alexander Erskein, George I & Sigismund Rákóczi, and the Secret Franco-Transylvanian Treaty (Riksarkivet R0001382, June-July 1645): zero-anchor ciphertext-only break of a 115-symbol German/Latin homophonic cipher (111/115 recovered), validated on two independent RFC 3161 holdouts (German 084R z=+23.38; Latin 079R z=+23.86)",
- "documents": [
-  {
-   "id": "bil26_torstenson_084R_holdout",
-   "read": "read",
-   "shelfmark": "Stockholm, Riksarkivet, Skrivelser till Kristina och förmyndarregeringen för henne, SE/RA/1133/1133.08/~/17 (1645), image series R0001382, enclosure Bil. N:o 26, image 00084 right (closing page, held-out test v1)",
-   "date": "1645-07-10",
-   "year": 1645,
-   "country": "Sweden",
-   "route": "Lennart Torstenson (camp before Brno) -> Prince George I Rákóczi (copy enclosed to Queen Christina)",
-   "places": {
-    "from": "Brno (Feldlager vor Brünn)",
-    "to": "Stockholm"
-   },
-   "language": "German",
-   "cleartext_in_document": "interspersed",
-   "pages": 1,
-   "plaintext": {
-    "location": [
-     "none"
-    ],
-    "source": "Entirely bare cipher (no interlinear or marginal glosses). Held out untouched until key_v1.tsv and transcription_084R.txt were frozen with DigiCert RFC 3161."
-   },
-   "length": {
-    "tokens": 464,
-    "distinct": 93,
-    "unit": "code groups",
-    "measured": true,
-    "file": "transcription_084R.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "Riksarkivet IIIF full-resolution scan R0001382_00084 (lbiiif.riksarkivet.se)",
-    "image_quality": "good",
-    "notes": "Two independent blind AI readers (transcription_084R_pass1.txt and transcription_084R_pass2.txt; no human palaeographer checked the signs) agreed on 462/464 groups (99.57%); 2 disagreements (H14 tok 10: 51; H20 tok 14: 67) adjudicated on 5x crops before applying any key."
-   }
-  },
-  {
-   "id": "bil26_torstenson_083R_084L",
-   "read": "read",
-   "shelfmark": "Stockholm, Riksarkivet, SE/RA/1133/1133.08/~/17 (1645), image series R0001382, enclosure Bil. N:o 26, images 00083 right and 00084 left",
-   "date": "1645-07-10",
-   "year": 1645,
-   "country": "Sweden",
-   "route": "Lennart Torstenson (camp before Brno) -> Prince George I Rákóczi (copy enclosed to Queen Christina)",
-   "places": {
-    "from": "Brno (Feldlager vor Brünn)",
-    "to": "Stockholm"
-   },
-   "language": "German",
-   "cleartext_in_document": "interspersed",
-   "pages": 2,
-   "plaintext": {
-    "location": [
-     "none"
-    ],
-    "source": "Entirely bare cipher (no interlinear or marginal glosses). Used in training corpus for zero-anchor blind simulated annealing."
-   },
-   "length": {
-    "tokens": 910,
-    "distinct": 96,
-    "unit": "code groups",
-    "measured": true,
-    "file": "transcription_083R_084L.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "Riksarkivet IIIF full-resolution scans R0001382_00083 and _00084",
-    "image_quality": "good",
-    "notes": "Single-pass AI reader transcription from full-resolution crops; no human palaeographer checked the signs."
-   }
-  },
-  {
-   "id": "bil15_erskein_063L",
-   "read": "read",
-   "shelfmark": "Stockholm, Riksarkivet, SE/RA/1133/1133.08/~/17 (1645), image series R0001382, enclosure Bil. N:o 15, image 00063 left (dated 2 July 1645 on 00064R)",
-   "date": "1645-07-02",
-   "year": 1645,
-   "country": "Sweden",
-   "route": "Alexander Erskein (Transylvanian camp near Tyrnau) -> Lennart Torstenson",
-   "places": {
-    "from": "Tyrnau (Trnava / Drnfa)",
-    "to": "Brno"
-   },
-   "language": "German",
-   "cleartext_in_document": "interspersed",
-   "pages": 1,
-   "plaintext": {
-    "location": [
-     "none"
-    ],
-    "source": "Entirely bare cipher on image 63 left. Used in training corpus for zero-anchor blind simulated annealing."
-   },
-   "length": {
-    "tokens": 442,
-    "distinct": 92,
-    "unit": "code groups",
-    "measured": true,
-    "file": "transcription_063L.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "Riksarkivet IIIF full-resolution scan R0001382_00063",
-    "image_quality": "good",
-    "notes": "Single-pass AI reader transcription from full-resolution crops; no human palaeographer checked the signs."
-   }
-  },
-  {
-   "id": "bil15_erskein_063R",
-   "read": "read",
-   "shelfmark": "Stockholm, Riksarkivet, SE/RA/1133/1133.08/~/17 (1645), image series R0001382, enclosure Bil. N:o 15, image 00063 right (dated 2 July 1645 on 00064R)",
-   "date": "1645-07-02",
-   "year": 1645,
-   "country": "Sweden",
-   "route": "Alexander Erskein (Transylvanian camp near Tyrnau) -> Lennart Torstenson",
-   "places": {
-    "from": "Tyrnau (Trnava / Drnfa)",
-    "to": "Brno"
-   },
-   "language": "German",
-   "cleartext_in_document": "interspersed",
-   "pages": 1,
-   "plaintext": {
-    "location": [
-     "none"
-    ],
-    "source": "Entirely bare cipher on image 63 right. Used in training corpus for zero-anchor blind simulated annealing."
-   },
-   "length": {
-    "tokens": 492,
-    "distinct": 100,
-    "unit": "code groups",
-    "measured": true,
-    "file": "transcription_063R.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "Riksarkivet IIIF full-resolution scan R0001382_00063",
-    "image_quality": "good",
-    "notes": "Single-pass AI reader transcription from full-resolution crops; contains 3 rare 3-digit nomenclator codes (219, 220, 900); no human palaeographer checked the signs."
-   }
-  },
-  {
-   "id": "bil05_treaty_035",
-   "read": "read",
-   "shelfmark": "Stockholm, Riksarkivet, SE/RA/1133/1133.08/~/17 (1645), image series R0001382, enclosure Bil. N:o 5, image 00035 left and right (Franco-Transylvanian treaty, Articles I-III)",
-   "date": "1645",
-   "year": 1645,
-   "country": "Sweden",
-   "route": "Secret Franco-Transylvanian alliance treaty (enclosed by Torstenson to Queen Christina)",
-   "places": {
-    "from": "Transylvania / France",
-    "to": "Stockholm"
-   },
-   "language": "Latin",
-   "cleartext_in_document": "interspersed",
-   "pages": 2,
-   "plaintext": {
-    "location": [
-     "none"
-    ],
-    "source": "Entirely bare Latin cipher using the same 1..115 homophonic key plus word-dividing numeric nulls and nomenclator codes 209, 220, 6300, 8500."
-   },
-   "length": {
-    "tokens": 1236,
-    "distinct": 134,
-    "unit": "code groups",
-    "measured": true,
-    "file": "transcription_035_treaty.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "Riksarkivet IIIF full-resolution scan R0001382_00035",
-    "image_quality": "good",
-    "notes": "Single-pass AI reader transcription from full-resolution crops; includes scribal variant 140=e (9x, visually confirmed on 00035L_bot.png) and 12 single-use 4-digit word-dividing fillers; no human palaeographer checked the signs."
-   }
-  },
-  {
-   "id": "bil05_treaty_037",
-   "read": "read",
-   "shelfmark": "Stockholm, Riksarkivet, SE/RA/1133/1133.08/~/17 (1645), image series R0001382, enclosure Bil. N:o 5, image 00037 left and right (Franco-Transylvanian treaty, post-war security and annual campaigns)",
-   "date": "1645",
-   "year": 1645,
-   "country": "Sweden",
-   "route": "Secret Franco-Transylvanian alliance treaty (enclosed by Torstenson to Queen Christina)",
-   "places": {
-    "from": "Transylvania / France",
-    "to": "Stockholm"
-   },
-   "language": "Latin",
-   "cleartext_in_document": "interspersed",
-   "pages": 2,
-   "plaintext": {
-    "location": [
-     "none"
-    ],
-    "source": "Entirely bare Latin cipher using the same 1..115 homophonic key plus word-dividing numeric nulls and nomenclator codes 209, 6300."
-   },
-   "length": {
-    "tokens": 1284,
-    "distinct": 122,
-    "unit": "code groups",
-    "measured": true,
-    "file": "transcription_037_treaty.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "Riksarkivet IIIF full-resolution scan R0001382_00037",
-    "image_quality": "good",
-    "notes": "Single-pass AI reader transcription from full-resolution crops; no human palaeographer checked the signs."
-   }
-  },
-  {
-   "id": "bil23_sigismund_079R_holdout",
-   "read": "read",
-   "shelfmark": "Stockholm, Riksarkivet, SE/RA/1133/1133.08/~/17 (1645), image series R0001382, enclosure Bil. N:o 23, image 00079 right (second held-out Latin test v2)",
-   "date": "1645-07",
-   "year": 1645,
-   "country": "Sweden",
-   "route": "Prince Sigismund Rákóczi -> Lennart Torstenson (copy enclosed to Queen Christina)",
-   "places": {
-    "from": "Transylvanian camp",
-    "to": "Brno"
-   },
-   "language": "Latin",
-   "cleartext_in_document": "interspersed",
-   "pages": 1,
-   "plaintext": {
-    "location": [
-     "none"
-    ],
-    "source": "Entirely bare Latin cipher (zero glosses). Held out untouched until key_v2.tsv and dual-blind transcription_079R.txt were frozen with DigiCert RFC 3161."
-   },
-   "length": {
-    "tokens": 383,
-    "distinct": 89,
-    "unit": "code groups",
-    "measured": true,
-    "file": "transcription_079R.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "Riksarkivet IIIF full-resolution scan R0001382_00079",
-    "image_quality": "good",
-    "notes": "Two independent blind AI readers (transcription_079R_pass1.txt and transcription_079R_pass2.txt; no human palaeographer checked the signs) achieved 383/383 = 100.00% exact agreement (0 diffs). Four clerk slips (qactenus, iubta, eqites, bend) visually confirmed on 00079R_cipher.png."
-   }
-  },
-  {
-   "id": "bil29_30_holic_086R_088R",
-   "read": "read",
-   "shelfmark": "Stockholm, Riksarkivet, SE/RA/1133/1133.08/~/17 (1645), image series R0001382, enclosures Bil. N:o 29 (image 00086 right, dated Holíč 28 July 1645 on 00088L) and Bil. N:o 30 (image 00088 right)",
-   "date": "1645-07-28",
-   "year": 1645,
-   "country": "Sweden",
-   "route": "Prince George I Rákóczi (camp at Holíč) <-> Lennart Torstenson (copy enclosed to Queen Christina)",
-   "places": {
-    "from": "Holíč (Holič)",
-    "to": "Brno"
-   },
-   "language": "Latin, German",
-   "cleartext_in_document": "interspersed",
-   "pages": 2,
-   "plaintext": {
-    "location": [
-     "none"
-    ],
-    "source": "Entirely bare cipher using the same 1..115 homophonic key plus interspersed lowercase letter phrase-dividing nulls (472 tokens Latin on 086R; 675 tokens German on 088R)."
-   },
-   "length": {
-    "tokens": 1147,
-    "distinct": 121,
-    "unit": "code groups",
-    "measured": true,
-    "file": "transcription_086R_088R.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "Riksarkivet IIIF full-resolution scans R0001382_00086 and _00088",
-    "image_quality": "good",
-    "notes": "Single-pass AI reader transcription from full-resolution crops (472 tokens on 086R + 675 tokens on 088R, including 88 lowercase letter null tokens); no human palaeographer checked the signs."
-   }
-  }
- ],
- "system": {
-  "types": [
-   "homophonic",
-   "nomenclator"
-  ],
-  "summary": "23-letter German/Latin homophonic substitution table with 5 homophones per letter (1..115; 111 of 115 codes recovered = 96.5%, all 20 common letters 5/5 complete = 100 codes), plus 3- and 4-digit nomenclator codes (209=Austria, 220=Suecia, 6300=Hungaria, 8500=Corona confirmed; 219, 800, 900 proposed from context) and document-dependent word/phrase-dividing nulls (numeric 116..178 and 277..299 in Latin chancery copies 035/037/079R; lowercase letter strings in Holíč letters 086R/088R; no nulls in 083R-084R and 063L/R). German 'w' = doubled 'u' ('uu'); inline plain numerals (100̄, 1500, 600, 36).",
-  "symbol_kind": "digits",
-  "digit_groups": {
-   "width": "1-4",
-   "separation": "dots"
-  },
-  "distinct_symbols": 165,
-  "diacritics": {
-   "used": true
-  },
-  "homophones": {
-   "used": true
-  },
-  "nomenclator": {
-   "present": true
-  },
-  "nulls": {
-   "present": true
-  },
-  "key_order": "partly alphabetical",
-  "word_division": "partial",
-  "notes": "Mirrored odd/even low-high pairing across 1..115 (a: 7,9,111,113,115; z: 6,8,10,112,114; ...; p: 46,48,50,77,79; q: 31,35,38,72,74). 102 codes recovered strictly from bare German training pages (frozen in key_v1.tsv), 35=q post-holdout on 084R, and 8 rare codes (16,20,31,38,48,72,74,104) attested on Latin treaty 035/037 (frozen in key_v2.tsv, validated out-of-sample on Latin 079R at z=+23.86). Only 4 rare codes (3, 5, 49, 103) remain unseen in 1..115."
- },
- "conditions": {
-  "prior_solution": {
-   "exists": "unknown",
-   "where": "A 19th-century pencil note on R0001382_00065 cites Sándor Szilágyi, Actes et documents pour servir à l'histoire de l'alliance de George Rákóczy... (Budapest 1874), p. 319, and three opening cipher words on 00057R bear faint pencil glosses (warumb dieser gesandter). Szilágyi (1874) was not opened; neither Szilágyi nor the 00057R pencil glosses were used in the blind solve.",
-   "found": "not found",
-   "used": false
-  },
-  "inputs": [
-   "images",
-   "cleartext context"
-  ],
-  "attack": "ciphertext-only",
-  "human_role": "Viktor Kvant directed the archival sweep of Riksarkivet SE/RA/1133/1133.08/~/17 and approved the blind solve and dual holdout protocol; AI language-model agents performed all image transcriptions, compiled and ran the zero-anchor simulated-annealing solver, and produced the readings and translations. No human palaeographer checked the signs.",
-  "tools": [
-   "Riksarkivet IIIF full-resolution scans (series R0001382)",
-   "Custom C simulated-annealing solver (de17 17th-c. German 3-gram/4-gram model)",
-   "tools/holdout/freeze.py and tools/holdout/measure.py with DigiCert RFC 3161",
-   "scripts/decrypt.py (standard library mechanical replay)"
-  ],
-  "models": [
-   "AI language-model agents viewing full-resolution IIIF scans"
-  ],
-  "first_date": "2026-12-14",
-  "last_date": "2026-12-14"
- },
- "solution": [
-  {
-   "date": "2026-12-14",
-   "kind": "access",
-   "what": "Discovered uncatalogued bare 1645 cipher dossiers in Riksarkivet R0001382 (SE/RA/1133/1133.08/~/17) during local Apple Vision OCR sweep; downloaded full-resolution IIIF scans 00035, 00037, 00039, 00057, 00058, 00063, 00064, 00079, 00083, 00084, 00086, 00087, 00088.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-14",
-   "kind": "transcription",
-   "what": "Transcribed bare German training pages 083R-084L (910 groups), 063L (442 groups), and 063R (492 groups); two independent blind AI readers transcribed held-out German page 084R (464 groups, 462/464 = 99.57% raw agreement; 2 disagreements adjudicated on 5x crops before any key).",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-14",
-   "kind": "solver",
-   "technique": [
-    "simulated annealing",
-    "language-model scoring"
-   ],
-   "what": "Zero-anchor C simulated-annealing homophonic solver (40 restarts x 2M steps, 17th-c. German 3-gram/4-gram model de17-26-n4.npz + KL penalty) run strictly on the 1,838 bare 1..115 training tokens (zero anchors, zero access to 084R, 079R, or 00057R): broke into continuous 17th-c. German on restart 0 (bpt=3.0428) and independently recovered 20/22 letters of 00057R's pencil-glossed opening words; polishing yielded the 102-code frozen key_v1.tsv.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-14",
-   "kind": "control",
-   "technique": [
-    "statistical test",
-    "language-model scoring"
-   ],
-   "what": "Pre-registered German holdout v1 (verification/PROTOCOL_v1.json, DigiCert RFC 3161 2026-12-14T16:03:11Z, pushed 08ace134626 before measure.py at 16:03:37Z) testing frozen 102-code key_v1.tsv on untouched bare 084R (464 groups) against independent de_lexicon.txt: lex = 0.8082 vs 200 controls (mean 0.1062, best 0.1853, 0/200, z = +23.38, p = 0.005, bar 0.55) -> VALIDATED.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-14",
-   "kind": "reading",
-   "what": "Discovered that the secret Franco-Transylvanian Latin treaty (Bil. N:o 5, 035 & 037, 2,520 tokens) uses the exact same 1..115 key plus word-dividing numeric nulls (116..178, 277..299) and nomenclator codes (209=Austria, 220=Suecia, 6300=Hungaria, 8500=Corona), unlocking 8 additional rare codes (16, 20, 31, 38, 48, 72, 74, 104) to reach 111/115 (96.5%) with all 20 common letters 5/5 complete.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-14",
-   "kind": "control",
-   "technique": [
-    "statistical test",
-    "language-model scoring"
-   ],
-   "what": "Second independent pre-registered Latin holdout v2 (verification_079R/PROTOCOL_v2.json, DigiCert RFC 3161 2026-12-14T16:20:15Z, pushed 74ec7a89651 before measure.py at 16:20:31Z) testing frozen key_v2.tsv on untouched bare Latin letter Bil. N:o 23 (079R, dual blind AI 383/383 = 100.00% agreement) against independent lex_latin.txt: lex = 0.6324 vs 200 controls (mean 0.0388, best 0.1108, 0/200, z = +23.86, p = 0.005, bar 0.55) -> VALIDATED.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-14",
-   "kind": "reading",
-   "what": "Transcribed and decrypted Bil. N:o 29 (George I Rákóczi, Holíč 28 July 1645, 086R, Latin, 472 tokens) and Bil. N:o 30 (Lennart Torstenson's German reply, 088R, 675 tokens), identifying phrase-dividing lowercase letter nulls and inline plain numeral 36 (36,000 thalers Consensgelder); generated deterministic mechanical decryptions via scripts/decrypt.py and full readings and English translations for all five 1645 dossiers.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-14",
-   "kind": "verification",
-   "technique": [
-    "statistical test",
-    "language-model scoring"
-   ],
-   "what": "Statistical validation (docs/_validate.py): 464 tokens, 93 types, de-1640s order 4: reading -2.116 per letter; random keys -6.201 (z 13.6); key annealed onto shuffled ciphertext best -3.127 (mean -3.195, z 22.9); annealer on the real text -2.93. Verdict: pass.",
-   "result": "worked"
-  }
- ],
- "outcome": {
-  "validation": {
-   "date": "2026-12-14",
-   "model": "de-1640s",
-   "file": "validation.tsv",
-   "tokens": 464,
-   "types": 93,
-   "tokens_per_type": 4.99,
-   "score": -2.116,
-   "nulls": {
-    "random keys": {
-     "n": 200,
-     "mean": -6.201,
-     "sd": 0.3,
-     "max": -5.553,
-     "z": 13.6,
-     "p": 0.005
+  "schema_version": 1,
+  "target": "torstenson1645",
+  "title": "Lennart Torstenson, Alexander Erskein, George I & Sigismund Rákóczi, and the Secret Franco-Transylvanian Treaty (Riksarkivet R0001382, June-July 1645): zero-anchor ciphertext-only break of a 115-symbol German/Latin homophonic cipher (111/115 recovered), validated on two independent RFC 3161 holdouts (German 084R z=+23.38; Latin 079R z=+23.86)",
+  "documents": [
+    {
+      "id": "bil26_torstenson_084R_holdout",
+      "read": "read",
+      "shelfmark": "Stockholm, Riksarkivet, Skrivelser till Kristina och förmyndarregeringen för henne, SE/RA/1133/1133.08/~/17 (1645), image series R0001382, enclosure Bil. N:o 26, image 00084 right (closing page, held-out test v1)",
+      "date": "1645-07-10",
+      "year": 1645,
+      "country": "Sweden",
+      "route": "Lennart Torstenson (camp before Brno) -> Prince George I Rákóczi (copy enclosed to Queen Christina)",
+      "places": {
+        "from": "Brno (Feldlager vor Brünn)",
+        "to": "Stockholm"
+      },
+      "language": "German",
+      "cleartext_in_document": "interspersed",
+      "pages": 1,
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Entirely bare cipher (no interlinear or marginal glosses). Held out untouched until key_v1.tsv and transcription_084R.txt were frozen with DigiCert RFC 3161."
+      },
+      "length": {
+        "tokens": 464,
+        "distinct": 93,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_084R.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF full-resolution scan R0001382_00084 (lbiiif.riksarkivet.se)",
+        "image_quality": "good",
+        "notes": "Two independent blind AI readers (transcription_084R_pass1.txt and transcription_084R_pass2.txt; no human palaeographer checked the signs) agreed on 462/464 groups (99.57%); 2 disagreements (H14 tok 10: 51; H20 tok 14: 67) adjudicated on 5x crops before applying any key."
+      }
     },
-    "shuffled refit": {
-     "n": 6,
-     "mean": -3.195,
-     "sd": 0.047,
-     "max": -3.127,
-     "z": 22.9,
-     "p": 0.1429
+    {
+      "id": "bil26_torstenson_083R_084L",
+      "read": "read",
+      "shelfmark": "Stockholm, Riksarkivet, SE/RA/1133/1133.08/~/17 (1645), image series R0001382, enclosure Bil. N:o 26, images 00083 right and 00084 left",
+      "date": "1645-07-10",
+      "year": 1645,
+      "country": "Sweden",
+      "route": "Lennart Torstenson (camp before Brno) -> Prince George I Rákóczi (copy enclosed to Queen Christina)",
+      "places": {
+        "from": "Brno (Feldlager vor Brünn)",
+        "to": "Stockholm"
+      },
+      "language": "German",
+      "cleartext_in_document": "interspersed",
+      "pages": 2,
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Entirely bare cipher (no interlinear or marginal glosses). Used in training corpus for zero-anchor blind simulated annealing."
+      },
+      "length": {
+        "tokens": 910,
+        "distinct": 96,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_083R_084L.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF full-resolution scans R0001382_00083 and _00084",
+        "image_quality": "good",
+        "notes": "Single-pass AI reader transcription from full-resolution crops; no human palaeographer checked the signs."
+      }
+    },
+    {
+      "id": "bil15_erskein_063L",
+      "read": "read",
+      "shelfmark": "Stockholm, Riksarkivet, SE/RA/1133/1133.08/~/17 (1645), image series R0001382, enclosure Bil. N:o 15, image 00063 left (dated 2 July 1645 on 00064R)",
+      "date": "1645-07-02",
+      "year": 1645,
+      "country": "Sweden",
+      "route": "Alexander Erskein (Transylvanian camp near Tyrnau) -> Lennart Torstenson",
+      "places": {
+        "from": "Tyrnau (Trnava / Drnfa)",
+        "to": "Brno"
+      },
+      "language": "German",
+      "cleartext_in_document": "interspersed",
+      "pages": 1,
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Entirely bare cipher on image 63 left. Used in training corpus for zero-anchor blind simulated annealing."
+      },
+      "length": {
+        "tokens": 442,
+        "distinct": 92,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_063L.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF full-resolution scan R0001382_00063",
+        "image_quality": "good",
+        "notes": "Single-pass AI reader transcription from full-resolution crops; no human palaeographer checked the signs."
+      }
+    },
+    {
+      "id": "bil15_erskein_063R",
+      "read": "read",
+      "shelfmark": "Stockholm, Riksarkivet, SE/RA/1133/1133.08/~/17 (1645), image series R0001382, enclosure Bil. N:o 15, image 00063 right (dated 2 July 1645 on 00064R)",
+      "date": "1645-07-02",
+      "year": 1645,
+      "country": "Sweden",
+      "route": "Alexander Erskein (Transylvanian camp near Tyrnau) -> Lennart Torstenson",
+      "places": {
+        "from": "Tyrnau (Trnava / Drnfa)",
+        "to": "Brno"
+      },
+      "language": "German",
+      "cleartext_in_document": "interspersed",
+      "pages": 1,
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Entirely bare cipher on image 63 right. Used in training corpus for zero-anchor blind simulated annealing."
+      },
+      "length": {
+        "tokens": 492,
+        "distinct": 100,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_063R.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF full-resolution scan R0001382_00063",
+        "image_quality": "good",
+        "notes": "Single-pass AI reader transcription from full-resolution crops; contains 3 rare 3-digit nomenclator codes (219, 220, 900); no human palaeographer checked the signs."
+      }
+    },
+    {
+      "id": "bil05_treaty_035",
+      "read": "read",
+      "shelfmark": "Stockholm, Riksarkivet, SE/RA/1133/1133.08/~/17 (1645), image series R0001382, enclosure Bil. N:o 5, image 00035 left and right (Franco-Transylvanian treaty, Articles I-III)",
+      "date": "1645",
+      "year": 1645,
+      "country": "Sweden",
+      "route": "Secret Franco-Transylvanian alliance treaty (enclosed by Torstenson to Queen Christina)",
+      "places": {
+        "from": "Transylvania / France",
+        "to": "Stockholm"
+      },
+      "language": "Latin",
+      "cleartext_in_document": "interspersed",
+      "pages": 2,
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Entirely bare Latin cipher using the same 1..115 homophonic key plus word-dividing numeric nulls and nomenclator codes 209, 220, 6300, 8500."
+      },
+      "length": {
+        "tokens": 1236,
+        "distinct": 134,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_035_treaty.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF full-resolution scan R0001382_00035",
+        "image_quality": "good",
+        "notes": "Single-pass AI reader transcription from full-resolution crops; includes scribal variant 140=e (9x, visually confirmed on 00035L_bot.png) and 12 single-use 4-digit word-dividing fillers; no human palaeographer checked the signs."
+      }
+    },
+    {
+      "id": "bil05_treaty_037",
+      "read": "read",
+      "shelfmark": "Stockholm, Riksarkivet, SE/RA/1133/1133.08/~/17 (1645), image series R0001382, enclosure Bil. N:o 5, image 00037 left and right (Franco-Transylvanian treaty, post-war security and annual campaigns)",
+      "date": "1645",
+      "year": 1645,
+      "country": "Sweden",
+      "route": "Secret Franco-Transylvanian alliance treaty (enclosed by Torstenson to Queen Christina)",
+      "places": {
+        "from": "Transylvania / France",
+        "to": "Stockholm"
+      },
+      "language": "Latin",
+      "cleartext_in_document": "interspersed",
+      "pages": 2,
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Entirely bare Latin cipher using the same 1..115 homophonic key plus word-dividing numeric nulls and nomenclator codes 209, 6300."
+      },
+      "length": {
+        "tokens": 1284,
+        "distinct": 122,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_037_treaty.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF full-resolution scan R0001382_00037",
+        "image_quality": "good",
+        "notes": "Single-pass AI reader transcription from full-resolution crops; no human palaeographer checked the signs."
+      }
+    },
+    {
+      "id": "bil23_sigismund_079R_holdout",
+      "read": "read",
+      "shelfmark": "Stockholm, Riksarkivet, SE/RA/1133/1133.08/~/17 (1645), image series R0001382, enclosure Bil. N:o 23, image 00079 right (second held-out Latin test v2)",
+      "date": "1645-07",
+      "year": 1645,
+      "country": "Sweden",
+      "route": "Prince Sigismund Rákóczi -> Lennart Torstenson (copy enclosed to Queen Christina)",
+      "places": {
+        "from": "Transylvanian camp",
+        "to": "Brno"
+      },
+      "language": "Latin",
+      "cleartext_in_document": "interspersed",
+      "pages": 1,
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Entirely bare Latin cipher (zero glosses). Held out untouched until key_v2.tsv and dual-blind transcription_079R.txt were frozen with DigiCert RFC 3161."
+      },
+      "length": {
+        "tokens": 383,
+        "distinct": 89,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_079R.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF full-resolution scan R0001382_00079",
+        "image_quality": "good",
+        "notes": "Two independent blind AI readers (transcription_079R_pass1.txt and transcription_079R_pass2.txt; no human palaeographer checked the signs) achieved 383/383 = 100.00% exact agreement (0 diffs). Four clerk slips (qactenus, iubta, eqites, bend) visually confirmed on 00079R_cipher.png."
+      }
+    },
+    {
+      "id": "bil29_30_holic_086R_088R",
+      "read": "read",
+      "shelfmark": "Stockholm, Riksarkivet, SE/RA/1133/1133.08/~/17 (1645), image series R0001382, enclosures Bil. N:o 29 (image 00086 right, dated Holíč 28 July 1645 on 00088L) and Bil. N:o 30 (image 00088 right)",
+      "date": "1645-07-28",
+      "year": 1645,
+      "country": "Sweden",
+      "route": "Prince George I Rákóczi (camp at Holíč) <-> Lennart Torstenson (copy enclosed to Queen Christina)",
+      "places": {
+        "from": "Holíč (Holič)",
+        "to": "Brno"
+      },
+      "language": "Latin, German",
+      "cleartext_in_document": "interspersed",
+      "pages": 2,
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Entirely bare cipher using the same 1..115 homophonic key plus interspersed lowercase letter phrase-dividing nulls (472 tokens Latin on 086R; 675 tokens German on 088R)."
+      },
+      "length": {
+        "tokens": 1147,
+        "distinct": 121,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_086R_088R.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF full-resolution scans R0001382_00086 and _00088",
+        "image_quality": "good",
+        "notes": "Single-pass AI reader transcription from full-resolution crops (472 tokens on 086R + 675 tokens on 088R, including 88 lowercase letter null tokens); no human palaeographer checked the signs."
+      }
     }
-   },
-   "power": -2.93,
-   "verdict": "pass",
-   "notes": "claimed per-occurrence score -2.116; polyphony 0.0; 8 unread tokens left out; annealer on the real text from random keys reached -2.93"
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "23-letter German/Latin homophonic substitution table with 5 homophones per letter (1..115; 111 of 115 codes recovered = 96.5%, all 20 common letters 5/5 complete = 100 codes), plus 3- and 4-digit nomenclator codes (209=Austria, 220=Suecia, 6300=Hungaria, 8500=Corona confirmed; 219, 800, 900 proposed from context) and document-dependent word/phrase-dividing nulls (numeric 116..178 and 277..299 in Latin chancery copies 035/037/079R; lowercase letter strings in Holíč letters 086R/088R; no nulls in 083R-084R and 063L/R). German 'w' = doubled 'u' ('uu'); inline plain numerals (100̄, 1500, 600, 36).",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "1-4",
+      "separation": "dots"
+    },
+    "distinct_symbols": 165,
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "partial",
+    "notes": "Mirrored odd/even low-high pairing across 1..115 (a: 7,9,111,113,115; z: 6,8,10,112,114; ...; p: 46,48,50,77,79; q: 31,35,38,72,74). 102 codes recovered strictly from bare German training pages (frozen in key_v1.tsv), 35=q post-holdout on 084R, and 8 rare codes (16,20,31,38,48,72,74,104) attested on Latin treaty 035/037 (frozen in key_v2.tsv, validated out-of-sample on Latin 079R at z=+23.86). Only 4 rare codes (3, 5, 49, 103) remain unseen in 1..115."
   },
-  "class": "read",
-  "key": "recovered",
-  "key_evidence": "111 of 115 homophonic codes recovered (all 20 common letters 5/5 complete = 100 codes; only 4 rare codes 3, 5, 49, 103 unseen) plus 4 confirmed nomenclator codes (209=Austria, 220=Suecia, 6300=Hungaria, 8500=Corona) and word/phrase-dividing nulls. Validated on two independent pre-registered DigiCert RFC 3161 holdouts: (1) untouched German 084R (464 groups, frozen 102-code key_v1.tsv): lex = 0.8082 vs 200 controls mean 0.1062, z = +23.38, 0/200 -> VALIDATED; (2) untouched Latin 079R (383 groups, dual blind 100% agreement, frozen 111-code key_v2.tsv): lex = 0.6324 vs 200 controls mean 0.0388, z = +23.86, 0/200 -> VALIDATED.",
-  "method": "key recovered from ciphertext-only",
-  "method_basis": "Zero-anchor simulated annealing on 1,838 bare German cipher tokens (083R-084L, 063L/R) using a 17th-century German 3-gram/4-gram model, validated via two independent pre-registered DigiCert RFC 3161 holdouts (German 084R at z=+23.38 and Latin 079R at z=+23.86).",
-  "contribution": [
-   "transcription",
-   "key recovered"
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "A 19th-century pencil note on R0001382_00065 cites Sándor Szilágyi, Actes et documents pour servir à l'histoire de l'alliance de George Rákóczy... (Budapest 1874), p. 319, and three opening cipher words on 00057R bear faint pencil glosses (warumb dieser gesandter). Szilágyi (1874) was not opened; neither Szilágyi nor the 00057R pencil glosses were used in the blind solve.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Viktor Kvant directed the archival sweep of Riksarkivet SE/RA/1133/1133.08/~/17 and approved the blind solve and dual holdout protocol; AI language-model agents performed all image transcriptions, compiled and ran the zero-anchor simulated-annealing solver, and produced the readings and translations. No human palaeographer checked the signs.",
+    "tools": [
+      "Riksarkivet IIIF full-resolution scans (series R0001382)",
+      "Custom C simulated-annealing solver (de17 17th-c. German 3-gram/4-gram model)",
+      "tools/holdout/freeze.py and tools/holdout/measure.py with DigiCert RFC 3161",
+      "scripts/decrypt.py (standard library mechanical replay)"
+    ],
+    "models": [
+      "AI language-model agents viewing full-resolution IIIF scans"
+    ],
+    "first_date": "2026-12-14",
+    "last_date": "2026-12-14"
+  },
+  "solution": [
+    {
+      "date": "2026-12-14",
+      "kind": "access",
+      "what": "Discovered uncatalogued bare 1645 cipher dossiers in Riksarkivet R0001382 (SE/RA/1133/1133.08/~/17) during local Apple Vision OCR sweep; downloaded full-resolution IIIF scans 00035, 00037, 00039, 00057, 00058, 00063, 00064, 00079, 00083, 00084, 00086, 00087, 00088.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "transcription",
+      "what": "Transcribed bare German training pages 083R-084L (910 groups), 063L (442 groups), and 063R (492 groups); two independent blind AI readers transcribed held-out German page 084R (464 groups, 462/464 = 99.57% raw agreement; 2 disagreements adjudicated on 5x crops before any key).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "Zero-anchor C simulated-annealing homophonic solver (40 restarts x 2M steps, 17th-c. German 3-gram/4-gram model de17-26-n4.npz + KL penalty) run strictly on the 1,838 bare 1..115 training tokens (zero anchors, zero access to 084R, 079R, or 00057R): broke into continuous 17th-c. German on restart 0 (bpt=3.0428) and independently recovered 20/22 letters of 00057R's pencil-glossed opening words; polishing yielded the 102-code frozen key_v1.tsv.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "control",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Pre-registered German holdout v1 (verification/PROTOCOL_v1.json, DigiCert RFC 3161 2026-12-14T16:03:11Z, pushed 08ace134626 before measure.py at 16:03:37Z) testing frozen 102-code key_v1.tsv on untouched bare 084R (464 groups) against independent de_lexicon.txt: lex = 0.8082 vs 200 controls (mean 0.1062, best 0.1853, 0/200, z = +23.38, p = 0.005, bar 0.55) -> VALIDATED.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "reading",
+      "what": "Discovered that the secret Franco-Transylvanian Latin treaty (Bil. N:o 5, 035 & 037, 2,520 tokens) uses the exact same 1..115 key plus word-dividing numeric nulls (116..178, 277..299) and nomenclator codes (209=Austria, 220=Suecia, 6300=Hungaria, 8500=Corona), unlocking 8 additional rare codes (16, 20, 31, 38, 48, 72, 74, 104) to reach 111/115 (96.5%) with all 20 common letters 5/5 complete.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "control",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Second independent pre-registered Latin holdout v2 (verification_079R/PROTOCOL_v2.json, DigiCert RFC 3161 2026-12-14T16:20:15Z, pushed 74ec7a89651 before measure.py at 16:20:31Z) testing frozen key_v2.tsv on untouched bare Latin letter Bil. N:o 23 (079R, dual blind AI 383/383 = 100.00% agreement) against independent lex_latin.txt: lex = 0.6324 vs 200 controls (mean 0.0388, best 0.1108, 0/200, z = +23.86, p = 0.005, bar 0.55) -> VALIDATED.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "reading",
+      "what": "Transcribed and decrypted Bil. N:o 29 (George I Rákóczi, Holíč 28 July 1645, 086R, Latin, 472 tokens) and Bil. N:o 30 (Lennart Torstenson's German reply, 088R, 675 tokens), identifying phrase-dividing lowercase letter nulls and inline plain numeral 36 (36,000 thalers Consensgelder); generated deterministic mechanical decryptions via scripts/decrypt.py and full readings and English translations for all five 1645 dossiers.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 464 tokens, 93 types, de-1640s order 4: reading -2.116 per letter; random keys -6.201 (z 13.6); key annealed onto shuffled ciphertext best -3.127 (mean -3.195, z 22.9); annealer on the real text -2.93. Verdict: pass.",
+      "result": "worked"
+    }
   ],
-  "fraction_read": 0.99,
-  "fraction_read_method": "measured",
-  "fraction_read_source": "6,337/6,358 tokens (99.7%) across all 8 transcriptions (11 bare pages) resolved by key.tsv + inline plain numerals (100̄, 1500, 600, 36); remaining 21 tokens are 6 context-proposed 3-digit nomenclator tokens (219, 800, 900) and 12 single-use 4-digit word-dividing fillers on 035 (plus 3 plain numerals left bracketed in mechanical output).",
-  "verification": [
-   "independent verification",
-   "matched control",
-   "historical consistency",
-   "statistical test"
-  ],
-  "provenance": "contributed",
-  "credits": [
-   {
-    "who": "kvant",
-    "role": "solution",
-    "note": "Archival discovery in R0001382, dual blind AI transcriptions of German 084R (99.57%) and Latin 079R (100.00%), zero-anchor C simulated-annealing break, two DigiCert RFC 3161 pre-registered holdouts (German z=+23.38 and Latin z=+23.86, both VALIDATED), treaty and Holíč decryptions, and full German/Latin/English readings.",
-    "date": "2026-12-14"
-   }
-  ],
-  "texts": [
-   {
-    "doc": "bil26_torstenson_084R_holdout",
-    "label": "Lennart Torstenson, Brno siege camp, 10 July 1645: held-out closing page 084R (and full 083R-084R memorandum)",
-    "transcription": "transcription_084R.txt",
-    "decryption": "decryption_084R.txt",
-    "reading": "reading_083R_084R.md",
-    "translation": "translation_083R_084R_en.md",
-    "language": "de",
-    "state": "read",
-    "summary": "Torstenson promises Rákóczi support up to the entire Swedish army to keep both forces united against the Habsburgs, and responds to Rákóczi's criticism that it would have been more necessary to attack Pressburg (Bratislava) rather than Brno — alongside 083R-084L explaining the delay in Queen Christina's ratification and confirming payment of 100,000 imperial thalers in first-year subsidies.",
-    "note": "Held-out German test v1 (464 groups): pre-registered DigiCert RFC 3161 holdout lex = 0.8082, z = +23.38, 0/200 controls (VALIDATED); 464/464 groups decoded by key.tsv."
-   },
-   {
-    "doc": "bil15_erskein_063R",
-    "label": "Alexander Erskein, camp near Tyrnau, 2 July 1645: bare dispatch pages 063L-063R",
-    "transcription": "transcription_063R.txt",
-    "decryption": "decryption_063R.txt",
-    "reading": "reading_063_erskein.md",
-    "translation": "translation_063_erskein_en.md",
-    "language": "de",
-    "state": "read",
-    "summary": "Erskein reports that Imperial garrisons in Hungary keep Rákóczi from moving out, warns of Rákóczi's preference for attacking Pressburg, and exposes that France ([900]) concluded a separate treaty (ein absonderlich foedus) with Rákóczi ([219]) undermining the double obligation with Sweden ([220]), plus Rákóczi's 48,000-thaler subsidy pledge for 1,500 men.",
-    "note": "929/934 groups on 063L-063R decoded mechanically by key.tsv (220 now confirmed as Suecia; 5 remaining tokens are context-proposed 219 and 900)."
-   },
-   {
-    "doc": "bil05_treaty_035",
-    "label": "Secret Franco-Transylvanian Alliance Treaty (Bil. N:o 5, 1645): Articles I-III (00035) and post-war security / annual campaigns (00037)",
-    "transcription": "transcription_035_treaty.txt",
-    "decryption": "decryption_035_treaty.txt",
-    "reading": "reading_035_037_treaty.md",
-    "translation": "translation_035_037_treaty_en.md",
-    "language": "la",
-    "state": "read",
-    "summary": "France takes Rákóczi, his consort, children, and the estates of Hungary and Transylvania under its protection, renounces all claims to Hungary and Transylvania, pledges 20,000 imperial thalers/year in exile maintenance jointly with the Queen and Crown of Sweden if driven out, guarantees post-war security against the House of Austria, and commits to annual joint campaigns into Hungary and the Habsburg hereditary lands.",
-    "note": "2,520 bare Latin tokens across 035 and 037 (second file transcription_037_treaty.txt / decryption_037_treaty.txt); confirms nomenclator codes 209=Austria, 220=Suecia, 6300=Hungaria, 8500=Corona and unlocks 8 rare codes in 1..115."
-   },
-   {
-    "doc": "bil23_sigismund_079R_holdout",
-    "label": "Prince Sigismund Rákóczi to Lennart Torstenson (Bil. N:o 23, July 1645): held-out bare Latin memorandum 00079R",
-    "transcription": "transcription_079R.txt",
-    "decryption": "decryption_079R.txt",
-    "reading": "reading_079R_sigismund.md",
-    "translation": "translation_079R_sigismund_en.md",
-    "language": "la",
-    "state": "read",
-    "summary": "Sigismund Rákóczi reminds Torstenson that the alliance negotiated by the late envoy Jakob Rebenstock remains unratified because Queen Christina's solemn diploma has still not arrived, and requests 1,500 infantry and 600 well-disciplined cavalry under the treaty articles to dispatch toward Košice (Cassovia).",
-    "note": "Second independent held-out Latin test v2 (383 groups, dual blind AI 100.00% agreement): pre-registered DigiCert RFC 3161 holdout lex = 0.6324, z = +23.86, 0/200 controls (VALIDATED)."
-   },
-   {
-    "doc": "bil29_30_holic_086R_088R",
-    "label": "Prince George I Rákóczi (Holíč, 28 July 1645, Latin 00086R) and Lennart Torstenson's Reply (German 00088R), Bil. N:o 29-30",
-    "transcription": "transcription_086R_088R.txt",
-    "decryption": "decryption_086R_088R.txt",
-    "reading": "reading_086R_088R_holic.md",
-    "translation": "translation_086R_088R_holic_en.md",
-    "language": "la",
-    "state": "read",
-    "summary": "Rákóczi questions whether continuing the prolonged siege of Brno serves the common good and protests Torstenson's excuses over reimbursing 36,000 imperial thalers disbursed for the Ottoman Porte; Torstenson replies defensively in German that he has kept every promise and had not expected difficulties over the 36,000 thalers of Consensgelder.",
-    "note": "1,147 tokens (472 Latin on 086R + 675 German on 088R) using the exact same 1..115 key plus phrase-dividing lowercase letter nulls; inline numeral 36 on 088R matches triginta sex millium imperialium on 086R."
-   }
-  ],
-  "key_file": [
-   "key.tsv",
-   "verification/key_v1.tsv",
-   "verification_079R/key_v2.tsv"
-  ],
-  "gaps": [
-   {
-    "item": "4 unseen codes in 1..115 (3, 5, 49, 103)",
-    "blocker": "open-codes",
-    "detail": "belong to rare letters k, x, y not encountered in these 11 pages"
-   },
-   {
-    "item": "Rare 3-digit nomenclator codes 219, 800, 900 on 063R and 086R",
-    "blocker": "too-short",
-    "detail": "proposed from context as Fürst Rákóczi (4x), Ottoman/Turkish Porte (1x), and Frankreich (1x)"
-   },
-   {
-    "item": "Remaining bare cipher continuation pages in R0001382 (039-041, 058, 060, 064, 080, 087L-088L)",
-    "blocker": "not-attempted",
-    "detail": "continuation pages of the same 1645 dossiers in this same key, left for follow-up"
-   },
-   {
-    "item": "Comparison with Sándor Szilágyi (1874), Actes et documents, p. 319",
-    "blocker": "not-attempted",
-    "detail": "cited in a 19th-century pencil note on R0001382_00065; volume not opened"
-   },
-   {
-    "item": "Human palaeographic check of transcriptions",
-    "blocker": "not-attempted",
-    "detail": "all transcriptions were made by AI language-model readers (dual blind agreement 99.57% on 084R and 100.00% on 079R)"
-   }
-  ]
- }
+  "outcome": {
+    "validation": {
+      "date": "2026-12-14",
+      "model": "de-1640s",
+      "file": "validation.tsv",
+      "tokens": 464,
+      "types": 93,
+      "tokens_per_type": 4.99,
+      "score": -2.116,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -6.201,
+          "sd": 0.3,
+          "max": -5.553,
+          "z": 13.6,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.195,
+          "sd": 0.047,
+          "max": -3.127,
+          "z": 22.9,
+          "p": 0.1429
+        }
+      },
+      "power": -2.93,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -2.116; polyphony 0.0; 8 unread tokens left out; annealer on the real text from random keys reached -2.93"
+    },
+    "class": "read",
+    "key": "recovered",
+    "key_evidence": "111 of 115 homophonic codes recovered (all 20 common letters 5/5 complete = 100 codes; only 4 rare codes 3, 5, 49, 103 unseen) plus 4 confirmed nomenclator codes (209=Austria, 220=Suecia, 6300=Hungaria, 8500=Corona) and word/phrase-dividing nulls. Validated on two independent pre-registered DigiCert RFC 3161 holdouts: (1) untouched German 084R (464 groups, frozen 102-code key_v1.tsv): lex = 0.8082 vs 200 controls mean 0.1062, z = +23.38, 0/200 -> VALIDATED; (2) untouched Latin 079R (383 groups, dual blind 100% agreement, frozen 111-code key_v2.tsv): lex = 0.6324 vs 200 controls mean 0.0388, z = +23.86, 0/200 -> VALIDATED.",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Zero-anchor simulated annealing on 1,838 bare German cipher tokens (083R-084L, 063L/R) using a 17th-century German 3-gram/4-gram model, validated via two independent pre-registered DigiCert RFC 3161 holdouts (German 084R at z=+23.38 and Latin 079R at z=+23.86).",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.99,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "6,337/6,358 tokens (99.7%) across all 8 transcriptions (11 bare pages) resolved by key.tsv + inline plain numerals (100̄, 1500, 600, 36); remaining 21 tokens are 6 context-proposed 3-digit nomenclator tokens (219, 800, 900) and 12 single-use 4-digit word-dividing fillers on 035 (plus 3 plain numerals left bracketed in mechanical output).",
+    "verification": [
+      "independent verification",
+      "matched control",
+      "historical consistency",
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "kvant",
+        "role": "solution",
+        "note": "Archival discovery in R0001382, dual blind AI transcriptions of German 084R (99.57%) and Latin 079R (100.00%), zero-anchor C simulated-annealing break, two DigiCert RFC 3161 pre-registered holdouts (German z=+23.38 and Latin z=+23.86, both VALIDATED), treaty and Holíč decryptions, and full German/Latin/English readings.",
+        "date": "2026-12-14"
+      }
+    ],
+    "texts": [
+      {
+        "doc": [
+          "bil26_torstenson_083R_084L",
+          "bil26_torstenson_084R_holdout"
+        ],
+        "label": "Lennart Torstenson, Brno siege camp, 10 July 1645: held-out closing page 084R (and full 083R-084R memorandum)",
+        "transcription": "transcription_084R.txt",
+        "decryption": "decryption_084R.txt",
+        "reading": "reading_083R_084R.md",
+        "translation": "translation_083R_084R_en.md",
+        "language": "de",
+        "state": "read",
+        "summary": "Torstenson promises Rákóczi support up to the entire Swedish army to keep both forces united against the Habsburgs, and responds to Rákóczi's criticism that it would have been more necessary to attack Pressburg (Bratislava) rather than Brno — alongside 083R-084L explaining the delay in Queen Christina's ratification and confirming payment of 100,000 imperial thalers in first-year subsidies.",
+        "note": "Held-out German test v1 (464 groups): pre-registered DigiCert RFC 3161 holdout lex = 0.8082, z = +23.38, 0/200 controls (VALIDATED); 464/464 groups decoded by key.tsv.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Viktor Kvant (AI-assisted reading check)",
+          "date": "2026-12-15",
+          "note": "Coherent German dispatch from Field Marshal Torstenson (Brno 1645), RFC 3161 holdout validated (z=+23.38), normalized and translated."
+        }
+      },
+      {
+        "doc": [
+          "bil15_erskein_063L",
+          "bil15_erskein_063R"
+        ],
+        "label": "Alexander Erskein, camp near Tyrnau, 2 July 1645: bare dispatch pages 063L-063R",
+        "transcription": "transcription_063R.txt",
+        "decryption": "decryption_063R.txt",
+        "reading": "reading_063_erskein.md",
+        "translation": "translation_063_erskein_en.md",
+        "language": "de",
+        "state": "read",
+        "summary": "Erskein reports that Imperial garrisons in Hungary keep Rákóczi from moving out, warns of Rákóczi's preference for attacking Pressburg, and exposes that France ([900]) concluded a separate treaty (ein absonderlich foedus) with Rákóczi ([219]) undermining the double obligation with Sweden ([220]), plus Rákóczi's 48,000-thaler subsidy pledge for 1,500 men.",
+        "note": "929/934 groups on 063L-063R decoded mechanically by key.tsv (220 now confirmed as Suecia; 5 remaining tokens are context-proposed 219 and 900).",
+        "reading_review": {
+          "grade": "A",
+          "by": "Viktor Kvant (AI-assisted reading check)",
+          "date": "2026-12-15",
+          "note": "Coherent German military dispatch from Alexander Erskein (1645), normalized in reading_063_erskein.md and translated."
+        }
+      },
+      {
+        "doc": [
+          "bil05_treaty_035",
+          "bil05_treaty_037"
+        ],
+        "label": "Secret Franco-Transylvanian Alliance Treaty (Bil. N:o 5, 1645): Articles I-III (00035) and post-war security / annual campaigns (00037)",
+        "transcription": "transcription_035_treaty.txt",
+        "decryption": "decryption_035_treaty.txt",
+        "reading": "reading_035_037_treaty.md",
+        "translation": "translation_035_037_treaty_en.md",
+        "language": "la",
+        "state": "read",
+        "summary": "France takes Rákóczi, his consort, children, and the estates of Hungary and Transylvania under its protection, renounces all claims to Hungary and Transylvania, pledges 20,000 imperial thalers/year in exile maintenance jointly with the Queen and Crown of Sweden if driven out, guarantees post-war security against the House of Austria, and commits to annual joint campaigns into Hungary and the Habsburg hereditary lands.",
+        "note": "2,520 bare Latin tokens across 035 and 037 (second file transcription_037_treaty.txt / decryption_037_treaty.txt); confirms nomenclator codes 209=Austria, 220=Suecia, 6300=Hungaria, 8500=Corona and unlocks 8 rare codes in 1..115.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Viktor Kvant (AI-assisted reading check)",
+          "date": "2026-12-15",
+          "note": "Coherent Latin diplomatic treaty text (1645), normalized in reading_035_037_treaty.md and translated."
+        }
+      },
+      {
+        "doc": "bil23_sigismund_079R_holdout",
+        "label": "Prince Sigismund Rákóczi to Lennart Torstenson (Bil. N:o 23, July 1645): held-out bare Latin memorandum 00079R",
+        "transcription": "transcription_079R.txt",
+        "decryption": "decryption_079R.txt",
+        "reading": "reading_079R_sigismund.md",
+        "translation": "translation_079R_sigismund_en.md",
+        "language": "la",
+        "state": "read",
+        "summary": "Sigismund Rákóczi reminds Torstenson that the alliance negotiated by the late envoy Jakob Rebenstock remains unratified because Queen Christina's solemn diploma has still not arrived, and requests 1,500 infantry and 600 well-disciplined cavalry under the treaty articles to dispatch toward Košice (Cassovia).",
+        "note": "Second independent held-out Latin test v2 (383 groups, dual blind AI 100.00% agreement): pre-registered DigiCert RFC 3161 holdout lex = 0.6324, z = +23.86, 0/200 controls (VALIDATED).",
+        "reading_review": {
+          "grade": "A",
+          "by": "Viktor Kvant (AI-assisted reading check)",
+          "date": "2026-12-15",
+          "note": "Coherent Latin dispatch (Sigismund Rákóczi, 1645), RFC 3161 holdout validated (z=+23.86), normalized and translated."
+        }
+      },
+      {
+        "doc": "bil29_30_holic_086R_088R",
+        "label": "Prince George I Rákóczi (Holíč, 28 July 1645, Latin 00086R) and Lennart Torstenson's Reply (German 00088R), Bil. N:o 29-30",
+        "transcription": "transcription_086R_088R.txt",
+        "decryption": "decryption_086R_088R.txt",
+        "reading": "reading_086R_088R_holic.md",
+        "translation": "translation_086R_088R_holic_en.md",
+        "language": "la",
+        "state": "read",
+        "summary": "Rákóczi questions whether continuing the prolonged siege of Brno serves the common good and protests Torstenson's excuses over reimbursing 36,000 imperial thalers disbursed for the Ottoman Porte; Torstenson replies defensively in German that he has kept every promise and had not expected difficulties over the 36,000 thalers of Consensgelder.",
+        "note": "1,147 tokens (472 Latin on 086R + 675 German on 088R) using the exact same 1..115 key plus phrase-dividing lowercase letter nulls; inline numeral 36 on 088R matches triginta sex millium imperialium on 086R.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Viktor Kvant (AI-assisted reading check)",
+          "date": "2026-12-15",
+          "note": "Coherent Latin dispatches from Holíč (1645), normalized in reading_086R_088R_holic.md and translated."
+        }
+      }
+    ],
+    "key_file": [
+      "key.tsv",
+      "verification/key_v1.tsv",
+      "verification_079R/key_v2.tsv"
+    ],
+    "gaps": [
+      {
+        "item": "4 unseen codes in 1..115 (3, 5, 49, 103)",
+        "blocker": "open-codes",
+        "detail": "belong to rare letters k, x, y not encountered in these 11 pages"
+      },
+      {
+        "item": "Rare 3-digit nomenclator codes 219, 800, 900 on 063R and 086R",
+        "blocker": "too-short",
+        "detail": "proposed from context as Fürst Rákóczi (4x), Ottoman/Turkish Porte (1x), and Frankreich (1x)"
+      },
+      {
+        "item": "Remaining bare cipher continuation pages in R0001382 (039-041, 058, 060, 064, 080, 087L-088L)",
+        "blocker": "not-attempted",
+        "detail": "continuation pages of the same 1645 dossiers in this same key, left for follow-up"
+      },
+      {
+        "item": "Comparison with Sándor Szilágyi (1874), Actes et documents, p. 319",
+        "blocker": "not-attempted",
+        "detail": "cited in a 19th-century pencil note on R0001382_00065; volume not opened"
+      },
+      {
+        "item": "Human palaeographic check of transcriptions",
+        "blocker": "not-attempted",
+        "detail": "all transcriptions were made by AI language-model readers (dual blind agreement 99.57% on 084R and 100.00% on 079R)"
+      }
+    ]
+  }
 }
