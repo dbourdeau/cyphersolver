@@ -27,7 +27,7 @@ c'est pour vous […] juger que, vous fondant d'une part, l'on en faict autant d
 
 J'ay envoyé a Rendan les lettres pour la Royne de Navarre, et croy qu'elle les aura bien tost. [J'ay] receu hier une
 lettre de Villeroy, qui me manda que pour contenter Monsieur du Mayne, a l'instance, prieres et requestes qu'il a
-faicte, lon luy a promis de son revenir, comme aussy se retirent les reistres et Suisses et la reste. Car
+faicte, lon luy a [?promis] de son revenir, comme aussy se retirent les reistres et Suisses et la reste. Car
 [?moy] je croy qu'en deffault qu'il y a de toutes choses, et mesmes d'hommes, il ne pourroit faire au[…];
 neantmoings on se servira de ceste occasion a conclure la paix, et si l'on donne quelque advantage aux Huguenotz,
 l'on se fondera [sur la] rupture de ceste armée, qui nous viendra passer sur le ventre et achever de ruiner ce pauvre
@@ -48,5 +48,5 @@ Du 28^me octobre 1586.
   14 Dec 2026: the gloss over the figures begins "lres" (lettres) before "de M^r de la Forest", and "des" before the figures
   is clear text; both chosen blind (sheets CL and CL2, see NOTES.md), so "des lettres" is no longer bracketed.
 - 14 Dec 2026, f. 167v l. 15 (clear text): "son [?edit] a premier de son [?retour]" re-read as "lon luy a promis de son
-  revenir". "luy" and "revenir" were chosen blind (sheets CLW and CL); "lon" and "promis" are Claude's reading of the same
-  line on the image (not blind-tested); "son" is kept.
+  revenir". "luy" and "revenir" were chosen blind (sheets CLW and CL); "son" is kept. 15 Dec 2026 (sheet LB, reader 2):
+  "lon" chosen blind; "promis" answered Can't tell, so it is bracketed: "lon luy a [?promis] de son revenir".
