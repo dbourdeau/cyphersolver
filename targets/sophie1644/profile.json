@@ -26,8 +26,8 @@
     "partial": false
    },
    "length": {
-    "tokens": 143,
-    "distinct": 51,
+    "tokens": 145,
+    "distinct": 52,
     "unit": "mixed",
     "measured": true,
     "file": "cipher_tokens.txt"
@@ -36,7 +36,7 @@
     "by": "llm from images",
     "source": "Arcinsys Hessen HStAD D 4, 245/1 native scans 015-027 (frames.tsv)",
     "image_quality": "fair",
-    "notes": "Graphic signs, atlas and clear text: impossiblebearclaw, 11 Dec 2026 (no independent second reader). The 37 Layer-2 letter-cipher words were re-read from frames 015, 020, 021 and 023 by Luca Müller with Claude on 13 Dec 2026 (letter_cipher.tsv) and replace the first transcription's Layer-2 tokens, which differed from the frames in nearly every word. No person has checked the Layer-2 signs against the frames."
+    "notes": "Graphic signs, atlas and clear text: impossiblebearclaw, 11 Dec 2026 (no independent second reader). The 37 Layer-2 letter-cipher words were re-read from frames 015, 020, 021 and 023 by Luca Müller with Claude on 13 Dec 2026 (letter_cipher.tsv) and replace the first transcription's Layer-2 tokens, which differed from the frames in nearly every word. No person has checked the Layer-2 signs against the frames. On 14 Dec 2026 six places were corrected from a sign-level scan check by Jason Yao (issue #2284; one reader of unstated kind; the maintainers' review opened the crops of D2 and D3 only): D1 end of L03, D2 'dz' for SYM_13 in L04, D3 SYM_17 and 'h: v.' in L04, D4 SYM_17 in L02, D5 'hir bey.' in L05, D6 the reading of lKuziK in L02 (probable). The corrections are not independent of the first transcription's frames and no person has checked them."
    }
   }
  ],
@@ -45,9 +45,9 @@
    "code",
    "monoalphabetic"
   ],
-  "summary": "Two layers in clear Early New High German Kurrent prose: (1) standalone graphic, monogram and numeral person/word code signs (16 canonical types SYM_01..SYM_16, 105 tokens), unread; (2) 37 inline letter-cipher words in Latin letters, a one-to-one substitution with 18 letter values, read.",
+  "summary": "Two layers in clear Early New High German Kurrent prose: (1) standalone graphic, monogram and numeral person/word code signs (17 canonical types SYM_01..SYM_17, 107 tokens), unread; (2) 37 inline letter-cipher words in Latin letters, a one-to-one substitution with 18 letter values, read.",
   "symbol_kind": "letters and symbols",
-  "distinct_symbols": 50,
+  "distinct_symbols": 52,
   "diacritics": {
    "used": false,
    "note": "No systematic diacritic series observed on the 16 canonical graphic signs."
@@ -57,13 +57,13 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 16,
+   "entries": 17,
    "kinds": [
     "names",
     "places",
     "titles"
    ],
-   "unread_groups": 16
+   "unread_groups": 17
   },
   "nulls": {
    "present": false
@@ -169,6 +169,21 @@
    "kind": "verification",
    "what": "Review of issue #2097 (AI agent, for the maintainers): frames 015, 020, 021, 023 downloaded and hashed against frames.tsv (equal); the key applied to every Layer-2 word of the issue gave German in all 37 words with no exception (decode_layer2.py replays this); frame 015 lines 5-6 seen on the image (the first words `ukz wgk zu wgs` are visible; later signs are small at this scale); signs on 020, 021 and 023 not read at sign level. Prior art searched in the issue for 13 Dec 2026: none.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Issue #2284 (Jason Yao): second sign-level check of frames 015, 016, 020, 021, 023 at 400-800%, by one reader of unstated kind (treated here as an AI reader's check). Layer-2 key and the 37 words confirmed at sign level (the 2-shaped glyph is a tailed z = d, not a numeral). Six corrections applied by the maintainers to transcription.txt, cipher_tokens.txt, SIGN-MAP.tsv, reading.md, translation.md, letter_cipher.tsv: D1 SYM_14 + 'grüßt' at the end of L03, D2 'dz' (das) instead of SYM_13 before luffik, D3 and D4 a new sign SYM_17 (capital F, 2 attestations), D3 'h: v.', D5 'hir bey.' in L05, D6 lKuziK read with a slip. Replays after the change: decode_layer2.py 37 words, 160 letters, no unknown sign; verify_2028.py passed on 145 tokens, 52 distinct, 107 graphic tokens in 17 types. Crops D2 and D3 opened by the maintainers' reviewer and support the author; D1, D4, D5, D6 not opened.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "access",
+   "what": "Same issue: all 5 frames of D 4, Nr. 245/3 (1654 correspondence) and boundary frames 001-002, 020-021 of D 4, Nr. 245/2 screened by the contributor: clear Kurrent, no cipher, no key sheet. Not opened by the maintainers.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -219,16 +234,24 @@
     "source": "https://github.com/dbourdeau/cyphersolver/issues/2097",
     "covers": "the Layer-2 letter cipher",
     "note": "Layer-2 words re-read from frames 015, 020, 021, 023"
+   },
+   {
+    "who": "yao",
+    "role": "transcription",
+    "date": "2026-12-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2284",
+    "covers": "the sign-level scan check of frames 015, 016, 020, 021, 023 and six corrections (D1-D6)",
+    "note": "Second sign check by the contributor; the issue does not say whether a person or a model read the signs (the maintainers' review treats it as one AI reader's check). Six discrepancies between the transcription and the scans, a screening of D 4, 245/3 frames 001-005 (clear Kurrent, no cipher, no key). The maintainers' review opened the crops of D2 and D3 and they support him."
    }
   ],
   "gaps": [
    {
-    "item": "Layer 1: 105 graphic person signs (16 types, SYM_01..SYM_16), unread",
+    "item": "Layer 1: 107 graphic person signs (17 types, SYM_01..SYM_17), unread",
     "blocker": "workable",
     "detail": "A person nomenclator; no key sheet in the files checked. Context and prosopography with the Layer-2 readings as anchors not yet tried."
    },
    {
-    "item": "Layer 2 loose ends: unread sign `ɔ` (L02), F-shaped sign after `keykliyb`, sign after `zey` (L03), sense of men, bullen, bnuden; second person to check the frames",
+    "item": "Layer 2 loose ends: unread sign `ɔ` (L02), sense of men, bullen, bnuden (6 signs, perhaps bruden); a person's check of the frames, including the six corrections of 14 Dec 2026 (the F signs, 'dz', 'hir bey.', the end of L03)",
     "blocker": "workable"
    },
    {
@@ -252,7 +275,7 @@
     "basis": "Key rebuilt by the contributor with Claude from the words in the frames; every one of the 37 words reads as German."
    },
    {
-    "label": "Layer 1: 105 graphic person signs (16 types)",
+    "label": "Layer 1: 107 graphic person signs (17 types)",
     "method": "not solved",
     "extent": "none",
     "basis": "No key sheet found; not attacked with the new key."
@@ -262,11 +285,11 @@
   "key_file": "letter_cipher_key.tsv",
   "fraction_read_unit": "tokens",
   "fraction_read_method": "measured",
-  "fraction_read_source": "cipher_tokens.txt: 143 tokens, of which 37 Layer-2 words have a value (letter_cipher.tsv, decode_layer2.py); 105 graphic person signs and the unread sign `ɔ` have none.",
+  "fraction_read_source": "cipher_tokens.txt: 145 tokens, of which 37 Layer-2 words have a value (letter_cipher.tsv, decode_layer2.py); 107 graphic person signs and the unread sign `ɔ` have none.",
   "codes_open": {
-   "open": 16,
-   "total": 16,
-   "tokens_open": 105
+   "open": 17,
+   "total": 17,
+   "tokens_open": 107
   },
   "texts": [
    {
@@ -284,9 +307,9 @@
     "translation": "translation.md",
     "cipher_markup": "⟦⟧",
     "cipher_words": 143,
-    "holes": 109,
-    "read_share": 0.24,
-    "note": "Read share counted by hand: 143 cipher tokens, holes = 105 person signs + the unread sign ɔ + the 3 words whose sense is doubtful (men, bullen, bnuden). The letter cipher decodes completely; the person signs are the gap.",
+    "holes": 111,
+    "read_share": 0.23,
+    "note": "Read share counted by hand: 145 cipher tokens, holes = 107 person signs + the unread sign ɔ + the 3 words whose sense is doubtful (men, bullen, bnuden); 14 Dec 2026 recount after the six corrections of issue #2284 (143 tokens, 24% before). The letter cipher decodes completely; the person signs are the gap.",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #2097 (AI agent, for the maintainers); not a person",
