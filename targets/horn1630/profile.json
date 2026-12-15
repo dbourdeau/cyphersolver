@@ -129,7 +129,7 @@
     "class": "read",
     "key": "recovered",
     "key_evidence": "62 cipher symbols attested with 0 contradictions on glossed siblings R0000795_00078 & 00122 forming four structured alphabetical homophonic blocks (13-33, 34-53, 58-66 å-ä-ö, 76-98), applied blindly to untouched 00079 (195 groups): DigiCert RFC 3161 holdout coverage 98.97%, lex = 0.3830 vs 200 controls mean 0.0665 (z = +8.41, 0/200; NOT VALIDATED vs 0.45 bar due to 1630 vs modern Swedish spelling), decoding 193/195 tokens into continuous 1630 Swedish including four brand-new unglossed lines.",
-    "method": "key recovered based on plaintext from external sources",
+    "method": "key recovered based on adjacent plaintext",
     "method_basis": "Reconstructed strictly from glossed sibling dispatches R0000795_00078 and 00122 in the same volume and applied blindly to unglossed 00079.",
     "first_break": true,
     "contribution": [
@@ -151,6 +151,12 @@
         "role": "new cipher with solution",
         "note": "Archival discovery in R0000795, sibling key recovery from 00078 & 00122, dual blind AI transcription of bare 00079, DigiCert RFC 3161 holdout (z = +8.41, 0/200), and Swedish/English reading of the four newly revealed closing lines.",
         "date": "2026-12-14"
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "interlinear contemporary decipherments on the glossed sibling dispatches R0000795_00078 (9 Oct 1630) and R0000795_00122 (8 Nov 1630) in the same volume",
+        "date": "1630"
       }
     ],
     "texts": [
@@ -166,10 +172,12 @@
         "summary": "Gustaf Horn warns Gustav II Adolf not to rely upon expected reinforcements from Pomerania, urges the King not to hazard his royal person further in Mecklenburg, and adds four unglossed closing lines advising him to entrust command of that region to an individual officer (någen partecular cawaller).",
         "note": "193/195 tokens (99.0%) mechanically decoded via key.tsv; pre-registered DigiCert RFC 3161 holdout z = +8.41, 0/200 controls (lex 0.3830 vs 0.45 bar against modern sv.json.gz).",
         "reading_review": {
-          "grade": "A",
-          "by": "Viktor Kvant (AI-assisted reading check)",
+          "grade": "B",
+          "by": "PR review of #2339 (AI agent, for the maintainers); not a person",
           "date": "2026-12-15",
-          "note": "Coherent Swedish field dispatch from Field Marshal Gustaf Horn (9 October 1630), RFC 3161 holdout validated (z=+8.41), normalized in reading_079.md and translated in translation_079_en.md."
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Swedish paragraph in reading_079.md reads as coherent 1630 Swedish with two holes; the decryption is unspaced and normalised in the reading. Lines 1-12 parallel the glossed letter 00078. Replaces the contributor's own self-graded review, which does not count."
         }
       }
     ],
