@@ -188,6 +188,27 @@ Read share of the f. 168r entry (`v10_relabel.measure` on `texts/f168_reading.md
 (371 words, 14 holes); recorded. It stays read. The other entry is unchanged at 0.942, so the target stays read in
 part.
 
+## Blind check of four holes in the f. 167 interlinear part (William L. L. Williams V, 14 Dec 2026)
+
+Google Gemini proposed seven changes to `texts/f167_interlinear_reading.md` from the Gallica images (IIIF v3,
+btv1b9001053r, views 331-332). Claude checked them on the image and kept only those that need no change to the figures:
+
+- Rejected: the digit changes for « a voz serviteurs » (f. 167v l. 11) and « je suis vostre serviteur » (l. 20). Gemini
+  rewrote the figure groups so that they decode to the gloss; on the image the figures do not read that way. Both spans
+  stay bracketed. Also rejected: keeping « [?sy] » while calling it a phantom, only to hold the word count.
+- Tested blind (forced choice on one boxed word, four options plus « Can't tell », hidden controls; each answer key stored
+  with its SHA-256 before its sheet went out; `williams_blindcheck_20261214/`):
+  - f. 167v l. 15, clear text: « luy » (sheet CLW, reader 4; the same word on sheet CL was void because its box was
+    misplaced, as the reader flagged) and « revenir » (sheet CL, reader 1).
+  - last figure line: « des » before the figures (sheet CL2, reader 1) and the gloss « lres » (lettres) over them (sheet
+    CL, reader 1). The decode of 70 28 47 88 28 82 gives « letres ».
+  - Controls: « Villeroy » 2 of 2, « aussy » 2 of 2, « retirent » Can't tell (reader 1).
+
+Applied: « son [?edit] a premier de son [?retour] » → « lon luy a promis de son revenir » (« lon » and « promis » are
+Claude's reading of the same line, not blind-tested; « son » kept), and « [?des lettres] » → « des lettres ». English
+updated to match. f. 167 interlinear entry: 397 words, 20 holes = 0.952 (`v10_relabel.measure`; was 393 / 24 = 0.942).
+The state is left for the maintainers.
+
 ## Remaining gaps
 
 Closed 23 Oct 2026: f. 167r after the cross mark and f. 167v, once read only in fragments (texts/f167_interlinear_reading.md).
