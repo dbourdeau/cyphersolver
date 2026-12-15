@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "ariosto1559",
- "title": "Ercole II d'Este to Claudio Ariosto, Ferrara, 23 April 1559 (Estense, Campori E, cc. 39-41): key validated by our protocol, read in part",
+ "title": "Ercole II d’Este to Claudio Ariosto, 23 April 1559, and Claudio Ariosto from Milan, 15 July 1559 (Estense, Campori E, cc. 39–41 and A, c. 1), April read in part, July decoded, not read",
  "documents": [
   {
    "id": "campori-e-39-41",
@@ -37,6 +37,37 @@
     "image_quality": "good",
     "notes": "Two blind passes by AI agents (87.7% of tokens identical); 9 signs settled by a pre-registered blind shape sheet answered by Brice Dudout. No human palaeographer."
    }
+  },
+  {
+   "id": "campori-a-1",
+   "read": "not read",
+   "shelfmark": "Modena, Biblioteca Estense Universitaria, Autografoteca Campori, Lettera A, Ariosto, Claudio, c. 1 (IIIF manifest f3fe3e9c-fffd-4baf-87d9-d5e2d4160635)",
+   "date": "15 July 1559",
+   "year": 1559,
+   "country": "Italy",
+   "route": "Claudio Ariosto, Milan -> recipient unnamed",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment visible on recto or verso.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 58,
+    "unit": "symbols",
+    "measured": true,
+    "file": "july_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Estense Digital Library, c. 1r, native IIIF regions. Compared with WAINUT’s first look.",
+    "image_quality": "good",
+    "notes": "One run across three lines. Raised signs counted separately. Cancellation and possible abbreviation stroke noted. Final pi probably bears 5, possibly 3."
+   }
   }
  ],
  "system": {
@@ -69,21 +100,24 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "No decipherment on the leaves; no edition or study found (web searches, 4-5 Nov 2026); nothing on DECODE or at Cryptiana (Tomokiyo); catalogue 2159 open and no target, PR or issue for cc. 39-41 on origin/main (GitHub API, e2315f8a, 5 Nov 2026). Archivio di Stato di Modena not searched.",
+   "exists": "unknown",
+   "where": "April checks in NOTES.md. For July, WAINUT recorded shapes and Brice Dudout reported two unsuccessful tests. No earlier reading located in the sources searched in PRIOR_ART.md. The Modena correspondence and restricted records remain unchecked.",
    "found": "not found",
    "used": false
   },
   "inputs": [
    "images",
-   "cleartext context"
+   "cleartext context",
+   "published key",
+   "transcription"
   ],
   "attack": "ciphertext-only",
   "first_date": "2026-11-04",
-  "last_date": "2026-11-05",
-  "human_role": "Brice Dudout chose the target, set the rules (protocol, held-out set and thresholds hashed before any key work, one measurement) and answered the blind shape sheet (shapes only, no values shown). AI agents transcribed, learned the key, measured, read and wrote up. No human palaeographer checked the transcription or the reading.",
+  "last_date": "2026-12-13",
+  "human_role": "For April, Brice Dudout chose the target, set the rules (protocol, held-out set and thresholds hashed before any key work, one measurement) and answered the blind shape sheet (shapes only, no values shown). AI agents transcribed, learned the key, measured, read and wrote up. No human palaeographer checked the transcription or the reading. For July, Craig Vander Galien directed AI-assisted work. The transcription, reading and reviews were internal. No human check of the July signs is claimed.",
   "models": [
-   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout",
+   "OpenAI Codex (July image check, internal review, replay and write-up)"
   ]
  },
  "solution": [
@@ -131,7 +165,7 @@
   {
    "date": "2026-11-05",
    "kind": "prediction",
-   "what": "Frozen key applied once to Ariosto c. 1 (targets/ercole1559): WAINUT's transcription M5 0.189 vs 0.294, our copy 0.271 vs 0.204. Another table; c. 1 not read.",
+   "what": "Frozen key applied once to Ariosto c. 1 (targets/ercole1559): WAINUT's transcription M5 0.189 vs 0.294, our copy 0.271 vs 0.204. Dudout provisionally attributed the failure to a different table.",
    "result": "failed"
   },
   {
@@ -139,29 +173,85 @@
    "kind": "reading",
    "what": "Read by sense: 402 cipher words, 262 certain, 95 probable, 6 restored, 39 unresolved (88.8% without restorations); {23} restored as Sua Maestà Catolica.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "transcription",
+   "what": "July c. 1r. Recopy the complete run from the Estense images. Compare WAINUT’s sign sequence and distinguish raised vowels from baseline digits.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Apply Dudout’s April table unchanged. Both key columns agree on every July sign. A square gives e in Goneaga and the rounded form gives t in Mantota.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "reading",
+   "what": "On the native crop the final pi looks more like pi with 5 than pi with 3. Retain ma in the mechanical output and mark m[i?] in the reading. Separate the ring above 8 from the following 1. Internal review only.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "The complete target passed docs/_validate.py with the April reading table. April dominates the result. July alone returned “too short”. See outcome.validation for the full run and validation.txt for Dudout’s original April test.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Key recovered here by annealing on the cipher (with the clear words of the letter as context only) and validated by a single pre-registered measurement on held-out lines. Key 'partial' because code numbers {22}, {24}, {25}{27} have no value.",
+  "method_basis": "Dudout recovered the April key by annealing on the cipher with clear words as context and tested it once on held-out April lines. The July decode uses that known key, with the proposed sentence in view. The April code groups {22}, {24} and {25}{27} remain open.",
   "contribution": [
    "transcription",
-   "key recovered"
+   "key recovered",
+   "decipherment with ambiguous key"
   ],
-  "fraction_read": 0.888,
+  "fraction_read": 0.6275,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Daniel's rule (certain + probable; restored words not counted), counted by script on reading.md: 402 cipher words, 262 certain, 95 probable, 6 restored, 39 unresolved = 357/402 = 88.8%.",
+  "fraction_read_source": "April only, 256 of 408 cipher words. replay.py word_counts() includes the six code occurrences as holes. The July draft is excluded.",
   "verification": [
    "statistical test",
    "historical consistency"
   ],
   "validation": {
-   "date": "2026-11-05",
+   "date": "2026-12-13",
+   "model": "it-cinquecento",
+   "file": "validation.tsv",
+   "tokens": 1889,
+   "types": 47,
+   "tokens_per_type": 40.19,
+   "score": -2.404,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -3.924,
+     "sd": 0.244,
+     "max": -3.392,
+     "z": 6.2,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.952,
+     "sd": 0.019,
+     "max": -2.93,
+     "z": 28.4,
+     "p": 0.1429
+    }
+   },
+   "power": -2.582,
    "verdict": "pass",
-   "file": "validation.txt",
-   "notes": "Contributor's pre-registered held-out test (not docs/_validate.py): protocol, transcription and held-out set H (405 of 1,832 tokens) frozen before any key work; key learned on the rest and frozen; one measurement: M5 0.605 vs 0.155 for the best of 200 permuted keys (gap 0.451); thresholds >= 0.60 and >= +0.30 fixed in advance. The measured key had D = n; the reading uses D = f (after the measurement, confirmed by a blind shape sheet). External test on Ariosto c. 1 failed (another table)."
+   "notes": "All cipher tokens of both letters, dominated by April. No separate July statistical pass. Dudout’s original April result and two unsuccessful July tests are preserved in validation.txt."
   },
   "provenance": "contributed",
   "credits": [
@@ -169,7 +259,8 @@
     "who": "dudout",
     "role": "solution",
     "note": "blind transcription (two passes), key recovered and validated once on held-out lines (M5 0.605 vs 0.155), letter read in part (88.8%), translation",
-    "date": "2026-11-05"
+    "date": "2026-11-05",
+    "covers": "23 April 1559"
    },
    {
     "who": "lccompany",
@@ -182,6 +273,37 @@
     "role": "pointer",
     "note": "catalogue entry 2159 and its vetting",
     "date": "2026-11-03"
+   },
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "covers": "15 July 1559",
+    "note": "Estense lead for catalogue 1566, including c. 1",
+    "date": "2026-10-29",
+    "source": "https://github.com/dbourdeau/cyphersolver/blob/main/research/dudout_leads_2026-10-29/candidates.json"
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "covers": "15 July 1559",
+    "note": "Brice Dudout / Europe chiffrée, key for catalogue 2159 (CC BY 4.0) and two earlier tests on c. 1",
+    "date": "2026-11-05",
+    "source": "https://github.com/dbourdeau/cyphersolver/blob/main/targets/ariosto1559/key.tsv"
+   },
+   {
+    "who": "lccompany",
+    "role": "transcription",
+    "covers": "15 July 1559",
+    "note": "WAINUT’s first look at the July signs",
+    "date": "2026-11-03",
+    "source": "https://github.com/dbourdeau/cyphersolver/blob/main/targets/ercole1559/transcription_c1_1559-07-15_FIRSTLOOK.txt"
+   },
+   {
+    "who": "vandergalien",
+    "role": "transcription",
+    "covers": "15 July 1559",
+    "note": "AI-assisted revised transcription and tentative decode with Dudout’s key",
+    "date": "2026-12-13"
    }
   ],
   "gaps": [
@@ -200,8 +322,14 @@
     "detail": "Archivio di Stato di Modena (Cancelleria, Ambasciatori) not searched; four web searches found nothing decisive"
    },
    {
-    "item": "Ariosto c. 1 (targets/ercole1559) not read: the key does not fit it",
-    "blocker": "no-key-material"
+    "item": "July c. 1r, slash by i and upper mark over final pi",
+    "blocker": "illegible",
+    "detail": "The raised stroke may abbreviate the title. The pi mark looks like 5 but 3 remains possible. No clear copy on the verso."
+   },
+   {
+    "item": "July c. 1r, square, third l and rounded u",
+    "blocker": "too-short",
+    "detail": "Each disputed form or sequence occurs once here. The two April squares do not prove a new value. A contemporary table or clear copy would decide."
    },
    {
     "item": "Catalogue 2160 (8 Jan 1547, cc. 16-17) transcribed blind but not solved: another table, about 180 training signs, no key frozen, no measurement",
@@ -218,17 +346,54 @@
     "translation": "translation.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.888,
+    "read_share": 0.6275,
     "summary": "A countess claims arrears of censi owed by the duke; he refuses those due at the time of her husband's rebellion and offers to pay the future ones to her rather than to the husband, who had false complaints made against him at Philip II's court; she thinks of suing her husband; a favourite, Iacomo, is to have 4,000 ducats; the peace lessens the husband's credit.",
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5 (for Brice Dudout)",
      "date": "2026-11-05",
      "note": "Read as sentences 5 Nov 2026 by one AI reader; Brice Dudout answered the shape sheet only, not the reading. The cipher words construe as Italian sentences inside the clear letter, with gaps: 262 certain, 95 probable, 6 restored, 39 unresolved of 402 (88.8% without restorations), so read in part."
-    }
+    },
+    "cipher_words": 408,
+    "holes": 152,
+    "note": "November’s review used certain plus probable words. The current strict recount in replay.py counts certain words only, includes the six code occurrences and excludes six doubtful bare words. The original edition and grade are unchanged."
+   },
+   {
+    "doc": "campori-a-1",
+    "label": "15 July 1559, Milan, c. 1r (catalogue 1566)",
+    "transcription": "july_transcription.txt",
+    "decryption": "july_decryption.txt",
+    "reading": "july_reading.md",
+    "translation": "july_translation.md",
+    "language": "it",
+    "state": "decoded, not read",
+    "cipher_markup": "**",
+    "summary": "The tentative decode suggests a report about an ambassador. The clause about the peace and the next king is in clear.",
+    "note": "Method: read with known key. The word count describes the draft only. Five words have marked doubts. No July word was independently verified.",
+    "cipher_words": 12,
+    "holes": 5,
+    "read_share": 0.5833
    }
   ],
   "key_file": "key.tsv",
-  "notes": "The key is ours and reusable (key.tsv, CC BY 4.0); it is not the key of Ariosto c. 1 or of catalogue 2160, both declared not read."
+  "notes": "Brice Dudout’s April key is unchanged. July is decoded, not read. Both earlier tests failed and the proposed sentence informed the final shape choices. No July word has independent confirmation.",
+  "parts": [
+   {
+    "label": "23 April 1559, Ercole II to Claudio Ariosto",
+    "records": "2159",
+    "method": "key recovered from ciphertext-only",
+    "extent": "partial",
+    "basis": "Brice Dudout recovered the key on the April letter. See validation.txt for his original test."
+   },
+   {
+    "label": "15 July 1559, Claudio Ariosto from Milan",
+    "records": "1566 (Campori A, c. 1 only)",
+    "method": "read with known key",
+    "extent": "none",
+    "basis": "Decoded, not read. The unchanged April table fits a transcription settled with the sentence in view. Both earlier July tests failed."
+   }
+  ],
+  "key_evidence": "For July, Brice Dudout’s April key (catalogue 2159, key.tsv, CC BY 4.0) and his original April test in validation.txt.",
+  "fraction_read_unit": "words"
  }
 }

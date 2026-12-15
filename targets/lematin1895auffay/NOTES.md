@@ -15,6 +15,10 @@ nine (1 Feb, 24 Feb, 16 Mar, 13 Apr, 23 May, 1 Jun, 3 Jun, 22 Jun, 29 Jun) had n
 10 August is all in clear (*Très triste. Comprends pas lettre ...*) and is not counted. Catalogue 9646, 9647
 (M. M. and M., January 1895) and 9659 (L. 13, December 1895) use other ciphers and are not part of this target.
 
+## Credit
+
+minimumnz (with Gemini 4 Neon, an AI transcription; no person checked the facsimiles) sent ten of these notices (catalogue 9648-9657, PR #2303, 14 Dec 2026) transcribed from the same Gallica page-4 facsimiles and read with the same shift-15 key. The ten transcriptions are identical to ours group for group, so the PR was closed as a duplicate of this folder; it stands as an independent transcription check and is credited as transcription.
+
 ## Sources
 
 BnF Europeana OCR export (`.archive850/le_matin.zip`, `1895/<date>/<date>.metadata.fulltext.json`,

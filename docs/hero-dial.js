@@ -669,9 +669,11 @@
       await model(map).catch(err=>console.warn('Using flat cipher dial',err));
     }
     const compare=document.querySelector('.version-link');
-    compare.href=engine ? '?version=1' : '?version=2';
-    compare.textContent=engine ? 'Compare with Version 1 ↗' : 'Try the Grand Cipher Engine (WebGL 2) ↗';
-    compare.hidden=false;
+    if(!engine) {
+      compare.href='?version=2';
+      compare.textContent='Try the Grand Cipher Engine (WebGL 2) ↗';
+      compare.hidden=false;
+    }
     last=0;
     if(!paused && !running) assembly=duration;
     schedule();
