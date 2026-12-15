@@ -1,22 +1,25 @@
-# SOLNZE C3 · Lutovinov on Silesia and Berzin’s return traffic, May 1921 (669)
+# SOLNZE C3 · Berzin on Shuman and Lutovinov on Silesia, February–May 1921 (669, 6920)
 
 **Read in part. Key recovered from ciphertext-only.**
 
 [Lutovinov’s No. 461](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-1265.jpg) of 30 May describes a proposed independent Silesian republic on both banks of the Oder. The name of the party is damaged. [Moscow No. 189](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0614.jpg) and its [continuation](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0615.jpg) give instructions about Shuman and financing. The close names Berzin and gives 8 May and three seven nine. The intercept sheet is dated 12 May.
 
-**41 strict word occurrences** in S13 and S15, plus **14** on W3. The original reserve assignment failed, with zero words credited. That dispatch is excluded. No locked reserve passed for C3. The internal check recovered all ten row starts from S15 alone and again from the return message alone. S13 gives six strict words. Its French names and the proposed verb remain conjectural.
+**41 strict word occurrences** in S13 and S15, plus **14** on W3 and **10** on 6920. The original reserve assignment failed, with zero words credited. That dispatch is excluded. No original reserve passed for C3. The later test on 6920 is separate. The internal check recovered all ten row starts from S15 alone and again from the return message alone. S13 gives six strict words. Its French names and the proposed verb remain conjectural.
+
+[Moscow No. 3566](texts/6920/en.txt) of 11 February addresses Brodovsky in Berlin. It mentions **Шуман**, asks him to issue 50,000 marks and appears to request two passports for travel to Yugoslavia. A further transfer of one [?million] marks follows. The closing бррзин нр один один восем suggests **Berzin, No. 118**. W3, dated 8 May in the cipher, also concerns Shuman and financing and ends with Berzin, No. 379. Neither the damaged signature nor the identity of the two travellers is certain.
 
 ## Sources and extent
 
-NARA RG 59, Central Decimal File 861.00, M316 rolls 40–48, digital copies in RG 64. The US High Commission at Constantinople forwarded the intercepts to Washington. The parallel Polish series is in the Centralne Archiwum Wojskowe, Warsaw, NDWP Division II, I.301.8.660. This edition covers the bodies linked below. Other telegrams on the same sheets are separate.
+NARA RG 59, Central Decimal File 861.00, M316 rolls 40–48, digital copies in RG 64. The US High Commission at Constantinople forwarded the intercepts to Washington. The parallel Polish series is in the Centralne Archiwum Wojskowe, Warsaw, NDWP Division II, I.301.8.660 and I.301.8.663. This edition covers the bodies linked below. Other telegrams on the same sheets are separate.
 
 | ID | Scans | Use | Strict / words | Holes | State | Subject |
 |---|---|---|---:|---:|---|---|
 | S13 | [M316-042-1260.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-1260.jpg) | train | 6/17 | 11 | decoded, not read | Fragment of a report on Silesia. The names look like Panafieu and Niessel. The damaged verb cannot establish their policy. |
 | S15 | [M316-042-1265.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-1265.jpg) [M316-042-1266.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-1266.jpg) | train | 35/83 | 48 | read in part | A proposal for a Silesian republic on both banks of the Oder. The report goes on to a dispute over the plebiscite and the Polish army’s position. |
 | W3 | [M316-042-0614.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0614.jpg) [M316-042-0615.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-0615.jpg) | return | 14/32 | 18 | read in part | Instructions about Shuman’s work and financing. The dispatch ends with Berzin, 8 May and an internal 379. The intercept sheet is dated 12 May. |
+| 6920 | [663/1 p. 139](https://web.archive.org/web/20200703151708id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_663_1.pdf#page=139) | later transfer | 10/37 | 27 | read in part | Instructions to Brodovsky about Shuman, 50,000 marks and two probable passports for travel to Yugoslavia. The signature, serial and larger amount need repairs. |
 
-Across the complete edition **55 of 132 estimated cipher words** (41.7%), 77 holes. This includes strict occurrences inside fragments. Only entries marked read in part are offered as prose. Allegations and proposals are what the senders reported.
+Across the complete edition **65 of 169 estimated cipher words** (38.5%), 104 holes. This includes strict occurrences inside fragments. Only entries marked read in part are offered as prose. Allegations and proposals are what the senders reported.
 
 ## Key and method
 
@@ -54,7 +57,15 @@ The review’s −3.0818 on 213 clean units reproduces with the raised group omi
 
 Earlier decipherment remains **unknown**. British Soviet decrypts survive in [TNA HW 12/20–25](https://discovery.nationalarchives.gov.uk/details/r/C3086420). Their contents are offline. The [US War Department copies, RG 457 6707N](https://catalog.archives.gov/id/23890165), also remain unchecked. See [the searches](PRIOR_ART.md).
 
-The Russian adapter to `docs/_validate.py` passed on all 932 assigned suffixes (-2.939, best of six shuffled refits -3.912). The artificial control scored -3.976 (underdetermined). This check scores all assigned letters, including fragmentary passages and any mechanical trailer values. The separate transfer tests remove the six-digit ending and break at any damaged pair. For each four-letter window the score is the log probability of its last letter given the first three. Shuffles preserve run boundaries, parity, the order of the two other digits, immediate repeats and block ends in blocks of at most 76. Redeals permute the values of occupied cells. The interior test drops the outer twelve positions at each end and any window touching a repeated or training trigram. A zero exceedance count is a finite-sample result.
+The Russian adapter to `docs/_validate.py` passed on all 1,119 assigned suffixes (-3.080, best of six shuffled refits -4.015). The artificial control scored -4.146 (underdetermined). This check scores all assigned letters, including fragmentary passages and any mechanical trailer values. The original transfer tests remove the six-digit ending and break at any damaged pair. For each four-letter window the score is the log probability of its last letter given the first three. Shuffles preserve run boundaries, parity, the order of the two other digits, immediate repeats and block ends in blocks of at most 76. Redeals permute the values of occupied cells. The interior test drops the outer twelve positions at each end and any window touching a repeated or training trigram. A zero exceedance count is a finite-sample result.
+
+### Later transfer to 6920
+
+For 6920 the unchanged C3 table gives ten strict words and seven exact words with rare cells, including Шуман. Of the strict words, переведен and three occurrences of один fall entirely after field 124. The same reserve has rare будет and марок. The February prefixes differ from the May traffic. In 11 of 186 the first two digits agree. The adjacent suffix and following prefix have no digit in common at 127 of 185 joins. No rule is assumed for these prefixes. The screen counts the first four digits of 339933 as a unit. The edition marks the entire trailer and credits none of it.
+
+The [local split](texts/6920/reserve.json) after field 124 predates the route screen on the earlier tape. The first part selected the route. None of 9,999 shuffled refits reached either observed score. The native copy resolves 15 masked digits and changes field 47 from 9091 to 9691 without altering its suffix. The reserve score increased from 0.1307 on the original tape to 0.2241 on the native copy. Each had one held exceedance in 99,999 extended refits, including a score of 0.2308 on the native tape. This longer check qualifies the initial zero count. The corrections came after selection. These are within-message comparisons on previously studied material. No public freeze or correction for screening many messages is claimed.
+
+Run `python targets/solnze1921c3/check6920.py DIRECTORY/III.txt` on the DVP text described below. This checks the earlier tape digest and the strict and rare words after the cut. It permutes only reserved groups of equal length and parity, keeping endpoints and immediate repeats fixed. With the route fixed, no shuffle in 10,000 matched the held score. Each held unit scores the log probability of its letters relative to uniform given the preceding two letters. The model uses the first 650,000 characters of DVP III and adds 0.3 to each trigram count. A gap breaks context and costs 1.5.
 
 ## Reading conventions and replay
 
@@ -68,12 +79,14 @@ For the score replay, extract [II](https://dvp.sssr.su/II.pdf), [III](https://dv
 
 ## Transcription doubts
 
+- 6920 (663/1, p. 139) - read: 0897 at 30, 9691 at 47, 3025 at 50, 0175 at 62, 7352 and 4388 at 83–84, and 2832 at 100. Checked: image, decode, transcription. The possible 9025 at field 50 would leave the decoded suffix unchanged. The third digit at 100 is cramped. The verb stays doubtful. At 172, 174 and 182 the readings 2917, 4579 and 5566 give о, и and и. The header says w 155 although 186 groups precede 339933. The final field is split as in W3 for the ledger alone.
 - S13 (NARA M316-042-1260) - read: see tape.txt and decode.tsv; checked: image, decode. Leading fade of unknown extent. Retain ?533, 647?, 0?01 and 867?. The raised 9 does not resolve the overwritten group.
 - S15 (NARA M316-042-1265/1266) - read: see tape.txt and decode.tsv; checked: image, decode. The indicator is blacked out. Retain 86?6, 099?, 035?, 173? and ?873. The two printed sheets end in 3399 34.
 - W3 (NARA M316-042-0614/0615) - read: see tape.txt and decode.tsv; checked: image, decode. Split B and N spacers. Preserve 7672 under a raised 2. Read 2584 1232 on 0615. The placement of 2173 and the omitted line starts are documented above. Keep 2220/S separate.
 
 ## Remaining gaps
 
+- 6920 - blocker: illegible. No parallel resolves the given names, damaged signature, final digit of the internal serial or беопа. Field 100 is cramped. The literal text has сроехать.
 - S13 - blocker: illegible. The beginning is clipped and the verb is damaged. The general’s name has no secure letter-by-letter confirmation.
 - S15 - blocker: no-key-material. A blacked-out indicator and damaged party name, modifiers and ending have no intact parallel or checked period key.
 - W3 - blocker: too-short. An isolated insertion and short marginal starts leave ordering uncertain. No second reception or clear copy settles the opening or the damaged first serial.
@@ -95,4 +108,4 @@ Craig Vander Galien. Daniel Bourdeau and the Cyphersolver project identified the
 
 AI disclosure. OpenAI Codex recovered the keys, proposed readings and prepared the edition. Google Gemini worked on the structural analysis, checked readings and retranscribed selected scans. Claude Code coordinated the work. All model reviews were internal.
 
-Human review: Craig Vander Galien reviewed this reading.
+Human review: Craig Vander Galien reviewed this reading. This statement applies to the earlier edition. The additional reading of 6920 has had internal model review.

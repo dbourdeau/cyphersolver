@@ -23,3 +23,9 @@ Searched Cyphersolver targets, profiles, catalogue, research sweeps, open GitHub
 [Faizulin, pp. 264–265, note 41](https://history.org.ua/LiberUA/978-966-02-7562-1/978-966-02-7562-1.pdf#page=264) quotes a Prague report of 27 May on Andrukh and the Kyiv bookshop in C1. Prague gives Авраменко and Petliura, Berlin Абраменко and Konovalets. [DVP SSSR IV, pp. 222–223, doc. 153](https://dvp.sssr.su/IV.pdf) of 18 July connects Colonel Freiberg with Ataman Semenov, supporting the damaged name in C2. These are different texts. The reciprocal 409 exchange belongs to C2 and Berzin’s No. 189 to C3. Neither return was used to fit a key.
 
 Earlier decipherment remains **unknown**. British Soviet decrypts survive in [TNA HW 12/20–25](https://discovery.nationalarchives.gov.uk/details/r/C3086420). Their contents are offline. The [US War Department copies, RG 457 6707N](https://catalog.archives.gov/id/23890165), also remain unchecked.
+
+## Catalogue 6920 · 15 December 2026
+
+Queries included `"Белла" "Арманд Шуман" "пятьдесят тысяч марок" Югославию Берзин 1921 Бродовский`, `"два паспорта" "проехать в Югославию" Берзин Шуман 1921` and `"pięćdziesiąt tysięcy marek" "dwa paszporty" Jugosławii Berzin 1921`. The 9 February note to Brodovsky on the Subbotnik is a different document. The group search returned only the same Polish page. The May dispatch W3 is related traffic, with a different serial, date and text.
+
+The checks covered DVP SSSR II–VI, Moscow–Berlin, the indexed Russian historical documents, the Polish print index, and the Cyphersolver catalogue, issues and pull requests. No earlier reading emerged. Unindexed Polish translations, British HW 12, other RG 457 files and Soviet office copies remain unchecked at document level. Priority is unknown.
