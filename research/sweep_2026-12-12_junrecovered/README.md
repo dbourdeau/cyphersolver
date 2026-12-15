@@ -1,0 +1,9 @@
+# Berlin to Moscow, 29 June 1921
+
+Reviewed with Codex (GPT-6). Relays 333 and 335 recover the numbers of two incomplete typescripts. Relay 337 is on a sheet bound out of order. For the parallel readings of 336 and 338 see records 9018 and 9019.
+
+| ID | Reference | Scope |
+|---|---|---|
+| 9048 | I.301.8.660, part 3, PDF 66–68, Funkspruch 579 | Open. Polish intercept, PDF 66–68, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Berlin relay 333, count 257. The four-digit body opens 7697 6257 1542 4686 and ends with a short 33. The marker resembles SOLNZE. Brodowsky signature on page 68. The typed copy on p. 44 lacks the original number. Its relay, 6433 5853 and short final 33 match the manuscript. Treat both as a single wire between 586 and 581. |
+| 9049 | I.301.8.660, part 3, PDF 69–71, Funkspruch 583 | Open. Polish intercept, PDF 69–71, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Berlin relay 335, count 205. Header at the foot of p. 69, SWET body on p. 70 opening 42682 90950 10226. Ends 80187 89800 before the Brodowsky signature on p. 71. Typed relay 335 runs from p. 44 onto p. 45 with the serial missing. It shares 90950 10226 and 36965 10115 with this copy. The next relay 336 is catalogue 9018. |
+| 9050 | I.301.8.660, part 3, PDF 76 and 73, Funkspruch 578 | Open. Polish intercept, PDF 76 and 73, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Berlin relay 337, count 205. SWET, 05324 20736 55494 in the opening line on manuscript sheet 13. The 00125 marker near the foot precedes 00150 and 00175 on sheet 14, which ends with a Brodowsky signature. Sheet 13 is bound after sheet 16. The proposed join to sheet 14 rests on numbering and count markers. The end overlaps the damaged typed capture of 336, but 337 has a separate heading and different opening. Counted on the strength of sheet 13. |
