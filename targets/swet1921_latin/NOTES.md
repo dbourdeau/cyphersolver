@@ -2,7 +2,7 @@
 
 **Read in part.** On 14 July Thomas gave 22 August as the date of the German party congress. He asked for the delegates to return immediately after the congress, except for Paul Froelich. On 2 August he asked whether the Greek delegation would pass through Berlin or could still be reached in Moscow. These two messages, 649b and 731, were withheld when assigning the letters and syllables.
 
-The same [80 cell values](key.tsv) give German and French passages in 15 dispatches. Thirteen are represented by their complete bodies. The other two are the German endings of 604 and 684. The [Russian SWET reading](https://github.com/dbourdeau/cyphersolver/pull/2420) covers their opening passages. The two tables share the decimal indicators and the transposition procedure. No assignment agrees at the same address across the two tables. Even the stop moves from 90 to 97. An even opening group occurs on two German messages, 202 and 407.
+The same [80 cell values](key.tsv) give German and French passages in 15 dispatches. Thirteen are represented by their complete bodies. The other two are the German endings of 604 and 684. The [Russian SWET reading](../swet1921/NOTES.md) covers their opening passages. The two tables share the decimal indicators and the transposition procedure. No assignment agrees at the same address across the two tables. Even the stop moves from 90 to 97. An even opening group occurs on two German messages, 202 and 407.
 
 ## Documents
 
