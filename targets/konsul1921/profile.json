@@ -215,7 +215,15 @@
         "cipher_words": 72,
         "holes": 47,
         "read_share": 0.347222,
-        "note": "Estimated divisions across the whole cipher body. Count each uncertain or supplied word and each gap of unknown extent as one hole."
+        "note": "Estimated divisions across the whole cipher body. Count each uncertain or supplied word and each gap of unknown extent as one hole.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2327 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-15",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Read texts/A/ru.txt and en.txt as sentences: operations summary of the 3rd Kazan Rifle Division at 09:00 on 19 April, a regiment concentrated near Dzhankoy, companies at Dzhankoy station, regimental school at colony Neiman, signed by chief of staff Sergeyev. Many words bracketed (25/72 strict, 22 without telegraphic compounds) and the middle and the end are holes. Scans not re-read; replay.py reproduced."
+        }
       },
       {
         "doc": "B",
@@ -231,7 +239,15 @@
         "cipher_words": 34,
         "holes": 21,
         "read_share": 0.382353,
-        "note": "Estimated divisions across the whole cipher body. Count each uncertain or supplied word and each gap of unknown extent as one hole."
+        "note": "Estimated divisions across the whole cipher body. Count each uncertain or supplied word and each gap of unknown extent as one hole.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2327 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-15",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Borderline; scope is the heading only. Read texts/B/ru.txt and en.txt: 'Operations summary of the 3rd Kazan division to 9 o'clock on 26 April this year. Feodosiya. Map ten versts.' After the first stop only two isolated words are read and the narrative and signature are decoded, not read (as the NOTES say). 13/34 strict words (12 without telegraphic compounds). Scans not re-read; replay.py reproduced."
+        }
       }
     ],
     "fraction_read": 0.358491,
