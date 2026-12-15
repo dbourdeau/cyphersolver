@@ -37,3 +37,18 @@ position, as far as can be seen); one hole is faint. The recto is read in the po
 - **Images:** used for study only; none is in this folder.
 
 Brice Dudout (with Claude Opus 5.5 agents), 14 Dec 2026.
+
+## Follow-up: scans 2-3
+
+Scans 2-3 of the same unit hold another letter with a cipher block of 38 rows of 17 cells: a 17 x 17 turning grille.
+Its key was recovered on sister letter no. 129, which has three grids of the same kind and a period decipherment, then
+frozen and tested on 130 (p < 0.001 against 1,000 random grilles).
+
+- Repnin and Benoît asked the King, in a private audience, to undo the Constitution of [17]6[4] on plurality and to
+  annul the confederation, threatening a public declaration and a re-confederation.
+- The King refuses his ministers; the Austrian General is believed to flatter him.
+- Repnin gave a "republican" dinner attended by "our whole party"; the writer awaits Mokronowski.
+- Read in part: 0.955 of letters (sure + probable), 0.637 of words by the read bar.
+
+**Checks:** `python3 s2-3_decode.py --check` reproduces `s2-3_decryption.txt` and checks that the 72 holes cover every
+cell but the centre once.
