@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "target": "urdaneta1947",
+  "title": "Rafael Urdaneta to Relaciones, radiogram 48, closing groups, late June 1947 (catalogue 5020)",
+  "documents": [
+    {
+      "id": "48",
+      "read": "read in part",
+      "shelfmark": "SRE, Acervo Histórico Diplomático Genaro Estrada, AEMCHI-1-3, PDF p. 188 (f. 123). Radiogram 49 and worksheets, pp. 190-198.",
+      "date": "late June 1947",
+      "year": 1947,
+      "country": "Mexico",
+      "language": "Spanish",
+      "route": "Santiago, Chile → Mexico City, Mexico",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "partial": true,
+        "source": "Pencilled note under the line on p. 188, and the worksheets of radiogram 49 (pp. 196-198)."
+      },
+      "length": {
+        "tokens": 7,
+        "distinct": 7,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://drive.google.com/file/d/195m2wCmbBhwRdRIKxUIdaaPcfFBrOlS5/view?usp=sharing (PDF p. 188)",
+        "image_quality": "fair",
+        "notes": "Last line read at 600 and 900 dpi. The last letter of GAMEL is overprinted by show-through. See NOTES.md."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "code"
+    ],
+    "summary": "Five-letter groups stand for Spanish words, phrases, punctuation, single letters or parts of words, with alphabetical runs inside sections.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 86,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true,
+      "kinds": [
+        "common words",
+        "names",
+        "word parts",
+        "places",
+        "titles",
+        "phrases"
+      ],
+      "unread_groups": 0
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "partial",
+    "notes": "TABEN is an end-of-message marker with no dictionary value, like MOKER in dealba1948."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "found": "before attempt",
+      "used": true,
+      "where": "Code values of dealba1948 and the worksheets of radiogram 49; a pencilled note on p. 188 names the cipher number. No earlier modern reading of the closing groups was located."
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "known plaintext",
+      "cleartext context"
+    ],
+    "attack": "known plaintext",
+    "human_role": "Brice Dudout directed the work. AI tools read the scan and sorted the code tables.",
+    "models": [
+      "Anthropic Claude Sonnet 5.5 (scan reading, table lookup, write-up)"
+    ],
+    "tools": [
+      "pdftoppm and macOS Vision OCR for finding the marker TABEN",
+      "Python lookup of alphabetical bounds (apply.py)"
+    ],
+    "first_date": "2026-12-16",
+    "last_date": "2026-12-16"
+  },
+  "solution": [
+    {
+      "date": "2026-12-16",
+      "kind": "literature search",
+      "what": "Checked the catalogue, repository and open pull requests. No earlier reading of 5020.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "transcription",
+      "what": "Read the seven groups at the foot of p. 188 and the pencilled note under them.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "solver",
+      "what": "Looked up each group in the dealba1948 tables and the no. 49 worksheets; printed the two sorted neighbours of the groups without a value.",
+      "result": "worked",
+      "technique": [
+        "plaintext matching"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "reading",
+      "what": "Read CONTINUO INFORMANDO EN CIFRADO NUMERO 49 and the end marker TABEN (36 pages of the volume; pp. 306 and 573).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "Code values of dealba1948 and the worksheets of radiogram 49 (pp. 196-198) give three groups. Alphabetical bounds and a pencilled note on the sheet give three more. TABEN is an end marker.",
+    "key_evidence": "FABOR = CIFRADO and LAMOT = NUMERO on pp. 485/489 and 216; GAMEK = 48 on p. 196; ATENTAMENTE = JORAG on p. 573.",
+    "contribution": [
+      "key recovered"
+    ],
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Cipher passage of radiogram 48 marked > in reading_es.md. Restorations count as holes; the end marker is not a word.",
+    "fraction_read": 0.5,
+    "verification": [
+      "contemporary decipherment",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "dudout",
+        "role": "solution",
+        "date": "2026-12-16",
+        "note": "Directed the reading with Anthropic Claude Sonnet 5.5."
+      },
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-12",
+        "source": "targets/dealba1948 (#2076)",
+        "note": "Code tables of the Santiago embassy used for every value."
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "date": "1947",
+        "source": "SRE AEMCHI-1-3, pp. 188, 196-198, 306, 573.",
+        "note": "Embassy staff: worksheets and the pencilled note."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "date": "2026-12-08",
+        "source": "research/sweep_2026-12-08_next500_aemchi",
+        "note": "Identified the target."
+      }
+    ],
+    "key_file": "key.tsv",
+    "gaps": [
+      {
+        "item": "GAMEL (6)",
+        "blocker": "open-codes",
+        "detail": "No worksheet gives 49; the value rests on order and a pencilled note."
+      },
+      {
+        "item": "TABEN versus MOKER",
+        "blocker": "open-codes",
+        "detail": "The role of each end marker is not shown."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "48",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.tsv",
+        "reading": "reading_es.md",
+        "translation": "translation_en.md",
+        "state": "read in part",
+        "language": "es",
+        "cipher_markup": ">",
+        "cipher_words": 6,
+        "holes": 3,
+        "read_share": 0.5,
+        "summary": "The closing groups say that the embassy continues reporting in cipher no. 49. They carry no news of their own.",
+        "note": "TABEN is an end marker, not counted as a word."
+      }
+    ]
+  }
+}
