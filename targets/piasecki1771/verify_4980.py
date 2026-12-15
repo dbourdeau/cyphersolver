@@ -41,14 +41,14 @@ def main() -> int:
         assert actual == expected, f"SHA256 mismatch for {rel}: {actual} != {expected}"
         checked += 1
 
-    # 3. Import replay.py and confirm mechanical() and reading() return 6 aligned full-page segments
+    # 3. Import replay.py and confirm mechanical() and reading() return 12 aligned page segments
     spec = importlib.util.spec_from_file_location("replay_piasecki1771", str(HERE / "replay.py"))
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
     mech = mod.mechanical()
     read = mod.reading()
-    assert len(mech) == 6 and len(read) == 6, f"Expected 6 segments, got {len(mech)}/{len(read)}"
-    print(f"OK: verified {checked} files in SHA256SUMS.txt, 6 replay segments, 0 bytecode/image artifacts.")
+    assert len(mech) == 12 and [label for label, _ in mech] == list(read), "Replay pages differ"
+    print(f"OK: verified {checked} files in SHA256SUMS.txt, 12 replay segments, 0 bytecode/image artifacts.")
     return 0
 
 

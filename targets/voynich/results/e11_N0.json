@@ -1,0 +1,101 @@
+{
+ "cap": 0.0,
+ "params": {
+  "nomen": 1818.179583211231,
+  "p_single": 0.5678613034025268,
+  "homo": 31.622126831790514,
+  "overlap": 1,
+  "p_null": 0.0,
+  "p_pool": 0.23757664943854917,
+  "p_sticky": 0.288157549301907,
+  "ab_rot": 2,
+  "p_jump": 0.710943081291054
+ },
+ "table_size": 60512,
+ "fit_matches": 18,
+ "fit_distance": 14.112272631092262,
+ "missed": [
+  "b_len_sd",
+  "c_hapax_types",
+  "k_jsd_halves"
+ ],
+ "fit_values": {
+  "d_adj_exact": 0.008541109481494263,
+  "d_adj_ld1": 0.044891151180513615,
+  "j_jacc_excess": 0.03383579860089893,
+  "k_jsd_halves": 0.0023900795284486544,
+  "a_h0_raw": 4.321928094887363,
+  "a_h1_raw": 3.85123694575772,
+  "a_h2_raw": 2.222606467843328,
+  "a_h3_raw": 1.9207094794832251,
+  "a_h2_mrg": 2.442045402338541,
+  "a_h3_mrg": 2.219495471550852,
+  "b_len_mean": 4.822654857077127,
+  "b_len_sd": 2.152022062205685,
+  "b_len1": 0.03166158624259504,
+  "b_len9": 0.05918214758152643,
+  "c_zipf": -1.1732639825771987,
+  "c_ttr": 0.15914188761718526,
+  "c_hapax_types": 0.5885435489700036,
+  "c_hapax_tokens": 0.09366193132800368,
+  "c_heaps": 0.733946576597912,
+  "f_irrev": 0.135,
+  "f_lock": 0.6223902915971703
+ },
+ "seeds": {
+  "1": {
+   "fit": 17,
+   "missed": [
+    "b_len_sd",
+    "c_hapax_types",
+    "d_adj_exact",
+    "k_jsd_halves"
+   ]
+  },
+  "2": {
+   "fit": 16,
+   "missed": [
+    "b_len1",
+    "b_len_sd",
+    "c_hapax_types",
+    "d_adj_exact",
+    "k_jsd_halves"
+   ]
+  },
+  "3": {
+   "fit": 15,
+   "missed": [
+    "b_len1",
+    "b_len_sd",
+    "c_hapax_types",
+    "d_adj_exact",
+    "d_adj_ld1",
+    "k_jsd_halves"
+   ]
+  },
+  "4": {
+   "fit": 15,
+   "missed": [
+    "b_len1",
+    "b_len_sd",
+    "c_hapax_types",
+    "d_adj_exact",
+    "d_adj_ld1",
+    "k_jsd_halves"
+   ]
+  },
+  "5": {
+   "fit": 17,
+   "missed": [
+    "b_len1",
+    "b_len_sd",
+    "c_hapax_types",
+    "k_jsd_halves"
+   ]
+  }
+ },
+ "mean_fit_5": 16.0,
+ "trials": 226,
+ "prereg_sha256": "afb287f6c9ada9b7c62e194a22a121a77e9e84ee69fcc3a38dc345fe410010a2",
+ "reading": "fits at that size"
+}
