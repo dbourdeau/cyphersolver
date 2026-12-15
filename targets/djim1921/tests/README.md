@@ -1,6 +1,6 @@
 # How much did the table predict?
 
-The three sets of output-symbol predictions were fixed locally on 15 December
+The first three sets of output-symbol predictions were fixed locally on 15 December
 2026 before restoring any of the reserved pairs. There was no public
 freeze on the Cyphersolver registry. The files allow a recount. The
 order of events rests on the contributors’ record. Earlier work had
@@ -85,3 +85,57 @@ alone on 1314 fared poorly, with 7 of 19 reaching that score. These
 conditional comparisons do not repeat the editorial choice of links
 or the interpretation of the joins. The file records search results.
 The small replay recomputes the predictions without running the optimizer.
+
+## No. 91 · a later transfer test
+
+The [saved scores](91-grid.tsv) cover the real tape and 99 refits apiece
+under two nulls. Each row gives W at the raw winner, then 152 scores
+(integer language score divided by 64 and by the number of letters,
+printed to ten decimal places). F1 pairs from 31403. F2 omits 31403
+and inserts an unknown field after retained field 122. A third pairing
+based on local sign coverage duplicated F1. T is the expanded table,
+Tc omits 07, 32, 35, 53, 54 and 60. Stop 28 interrupts the search score.
+Widths run from 8 to 45. W counts letters covered by words of at least
+six letters occurring at least three times in DVP II–VI.
+
+- **n1** shuffles pairs with masks, counts and local repetition constraints.
+  The shuffles share an ancestor, so exchangeability is approximate.
+- **n2** permutes the 44 non-stop values in groups of four signs of
+  similar frequency, then drops the same six signs for the reduced table.
+
+The planned test required all three upper tails to be at most .01.
+The maximum raw score chose F2/Tc/45, with W = 0. Counting the observation
+in each set of 100 gives .70 and .06 for the score and 1.00 for W against
+n1. The test failed. The choice to pursue F1/T/17 came afterwards.
+
+Replay recounts two post hoc comparisons from the saved scores. For each
+null separately, standardize each setting across all 100 rows, including
+the observation. Rank the largest standardized score on the real tape
+against the corresponding maximum on each row. F1/T/17 wins at .01 under
+each null. Alternatively, rank the raw maximum over widths for F1/T,
+then multiply by four for the two pairings and two tables. That gives
+.04 for each null. These are empirical ranks at limited resolution.
+Neither procedure covers later changes to the statistic or earlier key
+development. Replay checks the ranks without rerunning the optimizer.
+
+### Masked positions and prior exposure
+
+The fits masked retained groups 66–68 and 141–143, including wire pairs
+172 and 352 that touch only one masked digit. The [record](91.tsv)
+lists the 14 fully masked pairs. Ten guesses and four abstentions
+(`-`) were recorded locally before the release report. The choice to
+open the reserve followed the failed test. Both digit runs had appeared
+in earlier analyses, including an explicit example of 33014 next to 42134.
+There was no public freeze or fully blind test.
+
+For a sensitivity check, discard pairs 357–359 touching 33014. Permute
+the remaining occurrences within each column, keeping the same adjacent
+equalities of signs and of assigned outputs, including both edges in
+wire order. Count abstentions as misses. Both transcriptions give 7/11,
+with 8 of 21,600 arrangements reaching that score (p = 1/2,700).
+The singleton ю at position 416 is fixed under these permutations.
+This calculation cannot remove prior exposure.
+
+Of the strict words, *выдал*, *важным* and *умоляю* each contain one
+correct forecast (а, ы and м). The к of *марок* contradicts the predicted
+в. The singleton is in the uncounted *имеются*.

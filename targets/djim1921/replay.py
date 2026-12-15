@@ -7,16 +7,18 @@ import re
 from collections import Counter, defaultdict
 from fractions import Fraction
 from functools import lru_cache
+from itertools import permutations
 from pathlib import Path
+from statistics import fmean, pstdev
 
 ROOT = Path(__file__).resolve().parent
 DIVIDED = False
 POLYPHONY = {}
-SOURCES = dict(key="key.tsv and orders.json", transcription="1314, Kopp, 74: cipher.txt",
-               reading="1314, Kopp, 74: ru.txt (mask bracketed words), extent.tsv")
+SOURCES = dict(key="key.tsv and orders.json", transcription="1314, Kopp, 74, 91: cipher.txt",
+               reading="1314, Kopp, 74, 91: ru.txt (mask bracketed words), extent.tsv")
 # Intervals are in the received stream, before inserting hypothesized losses.
 RESERVES = {"1314": [(150, 162), (315, 327)], "Kopp": [(73, 84), (273, 284)],
-            "74": [(101, 112), (381, 392)]}
+            "74": [(101, 112), (381, 392)], "91": [(165, 172), (353, 360)]}
 
 
 def read(name):
@@ -28,24 +30,38 @@ def rows(name):
 
 
 def body(name):
-    return re.sub("⟨[^⟩]*⟩", "", read(name))
+    return re.sub("⟨[^⟩]*⟩", "", read(name).split("## Reading")[-1])
 
 
 ORDERS = json.loads(read("orders.json"))
-# The historical forecasts, literals and validation encoded separator 39 as х.
-# Restore only that token for replay. The display key records its likely function.
-KEYS = {d: {r["sign"]: "х" if (r["sign"], r[k]) == ("39", "|") else r[k]
-            for r in rows("key.tsv") if r[k] != "_"}
-        for d, k in zip(ORDERS, ["initial", "expanded", "expanded"], strict=True)}
 
 
-def strips(d):
+def replay_key(column):
+    # The historical forecasts, literals and validation encoded separator 39 as х.
+    # Restore only that token for replay. The display key records its likely function.
+    return {r["sign"]: "х" if (r["sign"], r[column]) == ("39", "|") else r[column]
+            for r in rows("key.tsv") if r[column] != "_"}
+
+
+KEYS = {d: replay_key("initial" if d == "1314" else "expanded") for d in ORDERS}
+
+
+def strips(d, second=False):
     """Return the digits to pair, with source field and digit addresses."""
-    g = body(d + "/cipher.txt").split()
+    g = body(d + ("/second.txt" if second else "/cipher.txt")).split()
 
     def digits(fields):
         return [(a, f"{j}.{k}") for j, word in fields for k, a in enumerate(word, 1)]
 
+    if d == "91":
+        assert len(g) == 188 and (g[0], g[-1]) == ("31403", "29430")
+        assert g[14:28] == g[29:43] and (g[28], g[43]) == ("17121", "17122")
+        retained = g[:14] + g[29:-1]
+        # F1 gives every field five positions. Mask any pair touching a damaged field.
+        assert [i for i, w in enumerate(retained) if not re.fullmatch("[0-9]{5}", w)] == [
+            60, 91, 92, 122, 137, 150]
+        return [digits((i, w if re.fullmatch("[0-9]{5}", w) else "?????")
+                       for i, w in enumerate(retained))]
     if d == "1314":
         assert len(g) == 163 and g[0] == g[-1] == "87399" and g[71] == g[72] == "10143"
         assert [g[j] for j in (100, 109, 110)] == ["1807.", "8440", ".9?41"]
@@ -63,27 +79,27 @@ def strips(d):
     return [a[:-1], b[1:-1], c, e[:-8]]
 
 
-def route(d, order=None, gaps=None):
+def route(d, order=None, gaps=None, second=False):
     """Strip checks, pair intact digits and put each column back into place."""
     cols = order or ORDERS[d]["columns"]
     width = len(cols)
     assert sorted(cols) == list(range(width))
     wire = []
     received = 0
-    for strip, lost in zip(strips(d), gaps or ORDERS[d]["loss_after_strip"], strict=True):
+    for strip, lost in zip(strips(d, second), gaps or ORDERS[d]["loss_after_strip"], strict=True):
         for (a, x), (b, y) in zip(strip[::2], strip[1::2], strict=True):
-            wire.append((received, a + b, x, y))
+            wire.append((received, "--" if d == "91" and "?" in a + b else a + b, x, y))
             received += 1
         wire.extend([(-1, "--", "-", "-")] * lost)
-    height, rem = divmod(len(wire), width)
-    assert not rem
+    # Physical columns covered by the short final row receive one extra pair.
+    positions = ((rank, pt) for rank, col in enumerate(cols) for pt in range(col, len(wire), width))
     cells = [None] * len(wire)
-    for ct, (rx, sign, first, last) in enumerate(wire):
-        rank, row = divmod(ct, height)
-        col = cols[rank]
-        pt = row * width + col
+    for ct, (rank, pt) in enumerate(positions):
+        rx, sign, first, last = wire[ct]
+        row, col = divmod(pt, width)
         held = any(a <= rx < b for a, b in RESERVES[d])
         kind = ("test" if held else "loss" if rx < 0 else
+                "edge" if d == "91" and rx in (172, 352) else
                 "development" if sign.isdigit() else "masked")
         cells[pt] = (pt, row, col, rank, ct, rx, first, last, sign, kind, KEYS[d].get(sign, "?"))
     return cells
@@ -100,10 +116,13 @@ def vote(data, proposal, exclude=()):
 def edition(d):
     """Reject an unmarked word unless all its letters survive a fresh vote outside it."""
     data = route(d)
-    a = json.loads(read(f"tests/{d}.json"))
+    a = json.loads(read(f"tests/{d}.json")) if d != "91" else None
     old = {} if d == "1314" else KEYS["1314"] if d == "Kopp" else KEYS["Kopp"]
-    assert KEYS[d] == a["table"]
-    if d != "74":
+    if a is not None:
+        assert KEYS[d] == a["table"]
+    if d == "91":
+        second = route(d, second=True)
+    if d in ("1314", "Kopp"):
         assert KEYS[d] == {**vote(data, a["proposal"]), **old}
     else:
         assert KEYS[d] == old
@@ -119,7 +138,10 @@ def edition(d):
         assert (start, end) == (int(span["start"]), int(span["end_exclusive"]))
         assert raw == span["literal"] == "".join(t[10] for t in chunk)
         word = span["proposal"]
-        assert word == a["proposal"][start:end]
+        if a is not None:
+            assert word == a["proposal"][start:end]
+        else:
+            word = word.lower().replace("й", "и")
         assert span["test_hits"] == (",".join(str(i) for i in range(start, end) if i in tests) or "-")
         role = span["role"]
         if role == "service":
@@ -129,12 +151,17 @@ def edition(d):
             certain = (role == "body" and len(word) >= 3 and raw == word and word.isalpha()
                        and all(freq[t[8]] >= 2 for t in chunk)
                        and not (d == "Kopp" and any(t[8] in {"53", "54"} for t in chunk)))
+            if d == "91":
+                # No votes from 91. Require both visual readings and the conservative table.
+                certain = (certain and all(t[8] not in {"07", "32", "35", "53", "54", "60"}
+                                           for t in chunk)
+                           and raw == "".join(t[10] for t in second[start:end]))
             if certain:
-                rebuilt = old if d == "74" else {**vote(data, a["proposal"], range(start, end)), **old}
+                rebuilt = old if d in ("74", "91") else {**vote(data, a["proposal"], range(start, end)), **old}
                 certain = all(rebuilt.get(t[8]) == t[10] for t in chunk)
             assert token == span["reading"] and certain == (span["counted"] == "1"), (d, token)
             if certain:
-                assert token.strip(".,").lower() == raw
+                assert token.strip(".,").lower().replace("й", "и") == raw
             else:
                 assert re.fullmatch(r"\[(?:\?[А-Яа-яЁё.-]+|…)\][.,…]?", token), token
             out.append((chunk, token, certain))
@@ -189,6 +216,75 @@ def prediction(d, data, a):
                 new[i + j] += x * y
         dist = new
     return hits, len(a["forecast"]), Fraction(sum(dist[hits:]), sum(dist))
+
+
+def grid91():
+    """Recount the planned and post hoc ranks from the saved fits, separately by null."""
+    samples = rows("tests/91-grid.tsv")
+    labels = [f"{f}-{k}-{w}" for f in ("F1", "F2") for k in ("T", "Tc") for w in range(8, 46)]
+    real = samples[0]
+    assert real["sample"] == "real" and max(labels, key=lambda j: float(real[j])) == "F2-Tc-45"
+    for family, expected in (("n1", .70), ("n2", .06)):
+        group = [real] + [r for r in samples if r["sample"].startswith(family)]
+        assert len(group) == 100
+
+        def tail(values):
+            return sum(v >= values[0] for v in values) / len(values)
+
+        scores = [[float(r[j]) for j in labels] for r in group]
+        assert tail(list(map(max, scores))) == expected
+        if family == "n1":
+            assert tail([int(r["W"]) for r in group]) == 1.0
+        # F1 with the full table is the first block of 38 widths.
+        assert 4 * tail([max(row[:38]) for row in scores]) == .04
+        standardized = []
+        for col in zip(*scores):
+            mean, sd = fmean(col), pstdev(col)
+            standardized.append([(x - mean) / sd for x in col])
+        maxima = [max(row) for row in zip(*standardized)]
+        assert standardized[labels.index("F1-T-17")][0] == maxima[0]
+        assert tail(maxima) == .01
+
+
+def sensitivity91(data, second=False):
+    """Exclude pairs touching 33014. Preserve raw and decoded repeats, including the edges."""
+    wire = sorted(data, key=lambda t: t[4])
+    key = KEYS["91"]
+    guesses = {}
+    columns = defaultdict(list)
+    for r in rows("tests/91.tsv"):
+        j = int(r["wire"])
+        t = wire[j]
+        assert (j, t[0], t[3]) == (int(r["received"]), int(r["pt"]), int(r["rank"]))
+        guesses[j] = r["guess"]
+        if not second:
+            assert (t[8], t[10]) == (r["sign"], r["result"])
+        assert int(r["match"]) == int(guesses[j] == t[10])
+    assert sorted(guesses) == [t[4] for t in wire if t[9] == "test"]
+    for j in sorted(guesses):
+        if j not in (357, 358, 359):
+            columns[wire[j][3]].append(j)
+    dist = Counter({0: 1})
+    hits = 0
+    for indices in columns.values():
+        def contacts(order):
+            seq = [wire[indices[0]-1][8], *order, wire[indices[-1]+1][8]]
+            return [(x == y, x in key and key[x] == key.get(y)) for x, y in zip(seq, seq[1:])]
+
+        def score(order):
+            return sum(guesses[j] == key.get(sign) for j, sign in zip(indices, order, strict=True))
+
+        observed = [wire[j][8] for j in indices]
+        hits += score(observed)
+        pattern = contacts(observed)
+        hist = Counter(score(q) for q in permutations(observed) if contacts(q) == pattern)
+        combined = Counter()
+        for i, m in dist.items():
+            for j, n in hist.items():
+                combined[i+j] += m*n
+        dist = combined
+    assert (hits, sum(map(len, columns.values())), dist.total()) == (7, 11, 21600)
+    return Fraction(sum(n for h, n in dist.items() if h >= hits), dist.total())
 
 
 def blind(d, data, a):
@@ -260,15 +356,18 @@ def audit():
         b = (ROOT / name).read_bytes()
         assert hashlib.sha256(b if name.endswith(".gz") else b.replace(b"\r", b"")).hexdigest() == digest, name
     alternatives()
+    grid91()
     profile = json.loads(read("profile.json"))
     out = profile["outcome"]
     result = []
     val = []
     counted = total = 0
+    observed = set()
     for d in ORDERS:
         data = route(d)
         assert [list(map(str, t)) for t in data] == [list(r.values()) for r in rows(d + "/pairs.tsv")]
         freq = Counter(t[8] for t in data if t[8].isdigit())
+        observed.update(freq)
         assert freq == Counter({r["sign"]: int(r[d]) for r in rows("key.tsv")})
         if val:
             val.append("boundary\t?")
@@ -283,11 +382,19 @@ def audit():
         if text["state"] == "read in part":
             counted += sure
             total += n
+        if d == "91":
+            assert [chunk[0][0] for chunk, _, ok in spans if ok] == [
+                0, 33, 103, 121, 132, 146, 178, 202, 213, 264, 307, 313, 373, 405]
+            tail = sensitivity91(data)
+            assert tail == sensitivity91(route(d, second=True), second=True) == Fraction(1, 2700)
+            result.append(f"91: {sure}/{n} words, 7/11 sensitivity, tail {tail} (prior exposure)")
+            continue
         a = json.loads(read(f"tests/{d}.json"))
         hits, attempts, tail = prediction(d, data, a)
         result.append(f"{d}: {sure}/{n} words, {hits}/{attempts} forecasts, tail {tail}, blind {blind(d, data, a)}")
+    assert len(observed) == profile["system"]["distinct_symbols"]
     assert val == [s for s in read("validation.tsv").splitlines() if not s.startswith("#")]
-    assert (counted, total) == (27, 108) and out["fraction_read"] == counted / total
+    assert (counted, total) == (41, 175) and out["fraction_read"] == counted / total
     return "\n".join(result)
 
 
@@ -304,7 +411,7 @@ def aligned():
         for chunk, token, sure in edition(d):
             label = f"{d} pt {chunk[0][0]}"
             units = [(r[8], ascii_pair(r[10]) if r[10].isalpha() else None) for r in chunk]
-            value = ("".join(map(ascii_pair, token.strip(".,").lower())) if sure else
+            value = ("".join(map(ascii_pair, token.strip(".,").lower().replace("й", "и"))) if sure else
                      "".join("#" * len(v or "#") for _, v in units))
             yield label, [units], value
 

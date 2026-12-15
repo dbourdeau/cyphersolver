@@ -58,7 +58,7 @@ def separately():
     """Use exactly the same model and settings on each whole dispatch."""
     out = {}
     with tempfile.TemporaryDirectory() as tmp:
-        for doc in ("1314", "Kopp", "74"):
+        for doc in ("1314", "Kopp", "74", "91"):
             path = Path(tmp) / (doc + ".tsv")
             with (ROOT / doc / "pairs.tsv").open(encoding="utf-8") as f:
                 pairs = [row["sign"] + "\t" + row["literal"] for row in csv.DictReader(f, delimiter="\t")]

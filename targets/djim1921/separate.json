@@ -202,5 +202,73 @@
       "power": -3.688,
       "verdict": "fail"
     }
+  },
+  "91": {
+    "real": {
+      "date": "2026-12-15",
+      "model": "ru-dvp-vi",
+      "file": "91.tsv",
+      "tokens": 382,
+      "unread": 48,
+      "types": 44,
+      "tokens_per_type": 8.68,
+      "letters": 276,
+      "polyphony": 0.0,
+      "score": -3.023,
+      "claimed_score": -3.023,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -4.478,
+          "sd": 0.122,
+          "max": -4.19,
+          "z": 11.9,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.489,
+          "sd": 0.031,
+          "max": -3.461,
+          "z": 14.9,
+          "p": 0.1429
+        }
+      },
+      "power": -3.425,
+      "verdict": "pass"
+    },
+    "control": {
+      "date": "2026-12-15",
+      "model": "ru-dvp-vi",
+      "file": "91.tsv",
+      "tokens": 382,
+      "unread": 0,
+      "types": 44,
+      "tokens_per_type": 8.68,
+      "letters": 379,
+      "polyphony": 0.0,
+      "score": -3.584,
+      "claimed_score": -3.584,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -4.48,
+          "sd": 0.112,
+          "max": -4.242,
+          "z": 8.0,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.571,
+          "sd": 0.011,
+          "max": -3.557,
+          "z": -1.2,
+          "p": 1.0
+        }
+      },
+      "power": -3.563,
+      "verdict": "underdetermined"
+    }
   }
 }

@@ -2,8 +2,8 @@
 
 **Prior solution unknown.** No matching published reading was located.
 The limited claim of a first modern reading concerns 1314 and the Kopp
-block. It leaves open whether the messages were deciphered at the time.
-No. 74 remains a partial decode.
+block without a serial number. No priority claim is made for no. 91.
+No. 74 remains a partial decode. Period decipherments may survive.
 
 ## Identification and overlapping work
 
@@ -14,7 +14,11 @@ and [vetting](../../research/vetting_2026-12-12_dbourdeau_berlinearly/README.md)
 put **9126** on no. 74 (33141 03442, second sheet 44330 02334).
 The [Kopp survey](../kopp1921/NOTES.md) assigns the Constantinople file
 to **669**. Its examples and earlier numerical trials do not give this
-substitution. Only the second telegram on M316-041-0544 is included.
+substitution. The [catalogue entry](https://cyphersolver.com/solve/669.html)
+covers the Constantinople intercepts on M316 rolls 40–48. The second and
+third blocks of [roll 41, frame 0544](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-041/M316-041-0544.jpg)
+are separate contributions to that entry. The first block and the rest
+of the file remain outside this reading.
 Other systems in that file include [SOLNZE](https://github.com/dbourdeau/cyphersolver/pull/2342),
 [SWET](https://github.com/dbourdeau/cyphersolver/pull/2420),
 [ANCHAR](https://github.com/dbourdeau/cyphersolver/pull/2438) and
@@ -25,12 +29,18 @@ Other systems in that file include [SOLNZE](https://github.com/dbourdeau/cyphers
   Kopp, 041-0544, 87399, 39451 33334 and variants. No competing
   solution or active claim identified. [VIOLETT 1332](../violett1921no1332/NOTES.md)
   also closes with Brodowski but carries 99510 and different traffic.
-- The GitHub PR query `6856 OR 9126 OR djim OR dshin` returned no hits
-  in all states. Checked titles and bodies of the latest 200 PRs, open
-  PRs and issues including work notices, and closed PRs and issues since
-  1 December, expanding short number ranges. Also checked names, frame,
-  dates and the Berlin series. Kopp matches concern other dispatches.
-  The search cannot exclude work mentioned only in comments or privately.
+- Rechecked all 2,480 visible GitHub issues and pull requests, including
+  1,777 pull requests in all states, on 15 December. Searched titles and
+  bodies for the indicators and variants, ДЖИМ, 0544, 31403, 29430,
+  669, 6856, 9126, short ranges containing those numbers, no. 91, 15 March
+  1921 in Russian, German and English, Kopp, Chicherin, Constantinople,
+  M316-041, NKID, Шпильрейн and *берлинской кассы*. Checked the catalogue
+  for claims, the target files, research sweeps, and indexed comments for
+  DJIM, Dshin, the frame, the boundary groups and distinctive wording.
+  The only matching submission was this one. The other hits included
+  [Krassin and Lutowinoff](https://github.com/dbourdeau/cyphersolver/issues/370)
+  on roll 43 with a different table, and SIRIUS on frame 0543.
+  Private work and unindexed comments remain possible.
 - The catalogue checks of DECODE, Tomokiyo’s Cryptiana and George Lasry’s
   listings used shelfmarks, correspondents and group anchors. No matching
   reading surfaced. Further indexed searches included “Dshin” “1314”
@@ -87,6 +97,17 @@ editions and indexes included the following.
   dates the occupation to 8 March. [Moscow–Berlin, pp. 53–54](https://militera.org/books/pdf/docs/sb_moskva-berlin1.pdf#page=53)
   places Lapinsky in the mission’s information work. These parallels
   support a possible setting only.
+- **No. 91** — Checked the 15 March index in DVP III and searched DVP
+  II–VI and the two bilateral editions above with spaces removed and
+  ё, й, ъ and э normalized. No match for *берлинской кассы*, *кредита
+  при нынешнем* or the proposed surname Шпильрейн. The common phrase
+  *визы для въезда* occurs in DVP VI, no. 246, pp. 423–24, in an unrelated
+  note to Italy of 27 August 1923. Searches including Копп, Чичерин,
+  «15 марта 1921», Берлин and «берлинской кассы» in the Russian historical
+  document index and on the web found no matching telegram. The two
+  telegrams to Kopp of 16 and 18 March in [DVP III](https://dvp.sssr.su/III.pdf),
+  nos. 346 and 349, concern Kronstadt, Poland and the plebiscite.
+  Neither supplies a reply to the proposed requests.
 
 UK Discovery’s February–April 1921 search returned [HW 12/19](https://discovery.nationalarchives.gov.uk/details/r/C3086418),
 [12/20](https://discovery.nationalarchives.gov.uk/details/r/C3086419)
