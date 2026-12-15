@@ -7,7 +7,7 @@ Write-up: docs/saintluc1586.html.
 ## The document
 
 BnF Français 15572 (despatches to Henri III and Villeroy, January–July 1586), f. 43: two pages wholly in cipher
-except the clear date line *Du xxxe Janvier 1586*. Unsigned and unaddressed. Tomokiyo (cryptiana, *French Ciphers
+except the clear date line *Du xxxe de Janvier 1586* (the *de* was missing in Tomokiyo's quotation and in our first copy; minimumnz read it on the Gallica image, 14 Dec 2026, issue #2305). Unsigned and unaddressed. Tomokiyo (cryptiana, *French Ciphers
 during the Reigns of Charles IX and Henry III*) attributes it from the hand to François d'Espinay de Saint-Luc,
 governor of Brouage (same hand as his clear letter at f. 35, same day as his letter at f. 42). Photographs f43a, f43b,
 f43c in George's CTTS project (`lasry2022/ctts/`).

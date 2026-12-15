@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "target": "bandit1920",
+  "title": "Bandit, radiogram no. 11: deputy chairman of a field commission for combating desertion to its chairman, 29 November 1920",
+  "documents": [
+    {
+      "id": "bandit-no11",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH I.301.8.655 part 4, PDF pp. 29-30 (Hughes relay copy 'Nr 204, 2/XII 14.00', Dow. II Armii sekcja szyfrowa; Polish station no. 24 'Polowa', nr dz. 1796)",
+      "date": "29 November 1920 (text); sent 30 November 13:20, received 1 December 1920 12:11",
+      "year": 1920,
+      "country": "Soviet Russia (Belarus front area)",
+      "route": "Deputy chairman of a field commission for combating desertion (signature read as Anikeev) -> chairman of the commission",
+      "pages": 2,
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment, pencil or interlinear text on pp. 29-30. The audit file research/audit_2026-12-13_wbh655_relays/README.md does not list this message. The Polish book of solved keys (CAW I.301.8.631 part 1) holds the key sheets, not this text."
+      },
+      "length": {
+        "tokens": 678,
+        "unit": "letters",
+        "measured": true,
+        "file": "transcription.tsv"
+      },
+      "transcription": {
+        "by": "published",
+        "source": "Contributor's list of 226 groups in issue #2187 (Maksym Sniezhko), checked against the scan at intake: the heading, the first three rows and rows 9-10 of p. 29, and the last rows and closing lines of p. 30.",
+        "image_quality": "good",
+        "notes": "Hand copy in violet ink. Groups 139 and 167 have one unreadable digit; group 167 is written over. The announced 216 groups became 226 because groups 167-176 were sent twice."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "superencipherment"
+    ],
+    "summary": "Each Russian letter is a two-digit pair 01-29 (a table built from the key word BANDIT); a six-digit additive (164320 on odd groups, 023461 on even groups) is added to each three-pair group, and the pairs are subtracted mod 100 to decrypt.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "6",
+      "separation": "spaces"
+    },
+    "distinct_symbols": 29,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "keyword-derived",
+    "word_division": "none"
+  },
+  "conditions": {
+    "inputs": [
+      "images",
+      "transcription",
+      "key from archive"
+    ],
+    "attack": "key from archive",
+    "human_role": "Maksym Sniezhko (@ragEWHeG) transcribed the groups, matched the table and the additive from the Polish book of solved keys, and read the text (issue #2187). The repository checked the decode and part of the transcription.",
+    "models": [
+      "not stated by the contributor"
+    ],
+    "first_date": "2026-12-13",
+    "last_date": "2026-12-13",
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "None found on pp. 29-30 or in the audit file for the PDF; no search of print."
+    }
+  },
+  "solution": [
+    {
+      "date": "2026-12-13",
+      "kind": "transcription",
+      "what": "The contributor transcribed 226 six-digit groups from pp. 29-30 of I_301_8_655_4.pdf (issue #2187), marking two digits as unreadable.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "key from source",
+      "what": "The contributor rebuilt the 29-cell table from the key word BANDIT by the route recorded in the Polish book of solved keys (CAW I.301.8.631 part 1 p. 80; the book's Bandit sheet p. 35 agrees in 26 of 29 cells, three decided by the text) and took the additive 164320 / 023461 from the book. The volume was not opened by the repository.",
+      "result": "worked",
+      "technique": [
+        "key matching"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "reading",
+      "what": "The contributor built a Russian reading and an English translation, restoring one-digit slips letter by letter (marked in brackets).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "what": "Intake check by an AI agent for the maintainers: viewed pp. 29-30; reproduced all 226 group decodes from the transcription, the table and the additive (decode.py): 646 of 676 readable pairs in the table, against 29% for a random pair. Counted by the contributor's marks, 62 of 115 words of the reading carry no mark.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "literature search",
+      "what": "Looked for a prior decipherment on pp. 28-32 of the PDF and in the repository's audit of this PDF: none for this message. No print search.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "recovered",
+    "method": "read after matching with key from external sources",
+    "method_basis": "The table (from the key word BANDIT by the route of the Polish book of solved keys) and the additive 164320/023461 come from the book of solved keys; the repository reproduced the decode on the transcription (646 of 676 pairs in the table) but did not open the book.",
+    "key_evidence": "The table is built by a rule from a key word named in the heading, not fitted to this text; 646 of 676 pairs fall inside 01-29; the same additive pair alternates on the Slonim relays of part 5 of the same file (audit file).",
+    "contribution": [
+      "transcription"
+    ],
+    "verification": [
+      "key confirms"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "ragewheg",
+        "role": "new cipher with solution",
+        "date": "2026-12-13",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2187",
+        "note": "Transcription of 226 groups, the BANDIT table and additive matched from the Polish book of solved keys, and the Russian reading, as submitted; credited as Maksym Sniezhko (@ragEWHeG) at his request."
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "The Polish book of solved keys, CAW I.301.8.631 part 1 (rule p. 80, Bandit sheet p. 35, additive 164320-023461), as the contributor reports it; not opened here."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "30 pairs outside the table (for example [72] in group 12, [64] in group 17)",
+        "blocker": "workable",
+        "detail": "Test each against the scan, then the sense; separate sender slips from misreadings."
+      },
+      {
+        "item": "strict word count of the reading",
+        "blocker": "workable",
+        "detail": "By the contributor's marks 62 of 115 words are unmarked; recount with every restored letter marked."
+      },
+      {
+        "item": "ZARM, EZD, Ubibachi, the number group and the signature",
+        "blocker": "workable",
+        "detail": "Stretches the contributor does not understand."
+      },
+      {
+        "item": "table and additive against the book of solved keys",
+        "blocker": "workable",
+        "detail": "CAW I.301.8.631 part 1 pp. 35 and 80 not opened here."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "bandit-no11",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "transcription.tsv",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "summary": "A field commission's deputy chairman reports bands of deserters and remaining Bałachowicz men near Zamostye, Zabinye, Komarovichi and Gorodyatichi, a raid in which about thirty men with one machine gun escaped, confiscated cattle, and a request for support.",
+        "note": "Coherent Russian by the contributor's reading, but 53 of its 115 words carry a restored letter or a stretch not understood, by his own marks; recorded as decoded, not read until the words are recounted and a reader has graded it."
+      }
+    ],
+    "key_file": "key.tsv"
+  }
+}

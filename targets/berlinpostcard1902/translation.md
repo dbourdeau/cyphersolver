@@ -1,0 +1,1 @@
+Alter Kanal[?]enner, tell me, are you still alive? I think not, otherwise I would already have had word about my Wannsee card. I’m getting together with my sweetheart this evening until about […] in the evening. How are things otherwise? How is your wife […] […]

@@ -173,12 +173,44 @@ the repository ([`.github/CODEOWNERS`](.github/CODEOWNERS) and the ruleset on `m
 - **A reading merges only with its sources and a `reading_review` graded A or B**, recorded by the reviewer, not by the
   author of the reading. Anything doubtful stays open with a comment saying what is missing; either maintainer can ask
   the other for a second look before a merge.
-- **Nothing merges with a failing check.** "Check write-ups" and "Reading check" are required.
+- **Check both jobs on the current PR revision before merging.** GitHub Actions reports `gate` from Check write-ups
+  and `reading` from Reading check. Both workflows run on every pull request. A change outside the targets can pass
+  the reading job with zero affected targets. When a job is missing, resolve the conflict or authorize the fork
+  workflow as appropriate, then wait for both results.
+- The proposed main-branch ruleset change in issue #719 would require both job names from GitHub Actions. Until
+  maintainers approve and enable it, verify the two results during review.
+- In a reading review, identify who read the text, any model assistance, and the reviewer's relationship to the
+  original reading. Record an AI session acting for a maintainer as a model review. A reviewer's independence
+  requires a separate reader and an account of what material that reader saw.
 - Promotion of a lead to the catalogue stays a separate step after review, never part of a contributor's pull request.
 
 The site rebuild pushes with its deploy key, outside these rules; it changes generated files only. The owner's
 maintainer sessions also push to `main` directly for now, so the owner's own changes to results are bound by this
 section as a convention rather than by the ruleset.
+
+## Historical research and publication
+
+[For historians](https://cyphersolver.com/historians.html) lists open questions and an email route.
+Send a document reference, the question or correction, supporting sources with page or folio numbers
+where possible, and your preferred credit. Independent scholars, students, archivists and groups are welcome.
+Contact us privately before sharing unpublished material. Keep restricted images out of public issues.
+
+A maintainer and the researcher agree on the scope, attribution, author order, venue, timeline and any
+embargo on new work before drafting. Public evidence stays available. Compare earlier editions, cite the
+archive and the decipherment, distinguish AI assistance from human checks and interpretation, and verify
+reproduction permissions. Authors review the text and credits before submission. Independent publication
+with appropriate citations is welcome.
+
+Record substantive interpretation used on the site as an outcome credit with role
+`historical research`, an agreed public name in `contributors.json`, a note and any public source.
+Use `identification` for identifying a person or date and `pointer` for a source lead.
+Credit does not by itself establish authorship or change the reading grade.
+
+Maintain the invitations in `historian_projects.json`. Use a write-up slug with a full text, an existing
+manuscript illustration, an archive URL and separate reading and research statuses. Update the status by
+agreement as a study progresses. Add published work to `publications` with `title`, `authors`, `venue`,
+`year` (text), `url` (prefer an HTTPS DOI link), `abstract` and `projects` (a list of featured slugs).
+Run `python docs/_build_site.py` to refresh links and the publication list.
 
 ## How credit is recorded
 
