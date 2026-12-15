@@ -81,6 +81,17 @@ are exact; 54 open-code units are not counted. The two differences had no mark: 
 Conventions. The replay now finds every difference marked. The check is weak: the key was recovered from this same leaf
 through its clear text, and only 41 words carry a valued cipher token.
 
+## Transcription doubts (issue 2222, 14 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all internal) compared lines L4-L20 of the leaf (the letter's own lines, Ricevo = L1) with `transcription.txt`: 143 cipher positions (104 two-digit groups and 39 signs, recounted here, the same count) agree, with three shapes he reads as possible alternatives on scan 469. A second look here could not settle them at the 1216 px size of the scan; they are doubts, not changes, and `transcription.txt`, `key.tsv`, `reading.txt` and the counts stay as they are.
+
+- L16, the mark on 51 near the line end (`51'` in the transcription): a bar above (51^) rather than a tick. The count of 25 code numbers and 144 tokens does not change.
+- L19, the sign before 34^ (`{c}`): perhaps e? rather than c, and the second `{c}` of the line (before 84') perhaps e too.
+- L9, the three strokes before 34' (`{m}`): m or "in".
+- 70 = o stays tentative, as in the key.
+
+Effect on the prefix point: the example of 34 after c on L19 and after m on L9 is weaker, since both prefix letters are in doubt. The prefix c still stands before 94, 85' and 84'. The values of the sixteen letters are unaffected.
+
 ## Remaining gaps
 
 - 25 code numbers (ticked numbers standing alone 49', 81', 28', 93', 68', 80', 64', 85', 51', 94', the bare 64, and the numbers after g, c, m: g 34, g 37, g 24, g 27, g 57, c 94, c 85, c 34, c 84, m 34) - blocker: no-key-material; no key or decipherment for this code is known, the neighbouring leaves are in clear, and each code occurs once or twice on a single page (the number 34 four times, after g, c and m)
@@ -103,7 +114,7 @@ through its clear text, and only 41 words carry a valued cipher token.
 The clear letters give the persons and the business, but no parallel text for n. 106. These are proposals for the code numbers, each from the context only and not counted in the 62.5%:
 
 - g 27 and g 27' = Father Hyacinth (grade M). The sentence before names him by his motto 'Non erubesco Evangelium', which Halm says Camerarius added to the signature of n. 108, and he is the one who writes from Brussels (n. 108 is dated Brussels).
-- g 34 = the Elector Palatine or his house (grade M). n. 107 and n. 108 are about the Palatine, 'la sua Ser.ma moglie' and 'la casa Palatina'; the sentence 'per grandezza della sua casa non vi è cosa migliore ... et la moglie ne ride' fits them. The number 34 also stands after m and c (m 34', c 34), so the prefix letter is not a class mark that fixes the meaning.
+- g 34 = the Elector Palatine or his house (grade M). n. 107 and n. 108 are about the Palatine, 'la sua Ser.ma moglie' and 'la casa Palatina'; the sentence 'per grandezza della sua casa non vi è cosa migliore ... et la moglie ne ride' fits them. The number 34 also stands after m and c (m 34', c 34), so the prefix letter is not a class mark that fixes the meaning (weaker since 14 Dec 2026: the sign before 34^ on L19 and the m before 34' on L9 are both in doubt, see Transcription doubts; c 94, c 85' and c 84' remain).
 - The Nuncio (Monsignor Nuncio, Bagni) and 'Mons. di Tillier' are written in clear in n. 106; n. 107 names a 'sig. Plessen' in clear. None of them is among the code numbers.
 - g 24, g 37, g 57, the ticked numbers and all the signs: no proposal; n. 107 and n. 108 name no one who fits.
 

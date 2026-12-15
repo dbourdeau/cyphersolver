@@ -112,6 +112,10 @@ The old 0.987 counted letters (8 of 615 unread). Taking the 26 slipped words as 
 under the bar. `v10_relabel.py` gives 0.88 for the file: it counts only the bracketed words and the [...], because the
 slipped words are not marked in the reading, so its figure does not reproduce this hand count.
 
+## Image check (issue 2240, 14 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all internal) compared the upper telegram on M316-042-1273 (124 groups, 615 letters and 5 lost = 620 positions) with `msgA.txt` and the 24-column order of `keyA3.json`, which gives `decryption.txt` (reproduced here). Two readings of his differ: L5 group 11 (54.2) is DMAZV, not DEAZV; and L3 group 2 reads NUGTE first, then agrees with the published NWGTE. With M at 54.2, 619 of 620 positions agree and the one difference is row 8, where "nomeroe" becomes "nomerom"; neither form is the Russian "nomerov". On the scan here the second letter of DMAZV is a clogged filled shape close to the M of MSTNT and the three bars of an E are not visible, so M is plausible but not decided. `msgA.txt` keeps E (the published DEAZV) and M is noted as an image alternative. No key change; the five lost letters agree with `msgA.txt`.
+
 ## Remaining gaps
 
 - the 26 words whose decrypted letters differ from the reading, the 5 words with a lost letter filled in, the word after "four" (`chetyre shjima`) and the unexplained `ce` - blocker: too-short; one 615-letter telegram in a key recovered here, no second copy of it to check the slipped letters against; the omitted particles are not in the cipher

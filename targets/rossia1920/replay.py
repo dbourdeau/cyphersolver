@@ -1,15 +1,15 @@
-"""Replay the twelve ROSSIA telegrams from Chicherin to Litvinov (Moscow to Copenhagen, 1920).
+"""Replay the ROSSIA telegrams from Chicherin to Litvinov (Moscow to Copenhagen, 1920).
 
 Run from the repository root with NumPy installed:  python3 targets/rossia1920/replay.py
 
-For each telegram the script
+For the original control set the script
   1. rebuilds the fitted stream from the first transcription (first/page*.txt, or page*.txt when the telegram was not
      re-collated) and the edits used in the key search, and checks it against fitted_ciphertext.txt;
   2. checks that the scan-collated transcription (page*.txt) differs from the first one only where collation.tsv says,
      applies the edition edits and checks the edition stream (ciphertext.txt);
   3. decrypts both streams with the frozen key (keys.json), re-encrypts them, and compares decryption.txt;
   4. replays the saved controls on the fitted stream: 2,000 and 200 random keys, the matched plant and the optimised
-     shuffle (saved in controls.json), and the independent sample transcription (blind_groups.txt) where there is one;
+     shuffle (saved in controls.json), and the internal sample transcription (blind_groups.txt) where there is one;
   5. audits the word alignment of the edition (alignment.tsv, or revised_alignment.tsv) and measures cipher words
      and holes with the rule in measure(); the counts must equal those in profile.json. Where the alignment has a
      latin column (the telegrams added in December 2026), every word counted as read must equal its cells;
@@ -451,19 +451,458 @@ def run_two_receptions():
     return total_read, total_words
 
 
-# Key replay adapter for docs/_replay.py. It covers the telegrams whose alignment.tsv has a latin column (the seven
-# added in December 2026): each cell of the edition is a unit and the decryption is the key's output; the reading is
+
+MORE = {'9493': '6246', '9504': '6244', '9502': '6607', '9472': None, '9485': '6283', '9505': '6607', '9477': '6607', '6609': None,
+        '10618': '6283', '9484': None}
+FOLLOWUP = {**MORE, '9488': '6607', '9496': '6607', '9473': '6244',
+            '9498': '6276', '9497': '6607'}
+
+
+
+def check_rescan(folder, fields):
+    """Verify every field change, including fields which the grid masks for length."""
+    first = folder / 'first' / 'transcription.txt'
+    if not first.is_file():
+        return
+    original = read_fields(first)
+    audit = rows(folder / 'collation.tsv')
+    if folder.name == '9502':
+        for r in audit:
+            seq = original[r['section']]
+            idx = int(r['source_field_1']) - 1
+            assert seq[idx] == r['first'] and r['first'] != r['scan']
+            seq[idx] = r['scan']
+        assert original == fields
+        return
+    for name, groups in original.items():
+        if name == 'body':
+            continue
+        for row in audit:
+            index = row[name + '_field']
+            if index != '-':
+                i = int(index) - 1
+                assert groups[i] == row[name + '_first']
+                groups[i] = row[name + '_scan']
+    assert original == fields
+
+
+def aligned(groups, n, gaps=()):
+    seq = iter(groups)
+    body = []
+    for f in range(1, (n + 4) // 5 + 1):
+        length = min(5, n - len(body))
+        g = '?' if f in gaps else next(seq)
+        body.extend(g[:length] if len(g) in (5, length) else '?' * length)
+    assert next(seq, None) is None and len(body) == n
+    return ''.join(body)
+
+
+def series618_cells(groups, omit=5):
+    """Use physical five-slot fields. The suffix 967 leaves two missing cells."""
+    assert len(groups) == 194 and [s.lower() for s in groups[3:5]] == ['iyeno', 'iyeno']
+    return ''.join(re.sub('[^a-z]', '?', g) if len(g) == 5 else '?????'
+                   for i, g in enumerate(groups, 1) if i != omit) + '??'
+
+
+def check_series618(grid):
+    """Separate the evacuation reading, the published decision and the closing."""
+    folder = HERE / '10618'
+    order = json.loads((HERE / 'keys.json').read_text(encoding='utf-8'))['6283']['readout_order_zero_based']
+    audit = rows(folder / 'collation.tsv')
+    al = rows(folder / 'alignment.tsv')
+
+    def section(a, b):
+        return [r for r in al if a <= int(r['start']) < b and r['strict'] != 'marker']
+
+    exact = []
+    for a, b, count, words in [(0, 536, 39, 81), (536, 760, 10, 28), (760, 957, 8, 22), (957, 967, 2, 2)]:
+        part = section(a, b)
+        sure = [r for r in part if r['strict'] == '1']
+        assert (len(sure), len(part)) == (count, words)
+        if not a:
+            exact = sure
+        print(f'10618 [{a},{b}): {len(sure)}/{len(part)} exact')
+    # Two transcriptions of one sheet set. No pooling their letters.
+    for col in ('first', 'second'):
+        fields = [r[col] for r in audit]
+        other = dec_col(series618_cells(fields), order)
+        assert all(other[int(r['start']):int(r['end'])] == r['latin'] for r in exact)
+    fields = [r['adopted'] for r in audit]
+    variants = [dec_col(series618_cells(fields, omit), order) for omit in (4, 6, 7)]
+    assert [r['latin'] for r in exact if any(v[int(r['start']):int(r['end'])] != r['latin']
+                                            for v in variants)] == ['krasnyh']
+    # Project the local mask from physical positions before removing the repeat.
+    mask = ''.join(str(int(j % 37 >= 29)) for j in range(970) if not 20 <= j < 25) + '00'
+    mask = dec_col(mask, order)
+    assert all(mask[int(r['start']):int(r['end'])].count('1') == int(r['local_reserve']) for r in al)
+    assert [(r['latin'], r['local_reserve']) for r in exact if int(r['local_reserve'])] == [('etoi', '1'), ('oblasti', '2')]
+    observed = [i for i, flag in enumerate(mask) if flag == '1' and grid[i] != '?']
+    assert (len(observed), sum(i < 536 for i in observed)) == (195, 9)
+    # DSV VIII, no. 56b. Compare observed letters only, before editorial repair.
+    matches = []
+    compared = 0
+    for row, printed in zip(section(760, 957), rows(folder / 'decree.tsv'), strict=True):
+        assert (row['start'], row['end']) == (printed['start'], printed['end'])
+        if printed['kind'] != 'exact_lex':
+            continue
+        for i, (wire, ref) in enumerate(zip(row['raw'], printed['comparison'], strict=True), int(row['start'])):
+            if wire != '?':
+                compared += 1
+                if wire == ref:
+                    matches.append(i)
+    assert (len(matches), compared, len({i % len(order) for i in matches})) == (149, 159, 26)
+    print('10618: 149/159 comparable letters match the printed decree across all 26 columns')
+    # Retrospective checks on the edition, separately for Passage 1 and the full wire.
+    _, log_prob = score_model()
+    cipher = enc(grid, order)
+    rng = random.Random(10618)
+    trials = [rng.sample(order, len(order)) for _ in range(2000)]
+    for i, j in combinations(range(len(order)), 2):
+        swap = order.copy()
+        swap[i], swap[j] = swap[j], swap[i]
+        trials.append(swap)
+    for end in (536, len(grid)):
+        score = lp4(grid[:end], log_prob)
+        assert all(lp4(dec_col(cipher, k)[:end], log_prob) < score for k in trials)
+        print(f'10618 [0,{end}): beats 2,000 random orders and all 325 single swaps')
+
+
+def check_335():
+    """Compare the April order with its 276 neighbours on each full wire."""
+    folder = HERE / '9484'
+    keys = json.loads((HERE / 'keys.json').read_text(encoding='utf-8'))
+    base = keys['6609']['readout_order_zero_based']
+    variant = keys['9484']['readout_order_zero_based']
+    assert base[-2:] == [3, 5] and variant == base[:-2] + [5, 3]
+    orders = [base]
+    for i, j in combinations(range(24), 2):
+        order = base.copy()
+        order[i], order[j] = order[j], order[i]
+        orders.append(order)
+    _, model = score_model()
+
+    def compare(label, cipher, expected):
+        scores = [lp4(dec_col(cipher, order), model) for order in orders]
+        winner = orders[scores.index(max(scores))]
+        assert winner == expected and scores.count(max(scores)) == 1, label
+        print(f'{label}: 6609 {scores[0]:.4f}, 335 {scores[-1]:.4f}, best suffix {winner[-2:]}')
+
+    other = read_fields(folder / 'comparison.txt')['body']
+    assert len(other) == 194 and other[41:44] == ['?????', 'yiite', 'yised']
+    for keep in range(41, 44):
+        fields = other[:41] + [other[keep]] + other[44:]
+        compare(f'1502 keep {keep+1}', ''.join(g if len(g) == 5 else '?????' for g in fields), variant)
+    for i, copy in enumerate(followup_streams(HERE / '6609'), 1):
+        compare(f'6609 copy {i}', copy, base)
+    compare('6609', stream(HERE / '6609' / 'ciphertext.txt'), base)
+    wire = stream(folder / 'ciphertext.txt')
+    common = ''.join(r['common'] for r in rows(folder / 'collation.tsv'))
+    compare('335', wire, variant)
+    compare('335 agreements only', common, variant)
+    grid = dec_col(wire, variant)
+    assert lp4(grid, model) > random_baseline(wire, variant, 9484, 2000, model)[2]
+    exact = [r for r in rows(folder / 'alignment.tsv') if r['strict'] == '1']
+    for tape, order, missed in [(wire, base, [235, 314]), (common, variant, [84])]:
+        plain = dec_col(tape, order)
+        assert [int(r['start']) + 1 for r in exact
+                if plain[int(r['start']):int(r['end'])] != r['latin']] == missed
+
+    # Map each saved winning layout back to the positions it scored.
+    reserve = {i for i in range(len(wire)) if i % 17 >= 11}
+    seen = set()
+    layouts = rows(folder / 'widths.tsv')
+    assert [int(r['width']) for r in layouts] == list(range(14, 35))
+    for row in layouts:
+        width, n = int(row['width']), int(row['rows_scored'])
+        order = [int(v) for v in row['send_order_zero_based'].split()]
+        assert sorted(order) == list(range(width))
+        cells = dec_col(''.join(map(chr, range(len(wire)))), order)
+        used = set(map(ord, cells[:width*n]))
+        if width == 24:
+            assert order == variant and not used & reserve
+        else:
+            seen.update(used)
+    assert len(reserve) == 144 and len(reserve & seen) == 140
+    print('335: other widths exposed 140/144 reserve cells. Retrospective only.')
+
+
+def more_streams(folder, fields):
+    """First listed copy takes precedence where legible. Field numbers start at one."""
+    check_rescan(folder, fields)
+    ident = folder.name
+    if ident == '9484':
+        groups = fields['body']
+        assert len(groups) == 82 and groups[:2] == ['?????'] * 2 and groups[-1] == 'obu'
+        audit = rows(folder / 'collation.tsv')
+        for i, (g, row) in enumerate(zip(groups, audit, strict=True), 1):
+            assert int(row['field']) == i and row['adopted'] == g
+            other = row['other_pass']
+            common = ''.join(c if c == d else '?' for c, d in zip(g, other)) if len(g) == len(other) else '???'
+            assert common == row['common']
+        wire = ''.join(groups)
+        assert len(wire) == 408 and wire.count('?') == 11
+        return [wire]
+    if ident == '10618':
+        groups = fields['body']
+        audit = rows(folder / 'collation.tsv')
+        for i, (g, row) in enumerate(zip(groups, audit, strict=True), 1):
+            assert int(row['field']) == i and row['adopted'] == g
+        assert [(r['first'], r['adopted']) for r in audit if r['first'] != r['adopted']] == [
+            ('gdrrv', 'qdrrv'), ('doges', 'doqes'), ('gkhtd', 'qkhtd')]
+        wire = series618_cells(groups)
+        assert wire == ''.join(r['used'] for r in audit if r['used'] != '<repeat>') + '??'
+        return [wire]
+    if ident == '9493':
+        groups = fields['s10']
+        audit = rows(folder / 'collation.tsv')
+        assert len(groups) == len(audit) == 116
+        for i, row in enumerate(audit, 1):
+            assert int(row['source']) == i and row['adopted'] == groups[i - 1]
+        # Source boxes 69–71 move across the plausible splits of the four missing groups.
+        assert groups[68:71] == ['igzsr', '?llov', 'reoye']
+        groups[68:71] = ['?????'] * 3
+        return [aligned(groups, 600, {70, 71, 72, 73})]
+    if ident == '9504':
+        groups = fields['s6'] + fields['s6b']
+        for row in rows(folder / 'collation.tsv'):
+            i = int(row['index_1']) - 1
+            assert groups[i] == row['first'] != row['closer']
+            groups[i] = row['closer']
+        assert groups[151:153] == ['hpaop', 'hpaop'] and groups[-1] == 'etuxx'
+        del groups[152]
+        # Mask the first letter of each overlong run where the two placements differ.
+        assert groups[4:6] == ['umnp', 'megpeo'] and groups[67:69] == ['tilslp', 'ysloo']
+        groups[67:69] = ['?????', 'ilslp', 'ysloo']
+        groups[4:6] = ['?????', '?mnpm', 'egpeo']
+        return [aligned(groups, 969, {44, 57, 58, 125, 126, 127, 128})]
+    if ident == '6609':
+        assert fields['s22'][84:86] == ['eicck', 'nnme']
+        assert fields['s9'][:3] == ['mthei', 'vrjlc', 'kseva']
+        skips = {1, 68, 82, 90, 99, 111, 127, 128, 135, 136, 137, 149, 159}
+        return [aligned(fields['s22'], 792, skips), aligned(fields['s9'], 792)]
+    if ident == '9472':
+        assert fields['s9'][0] == 'eaiix' and fields['s9'][-1] == 'gku'
+        return [aligned(fields['s9'], 378)]
+    if ident == '9485':
+        return [aligned(fields['s10'], 494), aligned(fields['s3'], 494, {*range(1, 7), 20, 21})]
+    if ident == '9505':
+        assert fields['ms'][-1] == 'ddn' and fields['s3'][-1] == 'ddndv'
+        return [aligned(fields['ms'], 928, range(1, 16)),
+                aligned(fields['s3'], 928, {82, 113, *range(170, 175)})]
+    if ident == '9502':
+        a, b, c, d, e = [fields[k] for k in ('s6', 't2', 't3', 't4', 't5')]
+        assert b[-4:] == ['?????', '?riie', 'srjae', 'atbia'] and d[0] == 'ovcki'
+        typed = a + b[:-4] + b[-2:] + c + d + e
+        losses = {*range(38, 44), 85, 88, 89, 131, 132, 134, *range(140, 144)}
+        x, y, z, w = [fields[k] for k in ('s10', 'm2', 'm3', 'm4')]
+        assert x.pop(10) == 'yeseiy' and y.pop(24) == 'nnnea'
+        assert y[-2:] == ['srjae', 'otbia'] and z[20:25] == ['thihr', 'ihlsa', 'pkiyp', 'ovc?i', 'o?lsi']
+        missing = {*range(38, 57), *range(88, 109), 122, *range(140, 147), 153, 156}
+        return [aligned(typed, 999, losses), aligned(x + y + z + w, 999, missing)]
+    assert ident == '9477'
+    t = [g for i, g in enumerate(fields['s6'], 1) if i not in (20, 25, 36, 129, 130)]
+    slot = t.pop(155)
+    assert slot == '?????' and fields['s10'][47] == 'oeeri'
+    t.insert(47, '?????')
+    m = []
+    for i, g in enumerate(fields['s10'], 1):
+        if i in (56, 117, 151):
+            continue
+        if i in (63, 157):
+            m.append('?')
+        m.extend(['?'] * 14 if i == 158 else [g])
+    return [aligned(t, 998), aligned(m + ['?'], 998)]
+
+
+def check_stations(folder, joined, copies):
+    labels = {'9502': ('s6', 's10'), '6609': ('s22', 's9'), '9485': ('s10', 's3'),
+              '9505': ('ms', 's3'), '9477': ('s6', 's10')}
+    if folder.name not in labels:
+        assert len(copies) == 1
+        return
+    left, right = labels[folder.name]
+    fields = rows(folder / 'stations.tsv')
+    assert len(fields) == (len(joined) + 4) // 5
+    for i, row in enumerate(fields):
+        span = slice(5*i, 5*i+5)
+        assert int(row['field_1']) == i+1 and row['joint'] == joined[span]
+        assert (row[left], row[right]) == (copies[0][span], copies[1][span])
+        pairs = [(a, b) for a, b in zip(row[left], row[right], strict=True) if '?' not in (a, b)]
+        assert len(pairs) == int(row['common_letters'])
+        assert sum(a != b for a, b in pairs) == int(row['disagreements'])
+
+def read_fields(path):
+    """Keep all original field boundaries, including short groups."""
+    fields = {'body': []}
+    dest = fields['body']
+    for line in path.read_text(encoding='utf-8').splitlines():
+        if not line or line.startswith('#'):
+            continue
+        if line.startswith('['):
+            dest = fields.setdefault(line.strip('[]'), [])
+        else:
+            dest.extend(line.split())
+
+    return fields
+
+
+def followup_streams(folder):
+    fields = read_fields(folder / 'transcription.txt')
+    if folder.name in MORE:
+        return more_streams(folder, fields)
+
+    def cells(groups):
+        return ''.join(g if re.fullmatch('[a-z?]{5}', g) else '?????' for g in groups)
+
+    ident = folder.name
+    a = fields['body']
+    if ident == '9488':
+        assert a[-1][:2] == 'ro'
+        a.remove('ilru?')
+        a.remove('cuail')
+        return [cells(a[:-1]) + 'ro']
+    if ident == '9473':
+        assert a[122] == a[127] == 'gieya'
+        return [cells(a[:122] + a[127:])]
+    t, m = fields['T'], fields['M']
+    if ident == '9497':
+        assert t[60] == 'zelpnsthkd' and t[50] == 'edou' and t[55] == 'olbhn'
+        assert m[55:57] == ['rzonh', 'vleln'] and m[-6:-4] == ['vnoaq', 'vnqaq']
+        t[60:61] = ['zelpn', 'sthkd']
+        t[55:56] = ['?????'] * 2
+        t[50] = '?????'
+        m.remove('vnoaq')
+        assert t[-1] == m[-1] == 'ln'
+        return [''.join(g) for g in (t, m)]
+    if ident == '9496':
+        assert t[0] == 'hsti' and m[0] == 'shest'
+        t, m = t[1:], m[1:]
+        assert t[3:5] == ['vnipacet', 'kcnigt']
+        t[3:5] = ['vnipa', '?????', '?????']
+        t.insert(27, '?????')
+        assert t[98] == '??soa' and t[130:133] == ['uivm', 'nemse', 'tsanps']
+        t[130:133] = ['?????'] * 7
+        assert t[152:155] == ['senu', 'npgn', 'dotionc']
+        t[152:155] = ['senun', 'pgndo', 'tionc']
+        del t[98]
+        assert t[-1] == m[-1] == 'dv'
+        return ['hsti?' + cells(t[:-1]) + 'dv', '?????' + cells(m[:-1]) + 'dv']
+    assert ident == '9498' and m[49] == 'oindo' and t[57] == '????'
+    t[7:9] = ['nhnni', 'qtaos']
+    t[93:94] = ['fteep', 'ikmim']
+    del t[57]
+    t[12:13] = ['bebmi', 'svdnt']
+    del m[49]
+    assert t[-1] == m[len(t) - 1] == 'reiva'
+    t.extend(['?????'] * (len(m) - len(t)))
+    for witness in (t, m):
+        witness.insert(155, '?????')
+    return [cells(t), cells(m)]
+
+
+@lru_cache(None)
+def followup_cells(ident):
+    folder = HERE / ident
+    check_manifest(folder)
+    keys = json.loads((HERE / 'keys.json').read_text(encoding='utf-8'))
+    key = keys[ident]
+    order = key['readout_order_zero_based']
+    sibling = FOLLOWUP[ident]
+    assert key.get('same_order_as') == sibling
+    if sibling:
+        assert order == keys[sibling]['readout_order_zero_based']
+    else:
+        assert all(order != other['readout_order_zero_based'] for k, other in keys.items() if k != ident)
+    assert sorted(order) == list(range(key['width']))
+    copies = followup_streams(folder)
+    joined = ''.join(next((c for c in col if c != '?'), '?') for col in zip(*copies, strict=True))
+    if ident in MORE:
+        check_stations(folder, joined, copies)
+    assert joined == stream(folder / 'ciphertext.txt')
+    raw = []
+    for s in [joined, *copies]:
+        plain = dec_col(s, order)
+        assert enc(plain, order) == s
+        raw.append(plain)
+    assert raw[0] == stream(folder / 'decryption.txt')
+    return raw
+
+
+def run_followup():
+    profile = json.loads((HERE / 'profile.json').read_text(encoding='utf-8'))
+    texts = {t['doc']: t for t in profile['outcome']['texts']}
+    total = exact = 0
+    for ident in FOLLOWUP:
+        grid, *copies = followup_cells(ident)
+        if ident == '9484':
+            check_335()
+        if ident == '10618':
+            check_series618(grid)
+        if ident == '9493':
+            assert grid[283:290] == '??budet'
+            assert grid[452:493] == 'formaobme?atovarovnato?arynaoiotricaetsia'
+            audit = rows(HERE / ident / 'alignment.tsv')
+            assert [sum(r['status'] == s for r in audit) for s in ('exact', 'corrected', 'unread')] == [36, 50, 12]
+            assert sum(len(r['raw']) for r in audit if r['status'] == 'unread') == 74
+            assert [r['reading'] for r in audit if r['start'] == '283'] == ['[?не]']
+        if ident == '9504':
+            assert grid[852:868] == 'dipia?noltysiach'
+            audit = rows(HERE / ident / 'alignment.tsv')
+            assert [sum(r['status'] == s for r in audit) for s in ('exact', 'corrected', 'unread')] == [26, 93, 24]
+            assert sum(len(r['raw']) for r in audit if r['status'] == 'unread') == 131
+            assert [r['reading'] for r in audit if r['start'] in ('852', '854')] == ['[…]', '[…]']
+        if ident in ('9472', '9473'):
+            assert 'kooych' in grid
+        end = words = read = 0
+        displayed = []
+        for r in rows(HERE / ident / 'alignment.tsv'):
+            a, b = int(r['start']), int(r['end'])
+            assert a == end < b and r['raw'] == grid[a:b]
+            end = b
+            assert r['copy_a'] == copies[0][a:b]
+            assert r['copy_b'] == (copies[1][a:b] if len(copies) > 1 else '')
+            latin = r['latin']
+            if latin and set(latin) == {'x'}:
+                assert len(latin) == b - a and r['strict'] == 'marker'
+                continue
+            displayed.append(r['reading'])
+            assert not latin or len(latin) == b - a
+            supported = bool(latin) and all(c in {s[i] for s in copies} for i, c in enumerate(latin, a))
+            sure = supported and not (ident == '9473' and latin == 'sem')
+            if ident in MORE:
+                assert r['status'] in ('exact', 'corrected', 'unread')
+                if r['status'] != 'unread':
+                    assert supported == (r['status'] == 'exact')
+                sure = supported and r['status'] == 'exact'
+            assert str(int(sure)) == r['strict'] and sure == ('[' not in r['reading'])
+            read += int(sure)
+            words += 1  # one per bare mark of unknown extent
+        assert end == len(grid)
+        t = texts[ident]
+        prose = (HERE / t['reading']).read_text(encoding='utf-8').splitlines()
+        assert ' '.join(' '.join(l for l in prose if not l.startswith(('#', '>'))).split()) == ' '.join(displayed).replace('-] [', '-][')
+        assert (t['cipher_words'], t['holes'], t['read_share']) == (words, words - read, round(read / words, 6))
+        print(f'{ident}: {end} cells, {len(copies)} reception(s), {read}/{words} cipher words')
+        if t['state'] == 'decoded, not read':
+            continue
+        total += words
+        exact += read
+    return exact, total
+
+
+# Key replay adapter for docs/_replay.py. It covers the telegrams whose alignment.tsv has a latin column (including the
+# follow-up intercepts and the uncounted fragment): each cell of the edition is a unit and the decryption is the key's output; the reading is
 # the latin column, with every letter that differs from its cell in brackets. For a telegram kept in two copies the
 # cell takes the first copy's letter (the second copy's where the first has none), and the second copy's letter is
 # declared as the other value of that cell (POLYPHONY), since a word counts as read when each letter stands in one copy.
 DIVIDED = False
-SOURCES = {'key': 'keys.json', 'transcription': '<telegram>/ciphertext.txt (and copy_b/ciphertext.txt)',
+SOURCES = {'key': 'keys.json', 'transcription': '<telegram>/ciphertext.txt (copy_b where present, transcription.txt for the follow-up)',
            'reading': '<telegram>/alignment.tsv, latin column'}
 
 
 def _latin_folders():
     out = []
-    for ident in TELEGRAMS + TWO_RECEPTIONS:
+    for ident in TELEGRAMS + TWO_RECEPTIONS + list(FOLLOWUP):
         al = HERE / ident / 'alignment.tsv'
         if al.exists() and 'latin' in al.read_text(encoding='utf-8').split('\n', 1)[0].split('\t'):
             out.append(ident)
@@ -471,6 +910,9 @@ def _latin_folders():
 
 
 def _cells(ident):
+    if ident in FOLLOWUP:
+        _, a, *b = followup_cells(ident)
+        return a, b[0] if b else None
     if ident in TWO_RECEPTIONS:
         return tuple(stream(HERE / ident / f'decryption_{which}.txt') for which in ('typed', 'manuscript'))
     plain = stream(HERE / ident / 'decryption.txt')
@@ -552,6 +994,8 @@ def reading():
                 words.append('x' if 'x' in (cells + alt) else '[x]')
             elif not row['latin']:
                 words.append('#' * (b - a))     # an unread stretch: one hole per cell
+            elif ident in MORE and row['status'] == 'unread':
+                words.append('[' + row['latin'] + ']')
             elif ident in TWO_RECEPTIONS and row['latin'] == 'tavronskih':
                 words.append('[tavronskih]')
             else:
@@ -567,13 +1011,14 @@ POLYPHONY.update(_poly())
 
 
 def main():
-    read, words = run(HERE, TELEGRAMS, check_reception, others=TWO_RECEPTIONS)
+    read, words = run(HERE, TELEGRAMS, check_reception, others=TWO_RECEPTIONS + list(FOLLOWUP))
     new_read, new_words = run_two_receptions()
-    check_share(HERE, read + new_read, words + new_words)
+    branch_read, branch_words = run_followup()
+    check_share(HERE, read + new_read + branch_read, words + new_words + branch_words)
     keys = json.loads((HERE / 'keys.json').read_text(encoding='utf-8'))
     for a, b in SAME_ORDER:
         assert keys[a]['readout_order_zero_based'] == keys[b]['readout_order_zero_based'], (a, b)
-    print('Shared orders: ' + ', '.join(f'{a} = {b}' for a, b in SAME_ORDER) + '.')
+    print('Shared orders: ' + ', '.join(f'{a} = {b}' for a, b in SAME_ORDER + [(k, v) for k, v in FOLLOWUP.items() if v]) + '.')
 
 
 if __name__ == '__main__':
