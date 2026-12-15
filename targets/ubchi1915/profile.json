@@ -1,0 +1,306 @@
+{
+  "schema_version": 1,
+  "target": "ubchi1915",
+  "title": "NA to SA, 11–12 March 1915. Three German wireless messages intercepted at Belfort",
+  "documents": [
+    {
+      "id": "3135",
+      "read": "read in part",
+      "shelfmark": "Service historique de la Défense, Vincennes, GR 1 K 686, NA to SA, catalogue 3135",
+      "date": "12 March 1915, 05:50",
+      "year": 1915,
+      "country": "Germany",
+      "language": "German",
+      "route": "NA to SA, intercepted at Belfort",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear preamble only. The published case gives no decipherment."
+      },
+      "length": {
+        "tokens": 60,
+        "distinct": 21,
+        "unit": "letters",
+        "measured": true,
+        "file": "../../research/ww1ciphers_full_cases/cases.jsonl"
+      },
+      "transcription": {
+        "by": "published",
+        "source": "George Lasry, WWI Cipher Repository. https://www.ww1ciphers.com/message/shd-1k686-134-19150312-sa-v-na-0550-double-transposition",
+        "corrections": 0,
+        "image_quality": "no images",
+        "notes": "Use cat_id 3135, ct after the first line. All body letters retained."
+      }
+    },
+    {
+      "id": "3136",
+      "read": "read in part",
+      "shelfmark": "Service historique de la Défense, Vincennes, GR 1 K 686, NA to SA, catalogue 3136",
+      "date": "12 March 1915, 06:03",
+      "year": 1915,
+      "country": "Germany",
+      "language": "German",
+      "route": "NA to SA, intercepted at Belfort",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear preamble only. The published case gives no decipherment."
+      },
+      "length": {
+        "tokens": 59,
+        "distinct": 18,
+        "unit": "letters",
+        "measured": true,
+        "file": "../../research/ww1ciphers_full_cases/cases.jsonl"
+      },
+      "transcription": {
+        "by": "published",
+        "source": "George Lasry, WWI Cipher Repository. https://www.ww1ciphers.com/message/shd-1k686-134-19150312-sa-v-na-0603-double-transposition",
+        "corrections": 0,
+        "image_quality": "no images",
+        "notes": "Use cat_id 3136, ct after the first line. All body letters retained."
+      }
+    },
+    {
+      "id": "3138",
+      "read": "read in part",
+      "shelfmark": "Service historique de la Défense, Vincennes, GR 1 K 686, NA to SA, catalogue 3138",
+      "date": "11 March 1915, 18:50 (listed on 12 March)",
+      "year": 1915,
+      "country": "Germany",
+      "language": "German",
+      "route": "NA to SA, intercepted at Belfort",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear preamble only. The published case gives no decipherment."
+      },
+      "length": {
+        "tokens": 73,
+        "distinct": 18,
+        "unit": "letters",
+        "measured": true,
+        "file": "../../research/ww1ciphers_full_cases/cases.jsonl"
+      },
+      "transcription": {
+        "by": "published",
+        "source": "George Lasry, WWI Cipher Repository. https://www.ww1ciphers.com/message/shd-1k686-134-19150312-sa-v-na-1850-double-transposition",
+        "corrections": 0,
+        "image_quality": "no images",
+        "notes": "Use cat_id 3138, ct after the first line. 73 received letters and 4 lost positions in 77 slots. The last group has seven slots."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Keyless route. Write the body across 15 columns and read down each column, left to right. For 3138 append the last two slots after a five-row grid. The Uebchi heading does not describe the keyed double transposition used elsewhere.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 23,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "not applicable",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "No matching reading located in the searches in PRIOR_ART.md. The original file and some full texts remain unchecked.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "transcription"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Craig Vander Galien reviewed the reading. No check of the original sheets is claimed.",
+    "tools": [
+      "Columnar and route searches, German letter statistics, word lists and shuffled refits",
+      "replay.py and controls.py"
+    ],
+    "models": [
+      "OpenAI Codex",
+      "Claude Opus 5.5 (internal review)"
+    ],
+    "first_date": "2026-12-15",
+    "last_date": "2026-12-15"
+  },
+  "solution": [
+    {
+      "date": "2026-12-15",
+      "kind": "access",
+      "what": "Matched the complete bodies in George Lasry’s edition to the existing Cyphersolver cases by SHA-256.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "sibling key",
+      "what": "Tried the March BF/ZB key, the transposition part of DO/BF and three earlier phrases. None gave a joint reading.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "solver",
+      "what": "Search for one common conventional single or double transposition across the five exploratory messages gave no convincing reading.",
+      "result": "failed",
+      "technique": [
+        "exhaustive search",
+        "simulated annealing",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "solver",
+      "what": "Reading down 15 columns gives German in 3135, 3136 and 3138. The original 77-slot layout gives 8 of 16 words in 3138.",
+      "result": "worked",
+      "technique": [
+        "exhaustive search",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "prediction",
+      "what": "The fixed route failed on 3137. The other two messages 3133 and 3134 also stay open.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "reading",
+      "what": "After seeing the text, the internal review used 75 slots plus the two lost tail positions for 3138. SIND and HIER then read exactly. Every repair and doubtful boundary counts as a hole.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "control",
+      "what": "For each case refit the route family on 10,000 shuffles, preserving erasures. With the repository German lexicon the numbers matching or beating the selected layout were 0, 1 and 0. See controls.tsv.",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "verification",
+      "what": "Checked the literal outputs, masks, source positions and send times. The times fit a greeting, a question about the night and a reference to supper.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-15",
+      "verdict": "not applicable",
+      "notes": "This route permutes positions without substituting letters. A token-to-value substitution test cannot evaluate it. controls.py refits the route family on each entire body with erasures fixed."
+    },
+    "class": "read in part",
+    "key": "not applicable",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "The recovered object is the order of positions alone. The fixed route requires no secret key. The overflow convention for 3138 was chosen after reading the text.",
+    "contribution": [
+      "catalogue correction",
+      "key recovered"
+    ],
+    "key_file": "route.json",
+    "provenance": "contributed",
+    "fraction_read": 0.538,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "v10_relabel.measure_detail on the German readings gives 21 intact words in 39 estimated slots. X separators are excluded. All repairs, possible filler and uncertain divisions count as holes.",
+    "verification": [
+      "matched control",
+      "historical consistency"
+    ],
+    "credits": [
+      {
+        "who": "lasry",
+        "role": "transcription",
+        "note": "WWI Cipher Repository, SHD 1K686, via Cyphersolver’s existing full cases.",
+        "source": "https://www.ww1ciphers.com/messages/double-transposition/x-western-front-1914-1915"
+      },
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-15",
+        "note": "Route, partial German readings, English translations and controls with OpenAI Codex and internal review by Claude Opus 5.5."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "3135",
+        "label": "Catalogue 3135, 12 March 1915, 05:50",
+        "language": "de",
+        "state": "read in part",
+        "transcription": "https://github.com/dbourdeau/cyphersolver/blob/05ffd5ba3ee5251e6e7c466678bc238b79269eac/research/ww1ciphers_full_cases/cases.jsonl#L21",
+        "decryption": "texts/3135_decryption.txt",
+        "reading": "texts/3135_reading.md",
+        "translation": "texts/3135_translation.md",
+        "summary": "A good-morning greeting singles out someone whose name may be Hugo.",
+        "cipher_words": 13,
+        "holes": 7,
+        "read_share": 0.462,
+        "note": "The opening UE is printed as ü. The two initials K and D stand between X separators. LB may abbreviate *lieben*. The division of HUGOPA into a name and an ending is uncertain. Each bracket counts as one estimated word, including both parts of that ending. ZWET and AUGH require changes."
+      },
+      {
+        "doc": "3136",
+        "label": "Catalogue 3136, 12 March 1915, 06:03",
+        "language": "de",
+        "state": "read in part",
+        "transcription": "https://github.com/dbourdeau/cyphersolver/blob/05ffd5ba3ee5251e6e7c466678bc238b79269eac/research/ww1ciphers_full_cases/cases.jsonl#L22",
+        "decryption": "texts/3136_decryption.txt",
+        "reading": "texts/3136_reading.md",
+        "translation": "texts/3136_translation.md",
+        "summary": "The sender appears to ask whether everyone spent the night well. The wording of the question depends on three repairs.",
+        "cipher_words": 10,
+        "holes": 5,
+        "read_share": 0.5,
+        "note": "The question mark appears to have been spelled out. The last two slots, KAST and ABCDE, could be a signature and test letters. Each counts as one estimated unread word. The three proposed repairs are also holes."
+      },
+      {
+        "doc": "3138",
+        "label": "Catalogue 3138, 11 March 1915, 18:50 (listed on 12 March)",
+        "language": "de",
+        "state": "read in part",
+        "transcription": "https://github.com/dbourdeau/cyphersolver/blob/05ffd5ba3ee5251e6e7c466678bc238b79269eac/research/ww1ciphers_full_cases/cases.jsonl#L24",
+        "decryption": "texts/3138_decryption.txt",
+        "reading": "texts/3138_reading.md",
+        "translation": "texts/3138_translation.md",
+        "summary": "The senders report being well looked after at the Post and look forward to supper. The two final verbs are reconstructed.",
+        "cipher_words": 16,
+        "holes": 6,
+        "read_share": 0.625,
+        "note": "This division into words is an estimate. Reading the first 75 slots as a rectangle and appending the last two was an editorial choice made after seeing the text. Only on that layout are *sind hier* intact. *Post* may be a name or an inn sign. The last two words need lost letters as well as changes to surviving ones."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "3135 initials and uncertain ending, 3136 signature and possible filler, identification of the Post in 3138",
+        "blocker": "too-short",
+        "detail": "No unambiguous expansion, second occurrence or parallel text."
+      },
+      {
+        "item": "Suspected letter errors in all three messages, four missing slots and the layout of 3138",
+        "blocker": "needs-physical-access",
+        "detail": "No original sheet or independent reception available for collation. Lost letters may be unrecoverable even from the log."
+      }
+    ],
+    "notes": "Only the three Uebchi-headed messages are counted. The original reading of 3138 is retained for comparison. No external review grade or priority claim."
+  }
+}
