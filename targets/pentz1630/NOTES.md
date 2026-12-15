@@ -27,6 +27,7 @@ The leaf carries only `14/24 Febru:` with no year and sits beside an undated pla
 - Overland communications between Glueckstadt and Copenhagen were severed, explaining four unanswered letters to Christian IV (`hab uier brief an euer maist gsriben, aber nu keine andwort bekomen`).
 - Pentz reports 3,000 [thaler] arriving via Hamburg (`uon hamburg ist mir drei dausent an her komen`) and urgently requests an Admiral and sea-borne Norwegian timber, provisions, artillery constables, and fireworkers for the fortress (`zur ... der uestung`).
 - He mentions *Generalkriegskommissar* Cai von Ahlefeldt (`kei uon alfeld[t]`) awaiting the General's order (`mus emt komen lasen`), longs with all his heart for Your Majesty's autograph letter (`ich uorlange uon hertzen emt handtbrif; nac[h] dero intention mich zu gubrnirn`), reports `...berg` strengthening itself (`sterket sich sehr`), refers to a *Generalmajor*, and signs `Liander` (later clerk docket `Grev Pentz`).
+- **Archival corroboration from PR `#2391` (`astra_glueckstadt1644/DATE.md`, Dan Stinga / Peak AI):** Three dated letters by Pentz in the exact same Rigsarkivet volume (`SHLK A IV 89`, Arkivalieronline unit `274999`) directly corroborate **14/24 February 1644**: (1) **14 February 1644** (`52789041`-`52789042`, Pentz to Reventlow: will write to the King in cipher very soon); (2) **15 February 1644** (`52789032`, Pentz to Reventlow: has written to the King in cipher *"Nach dem alten Alphabeth so Ihr Mtt. mir noch hiebevor uff die Reise nach Wien mitt gegeben haben"* and reports receiving *"mehr nicht als 3000. Rthlr."*); and (3) **22-23 February 1644** (`52789033`, `52789036`-`52789037`, memorial repeating provisions, fortress repair, *Conestables*, and command orders). Because the cipher leaf itself carries no written year (`{14/24 Febru:}`), `1644` remains an inference from internal content, now strongly supported by these surrounding 14, 15, and 23 February 1644 letters in `SHLK A IV 89`.
 
 ## Marked-Word & Bracketed-Token Apparatus (`99 exact + 3 marked + 8 unread = 110 cipher words`)
 
@@ -95,6 +96,42 @@ ok targets/pentz1630/verification/RESULT_v1.json
 1 result(s) checked.
 result: valid
 ```
+
+## Token-by-Token Comparison with PR #2391 (astra_glueckstadt1644)
+
+Sequence-aligned (within-line Needleman-Wunsch) comparison of our independent Pass-6 `transcription.txt` against Dan Stinga / Peak AI's `targets/pentz1636/astra_glueckstadt1644/transcription/signs.tsv` (PR `#2391`, commit `e1ca8942c67b`, `566` rows) across all 43 lines of `52788770` (recto) and `52788771` (verso):
+
+- **Totals:** `551` aligned cipher positions; **`515/551` (`93.5%`)** exact numeric code agreement; **`507/533` (`95.1%`)** decoded letter agreement under Vienna Table 1; **`26` letter-changing differences** (`20` recto `Diff #01`-`#20`, `6` verso `Diff #21`-`#26`); `10` non-letter-changing notation differences (opening 3-digit nulls / cancelled strokes `[del:??]` vs `strike_or_mark`).
+- **Impartial summary:** On the raw + bleed-separated scans (`52788770`/`52788771`), `#2391` is stronger on 7 loci (`#02`, `#03` `nur`; `#04` `37`; `#06` `26`; `#08` `30=h`; `#10` `19=p` in `reparation`; `#21` `23`), `pentz1630` is stronger on 6 loci (`#05` `33=e`; `#09` `26`; `#12` `22` in `isst`; `#22` `30=h` in `mich`; `#24` `33`; `#26` `34=d` in `[c]riado`), and 13 loci are genuinely ambiguous on B&W microfilm (`#01`, `#07`, `#11`, `#13`-`#20`, `#23`, `#25`). Our validated `transcription.txt` is left untouched to preserve two-reader independence for maintainer merge.
+
+| Diff | Locus | pentz1630 | astra (#2391) | Context & scan check |
+| --- | --- | --- | --- | --- |
+| Diff #01 | `p1_L05 #8` (`52788770`) | `14` (`k`) | `21` (`r`) | `nu keine` vs `nur eine`; heavy verso bleed, foreground favors `14` (ambiguous) |
+| Diff #02 | `p1_L07 #13` (`52788770`) | `16` (`m`) | `17` (`n`) | `mir` vs `nur`; clear crossed `7` (`17=n`) favors `#2391` |
+| Diff #03 | `p1_L07 #14` (`52788770`) | `29` (`i`) | `24` (`u`) | `mir` vs `nur`; clear crossed `4` (`24=u`) favors `#2391` |
+| Diff #04 | `p1_L08 #5` (`52788770`) | `34` (`d`) | `37` (`a`) | `dausent` vs `[t]ausent`; crossed `7` (`37`) favors `#2391` raw glyph |
+| Diff #05 | `p1_L09 #8` (`52788770`) | `33` (`e`) | `35` (`c`) | `ein` vs `[e]in`; clear double-curve `33` favors `pentz1630` |
+| Diff #06 | `p1_L11 #2` (`52788770`) | `28` (`z`) | `26` (`x`) | `holtz` vs `holtx`; open `6` (`26`) favors `#2391` raw glyph (slip for `28=z`) |
+| Diff #07 | `p1_L15 #8` (`52788770`) | `25` (`w`) | `22` (`s`) | `wocogst` vs `so hogst`; blotted top, ambiguous (context favors `#2391`) |
+| Diff #08 | `p1_L15 #10` (`52788770`) | `35` (`c`) | `30` (`h`) | `wocogst` vs `so hogst`; closed oval `0` (`30=h`) favors `#2391` |
+| Diff #09 | `p1_L16 #8` (`52788770`) | `26` (`x`) | `21` (`r`) | `cextasum` vs `certasum`; sweeping `6` (`26`) in ink favors `pentz1630` (slip for `21`) |
+| Diff #10 | `p1_L17 #6` (`52788770`) | `29` (`i`) | `19` (`p`) | `reiarhtion` vs `repar?tion`; hooked `1` + `9` (`19=p`) favors `#2391` |
+| Diff #11 | `p1_L17 #9` (`52788770`) | `30` (`h`) | `3?` (`?`) | `reiarhtion` vs `repar?tion`; blotted, ambiguous |
+| Diff #12 | `p1_L19 #12` (`52788770`) | `22` (`s`) | `x?` (`-`) | `isst` vs `ist`; two clear unstruck `22`s favor `pentz1630` |
+| Diff #13 | `p1_L20 #8` (`52788770`) | `24` (`u`) | `17` (`n`) | `iufur` vs `informi`; heavily blotted, ambiguous (`informi[rt]` plausible) |
+| Diff #14 | `p1_L20 #10` (`52788770`) | `24` (`u`) | `18` (`o`) | `iufur` vs `informi`; heavily blotted, ambiguous |
+| Diff #15 | `p1_L20 #12` (`52788770`) | `26` (`x`) | `16` (`m`) | `xiur` vs `informi`; heavily blotted, ambiguous |
+| Diff #16 | `p1_L20 #14` (`52788770`) | `24` (`u`) | `2?` (`?`) | `xiur` vs `informi??`; faded at right margin, ambiguous |
+| Diff #17 | `p1_L20 #15` (`52788770`) | `21` (`r`) | `2?` (`?`) | `xiur` vs `informi??`; faded at right margin, ambiguous |
+| Diff #18 | `p1_L21 -` (`52788770`) | `(none)` (`-`) | `3?` (`?`) | `gehet` vs `ge??t`; degraded ink, ambiguous |
+| Diff #19 | `p1_L21 #8` (`52788770`) | `30` (`h`) | `x?` (`-`) | `gehet` vs `ge??t`; degraded ink, ambiguous |
+| Diff #20 | `p1_L21 #9` (`52788770`) | `33` (`e`) | `3?` (`?`) | `gehet` vs `ge??t`; degraded ink, ambiguous |
+| Diff #21 | `p2_L02 #13` (`52788771`) | `33` (`e`) | `23` (`t`) | `seine` vs `s[e]in`; clear `23` (`t`) favors `#2391` |
+| Diff #22 | `p2_L12 #2` (`52788771`) | `30` (`h`) | `31` (`g`) | `mich` vs `mic[h]`; clear `30` (`h`) with verso bleed tail favors `pentz1630` |
+| Diff #23 | `p2_L14 #2` (`52788771`) | `23` (`t`) | `33` (`e`) | `tzspeea` vs `ezspeta`; curved first stroke, ambiguous |
+| Diff #24 | `p2_L14 #7` (`52788771`) | `33` (`e`) | `23` (`t`) | `tzspeea` vs `ezspeta`; clear `33` matching `#6` favors `pentz1630` |
+| Diff #25 | `p2_L17 #5` (`52788771`) | `21` (`r`) | `?1` (`?`) | `bringer` vs `b?inger`; bleed over first digit, ambiguous |
+| Diff #26 | `p2_L20 #2` (`52788771`) | `34` (`d`) | `35` (`c`) | `[c]riado` vs `criado`; clear crossed `4` (`34=d`) favors `pentz1630` (marked slip) |
 
 ## Transcription doubts
 
