@@ -63,7 +63,7 @@ has `13`. A faint diagonal meets a short lower bar. Compare the dotted `13` at 1
 `43` at 11.10 and 15.11 on [BNE RES/261/58, scan 5][leopold-scan5]. This is the only
 unflagged group where both passes agree on a different number. Keep both possibilities open.
 
-Ephyrean used OpenAI Codex and Python to compare two separate runs of the same AI model.
+fauxnatty used OpenAI Codex and Python to compare two separate runs of the same AI model.
 Each run saw the page and enlargements without the project transcription or the other run's
 answers. Both can make the same error. [full_page.tsv](full_page.tsv) records their first
 choices in page order. Count lines and groups from 1, beginning at `224` after the Spanish
