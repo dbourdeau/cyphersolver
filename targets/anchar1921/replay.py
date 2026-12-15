@@ -28,7 +28,9 @@ FROZEN = {r["pair"]: r["frozen"] for r in table("key.tsv")}
 KEY = {r["pair"]: r["extended"] for r in table("key.tsv")}
 assert set(KEY) == {f"{i:02}" for i in range(100)}
 assert sum(v != "?" for v in FROZEN.values()) == 77
-assert sum(v != "?" for v in KEY.values()) == 95
+assert sum(v != "?" for v in KEY.values()) == 96
+assert KEY["83"] == "бе" and FROZEN["83"] == "?"
+KEY95 = {**KEY, "83": "?"}
 assert all(v == "?" or v == KEY[k] for k, v in FROZEN.items())
 assert not any(r["extended"] != "?" and r["extended"] == r["SWET_RU"] for r in table("key.tsv"))
 assert len(SCAN) == 23 and set(RESERVE) == {k for k, w in WIRES.items() if w["split"] == "reserve"}
@@ -95,11 +97,43 @@ def project(path, text, write):
         assert read(path) == text, path
 
 
+def extension(doc, tape, write):
+    """Diagnostic alternatives only. Keep every visible digit in the main replay."""
+    alt = list(tape)
+    if doc == "M43-0438_02":
+        groups = fields(doc)
+        raw = "".join(groups[i][j] for i, j in payload(groups))[:192]
+        assert raw[104:112] == raw[160:168] == "91268764"
+        assert WIRES[doc]["order"][13] == 18 and WIRES[doc]["order"][20] == 19
+        for i in range(9, len(tape), 12):
+            pair, x, y = tape[i]
+            assert pair[0] == pair[1]
+            alt[i] = pair[0]+"?", x, y
+        label = "mask second copy"
+    elif doc == "M46-1127_B":
+        groups = fields(doc)
+        assert groups[:31] == ["?????"]*31 and groups[103] == "00469"
+        assert sum("?" in p for p, _, _ in tape) == 140
+        for i, old, new, coord in [(59, "69", "99", "104.4"), (74, "92", "62", "104.5")]:
+            pair, x, y = tape[i]
+            assert (pair, x) == (old, coord)
+            alt[i] = new, x, y
+        label = "conjecture 00496"
+    else:
+        return
+    lines = ["input\ttable\tliteral"]
+    for tag, variant in [("as transmitted", tape), (label, alt)]:
+        for size, key in [(77, FROZEN), (95, KEY95), (96, KEY)]:
+            lines.append(f"{tag}\t{size}\t{literal(variant, key)}")
+    project(f"texts/{doc}/variants.tsv", "\n".join(lines)+"\n", write)
+
+
 def decrypt(write=False):
     validation = ["# model: ru-dvp-vi", "# source: texts/*/pairs.tsv, extended column, primary receptions"]
     for k, w in WIRES.items():
         prefix = f"texts/{k}/"
         tape = decode(k)
+        extension(k, tape, write)
         before = decode(k, collated=False)
         changed = {i for i, (a, b) in enumerate(zip(before, tape, strict=True), 1) if a != b}
         assert changed == {int(r["pair"]) for r in SCAN if r["doc"] == k}
@@ -181,8 +215,10 @@ def counts(k):
     items = edition(k)[1]
     n, h = len(items), sum(marked for _, marked in items)
     floor = n < 40 and h <= 2 and 20*h > n
-    return dict(cipher_words=n, holes=h, read_share=round(1-h/n, 6),
-                state="read" if 20*h <= n or floor else "read in part",
+    state = "read" if 20*h <= n or floor else "read in part"
+    if k == "M46-1127_B":
+        state = "decoded, not read"  # Fragmentary clauses, no continuous sentences.
+    return dict(cipher_words=n, holes=h, read_share=round(1-h/n, 6), state=state,
                 **({"floor_used": True} if floor else {}))
 
 
@@ -210,10 +246,11 @@ def audit(write=False):
     for d, t in zip(prof["documents"], o["texts"], strict=True):
         k = t["doc"]
         assert all(t[key] == v for key, v in counts(k).items())
-        assert d["id"] == k and d["read"] == t["state"]
+        assert d["id"] == k and d["read"] == ("not read" if t["state"] == "decoded, not read" else t["state"])
         assert d["length"]["tokens"] == len(fields(k)) + len(WIRES[k]["omit"])
-    total = sum(t["cipher_words"] for t in o["texts"])
-    holes = sum(t["holes"] for t in o["texts"])
+    counted = [t for t in o["texts"] if t["state"] in ("read", "read in part")]
+    total = sum(t["cipher_words"] for t in counted)
+    holes = sum(t["holes"] for t in counted)
     assert round(1-holes/total, 6) == o["fraction_read"]
     print(total-holes, "of", total, "cipher words,", holes, "holes")
     for line in read("SHA256SUMS.txt").splitlines():

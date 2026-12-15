@@ -1,6 +1,6 @@
 # Earlier readings and parallel texts · 14 December 2026
 
-Prior solution unknown. The searches below found no earlier complete reading of these ten dispatches or published ANCHAR table. Several collections still require document-level comparison.
+Prior solution unknown. The searches below found no earlier complete reading of these dispatches or published ANCHAR table. Several collections still require document-level comparison.
 
 ## Soviet editions
 
@@ -15,6 +15,14 @@ The [Soviet–German collection](https://docs.historyrussia.org/ru/nodes/245675-
 * 838 — «товарообменного фонда» «Стомоняков» Ревеля август 1921 нарядов 178 181, «из Ревеля» «пятьдесят миллионов» Красину. The dated trade correspondence differs in subject.
 * 533, 534 and 582 — «антифранцузских» «польских демонстраций» Литвинов 1921, «16 сентября» Ходжсон Карахана 1921 нота, «польско-французские» «подложных документов» «полпредам» 1921. The British and French references above are the closest parallels located.
 * 1141 and 1142 — «Петрогубкоммуна» «пароход» «Петровнешторга» Бродовский, «Петроградское сырье» «парохода» 1921, Pagenstecher Hamburg 1921 Petrograd Tauschhandel. The German name is tentative.
+
+## No. 280 and the unheaded fragment on M316-046-1127
+
+On 14 December 2026, searches of [DVP SSSR IV](https://dvp.sssr.su/IV.pdf), II–III, V–VI and [Moskva–Berlin I](https://militera.org/books/pdf/docs/sb_moskva-berlin1.pdf) with spaces and punctuation removed found no match for мандаты делега…, вышлите мандат…, Поварскому, Роксону, Пагенштехер, Паженштехер, Петрогубкоммун… or выгоднее чем. The references to Пятницк… in Moskva–Berlin concern Brandler, a biographical note and an index. Searching near 253 also produced index noise. Searches of indexed documents at docs.historyrussia.org using Пятницкого, 253, мандаты and Коминтерн, and separately Бродовский, Стомоняков, Петрогубкоммуна and октября 1921, yielded no corresponding telegram.
+
+Two printed parallels support the context. The introduction before document 39 of [Политбюро ЦК РКП(б) – ВКП(б) и Коминтерн. Документы 1919–1943](https://djvu.online/file/iI56mwR2Vdtkj) cites a letter of 20 April 1921 from Kobetsky to Thomas in Berlin about preparations for the congress (RGASPI 495/18/52, fol. 58). Its document 45, 19–20 June, concerns Mongolia. Its document 253 is a Bukharin speech of 1926. In [John Riddell, ed., To the Masses, session 1, 22 June 1921](https://michaelharrison.org.uk/wp-content/uploads/2022/05/To-the-Masses-Proceedings-of-the-Third-Congress-of-the-Communist-International-1921-ed.-John-Riddell-Brill-Leiden-2015.pdf), Fritz Heckert reports that many mandates had yet to reach the credentials commission. Neither item quotes the wire or establishes its internal serial.
+
+The [Comintern collections index](https://smallchunks.red/komintern/collections/collections_toc/) under Пятницк… and мандат… and the accessible OCR of the Politburo collection under Томасу, Роксону, мандаты делегатов and вышлите мандаты gave no matching text. The [Third Congress inventory](https://rgaspi-site.dlibrary.org/ru/nodes/1361-opis-1-tretiy-kongress-kominterna) describes RGASPI 490/1. Its individual files were not checked. Queries combining Пятницкого, № 253, Ревель, Берлин, Поварскому and 1921, and Pjatnizki, Mandate, Delegierten, 253, Reval and Juni 1921 did not locate an original. For October, combinations of Pagenstecher, Stomoniakov, Hamburg, Petrograd, Brodowski and 1921 gave no parallel. No matching decipherment surfaced in the catalogue, research files or other checked targets under the frame numbers or the runs 42860 35603 11990 and 81571 36236 09083. Prior solution remains unknown.
 
 ## Intercepts and cryptographic indexes
 
