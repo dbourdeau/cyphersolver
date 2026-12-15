@@ -1,11 +1,38 @@
-"""Compare each group with the corresponding word or gap, including the edge."""
+"""Apply the key to every cipher group and compare it with the German text.
+
+    python targets/munichpostcard1914/replay.py          check the committed files and print the counts
+    python targets/munichpostcard1914/replay.py --write  rewrite decryption.txt, validation.tsv, values.tsv, words.tsv
+
+words.tsv has one line per group: the signs, the output with first values only, the word read, whether it is sure or
+doubtful, the spellings the German word list knows among all listed values, whether Pavuk's notes already had it, and
+how the solution published on Cipherbrain in May 2022 has it (PRIOR_ART.md).
+"""
+import collections
+import gzip
+import itertools
 import json
 import re
+import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 SOURCES = {"transcription": "transcription.txt", "key": "key.json", "reading": "reading.md"}
 DIVIDED = True
+
+# Words in Pavuk's hcp-1080 notes, by row, in the spelling used here. He gave them as tentative (tot?, dät, mir, genieren).
+PAVUK = {
+    "01": "mein verl", "02": "die mich sehr freute freue mich", "03": "mutti über erfreut über",
+    "04": "man wohl nicht mehr reden ich tät mich", "05": "tod geniren an ihrer stelle mutti",
+    "06": "ich morgen komme hier nur", "07": "bett", "08": "der kälte", "09": "dein sah gestern die",
+    "10": "das bildschön", "11": "vornehm samstag sahen wir", "12": "den der braunschweigs er",
+    "13": "ist goldig sie halt eine", "14": "beide aber sehr symbathisch", "15": "schon seit jahren an einer",
+    "17": "ich", "18": "viele bussis",
+}
+
+# Where the 2022 solution (Armin Krauß, with Thomas and Norbert) has another wording. It was found after this reading.
+CIPHERBRAIN = {"03.5": "N/Val/z. (???)", "04.5": "reten", "05.2": "tot", "07.4": "Kirche(?) Kriegerl(?)",
+               "09.6": "Dörring Kinder", "13.6": "willi’er(?)", "13.7": "Natter", "14.4": "sympathisch",
+               "16.1": "Rasch", "Margin.1": "Lmirnchi, Zwirnchi"}
 
 
 def read(name):
@@ -15,12 +42,12 @@ def read(name):
 key = json.loads(read(SOURCES["key"]))
 POLYPHONY = key["alternatives"]
 values = key["literal"]
-punct = ".,!'="
+punct = ".,;!?'=„“"
+CIPHER = re.compile(r"\{([^}]+)\}")          # text outside braces on the card is clear
 
 
 def groups():
-    # Keep each word on the line where it begins. The compound across 15/16
-    # has no visible hyphen. An equals sign within one group also joins it.
+    """{row: [[(sign, value), ...], ...]}. A word stays on the row where it begins."""
     out = {}
     join = False
     for line in read(SOURCES["transcription"]).splitlines():
@@ -28,45 +55,109 @@ def groups():
             continue
         label = line.split()[0]
         words = out[label] = []
-        for i, run in enumerate(re.search(r"\{([^}]+)\}", line)[1].split()):
+        for run in " ".join(CIPHER.findall(line)).split():
             if not join:
                 current = []
                 words.append(current)
             current.extend((c, values[c]) for c in run if c not in punct)
-            join = run.endswith("=") or (label == "15" and i == 6)
+            # = is the writer's hyphen. Herz/neurose (rows 15-16) has none.
+            join = run.endswith("=") or (label == "15" and run == "8xh0")
     assert not join and len(out) == 19
     return out
 
 
 def mechanical():
-    return [(f"{n}.{i}", [word]) for n, words in groups().items()
-            for i, word in enumerate(words, 1)]
+    return [(f"{n}.{i}", [word]) for n, words in groups().items() for i, word in enumerate(words, 1)]
 
 
 def reading():
-    result = {}
-    for n, span in re.findall(r"^> (\d\d|Margin) ⟦(.+?)⟧", read("reading.md"), re.M):
-        span = re.sub(r"\[… (\d+)\]", lambda m: " ".join(["[…]"] * int(m[1])), span)
-        for i, word in enumerate(span.split(), 1):
-            result[f"{n}.{i}"] = word
-    # The shared aligner compares letters. A whole unread word hides all
-    # its signs, even when one of those signs has no value of its own.
-    lengths = {label: len(word) for label, (word,) in mechanical()}
-    assert result.keys() == lengths.keys()
-    return {n: " ".join(["[…]"] * lengths[n]) if word == "[…]" else word
-            for n, word in result.items()}
+    body = read(SOURCES["reading"]).split("## Reading")[1].split("## Notes")[0]
+    words = " ".join(re.findall(r"⟦(.+?)⟧", body, re.S)).split()
+    labels = [label for label, _ in mechanical()]
+    assert len(words) == len(labels), (len(words), len(labels))
+    return dict(zip(labels, words))
 
 
 def literal(match):
-    return "{" + "".join(c if c in punct + " " else values[c] or "?"
-                         for c in match[1]) + "}"
+    return "{" + "".join(c if c in punct + " " else values[c] or "?" for c in match[1]) + "}"
+
+
+def plain(word):
+    return re.sub(r"[^a-zäöü]", "", word.lower())
+
+
+def decryption():
+    return CIPHER.sub(literal, read(SOURCES["transcription"]))
+
+
+def validation():
+    head = ("# model: de-modern\n# source: transcription.txt and key.json, in card order including the margin\n"
+            "# note: First value of every sign throughout. Signs without a value remain gaps.\n")
+    return head + "".join(f"{c}\t{v or '?'}\n" for _, (word,) in mechanical() for c, v in word)
+
+
+def value_table():
+    """Every sign, the letters read for it, and where each letter other than the first value is read."""
+    text = reading()
+    seen = collections.defaultdict(lambda: collections.defaultdict(list))
+    for label, (word,) in mechanical():
+        letters = plain(text[label])
+        if any(v is None for _, v in word) and len(letters) != len(word):
+            continue
+        assert len(letters) == len(word), (label, letters, word)
+        for (sign, first), letter in zip(word, letters):
+            allowed = {first, *POLYPHONY.get(sign, [])} | ({"j"} if sign == ":" else set())
+            assert first is None or letter in allowed, (label, sign, letter)
+            seen[sign][letter].append(label)
+    rows = ["sign\tfirst value\tletter read\ttimes\tgroups"]
+    for sign in values:
+        for letter, at in sorted(seen[sign].items(), key=lambda x: (x[0] != values[sign], x[0])):
+            where = "throughout" if letter == values[sign] and sign != "y" else " ".join(at)
+            rows.append(f"{sign}\t{values[sign] or '-'}\t{letter}\t{len(at)}\t{where}")
+    return "\n".join(rows) + "\n"
+
+
+def spellings(word, lexicon):
+    """The spellings of a group, over all listed values, that the repository's German word list has."""
+    choices = [[first, *POLYPHONY.get(sign, [])] if first else [] for sign, first in word]
+    if not all(choices):
+        return []
+    fold = str.maketrans({"ä": "a", "ö": "o", "ü": "u", "v": "u", "j": "i"})
+    return sorted({"".join(c) for c in itertools.product(*choices) if "".join(c).translate(fold) in lexicon})
+
+
+def word_table():
+    path = HERE.parents[1] / "lang" / "lexicons" / "de.json.gz"
+    with gzip.open(path, "rt", encoding="utf-8") as f:
+        lexicon = json.load(f)
+    text = reading()
+    had = {row: words.split() for row, words in PAVUK.items()}
+    rows = ["group\tsigns\tfirst values\tword read\tstate\tlisted spellings\tin hcp-1080\tCipherbrain 2022"]
+    for label, (word,) in mechanical():
+        row, w = label.split(".")[0], plain(text[label])
+        prior = w in had.get(row, [])
+        if prior:
+            had[row].remove(w)
+        rows.append("\t".join([label, "".join(c for c, _ in word), "".join(v or "?" for _, v in word), text[label],
+                               "doubtful" if "[" in text[label] else "sure",
+                               " ".join(spellings(word, lexicon)) or "-", "yes" if prior else "no",
+                               CIPHERBRAIN.get(label, "same")]))
+    assert not any(had.values()), had
+    return "\n".join(rows) + "\n"
 
 
 if __name__ == "__main__":
-    assert re.sub(r"\{([^}]+)\}", literal, read("transcription.txt")) == read("decryption.txt")
-    assert [line for line in read("validation.tsv").splitlines() if not line.startswith("#")] == [
-        f"{c}\t{v or '?'}" for _, (word,) in mechanical() for c, v in word]
-    words = reading()
-    holes = sum("[" in word for word in words.values())
-    print(f"{len(words) - holes} of {len(words)} groups unmarked, {holes} holes")
+    made = {"decryption.txt": decryption(), "validation.tsv": validation(),
+            "values.tsv": value_table(), "words.tsv": word_table()}
+    for name, text in made.items():
+        if "--write" in sys.argv:
+            (HERE / name).write_text(text, encoding="utf-8", newline="\n")
+        assert read(name) == text, name + " differs"
+    table = [line.split("\t") for line in made["words.tsv"].splitlines()[1:]]
+    doubtful = [t for t in table if t[4] == "doubtful"]
+    first = [t for t in table if t[4] == "sure" and t[2] == plain(t[3])]
+    print(f"{len(table) - len(doubtful)} of {len(table)} cipher groups sure, {len(doubtful)} doubtful, 0 left unread")
+    print("Doubtful:", "; ".join(f"{t[0]} {t[3]}" for t in doubtful))
+    print(f"{len(first)} sure groups use first values only, {len(table) - len(doubtful) - len(first)} need a second value")
+    print(f"{sum(t[6] == 'yes' for t in table)} of the words were already in Pavuk's notes")
     print("Symbols:", sum(len(w) for _, (w,) in mechanical()))

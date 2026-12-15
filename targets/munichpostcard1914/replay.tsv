@@ -1,106 +1,49 @@
 # key replay (docs/_replay.py): every word where the reading is not the key output
 line	cipher	key_output	reading	class
-01.1	3x:n	mein	# # # #	unread
-01.2	2xh0	verl	# # # #	unread
-01.3	:	i	#	unread
-01.4	l	t	#	unread
-01.5	7	f	#	unread
-01.6	hx:0	reil	# # # #	unread
-01.7	9	g	#	unread
-02.1	1:x	die	# # #	unread
-02.2	3:l8	mith	# # # #	unread
-02.3	5x8h	sehr	# # # #	unread
-02.4	7hx*lx	freute	# # # # # #	unread
-02.5	7Thx*x	f{T}reue	# # # # # #	unread
-02.6	3:l8	mith	# # # #	unread
-02.7	3xn?	men{?}	# # # #	unread
-03.1	3*ll:	mutti	# # # # #	unread
-03.2	B6xh	über	# # # #	unread
-03.3	20	vl	# #	unread
-03.4	W	{W}	#	no-value
-03.5	xh7hx*E	erfreu{E}	# # # # # # #	unread
-03.6	B6xh	über	# # # #	unread
-03.7	2+0	val	# # #	unread
-03.8	9+2?	gav{?}	# # # #	unread
-04.1	3+n	man	# # #	unread
-04.2	3-80	mohl	# # # #	unread
-04.3	2:l8l	vitht	# # # # #	unread
-04.4	3x8h	mehr	# # # #	unread
-04.5	hxlxn	reten	# # # # #	unread
-04.6	:l8	ith	# # #	unread
-04.7	1Ul	dät	# # #	unread
-04.8	3:l8	mith	# # # #	unread
-05.1	0*	lu	# #	unread
-05.2	1-l	dot	# # #	unread
-05.3	9xn:hxn	geniren	# # # # # # #	unread
-05.4	+n	an	# #	unread
-05.5	:8hxh	ihrer	# # # # #	unread
-05.6	5lx00x	stelle	# # # # # #	unread
-05.7	3*l1:x	mutdie	# # # # # #	unread
-06.1	5l8hx:6	sthreib	# # # # # # #	unread
-06.2	:l8	ith	# # #	unread
-06.3	3-h9xn	morgen	# # # # # #	unread
-06.4	9-35x	gomse	# # # # #	unread
-06.5	8:xh	hier	# # # #	unread
-06.6	2*h	vur	# # #	unread
-07.1	?3	{?}m	# #	unread
-07.2	6xll	bett	# # # #	unread
-07.3	1+0*	dalu	# # # #	unread
-07.4	7:hl8xn	firthen	# # # # # # #	unread
-07.5	9h:x9xh0?	griegerl{?}	# # # # # # # # #	unread
-07.6	2*h	vur	# # #	unread
-07.7	0*	lu	# #	unread
-08.1	6xhxl8l:9l	berethtigt	# # # # # # # # # #	unread
-08.2	6x?	be{?}	# # #	unread
-08.3	1xh	der	# # #	unread
-08.4	9U0lx	gälte	# # # # #	unread
-08.5	5+5	sas	# # #	unread
-08.6	7+l8l	fatht	# # # # #	unread
-09.1	1x:n	dein	# # # #	unread
-09.2	8*5l:2	hustiv	# # # # # #	unread
-09.3	5+8	sah	# # #	unread
-09.4	9x5lxhn	gestern	# # # # # # #	unread
-09.5	1:x	die	# # #	unread
-09.6	1Ohh:299:nlxh	dörrivgginter	# # # # # # # # # # # # #	unread
-10.1	1+5	das	# # #	unread
-10.2	3U?xh0	mä{?}erl	# # # # # #	unread
-10.3	6:015?8On	bilds{?}hön	# # # # # # # # #	unread
-10.4	*	u	#	unread
-11.1	h:x5:9	riesig	# # # # # #	unread
-11.2	2-hnx83	vornehm	# # # # # # #	unread
-12.2	x:n0*9	einlug	Ein[z]ug	polyphony
-12.4	6h+*25l83x:95	brauvsthmeigs	Brau[nschw]eigs.	polyphony
-12.5	xh	er	# #	unread
-13.1	:5l	ist	# # #	unread
-13.2	9-01:9	goldig	# # # # # #	unread
-13.3	5:x	sie	# # #	unread
-13.4	8+0l	halt	# # # #	unread
-13.5	x:n*	einu	# # # #	unread
-13.6	3:00:	milli	# # # # #	unread
-13.7	x42+llxn	e{4}vatten	# # # # # # # #	unread
-14.1	6x:lx	beite	# # # # #	unread
-14.2	+6xh	aber	# # # #	unread
-14.3	5x8h	sehr	# # # #	unread
-14.4	5?36+l8:5l8	s{?}mbathisth	# # # # # # # # # # #	unread
-15.1	0x:lx	leite	Lei[d]e	marked
-15.2	5l8-n	sthon	s[c]hon	polyphony
-15.7	8xh0nx*h-5x	herlneurose	Her[z]neurose!	polyphony
-16.1	hxl8l	retht	# # # # #	unread
-16.2	7+l	fat	# # #	unread
-16.3	*	u	#	unread
-16.4	-7l	oft	# # #	unread
-16.5	*n9x?*l0:l?	unge{?}utlit{?}	# # # # # # # # # # #	unread
-17.1	8:*h	hiur	# # # #	unread
-17.2	7h:xh	frier	# # # # #	unread
-17.3	:l8	ith	# # #	unread
-17.4	3:xlxh	mieter	# # # # # #	unread
-17.5	3+?9xh	ma{?}ger	# # # # # #	unread
-17.6	?n??	{?}n{?}{?}	# # # #	unread
-17.7	1xh	der	# # #	unread
-18.1	0:?3xhn	li{?}mern	# # # # # # #	unread
-18.2	0:x0x	liele	# # # # #	unread
-18.3	6*55:5	bussis	# # # # # #	unread
-18.4	1:h	dir	# # #	unread
-18.5	*	u	#	unread
-18.6	3*ll1:x	muttdie	# # # # # # #	unread
-Margin.1	5?03:hl?0:??	s{?}lmirt{?}li{?}{?}	# # # # # # # # # # # #	unread
+01.6	hx:0	reil	reiz.	polyphony
+01.7	9	g	[K.],	polyphony
+02.2	3:l8	mith	mich	polyphony
+02.6	3:l8	mith	mich,	polyphony
+02.7	3xnn	menn	wenn	polyphony
+03.6	9+2_	gav{_}	kan[n]	marked
+04.2	3-80	mohl	wohl	polyphony
+04.3	2:l8l	vitht	nicht	polyphony
+04.5	hxlxn	reten	reden!	polyphony
+04.6	:l8	ith	Ich	polyphony
+04.7	1Ul	dät	tät’	polyphony
+04.8	3:l8	mith	mich	polyphony
+05.1	0*	lu	zu	polyphony
+05.2	1-l	dot	Tod	polyphony
+05.7	3*l1:	mutdi	Mutti	polyphony
+06.1	5l8hx:6	sthreib	schreib’	polyphony
+06.2	:l8	ith	ich	polyphony
+06.4	9-33x	gomme	komme	polyphony
+06.6	2*h	vur	nur	polyphony
+07.3	1+0*	dalu	dazu!	polyphony
+07.4	9:hl8xn9h:x9xh0	girthengriegerl	„Kirchenkriegerl“	polyphony
+07.5	2*h	vur	nur	polyphony
+07.6	0*	lu	zu	polyphony
+08.1	6xhxl8l:9l	berethtigt	berechtigt	polyphony
+08.4	9U0lx	gälte	Kälte!	polyphony
+08.5	3+5	mas	Was	polyphony
+08.6	3+l8l	matht	macht	polyphony
+09.6	1Ohh:299:nlxh	dörrivgginter	[T]örringkinder;	polyphony
+10.2	3Ulxh0	mäterl	Mäderl	polyphony
+10.3	6:015l8On	bildsthön	bildschön	polyphony
+11.5	3:h	mir	[wir]	polyphony
+12.2	x:n0*9	einlug	Einzug	polyphony
+12.4	6h+*25l83x:95	brauvsthmeigs	Braunschweigs.	polyphony
+13.7	xy2+llxn	eyvatten	Eynatten!!	polyphony
+14.1	6x:lx	beite	Beide	polyphony
+14.4	5y36+l8:5l8	symbathisth	symbathisch!	polyphony
+15.1	0x:lx	leite	Leide	polyphony
+15.2	5l8-n	sthon	schon	polyphony
+15.7	8xh0nx*h-5x	herlneurose	Herzneurose!	polyphony
+16.1	hxl8l	retht	Recht	polyphony
+16.2	7+l	fat	fad	polyphony
+16.5	*n9x3Bl0:l_	ungemütlit{_}	ungemütlic[h].	marked
+17.3	:l8	ith	ich	polyphony
+17.4	3:xlxh	mieter	wieder	polyphony
+17.5	3+l9xh	matger	wacker!	polyphony
+18.1	0:33xhn	limmern	Zimmern!!	polyphony
+Margin.1	03:h210:	lmirvdli	„[?Zwirndli]!!“	polyphony

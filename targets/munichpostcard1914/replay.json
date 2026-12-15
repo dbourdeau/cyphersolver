@@ -7,35 +7,35 @@
  },
  "word_basis": "cipher words",
  "words": {
-  "exact": 9,
+  "exact": 64,
   "i/y": 0,
-  "polyphony": 4,
-  "marked": 1,
+  "polyphony": 45,
+  "marked": 2,
   "silent": 0,
   "dropped": 0,
-  "unread": 98,
-  "no-value": 1,
+  "unread": 0,
+  "no-value": 0,
   "added": 0,
-  "counted": 112,
-  "exact_pct": 8.0,
-  "exact_iy_pct": 8.0,
-  "exact_iy_polyphony_pct": 11.6,
+  "counted": 111,
+  "exact_pct": 57.7,
+  "exact_iy_pct": 57.7,
+  "exact_iy_polyphony_pct": 98.2,
   "unmarked_pct": 0.0
  },
  "units": {
-  "exact": 71,
+  "exact": 451,
   "i/y": 0,
-  "polyphony": 6,
-  "marked": 1,
+  "polyphony": 62,
+  "marked": 0,
   "silent": 0,
   "dropped": 0,
-  "unread": 426,
-  "no-value": 23,
+  "unread": 0,
+  "no-value": 2,
   "added": 0,
-  "counted": 504,
-  "exact_pct": 14.1,
-  "exact_iy_pct": 14.1,
-  "exact_iy_polyphony_pct": 15.3,
+  "counted": 513,
+  "exact_pct": 87.9,
+  "exact_iy_pct": 87.9,
+  "exact_iy_polyphony_pct": 100.0,
   "unmarked_pct": 0.0
  },
  "lines_without_reading": [],
@@ -44,33 +44,78 @@
   "0": [
    "z"
   ],
+  "1": [
+   "t"
+  ],
   "2": [
    "n"
   ],
   "3": [
    "w"
   ],
+  "9": [
+   "k"
+  ],
   "l": [
-   "c"
+   "c",
+   "d"
   ]
  },
  "values_read_per_sign": {
   "3": {
-   "m": 2,
-   "w": 1
+   "m": 22,
+   "w": 8
   },
-  "l": {
-   "t": 2,
-   "c": 2,
-   "d": 1
+  "2": {
+   "n": 8,
+   "u": 4
   },
   "0": {
-   "z": 2,
-   "l": 1
+   "l": 17,
+   "z": 8
+  },
+  "1": {
+   "d": 15,
+   "t": 4
+  },
+  "9": {
+   "g": 13,
+   "k": 8
+  },
+  "l": {
+   "t": 28,
+   "c": 18,
+   "d": 8
   }
  },
  "most_values_on_one_sign": 3,
- "values_read_per_sign_3_times_or_more": {},
- "most_values_on_one_sign_3_times_or_more": 1,
+ "values_read_per_sign_3_times_or_more": {
+  "3": {
+   "m": 22,
+   "w": 8
+  },
+  "2": {
+   "n": 8,
+   "u": 4
+  },
+  "0": {
+   "l": 17,
+   "z": 8
+  },
+  "1": {
+   "d": 15,
+   "t": 4
+  },
+  "9": {
+   "g": 13,
+   "k": 8
+  },
+  "l": {
+   "t": 28,
+   "c": 18,
+   "d": 8
+  }
+ },
+ "most_values_on_one_sign_3_times_or_more": 3,
  "folding": "case, accents, punctuation dropped; u=v, i=j; i/y counted apart"
 }
