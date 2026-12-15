@@ -1347,7 +1347,7 @@ unsolved.htm       snapshot of Tomokiyo's source page, for diffing against later
 .claude/           session skills (/writeup, /profile) and the hooks that run the write-up audit
 docs/              the website (GitHub Pages) and its build and check scripts, see below
 lang/              shared language models: corpus registry, model registry, one n-gram engine (lang/README.md)
-papers/            publication drafts;  unpublished/  pages held back from the site
+unpublished/       pages held back from the site
 decode_updates/    corrections and transcriptions queued for the DECODE database
 tools/             shared scripts: transcription export (transcription_xml.py), the targets/ migration for old checkouts
 
@@ -1730,14 +1730,6 @@ cd richelieu && pip install requests && python build_ngrams.py && python solve.p
   decipherment transcribed). A catalogue's "undeciphered" (Tomokiyo) means no contemporary decipherment is known, not
   unsolved. `python docs/_check_terms.py <slug>` lints a page for these and for the style tells.
 - Dates in notes are absolute. Sessions are dated so that "since" claims can be checked against the source lists' last-modified dates.
-
-## Publication drafts
-
-[`papers/`](papers/) holds unvalidated drafts, none submitted: [`histocrypt/`](papers/histocrypt/), anonymised
-HistoCrypt-format papers on individual results with the official style files and a shared bibliography;
-[`cryptologia/`](papers/cryptologia/), a *Cryptologia* version of the Armstrong paper; and [`lasry/`](papers/lasry/),
-the material for the paper with George Lasry on how LLMs perform against historical ciphers, built from the targets'
-`profile.json` records. [`papers/README.md`](papers/README.md) has the format rules and the pre-submission checklist.
 
 ## Contact
 
