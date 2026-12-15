@@ -44,3 +44,14 @@ Mariana Simoni, {Luig}[?ia] Zappa, Caterina Bro{ggi}, {Maria} {Fras}chi[?na] —
 Vol. 65 p. 284 prints in clear "signora Marianna Simoni - signora Luigia Zappa - signora Caterina Broggi"; a "Sig. Maria
 Fraschina Guerri" appears near p. 386; the place is Lugano. Note "Marianna" (nn) in clear against "mariana" in the cipher.
 Matching letters (scripts/compare_names.py, compare_names_v1_0.txt): v1.0 36/48, v1.1 47/48, over the first 48 letters.
+
+## 4. Reading with key v2 (Mazzini's own 1842 Dante; 15 Dec 2026, see NOTES.md)
+
+Decryption (`decryption_v65p216_v2_mazzini1842.txt`):
+`marianasimoniluigtzappacaterinabro | ggimariafraschiccv | gnerri | (tutti) luga (etc.)`
+
+Mariana Simoni, Luig[?ia] Zappa, Caterina Broggi, Maria Fraschi[?na] — Gnerri — tutti Luga[?no] etc.
+
+58 of 62 cipher letters as decoded. The misses are « t » (V.5) in Luig[?ia] and « ccv » (« 7. 1. 1.13. ») in
+Fraschi[?na]. « no » of Lugano is not in the cipher.
+

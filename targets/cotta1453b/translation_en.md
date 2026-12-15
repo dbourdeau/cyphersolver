@@ -1,0 +1,10 @@
+# English summary (cotta1453b): what the decodes of four Pietro Cotta letters show
+
+These letters are decoded, not read: only the passages below build sentences. Words in brackets are our gloss of decoded words; nothing here fills a gap from guesswork.
+
+- **R5443** (copy of R5499): "... the present [letters] with which I write to you, all of which the Doge has seen, that is the other letters ... news came, so that I pressed him hard ... that first he hold firm ... when he must be helped, since ... as to the way of recovering the money ... I could get no more than what I write to you ... in good part or in bad, that is ... at first sight as much as I ask ... Furthermore the Doge has had a letter shown to me written to him by a Genoese ... that it is said there publicly that ... the fleet is slow to put to sea against the King of Aragon, and the Doge has asked me to write ... that on the contrary he urges that the fleet should leave ... and also that he presses that when it has ...".
+- **R5444**: "... Your Lordship ... the Doge ... when ... sends ... very strong ... and does not trust ... blessed ... Doria and ... Spinetta ... said ... done about recovering money here ... Your Lordship ... keep these ... what the Doge ... that I might know ... tell how, and do not let them know ... it seems to me ...". The clear passages ask that someone ("Lodrisio"?) sent be questioned and say "per dio" the writing should be kept "de cifra".
+- **R5437**: "... for some ... when ... for the future ... so that under this hope ... his provision ... better late than never, Your Lordship ...".
+- **R5467** (postscript): "... the guard ... the council ... and I see ... do not please (me)".
+
+Writer: Pietro Cotta (signatures "Idem [fidelissimus] servitor + Petrus Cotta manu propria"). Recipient: "Vostra Signoria", presumably the Duke of Milan. Place: Genoa is inferred (the Doge, Spinetta [Fregoso], Doria, a Genoese, the fleet against the King of Aragon). Date: none on the letters; after 8 March 1453 (the key) is inferred.

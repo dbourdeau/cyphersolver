@@ -30,7 +30,12 @@ four-digit standard telegraph code (電報新編), with no additive.
 with status and emendations), `reading.md` (Chinese text, doubtful codes in {braces}), `translation.md` (English).
 Doubtful letters were re-read on the scans by Brice Dudout in blind panels before publication.
 
+## Proposed re-reads (issue #2186, Jason Yao, 14 Dec 2026)
+
+Jason Yao (`yao`, GitHub y22t19053) listed rows of this target in issue #2186 (14 Dec 2026), re-read on the JACAR scans, with the old and new letters of each; the list for this target is `proposed_rereads_issue2186.tsv`. 16 rows: 2 letter changes (0182 #23 zaji -> zaju; 0186 #19 joru -> jolu) are applied in `transcription.txt` and `decryption.txt` and kept `douteux`; 4 rows change only the status (not changed in the files). 10 rows are not upgrades: in 0182 #22 and 00304f1 #4, 5, 9, 36, 37, 38, 39, 40 the old status is `illisible` and in 00304f1 #33 it is `sans sens`, so they are new readings of windows that were unreadable. In 00304f1 five of them re-cut the letter string by one place (apol -> poli, icob -> copu, ubik -> biko, oroh -> rohe, epur -> puri), a new transcription of nine groups of one telegram, supported by one crop in the issue (not seen here). They are not applied; they are listed in the TSV as a re-read to be made on the scan. If a second reader confirms the whole list, 00304f1 would read 40/40 instead of 27/40 and the target 108 of 117 (92.3%), still under 95%; 0186 (17/20) stays under the floor. The sure count does not move (92 of 117). Nothing counts as sure here: a second reader has to check the scans, and the issue gives a JACAR coordinate for each row, not a crop for each.
+
 ## Remaining gaps
+- Issue #2186: ten proposed re-reads of illisible windows (0182 #22; 00304f1 #4, 5, 9, 33, 36-40) and two applied letter changes held as douteux until a second reader has checked the scans - blocker: workable
 
 - Codes marked doubtful (status "douteux") or unread ([?]) in `decryption.txt` / `reading.md` - blocker: illegible (copying and transmission confusions on the Japanese copies).
 - 00304 sheet 1, after 4 Dec 2026: 7 of 40 codes (之 妹, 秘, 設, 法, 下, 電) - blocker: illegible; u/n/w and a/o are not reliably told apart in this copyist's hand, and no image is committed here for a second reader.
