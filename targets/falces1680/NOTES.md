@@ -100,9 +100,49 @@ label shapes in the handwriting. They do not quote plaintext letters.
 
 ## Remaining gaps
 
-The two mechanical outputs still contain unresolved groups. In particular the first
-lines of August should be checked against [the cipher][august] and [the insert][insert].
-No reading of another cipher, including Leopold's letter of 14 April, is claimed.
+- April, 15 unassigned groups - blocker: workable. Compare the nine unassigned signs in key.tsv with the April insert. Both copies of `304` at the line break still count.
+- August, 82 unassigned groups - blocker: workable. Nine positions repeat unresolved April signs. The other 73 use signs outside the table. Compare `4` at 614R02.2 and `el` at 614R02.5 against the August insert.
+- Sign divisions and cancellations - blocker: workable. Check the April gutter, the possible catchword at 571L06 and the disputed slots in [doubts.tsv](doubts.tsv) against the images.
+- Proposed value of `139` - blocker: workable. A human reader should compare 571L03.7 with 614R02.11 on the scans. The single April example supports *Mantua* provisionally.
+
+## The nine unassigned signs in the April table
+
+The last nine rows of [key.tsv](key.tsv) account for all 15 April gaps and nine of
+the 82 August gaps. Only `1` and `a` recur in August. Addresses give the scan, side,
+line and slot, counting cancellations. The labels use the first transcription choice.
+[doubts.tsv](doubts.tsv) preserves the question marks. Compare [the August cipher][august]
+with [its insert][insert].
+
+| Sign | 27 April | 10 August |
+|---|---|---|
+| `1` | `574L02.19`, `574L14.15` | `615L04.6`, `615L08.14`, `615L10.13`, `615L12.8`, `615L21.1` |
+| `2` | `571L01.18`, `571L05.19` | None |
+| `304` | `573R23.18`, `573R24.1` | None |
+| `9` | `574L23.5` | None |
+| `a` | `574L10.16` | `615L17.18`, `615L19.17`, `617R02.16`, `617R03.5` |
+| `ahf` | `573R01.19` | None |
+| `f` | `573R22.20` | None |
+| `o` | `574L03.19`, `574L09.16` | None |
+| `z` | `573R14.7`, `573R23.9`, `574L16.4` | None |
+
+## Escalation
+
+- [ ] siblings - The adjacent inserts are identified. Check other letters in MSS/7942 and related DECODE records for matching assignments.
+- [x] clear-pages - The Spanish office inserts cover 27 April (ff. 556r–557v) and 10 August (ff. 600r–601r), including the August postscript.
+- [ ] known-keys - The Carpio and Balbases comparisons are limited. Other candidate tables still need checking.
+- [ ] print - The studies below give context. Continue the search for printed editions of these two dispatches.
+- [ ] key-rebuild - Preserve the April table for the third-letter test. Record any later proposals separately.
+- [ ] retry - Recheck unresolved and doubtful groups against the scans after any extension, retaining the original outputs.
+
+## Planned check on a third letter
+
+I plan to test the unchanged April table on one more MSS/7942 dispatch with a
+separate insert. The volume was screened previously. I will document prior
+exposure and timestamp the design and table before any new inspection. Someone
+outside the reading teams will check the pairing. The readers will work separately
+without the table. I will timestamp the locked inputs before applying it.
+The April–August comparison remains retrospective. No third letter has been
+scored for this test. No reading of Leopold's letter is claimed.
 
 ## Prior work and credit
 
@@ -112,7 +152,7 @@ Juan Carlos Rodríguez Pérez discusses inserted decipherments in Villagarcía�
 Genoa correspondence in [his study of the Italian embassies][study], pp. 544–545.
 The present contribution proposes specific readings for MSS/7942. Historical priority is open.
 
-Ephyrean used OpenAI Codex and Python for transcription, analysis and replay.
+fauxnatty used OpenAI Codex and Python for transcription, analysis and replay.
 Images from the Biblioteca Nacional de España ([CC BY 4.0][cc]). Only transcriptions,
 tables, notes and code are supplied here.
 

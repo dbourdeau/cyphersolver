@@ -105,7 +105,7 @@
    "known plaintext"
   ],
   "attack": "known plaintext",
-  "human_role": "Ephyrean directed the research. No independent human reading of the signs is claimed.",
+  "human_role": "fauxnatty directed the research. No independent human reading of the signs is claimed.",
   "tools": [
    "OpenAI Codex",
    "Python 3.12",
@@ -143,7 +143,7 @@
   "class": "not read",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Aligned the 27 April cipher with the adjacent Spanish decipherment on ff. 556r–557v. The mechanical output contains gaps and errors.",
+  "method_basis": "The Spanish office inserts supply the plaintexts of both dispatches (BNE MSS/7942, ff. 556r–557v and 600r–601r). The new work is a partial cipher table reconstructed from the 27 April pair and applied unchanged to 10 August. The mechanical output still has gaps and errors.",
   "key_evidence": "Applied the same partial table to 10 August and compared its output with the decipherment on ff. 600r–601r. This is a retrospective comparison.",
   "contribution": [
    "transcription",
@@ -177,6 +177,51 @@
    }
   ],
   "key_file": "key.tsv",
-  "notes": "Partial reconstruction from existing period decipherments. No new complete reading or registered held-out result claimed."
+  "notes": "Partial reconstruction from existing period decipherments. No new complete reading or registered held-out result claimed.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Spanish office decipherments in BNE MSS/7942 for 27 April 1680 (ff. 556r–557v) and 10 August 1680 (ff. 600r–601r).",
+    "source": "https://datos.bne.es/edicion/a5095911.html"
+   },
+   {
+    "who": "fauxnatty",
+    "role": "new cipher",
+    "note": "Brought the two Falces–Villagarcía dispatches and their surviving decipherments into the ledger as a new target.",
+    "date": "2026-12-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2410"
+   },
+   {
+    "who": "fauxnatty",
+    "role": "transcription",
+    "note": "With OpenAI Codex, transcribed both pairs, reconstructed the partial table from April and checked it retrospectively on August.",
+    "date": "2026-12-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2410"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "April, 15 unassigned groups",
+    "blocker": "workable",
+    "detail": "Compare the nine unassigned signs in key.tsv with the April insert. Both copies of 304 at the line break still count."
+   },
+   {
+    "item": "August, 82 unassigned groups",
+    "blocker": "workable",
+    "detail": "Nine positions repeat unresolved April signs. The other 73 use signs outside the table. Compare 4 at 614R02.2 and el at 614R02.5 against the August insert."
+   },
+   {
+    "item": "Sign divisions and cancellations",
+    "blocker": "workable",
+    "detail": "Check the April gutter, the possible catchword at 571L06 and the disputed slots in doubts.tsv against the images."
+   },
+   {
+    "item": "Proposed value of 139",
+    "blocker": "workable",
+    "detail": "A human reader should compare 571L03.7 with 614R02.11 on the scans. The single April example supports Mantua provisionally."
+   }
+  ]
  }
 }
