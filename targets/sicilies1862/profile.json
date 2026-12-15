@@ -411,7 +411,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "unknown",
-   "where": "DECODE R9532–9541 inaccessible at full resolution. See PRIOR_ART.md."
+   "where": "Comparison with the full key sheets in DECODE R9532–R9541 is pending. See PRIOR_ART.md."
   },
   "inputs": [
    "images",
@@ -475,6 +475,7 @@
   "key": "partial",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Shifted grid reconstructed from the messages before the separate comparison of archival records.",
+  "key_evidence": "none",
   "contribution": [
    "key recovered",
    "transcription"
@@ -490,6 +491,12 @@
     "role": "solution",
     "date": "2026-12-14",
     "note": "Transcription, reconstruction and partial readings of Code 2 only."
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-10-26",
+    "note": "Found and catalogued Gesandtschaft Wien 1703 in the Archivportal-D survey (catalogue 583)."
    }
   ],
   "fraction_read": 0.776025,
@@ -743,11 +750,6 @@
     "item": "T25 overstrike",
     "blocker": "illegible",
     "detail": "No duplicate found."
-   },
-   {
-    "item": "Naples key comparison",
-    "blocker": "needs-physical-access",
-    "detail": "Only previews visible without DECODE authentication. Other legation keys in Naples."
    }
   ],
   "validation": {

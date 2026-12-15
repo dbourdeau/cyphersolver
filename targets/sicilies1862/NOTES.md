@@ -16,6 +16,8 @@ The telegrams were divided by number range and repeat structure before pooling. 
 
 ## Evidence and limits
 
+No second copy, clear decipherment or matching key sheet has been found for Code 2. The covers and receipts document the route and dates. T29 and the three test telegrams all come from the same file.
+
 The table in key.json was fixed locally before the reported test on T23, T28 and T31. The digits had been seen for transcription. No public registration claimed. The original T31 remains in T31/locked.txt. The original test mapped 51/54, 66/70 and 81/86 groups, or 198/210 including punctuation. Of these, 182/185 low groups and 16/25 high groups had entries. These are coverage figures. The early scorer put T23 second. The external Italian lexicon puts all three first among 270 shifts. Permuting blocks of three low groups within each run, keeping high numbers fixed and optimizing the shifts again, gives 2/250 pooled scores at least as high. That test resets at high numbers and cannot confirm any of their meanings. Run `python targets/sicilies1862/control.py` from the repository.
 
 The strict ledger in words.tsv prefixes every withheld word with ?. Each unresolved high word counts as at least one hole. The same applies to a broken syllabic word. No punctuation, accent group, indicator, clear word or initial group from the other system enters the denominator. Old forms such as jeri, dimanda and Gratz stand. Names needing corrections, damaged forms and composite numerals cost holes. Literal digit strings in the ledger simply concatenate the outputs. Run `python targets/sicilies1862/replay.py` to check every output, secure word, translation hole count and profile share.
@@ -56,17 +58,18 @@ The unchanged grid gives T23 *ignoriamo oggetto*, T28 *ripeto arciduca Alberto i
 - T25 overstrike - blocker: illegible. The stroke is obscured and there is no undamaged duplicate.
 - Spelling defects, numbers and doubtful name forms - blocker: too-short. No second occurrence settles these readings.
 - Individual identifications and the purpose of the dispensation - blocker: too-short. The cover does not name the parties.
-- Full Naples tables - blocker: needs-physical-access. The public DECODE previews are insufficient. Authenticated images could replace an archive comparison.
 
 ## Escalation
 
 - [x] siblings: checked the 60-image file and divided the systems. Compared recurrent addresses, signatures and the related Vienna and Rome traffic.
 - [x] clear-pages: checked covers and receipts including images 40, 43 and 60. No parallel reading found.
-- [x] known-keys: inspected ten DECODE records and their previews. The full images require a DECODE login, so we could not compare the cells. A matching table would change the method label to “read with known key”. See [the records and the checks still needed](PRIOR_ART.md).
+- [ ] known-keys: checked the public previews of [DECODE R9532–R9541](PRIOR_ART.md). The maintainers will compare the ten full sheets with the reconstructed table. A match would change the method label to “read with known key”.
 - [x] print: checked the official inventory, catalogues and phrase searches. No matching text found. The exile correspondence is not exhausted.
 - [x] key-rebuild: tested separate row and column shifts, repeated syllables, endings and the unshifted high values.
 - [x] retry: revisited doubtful signs, including the T31 variant. Later conjectures have no part in the strict count.
 
 ## Credit and AI disclosure
 
-Craig Vander Galien. Thanks to Daniel Bourdeau and the Cyphersolver catalogue and Italian lexicon contributors, BayHStA and the Bavarian archive portal, Archivio di Stato di Napoli, DECODE and its record contributors. Google Gemini reconstructed the table and proposed the readings. OpenAI Codex checked the scans, controls and word divisions and prepared this edition. All model reviews were internal.
+Daniel Bourdeau, working with Claude, found the telegrams for catalogue 583 in Cyphersolver's [Archivportal-D survey of 26 October 2026](../../research/archivportal_d/). Craig Vander Galien used that lead for the transcription, key reconstruction and partial reading of Code 2. No other contributor's lead, key or decipherment was used to reconstruct the table. The Naples records were checked afterwards.
+
+Thanks to the Cyphersolver Italian lexicon contributors, BayHStA and the Bavarian archive portal, Archivio di Stato di Napoli, DECODE and its record contributors. Google Gemini reconstructed the table and proposed the readings. OpenAI Codex checked the scans, controls and word divisions and prepared this edition. All model reviews were internal.
