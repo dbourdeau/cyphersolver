@@ -127,6 +127,13 @@ spellings (esendo, oferte, atenderui: the writer's single consonants; rouiare/ol
 Writer's slips set against the key are listed in its output. Result: A 134/149 (89.9%), B 111/115 (96.5%),
 overall 245/264 = **92.8%**. Not 95%: A6's 12 signs are the block.
 
+## Image check (issue 2239, 14 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all internal) compared the five lines B1-B5 of fr. 3082 f. 42r (115 signs; the Clairambault 330 copy used) with `cipher.txt`. His readings equal `cipher.txt` except at the two knot positions (B4.14 and B4.29, which he draws as a knot where the transcription has `U`) and at B4.22 (`c` here, a loop on his reading; he says he cannot settle it, and the 29 Nov 2026 human shape check above made it the `c` of B3 "ruina"). No new key value, no word gained: 245/264 = 92.8%.
+
+- `validation.tsv` was stale: it still carried the B4.22 sign as `e` -> `f`, and A1 `S` and A6 `x` as before the 29 Nov 2026 plate. Regenerated with `mk_validation.py` from `cipher.txt` and `measure.py` (now A -> p, N -> s, c -> u at those three places), and `docs/_validate.py` rerun: verdict pass, as before (see the profile).
+- **Open shape question:** the drawings now both labelled `U` may be two shapes: a knot (B4.14, B4.29) and a plain `U` (B4.19, B2.15). All four read `a` in the transcription (key: U = a). The sign is not split: a person has to compare the shapes first. B3 `c`/9 also stays open.
+
 ## Remaining gaps
 - A1 "instantia [y p] de ven[i]re" and A2 "loro [y] le mie" (3 signs) - blocker: too-short; y occurs twice, a sign of its own (plate 29 Nov: neither r, cursive x, q nor U), no letter fits A2; the blotted star of A1 is the ✳ p (plate 29 Nov), so "me" falls and "?p" is no word
 - A6 "la [xo]ison puorano" (12 signs) - blocker: too-short; xo occurs once, a sign of its own (plate 29 Nov); the straight X is the N (s) (plate 29 Nov); no corpus word "?ison" for any value

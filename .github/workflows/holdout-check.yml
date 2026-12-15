@@ -20,6 +20,11 @@ permissions:
   contents: read
   issues: read
 
+# A new push to a pull request cancels that pull request's earlier runs of this check (read-only); runs on main finish.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
   holdout:
     runs-on: ubuntu-latest

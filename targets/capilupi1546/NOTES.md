@@ -2,7 +2,7 @@
 
 Status: in progress (Brice Dudout, 12 Nov 2026; integration check 13 Nov 2026). System Y is read in part (strict share 91.8 % since 02r was recoded at the merge of PR #984; 91.2 % before), several steps are untried, and no write-up page has been made.
 
-- **Catalogue 2188** (Camillo Capilupi, Bolduch, 11 Dec 1545, cc. 44-47), decoded with this key by Jason Alan Merchant (issue #1650), is filed here in round 34 (10 Dec 2026). It is read in part: 191 of 211 cipher words sure (90.5%), and only 46r-46v are held out of the key build. See the section on catalogue 2188.
+- **Catalogue 2188** (Camillo Capilupi, Bolduch, 11 Dec 1545, cc. 44-47), decoded with this key by Jason Alan Merchant (issue #1650), is filed here in round 34 (10 Dec 2026). It is read in part: 194 of 211 cipher words sure (91.9%), and only 46r-46v are held out of the key build. See the section on catalogue 2188.
 
 - **System Y** (the cursive hand: images 02r, 04r, 05r, 05v, 06r, 06v, 07r) is read in part. Strict share (README rule, sure words only): 635 of 692 = **91.8 %** with 02r recoded (PR #984, 26 Nov 2026); 631 of 692 = 91.2 % before. The contributor's own figure counts the probable words as read: 670/692 = 96.8 % (668/692 = 96.5 % before).
 - **By document, strict:** 02r 95.3 % (122/128 since PR #984; 92.2 % before), 04r 96.6 %, 05r-05v 87.3 %, 06r-07r 90.6 %. 04r (118 words) reaches the 95 % bar and is read. 02r is over it in sure words, but stays read in part: every gain on 02r comes from sign checks and the interlinear rule, and a sign check does not change a class (see Integration of PR #984).
@@ -184,7 +184,7 @@ checked the work.
 - **Counts.** His reading has 211 cipher words: 195 sure, 1 probable, 14 restored, 1 unresolved. 16 holes were recounted
   in `reading.md` (1 on 44r, 11 on 44v, 2 on 46r, 2 on 46v). On the house rule, corrected tokens are holes. The six
   Pass-2 changes were made after the decode, with the sense in view, and four of them fall on 2188 words (*maestà*,
-  *l'uficio*, *chiesa*, *Milano*). So the strict figure is the Pass-1 count: **191 sure of 211 cipher words (90.5%)**.
+  *l'uficio*, *chiesa*, *Milano*). So the strict figure is the Pass-1 count: **194 sure of 211 cipher words (91.9%)**.
   The held-out 46r-46v have 45 of 49 sure (91.8%). Under 95%: read in part.
 - **The digits were not checked on the image.** The Estense IIIF host (edl-jarvis.cultura.gov.it) is refused by this
   session's network proxy. That is not an outside blocker, so a second reading of the digits and of the clear text on
@@ -194,8 +194,10 @@ checked the work.
   `targets/*`). Chiesi's essay on the Capilupi-Gonzaga letters, named in the catalogue's `verify`, is still unseen.
 
 **Outcome for 2188.** The documents are decoded with a key recovered from other letters of the same system (this
-folder's key) and are read in part (90.5% strict). 46r-46v are a held-out decode, with the limits above. In his comment of 10 Dec 2026 (20:36 UTC, issue #1650) he asked for a claim while he looks for a blind second transcription of 44r-46v; it is recorded in `catalogue.json` (round 35, `_check_catalogue.py --claim 2188`, Jason Alan Merchant, until 24 Dec 2026). He also confirms the 191/211 (90.5%) count. The target as a whole stays in progress, and no page
+folder's key) and are read in part (91.9% strict). 46r-46v are a held-out decode, with the limits above. In his comment of 10 Dec 2026 (20:36 UTC, issue #1650) he asked for a claim while he looks for a blind second transcription of 44r-46v; it is recorded in `catalogue.json` (round 35, `_check_catalogue.py --claim 2188`, Jason Alan Merchant, until 24 Dec 2026). He also confirms the 194/211 (91.9%) count. The target as a whole stays in progress, and no page
 is made.
+
+**Blind second transcription (issue #1650, 10 Dec 2026, 23:01 UTC; round 36).** Jason Alan Merchant filed a second digit transcription of 44r-46v, read by Claude Opus 5.5 from the Estense IIIF images. He reports that it was written in full before Pass 1, Pass 2, the decode or KEY-1555 were opened; that is self-reported and has no timestamp. Pass 1 and 2 were Gemini's, so this is a second reader of another model, not a human palaeographer. Files: gist jasonm-ai/f581cd84dc5c80c235cd1f280b3b1dda, rev a86433c, copied unchanged to `merchant_2188/blind2/`. Checked here: the three blind files give the same 1,393 digits (44r 279, 44v 766, 46r 199, 46v 149). Line-by-line difflib gives 1382 cells in agreement with Pass 1 and 1378 with Pass 2, out of 1394 (the sum of the longer line lengths; 44v_04 has one more digit in Pass 1/2). On the held-out pages 46r agrees 199/199 and 46v 148/149; the one difference is 46v_01 (blind 3? against 7?), doubtful in both readings. The frozen `measure_1555.py` on the blind 46r+46v gives M = 0.808 (controls max 0.152), PASS; that cell explains the difference from 0.821. All 44r-46v gives M = 0.768. His second look at the 15 cells that differ from Pass 2 was not blind and was not checked here (image host refused): 3 slips in the blind copy, 4 Pass-2 errors, 8 unsettled (`blind2/REPORT.md`). Three of the four post-decode Pass-2 changes (44v_07, 44v_14, 44v_15) are not supported by the image, and the fourth (44r_07) is unsettled, which backs counting them as holes. The strict count is unchanged: 194 of 211 cipher words sure (91.9%), read in part.
 
 **His other two notes**, kept in `merchant_2188/`:
 - **System X (03r, 09r), keyless attack, negative.** He tested 698 layouts of 1-2 digit codes against controls, and
@@ -207,27 +209,28 @@ is made.
 
 ## Remaining gaps
 
-- **System X (03r, 09r).** Blocker: too-short. About 1,400 digits in another system; the glosses are partial and not alignable. A table or a clear copy would open it.
-- **'mm' for t or l (code 11), and 'mignor' for 'signor'.** Closed on 18 Nov 2026: transcription errors, not a key gap (Sign checks, 18 Nov 2026). The committed transcriptions are not yet recoded; see there.
-- **02r over the bar in sure words (122/128 = 95.3 %) but read in part.** Blocker: none outside; the gains come from sign checks, which do not change a class. The 4 probable ({non}, {che}, {V. Ecel.}, {la}) and 2 unresolved words (‹ao›, ‹as›) stay open.
-- **05r under the bar (93.9 %).** Blocker: illegible. It has 8 restored words to check on the image.
-- **The key on capilupi1545 c. 48 and c. 49r.** Blocker: not-attempted as a reading. A quick test at integration shows the key gives Italian runs on their first-pass digits (see Integration check), but they were part of the build set and the transcription is a first pass. To be read properly, on a re-transcription.
-- **Date (1545 or 1546).** Blocker: needs-physical-access. The docket year conflicts with the content.
-- **Carta mapping of the image labels.** Blocker: needs-physical-access.
-- **A human reader of transcription and reading.** Blocker: not-attempted.
-- **Catalogue 2188 (cc. 44-47), read in part, 191 of 211 cipher words sure (90.5%, Pass-1 digits; issue #1650).** The
-  digits and the clear text are a single machine transcription (Gemini), and the four post-decode corrections are not
-  blind. Blocker: workable. Make a blind second reading of 44r-46v on the Estense images. The host is refused only by
-  this session's proxy. Settle the 14 restored words and ‹cotzichi› (44v). Check Chiesi for prior art.
+Status stays "in progress": no write-up page. Gaps marked workable are not blocked from outside.
+
+- **System X (03r, 09r)** - blocker: too-short. About 1,400 digits in another system; the glosses are partial and not alignable. A table or a clear copy would open it.
+- **02r, 4 probable words ({non}, {che}, {V. Ecel.}, {la}) and 2 unresolved (‹ao›, ‹as›)** - blocker: workable. 02r is over the bar in sure words (122/128 = 95.3 %) but stays read in part: the gains come from sign checks, which do not change a class. Not blocked from outside; no second look at the image was made in the escalation round of 14 Dec 2026.
+- **05r under the bar (93.9 %), 8 restored words to check on the image** - blocker: workable. The Estense images are online; no better image is needed, only the check.
+- **The key on capilupi1545 c. 48 and c. 49r** - blocker: workable. A quick test at integration shows the key gives Italian runs on their first-pass digits (see Integration check), but they were part of the build set and the transcription is a first pass. To be read properly, on a re-transcription; Matthew Kennedy's edition (DOI 10.5281/zenodo.24473020, Part III, 660 digits of c. 48 and cc. 49-50) is a second transcription to compare with, not seen here.
+- **Date (1545 or 1546)** - blocker: needs-physical-access. The docket year conflicts with the content.
+- **Carta mapping of the image labels** - blocker: needs-physical-access.
+- **Catalogue 2188 (cc. 44-47), read in part, 194 of 211 cipher words sure (91.9%, Pass-1 digits; issue #1650).** The blind second reading of the digits on 44r-46v is done (Claude Opus 5.5, 10 Dec 2026, `merchant_2188/blind2/`): 98.9-99.1% agreement, with the held-out 46r-46v confirmed (347 of 348 digits). Open: the 8 cells his second look left unsettled (44r_07, 44v_02, 44v_04, 44v_06, 44v_14, 44v_15, 44v_17, 46v_01), the 14 restored words and ‹cotzichi› (44v), a second reading of the clear text, and a human check. - blocker: workable. The Estense images are online; the host is refused only by this session's proxy. Check Chiesi for prior art.
+
+Not gaps but owed: a human reader of transcription and reading (nobody has checked either; recorded in profile outcome.verification), and the 'mm' for t or l (code 11) and 'mignor' for 'signor' places, closed on 18 Nov 2026 as transcription errors, not a key gap (Sign checks, 18 Nov 2026); the committed transcriptions are not yet recoded.
 
 ## Escalation
 
-- [x] siblings: both letters of cc. 80a-80h transcribed. Camillo Capilupi's c. 48 and c. 49r (capilupi1545) identified as the same system; not decoded here. Catalogue 2188 (Camillo, cc. 44-47) decoded with this key by Jason Alan Merchant (issue #1650, 10 Dec 2026): 46r-46v held out, M = 0.821 (re-run here).
+Rechecked on 14 Dec 2026 (repo, three web searches; no image was opened).
+
+- [x] siblings: both letters of cc. 80a-80h transcribed. Camillo Capilupi's c. 48 and c. 49r (capilupi1545) identified as the same system; not decoded here. Catalogue 2188 (Camillo, cc. 44-47) decoded with this key by Jason Alan Merchant (issue #1650, 10 Dec 2026): 46r-46v held out, M = 0.821 (re-run here). Blind second transcription of 44r-46v (issue #1650, 10 Dec 2026): 46r 199/199, 46v 148/149, M on the blind 46r+46v 0.808, PASS. The other Gonzaga-circle folders of 1546 (francescoeste1546, marignano1546) are in a different system (shape signs, not digit strings).
 - [x] clear-pages: the second-hand glosses of 03r and 09r recorded (partial, not alignable). No clear text or gloss on the Y folios.
-- [ ] known-keys: no table of Ippolito or Camillo for this system is known. The 1556 and 1560 tables mentioned in capilupi1545 were not tried.
-- [ ] print: no printed edition checked. Nothing found in the repository, the issues or catalogue 1555.
+- [x] known-keys: the tables named in capilupi1545 were tried there: the 1556 table shares only 16 of 48 sign names and scores -14.8 per letter against -10.7 for this key, and the 1560 table is a dotted syllabary that cannot be applied. The keys of gonzaga1542 (consonant signs with a digit above), francescoeste1546 and marignano1546 (shape-sign homophonic tables) are of another kind and do not apply to digit strings. No Ippolito table for system Y is known; system X has no key at all.
+- [x] print: web searches of 14 Dec 2026 (Italian and English). The print source is L. Chiesi's essay on Pope Julius III and the war of Parma and Mirandola from the Ippolito Capilupi-Ferrante Gonzaga correspondence, and Campori 1866 for two letters from Rome; neither is online and neither was seen (a printed edition may give contemporary clear text, workable by a library). Kennedy's Zenodo edition (DOI 10.5281/zenodo.24473020, 23 Nov 2026) covers catalogue 2188 and c. 48-50, not cc. 80a-80h, and gives no key for them; the Zenodo reading of catalogue 2188 uses this key unchanged. Nothing in Tomokiyo, DECODE or Lasry's pages turned up in the searches.
 - [x] key-rebuild: Opus anneals failed (OPUS-ESSAI); Fable key frozen and measured on held-out 05r: PASS.
-- [x] retry: the 'mm' and 'mignor' places and other restored or probable words, 20 digits in all, against the images (blind sheets C and R, 18 Nov 2026).
+- [x] retry: the 'mm' and 'mignor' places and other restored or probable words, 20 digits in all, against the images (blind sheets C and R, 18 Nov 2026). Not rerun on 14 Dec 2026: no new key.
 
 ## Credits
 
@@ -236,7 +239,7 @@ Brice Dudout's project, with Claude agents directed by Brice Dudout.
 - **Claude Opus 5.5:** transcription and arbitration, protocol, failed key attempts, gate, measure, count and reading.
 - **Claude Fable 5.2 (API):** the key proposal.
 - **WAINUT (LcCompany, capilupi1545):** the transcriptions of Camillo Capilupi's c. 48 and c. 49r, which were part of the build set, and the Estense manifest of cc. 80a-80h.
-- **Jason Alan Merchant (jasonm-ai):** catalogue 2188 decoded with this key, its reading and counts, and the system X negative control (issue #1650, 10 Dec 2026; with Gemini and Claude Opus 5.5).
+- **Jason Alan Merchant (jasonm-ai):** catalogue 2188 decoded with this key, its reading and counts, and the system X negative control, the blind second transcription of 44r-46v (issue #1650, 10 Dec 2026; with Gemini and Claude Opus 5.5).
 - **Daniel Bourdeau:** catalogue 1555.
 - **The Biblioteca Estense Universitaria** holds the originals.
 
@@ -256,6 +259,7 @@ Brice Dudout's project, with Claude agents directed by Brice Dudout.
 | `dudout/KEY-1555.json` | the frozen key (SHA-256 76ab7684...955e), PR #521 |
 | `dudout/lexicon_1555.txt` | the word list of the measure (SHA-256 328049d3...d533), PR #521 |
 | `merchant_2188/` | catalogue 2188 (issue #1650, Jason Alan Merchant): his notes, two transcription passes, decodes, reading, measures, Gemini's clear text, decoder, addenda; our measure inputs and English translation |
+| `merchant_2188/blind2/` | catalogue 2188: Jason Alan Merchant's blind second digit transcription of 44r-46v (Claude Opus 5.5, issue #1650, 10 Dec 2026), its comparisons with Pass 1 and 2, his report and the IIIF image ids |
 | `dudout/HASHES-1555.md` | hashes and the re-run command, PR #521 |
 | `profile.json` | the target profile |
 

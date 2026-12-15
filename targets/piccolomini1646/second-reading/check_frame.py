@@ -1,4 +1,5 @@
-"""Decode all 20 cipher lines of 24874 and check the diplomatic reading word by word."""
+"""Decode a complete frame and check the diplomatic reading word by word."""
+import argparse
 import csv
 import sys
 from pathlib import Path
@@ -11,12 +12,17 @@ from reading import check_unit
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("frame", choices=("24874", "24876"), default="24874", nargs="?")
+    frame = parser.parse_args().frame
+    line_count = {"24874": 20, "24876": 10}[frame]
     key = load_key(ROOT / "key_frozen.tsv")
-    with (HERE / "frame-24874.tsv").open(encoding="utf-8") as source:
+    with (HERE / f"frame-{frame}.tsv").open(encoding="utf-8") as source:
         rows = list(csv.DictReader(source, delimiter="\t"))
-    if [r["line"] for r in rows] != [f"L{i:02d}" for i in range(1, 21)]:
+    if [r["line"] for r in rows] != [f"L{i:02d}" for i in range(1, line_count + 1)]:
         raise ValueError("Expected one row per cipher line, in manuscript order")
 
+    clear = {"<SA>": "S.A.", "<VE>": "V.E."}
     words = []
     sign_count = 0
     pending = ""
@@ -25,10 +31,11 @@ def main():
         signs, marked = row["signs"].split(), row["marked"].split()
         decoded = []
         for i, (group, unit) in enumerate(zip(signs, marked, strict=True)):
-            if group == "<SA>":
-                if unit != "S.A." or pending:
+            if group in clear:
+                expected = clear[group]
+                if unit != expected or pending:
                     raise ValueError("Unexpected clear abbreviation")
-                decoded.append("<S.A.>")
+                decoded.append(f"<{expected}>")
                 continue
             value = dec_word(group, key)
             part = unit.removesuffix("=")
@@ -36,6 +43,10 @@ def main():
                 raise ValueError(f"{row['line']} {group} gives {value}, incompatible with {unit}")
             sign_count += len(tokens(group))
             decoded.append(value)
+            if unit == "-":
+                if pending:
+                    raise ValueError("Unexpected null group inside a divided word")
+                continue
             pending += part
             pending_signs += group
             if unit.endswith("="):

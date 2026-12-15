@@ -1,0 +1,1 @@
+[170] and [169] expect an alliance with [166] to be signed shortly. If so, I expect to see you very soon here. The powers of attorney have already gone from [170] and [169]; I know this through Torcy. […] But our court drowns in shallow water.

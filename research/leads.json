@@ -7535,7 +7535,7 @@
    "period": "1651-1700",
    "shelfmark": "Bibliothèque universitaire historique de médecine de Montpellier (Université de Montpellier), H 258 (Manuscrits de la reine Christine), letters nos. 233 (ff. 289-290, mise en clair) and 268 (ff. 377-378, dépêche chiffrée)",
    "folio_note": "no. 268 marked by a cross; the clear text of an earlier despatch (no. 233) is in the same volume",
-   "status": "Catalogue: 'Dépêche chiffrée, sur les intérêts catholiques'; no. 233 is the 'mise en clair' of an earlier one. Not on DECODE. Terlon's cipher letters of 1680s to Feuquières are separate (Sorbonne Richelieu fonds). Update 2 Dec 2026 (Brice Dudout, issue #1135 follow-up, 1 Dec 2026; contributor's report, not checked here): the three cipher despatches are at t. 4 ff. 372-378. Despatch A (13 Dec 1670, ff. 372-373) has its clear, no. 233, in H 258 t. 5 ff. 289-290 (not t. 4); despatch C (10 Mar 1671) has its own period clear at t. 4 f. 379; only despatch B (24 Jan 1671, ff. 375-376) has no clear and is open. A key built from A (54 two-digit codes, nomenclator 101-221, name code + null 3 or 80-89) scored 0.740 on C in one frozen test (best control 0.149): not validated under the 0.85 rule. The lead can be vetted on B alone.",
+   "status": "Catalogue: 'Dépêche chiffrée, sur les intérêts catholiques'; no. 233 is the 'mise en clair' of an earlier one. Not on DECODE. Terlon's cipher letters of 1680s to Feuquières are separate (Sorbonne Richelieu fonds). Update 2 Dec 2026 (Brice Dudout, issue #1135 follow-up, 1 Dec 2026; contributor's report, not checked here): the three cipher despatches are at t. 4 ff. 372-378. Despatch A (13 Dec 1670, ff. 372-373) has its clear, no. 233, in H 258 t. 5 ff. 289-290 (not t. 4); despatch C (10 Mar 1671) has its own period clear at t. 4 f. 379; only despatch B (24 Jan 1671, ff. 375-376) has no clear and is open. A key built from A (54 two-digit codes, nomenclator 101-221, name code + null 3 or 80-89) scored 0.740 on C in one frozen test (best control 0.149): not validated under the 0.85 rule. The lead can be vetted on B alone. Update 3 Dec 2026 (Brice Dudout, issue #1215 note 7; contributor's report, not checked here): on despatch B, an independent reading by Fable (Anthropic API, from the text files only, no images, not reviewed by a person) gave one accepted proposal: the token {39} at 394|g|2 read as a misread 54 (= d), probable; '39 = d' was not added to the key, the only other 39 (despatch A) being glossed c. Two other proposals were rejected. Letters read by sense 410/444 = 92.3% (371 sure, 39 probable, 15 restored, 19 unresolved; words 92/98); 95% is not reached (best case 94.8%); key and transcription unchanged, no new measurement.",
    "why": "French diplomat's cipher in Christina's papers, Catholic interests in Lutheran Denmark.",
    "importance": 2,
    "solvability": 3,
@@ -17320,7 +17320,7 @@
    "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera B, Bonsi, Pietro, sfasc. V, cc. 64-65 and cc. 149-150",
    "folio_note": "2 ff. each; catalogue: 'In cifra'",
    "cls": "C",
-   "status": "Estense catalogue: 'In cifra', no decipherment noted. Not in repo (known.py (your repo + DECODE + Cryptoole list) 'Bonsi': to run). Bonzi was Louis XIV's agent for Italian and Roman affairs (conclave of 1689-91, the régale quarrel).",
+   "status": "Estense catalogue: 'In cifra', no decipherment noted. Not in repo (known.py (your repo + DECODE + Cryptoole list) 'Bonsi': to run). Bonzi was Louis XIV's agent for Italian and Roman affairs (conclave of 1689-91, the régale quarrel). Update 11 Dec 2026 (Brice Dudout, issue #1884): the interlinear decipherment of the time is nearly complete, word by word over letter-level groups; text known from the period decipherment (existing). Verdict changed from partly_read to read.",
    "why": "French-Roman diplomacy during the 1689-91 conclaves and the Nine Years' War, from a Florentine-born French cardinal. Possible link (not verified) with the French code to the ambassador in Rome of 1690 (duc de Chaulnes, Tomokiyo's unsolved list; our own Chaulnes 1690 file; link not verified): same court, same year, same Roman affair.",
    "importance": 4,
    "solvability": 3,
@@ -17352,7 +17352,7 @@
      "kind": "scan",
      "where": "Lodovico records b6cca713-0153-4fd1-8629-da81cd22445d (cc. 64-65, canvas 0064r) and 935fde98-9f4c-4599-a4e2-4f73508e2b5a (cc. 149-150, canvas 0149r); 2 Nov 2026 in Chrome",
      "extent": "c. 64r (Versailles 30 Aug 1690): 15 lines of dot-separated numbers (about 20 groups per line, many with a p prefix); c. 149r: 15 lines of the same. Both pages carry interlinear Italian words between most lines.",
-     "cipher": "Numeric nomenclator-style cipher, 2-3 digit groups separated by dots. Both letters have an interlinear decipherment in a second ink, about 1-3 words per cipher line (e.g. 'Vorrei sapere se... Imperatore... in Germania... gli Ongari'), clearly sparser than the number of groups, so partial."
+     "cipher": "Numeric cipher, two-digit groups separated by dots, letter level (most with a p-like prefix); each gloss word spans several groups ('ultimamente' over about eight). Interlinear decipherment in a second ink, nearly complete, word by word over the groups (c. 64r checked 11 Dec 2026; c. 149r per B. Dudout, issue #1884). The vetting of 29 Oct / 2 Nov 2026 counted the groups as words and called the decipherment sparse ('about 1-3 words per cipher line'); corrected 11 Dec 2026."
     },
     "prior_art": {
      "decode": "known.py 'Bonsi', 'Bonzi': no DECODE record or repo entry.",
@@ -17361,10 +17361,10 @@
      "edition": "No edition of these two Bonzi letters found (search for the Campori Bonsi letters, lettres chiffrees Bonzi 1690).",
      "literature": "Web search found only Estense cipher literature in general; nothing on Bonzi's cipher."
     },
-    "key_check": "No Bonzi key is held; the Chaulnes 1690 French code named in the lead was not tested (link unverified). The interlinear words are the crib for a key rebuild; not done here.",
+    "key_check": "No Bonzi key is held; the Chaulnes 1690 French code named in the lead was not tested (link unverified). A key rebuild from the glosses is possible but not needed for the text, which the period decipherment gives (11 Dec 2026, issue #1884).",
     "duplicates": "known.py 'Bonsi', 'Bonzi': only this lead; no catalogue entry.",
-    "verdict": "partly_read",
-    "closed": "Both letters carry a contemporary interlinear decipherment (partial: a few words per line); the catalogue's 'In cifra' omits it. What remains is the unglossed number groups, workable only by a key rebuild from the glosses."
+    "verdict": "read",
+    "closed": "Both letters carry a contemporary interlinear decipherment, nearly complete over the letter-level groups (c. 64r checked 11 Dec 2026; c. 149r per B. Dudout, issue #1884); the catalogue's 'In cifra' omits it. Text known from the period decipherment (existing)."
    }
   },
   {
@@ -17381,7 +17381,7 @@
    "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera D, De Boni, Filippo, cc. 24-25",
    "folio_note": "2 ff.; 'Con elementi in cifra'",
    "cls": "C",
-   "status": "Estense catalogue: 'con elementi in cifra'; no decipherment noted. Not in repo.",
+   "status": "Estense catalogue: 'con elementi in cifra'; no decipherment noted. Not in repo. Re-checked 11 Dec 2026 by B. Dudout (issue #1884): no cipher on any view; agrees with the vetting.",
    "why": "A Mazzinian/democratic Risorgimento letter with cipher words; short.",
    "importance": 2,
    "solvability": 2,
@@ -35150,8 +35150,8 @@
       "result": "Other cipher studies only; no Capilupi edition and nothing on either shelfmark."
      }
     ],
-    "key_check": "No key tested. targets/capilupi1545/key.tsv (cc. 15-16, 8 May 1545) treats digit marks under signs as nulls, which fits the marks on 17r, but the leaves were not compared and the key was not applied. The digits of cc. 44-46 were not run against the unread digits of c. 48 and c. 49r or the digit material in Ercole fonds cc. 88-92.",
-    "key_held": "targets/capilupi1545/key.tsv (signs, 8 May 1545), not shown to be the same key. If it is, c. 18r gives that target a clear text written two days later.",
+    "key_check": "Update 11 Dec 2026 (B. Dudout, issue #1884): targets/capilupi1545/key.tsv decodes c. 17r into Italian matching the clear on c. 18r (one pre-registered measure 0.763 against the best of 200 controls 0.469, two blind transcriptions; files not filed, not rerun here). Same key, with a few values that c. 18r corrects. Earlier (4 Nov 2026): No key tested. targets/capilupi1545/key.tsv (cc. 15-16, 8 May 1545) treats digit marks under signs as nulls, which fits the marks on 17r, but the leaves were not compared and the key was not applied. The digits of cc. 44-46 were not run against the unread digits of c. 48 and c. 49r or the digit material in Ercole fonds cc. 88-92.",
+    "key_held": "targets/capilupi1545/key.tsv (signs, 8 May 1545); decodes c. 17r into Italian matching c. 18r (B. Dudout, issue #1884, 11 Dec 2026; not rerun here), so c. 18r gives that target a clear text written two days later.",
     "duplicates": "known.py on Capilupi terms; catalogue 1565 holds cc. 15-16, c. 48, cc. 49-50. These shelfmarks are new, so no duplicate.",
     "verdict": "read",
     "closed": "The postscript c. 17r is written out in clear on c. 18r, dated 'x di maggio 1545'. The Bolduch letter (cc. 44-46), which has no decipherment on any leaf, was split off on 4 Nov 2026 as its own lead; the seen block still describes both."
@@ -39992,7 +39992,7 @@
    "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 398, cc. 191-192; 399, cc. 639-644",
    "folio_note": "398: c. 191r clear text under one line of figures, c. 192r a full page of figures with reader's dots under the groups; inventory vol. IV p. 160 \"*** a Cosimo I, Firenze 1550 luglio 18, In cifra\". 399: cc. 639-643 clear, c. 644r about 12 lines of figures; inventory p. 198 \"*** a Cosimo I, s.l. s.d., cc. 639-644, In cifra\".",
    "cls": "B",
-   "status": "Bare: dots under figure groups on 398 c. 192 (segmentation marks), no letters written. Whether 398 c. 191 is a decipherment of c. 192 was not checked.",
+   "status": "Bare for 398 cc. 191-192 (dots under figure groups on c. 192, no letters written; whether c. 191 is a decipherment of c. 192 was not checked; a separate untested pair). Corrected 12 Dec 2026 (PR 2087, targets/pavia1548/LEADS.md) for 399: MdP 399 c. 642r-v alone supplies the decipherment of 643r-644r, from the account of rivals at court to the words about execution and trial; cc. 639-641 are not included. On 643r row 2 the foreground ends at 20; the apparent 66 is on a projecting sheet in cursive writing; the genuine code on 643v row 22 is separate. The earlier vetting noted 'V.o di Pavia ??' and 'Cifra n. 58'; the latter matches ASF SIVol3 no. 58 (DECODE R6053). The overwritten digit also admits 3. The common table links the unsigned report to the Pavia correspondence; personal authorship and the date remain open.",
    "why": "Unattributed cipher pieces in the 1550 run; low value until the sender is known.",
    "importance": 2,
    "solvability": 3,
@@ -40116,7 +40116,7 @@
    "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 426, cc. 159-160; 427, c. 48; 427, c. 237",
    "folio_note": "426 c. 159 clear, c. 160 a page of figures (\"Informazioni [in cifra]\", s.l. s.d., vol. VI p. 113); 427 c. 48 \"Biglietto in cifra\" (about 20 lines of figures with dots); 427 c. 237 \"Lettera in cifra\" (full page of figures). Inventory vol. VI pp. 113, 127, 129.",
    "cls": "B",
-   "status": "Bare on all three (checked at 1600 px).",
+   "status": "Corrected 12 Dec 2026 (PR 2087, targets/pavia1548/LEADS.md), 426 entry only (Inventory VI, filza 426 n. 14; the original vetting pair c. 159r-v with c. 160r-v): the Pavia table reads both faces, including the twenty rows on 160v. On 160r row 6 the continuous 83336008233 divides as 83 33 600 82 33, giving 'cavalli et seicento fanti et'; all three 3s are accounted for, and the small stroke after them does not require deleting a digit. The May enclosures at 501-505 recall Camillo Vitelli's hundred horse; the connection supports the Pavia correspondence. Date and place left unspecified. MdP 427 cc. 48 and 237 remain with Jason Alan Merchant's Babbi reading, a different system (still bare as checked at 1600 px).",
    "why": "Unread cipher from the war of Siena; senders unknown, so value depends on attribution.",
    "importance": 2,
    "solvability": 3,
@@ -40307,7 +40307,7 @@
    "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 391, c. 287; 392, cc. 47-49; 393, cc. 261-263",
    "folio_note": "391 c. 287 (26 Dec 1548): two lines of figures, struck through, in a clear letter (cc. 298-299 the opening, clear); 392 c. 49 (7 Mar 1549), headed \"Inserto\": a full page (about 30 lines) of figures in groups joined by \"+\", one line repeated at the foot of cc. 47-48; 393 c. 263 (18 Apr 1549): about nine lines of the same \"+\" figures after a clear letter (cc. 261-262). Inventory vol. III p. 181 and vol. IV pp. 5, 20 note \"Parzialmente in cifra\". The inventory's other de' Rossi cipher pieces, 391 A c. 601 (\"Lettera in cifra\", 25 Jan 1549, vol. III plate list) and cc. 926-927 (20 Feb 1549), are beyond PAD's 391 A, which stops at c. 517.",
    "cls": "A",
-   "status": "Bare: no decipherment on the pages or on the adjacent carte (391 cc. 286, 288; 392 cc. 46, 50; 393 cc. 260, 264 are clear letters).",
+   "status": "Corrected 12 Dec 2026 (PR 2087, targets/pavia1548/LEADS.md). Credit the prior pairing of 392 c. 48 with c. 49 and 393 c. 262 with c. 263. The apparent crosses include extended-bar 4s carrying letters; the writing is continuous, usually with 1 through 5 opening a pair, the other digits standing alone, and exceptions for word signs. The inference from a supposed twofold excess of plaintext over figures is deleted. Only the recto of 392 c. 49 was available; its last visible words correspond to 'di esso' before 'Piemonte' on 48r, and the end of the slip extends beyond that point: do not claim a whole document until 49v is seen. On signed MdP 391 c. 287r (26 Dec 1548) the two rows interrupt cancelled prose; the close reads in part 'vole per [non] mancare a la tregua'; codes 80 and 94 remain open; the proposed infantry, Don Ferrando and the cut following 66 are uncertain. The shared table also links 399 to 424 and 426. MdP 391 A cc. 601 and 926-927 remain untested.",
    "why": "A run of cipher from Cosimo I's informant in imperial Milan (Ferrante Gonzaga's government), 1548-49; the full-page insert gives enough text for an attack. Lead 2329 (399 cc. 643-644, pencil \"V.o di Pavia (?)\") may belong to the same bishop, but its figures have no \"+\" separators.",
    "importance": 3,
    "solvability": 4,
@@ -72243,7 +72243,7 @@
    "period": "1560-1589",
    "shelfmark": "BnF, NAF 6638 (Gallica ark:/12148/btv1b525105423)",
    "folio_note": "Images 41 and 47-55 ('N° 5', a full page of signs).",
-   "status": "Seen 7 Dec 2026. Not read. Not found in catalogue.json, leads.json or targets/ (seure1558 is fr. 3151). Falgairolle (1897) edits the St Petersburg copy (ex-Dupuy 475), not NAF 6638, and prints no deciphered passage; a letter-by-letter comparison with his edition is not done. Update 9 Dec 2026 (Brice Dudout, issue #1656; contributor's report, not checked here): No. 4, image 41: the cipher block is followed in the copy by its clear text (existing). No. 5, images 47-55: nine pages of cipher (4,269 signs), no decipherment in the copy and none found in print; not read; the finder's work with the seure1558 signs as redrawn by the copyist is in progress.",
+   "status": "Seen 7 Dec 2026. Not read. Not found in catalogue.json, leads.json or targets/ (seure1558 is fr. 3151). Falgairolle (1897) edits the St Petersburg copy (ex-Dupuy 475), not NAF 6638, and prints no deciphered passage; a letter-by-letter comparison with his edition is not done. Update 9 Dec 2026 (Brice Dudout, issue #1656; contributor's report, not checked here): No. 4, image 41: the cipher block is followed in the copy by its clear text (existing). No. 5, images 47-55: nine pages of cipher (4,269 signs), no decipherment in the copy and none found in print; not read; the finder's work with the seure1558 signs as redrawn by the copyist is in progress. Update 11 Dec 2026 (PR #1782): worked as targets/seure1559 (Brice Dudout), attempted, open: No. 4 read from the clear text in the copy, No. 5 not read; DECODE queue entry added.",
    "verify": "Compare the signs with the seure1558 key; if it fits, freeze and test it once on a passage not used; check Falgairolle (1897) letter by letter for clear text of the same despatches.",
    "links": [
     {
@@ -72387,7 +72387,7 @@
    "counted": true,
    "year": 1807,
    "date": "July-October 1806 and June-December 1807",
-   "title": "Bourdeaux, chargé d'affaires at Berlin: 78 pages of despatches in a dotted three-digit code, no clear copy found",
+   "title": "Bourdeaux, chargé d'affaires at Berlin: 78 pages of despatches in a dotted three-digit code; clear copies found for two",
    "correspondents": "Bourdeaux → the Dutch foreign ministry",
    "place": "Berlin → The Hague",
    "language": "Dutch/French",
@@ -72395,7 +72395,7 @@
    "period": "1801-1900",
    "shelfmark": "Nationaal Archief, 2.01.08 inv. 260",
    "folio_note": "For example scans 0041 (received 28 Jul 1806) and 0540 (Berlin, 7 Nov 1807).",
-   "status": "Seen 8 Dec 2026. Not read. The Berlin table of 1796-1800 (bourdeaux1799) gives nothing readable here. Not found in catalogue.json, leads.json or targets/.",
+   "status": "Seen 8 Dec 2026. Not read. The Berlin table of 1796-1800 (bourdeaux1799) gives nothing readable here. Not found in catalogue.json, leads.json or targets/. Update 11 Dec 2026 (PR #1882, Craig Vander Galien, with Brice Dudout's scores): two period clear copies found in the same inventory, scans 0038R-0039R and 0541R-0542L, for dispatches 57 and 94, filed as targets/bourdeaux1806 (read from existing decipherment). The other ~74 pages are open; with the two cipher/clear pairs (about 1,250 groups) the Berlin table of 1806-07 can be rebuilt and tried on them.",
    "seen": "image",
    "needs_archive_scan": "no",
    "source": "Brice Dudout (with AI agents), TAMIS visual sweep, 8 Dec 2026; issue #1519, recorded 8 Dec 2026 (research/dudout_tamis_2026-12-08_issue1519/)",
@@ -72902,6 +72902,555 @@
    "needs_archive_scan": "yes",
    "access_note": "Printed transcription only; the original leaf is not online",
    "prior_art": "known.py on '429338', 'Sara Pérez', 'Juana P. de Montiel' and 'gshxlxnx' (10 Dec 2026): no hit outside targets/madero1910's pointer. Narváez 2021 lists it as unresolved. DECODE, Tomokiyo and Lasry not searched.",
+   "ark": "",
+   "access": "archive",
+   "scored": "sweep"
+  },
+  {
+   "id": 8538,
+   "counted": true,
+   "year": 1920,
+   "date": "1920-11-28",
+   "title": "Kaspij radio 110, Równe log 293",
+   "correspondents": "ASA and ABA in the routing, Równe receiver",
+   "place": "Równe, Poland (now Rivne, Ukraine)",
+   "language": "Polish reception record, enciphered language unconfirmed",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.665, part 4, PDF 42",
+   "folio_note": "WBH PDF references (part/page): 4/42, 4/41, 4/43, 2/137. Sample groups read as 84939 31186 99770.",
+   "cls": "C",
+   "status": "Part 2 p. 68, field station 24, receipt 1746. The alternative copy of 110 contains interlinear Cyrillic below the initial rows. Compare 82293 71993 14093 and 99506 57785 with part 4 p. 42. The first group varies between the two forms.",
+   "why": "The parallel copy preserves a partial reading.",
+   "importance": 3,
+   "solvability": 2,
+   "difficulty": 4,
+   "score_note": "Compare 84939 31186 99770 with the annotated January passage before trying to extend a reading beyond this phrase. The visible glosses there do not supply a full key. No complete key tested.",
+   "verify": "Check the remainder against the annotated copy before any further work.",
+   "source": "Wojskowe Biuro Historyczne, I.301.8.665, part 4",
+   "links": [
+    {
+     "label": "WBH part 4, PDF 42",
+     "href": "https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=42"
+    },
+    {
+     "label": "WBH part 4, PDF 41",
+     "href": "https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=41"
+    },
+    {
+     "label": "WBH part 4, PDF 43",
+     "href": "https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=43"
+    },
+    {
+     "label": "WBH part 2, PDF 137",
+     "href": "https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=137"
+    },
+    {
+     "label": "Station 24 partial reading",
+     "href": "https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=68"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "partly_read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=68",
+     "extent": "WBH I.301.8.665 part 2 p. 68",
+     "cipher": "Part 2 p. 68, field station 24, receipt 1746. The alternative copy of 110 contains interlinear Cyrillic below the initial rows. Compare 82293 71993 14093 and 99506 57785 with part 4 p. 42. The first group varies between the two forms."
+    },
+    "closed": "Part 2 p. 68, field station 24, receipt 1746. The alternative copy of 110 contains interlinear Cyrillic below the initial rows. Compare 82293 71993 14093 and 99506 57785 with part 4 p. 42. The first group varies between the two forms."
+   }
+  },
+  {
+   "id": 8765,
+   "counted": true,
+   "year": 1811,
+   "date": "circa 1811",
+   "title": "Intelligence reports attributed to Simpson or Mills, circa 1811",
+   "correspondents": "John Simpson or George Galway Mills (attribution uncertain)",
+   "place": "Vienna",
+   "language": "Undetermined",
+   "region": "United Kingdom",
+   "period": "1801-1900",
+   "shelfmark": "British Library, Add MS 45520, ff. 1–10v",
+   "folio_note": "The catalogue lists two possible sources at exactly the same leaves. Count once. The papers on cipher proposals at ff. 17–19, 27 and 51 fall outside this target.",
+   "cls": "C",
+   "status": "The British Library parent record identifies partial deciphering on ff. 1–10v and a probable same-series key in Add MS 32257, f. 214 (DECODE R9106, Mr. Galway Mills).",
+   "why": "Some contemporary deciphering survives.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "The archive locates the material precisely. The length, key and presence of annotations require inspection.",
+   "verify": "Collate the reports with the Mills key and isolate any remaining unread groups.",
+   "source": "British Library Archives and Manuscripts Catalogue, Add MS 45520, ff. 1–10v",
+   "links": [
+    {
+     "label": "Catalogue entry",
+     "href": "https://searcharchives.bl.uk/catalog/040-002018313"
+    },
+    {
+     "label": "Willes parent description",
+     "href": "https://searcharchives.bl.uk/catalog/036-002018310"
+    }
+   ],
+   "seen": "catalogue",
+   "access": "archive",
+   "needs_archive_scan": "yes",
+   "vetting": {
+    "date": "2026-12-12",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "partly_read",
+    "seen": {
+     "kind": "not online",
+     "where": "https://searcharchives.bl.uk/catalog/036-002018310",
+     "extent": "Add MS 45520, ff. 1–10v",
+     "cipher": "The British Library parent record identifies partial deciphering on ff. 1–10v and a probable same-series key in Add MS 32257, f. 214 (DECODE R9106, Mr. Galway Mills)."
+    },
+    "closed": "The British Library parent record identifies partial deciphering on ff. 1–10v and a probable same-series key in Add MS 32257, f. 214 (DECODE R9106, Mr. Galway Mills)."
+   }
+  },
+  {
+   "id": 9312,
+   "counted": true,
+   "year": 1920,
+   "date": "25 September 1920",
+   "title": "Polish military cipher telegram 44044 to General Kuliński in Riga, 25 September 1920",
+   "correspondents": "Polish General Staff to General Kuliński in Riga",
+   "place": "Warsaw → Riga",
+   "language": "Polish (expected)",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 7, PDF 89, dispatch 44044",
+   "folio_note": "Polish outgoing telegram, PDF 89, inspected at 1500 pixels across using text and docket details, overviews and line spacing. No interlinear decipherment or associated reading identified. Four-digit groups 6777 7884 7116. Day precedes the number on this form. The first digit of the third group is overtyped. Next groups 4718 3321. Thirteen lines ending 5739.",
+   "cls": "C",
+   "status": "Four-digit groups 6777 7884 7116. Day precedes the number on this form. The first digit of the third group is overtyped. Next groups 4718 3321. Thirteen lines ending 5739. No reading for 44044 found by date, docket and numeric groups in web searches or checks of HistoCrypt, Cryptologia and project records. Compare PR #1926 for other telegrams.",
+   "why": "Header 44044, docket 43083/II. No catalogue or lead match by either number with these groups. PDF 89 counted once.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Dated numeric telegram. Four-digit series with no confirmed key.",
+   "verify": "Consult I.301.8.640, part 7, PDF 89, dispatch 44044. Check for attached readings. Compare the recipient file and check four-digit codebooks.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 7, PDF 89, dispatch 44044",
+   "links": [
+    {
+     "label": "WBH scan, p. 89",
+     "href": "https://web.archive.org/web/20200703134704id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_7.pdf#page=89"
+    },
+    {
+     "label": "PISM, Polish Diplomatic Documents series",
+     "href": "https://www.pism.pl/publikacje/polskie-dokumenty-dyplomatyczne-informacja-o-serii-wydawniczej"
+    },
+    {
+     "label": "Grajek, archive survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
+    },
+    {
+     "label": "Related Kod St I research",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/1926"
+    },
+    {
+     "label": "Archiwum Akt Nowych, Riga negotiations",
+     "href": "https://www.aan.gov.pl/traktatryski/m/rokowania_w_rydze"
+    },
+    {
+     "label": "Borzęcki, n. 43",
+     "href": "https://www.pism.pl/upload/images/artykuly/46e0ea23-baa0-4d26-afa2-9814dc4271db/1615923855470.pdf#page=209"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting_note": "Borzęcki p. 209 n. 43 quotes staff instructions dated 25 and 29 September via Polakiewicz to Kuliński, 6 October (AGND, attachment to 5279/T1). Compare the 25 September text with 44044/II before promotion. The citation does not give its serial. (research/vetting_2026-12-12_dbourdeau_rigapeace/vetting.json)"
+  },
+  {
+   "id": 9548,
+   "counted": true,
+   "year": 1921,
+   "date": "4 January 1921",
+   "title": "Kaspij radio for Baku, Station 14, no. 3, 4 January 1921",
+   "correspondents": "ASA to AZA as copied, addressed to Baku",
+   "place": "Polish radio intercept",
+   "language": "Unidentified, numeric ciphertext",
+   "region": "Other",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 2, PDF 93, no. 3",
+   "folio_note": "PDF 93 inspected at 1500 pixels across. No interlinear or accompanying plaintext identified. Numeric groups, first visible run 85938 53293 03911. Folio 232 gives 4/1 at 17:10, no. 3 and 133 groups. The clear address includes 1921. The final five-digit line includes 02259 78655 09214 before the zero group. Station 14 reports 5/1 at 03:35.",
+   "cls": "C",
+   "status": "Numeric groups, first visible run 85938 53293 03911. Folio 232 gives 4/1 at 17:10, no. 3 and 133 groups. The clear address includes 1921. The final five-digit line includes 02259 78655 09214 before the zero group. Station 14 reports 5/1 at 03:35. No decipherment of Kaspij radio for Baku, Station 14 no. 3 located by series, station pair or groups in the project, HistoCrypt, Cryptologia or web searches.",
+   "why": "Checked catalogue, leads, issues and target notes by call signs, word variants and groups. No separate catalogue record found for Kaspij radio for Baku, Station 14. The Baku message on folio 229 has serial 4 and 65 groups. ID 8530 shares the first group but continues 27899 and dates from December.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Numeric traffic with dated Polish relay marks and identifiable closing groups.",
+   "verify": "Consult I.301.8.665, part 2, PDF 93, no. 3. Check for attached readings. Confirm call signs and relay numbers against the station register. Compare other numeric traffic for a parallel decipherment.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 2, PDF 93, no. 3",
+   "links": [
+    {
+     "label": "WBH scan, p. 93",
+     "href": "https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=93"
+    },
+    {
+     "label": "Soviet Foreign Policy III, chronological index",
+     "href": "https://docs.historyrussia.org/ru/nodes/278588-dokumenty?page=3"
+    },
+    {
+     "label": "Station 11, part 4 p. 18",
+     "href": "https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=18"
+    },
+    {
+     "label": "Station 11, part 4 p. 19",
+     "href": "https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=19"
+    },
+    {
+     "label": "Station 11, part 4 p. 20",
+     "href": "https://web.archive.org/web/20200703133211id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_4.pdf#page=20"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting_note": "Station 11 copy on part 4 pp. 18–20 has faint pencilled letters under the first lines on p. 18. Check for partial plaintext before promotion. Same January Baku serial 3, shared 74472 34085 66486 and 02259 78655. The two stations report different group counts. (research/vetting_2026-12-13_dbourdeau_kaspijwinter/vetting.json)"
+  },
+  {
+   "id": 8968,
+   "counted": true,
+   "year": 1920,
+   "date": "18 May 1920 (forwarded 19 May)",
+   "title": "Station 22, intercept no. 3 with a 49-group heading and mixed numerical and letter groups, 18 May 1920 (forwarded 19 May)",
+   "correspondents": "Unidentified stations, Polish station 22 → Warsaw headquarters radio section (relay)",
+   "place": "Warsaw (forwarding address)",
+   "language": "Unconfirmed, Russian likely",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.646, part 1, PDF page 92, pencil folio 90",
+   "folio_note": "Complete form viewed at 1510 pixels across. Header 0518 2357, forwarding note 19/V. Year inferred from the file’s May 1920 traffic. The footer records reception and notation details. No running interlinear reading seen. I.301.8.646 part 2, PDF pp. 3 and 6, preserves interlinear Cyrillic readings of the letter groups. Both copies match no. 3, 49 groups, 0518 at 2357 and 2396 4536 7157 4760 6880 on part 1 p. 92. The sequence orbipa sotapo chasipo confirms the match despite copying variants.",
+   "cls": "B",
+   "status": "I.301.8.646 part 2, PDF pp. 3 and 6, preserves interlinear Cyrillic readings of the letter groups. Both copies match no. 3, 49 groups, 0518 at 2357 and 2396 4536 7157 4760 6880 on part 1 p. 92. The sequence orbipa sotapo chasipo confirms the match despite copying variants.",
+   "why": "Closed on comparison with two parallel copies.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Prior reading on record. Excluded from promotion.",
+   "verify": "See the typed copies in part 2 before any further work.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.646, part 1, PDF page 92, pencil folio 90",
+   "links": [
+    {
+     "label": "WBH scan, p. 92",
+     "href": "https://web.archive.org/web/20200703132034id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_646_1.pdf#page=92"
+    },
+    {
+     "label": "Grajek, HistoCrypt, section 4.37",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=6"
+    },
+    {
+     "label": "Ostanek, different intercepted message in the same unit, fig. 3",
+     "href": "https://uwm.edu.pl/cbew/2021-12-2/04_Ostanek-AA.pdf#page=11"
+    },
+    {
+     "label": "Interlinear reading, part 2 p. 3",
+     "href": "https://web.archive.org/web/20200703141359id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_646_2.pdf#page=3"
+    },
+    {
+     "label": "Interlinear reading, part 2 p. 6",
+     "href": "https://web.archive.org/web/20200703141359id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_646_2.pdf#page=6"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "repository": "unidentified",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-13",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "partly_read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200703141359id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_646_2.pdf#page=6",
+     "extent": "Part 1 p. 92 and part 2 pp. 3 and 6, including the interlinear readings on the two typed copies inspected at 1500 pixels across.",
+     "cipher": "The groups after the time start 2396 4536 7157 4760 6880 4536 4532 7392 7151. Letter groups with embedded figures follow. The 49-group indication is repeated in the footer."
+    },
+    "closed": "I.301.8.646 part 2, PDF pp. 3 and 6, preserves interlinear Cyrillic readings of the letter groups. Both copies match no. 3, 49 groups, 0518 at 2357 and 2396 4536 7157 4760 6880 on part 1 p. 92. The sequence orbipa sotapo chasipo confirms the match despite copying variants."
+   }
+  },
+  {
+   "id": 8969,
+   "counted": true,
+   "year": 1920,
+   "date": "1 July 1920",
+   "title": "Radiogram 39, 72 groups from 8 NQ to OVU, 1 July 1920",
+   "correspondents": "8 NQ → OVU (call signs, provisional reading)",
+   "place": "Intercepted by Polish radio staff",
+   "language": "Likely Russian",
+   "region": "Central Europe",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.667, part 1, PDF pages 105–106, folios 103–104, ink 804–805",
+   "folio_note": "Both sheets inspected at 1510 pixels across. Received 1/VII at 12:32. Year supplied by the campaign and dated neighbouring traffic. The second sheet has a blank header, closing signal and signatures. A red underline on the first sheet, no running plaintext on either.",
+   "cls": "B",
+   "status": "Four-digit groups begin 1070 7167 8687 9956 9687 2474. After 241256 and tretij, the five-digit text opens 43298 17747 75130 79135. Page 106 begins 33578 14995 and the final line includes 41135 70000. No reading found from the shelfmark, date, route and body sequences in web results or in the checked HistoCrypt and Cryptologia metadata. Short call signs alone give unrelated matches.",
+   "why": "One dispatch across two sheets. Former 6957 (p. 122) goes in the opposite direction to several recipients. Former 6965 also says tretij but is no. 90 on another route beginning 50265 82546. No matching groups in project target transcriptions.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Two legible sheets and a related reverse route. A contemporary key for comparison is available, but its applicability is unknown.",
+   "verify": "Consult I.301.8.667, part 1, PDF pages 105–106, folios 103–104, ink 804–805. Check for attached readings. Compare the indicator and five-digit payload to TRUD traffic on this route. Preserve the correction in the final line on page 105.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.667, part 1, PDF pages 105–106, folios 103–104, ink 804–805",
+   "links": [
+    {
+     "label": "WBH scan, p. 105",
+     "href": "https://web.archive.org/web/20200704002911id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_667_1.pdf#page=105"
+    },
+    {
+     "label": "Continuation and signatures",
+     "href": "https://web.archive.org/web/20200704002911id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_667_1.pdf#page=106"
+    },
+    {
+     "label": "Grajek, HistoCrypt survey",
+     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "repository": "unidentified",
+   "scored": "vetted",
+   "vetting_note": "Check Bitwa o Ukrainę, part 3/1 (15 June–7 July), for a translation of no. 39 before promotion. The volume is listed in the military bibliography but I could not inspect the text. (research/vetting_2026-12-12_dbourdeau_ovn39/vetting.json)"
+  },
+  {
+   "id": 9597,
+   "counted": true,
+   "year": 1922,
+   "date": "14 February 1922 (year inferred)",
+   "title": "Radio 235/ch, Lwów intercept 689, 14 February 1922 (year inferred)",
+   "correspondents": "RAK to 0 NAE",
+   "place": "Lwów radio monitoring station",
+   "language": "Russian probable, numeric ciphertext",
+   "region": "Other",
+   "period": "1901-1950",
+   "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.657, part 1, PDF 124,125,126, Radio 235/ch, Lwów intercept 689",
+   "folio_note": "PDF 124,125,126, checked by overview, 1500-pixel details and line spacing. No interlinear or accompanying reading identified for this block. Typewritten groups include 121533 300486 356486 356136. Heading number and tally missing. Ends with 296401 153172 279270 above the 10:35 receipt. The header gives 11:00, later than the recorded reception. Clock basis unknown. Year inferred from the February relays on pp. 89 and 106.",
+   "cls": "C",
+   "status": "Part 2, p. 38 repeats 309519 390395 853270 120036 494523 270031 106253 393657 from part 1, p. 125 with interlinear Cyrillic. Prior reading established for at least this section.",
+   "why": "Part 2, p. 38 repeats 309519 390395 853270 120036 494523 270031 106253 393657 from part 1, p. 125 with interlinear Cyrillic. Prior reading established for at least this section.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "A numeric sequence and station identifiers survive. Incomplete reception limits reconstruction.",
+   "verify": "Consult I.301.8.657, part 1, PDF 124,125,126, Radio 235/ch, Lwów intercept 689. Check for attached readings. Confirm the date and calls in the Lwów station register and compare complete receptions by other stations.",
+   "source": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.657, part 1, PDF 124,125,126, Radio 235/ch, Lwów intercept 689",
+   "links": [
+    {
+     "label": "WBH scan, p. 124",
+     "href": "https://web.archive.org/web/20200703150458id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_1.pdf#page=124"
+    },
+    {
+     "label": "Continuation, p. 125",
+     "href": "https://web.archive.org/web/20200703150458id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_1.pdf#page=125"
+    },
+    {
+     "label": "Continuation, p. 126",
+     "href": "https://web.archive.org/web/20200703150458id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_1.pdf#page=126"
+    },
+    {
+     "label": "Comparison only, p. 121",
+     "href": "https://web.archive.org/web/20200703150458id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_1.pdf#page=121"
+    },
+    {
+     "label": "Worked copy, part 2, p. 38",
+     "href": "https://web.archive.org/web/20200705120104id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_2.pdf#page=38"
+    }
+   ],
+   "seen": "image",
+   "access": "image",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-13",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "partly_read",
+    "seen": {
+     "kind": "scan",
+     "where": "https://web.archive.org/web/20200705120104id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_2.pdf#page=38",
+     "extent": "Part 2, p. 38 repeats 309519 390395 853270 120036 494523 270031 106253 393657 from part 1, p. 125 with interlinear Cyrillic. Prior reading established for at least this section.",
+     "cipher": "Typewritten groups include 121533 300486 356486 356136. Heading number and tally missing. Ends with 296401 153172 279270 above the 10:35 receipt. The header gives 11:00, later than the recorded reception. Clock basis unknown. Year inferred from the February relays on pp. 89 and 106."
+    },
+    "prior_art": {
+     "decode": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.657, part 1, PDF 124,125,126, Radio 235/ch, Lwów intercept 689.",
+     "tomokiyo": "No Cryptiana unsolved listing identified for I.301.8.657, part 1, PDF 124,125,126, Radio 235/ch, Lwów intercept 689.",
+     "lasry": "No Lasry key match identified for I.301.8.657, part 1, PDF 124,125,126, Radio 235/ch, Lwów intercept 689.",
+     "edition": "No edition identified for RAK to 0 NAE on 14 February 1922 (year inferred) in Polish or Russian searches for the radio traffic. No parallel solution identified in the OCR comparison with file 655. Gaps in reception and OCR limit comparison.",
+     "literature": "No matching reading for Radio 235/ch, Lwów intercept 689 found in HistoCrypt or Cryptologia indexes or searches by file, date, stations and ciphertext."
+    },
+    "key_check": "No matching key indicated on the strips or identified in the project, DECODE or print. Other traffic has pencilled readings, including pp. 52, 89 and 121. No key tested.",
+    "duplicates": "Part 2, p. 38 repeats 309519 390395 853270 120036 494523 270031 106253 393657 from part 1, p. 125 with interlinear Cyrillic. Prior reading established for at least this section.",
+    "searches": [
+     {
+      "query": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.657, part 1, PDF 124,125,126, Radio 235/ch, Lwów intercept 689",
+      "result": "Typewritten groups include 121533 300486 356486 356136. Heading number and tally missing. Ends with 296401 153172 279270 above the 10:35 receipt. The header gives 11:00, later than the recorded reception. Clock basis unknown. Year inferred from the February relays on pp. 89 and 106."
+     },
+     {
+      "query": "DECODE, HCPortal and Cryptoole | I.301.8.657 Radio 235/ch, Lwów intercept 689 RAK to 0 NAE 121533 300486 356486 356136",
+      "result": "No corresponding DECODE record found by reference and names in the list or saved views for I.301.8.657, part 1, PDF 124,125,126, Radio 235/ch, Lwów intercept 689. No matching portal record found."
+     },
+     {
+      "query": "Cryptiana and Lasry | I.301.8.657 Radio 235/ch, Lwów intercept 689 RAK to 0 NAE 121533 300486 356486 356136",
+      "result": "No Cryptiana unsolved listing identified for I.301.8.657, part 1, PDF 124,125,126, Radio 235/ch, Lwów intercept 689. No Lasry key match identified for I.301.8.657, part 1, PDF 124,125,126, Radio 235/ch, Lwów intercept 689."
+     },
+     {
+      "query": "WBH and radio traffic sources | I.301.8.657, part 1, PDF 124,125,126, Radio 235/ch, Lwów intercept 689",
+      "result": "No edition identified for RAK to 0 NAE on 14 February 1922 (year inferred) in Polish or Russian searches for the radio traffic. No parallel solution identified in the OCR comparison with file 655. Gaps in reception and OCR limit comparison."
+     },
+     {
+      "query": "\"I.301.8.657\" \"689\" odczytany Lwów 14 lutego 1922 szyfr",
+      "result": "No matching reading for Radio 235/ch, Lwów intercept 689 found in HistoCrypt or Cryptologia indexes or searches by file, date, stations and ciphertext."
+     },
+     {
+      "query": "Project registers and issues | I.301.8.657 Radio 235/ch, Lwów intercept 689 RAK to 0 NAE 121533 300486 356486 356136",
+      "result": "Compared project catalogue, leads, issues and target notes by groups and headers. No matching sequence for 121533 300486 356486 356136. Different closing number from 157/ch. Receipt 689 and 690 share figures from 7110 through 121533, then diverge. The annotated 27 January traffic on p. 121 has 089858 before 123005 061104 121533 and 300003 after it. Compare these pencil glosses before assuming the shared formula is unread."
+     },
+     {
+      "query": "\"RAK\" \"0 NAE\" \"235/ch\" Soviet radiogram 14 February 1922 Poland Lwow",
+      "result": "No matching reading for Radio 235/ch, Lwów intercept 689 found in HistoCrypt or Cryptologia indexes or searches by file, date, stations and ciphertext."
+     },
+     {
+      "query": "радиограмма \"235/ч\" \"14 февраля 1922\" шифр опубликованы телеграммы РККА",
+      "result": "No matching reading for Radio 235/ch, Lwów intercept 689 found in HistoCrypt or Cryptologia indexes or searches by file, date, stations and ciphertext."
+     },
+     {
+      "query": "\"121533 300486 356486\" cipher",
+      "result": "No matching reading for Radio 235/ch, Lwów intercept 689 found in HistoCrypt or Cryptologia indexes or searches by file, date, stations and ciphertext."
+     }
+    ],
+    "closed": "Part 2, p. 38 repeats 309519 390395 853270 120036 494523 270031 106253 393657 from part 1, p. 125 with interlinear Cyrillic. Prior reading established for at least this section."
+   }
+  },
+  {
+   "id": 10645,
+   "counted": true,
+   "year": 1928,
+   "date": "1928-09-05",
+   "title": "Two addresses in a book cipher attached to a Paris letter, 5 September 1928",
+   "correspondents": "Uncertain signature to an unnamed correspondent, reproduced by G. Carré",
+   "place": "Paris to western France, with Nantes and Brest addresses",
+   "language": "French",
+   "region": "France",
+   "period": "1901-1950",
+   "shelfmark": "L’Ouest-Éclair, 31 December 1928, G. Carré, L’organisation antimilitariste secrète du Parti, letter dated 5 September 1928",
+   "folio_note": "Compared the letter ending, both numbered address blocks and the explanation of the book cipher in three OCR witnesses. The newspaper identifies the leading number as the page and each pair as line and letter.",
+   "cls": "C",
+   "status": "The page 20 vessel pattern fits JEANNE D’ARC, giving RENE J??RDA?N in the preceding name. Tentative partial reading only. The book is unknown and the page 15 block remains unresolved.",
+   "why": "One enclosure with two addresses in a single reproduced letter. Three copies of the article are one source, with no additional calendar records. No matching project entry or claim by Gallica ID or initial groups.",
+   "importance": 2,
+   "solvability": 1,
+   "difficulty": 3,
+   "score_note": "A known method and repeated coordinates permit a partial test. The book and its edition are missing.",
+   "verify": "Compare the printed addresses across editions and locate the underlying book before assigning names.",
+   "source": "L’Ouest-Éclair, 31 December 1928, G. Carré, L’organisation antimilitariste secrète du Parti, letter dated 5 September 1928",
+   "links": [
+    {
+     "label": "Gallica, bpt6k498018j",
+     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k498018j"
+    },
+    {
+     "label": "Gallica, bpt6k612554s",
+     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k612554s"
+    },
+    {
+     "label": "Gallica, bpt6k6576833",
+     "href": "https://gallica.bnf.fr/ark:/12148/bpt6k6576833"
+    },
+    {
+     "label": "Machine transcriptions, PleIAs",
+     "href": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/tree/b1ce8d95cb66432879a34cdedfda9a0dad478204"
+    }
+   ],
+   "seen": "transcription",
+   "access": "online",
+   "needs_archive_scan": "no",
+   "vetting": {
+    "date": "2026-12-13",
+    "by": "dbourdeau with Codex (GPT-6)",
+    "verdict": "partly_read",
+    "seen": {
+     "kind": "transcription",
+     "where": "https://huggingface.co/datasets/PleIAs/French-PD-Newspapers/tree/b1ce8d95cb66432879a34cdedfda9a0dad478204",
+     "extent": "Compared the letter ending, both numbered address blocks and the explanation of the book cipher in three OCR witnesses. The newspaper identifies the leading number as the page and each pair as line and letter.",
+     "cipher": "Page 15 starts 1/2 1/5 1/14 2/3 3/5. Page 20 starts 2/7 1/2 4/1 1/2 1/31 before the damaged run. Both retain clear location text."
+    },
+    "prior_art": {
+     "decode": "No matching Gallica identifiers or first coordinate run in DECODE, HCPortal or Cryptoole.",
+     "tomokiyo": "No corresponding Cryptiana entry by identifier or sequence.",
+     "lasry": "No corresponding Lasry listing by identifier or sequence.",
+     "edition": "Compared the letter ending, both numbered address blocks and the explanation of the book cipher in three OCR witnesses. The newspaper identifies the leading number as the page and each pair as line and letter.",
+     "literature": "No independent reading identified in searches for the author, article, date and Nantes or Brest context, or by identifiers in HistoCrypt and Cryptologia metadata."
+    },
+    "key_check": "Carré describes the method without identifying the book. Applied a ship-name crib within page 20. Page 15 uses a different page and cannot reuse the resulting table.",
+    "duplicates": "One enclosure with two addresses in a single reproduced letter. Three copies of the article are one source, with no additional calendar records. No matching project entry or claim by Gallica ID or initial groups.",
+    "closed": "The page 20 vessel pattern fits JEANNE D’ARC, giving RENE J??RDA?N in the preceding name. Tentative partial reading only. The book is unknown and the page 15 block remains unresolved.",
+    "searches": [
+     {
+      "query": "\"René Jourdan\" \"Jeanne d’Arc\" Brest 1928 matelot chauffeur communiste",
+      "result": "No independent complete reading established."
+     },
+     {
+      "query": "\"René Jourdan\" \"Carré\" \"Ouest-Éclair\" PCF code chiffré 1928",
+      "result": "No independent complete reading established."
+     },
+     {
+      "query": "\"G. Carré\" \"Le code chiffré\" communiste 1928 Nantes correspondance Brest secret",
+      "result": "No independent complete reading established."
+     },
+     {
+      "query": "\"L’Ouest-Éclair\" \"Jeanne d’Arc\" déchiffrer 1928 antimilitariste chiffrement nom Nantes 5 septembre 1928",
+      "result": "No independent complete reading established."
+     },
+     {
+      "query": "Project, DECODE, HCPortal, Cryptoole, Cryptiana, Lasry, HistoCrypt, Cryptologia and claims by bpt6k498018j, bpt6k612554s, bpt6k6576833 and 1/2 1/5 1/14 2/3 3/5",
+      "result": "One enclosure with two addresses in a single reproduced letter. Three copies of the article are one source, with no additional calendar records. No matching project entry or claim by Gallica ID or initial groups."
+     }
+    ]
+   }
+  },
+  {
+   "id": 10778,
+   "counted": true,
+   "year": 1934,
+   "date": "27 Oct 1934 (submission), 30 Oct 1934 (reply)",
+   "title": "Major Harry L. Watson, Fort Sill → G-2, two reported Spanish treasure codes",
+   "correspondents": "Harry L. Watson → G-2 (original author unknown)",
+   "place": "Fort Sill, Oklahoma (forwarder)",
+   "language": "unknown",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "NARA RG 165, MID file 4131-831 (index M1194 roll 249, frame 0353)",
+   "folio_note": "One cross-reference card, NAID 118519481. Extent and survival of enclosures unknown.",
+   "cls": "C",
+   "status": "The index says “Two Spanish codes re some treasure”. G-2 reports that its examiner could not identify code groups. Only the index card has been seen. Cipher status remains uncertain.",
+   "why": "The file could show what an Army examiner received and how the examiner assessed a reported treasure message in 1934.",
+   "importance": 2,
+   "solvability": 1,
+   "difficulty": 5,
+   "score_note": "December 2026 Fort Sill sweep (research/sweep_2026-12-13_fort_sill/). Access limits the score. The system and difficulty are unknown.",
+   "verify": "Locate 4131-831 and reply -1 in RG 165 entry 65 at College Park. Check enclosures, return slips, keys and any later reading before classifying.",
+   "links": [
+    {
+     "label": "M1194 roll 249",
+     "href": "https://catalog.archives.gov/id/118519481"
+    },
+    {
+     "label": "Watson card, frame 0353",
+     "href": "https://catalog.archives.gov/medialz/dc-metro/rg-165/2824985_M1194/M1194-249/M1194-249-0353.jpg"
+    }
+   ],
+   "seen": "catalogue",
+   "source": "NARA Fort Sill sweep",
+   "prior_art": "Unvetted, 13 Dec 2026. No matching solution located in DECODE, Cryptiana, Lasry or literature searches. The surviving card reports a negative assessment. See README for individual checks.",
+   "needs_archive_scan": "yes",
+   "access_note": "The public frame describes the exchange. Locating the submission and any surviving message requires archival retrieval.",
    "ark": "",
    "access": "archive",
    "scored": "sweep"

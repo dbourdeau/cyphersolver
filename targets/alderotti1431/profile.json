@@ -1,0 +1,434 @@
+{
+ "schema_version": 1,
+ "target": "alderotti1431",
+ "title": "Tommaso Alderotti at Il Guasto (Vasto) to the Dieci di Balìa, 1430 (month not settled) to 17 February 1431: three cipher letters read with Gabbrielli's key 8 (DECODE R3766, R3769, R3770; key R5694)",
+ "documents": [
+  {
+   "id": "R3770",
+   "read": "read in part",
+   "shelfmark": "Archivio di Stato di Firenze, Dieci di Balìa, Responsive 8, no. 131 (old no. 119) (DECODE record 3770, \"Dieci_di_Balia_Responsive_8_131\")",
+   "date": "21 Jan 1430 Florentine style (1431), Al Guasto",
+   "year": 1431,
+   "country": "Republic of Florence",
+   "route": "Il Guasto (Guasto d'Aimone, now Vasto, Kingdom of Naples) -> Florence",
+   "places": {
+    "from": "Al Guasto",
+    "to": "Florence"
+   },
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of this letter is known: none on the page or in the filza as photographed in DECODE; the clear text R3765 deciphers no. 127 only.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 813,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_R3770.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE photograph of record 3770 (reader account)",
+    "image_quality": "good",
+    "notes": "Two AI readers, the second (B) blind; the first (A) independent of B for lines 6-26 only (639 of 670 aligned signs identical); all differences settled on enlarged crops."
+   }
+  },
+  {
+   "id": "R3769",
+   "read": "read in part",
+   "shelfmark": "Archivio di Stato di Firenze, Dieci di Balìa, Responsive 8, no. 130 (old no. 118) (DECODE record 3769, \"Dieci_di_Balia_Responsive_8_130\")",
+   "date": "17 Feb 1430 Florentine style (1431), Al Guasto",
+   "year": 1431,
+   "country": "Republic of Florence",
+   "route": "Il Guasto (Guasto d'Aimone, now Vasto, Kingdom of Naples) -> Florence",
+   "places": {
+    "from": "Al Guasto",
+    "to": "Florence"
+   },
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of this letter is known: none on the page or in the filza as photographed in DECODE; the clear text R3765 deciphers no. 127 only.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 273,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_R3769.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE photograph of record 3769 (reader account)",
+    "image_quality": "good",
+    "notes": "Two AI readers; reader A had seen reader B's transcription of this letter before reading it, so no blind agreement is claimed; differences settled on enlarged crops."
+   }
+  },
+  {
+   "id": "R3766",
+   "read": "read in part",
+   "shelfmark": "Archivio di Stato di Firenze, Dieci di Balìa, Responsive 8, no. 127 (old no. 115) (DECODE record 3766, \"Dieci_di_Balia_Responsive_8_127\")",
+   "date": "1430 (month not settled), Al Guasto d'Aimone (day and month not settled; the decipherment R3765 is dated December 1430)",
+   "year": 1430,
+   "country": "Republic of Florence",
+   "route": "Il Guasto (Guasto d'Aimone, now Vasto, Kingdom of Naples) -> Florence",
+   "places": {
+    "from": "Al Guasto d'Aimone",
+    "to": "Florence"
+   },
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Decipherment of the time on a separate sheet, Dieci di Balìa, Responsive 8, no. 111 (old 102), DECODE record 3765, fifteenth-century hand, later endorsed \"Decifrato della lettera al n. 115\"; checked word by word against the key's decryption; not used in the counts, but the translation uses it for some words resting on holes, marked (?).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 735,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_R3766.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE photograph of record 3766 (reader account)",
+    "image_quality": "good",
+    "notes": "Two blind AI readers (B, C), one after the other, neither seeing the other or R3765: 707 of 737 aligned cipher signs identical (0.959); differences settled on enlarged crops (verification/r3766/SETTLEMENT.md)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Homophonic alphabet of graphic signs (one to three signs a letter, none for X, one for U/V), three nulls (Rnd, a barred m, an underlined ш) and 18 word signs (ambasciatore, cento, che, come, comune di Firenze, con, del, duca di Milano, et, fiorini, Iacopuccio messer, mille, non, papa, per, regina di Puglia, fanti, and the cover words galea and egli written in clear letters); letters run on without word division; word signs also used as syllables.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 60,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "names",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "notes": "Signs are named by shape in GLYPHS.md. The key is P. D. Gabbrielli's 19th-century copy (ASF, Chiavi delle cifre vol. 1, key 8); whether it copies a key of the time or rebuilds one is not known; the letters use a few signs it lacks (KEY.md)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The Dieci di Balìa's office presumably read the letters in 1431 with its own key (no decipherment survives in the filza as photographed in DECODE). Gabbrielli's key (1863-64) was probably built from sibling no. 127 and its clear text, a decipherment of the time by its hand (DECODE R3766, R3765). No reading of nos. 130-131 found (DECODE marks them not deciphered; no target, catalogue entry, pull request or issue here; web search 11 Dec 2026). For no. 127 (R3766) the office's decipherment survives (R3765) and agrees with the reading here nearly word for word.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Andrew Beling set the task and the rules (pairing DECODE's Florence keys with letters, two transcriptions with a blind second, test written and stamped before decoding). AI agents indexed the records, transcribed the key and letters, ran the test, read and wrote. No person has checked the transcriptions, the key or the reading.",
+  "models": [
+   "Claude Opus 5.5"
+  ],
+  "tools": [
+   "Python (PIL crops)",
+   "verification/test/freeze/decode.py and measure.py (frozen test)",
+   "decrypt_lines.py (decryptions, validation.tsv)",
+   "count_words.py (strict count)"
+  ],
+  "first_date": "2026-12-11",
+  "last_date": "2026-12-12"
+ },
+ "solution": [
+  {
+   "date": "2026-12-11",
+   "kind": "access",
+   "what": "DECODE's Florence records listed; the Dieci di Balìa letters of filza 8 (R3764-R3770) paired with the keys of Gabbrielli's vol. 1 by the filza and name in each key heading; key 8 'Alderotti Tommaso, filza 8' (R5694) matched letters 130 and 131, signed Tomaso Alderotti and bare. Photographs from DECODE (reader account); the key page also on Yale's Ilardi reel 58 (frame 58-10, CC0).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "key from source",
+   "what": "Key 8 transcribed twice from the photograph by shape names fixed before decoding (GLYPHS.md), the second reader blind; all 57 values and signs agree; the name of the R sign settled on the image (KEY.md).",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "Both letters transcribed by a blind AI reader (B), then by the builder (A) after the freeze: A independent of B for R3770 lines 6-26 (639 of 670 aligned signs identical); all differences settled on crops (verification/settled/SETTLEMENT.md).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "control",
+   "what": "Frozen test stamped by DigiCert (RFC 3161, 21:58:07 GMT) before decoding: Italian word coverage (words of 4+ letters, 7,207-word list, h and doubled letters normalised) against 1,000 keys with the values shuffled among the signs; pass mark 0.35 and above all 1,000; calibration shuffled max 0.106, positive control 0.616. Registered result 0.531 over 982 letters against a shuffled maximum of 0.117 (z 23.8): pass. Before the freeze the builder had read about 18 signs of R3770 line 2 against the key in its head (disclosed in the protocol).",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "what": "Decryptions divided into words and read as Italian with English translations; strict count 255 of 311 cipher words; holes are letters on signs the key gives another value (z, t, l, s), unlisted signs, one blot.",
+   "technique": [
+    "contextual inference"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "literature search",
+   "what": "This repository's targets, catalogue, pull requests and issues (Alderotti, the DECODE record numbers): none; targets/medici1425 lists the records as unread; web search for Tommaso Alderotti 1430-31 and an edition: none found.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 1792 tokens, 68 types, it-cinquecento order 4: reading -2.203 per letter; random keys -4.007 (z 4.9); key annealed onto shuffled ciphertext best -2.66 (mean -2.668, z 68.7); annealer on the real text -2.314. Verdict: weak.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "R3766 (no. 127): two blind transcriptions (0.959 agreement), settled; frozen test of the unchanged key 8 stamped before decoding (DigiCert 12 Dec 2026 03:31:39 GMT): coverage 0.586 against shuffled keys mean 0.038, max 0.134 (1,000); pass. Not a held-out test: the key was probably built from this letter and its decipherment.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "reading",
+   "what": "R3766 read from the key's decryption and checked word by word against the decipherment of the time R3765: 181 of 194 cipher words read (93.3%); the key reads the writer's z as 'a i' (amiciaia, licenaia), which fits the finding that Gabbrielli's table lacks the z sign.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-11",
+   "model": "it-cinquecento",
+   "file": "validation.tsv",
+   "tokens": 1792,
+   "types": 68,
+   "tokens_per_type": 26.35,
+   "score": -2.203,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -4.007,
+     "sd": 0.365,
+     "max": -3.243,
+     "z": 4.9,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.668,
+     "sd": 0.007,
+     "max": -2.66,
+     "z": 68.7,
+     "p": 0.1429
+    }
+   },
+   "power": -2.314,
+   "verdict": "weak",
+   "notes": "claimed per-occurrence score -2.203; polyphony 0.0; 26 unread tokens left out; annealer on the real text from random keys reached -2.314"
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "read with known key",
+  "first_break": "unpublished prior",
+  "parts": [
+    {
+      "label": "R3769 and R3770",
+      "records": "DECODE R3769, R3770",
+      "method": "read with known key",
+      "extent": "partial",
+      "basis": "Gabbrielli's key 8 applied unchanged after a frozen test; headline share 0.82 for these two letters (COUNTS.json)"
+    },
+    {
+      "label": "R3766",
+      "records": "DECODE R3766, decipherment of the time R3765",
+      "method": "read from existing decipherment",
+      "extent": "partial",
+      "basis": "key 8 was probably built from this letter and its decipherment of the time (R3765); the reading was checked against R3765 and agrees nearly word for word; not a held-out test; 181 of 194 cipher words read (0.933)"
+    }
+  ],
+  "method_basis": "Gabbrielli's 19th-century copy of key 8 (ASF, DECODE R5694), transcribed twice and applied unchanged; a frozen test stamped before decoding passed on the two letters. The Dieci's office presumably read the letters at the time; no decipherment of them survives as photographed, and this reading uses none. The key was probably rebuilt from letter no. 127 (R3766) and its decipherment of the time (R3765, a fifteenth-century hand). R3766 (no. 127) was read with the same key under its own stamped test and checked against the office's decipherment of the time (R3765), which agrees nearly word for word.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.863,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "436 read of 505 cipher words of reading_R3766.md, reading_R3769.md and reading_R3770.md by count_words.py (COUNTS.json); clear words not counted; words with a supplied or changed letter, a doubtful sign or a reader's guess are holes.",
+  "verification": [
+   "historical consistency",
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "gaps": [
+   {
+    "item": "69 holes in 505 cipher words (13 in R3766): letters on signs the key gives another value (z, t, l, s), the unlisted signs (tu, a crossed p, a barred nd, a double box, a b-shape, an r, an r in a circle, a three-barred cross), one sign under a blot (R3770 L02)",
+    "blocker": "workable"
+   },
+   {
+    "item": "The two dotted crosses of the hand (R and H in the key) not separated sign by sign; both read R by the frozen rule",
+    "blocker": "workable"
+   },
+   {
+    "item": "'Iacopuccio messer' (cover word galea) probably Jacopo Caldora, lord of Vasto (Il Guasto); not shown",
+    "blocker": "workable"
+   },
+   {
+    "item": "R3766 and its decipherment R3765 carry different dates as read (August(?) and December 1430); not settled",
+    "blocker": "workable"
+   }
+  ],
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "Andrew Beling, with AI agents: DECODE key paired with the letters, key and letters transcribed twice (one reader blind), frozen test passed, two letters read in part; 12 Dec 2026: R3766 transcribed by two blind readers, frozen test passed, read and checked against the decipherment of the time",
+    "date": "2026-12-11"
+   },
+   {
+    "who": "decode",
+    "role": "key or decipherment used",
+    "note": "key record R5694 (photograph of Gabbrielli's key 8) and letter records R3766, R3769, R3770 and the decipherment R3765 (Florence State Archives, Dieci di Balìa Responsive 8); contributors not named on the records",
+    "source": "https://de-crypt.org/decrypt-web/RecordsView/5694"
+   },
+   {
+    "who": "gabbrielli",
+    "role": "key or decipherment used",
+    "note": "key 8 'Alderotti Tommaso' in his Chiavi delle cifre delle lettere ai Dieci di Balìa, vol. 1 (1863-64, ASF); also on the Ilardi microfilm, Yale reel 58 (CC0)",
+    "date": "1863"
+   },
+   {
+    "who": "dudout",
+    "role": "pointer",
+    "note": "inventory of the key headings of Gabbrielli vol. 1 on Ilardi reel 58 (targets/florence1429/gabbrielli_vol1_headings.tsv)",
+    "date": "2026-11-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/610"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "decipherment of the time of no. 127 on a separate sheet, Dieci di Balìa Responsive 8 no. 111 (old 102), DECODE R3765, presumably made in the Dieci's office; the R3766 reading was checked word by word against it (not used in the counts; the translation uses it for some words resting on holes, marked (?))"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "targets/medici1425 (session of 24 Sept 2026) identified R3765 as the decipherment of R3766 and listed R3767-R3770 as cipher in the same sign set",
+    "date": "2026-09-24"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "R3770",
+    "label": "R3770, ASF Dieci di Balìa Responsive 8 no. 131, Il Guasto (Vasto), 21 January 1431",
+    "transcription": "transcription_R3770.txt",
+    "decryption": "decryption_R3770.txt",
+    "reading": "reading_R3770.md",
+    "translation": "translation_R3770.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.821,
+    "cipher_words": 240,
+    "holes": 43,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1960 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-12",
+     "note": "Read both reading files as sentences. R3770 L02-L06 and L14-L16 and R3769 L04-L09 give coherent Italian (Iacopuccio messer into Florentine service, Pope, Queen of Apulia, 'non poso più sostenere'); each sentence still has holes and the spelling is raw 1430s, normalised in the translations. Word count 255/311 reproduced; frozen coverage test rerun (0.531, z 23.8). Images (DECODE reader accounts) not opened, so the transcription is not checked. B."
+    },
+    "summary": "A lord the key names Iacopuccio messer (cover word galea; probably Jacopo Caldora) went into the Pope's service with [twelve] hundred foot; Alderotti can hold him until [mid]-[February] so that he takes no other engagement; he is not driven by poverty, [could] enlist two thousand foot of the finest company of [Italy], and [both] his [sons] will follow him; do not be surprised if the demand seems large; this morning [someone] mounted his horse.",
+    "clear_markup": "{}"
+   },
+   {
+    "doc": "R3769",
+    "label": "R3769, ASF Dieci di Balìa Responsive 8 no. 130, Il Guasto (Vasto), 17 February 1431",
+    "transcription": "transcription_R3769.txt",
+    "decryption": "decryption_R3769.txt",
+    "reading": "reading_R3769.md",
+    "translation": "translation_R3769.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.817,
+    "cipher_words": 71,
+    "holes": 13,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1960 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-12",
+     "note": "Read both reading files as sentences. R3770 L02-L06 and L14-L16 and R3769 L04-L09 give coherent Italian (Iacopuccio messer into Florentine service, Pope, Queen of Apulia, 'non poso più sostenere'); each sentence still has holes and the spelling is raw 1430s, normalised in the translations. Word count 255/311 reproduced; frozen coverage test rerun (0.531, z 23.8). Images (DECODE reader accounts) not opened, so the transcription is not checked. B."
+    },
+    "summary": "No answer after 27 days: Iacopuccio is not [disposed] to come into Florentine service for less than first written; with great trouble Alderotti has held him; he will not [employ] a single horse; please answer [outright] and quickly, for Alderotti cannot hold out any longer.",
+    "clear_markup": "{}"
+   },
+   {
+    "doc": "R3766",
+    "label": "R3766, ASF Dieci di Balìa Responsive 8 no. 127, Il Guasto d'Aimone (Vasto), 1430 (month not settled)",
+    "transcription": "transcription_R3766.txt",
+    "decryption": "decryption_R3766.txt",
+    "reading": "reading_R3766.md",
+    "translation": "translation_R3766.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.933,
+    "cipher_words": 194,
+    "holes": 13,
+    "summary": "Iacopuccio messer (probably Jacopo Caldora) is courted by the ambassadors of the Pope and of the Duke of Milan; there is no finer company in Italy; he has resolved to serve the Commune of Florence with both his sons; his terms: two hundred lances paid in his lands in the Kingdom, captain general of the Commune with a thousand florins a month, a condotta of at least seven hundred lances and five hundred foot; the others offered the licence of the Queen of Apulia. The office's decipherment of the time (R3765) agrees nearly word for word.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2045 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-13",
+     "note": "Read reading_R3766.md and translation_R3766.md as Italian: L13-L21 (Iacopuccio messer resolved to serve Florence with both sons, terms of lances and a thousand florins a month) and L23-L29 (the licence of the Queen of Puglia; do not be surprised at the condotta) are coherent sentences with 13 holes in 194 words; recount 181/194 reproduced; frozen test rerun (coverage 0.586, 0 of 1000 shuffles at or above). Grade B, not A: R3766 is the letter the key was probably built from and was compared with R3765, so it is not an independent test of the key; R3765 and the images (DECODE reader accounts) were not opened, so neither the transcription nor the 'agrees with R3765' claim is checked."
+    },
+    "clear_markup": "{}"
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "Images: DECODE records 3765-3770, 5694 (reader account needed); not included. Il Guasto = Vasto: the sibling R3766 and its clear text R3765 write \"al guasto aimone\". The existing key 8 is unchanged. No separate reuse clearance is claimed for these records. Signs are given by shape names (GLYPHS.md).",
+  "key_evidence": "Gabbrielli's key 8 (DECODE R5694), transcribed twice and applied unchanged in a frozen test stamped (RFC 3161, DigiCert) before any letter was decoded: Italian word coverage 0.531 against a maximum of 0.117 over 1,000 shuffled keys (pass mark 0.35 and above all)."
+ }
+}

@@ -3,6 +3,8 @@
 Status: in progress. Not yet written up: no site page or README row. Read in part, or not read, with escalation steps still open (see its status below, Remaining gaps and Escalation). The status below is the contributor's.
 Next step (integration review, 24 Nov 2026; no page written): the gaps are workable from the online Estense images. Settle the 26 doubtful words of cc. 15-16 (K as o/u, the Z9 sign, the open ring) on the scan, make the blind second read of c. 15r, c. 15v from v09 and c. 16r, transcribe cc. 49v-50 and re-read c. 49r with the system Y key of `../capilupi1546/`, then add `## Escalation` and `## Transcription doubts`.
 
+c. 17r / 18r (lead 2163, Autografoteca Campori, Capilupi, cc. 17-19, postscript of 10 May 1545) is a cipher page with its own clear in this key (B. Dudout, issue #1884, 11 Dec 2026): use it to correct the key.
+
 Worked 3 Nov 2026 by WAINUT with AI language-model agents viewing the images. No human palaeographer has checked it.
 
 | Document | Status | Cipher words | As sense (A) | No restored or changed letter (C) |

@@ -63,9 +63,18 @@ and a fine figure, though of medium size; much intelligence and a very modest ma
 
 - Batch A. Image checked: https://gallica.bnf.fr/ark:/12148/btv1b9001034d/f60.item
 - Folio matches the report: yes; cipher present: yes
-- What we checked: f53r "Monseigneur", "Excellence ... le 19 du mois dernier"; codes with interlinear: "145.31.67.148.186.147.176" = Labbe Lomelini, "244.176.221" = Venise, "147.46.146.87 / 232.66.45.204" = l Isle de Tabarque, consistent with his Tabarka contents; f58v excerpt (princess of Parma) not compared; his key table not applied
+- What we checked: f53r "Monseigneur", "Excellence ... le 19 du mois dernier"; codes with interlinear: "145.31.67.148.156.147.176" = Labbe Lomelini (corrected from 186 on 12 Dec 2026, issue #1937), "244.176.221" = Venise, "147.46.146.87 / 232.66.45.204" = l Isle de Tabarque, consistent with his Tabarka contents; f58v excerpt (princess of Parma) not compared; his key table not applied
 - Verdict: **partly confirmed** (method key recovered based on adjacent plaintext, extent complete). The check is a sample, not a re-solution.
 - Notes: Interlinear decipherments on ff53r-54r, 57v, 58r-59r give most of the plaintext. Princess of Parma = Elisabeth Farnese (born Oct 1692, married Philip V 1714) - excerpt facts are historically right.
+
+## Verification 12 Dec 2026 (ajbeling, issue #1937)
+
+AI agents compared f. 53r (view 60) and f. 53v (view 61), 57 groups in nine runs (the Tabarka passage), with the Gallica images; no person checked the images. Lasry's files are left untouched. The fifth group of Lomelini is 156, not 186 (our own spot-check slip, corrected above; the figure is a long-tailed 5 like the 5 in 145). Observations about Lasry's reading, recorded as the reporter's:
+
+- Groups 244 244 give "pour-ve-ve"; his readable text has "pour**veue**" without a mark, so "pourveue" is an emendation (the second 244 a slip, or a second value).
+- A blotted-out group sits before "Genes"; the clerk's margin reads "a Genes", which supports Lasry's "[a]".
+- 232 is marked "ta?" in his key; 232 66 45 204 = Tabarque supports ta.
+- No key value changes.
 
 ## Verification 4, 23 Oct 2026
 

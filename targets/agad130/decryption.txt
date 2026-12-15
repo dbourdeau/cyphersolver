@@ -1,0 +1,11 @@
+# Decryption of transcription.txt with the grille of key.tsv (decode_grille.py), unedited.
+# One line per grille position: the cells under the holes, row by row, one cell per token.
+# The joined line after each block removes the spaces. "·" = a hole with nothing written (verso (15,15)).
+recto position 0: L e s C o u x s d e P c t e r r b s u r o a t d e B e r l i n, n' a c c o r d e n t l a P e u r a l i t é q u e p o u r l e s r a s o e c o n o m i q u e s d l e s
+recto position 2: ? D e c l a r a t i o n s d e g u e r r e, e t t o u s l e s a u t t e s o b j è t s p o l i t i q u e s, d o i v e n t a v o i r l' u n a n i m i t é. M a l g r é c
+recto position 1: e s l t e s c r i p t i o n r l e Q o i p e r s i s te à e a e. r c e r l a P l u r a l i t é s a n s e x c e R t i o n, e t n e v e u t a c c e p t e r a u c u n ?
+recto position 3: a n c X i e n s J m p o t s m a i s l e s n o u v e ae u x, l' à u g m e n t a t i o n d a n s l e m i l i t a j r e, l e s i r a i t é s, ? e s d l l i a n c e s, l e.
+recto joined: LesCouxsdePcterrbsuroatdeBerlin,n'accordentlaPeuralitéquepourlesrasoeconomiquesdles?Declarationsdeguerre,ettouslesauttesobjètspolitiques,doiventavoirl'unanimité.MalgrécesltescriptionrleQoipersisteàeae.rcerlaPluralitésansexceRtion,etneveutaccepteraucun?ancXiensJmpotsmaislesnouveaeux,l'àugmentationdanslemilitajre,lesiraités,?esdlliances,le.
+verso position 0: r e s t r l c t i o n, e t U o n s q a i t, q u e d e p u i s l e 15. me, b i e n D e s v o i x o n t é t é a c h e t b e s à r a i s o n, θ · 5 o o. d u c a t s u n e ?
+verso joined: restrlction,etUonsqait,quedepuisle15.me,bienDesvoixontétéachetbesàraison,θ·5oo.ducatsune?
+# Verso marks outside the grille (not decoded): (0,17)=e (1,16)=u (2,15)=l (3,2)=e. (11,16)=ı (15,11)=○

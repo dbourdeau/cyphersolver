@@ -1,0 +1,98 @@
+# Selected passages in English
+
+**Wilhelm Ludwig of Nassau to Johann and Georg of Nassau**
+
+Brackets retain uncertainty in the German evidence. Ellipses mark
+untranslated stretches.
+
+Noble and dear brothers, […] the sad death of my beloved father […]
+
+[…] my journey […] my affairs […] [possible] […] [may bring order] […] Ernst Casimir […] for some time yet at The Hague
+[…] on account of […] affairs […] [as Your Dilections may see from the reply of His Princely Dilection?]
+[…] [probably territorial assemblies] […] [probably my presence in these difficult circumstances was deemed necessary]
+[…] [probably not only my frontier districts, but also the whole countryside]
+[…] [may expect an invasion by the enemy daily]
+[…] the journey by [probably water]
+in winter […] [probably with evident danger to life or limb] […] [possibly with Ernst Casimir] […] at the beginning
+[probably or] middle of February […] [possibly resolve to set out] […]
+
+[…] for my part I am content that Your Dilections should open the
+[probable will] at the appropriate time and take it into deliberation
+[when I arrive]. Also attend to [the government of the territory]
+and the administration of all other affairs as before […]
+
+[…] [if an exceptional matter should arise that you would be reluctant
+to take on without my prior knowledge], [you] can inform me, so that I may decide
+and write Your Dilections my [probable opinion] […]
+[to whom I entrust all this as a brother] […]
+[I commend you and yours to the Almighty] […]
+
+Dated [unread K] at Grol, 30 October 1606.
+Wilhelm Ludwig, Count of Nassau.
+
+[Postscript] […] [probably arrived here] […] [probably was taken ill] […] [concerning neutrality at Cleve] […] Moritz […] but when the enemy […] [probably assent to neutrality if and when the archduke does the same] […]
+
+
+## German reading of the will and administration passage
+
+Bold marks text read from cipher. A question mark inside brackets
+marks a proposed reading. Punctuation is editorial.
+
+> **ich** an meinem orth zu **[?freden]**, daß E. L. L. das
+> **[?testament]** zu gebürlicher zeit **[?eroffenen]** und da selbige
+> bey **[?meiner ankonft]** in berathung nehmen, auch die
+> **[?landsregiervng]** und verwaltung aller andern **Sachen** wie
+> bishero besorgen, und da [?über das] etwas **[?extraordinaris]**
+> […] [?E. L. L.] ohn mein **[?vorwissen]** es an zu nemen
+> [?beschwehren theten, ereugnen möchte] […]
+> **[?Sie] mich** verstendigen, damit **ich mich** […]
+> **[?resolviren]** und E. L. L. meine **[?meinunge zu]**
+> Schreiben möge […]
+
+The photographed passage begins in frame 4 around y=1120 and
+continues through y=1300. The [reading notes](frame04-reading.md)
+give the image coordinates for individual groups and the
+[decoding output](frame04-replay.txt) records the unresolved letters.
+
+## German reading of the postscript through the departure passage
+
+> […] [?an] **[?kommen]** […]
+>
+> […] zu **[?marchiren]** […]
+>
+> **[?gantzen] K [?alhie angelangt]** [?gewest, daß] **Moritz** [?die]
+> **[15 cipher signs]** […]
+>
+> […] **[?gelegen]** [?nit haben] **[9 cipher signs]** [?können] […]
+>
+> […] und mit […] **[?kranckheit]** [?vberfallen worden], [?dar bey] […]
+>
+> […] **K** […] [?ich] **[?consvmiren]** [?wil], [?und ich]
+> **[?derhalben]** […] **K gie [?vfzvbrechen]**
+
+Each block follows a line of frame 4, from y≈1384 to y≈1508.
+The three instances of **K** are copied as written. **gie** is the
+letter-by-letter decoding of three signs and has no secure reading
+as a word. The manuscript sequence leaves open who arrived, who
+fell ill, and whether the writer is the subject of the departure
+clause. See the [reading notes](frame04-reading.md) and the
+[decoding output](frame04-replay.txt) for individual signs.
+
+## German reading of the neutrality passage
+
+> **[?nevtraliteit]** bey **Cleve** [?belangt], haben **Moritz** es
+> **[4 cipher signs]** [?bey] **[7 cipher signs]** und **[?ich]**,
+> aber als **Feindt** […]
+>
+> **[4 cipher signs]** [?dar bey] […] **[?nevtraliteit]** da und
+> wan […] der **[?ertzhertzog]** den gleichen [?thun wirt],
+> bewilliget [?ist] […]
+>
+> und **[unresolved title] [?Johann the Elder]** [?eingehendiget] […]
+
+The groups follow the final lines of frame 4. The comma after
+*wirt* is editorial. The reading suggests assent conditional
+on the archduke doing the same. The gaps leave the parties'
+exact commitments and what was handed over uncertain. See
+the [reading notes](frame04-reading.md), [vocabulary comparisons](vocabulary-signs.md),
+and [decoding output](frame04-replay.txt).

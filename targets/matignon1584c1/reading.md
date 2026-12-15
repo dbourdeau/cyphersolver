@@ -1,7 +1,7 @@
 # BnF fr. 15568 ff. 151r-152r — Matignon's Cipher-1, 1584 — reading (read in part)
 
 Images: Source gallica.bnf.fr / BnF (ark:/12148/btv1b9063927n). Gallica view = folio + 8
-(f. 151r = view 159 right half, f. 151v = view 160 left, f. 152r = view 160 right, endorsement f. 153 = view 161).
+(f. 151r = view 159 right half, f. 151v = view 160 left, f. 152r = view 160 right, endorsement f. 152v = view 161 lower panel).
 
 Key: Tomokiyo's Matignon's Cipher-1 table (cryptiana, henryiii.htm), extended on the development lines (key.tsv).
 Transcription: two independent passes for every line (texts/r_pass1, r_pass2, v_pass1, v_pass1_V16-29, v_pass2;
