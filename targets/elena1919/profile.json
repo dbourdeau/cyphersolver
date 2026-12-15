@@ -1,0 +1,264 @@
+{
+  "schema_version": 1,
+  "target": "elena1919",
+  "title": "Telegram 370 to the Organising Bureau in Moscow, 10 November [1919] · catalogue 9613",
+  "documents": [
+    {
+      "id": "370",
+      "read": "not read",
+      "shelfmark": "Central State Archives of Public Associations and Ukrainica, Kyiv, TsDAHOU, f. 1, op. 18, spr. 31, fol. 14 (also numbered 15), viewer image 25",
+      "date": "10 November [1919]",
+      "year": 1919,
+      "country": "Ukraine",
+      "route": "Cavalry division headquarters to the Organizational Bureau of the Central Committee, Moscow",
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No plaintext counterpart located for 370. The manuscript on image 19 is for telegram 974."
+      },
+      "length": {
+        "tokens": 80,
+        "distinct": 44,
+        "unit": "mixed",
+        "measured": true,
+        "file": "validation.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://e.tsdahou.archives.gov.ua/static/files/106/1064008.jpg",
+        "corrections": 6,
+        "image_quality": "fair",
+        "notes": "Recollated five digits and the П of КАПЯЦ-. Pairs cross triples. The count includes separators, a damaged pair, four numeral letters and one unresolved prefix. The proposed missing position at the last edge is editorial."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "Елена. Two-digit homophones run across the printed groups. 08 divides words. A separate letter row spells figures. The full table also has suffix and phrase codes.",
+    "symbol_kind": "digits and letters",
+    "digit_groups": {
+      "width": "2",
+      "separation": "mixed"
+    },
+    "distinct_symbols": 44,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true,
+      "kinds": [
+        "word parts",
+        "phrases"
+      ]
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "random",
+    "word_division": "separator symbol"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "A period key and a different telegram with its own handwritten reading survive. No copy or previous reading of 370 was found. See PRIOR_ART.md."
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context",
+      "known plaintext",
+      "key from archive"
+    ],
+    "attack": "key from archive",
+    "human_role": "Submission by Craig Vander Galien. No maintainer grade recorded.",
+    "models": [
+      "OpenAI Codex (transcription, key comparison, reading, translation and tests)",
+      "Google Gemini (internal blind transcription, key audit and matched controls)"
+    ],
+    "tools": [
+      "Python and Pillow",
+      "Cyphersolver replay and Russian adapter from kravtsov1919"
+    ],
+    "first_date": "2026-12-14",
+    "last_date": "2026-12-14"
+  },
+  "solution": [
+    {
+      "date": "2026-12-14",
+      "kind": "literature search",
+      "what": "Checked the survey, catalogue, published collections and cipher indexes. Prior solution remains unknown.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "transcription",
+      "what": "Transcribed the six strips and separated the last two before matching a key. Copied the neighbouring telegram separately.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "key from source",
+      "what": "Aligned the place names in telegram 974 with its handwritten decipherment. Matched the pairs to Елена in file 48. Fixed 95 as е from the forward row using the opening strips of 370.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "control",
+      "what": "The last strips yielded no complete dictionary word. The first long word matches nine letters of the inferred eleven-letter stem. The comparison with that stem is retrospective.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "transcription",
+      "what": "Compared all numeral impressions after testing. Changed five readings in the first four strips and marked an uncertain position at the start of the last.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "transcription",
+      "what": "Internal blind recollation agreed on every visible digit and corrected КАПЯЦ-. Image 33 of file 48 also gives 95 = е on the inverse. No lookup changed.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "control",
+      "what": "The key gives plausible words under a fixed-length shuffle test allowing single-digit changes. The proposed changes themselves have no clear copy.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "reading",
+      "what": "Two Russian words and two numbers are exact. All five words needing one-digit repairs remain holes. The proposed order depends on them.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "recovered",
+    "key_file": "KEY.tsv",
+    "method": "read after matching with key from external sources",
+    "method_basis": "Place names in a separate glossed telegram identify the two-digit system. The archival table survives in another file. Its literal output alone does not give a coherent sentence.",
+    "key_evidence": "Елена, TsDAHOU 1/18/48, images 23, 29, 33 (inverse 95 = е), 35, 38 and 39. Compare the independent number row and the first strip of 370.",
+    "contribution": [
+      "transcription",
+      "decipherment with ambiguous key"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-14",
+      "model": "ru-stomoniakov-wiki",
+      "file": "validation.tsv",
+      "verdict": "too short",
+      "notes": "Whole cipher without sense repairs. The Russian adapter preserves the validation length threshold. The separate internal test is described in NOTES.md."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-14",
+        "note": "AI-assisted key match, transcription and conjectural interpretation."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "date": "2026-12-13",
+        "note": "Located telegram 370 and identified the pair of witnesses to 974."
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "date": "1919",
+        "source": "TsDAHOU, f. 1, op. 18, spr. 48, images 23, 29, 33, 35, 38, 39, and spr. 31, image 19.",
+        "note": "Unidentified compilers of the Елена key and the decipherer of telegram 974."
+      }
+    ],
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "replay.py counts exact cipher words and numeral groups in raw.tsv. All restorations, the unresolved prefix and the final three units are holes. No clear text or comparison telegram enters the count.",
+    "fraction_read": 0.307692,
+    "texts": [
+      {
+        "doc": "370",
+        "label": "Telegram 370 to Moscow",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "tape.txt",
+        "decryption": [
+          "strips.tsv",
+          "raw.tsv"
+        ],
+        "reading": "ru.md",
+        "translation": "en.md",
+        "cipher_markup": "⟦⟧",
+        "summary": "Possible order from the Revolutionary Military Council of the 12th Army restricting passage across the front. The council, army, division, verb and preposition all require repairs.",
+        "note": "Exact units are штабом, Б = 9, ИФ = 12 and фронт. All restorations count as holes. The clear heading is excluded.",
+        "cipher_words": 13,
+        "holes": 9,
+        "read_share": 0.307692
+      }
+    ],
+    "gaps": [
+      {
+        "item": "370.1",
+        "blocker": "too-short",
+        "detail": "КАПЯЦ- has an unknown function and extent. The pencil Капец gives no secure expansion."
+      },
+      {
+        "item": "370.3",
+        "blocker": "too-short",
+        "detail": "33 gives щ. Either 63 or 39 could give и. No corrected copy."
+      },
+      {
+        "item": "370.5",
+        "blocker": "too-short",
+        "detail": "13 gives а. The second occurrence suggests с, but no parallel confirms 16."
+      },
+      {
+        "item": "370.6",
+        "blocker": "too-short",
+        "detail": "33 gives щ again. No parallel confirms the proposed и."
+      },
+      {
+        "item": "370.8",
+        "blocker": "too-short",
+        "detail": "80 to 86 or 89 to 79 gives a different verbal aspect. No parallel settles which."
+      },
+      {
+        "item": "370.9",
+        "blocker": "too-short",
+        "detail": "23 gives ч. Through requires з, for example 26. No corrected copy."
+      },
+      {
+        "item": "370.11",
+        "blocker": "too-short",
+        "detail": "Both 46 pairs give я. The proposed в twice would require a different value or two changes in one word."
+      },
+      {
+        "item": "370.12",
+        "blocker": "illegible",
+        "detail": "The last tape starts with a cut 7 followed by 4. The extent of the preceding loss is unknown."
+      },
+      {
+        "item": "370.13",
+        "blocker": "too-short",
+        "detail": "A final И may stand for 1 or a clear conjunction. No continuation survives on this form."
+      }
+    ]
+  }
+}
