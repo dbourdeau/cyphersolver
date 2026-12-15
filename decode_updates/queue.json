@@ -17605,6 +17605,71 @@
   },
   "dresden1913": {
    "skip": "not a DECODE record: a WWI Cipher Repository message (NARA RG 242 T1022 roll 1126 frame 41); no DECODE record carries it"
+  },
+  "cotta1453b": {
+   "writeup": null,
+   "key": {
+    "file": "targets/cotta1453/key_albertoni97_f48r.tsv",
+    "lang": "IT",
+    "how": "Pietro Cotta's key of 8 March 1453 (Cremona, ms. Albertoni 97 f. 48r) as transcribed and frozen-tested on R5495 in targets/cotta1453; the letters were paired to it by signature, key applied unchanged"
+   },
+   "cite": null,
+   "fields": {},
+   "records": {
+    "R5437": {
+     "decode_status": "N/A",
+     "proposed": "N/A",
+     "note": "14 Dec 2026 (PR #2306, Andrew Beling with AI agents): decoded, not read. The letter is signed in clear 'Idem [fidelissimus] servitor + Petrus Cotta manu propria' and was paired by that signature to Pietro Cotta's key of 8 Mar 1453 (Cremona, Albertoni 97 f. 48r), the key settled and frozen-tested on R5495 (targets/cotta1453), applied unchanged, so this is not a fresh test. Strict per-document share 0.379 (words read without change); passages only, no sentence-level reading. No page yet (the target is in progress); files in targets/cotta1453b.",
+     "reading": null,
+     "reading_not_needed": true,
+     "sent": false
+    },
+    "R5443": {
+     "decode_status": "N/A",
+     "proposed": "N/A",
+     "note": "14 Dec 2026 (PR #2306, Andrew Beling with AI agents): decoded, not read. The letter is signed in clear 'Idem [fidelissimus] servitor + Petrus Cotta manu propria' and was paired by that signature to Pietro Cotta's key of 8 Mar 1453 (Cremona, Albertoni 97 f. 48r), the key settled and frozen-tested on R5495 (targets/cotta1453), applied unchanged, so this is not a fresh test. Strict per-document share 0.588; passages only. R5443 is a copy of R5499 (cart. 1598, catalogue 2631): decoded with the same key from two independent blind transcriptions the two agree on 601 of R5443's 817 decoded letters (73.6%). No page yet (the target is in progress); files in targets/cotta1453b.",
+     "reading": null,
+     "reading_not_needed": true,
+     "sent": false
+    },
+    "R5444": {
+     "decode_status": "N/A",
+     "proposed": "N/A",
+     "note": "14 Dec 2026 (PR #2306, Andrew Beling with AI agents): decoded, not read. The letter is signed in clear 'Idem [fidelissimus] servitor + Petrus Cotta manu propria' and was paired by that signature to Pietro Cotta's key of 8 Mar 1453 (Cremona, Albertoni 97 f. 48r), the key settled and frozen-tested on R5495 (targets/cotta1453), applied unchanged, so this is not a fresh test. Strict per-document share 0.370; passages only. No page yet (the target is in progress); files in targets/cotta1453b.",
+     "reading": null,
+     "reading_not_needed": true,
+     "sent": false
+    },
+    "R5467": {
+     "decode_status": "N/A",
+     "proposed": "N/A",
+     "note": "14 Dec 2026 (PR #2306, Andrew Beling with AI agents): decoded, not read. The letter is signed in clear 'Idem [fidelissimus] servitor + Petrus Cotta manu propria' and was paired by that signature to Pietro Cotta's key of 8 Mar 1453 (Cremona, Albertoni 97 f. 48r), the key settled and frozen-tested on R5495 (targets/cotta1453), applied unchanged, so this is not a fresh test. Strict per-document share 0.538; passages only. No page yet (the target is in progress); files in targets/cotta1453b.",
+     "reading": null,
+     "reading_not_needed": true,
+     "sent": false
+    }
+   }
+  },
+  "alessandrosforza1452": {
+   "writeup": "https://cyphersolver.com/alessandrosforza1452.html",
+   "key": {
+    "decode": "R2853"
+   },
+   "cite": null,
+   "fields": {
+    "sender": "Alessandro Sforza",
+    "plaintext_language": "Italian",
+    "cipher_type": "homophonic substitution with nomenclator elements (word signs, names, syllables) and nulls"
+   },
+   "records": {
+    "R5447": {
+     "decode_status": "N/A",
+     "proposed": "Decrypted",
+     "note": "Read with the key of 1 Aug 1452 'cum Illustri domino Alexandro Sfortia' in Cremona, Biblioteca Statale, ms. Albertoni 97 (DECODE R2853, PDF p. 55 right); frozen test passed in both blind arms. Italian, cipher postscript signed 'Idem A. Sfortia': Alessandro Sforza asks his lord for money and orders (recipient presumably Francesco Sforza, not named; date after 1 Aug 1452 only). One stretch ('con l[...]' in line 9) is not understood; two value signs (per, a) were fixed after the test. The repository's earlier ciphertext-only attempt on sign family E1 of cart. 1597 (PR 494) found no key.",
+     "reading": "decode_updates/decryptions/R5447.txt",
+     "sent": false
+    }
+   }
   }
  },
  "rauchhaupt1580": {
@@ -17760,5 +17825,14 @@
   "ambrosiana118": {
    "skip": "Not a DECODE record: Milan, Biblioteca Ambrosiana A 118 inf. f. 154r (catalogue 1347, no decode_ids); nothing to queue."
   }
+ },
+ "lematin1895m": {
+  "skip": "Not a DECODE record: two newspaper notices (catalogue 9646-9647) from the BnF OCR collection; no DECODE or HCPortal record matches them (catalogue vetting 13 Dec 2026), so there is nothing to correct or add."
+ },
+ "lematin1895l13": {
+  "skip": "Not a DECODE record: two newspaper notices (catalogue 9659-9660) from the BnF OCR collection; no DECODE or HCPortal record matches them (catalogue vetting 13 Dec 2026), so there is nothing to correct or add."
+ },
+ "lematin1897jules": {
+  "skip": "Not a DECODE record: two newspaper notices (catalogue 9661-9662) from the BnF OCR collection; no DECODE or HCPortal record matches them (catalogue vetting 13 Dec 2026), so there is nothing to correct or add."
  }
 }

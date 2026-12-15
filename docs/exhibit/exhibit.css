@@ -5,18 +5,18 @@
 /* Shared display cases and controls */
 body {--x-rim:color-mix(in srgb,var(--gold) 34%,var(--rule));--x-glass:linear-gradient(118deg,color-mix(in srgb,#7ea8ca 9%,var(--bg2)),var(--bg) 95%)}
 body .x-cap {display:block;color:var(--gold);font:600 .75rem/1.5 var(--ui);text-transform:uppercase;letter-spacing:.15em}
-body .x-button,body .x-switch button,body .x-quick,body :is(.x-facets,.x-chapters,.x-sky,.x-network,.x-reader) select {
+body .x-button,body .x-switch button,body .x-quick,body :is(.x-facets,.x-chapters,.x-network,.x-reader) select {
   appearance:auto;background:var(--bg2);border:1px solid var(--x-rim);border-radius:5px;color:var(--ink);padding:.64rem .86rem;
   cursor:pointer;font:500 .875rem/1.3 var(--ui);text-decoration:none;max-width:100%;min-width:0
 }
 body .x-button:hover,body .x-switch button:hover,body .x-quick:hover,body .x-switch button[aria-pressed=true]{color:var(--gold);background:color-mix(in srgb,var(--gold) 11%,var(--bg2));border-color:var(--gold)}
 body .x-primary,body .x-primary:hover{background:var(--gold);color:var(--gold-ink);font-weight:650}
 body .x-switch{display:inline-flex;flex-wrap:wrap;gap:.25rem}
-body .x-toolbar,.x-rhead,.x-filmtools,.x-skyhead,.x-play{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem;margin:1rem 0}
+body .x-toolbar,.x-rhead,.x-filmtools,.x-play{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem;margin:1rem 0}
 body .x-switch[hidden],body .x-off,body .x-grid[hidden],body .x-feature[hidden],.x-index li[hidden]{display:none!important}
 body .x-etch{display:block;width:100%;height:100%;color:#f7c985;background:radial-gradient(ellipse at center,hsl(var(--tint) 34% 24%),#091422 90%)}
 body .x-cover{display:block;width:100%;overflow:hidden;background:var(--bg)}
-body :is(.x-cover,.x-thumb,.x-menu a,.x-letter,.x-caseart,.x-mini,.x-starlink)>img,body .x-related a>img{margin:0;width:100%;height:100%;object-fit:cover;border:0;border-radius:0;filter:sepia(.12);transition:transform .6s ease}
+body :is(.x-cover,.x-thumb,.x-menu a,.x-letter,.x-caseart,.x-mini)>img,body .x-related a>img{margin:0;width:100%;height:100%;object-fit:cover;border:0;border-radius:0;filter:sepia(.12);transition:transform .6s ease}
 body :is(.x-tile,.x-gallery a,.x-letter):hover .x-cover img{transform:scale(1.045)}
 body .x-thumb{display:block;width:78px;height:56px;float:left;overflow:hidden;border-radius:3px;margin-right:.85rem}
 body .x-related{margin:3rem 0;padding:2rem 0;border-block:1px solid var(--x-rim)}
@@ -50,4 +50,4 @@ body #sres .sr:has(.x-thumb){display:block;min-height:80px;overflow:auto}
   body .x-related a small{margin-top:0}
   body .x-switch button,body .x-button{font-size:.8rem;padding:.68rem .6rem}
 }
-@media(prefers-reduced-motion:reduce){body :is(.x-cover,.x-thumb,.x-menu a,.x-letter,.x-caseart,.x-mini,.x-starlink)>img{transition:none}}
+@media(prefers-reduced-motion:reduce){body :is(.x-cover,.x-thumb,.x-menu a,.x-letter,.x-caseart,.x-mini)>img{transition:none}}
