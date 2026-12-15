@@ -1,28 +1,66 @@
-# DJIM / Dshin · Berlin to Moscow, February and March 1921
+# DJIM / Dshin · Berlin and Moscow, December 1920 to March 1921
 
-**Status: read in part. Key recovered from ciphertext-only.** In no. 1314
-the writer describes acting on Moscow’s instructions. The clearest
-sequence, *нам делать все необходимое для* (“for us to do everything
-necessary for”), comes just after the reference to horses. The Kopp
-block without a serial number says work is held up and mentions a
-bureau, a newspaper, Russia and a hospital.
-In no. 91 Kopp mentions marks and the Berlin cash office. No. 74 gives
-only a thin partial decode.
+**Status: read in part. Key recovered from ciphertext-only.** In no. 785 the writer suspects that someone can read the mission’s traffic without the key. He proposes using DJIM. The intercept establishes his concern alone.
 
-| Document | State | Columns × rows | Sure words | Holes |
-|---|---|---:|---:|---:|
-| [1314 · 6856](https://cyphersolver.com/solve/6856.html) | read in part | 21 × 19 | 21/58 | 37 |
-| [Kopp block · part of 669](https://cyphersolver.com/solve/669.html) | read in part | 16 × 26 | 9/50 | 41 |
-| [74 · 9126](https://cyphersolver.com/solve/9126.html) | decoded, not read | 26 × 25 | 6/89 | 83 |
-| [91 · part of 669](https://cyphersolver.com/solve/669.html) | read in part | 17 × 25 + 5 pairs | 15/67 | 52 |
+| Wire · catalogue | Russian | English | Columns | Strict words | Holes |
+|---|---|---|---:|---:|---:|
+| [785 · 6722](https://cyphersolver.com/solve/6722.html) | [Cipher warning](785/ru.txt) | [Translation](785/en.txt) | 24 | 36/50 | 14 |
+| [786 · 6723](https://cyphersolver.com/solve/6723.html) | [Credit and instructions](786/ru.txt) | [Translation](786/en.txt) | 25 | 40/53 | 13 |
+| [3064 · 6872](https://cyphersolver.com/solve/6872.html) | [Foreign trade](3064/ru.txt) | [Translation](3064/en.txt) | 18 | 38/56 | 18 |
+| [1314 · 6856](https://cyphersolver.com/solve/6856.html) | [Visas and baggage](1314/ru.txt) | [Translation](1314/en.txt) | 21 | 29/58 | 29 |
+| [Kopp block 2 · part of 669](https://cyphersolver.com/solve/669.html) | [Work held up](Kopp/ru.txt) | [Translation](Kopp/en.txt) | 16 | 12/50 | 38 |
+| [74 · 9126](https://cyphersolver.com/solve/9126.html) | [Decoded, not read](74/ru.txt) | [Proposals](74/en.txt) | 26 | 6/89 | 83 |
+| [91 · part of 669](https://cyphersolver.com/solve/669.html) | [Berlin cash office](91/ru.txt) | [Translation](91/en.txt) | 17 | 17/67 | 50 |
 
-The three readings give **45/175** words (25.7%). Including no. 74 for
-comparison gives 51/264. Word divisions are estimates. The possible
-**first modern reading** claim covers only 1314 and the undated Kopp
-block, subject to the [limits of the search](PRIOR_ART.md). Period
-decrypts may survive.
+The six partial readings give **172/334** estimated words and figure places. Every bracket counts as a hole. The planned test of 91 failed. Its connected interpretation remains tentative. **No. 875 (6768) stays out, decoded, not read.** Interference left gaps in the Berlin wire of 30 December. The 29-column order failed its forecast at 1/10. Prior solution unknown.
+
+[One key and its evidence](key.tsv) · [All changed words](changes.tsv) · [Checks](tests/README.md) · [Prior art](PRIOR_ART.md) · [Replay](#reproduction-and-credit)
+
+## What changed in the four earlier texts
+
+The first four transcriptions and their orders stay fixed. Their strict count rises from 51 to 64 of 264. No previously counted word drops out.
+
+- **1314, 21 → 29.** *мною, визы, спецов, Остальные, были, курьерского, является, касается*. The phrase *визы для спецов* means “visas for specialists”. The following name is uncertain.
+- **Kopp, 9 → 12.** *Немецкое, делегировало, материал*. The last gives *Шлите материал* (“Send material”).
+- **74, 6 → 6.** No new whole word qualifies. For example, the new п in the possible *Лапинского* still leaves the initial missing.
+- **91, 15 → 17.** Craig Vander Galien reviewed the [earlier 15-word version](https://github.com/CraigVG/cyphersolver/blob/bbf4d330a812cfa1bc74083b31972a5ac0b74011/targets/djim1921/91/ru.txt) on 15 December 2026. Both copies now give *выполнение* (84 = п, 72 = н) and *задания* (24 = а). One previously blank word is now *[?Софии]*, still a hole. His review of these changes and the other six wires is pending.
+
+[changes.tsv](changes.tsv) compares every altered span, including service matter, rejected readings and the masking of weak signs in the three added texts. It normalizes the old х for separator 39 to `|`. [extent.tsv](extent.tsv) gives all spans. Positions start at zero.
 
 ## Documents and interpretation
+
+**18 December 1920, 785, Berlin to Chicherin.** [CAW-WBH I.301.8.660/6, pp. 29–30](https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=29).
+The writer has some grounds to think that the mission’s messages in one system *читаются здесь без ключа*
+(“are being read here without the key”). He will use only DJIM for the addressee and another system for a
+second person until the cipher is changed, and asks Moscow to do the same. A request about a passport for the
+Comintern follows. Brodovsky signs inside the cipher. Kopp signs in clear.
+
+Of the warning, *читаются*, *здесь* and *без* come straight from the key. *Ключа* has one wrong sign out of five
+(клича). The two words *[?некоторые] [?основания]* would require the weak 58 = н. The system
+name reads *максим* if the second figure of 13027 is a 3 and *максио* if it is an 8. The second system
+reads раиором. The name after it reads еежавы. Headings of [30 December](https://web.archive.org/web/20200703130939id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_7.pdf#page=5)
+and [7 January](../raion1921no946/NOTES.md) put RAION on messages to Lezhava, the deputy commissar for foreign trade. That is
+the ground for *Районом* and *Лежавы*. The message shows what the writer believed. It does not show who was
+reading, or that anyone was.
+
+[Figures](785/cipher.txt) · [Pairs](785/pairs.tsv) · [Literal](785/literal.txt) · [Russian](785/ru.txt) · [English](785/en.txt)
+
+**18 December 1920, 786, Berlin to Chicherin.** [Same file, pp. 30–31](https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=30).
+A group with offices in Berlin and Prague has waited two months for an answer. It asks for credit through Kopp and
+for instructions. Without an answer by 1 January it will have to stop work. The text does not say what the offices did.
+
+The copy address reads *с.алину*. The sign in the gap is 28, elsewhere a stop. The same 28 stands for т in *работу* near
+the end, and 27 is т. *Сталину* is therefore likely, with one letter supplied. The address alone cannot establish receipt or a role for Stalin. The signature reads *карпо?скии*, with one sign lost. *Карповский* is the simplest
+completion. This person has not been identified.
+
+[Figures](786/cipher.txt) · [Pairs](786/pairs.tsv) · [Literal](786/literal.txt) · [Russian](786/ru.txt) · [English](786/en.txt)
+
+**7 February 1921, 3064, Moscow to Brodovsky.** [CAW-WBH I.301.8.663/2, pp. 78–79](https://web.archive.org/web/20200706011032id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_663_2.pdf#page=78).
+Chicherin’s message relays four short ones apparently from the foreign trade commissariat. One names Krasin and two clearly name Voikov. A third attribution to Voikov needs repair. Two ask for repetition, one because the cipher is unclear. One notes a receipt. The last turns down an offer as too small and asks about
+buying a number of Mercedes passenger cars with spare parts, their price and delivery time. *Мерседес* is exact.
+No purchase is shown.
+
+[Figures](3064/cipher.txt) · [Pairs](3064/pairs.tsv) · [Literal](3064/literal.txt) · [Russian](3064/ru.txt) · [English](3064/en.txt)
 
 **18 February, Dshin 1314.** [CAW-WBH I.301.8.663/2, pp. 12–13](https://web.archive.org/web/20200706011032id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_663_2.pdf#page=12).
 Toruń 1178, Berlin relay 250. The clear closing reads *Brodowski*.
@@ -92,7 +130,7 @@ A separate check compared aligned shapes, using the dates to identify
 the clusters and a classifier trained on agreed examples. The revised
 edition takes Claude’s call when the shape check agrees and falls back
 to the initial rule otherwise. That combination was chosen after
-decoding. Both versions give the same strict words.
+decoding. Both versions gave the same strict words under the earlier key.
 
 OpenAI Codex checked fresh shuffled crops before seeing the comparison.
 All three readers agreed on 28 changed digits. On the other four,
@@ -116,64 +154,32 @@ others in no. 91. Count only digits in complete routed pairs and hold
 36144 fixed. This comparison is exploratory. No forecast changed. The
 original planned test of no. 91 still failed.
 
-## What counts as a word
+## How to read the key and count the words
 
-The literal files give the corrected key output, including errors, service
-marks, stops, address and closing. Sign 39 appears to mark a separation,
-especially around names. The literal replay retains its original х token.
-All 40 occurrences in the first three dispatches fall in service
-spans. No. 91 adds 24, including four doubled runs. Sign 20 supplies
-lexical х, as in *необходимое* and *всех*.
-A question mark takes one position for an absent, incomplete or
-unassigned pair. Word spaces and punctuation in
-the readings are editorial. Angle brackets enclose clear matter,
-abridged and normalised. The Russian keeps *лошадеи* with и for й.
-Every [?word] is a hole, including a proposed name, a repair, a short
-word or a literal word too weak to count. […] leaves one proposed word
-open. The English brackets follow the uncertain spans, sometimes in a
-different order. No. 74 uses the joined form *повидимому* of the proposal.
+The 35 initial values from 1314 and seven more from the corrected Kopp block all agree with the later reconstruction. Another 28 assignments came from the ciphertext fit of Brodovsky’s no. 1235 (catalogue 6919). The December fit added 15 proposals after correction. Of 41 earlier guesses for letters under previously blank signs, 25 agree with this reconstruction, against a mean of 2.29 for shuffled assignments. This [comparison](tests/sister.tsv) includes weak proposals and inherited values. It measures consistency. The later search used earlier values as a starting point.
 
-The [extent table](extent.tsv) aligns every span, including service
-material, to zero-based positions. Only estimated prose spans enter the
-denominators. A counted word has at least three letters, agrees exactly
-with the proposal and the unedited key output, and uses only signs seen
-at least twice in that dispatch’s development figures. It must still
-read after withdrawing its own votes and rebuilding the relevant table.
-The test excludes two February proposals (07, 32) and two Kopp
-proposals (60). Neither 53 nor 54 earns credit on the typescript.
-Both instances of *что* on 1314 retain 54 = ч, supported across the
-handwritten copies. In block 2, *Работа* and *Россию* now have 33 = р
-in place of 53 and 35. In *больницу*, 34 gives и in place of 54 = ч.
-The resulting nine words are *Работа, тормозится, даже, бюро, газеты,
-Россию, шлите, больницу, пока*.
+[key.tsv](key.tsv) lists every pair. Each wire column gives votes **for/against** the displayed value. A dash means no vote. A vote is an aligned letter or service mark in the proposal, including doubtful words. Incomplete pairs, question marks and proposals of unequal length give no vote. “Occurrences” also counts complete pairs with no proposed letter. An underscore is unassigned. Votes against an open sign are unresolved suggestions. The last column records earlier positions and proposals from 1235 separately, outside the totals. These are observations from a related fit, with no claim that all of 1235 uses this table.
 
-No. 91 supplied no votes. In addition to the frequency test, both
-transcriptions must yield the same word. Fold й to и when comparing
-*берлинской* with literal *берлинскои*. Withhold every word with 53 or
-54 and retain the original exclusions for weak source assignments
-07, 32, 35 and 60. Sign 35 has disappeared. The exclusions cover *если*
-and the proposed names
-*Шпильрейну* and *Гильгера*. The two copies give *имеются* and *имсются*,
-so neither gets credit. The 15 accepted words, in order, are *выдал,
-марок, нынешнем, берлинской, кассы, невозможно, быстрое, исполнение, важным,
-вас, кассы, умоляю, вас, всех, для*. The blocked gaps allow a partial
-reading at this share. The basis is the connected cash-office passage
-and appeal, with every supplied word marked in both languages.
+- **Strong** means at least four agreements across at least two wires and at least three agreements per contradiction. **Supported** means a majority with agreement on at least two wires, counting the earlier evidence on 1235 where listed. That evidence includes a single ш suggestion at position 501 for 76, absent from its fixed key. On 785 all three 76s give ш. These grades apply to individual signs.
+- **Weak** 58 = н has four votes for and three against. No. 786 twice wants и and no. 91 wants я. **Weak** 59 = е has only two votes and no Moscow test. Both give `?` in this edition. **Withdrawn** 70 = р came from two apparent 7s that read as 1s. Its remaining occurrences are in apparent numbers.
+- 39 appears to separate expressions and prints as `|`. 28 is a stop and 46 a probable comma. Sign 20 supplies lexical х. The historical tests retain their own encodings. The initial tables for the earlier forecasts are preserved in the [test records](tests/README.md).
+
+### Strict words
+
+The literal files preserve service matter, conflicts and one `?` per unknown pair. Word divisions are editorial. Clear wrappers appear in angle brackets. In the readings, `[?word]` marks a doubtful reading and `[…]` one unread word or number. Both count as holes. The English follows the same uncertainties, sometimes in a different order. The alphabet can fold ё to е, й to и, ъ to ь and э to е. The word divisions and service spans of both editions remain fixed.
+
+Each unbracketed word must agree exactly with the literal letters. Replay removes its own proposals and requires two agreeing votes and a majority for each sign elsewhere. A sparse sign may use the separately listed evidence from 1235. For the four earlier messages, a sign occurring fewer than twice in the development portion of a wire also needs support on two other wires. The original three-letter minimum, doubtful identifications and the exclusion of 53 and 54 on the typescript remain. No. 91 must also agree on both transcriptions. For the three additions, short words count when they meet the letter test. The doubtful initial *л.* and system name *Максим* stay bracketed. Eleven of the holes on 3064 are numbers.
+
+Some words were already literal but depended on their own votes. Other wires now support 07 and 32 in *визы* and *были*, and 60 in *делегировало* and *материал*. The earlier proposal at 1314 position 151 was `?п??ов`. The bracketed reading *спецов* now has all six letters. No missing digit was supplied. Conversely the suggested *Карахана* in 91 gives *караоана*. Its second *берлинской* ends in ч. Both stay doubtful.
 
 ## How to reproduce the order
 
-The [partial table](key.tsv) has 35 initial values for 1314 and seven
-additions for March. The 42 assigned signs comprise 40 letter assignments
-spanning 27 letters, the apparent separator 39 (shown as `|`) and stop 28.
-I denotes inference and an underscore no assignment. The historical
-column preserves the old table for the tests. Use the expanded column
-for the corrected March texts. Counts refer to current complete pairs.
-Rows with all counts zero allow reconstruction of earlier results.
 The [orders](orders.json) give physical column numbers in transmission
 order. After the following cuts, take pairs in sequence, inserting the
 listed losses. Fill each column top down and read across rows. No key
 phrase, rule for generating the orders or complete paper table is known.
 
+- **785, 786 and 3064.** After dropping closing 68312, both 44358 indicators and opening 11340 respectively, count fields from one. Insert five unknown digits after field 131 on 786 and after 101 on 3064. Drop the final unpaired digit on 785 and 786. This yields 312, 357 and 340 pairs. The check on 786 ends in 358. Its last position is uncertain. The received index is left blank (a dash) on these three. The field and digit addresses preserve the cut through a pair.
 - **1314.** Number fields from zero, including both 87399 checks. Omit
   the checks and the second 10143 (field 72). Allow five unknown digits
   each at 100, 109 and 110. Drop two terminal zeros. At plaintext
@@ -199,7 +205,7 @@ phrase, rule for generating the orders or complete paper table is known.
   Position 263 is a conjectured break in a damaged field. No word relies
   on restoring it.
 
-In each pair file, pt, row, col, rank, wire and received start at zero.
+In each pair file, pt, row, col, rank, wire and any numeric received indices start at zero.
 Rank is transmission order, wire includes losses and received skips
 them. A lost pair has received index −1. The first and last digit
 addresses give the field and one-based digit within it. In no. 91
@@ -219,8 +225,7 @@ majority of at least two development votes per sign in the proposed
 1314 text gave the first table. The Kopp proposal originally added ten values by
 the same rule. No. 74 used that table unchanged. With the same proposals
 and corrected figures, 35 and 59 vanish. All three р votes for 53 become
-33. A single ф vote cannot assign 53. The two 53s on no. 74 now give
-question marks. Sign 54 keeps its February value. The original vote gave
+33. A single ф vote cannot assign 53. The two 53s on no. 74 thus stayed open until December evidence supplied ф. Sign 54 keeps its February value. The original vote gave
 39 the token х. Its position around *москвы* in 1314 and *рурск?и* in 74
 suggests a separator. This later interpretation leaves the votes intact.
 
@@ -249,21 +254,15 @@ of 17/24, 16/22 and 21/22. There was no public registry freeze. The internal
 blind copy resolved no testable figure on 1314 or Kopp. On 74 it gave
 six hits, one miss and two unassigned signs in nine resolved positions.
 
+[The three added wires](tests/CAW.md) scored 18/20, 17/20 and 20/21 on the adopted figures. A first layout on 3064 failed at 10/21. The second layout had been recorded before release. An earlier census had seen the figures. No. 3064 was withheld from the key fit, and the fixed table ranked first of 200 against both shuffles and reassigned tables. The second copy of all figures agreed with 32 of 34 earlier letter proposals where the two copies differed. Both copies come from the same reception.
+
 ### No. 91
 
 The saved grid and order comparisons below describe the earlier figures.
 At position 172 the corrected 31 gives ы in *быстрое*, as does the
 earlier second transcription. The old 51 had no value.
 
-**Historical lead.** The corrected text gives *от | со?ии || аи?к?ехт*
-before the appeal and *ростовдон* and *шпильреину* later. Sophie
-Liebknecht asked for help with travel for Jan Spielrein in a
-[published letter](PRIOR_ART.md#no-91-and-the-possible-family-appeal).
-Reading her name would require a different initial, two unassigned
-signs in the surname and 53 = ф. The recipient’s name depends on weak
-60. The wire gives no first name for that person. Neither identification
-counts.
-
+**Historical lead.** No. 91 now gives *от | софии || аи?кнехт*. The second transcription gives *софчи*. The surname still needs a changed initial and a supplied letter. The earlier *цфеликсу* at position 12 has an unexplained initial ц. Neither name can be counted. Later *ростовдон* and *шпильреину* may suggest a connection with Sophie Liebknecht’s [request for travel assistance](PRIOR_ART.md#no-91-and-the-possible-family-appeal) for Jan Spielrein. The recipient and the link between the documents remain uncertain.
 
 **The planned transfer test failed** (p = .70 for shuffled refits, .06
 for randomized tables, 1.00 for dictionary coverage). The raw score per
@@ -291,14 +290,7 @@ as a sensitivity check. It cannot establish blindness. See the
 
 ### Fixed-order validation
 
-[Full validation](validation.json) uses every routed pair, including
-service signs and conflicts, retaining the historical х for 39. Unassigned
-positions and message boundaries interrupt four-letter windows. The
-four-stream score is −2.658 versus −3.721 for the best shuffled refit.
-The [pooled artificial control](control.json) is underdetermined
-(−3.769, refit z = 0.4). [Separately](separate.json), all four real
-dispatches pass. The controls fail for 1314, Kopp and 91 and are
-underdetermined for 74.
+[Full validation](validation.json) uses all seven messages at the stated orders. It includes wrong letters and stops. Gaps, separators, commas and boundaries interrupt four-letter windows. The real score is −2.445 against −3.733 for the best shuffled refit. The [artificial control](control.json) fails at −3.798. [Each wire](separate.json) passes. The artificial controls are weak on 785 and 3064, underdetermined on 1314 and block 2, and fail on 74, 91 and 786.
 
 The original three-stream score was −2.628 against −3.595. Its
 artificial control **also passed** (−3.681, z = 3.1). The validator
@@ -310,13 +302,29 @@ alone cannot establish a reading.
 - 1314 opening (p. 12, row 1) - read: 80147 and 60123. Checked: image, decode, transcription. Both first readers give 80147. The catalogue has 80747 and 60129. The long diagonal 7 differs from the central 1, and the final digit of 60123 resembles the 3 of 13793.
 - 1314 fields 16 and 22 - read: 4?271 and ?6668. Checked: image, decode, transcription. The first contains a dot. At the second, one copy reads 06668 and the blind reader saw 0668. The crowded line leaves the leading digit uncertain. The strict readings лошадеи and нам depend on the 66 and 68 of this cut. The blind copy supplies no confirmation there.
 - 1314 repeated 10143 and fields 100, 109, 110 - read: keep both copies in the transcript and mask the three short fields for replay. Checked: image, decode, transcription. The forms 1807., 8440 and .9?41 have no secure placement of all digits. .9141 and .9241 have both been proposed.
-- Kopp 27?40 and interruptions - read: keep the overstrike and all three breaks. Checked: image, decode, transcription. The blot could hide 4, giving an unassigned 74. The word “interference” below 14080 75548 does not give a loss count. The slight space in 0 1328 is closed.
+- Kopp 27?40 and interruptions - read: keep the overstrike and all three breaks. Checked: image, decode, transcription. The blot could hide 4, giving 74, now assigned е. The word “interference” below 14080 75548 does not give a loss count. The slight space in 0 1328 is closed.
 - Kopp 53 and 54 - read: [twelve positions rechecked](Kopp/alternatives.tsv). Checked: image, decode, transcription. Seven initial 5s become 3s. The third digit of 75548 at line 4 group 4 could be 3. The readers split and the shape score is nearly tied. Keep 54 at position 129 with 34 open even though и fits. The clear 54 at 305 also stays, although the proposal has и.
 - 74 p. 73 - read: retain ?2650, ?1661, 442??, ?0894, 573?7, 080750 and ?0145. Checked: image, decode, transcription. The opening is a check. The blind copy favours 91661, 44280, 80894 and 57137. The last contradicts a forecast. A dot precedes 0145. The anomalous six figures do not establish the size of the gap.
 - 74 p. 74 - read: retain ?0683, 0?480, 713?6, 844?2 and 8?342. Checked: image, decode, transcription. The blind copy favours 80683, 01480, 71376, 84462 and 81342. A joined 14, an overwritten 9 and a possible 4 under 6 explain three doubts. See the [first calls and alternatives](tests/blind.tsv). The literal replay preserves the earlier masks.
 - 91, repeated run - read: 55132 through 17121, then 55132 through 17122. Checked: image, decode, transcription. Both transcriptions give the different final digit. Replay keeps the second run. The second 55132 is over-inked. The first copy is clear, including both 5s. Without that support, losing one of the two development occurrences of 55 would cost *невозможно* and *важным*.
 - 91, retained fields 60, 91, 92, 122, 137 and 150 - read: 1313, 18??0, 7?156, 163, 423391 and 681420. Checked: image, decode, transcription. The second copy gives 7?136 and 681490. Missing digits, an overstrike, a blank after 163 and the two long fields prevent certain placement. The possible з of *визы* does not restore the word.
-- 91, two readings of the type - read: keep both copies separately. Checked: image, decode, transcription. After revision 14 retained groups differ, ten by 3 versus 5. The third digit of 14365 (line 6 group 9) is a tentative 3. Three readers favour it, with weak shape support for 5. No word depends on this choice. Field 67 reads 33429 or 33489 at an abstention. Fields 50–51 give 13 or 15 at position 415. Field 131 gives 34 or 54 at position 423. Neither repair counts.
+- 91, two readings of the type - read: keep both copies separately. Checked: image, decode, transcription. After revision 14 retained groups differ, ten by 3 versus 5. The third digit of 14365 (line 6 group 9) is a tentative 3. Three readers favour it, with weak shape support for 5. No strict word depends on this choice. Field 67 reads 33429 or 33489 at an abstention. Fields 50–51 give 13 or 15 at position 415. Field 131 gives 34 or 54 at position 423. Neither repair counts.
+
+- 13027 (785, field 2) - read: 13027; checked: image, decode, transcription; the second figure touches the 1 and can be taken for 8. The first copy had 18027. The same join occurs in 22132 on that line. *Максим* stays bracketed.
+- 59456 (785, field 21) - read: 59456; checked: image, decode, transcription; a small 0 stands above the 6. The 6 gives л in *Шифротдела*. The 0 gives no value.
+- fields 41, 58, 62, 64, 85, 89, 95, 110 and 114 (785) - read: 1 after 5, 8 or 0; checked: image, decode, transcription; the first copy had 7. No crossbar. The strokes join.
+- the remaining differences - read: see [all 38 fields and scan coordinates](tests/caw-digits.tsv), column adopted; checked: image, decode, transcription; the second copy is adopted except at fields 23 and 88 of 3064.
+- 32312 (786, field 32) - read: 32312; checked: image, decode, transcription; the first two figures are overwritten. With the 9 that ends field 31 it makes 93, the и of *директив*.
+- 42586 (786, field 119) - read: 42586; checked: image, decode, transcription; the fourth figure is overtyped and looks like 8. The weak suggestion 58 = н conflicts with the place where *официально* wants и, which is 57.
+- 61732 (3064, field 23) - read: 61732; checked: image, decode, transcription; the fourth figure can be 9. Two earlier copies have 3. 73 gives и in *поставки*.
+- 26?53 (3064, field 17) - read: 26?53; checked: image, decode, transcription; the third figure is overwritten. It falls in the number quoted to Berlin, so the text cannot decide.
+- 138?6 (3064, field 88) - read: 138?6; checked: image, decode, transcription; 1 or 6. It falls in a telegram number, so the text cannot decide.
+- 66803 (3064, field 97) - read: 66803; checked: image, decode, transcription; the 0 is faint on the right and can look like 1. 80 gives о in *возможность*.
+
+- 26631 (785, field 111) - read: 26631. Checked: image, decode, transcription. The 3 has an open top. Field 123 reads 24555. Two short upper flags favour 55 over 35 at its end.
+- 62323 and 72687 (786, fields 21–22) - read: take the raised 6 over 0 and raised 2 over the crossed digit. Checked: image, decode, transcription. Both corrected strokes are visible.
+- 26985 (3064, field 47) - read: 26985. Checked: image, decode, transcription. An angular second digit resembles an E but closes at the foot like 6.
+- 28465 (3064, field 32) - read: 28465. Checked: image, decode, transcription. The narrow lower loop resembles the last 8 in 71848. The alternative 29465 would leave the п of повторить unassigned.
 
 ## Remaining gaps
 
@@ -328,14 +336,21 @@ alone cannot establish a reading.
 - 91, unassigned signs and proposed connections - blocker: no-key-material. No original table or parallel text resolves the amount, rare signs, short words, address, names or travel instructions.
 - Unassigned pairs, weak signs and identifications - blocker: no-key-material. No historical key or clear copy resolves the rare signs, inner address, names, newspaper or wider interpretation of 74.
 
+- 785, nine wrong signs and one open sign - blocker: no-key-material. The figures are clear. No second reception or key sheet is known.
+- 785, second figure of 13027 - blocker: illegible. It decides between *максим* and *максио*.
+- 786, one lost field and wrong signs - blocker: illegible. 142 fields are copied, the text needs 143. The cut after 131 is the best placed, and nearby cuts give the same order.
+- 786, people and offices - blocker: no-key-material. The copy address and signature each need one letter supplied.
+- 3064, figures - blocker: no-key-material. Telegram numbers, dates and the number of cars need the originals or the key sheet.
+- 3064, lost field and doubtful figures - blocker: illegible. No other reception is known.
+
 ## Escalation
 
 - [x] siblings — Compared the Berlin intercepts, adjacent Polish sheets and M316 group runs. Dshin 1305 failed the contact test. The next Nauen page after 74 carries PALLADA.
-- [x] clear-pages — Checked the clear wrappers, nearby sheets, Polish translation inventories and the Constantinople file. No parallel prose located.
+- [x] clear-pages — Checked the clear wrappers, nearby sheets, Polish translation inventories and the Constantinople file. Compared the December sheets, no. 875 and neighbouring SALAMBO and PALLADA traffic. No parallel prose located.
 - [x] known-keys — Checked the Bureau’s I.301.8.631/1–5 key books and related Soviet systems. None supplied this table or an order.
 - [x] print — Compared wording, dates and correspondents in [the editions and catalogues](PRIOR_ART.md). The 16 and 18 March telegrams to Kopp do not answer no. 91. The actual British and American cryptanalytic files remain unexamined.
-- [x] key-rebuild — Rebuilt majorities without each word’s own votes and transferred the expanded table to 74 and 91.
-- [x] retry — Compared widths, gap placements, rotations, short fields, blind copies and typed 3/5 alternatives. The new figures give four more words.
+- [x] key-rebuild — Rebuilt majorities without each word’s own votes and compared all seven wires with the values from 1235. The corrected figures remove the evidence for 70 = р.
+- [x] retry — Compared widths, gap placements, rotations, short fields, blind copies and typed 3/5 alternatives. The typed corrections gave four more words before joining the tables.
 
 ## Reproduction and credit
 
@@ -356,11 +371,7 @@ python3 targets/djim1921/validate_ru.py --control
 python3 targets/djim1921/validate_ru.py --separate
 ~~~
 
-Replay first checks the Cyrillic directly. For the shared ASCII comparator
-it codes each letter by two characters and masks every bracketed word
-in full. The comparator reports 51 exact words, 172 unread and 41 open
-codes. All 213 holes remain in the word counts. SHA256SUMS.txt covers the fixed files except the editable
-profile and generated shared replay reports.
+Replay checks the Cyrillic directly, represents each letter by two characters for the shared ASCII comparator and masks each doubtful word in full. SHA256SUMS.txt covers the supporting files except the editable profile and the shared comparator’s generated reports.
 
 Credit Craig Vander Galien for the readings and Daniel Bourdeau for the
 catalogue identifications. Thanks to CAW-WBH, the Internet Archive,
@@ -373,7 +384,4 @@ three internally. Claude Opus 5.5 found the reading of no. 91. OpenAI
 Codex made the second transcription, wrote a separate solver for the
 internal review and prepared the revised package.
 
-Gemini Carbon, Claude Opus 5.5 and OpenAI Codex made the internal
-digit checks described above. Craig Vander Galien reviewed
-no. 91, as corrected, on 15 December 2026. His review of 1314, the
-undated Kopp block and 74 is pending.
+Gemini Carbon, Claude Opus 5.5 and OpenAI Codex made the internal digit checks. For 785, 786 and 3064, OpenAI Codex made the first copy, recovered the orders and proposed the readings. Claude Opus 5.5 made a second copy and repeated the order search with a separate program. OpenAI Codex checked the disputed fields on the scans and joined the evidence. All model reviews were internal. Andrew Beling worked on neighbouring Kopp and RAION messages.

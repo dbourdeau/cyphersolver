@@ -58,10 +58,11 @@ def separately():
     """Use exactly the same model and settings on each whole dispatch."""
     out = {}
     with tempfile.TemporaryDirectory() as tmp:
-        for doc in ("1314", "Kopp", "74", "91"):
+        for doc in json.loads((ROOT / "orders.json").read_text(encoding="utf-8")):
             path = Path(tmp) / (doc + ".tsv")
             with (ROOT / doc / "pairs.tsv").open(encoding="utf-8") as f:
-                pairs = [row["sign"] + "\t" + row["literal"] for row in csv.DictReader(f, delimiter="\t")]
+                pairs = [row["sign"] + "\t" + ("?" if row["literal"] in "|," else row["literal"])
+                         for row in csv.DictReader(f, delimiter="\t")]
             path.write_text("# model: ru-dvp-vi\n" + "\n".join(pairs) + "\n", encoding="utf-8")
             out[doc] = {label: v.validate("djim1921", pairs=path, seed=1, control=fake)
                         for label, fake in [("real", False), ("control", True)]}

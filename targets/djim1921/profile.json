@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "djim1921",
-  "title": "DJIM / Dshin · Berlin to Moscow, February–March 1921 (6856, part of 669 and 9126)",
+  "title": "DJIM / Dshin · Seven Soviet radiograms between Berlin and Moscow, December 1920 to March 1921",
   "documents": [
     {
       "id": "1314",
@@ -118,6 +118,93 @@
         "source": "https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-041/M316-041-0544.jpg",
         "notes": "Both copies of a repeated run, six irregular fields and the terminal 29430 are included. After correcting 13 groups, 14 retained fields differ from the earlier second transcription of the same image."
       }
+    },
+    {
+      "id": "785",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH I.301.8.660/6, PDF pp. 29–30, Toruń 5385, Berlin no. 785, catalogue 6722",
+      "date": "18 December 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Berlin to Moscow",
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 126,
+        "unit": "code groups",
+        "measured": true,
+        "file": "785/cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=29",
+        "notes": "125 body fields and the closing indicator. Both copies are of one reception."
+      }
+    },
+    {
+      "id": "786",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH I.301.8.660/6, PDF pp. 30–31, Toruń 5385, Berlin no. 786, catalogue 6723",
+      "date": "18 December 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Berlin to Moscow",
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 144,
+        "unit": "code groups",
+        "measured": true,
+        "file": "786/cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=30",
+        "notes": "142 body fields between two copies of the indicator. Handwritten, then typed on p. 31."
+      }
+    },
+    {
+      "id": "3064",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH I.301.8.663/2, PDF pp. 78–79, Toruń 948, Moscow no. 3064, catalogue 6872",
+      "date": "7 February 1921",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Moscow to Berlin",
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 136,
+        "unit": "code groups",
+        "measured": true,
+        "file": "3064/cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://web.archive.org/web/20200706011032id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_663_2.pdf#page=78",
+        "notes": "The indicator and 135 fields in one hand."
+      }
     }
   ],
   "system": {
@@ -127,7 +214,7 @@
     ],
     "summary": "DJIM / Dshin uses a shared Russian homophonic table followed by keyed columnar transposition of intact pairs. Each dispatch has its own order.",
     "symbol_kind": "digits",
-    "distinct_symbols": 76,
+    "distinct_symbols": 99,
     "digit_groups": {
       "width": "5",
       "separation": "spaces"
@@ -146,21 +233,21 @@
     },
     "key_order": "unknown",
     "word_division": "none",
-    "notes": "Five-digit transmission fields. Of 76 distinct complete pairs, 35 have initial values and seven more have proposed March values. Orders of 21, 16, 26 and 17 columns. The undated Kopp block and no. 74 have ambiguous layouts. Sign 39 appears to separate expressions."
+    "notes": "Five-digit groups. The shared table assigns 83 signs, including separator 39, comma 46 and stop 28. Weak proposals 58 and 59 stay masked. The order changes for each wire. Missing columns make the layouts of the Kopp block and no. 74 ambiguous."
   },
   "conditions": {
     "attack": "ciphertext-only",
     "prior_solution": {
       "exists": "unknown",
       "used": false,
-      "where": "No published reading located. British HW 12/19–21 and US RG 457, 6707N remain unexamined at document level."
+      "where": "No prior reading located. The contents of British HW 12/17–21, US RG 457, 6707N and the Moscow originals remain unchecked."
     },
     "inputs": [
       "images",
       "transcription",
       "cleartext context"
     ],
-    "human_role": "Craig Vander Galien reviewed no. 91, as corrected, on 15 December 2026. His review of 1314, the undated Kopp block and 74 is pending.",
+    "human_role": "Craig Vander Galien reviewed the earlier 15-word reading of no. 91 on 15 December 2026. His review of the changes and the six other dispatches is pending.",
     "models": [
       "OpenAI Codex",
       "Claude Opus 5.5",
@@ -282,7 +369,103 @@
     {
       "date": "2026-12-15",
       "kind": "verification",
-      "what": "Check the corrected full streams together and separately at fixed orders. All four real streams and the pool pass. No current artificial control passes.",
+      "what": "Check the corrected full streams together and separately at fixed orders. All four real streams and the pool pass. None of those artificial controls passed.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "transcription",
+      "what": "Copy the figures twice from the scans. Mask two or more blocks of four fields on each message before any search.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "sibling key",
+      "what": "Join the values found on four DJIM messages of 1921 and on Brodovsky’s no. 1235. Leave the other signs free and search the column order of 785 at widths 8–45.",
+      "result": "worked",
+      "technique": [
+        "key matching",
+        "simulated annealing",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "solver",
+      "what": "Carry the table to 786 and place one lost field after 131. Add 16 values by majority from the Berlin texts.",
+      "result": "worked",
+      "technique": [
+        "simulated annealing",
+        "contextual inference"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "prediction",
+      "what": "Record the letters expected under the masks, then open them. 785 gives 18/20, 786 17/20 apart from a strip seen earlier. No public freeze.",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "prediction",
+      "what": "Apply the fixed table to 3064, withheld from fitting this key but selected in an earlier census. The best order ranks first of 200 against shuffled messages and against exchanged tables. The first layout then gives only 10/21 masked letters.",
+      "result": "partial",
+      "technique": [
+        "simulated annealing",
+        "statistical test"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "prediction",
+      "what": "Move the lost field to 101 and exchange two columns, record a second forecast, then open the figures. 19/21 on the first copy, 20/21 on the adopted figures.",
+      "result": "worked",
+      "technique": [
+        "contextual inference",
+        "statistical test"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "transcription",
+      "what": "Second copy of every figure by a reader who had not seen the first copy, key or text. 38 fields differ or were open. Adopt the second copy except at two fields of 3064.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "verification",
+      "what": "Internal review with a separate solver and another language sample. Same order and same lost field on 3064. One value (70) loses its support on the corrected figures and is withdrawn.",
+      "result": "worked",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "verification",
+      "what": "Compare the values with letters proposed earlier for four 1921 messages under signs left open there. 25 of 41 agree, against 2.3 by chance.",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "reading",
+      "what": "Apply the corroborated values to all seven transcripts. Withhold weak signs and each word’s own votes. The first four now give 64 exact words, including выполнение and задания in no. 91. Keep no. 74 decoded only.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "verification",
+      "what": "Run the same Russian validator on each wire and the combined stream at fixed orders. All real streams pass. None of the eight current artificial controls passes.",
+      "technique": [
+        "statistical test"
+      ],
       "result": "worked"
     }
   ],
@@ -293,8 +476,8 @@
       "orders.json"
     ],
     "method": "key recovered from ciphertext-only",
-    "method_basis": "Fit digits alone with Russian language scores and editorial context. No known plaintext, period key or published decryption supplied the values.",
-    "key_evidence": "On 1314, the undated Kopp block and 74, locally sealed output-symbol predictions matched 18/24, 18/22 and 21/22. Excluding separator 39 as a letter gives 17/24, 16/22 and 21/22. The no. 74 test used the original expanded table. The corrected table preserves every scored position. No. 91 supplied no values. Its planned test failed. After changing the pairing, two transcriptions gave the same order. Its reserve had prior exposure.",
+    "method_basis": "Fit the substitution and orders on ciphertext using Russian language scores and context. Transfer the values to other messages, including assignments from the earlier ciphertext fit of no. 1235. No contemporary key or published reading supplied the values.",
+    "key_evidence": "The two reconstructions agree on all 42 earlier assignments. Of 41 earlier proposals at unassigned signs, 25 agree with the later table. Original masked scores for 1314, the Kopp block and 74 were 18/24, 18/22 and 21/22. Those for 785, 786 and 3064 were 18/20, 17/20 and 20/21 on the adopted figures. The first layout for 3064 failed. The planned test on 91 failed and its reserve had prior exposure. No public freeze.",
     "contribution": [
       "key recovered",
       "transcription"
@@ -315,7 +498,7 @@
         "who": "bourdeau",
         "role": "identification",
         "date": "2026-12",
-        "note": "Identified the Berlin dispatches in the Polish intercepts and documented the M316 series under 669."
+        "note": "Identified the Polish intercepts and documented the Constantinople file under 669."
       }
     ],
     "texts": [
@@ -332,11 +515,11 @@
         "reading": "1314/ru.txt",
         "translation": "1314/en.txt",
         "clear_markup": "⟨⟩",
-        "summary": "The writer refers to instructions from Moscow, baggage and horses. A restriction on couriers’ bags is a possible subject.",
+        "summary": "The writer mentions Moscow, visas for specialists, courier baggage and horses. Several connections and a name remain uncertain.",
         "note": "Estimated prose spans. Every bracketed word is a hole. Clear text and service material are excluded.",
         "cipher_words": 58,
-        "holes": 37,
-        "read_share": 0.362069
+        "holes": 29,
+        "read_share": 0.5
       },
       {
         "doc": "Kopp",
@@ -351,11 +534,11 @@
         "reading": "Kopp/ru.txt",
         "translation": "Kopp/en.txt",
         "clear_markup": "⟨⟩",
-        "summary": "Work is being held up. The message mentions a bureau, a newspaper, Russia and a hospital. The names and the proposed staffing problem are uncertain.",
+        "summary": "Work is held up. Kopp’s block mentions a bureau, a newspaper and a hospital and asks for material. The names are conjectural.",
         "note": "Estimated prose spans. Every bracketed word is a hole. Clear text and service material are excluded.",
         "cipher_words": 50,
-        "holes": 41,
-        "read_share": 0.18
+        "holes": 38,
+        "read_share": 0.24
       },
       {
         "doc": "74",
@@ -390,10 +573,67 @@
         "translation": "91/en.txt",
         "clear_markup": "⟨⟩",
         "summary": "Kopp mentions marks and the Berlin cash office. A request for funds and a second appeal concerning travel are candidate interpretations. The encrypted names are uncertain.",
-        "note": "Estimated prose spans. All connections in the reconstruction are candidate interpretations. Only unbracketed words agreed by both transcriptions under the conservative sign test count. The literal и in берлинскои represents й.",
+        "note": "Both transcriptions must agree. The proposed name Софии remains a hole. The reading of the transactions and the travel appeal remains tentative.",
         "cipher_words": 67,
-        "holes": 52,
-        "read_share": 0.223881
+        "holes": 50,
+        "read_share": 0.253731
+      },
+      {
+        "doc": "785",
+        "label": "785 · 18 December 1920 · CAW-WBH I.301.8.660/6, PDF pp. 29–30, Toruń 5385, Berlin no. 785, catalogue 6722",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "785/cipher.txt",
+        "decryption": [
+          "785/literal.txt",
+          "785/pairs.tsv"
+        ],
+        "reading": "785/ru.txt",
+        "translation": "785/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "The writer has grounds to think that messages in one of the mission’s cipher systems are being read in Berlin without the key. He will use only DJIM and another system until the cipher is changed. A passport is requested for the Comintern.",
+        "note": "Every bracketed word or figure place is a hole. Separators, stops and the words for stop and paragraph are not counted.",
+        "cipher_words": 50,
+        "holes": 14,
+        "read_share": 0.72
+      },
+      {
+        "doc": "786",
+        "label": "786 · 18 December 1920 · CAW-WBH I.301.8.660/6, PDF pp. 30–31, Toruń 5385, Berlin no. 786, catalogue 6723",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "786/cipher.txt",
+        "decryption": [
+          "786/literal.txt",
+          "786/pairs.tsv"
+        ],
+        "reading": "786/ru.txt",
+        "translation": "786/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "A group with offices in Berlin and Prague has had no answer for two months. It asks for credit through Kopp and for instructions, or it will stop work on 1 January.",
+        "note": "Every bracketed word or figure place is a hole. Separators, stops and the words for stop and paragraph are not counted.",
+        "cipher_words": 53,
+        "holes": 13,
+        "read_share": 0.754717
+      },
+      {
+        "doc": "3064",
+        "label": "3064 · 7 February 1921 · CAW-WBH I.301.8.663/2, PDF pp. 78–79, Toruń 948, Moscow no. 3064, catalogue 6872",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "3064/cipher.txt",
+        "decryption": [
+          "3064/literal.txt",
+          "3064/pairs.tsv"
+        ],
+        "reading": "3064/ru.txt",
+        "translation": "3064/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "Moscow relays messages apparently from the foreign trade commissariat. The last asks about Mercedes passenger cars, spare parts, price and delivery. The quantity is unread.",
+        "note": "Every bracketed word or figure place is a hole. Separators, stops and the words for stop and paragraph are not counted.",
+        "cipher_words": 56,
+        "holes": 18,
+        "read_share": 0.678571
       }
     ],
     "gaps": [
@@ -431,41 +671,71 @@
         "item": "91, unassigned signs and proposed connections",
         "blocker": "no-key-material",
         "detail": "No surviving table or matching clear text resolves the amount, weak signs, names, address or instructions. Short words cannot decide between alternatives."
+      },
+      {
+        "item": "785, nine wrong signs and one open sign",
+        "blocker": "no-key-material",
+        "detail": "The figures are clear but give another letter than the word needs. No second reception or key sheet shows whether the sender or the operator slipped."
+      },
+      {
+        "item": "785, second figure of 13027",
+        "blocker": "illegible",
+        "detail": "The figure can be read 3 or 8. It decides between максим and максио. No other reception is known."
+      },
+      {
+        "item": "786, one lost field and wrong signs",
+        "blocker": "illegible",
+        "detail": "The copy has 142 fields and the length of the text needs 143. The lost field leaves holes in Реввоенсовету, будем and Карповский. No parallel copy is known."
+      },
+      {
+        "item": "786, people and offices",
+        "blocker": "no-key-material",
+        "detail": "Nothing in the text says what the offices did. The copy address and the signature each need one supplied letter."
+      },
+      {
+        "item": "3064, figures",
+        "blocker": "no-key-material",
+        "detail": "Nine signs stand for telegram numbers, dates and the number of cars. No figure can be fixed without the original messages or the key sheet."
+      },
+      {
+        "item": "3064, lost field and doubtful figures",
+        "blocker": "illegible",
+        "detail": "One field is missing and a few figures are faint or overwritten. No other reception is known."
       }
     ],
-    "fraction_read": 0.2571428571428571,
+    "fraction_read": 0.5149700598802395,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "45/175 estimated prose spans in 1314/ru.txt, Kopp/ru.txt and 91/ru.txt, measured by replay.py. All bracketed words count as holes. No. 74 is decoded only and excluded (6/89).",
+    "fraction_read_source": "172/334 estimated cipher words and figure places in the six partial readings, measured from extent.tsv and the marked Russian texts by replay.py. Clear text and service spans excluded. All brackets count as holes. No. 74 is decoded only (6/89) and excluded.",
     "validation": {
       "date": "2026-12-15",
       "model": "ru-dvp-vi",
       "file": "validation.tsv",
-      "tokens": 1577,
-      "types": 42,
-      "tokens_per_type": 37.55,
-      "score": -2.658,
+      "tokens": 2492,
+      "types": 81,
+      "tokens_per_type": 30.77,
+      "score": -2.445,
       "nulls": {
         "random keys": {
           "n": 200,
-          "mean": -4.482,
-          "sd": 0.086,
-          "max": -4.272,
-          "z": 21.3,
+          "mean": -4.549,
+          "sd": 0.058,
+          "max": -4.375,
+          "z": 36.0,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -3.738,
-          "sd": 0.02,
-          "max": -3.721,
-          "z": 54.4,
+          "mean": -3.76,
+          "sd": 0.034,
+          "max": -3.733,
+          "z": 38.4,
           "p": 0.1429
         }
       },
-      "power": -3.683,
+      "power": -3.35,
       "verdict": "pass",
-      "notes": "All four corrected streams at fixed orders with 39 encoded as х. The pooled artificial control is underdetermined (−3.769, refit z 0.4). No individual control passed. The original three-stream control passed, limiting what this test establishes."
+      "notes": "All seven full streams at fixed orders. Mask separators, commas, weak signs and gaps. The pooled artificial control failed. Individual controls were weak on 785 and 3064, underdetermined on 1314 and block 2, and failed on 74, 91 and 786. An earlier three-message control passed."
     },
     "class": "read in part"
   }

@@ -7,10 +7,12 @@ order of events rests on the contributors’ record. Earlier work had
 seen these figures and global frequencies. The six initial sign links
 had already been studied on unmasked material.
 
+For 785, 786 and 3064 see [the other prediction records](CAW.md).
+
 ## Which transcription is used
 
 The forecasts, search controls and grid below describe the original
-transcriptions and the historical column in [the key](../key.tsv).
+transcriptions and the tables preserved in [1314.json](1314.json) and [Kopp.json](Kopp.json).
 [Digit comparisons](digits.tsv) record the previous and current fields,
 one row per disputed digit. Count digit lines, groups and positions from
 one, ignoring clear matter. Pixel centres x and y are measured from the
@@ -62,14 +64,13 @@ They cannot resolve tied layouts or give a probability for a translation.
 Only these counted words include a successful prediction of at least
 one of their letters. [Extent](../extent.tsv) gives the precise positions.
 
-- **1314** — вышесказанного, отсутствии, багажа, делать and the second для.
-- **Kopp** — тормозится, газеты, Россию, шлите and пока.
+- **1314** — вышесказанного, отсутствии, были, багажа, делать and the second для.
+- **Kopp** — тормозится, делегировало, газеты, Россию, шлите and пока.
 - **74** — план.
 
 The other letters of those words were visible. No entire sentence was
 reserved. The remaining counted words rest on the literal fit and on
-rebuilding the table without the word’s own votes. No. 74 contributed
-no votes to the final table. Its visible text did influence the early
+rebuilding the table without the word’s own votes. No. 74 supplied no values to the original fit. Its visible text did influence the early
 interpretation of 1314 and the search over orders.
 
 ## Blind transcription
@@ -159,6 +160,6 @@ with 8 of 21,600 arrangements reaching that score (p = 1/2,700).
 The singleton ю at position 416 is fixed under these permutations.
 This calculation cannot remove prior exposure.
 
-Of the strict words, *выдал*, *важным* and *умоляю* each contain one
-correct forecast (а, ы and м). The к of *марок* contradicts the predicted
-в. The singleton is in the uncounted *имеются*.
+Of the strict words, *выдал*, *выполнение*, *важным* and *умоляю* each contain one
+correct forecast (а, н, ы and м). The к of *марок* contradicts the predicted
+в. The singleton is in the uncounted *имеются*. The hit in *выполнение* is position 88, among the three dropped in the sensitivity check.

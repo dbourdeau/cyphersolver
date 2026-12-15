@@ -1,9 +1,17 @@
 # DJIM / Dshin · prior art checked 15 December 2026
 
 **Prior solution unknown.** No matching published reading was located.
-The limited claim of a first modern reading concerns 1314 and the Kopp
-block without a serial number. No priority claim is made for no. 91.
-No. 74 remains a partial decode. Period decipherments may survive.
+No priority is claimed for any of the seven. Period decrypts may survive.
+
+## Check for overlapping work on 15 December 2026
+
+The [December survey](../../research/sweep_2026-12-08_scans1000_wbh660_06_next_b/candidates.json) records 785 and 786 on successive pages. The catalogue calls the Moscow message 3064 DJIN. The handwritten heading reads *djim*. The catalogue’s DOCHIM for 786 corresponds to an underlined *dichim* after a crossed-out entry. The opening groups and dates agree. None of 6722, 6723, 6872, 6856, 9126 and 669 carried a conflicting reservation.
+
+Searched current target notes, profiles, transcriptions and survey records for DJIM, DICHIM, DOCHIM, DSCHIM, DSHIN, ДЖИМ, M316-041-0544, 32012 13027 (also 18027), 44358 26345 and 11340 33041. Checked changes to targets since midnight Chicago time. Searched the titles and bodies of all 1,782 visible pull requests through #2491 and 707 issues through #2492 for identifiers, variant names and group runs. Checked the recent serial numbers and catalogue ranges separately, including every open request. No other reading or active claim surfaced. The 6722 in issue #2182 is a cipher group in a Chinese telegram.
+
+- Andrew Beling’s [771 and 772](https://github.com/dbourdeau/cyphersolver/pull/2163) are the preceding day’s SALAMBO messages. His [correction to 796](https://github.com/dbourdeau/cyphersolver/pull/2160) concerns entry 6720, pp. 25–26, with check 05903. His [882](https://github.com/dbourdeau/cyphersolver/pull/2116) mentions Jim in a proposed interpretation of a different dispatch. His [946](../raion1921no946/NOTES.md) carries RAION. The other open Kopp reports concern different dates and serials.
+- The other work under 669, including [SOLNZE C4](https://github.com/dbourdeau/cyphersolver/pull/2380), leaves these two blocks open. No. 875 is excluded from this edition. The three additional texts share the alphabet of the four earlier texts here.
+- Rechecked the Polish print index under the five individual catalogue numbers, indicator variants, Kopp and Brodowski. Searches restricted to Google Books for Nowik, Pepłoński, *Bitwa o Ukrainę*, *Bitwa warszawska*, Kopp, Dżim, Brodowski and Berlin, and for Бродовский, Чичерин and “читаются здесь без ключа”, returned no matching text. A combined web search for “DJIM” “Chicherin” Berlin Kopp 785 786 DECODE Lasry Cryptiana Zenodo supplied no earlier reading. These are index searches. Coverage of the collections remains incomplete.
 
 ## Identification and overlapping work
 
@@ -136,3 +144,43 @@ uses the same source. [V. P. Odinets, §11 and n. 66](https://mathsoc.pdmi.ras.r
 confirms the family link and places Jan in Moscow from 1920. His
 presence in Rostov on 15 March is unverified. The printed letters
 supplied no key values or counted words.
+
+## Additional searches for 785, 786 and 3064
+
+DECODE, Cryptiana, Zenodo and George Lasry’s published lists were not checked item by item for these three wires.
+
+### Polish files and print
+
+The figures were compared with the machine-read text of CAW-WBH I.301.8.631–633 and 660, and of NARA M316 rolls 40–48. No second copy or period
+decipherment was found. Machine reading of handwriting is poor, so a missed copy is possible. No pencil decipherment stands on these sheets. Searches in Polish
+and English for the Cipher Bureau with Dżim, Rajon and Maksim, and work by Nowik, Bury, Ścisłowska and Linke, gave no text of these messages.
+Nowik’s two books were not read through for this check.
+
+### Soviet and German editions
+
+*Документы внешней политики СССР* III and IV and *Москва — Берлин* I were searched without spaces for *без ключа*, *читаются здесь*, *Карповский*, *Мерседес*, *открытие кредита*,
+*запасными частями* and *Галле*. No matching text was found. The index of DVP III for these dates lists none of the three.
+The [Russian document site](https://docs.historyrussia.org/ru/indexes/values/167883) was checked under Kopp.
+
+[Andrzej Nowak’s study](https://rcin.org.pl/ihpan/Content/248163) of Kopp’s reports and [V. L. Chernoperov’s](https://elib.bsu.by/bitstream/123456789/322611/1/chernoperov.pdf) of Kopp,
+the foreign commissariat and the Comintern were searched for the dates and names. Neither cites these messages. Chernoperov quotes an order of autumn 1920 to
+Kopp to “pay Halle” («уплатить Галле»), which he connects with the party congress in the city of Halle. Whether *Галле* in 785 is a person or the city is open.
+
+### British reading of Soviet messages
+
+John Tiltman, who joined the British section in 1920, [recalled](https://nsarchive.gwu.edu/sites/default/files/documents/4895707/Brigadier-John-H-Tiltman-Experiences-1920-1939.pdf) that
+about November 1920 Soviet diplomatic messages between Moscow and London changed to variant two-digit signs for letters, followed by columnar transposition with the pairs kept
+whole. He says Ernst Fetterlein solved that table and that messages were then read much as before. This is the same kind of system as DJIM. He
+does not mention Berlin or this table.
+
+On 19 December 1920, a day after 785, Frunze wrote to Lenin about the breaking of Soviet ciphers. Christopher Andrew
+[cites the letter](https://doi.org/10.1017/S0018246X00011298) from *The Trotsky Papers* II, p. 369, and dates the Russian decision to change codes after it.
+No link between that letter and 785 has been found.
+
+The file descriptions of [HW 12/17](https://discovery.nationalarchives.gov.uk/details/r/C3086416), [12/18](https://discovery.nationalarchives.gov.uk/details/r/C3086417), [12/19](https://discovery.nationalarchives.gov.uk/details/r/C3086418)
+and [12/20](https://discovery.nationalarchives.gov.uk/details/r/C3086419) cover December 1920 to March 1921. The decrypts inside were not seen. A British decrypt is the most likely place for an earlier reading.
+
+### Names
+
+Web searches for Карповский with Berlin, Prague and the Revolutionary Military Council, for Voikov and Krasin with Mercedes cars in February 1921, and for Felix Halle with a
+passport in December 1920 found nothing that settles the names. Google Books searches for the same names and for *читаются здесь без ключа* gave no match. [A decree of 30 October 1920](https://docs.historyrussia.org/ru/nodes/11621) puts Voikov on the board of the foreign trade commissariat.

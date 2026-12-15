@@ -2,32 +2,32 @@
   "date": "2026-12-15",
   "model": "ru-dvp-vi",
   "file": "validation.tsv",
-  "tokens": 1577,
+  "tokens": 2492,
   "unread": 0,
-  "types": 42,
-  "tokens_per_type": 37.55,
-  "letters": 1574,
+  "types": 81,
+  "tokens_per_type": 30.77,
+  "letters": 2489,
   "polyphony": 0.0,
-  "score": -3.769,
-  "claimed_score": -3.769,
+  "score": -3.798,
+  "claimed_score": -3.798,
   "nulls": {
     "random keys": {
       "n": 200,
-      "mean": -4.478,
-      "sd": 0.07,
-      "max": -4.291,
-      "z": 10.1,
+      "mean": -4.539,
+      "sd": 0.042,
+      "max": -4.438,
+      "z": 17.6,
       "p": 0.005
     },
     "shuffled refit": {
       "n": 6,
-      "mean": -3.777,
-      "sd": 0.018,
-      "max": -3.757,
-      "z": 0.4,
-      "p": 0.5714
+      "mean": -3.788,
+      "sd": 0.014,
+      "max": -3.772,
+      "z": -0.7,
+      "p": 0.8571
     }
   },
-  "power": -3.748,
-  "verdict": "underdetermined"
+  "power": -3.805,
+  "verdict": "fail"
 }
