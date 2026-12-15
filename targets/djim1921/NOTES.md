@@ -374,6 +374,6 @@ Codex made the second transcription, wrote a separate solver for the
 internal review and prepared the revised package.
 
 Gemini Carbon, Claude Opus 5.5 and OpenAI Codex made the internal
-digit checks described above. Craig Vander Galien reviewed the earlier
-readings of 1314, the undated Kopp block and 74. His review of the
-new corrections and no. 91 is pending.
+digit checks described above. Craig Vander Galien reviewed
+no. 91, as corrected, on 15 December 2026. His review of 1314, the
+undated Kopp block and 74 is pending.
