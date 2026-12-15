@@ -1,0 +1,80 @@
+# Sir James Spens (Jacobus Spensius) to King Gustav II Adolf — September–October 1626
+# Riksarkivet (Stockholm), Skrivelser till Gustav II Adolf, SE/RA/1133/1133.07/~/32 (R0002227),
+# images 00054R-00055L (10 Sept 1626), 00056R & 00057R (20 Sept 1626), and 00059R (Oct 1626).
+#
+# Complete 20-letter period-24 homophonic table (3 homophones per letter: base, base+24, base+48,
+# covering 16..86 with 4 unused residue slots 27/51/75, 29/53/77, 35/59/83, 39/63/87):
+#   Built strictly from Letters 1 & 2 (054R-055L & 056R-057R), then tested blind on Letter 3 (059R):
+#   DigiCert RFC 3161 pre-registered holdout: coverage 0.9934, lex = 0.7533 vs 200 controls mean 0.0601
+#   (z = +17.86, 0/200, bar 0.45 -> VALIDATED).
+#
+# Plus 2 directly duplicate-attested 3-digit nomenclator codes from 056R vs 057R:
+#   250 = conditionem  (056R S56R_L09 vs 057R cleartext "conditionem")
+#   687 = pecunia      (056R S56R_L11 vs 057R cleartext "pecunia non acquirentur")
+# All other 3-digit nomenclator codes (193, 293, 333, 442, 498, 520, 732, 734, 747, 840, etc.)
+# are left unmapped as [code] in mechanical replay (context proposals only in reading notes).
+#
+# Columns: code	value	kind	status
+code	value	kind	status
+16	a	letter	attested
+40	a	letter	attested
+64	a	letter	attested
+17	g	letter	attested
+41	g	letter	attested
+65	g	letter	attested
+18	n	letter	attested
+42	n	letter	attested
+66	n	letter	attested
+19	t	letter	attested
+43	t	letter	attested
+67	t	letter	attested
+20	b	letter	attested
+44	b	letter	attested
+68	b	letter	attested
+21	h	letter	attested
+45	h	letter	attested
+69	h	letter	attested
+22	o	letter	attested
+46	o	letter	attested
+70	o	letter	attested
+23	u	letter	attested
+47	u	letter	attested
+71	u	letter	attested
+24	c	letter	attested
+48	c	letter	attested
+72	c	letter	attested
+25	i	letter	attested
+49	i	letter	attested
+73	i	letter	attested
+26	p	letter	attested
+50	p	letter	attested
+74	p	letter	attested
+28	d	letter	attested
+52	d	letter	attested
+76	d	letter	attested
+30	q	letter	attested
+54	q	letter	attested
+78	q	letter	attested
+31	x	letter	attested
+55	x	letter	attested
+79	x	letter	attested
+32	e	letter	attested
+56	e	letter	attested
+80	e	letter	attested
+33	l	letter	attested
+57	l	letter	attested
+81	l	letter	attested
+34	r	letter	attested
+58	r	letter	attested
+82	r	letter	attested
+36	f	letter	attested
+60	f	letter	attested
+84	f	letter	attested
+37	m	letter	attested
+61	m	letter	attested
+85	m	letter	attested
+38	s	letter	attested
+62	s	letter	attested
+86	s	letter	attested
+250	conditionem	nomenclator	witness_cleartext
+687	pecunia	nomenclator	witness_cleartext
