@@ -744,6 +744,14 @@
         "date": "2026-12-10",
         "source": "https://github.com/aaymeloglu/unsolved-ciphers/tree/main/dorffler-1690",
         "published": true
+      },
+      {
+        "who": "minimumnz",
+        "role": "solution",
+        "note": "transcription of images 421 right and 422 (21 January 1689), decipherment with the original key, German reading and English translation (PR #2415, files in p421/); worked with Gemini 4 Neon (Medium), no person checked the scans",
+        "date": "2026-12-15",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/2415",
+        "published": false
       }
     ],
     "texts": [
@@ -915,7 +923,14 @@
         "read_share": 0.984,
         "cipher_words": 63,
         "holes": 1,
-        "note": "63 cipher words across both blocks (36 on 421R + 27 on 422L-R; clear bridges excluded): 60 literal, 2 one-digit slips inside words (o[f]ficia, Sch[a]nde, counted as read), and 1 hole (15.40 transposed for 40.15 in [Abt] Hacki): 62 of 63 (0.984). Block 2 is 27 of 27 literal (1.000). Transcribed and read by minimumnz with Gemini 4 Neon (Medium); no person checked the scans."
+        "note": "63 cipher words across both blocks (36 on 421R + 27 on 422L-R; clear bridges excluded): 60 literal, 2 one-digit slips inside words (o[f]ficia, Sch[a]nde, counted as read), and 1 hole (15.40 transposed for 40.15 in [Abt] Hacki): 62 of 63 (0.984). Block 2 is 27 of 27 literal (1.000). Transcribed and read by minimumnz with Gemini 4 Neon (Medium); no person checked the scans.",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #2415 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-15",
+          "reader_kind": "model",
+          "note": "Read the German as sentences against the decryption, the key and the translation: it construes. German construes in both blocks (Vorgestern ist der [Abt] Hacki hier angelangt ... gutte o[f]ficia leisten könte; ... Weil nun von seinem Sitz unter dem Baldachin alles noch stille ist, trage ich Bedencken von dieser Materie zu reden, damit nicht Öhle ins Feuer gegossen werde). Not a person's check."
+        }
       }
     ],
     "key_file": [
@@ -982,6 +997,11 @@
         "item": "[p540] the last group of L02 (31 and a digit in the fold; 314 is Holstein)",
         "blocker": "needs-physical-access",
         "detail": "the digit is hidden in the binding fold of the scan"
+      },
+      {
+        "item": "[p421] one word with two letters transposed (15.40.60 'Bat' for 40.15.60 'Abt' in [Abt] Hacki, R02)",
+        "blocker": "no-key-material",
+        "detail": "the groups are sure; the writer's own transposition; the name is clear from the despatch of 7 January (p416)"
       }
     ]
   }
