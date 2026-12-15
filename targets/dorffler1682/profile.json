@@ -744,6 +744,14 @@
         "date": "2026-12-10",
         "source": "https://github.com/aaymeloglu/unsolved-ciphers/tree/main/dorffler-1690",
         "published": true
+      },
+      {
+        "who": "minimumnz",
+        "role": "solution",
+        "note": "transcription of image 510 right (20 May 1689), decipherment with the original key, German reading and English translation (PR #2409, files in p510/); worked with Gemini 4 Neon (Medium), no person checked the scans",
+        "date": "2026-12-15",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/2409",
+        "published": false
       }
     ],
     "texts": [
@@ -915,7 +923,14 @@
         "read_share": 1.0,
         "cipher_words": 59,
         "holes": 0,
-        "note": "59 cipher words (clear bridges excluded): 56 literal, 3 one-digit slips inside multi-group words (331.18 -> [ein]e, 114.60.92.18 -> nöthe[n], 123.156.214 -> [wie]derumb). Under the README one-digit-slip rule: 59 of 59 (1.000); if 331.18 (glossed by the clerk as von Pohlen eine) is counted strictly as a hole: 58 of 59 (0.983). Transcribed and read by minimumnz with Gemini 4 Neon (Medium); no person checked the scans."
+        "note": "59 cipher words (clear bridges excluded): 56 literal, 3 one-digit slips inside multi-group words (331.18 -> [ein]e, 114.60.92.18 -> nöthe[n], 123.156.214 -> [wie]derumb). Under the README one-digit-slip rule: 59 of 59 (1.000); if 331.18 (glossed by the clerk as von Pohlen eine) is counted strictly as a hole: 58 of 59 (0.983). Transcribed and read by minimumnz with Gemini 4 Neon (Medium); no person checked the scans.",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #2409 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-15",
+          "reader_kind": "model",
+          "note": "Read the German as sentences against the decryption, the key and the translation: it construes. German reads as sentences throughout (Im verwichnen Reichstage, als der König [ein]e importante Summe ... hinunter nach Marienburg gesant, soll die Königin ... selbige Gelder inscio König angegriffen haben ...). One reading choice is the PR's own, at R02-R03 (317.331 then 18, where the Stockholm clerk's gloss differs); the PR states it in its count. Not a person's check."
+        }
       }
     ],
     "key_file": [
