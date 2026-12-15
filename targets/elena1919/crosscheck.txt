@@ -1,0 +1,32 @@
+Retrospective stem comparison. Positions counted from one.
+pos training-pair training-raw proposed test-pair test-raw previously-in-370-training
+1 01 р р 82 р True
+2 10 е е 10 е True
+3 19 в в 46 я True
+4 09 о о 72 о False
+5 51 е е 95 е True
+6 17 н н 87 н False
+7 13 а с 90 с True
+8 22 о о 22 о True
+9 45 в в 46 я True
+10 95 е е 51 е True
+11 80 т т 80 т True
+matches 9 / 11 different pairs 8
+test-only pairs in the stem ['72', '87']
+unseen cells shuffled 53 vowel-fixed False as many matches 3 / 10000
+unseen cells shuffled 53 vowel-fixed True as many matches 21 / 10000
+word 3 position 4 33 щ to и by ['39', '63']
+word 5 position 7 13 а to с by ['16']
+word 6 position 4 33 щ to и by ['39', '63']
+word 8 position 7 80 т to к by ['86']
+word 9 position 5 23 ч to з by ['26']
+Sister text, exact runs shared with the gloss
+974 train короп,глухов, 18 09 01 22 34 07 27 05 31 21 09 19 07
+974 train лучшии_документ_ 05 31 23 50 20 63 08 29 09 18 31 30 10 17 25 08
+974 train евреев,инженеров, 10 19 01 51 66 45 07 20 17 35 10 68 51 01 09 19 07
+974 check денег_ 29 10 17 51 27 08
+Digits on 370 149 first three strips 74 sixes there 0
+Conjectured intended -> tape [('63', '33'), ('16', '13'), ('63', '33'), ('86', '80'), ('26', '23'), ('45', '46'), ('45', '46')]
+Changes involving 6 7
+Comparison only, TsDAHOU 1/18/48, two sheets (former 9614)
+к вам направили_с_докладом_т.дапопорта.выехаый_ли_деньги_москвы_т.леоняв,270посланныи_мнвю_с_вокладом.прошу_давать_направляемым_корзстену_житомир_тоаныи_адрес_коростень_вагон_[…]штаб_44дивтьсязии_карпенко.

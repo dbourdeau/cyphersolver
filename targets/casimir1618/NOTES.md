@@ -1,6 +1,6 @@
 # Ernst Casimir's cipher keys, KHA A23-311 (1590s-1627)
 
-Status: read in part (13 Dec 2026, contributed: key recovered, issue #2213; 44 of 47 cipher words, three to check on the scan). Before: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked) (keys inventoried; the 1594 cipher letter attempted, open: its key is not in the folder)
+Status: read in part (13 Dec 2026, contributed: key recovered, issue #2213; 44 of 47 cipher words; 14 Dec 2026: the three doubtful words settled on the scan, 47 of 47, class left to the reviewer). Before: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked) (keys inventoried; the 1594 cipher letter attempted, open: its key is not in the folder)
 
 ## Source
 
@@ -124,18 +124,34 @@ William L. L. Williams V, with Google Gemini, recovered the key from the ciphert
 - Not checked against the scan by a person. Prior solution: none found (this file's escalation list, DECODE,
   HistoCrypt proceedings).
 
+## Scan check of the three doubtful words (14 Dec 2026, contributed)
+
+William L. L. Williams V, with Claude. One reader compared each doubtful sign of scan 027 (Koninklijke Verzamelingen
+rendition 168640) with two example signs from the same page, A and B, without seeing which reading each would give,
+and counted the signs of the run 3 group; three control signs (S21 in *haluen*, S01 in run 1, S02 in run 2) came out as
+expected. The key of expected answers was written before the answers (`williams_blindcheck_20261214/`).
+
+- Run 2: the sign matches S01, not S21: *weders*.
+- Run 3: two S16, not three: *voor*.
+- Run 6: the first sign matches S01, not S21, and the second S02, not S12: *deur* (door). The recheck of 25 Oct had
+  changed that S02 to S12; the image does not support it. *aver* (two letters changed) is withdrawn.
+
+`cipher_027_v3.txt` is `cipher_027_v2.txt` with these four corrections (258 signs); `replay.py` now reads it. All 47
+cipher words read as the key gives them (47 of 47; was 44 of 47). The class is left to the reviewer: a second reader of
+the reading is still wanted.
+
 ## Transcription doubts
 - S01 / S21 (run 2, side by side) - read: two signs; checked: image (`crops/rc_*`), transcription; S01 has a straight stem, S21 a stem bent into a flag. Kept apart.
 - S18 / S23 - read: two signs; checked: image; one open bowl with a hook against two open bowls. Kept apart.
 - S10 / S11 - read: two signs; checked: image; looped curl against a closed small 8. Kept apart.
 - S24 -> S05, S33 -> S10 (moderate confidence), S31 -> S32 - checked: image; merged in `cipher_027_v2.txt` (`recheck_027.md`).
 - S30 - checked: image; not a sign (top stroke of the S21 before it), deleted.
-- Run 2 `weaers` (S20 S02 S21 S02 S22 S23) - read: S21; checked: decode; *weders* wants S01 (the known S01/S21 pair). Open: check on the image.
-- Run 3 `uooor` (S10 S16 S16 S16 S22) - read: three S16; checked: decode; *voor* wants two, likely a crop duplicate. Open: check on the image.
-- Run 6 position 24 (S12 in `abur`) - read: S12 (recheck, was S02); checked: decode; *aver* is a conjecture from the sense and needs two letters changed (S12 b to v, S10 u to e). Open: check on the image.
+- Run 2 `weaers` (S20 S02 S21 S02 S22 S23) - read: S01 (14 Dec 2026, was S21); checked: image (blind human check against S01 and S21 specimens from the same page), decode: *weders*.
+- Run 3 `uooor` (S10 S16 S16 S16 S22) - read: two S16 (14 Dec 2026, was three; a crop duplicate); checked: image (blind count), decode: *voor*.
+- Run 6 positions 23-24 (`abur`) - read: S01 S02 (14 Dec 2026, was S21 S12; the recheck's S02 -> S12 reverted); checked: image (blind human check against S01/S21 and S02/S12 specimens), decode: *deur* (door, through), replacing the conjecture *aver*.
 
 ## Remaining gaps
-- run 2 `weaers`, run 3 `uooor`, run 6 `abur` (3 of 47 cipher words) - blocker: workable; each reads only with a transcription change (see Transcription doubts).
+- none of the 47 cipher words after the scan check of 14 Dec 2026 (the three doubtful words were settled on the image; see Transcription doubts). A second reader of the reading is still wanted before a reading review.
 - the recipient and a clear copy - blocker: no-key-material; the key or a clear copy may be in KHA A22-278 (1594 outgoing letters) or the A22 geheimschrift files (A22-51, -191, -195), none scanned (needs-physical-access), or in Tresoar 323 inv. 5592.52 (catalogue 2713, not digitised).
 
 ## Escalation
