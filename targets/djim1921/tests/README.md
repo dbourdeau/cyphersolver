@@ -1,6 +1,6 @@
 # How much did the table predict?
 
-The three sets of letter predictions were fixed locally on 15 December
+The three sets of output-symbol predictions were fixed locally on 15 December
 2026 before restoring any of the reserved pairs. There was no public
 freeze on the Cyphersolver registry. The files allow a recount. The
 order of events rests on the contributors’ record. Earlier work had
@@ -12,15 +12,21 @@ had already been studied on unmasked material.
 The intervals below use zero-based received pairs, excluding the right
 endpoint and before inserting missing pairs. In each JSON file,
 `forecast` lists transmitted index including gaps, row-major plaintext
-position and guessed letter. The TSV shows the subsequent comparison.
+position and guessed output symbol. The TSV shows the subsequent comparison.
 The `dev` strings omit the reserves. The `proposal` strings are guesses
 made with the surrounding letters visible. Many of them are wrong.
 
-| Dispatch | Received intervals | Matches | Exact upper tail within columns |
-|---|---|---:|---:|
-| [1314](1314.json) · [score](1314.tsv) | [150,162), [315,327) | 18/24 | 1/6,096,384,000 |
-| [Kopp](Kopp.json) · [score](Kopp.tsv) | [73,84), [273,284) | 18/22 | 1/6,735,960,000 |
-| [74](74.json) · [score](74.tsv) | [101,112), [381,392) | 21/22 | 1/99,584,432,640,000 |
+| Dispatch | Received intervals | Symbol hits | Exact tail | Letter-only hits | Exact tail |
+|---|---|---:|---:|---:|---:|
+| [1314](1314.json) · [score](1314.tsv) | [150,162), [315,327) | 18/24 | 1/6,096,384,000 | 17/24 | 1/1,219,276,800 |
+| [Kopp](Kopp.json) · [score](Kopp.tsv) | [73,84), [273,284) | 18/22 | 1/6,735,960,000 | 16/22 | 1/2,245,320,000 |
+| [74](74.json) · [score](74.tsv) | [101,112), [381,392) | 21/22 | 1/99,584,432,640,000 | 21/22 | 1/99,584,432,640,000 |
+
+The forecasts and historical validation retain х for sign 39. The
+separator accounts for one hit in 1314 (plaintext position 111) and two
+in Kopp (33 and 244). The х hit on 74 is sign 20. The last two columns
+give a sensitivity check with the same guesses and denominators, making
+39 ineligible for a hit in every permutation. No forecasts were revised.
 
 The threshold was 60% and an upper tail below 0.001 per message.
 Replay permutes the reserved signs within each transmitted column,

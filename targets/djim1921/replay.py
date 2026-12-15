@@ -32,7 +32,10 @@ def body(name):
 
 
 ORDERS = json.loads(read("orders.json"))
-KEYS = {d: {r["sign"]: r[k] for r in rows("key.tsv") if r[k] != "_"}
+# The historical forecasts, literals and validation encoded separator 39 as х.
+# Restore only that token for replay. The display key records its likely function.
+KEYS = {d: {r["sign"]: "х" if (r["sign"], r[k]) == ("39", "|") else r[k]
+            for r in rows("key.tsv") if r[k] != "_"}
         for d, k in zip(ORDERS, ["initial", "expanded", "expanded"], strict=True)}
 
 

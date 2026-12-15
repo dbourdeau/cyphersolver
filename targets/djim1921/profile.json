@@ -178,7 +178,7 @@
     {
       "date": "2026-12-15",
       "kind": "prediction",
-      "what": "Reopen the locally reserved pairs after recording all three layouts and letter predictions. Score 18/24, 18/22 and 21/22. No public registry freeze.",
+      "what": "Reopen the locally reserved pairs after recording all three layouts and output-symbol predictions. Score 18/24, 18/22 and 21/22 (letter-only sensitivity 17/24, 16/22 and 21/22). No public registry freeze.",
       "result": "worked"
     },
     {
@@ -212,7 +212,7 @@
     ],
     "method": "key recovered from ciphertext-only",
     "method_basis": "Fit digits alone with Russian language scores and editorial context. No known plaintext, period key or published decryption supplied the values.",
-    "key_evidence": "Locally sealed letter predictions on masked pairs matched 18/24, 18/22 and 21/22. The no. 74 test used the unchanged expanded table. Only no. 74 supplied resolved blind digit checks.",
+    "key_evidence": "Locally sealed output-symbol predictions matched 18/24, 18/22 and 21/22. Excluding separator 39 as a letter gives 17/24, 16/22 and 21/22. The no. 74 test used the unchanged expanded table. Only no. 74 supplied resolved blind digit checks.",
     "contribution": [
       "key recovered",
       "transcription"
@@ -354,7 +354,7 @@
       },
       "power": -3.651,
       "verdict": "pass",
-      "notes": "Whole streams, fixed orders. The pooled artificial control also passed (−3.681, z 3.1). Each real dispatch passed separately and its control did not. The validator cannot establish priority, positions or word choices."
+      "notes": "Whole streams, fixed orders. The pooled score uses the historical encoding of 39 as х. The pooled artificial control also passed (−3.681, z 3.1). Each real dispatch passed separately and its control did not. The validator cannot establish priority, positions or word choices."
     },
     "class": "read in part"
   }

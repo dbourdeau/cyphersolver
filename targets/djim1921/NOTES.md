@@ -53,8 +53,11 @@ continuation notice gives no warrant for appending the next page.
 
 ## What counts as a word
 
-The literal files retain every output, including errors, repeated х,
-stops, address and closing. A question mark takes one position for an
+The literal files retain the original output, including errors, service
+marks, stops, address and closing. Sign 39 appears to mark a separation,
+especially around names. The literal replay retains its original х token.
+All 36 occurrences already fell in service spans. Sign 20 supplies lexical
+х, as in *необходимое*. Sign 59 may also mark a break. A question mark takes one position for an
 absent, incomplete or unassigned pair. Word spaces and punctuation in
 the readings are editorial. Angle brackets enclose clear matter,
 abridged and normalised. The Russian keeps *лошадеи* with и for й.
@@ -78,8 +81,8 @@ from an alternative digit or a restored name.
 ## How to reproduce the order
 
 The [partial table](key.tsv) has 35 initial values for 1314 and ten
-additions for March, including a break at 28. The 45 values cover 27
-letters and the break. I denotes inference, M a disputed value, and an
+additions for March. The 45 assigned signs comprise 43 letter assignments
+spanning 27 letters, the apparent separator 39 (shown as `|`) and stop 28. I denotes inference, M a disputed value, and an
 underscore no assignment. The expanded table retains the original 35.
 The [orders](orders.json) give physical column numbers in transmission
 order. After the following cuts, take pairs in sequence, inserting the
@@ -117,7 +120,9 @@ solver with Russian four-letter scores from *Документы внешней �
 СССР* (DVP) III–V. Context separated 34 = и from 20 = х. A strict
 majority of at least two development votes per sign in the proposed
 1314 text gave the first table. The Kopp proposal added ten values by
-the same rule. No. 74 used that table unchanged.
+the same rule. No. 74 used that table unchanged. The original vote gave
+39 the token х. Its position around *москвы* in 1314 and *рурск?и* in 74
+suggests a separator. This later interpretation leaves the votes intact.
 
 The choice of **16** for Kopp is editorial. At 32 columns the initial
 table scored better (−1.730896 against −1.746816), but interleaved the
@@ -136,13 +141,16 @@ These tests support local letter order more strongly than absolute placement.
 ## Evidence and limits
 
 The [prediction record](tests/README.md) names every counted word touched
-by a successful forecast. The locally fixed predictions gave 18/24,
-18/22 and 21/22 letters. They had no public registry freeze. The internal
+by a successful forecast. The locally fixed output-symbol predictions
+matched 18/24, 18/22 and 21/22 for 1314, Kopp and 74. Excluding hits on
+39 with the same guesses and denominators gives a letter-only sensitivity
+of 17/24, 16/22 and 21/22. There was no public registry freeze. The internal
 blind copy resolved no testable figure on 1314 or Kopp. On 74 it gave
 six hits, one miss and two unassigned signs in nine resolved positions.
 
 [Full validation](validation.json) used every routed pair at fixed orders,
-including service signs and conflicts. Unassigned positions and message
+including service signs and conflicts. It scored 39 as х in the historical
+encoding. No score with separator boundaries is claimed. Unassigned positions and message
 boundaries break the four-letter windows. The pooled score was −2.628,
 against −3.595 for the best shuffled refit. **The artificial
 [control](control.json) also passed** at −3.681 (refit z = 3.1).
