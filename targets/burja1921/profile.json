@@ -145,7 +145,7 @@
         "note": "WBH survey and catalogue entry 9606."
       },
       {
-        "who": "polish-cipher-bureau",
+        "who": "polish-cipher-bureau-1920",
         "role": "key or decipherment used",
         "source": "https://web.archive.org/web/20200703131815id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_631_4.pdf#page=59",
         "note": "Contemporary solved table, CAW I.301.8.631/4 p.59."
@@ -160,6 +160,14 @@
     "texts": [
       {
         "doc": "9606",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2402 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-15",
+          "note": "Key sheet 'Burja' (CAW I.301.8.631/4 p.59, fol. 359) opened: rows 0, 1, 2 of key.tsv agree with the sheet. Wire (658/3 p.49): first 6 lines compared with wire.txt: agree. replay.py and _replay.py --check reproduce 19/33 words. Pairs 29 02 38 06 43 27 22 give комиссару from the key sheet unchanged. Reads as sense: order of the political section, three named Communists sent to the front on 12 February, a radio station. The language test is underdetermined (as stated); the evidence is the external key."
+        },
         "label": "Burja, radio 184 to the communications commissar",
         "language": "ru",
         "state": "read in part",
