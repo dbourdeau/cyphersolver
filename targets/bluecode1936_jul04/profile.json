@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "target": "bluecode1936_jul04",
+  "title": "Imperial Japanese Navy reciphered Dot Code, 4 July 1936 (catalogue 4692)",
+  "documents": [
+    {
+      "id": "catalogue_4692",
+      "read": "not read",
+      "shelfmark": "Nederlands Instituut voor Militaire Historie (NIMH), Nuboer papers, collection 070, inv. 4.18, July 1936 intercept set (Rijneveld 2013, transcript 16, serial 071004195)",
+      "date": "4 July 1936",
+      "year": 1936,
+      "country": "Japan",
+      "route": "Imperial Japanese Navy radio intercept -> Dutch East Indies Navy Dept. 1 (Batavia)",
+      "language": "Japanese",
+      "pages": 1,
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No contemporary clear reading or published daily permutation located in Rijneveld (2013) or checked literature."
+      },
+      "length": {
+        "tokens": 50,
+        "distinct": 25,
+        "unit": "symbols",
+        "measured": false,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "published",
+        "source": "https://raw.githubusercontent.com/joostrijneveld/blue-code-permutations/master/telegrams/16%20071004195 (SHA-256 a1e7a7f0642422c490acee8ad487362dfeda802bed02ffae79939df60d252f4f)",
+        "image_quality": "no images",
+        "notes": "Published kana transcript from Joost Rijneveld (2013) blue-code-permutations repository (50 kana symbols, 0 missing)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "code",
+      "transposition",
+      "superencipherment"
+    ],
+    "summary": "Imperial Japanese Navy Reciphered Dot Code (Blue Code): 4-kana base code groups (3 code kana + 1 mod-44 checksum kana) superenciphered by an 11x11 irregular grid with 6 nulls and a daily 11-column permutation.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 44,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": true,
+      "count": 6
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Published July 1936 grid fT and daily permutations for 1, 2, 3, 5, 8, 9, 14 July (Rijneveld 2013, Tables 6.20-6.21); grid used, daily permutation recovered independently.",
+    "notes": "Short intercepts (<90 kana) fill active grid cells row-major up to length L and read out permuted columns top-to-bottom."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "Physical NIMH Nuboer papers (coll. 070 inv. 4.18) and NARA OP-20-G holdings unchecked; no published reading or daily permutation in Rijneveld (2013) or online literature.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "transcription",
+      "published key"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Craig Vander Galien directed the work. No external verification is claimed.",
+    "tools": [
+      "bluecode_solver.c",
+      "replay.py",
+      "Fixed-order checksum and corpus controls"
+    ],
+    "models": [
+      "gemini-4-neon",
+      "OpenAI Codex (internal review)"
+    ],
+    "first_date": "2026-12-14",
+    "last_date": "2026-12-14"
+  },
+  "solution": [
+    {
+      "date": "2026-12-14",
+      "kind": "literature search",
+      "what": "Checked Rijneveld Tables 6.20 and 6.21, Appendix E, the companion repository and Cyphersolver’s Dot Code survey.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "control",
+      "what": "Calibrated exhaustive 11! mod-44 checksum solver on six published July 1936 days (1, 2, 3, 5, 8, 9 July, including short single telegrams of 42-70 kana): 6/6 exact recovery of Tables 6.20-6.21.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "solver",
+      "technique": [
+        "exhaustive search"
+      ],
+      "what": "Search on groups 0–6 of 071004195 gave a unique best score of 6/7.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "All four reserved checksums (groups 7–10) pass. Three of those four groups occur in the companion corpus. None of 100,000 random orders matched either score. Overall, 10 of 11 checksums pass and seven groups occur in the corpus. These are withheld output equations on the same ciphertext. Candidate orders can move an input symbol between the search and test groups. As a further internal check, refitting all columns on each of 99 shuffled transcripts, preserving the positions of missing signs, never equalled the full-message score. Group 1 fails. Its four transmitted signs remain unchanged.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Recovered the daily permutation by checksum search with Rijneveld’s published grid and kana order. Search on groups 0–6 of 071004195 gave a unique best score of 6/7.",
+    "contribution": [
+      "key recovered"
+    ],
+    "verification": [
+      "none"
+    ],
+    "provenance": "contributed",
+    "key_file": "key.json",
+    "texts": [
+      {
+        "doc": "catalogue_4692",
+        "state": "decoded, not read",
+        "transcription": "ciphertext.txt",
+        "decryption": "decoded_table.tsv",
+        "note": "Base-code groups only. See the rows for 4692 in decoded_table.tsv."
+      }
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "note": "Daily permutation of 4 July, with Google Gemini. OpenAI Codex assisted with internal review.",
+        "date": "2026-12-14"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Japanese plaintext translation of decoded 4-kana base-code groups",
+        "blocker": "no-key-material",
+        "detail": "No full codebook located. Rijneveld Appendix E gives a partial vocabulary."
+      },
+      {
+        "item": "Checksum failures and transcription doubts",
+        "blocker": "needs-physical-access",
+        "detail": "Compare with the original NIMH sheets. The error source is unknown."
+      }
+    ],
+    "validation": {
+      "date": "2026-12-14",
+      "verdict": "not applicable",
+      "notes": "The transposition yields four-kana code groups without Japanese plaintext. The validator has no Japanese language model."
+    }
+  }
+}
