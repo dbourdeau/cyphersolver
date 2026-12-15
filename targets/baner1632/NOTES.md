@@ -20,7 +20,7 @@ Recovered strictly ciphertext-only from `00219R` with zero key sheet or sibling 
 ## Mechanical coverage
 - **Letter tokens:** `290/290` (**100.00%**) of legible letter tokens mechanically decoded by `scripts/decrypt.py`.
 - **All cipher tokens:** `290/313` (**92.65%**; `20` unmapped nomenclator occurrences + `3` physically obscured/blotted positions under a paper fragment and ink blot).
-- **Cipher words:** `37/58` (`63.8%`) read as sense (`20` unmapped nomenclator occurrences + `1` damaged word `[?]rs` on `B219_L10`), so this target is classified honestly as **`read in part`**.
+- **Cipher words:** `37/58` (`63.8%`) read as sense (`20` unmapped nomenclator occurrences + `1` damaged word `[?]rs` on `B219_L10`), so this target is classified honestly as **`decoded, not read`**.
 
 ## Transcription doubts
 All transcriptions were made by AI vision agents viewing full-resolution Riksarkivet IIIF scan `R0000623_00219` (`1.9 MB`); **no human palaeographer has checked the signs**. Two independent blind AI passes (`transcription_pass1.txt`, `transcription_pass2.txt`) plus unclipped right-margin verification (`x = 0.75..1.00`) resolved all disputed signs:

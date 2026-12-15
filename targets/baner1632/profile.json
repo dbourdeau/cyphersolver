@@ -169,7 +169,7 @@
       "verdict": "pass",
       "notes": "claimed per-occurrence score -2.153; polyphony 0.0; 43 unread tokens left out; annealer on the real text from random keys reached -2.74"
     },
-    "class": "read in part",
+    "class": "not read",
     "key": "partial",
     "key_evidence": "Zero-anchor recovery of all 37 active German letter codes (290/290 legible letter tokens decoded; docs/_validate.py de-1640s reading -2.153 vs random keys z=+7.5, shuffled refit z=+7.8 -> verdict: pass); 12 nomenclator codes (20 occurrences) remain unmapped.",
     "method": "key recovered from ciphertext-only",
@@ -179,9 +179,9 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.927,
+    "fraction_read": 0.638,
     "fraction_read_method": "measured",
-    "fraction_read_source": "290 of 313 cipher tokens (92.65%) mechanically decoded by scripts/decrypt.py (100% of legible letter tokens; 20 unmapped nomenclator occurrences and 3 physically obscured/blotted positions remain).",
+    "fraction_read_source": "Cipher words read as sense: 37 of 58 (63.8%), 21 holes (20 unmapped nomenclator occurrences and one damaged word). Not the share of tokens mapped: 290 of 313 cipher tokens (92.65%) mechanically decoded by scripts/decrypt.py (100% of legible letter tokens; 20 unmapped nomenclator occurrences and 3 physically obscured/blotted positions remain).",
     "verification": [
       "statistical test",
       "historical consistency"
@@ -204,18 +204,12 @@
         "reading": "reading.md",
         "translation": "translation_en.md",
         "language": "de",
-        "state": "read in part",
+        "state": "decoded, not read",
         "cipher_words": 58,
         "holes": 21,
         "read_share": 0.638,
         "summary": "Johan Banér reports taking Friedberg and Landsberg, declining to be drawn too far from the King behind Munich by General Kratz, sending [82] (Duke Bernhard) to storm Füssen where Imperialist Lt.-Col. Torsi was killed, Lt.-Col. Boullion routing Archduke Leopold's Life Company and 200 dragoons and capturing Count Hohenems, and reports enemy arrival at Ingolstadt.",
-        "note": "290/290 (100%) legible letter tokens and 290/313 (92.65%) total tokens decoded; 20 nomenclator occurrences and 1 damaged word remain open.",
-        "reading_review": {
-          "grade": "B",
-          "by": "Viktor Kvant (AI-assisted reading check)",
-          "date": "2026-12-15",
-          "note": "Coherent German field dispatch from Donauwörth (16 July 1632) covering Friedberg, Landsberg, Füssen, Hohenems, and Ingolstadt; normalized in reading.md and translated in translation_en.md with unattested nomenclators clearly marked."
-        }
+        "note": "290/290 (100%) legible letter tokens and 290/313 (92.65%) total tokens decoded; 20 nomenclator occurrences and 1 damaged word remain open."
       }
     ],
     "key_file": [
