@@ -1,6 +1,8 @@
 # Averardo Serristori to Cosimo I, Rome, 9 April 1554 (catalogue 2341)
 
-Status: read in part, open avenues. A separate transcription of four lines and comparison with contemporary correspondence support the provisional reading of c. 193v.
+Status: read in part, open avenues.
+
+**The 80.44% word count applies only to the edited c. 193v.** It contains 1,927 of the dispatch’s 4,446 figures (43%). The larger c. 193r (2,218 figures) and the three shorter passages have literal decodes only. A separate transcription of four lines and contemporary correspondence support the provisional reading of c. 193v.
 
 Archivio di Stato di Firenze (ASF), Mediceo del Principato 425, cc. 192v–195r. The figures on cc. 193r–v make up one insert. There are three other figure passages amid clear text. The entire cipher body, 54 lines on five folios, is transcribed. [Catalogue 2341](https://cyphersolver.com/solve/2341.html) · [C. 192v](https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=576373&ua=425) · [C. 193r](https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=576374&ua=425) · [C. 193v](https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=576375&ua=425) · [C. 194r](https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=576376&ua=425) · [C. 195r](https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=576378&ua=425)
 
@@ -10,7 +12,16 @@ Key recovered based on adjacent plaintext. The adjacent plaintext is the interli
 
 On c. 193v, A assigned 1,819 of 1,927 figures. 468 of 1,421 eligible output letters fell in matched vocabulary substrings, versus maxima of 48 and 41 in 200 key shuffles and 200 figure shuffles respectively. The stricter shuffle fixing the gloss assignments reached at most 141. These are language scores. The available Git record contains A and its verso output in the same snapshot, so the claimed pre-decode freeze cannot be verified. The independent model transcription of four consecutive lines included 371 figures. A assigned 350 of those figures and matched 80 of 273 eligible letters.
 
-B assigns 1,872 of 1,927 figures on the verso. The 971 selected units include 35 unvalued units. The revised reading follows a separate collation of the verso, with 1,874 figures assigned and 31 open units among 970. It reads **292 of at least 363 cipher words (80.44%)**, one word above the 80% threshold of 291. The 71 holes include the seven doubtful word tokens in the capitalized brackets, including [?Marta]. Ink obscures the 4 in its 42. The counter splits each V.E. into two words and counts each bare gap as one. Some gaps span more than one word, so the share of the leaf actually read is lower. The Italian and English versions preserve the gaps. The literal decode records all five folios. In the separate qualified view, brackets also enclose every model-selected dot-dependent value, the disputed 03 and 81, and all unvalued units. The count covers c. 193v only. Doubtful capitalized words carry an explicit question mark so the counter treats them as holes. The copy of the decoder uses a bundled letter model trained on Canestrini's edition through 1553, plus Italian texts from Project Gutenberg. [Canestrini, Legazioni di Averardo Serristori](https://archive.org/details/bub_gb_eAY_I94htiwC)
+B assigns 1,872 of 1,927 figures on the verso. The 971 selected units include 35 unvalued units. The revised reading follows a separate collation of the verso, with 1,874 figures assigned and 31 open units among 970. It reads **292 of at least 363 cipher words (80.44%)**, one word above the 80% threshold of 291. The 71 holes include the seven doubtful word tokens in the capitalized brackets, including [?Marta]. Ink obscures the 4 in its 42. The counter splits each V.E. into two words and counts each bare gap as one. Some gaps span more than one word, so the share of the leaf actually read is lower. The Italian and English versions preserve the gaps. The literal decode records all five folios. In the separate qualified view, brackets also enclose every model-selected dot-dependent value, the disputed 03 and 81, and all unvalued units. The count covers c. 193v only. Doubtful capitalized words carry an explicit question mark so the counter treats them as holes.
+
+## Decoder and training texts
+
+The decoder keeps `italian_model.npz` to reproduce the published cuts. With the same key, beam and penalties, [a comparison](compare_model.py) using the shared `it-cinquecento` model at orders 1–4 without spaces changes 23 of 54 literal lines. On c. 193v L13 it groups the figures as `88 13 68 58` in place of `8 81 36 85 8`. That removes the boundary after the marked 8 at figure 80 needed for *comparso*. Run `python targets/serristori1554/compare_model.py` from the repository root. The separate whole-cipher statistical tests use `it-cinquecento`.
+
+The bundled model uses Witten–Bell interpolation on letters without spaces. The following files supplied the training text.
+
+- [Canestrini, *Legazioni di Averardo Serristori* (1853)](https://archive.org/download/bub_gb_eAY_I94htiwC/bub_gb_eAY_I94htiwC_djvu.txt), `bub_gb_eAY_I94htiwC_djvu.txt` (local copy `serristori_legazioni.txt`), lines 1,766–16,317 inclusive, counted three times. The later letters from May 1554 onward were excluded.
+- Each Project Gutenberg file was counted once. The texts were Manzoni, *I promessi sposi* ([pg45334.txt](https://www.gutenberg.org/ebooks/45334)), Machiavelli, *La mandragola, La Clizia, Belfagor* ([pg56498.txt](https://www.gutenberg.org/ebooks/56498)) and Villari, *Niccolò Machiavelli e i suoi tempi*, volumes I–III ([pg61704.txt](https://www.gutenberg.org/ebooks/61704), [pg61705.txt](https://www.gutenberg.org/ebooks/61705), [pg61706.txt](https://www.gutenberg.org/ebooks/61706)).
 
 ## Reading the marks
 
@@ -54,13 +65,13 @@ Outside the verso, selected anchors remain provisional. The recto mentions Porce
 
 ## Transcription doubts
 
-- 17 03 / 17 83 (193r L18) - read: 17 83 remains a candidate; checked: image, decode, three transcriptions, Cosimo's reply. The rounded alternating figure remains ambiguous.
-- 96 (193v) - read: *lo* in the supplement, with the exceptions in sense noted above. Checked against the gloss, image, transcriptions and other occurrences. Other polyphonic choices remain provisional.
-- 4, 8, 9 and 10 (193v) - read: values at the marked groups above. Checked against the enlarged images and three readings. The unmarked 10 on L14 does not establish *fatto*. The pairing of 408 on L1 casts doubt on the title. Two marks suggest 409 72 708 on L11. Neither triple has a known value. The group 03 in the same row may conceal 83 in *[familiarissimo]*.
-- 81 (193r and 193v) - read: unresolved. Checked the seven contexts and readings. *Qui* fits after *fino a* and *comparso*, but fails before *importanza*.
-- 4? (193v L14 start), 4? (L20 end) and ?9 (L22) - read: unresolved where the transcriptions and image do not settle the figure; checked: image, decode and transcriptions. “Homo”, “sospetto” and “tre” remain bracketed.
-- 501 (194r L2) - read: dotted 501, value open; checked: image and decode. The grouped reading cannot safely be equated with 511 at c. 193v L10.
-- Remaining uncertain figures retain ? in the full transcription. Unknown units keep their figures within brackets in the literal decode.
+- 17 03 / 17 83 (193r L18) - read: 17 83 remains a candidate; checked: image, decode, transcription; the three copies disagree on the rounded digit. Cosimo’s reply supports the proposed name.
+- 96 (193v) - read: *lo* in the supplement; checked: image, decode, transcription; the 1552 gloss supports *lo*. The contexts on L3, L7 and L9 remain broken. Other polyphonic choices remain provisional.
+- 4, 8, 9 and 10 (193v) - read: marked 4 = *pu* (provisional), 8 = *so*, 9 = *su*, 10 = *tu*; checked: image, decode, transcription; see the enlarged-image comparisons and parallel readings above. The unmarked 10 on L14 does not establish *fatto*. The pairing of 408 on L1 casts doubt on the title. Two marks suggest 409 72 708 on L11. Neither triple has a known value. The group 03 in the same row may conceal 83 in *[familiarissimo]*.
+- 81 (193r and 193v) - read: unresolved; checked: image, decode, transcription; the seven contexts disagree. *Qui* fits after *fino a* and *comparso*, but fails before *importanza*.
+- 4? (193v L14 start), 4? (L20 end) and ?9 (L22) - read: unresolved; checked: image, decode, transcription; the copies and image do not settle the figures. “Homo”, “sospetto” and “tre” remain bracketed.
+- 501 (194r L2) - read: dotted 501, value open; checked: image, decode, transcription; the grouped reading cannot safely be equated with 511 at c. 193v L10.
+- Remaining uncertain figures (all five folios) - read: ? where unresolved; checked: image, decode, transcription; uncertain digits stay marked in the transcription and unknown units remain in brackets in the literal decode.
 
 ## Open avenues
 
