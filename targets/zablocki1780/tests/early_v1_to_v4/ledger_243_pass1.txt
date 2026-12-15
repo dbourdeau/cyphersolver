@@ -1,0 +1,23 @@
+# Ledger, first pass (figure of record). Held-out scan 243, decoded once with frozen key v1 (decode_243_pass1_raw.txt).
+# Reference plaintext = the decipherment of the time written out around the box (243 above/below) and, for H01-H06,
+# the clear text on scan 242 (glossed cipher there ends with catchword 2271, which opens 243).
+# S = key value matches the plaintext unit at that place; E = key gives a value that does not match (or no plaintext unit);
+# N = key has no value. Format: line | group:keyvalue:plaintext:mark ...
+H01 | 2271:·:cha-:N 3324:·:-gri-:N 484:-né:-né:S 456:·:Mr:N 2734:de:(none):E 1:·:(none,Cte?):N 3017:-er:(none):E 1550:·:Her-:N 2250:-tz-:-tz-:S 3304:-berg:-berg:S 3378:,:,:S 3128:est:est:S 2237:·:du:N 407:même:même:S 2162:·:auteur:N
+H02 | 3381:.:.:S 3321:·:(para):N 218:l':l':S 3177:·:ex-:N 2267:-ci-:ci-:S 126:inter-:-joint:E 1435:Schlie-:-joint:E 2770:de_la:de_la:S 3305:-ga-:Ga-:S 1783:·:-ze-:N 1433:trop:-t-:E 1440:-te-:-te:S 2734:de:de:S 2250:-tz-:Berlin:E
+H03 | 3183:·:fe-:N 1055:-ra:-ra:S 850:preuve:preuve:S 2770:de_la:de_la:S 3356:·:gran-:N 3000:-é:-de:E 732:part:part:S 1021:que:que:S 218:l':l':S 2071:ami-:ami-:S 1483:·:-tié:N 1806:à:a:S 3332:·:eu:N 3000:-é:(none):E
+H04 | 2008:au:au:S 1235:-se:sé-:S 131:jour:-jour:S 2734:de:de:S 1233:sa:Sa:S 327:·:Mté:N 1813:à:à:S 1033:-r:Rein-:E 3:·:-s-:N 111:·:-berg:N 2250:-tz-:(Reinsberg):E 3303:·:(Reinsberg):N 3380:;:;:S 2138:aussi:aussi:S 2412:·:le:N
+H05 | 853:·:Pce:N 3:·:Hen-:N 481:-te-:(Henri):E 1060:-ri-:-ri:S 1623:·:vien-:N 2738:-dra:-dra:S 1334:·:-t-:N 62:il:il:S 55:ici:ici:S 814:pour:pour:S 240:la:la:S 3181:·:fê-:N 1440:-te-:-te:S 2770:de_la:de_la:S 1122:·:Rei-:N
+H06 | 1113:·:-ne:N 483:-ni:Re-gna-:E 3246:·:-gnan-:N 3000:-é:-te:E 3381:.:.:S 2303:·:(none):N 330:·:(none):N 3321:·:(para):N 2334:ces:Ces:S 131:jour:jours:S 2267:-ci-:-ci:S 1360:sou-:une:E 758:·:per-:N 1404:·:-sonne:N
+H07 | 240:la:la-:S 1035:·:-quelle:N 387:possi-:(on/sur):E 3314:·:glose:N 1233:sa:(on):E 2226:beaucoup:beaucoup:S 3063:encore:encore:S 1806:à:a:S 3134:·:été:N 320:me-:me-:S 484:-né:-née:S 1806:à:à:S 1366:·:Span-:N
+H08 | 2002:Poto-:-dau:E 2733:di-:ve-:E 1351:-du:-nant:E 1613:·:(venant):N 2087:-tant:-ant:S 1806:à:à:S 2266:ce:ce:S 1041:qu'il:qu'il:S 846:prétent-:prétend:S 3378:,:,:S 2411:·:comme:N 2284:·:crimi-:N
+H09 | 430:·:-nelle:N 3012:·:d'Etat:N 2432:·:(Etat):N 3133:·:de:N 2270:·:Prus-:N 878:·:-se:N 3381:.:.:S 456:·:Mr:N 2258:·:Buchholtz:N 1623:·:vient:N 320:me:me:S 2838:·:dire:N
+H10 | 2751:dans:dans:S 2266:ce:ce:S 322:·:mo-:N 411:-ment:-ment:S 3378:,:(:):E 1021:que:que:S 2333:c'est:c'est:S 1337:son:un:E 1222:·:Russe:N 3000:-é:(Russe):E 326:nom:nomm-:S 320:me-:Mi-:E 321:·:-ha-:N 178:·:-lo-:N 245:·:-wi-:N 1736:·:-c:N
+H11 | 1350:Her-:(Mihalowic):E 1021:que:que:S 242:le:le:S 2428:·:(Cte):N 1:·:Cte:N 3014:en:Hen-:S 181:·:-kel:N 217:-la-:(Henkel):E 1806:à:a:S 3221:fait:fait:S 2003:a:ar-:E 1037:-re:-re-:S 1473:·:-ter:N 242:le:le:S 2710:croi-:croy-:S 2087:-tant:-ant:S 3323:·:espion:N
+H12 | 127:·:Rus-:N 1222:·:Russe:N 3000:-é:(Russe):E 3380:;:;:S 361:mais:mais:S 62:il:il:S 320:me:me:S 2847:dit:dit:S 3014:en:en:S 407:même:même:S 1466:·:tems:N 1041:qu'il:qu'il:S 1235:-se-:se-:S 1033:-r:-ra:S 1125:·:relâ-:N 2272:-che-:-ché:S
+H13 | 3063:encore:encore:S 2135:·:aujourd'hui:N 2411:·:comme:N 62:il:il:S 3073:·:expo-:N 3000:-é:-se:E 2803:des:des:S 850:preuve:preuve:S 2442:·:-s:N 1388:·:convain-:N 2264:·:-can-:N 546:-nt:-t-:S 3018:-es:-es:S 2472:·:contre:N 301:lui:lui:S
+H14 | 3381:.:.:S 3371:·:(para):N 218:l':L':S 1808:·:ab-:N 2204:·:-bé:N 2734:de:De-:S 383:·:-ni-:N 483:-ni:-na:E 482:n':n':S 3132:été:est:E 741:pas:pas:S 840:·:present:N 33:J'ai:ici:E 44:je:je:S 482:n':n':S
+H15 | 1816:ai:ai:S 741:pas:pas:S 888:pû:pû:S 301:lui:lui:S 1128:·:re-:N 3020:et:-mett-:E 1447:-tre:-tre:S 240:la:la:S 2262:-c:déco-:E 1033:-r:-ra-:S 1484:-tions:-tion:S 1021:que:que:S 1233:sa:Sa:S 327:·:Majesté:N 1806:à:a:S
+H16 | 2733:di-:dai-:E 40:-ni-:-gné:E 3317:·:(daigné):N 301:lui:lui:S 2026:·:accor-:N 3017:-er:-dé:E 1331:très:très:S 3322:·:gra-:N 2267:-ci-:-ci-:S 3134:·:-euse-:N 1233:sa:-se-:E 411:-ment:-ment:S 3020:et:et:S 41:j':j':S 602:·:ose:N
+H17 | 852:·:pri-:N 3017:-er:-er:S 1707:·:Votre_Excellence:N 2734:de:de:S 1711:voul-:voul-:S 2231:bien:bien:S 242:le:le:S 368:·:man-:N 3017:-er:-der:S 1331:très:très:S 6:·:hum-:N 316:·:-ble-:N 2210:·:(humble):N 411:-ment:-ment:S 1806:à:à:S 1233:sa:Sa:S
+H18 | 327:·:Majesté:N 2734:de:de:S 318:ma:ma:S 732:part:part:S 3381:.:.:S 1781:·:(none):N 2212:·:(none):N 2262:-c:(none):E 183:·:(none):N 3381:.:(none):E 1350:Her-:(none):E 448:·:(none):N 2370:·:(none):N

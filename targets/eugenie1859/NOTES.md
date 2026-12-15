@@ -50,6 +50,7 @@ images of f9r and f17r. No change to his transcription or key follows. His token
   518; f15r, in the unread tail, 925 and 656 against 935 and 616 (not re-checked against the image); the header
   numbers 753 (f15r) and 1098 (f17r) are outside his cipher streams; 329 is his marked code 329z.
 - He agrees that f21r-v uses a different nomenclator.
+- 2 Dec 2026, Brice Dudout (issue #1157) [contributor's report, not checked here]: Jimmy Apples' key also fails on f. 21r (Brescia, 20 June 1859, Emperor to War, no. 1108): groups above 1396 (1422, 1515 twice, 1559, 1572), 11 of 78 groups with an entry, the most frequent group 141 (9 times) falls between *avons* and *bai*, and none of the code-E function words occurs (de 323, la 702, le 708, que 1040, vous 1385). This agrees with Lasry's control above, with the second key; f. 16 is probably the same other code, not tested. Recorded as a one-line note (decision by Daniel Bourdeau, 3 Dec 2026); no reading, key, count or class change.
 - Checked here (22 Oct 2026) against his TSV: 1193, 1265, 1155, 889, 355, 459 = es, 1210 = sort, 151 = bataille and
   868 = o all occur on the folios he names; 1143, 1268, 1115, 839, 353, 419, 1200, 751 and 808 do not. The images
   were not re-checked here.
@@ -191,16 +192,44 @@ folio cropped to the telegram sheet, its decryption with the enciphered parts in
   or assumed) and, as a page image, in `lasry/report/images/key_1.png`. `lasry/report/readable.md` follows the new
   version; the first PDF is kept.
 
+## Proposed sign corrections from blind shape checks (issue #1122): awaiting George Lasry
+
+Brice Dudout (with Claude) checked doubtful signs of this reading on blind shape plates (29 and 30 Nov 2026, issue #1122):
+one sign per question, thumbnail options taken elsewhere in the same hand with no value shown, rule and criteria hashed
+before the thumbnails, three hidden controls per plate, all passed (the plates and hashes are with him, not in the
+repository). **Decision by Daniel Bourdeau, 1 Dec 2026:** the proposals are recorded here as a re-reading log, **awaiting
+George Lasry's yes or no**. George Lasry's own report (`lasry/report/readable.md`) is not edited, and no reading, key,
+count or class here is changed until he answers. Recorded by Claude (AI agent) for Daniel Bourdeau; the shapes were not
+looked at here. Credit, if used: "blind shape check, Brice Dudout, plate eugenie1859-2911 (plate 116) and eugenie1859-3011 (plate 151)".
+
+| place | as transcribed | sign seen (blind) | proposed |
+|---|---|---|---|
+| f. 30r l. 5 | "768" | the last figure is a 3 (plate 151); the 29 Nov proposal "708 = le" (plate 116) is **withdrawn** by Brice Dudout | **703**: not in `lasry_key.csv` (702 la, 704 lai): a key gap |
+| "162z" | 162 + an overwritten figure | the visible final state reads 3 (plate 151; under his pre-written rule this settles nothing) | 1623: not in the key, a key gap |
+| f. 30r l. 4 | "565" (middle figure overwritten) | 555 confirmed | *général*, as read |
+| f. 9r l. 3 | "?51" | 751 confirmed | *main*, as read |
+| f. 9r l. 8 | "485" | as transcribed | a key gap, as recorded |
+
+A third witness at the same places (added 2 Dec 2026, from Jimmy Apples' `apples/transcription.txt`, issue #1157; not
+checked on the images): f. 30r, the group before 162z, Lasry's "768", is their `#708` (*le*), the reading Brice Dudout
+proposed on 29 Nov and withdrew for 703 on 30 Nov; f. 30r "565" is their `#565`, left unread (Lasry and Brice: 555
+*général*); f. 9r "?51" is their `#751` (*main*), as Brice confirms; f. 9r "485", a key gap for Lasry, is their `#485` =
+*eurs* (FL-EURS, "fleurs"). It is passed to George Lasry with the #1122 questions.
+
+Effect if accepted: no word is gained; 703 and 1623 are recorded as key gaps. Not settled: the other "z" groups (329z,
+980z, 1047z, 1102z) may be worth a look on the images. Checked here: `lasry_key.csv` has 702 = la, 704 = lai, 708 = le,
+no 703 and no code in the 1620s; 555 = général and 751 = main are there.
+
 ## Remaining gaps
 
-- the cipher pages: unread groups between the deciphered runs - blocker: no-key-material; left as George Lasry marks them; no other key or plaintext known; his decipherment is the only one
+- the cipher pages: unread groups between the deciphered runs - blocker: no-key-material; left as George Lasry marks them; no other plaintext known; Jimmy Apples' own decipherment (`apples/`, issue #1157) has 4 groups Lasry's key lacks (10z, 26z, 485, 882) and leaves 22 distinct groups unread, ten of them groups Lasry's key values; whether it fills any of his holes is for him to judge
 - 2 of 11 cipher pages, deciphered in part: not transcribed or deciphered in full in Lasry's report - blocker: no-key-material; his report status says so; outside this project's work, no other key or plaintext known
 
 ## Escalation
 
 - [x] siblings: neighbours belong to George Lasry's BnF survey; no sibling key found here
-- [x] clear-pages: the report's pages and the manuscript on Gallica checked against his text; no further decipherment held
-- [x] known-keys: Lasry's reconstructed key is the only key; shown on the page
+- [x] clear-pages: the report's pages and the manuscript on Gallica checked against his text; a second decipherment, Jimmy Apples' (published on X 5 Oct 2026, issue #1157), is in `apples/` and compared above
+- [x] known-keys: Lasry's reconstructed key, shown on the page, and Jimmy Apples' key of 232 groups (`apples/key.tsv`), compared group by group (2 Dec 2026)
 - [x] print: no edition of the unread passages found
 - [n/a] key-rebuild: the key reconstruction is George Lasry's, not this project's work
 - [x] retry: his full Readable text (24 Oct 2026) read and measured; holes left as he marks them
@@ -220,3 +249,168 @@ Jozef Krajčovič's token streams for f7r, f10r, f11r and f12r (issue #194) are 
 ## Prince Napoléon dispatches: the f12 alignment checked (8 Nov 2026, issue #194)
 
 Jozef Krajčovič's alignment of the 135 groups of f12r with the prince's own minute (400AP/118 n° 59) and his dictionary of 149 codes (`kjfriedo/`, PR #285) were checked as far as the project can: the four images that carry decipherments of f7, f10, f11 (as received in Florence) and the Emperor's reply of 11 June were read at the size shipped and every value the issue lists is written over the groups; the 15 groups of f12 whose code has a value on those decipherments agree with the alignment (all in meaning, 10 in exact wording); and 18 of the 23 repeated-code pairs of f12 fall on the same plaintext unit, against at most 2 for any shifted alignment or shuffle of the units (`kjfriedo/PROJECT_CHECK.md`). Not checked: the BnF transcription of the groups against the scan (Gallica is not reachable), the tier B and C values, groups 87 to 97, 78 and 110. The Prince Napoléon key is **not** written up: it is a different key from Lasry's Emperor–Empress key and would be its own target, after the groups are compared with the scan and a stretch is held out.
+
+## Prior art: Jimmy Apples' decipherment (X, 5 Oct 2026; issue #1157, 2 Dec 2026)
+
+**Decision by Daniel Bourdeau, 2 Dec 2026:** Jimmy Apples' decipherment of code E is recorded as prior art, with its dates
+beside George Lasry's: both decipherments, no ranking beyond the dates. Lasry's reading, key, counts and class are not
+changed. His CC0 files are imported into `apples/` (`apples/PROVENANCE.md`) beside Lasry's, not in place of them. Recorded by
+Claude (AI agent) for Daniel Bourdeau.
+
+The GitHub account Jcode1956 filed issue #1157 (https://github.com/dbourdeau/cyphersolver/issues/1157, 2 Dec 2026, 05:17 UTC):
+a decipherment of all twelve code-E telegrams of NAF 11355 from the Gallica images, "from the ciphertext alone", with GPT 6
+Astra and Opus 5.5; key of 232 groups (68 confirmed, 149 probable, 15 tentative), 422 of 447 coded text tokens read (94.4%),
+22 distinct groups unread; transcription, key, checker, output and a paper in the repository
+https://github.com/Jcode1956/1859-Napoleon-Code-E (CC0). Credit asked for: "Jimmy Apples, with the help of GPT 6 Astra and a
+little bit of help from Opus 5.5" (the repository README says "Anonymous").
+
+**The dates.**
+- Jimmy Apples: by the issue, published on X on 5 Oct 2026 (https://x.com/apples_jimmy/status/2106790735647539352). The post
+  was not seen (x.com is blocked from this session). Its number decodes, by X's public ID scheme, to 4 Oct 2026, 16:57 UTC,
+  which is 5 Oct, 03:57 at UTC+11, the offset of the repository's commits: consistent with the stated date, if the link is
+  the post. The repository's two commits are dated 15 Oct 2026, 11:52 and 12:08 (+1100) (self-declared dates).
+- By the issue, S. Tomokiyo recorded it on Cryptiana (a blog post of October 2026 and `GL.htm#SEC4`), crediting Jimmy Apples
+  "with the English translation and the f15 gap-filling". Not seen: cryptiana.blogspot.com and cryptiana.web.fc2.com are
+  blocked from this session.
+- George Lasry: report "BnF cipher research" dated 10 Oct 2026, sent 13 Oct; revised version with f. 15r read and the
+  codebook at 242 groups, 30 Oct 2026 (sections above).
+
+**Contamination question.** On the dates as stated, Jimmy Apples' X post comes before Lasry's report, and his f. 15r reading
+(in the repository commit of 15 Oct) before Lasry's 30 Oct revision of f. 15r; his f. 15r sentence "Je recueille partout des
+doléances relatives aux exactions commises par l'ennemi" is word for word Lasry's 30 Oct reading of the same run. Whether
+Lasry saw the X post, the repository or Tomokiyo's post before 10 Oct or 30 Oct is not known; he is to be asked (with the
+#1122 questions). Until he answers, the outcome method stays as Lasry reports it ("Ciphertext-only: Yes"), and the profile
+records that another decipherment was published online before his report.
+
+**Comparison (2 Dec 2026, the project's own script on `lasry_key.csv` and `apples/key.tsv`).** 228 groups are in both keys
+(Lasry 242, Apples 232). Setting accents, apostrophes and capitals aside, 211 have the same value and 17 differ; most of the 17
+differ only in where a syllable is cut (197 cau/cause, 227 ch/che, 524 fleurs/fl, 1274 tions/tion, 457 er/ère, 476
+Etats/éta, 704 lai/laient, 284 contents/content, 109 assé/as, 512 faut/faux, 1 un/une); the different words are 262
+compensé/consolé, 849 noms/nominations, 941 personne/pertes, 1038 quand/prince, 1043 que les/quelques, 1210 sort/sortant
+(Lasry's value first). 14 groups are only in Lasry's key (85, 103, 151, 163, 274, 555, 633, 666, 735, 1142, 1197, 1203, 1216,
+1230) and 4 only in Apples' (10z and 26z full stops, 485 eurs, 882 officiers). Such an overlap is what two correct
+decipherments of one code should give; it neither shows nor excludes a shared source. The readings differ where those groups
+fall: f. 29r Lasry "Quand on est loin, il faut y regarder à deux fois", Apples "répond du prince. On est [735]"; f. 32r Lasry
+"Personne de connaissance blessé", Apples "Pertes de [274] sans [163] [1142]-se"; f. 17r Lasry "une bataille sur Chiese"
+(151 bataille, his 22 Oct answer), Apples' repository "une main sur Chiese" but the issue "[1325] [751] sur la Chiese". The
+issue's note "f15 Lasry reads 981 where we read 310" mixes two groups: both read 310 *cueille*, and Lasry's own correction
+was 981 to 381 *do*. The contributor's `check.py` was read, not run; its figures are his. Not checked on the images.
+
+## 2 August 1870: code E in use in 1870 (Craig Vander Galien, 12 Dec 2026)
+
+Contributed by Craig Vander Galien with AI tools (AI disclosure below). Files: `vandergalien/` (its README lists
+them), the reading `texts/napoleon1870_0802_reading.md` and its translation `texts/napoleon1870_0802_en.md`.
+
+**Result.** The 2 August draft fits the alphabetical code E used in 1859. The alignment gives seven probable values.
+
+Jozef Krajčovič published the draft, its groups and their pairing with a clear copy in the same fonds
+in [“Imperial code”, 27 November 2026](https://github.com/kjfriedo/fr-1870-ciphers/blob/a54d513a3f47c61c4e201ec12947c20e499d62ec/README.md#imperial-code-emperor--empress). He reads 781 for the sixth group.
+The contribution here is the identification with code E and the syllable alignment using Bapst’s printed text.
+
+**The document.** Archives nationales (Paris), Fonds Napoléon, 400AP/68, dossier 3 ("Dépêches diverses, août 1870"),
+day folder "2 Août", microfilm frames DAFANCH97_MIC018002957 and ...2958
+(https://www.siv.archives-nationales.culture.gouv.fr/siv/UD/FRAN_IR_053754/c-abwtr6ykc--w5kuyaziezu7). Napoleon III's
+own draft of a telegram from Metz to the Empress at Saint-Cloud, "Metz 2 Août 1870 3-55 soir", headed twice "Chiffre
+spécial à traduire", with clerks' notes in the margin ("N° 712", "Remise 4-35"). It tells of the Prince Imperial's
+baptism of fire at Saarbrücken and is in clear except one clause:
+
+    Je saurai [tenir, struck out] 1255 658 30 / 1352 785 181 1265 708 / 705 549 552 qu'il convient.
+
+The whole draft, with its struck-out words, is in `vandergalien/draft_1870-08-02_transcription.txt`; the groups alone
+in `vandergalien/draft_1870-08-02_ciphertext.txt`. The images are not copied (their reuse is under the Archives
+nationales' conditions); the frames are open in its online reading room.
+
+**The clear text in print.** Germain Bapst, *Le maréchal Canrobert*, IV (Paris, Plon, 1909), p. 199, prints the
+telegram in clear, ending "Nous t'embrassons tendrement. Je saurai tenir à Vimercati le langage qu'il convient."
+(page image https://archive.org/download/lemarchalcanrobe04baps/page/n212.jpg); the same sentence, with "qui
+convient", is in a 1906 volume on the Défense nationale and in *La Revue hebdomadaire* 1908. Bapst gives the hour as
+5 h. 55; the address, the Saarbrücken account and the closing tie his text to this draft. None of these prints the
+groups or names the code. Count Vimercati was at Metz with the draft treaty with Italy and Austria.
+
+**Decryption** (`vandergalien/draft_1870-08-02_decryption.txt`, written by `vandergalien/check_draft_1870.py`):
+
+| group | piece of the printed text | code E (lasry_key.csv / apples/key.tsv) | check |
+|---:|---|---|---|
+| 1255 | ten | not in either key | between 1249 te and 1261 tes |
+| 658 | ir | not in either key | between 656 ions and 660 is |
+| 30 | à | a (Lasry) / à (Apples) | same value |
+| 1352 | vi | not in either key | between 1346 ver and 1376 vons |
+| 785 | mer | mer | same value |
+| 181 | ca | not in either key | between 179 c and 195 cas |
+| 1265 | ti | ti | same value |
+| 708 | le | le | same value |
+| 705 | lan | not in either key | between 704 lai (Lasry, uncertain) / laient (Apples) and 708 le |
+| 549 | ga | not in either key | between 548 g and 553 gen |
+| 552 | ge | not in either key | between 548 g and 553 gen; after 549 ga, as it should be |
+
+Reading: Je saurai **ten-ir à Vi-mer-ca-ti le lan-ga-ge** qu'il convient: "tenir à Vimercati le langage", the five
+words of the printed text, no hole. The word struck out just before the groups, "tenir", is what the first two
+groups say.
+
+**What is added to the key** (`vandergalien/key_1870_additions.tsv`): 1255 ten, 658 ir, 1352 vi, 181 ca, 705 lan,
+549 ga, 552 ge, each from this one occurrence, graded "derived (known plaintext, one occurrence)", to be treated as
+probable, not confirmed. Four published values are found again in a second, later document: 30 à, 785 mer, 1265 ti,
+708 le.
+
+**Method.** Two parts in `profile.json`: the clause is "read from existing decipherment" (the printed clear text);
+the seven values are "key recovered based on plaintext from external sources", that is a key extension from the
+alignment of the groups with the printed text. The research lane (Claude Fable 5.2) says it read the clause from the
+1859 key and the alphabetical places before it searched for the sentence in print; that order cannot be shown to a
+reader, and the result does not rest on it: the check below uses the printed text as known plaintext.
+
+**Checks** (`python3 targets/eugenie1859/vandergalien/check_draft_1870.py --check`; output in `check_expected.txt`):
+- Every way of cutting the printed words "tenir à Vimercati le langage" into eleven pieces, one per group, tested
+  against both published keys (the key's value where a key has the group, a strict alphabetical bracket in each key
+  where it does not): one cut of 27,132 passes; with pieces allowed across word boundaries, the same one of 1,144,066.
+- `python docs/_replay.py eugenie1859/vandergalien --check`: 5 of 5 words and 11 of 11 groups are the key's output.
+  The replay covers the 1870 draft only, not the 1859 readings.
+- Control: the other Napoleon III code in print, Daniel Tant's transcription of a two-part code of about 1865-67
+  (ARCSI 377, and 382, a partial copy), gives unrelated words at these numbers (1255 résist..., 658 mal, 30 les,
+  705 Il,s,se, 552 mou,r).
+- The script also prints the chance that eleven numbers drawn independently and uniformly from 1 to 1396 would agree
+  with the keys as well (6.6e-29). That figure holds only under those assumptions and is an illustration, not a
+  calibrated probability that the identification is right.
+
+**Limits** (from the review). The draft shows that code E was used for this telegram in August 1870. It does not show
+that the whole book was unchanged since 1859, or that it was the only private code of the campaign. The seven new
+values rest on one occurrence each. The lane went through 400AP/68 dossiers 1 to 3 on contact sheets and saw no other
+piece in this code; a short run of numbers inside a clear telegram could have been missed.
+
+**Open item, not a reading.** The printed "Dépêches de la cour" (*Papiers et correspondance de la famille
+impériale*, I, 1870, no. 13, pp. 420-421) has the Empress to the Emperor, Paris, 7 August 1870, 2.25 p.m., with a
+clause of thirteen groups its editors could not translate: 56, 924, 39, 413, 873, 281, 247, 540, 47, 899, 161, 897,
+681. Same correspondents five days later and the same form (a clear telegram with one coded clause), and all thirteen
+groups are inside 1 to 1396, so code E is a candidate. But only 681 has a published value ("je vous", uncertain in
+both keys), and the places the other twelve take between known entries give no clause we can defend. Not read; the
+key attribution is a lead only. More values of code E (the unread groups of the 1859 telegrams, any other 1870
+telegram in this code) are what could test it.
+
+**A different telegram on 7 August.** [AN AE/II/1958, image 1](https://commons.wikimedia.org/wiki/File:Télégramme,_demeuré_en_partie_chiffré,_de_Napoléon_III_à_l’impératrice_Eugénie_1_-_Archives_Nationales_-_AE-II-1958.jpg) goes from the Emperor at Metz
+to the Empress in Paris. The open item above goes from the Empress to the Emperor and contains neither
+658 nor 705. Krajčovič noted both numbers in AE/II/1958. On the image the first cipher run starts
+`705 560 866` after “4 heures”. On the next line, towards the right, we read `658 340 767`.
+Applying the proposed entries and both published code E tables gives `lan […] […]` and `ir […] […]`.
+Neither table supplies the next two groups in either case. The first sequence does not repeat
+`705 549 552` (*langage*), and 658 does not follow 1255 (*tenir*). The final group 2293 exceeds
+the highest number in the published code E tables. The repetitions alone establish neither the code
+nor the syllables. This is a check on two occurrences only. No reading is claimed for AE/II/1958.
+
+**Credits.** Jozef Krajčovič published the document and the pairing. Craig Vander Galien transcribed the draft,
+identified the clause with code E and proposed the seven values with AI assistance. Germain Bapst printed the
+clear text. George Lasry and Jimmy Apples supplied the keys used for the alignment. The 1859 credits stand.
+
+**AI disclosure.** Claude Fable 5.2 (Anthropic) ran the research lane: it searched the Archives nationales file,
+transcribed the draft, made the alignment and searched for prior art. OpenAI GPT-6.2 Sol read the eleven
+groups a second time, blind, and checked the alignment. Claude Opus 5.5
+(Anthropic) made this folder: it checked the groups and the header again on the frames, wrote the check script and
+the replay adapter, redid the prior-art search on 12 Dec 2026 (`vandergalien/PRIOR_ART.md`) and edited this NOTES
+section and `profile.json`. OpenAI Codex checked the two frames against Krajčovič’s readings and tested the two recurrences. The review is by tools of the contributor's own toolchain and is not claimed as an
+independent verification; no `reading_review` is written for the new text. Responsibility rests with Craig Vander
+Galien.
+
+## Transcription doubts
+
+- 181 or 781 (2 Aug 1870, frame DAFANCH97_MIC018002958, second line, third group) - read: 181 for the alignment; checked: image, decode, transcription; Krajčovič reads 781. The first digit has a short horizontal stroke across a short slant, like the initial 1 of 1352 and the last 1 of 181. The 7s of 785 and 708 have much longer descending strokes. The shape alone leaves room for doubt. Only 181 admits *ca* in *Vi-mer-ca-ti*, between 179 *c* and 195 *cas*. In both keys 781 lies between 780 *men* and 783 *ment*. Replacing 181 with 781 leaves no passing cut.
+- 1265 (2 Aug 1870 draft, AN 400AP/68 frame ...2958, second line of groups, fourth group) - read: 1265 (ti), not 1261; checked: image, decode, transcription; the last figure has the long descending stroke of every 5 in this hand (1255, 658, 1352, 785, 705, 549, 552), a blind second transcription (OpenAI GPT-6.2 Sol) also has 1265, and 1265 = ti is in both published keys where the printed text needs "ti".
+- the other nine groups of the 2 Aug 1870 draft - read: as transcribed; checked: image, decode, transcription; read at full size, the same in the blind second transcription, none marked doubtful by either reader, and each agrees with the printed clear text under code E.
+- the 1859 telegrams (NAF 11355; summarised here from "Proposed sign corrections from blind shape checks" above, not re-checked by this contribution) - read: as George Lasry's transcription (f. 30r "768", "162z", "565"; f. 9r "?51", "485"); checked: image, decode, transcription (Brice Dudout's blind shape plates 116 and 151; Jimmy Apples' transcription as a third witness); open, awaiting George Lasry's yes or no.

@@ -1,0 +1,771 @@
+{
+ "planche": "courtin-0312",
+ "seeds": {
+  "questions": 1657312,
+  "options": 1657313
+ },
+ "images": {
+  "068": "courtin-1657/full/v068.jpg",
+  "069": "courtin-1657/full/v069.jpg",
+  "070": "courtin-1657/full/v070.jpg"
+ },
+ "forms": {
+  "F1": {
+   "lecture": "1",
+   "ex": [
+    [
+     "069",
+     [
+      923,
+      2686,
+      944,
+      2723
+     ],
+     "v069g.L15, 1 de « 41 » (ce)"
+    ],
+    [
+     "070",
+     [
+      1742,
+      1335,
+      1762,
+      1370
+     ],
+     "v070g.L3, 1 de « 41 » (ce)"
+    ],
+    [
+     "069",
+     [
+      3428,
+      1190,
+      3452,
+      1233
+     ],
+     "v069d.L7, 1 de « 41 » (ce)"
+    ]
+   ]
+  },
+  "F7": {
+   "lecture": "7",
+   "ex": [
+    [
+     "069",
+     [
+      3274,
+      1652,
+      3311,
+      1684
+     ],
+     "v069d.L12, 7 de « 79- » (mo)"
+    ],
+    [
+     "068",
+     [
+      4405,
+      2636,
+      4442,
+      2675
+     ],
+     "v068d.L1, 7 de « 76- » (ma)"
+    ],
+    [
+     "070",
+     [
+      1398,
+      1928,
+      1442,
+      1968
+     ],
+     "v070g.L9, « 7 » (d)"
+    ]
+   ]
+  },
+  "ST": {
+   "lecture": "tréma",
+   "ex": [
+    [
+     "069",
+     [
+      4362,
+      2875,
+      4392,
+      2888
+     ],
+     "v069d.L19, tréma de « 5: » (u)"
+    ],
+    [
+     "069",
+     [
+      4636,
+      2860,
+      4670,
+      2871
+     ],
+     "v069d.L19, tréma de « 44: » (que)"
+    ],
+    [
+     "070",
+     [
+      1772,
+      1893,
+      1808,
+      1910
+     ],
+     "v070g.L9, tréma de « 68: » (se)"
+    ]
+   ]
+  },
+  "SB": {
+   "lecture": "barre",
+   "ex": [
+    [
+     "070",
+     [
+      1663,
+      1911,
+      1721,
+      1924
+     ],
+     "v070g.L9, barre de « 9- » (s)"
+    ],
+    [
+     "069",
+     [
+      4258,
+      1237,
+      4336,
+      1253
+     ],
+     "v069d.L8, barre de « 58- » (la)"
+    ],
+    [
+     "068",
+     [
+      4615,
+      2624,
+      4689,
+      2638
+     ],
+     "v068d.L1, barre de « 92- » (ne)"
+    ]
+   ]
+  },
+  "SC": {
+   "lecture": "circonflexe",
+   "ex": [
+    [
+     "069",
+     [
+      920,
+      2254,
+      958,
+      2281
+     ],
+     "v069g.L11, circonflexe de « 34^ »"
+    ],
+    [
+     "069",
+     [
+      1982,
+      2535,
+      2022,
+      2563
+     ],
+     "v069g.L14, circonflexe de « 11^ » (vo)"
+    ],
+    [
+     "070",
+     [
+      1228,
+      1134,
+      1257,
+      1156
+     ],
+     "v070g.L2, circonflexe de « 10^ »"
+    ]
+   ]
+  },
+  "SF": {
+   "lecture": "trait de fin de ligne",
+   "ex": [
+    [
+     "070",
+     [
+      2388,
+      1720,
+      2442,
+      1745
+     ],
+     "v070g, fin du trait de remplissage d’une ligne en clair (L7)"
+    ],
+    [
+     "069",
+     [
+      2385,
+      1445,
+      2432,
+      1465
+     ],
+     "v069g, fin du trait de remplissage d’une ligne en clair (avant L5)"
+    ],
+    [
+     "070",
+     [
+      2388,
+      1044,
+      2450,
+      1075
+     ],
+     "v070g, fin du trait de remplissage d’une ligne en clair (avant L2)"
+    ]
+   ]
+  }
+ },
+ "questions": [
+  {
+   "code": "D1",
+   "cible": [
+    "069",
+    [
+     1460,
+     1458,
+     1486,
+     1502
+    ]
+   ],
+   "ctx": [
+    1414,
+    1446,
+    1515,
+    1512
+   ],
+   "options": [
+    "F1",
+    "F7"
+   ],
+   "lieu": "v069g.L4, chiffre de « 1- » (T-A 1?7-, T-B 1-?7-)",
+   "lecture_actuelle": "F1"
+  },
+  {
+   "code": "D2",
+   "cible": [
+    "069",
+    [
+     1595,
+     1550,
+     1627,
+     1587
+    ]
+   ],
+   "ctx": [
+    1545,
+    1518,
+    1675,
+    1597
+   ],
+   "options": [
+    "F1",
+    "F7"
+   ],
+   "lieu": "v069g.L5, 2e chiffre de « 67: » (T-B 67:?61:)",
+   "lecture_actuelle": "F7"
+  },
+  {
+   "code": "D3",
+   "cible": [
+    "069",
+    [
+     1018,
+     2088,
+     1054,
+     2122
+    ]
+   ],
+   "ctx": [
+    970,
+    2076,
+    1102,
+    2134
+   ],
+   "options": [
+    "F1",
+    "F7"
+   ],
+   "lieu": "v069g.L9, 1er chiffre de « 71: » (T-B 71:?11:)",
+   "lecture_actuelle": "F7"
+  },
+  {
+   "code": "D4",
+   "cible": [
+    "069",
+    [
+     1659,
+     2180,
+     1702,
+     2217
+    ]
+   ],
+   "ctx": [
+    1611,
+    2168,
+    1750,
+    2229
+   ],
+   "options": [
+    "F1",
+    "F7"
+   ],
+   "lieu": "v069g.L10, 1er chiffre de « 71: » (T-A 71:?)",
+   "lecture_actuelle": "F7"
+  },
+  {
+   "code": "M1",
+   "cible": [
+    "069",
+    [
+     4494,
+     1233,
+     4530,
+     1250
+    ]
+   ],
+   "ctx": [
+    4449,
+    1221,
+    4575,
+    1295
+   ],
+   "options": [
+    "ST",
+    "SB",
+    "SC"
+   ],
+   "lieu": "v069d.L8, signe sur « 58: » du mot irrésolu (T-A 58:, T-B 58)",
+   "lecture_actuelle": "ST"
+  },
+  {
+   "code": "M2",
+   "cible": [
+    "069",
+    [
+     4669,
+     1223,
+     4704,
+     1240
+    ]
+   ],
+   "ctx": [
+    4624,
+    1211,
+    4749,
+    1285
+   ],
+   "options": [
+    "ST",
+    "SB",
+    "SC"
+   ],
+   "lieu": "v069d.L8, signe sur « 86 » du mot irrésolu (T-A 86, T-B 86:)",
+   "lecture_actuelle": "ST"
+  },
+  {
+   "code": "S1",
+   "cible": [
+    "070",
+    [
+     962,
+     1136,
+     994,
+     1152
+    ]
+   ],
+   "ctx": [
+    917,
+    1124,
+    1039,
+    1198
+   ],
+   "options": [
+    "ST",
+    "SB",
+    "SC"
+   ],
+   "lieu": "v070g.L2, signe sur « 56: » {rupture} (T-A et T-B 56:?)",
+   "lecture_actuelle": "ST"
+  },
+  {
+   "code": "S2",
+   "cible": [
+    "070",
+    [
+     2078,
+     1134,
+     2116,
+     1154
+    ]
+   ],
+   "ctx": [
+    2030,
+    1122,
+    2165,
+    1200
+   ],
+   "options": [
+    "ST",
+    "SB",
+    "SC"
+   ],
+   "lieu": "v070g.L2, zone au-dessus de « 74 » {Roys} (lu sans signe ; référence d’équilibre = tréma)",
+   "lecture_actuelle": "ST"
+  },
+  {
+   "code": "S3",
+   "cible": [
+    "069",
+    [
+     3148,
+     1628,
+     3185,
+     1644
+    ]
+   ],
+   "ctx": [
+    3103,
+    1616,
+    3230,
+    1690
+   ],
+   "options": [
+    "ST",
+    "SB",
+    "SC"
+   ],
+   "lieu": "v069d.L12, signe sur « 74: » (le ; T-A et T-B 74:*)",
+   "lecture_actuelle": "ST"
+  },
+  {
+   "code": "S4",
+   "cible": [
+    "070",
+    [
+     1162,
+     1810,
+     1192,
+     1826
+    ]
+   ],
+   "ctx": [
+    1128,
+    1798,
+    1240,
+    1872
+   ],
+   "options": [
+    "ST",
+    "SB",
+    "SC"
+   ],
+   "lieu": "v070g.L8, signe sur « 74: » (le ; T-A et T-B 74:*)",
+   "lecture_actuelle": "ST"
+  },
+  {
+   "code": "S5",
+   "cible": [
+    "070",
+    [
+     1487,
+     1896,
+     1517,
+     1922
+    ]
+   ],
+   "ctx": [
+    1442,
+    1884,
+    1562,
+    1975
+   ],
+   "options": [
+    "ST",
+    "SB",
+    "SC"
+   ],
+   "lieu": "v070g.L9, signe sur le 2e « 7 » de « 7 7: » (T-A 7:?, T-B 7\")",
+   "lecture_actuelle": "ST"
+  },
+  {
+   "code": "S6",
+   "cible": [
+    "070",
+    [
+     1439,
+     1506,
+     1470,
+     1522
+    ]
+   ],
+   "ctx": [
+    1394,
+    1494,
+    1515,
+    1568
+   ],
+   "options": [
+    "ST",
+    "SB",
+    "SC"
+   ],
+   "lieu": "v070g.L5, signe sur « 58: » (T-A 58, T-B 58:)",
+   "lecture_actuelle": "ST"
+  },
+  {
+   "code": "S7",
+   "cible": [
+    "070",
+    [
+     1468,
+     1602,
+     1497,
+     1619
+    ]
+   ],
+   "ctx": [
+    1423,
+    1590,
+    1542,
+    1664
+   ],
+   "options": [
+    "ST",
+    "SB",
+    "SC"
+   ],
+   "lieu": "v070g.L6, signe sur « 58: » (T-A 58, T-B 58:)",
+   "lecture_actuelle": "ST"
+  },
+  {
+   "code": "S8",
+   "cible": [
+    "069",
+    [
+     3638,
+     2455,
+     3670,
+     2471
+    ]
+   ],
+   "ctx": [
+    3593,
+    2443,
+    3715,
+    2517
+   ],
+   "options": [
+    "ST",
+    "SB",
+    "SC"
+   ],
+   "lieu": "v069d.L18, signe sur « 8: » (T-B 8:?)",
+   "lecture_actuelle": "ST"
+  },
+  {
+   "code": "S9",
+   "cible": [
+    "068",
+    [
+     4527,
+     2622,
+     4565,
+     2644
+    ]
+   ],
+   "ctx": [
+    4482,
+    2610,
+    4610,
+    2684
+   ],
+   "options": [
+    "ST",
+    "SB",
+    "SC"
+   ],
+   "lieu": "v068d.L1, signe sur « 60: » (T-A 60:?, T-B 60:*)",
+   "lecture_actuelle": "ST"
+  },
+  {
+   "code": "E1",
+   "cible": [
+    "069",
+    [
+     2372,
+     2338,
+     2423,
+     2358
+    ]
+   ],
+   "ctx": [
+    2290,
+    2326,
+    2445,
+    2412
+   ],
+   "options": [
+    "SB",
+    "ST",
+    "SF"
+   ],
+   "lieu": "v069g.L12, trait sur « 8- » après « 97 » {ga} (T-B 8-?)",
+   "lecture_actuelle": "SB"
+  },
+  {
+   "code": "E2",
+   "cible": [
+    "069",
+    [
+     2398,
+     1795,
+     2438,
+     1818
+    ]
+   ],
+   "ctx": [
+    2300,
+    1785,
+    2445,
+    1870
+   ],
+   "options": [
+    "SB",
+    "ST",
+    "SF"
+   ],
+   "lieu": "v069g.L7, trait sur le « 9- » final (T-A 9-?, T-B 9)",
+   "lecture_actuelle": "SB"
+  },
+  {
+   "code": "E3",
+   "cible": [
+    "069",
+    [
+     2407,
+     1997,
+     2438,
+     2025
+    ]
+   ],
+   "ctx": [
+    2300,
+    1987,
+    2445,
+    2075
+   ],
+   "options": [
+    "SB",
+    "ST",
+    "SF"
+   ],
+   "lieu": "v069g.L9, trait sur le « 9- » final (T-A 9-?, T-B 9)",
+   "lecture_actuelle": "SB"
+  },
+  {
+   "code": "E4",
+   "cible": [
+    "069",
+    [
+     2392,
+     2106,
+     2440,
+     2132
+    ]
+   ],
+   "ctx": [
+    2300,
+    2094,
+    2445,
+    2178
+   ],
+   "options": [
+    "SB",
+    "ST",
+    "SF"
+   ],
+   "lieu": "v069g.L10, trait sur le « 59- » final (T-A 59-?, T-B 59)",
+   "lecture_actuelle": "SB"
+  },
+  {
+   "code": "K1",
+   "cible": [
+    "069",
+    [
+     4158,
+     866,
+     4196,
+     881
+    ]
+   ],
+   "ctx": [
+    4113,
+    854,
+    4241,
+    928
+   ],
+   "options": [
+    "ST",
+    "SB",
+    "SC"
+   ],
+   "lieu": "contrôle : v069d.L5, tréma de « 44: » (Duquesne)",
+   "controle": "ST"
+  },
+  {
+   "code": "K2",
+   "cible": [
+    "069",
+    [
+     4699,
+     2869,
+     4758,
+     2880
+    ]
+   ],
+   "ctx": [
+    4654,
+    2857,
+    4803,
+    2931
+   ],
+   "options": [
+    "ST",
+    "SB",
+    "SC"
+   ],
+   "lieu": "contrôle : v069d.L19, barre de « 9- » (Duquesne)",
+   "controle": "SB"
+  },
+  {
+   "code": "K3",
+   "cible": [
+    "069",
+    [
+     1228,
+     2484,
+     1262,
+     2520
+    ]
+   ],
+   "ctx": [
+    1180,
+    2472,
+    1310,
+    2532
+   ],
+   "options": [
+    "F1",
+    "F7"
+   ],
+   "lieu": "contrôle : v069g.L13, 2e 7 de « 77- » (me, d’armer)",
+   "controle": "F7"
+  }
+ ]
+}

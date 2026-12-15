@@ -1,0 +1,21 @@
+# UNITÉ 78r.12
+
+## Record chains_all.json : 78r.12
+- style: "angular Latin/Greek-like letters: X (= ya, the most frequent), 1 (= alif), small circle (= dal), a reversed C/⊐ (= ra), T (= ta) and T with a dot (= tha), a heart (= mim), ε (= ha), 9 (= waw), ⅃ (= lam), T with a fork, a comb; dividers a stroke with three dots above"
+- red_gloss: false
+- technique_note: "78r l.9-11: ثم كتب المخدوم المشار اليه للشيخ ابرهيم الوزفي [?] المقيم بطرابلس بلسن [?] على نسق الحروف وذكر الشيخ شهاب الدين المترجم انه حله وارسله وضعه [?] وهو ('then the aforementioned master wrote to the shaykh Ibrahim al-Wazfi [?], resident in Tripoli, ... in the order of the letters, and the shaykh Shihab al-Din al-Mutarjim said that he solved it and sent it ...; and it is'). After the block 78v l.6: وهذا كتبته بقلم قديم وجدت به اشيا في كتاب وهو ('and this I wrote in an old pen, with which I found things in a book; and it is'). 'ala nasaq al-huruf describes the plaintext: its words begin with the letters of the alphabet in order (ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه و لا ي)."
+- notes: "The draft called l.7-10 Arabic that does not parse; it is the alphabet acrostic the heading announces. Worm hole on 78r l.13 through a divider."
+- fit_check: "fits: 87 signs vs 88 letters; 28 groups vs 29 words. Group by group equal (تم | ثقه and غلو | في are split as on the page) except ريا: the cipher has only ر ي at the foot of 78r (2 signs, no divider) and goes straight on to زهي at the top of 78v (3 signs), i.e. the alif of ريا is missing and the divider between the two words is not written. Sign values consistent: X = ya in اي, حوى, خدري, زهي, سولي, صدري, ضيفي, ظبي, علي, قدري, لي, يدري; circle = dal in بدر, جودر, خدري, صدري, قدري, والضد, يدري; heart = mim in تم, كم, معه, نوم, هم."
+- answered: "yes"
+- plaintext.text: "اي بدر تم ثقه جودر حوى خدري دع ذكر ريا زهي سولي / شفا صدري / ضيفي طلع ظبي علي غلو في قدري كم لي معه نوم هم / والضد لا يدري"
+
+## Ligne keys_eye/REPORT.md
+| 78r.12 | 88 | 88 | 88 | 33 | 20 | 100.0% / 100.0% (68 occ.) | n/a | consistent: each repeated shape takes one letter. |
+
+## keys_eye/78r.12.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 88
+- letters: 88
+- measures: {"signs_total": 88, "letters_total": 88, "aligned_pairs": 88, "shapes": 33, "singleton_shapes": 20, "repeated_occurrences": 68, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ي": ["S2", "S29"], "د": ["S4", "S15", "S33"], "ق": ["S9", "S30"], "ه": ["S10", "S31"]}}
+- verdict: "consistent: each repeated shape takes one letter."
+- notes: "The end of 78r l.13 has the complete group ريا, short bracket, X, then a ١ and a dotted divider. A 2× detail confirms both the alif and the divider where the record reported a missing alif and divider. The letter words follow the alphabet in order. The oppositely facing zigzags on 78v ll.1 and 4 are different shapes. Different dāl forms occur in بدر and يدري; the latter has a larger pointed bowl."

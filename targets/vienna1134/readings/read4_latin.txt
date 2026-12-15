@@ -1,0 +1,196 @@
+# ÖNB Cod. 1134, fol. 86r-87r (c181-c183) and 89v from l. 23 (c188): Latin recipes, pass 4 (recipe-Latin model)
+# Crops: work\r181b\Lnn_k.png (thirds, 3x, deskewed blue channel; as in read2_c181.txt), new crops work\r4\.
+# Model: la-recipes (lang\corpora\la-recipes.txt, 8.3 M chars, order 5, latin, spaces; built by work\cdl.py,
+#   registry entries in work\lang_entries_la_recipes.json). Lexicon: work\lex_latrecipes.txt (3,139 words).
+# Decoder: python work\cdl.py <cls file> --lex work\lex_latrecipes.txt (tools\classdecode.py with la-recipes).
+# Transliteration: lectionary letter values (alphabet.md) for c181-c183 as in the earlier passes; z-sign written a,
+#   4-sign r, 9-shape o/g (O where open), ∂ d, : i, 7 / h-shape et, ~ abbreviation mark, ? unread sign.
+# Reading: plain = read from the shapes; {LM} = word ranked into place by the model or lexicon, then checked
+#   against the crop (kept only where the crop does not contradict it); [..] = unread; (x) = expansion.
+# Format: canvas line | transliteration | reading | English | high/mid/low
+
+## c181 (fol. 86r)
+c181 L01 | O:ba dluau: ~bara Nad:a~ 7 ?b?de~ N:sOlN~ m:radN | [..] [..] [..] [..] et [..] [..] [..] | ... and ... | low
+c181 L02 | peat Nd:a~ba maO~ Nab~ ?bcOca~ qNe : NNLthN SNaad | [..] [..] [..] [..] [..] que [..] [..] | ... which ... | low
+c181 L03 | ?eNN~ ba:?:? t mNN~ LLLe?Ou~ 7 L?ra h:Os N:L ceO:Oad~ | [..] [..] [..] [..] [..] et [..] [..] [..] [..] | ... and ... | low
+c181 L04 | hd pbatN~: Odna albam ceLOa~ a?h:ba aLLNa | [..] [..] [..] albam [..] [..] [..] | ... white ... | low
+c181 L05 | ??dalt dLObca~ N:dde~ 7 ??h: Obramad:N~ aNdat~ ama~ | [..] [..] [..] et [..] [..] [..] [..] | ... and ... | low
+c181 L06 | h~e? ma NLt~ moLN~ b? :NLa~ coNp:taNt h malN m~? | [..] [..] [..] [..] [..] [..] [..] et [..] [..] | ... and ... | low
+c181 L07 | abrot~:a. p:b:a. eaLLa. ba~ d. proth?. acac:a. gu~bi:. | abrot(an)ia{LM}. [..]. [..]. [..] [..]. [..]. acacia. gu(m)mi{LM}. | southernwood, ..., acacia, gum | mid (acacia high; abrotania, gummi mid; rest low) [list of simples, each closed by a point]
+c181 L08 | baacs. pb~OO. la:zNLLa. mNNba. bel~. taLLadd. Ota~ | [..]. [..]. la(p)is lazuli?{LM}. mumia?{LM}. b(d)el(lii){LM}. [..]. [..] | ..., lapis lazuli(?), mummy(?), bdellium, ... | low (bdellii mid)
+c181 L09 | dt. terLaLL. mNLta l:LLtNt [gap] dab:ca perd [coct: above] ?d, 9 u:no bono~ | [..]. [..]. [..] [..] [..] [..] [..], cum uino bono | ... with good wine | mid (cum uino bono high; rest low) [9 = cum before uino as on 86v; interlinear "cocti"?]
+c181 L10 | uL9 L?:rea. hNO. p:ona. mNLta. hN:ma. aOOh. a??a~ | [..]. [..]. p(e)onia{LM}. [..]. [..]. [..]. [..] | ..., peony(?), ... | low
+c181 L11 | t cab?? hNla b:gaLLa ?? m:Oa? hN maNrh?d:N~ ca~ | [..] [..] [..] [..] [..] [..] [..] [..] [..] | unread | low
+c181 L12 | ?Nae c?f: caLLO~ daNcs ?a?a~ al: maLta dNs?l pNlad | [..] [..] [..] dauci{LM}? [..] [..] [..] [..] [..] | ... carrot(?) ... | low
+c181 L13 | ?Ob : aO~ 7 ?cO:d: 7 pLLa 7 ?aLL 7 ??:?ha | [..] [..] et [..] et [..] et [..] et [..] | ... and ... and ... and ... and ... | low (et high)
+c181 L14 | ?at gNtta bota~ daNap t~c:adN~ :f mNLa? q? ? : | [..] gutta{LM} [..] [..] [..] [..] [..] [..] | ... a drop(?) ... | low
+c181 L15 | : LNcOcONLa ??? Ltat Np:l: tadat 7 b?a | [..] [..] [..] [..] [..] [..] et [..] | ... and ... | low
+c181 L16 | bcOO caLLa q?r ha???:a ama leO ?eca NOO Oab cal?OOO | [..] cassia?{LM} [..] [..] [..] [..] [..] [..] [..] [..] | ... cassia(?) ... | low
+c181 L17 | ? pNlNer Na: L? b:L Na leOOa? aLLa Na Nedat ma:L | [..] puluer(em){LM} [..] [..] [..] [..] [..] [..] [..] [..] [..] | ... powder ... | low
+c181 L18 | ? art a~ :: magaf pot 7 da ad: h:Ma 9 ? b:? | [..] [..] [..] ii [..] [..] et [..] [..] [..] cum [..] [..] | ... 2 ... and ... with ... | low
+c181 L19 | ? arat ectOb q~Na:Lt ad cO?? qbocdf bo: p?h~ | [..] [..] [..] [..] ad [..] [..] [..] [..] | ... for ... | low
+c181 L20 | 7 ma ta pasLr? N moOatta bbdN~ G ~am: 7 a?? | et [..] [..] [..] [..] [..] [..] [..] [..] et [..] | and ... and ... | low
+c181 L21 | ?a ah:pO q~ ah al::r maLthr asp 7~ paLLO gObgas lah:gL | [..] [..] q(uod) [..] [..] [..] [..] et [..] [..] [..] | ... which ... and ... | low
+c181 L22 | GO:t N?ba ca~ pbOt Lc?Na ac pOb?~ h:O das:tal | [..] [..] [..] [..] [..] [..] [..] [..] [..] | unread | low
+c181 L23 | : cfarbat L?Lta~ ad aNL? 7 dol?r?m~ 9dam bNgdl?ana~ p~ | [..] [..] [..] ad [..] et dolorem{LM} [..] [..] p(er)? | ... for ... and pain ... | low (ad, et high; dolorem mid)
+c181 L24 | carh:eO aO:r fa?d:r pe??eOa ahat?O c?ba?:L ?Lr aNb | [..] [..] [..] [..] [..] [..] [..] [..] | unread | low
+c181 L25 | ?d:a h Nt L?:t bO~ a del?za ?L?hb paLL?a ca?:r | [..] et ut [..] [..] [..] [..] [..] [..] [..] | ... and so that ... | low
+c181 L26 | dO:r ?adr a??? NaLLda Nb aNlaO q~ dab:tN petr | [..] [..] [..] [..] [..] [..] q(uod)? dabitu(r){LM} [..] | ... which will be given ... | low
+c181 L27 | ?t balLa~ N?a?amL: . ℞ rubarb~. gar:of. c:nao~:. h r:cd. | [..] balsa(mi)?{LM} [..]. Recipe reubarb(ari). gariof(ili). cinamo(m)i. et [..]. | ... balsam(?) ... Take rhubarb, cloves, cinnamon, and ... | mid (℞, reubarbari high; gariofili, cinamomi mid; rest low)
+c181 L28 | ?ta9da. k~ c:N tadaNm: arOatNm:. x:lObaLLam:. ?ch. | [..]. [..] [..] calami{LM} aromatici{LM}. xilobalsami{LM}. [..]. | ... sweet flag, balsam wood ... | low (xilobalsami mid)
+c181 L29 | O:. LLLOar:::. cOfh. mErat~:. h. h alb:. p:ret~. caLL:a. | [..]. [..] iii. [..]. [..]. [..]. [..] albi{LM}. piret(ri). cassia. | ... 3 ... white ..., pellitory, cassia | mid (piretri, cassia mid; iii mid; rest low)
+c181 L30 | ?arOa:. s~uc:. trhOa. carpobaLLa~m:. as~ L:9dlOaf ÷. | [..]. succi{LM}. [..]. carpobalsami. [..] ligni aloes?{LM} ÷. | ... juice ..., fruit of the balsam tree, aloe-wood(?) | mid (carpobalsami high; succi, ligni aloes low)
+c181 L31 | sOrac~. caLNm:Na. sOrac~. h. sagap:::. galban:. Oa~ | storac(is){LM} calamit(e){LM}. [..]. et? sagapini. galbani. ga- | storax calamite, ..., sagapenum, galbanum ... | mid (sagapini, galbani mid; storacis calamite low)
+c181 L32 | -?ac~. asa. asdf. ammO:a:. dNeOa. mirra. l:ban:. ma- | -[..]. asa. asa f(etida)?{LM}. ammo(n)ia(c)i{LM}. [..]. mirra. libani. ma- | ... asafoetida, ammoniac, ..., myrrh, frankincense ... | mid (mirra, libani high; asa, ammoniaci mid; rest low)
+c181 L33 | -c~. anacard:. agar:c:. lh:t. sap:N:. L:c:? Y. cOlOrgb. | -(sti)c(is)?{LM}. anacardi. agarici. [..]. [..]. [..]. [..]. | mastic(?), marking nut, agaric, ... | mid (anacardi, agarici high; rest low)
+
+## c182 (fol. 86v) [codes as in work\cls_c182_c183.txt where not re-read: A = z-sign a/r, E = bowl+stem e/d/o, L = tall stem l/s/t/f, N = n/u, R = 4-sign, C = c/t, G = g/h]
+c182 L01 | ?dtt:. bbr?:h:. ?:Oar? . h . :::: . c?p~:. ??O?:. cass:. [margin ?:?a?:] | [..]. [..]. [..]. ℥? iiii. ci(per)i{LM}. [..]. cassi(e). | ... 4 (ounces?), galingale(?), ..., cassia | mid (iiii, cassie mid; ciperi low) [continues the list of 86r L27-33: quantities now follow the items]
+c182 L02 | pE~t. LaL::. YacE:s. [..] LEl. masL?OrEa. c~b9 YaacEOba: | [..]. [..]. [..]. [..] [..]. [..]. [..]. [..] | unread item names | low
+c182 L03 | E~:. caLLLcE . h . :::: . h . ʒ . ::: . ca~phora. LELLE::. mNLLC: et : | [..]. cass(ie)?{LM} ℥? iiii et ʒ iii. ca(m)phora{LM}. [..]. [..] et [..] | ... cassia(?) 4 (ounces?) and 3 drams; camphor ... | mid (iiii, ʒ iii high; camphora mid; cassie low)
+c182 L04 | :::: . h . Y . Snoolabbl:. p:p:L AE?: et LEgE et AE:E ?~:gEoRL et ?::: | iiii et [..]. [..]. [..] [..] et [..] et [..] [..] et [..] | 4 and ... and ... | low (iiii, et high)
+c182 L05 | m?Et p~ ?ELL [gap] t NNL~ pELAAcm~ LEp~N pA?L:L: :cRE NN- | [..] p(ro)? [..] [..] [..] [..] [..] [..] [..] [..] | unread | low
+c182 L06 | mAt p:LE?ALE~ 9 et ?LC:L et pE?CgARL LEpLE?: LAL et ?EA | [..] [..] cum et [..] et [..] [..] sal{LM} et [..] | ... with and ... and ... salt and ... | low
+c182 L07 | ?~CE et gNoLLAR:: ELg?oG~LAEE et N:?EEE et ANA LE et L:LA LE | [..] et [..] [..] et [..] et ana [..] et [..] [..] | ... and ... and ..., of each ... and ... | low (et high, ana mid)
+c182 L08 | pEE et EL?:n pALL 9 N:NE mELE A?L:N L~: E?LEEm | [..] et [..] [..] cum uino [..] [..] [..] [..] | ... and ... with wine ... | mid (cum uino high)
+c182 L09 | LC?GE b:bE ?~ E~ E?LN~ moAbEL ?NEoL EEpALL NANL~ p~AL:L | [..] bibe{LM}? [..] [..] [..] [..] [..] [..] [..] [..] | ... drink(?) ... | low
+c182 L10 | CEE~:L ?NNE~ E LE~ REL~ :NALAtA LE:t N~E:m:f ℞ mALNm | [..] [..] [..] [..] [..] [..] [..] [..] Recipe [..] | ... Take ... | low (℞ mid)
+c182 L11 | moAbNA~ N?EEC~ p ?ACC~ N:LELLA gNgA? CoCL? 9 LNELN? | [..] [..] [..] [..] [..] [..] cocta?{LM} cum [..] | ... cooked(?) with ... | low
+c182 L12 | et L?ALE N:NE et AELEEA pEA: NEEE et ?L? NEG ?A~ R: L: L?? [...] | et [..] uino et [..] [..] [..] et [..] [..] [..] [..] [..] [..] | and ... wine and ... and ... | low (et, uino mid)
+c182 L13 | EE pELE~ et NEEL~ LooA LELE p~ EE N:NE bE~ p~ pEE~ L~ pALL | [..] [..] et [..] [..] [..] p(ro)? de{LM} uino bo(no){LM} p(ro)? [..] [..] [..] | ... and ... of (good?) wine ... | low (uino mid)
+c182 L14 | CAE:L:LA R NAb AE mALN~ ?NpL:: G:C LEC C? :NEE:E LEL pEL | [..] | unread | low
+c182 L15 | ?A:LE 8 CALNENE LE~E ?:LE ?ALLE bE~ 8 ANE ?ELE et LE | [..] [8] [..] [..] [..] [..] [..] [8] [..] [..] et [..] | ... and ... | low
+c182 L16 | mE ?ELL iii LE :oA et cAL:L :AL LE~ N N: mE EAL?N LA | [..] [..] iii [..] [..] et [..] [..] [..] [..] [..] [..] [..] [..] | ... 3 ... and ... | low (iii, et high)
+c182 L17 | moELLE ?EANt ? EARAL CEEf p~ [gap] ℞ ?E?C C?G AL?EG | [..] [..] [..] [..] [..] p(ro)? Recipe [..] [..] [..] | ... Take ... | low (℞ mid)
+c182 L18 | ?EE pNLmo Ep:L: ?p:LEEm p~AL:L: ?EE LE LE~E: LE~ ℞ AL? | [..] pulmo{LM} [..] [..] [..] [..] [..] [..] [..] Recipe [..] | ... lung ... Take ... | low (pulmo mid, ℞ mid)
+c182 L19 | uad? ap::. pEltO~ hatta. rapp?a:. sapp?h: a?nth tEnE [..] dauLa LadNLa Lc?h | [..] apii. pet(r)o(sel)i?{LM} [..]. [..]. [..]. [..] [..] [..] [..] [..] [..] | ... celery, parsley(?) ... | mid (apii mid; rest low) [herb list]
+c182 L20 | ha ma~tea ma~taYp: ma?h? [..] ?b? ?u?E Oa: abY:h:. ?Ep: sau:na. ar?t?a | [..] me(n)ta{LM} me(n)tas(tri){LM} mar(rubii)?{LM} [..] [..] [..] [..] abs(in)thii{LM} [..] sauina ar(temisi)a?{LM} | ... mint, horse-mint, horehound(?), ..., wormwood, savin, mugwort(?) | mid (sauina mid; menta, mentastri, absinthii low-mid; rest low) [herb list]
+c182 L21 | ?Ea:l: b?Ea YanaEt.. Ed sana?Ed. O:ll EOa?h [..] manip~los. i. pEt:pEl:: | [..] [..] [..] [..] [..] [..] [..] manipulos i. [..] | ... 1 handful ... | mid (manipulos i high; rest low)
+c182 L22 | ʒ?bN: manip~l. ll: O:a LEtE~h i~ uaLE 9 uino [..] | [..] manipul(um) [..] [..] [..] in uase{LM} cum uino [..] | ... a handful ... in a vessel with wine ... | mid (manipulum high, cum uino high; in uase low)
+c182 L23 | ALGE GApEbAL~ ?~LbL LELLE~ mA?E et LNLE LEpALLE p~p:NEL~ :L:mE | [..] [..] [..] [..] [..] et [..] [..] [..] [..] | ... and ... | low
+c182 L24 | ℞ L~:ANA~ et ACNLLA LELL CALA ?LE 8 ?EER: ?AE: E:LELLA LE | Recipe [..] et [..] [..] [..] [..] [8] [..] [..] [..] [..] | Take ... and ... | low (℞ mid, et high)
+c182 L25 | GNEE C:C?ELE mE?ELLE LCbENEE Ag~ L ?EmEELLE~: LE?? [...] | [..] | unread | low
+c182 L26 | p: pE~ pEatN l:l:. u:ole. l:gE~ cN: papal~ [..] Y?Lb Eua Y9L:ELL YE: | [..] [..] [..] lilii{LM}. uiole. [..] [..] papau(eris){LM} [..] | ... lily, violet, ..., poppy(?) ... | mid (uiole mid; lilii low-mid; papaueris low) [ointment-type list]
+c182 L27 | et mEEL:A CEALbC L~m:CLA bALEE :gN:L mA?ENE ELE~ L: et L:gE | et [..] [..] [..] [..] [..] [..] [..] [..] et [..] | and ... and ... | low
+c182 L28 | G~ mNAE:LLEL EpAG et pNL [gap] AGR:E C ÷ et ?N i iiii ? EE~ | [..] [..] [..] et [..] [..] [..] [..] et [..] i iiii [..] [..] | ... and ... and ... 1, 4 ... | low (et, numerals high)
+c182 L29 | ANg ENLAg:A 9 N:NE pOtata LEbNEL? a.. et CA:L E:L:E | [..] [..] cum uino potata?{LM} [..] [..] et [..] [..] | ... with wine, drunk(?) ... and ... | mid (cum uino high; potata low)
+c182 L30 | G:L~ CELEbEGAL 8 et L~ 9CoELAG f~ :GL:C?EL LAGG:E p~A:LE | [..] [..] [8] et [..] [..] [..] [..] [..] [..] | ... and ... | low
+c182 L31 | EE~ NGL:LAA C?LLA p LoE~ ?b:G? 9NLLA: L: 9 N:NE et ?:LAL NALo | [..] [..] [..] [..] [..] [..] [..] [..] cum uino et [..] [..] | ... with wine and ... | mid (cum uino high)
+c182 L32 | f:LLE et gA?boL:LAbE CAt [gap] ℞ EmoGg:EEL L?LgoAL: ?EE~ m:LLE | [..] et [..] [..] Recipe [..] [..] [..] [..] | ... and ... Take ... | low (℞ mid)
+c182 L33 | ?E 9 p:p:bALLE i EEALE~ pELgE LAL~ et 9 N:NE E:LEgEAL NNmNEL | [..] cum [..] i [..] [..] sal(is){LM} et cum uino [..] [..] | ... with ... 1 ... salt and with wine ... | mid (cum uino high; sal low)
+c182 L34 | EE CoENEN CN: G 9 GNRAL~ LLE:N ? ALbN~ L:L et LAL~ : pELmL ?: 9 fE | [..] [..] [..] [..] cum [..] [..] [..] [..] [..] et sal(is){LM} [..] [..] [..] cum [..] | ... with ... and salt ... with ... | low
+c182 L35 | :L~ p:GALL LNL NEE ?bA NobG LCbEELE C EENg LEGRAN: ? 9 | [..] [..] [..] [..] [..] [..] [..] [..] [..] [..] [..] cum | unread | low
+c182 L36 | ?EE pEALC: NEEG~ LAL:N ? L:L b? :CoARAL ?bL et pE~ NEEL~ LgEE | [..] [..] [..] [..] [..] [..] [..] [..] [..] et [..] [..] [..] | ... and ... | low
+
+## c183 (fol. 87r) [prior codes kept: no line re-read in full this pass; most lines lose their right edge]
+c183 L01 | p~ LELA~ ℞? EE:p~ ℞? EbAoALA~ ℞? ENgE~ ?EALG et ?NL~g ℞? Eo:L 9N[...] | p(ro)? [..] Recipe? [..] Recipe? [..] Recipe? [..] [..] et [..] Recipe? [..] | for? ? take ? take ? take ? ? and ? take ? | low
+c183 L02 | et ?L NgA~ boE~ [gap] hEsh? L:uuu. L? ÷ iiiii 8~ et oz [...] | et [..] [..] [..] [..] uinu(m)?{LM} [..] ÷ iiiii [8] et uncias [...] | and ... wine(?) ... 5 ... and ounces ... | low
+c183 L03 | CNA: L?pEE NELL GL CLpACLf~ ARgEL ELAL b:bEG L:? [...] | [..] [..] [..] [..] [..] [..] [..] [..] [..] | ? ? ? ? ? ? ? ? ? | low
+c183 L04 | CE :E GNbLAL~E: LAAbGE CA?~ L~ 8 NNEg gELA N:E~ [...] | [..] [..] [..] [..] [..] [..] de? [..] [..] [..] | ? ? ? ? ? ? of? ? ? ? | low
+c183 L05 | L~LA :b CLA gLAgEE pAC: LAC iiiii LEp:Eo :E? [...] | [..] [..] [..] [..] [..] [..] iiiii [..] [..] | ? ? ? ? ? ? 5 ? ? | low
+c183 L06 | L:Eg NR iiii L?C AL:E: LAL~ N?E~ EEERAL~ N?: [...] | [..] [..] iiii [..] [..] sal(-) [..] [..] [..] | ? ? 4 ? ? salt ? ? ? | low
+c183 L07 | NLE~ EALL~ bEAE~ et o:A~ Ep: N:LA~ EpELCAL~ et ℞? E [...] | [..] [..] [..] et [..] [..] [..] [..] et Recipe? [..] | ? ? ? and ? ? ? ? and take ? | low
+c183 L08 | LE?f: pooG~ pg et CALf?A bLN:GA :p~LEAL~ et : A~ [...] | [..] [..] [..] et [..] [..] [..] et [..] [..] | ? ? ? and ? ? ? and ? ? | low
+c183 L09 | 9?GR CN:L~ ?ALL NGLL:A pA CgEGEE ?A b:?A pALL: [...] | [..] [..] [..] [..] [..] [..] [..] [..] [..] | ? ? ? ? ? ? ? ? ? | low
+c183 L10 | ?LEC RN p~ mEEL~ et b:?A pEL ℞? ?NAE~ et NAE[...] | [..] [..] p(ro)? [..] et [..] [..] Recipe? [..] et | ? ? for? ? and ? ? take ? and | low
+c183 L11 | ℞? o Ep m: LE et ALGL ℞? o C~EL [gap] L~ ℞? E:NEELGCA fN ? [...] | Recipe? [..] [..] [..] [..] et [..] Recipe? [..] [..] [..] Recipe? [..] [..] [..] | take ? ? ? ? and ? take ? ? ? take ? ? ? | low
+c183 L12 | oLN L?:CAAA L? [...] ?Eb bALgNA? EALL:A E:NALLoA LN 5 [...] | [..] [..] [..] [..] [..] [..] [..] [..] [..] | ? ? ? ? ? ? ? ? ? | low
+c183 L13 | L:bEoEL pAt LAN: [...] ?: ?LEE Et A [...] ?L?A EANE LEGNA [...] | [..] [..] [..] [..] [..] [..] [..] [..] [..] [..] | ? ? ? ? ? ? ? ? ? ? | low
+c183 L14 | NmAEoL ALEEA b? [...] bNLG :LAp:L x : [...] AbLL pANN LN? [...] | [..] [..] [..] [..] [..] [..] [..] [..] [..] [..] | ? ? ? ? ? ? ? ? ? ? | low
+c183 L15 | p:L b LGo: E:LoLN [...] ?N gN:LAA LEg ? [...] ? L : mALE:o: [...] | [..] b? [..] [..] [..] [..] [..] [..] [..] [..] [..] [..] | ? ? ? ? ? ? ? ? ? ? ? ? | low
+c183 L16 | EE LpAN: cAp: A? [...] AELApLAEA L:LEGE? [...] ?p pAL:L: ALLE [...] | [..] [..] [..] [..] [..] [..] [..] [..] [..] | ? ? ? ? ? ? ? ? ? | low
+c183 L17 | LA LmAELNoAE N [...] NA~ cAp:L b o:N [...] ?A b ALLEp:o:A~ [...] | [..] [..] [..] [..] [..] b? [..] [..] b? [..] | ? ? ? ? ? ? ? ? ? ? | low
+c183 L18 | LoN gNE AE:LA [...] ?LANAEL EGNA: LEt [...] N mAGEL :LEL [...] | [..] [..] [..] [..] [..] [..] [..] [..] [..] | ? ? ? ? ? ? ? ? ? | low
+c183 L19 | EAE: LLALAf AEL? [...] EANA:L 9 EoNAE [...] ?pE NALN LE [...] | [..] [..] [..] [..] cum [..] [..] [..] [..] | ? ? ? ? with ? ? ? ? | low
+c183 L20 | EEN : ENAL~ 9EEL [...] EAN:L ℞? EoNAE [...] ?EAE LNLoAE [...] | [..] [..] [..] [..] [..] Recipe? [..] [..] [..] | ? ? ? ? ? take ? ? ? | low
+c183 L21 | ?bEoEGA:L GAAL [...] ELLEA LNN~ REL L?A [...] LAGE AmAEL :L [...] | [..] [..] [..] [..] [..] [..] [..] [..] [..] | ? ? ? ? ? ? ? ? ? | low
+c183 L22 | LE EoEL EAA: L:L [...] ?AAbNEEL LAL [...] LALL ANLEEg [...] | [..] [..] [..] [..] [..] sal [..] [..] | ? ? ? ? ? salt ? ? | low
+c183 L23 | ANENLEA LG?A NL [...] : NEA? CE?LGE:L [...] LNEEA ? [...] | [..] [..] [..] [..] [..] [..] [..] [..] | ? ? ? ? ? ? ? ? | low
+c183 L24 | Ap:EL LEA:EL CE [...] ?NEoEAL p:E :L [...] : EAGNAbL [...] | [..] [..] [..] [..] [..] [..] [..] [..] | ? ? ? ? ? ? ? ? | low
+c183 L25 | LE?:L pGE EAL? [...] ?ELLE ALG pE [...] LpNLb:E NALf: [...] | [..] [..] [..] [..] [..] [..] [..] [..] | ? ? ? ? ? ? ? ? | low
+c183 L26 | ?AL:L LoA ? [...] EAL? LEAL:L CA [...] ENN:E b L:GL [...] | [..] [..] [..] [..] [..] [..] [..] b? [..] | ? ? ? ? ? ? ? ? ? | low
+c183 L28 | AA NEELNoAL NL [...] N EpN N bEoA [...] NEL? ℞? EGA mA [...] | [..] [..] [..] [..] [..] [..] [..] [..] Recipe? [..] [..] | ? ? ? ? ? ? ? ? take ? ? | low
+c183 L30 | L:o : L:gL N [...] :: N: L dr R [...] iiii R oz E:E [...] | [..] [..] [..] [..] [..] [..] [..] drachmas [..] iiii [..] uncias [..] | ? ? ? ? ? ? ? drams ? 4 ? ounces ? | low
+c183 L33 | pEE iiiiii LA [...] LAL EL NEN NoE:L N:G [...] L G N: N:L [...] | [..] iiiiii [..] sal [..] [..] [..] [..] [..] [..] [..] [..] | ? 6 ? salt ? ? ? ? ? ? ? ? | low
+c183 L36 | LLEEGLEE ?:LAA: [...] LEE 8 ANLEA NmpE:L b LL [...] AEA ALE NNLA [...] | [..] [..] [..] de? [..] [..] b? [..] [..] [..] [..] | ? ? ? of? ? ? ? ? ? ? ? | low
+
+## c188 (fol. 89v from l. 23, hand 2) [values: work\g2_table.md and g2_census.md; line numbers as in read_c187_c188.txt]
+c188 L23 | sal?at:t. ?? ?~ :: mat~ ?a?a??t. Gaude mat~ p:etat:s. Gaude ?a?? ... | [..] mater [..]. Gaude mater pietatis. Gaude [..] | ... Rejoice, mother of mercy. Rejoice ... | mid [Marian prayer, not a recipe: carried from read_c187_c188.txt, not re-read]
+c188 L24 | -?:tat:s. Gaude ?o??oa ??:tat:s. Gaude u~go castitatis. Gaude ?ma ... | [..]-itatis. Gaude [..] [..]-itatis. Gaude virgo castitatis. Gaude [..] | ... Rejoice, virgin of chastity. Rejoice ... | mid [prayer]
+c188 L25 | -?o:tat:s. P~ m~?:t tue p:etat:s. me 9me~do tue? cl~:tat:s. u? ... | -[..]itatis. Per merit(a) tue pietatis me commendo [..] claritatis [..] | ... By the merits of your mercy I commend myself ... of brightness ... | mid [prayer]
+c188 L26 | ?ar ?:?a?. O u~go ?: p:??ss:ma ?. ?? ma p:a. ?uta ?:t?ta ?: ? me ... | [..]. O virgo [..] pi(i)ssima [..] pia [..] me [..] | ... O virgin ... most gracious ... gracious ... me ... | low [prayer]
+c188 L27 | ?:t:t. ?u?? ?ʒooa ?u?ut:t. ?l?t ... 9?d m:la:t:t. R? dua ... | [..] | unread (end of the prayer or first item) | low
+c188 L28 | ʋ? ?:?a 8 b?ar ?dar 4 8 ?ui:d?a 4 8 pazr:dabt 4 u:t,ar?ont 4 ? la da | [..] [..] de [..] [..] et de [..] et de [..] et [..] et [..] | ... of ... and of ... and of ... and ... and ... | low (et high; 8 = de unconfirmed) [item list "de X et de Y": language not settled, Latin "ana" or French "de"]
+c188 L29 | ... 8 ?ʒ?a d?a?? 8 ... 4 ?:4 ... | [..] de? [..] [..] de? [..] et [..] | ... and ... | low
+c188 L30 | ... 4 ... 8 ... | [..] et [..] de? [..] | ... and ... | low
+c188 L31 | ?ʋda ?u?o? ?a 8 ... 4 ?u:? ?a? ... a~. | [..] [..] [..] de? [..] et [..] [..] [..] a(na)?. | ... and ..., of each(?) | low
+c188 L32 | ... 8 ?o? u ?uda 8 ?:??: 4 ?uo?a. a~ | [..] de? [..] [..] [..] de? [..] et [..]. a(na)? | ... and ..., of each(?) | low
+c188 L33 | ... 8 ?o:d ... | [..] de? [..] | unread | low
+c188 L34 | ... 4 ?a? ... d ... a~ .:. | [..] et [..] [..] a(na)? | ... and ..., of each(?) | low
+c188 L35 | ?a ?a? ?a? z.:. d??t?ea 4 ?:? ... ?ʋ?a 4 ?u?e. a~. | [..] [..] [..] [..] [..] et [..] [..] et [..]. a(na)? | ... and ... and ..., of each(?) | low
+c188 L36 | (shape level only) | [..] | unread | low
+c188 L37 | ?a ?u?a ?ʋa?ot. g?z ... ?a ma? ?a? g?zatiar(?) ... | [..] | unread | low
+c188 L38 | (shape level only) | [..] | unread | low
+c188 L39 | ... ?uo?a 4 ?uo? ... 8 ? 8?ora? zeg:?a? ... | [..] et [..] [..] de? [..] [..] | ... and ... | low
+c188 L40 | (shape level only) | [..] | unread | low
+c188 L41 | ?ʒa gu:ʒe. a~. | [..] [..]. a(na)? | unread | low
+
+## Contents
+- c181 (86r): L01-L06 recipe prose (unread apart from et, que, albam). L07-L12: a LIST OF SIMPLES, each word closed by a
+  point: abrot(an)ia?, acacia, gummi?, lapis lazuli?, mumia?, bdel(lii), peonia?, ..., and L09 "cum uino bono" (with good
+  wine) after a gap. L13-L26 prose with et-chains; "puluerem" (L17), "et dolorem" (L23), "quod dabitur" (L26) are
+  model-placed and only possible. L27-L33: ℞ (Recipe) + the ingredient list of a large compound electuary: reubarbari,
+  gariofili, cinamomi, calami aromatici?, xilobalsami?, albi?, piretri, cassia, succi?, carpobalsami, ligni aloes?,
+  storacis calamite?, sagapini, galbani, asa (fetida), ammoniaci, mirra, libani, mastic(is)?, anacardi, agarici. The list
+  continues on 86v L01-L04 with the quantities.
+- c182 (86v): L01-L04 end of the 86r electuary list (cassie, camphora, ciperi?) with quantities "℥? iiii et ʒ iii",
+  "iiii". L05-L18 recipes with "cum uino" (L08), "uino" (L12, L13), ℞ at L10, L17, L18, "pulmo" (L18). L19-L22 a herb
+  list: apii, petroselini?, menta, mentastri, marrubii?, absinthii, sauina, artemisia?, then "manipulos i", "manipulum",
+  "in uase cum uino" (a decoction of herbs in wine, measured in handfuls). L24, L32 ℞ again. L26 an ointment-type list:
+  lilii, uiole, papaueris? L28-L34 dosage lines with numerals, "cum uino" (L29, L31, L33), "sal" (L33, L34).
+- c183 (87r): not re-read in full this pass (prior codes kept). Recipe items with ℞-like signs (L01: five short items),
+  quantity rows (L02 iiiii ... uncias, L30 drachmas iiii uncias, L33 iiiiii), "sal" (L22, L33).
+- c188 (89v from l. 23): L23-L26 are still the Marian Gaude prayer (not recipes). L27/28-L41: a list in "8 X 4 8 Y" form
+  (8 = de?, 4 = et), items closed by ". a~ ." (ana?). The language of this block (Latin "ana" lists or French "de ... et
+  de ...") is not settled; no ingredient word was read.
+- Crib search: the 86r list was compared with the whole la-recipes corpus. The nearest printed recipe is the Antidotarium
+  Nicolai's Potio sancti Pauli (and the Antidotum adrianum/aurea family), which shares cinamomi, gariofili, anacardi,
+  xilobalsami, carpobalsami, reupontici, piretri, costi, agarici, galbani, serapini, opoponacis, mirre; it is NOT the same
+  recipe in order or content. No identified source.
+
+## Measured
+Counted by work\r4_measure.py over the reading column (one token = one word or one [..]; prior row codes give the word
+division for lines not re-read). high = secure from the shapes (et, cum uino, numerals, ℞, the clearest drug names);
+mid = read from the shapes, less secure; LM = ranked into place by the la-recipes model or the lexicon and then checked
+against the crop (not contradicted, not proved); low = doubtful (?), unread = [..].
+
+| page | total | high | mid | LM | low | unread | read (high+mid+LM) | read from shapes alone (high+mid) |
+|---|---|---|---|---|---|---|---|---|
+| c181 (86r) | 295 | 35 | 14 | 24 | 3 | 219 | 73 (25%) | 49 (17%) |
+| c182 (86v) | 386 | 71 | 5 | 21 | 4 | 285 | 97 (25%) | 76 (20%) |
+| c183 (87r) | 300 | 29 | 4 | 1 | 9 | 257 | 34 (11%) | 33 (11%) |
+| c188 (89v l.23-41) | 121 | 12 | 25 | 0 | 16 | 68 | 37 (31%) | 37 (31%; all in the prayer lines L23-L26; the recipe block L27-L41 has only et/de/ana) |
+
+Most of the "high" words are function words and numerals (et, cum, uino, iii, ana). Content words read: c181 about 20
+(drug names), c182 about 15, c183 about 3, c188 recipe block 0. The pages are NOT read; the drug lists on 86r and 86v are
+read in part.
+
+## Sign notes
+- Model and lexicon: the la-recipes model separates recipe Latin well (-1.06 to -1.10 per char on recipe sentences,
+  -4.1 on gibberish, -1.54 on Caesar), but on the old class transliterations (cls_c181.txt, cls_c182_c183.txt) it gives no
+  Latin sense outside the lines that were already read: the bottleneck is the sign transliteration, not the language
+  model. Decoder hits that were NOT checked against a crop and are therefore not accepted: c182 L03 "castora", L19
+  "rapperei", L21 "manipooe" (accepted only where seen), c183 L13 "oleo", L19 "rosa", L25 "melle".
+- 9 before a word = cum/con: "9 u:no bono~" (86r L09) = cum uino bono, as "9 N:NE" = cum uino on 86v.
+- In the lists the h/5-shaped sign standing between points before numerals is a weight sign (℥ or ʒ), not et: 86v L01
+  ". h . iiii .", L03 ". h . iiii . h . ʒ . iii ." (the second sign is a reversed-3 dram ʒ, unenciphered). Where two such
+  signs stand together the first is read ℥? and the second et; not settled.
+- Superscript stroke over a vowel = m/n: ca~phora (86v L03), cinamo~i (86r L27), me~ta (86v L20).
+- ꝑ (p with crossed descender) = per: c?ꝑ:i = ciperi? (86v L01). In manip~los / manip~l (86v L21-L22) the mark on p
+  stands for the u of manipulos, not per.
+- "ll" (two tall hooked stems) = ss: cassia (86r L29), cassi(e) (86v L01), carpobalsami (86r L30) - confirmed again.
+- z-sign = a throughout the lectionary-hand lists (acacia, anacardi, agarici, sauina, manipulos, papau-).
+- 8-shape in a drug word = x: x:lobaLLam: = xilobalsami? (86r L28), as on 89r (Lux, Rex). Low.
+- Endings: ingredients end ':' + point (genitive -i) on 86r L27-L33 and 86v L01-L04, as noted before.
+- Not settled: the "L" tall-stem class (l/s/t/f) and the e/d bowl class in the 86v-87r prose; the 9-shape o/g; the
+  word-initial "u"-like sign of 86v L19-L20 (read m with a superscript stroke in menta/mentastri).

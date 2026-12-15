@@ -1,0 +1,14 @@
+# CV v3 (09/12/2026, après-midi) — gloses relues par Fable API (fable-glose-0912/, 12 appels, 5,63 USD ; tuiles génériques tools/glose_tiles.py,
+# fusion tools/glose_merge.py -> cle/v3/glose/GLOSE-FABLE-0912.tsv, 1216 mots dont 1052 glose ; conf 3/2/1 = 215/624/377). Chiffre = cle/v2/chiffre inchangé.
+# Méthode et score inchangés : tools/align_v3.py = align_v2.py avec GLOSE_DIR ; tools/mesure_v2.py (LCS/décodé, jetons glosés seulement), 200 témoins.
+CV L1: jetons_gloses=421/638 car_dec=437 car_glose=927 S=0.751 rappel=0.354 temoins max=0.611 moy=0.538 cle=56
+CV L2: jetons_gloses=712/937 car_dec=789 car_glose=1498 S=0.735 rappel=0.387 temoins max=0.560 moy=0.489 cle=54
+CV L3: jetons_gloses=115/211 car_dec=127 car_glose=260 S=0.661 rappel=0.323 temoins max=0.605 moy=0.519 cle=62
+CV L5: jetons_gloses=876/1210 car_dec=946 car_glose=1955 S=0.720 rappel=0.348 temoins max=0.585 moy=0.517 cle=54
+CV L6: jetons_gloses=138/190 car_dec=140 car_glose=314 S=0.693 rappel=0.309 temoins max=0.613 moy=0.511 cle=61
+CV poolée (pondérée) S=0.726
+# Rappel v2 (gloses Opus) : 0,758 / 0,775 / 0,697 / 0,692 / 0,722, poolée 0,732 (reproduit à l'identique par align_v3 avec GLOSE_DIR=cle/v2/glose).
+# Diagnostics (non protocolaires) : gloses Fable conf>=2 seules -> poolée 0,724 ; conf 3 seules -> 0,703 (témoins jusqu'à 0,92 : trop peu de matière).
+# Fable = v2 sur 37 % des mots de glose seulement (cle/v3/COMPARE-FABLE-V2.tsv) ; lectures Fable nettement plus plausibles, mais S ne bouge pas.
+# Ratio lettres de glose / jeton glosé = 2,1-2,3 (30 % de nombres) : la chaîne chiffrée transcrite est trop courte pour la glose ; rappel 0,31-0,39.
+# Verdict : 0,726 << 0,85 et marge sur témoins 0,13-0,18 << 0,30. Pas de gel, pas de PREREG-A2, pas d'appel Fable sur 430-431, pas de mesure.

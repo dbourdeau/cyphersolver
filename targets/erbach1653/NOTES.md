@@ -110,6 +110,26 @@ and its whole reading body, clear frame included, was already 0.856. **The chang
 and of the class from read to read in part, therefore comes from the read bar as it stood before 16 Nov 2026, not
 from the cipher-words rule.** The pair count (591 of 610, 96.9%) is unchanged.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py erbach1653` apply key.txt to `ct_003.txt`, `ct_004.txt` and `ct_006.txt` with
+decode.py's rule (pair a,b = letter b of key line a) and compare the output with `reading_004.md` and
+`reading_003_006.md`, each letter as one run. Clear text is left out on both sides (the readings carry clear German
+that the transcriptions shorten to "..."); [X] blots are holes on both sides; the reading's ⟨x⟩ slip marks count as
+marked emendations. Of 610 pairs, 589 give the reading's letter, 19 differ with a mark and 2 sit under a blot. Over the
+99 words of the reading in the cipher passages: 70 are the key's output (70.7%), 21 differ with a mark (the writer's
+slips and dropped letters), 8 are unread (blots). The word share is low because one slip or one blot spoils a long
+Latin word; per pair it is 96.6%. Before the marks, seven words differed with no mark: the ⟨x⟩ marks of
+*consci⟨e⟩n⟨t⟩iam* and *consi⟨l⟩iis* stood beside the slips (the key gives *connciertiam*, *consrliis*), and
+*mutatio⟨n⟩es* left the e (key *mutationns*) unmarked; the slip 2,12 r in *et* (key *rt*) had no mark; and *soll*,
+*subditorum* and *befahren* carry a letter no pair gives (key *sol*, *subditorurum*, *befaren*). Three marks were
+widened (*con⟨s⟩ci⟨ent⟩iam*, *cons⟨il⟩iis*, *mutatio⟨ne⟩s*), and *⟨e⟩t*, *so[ll]*, *subditoru[m]* and *befa[h]ren*
+added, with ⟨ ⟩ used for the key slips as the reading's convention has it, so that they still count as read for the
+read share; the three [ ] marks are writer's omissions and count as holes (letter 004: 14 of 128 cipher words, was 11).
+No letter of the reading changed; a note in each reading file's conventions lists the marks. The replay now finds
+every difference marked. Weakness: the key verse was rebuilt from this same text (cribs from the Latin outline), so
+the replay checks consistency between key, transcription and reading, not the key independently.
+
 ## Remaining gaps
 
 - words in the clear German frame of the three letters (not cipher), marked [?] and [..] in clear_text.md - blocker: illegible; microfilm frame, Kurrent at about 25 px per line; the archive holds only this film

@@ -1,0 +1,52 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "bunkerhill1899 H1: Pure Bedford McNeill's Code (1895) vs untouched contemporary decipherments (bunkerhill122 & bunkerhill225)",
+ "measured_at": "2026-12-10T09:03:38Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "78c9e48edaff46754f6e64c921322d6372e0e84a931bb754cceae398ceb34f58",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "c94f1b4cfa87e5a5e8ddd35b0679ac7852f55805fc49c988531fd304b47079a8",
+  "key_v1.tsv": "4e3b5a6acf52f3841d3d70f76f1566d8ca4364f06fac507fffc3d21eb8d8fa0d",
+  "holdout_v1.txt": "09649245d7574996c74da9643421aea25f976b50207cfc985cd49d844be3224b",
+  "reference_v1.txt": "3bc50cfcd3028adb34922260b7a1b048c6c522ddbb4cddc795fe0ccb452582fb"
+ },
+ "git": {
+  "manifest_commit": "58bf515bb197d5086b35187c7f5ddcd2809c304c",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-10T09:03:36Z"
+  },
+  "head_at_measure": "58bf515bb197d5086b35187c7f5ddcd2809c304c"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.15.2",
+ "metric": "char",
+ "groups": 9,
+ "coverage": 0.5556,
+ "score": 0.3333,
+ "controls": {
+  "n": 200,
+  "seed": 18991,
+  "best": 0.3333,
+  "p95": 0.3129,
+  "mean": 0.2389,
+  "sd": 0.0491,
+  "at_or_above_real": 3
+ },
+ "p_empirical": 0.0199,
+ "z": 1.92,
+ "criterion": {
+  "threshold": 0.65,
+  "margin": 0.3,
+  "bar": 0.65
+ },
+ "verdict": "NOT VALIDATED"
+}

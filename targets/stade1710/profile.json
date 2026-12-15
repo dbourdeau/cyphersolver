@@ -158,6 +158,15 @@
    "kind": "verification",
    "what": "Decrypt audit, marking round: reading.md is the contributor's established text and was not marked inside; its header now states that it is not the letter-for-letter output of the key (decryption.txt is), the spelling normalisation, the nine words with a letter the groups do not give and the four clear words printed outside brackets. Page: key count 334 to 339 (twice), 'spelling of the copies kept' corrected. No letter of the reading changed.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Rådet copy fol. 83r L01-L04 (47 groups) transcribed before opening the transcription by one AI agent, L05-L08 (47 of 49 groups) blind by a second; all agree. The clear word after 705 in L04 is oss, not och; decryption.txt corrected.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -208,12 +217,45 @@
    "independent clear copy",
    "historical consistency"
   ],
-  "human_check": {
-   "date": "2026-10-27",
-   "by": "Brice Dudout",
-   "passage": "doubtful numbers of the two copies",
-   "result": "confirmed"
-  },
+  "sign_check": [
+   {
+    "date": "2026-10-27",
+    "checker": "Brice Dudout",
+    "checker_kind": "project",
+    "model_roles": [
+     "rule",
+     "thumbnails",
+     "sheet",
+     "scoring",
+     "remarks"
+    ],
+    "signs_checked": 5,
+    "controls": 0,
+    "controls_passed": 0,
+    "rule": "NOTES, Method step (4): the 5 questions were chosen by the AI agents when the sheet (C01) was built; no rule was written or hashed apart",
+    "sheet_faults": "none found",
+    "note": "Sheet C01 (27 Oct 2026): 5 doubtful places (fol. 83r and the German letter), the options being candidate numbers or words, not only shapes. Results: [B.B.] confirmed (two capital B, the first struck out), 58 and 61. 43. and 838 as read; a clear word answered \"wirl ?\" (none of the options), read wil(l). No control, fewer than 8 signs: below the level. The checker is the contributor of the reading. Recorded until 19 Nov 2026 as outcome.human_check; moved here because AI agents built and scored the sheet (a human_check is a check without AI help)."
+   },
+   {
+    "date": "2026-10-27",
+    "checker": "Brice Dudout",
+    "checker_kind": "project",
+    "model_roles": [
+     "rule",
+     "thumbnails",
+     "sheet",
+     "scoring",
+     "remarks"
+    ],
+    "signs_checked": 11,
+    "controls": 0,
+    "controls_passed": 0,
+    "unresolved": 1,
+    "rule": "NOTES, Method step (4): the 11 questions were chosen by the AI agents when the sheet (C03) was built; no rule was written or hashed apart",
+    "sheet_faults": "none found",
+    "note": "Sheet C03 (27 Oct 2026): 11 doubtful numbers (aufn 0080, 0086, 0087, 0101). Results: 108, 43, 68, 160, 169 and 25 as the reading needs; at four places the copy has another number than the value the sense wants (179 for 149, 296 for 269, 31 for 35, 108 for 908), recorded as clerk's slips in NOTES; one answer \"other\" (689 followed by another digit). It had no control, so it does not meet the level. The checker is the contributor of the reading. Recorded until 19 Nov 2026 as outcome.human_check; moved here because AI agents built and scored the sheet (a human_check is a check without AI help)."
+   }
+  ],
   "credits": [
    {
     "who": "dudout",
@@ -226,6 +268,13 @@
     "role": "transcription",
     "note": "groups of both copies; doubtful numbers checked blind on the image",
     "date": "2026-10-27"
+   },
+   {
+    "who": "ajbeling",
+    "role": "verification",
+    "date": "2026-12-12",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1955",
+    "note": "AI agents compared the passage with the images; no person checked the images. Rådet copy fol. 83r, L01-L08 (94 of 96 groups: the last two of L08 not read): all agree; the clear word after 705 in L04 reads oss."
    }
   ],
   "gaps": [

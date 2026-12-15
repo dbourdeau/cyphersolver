@@ -1,0 +1,21 @@
+# UNITÉ 8r.11
+
+## Record chains_all.json : 8r.11
+- style: "geometric simple signs: cups/triangles (∇, U-shapes), H and A shapes, bars, boxes; dotted-alif dividers; black ink, no red"
+- red_gloss: false
+- technique_note: "8v l.5: 'فحللته وهو' (I solved it, and it is). No remark on the technique. Small words above l.7 ('ام ناسي', 'or forgetful') are an interlinear variant"
+- notes: "Chain crosses the page turn 8r to 8v."
+- fit_check: "signs > letters: 88 signs vs 76 letters (ratio 1.16, +12); dividers+1 = 20 groups vs 21 words (about equal). The word groups fit; the excess signs might come from two-sign letters or the interlinear variant 'ام ناسي' (not counted); not forced."
+- answered: "yes"
+- plaintext.text: "ا ادم انت عما قد وعدت به من التفضل والاحسان / فان ندمت فحكم المجد يمنعه وان نسيت فكم ناس من الناس"
+
+## Ligne keys_eye/REPORT.md
+| 8r.11 | 82 | 82 | 82 | 21 | 6 | 97.4% / 97.4% (76 occ.) | n/a | partly consistent: S8 = ق and ن, S12 = ل and once ن; first word انادم; the interlinear ام ناسي is enciphered |
+
+## keys_eye/8r.11.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 82
+- letters: 82
+- measures: {"signs_total": 82, "letters_total": 82, "aligned_pairs": 82, "surplus_signs": 0, "dropped_letters": 0, "shapes": 21, "singleton_shapes": 6, "singletons": ["S10", "S14", "S15", "S17", "S19", "S21"], "repeated_occurrences": 76, "consistency_letter": 0.974, "consistency_skeleton": 0.974, "shapes_with_two_or_more_letters": {"S8": {"ق": 1, "ن": 1}, "S12": {"ل": 5, "ن": 1}}, "letters_with_two_or_more_shapes": {"ا": ["S1", "S3", "S17"], "ن": ["S2", "S8", "S12"], "ح": ["S15", "S19"]}, "dividers": 22, "groups": 22, "words": 22}
+- verdict: "partly consistent: 82 signs = 82 letters of the corrected verse, 22 groups = 22 words; one letter per shape except S8 (H) = ق in قد and ن in فان, and S12 (U) = ل five times and ن once (نسيت); ا has three shapes (S3, S1, S17), ح two (S15, S19)"
+- notes: "Rows: 8r l.11-13, 8v l.1-4 (8v l.4 = 6 signs, a cipher row as the record says). Measured 13+14+12+12+13+12+6 = 82 signs (record 88) and 22 dividers (record 19). Record errors: (1) the first word is انادم (أنادمٌ, 'are you regretful'), 5 signs S1 S2 S3 S4 S5 = ا ن ا د م, not 'ا ادم' (errata) or 'يا ادم'; (2) the cipher has 'ام ناسي' at the end of the first hemistich (groups S17 S5 = ام, S2 S3 S16 S18 = ناسي): the interlinear 'ام ناسي' over 8v l.7 is part of the verse (rhyme -nāsī with الناس), not a variant; the verse then reads أنادم أنت عما قد وعدت به من التفضل والإحسان أم ناسي / فإن ندمت فحكم المجد يمنعه وإن نسيت فكم ناسٍ من الناس. With these two changes signs, letters, groups and words all match (82/82, 22/22). Exceptions kept as the cipher has them: S8 H stands for ق (قد) and for ن (فان), shapes checked at 2x and not told apart; نسيت opens with S12 U (elsewhere ل) instead of S2 (ن); S17 (comb on a V) for the ا of ام occurs once. S1 (tailed horned triangle) may be a careless S3; kept apart. S10 ⊐ (ب) and S18 ⊏ (ي) are mirror brackets."

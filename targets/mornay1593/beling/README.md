@@ -163,3 +163,12 @@ What the structure shows (`results/explore_system.txt`; 334 groups, 112 distinct
   L2 "en 810 62 110 4" does not read well as "en de Camor". No further reading is offered.
 - The best next step is archival: the original of the king's cipher letter CVI (24 Feb 1595), or Loménie's original,
   in the Mornay papers; either would give a key for the 1595 system.
+
+## 7. Addendum (2 Dec 2026): vol. 8 p. 183
+
+`transcription/v8_p183.tsv` adds the run of Duplessis to his wife, Angers 16 Mar 1598 (letter LXXV, p. 183): 313; 4;
+pt. 32 f. 28. 4.; 2 (M16-M19, 6 figure groups). Brice Dudout found it and used it in his key test (#1044, #1126);
+his blind transcription `../dudout_keytest_1595_1598/gel/TRANSCRIPTION-AVEUGLE.tsv` has it as T12-T15, with the same
+groups. Shawn Grening checked it on the page. Read again on the page image (leaf 192), with p. 184 for the date line,
+by an AI agent (Claude Opus 5.5) working for Andrew Beling on 2 Dec 2026; no person has checked it here.
+It is a separate file because `v7v8_figures.tsv` is hashed. No test was run on it here, and no count changes in this folder.

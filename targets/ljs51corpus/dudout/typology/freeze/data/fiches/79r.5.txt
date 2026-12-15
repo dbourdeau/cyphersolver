@@ -1,0 +1,21 @@
+# UNITÉ 79r.5
+
+## Record chains_all.json : 79r.5
+- style: "hooks and cups: lam-alif-like pairs, U, a reversed L, a crossed hook, small boxes and triangles (rare), a small circle; dividers a stroke with three dots above"
+- red_gloss: false
+- technique_note: "intro 79r l.4: ومن ذلك الذي حله مرتين ('and of that, the one he solved twice'), continuing the account of 78v l.11-12 (the shaykh Ahmad who solved a cipher twice). No solver line after the block; the verse follows directly."
+- notes: "The marginal marks at the left of l.5-7 are unexplained (corrections or overflow); see count_method. Clean page."
+- fit_check: "fits: 82 signs vs 83 letters; 21 groups vs 21 words, group by group equal except اتعبتك, 5 signs against 6 letters (the cipher's word lacks one letter, e.g. تعبتك or اتعبك)."
+- answered: "yes"
+- plaintext.text: "وكنت متى ارسلت طرفك رايدا لقلبك يوما اتعبتك المناظر / رايت الذي لا كله انت قادر عليه ولا عن بعضه انت صابر"
+
+## Ligne keys_eye/REPORT.md
+| 79r.5 | 83 | 83 | 83 | 22 | 8 | 100.0% / 100.0% (75 occ.) | n/a | consistent: each repeated shape takes one letter. |
+
+## keys_eye/79r.5.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 83
+- letters: 83
+- measures: {"signs_total": 83, "letters_total": 83, "aligned_pairs": 83, "shapes": 22, "singleton_shapes": 8, "repeated_occurrences": 75, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ا": ["S7", "S13"]}}
+- verdict: "consistent: each repeated shape takes one letter."
+- notes: "In the second group of l.6 the alif of رايدا is a V. A zoom across the next divider shows equally long arms on both U-like ل signs of لقلبك; the alif just before the divider has a short right arm. The first two signs of طرفك are at the left end of l.5, finishing on l.6."

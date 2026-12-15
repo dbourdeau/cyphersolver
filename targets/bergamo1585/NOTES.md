@@ -68,6 +68,25 @@ Catalogue entry 242. Checked on 2026-09-21 as part of a sweep of the Paris-nunci
 `R16_decryption.txt`. Images are on DECODE (login); not re-transcribed here: the R16 reading rests on TimB's
 transcription.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py bergamo1585` apply `key_ragazzoni_meister_full.txt` to
+`R16_transcription_corrected.txt` and compare the result with `R16_reading.md`, as one run. The cipher is a stream of
+single digits, so the division into codes is taken from the trace of the b24 decode (`R16_decode_b24.txt`); the adapter
+checks the trace against the transcription token by token and looks every code up in the key file afresh. In two places
+the reading states another division than the trace and the adapter follows the reading: 70 + 18 (*Ambasciatore di Duca
+di Ferrara*; the trace drops the 1) and *futu* + a dotted 3 and 9 (the trace reads 98 *Spagna*). Declared second
+values: 29 = et or che (the two key files), hooked 26 = che or chi (Meister's row as `R16_reread_log.md` copies it).
+
+422 of 426 words of the reading are the key's output (99.1%), 1,782 of 1,791 units; three more differ only by chi for
+che (*intrinsechi*, *chiaramente*, *chi crede*), and *[?futurum]* is marked. Two differences had no mark: code 70 gives
+*Ambasciatore di* and the reading twice writes *Ambasciatore* alone. They are now *Ambasciator[e]* (2 brackets added,
+with a header line; no letter changed), and the replay finds every difference marked. The eleven digits of the tail
+stay a hole. What makes the check weaker than the figures suggest: the transcription already carries the 16 labels
+corrected on the images and the five look-alike digits (*si [?e]*, *[?ocorendo]*, *[?l'aleenatione]*, *[?fata]*,
+*[?vedo]*), which were chosen with the key in hand, so those words come out exact; and the division into codes is the
+decode's, not an independent one. `research/reading_audit/b24_bg_check.py` skips brackets and still counts 428 words.
+
 ## Remaining gaps
 
 - R16 '[?futurum]' (futu + a dotted 3 and 9) and the last eleven digits of f. 206v - blocker: no-key-material; not in Meister's table, no word

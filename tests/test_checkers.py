@@ -336,6 +336,51 @@ class Links(unittest.TestCase):
         self.assertEqual(probs, ['links b.html#gone, but that page has no such anchor', 'links #none, but the page has no such id'])
 
 
+class Corrections(unittest.TestCase):
+    """corrections.html keeps the curated log and adds key credits and corrected image checks."""
+
+    def test_entries_and_links(self):
+        import _corrections_page as CO
+        profiles = {
+            'a': {'outcome': {'credits': [
+                {'who': 'x', 'role': 'key corrected', 'date': '2026-11-05', 'note': 'code 12 = Rome',
+                 'source': 'https://github.com/dbourdeau/cyphersolver/issues/244'},
+                {'who': 'x', 'role': 'key corrected', 'date': '2026-11-06', 'published': False},
+                {'who': 'y', 'role': 'transcription', 'date': '2026-11-07'}]}},
+            'b': {'outcome': {'human_check': {'date': '2026-11-11', 'by': 'Z', 'passage': 'l. 3', 'result': 'corrected',
+                                              'note': '28 to 25 (pull request #601)'}}},
+            'c': {'outcome': {'human_check': {'date': '2026-11-12', 'by': 'Z', 'passage': 'l. 4', 'result': 'confirmed'}}}}
+        E = CO.entries(profiles)
+        self.assertEqual([(e['folder'], e['kind']) for e in E], [('b', 'check'), ('a', 'credit')])
+        self.assertIn('>issue #244<', CO.link_html(E[1]))
+        self.assertIn('/pull/601"', CO.link_html(E[0]))
+        self.assertEqual(CO.fmt('2026-11-05'), '5 Nov 2026')
+        self.assertEqual(CO.fmt('1903'), '1903')
+        self.assertEqual(CO.fmt('1903-13'), '1903-13')
+        self.assertIn('&quot;', CO.link_html({'source': 'https://example.test/a"b', 'what': ''}))
+        profiles['b']['outcome']['human_check']['note'] = 'Blind check on the image'
+        self.assertEqual(CO.entries(profiles)[0]['kind'], 'blind')
+
+    def test_curated_entries_precede_profile_corrections(self):
+        from unittest.mock import patch
+        import _corrections_page as CO
+        profiles = {'a': {'outcome': {'credits': [
+            {'who': 'x', 'role': 'key corrected', 'date': '2026-11-25', 'note': 'Published profile note'},
+            {'who': 'x', 'role': 'key corrected', 'published': False, 'note': 'Private note'},
+        ]}}}
+        curated = {'corrections': [{'date': '2026-11-16', 'pages': [], 'what': 'Curated correction',
+                                   'reported_by': 'Reporter', 'why': 'Reason'}]}
+        with tempfile.TemporaryDirectory() as tmp:
+            here = pathlib.Path(tmp)
+            (here / 'corrections.json').write_text(json.dumps(curated), encoding='utf-8')
+            with patch.object(CO, 'HERE', here):
+                self.assertEqual(CO.build_html(profiles=profiles, contrib={}), 1)
+            page = (here / 'corrections.html').read_text(encoding='utf-8')
+        self.assertLess(page.index('Curated correction'), page.index('Corrections recorded in the profiles'))
+        self.assertIn('Published profile note', page)
+        self.assertNotIn('Private note', page)
+
+
 class SuppliedMarkers(unittest.TestCase):
     """research/reading_audit/v2_score.holes: a supplied word is a hole, a one-letter emendation is not."""
     def setUp(self):
@@ -436,6 +481,68 @@ class Reservations(unittest.TestCase):
         self.assertEqual(held, {'a': 10})
         self.assertIsNone(self.m.reserve({'reserved': {'by': 'A'}}, held, self.day)[0])
         self.assertIsNotNone(self.m.reserve({'reserved': {'by': 'B'}}, held, self.day)[0])
+
+
+class OpenAvenues(unittest.TestCase):
+    """The "read in part, open avenues" tier (README Conventions, 9 Dec 2026): 80% of words measured, 60% per counted
+    document, key evidence from outside the text, cheap escalation steps done; key-rebuild and retry may stay open."""
+    STEPS = ('- [x] siblings: R1036-R1042 opened, nothing new\n- [x] clear-pages: none on the records\n'
+             '- [x] known-keys: R1024 tried, it fits\n- [x] print: CSP and GL.htm searched, nothing\n'
+             '- [ ] key-rebuild: seeded anneal on the open groups still to run\n- [ ] retry: after the rebuild\n')
+
+    def run_case(self, docs, evidence='the key table on f. 3 gives the same values for 40 signs', steps=STEPS):
+        texts = [{'doc': f'd{i}', 'state': 'read in part', 'cipher_words': n, 'holes': h} for i, (n, h) in enumerate(docs)]
+        prof = {'outcome': {'class': 'read in part', 'key': 'partial', 'fraction_read': 0.85,
+                            'fraction_read_method': 'measured', 'texts': texts,
+                            'gaps': [{'item': 'groups 42, 57', 'blocker': 'workable'}]}}
+        if evidence: prof['outcome']['key_evidence'] = evidence
+        notes = ('# tmpoa\n\nStatus: read in part, open avenues\n\n## Remaining gaps\n'
+                 '- code groups 42, 57 - blocker: workable; the key rebuild could still give them\n\n'
+                 '## Escalation\n' + steps)
+        old = CW.TARGETS
+        with tempfile.TemporaryDirectory() as tmp:
+            d = pathlib.Path(tmp) / 'tmpoa'
+            d.mkdir()
+            (d / 'profile.json').write_text(json.dumps(prof), encoding='utf-8')
+            (d / 'NOTES.md').write_text(notes, encoding='utf-8')
+            CW.TARGETS = pathlib.Path(tmp)
+            try:
+                return CW.open_avenues_ok('tmpoa'), CW.avenues_or_partial('tmpoa')
+            finally: CW.TARGETS = old
+
+    def test_passes_at_85_with_one_document_at_70(self):
+        (ok, why), (part, probs, open_b, oa) = self.run_case([(100, 30), (300, 30)])   # 340 of 400 = 85%, d0 at 70%
+        self.assertTrue(ok, why)
+        self.assertEqual((part, probs, open_b, oa), (True, [], set(), True))
+
+    def test_fails_at_78(self):
+        (ok, why), (_, _, open_b, oa) = self.run_case([(100, 22)])
+        self.assertFalse(ok)
+        self.assertTrue(any('under 80%' in w for w in why), why)
+        self.assertFalse(oa)
+        self.assertIn('workable', open_b)          # reported like any unblocked gap
+
+    def test_fails_with_a_counted_document_at_55(self):
+        (ok, why), _ = self.run_case([(100, 45), (900, 50)])   # 905 of 1000 overall, but d0 at 55%
+        self.assertFalse(ok)
+        self.assertTrue(any('60% floor' in w for w in why), why)
+
+    def test_fails_without_key_evidence(self):
+        (ok, why), _ = self.run_case([(100, 10)], evidence=None)
+        self.assertFalse(ok)
+        self.assertTrue(any('key_evidence' in w for w in why), why)
+
+    def test_fails_with_siblings_untried(self):
+        (ok, why), _ = self.run_case([(100, 10)], steps=self.STEPS.replace('- [x] siblings', '- [ ] siblings'))
+        self.assertFalse(ok)
+        self.assertTrue(any('"siblings"' in w for w in why), why)
+
+    def test_decoded_not_read_document_is_left_out(self):
+        (ok, why), _ = self.run_case([(100, 10)])
+        self.assertTrue(ok, why)
+        rows = CW.open_avenues_counts({'texts': [{'doc': 'a', 'cipher_words': 100, 'holes': 10},
+                                                 {'doc': 'b', 'state': 'decoded, not read', 'cipher_words': 100, 'holes': 90}]})
+        self.assertEqual(rows[:2], (90, 100))
 
 
 if __name__ == '__main__':

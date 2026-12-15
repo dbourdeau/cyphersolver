@@ -65,13 +65,13 @@
       "known plaintext"
     ],
     "attack": "known plaintext",
-    "human_role": "George Lasry ran the work with ChatGPT Astra 6 and Anthropic Opus 5.5; this repository only spot-checked one sample against the Gallica image",
+    "human_role": "George Lasry ran the work with ChatGPT Astra 6 and Anthropic Opus 5.5; this repository spot-checked one sample against the Gallica image (13 Oct 2026). 29 Nov 2026: a person (Brice Dudout) read seventeen letters of the contemporary interlinear decipherment over ten of Lasry's holes on a blind letter-by-letter shape plate (plate 140, 3/3 hidden controls); six holes filled (NOTES.md).",
     "models": [
       "chatgpt-astra-6",
       "claude-opus-5-5"
     ],
     "first_date": "2026-10-10",
-    "last_date": "2026-10-13"
+    "last_date": "2026-11-29"
   },
   "solution": [
     {
@@ -112,10 +112,19 @@
       "kind": "verification",
       "what": "Read share recounted over cipher words only (README Conventions, 16 Nov 2026): cipher_markup ** declared on the entry (Lasry's bold = deciphered passages), v10_relabel.py dry run gives 189 letter-run tokens, 13 holes, 0.936; counted by words (README rules) the bold text is 177 words plus 4 bare [?] marks = 181 cipher words, 13 holes (including Emp[ereur]), 168 of 181 = 0.928, which is the figure kept. Before: 0.957 whole text, 0.974 deciphered passages with 5 unread groups. 0.928 < 0.95, so read -> read in part. Not re-deciphered here.",
       "result": "partial"
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Blind letter-by-letter shape check by a person (Brice Dudout), plate 140 vulcob1573-lettres-2911, on the contemporary interlinear decipherment of f. 32r (Gallica btv1b9060207j view 33, BnF natives only, no image committed). Rule, targets, options, three hidden controls and integration criteria written and hashed before the vignettes and before any answer (REGLE-SELECTION.md sha256 090193036b79cf3806c2dedc20b1b33bab543c645946820e7718ccebf7d74493). One letter of the interlinear framed per question, neighbours blurred; options are letter forms taken elsewhere in the same hand, with no letter or value shown. 17 letters over 10 of Lasry's 13 holes; T08, T10, T11 left out (no reference form in the hand, or no hypothesis). Controls 3/3. A hole counts only when every letter put to the plate gives, with Lasry's other letters, one coherent word. Validated: 'qui est ordinairement', 'le noblesse', 'propoz', 'l'Emp^r' (written abbreviation, r superscript), 'escriuez', 'suis'. Not validated: 'quil' (i answered as another shape, u in the remark), 'pareil[z]' (l answered as long s), 'uou[d]a' (d: another shape), 'q[u]alite' (u answered as a). 168/181 -> 174/181 cipher words = 0.961 >= 0.95: read in part -> read. Words filled in reading.md, listed in its header; Lasry's readable.md unchanged.",
+      "result": "worked"
     }
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "unknown",
     "method": "key recovered based on adjacent plaintext",
     "parts": [
@@ -130,12 +139,19 @@
     "contribution": [
       "none"
     ],
-    "fraction_read": 0.928,
+    "fraction_read": 0.961,
     "fraction_read_method": "measured",
-    "fraction_read_source": "Cipher words only (16 Nov 2026): George Lasry's Readable text marks the deciphered passages in bold and the clear text of the letter in plain type, so the bold words are the cipher words (cipher_markup **): 177 words plus the 4 bare [?] marks, each one unread word = 181 cipher words; 13 holes (4 bare [?] marks, pro[?]z and 8 bracketed-letter words: parei[l], l[e?], uou[d?], q[u]alite, Emp[ereur], ceu[x], escriue[z], sui[s]); 168 of 181 = 0.928. The v10_relabel.py dry run counts letter-run tokens (189, bracketed words split into pieces, elisions split) and gives 0.936 = 1 - 13/(189 + 13); the word count is the one kept. Before 0.974 (the deciphered passages with 5 unread groups, bracketed letters not counted) and 0.957 (whole text, clear included).",
+    "fraction_read_source": "Cipher words only: George Lasry's Readable text marks the deciphered passages in bold (cipher_markup **): 177 bold words plus the 4 bare [?] marks = 181 cipher words. 16 Nov 2026: 13 holes, 168/181 = 0.928. 29 Nov 2026: six holes filled from the contemporary interlinear read letter by letter by a person (plate 140, 3/3 controls): qui [?] -> est, l[e?] -> le, pro[?]z -> propoz, Emp[ereur] -> Emp^r (written abbreviation), escriue[z] -> escriuez, sui[s] -> suis; 7 holes left (the bare [?] after 'longueur', 'ont' and 'estre', parei[l], uou[d?], q[u]alite, ceu[x]); 174/181 = 0.961. Counted by hand over reading.md; the v10_relabel.py letter-run count is not the measure.",
     "verification": [
       "contemporary decipherment"
     ],
+    "human_check": {
+      "date": "2026-11-29",
+      "by": "Brice Dudout",
+      "passage": "vulcob1573, f. 32r (Gallica btv1b9060207j view 33): seventeen letters of the contemporary interlinear decipherment over ten of George Lasry's holes, plus three hidden control letters",
+      "result": "corrected",
+      "note": "Blind letter-by-letter shape plate 140 vulcob1573-lettres-2911: the answers are his own, chosen by eye among letter forms of the same hand with no value shown (the plate was built by Claude Opus 5.5 agents, criteria hashed before any answer). Controls 3/3. Six of Lasry's holes filled (est, le, propoz, Emp^r, escriuez, suis); four not validated; no letter of Lasry's reading contradicted."
+    },
     "provenance": "contributed",
     "credits": [
       {
@@ -144,35 +160,73 @@
         "note": "with ChatGPT Astra 6 and Anthropic Opus 5.5; BnF cipher research",
         "date": "2026-10-10",
         "source": "BnF cipher research (report sent to Daniel Bourdeau, 13 Oct 2026)"
+      },
+      {
+        "who": "dudout",
+        "role": "verification",
+        "note": "blind letter-by-letter shape plate on the contemporary interlinear (plate 140 vulcob1573-lettres-2911, 3/3 hidden controls): six of Lasry's holes filled; lecture lettre par lettre de l'interligne d'époque, Brice Dudout, planche 140 vulcob1573-lettres-2911 ; résultat de George Lasry",
+        "date": "2026-11-29"
       }
     ],
-    "notes": "Result by George Lasry, not by this project. Spot-check 13 Oct 2026 (batch A): confirmed. Interlinear decipherment on the same page covers the cipher, so this largely restates an existing decipherment. Dorsal on facing page \"du Roy ... May\" docket.",
+    "notes": "Result by George Lasry, not by this project. Spot-check 13 Oct 2026 (batch A): confirmed. Interlinear decipherment on the same page covers the cipher, so this largely restates an existing decipherment. Dorsal on facing page \"du Roy ... May\" docket. 29 Nov 2026: lecture lettre par lettre de l'interligne d'époque, Brice Dudout, planche 140 vulcob1573-lettres-2911 ; résultat de George Lasry (six holes filled, 174/181 = 0.961, read).",
     "texts": [
       {
         "doc": "vulcob1573",
-        "label": "George Lasry's excerpt and translation (BnF cipher research, 10 Oct 2026)",
-        "decryption": "lasry/report/readable.md",
+        "label": "George Lasry's reading, six holes filled from the interlinear by a person (plate 140, 29 Nov 2026)",
+        "decryption": "reading.md",
         "summary": "Charles IX to Jean de Vulcob, 7 March 1573. Instructions about the Polish royal election discuss Anjou, Archduke Ernest, rival candidates and reports from the Duke of Lorraine’s court.",
-        "note": "George Lasry's report PDF (24 Oct 2026), extracted to lasry/report/: his full Readable text by folio is the reading (bold = deciphered, plain = the letter's clear text); he gives a translation of the excerpt only. Report status: Transcribed; Deciphered. 16 Nov 2026, cipher words only (cipher_markup **): 0.928 (181 cipher words, 13 holes: 4 bare [?] marks, pro[?]z and 8 words with bracketed or doubtful letters; the tool's letter-run count gives 0.936); before 0.957 over the whole text, clear included, and 0.974 over the deciphered passages with only the unread groups counted. State: read in part.",
-        "reading": "lasry/report/readable.md",
+        "note": "George Lasry's report PDF (24 Oct 2026), extracted to lasry/report/: his full Readable text by folio (lasry/report/readable.md, unchanged) is the reading (bold = deciphered, plain = the letter's clear text); he gives a translation of the excerpt only. reading.md is his text with six holes filled (listed in its header) from the contemporary interlinear decipherment, read letter by letter by Brice Dudout on blind shape plate 140 (29 Nov 2026, 3/3 hidden controls). Cipher words only (cipher_markup **): 181 cipher words, 7 holes left, 174/181 = 0.961 (16 Nov 2026: 13 holes, 0.928). State: read.",
+        "reading": "reading.md",
         "translation": "lasry/report/translation_excerpt.md",
         "language": "fr",
-        "read_share": 0.928,
-        "state": "read in part",
+        "read_share": 0.961,
+        "state": "read",
         "reading_review": {
           "grade": "B",
-          "by": "Claude Opus 5.5",
-          "date": "2026-10-24",
-          "note": "George Lasry's report PDF (24 Oct 2026): full Readable text by folio (bold = deciphered), read against his excerpt, his summary and the key image; whole text 0.957, deciphered passages 0.974. Not re-deciphered here."
+          "by": "Brice Dudout",
+          "reader_kind": "person",
+          "independent": true,
+          "date": "2026-11-29",
+          "note": "Blind shape plate 140 vulcob1573-lettres-2911, letter by letter: seventeen letters of the contemporary interlinear over ten of George Lasry's holes, one letter framed per question, options letter forms of the same hand with no value shown; rule and criteria hashed before the vignettes (sha256 090193036b79cf3806c2dedc20b1b33bab543c645946820e7718ccebf7d74493); 3 hidden controls (n of 'election', y of 'pays', t of 'ceste'), 3/3. Six holes validated and filled in reading.md; four put to the plate not validated; three not put. Coherent sentences with scattered holes, old spelling (u for v, i for j) kept, not normalised: grade B. The plate was built and the hashed criteria applied by Claude Opus 5.5 agents; the reader is independent of Lasry's reading. lecture lettre par lettre de l'interligne d'époque, Brice Dudout, planche 140 vulcob1573-lettres-2911 ; résultat de George Lasry."
         },
         "cipher_markup": "**"
       }
     ],
     "gaps": [
       {
-        "item": "the 4 unread [?] marks and the pro[?]z group in Lasry's readable text, and the 8 words with bracketed or doubtful letters (parei[l], l[e?], uou[d?], q[u]alite, Emp[ereur], ceu[x], escriue[z], sui[s])",
-        "blocker": "not-attempted",
-        "detail": "this is George Lasry's decipherment, not re-deciphered here; the project checked one sample against the image (13 Oct 2026) and has not tried the holes against the Gallica image or the interlinear plaintext"
+        "item": "the bare [?] after 'la longueur' (interlinear 'quil'?)",
+        "blocker": "illegible",
+        "detail": "put to the blind plate 140 (29 Nov 2026): q, u and l confirmed, the third letter answered as another shape (remark: u), so the word is not validated"
+      },
+      {
+        "item": "parei[l] (interlinear 'pareilz'?)",
+        "blocker": "illegible",
+        "detail": "plate 140: the final z (s in ʒ form) confirmed, the letter after i answered as long s with a bar, which gives no word; not validated"
+      },
+      {
+        "item": "uou[d?]a (uoudra)",
+        "blocker": "illegible",
+        "detail": "plate 140: the letter after 'uou' answered 'another shape' (dark ascender: d or a stroke of the cipher below); not validated"
+      },
+      {
+        "item": "q[u]alite",
+        "blocker": "illegible",
+        "detail": "plate 140: the letter after q answered as the a form; 'qaalite' is no word; not validated"
+      },
+      {
+        "item": "the bare [?] after 'qui uous ont' (interlinear 'esté t'enuz'?)",
+        "blocker": "too-short",
+        "detail": "left out of plate 140: a looped sign lying on its side with no reference form in the interlinear hand, so a shape plate cannot decide it"
+      },
+      {
+        "item": "ceu[x]",
+        "blocker": "too-short",
+        "detail": "left out of plate 140: no other x in the interlinear hand to offer as an option"
+      },
+      {
+        "item": "the bare [?] after 'pourroit bien estre'",
+        "blocker": "illegible",
+        "detail": "at the fold, pale interlinear (e and a superscript letter?); left out of plate 140, no hypothesis"
       }
     ]
   }

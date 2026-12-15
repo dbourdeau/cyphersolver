@@ -24,6 +24,15 @@ Image reinspection split `dc` into qshape+d (qu), `lb` into l+b (el), and a join
 
 Compared the published Descovar, Fuentes–Pimentel (1595), Ibarra–Doria (1592), Ibarra–Zúñiga (1593), and Cg.13 sign inventories on cryptiana. No direct match was found. **Devos 1950's full key tables were not obtained and are not claimed to have been tested.** Searches of the available printed/online references and local DECODE harvest found no independent target reading or matched record. Known late numerical keys were not a usable direct key to these signs.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py segura1596` apply `key.json` to `cipher_tokens.txt` (decode.py's rule: one
+value per sign label; Hd and rd are nulls) and compare it with the bold cipher text of `reading.md`, passage A
+(lines 1-4) and passage B (lines 5-8) as two runs. The clear text and the commentary are left out on both sides. All
+30 words of the reading in the cipher passages are the key's output (100%; 125 of 125 signs), so no bracket was
+needed. This is expected, since the key was rebuilt from this letter alone: the replay shows that reading.md follows
+the key and the transcription without silent changes (*A Ponte* is the key's *apon|te*), not that the key is right.
+
 ## Remaining gaps
 
 No cipher token lacks a proposed value. Six tentative singleton assignments are explicitly marked M in reading.md and token_reading.tsv: Hd=null, rd=null, openC=t, Q=n, X=m, ud=ll. Their independent confirmation is blocked by no-key-material: no contemporary key, parallel ciphertext or decipherment located. Name segmentation, pronouns and punctuation remain editorial, not additional recovered signs.

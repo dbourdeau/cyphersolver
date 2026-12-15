@@ -1,6 +1,6 @@
 # Wilkinson ('Agent 13') ↔ Spanish governors of Louisiana, c. 1789-1806 (catalogue 761)
 
-Status: in progress
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked)
 Outcome so far: attempted, open: dictionaries unidentified, decoder 58.6% on the held-out excerpt; blocked on the LoC/AGI scans of leg. 2374.
 
 ## Document
@@ -10,6 +10,12 @@ Gayoso) and their replies. Library of Congress, Manuscript Division, reproductio
 procedentes de Cuba, legajo 2374 (LoC pp. 1524-1652, 2874-3072; 'File 1', 'File A', 'File B').
 The originals are at AGI Cuba leg. 2374.
 
+PARES (checked 7 Dec 2026): AGI CUBA,2374 is record 61524, dated 1790-1795, 450 hojas, letters numbered and
+mostly in date order. Senders: Wilkinson, Alejandro Moultrie, James O'Fallon, Benjamín Sebastián, Gayoso and
+Carondelet; recipients: Miró, Moultrie, Gayoso and Carondelet. The sibling legajos CUBA,2373 (1786-1796, record
+61523) and CUBA,2375 (1796-1813, record 61525) hold more of the same correspondence. The PARES viewer answers "No
+se han encontrado las imágenes" for all three: none is digitised there.
+
 ## Prior work
 
 Chu, Valenti and Knight, "Solving historical dictionary codes with a neural language model",
@@ -17,7 +23,7 @@ EMNLP Findings 2020 (arXiv 2010.04746). Data at https://github.com/c2huc2hu/wilk
 5ecdb089, Oct 2020; no licence file, so their transcriptions are linked here, not copied).
 They recovered 75.1% of word tokens on the held-out excerpt LoC 3044-3045. They did not identify
 the dictionary and did not attack the 1096 system. Their inventory (`data.txt`) lists about 73
-unsolved pages and 28 pages with decipherments that they had not banked yet.
+unsolved pages and 27 pages with decipherments that they had not banked yet (corrected 7 Dec 2026 from 28, per their `data.txt`).
 
 Checked 28 Oct 2026: the arXiv paper, the GitHub repo and this repo (no earlier target). No later
 full reading was found.
@@ -81,6 +87,9 @@ the page for each anchor word and counts the anchors that land within ±1 page a
   about 430 pp with 40-line columns, with the alphabet spread more towards R-W than in Entick. Next
   candidates: Alexander's *Columbian Dictionary* (Boston 1800), Johnson's Dictionary in miniature
   (larger editions), Sheridan's or Walker's school abridgements, Fenning, Dyche.
+- **The Entick setting used for jones1802 (7 Dec 2026).** The repository's Entick key for the Jones 1802 code is
+  archive.org `..._entick-john_1795_0`. Its p. 163 (image n198) is GAR-GAZ, 39 lines in col. 1, so glory falls
+  a few pages later: it is not the 1096 book either.
 - **1078: still unidentified.** These tests were negative: Johnson abridgement 1786 vol. 1, Johnson 1792
   vol. 1, the Johnson abstract of 1802, and a 785-leaf 1805 dictionary (BSB 11223846). Still to try:
   Johnson abridgement vol. 2 editions, Bailey, Sheridan, Walker, Perry, Ash.

@@ -1,0 +1,21 @@
+# UNITÉ 9v.3
+
+## Record chains_all.json : 9v.3
+- style: "geometric simple signs: 'ε' hooks, 'ص'/'م' combs, bars, boxes, ف-like loops, lam-alif-like 'لا' sign on the last row; dotted-alif dividers; black ink, no red"
+- red_gloss: false
+- technique_note: "9v l.11: 'فحللته سريعا لسهولته وهو' (I solved it quickly because of its ease, and it is). The last row carries a sign shaped like لا (lam-alif ligature), the compiler says nothing on it here"
+- notes: "Catchword 'ومنها' at the foot of 9v introduces the next block."
+- fit_check: "fits: 83 signs vs 82 letters (+1, taking the line ends as 'تشتهي' and 'الكدر'; with the interlinear 'القدر' added to l.12 the text is 5 longer); but dividers+1 = 17 groups vs 22 words, i.e. the groups do not follow the plaintext words here. Not forced."
+- answered: "yes"
+- plaintext.text: "اصبر على القدر المحتوم وارض به وان اتاك بما لا تشتهي [القدر] / فما صفا لامرئ عيش يسر به الا سيتبعه يوما صفو الكدر"
+
+## Ligne keys_eye/REPORT.md
+| 9v.3 | 87 | 87 | 87 | 24 | 7 | 98.8% / 98.8% (80 occ.) | n/a | consistent: 23 groups = 23 words, with the interlinear القدر enciphered; سيتبع ... صفوه |
+
+## keys_eye/9v.3.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 87
+- letters: 87
+- measures: {"signs_total": 87, "letters_total": 87, "aligned_pairs": 87, "surplus_signs": 0, "dropped_letters": 0, "shapes": 24, "singleton_shapes": 7, "singletons": ["S6", "S8", "S13", "S16", "S18", "S21", "S24"], "repeated_occurrences": 80, "consistency_letter": 0.988, "consistency_skeleton": 0.988, "shapes_with_two_or_more_letters": {"S7": {"ي": 6, "ئ": 1}}, "letters_with_two_or_more_shapes": {"ا": ["S1", "S8", "S24"], "ل": ["S6", "S9"], "ف": ["S21", "S22"]}, "dividers": 23, "groups": 23, "words": 23}
+- verdict: "key consistent: 87 signs = 87 letters of the verse as the cipher has it, 23 groups = 23 words; one letter per shape; ا has three shapes (S1; S8 once; S24 once, brown ink), ل two (S9; S6 once in على), ف two (S21, S22); S7 = ي and the ئ seat of لامرئ"
+- notes: "Rows: 9v segmenter lines 2-9 (8 rows; the record gives 7 rows and lines 3-10). Segmenter line 2's box covers only the left part; the row runs from the right margin under 'ومنها' (اصبر على = signs 1-7). Measured 12+12+11+11+11+12+13+5 = 87 signs (record 83) and 23 dividers (record 16). Record errors: (1) the cipher includes the interlinear القدر after تشتهي (9v.5 end + 9v.6 first sign: S1 S9 S10 S11 S4, the same spelling as القدر in 9v.2), so it is part of the enciphered verse; (2) the cipher has سيتبع (5 signs S23 S7 S14 S3 S5) and صفوه (S2 S22 S15 S17, S17 = ه as in به and تشتهي), not سيتبعه ... صفو: the pronoun sits on صفو (الا سيتبع يوما صفوه الكدر); (3) the 'lam-alif-like sign' on the last row is two signs written touching: S19 (ك, as in اتاك) and S11 (د, as in القدر), z_r9lam.png; الكدر is spelled out in 5 signs. With these, the dividers follow the words (23 groups = 23 words with القدر added; the record's '17 groups vs 22 words' is a miscount). Doubtful: 9v.7 الا has its first ا as a plain stroke in brown ink (S24) over the line, a later addition; without it the cipher wrote لا. A brown cup sign under 9v.6 (between S1 and S12 of لامر) and a small mark over S17 in 9v.7 are not counted. S8 (ا of the first القدر) looks very like S4 (ر); if merged S4 would read ر 5 / ا 1. لامرئ: the hamza seat is written with S7 (ي), counted as ئ."

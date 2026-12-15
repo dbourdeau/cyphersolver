@@ -1,0 +1,22 @@
+=== CROISET ITEM 34313 (ST PETERSBURG 1801-1803) VERIFICATION REPORT ===
+Training corpus (7 St Petersburg dispatches, 0 R2034, 0 Sep1802): 3340 cipher groups
+Multi-dispatch HIGH lexical stem agreement (raw): 121/128 (94.5%)
+Discordant HIGH codes excluded (7): 149", 400", 422", 608=, 639", 669~, 823=
+Retained conflict-free 7-dispatch HIGH lexical codebook: 457 base+mark entries (100.0% internal stem agreement)
+
+--- Negative Control A: Berlin 1801 (R1944/R1946) Key Mismatch ---
+Shared marked codes between Berlin R1944/R1946 and St Petersburg HIGH key: 14
+Agreeing values: 1/14 (7.1%; only ['912^']) | Disagreeing: 13/14 (92.9%) -> PASS (DIFFERENT KEY)
+
+--- Positive Control B (Primary): Zero-Leakage Transfer to Held-Out 318_0063-0064 (W. Buys, 7 Sept 1802) ---
+Decoded HIGH tokens in active body (pos 7..364): 89 tokens (80 distinct types)
+[B1] Unordered lexical presence in contemporary Ministry decipherment: 75/89 (84.3%) vs 1,000 shuffled keys 45.88% ± 5.37% (max 62.9%), z = +7.14, p = 0.0010
+[B2] Monotonic left-to-right word-order LCS: 60/89 (67.4%) vs 1,000 shuffled keys 18.45 ± 2.06 (max 25), z = +20.18, p = 0.0010 (0/1000 >= obs) -> PASS
+
+--- Target Consistency Check C: Cold Evaluation of 7-Dispatch HIGH Key on DECODE R2034[2..68] ---
+Strictly Dutch 13-file 1782-1801 diplomatic corpus (segment-respecting, no cross-gap or cross-file bigrams): 564 segments, 6536 words, 5972 bigrams
+R2034 HIGH code-group coverage: 27/67 tokens (25 distinct types; 24/63 standalone whole-word slots under compound segmentation)
+[C1] All 11 adjacent HIGH code-group pairs: LL = -60.248 vs -79.923 ± 7.580 (max -57.635), z = +2.60, p = 0.0030 (2/1000 >= obs; LOO worst p = 0.0689 dropping targets/rechteren1785/R1039_decipherment.txt) -> PASS
+[C2] 9 standalone HIGH word pairs (excluding R2034@58-59 'ik en' inside compound [?gebruiken]): LL = -52.625 vs -65.389 ± 6.956 (max -44.865), z = +1.83, p = 0.0370 (36/1000 >= obs; LOO worst p = 0.2507 dropping targets/rechteren1785/R1039_decipherment.txt) -> MARGINAL
+Unlocked-span sequence parallels noted for [?...] proposals: 519~ 924+ 304~ at 318_Buys_Jan1802@44 (span note containing 'gebruik'); 907^ 222= at 317_N30_Aug1801@600-601 (907^='staat' immediately followed by 222=)
+OVERALL VERDICT (Controls A & B required): PASS

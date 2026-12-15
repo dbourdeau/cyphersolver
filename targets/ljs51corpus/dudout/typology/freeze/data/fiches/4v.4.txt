@@ -1,0 +1,21 @@
+# UNITÉ 4v.4
+
+## Record chains_all.json : 4v.4
+- style: "geometric simple signs: bars, H shapes, 'ص'-like and '٦' hooks, circles; dotted-alif dividers; black ink, no red"
+- red_gloss: false
+- technique_note: "4v l.2-3 (before the block): 'ومما كتبته للمقر الشريف المخزومي العلائي بسط الله ظلاله كان الملوك يسمع هذا البيت فنما في البلاد' (and among what I wrote for the noble Makhzumi al-Ala'i ... al-Muluk used to hear this verse and it spread in the lands). 5v l.3-4: 'فحل جميع ذلك وكتبه بخط السعيد فالبيت الاول القديم' (he solved all that and wrote it in his fortunate hand: the first, old verse)"
+- notes: "The plaintext is on f. 5v, one page turn and a different cipher chain away; assignment rests on 'هذا البيت' in 4v l.3 and the matching length."
+- fit_check: "fits: 38 signs vs 37 letters (+1); dividers+1 = 9 groups vs 10 words (-1)."
+- answered: "yes"
+- plaintext.text: "سكران سكر هوى وسكر مدامة انى يفيق فتى به سكران"
+
+## Ligne keys_eye/REPORT.md
+| 4v.4 | 37 | 37 | 37 | 14 | 4 | 100.0% / 100.0% (33 occ.) | n/a | consistent: 10 groups = 10 words; one shape per letter, no homophones; plaintext confirmed letter for letter |
+
+## keys_eye/4v.4.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 37
+- letters: 37
+- measures: {"signs_total": 37, "letters_total": 37, "aligned_pairs": 37, "surplus_signs": 0, "dropped_letters": 0, "shapes": 14, "singleton_shapes": 4, "singletons": ["S10", "S12", "S13", "S14"], "repeated_occurrences": 33, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "shapes_with_two_or_more_letters": {}, "letters_with_two_or_more_shapes": {}, "dividers": 9, "groups": 10, "words": 10}
+- verdict: "key consistent: 37 signs = 37 letters, 10 groups = 10 words, one letter per shape and one shape per letter (no homophones)"
+- notes: "Rows 4v l.4, 5, 6 (segmenter lines on 0084_0013). By eye 11+13+13 = 37 signs (record: 11, 13, 14 = 38), 9 dividers, 3 per row (record: 8; three-dot stems; l.4 ends with one, so the row end closes هوى). The record's fit check counts dividers+1 = 9 groups vs 10 words; by eye there are 10 groups = 10 words, and the fit is exact. يفيق runs over the l.5/l.6 row end (S8 alone at the end of l.5). S3's first instance (سكران, l.4) carries a single dot above the bar; the other three ر are undotted; same bar shape, treated as one sign. و (S7, loop on a stem rising above it) and ف (S11, small ٩) and ق (S12) are distinct shapes, checked at 3x. ة of مدامة = S6, the shape of ه in هوى and به. All four occurrences of the word group س ك ر are spelled S1 S2 S3. The plaintext 5v l.5 is confirmed letter for letter by the groups."

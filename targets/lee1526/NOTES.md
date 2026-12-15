@@ -1,6 +1,9 @@
 # Edward Lee (and Ghinucci) to Wolsey from Spain, 1526-1529 (BL Cotton MS Vespasian C III-C IV; DECODE R8458-R8587, 17 records)
 
-Status: in progress. Read at the time; R8533 re-read as a running text 23 Oct 2026 (read, grade B; reading audit of 22 Oct had it decoded, not read).
+Status: in progress. Read at the time (Tuke, L&P IV). Read here: R8566 (0.98), R8465 (28 of 28 words), R8473 (224 of
+227 words, 0.987, running reading in `texts/R8473_reading.md`); R8533 read in part (0.938, gaps blocked from outside).
+Not read here: the cipher letters R8582 (one page) and R8575 (six pages), whose full-size DECODE images need a login
+(9 Dec 2026 write-up sweep); that is why there is no page yet.
 
 **23 Oct 2026, re-read (REREAD_BRIEF, batch b29)**: **R8533 read** (grade B). DECODE R8533 fetched (four images; the one
 attachment, DOC_8533, is Tomokiyo's key table); all three written pages re-read line by line at full resolution, the
@@ -277,6 +280,9 @@ recipient is not identified here. Closed as no cipher and removed from the catal
 ## Remaining gaps
 
 - R8533: read 23 Oct 2026 (b29, R8533_reading.md); about 40 name/code signs and underlined clusters left as [..] - blocker: no-key-material (Tuke's decipherment of the 8 April original is at TNA, not online); a few clear words, blots and struck signs - blocker: illegible
+- R8582 (18 Nov 1528, a full page of cipher): only two phrases key-tested in Sept 2026, not transcribed or read - blocker: needs-physical-access (full-size DECODE images need a login this session lacks; Tuke's decipherment, f. 276*, is not imaged)
+- R8575 (28 July 1528, pp. 1-6 cipher): not transcribed or read - blocker: needs-physical-access (same; Tuke's decipherment, f. 245, not imaged)
+- R8566: sign cipher not transcribed (the decipherment of the time is in plaintext.txt) - blocker: needs-physical-access (DECODE login)
 
 ## Escalation
 
@@ -286,6 +292,7 @@ recipient is not identified here. Closed as no cipher and removed from the catal
 - [x] print: L&P IV calendars Tuke's decipherments
 - [n/a] key-rebuild: the key is known
 - [x] retry: 23 Oct 2026 (b29): R8533 ff. 109r, 109v, 110r re-read at full resolution, running text written (R8533_reread_log.md)
+- [x] retry: 9 Dec 2026 (write-up sweep): R8473 re-measured on its running reading (0.987, the 0.921 counted the worksheet sign lines); R8582 and R8575 found unread; DECODE full-size images not reachable without a login, so not transcribed
 
 ## 14 Nov 2026, full-texts audit: no transcription of the cipher (R8566)
 

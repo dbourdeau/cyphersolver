@@ -1,6 +1,6 @@
 # TNA SP 106/10: the letter-and-figure syllabary, c. 1623-24 (DECODE R704, R721)
 
-Status: in progress (not yet attempted: the codebreaker's interlinear solutions exist, no alignment pass done).
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked) (not yet attempted: the codebreaker's interlinear solutions exist, no alignment pass done).
 Outcome: not solved so far. Two intercepts of the SP 106/10 codebreaker's file in a third system, letter-plus-figure
 groups (`Z6 n54 m56 g42 … b41 b33`), identified and separated from the other ciphers of the file on 20 Sept 2026.
 

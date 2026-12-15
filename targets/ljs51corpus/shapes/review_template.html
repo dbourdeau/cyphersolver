@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review: LJS 51 shape groups</title>
+<style>
+:root { --ink:#26261f; --paper:#faf8f2; --line:#d6cfc1; --red:#b3261e; --muted:#635f54; --amber:#c98a00; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:15px/1.45 system-ui,sans-serif; }
+header { padding:16px 22px 10px; border-top:5px solid #873b2f; background:#efeadf; border-bottom:1px solid var(--line); }
+h1 { font:normal 1.8rem Georgia,serif; margin:0 0 4px; }
+header p { margin:4px 0; max-width:95ch; }
+.bar { position:sticky; top:0; z-index:5; display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; padding:8px 22px; background:var(--paper); border-bottom:1px solid var(--line); font-size:.9rem; }
+.bar button { font:inherit; padding:4px 10px; border:1px solid var(--line); border-radius:6px; background:#fff; cursor:pointer; }
+.bar button.primary { background:#873b2f; color:#fff; border-color:#873b2f; }
+.bar input[type=number] { width:5em; }
+#count { font-weight:600; color:var(--red); }
+main { padding:6px 22px 60px; }
+.shape { padding:8px 0 6px; border-bottom:1px solid var(--line); scroll-margin-top:60px; }
+.shape h2 { font:normal 1.1rem Georgia,serif; margin:2px 0 4px; display:flex; gap:12px; align-items:baseline; flex-wrap:wrap; }
+.shape h2 .meta { font:.8rem system-ui; color:var(--muted); }
+.shape h2 input { font:.8rem system-ui; width:28em; max-width:60vw; padding:2px 6px; border:1px solid var(--line); border-radius:4px; }
+.signs { display:flex; flex-wrap:wrap; gap:6px; }
+.s { position:relative; width:78px; padding:4px 3px 3px; border:1px solid var(--line); border-radius:6px; background:#fff; text-align:center; cursor:pointer; user-select:none; }
+.s:hover { outline:2px solid #873b2f; }
+.s img { width:64px; height:64px; filter:invert(1); display:block; margin:0 auto; }
+.s .let { font:1.15rem/1.1 "Amiri","Noto Naskh Arabic",serif; color:#873b2f; }
+.s .cap { font-size:.62rem; color:var(--muted); line-height:1.2; }
+.s .fit { position:absolute; top:2px; right:3px; font-size:.58rem; color:var(--muted); }
+.s.weak { border-color:var(--amber); box-shadow:inset 0 0 0 1px var(--amber); }
+.s.bad { border:2px solid var(--red); background:#fbe9e7; }
+.s.bad img { opacity:.55; }
+.s.bad::after { content:"✕"; position:absolute; top:-2px; left:4px; color:var(--red); font-weight:700; font-size:1.1rem; }
+.s .to { display:none; margin-top:2px; width:100%; font-size:.68rem; padding:1px 2px; border:1px solid var(--red); border-radius:3px; }
+.s.bad .to { display:block; }
+.s a.open { position:absolute; bottom:1px; right:3px; font-size:.65rem; color:var(--muted); text-decoration:none; }
+.hint { color:var(--muted); font-size:.85rem; }
+</style></head>
+<body>
+<header><h1>Review the shape groups</h1>
+<p>Same shapes and numbers as <a href="https://cyphersolver.com/ljs51-signs/shapes.html">cyphersolver.com/ljs51-signs/shapes.html</a>. <strong>Click a sign that does not belong to its shape</strong> to mark it (click again to unmark). In the box that appears you can type the number of the shape it should go to; leave it empty if it belongs to none. A note per shape is optional (e.g. “two forms: split”).</p>
+<p class="hint">The small number on each sign is its fit to the rest of the shape (1 = identical); amber outlines are under 0.75. ↗ opens the sign’s row on the live sign list. Your marks are saved in this browser as you go. When done, press <b>Download review</b> and tell Claude; the file goes to your Downloads folder as <code>ljs51-shape-review.json</code>.</p></header>
+<div class="bar">
+<label>Order signs <select id="order"><option value="cipher">by folio (as on the site)</option><option value="fit">weakest fit first</option></select></label>
+<label><input type="checkbox" id="pairs" checked> include two-cipher shapes</label>
+<label><input type="checkbox" id="onlymarked"> only shapes with marks</label>
+<label>Go to shape <input type="number" id="goto" min="1"></label>
+<span id="count"></span>
+<button class="primary" id="dl">Download review</button>
+<button id="copy">Copy as text</button>
+<button id="clear">Clear all marks</button>
+</div>
+<main id="main"></main>
+<script>
+const DATA = /*DATA*/null;
+const KEY = 'ljs51-shape-review-' + DATA.stamp;   // marks belong to one build: shape numbers change between builds
+let st = JSON.parse(localStorage.getItem(KEY) || '{"marks":{},"notes":{}}');
+const save = () => { localStorage.setItem(KEY, JSON.stringify(st)); count(); };
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const mk = (g, s) => `${g.id}|${s.c}|${s.l}`;
+function count() {
+  const n = Object.keys(st.marks).length, m = Object.keys(st.notes).filter(k => st.notes[k]).length;
+  $('count').textContent = `${n} sign${n === 1 ? '' : 's'} marked` + (m ? ` · ${m} note${m === 1 ? '' : 's'}` : '');
+}
+function render() {
+  const pairs = $('pairs').checked, only = $('onlymarked').checked, byfit = $('order').value === 'fit';
+  const out = [];
+  for (const g of DATA.groups) {
+    if (!pairs && g.ciphers < 3) continue;
+    if (only && !g.signs.some(s => st.marks[mk(g, s)]) && !st.notes[g.id]) continue;
+    const ss = byfit ? g.signs.slice().sort((a, b) => a.fit - b.fit) : g.signs;
+    out.push(`<section class="shape" id="shape-${g.id}"><h2>Shape ${g.id} <span class="meta">${g.ciphers} ciphers · ${g.signs.length} signs · ${esc(DATA.families[g.family])}</span>` +
+      `<input data-note="${g.id}" placeholder="note on this shape (optional)" value="${esc(st.notes[g.id] || '')}"></h2><div class="signs">` +
+      ss.map(s => {
+        const m = st.marks[mk(g, s)];
+        return `<div class="s${m ? ' bad' : ''}${s.fit < 0.75 ? ' weak' : ''}" data-k="${esc(mk(g, s))}" title="Cipher ${esc(s.c)}, sign ${esc(s.l)}${s.let ? ' = ' + s.let : ''}, ${s.n}× · fit ${s.fit}">` +
+          `<span class="fit">${s.fit.toFixed(2)}</span><img src="../occ/${s.f}" alt="" loading="lazy"><div class="let">${s.let || '&nbsp;'}</div><div class="cap">${esc(s.c)} · ${esc(s.l)}</div>` +
+          `<input class="to" type="number" min="1" placeholder="→ shape #" value="${m && m.to ? m.to : ''}">` +
+          `<a class="open" target="_blank" rel="noopener" href="https://cyphersolver.com/ljs51-signs/index.html#${encodeURIComponent(s.c)}/${encodeURIComponent(s.l)}" title="Open in the sign list">↗</a></div>`;
+      }).join('') + `</div></section>`);
+  }
+  $('main').innerHTML = out.join('') || '<p class="hint">No shapes to show.</p>';
+  count();
+}
+const find = k => { const [id, c, l] = k.split('|'); const g = DATA.groups.find(x => x.id === +id); return [g, g.signs.find(s => s.c === c && s.l === l)]; };
+$('main').addEventListener('click', e => {
+  if (e.target.closest('a.open') || e.target.closest('input')) return;
+  const el = e.target.closest('.s'); if (!el) return;
+  const k = el.dataset.k;
+  if (st.marks[k]) { delete st.marks[k]; el.classList.remove('bad'); }
+  else { st.marks[k] = { to: null }; el.classList.add('bad'); setTimeout(() => el.querySelector('.to').focus(), 0); }
+  save();
+});
+$('main').addEventListener('input', e => {
+  if (e.target.matches('.to')) { const k = e.target.closest('.s').dataset.k; if (st.marks[k]) { st.marks[k].to = e.target.value ? +e.target.value : null; save(); } }
+  if (e.target.dataset.note) { st.notes[e.target.dataset.note] = e.target.value; save(); }
+});
+for (const id of ['order', 'pairs', 'onlymarked']) $(id).addEventListener('change', render);
+$('goto').addEventListener('change', e => { const el = $('shape-' + e.target.value); if (el) el.scrollIntoView(); });
+function exportData() {
+  const marks = Object.entries(st.marks).map(([k, v]) => { const [g, s] = find(k); return { shape: g.id, cipher: s.c, label: s.l, sign: s.k, letter: s.let, fit: s.fit, to: v.to }; })
+    .sort((a, b) => a.shape - b.shape);
+  const notes = Object.fromEntries(Object.entries(st.notes).filter(([, v]) => v));
+  return { what: 'Review of the LJS 51 shape groups (shape numbers as on shapes.html)', build: DATA.stamp, saved: new Date().toISOString(), marks, notes };
+}
+$('dl').addEventListener('click', () => {
+  const b = new Blob([JSON.stringify(exportData(), null, 1)], { type: 'application/json' });
+  const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'ljs51-shape-review.json'; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+});
+$('copy').addEventListener('click', async () => {
+  const d = exportData();
+  const txt = d.marks.map(m => `shape ${m.shape}: ${m.cipher} ${m.label}${m.letter ? ' (' + m.letter + ')' : ''} does not belong${m.to ? ' -> shape ' + m.to : ''}`).join('\n') +
+    (Object.keys(d.notes).length ? '\n\nNotes:\n' + Object.entries(d.notes).map(([k, v]) => `shape ${k}: ${v}`).join('\n') : '');
+  try { await navigator.clipboard.writeText(txt); $('copy').textContent = 'Copied'; } catch (e) { prompt('Copy this:', txt); }
+  setTimeout(() => $('copy').textContent = 'Copy as text', 1500);
+});
+$('clear').addEventListener('click', () => { if (confirm('Clear every mark and note?')) { st = { marks: {}, notes: {} }; save(); render(); } });
+render();
+</script>
+</body></html>

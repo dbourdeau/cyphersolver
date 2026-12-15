@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Group the signs of 1r.2 (f. 1r)</title>
+<style>
+:root { --ink:#26261f; --paper:#faf8f2; --line:#d6cfc1; --red:#b3261e; --muted:#635f54; --acc:#873b2f; --green:#2e7d32; --blue:#1f5fa8; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:15px/1.45 system-ui,sans-serif; }
+header { padding:14px 22px 8px; border-top:5px solid var(--acc); background:#efeadf; border-bottom:1px solid var(--line); }
+h1 { font:normal 1.6rem Georgia,serif; margin:0 0 4px; }
+header p { margin:4px 0; max-width:115ch; }
+.hint { color:var(--muted); font-size:.85rem; }
+.bar { position:sticky; top:0; z-index:5; display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center; padding:7px 22px; background:var(--paper); border-bottom:1px solid var(--line); font-size:.9rem; }
+button { font:inherit; padding:4px 10px; border:1px solid var(--line); border-radius:6px; background:#fff; cursor:pointer; }
+button.primary { background:var(--acc); color:#fff; border-color:var(--acc); }
+button:disabled { opacity:.45; cursor:default; }
+#selinfo { font-weight:600; color:var(--blue); }
+main { padding:8px 22px 80px; }
+h2 { font:normal 1.2rem Georgia,serif; margin:16px 0 6px; }
+/* the text as grouped */
+#text { display:flex; flex-direction:column; gap:6px; }
+.tl { display:flex; flex-direction:row-reverse; flex-wrap:wrap; gap:3px; align-items:flex-end; }
+.tl .ln { font-size:.75rem; color:var(--muted); width:3.2em; text-align:left; }
+.tc { width:44px; text-align:center; border:1px solid var(--line); border-radius:5px; background:#fff; cursor:pointer; padding:2px 1px; }
+.tc img { width:36px; height:36px; display:block; margin:0 auto; }
+.tc .L { font:1.25rem/1.1 "Amiri","Noto Naskh Arabic",serif; color:var(--acc); height:1.5rem; }
+.tc .L.q { color:#bbb; }
+.tc .id { font-size:.55rem; color:var(--muted); }
+.tc.sel { outline:3px solid var(--blue); }
+.dv { font:1.1rem "Amiri",serif; color:var(--muted); padding:0 3px; align-self:center; }
+#plain { font:1.6rem/1.8 "Amiri","Noto Naskh Arabic",serif; direction:rtl; background:#fff; border:1px solid var(--line); border-radius:8px; padding:6px 12px; margin-top:8px; }
+#plain .q { color:#bbb; }
+/* groups */
+#groups { display:grid; grid-template-columns:repeat(auto-fill,minmax(330px,1fr)); gap:10px; }
+.g { border:1px solid var(--line); border-radius:8px; background:#fff; padding:6px 8px 8px; }
+.g.drop { outline:3px dashed var(--blue); }
+.g.conflict { border-color:var(--red); box-shadow:inset 0 0 0 1px var(--red); }
+.g header { all:unset; display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin-bottom:4px; }
+.g header b { font-size:.9rem; }
+.g header .lets { direction:ltr; unicode-bidi:isolate; font:1.15rem "Amiri","Noto Naskh Arabic",serif; color:var(--acc); }
+.g header .warn { color:var(--red); font-size:.75rem; font-weight:600; }
+.g header input { width:3.4em; font:1.1rem "Amiri",serif; text-align:center; padding:0 2px; }
+.g header .take { font-size:.75rem; padding:1px 6px; }
+.mem { display:flex; flex-wrap:wrap; gap:4px; min-height:60px; }
+.s { position:relative; width:76px; border:1px solid var(--line); border-radius:6px; background:#fff; text-align:center; cursor:grab; user-select:none; padding:2px; }
+.s img { width:70px; height:70px; display:block; margin:0 auto; pointer-events:none; }
+.s img.wide { width:70px; height:auto; max-height:70px; object-fit:contain; }
+.s .cap { font-size:.62rem; color:var(--muted); }
+.s .gl { font:1.05rem/1 "Amiri","Noto Naskh Arabic",serif; color:var(--red); }
+.s .gl.sure { font-weight:700; }
+.s .gl.none { color:#bbb; }
+.s.sel { outline:3px solid var(--blue); background:#eef3fb; }
+.s.untraced::after { content:"no trace"; position:absolute; top:2px; left:2px; font-size:.55rem; color:var(--muted); background:#fff8; }
+#newg { border:2px dashed var(--line); border-radius:8px; display:flex; align-items:center; justify-content:center; min-height:120px; color:var(--muted); }
+#newg.drop { border-color:var(--blue); color:var(--blue); }
+#pop { position:fixed; z-index:30; pointer-events:none; background:#fff; border:1px solid var(--line); border-radius:8px; box-shadow:0 6px 24px #0003; padding:6px; display:none; }
+#pop img { display:block; max-height:220px; }
+#pop .t { font-size:.75rem; color:var(--muted); margin-top:3px; max-width:320px; }
+</style></head>
+<body>
+<header><h1>Group the signs of 1r.2 (f. 1r)</h1>
+<p>Every sign of the six cipher lines, boxed and traced in your review. They start in the groups I made from your tracings (each sign I could not place starts alone). <b>Put signs that are the same cipher sign in the same group:</b> drag a sign onto another group, or onto <i>New group</i>; or click several signs (they turn blue) and press <b>Move selected to…</b> and click a group, or <b>New group from selected</b>.</p>
+<p>Each group shows the red letters its signs carry (bold = clearly read) and is outlined in red when they disagree, which usually means two different signs are in it. Its letter fills the text at the top, which updates as you go; you can type a group's letter yourself. Hover a sign to see it with its red letter, larger.</p>
+<p class="hint">Saved in this browser as you go. When done press <b>Download groups</b> (it saves <code>ljs51-1r2-groups.json</code> to Downloads) and tell Claude.</p></header>
+<div class="bar">
+<label>Show signs as <select id="view"><option value="t">your tracing</option><option value="s">the ink</option><option value="g">with the red letter</option></select></label>
+<span id="selinfo"></span>
+<button id="moveto" disabled>Move selected to…</button>
+<button id="newfrom" disabled>New group from selected</button>
+<button id="clearsel" disabled>Clear selection</button>
+<label><input type="checkbox" id="singles" checked> show signs that are alone</label>
+<button class="primary" id="dl">Download groups</button>
+<button id="reset">Start again from my groups</button>
+</div>
+<main>
+<h2>The text, as grouped</h2>
+<div id="text"></div>
+<div id="plain"></div>
+<p class="hint">Grey ? = a group with no red letter read yet. · = an alif-with-three-dots mark (left unboxed). Click a sign in the text to select it (and find it below).</p>
+<h2>Groups</h2>
+<div id="groups"></div>
+</main>
+<div id="pop"><img id="popimg" alt=""><div class="t" id="popt"></div></div>
+<script>
+const DATA = /*DATA*/null;
+const KEY = 'ljs51-1r2-groups-' + DATA.stamp;
+let st = JSON.parse(localStorage.getItem(KEY) || 'null') || { g: { ...DATA.start }, letter: {} };
+const save = () => localStorage.setItem(KEY, JSON.stringify(st));
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const S = Object.fromEntries(DATA.signs.map(s => [s.id, s]));
+let sel = new Set(), moving = false;
+const DOTLESS = { 'ٮ': 1, 'ں': 1 };
+function groups() {
+  const G = {};
+  for (const s of DATA.signs) (G[st.g[s.id]] = G[st.g[s.id]] || []).push(s.id);
+  return G;
+}
+function lettersOf(mem) {
+  const c = {};
+  for (const id of mem) { const s = S[id]; if (s.gloss && s.gloss !== '?') { const k = s.gloss; c[k] = c[k] || { n: 0, sure: 0 }; c[k].n++; if (s.conf === 'sure') c[k].sure++; } }
+  return c;
+}
+function conflict(c) {   // dotless forms agree with any dotted tooth letter
+  const ks = Object.keys(c).filter(k => !DOTLESS[k]);
+  const teeth = 'بتثني';
+  const hasDotless = Object.keys(c).some(k => DOTLESS[k]);
+  const real = ks.filter(k => !(hasDotless && teeth.includes(k)));
+  return real.length + (hasDotless ? 1 : 0) > 1 && !(ks.length === 1 && hasDotless && teeth.includes(ks[0]));
+}
+function letterOf(name, mem) {
+  if (st.letter[name]) return st.letter[name];
+  const c = lettersOf(mem);
+  const best = Object.entries(c).sort((a, b) => (b[1].sure * 2 + b[1].n) - (a[1].sure * 2 + a[1].n))[0];
+  return best ? best[0] : '';
+}
+function img(id) { const v = $('view').value; return v === 't' && !S[id].traced ? 's' : v; }
+function tile(id) {
+  const s = S[id], v = img(id);
+  return `<div class="s${sel.has(id) ? ' sel' : ''}${s.traced ? '' : ' untraced'}" draggable="true" data-id="${id}">` +
+    `<img class="${v === 'g' ? 'wide' : ''}" src="img/${id}_${v}.png" alt="">` +
+    `<div class="gl${s.conf === 'sure' ? ' sure' : ''}${s.gloss === '?' ? ' none' : ''}" lang="ar">${esc(s.gloss === '?' ? '–' : s.gloss)}</div><div class="cap">${id}</div></div>`;
+}
+let order = [];
+function render() {
+  const G = groups();
+  // stable group numbering: by size, then by first sign
+  const names = Object.keys(G).sort((a, b) => G[b].length - G[a].length || DATA.signs.findIndex(s => s.id === G[a][0]) - DATA.signs.findIndex(s => s.id === G[b][0]));
+  const num = Object.fromEntries(names.map((n, i) => [n, i + 1]));
+  const L = Object.fromEntries(names.map(n => [n, letterOf(n, G[n])]));
+  // text
+  let tx = '', plain = '';
+  const lines = [...new Set(DATA.signs.map(s => s.line))];
+  for (const ln of lines) {
+    let row = `<div class="tl"><span class="ln">line ${ln}</span>`, p = '';
+    for (const s of DATA.signs.filter(x => x.line === ln)) {
+      if (s.div) { row += `<span class="dv">·</span>`; p += ' · '; }
+      const n = st.g[s.id], l = L[n];
+      row += `<div class="tc${sel.has(s.id) ? ' sel' : ''}" data-id="${s.id}" title="${s.id} · group ${num[n]}"><img src="img/${s.id}_${s.traced ? 't' : 's'}.png" alt=""><div class="L${l ? '' : ' q'}" lang="ar">${esc(l || '?')}</div><div class="id">${s.id}</div></div>`;
+      p += l ? esc(l) : '<span class="q">?</span>';
+    }
+    tx += row + '</div>'; plain += `<div>${p}</div>`;
+  }
+  $('text').innerHTML = tx; $('plain').innerHTML = plain;
+  // groups
+  const showSingles = $('singles').checked;
+  let gh = '';
+  for (const n of names) {
+    const mem = G[n];
+    if (!showSingles && mem.length === 1 && !sel.has(mem[0])) continue;
+    const c = lettersOf(mem), bad = conflict(c);
+    const lets = Object.entries(c).map(([k, v]) => `<bdi>${v.sure ? '<b>' + esc(k) + '</b>' : esc(k)}</bdi>&nbsp;×${v.n}`).join(' · ');
+    gh += `<section class="g${bad ? ' conflict' : ''}" data-g="${esc(n)}"><header><b>Group ${num[n]}</b>${(DATA.names || {})[n] ? ' <span class="hint">(' + esc(DATA.names[n]) + ')</span>' : ''} <span class="hint">${mem.length} sign${mem.length > 1 ? 's' : ''}</span>` +
+      `<span class="lets" lang="ar">${lets || '<span class="hint">no red letter read</span>'}</span>${bad ? '<span class="warn">letters disagree</span>' : ''}` +
+      `<label class="hint">letter <input data-letter="${esc(n)}" value="${esc(st.letter[n] || '')}" placeholder="${esc(L[n] || '?')}" lang="ar"></label>` +
+      `${moving ? '<button class="take">move here</button>' : ''}</header><div class="mem">${mem.map(tile).join('')}</div></section>`;
+  }
+  gh += `<div id="newg" data-g="__new">New group: drop a sign here</div>`;
+  $('groups').innerHTML = gh;
+  const n = sel.size;
+  $('selinfo').textContent = moving ? `click a group to move ${n} sign${n > 1 ? 's' : ''} there (Esc to cancel)` : n ? `${n} selected` : '';
+  $('moveto').disabled = !n; $('newfrom').disabled = !n; $('clearsel').disabled = !n;
+  $('moveto').textContent = moving ? 'Cancel move' : 'Move selected to…';
+}
+let nextId = 1;
+const newName = () => { let k; do { k = 'g' + Date.now().toString(36) + (nextId++); } while (Object.values(st.g).includes(k)); return k; };
+function moveTo(ids, g) { for (const id of ids) st.g[id] = g; save(); }
+document.addEventListener('click', e => {
+  const tk = e.target.closest('.take'); if (tk) { moveTo([...sel], tk.closest('.g').dataset.g); sel.clear(); moving = false; render(); return; }
+  if (moving) { const gg = e.target.closest('.g'); if (gg && !e.target.closest('input')) { moveTo([...sel], gg.dataset.g); sel.clear(); moving = false; render(); return; } }
+  const t = e.target.closest('.s, .tc'); if (!t) return;
+  const id = t.dataset.id;
+  if (sel.has(id)) sel.delete(id); else sel.add(id);
+  render();
+  if (t.classList.contains('tc')) { const el = document.querySelector(`.s[data-id="${CSS.escape(id)}"]`); if (el) el.scrollIntoView({ block: 'center' }); }
+});
+$('moveto').onclick = e => { e.stopPropagation(); moving = !moving; render(); };
+$('newfrom').onclick = () => { const g = newName(); moveTo([...sel], g); sel.clear(); moving = false; render(); };
+$('clearsel').onclick = () => { sel.clear(); moving = false; render(); };
+addEventListener('keydown', e => { if (e.key === 'Escape') { moving = false; sel.clear(); render(); } });
+$('view').onchange = render; $('singles').onchange = render;
+document.addEventListener('input', e => { const n = e.target.dataset.letter; if (n !== undefined) { const v = e.target.value.trim(); if (v) st.letter[n] = v; else delete st.letter[n]; save(); renderSoon(); } });
+let tm; const renderSoon = () => { clearTimeout(tm); tm = setTimeout(() => { const a = document.activeElement, n = a && a.dataset.letter; render(); if (n !== undefined) { const el = document.querySelector(`input[data-letter="${CSS.escape(n)}"]`); if (el) { el.focus(); el.selectionStart = el.value.length; } } }, 500); };
+// drag and drop
+document.addEventListener('dragstart', e => { const t = e.target.closest('.s'); if (!t) return; const ids = sel.has(t.dataset.id) ? [...sel] : [t.dataset.id]; e.dataTransfer.setData('text/plain', JSON.stringify(ids)); e.dataTransfer.effectAllowed = 'move'; });
+document.addEventListener('dragover', e => { const g = e.target.closest('.g, #newg'); if (g) { e.preventDefault(); document.querySelectorAll('.drop').forEach(x => x !== g && x.classList.remove('drop')); g.classList.add('drop'); } });
+document.addEventListener('dragleave', e => { const g = e.target.closest('.g, #newg'); if (g && !g.contains(e.relatedTarget)) g.classList.remove('drop'); });
+document.addEventListener('drop', e => {
+  const g = e.target.closest('.g, #newg'); if (!g) return; e.preventDefault();
+  const ids = JSON.parse(e.dataTransfer.getData('text/plain') || '[]');
+  moveTo(ids, g.dataset.g === '__new' ? newName() : g.dataset.g); sel.clear(); moving = false; render();
+});
+// hover: the sign with its red letter
+document.addEventListener('mouseover', e => {
+  const t = e.target.closest('.s, .tc'); if (!t) { $('pop').style.display = 'none'; return; }
+  const s = S[t.dataset.id]; $('popimg').src = `img/${s.id}_g.png`;
+  $('popt').textContent = `${s.id} · red letter: ${s.gloss === '?' ? 'none read' : s.gloss + (s.conf === 'sure' ? ' (clear)' : ' (probable)')}${s.note ? ' · ' + s.note : ''}`;
+  const r = t.getBoundingClientRect(); const pop = $('pop'); pop.style.display = 'block';
+  pop.style.left = Math.min(innerWidth - 340, r.right + 8) + 'px'; pop.style.top = Math.max(8, Math.min(innerHeight - 270, r.top - 40)) + 'px';
+});
+$('dl').onclick = () => {
+  const G = groups();
+  const out = { what: '1r.2 (f. 1r): signs grouped into cipher signs by the reader', build: DATA.stamp, saved: new Date().toISOString(),
+    groups: Object.entries(G).map(([n, mem]) => ({ name: n, letter_typed: st.letter[n] || null, letter_shown: letterOf(n, mem), glosses: lettersOf(mem), members: mem })),
+    text: [...new Set(DATA.signs.map(s => s.line))].map(ln => DATA.signs.filter(s => s.line === ln).map(s => (s.div ? '· ' : '') + (letterOf(st.g[s.id], G[st.g[s.id]]) || '?')).join('')) };
+  const b = new Blob([JSON.stringify(out, null, 1)], { type: 'application/json' });
+  const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'ljs51-1r2-groups.json'; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+};
+$('reset').onclick = () => { if (confirm('Throw away your grouping and start again from mine?')) { st = { g: { ...DATA.start }, letter: {} }; save(); sel.clear(); render(); } };
+render();
+</script>
+</body></html>

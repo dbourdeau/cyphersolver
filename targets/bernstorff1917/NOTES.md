@@ -1,6 +1,10 @@
 # Bernstorff to the Auswärtiges Amt, Washington, 10 Jan 1917: the code telegram sent by the State Department (catalogue 657)
 
-Status: contributed by WAINUT (27 Oct 2026). Read in part. The first 147 groups are Bernstorff's telegram No. 205
+Status: read in part, open avenues (14 Dec 2026; 11 Dec 2026, section 12; 94.5% of the 509 counted words, 481 read, in Nos. 205, 206, 208 and 209): Nos. 205-209 read with George Lasry's Code 75 from ww1ciphers.com; Nos. 206 and 209 read, Nos. 205 and 208 read in part, No. 207 decoded, not read.
+Was: in progress (10 Dec 2026, issue #1767): the second text is Bernstorff's Nos. 206-209, which the WWI Cipher
+Repository already splits and gives with the German Foreign Office's decipherments of Nos. 206 and 209 (section 11);
+importing them and re-aligning No. 205 with the values they confirm is open, so the gaps are workable, not blocked.
+Was: contributed by WAINUT (27 Oct 2026). Read in part. The first 147 groups are Bernstorff's telegram No. 205
 of 10 Jan 1917, whose German text he printed in 1920; aligning the two gives 82 code groups. The other 430 groups
 are a second text in the same code and stay unread. The site page and the ledger rows are left to the maintainer.
 Second pass 2 Nov 2026 (section 10): the code is identified as Code 7500 from Friedman and Mendelsohn (1938), the
@@ -86,6 +90,8 @@ re-read about 117 groups on the full-resolution scans and redid the alignment wi
 
 ## 5. The reading of telegram No. 205
 
+*Superseded in part: the second text (Nos. 206-209) is now read; see section 12.*
+
 The line-by-line decryption is in `decryption_tel205.txt` (output of `python decode.py`), with the alignment in
 `align_205.tsv`. The sentences are in `reading_tel205.md` and the English in `translation_tel205.md`. Holes:
 `[958]` is a group without a value; `[?words]` are words of the print that sit on a run of groups whose split is not
@@ -134,6 +140,8 @@ fixed, so they are not read from the groups.
 
 ## 6. Why the alignment is not chance (`python decode.py --controls`)
 
+*Superseded in part: the second text (Nos. 206-209) is now read; see section 12.*
+
 Every code group that recurs in groups 0-146 recurs where the printed text repeats the word: 0352 Lansing (6, 84);
 2373 Wilson (18, 78, 96, 112); 7937 mit (25, 31, 38, 83, 133); 9699 wird (10, 35, 44, 80, 145); 0197 von (77, 95,
 118); 7424 bis (36, 92); 2765 er (89, 93); 5810 muß (66, 102); 8693 auf (55, 111); 6356 werden (54, 72); 2012 ist
@@ -161,12 +169,16 @@ cover groups 0-146 without gaps.
 
 ## 7. Part 2 (groups 147-576)
 
+*Superseded in part: the second text (Nos. 206-209) is now read; see section 12.*
+
 `decryption_part2.txt` fills in the groups already fixed by No. 205: 69 of 430 (16.0%), from the 82 base groups.
 Nearly all are function words (ich, daß, hat, auf, für, Wilson, Friedens-). No sentence can be built, and no
 plaintext is claimed. Part 2 opens 6497 8511; the same pair recurs at 277-278 (and 96497, 98511 elsewhere), perhaps a
 heading or a repeated formula. A run 8769 3865 2452 occurs twice (507-509, 512-514).
 
 ## 8. Earlier work
+
+*Superseded in part: the second text (Nos. 206-209) is now read; see section 12.*
 
 - The plaintext of No. 205 is in print (Bernstorff 1920; Official German Documents 1923), as above. We credit
   Bernstorff's 1920 print as the source of the crib (role "key or decipherment used").
@@ -182,6 +194,8 @@ heading or a repeated formula. A run 8769 3865 2452 occurs twice (507-509, 512-5
 
 ## 9. Proposed catalogue corrections (entry 657)
 
+*Superseded in part: the second text (Nos. 206-209) is now read; see section 12.*
+
 - folio_note: 577 groups (505 four-figure, 67 five-figure, 4 three-figure, 1 six-figure), not "about 150";
   frame 0786 is sheet 2, not a reversed or offset image.
 - status: groups 0-146 are Bernstorff's telegram No. 205 of 10 Jan 1917 (printed in Bernstorff 1920 pp. 325-326 and
@@ -191,6 +205,8 @@ heading or a repeated formula. A run 8769 3865 2452 occurs twice (507-509, 512-5
 - Suggested status: read in part (telegram No. 205 aligned; the second text open).
 
 ## 10. Second pass, 2 Nov 2026: the second text, not read
+
+*Superseded in part: the second text (Nos. 206-209) is now read; see section 12.*
 
 The aim was to read groups 147-576. They were not read. No plaintext and no sibling ciphertext could be reached.
 
@@ -249,19 +265,161 @@ function words alone do not support a code recovery: on a two-part code one grou
 says of this very code, and a stretch of five or six unknown groups "may be filled" in endless ways. Guessing the 361
 others from context would produce a text of the model's making, so none is offered.
 
+## 11. 10 Dec 2026: the second text is Nos. 206-209, deciphered in the WWI Cipher Repository (issue #1767, Youngwoo Yoon)
+
+Youngwoo Yoon (GitHub yyw0220-rgb), with OpenAI ChatGPT (GPT-6), in https://github.com/dbourdeau/cyphersolver/issues/1767,
+pointed out that George Lasry's WWI Cipher Repository (ww1ciphers.com, Hat code 75, "Bernstorff, Washington-Berlin
+1917") already gives this cable as five telegrams, and proposed three local changes. Checked here on the five
+Repository pages, fetched 10 Dec 2026. The NARA scans were not opened: catalog.archives.gov is refused by this
+session's network proxy.
+
+**The split.** One transmission carries Nos. 205-209 without a break (0-based positions in `transcription.txt`, struck
+groups left out):
+
+| Telegram | Groups | Repository decryption | Content (from the Repository's German) |
+|---|---|---|---|
+| No. 205 | 0-146 (147) | Lasry, Oct 2026, from Bernstorff 1920; 136/142 assigned | the memorandum handed to Lansing (section 5) |
+| No. 206 | 147-276 (130) | German Foreign Office decipherment, PAAA RZ 201/2178 image 193; 128/130 | his Christmas greeting in the New Yorker Staatszeitung; he asks Berlin to deny what the English press ascribes to him |
+| No. 207 | 277-338 (62) | Lasry, Dec 2026; 31/62, scattered words | a telegram of January, dates in December and on 1 January |
+| No. 208 | 339-424 (86) | Lasry, Dec 2026; 63/86, partial | relays Peking's secret No. 2 (China and Wilson's peace note, the peace conference); Peking's Code 27 version is NARA RG 65 M1085 roll 284 frames 0803-0804 |
+| No. 209 | 425-576 (152) | German Foreign Office decipherment, PAAA RZ 201/18558 images 5-6; 152/152 | relays Peking's No. 3 (Japan and the Entente at China's expense) and adds that this is one reason for the United States' wish for peace |
+
+The guess in sections 3 and 10 (a text on the note of 18 Dec 1916) is wrong. 6497 8511 at 147 and 277 is the heading of
+each telegram, "Tel. Nr. 20-" (6497 Tel. Nr., 8511 20, then 2882 = 6 and 1611 = 7). The Repository reads the head of
+No. 205 from the three-figure table: 958 Nummer 205, 677 vom 10 Januar, 728 Antwort auf Telegr., 229 Nummer 148; 0705
+is the indicator of Code 75. Section 10's "no plaintext and no sibling ciphertext could be reached" stands for the
+prints and reels searched on 2 Nov, but the plaintext of two of the four telegrams is in the PAAA file copies and is
+online in the Repository. When the Repository pages for Nos. 206 and 209 went up is not stated (the No. 205 page says
+October 2026, Nos. 207-208 December 2026).
+
+**Transcription against the Repository.** All 577 groups line up one to one (`difflib` over our two ciphertext files and
+the five Repository transcripts). Five figures differ, all the 6/8 confusion of this typeface (section 2):
+
+- 152 and 217 (No. 206): ours 9762, Repository 9782 = meine (FO decipherment); 9762 is Brief in No. 209.
+- 202 (No. 206): ours 2876, Repository 2878 = Euerer Exzellenz, the group for the same words at 110 (No. 205) and in No. 208.
+- 469 (No. 209): ours 89861, Repository 89881 = aufgehoben (FO), as the contributor reads it.
+- 538 (No. 209): ours 5446, Repository 5448 = Kosten in "auf Kosten Chinas" (FO), as the contributor reads it.
+
+The Repository readings are taken as probable. `transcription.txt` and the groups files are not changed until the
+scans are seen (Transcription doubts).
+
+**Groups 429-430, the pencil correction.** The Repository's note to No. 209: "Corrected by hand on the sheet: 6064 5756
+(Nr. 3) is inserted between 5965 and 4003, and 3043 is changed to 3041." The FO text begins "Peking telegraphiert:
+„Nr. 3. 1. Frankreich ...", so 5965 = „, 6064 5756 = Nr. 3 and 4003 = 1. are all needed: the pencil figures are an
+insertion, not a replacement, as the contributor says. This supersedes the 3 Dec 2026 reading of issue #1215 (last
+section). 6064 = Nr. also in No. 208 (5782 6064 0029, "Peking Nr. 2").
+
+**Our key against the FO decipherments.** 25 of our 82 base groups occur in Nos. 206 and 209, where the FO's
+contemporary decipherment gives their meaning. 20 agree. Five do not:
+
+- 4349: ours alles; FO "(no equivalent)" in No. 206, where 7918 = alles ("ein für allemal alles Unerwünschte"). So in
+  No. 205 "Da alles [7918]" is shifted by one group: Da [4349] alles.
+- 1354: ours aus [?]; FO nicht (No. 206, "daß ich nicht genannt werden darf"). So 120-121 1354 0321 is "nicht
+  ermessen", and "aus" has no group.
+- 0545: ours [Komma]; FO wenn. 4203: ours wenn; FO ohne. So 140-142 0545 4203 6986 is "wenn ohne weiter[es]".
+- 4003: ours erst; FO "1." (No. 209; the Repository also has 4003 = 1. in Nos. 207 and 208). One entry for erst / 1.
+  is possible, and Lasry's No. 205 keeps erst.
+
+Lasry's own reading of No. 205 (October 2026) has these values. It fills runs 19-23, 28-30, 59-63 and 125-131 with
+Code 75 values from Mendelsohn's Nos. 171 and 174 (8918 Scheitern, 0411 bewaffnen, 7599 sind, 1354 nicht, 6011 bestimmt,
+1878 erklären). Our `codebook.tsv`, `decryption_tel205.txt` and `reading_tel205.md` are not changed in this pass: the
+re-alignment of No. 205 is the next step (Remaining gaps).
+
+**The three proposals of #1767.**
+
+1. No. 208, groups 365-366, 3003 4358 = kundgeben (between öffentlich 6496 and wolle 0675). This rests on Peking's
+   Code 27 version and on 4358 = Kundgebung in Mendelsohn's No. 174 as the contributor decodes it (No. 174 not opened
+   here). Group 372, 85322 = gedrängt, comes from the Code 27 parallel (2 + 1603) and conflicts with the Repository's
+   gloss "Plan pl." for 85322. The contributor keeps the conflict open, and so do we. Both stay proposals: No. 208 is
+   not read here.
+2. Groups 429-430: agreed (above). 469 = 89881 and 538 = 5448: agreed with the Repository and the FO text (above). The
+   contributor's positions are the same 0-based ones as ours.
+3. Peking No. 3, group 1593 = Einfuhrverbot: that group is in Code 27, Peking's code, not in this cable. It is outside
+   this target (one key, one target) and is recorded only as a pointer for a Code 27 target, with the repeated
+   9107 4109 2994 of the same Peking telegram.
+
+Contamination: the plaintext of No. 205 was in print from 1920. The FO decipherments of Nos. 206 and 209 are in the
+PAAA and online in the Repository; the 27 Oct and 2 Nov passes did not see them and nothing in sections 1-10 used them.
+
+## 12. 11 Dec 2026: Nos. 205-209 read with George Lasry's Code 75 (ww1ciphers.com)
+
+The import that section 11 left open. Source: George Lasry's WWI Cipher Repository, www.ww1ciphers.com: the message
+records of the five telegrams and the Code 75 codebook page, <https://www.ww1ciphers.com/code/hat-75> (code id
+`hat-75`; aliases 0075, 7500, 0418).
+
+| Doc | Groups | ww1ciphers.com record | State here | Words / holes |
+|---|---|---|---|---|
+| tel205 | 0-146 (147) | https://www.ww1ciphers.com/message/nara-rg59-m367-r166-0785-no205-75 | read in part | 151 / 8 (0.947) |
+| tel206 | 147-276 (130) | https://www.ww1ciphers.com/message/nara-rg59-m367-r166-0785-no206-75 | read | 128 / 1 (0.992) |
+| tel207 | 277-338 (62) | https://www.ww1ciphers.com/message/nara-rg59-m367-r166-0785-no207-75 | decoded, not read | 30 / 9, holes of unknown extent |
+| tel208 | 339-424 (86) | https://www.ww1ciphers.com/message/nara-rg59-m367-r166-0785-no208-75 | read in part | 80 / 17, holes of unknown extent (estimate) |
+| tel209 | 425-576 (152) | https://www.ww1ciphers.com/message/nara-rg59-m367-r166-0785-no209-75 | read | 122 / 2 (0.984) |
+
+- **Split.** The Repository's transcriptions of Nos. 206-209 follow one another without a break and fall exactly on
+  groups 147-276, 277-338, 339-424 and 425-576 of `transcription.txt`; the five groups that differ are the 6/8
+  readings listed under Transcription doubts. The part-2 document is replaced by four documents, tel206-tel209.
+- **Key.** `key_code75.tsv` (765 rows) is the Repository's Code 75 codebook page as of 11 Dec 2026 (731 rows; values
+  from the German Foreign Office decipherments of Nos. 206 and 209, Bernstorff's print of No. 205 and Mendelsohn's Code
+  75 messages), plus the groups the page does not list, taken from the message records (source column). Column
+  `our_oct2026` gives the value of `codebook.tsv` where it differs: the Repository confirms the October alignment except
+  at 0545 (wenn, not a comma), 1354 (nicht, not aus), 4203 (ohne, not wenn), 6986 (weiter), 0321 (ermessen alone) and
+  4349 (no value; 7918 is alles), which section 11 found contradicted by the Foreign Office decipherments.
+- **Method (14 Dec 2026).** No finished Code 75 table existed: Lasry wrote on 13 Dec 2026 that "The skeleton codebook was reconstructed from other messages". Its values come from plaintext next to the ciphertext (the Foreign Office decipherments of Nos. 206 and 209 of the same cable, Bernstorff's print of No. 205, Mendelsohn's Code 75 messages), so the key is "key recovered based on adjacent plaintext", and the key recovery is George Lasry's. Nos. 207 and 208 are read with that table and have no clear copy. No. 205 is also read against the 1920 print.
+- **Licence.** Asked on the PR whether the key (`key_code75.tsv`), the readings and the Foreign Office texts of ww1ciphers.com may be republished here under CC BY 4.0, Lasry (author of ww1ciphers.com) answered on 13 Dec 2026: "They can".
+- **Scan check (12 Dec 2026).** The five figures on which the typed groups and the Repository differ were checked on the NARA scans (Transcription doubts); a PR review on 13 Dec 2026 opened frame 0785 again and confirmed group 152 as 9782.
+- **Decryptions.** `decryption_tel205.txt` to `decryption_tel209.txt` are the key applied mechanically to
+  `transcription_tel205.txt` to `transcription_tel209.txt` by `decode_code75.py` (a five-figure group
+  not in the key is prefix + base group, Lasry's rule: 0 plural, 1-6 der die das dem den des, 7 zu, 8 past
+  participle, 9 und). Unvalued: No. 205 six groups (4349, 6436, 0089, 5051, 5052, 7325), No. 206 one (4349), No. 207
+  thirty, No. 208 twenty-three, No. 209 none. `decryption_tel205.txt` replaces the 27 Oct decode.py output (kept in
+  git history; `decode.py` would rewrite it with `codebook.tsv`).
+- **Readings.** No. 205 follows Bernstorff's print and Lasry's alignment, with holes where the key gives no value or
+  another word (4003 = 1., the print erst). Nos. 206 and 209 follow the Foreign Office decipherments as given in the
+  Repository (`contemporary_tel206_de.txt`, `contemporary_tel209_de.txt`); every word is given by the key except the
+  group 4349 in No. 206 and the two words the Foreign Office supplied in No. 209 ([und], [Chinas]). Nos. 207 and 208
+  are Lasry's partial readings of December 2026; No. 208 builds sentences with holes, No. 207 does not.
+- **Summaries.** No. 205: Bernstorff has handed Lansing the memorandum on armed merchant ships and warns that acting
+  on it before an understanding with Washington will wreck Wilson's mediation and bring a break. No. 206: he regrets
+  the press stir over his Christmas greeting in the New Yorker Staatszeitung and asks Berlin to deny what the English
+  press ascribes to him. No. 207: read only in scattered words (a telegram of January, dates in December and on 1
+  January, the government, something to avoid). No. 208: Peking's secret No. 2: China fully agrees with Wilson's peace
+  note and has a wish about the coming peace conference; Berlin and Vienna are asked to state their principles. No.
+  209: Peking's No. 3: signs of a new understanding between Japan and the Entente at China's expense; Bernstorff adds
+  that this is one reason for the American wish for peace.
+- **Context.** All five went in one cable through the State Department on 11 Jan 1917, the channel the Zimmermann
+  telegram used five days later; three weeks before Germany announced unrestricted submarine warfare (31 Jan) and the
+  United States broke off relations (3 Feb). Peking's own telegrams in Code 27 are on ww1ciphers.com
+  (https://www.ww1ciphers.com/message/nara-rg65-m1085-r284-0803-27 for No. 2,
+  https://www.ww1ciphers.com/message/nara-rg65-m1085-r284-0802-27 for No. 3), outside this target (one key).
+- Tools: the import was done with Claude Opus 5.5 (Claude Code) from the Repository's records; no image was read in
+  this pass.
+
+## Transcription doubts
+
+- 9782 (groups 152, 217, No. 206, frame 0785) - read: 9782 in both transcriptions; checked: image (8, compared with the 6s and 8s on the same page), decode (FO meine), transcription (Repository 9782)
+- 2878 (group 202, No. 206, frame 0785) - read: 2878 in both transcriptions; checked: image (8, compared with the 6s and 8s on the same page), decode (2878 = Euere Exzellenz in No. 205, the print, and in No. 208; FO von Euerer Exzellenz), transcription (Repository 2878)
+- 89881 (group 469, No. 209, frame 0786) - read: 89881 in both transcriptions; checked: image (third and fourth figures both 8, compared with the 6s and 8s on the same page), decode (FO aufgehoben), transcription (Repository 89881, #1767)
+- 5448 (group 538, No. 209, frame 0786) - read: 5448 in both transcriptions; checked: image (8, compared with the 6s and 8s on the same page), decode (FO Kosten), transcription (Repository 5448, #1767)
+- pencil 6064 5756 at 429-430 - read: an insertion between 5965 and 4003 (Repository note; FO "Nr. 3. 1."); checked: transcription, decode; image not seen. The typed groups are kept in the transcription; 3043 / 3041 at 444: the Repository takes 3041
+- 28648 / 26648 (group 447), 4066 (group 464), 84781 (group 479), 54147 (group 169), 7599 (group 180), 0280 (group 19), 0089 (group 126), 8096 (group 136) and 108609 (group 377) - read: as typed; figures marked doubtful here or in the Repository; image not seen
 ## Remaining gaps
 
-- Groups 147-576, the second text (430 groups) - blocker: needs-physical-access. The crib is outside this session:
-  the Politisches Archiv draft of the telegram, a Room 40 decrypt (TNA HW 7, ADM 137), or the sibling ciphertexts
-  Friedman saw in State Department files (not on the digitised reels searched, section 10). Mendelsohn's 1938 paper
-  on Code 7500 may also help and was not found.
-- The head groups 958 677 728 229 0705 and the end group 0278 of No. 205 - blocker: needs-physical-access. Same
-  sources; a sibling with its head and signature would fix them.
-- The runs 19-23, 28-30, 59-63, 120-121 and 125-131, group 7918, and the doubtful 8096 - blocker: needs-physical-access.
-  They occur once each; a second text in this code with a known plaintext would fix them.
+- No. 207, groups 277-338: 30 of 62 groups without a value - blocker: workable; more Code 75 text (Mendelsohn's messages, the Repository's other Code 75 records) or the Foreign Office file copy of No. 207 (PA AA)
+- No. 208, groups 339-424: 23 of 86 groups without a value - blocker: workable; Peking's Code 27 version (NARA RG 65 M1085 roll 284, frames 0803-0804, on ww1ciphers.com) as a parallel, and the proposals of #1767 (3003 4358 kundgeben; 85322 against gedrängt)
+- No. 205: 4349 (no value; perhaps a null), groups 125-128 and 131 (6436 0089 5051 5052, 7325), and 4003 where the print has erst - blocker: workable; more Code 75 text
+- The pencil insertion at 429-430 - blocker: workable; check on the NARA scan of frame 0786 (the five figures at 152, 202, 217, 469 and 538 were checked on the scans on 12 Dec 2026: all typed with an 8)
+## Open avenues
+
+Status `read in part, open avenues`: 481 of 509 counted words read (94.5%; Nos. 205, 206, 208 and 209; No. 207 is decoded, not read and is left out; lowest document No. 208 at 78.7%, an upper estimate), and the key has evidence from outside the text (the Foreign Office decipherments of Nos. 206 and 209, Bernstorff's 1920 print; `outcome.key_evidence`). Next steps:
+
+- No. 207 (30 of 62 groups without a value) and the holes of No. 208 (23 of 86): more Code 75 text, Peking's Code 27 version of No. 208 as a parallel, the Foreign Office file copy of No. 207 (PA AA).
+- No. 205: group 4349 and groups 125-128 and 131, and 4003 against the print's erst: more Code 75 text.
+- The pencil insertion at groups 429-430: a check on the NARA scan of frame 0786.
 
 ## Escalation
 
+- [x] print (10 Dec 2026, issue #1767): the WWI Cipher Repository (Lasry) gives Nos. 205-209 with the FO decipherments of Nos. 206 and 209; transcription and key compared (section 11)
+- [ ] siblings: Peking's Code 27 versions of Nos. 208 and 209 (NARA RG 65 M1085 roll 284, frames 0800-0804), as parallels for No. 208
 - [x] siblings: Friedman's nine named 7500 telegrams looked for on 14 reels, the RG 59 bulk OCR, purport lists and the
   name index (section 10); no ciphertext online. Catalogue 635 holds no ciphertext (841.857/244, frame seen).
   No. 212 stays a control only.
@@ -288,10 +446,15 @@ others from context would produce a text of the model's making, so none is offer
 - `codebook.tsv`: the 82 recovered code groups (key file).
 - `align_205.tsv`: the alignment of groups 0-146 with the print.
 - `validation.tsv`: groups 0-146 with their values, for `docs/_validate.py`.
-- `decryption_tel205.txt`, `decryption_part2.txt`: the line-by-line decryptions (written by `decode.py`).
-- `reading_tel205.md`, `translation_tel205.md`: telegram No. 205 as German sentences and in English.
+- `key_code75.tsv`: Code 75 from ww1ciphers.com (key file of the readings, section 12).
+- `transcription_telNNN.txt`, `decryption_telNNN.txt`, `reading_telNNN.md`, `translation_telNNN.md` for Nos. 205-209 (section 12); `contemporary_tel206_de.txt`, `contemporary_tel209_de.txt`: the Foreign Office decipherments as given on ww1ciphers.com.
+- `decryption_part2.txt`: the 2 Nov decode of groups 147-576 with `codebook.tsv` (superseded).
 - `printed_tel205_de.txt`: the German text of No. 205 as printed in 1920 (the crib).
 - `control_tel212_de.txt`: the opening of telegram No. 212 as printed in 1920 (control only).
 - `decode.py`: decryption, span check and controls (standard library only).
 - `align_part2.py`: aligns the known groups of part 2 with a printed text (section 10).
 - No images are kept here; the scans are linked above.
+
+## 3 Dec 2026, groups 429-430: a pencil correction (Brice Dudout, issue #1215; his report, image not seen here)
+
+On the NARA image (RG 59, 763.72111/4443, M367 roll 166, sheet 2, row 10) a contemporary pencil correction "6064 5756" stands above "5965 4003", joined by a brace. `transcription.txt` already records it ("pencil above: 6064", "pencil above: 5756"), but `ciphertext_part2.txt` and `decryption_part2.txt` keep 5965 4003. So the value "erst" given to group 430 (4003) in the second text probably rests on a group the clerk corrected. With the correction the passage reads 5782 4865 6064 5756; 6064 occurs twice elsewhere in the second text (groups 287 and 342, both times before 0029). Checked here against `transcription.txt` only: line 57 has the pencil marks, and 6064 stands in lines 43 and 49. The files are not changed: no reading of the second text is claimed (0 sure words on his side, and here part 2 stays unread beyond the 69 function-word groups), so this is a proposed correction of the transcription, not a result.

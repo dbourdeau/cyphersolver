@@ -1,0 +1,300 @@
+{
+  "schema_version": 1,
+  "target": "borromeo1573",
+  "title": "A letter mostly in cipher from Carlo Borromeo's chancery, 1573 (Ambrosiana F 46 inf. n. 275) and a line of 1574 (F 131 inf. n. 7)",
+  "documents": [
+    {
+      "id": "F46_n275",
+      "read": "read in part",
+      "shelfmark": "Milan, Veneranda Biblioteca Ambrosiana, F 46 inf., n. 275, f. 652v (catalogue 1334)",
+      "date": "undated (catalogued 1573)",
+      "year": 1573,
+      "country": "Italy",
+      "route": "unknown (Carlo Borromeo's chancery, inferred) -> a Roman agent (inferred)",
+      "language": "Italian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 178,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription_1334.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Biblioteca Ambrosiana online preview, 750 px, watermarked (ambrosiana.comperio.it file=11447)",
+        "image_quality": "poor",
+        "notes": "Cipher spans of lines 4-8 and 10-12, token count without word-break marks (161 legible, 11 nulls, 6 damaged; agrees with the contributor). Read by AI only; four spans lost to blots and the watermark."
+      }
+    },
+    {
+      "id": "F131_n7",
+      "read": "read in part",
+      "shelfmark": "Milan, Veneranda Biblioteca Ambrosiana, F 131 inf., n. 7, f. 14r (catalogue 1336)",
+      "date": "4 July 1574",
+      "year": 1574,
+      "country": "Italy",
+      "route": "Cesare Speciano (Rome) -> Carlo Borromeo (Milan)",
+      "language": "Italian",
+      "pages": 1,
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 36,
+        "unit": "symbols",
+        "measured": false,
+        "file": "transcription_1336.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Biblioteca Ambrosiana online preview, 750 px",
+        "image_quality": "poor",
+        "notes": "One bracketed cipher line after the clear 'Il tutto e'; a burn-through hole and merged strokes leave about four tokens unread."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Homophonic substitution of arbitrary signs (Greek-like letters, digits, crosses) for 19 plain letters (a, e, i, o with 3-4 signs each) and double-letter ligatures (ll, tt, ss), 7 null signs (39 signs: 32 plain, 7 null), spaces between words.",
+    "symbol_kind": "symbols",
+    "distinct_symbols": 39,
+    "diacritics": {
+      "used": true,
+      "note": "A bar on q makes n; an open cup and a dotted circle both stand for c; a triple bar makes ss."
+    },
+    "homophones": {
+      "used": true,
+      "max_per_vowel": 4,
+      "per_letter": {
+        "a": 3,
+        "e": 4,
+        "i": 3,
+        "o": 3,
+        "ss": 2
+      }
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": true,
+      "count": 7
+    },
+    "key_order": "random",
+    "word_division": "kept",
+    "doubled_letters": "special sign",
+    "sibling_key": "Contemporary decipherments of the same chancery: F 49 inf. n. 18 f. 44r (R1) and F 47 inf. n. 131 ff. 269r-270r (R2); no key sheet survives.",
+    "notes": "Nulls fall between and inside words; a box-end padding of nulls is seen on R2."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "None found by the contributor (this ledger, DECODE, Cryptiana, Zenodo, Cryptologia, HistoCrypt, Sala's Documenti vols I-II). Sala vol. III, Studia Borromaica and Turchini (2006) not checked. The key rests on contemporary decipherments of other letters (R1, R2).",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "sibling key",
+      "cleartext context"
+    ],
+    "attack": "sibling key",
+    "human_role": "The contributor directed the work, picked the key sources and checked nothing by hand; the previews were read by AI sessions only.",
+    "tools": [
+      "R1 key transcription and decode_borromeo1573.py (contributor's gist, not reachable in review)",
+      "permutation sanity check against an external Italian lexicon from Sala, Documenti vol. II",
+      "a review script applying the key table to the transcription"
+    ],
+    "models": [
+      "Gemini (Google)",
+      "Claude (Anthropic)"
+    ],
+    "first_date": "2026-12-06",
+    "last_date": "2026-12-06"
+  },
+  "solution": [
+    {
+      "date": "2026-10-29",
+      "kind": "access",
+      "what": "Both leaves of F 46 inf. n. 275 viewed in the viewer by the project's vetting batch: about half the lines of f. 652v are cipher between clear words, no key or decipherment (vetting block of catalogue 1334, verdict open).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "access",
+      "what": "uppla inspected the 750 px previews of f. 652r-v (file=11446 and 11447 on ambrosiana.comperio.it): 11446 is blank apart from bleed-through, no endorsement or decipherment.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "key from source",
+      "technique": [
+        "key matching",
+        "plaintext matching"
+      ],
+      "what": "Fixed 29 sign values from the contemporary decipherment under the three cipher lines of F 49 inf. n. 18 f. 44r (R1: 'Li nomi di quei dua principali nominati nella lettera a Carniglia sono li castellano di Milano et il Presidente del Senato') before reading catalogue 1334 (contributor's statement).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "transcription",
+      "what": "Transcribed the cipher spans of f. 652v (13 lines, 178 tokens by the contributor's count) and of F 131 inf. n. 7 f. 14r (36 tokens) as named signs; blotted, smudged and watermarked signs kept as BLOT_*, DDAG_Q, WM_*.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "hypothesis",
+      "technique": [
+        "key-structure hypothesis",
+        "contextual inference"
+      ],
+      "what": "Applied the R1 key to 1334: 87.1% of the 178 tokens give letters, and the text reads Italian; deduced eight further signs from context on 1334 and 1336 (2 = e, DDAG = f, PLUS = b, STAR = h, O_bar = o, nulls A_bar, R, DOL).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Matched the eight deduced signs on 126 tokens of the R2 cipher sheet F 47 inf. n. 131 f. 269r (excerpts chosen after the fact) against its decipherment on f. 270r: all eight fit, and SS_bar = ss appears there only. The full R2 sheet (~750 glyphs) is not transcribed.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "control",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Permuted the 25 R1 letter values 100,000 times over the 21 R1-only words of 1334 and scored against an external 8,349-word sixteenth-century Italian lexicon from Sala, Documenti vol. II: real 35 matched letters against a best random 25 (0/100,000); bigram log-likelihood -479.5 against -524.5 (0/100,000). The test covers the R1 core key only, not the eight deduced signs.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "verification",
+      "what": "Maintainer review: applied the key table of the issue to the contributor's transcription of 1334, 1336 and R1 with an independent script: every decryption line agrees with the contributor's; read share by words 0.765 (26 words, 8 holes) for 1334 and 0.667 for 1336, counting supplied letters as holes. The transcription and the identifications were not checked against the images (none held here); the contributor's gist was not reachable.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "method": "read after matching with key from external sources",
+    "method_basis": "Key rebuilt from the contemporary decipherment on F 49 inf. n. 18 f. 44r (another letter of the same series) and extended by eight signs on the targets, matched on excerpts of F 47 inf. n. 131.",
+    "contribution": [
+      "transcription",
+      "key extended or corrected",
+      "catalogue correction"
+    ],
+    "fraction_read": 0.765,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "reading_1334.md: 26 cipher words read and 8 holes, supplied letters counted as holes, by research/reading_audit/v10_relabel.py; reading_1336.md 0.667.",
+    "verification": [
+      "contemporary decipherment",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "key_file": "key_borromeo1573.tsv",
+    "credits": [
+      {
+        "who": "uppla",
+        "role": "solution",
+        "note": "key from R1 and R2 matched to catalogue 1334 and 1336, transcription and reading; issue #1357",
+        "date": "2026-12-06",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/1357"
+      },
+      {
+        "who": "uppla",
+        "role": "transcription",
+        "note": "cipher spans of F 46 inf. n. 275 f. 652v and F 131 inf. n. 7 f. 14r, and of the key source R1, from the 750 px previews",
+        "date": "2026-12-06"
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "covers": "all of it",
+        "note": "contemporary Italian decipherments of F 49 inf. n. 18 f. 44r (R1) and F 47 inf. n. 131 f. 270r (R2), Ambrosiana, Borromeo-Speciano correspondence",
+        "published": false
+      }
+    ],
+    "gaps": [
+      {
+        "item": "1334: four cipher words under a blot, a smudge or the watermark, three scribal slips and a doubtful 'de'",
+        "blocker": "needs-physical-access",
+        "detail": "An unwatermarked, higher resolution scan from the Ambrosiana; the 750 px previews are watermarked and the library has not been asked."
+      },
+      {
+        "item": "1336: the burn-through hole and merged strokes (about four of 36 tokens)",
+        "blocker": "illegible"
+      },
+      {
+        "item": "The eight signs deduced on the targets and delta rest on 1334, 1336 and chosen excerpts of R2; R2's ~750 glyphs are not transcribed",
+        "blocker": "needs-physical-access",
+        "detail": "No higher resolution copy; the library's terms on AI use of the previews are unsettled."
+      },
+      {
+        "item": "Sender, date and the identification of Maffeo and the prince for 1334",
+        "blocker": "no-key-material",
+        "detail": "The contributor's inferences from Sala's Documenti and the Dizionario Biografico."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "F46_n275",
+        "label": "f. 652v, undated (1573)",
+        "transcription": "transcription_1334.txt",
+        "decryption": "decryption_1334.txt",
+        "reading": "reading_1334.md",
+        "translation": "translation_1334.md",
+        "language": "it",
+        "state": "read in part",
+        "cipher_markup": "**",
+        "read_share": 0.765,
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
+          "date": "2026-12-06",
+          "reader_kind": "model",
+          "independent": false,
+          "note": "Read reading_1334.md as Italian against its translation: the memorandum on the grounds for suspicion against a judge builds coherent sentences from the clear frame and the cipher spans, with eight cipher words held as holes (a blot, a smudge, the watermark, three slips of the scribe and a doubtful 'de'). Recomputed the decryption from the key table; the transcription and the identifications (Maffeo, Philip II, the writer) were not checked."
+        },
+        "summary": "A memorandum on grounds to challenge a judge: his divulging a vote, his being in the same boat with Maffeo in the matter of the game, his inordinate desire for the papacy during the vacant see, and an unfavourable opinion the Pope has several times voiced; the judge is not to be trusted with a case in which a powerful prince is interested."
+      },
+      {
+        "doc": "F131_n7",
+        "label": "f. 14r, 4 July 1574",
+        "transcription": "transcription_1336.txt",
+        "decryption": "decryption_1336.txt",
+        "reading": "reading_1336.md",
+        "translation": "translation_1336.md",
+        "language": "it",
+        "state": "read in part",
+        "cipher_markup": "**",
+        "read_share": 0.667,
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
+          "date": "2026-12-06",
+          "reader_kind": "model",
+          "independent": false,
+          "note": "The one cipher line gives 'con participatione [..] del frumento [..]' under the key; four words, two holes, a very short text. Not checked against the image."
+        },
+        "summary": "Speciano writes to Borromeo about the Santa Marta case and Mons. Serbelli; the cipher line says the whole is 'with the participation ... of Frumento'."
+      }
+    ],
+    "notes": "Catalogue 1334 with a supporting partial reading of 1336. No images are held; the contributor's gist was not reachable in review and the files are rebuilt from the issue text. See NOTES.md."
+  }
+}

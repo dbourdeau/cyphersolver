@@ -1,0 +1,22 @@
+# UNITÉ 28v.1
+
+## Record chains_all.json : 28v.1
+- style: "vertical stroke '1' (very frequent), hearts, X, T, Π-comb, = bar, small ring (5), J/L hooks, 6-hook, E-loop; dotted stem dividers"
+- red_gloss: false
+- technique_note: "28r l.13: wa-kataba li rafiquhu = 'and his (Nur al-Din's) companion wrote to me'; 28v l.7-8: fa-halaltuhu sari'an wa-huwa min qasida li-l-wazir 'Ala' al-Din 'Ata Malik b. al-Juwayni awwaluha = 'I solved it quickly; it is from a qasida of the vizier Ala al-Din Ata-Malik al-Juwayni, which begins' (four opening verses follow, 28v l.9-12); 28v l.13: wa-l-baytan al-mutarjaman mimma = 'and the two ciphered verses are of what (follows)'"
+- notes: "The page-pass draft took 28v l.9-12 as the plaintext; the compiler's own words (wa-l-baytan al-mutarjaman) and the count show the cipher is the two verses at 29r l.1-2. يوماك is read as written (a ك between يوما and دهري), doubtful. l.3 one sign is a stroke with a solid dot (counted as two signs, +-1)."
+- fit_check: "fits: by eye 69 signs vs 68 letters, 18 dividers (about 18-19 groups) vs 18 words. The segmenter's 75 signs / 22 dividers are off both ways on this page: it takes the vertical-stroke sign '1' for a divider (l.3 twice, l.5, l.6), splits dividers into dots plus stroke (l.4, l.5, l.6) and one '=' sign into two (l.6). The four opening verses (144 letters, 39 words) do not fit; the two verses on 29r do."
+- answered: "yes"
+- plaintext.text: "اذا دكت جبال الصبر دكا ترى مني فوادا مستقرا / سوآ عندي يوماك [?] دهري فكن خلا واما شيت خمرا"
+
+## Ligne keys_eye/REPORT.md
+| 28v.1 | 69 | 69 | 69 | 21 | 7 | 100.0% / 100.0% (62 occ.) | n/a | consistent; عندنا for عندي; يوماك confirmed |
+
+## keys_eye/28v.1.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 69
+- letters: 69
+- measures: {"signs_total": 69, "letters_total": 69, "words": 18, "groups": 18, "aligned_pairs": 69, "surplus_signs": 0, "dropped_letters": 0, "shapes": 21, "singleton_shapes": 7, "singletons": ["S17", "S18", "S19", "S2", "S21", "S6", "S9"], "repeated_occurrences": 62, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "key consistent: 69 signs = 69 letters once the second word of the second verse is read عندنا (cipher and the clear text on 29r l.2), 62/62 repeated occurrences, 21 shapes for 21 letters, no homophones; يوماك is confirmed (يوما + ك)."
+- notes: ["Text as enciphered: اذا دكت جبال الصبر دكا ترى مني فوادا مستقرا / سوآ عندنا يوماك دهري فكن خلا واما شيت خمرا. The record's عندي is five signs in the cipher, ع ن د ن ا, with the same ن sign (the 2-shape) as مني; the clear text on 29r l.2 can be read عندنا (عند followed by an unclear ىا skeleton). Against the record's wording: 69 signs vs 68 letters.", "The record's يوماك [?] is what the cipher has: X Nn Ht St Lk = ي و م ا ك.", "Counts by eye: 14, 11, 13, 12, 11, 8 = 69 (record by eye 69). 18 groups = 18 words."]
+- fit_against_record_wording: {"signs_total": 69, "letters_total": 68, "words": 18, "groups": 18, "aligned_pairs": 68, "surplus_signs": 1, "dropped_letters": 0, "shapes": 21, "singleton_shapes": 7, "singletons": ["S17", "S18", "S19", "S2", "S21", "S6", "S9"], "repeated_occurrences": 61, "consistency_letter": 0.984, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}

@@ -1,0 +1,26 @@
+# BnF NAF 1045, inventory by key (Gallica btv1b525150297 view numbers; folio = red pencil foliation where legible). Source: gallica.bnf.fr / BnF. 4 Dec 2026.
+# prior_art "Tomokiyo" = Cryptiana, "Ciphers Early in the Reign of Louis XIV", section on NAF 1045 (ff. 1-20 described, tables not transcribed). Dates are indicative.
+n	views	folio	language	type	correspondents_or_mentions	date	transcribed_here	prior_art
+1	5-6	1	fr	11 symbols for names (le roy... Rouen, Orléans)	Turenne/Bouillon circle	about 1649	no	Tomokiyo; DECODE R2790 (key, f. 1 only)
+2	7-8	2	fr	alphabet 2 symbols per letter, plain letters are nulls	"Chiffre que j'ay laissé a Mr ..."	about 1649	no	Tomokiyo
+3	9-14	3-5	fr	alphabet + nomenclator 1-112 (3 copies)	Mazarin 64, Schütz 97, Turenne 107; duplicate 6 Jun 1649	1649	no	Tomokiyo
+4	15-16	6	fr	alphabet 2 figures per letter, cancel sign	"Chiffre que Mr Hervart a donné a Monseigr"	about 1649	no	Tomokiyo
+5	17-19	7-8	fr	alphabet + nomenclator of symbols	given to M. d'Erlach by His Eminence, 12 Oct 1648	1648	no	Tomokiyo
+6	20-24	9-11	fr	alphabet + nomenclator 32-492	Turenne (duplicate), Wrangel, Hatzfeld, Gleen, Rosen	about 1646-1648	no	Tomokiyo
+7	27-28	13	de	note dated 21 Sept 1643, "Giferen Caracters"	-	1643	no	Tomokiyo
+8	29-30; 35-36	14; 17	de/fr	alphabet of symbols and figures (st, ch, sch) + nomenclator 30-368	Mazarin 42, Turenne 49	about 1643-1645	no	Tomokiyo
+9	33; 37-38	16; 18	fr	copy of the alphabet of ff. 9-10; alphabet + nomenclator 29-364	Richelieu 52	about 1640-1642	no	Tomokiyo
+10	39-41	19-20	-	note; copy of f. 14	-	-	no	Tomokiyo
+11	45	22	de	alphabet 2 numbers per letter + 12 names (symbol and number)	Herzog Bernhard 433, 13 Orte, Basel 120, Bern 130, Solothurn 100, Jean de Werth 51, Breisach 53	about 1637-1638	yes: keys/f22_bernhard_swiss.tsv	none found
+12	47-49	23-23bis	de	small nomenclator 1-57 (Kaiser, König, General 37...) + dense leaf with a table	-	1630s	no	none found
+13	50-51	24	fr	alphabet letter-to-letter (2 rows) + nomenclator 1-185	Roy, Cardinal, Duc de Rohan 11-14, Mal de la Force, Hepburn, Feuquières, Bussy-Lamet, Brézé, Swiss cantons, Duc Bernard de Weimar 167, Rhingrave Otto, Horn, Banér, Colonel d'Erlach 177, Bullion 184	1634-1635	yes: keys/f24_france_swiss.tsv	none found
+14	54-55	26	de	alphabet of symbols and figures (st, ch, sch) + nomenclator about 3-364; "Ziffer und Caracteren für die Armée"	Cardinal de Richelieu, Guébriant?, Melander	about 1638-1642	no	none found
+15	56-57; 61-68	27; 30-33	de	LETTERS IN CIPHER (letter substitution) WITH INTERLINEAR DECIPHERMENT; "Datum Mgunh [= Basel] 19 May 1637", "13 May 1637"	informants in Basel -> Weimar's camp? (marks "J. V.", "F. M.")	May 1637	key rebuilt: basel1637/	none found
+16	58-60	28-29	de	large nomenclator about 65-2290 (words, names, Armée...)	mentions "Silnandre", "Martin"	1630s	no	none found
+17	69-70	34	-	homophonic alphabet A-Y, 3-4 numbers per letter (up to about 834)	"Chiffre ..." (verso)	-	no	none found
+18	71-80	35-39	la	list of cover names (Latin code names -> persons and places): "Amalthea = Pontifex Romanus", "Apollo = Rex Romanorum"...	Emperor, Saxony, Bavaria, Gallas, Horn...	1630s	no	none found
+19	87-93	43-46	la	second list of cover names (plain | 1-2 code names), alphabetical A-W	Saxon dukes, Weimar, Oxenstierna...	1630s	no	none found
+20	95-97	47-48	de	large nomenclator about 127-770 (syllables and words) + homophonic alphabet A-Z, SCH, CH, CK, FF, SS, ST, TT	Duc de Rohan...	1630s	no	none found
+21	98-112	49-56	de	"WEIMAR" KEY: homophonic alphabet in ranges (ff. 49v-50) + instructions with worked examples (f. 51) + carta (f. 52) + nomenclator 1-500 (ff. 53v-56)	Sachsen Weimar Bernhard 181, Rohan Duc 155, Richelieu 173, Valette 369, Feuquières 308, Candale 399, Créqui 396, Obrister Erlach 334, Canzler Oxenstiern 377, Horn 249, Veltlin 239	1635-1638	yes: keys/weimar_*.tsv	none found
+22	105-106	53	de	table of letters and Roman numerals (supplement to key 21?)	-	-	no	none found
+23	114	57	fr/de	"Alphabet pour correspondre avec M. Hervart en Allemand et François" + 10 names (Roy, Reyne, Cardinal Mazarin, Turenne, Le Tellier, France...)	Hervart	about 1649	no	none found

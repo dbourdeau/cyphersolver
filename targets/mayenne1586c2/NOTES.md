@@ -108,7 +108,7 @@ h where the decipherment has *tous*); and the χ° sign, *q* in the table, stand
 - ff. 218-219: stretches that do not read (f. 218r ll. 10-12, 22, 25-26; f. 218v ll. 9-10, 21-22; f. 219r ll. 1-5, 12-17) - blocker: no-key-material; one AI reading pass calibrated at 74.8%; a voted second pass with Burford's sign sheet and image checks is the next step
 - f. 385: 36 short stretches not read, 41 doubtful words - blocker: no-key-material; misread signs, names and abbreviations; Burford's planned second image round not yet made
 - f. 120: short stretches and three values inferred in this letter only (ooo = *escus*, struck gg = *nous*, curled stroke = *o*) - blocker: no-key-material; no person has checked the transcription
-- fr. 15573 f. 120: decoded, not read (90.0% of letters by the 95% rule after the 12 Nov 2026 image round, 89.4% sure only) - blocker: illegible; r c24-c31 read in part, 13 signs still doubtful between forms the hand does not separate (dudout/README.md), and the code signs with no value are in the code-signs line above
+- fr. 15573 f. 120: decoded, not read (91.6% of letters by the 95% rule after the blind sign plate of 26 Nov 2026, 90.5% sure only) - blocker: illegible; r c24-c31 read in part, 13 signs still doubtful between forms the hand does not separate (dudout/README.md), and the code signs with no value are in the code-signs line above
 - fr. 15573 f. 385: decoded, not read - blocker: not-attempted; normalised partial reading f385_burford/f385_reading.md (b21, 23 Oct 2026: 0.222); the v0.2 unread stretches need the signs re-read on views 752-753
 
 ## Escalation
@@ -143,3 +143,13 @@ puissies faire de s'en aler ... si [tost] qu'il saura"; "L'on ne sauroit com{p}r
 ceste armée faict au ser[v]ice du [Roy]"), r c24-c31 in part. Values used only from context in this letter (vbar =
 comme, g8 = luy, Om = tost, I = Roy, Lp = p) are not added to the key. f. 385 was not attempted. Details:
 [`dudout/README.md`](dudout/README.md).
+
+## Blind sign plate on f. 120, 26 Nov 2026 (Brice Dudout)
+
+Nine doubtful forms of f. 120 were put on a blind shape plate (Gallica views 246-247; three hidden controls, 3 of 3
+passed; the rule and frames hashed before any vignette). Six forms were confirmed and three changed (r c09 #15 r -> vbar,
+r c31 #6 curlo -> 6b, v c03 last lambda -> delta). The transcription was frozen by SHA-256 and decoded with the key
+unchanged; no value is added to the key (vbar = comme rests on this letter only and stays probable). With the 95% rule
+the letter stands at 91.6% of letters (sure + probable; 90.5% sure only), up from 90.0%: still under the bar, so f. 120
+stays decoded, not read. The remaining holes are mostly code signs with no value, which shapes cannot fix, and r c24-c26.
+The reader of the plate is not independent of the reading. Details: [`dudout/READING-2511.md`](dudout/READING-2511.md).

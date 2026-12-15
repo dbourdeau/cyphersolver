@@ -1,5 +1,7 @@
 # Charles II -> Duke of Hamilton, 1650 — cryptiana unsolved item #3
 
+Status: attempted, open (offline only, 15 Sept 2026; status line added 9 Dec 2026). Not deciphered: 102 groups in two printed witnesses, too short for a ciphertext-only attack. The probable key, NRS GD406/1/2197, is open but only on site in Edinburgh.
+
 Four letters (6, 14, 31 Aug; 27 Sept 1650) with passages in a small **numeric nomenclator** (numbers <= ~384).
 Printed (cipher groups left undeciphered) in *An Account of the Preservation of King Charles II* (1766), p.86ff;
 also HMC *Manuscripts of the Duke of Hamilton* (1887), items 393-396 ("printed, partly in cipher, not deciphered").

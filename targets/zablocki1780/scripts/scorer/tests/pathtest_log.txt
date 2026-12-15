@@ -1,0 +1,8 @@
+scorer A report: No200_pathtest   (key dry_run/key_loo_v5+No201.tsv; cipher tests/cipher_No200_wavytest.txt; clear <workdir>/zablocki1780/transcription/clear_373_No200_v6.txt)
+groups: 799 scored, 55 stops/marks counted only {'3371': 3, '3377': 4, '3378': 31, '3380': 5, '3381': 6, '3382': 1, '3373': 2, '3383': 1, '3374': 1, '3375': 1}; unsure 2; wavy 1; A11 cut leaves out 8 at the end
+
+R (A5c hit rate, S+P, strict, per despatch, never pooled): 434 / 799 = 54.3%   65% line: NOT MET
+R with glimpsed lines removed (A12): 402 / 739 = 54.4%   65% line: NOT MET
+
+stream      class line                fb  wavy  short   |   all   val  hits mchars |    prec    gcov hitrate    ccov
+full        SP    strict              no  in    with    |   799   452   434   1208 |   96.0%   56.6%   54.3%   41.5%

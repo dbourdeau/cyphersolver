@@ -1,5 +1,7 @@
 # Clas Rålamb and Gotthard Vellingk, Constantinople 1657: the number code and two bare passages (catalogue 2258)
 
+Status: in progress (status line added 9 Dec 2026). Key rebuilt from the glossed letters (images 22-23, 75) and applied to two bare passages: image 104, 4 of 4 words; image 114, 31 of 40 words verbatim (77.5%). The rest of the volume's bare runs are not yet read (see Remaining gaps and Escalation).
+
 WAINUT, 6 November 2026. Work done with AI language-model agents viewing the images; no human palaeographer has checked
 the signs. An independent AI language-model agent that took no part in the solve checked the folder (`VERIFY.md`); the
 fixes it asked for are listed under "Independent verification and what changed".
@@ -152,15 +154,23 @@ verbatim for 114, 4 of 4 for 104.
 
 ## Remaining gaps
 
-- The five gutter holes in 114 need the original or a better scan; the groups run into the fold.
-- Codes 15, 93 (or 97), 97 (once each), 108 (once, after Ragocy) and 2 (gutter) are unidentified.
-- 79 (t or m) to be settled on more glossed pages, or on a better view of the image-22 group at the fold.
-- 67 p and 7 z rest on one bare-run word each.
-- The rest of the volume has many more bare runs (see the table above); the frozen key should read most of them.
-- Image 115 (the end of the 114 letter) was not read.
-- Not compared with the Rákóczi cipher of 2119.5/4 (lead 2243), Cantersten 1648, or DECODE R4201 (Chifferklaver låda II 82,
-  1657), which may be this key.
-- Only one blind second reader, on a sample; no human has checked any sign.
+- Five runs of image 114 that go into the fold (L02, L03, L06, L09, L14) - blocker: needs-physical-access; groups lost in the binding; the original or a better scan is needed
+- Codes 15, 93 (or 97), 97 (once each), 108 (once, after Ragocy) and 2 (gutter) - blocker: open-codes; each occurs once in the passages worked; proposals from context only (inweckla, uplopp, orden)
+- 79 = t or m - blocker: too-short; one place in the key pairs (at the fold, could be 74) against two in the held-out gloss; needs more glossed pages or a better view of the image-22 group at the fold
+- Context values 67 p and 7 z - blocker: too-short; each rests on one bare-run word (passa silistrie, uiziren); the clear spelling 'Passa Silistriensi' in the clear text of image 22 (noted in key.tsv) supports 67 p
+- The rest of the volume's bare runs (number runs on about 30 images; contact sheets of images 49-72, 85-103 and 121-132 not inspected) and image 115, the end of the 114 letter - blocker: not-attempted; the frozen key should read most of the bare runs; the glossed letters (18, 74, 77, 87-88 per the catalogue vetting) would confirm more values
+- Comparison with DECODE R4201 (Chifferklaver låda II 82, 1657), the Rákóczi cipher of 2119.5/4 (lead 2243) and Cantersten 1648 - blocker: not-attempted; R4201 may be this key
+- Prior art in print - blocker: not-attempted; Callmer's edition of Rålamb's diary (1963) not opened; an appendix of despatches is not ruled out
+- Sign check - blocker: not-attempted; only one blind second reader, on a sample; no human has checked any sign
+
+## Escalation
+
+- [x] siblings: the glossed letters of images 22-23 and 75 in the same volume used as key source and held-out test
+- [x] clear-pages: the interlinear decipherments of images 22-23 and 75 are the key source; they are not claimed as read
+- [ ] known-keys: not compared with the Rákóczi cipher (lead 2243), Cantersten 1648 or DECODE R4201
+- [ ] print: web searches and the 5 Nov 2026 vetting found no edition; Callmer's edition of Rålamb's diary (1963) not opened
+- [x] key-rebuild: key rebuilt from the contemporary glosses, frozen and tested on image 75
+- [ ] retry: the rest of the volume's bare runs and image 115 not yet read with the frozen key
 
 ## Prior art (checked 6 Nov 2026)
 
@@ -181,3 +191,33 @@ these despatches in an appendix is not ruled out.
 - `fetch.py` (one image at a time, 1.6 s apart, User-Agent `WAINUT-research`), `crop.py`, `sheet.py` (these two need Pillow).
 
 Scans and crops are not in git (`.gitignore`); fetch them with `python scripts/fetch.py scans/max max 22 23 75 104 114`.
+
+## Extension: bare runs of images 112–113 and 115–116, and four key updates (15 Dec 2026)
+
+Contributed by [minimumnz](https://github.com/minimumnz) with Gemini 4 Neon (Medium); no person checked the scans.
+Public Riksarkivet IIIF scans (`https://lbiiif.riksarkivet.se/arkis!40008933/manifest`, images 112, 113, 115, 116 at
+full resolution); no ordered reproductions or private agreements; no scans committed.
+
+Transcribed and decoded all bare cipher runs on images 112–113 (the despatch dated Constantinople, 3 June 1657, plus the
+opening of the 12 June 1657 *Duplet* on 113 right) and images 115–116 (the conclusion and *P. S.* of the 12 June 1657
+despatch, where 115 L01 `-kerne` directly completes 114 L30 `sa-` = *sakerne*). WAINUT's `key.tsv`, `key_frozen.tsv`,
+and `104`/`114` files are left untouched so `scripts/check_marks.py` and `scripts/heldout.py` reproduce unchanged; the
+extended table is filed as `key_extended.tsv`.
+
+- **New / corrected key values (`key_extended.tsv`):**
+  - `63 = c`: confirmed in two independent letters (`112 L05` *conseruera*, `113 L13` *assecurationen*).
+  - `61 = q`: `112 L08` *reciproque*.
+  - `97 = o`: closes open code `97` in `key.tsv` (`115 L05` *okunnigheet*, `112 L05` *libero*, and resolves `114 L04` *orden*).
+  - `67 = b`: replaces single-use context value `p` in `key.tsv` (`115 L09` *bref*, `112 L05` *libero*, and `114 L25` *Bassa Silistrie*).
+  - `77 = ö` (beside `y` in `key.tsv`): three more occurrences (`112 L09` *f{ö/y}rbindelse*, `112 L10` *medf{ö/y}rde*, `113 L11` *f{ö/y}robligera*), marked `{ö/y}` as in `reading_114.md`.
+- **Counts (verified by `scripts/reading.py`, exit 0):**
+  - `reading_112_113.md`: 13 runs, **24 words** — 18 verbatim (75.0%), 3 marked `{ö/y}` repairs, 3 binding-fold holes, 0 open codes.
+  - `reading_115_116.md`: 22 runs, **28 words** — 22 verbatim (78.6%), 1 marked repair (`{a/n}net`), 5 binding-fold holes, 0 open codes.
+- **Files added:** `key_extended.tsv`, `transcription_112_113.txt`, `decryption_112_113.txt`, `reading_112_113.md`,
+  `translation_112_113.md`, `transcription_115_116.txt`, `decryption_115_116.txt`, `reading_115_116.md`,
+  `translation_115_116.md`, `WORKLOG.md`.
+
+### Transcription doubts (images 112–113, 115–116)
+
+- `36?` (116 L17) - read: `36?` (*{a/n}net*); checked: image, decode; first digit is `3`, second looks like `6` (`n`) where Swedish *annet* (*annat*, "other than the words") wants `34` (`a`); marked as a repair.
+- `[gutter]` (112 L01, L03, L05; 115 L03, L08, L10, L12; 116 L21) - read: `[...]`; checked: image, decode; groups lost in the binding fold, kept as holes with context proposals (`[?principem]`, `[?tartaros]`, `[?statu]`, `[?god/gemen]`, `[?migh]`, `[?helsning]`, `[?skada]`, `[?efter]`).

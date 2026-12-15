@@ -1,0 +1,72 @@
+{
+ "note": "Round 7 key KEY_r7. = KEY_r6_strict (frozen 00:09:47 UTC 6 Dec, before the Memorie di Carpi facsimile was found) with one change: the transcribed r is split by the round-7 blind shape sort (helper/CALLS.tsv, frozen 01:15:41 UTC 6 Dec). Gamma form (class G, same as the facsimile sign) -> label V = m; small arch (class N) -> label N = e (unchanged r6 value); 2-like hook (class T) -> label 2 = e (unchanged r6 value); unclear -> ^ (unknown). The old label r no longer occurs.",
+ "facsimile_evidence": {
+  "V (Gamma r-like sign, Penn legend r)": "m in all 16 cases of Alberto Pio's letter of 20 June 1516 (Memorie storiche di Carpi II p. 344 facsimile; Tessari 1843 decipherment): Mirandula, maxime, imperatore x2, me, amo, come x2, Mantua, forma, sempre, ma, amor, circumspectamente x2 (see tessari_alignment.md)",
+  "confirmed, unchanged": "w=c W=a s=o c=e k=r d=i #=s a=u H=n g=t b=p m=h t=d x=l o=g e=b p=q G=f (18 signs agree with Tessari)",
+  "no other value changed": "the facsimile has no sign for M, n, N, 2, 5, Z, z, X, L, Y; its x-like '(' in maxime has no Penn counterpart identified"
+ },
+ "prim": {
+  "w": "c",
+  "W": "a",
+  "%": "?",
+  "s": "o",
+  "5": "e",
+  "c": "e",
+  "k": "r",
+  "d": "i",
+  "#": "s",
+  "a": "u",
+  "H": "n",
+  "g": "t",
+  "2": "e",
+  "b": "p",
+  "m": "h",
+  "M": "he",
+  "t": "d",
+  "X": "l",
+  "x": "l",
+  "Y": "l",
+  "z": "o",
+  "G": "f",
+  "o": "g",
+  "e": "b",
+  "L": "l",
+  "p": "q",
+  "n": "m",
+  "N": "e",
+  "Z": "e",
+  "@": "?",
+  "^": "?",
+  "V": "m"
+ },
+ "dropped_second_values (class C)": {
+  "H": "z",
+  "a": "a (also o in war)",
+  "G": "t",
+  "b": "i",
+  "m": "l (wm = al)",
+  "x": "i (xX = il)",
+  "s": "e (ordinary shape)",
+  "r": "m, n, e (ordinary shape)",
+  "k": "i",
+  "n": "n (wsn = con)"
+ },
+ "fixed_groups (class B)": {
+  "xX": "il",
+  "wsn": "con (strict: com)",
+  "bkwM": "perche (strict: prche)",
+  "wm": "al (strict: ch)",
+  "war -> waV": "no longer a fixed group: strict decode cum (facsimile circumspectamente = wdkwar#bc...)"
+ },
+ "code": [
+  "y",
+  "q",
+  "F",
+  "f",
+  "T",
+  "O",
+  "J",
+  "j",
+  "l"
+ ]
+}

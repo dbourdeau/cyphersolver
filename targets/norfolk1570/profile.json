@@ -157,6 +157,16 @@
    "what": "f. 74r running text (texts/f74r_reading.md) scored: 0.229 plain, 0.829 explicit holes, 0.714 with unkeyed signs as holes; look-alike letters 3/1493. Reader's judgement: the opening, the 'experiance' sentence, ll. 10-11 and l. 15 do not build; kept decoded, not read.",
    "result": "failed",
    "technique": ["language-model scoring"]
+  },
+  {
+    "date": "2026-12-07",
+    "kind": "literature search",
+    "what": "Contributor's proposal (issue #1406, Craig Vander Galien, 7 Dec 2026): the small 4 above the first line of f. 74r, the 4 beside Norfolk's name on the endorsement (f. 74v) and Cecil's extract item 4 (f. 76v) tie f. 74r to Cecil's paragraph 4, whose false report about Morton, Lord Talbot's news from York and the request that Banister write match the cipher letter in the same order. From it he proposes: L02 'whatsomever' (plus sign belongs to the crossed loop 'what'); L05 and L11 'enemy' (long-tailed loop; Cecil's marginal Murray at L11); L09 '[?Lethington]' (Cecil's 'Lyddyngton'; his earlier 'Lyggyns' withdrawn); L15 'gone too'; L17 'Banister' at the crossed-circle name sign (a crossed circle above 'Banister' on the Grafton cipher list, C III f. 104v, cross upright against oblique in the letter). His count for f. 74r: 393 of 435 words sure (90.34%), 20 probable, 3 restored, 19 unresolved, read in part. Recorded as proposals, not applied to texts/f74r_reading.md: the BL images (bl.digirati.io) are not reachable from the review environment, so none of the sign matches or the match to Cecil's item 4 could be checked, and the 393/435 count was not re-derived. Contextually each proposal fits the sentence it fills.",
+    "technique": [
+      "contextual inference",
+      "key-structure hypothesis"
+    ],
+    "result": "worked"
   }
  ],
  "outcome": {
@@ -173,7 +183,14 @@
   "notes": "Open: five unkeyed signs, two groups in line 1, stained end of line 4, single words. 22 Oct 2026, reading audit: f. 74r decoded, not read (holes in about half the lines); class read -> not read, method -> not solved.",
   "credits": [
     {"who": "tomokiyo", "role": "key or decipherment used", "note": "Mary-Norfolk key reconstructed from ff. 66/69/75, with his partial overlay of f. 74r (cryptiana mary.htm)", "source": "cryptiana mary.htm"},
-    {"who": "contemporary", "role": "key or decipherment used", "note": "decipherment of f. 66r, used to check the key"}
+    {"who": "contemporary", "role": "key or decipherment used", "note": "decipherment of f. 66r, used to check the key"},
+    {
+        "who": "vandergalien",
+        "role": "identification",
+        "note": "proposed that Cecil's item 4 (f. 76v) matches f. 74r and read Banister, 'enemy', 'whatsomever', 'gone too' and [?Lethington] from it; issue #1406, not applied pending image check",
+        "date": "2026-12-07",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/1406"
+    }
   ],
   "texts": [
    {

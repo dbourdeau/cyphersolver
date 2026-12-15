@@ -1,0 +1,20 @@
+sperling1678: system 2b, 366 cipher tokens in 3 documents; lines whose decode differs from his PT line: 0; tokens with no key value (nulls, stray letters, unread codes): 3 {'189': 1, '207': 1, '2000': 1}
+
+#5519: 10 cipher words, 0 holes, read 10 = 100.0%   (his count: 10 sure, 0 probable, 0 holes / 10 cipher words (100.0% read, 100.0% sure) — Status: READ (100%))
+   marked by him: []
+   departures from the decode he did not mark (counted as holes): []
+   departures not counted: []
+
+#5517: 15 cipher words, 1 holes, read 14 = 93.3%   (his count: 15 sure, 0 probable, 0 holes / 15 cipher words (100.0% read, 100.0% sure) — Status: READ (100%))
+   marked by him: []
+   departures from the decode he did not mark (counted as holes): ['upå']
+   departures not counted: []
+
+#5518: 45 cipher words, 3 holes, read 42 = 93.3%   (his count: 43 sure, 0 probable, 2 holes / 45 cipher words (95.6% read, 95.6% sure) — Status: READ (≥ 95%))
+   marked by him: ['[?189]', '[?207]', 'conser{+v}era']
+   departures from the decode he did not mark (counted as holes): []
+   departures not counted: []
+
+sperling1678 total: 70 cipher words, 4 holes, read 66 = 94.3%
+
+Bonde comparison (bonde1676/key.tsv, shift -13 for 6-98, -12 for 99-118, -11 for 120-156): 116 values compared, 101 the same; different: [(8, 'f', 21, 'å'), (26, 's', 39, 'ss'), (27, 't', 40, 'st'), (33, 'z', 46, 'e'), (53, 'y', 66, 'å'), (59, 's', 72, 'ss'), (76, 'l', 89, 'n'), (87, 's', 100, 'ss'), (90, 'a', 103, 'l'), (100, 'k', 112, 'i'), (113, 'st', 125, 't'), (114, 't', 126, 'u'), (116, 'v', 128, 'o'), (121, 'c', 132, 'p'), (133, 'b', 144, 'l')]

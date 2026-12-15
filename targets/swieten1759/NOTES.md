@@ -2,6 +2,11 @@
 
 Status: in progress (re-read 23 Oct 2026, b36: R957 now reads, class back to read; the site page and README row still describe the 22 Oct audit state and are left to the write-up pass)
 
+**5 Dec 2026, pairs file rebuilt (Claude Opus 5.5).** `docs/_reading_verdict.py` found `validation.tsv` (15 Oct) still
+on the values of before the 23 Oct corrections: 9 of 549 read tokens differed from `key.json` (316 ni, 170 cr, 327 oc,
+131 ay ...). `mk_validation.py` rerun: 553 tokens, 551 of 551 compared now the key's values. `docs/_validate.py --write`
+rerun on it: pass (reading -2.129 per letter; random keys -4.449, z 11.9; best key fitted to shuffled ciphertext -2.519).
+
 **23 Oct 2026, re-read (REREAD_BRIEF batch b36, Claude Opus 5.5): R957 read from a contemporary decipherment that was on the DECODE record all along.** R957's fourth image (`IMG_R957_I4985_P4`) is a decipherment of its cipher passage on a separate leaf, in another hand; the decipherer wrote *232* above *France*. Transcribed (`R957_decipherment.txt`) and aligned group by group with the figures: they agree word for word once seven values of the rebuilt table are corrected, each at every occurrence (232 *France*, 327 *oc*, 131 *ay*, 170 *cr*, 323 *o*, 440 *y*, 316 *ni*; `key.json`, `overrides.json`); 327 and 440 close two of the table's seven order breaks. One encipherer's slip (357 *pr* for *-on* in *supposition*). "On procede toujours de la part des français dans cette Supposition, sans que nous ayons aucun ordre de la Cour"; "le Prince de Croÿ, qui y forme des pretensions". Reading `R957_reading.md`, English `R957_en.md`, log `R957_reread_log.md`; b17 0.571 -> 0.857. R956 gains *Crillon* (run 14, 170 271 289 337) and *Dumenil* (run 13). The key stays "recovered from ciphertext-only": it was rebuilt before the decipherment was seen; the decipherment now confirms it.
 
 **22 Oct 2026, reading audit** (George Lasry's test: can sentences be built and translated?): R956 builds French sentences with scattered name groups open. R957 does not: "On promet (?) de toujours de la part des François" fails and "le prince de Con[...] [323 441] qui vous formez des prétensions" is garbled, so half its sentences have holes; R957 is *decoded, not read*. Class read -> read in part; fraction_read 0.962 -> 0.597 (estimated: tokens in R956). Both readings are excerpts: the cipher runs in full, the clear text around them in extract.
@@ -95,6 +100,24 @@ not settled. R957 is the decipherer's text, so nothing is marked inside it: the 
 in `READING.md` now say it is not the output of the key and name the three words where the figures differ (supposition, les,
 beaucoups). The same sentence on `docs/swieten1759.html` was corrected. `v2_score.py` hole rate: `READING.md` 0.076 before,
 0.096 after; `R957_reading.md` 0.012 before and after.
+
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py swieten1759` apply `key.json` to the R956 figures (dec.py's rule: one value per
+group) and compare them with the reading: run *n* of `cipher/R956.txt` against the *n*-th passage in «…» of
+`READING.md`'s R956 section (19 runs, 19 passages); the clear text between them is left out on both sides. A hole that
+names its groups (`[290 313 316 313 373]`) is given the length of their key output, so the alignment does not slide past it.
+R957 is not replayed: its reading is the contemporary decipherer's text, left unmarked by the 16 Nov choice, and its
+header already names the three words where it and the figures part (*les*, *Supposition*, *beaucoups*).
+
+111 of 127 words of the R956 cipher passages are the key's output (87.4%), 327 of 343 groups (95.3%). Seven differences
+had no mark: *Gueldre* (run 5 ends at 258 *gu*: the rest is clear text the reading keeps inside the guillemets),
+*officier* (the bracket was on the wrong f), *armée* (one e in the figures), the second e of *du de e broglio* that the
+reading drops, *Camille* (key *camilis*), *plaintes* (figures *plainttes*) and an alignment tie at the unread group before
+*q[u]'on*. Brackets added in `READING.md`, no letter changed: *Gu[eldre]*, *arm[ée]*, *[de]*, *Camil[le]*, *plain[t]es*,
+and *of[f]icier* widened to *o[ff]icier*. The replay now finds every difference marked: 14 words differ with a mark, 2 are
+the unread name groups. v2_score hole rate of `READING.md`: 0.096 to 0.104 (explicit-hole score 1.0, unchanged). The copy
+of R957 inside `READING.md` is not bracketed.
 
 ## Remaining gaps
 - codes 147 100 126 148 (R956), the prince's name - blocker: no-key-material; a name group, single occurrence, no decipherment of R956

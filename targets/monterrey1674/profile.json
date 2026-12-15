@@ -1,0 +1,1288 @@
+{
+  "schema_version": 1,
+  "target": "monterrey1674",
+  "title": "The Count of Monterrey to the Duke of Villahermosa, Brussels 1674 (BNE Mss/2408, lead 2253): syllabic nomenclator recovered from contemporary decipherments, three held-out letters and ten separately counted readings",
+  "documents": [
+    {
+      "id": "0330",
+      "read": "read",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2408, ff. 190r-191r and 194r-195r (cipher), 192r-193v (decipherment); images 194-199",
+      "date": "30 Mar 1674",
+      "year": 1674,
+      "country": "Belgium",
+      "route": "Count of Monterrey, Brussels -> the Maestre de Campo General",
+      "places": {
+        "from": "Brussels",
+        "to": "unknown"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "length": {
+        "tokens": 994,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription/0330_cipher_settled.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital one-page PDFs of Mss/2408 vol. 1 (record 0000010219), fetched 2 Dec 2026",
+        "image_quality": "good",
+        "notes": "Two blind AI readers on each of the two cipher copies, settled by vote (verification/consensus2.py); 994 settled groups. Decipherment read by two blind AI readers, settled; gutter letters supplied in braces."
+      },
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "The Duke of Villahermosa's decipherment of the time, ff. 192r-193v (Bruges, 1 Apr 1674)."
+      }
+    },
+    {
+      "id": "0408",
+      "read": "read",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2408, f. 253r-v (cipher), ff. 249r-250r (clear copy); images 253-254, 257-258",
+      "date": "8 Apr 1674",
+      "year": 1674,
+      "country": "Belgium",
+      "route": "Count of Monterrey, Brussels -> Duke of Villahermosa",
+      "places": {
+        "from": "Brussels",
+        "to": "unknown"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "length": {
+        "tokens": 578,
+        "unit": "code groups",
+        "measured": true,
+        "file": "verification/holdout_v1.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital one-page PDFs of Mss/2408 vol. 1 (record 0000010219), fetched 2 Dec 2026",
+        "image_quality": "good",
+        "notes": "One cipher copy; two blind AI readers (H1, H2), settled mechanically (pivot H1). Clear copy read blind by H3 (2 Dec) and R_B (3 Dec): 1,149 of 1,151 letters of the enciphered stretches agree."
+      },
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Clear copy of the time, ff. 249r-250r."
+      }
+    },
+    {
+      "id": "0927",
+      "read": "read",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2408, f. 274r-v by stamp (cipher; images 277 R, 278 L), ff. 272r-v (clear; images 275 R, 276 L)",
+      "date": "27 Sep 1674",
+      "year": 1674,
+      "country": "Belgium",
+      "route": "Count of Monterrey, Brussels -> Duke of Villahermosa",
+      "places": {
+        "from": "Brussels",
+        "to": "unknown"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "length": {
+        "tokens": 764,
+        "unit": "code groups",
+        "measured": true,
+        "file": "verification/holdout_v2.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital one-page PDFs of Mss/2408 vol. 1 (record 0000010219), fetched 2 Dec 2026",
+        "image_quality": "good",
+        "notes": "Two blind AI readers on the cipher (764 and 763 groups, 728 positions identical); of 35 differences 21 settled on the image, 1 partly, 13 left to the pivot reader; clear text read by both, 16 word differences, 11 settled on the image."
+      },
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Clear text of the time headed 'Bruselas 27 de Sept.e 1674', ff. 272r-v (no signature)."
+      }
+    },
+    {
+      "id": "0509",
+      "read": "read in part",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2408, ff. 156-157; images 160 R, 161",
+      "date": "9 May 1674",
+      "year": 1674,
+      "country": "Belgium",
+      "route": "Count of Monterrey, Brussels -> Duke of Villahermosa",
+      "places": {
+        "from": "Brussels",
+        "to": "unknown"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "length": {
+        "tokens": 573,
+        "unit": "code groups",
+        "measured": true,
+        "file": "decryption/0509.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital one-page PDFs of Mss/2408 vol. 1 (record 0000010219), fetched 2 Dec 2026",
+        "image_quality": "good",
+        "notes": "Blind AI readers: R1 and R4. Groups counted by scripts/decode.py over both readings."
+      },
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No clear of the time seen on the pages held."
+      }
+    },
+    {
+      "id": "0629",
+      "read": "read in part",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2408, f. 188; image 192 R",
+      "date": "29 Jun 1674",
+      "year": 1674,
+      "country": "Belgium",
+      "route": "Count of Monterrey, Brussels -> Duke of Villahermosa",
+      "places": {
+        "from": "Brussels",
+        "to": "unknown"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "length": {
+        "tokens": 93,
+        "unit": "code groups",
+        "measured": true,
+        "file": "decryption/0629.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital one-page PDFs of Mss/2408 vol. 1 (record 0000010219), fetched 2 Dec 2026",
+        "image_quality": "good",
+        "notes": "Blind AI readers: R1 and R4. Groups counted by scripts/decode.py over both readings."
+      },
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No clear of the time seen on the pages held."
+      }
+    },
+    {
+      "id": "0916_f174",
+      "read": "read in part",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2408, f. 174r-v; images 178 R, 179 L",
+      "date": "about 16 Sep 1674",
+      "year": 1674,
+      "country": "Belgium",
+      "route": "Count of Monterrey, Brussels -> Duke of Villahermosa",
+      "places": {
+        "from": "Brussels",
+        "to": "unknown"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "length": {
+        "tokens": 403,
+        "unit": "code groups",
+        "measured": true,
+        "file": "decryption/0916_f174.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital one-page PDFs of Mss/2408 vol. 1 (record 0000010219), fetched 2 Dec 2026",
+        "image_quality": "good",
+        "notes": "Blind AI readers: R1 and R4. Groups counted by scripts/decode.py over both readings."
+      },
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No clear of the time seen on the pages held."
+      }
+    },
+    {
+      "id": "0916_f176",
+      "read": "read in part",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2408, f. 176r (faded) and f. 177r (fresh copy); images 180 R, 181 R",
+      "date": "16 Sep 1674",
+      "year": 1674,
+      "country": "Belgium",
+      "route": "Count of Monterrey, Brussels -> Duke of Villahermosa",
+      "places": {
+        "from": "Brussels",
+        "to": "unknown"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "length": {
+        "tokens": 116,
+        "unit": "code groups",
+        "measured": true,
+        "file": "decryption/0916_f176.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital one-page PDFs of Mss/2408 vol. 1 (record 0000010219), fetched 2 Dec 2026",
+        "image_quality": "good",
+        "notes": "Blind AI readers: R4 on f. 177r, R1 on f. 176r. Groups counted by scripts/decode.py over both readings."
+      },
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No clear of the time seen on the pages held."
+      }
+    },
+    {
+      "id": "04xx",
+      "read": "read in part",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2408, f. 337r-v by stamp; images 340 R, 341 L",
+      "date": "April 1674, probably 27th",
+      "year": 1674,
+      "country": "Belgium",
+      "route": "Count of Monterrey, Brussels -> Duke of Villahermosa",
+      "places": {
+        "from": "Brussels",
+        "to": "unknown"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "length": {
+        "tokens": 319,
+        "unit": "code groups",
+        "measured": true,
+        "file": "decryption/04xx.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital one-page PDFs of Mss/2408 vol. 1 (record 0000010219), fetched 2 Dec 2026",
+        "image_quality": "good",
+        "notes": "Blind AI readers: R2 and R5. Groups counted by scripts/decode.py over both readings."
+      },
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No clear of the time seen on the pages held."
+      }
+    },
+    {
+      "id": "09xx_f247",
+      "read": "read in part",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2408, f. 247r-v; images 251 R, 252 L",
+      "date": "September 1674, day lost",
+      "year": 1674,
+      "country": "Belgium",
+      "route": "Count of Monterrey, Brussels -> Duke of Villahermosa",
+      "places": {
+        "from": "Brussels",
+        "to": "unknown"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "length": {
+        "tokens": 636,
+        "unit": "code groups",
+        "measured": true,
+        "file": "decryption/09xx_f247.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital one-page PDFs of Mss/2408 vol. 1 (record 0000010219), fetched 2 Dec 2026",
+        "image_quality": "good",
+        "notes": "Blind AI readers: R2 and R5. Groups counted by scripts/decode.py over both readings."
+      },
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No clear of the time seen on the pages held."
+      }
+    },
+    {
+      "id": "0923",
+      "read": "read in part",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2408, ff. 260r-v and 262r-v (two cipher copies); images 264 R-267 L",
+      "date": "23 Sep 1674",
+      "year": 1674,
+      "country": "Belgium",
+      "route": "Count of Monterrey, Brussels -> Duke of Villahermosa",
+      "places": {
+        "from": "Brussels",
+        "to": "unknown"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "length": {
+        "tokens": 735,
+        "unit": "code groups",
+        "measured": true,
+        "file": "decryption/0923_copy2.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital one-page PDFs of Mss/2408 vol. 1 (record 0000010219), fetched 2 Dec 2026",
+        "image_quality": "good",
+        "notes": "Blind AI readers: R3 on both copies; R_A again on copy 2 (683 of 729 groups identical). Groups counted by scripts/decode.py over both readings."
+      },
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "The clear text of the letter, f. 281r-v (images 284 R, 285 L), found when the volume was paged on 6 Dec 2026; a note on f. 261v says the letter was deciphered on the 25th. It was not used to build the key: key v3 (frozen 3 Dec) was only checked against it (scripts/check_0923_clear.py)."
+      }
+    },
+    {
+      "id": "undated_343R",
+      "read": "read in part",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2408, f. 340r by stamp, image 343 R (runs on to image 344, not held)",
+      "date": "undated, 1674",
+      "year": 1674,
+      "country": "Belgium",
+      "route": "Count of Monterrey, Brussels -> Duke of Villahermosa",
+      "places": {
+        "from": "Brussels",
+        "to": "unknown"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "length": {
+        "tokens": 87,
+        "unit": "code groups",
+        "measured": true,
+        "file": "decryption/undated_343R.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital one-page PDFs of Mss/2408 vol. 1 (record 0000010219), fetched 2 Dec 2026",
+        "image_quality": "good",
+        "notes": "Blind AI readers: R2 only. Groups counted by scripts/decode.py over both readings."
+      },
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No clear of the time seen on the pages held."
+      }
+    },
+    {
+      "id": "0901",
+      "read": "read in part",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2408, f. 291r-v by stamp; images 294 R, 295 L",
+      "date": "Associated with the 1 Sep 1674 cover letter on f. 289r (inferred from matching contents)",
+      "year": 1674,
+      "country": "Belgium",
+      "route": "Count of Monterrey, Brussels -> Duke of Villahermosa (a memorandum for the Prince of Orange)",
+      "places": {
+        "from": "Brussels",
+        "to": "unknown"
+      },
+      "language": "French",
+      "cleartext_in_document": "none",
+      "length": {
+        "tokens": 1214,
+        "unit": "code groups",
+        "measured": true,
+        "file": "decryption/0901.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital one-page PDFs of Mss/2408 vol. 1 (record 0000010219), fetched 2 Dec 2026",
+        "image_quality": "good",
+        "notes": "Three blind AI readers: RB2 and RC (3 Dec 2026, settled on the image by a key-blind agent) and H (6 Dec 2026); H's 55 differences settled on the image by the lead agent, 11 for H (transcription/settling/0901_decisions_H.tsv). Groups counted by scripts/decode.py."
+      },
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No clear of the time: the memorandum is French, and the Spanish letter of 1 Sep on f. 289r (image 292 R) states the same points in Spanish without being a translation of it."
+      }
+    },
+    {
+      "id": "0907",
+      "read": "read",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2408, ff. 285r-286r and 287r-288r (two cipher copies), ff. 283r-284r (translation); images 286 R-291 R",
+      "date": "7 Sep 1674",
+      "year": 1674,
+      "country": "Belgium",
+      "route": "Count of Monterrey, Brussels -> the Maestre de Campo General",
+      "places": {
+        "from": "Brussels",
+        "to": "unknown"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "length": {
+        "tokens": 1000,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription/raw/0907_cipher_copy1_RB1.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital one-page PDFs of Mss/2408 vol. 1 (record 0000010219), fetched 2-3 Dec 2026",
+        "image_quality": "good",
+        "notes": "One blind AI reader per cipher copy (RB1); the copies were not settled against each other (77% of groups identical: separately enciphered)."
+      },
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Translation of the time, ff. 283r-284r."
+      }
+    },
+    {
+      "id": "0906",
+      "read": "read",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2408, ff. 299r-300r (cipher), ff. 297r-298r (translation); images 300 R-303 L",
+      "date": "6 Sep 1674",
+      "year": 1674,
+      "country": "Belgium",
+      "route": "Count of Monterrey, Brussels -> the Maestre de Campo General",
+      "places": {
+        "from": "Brussels",
+        "to": "unknown"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "length": {
+        "tokens": 586,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription/0906_cipher_settled.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital one-page PDFs of Mss/2408 vol. 1 (record 0000010219), fetched 2-3 Dec 2026",
+        "image_quality": "good",
+        "notes": "Two blind AI readers (RA, RB2); disputes settled on the image by an agent blind to the key."
+      },
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Translation of the time, ff. 297r-298r, dated 6 Sep 1674."
+      }
+    },
+    {
+      "id": "0402a",
+      "read": "read",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2408, ff. 304r-305r (cipher), f. 303r-v (translation); images 306 R-308 L",
+      "date": "2 Apr 1674",
+      "year": 1674,
+      "country": "Belgium",
+      "route": "Count of Monterrey, Brussels -> the Maestre de Campo General",
+      "places": {
+        "from": "Brussels",
+        "to": "unknown"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "length": {
+        "tokens": 487,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription/0402a_cipher_settled.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital one-page PDFs of Mss/2408 vol. 1 (record 0000010219), fetched 2-3 Dec 2026",
+        "image_quality": "good",
+        "notes": "Two blind AI readers (RB3, RC); disputes settled on the image by an agent blind to the key."
+      },
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "\"Copia de carta de Su Ex.a de 2 de Abril 1674\", f. 303r-v."
+      }
+    },
+    {
+      "id": "0402b",
+      "read": "read",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2408, f. 335r (cipher), f. 333r (decipherment); images 336 R, 338 R",
+      "date": "2 Apr 1674",
+      "year": 1674,
+      "country": "Belgium",
+      "route": "Count of Monterrey, Brussels -> the Maestre de Campo General",
+      "places": {
+        "from": "Brussels",
+        "to": "unknown"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "length": {
+        "tokens": 189,
+        "unit": "code groups",
+        "measured": true,
+        "file": "verification/holdout_v3.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital one-page PDFs of Mss/2408 vol. 1 (record 0000010219), fetched 2-3 Dec 2026",
+        "image_quality": "good",
+        "notes": "Two blind AI readers (RA, RB) cropping only the cipher page; 16 disputes settled on the image by an agent blind to the key."
+      },
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "\"Descifrado de la carta de su Ex.a de 2 de Abril 1674\", f. 333r."
+      }
+    },
+    {
+      "id": "0505",
+      "read": "read in part",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2408, ff. 331r–332v. Cipher on f. 332r, viewer image 335 right.",
+      "date": "May 1674 (5 May in the Inventario, VII, p. 270, item 138; manuscript day obscured)",
+      "year": 1674,
+      "country": "Belgium",
+      "route": "Count of Monterrey, Brussels -> Duke of Villahermosa",
+      "places": {
+        "from": "Brussels",
+        "to": "unknown"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "length": {
+        "tokens": 69,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription/0505_cipher_settled.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital, Mss/2408, viewer images 334–336",
+        "image_quality": "good",
+        "notes": "Two independent AI readers. Their preferred sign identities agree in 67 of 69 positions. See transcription/settling/0505_decisions.md."
+      },
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "The inventory summarizes the letter. Neither its entry nor the four manuscript sides supplies the plaintext of these five lines."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "syllabic",
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "A syllabic nomenclator with homophones: numbers of one to three digits and letter-like signs, many barred, standing for letters, syllables and some words and names, with nulls.",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": 270,
+    "diacritics": {
+      "used": "unknown"
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true,
+      "entries": "unknown",
+      "kinds": [
+        "syllables",
+        "common words",
+        "names",
+        "places"
+      ],
+      "unread_groups": 106
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "unknown",
+    "word_division": "none",
+    "notes": "distinct_symbols = codes in key v3 (key.tsv), 28 of them nulls; codes not yet seen are not counted. unread_groups = groups across ten key-based readings whose code is absent from v3 (23 Sep counted once using copy 2; 62 in the original eight, 43 in the French memorandum, one on f. 332r) (scripts/count.py, decode counts). Homophones: the two separately enciphered copies of 23 Sep share 81% of groups but decode to 91.8% the same letters; the two 7 Sep copies share 77% of groups. No key sheet of the time was found; everything here is inferred from the alignment."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "Decipherment, clear copies and translations of the time in the same volume for 30 Mar (ff. 192r-193v), 8 Apr (ff. 249r-250r), 27 Sep (ff. 272r-v), 7 Sep (ff. 283r-284r), 6 Sep (ff. 297r-298r) and both letters of 2 Apr (ff. 303r-v, 333r). A contemporary clear for 23 September was subsequently identified at f. 281r-v. No clear of the May cipher passage on f. 332r was located.",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "known plaintext"
+    ],
+    "attack": "known plaintext",
+    "human_role": "Andrew Beling chose the target and set the rules (blind double transcription, frozen and stamped held-out tests before measuring). AI agents did the transcriptions, key building, tests, readings and translations. No person has checked any of it.",
+    "tools": [
+      "Python (scripts/em_align.py, scripts/decode.py, tools/holdout)",
+      "PIL (crops)",
+      "openssl and FreeTSA (RFC 3161 stamps)"
+    ],
+    "models": [
+      "claude-opus-5-5"
+    ],
+    "sessions": 3,
+    "first_date": "2026-12-02",
+    "last_date": "2026-12-03"
+  },
+  "solution": [
+    {
+      "date": "2026-11-04",
+      "kind": "access",
+      "what": "Brice Dudout's lead 2253 (issue #254): BNE Mss/2408-2409, letters to Villahermosa in four cipher systems, with period translations for some.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "transcription",
+      "what": "30 Mar 1674: two blind AI readers on each of two cipher copies, settled by vote (994 groups); the Duke's decipherment read by two blind readers.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "solver",
+      "technique": [
+        "EM alignment",
+        "plaintext matching"
+      ],
+      "what": "Key v1 (153 codes) by monotone EM alignment of the settled 30 Mar cipher to the decipherment, seeded with about 15 hand anchors.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "verification",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Held-out H1: key v1 frozen and FreeTSA-stamped, scored once on the 8 Apr letter (578 groups) against its clear copy with tools/holdout/measure.py: char 0.7750, best of 200 shuffled controls 0.2496, z 17.97; bar 0.70 + 0.30 met.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "solver",
+      "technique": [
+        "EM alignment",
+        "plaintext matching"
+      ],
+      "what": "Key v2 (184 codes) from 30 Mar and 8 Apr together.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "control",
+      "what": "Samples of the volume's other systems (Monterrey, Madrid 1675; the Constable of Castile) decoded with key v2: 40-63% of groups not in the key, nonsense: different systems.",
+      "result": "ruled out"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "reading",
+      "technique": [
+        "contextual inference"
+      ],
+      "what": "Eight bare letters transcribed by two blind readers each (with the exceptions in NOTES) and read with key v2: 2,962 groups, 2,443 decoded strictly; 848 strict words, 357 with a departure, 83 unread stretches.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "verification",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Held-out H2: key v2 frozen and FreeTSA-stamped before the 27 Sep letter was opened; two blind readers on cipher and clear, settled on the image; scored once (764 groups, 1,376 reference letters): char 0.7907, best of 200 controls 0.2267, z 20.53; bar met.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "transcription",
+      "what": "Second blind readings: 8 Apr clear copy (1,149 of 1,151 reference letters agree) and 23 Sep copy 2 (683 of 729 groups identical); search of the held images for the period decipherment of 23 Sep: not there.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "reading",
+      "what": "English translations of the three period clears and of the eight readings.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 723 tokens, 111 types, es-golden-age-nospace order 4: reading -2.111 per letter; random keys -3.55 (z 10.0); key annealed onto shuffled ciphertext best -2.326 (mean -2.357, z 8.7); annealer on the real text -2.277. Verdict: pass.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "verification",
+      "what": "Cold check by an independent AI agent of ours (Claude Opus 5.5, did none of the work), from the commit alone: all checks pass, counts, scores and stamp order recompute, five places checked on the images match; four faults (April strict words 112 -> 90, H2 settling counts, missing .gitattributes, unrecorded check) and two folio slips corrected.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Integration of PR #1199 (Claude, AI agent, for Daniel Bourdeau; decision by Daniel Bourdeau, 3 Dec 2026): merged as sent. Reading reviews recorded: A for the three letters with a period clear (30 Mar, 8 Apr, 27 Sep), B for the eight bare letters read with key v2 (coherent, every departure marked, heavy with supplied values). Held-out tests H1 (0.775 vs 0.250) and H2 (0.791 vs 0.227) accepted against the 0.70 bar fixed in their protocols; the freezes were not posted to issue #1023, so they count as notices, the FreeTSA stamps showing the time. key.tsv and five reading headers updated to say key v2 passed H2 (frozen copies unchanged); NOTES method step 1 corrected to lead 2253's verdict partly_read; the dudout credit note names issue #254. Write-up held (Status: in progress): the translated letters, the re-decode and print recorded as not-attempted gaps. Lead 2253's other three systems re-issued as leads 3981-3983 via research/issue_leads_2026-12-03_lead2253_split and merge.py; lead 2253's note amended through _check_catalogue.py --close. Class unchanged (read in part).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "transcription",
+      "what": "Follow-up: the translated letters of 7 Sep (two copies, one reader each), 6 Sep and 2 Apr (first letter), the 1 Sep (?) cipher and the second 2 Apr letter transcribed blind; disputes settled on the image by an agent blind to every key; translations transcribed.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "control",
+      "technique": [
+        "plaintext matching",
+        "statistical test"
+      ],
+      "what": "Pairing check with key v2 before training (scripts/pairing_check.py): 7 Sep 0.69/0.69, 6 Sep 0.59, 2 Apr 0.52 against shuffled keys at most 0.21; the 1 Sep (?) cipher pairs with neither nearby clear (0.21, 0.14).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "solver",
+      "technique": [
+        "EM alignment",
+        "plaintext matching"
+      ],
+      "what": "Key v3 (270 codes, 28 nulls) by the same EM alignment on 30 Mar, 8 Apr, 27 Sep, 7 Sep x2, 6 Sep and 2 Apr; protocol v3 stamped before it was built, key frozen and stamped 08:35:35 UTC.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "verification",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Held-out H3: key v3 scored once on the second letter of 2 Apr 1674 (189 groups, 365 reference letters): char 0.9041, best of 200 controls 0.3342, z 12.97; bar 0.70 + 0.30 met. _validate.py on it: underdetermined (too few tokens per type).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "reading",
+      "technique": [
+        "contextual inference"
+      ],
+      "what": "The eight bare letters re-read with key v3, every departure marked: 906 strict words, 306 with a departure, 74 unread stretches (0.705; 0.658 with key v2), after the cold check's corrections; translations revised; the fragment dated 29 Apr 1674 from its continuation on image 344.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Integration of PR #1219 (Claude, AI agent, for Daniel Bourdeau, maintainer review round 5): merged as sent. Checked: the follow-up asked for on #1199 is delivered (the translated letters of 2 Apr, 6 and 7 Sep aligned; key v3 of 270 codes; held-out H3 0.9041 against a best control of 0.3342, protocol stamped before the key; the eight bare letters re-read, 906 of 1,286 words strictly, 0.705, recomputed with scripts/count.py; tools/holdout/check.py valid, three results). Fixups: English translations of the four newly aligned letters written (translation/0907.md, 0906.md, 0402a.md, 0402b.md), closing that gap; reading reviews A for those four, B for the eight re-read bare letters. Status stays in progress: the 1 Sep cipher (not read as a bare letter) and the search of the rest of the volume for the 23 Sep decipherment and the f. 174 translation have no outside blocker.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-02",
+      "model": "es-golden-age-nospace",
+      "file": "validation.tsv",
+      "tokens": 723,
+      "types": 111,
+      "tokens_per_type": 6.51,
+      "score": -2.111,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -3.55,
+          "sd": 0.143,
+          "max": -3.144,
+          "z": 10.0,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -2.357,
+          "sd": 0.028,
+          "max": -2.326,
+          "z": 8.7,
+          "p": 0.1429
+        }
+      },
+      "power": -2.277,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -2.111; polyphony 0.0; 41 unread tokens left out; annealer on the real text from random keys reached -2.277"
+    },
+    "class": "read in part",
+    "key": "partial",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "Key rebuilt by alignment with the decipherments, clear copies and translations of the time in the same volume (30 Mar, 8 Apr; then 27 Sep, 7 Sep, 6 Sep and 2 Apr), and tested on three letters it was not built from (8 Apr for key v1, 27 Sep for key v2, the second 2 Apr letter for key v3).",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "Ten key-based readings completed without using a contemporary clear as their text, 1,243 strict words out of 1,779. This retains the 23 September reading for comparability. Its contemporary clear was found afterwards. The other nine readings give 994/1,462 (0.680). A marked departure or unread stretch counts as one hole.",
+    "fraction_read": 0.699,
+    "codes_open": {
+      "open": "unknown",
+      "total": "unknown",
+      "tokens_open": 106
+    },
+    "verification": [
+      "contemporary decipherment",
+      "independent clear copy",
+      "independent verification",
+      "statistical test"
+    ],
+    "credits": [
+      {
+        "who": "ajbeling",
+        "role": "solution",
+        "note": "Andrew Beling, with AI agents: key rebuilt from the period decipherments, clear copies and translations, three frozen held-out tests passed (H1-H3), eight bare letters read in part (re-read with key v3, 3 Dec 2026)",
+        "date": "2026-12-02",
+        "source": "PR #1199, PR #1219 and PR #1334 (dbourdeau/cyphersolver)"
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "note": "Andrew Beling, with AI agents: every cipher text read blind by two readers where possible, settled on the images",
+        "date": "2026-12-02",
+        "source": "PR #1199, PR #1219 and PR #1334 (dbourdeau/cyphersolver)"
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "the Duke of Villahermosa's decipherment of the 30 Mar 1674 letter (ff. 192r-193v); the clear copies of the time of 8 Apr (ff. 249r-250r) and 27 Sep 1674 (ff. 272r-v); the translations or decipherments of 7 Sep (ff. 283r-284r), 6 Sep (ff. 297r-298r) and the two letters of 2 Apr 1674 (f. 303r-v, f. 333r)",
+        "date": "1674"
+      },
+      {
+        "who": "dudout",
+        "role": "new cipher",
+        "note": "lead 2253 (BNE Mss/2408-2409, letters to Villahermosa), found 4 Nov 2026 and reported in issue #254; the folder's documents are in that lead (finder's credit under the rule of issue #969)",
+        "date": "2026-11-04",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/254"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "106 groups absent from key v3 across the ten readings (62 in the original eight, 43 in the French memorandum, one at f. 332r) and three codes in H3",
+        "blocker": "open-codes",
+        "detail": "every translated letter found in the volume is aligned; the 1 Sep memorandum is French and has no clear of the time"
+      },
+      {
+        "item": "103 unread stretches in ten texts (74 in the original eight, 29 in the 1 September memorandum). The two restored May words are counted separately as departures.",
+        "blocker": "open-codes",
+        "detail": "listed as [?: ...] in each reading; in the memorandum the bearer's name (code ~48, six times) and Monterrey's title (~96, twice)"
+      },
+      {
+        "item": "16 Sep, f. 176r: the faded copy",
+        "blocker": "illegible",
+        "detail": "29 groups doubtful; the fresh copy f. 177r carries the text"
+      },
+      {
+        "item": "the translation of f. 174 named in the Inventario",
+        "blocker": "needs-physical-access",
+        "detail": "The readers did not identify this translation in the 588 digitized views. Consulting the original could resolve whether a leaf was missed, misbound or unfilmed."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "0330",
+        "label": "30 Mar 1674 (key source)",
+        "transcription": "transcription/0330_cipher_settled.tsv",
+        "contemporary": "transcription/0330_decipherment_cipherparts.txt",
+        "translation": "translation/0330.md",
+        "language": "es",
+        "state": "read",
+        "read_share": 1.0,
+        "summary": "Monterrey agrees to move the whole regiment of Bornonvila and four companies of the tercio of Havré from Nieuwpoort to Ypres. He orders Dutch regiments, as they arrive, into Nieuwpoort, Dixmude and Bruges, with good quarters and forage. In the second part he tells Villahermosa to reassure Bruges that its troops are provisional, and to make the garrison change only when the Dutch arrive. The march to Ypres is to be secret and sudden, handed to the Marquis of Conflans and Don Miguel Juan, and met by the Baron of Rocca with the Ypres cavalry. He cannot replace the Aldao companies at Ghent, nor spare other troops for Bruges.",
+        "note": "The words rest on the clear of the time, not on our key.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
+          "reader_kind": "model",
+          "date": "2026-12-03",
+          "note": "Read the Duke of Villahermosa's period decipherment of the enciphered parts (transcription/0330_decipherment_cipherparts.txt) as Spanish sentences against translation/0330.md: coherent throughout (the regiment of Bornonvila and the Havré companies to Ypres, the Dutch regiments to Nieuwpoort, Dixmude and Bruges, the secret march), the letters lost at the gutter supplied in braces; one phrase ('a poder a') unclear. The text is the period decipherment, not a reading made here."
+        }
+      },
+      {
+        "doc": "0408",
+        "label": "8 Apr 1674 (held-out H1, then key source)",
+        "transcription": "verification/holdout_v1.txt",
+        "contemporary": "verification/reference_source_v1.txt",
+        "translation": "translation/0408.md",
+        "language": "es",
+        "state": "read",
+        "read_share": 1.0,
+        "summary": "Monterrey sees no enemy movement that calls for sending men to Ypres before the Dutch regiments arrive, which are already on their way. Don Francisco Marcos(?) is to be held at Ypres and then carry out his own march with the cavalry. A maestre de campo of Burgundians is to be escorted to Ypres and quartered. Munitions and match are to be stored in the King's magazines against receipts, and Villahermosa is to send a statement of the munitions there. The second stretch: Commissary Van Ophem is to send two hundred \"mu[..]rines?\", and their passage to Ghent is to be arranged with the Cavalier(?) Villanueba.",
+        "note": "The words rest on the clear of the time, not on our key.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
+          "reader_kind": "model",
+          "date": "2026-12-03",
+          "note": "Read the period clear copy (verification/reference_source_v1.txt) as Spanish sentences against translation/0408.md: coherent throughout, gutter losses marked. The text is the clear copy of the time, not a reading made here."
+        }
+      },
+      {
+        "doc": "0927",
+        "label": "27 Sep 1674 (held-out H2)",
+        "transcription": [
+          "verification/h2_readings/R_B_0927_277R.tsv",
+          "verification/h2_readings/R_A_0927_277R.tsv"
+        ],
+        "contemporary": "verification/reference_source_v2.txt",
+        "translation": "translation/0927.md",
+        "language": "es",
+        "state": "read",
+        "read_share": 1.0,
+        "summary": "Monterrey did not write the day before because he had gone to Dendermonde to confer with the Prince of Orange, who is going back to the army instead of going to Grave. He passes over what was said, given the Prince's piqued humour. He sends a copy of a letter of the Prince, so that Villahermosa and the Baron of Hoensbroeck, as eyewitnesses, can tell him in strict secrecy whether it fits the facts. He pities Villahermosa for having to deal with such men. He had withdrawn from them on everyone's advice, not because he thought it would cure the ills, but to show the world and these peoples that he had left nothing undone; the end of this sentence is broken at the gutter.",
+        "note": "The words rest on the clear of the time, not on our key.",
+        "decryption": "decryption/0927_heldout.txt",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review",
+          "reader_kind": "model",
+          "date": "2026-12-03",
+          "note": "Read the period clear copy (verification/reference_source_v2.txt) as Spanish sentences against translation/0927.md: coherent throughout (Monterrey's visit to the Prince of Orange at Dendermonde, the copy of the Prince's letter sent for Villahermosa and Hoensbroeck to check in secret), gutter losses marked. The text is the clear copy of the time, not a reading made here."
+        }
+      },
+      {
+        "doc": "0509",
+        "label": "9 May 1674 (re-read with key v3)",
+        "transcription": [
+          "transcription/raw/0509_160R_R1.tsv",
+          "transcription/raw/0509_160R_R4.tsv"
+        ],
+        "decryption": "decryption/0509.txt",
+        "reading": "reading/0509_reading.md",
+        "translation": "translation/0509.md",
+        "language": "es",
+        "state": "read in part",
+        "read_share": 0.65,
+        "summary": "The Prince of Condé has reached Tournai with a large force and is camping towards a \"bridge of stone\", threatening every side. So Monterrey has sent a Dutch regiment to Ghent and the cavalry to this town, and asks Villahermosa to come and command it. Villahermosa is to make the Viscount of Cibourg and the Marquis of Conflans, and all the governors of the province, keep good correspondence and help one another. Further blocks report Marshal Bellefonds moving to Maastricht, and news from Alveyda: Vaudémont commands at Besançon, Enghien has taken posts, and the King is expected at Dijon. They also say the trenches would not be opened before the 4th, so Monterrey hopes the Duke of Lorraine has time to enter the province.",
+        "note": "read_share = strict words 156 / (156 strict + 76 with a departure + 8 unread stretches, each one word); departures counted as holes. Re-read with key v3 on 3 Dec 2026 (W3a/W3b; corrected after the cold check); the key v2 reading is in the git history.",
+        "cipher_words": 240,
+        "holes": 84,
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+          "reader_kind": "model",
+          "date": "2026-12-03",
+          "note": "Read the key v3 re-reading (reading/0509_reading.md) as Spanish sentences against its revised translation: the sentences build in context, every departure (settled dispute, emended or supplied value) is marked in place, unread stretches are marked [?: ...]; coherent but raw (strict read share 0.650, recomputed with scripts/count.py). Key v3 gives some values the letters reject (e.g. 97 = que, ~47 = que), emended back as departures. Each unread stretch counts as one hole word, so the share may be slightly high where a stretch covers more than one word. The transcriptions were not compared with the images here."
+        }
+      },
+      {
+        "doc": "0629",
+        "label": "29 Jun 1674 (re-read with key v3)",
+        "transcription": [
+          "transcription/raw/0629_192R_R1.tsv",
+          "transcription/raw/0629_192R_R4.tsv"
+        ],
+        "decryption": "decryption/0629.txt",
+        "reading": "reading/0629_reading.md",
+        "translation": "translation/0629.md",
+        "language": "es",
+        "state": "read in part",
+        "read_share": 0.756,
+        "summary": "The clear text says the enemy has marched to quarter at Cambron, and Monterrey has agreed with the Prince of Orange that Marignian's regiment at Ghent shall march towards a town. The cipher continues that the town is Dixmude, and that the regiment now there goes to Ypres. Marignian's regiment is to be replaced by the regiment at Dendermonde, where the Prince will put another of his army, and Villahermosa is to order a Count \"of Anape\" to receive and quarter it. The clear text then resumes about four more companies the Prince will send to Ghent.",
+        "note": "read_share = strict words 34 / (34 strict + 10 with a departure + 1 unread stretches, each one word); departures counted as holes. Re-read with key v3 on 3 Dec 2026 (W3a/W3b); the key v2 reading is in the git history.",
+        "cipher_words": 45,
+        "holes": 11,
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+          "reader_kind": "model",
+          "date": "2026-12-03",
+          "note": "Read the key v3 re-reading (reading/0629_reading.md) as Spanish sentences against its revised translation: the sentences build in context, every departure (settled dispute, emended or supplied value) is marked in place, unread stretches are marked [?: ...]; coherent but raw (strict read share 0.756, recomputed with scripts/count.py). Key v3 gives some values the letters reject (e.g. 97 = que, ~47 = que), emended back as departures. Each unread stretch counts as one hole word, so the share may be slightly high where a stretch covers more than one word. The transcriptions were not compared with the images here."
+        }
+      },
+      {
+        "doc": "0916_f174",
+        "label": "about 16 Sep 1674 (re-read with key v3)",
+        "transcription": [
+          "transcription/raw/0916_178R_R1.tsv",
+          "transcription/raw/0916_178R_R4.tsv"
+        ],
+        "decryption": "decryption/0916_f174.txt",
+        "reading": "reading/0916_f174_reading.md",
+        "translation": "translation/0916_f174.md",
+        "language": "es",
+        "state": "read in part",
+        "read_share": 0.585,
+        "summary": "The treasurer general Desmotes has also gone to Ghent with orders to help with whatever may be offered and to send on news. Since someone has no cipher, Don Francisco Pardo and the cavalier(?) \"Bilneuf\" can make up that lack. Monterrey considers the convoys, artillery, pioneers and other preparations that depended on him to be already in the camp. He has only to watch whether the enemy heads for Artois, as the enclosed letters show; if the Prince of Condé draws near that side, Villahermosa is to press the Prince of Orange to make up his mind. Several lines have gaps at the gutter.",
+        "note": "read_share = strict words 100 / (100 strict + 54 with a departure + 17 unread stretches, each one word); departures counted as holes. Re-read with key v3 on 3 Dec 2026 (W3a/W3b); the key v2 reading is in the git history.",
+        "cipher_words": 171,
+        "holes": 71,
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+          "reader_kind": "model",
+          "date": "2026-12-03",
+          "note": "Read the key v3 re-reading (reading/0916_f174_reading.md) as Spanish sentences against its revised translation: the sentences build in context, every departure (settled dispute, emended or supplied value) is marked in place, unread stretches are marked [?: ...]; coherent but raw (strict read share 0.585, recomputed with scripts/count.py). Key v3 gives some values the letters reject (e.g. 97 = que, ~47 = que), emended back as departures. Each unread stretch counts as one hole word, so the share may be slightly high where a stretch covers more than one word. The transcriptions were not compared with the images here."
+        }
+      },
+      {
+        "doc": "0916_f176",
+        "label": "16 Sep 1674 (re-read with key v3)",
+        "transcription": [
+          "transcription/raw/0916_181R_R4.tsv",
+          "transcription/raw/0916_180R_R1.tsv"
+        ],
+        "decryption": "decryption/0916_f176.txt",
+        "reading": "reading/0916_f176_reading.md",
+        "translation": "translation/0916_f176.md",
+        "language": "es",
+        "state": "read in part",
+        "read_share": 0.531,
+        "summary": "The detachment that is to cover \"our [...]s\" should be made up of our own troops, under a commander of ours. This is both for the best success, and so that they do not do the harm they would cause in the lands of [...], Germans and Dutch. The clear closing dates the letter at Brussels, 16 September 1674.",
+        "note": "read_share = strict words 26 / (26 strict + 23 with a departure + 0 unread stretches, each one word); departures counted as holes. Re-read with key v3 on 3 Dec 2026 (W3a/W3b); the key v2 reading is in the git history.",
+        "cipher_words": 49,
+        "holes": 23,
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+          "reader_kind": "model",
+          "date": "2026-12-03",
+          "note": "Read the key v3 re-reading (reading/0916_f176_reading.md) as Spanish sentences against its revised translation: the sentences build in context, every departure (settled dispute, emended or supplied value) is marked in place, unread stretches are marked [?: ...]; coherent but raw (strict read share 0.531, recomputed with scripts/count.py). Key v3 gives some values the letters reject (e.g. 97 = que, ~47 = que), emended back as departures. Each unread stretch counts as one hole word, so the share may be slightly high where a stretch covers more than one word. The transcriptions were not compared with the images here."
+        }
+      },
+      {
+        "doc": "04xx",
+        "label": "April 1674, probably 27th (re-read with key v3)",
+        "transcription": [
+          "transcription/raw/0427_340R_R2.tsv",
+          "transcription/raw/04xx_340R_R5.tsv"
+        ],
+        "decryption": "decryption/04xx.txt",
+        "reading": "reading/04xx_reading.md",
+        "translation": "translation/04xx.md",
+        "language": "es",
+        "state": "read in part",
+        "read_share": 0.75,
+        "summary": "After clear news that the French King has marched into the County of Burgundy and that Besançon is said to be besieged, the cipher says Monterrey dispatched couriers four ways last night. They were to urge someone on (name unread) and to tell the Prince [...] of the favour of General of the Cavalry. Alveyda is named maestre de campo general and \"Bourgomane\" general de batalla, to encourage a vigorous defence. The imperial army will be on this side of the Rhine on 1 May under General Souches; Grana will come tomorrow to settle rations; the Prince of Orange will soon be at Mechelen, his troops arriving daily. A regiment has marched to Mons, and the last line breaks down.",
+        "note": "read_share = strict words 99 / (99 strict + 24 with a departure + 9 unread stretches, each one word); departures counted as holes. Re-read with key v3 on 3 Dec 2026 (W3a/W3b); the key v2 reading is in the git history.",
+        "cipher_words": 132,
+        "holes": 33,
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+          "reader_kind": "model",
+          "date": "2026-12-03",
+          "note": "Read the key v3 re-reading (reading/04xx_reading.md) as Spanish sentences against its revised translation: the sentences build in context, every departure (settled dispute, emended or supplied value) is marked in place, unread stretches are marked [?: ...]; coherent but raw (strict read share 0.750, recomputed with scripts/count.py). Key v3 gives some values the letters reject (e.g. 97 = que, ~47 = que), emended back as departures. Each unread stretch counts as one hole word, so the share may be slightly high where a stretch covers more than one word. The transcriptions were not compared with the images here."
+        }
+      },
+      {
+        "doc": "09xx_f247",
+        "label": "September 1674, day lost (re-read with key v3)",
+        "transcription": [
+          "transcription/raw/0918_251R_R2.tsv",
+          "transcription/raw/0918_251R_R5.tsv"
+        ],
+        "decryption": "decryption/09xx_f247.txt",
+        "reading": "reading/09xx_f247_reading.md",
+        "translation": "translation/09xx_f247.md",
+        "language": "es",
+        "state": "read in part",
+        "read_share": 0.72,
+        "summary": "Monterrey has just received two letters from someone whose title is in an unread code, and forwards them. A newsletter shows the Prince of Condé at Tournai, and his quick movement makes Monterrey fear a design on a stronghold of Flanders, above all Ypres. He regrets that the Prince of Orange, as he offered to the Baron of Hoensbroeck, has not detached the thousands of men he spoke of for a flying camp there. Villahermosa is to press the Prince to keep his first resolution and to hurry the men assigned. A cavalier who is to bring the troops has been warned to be ready. The second letter concerns soldiers in that town; Villahermosa should get the Prince of Orange to say what he means to do with these men.",
+        "note": "read_share = strict words 211 / (211 strict + 62 with a departure + 20 unread stretches, each one word); departures counted as holes. Re-read with key v3 on 3 Dec 2026 (W3a/W3b; corrected after the cold check); the key v2 reading is in the git history.",
+        "cipher_words": 293,
+        "holes": 82,
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+          "reader_kind": "model",
+          "date": "2026-12-03",
+          "note": "Read the key v3 re-reading (reading/09xx_f247_reading.md) as Spanish sentences against its revised translation: the sentences build in context, every departure (settled dispute, emended or supplied value) is marked in place, unread stretches are marked [?: ...]; coherent but raw (strict read share 0.720, recomputed with scripts/count.py). Key v3 gives some values the letters reject (e.g. 97 = que, ~47 = que), emended back as departures. Each unread stretch counts as one hole word, so the share may be slightly high where a stretch covers more than one word. The transcriptions were not compared with the images here."
+        }
+      },
+      {
+        "doc": "0923",
+        "label": "23 Sep 1674 (re-read with key v3)",
+        "transcription": [
+          "transcription/raw/0923_266R_R3.tsv",
+          "transcription/raw/0923_266R_RA.tsv",
+          "transcription/raw/0923_264R_R3.tsv"
+        ],
+        "decryption": [
+          "decryption/0923_copy2.txt",
+          "decryption/0923_copy1.txt"
+        ],
+        "reading": [
+          "reading/0923_copy2_reading.md",
+          "reading/0923_copy1_reading.md"
+        ],
+        "translation": "translation/0923.md",
+        "language": "es",
+        "state": "read in part",
+        "read_share": 0.785,
+        "summary": "Monterrey answers Villahermosa's report of the extraordinary accidents. Unless the allies mean to besiege a place or seek out the enemy, the five infantry tercios must be taken from the army, as they are badly needed in Flanders and Brabant. If they are released, Montalto's and another stay at Ghent, Espinosa's goes to Brabant, and Aldao's and Havré's go to Bruges for Monterrey to distribute. If they must stay with the army, Villahermosa must manage everything, since Monterrey has not one man and Brabant is threatened; letters of credence will make the towns of Flanders and Artois obey Villahermosa's orders. In the postscript, after Villahermosa's latest letter, he notes how little is to be expected from \"those gentlemen\" and awaits further news.",
+        "note": "read_share = strict words 249 / (249 strict + 50 with a departure + 18 unread stretches, each one word); departures counted as holes. Re-read with key v3 on 3 Dec 2026 (W3a/W3b; corrected after the cold check); the key v2 reading is in the git history. The clear text of this letter, f. 281r-v (images 284 R, 285 L), was found on 6 Dec 2026 (one blind reader, H, not settled on the image); key v3 applied unchanged to the cipher copies scores 0.788 (copy 2, reader R3), 0.774 (copy 2, R_A) and 0.794 (copy 1) against it, against at most 0.197 for 200 shuffled keys (scripts/check_0923_clear.py; a check after the fact, not a registered test). The read_share stays that of our reading.",
+        "cipher_words": 317,
+        "holes": 68,
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+          "reader_kind": "model",
+          "date": "2026-12-03",
+          "note": "Read the key v3 re-reading (reading/0923_copy2_reading.md, reading/0923_copy1_reading.md) as Spanish sentences against its revised translation: the sentences build in context, every departure (settled dispute, emended or supplied value) is marked in place, unread stretches are marked [?: ...]; coherent but raw (strict read share 0.785, recomputed with scripts/count.py). Key v3 gives some values the letters reject (e.g. 97 = que, ~47 = que), emended back as departures. Each unread stretch counts as one hole word, so the share may be slightly high where a stretch covers more than one word. The transcriptions were not compared with the images here."
+        },
+        "contemporary": "transcription/raw/0923_clear_f281_H.tsv"
+      },
+      {
+        "doc": "undated_343R",
+        "label": "29 Apr 1674, end of the letter (image 343 R; re-read with key v3)",
+        "transcription": "transcription/raw/undated_343R_R2.tsv",
+        "decryption": "decryption/undated_343R.txt",
+        "reading": "reading/undated_343R_reading.md",
+        "translation": "translation/undated_343R.md",
+        "language": "es",
+        "state": "read in part",
+        "read_share": 0.795,
+        "summary": "The Marquis of Grana arrived last night, sent by the Emperor to settle the operations of this campaign. Monterrey has sent a courier to \"Salinas\" to ask the Prince of Orange to tell him the fixed day of his coming. The text runs on to a folio not held here.",
+        "note": "read_share = strict words 31 / (31 strict + 7 with a departure + 1 unread stretches, each one word); departures counted as holes. Re-read with key v3 on 3 Dec 2026 (W3a/W3b); the key v2 reading is in the git history.",
+        "cipher_words": 39,
+        "holes": 8,
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+          "reader_kind": "model",
+          "date": "2026-12-03",
+          "note": "Read the key v3 re-reading (reading/undated_343R_reading.md) as Spanish sentences against its revised translation: the sentences build in context, every departure (settled dispute, emended or supplied value) is marked in place, unread stretches are marked [?: ...]; coherent but raw (strict read share 0.795, recomputed with scripts/count.py). Key v3 gives some values the letters reject (e.g. 97 = que, ~47 = que), emended back as departures. Each unread stretch counts as one hole word, so the share may be slightly high where a stretch covers more than one word. The transcriptions were not compared with the images here."
+        }
+      },
+      {
+        "doc": "0901",
+        "label": "1 Sep 1674, memorandum in French for the Prince of Orange (read with key v3, 6 Dec 2026)",
+        "transcription": "transcription/0901_cipher_settled.tsv",
+        "decryption": "decryption/0901.txt",
+        "reading": "reading/0901_reading.md",
+        "translation": "translation/0901.md",
+        "language": "fr",
+        "state": "read in part",
+        "read_share": 0.667,
+        "summary": "A memorandum of what a bearer (name not in the key) is to tell the Prince of Orange for Monterrey: provisions, carts and pioneers ready for the appointed time; a regiment from Guelders into Brabant and troops from Artois to Ypres; horses lacking for the artillery, to be taken from those who brought the Prince's pontoons; Don Francisco de Zavala sent to Dendermonde to learn whether the Dendre and its sluices carry boats; stores at Ghent, Dendermonde and Brussels; the Prince to arrange the convoys' march and send the man in charge of his hospital; money to pay the army.",
+        "note": "French, enciphered with the Spanish system; key v3 applied unchanged to one settled transcription (readers RB2 and RC of 3 Dec and H of 6 Dec, settled on the image). read_share = strict words 309 / (309 strict + 125 with a departure + 29 unread stretches, each one word); departures counted as holes. No clear of the time: the Spanish letter of 1 Sep on f. 289r gives the same points in Spanish and was seen by the reader.",
+        "cipher_words": 463,
+        "holes": 154,
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
+          "date": "2026-12-05",
+          "reader_kind": "model",
+          "note": "Read reading/0901_reading.md and translation/0901.md as French sentences: a memorandum in the order of the Spanish letter of 1 Sep (provisions, carts and pioneers, horses for the artillery, Zavala to Dendermonde, convoys, the hospital, money), coherent in most lines, with 125 words carrying a departure and 29 unread stretches, so B. Spanish nomenclator words appear inside the French (principe, senor, relacion) as the reading says. The Spanish letter of 1 Sep on f. 289r was seen by the reader, so the order of the points is not independent; no clear of the time for the memorandum. No person has checked the transcription."
+        }
+      },
+      {
+        "doc": "0907",
+        "label": "7 Sep 1674 (key source, two copies)",
+        "transcription": [
+          "transcription/raw/0907_cipher_copy1_RB1.tsv",
+          "transcription/raw/0907_cipher_copy2_RB1.tsv"
+        ],
+        "contemporary": "transcription/raw/0907_translation_RB1.tsv",
+        "language": "es",
+        "state": "read",
+        "read_share": 1.0,
+        "summary": "Monterrey answers Villahermosa's letter of the day before; he sends ciphered papers to be shown to the Prince of Orange, and in a ciphered postscript warns that if the siege of Ath fails, eight or nine companies of horse should go to Cambrai, the most exposed place.",
+        "note": "The words rest on the translation of the time, not on our key.",
+        "translation": "translation/0907.md",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+          "reader_kind": "model",
+          "date": "2026-12-03",
+          "note": "Read the translation of the time (transcription/raw/0907_translation_RB1.tsv, one reader) as Spanish sentences and translated it here (translation/0907.md): coherent throughout (the Valenciennes and Condé garrisons kept, Mairnick's men to Mons, the siege of Ath and Oudenaarde, the convoy by Grammont, the postscript on Cambrai); a few words at the right edge lost. The text is the translation of the time, not a reading made here; one reader only, not settled on the image."
+        }
+      },
+      {
+        "doc": "0906",
+        "label": "6 Sep 1674 (key source)",
+        "transcription": "transcription/0906_cipher_settled.tsv",
+        "contemporary": "transcription/raw/0906_translation_RB2.tsv",
+        "language": "es",
+        "state": "read",
+        "read_share": 1.0,
+        "summary": "Monterrey answers a letter of the same day on the carriage of bread and flour for the army and the marching orders of the regiments of Wargnies, Belrose and Hostidie (Inventario summary; not checked against the text here).",
+        "note": "The words rest on the translation of the time.",
+        "translation": "translation/0906.md",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+          "reader_kind": "model",
+          "date": "2026-12-03",
+          "note": "Read the translation of the time (transcription/raw/0906_translation_RB2.tsv) as Spanish sentences and translated it here (translation/0906.md): coherent throughout (bread and flour loaded on every empty cart for the three armies, the regiments of Wargnies and Belrose, the escort for the Brussels and Dendermonde convoy). The text is the translation of the time, not a reading made here; not settled on the image."
+        }
+      },
+      {
+        "doc": "0402a",
+        "label": "2 Apr 1674, first letter (key source)",
+        "transcription": "transcription/0402a_cipher_settled.tsv",
+        "contemporary": "transcription/raw/0402a_translation_RB3.tsv",
+        "language": "es",
+        "state": "read",
+        "read_share": 1.0,
+        "summary": "Monterrey answers Villahermosa's letter of 31 March on the three Dutch regiments, with orders for Don Francisco Marcos, the Intendant Van Ophem (mattresses and blankets) and Urquía (Inventario summary and the clear passages).",
+        "note": "The words rest on the translation of the time.",
+        "translation": "translation/0402a.md",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+          "reader_kind": "model",
+          "date": "2026-12-03",
+          "note": "Read the copy of the time (transcription/raw/0402a_translation_RB3.tsv) as Spanish sentences and translated it here (translation/0402a.md): coherent throughout (the three Dutch regiments, Don Francisco Marcos and the Artois cavalry by Ypres and Bruges, the mattresses ordered from Van Oghem, the gazette). The text is the copy of the time, not a reading made here; not settled on the image."
+        }
+      },
+      {
+        "doc": "0402b",
+        "label": "2 Apr 1674, second letter (held-out H3)",
+        "transcription": "verification/h3_settled_v3.tsv",
+        "contemporary": "verification/reference_source_v3.txt",
+        "language": "es",
+        "state": "read",
+        "read_share": 1.0,
+        "summary": "Agreeing with Villahermosa on how the garrisons should stand, Monterrey adds that, since Bruges asks for Spaniards, two companies from Damme and three of Aldao's tercio from Ostend should go there, and return to their garrisons when the Count of Amarante's tercio arrives.",
+        "note": "The words rest on the decipherment of the time; key v3 scored 0.9041 on it (H3).",
+        "translation": "translation/0402b.md",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
+          "reader_kind": "model",
+          "date": "2026-12-03",
+          "note": "Read the period decipherment (verification/reference_source_v3.txt) as Spanish sentences and translated it here (translation/0402b.md): one coherent sentence (Spanish companies from Damme and Ostend to Bruges until the Count of Amarante's tercio arrives). The text is the decipherment of the time, not a reading made here."
+        }
+      },
+      {
+        "doc": "0505",
+        "label": "May 1674, folio 332r (5 May in the inventory)",
+        "language": "es",
+        "state": "read in part",
+        "transcription": "transcription/0505_cipher_settled.tsv",
+        "decryption": "decryption/0505.txt",
+        "reading": "reading/0505_reading.md",
+        "translation": "translation/0505.md",
+        "read_share": 0.933,
+        "cipher_words": 30,
+        "holes": 2,
+        "summary": "Monterrey outlines the proposed movements of the imperial army toward Trier and joint action with the Dutch in response to the enemy.",
+        "note": "28 of 30 cipher words read strictly; arrime and parte are restorations. Orange and Waldeck are named in the surrounding clear.",
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
+          "date": "2026-12-05",
+          "reader_kind": "model",
+          "note": "Read reading/0505_reading.md and translation/0505.md as Spanish: one sentence of five cipher lines ('que el exercito imperial se [arrime] a la [parte] de Treueris y el nuestro con el de holandeses enplearse en obrar lo que comuenga segun los mobimientos de los enemigos'), which continues the clear sentence about the conference with Waldeck and ends before 'segun los ultimos avisos'. 28 of 30 words are strict; arrime (key v3 gives arrita) and parte are restorations. Grade B, not A, because of the two restorations and the length of the passage (30 words). No person has checked the two transcriptions."
+        }
+      }
+    ],
+    "key_file": [
+      "key.tsv",
+      "verification/key_v1.tsv",
+      "verification/key_v2.tsv",
+      "verification/key_v3.tsv"
+    ],
+    "notes": "Three held-out tests passed: H1 0.775 and H2 0.791 (below the README example bar of 0.85, above the protocol bar of 0.70) and H3 0.904 (189 groups). No person has checked the transcriptions, keys, readings or translations."
+  }
+}

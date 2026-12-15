@@ -1,0 +1,305 @@
+{
+ "schema_version": 1,
+ "target": "texeira1670",
+ "title": "A Swedish cipher letter in Queen Christina's Azzolino collection, Rome, received 13 Aug 1670: two-digit simple substitution, key recovered blind (Riksarkivet K 419, R0003795 image 291)",
+ "documents": [
+  {
+   "id": "letter_291",
+   "read": "read in part",
+   "shelfmark": "Stockholm, Riksarkivet, Azzolinosamlingen, K 419 (Nr 26), Lettres de Texeira I (image series R0003795), image 291",
+   "date": "received Rome 13 Aug 1670",
+   "year": 1670,
+   "country": "Sweden",
+   "route": "unknown writer -> his brother (K. broder), received in Rome",
+   "places": {
+    "from": "unknown",
+    "to": "Rome (endorsed 'Rom praes. 13 Augusti 1670')"
+   },
+   "language": "Swedish",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment or gloss; the clear opening of nine lines is not a copy of the cipher",
+    "partial": false
+   },
+   "length": {
+    "tokens": 187,
+    "distinct": 138,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Viktor Kvant, corpus D (two AI readers, 83.1% agreement, 32 disputes adjudicated), Zenodo 10.5281/zenodo.24869570",
+    "image_quality": "fair",
+    "notes": "Tokens are comma-separated chains (one word each), not pairs; ###### (six illegible digits) not counted by the measure. Image opened here (11 Dec 2026): chain 10.2 (iag) missing from D, chain 10.6 corrected to 7731592185 (saker)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Each letter a two-digit number with an odd second digit (21 e, 31 a, 71 n, 61 t, 35 i, 77 s ...; 25 values), written in comma-separated chains, one chain per word; abbreviations as dotted groups (29.21 h.e., 29.59.67 h.k.m.).",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2",
+   "separation": "commas"
+  },
+  "distinct_symbols": 25,
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "separator symbol",
+  "notes": "25 pairs in the chains his solver used; pair 25 occurs once (value u is the solver's guess).",
+  "diacritics": {
+   "used": false
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None known: no gloss on the page; not found in print by the contributor's search (Arckenholtz I-IV, Bildt 1899 and 1906); DECODE, Nygren 1923 and Handlingar rörande Skandinaviens historia not checked",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Viktor Kvant (contributor) chose the letter, locked a plan with rules against clues on 3 Dec 2026 before transcription, and filed the result with a Zenodo deposit; AI agents transcribed and solved. The maintainer replay (11 Dec 2026, Claude for Daniel Bourdeau) reran the key, corrected two chains from the image and cut and counted the cipher.",
+  "tools": [
+   "contributor's solver (not run here)",
+   "replay/decode.py",
+   "replay/make_reading.py",
+   "replay/checks.py"
+  ],
+  "models": [
+   "AI agents named by the contributor in his deposit (not checked); maintainer replay by Claude (AI agent)"
+  ],
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-11"
+ },
+ "solution": [
+  {
+   "date": "2026-12-03",
+   "kind": "literature search",
+   "what": "Print search before publication: Arckenholtz I-IV and Bildt 1899 and 1906 opened (OCR), no trace of the letter; Nygren 1923, HSH, Kellenbenz, DECODE not checked (contributor's FORKONTROLL_TRYCK.md).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "transcription",
+   "what": "Two AI readers (A 189 chains, B 188), 83.1% agreement against a 95% gate; 32 disputes adjudicated; D 188 chains, 47 with an unsure or illegible digit (contributor's record).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "statistics",
+   "what": "Chains split into pairs: 524 pairs, 25 distinct, all with an odd second digit; simple substitution indicated (contributor's record).",
+   "technique": [
+    "frequency analysis",
+    "key-structure hypothesis"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "solver",
+   "what": "Simple substitution with a 17th-century Swedish 5-gram model on the 127 clean chains, 20 restarts, seeds 1 and 2: 3.34 bits per character against 50 shuffled nulls (median 5.63, best 5.52, z +56.9); stability 100%; word test 85% against nulls 3% (contributor's record, not re-run).",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "control",
+   "what": "Dotted groups outside the solve decode to H.E., H.K.M., K.B., K.M. (contributor's record).",
+   "technique": [
+    "contextual inference"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Own replay (replay/decode.py): his key gives his words on every clean chain; unsure chains decoded as transcribed and with every digit in the marked place.",
+   "technique": [
+    "exhaustive search"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "Image R0003795_00291 opened at 1,600 and 2,528 px: chain 10.2, missing from D, is 3_127 under a flourish, only keyed fill iag; chain 10.6 reads 7731592185, saker (D's 36 and 55 are not pairs of the table).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "what": "Cipher cut into words and counted (reading.txt, replay/make_reading.py): 184 cipher words, 18 holes, 166 read (90.2%).",
+   "technique": [
+    "contextual inference"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "control",
+   "what": "sv-modern no-space model per letter on the 132 clean chains: decode -3.64 against 200 shuffled keys (mean -7.27, sd 0.45, best -6.04) and shuffled letters (-6.28); Swedish ranks first among a-z Gutenberg models. lm.best_language not run (needs archive.org, refused by this session's network). Distance from chance only.",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "literature search",
+   "what": "Repository searched for R0003795, K 419, Texeira: the November 2026 papers sweep paged K 419 images 2-228 only; catalogue 1172 (Montpellier H 258) is another affair. His print search not re-run (archive.org refused by this session's network).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 549 tokens, 25 types, sv-modern order 4: reading -3.271 per letter; random keys -6.839 (z 7.1); key annealed onto shuffled ciphertext best -4.094 (mean -4.157, z 19.3); annealer on the real text -3.316. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "what": "Reading review: reading.txt read as Swedish sentences while translating it (translation_en.txt); coherent throughout with 18 holes inside several sentences; reading_review grade B recorded.",
+   "technique": [
+    "other"
+   ],
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-11",
+   "model": "sv-modern",
+   "file": "validation.tsv",
+   "tokens": 549,
+   "types": 25,
+   "tokens_per_type": 21.96,
+   "score": -3.271,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.839,
+     "sd": 0.506,
+     "max": -5.431,
+     "z": 7.1,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.157,
+     "sd": 0.046,
+     "max": -4.094,
+     "z": 19.3,
+     "p": 0.1429
+    }
+   },
+   "power": -3.316,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -3.271; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.316"
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The contributor's solver recovered the 25 values from the clean chains alone under a plan that barred clues from the clear opening and the context; the dotted abbreviations were decoded afterwards as a check. Replayed here with his key unchanged.",
+  "key_evidence": "Blind solve 3.34 bits per character against 50 shuffled nulls (best 5.52; contributor); unicity distance 46 letters against 524; 166 of 184 words read as Swedish sense; the dotted groups give h.e., h.k.m., k.b., k.m., abbreviations the clear opening also uses (K. broder, Gen: Gouw:).",
+  "first_break": "unknown",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.txt, replay/make_reading.py (words: one chain per word, line-end breaks joined, dotted groups one word each)",
+  "fraction_read_unit": "words",
+  "fraction_read": 0.902,
+  "verification": [
+   "statistical test"
+  ],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "kvant",
+    "role": "new cipher with solution",
+    "note": "found the letter; transcription, blind key, null tests, word test and print search, with AI agents; Zenodo 10.5281/zenodo.24869570",
+    "date": "2026-12-05",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1314"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "13 chains with no keyed reading or illegible digits (12.2, 12.6, 12.10-13.1, 16.5, 17.7, 18.1, 21.3, 23.2, 24.2, 25.10, 26.1, 26.3, 28.1)",
+    "blocker": "workable",
+    "detail": "image re-read at full resolution; 24.2 is an ink blot"
+   },
+   {
+    "item": "excellentu: pair 25 occurs once",
+    "blocker": "workable"
+   },
+   {
+    "item": "hoad, befodrat, öåste, isen",
+    "blocker": "workable",
+    "detail": "re-read on the image"
+   },
+   {
+    "item": "writer, addressee, Governor-General and Erik Sparre not identified",
+    "blocker": "workable"
+   },
+   {
+    "item": "print search not re-run; Nygren 1923, HSH, DECODE, Tomokiyo, Lasry",
+    "blocker": "not-attempted"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "letter_291",
+    "label": "Cipher letter received in Rome 13 Aug 1670, K 419 image 291",
+    "transcription": "transcription.txt",
+    "decryption": "replay/decode.out",
+    "reading": "reading.txt",
+    "language": "sv",
+    "state": "read in part",
+    "read_share": 0.902,
+    "cipher_words": 184,
+    "holes": 18,
+    "summary": "The writer complains that His Excellency the Governor-General means to put someone in his place who depends on him and not on Queen Christina, asks to be maintained by her and to correspond with his brother, and reports that the King has given the lawman's office taken from the Governor-General to Erik Sparre.",
+    "translation": "translation_en.txt",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI model), reading the 17th-century Swedish as sentences while translating it",
+     "date": "2026-12-11",
+     "reader_kind": "model",
+     "note": "Read reading.txt as sentences while translating it into translation_en.txt: the letter runs as continuous Swedish from 'men iag seer af alla saker' to 'lofwandes h.e. et annat igen' (the Governor-General's plan to put a man dependent on him in the writer's place, the plea to be maintained by Queen Christina and to correspond with his brother, the lawman's office given to Erik Sparre). B, not A: the 18 holes fall inside several sentences: excellen[tz], [rader], nemb., i ste[ll]et, contr..c.., mind[r]e, _oöma, the dotted group 21.3, föi__i____, six illegible digits at 24.2, befo[r]drat, _ecom_ans, e_, sam___e, öåste, con[tr]actet, isen; most leave the sense of the sentence plain. Image not seen by the reviewer; the key not re-checked."
+    }
+   }
+  ],
+  "notes": "Issue #1314 (deposit 6 of 7, research/kvant_zenodo_2026-12-05/INDEX.md). Target folder made on 11 Dec 2026.",
+  "key_file": "key.tsv"
+ }
+}

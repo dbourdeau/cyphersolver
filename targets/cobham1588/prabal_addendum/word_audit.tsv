@@ -1,0 +1,181 @@
+# Complete 166-word audit for DECODE R8490 (43), R8492 (55), R8495 (38), R8496 (30).
+# Matches the exact 166 cipher-word slots of targets/cobham1588/dudout/reading_R849*.md (name/number codes excluded).
+# Verified mechanically by scripts/count_sure_words.py against key.tsv (firm and derived_A values only).
+# Columns:
+#   record             : R8490 | R8492 | R8495 | R8496
+#   slot               : 1-based slot number matching Brice Dudout's 43 / 55 / 38 / 30 word tables
+#   word_id            : passage/word identifier
+#   dudout_signs       : sign sequence from untouched dudout/frozen/R849*_chiffre.tsv
+#   scan_signs         : sign sequence from scan-checked rows_R849*.tsv
+#   diff_kind          : unchanged | label_remap | hesitation_resolved | dudout_addendum | glyph_diff | label_remap+glyph_diff | label_remap+hesitation_resolved
+#   claimed_spelling   : exact letter-for-letter Elizabethan spelling matched by signs (or "-" if unresolved/departure)
+#   sense_unambiguous  : yes | no (no = unresolved, two competing readings, unverified name, or uncertain context sense)
+#   reading_marked     : strict reading token with EVERY departure, polyphonic L=[l]/[p] choice, or query bracketed as a hole
+#   note               : justification of sure vs hole status
+record	slot	word_id	dudout_signs	scan_signs	diff_kind	claimed_spelling	sense_unambiguous	reading_marked	note
+R8490	1	C01	c V N 8 S	c V N 8 S	unchanged	-	no	[...]	unresolved (o/a)rnch; S derived_C
+R8490	2	C02a	X #	X #	unchanged	-	no	[?in]	X is x/y not i, # derived_C; hole
+R8490	3	C02b	A h 7	A h 7	unchanged	the	yes	the	sure; exact match firm
+R8490	4	C02d	L U N 8 7 A	L U N 8 7 A	unchanged	-	no	[...ances]	unresolved after code [the States]; uses L
+R8490	5	C03a	N c A	N c A	unchanged	not	yes	not	sure; exact match firm
+R8490	6	C03b	B 7	B 7	unchanged	be	yes	be	sure; exact match firm
+R8490	7	C03c	w E L A	w E L A	unchanged	kept	yes	ke[p]t	uses polyphonic L=[p]; hole under ultra-strict L rule, sure with L=l/p
+R8490	8	C03d	A h 7	A h 7	unchanged	the	yes	the	sure; exact match firm
+R8490	9	C03e	h c u 7 N	h c u 7 N	unchanged	haven	yes	haven	sure; exact match firm
+R8490	10	C03f	I A	I A	unchanged	is	yes	is	sure; exact match firm
+R8490	11	C03g	X d + c u 8 7	X d + c u 8 7	unchanged	-	no	[...]	unresolved (x/y)ob(o/a)uce
+R8490	12	C04	h c A A U G E A	h c A A U G E A	unchanged	hostages	yes	hostages	sure; exact match firm+A
+R8490	13	C05b	A R	A R	unchanged	to	yes	to	sure; exact match firm+A
+R8490	14	C05c	D 7 Y N O E	D 7 M N O E	label_remap	-	no	dem[a]nde	missing a (demnde); departure -> hole
+R8490	15	C05d	A h 7 Y	A h 7 Y	unchanged	ther	yes	ther	sure; Y=r kept (their)
+R8490	16	C05e	A u V A I	A u V A I	unchanged	surti	yes	surti	sure; exact match firm (surety)
+R8490	17	C05f	A R	A R	unchanged	to	yes	to	sure; exact match firm+A
+R8490	18	C05g	A h 7 A	A h 7 A	unchanged	thes	yes	thes	sure; exact Elizabethan spelling (these)
+R8490	19	C05h	A c V M 7 A	A c V M 7 A	unchanged	-	no	t[e]rmes	c is o/a not e; departure -> hole
+R8490	20	C06	A V 7 A T A	A V 7 A T A	unchanged	tretes	yes	tretes	sure; new on R8490 via f.89r T=e (treaties)
+R8490	21	C07a	A V 7 A T	A V 7 A T	unchanged	trete	yes	trete	sure; new on R8490 via f.89r T=e (treaty)
+R8490	22	C07b	d F	d F	unchanged	of	yes	of	sure; exact match firm
+R8490	23	C07c	B V 7 O Q	B V 7 O Q	unchanged	breda	yes	Breda	sure; exact match firm+A (Breda)
+R8490	24	C08	A u B I 7 8 A	A u B I 7 8 A	unchanged	subiect	yes	subiect	sure; exact match firm
+R8490	25	C09	F c V W v V O 7	F c V W v V O 7	unchanged	-	no	forw[a]rde	v=a is derived_B -> hole under strict firm+A rule
+R8490	26	C10	c X A I R N	c X A I R N	unchanged	-	no	a[c]tion	X=c is derived_C -> hole
+R8490	27	C11a	A 7 N O	A 7 N O	unchanged	send	yes	send	sure; exact match firm+A
+R8490	28	C11b	A d	A d	unchanged	to	yes	to	sure; exact match firm
+R8490	29	C11c	B V u G E A	B V u G E A	unchanged	bruges	yes	Bruges	sure; exact match firm+A
+R8490	30	C12a	d P 7 N B N I N G	d P 7 N B N I N G	unchanged	-	no	open[-]ning	contains line-break hyphen B (openb-ning) -> hole under strict mechanical check
+R8490	31	C12b	d F	d F	unchanged	of	yes	of	sure; exact match firm
+R8490	32	C12c	A h 7	A h 7	unchanged	the	yes	the	sure; exact match firm
+R8490	33	C12d	B R c w 7 A	B R c w 7 A	unchanged	bookes	no	[?bookes]	exact letters bookes but sense unestablished (Brice) -> hole
+R8490	34	C13a	A d N	A d N	unchanged	ton	no	[?son/ton]	two competing readings (son vs ton) -> hole
+R8490	35	C13b	d F	d F	unchanged	of	yes	of	sure; exact match firm
+R8490	36	C13c	X c V I w 7	X c V I w 7	unchanged	yorike	no	[?Yorike]	exact letters yorike but proper name unconfirmed in context -> hole
+R8490	37	C14	B V d A 7 V	B V d A 7 V	unchanged	-	no	brot[h]er	h not written (broter); departure -> hole
+R8490	38	C15	V Q I N A L c V A	V Q I N A L c V A	unchanged	rainsport	no	[?Rains[p]ort]	unidentified place name and polyphonic L=[p] -> hole
+R8490	39	C16	h c u 7 N	h c u 7 N	unchanged	haven	yes	haven	sure; exact match firm
+R8490	40	C17b	v 7 A I v V	v 7 A I v V	unchanged	-	no	[?desire]	1st and 5th signs v do not give d/r -> hole
+R8490	41	C17c	A c	A c	unchanged	to	yes	to	sure; exact match firm
+R8490	42	C17d	V 7 A c V N	V 7 A c V N	unchanged	retorn	yes	retorn	sure; exact match firm
+R8490	43	C18	V j A A V Q I N B 8	V j A A V Q I N B 8	unchanged	-	no	r[e]strain[ed]	j derived_C and B 8 unexplained -> hole
+R8492	1	E01a	8 V {Q|Z} {G|K} w R N	8 V {Q|Z} {G|K} w R N	unchanged	-	no	[...]	unresolved; hesitation and open K
+R8492	2	E01b	K v L L A {Y|h} c V X h	K v L L A M c V X h	label_remap	-	no	[...]	unresolved; open K
+R8492	3	E02	Q 8 R N A	Q 8 R N A	unchanged	acont	yes	acont	sure; exact match firm+A (account)
+R8492	4	E03	A h 7	A h 7	unchanged	the	yes	the	sure; exact match firm
+R8492	5	E04	h {Q|Z} u E N	h Q u E N	hesitation_resolved	haven	yes	haven	hesitation {Q|Z} on dudout -> hole on dudout, sure on scan-checked
+R8492	6	E05a	V v · I N	V v · I N	unchanged	-	no	[?Rain]	contains dot and derived_B v, unidentified place name -> hole
+R8492	7	E05b	A L d V A	A L d V A	unchanged	-	no	[?s[p]ort]	unidentified place name and polyphonic L=[p] -> hole
+R8492	8	E06a	X {c|R} · I · V v	X {c|R} · I · V v	unchanged	-	no	[...]	unresolved
+R8492	9	E06b	A h 7 V	A h 7 V	unchanged	ther	yes	ther	sure; exact match firm
+R8492	10	E07a	R N N	R N N	unchanged	-	no	[...]	unresolved
+R8492	11	E07b	T 7 F E V {+|T} A	T 7 F E V {+|T} A	unchanged	-	no	[...]	unresolved
+R8492	12	E08a1	Q	Q	unchanged	a	yes	a	sure; Q=a derived_A
+R8492	13	E08a2	G V 7 A	G V 7 A	unchanged	gret	yes	gret	sure; exact Elizabethan spelling (great)
+R8492	14	E08b-c	L 7 N A + R N	L 7 N A + R N	unchanged	-	no	[p]ens[i]on	+ for i departure + L=[p] -> hole
+R8492	15	E08d	X {c|R} N A h L T	M R N A h L T	glyph_diff	-	no	month[l][y]	glyph_diff X->M, L=[l], final T=e for y (monthle) -> hole
+R8492	16	E09a	B 7 A I R	B 7 A I R	unchanged	-	no	[...]	unresolved be(s/t)io (earlier "be two" withdrawn after scan check)
+R8492	17	E09b	I A Q {L|P} I U N	I A Q L I U N	hesitation_resolved	italian	yes	Ita[l]ian	hesitation on dudout; uses L=[l] on scan-checked
+R8492	18	E09c	A A Q V u I N G	A A Q V u I N G	unchanged	starving	no	[?starving]	exact letters starving, context sense uncertain -> hole
+R8492	19	E09d	c A	c A	unchanged	at	yes	at	sure; exact match firm
+R8492	20	E09e	A {h|L|P} 7	A {h|L|P} 7	unchanged	-	no	[...]	unresolved hesitation (possible the)
+R8492	21	E09f	{S|h} K	{S|h} K	unchanged	-	no	[...]	unresolved; open K
+R8492	22	E10a	I A N 7 {Y|h} I O	I A N 7 M I O	label_remap	-	no	is n[a]mid	pos 4 is 7=e (is nemid); departure -> hole
+R8492	23	E10b	U N A R N I d	U N A R N I d	unchanged	antonio	yes	Antonio	sure; exact match firm+A
+R8492	24	E11	c V A h	c V A h	unchanged	-	no	[...]	unresolved before open code .V.
+R8492	25	E12	L P h d {+|T} D	L P h d {+|T} D	unchanged	-	no	[...]	unresolved
+R8492	26	E13	L P 7 O · I A	L P 7 O · I A	unchanged	-	no	[...]	unresolved
+R8492	27	E14a	L I u 7 V	O 7 L I u 7 V	glyph_diff	deliver	yes	de[l]iver	glyph_diff adds O 7 (de); uses L=[l]
+R8492	28	E14b	T d N	T d N	unchanged	-	no	[...]	unresolved eon
+R8492	29	E14c1	A h E	A h E	unchanged	the	yes	the	sure; exact match firm+A
+R8492	30	E14c2	A R N	A R N	unchanged	ton	yes	ton	sure; exact Elizabethan spelling (town)
+R8492	31	E15a	O I u 7 V A	O I u 7 V A	unchanged	divers	yes	divers	sure; exact match firm+A
+R8492	32	E15a'	R N	R N	unchanged	on	no	[?on]	context sense uncertain -> hole
+R8492	33	E15b	X d · I · V Z	X d · I · V Z	unchanged	-	no	[...]	unresolved
+R8492	34	E15c	A R L D {R|T} 7 V A	A R L D T 7 V A	hesitation_resolved	-	no	so[l]d[i]ers	T 7 gives ee (soldeers) + L=[l] -> hole
+R8492	35	E16	U V Q L L u 7 V I O	U V Q L L u 7 V I O	unchanged	-	no	[?ar a[l][l]uerid]	unusual spelling aralluerid + double L=[l] -> hole
+R8492	36	E17a	N u {Y|h} B {R|T} V	N u M B T V	label_remap+glyph_diff	number	yes	number	hesitations on dudout; sure on scan-checked (M=m, T=e, no L)
+R8492	37	E17b	d N	d F	label_remap+glyph_diff	of	yes	of	d N on dudout -> hole on dudout; d F sure on scan-checked (no L)
+R8492	38	E18a	L {7|I} V G {R|T}	L Q V G T	label_remap+glyph_diff	large	yes	[l]arge	glyph_diff Q + T=e; uses L=[l]
+R8492	39	E18b	L V d {Y|h} I A I A {Y|h} 7 + O	L V d M I A I A M 7 + O	label_remap+glyph_diff	-	no	[p]romisis [?mebd]	promisis exact with L=[p] and M=m, but M 7 + O gives mebd not made -> hole
+R8492	40	E19a	7 N A I A T O	7 N A I A T O	unchanged	entised	yes	entised	sure; exact match on untouched dudout via f.89r T=e (no L)
+R8492	41	E19b	c A 8 R A	c A 8 R A	unchanged	-	no	[...]	unresolved (o/a)(s/t)co(s/t)
+R8492	42	E20	I N A {R|T} L L I G E N A	I N A T L L I G E N A	hesitation_resolved	intelligens	yes	inte[l][l]igens	hesitation {R|T} on dudout; double L=[l] on scan-checked
+R8492	43	E21a	7 N I {Y|h} · T	7 N I M · T	label_remap	-	no	enim[.]e	contains dot and spelling enime -> hole
+R8492	44	E21b	7 I N O I {E|I} A	7 I N O I {E|I} A	unchanged	-	no	[...]	unresolved
+R8492	45	E21c	A V 7 N d {E|I} A {L|8} R V A I O	A V 7 N d {E|I} A {L|8} R V A I O	unchanged	-	no	[...]	unresolved
+R8492	46	E22a	X V 7 A E V	X V 7 A E V	unchanged	-	no	[...]	unresolved
+R8492	47	E22b	{Y|h} A A A 7 I	M A A A 7 I	label_remap	-	no	[...]	unresolved
+R8492	48	E23	c A	c A	unchanged	-	no	[...]	unresolved marginal carry-over
+R8492	49	E24a	I N	I N	unchanged	in	yes	in	sure; exact match firm
+R8492	50	E24b	F V v N 8 {I|E}	F V v N 8 E	hesitation_resolved	-	no	Fr[a]nce	v=a is derived_B -> hole under strict firm+A rule
+R8492	51	E25	{U|c} P I A u V	U L I A u V	glyph_diff	-	no	[?a [l]isur]	glyph_diff P->L + L=[l] + spelling lisur -> hole
+R8492	52	E26	F	F	unchanged	-	no	[...]	unresolved single sign
+R8492	53	E27	{+|T} A R N	{+|T} A R N	unchanged	-	no	[...]	unresolved interlinear
+R8492	54	E28	T u 7 I N G	T u 7 I N G	unchanged	eveing	no	[?Ewing]	unverified proper name -> hole
+R8492	55	E29	W · I N A {R|T} V	W I N A T V	hesitation_resolved	winter	yes	Winter	dot and {R|T} on dudout; sure on scan-checked (no L)
+R8495	1	R01a	I 7 Y I A	I 7 M I A	label_remap	iemis	no	[?Jemis]	proper name uncertain -> hole
+R8495	2	R01b	L I G {L|h} Y 7 N	L I G h M 7 N	label_remap	lighmen	no	[?[L]ighmen]	proper name uncertain + L=[l] -> hole
+R8495	3	R02a	v 8 B W v V O	7 D W v V O	glyph_diff	-	no	[?Edward]	acbward on dudout; 3-sign glyph_diff + derived_B v on scan -> hole
+R8495	4	R02b	I R N A R N	I R N A R N	unchanged	ionson	yes	Ionson	sure; exact match firm+A (Johnson, no L)
+R8495	5	R03	G L c A	G L c A	unchanged	-	no	[...]	unresolved g(l/p)(o/a)(s/t)
+R8495	6	R04a	7 n	7 n	unchanged	-	no	[?at]	7=e not a (et) -> hole
+R8495	7	R04b	B V + O G 7 A	B V I O G 7 A	glyph_diff	bridges	yes	Bridges	brbdges on dudout; sure on scan-checked (+ -> I, no L)
+R8495	8	R05	8 h c V X T O	8 h c V G T O	glyph_diff	charged	yes	charged	char(x/y)ed on dudout; sure on scan-checked (X -> G, T=e, no L)
+R8495	9	R06a	A n P N L 7 X A	A n U N L 7 X A	glyph_diff	stanleys	yes	Stan[l]eys	stpnleys on dudout; glyph_diff P->U + L=[l] on scan-checked
+R8495	10	R06b	L + F A T N U N A	L I F A T N U N A	glyph_diff	liftenant	yes	[l]iftenant	lbftenant on dudout; glyph_diff +->I + L=[l] + T=e on scan-checked
+R8495	11	R07	L 7 A n · E B V A	L 7 A n E V A	glyph_diff	letters	yes	[l]etters	. E B on dudout; glyph_diff + L=[l] on scan-checked
+R8495	12	R08a	R N Y	R N	label_remap	on	yes	on	on(r/y) on dudout (R N Y); sure on scan-checked after splitting M (rho) to next word (no L)
+R8495	13	R08b	d N v 7	M d N v 7 X	label_remap	-	no	Mon[d]ay	missing d (monaey) + derived_B v -> hole
+R8495	14	R08c	{+|X} L c A n	L c A n	label_remap	last	yes	[l]ast	{+|X} belongs to previous word on scan; uses L=[l]
+R8495	15	R09a	7 A h R A	7 A h R A	unchanged	-	no	[...]	unresolved e(s/t)ho(s/t)
+R8495	16	R09b	N 7 V	N 7 V	unchanged	ner	yes	ner	sure; exact match firm (near, no L)
+R8495	17	R09c	D + A Y u {+|X} O E	D I A M u X O E	label_remap+glyph_diff	dismuyde	yes	Dismuyde	dbs(r/y)u(b/x/y)de on dudout; sure on scan-checked (+->I, Y->M, no L)
+R8495	18	R10a	A h 7 V E	A h 7 V E	unchanged	there	yes	there	sure; exact match firm+A (no L)
+R8495	19	R10b	A R	A R	unchanged	to	no	[?ex]	part of A R 8 u A + O (tocutid, [ex]ecutid) -> hole
+R8495	20	R10c	8 u A + O	8 u A + O	unchanged	-	no	[?ecutid]	tocutid with + for i -> hole
+R8495	21	R10d	7 N	7 N	unchanged	-	no	[a]n	7=e for a -> hole
+R8495	22	R10e	7 N d I 7 N A	7 N d I 7 N A	unchanged	-	no	[a]n[c]ient	7=e for a and d=o for c -> hole
+R8495	23	R10f	R F	R F	unchanged	of	yes	of	sure; exact match firm+A (no L)
+R8495	24	R10g	N E · Y L R V A	N E W L R V A	dudout_addendum	newport	yes	New[p]ort	dudout_addendum . Y -> W + L=[p]
+R8495	25	R11a	F d V W · V T N G	F d V W · V T N G	unchanged	-	no	for [?wr[it]ing]	for is exact, but W . V T N G (w.reng) has missing letters -> hole
+R8495	26	R11b	R F	R F	unchanged	of	yes	of	sure; exact match firm+A (no L)
+R8495	27	R11c	u 7 V A I A	u 7 V A I A	unchanged	versis	yes	versis	sure; exact match firm on untouched dudout (no L)
+R8495	28	R11c2	n d	n d	unchanged	to	yes	to	sure; exact match firm+A (n=s/t, no L)
+R8495	29	R11d	A h 7 7	A h 7 7	unchanged	thee	yes	thee	sure; exact match firm (no L)
+R8495	30	R11e	L V 7 + n T	L V 7 I n T	glyph_diff	-	no	[p]reis[t]	final T=e not t + L=[p] -> hole
+R8495	31	R12a	8 c L A 7 I N	8 c L A 7 I N	unchanged	captein	yes	ca[p]tein	exact on dudout; uses polyphonic L=[p]
+R8495	32	R12b	B R X 8 E	B R X 8 E	unchanged	boyce	yes	Boyce	sure; exact match firm+A on untouched dudout (no L)
+R8495	33	R13a	I N L V I A d N E O	I N L V I A d N E O	unchanged	inprisoned	yes	in[p]risoned	exact on dudout; uses polyphonic L=[p]
+R8495	34	R13b	U n	U n	unchanged	at	yes	at	sure; exact match firm+A (n=s/t, no L)
+R8495	35	R13c	B V I O G I A	B V I O G I A	unchanged	bridgis	yes	Bridgis	sure; exact match firm+A on untouched dudout (no L)
+R8495	36	R14	d O A n N L I {+|X}	A n N L I X	glyph_diff	-	no	St[a]n[l]iy	missing a (stnliy) + L=[l] -> hole
+R8495	37	R15	I V · E A h N R B P 7	I V · E A h N R B L 7	glyph_diff	-	no	Ir[i]sh nob[l]e	dot and E=e in ir.esh + glyph_diff P->L + L=[l] -> hole
+R8495	38	R16	Y T N	M T N	label_remap	men	yes	men	(r/y)en on dudout; sure on scan-checked (M=m, T=e, no L)
+R8496	1	C01a	A h 7	A h 7	unchanged	the	yes	the	sure; exact match firm (no L)
+R8496	2	C01b	r V L L E	T V L L E	label_remap+hesitation_resolved	erlle	yes	er[l][l]e	r derived_B on dudout; T=e + double L=[l] on scan-checked
+R8496	3	C01c	R F	R F	unchanged	of	yes	of	sure; exact match firm+A (no L)
+R8496	4	C01d	W 7 A A Y u V L {Q|7} I O	W 7 A A M u V L Q I O	label_remap+hesitation_resolved	-	no	Westmur[l]a[n]d	pos 10 is I not N (Westmurlaid) + L=[l] -> hole
+R8496	5	C01e	L U A A T D	L U A A T D	unchanged	passed	yes	[p]assed	exact on dudout via T=e; uses polyphonic L=[p]
+R8496	6	C01f	B X	B X	unchanged	by	yes	by	sure; exact match firm on untouched dudout (no L)
+R8496	7	C02a	W I A h	W I A h	unchanged	with	yes	with	sure; exact match firm (no L)
+R8496	8	C02b	R N	R N	unchanged	-	no	[i]n	reads on not in (withon) -> hole
+R8496	9	C02c	F V r N 8 E	F V r N 8 E	unchanged	-	no	Fr[a]nce	r is derived_B (e/a) -> hole under strict firm+A rule
+R8496	10	C02d	A {Q|7} V u c A	A {Q|7} V u c A	unchanged	-	no	[?servas]	hesitation {Q|7} and unclear ending c A -> hole
+R8496	11	C03	V c L 7 V	V c L 7 V	unchanged	roper	yes	Ro[p]er	exact on dudout; corroborated by clear postscript; uses polyphonic L=[p]
+R8496	12	C04a	A {Q|7} V u {Q|7} N A	A 7 V u Q N A	hesitation_resolved	servant	yes	servant	hesitations on dudout; sure on scan-checked (no L)
+R8496	13	C04b	I S R N	I S R N	unchanged	-	no	I[h]on	S=h is derived_C -> hole under strict firm+A rule
+R8496	14	C04c	L V 7 X A A	L V 7 X A A	unchanged	preyst	yes	[p]reyst	exact on dudout (priest); uses polyphonic L=[p]
+R8496	15	C05	A V 7 A A {Q|7} Y	A V 7 A A {Q|7} Y	unchanged	-	no	[?tre[a]ter]	hesitation {Q|7} and A for a (Y=r kept; earlier "treason" withdrawn) -> hole
+R8496	16	C06a	R F	R F	unchanged	of	yes	of	sure; exact match firm+A (no L)
+R8496	17	C06b	L E A A E V A	L E A A E V A	unchanged	letters	yes	[l]etters	exact on dudout; uses polyphonic L=[l]
+R8496	18	C06c	F c V A h r	F c V A h T	label_remap+hesitation_resolved	forthe	yes	for the	r derived_B on dudout; F c V | A h T sure on scan-checked (no L)
+R8496	19	C06d	L {Q|7} O I W {U|v} u 8 R	L Q O I W U u 8 R	label_remap+hesitation_resolved	-	no	[L]adi Wauc[e]	Ladi exact with L=[l], but Wauc[e] ends in R=o (wauco) -> hole
+R8496	20	C07a	W V I A A T N	W V I A A T N	unchanged	written	yes	written	sure; exact match on untouched dudout via f.89r T=e (no L)
+R8496	21	C07b	N A R	N A R	unchanged	-	no	[i]nto	missing initial I -> hole
+R8496	22	C07c	{7|T} N G L {Q|7} N O	T N G L Q N O	hesitation_resolved	england	yes	Eng[l]and	hesitation {Q|7} on dudout; uses L=[l] on scan-checked
+R8496	23	C08a	{8|P} V {Q|7} F A I	8 V Q F A I	label_remap+hesitation_resolved	crafti	yes	crafti	hesitations on dudout; sure on scan-checked (no L)
+R8496	24	C08b	A V r A {7|T} V {P|Y}	A V T A 7 V {P|Y}	label_remap+hesitation_resolved	-	no	treter[?]	final {P|Y} unresolved -> hole
+R8496	25	C09	W I A A E	W I A A E	unchanged	witte	yes	witte	sure; exact match firm+A on untouched dudout (no L)
+R8496	26	C10a	F L {Q|7} 8 E	F L Q 8 E	hesitation_resolved	-	no	f[l]ace [false]	scribal metathesis flace for false + L=[l] -> hole
+R8496	27	C10b	A R	A R	unchanged	so	yes	so	sure; exact match firm+A on untouched dudout (no L)
+R8496	28	C10c	{7|T} u V	7 u V	hesitation_resolved	-	no	ev[e]r	missing second e (evr) -> hole
+R8496	29	C11a	{8|P} {Q|7} L A c N	8 Q L A c N	hesitation_resolved	captan	yes	ca[p]tan	hesitations on dudout; uses L=[p] on scan-checked
+R8496	30	C11b	B {Q|7} V V {I|W} N r X	B {Q|7} V V {I|W} N r X	unchanged	-	no	[?Barrin...]	unresolved surname -> hole

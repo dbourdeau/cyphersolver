@@ -1,6 +1,6 @@
 # Pier Maria Rossi di San Secondo to Ferrante Gonzaga, San Secondo, 4 and 8 Nov 1537 (Biblioteca Estense, Autografoteca Campori, Rossi cc. 31-34)
 
-Status: read in part (contributed, PR #451, issue #428). Key recovered from the ciphertext alone. By the README word rule 0.934 of the two letters is read (letter A 0.937, letter B 0.928; holes marked in the readings); by cipher units 93.07% with d and t taken from a blind shape test, 94.89% with a second look that was not blind.
+Status: read in part (contributed, PR #451, issue #428). Key recovered from the ciphertext alone. By the README word rule 0.938 of the two letters is read (letter A 0.937, letter B 0.940 after Brice Dudout's blind sign plate of 25 Nov 2026, 0.928 before; holes marked in the readings); by cipher units 93.07% with d and t taken from a blind shape test, 94.89% with a second look that was not blind.
 
 Contributed by Malcolm McBratney (Brisbane), working with Claude (Anthropic). Sent as issue #428; checked by Daniel Bourdeau on 11-12 Nov 2026, who asked for these files and raised the points answered under "Answers to the check on issue #428". Integrated on 12 Nov 2026 (see "Integration check").
 
@@ -64,7 +64,7 @@ Method: key recovered from the ciphertext alone.
 | Both | 2,368 | 2,161 = 91.26% | 2,247 = 94.89% | 2,204 = 93.07% |
 
   With the leaning verdicts of the non-blind look counted as well: A recto 852 = 93.63%, A verso 673 = 95.73%, both letters 2,249 = 94.97%. Unread in every column: 73 units (A recto 40, A verso 7, B 26).
-- **Count by words** (README read bar; our own count after `research/reading_audit/v2_score.py` and `v10_relabel.py`, which we read and did not run): letter A 344 words read and 23 holes (367 in all), 0.937; letter B 154 words read and 12 holes (166 in all), 0.928; both letters 498 of 533 = 0.934. Every unread group, every doubtful word and every word with a supplied letter is a hole.
+- **Count by words** (README read bar; our own count after `research/reading_audit/v2_score.py` and `v10_relabel.py`, which we read and did not run): letter A 344 words read and 23 holes (367 in all), 0.937; letter B 154 words read and 12 holes (166 in all), 0.928; both letters 498 of 533 = 0.934. After the blind sign plate a of 25 Nov 2026 (PR #995, below): letter B 156 read and 10 holes, 0.940; both 500 of 533 = 0.938. Every unread group, every doubtful word and every word with a supplied letter is a hole.
 - **Shuffled keys** (11 Nov; Italian quadgram score of the key-only decryption, 5,000 shuffled keys): whole text -4.319 against a best of -5.713; letter A -4.328 against -5.745; letter B -4.295 against -5.561. None of the 5,000 as good in any of the three. Letter B with a key voted from letter A's reading only: -4.314 against a best of -5.644, none as good; that key reads 698 of B's 755 units (the reading of B was made with the key in hand).
 - **Solver on letter A only, applied to letter B**: score -4.258 against a best shuffle of -5.038, none as good; but only 622 of 755 units (82.38%), because the solver merges rare letters. A variant with a letter-frequency penalty did worse (62.78%) and was dropped.
 - **Null controls** (11 Nov): the same annealer on five frequency-preserving permutations of the cipher stream ends at -4.610 each time (a degenerate key that prints i throughout), against -4.227 for the real stream. With each letter limited to its number of signs plus one: real -4.230; three controls -4.971, -4.983, -4.972.
@@ -88,7 +88,7 @@ The unit ledger is the one stamped on 11 Nov 2026 and is unchanged, so the figur
 - L10 "tale uoche se retirato" is given as "tal è [?voce] che s'è retirato".
 - L11 "[?capi]", L17 "spavent[ar]ebono" and "[?Vicencio]" (the last sign is o on the image, found on 11 Nov by the second look).
 - B12 "[?vedeti] che principii": the six signs after the place-name are 8 i P i P : on the image. The place-name is then five signs, not eleven.
-- B16 "non mi lassa [?viver] [?di] com[...]gie": a proposal, with S taken as u.
+- B16 "non mi lassa [?viver] [?di] com[...]gie": a proposal, with S taken as u. Read as *viver di* since the blind sign plate of 25 Nov 2026 (PR #995).
 - The clear closes were read from the image (12 Nov 2026) and replace the issue's partial ones.
 - Looked at again on the image and left unread: V02-V03 "so" and two signs; V03 "quela de" and four signs (the key gives "zais"); B12 the place after "Castel"; B16-B17.
 
@@ -118,9 +118,32 @@ Verification of the pull request files, before the write-up.
 - **Order of events.** That the first transcription was frozen before decoding rests on the contributor's record (one commit, his manifests); the token imprints and stamped files agree with it.
 - **Catalogue.** Entry 1564 held five letters; the Rossi letters leave it here and the Muzio letters in `muzio1550`, a different cipher. The Gosellini letter of 1555 stays; the contributor's first manifest lists a file with Gosellini in its name (`gosellini_c12v_c13r_digits.txt`), which was not sent and was not looked at.
 
+## Blind sign plates of 25 Nov 2026 (Brice Dudout, PR #995)
+
+Files in `dudout/` (`RECOMPTE-2511.md`, `sign_check_2511/`, `SHA256SUMS`); rules in French, each hashed before any crop.
+
+- **Plate a, letter B (c. 33r)**, 13 targets and 2 controls, answered twice on the same page: controls 2 of 2 in both
+  passes, 12 of 15 answers the same. Ten targets were d/t questions with twin options and settle nothing, so three are
+  conclusive: B16 u38 = 8 (u), so *viver di* is read; B10 u35 = l, the shape of *meglio*, whose sense stays doubtful;
+  B10 u29 = z (r), which contradicts the emendation *valli*: the word becomes `[?uarli]`, still a hole. *vedeti* rests on
+  letters seen by a model and stays a hole. Letter B by the word rule: before 154 of 166 (0.928), after 156 of 166
+  (0.940). Not a `sign_check` record (3 conclusive targets); recorded as a solution step.
+- **Plate b, letter A verso (c. 31v)**, 10 targets and 3 controls: controls 3 of 3; nine targets give the reading's shape,
+  T7 is S, so the u of *raguagliato* rests on the sense. Letter A by the word rule: 344 of 367 before and after (the plate
+  confirms emendations already in the reading); verso units with the blind classes 658 to 670 of 703. Recorded in
+  `outcome.sign_check`.
+- Both letters: 498 to 500 of 533 (0.934 to 0.938). Neither letter reaches 95% on sure words: the class stays read in
+  part. The by-sense figures of `dudout/RECOMPTE-2511.md` (A 0.970, B 0.976) count probable and restored words as read
+  and are not the read share.
+- Maintainer review, round 5 (3 Dec 2026): the four points of our 27 Nov review are answered; the reading_B holes
+  recounted (10 of 166). `dudout/SHA256SUMS` checks except `RECOMPTE-2511.md`, which gained a section 8 on 3 Dec;
+  its line is the 25 Nov version (be11da95..., as in the PR's first commit d304a25e32). Not checked: the Estense images, the crop boxes, the unit tables behind 670/703 and 730/755.
+
 ## Prior art
 
-No edition or decipherment of these letters was found, and priority is not established. Checked on 11 Nov 2026: this repository (entry 1564 open, no target); the leaves (no decipherment); the Estense records; six web searches. Not checked: Archivio Gonzaga, Mantua, b. 1911; Archivio di Stato di Parma, Famiglia Rossi bb. 8-12; the Rossi di San Secondo archive (Lincei/Corsiniana), series I cart. 26; the Olschki volumes on the Gonzaga papers; the Guicciardini and Aretino correspondence editions.
+No edition or decipherment of these letters was found, and priority is not established. Checked on 11 Nov 2026: this repository (entry 1564 open, no target); the leaves (no decipherment); the Estense records; six web searches. Not checked: Archivio Gonzaga, Mantua, correspondence of Cardinal Ercole Gonzaga (E.LXI.2), b. 1906 for 1537 in the 1922 numbering (Luzio, *L'Archivio Gonzaga di Mantova* II, p. 337; b. 1911, named here before, is 1541); Archivio di Stato di Parma, Famiglia Rossi bb. 8-12; the Rossi di San Secondo archive (Lincei/Corsiniana), series I cart. 26; the Olschki volumes on the Gonzaga papers; the Guicciardini and Aretino correspondence editions.
+
+Busta corrected from 1911 to 1906 by Andrew Beling with AI agents (issue #896); checked against Luzio's p. 337 in the Accademia Nazionale Virgiliana's PDF on 24 Nov 2026 (integration review, an AI agent). Luzio p. 219 names Ercole's correspondence first among the places to look for Ferrante's documents; that is not evidence for these letters. The busta numbers are Luzio's of 1922; the archive's current inventory was not checked, and nobody here has seen either busta.
 
 ## Limits
 
@@ -138,7 +161,7 @@ No edition or decipherment of these letters was found, and priority is not estab
 - the unread places L05, L08, L17 (a name), L21, V02-V03, B12 (a place near Piadena), B16-B17 (73 units in all) - blocker: illegible; looked at again on the image on 12 Nov 2026 and left unread
 - the three signs without a value (A, the apostrophe mark, the bare tick) - blocker: too-short; two occurrences each
 - the l shape (sign D) has no blind confirmation, and the second look was not blind - blocker: illegible; the blind classifier put most l signs in the d class
-- prior art in the Archivio Gonzaga (Mantua, b. 1911), the Archivio di Stato di Parma (Famiglia Rossi bb. 8-12), the Rossi di San Secondo archive and the printed Gonzaga correspondence - blocker: needs-physical-access; not online as far as searched
+- prior art in the Archivio Gonzaga (Mantua, Ercole Gonzaga correspondence, b. 1906 for 1537 by Luzio's 1922 numbering; whether Rossi's letters to Ferrante are filed there is not known), the Archivio di Stato di Parma (Famiglia Rossi bb. 8-12), the Rossi di San Secondo archive and the printed Gonzaga correspondence - blocker: needs-physical-access; not online as far as searched
 
 ## Escalation
 
@@ -169,3 +192,12 @@ No edition or decipherment of these letters was found, and priority is not estab
 ## Tools
 
 Claude (Anthropic) models for the transcriptions, the solving, the scripts and the checks. Own Python: an annealer with Italian quadgrams, a shuffled-key baseline, a per-unit counter. Images: Estense Digital Library IIIF. The repository's scripts were not run by the contributor.
+
+## Blind human check of sign corrections, 14 Dec 2026 (William L. L. Williams V)
+
+Method (all four targets, 14 Dec 2026): Google Gemini proposed sign corrections from AI image checks of the public archive images. Each was cropped from the image (no image committed; crop coordinates in the fixes TSV), boxed in red and shown to blind human readers with no words, values or expected answers; the submitter states that the answer keys were written before the answers came back; this is claimed, not verifiable (the key files in keys/ are dated 07:42, 08:13 and 08:18 EST, answers 08:10 to 08:20, so two key files fall inside the answer window, and the keys were committed after the answers; there is no external timestamp). Reader 1 is the submitter, William L. L. Williams V, who also asked for the check. Readers 2 and 3 (family members, unnamed) appear in `blind_check_answers.tsv` only for the one letter B item (B10 u35) and one control each. The seven letter A corrections rest on reader 1 alone. Controls: all answered as expected. Sheets built and keys kept by Claude (Anthropic).
+
+- Google Gemini's eight corrections were checked; four of its crop positions were off by 50-130 px and were located again from `transcription_A.txt` before cropping. Letter A, seven upheld by reader 1: L03 + z to T (*vernaza*, the phantom *fra* goes), L07 u1 P to D (*le cose*), L10 F L to F (*voce*), L11 w to F (*capi*), L11 ? to H (*campo*), L17 : deleted and g to 4 (*Vicencio*). **Letter B, B10 u35 P to D rejected 3-0**: letter B is unchanged, and *vedeti* (B12, an AI image check only) is not taken.
+- Applied: `transcription_A.txt`, `reading_A.md`, `translation_A.md`, `holes.md` (letter A rows). `units.tsv`, `validation.tsv` and `counts.txt` are not regenerated.
+- Count by the word rule on letter A: 349 read, 17 holes, 366 words (0.954; 349 of 367 on the old basis, 0.951). Letter B stays 156 of 166 (0.940). The figure of record is not changed here.
+- Weight of the check (maintainers, 14 Dec 2026): the five closed holes of letter A (vernaza, voce, capi, campo, Vicencio) rest on one blind reader, the submitter, on form choices built by Claude, with the proposals by Gemini; no hashed rule, as in Dudout's plates. On the new count letter A is above 95% (349 of 366, 0.954) only on that one reader's confirmation, and the two letters together are 505 of 532 = 0.949. The status stays read in part, no reading_review is set for the new reading of letter A, and letter A is not moved to read until a second reader or a hashed plate confirms A3 to A7. A5 (the H under the ink blot, c[a]mpo) is the least certain call. The profile carries the step and the new count; the credit for the submitter waits for the contributors.json entry of PR #2214.

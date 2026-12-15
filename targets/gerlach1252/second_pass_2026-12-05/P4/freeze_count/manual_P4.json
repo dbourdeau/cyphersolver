@@ -1,0 +1,177 @@
+{
+ "_about": "manual decisions on words_P4.tsv, each with its reason; keys page|line|pass2_letters. Made after the pass-2 decode and before the count freeze, after reading the whole body through as sentences. Rules as in P1-P3: a doubled consonant is read as a period spelling (157.13 filttz, 157.17 gemolett, 149a.06 salttz, 152a.23 teill, 153a.10 moll, 153a.14 christall), a single consonant for a double likewise (152a.13 ales); MHG 'sin' (154.05) read as 'si' was in P1; a fused 'uondem' (151a.11 = uon dem) read: the cipher word gives all its letters. Halves of words cut at line ends with no '=' (batch B and C) are joined by sense: listed.",
+ "decisions": {
+  "154|L01|dern": [
+   "notword",
+   "the second half of 'an-|dern' (zum andern), counted in P3 at 153.22"
+  ],
+  "154|L06|zu": [
+   "hand",
+   "the first half of 'zu-|uol' (154.07): 'zuuor gemeldet' wanted; the 4 is the open 4L (l), not r (154 L07 t2): 'zuuol'"
+  ],
+  "154|L07|uol": [
+   "notword",
+   "the second half of 'zuuol', counted at 154.06"
+  ],
+  "154|L07|t": [
+   "read",
+   "the first half of 't-|eil': one word cut at a batch B/C line end with no '='; read as 'teil'"
+  ],
+  "154|L08|eil": [
+   "notword",
+   "the second half of 'teil', counted at 154.07"
+  ],
+  "154|L15|dri": [
+   "read",
+   "the first half of 'dri-|ten': one word cut at a batch B/C line end with no '='; read as 'driten'"
+  ],
+  "154|L16|ten": [
+   "notword",
+   "the second half of 'driten', counted at 154.15"
+  ],
+  "154|L18|quecksi": [
+   "read",
+   "the first half of 'quecksi-|lber': one word cut at a batch B/C line end with no '='; read as 'quecksilber'"
+  ],
+  "154|L19|lber": [
+   "notword",
+   "the second half of 'quecksilber', counted at 154.18"
+  ],
+  "154|L23|zu": [
+   "read",
+   "the first half of 'zu-|m' (154.24): read as 'zum'"
+  ],
+  "154|L24|m": [
+   "notword",
+   "the second half of 'zum', counted at 154.23"
+  ],
+  "155|L02|ger": [
+   "read",
+   "the first half of 'ger-|einigetes': one word cut at a batch B/C line end with no '='; read as 'gereinigetes'"
+  ],
+  "155|L03|einigetes": [
+   "notword",
+   "the second half of 'gereinigetes', counted at 155.02"
+  ],
+  "155|L09|machzen": [
+   "hand",
+   "EPS (z) where none is wanted: 'machen' (155 L10 t2, moderate)"
+  ],
+  "155|L12|rei": [
+   "read",
+   "the first half of 'rei-|nen': one word cut at a batch B/C line end with no '='; read as 'reinen'"
+  ],
+  "155|L13|nen": [
+   "notword",
+   "the second half of 'reinen', counted at 155.12"
+  ],
+  "155|L17|ee": [
+   "hand",
+   "ST (e) clear where s is wanted: 'es' (155 L17 t11)"
+  ],
+  "155|L17|hab": [
+   "read",
+   "the first half of 'hab-|et': one word cut at a batch B/C line end with no '='; read as 'habet'"
+  ],
+  "155|L18|et": [
+   "notword",
+   "the second half of 'habet', counted at 155.17"
+  ],
+  "155|L20|quecks": [
+   "read",
+   "the first half of 'quecks-|ilber': one word cut at a batch B/C line end with no '='; read as 'quecksilber'"
+  ],
+  "155|L21|ilber": [
+   "notword",
+   "the second half of 'quecksilber', counted at 155.20"
+  ],
+  "157|L16|dis": [
+   "strict",
+   "the first half of 'dis-|tillir' (157.17): 'distillir' for 'distillire' (149a.14 'distillire'): a letter the hand left out"
+  ],
+  "157|L17|tillir": [
+   "notword",
+   "the second half of 'distillir', counted at 157.16"
+  ],
+  "148a|L04|kon": [
+   "hand",
+   "the first half of 'kon-|ben' (148a.05): H (n) clear where l is wanted: 'kolben' (148a L04 t24)"
+  ],
+  "148a|L05|ben": [
+   "notword",
+   "the second half of 'konben', counted at 148a.04"
+  ],
+  "148a|L18|d": [
+   "read",
+   "the first half of 'd-|as': one word cut at a batch B/C line end with no '='; read as 'das'"
+  ],
+  "148a|L19|as": [
+   "notword",
+   "the second half of 'das', counted at 148a.18"
+  ],
+  "148a|L20|codguliret": [
+   "hand",
+   "SIG (d) at the frame rule where a is wanted: 'coaguliret' (148a L20 t24, moderate)"
+  ],
+  "149a|L08|war": [
+   "read",
+   "the first half of 'war-|mes': one word cut at a batch B/C line end with no '='; read as 'warmes'"
+  ],
+  "149a|L09|mes": [
+   "notword",
+   "the second half of 'warmes', counted at 149a.08"
+  ],
+  "150a|L17|phiuosophorum": [
+   "hand",
+   "a closed 4U (u) where l is wanted (150a L17 t15)"
+  ],
+  "150a|L19|huutzern": [
+   "hand",
+   "a closed 4U (u) where l is wanted: 'hultzern' (150a L19 t20)"
+  ],
+  "151a|L19|renes": [
+   "strict",
+   "a letter the hand left out: 'renes' for 'reines'"
+  ],
+  "151a|L20|lolbelein": [
+   "hand",
+   "OL (l) where k is wanted: 'kolbelein' (151a L20 t11, moderate)"
+  ],
+  "152a|L09|souis": [
+   "hand",
+   "'souil' wanted (so uil); HB (s) at the end (signs not targets except the 4U, 152a L09 t8)"
+  ],
+  "152a|L12|sebten": [
+   "hand",
+   "THE (b) where i (or ie) is wanted: 'seiten' (152a L12 t18, moderate)"
+  ],
+  "152a|L17|mat": [
+   "hand",
+   "SIX (a) clear where i is wanted: 'mit' (152a L17 t20)"
+  ],
+  "152a|L21|wiider": [
+   "hand",
+   "two DOTs on the page (152a L21 t22-23): a doubled vowel"
+  ],
+  "153a|L09|tzwantzigik": [
+   "hand",
+   "DOT (i) clear (153a L10 t7) before the k: 'tzwantzigk'"
+  ],
+  "153a|L20|greiniget": [
+   "strict",
+   "a letter the hand left out: 'greiniget' for 'gereiniget'"
+  ],
+  "154a|L01|pultzern": [
+   "hand",
+   "SEVENX (p) where h is wanted: 'hultzern' (154a L01 t8)"
+  ],
+  "154a|L14|uleis": [
+   "hand",
+   "the hand's 'uleis' for 'fleis' (u/v for f), held a hand form as in batch M (120.08 'uleis')"
+  ],
+  "154a|L15|uleis": [
+   "hand",
+   "as 154a.14"
+  ]
+ }
+}

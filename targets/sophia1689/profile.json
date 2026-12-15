@@ -1,0 +1,249 @@
+{
+ "schema_version": 1,
+ "target": "sophia1689",
+ "title": "Tsarevna Sophia to Prince V. V. Golitsyn, two cipher letters, 1689 (catalogue 2582; found already solved, Ustryalov 1858)",
+ "documents": [
+  {
+   "id": "A",
+   "shelfmark": "Original probably RGADA f. 5, op. 1, no. 181 (not verified); seen as the plate in Brückner, Illyustrirovannaya istoriya Petra Velikogo, vol. 1 (1902), p. 91 (archive.org illjustrirovannajaistorijapetravelikogo43, leaf n98; Wikimedia Commons File:Письма Софьи Василию Голицину.gif)",
+   "date": "1689 (second Crimean campaign, before the fall of the regent on 7 Sept)",
+   "year": 1689,
+   "country": "Russia",
+   "route": "Moscow -> the army in the Crimean campaign",
+   "language": "Russian",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Ustryalov, Istoriya tsarstvovaniya Petra Velikogo, vol. 1 (1858), Prilozheniya X, pp. 382-383, letter 1 in full",
+    "partial": false
+   },
+   "length": {
+    "tokens": 456,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_letter1.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "fair",
+    "notes": "Sign by sign from the archive.org leaf of Brückner 1902 p. 91 (a redrawn plate), in ASCII sign codes (header of the file); signs not made out marked ?. Counted by hand from the file (positions minus the blot); _check_profile --measure --letters skips the digit and punctuation codes."
+   },
+   "read": "read"
+  },
+  {
+   "id": "B",
+   "shelfmark": "Same plate, last two lines: opening of letter 2",
+   "date": "1689",
+   "year": 1689,
+   "country": "Russia",
+   "route": "Moscow -> the army in the Crimean campaign",
+   "language": "Russian",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Ustryalov 1858, Prilozheniya X, pp. 383-384, letter 2 (its opening words)",
+    "partial": false
+   },
+   "length": {
+    "tokens": 42,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_letter2_opening.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "fair",
+    "notes": "Sign by sign from the archive.org leaf of Brückner 1902 p. 91 (a redrawn plate), in ASCII sign codes (header of the file); signs not made out marked ?. Counted by hand from the file (positions minus the blot); _check_profile --measure --letters skips the digit and punctuation codes."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "homophonic"
+  ],
+  "summary": "Simple substitution of the Cyrillic alphabet by invented signs (many shaped like other cursive letters: р = т-shape, а = м-shape, о = 8), words separated, titlo abbreviations and superscript letters kept; е/ѣ, и/й and ш/щ share signs; в (and probably д) has two forms.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 27,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept",
+  "notes": "27 sign forms in the transcription of letter 1 (two forms each for в and у counted separately); the sign for ч not seen. Forms the redrawn plate draws alike (7 for с, upright + for н in letter 2) are transcribed as drawn."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "Ustryalov, Istoriya tsarstvovaniya Petra Velikogo, vol. 1 (1858), Prilozheniya X, pp. 382-384 ('Pis'ma tsarevny Sofii Alekseevny tsiframi knyazyu Golitsynu', deciphered by him without a key); also Gladkovsky 2012 (archive.org Letters_914) and Nauka i zhizn' 1966, per research/sweep_2026-11-26_russia",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "published reading"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Gave the catalogue page URL as a goal; no other input.",
+  "tools": [
+   "curl",
+   "archive.org scans and OCR",
+   "PIL"
+  ],
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-09",
+  "last_date": "2026-12-09"
+ },
+ "solution": [
+  {
+   "date": "2026-12-09",
+   "kind": "access",
+   "what": "Commons GIF (658 px) downloaded; the same plate found in the archive.org scan of Brückner vol. 1, p. 91 (leaf n98, 1655 px), straightened and cut into zoomed line strips.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "plaintext matching"
+   ],
+   "what": "Opening words recognised from memory of the printed letter ('Свет мой, братец Васенька, здравствуй, батюшка мой, на многие лета'): one sign per letter, words kept; values for с в ѣ т м о й б р а е ц н к з д у ю ш г и я л п fixed from lines 1-2. Contaminated: the published plaintext was known before the attempt.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "literature search",
+   "what": "Ustryalov vol. 1 (1858) djvu text: Prilozheniya X prints both letters 'tsiframi', note 55 says the key was lacking and he deciphered them, facsimile of letter 1 at the end of the book. The 26 Nov Russia sweep had already listed Gladkovsky 2012 and Nauka i zhizn' 1966 as readings.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching",
+    "manual reconstruction"
+   ],
+   "what": "Ustryalov's letter 1 aligned with the plate line by line, word by word, to 'Аминь' and the signature: no word missing or out of place; cipher alphabet tabulated (NOTES.md). The two foot lines identified as the opening of letter 2.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "access",
+   "what": "Last 12 leaves of the archive.org scan of Ustryalov vol. 1 checked for his facsimile: not there (contents, errata, endpapers).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Sign-by-sign transcription of the plate in sign codes (456 signs in letter 1, 42 in the letter-2 opening; 33 and 3 not made out) and decrypt.py applying key.md unchanged. The raw decryption agrees with Ustryalov's text wherever the signs are clear and shows spellings he normalised or the plate garbles: аднакоже (Ustryalov однакоже), пише (пишешь), охрсте (о Христѣ), неиштны (неищетные), з-д-р-а-в-к-т for здравств in line 3, та мтогия for на многия in letter 2.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "method": "read from existing decipherment",
+  "method_basis": "Ustryalov deciphered both letters without a key and printed them in 1858; here his text was matched to the cipher plate word by word and the alphabet written out. The opening was recognised from the printed letter, so nothing here is an independent break.",
+  "contribution": [
+   "key recovered",
+   "catalogue correction"
+  ],
+  "class": "already solved",
+  "key": "recovered",
+  "fraction_read": 1.0,
+  "fraction_read_method": "estimated",
+  "fraction_read_source": "Every word of letter 1 and of the letter-2 opening on the plate matched to Ustryalov's printed text; not counted sign by sign.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "first_break": false,
+  "grades": "unknown",
+  "gaps": [
+   {
+    "item": "cipher text of letter 2 beyond its first two lines",
+    "blocker": "needs-physical-access",
+    "detail": "not reproduced in print as far as checked; Ustryalov printed only the deciphered text"
+   },
+   {
+    "item": "sign for ч; whether д and ц share a sign",
+    "blocker": "illegible",
+    "detail": "unclear on the redrawn plate"
+   },
+   {
+    "item": "33 signs of letter 1 and 3 of letter 2 not made out",
+    "blocker": "illegible",
+    "detail": "on the 1902 redrawn plate; Ustryalov's 1858 facsimile or the RGADA originals would settle them"
+   }
+  ],
+  "credits": [
+   {
+    "who": "ustryalov",
+    "role": "prior solution",
+    "note": "Deciphered both letters without a key and printed them: Istoriya tsarstvovaniya Petra Velikogo, vol. 1 (1858), Prilozheniya X, pp. 382-384, facsimile of letter 1 at the end of the volume.",
+    "date": "1858",
+    "source": "Ustryalov 1858, vol. 1, Prilozheniya X and note 55",
+    "published": true
+   }
+  ],
+  "notes": "Catalogue 2582 removed 9 Dec 2026 as found already solved. The catalogue vetting (14 Nov 2026) had searched Brückner's text but not Ustryalov, and missed the 26 Nov sweep row that already flagged the letters as read.",
+  "key_file": "key.md",
+  "texts": [
+   {
+    "doc": "A",
+    "state": "read",
+    "language": "ru",
+    "reading": "reading_letter1.txt",
+    "translation": "translation_letter1.txt",
+    "read_share": 1.0,
+    "summary": "Sophia greets Golitsyn on his victory over the Tatars in the second Crimean campaign (1689), says she will not believe he is coming back until she holds him in her arms, and answers his request that she pray for him.",
+    "reading_review": {
+     "grade": "A",
+     "by": "claude-opus-5-5 (model)",
+     "date": "2026-12-09"
+    },
+    "note": "Reading = Ustryalov's 1858 decipherment laid out on the plate's lines; no word found missing or out of place against the plate. The decryption (key.md applied sign by sign, nothing corrected) has holes where a sign was not made out on the redrawn plate; the reading is Ustryalov's 1858 text, which it confirms.",
+    "transcription": "transcription_letter1.txt",
+    "decryption": "decryption_letter1.txt"
+   },
+   {
+    "doc": "B",
+    "state": "read",
+    "language": "ru",
+    "reading": "reading_letter2_opening.txt",
+    "translation": "translation_letter2_opening.txt",
+    "read_share": 1.0,
+    "summary": "Opening salutation of Sophia's second letter (Ustryalov prints the whole letter, on the victory and her pilgrimage to the Trinity monastery).",
+    "reading_review": {
+     "grade": "A",
+     "by": "claude-opus-5-5 (model)",
+     "date": "2026-12-09"
+    },
+    "note": "Only the first two lines are on the plate. The decryption (key.md applied sign by sign, nothing corrected) has holes where a sign was not made out on the redrawn plate; the reading is Ustryalov's 1858 text, which it confirms.",
+    "transcription": "transcription_letter2_opening.txt",
+    "decryption": "decryption_letter2_opening.txt"
+   }
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+# UNITÉ 75r.1
+
+## Record chains_all.json : 75r.1
+- style: "tall hooks and numeral-like signs: 6/ρ, 9 (= lam), A (= shin), V with dots (= 'ayn), Շ (= ra), b, Pi, ε (= ha), a small circle (= nun), X/lambda (= kaf); dividers a stroke with three dots above"
+- red_gloss: false
+- technique_note: "introduced at the end of 74v (l.12-13): وعندنا المملوك حاضر القاضي امين الدين الحنفي المقدم ذكره قاضي حماه اليوم وقد كتب هذا البيت وحللته في الحال ('... the qadi Amin al-Din al-Hanafi, qadi of Hama today, ... wrote this verse and I solved it at once'); 75r l.4 والبيت هو. 75r l.10-11: امين الدين المذكور كتبه للمملوك وحللته في الحال بسهولة. The compiler then sent it to his superior (al-makhdum), whose solution (75v l.1-2) has شكر for شعر throughout; 75v l.3-4: فتعجب المملوك من سرعة حله ومن ابداله العين كافا ('the mamluk marvelled at the speed of his solution and at his replacing the 'ayn by kaf')."
+- notes: "The superior's answer on 75v l.2: وما انا وحدي قلت ذا الشكر كله ولكن لشكري فيك من نفسه شكر (same length, kaf for 'ayn), a deliberate change discussed by the compiler on 75v. Show-through from the verso behind the cipher lines; a column of later figures (a sum) in the upper margin, not part of the text."
+- fit_check: "fits exactly: 44 signs vs 44 letters, 13 groups vs 13 words, group by group equal (3,3,4,3,2,5,3,4,5,3,2,4,3). The cipher has the 'ayn: the same V-with-dots sign stands in الشعر, لشعري and شعر, and the words الشعر / لشعري share the signs ل ش ع ر, so the cipher is the shi'r version of 75r l.5, not the shukr version the superior wrote (75v l.2)."
+- answered: "yes"
+- plaintext.text: "وما انا وحدي قلت ذا الشعر كله ولكن لشعري فيك من نفسه شعر"
+
+## Ligne keys_eye/REPORT.md
+| 75r.1 | 44 | 44 | 44 | 19 | 7 | 100.0% / 100.0% (37 occ.) | n/a | consistent: each repeated shape takes one letter. |
+
+## keys_eye/75r.1.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 44
+- letters: 44
+- measures: {"signs_total": 44, "letters_total": 44, "aligned_pairs": 44, "shapes": 19, "singleton_shapes": 7, "repeated_occurrences": 37, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ن": ["S4", "S17"]}}
+- verdict: "consistent: each repeated shape takes one letter."
+- notes: "The three master lines were located below the marginal foliation and cropped afresh. The dot-sized sign (ن) recurs on ll.2–3 in ولكن، من، نفسه. The ن in انا is a separate open curl. The tiny final comb of لشعري is squeezed beside the divider at the left of l.2."

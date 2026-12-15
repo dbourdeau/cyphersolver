@@ -1,0 +1,26 @@
+FREEZE v3: later-1789 code key v3, scoring rules declared BEFORE transcribing held-out ZbPop 13 scan 377 left page, lines 1-12.
+
+SCORING RULES (binding):
+R1 Unit = every group as written on lines 1-12, subscript letter stripped for lookup (kept in the transcription).
+R2 Closing formula: the run 1781 2212 1010 3381 2500 3088 (or any 4+ consecutive groups of it) is scored N (not counted as S or E)
+   and IS counted in the denominator. No group is dropped from the denominator for any reason.
+R3 Suspected nulls: none declared. A group with no key value is N.
+R4 With no decipherment of the time, S/E is judged by sense, BEFORE any outside reference is sought: S = the key value fits a
+   grammatical French reading of its immediate context (the word or syllable joins its neighbours into French words that make a sentence);
+   E = the key gives a value that cannot fit; N = no value. Syllable joins are allowed only with neighbours that themselves have values.
+   The judge is the same agent that built the key (not blind): stated as a limit.
+R5 Objective companion scorer C (order-sensitive, no judgement): count of adjacent decoded value pairs (v_i, v_i+1) that also occur
+   adjacently in the aligned training plaintext (key/scorerC_pairs_v3.json). Controls: 5,000 key shuffles (values permuted among codes)
+   and 5,000 ciphertext shuffles, seeds 20261112 and 7; report rank.
+R6 First pass is the figure of record; any emendation is listed and not folded into the figure.
+R7 Share by source: every S value is tagged own (recovered from decipherments of the time in ZbPop 423) or cabinet; cabinet = 0 in v3.
+2026-12-03T06:19:39Z
+c3775f2887e8f16c176f147b2cc6602c  key/key_v3.tsv
+4781a5ee84842f7c4ae36b74c6c64fd4  key/scorerC_pairs_v3.json
+d4b5a51fc83ae1c9079bf42e114106d8  transcription/align_A_v3_add.txt
+8c062e5fdeb8a9b0bdfd68c3e4d81897  scripts/build_key_v3.py
+held-out ZbPop13 s377 transcription
+2026-12-03T06:20:03Z
+ecbcde645a9526f2721b6db1aac718ad  transcription/A_z13s377_heldout_v3.txt
+2026-12-03T06:20:03Z
+c4eaa8afc95685b8c08caeb0b0af5ebe  decode/decode_z13s377_v3_pass1_raw.txt

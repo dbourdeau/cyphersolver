@@ -1,0 +1,7 @@
+# Exhaustive 22-page 300-DPI visual audit of Gergely (1926) Vol. VIII (pp. 9-11, 19-21, 27, 30-32, 37-40, 42-45, 51-52, 88, 96)
+# 3 confirmed OCR numeral errors corrected under strict zero-insertion parity: N_v2 == N_v1 == 2730 tokens.
+# Printed 'II.' between C.Tel.12 Seg 15 and Seg 16 on p. 32 is documented in NOTES.md without altering the 2,730 count.
+lang_id	seg_no	tok_in_seg	v1_code	v2_code	printed_page	visual_evidence
+C.Tel.11	2	4	2	20	p. 27 (p027_pdf075.png)	50 29 43 [20] = az koz- (az kozikben); Gergely p. 27 prints '2ő.' (20=o/o-umlaut), OCR dropped 'ő' in v1
+C.Tel.11	4	16	2	20	p. 27 (p027_pdf075.png)	... 20 29 20 34 [20] = ...kozoto- (csali ugyan kozottok); Gergely p. 27 prints '2ő.', OCR dropped 'ő' in v1
+C.Tel.12	2	68	83	88	p. 31 (p031_pdf079.png)	18 80 [88] 90 92 = szivel (szivvel); Gergely p. 31 clearly prints 88., misread as 83 in v1

@@ -224,6 +224,20 @@
    "technique": ["other"],
    "what": "Method restored: key obtained by Tomokiyo's Nevers cipher no. 46, re-transcribed from BnF fr. 3995 f. 87 (read with known key); text not read, class stays not read. The 22-24 Oct reading audit had set the method to not solved because the class was not read; George Lasry (24 Oct 2026) separates the two.",
    "result": "partial"
+  },
+  {
+   "date": "2026-11-28",
+   "kind": "verification",
+   "technique": ["statistical test"],
+   "what": "Held-out test of key no. 46 (unchanged) on a letter not used before, Pisany to Nevers, Verona, 13 Jan 1593 (BnF fr. 3983 no. 4, f. 13r, 282 groups), against the office's interlinear decipherment; frozen with freeze.py (#1014), manifest hash posted on #1023 before the single measurement. S = 0.613, best of 200 controls 0.276: criterion S >= 0.85 not met, FAIL (dudout/heldout_f13r/). Key not claimed validated on this letter; f. 13r spent.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "transcription",
+   "technique": ["manual reconstruction"],
+   "what": "Blind shape plate on six doubtful figures of f. 168 and f. 209 (answered by Brice Dudout 28 Nov 2026, 3/3 controls): f. 168 l. 7 51 -> 57 (a Gondi), l. 2 7 -> 7 barred (still no word), 27 barred and 10 confirmed as written; f. 209 61 -> 65 (alat), 11 -> 15 (volont[e]). New files dudout/ct_3986_f168_r3.txt and dudout/ct_3985_f209_r2.txt, decoded with key46.txt unchanged. Sure cipher words: f. 209 26 -> 27 of 36 (75.0%), f. 168 89 -> 90 of 109 (82.6%); neither reaches 95% (dudout/README.md, count_words_2911.tsv).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -274,6 +288,12 @@
     "role": "prior solution",
     "note": "partial readings: passage 1 of f. 209 and line 1 of f. 168",
     "source": "cryptiana"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "Blind shape plate on six figures of f. 168 and f. 209 (28 Nov 2026, 3/3 controls; a Gondi, alat, volont[e] carried by their figures), recount by sure cipher words (f. 209 27/36, f. 168 90/109), four Pisany-to-Nevers letters in key no. 46 with the office's decipherment located (fr. 3983 nos. 3-4 and 81, fr. 3646 nos. 17 and 30, after Tomokiyo), and a frozen held-out test of the key on fr. 3983 f. 13r (#1023, failed at S = 0.613). Files in dudout/.",
+    "date": "2026-11-29"
    }
   ],
   "texts": [

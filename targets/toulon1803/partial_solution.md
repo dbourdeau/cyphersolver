@@ -1,16 +1,5 @@
-# R2034: what can be fixed (22 Sept 2026)
+# R2034: partial decode from St Petersburg same-key dispatches (NA 2.01.08 inv. 317–318)
 
-This supersedes the 20-21 Sept table, whose seven "secure" values do not survive full transcriptions of R1944 and
-R1946 (see NOTES.md, "Session of 22 September 2026").
+This supersedes the 22 September 2026 table (`394 = handen`, `58 = brengen`, `222- = niet`, plus Sillem's conjecture `907^ 934" = zoo wonderlijk`). Full alignment of eight St Petersburg dispatches (`3,713` groups, 1801–1803) with their contemporary Foreign Ministry decipherments in `NA 2.01.08` inv. `317` and `318` proves that Etienne Bourdeaux's 1801 Berlin dispatches (`R1944–R1946`) used a different Croiset codebook (`13` of `14` shared marked groups in the conflict-free St Petersburg `HIGH` key carry unrelated words, `92.9%`; `222-` recurs after `907^ = staat` in `Staats Minister`, not `niet`; `58` falls inside `Romanzoff`/`Woronzoff`, not `brengen`; and `907^ 934"` in `R1942` is `staat maaken`, whereas `zo wonderlyk` stands 22 groups later at `288 954= 772"`).
 
-430~ is the opening control and 763~ (group 69) the closing control; groups 70-110 are padding.
-
-| Group | Position (1 = first text word) | Value | Grade |
-| --- | --- | --- | --- |
-| 394 | 5 | handen | high (R1946) |
-| 58 | 28 | brengen | medium (R1944) |
-| 222- | 51 | niet | high (R1946) |
-| 934" | 18 | wonderlijk | conjecture (Sillem, R1942) |
-| 907^ | 50 | zoo | conjecture (Sillem, R1942) |
-
-The other 62 text groups are unread. Reading them needs the key, NA 2.21.045/34313.
+Applied to `R2034`'s `67` active groups (`2–68`, between `430~ = <start>` and `763~ = <end>`), the conflict-free 7-dispatch `HIGH` key (`key_item34313_stpetersburg.tsv`, `457` lexical entries) resolves **`27` of `67` cipher groups (`40.3%`, `25` distinct codes; `24 / 63 = 38.1%` standalone whole cipher-word slots when `[?Staats]` and `[?gebruiken]` are segmented as doubtful compounds)**, while `10` additional groups carry probable `[?...]` corridor/syllable proposals from unlocked St Petersburg spans and `30` groups remain open `[...]`. Because open groups remain in every clause, `R2034` is recorded as `decoded, not read`. See `decryption.txt`, `reading.md`, `translation.md`, and `group_table.md`.

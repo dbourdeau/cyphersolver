@@ -166,6 +166,19 @@ changed. Page `docs/martinique1778.html`: "The key reads straight through it" an
 sentence allows and bracketed where it does not" reworded; the French quotations on the page still print
 "existantes", "mois", "j'ai eu", "réglées" and "devient" without the brackets.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py martinique1778` apply key_bouille.tsv to the five transcribed letters (f. 88,
+f. 101, f. 19, f. 70, f. 114; make_decryptions.py's rule: the first of 'a/b', the others declared as polyphony; a group
+in tentative.tsv only is an open code) and compare each, as one run, with its `read/<doc>_reading.md`. Before marking,
+888 of 1,126 words were the key's output and 131 differed with no mark: the normalisation the headers covered (plural
+and agreement letters, -ai- for -oi-, modern word forms) and the left-out syllables listed above. 141 brackets were added
+(from the replay's alignment: a letter the key does not give is bracketed where it stands, a left-out
+syllable by bracketing the letters beside it): f. 88 10, f. 101 4, f. 19 9, f. 70 10, f. 114 108 (with "[le port]"
+in "Je n'ai pu trouver sur [...] [le port] [...] les escadres", where the key gives `ca be l' [714] ou ca [237] l'
+[714]`: Cabello?). Only accents remain unmarked. No letter changed. The headers of the five files now say so (f. 88 and
+f. 101 got one). The replay now finds every difference marked: 907 of 1,107 words exact (81.9%), 178 marked.
+
 ## Remaining gaps
 
 - 5 of 181 tokens of f. 88 carry no interlinear value (667 im, 495 minist, 568 i, 481 suffisante, 260 incessamment? by context in tentative.tsv); none of them occurs in a glossed letter (the glossed letters f. 3, f. 5, f. 31, f. 123, f. 144 are all paired) - blocker: no-key-material

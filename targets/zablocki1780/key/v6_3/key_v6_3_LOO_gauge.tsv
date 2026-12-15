@@ -1,0 +1,10 @@
+# leave-one-out gauge for key v6.3 (training only; no claim; not a held-out test). scorer_A.py md5 f6159b86220f9c0ecd87148df6452108, read-only, python3 -I -B, --no-controls, no --glimpse. cipher/clear = the frozen scorer inputs (No 185: zablocki_test_v6_2_adj/in, adjudicated transcription; No 303: zablocki_test_1793/in). R = S+P hits / scored groups, strict.
+despatch	key	kind	scored_groups	SP_valued	SP_hits	R_hit_rate	precision	short_out_groups	short_out_valued	short_out_hits	short_out_hit_rate	short_out_precision
+No185	key_v6_2.tsv	baseline(frozen_held-out_result_reproduced)	733	627	588	80.2%	93.8%	457	351	323	70.7%	92.0%
+No303	key_v6_2.tsv	baseline(frozen_held-out_result_reproduced)	381	319	302	79.3%	94.7%	220	158	147	66.8%	93.0%
+No185	key_v6_3_LOO_wo185.tsv	leave-one-out	733	634	593	80.9%	93.5%	456	357	329	72.2%	92.2%
+No303	key_v6_3_LOO_wo303.tsv	leave-one-out	381	329	312	81.9%	94.8%	216	164	154	71.3%	93.9%
+No185	key_v6_3_LOO_wo185_303.tsv	leave-both-out	733	633	591	80.6%	93.4%	457	357	328	71.8%	91.9%
+No303	key_v6_3_LOO_wo185_303.tsv	leave-both-out	381	327	311	81.6%	95.1%	218	164	154	70.6%	93.9%
+No185	key_v6_3.tsv	training_fit(circular,not_a_gauge)	733	656	622	84.9%	94.8%	452	375	354	78.3%	94.4%
+No303	key_v6_3.tsv	training_fit(circular,not_a_gauge)	381	342	329	86.4%	96.2%	213	174	168	78.9%	96.5%

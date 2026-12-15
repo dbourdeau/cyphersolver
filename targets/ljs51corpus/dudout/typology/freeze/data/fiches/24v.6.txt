@@ -1,0 +1,21 @@
+# UNITÉ 24v.6
+
+## Record chains_all.json : 24v.6
+- style: "letter-shaped signs: distorted Arabic letters (ayn, lam-alif, mim, ha, sad, sin, waw, kaf) with a few numerals, dotted stem dividers (2-5 per line); the segmenter shows many ayn/mim-like hooks"
+- red_gloss: false
+- technique_note: "24v l.4-5: wa-tarjama li al-mawla 'Alam al-Din Ibn [?] katib suq al-khayl al-muwaqqi' bi-l-bab al-sharif = 'and the master Alam al-Din Ibn [..], clerk of the horse market and signatory at the Noble Porte, put it in cipher for me' (introduces the block); 24v l.12-13: fa-halaltuha fi l-hal bi-huDur man katabaha bi-l-madrasa al-Qarasunqariya wa-hiya = 'I solved it on the spot in the presence of the one who wrote it, at the Qarasunqur school, and it is [verse follows on the next page]'"
+- notes: "Block is 24v l.6-11 (6 lines). Segmenter classes 24v l.7 as Arabic; forced as cipher it holds 15 signs and 2 dividers (included). The plaintext starts on the NEXT page: 25r l.1-2, the two hemistich-lines of a praise couplet; the compiler's 24v l.12-13 ends with 'wa-hiya' and the verse continues at the top of 25r. 25r l.1 has the word الاقاليم written small above the line (inserted after السبع with a linking stroke), counted in the letters; l.2 last word reads المخادم (possibly الجخادم/المحادم). A third unrelated block, a man from al-Rahba 'yusamma ...', follows at 25r l.3 and is not mine."
+- fit_check: "fits: 88 signs vs 89 plaintext letters (88 vs 89, equal within 1); word groups 25 vs plaintext words 21: dividers outnumber words (25 groups vs 21 words) so some dividers sit inside words. The signs of this block are letter-shaped, so the count is the segmenter's (line 7 forced as cipher, 15 signs) with the overlay checked by eye (about +-1 per line). Not forced."
+- answered: "yes"
+- plaintext.text: "يا سيدا حاز احسانا ومكرمه وفضله شاع في السبع الاقاليم / انعم بوعدك يا قمر البلاغه يا نسل الكرام ويا صدر المخادم"
+
+## Ligne keys_eye/REPORT.md
+| 24v.6 | 81 | 89 | 81 | 21 | 5 | 88.2% / 88.2% (76 occ.) | n/a | partly consistent: letter-shape substitution; breaks in the لا-like and ا-like classes and at قمر البلاغه; 81 signs vs 89 letters |
+
+## keys_eye/24v.6.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 81
+- letters: 89
+- measures: {"signs_total": 81, "letters_total": 89, "words": 21, "groups": 19, "aligned_pairs": 81, "surplus_signs": 0, "dropped_letters": 8, "shapes": 21, "singleton_shapes": 5, "singletons": ["A9", "Bw", "Hx", "K", "Th3"], "repeated_occurrences": 76, "consistency_letter": 0.882, "consistency_skeleton": 0.882, "letters_with_two_or_more_shapes": {"ي": ["A9", "M"], "ا": ["Ay", "St"], "ل": ["Tb", "Hh", "Hx"]}}
+- verdict: "partly consistent: the first line and most of the second read as a simple letter-for-letter substitution (يا سيدا حاز احسانا ومكرمه وفضله شاع في السبع ... انعم بوعدك يا ... الكرام ويا صدر), but over repeated shapes only 88.2% take their majority letter. It breaks in two of my shape classes, which each hide two or three look-alike letter shapes: the lam-alif-like sign (م five times, ب three, ص once) and the alif-like sign (ف twice, م, ن); and in قمر البلاغه (24v l.9-10), where my transcription is short. 81 signs by eye against 89 letters; the last word المخادم has no signs after the final ا-group on 24v l.11. Needs a 2-3x pass on 24v l.8-11 separating the look-alike letter shapes."
+- notes: ["Key as far as it holds (plain letter -> cipher letter shape): ا -> ع; ي -> م (and ٩ once); س -> و; د -> ٥; ح -> ف; ز -> ك; ن -> ل; و -> ط; م -> لا; ك -> ى; ر -> ﺲ; ه -> ص; ف -> ا; ض -> ٮ; ل -> ﻃ with a bar (and ﮭ); ش -> ٣; ع -> d-loop; ب -> a lam-alif-like shape; ق -> ﺳ. A letter-shape substitution: each plain letter is written as another letter.", "The record's count (88; segmenter forced on l.7) is 7 more than mine (81): the difference is in l.9-10 and possibly the margin numerals beside l.10-11 (a vertical note of digits, ٧٤٤٣٢, not counted here).", "Plaintext (25r l.1-2) not re-read on the master; الاقاليم is written above the line there, and the cipher has it in place (ع ﮭ ﺳ ع ﻃ م لا, with the alif after the lam missing)."]

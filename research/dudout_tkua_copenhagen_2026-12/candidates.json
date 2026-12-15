@@ -1,0 +1,37 @@
+[
+ {
+  "year": 1660,
+  "date": "Feb-Apr 1660 (dated letters 26 Mar/5 Apr, 2 Apr and 2/12 Apr 1660)",
+  "title": "Gosche von Buchwaldt (Danish envoy at The Hague) → Frederick III of Denmark, Feb-Apr 1660: German despatches with seven cipher passages (homophonic numbers 1-99 and 3-4 digit codes), summarised in the margin by the chancery",
+  "correspondents": "Gosche von Buchwaldt → Frederick III, King of Denmark",
+  "place": "The Hague",
+  "language": "German",
+  "region": "Scandinavia",
+  "period": "1651-1700",
+  "shelfmark": "Rigsarkivet, TKUA Speciel del, Nederlandene B.43, Gesandtskabsrelationer 1640-60 (Arkivalieronline unit 261380)",
+  "folio_note": "Unit 261380 images 263 right, 277 right, 278 right, 279 left, 284 right, 288 right (two passages): 7 passages, 471 number groups. Signed \"Gosche von Buchwaldt m.p.\" (images 279, 284, 287, 289). Images 1-199 seen only on reduced contact sheets.",
+  "cls": "A",
+  "status": "Not deciphered on the sheet: a chancery hand wrote a short summary of each passage in the margin (paraphrase, e.g. image 288 \"Welches unter der Staten Couvert fortgegangen\"), and image 263 has a partial interlinear decipherment. Same system as lead 3947 (unit 260610 images 241-243). Key from the lead-3947 glosses completed from image 288, frozen and RFC 3161-stamped, measured once on 367 held-out groups: S = 0.695, best of 200 controls 0.401, margin +0.294, below the pre-registered bar (0.85 and +0.30): key NOT validated, no reading claimed. Details in research/dudout_tkua_copenhagen_2026-12/. DECODE: no record (plain-HTTP search, weak evidence).",
+  "why": "Danish reports from The Hague in the weeks before the Peace of Copenhagen (May 1660), on despatches sent under the States General's cover; the cipher text itself, beyond the period summaries, is unpublished as far as we know.",
+  "importance": 2,
+  "solvability": 4,
+  "difficulty": 2,
+  "score_note": "Scored by the contributor (Brice Dudout with Claude, 2 Dec 2026) after viewing the images; research/dudout_tkua_copenhagen_2026-12/",
+  "verify": "View the six images at full size; find a fresh passage in the same key (other Buchwaldt letters of 1659-60 in TKUA Nederlandene, e.g. units 261381/261385) to test the key again; use the partial interlinear decipherment of image 263.",
+  "links": [
+   {
+    "label": "Rigsarkivet Arkivalieronline (search unit 261380)",
+    "href": "https://arkivalieronline.rigsarkivet.dk/"
+   },
+   {
+    "label": "Issue #1129 (lead 3947, the base key)",
+    "href": "https://github.com/dbourdeau/cyphersolver/issues/1129"
+   }
+  ],
+  "seen": "image",
+  "source": "Rigsarkivet TKUA (Copenhagen) follow-up of lead 3947: TAMIS (our visual sieve) on unit 261380, Brice Dudout with Claude",
+  "prior_art": "Checked 2 Dec 2026: 261380 / Buchwald absent from catalogue.json (Buchwald only in 530 and 604, LASH Gottorp, other fonds), research/leads.json, unsolved.htm, targets/ and open PRs; Daniel Bourdeau's TKUA paging pass 2 (11 Nov 2026) sampled the unit 1 image in 4, none noted; DECODE plain-HTTP search: no record. Not checked: Rosson, WAINUT, HistoCrypt, Cryptologia, Cryptoole, Danish printed editions.",
+  "needs_archive_scan": "no",
+  "access_note": "online: Rigsarkivet Arkivalieronline, unit 261380 (free)"
+ }
+]

@@ -1,0 +1,76 @@
+TEMPLATE packet paulmyer_bare
+Reader: <model name>
+
+Packet notes: number every manuscript line on each image from the top of the written page (L01, L02 ...), restarting at L01 on each image.
+Most lines are ordinary clear French. A line with no number and no drawn sign on it may be written as "Lnn [clear line]".
+On a line that holds any number or drawn sign, copy the whole line: clear words letter by letter, numbers as digits, drawn signs by their label from SIGN_CHART.txt.
+A drawn sign not on the chart: write {sign: short description}. Punctuation between tokens is not a token.
+Images ending L or R are the left or right page of a two-page film frame, cut a little past the middle: ignore any writing that belongs to the facing page at the cut edge.
+Image 08_191 is a whole film frame with one letter page in the middle.
+
+=== PAGE 01_144R.jpg ===
+L01 
+L02 
+L03 
+(continue L04, L05 ... to the last written line of the page)
+
+=== PAGE 02_150R.jpg ===
+L01 
+L02 
+L03 
+(continue L04, L05 ... to the last written line of the page)
+
+=== PAGE 03_154L.jpg ===
+L01 
+L02 
+L03 
+(continue L04, L05 ... to the last written line of the page)
+
+=== PAGE 04_162L.jpg ===
+L01 
+L02 
+L03 
+(continue L04, L05 ... to the last written line of the page)
+
+=== PAGE 05_162R.jpg ===
+L01 
+L02 
+L03 
+(continue L04, L05 ... to the last written line of the page)
+
+=== PAGE 06_189R.jpg ===
+L01 
+L02 
+L03 
+(continue L04, L05 ... to the last written line of the page)
+
+=== PAGE 07_190L.jpg ===
+L01 
+L02 
+L03 
+(continue L04, L05 ... to the last written line of the page)
+
+=== PAGE 08_191.jpg ===
+L01 
+L02 
+L03 
+(continue L04, L05 ... to the last written line of the page)
+
+=== PAGE 09_192L.jpg ===
+L01 
+L02 
+L03 
+(continue L04, L05 ... to the last written line of the page)
+
+=== PAGE 10_192R.jpg ===
+L01 
+L02 
+L03 
+(continue L04, L05 ... to the last written line of the page)
+
+=== PAGE 11_195.jpg ===
+L01 
+L02 
+L03 
+(continue L04, L05 ... to the last written line of the page)
+

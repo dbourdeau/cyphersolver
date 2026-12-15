@@ -1,0 +1,22 @@
+# UNITÉ 42v.3
+
+## Record chains_all.json : 42v.3
+- style: "rounded Arabic-letter-like signs (deformed ha, ha-mim loop, ayn, mim-loop, kha-tail, comb, ring, c-hook, 3, ta-loop); looks like real letters twisted; dividers a dotted stem"
+- red_gloss: false
+- technique_note: "intro 42v l.1-2: وكتب شمس الدين ابن الرضى الحنفي للمخدوم المشار اليه / بسط الله ظلاله; after it l.10: فحله ووجده قد عمل اللام الف حرفا واحدا = 'he solved it and found that he had made lam-alif one letter (one sign)'"
+- notes: "Page-pass draft corrected (اذوب not اذون; العدى بهواني). Several signs are two-part (e.g. the ring-and-c in العدى, the c-and-P in صبابة) and the segmenter boxes them separately; by the word groups they are one sign each. l.13 (وكتب الشيخ شهاب الدين المنجم للمخدوم بسط الله ظلاله فحله) introduces the chain on f. 43r."
+- fit_check: "fits exactly once lam-alif is one sign, as the compiler says: 79 signs by eye = 80 letters minus the one lam-alif (in ثكلان, whose group has 4 signs); 19 word groups = 19 words and every group equals its word length in order (4,3,7,4,2,3,4,4,2,6 / 5,6,4,5,4,2,3,5,6). Segmenter 86: it counts 4 divider stems without visible dots as signs (l.3, l.5, l.7, l.8) and splits a few two-part signs."
+- answered: "yes"
+- plaintext.text: "سالت خطا بالقبول يبين عن حظي لديك فزدت في هجراني / فغدوت محزونا اذوب صبابة ثكلان قد قصب [?] العدى بهواني"
+
+## Ligne keys_eye/REPORT.md
+| 42v.3 | 79 | 79 | 79 | 27 | 11 | 95.6% / 97.1% (68 occ.) | n/a | consistent with lam-alif as one sign; three breaks (ط of خطا, ه of صبابة, ث of ثكلان); قصت in the cipher, not قصب |
+
+## keys_eye/42v.3.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 79
+- letters: 79
+- measures: {"signs_total": 79, "letters_total": 79, "words": 19, "groups": 19, "aligned_pairs": 79, "surplus_signs": 0, "dropped_letters": 0, "shapes": 27, "singleton_shapes": 11, "singletons": ["S1", "S14", "S20", "S21", "S22", "S23", "S24", "S25", "S26", "S27", "S5"], "repeated_occurrences": 68, "consistency_letter": 0.956, "consistency_skeleton": 0.971, "letters_with_two_or_more_shapes": {"ب": ["S6", "S8"], "ص": ["S25", "S27"]}}
+- verdict: "consistent: 79 signs = 79 letters with lam-alif as one sign (ثكلان, as the compiler says), 19 groups = 19 words; 95.6% / 97.1% over 68 repeated occurrences. Three breaks: the ε (ل x5) also stands for the ط of خطا; the tall-stem ٣ (ب x3) for the final ه of صبابة; the ψ-hook (ي x8) for the ث of ثكلان (skeleton-level). ب has two shapes (٣ and tall ٣), ص two (c-P compound, crossed loop). The doubtful قصب is قصت in the cipher: its third sign is the ψ that writes ت in سالت, فزدت, فغدوت."
+- notes: ["Counts by eye 13, 12, 11, 13, 12, 11, 7 = 79, as the record; 11 shapes are singletons (deformed real-letter signs, many letters seen once).", "Plaintext as enciphered: سالت خطا بالقبول يبين عن حظي لديك فزدت في هجراني / فغدوت محزونا اذوب صبابة ثكلان قد قصت العدى بهواني. قد شمت العدى بهواني ('the enemies gloated at my humiliation') would be the expected sense, but the first sign is the ٢ that writes ق in بالقبول and قد; not forced.", "The ر of هجراني (l.5 last sign) is drawn like the alif sign turned the other way (bar and loop on a down-left stroke); kept as its own shape."]
+- fit_against_record_wording: {"signs_total": 79, "letters_total": 79, "words": 19, "groups": 19, "aligned_pairs": 79, "surplus_signs": 0, "dropped_letters": 0, "shapes": 27, "singleton_shapes": 11, "singletons": ["S1", "S14", "S20", "S21", "S22", "S23", "S24", "S25", "S26", "S27", "S5"], "repeated_occurrences": 68, "consistency_letter": 0.941, "consistency_skeleton": 0.971, "letters_with_two_or_more_shapes": {"ب": ["S6", "S8"], "ص": ["S25", "S27"]}}

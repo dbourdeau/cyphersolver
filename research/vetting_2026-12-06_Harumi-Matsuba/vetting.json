@@ -1,0 +1,41 @@
+{
+ "3997": {
+  "date": "2026-12-06",
+  "by": "Harumi-Matsuba, with Claude Code driving Chrome through the Claude in Chrome extension",
+  "supersedes": "the unvetted block of research/vetting_2026-12-05_nordic_german (Alvin blocked to scripts by its Anubis check): opened in Chrome on 6 Dec 2026, where the check passed without any action, and all twenty images 167-186 were seen",
+  "seen": {
+   "kind": "scan",
+   "where": "Alvin record alvin-record:270080 (Uppsala UB, Gustavianska samlingen F 525), images 167-187, through Alvin's own IIPImage server (/iipsrv/iipsrv.fcgi, full sizes 3005-6544 px wide), rendered at 3000 px wide per image and read on screen in halves; image 167 also in Alvin's viewer at full size, 6 Dec 2026.",
+   "extent": "Five letters, each numbered in the top margin and with a pencil '22 a': no. 38 (images 167-171: four full pages of about 20-22 lines of about 14 groups, a page of five lines, and four lines on a flap photographed twice, 170-171), no. 39 (172-174: three full pages and three lines), no. 40 (175-176: two full pages; the facing page of 176 and image 177 blank), no. 41 (178-184: eleven pages of 7-9 lines of 7-8 groups, and three lines on 184), no. 42 (185-186: two pages of groups of three figures; 187 blank). Only numbers, separated by points; the finder counts 2,988 groups.",
+   "cipher": "Numerical code of plain numbers separated by points, about 2-1200 in nos. 38-41. No. 42 is written mostly in groups 712-819 that repeat heavily (743, 812, 813, 816), so it may be a different table. Nothing is written above, between or beside the groups on any of the twenty images except the writer's own corrections: struck groups and one caret insertion of four numbers on image 169. No clear text and no key appear on these images."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 6 Dec 2026: 'Beylon' 0, 'Gustavianska' 0, 'Choiseul' 2 unrelated records (BL Add MS 32263 f.184; d'Affry 1757), 'Uppsala' only Carolina Rediviva R63 records.",
+   "tomokiyo": "cryptiana.web.fc2.com/code/unsolved.htm (125 kB) and the top-level unsolved.htm fetched 6 Dec 2026 (Shift_JIS) and searched for Choiseul, Beylon, Gustav, Suede/Sweden, Stockholm, Lovisa, Ulrique: only unrelated Swedish hits (Andersson 2017, HistoCrypt 2022).",
+   "lasry": "cryptiana.web.fc2.com/code/GL.htm (186 kB) fetched 6 Dec 2026: the Sweden hits are Louis XIV to Feuquieres and the 1625 Oxenstierna letters; no Choiseul or Beylon item.",
+   "edition": "Geffroy, Gustave III et la cour de France (1867), vols I-II, archive.org full text searched 6 Dec 2026: Beylon at I, 135-136 and 335 (pensioned by the French court, passed on parts of the queen's correspondence, received the comte de Modene) and 'chiffr' 11 times, none on Choiseul's letters to Beylon; the letters are not printed there.",
+   "literature": "Three web searches on 6 Dec 2026 (below), in French and English, found Beylon's biography, the Creutz-Gustav III editions and Uppsala's Copiale work; nothing on a cipher between Choiseul and Beylon or a decipherment of these letters."
+  },
+  "key_check": "No key tested. No Choiseul-Beylon key is known in this repository, on DECODE (searches above) or in Lasry's list; the finder reports that F 525 and F 527 hold no table, which was not rechecked here.",
+  "duplicates": "known.py 'Gustavianska F 525', 'Beylon', 'Choiseul' (6 Dec 2026): only this lead, its source folder research/dudout_leads_2026-11-25b, the 5 Dec vetting note and the D_east_north sweep line; the Choiseul hits in catalogue.json are other letters (d'Affry 1757, Choiseul to Kau 1760-63). Open issues and pull requests searched for '3997', 'Beylon' and 'F 525': none.",
+  "searches": [
+   {
+    "query": "Choiseul Beylon lettres chiffrees Lovisa Ulrika Gustave III",
+    "result": "Beylon's Wikipedia page, Uppsala and Lund papers on the Gustavian court, the Creutz letters; no cipher between Choiseul and Beylon."
+   },
+   {
+    "query": "\"Beylon\" Choiseul correspondence cipher Uppsala Gustavianska",
+    "result": "Swedenborg documents (Beylon sent to confer with Choiseul), Uppsala 'Gustav's Hand' digitisation, Copiale; nothing on these letters."
+   },
+   {
+    "query": "Jean-Francois Beylon lecteur reine Louise-Ulrique correspondance Choiseul secrete",
+    "result": "Biographical pages and unrelated Choiseul archive records; no edition or study of a Choiseul-Beylon cipher."
+   },
+   {
+    "query": "Geffroy 1867 vols I-II full text: Beylon, chiffr",
+    "result": "Beylon three times and 'chiffr' eleven times, none printing or deciphering these letters."
+   }
+  ],
+  "verdict": "open"
+ }
+}

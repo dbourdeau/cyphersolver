@@ -1,0 +1,21 @@
+# UNITÉ 85r.10
+
+## Record chains_all.json : 85r.10
+- style: "angular invented glyphs: I (= alif), 工 (= lam), X with a loop (= nun), loop-cross & (= mim), 9 (= waw), W-comb (= ta'/dad), crossed bar (= ra'), Π, square bracket hook (= ba'/ya'), hump"
+- red_gloss: false
+- technique_note: "85r l.9: وكتبت له من نظم الشريف أيضا ('and I wrote to him from the verse of al-Sharif [Shihab al-Din] also'). No فحللته; the plaintext follows the block directly."
+- notes: "Clean. The plaintext is the verse of al-Sharif Shihab al-Din (85r l.9). The draft's reading of 85v l.5 (بيومئذ ملمات نمبنا) corrected: بمولمات ملمات تمنينا."
+- fit_check: "fits exactly: 79 signs = 79 letters (40 + 39). Read through by eye as a simple substitution: I = ا, 工 = ل, X-loop = ن, & = م, 9 = و, W-comb = ت in انكت/وابكت/ملمات and ض in عرضنا (twice), crossed bar = ر, bracket-hook = ب/ي. Group by group equal; dividers 17 against 17 word boundaries, but 4 boundaries fall at line or page ends without a divider and اذ عرضنا on 85r l.13 has no divider between the two words. Homophones or my misreads: ذ is a diamond on 85r l.13 and a K-loop on 85v l.2; the hump stands for ي in راينا/تمنينا and ع in عيونا."
+- answered: "yes"
+- plaintext.text: "قد راينا من الزمان عيونا كم قلوب انكت وابكت عيونا / اذ عرضنا بمولمات ملمات تمنينا اذ عرضنا المنونا"
+
+## Ligne keys_eye/REPORT.md
+| 85r.10 | 79 | 79 | 79 | 16 | 3 | 96.1% / 97.4% (76 occ.) | n/a | consistent with shared signs for ت/ض and ب/ي and two distinct forms for ع. |
+
+## keys_eye/85r.10.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 79
+- letters: 79
+- measures: {"signs_total": 79, "letters_total": 79, "aligned_pairs": 79, "shapes": 16, "singleton_shapes": 3, "repeated_occurrences": 76, "consistency_letter": 0.9605263157894737, "consistency_skeleton": 0.9736842105263158, "letters_with_two_or_more_shapes": {"ي": ["S5", "S11"], "ع": ["S10", "S15"]}}
+- verdict: "consistent with shared signs for ت/ض and ب/ي and two distinct forms for ع."
+- notes: "The first ع of عيونا on l.11 is dented, the second (l.13) a square pi. The lower curl of the hook for ب/ي faces the opposite way from the curl for و. Both occurrences of ذ in اذ have a bent diagonal with lozenge. The words اذ عرضنا run together on l.13."

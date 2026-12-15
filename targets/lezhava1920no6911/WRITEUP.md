@@ -1,0 +1,7 @@
+# A Soviet inquiry about raw rubber in Germany
+
+On 26 October 1920 a SALAMBO radiogram went from Moscow to Viktor Kopp in Berlin under Georgy Chicherin’s name. The Polish intercept ends as dispatch **6911**. Inside the cipher, Lezhava asks for offers of raw rubber available in Germany and requests prices, quantities, terms of payment and time of delivery. The body gives its own number, **821**. Its administrative significance remains open. [Archive and routing](NOTES.md) · [Provisional translation](translation.md)
+
+The manuscript has 309 visible cipher letters. A 26-column rearrangement brings the request into view, along with grade names including *Para soft cure*, *Massai*, *Congo* and *Dead Borneo*. Other grades require repairs. Period trade tables support several of the suggested names, and one crepe entry remains damaged. [Literal projection](decryption.txt) · [Period price lists and grade notes](GRADES.md)
+
+A partial Toruń typescript preserves the end of this same transmission. Under the manuscript order, it agrees with 158 of 171 mutually legible positions and supports one letter each in “offer” and “[Peruvian].” Daniel Bourdeau’s catalogue project had matched the two witnesses. Andrew Beling and AI agents recovered the provisional order and kept both transcriptions, including the terminal dot and other alternatives. The body remains **decoded, not read**. [Witness comparison and replay](RECOVERY.md) · [Earlier work](PRIOR_ART.md)

@@ -1,0 +1,7 @@
+# English translation
+
+*The King. Marquis of Santa Cruz, cousin, of my Council of State, my Lieutenant-General of the Sea, who commands my forces in Flanders. Your dispatches of the 5th of this month have been received, with news that the enemy embarked again. God willing, he will also find resistance and punishment wherever he attempts anything, for in everything that falls to us we endeavour to attend to what is fitting, with zeal for His greater service. Pedro de S. Ju[l?] reports that the courier carrying new provisions has arrived, with which I believe you will have been relieved of anxiety in this matter,* and have realized that what is done here is what does not appear [...]; and thus I charge you to consider [?carefully] [?how] that which costs so much is spent.
+
+*I await your report on what the enemy has attempted and the state in which your army finds itself [damaged clear words]. I trust in God to help us. I have now ordered this courier to be [dispatched?] to the Marquis of Aytona* [?concerning] matters in his [?letter], and I wished to send you a copy of what is being written to Necolalde concerning certain matters of the Duke of Orléans, so that if he informs you of whatever takes place [...], you may be informed of what I have [?ordered] him and can [...] tell me what you think [?about] everything.
+
+*Madrid, 29 June 1631. I, the King. Andrés de Rozas [rubric]. Duplicate.*

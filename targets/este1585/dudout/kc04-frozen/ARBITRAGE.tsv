@@ -1,0 +1,92 @@
+L01	#1	A: eq	B: tt	-> tt
+L01	#2	A: new3 feq	B: # tt	-> new3 tt
+L02	#1	A: al	B: new4	-> al
+L02	#2	A: 10	B: o	-> 10
+L02	#3	A: N	B: rl	-> N
+L02	#4	A: eq	B: tt	-> tt
+L03	#1	A: eq	B: tt	-> tt
+L03	#2	A: sig	B: dl	-> dl
+L03	#3	A: eq	B: tt	-> tt
+L03	#4	A: eq	B: tt	-> tt
+L05	#1	A: ss	B: eps	-> eps
+L05	#2	A: al	B: new4	-> al
+L05	#3	A: al	B: new4	-> al
+L05	#4	A: eq	B: tt	-> tt
+L06	#1	A: eq	B: tt	-> tt
+L06	#2	A: eq	B: tt	-> tt
+L06	#3	A: eq	B: tt	-> tt
+L06	#4	A: new4	B: new8	-> new4
+L07	#1	A: k	B: ∅	-> k
+L07	#2	A: al	B: new4	-> al
+L08	#1	A: eq	B: tt	-> tt
+L08	#2	A: eq	B: tt	-> tt
+L08	#3	A: ss	B: ß	-> ss
+L08	#4	A: newt al	B: new6 new4	-> newt al
+L09	#1	A: eq	B: tt	-> tt
+L09	#2	A: al	B: new4	-> al
+L09	#3	A: g8	B: ∅	-> g8
+L09	#4	A: ∅	B: ?	-> ∅
+L09	#5	A: k eq	B: ^ tt	-> k tt
+L09	#6	A: sq	B: new5	-> sq
+L09	#7	A: eq	B: tt	-> tt
+L09	#8	A: al	B: new4	-> al
+L10	#1	A: new4 k g8	B: fnb new1 eps	-> fnb k eps
+L10	#2	A: newt	B: new6	-> newt
+L10	#3	A: new5	B: 14	-> 14
+L11	#1	A: new6	B: N A	-> new6
+L11	#2	A: new6	B: N A	-> new6
+L11	#3	A: 6	B: o	-> o
+L11	#4	A: o	B: dl	-> o
+L12	#1	A: eq	B: tt	-> eq
+L12	#2	A: new4	B: new8	-> new4
+L12	#3	A: Z7	B: new7	-> Z7
+L12	#4	A: eq Z7	B: tt new7	-> tt Z7
+L13	#1	A: al	B: new4	-> al
+L13	#2	A: rho	B: ß	-> rho
+L13	#3	A: zs	B: ss	-> zs
+L13	#4	A: al	B: new4	-> al
+L13	#5	A: eq	B: tt	-> tt
+L14	#1	A: al	B: new4	-> al
+L14	#2	A: rho	B: ß	-> rho
+L14	#3	A: 13	B: y	-> 13
+L14	#4	A: dl	B: o	-> dl
+L14	#5	A: rho	B: ß	-> rho
+L14	#6	A: dl	B: o	-> dl
+L14	#7	A: al k al	B: new4	-> al k al
+L14	#8	A: g8	B: k new8 zs	-> zs
+L15	#1	A: al	B: new4	-> al
+L15	#2	A: new6	B: #	-> new6
+L15	#3	A: o	B: dl	-> o
+L16	#1	A: eq	B: tt	-> tt
+L16	#2	A: al	B: new4	-> al
+L16	#3	A: new7	B: ?	-> new7
+L17	#1	A: al	B: new4	-> al
+L17	#2	A: new4	B: new8	-> new4
+L17	#3	A: al	B: new4	-> al
+L17	#4	A: eq	B: tt	-> tt
+L17	#5	A: new4	B: new8	-> new4
+L18	#1	A: Lb	B: dag	-> Lb
+L18	#2	A: al	B: new4	-> al
+L18	#3	A: g8 o	B: rho dl	-> rho dl
+L18	#4	A: o	B: dl	-> o
+L19	#1	A: Lb	B: dag	-> Lb
+L19	#2	A: o	B: dl	-> o
+L19	#3	A: sdot	B: ss	-> sdot
+L20	#1	A: BIGA	B: new1	-> new1
+L20	#2	A: eq	B: tt	-> tt
+L20	#3	A: al	B: new4	-> al
+L20	#4	A: iloop	B: ∅	-> iloop
+L20	#5	A: al	B: new4	-> al
+L20	#6	A: o	B: dl	-> o
+L21	#1	A: g8 o	B: rho dl	-> rho dl
+L21	#2	A: al	B: new4	-> al
+L21	#3	A: 6	B: o	-> o
+L21	#4	A: newt	B: new6	-> newt
+L21	#5	A: al	B: new4	-> al
+L21	#6	A: new8	B: new9	-> new8
+L22	#1	A: al	B: new4	-> al
+L22	#2	A: al eq	B: new4 tt	-> al tt
+L22	#3	A: al	B: new4	-> al
+L23	#1	A: new4	B: new8	-> new4
+L23	#2	A: o	B: dl	-> o
+L24	#1	A: Xc	B: new3	-> Xc

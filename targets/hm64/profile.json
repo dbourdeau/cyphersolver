@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "HM64",
-   "shelfmark": "Huntington Library, mssHM 64; ff. 50, 102v, 111, 143, 163",
+   "shelfmark": "Huntington Library, mssHM 64; ff. 50r, 102v, 111r, 143r, 158r, 163r",
    "date": "end of 15th century (after 1485)",
    "year": 1490,
    "country": "England",
@@ -16,46 +16,46 @@
     "location": [
      "none"
     ],
-    "source": "unknown"
+    "source": "none"
    },
    "length": {
-    "tokens": "unknown",
-    "distinct": "unknown",
-    "unit": "letters",
+    "tokens": 20,
+    "distinct": 4,
+    "unit": "symbols",
     "measured": false
    },
    "transcription": {
     "by": "llm from images",
-    "source": "HDL IIIF images, ff. 163r and 111r viewed",
+    "source": "HDL IIIF images: all 392 pages at 1100 px, cipher words at full resolution",
     "image_quality": "good",
-    "notes": "Two candidate cipher words recorded in transcription.txt; ff. 50, 102v, 143 not searched."
+    "notes": "10 certain cipher words (about 20 numeral signs among clear consonants) + 3 doubtful words on f. 50r; see transcription.txt"
    }
   }
  ],
  "system": {
   "types": [
-   "unknown"
+   "monoalphabetic"
   ],
-  "summary": "Occasional single words in odd letter-like signs inside clear text; catalogue says vowels replaced by numbers, not confirmed on the two words seen.",
-  "symbol_kind": "unknown",
-  "distinct_symbols": "unknown",
+  "summary": "Vowel-only substitution: single English words with vowels replaced by the scribe's own numerals counted from 2 (a=2, e=3, i=4 inferred, o=5, u/v=6), consonants in clear; used in recipe and charm headings.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 4,
   "diacritics": {
-   "used": "unknown"
+   "used": false
   },
   "homophones": {
-   "used": "unknown"
+   "used": false
   },
   "nomenclator": {
-   "present": "unknown"
+   "present": false
   },
   "nulls": {
-   "present": "unknown"
+   "present": false
   },
-  "key_order": "unknown",
-  "word_division": "none",
-  "doubled_letters": "unknown",
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "doubled_letters": "written twice",
   "sibling_key": "none",
-  "notes": ""
+  "notes": "Numeral shapes match the red item numbers 28-37 on f. 50r (same scribe). A display form of 2 on f. 163r looks like a hooked n."
  },
  "conditions": {
   "prior_solution": {
@@ -65,20 +65,24 @@
    "used": false
   },
   "inputs": [
-   "images"
+   "images",
+   "cleartext context"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Posed the problem with /goal; no target-specific intervention recorded.",
+  "human_role": "Brice Dudout set the task (target from the 'Easiest to try' list) and the rules; no reading input.",
   "tools": [
    "HDL IIIF image fetch",
-   "Pillow crops"
+   "Pillow crops",
+   "four parallel page sweeps (Claude Sonnet)",
+   "sips crops"
   ],
   "models": [
-   "claude-sonnet-5-5"
+   "claude-sonnet-5-5",
+   "claude-opus-5-5"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-10-28",
-  "last_date": "2026-10-28"
+  "last_date": "2026-12-09"
  },
  "solution": [
   {
@@ -98,18 +102,118 @@
    "what": "Located and transcribed candidate cipher words on ff. 163r and 111r; red hatched boxes on 163r identified as crosses, not cipher.",
    "result": "partial",
    "date": "2026-10-28"
+  },
+  {
+   "kind": "access",
+   "what": "Fetched all 392 folio images (1r-196v) at 1100 px and seven folios at full resolution.",
+   "result": "worked",
+   "date": "2026-12-09"
+  },
+  {
+   "kind": "transcription",
+   "what": "Page-by-page sweep of the whole volume; cipher words located on ff. 102v, 111r, 143r, 158r, 163r (+3 doubtful on 50r) and transcribed at full resolution.",
+   "result": "worked",
+   "date": "2026-12-09"
+  },
+  {
+   "kind": "hypothesis",
+   "what": "Matched the cipher signs to the scribe's numerals (f. 50r item numbers): a=2, e=3, o=5, u=6; key fixed on 102v/163r, checked on the later-found 158r heading.",
+   "result": "worked",
+   "date": "2026-12-09",
+   "technique": [
+    "key-structure hypothesis",
+    "contextual inference",
+    "manual reconstruction"
+   ]
+  },
+  {
+   "kind": "reading",
+   "what": "8 of 10 cipher words read (mesell, mesel, ceruse, charme, stanche, blode, traveleth, cherme); 111r and 143r unresolved.",
+   "result": "partial",
+   "date": "2026-12-09",
+   "technique": [
+    "contextual inference"
+   ]
+  },
+  {
+   "kind": "control",
+   "date": "2026-12-09",
+   "what": "Maintainer review of PR #1591: recounted the cipher words under the sure-words rule. 'traveleth' counts as a hole because its first vowel sign (a display form found only on f. 163r) is read 2 from context alone; 7 read of 10 cipher words (0.70), against the contributor's 8 of 10. The short-text floor (2 holes) does not hold. Gaps given outside blockers where they have one; f. 143r and the image check of the 163r sign are still workable, so the target stays in progress.",
+   "result": "partial",
+   "technique": [
+    "manual reconstruction"
+   ]
   }
  ],
  "outcome": {
-  "method": "not solved",
-  "method_basis": "Short first pass: two candidate words located, no key, no solver run (too little ciphertext).",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The cipher signs are the scribe's own numerals (shapes from the red item numbers on f. 50r); one vowel key a=2, e=3, o=5, u=6 gives English words that fit every recipe or charm heading; the f. 158r heading, found after the key was fixed, fits it (e=3 three times) and is confirmed by the clear blood charm that follows it, which f. 102v gives under the clear heading 'To staunche blode'. No shuffled-key test: too few words.",
   "contribution": [
-   "transcription"
+   "transcription",
+   "key recovered"
   ],
-  "class": "not read",
-  "fraction_read": 0,
-  "verification": [],
-  "notes": "Remaining folios unsearched; see NOTES.md.",
-  "credits": []
+  "class": "read in part",
+  "key": "recovered",
+  "fraction_read": 0.7,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "dudout/hm64_reading.md, recounted at maintainer review 9 Dec 2026: 7 read of 10 certain cipher words (mesell, ceruse, mesel, charme, stanche, blode, cherme). Holes: 'traveleth' (163r; its first vowel sign, a display form found only here, is read 2 from context alone, marked probable by the contributor), 111r SC6e6NT and 143r 2B2?d2?. The contributor counted 8 of 10, with traveleth read. The three doubtful f. 50r words are not counted (not shown to be cipher).",
+  "verification": [
+   "historical consistency"
+  ],
+  "notes": "Read in part (9 Dec 2026, Brice Dudout, PR #1591; recounted at review: 7 of 10). Whole volume swept; 111r and 143r unresolved; traveleth's display sign probable; f. 50r odd words may not be cipher. The Huntington's Verso commentary had already said that vowels are swapped for numbers on f. 163r (no table or reading).",
+  "gaps": [
+   {
+    "item": "f. 163r TRɲ63LETH ('traveleth'): the first vowel sign",
+    "blocker": "too-short",
+    "detail": "a display form found only here; read 2 = a from context; an enlarged image check of the sign against the scribe's display 2 could make it sure (images not reachable from the review session)"
+   },
+   {
+    "item": "f. 111r SC6e6NT",
+    "blocker": "too-short",
+    "detail": "the key gives 'scueunt', no word; single occurrence, no repeat or parallel; 'sweven(ing)' fits the sense, not the signs"
+   },
+   {
+    "item": "f. 143r 2B2?d2?",
+    "blocker": "illegible",
+    "detail": "small cursive after 'kepe the from lecherye'; two signs not read; may be a note, not cipher; a closer reading of the hand is still possible"
+   },
+   {
+    "item": "f. 50r items 35-36, three odd words",
+    "blocker": "illegible",
+    "detail": "dots and loops, not the numerals; whether they are cipher at all is open; not counted"
+   }
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "Brice Dudout, with AI agents: full-volume sweep, transcription, key a=2 e=3 o=5 u=6 and the reading of the cipher words (dudout/); PR #1591",
+    "date": "2026-12-09"
+   }
+  ],
+  "key_file": "dudout/hm64_key.json",
+  "texts": [
+   {
+    "doc": "HM64",
+    "label": "HM 64, cipher words in recipe and charm headings, ff. 102v, 111r, 143r, 158r, 163r",
+    "transcription": "transcription.txt",
+    "reading": "dudout/hm64_reading.md",
+    "language": "en",
+    "state": "read in part",
+    "read_share": 0.7,
+    "summary": "Cipher hides the key word of recipe and charm headings: how to make a man seem a leper ('seme a mesell', with ceruse in his pottage), 'a good charme to stanche blode', a charm 'for a woman that traveleth of childe', 'a cherme for wicked wights'.",
+    "note": "Recount at review (9 Dec 2026): 7 read of 10 cipher words; traveleth is a hole because its first vowel sign is read from context only (contributor: 8 of 10). The floor for short texts (2 holes) does not hold with 3 holes.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 29)",
+     "reader_kind": "model",
+     "date": "2026-12-09",
+     "note": "Read the transcription and the reading table: the seven read words each complete their heading as ordinary Middle English ('for to make won to seme a mesell', 'take ceruse & do hit in thy potages', 'a good charme to stanche blode', 'here is a cherme for wicked wights'); 158r is backed by the clear blood charm that follows it. Holes are scattered single words (traveleth probable, 111r and 143r unread). Images not seen by this reviewer."
+    },
+    "cipher_words": 10,
+    "holes": 3
+   }
+  ]
  }
 }

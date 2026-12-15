@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Re-check the faint red letters of 1r.2 (f. 1r)</title>
+<style>
+:root { --ink:#26261f; --paper:#faf8f2; --line:#d6cfc1; --red:#b3261e; --muted:#635f54; --acc:#873b2f; --green:#2e7d32; --blue:#1f5fa8; --amber:#b7791f; }
+* { box-sizing:border-box; }
+html, body { height:100%; }
+body { margin:0; background:var(--paper); color:var(--ink); font:15px/1.4 system-ui,sans-serif; display:flex; flex-direction:column; }
+.top { display:flex; align-items:center; gap:14px; padding:8px 16px; background:#efeadf; border-bottom:1px solid var(--line); flex-wrap:wrap; }
+.top h1 { font:normal 1.25rem Georgia,serif; margin:0; }
+.top .prog { flex:1; min-width:200px; height:10px; background:#e2dccf; border-radius:5px; overflow:hidden; }
+.top .prog i { display:block; height:100%; background:var(--green); width:0; }
+.top button { font:inherit; padding:5px 12px; border:1px solid var(--line); border-radius:6px; background:#fff; cursor:pointer; }
+.top button.primary { background:var(--acc); border-color:var(--acc); color:#fff; }
+#chips { display:flex; flex-direction:column; gap:3px; padding:6px 16px; border-bottom:1px solid var(--line); }
+#chips .lr { display:flex; flex-direction:row-reverse; justify-content:flex-start; gap:3px; align-items:center; }
+#chips .ln { font-size:.7rem; color:var(--muted); width:3.5em; text-align:right; margin-left:6px; }
+#chips b { font:600 .72rem system-ui; min-width:38px; padding:3px 2px; text-align:center; border-radius:4px; border:1px solid var(--line); background:#fff; cursor:pointer; direction:ltr; }
+#chips b.ok { background:#e8f5e9; border-color:#9ccc9f; }
+#chips b.chg { background:#e3edf9; border-color:#90b4e0; }
+#chips b.none { background:#eee; color:#888; }
+#chips b.faint { background:#fff4dc; border-color:#e5c07b; }
+#chips b.cur { outline:3px solid var(--acc); }
+.main { flex:1; display:grid; grid-template-columns:1fr 360px; gap:0; min-height:0; }
+.pics { overflow:auto; padding:10px 16px; }
+.pics .ctx { display:block; max-width:100%; height:auto; border:1px solid var(--line); border-radius:6px; background:#fff; }
+.pics .row { display:flex; gap:12px; margin-top:10px; flex-wrap:wrap; }
+.pics figure { margin:0; }
+.pics figure img { height:380px; max-width:100%; object-fit:contain; border:1px solid var(--line); border-radius:6px; background:#fff; display:block; }
+.pics figcaption { font-size:.78rem; color:var(--muted); margin-top:2px; }
+.side { border-left:1px solid var(--line); padding:12px 14px; overflow:auto; background:#fdfcf8; }
+.side h2 { font:normal 1.4rem Georgia,serif; margin:0 0 2px; }
+.mine { font-size:.95rem; margin:6px 0 10px; padding:8px 10px; border:1px solid var(--line); border-radius:8px; background:#fff; }
+.mine .L { font:2.2rem/1 "Amiri","Noto Naskh Arabic",serif; color:var(--red); vertical-align:middle; margin:0 6px; }
+.big { display:flex; flex-direction:column; gap:6px; margin-bottom:12px; }
+.big button { font:inherit; font-size:1rem; padding:9px 10px; border-radius:8px; border:1px solid var(--line); background:#fff; cursor:pointer; text-align:left; }
+.big button kbd { float:right; font:.75rem ui-monospace,monospace; color:var(--muted); border:1px solid var(--line); border-radius:4px; padding:0 5px; background:#f7f5ef; }
+.big button.yes { background:#e8f5e9; border-color:#9ccc9f; }
+.big button.faint { background:#fff4dc; border-color:#e5c07b; }
+.big button.none { background:#f1f1f1; }
+.big button.on { outline:3px solid var(--acc); }
+.pad { display:grid; grid-template-columns:repeat(6,1fr); gap:4px; direction:rtl; }
+.pad button { font:1.5rem/1.2 "Amiri","Noto Naskh Arabic",serif; padding:4px 0; border:1px solid var(--line); border-radius:6px; background:#fff; cursor:pointer; }
+.pad button:hover { background:#f4efe4; }
+.pad button.on { background:var(--acc); color:#fff; border-color:var(--acc); }
+.pad .gap { grid-column:span 6; height:2px; }
+.side textarea { width:100%; font:inherit; font-size:.85rem; margin-top:10px; min-height:48px; }
+.nav { display:flex; gap:8px; margin-top:10px; }
+.nav button { flex:1; font:inherit; padding:8px; border:1px solid var(--line); border-radius:8px; background:#fff; cursor:pointer; }
+.hint { color:var(--muted); font-size:.8rem; }
+#help { display:none; position:fixed; inset:0; background:#0007; z-index:20; align-items:center; justify-content:center; }
+#help.on { display:flex; }
+#help div { background:#fff; border-radius:10px; padding:16px 20px; max-width:640px; }
+</style></head>
+<body>
+<div class="top"><h1>Re-check the faint red letters · 1r.2</h1><div class="prog"><i id="bar"></i></div><span id="count" class="hint"></span>
+<label class="hint"><input type="checkbox" id="skipdone"> skip signs already checked</label>
+<button id="helpb">How</button><button class="primary" id="dl">Download</button></div>
+<div id="chips"></div>
+<div class="main">
+<div class="pics">
+<img class="ctx" id="ctx" alt="the sign in its line">
+<div class="row">
+<figure><img id="dc" alt="colour-separated"><figcaption><b>new: colours separated</b> — red ink shows pink, black signs blue</figcaption></figure>
+<figure><img id="d" alt="the red layer, enhanced"><figcaption><b>new: the red layer, enhanced</b> (red dark)</figcaption></figure>
+<figure><img id="c" alt="the sign and the space above it"><figcaption>colour</figcaption></figure>
+</div></div>
+<div class="side">
+<h2 id="title"></h2>
+<div class="mine" id="mine"></div>
+<div class="big">
+<button class="yes" id="byes">Yes, that is the red letter <kbd>Enter</kbd></button>
+<button class="faint" id="bfaint">There is red here, but I can't read it <kbd>F</kbd></button>
+<button class="none" id="bnone">No red letter over this sign <kbd>N</kbd></button>
+</div>
+<div class="hint" style="margin-bottom:4px">Or it is a different letter: click it (or type it on an Arabic keyboard).</div>
+<div class="pad" id="pad"></div>
+<textarea id="note" placeholder="note (optional): e.g. the red letter sits over the next sign"></textarea>
+<div class="nav"><button id="prev">← back</button><button id="next">next →</button></div>
+<p class="hint">Keys: <b>Enter</b> yes · <b>F</b> faint · <b>N</b> none · <b>←/→</b> move · an Arabic letter key picks that letter.</p>
+</div></div>
+<div id="help"><div>
+<h3 style="margin-top:0">What to do</h3>
+<p>For each sign, look at the red ink above it (the right-hand picture shows only the red). Only red letters you can actually read should count.</p>
+<ul><li>These are only the signs you marked faint (or no red). Two new pictures separate the colours: in the first, <b>red ink is pink</b>; in the second the red layer alone is enhanced.</li><li>If my reading (top right) is the letter you see, press <b>Enter</b>.</li>
+<li>If you see a different letter, click it on the keypad. A dotless tooth (dots gone) is <b>ٮ</b>; a dotless bowl is <b>ں</b>.</li>
+<li>If there's red but it's too faint or broken to read, press <b>F</b>. If there's no red at all, press <b>N</b>.</li>
+<li>If the red letter seems to sit over a neighbouring sign rather than this one, say so in the note.</li></ul>
+<p>Your answers save as you go. Press <b>Download</b> when done (or at any point) and send the file to Claude: only the letters you confirm or pick are used; everything else comes from the sign groups.</p>
+<button onclick="document.getElementById('help').classList.remove('on')">OK</button></div></div>
+<script>
+const DATA = /*DATA*/null;
+const KEY = 'ljs51-1r2-glosses-' + DATA.stamp;
+let st = JSON.parse(localStorage.getItem(KEY) || '{}');     // id -> {v:'yes'|'faint'|'none'|letter, note}
+const save = () => localStorage.setItem(KEY, JSON.stringify(st));
+const $ = id => document.getElementById(id);
+const S = DATA.signs;
+let i = 0;
+const LETTERS = ['ا','ب','ت','ث','ٮ','ج','ح','خ','د','ذ','ر','ز','س','ش','ص','ض','ط','ظ','ع','غ','ف','ق','ك','ل','م','ن','ں','ه','و','ي','لا','ة'];
+$('pad').innerHTML = LETTERS.map(l => `<button data-l="${l}" lang="ar">${l}</button>`).join('');
+function status(s) {
+  const a = st[s.id]; if (!a || !a.v) return '';
+  if (a.v === 'yes') return 'ok'; if (a.v === 'none') return 'none'; if (a.v === 'faint') return 'faint'; return 'chg';
+}
+function chips() {
+  const rows = {};
+  for (const [k, s] of S.entries()) (rows[s.id.split('.')[0]] = rows[s.id.split('.')[0]] || []).push(`<b class="${status(s)}${k === i ? ' cur' : ''}" data-k="${k}">${s.id}</b>`);
+  // each line right to left, as on the page
+  $('chips').innerHTML = Object.entries(rows).map(([l, bs]) => `<div class="lr"><span class="ln">line ${l}</span>${bs.join('')}</div>`).join('');
+  const done = S.filter(s => status(s)).length;
+  $('bar').style.width = (100 * done / S.length) + '%';
+  $('count').textContent = `${done} of ${S.length} checked`;
+}
+function show() {
+  const s = S[i], a = st[s.id] || {};
+  const B = DATA.base || 'img/'; $('ctx').src = `${B}${s.id}_ctx.png`; $('c').src = `${B}${s.id}_c.png`; $('dc').src = `${B}${s.id}_dc.png`; $('d').src = `${B}${s.id}_d.png`;
+  $('title').textContent = `Sign ${s.id}`;
+  const g = s.gloss && s.gloss !== '?' ? s.gloss : null;
+  $('mine').innerHTML = (s.before ? `<div class="hint">Before: you said <b>${s.before}</b>.</div>` : '') + (g ? `My reading now:<span class="L" lang="ar">${g}</span>${s.conf === 'sure' ? '' : '(not sure)'}` : 'I still cannot read it: pick the letter if you can, or press F again.');
+  $('byes').disabled = !g; $('byes').style.opacity = g ? 1 : .4;
+  for (const b of document.querySelectorAll('.big button')) b.classList.remove('on');
+  if (a.v === 'yes') $('byes').classList.add('on'); if (a.v === 'faint') $('bfaint').classList.add('on'); if (a.v === 'none') $('bnone').classList.add('on');
+  for (const b of document.querySelectorAll('.pad button')) b.classList.toggle('on', a.v === b.dataset.l);
+  $('note').value = a.note || '';
+  chips();
+}
+function nextIndex(dir) {
+  let k = i;
+  for (let n = 0; n < S.length; n++) { k = (k + dir + S.length) % S.length; if (!$('skipdone').checked || !status(S[k])) return k; }
+  return i;
+}
+function answer(v) {
+  const s = S[i]; st[s.id] = Object.assign(st[s.id] || {}, { v }); save();
+  show(); setTimeout(() => { i = nextIndex(1); show(); }, 180);
+}
+$('byes').onclick = () => { if (S[i].gloss && S[i].gloss !== '?') answer('yes'); };
+$('bfaint').onclick = () => answer('faint');
+$('bnone').onclick = () => answer('none');
+$('pad').onclick = e => { const b = e.target.closest('button'); if (b) answer(b.dataset.l); };
+$('prev').onclick = () => { i = nextIndex(-1); show(); };
+$('next').onclick = () => { i = nextIndex(1); show(); };
+$('chips').onclick = e => { const b = e.target.closest('b[data-k]'); if (b) { i = +b.dataset.k; show(); } };
+$('note').oninput = e => { const s = S[i]; st[s.id] = Object.assign(st[s.id] || {}, { note: e.target.value }); save(); };
+$('helpb').onclick = () => $('help').classList.add('on');
+addEventListener('keydown', e => {
+  if (e.target.tagName === 'TEXTAREA') return;
+  if (e.key === 'Enter') { e.preventDefault(); $('byes').click(); }
+  else if (e.key === 'ArrowRight') { i = nextIndex(1); show(); }
+  else if (e.key === 'ArrowLeft') { i = nextIndex(-1); show(); }
+  else if (e.key === 'f' || e.key === 'F') answer('faint');
+  else if (e.key === 'n' || e.key === 'N') answer('none');
+  else if (LETTERS.includes(e.key)) answer(e.key);
+  else if (e.key === 'ى') answer('ي');
+});
+$('dl').onclick = () => {
+  const out = { what: '1r.2 (f. 1r): red glosses checked by the reader', build: DATA.stamp, saved: new Date().toISOString(),
+    signs: S.map(s => { const a = st[s.id] || {}; return { id: s.id, claude: s.gloss, claude_conf: s.conf, answer: a.v || null,
+      letter: a.v === 'yes' ? s.gloss : (a.v && !['faint', 'none'].includes(a.v) ? a.v : null), note: a.note || null }; }) };
+  const b = new Blob([JSON.stringify(out, null, 1)], { type: 'application/json' });
+  const x = document.createElement('a'); x.href = URL.createObjectURL(b); x.download = 'ljs51-1r2-glosses-recheck.json'; x.click();
+  setTimeout(() => URL.revokeObjectURL(x.href), 2000);
+};
+if (!Object.keys(st).length) $('help').classList.add('on');
+show();
+</script>
+</body></html>

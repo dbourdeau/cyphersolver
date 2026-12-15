@@ -1,0 +1,34 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+L003	[X]	{[X]}	#	no-value
+L003	3,14 1,19 7,3 2,7 4,11 3,17	unsirs	uns[e]rs	marked
+L003	1,16 3,14 1,4 1,3 2,9 2,7 1,1 1,19 7,5 3,3	mutationns	mutatio[ne]s,	marked
+L004	3,11 1,15 7,1 [X] 1,2 3,5 3,7 7,18 7,8 4,12	col{[X]}ventum	co[n]#ventum	unread
+L004	7,6 7,13 3,11 3,14 3,16 3,4 7,5 1,16	secundnm	secund[u]m	marked
+L004	4,14 5,6 6,4 6,18 3,11 4,3 6,2 6,14 7,18 5,2 1,3 2,21	connciertiam	con[s]ci[ent]iam	marked
+L004	7,3 1,1 1,10	sol	so[ll]	marked
+L004	1,13 1,15 2,6 2,1 2,4 3,7 3,4 3,5	folgende	folgende[n]	marked
+L004	7,8 7,14 7,9 [X] 6,5 3,11 3,12 4,2	urs{[X]}ache	urs#ache[n],	unread
+L004	6,4 6,3 4,14 4,15	nich	nich[t]	marked
+L004	6,8 3,11 3,12 2,11 [X] 1,7 1,5 7,9 [X] 5,17	sche{[X]}rts{[X]}s	sche#rts#s	unread
+L004	5,3 5,7 5,2 4,4 2,1 2,2 3,7	bdingen	b[r]ingen,	marked
+L004			#	added
+L004	4,18 6,15 6,5 2,9 7,4	statu	statu[s]	marked
+L004	[X] 8,3	{[X]}x	#x	unread
+L004	1,11 1,10 1,18 3,11 7,18 7,2 6,6 [X] 6,21 4,22	elector{[X]}um	elector#um	unread
+L004	4,12 7,16 6,14 5,13 5,14 5,17	morbds	morb[u]s	marked
+L004	1,13 1,14 1,8 [X] 3,3	fra{[X]}s	fra#s	unread
+L004	3,11 7,2 7,5 7,6 5,10 7,1 4,3 4,6 4,18	consrliis	cons[il]iis	marked
+L004	7,3 7,4 5,4 5,7 5,12 5,14 5,6 [X]	subdido{[X]}	subdi[t]o#	unread
+L004	3,3 7,4 5,4 6,9 5,12 5,14 1,1 2,12 4,16 4,12	subdidorum	subdi[t]orum	marked
+L004	[X]	{[X]}	#	no-value
+L004	4,1 4,2 1,13 6,2 4,14 2,9 3,14 3,1	defectul	defectu[s]	marked
+L004	1,13 3,10 3,14 3,5 3,1 4,3 1,4 1,3 [X] 7,18 6,3 6,8	fiuelita{[X]}tis	fi[d]elita#tis	unread
+L004	3,3 7,4 5,3 5,7 5,2 1,4 1,1 1,7 7,4	subditoru	subditoru[m]	marked
+L004	2,12 2,9	rt	[e]t	marked
+L004	1,1 1,15 1,19 2,16 2,19	oonia	o[m]nia	marked
+L004	5,3 3,5 3,3 3,11 3,12 3,2 1,13 1,17 1,18 1,19 2,3 2,4 2,5 2,9	beschafmenheit	beschaf[f]enheit,	marked
+L004	6,16 6,22	zn	z[u]	marked
+L004	5,3 6,2 1,13 1,3 1,7 1,6 1,19	befaren	befa[h]ren.	marked
+L006	5,2 5,6 4,4 7,2 6,6 7,4 1,16	ionorum	[b]onorum	marked
+L006	4,1 4,3 1,2 2,5 7,7 3,6 5,6	diviaio	divi[s]io	marked

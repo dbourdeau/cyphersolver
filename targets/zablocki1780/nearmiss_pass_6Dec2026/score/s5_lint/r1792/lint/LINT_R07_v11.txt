@@ -1,0 +1,10 @@
+# AI work (Claude Opus 5.5, for Malcolm McBratney), not checked by a person. lint_1792_v11.py v1.1
+# reading readers/batch2/READING_R07.md; copy inputs/copies/CIPHER_No261.txt; key inputs/key_v8.tsv
+words 323 (split words joined); groups 413 (punctuation 30); N3 groups 2
+first-pass alignment: FAILS at word 206 of 323, line L20: gazette qui paroî[t] sous titre [?die] neue Zeitung
+missing lines: 0 
+banned forms: 0 
+corrections (word -> [?word], letters unchanged): 1
+  L20	gazette
+after corrections: whole piece aligns
+LINT CLEAN

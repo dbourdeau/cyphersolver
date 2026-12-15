@@ -1,0 +1,21 @@
+# UNITÉ 103v.11
+
+## Record chains_all.json : 103v.11
+- style: "numeral- and letter-like glyphs: 8 (= ha'), 6-hook (= waw), y-loop (= nun), o (= alif), triangle (= lam-alif, one sign), ٣ with curled arms (= mim), ٤٤ (= ra'), φ (= ta'), ٨ (= 'ayn), T (= shin), loop-9 (= fa'/ba'), H (= ya'), ط-hook (= ha'), L on a stem (= qaf), 4 (= lam), V (= sin), crossed 4 (= jim), dotted ٢ (= dad), U (= dal), Y-loop (= kha'); divider = three dots"
+- red_gloss: false
+- technique_note: "103v l.10 (introduction): وكتب لي رفيقه محيي الدين عبد القادر ('and his companion Muhyi al-Din 'Abd al-Qadir wrote to me'; no formula). 104r l.3-6, exactly: فحللته سريعا بحضورهما مع غرابة الفاظه وتشابهها / وجعله اللام الف حرفا واحدا وليس القاعدة كذلك / لكني كنت قد سمعته وهو من ابيات قصيدة لعمرو / بن حلزة اليشكري [two words smudged, not read] ('I solved it quickly in the presence of the two of them, despite the strangeness of its words and their resemblance; he made lam-alif one letter, which is not the rule; but I had heard it, and it is from verses of a qasida by 'Amr b. Hilliza al-Yashkuri ...'). l.9: والبيتان المترجمة ('and the two enciphered verses [are]'), which marks l.10-11 (not l.7-8) as the plaintext."
+- notes: "The other verses on 104r (l.7-8 يا من الايام مغتربها ما رايتا قط دهرا ما يخون / والملمات فما اعجبها للملمات ظهور وبطون, and after وبعدهما, l.13 لا تكن محتقرا شان امرء ربما كان من الشان شؤون) are context from the same poem, not enciphered. Large stain at the top of 104r over l.1 left (signs legible); l.6 end smudged."
+- fit_check: "fits exactly with the compiler's rule: 63 signs = 65 letters less two lam-alif ligatures each on one sign (الامر, الا); 17 groups = 18 words less one (سخنت منه written as one group). Group by group 3,4,3,2,4,4,4,2,5 / 4,3,4,4,4,2,7,4. Read through: 8 = ه (هون x2, هونت, راحة, سيهون, منه), y = ن (هون, هونت, سيهون, عيون x2, سخنت, منه), ٨,H,6,y = عيون twice identically, triangle = لا (الامر, الا)."
+- answered: "yes"
+- plaintext.text: "هون الامر تعش في راحة قلما هونت الا سيهون / ربما قرت عيون بشجى مرمض قد سخنت منه عيون"
+
+## Ligne keys_eye/REPORT.md
+| 103v.11 | 63 | 65 | 63 | 21 | 7 | 100.0% / 100.0% (56 occ.) | n/a | consistent: each repeated shape takes one letter. |
+
+## keys_eye/103v.11.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 63
+- letters: 65
+- measures: {"signs_total": 63, "letters_total": 65, "aligned_pairs": 63, "shapes": 21, "singleton_shapes": 7, "repeated_occurrences": 56, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "consistent: each repeated shape takes one letter."
+- notes: "The upright triangle represents لا twice, making 63 letter-signs for 65 letters. A three-dot separator is visible immediately left of the pierced ت sign at the end of سخنت, contrary to the earlier group count: منه is a separate group. A second boundary is preserved across the leaf turn: قرت begins with two signs at the far left of 103v.13 and finishes with the pierced bead opening 104r.1. The two occurrences of عيون are identical. No red gloss."

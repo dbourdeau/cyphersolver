@@ -1,0 +1,150 @@
+# ÖNB Cod. 1134, canvas 187 (fol. 89r) and 188 (fol. 89v): reading with cribs
+# Crops: work/r187/L<nn>_<k>.png, work/r188/L<nn>_<k>.png (thirds k=0,1,2; blue channel, 2.8x, from img/max masters),
+# zooms work/r187/z*.png. Line numbers count text lines from the top (40 on 89r). Line y (master px, left third):
+# 89r: 264,341,425,487,574,650,718,787,850,931,996,1093,1145,1224,1316,1398,1462,1529,1623,1693,1766,1832,1910,1985,
+#      2070,2157,2234,2317,2395,2491,2585,2666,2751,2813,2908,2978,3037,3101,3171,3248
+# Format: c187 Lnn | transliteration (key values; ? = sign seen, value unsettled; [x] doubtful; ~ macron/superscript;
+#   9 = con; 4 = et; ' = other abbreviation mark) | reading | English | confidence | crib
+# Word marks in the reading: plain = confirmed letter by letter against the crib; {x} = differs from crib or a letter
+#   not confirmed; [..] = unreadable. Confidence is for the line as a whole.
+# Cribs: work/crib89/nomina_isidore.txt (Isidore, Etym. VII.1-3, the source of the names list), ramus_florens.txt.
+
+c187 L01 | Q~ :tacta 9cepist[i]. [u]~go manens pepe[r]isti. deu~ atq~ ho:~e. Pura | Que intacta concepisti, virgo manens peperisti deum atque hominem. Pura ... | "who untouched conceived, remaining a virgin bore God and man. Pure ..." | high | crib: ramus_florens (all 9 words of the antiphon's end confirmed; the last letters of "concepisti" are crowded; "Pura" starts a new item)
+c187 L02 | u~[g]o:r ?er~auit. Dau:tt? :a | :acob 4 ra[d]:8 dau:t. m? | ?ndu:?la gr~a. [P]a?q~ | [..] {Iacob} et radi{x} David [..] gratia [..] | "... Jacob, and the root of David ... grace ..." | low | crib: none (Iacob, dauit = David, gr~a = gratia read; radix from r-a-d-i + x-like 8; the rest unread)
+c187 L03 | ?d?? ??? ?a?t. 4? ?a??? ??b?: | ?b:?ra? ;??lah ?t?. ?? | ?leo mu~d: ?par ma?a. | [..] mundi [..] | "... of the world ..." | low | crib: none (only mundi = m-u~-d-i read)
+c187 L04 | P:d:?o:t mo?t~ P:a. :t?o | ?o??a ?~??~ glo?:a pa?:? | :t ?~?:??a?? ?ta??. ?e?o: | [..] Pia [..] glo{r}ia pa{tr}i(?) [..] | "... holy(?) ... glory to the Father(?) ..." | low | crib: none (a doxology "Gloria patri ..." is a guess from glo?ia + pa?i; not confirmed)
+c187 L05 | uasse s:s so?a?o. 4 p~??a ?? | ?sea 8aud:u~ am~. [gap] | ?c ss~ d: no~:a. el. elo) | [..] et [..] gaudium. Amen. || {H}ec s{un}t d{ec}i(?) nomina: El. Elo- | "... and ... joy. Amen. || These are the [ten?] names: El, Elo(i) ..." | mid | crib: nomina_isidore (gaudium amen read; then the Isidore list: El confirmed; "d:" is d + i, either dei or decem (Isidore: "decem nomina ... quibus apud Hebraeos Deus vocatur"))
+c187 L06 | eloe. sabaoth. el:on. e[s]erieie. ado?a). :a. tet~g~mmaton. sadai: | -i. Eloe. Sabaoth. Elion. E{s}erieie. Ado{n}a{y}. Ia. Tetragrammaton. Sadai. | "(El)oi, Eloe, Sabaoth, Elion, Eser-eie (I am who am), Adonai, Ia, Tetragrammaton, Saddai" | high | crib: nomina_isidore (Isidore's ten Hebrew names in order, all ten present across L05-L06; "Eserieie" = Jerome's spelling "Esereieie" for Isidore's "Eie"; in Adonay the n-sign has a descender and the final sign is ")")
+c187 L07 | ?th. te8ra?ebor. ?~e?~. 8 ?~ | ?~? ?~?. :effab:l:s. :mo?tal | :s. :corrupt?b:l:s. :9muta- | [..]. [..]. [..]. [..]. Ineffabilis. Immortalis. Incorruptibilis. Incommuta- | "... ineffable, immortal, incorruptible, unchange-" | mid | crib: nomina_isidore (ineffabilis VII.1.16, inmortalis, incorruptibilis, incommutabilis VII.1.18 confirmed, n of in- by superscript; the first 4-5 groups unread: "te8ra?ebor" is not a name in Isidore)
+c187 L08 | -b:s. et~e. :n:tu~ 4 f:ne~. s~?p:te. | :mmutab:l:s. :u:s:b:l:s. :p?ss:b:l:s. | ?:?. :corpal. :mm~s. p- | -bilis. Eter(nus). Initium et finem. Sempite(rnus). Immutabilis. Invisibilis. Impassibilis. [..]. Incorporal(is). Inmens(us). Per- | "eternal, beginning and end, everlasting, unchangeable, invisible, impassible, [simple?], incorporeal, immeasurable, per(fect)" | mid | crib: nomina_isidore (VII.1.18-30 in order; immutabilis, invisibilis, impassibilis letter by letter; eternus, initium, finem, sempiternus, incorporalis, inmensus abbreviated and partly confirmed; one group (simplex?) unread)
+c187 L09 | -fc~o. p?o~. c~ator. oc~l~. aur:s. | ?ala s~p cherub:n. o:p?s. | [gap] ∂ ??o ?~:. q~ . :?s. | -fectus. [..]. Creator. Oc{u}l{us}. Auris. [..] s{u}p{er} Cherubin. O{mni}p{oten}s(?). || [..] | "perfect, ..., creator, eye, ear, ... above the Cherubim, almighty(?) ..." | mid | crib: nomina_isidore (VII.1.31-39: perfectus, creator, oculus, auris, "sedere super Cherubin"; "?ala" (sedens?) and the groups after the gap not read; "q~" may be qui)
+c187 L10 | messias. S~o?her. saluator. | -tor. re8. e~manuel. u:a. | omou?u~. o?omo?s:on. | Messias. Sother. Salvator. Rex. Emmanuel. Via. [..]. Omousion(?). | "Messiah, Saviour (Greek), Saviour, King, Emmanuel, Way, ..., of one substance(?)" | high | crib: nomina_isidore (VII.2.6-14; messias, saluator, emmanuel letter by letter; Sother with a capital S and superscripts; Rex and Via are not at this point in Isidore; "omou?u~" not read, "o?omo?s:on" taken as (H)omousion)
+c187 L11 | ??ba. omo?s:on. os. mor. | u~:tas. u:ta. :mago. manus. d:t- | -?e8t~. b~b?:su~. :u9. | [..]. Omo{e}usion. Os. {Ver(bum)?}. Veritas. Vita. Imago. Manus. Dex{t}era(?). Brac{h}ium(?). {Virtus?} | "... of like substance, Mouth, Word(?), Truth, Life, Image, Hand, Right hand(?), Arm(?), Power(?)" | mid | crib: nomina_isidore (VII.2.16-24 in order: Homoeusion, Os, Verbum, Veritas, Vita, Imago, Manus, Dextera, Brachium, Virtus; veritas, vita, imago, manus letter by letter; "mor" for Verbum differs; dextera, brachium, virtus only by length and first letters)
+c187 L12 | sap~:a. spl~dor. lu~m~. lu8. sol. | o?:e~s. fo~s. al?a 4 ω. p~m9 4 | nou:ss:m9. med:ator. | Sap{ient}ia. Spl{en}dor. Lumen. Lux. Sol. Oriens. Fons. Al{ph}a et ω. Primus et novissimus. Mediator. | "Wisdom, Splendour, Light, Light, Sun, Dawn, Fount, Alpha and Omega, the First and the Last, Mediator" | high | crib: nomina_isidore (VII.2.24-29 in Isidore's order, all 12 names; F's "Saluator" here is Splendor, F's "Flos" is Fons (o with superscript n); Lux has x = the 8-like sign; ω written as a Greek omega)
+c187 L13 | Pa~cl?e. :~te~cesso~. spo~s9. a~?el' | m:ss9. h~o. p~ph~a. sacerdos. | pastor. ma?st~. naz- | Paracl{etus}. Intercessor. Sponsus. Angel{us}. Missus. Homo. Prop{he}ta. Sacerdos. Pastor. Ma{gi}st{er}. Naza- | "Advocate, Intercessor, Bridegroom, Angel, Sent one, Man, Prophet, Priest, Shepherd, Master, Naza(rene)" | high | crib: nomina_isidore (VII.2.30-36, every name in order; F's "i?censor" = intercessor, "sal9" = sponsus, "a..s mi??9" = angelus missus; sacerdos and pastor letter by letter)
+c187 L14 | -?e9. nazare~9. s~cs. mu~d9. pa~:s. | caro. u:t:s. flos. u:a. ost:u~. | mo~s. p?t~. lap:s an- | -ren{us}. Nazareus. S{an}c{tu}s. Mundus. Panis. Caro. Vitis. Flos. Via. Ostium. Mons. P{e}t{ra}. Lapis an- | "-rene, Nazarite, Holy, Pure, Bread, Flesh, Vine, Flower, Way, Door, Mountain, Rock, (corner)stone" | high | crib: nomina_isidore (VII.2.36-39 in order: "Nazareus ... sanctus sive mundus. Panis, quia caro. Vitis ... Flos ... Via ... Ostium ... Mons ... Petra ... Lapis angularis"; panis, caro, vitis, flos, via, mons, lapis letter by letter; F's "pat(er)" = petra)
+c187 L15 | -gular:s. ?ue? p?:ab?r. p?o?. | lap:s offens:on:s. pet~ | sca~dal:. fu~dame~tu~. a8~9. | -gularis. [..]. [..]. [..]. Lapis offensionis. Pet{ra} scandali. Fundamentum. Agnus. | "(corner)stone, ..., stone of stumbling, rock of offence, foundation, Lamb" | high | crib: nomina_isidore (VII.2.39-42: angularis, lapis offensionis, petra scandali, fundamentum, agnus; F's "sin-gularis" is an-gularis; three short groups between angularis and lapis offensionis unread, not in Isidore)
+c187 L16 | ou:s. ar:es. ed9. u:tul9. leo. s~pe~s. | u~m:s. a8la. [gap] ∂ sp~u~ | sco. p~ocede~s. pa~cl:t: | Ovis. Aries. {H}edus. Vitulus. Leo. Serpens. Vermis. Agla. || De spiritu sancto. Procedens. Paraclit{us}. | "Sheep, Ram, Kid, Calf, Lion, Serpent, Worm, AGLA. || Of the Holy Spirit: Proceeding, Paraclete" | high | crib: nomina_isidore (VII.2.42-43 in order; Agla replaces Isidore's Aquila; then the heading of VII.3 "De spiritu sancto" and its names; ovis, aries, vitulus, leo, agla letter by letter; Hedus = Isidore's Haedus, missed by F)
+c187 L17 | ?ac?:s. sept~form:s. d?s. | do~u~. d:g:t9. car:tas. gr~a. | columba. :g~:s. aq~a. ?e- | [..]. Septiformis. [..]. Donum. Digitus. Caritas. Gratia. Columba. Ignis. Aqua. [..]- | "..., Sevenfold, ..., Gift, Finger (of God), Love, Grace, Dove, Fire, Water ..." | high | crib: nomina_isidore (VII.3.13-27 in order; F's "dignus" is Digitus, F's "d(eu)s d(omi)n(u)s" are one group + Donum; columba, caritas, digitus letter by letter; aq~a with the q-sign)
+c187 L18 | ?ac?. u:s:b:l:s ÷. aq~ sp~s | :u:s:b:l:s. u~ct?o~. | [gap] ∂ t~:n:tate. t~:n:tas. pat~ ?:?~ | [..] visibilis est, aq{ua} sp{iritu}s invisibilis. Unctio. || De trinitate. Trinitas. Pat{er} [..] | "... (the water of the sacrament) is visible, the water of the Spirit invisible. Anointing. || Of the Trinity: Trinity, Father ..." | mid | crib: nomina_isidore (VII.3.28 "aqua sacramenti visibilis est: aqua Spiritus invisibilis est", VII.3.29 unctio, VII.4 heading "De trinitate" and "Pater ... trinitas"; the first group (sacramenti?) unread)
+c187 L19 | ?:b?9. ?~s. do?s. o:p?s. :mmuta | b:l:s. :mo?tal. pat~. f:l9. sp~s | s~cs. :ge~:t9. ge~:t9. p- | [..]. De{u}s. Do{minu}s. O{mni}p{oten}s. Immutabilis. Immortal(is). Pater. Filius. Sp{iritu}s s{an}c{tu}s. Ingenitus. Genitus. Pro- | "..., God, Lord, Almighty, Unchangeable, Immortal, Father, Son, Holy Spirit, Unbegotten, Begotten, Pro(ceeding)" | high | crib: nomina_isidore (Isidore VII.4.5-6 exactly: "Deus, Dominus, Omnipotens, Inmutabilis, Inmortalis ... Pater et Filius et Spiritus sanctus, Ingenitus et Genitus et Procedens"; immutabilis, pater, ingenitus, genitus letter by letter)
+c187 L20 | -cede~s. ?b?s. uo?e. u?se. )t: | -?a. t~ ?:?ot?nss. t. :::. p?oo | ?t: t: ... | -cedens. [..]. [..]. [..]. [..] ... iii ... | "-ceeding. ... three(?) ..." | low | crib: nomina_isidore (procedens confirmed; the rest may be VII.4.11 "una ousia ... tres hypostases ... tres personas", read only as shapes: "uo?e"/"u?se" (usia?), ":::." = iii (tres?), "p?oo.." (persone?); not confirmed)
+c187 L21 | ??l:na ?~etoss. ?~el:. a?o8- | -?sel:. thuo?: po?a?ta?s. | p?o:pa?. ?u?a?oas. ?oo:: | [..]. [..]. [An]geli. Archangeli. Thron{i}. Po{test}at{e}s. P{rinci}pa{tus}. [..]. [..] | "..., Angels, Archangels, Thrones, Powers, Principalities, ..." | low | crib: nomina_isidore (the nine orders of angels, Isidore VII.5.4, are expected here because L22 ends with Cherubin, Seraphin; only the shapes fit: "a?o8-|-?sel:" = archangeli, "thuo?:" = throni; not confirmed letter by letter)
+c187 L22 | che?ub:n. se?aph:n. [gap] ∂ p~e8u~ | ?o8~ uerbo. med:c~ c?o? | ... | Cherubin. Seraphin. || [..] verbo [..] | "Cherubim, Seraphim. || ... by the word ..." | mid | crib: nomina_isidore (Cherubin and Seraphin confirmed, end of the nine orders, VII.5.4; a new item begins after the gap, not identified; "uerbo" read)
+c187 L23 | ?u~? a8??~s :? tal?a ?l ?o?? | ?o?~ ?el?a 4 9cep:t :dua?a | ue? ?s9 ?a?:?? p:llar | [..] et concepit [..] | "... and conceived ..." | low | crib: none (only "concepit" = con + c-e-p-i-t read)
+c187 L24 | pr?b?ar :?ua?a~. 4 9 ?d?? | ?ma ?u:t da? u?a. 4 ?a?- | -?ha? u?ta p:?l? | [..] et [..] | "... and ..." | low | crib: none (not identified)
+c187 L25 | (not worked) | [..] | | unread | crib: none
+c187 L26 | ?a?:?a? 9 a?~ ?a?t. 4 pp?u~ | ?u~ med:c:na d~?. fel:c:ta?h | ?a? uas ?? p:?:? ... | [..] medicina d{e}i [..] | "... medicine of God ..." | low | crib: nomina_isidore? ("medicina Dei" is Isidore's gloss on Raphael, VII.5.13; the sentence around it is not Isidore's and not identified; "medicina" confirmed, d~i abbreviated)
+c187 L25 | (not worked this pass) | [..] | | unread | crib: none
+c187 L27-L40 | (not worked this pass; the earlier pass B read "peperisti mundo", "O virgo ... fili-" (l. 41 of its count, y≈3373 in the 3196-px image) and "O mater" (last line); C read "Ecce", "aduers[e]" tentatively at l. 27; none re-checked here) | [..] | | unread | crib: none (see Contents: these lines are not Isidore's list)
+
+# Canvas 188 (fol. 89v). Line y (master px, left third): 327,421,484,547,620,692,769,821,919,986,1063,1134,1212,1283,1354,
+#   1432,1495,1551,1620,1735,1803,1880,1957,2015,2084,2150,2221,2350,... (the left-band peaks miss a line near 1680 and one near 2290;
+#   line numbers below follow the full left-half peak list 328,402,482,547,620,692,770,839,928,987,1057,1133,1218,1281,1359,1433,1491,1551,1609,1685,1736,1824,1889,1957,2040,2092,2172,2237,2313,2394,2468,2523,2596,2677,2782,2870,2919,2994,3053,3139,3214 = 41 lines; g1880 = L23, g1957 = L24, g2030 = L25, g2100 = L26; renumbered from the first version of this file). The page is fainter than 89r
+#   and the right third runs into the gutter shadow. Crops: work/r188/L<nn>_<k>.png, half-line crops work/r188/g<y>a/b.png (2.1x).
+c188 L01 | hu:s so?~u~ t~. s~? ?~?a hu?~. F?t ?s?r? mat~ ?e?at- | -?nt?. :?~: u?ce ... | huius [..] [..] mat{er} [..] | "... of this ... mother ..." | low | crib: none (only the shapes; "hu:s" = huius?, "mat~" = mater)
+c188 L02-L20, L22 | (not worked this pass; pass C read "O maria mater pia" on l. 2, "Salue mater ..." on l. 4; not re-checked) | [..] | | unread | crib: none (no printed text found for "O Maria mater pia ..." in this sequence)
+c188 L21 | uas?:? u~go ?dar | ?. 4l 8 ?ell~? sal?:? ?. ? | ?? mu~d: ?al?tis. | [..] virgo [..] et [..] mundi salutis(?) | "... virgin ... of the salvation of the world(?)" | low | crib: none (u(ir)go with the dot sign, mundi = m-u~-d-i read)
+c188 L23 | sal?at:t. ?? ?~ :: mat~ ?a?a??t. G- | -aude mat~ p:etat:s. Gaude ?a?? ... | [..] mater [..]. Gaude mater pietatis. Gaude [..] | "... Rejoice, mother of mercy. Rejoice ..." | mid | crib: none (Gaude-series; "Gaude mater pietatis" letter by letter: G-capital a u d e, m a t + er-mark, p i e t a t i s)
+c188 L24 | -?:tat:s. Gaude ?o??oa ??:tat:s. G- | -aude u~go castitatis. Gaude ?ma ... | [..]-itatis. Gaude [..] [..]-itatis. Gaude virgo castitatis. Gaude [..] | "... Rejoice ... Rejoice, virgin of chastity. Rejoice ..." | mid | crib: none (virgo with the dot sign; c-a-s-t-i-t-a-t-i-s read)
+c188 L25 | -?o:tat:s. P~ m~?:t tue p:etat:s. | me 9me~do tue? cl~:tat:s. u? ... | -{b}onitatis(?). Per merit{a} tue pietatis me commendo [..] claritatis [..] | "... By the merits of your mercy I commend myself ... of brightness ..." | mid | crib: none ("tue pietatis", "me commendo" (con-sign + m-e-n~-d-o) and "claritatis" read; "Per merita" with abbreviation marks, the a not seen)
+c188 L26 | ?ar ?:?a?. O u~go ?: p:??ss:ma | ?. ?? ma p:a. ?uta ?:t?ta ?: ? me ... | [..]. O virgo [..] pi{i}ssima [..] pia [..] me [..] | "... O virgin ... most holy(?) ... gracious ... me ..." | low | crib: none ("O virgo" read; "piissima" only from p-i-?-s-s-i-m-a)
+c188 L27-L41 | (not worked this pass; from about here the recipe/charm items with ℞ return, pass B) | [..] | | unread | crib: none
+
+# ---- Pass 2 (8 Dec 2026): the coordinator's steps 1-3. Crops: 89r work/r187/h<y>a/b.png; 89v work/r188/v<nn>a/b.png
+# (2.0x half-lines), w<nn>.png (both halves at 1.2x), x28a/b/c.png (3x). Y-fork = final s and recipe-hand d = long
+# stroke with small foot were applied; neither produced a new secure word on these lines.
+
+c187 L01-L05 (step 2) | see L01-L05 above | no change | | low | crib: tried "Ramus florens" (its end is L01, confirmed; nothing follows it in Denis's quotation), "Stirpe Maria regia", "Ave stella matutina", "Hodie egressa est virga de radice Iesse", "Radix Iesse"/"Virga Iesse floruit" antiphons, web searches for Iacob + radix David + gratia: none aligns with L01 "Pura ..." to L05 "gaudium. Amen". Only Iacob, David, gratia, mundi, gaudium, Amen stay read.
+c187 L22-L40 (step 1) | (h<y>a/b crops viewed) | no Isidore alignment | | low | crib: isidore_etym7_full.txt VII.5.6-VII.6 tested in order. The archangel glosses (Gabriel "fortitudo Dei", Michael "Quis sicut Deus", Raphael "curatio vel medicina Dei", Uriel "ignis Dei") and the VII.6 Hebrew names with their meanings do not fit: no Gabriel/Michael/Uriel, no "fortitudo", "ignis", "quis sicut" shapes; "medicina d(e)i" (L26) lacks Isidore's "curatio vel" and stands in a non-Isidore sentence ("fel:c:ta?h", felicitas?); "concepit" (L23) is not in VII.5, and in VII.6 only at 6.27 (Moab), far out of order. The block is a separate Marian/charm prose text.
+c187 L25 | (shapes only, not resolved) | [..] | | unread | crib: none
+c187 L27 | (pass C: "Ecce", "aduers[e]") not confirmed | [..] | | unread | crib: none
+c187 L28-L30 | shapes only; recurring "p:llar"/"pistar" word shape (also L23) | [..] | | unread | crib: none (the word recurs three times; not matched to any lexicon word)
+c187 L31 | + ... | (cross) [..] | "(sign of the cross) ..." | low | crib: none (a "+" opens the line: a charm item begins here)
+c187 L32-L38 | shapes only; "·:·" separators | [..] | | unread | crib: none
+c187 L39 | ... pep~:st: mu~do ... | [..] peperisti mundo [..] | "... you bore to the world ..." | mid | crib: none (p-e-p + er-mark + i-s-t-i, m-u~-d-o read; the line is Marian like L01, "que ... peperisti mundo salvatorem"? not found in print)
+c187 L40 | O mat~ ... | O mater [..] | "O mother ..." | mid | crib: none (O + m-a-t + er-mark)
+
+c188 L02-L19 (step 3, Marian block) | shape-level only. Seen: L02 "?a? ??z??? ??t g?o?:a?. ∂ ua?:z ... u~:l: ... z ?a ?:?:9" (a ...-us at the end); L03 "?? ?a ??z?a ?a?: ??? ? ?a?a??: ... ∂?:? ?a?? ... :??? z?"; L04 "?a?t ∂ ?a??:o. ?? :u?a? ?? ?o. ... ?o?zo?f u:?:z ... ?a?:?"; L05 "O ?o?f. O ?o?: :?a?ha? ... ?ahar. za ?a ..."; L06 "... ma?a ?obe?s :?a?a. u ?o??"; L07 "... O ?? ... ?a?a?a?z. V? ..." | [..] O [..]. O [..] [..] | "O ... O ..." | unread/low | crib: none. The O-salutation form (L05: two "O" + word groups ending in points) fits a litany or "O"-prayer; pass C's "O Maria mater pia" (L02) and "Salue mater" (L04) were not confirmed: in L02-L04 I find no M-a-r-i-a and no s-a-l-u-e letter by letter. Gaude crib search (step 3): Analecta Hymnica via Cantus Index (AH 10.99 "Gaude Maria mater", sequence; "Gaude flore virginali" AH 31.189 with "Gaude mater miserorum", "Gaude pia mater Christi"), the Septem/Quinque gaudia ("Gaude virgo mater Christi"), DIAMM "Gaude virgo ... Mater ergo pietatis": none carries the -tatis series of L23-L25 ("Gaude mater pietatis ... Gaude virgo castitatis ... claritatis"). Not identified.
+c188 L20 | shapes only | [..] | | unread | crib: none
+c188 L22 | shapes only | [..] | | unread | crib: none
+c188 L27-L41 (step 3, recipes, read plainly) | L27 "?:t:t. ?u?? ?ʒooa ?u?ut:t. ?l?t | ... 9?∂ m:la:t:t. R? ∂u?a ..." ; L28 "?a?ʋa. ?e :5a ?e?a ?anae. | ?adr ana: ?ana ?(c)anae ana." ; L29-L30 "... 8 ?ʒ?a ∂?a?? 8 ... | ... 4 ?:4 ..." ; L31 "?ʋ∂a ?u?o? ?a 8 ... | ... 4 ?u:? ?a? ... a~." ; L32 "... | 8 ?o? u ?u∂a 8 ?:??: 4 ?uo?a. a~" ; L33-L34 "... 8 ?o:∂ ... | ... 4 ?a? ... ∂ ... a~ .:." ; L35 "?a ?a? ?a? z.:. ∂??t?ea 4 ?:? | ... ?ʋ?a 4 ?u?e. a~." ; L37 "?a ?u?a ?ʋa?ot. g?z | ... ?a ma? ?a? g?zatiar(?) ..." ; L39 "... ?uo?a 4 ?uo? | ... 8 ? 8?ora? zeg:?a? ..." ; L41 "?5a gu:5e. a~." (last line) | [..] et [..] ana [..] et [..] | "... and ... in equal parts(?) ... and ..." | low | crib: lex_recipes.txt (only "et" (the 4-sign, 2-3 per line) and a repeated Z-u-u group = "ana" (L28, four times: Z = a, ʋ = n) fit; no ingredient name, no "recipe", "vino", "aqua", "bibat" confirmed letter by letter). Items end with a point and a superscript-marked "a~" (L31, L32, L34, L35, L41), an item-closing formula (amen? ana?) repeated as in the 86v recipes. Two 8-shaped signs open groups (x/o/g ambiguity) and block most words.
+
+## Contents
+
+- 89r L01: end of the antiphon "Ramus florens et onustus ... Que intacta concepisti, virgo manens peperisti deum atque
+  hominem" (begun 88v l. 40). Crib: Denis 1795's quotation (work/crib89/ramus_florens.txt). No online edition was found.
+- 89r L01 ("Pura ...") - L05 (to "gaudium amen"): a short Marian item, not identified (Iacob, David, gratia, mundi read).
+- 89r L05 ("Hec sunt d(ec)i(?) nomina") - L22 (to "Cherubin. Seraphin."): **an excerpt of Isidore, Etymologiae VII.1-5,
+  the names only, in Isidore's order**: VII.1 the ten Hebrew names (El, Eloi, Eloe, Sabaoth, Elion, Eser-eie, Adonai,
+  Ia, Tetragrammaton, Saddai) and the attributes (ineffabilis ... creator, oculus, auris, super Cherubin, omnipotens);
+  VII.2 De filio dei (Messias, Sother, Salvator ... Mediator, Paracletus, Intercessor, Sponsus, Angelus, Missus, Homo,
+  Propheta, Sacerdos, Pastor, Magister, Nazarenus, Nazareus, sanctus, mundus, Panis, Caro, Vitis, Flos, Via, Ostium,
+  Mons, Petra, Lapis angularis, Lapis offensionis, Petra scandali, Fundamentum, Agnus, Ovis, Aries, Hedus, Vitulus,
+  Leo, Serpens, Vermis), with **Agla** put in place of Isidore's Aquila; the heading "De spiritu sancto" and VII.3
+  (Procedens, Paraclitus, Septiformis, Donum, Digitus, Caritas, Gratia, Columba, Ignis, Aqua, "visibilis est ...
+  invisibilis", Unctio); the heading "De trinitate" and VII.4.5-6 (Deus, Dominus, Omnipotens, Immutabilis, Immortalis,
+  Pater, Filius, Spiritus sanctus, Ingenitus, Genitus, Procedens); then VII.5.4 the orders of angels ending "Cherubin.
+  Seraphin." Reference: Isidore, Etym. VII.1-5 (W. M. Lindsay ed., Oxford 1911; Latin text from LacusCurtius,
+  https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Isidore/7*.html, saved in work/crib89/isidore_etym7_full.txt).
+  The earlier passes took this for an Oratio Leonis / "72 names" charm list; the order shows it is Isidore, copied as a
+  name list (the protective use is suggested only by "Agla"). Two Rex/Via items and a few unread groups (L07 start,
+  L15 three groups) are not in Isidore.
+- 89r L22 (after a gap) - L40: prose items, not identified. "medicina d(e)i" (L26) is Isidore's gloss on Raphael
+  (VII.5.13), so the next text may still draw on Isidore VII.5 (Gabriel fortitudo Dei, Michael qui sicut Deus, Raphael
+  medicina Dei, Uriel ignis Dei), but the words around it do not follow Isidore; "concepit" (L23), "verbo" (L22) read.
+  Pass 2: Isidore VII.5.6-VII.6 tested in order, no alignment; L31 opens with a cross, L39-L40 "peperisti mundo",
+  "O mater": a Marian/charm text, not identified.
+- 89v L01-L25: Marian prayer: "O ..." salutations (pass C: "O Maria mater pia"), a **Gaude series** with genitives in
+  -tatis ("Gaude mater pietatis. Gaude ... -itatis. Gaude virgo castitatis. Gaude ..."), then the petition "Per merit(a)
+  tue pietatis me commendo ... claritatis" and "O virgo ... piissima(?) ...". Not identified: web searches for "Gaude
+  mater pietatis", "Gaude virgo castitatis", "tue pietatis me commendo", "O Maria mater pia" found no printed text
+  (8 Dec 2026). The Gaude-series is not "Gaude virgo mater Christi" (the Seven Joys) or "Gaude flore virginali".
+- 89v from about L27: recipe items (pass 2, shape level): the et-sign throughout, "ana" four times in L28, items
+  closed by ". a~"; no ingredient read. The Gaude series was checked against Analecta Hymnica / Cantus Index and
+  the Septem/Quinque gaudia without a match.
+
+## Measured
+
+Updated 8 Dec 2026 after pass 2. One word = one name or word, each [..] counted as one word, about 8 words a line where
+no word count was made.
+
+89r (fol. 89r, 40 lines, about 330 words):
+- worked lines: 40 / 40 (L01-L24, L26, L39-L40 read with a reading; L25, L27-L38 seen at shape level only)
+- words read: high about 132, mid about 37 (incl. peperisti mundo, O mater), so about 169 of about 330 (51%)
+- unread: about 160, all in L02-L04 and L20-L38
+- the Isidore block L05-L22 alone: about 85% of its words read
+
+89v (fol. 89v, 41 lines, about 320 words):
+- worked lines: 41 / 41 (L01, L21, L23-L26 with a reading; L02-L20, L22, L27-L41 at shape level only)
+- words read: mid about 22 (Gaude mater pietatis, Gaude virgo castitatis, per merita tue pietatis me commendo,
+  claritatis, O virgo, mater, mundi), low about 15 (et, ana, the item-end a~), so about 37 of about 320 (12%)
+- unread: about 280
+
+Both pages: worked lines 81 / 81; about 206 of about 650 words read (32%), high about 132.
+
+## Sign notes (hand 2, from Isidore words on 89r)
+
+- t: in this hand t is usually the "b"-like sign, a stem with a small bowl or foot at the base (tacta L01, Tetragrammaton
+  L06, vitulus L16, digitus L17, genitus L19), not only the barred stem of the 85r table. Evidence: every t of the
+  Isidore names above.
+- b: the "5"-like sign (stem, top bar to the right, open bowl at the foot): -bilis x8 (L07, L08), Cherubin (L09, L22),
+  columba (L17), vitulus has none. Confirms F's note.
+- x: the 8-like sign (Lux L12, Rex L10, radix(?) L02). g is the same loop with a z-foot (gaudium L05, digitus L17,
+  genitus L19); without a foot the 8 is x or o.
+- d: the ∂ whose tall stem leans LEFT (Adonai L06, Sadai L06, Mediator L12, digitus, donum L17, procedens L16, L20). The
+  85r rule (tall stem = d, short = e) holds here.
+- n: in Adonai (L06) the n-sign has a descender (not settled); elsewhere n is the ʋ form (Elion L06, Emmanuel L10,
+  Oriens L12, Ignis L17, invisibilis L08).
+- r: after o the r is Z-like (Creator L09, Mediator L12, Splendor L12, Pastor L13, intercessor L13), as on 88v; it is
+  never the plain a-Z (which has no descender). Elsewhere r is the 4-form with descender (Oriens L12, Aries L16).
+- s: one form, the tall flagged stem, at word end and inside words (sabaoth, missus, lapis, sanctus); agrees with C.
+- h: tall stem with a curl, in Cherubin (L09, L22), Sabaoth (L06), Sother (L10), Seraphin (L22), Prophet(a) (L13).
+- q: q-sign with a bar in aq(u)a (L17, L18) and q~ (L09).
+- ω: Greek omega written as a double bowl, not enciphered (Alpha et ω, L12). Agrees with F.
+- Abbreviations: superscript ʒ/ƨ = er/re (Tet~ragrammaton, c~ator, s~pens, u~mis); superscript stroke over a vowel = n/m
+  (sap~ia, lu~me~, spl~dor); 9 after a letter = -us (prim9, nouissim9, missus, agnus); "P~" = per (89v L24).
+- Corrections to the earlier passes (F) on 89r, all from the Isidore order: "Saluator" L12 = Splendor; "Flos" L12 =
+  Fons; "dignus" L17 = Digitus; "d(eu)s d(omi)n(u)s" L17 = one group + Donum; "i?censor" L13 = intercessor; "sal9" L13 =
+  sponsus; "a..s mi??9" L13 = angel(us) missus; "pat(er)" L14 = petra; "sin-gularis" L14/15 = an-gularis; "e?9" L16 =
+  Hedus; "ele?ieie" L06 = Eserieie (Jerome's form of Eie). F's line numbering agrees with this one for 89r L05-L18.

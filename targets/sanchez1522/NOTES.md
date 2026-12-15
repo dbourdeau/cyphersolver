@@ -415,12 +415,21 @@ Closed items (moved out of Remaining gaps):
 - R9635 f. 22r tear across ll. 9-11 - closed 23 Oct 2026 (r2i): filled from the cipher of f. 20r ll. 11-14, read sign by sign
 
 ## Remaining gaps
-- R9653 cipher, second paragraph (f. 299v ll. 7-12) and single groups of the first, decoded, not read - blocker: no-key-material; xug, zi, tac, lud, qef, sob, ca, nu absent from Tomokiyo's table, single contexts, no decipherment bound or imaged
+
+- R9647 258r.17 and 258v.23–24 - blocker: open-codes. Check the ending after lot and the words before the proposed *no moria* at full resolution. See [the calendar comparison](r9610/titles.md).
+
+- R9614 f. 210r.12, R9607 ff. 66r.1, 25 and 66v.18, R9610 133v.11 and R9647 258r.29 - blocker: open-codes. See [six exceptions to the court-copy trial](r9610/court.md). In particular check fud before pod against *en gran manera*.
+
+- R9607 f. 67r.28, ci fug before the distance - blocker: open-codes. The [court-copy comparison](r9610/numbers.md) supports ci = doze in R9614 and R9610, and [Sanuto supports tres millas](r9610/enclosure.md) here. The preceding ci remains open.
+
+- R9610 f. 133v.1, 4, 27 and R9614 f. 210r.22, [the two sons](r9610/README.md) - blocker: open-codes. Check x versus xa on P2 and cu against other dated letters. The court copy omits the date.
+- R9653 f. 299v, [November trial](r9610/genoa.md) - blocker: open-codes. Check xug, zi, nu and bravsa against the deciphered paragraph catalogued at A-26 f. 306 (RAH no. 3385). The second paragraph still has qef, a stain and disputed signs on lines 8–10.
 - R9653 second copy (f. 300v) and R9654 (ff. 301-302, same date) - blocker: needs-physical-access; f. 300v only as faint bleed-through, R9654 not imaged on DECODE (rechecked 23 Oct 2026)
 - R9635 four uncertain words of the decipherment ([?bastar], [?tenido], [?Menorami], [?Lucerna]) - blocker: illegible; cramped court hand at DECODE's resolution
 - R9613 and R9641: three and two uncertain words of their decipherments ([?nescia], [?nemora], [?sus pagos]; [?conversacion], [?vera]) - blocker: illegible; fast cursive at DECODE's resolution
-- R9593 (5 March 1522) f. 27r ll. 26-33, f. 27v ll. 11-13 and about twenty open code groups (xe, vub, lud, fug, la, lif, ni, fu, sag, nif, ram, tag, zom, fag, pil, dug, nad, mug, tem, nog, ca, ce) - blocker: no-key-material; read sign by sign 23 Oct 2026 (r2o), groups absent from the published key and mostly met once, no decipherment bound or imaged, not in CSP Spain 2
-- the other Sánchez records of 9/23-9/26, 48 records (some duplicates: R9626/R9627, R9628/R9629; R9625 and R9638 mostly clear): R9594, R9595, R9596, R9597, R9598, R9599, R9600, R9601, R9602, R9603, R9604, R9606, R9607, R9608, R9609, R9610, R9611, R9612, R9614, R9615, R9616, R9617, R9618, R9619, R9620, R9621, R9622, R9623, R9624, R9625, R9626, R9627, R9628, R9629, R9630, R9631, R9632, R9633, R9636, R9637, R9638, R9639, R9640, R9643, R9647, R9651, R9655, R9657 - blocker: not-attempted; no decipherment imaged (r2i); R9594 is next in date order (5 pp., = CSP 396, whose decipherment is in the Gayangos papers); each readable sign by sign with the key as R9593 was
+- R9593 (5 March 1522) f. 27r ll. 26-33, f. 27v ll. 11-13 and about twenty open code groups (xe, vub, lud (probable presente), la, lif, ni, fu, sag, nif, ram, tag, zom, fag, pil, dug, nad, mug, tem, nog, ca, ce) - blocker: no-key-material; read sign by sign 23 Oct 2026 (r2o), groups absent from the published key and mostly met once, no decipherment bound or imaged, not in CSP Spain 2
+- the other Sánchez records of 9/23-9/26, 47 records besides R9610 (some duplicates: R9626/R9627, R9628/R9629; R9625 and R9638 mostly clear): R9594, R9595, R9596, R9597, R9598, R9599, R9600, R9601, R9602, R9603, R9604, R9606, R9607, R9608, R9609, R9611, R9612, R9614, R9615, R9616, R9617, R9618, R9619, R9620, R9621, R9622, R9623, R9624, R9625, R9626, R9627, R9628, R9629, R9630, R9631, R9632, R9633, R9636, R9637, R9638, R9639, R9640, R9643, R9647, R9651, R9655, R9657 - blocker: not-attempted; no decipherment imaged (r2i); R9594 is next in date order (5 pp., = CSP 396, whose decipherment is in the Gayangos papers); each readable sign by sign with the key as R9593 was
+- R9614 45 dagger and 151 unresolved words, R9640 85 dagger and 239 unresolved words (ff. 140r-141r without a second pass), R9647 119 dagger words - blocker: not-attempted; the label slips of R9614 are settled by the sign plates of 25 Nov 2026 (PR #1204), but 69 + 12 of their places were seen by the AI agent alone; a person's blind check of those places, of R9640 ff. 140r-141r and of R9647 on the DECODE images is not done; 15 R9640 dagger words (z/d, xo/x, 3/c) are a question of the table, not of the transcription
 - Lope Hurtado records R9634, R9644-R9646, R9648-R9650, R9652, R9656 - blocker: no-key-material; a third cipher, finals p/z absent from Sánchez's key; groups not in Tomokiyo's Juan Manuel table (see the lopehurtado1522 target)
 
 ## Escalation
@@ -524,3 +533,238 @@ R9610 60.8 %, R9614 62.4 %, R9640 58.4 %, R9647 60.9 %); the contributor's figur
 measure is stated as failed; the profile of the PR carried no `texts` entries for R9614, R9640 and R9647 and no steps for
 the second commit, added. Not checked: every transcription against the DECODE images (the application page is a login
 shell); the second transcription's independence and the order of events rest on the contributor's record.
+
+## R9614 sign plates and R9640 second reading, 3 Dec 2026 (Brice Dudout, PR #1204; maintainer review round 5)
+
+PR #1204 resends the two R9614 sign plates of PR #989 (closed 1 Dec with three points open) with all three answered, and
+adds an independent second transcription of R9640 ff. 139r-139v by Fable (Anthropic API). Details in
+`dudout/PROPOSAL-2511.md`, `dudout/RECOMPTE-2511.md`, `dudout/RECOMPTE-2511b.md` and `dudout/README.md`.
+
+- **R9614.** Plate 2511 splits the y-sign (small g-like sign, new label `gp` = y, the y of the `(r|y)` pair already in the
+  table) from the looped g, and the stem sign of *ellos* (l) from the q of *escritura*; plate 2511b reads the closed
+  figure-eight as `OO` = g. Controls 3/3 on each plate. Words resting only on places the AI agent looked at alone (69 of
+  78, 12 of 22) are braced as probable (rule #917). **789 of 1,254 = 62.9 % sure** (was 785 of 1,258 = 62.4 %), sure +
+  probable 84.4 % (was 77.3 %). Still read in part. Key unchanged; one line added to the sign table of
+  `dudout/scripts/decode_lot3.py` (`'gp':'y'`).
+- **R9640.** Fable's blind pass of ff. 139r-139v moves 19 dagger words to probable (none to sure): 702 of 1,203 = 58.4 %
+  sure unchanged, sure + probable 71.5 % -> 73.1 %. 15 dagger words where both passes see the same shape are left.
+
+### Integration check (3 Dec 2026, round 5)
+
+Reproduced: the 18 values of `dudout/SHA256SUMS-2511`; plate 2511's answers rescored from its now-committed key give
+`sign_check_2511/results.tsv` (controls 3/3, A 5/5, B 4/4); both patches apply in order and `count_reading.py` gives
+789/269/45/0/151 of 1,254 for R9614 and 702/177/85/0/239 of 1,203 for R9640; `cmp9613.py` gives 682 of 789 sure words
+equal to R9613's decipherment. The PR carried the plate changes as two patch files; this review **applied them** to
+`R9614_signs.txt`, `R9614_decode.txt`, `R9614_reading.txt`, `R9614_vs_R9613.txt`, `dudout/README.md` and
+`scripts/decode_lot3.py` (the patch files are kept as the record). `R9614_signs.txt` and `scripts/decode_lot3.py` are
+listed in `dudout/protocol/SHA256SUMS` (frozen 12 Nov 2026): their frozen versions are kept byte for byte in
+`dudout/protocol/frozen/` (SHA-256 335600be… and ded3db96…, the values of SHA256SUMS), so `sha256sum -c` now fails on
+those two paths by design. The patched `decode_lot3.py` decodes R9640, R9647 and the patched R9614 to the committed
+decodes byte for byte. The sure words that move rest on places Brice Dudout
+saw on the plates (the "y" of 208r.02, .03, .08, .12, .13; "les" 208r.17; *gana* 208v.12; *ge* 210r.26; *al-gunas*
+208r.16). Not checked: the signs on the DECODE images; `dudout/R9614_text_es.md` and `dudout/R9614_en.md` were not
+regenerated after the plates.
+
+## December 2026 supplement to the shared key
+
+The August 1523 court copies supply `pem` = *mos*. On 7 November 1522 it completes *lo que les havíamos de dezir* and *y ahun lo sabíamos* (R9647, f. 257r, ll. 24 and 28). The December comparison records all nine occurrences in the 1522 transcriptions examined and the older key needed to reproduce the November measurements. [Cipher groups, translations and reproduction](../sanchez1523/august_key_check.md)
+
+## R9610, the Venetian and the procurator, 13 December 2026
+
+[Comparison and full trial](r9610/README.md) by minimumnz with OpenAI Codex GPT-6.
+The second pass gives the same four signs twice for probable *hijo*.
+Sanuto reports the detention of a son of Simplicio Rizo and the succession
+of Marco da Molin to his father's office. The sum for the jewels remains
+unresolved. The separate trial retains 691 sure words and splits two gaps.
+
+## Numerical groups in the two June letters, 13 December 2026
+
+At R9614 209v.23, groups 10 and 17 align with *seiscientas* and
+interlined *doze* in R9613. See [the comparison](r9610/numbers.md)
+for the same pair of figures in Sanuto, the application to R9610 133r.19,
+and all five trial substitutions. The reported jewel value remains open.
+
+## Court-copy vocabulary, 13 December 2026
+
+The [alignment](r9610/court.md) proposes 16 values at 44 places in the
+June duplicate and tests them at 37 more positions. The October letter
+has four occurrences of *consultado*. The raw R9614 trial reduces
+unmapped groups from 72 to 28. The earlier counts in these notes still
+refer to the reviewed edition.
+
+## The English king and the Pope, 13 December 2026
+
+[Additional vocabulary and corrections](r9610/titles.md). R9613 line 26
+identifies hod in R9614. In R9640 139r.20 the complaining ambassador
+appears to be English. Mif gives the Pope on 139v. The October and
+November documents have substantial parallels in CSP Spain II nos.
+491 and 500 on other leaves, with different dates. The August parallel
+supports *muerte del Papa Leon* in November. No change to the original
+held-out measures.
+
+### The March enclosure
+
+[R9593 f. 27r.4](r9610/enclosure.md) repeats the seven groups of
+*treslado de una carta* in R9614 209v.21–22, matched to the clerk's
+line 72. Updated the Spanish and English March readings. The original
+score refers to the October version. No change in classification.
+
+### March report from Monza
+
+[The Venetian and the numerical estimates](r9610/monza.md). Joining
+do and nuf at 27v.19 gives *veneciano*, as at R9610 133v.2. The March
+reading now marks *mucho*, *fortaleza*, *numero* and both limits of
+the proposed range as conjectural. The passage after Caravagio still
+has gaps.
+
+### The Adda and the warning to Adorno
+
+[March 27v.4–6 and 12](r9610/adda.md). The Spanish now carries *Ada*
+after *passado* and *deven de yr sobre si* in the warning. The crossing
+point remains open. The reading marks *enbargante* and *palabras*
+as tentative.
+
+### Noun endings and the Alpine pass
+
+[The ending pil and the stem lif](r9610/endings.md) compare two
+June court readings, the October reference to Adorno's plan and
+all seven May instances of lif. The second March occurrence still
+fails. The March reading marks *proveer* and *tratamento* tentative.
+
+### Piero and the reply about Cremona
+
+[May f. 65v.3–7 and the provisions question](r9610/cremona.md).
+Piero fits the five transcribed letters. Reports of his departure
+and the size of his company suggest Piero Longena. The surname
+remains open in the separate trial. Check the fourth sign of
+*cinquenta*, the division of req and the punctuation after *suya*.
+
+### Who reported the truce in May?
+
+[The Bastard of Savoy, Gritti and Montmorency](r9610/savoy.md).
+Three supposed ambassador references in R9607 repeat the title
+in R9610 133r.17. The new trial also joins Memoranci and reads
+the report of Pizzighettone's surrender. See the comparison for the
+disagreement about when the news arrived and the tentative letter
+joins. The original translations and benchmarks remain unchanged.
+
+## Corfu and the June parallels, 13 December 2026
+
+[Evidence and translation](r9610/corfu.md) by minimumnz with OpenAI Codex GPT-6.
+The May trial reads *tiene cient velas* and *labran en la*.
+Three sud sites suggest *gran*. The June court text distinguishes
+two readings of transcribed fud. Both R9610 passes support Dudout's
+*de un tesoro del Turco*. The price remains unresolved.
+
+## The Hungarian envoy's itinerary, 13 December 2026
+
+[Seven tests of him](r9610/rome.md) by minimumnz with OpenAI Codex GPT-6.
+Sanuto XXXIII col. 219 supports the earlier suggestion of Roma.
+The May trial identifies Ferara and leaves tog open. November's
+second addressee after Juan Manuel matches the October Sesa sequence.
+
+## The podestà of Crema and safe passage, 13 December 2026
+
+[Comparison and trial](r9610/crema.md) by minimumnz with OpenAI Codex GPT-6.
+Two spellings of potestad, a trumpeter and the passage about travel
+through Venetian territory. The new translation treats the French
+doing no harm as a requested condition. Check oo at 66r.23–24.
+
+## A guarantee for the carriers, 13 December 2026
+
+[June transit comparison](r9610/banisio.md) by minimumnz with OpenAI Codex GPT-6.
+Both passes support fia/dores on 132r.21–22. The trial also proposes
+el Mantuano and a mi opinion, with a counterexample to muc = opinion
+in the June court alignment. The possible courier name remains open.
+
+## The Ottoman envoy, 13 December 2026
+
+[June comparison](r9610/envoy.md) by minimumnz with OpenAI Codex GPT-6.
+Compare gid at 133v.13 with the envoy's remarks in Sanuto XXXIII
+col. 267. The next line gives a different figure. The trial joins
+the two door-watch lines and proposes Montmorenci on 134r.3.
+
+## Lautrec and the journey through Bergamo, 13 December 2026
+
+[Report and sign comparisons](r9610/bergamo.md) by minimumnz with OpenAI Codex GPT-6.
+The recurrent cavall- stem links May and June. The new division puts
+cient with the preceding sentence. Sanuto XXXIII cols. 272–273
+disagree with the cipher's reported departure date. Keep fol open.
+
+## Lodi and the news from Knin, 13 December 2026
+
+[Sign checks and competing reports](r9610/lodi.md) by minimumnz with OpenAI Codex GPT-6.
+At 132v.15 reading Z as d twice yields de la perdida de Lodi.
+The 134r.4 departure and the 2 June report in Sanuto support the
+chronology. The 133v.20 range remains open because of R9635.
+
+## The May decipherment and Innsbruck, 13 December 2026
+
+[Inventory cross-reference and trial](r9610/ispruc.md) by minimumnz with OpenAI Codex GPT-6.
+RAH inventory 3090 and Addenda al apéndice B no. 28 locate a separate
+contemporary decipherment of R9607 in the Gayangos papers, 18690-128.
+Catalogue only. At 66r.5–6 the signs give Ispruc directly. The title
+and the proposed destinations Triest and Goricia remain conjectural.
+
+## The French debt, 13 December 2026
+
+[May trial and evidence](r9610/swiss.md) by minimumnz with OpenAI Codex GPT-6.
+The French obligation at 67r.18–22 fits the report of the Swiss
+leaving with money still due in Sanuto XXXIII, cols. 236–237.
+Check gim as suyços against the two uncertain or conflicting court
+parallels. RAH Addenda B 19, 20, 27 and 28 share reference 18690-128.
+
+## Prospero's postscript, 13 December 2026
+
+[Combined May trial and comparisons](r9610/postdata.md) by minimumnz with OpenAI Codex GPT-6.
+R9607 f. 66 uses both posdata and postdata. The June court text
+supports en este medio and the reading of xog g. Keep the proposal
+of amigos and the inference about the Venetian answer provisional.
+
+## The alleged letters from camp, 13 December 2026
+
+[Paired sign tests](r9610/fingi.md) by minimumnz with OpenAI Codex GPT-6.
+At R9607 65r.25–65v.2 try fingiendo and fingi, with havisavan in
+between. The alternative sinti is possible if oo gives t. At 65r.21
+de miedo explains vuc. The proposed names on 65r.13 lack surnames.
+
+## Asti and the petition, 13 December 2026
+
+[Proposed readings](r9610/asti.md) by minimumnz with OpenAI Codex GPT-6.
+The June court text supports no rod as mucha importa- at 209r.9.
+The second no is in the May report of arrivals at Ast. The number
+conflicts with Sanuto under the proposed extrapolation. Keep ca open.
+The petition and the later report about Lautrec share the stem atorg-.
+
+## Klis or Rhodes, by minimumnz with OpenAI Codex GPT-6
+
+[June comparison](r9610/klis.md) proposes Clisa at 210r.01 with two sign exceptions. The parallel reads Rodas in transcription and omits the date that could constrain the jewel valuation. Both need image checks.
+
+## Office payments, by minimumnz with OpenAI Codex GPT-6
+
+[Two June passages](r9610/molin.md) suggest por dineros for lu vog Q. Check vog against vo on the manuscripts. The ballot lists 15,000 ducats for Marco da Molin. The Rizo claim in Sanuto XXXIV is in aspri. Both cu readings stay unresolved.
+
+## The English ambassador and Genoa, by minimumnz with OpenAI Codex GPT-6
+
+[October comparison](r9610/pace.md) tests v for all five Utt? and e for all three cf? in the second transcription of f. 139. Check the six Q? # pairs in the first pass. Proposed sob as Genova also fits the two open groups in R9653 lines 11a and 12a.
+
+## Genoa, by minimumnz with OpenAI Codex GPT-6
+
+[November comparison](r9610/genoa.md) and [full sign alignment](r9610/genoa.tsv).
+Marín's letters 104 and 105 place Juan Manuel in Genoa on 10 November,
+supporting pe as llegó and ca as ten. The result favours the regular
+number series but does not settle cu. Check f. 306 alongside the
+existing Madrid request ar-088. No claim to have seen that leaf.
+
+## Transcription doubts
+
+- çi xe (R9653 299v.8) – possibly ci xe[l] before lud. Checked the deposited reading against the date sequence and October xel lud. The edge needs an image check.
+- qef, stain and ſ m m Ꝁo (299v.9–10) – unresolved in the deposited signs. The expected journey supplies context only.
+- nu ♀ (299v.5) – [?muertos] after seydo. Checked two June parallels and Sanuto. Inspect f. 306 for the actual word.
+
+### The Venetian galleys, by minimumnz with OpenAI Codex GPT-6
+
+[September and November compared](r9610/restitution.md). Four fragments
+support hag as restituy. Three November endings fit the Venetian demand
+for the return of the galleys. The negative at 257v.18–19 changes the
+location of the detention in the earlier summary to England.

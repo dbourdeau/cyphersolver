@@ -1,0 +1,21 @@
+# UNITÉ 39v.12
+
+## Record chains_all.json : 39v.12
+- style: "music-like signs: open box (Pi, the commonest), arch with two circles, two-note 'n', treble-clef, triangle wedge, double cross, rectangle with circle, U-box, tt-ligature, triple bar, fish/arrow, caret, s-curl, 3-curl; dividers a dotted stem"
+- red_gloss: false
+- technique_note: "intro 39v l.11: وكتب لي انسان شريف من اهل البلاد ('a noble person of the country/city wrote to me'); after it 40r l.11: فحللتها وهي = 'I solved it, and it is'; afterwards 40v l.2-3: هذه الابيات لتقي الدين محمد بن جعفر الحسيني رحمه الله ('these verses are by Taqi al-Din Muhammad ibn Ja'far al-Husayni')"
+- notes: "Page-pass draft corrected: جسمانها (not جسمها), اضات بمن حلها بهجة (not اضاعت بنحلها), and 40v l.1 belongs to this plaintext. Segmenter classes most of 40r as arabic; counts by eye."
+- fit_check: "fits: 101 signs by eye vs 99 letters (+2); 21 word groups = 21 words, and 19 of 21 groups equal their word length in order; the two longer by one are المنازل (7 signs for 6 letters, 39v l.12) and عن (3 signs for 2, 40r l.7-8). Two verses alone (66 letters) would leave 35 signs over: the third verse at the top of 40v is part of the plaintext (lesson 1)."
+- answered: "yes"
+- plaintext.text: "حياة المنازل سكانها هم روحها وهي جسمانها / اضات بمن حلها بهجة كما حل بالعين انسانها / وللظاعنين عن الديار كان الاحبة اوطانها"
+
+## Ligne keys_eye/REPORT.md
+| 39v.12 | 101 | 100 | 100 | 22 | 7 | 98.9% / 98.9% (93 occ.) | n/a | consistent; one surplus sign and one break, both in the group for عن (40r l.7-8); س two shapes; 40v l.1 belongs |
+
+## keys_eye/39v.12.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 101
+- letters: 100
+- measures: {"signs_total": 101, "letters_total": 100, "words": 21, "groups": 21, "aligned_pairs": 100, "surplus_signs": 1, "dropped_letters": 0, "shapes": 22, "singleton_shapes": 7, "singletons": ["S14", "S15", "S19", "S20", "S21", "S22", "S8"], "repeated_occurrences": 93, "consistency_letter": 0.989, "consistency_skeleton": 0.989, "letters_with_two_or_more_shapes": {"ا": ["S3", "S22"], "س": ["S9", "S14"]}}
+- verdict: "consistent: 101 signs for 100 letters, 21 groups = 21 words; 98.9% / 98.9% over 93 repeated occurrences; one surplus sign and one break, both in the group for عن (40r l.7-8: ш-with-bar, Π, wedge, i.e. ت ا ن by the key); س has two shapes (triple bar, zigzag in جسمانها), ا a ringed variant once. All three verses are enciphered (40v l.1 belongs)."
+- notes: ["Counts by eye 11, 8, 9, 7, 9, 7, 9, 9, 8, 9, 8, 7 = 101, as the record. 39v l.13, 40r l.1 and l.6 open with a divider.", "المنازل is 7 letters and 7 signs (the record counted 6 letters and called the group one too long); the text has 100 letters, not 99. The only group longer than its word is عن: 3 signs (ш-with-bar, Π, wedge). The first is the sign of the ت of اضات, not the U-shape of ع (بالعين, الظاعنين), so by the key the cipher spells تان there; the Π is marked surplus against the page's عن.", "Record text otherwise confirmed: جسمانها, اضات بمن حلها بهجة, وللظاعنين, الاحبة اوطانها."]

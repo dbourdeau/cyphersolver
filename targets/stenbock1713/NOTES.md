@@ -1,6 +1,6 @@
 # Magnus Stenbock (prisoner in Copenhagen) and Peter Malmberg, cipher correspondence 1713-1717 (catalogue 455)
 
-Status: in progress (unblocked 27 Oct 2026: Erlund's 1732 manuscript with the key and decipherments is online, Riksarkivet R0000422, per Brice Dudout)
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked) (unblocked 27 Oct 2026: Erlund's 1732 manuscript with the key and decipherments is online, Riksarkivet R0000422, per Brice Dudout)
 
 Attempted 26 Oct 2026. No ciphertext could be reached online, so nothing has been transcribed or read. This session
 located the letters, which the catalogue entry had not done. It also found that the cipher was broken at the time by
@@ -69,6 +69,13 @@ different code that Erlund only partly glossed. Dudout has rebuilt it and read a
 but only about a third of the values are certain so far. Not yet checked here. Next: fetch R0000422 through the
 Riksarkivet IIIF, transcribe Lit. F and one glossed letter, and compare with Dudout once he publishes.
 
+## The petition's code is the code of Stenbock's letters to Ulrika Eleonora (11 Dec 2026)
+
+Viktor Kvant's key for Stenbock's 1714 letters to Princess Ulrika Eleonora (Riksarkivet K 255, A0073659), which carry a
+period interlinear decipherment, agrees with 34 of the 45 sure one-word values of Brice Dudout's petition reading that it
+shares (the rest are spellings or EM values of that key): the petition is in the same code. See `targets/stenbock1714`
+(`replay/replay.out`). That key may raise the petition's share of sure groups; nothing in `dudout/` was changed.
+
 ## Remaining gaps
 
 - The whole correspondence. The originals (key E 4698, Ericsberg Stenbock vol. 52, perhaps vol. 50) are still not
@@ -87,3 +94,28 @@ Riksarkivet IIIF, transcribe Lit. F and one glossed letter, and compare with Dud
    005/52; (b) find Malmström 1901 (LIBRIS; possibly on runeberg or archive.org) and read its source notes for cipher
    letters and Danish decipherments; (c) search Rigsarkivet Daisy for Erlund and for the 1714-17 Stenbock
    interceptions (Gehejmearkivet / Tyske Kancelli).
+
+## Brice Dudout, 15 Nov 2026 (revised 3 Dec 2026): Lit. L verified, petition to Charles XII decoded, not read
+
+See `dudout/README.md`. Erlund's key (Lit. F) transcribed and checked on Lit. L (62/63 clear signs agree with his period
+decipherment: verification, not a new reading; files in `dudout/evidence/litL/`). Stenbock's petition to Charles XII
+([1 May] 1714, Erlund pp. 697-707), in a different one-part code that Erlund glossed only in part, rebuilt: decoded, not read.
+Sure first: 720 of 1,192 groups (60.4%) in v2 of 3 Dec 2026 (714, 59.9%, in the C04 reading of 15 Nov). Sure + probable:
+1,087 of 1,192 (91.2%), 943 of 1,014 outside the held-out page (93.0%); most of the gain is probable and rests on an
+independent reading by Fable (Anthropic API), not checked by a person (`dudout/petition_reading_v2.md`). The files behind
+the held-out p. 705 test, the Malmström crib and the Lit. L check are in `dudout/evidence/`. Malmström (1901) quotes about
+12% of the petition from the Danish copy; a complete Danish decipherment probably exists in Copenhagen, not seen. Write-up:
+https://bdudout.github.io/europe-chiffree/en/copenhague-1714.html
+
+### Maintainer review, round 5 (3 Dec 2026, PR #645)
+
+Both open points of our 15/19 Nov review are answered: the petition is stated as decoded, not read, sure first, and the
+files behind the held-out p. 705 test, the Malmström crib and the Lit. L check are filed in `dudout/evidence/` (all 26
+lines of `evidence/SHA256SUMS` and the 6 of `PREREG-FABLE-LOT5.sha256` check; frozen on the contributor's machine only,
+so "by his record"). Recounted from `petition_groups.tsv`: 720 S, 367 P, 19 R, 86 U of 1,192 groups, as stated. Fable's
+proposals enter as probable; the three S rows that cite Fable outside p. 705 also rest on Erlund's gloss. One reservation:
+on the held-out p. 705, 8 groups (705.4 skadelig, 705.14 [und]sätt[ie]s, 705.15 berättat) went from probable or
+unresolved in C04 to sure in v2 on the values of Fable's second proposal, with Erlund's gloss as before. We count them
+probable: 712 of 1,192 sure (59.7%), the figure in `profile.json`. The class does not change. Lit. L is filed as "read
+from existing decipherment" (verification) and the petition as "key recovered based on adjacent plaintext", partial
+(`outcome.parts`). The scripts were checked by reading and by their committed outputs, not re-run here.

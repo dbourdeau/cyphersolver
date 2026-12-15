@@ -15,7 +15,7 @@ ROOT = HERE.parents[1]
 sys.path.insert(0, str(ROOT / 'docs'))
 import _methods as M
 
-SITE = 'https://dbourdeau.github.io/cyphersolver/'
+SITE = 'https://cyphersolver.com/'
 DECODE = 'https://de-crypt.org/decrypt-web/RecordsView/'
 
 SECTIONS = [

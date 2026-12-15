@@ -1,0 +1,17 @@
+.pg-historians .studies{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,23rem),1fr));gap:1.35rem;margin:1.6rem 0 3rem}
+.pg-historians .study{display:flex;flex-direction:column;border:1px solid var(--rule);border-radius:var(--radius);background:var(--panel);overflow:hidden;scroll-margin-top:6rem}
+.pg-historians .study:target{border-color:var(--gold)}
+.pg-historians .sample{width:100%;height:7rem;object-fit:cover}
+.pg-historians .study-body{display:flex;flex-direction:column;flex:1;padding:clamp(1rem,3vw,1.5rem)}
+.pg-historians .study p{margin:0 0 1rem;line-height:1.5}
+.pg-historians .study h3{margin:0 0 .6rem;font-size:1.48rem;line-height:1.15;text-wrap:balance}
+.pg-historians .locator,.pg-historians .field,.pg-historians .shelf,.pg-historians .study-links{font: .89rem/1.5 var(--ui)}
+.pg-historians .locator{color:var(--gold);font-weight:600}
+.pg-historians .study .field{margin-top:auto;color:var(--ink2);font-style:italic}
+.pg-historians .study-links{display:flex;flex-wrap:wrap;gap:.6rem 1rem;border-top:1px solid var(--rule);padding-top:1rem}
+.pg-historians .study-links a:last-child{flex-basis:100%;font-weight:bold}
+.pg-historians .enquiry:not([hidden]){display:flex;flex-wrap:wrap;align-items:center;gap:.8rem;background:var(--panel);padding:1rem;border:1px solid var(--rule);border-radius:var(--radius)}
+.pg-historians .enquiry label{flex-basis:100%;font-weight:bold}
+.pg-historians select{min-width:0;max-width:100%;font:1rem var(--serif);padding:.6rem;color:var(--ink);background:var(--bg);border:1px solid var(--muted);border-radius:.3rem}
+.pg-historians #compose{background:var(--gold);color:var(--gold-ink);padding:.6rem 1rem;border-radius:.3rem;font-weight:bold}
+.pg-historians .email{max-width:100%}

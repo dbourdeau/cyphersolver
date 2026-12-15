@@ -266,6 +266,12 @@
    "kind": "verification",
    "what": "Decrypt audit, repair round: the three words of APUG568-239_reading.md that depart from the decrypt marked in [ ] (d[i]e in, Schlesie[n], [M]arche), no letter changed; its header line 'no letter changed' corrected to name them. Page sentence on Espionen corrected (Neal's transcription dropped the 12, the manuscript has it). Audit after: 0 of 45 compared words depart (was 14 of 57). v2_score hole rate 0.147 before, 0.171 after; read_share left as it was.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "control",
+   "what": "Key replay added (replay.py, docs/_replay.py): key.json and key_codeletters.tsv applied with decode.py's rule to ct_neal.txt, against APUG568-239_reading.md as one run; clear words in ⟨ ⟩ left out, decode.py's UNREAD spans and the nine open codes holes, decode.py's EMEND not applied. Units: 245 of 252 give the reading's letter, 1 marked, 6 unread, 13 open. Words of the reading in the cipher passages: 41 of 53 the key's output (77.4%), 5 marked, 7 unread. One unmarked difference, dass where the key gives das: now da[ss], with a note in the reading's header; no letter changed. Now every difference is marked (replay: reproduces). The key was rebuilt from this letter, so this is a consistency check.",
+   "result": "worked"
   }
  ],
  "outcome": {

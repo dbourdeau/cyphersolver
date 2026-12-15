@@ -1,0 +1,22 @@
+# UNITÉ 52v.4
+
+## Record chains_all.json : 52v.4
+- style: "letter-like signs: m-arch (ya), d-hook (alif), V (ayn), ^ (fa), triangle on a cross (sad), H with dots (jim), box on a stem (ghayn), ٩ (ha), ط (ta), c-hooks; dividers a dotted stem"
+- red_gloss: true
+- technique_note: "intro 52v l.1-3: فكتبت الجواب بالقصر اذ لابد منه مع الاعتراف بالعجز الظاهر وذكرت في بيت خمسة الفاظ تورية من صناعة الحساب وهو هذا = 'I wrote the answer briefly ... and put in a verse five words punning on the craft of arithmetic'; after it l.8: فحلها سريعا مع غرابة الفاظها وارسلها وهي = 'he solved it quickly despite the strangeness of its words and sent it, and it is'"
+- notes: "Segmenter 50 (14,13,12,11): it splits one sign on l.4 and misses two on l.6. Red-brown stain right of l.6."
+- fit_check: "fits exactly: 51 signs by eye = 51 letters = 51 red letters; 14 words, group lengths equal word lengths (قابل split over the line end). Same letter keeps the same sign (ص the triangle-on-cross 4 times, ر the C-hook, ح ٩/4)."
+- answered: "yes"
+- plaintext.text: "يا ربيعا فوق وصف جامعا من غير حصر / نسبتي صححت منه قابل الكسر بجبر"
+
+## Ligne keys_eye/REPORT.md
+| 52v.4 | 51 | 51 | 51 | 20 | 5 | 100.0% / 100.0% (46 occ.) | 51/51 | consistent: 51 = 51 = 51 red, 14 words (قابل over the line end); one letter per shape; س two shapes; letter-shaped signs with other values (خ-shape = ب, ٮ = س, ط-shape = ت) |
+
+## keys_eye/52v.4.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 51
+- letters: 51
+- measures: {"signs_total": 51, "letters_total": 51, "aligned_pairs": 51, "surplus_signs": 0, "dropped_letters": [], "shapes": 20, "singleton_shapes": 5, "singletons": ["S13", "S15", "S17", "S19", "S20"], "repeated_occurrences": 46, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"س": ["S15", "S20"]}, "shapes_with_two_or_more_letters": {}}
+- verdict: "consistent: 51 signs = 51 letters = 51 red letters, 14 words with قابل over the line end; red 51/51; one letter per shape; س has two shapes (Sb dotless ba-bowl in نسبتي, Sc comb in الكسر)"
+- notes: "Rows 4-7 of image 0084_0109: 13 + 13 + 14 + 11 = 51, as the record. Many signs are Arabic letter shapes with other values (sorted by shape here): the خ/ع-like Bk is ب (5x), the dotless ba-bowl Sb is س, the ط-like Tt is ت, the open ح Hh is ر, the λ is ل and the d-loop is ا. ص is the triangle-on-cross 3 times (the plaintext has three ص; the record's \"4 times\" is one too many). ح is a loop on a stem (F4) 3 times."
+- fit_against_record_wording: {"record_text": "يا ربيعا فوق وصف جامعا من غير حصر نسبتي صححت منه قابل الكسر بجبر", "record_letters": 51, "cipher_form_letters": 51, "letters_matching_in_order": 51, "differences_cipher_vs_record": [], "record_words": 14}

@@ -1,0 +1,340 @@
+{
+  "schema_version": 1,
+  "target": "hpbk1901",
+  "title": "Mabeyn to the Yemen vilayet, System B, April 1901: HPBK 483 (Hayme coffee order) and HPBK 599 (the ulema delegation to the rebel), aligned with their fair copies HPBK 1282, 725 and 748 (Koc University HPBK; catalogue 2577)",
+  "documents": [
+    {
+      "id": "hpbk-483",
+      "read": "read in part",
+      "shelfmark": "Koc University HPBK 483 (pooled System B 2/3-digit sheet of catalogue 2577; contemporary fair copy HPBK 1282)",
+      "date": "23 Apr 1901 (10 Nisan 1317)",
+      "year": 1901,
+      "country": "Ottoman Empire",
+      "route": "Istanbul (Yildiz) -> Sanaa (Yemen vilayet)",
+      "places": {
+        "from": "Istanbul",
+        "to": "Sanaa"
+      },
+      "language": "Ottoman Turkish",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear",
+          "separate folio"
+        ],
+        "source": "Dark-ink clerk interlinear glosses on HPBK 483 and contemporary fair-copy decipherment HPBK 1282 (23 Apr 1901, Koc University HPBK), transcribed in adjacent_plaintext_1282_725_748.md.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 247,
+        "distinct": 50,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_483.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Native IIIF scans HPBK_483.jpg (2057x3491 px) and HPBK_1282.jpg (1948x2905 px; frames.tsv)",
+        "corrections": 1,
+        "image_quality": "good",
+        "notes": "19-line 12x/20x-audited transcription of pencil 2/3-digit System B groups (247 tokens, 50 distinct; Sheet 1 of 275-group telegram) verified against dark-ink clerk glosses and contemporary fair copy HPBK 1282; Stage-09 20x audit corrected L16 token 2 from 741 -> 641 (telegraphist 7->6 slip where clerk crossed out محل and wrote اولنه)."
+      }
+    },
+    {
+      "id": "hpbk-599",
+      "read": "read in part",
+      "shelfmark": "Koc University HPBK 599 (pooled System B 2/3-digit sheet of catalogue 2577; contemporary fair copies HPBK 725 & 748)",
+      "date": "28 Apr 1901 (15 Nisan 1317)",
+      "year": 1901,
+      "country": "Ottoman Empire",
+      "route": "Istanbul (Yildiz) -> Sanaa (Yemen vilayet)",
+      "places": {
+        "from": "Istanbul",
+        "to": "Sanaa"
+      },
+      "language": "Ottoman Turkish",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear",
+          "separate folio"
+        ],
+        "source": "Dark-ink clerk interlinear glosses on HPBK 599 and contemporary fair-copy decipherments HPBK 725 & HPBK 748 (28 Apr 1901, Koc University HPBK), transcribed in adjacent_plaintext_1282_725_748.md.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 196,
+        "distinct": 38,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_599.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Native IIIF scans HPBK_599.jpg (2055x3509 px), HPBK_725.jpg (2214x2838 px), and HPBK_748.jpg (2206x2861 px; frames.tsv)",
+        "corrections": 8,
+        "image_quality": "good",
+        "notes": "16-line 20x-audited transcription of pencil 2/3-digit System B groups (196 tokens, 38 distinct; Sheet 1 of 287-group telegram) verified against dark-ink clerk glosses, contemporary fair copies HPBK 725 & 748, and bdudout's FreeTSA-frozen 3 Dec 2026 blind reading (165/180 = 91.67% agreement after 2->3). Stage-09 20x audit applied 8 ink corrections reconciling bdudout's 7 diffs (2x 395->245, removed phantom 66 55 on L05, 84->82 on L07, removed phantom 36 57 on L12 {و ياخود}, 37->36 on L13)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "code",
+      "homophonic"
+    ],
+    "summary": "The System B table of hpbk1896: two-digit reverse-alphabetical letter values (67 = alif down to 33 = ya, with homophones) and two- and three-digit codes for words and suffixes, extended here (key_sysb.tsv) with three-digit codes glossed on 483 and 599 and confirmed by their fair copies.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "variable",
+      "separation": "spaces"
+    },
+    "distinct_symbols": 59,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true,
+      "kinds": [
+        "common words",
+        "word parts"
+      ],
+      "unread_groups": 5
+    },
+    "nulls": {
+      "present": false,
+      "count": 0
+    },
+    "key_order": "alphabetical",
+    "word_division": "kept",
+    "sibling_key": "The same System B table as hpbk1896 (catalogue 2646), which is written up; kept as a sibling folder so that page stays as reviewed (round-31 split). Brice Dudout's blind test of the table on HPBK 477 and 486 (comment on PR #1570): 0.890 on 291 glossed tokens against 0.254 for the best shuffled control.",
+    "notes": "key_sysb.tsv: 59 anchored and 4 open codes (69, 711, 765, 778). Split from mabeyn1902 in the round-31 review (one key, one folder); that folder's System A sheets 550 and 595 moved to mabeyn1901."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "Contemporary fair-copy decipherments HPBK 1282 (for 483) and HPBK 725/748 (for 599), and the clerk's interlinear glosses on 483 and 599, in Koc University HPBK; no published edition or modern decipherment found.",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "known plaintext",
+      "sibling key"
+    ],
+    "attack": "known plaintext",
+    "human_role": "Operator impossiblebearclaw directed the zoom audits and reconciled Brice Dudout's blind second reading of 599; Google Gemini transcribed 483 and 599 with their fair copies, built key_sysb.tsv from the hpbk1896 table and the glosses, and wrote the readings, translations and replay.",
+    "tools": [
+      "Dual 4x/12x/15x/20x crop inspection (Pillow)",
+      "docs/_replay.py mechanical replay verifier",
+      "Standalone verify_483_599.py (contributed as verify_2577.py)"
+    ],
+    "models": [
+      "Google Gemini"
+    ],
+    "sessions": 4,
+    "first_date": "2026-12-08",
+    "last_date": "2026-12-09"
+  },
+  "solution": [
+    {
+      "date": "2026-12-08",
+      "kind": "access",
+      "what": "Verified catalogue entry 2577 (System A HPBK 550 & 595 + System B HPBK 483 & 599, plus fair copies/duplicates HPBK 766, 600, 1282, 725, 748), confirmed 0 competing GitHub issues/PRs, logged all 9 native IIIF scans and SHA-256s in frames.tsv, and picked collision-free slug mabeyn1902.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "transcription",
+      "what": "Produced raw diplomatic manuscript transcription_v1.txt for HPBK 550 (28 groups) & HPBK 595 (30 groups; 0 pre-shifted prefixes, 0 zeros) and 12x-audited System B transcriptions transcription_483.txt (247 tokens) & transcription_599.txt (200 tokens).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "solver",
+      "technique": [
+        "plaintext matching",
+        "key matching",
+        "key-structure hypothesis"
+      ],
+      "what": "Aligned HPBK 550 (+18 mod 81) to HPBK 766 (fixing Base-9 wrap E2_99777=حديده and anchoring E2_34273/15633/16784/74374/39559/69977); decoded HPBK 595 via synced Edition 1 key (Stage-08 15x zoom on HPBK 600 L04-L05 fixed E1_14447=د and anchored E1_14788=ي -> فردينك & فراري, resolving 2 holes so only the 2 genuine ink typos 12866 & 14314 remain open); curated full System B key_sysb.tsv (59 anchored, 4 open) and prose readings for HPBK 483 (aligned to HPBK 1282; 243/247 tokens) and HPBK 599 (aligned to HPBK 725/748; 199/200 tokens).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Measured whole-target word-level fraction_read = 0.9572 (179/187 cipher words across all 4 sheets: 550=0.9048, 595=0.9048, 483=0.9610, 599=0.9853); verified 0 silent and 0 dropped words across all 4 documents via docs/_replay.py --check and passed all 6 gates.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Round-28 maintainer review (PR #1570): docs/_replay.py --check reproduces (0 unmarked); verify_2577.py passes; words recounted with corrected/supplied words as holes: 176/187 = 0.941, below the 95% bar; method set to 'read from existing decipherment' (every telegram has a contemporary fair copy or glossed duplicate); 483 set to read in part (73/77). Scans not re-viewed (image server not reachable from the review session).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Stage-09 post-#1592 append-only 20x follow-up audit: (1) confirmed HPBK 600 L01-L02 glosses at 20x zoom (E1_71912=قصيده, E1_15136=جي, E1_65526=ضيا, E1_43841=بك -> قصيده جي زاده ضيا جلبي سعيد بك, resolving all non-construing names on 595); (2) audited 483 L08/L16 (corrected L16 741->641 telegraph slip [محل>اولنه], confirmed conflicting glosses on 711 & struck-through 765), 599 L12 (confirmed unglossed 778 with nothing in 725), and 550 L05/766 L04 (both read عرض جواب; 86963 sits before عرض as an unanchored suffix on open 55398); (3) audited all 7 bdudout independent consensus diffs on HPBK 599 at 20x zoom (reconciling 8 ink corrections: 2x 395->245, removed phantom 66 55 on L05, 84->82 on L07, removed phantom 36 57 on L12 {و ياخود}, 37->36 on L13 ك[و>ن]د; confirmed 154, 51, and L15-L16 cell counts; recorded bdudout's FreeTSA-frozen 3 Dec 2026 165/180 = 91.67% blind agreement and RFC 3161 blind holdout confirmation of System B on uncatalogued HPBK 477 & 486: 0.890 on 291 tokens vs 0.254 best control); (4) updated verify_2577.py hole-parity rule to count all corrected/supplied words as holes matching #1592 (173/185 = 0.9351 words; 0 silent, 0 dropped in docs/_replay.py --check).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Round-31 maintainer review of PR #1613: replay reproduces (492 units, 0 unmarked), verify_2577.py passes, profile valid. Recount under the 19 Nov rule: 550 19/21 and 595 19/21 (2 holes each) are read by the short-text floor; 483 73/77 (0.948) and 599 62/66 (0.939) read in part; 173/185 (0.935) overall. Brice Dudout's 599 differences checked against his comment on PR #1570 (they match the list the PR reconciles). The Koc image server (cdm21054.contentdm.oclc.org) is still refused from the review session, so the 20x digit and gloss readings are the contributor's, unchecked here. Found the folder mixes System A and System B sheets (one key, one folder), so no write-up until it is split. Status set back to in progress (the PR had set read in part).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "verification",
+      "what": "Round-31 split by key (one key, one folder): the System B sheets HPBK 483 and 599, with key_sysb.tsv, the 1282/725/748 fair-copy notes, transcriptions, decodes, reading, translation and word audit, moved from mabeyn1902 into hpbk1901 with git mv; replay.py and verify_483_599.py (the contributor's verify_2577.py) cut to these two sheets. Replay reproduces (438 units, 0 unmarked). Steps above this one were recorded for mabeyn1902 and also cover HPBK 550 and 595, now in mabeyn1901. Kept as a sibling of hpbk1896 (same table) because that page is written up. 135/143 = 0.9441: read in part; in progress.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "verification",
+      "technique": [
+        "repeat/pattern analysis"
+      ],
+      "what": "PR #1776 (gokalpselamet): HPBK 483 is a two-page item; its page 2 (Koç 482) carries three lines of numerals with letters, and its codes 568 and 674 occur nowhere in transcription_483.txt (checked in review). Not transcribed.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "method": "read from existing decipherment",
+    "method_basis": "Both telegrams have complete contemporary decipherments, HPBK 1282 (fair copy of 483) and HPBK 725/748 (fair copies of 599), and both carry the clerk's interlinear glosses; the work was transcribing the groups, aligning them with those decipherments (which extended the System B table) and checking the key output against them.",
+    "contribution": [
+      "transcription",
+      "key extended or corrected"
+    ],
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Counted on reading.md by cipher words inside the brackets (round-28 rule, kept in round 31): 483 73/77 (holes: 711 twice, 765, 69, تن[ق>ك]ه), 599 62/66 (holes: [?778], two supplied ن, ك[و>ن]د): 135/143 = 0.9441. Words broken at a line end count as two words; joined, the shares fall slightly (483 about 67/71).",
+    "fraction_read_unit": "words",
+    "fraction_read": 0.9441,
+    "verification": [
+      "contemporary decipherment",
+      "key confirms"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "impossiblebearclaw",
+        "role": "solution",
+        "date": "2026-12-08"
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "date": "1901-04-23",
+        "covers": "HPBK 483",
+        "note": "Contemporary dark-ink interlinear glosses on HPBK 483 and fair-copy decipherment HPBK 1282 in Koc University HPBK."
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "date": "1901-04-28",
+        "covers": "HPBK 599",
+        "note": "Contemporary dark-ink interlinear glosses on HPBK 599 and fair-copy decipherments HPBK 725 & 748 in Koc University HPBK."
+      },
+      {
+        "who": "dudout",
+        "role": "verification",
+        "date": "2026-12-03",
+        "note": "Independent blind two-pass transcription of HPBK 599, frozen with FreeTSA on 3 Dec 2026 (comment on PR #1570); four of its seven differences adopted at 20x by the contributor."
+      },
+      {
+        "who": "selamet",
+        "role": "pointer",
+        "date": "2026-12-10",
+        "covers": "HPBK 483 page 2",
+        "note": "PR #1776: found the untranscribed second page of HPBK 483."
+      }
+    ],
+    "key_file": [
+      "key_sysb.tsv"
+    ],
+    "texts": [
+      {
+        "doc": "hpbk-483",
+        "label": "HPBK 483 (23 Apr 1901, System B)",
+        "transcription": "transcription_483.txt",
+        "decryption": "decode_483.txt",
+        "reading": "reading.md",
+        "reading_section": "HPBK 483",
+        "contemporary": "adjacent_plaintext_1282_725_748.md",
+        "translation": "translation.md",
+        "state": "read in part",
+        "language": "ota",
+        "cipher_markup": "⟦⟧",
+        "cipher_words": 77,
+        "holes": 4,
+        "read_share": 0.9481,
+        "summary": "Yildiz Palace cipher telegram of 23 April 1901 ordering five to six large gazevi baskets of first-grade new-harvest Hayma coffee packed in patiska cotton bags, oilcloth, gazevi, sacks, and sealed round postal tins to protect against steamer bilge odor.",
+        "reading_review": {
+          "grade": "B",
+          "by": "maintainer review, round 28 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-09",
+          "note": "Read as continuous Ottoman with HPBK 1282 beside it: the coffee order (Hayme coffee in patiska bags, oilcloth, baskets, sacks, sealed tins, the steamer) construes; L08 (چوال [?765][?711]) and L16 ([?711]) leave 711 unresolved and L18 [?69]; L13 تن[ق>ك]ه is a corrected word, counted as a hole (73/77). Scans not viewed.",
+          "reader_kind": "model",
+          "independent": true
+        }
+      },
+      {
+        "doc": "hpbk-599",
+        "label": "HPBK 599 (28 Apr 1901, System B)",
+        "transcription": "transcription_599.txt",
+        "decryption": "decode_599.txt",
+        "reading": "reading.md",
+        "reading_section": "HPBK 599",
+        "contemporary": "adjacent_plaintext_1282_725_748.md",
+        "translation": "translation.md",
+        "state": "read in part",
+        "language": "ota",
+        "cipher_markup": "⟦⟧",
+        "cipher_words": 66,
+        "holes": 4,
+        "read_share": 0.9394,
+        "summary": "Yildiz Palace cipher telegram of 28 April 1901 proposing to send a delegation of ulema to persuade the notorious Yemeni rebel to leave Yemen without harm to his properties in exchange for a 40,000-50,000 kurus stipend and residence in Istanbul or another chosen city.",
+        "reading_review": {
+          "grade": "B",
+          "by": "maintainer review, round 31 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-09",
+          "note": "Re-read after PR #1613, which adopts four of Brice Dudout's seven blind-pass differences (his comment on PR #1570, 9 Dec 2026): the ulema delegation and the 40-50,000 kurus stipend read as sense with HPBK 725 beside it. Holes: [?778], two words with a supplied ن and ك[و>ن]د at L13 (pencil 36 glossed ن): 62 of 66 cipher words (0.939), read in part. Words split at line ends are counted as two, as in round 28; re-joined, the share is lower, not higher. Scans not viewed.",
+          "reader_kind": "model",
+          "independent": true
+        }
+      }
+    ],
+    "notes": "Split from mabeyn1902 (catalogue 2577) in the round-31 review. A sibling of hpbk1896 (same System B table); no holdout is claimed.",
+    "gaps": [
+      {
+        "item": "HPBK 483 L08/L16/L18 (765, 711, 69) & L13/L16 telegraph slips (42, 641)",
+        "blocker": "open-codes",
+        "detail": "20x zoom confirmed conflicting glosses on 711 (L08 قونيلـ vs L16 جق vs hpbk1896 مرسول عرضي), struck-through 765, unanchored 69, plus telegraph slips 42->ك (تن[ق>ك]ه) and 641->اولنه ([محل>اولنه][?711:جق]) counted as holes under #1592"
+      },
+      {
+        "item": "HPBK 599 L12 (778) & L01/L02/L13 editorial/slip words",
+        "blocker": "open-codes",
+        "detail": "20x zoom confirmed unglossed 778 (nothing between درسعادت and و ياخود in HPBK 725; confirmed by bdudout), plus 2x supplied [ن] on 668 and pencil slip 36->ن (ك[و>ن]د) counted as holes under #1592"
+      },
+      {
+        "item": "HPBK 483 page 2 (Koç image 482)",
+        "blocker": "workable",
+        "detail": "round 36: three lines of numerals with the clerk's letters, not transcribed or counted (gokalpselamet, PR #1776); the image is public, refused only to the review session"
+      }
+    ],
+    "codes_open": {
+      "open": 4,
+      "total": 59,
+      "tokens_open": 5
+    }
+  }
+}

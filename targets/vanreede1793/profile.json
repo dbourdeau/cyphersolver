@@ -63,7 +63,7 @@
   "key_order": "unknown",
   "word_division": "none",
   "doubled_letters": "unknown",
-  "sibling_key": "none found: of the 1793 Fagel key bundle R2842-R2852 only R2846, R2848, R2850, R2851 were examined (R2842-R2845, R2847, R2849 as thumbnails, R2852 not fetched), with R2243; no fit",
+  "sibling_key": "none found: of the 1793 Fagel key bundle R2842-R2852, R2846, R2848, R2850, R2851 were examined here, with R2243, and R2842-R2845, R2847, R2849 were tested by WAINUT against their rebuilt code (22 Oct 2026; R2852 only sampled); no fit",
   "notes": "Not the 1782 Grand Chiffre (R1024) that reads van Reede's 1787-88 despatches (vanreede1787). distinct_symbols = distinct marked forms. WAINUT (PR #66): a homophonic nomenclator in which the mark is part of the group (773m, 319v, 442B, 751B differ from the unmarked forms); 2,385 group forms rebuilt from 44 cipher/clear pairs in inv. 6695 (proposal)."
  },
  "conditions": {
@@ -186,6 +186,16 @@
    ],
    "what": "Brice Dudout reports the letter is not in the public scans of NA 1.01.02 inv. 6695, and that the online Fagel key books 1.10.29 inv. 1261, 1263 and 1265 (same family, not Van Reede's) describe null groups and 'Begin/Einde des Briefs' markers that may explain unknown groups at the start and end. Not yet checked here.",
    "result": "partial"
+  },
+  {
+   "date": "2026-10-22",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "WAINUT (LcCompany), after PR #66 was merged: the remaining 1793 Fagel keys R2842, R2843, R2844, R2845, R2847 and R2849, read by a vision model, scored against WAINUT's 527 most confident rebuilt code values: 0-3 matches per key, the level of a shifted-number control; none is R1893's code. Key readings not checked by eye; R2852 only sampled. Contributor's report on the PR #66 thread, not checked here.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -205,14 +215,14 @@
    {
     "item": "R1893 (24 Mar 1793, 696 tokens)",
     "blocker": "no-key-material",
-    "detail": "different three-digit overmarked code; keys R2846, R2848, R2850, R2851, R2243 tried; WAINUT's rebuilt code (PR #66) reads it only as a proposal (601/696 groups valued, 0.599 leave-one-out exact); a deciphered copy (Fagel archive NA 1.10.29) not searched"
+    "detail": "different three-digit overmarked code; keys R2846, R2848, R2850, R2851, R2243 tried, and R2842-R2845, R2847, R2849 tested by WAINUT against the rebuilt code (22 Oct 2026, no fit; R2852 only sampled); WAINUT's rebuilt code (PR #66) reads it only as a proposal (601/696 groups valued, 0.599 leave-one-out exact); a deciphered copy (Fagel archive NA 1.10.29) not searched"
    }
   ],
   "credits": [
    {
     "who": "lccompany",
     "role": "solution",
-    "note": "PR #66: code rebuilt from 44 cipher/clear pairs in NA 1.01.02 inv. 6695 and applied to R1893; partial decode recorded as a proposal (leave-one-out 0.599 exact)",
+    "note": "PR #66: code rebuilt from 44 cipher/clear pairs in NA 1.01.02 inv. 6695 and applied to R1893; partial decode recorded as a proposal (leave-one-out 0.599 exact); 22 Oct 2026: tested Fagel keys R2842-R2845, R2847, R2849 against the rebuilt code (no fit)",
     "date": "2026-10-21",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/66"
    },

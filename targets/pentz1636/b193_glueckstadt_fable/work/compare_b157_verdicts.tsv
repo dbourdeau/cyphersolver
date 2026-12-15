@@ -1,0 +1,34 @@
+# Second looks at the 30 stretches where b193 (Fable) and b157 differ on image 2. Made AFTER my freeze and my one decode, and after reading b157's file: not blind. They change no frozen file and no count. Crops: work/sh0.png to sh4.png, sh28.png.
+# line	pos	b193	b157	verdict from the image
+L01	1	32	37	UNRESOLVED: the second digit has a top bar and a foot like this hand's z-form 2; sense wants 37 (a)
+L01	16	33	35	b157: second digit has the flag of a 5
+L02	3	# 30 30	730? 36	PART b157: third figure is 36; the crossed 7-like sign joined to 30 stays unresolved (sign + 30, or 730)
+L02	13	220	280?	b193: both first digits alike, 220
+L04	12	7? 67?	767?	UNRESOLVED: 7, a gap, then 67; a dash joins 280 to the 7
+L06	1	24?	17	b157: hooked 1 and a crossed 7
+L06	4	18	28	b193: hooked 1, no base stroke (wort)
+L07	1	{??}	(nothing)	b193: a blot stands before 17; nothing readable lost
+L07	12	28	23	b157 (probable): lower curl of a 3
+L08	6	32	37	UNRESOLVED: same glyph as L01 pos 1
+L11	2	16?	26	b157: first digit has a base stroke
+L11	9	2?	20?	UNRESOLVED: second digit under a blot
+L12	4	33?	30?	UNRESOLVED: second digit closed like 8 or 0
+L12	9	15	19?	b157: a descending tail, 9
+L12	11	28	18	b157: hooked 1 (Proviant)
+L15	5	14	24	b193: tall 1 without base
+L15	7	16?	22?	UNRESOLVED: two blotted digits
+L16	8	21?	26?	UNRESOLVED
+L17	9	{3?}	34?	UNRESOLVED: a 3 then a blot; struck or not cannot be told
+L18	8	24	29?	b193: a 4 with descender
+L19	1	37	34	b157 (probable): crossed stroke with descender
+L19	8	31	21?	b193: 3 and 1 clear (bringt)
+L19	12	{??}	22	b193: a solid blot, then 23
+L20	7	(nothing)	18?	b193: the faint strokes before 29 are show-through
+L20	10	18?	22?	UNRESOLVED: overwritten
+L21	2	14	18	b157: closed 8 (sonst)
+L21	5	23	25	b193: 3; the hairline above is show-through
+L21	7	33 31 {??}	35 37?	PART b157: first figure 35; 31 then a blot (or 37 overwritten) unresolved
+L21	13	15	25?	b193: hooked 1 (alhie)
+L22	8	22	{22}	b157 (probable): a stroke runs through both digits
+# Tally of the 30: b193 right 10 (L02p13 L06p4 L07p1 L15p5 L18p8 L19p8 L19p12 L20p7 L21p5 L21p13); b157 right or partly right 11 (L01p16 L02p3 L06p1 L07p12 L11p2 L12p9 L12p11 L19p1 L21p2 L21p7 L22p8); unresolved 9 (L01p1 L04p12 L08p6 L11p9 L12p4 L15p7 L16p8 L17p9 L20p10). 10 + 11 + 9 = 30.
+# Shared error found (not a difference, both read 28): L06 fig 10, L06 fig 15, L09 fig 4 are 18 by form (hooked 1). See key/KEY_pentz_v3.py.

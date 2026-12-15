@@ -310,6 +310,15 @@
       ],
       "what": "Integration check of PR #698 (a model session for the maintainer; no person): ASF image A0001353 fetched from the review host (md5 d54b593a..., as stated); the five-line decipherment below the signature seen and found to agree with doc627/decipherment_627.txt; about 150 cipher groups compared by eye, identity and order agree; decode_627_w17.txt and the blind decode_once.txt reproduced with a decoder written for the check; judge counts re-added (203/262); shuffle with it-cinquecento 0 of 2,000. Doc 622 (A0001335) found to be a copy of 623 by its clear text.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "verification",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Catalogue 2391 tidy (PR #1186, Malcolm McBratney): five fields checked against NOTES, blind/BLIND_NOTES.md and doc627/transcription_627.txt (623 verso dated 16 Nov 1513; 627 has 5 cipher rows and a decipherment; 622/623 a third duplicate pair) and applied by the maintainer; decision by Daniel Bourdeau, 3 Dec 2026. Verdict stays open; no change to the decodes.",
+      "result": "worked"
     }
   ],
   "outcome": {

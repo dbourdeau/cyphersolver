@@ -1,0 +1,76 @@
+[
+  {
+    "year": 1930,
+    "date": "October 1930 (October 22 in printed inventories, October 18 in AtoM)",
+    "title": "Undeciphered Porto Alegre radiogram to Christiano Machado and Colonel Souza Filho, October 1930",
+    "correspondents": "Unidentified sender in Porto Alegre to Christiano Machado and Colonel Souza Filho",
+    "place": "Porto Alegre to Barbacena, Brazil",
+    "language": "Portuguese (expected)",
+    "region": "Americas",
+    "period": "1901-1950",
+    "shelfmark": "Arquivo Público Mineiro, Secretaria do Interior, SI-6-1-Cx.02-Pc.22-Doc.13",
+    "folio_note": "One archival document. No linked images or foliation identified.",
+    "cls": "C",
+    "status": "Both primary inventory versions and the exact AtoM item explicitly describe this radiogram as encoded and undeciphered. The source inventories give conflicting dates.",
+    "why": "One precisely identified coded communication between Porto Alegre and the Minas Gerais authorities during the 1930 Revolution.",
+    "importance": 2,
+    "solvability": 2,
+    "difficulty": 3,
+    "score_note": "Exact archival holdings are known. The ciphertext and applicable key require archival retrieval.",
+    "verify": "Request the original Doc. 13 and verify the manuscript date, code groups and any attached interpretation. Compare both date variants with the Porto Alegre outgoing telegram registers.",
+    "source": "Arquivo Público Mineiro official printed inventory and item-level AtoM record.",
+    "seen": "finding aid",
+    "access": "archive",
+    "needs_archive_scan": "yes",
+    "access_note": "Exact item descriptions online. The AtoM record has no attached facsimile.",
+    "links": [
+      {
+        "label": "Exact AtoM item record",
+        "href": "https://atom.arquivopublico.mg.gov.br/index.php/br-mgapm-si-6-1-cx-02-pc-22-doc-13-2"
+      },
+      {
+        "label": "Official 2025 inventory PDF p. 357",
+        "href": "https://www.arquivopublico.mg.gov.br/wp-content/uploads/2024/09/INVENTARIO-DO-FUNDO-SECRETARIA-DO-INTERIOR-atualizacao-2025.pdf#page=357"
+      },
+      {
+        "label": "Earlier official printed inventory PDF p. 438",
+        "href": "https://www.arquivopublico.mg.gov.br/wp-content/uploads/2023/11/INVENTARIO_DO_FUNDO_SECRETARIA_DO_INTERIOR.pdf#page=438"
+      },
+      {
+        "label": "Packet 22 exact item list",
+        "href": "https://atom.arquivopublico.mg.gov.br/index.php/br-mgapm-si-6-1-cx-02-pc-22-18/informationobject/inventory"
+      },
+      {
+        "label": "Separate Revolution of 1930 collection inventory",
+        "href": "https://www.arquivopublico.mg.gov.br/wp-content/uploads/2023/11/INVENTARIO_DA_COLECAO_REVOLUCAO_DE_1930.pdf"
+      }
+    ],
+    "vetting": {
+      "gate": 1,
+      "date": "2026-12-07",
+      "by": "dbourdeau with Codex",
+      "seen": {
+        "kind": "not online",
+        "where": "https://atom.arquivopublico.mg.gov.br/index.php/br-mgapm-si-6-1-cx-02-pc-22-doc-13-2 and exact row in https://www.arquivopublico.mg.gov.br/wp-content/uploads/2024/09/INVENTARIO-DO-FUNDO-SECRETARIA-DO-INTERIOR-atualizacao-2025.pdf#page=357",
+        "extent": "One archive document, item 13 in box 2, packet 22. Original not viewed.",
+        "cipher": "Primary exact description: ‘Radiograma cifrado, de Porto Alegre, ao Secretário do Interior Christiano Machado e Cel. Souza Filho, em Barbacena. Não decifrado.’"
+      },
+      "prior_art": {
+        "decode": "Checked project catalogue and leads for Christiano Machado, Souza Filho, APM, Secretaria do Interior and the exact Doc. 13 reference. No scoped overlap.",
+        "tomokiyo": "Exact archive reference, two dates and addressee searches found no matching public reading.",
+        "lasry": "No matching cryptanalytic treatment located.",
+        "edition": "Both official inventories and the exact AtoM record attach the cipher and undeciphered statements to the same identifier and named route. The separate REV collection inventory has no indexed matching route or date reference. Exact scans and outgoing register not accessible in this pass.",
+        "literature": "Read exact inventory and adjacent official item descriptions. Exact-date searches and the FGV historical account did not identify a plaintext reading of this witness."
+      },
+      "key_check": "No key tied to the exact sender and recipients surfaced. Some surrounding 1930 communications were coded and subsequently read. No original ciphertext is exposed to test.",
+      "duplicates": "Same route and item number make the October 18/22 discrepancy one witness. Neighboring items address Ataliba Osório in Bahia or Souza Filho alone on October 24/25. The official descriptions do not attach a decoded sibling to Doc.13. The original and full outgoing copy series remain uncollated.",
+      "searches": [
+        {
+          "query": "Christiano Machado Souza Filho Porto Alegre Barbacena radiograma October 18/22 1930 nao decifrado",
+          "result": "Matched exact archive item and both printed descriptions. No matching full reading found."
+        }
+      ],
+      "verdict": "open"
+    }
+  }
+]

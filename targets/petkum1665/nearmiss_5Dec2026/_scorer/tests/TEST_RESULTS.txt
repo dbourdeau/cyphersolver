@@ -1,0 +1,115 @@
+TEST RUN 2026-12-05T13:42:59Z
+== 1. three readers, default (align=lev, lines=label)
+columns 62 = stood 50 + holes 8 + holes_text 4 ; stood with a doubt mark 3 ; unanimous 32
+PASS 01_144R.jpg L01 [clear line]   [all agree on a clear-line value]
+PASS 01_144R.jpg L02 Monsieur 201 S03 S07 HOLE 354   [3-way split 340/341/342 -> HOLE]
+PASS 01_144R.jpg L03 que 267 S05 S06 18 Excellence   [S06? counts as S06; trailing , and . stripped]
+PASS 01_144R.jpg L04 HOLE S03 116   [[...] is no vote: col1 has one vote only -> HOLE; S03 2-of-3 beats S04]
+PASS 01_144R.jpg L05 201 202 HOLE   [201?+201?+201 and 202+202? stand, written bare; 205/206/207 -> HOLE]
+PASS 01_144R.jpg L06 10 50 11 12 13 14 HOLE   [ref A (median count 5); B and C both insert 50 in the same gap -> recursive vote -> stands; B lacks 13 14 (A,C agree); C's lone 15 -> HOLE]
+PASS 01_144R.jpg L07 201 203 204   [{ins:204} placed inline; {del:9} dropped]
+PASS 01_144R.jpg L08 HOLE-TEXT HOLE le   [three different clear words -> HOLE-TEXT; 267/287/[...] -> HOLE (cipher kind)]
+PASS 01_144R.jpg L09 S03 S05 S05 S12   [s3, S3, S5, s05 normalised to S%02d]
+PASS 01_144R.jpg L10 77 78   [line absent in A; B and C agree]
+PASS 03_154L.jpg L01 373 {sign:hooked loop}   [{sign:} text lowercased and space-normalised before agreement]
+PASS 03_154L.jpg L02 51 a 14 HOLE   [C's extra doubtful 15? is a lone insertion -> HOLE]
+PASS 03_154L.jpg L03 99 98   [unanimous]
+/home/claude/nearmiss_5Dec/_scorer/tests/expected_ABC_label.txt: 13 pass, 0 fail
+== 2. same, align=difflib (the SCORING_PLAN proposal)
+columns 63 = stood 50 + holes 9 + holes_text 4 ; stood with a doubt mark 3 ; unanimous 33
+PASS 01_144R.jpg L01 [clear line]   [all agree on a clear-line value]
+PASS 01_144R.jpg L02 Monsieur 201 S03 S07 HOLE 354   [3-way split 340/341/342 -> HOLE]
+PASS 01_144R.jpg L03 que 267 S05 S06 18 Excellence   [S06? counts as S06; trailing , and . stripped]
+PASS 01_144R.jpg L04 HOLE S03 116   [[...] is no vote: col1 has one vote only -> HOLE; S03 2-of-3 beats S04]
+PASS 01_144R.jpg L05 201 202 HOLE   [201?+201?+201 and 202+202? stand, written bare; 205/206/207 -> HOLE]
+PASS 01_144R.jpg L06 10 50 11 12 13 14 HOLE   [ref A (median count 5); B and C both insert 50 in the same gap -> recursive vote -> stands; B lacks 13 14 (A,C agree); C's lone 15 -> HOLE]
+PASS 01_144R.jpg L07 201 203 204   [{ins:204} placed inline; {del:9} dropped]
+PASS 01_144R.jpg L08 HOLE-TEXT HOLE le   [three different clear words -> HOLE-TEXT; 267/287/[...] -> HOLE (cipher kind)]
+PASS 01_144R.jpg L09 S03 S05 S05 S12   [s3, S3, S5, s05 normalised to S%02d]
+PASS 01_144R.jpg L10 77 78   [line absent in A; B and C agree]
+PASS 03_154L.jpg L01 373 {sign:hooked loop}   [{sign:} text lowercased and space-normalised before agreement]
+PASS 03_154L.jpg L02 51 a 14 HOLE   [C's extra doubtful 15? is a lone insertion -> HOLE]
+PASS 03_154L.jpg L03 99 98   [unanimous]
+/home/claude/nearmiss_5Dec/_scorer/tests/expected_ABC_label.txt: 13 pass, 0 fail
+== 3. lines=content (reader C numbers page 11 one line off)
+columns 62 = stood 50 + holes 6 + holes_text 6 ; stood with a doubt mark 3 ; unanimous 43
+PASS 11_195.jpg L00a HOLE-TEXT HOLE-TEXT HOLE-TEXT HOLE-TEXT HOLE-TEXT   [C's extra first line is unmatched -> lone line -> all holes (text)]
+PASS 11_195.jpg L01 de 31 32 33   [C's L02 matched by content to L01]
+PASS 11_195.jpg L02 la 41 42 43   [C's L03 matched to L02]
+PASS 11_195.jpg L03 le 51 52   [C's L04 matched to L03]
+/home/claude/nearmiss_5Dec/_scorer/tests/expected_ABC_content_p11.txt: 4 pass, 0 fail
+PASS 01_144R.jpg L01 [clear line]   [all agree on a clear-line value]
+PASS 01_144R.jpg L02 Monsieur 201 S03 S07 HOLE 354   [3-way split 340/341/342 -> HOLE]
+PASS 01_144R.jpg L03 que 267 S05 S06 18 Excellence   [S06? counts as S06; trailing , and . stripped]
+PASS 01_144R.jpg L04 HOLE S03 116   [[...] is no vote: col1 has one vote only -> HOLE; S03 2-of-3 beats S04]
+PASS 01_144R.jpg L05 201 202 HOLE   [201?+201?+201 and 202+202? stand, written bare; 205/206/207 -> HOLE]
+PASS 01_144R.jpg L06 10 50 11 12 13 14 HOLE   [ref A (median count 5); B and C both insert 50 in the same gap -> recursive vote -> stands; B lacks 13 14 (A,C agree); C's lone 15 -> HOLE]
+PASS 01_144R.jpg L07 201 203 204   [{ins:204} placed inline; {del:9} dropped]
+PASS 01_144R.jpg L08 HOLE-TEXT HOLE le   [three different clear words -> HOLE-TEXT; 267/287/[...] -> HOLE (cipher kind)]
+PASS 01_144R.jpg L09 S03 S05 S05 S12   [s3, S3, S5, s05 normalised to S%02d]
+PASS 01_144R.jpg L10 77 78   [line absent in A; B and C agree]
+PASS 03_154L.jpg L01 373 {sign:hooked loop}   [{sign:} text lowercased and space-normalised before agreement]
+PASS 03_154L.jpg L02 51 a 14 HOLE   [C's extra doubtful 15? is a lone insertion -> HOLE]
+PASS 03_154L.jpg L03 99 98   [unanimous]
+/home/claude/nearmiss_5Dec/_scorer/tests/expected_ABC_label.txt: 13 pass, 0 fail
+   page 11 under lines=label, for contrast:
+=== PAGE 11_195.jpg ===
+L01 HOLE-TEXT de 31 32 33
+L02 la 41 42 43
+L03 HOLE-TEXT le 51 52
+L04 HOLE-TEXT HOLE HOLE
+
+== 4. four readers, 2-2 split
+columns 55 = stood 43 + holes 11 + holes_text 1 ; stood with a doubt mark 3 ; unanimous 0
+PASS 03_154L.jpg L01 373 {sign:hooked loop}   [A,B agree; D,E absent]
+PASS 03_154L.jpg L03 HOLE HOLE   [2-2 split 99/97 and 98/96 -> no single value has the most votes -> HOLE]
+/home/claude/nearmiss_5Dec/_scorer/tests/expected_4readers.txt: 2 pass, 0 fail
+== 5. determinism: rerun test 1 and compare bytes
+PASS identical outputs on rerun
+== 6. convert + frozen decode on the test consensus (plumbing only; the tokens are invented)
+CONVERT_LOG paulmyer_convert.py v1
+combined: ABC_label.txt sha256 9244240efeb292032c166780d1704358b6aa24bbbc8477c964abee334ec38864
+key: sha256 c44f5b560898538d299c4afe6e74c57f72b9c64a6a269a502ca6b0b79033fdea (frozen v7)
+letter	lines	cipher_runs	cipher_tokens	holes_in_runs	sign_tokens	labels_mapped	numbers	clear_tokens	holes_text	file	sha256
+1664-04-18	10	9	32	5	0	9	18	5	1	paulmyer_1664-04-18.txt	26e4d23f5e25ccd7396d612543c1320bbfbe5c705dc85da7f1590430d66c1825
+leaf150R	0	0	0	0	0	0	0	0	0	paulmyer_leaf150R.txt	e9030c2e9e2aa8299ccbe99dee80510eb6f48bb172fb0d3bea74d5c335ae6bda
+1664-05-23	3	4	7	1	1	0	5	1	0	paulmyer_1664-05-23.txt	2f3206e2963a0c9ac0fa93cd0d968882d6f3d05e2a9b28ed76849fb178777555
+1664-06-26	0	0	0	0	0	0	0	0	0	paulmyer_1664-06-26.txt	e0f611c37abb8f24ca8a5243c3a9915d06ad0047774917d14c9209689179a43f
+1665-03-31	0	0	0	0	0	0	0	0	0	paulmyer_1665-03-31.txt	163e5a79837fa57eb255ffe99833ca6288181f315493cae904d14803a8526ff0
+1665-04-14	0	0	0	0	0	0	0	0	0	paulmyer_1665-04-14.txt	9d10579df96daf477ab2ec9c8809d2f56f6f3153a876cc20639f74261d62aed9
+1665-09-15	4	4	10	2	0	0	8	3	3	paulmyer_1665-09-15.txt	ba22384752fae7fb9f26eeba758471aeaf4130a0bdfc59ef051813879f45fd5f
+-- converted 1664-04-18:
+# paulmyer_1664-04-18: combined consensus (2-of-N), converted by paulmyer_convert.py v1 for frozen decode.py; pages 01_144R.jpg
+01_144R.L01|[clear line]
+01_144R.L02|Monsieur <201.B.MT._.354>
+01_144R.L03|que <267.PSI.BET.18> Excellence
+01_144R.L04|<_.B.116>
+01_144R.L05|<201.202._>
+01_144R.L06|<10.50.11.12.13.14._>
+01_144R.L07|<201.203.204>
+01_144R.L08|_ <_> le
+01_144R.L09|<B.PSI.PSI.G>
+01_144R.L10|<77.78>
+-- decoded 1664-04-18:
+# tokens total 32 = tierA 15 + tierB 4 + tierC 0 + unknown 12 ; distinct 22
+# unknown tokens: [('10', 1), ('11', 1), ('12', 1), ('13', 1), ('50', 1), ('77', 1), ('78', 1), ('_', 5)]
+01_144R.L01|[clear line]
+01_144R.L02|Monsieur «de·i·s·[_]·si»
+01_144R.L03|que «le·n·r·e» Excellence
+01_144R.L04|«[_]·i·(la France?)»
+01_144R.L05|«de·di·[_]»
+01_144R.L06|«[10]·[50]·[11]·[12]·[13]·a·[_]»
+01_144R.L07|«de·do·du»
+01_144R.L08|_ «[_]» le
+01_144R.L09|«i·n·n·p»
+01_144R.L10|«[77]·[78]»
+-- converted + decoded 1664-05-23:
+# paulmyer_1664-05-23: combined consensus (2-of-N), converted by paulmyer_convert.py v1 for frozen decode.py; pages 03_154L.jpg
+03_154L.L01|<373.SIGN>
+03_154L.L02|<51> a <14._>
+03_154L.L03|<99.98>
+# tokens total 7 = tierA 2 + tierB 0 + tierC 0 + unknown 4 ; distinct 7
+# unknown tokens: [('98', 1), ('99', 1), ('SIGN', 1), ('_', 1)]
+03_154L.L01|«(traitté?)·[SIGN]»
+03_154L.L02|«{le Roy de Danemark (V. M.)}» a «a·[_]»
+03_154L.L03|«[99]·[98]»

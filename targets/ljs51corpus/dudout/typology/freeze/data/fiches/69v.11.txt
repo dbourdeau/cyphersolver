@@ -1,0 +1,23 @@
+# UNITÉ 69v.11
+
+## Record chains_all.json : 69v.11
+- style: "same curled alphabet as chain 69r.12 (loop+hook 'er', inverted triangle, H, =H, ta-hook b, Pi, omega, sweep, ^ with a dot, kaf-slash, V, double hump); dividers a stroke with three dots"
+- red_gloss: false
+- technique_note: "69v l.9-10: ثم كتبت له / عظم الله شانه ('then I wrote to him'); after it 70r l.3-4: وهذان البيتان لي من قصيدة ارسلتها للوزير موفق الدين / من الشام اولها ('these two verses are mine, from a qasida I sent to the vizier Muwaffaq al-Din from Syria; its opening is:') + l.5-6 the opening couplet يا نسيما وافت الى المشتاق وشذاها يضوع في الآفاق / سحبت ذيلها على الروض حتى فاح في الشام نشرها والعراق (not enciphered); l.7: وفيهما ازحاف [?] جاير في محمول [?] فحلهما سريعا وارسلهما وهما ('there is a prosodic licence [?] in them ...; he solved them quickly and sent them, and they are')"
+- notes: "The draft took 70r l.5-6 (the qasida's opening) for the plaintext; the enciphered pair is l.8-9, as the sign count and the group lengths show. A tear at the top left of 69v l.11."
+- fit_check: "fits: 73 signs = 73 letters; 16 word groups = 16 words, every group the length of its word (6,3,4 | 5,6, كوابل 3+2 over the line end, 5 | 2,4 | 5,5,4 | 4,5,3,7)."
+- answered: "yes"
+- plaintext.text: "فرقادي سطا عليه سهادي ودموعي كوابل غيداق / ان رضوا ادمعي وسهدي بهذا منهم محمول على الاحداق"
+- style de la chaîne citée 69r.12: "curled signs: loop+hook ('er'), sweep, triangle, inverted triangle, Pi, omega cup, long sin, ^ with a dot, 4-hook, 2-hook, crossed bars, h-hook, d-loop; dividers a stroke with three dots"
+
+## Ligne keys_eye/REPORT.md
+| 69v.11 | 73 | 73 | 73 | 20 | 6 | 100.0% / 100.0% (67 occ.) | n/a | consistent once read from the cipher: 73 signs = 73 letters, 16 groups = 16 words; one letter per shape and one shape per letter (67/67); record ادمعي is مدمعي (cipher H = م, and the clear text on 70r l.9 has مدمعي), بهذا is فهذا in the cipher |
+
+## keys_eye/69v.11.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 73
+- letters: 73
+- measures: {"signs_total": 73, "letters_total": 73, "aligned_pairs": 73, "surplus_signs": 0, "dropped_letters": [], "shapes": 20, "singleton_shapes": 6, "singletons": ["S8", "S14", "S15", "S16", "S18", "S19"], "repeated_occurrences": 67, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}, "shapes_with_two_or_more_letters": {}}
+- verdict: "consistent once read from the cipher: 73 signs = 73 letters, 16 groups = 16 words; one letter per shape and one shape per letter (67/67); record ادمعي is مدمعي (cipher H = م, and the clear text on 70r l.9 has مدمعي), بهذا is فهذا in the cipher"
+- notes: "Rows 69v l.11-13 (segmenter l.12-14 of image 0084_0143) and 70r l.1-2 (image 0084_0144): 13 + 14 + 13 + 14 + 19 = 73, as the record; كوابل runs over the line end (3 + 2). Plain 1x / 0.85x line crops and 1.5x zooms. The text keyed is as enciphered: ادمعي -> مدمعي (the first sign is H, which is م in ودموعي, منهم, محمول and in this word; the clear text on 70r l.9 reads رضوا مدمعي), بهذا -> فهذا (the first sign is the same sweep as the ف of فرقادي; فهذا is also what the grammar wants after ان with a nominal answer; the clear text there is not clearly dotted). With the record wording the sweep would write ف and ب and H ا and م. Alif is the open hook (11), ya the er-loop (8), dal the horned triangle (7)."
+- fit_against_record_wording: {"record_text": "فرقادي سطا عليه سهادي ودموعي كوابل غيداق ان رضوا ادمعي وسهدي بهذا منهم محمول على الاحداق", "record_letters": 73, "cipher_form_letters": 73, "letters_matching_in_order": 71, "differences_cipher_vs_record": [["replace", "م", "ا"], ["replace", "ف", "ب"]], "record_words": 16}

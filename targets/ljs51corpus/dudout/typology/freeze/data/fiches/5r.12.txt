@@ -1,0 +1,21 @@
+# UNITÉ 5r.12
+
+## Record chains_all.json : 5r.12
+- style: "geometric simple signs (triangles, H, M, box-like, '٦' hooks), dotted-alif dividers; black ink, no red"
+- red_gloss: false
+- technique_note: "5r l.3-10: 'يقبل الارض ... المترجم الاتي فيه اربعة انواع من التراجم ... الاول ما اعتدناه من الحروف المقطعة والصور المنوعة فاذا انحل للمخدوم بسط الله ظلاله بجد لفظه لفظ خبر في الانشاء وفي غضونه مترجم اخر في معنى الدعاء وفي ضمنه اسم نبي في الذكر مذكور وفي ضمن الضمن اسم رجل شكور فالصورة واحدة والصيغ مختلفة' (this cipher contains four kinds: the first the usual separated letters and varied shapes; its wording a statement in the form of a command; inside it a second text in the sense of prayer, inside it the name of a prophet, and inside that the name of a grateful man; the form is one, the wordings differ). 5v l.9-13 repeats: four kinds; first the wording [plaintext], second the prayer 'رب احفظ ما وهبت' from the initial letters, third from names of masculine genera. 6r l.1-10 gives the hidden names: Musa (m from Halab city, w from asad wild beast, s from mijann weapon, y from a vessel) and Hamid (from asad, mijann, durra) and 'I swear I know no one in this age who could solve this'"
+- notes: "A multi-layer riddle: the compiler says the same form carries four wordings; only the first wording is the one the sign count matches. The hidden names (Musa, Hamid) are in the hidden layers, not in the sign count."
+- fit_check: "fits: 52 signs vs 53 letters (-1); dividers+1 = 11 groups vs 12 words (-1)."
+- answered: "yes"
+- plaintext.text: "رايت كلبا اسدا احطوما فصدمه ظهر مجنى المرصع وسطها النه بدت تبهره"
+
+## Ligne keys_eye/REPORT.md
+| 5r.12 | 51 | 51 | 51 | 19 | 5 | 100.0% / 100.0% (46 occ.) | n/a | consistent once corrected: رايت بحلب اسدا حطوما ... وسط هالته بدره تبهر; the word initials give the compiler's second wording رب احفظ ما وهبت |
+
+## keys_eye/5r.12.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 51
+- letters: 51
+- measures: {"signs_total": 51, "letters_total": 51, "aligned_pairs": 51, "surplus_signs": 0, "dropped_letters": 0, "shapes": 19, "singleton_shapes": 5, "singletons": ["S13", "S16", "S17", "S18", "S19"], "repeated_occurrences": 46, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "shapes_with_two_or_more_letters": {}, "letters_with_two_or_more_shapes": {}, "dividers": 12, "groups": 12, "words": 12}
+- verdict: "key consistent once the plaintext is corrected: 51 signs = 51 letters, 12 groups = 12 words, one letter per shape, one shape per letter; the corrected words also give the second wording (initial letters = رب احفظ ما وهبت) exactly"
+- notes: "Rows 5r l.12, 5r l.13, 5v l.1, 5v l.2 and a 4-sign column in the left margin of 5v beside l.1-2, written upward with the signs turned 90 degrees clockwise (S4 S5 S15 S1 from the bottom, then a turned divider at the top: the 'D ∴' above l.1 and the 'B' marks at the ends of l.1 and l.2 are this column). By eye 12+11+12+12+4 = 51 signs (record 13 x 4 = 52), 12 dividers (record 10). Record plaintext corrected from the groups: (1) word 2 is بحلب 'in Aleppo', not كلبا: S6 (Ʉ) is ح in حطوما as well, S7 (ш) is ل in المرصع and هالته, S5 is ب in بدره and تبهر; 6r names Halab the city as one of the hidden words; (2) احطوما is حطوما (5 signs; اسدا حطوما 'a smashing lion'); (3) وسطها النه is وسط هالته 'in the middle of its halo' (groups of 3 and 5; the page's 'هالنه' is هالته with the ت dots merged); (4) بدت تبهره is بدره تبهر (groups of 4 and 4; on the page 5v l.11 the ر and ه of بدره are written as the compiler read بدت, the last word ends in ر). Check from the riddle itself: 5v l.12 says the second wording is the prayer رب احفظ ما وهبت; the initial letters of the twelve corrected words are ر ب ا ح ف ظ م ا و ه ب ت = رب احفظ ما وهبت exactly, while the record's words give ك for ب (word 2) and ا for ح (word 4) and ا for ه (word 10). مجنى keeps its final ى (S3, the ي of رايت). The ن of مجنى (S18, slanting leg) and ب (S5, short vertical leg) are distinct shapes at 3x. The third and fourth wordings (Musa, Hamid) are not keyed here."

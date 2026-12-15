@@ -1,0 +1,9 @@
+# Riksarkivet, Adolf Ebers to Charles XI, 1662–1666
+
+Diplomatica Muscovitica, Moskva, SE/RA/2113/2113.1/3/b/602, [R0003225](https://sok.riksarkivet.se/bildvisning/R0003225_00001). Screened all 172 frames in sequence at contact-sheet scale. Frame 2 required a 400 px wide request and shows the volume spine. Frame 172 is the end marker. Enlarged frames 61, 65, 67, 69, 71, 72, 75, 85, 114, 123, 139, 146, 165, 166 and 170. Several spreads have bleed-through, overlapping material or trimmed margins. This sweep did not transcribe every cipher group.
+
+The numerical cipher is abundant from the second half of 1663 onward. Interlinear German readings are identifiable on all sampled cipher frames, although their extent varies. Frame 166 left repeats a line visible at the bottom left of frame 165. No independently unsolved passage was confirmed.
+
+[Frame 114 right](https://sok.riksarkivet.se/bildvisning/R0003225_00114), Moscow, 23 September 1664, is a useful check on apparent gaps. The decipherer supplied the beginning of the postscript; the next three lines lack continuous glossing. The [existing Ebers key](https://cyphersolver.com/ebers1664.html) reads through the gap. For example, `94.39.22.68.47.45.20.22.45.68.39.22.41.22.45.36.22.94.15.45.95.94.18.38.15.24.95.22.45` gives *sie von den vielen Gesantschaften*. The following cipher resumes with *nach Schweden* and *gegangen*, followed by clear German. The isolated sign 46 near the beginning of the postscript makes *man* in context and is listed as unresolved in the existing key table.
+
+The [earlier western sweep](../sweep_2026-11_riksarkivet_west/findings.md) documents further detailed readings, including the contemporary interlinears at frames 106, 108, 121, 138 and 160. Lead 2315 and the existing solved target cover this cipher family.

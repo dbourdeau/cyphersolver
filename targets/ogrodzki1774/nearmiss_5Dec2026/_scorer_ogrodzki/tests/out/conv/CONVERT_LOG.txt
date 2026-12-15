@@ -1,0 +1,10 @@
+CONVERT_LOG ogrodzki_convert.py v1; readers in order: A, B, C
+reader A: /home/claude/nearmiss_5Dec/_scorer_ogrodzki/tests/readerA.txt sha256 504781f0d7294470c3e61e50e534078852e708ad5045d816178450a083be5b2b
+reader B: /home/claude/nearmiss_5Dec/_scorer_ogrodzki/tests/readerB.txt sha256 de6ebdfb8cdaa4bb5d170585077ddfee3c1246bc087e4a0d42d9ce0d19e6e25f
+reader C: /home/claude/nearmiss_5Dec/_scorer_ogrodzki/tests/readerC.txt sha256 da92b31762148b5741b2e9b33f344288f089d00752703addd0b7c072ff9da128
+page	scored_lines_written	groups_written	stood	holes	dropped	unscored_lines	file	sha256
+s587R	11	26	23	3	3	0	tx_s587R.txt	d4705ddb61e98cdad6752a9e6b67e480e4315782e2f6024bd75336ce8bb504fb
+s584	1	2	2	0	0	1	tx_s584.txt	4d2883f47bbff9515a50271fd651bd51dc01e08e5d047e12b97e92cfaa8f0137
+s582L	1	2	2	0	0	0	tx_s582L.txt	c5a737be1a4e55909f76b2de93b4db1a437ec97a952b975ed95627dc1523bd76
+s582R	1	2	2	0	2	0	tx_s582R.txt	e307192d4118eafe0b47d7f46b2d40cc9587f3b5303865c2190701b284405a21
+(groups, stood, holes and dropped count scored L-lines only; CW excluded as decode.py skips it)

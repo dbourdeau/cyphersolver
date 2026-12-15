@@ -1,0 +1,21 @@
+# UNITÉ 26v.11
+
+## Record chains_all.json : 26v.11
+- style: "comb-with-ball (m-like with a dot), T-arrow, tall loop 'b', 6-hook, sin stroke, I-bar, cup, X-in-box, arrow; dotted stem dividers"
+- red_gloss: false
+- technique_note: "26v l.10: ومن ذلك ايضا ('and of that kind likewise'), with a small black word over its left end read الورد [?] (not read with confidence); 27r l.6: fa-halaltuhu sari'an li-suhulatihi wa-huwa = 'I solved it quickly because of its ease, and it is'"
+- notes: "26v line numbers follow the segmenter (l.8 is the overflow word طلب, l.10 the heading); its lines 11-12 are this cipher misclassed as Arabic. The page-pass draft read the interlinear word as a variant (سرورا/سهورا); it is شهورا, the end of the first hemistich. لين = لئن without hamza."
+- fit_check: "fits: 80 signs (26v l.11-12 counted by eye because the segmenter classes them as Arabic; 26v l.13 and 27r from the segmenter, checked on the overlay, no splits) vs 79 letters; 17 dividers / about 18 groups vs 18 words."
+- answered: "yes"
+- plaintext.text: "ولقد نذرت لين رايتك سالما لاصوم لله الكريم شهورا / حذرا عليك من الزمان وصرفه حتى تعود مويدا منصورا"
+
+## Ligne keys_eye/REPORT.md
+| 26v.11 | 79 | 79 | 79 | 20 | 5 | 100.0% / 100.0% (74 occ.) | n/a | consistent; record text confirmed |
+
+## keys_eye/26v.11.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 79
+- letters: 79
+- measures: {"signs_total": 79, "letters_total": 79, "words": 18, "groups": 17, "aligned_pairs": 79, "surplus_signs": 0, "dropped_letters": 0, "shapes": 20, "singleton_shapes": 5, "singletons": ["S12", "S16", "S19", "S20", "S3"], "repeated_occurrences": 74, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "key consistent: 79 signs = 79 letters, 74/74 repeated occurrences one letter per shape, 20 shapes for 20 letters, no homophones (ك's I-shape in رايتك taken as a variant of Ŧ)."
+- notes: ["Text as enciphered = the record's: ولقد نذرت لين رايتك سالما لاصوم لله الكريم شهورا / حذرا عليك من الزمان وصرفه حتى تعود مويدا منصورا (لين for لئن and مويدا for مؤيدا, no hamza sign).", "Counts by eye: 26v l.11 11, l.12 10, l.13 9; 27r l.1 11, l.2 9, l.3 11, l.4 10, l.5 8 = 79 (record 80). 17 dividers for the 17 word ends inside the text.", "The د sign (LbL: small loop, long bar, peaked loop) is one sign, not two; read so, ولقد has 4 signs."]

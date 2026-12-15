@@ -1,0 +1,80 @@
+[
+  {
+    "counted": true,
+    "year": 1919,
+    "date": "29 March 1919",
+    "title": "Joseph O. Mauborgne to George Fabyan, Signal Corps printing-telegraph challenge, 29 March 1919",
+    "correspondents": "Lieut. Col. Joseph O. Mauborgne, U.S. Army Signal Corps \u2192 Colonel George Fabyan, Riverbank Laboratories",
+    "place": "Washington, D.C. \u2192 Chicago",
+    "language": "English (expected)",
+    "region": "Americas",
+    "period": "1901-1950",
+    "shelfmark": "NSA William F. Friedman Collection of Official Papers, FOLDER 545, A4148928, pp. 1\u20132",
+    "folio_note": "Page 1 is the signed forwarding letter. Page 2 is the corrected challenge enclosure. Mauborgne asked Fabyan to return an earlier version sent several days before because of an enciphering error.",
+    "cls": "C",
+    "status": "The complete challenge ciphertext survives. No decipherment or key for this witness was located.",
+    "why": "An authenticated Signal Corps test of early printing-telegraph cryptography, preserved between the 1918 Bell trials and the autumn 1919 Riverbank challenge.",
+    "importance": 3,
+    "solvability": 1,
+    "difficulty": 5,
+    "score_note": "The original image supplies a single complete ciphertext. The matching tape material is unidentified.",
+    "verify": "Check AT&T Archives files 41-10-03-01 and 433-06-01-02 and the George C. Marshall Foundation William Friedman papers items 669 and 669.2\u2013669.5 for this specific 29 March enclosure or tape.",
+    "links": [
+      {
+        "label": "NSA declassified scan, ciphertext on page 2",
+        "href": "https://www.nsa.gov/Portals/75/documents/news-features/declassified-documents/friedman-documents/patent-equipment/FOLDER_545/41783269082231.pdf#page=2"
+      },
+      {
+        "label": "Backup copy of the NSA scan",
+        "href": "https://files.4in1.ws/NSA%20Friedman%20Documents/PatentandEquipmentRecords/FOLDER_545/41783269082231.pdf#page=2"
+      },
+      {
+        "label": "Friedman\u2019s account of the autumn 1919 challenge",
+        "href": "https://www.nsa.gov/portals/75/documents/news-features/declassified-documents/friedman-documents/reports-research/FOLDER_433/41711059075043.pdf#page=4"
+      },
+      {
+        "label": "Bellovin\u2019s archival study of the 1918 and 1919 trials",
+        "href": "https://mice.cs.columbia.edu/getTechreport.php?format=pdf&techreportID=1576#page=11"
+      }
+    ],
+    "seen": "image",
+    "source": "NSA William F. Friedman Collection of Official Papers, FOLDER 545",
+    "access": "online",
+    "needs_archive_scan": "no",
+    "repository": "nsa",
+    "vetting": {
+      "date": "2026-12-06",
+      "by": "dbourdeau with Codex",
+      "seen": {
+        "kind": "scan",
+        "where": "https://files.4in1.ws/NSA%20Friedman%20Documents/PatentandEquipmentRecords/FOLDER_545/41783269082231.pdf#page=2",
+        "extent": "One page of ciphertext, approximately 850 printed characters in 20 lines, with a one-page signed cover.",
+        "cipher": "The enclosure prints 20 lines of grouped cipher teleprinter symbols. A legible opening sample is UEPIX V6NUY OZLHI and it closes X4C73 DE. Its typed caption assigns it to Fabyan for solution on 29 March 1919."
+      },
+      "prior_art": {
+        "decode": "Public DECODE RecordsList searches for A4148928, Mauborgne, Fabyan and Printing Telegraph returned no matching table entry.",
+        "tomokiyo": "Cryptiana\u2019s cipher index and an exact-domain search for Fabyan, Mauborgne and printing telegraph produced no item match.",
+        "lasry": "Exact searches for the document number, corresponding names, date and distinctive cipher groups yielded no reading by Lasry or in HistoCrypt.",
+        "edition": "The NSA declassified document supplies the cipher and cover. In the same file, A4148929 discusses Fabyan\u2019s reading of Bell\u2019s separate No. 3, and A4148924 describes an earlier decrypt with a different opening. A4148915 reports that Fabyan solved four messages furnished separately by Capt. Powell during a Chicago visit.",
+        "literature": "Friedman\u2019s Can Cryptologic History Repeat Itself? describes the different September and October 1919 simulated network batches sent after the August agreement. Bellovin\u2019s study distinguishes the June 1918 Bell tests and the later Riverbank exercise. Neither identifies a reading of A4148928."
+      },
+      "key_check": "Friedman recovered the pair of key tapes for the October batch. No register or key witness ties those tapes to the independently enclosed 29 March trial. The original key tapes for this enclosure have not been identified.",
+      "duplicates": "The 1915 Mauborgne challenge uses a different cipher and the 1917 MI-8 candidate is separately dated and filed. The June 1918 AT&T trial packet is NSA A4148934. The separately solved October 1919 batch comprised about 150 messages. Exact document ID, opening sample and title searches found no existing repo row. The GitHub open-issue search for Fabyan returned zero.",
+      "searches": [
+        {
+          "query": "A4148928, 41783269082231, UEPIX V6NUY OZLHI, March 29 1919, Mauborgne Fabyan",
+          "result": "The NSA item and its duplicate scan were identified. No reading of the enclosure surfaced."
+        },
+        {
+          "query": "NSA A4148924, A4148929, A4148915, A4148934 and Friedman\u2019s Can Cryptologic History Repeat Itself?",
+          "result": "Related decipherments are attached to separate Bell, Powell, or autumn 1919 test batches."
+        },
+        {
+          "query": "DECODE RecordsList A4148928, Mauborgne, Fabyan, Printing Telegraph, plus Cryptiana and HistoCrypt",
+          "result": "No matching record or published solution for this enclosure."
+        }
+      ],
+      "verdict": "open"
+    }
+  }
+]

@@ -142,6 +142,13 @@
    "result": "partial"
   },
   {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "what": "Gloss readings of no. 26 checked on the BnF images (openapi.bnf.fr IIIF v3, canvases f77-f79) by one reader copying each boxed gloss word without seeing the proposal (williams_blindcheck_20261214/): Santriny -> Santiny (weak, no r), Soubise -> Soutin, 'et nous serons' -> 'et nous servir', and two rows not blind-confirmed ('a ce que les affaires', 'si les affaires'; the copies read 'Ci/Cu' and 'Ly'). Nortombelan not applied (blind copy 'Mertombelan'). By William L. L. Williams V (with Google Gemini and Claude). Read share 172 of 181 = 0.950 (conservative; about 175 of 180 with the two unconfirmed rows). One lay reader, not a second palaeographer.",
+   "technique": ["other"],
+   "result": "partial"
+  },
+  {
    "date": "2026-11-14",
    "kind": "access",
    "what": "Looked for a transcription of the cipher runs: none in the folder (ct/ holds the reading only), no DECODE record. Fetched Gallica image f74 (f. 69r) through openapi.bnf.fr and inspected the first run at full size: figures, letters, superscripts and several drawn signs run together without division; with no key table to decode against, a transcription could not be checked. Not transcribed; recorded as transcription_missing with what would unblock it.",
@@ -175,7 +182,7 @@
     "detail": "no group is read behind them"
    },
    {
-    "item": "the names Santriny, Montembelans and Soubise, read only from the gloss",
+    "item": "the names Santiny (was Santriny), Montembelans and Soutin (was Soubise), read only from the gloss (14 Dec 2026: Santiny and Soutin copied from the BnF images by one lay reader, Montembelans not settled: the blind copy read Mertombelan)",
     "blocker": "illegible",
     "detail": "the gloss is hard to read at this resolution and the names are uncertain in the palaeography"
    }
@@ -193,6 +200,13 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "interlinear decipherment on the twin copy, BnF fr. 3669 no. 26"
+   },
+   {
+    "who": "williamsv",
+    "role": "verification",
+    "date": "2026-12-14",
+    "note": "gloss readings of no. 26 checked on the BnF images by one lay reader copying boxed words without seeing the proposal (Soutin, nous servir, Santiny; two rows not blind-confirmed), with Google Gemini and Claude; PR #2324",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2324"
    }
   ],
   "texts": [
@@ -210,9 +224,9 @@
      "date": "2026-10-23",
      "note": "v5 check 23 Oct 2026 (1626 French: plain share is a bar too): the sweep scored the whole file, header and the cipher description included (plain 0.588, explicit 0.825). A '## Reading' heading now opens the letter text; body alone: plain 0.754 (43/57), explicit 0.825 (47/57). The failing sentences hold the decipherer's unread stretches and the expanded abbreviations mons[ieu]r etc. (each counted a part-word by the scorer), with names (Bevilacqua, Giraldi, Contarini). Rests on the contemporary interlinear decipherment of the twin copy no. 26. Keeps read."
     },
-    "note": "Decryption = the contemporary interlinear decipherment of the twin copy no. 26, transcribed with the clear text (ct/letter_13feb1626.md). No transcription of the cipher groups of no. 25 or no. 26 (project work). 16 Nov 2026, read share over cipher words only (README Conventions): the cipher words are the fourteen runs marked [chiffre: ...] in the reading (177 words by hand, the clear letter around them left out), plus four unread gaps (the whole run after 'les Anglois et les autres', the ellipsis between the first two runs and the two inside the last run, one word each, extent unknown). Holes: Santriny, Montembelans and Soubise marked uncertain (3), the four gaps (4), and the words the decipherer supplies in round brackets, 'et que', 'les', 'quand les' (5): 169 of 181 words read, 0.934, read in part. The brackets of the reading file ([chiffre: ...] and (word)) are not read by v10_relabel.py as cipher markup, so no cipher_markup is declared and the tool cannot reproduce this figure; 'Valt(eline)' counts as read (0.928 if its supplied letters are a hole; 0.961 if the supplied words in round brackets were counted as read). Whole letter, clear included, not the measure: 0.951 (the figure recorded until 16 Nov 2026).",
+    "note": "Decryption = the contemporary interlinear decipherment of the twin copy no. 26, transcribed with the clear text (ct/letter_13feb1626.md). No transcription of the cipher groups of no. 25 or no. 26 (project work). 16 Nov 2026, read share over cipher words only (README Conventions): the cipher words are the fourteen runs marked [chiffre: ...] in the reading (177 words by hand, the clear letter around them left out), plus four unread gaps (the whole run after 'les Anglois et les autres', the ellipsis between the first two runs and the two inside the last run, one word each, extent unknown). Holes: Santriny, Montembelans and Soubise marked uncertain (3), the four gaps (4), and the words the decipherer supplies in round brackets, 'et que', 'les', 'quand les' (5): 169 of 181 words read, 0.934, read in part. The brackets of the reading file ([chiffre: ...] and (word)) are not read by v10_relabel.py as cipher markup, so no cipher_markup is declared and the tool cannot reproduce this figure; 'Valt(eline)' counts as read (0.928 if its supplied letters are a hole; 0.961 if the supplied words in round brackets were counted as read). Whole letter, clear included, not the measure: 0.951 (the figure recorded until 16 Nov 2026). 14 Dec 2026 (PR #2324): five gloss readings corrected from the BnF images by one lay reader copying boxed words without seeing the proposal; the applied rows remove 7 of the 12 holes. Read share 172 of 181 = 0.950, the conservative count (without the two rows not blind-confirmed, 'a ce que les' and 'si les'); the contributor's count with them is about 175 of 180. Not a check on whether a group stands for the word: the cipher runs were never transcribed.",
     "translation": "ct/letter_13feb1626_en.md",
-    "read_share": 0.934
+    "read_share": 0.95
    },
    {
     "doc": "no. 25",

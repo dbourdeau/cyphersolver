@@ -1,0 +1,50 @@
+{
+  "checked_on": "2026-12-06",
+  "repository": "Archivo Histórico de la Nobleza",
+  "units": [
+    {
+      "record": 3939459,
+      "shelfmark": "OSUNA,CT.8,D.4(1-19)",
+      "status": "clear_drafts",
+      "frames_seen": [[1, 146]],
+      "frame_pids": [6273811, 6273956]
+    },
+    {
+      "record": 3939457,
+      "shelfmark": "OSUNA,CT.8,D.2",
+      "date": "1648-03-09",
+      "status": "open",
+      "frames_seen": [[1, 2]],
+      "frame_pids": [6270585, 6270586],
+      "detail": "Frame 1 is the date docket. Frame 2 has six unglossed cipher lines. The known K1 table produced a few plausible words in a sample, but no complete reading has been identified."
+    },
+    {
+      "record": 3939458,
+      "shelfmark": "OSUNA,CT.8,D.3",
+      "date": "1648-06-24",
+      "status": "partial_review",
+      "frames_seen": [[9, 9]],
+      "frame_pids": [6273962, 6273973],
+      "detail": "Frame 9 is a plain Spanish title docket for a copy of the French ambassador’s instruction. Other images were unavailable during this review."
+    },
+    {
+      "record": 3964757,
+      "shelfmark": "FRIAS,C.49,D.1",
+      "status": "partial_review",
+      "frames_seen": [[10, 10], [12, 12], [14, 14], [16, 16], [20, 20], [28, 39]],
+      "frame_count": 565,
+      "notable_dispatch": {
+        "sender": "Alonso de Cárdenas",
+        "recipient": "Gaspar de Bracamonte, Count of Peñaranda",
+        "place": "London",
+        "date": "1648-09-15",
+        "cipher_frames": [34, 35, 36],
+        "decipherment_frames": [36, 37, 38],
+        "status": "historically_deciphered",
+        "key": "albornoz1648 K2 and K2b, published and confirmed on a sample from f. 33r",
+        "key_result": "Recovered el socorro con … asistió al reparo del from the opening cipher line of frame 34. Frame 36 right starts El socorro con q[ue] V.E. assistio al reparo del Exército con el dinero del Rey y el suyo."
+      }
+    }
+  ],
+  "promotable": [3939457]
+}

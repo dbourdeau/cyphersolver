@@ -1,0 +1,267 @@
+[
+ {
+  "year": 1676,
+  "date": "19/29 June 1676",
+  "title": "Jacob van der Tocht to Gaspar Fagel, Wittstock: eleven short numeric cipher passages, not glossed (same key as catalogue 4424)",
+  "correspondents": "Jacob van der Tocht, extraordinary envoy → Grand Pensionary Gaspar Fagel",
+  "place": "Wittstock (Brandenburg) → The Hague",
+  "language": "Dutch",
+  "region": "Low Countries",
+  "period": "1651-1700",
+  "shelfmark": "Nationaal Archief, Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 270, scans 0048 (right) and 0049 (left)",
+  "folio_note": "11 cipher passages, 99 groups in all, inside clear Dutch text about the Brandenburg court. Two other Van der Tocht letters in the same inv. 270 carry a contemporary interlinear decipherment: 21/31 August 1676 (scan 0108, your catalogue 4424) and 5 November 1676 (scans 0158-0159). From these two we drew a table of about 30 codes (e.g. 377 = dat, 133 = Churfurst / Chur-Brandenburg, 424 = van, 366 = aen, 417 = souden). This table is not the Paets key of inv. 385 (Paets 209 = Elector of Brandenburg; here 133).",
+  "status": "Seen on the NA scans (8 Dec 2026). Not read. The table from the two glossed letters was frozen and a single pre-registered test run on this letter (protocol hash timestamped RFC 3161, DigiCert, 8 Dec 2026 08:36:32 GMT): score 0.121 against 200 controls (median 0.152, max 0.232), so the bar was not met. The table covers only about a quarter of the groups. A partial decode gives about 7 sure words (aen, van, hadde, dat) out of about 35-40; no reading is claimed. Our lexical metric is weak for a nomenclator made mostly of word codes; we say so.",
+  "prior_art": "Checked 9 Dec 2026: catalogue.json, research/leads.json (main): only 4424 (the August letter, scans 0107-0108) for this volume; no row for scans 0048-0049. DECODE basic search (Tocht, Raadpensionaris, Fagel: 90 records, all in 1.01.02 or 1.10.29): no record for 3.01.18 inv. 270. Cryptiana dutch.htm: Fagel codebooks mentioned in general only. One web search found no printed edition of this letter. Not checked: printed editions in print only (e.g. Japikse), and the NA inventory text (download returned 503). Re-checked here 9 Dec 2026 with known.py on the shelfmark and names: inv. 270 is in catalogue 4424 (scans 0107-0108, target targets/tocht1676, in progress, glossed by the contributions of issue #1601 and issue #1656) only; scans 0048-0049 are in no catalogue entry, lead or target.",
+  "verify": "Find more Van der Tocht letters with glosses in inv. 270 (204 scans) or his register; extend the table and test again on this letter. Name codes (R.J., B.B. in clear initials) also need a key. Also apply the 130-value key aligned by Craig Vander Galien from the glossed sibling on scan 0087 (targets/tocht1676/vandergalien/key.json), a second source for the same key; check whether the finder’s unglossed Anklam letter (scan 0089) is the same letter as that glossed 0087.",
+  "links": [
+   {
+    "label": "Nationaal Archief, 3.01.18 inv. 270, scan 0048",
+    "href": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/%40270/file/NL-HaNA_3.01.18_270_0048"
+   },
+   {
+    "label": "Nationaal Archief, 3.01.18 inv. 270, scan 0049",
+    "href": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/%40270/file/NL-HaNA_3.01.18_270_0049"
+   }
+  ],
+  "access": "online",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "source": "Brice Dudout (with AI agents), TAMIS visual sweep, 8 Dec 2026",
+  "cls": "A",
+  "why": "A Dutch envoy’s letter from the Brandenburg court in 1676 whose key is glossed on two sibling letters in the same volume; the finder’s larger key table (v4, 173 codes) has not yet been applied.",
+  "importance": 2,
+  "solvability": 4,
+  "difficulty": 2,
+  "score_note": "Scored by hand from the finder’s report (PR #1657) and working files; the images were not opened here (maintainer review, round 32, 9 Dec 2026)."
+ },
+ {
+  "year": 1646,
+  "date": "January-February 1646",
+  "title": "Cardinal Gil de Albornoz, Rome: four unglossed lines of royal cipher on the flight of the Barberini (the only unglossed passage in the bundle)",
+  "correspondents": "Cardinal Gil de Albornoz (the letters of Cardinal de la Cueva in the same bundle are in clear) → Francisco de Moura y Corte-Real, marqués de Castel-Rodrigo, Consejero de Estado (PARES title)",
+  "place": "Rome → Madrid",
+  "language": "Spanish",
+  "region": "Spain",
+  "period": "1611-1650",
+  "shelfmark": "AHN, ESTADO, 1153 (PARES 2210540)",
+  "folio_note": "Image 075: 4 lines, no gloss. Images 125 (Rome, 21 April 1646) and 133-134 (Rome, 28 April 1646) are also in cipher but carry a marginal decipherment of the time (existing). Image 146 refers to 'la cifra referida en otras'.",
+  "status": "Seen 3 Dec 2026 on the PARES images. Not read. One pre-registered identification test (timestamped DigiCert, 3 Dec 2026 09:31:54 GMT) on the glossed blocks: the Philip IV royal cipher of 1644-45 (our key K1, rebuilt from glossed letters of Philip IV to his ambassadors in Rome, AHNOB Osuna) scores 0.640 against a best control of 0.536; the albornoz1648 key does not fit (0.208). So the system is the royal cipher, a variant with a shifted number series. A partial decode of image 075 gives about 64 % sure words ('Su Santidad lo ha sentido ... de mala manera, biendo ... ambos'), under 300 characters; codes 121, 167, 569, 99 and three signs are unknown. No reading is claimed.",
+  "prior_art": "Checked 9 Dec 2026: not in catalogue.json or research/leads.json (2210540 appears only in raw sweep hits: research/sweep_2026-11_pares_fulltext_centuries, sweep_2026-11_spain_nobility_aca). DECODE basic search (Albornoz, Cueva, Castel Rodrigo, Barberini): no hit for this bundle. Cryptiana spanish4.htm: no mention. One web search: no edition found. Re-checked here 9 Dec 2026 with known.py on PARES 2210540 and ESTADO,1153: no catalogue entry, lead or target.",
+  "verify": "Find other glossed Albornoz letters of early 1646 (AHN Estado near 1153; AHNOB Osuna) to fix the unknown codes; then test once on image 075.",
+  "links": [
+   {
+    "label": "PARES, AHN ESTADO,1153",
+    "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2210540"
+   }
+  ],
+  "access": "online (PARES)",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "source": "Brice Dudout (with AI agents), TAMIS visual sweep, 3 Dec 2026",
+  "cls": "A",
+  "why": "An unglossed passage of the Spanish royal cipher of 1644-46 on the flight of the Barberini, with two glossed blocks of the same key in the same bundle.",
+  "importance": 3,
+  "solvability": 3,
+  "difficulty": 3,
+  "score_note": "Scored by hand from the finder’s report (PR #1657) and working files; the images were not opened here (maintainer review, round 32, 9 Dec 2026)."
+ },
+ {
+  "year": 1774,
+  "date": "8 March 1774 (received at Pera 8 April 1774)",
+  "title": "Pieter van Bleiswijk to the Dutch legation at Constantinople: one cipher letter (about 200 groups with superscript marks), glossed in clear above the lines (existing); code not yet identified",
+  "correspondents": "Grand Pensionary Pieter van Bleiswijk (The Hague) → the Dutch envoy at Constantinople ('aan den heer de Weiler')",
+  "place": "The Hague → Pera",
+  "language": "Dutch",
+  "region": "Low Countries",
+  "period": "1701-1800",
+  "shelfmark": "Nationaal Archief, Legatie Turkije, NL-HaNA 1.02.20 inv. 690, loose sheet (our images 0110-0111)",
+  "folio_note": "Inv. 690 is a register of minutes in clear, 1768-1774; marginal notes 'Cyffer' mark minutes that went out in cipher. The only cipher in the volume is this inserted original: 15 lines, about 200 groups of 1-3 digits with marks + ° \" ~ < or none.",
+  "status": "Seen 8 Dec 2026 (images about 1,000 px, digits 3/5/8 often uncertain). EXISTING: the clear text is written above each line. One pre-registered test (DigiCert, 8 Dec 2026 11:24:49 GMT): the code book of De Weiler 1775 (inv. 686) is NOT this code (0 of 21 comparable pairs). After the test, not pre-registered: the 1764 Dedel book (inv. 628, only 509 of about 5,400 entries transcribed) gives the word of the same line for 6 of 14 groups (shift controls: 1 at most). Only a lead; nothing claimed.",
+  "prior_art": "Checked 9 Dec 2026: catalogue.json and research/leads.json have inv. 17 (7133) and inv. 33 (7101) of this fonds, not inv. 690. DECODE basic search (Turkije, Legatie, Constantinople, Bleiswijk): only inv. 804 (R1469-R1470) for this fonds; the Bleiswijk hit (R1036) is another archive (3.01.25). Cryptiana: nothing on this legation. Re-checked here 9 Dec 2026 with known.py on inv. 690: no catalogue entry, lead or target.",
+  "verify": "Low priority as a reading (existing). Its use: a glossed sample of the Dutch legation code of the 1760s-1770s, to test the Dedel 1764 book once it is fully transcribed (see the key row for inv. 628 below).",
+  "links": [
+   {
+    "label": "Nationaal Archief, 1.02.20 inv. 690",
+    "href": "https://www.nationaalarchief.nl/onderzoeken/archief/1.02.20/invnr/690"
+   }
+  ],
+  "access": "online",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "source": "Brice Dudout (with AI agents), TAMIS visual sweep, 8 Dec 2026",
+  "cls": "A",
+  "why": "EXISTING (glossed at the time): a glossed sample of the Dutch legation code at Constantinople, useful to test the Dedel 1764 code book (key row of this sweep); not a reading to make.",
+  "importance": 1,
+  "solvability": 5,
+  "difficulty": 2,
+  "score_note": "Scored by hand from the finder’s report (PR #1657) and working files; the images were not opened here (maintainer review, round 32, 9 Dec 2026)."
+ },
+ {
+  "year": 1822,
+  "date": "1819 and 1825",
+  "title": "Spanish diplomatic letters of 1819 and 1825 with passages in a four-digit code, deciphered between the lines at the time (existing): six units in AGI Estado",
+  "correspondents": "Francisco de Cea Bermúdez (minister in St Petersburg, 1819) and others → the Secretary of State; in 1825 letters to Cea Bermúdez as Secretary of State",
+  "place": "St Petersburg, Rio de Janeiro, Bern → Madrid",
+  "language": "Spanish",
+  "region": "Spain",
+  "period": "1801-1900",
+  "shelfmark": "AGI, ESTADO 86B N.64, 91 N.49, 102 N.133, 103 N.96, 104 N.3, 104 N.15 (PARES 67779, 68299, 69638, 69737, 69768, 69780)",
+  "folio_note": "PARES descriptions (read 9 Dec 2026): 86B N.64, Bern 22 Jan 1825, consul Luis Fernando Mon to Cea Bermúdez, 'En cifra. Descifrada entre lineas'; 91 N.49, 7 Sept 1825, Páez de la Cadena (Russia) to Cea Bermúdez, 'En cifra, descifrada entre lineas'; 102 N.133 and 104 N.3, 14 Mar 1819, and 104 N.15, 3 Nov 1819, Cea Bermúdez (St Petersburg) to the Secretary of State; 103 N.96, Rio de Janeiro 5 Oct 1819, conde de Casa Flores to González Salmón, 'Parte de la carta en cifra y descifrada entre lineas'. About 89 images with cipher noted in our sweep; not listed image by image.",
+  "status": "Seen 3 Dec 2026 in the sweep only (no transcription). EXISTING: four-digit code groups with the decipherment of the time between the lines, and clear copies in the same units. No reading to do; listed so the units are on record.",
+  "prior_art": "Checked 9 Dec 2026: catalogue.json and research/leads.json have only ESTADO 86B N.100 (lead 737), not these units or PARES ids. DECODE basic search (Bermúdez, Indias): no hit. Cryptiana: nothing for 1819-1825 Spain.",
+  "verify": "Weak lead. If wanted: list the cipher images per unit and rebuild the code from the word-by-word glosses.",
+  "links": [
+   {
+    "label": "PARES 67779",
+    "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/67779"
+   },
+   {
+    "label": "PARES 68299",
+    "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/68299"
+   },
+   {
+    "label": "PARES 69638",
+    "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/69638"
+   },
+   {
+    "label": "PARES 69737",
+    "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/69737"
+   },
+   {
+    "label": "PARES 69768",
+    "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/69768"
+   },
+   {
+    "label": "PARES 69780",
+    "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/69780"
+   }
+  ],
+  "access": "online (PARES)",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "source": "Brice Dudout (with AI agents), TAMIS visual sweep, 3 Dec 2026"
+ },
+ {
+  "year": 1788,
+  "date": "July 1788",
+  "title": "KEY LEAD, no ciphertext of its own: Spanish 'cifra' and 'contracifra' for the legation at Berlin, signed Miguel de Gálvez (3,000 groups)",
+  "correspondents": "Spanish court ↔ Spanish legation at Berlin (Miguel de Gálvez)",
+  "place": "Madrid ↔ Berlin",
+  "language": "Spanish",
+  "region": "Spain",
+  "period": "1701-1800",
+  "shelfmark": "AHN, ESTADO, L.711 (PARES 1678500), 'Cifra/Contra-cifra de 1788, época del Sr. Galvez'",
+  "folio_note": "Images 002-004: encoding table (alphabetical); images 006-009: decoding table 1-3000 (two-part code, many homophones, about 13 % names). Labels: 'Rusia - Inventario de 1881 - Legajo n.º 79'. The PARES record of L.711 also lists correspondence between the duque de Liria (Russia) and the marqués de Grimaldo, Dec 1727-Jan 1728; we did not look at it.",
+  "status": "KEY LEAD. Seen 3 Dec 2026. Decoding table 1-751 transcribed (728 values; frozen, freetsa 3 Dec 2026 06:40:04 GMT); 752-3000 not done. Spot checks between the two tables agree. We found no despatch in this code; it does not fit lead 737 (1767-1773, other formats).",
+  "prior_art": "Checked 9 Dec 2026: L.711 / 1678500 / Gálvez not in catalogue.json or research/leads.json. DECODE basic search (Galvez, Gálvez): no hit. Cryptiana: nothing on Spanish codes of 1788. Re-checked here 9 Dec 2026 with known.py: L.711 / 1678500 only in research/pares_ags/README.md (listed, not reviewed); no catalogue entry, lead or target.",
+  "verify": "Look for Gálvez's cipher despatches from Berlin 1788-1790 (AHN Estado, Prusia bundles) and test the key.",
+  "links": [
+   {
+    "label": "PARES, AHN ESTADO,L.711",
+    "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/1678500"
+   }
+  ],
+  "access": "online (PARES)",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "source": "Brice Dudout (with AI agents), TAMIS visual sweep, 3 Dec 2026",
+  "cls": "C",
+  "why": "KEY LEAD: a Spanish two-part code of 1788 for the Berlin legation, with no despatch found in it yet; worth recording so that cipher despatches of Gálvez from Berlin can be tested against it.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 2,
+  "score_note": "Scored by hand from the finder’s report (PR #1657) and working files; the images were not opened here (maintainer review, round 32, 9 Dec 2026)."
+ },
+ {
+  "year": 1753,
+  "date": "1753-1754 (volume date; names in the table fit 1752-1754)",
+  "title": "KEY LEAD, no ciphertext of its own: French East India Company code 'Correspondance avec le Comité secret', tables to encode and to decode (1-972)",
+  "correspondents": "Compagnie des Indes ↔ its 'Comité secret'",
+  "place": "France / India",
+  "language": "French",
+  "region": "France",
+  "period": "1701-1800",
+  "shelfmark": "ANOM (Aix-en-Provence), COL C2 84, images 789-794",
+  "folio_note": "789: title 'Table a Chiffrer'; 790-791: encoding table; 792: title 'Table a Déchiffrer'; 793-794: decoding table (very dark). Names include Dupleix, Bussy, Salabetzingue, Duvelaer, St Contest, Rouillé, Holdernesse.",
+  "status": "KEY LEAD. Seen 3 Dec 2026. Two-part code of about 972 groups, with homophones, nulls and cancel signs. 947 numbers read (905 sure, 45 doubtful), 25 missing in dark areas; 2 numbers carry two values. It is not the code we rebuilt from C2 81-82 (1746-1750) nor Dupleix's 1752 syllabary (0 identical groups in either case). No letter in this code found in C2 84 (low-resolution survey).",
+  "prior_art": "Checked 9 Dec 2026: C2 84 / Comité secret not in catalogue.json or research/leads.json. DECODE basic search (Compagnie des Indes, Dupleix, Outre-mer): no hit for this volume. Cryptiana: no page on the Company. Not checked: printed studies of the Company (e.g. Haudrère). Re-checked here 9 Dec 2026 with known.py on C2 84: no hit.",
+  "verify": "A new photograph of images 793-794 would complete the table. Look for letters in this code in C2 83 and C2 85-86.",
+  "links": [],
+  "access": "online (ANOM IREL); record link to add",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "source": "Brice Dudout (with AI agents), TAMIS visual sweep, 3 Dec 2026",
+  "cls": "C",
+  "why": "KEY LEAD: a French East India Company code of 1753-54 (Dupleix period) with no letter found in it yet.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 2,
+  "score_note": "Scored by hand from the finder’s report (PR #1657) and working files; the images were not opened here (maintainer review, round 32, 9 Dec 2026)."
+ },
+ {
+  "year": 1589,
+  "date": "c. 1588-1589",
+  "title": "KEY LEAD, no ciphertext of its own: cipher of the bishop of Comminges (League, Toulouse), endorsed 'Cifra del obpo de comenges'",
+  "correspondents": "Urbain de Saint-Gelais, bishop of Comminges (identification ours) ↔ Spanish side",
+  "place": "Toulouse / Spain",
+  "language": "French",
+  "region": "France",
+  "period": "1589-1598",
+  "shelfmark": "AGS, Guerra y Marina, leg. 266 (PARES 4633146), images 080-081 (f. 28 in pencil)",
+  "folio_note": "Image 080: the key; image 081: Spanish endorsement of the time.",
+  "status": "KEY LEAD. Seen 3 Dec 2026. Simple substitution, one sign per letter for 22 letters, plus 15 doubled letters, 4 nulls and 10 names (pope, cardinal de Bourbon, Mayenne, Guise, Nemours, maréchal and duc de Joyeuse, Matignon, king and queen of Navarre). The doubled-letter signs are not aligned yet. We found no letter in this cipher; it does not fit BnF fr. 4715 f. 66.",
+  "prior_art": "Checked 9 Dec 2026: 4633146 appears only in raw sweep hits (research/pares_ags); not in catalogue.json or research/leads.json. DECODE basic search (Comminges, Guerra y Marina): no hit. Cryptiana league.htm, mayenne.htm, nevers.htm, henryiii.htm (text only): no mention of Comminges. Not done: sign-by-sign comparison with the League key images on Cryptiana. Re-checked here 9 Dec 2026 with known.py on PARES 4633146 and Comminges: no catalogue entry, lead or target.",
+  "verify": "Compare with the League keys shown as images on Cryptiana; look for Comminges letters in AGS Estado K (France) 1589-1590.",
+  "links": [
+   {
+    "label": "PARES, AGS GYM,LEG,266",
+    "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4633146"
+   }
+  ],
+  "access": "online (PARES)",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "source": "Brice Dudout (with AI agents), TAMIS visual sweep, 3 Dec 2026",
+  "cls": "C",
+  "why": "KEY LEAD: a League cipher of the bishop of Comminges, c. 1589, with no letter found in it yet.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 2,
+  "score_note": "Scored by hand from the finder’s report (PR #1657) and working files; the images were not opened here (maintainer review, round 32, 9 Dec 2026)."
+ },
+ {
+  "year": 1764,
+  "date": "1764 and 1775",
+  "title": "KEY LEAD, no ciphertext of its own: code books of the Dutch legation at Constantinople, 'Chiffre pour l'Ambassadeur Dedel ... 1764' (inv. 628) and 'Chiffre pour l'Ambassadeur de Weiler 1775' (inv. 686), each with its instructions ('Berigt')",
+  "correspondents": "States General / Grand Pensionary ↔ Dutch envoys at Constantinople (Dedel, De Weiler)",
+  "place": "The Hague ↔ Constantinople",
+  "language": "Dutch / French",
+  "region": "Low Countries",
+  "period": "1701-1800",
+  "shelfmark": "Nationaal Archief, Legatie Turkije, NL-HaNA 1.02.20 inv. 628 and inv. 686",
+  "folio_note": "Inv. 628: six series 1-999 with superscript marks (° < + none ~ \"), one book to encode and decode; 509 entries transcribed. Inv. 686: about 5,600 numbers, transcribed in full (5,603 cells).",
+  "status": "KEY LEAD. Seen 7 Dec 2026. Neither book is the Berlin code nor the code of Van Dedem's 1799 despatch (DECODE R1895). A pre-registered test (7 Dec 2026) shows the 1775 book and the Berlin code come from the same dictionary in another edition (53 hits against 1 in controls) but the rule failed the 0.70 bar, so it is not validated as a way to fill the Berlin table. The 1774 glossed letter in inv. 690 (row above) points to the 1764 book (post hoc only). We have not looked for the 1765-1785 cipher despatches of this legation.",
+  "prior_art": "Checked 9 Dec 2026: inv. 628 and 686 not in catalogue.json or research/leads.json (you have inv. 17, 33, 785, 804 of this fonds). DECODE basic search (Dedel, Weiler, Turkije, Legatie): no hit for these volumes. Note: DECODE has a Dutch legation code book of 1765 for Russia (NA 1.02.13 inv. 114, R1038), not compared. Out of this row on purpose: inv. 17 tables (described by K. de Leeuw, Historical Journal 1999) and inv. 164 (same table as inv. 785). Re-checked here 9 Dec 2026 with known.py: inv. 686 is described in targets/bourdeaux1799 (compared with the Berlin table) and targets/dedem1788 (its Berigt on markers and nulls); inv. 628 has no hit. Neither book is a catalogue entry or lead.",
+  "verify": "Transcribe inv. 628 in full, freeze it, then test it once on the inv. 690 letter without the glosses; then look for the despatches of 1765-1785 (NA 1.01.02, Turkije).",
+  "links": [
+   {
+    "label": "Nationaal Archief, 1.02.20 inv. 628",
+    "href": "https://www.nationaalarchief.nl/onderzoeken/archief/1.02.20/invnr/628"
+   },
+   {
+    "label": "Nationaal Archief, 1.02.20 inv. 686",
+    "href": "https://www.nationaalarchief.nl/onderzoeken/archief/1.02.20/invnr/686"
+   }
+  ],
+  "access": "online",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "source": "Brice Dudout (with AI agents), TAMIS visual sweep, 7 Dec 2026",
+  "cls": "C",
+  "why": "KEY LEAD: two Dutch legation code books for Constantinople (1764, 1775); the 1775 book is already used as a comparison in targets/bourdeaux1799 and targets/dedem1788.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 2,
+  "score_note": "Scored by hand from the finder’s report (PR #1657) and working files; the images were not opened here (maintainer review, round 32, 9 Dec 2026)."
+ }
+]

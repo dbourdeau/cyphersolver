@@ -1,0 +1,22 @@
+# UNITÉ 50v.1
+
+## Record chains_all.json : 50v.1
+- style: "small cursive numeral- and letter-like signs: 7/V, 3-like, kaf-sin 'كس', ha-loop, 'ى', inverted U, '٢', triangle-cup, long flat bar; dividers a dotted stem; line ends with a divider"
+- red_gloss: false
+- technique_note: "after it 50v l.8-10: فحللته في الحال وسبب سرعة حله ظهور الواو والالف في آخر البيت الثاني زيادة على الاول والجيم شكلان حصل فيهما سهو = 'I solved it at once; the reason was the appearance of waw and alif at the end of the second verse in addition to the first, and the jim has two shapes, a slip occurred in them'. 51r l.1-2: ودهشت [?] حسن معنى البيتين وكتبت الجواب بعدهما وهما"
+- notes: "Segmenter 80: it missed the first 5 signs of l.6 (right of a divider) which I counted by eye; an erased/smudged patch in the middle of l.6. Worm hole at the right of l.1-2. The compiler's prose on 50v l.11-13 is courtesy (the evil eye, joy)."
+- fit_check: "fits: 85 signs by eye vs 86 letters; 18 groups vs 19 words. The compiler's remark matches the plaintext: verse 2 ends وتجودوا (waw + alif) where verse 1 ends يعود; jim occurs in جزازة and تجودوا (the two jim shapes he calls a slip)."
+- answered: "yes"
+- plaintext.text: "رسايلكم انس لنا فتصدقوا وعودوا بها ان الكريم يعود / ولا تقطعوا وصلا سوى من جزازة تمنوا بارسال لها وتجودوا"
+
+## Ligne keys_eye/REPORT.md
+| 50v.1 | 85 | 85 | 85 | 21 | 4 | 100.0% / 100.0% (81 occ.) | n/a | consistent: 85 = 85 (the text has 85 letters, not 86), 19 groups = 19 words; ج two shapes (جزازة, تجودوا), the compiler's slip; erased patch l.6 not counted |
+
+## keys_eye/50v.1.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 85
+- letters: 85
+- measures: {"signs_total": 85, "letters_total": 85, "aligned_pairs": 85, "surplus_signs": 0, "dropped_letters": [], "shapes": 21, "singleton_shapes": 4, "singletons": ["S9", "S18", "S19", "S21"], "repeated_occurrences": 81, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ج": ["S19", "S21"]}, "shapes_with_two_or_more_letters": {}}
+- verdict: "consistent: 85 signs = 85 letters, 19 groups = 19 words; one letter per shape, no exceptions; ج two shapes (Jd in جزازة, Js in تجودوا) as the compiler says"
+- notes: "Rows 1-7 of image 0084_0105. By eye 13 + 13 + 12 + 12 + 14 + 14 + 7 = 85 signs (record lines 13,13,13,12,14,13,7, same total). The record's 86 letters counts one too many: the text has 85 (يعود 4). Groups: 19, one per word (the record's 18 missed the divider before the ي of يعود at the end of l.3). An erased patch on l.6 between تمنوا and بارسال (3-4 struck or scraped signs, x 660-900) is not counted. The compiler's remarks hold: verse 2 ends in waw + alif (وتجودوا), and ج is written with two shapes (Jd = arch with a dot, in جزازة; Js = sin-teeth + ayn, in تجودوا), the slip he notes. ل (S-curved 6) and د (straight-stemmed 6 with a flag) are separate shapes (montage m_lam_dal.png). Zl (ز twice) resembles the ر shape Rh without its cap; kept apart, merging them would still be one skeleton class."
+- fit_against_record_wording: {"record_text": "رسايلكم انس لنا فتصدقوا وعودوا بها ان الكريم يعود ولا تقطعوا وصلا سوى من جزازة تمنوا بارسال لها وتجودوا", "record_letters": 85, "cipher_form_letters": 85, "letters_matching_in_order": 85, "differences_cipher_vs_record": [], "record_words": 19}

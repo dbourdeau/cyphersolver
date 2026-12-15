@@ -44,7 +44,7 @@
    "homophonic",
    "code"
   ],
-  "summary": "Mixed: a homophonic German letter cipher of two-digit numbers (a 6/9/15, c 8, d 12/36/60, e 13/19, f 14/20, g 24, h 25, i 26, k 30, l 31, n 42/45/51, o 43, r 49, s 50/56/59, t 63/69, u 61, v 70, w 62, z 77), a word code of 4-digit numbers (1410 Herr, 2638 schreiben, 1628 Jenner, 1007 feind, 1853 macht), doubled letters for short words (ZZ mir, Yy zu, Pp er, Gg dass, LL der, aa do) and 11 = zu, 71 = dz. Not the casimir1629 family.",
+  "summary": "Mixed: a homophonic German letter cipher of two-digit numbers (a 6/9/15, c 8, d 12/36/60, e 13/19, f 14/20, g 24, h 25, i 26, k 30, l 31, n 42/45/51, o 43, r 49, s 50/56/59, t 63/69, u 61, v 70, w 62, z 77), a word code of 4-digit numbers (1410 Herr, 2638 schreiben, 1628 a month name (Jenner at first, Iunium? on a second look, open), 1007 feind, 1853 macht), doubled letters for short words (ZZ mir, Yy zu, Pp er, Gg dass, LL der, aa do) and 11 = zu, 71 = dz. Not the casimir1629 family.",
   "symbol_kind": "digits",
   "diacritics": {
    "used": false
@@ -114,6 +114,15 @@
    "kind": "literature search",
    "what": "Halm 1874, Szilágyi 1879 checked; Briefe und Akten NF, Acta Bohemica, Gindely, Hurmuzaki, Tadra (AÖG) not found as full text. No printed text of the piece found.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Lines 1-8 of scan 412 (19 runs, 77 numbers) compared with transcription.txt: run numbers agree; 11 = zu stands three times on line 3 (not twice) and the gloss over 1628 looks like Iunium? (June), not Jenner: both corrected, month left open; shape doubts on 412.01, the 50 of 412.14 and the f6 group recorded; no letter value changed (issue #2232, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -154,6 +163,13 @@
     "role": "pointer",
     "note": "lead 2181 in research/leads.json, with Halm's entry and the MDZ links",
     "date": "2026-11"
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: 19 runs on scan 412 compared with the transcription: 11 = zu three times, 1628 gloss Iunium? (June), shape doubts noted; no letter value changed",
+    "date": "2026-12-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2232"
    }
   ],
   "gaps": [
@@ -177,7 +193,7 @@
     "language": "de",
     "state": "not prose",
     "note": "Not prose: a list of runs, not the letter. Each run of two-digit numbers with the gloss of the time and our decode with key.tsv. The code groups and the clear text are not transcribed.",
-    "summary": "An unnamed writer assures 'E. M.' that a 'worthy lord' has allowed him to write and that, if something comes about, this lord means next January, with help, to pursue the enemy to the utmost; the report deals with Gabriel Bethlen, the peace with the Emperor, money for 24,000 men and the Margrave's army.",
+    "summary": "An unnamed writer assures 'E. M.' that a 'worthy lord' has allowed him to write and that, if something comes about, this lord means, in a month left open (January in the first reading, June on a second look), with help, to pursue the enemy to the utmost; the report deals with Gabriel Bethlen, the peace with the Emperor, money for 24,000 men and the Margrave's army.",
     "reading_review": {
      "grade": "B",
      "note": "Runs checked against the contemporary glosses letter by letter; unglossed runs read by sense; no human review.",

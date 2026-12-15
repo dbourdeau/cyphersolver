@@ -183,3 +183,16 @@ typing slip. Not settled.
 are clear typed English with single coded words; the sentences are coherent. `reading_review` grade A recorded on both
 entries in `profile.json`; states unchanged (A0706 read in part: the cells 5/29, 5/12 and 5/13 have no value). Pages not
 re-opened.
+
+## Blind human shape check of 28 Nov 2026 (issue #1061, Brice Dudout with Claude)
+
+Source: one of five plates, each showing only the framed sign and reference shapes with no reading or gloss and 3 hidden controls (all controls passed on all five plates). The selection rule and what each answer would change were hashed before the thumbnails were made; the answers are kept unedited with their SHA-256 (the hashes are with the contributor, not in the repo). The plates were made by Claude; the shape answers are by Brice Dudout. This only settles what the sign looks like. It is not a validation of a key, and whether to change a reading is the maintainers' decision, so the reading, key and counts below were NOT changed by this entry.
+
+- Result (NARA M1085, public domain): A887.2 '?/16': the faint figure is **9**, so the token is 9/16. A887.3, the mark after '9/2': **4**, so the token is 9/24.
+- Neither cell is in `key_new.tsv`. From the Bureau decode on the same page the contributor proposes 9/16 = T ('S[T]R', Winter St.) and 9/24 = S ('WI[S]', a second cell for S beside 9/3). These are proposals, not readings, and are not entered in `key_new.tsv`. Even with both, the target stays at most 417/439 = 0.9499, under the 95% bar.
+- Open for the maintainers: whether to enter the two cells. The target has no site page yet (status in progress).
+
+**Decision by Daniel Bourdeau, 1 Dec 2026 (issue #1061): 9/16 and 9/24 stay proposals only.** The two tokens are read 9/16 and
+9/24 as the shape check gives them, but the cells 9/16 = T and 9/24 = S are not entered in `key_new.tsv`, and the reading,
+decryption and counts are unchanged (the target stays at most 417/439 = 0.9499 with both). Recorded by Claude (AI agent)
+for Daniel Bourdeau.

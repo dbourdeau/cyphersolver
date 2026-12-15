@@ -1,0 +1,30 @@
+# UNITÉ 46v.11+13r.1
+
+## Record chains_all.json : 46v.11
+- style: "K, right-pointing triangle, knot (two loops on a bar), H-bar, I-beam, T-hook, box-hooks (open box with a foot), figure-8, crown/T with a knob, wave; a different alphabet from the 47r block that follows; dividers a dotted stem"
+- red_gloss: false
+- technique_note: "intro 46v l.10: وكتبت في المعنى ('and I wrote on the same theme', i.e. the compiler's own piece on the vizierate theme); nothing follows it before the next block"
+- notes: "Looked on 46v, 47r, 47v and the margins: no solution sentence and no plaintext for this block. It was taken by the page pass as the start of the 47r block, but the sign shapes differ completely (K, knot, box-hooks here; X-legs, 5-loop, 3, 4-ayn on 47r) and the 47r block's count is exactly accounted for by its own plaintext. A tiny mark at the left end of l.13 may be a gutter speck."
+- fit_check: "no plaintext to compare. Group lengths 3,5,3,4,3,5,5,4 (32 signs, 8 groups, about one verse). Tested against the riddle verses on 47r l.13 and 47v l.1-4 (the part the 47r cipher does not cover): no match in group lengths (v1 starts 3,4,3,2)."
+- answered: "yes"
+- plaintext.text: "not found"
+
+## Record chains_all.json : 13r.1
+- style: "angular invented glyphs (triangles, hooked ladders, T-bars, H-bars, K, dumbbell, figure 8, boxed X, combs); dotted-stem dividers; black ink, no red. The SAME alphabet as the block 46v l.11-13 (not the two pens of 12v)"
+- red_gloss: false
+- technique_note: "13r l.8-10 (after the verses): الاصل تقنعيني وليس يلحن فلا توهمه منهم فان حذف النون جائز على التقدير ('the underlying form is tuqni'inani; it is not a solecism, so do not suspect it of them: dropping the nun is permissible by implication') - a remark on the word تقنعني/تقنعي of this verse, which the cipher spells تقنعي; then l.9-10 وكتب للمخدوم المشار اليه اسبغ الله ظلاله من نظم الشريف ... introduces the next block (13r.11). Nothing introduces 13r.1 itself: the page opens with it."
+- notes: "The block is the second half of one cipher whose first half is 46v l.11-13 (قلت لنفسي حين مالت الى وزاره الشام وفعل + the alif of الاثام): the text is split inside the word ا|لاثام across the two blocks, and both use the same alphabet and key. In the present binding f. 13r follows f. 12v, not f. 46v, so either a leaf (or more) is displaced or the copyist split the cipher; worth a codicological check (13v->14r and 47v->48r read continuously, so it is not a simple swap of ff. 13 and 47). Consequence for 12v.8 and 12v.11: their low-certainty candidate plaintexts (13r l.5-8) are taken by this chain, so they are left without a plaintext. Water stain over rows 1-3 (right half) blots the two crown signs (C1 in row 1, C3 in row 3); their values come from the plaintext. Theme: the compiler's own verses on the vizierate of Syria (cf. 45v l.10-12, 46r-46v)."
+- fit_check: "fits exactly: 44 signs = 44 letters of the text as enciphered (لاثام اين الحجى اين التقى تقنعي بقولهم هذا وزير الشام), 10 groups = 10 words with the group lengths 5,3,5,3,5,5,6,3,4,5 equal to the word lengths. Every repeated letter takes the same sign (ا = E 9 times, ل = triangle 4 times, ي = T 6 times, ن = H 3 times, ق = K 3 times, م = 8 3 times), and the key is the same as the one that reads 46v.11. Against the master's wording (46 letters) the cipher drops one nun of تقنعني and the interrogative alif of اوزير; the lam of الشام was first omitted and written above the line. The earlier test of 13r l.5-8 against the 12v blocks is superseded: 13r l.5-7 answers 46v.11 + 13r.1."
+- answered: "yes"
+- plaintext.text: "[ا]لاثام اين الحجى اين التقى تقنعني بقولهم هذا اوزير الشام"
+
+## Ligne keys_eye/REPORT.md
+| 46v.11+13r.1 | 77 | 77 | 77 | 23 | 8 | 100.0% / 100.0% (69 occ.) | n/a | consistent: one cipher of the two verses 13r l.5-7, split in ا|لاثام; 77 = 77, 69/69 |
+
+## keys_eye/46v.11+13r.1.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 77
+- letters: 77
+- measures: {"signs_total": 77, "letters_total": 77, "words": 18, "groups": 18, "aligned_pairs": 77, "surplus_signs": 0, "dropped_letters": 0, "shapes": 23, "singleton_shapes": 8, "singletons": ["A", "C1", "C3", "Hb", "Hx", "I", "R2", "Xb"], "repeated_occurrences": 69, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ا": ["E", "E2"], "ه": ["Pi", "Xb"], "ع": ["A", "C3"]}}
+- verdict: "key consistent: 46v l.11-13 and 13r rows 1-4 are one cipher (one alphabet, one key) of the two verses on 13r l.5-7, split inside the word ا|لاثام. 77 signs = 77 letters of the text as enciphered, 18 groups = 18 words with every group length equal to its word; every repeated shape takes one letter (69 of 69). ا has two shapes (E, E2), ه two (Pi, Xb), ع two (A, C3; C3 is stained and may be the same shape)."
+- notes: ["Text as enciphered: قلت لنفسي حين مالت الى وزاره الشام وفعل الاثام اين الحجى اين التقى تقنعي بقولهم هذا وزير الشام. Against the master's wording (تقنعني, اوزير; 79 letters) the cipher drops the second nun of تقنعني (the compiler's note on 13r l.8-9 defends تقنعي) and the interrogative alif of اوزير: 2 dropped letters, nothing else.", "46v l.11-13 = 33 signs (10, 11, 12 incl. the alif after the last divider at the gutter end of l.13); 13r rows 1-4 = 44 signs (11, 10, 11, 12). The lam of الشام in 13r row 4 is written above the line (insertion), counted in its place.", "Re-read here on plain 1x-2x crops of the master: the records' transcriptions (46v.11 recheck, 13r.1 transcription_eye) are confirmed sign for sign; labels kept from them.", "Rows 1-3 of 13r are water-stained on the right: the crown C1 (ث) and the hat C3 (ع) are blotted, their values rest on the plaintext alone."]

@@ -136,7 +136,8 @@ basis of this section.
   stayed restored the strict count would be 391/431 = 90.7% (412/431 = 95.6% on the contributor's count).
 - Not checkable from the repository: that the integration rule was hashed before the sheet was opened (the rule and the
   answer file are not in the folder; their hashes b61a4fd7... and c692c679... are the contributor's statement), and the
-  images themselves (PARES HTTP 429 again).
+  images themselves (PARES HTTP 429 again). Since 19 Nov 2026 the rule and the answer file are in `sign_check/`
+  (see "Sign checks" below); the timing still rests on the contributor's record.
 - `FREEZE.sha256` and `POST-MESURE.sha256` check out except for the lexicon file, which is not in the folder (it is
   `lang/lexicons/it.json.gz` decompressed, as the Files table says).
 - `_check_reading.py` gives 0.365 on `reading.md`; the marks (brackets, braces, code numbers) break the words it looks for.
@@ -161,7 +162,8 @@ issue and are not copied here. The comparison below was made token by token and 
   reading is the same word for word except for the points below.
 - **Open point, 107.** He reads "Duca di Modena?"; this target reads Gran Duca (Tuscany). The letter says the prince's
   border is no more than twelve miles from Forlì, which fits the Tuscan Romagna and not Modena; that is a judgement from
-  the geography, not a source check, and 107 stays a value given by the sense.
+  the geography, not a source check, and 107 stays a value given by the sense. **Settled between the two readers
+  (24 Nov 2026):** see "After the issue was closed" below; Malcolm McBratney accepts the Grand Duke.
 - **Open point, confino / confine (reading 1.21, transcription 1.22).** He reports that the image shows 66 (ne) for the last
   group, giving confine; this transcription has 68 (no), confino, counted certain. Not checked on the image here.
 - Smaller differences: spiaggie against {spiagge}; stano glossed [stando]; 103 "Francia?" (open here).
@@ -180,6 +182,26 @@ issue and are not copied here. The comparison below was made token by token and 
 
 Recorded as a same-day independent corroboration of the key (one key, one entry): a `verification` credit in
 `profile.json`, "independent verification" in `outcome.verification`.
+
+### After the issue was closed (comments of 23 and 24 Nov 2026)
+
+[Contributors' reports, not checked here.] On issue #421 (https://github.com/dbourdeau/cyphersolver/issues/421):
+
+- **23 Nov 2026, Brice Dudout.** An article on this letter is online on his site *L'Europe chiffrée*
+  (https://bdudout.github.io/europe-chiffree/en/rome-1646.html; French
+  https://bdudout.github.io/europe-chiffree/fr/rome-1646.html). By his account it credits Malcolm McBratney in the
+  byline and in a section of its own, and states, from McBratney's own timestamps, that McBratney froze the key about
+  three hours before PR #403 (06:39 UTC against 09:54 UTC) while PR #403 was the first public announcement. On 107 he
+  gives the reasons for the Grand Duke of Tuscany: twelve miles from Forlì is the Tuscan Romagna (Castrocaro, Terra del
+  Sole), Modena lies beyond Bologna's territory; in spring 1646 Naples sends help "in socorso del {107}", and France and
+  Spain compete for the Grand Duke's neutrality just before the landing at Talamone (9-10 May). An inference from sense,
+  which his article marks as uncertain. He repeats the dot-doubling rule (already in "The cipher" above).
+- **24 Nov 2026, Malcolm McBratney.** Persuaded on 107: "I'm happy for the Grand Duke to stand." His own write-up for
+  general readers credits Brice Dudout first: https://mmcbratney.github.io/cipher-letters/ridolfi-1646.html.
+
+So the two independent readers now agree on 107 = Gran Duca. The value is still given by the sense (no nomenclator
+of Ridolfi is known), so it stays among the 21 values given by the sense; no count changes. The articles were not read
+here, and the timeline statement in Dudout's article rests on McBratney's own clocks, as above.
 
 ## Decrypt audit, 16 Nov 2026
 
@@ -253,3 +275,7 @@ is its artefacts.
 | `translation.md` | English translation |
 | `validation.txt` | protocol order, the single measurement and its reservations |
 | `frozen/` | the hashed working files (French): PREREG.md, FREEZE.sha256, POST-MESURE.sha256, RESULTAT.md, the proposer's key and readings, our decoder, metric, calibration and measure scripts with their outputs, transcription v1; BLIND-REREADING.md (the blind re-reading of 11 Nov 2026, in English) and v2/ (the readings with the 12 confirmed words unmarked, the counting script and its output). The lexicon `lexique-it-cyphersolver.json` listed in FREEZE.sha256 is `lang/lexicons/it.json.gz` of this repository, decompressed (same SHA-256). |
+
+## Sign checks: moved from human_check (19 Nov 2026)
+
+Daniel Bourdeau's review of PR #789 (19 Nov 2026) asked who prepared the sheets behind `outcome.human_check`, which the schema defines as a check against the image without AI help. Here the record itself said that AI agents prepared the sheet (crops and reference thumbnails); they also wrote the rule, built the HTML sheet and scored the answers, and Brice Dudout, the contributor of the reading, only chose the shapes. The record therefore moves to `outcome.sign_check`: 19 signs, controls 2 of 2, 12 corrected, 6 as transcribed, 1 undecided. `sign_check/REGLE-INTEGRATION.md` (the integration rule, in French) and `sign_check/reponses-brice-2026-11-11.json` (the answers as exported) are the files the hashes above were taken on, byte for byte (SHA-256 b61a4fd7... and c692c679...); the thumbnails, the images and the private shape-to-digit map stay out. By the file times of the working folder the rule was written at 11:20 CET on 11 Nov 2026, the sheet built at 11:22 and the answers exported at 13:54; the hashes were not published before the answers, so this timing rests on the contributor's record. The checker is the contributor, not an independent reader.

@@ -1,0 +1,20 @@
+# R5520: reading, one manuscript line per line (L01-L15); plain letters = the frozen key (Prabal Gupta's R5523 key) plus the values listed in the notes; {+x} a letter supplied or changed by the reader; «X» a sign left out as a null or mark (sign label as transcribed); [·] one unread sign inside a word; [...] one unread word, [... n] n unread words; ? after a word = doubtful; { } clear text in ordinary script
+L01 A sapiate, [?signore], che qui [...] usa gran fraude ve{+r}so l{+a} S.V. Prima el pa{+p}{+a}, l{+i}cet
+L02 sia [?bono] e i{+u}sto, {+p}ur [?si] g{+o}{+v}erna dal [?consiglio] del {+c}amerlingo, ed è già [...]
+L03 [...] secretario del re d'Aragona s'andato qui da lui, adciò che 'l papa non facia «+»
+L04 se no{+n} quel«+»o che 'l re vole. Questi cerchano in ogni modo ch{+e} Iacob{+o} Pice-
+L05 -nino o per una via o per una altra sia assoldato da Sa [?Chesia] per susteni«+»-
+L06 -re uno adv{+er}sario contra la S.V. ad ogni tempo a venire, a la qualle pratic-
+L07 -a credo si venitiani li consenteno; e in tal mode sano fare che ne le «+»
+L08 «#» gente de la S.V. nè quelle de li Fiorentini puno fare un passo se non chome «H»
+L09 loro volen{+o}, per non offendere «+» [?el] dicto [?Iacobo], e [?che] tande{+m} sia assoldato;
+L10 e più volte incolpeno li [?Fiorentini] {+de} non mandare le sue gente, che fal«+»-
+L11 -so. Pertannto, se la S.V. vole presto descoprire [?questa] fraude, e di [?biso«o»g-
+L12 -no] tenere modo che, {+se} Senesi s'acordano con [?Fiorentini], e [?che] le gente
+L13 [?vostre] e [?quelle] de Fiorentini simo{+l}ano apertamente a le offese del
+L14 dicto Iacolo; e cossì de [?subito] si discoprirano gli arte l{+o}ro [...]
+L15 [...] per seguire gran dano [?a] la S.V. A Roma a dì dece di luglio «+» «p+x»
+Subscription {Dominationis Vestre servus fidelissimus}
+
+Notes: Values beyond the frozen key that this reading uses, as graded in key.json post_freeze (sure unless marked probable or guess): 8 = e; 2+o = u/v; 2+w = v/u; 1 = g; f = q; r = g; dia = q; the dot = a point (dropped inside words); x = o; p+ = m; sign 2 alone = b; k and k^ = g; B^ = s (probable); sign a = a (probable); p = t (guess) and p = o (probable second value: Fiorentini in L10); + = null or mark, and + = b (probable second value: Iacobo in L09); "cc" (s s) = ch; u = h (probable second value: Chesia, che); bt = l (probable second value: el, quelle); q = b (probable second value: bisogno); H = null (probable). Everything else that the sense needs is marked {+x}: ve{+r}so (y read r, a guess); l{+a} (w read a); pa{+p}{+a} (u read p and r read a: "el papa" is spelt out in L03, so probable in context); l{+i}cet (p read i, a guess); i{+u}sto (z4 read u); {+p}ur (the single sign bar); g{+o}{+v}erna (2+o and q+ read the other way round); {+c}amerlingo and adv{+er}sario (the marked sign mb, a guess); no{+n} (a c read n); ch{+e} and Iacob{+o} (8/ read e, 8 read o); volen{+o} (the single sign e^); tande{+m}, {+de} and {+se} (supplied for sense; the signs give "che Senesi" with no "se"); simo{+l}ano (2+o read l, as in R5523); l{+o}ro (r read o, a guess). «+» is a null or mark; «#» and «H» are nulls; «o» is a stray sign (a in the key) inside "bisogno"; «p+x» is a closing mark. "discoprirano" (for discopriranno) and "qualle" (for quale) are left as the signs give them; "Iacolo" in L14 is left as decoded (the name seems written with more than one sign for b). Hole sizes in words are estimates from the number of unread signs at about 5 signs a word (L01 2 signs; L02-L03 6 and 2 signs; L14-L15 5 and 2 signs: one word each); "qui [...] usa" is "qui si usa" in sense, but the signs (1 and bt^) do not give it. The date is written in cipher: "A Roma a dì dece di luglio" = Rome, 10 July; the year is not written (1455 is inferred: the matter, Piccinino's hire by the Church, is that of R5535, dated 6 May 1455). The subscription is in ordinary script; its first two words are likely but not certain.
+Correction of 10 Dec 2026 (transcription_corrections.tsv): L01 sign 26 re-read on the image as the divider stroke sl, not 1 (g); it stands before the unread word after "qui", so no word changes.

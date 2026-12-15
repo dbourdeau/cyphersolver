@@ -49,7 +49,7 @@ the sources (508 rect and ear; 1570 of and occurr; 1173 when and would).
 
 | File | What | Pairs |
 |---|---|---|
-| `pairs_jqa.txt` | clerk's interlinear decode, frames 0206 (No. 88) and 0189 (18 Sept) | ~400 lines, 262 H |
+| `pairs_jqa.txt` | clerk's interlinear decode, frames 0206 (No. 88) and 0189 (No. 83, 28 Apr 1812) | ~400 lines, 262 H |
 | `clerk_0182.tsv` | No. 80, 29 Feb 1812, interlinear decode, single leaf | 91 H, 19 M |
 | `clerk_0184_0185.tsv` | frames 0184 (left, right top) and 0185 (both leaves), 1812, interlinear | 582 H, 518 M |
 | `clerk_0190_etc.tsv` | 0190 (both leaves, continues 0189), 0183 right, 0194 right, 0198 right | 614 H, 327 M |
@@ -419,6 +419,161 @@ or emended letter is a hole. The first count of 21 Nov had taken intention[s], e
 - Adams's own letterbook copy (Adams Papers microfilm reel 136, Massachusetts Historical Society) was not seen. It should
   carry the plain words and would settle the holes.
 
+**Integration review, 23 Nov 2026 (PR #885; an AI agent for the maintainers, not a person).** The three texts were decoded
+again from the sheet transcription with a separate lookup: `key_we028_no85.tsv` agrees with the sheet on all 90 rows and the
+output equals the code-sheet blocks of the three decryption files. The readings were read as sentences against Ford's clear
+text on each side and the counts recounted (15 of 17, 19 of 23, 50 of 55). `reading_review` grade B is recorded on the three
+texts in profile.json. The film was not looked at in this pass. The page `docs/jqa.html` has the new section 05.
+
+**Page re-read, 24 Nov 2026 (after PR #904; an AI agent for the maintainers, not a person).** `docs/jqa.html` was read against this file and `profile.json`. Section 4.3 (the contributor's) gives the registered miss (0.730) first, then the 0.81 of each blind reading alone, then the filtered 0.853. Changed on the page: the table of contents lists section 05; the glance box credits the 1810 test and names its result a miss; section 4.3 says the order of plan and run rests on local file times, adds 1185 = Sles-wick, that No. 29 is not read and that the 1980 volume was seen only through full-text search; the 1185 line and the 'reel 2 frame 0155' line of "What remains open" (frame 155 is passage C of No. 24, which has a period decipherment); Sources lists reel 2 frames 137-189, Ford vol. 3, the 1980 volume, Cernovodeanu and `beling1810/`. `profile.json`: a verification credit for the 1810 test. Not checked: the witness texts against Ford vol. 3 or the film. The 0.816 and 0.814 are reproduced by `beling1810/round2/reader_scores.py` (output `reader_scores.txt`; PR #940, 24 Nov 2026): 0.816 for reading 1 (3,155 groups, 2,920 valued, 2,383 known) and 0.814 for reading 2 (3,179, 2,921, 2,377); the integration review ran it and got the committed output byte for byte. They stay post hoc.
+
+## Adams's despatches of 1810 (held-out test, 22 Nov 2026)
+
+Andrew Beling, with AI agents; files in `beling1810/` (README there). Nothing outside that folder changes the table,
+the clerk files or the readings of No. 88.
+
+**What.** Adams's despatches Nos. 21-29 of 1810 (NARA M35 reel 2) are in this code, as noted in section 1 for frame
+0155. Seven have coded passages. Six can be paired with an independent plaintext: No. 21 with Ford 3:469, and Nos. 23,
+24, 25, 27 and 28 with the decipherments made in the Department and filed with them (frames 156-159, 169-172,
+178-179, 184). No 1810 material went into `code_table.tsv`, so these 22 passages, 3,083 groups, are a held-out test of
+it. No. 29 (19/31 Oct 1810, frames 185R-189L) has no decipherment. It is not scored and not read here; its two
+transcriptions are used only to measure how far blind readers agree.
+
+**In print.** Ford vol. 3 prints Nos. 21, 23 and 24 with their coded passages in clear and in italics (3:469,
+3:486-496, 3:503-507), and No. 22, which has no code. The 1980 documentary volume *The United States and Russia: The
+Beginning of Relations, 1765-1815* prints No. 27 with both passages (seen only through the Internet Archive's full-text
+search of its loan copy). *American State Papers, Foreign Relations* vol. 3 has none of them. Part of No. 25 is in
+print: Paul Cernovodeanu, "American Diplomatic Dispatches on the 1806-1812 Russo-Turkish War and on Bessarabia's Rapture," *Revue Roumaine d'Histoire* XXXVII (1998), 1-2, 19-41, p. 29, prints its closing paragraph and the first paragraph of passage G (our research file of 22 Oct 2026,
+from a scan read then; not re-opened for this package). The rest of No. 25, and No. 28, were not found in print, and
+No. 29 was not found in print or in a contemporary decipherment.
+
+**Plan, written first.** `beling1810/PLAN.md`, hashed before the first run (`PLAN.sha256`, 22:40 EST). The measure is
+`align.py`'s own alignment, imported unchanged, with the table alone: the share of valued groups whose table value
+falls on the witness letters at that place. The control is 100 tables with the value sets shuffled among the numbers.
+The pass mark is pooled agreement >= 0.80 and >= the best shuffled table + 0.30. The order of plan and run rests on
+local file times only; the transcriptions and witnesses had been read before the plan was written (`PLAN.md` says which).
+
+**Result: MISS.** Over 3,083 groups:
+- 2,843 have a value in the table (coverage 0.922).
+- Agreement is **0.730**. The shuffled tables reach best 0.125 and median 0.077.
+- The separation from chance is large, but agreement is under the 0.80 that was set, so by the plan this is a miss.
+
+| Despatch | Groups | Agreement | Coverage | Read words, strict |
+|---|---|---|---|---|
+| No. 21, 16 Aug 1810 | 33 | 0.719 | 0.970 | 14/21 (0.667) |
+| No. 23, 5 Sep | 1,014 | 0.721 | 0.927 | 417/829 (0.503) |
+| No. 24, 20 Sep | 458 | 0.708 | 0.904 | 164/366 (0.448) |
+| No. 25, 30 Sep | 1,266 | 0.739 | 0.920 | 456/845 (0.540) |
+| No. 27, 12 Oct | 267 | 0.760 | 0.936 | 117/196 (0.597) |
+| No. 28, 10/22 Oct | 45 | 0.690 | 0.933 | 18/74 (0.243) |
+| All | 3,083 | 0.730 | 0.922 | 1,186/2,331 (0.509) |
+
+Read words, strict: a word of the witness counts only when every letter comes from a group whose table value the
+alignment places there. By that count the table alone reads half the words. The passages are read, but from the period
+decipherments, not from this table.
+
+**Why under 0.80: the transcriptions.** Two transcriptions were made for three despatches; the second readings of
+Nos. 24 and 29 were made blind by helper agents from the film alone (`beling1810/transcriptions/`). Agreement number
+by number:
+- No. 21: 33 of 33, counting its alternative readings; not independent: the second reader had seen the first
+  sequence in its task text (it says so), and three of its first-choice numbers differ (1259, 1398, 237).
+- No. 24: 330 of 461 (0.716).
+- No. 29: 878 of 1,169 (0.751).
+
+Most of the differences are 0/6/8, 3/8 and 5/0. Scored on its blind second transcription after the registered run
+(post hoc, not part of the pass mark), No. 24 goes from 0.708 to **0.814** agreement and from 164 to 223 of 363 read
+words (`heldout_no24_second.txt`). So much of the shortfall is our reading of the film, not the table. Nos. 23 and 25
+have one transcription, and Nos. 27 and 28 one made after the witness had been read. No. 28-A is largely washed out.
+
+**No. 29 is not read here.** A decode of No. 29 with the key sheet alone, and sentences a model wrote from it, were
+made on 22 Nov 2026. With no witness and no person's check they are not a reading this folder records, and they are
+left out of it (working files kept locally). `PLAN.md` and `PLAN2.md` mention them; the plans are left unchanged so that
+their hashes hold.
+
+**Two single values met in passing** (alignment output, not checked on the film):
+- 570, which the table has as *tol* (H, 11x) and which No. 88 writes where *was* is wanted, aligns with *was* in No. 25-A
+  ("but [570] ultimately rejected", frame 167R). It aligns with *tol(d)* in No. 23-D.
+- 1185, *wick* on the sheet, spells Sles*wick* in No. 25-D; that confirms the sheet's value, which does not fit No. 88.
+
+Neither changes anything here. The 570 in No. 25 should be looked at on frame 167R (done in the second round below: four new readings give 500 or 510, none 570; 570 not excluded).
+
+### Second round: doubly read groups only (22 Nov 2026, after the miss)
+
+The first test above **missed** and stays as registered. Its own finding was that single transcriptions agree with a
+blind second reading at only 0.72-0.75. So a second round was run, labelled as such, scoring only what two blind
+readers agree the film says. Its plan and pass mark are in `beling1810/round2/PLAN2.md`, hashed at 23:15 EST before
+any second-round score (`PLAN2.sha256`). The pass mark is unchanged: 0.80, and the best of 100 shuffled tables + 0.30.
+It was stated in advance that No. 24's post hoc 0.814 is not counted.
+
+**Readings.** Fresh blind transcriptions were made by helper agents (Claude Opus 5.5), from the M35 reel 2 frames only:
+no plaintext, no table, no earlier reading, no candidates, and washed-out groups marked rather than guessed
+(`beling1810/transcriptions_round2/`; each header gives reader, time and images).
+- Nos. 23, 25, 27 and 28 have two each (readers X and Y).
+- Nos. 24 and 29 have one more (reader Z). With the blind second readings of round 1, each has two.
+
+A group is scored only where the two readings give the same number; every other group is a hole that is not scored.
+
+**How far the two blind readings agree** (`round2/reader_agreement.txt`):
+- No. 23: 920 of 1,020 (0.902).
+- No. 24: 438 of 461 (0.950).
+- No. 25: 1,200 of 1,270 (0.945).
+- No. 27: 218 of 284 (0.768).
+- No. 28: 37 of 144 (0.257); passage A on frame 182 is washed out (20 of 117).
+- No. 29: 1,083 of 1,168 (0.927).
+- No. 21: 33 of 33 as before, but not two independent readings (see round 1); its 32 valued groups are kept in the
+  pooled figure as registered and left out in the figure below.
+
+**Each blind reading alone, without the filter: about 0.81.** After the fact, and outside both plans, our reviewer, a
+separate AI agent (Claude Opus 5.5) that had not built this package, scored each blind reading alone, without the
+agreement filter (No. 21 left out), on the night of 22-23 Nov 2026 (about 23:30-00:15 EST). Reading 1 (X, and the
+round-1 second reading of No. 24) gives 0.816 and reading 2 (Y, and Z for No. 24) gives 0.814 with `heldout_1810.py`;
+with the reviewer's own scorer they give 0.811 and 0.810. So the fresh readings alone are about 0.81, and the
+round-1 transcriptions were the main problem.
+
+**Result with the agreement filter: PASS by the second plan** (`round2/heldout_round2.txt`, run once). There are 2,718 agreed groups with a value in the table.
+Agreement with the witness is **0.853**; the best shuffled table reaches 0.128 (median 0.075). By despatch:
+- No. 23: 0.865.
+- No. 24: 0.849.
+- No. 25: 0.874.
+- No. 27: 0.719.
+- No. 28: 0.788.
+- No. 21: 0.719.
+
+Strict read words, counting every unagreed group as a hole: 1,386 of 2,317 (0.598), against 0.509 in round 1.
+
+Without No. 21, whose two readings are not independent: 2,686 valued groups, agreement 0.854, strict words 1,372 of
+2,296 (0.598). The pass does not depend on it.
+
+Order of the second round. The last blind reading came back at 23:13 EST. `PLAN2.md` was hashed at 23:15:10, two minutes
+later, and the run began at 23:16. The passage mapping in `PLAN2.md` uses the readers' own run labels, so their files
+had been opened (for labels, not scores) before the hash. The order rests on local file times only; both commits carry
+one git time.
+
+What it means and what it does not:
+- The table, rebuilt from 1811-12 alone, gives the witness's letters for about 85% of the 1810 groups that two readers
+  read alike. The round-1 shortfall was mostly our transcription.
+- The second round was decided on after seeing the first. The readers are all the same model, so their shared
+  misreadings pass the agreement filter. The filter keeps the clearer groups; it adds about 0.04 to the unfiltered 0.81.
+- The table itself is not changed, and nothing here counts towards the No. 88 figures.
+
+**Frame 167R, the 570 of No. 25-A** (`round2/frame167R/NOTE_570.md`; the crops are not committed, their boxes are in the note). Neither blind transcriber reads 570:
+both have 500. The two crop readers give 500 and 510; one names 570 as its main alternative, since the thin dash above
+the middle stroke could be a 7's top bar, though both judge a 7 less likely. The 570 of our first transcription was most
+likely our misreading, but the frame does not exclude 570. It gives no clear second example of 570 for *was*, and the
+open 570 in No. 88 is unaffected.
+
+## Codes 251 and 257 corrected (1 Dec 2026)
+
+Decision by Daniel Bourdeau, 1 Dec 2026, on Andrew Beling's proposal (morris1813 PR #200; `../morris1813/NOTES.md`,
+"JQA codes 251 and 257 applied"): `code_table.tsv` 251 u (universally), M -> **son**, H; 257 soon, C -> **speci**, H, from
+the M97 roll 13 code sheet (frames 1056-1057, Beling's transcription in `../morris1813/beling/key/`); both rows added to
+`overrides.tsv`. The old 251 rested on one group at M35 roll 3 frame 0198 that probably reads 451 (u); 1076.251 sea-son
+at 0173 fits son. 257 speci fits speci-al (0190), spec-ulations (0187) and e-speci-ally in Everett and Crawford; "soon"
+at 0103 (257 with the doubling cross) and 0188 (unmarked) stays an anomaly of unproven cause. The frames were not seen
+here (catalog.archives.gov refused by the session's proxy). The readings and counts of this folder do not change. The
+committed decryption files of `../crawford1813` (28L06) and `../everett1825` (A) still print 257=soon inside e-[257]-ally;
+they will read speci when regenerated.
+
 ## Transcription doubts
 
 For No. 85 (the three files of 21 Nov 2026). The doubts of No. 88 are in the sections on the image checks above.
@@ -445,13 +600,14 @@ For No. 85 (the three files of 21 Nov 2026). The doubts of No. 88 are in the sec
 - gap88 l.2 a group cut by the gutter after 908 (Chancellor's ... and advice), not in gap88.txt - blocker: needs-physical-access; frame 0206, left leaf, line end (14 Nov 2026)
 - rem88 l.6 669 for 569 to: a one-digit slip on the image, but a whole word, so not covered by the one-digit rule - blocker: needs-physical-access; only the original or the duplicate could show 569 (14 Nov 2026)
 - rem88 l.5 1508 before [pre]-liminary - blocker: no-key-material; the M97 sheet gives acious / account, which does not fit 'as a pre-' (14 Nov 2026)
-- rem88 l.9 1185 ('He [took?] it as a demonstration') - blocker: no-key-material; the M97 sheet gives wick (14 Nov 2026); the image shows 1185 and a stroke cut by the gutter
+- rem88 l.9 1185 ('He [took?] it as a demonstration') - blocker: no-key-material; the M97 sheet gives wick (14 Nov 2026); the image shows 1185 and a stroke cut by the gutter. 22 Nov 2026: in the 1810 test 1185 aligns with Sles-wick in No. 25-D (alignment output, not checked on the film), which supports the sheet value and does not help here
 - rem88 l.11 570 ('it tol he said'): the M97 sheet gives tol / toe, which does not read; the image shows 570, not 500 (was) - blocker: no-key-material
 - no85_three_lines l.2 116x (ex-..-ed: pound 1160 or plain 1138) - blocker: illegible; last figure blotted on frame 0197 (21 Nov 2026)
 - no85_three_lines l.3 1626 (indemnified ... Norway): no such number; in (1426) is one digit away but a whole word - blocker: needs-physical-access; only the original or the letterbook copy could show what was meant (21 Nov 2026)
 - no85_three_lines l.3 9x (Norway ... the loss): cut by the gutter; for (981) fits - blocker: needs-physical-access (21 Nov 2026)
 - no85_foot l.1 23x (exten-), l.2 89x (the lo..), cut by the gutter - blocker: needs-physical-access (21 Nov 2026)
 - no85_foot l.3 49 (United States on the sheet, Sweden 39 wanted) and 1501 (A on the sheet, 'be' wanted) - blocker: needs-physical-access; the numbers are clear on the duplicate (21 Nov 2026)
+- no51 closing cipher (frame 0085, the line and a half Ford left undeciphered): the end of line 1 after 221 and of line 2 after 12.. lost in the dark right edge; 73/78 and 1318/1310 disputed - blocker: illegible; [section below](#dispatch-no-51-26-may-1811), PR #1860 (11 Dec 2026)
 
 ## Escalation
 
@@ -475,3 +631,11 @@ For No. 85 (the three files of 21 Nov 2026). The doubts of No. 88 are in the sec
 - 21 Nov 2026: the remaining lines of No. 85 and its two bare passages on 0197 are now transcribed and read (section above).
   JQA's letterbook copy of No. 85 and No. 74 (Adams Papers reel 136, MHS) would settle the holes and show whether 49, 1501
   and 1626 are the duplicate's slips.
+
+## Dispatch No. 55, 22 June 1811
+
+The Department's deciphered copy preserves its clerk's attempted reading of the seven groups omitted by Ford on p. 116. Cernovodeanu supplied the meaning in 1998. The [manuscript and print comparison](beling/no55_2026-11-23/SOURCES.md) identifies the source of the sixth group and gives a code-sheet basis for a conjectural correction of the first. [Transcriptions and replay](beling/no55_2026-11-23/README.md).
+
+## Dispatch No. 51, 26 May 1811
+
+The period decipherment on frames 0082–0083 spells “Dutchy of Oldenburg” where the cipher on 0084 gives marked 1270 followed by 584. WE028 lists punctuation and *hy* at those slots. The same period decipherment and WE028 agree on *lightly* before *deprive*, where Ford prints *likely*, and on *North America* and *when*. The separate closing cipher on 0085, omitted by Ford, has a partial reading using the surviving sheet. In particular, 195 and 760 give *hope* and *trust*. The right edge is dark, and the proposed *President*, *before* and *England* remain marked. [Manuscript comparison, group transcription and key replay](texts/no51_0085_collation.md).

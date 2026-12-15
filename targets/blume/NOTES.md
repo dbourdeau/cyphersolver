@@ -7,7 +7,7 @@ the Emser Werke (*Nylon und Napalm*, 2022), and Klaus Schmeh posted them on Face
 they concerned "wool business" in Spain; Bochsler doubts that, given his ties to Franco's side. Salamanca was
 Franco's headquarters in January 1937.
 
-**Status: in progress (11 Oct 2026).** The second telegram (160 letters) is now in hand and transcribed (below). The
+**Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked) (11 Oct 2026).** The second telegram (160 letters) is now in hand and transcribed (below). The
 archive file has been read in full (no key), and a key-phrase dictionary attack on both telegrams found nothing
 (Fourth session, below). The rest of this section is the state after the September sessions.
 

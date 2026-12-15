@@ -235,7 +235,34 @@
    "what": "Held-out test at letter level by script (scripts/heldout.py): 89 of 98 gloss letters matched in order (90.8%); 1,000 shuffled keys mean 49.9%, max 69.4%. Added after the independent check.",
    "result": "worked"
   },
-  {"date": "2026-11-14", "kind": "verification", "technique": ["key matching", "contextual inference"], "what": "Issue #613 (Brice Dudout): six readings for open places of 443 c. 315 (r09 fermi, r20 fidano, v01 riesendo, v02 fugira, v03 scoprira, v04 stan) tested against key.tsv and the ASF image (2000 px, crops enlarged, one reader). All six are the key values of the units already transcribed once one stray digit is dropped; on the image r09 looks like 7433 (not 74533) and v02 like 74 0 23 (not 72423); the extra 2 of the joined 2_2 form can be dropped at four of four places. The verso then runs on with two futures (si fugira, si scoprira). Files and word counts not changed yet: the three digit corrections need a second pass.", "result": "partial"}
+  {
+   "date": "2026-11-14",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "Issue #613 (Brice Dudout): six readings for open places of 443 c. 315 (r09 fermi, r20 fidano, v01 riesendo, v02 fugira, v03 scoprira, v04 stan) tested against key.tsv and the ASF image (2000 px, crops enlarged, one reader). All six are the key values of the units already transcribed once one stray digit is dropped; on the image r09 looks like 7433 (not 74533) and v02 like 74 0 23 (not 72423); the extra 2 of the joined 2_2 form can be dropped at four of four places. The verso then runs on with two futures (si fugira, si scoprira). Files and word counts not changed yet: the three digit corrections need a second pass.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-14",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "WAINUT (LcCompany), issue #613 after the close, 14 Nov 2026: agree with Brice Dudout's six readings of 443 c. 315 (r09 fermi, r20 fidano, v01 riesendo, v02 fugira, v03 scoprira, v04 stan); their groups 74533, 72423, 65345 each have one digit too many, and dropping it gives the key values; both of their passes had the extra digits. They ask the project to apply the six after its own second pass on the image (corrections where the digit is absent, marked repairs where present) and to change the translation to the two futures, crediting Dudout. Not yet applied: the second pass is not made.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Decision by Daniel Bourdeau, 1 Dec 2026: Brice Dudout's six readings of 443 c. 315 (issue #613) applied with WAINUT's agreement. transcription_c315.txt corrected by one digit in three groups (r09 74533 -> 7433, r20 65345 -> 5345, v02 72423 -> 7423); transcription_c315_pass1.txt keeps the old digits. The ASF image was not re-checked (archiviodistatofirenze.cultura.gov.it refused by the session's network proxy, 403): image not re-checked; applied on key fit and the owners' agreement. decryption_c315.txt regenerated (scripts/decrypt.py); reading_c315.md marked: r09 si so fermi (verbatim; 'del orladino' stays not read), r20 fi{[?47222]/}{+da}no and v01 riesen{[?477]/}{+d}o (the extra joined digit dropped as a marked repair), v02 fugirà (verbatim after the correction), v03 sc{[?722]/}{+o}pri{[?74222]/}{+rà} (marked repairs), v04 sta{[?3]/n} (context fill, probable). Running text and translation now have the two futures (si fuggirà, si scoprirà). Recount (scripts/check_marks.py): before 159 of 187 verbatim (85.0%), 2 repairs, 11 guesses, 1 with a hole, 14 not read, 10 holes; after 165 of 189 (87.3%), 4 repairs, 11 guesses, 0 with a hole, 9 not read, 4 holes. Both pieces: 251/316 -> 257/318 verbatim. Class unchanged (read in part; under the read bar).",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "class": "read in part",
@@ -246,9 +273,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.6,
+  "fraction_read": 0.61,
   "fraction_read_method": "estimated",
-  "fraction_read_source": "scripts/check_marks.py: 251 of 316 words verbatim from the signs in 443 c. 315 (159 of 187) and 451 c. 25r (92 of 129); 451 c. 25v (about 19 lines, roughly 100 more words) is not transcribed and counted as not read.",
+  "fraction_read_source": "scripts/check_marks.py, 1 Dec 2026: 257 of 318 words verbatim from the signs in 443 c. 315 (165 of 189) and 451 c. 25r (92 of 129); 451 c. 25v (about 19 lines, roughly 100 more words) is not transcribed and counted as not read (257 of about 418). Before the decision of 1 Dec 2026: 251 of 316 (159 of 187 and 92 of 129).",
   "verification": [
    "independent verification",
    "contemporary decipherment",
@@ -282,7 +309,21 @@
     "note": "one independent AI reader, blind on 8 lines; no human palaeographer",
     "date": "2026-11-06"
    },
-   {"who": "dudout", "role": "pointer", "note": "six readings for open places of 443 c. 315 from his own transcription (fermi, fidano, riesendo, fugira, scoprira, stan); tested here against the key and the image", "date": "2026-11-14", "source": "https://github.com/dbourdeau/cyphersolver/issues/613", "published": true}
+   {
+    "who": "dudout",
+    "role": "pointer",
+    "note": "six readings for open places of 443 c. 315 from his own transcription (fermi, fidano, riesendo, fugira, scoprira, stan); tested here against the key and the image",
+    "date": "2026-11-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/613",
+    "published": true
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "three one-digit corrections (74533, 72423, 65345) and six readings of 443 c. 315 (fermi, fidano, riesendo, fugira, scoprira, stan), applied 1 Dec 2026 by decision of Daniel Bourdeau with WAINUT's agreement",
+    "date": "2026-11-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/613"
+   }
   ],
   "texts": [
    {
@@ -294,9 +335,9 @@
     "translation": "translation_c315.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.85,
+    "read_share": 0.873,
     "summary": "Griffoli recalls his request that ladders and fire-trumpets be sent to Poggio Imperiale. No news from Montalcino; his note to 'il medico' went well. Milandrone, promised pardon and a pension by the French, has accepted; he is to draw out the French confidants in Siena by feigning a plot there and to bring their witnesses to look at an unwatched stretch of wall. Someone fled to Montalcino for fear of the plot; the ten men who are 'there for us in Montalcino' are gathered. Siena had surrendered to Cosimo in 1555; Montalcino held the Sienese republic in exile.",
-    "note": "Words 187: 159 verbatim from the signs (85.0%), 2 with a marked repair, 11 context fills of holes (counted as guesses), 1 with a hole inside, 14 decoded but not parsed; 10 holes.",
+    "note": "Words 189: 165 verbatim from the signs (87.3%), 4 with a marked repair, 11 context fills of holes (counted as guesses), 0 with a hole inside, 9 decoded but not parsed; 4 holes (scripts/check_marks.py, 1 Dec 2026, after Brice Dudout's six readings were applied by decision of Daniel Bourdeau; before: 159 of 187, 85.0%).",
     "reading_review": {
      "grade": "B",
      "by": "AI language-model agent (for WAINUT; a model reading, not a person), independent of the solver",
@@ -343,9 +384,9 @@
     "detail": "Not transcribed. Same key; should read on the same terms."
    },
    {
-    "item": "Decoded stretches that do not parse (443 c. 315 r05-r06, r09, r20, v01; 451 c. 25r r04-r05, r17-r21)",
+    "item": "Decoded stretches that do not parse (443 c. 315 r05-r06 and 'del orladino' in r09; 451 c. 25r r04-r05, r17-r21)",
     "blocker": "not-attempted",
-    "detail": "Decoded letter by letter but no sense established; marked «...» in the readings."
+    "detail": "Decoded letter by letter but no sense established; marked «...» in the readings. Brice Dudout's readings of r09, r20 and v01-v04 (issue #613) were applied on 1 Dec 2026 (image not re-checked)."
    },
    {
     "item": "Units 29, 71, 86, 97 and the single-place values 36, 78, 79, 83, 84, 88",

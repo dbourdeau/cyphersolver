@@ -71,6 +71,8 @@ apparent willingness to reach an accommodation with that Crown.
 
 A different item from [targets/feuquieres](../feuquieres/NOTES.md).
 
+Issue #1910 (ajbeling, AI agents; f. 156r, first two cipher lines, about 32 tokens, transcribed from the Gallica image with Lasry's key image): every valued token agrees with the readable text. On those lines the groups without a value in the key image are 53~, 69~, 48.., 21 and 67^; the readable text there follows the interlinear (so "vous a fait", where 54~ = au in the key and 21 with a stroke has no value, rests on the interlinear). The cipher spells 94 29 24 48~ as pe-u-s-se ("peusse"), where the interlinear and the readable text have "puisse". Hand note on 5: it looks like 4 or a turned y (a reading hint). Lasry's files are not edited; no change to the reading, state or counts.
+
 ## Verification 5, 23 Oct 2026
 
 The plain-bar sweep scored `lasry_entry.md`, George Lasry's report entry (metadata, one excerpt and its
@@ -94,7 +96,7 @@ deciphered passages 1.0. His status: 4/4 pages transcribed; 4/4 pages deciphered
 
 - [x] siblings: the volume belongs to Lasry's BnF survey; no sibling key on DECODE known (24 Oct 2026)
 - [x] clear-pages: the plaintext beside the cipher is the one he used (see his summary); no further decipherment known
-- [x] known-keys: Lasry's reconstructed key is the only key; shown on the page
+- [x] known-keys: Lasry's reconstructed key is the only key held; shown on the page. Issue #1910 cites a 190-group key of the same system in Brice Dudout's issue #259 (Pomponne, May 1679, BM Besançon Ms 1441), not seen here (maintainer to confirm the issue number and whether the key is held); it could value more of the 751 unidentified elements
 - [x] print: no edition of the deciphered passages known to this project (24 Oct 2026)
 - [n/a] key-rebuild: the key reconstruction is George Lasry's, not this project's work
 - [x] retry: his full Readable text (24 Oct 2026) read and measured; holes left as he marks them

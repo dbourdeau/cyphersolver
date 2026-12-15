@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "target": "bethlen1667",
+  "title": "Miklós Bethlen to László Gyulafi, 13 August 1667 (2238)",
+  "documents": [
+    {
+      "id": "2238",
+      "read": "read",
+      "shelfmark": "MNL OL P 659, 29. csomo, no. 740; ed. Jankovics, Bethlen Miklos levelei I-II (Budapest 1987) vol. 1, pp. 185-186, no. 70 (Lang C.BethM.03)",
+      "date": "13 Aug 1667",
+      "year": 1667,
+      "country": "Transylvania",
+      "route": "Miklos Bethlen -> Laszlo Gyulafi",
+      "language": "Hungarian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 135,
+        "distinct": 20,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.tsv"
+      },
+      "transcription": {
+        "by": "published",
+        "source": "https://szovegtar.iti.mta.hu/site/assets/files/24889/rmpe06-bethlen_1657--1716_1987-1.pdf#page=188",
+        "notes": "Jankovics, vol. I, no. 70, p. 186. All seven rows visually compared against the printed page. The autograph was not consulted."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "The 20 observed numbers each denote a different folded letter.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 20,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "unknown",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "where": "The 1987 edition prints the figures and suggests the subject. Láng lists them as unresolved. Related clear correspondence reports the same news."
+    },
+    "inputs": [
+      "transcription",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "AI tools worked under the direction of Craig Vander Galien, who takes responsibility for the submission.",
+    "models": [
+      "Anthropic Claude (initial fit and reading)",
+      "OpenAI Codex (independent verification)"
+    ],
+    "first_date": "2026-12-11",
+    "last_date": "2026-12-11"
+  },
+  "solution": [
+    {
+      "date": "2026-12-11",
+      "kind": "transcription",
+      "what": "Read the seven printed lines and separated them by the predeclared line boundary.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "statistics",
+      "what": "Fitted injective number assignments to the first four lines with a five-gram model of Bethlen’s other letters.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "what": "Compared the printed image, reran controls, checked all one- and two-assignment alternatives and fitted the entire text from random starts.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 135 tokens, 20 types, hu-modern order 4: reading -2.627 per letter; random keys -6.21 (z 5.9); key annealed onto shuffled ciphertext best -3.539 (mean -3.741, z 7.5); annealer on the real text -2.622. Verdict: pass.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "access",
+      "what": "Checked the reuse terms of the edition for a cipher snip: the portal szovegtar.iti.mta.hu links CC BY-NC-ND 4.0 (no adaptations) and the terms for this volume were not confirmed, so no crop of the printed page was made; the page shows the numbers as transcribed and the reveal decoded number by number.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-11",
+      "model": "hu-modern",
+      "file": "validation.tsv",
+      "tokens": 135,
+      "types": 20,
+      "tokens_per_type": 6.75,
+      "score": -2.627,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -6.21,
+          "sd": 0.604,
+          "max": -4.692,
+          "z": 5.9,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.741,
+          "sd": 0.149,
+          "max": -3.539,
+          "z": 7.5,
+          "p": 0.1429
+        }
+      },
+      "power": -2.622,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -2.627; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.622"
+    },
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "verification": [
+      "key confirms",
+      "matched control",
+      "independent verification",
+      "historical consistency",
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "fraction_read": 0.9545454545454546,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "words.tsv: 21 of 22 editorial units intelligible without a lexical repair. Affix joining, diacritics and consonant length are editorial.",
+    "fraction_read_unit": "words",
+    "key_file": "key.json",
+    "texts": [
+      {
+        "doc": "2238",
+        "state": "read",
+        "language": "hu",
+        "summary": "Baló has returned from the Grand Vizier. Bethlen reports a favorable reception and postponement, and promises fuller news.",
+        "transcription": "transcription.tsv",
+        "decryption": "decryption.tsv",
+        "reading": "reading_hu.md",
+        "translation": "translation_en.md",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #1872 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-11",
+          "note": "Compared all seven printed rows with Jankovics I, p. 186 (PDF p. 188): the 135 numbers agree. verify.py reruns. Reran the fit from the edition (pdftotext, build_corpus, lm, solve seed 11): the training rows give the same 19 assignments ciphertext-only (41 came out y, as NOTES says for two of three seeds); heldout.py gives -1.904 per letter on rows 5-7, 0 of 2,000 permuted keys reach it, five shuffled fits -5.40 to -4.54. The Hungarian makes sentences (hu-modern first in lm.best_language); acceptaltaltaltatot is a marked repair. The editor's note (PDF p. 632) says only that Baló had returned; Láng (PDF p. 281) lists C.BethM.03 as unresolved. Earlier review: OpenAI Codex, the submitter's own tool, grade B."
+        },
+        "cipher_words": 22,
+        "holes": 1,
+        "read_share": 0.9545454545454546
+      }
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-11",
+        "note": "Craig Vander Galien directed the reading and review."
+      }
+    ],
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "method_basis": "Ciphertext-only language-model fit on 89 figures establishes 19 assignments. The remaining assignment is supported by the full text. The reader knew the editor’s subject guess."
+  }
+}

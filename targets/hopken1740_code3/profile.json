@@ -1,0 +1,300 @@
+{
+  "schema_version": 1,
+  "target": "hopken1740_code3",
+  "title": "Höpken and Carlson, Constantinople, 1740-1742: the third code (1000-2999), rebuilt from contemporary Swedish glosses (vol. I/9/21 and I/9/28) and applied to the bare 63-page October 1740 Secret Riksdag Relation (R0003582, 416R-447R)",
+  "documents": [
+    {
+      "id": "secret_relation_oct1740",
+      "read": "read in part",
+      "shelfmark": "Stockholm, Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/21 (image series R0003582, catalogue 1771), images 416R-447R",
+      "date": "20/31 October 1740",
+      "year": 1740,
+      "country": "Sweden",
+      "route": "Carl Fredrik von Höpken and Edvard Carlson, Constantinople -> King Fredrik I of Sweden and the Estates of the Realm (Riksdag)",
+      "places": {
+        "from": "Constantinople",
+        "to": "Stockholm"
+      },
+      "language": "Swedish",
+      "pages": 63,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No contemporary decipherment or gloss on any of the 63 page sides (416R-447R: 7 opening lines on 416R plus 31 full openings 417L-447R). Key rebuilt solely from contemporary Swedish glosses on other dispatches in the same code (R0003582 May 1741, June 1740, July 1740; R0003637 Sept-Dec 1742)."
+      },
+      "length": {
+        "tokens": 10441,
+        "distinct": 689,
+        "unit": "code groups",
+        "measured": false
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet open IIIF full-size images (lbiiif.riksarkivet.se, R0003582_00416 through _00447; 18th-century Swedish state records, API terms https://sok.riksarkivet.se/data-api/api/anvandarvillkor-api; manifest omits rights field)",
+        "corrections": 34,
+        "image_quality": "good",
+        "notes": "Transcribed strictly blind across 9 contiguous chunks (63 page sides, 1,177 lines, 10,441 groups, 689 distinct; measured across all 9 transcription_*.txt files by scripts/verify_code3.py; length.measured kept false because docs/_check_profile.py requires a single file path) from ffmpeg half-page band crops into SHA-256 frozen blind_pass_*.txt files; 34 post-decode digit revisions (0.33%, all retaining ? in transcription_*.txt, enforced by scripts/verify_code3.py) plus 61 clear-text cursive revisions across 56 lines logged in about_reading_*.md and NOTES.md. Checked by AI sessions only; no human palaeographer."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "code",
+      "syllabic",
+      "nomenclator"
+    ],
+    "summary": "Third Höpken-Carlson code (Code 3): four-digit groups 1000-2999 combining a homophonic Swedish syllabary (a/å/ä, o/ö, i/j, u/v/w folded) with word codes for courts, rulers, titles, and diplomatic terms.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "4",
+      "separation": "spaces"
+    },
+    "distinct_symbols": 665,
+    "diacritics": {
+      "used": true,
+      "note": "Occasional superscript strokes or degree marks occur on groups (preserved in transcription_*.txt and stripped during lookup; no systematic shift established)."
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true,
+      "entries": 665,
+      "kinds": [
+        "syllables",
+        "word parts",
+        "common words",
+        "names",
+        "places",
+        "titles"
+      ],
+      "unread_groups": 205
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Distinct from all three existing Höpken-Carlson targets: hopken1735 (1735-1737; 0/115 shared groups agree with key.tsv), hopken1739 (1739-1740, 1000-1749), and hopken1740 (1740-1742, 1006-1915); matches the unworked 2959-range code noted on R0003637 image 482 in targets/hopken1740/profile.json (Castellane = 1531 1733 1442 1034 1182).",
+    "notes": "Key key.tsv (665 entries, v4) is strictly gloss-attested from 10,852 aligned glossed groups across 12 EM input TSVs in R0003582 (May 1741, June 1740, July 1740) and R0003637 (Sept-Dec 1742), plus one 6-line excerpt file (gloss_369_374_excerpts.tsv, 25 groups, zero unique groups, excluded from EM; cited by 3 curated rows). Zero values invented from bare pages. Raw EM output key_raw_em_v4.tsv (699 entries) is also committed."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "No published edition or modern decipherment of the 20/31 October 1740 Secret Riksdag Relation found. An earlier 1/12 April 1739 report mentioned on 417L-417R was spotted in clear in I/9/23 (R0003592, catalogue 2241) after all 9 blind passes were SHA-256 frozen, and targets/hopken1739 lists Relation No. 5 dated 1/12 April 1739 (R0003582 114R-120R); neither was transcribed or used as a crib.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "known plaintext",
+      "cleartext context"
+    ],
+    "attack": "known plaintext",
+    "human_role": "Amund S. Erichsen directed the work, chose the target and quality bar, and oversaw verification; no human palaeographer checked the images (AI sessions only).",
+    "tools": [
+      "Riksarkivet IIIF full-size images (ffmpeg half-page band crops)",
+      "scripts/build_code3_key.py (paragraph-aware monotonic EM + Viterbi alignment)",
+      "scripts/verify_code3.py (deterministic SHA-256, dual blind held-out DP test, strict per-line mark verifier)",
+      "docs/_check_reading.py"
+    ],
+    "models": [
+      "AI sessions of the contributor uppla (orchestration and verification; transcription, decoding and translation; independent audits), tools not named here",
+      "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 20): replay of verify_code3.py, reading review"
+    ],
+    "first_date": "2026-12-06",
+    "last_date": "2026-12-07"
+  },
+  "solution": [
+    {
+      "date": "2026-12-06",
+      "kind": "access",
+      "what": "Surveyed Riksarkivet R0003582 (I/9/21, catalogue 1771) and R0003637 (I/9/28, catalogue 2244) via IIIF; identified a third four-digit code (1000-2999, Code 3) on glossed dispatches of June 1740, July 1740, May 1741, and Sept-Dec 1742, and on the bare 63-page October 1740 Secret Riksdag Relation (R0003582 416R-447R).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "solver",
+      "technique": [
+        "EM alignment",
+        "plaintext matching"
+      ],
+      "what": "Transcribed May 1741 glossed dispatch (R0003582 493R-502L, 4,814 groups) and built frozen seed key key_frozen_1741.tsv (399 groups; byte-reproducible from train_A-train_D via scripts/build_code3_key.py).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "control",
+      "technique": [
+        "plaintext matching",
+        "statistical test"
+      ],
+      "what": "Dual independent blind held-out DP tests of key_frozen_1741.tsv unchanged (500 sorted shuffles, seed=42; local FROZEN.sha256, not registered in issue 1023 beforehand): June 1740 (R0003582 365R-367L) 411/621 exact matches (76.3% of 539 known) vs shuffled mean 49.73, max 74 (0/500, p <= 0.0020); Sept-Dec 1742 (R0003637 476-563, 5 batches, different volume & year) 2,859/4,293 exact matches (77.2% of 3,702 known) vs shuffled mean 346.47, max 545 (0/500, p <= 0.0020).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "key from source",
+      "technique": [
+        "EM alignment",
+        "plaintext matching"
+      ],
+      "what": "Merged 12 glossed EM input TSV files (10,852 aligned of 10,864 parseable groups across R0003582 and R0003637; excluding the 6-line excerpt file gloss_369_374_excerpts.tsv, zero unique groups) via scripts/build_code3_key.py into raw EM key_raw_em_v4.tsv (699 entries, value-reproducible from the 12 files with 3 tally/status diffs on 1522, 2531, 2909) and curated strictly gloss-attested key.tsv (665 entries; zero values invented from bare pages).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "transcription",
+      "what": "Blind-transcribed all 63 bare page sides of the October 1740 Secret Riksdag Relation (R0003582 416R-447R, 9 chunks, 1,177 lines, 10,441 groups) into SHA-256 frozen blind_pass_*.txt files; 34 post-decode digit revisions (0.33%, all ?-flagged) recorded in transcription_*.txt and NOTES.md.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "reading",
+      "what": "Mechanically decrypted all 9 chunks with key.tsv (10,028/10,441 = 96.04% groups attested; 96.62% in raw EM) and built marked_*.txt, Swedish reading_*.md, and English translation_*.md: 4,903/5,366 (91.4%) raw cipher words strictly verbatim (4,614/5,075 = 90.9% rejoined), 62 repaired, 129 guessed words (135 [?...] marks, 0/70 cross-chunk conflicts), 272 words with unread groups (278 [NNNN] marks); 0 unmarked departures across 1,177/1,177 lines.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "verification",
+      "what": "Five rounds of independent AI audit plus one independent adversarial AI audit (catching and resolving NNNN000 enciphered numerals, speculative hole glosses, 12 English translation errors, clear-text cursive fixes, 1069=y, 7 unused EM spill-over singletons, hopken1735 0/115 comparison, and pre-PR split/reference checks) plus deterministic scripts/verify_code3.py verification across PYTHONHASHSEED=1 and 999 under python3 -O (identical output, 25/25 frozen SHA-256 checks passed, 3-point tamper self-test passed). Checked by AI sessions only; no human palaeographer.",
+      "result": "worked"
+    },
+    {"date": "2026-12-07", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 9916 tokens, 483 types, sv-modern order 4: reading -2.415 per letter; random keys -4.148 (z 12.6); key annealed onto shuffled ciphertext best -2.59 (mean -2.602, z 25.9); annealer on the real text -2.517. Verdict: pass.", "result": "worked"}
+   ],
+  "outcome": {"validation": {"date": "2026-12-07", "model": "sv-modern", "file": "validation.tsv", "tokens": 9916, "types": 483, "tokens_per_type": 20.53, "score": -2.415, "nulls": {"random keys": {"n": 200, "mean": -4.148, "sd": 0.138, "max": -3.763, "z": 12.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.602, "sd": 0.007, "max": -2.59, "z": 25.9, "p": 0.1429}}, "power": -2.517, "verdict": "pass", "notes": "claimed per-occurrence score -2.428; polyphony 0.0; 399 unread tokens left out; annealer on the real text from random keys reached -2.517"}, 
+    "class": "read in part",
+    "key": "partial",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "Key rebuilt via monotonic EM alignment from 10,852 contemporary Swedish glossed groups in the same code across R0003582 (I/9/21) and R0003637 (I/9/28), validated by dual blind held-out tests (p <= 0.0020 each, local freeze), and applied to the 63 bare page sides of the October 1740 Secret Riksdag Relation.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.909,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "scripts/verify_code3.py across all 9 chunks (marked_416_417.txt through marked_446_447.txt): 4,614 of 5,075 rejoined cipher words (90.9%; 4,903 of 5,366 raw tokens = 91.4%) read strictly verbatim from key.tsv; repairs (62), guessed words (129; 135 [?...] marks), and words with unread groups (272; 278 [NNNN] marks) excluded.",
+    "codes_open": {
+      "open": 205,
+      "total": 689,
+      "tokens_open": 413
+    },
+    "verification": ["contemporary decipherment", "matched control", "historical consistency", "statistical test"],
+    "provenance": "contributed",
+    "key_file": [
+      "key.tsv",
+      "key_frozen_1741.tsv",
+      "key_raw_em_v4.tsv"
+    ],
+    "credits": [
+      {
+        "who": "uppla",
+        "role": "solution",
+        "note": "Code 3 key recovery from 10,852 glossed groups, dual blind held-out validation, and complete 63-page bare October 1740 Secret Riksdag Relation reading",
+        "date": "2026-12-07"
+      },
+      {
+        "who": "uppla",
+        "role": "transcription",
+        "note": "12 glossed Code 3 EM training/held-out files (+ 1 6-line excerpt file) and 9 blind-transcribed bare chunks (63 page sides, 1,177 lines, 10,441 groups)",
+        "date": "2026-12-07"
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "contemporary Swedish interlinear decipherments on R0003582 (June 1740, July 1740, May 1741) and R0003637 (Sept-Dec 1742)",
+        "date": "1740-1742",
+        "source": "Riksarkivet R0003582; R0003637",
+        "published": false
+      }
+    ],
+    "gaps": [
+      {
+        "item": "413 unattested cipher group occurrences (205 distinct groups; 272 words with unread groups / 278 [NNNN] marks, and 129 guessed words / 135 [?...] marks)",
+        "blocker": "open-codes",
+        "detail": "Absent from the 10,852 aligned glossed groups across R0003582 and R0003637; deliberately kept out of key.tsv. Additional glossed Code 3 dispatches in Diplomatica Turcica could attest more groups."
+      },
+      {
+        "item": "62 marked repairs ({key/read} or {+x}) across 5,366 raw cipher words",
+        "blocker": "open-codes",
+        "detail": "Encipherer slips, rare homophones, or single-attestation EM values."
+      },
+      {
+        "item": "136 ?-flagged digit readings (including 34 post-decode revisions) and ?-flagged cursive clear-text words",
+        "blocker": "illegible",
+        "detail": "Chancery looped 8/2 and 3/5 ambiguities, ink blots, and gutter curvature across 63 page sides."
+      },
+      {
+        "item": "Human palaeographer verification of the 63-page transcription and reading",
+        "blocker": "needs-physical-access",
+        "detail": "All image readings and audits were performed by AI sessions only."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "secret_relation_oct1740",
+        "label": "Secret Riksdag Relation, 20/31 October 1740 (R0003582, 416R-447R, 63 page sides in 9 chunks)",
+        "transcription": [
+          "transcription_416_417.txt",
+          "transcription_418_421.txt",
+          "transcription_422_425.txt",
+          "transcription_426_429.txt",
+          "transcription_430_433.txt",
+          "transcription_434_437.txt",
+          "transcription_438_441.txt",
+          "transcription_442_445.txt",
+          "transcription_446_447.txt"
+        ],
+        "decryption": [
+          "decryption_416_417.txt",
+          "decryption_418_421.txt",
+          "decryption_422_425.txt",
+          "decryption_426_429.txt",
+          "decryption_430_433.txt",
+          "decryption_434_437.txt",
+          "decryption_438_441.txt",
+          "decryption_442_445.txt",
+          "decryption_446_447.txt"
+        ],
+        "reading": [
+          "reading_416_417.md",
+          "reading_418_421.md",
+          "reading_422_425.md",
+          "reading_426_429.md",
+          "reading_430_433.md",
+          "reading_434_437.md",
+          "reading_438_441.md",
+          "reading_442_445.md",
+          "reading_446_447.md"
+        ],
+        "translation": [
+          "translation_416_417.md",
+          "translation_418_421.md",
+          "translation_422_425.md",
+          "translation_426_429.md",
+          "translation_430_433.md",
+          "translation_434_437.md",
+          "translation_438_441.md",
+          "translation_442_445.md",
+          "translation_446_447.md"
+        ],
+        "language": "sv",
+        "state": "read in part",
+        "read_share": 0.909,
+        "summary": "Höpken and Carlson's 63-page Secret Riksdag Relation from Constantinople (20/31 October 1740), restating the report sent with the murdered Major Sinclair in April 1739 and surveying Ottoman finances, military and naval forces, foreign relations (Persia, the Emperor, Venice, Poland, Russia, France, the Maritime Powers, and Sicily), the 1739 peace and confrontation with French ambassador Villeneuve, the Swedish-Ottoman defensive alliance, Levant trade, and portraits of Sultan Mahmud I and his chief ministers.",
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 20)",
+          "date": "2026-12-07",
+          "reader_kind": "model",
+          "note": "Read pages 430L-433R of the reading and translation as sentences against the marked alignment: 18th-century chancery Swedish that construes (the Porte's belief, through its ministers and the dragoman Ghika, that Sweden would not join the war; the Russian money spent on the Reis Effendi), with holes marked in place. B, not A: 9.1% of cipher words are holes, guesses or repairs, 11% more rest on ?-flagged digits, and the transcription is by AI sessions only. Spot check against the image: R0003582 image 430, lines 1-4 of 430L (2378 1467 ... 2066 2412 samt ... 2928 1231 ...) match the transcription group for group. verify_code3.py re-run in the review (500 shuffles, seed 42): all strict checks PASS."
+        },
+        "note": "Verbatim share 0.909 (4,614 of 5,075 rejoined cipher words); excluding the words that rest on ?-flagged digits it is 0.889 (4,510 of 5,075), so under the 0.95 bar either way."
+      }
+    ],
+    "notes": "Complete 63-page bare October 1740 Secret Riksdag Relation in Code 3 (catalogue 1771, with cross-volume 1742 gloss verification from catalogue 2244). Reading review recorded in the maintainer review (round 20)."
+  }
+}

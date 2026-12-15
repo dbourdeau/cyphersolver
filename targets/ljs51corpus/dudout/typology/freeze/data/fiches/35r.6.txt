@@ -1,0 +1,21 @@
+# UNITÉ 35r.6
+
+## Record chains_all.json : 35r.6
+- style: "numeral-hook alphabet: '//' double stroke (8 times), lam-ya hook (ﻟﻰ), triangle 5, sin curl, crossed 4, 8/7 chevrons, kaf-like X, '<', 9, m, a bar; dotted stem dividers"
+- red_gloss: false
+- technique_note: "35r l.5: wa-katabtuha wa-arsaltuha = 'I wrote it and sent it'; 35r l.12-35v l.1: fa-awwal ma nhalla minhu l-ba' wa-l-alif thumma l-lam wa-l-nun thumma l-sin wa-l-ra' thumma l-kaf thumma l-qaf wa-l-ya' thumma l-ha' [or kha', ?] thumma l-mim thumma l-dad thumma takammala hallahu wa-huwa = 'the first letters that came out of it were ba and alif, then lam and nun, then sin and ra, then kaf, then qaf and ya, then ha, then mim, then dad, then its solution was complete, and it is' (order of recovery); 35v l.4-7: fa-ta'ajjabtu min husn hadha l-nazm al-badi' al-ra'i' wa-li-l-jawab al-hasan al-mutabiq li-l-waqi' wa-ata bi-wazn dubayt wa-'adala 'an al-rawi kay la yuqal bi-sahl al-hall wa-li-dhalika qala l-rabb wa-lam [yaqul] Allah fa-inna l-jalala sari'at al-hall = 'I marvelled at this fine verse and apt answer; he used the dubayt metre and avoided the rhyme letter so that it would not be called easy to solve, and for that reason he said al-Rabb and not Allah, because the name Allah is quick to solve'"
+- notes: "The compiler gives the order in which letters were recovered (first_break data): ba, alif; lam, nun; sin, ra; kaf; qaf, ya; ha/kha; mim; dad. The author is the same correspondent as 34r-34v (al-Ala'i is the most likely, not named on this page)."
+- fit_check: "counts by eye: 85 signs counting the 8 '//' strokes as signs, 77 without them, vs 81 letters (1.05 or 0.95); 22 dividers vs 21 words: word structure fits. The '//' stroke stands inside words, not between them, so it is most likely a letter sign (its 8 occurrences match alif or lam, 9 each in the plaintext). The segmenter is not usable on this page (its lines 5-8 merge rows and count Arabic of l.12 into its line 11; one row classed Arabic), so all lines are counted by eye; +-3 on the total."
+- answered: "yes"
+- plaintext.text: "سل قلبك فهو بالنبا خبير يخبرك فكم بان ضمير لضمير / اني لك مثلما انشا مجتهد في قصدك والنجح على الرب يسير"
+
+## Ligne keys_eye/REPORT.md
+| 35r.6 | 82 | 81 | 80 | 27 | 10 | 98.6% / 100.0% (71 occ.) | n/a | partly consistent: homophones for ب, ن, س; false start (2 signs) before خبير; // is ا |
+
+## keys_eye/35r.6.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 82
+- letters: 81
+- measures: {"signs_total": 82, "letters_total": 81, "words": 21, "groups": 22, "aligned_pairs": 80, "surplus_signs": 2, "dropped_letters": 1, "shapes": 27, "singleton_shapes": 10, "singletons": ["S1", "S11", "S13", "S19", "S21", "S24", "S25", "S26", "S27", "S4"], "repeated_occurrences": 71, "consistency_letter": 0.986, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"س": ["S1", "S27"], "ب": ["S4", "S9"], "ن": ["S11", "S17", "S20"]}}
+- verdict: "partly consistent: 82 signs for 81 letters, 70/71 repeated occurrences (98.6%; skeleton 100%), but with homophones in the commonest letters (ب Λ and ∩; ن φ, C-dot and the cup-ball, the cup-ball also ت; س ш and teeth) and a false start: the two signs closing l.6 (⊔H ʂ8, then a divider) are abandoned, and خبير is written again at the head of l.7 with its first sign smudged; ا of انشا not written."
+- notes: ["Text as enciphered = the record's: سل قلبك فهو بالنبا خبير يخبرك فكم بان ضمير لضمير / اني لك مثلما [ا]نشا مجتهد في قصدك والنجح على الرب يسير.", "The '//' stroke is ا (8 of 8, inside words, as the record thought); it is a letter, not a word mark. The compiler's recovery order (ba and alif first) fits: ب (Λ) and ا (//) are the commonest signs after ل and ي.", "Lam: one shape family (a tall stem curving into a base) drawn as ﻟ, ﻟﻰ and, in قلبك and لضمير, flattened into a ط; taken as one shape. The X-with-hook is taken as one shape for ك (5 times).", "In cipher_lines a ~ before a label marks a sign set aside as surplus (the false start). Counts by eye: 17, 15, 14, 13, 12, 11 = 82 (record 85 by eye, ±3). 21 word ends with a divider plus the divider after the false start."]

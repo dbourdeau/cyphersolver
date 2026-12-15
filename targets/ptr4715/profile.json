@@ -1,16 +1,16 @@
 {
  "schema_version": 1,
  "target": "ptr4715",
- "title": "Undated document in cipher with an English cover, not deciphered (AGS Patronato Real; Paz, Catálogo V, no. 4715)",
+ "title": "John Stile to Henry VIII, 21 March 1514, AGS PTR,LEG,54,DOC.13 (catalogue 625; found already solved)",
  "documents": [
   {
    "id": "A",
-   "shelfmark": "AGS, Patronato Real (Paz, Catálogo V, 1912, no. 4715; PTR legajo/doc unknown)",
-   "date": "undated (late 15th / early 16th c.)",
-   "year": 1500,
+   "shelfmark": "AGS, Patronato Real, LEG,54,DOC.13 (PARES 2208053; Paz, Catálogo V, 1912, no. 4715)",
+   "date": "21 March 1514",
+   "year": 1514,
    "country": "England",
    "route": "unknown",
-   "language": "unknown",
+   "language": "English",
    "pages": 2,
    "cleartext_in_document": "unknown",
    "plaintext": {
@@ -57,9 +57,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "unknown",
-   "found": "not found",
+   "exists": "in print",
+   "where": "Bergenroth, Calendar of State Papers, Spain, vol. 2 (1866), no. 165, pp. 208 ff.; Letters and Papers, Henry VIII, vol. 1 (2nd ed.); Tomokiyo, cryptiana code/unsolved.htm (2023 note, 'Solved') and code/henryvii.htm",
+   "found": "before attempt",
    "used": false
   },
   "inputs": [],
@@ -73,9 +73,9 @@
   "models": [
    "claude-opus-5-5"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-10-27",
-  "last_date": "2026-10-27"
+  "last_date": "2026-11-30"
  },
  "solution": [
   {
@@ -95,24 +95,55 @@
    "kind": "literature search",
    "what": "Tomokiyo's Spanish ciphers page (Puebla keys), web searches, Bergenroth's 1868 Supplement OCR: no decipherment or calendar entry found. CSP Spain i (1862) full text not reached.",
    "result": "failed"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "literature search",
+   "what": "Lead-harness blind test: the Opus skeptic found Bergenroth, CSP Spain ii (1866) no. 165 (Stile to Henry VIII, 21 Mar 1514) and Tomokiyo's 'Solved' note on PTR,LEG,54,DOC.13; main session confirmed the note in unsolved.htm. Catalogue 625 removed as found already solved.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "offline only",
+  "method": "not solved",
+  "method_basis": "No reading was made here; the letter was deciphered and printed by Bergenroth (CSP Spain ii, 1866, no. 165) and Tomokiyo marks it solved, so catalogue 625 was closed from that evidence without a transcription or key of ours.",
+  "contribution": [
+   "sender or date identified",
+   "catalogue correction"
+  ],
+  "class": "not read",
   "key": "none",
-  "method": "not applicable",
+  "fraction_read": 0,
+  "fraction_read_method": "estimated",
+  "fraction_read_source": "No sign was given a value here.",
   "verification": [
    "none"
   ],
-  "contribution": [
-   "none"
-  ],
+  "grades": "unknown",
   "gaps": [
    {
-    "item": "whole document",
-    "blocker": "needs-physical-access"
+    "item": "alignment of Bergenroth's text with the cipher",
+    "blocker": "no-key-material",
+    "detail": "not attempted; the print is the only plaintext and no key was rebuilt; PARES 429 from this machine on 30 Nov 2026"
    }
   ],
-  "notes": "Not attempted on the ciphertext: PARES is rate-limiting this machine. The item is probably digitised; retry PARES, map no. 4715 to its PTR signature and compare with catalogue 615/616."
+  "credits": [
+   {
+    "who": "bergenroth",
+    "role": "prior solution",
+    "note": "Deciphered the letter and printed it in English: Calendar of State Papers, Spain, vol. 2 (1866), no. 165, pp. 208 ff.",
+    "date": "1866",
+    "source": "CSP Spain ii no. 165",
+    "published": true
+   },
+   {
+    "who": "tomokiyo",
+    "role": "identification",
+    "note": "Identified PTR,LEG,54,DOC.13 as John Stile's 1514 English cipher letter, deciphered in the nineteenth century (cryptiana unsolved.htm, 2023 note).",
+    "date": "2023",
+    "source": "cryptiana.web.fc2.com/code/unsolved.htm",
+    "published": true
+   }
+  ],
+  "notes": "Found by the lead harness's skeptic stage in a blind test (research/harness/gold/run_2026-11-30/ on branch harness-mvp) and checked by the main session against the repository's unsolved.htm snapshot. The earlier outcome (method not applicable, PARES blocked) is replaced."
  }
 }

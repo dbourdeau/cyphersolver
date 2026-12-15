@@ -1,0 +1,66 @@
+[
+  {
+    "year": 1920,
+    "date": "1920-12-05",
+    "title": "Polish military cipher telegram 55460 to Matuszewski in Riga (1920-12-05)",
+    "correspondents": "Kuliński, Polish General Staff → Ignacy Matuszewski at the Polish mission in Riga",
+    "place": "Warsaw → Riga",
+    "language": "Polish with five-digit cipher",
+    "region": "Central Europe",
+    "period": "1901-1950",
+    "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.640 part 2, PDF p. 64, dispatch 55460",
+    "folio_note": "Typed Cipher Bureau sheet addressed to Matuszewski in Riga. The outgoing header identifies docket 55460, rzymdwa and French day word cinq. The folder identifies December 1920.",
+    "cls": "B",
+    "status": "Original cipher sheet visually verified. No exact reading was located in the sources checked.",
+    "why": "The outgoing cipher sheet preserves an independently docketed Polish military dispatch and its numerical payload.",
+    "importance": 3,
+    "solvability": 2,
+    "difficulty": 4,
+    "score_note": "Identifiable sender or route and dated docket with typewritten numerical groups. No tested period key.",
+    "verify": "Match dispatch 55460 and groups 69846 87302 10864 in the original scan.",
+    "source": "Central Military Archive, Military Historical Bureau, Warsaw. Naczelne Dowództwo Wojska Polskiego, Oddział II, 1919–1921.",
+    "links": [
+      {
+        "label": "Original WBH scan, PDF p. 64",
+        "href": "https://web.archive.org/web/20200703132857id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_2.pdf#page=64"
+      },
+      {
+        "label": "AAN selection of Riga peace negotiation records",
+        "href": "https://www.aan.gov.pl/traktatryski/m/rokowania_w_rydze"
+      },
+      {
+        "label": "Matuszewski and the military delegation context",
+        "href": "https://www.ipsb.nina.gov.pl/a/biografia/ignacy-matuszewski-1891-1946-pulkownik-redaktor-publicysta"
+      }
+    ],
+    "seen": "scan",
+    "access": "image",
+    "needs_archive_scan": "no",
+    "vetting": {
+      "date": "2026-12-08",
+      "by": "dbourdeau with Codex",
+      "verdict": "open",
+      "seen": {
+        "kind": "scan",
+        "where": "https://web.archive.org/web/20200703132857id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_2.pdf#page=64",
+        "extent": "Typed Cipher Bureau sheet addressed to Matuszewski in Riga. The outgoing header identifies docket 55460, rzymdwa and French day word cinq. The folder identifies December 1920.",
+        "cipher": "Typed five-digit body opening 69846 87302 10864."
+      },
+      "prior_art": {
+        "decode": "No exact indexed matching witness or reading located.",
+        "tomokiyo": "No matching published reading located.",
+        "lasry": "No matching published reading located.",
+        "edition": "The AAN Riga selection and targeted dispatch-number searches provide related records, including the opposite-direction telegram of 22 December. No exact plaintext match was located for this dispatch.",
+        "literature": "Published studies and editions of the Polish–Soviet War provide historical context. Exact searches for this outgoing Polish staff dispatch did not locate a matching plaintext."
+      },
+      "key_check": "The sheet identifies rzymdwa. No matching verified numerical key table or plaintext was located for this outgoing dispatch.",
+      "duplicates": "Checked dispatch 55460 and opening 69846 87302 10864 against the nearby Riga dispatches and current catalogue.",
+      "searches": [
+        {
+          "query": "Kuliński Matuszewski Ryga grudzień 1920 55460 rzymdwa",
+          "result": "Related material from the Riga negotiations surfaced, with no exact plaintext found."
+        }
+      ]
+    }
+  }
+]

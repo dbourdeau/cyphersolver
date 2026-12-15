@@ -1,0 +1,21 @@
+# UNITÉ 8v.10
+
+## Record chains_all.json : 8v.10
+- style: "geometric simple signs: H, boxes, bars, 'ص'-like combs, cups, numeral-like (٣ ٩ ٣) hooks; dotted-alif dividers; black ink, no red"
+- red_gloss: false
+- technique_note: "9r l.2: 'فحللته سريعا لسهولته وهو' (I solved it quickly because of its ease, and it is)"
+- notes: "The 9r row of about 8 signs sits above the compiler's \"فحللته سريعا لسهولته وهو\". Plaintext words 18."
+- fit_check: "8v rows alone: 75 signs vs 75 letters (equal); with the 9r row: 83 vs 75 (+8, signs > letters, ratio 1.11). Dividers+1 = 20 groups vs 18 words (+2). Without the 9r row the block fits exactly; the 9r row (about 8 signs, numeral-like) may be a separate short item or the plaintext may be longer; not forced."
+- answered: "yes"
+- plaintext.text: "بكيت على الشباب بدمع عيني لاني صرت في بلد غريب / حياتي كالممات بلا حبيب وعيشي كالمريض بلا طبيب"
+
+## Ligne keys_eye/REPORT.md
+| 8v.10 | 75 | 75 | 75 | 21 | 8 | 100.0% / 100.0% (67 occ.) | n/a | consistent: the 9r row is the end of the verse (بلا طبيب) |
+
+## keys_eye/8v.10.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 75
+- letters: 75
+- measures: {"signs_total": 75, "letters_total": 75, "aligned_pairs": 75, "surplus_signs": 0, "dropped_letters": 0, "shapes": 21, "singleton_shapes": 8, "singletons": ["S12", "S14", "S15", "S17", "S18", "S19", "S20", "S21"], "repeated_occurrences": 67, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "shapes_with_two_or_more_letters": {}, "letters_with_two_or_more_shapes": {"ي": ["S3", "S19"], "ا": ["S7", "S17"]}, "dividers": 18, "groups": 18, "words": 18}
+- verdict: "key consistent: 75 signs = 75 letters, 18 groups = 18 words, one letter per shape; ا has two shapes (S7 ٢, S17 ٣ once), ي two (S3 bar, S19 curled bar once)"
+- notes: "Rows: 8v l.9-13 and 9r l.1 (the 7-sign row on 9r is the end of the verse, بلا طبيب, not a separate item). Measured 16+12+14+12+14+7 = 75 signs (record 83) and 18 dividers (record 19); 8v l.9 has, between الشباب and بدمع, an erased sign and an erased divider (faint ink, z_l9faint.png), not counted: the 'about 3 faint unboxed signs' of the record are this erasure. All words fit their groups with no surplus or dropped letter; لا in لاني and بلا is two signs (S6 S7), no lam-alif sign. The numeral-like signs: ٢ = ا, ٣ = ا (once, in كالممات), ٩ = ل, ٩ with a hook = د."

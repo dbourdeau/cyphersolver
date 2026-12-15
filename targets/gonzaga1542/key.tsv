@@ -3,6 +3,7 @@
 # The label names the shape of a sign in transcription.txt, not a value. "none" is a sign with no digit. The column uses gives the count in this letter.
 # g with 6 gives "ha", not "ca": its four uses are all in "haver", and no cipher word of the letter needs "ca". c with no digit gives d at the end of a syllable (seguridad, necesidad, podrá) and l elsewhere.
 # s marks a doubled or palatal consonant between two vowels: ss, ll, rr or ñ. X, and g with no digit, are nulls.
+# s has no single value by design: it is one sign for the four doubled consonants of the period spelling (ss, ll, rr, and ñ, the old nn), and the word supplies which one. Of its 13 uses, 10 admit only one of the four (desse twice, señaladamente, necessaria, allá, Perpiñán, Navarra, assiento, querríamos, sucediesse), 2 choose between ss and ll by the syntax (p1.15 dessa infantería, p1.25 della fuere menester), and 1 is the doubtful [?allí] of p1.10 (doubtful_places.md). Checked 10 Dec 2026 (audit note of issue #1444).
 sign	digit	value	uses	note
 x	1-5	d	73	
 x	none	n	43	

@@ -1,0 +1,60 @@
+{
+ "3960": {
+  "date": "2026-12-02",
+  "by": "claude leads review India batch i02",
+  "seen": {
+   "kind": "not online",
+   "where": "https://searcharchives.bl.uk/catalog/041-000801905 (Mss Eur G37/23/3 ff.71-72), read by curl 2 Dec 2026; Digitised Content field empty",
+   "extent": "2 folios, one letter, dated 29 Oct 1757; the share in cypher is not stated",
+   "cipher": "BL item record: 'Letter from Luke Scrafton ... Dated at Moorshedabad, concerning payment of the troops. Partly in cypher.' No images online (reading room only); no decipherment is mentioned in the record."
+  },
+  "prior_art": {
+   "decode": "known.py (searches the harvested DECODE dump and the repo) on 'G37', 'Scrafton', 'Clive': hits only catalogue 1608/1609 (other folios: G37/8/4, G37/9/1) and lead 1939 (duplicate of 1608); no DECODE record for G37/23/3.",
+   "tomokiyo": "unsolved.htm fetched and grepped 2 Dec 2026 for Clive, Scrafton, Plassey, Pigot, Madras, Persia: no match.",
+   "lasry": "GL.htm fetched and grepped 2 Dec 2026 for Clive, Scrafton, Plassey, Madras, Wellesley, Dundas, Harford Jones: no match (only an unrelated Persia item).",
+   "edition": "Opened on Internet Archive: Hill, Bengal in 1756-57 vols 2 and 3 (prints Watts and Scrafton letters to Apr-Jun 1757; no letter of 29 Oct 1757; doc 106 prints the key), Forrest Life of Lord Clive vol 2 (Scrafton letters of Jul and Oct 1757/1758 quoted, none of 29 Oct 1757 with cypher) and Malcolm Life of Clive: none prints this letter or a decipherment. No Clive correspondence calendar found online.",
+   "literature": "Web searches (Scrafton Clive Oct 1757 cipher; G37 + decipher) returned only BL/Archives Hub catalogue records; no study of the Scrafton cypher of Oct 1757 found."
+  },
+  "key_check": "A key for the Murshidabad Watts-Scrafton cypher is in print: Hill, Bengal in 1756-57 vol 3, doc 106 (from Orme India xiii p.3717) gives a number for each letter (a=19, b=15 ... z=36, &=21), 4 for a double letter, extra figures as nulls, and names as capitals A-G. G37/7/20 holds lists of numbered cyphers. Not tested: the images of G37/23/3 cannot be seen from here, and the Oct 1757 letter may use a later cypher.",
+  "key_held": "Hill 1905 vol 3 doc 106 (archive.org bengalin175657se03hilluoft), a monoalphabetic figure key for Watts/Scrafton at Murshidabad; not tested against this letter (no images).",
+  "key_in_volume": "Mss Eur G37/7/20 ff.1-13 (lists of cyphers) and G37/8/4 ff.2-53 (cipher/translation pairs for Watts) per catalogue 1608; not opened here.",
+  "duplicates": "known.py 'G37', 'Scrafton': catalogue 1608 covers G37/8/4 ff.54-67, 73-74 (Scrafton, one in cypher, Apr-Jun 1757) and 1609 covers G37/9/1; G37/23/3 ff.71-72 is a different letter (Oct 1757, payment of the troops). Not a duplicate.",
+  "searches": [
+   {
+    "query": "Scrafton Clive October 1757 Murshidabad letter cipher decipher payment of troops",
+    "result": "Only BL and Archives Hub catalogue records of G37 (including G37/8/4 ff.73-74 and G37/23/5 f.52); no decipherment or edition of the 29 Oct 1757 letter."
+   },
+   {
+    "query": "Hill Bengal in 1756-57 djvu text grep cypher/cipher for Scrafton",
+    "result": "Hill vol 3 doc 106 prints the Watts-Scrafton figure key; vols 2 and 3 print no Scrafton letter of Oct 1757 and no decipherment of any later one."
+   },
+   {
+    "query": "Forrest Life of Lord Clive vol 2 and Malcolm Life of Clive grep Scrafton cypher 1757",
+    "result": "Forrest quotes Scrafton letters of Jul 1757 and Oct 1758 but none partly in cypher of 29 Oct 1757; Malcolm vols 1 and 3 mention cyphers only in generic sentences."
+   },
+   {
+    "query": "cryptiana unsolved.htm and GL.htm grep Clive Scrafton Plassey",
+    "result": "No match in Tomokiyo's list or Lasry's GL list."
+   }
+  ],
+  "verdict": "open"
+ },
+ "3961": {
+  "unvetted": "Both items are 'partly in cypher' (G37/25/2 f.67; G37/26/6 ff.34-35), but the printed Madras series Records of Fort St George, Letters from Fort St George 1758 (vol 33) and 1759 (vol 34) that might print them could not be read in full: the Internet Archive text of 1758 (lettersfromftg1758madr) is a 30 KB fragment, the tamildigitallibrary PDF returned an error, and the 19 Sep 1758 and 27 Jun 1759 letters were not found in what was readable; Orme India XIII p.3717 also unseen. Needs the full 1758/1759 volumes (or Chrome) before open; no image online (reading room)."
+ },
+ "3962": {
+  "unvetted": "Volume-level record only: Add MS 41767-41768 says 'Part of the material is in cypher' with ff. 342 and 214 and the item list (ff.43-335 Jones to Melville 1799-1803) names no cypher folio, so no identifiable cipher document. Needs the reading room or a folio-level list; Martin's Despatches and Ingram, Two Views of British India (IA twoviewsofbritis0000melv, borrow-only, text not reachable) would also have to be opened. Sibling IOR/L/PS/9/76/49 is in the jones1802 target."
+ },
+ "3963": {
+  "unvetted": "needs Chrome: https://www.qdl.qa/en/archive/81055/vdc_100109378775.0x000001 (IOR/L/PS/9/76/134). QDL returns a Cloudflare 403 to curl for the page, manifest, PDF and IIIF image, and no other image source exists (BL record 041-003711042 links only QDL). The BL description does show ciphertext ('An abstract ... partially in cypher; A letter in cypher'). Not a target in the main repo: targets/jones1802/NOTES.md names it only as a new sibling lead, so it is not a duplicate. Same Jones/Dundas code table of 1798 (jones1802) is the key to test once the images are seen."
+ },
+ "3964": {
+  "unvetted": "Neither record shows ciphertext: Mss Eur C124/14 is a 'message ... forwarding a telegram in code' (the telegram text may not be copied) and C124/37 is a 'Scrap of paper in code' with extent 'Unspecified'; the system (telegraph vocabulary, figures or words) and length are unknown, not digitised. Needs a look at the items in the BL reading room; no edition or decipherment found by web search, known.py, Tomokiyo or GL.htm."
+ },
+ "3965": {
+  "unvetted": "Volume-level record: Add MS 37274-37275 says Dundas letters 'some few being in cypher'; the item lists of both volumes (checked on the BL hierarchy records 040-002053574/-575) name no cypher folio, and no image is online. Ingram, Two Views of British India: the private correspondence of Dundas and Wellesley 1798-1801 (Bath 1970) would print or note the cipher letters and could not be opened (IA twoviewsofbritis0000melv has no readable text); lead 2153 (Minnesota decoded copies of the same exchange) overlaps; key at Mss Eur D623/41 not seen."
+ },
+ "3977": {
+  "unvetted": "The description ('photographs of letters in code', Mss Eur F265/13, extent unspecified, 1928-45) does not show what kind of code it is or that readable ciphertext is on the photographs: it could be a frontier script, a code book or a commercial code, and no number of letters is given. Not digitised; reading room only. Tomokiyo, GL.htm and known.py have nothing on F265 or the Indian Revolutionary Association, and web search found only the BL records."
+ }
+}

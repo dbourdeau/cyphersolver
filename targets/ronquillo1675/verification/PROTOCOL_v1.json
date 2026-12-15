@@ -1,0 +1,15 @@
+{
+  "name": "ronquillo1675 system A - glossed lines of Brussels 25 March 1675 (AHN Diversos-Colecciones 50, PARES 3688100 image 63)",
+  "manifest": "MANIFEST_v1.sha256",
+  "key": "key_v1.tsv",
+  "holdout": "holdout_v1.txt",
+  "reference": "reference_v1.txt",
+  "metric": "char",
+  "threshold": 0.85,
+  "margin": 0.30,
+  "controls": 200,
+  "seed": 12345,
+  "result": "RESULT_v1.json",
+  "timestamp": {"rfc3161": "MANIFEST_v1.sha256.tsr"},
+  "notes": "Passage chosen on 3 Dec 2026 before any key (PREREG-A, sha256 503b8f52a9662aea23b59933bc3d1380e8c2bee6e7afe407a0eb22b92a758c6b, DigiCert stamp 3 Dec 2026 09:48:47 GMT). Key v4 built only on the glossed Hamburg letter of 1 Jan 1675 (PARES 3528993 images 10-13). Key and held-out transcription were frozen and stamped (DigiCert, 7 Dec 2026 14:17:04 GMT) before the marginal gloss was read; the reference is the gloss as written (abbreviations proposon, pa kept). Short passage: 94 groups, about 190 reference letters; the only glossed system-A passage outside the training letter."
+}

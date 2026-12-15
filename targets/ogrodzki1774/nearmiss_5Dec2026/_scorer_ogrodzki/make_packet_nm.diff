@@ -1,0 +1,12 @@
+10c10
+<     for l in open(f'/home/claude/bb_ogrodzki/r4/tx_{t}.txt'):
+---
+>     for l in open(f'/home/claude/nearmiss_5Dec/ogrodzki1774/score/s1_convert/tx_{t}.txt'):
+24c24
+<     open(f'/home/claude/bb_ogrodzki/r4/judge_packet/{nm}.txt','w').write(hdr+'\n'.join(out)+'\n')
+---
+>     open(f'/home/claude/nearmiss_5Dec/ogrodzki1774/score/s3_packet/{nm}.txt','w').write(hdr+'\n'.join(out)+'\n')
+26c26
+< open('/home/claude/bb_ogrodzki/r4/PACKET_MAP_PRIVATE.tsv','w').write('packet\tpage\tgroups_shown\tempty\tunread\n'+'\n'.join(summary)+'\n')
+---
+> open('/home/claude/nearmiss_5Dec/ogrodzki1774/score/s3_packet/PACKET_MAP_PRIVATE.tsv','w').write('packet\tpage\tgroups_shown\tempty\tunread\n'+'\n'.join(summary)+'\n')

@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "target": "bucharest1940",
+  "title": "Read the Slovak legation’s cloth order of 14 September 1940 (5375)",
+  "documents": [
+    {
+      "id": "5375",
+      "read": "read",
+      "shelfmark": "Slovenský národný archív, MZV, box 39, 9718/1940 (HCPortal 102)",
+      "date": "14 September 1940",
+      "year": 1940,
+      "country": "Slovakia",
+      "language": "Slovak",
+      "route": "Bratislava to Bucharest",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 61,
+        "unit": "letters",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://crypto.hcportal.eu/dashboard/cryptograms/102"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition"
+    ],
+    "summary": "Reverse the complete stream, then apply a one-to-one substitution.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 22,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "unknown"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "HCPortal marks 9718 (no. 102) not solved (checked 11 Dec 2026). Its siblings 9268, 9397 and 10285 (nos. 100, 101, 103) are marked solved there, with images of their clear texts. The archive supplies a clear subject heading for 9718. A different telegram amends the order."
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "known plaintext"
+    ],
+    "attack": "known plaintext",
+    "human_role": "AI tools worked under Craig Vander Galien’s direction. Responsibility for this submission rests with him.",
+    "models": [
+      "OpenAI Codex"
+    ],
+    "first_date": "2026-12-11",
+    "last_date": "2026-12-11"
+  },
+  "solution": [
+    {
+      "kind": "key from source",
+      "what": "Aligned telegraphic fragments of the September 27 office copy with its own cipher.",
+      "result": "worked"
+    },
+    {
+      "kind": "reading",
+      "what": "Applied the resulting alphabet in reverse stream order to 9718.",
+      "result": "worked"
+    },
+    {
+      "kind": "verification",
+      "what": "Checked all cipher groups, the literal sentence and the amount against the amendment.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "The CR alphabet was rebuilt from the cipher and clear office draft of the later amendment in the same file (box 39). It reads every letter in the earlier order. Its full historical repertoire is unknown.",
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "fraction_read": 1.0,
+    "fraction_read_unit": "tokens",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "verify.py maps and re-encrypts all 61 letters in transcription.txt.",
+    "key_file": "key.json",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "texts": [
+      {
+        "doc": "5375",
+        "state": "read",
+        "language": "sk",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.txt",
+        "translation": "translation.txt",
+        "summary": "Klinovský orders another 150 metres of cloth from Scherg in Brașov.",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #1881 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-11",
+          "note": "Checked the cipher lines against the HCPortal 102 photograph (all 12 groups agree). Reapplied key.json in reverse order: 9718 gives one grammatical Slovak sentence, and the same table reads all 191 letters of the amendment 10285 and the transcribed lines of 9268 and 9397, so the alphabet is right. The submitter's own review (OpenAI Codex, not independent) does not count."
+        }
+      }
+    ],
+    "credits": [
+      {
+        "who": "slovak-mzv-bucharest",
+        "role": "key or decipherment used",
+        "source": "https://crypto.hcportal.eu/dashboard/cryptograms/103",
+        "note": "Office draft and cipher sheet of the separate 27 September amendment, used to recover the alphabet."
+      },
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "note": "Rebuilt the partial alphabet on the amendment and applied it to the earlier order."
+      }
+    ]
+  }
+}

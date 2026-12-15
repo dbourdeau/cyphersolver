@@ -1,0 +1,37 @@
+diff --git a/docs/ljs51-book/book.js b/docs/ljs51-book/book.js
+index 8e817bdc36..6d701bb640 100644
+--- a/docs/ljs51-book/book.js
++++ b/docs/ljs51-book/book.js
+@@ -15,7 +15,8 @@ import { addReadingTable } from './reading-table.js';
+ const params = new URLSearchParams(location.search);
+ const EMBED = params.has('embed');
+ const DESK = EMBED && params.has('desk');
+-const MOGILA = !DESK && params.get('room') === 'mogila';
++const SULTANHASAN = !DESK && params.get('room') === 'sultanhasan';
++const MOGILA = !DESK && (params.get('room') === 'mogila' || SULTANHASAN);   // a second glb room reuses every Mogila code path
+ if (EMBED) document.body.classList.add('embed');
+ if (DESK) document.body.classList.add('reading-desk');
+ if (MOGILA) {
+@@ -73,7 +74,7 @@ const size = () => ({ w: host.clientWidth || innerWidth, h: host.clientHeight ||
+ const scene = new THREE.Scene();
+ scene.background = new THREE.Color(0x14110e);
+ scene.fog = MOGILA ? null : EMBED ? new THREE.Fog(0x14110e, 4.5, 10) : new THREE.Fog(0x665e57, 58, 90);
+-const camera = new THREE.PerspectiveCamera(32, 1, 0.05, EMBED && !MOGILA ? 30 : 115);
++const camera = new THREE.PerspectiveCamera(32, 1, 0.05, EMBED && !MOGILA ? 30 : SULTANHASAN ? 2500 : 115);
+ const HOME = { pos: new THREE.Vector3(0, 2.5, 1.75), target: new THREE.Vector3(0, 0, 0.06) };
+ 
+ scene.add(new THREE.HemisphereLight(0xfff4e0, 0x2a2018, EMBED ? 0.85 : 1.2));
+@@ -125,10 +126,10 @@ if (MOGILA) {
+   const status = document.getElementById('room-load-status');
+   status.hidden = false;
+   const setting = document.getElementById('setting');
+-  setting.querySelector('.setting-title').textContent = 'Kraków · Gothic Library at Mogiła Abbey';
++  setting.querySelector('.setting-title').textContent = SULTANHASAN ? 'Cairo · Sultan Hasan complex (Coste plates, 1818–26)' : 'Kraków · Gothic Library at Mogiła Abbey';
+   setting.querySelector('#archive').hidden = true;
+-  roomReady = import('./mogila/scene.js').then(({ furnishMogila }) =>
+-    furnishMogila(scene, maxAniso)).then(() => {
++  roomReady = (SULTANHASAN ? import('./sultanhasan/scene.js').then(({ furnishSultanHasan }) => furnishSultanHasan(scene, maxAniso))
++    : import('./mogila/scene.js').then(({ furnishMogila }) => furnishMogila(scene, maxAniso))).then(() => {
+     status.hidden = true;
+     redraw = true;
+   }).catch(error => {

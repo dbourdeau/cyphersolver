@@ -4,6 +4,9 @@ Transcription: `tr/R902_p278_l10-18.txt`, read from the image `R902_p2.png` (mai
 -3.1 degrees and read line by line at 2-3x). Decoder: `python decode_tr.py tr/R902_p278_l10-18.txt` (the corrected
 R639 table of `targets/rakoczi1704/decode_tr.py`, plus 212 = Fa, 93 = st and the underline rule below).
 
+In the continuous text, [x] (added 1 Dec 2026) = letters the reading gives where the key gives other letters or none,
+or beside a group the reading leaves out (python docs/_replay.py rakoczi1707 lists each against the key).
+
 ## Group-by-group
 
 | line | groups (image) | values |
@@ -25,11 +28,11 @@ read 119).
 
 ## Continuous text (lines 10-18)
 
-… l'ont fait naître. On se borne présentement à se plaindre de la conduite de Vostre Altesse à l'égard des affaires
-de la Pologne, et de certains discours qu'elle doit avoir tenus en présence de gens qui en ont rendu compte,
-asseurant qu'elle avoit dit que, prenant les intérêts de la Pologne autant à cœur que ceux de la Hongrie, elle
-estoit résolue de se sacrifier elle-mesme s'il le falloit pour affranchir la liberté polonoise opprimée par les
-Suédois en faveur du Roy Stanislas. Je suis avec un très profond respect …
+… l'ont fait naître. On se borne présentement à se plaindre de la conduite de Vostre Altesse à l'égar[d] des affaires
+de la Pologne, et de certains discours qu'elle doit avoir ten[u]s en prés[en]ce de gens qui en ont rend[u] compte,
+asseurant qu'elle avoit dit que, pre[n]ant les intérêts de la Pologne autant à [c]œur que ceux de la Hongrie, elle
+estoit résolue de se sacrifier elle-mesme s'il le falloit pour a[f]franchir la liberté polonoise opprimée par les
+Suédois en faveur du [R]oy [S]tanislas. Je suis avec un très profond respect …
 
 … [have] given rise to it. For the present they confine themselves to complaining of Your Highness's conduct with
 regard to the affairs of Poland, and of certain remarks you are said to have made in the presence of people who

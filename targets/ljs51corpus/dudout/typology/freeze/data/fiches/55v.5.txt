@@ -1,0 +1,22 @@
+# UNITÉ 55v.5
+
+## Record chains_all.json : 55v.5
+- style: "numeral-like signs: ٤ (waw), Δ/٥ (dal), m-arch (ya), U (ha), ٢/ﺭ, = and H-bars, barred loop 'ﺓ' (shin), inverted U, ء-hooks; dividers a dotted stem"
+- red_gloss: false
+- technique_note: "intro 55v l.3-4: ثم كتبت له بيتين قد [?] غيرت منهما الفاظا بحيث لا تكرر اداة التعريف وعقدتهما عليه ليصعب حلهما وهما = 'I wrote him two verses in which I changed words so that the definite article is not repeated, and knotted them for him to make solving them hard'; after it l.11: فحل ذلك سريعا وارسله وهو"
+- notes: "No red letters on this page's cipher: checked by colour scan (only page-edge stains at x about 2000) and by eye on 1x crops. The plaintext runs over to 56r l.1 (second verse), which looks like a separate verse on the next page; the count needs it. Worm hole left of l.2, stain right."
+- fit_check: "fits exactly: 82 signs (segmenter) = 82 letters; first line checked by eye: groups 4,3,4 = شهود ودي تودي with و = ٤ and د = Δ in all three words. Dividers 27 on the segmenter (it counts line-end dividers and some stems); 22 words; the definite article occurs once (القلب), as the compiler says."
+- answered: "yes"
+- plaintext.text: "شهود ودي تودي وهي صادقة وحاكم القلب يدري كمابه [?] حكما / هب انني مدع قد غاب شاهده اما ضميرك يقضي في سما علما"
+
+## Ligne keys_eye/REPORT.md
+| 55v.5 | 80 | 80 | 80 | 20 | 4 | 97.4% / 97.4% (76 occ.) | n/a | partly consistent: 80 signs = 80 letters, 23 groups = 23 words once read from the cipher (يدري ما به حكما; يقضي في ما علما); 97.4% / 97.4% over 76 repeated occurrences; the only breaks are in ك: the abraded ك of وحاكم is drawn like the ل cup, the ك of ضميرك like the ص U-hook, and the ك of حكما has a shape of its own A second by-eye pass distinguishes the two kaf forms by the double tooth and gives 76/76. Both passes agree on every letter. |
+
+## keys_eye/55v.5.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 80
+- letters: 80
+- measures: {"signs_total": 80, "letters_total": 80, "words": 23, "groups": 23, "aligned_pairs": 80, "surplus_signs": 0, "dropped_letters": 0, "shapes": 20, "singleton_shapes": 4, "singletons": ["S15", "S18", "S20", "S6"], "repeated_occurrences": 76, "consistency_letter": 0.974, "consistency_skeleton": 0.974, "letters_with_two_or_more_shapes": {}}
+- verdict: "partly consistent: 80 signs = 80 letters, 23 groups = 23 words once read from the cipher (يدري ما به حكما; يقضي في ما علما); 97.4% / 97.4% over 76 repeated occurrences; the only breaks are in ك: the abraded ك of وحاكم is drawn like the ل cup, the ك of ضميرك like the ص U-hook, and the ك of حكما has a shape of its own A second by-eye pass distinguishes the two kaf forms by the double tooth and gives 76/76. Both passes agree on every letter."
+- notes: ["Rows 5-10 of image 0084_0115: 11 + 13 + 13 + 13 + 15 + 15 = 80 by eye (the record's 82 and 13-14 per row are the segmenter's). Both verses are enciphered here; the second is written out on 56r l.1.", "Read from the cipher: يدري ما به حكما (groups ما | به: the ε-comb م and ٢ ا, then the L-hook ب and U ه), not the record's كمابه [?] (the clear text has كما به); and يقضي في ما علما (فيما, groups في | ما): the record's سما has no س in the cipher; the 2-sign group is the م sign and ا (cmp_a.png panel sama_s against alma_m).", "A scraped patch on l.6 between صادقة's first two signs is not counted. The ك of وحاكم is partly abraded; what remains is the ل cup (cmp_km.png)."]
+- fit_against_record_wording: {"signs_total": 80, "letters_total": 82, "words": 22, "groups": 23, "aligned_pairs": 80, "surplus_signs": 0, "dropped_letters": 2, "shapes": 20, "singleton_shapes": 4, "singletons": ["S15", "S18", "S20", "S6"], "repeated_occurrences": 76, "consistency_letter": 0.974, "consistency_skeleton": 0.974, "letters_with_two_or_more_shapes": {}}

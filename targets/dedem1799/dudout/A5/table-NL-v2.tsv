@@ -1,0 +1,280 @@
+# Table v2 de la PARTIE NÉERLANDAISE du code numérique marqué de Constantinople (1798-1802). 01/12/2026, Claude (Opus).
+# = table-NL-v1.tsv (gelée 371294ec…, intacte) + table-NL-v2-changements.tsv, selon PREREG-NL-attaque.md (1e27feac…).
+# Règle : valeur nouvelle/changée = >= 2 contextes indépendants ; sinon certitude « hypothese » (hors mesure). N32 jamais consulté.
+# Pour un groupe changé, les lignes v1 de ce groupe sont retirées. Structure observée : chaque marque couvre une tranche de l'alphabet
+# (= : A-D ; ~ : D-L ; x : G/M-T ; " : T-Z ; sans marque : noms propres/mots-clés), par cycles croissants de 30-80 numéros (voir RESULTAT-NL-v2.md).
+chiffres	marque	valeur	certitude	origine	sources
+6	~	cie	douteux	v1	A5 clair, positions a10:4 ; FR N24 : elle
+14	~	Gouvernement	douteux	v1	A5 clair, positions a15:10 ; collision : taa/Gouvernement
+14	~	taa	probable	v1	A5 clair, positions a02:6 ; collision : taa/Gouvernement
+20	"	nissen	probable	v1	A5 clair, positions a02:11 ; collision : nissen/sen ; FR N24 : sen
+20	"	sen	sûr	v1	A5 clair, positions a13:16 ; collision : nissen/sen ; FR N24 : sen
+25		conside	douteux	v1	A5 clair, positions a09:9
+26	x	ten	douteux	v1	A5 clair, positions a14:5
+27	x	met_de	douteux	v1	A5 clair, positions a02:14
+28	x	mid	douteux	v1	A5 clair, positions a08:14 ; FR N24 : th
+34	"	ste	sûr	v1	A5 clair, positions a01:12,a08:13
+34	x	moe	sûr	v2:promu	A5:a07:16 (clair « te moeten ») ; R1895:c07:9 ; XXV:d06:5 — « 740x 34x 219x » = te moe-gen ×2 (graphie « moegen » = mogen)
+34	~	ste	probable	v1	A5 clair, positions a10:11
+39	~	dat	sûr	v1	A5 clair, positions a08:6,a15:6,a18:9,a20:12
+41	~	de	sûr	v1	A5 clair, positions a06:12,a07:13,a10:9,a10:13,a20:15 ; FR N24 : de/dé
+44	"	te	sûr	v1	A5 clair, positions a07:6,a12:16,a13:14,a15:3 ; FR N24 : at/té
+44	~	be	douteux	v1	A5 clair, positions a19:1 ; collision : deels/be
+44	~	deels	douteux	v1	A5 clair, positions a13:8 ; collision : deels/be
+51	x	naar ?	hypothese	v2:hypothese	R1895:a07:4 — section x entre 45 gner et 70 on
+56	~	dien	sûr	v2:change	A5:a21:5 (clair « door dien Gezant ») ; A5:a16:7 ; R1895:c02:2 ; N24b:c06:4 — « 56~ 240~ 39~ » = dien-t dat (×2) + A5 a16 « Secretes-se dient » ; ordre alphabétique (41 de < 56 dien < 66 door)
+57	~	dies	douteux	v1	A5 clair, positions a21:13
+65	"	ter	sûr	v2:change	0239 (« 65 ter ») ; A5 clair k19 — v1 « tyd » (douteux) ; homophone de 52" ter (FR)
+66	"	lot	probable	v1	A5 clair, positions a03:9
+66	~	door	sûr	v1	A5 clair, positions a05:9,a17:9,a21:4
+74	x	ben	douteux	v1	A5 clair, positions a18:15
+76	"	om	douteux	v1	A5 clair, positions a11:2
+77	x	en	douteux	v1	A5 clair, positions a03:15 ; collision : en/wordende ; FR N24 : tin/trie
+77	x	wordende	douteux	v1	A5 clair, positions a05:13 ; collision : en/wordende ; FR N24 : tin/trie
+82		de_Bataafsche_Republiek	sûr	v1	A5 clair, positions a09:2,a20:6 ; FR N24 : la_République_Batave
+83		de_Bataven	probable	v1	A5 clair, positions a03:3
+87	x	maal	probable	v1	A5 clair, positions a04:5
+90	"	ver	probable	v1	A5 clair, positions a20:16
+99	"	ver	douteux	v1	A5 clair, positions a12:17
+102	x	aangemerkt	douteux	v1	A5 clair, positions a05:12
+103	x	Met	probable	v1	A5 clair, positions a01:9
+104	x	my	sûr	v1	A5 clair, positions a06:11,a07:8
+116	~	de	sûr	v1	A5 clair, positions a02:16,a19:8 ; FR N24 : su
+117	~	decla	douteux	v1	A5 clair, positions a20:8
+118	x	neemen	douteux	v1	A5 clair, positions a08:1
+120	"	vrees	douteux	v1	A5 clair, positions a21:12
+122	~	den	sûr	v1	A5 clair, positions a02:2,a10:16 ; collision : den/ren
+122	~	ren	probable	v1	A5 clair, positions a20:3 ; collision : den/ren
+127	"	us	douteux	v1	A5 clair, positions a18:13 ; FR N24 : nus
+138	x	om	sûr	v1	A5 clair, positions a07:7,a09:3
+140	x	omstandigheid	probable	v1	A5 clair, positions a03:1
+141	~	door	probable	v1	A5 clair, positions a02:12
+150	~	eenen	sûr	v2:promu	0239 ; A5:a04:4
+158	"	van	sûr	v1	A5 clair, positions a03:2,a04:6,a06:15
+159	=	le	douteux	v1	A5 clair, positions a10:5
+160	x	ly	probable	v1	A5 clair, positions a10:15
+162	x	maakt	probable	v1	A5 clair, positions a03:14
+168	~	hoog	douteux	v1	A5 clair, positions a13:9
+171	"	ver	probable	v2:nouveau	R1895:a05:7 ; XXV:d06:7 ; N24b:c08:15 — toujours après « te » (44" ou 740x/34x 219x) : « te ver-… » ; section " (T-Z) : 158 van < ver < 193 vou
+173	~	de	douteux	v1	A5 clair, positions a03:16 ; collision : de/en/ten ; FR N24 : en
+173	~	en	sûr	v1	A5 clair, positions a05:8 ; collision : de/en/ten ; FR N24 : en
+173	~	ten	douteux	v1	A5 clair, positions a07:17 ; collision : de/en/ten ; FR N24 : en
+178	~	uiter	douteux	v1	A5 clair, positions a01:11 ; FR N24 : er/rer
+197	"	vryheid	probable	v1	A5 clair, positions a07:14
+197	x	niet	sûr	v1	A5 clair, positions a09:16,a19:6
+198	"	weg	douteux	v1	A5 clair, positions a21:16
+203	x	om	sûr	v2:change	0239 (« 203 om ») ; A5 clair k19 « om ter Zyner tyd » — v1 « Zyner » (douteux) ; homophone de 138x om
+207	"	tigst	probable	v1	A5 clair, positions a03:10
+207	~	ar	douteux	v1	A5 clair, positions a15:12 ; collision : le/ar ; FR N24 : ger
+207	~	le	probable	v1	A5 clair, positions a02:7 ; collision : le/ar ; FR N24 : ger
+218		als	douteux	v1	A5 clair, positions a12:7
+218	"	daar_op	douteux	v1	A5 clair, positions a14:10
+219	x	gen	sûr	v1	A5 clair, positions a19:15,a21:3
+220	~	geraaken	douteux	v1	A5 clair, positions a11:14
+222	~	gesteld	douteux	v1	A5 clair, positions a05:7
+225	x	heeft	probable	v2:promu	A5:a20:11 (clair « gedeclareerd heeft ») ; R1895:c12:6 (« 219x 225x ») ; N30:f05:2 (« 658~ 219x 225x » {-ingen heeft}) — section x du cycle 210-290 (gen 219 < heeft < lui 234 < mai 240) compatible
+232	=	ler	probable	v1	A5 clair, positions a03:7
+235	"	deszelvs	douteux	v1	A5 clair, positions a05:15
+235	~	te	douteux	v1	A5 clair, positions a16:3
+240	~	t	probable	v2:change	A5:a16:8 ; R1895:c02:3 ; N24b:c06:5 — toujours après 56~ dien (« dient ») ; v1 « dient » (douteux) remplacé
+243	x	en	douteux	v1	A5 clair, positions a17:6
+246	x	me	sûr	v1	A5 clair, positions a12:8,a16:9 ; collision : mede/me
+246	x	mede	douteux	v1	A5 clair, positions a05:1 ; collision : mede/me
+247	x	meer_en_meer	douteux	v1	A5 clair, positions a06:3
+254	~	mede	douteux	v1	A5 clair, positions a12:6 ; FR N24 : gré/ser/té
+255	x	myn	sûr	v1	A5 clair, positions a06:16,a13:5
+261	"	volgens	sûr	v1	A5 clair, positions a19:7,a20:14
+262	"	de	douteux	v1	A5 clair, positions a09:1
+267	~	natien	sûr	v2:promu	0239 ; A5:a11:7
+270		Minister	douteux	v1	A5 clair, positions a05:5
+273	x	niet	sûr	v1	A5 clair, positions a07:9,a09:4
+274	"	de	douteux	v1	A5 clair, positions a01:10
+295	~	gens	douteux	v1	A5 clair, positions a21:15
+308	x	en	sûr	v2:nouveau	0239 (« 308 en ») ; A5:a03:17 (clair « gemaakt, en ») — v1 « Bataafsche » (douteux) remplacé
+315	x	den_oorlog	sûr	v1	A5 clair, positions a02:13,a20:4
+327	"	verschuldigd	probable	v1	A5 clair, positions a07:10
+329	"	vertrouwen	douteux	v1	A5 clair, positions a06:2
+330	~	cre	probable	v2:nouveau	R1895:c01:12 ; X0314:i01:7 — toujours après 714x Se (Se-cre-…) ; homophone de 404~ cre (A5)
+338	"	voor	sûr	v1	A5 clair, positions a09:5,a10:6
+343	"	de	douteux	v1	A5 clair, positions a19:3
+353	x	pry	sûr	v1	A5 clair, positions a13:15 ; FR N24 : prie
+356	"	Uwe	douteux	v1	A5 clair, positions a14:3
+357	~	ge	sûr	v1	A5 clair, positions a03:13,a11:8,a20:7,a21:6
+367	x	re	sûr	v1	A5 clair, positions a18:12 ; FR N24 : re
+372	"	ne	douteux	v1	A5 clair, positions a12:13
+378	~	groo	probable	v1	A5 clair, positions a16:12
+382	"	vaderland	douteux	v1	A5 clair, positions a07:1
+384	~	eerd	douteux	v1	A5 clair, positions a15:14 ; collision : tie/eerd/re
+384	~	re	douteux	v1	A5 clair, positions a20:9 ; collision : tie/eerd/re
+384	~	tie	douteux	v1	A5 clair, positions a14:6 ; collision : tie/eerd/re
+390	~	k	douteux	v1	A5 clair, positions a19:13
+397	~	en	sûr	v1	A5 clair, positions a04:9,a09:15,a10:8,a10:17,a17:8 ; collision : en/liesen ; FR N24 : e(n)/en/re
+397	~	liesen	probable	v1	A5 clair, positions a06:7 ; collision : en/liesen ; FR N24 : e(n)/en/re
+398		al	douteux	v1	A5 clair, positions a14:15
+399	"	tydverlies	douteux	v1	A5 clair, positions a14:11 ; collision : ver/tydverlies
+399	"	ver	probable	v1	A5 clair, positions a06:6 ; collision : ver/tydverlies
+399	~	lang(en)	sûr	v2:change	A5:a06:14 ; R1895:c04:8 ; R1895:a04:3 ; R1895:c11:2 (« 265x 399~ 41~ » {ver-lang-de}) — v1 « ver » (probable, A5 a09 « te ver-liesen ») : cette occurrence est isolée et contredit « be-langen » ×3 ; 399" = ver existe (A5 a06/a14) → probable confusion de marque en A5 a09 (non corrigée dans le gel)
+404	~	cre	douteux	v1	A5 clair, positions a16:5 ; collision : es/cre
+404	~	es	douteux	v1	A5 clair, positions a13:6 ; collision : es/cre
+412		Fransche_natie	sûr	v1	A5 clair, positions a02:15 ; FR N24 : France
+413	=	Zal	douteux	v1	A5 clair, positions a11:15
+414	"	voor	douteux	v1	A5 clair, positions a05:6
+415	"	voor ?	hypothese	v2:hypothese	R1895:c04:6 ; R1895:a04:1 (« 415" be-langen ») — section " entre 399 ver et 445 vous ; « voor (de) belangen » ? même lettre, contexte identique → pas indépendant
+416	=	Porte	douteux	v1	A5 clair, positions a05:11
+422	=	af	probable	v1	A5 clair, positions a04:10
+425	=	al	sûr	v1	A5 clair, positions a08:7,a09:7
+426	=	alle	douteux	v1	A5 clair, positions a21:11
+432	"	U	douteux	v1	A5 clair, positions a08:2
+432	=	[indicatif]	douteux	v1	A5 clair, positions a01:8 ; FR N24 : [indicatif?]
+434	=	be	douteux	v1	A5 clair, positions a21:8 ; FR N24 : (v)ant
+443	~	genoeg	douteux	v1	A5 clair, positions a08:9
+447		vor	douteux	v1	A5 clair, positions a19:2
+447	=	be	probable	v2:nouveau	0239 (« 447 be », A5 a19, marque non lue) ; section = (445 aussi < be < 467 ce) — A5 transcrit « 447 » sans marque ; valeur portée sur 447= ; contextes R1895 a17, N30 f04, XXIX ×3 non lus → probable seulement
+459	~	en	douteux	v1	A5 clair, positions a19:10
+462	=	by	douteux	v1	A5 clair, positions a18:1
+466	"	zaam	douteux	v1	A5 clair, positions a08:10
+466	~	In	probable	v2:nouveau	R1895:c01:9 (formule A5 « In groote Secretesse ») ; XXIX:e07:1 (« 466~ 502~ » {in Fransch…}) — homophone de 655~ In ; section ~ (D-L) compatible
+467	x	ri	douteux	v1	A5 clair, positions a14:8
+468	x	open	douteux	v1	A5 clair, positions a08:3
+472	=	en	probable	v1	A5 clair, positions a04:13
+472	~	en	sûr	v1	A5 clair, positions a06:1,a14:2,a14:14 ; collision : en/gen/lie/sen/ren
+472	~	gen	probable	v1	A5 clair, positions a06:10 ; collision : en/gen/lie/sen/ren
+472	~	lie	douteux	v1	A5 clair, positions a09:14 ; collision : en/gen/lie/sen/ren
+472	~	ren	probable	v1	A5 clair, positions a19:4 ; collision : en/gen/lie/sen/ren
+472	~	sen	douteux	v1	A5 clair, positions a17:4 ; collision : en/gen/lie/sen/ren
+473	~	de	probable	v1	A5 clair, positions a04:12
+478	"	teert	douteux	v1	A5 clair, positions a14:9
+485	~	ten	douteux	v1	A5 clair, positions a12:11 ; FR N24 : neur
+489	=	aan	sûr	v1	A5 clair, positions a01:13,a10:1,a11:5,a13:13,a15:2,a20:5
+494	x	po	douteux	v1	A5 clair, positions a11:10
+495	~	fa	probable	v1	A5 clair, positions a02:5
+502		Fransche	douteux	v1	A5 clair, positions a15:9
+502	~	Fransch	sûr	v1	A5 clair, positions a04:8 ; FR N24 : Français
+504	=	al	probable	v1	A5 clair, positions a04:14 ; collision : als/al
+504	=	als	sûr	v1	A5 clair, positions a04:2,a04:16 ; collision : als/al
+505	=	anderen	probable	v1	A5 clair, positions a09:6
+513	=	rest	douteux	v1	A5 clair, positions a15:13
+518	~	n	sûr	v1	A5 clair, positions a18:6 ; FR N24 : n
+519	"	ge	douteux	v1	A5 clair, positions a22:1
+527	=	be	sûr	v2:change	A5:a06:13 (clair « belangen ») ; R1895:c04:7 ; R1895:a04:2 — suite « 527= 399~ » ×3 = be-langen (A5 clair : de belangen van) ; v1 « belangen » (douteux) scindé ; ordre alphabétique de la section « = » (522 ba < be < 546 cette)
+527	~	ge	douteux	v1	A5 clair, positions a15:11
+528	=	te	douteux	v1	A5 clair, positions a18:16
+529	"	we	probable	v1	A5 clair, positions a21:14 ; collision : wee/we
+529	"	wee	probable	v1	A5 clair, positions a06:9 ; collision : wee/we
+529	~	groo	douteux	v1	A5 clair, positions a16:2 ; collision : groot/groo
+529	~	groot	probable	v1	A5 clair, positions a10:10 ; collision : groot/groo
+534	"	wil	douteux	v1	A5 clair, positions a19:9
+536	~	my	douteux	v1	A5 clair, positions a17:13 ; FR N24 : r
+539	~	van	douteux	v1	A5 clair, positions a19:16
+540	"	zant	douteux	v1	A5 clair, positions a21:7
+544	x	op	douteux	v1	A5 clair, positions a07:4
+557	~	ge	probable	v1	A5 clair, positions a18:11
+558	~	gedaan	sûr	v2:promu	0239 ; A5:a18:3 (clair « by de Porte gedaan »)
+565	=	aan	douteux	v1	A5 clair, positions a16:16
+565	x	point	probable	v1	A5 clair, positions a15:7
+568	x	pligtig	douteux	v1	A5 clair, positions a05:2
+570	=	aanzien	douteux	v1	A5 clair, positions a05:16
+573	~	door	douteux	v1	A5 clair, positions a05:3
+575	=	agten	probable	v1	A5 clair, positions a07:12
+577	=	al	probable	v1	A5 clair, positions a03:4
+585	=	an	sûr	v1	A5 clair, positions a11:6,a20:1
+586	=	als	sûr	v2:change	0239 (« 586 als ») ; A5 clair k20 « mede als mediateur » — v1 « dia » (douteux) ; homophone de 504= als
+587	"	nood	probable	v1	A5 clair, positions a03:8
+589	~	is	probable	v1	A5 clair, positions a14:1 ; FR N24 : san
+595	x	reg	probable	v1	A5 clair, positions a10:7
+595	~	keer	douteux	v1	A5 clair, positions a21:1
+598	~	komt	probable	v1	A5 clair, positions a06:4
+613	"	nen	probable	v1	A5 clair, positions a13:2 ; collision : nen/nt
+613	"	nt	probable	v1	A5 clair, positions a22:5 ; collision : nen/nt
+615	=	zal	sûr	v2:change	0239 (« 615 zal ») ; A5 clair k19 « Zal zyn » — v1 « om » (douteux, alignement décalé d'un ou deux rangs en a11-a12)
+617	x	oor	douteux	v1	A5 clair, positions a13:7
+626	~	ben	probable	v1	A5 clair, positions a03:12
+631	"	zyn	sûr	v2:change	0239 (« 631 zyn ») ; A5 clair k19 — v1 « ter » (douteux)
+632	=	pre	douteux	v1	A5 clair, positions a17:3
+637	=	de	probable	v1	A5 clair, positions a20:2 ; collision : trent/de ; FR N24 : n'
+637	=	trent	douteux	v1	A5 clair, positions a11:3 ; collision : trent/de ; FR N24 : n'
+646	x	post	douteux	v1	A5 clair, positions a11:9
+653	=	hier	probable	v1	A5 clair, positions a03:5
+655	~	In	sûr	v1	A5 clair, positions a16:1 ; FR N24 : in
+658	~	in	sûr	v1	A5 clair, positions a19:14,a21:2 ; collision : ning/vermaaning/in ; FR N24 : guent
+658	~	ning	probable	v1	A5 clair, positions a01:15 ; collision : ning/vermaaning/in ; FR N24 : guent
+658	~	vermaaning	probable	v1	A5 clair, positions a17:7 ; collision : ning/vermaaning/in ; FR N24 : guent
+665	~	is	sûr	v1	A5 clair, positions a18:8 ; FR N24 : is
+666	"	tatien	douteux	v1	A5 clair, positions a17:5
+666	=	ver	sûr	v2:change	0239 (« 666 ver(maaningen) ») ; A5:a17:2 (clair « vermaaningen ») — v1 « re » (douteux)
+667	=	at	douteux	v1	A5 clair, positions a14:4
+680		be	douteux	v1	A5 clair, positions a01:16
+680	~	werken	probable	v1	A5 clair, positions a14:13
+688	=	by	probable	v1	A5 clair, positions a15:8
+698	"	zo	sûr	v2:promu	A5:a06:8 (clair « Zo ») ; A5:a08:8 (« al zo ») ; N24b:c06:8 (« dat al-zo ») — « 39~ 425= 698" » ×2
+699	~	hangen	probable	v1	A5 clair, positions a04:11
+702	~	eerd	douteux	v1	A5 clair, positions a20:10
+706	=	zo	sûr	v2:promu	0239 (« al zo als ») ; A5:a04:15
+714	x	Se	sûr	v2:promu	A5:a16:4 (clair « Secretesse ») ; R1895:c01:11 ; X0314:i01:6 — formule « In groote Secretesse » ; 714x 330~ ×2
+728	=	les	douteux	v1	A5 clair, positions a15:1
+731	~	vin	probable	v1	A5 clair, positions a02:1
+733	"	trek ?	hypothese	v2:hypothese	R1895:a05:8 et XXV:d06:8 après 171" ver (« te ver-[733"] ») — 9 occurrences ; « vertrek » cohérent avec XVIII/XXV (départ), mais non vérifiable
+740	x	te	sûr	v1	A5 clair, positions a06:5,a07:11,a11:13,a15:15,a16:13,a18:4
+741	x	veel	douteux	v1	A5 clair, positions a07:3
+748	=	ko	douteux	v1	A5 clair, positions a21:9
+754	"	wen	probable	v1	A5 clair, positions a15:4
+756	~	ge	probable	v1	A5 clair, positions a02:8 ; FR N24 : la/là
+757	~	te	douteux	v1	A5 clair, positions a07:2
+759	=	Bucharest | blyven	hypothese	v2:hypothese	R1895:a14:4 (« te 759= ») ; R1895:b02:11 (« te 759= ») ; R1895:c10:9 — section = entre 757 bi et 791 con : « Bucharest » et « blyven » y tiennent tous deux ; réponse de l'Agent (inv. 120 vue 0182) : « de Route van Varne over land te neemen naar Bucharest » ; non tranché
+760	~	leggen	probable	v1	A5 clair, positions a08:5
+761	"	van	douteux	v1	A5 clair, positions a05:14
+763		ratie	douteux	v1	A5 clair, positions a09:10
+769	x	de	douteux	v1	A5 clair, positions a17:1
+770	~	Commer	sûr	v2:promu	0239 (« commercie ») ; A5:a10:3
+781	"	by_Zyn_Hoogheid	sûr	v2:promu	0239 (« Z. H. ») ; A5:a09:11
+782	~	het	sûr	v1	A5 clair, positions a08:11,a13:4,a16:11
+789	x	se	sûr	v1	A5 clair, positions a16:6 ; collision : se/ze ; FR N24 : se
+789	x	ze	probable	v1	A5 clair, positions a20:17 ; collision : se/ze ; FR N24 : se
+794	"	d'Envoyé	douteux	v1	A5 clair, positions a17:10
+799	~	instantie	douteux	v1	A5 clair, positions a17:15 ; FR N24 : jet
+801	~	ik	probable	v2:promu	A5:a18:10 (clair « dat ik gereusseerd ») ; R1895:a14:10 (« 801~ 104x » {ik my})
+805	~	van	douteux	v1	A5 clair, positions a17:11
+816	x	te	sûr	v1	A5 clair, positions a07:15,a08:4,a09:12,a10:14,a14:12
+820	=	den	probable	v1	A5 clair, positions a15:5 ; FR N24 : d'en
+823	=	derzelver	douteux	v1	A5 clair, positions a09:8
+825	~	men	douteux	v1	A5 clair, positions a21:10
+836	~	doe	probable	v1	A5 clair, positions a01:14
+844	~	ruimd	douteux	v1	A5 clair, positions a22:2
+851	"	de_Porte	douteux	v1	A5 clair, positions a18:2
+857	~	het	douteux	v1	A5 clair, positions a07:5
+862	x	schy	sûr	v1	A5 clair, positions a13:1,a22:4
+865	x	tes(se)	hypothese	v2:hypothese	R1895:c01-c02 (In groot Se-cre-[865x] dien-t) — A5 a la même place 789x tes + … ; une seule attestation
+880	x	stoo	douteux	v1	A5 clair, positions a19:12
+880	~	heb	probable	v1	A5 clair, positions a03:11
+882	=	da	sûr	v1	A5 clair, positions a18:5 ; FR N24 : da/dans
+884	"	Republiek	douteux	v1	A5 clair, positions a04:1
+884	=	daar	douteux	v1	A5 clair, positions a11:1
+888	=	de	sûr	v1	A5 clair, positions a02:3 ; FR N24 : de/dé
+888	~	ner	douteux	v1	A5 clair, positions a17:14
+892	~	te	douteux	v1	A5 clair, positions a02:10
+897	x	beur	probable	v1	A5 clair, positions a02:9 ; collision : beur/to ; FR N24 : te
+897	x	to	douteux	v1	A5 clair, positions a12:12 ; collision : beur/to ; FR N24 : te
+898	~	ken	douteux	v1	A5 clair, positions a18:7 ; collision : zyn/ken
+898	~	zyn	douteux	v1	A5 clair, positions a11:16 ; collision : zyn/ken
+905	~	krygen	douteux	v1	A5 clair, positions a15:16
+918	"	de_Porte	probable	v1	A5 clair, positions a19:5
+922	=	le	douteux	v1	A5 clair, positions a12:14
+923	=	eenig	probable	v1	A5 clair, positions a08:12
+936	=	aan	douteux	v1	A5 clair, positions a19:11
+938	x	schaa	probable	v1	A5 clair, positions a10:12
+939	=	voor	douteux	v1	A5 clair, positions a08:16
+943	~	teur	douteux	v1	A5 clair, positions a12:10
+952	~	Pruissen	douteux	v1	A5 clair, positions a17:12
+958	=	me	douteux	v1	A5 clair, positions a14:7
+962	=	de	probable	v1	A5 clair, positions a16:10
+964	=	de	sûr	v1	A5 clair, positions a02:4,a10:2 ; collision : de/del ; FR N24 : de/dé
+964	=	del	douteux	v1	A5 clair, positions a08:15 ; collision : de/del ; FR N24 : de/dé
+964	~	de	douteux	v1	A5 clair, positions a04:7
+966	~	neerd	douteux	v1	A5 clair, positions a11:11
+971	~	tegenwoordig	douteux	v1	A5 clair, positions a20:13
+973	x	ten	sûr	v2:promu	0239 ; A5:a04:3
+974	~	al	probable	v1	A5 clair, positions a03:6
+989	"	d'Ottomanische	douteux	v1	A5 clair, positions a05:10
+989	=	den_Engelschen	douteux	v1	A5 clair, positions a05:4
+994	~	lyks	sûr	v1	A5 clair, positions a13:12,a16:15 ; collision : lyks/seerd ; FR N24 : ns
+994	~	seerd	douteux	v1	A5 clair, positions a18:14 ; collision : lyks/seerd ; FR N24 : ns

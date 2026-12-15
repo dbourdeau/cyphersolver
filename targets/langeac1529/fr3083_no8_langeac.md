@@ -17,15 +17,19 @@ here refine the table:
 
 ## Reading (cipher in capitals; clear text in lower case)
 
+[x] (added 1 Dec 2026, besides the [CHER], [E], [EN] already supplied) = letters the reading gives where the key
+gives other letters or none (texts/fr3083_no8_cipher_signs.txt decoded label by label), or beside a sign the reading
+leaves out; R[ECHERCHER] widens the old [CHER]. python docs/_replay.py langeac1529 lists each against the key.
+
 [clear] … et pour suyvre la victoire.
 
-MONSEIGNEVR DE SAINCT POL M'A CONMANDE RECHER[CHER] SON CONGE A CESTE SEIGNEVRIE, CE QV'ELLE N'A
-VOLV CONSENTIR, AINS A PROTESTE QVE S'IL SE DEPARTOIT QVE CE SEROIT LA TOTALLE RVIN[E] DES
-[EN]EMPRINSES. ET ME SEMBLE QV'IL N'I A RAISON, VEV L'EMPRINSE DE MILLAN, LA VENVE DES ESPAIGNOLS
-AVEC ARGĒT POVR ICELLE SECOVRIR, ET LA PRIMEVERE APROCHER. IE CROY QV'IL NE DEPARTIRA SI LE FAICT
-[3-4 signs unread] sans LE CONSENTEMENT DE TOVS LES CONFEDERES, ET SI APORTEROIT [E + crossed sign] VNG
+MONSEIGNEVR DE SAINCT POL M'A CONMANDE R[ECHERCHER] SON CONGE A CESTE SEIGNEVRIE, CE QV'ELLE N'A
+V[O]LV CONSENTIR, AINS A PROTESTE QVE S'IL SE DEPARTOIT QVE CE SEROIT LA TOTALLE RVIN[E] DES
+[EN]EMPRI[N]SES. ET ME SEMBLE QV'IL N'I A RAISON, VEV L'EMPRI[N]SE DE MILLAN, LA VENVE DES ESPAIGNOLS
+AVEC ARG[Ē]T POVR ICELLE SECOVRIR, ET LA PRIMEVERE APROCHER. IE CRO[Y] QV'IL NE DEPARTIRA SI LE FAICT
+[3-4 signs unread] sans LE CONSENTEMENT DE TOV[S] LES CONFEDERES, ET SI APORTEROIT [E + crossed sign] VNG
 PREIVDICE IREPARABLE. [clear] Je luy ay [dict et?] escript AV MIEVLX QV'IL M'A ESTE POSSIBLE pour LE
-DIVERTIR DE CESTE OPINION, QVI EST PAR TROP DANGEREVSE.
+DIVERTIR DE CESTE OPINION, QVI EST PAR TROP [D]ANGEREVSE.
 
 [clear] Monseigneur, il vous plaira m'avoir en vostre bonne grace et souvenance, a laquelle tres humblement
 me recommande. Escript [à Venise] le xiiii^me de janvier.

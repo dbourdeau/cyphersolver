@@ -1,6 +1,6 @@
 # P.Oxy. I 90 (BL Pap. 761): the two non-Greek lines
 
-Status: in progress
+Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked)
 
 A Greek receipt for wheat paid into the public granary at Oxyrhynchus (Clarus, ex-agoranomus, 8 artabae 4 choenices,
 179-180 AD; sitologos Diogenes signs). Below the signature are two lines in Greek letters that Grenfell and Hunt
@@ -39,5 +39,6 @@ papyrus (title from his CV; the article is not on JSTOR yet and was not seen).
 - Litinas, ZPE 227 (2023): not accessible (JSTOR moving wall; Köln hosts only older years). Ask a library or Litinas.
 - BL images: the viewer and manifest returned 403/error to curl and Chrome; try again from a UK-friendly route or ask
   the BL for the image.
+  Retried 7 Dec 2026 for the write-up: the manifest (with and without `.0x000001`) still answers 403 to curl.
 - Siblings: P.Oxy. I 89 (a similar receipt) has no such lines; not checked for the hand.
 - Next: segment with a papyrus word list (DDbDP, itacistic spellings) rather than literary Greek.

@@ -19,6 +19,9 @@ The despatch is still unread. It stays in the catalogue as "attempted, open".
 
 ## Transcription (`ciphertext.tsv`)
 
+The P2-P3 transcription of 28 Oct 2026 described here was replaced on 8 Dec 2026 by the three-page transcription
+(520 groups, with P4; see the P4 section below). `turner/` keeps NoAutopilot's file.
+
 - Taken from NoAutopilot's (Turner's) reconciled transcription (NoAutopilot/cipher-lab, `aca-sanfelipe-duran-1718/harvest/
   ciphertext.tsv`, two blind passes, 309 tokens; copy in `turner/`). Checked here against the images on f2r ll. 2-4
   and the end of f2v: the digit shapes agree (7 written as ")", 9 as a tailed "ɔ", 4 as a triangle, 5 as an "S",
@@ -82,9 +85,39 @@ not established: no passage reads under it.
 4. **Not tried:** a syllable-aware solver (the real code very probably spells names and rare words in syllables, as
    R10193 does), a corpus of Spanish war-office despatches of 1715-1720 (none in `lang/`).
 
+## A third cipher page: DECODE image P4 (issue #1501, 8 Dec 2026)
+
+cmerchant98 reported in issue #1501 (8 Dec 2026) that the transcription here covered DECODE images P2 and P3 only, and
+that image P4 is a further full page of cipher, 17 lines and 204 groups beginning `80 40 112 379 652 ...`, probably the
+first page of the letter. Checked on the DECODE images the same day (all four fetched from the public record into a
+scratch folder, not committed): **P4 is a separate leaf of dot-separated numbers, 17 lines, no clear text.** It is
+very probably the first page: it carries a cross at its head, and its photograph is the first of the four (camera
+times P4 17:44:34, P2 17:44:47, P3 17:44:56, P1 cover 17:45:06). The description above (P1 cover, P2 and P3 the two
+leaves of one opening) missed it, and so did the catalogue's "4 images" note, which read P4 as part of the closing.
+
+**Filed (8 Dec 2026).** The contributor pasted a transcription of all three pages into the issue (comment
+7532341416; the attachment had answered 403), one manuscript line per line, `?` for doubtful groups. It is now
+`transcription.txt`, `ciphertext.tsv` and `ciphertext.txt` (page order P4, P2, P3; `source` and `grade` per group),
+with these checks:
+
+- **P4** compared line by line with the DECODE image (3456 px): every group agrees. Doubtful, marked R: L02 822
+  (overwritten third digit) and 168, L11 216 (written `2+6`, the crossed stroke read as 1, as in 91 and 167 on P3),
+  L14 495 and L16 549 (9 or 7). The P4 sequence `381 426 157 224 163 248` occurs twice (L07 and L17).
+- **P2-P3** against NoAutopilot's transcription (309 + 8 groups): the two agree except at 22 groups and one split
+  (P2 L4, Turner `23? 2?`, the contributor `232`: one group on the image; 316 groups on P2-P3, not 317). On the image
+  the contributor is right at 15: P2 L4 232, L5 191 and 309, L6 595, 157 and 224, L8 165, 32 and 352, L12 497, L15
+  529, L16 599, L18 529, P3 L6 157, L8 91, L9 167 (the crossed `+` is 1 in this hand; 4 is a triangle). Turner's
+  reading is kept, marked R, at four: P2 L4 377 (contributor 372), P3 L6 274, 477 and 877 (contributor 294, 497, 897).
+  Left open, contributor's reading kept and marked R: P2 L10 821 (Turner 321), P3 L2 596, 263, 597 (Turner 526, 268,
+  577).
+- **Counts** (`python docs/_check_profile.py --measure ciphertext.txt`): **520 groups, 176 distinct**, values 10-877;
+  187 groups above 530 (the nine legation keys stop at 530 or below); new high values 774, 821, 822. 14 groups graded
+  R. The solver runs and counts of 28 Oct 2026 above cover P2-P3 only; they were not rerun, since a longer text does
+  not supply the key.
+
 ## Remaining gaps
 
-- R10181, all 317 groups - blocker: no-key-material; the 1718 war-office code is not among the nine keys on DECODE
+- R10181, all 520 groups (P4, P2, P3) - blocker: no-key-material; the 1718 war-office code is not among the nine keys on DECODE
   and is not in print; the one-part solver fails its control, so a ciphertext-only reading is not in reach
 
 ## Escalation
@@ -105,4 +138,5 @@ not established: no passage reads under it.
 ## Credits
 
 - NoAutopilot (Turner), cipher-lab: transcription, key ranges, search log.
+- cmerchant98 (Charles Bartenbach V, with Claude): the third page (DECODE P4) found and transcribed, and corrections to P2-P3 (issue #1501).
 - Brice Dudout: the nine keys checked, the one-part code suggestion with three anchors (email 27 Oct 2026).

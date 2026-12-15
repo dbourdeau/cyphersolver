@@ -1,0 +1,22 @@
+# UNITÉ 65v.2
+
+## Record chains_all.json : 65v.2
+- style: "round-headed signs: d-loop on a stem (most frequent), triple arch (like Arabic م with a peak), b-hook, 4-hook, crossed double bar, theta-like barred circle, sin-wave, sweep, ^, T, Y on a bar, loop+V; dividers a stroke with three dots. A different alphabet from ff. 61r-65r."
+- red_gloss: false
+- technique_note: "intro 65v l.1: ثم كتب لي المخدوم المشار اليه اسبغ الله ظلاله ('then the master wrote to me'); after it l.8: فلم ينحل الا بعد صعوبة لما فيه من الجناس والمشابه وهو ('it was solved only with difficulty, because of the paronomasia and look-alikes in it, and it is')"
+- notes: "The written plaintext appears to give a punning variant of the enciphered text (the jinas the compiler mentions): the cipher's ta-initial verbs are written with kha or without ta. Then 65v l.11-12: فكتبتها وكتبت تحتها ببيتين قديمين مشهورين من ابيات / المفتاح وارسلت ذلك introduces chain 65v.13."
+- fit_check: "signs > letters as written (90 vs 86), but the cipher's forms fit exactly: 18 groups = 18 words and every group matches one word; four groups are one sign longer than the written word, and in each the extra first sign is the sign that writes ta elsewhere (the d-loop, first and last sign of تزوجت): تخرج وتخرج for written خزج وخرج, وترجع for ورجع, تحاسبه for خاسبه. Cipher forms: تزوجت بصبي امرد يناسبها تخرج وتخرج ولشعوا في سباسبها / ترجع وترجع وقد حازوا مكاسبها تحاسبه مثلما تقعد تحاسبها = 90 letters = 90 signs. The key holds across words (triple arch = jim in تزوجت, تخرج, ترجع; 6-hook = ra in امرد, تخرج, ترجع; b-hook = alif; ^ + b-hook = ها in يناسبها, سباسبها, مكاسبها, تحاسبها)."
+- answered: "yes"
+- plaintext.text: "تزوجت بصبي امرد يناسبها خز[?]ج وخرج ولسعوا [?] في سباسبها / ترجع ورجع وقد حازوا مكاسبها خاسبه مثلما [?] تقعد [?] لحاسبها"
+
+## Ligne keys_eye/REPORT.md
+| 65v.2 | 90 | 90 | 90 | 22 | 7 | 98.8% / 98.8% (83 occ.) | n/a | consistent once read from the cipher: 90 signs = 90 letters, 18 groups = 18 words; one letter per shape except the closed-head ε (د x3, ز in حازوا); the cipher reads تخرج ويخرج ويسعوا ... ترجع ويرجع ... تحاسبه مثلما يقعد يحاسبها (q-loop ت for her, d-loop ي for him) |
+
+## keys_eye/65v.2.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 90
+- letters: 90
+- measures: {"signs_total": 90, "letters_total": 90, "aligned_pairs": 90, "surplus_signs": 0, "dropped_letters": [], "shapes": 22, "singleton_shapes": 7, "singletons": ["S2", "S6", "S12", "S17", "S20", "S21", "S22"], "repeated_occurrences": 83, "consistency_letter": 0.988, "consistency_skeleton": 0.988, "letters_with_two_or_more_shapes": {"ز": ["S2", "S11"]}, "shapes_with_two_or_more_letters": {"S11": {"د": 3, "ز": 1}}}
+- verdict: "consistent once read from the cipher: 90 signs = 90 letters, 18 groups = 18 words; one letter per shape except the closed-head ε (د x3, ز in حازوا); the cipher reads تخرج ويخرج ويسعوا ... ترجع ويرجع ... تحاسبه مثلما يقعد يحاسبها (q-loop ت for her, d-loop ي for him)"
+- notes: "Rows 2-7 of image 0084_0135: 13 + 16 + 15 + 17 + 15 + 14 = 90, as the record. Plain 1x line crops (x 150-1600) and 1.4x half-line zooms; montages of the look-alikes (cmp_*.png). Two loop-on-a-stem signs are told apart by the stem: the q-loop (stem runs on below the line) is ت (تزوجت twice, تخرج, ترجع, تحاسبه), the d-loop (no descender) is ي (بصبي, يناسبها, في). The d-loop also opens ويخرج, ويسعوا, ويرجع, يقعد and يحاسبها, so the cipher has the masculine verbs: تخرج ويخرج ويسعوا في سباسبها / ترجع ويرجع وقد حازوا مكاسبها تحاسبه مثلما يقعد يحاسبها (\"she goes out and he goes out ... she returns and he returns ... she calls him to account as he sits to call her to account\"). The written text (خزج وخرج ولسعوا ... ورجع ... خاسبه ... تقعد لحاسبها) is a punning or garbled form; the record's own fit already restored the ta-initial verbs. ويسعوا: the fourth sign is the up-left 4-loop that is ع in ترجع, ويرجع, يقعد, not the right-hooked 4-loop ب. ε-hooks: the open one is ز (تزوجت), the closed-head one د in امرد, وقد, يقعد and ز in حازوا."
+- fit_against_record_wording: {"record_text": "تزوجت بصبي امرد يناسبها خزج وخرج ولسعوا في سباسبها ترجع ورجع وقد حازوا مكاسبها خاسبه مثلما تقعد لحاسبها", "record_letters": 86, "cipher_form_letters": 90, "letters_matching_in_order": 78, "differences_cipher_vs_record": [["replace", "ت", "خزجو"], ["replace", "يخرجوي", "ل"], ["delete", "ي", ""], ["replace", "تح", "خ"], ["replace", "ي", "ت"], ["replace", "ي", "ل"]], "record_words": 18}

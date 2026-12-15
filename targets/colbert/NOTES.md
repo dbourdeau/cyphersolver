@@ -1,5 +1,7 @@
 # Colbert correspondence ciphers (Mélanges de Colbert 127, 168bis, 172) — cryptiana unsolved item #4
 
+Status: attempted, open (16 Sept 2026; status line added 9 Dec 2026). Not deciphered: the Charost and Gravel passages are shown to be one key (Maulevrier's of 1674-75), which is not found; no alphabetical letter-and-syllable design fits.
+
 Three undeciphered passages, all catalogued in DECODE by Tomokiyo (uploader), status Non-decrypted. Second session
 2026-09-16 (Gallica back up): images fetched, letters read, the printed catalogue searched for sibling letters, three
 cipher designs tested against matched controls. **Result: the Charost and Gravel passages are one key, not two; the

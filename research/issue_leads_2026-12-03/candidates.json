@@ -1,0 +1,37 @@
+[
+ {
+  "year": 1625,
+  "date": "1625-1626",
+  "title": "Johann Joachim von Rusdorf to Ludwig Camerarius, letters of 1625-1626 with cipher passages glossed at the time",
+  "correspondents": "Johann Joachim von Rusdorf -> Ludwig Camerarius",
+  "place": "unknown",
+  "language": "unknown",
+  "region": "Germany",
+  "period": "1611-1650",
+  "shelfmark": "Munich, Bayerische Staatsbibliothek, Clm 10420 (Collectio Camerariana)",
+  "folio_note": "MDZ digitised copy bsb00116468. By the report, every cipher passage checked carries a gloss of the time; how many letters and leaves have cipher is not reported.",
+  "cls": "A",
+  "status": "Reported by Brice Dudout (PR #549 comment, 2 Dec 2026, https://github.com/dbourdeau/cyphersolver/pull/549#issuecomment-7358264169): Rusdorf's letters to Camerarius 1625-26, every passage checked glossed at the time (existing decipherment); spot checks fit the pawel1624 table. The neighbouring volume Clm 10419 (Andreas Pawel to Rusdorf, MDZ bsb00116467) is already in targets/pawel1624, which is why that table fits. Filed as a lead by decision of Daniel Bourdeau, 3 Dec 2026, as key material and for any unglossed passage. known.py on 'Clm 10420', 'bsb00116468' and 'Rusdorf' (3 Dec 2026): no entry for this volume (Rusdorf hits are catalogue 4306 / rusdorff1625 / rusdorff1628, other correspondence). Not seen by the project; not vetted.",
+  "why": "A glossed Palatine cipher correspondence of 1625-26 beside Clm 10419 (pawel1624): key material for the Camerarius and Rusdorf ciphers, and a check of the pawel1624 table on a second volume.",
+  "importance": 2,
+  "solvability": 4,
+  "difficulty": 2,
+  "score_note": "Scored by the maintainers on 3 Dec 2026 from the contributor's report in PR #549; not viewed by the project",
+  "verify": "Page bsb00116468 at full size: list the letters with cipher, say whether any passage lacks a gloss, and test the pawel1624 table on one glossed passage held out. Check Rusdorf, Consilia et negotia politica (1725) for printed decipherments.",
+  "links": [
+   {
+    "label": "PR #549 comment (Brice Dudout, 2 Dec 2026)",
+    "href": "https://github.com/dbourdeau/cyphersolver/pull/549#issuecomment-7358264169"
+   },
+   {
+    "label": "MDZ bsb00116468",
+    "href": "https://www.digitale-sammlungen.de/en/view/bsb00116468"
+   }
+  ],
+  "seen": "image",
+  "source": "GitHub PR #549 comment (Brice Dudout, bdudout), side find of his camerarius1630 work; row written by the maintainers",
+  "needs_archive_scan": "no",
+  "access_note": "MDZ digitised microfilm online, as for Clm 10419 (pawel1624)",
+  "prior_art": "Not searched by the project beyond known.py (3 Dec 2026): no entry for this volume in catalogue.json, research/leads.json or targets/. Rusdorf, Consilia et negotia politica (1725), still unchecked. The passages are glossed at the time (existing)."
+ }
+]

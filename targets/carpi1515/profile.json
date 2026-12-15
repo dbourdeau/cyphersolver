@@ -1,0 +1,355 @@
+{
+ "schema_version": 1,
+ "target": "carpi1515",
+ "title": "Alberto Pio da Carpi to Maximilian I, Rome, 31 Aug 1515 (HHStA RK Maximiliana 34-1-41): homophonic symbol cipher, key recovered from the glosses of Carpi's 1513-1515 letters, cipher passage read in part",
+ "documents": [
+  {
+   "id": "34-1-41",
+   "read": "read in part",
+   "shelfmark": "Österreichisches Staatsarchiv, Haus-, Hof- und Staatsarchiv, Vienna, Reichskanzlei, Maximiliana 34-1-41 (AIS ID 4661947), fol. 106-111; cipher on fol. 106r lines 9-23 and fol. 106v lines 1-13 (AIS images 01-02)",
+   "date": "31 Aug 1515",
+   "year": 1515,
+   "country": "Italy",
+   "route": "Alberto Pio, Count of Carpi, imperial envoy at the papal court -> Emperor Maximilian I",
+   "places": {
+    "from": "Rome",
+    "to": "Maximilian I's court"
+   },
+   "language": "Latin",
+   "cleartext_in_document": "separate passages",
+   "length": {
+    "tokens": 1580,
+    "unit": "symbols",
+    "measured": true,
+    "file": "decryption_groups.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "AIS (Archivinformationssystem of the Austrian State Archives) full-size images 01-02 of 34-1-41, fetched 28 Nov 2026",
+    "image_quality": "good",
+    "notes": "106r: two blind AI readers (A, B) with a shape chart, differences settled on the image by a third blind reader (C). 106v: one blind AI reader (H) and the lead agent (not blind), frozen before comparison, differences settled on the image; lines 10-12 checked by a further blind reader; lines 1-9 and 13 and 13 groups of 106r checked by a further blind reader (R5) on 5 Dec 2026: 567 of 580 values agree, after mapping codes that give the same value (SA and CX1 = r, Y2 and + = c) and R5's own code names. Details in NOTES.md. Length: sign tokens counted by scripts/decode.py (two circles side by side are one token; punctuation left out); 295 groups."
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of the time. A later pencil decipherment (hand and date unknown) over 106r lines 9-10 and one word of line 11."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "monoalphabetic"
+  ],
+  "summary": "A homophonic substitution in arbitrary symbols, a few figures and Greek-like letters, with homophones for vowels, one sign for et and one for con, pictorial code signs for persons and states, word division kept.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 36,
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": "unknown",
+   "kinds": [
+    "names",
+    "word parts"
+   ],
+   "unread_groups": 10
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "not applicable",
+  "word_division": "kept",
+  "notes": "distinct_symbols = codes in key/KEY_carpi1515.tsv. The 1513 letters write s as a figure 4; this 1515 letter writes it with a zigzag yogh (z) and uses 4 for a. Codes open: open: 2, 5, M1, M2, MD, X5; AR and ZZ identified from Walder's description only. tokens_open = sign tokens with no value in key/KEY_carpi1515.tsv (decryption_groups.tsv).",
+  "diacritics": {
+   "used": "unknown"
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Key: Anton Walder printed a reconstruction of Carpi's 1513 cipher (Geheime Post, 2015, Abb. 1, from the letter of 1 June 1513, RK Maximiliana 29-2-57). This letter: a later pencil decipherment over 106r lines 9-10 only. Wiesflecker, Kaiser Maximilian I., vol. 4 (1981) p. 583 cites the letter (as 21 Aug 1515) without a reading. Our gloss key was frozen and stamped (28 Nov 2026) before Walder's chapter was seen (3 Dec 2026); the 3-5 Dec transcription chart and readings were made after it, and the pictorial code signs are identified from his description. The pencil was seen by the lead agent before the first key was built.",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "published key",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Andrew Beling chose the target and set the rules (blind double transcription, frozen and stamped held-out tests, credit for printed work); no person checked the transcriptions, the key or the reading.",
+  "tools": [
+   "Python (scripts/build_key.py, scripts/decode.py, scripts/count.py, the frozen builders and scorers in verification/)",
+   "PIL (crops)",
+   "openssl ts (FreeTSA RFC 3161 stamps)"
+  ],
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "sessions": 6,
+  "first_date": "2026-11-28",
+  "last_date": "2026-12-06"
+ },
+ "solution": [
+  {
+   "date": "2026-10-29",
+   "kind": "access",
+   "what": "Upstream lead 886 (Carpi's reports from Rome, six letters 1513-1515) vetted from the AIS descriptions; 34-1-41 the only one without an interlinear decipherment.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-28",
+   "kind": "transcription",
+   "what": "Two blind AI readers transcribed 34-1-41 fol. 106r and the glossed sibling 33-2-3 (and 29-3-9); a third settled 149 differences on the image.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-28",
+   "kind": "key from source",
+   "technique": [
+    "EM alignment",
+    "plaintext matching"
+   ],
+   "what": "Round 1: key of 20 signs built by hard-EM alignment of the signs of 33-2-3 (Jan 1515) to its interlinear glosses of the time.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-28",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Round 1 held-out test on 29-3-9 (July 1513), frozen and stamped by FreeTSA 18:41:41 UTC: word-cover score 0.335 against a shuffled 99th percentile of 0.263 (1,000 shuffles); passed. The same key read 34-1-41 only weakly (0.303 against its own shuffled 99th percentile 0.342).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-28",
+   "kind": "key from source",
+   "technique": [
+    "EM alignment",
+    "plaintext matching"
+   ],
+   "what": "Round 2: key of 27 signs from the glosses of 33-2-3, 29-2-57 and 29-3-9 (blind double transcriptions, settled on the image).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-28",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Round 2 held-out test on 29-2-94 (24 June 1513), frozen and stamped 20:44:44 UTC: character similarity with the gloss 0.417 against a shuffled 99th percentile of 0.287; passed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-28",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "34-1-41 fol. 106r read with the round-2 key and 110 marked departures; the departures clustered on three merged shape codes.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "literature search",
+   "what": "Walder's 2015 chapter read: it reconstructs the cipher from the 1513 letter 29-2-57 (one of our key letters) and does not treat 34-1-41; his 2014 thesis not seen.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "transcription",
+   "what": "Round 3: fol. 106r re-transcribed blind by two readers with a finer shape chart; a third blind reader settled 86 differing groups. Round 4: fol. 106v (13 cipher lines) by a blind reader and the lead agent, frozen before comparison, settled on the image; lines 10-12 checked by a further blind reader.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "Both pages read as continuous Latin; an independent AI review of the 106r reading made nine corrections, all applied.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "literature search",
+   "what": "Pastor, Ulmann, Lanz, Sanuto XX-XXI, Treccani, HathiTrust and Google Books searched: no printed reading; Wiesflecker vol. 4 p. 583 cites the letter.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Cold check by an AI agent that built none of rounds 1-4: every script of the four rounds rerun twice from clean copies with identical output; both FreeTSA stamps verified; a further blind reader (R5) checked 106v lines 1-9 and 13 and 13 groups of 106r (567 of 580 values agree); the same agent then settled 106v 2.1 as b (versaremur).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "key from source",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Working key in the 1515 shape codes (scripts/build_key.py): 20 values from the gloss key (rebuilt byte-identical), 12 from legible words of the pencil decipherment, 4 from this letter; it gives 12 of the 14 legible pencil words exactly and every letter of the round-4 decode.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 1558 tokens, 38 types, la-letters order 4: reading -2.089 per letter; random keys -5.513 (z 5.9); key annealed onto shuffled ciphertext best -3.249 (mean -3.307, z 29.2); annealer on the real text -2.081. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "verification",
+   "what": "Second cold check by an AI agent that built no part of the package: the new scripts rerun twice (byte-identical output), the reading recounted independently (same totals), 106v 2.1 checked on the image; eight fixes of wording, citations and small files applied.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-05",
+   "model": "la-letters",
+   "file": "validation.tsv",
+   "tokens": 1558,
+   "types": 38,
+   "tokens_per_type": 41.0,
+   "score": -2.089,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -5.513,
+     "sd": 0.576,
+     "max": -4.197,
+     "z": 5.9,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.307,
+     "sd": 0.042,
+     "max": -3.249,
+     "z": 29.2,
+     "p": 0.1429
+    }
+   },
+   "power": -2.081,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.089; polyphony 0.0; 22 unread tokens left out; annealer on the real text from random keys reached -2.081"
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key recovered from the interlinear glosses of the time on Carpi's letters 33-2-3, 29-2-57 and 29-3-9 (two held-out tests passed, 28 Nov 2026) and completed from legible words of the later pencil decipherment of 106r lines 9-10; it agrees with Walder's 2015 reconstruction of the 1513 cipher except for z = s, the plain cross and the triangle with a stem.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "first_break": false,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "scripts/count.py over reading/reading_carpi1515.md: 271 of 295 words read strictly (0.919); unread code and figure groups (10), pictorial code signs identified from print only (2) and words with a departure or a supplied letter (12) counted as holes.",
+  "fraction_read": 0.919,
+  "codes_open": {
+   "open": 6,
+   "total": 8,
+   "tokens_open": 22
+  },
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-06",
+    "note": "Andrew Beling, with AI agents: key rebuilt from the glosses of Carpi's 1513-1515 letters, two frozen held-out tests passed (28 Nov 2026), and the first reading of the cipher passage of 31 Aug 1515 on both pages.",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1327"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "date": "2026-12-05",
+    "note": "Andrew Beling, with AI agents: blind double transcriptions of 34-1-41 and of the glossed letters 33-2-3, 29-2-57, 29-2-94 and 29-3-9, settled on the images.",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1327"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1513-1515",
+    "note": "The interlinear decipherments of the time on Carpi's letters 33-2-3 (Jan 1515), 29-2-57 (1 June 1513) and 29-3-9 (July 1513), the source of the gloss key; 29-2-94 (24 June 1513) the held-out reference."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "Not of the time: a later pencil decipherment (hand and date unknown) over fol. 106r lines 9-10 and 'con' over line 11 of this letter; 12 values of the working key rest on it.",
+    "published": false,
+    "covers": "fol. 106r lines 9-10"
+   },
+   {
+    "who": "walder",
+    "role": "key or decipherment used",
+    "date": "2015",
+    "note": "Anton Walder, Geheime Post (2015) Abb. 1: reconstruction of the 1513 cipher from 29-2-57; cited, not copied. Used after our gloss key was frozen, to split shape classes in the 1515 transcription chart and to identify the arrow (Pope), the wavy strokes (Venice) and the Virgo-like sign (King of Aragon?).",
+    "source": "https://doi.org/10.3790/978-3-428-54417-2",
+    "published": true
+   }
+  ],
+  "gaps": [
+   {
+    "item": "figure and code groups 2 5, 2, M1, MD, X5 (106r 9.2, 15.8 in part; 106v 10.10, 10.11, 11.8 in part, 11.10, 12.6, 13.8)",
+    "blocker": "open-codes",
+    "detail": "each occurs one to five times; '2 5' opens and closes the passage and may be a marker; Walder's thesis sign inventory (pp. 83-86) may value them"
+   },
+   {
+    "item": "pictorial signs AR (Pope), ZZ (Venice), M2 (King of Aragon?) at 106r 15.10, 106v 2.9, 10.13, 12.8",
+    "blocker": "open-codes",
+    "detail": "identified only from Walder's description of the 1513 cipher, not from a gloss we hold"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "34-1-41",
+    "label": "31 Aug 1515, fol. 106r l. 9 - 106v l. 13",
+    "transcription": [
+     "transcription/106r_settled.tsv",
+     "transcription/106v_settled.tsv"
+    ],
+    "decryption": "decryption_carpi1515.txt",
+    "reading": "reading/reading_carpi1515.md",
+    "translation": "translation/34-1-41.md",
+    "language": "la",
+    "state": "read in part",
+    "read_share": 0.919,
+    "cipher_words": 295,
+    "holes": 24,
+    "summary": "Carpi explains to Maximilian why Leo X delays publishing the league against France in August 1515: he fears the French, who are already crossing the Alps with their king, doubts the Swiss and the Spanish, pays in secret rather than declaring himself, and swears never to separate himself from the Emperor; Carpi will press for publication.",
+    "note": "holes = 10 unread code or figure groups + 2 code signs identified from Walder's description + 12 words with a departure or supplied letter.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 17)",
+     "date": "2026-12-05",
+     "reader_kind": "model",
+     "note": "Read as Latin sentences against reading/reading_carpi1515.md and translation/34-1-41.md: continuous, coherent diplomatic Latin (the Pope's hesitation over publishing the league against France, fear of the French and doubt of the Swiss and Spanish, secret payments, the oath not to separate from the Emperor), which fits the clear text on both sides of the cipher. Grade B, not A: 24 of 295 words are holes (10 unread code groups, 2 pictorial signs identified from print, 12 words with a departure or supplied letter), the three pictorial identifications rest on Walder's description, and the shape-decode sentence score is low (29% clean) because the key's circle-run order and its marked departures are settled by sense. The transcription and key are not checked by a person. Recorded here as a sentence read of the reading file, not a re-measurement on the images."
+    }
+   }
+  ],
+  "key_file": [
+   "key/KEY_carpi1515.tsv",
+   "key/gloss_key_r2.tsv"
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+[
+ {
+  "id": 2746,
+  "what": "Vetting block wrong on the key and on Tomokiyo: a 1557 key for this very volume is published (Tomokiyo, Cryptiana 'Danzay's Ciphers', 22 Feb 2026, section 'An Earlier Cipher (1557)'), three of its four cipher letters carry contemporary decipherments, and the fourth (f. 35) was read by Ryan Turner with Tomokiyo's key. The 1574 Danzay cipher is Ryabov 2025 (Quaestio Rossica 13/4, pp. 1487-1508), a different, later cipher.",
+  "fields": {
+   "vetting.key_check": "Key published: Tomokiyo, Cryptiana, https://cryptiana.web.fc2.com/code/danzay.htm, section 'An Earlier Cipher (1557)' (first posted 22 Feb 2026), reconstructed from this volume. Contemporary decipherments in the volume: f. 16 letter 'deciphered in separate sheets', f. 24 and f. 30 'deciphered in the margin' (Tomokiyo); marginal decipherment seen on Gallica view 62 (f. 47), 24 Nov 2026.",
+   "vetting.prior_art.tomokiyo": "Cryptiana 'Danzay's Ciphers' names fr. 20140 ff. 16, 24, 30, 35 (Jan 1557) and prints the reconstructed 1557 key; the 1574 cipher (BnF fr. 4736 f. 87) is Ryabov's (unsolved.htm: 'In 2025, this was solved by Sergey Ryabov').",
+   "vetting.prior_art.literature": "Ryabov, S. (2025), 'Secrets of the Foreign Policy of the Last Valois in Northern Europe: The Diplomatic Cipher of Charles de Danzay', Quaestio Rossica 13(4), pp. 1487-1508, doi:10.15826/qr.2025.4.1034 (1574-1578 cipher). Ryan Turner, github NoAutopilot/cipher-lab, ciphers/fr20140-danzay-1557/AUDIT.md (f. 35 read with Tomokiyo's key, 24 Sept 2026).",
+   "verdict": "suggest: not open (key known, largely deciphered at the time); maintainer's call"
+  },
+  "seen": "Tomokiyo pages fetched 2 Dec 2026; Turner AUDIT.md fetched 2 Dec 2026; Gallica views 36 and 62 at 1,500 px on 24 Nov 2026"
+ },
+ {
+  "id": "excluded DECODE 2787 / CATALOGUE.md line 15",
+  "what": "Villeroi to Henry III, 8 Sept 1577 is credited to Ryabov; Tomokiyo (unsolved.htm, 'Villeroi to Henry III (1577) Solved') says 'In 2022, George Lasry solved it'. Ryabov 2025 is the Danzay 1574 entry next to it. Already flagged in research/cryptoole/triage_A.json item FR1577-2.",
+  "fields": {
+   "research/catalogue_harvest/decode/excluded.json reason": "Villeroi to Henry III, 1577: solved by George Lasry in 2022 (Tomokiyo, Unsolved Historical Ciphers).",
+   "CATALOGUE.md intro": "Villeroi 1577 by Lasry"
+  }
+ },
+ {
+  "id": 496,
+  "what": "42-1-9-2 (fol. 451, AIS ID 4697526), the 'clear Italian' item of issue #175, is the clear text of the cipher 42-1-9-3 (fol. 452), in the same hand. One cipher page of 15 lines, not two; plaintext Italian with Latin cover words; 'H. Moronus' is a later pencil note.",
+  "fields": {
+   "title": "Cipher instruction in Italian with Latin cover words, undated (docket 22 March), with its clear text on the slip 42-1-9-2 (RK Maximiliana 42-1-9-3)",
+   "language": "Italian (cover words Latin)",
+   "folio_note": "fol. 452: one page, 15 lines of cipher; verso blank apart from show-through and the docket '22 Martij'. fol. 451 (42-1-9-2): the clear text, 12 lines, right edge torn.",
+   "status_append": "Code Breaking project (Malcolm McBratney, with Claude), 24-25 Nov 2026: fol. 451 aligns with fol. 452 word for word wherever both survive (place names as Latin cover words: silua = Modena, formosus = Regio, fallax = Parma, juxta = Piasenza). A key from cipher lines 1-11 applied once to lines 12-15 scored 58.6% (judged; second pass 61.0%): under the 65% line, not filed. Transcription of fol. 451: research/vetting_2026-12-02_mcbratney_loose_ends/moronus496_fol451_clear_tx.txt. Writer and addressee not settled.",
+   "vetting.key_check": "No key held; the plaintext is on the neighbouring slip 42-1-9-2."
+  },
+  "seen": "AIS images of 42-1-9-2 and 42-1-9-3, 24 Nov 2026 (AI agent; no person)"
+ },
+ {
+  "id": 2554,
+  "what": "Key held: Gabbrielli key 21 (ASF Dieci di Balia key volume 1, Ilardi reel 58 frame 58-25, Yale Dataverse doi:10.60600/YU/XKVOWE, CC0) is the key of Capponi family A (glossed docs 6, 13; bare doc 8).",
+  "fields": {
+   "vetting.key_held": "Gabbrielli key 21 (frame 58-25; 1486, filze 36-37). Matches the key rebuilt independently from the glosses of docs 3 and 6: 25 of 37 signs same, 3 same letter, 1 not comparable, 8 ours only, 0 contradictions (by eye, one model session). A decode of doc 8 with the rebuilt key scored 54.3% strict (591/1,088, separate judge, 14 Nov 2026): not read."
+  }
+ },
+ {
+  "id": [
+   2555,
+   2556
+  ],
+  "what": "Probable key held: Gabbrielli key 24 'Capponius Petrus' (frame 58-28; 1486, filza 37) fits docs 10 and 12 (script D): 2,210 of 2,980 tokens (74.2%) valued, 0 of 200 shuffled-value keys reach its 4-gram score. No separate judge, no held-out test.",
+  "fields": {
+   "vetting.key_held": "Probably Gabbrielli key 24 (frame 58-28), untested by a judge."
+  }
+ },
+ {
+  "id": 2557,
+  "what": "Doc 14 (script L) does not read with key 24 (36.2% covered) or key 22 by shape; no key known.",
+  "fields": {}
+ },
+ {
+  "id": "lead 1564",
+  "what": "Location already corrected 1 Dec 2026 (issue #1125). Addition: the Muzio household key (targets/muzio1550/key.tsv) does not read the 8 May 1555 digits: 65 of 115 digits valued, no Italian, 2,808 and 2,785 of 5,000 shuffles score as well or better. Our digit count is 115 against 123 in #1125; not reconciled.",
+  "fields": {
+   "status_append": "Muzio key tested 24 Nov 2026 (Code Breaking project, frozen transcription research/vetting_2026-12-02_mcbratney_loose_ends/gosellini1564_cc12v-13r_digits.tsv): does not read; another system."
+  }
+ }
+]

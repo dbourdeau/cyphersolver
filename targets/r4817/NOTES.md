@@ -41,6 +41,15 @@ Targeted searches of Tomokiyo/cryptiana for Speculum, Rosicrucian, Mögling and 
 
 The two crosses in OFFEN are adjacent F signs, not an FF code. Raw output UOM retains the shared U/V value. No nulls, homophones, nomenclator or transposition is required. Alphabet letters outside the 19 attested signs are unknown.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py r4817` apply key.json to `transcription.txt` (decode.py's rule: one sign,
+one value) and compare it with the "Conservative reading" of `READING.md`, the five lines as one run (the reading is
+printed as prose). The editor's gloss "[wohl: Gefäß]" is dropped; U and V share one sign, so *vom* is the key's UOM.
+All 79 signs and all 19 words of the reading are the key's output (100%); there was nothing to mark and no bracket
+was added. The kept anomaly *Gefae* is the key's own output. The "Normalized German" (*Ofen*, *Waage*, *Gefä[ß]*) is
+a modernised version and is not compared.
+
 ## Remaining gaps
 
 - **GEFAE, line 3 sign 8:** E is the reproducible key output; S/ß is the likely intended character, grade M. This is a textual discrepancy, not an unassigned cipher sign. No second copy or original key was found to prove the intended spelling. A copying/enciphering error remains conjectural.

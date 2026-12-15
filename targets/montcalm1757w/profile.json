@@ -164,7 +164,16 @@
     {"date": "2026-11-14", "kind": "sibling key", "technique": ["beam/DP decoding", "key matching"], "what": "Siblings: the OCR of every frame of LAC reels C-12577 to C-12579 (SHD GR A1, 1756-59) searched again (looser figure-line scan, 'chiffr', 'sic pro'); hits checked by eye. No code W text beyond the four known sibling letters and no bare W passage. Found: d'Argenson's minute of March 1756 sending Montcalm 'un chiffre' (C-12577 frame 0276) and Montcalm's letter of 12 Apr 1759 (A1 3540 piece 40, C-12579 frame 0861) whose copy gives the cipher passages in clear between brackets, no figures. The 1757 index aligned with the period decipherment of the siblings: 9 May 1758 502 of 526 indexed groups same value; 3 Nov 1756 19 of 20; 9 Sep 1758 36 of 37; Levis 10 Nov 1759 p.307 65 of 93. 52 new group values in key/W_sibling_values.tsv (separate table).", "result": "partial"},
     {"date": "2026-11-14", "kind": "sibling key", "technique": ["key matching", "statistical test"], "what": "Known keys: code W (370 groups) compared with the French code tables of 1755-1760 in the repository (montcalm1758i sheet e001295272, Vaudreuil sheet e001295274, kerlerec1759, orvilliers1759 K3 and K4, affry1757 M, X, B, U), exact agreement on shared numbers against 200 shuffles: 0, 0, 0, 0, 0, 1, 0, 1, 1; shuffled maxima 2-3. None is W.", "result": "failed"},
     {"date": "2026-11-14", "kind": "literature search", "technique": ["other"], "what": "Print: RAPQ 1924-25, 1925-26, 1926-27 (Internet Archive rapport02queb_0, rapport03queb_0, rapport04queb_0), Casgrain's Levis collection I-XII and Montcalm et Levis (1891) searched with whitespace normalised for phrases of both declared units; every hit read; none prints the 4 Nov 1757 cipher passages or the defence sheet.", "result": "failed"},
-    {"date": "2026-11-14", "kind": "verification", "technique": ["other"], "what": "Retry: p.506 group after 654 and p.518 group 2?5 looked at again on the full-size LAC frames 0526 and 0538; neither settled (670/690; 235 most likely to this reader but 235 = com elsewhere); withheld. The siblings settle the 63-for-s conflict on p.517 as a slip (63 = vivres five times, 83 = s eight times in May 1758) and support the copyist's 'sic pro 159 = une'.", "result": "partial"}
+    {"date": "2026-11-14", "kind": "verification", "technique": ["other"], "what": "Retry: p.506 group after 654 and p.518 group 2?5 looked at again on the full-size LAC frames 0526 and 0538; neither settled (670/690; 235 most likely to this reader but 235 = com elsewhere); withheld. The siblings settle the 63-for-s conflict on p.517 as a slip (63 = vivres five times, 83 = s eight times in May 1758) and support the copyist's 'sic pro 159 = une'.", "result": "partial"},
+    {"date": "2026-12-03", "kind": "transcription", "technique": ["other"], "what": "Levis to Berryer, 10 Nov 1759 (ANOM COL F3 15; LAC copy C-10523 pp. 307-318): figures transcribed blind by two AI readers, 178 lines and 1,454 groups each, 1,269 identical; 169 of 185 differences were one looped glyph, read as 5 by rule (the copyist's form in '15 Octobre' and '500 hommes'); of the other 16, 15 settled on the image and one (309.3.6, 757 or 737) marked uncertain after the test; 8 groups left uncertain (support/levis1759/transcriptions/).", "result": "worked"},
+    {"date": "2026-12-03", "kind": "verification", "technique": ["other"], "what": "Registered held-out test (FreeTSA stamp 06:29:02 UTC, 3 Dec 2026): the unchanged 1757 index on Levis pp. 308-317 (p. 318 has no French under its figures), page-by-page difflib ratio of the decode against the French under the figures, pass mark 0.55 and best control + 0.20, 1000 shuffled controls. One run: 0.2997, best control 0.2458: failed. Cause found after the run: from p. 308 the French under the figures runs ahead of them by more than a page. Post hoc (chosen after the failure, not a pass): the pages scored as one text give 0.639, shuffled best 0.195.", "result": "failed"},
+    {"date": "2026-12-03", "kind": "key from source", "technique": ["beam/DP decoding"], "what": "Whole-letter banded DP alignment of the Levis figures with the French over them, seeded with the 1757 index; values kept only between two 1757 groups that match the French. Of 166 groups not in the 1757 index, 62 get a value (14 with several witnesses, 48 single), 2 are in conflict with the 1756-58 sibling values; key/W_v2_levis1759.tsv. Added after the test and not covered by it.", "result": "partial"},
+    {"date": "2026-12-03", "kind": "reading", "technique": ["other"], "what": "Copy p. 308 l. 13 group 4 to p. 310 l. 5 group 2 (200 groups): the figures decode with the 1757 index to a passage on Vaudreuil that the French over them does not render; on the original (ANOM F3 15, viewer image 645, seen at screen resolution) the clerk's interlinear French over these lines is also the letterbook text. Decoded in part (177 of 200 groups valued); two readings by AI agents, the second blind, agree on the core and differ in several clauses; not settled (support/levis1759/PASSAGE_308-310.md).", "result": "partial"},
+    {"date": "2026-12-03", "kind": "sibling key", "technique": ["other"], "what": "Levis papers on Heritage (LAC MG18 K8, reels C-362 to C-365 and C-929, 4,155 frames) paged for cipher: only three Marine letters to Montcalm in code I (C-363 frames 768-773, 799-801), printed by Casgrain III; no further code W text.", "result": "ruled out"},
+    {"date": "2026-12-03", "kind": "transcription", "technique": ["other"], "what": "The 200-group Vaudreuil passage on the ANOM original (F3 15 p. 373, viewer image 645, full-resolution IIIF tiles): fresh blind AI reader C (no key, no reading, no LAC transcription seen) transcribed the 19 figure lines (222 groups); every group settled on the image by the reading agent, who knew the key and the copy's reading. The LAC copy differs from the settled original in 6 groups (5 read as 4 three times, open 3 as 0 twice, 8 as 6 once); the original settles 2 groups the copy left uncertain; 3 digits unsettled (support/levis1759/original_2026-12-03/).", "result": "worked"},
+    {"date": "2026-12-03", "kind": "reading", "technique": ["other"], "what": "Code W v2 frozen (1757 index + key/W_v2_levis1759.tsv; FreeTSA 11:41:07 UTC) before the original was opened; decode of the settled original figures: 178 of 200 groups valued. Group-by-group reading: 156 of 200 (0.78) read with their value unchanged, 8 as spelling or sound variants, 12 read otherwise, 20 supplied, 4 not read. The valued groups spell Levis's judgement of Vaudreuil (good relations; good intentions, no talent for war, little reach of mind). Decoded in part, not read; no person has checked.", "result": "partial"},
+    {"date": "2026-12-03", "kind": "literature search", "technique": ["other"], "what": "Print check for the passage: Casgrain I-XII (every Levis letter of Nov-Dec 1759 in vol. II), Montcalm et Levis (1891, 1898), the 1887 and 1899 calendars, RAPQ 1920-42, NYCD X, Doughty, DCB, Internet Archive full text: not found; no clear crib for its critical clauses; nearest print is Bougainville's cipher 'M. de Vaudreuil, connu sans talent' (18 Mar 1759, Casgrain III p. 104). RAPQ after 1942, Google Books and Gallica not searched.", "result": "failed"},
+    {"date": "2026-12-03", "kind": "verification", "technique": ["other"], "what": "Integration of PR #1220 (Claude, AI agent, for Daniel Bourdeau, maintainer review round 5): merged as sent. Checked: support/levis1759/run_all.py reproduces the registered result (0.2997, failed against 0.55) and the post hoc 0.639 and leaves tracked files unchanged; the passage statuses in original_2026-12-03/reading_annotation.txt count 156 U, 8 P, 12 D, 20 S, 2 X, 2 Q (the 4 not read are the X and Q groups), as stated; the declared units 179 and 180, their readings and key/W_1757_attestations.tsv are unchanged. Fixup: Andrew Beling's credit for this follow-up added with the PR as source. The page docs/montcalm1757w.html needs re-review against the new NOTES section.", "result": "worked"}
   ],
   "outcome": {
     "class": "read in part",
@@ -182,6 +191,13 @@
         "note": "Andrew Beling, with AI agents; partial code reconstruction, transcription and qualified reading, not a ciphertext-only solution."
       },
       {
+        "who": "ajbeling",
+        "role": "key corrected",
+        "note": "Andrew Beling, with AI agents: Lévis to Berryer, 10 Nov 1759 (support/levis1759/): the 1,454 figure groups transcribed blind twice, a registered held-out test of the 1757 index (failed, a fault of the measure), code W additions (key/W_v2_levis1759.tsv), and the 200-group passage on Vaudreuil decoded in part on the ANOM original",
+        "date": "2026-12-03",
+        "source": "PR #1220 (dbourdeau/cyphersolver)"
+      },
+      {
         "who": "contemporary",
         "role": "key or decipherment used",
         "note": "Anonymous period clerks: the French interlinear decipherment, copied for the Public Archives of Canada (LAC C-12578).",
@@ -191,6 +207,17 @@
         "who": "hrcasgrain",
         "role": "pointer",
         "note": "Collection des manuscrits du maréchal de Lévis III (1890), p. 64: Paulmy to Montcalm, 10 April 1757, sending a 'petit chiffre' for a private correspondence; whether that is code W is uncertain (W is in the ordinary dispatches and already in use in Nov 1756). Volumes I-XII searched for earlier printing of these passages, none found in the OCR."
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "Lévis to Berryer, 10 Nov 1759 (support/levis1759/): the ministry clerk's French written over the figure lines, copied for the Public Archives of Canada (LAC C-10523); it renders the clear despatch, used as adjacent plaintext for the code W additions.",
+        "date": "1759"
+      },
+      {
+        "who": "hrcasgrain",
+        "role": "pointer",
+        "note": "Lettres du chevalier de Lévis (1889), pp. 239-249: the letterbook text of the 1 Nov 1759 despatch to Belle-Isle (\"Semblable lettre à M. Berryer\"), the known plaintext of the Lévis letter of 10 Nov 1759."
       }
     ],
     "contribution": [
@@ -249,6 +276,11 @@
         "item": "Conflicting 1757 values, chiefly 63 over 's' where 'vivres' is usual",
         "blocker": "open-codes",
         "detail": "Copy slip or enciphering slip cannot be told apart without the original key or letters; kept as an observation, not a homophone."
+      },
+      {
+        "item": "A clean held-out test of the code W additions (key/W_v2_levis1759.tsv)",
+        "blocker": "needs-physical-access",
+        "detail": "Needs code W figures the table has never seen: Montcalm's letters at Vincennes, SHD GR A1 3498 (23 Feb 1758, memoir on the limits) and GR A1 3540 (12 Apr 1759, piece 40), not found online. The registered test on Lévis 1759 failed (0.2997 against 0.55; NOTES, follow-up of 3 December 2026)."
       }
     ],
     "first_break": "unpublished prior",

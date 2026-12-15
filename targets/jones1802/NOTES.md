@@ -1,6 +1,6 @@
 # Harford Jones's Baghdad code, 1798-1802 (IOR/L/PS/9/76/49, 51, 212, 217)
 
-Status: in progress
+Status: written up 8 Dec 2026 (docs/jones1802.html), read in part: the 1802 letters 260 of 269 code words as written (0.967; after the manuscript check of 8 Dec 2026, see the last section); /212 204 of 210 (0.971), /217 alone 56 of 59 (0.949), under 95%: the three /217 holes are the coder's slips in whole-word groups, seen on the manuscript. Key recovered (Entick's New Spelling Dictionary).
 
 British Library India Office Records, Political and Secret, IOR/L/PS/9/76: papers of Harford Jones, East India
 Company Resident at Baghdad. Free IIIF images on the Qatar Digital Library (found by the QDL sweep,
@@ -134,12 +134,22 @@ He also reports:
   which one arrives at Erzeroum to be escorted, so both are graded L.
 - Work stopped here at the user's request (29 Oct 2026): the session turned to logging the sweep.
 
+## Transcription doubts
+
+"image" below means the manuscript (Qatar Digital Library IIIF images, opened in Chrome on 8 Dec 2026 after the Cloudflare check passed on its own, region crops viewed at full resolution, one reader who knew the proposed values, not blind) and, where said, the Entick page image (Internet Archive).
+
+- 188,31 (/212 f. 1r, heading line 3, "received the 6th ...") - read: January (188,31); checked: image (manuscript: two looped 8s, 188, Entick p. 188 line 31 January), decode, transcription (first transcription and R1 read 188, R2 and R3 180, corrected to 188 in ct_212_reread.txt). Resolved.
+- 106,71 (/212 f. 3v line 23) - read: Difficultly (106,71, line); checked: image (manuscript: middle 0 heavily inked, the same 1-0-6 as the clear 106,71 of f. 3r line 5), decode, transcription (both blind readers read 166,71 Glaver, corrected to 106,71 in ct_212_reread.txt). Resolved.
+- 237,18 and 295,2 ing (/212 f. 3v line 22, f. 3r line 5) - read: Messenger, procuring (column b counted from its own top: 237,57 and 295,41); checked: image (manuscript: both groups written as transcribed), decode (Entick pp. 237, 295 viewed, column b line 18 is Messenger, line 2 Procure). Resolved as read (basis `column`, final.py).
+- 221,15 (/217 heading) and 221,25 (/212 heading) - read: letter (context); checked: image (manuscript: 221,15 and 221,25 written so, Entick p. 221: Letter is 221,5, 221,15 Level, 221,25 Levigate), decode. Unresolved: coder's group, kept as holes.
+- 249,61 (/217), 160,73, 387,24 (/212) - read: name, function, to (one line off); checked: image (manuscript: written so, Entick p. 249 viewed, 160 and 387 from entick_lines.tsv), decode. Unresolved: coder's slips in whole-word groups, kept as holes.
+- 138,31 d (/217), 156,57, 394,33, 160,30 (/212) - read: exiled, fortnight, troop, General (one figure off); checked: image (manuscript: written so, the digits clear, Entick pp. 138, 156 viewed, 394 and 160/164 from entick_lines.tsv), decode, transcription (blind re-read for /212). Unresolved: coder's slips in whole-word groups, kept as holes.
+- all figures of /217 (ct_217.txt) - read: as transcribed 29 Oct 2026; checked: image (manuscript ff. 1r and 1v compared group by group on 8 Dec 2026, every group as transcribed, not blind), decode (56 of 59 words read as written). Resolved.
+
 ## Remaining gaps
 
-- 212/217 groups with only an M or L value (57 tokens) and 6 open tokens (443,48 x3, 48,75,3, 239,69, 53,36) - blocker: open-codes; workable from context, set aside on 29 Oct 2026 when the session turned to logging the QDL sweep
-- The `,2` function-word groups (homophones or a rule) - blocker: open-codes; untested
-- Name groups 442,55 / 442,56 (which Catholicos) - blocker: open-codes; the two letters conflict, needs a history of the 1801-02 succession
-- Transcription doubts (/49 superscript over `187,3`, blotted `179,7`; /217 `213,7` vs `213,8`; /212 SGUSGEG after DERBEND) - blocker: open-codes; re-read at higher zoom
+(Revised 8 Dec 2026 after the manuscript check; the 29 Oct list is answered in the section "8 Dec 2026: the remaining pages and the no-sense words".)
+- /217 221,15 (letter), 249,61 (name), 138,31 d (exiled) and /212 221,25, 160,73, 387,24, 156,57, 394,33, 160,30: each word is certain or near-certain from the page and the sentence, and each group is written so on the manuscript (seen 8 Dec 2026), so it is the coder's slip; a whole-word group is not emended (README, one-digit rule) - blocker: no-key-material; no other copy or clear version of the two letters exists (siblings /211, /213, /214, /243, /244, /274 opened 29 Oct 2026), so nothing can settle the coder's intended group
 
 ## Escalation
 
@@ -149,6 +159,9 @@ He also reports:
 - [x] print: web search 29 Oct 2026 found no edition or study of these letters or of Jones's cipher.
 - [x] key-rebuild: proposals.tsv, 98 groups bracketed by page and context, graded H/M/L.
 - [x] retry: apply.py --retry, 91% at grade H or better; validation underdetermined.
+- [x] key-rebuild (8 Dec 2026): the 14 Entick pages /217 uses counted on the images; every no-sense word of /212 and /217 checked on its page (final.py, entick_lines_20261208.tsv).
+- [x] retry (8 Dec 2026): final.py, 257 of 269 cipher words read as written (0.955); 268 with the proposed values.
+- [x] retry (8 Dec 2026, manuscript): every open group and all of /217 checked on the QDL images; 188,31 and 106,71 confirmed/corrected, 237,18 and 295,2 read by column-b counting; 260 of 269 (0.967), /217 56 of 59.
 
 ## Files
 
@@ -386,3 +399,72 @@ as they were.
   identification of Jones's book. Cryptiana's book-code page describes Entick used as a code book by John Jay, Arthur
   Lee, Francis Dana, Aaron Burr (page and line, a mark for the second column) and the British army; nothing for Jones.
   Other Cryptiana pages and the Qatar Digital Library catalogue notes were not searched.
+
+## 8 Dec 2026: the remaining pages and the no-sense words
+
+Claude Code session (Sonnet 5.5). Files: `entick_lines_20261208.tsv` (lines counted by eye on the page images, one
+counter, not blind; every column read to its last line and its total checked, 39 on every page used), `final.py`
+(resolution table with the evidence of each word; writes `reading_212_final.txt`, `reading_217_final.txt`,
+`cipher_words_212_final.tsv`, `cipher_words_217_final.tsv`), `hocr_lines.py`, `linecount.py`, `crop.py` (working
+aids; `linecount.py`'s automatic counter did not reach agreement with the blind counts and was not used for any value).
+Page images in `img/` (git-ignored), from the Internet Archive zip by curl.
+
+- **Same setting 1795-1800.** Page 221 of the 1795, 1796, 1798 and 1800 copies is the same setting line for line
+  (1793 differs). Which of these Jones's office had does not matter for the reading.
+- **/217's 14 uncounted pages, all read:** 96,75 December; 145,56 February; 337,65 Send ("I had the honor to send you
+  a messenger"); 257,44 Obtain (x2); 320,8 Return; 210,10 Join; 361,65 Station (v.); 226,22 Lost; 219,78 Leg (last line
+  of the page); 165,76 Gilt; 168,42 Golden; 44,38 Bribe ("he took a bribe of 400 Tomans"); 78,19 Consider; 27,22
+  Authorize. The last two replace this folder's proposals convey/by, and 139,13 Expence is then right as written:
+  "whenever I obtain any intelligence I consider authorize[d] the expence".
+- **50,66 Can is Khan** by sound, eight times (/212 six, /217 two), always for the Khan of Erivan. The book has "Cham or Chan, the sovereign
+  prince of Tartary" (p. 57, viewed); the coder did not use it. Counted read.
+- **433,25 Where** reads as written ("carry these people where I may think proper").
+- **188,31 January**: page 188 line 31 is January. The first transcription (29 Oct) and blind reader R1 read 188;
+  R2 and R3 read 180 (Heresy). Counted read from 188,31, to confirm on the scan.
+- **One line off** (the coder's slip, as the 8 one-line slips in /49 against /51): 160,73 Fun for 160,74 Function
+  ("exercises the function of patriarch"); 387,24 Toad for 387,23 To; 249,61 Nameless for 249,60 Name ("the name of
+  the commander"); 106,71 Difficultly for 106,72 Difficulty (106,71 also stands for difficulty on 3r line 5).
+- **One figure read otherwise**: 138,31 d (Exhorter) for 138,37 d Exile ("David the exiled patriarch"); 156,57
+  (Fortunateness) for 156,51 Fortnight ("every week or fortnight"); 394,33 (Trode) for 394,37 Troop, the troops group
+  of both letters; 160,30 (Fugitive) for 164,30 General, the General group of both letters; 295,2 ing (Procacious) for
+  295,41 ing Procure ("no difficulty in procuring messenger"). The 1/7 and 3/7 pairs recur; /217's digits were never
+  re-read.
+- **Context only**: 221,15 (/217) and 221,25 (/212) in the heading "Translation ad Sensum of a letter", where Letter is
+  221,5. Not explained.
+- **Open**: /212 237,18 Mercifully, in "I must beg of you to treat the [...] very handsomely". Messenger is 237,57 =
+  column b line 18; Merchant is 237,13.
+- **The I, U and second N codes** (187,63 Hypothetically, 398,16 Tyro, 249,45 Mythologist) sit 5, 1 and 3 lines above
+  the I, V and N headings (pp. 187, 398, 249 viewed). No rule found; their values come from the clear copy /51 and the
+  1802 names, so the names that use them are read.
+- **Read share** (cipher words; README Conventions; a whole-word group is not emended without the image, so the
+  one-line, one-figure and context words are holes): /212 201 of 210 (0.957), /217 56 of 59 (0.949), the two 1802
+  letters together 257 of 269 (0.955). With the proposed values 268 of 269 (0.996).
+- **Names.** With the name-page count (442,55 Daniel, 442,56 David) /217 agrees with the history as usually told
+  (David paid the Khan of Erivan and held Etchmiadzin; Daniel came by Erzeroum), while /212 reads the other way round
+  in every place. Not settled here; a reading of each group as written.
+- **Manuscript.** QDL showed Cloudflare's "verify you are human" check in Chrome; it was not passed. The figures
+  listed in Remaining gaps are what the scan has to settle.
+
+## 8 Dec 2026 (evening): the manuscript checked
+
+The QDL images opened in the Chrome tab (the Cloudflare check passed on its own this time; IIIF region crops, e.g.
+`iiif.qdl.qa/iiif/images/81055/vdc_100109378870.0x000001/IOR_L_PS_9_76_212_0006.jp2/pct:3,65,50,12/1100,/0/default.jpg`;
+nothing downloaded except screenshots). One reader, who knew the proposed values; not blind.
+
+- **/217**, ff. 1r and 1v, compared group by group with ct_217.txt: every group as transcribed. 221,15, 249,61 and
+  138,31 d are written so (the coder's).
+- **/212**: 221,25, 160,73 (f. 1v line 28), 156,57 (f. 2v line 25), 387,24 and 394,33 (f. 3r), 160,30 and 237,18 (f. 3v)
+  are written as transcribed. 188,31 (f. 1r line 3) has two looped 8s: January, as first transcribed. 106,71 at f. 3v
+  line 23: the middle 0 is heavily inked, the same 1-0-6 as the clear 106,71 at f. 3r line 5; the blind 166,71 was a
+  misreading. Both corrected in ct_212_reread.txt; entick.py and final.py re-run. 295,2 ing (f. 3r line 5) is 295 (ct_212.txt
+  had 205), as the blind re-read had it.
+- **Column-b counting.** Trying "line n of column b" (page line n+39) on every open group with n <= 39 (8 groups) gives
+  two exact fits and no other: 237,18 -> 237,57 Messenger ("I must beg of you to treat the messenger very handsomely")
+  and 295,2 ing -> 295,41 Procure ("I find no difficultly in procuring messenger"). Found after the tests; the coder
+  counts down the page everywhere else, and /217 writes Messenger 237,57. Counted as read (basis `column`): the group is
+  read as written, under a second way of addressing the line, not emended.
+- **Read share** (final.py): /212 204 of 210 (0.971), /217 56 of 59 (0.949), together 260 of 269 (0.967); with the
+  proposed values 269 of 269. /217 stays under 95%, so the target stays read in part; its three holes are the coder's
+  slips, seen on the image, in whole-word groups, which the one-digit rule does not cover.
+- Cipher snip for the page cut from the f. 1r view (docs/jones1802_ms217.jpg).
+

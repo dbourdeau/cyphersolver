@@ -1,0 +1,36 @@
+== blind run 1: slip words 50, blind words 56, unsolved code words 11
+   exact words in order: 27/50
+    replace ['che'] <-> ['ch']
+    replace ['il'] <-> ['{nc}']
+    replace ['saremo'] <-> ['sarem', 'a', 'sua']
+    insert [] <-> ['{nequaq}']
+    replace ['mi'] <-> ['ni']
+    replace ['adiuto', 'd', 'in', 'termini'] <-> ['aiuto', 'de', '{cesar}', '{prin}', '{mag}', 'term']
+    replace ['ala'] <-> ['a', 'la']
+    insert [] <-> ['{abonde}']
+    replace ['loco', 'de'] <-> ['locho', 'li']
+    replace ['il', 'duca', 'de', 'ferrara', 'per'] <-> ['{nc}', '{multum}', '{gayfas}']
+    replace ['e', 'da', 'SMTA'] <-> ['gio', '{petrus}', '{pastor}']
+    replace ['pratica', 'stringetela'] <-> ['praticha', 'stringe', 'tela']
+    replace ['aduisati', 'subito'] <-> ['auisatene', 'su']
+== blind run 2: slip words 50, blind words 56, unsolved code words 11
+   exact words in order: 27/50
+    replace ['il'] <-> ['{nc}']
+    replace ['saremo'] <-> ['sare', 'a', 'sua']
+    insert [] <-> ['{nequaq}']
+    replace ['mi'] <-> ['ni']
+    replace ['offeriati'] <-> ['o', 'riati']
+    replace ['adiuto', 'd', 'in', 'termini'] <-> ['aiuto', 'de', '{cesar}', '{prin}', '{mag}', 'te']
+    replace ['ala'] <-> ['alla']
+    insert [] <-> ['{abonde}']
+    replace ['loco', 'de'] <-> ['loch', 'lli']
+    replace ['il', 'duca', 'de', 'ferrara', 'per'] <-> ['{nc}', '{multum}', '{bayfas}']
+    replace ['e', 'da', 'SMTA'] <-> ['regio', '{petrus}', '{pastor}']
+    replace ['pratica', 'stringetela'] <-> ['praticha', 'stringe', 'tela']
+    replace ['aduisati', 'subito'] <-> ['auisatene', 'su']
+== run 1 vs run 2: 46 identical words in order (run 1 has 56, run 2 has 56)
+   unsolved code words run 1: ['{abonde}', '{cesar}', '{gayfas}', '{mag}', '{multum}', '{nc}', '{nc}', '{nequaq}', '{pastor}', '{petrus}', '{prin}']
+   unsolved code words run 2: ['{abonde}', '{bayfas}', '{cesar}', '{mag}', '{multum}', '{nc}', '{nc}', '{nequaq}', '{pastor}', '{petrus}', '{prin}']
+== run 2, every slip word classified: {'exact': 27, 'codeword': 9, 'spelling': 6, 'damage': 6, 'onesign': 1, 'textdiff': 1}
+   slip words spelled in legible letter signs: 35; read correctly (exact, spelling variant, or ni where the earlier slip transcription has mi): 34 (97.1%)
+   exact against the slip as read in this edition (ni in l. 8): 28/50

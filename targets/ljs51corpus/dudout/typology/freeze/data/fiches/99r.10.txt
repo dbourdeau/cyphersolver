@@ -1,0 +1,22 @@
+# UNITÉ 99r.10
+
+## Record chains_all.json : 99r.10
+- style: "angular numeral- and letter-like glyphs, one per rasm group (dotted letters share a sign): looped stroke (= lam), K (= alif), 2-hook (= ya'/ya hamza/alif maqsura), sin-hook (= nun), < (= dal/dhal), box with dot (= kaf), bracket-box (= ta'), single and double triangles (= sin, dad), 6-flag (= ra'/ha'/waw, look-alikes), J-hook (= waw), loop-bowl (= fa'), loop (= mim), 4-cross (= shin/zay/ta', look-alikes); divider = dotted alif stroke"
+- red_gloss: false
+- technique_note: "99r l.7-9 (introduction), transcribed exactly: وكتب له اسبغ الله ظلاله ببيتين نظمتهما ارتجالا خاطبت / بهما الصاحب تقي الدين ابن مراجل عند دخولنا / اسكندرية المحروسة ('and [I] wrote to him, may God make his shade ample, two verses I improvised, addressing with them al-Sahib Taqi al-Din Ibn Murajil, when we entered Alexandria the Protected'). The name is written ابن مراجل with an alif (Murajil; Ibn al-Murahhil/Murajjal not as written); no formula after it. 99v l.4: فحله وكتبه وارسله مع الذي كان معه وهو ('he solved it, wrote it out and sent it with the man who was with him, and it is'). 99v l.9-10 comment on the content (Alexander and Solomon as the two believing world-rulers)."
+- notes: "Clean; the 99v stain covers the top of l.1 without hiding signs."
+- fit_check: "fits exactly: 86 signs = 86 letters (hamza of لئن counted on its ya seat); 20 groups = 20 words, group by group. Read through: K = ا (شاد, هذا, اسكندر, الورى, الذي, كان, فانت, سليمان, الزمان x2, للشياطين), looped stroke = ل (لئن, الثغر, الورى, وفضله, الذي, يملك, سليمان, الزمان, وليته, فلم, للشياطين x2, مسلك), sin-hook = ن (لئن, اسكندر, كان, فانت, سليمان, الزمان, للشياطين), box with dot = ك (اسكندر, كان, يملك, مسلك). A rasm-type key: د and ذ share one sign, ي/ئ/ى one sign."
+- answered: "yes"
+- plaintext.text: "لئن شاد هذا الثغر اسكندر الورى وفضله فوق الذي / كان يملك / فانت سليمان الزمان وليته فلم يبق فيه للشياطين / مسلك"
+
+## Ligne keys_eye/REPORT.md
+| 99r.10 | 86 | 86 | 86 | 22 | 6 | 100.0% / 100.0% (80 occ.) | n/a | consistent: dāl and dhāl differ by the internal dot in the angle. |
+
+## keys_eye/99r.10.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 86
+- letters: 86
+- measures: {"signs_total": 86, "letters_total": 86, "aligned_pairs": 86, "shapes": 22, "singleton_shapes": 6, "repeated_occurrences": 80, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {}}
+- verdict: "consistent: dāl and dhāl differ by the internal dot in the angle."
+- notes: "The dāl in شاد and اسكندر is a plain angle. Both dhāl signs, in هذا and الذي, show a dot inside the angle, which supports distinguishing the two shapes. Normalize the yāʾ seat and final alif maqṣūra in لئن and الورى for alignment."
+- fit_against_record_wording: "86 signs for 86 letters; the shape inventory distinguishes dāl and dhāl with the internal dot."

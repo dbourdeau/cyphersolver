@@ -81,6 +81,28 @@ All 169 signs have a value; every one of the 38 words reads. Of the signs, 158 d
 one-sign correction of a copy slip (93.5% as written, 100% with the slips corrected). Grades: the whole text
 H except "Lisching" (C: reads cleanly, person not identified) and the heading's addressee (not read).
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py hesse1824` apply decrypt.py's table (key bcdefg, shifts +2..+7, no wrap) to
+`ct.txt` as written, without the SLIPS corrections, and compare it with the line-by-line reading in `reading.txt`,
+where {x} marks a letter corrected from a copy slip. The one thing taken from SLIPS is the key phase: the sign left out
+in `zss_kkw` takes a key letter and gives nothing. A unit is a sign under its key letter. Result: 158 of 169 signs give
+the reading's letter (the count above), 10 differ with a mark, and one (`d` under key d in `ntldkt`) falls before the
+start of the table and has no value. 26 of 35 words are the table's output and 9 differ, all marked. Three marks sat on
+the wrong letter and were moved, with no letter changed: *wo{n}icht* to *won{i}cht* (the third sign gives n as written;
+the omitted sign is the i), *fra{g}en* to *fr{ag}en* (the transposed pair gives *frh?en*), *die{s}{e}s* to *di{e}{s}es*
+(as written *diooes*). The same three were moved in the line-by-line block of the page. `HCP513_reading.md`, the
+sentence version, carries no marks and points to reading.txt for them.
+
+## Image check and two sign alternatives (issue 2234, 14 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all internal) compared all six lines (164 letters and 5 digit signs) with `ct.txt` and the bcdefg table: the reading stands. He reads two signs differently from `ct.txt`:
+
+- L5, sign 139 (in `kqqrix`): v, not r, so `kqqvix`. Run through `decrypt.py` here without the r-for-v slip, it gives "dioses", so the word would need only the di{e}ses slip, one slip fewer.
+- L6, last sign (in `ktroqq`): g, not q, so `ktroqg`; with a transposition of the last two signs (gq) it gives "folgen" (as written it gives "folgod"). The slip would then be a transposition, not q for g.
+
+The repaired text is unchanged either way ("hatte die auffindung dieses plans in"), and the 9 slipped words stay 9. These are shape readings that only the image can settle (his coordinates are on the HCPortal image, 1698,1315 and 1708,1452, not in the repository). `ct.txt`, the SLIPS list in `decrypt.py` and the braces in `reading.txt` stay as they are until a person has looked at f. 249 at those two positions; then `replay.py` is rerun.
+
 ## Remaining gaps
 
 None in the cipher. The heading's addressee ("A?ud", in clear, Kurrent) is not read with confidence, and the

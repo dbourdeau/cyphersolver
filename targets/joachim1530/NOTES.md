@@ -95,6 +95,21 @@ the next build; the quotation in its section on the reading comes from READING.m
 (the clear sums). `v2_score.py` hole rate: 0.092 before, 0.208 after, because it counts each word holding a bracketed letter
 as a hole. `read_share` (0.91) and the class in the profile were not changed.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py joachim1530` apply the alphabet of `key.json` to `ciphertext_rechecked.txt`
+(decode.py's literal rule, `reading_literal.txt`) and compare the result with `clair331_reading.md`. key.json's 13
+local emendations are not applied, so they show against the reading's own [x] marks. The account is one run; the clear
+margin sums (DCCCᵐ scuti ..., the Somma line) carry no sign and are left out of the reading; `[D]`, `[Q]`, `[S2]` are
+open codes on the key's side and holes on the reading's. Words are counted over the reading.
+
+Of 87 reading words, 74 are exactly the alphabet's output (85.1%) and the other 13 differ with a mark: the 13
+emendations of key.json (mages[t]a, quan[t]o, [s]i, perven[u]ti, intr[a]te, d[e], Vinchies[t]ri, aba[d]ia, sanc[t]o,
+reb[a]tuti, ins[i]eme, asi[g]nati, c[i]rca) and [partite] for the copy's *parutite*; 7 units are the open codes D, Q
+and S2. Units: 381 of 395 valued signs exact (96.5%), 14 marked. None differ without a mark, so no bracket was added:
+the 16 Nov marking already covers every difference. The check is weak: the alphabet was recovered from this same
+ciphertext, with no outside key.
+
 ## Remaining gaps
 
 - `[D]` (four occurrences), `[Q]` (two), `[S2]` (one): blocker: no-key-material. Wolsey and a royal title are plausible for D and S2; Q may be a pronoun or title. None has a verified expansion. Do not substitute whole words as if recovered from a key.

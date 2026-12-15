@@ -1,0 +1,21 @@
+# UNITÉ 37r.11
+
+## Record chains_all.json : 37r.11
+- style: "Arabic-letter-like invented signs: open bracket, d-hook, small 'w' comb, figure-8, ha-loop, tall ta-loop (ط with a loop), sausage, kaf-like, sin-like strokes, '//' stroke, nun-hook, a two-stroke sign '1 6' (one letter, ha); dividers a dotted stem"
+- red_gloss: false
+- technique_note: "intro 37r l.8-10: وكتب لي الشيخ شهاب الدين المترجم ما ذكر انه كتبه للمقر الشريف المخدومي العلائي المشار اليه بسط الله ظلاله ووجهه ('the shaykh Shihab al-Din the translator wrote for me what he said he had written to the noble excellency al-'Ala'i ...'); after it 37v l.6: فحللتها بسرعه وهي = 'I solved it quickly, and it is'"
+- notes: "First word of 37v l.9 written فدي with a dot below, read فبذي (parallel to وبذي). 37v l.4 has an erased/smudged patch before the first group (paper scraped). Right margin of 37v at l.10: the word البريز (later note, not part of the text). Chain runs over the page turn (37r l.11-13 + 37v l.1-5); words also run over line ends (عمري, عولت, ملئت split across lines)."
+- fit_check: "fits exactly: 87 signs by eye = 87 letters; 19 word groups = 19 words, and every group length equals its word length (8,4,4,7,4,4 / 6,4,4,6,4,4 / 4,3,5,4,4,4,4). Repeated words have identical groups (فزجاجه/وزجاجه differ only in the first sign, ملئت twice the same 4 signs), so this is one sign per letter with a few homophones. Corrections to the segmenter: the stroke pair '1 6' is one sign (ha; 5 times), and the smudged group at the start of 37v l.4 is an erasure, not a word. Page-pass draft corrected: ملئت بحبر (not بخبز/[?]), ابث (not ابثت), هموم صدري."
+- answered: "yes"
+- plaintext.text: "بزجاجتين قطعت عمري وعليهما عولت دهري / فزجاجه ملئت بحبر وزجاجه ملئت بخمر / فبذي [?] ابث حكمتي وبذي ازيل هموم صدري"
+
+## Ligne keys_eye/REPORT.md
+| 37r.11 | 88 | 87 | 87 | 24 | 7 | 96.3% / 100.0% (81 occ.) | n/a | consistent; one surplus sign in ابث; ٦١ is one sign (ه) |
+
+## keys_eye/37r.11.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 88
+- letters: 87
+- measures: {"signs_total": 88, "letters_total": 87, "words": 19, "groups": 19, "aligned_pairs": 87, "surplus_signs": 1, "dropped_letters": 0, "shapes": 24, "singleton_shapes": 7, "singletons": ["S20", "S22", "S23", "S24", "S7", "S8", "S9"], "repeated_occurrences": 81, "consistency_letter": 0.963, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ل": ["S14", "S16"]}}
+- verdict: "consistent: 88 signs for 87 letters, 19 groups = 19 words; 81 repeated-shape occurrences, 96.3% on the majority letter, 100% at skeleton level (the three exceptions are the ي-sign for the seat of ئ twice and the ت e-loop for ث once). One surplus sign in ابث (a tall ha-hook before the ب); ل has two shapes (hook with and without an arrow)."
+- notes: ["Counts by eye: 14, 12, 13, 13, 11, 13, 8, 4 = 88 (record 87): 37v l.3 has four signs before the first divider (crossed 4-loop, tall ha-hook, ⊐, e-loop) for ابث; the record counts 12 on that line. The tall hook is drawn like the ر sign (open ha-hook) and is taken as a surplus sign; ابثت would fit the count but the e-loop is then ث or ت and ابث is the sense (parallel ازيل).", "The two-stroke sign ٦١ is one sign (ه, 5 times), as the record says. 37v l.4 opens with a three-dot cluster and an erased patch before the first group (no signs counted there).", "Words run over line ends without dividers (عم|ري, عول|ت, مل|ئت, م|لئت). The record's plaintext is confirmed letter for letter, with فبذي (the cipher has the ⊐ = ب sign in it).", "Hamza seat ئ in ملئت (twice) is written with the ي sign; skeleton classes here put ئ with ي."]

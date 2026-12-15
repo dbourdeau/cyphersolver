@@ -1,0 +1,7 @@
+# Batch M second pass: full-size scans fetched 2026-12-04 from Wellcome IIIF (Public Domain Mark), plain GET one at a time, 1 s apart, no retries
+scan	page	url	fetched_utc	http	bytes	width_x_height	md5	sha256
+0113	120	https://iiif.wellcomecollection.org/image/b19695561_0113.jp2/full/full/0/default.jpg	2026-12-04T13:35:57Z	200	2792714	3400x5250	f3bd542d54735fd88ec6bd76f1b4ee49	b7b5a1645de2f6203fc4552b537d10664549e740fef427b8a045b836fe5ee446
+0114	121	https://iiif.wellcomecollection.org/image/b19695561_0114.jp2/full/full/0/default.jpg	2026-12-04T13:36:01Z	200	2509412	3230x5250	715e132074f5a47b05da40e95f6b2af9	524386ad3f744ca85e7de0f7c4caa1615499a7ec37cd6f5f06de652ec560f248
+0115	122	https://iiif.wellcomecollection.org/image/b19695561_0115.jp2/full/full/0/default.jpg	2026-12-04T13:36:05Z	200	2694594	3398x5250	4f579823c99f6d0f1b25590f90afddbd	e16320bca65da2ed046e1a9b2989f59f23e72de54d569687c2f03a055546955b
+0116	123	https://iiif.wellcomecollection.org/image/b19695561_0116.jp2/full/full/0/default.jpg	2026-12-04T13:36:09Z	200	2497855	3243x5250	dad819a5f12c91a7a7b67365045841fe	47891154be842af4b0130946f7b0a5d1762cf404c0afa39150b8573cd394c73e
+# page column corrected after writing: the shell first computed it from the scan id as an octal number (82-85); fixed to 120-123 from PACKET_INDEX.txt

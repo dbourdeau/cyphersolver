@@ -1,0 +1,3 @@
+To Lezhava. I am offered the [following] tanning and [dyeing substances held] in [Danzig, products] of the [Dubosc] factory in Le Havre. [Two hundred?] [fifty] thousand kilograms of dry [quebracho tanning extract], brand [“Crystal”?], [price] twenty [German] marks per kilogram, comma. [Twenty] thousand kilograms of [hematin], brand [Dubosc], [seventy marks] per kilogram, comma. Twenty thousand kilograms of [campeche (logwood)], brand [Dubosc], [price sixty? marks] per kilogram. Stop.
+
+All in the [original] packaging. Prices free at [Danzig may be] reduced and submitted according to [factory] invoices.

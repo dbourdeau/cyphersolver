@@ -80,6 +80,15 @@ dropped, the writer's spelling kept, the M-graded *Angleterre* and Condé's *e* 
 holes): **0.833 on explicit holes and plain**, hole rate 0.037. Kept read; the marginal decipherment and the 1899
 edition check it.
 
+## Key replay (1 Dec 2026)
+
+`replay.py` lets `python docs/_replay.py r4157` apply `key.tsv` to `tokens.txt` (one token, one value; '-' a null; a code
+written as its word) and compare it with the reading paragraph of `f33_reading.md`. The block is one run, and the 20-sign
+tail of line 7 after ō is left out on both sides as padding (section above). 79 of 80 words and all 269 signs are the
+key's output; the one other word, *pouoi[r]* (the r not enciphered), was already marked. No bracket was added, and the
+replay finds every difference marked. The check is only as independent as the key: twelve of its values were found here
+from this same block.
+
 ## Remaining gaps
 - ō read as the code for "Angleterre" (it occurs once), graded M. It is required by the decipherer's "d'Ang…re" and
   by the edition. blocker: no-key-material (single occurrence, no other key copy).

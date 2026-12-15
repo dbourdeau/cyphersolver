@@ -1,0 +1,150 @@
+{
+ "schema_version": 1,
+ "target": "armfelt1791b",
+ "title": "Gustaf Mauritz Armfelt to Gustav III, fully enciphered letter of 29 July 1791 (Uppsala UB, Alvin F 508, views 836-840)",
+ "documents": [
+  {
+   "id": "F508_v836-840_1791-07-29",
+   "shelfmark": "Uppsala UB, Alvin F 508 (alvin-record:581329), views 836-840",
+   "date": "1791-07-29",
+   "year": 1791,
+   "country": "Sweden",
+   "route": "Gustaf Mauritz Armfelt, Stockholm -> Gustav III",
+   "language": "French",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None found",
+    "partial": false
+   },
+   "length": {
+    "tokens": 3967,
+    "unit": "symbols",
+    "measured": true,
+    "file": "../armfelt1791/dudout/frozen/transcription/passA/CT-passA.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "good",
+    "notes": "Two blind passes, 99.3 % agreement, 29 divergences not arbitrated. Language assumed French (the rest of the letter is in French)."
+   },
+   "read": "not read"
+  }
+ ],
+ "system": {
+  "types": [
+   "unknown"
+  ],
+  "summary": "Four-figure blocks in a fixed phase (1st figure never 0, 3 or 6, 9 rare; 4th mostly even), 991 blocks, 569 distinct values; a personal cipher between Armfelt and Gustav III (Armfelt's note on view 834). Not the Gustavian code of 1790; homophonic substitution on two figures and half-blocks fails. System otherwise open.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "separation": "contiguous"
+  },
+  "key_order": "unknown",
+  "word_division": "none",
+  "distinct_symbols": "unknown",
+  "diacritics": "unknown",
+  "nulls": "unknown",
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": "unknown"
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found: the 1852 printed translation of the letter of 29 July 1791 is of the mixed letter (targets/armfelt1791)",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "tools": [
+   "Alvin (Uppsala UB)"
+  ],
+  "sessions": 2,
+  "first_date": "2026-11-30",
+  "last_date": "2026-12-01",
+  "human_role": "Brice Dudout chose the target and set the rules (two blind transcription passes, key frozen and registered on issue #1023 before the single held-out measurement, Daniel Bourdeau's 95 % rule, images kept private); AI agents transcribed, built the key, decoded, measured and wrote up.",
+  "models": [
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-11-30",
+   "kind": "transcription",
+   "what": "Two blind passes of views 836-840 from the Alvin images, 99.3 % agreement, 29 divergences not arbitrated.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "statistics",
+   "what": "Four-figure blocks in fixed phase (1st figure never 0, 3 or 6; 4th mostly even), 991 blocks, 569 values.",
+   "result": "worked",
+   "technique": [
+    "frequency analysis"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "sibling key",
+   "what": "Gustavian code of 1790 (which reads the mixed letter of the same day) tried: does not apply.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "solver",
+   "what": "Homophonic substitution on two figures and on half-blocks, scored with a French model: fails; a synthetic control of the same size is solved at 99.9 %.",
+   "result": "failed",
+   "technique": [
+    "automated search (unspecified)"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "literature search",
+   "what": "Tegnér I (1883) and Schinkel and Bergman II (1852): the printed translation of the letter of 29 July 1791 is of the mixed letter, not of this one. Split from targets/armfelt1791 (one key, one entry).",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "none",
+  "method": "not solved",
+  "method_basis": "No key, crib or decipherment found; substitution attacks on two figures and half-blocks fail against a solved synthetic control.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0,
+  "gaps": [
+   {
+    "item": "Views 836-840, the whole letter: personal four-figure cipher, no table known",
+    "blocker": "no-key-material"
+   },
+   {
+    "item": "29 divergences between the two blind passes",
+    "blocker": "no-key-material"
+   }
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "note": "Brice Dudout, Europe chiffrée: two blind transcription passes and statistics of views 836-840 (with Claude Opus 5.5 agents)",
+    "date": "2026-11-30"
+   }
+  ],
+  "provenance": "contributed",
+  "verification": [
+   "none"
+  ]
+ }
+}

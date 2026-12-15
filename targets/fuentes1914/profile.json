@@ -158,6 +158,18 @@
    "kind": "verification",
    "what": "Integration check (13 Nov 2026): CEHM image LXVIII-1.17.2435.1.0001 fetched over plain http (no refusal) and every run compared at full resolution: about 78 of 81 groups agree; the second figure of F01 g2 (20 or 29), F02 g10 (24 where the sense needs 26) and the loop-hidden F04 g11 are the doubtful places. Strict share confirmed: 11 of 13 coded words verbatim (84.6%), read in part.",
    "result": "worked"
+  },
+  {
+   "date": "2026-11-28",
+   "kind": "verification",
+   "what": "Blind human shape check (28 Nov 2026, Brice Dudout, 3 controls passed): F04 g11 under the pencil loop is 4, not 1; the group is 42, so 'establecer' reads by the figure itself (+1 word). Reading not changed here.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "transcription",
+   "what": "Decision by Daniel Bourdeau, 1 Dec 2026 (issue #1061), applied by Claude (AI agent) for him: F04 g11 is 42, not 12 (Brice Dudout's blind human shape check of 28 Nov 2026). Dated transcription copy transcription_LXVIII-1.17.2435.1_2026-12-01.txt (WAINUT's file kept unchanged) and its decryption by scripts/decrypt.py with key_frozen.tsv; reading: 'establecer' unmarked; check_marks.py PASS (1 mark); count_words.py 12 of 13 verbatim (was 11 of 13). Class read in part unchanged (the short-text floor question left to the maintainers).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -169,9 +181,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.846,
+  "fraction_read": 0.923,
   "fraction_read_method": "measured",
-  "fraction_read_source": "scripts/count_words.py on the coded runs: 11 of 13 coded words verbatim from the signs; the other 2 carry a marked one-figure repair chosen by the sense and count as not read (strict rule). The clear text of the note reads in full except the corner word.",
+  "fraction_read_source": "scripts/count_words.py on the coded runs, 1 Dec 2026: 12 of 13 coded words verbatim from the signs (F04 g11 read as 42 on Daniel Bourdeau's decision, issue #1061, transcription_LXVIII-1.17.2435.1_2026-12-01.txt); the other, {g/e}l, carries a marked one-figure repair chosen by the sense and counts as not read. Before: 11 of 13 (0.846). The clear text of the note reads in full except the corner word.",
   "verification": [
    "key confirms",
    "historical consistency",
@@ -210,15 +222,18 @@
    {
     "doc": "LXVIII-1.17.2435.1",
     "label": "Fuentes to González, Monterrey, 13 Jun [1914]",
-    "transcription": "transcription_LXVIII-1.17.2435.1.txt",
-    "decryption": "decryption_LXVIII-1.17.2435.1.txt",
+    "transcription": [
+     "transcription_LXVIII-1.17.2435.1_2026-12-01.txt",
+     "transcription_LXVIII-1.17.2435.1.txt"
+    ],
+    "decryption": "decryption_LXVIII-1.17.2435.1_2026-12-01.txt",
     "reading": "reading_LXVIII-1.17.2435.1.md",
     "translation": "translation_LXVIII-1.17.2435.1.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.846,
+    "read_share": 0.923,
     "summary": "The chief of staff writes that the chiefs of forces draw pay at different rates (in some pay sheets the first captain is given $5.00, in others $4.00 or $3.00, and the same for the other officers) and proposes a uniform scale from private (one peso) to colonel (eight pesos), asking that González's decision be sent to all chiefs.",
-    "note": "13 coded words in 4 runs: 11 verbatim from the signs (84.6%), 2 with a marked changed value ({g/e}l, establece{i/r}), the 2 repaired words count as not read. The clear text has no hole except the unread corner word; the coded words are a small part of it. The reviewer proposed read; the state is read in part because 84.6% of the coded words are verbatim, under the 95% bar.",
+    "note": "13 coded words in 4 runs: 12 verbatim from the signs (92.3%), 1 with a marked changed value ({g/e}l), counted as not read. Since 1 Dec 2026 F04 g11 is read 42 (blind human shape check of 28 Nov 2026, decision by Daniel Bourdeau, issue #1061); before, establece{i/r} was a second repaired word (11 of 13). The clear text has no hole except the unread corner word. Whether the README short-text floor should class the note read is left to the maintainers.",
     "reading_review": {
      "grade": "A",
      "by": "independent AI language-model agent (blind review)",
@@ -229,11 +244,6 @@
   ],
   "key_file": "key_frozen.tsv",
   "gaps": [
-   {
-    "item": "F04 g11 (first figure of 'establece{i/r}')",
-    "blocker": "illegible",
-    "detail": "Hidden where the pencil loop crosses the line; read 12 as it shows, the sense needs 42."
-   },
    {
     "item": "F02 g10 ('{g/e}l')",
     "blocker": "too-short",

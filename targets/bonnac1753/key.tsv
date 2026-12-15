@@ -1,0 +1,700 @@
+# Partial table of the numerical code of Bonnac (« B. » in the registers), French ambassador at The Hague, in his letters to Saint-Contest of 1753 (v2).
+# PARTIAL: 689 codes seen out of a repertoire of about 1 200 numbers (1 to 1200), i.e. about half of the code: 603 sure, 56 probable, 26 null, 4 unknown (no value).
+# Rebuilt by aligning the cipher of the Dutch interception copies (Nationaal Archief, The Hague, 1.10.29 inv. 5177) with the period decipherments of the same dispatches (inv. 5178). Not a new break: the code was read at the time.
+# v1 (origin = v1: 537 sure, built on N59, N60, N62 only) passed a pre-registered test on two held-out dispatches (N63 and N61). The v2 additions and promotions (origin = v2-...; from N61, N63 and the annex of N61) have NOT been tested on held-out text.
+# status: sure = at least 2 occurrences whose value is found in the period clear at the expected place, or 1 occurrence wholly found between two neighbours themselves sure; probable = otherwise; null = seen only in the padding at the head or end of dispatches or as a begin/end mark (a convention, not an attested empty value); unknown = no value.
+# value = the most frequent form, in the spelling of the period clear; one code serves several endings (143 = é / er / r; 851 = roi / roit; 264, 396, 1088 = i / j ...); « . » = full stop.
+# occurrences = groups as read in the transcriptions of the five dispatches and the annex (corrections not applied). evidence = word(s) of the period clear facing the group, by dispatch (N59 ... N63, ANNEX = annex of N61); produced by automatic alignment, so for a few short codes the word quoted is the next one.
+# note = v1 values contradicted or strained by N61, N63 or the annex. They are NOT corrected here: the values are those of the frozen tables. 15 codes carry a note (NOTES.md, "Limits").
+# This file is a translation, code for code and value for value, of the frozen validation/src/table-v2/TABLE-BONNAC-v2.tsv (French); decode_key.py gives the same output from either file.
+# Made by AI agents (Claude Fable 5.2), 8 Dec 2026; not checked by a person.
+code	value	status	occurrences	evidence	origin	note
+1	republique	sure	7	republique N59, N60, N62; + N61, N63 (3)	v1	
+2	particulier	sure	1	particulier N60	v1	
+3	le roi de prusse	sure	3	le roi de prusse N62; + N63 (1)	v1	
+5	heureux	sure	2	heureux N59; + N61 (1)	v1	N61: 1158 5 faces « Onze heures »: heure / heureux (v1: 1 occurrence)
+11	je	sure	8	je N59, N62; + N61 (1)	v1	
+12	faire	sure	12	faire N59, N60, N62; + N61 (3)	v1	
+13	la	sure	20	la N59, N60, N62; allarmes N59; le N59 (value also: le (2 times)); + ANNEX, N61, N63 (5)	v1	
+14	mais	sure	6	jamais N59; mais N59; + ANNEX, N61, N63 (4)	v1	
+15	que	sure	50	que N59, N60, N62; quoique N59; expliqués N60 (value also: qu'); + ANNEX, N61, N63 (13)	v1	
+16	puis	sure	1	puis N61	v2-new	
+18		null	3	group outside the text, or cancellation sign N62; + N61 (1)	v1	
+19	du	sure	24	du N59, N60, N62; dunkerque N59; introduire N59; + ANNEX, N61, N63 (5)	v1	
+22	ordonne	sure	1	m'ordonne N59	v1	
+23	augment	sure	2	augmenter N62; augmentation N62 (value also: augmenter, augmentation)	v1	
+24	avoit	sure	12	avoit N59, N60; j'avois N59; avoient N60; + N61 (2)	v1	
+27	j'ai	sure	6	j'ai N59, N60; + N61, N63 (3)	v1	
+29	vou	sure	5	vouloit N59; voulû N60; + N61 (2)	v1	
+31	à	sure	46	l'aviez N59; air N59; l'avenir N59; + ANNEX, N61, N63 (17)	v1	
+35	princes	sure	2	princes N59; + N61 (1)	v1	N61: 988 278 35 faces « Vos Hautes Puissances »: « puissances » very likely (v1: 1 occurrence)
+36	pouv	sure	2	pouvoit N59; pouvant N62 (value also: pouvoit)	v1	
+37	ation	sure	1	representation N60	v1	
+38	donn	sure	8	donné N59; donnerois N59; donner N59, N60, N62; + N61 (1)	v1	
+39	flandres	sure	3	flandres N62; + N61 (2)	v1	
+41	force	sure	1	force N60	v1	
+42	vous	sure	12	vous N59, N62; voulu N59; + N61, N63 (4)	v1	
+43	sur	sure	22	sur N59, N60, N62; + ANNEX, N61 (6)	v1	
+44	et	sure	9	et N59, N60; presenté et N59; faisoit N59; + N61 (1)	v1	
+46	choses	sure	4	choses N59; + ANNEX (1)	v1	
+47	communiqu	sure	4	communiquer N59; communiquera N60; communication N59 (value also: communiquer, communication)	v1	
+48	assemblée	sure	4	l'assemblée N59, N60	v1	
+49	avant	sure	2	avant N59, N60	v1	
+50	.	sure	17	fin de phrase N59, N60, N62; + N61, N63 (5)	v1	
+51	public	sure	2	publicq N60; publique N60	v1	
+53	je	sure	16	je N59, N62; dis-je N59; + N61 (3)	v1	
+54	que	sure	39	que N59, N60, N62; dunkerque N59; + ANNEX, N61 (9)	v1	
+55	voit	sure	3	levoit N60; appercevoir N59; + N63 (1)	v1	
+57	quand	sure	3	quand N59; + N61 (1)	v1	
+60	fondés	sure	2	fondés N59, N60	v1	
+61	amsterdam	sure	1	d'amsterdam N62	v1	
+62	et	sure	4	et N62; + N61 (1)	v1	
+63	telle	sure	1	telle N59	v1	
+64	m	sure	8	champ N59; m'ordonne N59; m'en N59; + N61, N63 (2)	v1	
+65	facilité	sure	1	facilité N61	v2-new	
+66	soient	sure	1	soient N60	v1	
+67	un	sure	29	un N59, N60, N62; une N59, N60, N62; uns N62; + N61, N63 (10)	v1	
+68	.	sure	24	fin de phrase N59, N60, N62; + ANNEX, N61 (7)	v1	
+70	consequence	sure	2	consequence N59	v1	
+71	e	sure	4	journée N59; presenté N59; d'albemarle N59	v1	
+72		null	1	head or end of a dispatch only (outside the text)	v1	
+73	sa	sure	4	envisager N59; saisir N62; + ANNEX, N61 (2)	v1	
+74	tranquille	sure	1	tranquillement N59	v1	
+75	v	sure	7	faveur N59; decouvrir N59; devroit N62; + N61, N63 (4)	v1	
+77	nous	probable	1	nous N60	v1	
+79	fait	sure	24	faite N59; fait N59, N60, N62; parfaitement N60; + N61 (6)	v1	
+80	dout	sure	3	douter N62; + ANNEX, N61 (2)	v1	
+81	opiniatreté	sure	2	opiniatreté N61 (the 2nd occurrence, blotted, is to be read 31 = à)	v2-new	
+82	çon	sure	5	façon N59, N62; condescendance N59; + ANNEX, N61 (2)	v1	
+83	avoit	sure	11	avoit N59, N60; m'avoit N59; n'avois N59; + N61 (1)	v1	
+85	ayant	sure	2	m'ayant N59; + N61 (1)	v1	
+86	fort	sure	8	fort N59, N60; + N61 (1)	v1	
+89	tenir	sure	1	contenir N59	v1	
+90	mauvais	sure	2	mauvais N60; + N61 (1)	v1	N61: 890 90 faces « Conseil particulier » (2 = particulier in v1); the cipher may say something else than the clear, or 90 is misread
+93	de vienne	sure	4	de vienne N61 (4 times)	v2-new	
+94		null	2	head or end of a dispatch only (outside the text); + N61 (1)	v1	
+95	con	sure	7	contenu N59; concerter N59; contenir N59; + N61 (1)	v1	
+96	et	sure	29	et N59, N60, N62; + N61 (5)	v1	
+97	comte	probable	1	comte de N62	v1	
+98	t	sure	13	fit N59; introduire N59; inspecteurs N59; + N61, N63 (4)	v1	
+101	à	probable	1	debite à ---- N63 (followed by 701, no value)	v2-new	
+103	general	sure	5	general N59, N60; + ANNEX, N61 (3)	v1	
+108		null	3	head or end of a dispatch only (outside the text); + N61 (1)	v1	
+111	accommod	sure	2	s'accommoder N62; + N63 (1)	v1	
+112	ab	sure	1	l'abbé N63	v2-new	
+113	croi	sure	7	croire N59; croioit N60; croyoit N59; + N61 (3)	v1	
+115	expres	sure	1	exprès N62	v1	
+117	ambassadeur	sure	3	ambassadeur N59, N60	v1	
+119	resolutions	sure	1	resolutions N60	v1	
+122	cette	sure	13	cette N59, N62; cet N62; eté N60; + ANNEX, N61 (3)	v1	
+123	dernier	sure	3	dernier N59; + N61 (1)	v1	
+124	ance	sure	6	complaisance N59, N60; bienveillance N59; defiance N59	v1	
+125	angleterre	sure	11	l'angleterre N59, N60; d'angleterre N59; + ANNEX, N61 (4)	v1	
+126	tentatives	probable	1	tentatives ANNEX (neighbour 159 new)	v2-new	
+127	eu	sure	13	yeux N59; eüe N59; eû N59; + N61, N63 (5)	v1	
+131	dit	sure	9	dit N59, N62; credit N62; d'angleterre dit N62; + ANNEX, N61 (3)	v1	
+133	de	sure	19	de N59, N60, N62; + ANNEX, N61, N63 (5)	v1	
+135	qu'il	sure	17	qu'il N59, N60, N62; qu'ils N60; + ANNEX, N61, N63 (3)	v1	
+137	vous	sure	7	vous N59, N62; + N61 (1)	v1	
+138	son	sure	2	son N63; guarnisons N61	v2-new	
+140		null	4	head or end of a dispatch only (outside the text); + ANNEX, N61 (2)	v1	
+141	et	probable	1	mode, et que N61 (« et » or a punctuation sign)	v2-new	
+142	berkenroode	sure	6	berkenroode N59, N60	v1	
+143	é	sure	16	communiquer N59; raporter N59; m'assurer N59 (value also: er, r); + N61, N63 (5)	v1	
+147	gard	sure	4	regarde N59; + ANNEX, N61 (3)	v1	
+148	content	sure	3	contentement N60; contentés N60 (value also: contentement); + N61 (1)	v1	
+151	à	sure	10	a N59, N62; à N62; + ANNEX, N63 (6)	v1	
+153	france	sure	4	france N59; françois N59; + ANNEX (1)	v1	
+155	est	sure	10	est N59, N60, N62; c'est N60; + ANNEX, N61, N63 (4)	v1	
+156	gouverne	probable	1	gouverneur N63 (156·927; depends on the value of 927)	v2-new	
+157	dans	sure	4	dans N62; + N61 (3)	v1	
+159	afin	probable	1	afin ANNEX (neighbour 126 new)	v2-new	
+161	le roi	sure	10	le roi N59, N60, N62; le roy N59; roi N59 (value also: roi); + N61, N63 (4)	v1	
+162	et	sure	2	etonné N59; et N59	v1	
+163		null	2	head or end of a dispatch only (outside the text); + N61 (1)	v1	
+164	se	sure	25	precise N59; aise N59; se N59, N62; + ANNEX, N61, N63 (9)	v1	
+168	le	sure	34	le N59, N60, N62; lecture N59; verballe N59; + ANNEX, N61, N63 (10)	v1	
+172	pour	sure	16	pour N59, N60, N62; pourroient N62; + ANNEX, N61, N63 (4)	v1	
+173	londres	sure	2	londres N60; + N61 (1)	v1	N61: « je ne puis pas 173 que la Cour de Vienne » = croire; probably 113 (croi) misread, treated as a slip of digits
+174	obligé	probable	2	obligé ANNEX (in N61, 174 stands where the clear has « pour »: probably 172 misread)	v2-new	
+176	se	sure	7	semaine N59; se N59, N62; pressé N59; + ANNEX, N61 (2)	v1	
+181	la	sure	17	j'allai N59; la N59, N60, N62; speculations N62; + N61, N63 (3)	v1	
+182		null	2	head or end of a dispatch only (outside the text); + N61 (1)	v1	
+184	pour	sure	17	pourra N59, N62; pour N59, N62; + ANNEX, N61 (7)	v1	
+186	le	sure	33	le N59, N60, N62; nulle N59; relever N59; + ANNEX, N61, N63 (15)	v1	
+188	s	sure	15	fis N59, N62; s'enonce N59; instruits N59; + ANNEX, N61, N63 (6)	v1	
+189	mes	probable	1	des N62	v1	
+190	deputés	probable	1	deputés N59	v1	
+191	bien	probable	1	bien mauvaises N61 (neighbour 594 not sure)	v2-new	
+192	ans	sure	4	sans N59; reconnoissans N60; faisant N59	v1	
+193	des	probable	1	des faits N61 (last digit retouched: probably 195 = des)	v2-new	
+194	nouvelle	sure	12	nouvelles N59; nouvelle N62; nouveau N59; + N61, N63 (4)	v1	
+195	des	sure	18	condescendance N59; des N59, N60, N62; les N59; + ANNEX, N61, N63 (6)	v1	
+196	sa majesté	sure	7	sa majesté N59	v1	
+197	principes	probable	1	principes N61 (neighbour 404 new)	v2-new	
+198	.	sure	7	fin de phrase N60; + N63 (2)	v1	
+200	ses	sure	9	ses N59, N62; connoissez N59; + N61 (2)	v1	
+201	continue	sure	1	continue N63	v2-new	
+204	bentinck	probable	1	bentinck N62	v1	
+206	electeur	sure	2	l'electeur N63, N61	v2-new	
+207	copie	sure	1	copie N59	v1	
+215	ac	sure	1	action N60	v1	
+221	g	probable	2	long N59; sugerera N59	v1	
+223	inform	sure	3	informer N59; + ANNEX, N61 (2)	v1	
+224	ou	sure	16	écouta N59; ouvert N59; ou N59; + ANNEX, N61, N63 (5)	v1	
+225	deputés	sure	2	deputés N60	v1	
+226	inquietude	sure	1	d'inquietude N62	v1	
+227		null	3	group outside the text, or cancellation sign N62; + N61 (1)	v1	
+228	vous	sure	1	vous N59	v1	
+230	quelque	sure	7	quelques N59, N62; quelque N60, N62; + N61 (2)	v1	
+232	raison	sure	1	raison N59	v1	
+233	memoire	sure	18	memoire N59, N60; + ANNEX, N61 (4)	v1	
+235	er	sure	9	tirer N59; informer N59; douter N62 (value also: r); + ANNEX, N61 (5)	v1	
+237	t	sure	4	prit N59; l'arret N59; eut N60; + ANNEX (1)	v1	
+240	jusqu'	sure	2	jusqu'à N60	v1	
+241	la	sure	21	la N59, N60, N62; parla N59; voila N59; + N61, N63 (8)	v1	
+243	affaire	sure	5	affaires N59, N62; l'affaire N59; eté N60; + N61 (1)	v1	
+244	c	sure	12	lecture N59; inspection N59; respectifs N59; + ANNEX, N63 (3)	v1	
+245	afin	sure	1	afin N59	v1	
+246	necessaire	sure	1	necessaire N60	v1	
+247	peu	sure	9	peu N59; peut N62; puis N59; + N61 (4)	v1	« je ne 247 pas croire » = puis (v1 already noted puis)
+248	et	sure	4	et N59; + et qu'ils N61; et de leur N61	v2-promoted from probable	
+250	tot	sure	1	tôt N59	v1	
+253	des	sure	11	des N59, N60, N62; + N61 (5)	v1	
+254	apparem	probable	1	apparement N60	v1	
+257	assez	sure	4	assez N59, N62; s'exprime N59; + N61 (1)	v1	
+258		null	1	end padding of N61 only (outside the text)	v2-new	
+260	roient	sure	5	auroient N59; pourroient N62; + N61 (3)	v1	
+261	dire	sure	2	dire N59, N60	v1	
+262	j'ai	sure	5	j'ai N59	v1	
+263	fait	sure	1	fait N61	v2-new	
+264	j	sure	9	j'allai N59; j'ajoutai N59; j'avois N59 (value also: i); + N61, N63 (4)	v1	
+266	occasion	sure	7	occasion N59, N60, N62; l'occasion N59; + N61 (2)	v1	
+267	u	sure	4	montausier N59; + devroient N61; debaucher ANNEX; vouloit ANNEX	v2-promoted from probable	
+268	secret	sure	7	secretaire N59; secret N59, N60	v1	
+274	don	sure	2	donc N60; + N61 (1)	v1	
+275	commenc	sure	1	commencent N61	v2-new	
+276	les	sure	20	les N59, N60, N62; la N60; + N61 (5)	v1	
+277	differ	sure	3	differement N59; differer N59; + N61 (1)	v1	
+278	haut	sure	2	haut N62; + N61 (1)	v1	
+281	i	sure	9	j'allai N59; introduire N59; j'ajoutai N59 (value also: ai (ending)); + ANNEX, N61 (2)	v1	
+282	doit	sure	1	repondoit N60; doivent N59	v1	
+283		null	1	head or end of a dispatch only (outside the text)	v1	
+284	roient	sure	3	seroient N59, N60	v1	
+285	pu	sure	8	pû N59; put N59; scrupuleusement N59; + ANNEX, N61, N63 (3)	v1	
+286	ois	sure	1	mettois N59	v1	
+287	je	sure	12	je N59, N60; + N61 (4)	v1	
+288	fau	sure	1	faudroit N59	v1	
+289	donn	sure	3	donnera N59; donné N59	v1	
+290	comme	sure	5	comme N59; + N61 (2)	v1	
+291	du	sure	12	du N59, N60; dunkerque N59; + N61, N63 (5)	v1	
+292		null	1	end padding of N61 only (outside the text)	v2-new	
+294	se	sure	13	seroient N59, N60; serre N59; seroit N59 (value also: ser); + ANNEX (1)	v1	
+295		null	1	end padding of N61 only (outside the text)	v2-new	
+296	s	sure	10	d'ingenieurs N59; crus N59; instruits N59; + ANNEX, N61, N63 (5)	v1	
+297	ent	sure	5	confirment N62; + N61 (4)	v1	
+299	m'	sure	2	m'en N59; + N61 (1)	v1	
+300		null	1	end padding of N61 only (outside the text)	v2-new	
+301	parlé	sure	1	parlé N59	v1	
+302	voya	sure	1	voyage N59	v1	
+308	conversation	sure	4	conversation N59; + N61 (1)	v1	
+311	qui	sure	12	qui N59, N60, N62; + N61, N63 (3)	v1	
+312	me	sure	21	me N59, N60, N62; fermé N59; s'exprime N59; + N61, N63 (5)	v1	
+315	utiles	sure	2	inutiles N62; + N61 (1)	v1	
+319	vue	probable	1	vue N59	v1	
+320	sui	sure	7	ensuite N59; suivre N59; suis N59; + N61 (1)	v1	
+322	entre	sure	3	entre N59; entrevoir N60; + N63 (1)	v1	
+323	cru	sure	4	crus N59, N60; crû N59; scrupuleusement N59	v1	
+324	rendu	sure	1	rendu ANNEX	v2-new	
+325	à	sure	2	à N62; a N62	v1	
+327	bien	sure	10	bien N59; bienveillance N59; + N61 (2)	v1	
+329	bon	sure	9	bonne N59, N62; bonté N59; bontés N60, N62; + ANNEX (2)	v1	
+332	d'	sure	28	d'en N59; d'y N59; d'ingenieurs N59; + ANNEX, N61, N63 (13)	v1	
+333	cas	sure	5	cas N59; + N61 (4)	v1	
+334	dans	sure	20	dans N59, N60, N62; entendant N59; condescendance N59; + N61 (2)	v1	
+337	de	sure	58	de N59, N60, N62; demolition N59; promptitude N59; + ANNEX, N61, N63 (22)	v1	
+338	hollande	sure	3	hollande ANNEX (4 times)	v2-new	
+340	ce	sure	24	avancé N59; appercevoir N59; ce N59, N60; + ANNEX, N61, N63 (4)	v1	N63: « dont 340 à present » faces « dont jusqu'à present »; everywhere else 340 = ce
+343	ment	sure	8	tranquillement N59; imparfaitement N59; mandement N59; + N61 (2)	v1	
+344	jour	sure	5	journée N59; jours N59; sejour N62; + N61, N63 (2)	v1	
+346	ez	sure	7	rendez N59; l'aviez N59; finesse N59 (value also: és, es)	v1	
+347	grande	sure	4	grande N59, N60, N62; + N61 (1)	v1	
+348	l'	sure	34	l'avenir N59; nulle N59; l'article N59 (value also: l); + ANNEX, N61, N63 (8)	v1	
+352	est	sure	8	est N59, N60, N62; + N61, N63 (5)	v1	
+353	de la	sure	6	de la N59, N62; + N61 (1)	v1	
+354	celui	sure	2	celui N59, N60	v1	
+356	chacun	sure	1	chacun N61	v2-new	
+357	desir	sure	2	desir N62; + N61 (1)	v1	
+360	arrang	sure	4	arrangements N62; s'arranger N62 (value also: arrangement)	v1	
+361	qu'il	sure	6	qu'il N59, N60, N62	v1	
+362	le greffier	sure	12	le greffier N59; greffier N59; + N61 (1)	v1	
+363	p	sure	13	champ N59; promptitude N59; supposé N59; + ANNEX, N61 (3)	v1	
+365	elle	sure	7	qu'elle N59, N60; elle N59, N62; + N61 (1)	v1	
+366	ment	sure	8	verbalement N59; scrupuleusement N59; attachement N59; + N61 (3)	v1	
+368	qu'on	sure	12	qu'on N59, N60, N62; + N61 (5)	v1	
+369	par	sure	13	parla N59; parut N60; par N60, N62; + N61 (6)	v1	
+370	de haren	sure	2	de haren N59; + N61 (1)	v1	
+371	place	sure	1	place N59	v1	
+373	n	sure	11	lendemain N59; dunkerque N59; n'en N59; + ANNEX, N61, N63 (4)	v1	
+374	juste	probable	1	juste N59	v1	
+375	able	probable	1	considerable N61 (587·375; « ble » possible)	v2-new	
+376	crain	sure	1	crains N62	v1	
+377	affaires	sure	2	affaires N60; affaire N59; l'affaire N62	v1	
+379	d'	sure	10	d'une N59, N62; d'ingenieurs N59; d'angleterre N59; + ANNEX, N61, N63 (4)	v1	
+380	travaux	probable	1	travail N59	v1	
+381	s	sure	8	fussent N59; expliqués N60; arrerages N62; + N61 (3)	v1	
+382		null	1	end padding of N61 only (outside the text)	v2-new	
+385	les	sure	34	les N59, N60, N62; le N59; + N61 (8)	v1	
+388	chang	sure	2	changements N59; changer N60 (value also: change)	v1	
+391	pri	sure	8	pria N59; prit N59; prierois N59; + N61 (1)	v1	
+392	ma	sure	10	m'avez N59; ma N59; affirmatif N59 (value also: m'a); + N61 (1)	v1	
+393	doit	sure	1	doit N61	v2-new	
+394	avec	sure	10	avec N59, N60, N62; + ANNEX, N61, N63 (3)	v1	
+396	j	sure	6	j'ajoutai N59; j'avois N59; j'étois N59 (value also: i); + N61 (1)	v1	
+397	objec	sure	3	objecter N60; + N61, N63 (2)	v1	
+398	lui	sure	13	lui N59	v1	
+399	homme	sure	4	l'homme N59; + ANNEX, N61 (3)	v1	
+400	idée	sure	2	l'idée N60, N62	v1	
+402	qui	sure	20	qui N59, N60, N62; liquider N62; faisoit N59; + N61 (6)	v1	
+404	vrais	probable	1	vrais N61 (neighbour 197 new)	v2-new	
+406	qu'on	probable	1	qu'on formoit N61 (neighbour 970 new)	v2-new	
+407	p	sure	4	compte N59; + ANNEX (1)	v1	
+408	qu'il	sure	9	qu'il N59, N60; + N61 (2)	v1	
+409	pa	sure	7	parié N59; parû N59; soupa N60 (value also: a ?); + N61, N63 (3)	v1	
+412	eu	sure	1	eu N59	v1	
+413	parce	sure	3	parce N59, N62; + ANNEX (1)	v1	
+414	mes	sure	2	allarmes N59; + N61 (1)	v1	
+418	succes	sure	3	successivement N62; + N61, N63 (2)	v1	
+419	mett	sure	2	mettois N59; remettra N60	v1	
+421	en	sure	33	en N59, N60; ensuite N59; m'en N59; + ANNEX, N61, N63 (10)	v1	
+422	envoyés	sure	1	envoyés N59	v1	
+424	ai	sure	10	aise N59; ai N59; ait N59; + N61, N63 (2)	v1	
+425	c	sure	3	inspecteurs N59; affectation N59; bonnac N62	v1	
+426	ajout	sure	3	j'ajoutai N59; d'ajouter N59	v1	
+427	és	sure	3	does N59; emanés N59; couchés N60	v1	
+429	été	sure	19	été N59, N60; eté N59, N60, N62; n'étoit N59; + ANNEX, N61, N63 (4)	v1	
+430	de la	sure	17	de la N59, N60, N62; de N59 (value also: de); + N61, N63 (5)	v1	
+431	ce	sure	15	annoncé N59; ce N59, N60, N62; condescendance N59; + N61 (1)	v1	
+433	nord	sure	2	le nord N61 (also in the end padding of N63)	v2-new	
+434	lieu	sure	2	lieu N59	v1	
+435	n'y	sure	2	n'y N60; + N63 (1)	v1	
+436	preten	sure	3	pretend N62; + N61 (2)	v1	
+437	satisfait	sure	5	satisfaits N59; satisfait N59; satisfaisante N59 (value also: satisfai)	v1	
+439	euse	sure	4	scrupuleusement N59; avantageuse N62; serieusement N62; + N63 (1)	v1	
+440	seigneur	sure	1	monseigneur ANNEX	v2-new	
+443	toujours	sure	1	toujours N59	v1	
+444	v	sure	3	suivre N59; + degouter N61 (u)	v2-promoted from probable	
+446	pro	sure	7	probité N59; promptitude N59; prochain N59; + N61 (2)	v1	
+447	l'on	sure	8	l'on N59, N62; + N61 (3)	v1	
+450	chiffre	sure	1	dechiffrer N61	v2-new	
+452	commerce	sure	1	commerce N61	v2-new	
+453	tation	sure	1	representation N59	v1	
+454	attenti	sure	3	attentif N59; attentions N59; + ANNEX (1)	v1	
+455	terminer	sure	1	terminer N62	v1	
+456	don	sure	6	donc N59; dont N62; difficulté N59; + N61, N63 (3)	v1	
+459	e	sure	15	parié N59; semaine N59; s'enonce N59; + N61, N63 (6)	v1	
+460	aussi	sure	3	aussi N59; faisoit N59	v1	
+462	autres	sure	3	autres N59, N62; + ANNEX (1)	v1	
+463	ay	probable	2	ayant N60; + N61 (1)	v1	
+464		null	1	end padding of N61 only (outside the text)	v2-new	
+465	u	sure	1	preuves N59	v1	
+467	si	sure	10	visite N59; dissiper N59; si N59, N60; + ANNEX, N61 (3)	v1	
+469	qu'elle	sure	6	quelle N59; qu'elle N59, N60; auquel N59; + N61, N63 (2)	v1	
+470	votre	sure	2	votre N59	v1	
+471	lui	sure	8	lui N59, N62; + N61 (2)	v1	
+472	m'	sure	3	m'ayant N59; m'avoit N59; + N61 (1)	v1	
+473	il	sure	14	il N59; williams N62; s'ils N60 (value also: ils); + ANNEX, N61, N63 (5)	v1	
+474	fin	sure	3	finis N59; finesse N59; finit N60	v1	
+475	imaginés	sure	1	imaginés N59	v1	
+476	ba	sure	6	verballe N59; verbalement N59; verbale N59; + ANNEX, N61 (2)	v1	
+477	connoiss	sure	4	connoissance N59; reconnoissance N59; connoissez N59 (value also: connoissan)	v1	
+479	ont	sure	1	ont N61 (en ont, ont occasionné)	v2-new	
+480	soit	sure	7	faisoit N59; + N61 (4)	v1	
+481	voir	sure	3	voir N59; entrevoir N60	v1	
+482	et	sure	8	et N59; + N61, N63 (2)	v1	
+483	on	sure	14	on N59, N60, N62; etonné N59; + N61, N63 (9)	v1	
+485	il	sure	25	il N59, N60, N62; ils N59, N60; bienveillance N59 (value also: ils); + ANNEX, N61, N63 (8)	v1	
+486	e	sure	1	prierois N59	v1	
+487	ont	sure	4	ont N59; feront N62; + en ont N61; ont remarqué N61	v2-promoted from probable	
+488	il y a	sure	2	il y a N61 (2 times)	v2-new	
+490	veut	sure	2	veut N59, N62	v1	
+491	sion	sure	4	l'impression N59; + N61, N63 (2)	v1	
+492	sieur	sure	5	plusieurs N60; sieur N62; + N61, N63 (3)	v1	
+495	oit	sure	11	seroit N59; flattoit N59; croyoit N59; + N61 (2)	v1	
+496	mal	sure	6	mal N59, N60; d'albemarle N59; malgré N59	v1	
+497	ignorance	sure	1	ignorance N61	v2-new	
+498	fer	sure	3	fermé N59; feroit N59; ferme N59	v1	
+499	e	sure	1	inquietude N61	v2-new	
+500	quatre	sure	2	quatre N59; + N63 (1)	v1	N63: « entre ces 500 cours » faces « ces deux Cours » (v1: 1 occurrence)
+501	ra	sure	15	raporter N59; fera N59; pensera N59, N60; + ANNEX, N61 (3)	v1	
+502	sort	sure	2	sorti N61; sortir ANNEX	v2-new	
+505	même	sure	5	mêmes N59, N60; même N60; + N61 (1)	v1	
+506	instrui	sure	3	instruits N59; + N61 (1)	v1	
+507	mi	sure	16	limite N59; committé N59, N60; mit N59 (value also: mis, mit); + N61, N63 (4)	v1	
+508	parl	sure	3	parler N59; parlé N59; + N61 (1)	v1	
+510	souvent	sure	1	souvent N59	v1	
+511	qui	probable	1	qui N59	v1	
+515	y	sure	9	yeux N59; y N59; york N59; + N61, N63 (3)	v1	
+517	t	sure	4	ouvert N59; flattoit N59; satisfait N59	v1	
+518	rend	sure	12	rendez N59; rendre N59; rendû N60 (value also: ren, rendre); + N61, N63 (3)	v1	
+520	tant	sure	1	constant N61	v2-new	
+521	reponse	sure	18	reponse N59, N60; repondre N59; repondis N59; + N61 (4)	v1	
+522	pais	sure	3	païs N59; païs-bas N62; + N61 (1)	v1	
+523	interess	sure	5	interessent N59; interessante N59, N62; interessant N59	v1	
+524	ga	sure	3	gazettes N59, N62; + N61 (1)	v1	
+525	resolution	sure	1	resolution N59	v1	
+526	pendant	sure	3	cependant N59; pendant N62; + N63 (1)	v1	
+527	artific	sure	1	artificieuse N63	v2-new	
+528	resolution	sure	1	resolution N60	v1	
+529	tems	sure	3	tems N59, N60	v1	
+530	raison	probable	1	raison N59	v1	
+531	personnes	sure	1	personnes N61	v2-new	
+532	rien	sure	1	rien N60	v1	
+533	temoigné	sure	1	temoigné N60	v1	
+534	peu	sure	3	peu N59; peut N59	v1	
+536	gens	sure	3	gens N59; + N61 (2)	v1	
+538	mon	sure	8	mon N59; montausier N59; + ANNEX, N61, N63 (4)	v1	
+541	ne	sure	24	journée N59; ne N59, N60, N62; borne N59 (value also: né); + ANNEX, N61, N63 (11)	v1	
+542		null	1	end padding of N61 only (outside the text)	v2-new	
+543	sent	sure	6	sentir N59; fussent N59; eussent N59; + N61 (1)	v1	
+544	van	sure	2	van N59; d'avantage N59	v1	
+546	nous	sure	1	nous N59	v1	
+547	leur	sure	12	leur N59, N60; leurs N59, N60; faisoit N59; + N61 (2)	v1	
+548	etats generaux	sure	15	etats generaux N59, N60; etats N59; + N61 (1)	v1	
+549	cer	sure	2	d'annoncer N59; concerter N59	v1	
+551	cette	sure	8	cette N59, N60; cet N59; + N61 (1)	v1	
+552	savoir	probable	2	savoir N60; apprendrons N60	v1	
+554	venir	sure	3	l'avenir N59; parvenir N59; + N61 (1)	v1	« par·554·687 » = parvenue (venu·e): a variant only
+556	devoit	sure	6	devoit N59, N60; devoir N59; je voulois N59	v1	
+557	che	sure	7	chez N59, N62; saxe N62; + N61 (3)	v1	
+558	le conseiller pensionaire	sure	5	le conseiller pensionaire N59	v1	
+559	cinq	sure	2	cinq N59; + N61 (1)	v1	
+560	troupes	sure	3	troupes N62; + N61 (1)	v1	
+565	l	sure	6	l'assemblée N59; l'occasion N59; + N61, N63 (3)	v1	
+566		null	1	end padding of N61 only (outside the text)	v2-new	
+567	droit	sure	3	droit N59; faudroit N59; droiture N59	v1	
+569	ici	sure	9	ici N60, N62; + N61, N63 (5)	v1	
+570	difficulté	sure	1	difficulté N59	v1	
+571	or	sure	3	york N59; commissorial N60	v1	
+572	marquis	sure	2	marquis ANNEX (2 times)	v2-new	
+573	as	probable	1	amas N61 (828·573; depends on 828 = am)	v2-new	
+574		null	2	head or end of a dispatch only (outside the text); + N61 (1)	v1	classed null in v1; N61: inside the text after « une reponse », where the clear has « formelle »
+577	fi	sure	1	greffier N59	v1	
+578	president	sure	4	president N59, N60	v1	
+579	si	sure	3	si N60, N62; s'ils N60	v1	
+580	provinces	probable	1	provinces N59	v1	
+582	l'imperatrice reine	sure	1	l'imperatrice reine N62	v1	
+583	b	probable	1	brabant N62	v1	
+584	ecrits	sure	1	écrits N59	v1	
+585	in	sure	15	inspection N59; d'ingenieurs N59; introduire N59; + N61 (5)	v1	
+587	consideration	sure	3	consideration N59; + N61 (1)	v1	
+588	ait	probable	2	ait N59; ayant N60	v1	
+589		null	6	head or end of a dispatch only (outside the text); + ANNEX, N61 (2)	v1	
+590	l'envoyé	sure	2	l'envoyé N62; + N61 (1)	v1	
+591	vent	sure	2	doivent N59; + N61 (1)	v1	
+592	marqu	sure	4	remarquoit N59; marques N59; + N61 (1)	v1	
+593	fa	sure	11	façon N59, N60, N62; faveur N59; falloit N59; + N61, N63 (5)	v1	
+594	mauvais	probable	2	un aussi [594] com p N59; + bien mauvaises N61 (N59: « un aussi mauvais compte », not in the period clear)	v2-new	
+597		unknown	1	N61 « parlassent d'[597] ne jugerez »: word absent from the period clear	v2-new	
+598	dre	sure	6	perdre N59; entendre N59, N62; attendre N59	v1	
+599	ec	sure	1	écouta N59	v1	
+601	a	sure	39	demanda N59; pria N59; à N59, N60, N62; + ANNEX, N61, N63 (10)	v1	
+602	corps	sure	1	corps N61	v2-new	
+604	croire	sure	2	croire N60; + N61 (1)	v1	
+605	caracter	sure	3	caractère N59; caracterisées N60; caractere N62	v1	
+609	en	sure	25	en N59, N60; n'en N59; l'entend N59; + ANNEX, N61, N63 (10)	v1	
+612	negociation	sure	3	negociation N62; + N63 (2)	v1	
+613	plu	sure	8	plus N59, N62; plusieurs N60; + ANNEX, N61 (4)	v1	
+616	n	sure	14	n'avois N59; n'étoit N59; dunkerque N59; + N61 (4)	v1	
+617	été	sure	7	été N60; eté N62, N60; étoit N59; + ANNEX, N63 (2)	v1	
+620	point	sure	7	point N59, N62; points N60; + ANNEX, N61 (2)	v1	
+623	an	sure	8	annoncé N59; emanés N59; d'annoncer N59; + N61 (1)	v1	
+626	honneur	sure	3	l'honneur N59; + N61, N63 (2)	v1	
+627	ja	sure	2	jamais N59	v1	
+628	couch	probable	1	couchés N60	v1	
+629	assur	sure	3	m'assurer N59; + N61, N63 (2)	v1	
+632	quels	sure	1	les quels N61	v2-new	
+633	vouloit	sure	1	vouloit N59	v1	
+634	commiss	sure	1	commissorial N60	v1	
+635	sier	probable	1	montausier N59	v1	
+636	confirm	sure	4	confirmer N59; confirma N60; confirment N62; + N63 (1)	v1	
+637	ée	sure	1	proposée N59	v1	
+639	barriere	sure	3	barriere N62; + N61 (1)	v1	
+641	matiere	sure	1	matiere N62	v1	
+642	import	sure	1	importance N62	v1	
+643		null	7	head or end of a dispatch only (outside the text); + N61, N63 (4)	v1	
+644		null	1	end padding of N61 only (outside the text)	v2-new	
+645	s	sure	13	prescrivés N59; d'ingenieurs N59; eussent N59; + N61, N63 (5)	v1	
+652	contré	sure	1	rencontré N59	v1	
+653	beaucoup	sure	3	beaucoup N59, N62; + N61 (1)	v1	
+654	à	sure	9	à N59, N60, N62; a N60; + N61, N63 (2)	v1	
+655	la cour	sure	7	la cour N60, N62; + N61 (4)	v1	
+656	l	sure	1	zeelande N59	v1	
+658	fu	sure	1	furent N59; fussent N59	v1	
+659	embarras	sure	1	d'embarras N61	v2-new	
+660	aire	sure	2	secretaire N59	v1	
+662	esper	probable	1	esperer N62	v1	
+663	demand	sure	3	demanda N59; demandé N59; + N61 (1)	v1	
+664	etrangers	sure	1	etrangers N61	v2-new	
+669	dresde	sure	1	dresde N62	v1	
+670	comte	sure	3	comte N63 (3 times, 1 of them a repetition by the copyist)	v2-new	
+671	aujourd'hui	sure	4	aujourd'hui N59	v1	
+673	mand	sure	2	mandement N59; mandée N62	v1	
+674	que	sure	21	que N59, N60; dunkerque N59; que le sieur de N59; + N61 (6)	v1	
+675	so	sure	2	besogne N59	v1	
+678	im	sure	3	l'impression N59; + N61 (1)	v1	
+680	ver	sure	11	verballe N59; verbalement N59; ouvert N59; + ANNEX, N61 (4)	v1	
+682	ses	sure	6	ses N59, N62; caracterisées N60; + ANNEX, N61 (2)	v1	
+684	fe	sure	4	fera N59; affecte N59; affectation N59	v1	
+687	vé	sure	11	m'avez N59; prescrivés N59; avez N59; + N61, N63 (5)	v1	« par·554·687 » = parvenue; 687 also serves as « ve » (preuve = pre·v·ve): a variant only
+688	service	sure	3	service N59; services N62; + N61 (1)	v1	
+692	l'on	sure	2	long N59; l'on N60	v1	
+694	f	sure	4	respectifs N59; greffier N59; affirmatif N59	v1	
+699	ant	sure	6	disant N59; interessante N59, N62; interessant N59	v1	
+701		unknown	3	place name at the three « ---- » of N63 (à ----); no value attested	v2-new	
+703	cre	sure	1	credit N62	v1	
+704	representation	sure	1	representation N60	v1	
+708	bl	sure	2	comblez N62; + N61 (1)	v1	
+709	monsr	sure	16	monsr N59, N60, N62; + ANNEX, N61 (4)	v1	
+713	encore	sure	2	encore N59; + ANNEX (1)	v1	
+715	bu	probable	2	contribué N62; + N63 (1)	v1	
+716	da	sure	2	d'avantage N59; retardat N59	v1	
+717	envoy	sure	2	envoyer N63; envoyé N63	v2-new	
+718	de	sure	22	de N59, N60, N62; + N61, N63 (7)	v1	
+719	ancien	sure	1	ancien N63	v2-new	
+720	intention	sure	3	intention N61, ANNEX; intentionnés N61	v2-new	
+721	ne	sure	8	ne N59, N62; etonné N59; criminel N62; + N61 (1)	v1	
+722	point	sure	1	point N62	v1	
+723	rois	sure	4	j'aurois N59; porterois N59; prierois N59	v1	
+725	ni	sure	8	d'ingenieurs N59; + N61, N63 (6)	v1	
+726	laiss	sure	2	laissé N59; + N61 (1)	v1	
+727	l	sure	4	schullenbourg N63; cavallerie N61	v2-new	
+728	est	sure	2	n'est N59; + ANNEX (1)	v1	
+730	juge	sure	5	jugement N59; juger N59 (value also: jug); + N61 (2)	v1	
+732	employé	sure	1	employé N62	v1	
+733	cour	sure	2	cours N63; la cour N63	v2-new	
+734	besoin	sure	1	besoin N61	v2-new	
+735	avoi	sure	2	avoit N61; avoir N61	v2-new	
+736	accord	sure	2	accordés N62; accord N62	v1	
+737	bourg	sure	3	schullenbourg N63	v2-new	
+741	af	sure	3	affirmatif N59; affecte N59; affectation N59	v1	
+742	moyen	sure	2	moyens N59; moyen N60	v1	
+744	gne	sure	3	besogne N59; + N61 (1)	v1	
+745	ent	sure	12	avoient N59, N60; entier N59; l'entend N59; + N61 (3)	v1	
+746	declaration	sure	2	declaration N59	v1	
+747	etoient	probable	1	étoient N60	v1	
+749	imparfaite	sure	1	imparfaitement N59	v1	
+750	ouvrages	sure	2	ouvrages N59	v1	
+751	qui	sure	3	qui N60; + N61 (2)	v1	
+752	ordres	sure	3	ordres N59, N62; ordre N59	v1	
+753	soupçons	sure	3	soupçons N59, N60; + ANNEX (1)	v1	
+754	w	sure	1	williams N62	v1	
+755	quoi	sure	2	quoique N59; quoi N60	v1	
+756	ministres	sure	8	ministres N59, N62; ministre N59; + N61, N63 (5)	v1	
+758	pense	sure	6	pense N59; pensera N59, N60; penser N60; + N61 (1)	v1	
+759	reflexions	sure	3	reflexions N59, N60	v1	
+760	su	sure	4	supposé N59; sugerera N59; supprimé N59; + ANNEX (1)	v1	
+762	paroit	sure	2	paroit N62; + N61 (1)	v1	
+763	mo	sure	6	demolition N59; mort N62; gravemoer N62; + N61 (2)	v1	
+764	partie	sure	2	partie N59, N60	v1	
+766	pas	sure	12	pas N59, N62; passer N62; + ANNEX, N61, N63 (6)	v1	
+767	mois	sure	2	mois N59; + N61 (1)	v1	« chez moi »: variant moi / mois
+768	etre	sure	7	être N59, N60; + N61 (4)	v1	
+769	traité	probable	1	traité N61 (6 overwritten: perhaps 789 = traité)	v2-new	
+772	ces	sure	4	ces N63, N61 (ces deux cours; par ces mots; sur ces nouvelles; chez ces gens-ci)	v2-new	
+773	ap	sure	2	appercevoir N59; apperçu N59	v1	
+775	lettre	sure	2	lettre N63, N61	v2-new	
+777	port	sure	9	porté N59, N60; porterois N59; porter N59; + N61 (1)	v1	
+780	na	sure	10	n'a N59, N62; bonnac N62; saxe N62; + ANNEX, N61, N63 (6)	v1	
+783	ron	sure	1	patron N63	v2-new	
+786	tion	sure	4	inspection N59; demolition N59; distinction N59	v1	
+787	tout	sure	3	tout N59; tous N59	v1	
+789	traité	sure	4	traité N59; traités N59; + N61 (1)	v1	
+790	premiere	sure	1	premiere N59	v1	
+791	trouvé	sure	3	trouvé N60; trouve N62	v1	
+792	prince	sure	1	prince N63	v2-new	
+795	vi	sure	8	l'aviez N59; visite N59; envisager N59	v1	
+798	dre	sure	1	repondre N59	v1	
+801	bi	sure	2	probité N59; + N63 (1)	v1	
+803	ge	sure	7	voyage N59, N62; usage N59; d'avantage N59; + N61 (1)	v1	
+806	em	sure	3	emanés N59; differement N59; + N61 (1)	v1	
+809	ge	sure	4	d'ingenieurs N59; sugerera N59; arrerages N62	v1	
+812	ger	sure	1	envisager N59	v1	
+817	car	sure	1	car N60	v1	
+818	er	sure	16	presenter N59; differer N59; confirmer N59; + N61 (2)	v1	
+820	pe	sure	7	repeter N59; inspection N59; respectifs N59; + N63 (1)	v1	
+821	mettre	sure	3	remettre N59; mettre N59; + N61 (1)	v1	
+822	t	sure	8	instruits N59; annonçoit N59; bruit N59; + ANNEX, N61, N63 (3)	v1	
+823	go	probable	1	degouter N61 (823·444; « g » possible)	v2-new	
+824	etat	sure	4	état N59; etats N62; + ANNEX, N61 (2)	v1	
+825	der	sure	2	der N59; liquider N62	v1	
+826	cen	sure	1	condescendance N59	v1	
+828	ami	sure	6	amis N60, N62; williams N62; devoiler N62; + N61 (1)	v1	828·573 = amas, ent·828·er = entamer: the value seems to be « am »
+830	al	sure	5	j'allai N59; allarmes N59; d'albemarle N59	v1	
+834	mitté	sure	1	committé N60	v1	
+835	z	probable	4	chez N59; + N61, N63 (2)	v1	
+837	ze	sure	5	zeelande N59; gazettes N59, N62; + N61 (2)	v1	
+838		null	2	head or end of a dispatch only (outside the text); + N61 (1)	v1	classed null in v1; N61: inside the text at the end of « Mirepoix » (mi·re·968·264·838): probably « x »
+841	mouvements	sure	2	mouvements N61 (2 times)	v2-new	
+843	che	sure	7	chez N59; attachement N59; chevalier N62; + ANNEX, N61 (3)	v1	
+847	ns	sure	6	vins N59; apprendrons N60; gronsfeld N62; + N61, N63 (2)	v1	
+848	pre	sure	14	precise N59; prescrivés N59; près N59 (value also: près); + N61 (5)	v1	
+849	ten	sure	7	entendre N59, N62; attendu N59; attendre N59; + N61, N63 (2)	v1	
+850	tard	sure	1	tarder N59	v1	
+851	roi	sure	16	plairoit N59; roi N59; auroit N59 (value also: roit); + N61 (4)	v1	
+855	rompi	sure	1	rompis N61	v2-new	
+856	tes	probable	2	gazettes N62; + ANNEX (1)	v1	
+858	ti	sure	3	tirer N59; + N61 (2)	v1	
+862		unknown	1	ami l' [862] le desir N62	v1	
+863	eur	sure	3	d'ingenieurs N59; inspecteurs N59; faveur N59	v1	
+866	ar	sure	6	arrivé N59, N62; l'arret N59; arrerages N62; + N61 (3)	v1	
+867	examiné	sure	1	examiné N59	v1	
+868	ner	sure	7	terminer N59; retourner N62; + ANNEX, N61, N63 (4)	v1	
+869	persuadé	sure	4	persuadé N60, N62; persuasion N59; + N63 (1)	v1	
+870	res	sure	5	respectifs N59; respiroit N60; reste N60; + N61 (1)	v1	
+871	ta	sure	11	écouta N59; citai N59; n'insista N59; + N61, N63 (3)	v1	
+872	ro	sure	6	introduire N59; roche N62; + ANNEX, N61 (4)	v1	
+873	non	sure	7	annoncé N59; d'annoncer N59; s'enonce N59; + ANNEX (1)	v1	
+875	tr	sure	3	penêtrer N63; montrer N61; naitre N61 (value also: tre)	v2-new	
+877	te	sure	1	materiaux N59	v1	
+878	te	sure	8	committé N59; ensuite N59; probité N59	v1	
+884	verité	sure	1	verité N60	v1	
+885	fi	sure	6	fis N59, N62; fit N59; affirmatif N59	v1	
+890	conseil	sure	2	conseil N59; + N61 (1)	v1	
+891	chu	sure	3	schullenbourg N63 (3 times, 1 of them a repetition by the copyist)	v2-new	
+893	tenir	sure	1	tenir N62	v1	
+898	va	sure	6	vais N59; varient N60; va N62; + N61 (1)	v1	
+899	propos	sure	9	proposoit N59; proposition N59; propos N59, N62; + N61 (2)	v1	
+901	convenables	sure	1	convenables N61	v2-new	
+904	lu	sure	5	voulu N59; lû N60; voulû N60; + ANNEX, N61 (2)	v1	
+905	armes	sure	1	d'armes N61	v2-new	
+906	dis	sure	7	repondis N59; dis-je N59; distinction N59; + N61, N63 (2)	v1	
+907	article	sure	4	article N59; l'article N59	v1	
+908	cha	sure	2	champ N59; prochain N59	v1	
+910	ci	sure	7	precise N59; citte N59; citai N59; + N61 (1)	v1	
+911	aux	sure	21	aux N59, N60, N62; materiaux N59; au N59, N60, N62 (value also: au); + ANNEX, N61 (4)	v1	
+912	do	sure	2	does N59; + N61 (1)	v1	
+913	com	sure	15	compte N59, N62; complaisance N59, N60; comptoit N59; + ANNEX, N61 (4)	v1	
+914	at	sure	4	attendu N59; attendre N59; attachement N59; + N61 (1)	v1	
+916	aucune	sure	2	aucune N59; + N61 (1)	v1	
+918	co	sure	9	committé N59, N60; annonçoit N59; decouvrir N59; + ANNEX, N61 (2)	v1	
+920	a	probable	1	avouez N59	v1	
+921	li	sure	6	limite N59; demolition N59; liquider N62; + N61 (1)	v1	
+925	re	sure	49	lecture N59; repeter N59; remettre N59; + ANNEX, N61, N63 (16)	v1	
+927	u	sure	9	parut N60; retourner N62; decouvrir N59 (value also: er ?); + ANNEX, N61, N63 (5)	v1	gouverne·927 (gouverneur, N63), ou·927·ir (ouvrir, N61), ou·927·ier, re·to·927·ner, de·co·927·ir: the value seems to be « ur / vr » (v1 already noted « er ? »)
+928	bo	probable	1	borne N59	v1	
+933	ru	sure	1	parû N59	v1	
+935	tu	sure	6	lecture N59; droiture N59; promptitude N59; + N61 (1)	v1	
+937	ier	sure	3	entier N59; greffier N59; + ANNEX (1)	v1	
+938	sentimens	sure	1	sentimens N59	v1	
+939	ville	probable	2	[?rovillere] ANNEX (2 times; name of doubtful reading in the period clear)	v2-new	
+940	autant	sure	3	qu'autant N59; autant N59; + ANNEX (1)	v1	
+941	seule	sure	2	seule N59	v1	
+942	vo	sure	3	voila N59; voyage N62; + ANNEX (1)	v1	
+943	maine	sure	6	semaine N59, N60; lendemain entendant N59; lendemain N59	v1	
+944	foi	sure	3	fois N59; fois-ci N59; foy N59	v1	
+945	be	sure	7	tomber N59; besogne N59; d'albemarle N59; + N61, N63 (3)	v1	
+949	volonté	sure	2	volonté N62; + ANNEX (1)	v1	
+950	nu	sure	3	contenu N59; nulle N59; + N61 (1)	v1	
+951	us	sure	4	usage N59; d'usage N60; reussite N62; + N61 (1)	v1	
+952	sou	sure	4	sous N59, N62; sourire N59; soupa N60	v1	
+953	er	sure	10	juger N59; porter N59; borne N59 (value also: r); + N61, N63 (5)	v1	
+954	st	probable	1	Steuer N63 (st·eu·er; neighbours of doubtful reading)	v2-new	
+955	ter	sure	7	repeter N59; concerter N59; terminer N59; + N61 (3)	v1	
+956	rent	sure	1	furent N59	v1	
+957	per	sure	6	perdre N59; appercevoir N59; apperçu N59; + N63 (1)	v1	
+959	cri	sure	3	prescrivés N59; criminel N62; + N61 (1)	v1	
+960	ex	sure	6	s'exprime N59; expliqués N60; l'extradition N62; + N61, N63 (3)	v1	
+961	maitres	sure	6	maitres N59, N62; + N61, N63 (2)	v1	
+962	present	sure	13	presenter N59, N60; presenté N59, N60; presente N59 (value also: presenté); + N61, N63 (3)	v1	
+965	au	sure	8	aux N59; au N59; auroient N59 (value also: aux); + N61 (1)	v1	
+966	ri	sure	11	parié N59; sourire N59; materiaux N59; + N61 (3)	v1	
+967	tout	sure	10	tout N59, N60, N62; toutes N59; toute N59; + ANNEX, N61, N63 (4)	v1	
+968	posé	sure	3	supposé N59; + ANNEX, N61 (2)	v1	N61: mi·re·968·i·838 = Mirepoix; annex: su·p·968·164 = supposé: the value seems to be « po »
+970	form	probable	1	formoit N61 (neighbour 406 new)	v2-new	
+972	m	sure	1	tomber N59	v1	
+974	de	sure	17	de N59, N60, N62; lendemain N59; decouvrir N59; + N61, N63 (3)	v1	
+978	elles	sure	2	elles N60; qu'elles N60	v1	
+979	etre	sure	4	etre N59; être N59, N62; + ANNEX (1)	v1	
+981	dire	sure	1	dire N59	v1	
+982	avec	sure	5	avec N59, N62; + N63 (1)	v1	
+983	faire	sure	5	faire N59; + N61 (1)	v1	
+984	avant	sure	3	avant N59; avantageuse N62; avancé N59	v1	
+985	leur	sure	1	controlleur ANNEX	v2-new	
+986	etoient	sure	2	etoient N60; + N61 (1)	v1	
+987	té	sure	25	contenu N59; ensuite N59; compte N59, N62 (value also: te); + ANNEX, N61, N63 (6)	v1	
+988	s vos	sure	2	sous vos N62; + N61 (1)	v1	
+990	mais	sure	5	jamais N59; mais N59, N62	v1	
+992	par	sure	10	par N59, N60, N62; parut N59; parvenir N59; + N61 (1)	v1	
+993	tion	sure	4	affectation N59; speculations N62; l'extradition N62; + N61 (1)	v1	
+994	pas	sure	8	pas N59, N62; + ANNEX, N61 (2)	v1	
+995	une	sure	10	d'une N59; une N59, N60, N62; un N59; + N61, N63 (4)	v1	
+996	ve	sure	3	bienveillance N59; arrivé N59; gravemoer N62	v1	
+997	entre	probable	1	interessante entre N62	v1	
+999	tés	sure	5	êtes N59; gazettes N59; bontés N60, N62; + N61 (1)	v1	
+1000	son	sure	12	sont N59, N60, N62; son N59, N60; + ANNEX, N61, N63 (6)	v1	
+1001		null	1	head or end of a dispatch only (outside the text)	v1	
+1008		null	3	head or end of a dispatch only (outside the text); + N63 (1)	v1	
+1010	y	sure	11	y N59, N62; d'y N59; york N59; + ANNEX, N61, N63 (5)	v1	
+1030	quatre	sure	1	quatre N59	v1	
+1035	six	sure	1	six N59	v1	
+1037		null	5	head or end of a dispatch only (outside the text); + ANNEX, N61 (2)	v1	
+1042	t	sure	1	mort N62	v1	
+1046	zi	probable	1	magazins N61 (neighbour 824 to be read 524)	v2-new	
+1047	huit	sure	1	huit N59	v1	
+1049	canton	sure	1	cantonner N61	v2-new	
+1050	dauphiné	sure	1	dauphiné N61	v2-new	
+1051	de pologne	sure	2	de pologne N62; + N63 (1)	v1	
+1052	dix	probable	1	dix N59	v1	
+1061	s	sure	2	satisfaits N59; + mots N61	v2-promoted from probable	
+1065		unknown	1	a number at the « ---- » of N61 (augmentation de ---- hommes); no value attested	v2-new	
+1068	hi	sure	4	hier N59, N60, N62; + N61 (1)	v1	
+1070	.	sure	9	fin de phrase N59, N60, N62; + N61, N63 (3)	v1	
+1072	ir	sure	10	air N59; sentir N59; decouvrir N59; + ANNEX, N61 (5)	v1	
+1073	mepri	sure	1	meprises N61	v2-new	
+1077	hambourg	sure	1	hambourg N63	v2-new	
+1081	fo	sure	4	fois N59; fonds N62; + N61 (2)	v1	
+1083	mil	sure	1	mil N59	v1	
+1084	.	sure	11	fin de phrase N59, N62; + ANNEX, N61, N63 (6)	v1	
+1086	er	probable	1	esperer N62	v1	
+1088	j	sure	3	j'aurois N59; j'allai N59 (value also: i); + faisoit N61 (i)	v2-promoted from probable	
+1090	utrecht	probable	2	d'utrecht N62	v1	
+1091	os	sure	1	oser N62	v1	
+1092	le comte	sure	1	le comte N59	v1	
+1096	de cologne	sure	2	de cologne N63, N61	v2-new	
+1097	di	sure	4	dise N59; l'extradition N62; + N61, N63 (2)	v1	
+1104	fre	probable	1	frere ANNEX (3rd digit of the group doubtful)	v2-new	
+1108	gi	sure	2	giraut N62; + N61 (1)	v1	
+1109	ke	sure	5	dunkerque N59; york N59	v1	
+1115	gre	sure	2	greffier N59; malgré N59	v1	
+1116	ut	sure	3	parut N59; giraut N62; + N61 (1)	v1	
+1122	vouez	probable	1	avouez N59	v1	
+1126	gna	sure	1	signature N60	v1	
+1131		null	1	end padding of N61 only (outside the text)	v2-new	
+1132	t	sure	11	put N59; flattoit N59; part N59; + ANNEX, N61 (3)	v1	
+1134	gni	sure	1	compagnie N61	v2-new	
+1135	r	sure	16	dunkerque N59; tomber N59; allarmes N59; + N61, N63 (5)	v1	
+1137	saxe	sure	3	saxe N62; saxons N62	v1	
+1138	gra	sure	1	gravemoer N62	v1	
+1146	sept	sure	2	sept N59	v1	
+1149	pli	sure	3	replia N59; expliqués N60; + N61 (1)	v1	
+1152	s	sure	5	fis N59; respectifs N59; près N59	v1	
+1156	l'	sure	15	l'aviez N59; l'angleterre N59; falloit N59; + ANNEX, N61, N63 (10)	v1	
+1158	onze	probable	1	onze N61 (neighbour 5 = heureux in v1, « heures » in the period clear)	v2-new	
+1162	e	sure	1	êtes N59	v1	
+1163	quinze	sure	1	quinze N59	v1	
+1164	tra	sure	5	l'extradition N62; remettra N60; les N59; + N61, N63 (2)	v1	
+1167	flat	probable	1	flattoit N59	v1	
+1168	cent	probable	1	cent N59	v1	
+1173	to	sure	6	tomber N59; ton N59; retourner N62; + ANNEX, N61 (3)	v1	
+1175	baron	sure	1	baron N63	v2-new	
+1183	bra	probable	1	brabant N62	v1	
+1185	jo	sure	2	joins N61 (2 times)	v2-new	
+1187	s	sure	15	complaisance N59, N60; n'insista N59; vais N59; + N61, N63 (4)	v1	
+1190	cu	sure	2	apperçu N59; speculations N62	v1	
+1194	gro	sure	2	gronsfeld N62; + N61 (1)	v1	
+1195	ti	sure	7	respectifs N59; distinction N59; affirmatif N59	v1	
+1196	plai	sure	6	plairoit N59; complaisance N59, N60; plaisent N59; + N61 (1)	v1	
+1197	brui	sure	1	bruit N59	v1	
+1198	pi	sure	1	respiroit N60	v1	
+1200	ple	sure	1	complette N61	v2-new	

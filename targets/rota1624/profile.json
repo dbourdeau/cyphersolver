@@ -175,7 +175,9 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 72 tokens, 18 types, it-cinquecento order 4: reading -2.45 per letter; Verdict: too short.",
    "result": "partial"
-  }
+  },
+  {"date": "2026-12-01", "kind": "control", "what": "Key replay added (replay.py, docs/_replay.py): decode.py's tables (letter groups L with 20 = n and 70 = o, word signs S) applied to transcription.txt and compared with reading.txt, the letter as one run, clear text kept only as anchors; ticked, barred and prefixed numbers, code 64, unlisted groups and the signs decode.py has no value for are open codes, and the reading's [nn] and {x} are holes. 90 valued units (72 letter groups, 18 signs) all the key's output; 39 of the 41 reading words they fall in exact; 54 open-code units not counted. Two unmarked differences: etc. where the sign & gives et; bracketed in reading.txt, no letter changed: et[c] (twice), with a header line in its Conventions. Replay: reproduces. Weak as a check: the key was recovered from this same leaf through the clear text, and only 41 words carry cipher with a value. One sentence on the marks added to docs/rota1624.html.", "result": "worked"},
+  {"date": "2026-12-14", "kind": "verification", "technique": ["manual reconstruction"], "what": "L4-L20 of f. 233r (scan 469), 143 cipher positions, compared with transcription.txt: all agree; three shapes read differently and left as doubts (L16 51 bar not tick; L19 the sign before 34 perhaps e?, the second c perhaps e; L9 m or in); letter values unchanged, 70 = o still tentative (issue #2222, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -224,6 +226,13 @@
     "role": "pointer",
     "note": "showed that it is not the Camerarius 1621-22 code and that an attack on the numbers as a code fails (issue #254)",
     "date": "2026-11-04"
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: 143 cipher positions of lines L4-L20 compared with scan 469, three shape doubts noted, no change to key or reading",
+    "date": "2026-12-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2222"
    }
   ],
   "gaps": [

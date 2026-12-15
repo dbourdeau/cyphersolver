@@ -35,6 +35,50 @@ four-digit standard telegraph code (電報新編), with no additive.
 with status and emendations), `reading.md` (Chinese text, doubtful codes in {braces}), `translation.md` (English).
 Doubtful letters were re-read on the scans by Brice Dudout in blind panels before publication.
 
+## Proposed re-reads (issue #2185, Jason Yao, 14 Dec 2026)
+
+Jason Yao (`yao`, GitHub y22t19053) re-read rows of this target on the JACAR scans and listed them in issue #2185 (14 Dec 2026), with the old and new value of each; the full list for this target is `proposed_rereads_issue2185.tsv`. Every old value (code or letters, character, status `douteux`) matched this folder's files before the change. 4 rows change a code (0144a #4 cice -> cici; 0145 #41 faho -> faha and #42 jilu -> jelu; 0160a #36 taqo -> toqo) and 3 rows change only the status (0115b #26, #33, #36, the same code belo). The four changes are applied in `transcription.txt` and `decryption.txt` and kept `douteux`, so the count does not move (233 of 266). Crops for 0144a #4 and 0145 #41-42 are in the issue and were not seen here; for 0160a #36 none is stated. If a second reader confirms all seven, the count would be 240 of 266 (90.2%); by telegram, 0145 would reach 45/47 and 0144a 13/15, while 0115b (45/55) and 0160a (36/40) stay under the floor, so the target stays read in part.
+
 ## Remaining gaps
+- Seven proposed upgrades (issue #2185: 4 code changes, 3 status-only) held as douteux until a second reader has checked the scans - blocker: workable
 
 - Codes marked doubtful (status "douteux") or unread ([?]) in `decryption.txt` / `reading.md`.
+
+## Read share with sure codes only (18 Nov 2026)
+
+Rule applied as written in PR #728 (owner's decision of 16 Nov 2026, README Conventions "The read share counts cipher words only"): sure only; a probable, inferred or unread unit is a hole. A Chinese telegram is wholly in cipher, and its unit here is the code: one four-figure code is one character, so
+the share is counted in codes, not words (a word is one or two characters; no word count is made). Counted from the
+status column of `decryption.txt`: `ok` and `confirmé:…` are sure; `douteux` (doubtful, the `{x}` of `reading.md`) and
+`illisible` are holes.
+
+| telegram | codes | sure | share | holes | state |
+|---|---|---|---|---|---|
+| 0091a | 20 | 18 | 0.900 | 2 douteux | read (floor) |
+| 0095a | 20 | 18 | 0.900 | 2 douteux | read (floor) |
+| 0115b | 55 | 41 | 0.745 | 13 douteux, 1 illisible | read in part |
+| 0130b | 24 | 24 | 1.000 | — | read |
+| 0131b | 20 | 19 | 0.950 | 1 douteux | read |
+| 0144a | 15 | 12 | 0.800 | 3 douteux | read in part |
+| 0145 | 47 | 43 | 0.915 | 4 douteux | read in part |
+| 0152b | 25 | 23 | 0.920 | 2 douteux | read (floor) |
+| 0160a | 40 | 35 | 0.875 | 5 douteux | read in part |
+
+**233 of 266 codes sure (87.6%)**; 7 of 9 telegrams under the bar, so the target goes **read -> read
+in part**. Before, the doubtful codes were counted as read. Many telegrams are short: one doubtful code puts a
+telegram of under 20 codes below 95%. The codes marked `douteux` are counted as they stand; none was re-read on the
+scans for this count. Counted by a script on
+`decryption.txt`; `v10_relabel.py` does not measure Chinese readings.
+
+## Floor for short texts (19 Nov 2026)
+
+README rule of 19 Nov 2026 (owner's decision): a document of fewer than 40 cipher words is read when its holes are at most 5% of its cipher words or at most 2 words, whichever allows more; never for 40 words or more; for Chinese telegraphic codes one code is one word. Applied to the counts of 18 Nov above, nothing recounted, for the documents under 95%:
+
+- 0091a: 20 codes, 2 holes -> **read** (floor used)
+- 0095a: 20 codes, 2 holes -> **read** (floor used)
+- 0152b: 25 codes, 2 holes -> **read** (floor used)
+- 0115b: 55 codes, 14 holes -> stays read in part (40 or more)
+- 0144a: 15 codes, 3 holes -> stays read in part (more than 2 holes)
+- 0145: 47 codes, 4 holes -> stays read in part (40 or more)
+- 0160a: 40 codes, 5 holes -> stays read in part (40 or more)
+
+The class stays **read in part**.

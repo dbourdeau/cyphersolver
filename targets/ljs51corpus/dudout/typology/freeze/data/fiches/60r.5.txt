@@ -1,0 +1,21 @@
+# UNITÉ 60r.5
+
+## Record chains_all.json : 60r.5
+- style: "cursive signs, many two-part: c with a dot '(٠', ﮫﻫ loop, ﻁﻪ, Δ, ح-curve, ٢, ٧/V with a stem (arrow), ﻣﻊ, ﻗﯽ, long sin stroke; dividers a dotted stem (some faint, look like plain strokes)"
+- red_gloss: false
+- technique_note: "intro 60r l.2-4: واحضر لي المولى كمال الدين ابن القاضي جمال الدين ابن الشهاب محمود مترجما ترجمه هو برسوم المشار اليه عظم الله شانه صورته = 'Kamal al-Din ... brought me a cipher he had made himself with the signs of the aforementioned (master); its form:'; after it l.11: فحللته وارسلته للمولى كمال الدين وهو"
+- notes: "Count by eye less certain than on other pages (two-part signs, faint divider dots); only l.5 checked group by group against the words. Worm hole at the right edge of l.12; dark blot top left."
+- fit_check: "fits: about 72 signs by eye (boxes counted on the overlay, removing a ٢-sign the segmenter takes for a divider on l.6 and l.7, split two-part signs and thin divider strokes counted as signs on l.9-10; ±2) = 72 letters; segmenter 80. l.5 groups 2,2,4,3 = اه وا شوقا لمن; about 18 groups vs 17 words (18 with وا شوقا)."
+- answered: "yes"
+- plaintext.text: "اه واشوقا لمن قد بدلوا صفو عيشي بعدهم بالكدر / كلما اشتقت تمنيتهم ضاع عمري في المنى واعمري"
+
+## Ligne keys_eye/REPORT.md
+| 60r.5 | 72 | 72 | 72 | 19 | 3 | 100.0% / 100.0% (69 occ.) | n/a | consistent: one letter per shape; ع two shapes; 72 = 72 with اه / وا / شوقا as enciphered; record confirmed |
+
+## keys_eye/60r.5.json (extraits)
+- label: "by-eye key from the compiler's plaintext, not independently confirmed"
+- signs: 72
+- letters: 72
+- measures: {"signs_total": 72, "letters_total": 72, "words": 18, "groups": 18, "aligned_pairs": 72, "surplus_signs": 0, "dropped_letters": 0, "shapes": 19, "singleton_shapes": 3, "singletons": ["S11", "S13", "S19"], "repeated_occurrences": 69, "consistency_letter": 1.0, "consistency_skeleton": 1.0, "letters_with_two_or_more_shapes": {"ع": ["S13", "S15"]}}
+- verdict: "consistent: 72 signs = 72 letters, 18 groups = 18 words (اه | وا | شوقا as enciphered); one letter per shape over all repeated shapes; ع has two shapes (8-curl in عيشي, ring-on-bar x4); record transcription confirmed"
+- notes: ["Rows 5-10 of image 0084_0124: 11 + 12 + 13 + 14 + 11 + 11 = 72, the record's total (its per-row 11 12 12 14 11 12 differs on l.7 and l.10).", "60r l.7 opens with ش (hump + small ε) whose ε touches the big ε of ي; read as two signs (the count needs 13 on l.7: شي | بعدهم | بالكدر).", "The two dots under the م sign on l.9 (z9r.png) are worm holes, not ink; the م of عمري on l.9 is partly scraped. ص (ram-horn V) and ك (V with looped arms) are separate shapes (cmp_v.png); ض (small ع, straight tail) and ي (big round ε) likewise."]
