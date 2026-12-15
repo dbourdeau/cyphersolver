@@ -246,12 +246,12 @@
    },
    "power": -2.904,
    "verdict": "pass",
-   "notes": "claimed per-occurrence score -3.277; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.904"
+   "notes": "claimed per-occurrence score -3.277; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.904. Run on the revised key, which was chosen with all pages in view, glosses included (14 Dec 2026): the z against shuffled ciphertext is not a test of that revision and should not be quoted as evidence for it"
   },
   "class": "read in part",
   "key": "partial",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "The contributor's solver recovered the key from the cipher numbers alone, with no fixed symbols and without the chancery glosses (his locked plan of 4 Dec 2026); the glosses were used only afterwards, as a check. Replayed here; the key is used unchanged in the count.",
+  "method_basis": "The contributor's solver recovered the key (key blind, kept as replay/baseline_key.tsv) from the cipher numbers alone, with no fixed symbols and without the chancery glosses (his locked plan of 4 Dec 2026); the glosses were used only afterwards, as a check. Ciphertext-only figures: 778 of 1,075 words (72.4 %) on his transcription, 811 (75.4 %) with the 57 image-only transcription fixes of 14 Dec 2026. The key was then revised on 14 Dec 2026 (nulls, one value for 1000, nine letters) with all pages in view, glosses included: that revised key reads 858 of 1,075 words (79.8 %), and that figure is not ciphertext-only (it has the character of adjacent plaintext) and is recorded only at the text, not as fraction_read.",
   "key_evidence": "Blind solve 3.549 bits per character against 50 shuffled-ciphertext nulls (best 5.64; contributor); agreement with the independent chancery glosses 0.6622 against shuffled keys (max 0.180 here, 0.3186 his); 778 of 1,075 words read as Swedish sense; the same table as the 1648 Cantersten letters on 65 of 69 frequent codes.",
   "first_break": "unknown",
   "contribution": [
@@ -259,9 +259,9 @@
    "key recovered"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading.txt, replay/count_reading.py (words: holes, stray letters and fragments counted as unread)",
+  "fraction_read_source": "replay/score_on_1075.py: blind key with the 57 image-only transcription fixes, 811 of 1,075 words (holes, stray letters and fragments counted as unread). The revised key (glosses in view, 858 of 1,075, 79.8 %) is the text's read_share, not ciphertext-only",
   "fraction_read_unit": "words",
-  "fraction_read": 0.724,
+  "fraction_read": 0.754,
   "verification": [
    "contemporary decipherment",
    "statistical test"
@@ -326,7 +326,7 @@
      "by": "Claude (AI model), reading the 17th-century Swedish as sentences while translating it",
      "date": "2026-12-11",
      "reader_kind": "model",
-     "note": "Read all 227 cipher runs of reading.txt as Swedish while translating them (translation_en.txt). The runs are the cipher stretches between gloss and clear lines, so many are pieces of sentences. Where the runs are long (074, 075, 096, 098, 099, 101, 102, 104) they read as coherent sentences: Rakoczi's contempt for Antonio and the Hungarians' violence towards the Cossacks, the Khan in the field with sixty thousand, the envoys to the Turk without audience, the Cossacks' complaints, Chmielnicki near death. B, not A: 165 of the 227 runs carry at least one hole (297 of 1,075 words); most are one wrong letter in a word whose sense is plain (cotakerna, rakcy, förbitterfeet), but pages 087-091 (H rows of 088 and 091 above all) are mostly short fragments with holes whose sense is not recovered, and 'Campid' (075, 092) is not identified. Images and the key not re-checked by the reviewer."
+     "note": "Read all 227 cipher runs of reading.txt as Swedish while translating them (translation_en.txt). The runs are the cipher stretches between gloss and clear lines, so many are pieces of sentences. Where the runs are long (074, 075, 096, 098, 099, 101, 102, 104) they read as coherent sentences: Rakoczi's contempt for Antonio and the Hungarians' violence towards the Cossacks, the Khan in the field with sixty thousand, the envoys to the Turk without audience, the Cossacks' complaints, Chmielnicki near death. B, not A: 165 of the 227 runs carry at least one hole (297 of 1,075 words); most are one wrong letter in a word whose sense is plain (cotakerna, rakcy, förbitterfeet), but pages 087-091 (H rows of 088 and 091 above all) are mostly short fragments with holes whose sense is not recovered, and 'Campid' (075, 092) is not identified. Images and the key not re-checked by the reviewer. This review (11 Dec 2026) predates the key revision and image-only fixes of 14 Dec 2026, which changed reading.txt and translation_en.txt on 146 and 113 lines: the revised text has not been re-read by a reviewer."
     }
    }
   ],
