@@ -20,9 +20,37 @@ Both messages read continuously. The strict check of the original segmentation a
 
 ## Other catalogue entries in the folder
 
-- **4641, 12 February 1895.** The clear signature identifies Minister Inoue Kaoru. His account of the Korean loan appears in *Hisho ruisan*, 1936, p. 531. The printed account distinguishes the 130,000-yen loan from the 70,000 yen paid in silver. [Telegram](https://dl.ndl.go.jp/pid/11031791) · [Printed Japanese, scan 272](https://dl.ndl.go.jp/pid/1246719/1/272).
-- **4652, 13 February 1896.** Saionji’s report from Wonsan has a contemporary clear Foreign Ministry draft and a published Korean translation. [Telegram](https://dl.ndl.go.jp/pid/11031793) · [JACAR B08090170800, frame 2](https://www.jacar.archives.go.jp/das/image/B08090170800) · [Korean edition, p. 73](https://books.google.com/books?id=LaU2AQAAIAAJ&pg=PA73).
-- **4650, 14 November 1894.** The telegram is in plain katakana. A parallel message to Foreign Minister Mutsu explicitly gives Meiji 27 and 14 November. The NDL inventory brackets 1895. The parallel differs on the hour of the embedded report. [Telegram](https://dl.ndl.go.jp/pid/11031779) · [JACAR B07090597700, frame 2](https://www.jacar.archives.go.jp/das/image/B07090597700).
+Intake of issues #2168 (shimakaze-maker) and #2181 (y22t19053, Jason Yao), 13 Dec 2026. Each folder holds transcription.tsv, and
+for the two ciphers decryption.tsv (the key's output, kana only), reading.md and translation.md. `python3 closedform.py` replays all of it.
+
+- **4641, 12 February 1895 (`4641/`).** The clear signature identifies Minister Inoue Kaoru. His account of the Korean loan appears in
+  *Hisho ruisan*, 1936, p. 531 (printed text not compared here). The table in key.tsv decodes the 278 cipher kana of the bracketed
+  span (the stream has a clear opening and a clear signature) to continuous Japanese: the loan of 130,000 yen at the turn of the year,
+  70,000 of it in silver, and Inoue's insistence on specie. Transcription by y22t19053 as one stream, no column or frame breaks;
+  only the clear opening (frame 1, right-hand two columns) was compared with the scan here. One sign doubtful: stream unit 208 is ニ and
+  decodes ネ, while the reading 一途ニ needs ネ in the cipher (the cursive 子). [Telegram](https://dl.ndl.go.jp/pid/11031791) · [Printed Japanese, scan 272](https://dl.ndl.go.jp/pid/1246719/1/272).
+- **4652, 13 February 1896 (`4652/`).** Saionji's report from Wonsan: Major Nakagawa's telegram to Imperial General Headquarters about
+  attacks by insurgents (Captain Tamai's party, Sergeants Takahisa and Imai). The 343 cipher kana of y22t19053's stream decode
+  to continuous Japanese. It has a contemporary clear Foreign Ministry draft and a published Korean translation; neither was compared
+  here, so the readings are not yet cross-checked with them. The scan was not opened. One sign doubtful: ノメコウ for 一行 in the
+  Imai passage. The kanji and the place-name romanisations are the contributor's. [Telegram](https://dl.ndl.go.jp/pid/11031793) · [JACAR B08090170800, frame 2](https://www.jacar.archives.go.jp/das/image/B08090170800) · [Korean edition, p. 73](https://books.google.com/books?id=LaU2AQAAIAAJ&pg=PA73).
+- **4650, 14 November 1894 (`4650/`).** The telegram is in plain katakana (Craig Vander Galien, PR #1862). A parallel message to Foreign
+  Minister Mutsu explicitly gives Meiji 27 and 14 November. The NDL inventory brackets 1895. shimakaze-maker (issue #2168) added the column
+  transcription (188 signs in 20 columns on two sheets, one insertion, one cancelled sign), the Japanese reading and the English
+  translation: Major General Fukuhara's report from Bachishin that the Second Army advances on Port Arthur on 15 November. The Army
+  record JACAR C06061852400 (frame 0318) is a second witness; the parallels differ on the hour of the report (6 or 6:30 p.m.), and the
+  numeral on the Itō copy is doubtful. Compared here with the scan: sheet 1, first two columns; sheet 3, first three columns. The JACAR
+  frames were not opened (403). y22t19053 (issue #2181) also read this telegram; it adds nothing to the reading in #2168, posted earlier.
+  [Telegram](https://dl.ndl.go.jp/pid/11031779) · [JACAR B07090597700, frame 2](https://www.jacar.archives.go.jp/das/image/B07090597700).
+
+## The key as one formula
+
+y22t19053 (issue #2181) found that key.tsv is a Beaufort-type involution over the iroha order. With the 45 kana I =
+イロハニホヘトチリヌルヲワカヨタレソツネナラムウノクヤマケフコエテアサキユメミシヒモセスン (the classical 47 without ヰ, オ and ヱ, with ン
+at the end), the cipher kana for I[i] is I[(22 - i) mod 45]. `closedform.py` reproduces all 45 cells of key.tsv; ヲ (index 11) is the fixed
+point and イ and ム exchange. This explains the table and does not recover it: the table was in this folder from the Sameshima pair before
+his run, so the readings of 4641 and 4652 are made with a known key, not from the ciphertext alone. Whether the iroha order is the
+organising principle of Sasaki's Table 13 is not compared.
 
 ## Earlier readings
 
@@ -34,3 +62,13 @@ Searches of JACAR, NDL Lab OCR, the Ministry of Foreign Affairs volume indexes a
 - NDL's IIIF records give both items the public domain mark (PDM). The page shows a crop of 344-7.
 - Key against Sasaki's (1995) Table 13, which Tomokiyo associates with this period: not compared. Applying a table rebuilt from an 1896 telegram pair to 1894 and 1895 telegrams worked on both, which is the evidence that the system was in use by 1894 (this background reading is the write-up's, not a separate source).
 
+
+## Intake, 13 Dec 2026
+
+- Issues #2168 and #2181 filed as above. Credit: Craig Vander Galien (key, 4650 plain katakana and year, pointers); shimakaze-maker
+  (4650 transcription, reading, second witness); Jason Yao (closed form, 4641 and 4652 transcriptions and readings). His submission
+  stated "from the ciphertext alone" and "published before: none"; neither is kept (the key and the 4650 finding were on main from 11 Dec).
+- Not taken: the 20.46 and 17.78 sigma "blind recovery" figures (not reproduced; the table existed), the claim of 4650 as a decipherment, and
+  the redating by the Shinagawa postmark (品川, 27/11/15), which was not seen here.
+- 4641 and 4652 are read with a known key; their transcriptions are checked against the scan only in part (see above). A second reader
+  must compare them with the NDL frames, and with Hisho ruisan p. 531 and the Foreign Ministry draft, before the page claims more.

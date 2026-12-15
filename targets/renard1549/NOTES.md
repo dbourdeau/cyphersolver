@@ -89,3 +89,12 @@ Verified for the maintainer before merging PR #707 (Malcolm McBratney). A model 
 | `key.tsv` | the corrected 1548 syllabary as given in the issue |
 | `VERIFICATION.md` | what the project re-checked |
 | `profile.json` | the target profile |
+
+## Blind human check of sign corrections, 14 Dec 2026 (William L. L. Williams V)
+
+Method (all four targets, 14 Dec 2026): Google Gemini proposed sign corrections from AI image checks of the public archive images. Each was cropped from the image (no image committed; crop coordinates in the fixes TSV), boxed in red and shown to blind human readers with no words, values or expected answers; answer keys were written before the answers came back (keys/, files of 07:42, 08:13 and 08:18 EST; answers 08:10 to 08:20). Reader 1: William L. L. Williams V; readers 2 and 3: members of his family, unnamed, who saw nothing else. Disputes were settled 2 of 3 on A/B specimen sheets. Controls: all answered as expected. Sheets built and keys kept by Claude (Anthropic).
+
+- 18 of Google Gemini's 19 corrections were checked (one, 2°° to 2oo, is notation only and was left out). 16 upheld by reader 1; A18 (e^3 to e^13) upheld 2-1; **A15 (T° to 7°, *huue*) rejected 3-0**, so line 31 keeps T°. A17 is applied only in the part checked (superscript 13 over the 3); the deletion of the 7 and the dot under the 9 were not checked and are not applied. The sheet asked only whether the superscript has two digits, so the bare 2 that now follows `3^13` (old `3^2`) in line 34 is the contributor's reading, not a checked sign (maintainer note). Record: `transcription_fixes_image_only.tsv` (column human_blind_check), `williams_blindcheck_20261214/`.
+- Applied: `transcription.txt` (17 sign changes); `reading.md` and `translation.md` only where a checked sign closes or changes words: *speranza* (line 11, closes a hole) and *el martes o el miércoles* (line 26).
+- **Not applied:** Gemini's key additions (3^1 = l, 18 = u, .9. / .13., from an AI reading of Tomokiyo's 1548 table) and its promotion of the code words *Rey, Consejo, secretario, V. Md., Saboya* from the Vienna witness. The entry above (Vienna witness) keeps those words as holes, and that decision is the maintainer's. `decryption.txt` is not regenerated (no decoder in this folder): it was made from the transcription of 10 Nov 2026 and now disagrees with `transcription.txt` on the 17 signs changed here; read it as the decode of the earlier transcription.
+- Count by the word rule: 27 holes in 534 words (0.949). The figure of record is not changed here.

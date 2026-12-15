@@ -1,0 +1,54 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "osnabruck1633 H1 (100% blind ciphertext-only SA key on L01-L13 -> held-out second half L14-L27, BSB Clm 10415 fol. 161r, #2184)",
+ "measured_at": "2026-12-13T19:23:49Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "917250cab4cae36536d089e847f65c5acb2eadd463e301a866fbaa5d08f36a66",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "615e97e9dc93777f7b2074c7cc49e991748875a9ea8612de5952b4d8e5752979",
+  "key_v1.tsv": "d9605ba21d8015cbfb2fd65b3ab876382e55fda8931ac401510667effed8db41",
+  "holdout_L14_L27.txt": "37bf17951bcf8b27fafd5d0614d811097789f16deb907a42936009a8adcd68c3",
+  "lexicon_la_v1.txt": "ecd5aa68bf1207572bb96c47f988ed95e7e13799869e7d163c3c2cf9f3ffbfcf"
+ },
+ "git": {
+  "manifest_commit": "b04cb11d386869284d109a764e7b7b687a35bc0e",
+  "manifest_commit_on_remote": [
+   "fork/osnabruck1633"
+  ],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-13T19:23:22Z"
+  },
+  "head_at_measure": "b04cb11d386869284d109a764e7b7b687a35bc0e"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.15.2",
+ "metric": "lex",
+ "groups": 402,
+ "coverage": 0.9851,
+ "score": 0.8056,
+ "controls": {
+  "n": 200,
+  "seed": 20261213,
+  "best": 0.1515,
+  "p95": 0.1187,
+  "mean": 0.0501,
+  "sd": 0.0343,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 22.05,
+ "criterion": {
+  "threshold": 0.45,
+  "margin": 0.2,
+  "bar": 0.45
+ },
+ "verdict": "VALIDATED"
+}

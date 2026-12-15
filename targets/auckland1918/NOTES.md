@@ -61,10 +61,17 @@ Across both cables there are 56 secure words of 65 (86.2%).
 
 ## Remaining gaps
 
-- Nine words in the reply rely on restored letters (blocker: illegible). The final OK and 17527 are uninterpreted and outside the word count.
-- Group 10 letter 7 (cable 2) (blocker: illegible; readers disagree on the overstrike) - doubt from the 11 Dec 2026 check (issue #1916): the transcription reads an overstruck h -> u; the AI readers read a u struck with an i (not an h). Vigenere FEBRUARY (key letter F) gives h -> C, u -> P, i -> D, n -> I, so only u gives "period"; the decryption keeps the printed letter and the word stays a hole. Not changed: frame 0114 has not been looked at by a person or at all here (the NARA catalogue needs an API key). Group 28 letter 10 stays an unidentified second letter, and group 6 letter 1 may be overstruck too (b with a notch; the key needs A); no reading or count changes.
+- Nine words in the reply rely on restored letters (wireles[s], w[h]ile, [p]eriod, febr[u]ary, [f]ollowing, fort[y], [a]nd, [t]housand, peri[o]d) - blocker: illegible; six are transmission errors and two overstrikes in the Auckland copy, one an omitted O in the clear; no second copy of the reply and no better image is known. The final OK and 17527 are uninterpreted and outside the word count.
+- Group 10 letter 7 (cable 2) - blocker: illegible; readers disagree on the overstrike. Doubt from the 11 Dec 2026 check (issue #1916): the transcription reads an overstruck h -> u; the AI readers read a u struck with an i (not an h). Vigenere FEBRUARY (key letter F) gives h -> C, u -> P, i -> D, n -> I, so only u gives "period"; the decryption keeps the printed letter and the word stays a hole. Not changed: frame 0114 has not been looked at by a person or at all here (the NARA catalogue needs an API key). Group 28 letter 10 stays an unidentified second letter, and group 6 letter 1 may be overstruck too (b with a notch; the key needs A); no reading or count changes.
 
 ## Escalation
 
+Checked on 14 Dec 2026 (records, repo and one web search; no image was opened). Nothing here is a missing key: the whole text reads, and the holes are single letters spoiled in transmission or copying.
+
+- [x] siblings: the file unit 763.72/9366-9450 and microfilm M367 roll 83 were swept for cipher telegrams by the OCR sweep of rolls 80-88 (`targets/kobe1918`, which used Auckland as its calibration); it found only Kobe 1918 (Red Code of 1876, a different system) and no further Auckland or Vigenere leaf. catalogue.json holds no sibling entry; DECODE was not re-queried.
+- [x] clear-pages: despatch no. 375 and the Philomel letter are the clear context (subject, dates, who asked); neither carries the text of either cable, so there is no clear copy to compare with.
+- [x] known-keys: the key is FEBRUARY, the name of the month, recovered here from the reply and confirmed unchanged on the held-out outgoing cable; no other key of this series exists in the record to try.
+- [x] print: web search 14 Dec 2026 for the cables, Winslow and the 1918 Auckland automatic-station query found only PR #165 and issue #1916 of this repository; the Royal New Zealand Navy communications-security history (chapter 8) and the book on New Zealand wartime censorship came up but were not read for these cables. No printed decipherment found.
 - [x] key-rebuild: the monthly key was recovered and checked against both cables.
-- [ ] retry: compare any surviving duplicate of the reply for the transmission and copying errors.
+- [n/a] retry: the key covers every letter and nothing is left to extend; the nine holes are restored transmission slips, and retrying them needs a second copy of the reply or a person's look at frame 0114, neither of which exists here.
+
