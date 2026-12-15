@@ -1,0 +1,313 @@
+{
+ "schema_version": 1,
+ "target": "felicista1922",
+ "title": "Bajío Felicista correspondence (Berber, Ochoa, Fernández, Torres), Feb–Mar 1922 (catalogue 10770, 10771, 10772; CEHM-Carso DCXXI.4)",
+ "documents": [
+  {
+   "id": "cat_10771",
+   "read": "read in part",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI, DCXXI.4.409.1",
+   "date": "15 March 1922",
+   "year": 1922,
+   "country": "Mexico",
+   "route": "[Juan] Ochoa -> Fernández y Torres",
+   "places": {
+    "from": "Zamora",
+    "to": "León"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "pages": 2,
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No decipherment on the pages."
+   },
+   "length": {
+    "tokens": 320,
+    "distinct": 60,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_10771.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/4/409/1/DCXXI.4.409.1.0001.jpg",
+    "image_quality": "fair",
+    "notes": "Transcribed from the CEHM scans. The grid was fitted to #10771. The comparison letters were already transcribed, including a partial gloss in #10770."
+   }
+  },
+  {
+   "id": "cat_10772",
+   "read": "read in part",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI, DCXXI.4.418.1",
+   "date": "20 March 1922",
+   "year": 1922,
+   "country": "Mexico",
+   "route": "Pedro Fernández -> Enrique Torres [Jesús D. Ibarra]",
+   "places": {
+    "from": "Irapuato",
+    "to": "León"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "pages": 2,
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No decipherment on the pages."
+   },
+   "length": {
+    "tokens": 178,
+    "distinct": 54,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_10772.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/4/418/1/DCXXI.4.418.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "Transcribed from the CEHM scans. The grid was fitted to #10771. The comparison letters were already transcribed, including a partial gloss in #10770."
+   }
+  },
+  {
+   "id": "cat_10770",
+   "read": "read in part",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI, DCXXI.4.355.1",
+   "date": "3 February 1922",
+   "year": 1922,
+   "country": "Mexico",
+   "route": "[Luis] Berber -> José Mina [Pablo Ariza]",
+   "places": {
+    "from": "León",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "pages": 2,
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "partial": true,
+    "source": "First run R1 of DCXXI.4.355.1 carries a pencil gloss 'Michoacán Jalisco'; remaining 6 runs have no gloss."
+   },
+   "length": {
+    "tokens": 105,
+    "distinct": 43,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_10770.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/4/355/1/DCXXI.4.355.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "Transcribed from the CEHM scans. The grid was fitted to #10771. The comparison letters were already transcribed, including a partial gloss in #10770."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "81-cell 9×9 two-digit homophonic grid using digits 1..9 (no zero). The 27-letter Mexican Spanish alphabet is partitioned into three 9-letter blocks (rows {4,7,9}=a..i, {2,3,6}=j..q with ll/ñ, {1,5,8}=r..z), all sharing the uniform column permutation 5,4,6,2,8,7,1,9,3.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2",
+   "separation": "mixed"
+  },
+  "distinct_symbols": 81,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "No earlier publication of this reading located in the sources listed in PRIOR_ART.md. The full text of Narváez (2019) remains unchecked.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "crib",
+  "human_role": "Craig Vander Galien directed the work. Gemini prepared the transcription and reading. Codex checked scan samples, language controls and documentation internally.",
+  "tools": [
+   "CEHM-Carso scans",
+   "Python key/holdout/replay scripts",
+   "Cyphersolver es-modern (order 5 for internal scoring, 4 for validation)"
+  ],
+  "models": [
+   "Gemini (Antigravity)",
+   "Codex (internal review)"
+  ],
+  "first_date": "2026-12-14",
+  "last_date": "2026-12-14"
+ },
+ "solution": [
+  {
+   "date": "2026-12-14",
+   "kind": "transcription",
+   "what": "Transcribed all 603 two-digit groups across #10771 (320), #10772 (178), and #10770 (105) blind from CEHM JPEG scans and committed the split (#10771 TRAIN vs #10772 + #10770 HOLDOUT).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "frequency analysis",
+    "contextual inference"
+   ],
+   "what": "Inferred a common column order from #10771 with its word separators and clear Spanish context.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "The initial grid assigns all 283 groups in the two comparison letters. With the glossed run removed, none of 10,000 common column permutations scores as well on the remaining 272 groups. Only 70 of 81 cells occur in the transcription.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "The four letter changes in #10772 each preserve a row or column. Eleven predicted cells do not occur in the transcription.",
+   "result": "worked"
+  },
+  {"date": "2026-12-14", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 603 tokens, 70 types, es-modern order 4: reading -2.291 per letter; random keys -7.543 (z 11.9); key annealed onto shuffled ciphertext best -3.879 (mean -3.999, z 18.8); annealer on the real text -2.786. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-14", "model": "es-modern", "file": "validation.tsv", "tokens": 603, "types": 70, "tokens_per_type": 8.61, "score": -2.291, "nulls": {"random keys": {"n": 200, "mean": -7.543, "sd": 0.44, "max": -6.407, "z": 11.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.999, "sd": 0.091, "max": -3.879, "z": 18.8, "p": 0.1429}}, "power": -2.786, "verdict": "pass", "notes": "claimed per-occurrence score -2.291; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.786"},
+  "class": "read in part",
+  "key": "recovered",
+  "key_file": [
+   "key.tsv",
+   "key_frozen.tsv"
+  ],
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Used #10771 word boundaries and adjacent Spanish, including the phrases about funds and purchases. The first run of #10770 has a partial gloss.",
+  "key_evidence": "The initial grid assigns all 283 groups in the two comparison letters. With the glossed run removed, none of 10,000 common column permutations scores as well on the remaining 272 groups. Only 70 of 81 cells occur in the transcription.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "matched control",
+   "historical consistency",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "fraction_read": 0.8525,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "104 of 122 cipher words. #10770 14/19, #10771 58/67, #10772 32/36. All repaired words are holes. Each obscured word counts once.",
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "date": "2026-12-14",
+    "note": "Directed the blind transcription, 9×9 grid recovery, internal text comparison, and internal review with AI agents (Gemini)."
+   },
+   {
+    "who": "vandergalien",
+    "role": "transcription",
+    "date": "2026-12-14",
+    "note": "Blind transcription of DCXXI.4.355.1, 409.1, and 418.1 from CEHM scans with AI agents."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "cat_10771",
+    "label": "#10771 (DCXXI.4.409.1, 15 March 1922)",
+    "transcription": "transcription_10771.txt",
+    "decryption": "decryption_10771.txt",
+    "reading": "reading_10771.md",
+    "translation": "translation_10771.md",
+    "language": "es",
+    "state": "read in part",
+    "summary": "Ochoa urges that the Jalisco uprising proceed, noting that the surrender of Cahbenaz [?Cárdenaz] and Guízar left him isolated, surrounded by federal forces, and lacking funds for ammunition and cartridge belts.",
+    "cipher_words": 67,
+    "holes": 9,
+    "read_share": 0.8657,
+    "note": "Count ancioso, Cahbenaz, aa, ase[…], movimieto, qnas, prudnnte, vingun and ferzas as holes."
+   },
+   {
+    "doc": "cat_10772",
+    "label": "#10772 (DCXXI.4.418.1, 20 March 1922)",
+    "transcription": "transcription_10772.txt",
+    "decryption": "decryption_10772.txt",
+    "reading": "reading_10772.md",
+    "translation": "translation_10772.md",
+    "language": "es",
+    "state": "read in part",
+    "summary": "Fernández reports that G.'s men are coming overland armed and mounted, that 900 who surrendered were not disarmed and were given money, and that only Molina has not yet surrendered though he is about to do so.",
+    "cipher_words": 36,
+    "holes": 4,
+    "read_share": 0.8889,
+    "note": "Count acompaoaban, uienen, sindieron and zue as holes."
+   },
+   {
+    "doc": "cat_10770",
+    "label": "#10770 (DCXXI.4.355.1, 3 February 1922)",
+    "transcription": "transcription_10770.txt",
+    "decryption": "decryption_10770.txt",
+    "reading": "reading_10770.md",
+    "translation": "translation_10770.md",
+    "language": "es",
+    "state": "read in part",
+    "summary": "Berber reports appointments, an order for his arrest and a new postal address. Guerra may refer to the Ministry of War.",
+    "cipher_words": 19,
+    "holes": 5,
+    "read_share": 0.7368,
+    "note": "Count cuarentc, nombamientos, aprencion, cpartado and the doubtful conjunction as holes."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "10771_R3a watermarked suffix (ase[gure])",
+    "blocker": "illegible",
+    "detail": "Four pairs at right end of DCXXI.4.409.1 p.2 L1 are obscured by the CEHM digital watermark."
+   },
+   {
+    "item": "10771_R2 surname Cahbenaz [?Cárdenaz]",
+    "blocker": "too-short",
+    "detail": "Clear digits decode literally to Cahbenaz; likely author slip for Cárdenaz without a second occurrence."
+   },
+   {
+    "item": "Marked repairs in #10770, #10771 and #10772",
+    "blocker": "too-short",
+    "detail": "No second copy settles the marked words listed in the individual text counts."
+   },
+   {
+    "item": "#10770 R6 conjunction",
+    "blocker": "illegible",
+    "detail": "55 and 56 are difficult to distinguish."
+   }
+  ]
+ }
+}
