@@ -1,0 +1,405 @@
+{
+  "schema_version": 1,
+  "target": "nagasaki1874",
+  "title": "Four Nagasaki ship telegrams, 3–6 May 1874",
+  "documents": [
+    {
+      "id": "saigo49",
+      "read": "read in part",
+      "shelfmark": "National Archives of Japan, JACAR A03030138100, PDF 1–2 and 5–6",
+      "date": "3 May 1874, 08:40",
+      "year": 1874,
+      "country": "Japan",
+      "route": "Nagasaki -> Tokyo",
+      "places": {
+        "from": "Nagasaki",
+        "to": "Tokyo"
+      },
+      "language": "Japanese",
+      "pages": 4,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear",
+          "separate folio"
+        ],
+        "source": "Contemporary kana beside the figures and a clear rendering on frame 2",
+        "partial": false
+      },
+      "length": {
+        "tokens": 17,
+        "distinct": 14,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription/saigo49.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://www.digital.archives.go.jp/img/661162#1",
+        "image_quality": "good",
+        "notes": "Sol read the digits and contemporary glosses from the manuscript images. The figures preserve visible variants."
+      }
+    },
+    {
+      "id": "sanjo_to_okubo",
+      "read": "read",
+      "shelfmark": "National Archives of Japan, JACAR A03030138100, PDF 6",
+      "date": "5 May 1874, 13:40",
+      "year": 1874,
+      "country": "Japan",
+      "route": "Tokyo -> Nagasaki",
+      "places": {
+        "from": "Tokyo",
+        "to": "Nagasaki"
+      },
+      "language": "Japanese",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Contemporary kana beside the figures",
+        "partial": false
+      },
+      "length": {
+        "tokens": 40,
+        "distinct": 27,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription/sanjo_to_okubo.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://www.digital.archives.go.jp/img/661162#6",
+        "image_quality": "good",
+        "notes": "Sol read the digits and contemporary glosses from the manuscript images. The figures preserve visible variants."
+      }
+    },
+    {
+      "id": "sanjo6_to_okuma",
+      "read": "read in part",
+      "shelfmark": "National Archives of Japan, JACAR A03030138100, PDF 8–9",
+      "date": "5 May 1874, 16:05",
+      "year": 1874,
+      "country": "Japan",
+      "route": "Tokyo -> Nagasaki",
+      "places": {
+        "from": "Tokyo",
+        "to": "Nagasaki"
+      },
+      "language": "Japanese",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Contemporary kana beside the figures",
+        "partial": false
+      },
+      "length": {
+        "tokens": 41,
+        "distinct": 27,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription/sanjo6_to_okuma.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://www.digital.archives.go.jp/img/661162#8",
+        "image_quality": "good",
+        "notes": "Sol read the digits and contemporary glosses from the manuscript images. The figures preserve visible variants."
+      }
+    },
+    {
+      "id": "okuma127",
+      "read": "read",
+      "shelfmark": "National Archives of Japan, JACAR A03030138100, PDF 10",
+      "date": "6 May 1874, 19:15",
+      "year": 1874,
+      "country": "Japan",
+      "route": "Nagasaki -> Tokyo",
+      "places": {
+        "from": "Nagasaki",
+        "to": "Tokyo"
+      },
+      "language": "Japanese",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Contemporary kana beside the figures",
+        "partial": false
+      },
+      "length": {
+        "tokens": 32,
+        "distinct": 25,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription/okuma127.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://www.digital.archives.go.jp/img/661162#10",
+        "image_quality": "good",
+        "notes": "Sol read the digits and contemporary glosses from the manuscript images. The figures preserve visible variants."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Yanagiwara’s 1874 9 × 9 grid, four dispatches with pairs written column digit first and period readings beside them.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 40,
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "word_division": "none",
+    "key_order": "alphabetical"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "found": "before attempt",
+      "used": true,
+      "where": "The bound copies preserve contemporary kana. No. 49 also has the prose rendering on frame 2. Ōno and Tomokiyo discuss the system and other dispatches."
+    },
+    "inputs": [
+      "images",
+      "published key",
+      "key from archive",
+      "known plaintext"
+    ],
+    "attack": "published key",
+    "human_role": "Andrew Beling directed the work and checked upstream overlap. Sol transcribed, read and translated the four documents. A separate Sol session verified the images independently.",
+    "models": [
+      "Sol (high)"
+    ],
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12",
+    "tools": [
+      "replay.py"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "130 pairs in four primary witnesses, plus 17 in the alternate copy of no. 49, read from the scans with contemporary glosses.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "what": "Known-key reproduction, local freeze only. The primary no. 49 missed 90 percent at 15/17 (best shuffle 4). The alternate copy passed at 16/17. The initial run gave 40/40, 40/41 and 32/32 for the other primary witnesses.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "key from source",
+      "what": "The attested cells of the Waseda manuscript grid were checked directly, preserving the original known-key results.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "Image adjudication confirmed that the two frame 6 glosses lack voicing marks. The key matches 125/130 as written and 127/130 with those glosses normalized. The primary no. 49 miss remains.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "The clear version of no. 49 and the two near-parallel Sanjō wires establish the readings alongside the differences left by the key.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "not applicable",
+    "key_file": "key.tsv",
+    "method": "read after matching with key from external sources",
+    "method_basis": "An application of the surviving period key in the Ōkuma Papers to four archival dispatches. The clerks' glosses and related witnesses support the three marked nonliteral readings.",
+    "first_break": false,
+    "contribution": [
+      "transcription"
+    ],
+    "fraction_read": 0.911765,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "words.tsv and replay.py: 31 of 34 cipher words. Three words needing period glosses are held out of the numerator. Alternate no. 49 copy excluded.",
+    "provenance": "mixed",
+    "verification": [
+      "key confirms",
+      "historical consistency"
+    ],
+    "credits": [
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "note": "Image readings, witness matching, English translations and verification script, with AI agents",
+        "date": "2026-12-12"
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "Yanagiwara Sakimitsu’s April 1874 grid and the unnamed office clerks’ contemporary kana and clear reading",
+        "source": "https://www.wul.waseda.ac.jp/kotenseki/html/i14/i14_a0133/index.html"
+      },
+      {
+        "who": "ohno",
+        "role": "key or decipherment used",
+        "note": "Published edition of the period grid used in the first replay, and prior reading of adjacent no. 69",
+        "date": "2009",
+        "source": "https://ua-mis.mints.ne.jp/repository/nc2/html/htdocs/index.php?action=pages_view_main&active_action=repository_action_common_download&attribute_id=22&block_id=25&file_no=1&item_id=184&item_no=1&page_id=13#page=4"
+      },
+      {
+        "who": "tomokiyo",
+        "role": "pointer",
+        "note": "Documents the table editions, surviving manuscripts and other 1874 dispatches",
+        "source": "https://cryptiana.web.fc2.com/code/meijijapan.htm"
+      },
+      {
+        "who": "ajbeling",
+        "role": "verification",
+        "note": "With AI agents. Matched the period key to the four May dispatches and checked the results against the clerks’ glosses and the alternate copy of no. 49.",
+        "date": "2026-12-12"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "saigo49",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2255 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-14",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Reran replay.py and docs/_replay.py (31/34 words, 127/130 pairs as in NOTES), decoded no. 127 by hand from key.tsv: Japanese sentences, the three non-literal words marked. Digit figures not checked against the scans (viewer only). B."
+        },
+        "label": "Saigō to Sanjō, no. 49",
+        "transcription": [
+          "transcription/saigo49.txt",
+          "transcription/saigo49_parallel.txt"
+        ],
+        "decryption": [
+          "reading/saigo49.literal.txt",
+          "reading/saigo49_parallel.literal.txt"
+        ],
+        "contemporary": [
+          "reading/saigo49.gloss.txt",
+          "reading/saigo49_parallel.gloss.txt",
+          "reading/saigo49.clear.txt"
+        ],
+        "reading": "reading/saigo49.md",
+        "translation": "reading/saigo49.en.md",
+        "language": "ja",
+        "state": "read in part",
+        "summary": "Saigō asks for two merchant vessels in addition to the Ōsaka Maru and a prompt answer if unavailable.",
+        "read_share": 0.5,
+        "cipher_words": 4,
+        "holes": 2,
+        "cipher_markup": "⟦⟧"
+      },
+      {
+        "doc": "sanjo_to_okubo",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2255 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-14",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Reran replay.py and docs/_replay.py (31/34 words, 127/130 pairs as in NOTES), decoded no. 127 by hand from key.tsv: Japanese sentences, the three non-literal words marked. Digit figures not checked against the scans (viewer only). B."
+        },
+        "label": "Sanjō to Ōkubo",
+        "transcription": "transcription/sanjo_to_okubo.txt",
+        "decryption": "reading/sanjo_to_okubo.literal.txt",
+        "contemporary": "reading/sanjo_to_okubo.gloss.txt",
+        "reading": "reading/sanjo_to_okubo.md",
+        "translation": "reading/sanjo_to_okubo.en.md",
+        "language": "ja",
+        "state": "read",
+        "summary": "Sanjō relays Saigō’s request for a ship and asks Ōkubo to report the prospects after arriving.",
+        "read_share": 1.0,
+        "cipher_words": 11,
+        "holes": 0,
+        "cipher_markup": "⟦⟧"
+      },
+      {
+        "doc": "sanjo6_to_okuma",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2255 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-14",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Reran replay.py and docs/_replay.py (31/34 words, 127/130 pairs as in NOTES), decoded no. 127 by hand from key.tsv: Japanese sentences, the three non-literal words marked. Digit figures not checked against the scans (viewer only). B."
+        },
+        "label": "Sanjō to Ōkuma, no. 6",
+        "transcription": "transcription/sanjo6_to_okuma.txt",
+        "decryption": "reading/sanjo6_to_okuma.literal.txt",
+        "contemporary": "reading/sanjo6_to_okuma.gloss.txt",
+        "reading": "reading/sanjo6_to_okuma.md",
+        "translation": "reading/sanjo6_to_okuma.en.md",
+        "language": "ja",
+        "state": "read in part",
+        "summary": "Sanjō relays much the same request to Ōkuma. The period gloss and the earlier wire clarify a mismatch in the digits.",
+        "read_share": 0.909091,
+        "cipher_words": 11,
+        "holes": 1,
+        "cipher_markup": "⟦⟧"
+      },
+      {
+        "doc": "okuma127",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2255 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-14",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Reran replay.py and docs/_replay.py (31/34 words, 127/130 pairs as in NOTES), decoded no. 127 by hand from key.tsv: Japanese sentences, the three non-literal words marked. Digit figures not checked against the scans (viewer only). B."
+        },
+        "label": "Ōkuma to Sanjō, no. 127",
+        "transcription": "transcription/okuma127.txt",
+        "decryption": "reading/okuma127.literal.txt",
+        "contemporary": "reading/okuma127.gloss.txt",
+        "reading": "reading/okuma127.md",
+        "translation": "reading/okuma127.en.md",
+        "language": "ja",
+        "state": "read",
+        "summary": "Ōkuma acknowledges the four o’clock dispatch of 5 May and asks for the vessel to be sent around promptly.",
+        "read_share": 1.0,
+        "cipher_words": 8,
+        "holes": 0,
+        "cipher_markup": "⟦⟧"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "The compact group 10 in the primary no. 49 is provisionally 56. Both witnesses have 66 at group 3. The origin of the differences with the glosses is open.",
+        "blocker": "workable"
+      },
+      {
+        "item": "No. 6 retains a repeated 18 and the anomalous 39. The transmitted form has not been located.",
+        "blocker": "workable"
+      }
+    ],
+    "key_evidence": "Yanagiwara Sakimitsu’s independent April grid (Waseda i14_a0133) and Ōno’s published edition supply the code values. The period glosses and the frame 2 clear copy supply separate comparison evidence."
+  }
+}
