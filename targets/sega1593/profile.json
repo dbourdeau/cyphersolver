@@ -126,6 +126,29 @@
    "catalogue correction"
   ],
   "class": "read in part",
+  "key": "partial",
+  "gaps": [
+   {
+    "item": "no. 8: groups 45 (L02), 30 (L06), 33 (L23) and the closing 12 06, which the key does not give",
+    "blocker": "open-codes",
+    "detail": "values would come from a sibling letter of the same cipher or from Tomokiyo's table (not seen here)"
+   },
+   {
+    "item": "no. 8: the context-only values 75 (Navarra), 34 (S.S.), 25 (quanto) and the framed 32 (Re Cattolico), left as [?...]",
+    "blocker": "open-codes",
+    "detail": "Tomokiyo 2019's appendix (print) is the check, paywalled and not seen here"
+   },
+   {
+    "item": "no. 8: 71 = o here, u in Tomokiyo as reported by Brice Dudout",
+    "blocker": "open-codes",
+    "detail": "settled only with his table"
+   },
+   {
+    "item": "no. 6 (f. 12r) not transcribed here; Brice Dudout's reading after Tomokiyo 2019 is credited, not re-checked",
+    "blocker": "workable",
+    "detail": "transcribe f. 12r from Gallica and decode with the no. 8 key; Gemini's check of f. 12r in the relay bundle is not applied"
+   }
+  ],
   "fraction_read": 0.964,
   "verification": [
    "historical consistency",
@@ -164,6 +187,14 @@
   "texts": [
    {
     "doc": "no8",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2452 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-15",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "no. 8 (BnF fr. 3984 f. 22r-v) reads as coherent Italian sentences with scattered holes (344 words, 13 holes = 0.964 by v10_relabel.measure); decryption reproduced from transcription and key table by an independent script (34 lines, 1,646 groups); line 1 of the transcription compared with the Gallica f42 image (24 groups); the sheet SG blind check covers 10 groups only. Tomokiyo 2019 has priority for the alphabet and the first reading."
+    },
     "label": "no. 8, f. 22r-v, Paris, 15 May 1593, Sega to Rome",
     "transcription": "texts/no8_transcription.txt",
     "decryption": "texts/no8_decryption.txt",
