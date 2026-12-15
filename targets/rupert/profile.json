@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "rupert",
- "title": "Prince Rupert and the Digby-coach royalist ciphers, 1645-46: Maurice to Rupert 1645 and BL Add MS 72438 ff. 9-10 (cryptiana #5, #6, unread); f. 107 deciphered with the f. 106 key",
+ "title": "Prince Rupert and the Digby-coach royalist ciphers, 1644–46. Charles I and Digby to Rupert in key 118, Cryptiana #5 and #6 still unread, f. 107 deciphered with the f. 106 key",
  "documents": [
   {
    "id": "maurice1645",
@@ -178,6 +178,66 @@
     "notes": "Counted in cipher words: f107_reading.txt measures 129 tokens with --drop-first, less the editorial '[one]' after 'oue' = 128 cipher words; 6 of them unread or conjectural. Sign count not measured (no sign-level transcription of the whole letter; line 6 is transcribed sign by sign in f107_decode.py)."
    },
    "read": "read"
+  },
+  {
+   "id": "charles1644",
+   "read": "read in part",
+   "shelfmark": "Warburton, Memoirs of Prince Rupert (1849), II p. 471",
+   "date": "11 July 1644",
+   "year": 1644,
+   "country": "England",
+   "route": "Evesham -> Prince Rupert",
+   "language": "English",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Warburton prints numbers here. Earlier readings remain unknown."
+   },
+   "length": {
+    "tokens": 17,
+    "distinct": 17,
+    "unit": "code groups",
+    "measured": true,
+    "file": "charles1644_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Internet Archive memoirsofprincer02warbuoft n488",
+    "image_quality": "good",
+    "notes": "The 17 groups include A 1 as a unit. The footnote number is outside the cipher."
+   }
+  },
+  {
+   "id": "digby1644",
+   "read": "not read",
+   "shelfmark": "Warburton, Memoirs of Prince Rupert (1849), III pp. 29–30. Compare BL Add MS 18981 ff. 312r–313v, original unseen",
+   "date": "27 October 1644",
+   "year": 1644,
+   "country": "England",
+   "route": "Newbury -> Prince Rupert",
+   "language": "English",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Warburton prints numbers here. Earlier readings remain unknown."
+   },
+   "length": {
+    "tokens": 16,
+    "distinct": 15,
+    "unit": "code groups",
+    "measured": true,
+    "file": "digby1644_transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Internet Archive memoirsofprincer03warbuoft n42–43",
+    "image_quality": "good",
+    "notes": "Sixteen printed groups only. Warburton omits an earlier cipher passage and marks two other gaps of unknown length."
+   }
   }
  ],
  "system": {
@@ -186,7 +246,7 @@
    "homophonic",
    "monoalphabetic"
   ],
-  "summary": "Royalist numeric nomenclators (two-digit figures for letters, about 100 to 398 in 1645 and to 697 in 1646 for words) in five documents; f. 107 is a simple graphic-sign substitution with a few homophones (key f. 106).",
+  "summary": "Royalist numeric nomenclators (two-digit figures for letters, about 100 to 398 in 1645 and to 697 in 1646 for words) in five documents. The two Warburton passages of 1644 have letters 1–80, nulls 81–90 and word codes including letter-digit pairs. The letter on f. 107 is a simple graphic-sign substitution with a few homophones (key f. 106).",
   "symbol_kind": "digits and symbols",
   "digit_groups": {
    "width": "1-3",
@@ -211,19 +271,21 @@
   "key_order": "unknown",
   "word_division": "unknown",
   "doubled_letters": "unknown",
-  "sibling_key": "Charles I-Rupert-Digby-Ormonde 1644-45 and Nicholas-Rupert July 1645 keys tested by range: do not fit",
+  "sibling_key": "Charles I-Rupert-Digby-Ormonde 1644-45 and Nicholas-Rupert July 1645 keys tested by range on Maurice and the other earlier trials, without a fit. Key 118 fits the two 1644 passages",
   "notes": "Distinct symbols counted for the 1645 Maurice letter only (18 below 100, 45 above). f. 9 and f. 10 use different keys (f. 9 has no group above 343, f. 10 runs to 697). f. 107: about 20 graphic signs, m and n share ':'."
  },
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "f. 107 (R8728) carries a partial contemporary interlinear gloss (on the image, found before the attempt); nothing in print or on DECODE for any of the six documents",
+   "where": "The partial contemporary gloss on f. 107 was used. For both Warburton passages prior readings are unknown. See PRIOR_ART.md.",
    "found": "before attempt",
    "used": true
   },
   "inputs": [
    "images",
-   "cleartext context"
+   "cleartext context",
+   "published key",
+   "sibling key"
   ],
   "attack": "sibling key",
   "human_role": "Project-level: obtained a DECODE login with privileges and passed its session cookie (from the browser developer tools) to the model, set up Claude Code with Fable 5.1 or Opus 5, and posed the problem with /goal; occasionally offered encouragement or chose which of the model-identified leads to pursue. No target-specific intervention recorded.",
@@ -235,14 +297,16 @@
    "batchsheet.py, crop.py, sheet.py (image previews)",
    "test_letters.py (apply a letter table)",
    "keys.py",
-   "trevor_anneal.py (homophonic annealing with cribs, lang en-1640s)", "f104_decode.py (Lasry's SP106-8 key + f104_key_additions.tsv)"
+   "trevor_anneal.py (homophonic annealing with cribs, lang en-1640s)", "f104_decode.py (Lasry's SP106-8 key + f104_key_additions.tsv)",
+   "replay.py (Warburton 1644 only)"
   ],
   "models": [
-   "Claude Opus 5.5"
+   "Claude Opus 5.5",
+   "OpenAI Codex"
   ],
   "sessions": 2,
   "first_date": "2026-09-15",
-  "last_date": "2026-10-22"
+  "last_date": "2026-12-15"
  },
  "solution": [
   {
@@ -401,11 +465,15 @@
   },
   {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 1 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"},
   {"date": "2026-11-14", "kind": "sibling key", "technique": ["key matching", "plaintext matching"], "what": "Issue #554 (aaymeloglu): f. 10 identified as Digby-cabinet key no. 129 (f. 25r index; surviving page f. 77, R8701, names 559-580) from 562 Davenant / 572 Mylord in f. 10 and the word values of Charles I's 1646 letters to Nicholas printed with their decipherment (Evelyn iv. 178-179). Checked here: the Evelyn values against the archive.org text; contributor's f. 10 transcription vs this folder's (685 of ~720 groups agree); own script aaymeloglu_f10/apply_key129.py: 190 of 715 groups take a value, fragments only.", "result": "partial"},
-  {"date": "2026-11-14", "kind": "sibling key", "what": "Full-texts pass: four entries (Maurice 1645, f. 9, f. 10, R8433) had no decryption file. f. 10: wrote f10_decryption.txt by putting the fixed values of key no. 129 (aaymeloglu_f10/key129.txt) over the folder's own f10_transcription.txt (trials.py): 189 of 715 whole groups take a value (26.4%), fragments only, not read. Maurice, f. 9 and R8433 have no key: their decryption field now points at a record of two failed trials replayed from the tables held in the folder (key 118 letters, nulls and word bands from keys.py; key 125 letters from test_letters.py), which give no English (maurice1645_trials.txt, f9_trials.txt, trevor1645_trials.txt). States unchanged (decoded, not read).", "result": "failed"}
+  {"date": "2026-11-14", "kind": "sibling key", "what": "Full-texts pass: four entries (Maurice 1645, f. 9, f. 10, R8433) had no decryption file. f. 10: wrote f10_decryption.txt by putting the fixed values of key no. 129 (aaymeloglu_f10/key129.txt) over the folder's own f10_transcription.txt (trials.py): 189 of 715 whole groups take a value (26.4%), fragments only, not read. Maurice, f. 9 and R8433 have no key: their decryption field now points at a record of two failed trials replayed from the tables held in the folder (key 118 letters, nulls and word bands from keys.py; key 125 letters from test_letters.py), which give no English (maurice1645_trials.txt, f9_trials.txt, trevor1645_trials.txt). States unchanged (decoded, not read).", "result": "failed"},
+  {"date": "2026-12-15", "kind": "transcription", "what": "Checked both 1644 texts and all 33 printed groups against Warburton II 471 and III 29–30.", "result": "worked"},
+  {"date": "2026-12-15", "kind": "sibling key", "what": "Applied the existing R8655 letter table and nulls, with a1 from Carte and Tomokiyo. Carte I 91, 94–95 gives 15 exact selected glosses in 18 after u/v folding.", "result": "worked"},
+  {"date": "2026-12-15", "kind": "reading", "what": "Charles has AND GENERALL GORING. Digby has SIX DAYES, with the earlier cipher missing. Newby’s OR for k4 is marked as a possible transfer from X.c.125.", "result": "partial"},
+  {"date": "2026-12-15", "kind": "control", "what": "Whole homophone classes relabelled on the two printed runs separately. No refitting. The shared validator finds even the combined material too short.", "result": "partial"}
  ],
  "outcome": {
   "method": "read with known key",
-  "method_basis": "The only text obtained is f. 107 (R8728), deciphered 95.3% of words with the lower alphabet of the key sheet filed beside it (f. 106, R8727); the cryptiana items themselves (Maurice 1645, f. 9, f. 10) and R8433 are not solved, so the primary method describes a by-product of the search, not the targets as posed. f. 104 (R8725), Charles I to the Prince of Wales, was matched on 22 Oct 2026 to George Lasry's key TNA SP106-8 and deciphered in part (decoded, not read: 4 of 15 sentences hold).",
+  "method_basis": "The primary result is f. 107 (R8728), deciphered 95.3% of words with the lower alphabet of the key sheet filed beside it (f. 106, R8727); the cryptiana items themselves (Maurice 1645, f. 9, f. 10) and R8433 are not solved, so the primary method describes a by-product of the search, not the targets as posed. f. 104 (R8725), Charles I to the Prince of Wales, was matched on 22 Oct 2026 to George Lasry's key TNA SP106-8 and deciphered in part (decoded, not read: 4 of 15 sentences hold). The additional Warburton texts use key 118 as recorded in parts.",
   "contribution": [
    "transcription",
    "decipherment with ambiguous key",
@@ -415,7 +483,7 @@
   "verification": [
    "contemporary decipherment"
   ],
-  "notes": "Read in part only through f. 107, a letter found beside the targets in the same volume. The cryptiana items #5 and #6 remain unread: f. 9/f. 10 are May 1646, seven months after the coach keys were taken (Oct 1645), so their keys were probably never captured with them; Maurice's 'your cipher' is not in the volume or on DECODE.",
+  "notes": "Read in part through f. 107 and Charles I to Rupert in July 1644. The printed Digby groups of October 1644 decode but the letter stays unread. The cryptiana items #5 and #6 remain unread: f. 9/f. 10 are May 1646, seven months after the coach keys were taken (Oct 1645), so their keys were probably never captured with them; Maurice's 'your cipher' is not in the volume or on DECODE.",
   "parts": [
    {
     "label": "BL Add MS 72438 f. 107 graphic-sign letter (a woman to a royalist officer)",
@@ -451,8 +519,25 @@
     "extent": "none",
     "basis": "62 groups transcribed; no key fits (Lasry's five SP 106 keys added to the screen 22 Oct 2026); 54 letter groups too few to rebuild",
     "records": "R8433"
+   },
+   {
+    "label": "Charles I to Rupert, Evesham, 11 July 1644",
+    "method": "read after matching with key from external sources",
+    "extent": "partial",
+    "basis": "The key supplies GENERALL GORING. Carte supplies a1 = and. Code 422 remains open. Strict share without the short-text floor.",
+    "records": "Warburton, Memoirs of Prince Rupert (1849), II p. 471"
+   },
+   {
+    "label": "George Digby to Rupert, Newbury, 27 October 1644 (catalogue 8841)",
+    "method": "read after matching with key from external sources",
+    "extent": "none",
+    "basis": "Counts refer only to the minimum four slots in the printed run. The isolated e and proposed OR (k4) count as holes. The earlier [ciphers] has unknown extent. No whole-letter share or reading.",
+    "records": "Warburton, Memoirs of Prince Rupert (1849), III pp. 29–30. Compare BL Add MS 18981 ff. 312r–313v, original unseen"
    }
   ],
+  "provenance": "mixed",
+  "key_file": ["keys.py", "key118.tsv"],
+  "fraction_read_unit": "tokens",
   "fraction_read_method": "measured",
   "gaps": [
    {
@@ -484,20 +569,42 @@
     "item": "f. 107 (R8728), 6 words",
     "blocker": "illegible",
     "detail": "header, blot and writer slips; gloss skips them"
+   },
+   {
+    "item": "Charles I, 11 July 1644, group 422",
+    "blocker": "open-codes",
+    "detail": "The W range ends here. No transcription of the entry or parallel gloss located."
+   },
+   {
+    "item": "Digby, 27 October 1644, k4 and isolated e",
+    "blocker": "open-codes",
+    "detail": "Newby gives k4 = or in X.c.125. The value on R8655 and the broken word before it are unverified."
+   },
+   {
+    "item": "Digby, 27 October 1644, missing passages",
+    "blocker": "needs-physical-access",
+    "detail": "Warburton prints [ciphers], [unintelligible.] and [illegible]. Check BL Add MS 18981 ff. 312r–313v. The images are unavailable."
    }
   ],
   "key": "partial",
-  "fraction_read": 0.0864,
-  "fraction_read_source": "All six documents, cipher tokens, clear words excluded: maurice1645_groups.txt 93 groups, f9_groups.txt 152, f10_groups.txt 721, f104_groups.txt 256 (with the endorsement), trevor1645_transcription.txt 62 (--digits), f107_reading.txt 128 cipher words (129 with --drop-first, less the editorial '[one]'); total 1,412. Read: 122 words of f. 107 ([..?] conjectures counted unread); the numeric documents 0. 122/1412 = 0.086. f. 107 is counted in words, not signs, because no full sign-level transcription exists; counted in letters it would weigh about four times more, so the figure is a lower bound of the share of cipher material read, and the cryptiana items themselves stand at 0. 22 Oct 2026 (reading audit b10): f. 104 is deciphered in part with Lasry's SP106-8 but does not read (0.267 of sentences clean), so it stays at 0; no document changed state, fraction_read unchanged at 122/1412.",
+  "fraction_read": 0.09481,
+  "fraction_read_source": "Existing six-document measure retained (122 of 1412, including f. 107 in words). Add all 33 printed groups in charles1644_transcription.txt and digby1644_transcription.txt. Count 15 sense-bearing Charles groups (exclude 422 and null 81), zero for Digby as decoded only. 137/1445 on this mixed token basis. No estimate for missing material. The strict cipher-word shares for the two printed passages are in texts. Earlier accounting follows. All six documents, cipher tokens, clear words excluded: maurice1645_groups.txt 93 groups, f9_groups.txt 152, f10_groups.txt 721, f104_groups.txt 256 (with the endorsement), trevor1645_transcription.txt 62 (--digits), f107_reading.txt 128 cipher words (129 with --drop-first, less the editorial '[one]'); total 1,412. Read: 122 words of f. 107 ([..?] conjectures counted unread); the numeric documents 0. 122/1412 = 0.086. f. 107 is counted in words, not signs, because no full sign-level transcription exists; counted in letters it would weigh about four times more, so the figure is a lower bound of the share of cipher material read, and the cryptiana items themselves stand at 0. 22 Oct 2026 (reading audit b10): f. 104 is deciphered in part with Lasry's SP106-8 but does not read (0.267 of sentences clean), so it stays at 0; no document changed state, fraction_read unchanged at 122/1412.",
   "codes_open": {
-   "open": 0,
-   "total": 0,
-   "tokens_open": 0
+   "open": 2,
+   "total": 3,
+   "tokens_open": 2
   },
   "credits": [
     {"who": "contemporary", "role": "key or decipherment used", "note": "lower alphabet of the royalist key sheet f. 106 (DECODE R8727), and the partial interlinear gloss on f. 107 used as crib"},
     {"who": "lasry", "role": "key or decipherment used", "note": "reconstructed key TNA SP106-8 and his interlinear decipherment of R924 (DECODE, 2020), which decipher f. 104 in part"},
-    {"who": "aymeloglu", "role": "identification", "note": "identified the key of Add MS 72438 f. 10 as Digby key no. 129 and fixed about 45 of its values (GitHub issue #554)", "date": "2026-11-13", "source": "https://github.com/dbourdeau/cyphersolver/issues/554", "published": true}
+    {"who": "aymeloglu", "role": "identification", "note": "identified the key of Add MS 72438 f. 10 as Digby key no. 129 and fixed about 45 of its values (GitHub issue #554)", "date": "2026-11-13", "source": "https://github.com/dbourdeau/cyphersolver/issues/554", "published": true},
+   {"who": "vandergalien", "role": "new cipher with solution", "covers": "Charles I, 11 July 1644", "note": "Identified the printed passage and matched it to key 118 for a partial reading."},
+   {"who": "vandergalien", "role": "transcription", "covers": "Digby, 27 October 1644", "note": "Transcribed the printed letter and decoded the surviving groups of catalogue 8841."},
+   {"who": "bourdeau", "role": "key or decipherment used", "covers": "1644 letters", "note": "Project transcription with Claude of key 118 from BL Add MS 72438 ff. 59–60 (R8655) in keys.py."},
+   {"who": "tomokiyo", "role": "key or decipherment used", "covers": "1644 letters", "note": "Identified the key family, a1 and the Carte parallel.", "source": "https://cryptiana.web.fc2.com/code/charlesi.htm"},
+   {"who": "carte", "role": "key or decipherment used", "note": "Interlinear decipherment of Digby to Ormonde, including a1 = and.", "covers": "Key 118"},
+   {"who": "warburton", "role": "transcription", "note": "Printed the cipher groups in the 1849 edition.", "covers": "1644 letters"},
+   {"who": "lois-newby", "role": "key or decipherment used", "note": "Published k4 = or for X.c.125. Marked as tentative here.", "covers": "Digby, 27 October 1644", "source": "https://www.folger.edu/blogs/collation/reconstructing-a-royalist-cipher-key/"}
   ],
   "texts": [
    {
@@ -561,6 +668,36 @@
     "summary": "Charles I to the Prince of Wales (the endorsement '347 313 364' decodes as 'The King to the Prince of Wales'), a clerk's all-numeric fair copy, undated [1646?]: the King is content that the Prince has been referred to the Queen, and lays a command on him that no persuasion or threatening whatsoever make him [come into England?] before his father sends for him; a summons he has not really sent is to be judged by the Queen. Deciphered in part with George Lasry's key 'TNA SP106-8' (DECODE R924) and 35 values from R924's interlinear and this letter's contexts.",
     "language": "en",
     "state": "decoded, not read"
+   },
+   {
+    "doc": "charles1644",
+    "label": "Charles I to Rupert, Evesham, 11 July 1644",
+    "transcription": "charles1644_transcription.txt",
+    "decryption": "charles1644_decryption.txt",
+    "reading": "charles1644_reading.txt",
+    "summary": "After Marston Moor, the King asks Rupert to trust what Sir Lewis Dives tells him about an unidentified subject and General Goring. Dives had to discard his letters.",
+    "language": "en",
+    "state": "read in part",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 4,
+    "holes": 1,
+    "read_share": 0.75,
+    "note": "The key supplies GENERALL GORING. Carte supplies a1 = and. Code 422 remains open. Strict share without the short-text floor."
+   },
+   {
+    "doc": "digby1644",
+    "label": "George Digby to Rupert, Newbury, 27 October 1644 (catalogue 8841)",
+    "transcription": "digby1644_transcription.txt",
+    "decryption": "digby1644_decryption.txt",
+    "reading": "digby1644_reading.txt",
+    "summary": "Digby describes the armies near Donnington Castle and the pressure on supplies. The printed cipher gives SIX DAYES in a passage on how long the enemy might stay in the field.",
+    "language": "en",
+    "state": "decoded, not read",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 4,
+    "holes": 2,
+    "read_share": 0.5,
+    "note": "Counts refer only to the minimum four slots in the printed run. The isolated e and proposed OR (k4) count as holes. The earlier [ciphers] has unknown extent. No whole-letter share or reading."
    }
   ]
  }
