@@ -5,7 +5,7 @@ Session of 22 September 2026.
 
 Status: read. All 18 cipher runs read (226 of 230 signs certain, 98.3%, measured from `ciphertext.txt`/`reading.tsv`);
 four signs read from context only; the code numbers are partly identified. The same informant's letter of 9 June
-(f. 139, not on DECODE) was added the same day: 6 runs, 106 of 106 signs read by the key, every run matching its
+(f. 139, not on DECODE) was added the same day: 6 runs, 107 of 107 signs read by the key, every run matching its
 contemporary interlinear gloss (`ciphertext_f139.txt`, `reading_f139.tsv`); its code glosses identify 10, 38, 98, 107.
 
 ## The document
@@ -129,8 +129,9 @@ changed, and the replay now finds every difference marked. The prose in `texts/f
   Paris. Ce 9 juing 1588"), Gallica view 234 (f. 139v blank, view 235). Not a DECODE record. Same hand and monogram.
 * One page, six cipher runs and code numbers 9, 10, 11, 24, 38 (three times), 79, 98, 107. A contemporary hand wrote
   the plaintext over every run and over most code numbers.
-* The key read all 106 signs as it stands (`python targets/r3708/decode.py f139`), and each reading matches the gloss. This is
+* The key read all 107 signs as it stands (`python targets/r3708/decode.py f139`), and each reading matches the gloss. This is
   an independent check on the key: the glosses were not used to build it.
+* Image check of 14 Dec 2026 (issue 2235, Craig Vander Galien, with Gemini and OpenAI Codex as tools, all internal; looked at again here on Gallica view 234): F04 opens with 1d, then a **separate looped d**, then p n o and the crossed Q. The transcription had left that d out, so F04 has 40 signs and f. 139 has 107 signs, not 39 and 106. The d reads u, a value the key already has (d = u/v), and the run becomes nuilly (gloss "nuylli"), so the letters column of `reading_f139.tsv` now starts nuillymarcel. The reading, the key and the other runs do not change. His other points (5 and s, E, q and 9 for h and r, 98 against 90 on L12) agree with the transcription or stay open: the h/r question at "echevins"/"marchans" is open. `validation.tsv`, `replay.json` and `replay.tsv` were regenerated with the extra d, and the counts above corrected.
 
 > C'est chose veritable que le prevost des Marchans s'est retourné mettre en la Bastille. Je n'ay peu descouvrir au
 > vray qu'il se face aucune **levee de deniers**. Mais bien m'a l'on asseuré, mesmement 38 [Garrault], que

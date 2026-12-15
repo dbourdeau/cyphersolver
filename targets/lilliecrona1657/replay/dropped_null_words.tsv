@@ -1,0 +1,68 @@
+run_idx	page	row	orig_word	orig_status	orig_tokens	file_a_tokens	non_gloss_evidence
+0	069	11	*at	hole	27 25	27 25	code(s) 27,25 absent on duplicate run 087|10 | verified null-block structure: null block 21-30
+2	071	1	*et	hole	3 2	3 2	code(s) 3,2 absent on duplicate run 089|1/089|1 | verified null-block structure: low null block 1-3
+4	071	13	*etta	hole	3 2 25 27	3 2 25 27	code(s) 3,2,25,27 absent on duplicate run 089|10/089|11/089|11 | verified null-block structure: low null block 1-3; null block 21-30
+14	075	12	*att	hole	27 23 25?	27 23 25?	code(s) 27,23,25 absent on duplicate run 092|17/092|17/092|18 | verified null-block structure: null block 21-30
+16	087	7	*e	hole	3	3	verified null-block structure: low null block 1-3
+16	087	7	*j	hole	109?	109?	verified null-block structure: high null 109
+17	087	9	*jn	hole	109? 36	109? 30	File-A image-only fix (109? 36 -> 109? 30) places token in null block | verified null-block structure: high null 109; null block 21-30
+18	087	10	*a	hole	30	30	code(s) 30 absent on duplicate run 069|11 | verified null-block structure: null block 21-30
+18	087	10	*[500]	hole	500?	500?	code(s) 500 absent on duplicate run 069|11 | verified null-block structure: hundreds null 500/508/600/700
+19	087	12	*a	hole	30?	30?	verified null-block structure: null block 21-30
+20	087	14	*e	hole	3	3	verified null-block structure: low null block 1-3
+22	087	17	*e	hole	3	3	verified null-block structure: low null block 1-3
+23	087	19	*a	hole	30	30	verified null-block structure: null block 21-30
+26	087	23	*t	hole	53	53	verified null-block structure: null slot 51/53/57
+28	088	V21	*a	hole	30	30	verified null-block structure: null block 21-30
+29	088	V24	*ja	hole	109? 30	109? 30	verified null-block structure: high null 109; null block 21-30
+31	088	V26	*j	hole	109	109	verified null-block structure: high null 109
+35	088	H4	*a	hole	30	30	verified null-block structure: null block 21-30
+38	088	H7	*a	hole	30	30	verified null-block structure: null block 21-30
+43	088	H13	*e	hole	3	3	verified null-block structure: low null block 1-3
+47	088	H17	*e	hole	3	3	verified null-block structure: low null block 1-3
+50	088	H20	*a	hole	30	30	verified null-block structure: null block 21-30
+65	089	12	*j	hole	109	109	code(s) 109 absent on duplicate run 071|15 | verified null-block structure: high null 109
+69	089	20	*e	hole	3	3	verified null-block structure: low null block 1-3
+70	089	20	*e	hole	3	3	verified null-block structure: low null block 1-3
+75	090	3	at	read_spurious_at	30 53	30 53	verified null-block structure: null block 21-30; null slot 51/53/57
+78	090	6	at	read_spurious_at	30 2	30 2	verified null-block structure: low null block 1-3; null block 21-30
+79	090	6	*ta	hole	2 27	2 27	verified null-block structure: low null block 1-3; null block 21-30
+80	090	7	*a	hole	30	30	verified null-block structure: null block 21-30
+82	090	12	*j	hole	109	109	verified null-block structure: high null 109
+82	090	12	*atat	hole	30 53 27 2	30 53 27 2	verified null-block structure: low null block 1-3; null block 21-30; null slot 51/53/57
+83	090	14	*a	hole	30	30	verified null-block structure: null block 21-30
+86	090	20	*e	hole	3	3	verified null-block structure: low null block 1-3
+88	090	21	*[508]	hole	508?	508?	verified null-block structure: hundreds null 500/508/600/700
+92	090	23	*ja	hole	109 30	109 30	verified null-block structure: high null 109; null block 21-30
+95	091	V2	*j	hole	109	109	verified null-block structure: high null 109
+103	091	V15	*k	hole	50	30	File-A image-only fix (50 -> 30) places token in null block | verified null-block structure: null block 21-30
+109	091	H3	*aaj	hole	30 27 109	30 27 109	verified null-block structure: high null 109; null block 21-30
+111	091	H7	*aae	hole	30 27 3	30 27 3	verified null-block structure: low null block 1-3; null block 21-30
+114	091	H11	*e	hole	3	3	verified null-block structure: low null block 1-3
+115	091	H12	*a	hole	30	30	verified null-block structure: null block 21-30
+117	091	H15	*ja	hole	109 30	109 30	verified null-block structure: high null 109; null block 21-30
+117	091	H15	att	read_spurious_at	27 23? 2	27 23? 2	verified null-block structure: low null block 1-3; null block 21-30
+117	091	H15	ett	read_spurious_at	3 1 53	3 1 53	verified null-block structure: low null block 1-3; null slot 51/53/57
+122	091	H19	*a	hole	30	30	code(s) 30 absent on duplicate run 074|6/074|8 | verified null-block structure: null block 21-30
+124	091	H21	*e	hole	3	3	code(s) 3 absent on duplicate run 074|8 | verified null-block structure: low null block 1-3
+128	092	4	*ja	hole	109 30	109 30	code(s) 30 absent on duplicate run 074|18 | verified null-block structure: high null 109; null block 21-30
+129	092	5	*e	hole	3	3	duplicate run 074|18 deletes cluster without plaintext loss | verified null-block structure: low null block 1-3
+130	092	6	*a	hole	30	30	code(s) 30 absent on duplicate run 074|22/075|1 | verified null-block structure: null block 21-30
+132	092	8	*j	hole	109	109	code(s) 109 absent on duplicate run 075|3 | verified null-block structure: high null 109
+132	092	8	*e	hole	3	3	code(s) 3 absent on duplicate run 075|3 | verified null-block structure: low null block 1-3
+133	092	10	*e	hole	3	3	code(s) 3 absent on duplicate run 075|3 | verified null-block structure: low null block 1-3
+134	092	11	*aa	hole	30 27	30 27	code(s) 30,27 absent on duplicate run 075|3 | verified null-block structure: null block 21-30
+135	092	15	*ja	hole	109 30	109 30	code(s) 109,30 absent on duplicate run 075|11 | verified null-block structure: high null 109; null block 21-30
+135	092	15	*trättack	hole	23 22 51 29 57 30 28 50?	23 22 51 29 57 30 28 30	code(s) 23,22,51,29,57,30,28,30 absent on duplicate run 075|11 | File-A image-only fix (23 22 51 29 57 30 28 50? -> 23 22 51 29 57 30 28 30) places token in null block | verified null-block structure: null block 21-30; null slot 51/53/57
+135	092	15	*a	hole	30	30	code(s) 30 absent on duplicate run 075|11 | verified null-block structure: null block 21-30
+137	092	17	*u	hole	70	700	code(s) 700 absent on duplicate run 075|12 | File-A image-only fix (70 -> 700) places token in null block | verified null-block structure: hundreds null 500/508/600/700
+138	092	18	*t	hole	1	1	code(s) 1 absent on duplicate run 075|12 | verified null-block structure: low null block 1-3
+139	092	20	*a	hole	30	30	verified null-block structure: null block 21-30
+139	092	20	*j	hole	109	109	verified null-block structure: high null 109
+140	092	21	at	read_spurious_at	30 23?	30 23?	verified null-block structure: null block 21-30
+143	096	19	*tt	hole	1 2	1 2	verified null-block structure: low null block 1-3
+151	098	20	*tt	hole	21 29	21 29	verified null-block structure: null block 21-30
+151	098	20	at	read_spurious_at	30 2	30 2	verified null-block structure: low null block 1-3; null block 21-30
+151	098	20	*te	hole	1? 3	1? 3	verified null-block structure: low null block 1-3
+170	101	19	*tt	hole	23 25	23 25	verified null-block structure: null block 21-30
+187	102	21	*tet	hole	2 3 29	2 3 29	verified null-block structure: low null block 1-3; null block 21-30

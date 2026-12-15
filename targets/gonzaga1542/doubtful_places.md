@@ -1,6 +1,6 @@
 # Charles V to Ferrante Gonzaga, 11 August 1542: every place where the reading leaves the key
 
-Checked on 7 November 2026 on the Estense scans at full size (3,000 by 4,200 pixels), enlarged two to four times.
+Checked on 7 November 2026 on the Estense scans at full size (3,000 by 4,200 pixels), enlarged two to four times. The six places p1.04, p1.10, p1.12, p1.16, p1.18 and p1.19 were looked at again on the Estense scans on 14 December 2026 by minimumnz (with Gemini 4 Neon, an AI check, no person; issue #2295): the signs agree with the table below. The doubts are about the writer's spelling, so none is settled by it.
 
 Each row gives the place, what the signs give under `key.tsv`, what was tried, and the result. The letter model is an order-5 letter model built from *Don Quijote*. It scores the letters around the place, and it knows nothing of grammar. So it is a weak test, and the rows say when it disagrees with the sense.
 
