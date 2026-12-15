@@ -1,6 +1,6 @@
 # Bernstorff to the Auswärtiges Amt, Washington, 10 Jan 1917: the code telegram sent by the State Department (catalogue 657)
 
-Status: read in part (11 Dec 2026, section 12): Nos. 205-209 read with George Lasry's Code 75 from ww1ciphers.com; Nos. 206 and 209 read, Nos. 205 and 208 read in part, No. 207 decoded, not read.
+Status: read in part, open avenues (14 Dec 2026; 11 Dec 2026, section 12; 94.5% of the 509 counted words, 481 read, in Nos. 205, 206, 208 and 209): Nos. 205-209 read with George Lasry's Code 75 from ww1ciphers.com; Nos. 206 and 209 read, Nos. 205 and 208 read in part, No. 207 decoded, not read.
 Was: in progress (10 Dec 2026, issue #1767): the second text is Bernstorff's Nos. 206-209, which the WWI Cipher
 Repository already splits and gives with the German Foreign Office's decipherments of Nos. 206 and 209 (section 11);
 importing them and re-aligning No. 205 with the values they confirm is open, so the gaps are workable, not blocked.
@@ -364,6 +364,9 @@ records of the five telegrams and the Code 75 codebook page, <https://www.ww1cip
   `our_oct2026` gives the value of `codebook.tsv` where it differs: the Repository confirms the October alignment except
   at 0545 (wenn, not a comma), 1354 (nicht, not aus), 4203 (ohne, not wenn), 6986 (weiter), 0321 (ermessen alone) and
   4349 (no value; 7918 is alles), which section 11 found contradicted by the Foreign Office decipherments.
+- **Method (14 Dec 2026).** No finished Code 75 table existed: Lasry wrote on 13 Dec 2026 that "The skeleton codebook was reconstructed from other messages". Its values come from plaintext next to the ciphertext (the Foreign Office decipherments of Nos. 206 and 209 of the same cable, Bernstorff's print of No. 205, Mendelsohn's Code 75 messages), so the key is "key recovered based on adjacent plaintext", and the key recovery is George Lasry's. Nos. 207 and 208 are read with that table and have no clear copy. No. 205 is also read against the 1920 print.
+- **Licence.** Asked on the PR whether the key (`key_code75.tsv`), the readings and the Foreign Office texts of ww1ciphers.com may be republished here under CC BY 4.0, Lasry (author of ww1ciphers.com) answered on 13 Dec 2026: "They can".
+- **Scan check (12 Dec 2026).** The five figures on which the typed groups and the Repository differ were checked on the NARA scans (Transcription doubts); a PR review on 13 Dec 2026 opened frame 0785 again and confirmed group 152 as 9782.
 - **Decryptions.** `decryption_tel205.txt` to `decryption_tel209.txt` are the key applied mechanically to
   `transcription_tel205.txt` to `transcription_tel209.txt` by `decode_code75.py` (a five-figure group
   not in the key is prefix + base group, Lasry's rule: 0 plural, 1-6 der die das dem den des, 7 zu, 8 past
@@ -405,6 +408,14 @@ records of the five telegrams and the Code 75 codebook page, <https://www.ww1cip
 - No. 208, groups 339-424: 23 of 86 groups without a value - blocker: workable; Peking's Code 27 version (NARA RG 65 M1085 roll 284, frames 0803-0804, on ww1ciphers.com) as a parallel, and the proposals of #1767 (3003 4358 kundgeben; 85322 against gedrängt)
 - No. 205: 4349 (no value; perhaps a null), groups 125-128 and 131 (6436 0089 5051 5052, 7325), and 4003 where the print has erst - blocker: workable; more Code 75 text
 - The pencil insertion at 429-430 - blocker: workable; check on the NARA scan of frame 0786 (the five figures at 152, 202, 217, 469 and 538 were checked on the scans on 12 Dec 2026: all typed with an 8)
+## Open avenues
+
+Status `read in part, open avenues`: 481 of 509 counted words read (94.5%; Nos. 205, 206, 208 and 209; No. 207 is decoded, not read and is left out; lowest document No. 208 at 78.7%, an upper estimate), and the key has evidence from outside the text (the Foreign Office decipherments of Nos. 206 and 209, Bernstorff's 1920 print; `outcome.key_evidence`). Next steps:
+
+- No. 207 (30 of 62 groups without a value) and the holes of No. 208 (23 of 86): more Code 75 text, Peking's Code 27 version of No. 208 as a parallel, the Foreign Office file copy of No. 207 (PA AA).
+- No. 205: group 4349 and groups 125-128 and 131, and 4003 against the print's erst: more Code 75 text.
+- The pencil insertion at groups 429-430: a check on the NARA scan of frame 0786.
+
 ## Escalation
 
 - [x] print (10 Dec 2026, issue #1767): the WWI Cipher Repository (Lasry) gives Nos. 205-209 with the FO decipherments of Nos. 206 and 209; transcription and key compared (section 11)

@@ -424,6 +424,12 @@
    "kind": "key from source",
    "what": "Imported George Lasry's Code 75 from ww1ciphers.com (code page https://www.ww1ciphers.com/code/hat-75, 731 groups, plus groups given only on the message records) as key_code75.tsv, split groups 147-576 into Nos. 206-209 as on the records (https://www.ww1ciphers.com/message/nara-rg59-m367-r166-0785-no205-75 to https://www.ww1ciphers.com/message/nara-rg59-m367-r166-0785-no209-75), and decrypted all five with decode_code75.py: 517 of 577 groups take a value. Readings: No. 205 read in part (0.947), No. 206 read (0.992), No. 207 decoded, not read, No. 208 read in part, No. 209 read (0.984).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "what": "Image check on the NARA scans of frames 0785-0786 (M367 roll 166) of the five figures on which the typed 577 groups and the Repository differ (groups 152 and 217: 9762/9782; 202: 2876/2878; 469: 89861/89881; 538: 5446/5448): all typed with an 8, as in the Repository and the Foreign Office decipherments (NOTES, Transcription doubts). The pencil insertion at 429-430 was not checked on the scan. A PR review on 13 Dec 2026 re-opened frame 0785 and confirmed group 152 as 9782 (the 8 has the closed, flat-topped form of the 8 in 1628 beside it).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -459,13 +465,13 @@
   },
   "class": "read in part",
   "key": "partial",
-  "method": "key recovered based on plaintext from external sources",
+  "method": "key recovered based on adjacent plaintext",
   "first_break": false,
-  "method_basis": "Code 75 codebook reconstructed by George Lasry (ww1ciphers.com, code page hat-75), applied mechanically by decode_code75.py with key_code75.tsv. No. 205: plaintext from Bernstorff's 1920 print (the October 2026 work here recovered 82 code groups by aligning groups 0-146 with that print). Nos. 206 and 209: the readings follow the German Foreign Office decipherments (PAAA RZ 201/2178 and RZ 201/18558). Nos. 207 and 208: no contemporary decipherment is known; read in part with George Lasry's codebook.",
+  "method_basis": "Code 75 is a codebook that George Lasry reconstructed from other messages in the same code (ww1ciphers.com, code page hat-75); no finished table existed (Lasry, 13 Dec 2026: 'The skeleton codebook was reconstructed from other messages'). Its values come from plaintext next to the ciphertext: the German Foreign Office decipherments of Nos. 206 and 209 (same cable), Bernstorff's 1920 print of No. 205 and Mendelsohn's Code 75 messages, so the key recovery is Lasry's and counts as key recovered based on adjacent plaintext. It is applied mechanically by decode_code75.py with key_code75.tsv. No. 205: also read against Bernstorff's 1920 print (the October 2026 work here recovered 82 code groups by aligning groups 0-146 with that print). Nos. 206 and 209: the readings follow the Foreign Office decipherments (PAAA RZ 201/2178 and RZ 201/18558). Nos. 207 and 208: no contemporary decipherment is known; read in part with Lasry's table.",
   "parts": [
    {"label": "No. 205 (tel205)", "method": "key recovered based on plaintext from external sources", "extent": "partial", "basis": "Bernstorff's 1920 print"},
    {"label": "Nos. 206 and 209 (tel206, tel209)", "method": "read from existing decipherment", "extent": "complete", "basis": "German Foreign Office decipherments, PAAA RZ 201/2178 and RZ 201/18558"},
-   {"label": "Nos. 207 and 208 (tel207, tel208)", "method": "key recovered based on plaintext from external sources", "extent": "partial", "basis": "George Lasry's reconstruction of Code 75"}
+   {"label": "Nos. 207 and 208 (tel207, tel208)", "method": "key recovered based on adjacent plaintext", "extent": "partial", "basis": "George Lasry's reconstruction of Code 75 from other messages in the same code and the Foreign Office decipherments of Nos. 206 and 209 (no finished table existed); no decipherment of Nos. 207-208 is known"}
   ],
   "contribution": [
    "transcription",
@@ -569,9 +575,9 @@
     "detail": "more Code 75 text"
    },
    {
-    "item": "figures at groups 152, 202, 217, 469, 538 and the pencil insertion at 429-430",
+    "item": "the pencil insertion at 429-430",
     "blocker": "workable",
-    "detail": "check on the NARA scans of frames 0785-0786; the readings adopted fit the Foreign Office decipherments"
+    "detail": "check on the NARA scan of frame 0786 (the five figures at groups 152, 202, 217, 469 and 538 were checked on the scans on 12 Dec 2026: all typed with an 8)"
    }
   ],
   "texts": [
@@ -584,6 +590,14 @@
     "translation": "translation_tel205.md",
     "language": "de",
     "state": "read in part",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1887 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-14",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "decode_code75.py reproduces 517 of 577 groups with a value (205: 141/147, 206: 129/130, 207: 32/62, 208: 63/86, 209: 152/152). One figure (group 152, 9782) checked on the NARA scan (M367 roll 166, frame 0785). The key for Nos. 207-208 is Lasry's reconstruction, not independently tested here. No. 205 read in part (0.947): German sentences, checked against Bernstorff's 1920 print; the holes are stated."
+    },
     "summary": "Bernstorff reports that he has handed Lansing the memorandum on armed merchant ships and warns that acting on it before an understanding with Washington will wreck Wilson's peace mediation and bring a break with the United States; since Wilson decides everything, talks with Lansing are a formality. ww1ciphers.com record: https://www.ww1ciphers.com/message/nara-rg59-m367-r166-0785-no205-75 ; codebook: https://www.ww1ciphers.com/code/hat-75",
     "read_share": 0.947,
     "cipher_words": 151,
@@ -598,6 +612,14 @@
     "translation": "translation_tel206.md",
     "language": "de",
     "state": "read",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1887 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-14",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "decode_code75.py reproduces 517 of 577 groups with a value (205: 141/147, 206: 129/130, 207: 32/62, 208: 63/86, 209: 152/152). One figure (group 152, 9782) checked on the NARA scan (M367 roll 166, frame 0785). The key for Nos. 207-208 is Lasry's reconstruction, not independently tested here. No. 206 read as German sentences and followed against the Foreign Office decipherment in contemporary_tel206_de.txt (0.992)."
+    },
     "summary": "Bernstorff regrets the press discussion of his Christmas greeting in the New Yorker Staatszeitung, says he never gives statements to the press unless ordered, and asks Berlin to deny whatever the English press ascribes to him. ww1ciphers.com record: https://www.ww1ciphers.com/message/nara-rg59-m367-r166-0785-no206-75 ; codebook: https://www.ww1ciphers.com/code/hat-75",
     "contemporary": "contemporary_tel206_de.txt",
     "read_share": 0.992,
@@ -625,6 +647,14 @@
     "translation": "translation_tel208.md",
     "language": "de",
     "state": "read in part",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1887 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-14",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "decode_code75.py reproduces 517 of 577 groups with a value (205: 141/147, 206: 129/130, 207: 32/62, 208: 63/86, 209: 152/152). One figure (group 152, 9782) checked on the NARA scan (M367 roll 166, frame 0785). The key for Nos. 207-208 is Lasry's reconstruction, not independently tested here. No. 208 read in part (0.787, an upper estimate: the holes have unknown extent); coherent German sentences about Peking's No. 2, no clear copy to check against."
+    },
     "summary": "Bernstorff passes on Peking's secret No. 2: China fully agrees with Wilson's peace note and has a wish about the coming peace conference; Berlin is asked to state its principles on it in confidence and to move Austria-Hungary to do the same. ww1ciphers.com record: https://www.ww1ciphers.com/message/nara-rg59-m367-r166-0785-no208-75 ; codebook: https://www.ww1ciphers.com/code/hat-75",
     "read_share": 0.787,
     "cipher_words": 80,
@@ -640,6 +670,14 @@
     "translation": "translation_tel209.md",
     "language": "de",
     "state": "read",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1887 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-14",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "decode_code75.py reproduces 517 of 577 groups with a value (205: 141/147, 206: 129/130, 207: 32/62, 208: 63/86, 209: 152/152). One figure (group 152, 9782) checked on the NARA scan (M367 roll 166, frame 0785). The key for Nos. 207-208 is Lasry's reconstruction, not independently tested here. No. 209 read as German sentences and followed against the Foreign Office decipherment in contemporary_tel209_de.txt (0.984)."
+    },
     "summary": "Bernstorff passes on Peking's No. 3: France, England and Japan moves in China point to a new understanding between Japan and the Entente at China's expense; he adds that this is known in Washington and one of the reasons for the American wish for peace. ww1ciphers.com record: https://www.ww1ciphers.com/message/nara-rg59-m367-r166-0785-no209-75 ; codebook: https://www.ww1ciphers.com/code/hat-75",
     "contemporary": "contemporary_tel209_de.txt",
     "read_share": 0.984,
@@ -650,6 +688,7 @@
   "key_file": [
    "key_code75.tsv",
    "codebook.tsv"
-  ]
+  ],
+  "key_evidence": "The Code 75 values are confirmed from outside the text they read: the German Foreign Office decipherments of Nos. 206 and 209 (contemporary_tel206_de.txt, contemporary_tel209_de.txt; PAAA RZ 201/2178 and RZ 201/18558) agree with the readings of those two telegrams, and Bernstorff's 1920 print of No. 205 (printed_tel205_de.txt) fits No. 205; the table itself is George Lasry's reconstruction from other messages in the same code (ww1ciphers.com, hat-75). Nos. 207 and 208 have no clear copy: their values rest on that table and are not independently tested here."
  }
 }
