@@ -1,0 +1,409 @@
+{
+  "schema_version": 1,
+  "target": "koza1920",
+  "title": "Koza A, the vertical key and the missing seven, 25–28 September 1920",
+  "documents": [
+    {
+      "id": "K11",
+      "read": "read in part",
+      "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.664/5 PDF pp. 37, 39.",
+      "date": "25–26 September 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "5rb iz 7üa, no.67, 01:40",
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 79,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/K11/tape.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://web.archive.org/web/20200704063054id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_5.pdf#page=39",
+        "notes": "All four-digit groups on p.39, including damage. Exclude clear fields and comparison copies."
+      }
+    },
+    {
+      "id": "K5",
+      "read": "read in part",
+      "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.664/5 PDF pp. 25, 29, 35.",
+      "date": "26 September 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "5rb iz 7üa, no.67, 23:35",
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 51,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/K5/tape.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://web.archive.org/web/20200704063054id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_5.pdf#page=35",
+        "notes": "All four-digit groups on p.35, including damage. Exclude clear fields and comparison copies."
+      }
+    },
+    {
+      "id": "K4",
+      "read": "read in part",
+      "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.664/5 PDF pp. 24.",
+      "date": "27 September 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "7üa a 5rb, no.6, 14",
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 57,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/K4/tape.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://web.archive.org/web/20200704063054id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_5.pdf#page=24",
+        "notes": "All four-digit groups on p.24, including damage. Exclude clear fields and comparison copies."
+      }
+    },
+    {
+      "id": "K1",
+      "read": "read in part",
+      "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.664/5 PDF pp. 17, 21, 31.",
+      "date": "28 September 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "7üa a 2chp, no.155",
+      "language": "Russian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 46,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/K1/tape.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://web.archive.org/web/20200704063054id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_5.pdf#page=21",
+        "notes": "All four-digit groups on p.21, including damage. Exclude clear fields and comparison copies."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Two pairs per four-digit group. The first digit selects a row and the second a column in a partly alphabetical Russian substitution.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "width": "4",
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "partial",
+    "sibling_key": "The later Koza B has different first-digit assignments."
+  },
+  "conditions": {
+    "attack": "ciphertext-only",
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "No earlier decipherment located. CAW 645 and the 2014 operational collection remain unchecked.",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "human_role": "Craig Vander Galien reviewed this reading.",
+    "models": [
+      "Google Gemini",
+      "OpenAI Codex"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-14",
+      "kind": "transcription",
+      "what": "Separated the station copies by heading and body before fitting the key.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "hypothesis",
+      "what": "Periodic shifts failed to explain the pairs.",
+      "result": "failed",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "solver",
+      "what": "Simulated annealing on K11, K5 and K4 gave the starting alphabet. The partly alphabetical rows and the opening of the later order informed the manual reconstruction.",
+      "result": "partial",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring",
+        "manual reconstruction"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "prediction",
+      "what": "K1 was withheld from the fit. Ten literal words include неверен вертикальный ключ and отсутствует цифра семь. The Polish summary of 27 September places field headquarters at Rohaczew. The sequence rests on the contributor’s record. No public freeze.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "control",
+      "what": "Compared the fixed result with label and position shuffles, then refitted the rows on shuffled samples.",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "reading",
+      "what": "Rechecked p.17 group 36, p.35 group 24 and p.39 group 39 and preserved variants separately.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "verification",
+      "what": "Whole-wire statistical verdict pass. Synthetic control underdetermined.",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "key_file": "key.json",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Simulated annealing on K11, K5 and K4 gave the starting alphabet. The partly alphabetical rows and the opening of the later order informed the manual reconstruction.",
+    "key_evidence": "K1 was withheld from the fit. Ten literal words include неверен вертикальный ключ and отсутствует цифра семь. The Polish summary of 27 September places field headquarters at Rohaczew.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "statistical test",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "new cipher with solution",
+        "date": "2026-12-14",
+        "note": "AI-assisted transcription, partial key recovery and reading."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "K11",
+        "label": "K11 · 5rb iz 7üa, no.67, 01:40 · 25–26 September 1920",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "texts/K11/tape.txt",
+        "decryption": "texts/K11/decode.tsv",
+        "reading": "texts/K11/reading.txt",
+        "translation": "texts/K11/translation.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "Deploy at Rogachev south of Novograd, wait for army field headquarters and await orders. The acknowledgement is incomplete.",
+        "cipher_words": 29,
+        "holes": 12,
+        "read_share": 0.586207,
+        "note": "Estimated division of the full primary body. Each open field of unknown extent, conjecture, supplied word and bracketed exclusion counts as a hole.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2333 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-15",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Read as sentences: deploy at Rogachev south of Novograd, wait for the army field headquarters, 'await my orders in Rogachev'. 17/29 words; the opening and the close are holes. Scans not re-read; replay.py reproduced."
+        }
+      },
+      {
+        "doc": "K5",
+        "label": "K5 · 5rb iz 7üa, no.67, 23:35 · 26 September 1920",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "texts/K5/tape.txt",
+        "decryption": "texts/K5/decode.tsv",
+        "reading": "texts/K5/reading.txt",
+        "translation": "texts/K5/translation.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "An inquiry about the station, when it packed up and the expected departure from Rogachev. The headquarters reference is damaged.",
+        "cipher_words": 18,
+        "holes": 10,
+        "read_share": 0.444444,
+        "note": "Estimated division of the full primary body. Each open field of unknown extent, conjecture, supplied word and bracketed exclusion counts as a hole.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2333 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-15",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Read as sentences: an inquiry where the radio station is, at what time it packed up and when the field headquarters' departure from Rogachev is expected. 8/18 words, 10 holes. Scans not re-read."
+        }
+      },
+      {
+        "doc": "K4",
+        "label": "K4 · 7üa a 5rb, no.6, 14 · 27 September 1920",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "texts/K4/tape.txt",
+        "decryption": "texts/K4/decode.tsv",
+        "reading": "texts/K4/reading.txt",
+        "translation": "texts/K4/translation.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "A station arrived at Rogachev. A move is expected at dawn. The proposed route reference and signature are uncertain.",
+        "cipher_words": 23,
+        "holes": 14,
+        "read_share": 0.391304,
+        "note": "Estimated division of the full primary body. Each open field of unknown extent, conjecture, supplied word and bracketed exclusion counts as a hole.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2333 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-15",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Borderline. Read as sentences: the station has arrived at Rogachev with the field headquarters, move expected at dawn, route unknown, signature uncertain. 9/23 words, 14 holes. Answers K5/K11 in sense. Scans not re-read."
+        }
+      },
+      {
+        "doc": "K1",
+        "label": "K1 · 7üa a 2chp, no.155 · 28 September 1920",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "texts/K1/tape.txt",
+        "decryption": "texts/K1/decode.tsv",
+        "reading": "texts/K1/reading.txt",
+        "translation": "texts/K1/translation.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "The vertical key is wrong and the digit seven is missing. The table and the identity of the signer Syreishchikov remain open.",
+        "cipher_words": 15,
+        "holes": 5,
+        "read_share": 0.666667,
+        "note": "Estimated division of the full primary body. Each open field of unknown extent, conjecture, supplied word and bracketed exclusion counts as a hole.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2333 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-15",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Read texts/K1/reading.txt and translation.txt as sentences: 'In the table for enciphering radio communications the vertical key is incorrect and the digit seven is missing', signed Syreishchikov. 10/15 words, 5 holes; K1 was withheld from the key fit. Scans not re-read; replay.py reproduced."
+        }
+      }
+    ],
+    "fraction_read": 0.517647,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "44 literal words in 85 estimated words in words.tsv. Exclude clear fields and copies. Charge every supplied, doubtful or excluded word as a hole.",
+    "validation": {
+      "date": "2026-12-14",
+      "model": "ru-caw",
+      "file": "validation.tsv",
+      "tokens": 393,
+      "types": 36,
+      "tokens_per_type": 10.92,
+      "score": -2.751,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -6.021,
+          "sd": 0.268,
+          "max": -5.188,
+          "z": 12.2,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -4.026,
+          "sd": 0.055,
+          "max": -3.96,
+          "z": 23.2,
+          "p": 0.1429
+        }
+      },
+      "power": -3.805,
+      "verdict": "pass",
+      "notes": "All primary pairs with the Russian scorer. Synthetic control underdetermined."
+    },
+    "gaps": [
+      {
+        "item": "All four wires, coded prefixes, references, numbers and endings",
+        "blocker": "no-key-material",
+        "detail": "The numeral and service fields have no surviving table identified. Neither the table identifier in K1 nor the time and station fields of K4 and K5 can be assigned from the radio calls."
+      },
+      {
+        "item": "K1 last field and K4 signature",
+        "blocker": "too-short",
+        "detail": "No parallel identifies the signer's office in K1 or establishes Лазарев in K4."
+      },
+      {
+        "item": "K4 arrival, headquarters and route",
+        "blocker": "too-short",
+        "detail": "The single copy gives damaged or incomplete words. The related inquiry contains no duplicate of this answer."
+      },
+      {
+        "item": "K5 station, time and departure questions",
+        "blocker": "illegible",
+        "detail": "The readings differ at marked and faded figures. The missing groups and shared corrupt forms prevent a secure restoration."
+      },
+      {
+        "item": "K11 distance and final instructions",
+        "blocker": "too-short",
+        "detail": "Neither surviving copy gives an intact ending or an expansion of the distance field. The preposition before Рогачеве is supplied."
+      }
+    ]
+  }
+}

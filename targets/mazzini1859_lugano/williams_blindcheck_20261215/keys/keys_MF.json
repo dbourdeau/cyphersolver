@@ -1,0 +1,318 @@
+{
+ "sheet": "MF",
+ "written": "2026-12-15T05:58:37",
+ "sources": {
+  "p15": "archive.org bub_gb_XUxSEmz49rkC (Dante, Commedia, ed. Foscolo/Mazzini, London: Rolandi 1842) PDF p.15 at 450 dpi",
+  "p16": "same, PDF p.16",
+  "p17": "same, PDF p.17",
+  "m196": "Blinken OSA record 41425 (MUN-196), iiif fec/95/95_0110_01 at 1200 px",
+  "m9": "Blinken OSA record 46650 (MUN-9), iiif fec/94/94_0478_01 at 1200 px",
+  "nyc": "Blinken OSA record 45952 (NYC-128), iiif fec/92/92_0456_01 full"
+ },
+ "order": [
+  "m_questa",
+  "f_170",
+  "m_rinova",
+  "f_100k",
+  "m_chivi",
+  "f_diff",
+  "m_tanta",
+  "f_18m",
+  "m_chio",
+  "f_145",
+  "f_slkm"
+ ],
+ "items": {
+  "m_questa": {
+   "what": "mazzini: Inf. I.5 first word in Mazzini's 1842 edition",
+   "expected": "Questa",
+   "kind": "test"
+  },
+  "f_170": {
+   "what": "fec: MUN-196 clear amount 170.22",
+   "expected": "ONESEVENZERO PD TWOTWO",
+   "kind": "test"
+  },
+  "m_rinova": {
+   "what": "mazzini: Inf. I.6 word (control)",
+   "expected": "rinova",
+   "kind": "control"
+  },
+  "f_100k": {
+   "what": "fec: MUN-9 pencil decode of LOBO SLAVE ARZA",
+   "expected": "100,000",
+   "kind": "test"
+  },
+  "m_chivi": {
+   "what": "mazzini: Inf. I.8 in 1842 edition",
+   "expected": "ch' ivi",
+   "kind": "test"
+  },
+  "f_diff": {
+   "what": "fec: NYC-128 difference 170.22 in code words",
+   "expected": "SLAVE SINHA PAUL AND MOGUL BURNS",
+   "kind": "test"
+  },
+  "m_tanta": {
+   "what": "mazzini: Inf. I.7 first word (letter not used by p.216; control)",
+   "expected": "Tanta",
+   "kind": "control"
+  },
+  "f_18m": {
+   "what": "fec: MUN-9 pencil decode of SANCHO HOWE TUAN ARZA",
+   "expected": "1,800,000",
+   "kind": "test"
+  },
+  "m_chio": {
+   "what": "mazzini: Inf. I.13 in 1842 edition",
+   "expected": "ch' io",
+   "kind": "test"
+  },
+  "f_145": {
+   "what": "fec: MUN-196 clear amount 145.83",
+   "expected": "ONEFOURFIVE PD EIGHTTHREE",
+   "kind": "test"
+  },
+  "f_slkm": {
+   "what": "fec: NYC-128 145.83 in code words",
+   "expected": "SLAVE KIRBY MILNE AND TUAN EBAN",
+   "kind": "test"
+  }
+ },
+ "options_as_shown": {
+  "m_questa": [
+   "Esta",
+   "Questa",
+   "Questo",
+   "Can't tell"
+  ],
+  "f_170": [
+   "ONESIXZERO PD TWOTWO",
+   "ONESEVENZERO PD TWOSIX",
+   "ONESEVENZERO PD TWOTWO",
+   "Can't tell"
+  ],
+  "m_rinova": [
+   "rinuova",
+   "rinova",
+   "rinnova",
+   "Can't tell"
+  ],
+  "f_100k": [
+   "180,000",
+   "10,000",
+   "100,000",
+   "Can't tell"
+  ],
+  "m_chivi": [
+   "ch' ivi",
+   "che vi",
+   "ch' i' vi",
+   "Can't tell"
+  ],
+  "f_diff": [
+   "SLAVE SMART PAUL AND MOGUL BURNS",
+   "SLAVE SINHA PAUL AND ORYX BURNS",
+   "SLAVE SINHA PAUL AND MOGUL BURNS",
+   "Can't tell"
+  ],
+  "m_tanta": [
+   "Tanta",
+   "Tante",
+   "Tanto",
+   "Can't tell"
+  ],
+  "f_18m": [
+   "1,600,000",
+   "1,300,000",
+   "1,800,000",
+   "Can't tell"
+  ],
+  "m_chio": [
+   "ch' io",
+   "che io",
+   "ch' i'",
+   "Can't tell"
+  ],
+  "f_145": [
+   "ONEFOURFIVE PD EIGHTTHREE",
+   "ONEFIVEFOUR PD EIGHTTHREE",
+   "ONEFOURFIVE PD EIGHTEIGHT",
+   "Can't tell"
+  ],
+  "f_slkm": [
+   "SLAVE KIRBY MILNE AND TUAN DAHL",
+   "SLAVE KIRBY MILLS AND TUAN EBAN",
+   "SLAVE KIRBY MILNE AND TUAN EBAN",
+   "Can't tell"
+  ]
+ },
+ "crops": {
+  "m_questa": {
+   "src": "p15",
+   "region": [
+    250,
+    335,
+    1000,
+    390
+   ],
+   "box": [
+    75,
+    0,
+    100,
+    55
+   ]
+  },
+  "f_170": {
+   "src": "m196",
+   "region": [
+    40,
+    740,
+    1080,
+    775
+   ],
+   "box": [
+    575,
+    0,
+    385,
+    35
+   ]
+  },
+  "m_rinova": {
+   "src": "p15",
+   "region": [
+    250,
+    385,
+    1000,
+    440
+   ],
+   "box": [
+    307,
+    0,
+    68,
+    55
+   ]
+  },
+  "f_100k": {
+   "src": "m9",
+   "region": [
+    20,
+    400,
+    1200,
+    480
+   ],
+   "box": [
+    395,
+    0,
+    180,
+    80
+   ]
+  },
+  "m_chivi": {
+   "src": "p16",
+   "region": [
+    150,
+    285,
+    1000,
+    340
+   ],
+   "box": [
+    415,
+    0,
+    95,
+    60
+   ]
+  },
+  "f_diff": {
+   "src": "nyc",
+   "region": [
+    30,
+    1305,
+    1491,
+    1345
+   ],
+   "box": [
+    310,
+    0,
+    640,
+    40
+   ]
+  },
+  "m_tanta": {
+   "src": "p16",
+   "region": [
+    150,
+    235,
+    1000,
+    290
+   ],
+   "box": [
+    48,
+    0,
+    75,
+    55
+   ]
+  },
+  "f_18m": {
+   "src": "m9",
+   "region": [
+    20,
+    480,
+    1200,
+    560
+   ],
+   "box": [
+    500,
+    0,
+    275,
+    80
+   ]
+  },
+  "m_chio": {
+   "src": "p17",
+   "region": [
+    200,
+    445,
+    1000,
+    505
+   ],
+   "box": [
+    186,
+    0,
+    84,
+    60
+   ]
+  },
+  "f_145": {
+   "src": "m196",
+   "region": [
+    40,
+    795,
+    1080,
+    825
+   ],
+   "box": [
+    520,
+    0,
+    390,
+    30
+   ]
+  },
+  "f_slkm": {
+   "src": "nyc",
+   "region": [
+    30,
+    865,
+    1491,
+    905
+   ],
+   "box": [
+    80,
+    0,
+    595,
+    40
+   ]
+  }
+ },
+ "note": "v2 before the sheet went out: crop for m_chivi moved onto its line; boxes for m_chio and f_170 shifted; answers unchanged"
+}
