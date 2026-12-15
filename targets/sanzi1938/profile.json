@@ -190,18 +190,14 @@
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "not a cipher",
   "key": "recovered",
-  "method": "read with known key",
+  "method": "not applicable",
   "method_basis": "The document gives the divisor, the table and the clear text of each example; the replay applies them unchanged.",
   "first_break": false,
   "contribution": [
    "transcription"
   ],
-  "fraction_read": 1.0,
-  "fraction_read_method": "measured",
-  "fraction_read_unit": "tokens",
-  "fraction_read_source": "decryption.tsv: 13 of 13 plain-code groups (characters) of the three examples",
   "codes_open": {
    "open": 0,
    "total": 13,
@@ -239,7 +235,8 @@
     "reading": "reading.md",
     "translation": "reading.md",
     "language": "zh",
-    "state": "read",
+    "state": "not prose",
+    "note": "A worked example of the compiler's 1938 code (a slogan with its table lookup); the clear text is printed on the same page. Not prose and not a message.",
     "read_share": 1.0,
     "summary": "A 1938 political slogan used by the compiler to demonstrate the system; the clear text is written on the same page."
    },
@@ -251,7 +248,8 @@
     "reading": "reading.md",
     "translation": "reading.md",
     "language": "zh",
-    "state": "read",
+    "state": "not prose",
+    "note": "A worked example of the compiler's 1938 code (a slogan with its table lookup); the clear text is printed on the same page. Not prose and not a message.",
     "read_share": 1.0,
     "summary": "A 1938 political slogan used by the compiler to demonstrate the system; the clear text is written on the same page."
    },
@@ -263,7 +261,8 @@
     "reading": "reading.md",
     "translation": "reading.md",
     "language": "zh",
-    "state": "read",
+    "state": "not prose",
+    "note": "A worked example of the compiler's 1938 code (a slogan with its table lookup); the clear text is printed on the same page. Not prose and not a message.",
     "read_share": 1.0,
     "summary": "A 1938 political slogan used by the compiler to demonstrate the system; the clear text is written on the same page."
    }
