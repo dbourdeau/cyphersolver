@@ -1,0 +1,190 @@
+{
+ "schema_version": 1,
+ "target": "bianco1466",
+ "title": "Giovanni Bianco to the Duke of Milan, Lyon, 6 June 1466 (BnF italien 1591, f. 348r-v; catalogue 1321), decoded with the key 'cum Johanne Blanco' of 31 Aug 1465 in Cremona, ms. Albertoni 97, f. 150v (DECODE R2853, R10067)",
+ "documents": [
+  {
+   "id": "it1591-f348",
+   "read": "not read",
+   "shelfmark": "BnF italien 1591, f. 348r-v (Gallica btv1b100373919, views 358-359)",
+   "date": "6 June 1466",
+   "year": 1466,
+   "country": "France",
+   "route": "Giovanni Bianco (Johannes Blanchus), Lyon -> Galeazzo Maria Sforza, Duke of Milan",
+   "language": "Italian",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the leaf; decoded here with the key in Cremona, ms. Albertoni 97, f. 150v (DECODE R2853/R10067).",
+    "partial": true
+   },
+   "length": {
+    "tokens": 958,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_f348.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Gallica/openapi.bnf.fr full-resolution tiles of views 358-359 (letter); DECODE R2853 PDF page 159 and R10067 (key, small images, about 880 px a page)",
+    "image_quality": "good",
+    "notes": "Letter read by two blind AI helpers one after the other (90.9% of aligned tokens agreed after notation equivalences); 69 difference blocks settled by shape on crops by the building agent before decoding. Key read twice (builder and a blind helper); the key image is low resolution and its small marks are at the limit."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Milanese chancery homophonic cipher with syllables: letters a-f as i-strokes, g-o as n, p-z as m, each with bars, dots, tildes or tails; 75 vowel-consonant syllables (ab-ux) as a, e, c, x and t with marks; double letters by e-t forms; short words by p-forms; nulls; a nomenclator of about 70 names. No word division.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 81,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "sibling_key": "Cremona, Biblioteca Statale, ms. Albertoni 97, f. 150v (DECODE R10067; whole volume R2853)",
+  "notes": "Albertoni 97 is a register of the Milanese ducal chancery's keys, 1444-1466, with a contemporary index of correspondents (pp. 4-13 of the DECODE PDF)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Mazzatinti 1887 'in cifre'; catalogue 1321 found no decipherment. Not seen: Ilardi (ed.), Dispatches ... of Milanese Ambassadors in France III (11 March - 29 June 1466; 1981), which covers this date, and Mandrot IV (1465-1466; 1923).",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Project-level: Andrew Beling's DECODE reader session. No target-specific intervention.",
+  "tools": [
+   "Pillow (crops)",
+   "Python scripts in this folder"
+  ],
+  "models": [
+   "claude-opus-5.5",
+   "three blind AI helpers (two letter readers, one key reader)"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-12",
+  "last_date": "2026-12-12"
+ },
+ "solution": [
+  {
+   "date": "2026-12-12",
+   "kind": "key from source",
+   "what": "Matched the letter to the key 'cum Johanne Blanco ducali cancellario' (Milan, 31 Aug 1465) through the contemporary index of Cremona, ms. Albertoni 97.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "transcription",
+   "what": "Letter transcribed blind by two AI helpers in turn; differences settled on crops; key read twice (builder and blind helper).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Frozen test, time-stamped by DigiCert 01:39:01 GMT before decoding: Italian word coverage 0.214 against 1,000 shuffled keys (max 0.117), pass mark 0.20.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Read the decode as Italian: 117 of 240 cipher words read strictly with the key as transcribed; 169 with ten recurring corrections made after the test (counted as holes).",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "method": "read with known key",
+  "method_basis": "The key in Cremona, ms. Albertoni 97, f. 150v (DECODE R10067), headed for Giovanni Bianco and dated 31 Aug 1465, was applied as transcribed from the DECODE image; the letter carries no decipherment.",
+  "contribution": [
+   "transcription"
+  ],
+  "class": "not read",
+  "fraction_read": 0.488,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading_f348.txt: 240 cipher words; 117 read with the frozen key; 52 read only with the post-test corrections (~) and 71 holes (?) counted unread; 169/240 = 0.704 with the corrections.",
+  "key": "partial",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "notes": "Frozen test passed (0.214 vs shuffled max 0.117, pass mark 0.20). Decoded, not read: under 80% with workable gaps, chiefly the low resolution of the key image.",
+  "gaps": [
+   {
+    "item": "26 signs not in the settled key (c~, c',, r 4, p__, e_, e, and single others)",
+    "blocker": "workable"
+   },
+   {
+    "item": "about 45 hole words from homophone cells misread at the key image's resolution",
+    "blocker": "workable"
+   },
+   {
+    "item": "ten recurring key values corrected from context after the test, not counted",
+    "blocker": "workable"
+   },
+   {
+    "item": "printed decipherment not excluded: Ilardi, Dispatches III (11 March - 29 June 1466; 1981) and Mandrot IV (1923) not seen",
+    "blocker": "needs-physical-access"
+   }
+  ],
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "key register of the Milanese ducal chancery, Cremona, Biblioteca Statale, ms. Albertoni 97, f. 150v"
+   },
+   {
+    "who": "decode",
+    "role": "key or decipherment used",
+    "note": "images of Cremona, Biblioteca Statale, ms. Albertoni 97 published as DECODE records 2853 and 10067 (Beata Megyesi and the DECODE team)"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "pairing, transcriptions, frozen test and partial decode with AI agents (Claude Opus 5.5), 12 Dec 2026"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "it1591-f348",
+    "label": "Giovanni Bianco, Lyon, 6 June 1466, cipher passages of BnF italien 1591 f. 348r-v",
+    "transcription": "transcription_f348.txt",
+    "decryption": [
+     "decryption_f348_frozen.txt",
+     "decryption_f348_v3.txt"
+    ],
+    "summary": "Decode, read only in parts: Galeazzo Maria's detention by the Savoyards (probably at Novalesa, March 1466), Ser Antonio da Romagnano, the fear of further trouble at a parliament, and three marriages: a daughter to King Ferdinand, Madonna Bona to the Duke of Milan, and one touching the Prince of Piedmont. Identities and the place are inferred.",
+    "language": "it",
+    "state": "decoded, not read",
+    "cipher_words": 240,
+    "holes": 123,
+    "reading": "reading_f348.txt",
+    "translation": "f348_en.md"
+   }
+  ]
+ }
+}
