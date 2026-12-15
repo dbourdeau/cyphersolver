@@ -1,0 +1,146 @@
+{
+ "schema_version": 1,
+ "target": "brugge1914",
+ "title": "Admiralty Staff telegram to the Marine Division at Bruges, 27 November 1914 (B. Nr. 3376)",
+ "documents": [
+  {
+   "id": "brugge1914",
+   "read": "read",
+   "shelfmark": "NARA RG 242, T1022 roll 1248, frame 0513 (back: frame 0514)",
+   "date": "27 November 1914",
+   "year": 1914,
+   "country": "Germany",
+   "route": "Admiralstab der Marine, Berlin → Marine-Division, Brügge",
+   "language": "German",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate paragraph"
+    ],
+    "source": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-1248/T1022-1248-00513.tif"
+   },
+   "length": {
+    "tokens": 8,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "NARA frame 0513 TIFF, checked against https://www.ww1ciphers.com/message/nara-rg242-t1022-r1248-0513-vb",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "symbol_kind": "letters",
+  "summary": "Eight ten-letter Verkehrsbuch code words (older ten-letter Stamm/End form, per the WWI Cipher Repository).",
+  "distinct_symbols": 26,
+  "key_order": "unknown",
+  "word_division": "unknown",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": "unknown",
+  "nomenclator": "unknown",
+  "nulls": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-1248/T1022-1248-00513.tif",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "William L. L. Williams V chose the target from the catalogue and asked for the work; Google Gemini found the decipherment on the frame; Claude checked both frames and wrote it up.",
+  "tools": [
+   "NARA microfilm scans",
+   "Python (image crops)"
+  ],
+  "models": [
+   "Google Gemini",
+   "claude-opus-5-5"
+  ],
+  "first_date": "2026-12-15",
+  "last_date": "2026-12-15"
+ },
+ "solution": [
+  {
+   "date": "2026-12-15",
+   "kind": "access",
+   "what": "Opened the NARA T1022 roll 1248 TIFFs for frames 0511-0516.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "transcription",
+   "what": "Transcribed the eight code words from frame 0513 and compared them with the WWI Cipher Repository transcription (word 7 read ilnijigemo, not ilnujigemo).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "reading",
+   "what": "Read the two Kurrent lines written under the code words (the receiving office's decipherment) and the clear reply draft on the back (frame 0514). One word, kompromittiert, is listed as doubtful.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "The reply drafted on the back of the same form confirms the subject: 'Telegramm betreffend Reserveschlüssel A. erhalten.' The key is not recovered, so the decipherment is not checked word by word against the code.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "method": "read from existing decipherment",
+  "method_basis": "The receiving office's contemporary decipherment is written under the code words on the same telegram form. The VB key used (older ten-letter Stamm/End form) is not recovered here.",
+  "key": "none",
+  "first_break": "unpublished prior",
+  "contribution": [
+   "transcription",
+   "catalogue correction"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "16 of 16 plaintext words from the contemporary decipherment (15 of 16 if the doubtful 'kompromittiert' is bracketed); reading.md.",
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Decipherment in German Kurrent under the code words, Marine Division Bruges, 27 Nov 1914.",
+    "source": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-1248/T1022-1248-00513.tif"
+   },
+   {
+    "who": "williamsv",
+    "role": "solution",
+    "note": "Found with Google Gemini and checked with Claude, 15 Dec 2026: the decipherment on frame 0513 and the reply on frame 0514."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "brugge1914",
+    "transcription": "transcription.txt",
+    "decryption": "reading.md",
+    "translation": "translation.txt",
+    "language": "de",
+    "state": "read",
+    "summary": "The Admiralty Staff tells the Marine Division at Bruges that key A is compromised and that reserve key A takes effect immediately; receipt to be confirmed."
+   }
+  ],
+  "notes": "Catalogue 3147 (WWI Cipher Repository: listed as not deciphered, checked 22 Nov 2026). Reading from the contemporary decipherment on the form; key not recovered."
+ }
+}
