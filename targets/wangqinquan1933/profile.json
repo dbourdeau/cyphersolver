@@ -394,18 +394,18 @@
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "not a cipher",
   "key": "recovered",
-  "method": "read with known key",
+  "method": "not applicable",
   "method_basis": "The proposal writes the keys and the plain code of every example; the replay applies them unchanged.",
   "first_break": false,
   "contribution": [
    "transcription"
   ],
-  "fraction_read": 1.0,
+  "fraction_read": 0.95,
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
-  "fraction_read_source": "decryption.tsv: 10 of 10 example ciphers deciphered with the written keys; 8 give the plain code written on the image, 2 differ in one digit (bracketed in reading.md)",
+  "fraction_read_source": "decryption.tsv: 38 of 40 digits of the ten example ciphers reproduce the plain code written on the image with the written keys (8 of 10 examples exact; 2 differ by one digit, bracketed in reading.md); a key-sheet replay, not a reading of a message",
   "codes_open": {
    "open": 0,
    "total": 10,
@@ -443,7 +443,8 @@
     "reading": "reading.md",
     "translation": "reading.md",
     "language": "zh",
-    "state": "read",
+    "state": "not prose",
+    "note": "A worked example from a 1933 proposal: a sample four-digit plain code enciphered with the named key. Not prose and not a message.",
     "read_share": 1.0,
     "summary": "A sample four-digit plain code enciphered with the named key to show the method."
    },
@@ -455,7 +456,8 @@
     "reading": "reading.md",
     "translation": "reading.md",
     "language": "zh",
-    "state": "read",
+    "state": "not prose",
+    "note": "A worked example from a 1933 proposal: a sample four-digit plain code enciphered with the named key. Not prose and not a message.",
     "read_share": 1.0,
     "summary": "A sample four-digit plain code enciphered with the named key to show the method."
    },
@@ -467,7 +469,8 @@
     "reading": "reading.md",
     "translation": "reading.md",
     "language": "zh",
-    "state": "read",
+    "state": "not prose",
+    "note": "A worked example from a 1933 proposal: a sample four-digit plain code enciphered with the named key. Not prose and not a message.",
     "read_share": 1.0,
     "summary": "A sample four-digit plain code enciphered with the named key to show the method."
    },
@@ -479,7 +482,8 @@
     "reading": "reading.md",
     "translation": "reading.md",
     "language": "zh",
-    "state": "read",
+    "state": "not prose",
+    "note": "A worked example from a 1933 proposal: a sample four-digit plain code enciphered with the named key. Not prose and not a message.",
     "read_share": 1.0,
     "summary": "A sample four-digit plain code enciphered with the named key to show the method."
    },
@@ -491,7 +495,8 @@
     "reading": "reading.md",
     "translation": "reading.md",
     "language": "zh",
-    "state": "read",
+    "state": "not prose",
+    "note": "A worked example from a 1933 proposal: a sample four-digit plain code enciphered with the named key. Not prose and not a message.",
     "read_share": 1.0,
     "summary": "A sample four-digit plain code enciphered with the named key to show the method."
    },
@@ -503,7 +508,8 @@
     "reading": "reading.md",
     "translation": "reading.md",
     "language": "zh",
-    "state": "read",
+    "state": "not prose",
+    "note": "A worked example from a 1933 proposal: a sample four-digit plain code enciphered with the named key. Not prose and not a message.",
     "read_share": 1.0,
     "summary": "A sample four-digit plain code enciphered with the named key to show the method. The cipher on the image differs by one digit from what the written key gives (NOTES.md)."
    },
@@ -515,7 +521,8 @@
     "reading": "reading.md",
     "translation": "reading.md",
     "language": "zh",
-    "state": "read",
+    "state": "not prose",
+    "note": "A worked example from a 1933 proposal: a sample four-digit plain code enciphered with the named key. Not prose and not a message.",
     "read_share": 1.0,
     "summary": "A sample four-digit plain code enciphered with the named key to show the method."
    },
@@ -527,7 +534,8 @@
     "reading": "reading.md",
     "translation": "reading.md",
     "language": "zh",
-    "state": "read",
+    "state": "not prose",
+    "note": "A worked example from a 1933 proposal: a sample four-digit plain code enciphered with the named key. Not prose and not a message.",
     "read_share": 1.0,
     "summary": "A sample four-digit plain code enciphered with the named key to show the method. The cipher on the image differs by one digit from what the written key gives (NOTES.md)."
    },
@@ -539,7 +547,8 @@
     "reading": "reading.md",
     "translation": "reading.md",
     "language": "zh",
-    "state": "read",
+    "state": "not prose",
+    "note": "A worked example from a 1933 proposal: a sample four-digit plain code enciphered with the named key. Not prose and not a message.",
     "read_share": 1.0,
     "summary": "A sample four-digit plain code enciphered with the named key to show the method."
    },
@@ -551,7 +560,8 @@
     "reading": "reading.md",
     "translation": "reading.md",
     "language": "zh",
-    "state": "read",
+    "state": "not prose",
+    "note": "A worked example from a 1933 proposal: a sample four-digit plain code enciphered with the named key. Not prose and not a message.",
     "read_share": 1.0,
     "summary": "A sample four-digit plain code enciphered with the named key to show the method."
    }
