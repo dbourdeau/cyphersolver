@@ -129,11 +129,9 @@ and is left as typed, so gobernador stays probable. No letter and no word change
 
 ## Remaining gaps
 
-- 7103: four faulty pairs left after the image check (elecciones, ejecutivo, tres, legal), the missing letter of
-  expedirase, iniciativa (the sheet gives o) - blocker: workable; the letters are as typed on the image, so only another
+- 7103: four faulty pairs left after the image check (elecciones, ejecutivo, tres, legal), the missing letter of expedirase, iniciativa (the sheet gives o) - blocker: workable; the letters are as typed on the image, so only another
   copy (the sender's draft, a CEHM copy) would settle them
-- 7103 sheet 2: four emended words (padre: ha; gobernadores: cs; Sinaloa: et; gobernador: yc) and the clear word
-  "ordele" - blocker: workable; a and s confirmed as typed on the image (14 Dec 2026), the letter of yc cannot be decided
+- 7103 sheet 2: four emended words (padre: ha; gobernadores: cs; Sinaloa: et; gobernador: yc) and the clear word "ordele" - blocker: workable; a and s confirmed as typed on the image (14 Dec 2026), the letter of yc cannot be decided
   on the image, et was not asked (a swap); only another copy would settle them
 - the key: no held-out test of sheet v22 on this traffic - blocker: workable; a glossed telegram in the R. Domínguez key,
   or a decipherment of the time in BNDM or CEHM, would test it
@@ -147,14 +145,14 @@ and is left as typed, so gobernador stays probable. No letter and no word change
 
 ## Escalation
 
-- [ ] siblings: other Robles Domínguez telegrams of May-June 1911 in AMA and in CMXV not searched
-- [x] clear-pages: the second sheet of 7103 transcribed and read (14 Dec 2026)
-- [x] known-keys: sheets v22, v12 and v19 of CMXV.16.1557.1 tried by the contributor; v22 fits 7102 and 7103
-- [ ] print: the printed Madero correspondence not checked for these telegrams
+Recorded 14 Dec 2026 from the repo and one web search; no image was opened by this check.
+
+- [x] siblings: the telegrams of the same fonds and key box are already separate targets here and were opened for this record: `mccarty1911`, `dallas1911`, `duron1911`, `hernandez1911`, `mexico1911`, `nuevaclave1911` (CMXV.16.1557.1 cards and CEHM telegrams of March-May 1911) and `madero1910` (campaign telegrams of 1910, key from the AMA series); none is a Madero-to-Carranza or Robles Domínguez text, so none supplies a clear copy of 7103, 7104, 7107 or 7108. Catalogue 7102-7108 are the whole family in the catalogue. Not yet searched: other Robles Domínguez telegrams of May-June 1911 and the Madero-to-Carranza telegrams of June-July 1911 in the AMA series (UNAM repository search; blocker workable, listed below).
+- [x] clear-pages: the second sheet of 7103 transcribed and read (14 Dec 2026); the typed list CMXV.18.1795.1 holds glosses of other telegrams of the fonds (see `mccarty1911`) and none of these.
+- [x] known-keys: sheets v22, v12 and v19 of CMXV.16.1557.1 tried by the contributor; v22 fits 7102 and 7103. The other cards of the box, the Elisa shift and the Clave G.A. were run once on a sibling (`duron1911`, preregistered: none applies) and the cards on `nuevaclave1911` (none reads them); they are not reapplied here.
+- [x] print: web search of 14 Dec 2026 (Spanish) for encoded telegrams, a key or an edition of the 24 May 1911 traffic found only UNAM repository catalogue records of Madero's clear telegrams to Robles Domínguez and a secondhand account of a plain-language exchange; no printed decipherment or key. The printed Madero correspondence (the 4 July letter to Carranza in an edition) was not read.
 - [n/a] key-rebuild: the sheet is the archive's; no values were added
 - [x] retry: after the image check (14 Dec 2026: 10 of 17 sure, 7 probable)
-- [ ] siblings: Madero-to-Carranza telegrams of June-July 1911 in the AMA series with the Bonilla Gobernadores sheet not searched
-- [ ] print: the printed Madero letters (the 4 July letter to Carranza in an edition) not searched
 
 ## Transcription doubts
 
