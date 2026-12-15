@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "target": "pechatkino1920",
+  "title": "Pechatkino, radio 239, 26 October 1920 (catalogue 9601)",
+  "documents": [
+    {
+      "id": "9601",
+      "read": "read in part",
+      "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.664/2 PDF pp. 65–67, 69, Station 11 form 322 and Lwów 1261. Catalogue 9601.",
+      "date": "26 October 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "2lr de 8up, monitored at Równe and Lwów.",
+      "language": "Russian",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 28,
+        "unit": "code groups",
+        "measured": true,
+        "file": "tape.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://web.archive.org/web/20200703175823id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_2.pdf#page=67",
+        "notes": "Primary cipher groups only. Excludes service fields and the other copies."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Form triples from the joined digits. Use the first two digits of every complete triple.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "keyword-derived",
+    "word_division": "none"
+  },
+  "conditions": {
+    "attack": "key from archive",
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "No matching plaintext located. Period capability and incomplete holdings are documented in PRIOR_ART.md."
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context",
+      "key from archive"
+    ],
+    "human_role": "Craig Vander Galien reviewed this reading.",
+    "models": [
+      "OpenAI Codex",
+      "Google Gemini"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-14",
+      "kind": "transcription",
+      "what": "Transcribed the four copies separately and compared their digits.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "hypothesis",
+      "what": "The clipped indicator КИНО failed.",
+      "result": "failed",
+      "technique": [
+        "key-structure hypothesis",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "key from source",
+      "what": "The full clear indicator selects a nine-column extension inferred from the Bureau rule. No table for this width was located.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "control",
+      "what": "Ranked full and final runs against Russian keyword heads, anagrams and random alphabets. One anagram scored higher on the full text.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "reading",
+      "what": "Counted only four literal words on p. 67. Destination and signature remain doubtful.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "key_file": "key.json",
+    "method": "read after matching with key from external sources",
+    "method_basis": "The full clear indicator selects a nine-column extension inferred from the Bureau rule. No table for this width was located.",
+    "key_evidence": "CAW I.301.8.631/1 pp. 11, 47, 76, 80 support widths four through eight. The nine-letter form appears on 664/2 pp. 67 and 69.",
+    "contribution": [
+      "transcription",
+      "key extended or corrected"
+    ],
+    "verification": [
+      "statistical test",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-14",
+        "note": "AI-assisted transcription, table matching, testing and partial reading."
+      },
+      {
+        "who": "polish-cipher-bureau-1920",
+        "role": "key or decipherment used",
+        "source": "https://web.archive.org/web/20200703182148id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_631_1.pdf#page=47",
+        "note": "CAW I.301.8.631/1 pp. 11, 47, 76, 80 support widths four through eight. The nine-letter form appears on 664/2 pp. 67 and 69."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "date": "2026-12-13",
+        "note": "Catalogued 9601 in the kinoklub sweep."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "9601",
+        "label": "Radio 239 · 26 October 1920",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "tape.txt",
+        "decryption": "decode.tsv",
+        "reading": "ru.txt",
+        "translation": "en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "A radio station reports moving. The destination may be Korosten. The signer is unknown.",
+        "cipher_words": 8,
+        "holes": 4,
+        "read_share": 0.5,
+        "note": "Estimated word boundaries. Every supplied or damaged word counts as a hole.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2330 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-15",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Very short (8 estimated words). Read ru.txt and en.txt as a sentence: 'The radio station has moved off in order to proceed to Korosten. Chief of radio [...]'. Four strict words (рация, для, следования, начрадио); the verb ending, preposition, destination and signature are bracketed. The width-9 table is inferred; validator too short. Scans not re-read; replay.py reproduced 4/8."
+        }
+      }
+    ],
+    "fraction_read": 0.5,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "4 literal words of 8 estimated cipher words, from words.tsv. Clear material excluded.",
+    "validation": {
+      "date": "2026-12-14",
+      "model": "ru-caw",
+      "file": "validation.tsv",
+      "tokens": 44,
+      "types": 15,
+      "tokens_per_type": 2.93,
+      "score": -2.579,
+      "nulls": {},
+      "verdict": "too short",
+      "notes": "Complete primary stream via ru_validate.py. Insufficient scored letters. See NOTES.md for separate diagnostic refits."
+    },
+    "gaps": [
+      {
+        "item": "Movement and destination",
+        "blocker": "too-short",
+        "detail": "The verb lacks its final soft sign. No intact copy supplies the preposition or the missing letters of the place."
+      },
+      {
+        "item": "Signature",
+        "blocker": "open-codes",
+        "detail": "99 has no value. The other unresolved pair, 30, varies between copies. No full name can be established."
+      }
+    ]
+  }
+}

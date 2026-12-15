@@ -1082,6 +1082,12 @@
   {
    "kind": "verification",
    "date": "2026-12-14",
+   "what": "Issue #2299 (minimumnz with Gemini 4 Neon, an AI check, no person): the Estense scans of the letter catalogued 16 Jun 1563 (cc. 24-25) opened. Ink date on c. 24v reads 'a xvj de junio 1553'; the '1563(?)' is a separate grey pencil note. E02 reads xviij (three minims), not xvij. F01 matches the transcription (haziendole stays a hole). G03: cancellation dots under the o of canbi, no mil, bleed-through on escudos. PLi (B03, C02) split by the reader into the sign N (pl) and a pointed two-dot sign of unsettled value; key.tsv keeps PLi = pli. Word counts (287 of 328) unchanged; the 37 other cancellations and 52 tentative tokens unchecked.",
+   "result": "worked"
+  },
+  {
+   "kind": "verification",
+   "date": "2026-12-14",
    "what": "Blind human check of the 14 Nov 1549 letter by William L. L. Williams V and two unnamed family readers (PR #2312, folder williams_blindcheck_14nov1549/, evidence only): forced-choice sheets on one boxed sign each, 74 answers (54 on sheets 1-4, 20 on sheets 5-6), 12 of 12 known-answer controls passed. Table 882 to 884 of 927 (95.4%) is on Gemini's 927-word basis and does not replace the strict recounts (83.1% of 1,007 tokens, 89.8% of 910 words). hallarnos: one blind reader, the contributor, sees two symbols; stays open. Three proposed sign changes (proposed_sign_changes.tsv) not applied. The answer keys were committed after the answers; no hashes, so the order rests on the README's file times.",
    "result": "partial"
   }
@@ -1301,7 +1307,21 @@
     "date": "2026-12-10",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1752",
     "covers": "the letter catalogued 16 Jun 1563 (cc. 24-25)"
-   }
+   },
+   {
+    "who": "minimumnz",
+    "role": "verification",
+    "note": "checked the ink date (16 Jun 1553) and five doubtful places of the Yoon letter on the Estense scans (AI check with Gemini 4 Neon, no person)",
+    "date": "2026-12-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2299"
+   },
+    {
+      "who": "williamsv",
+      "role": "verification",
+      "note": "blind human checks of sign corrections: the 14 Nov 1549 letter (74 answers, 12/12 controls; hallarnos stays open) and the 30 Sep 1549 and Philip c.10r corrections (one reader), with Google Gemini and Claude",
+      "date": "2026-12-14",
+      "source": "https://github.com/dbourdeau/cyphersolver/pull/2312"
+    }
   ],
   "texts": [
    {

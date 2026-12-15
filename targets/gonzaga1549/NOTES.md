@@ -428,7 +428,7 @@ All WAINUT's work; details in `wainut/NOTES_ferrante1549.md`.
 | 8 Mar 1549, c. 12r | covered by the decipherment on c. 14r; the table was built on it | | `transcription_1549_c12r.txt`, `clear_1549_c14r.txt` |
 | 23 May 1547, cc. 9r-9v | covered by c. 11; table extended on it, lines 11-16 of 9v held out | | `transcription_1547_c09.txt`, `clear_1547_c11.txt` |
 | 25 Jun 1546, 14 Mar 1553, the letter catalogued 16 Jun 1563 | decoded from one rough blind pass, not read | | `decryption_philip_1546_1553_x_blind.txt` |
-| the letter catalogued 16 Jun 1563, cc. 24r-24v (dated 16 Jun 1553 by its ink date, per Youngwoo Yoon) | read in part by Youngwoo Yoon (issue #1752, 10 Dec 2026), 287 of 328 words, not checked on the images here | | `yoon_philip1553/` (not WAINUT's; see the section of 10 Dec 2026) |
+| the letter catalogued 16 Jun 1563, cc. 24r-24v (dated 16 Jun 1553 by its ink date, per Youngwoo Yoon) | read in part by Youngwoo Yoon (issue #1752, 10 Dec 2026), 287 of 328 words; the ink date and five doubts checked on the Estense images by minimumnz with Gemini 4 Neon (AI only, 14 Dec 2026, issue #2299), the rest not checked on the images | | `yoon_philip1553/` (not WAINUT's; see the section of 10 Dec 2026) |
 | cc. 15-17 (cipher and clear slip), cc. 32-34 (Monzón, 6 Oct 1552) | not transcribed in full (issue #615, Brice Dudout). For the October clear sheet and sampled signs see below. | | |
 
 WAINUT's catalogue corrections stand: marginal decipherments exist for c. 28r and c. 64v and for every passage of
@@ -562,7 +562,7 @@ Filed by the maintainers from issue #1752 by yyw0220-rgb, who signs Youngwoo Yoo
   The heading El Príncipe and the addressee already excluded 1563 (WAINUT, above). The contents agree with 1553: the
   siege of Montalcino and the Turkish fleet (the contributor cites Pessina, *Organizzazione militare*, p. 84). (That the
   viceroy of Naples, Pedro de Toledo, died in February 1553 and that the siege of Montalcino ran from spring to June 1553
-  is background not from the sources and was not checked here.) Catalogue correction proposed: 16 Jun 1553, not 1563.
+  is background not from the sources and was not checked here.) Catalogue correction proposed: 16 Jun 1553, not 1563. Checked on the Estense scans on 14 Dec 2026 by minimumnz with Gemini 4 Neon (issue #2299; an AI reader, no person has looked): the ink date on c. 24v reads "a xvj de junio 1553", and the "1563(?)" is a separate grey pencil note. Catalogue 1561's date and title are to be corrected to 16 Jun 1553 for this letter.
 - Review here, 10 Dec 2026: `decode.py` reproduces the issue's decoder lines at all 30 lines; the 88 shared labels agree
   in value with WAINUT and K4; WAINUT's blind rough pass of the same letter (group C of
   `wainut/decryption_philip_1546_1553_x_blind.txt`) already has "Embaxador figueroa" at C-03 and is otherwise unreadable,
@@ -576,11 +576,11 @@ Filed by the maintainers from issue #1752 by yyw0220-rgb, who signs Youngwoo Yoo
 
 ### Transcription doubts (this letter)
 
-- PLi (B03, C02) - read: pli (cunplira, cunplimiento); checked: decode; not checked on the image here; a long loop joined to another loop, then a pointed sign with two dots above (contributor)
-- xviij (E02) - read: xviij, perhaps xvij; checked: decode; not checked on the image here
-- NN (F01) - read: ñ (año); checked: decode; tentative (contributor)
-- haziendole (F01) - read: as decoded; checked: decode; connects to neither clause, kept as a hole
-- G03 canbi(o) - read: canbi, the o with cancellation dots; checked: decode; mil absent; not checked on the image here
+- PLi (B03, C02) - read: pli (cunplira, cunplimiento); checked: decode, image (minimumnz with Gemini 4 Neon, AI only, 14 Dec 2026); the image reader splits the group into the sign N (pl, as in desplazido F02) and a pointed two-dot sign, whose value (i, or pi or li) the reader leaves open; key.tsv keeps PLi = pli unchanged. A proposal, not adopted: the value of the second sign would be compared with the other two-dot signs (the L: of piamonte, the z: of dezis)
+- xviij (E02) - read: xviij; checked: decode, image (minimumnz with Gemini 4 Neon, AI only, 14 Dec 2026: three minims, so xviij; no change to the word counts)
+- NN (F01) - read: ñ (año); checked: decode, image (minimumnz with Gemini 4 Neon, AI only, 14 Dec 2026: F01 matches the transcription); the value stays tentative (contributor)
+- haziendole (F01) - read: as decoded; checked: decode, image (minimumnz with Gemini 4 Neon, AI only, 14 Dec 2026: the transcription matches the ink); connects to neither clause, kept as a hole
+- G03 canbi(o) - read: canbi, the o with cancellation dots; checked: decode, image (minimumnz with Gemini 4 Neon, AI only, 14 Dec 2026: dots under the o, no mil, bleed-through on escudos); mil absent
 - the 37 proposed cancellations and 52 tentative tokens - read: as in `yoon_philip1553/transcription.txt`; checked: decode; not checked on the image here
 
 ## Blind human check, 14 Dec 2026 (William L. L. Williams V, PR #2312)
@@ -593,7 +593,7 @@ Folder `williams_blindcheck_14nov1549/` (README, answers, reconciled reading, re
 - Seven words rest on a 2-to-1 vote (otro, hazer, y, conuernia, sus, pura, eficacia); eficacia counts in 884 and not in 883.
 - Not applied: the three rows of `proposed_sign_changes.tsv` (two rest on reader 1 alone; 61v L11 loopg is supported by readers 2 and 3 on A/B specimens), and the five rejected words (empresa, si en, gran, imperio, asi) stay holes. They would feed a recount only through the project's own count.
 - Provenance: the keys were committed after the answers and carry no hashes; the README's file times (keys 06:01-06:58, answers 06:14-07:00) cannot be checked in the repository.
-- Credit: William L. L. Williams V, to be added to `outcome.credits` once `williamsv` exists in `contributors.json` (#2214).
+- Credit: William L. L. Williams V (`williamsv`), recorded in `outcome.credits` as verification (14 Dec 2026).
 
 ## Remaining gaps
 - 14 Nov 1549: hallarse / hallarnos (60v B21-B22), the one difference between sure words of the two readings left open on 1 Dec 2026 (22 of the 23 settled, below), and the systematic table differences (R, N, f / ff) - blocker: illegible; the two image comparisons do not agree there (Andrew Beling's two readers split; Brice Dudout reads nos, with a blind human shape check of 28 Nov 2026, and on 2 Dec 2026 described the sign in a second, non-blind pass, still favouring nos as probable; decision by Daniel Bourdeau, 3 Dec 2026: no change); a blind comparison of the sign by a second reader would settle it
@@ -603,7 +603,7 @@ Folder `williams_blindcheck_14nov1549/` (README, answers, reconciled reading, re
 - Code words: vela/bela, et ud, tu, and the letters of nerp / nep - blocker: open-codes; not on the Simancas list of 1866 or not making sense with it
 - 20 Nov 1549, last two lines of c.64r; 30 Sep and 20 Nov not yet editions (reading 1 has the first of seven passages of 30 Sep; WAINUT's blind pass covers all, unrepaired) - blocker: not-attempted; the marginal decipherments give the text, a line-by-line sign pass is owed
 - Philip c. 10r, c. 26r, c. 28r: one primary pass each; the vicariate passage on c. 26r is unsafe - blocker: not-attempted
-- The letter catalogued 16 Jun 1563 (cc. 24-25, dated 16 Jun 1553): read in part by Youngwoo Yoon (287 of 328 words, issue #1752); 41 holes, and the transcription and the ink date not checked on the images by the maintainers - blocker: workable; the Estense host was refused by this review session's network on 10 Dec 2026; a session that can reach it checks the doubts listed in the section of 10 Dec 2026
+- The letter catalogued 16 Jun 1563 (cc. 24-25, dated 16 Jun 1553): read in part by Youngwoo Yoon (287 of 328 words, issue #1752); 41 holes, and the transcription and the ink date not checked on the images by the maintainers; on 14 Dec 2026 minimumnz (with Gemini 4 Neon, AI only, issue #2299) checked the ink date and the five named doubts (PLi, xviij, NN, haziendole, G03), leaving the 37 proposed cancellations and 52 tentative tokens unchecked - blocker: workable; the Estense host was refused by the 10 Dec session's network but answered on 14 Dec, so a second reader can repeat the check; a person has not looked at the images
 - Philip 14 Mar 1553: decoded, not read - blocker: not-attempted; need a pass in a named sign set. For 14 March the Spanish sheet on 37r–38r supplies six reference passages for comparison with the original
 - Philip 25 Jun 1546: read in part (156 of 185 words sure after the review of 4 Dec 2026; the author's count after the blind plate was 172, `dudout_philip1546/`); 29 words not sure - blocker: not-attempted for the 16 words moved to probable (a blind plate on their shapes), open-codes for the rest; key values, not shapes: ceet (reyno, by sense, twice), 7 for y, g-o for ho, small dotted e in infantes, the crossed double stem (sabe), b̂ (havría)
 - Philip, sfasc. I cc. 15-17 (cipher c. 15r, clear slip c. 17r) and cc. 32-34 (Monzón, 6 Oct 1552): full cipher transcriptions open (issue #615) - blocker: not-attempted; the first is a third pair for the key or a second held-out test. The October sheet on 33r–v and the sampled cipher signs are documented in beling_october1552

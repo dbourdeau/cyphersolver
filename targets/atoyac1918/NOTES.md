@@ -27,10 +27,10 @@ The table then gives all 109 groups of the Rodríguez reply with no new values o
 
 ## Transcription doubts
 
-- Gatica, line 1, group 9 - read: 38. Checked the image, decode and second transcription. A pale band cuts through the upper loop. Its width and rounded right edge match the 8 of the next line’s 38 better than the 6 in 06. This gives the second e of *enterado*.
-- Gatica, line 3, group 20 - read: 10? (first pass 16). Checked the image, decode and second transcription. Only the top of the second digit survives clearly. The raw output has a question mark. The proposed s in *Eli[s]eo* would require 10.
-- Gatica, line 5, group 3 - read: 15. Checked the image and decode. The 5 is visible. The telegram gives *extricta*, retained as written.
-- Rodríguez, address - read: [tachadura]. Checked the image. A mark follows Rodríguez before *Jefe*. It lies outside the cipher. The full cipher body agrees with the earlier transcription.
+- 38 (Gatica, line 1, group 9) - read: 38; checked: image, decode, transcription; a pale band cuts through the upper loop, and its width and rounded right edge match the 8 of the next line's 38 better than the 6 in 06. It gives the second e of *enterado*, and the second transcription agrees.
+- 10? (Gatica, line 3, group 20) - read: 10? (first pass 16); checked: image, decode, transcription; only the top of the second digit survives clearly. The raw output keeps the question mark, the second transcription was consulted, and the group is left out of the fit. The proposed s in *Eli[s]eo* would require 10; the doubt stays unresolved and marked.
+- 15 (Gatica, line 5, group 3) - read: 15; checked: image, decode; the 5 is visible. The telegram gives *extricta*, retained as written. No second transcription of this group is recorded in the sources.
+- [tachadura] (Rodríguez, address line, after Rodríguez) - read: a deletion mark; checked: image, decode; the mark lies outside the cipher, and the full cipher body agrees with the earlier transcription.
 
 ## Remaining gaps
 
