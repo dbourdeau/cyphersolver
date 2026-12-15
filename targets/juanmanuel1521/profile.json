@@ -1,0 +1,155 @@
+{
+ "schema_version": 1,
+ "target": "juanmanuel1521",
+ "title": "Juan Manuel to Charles V, Rome, 13 August 1521: Kolosova Cifra 2 matched; corrected partial decode awaiting reading review",
+ "documents": [
+  {
+   "id": "13aug1521",
+   "shelfmark": "Biblioteca Nacional de España MSS/20212/61/5, ff.16r–17r",
+   "year": 1521,
+   "date": "13 August 1521",
+   "country": "Spain",
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the manuscript; no prior edition found in bounded searches listed in NOTES."
+   },
+   "length": {
+    "tokens": 1185,
+    "unit": "mixed",
+    "measured": true,
+    "file": "cipher_tokens.txt",
+    "distinct": 142
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Round-two blind readers, strict k/r vote, and independent H1/H2 repeat of disputed groups.",
+    "image_quality": "fair",
+    "notes": "Cipher-only token count excludes clear passages and S15 markers; all unknown positions retained. Nine positions lack word spans. Fresh repeat 4/34 targets close; g/r ambiguous."
+   },
+   "read": "not read"
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Kolosova Cifra 2 combines invented alphabet signs with Latin-letter code groups, keeping k- and r-initial series distinct.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found; unchecked sources listed in NOTES. Published key existed before this attempt.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "published key",
+   "transcription"
+  ],
+  "attack": "published key",
+  "human_role": "Andrew Beling requested the work and set its rules. AI agents performed the work; no person has checked it.",
+  "models": [
+   "claude-opus-5-5",
+   "GPT-6"
+  ],
+  "first_date": "2026-11-17",
+  "last_date": "2026-11-17"
+ },
+ "solution": [
+  {
+   "kind": "key from source",
+   "what": "Kolosova Cifra 2 matched to this BNE letter outside the thesis corpus.",
+   "result": "worked"
+  },
+  {
+   "kind": "verification",
+   "what": "Round one: alphabet and word-share passes, code-context narrow miss; round two contextual proposals include prior exposure to the held-out page.",
+   "result": "partial"
+  },
+  {
+   "kind": "verification",
+   "what": "Independent verifier: letter pattern beats 1000 permutations but misses Castilian mark; word share 0.804 below 0.912; code context passes.",
+   "result": "partial"
+  },
+  {
+   "kind": "transcription",
+   "what": "Fresh independent blind repeat: 4/34 targets agree, 30 stay open; A26 ru/rv stays open. k/r not merged.",
+   "result": "partial"
+  },
+  {
+   "kind": "reading",
+   "what": "Fixed 506-span script gives 327 key-only eligible words, 333 with c, 340 with dictionary g/r; not a coherent-read percentage. Nine omitted positions prevent treating denominator as complete.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Kolosova Cifra 2 was published for other letters and matched to this one; corrected text still does not build coherent sentences throughout.",
+  "key": "partial",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "historical consistency"
+  ],
+  "texts": [
+   {
+    "doc": "13aug1521",
+    "transcription": "transcription.txt",
+    "decryption": "mechanical.txt",
+    "reading": "diplomatic.txt",
+    "translation": "translation_en.txt",
+    "language": "es",
+    "state": "decoded, not read",
+    "summary": "Partial cipher fragments concern troop passage, Verona letters, money in Zurich and correspondence. No measured coherent reading share yet."
+   }
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "kolosova",
+    "role": "key or decipherment used",
+    "note": "Cifra 2, thesis defended 2017, pp.158 and184–188; published table external, not committed.",
+    "published": true,
+    "source": "https://aplicaciones.ciencia.gob.es/teseo/"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "note": "Andrew Beling, with AI agents: blind transcription and correction audit.",
+    "date": "2026-11-17"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "Andrew Beling, with AI agents: matched the external key and supplied a partial decode; no completed reading claimed.",
+    "date": "2026-11-17"
+   }
+  ],
+  "notes": "No headline fraction_read: 327/506 is lexicon eligibility, not confirmed coherent prose. Not a finished reading; no reading_review. Key file external by owner instruction."
+ }
+}

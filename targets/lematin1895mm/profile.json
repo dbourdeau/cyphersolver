@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "target": "lematin1895mm",
+  "title": "Le Matin, Petite correspondance, \"M. M.\" / \"M.\" notices, 13 and 19 January 1895 (catalogues 9646, 9647)",
+  "documents": [
+    {
+      "id": "1895-01-13",
+      "shelfmark": "Le Matin (Paris), 13 January 1895, p. 4, col. 1, Petite correspondance, M. M. (Gallica bpt6k556120v, view f4)",
+      "date": "1895-01-13",
+      "year": 1895,
+      "country": "France",
+      "language": "French",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 110,
+        "unit": "letters",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://gallica.bnf.fr/ark:/12148/bpt6k556120v (view f4), fetched from openapi.bnf.fr IIIF",
+        "image_quality": "good",
+        "notes": "25 cipher words (110 letters); heading 'M. M.' and numerals '2', '2' in clear. Transcribed directly from 3x zoom of the Gallica facsimile."
+      },
+      "read": "read in part"
+    },
+    {
+      "id": "1895-01-19",
+      "shelfmark": "Le Matin (Paris), 19 January 1895, p. 4, col. 1, Petite correspondance, M. (Gallica bpt6k5561264, view f4)",
+      "date": "1895-01-19",
+      "year": 1895,
+      "country": "France",
+      "language": "French",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 109,
+        "unit": "letters",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://gallica.bnf.fr/ark:/12148/bpt6k5561264 (view f4), fetched from openapi.bnf.fr IIIF",
+        "image_quality": "good",
+        "notes": "27 cipher words (109 letters); heading 'M.' and numerals '3', '13' in clear. Transcribed directly from 3x zoom of the Gallica facsimile."
+      },
+      "read": "read in part"
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Monoalphabetic substitution (19 active cipher letters for 18 plaintext letters; x and z both represent u) with word division, punctuation, capitals, headings and Arabic numerals preserved in clear.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 19,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "Catalogue vetting (13 Dec 2026): no DECODE, Cryptiana, Lasry, HistoCrypt or Cryptologia match."
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "None during the attack. Gemini 4 Neon (Medium) transcribed both facsimiles, recovered the key ciphertext-only, and ran statistical validation and replay.",
+    "models": [
+      "Gemini 4 Neon (Medium)"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-14",
+      "kind": "access",
+      "what": "Fetched Gallica page 4 facsimiles of Le Matin 13 Jan 1895 (bpt6k556120v) and 19 Jan 1895 (bpt6k5561264) via openapi.bnf.fr IIIF and created 3x zoomed crops of Petite correspondance (col. 1).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "transcription",
+      "what": "Transcribed both notices directly from the 3x zoomed facsimiles into transcription.txt.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "hypothesis",
+      "technique": [
+        "repeat/pattern analysis",
+        "crib testing"
+      ],
+      "what": "Matched closing 'Oe yslre.' to 'Je t'aime' and date-adjacent 'osaplej' to 'janvier', then propagated the 9 letters across both notices to recover all 19 active cipher letters (with x and z both mapping to u).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 217 mapped tokens, 19 types, fr-modern: reading -2.189 vs random keys -6.615 (z=6.9, p=0.005, n=200) and shuffled refit -3.839 (z=14.1); random-start annealer reached -2.189; verdict: pass.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "minimumnz",
+        "role": "solution"
+      }
+    ],
+    "validation": {
+      "date": "2026-12-14",
+      "model": "fr-modern",
+      "file": "validation.tsv",
+      "tokens": 217,
+      "types": 19,
+      "tokens_per_type": 11.42,
+      "score": -2.189,
+      "nulls": {},
+      "verdict": "pass",
+      "notes": "reading -2.189; random keys -6.615 (sd 0.645, max -5.078, z 6.9, p 0.005, n=200); shuffled refit -3.839 (sd 0.117, max -3.675, z 14.1, p 0.1429, n=6); annealer power -2.189 (real text, random start)"
+    },
+    "class": "read in part",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "The 19-letter monoalphabetic substitution key was recovered from the ciphertext alone (pattern/date cribs 'Oe yslre' = 'Je t'aime' and 'osaplej' = 'janvier') and independently reproduced by a random-start annealer on fr-modern (-2.189, z=6.9/14.1).",
+    "key": "recovered",
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "key_file": "key.tsv",
+    "fraction_read": 0.846,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "decryption.txt vs reading.md: 44 of 52 cipher words verbatim (21/25 on 13 Jan, 23/27 on 19 Jan); 8 printing/writer slips marked [x]",
+    "codes_open": {
+      "open": 0,
+      "total": 0,
+      "tokens_open": 0
+    },
+    "texts": [
+      {
+        "doc": "1895-01-13",
+        "label": "Le Matin, M. M. notice, 13 January 1895 (catalogue 9646)",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "fr",
+        "state": "read in part",
+        "summary": "A lover's personal notice acknowledging two letters, noting a reply in the 2 January issue, feverishly awaiting a new letter, and closing 'always all yours, adored one'.",
+        "read_share": 0.84,
+        "cipher_words": 25,
+        "holes": 4,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2301 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-14",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Reads as French sentences; transcription checked against the Gallica f4 facsimile (bpt6k556120v); 25 words/4 holes recounted; replay reproduces; validation reran (z 6.9/14.1). B, not A: 4 supplied letters are holes, short text, no person has checked."
+        }
+      },
+      {
+        "doc": "1895-01-19",
+        "label": "Le Matin, M. notice, 19 January 1895 (catalogue 9647)",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "fr",
+        "state": "read in part",
+        "summary": "A follow-up personal notice asking whether M. is ill, whether M. read the 3 and 13 January issues and Monday's letter to the President, promising to write today and visit on Sunday, and closing 'I love you'.",
+        "read_share": 0.852,
+        "cipher_words": 27,
+        "holes": 4,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2301 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-14",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Reads as French sentences; transcription checked against the Gallica f4 facsimile (bpt6k5561264); 27 words/4 holes recounted; replay reproduces; validation reran (z 6.9/14.1). B, not A: 4 supplied letters are holes, short text, no person has checked. The adjacent clear notice 'Pas dimanche. Pas sûr non plus le 27' is context."
+        }
+      }
+    ]
+  }
+}

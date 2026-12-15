@@ -95,15 +95,16 @@ WHAT IS KNOWN
   Outcome so far: not yet attempted by the project
   Check first: Follow the date and salutation on frame 100 across frame 101 to the closing. Compare Torcy’s 9 May reply at 97CP/69 f. 29r.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/rossi1715/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/rossi1715/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/rossi1715/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -143,7 +144,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/rossi1715/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+7133&amp;target=catalogue+7133
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -164,7 +165,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 <p><b>Status and prior art.</b> Substantial unglossed cipher confirmed. No matching running reading located in the sources checked. Update 9 Dec 2026 (Brice Dudout, issue #1656; contributor's report, not checked here): K. de Leeuw, 'The Black Chamber in the Dutch Republic during the War of the Spanish Succession and its aftermath, 1707-1715', Historical Journal (1999), describes this file (cited as 'Legatiearchief Barbarije inv. 17'): the French tables are the working sheets of Abel Tasien d'Alonne, and the 1715 letters the chevalier Rossi's correspondence with Torcy, copied by the postmaster Jaupain; no evidence that Rossi's code was broken; Paris originals AE, CP Pays-Bas espagnols vol. 68 and 73. Ten Rossi-Torcy letters of January-April 1715 transcribed (1,210 groups; not the 30 April letter): the 'Chiffre du 5 Decemb. 1713' covers 49.8 % of the groups against 58.9 % for random tables (pre-registered), and nine more French tables of the volume (images 70-102) fail too (pre-registered). One probable fragment, 199 723 490 723 = 'de plus en plus', not tested on held-out text. The finder read the year of a letter headed 'Ce 30 Avril' (his images 106-107) as 1713; the 1715 dating via Torcy's reply of 9 May is to be checked.</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project.</p>
 <p><b>Check first.</b> Follow the date and salutation on frame 100 across frame 101 to the closing. Compare Torcy’s 9 May reply at 97CP/69 f. 29r.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/rossi1715/NOTES.md" rel="noopener">targets/rossi1715/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/rossi1715" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -187,7 +188,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=92ecb498"></script>
+<script src="catalogue-data.js?v=0f82a429"></script>
 <script src="site.js?v=e87c2cd6"></script>
 </body>
 </html>

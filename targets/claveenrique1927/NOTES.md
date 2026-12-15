@@ -1,4 +1,22 @@
-# Obregón asks for a decision on the Richardson plan
+# Two Clave Enrique telegrams to Fernando Torreblanca
+
+**Read in part with a known key.** The two telegrams give 120 secure cipher words out of 129 under the same published table. Cajeme no. 12 contributes 16/19 and Nogales no. 30 contributes 104/110. No change to the key is proposed.
+
+## A newspaper approach to the general
+
+[UNM 7103 p. 51](https://econtent.unm.edu/digital/api/collection/fapecft/id/7103/download#page=51) · Cajeme, Sonora, 15 June 1925 · no. 12 · FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 1099 (1), f. 50.
+
+[Spanish](cajeme/reading.md) · [English](cajeme/translation.md) · [Transcription](cajeme/transcription.txt) · [Literal decryption](cajeme/decryption.tsv) · [Published table](KEY.tsv)
+
+Enrique Torreblanca, signing E. Torreblanca, suggests that Fernando indirectly get a newspaper to ask the general for his opinion. The telegram does not name the general. Identifying him with Obregón would be an inference.
+
+> … si ⟦en forma indirecta / logras que algún / periódico se dirija / al general pidiéndole / su op[i]nión sobre / los juic[i]os de Kellog[g]⟧ …
+
+Slashes here separate the runs. The reading marks each run with ⟦ ⟧ and keeps the clear words in place. Word division, punctuation, accents and capitals are editorial. The proposed approach to a newspaper is secure. Three words need repair. Neither the missing i nor the last g has a figure. In *juicdos* the eighth group of the last run is 25, giving d. The reconstructed table does not qualify for the surviving-key exception. There is no independent clear comparator for these 97 figures.
+
+The heading specifies *Clave Enrique*. The six runs use Daniel Bourdeau’s published NOMA table below, without fitting. [No. 13 on p. 52](https://econtent.unm.edu/digital/api/collection/fapecft/id/7103/download#page=52) tells the office to insert a break 17 figures after the second *guion*, between two fourteens. That instruction places the handwritten break at the end of the third line on p. 51. Omitting it changes *al general pidiéndole* to `ciuqobgnnnwpkbbpqis`. Page 53 acknowledges action without quoting the message.
+
+## Obregón asks for a decision on the Richardson plan
 
 **Status: read in part.** Álvaro Obregón to Fernando Torreblanca for Ing. Francisco A. Salido, Nogales, Sonora, 30 April 1927, telegram no. 30. [FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inv. 827 (2), ff. 72–77, UNM 6761 pp. 26–31](https://econtent.unm.edu/digital/api/collection/fapecft/id/6761/download#page=26).
 
@@ -34,7 +52,12 @@ Bourdeau’s prior readings and samples include UNM 6758 no. 22 (pp. 4–6), 674
 
 ## Transcription doubts
 
-Positions count from one within each run. Two transcriptions agree on all 578 figures. Enlarged crops at 400 dpi confirm the six typed values. The intended groups below are editorial.
+- 14 / 14 (7103 p. 51, lines 3–4) - read: one 14 on each side of the handwritten guion, checked: image, decode, transcription. The 16 June correction on p. 52 places the restart there.
+- 22 through 10 (Cajeme run 5) - read: thirteen groups giving suopnionsobre, checked: image, decode. No group supplies the i of op[i]nión.
+- 25 (Cajeme run 6, group 8) - read: 25, checked: image, decode. Literal juicdos. The i is editorial.
+- 02 17 26 10 (Cajeme ending) - read: as typed, checked: image, decode. The last group gives one g only.
+
+For Nogales, positions count from one within each run. Two transcriptions agree on all 578 figures. Enlarged crops at 400 dpi confirm the six typed values. The intended groups below are editorial.
 
 - 12 (p. 26, run 1, position 13) - read: 12, checked: image, decode, transcription. SCLIDO → [Salido] with 14. The identical address opens both nos. 20 and 22. The clerk glossed it on 6758 p. 1. See also 6761 pp. 20, [22](https://econtent.unm.edu/digital/api/collection/fapecft/id/6761/download#page=22) and 32.
 - 21 (p. 27, run 7, position 1) - read: 21, checked: image, decode, transcription. TARA → [para] with 25 before aceptarlo.
@@ -45,9 +68,20 @@ Positions count from one within each run. Two transcriptions agree on all 578 fi
 
 ## Remaining gaps
 
+- Cajeme, opnion, juicdos and kellog - blocker: needs-physical-access. The correction fixes the break alone. The sending draft or the receiving office’s decipherment, if preserved elsewhere, could resolve the three uncertain words.
+
 - Six repairs in runs 1, 7, 18, 35 and 36 - blocker: needs-physical-access. The figures are legible. Checking the wording against another copy of no. 30 would require the sender’s draft or the office decipherment mentioned on p. 32, if either survives. No parallel of the entire message was located in the digitised papers.
 
 ## Escalation
+
+- [x] siblings. Compared Cajeme with the Colmex-derived table and the other dated FAPECFT wires listed above.
+- [x] clear-pages. Checked the handwritten guion against 7103 pp. 52–53 and searched neighboring files for a matching text.
+- [x] known-keys. Applied the four existing columns unchanged. The correction supplies the restart independently of the sentence.
+- [x] print. Checked the selected FAPECFT bulletins and indexed publications in [the search record](PRIOR_ART.md). The full June press files were unavailable.
+- [n/a] key-rebuild. The key was public before this transcription. No new values are needed.
+- [x] retry. Rechecked all six runs, including each final group and the damaged words. Replayed the text with and without the correction.
+
+For Nogales no. 30:
 
 - [x] siblings. Compared the incoming telegrams and office copies in 6761, the May follow-ups in 6758, the next file 6762 and the pencilled opening in 6782.
 - [x] clear-pages. Matched pp. 20–21 to no. 4. Checked the delivery messages and p. 32 for quotations of no. 30.
@@ -58,7 +92,7 @@ Positions count from one within each run. Two transcriptions agree on all 578 fi
 
 ## Counts and reproduction
 
-The 36 runs give **104 exact words, 6 uncertain words repaired from context, 0 unread words and 4 short forms** (Ing., Fco., A., Sr.). The six repairs count as holes. The known key was reconstructed from a pair, so the exception for an original period key sheet does not apply. The strict share is 104/110, below 95%. Direct readings have grade C and the repairs grade I.
+The 36 Nogales runs give **104 exact words, 6 uncertain words repaired from context, 0 unread words and 4 short forms** (Ing., Fco., A., Sr.). The six repairs count as holes. The known key was reconstructed from a pair, so the exception for an original period key sheet does not apply. The strict share is 104/110, below 95%. Direct readings have grade C and the repairs grade I.
 
 From the repository root run
 
@@ -68,15 +102,17 @@ python docs/_replay.py claveenrique1927 --check
 python docs/_validate.py claveenrique1927
 ~~~
 
-The first command checks every table cell, the witnesses, the literal decryption, the marked Spanish, the counts and the validation pairs. Add `--write` to regenerate the decryption and pairs. The shared replay counts the four short forms and folds Ñ into N, so it shows 109 exact and five marked out of 114. Its fold conceals the last letter of SITUACIOÑ. The stricter count above preserves Ñ.
+The first command checks every table cell, the witnesses, the literal decryption, the marked Spanish, the counts and the validation pairs. Add `--write` to regenerate the decryption and pairs. On Nogales alone the shared replay counts the four short forms and folds Ñ into N, so it shows 109 exact and five marked out of 114. Its fold conceals the last letter of SITUACIOÑ. The stricter count above preserves Ñ.
 
-The Spanish test uses every run of no. 30 with each figure labelled by key column. Of 578 groups, 577 have values. The 35 run boundaries and the single 28 account for all 36 gaps reported by the validator. No corrected letters enter its score. The result passed, and a shuffled negative control failed.
+On Cajeme alone the six runs give 79 four-letter windows, one below the validator’s minimum. Its verdict is `too short`. The evidence for the reading comes from the published table, the explicit break instruction and the exact words. The combined Spanish test uses all 42 runs with each figure labelled by key column. Of 675 groups, 674 have values. The 41 run boundaries and one out-of-range 28 account for the 42 gaps reported by the validator. No repaired letters enter its score. The shared replay marks the whole surname [Kellogg] to avoid ambiguity about which identical g the aligner inserts. The Spanish and the direct check retain Kellog[g].
 
 ## Sources and AI use
 
+[UNM 7103 metadata](https://econtent.unm.edu/digital/api/singleitem/collection/fapecft/id/7103) gives the same rights as 6761 below. The 7103 PDF has SHA-256 `42e6ee76202c3deed5f142a8165aa96e538c552f4d57ece5543b018a04179216`. For Cajeme, Google Gemini transcribed the wire and proposed a reading under the known key. OpenAI Codex checked the scan, table, correction, count and prior work and prepared the texts and replay. All model reviews were internal.
+
 Fideicomiso Archivos Plutarco Elías Calles y Fernando Torreblanca (FAPECFT), via the University of New Mexico. [Item metadata](https://econtent.unm.edu/digital/api/singleitem/collection/fapecft/id/6761) reserves copyright in the documents and scans to FAPECFT and lists [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) for the digital surrogates. Public access required no account or separate agreement. The scans are linked only. The PDF of 6761 has SHA-256 `f6947db9cba7714f0cf8ee4f80f871d2e195f641c740a768fc4884e7b8642927`.
 
-Craig Vander Galien directed the work. OpenAI Codex 6.3 Astra transcribed the six sheets, applied NOMA, drafted the Spanish and English, and prepared the scripts. Claude Opus 5.5 transcribed the figures separately, compared the anomalous groups on enlarged images, checked the pencil gloss and the neighbouring office texts, and reviewed the interpretation and prior work. Both are AI systems. No human transcription check or outside review is claimed.
+Craig Vander Galien directed the work. For Nogales, OpenAI Codex 6.3 Astra transcribed the six sheets, applied NOMA, drafted the Spanish and English, and prepared the scripts. Claude Opus 5.5 transcribed the figures separately, compared the anomalous groups on enlarged images, checked the pencil gloss and the neighbouring office texts, and reviewed the interpretation and prior work. Both are AI systems. No human transcription check or outside review is claimed.
 
 ## Two short leads
 
