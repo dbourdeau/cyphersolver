@@ -235,7 +235,7 @@
   "fraction_read": 0.95548,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "No. 3 only, both witnesses. Count letter runs in each Reading section, including initials, Santa Anna as two and pr. as one. Every bracketed word is a hole. Duplicate 144/150, original 135/142. No. 4 is existing plaintext and excluded.",
+  "fraction_read_source": "No. 3 only, both witnesses. Count letter runs in each Reading section, including initials, Santa Anna as two and pr. as one. Every bracketed word is a hole. Duplicate 144/150, original 135/142. No. 4 is existing plaintext and excluded. 42 of the 279 counted words depend on the fitted end of the grille (positions 64-77).",
   "credits": [
    {
     "who": "contemporary",
@@ -263,6 +263,20 @@
     "note": "Directed recovery of the route from adjacent plaintext and comparison of the two copies of No. 3."
    }
   ],
+  "parts": [
+   {
+    "label": "No. 3, both copies (VII-3.2.106.1 pp. 1-4)",
+    "method": "key recovered based on adjacent plaintext",
+    "extent": "complete",
+    "basis": "Grille positions 1-63 from the contemporary decipherment of No. 4 and 64-77 by collating the two copies; 279 of 292 words read; 42 of the counted words depend on the fitted end of the grille."
+   },
+   {
+    "label": "No. 4, Reservada of 22 January 1865 (VII-3.2.106.1 p. 5)",
+    "method": "read from existing decipherment",
+    "extent": "complete",
+    "basis": "108 of 108 words from the contemporary Ministry decipherment VII-3.2.107.1; transcribed and checked here, not a reading of ours, so it is not counted in outcome.texts."
+   }
+  ],
   "texts": [
    {
     "doc": "no3_dup",
@@ -280,7 +294,13 @@
     "cipher_words": 150,
     "holes": 6,
     "read_share": 0.96,
-    "note": "Holes in nunca, varios, días, Guibliesa, Binier and E."
+    "note": "Holes in nunca, varios, días, Guibliesa, Binier and E.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2450 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-15",
+     "note": "reading_no3_dup.md read against the translation: three paragraphs of coherent Spanish on organising against the Empire in New York (Quijano's house, named participants, Palmieri 'que se dice desterrado', verify the account); 6 holes of 150 (nunca, dias, two surnames, V. E.). Row 1 and the fragment layout compared with the scan; the route itself not independently re-derived."
+    }
    },
    {
     "doc": "no3_orig",
@@ -298,23 +318,13 @@
     "cipher_words": 142,
     "holes": 7,
     "read_share": 0.9507,
-    "note": "Holes in es, Sard, otros, días, Guibliesa, Binier and Palmieri."
-   },
-   {
-    "doc": "no4",
-    "label": "VII-3.2.106.1 p. 5 (#38 Ref. 3 bis, Reservada No. 4, 22 January 1865)",
-    "transcription": "transcription_p05.tsv",
-    "decryption": "decryption_no4.txt",
-    "reading": "reading_no4.md",
-    "translation": "translation_no4.md",
-    "language": "es",
-    "state": "read",
-    "summary": "The French consul describes support for Santa Anna and a planned newspaper against the Empire. He names New York, Boston and Cincinnati.",
-    "cipher_words": 108,
-    "holes": 0,
-    "read_share": 1.0,
-    "note": "Read from the contemporary decipherment VII-3.2.107.1, with the readings of page 5 preserved. Training evidence only.",
-    "contemporary": "ref107_clear.txt"
+    "note": "Holes in es, Sard, otros, días, Guibliesa, Binier and Palmieri.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2450 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-15",
+     "note": "Same text from the original copy, 7 holes of 142 (0.951); the two copies agree after collation and differ only in a few words. Read against the translation; the route itself not independently re-derived."
+    }
    }
   ],
   "gaps": [
