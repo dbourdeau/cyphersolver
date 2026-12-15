@@ -20,17 +20,17 @@
         "source": "No decipherment on the scan; reading from the key recovered in issue #2213 (reading.md)."
       },
       "length": {
-        "tokens": 259,
+        "tokens": 258,
         "distinct": 29,
         "unit": "symbols",
         "measured": true,
-        "file": "cipher_027_v2.txt"
+        "file": "cipher_027_v3.txt"
       },
       "transcription": {
         "by": "llm from images",
         "source": "cipher_027.txt with ASCII sign labels (signs_027.md)",
         "image_quality": "good",
-        "notes": "Doubtful signs re-checked at full size (recheck_027.md): S24 merged into S05, S33 into S10, S31 into S32, S30 deleted; S01/S21, S18/S23, S10/S11 kept apart. 259 signs, 29 distinct in cipher_027_v2.txt."
+        "notes": "Doubtful signs re-checked at full size (recheck_027.md): S24 merged into S05, S33 into S10, S31 into S32, S30 deleted; S01/S21, S18/S23, S10/S11 kept apart. 259 signs, 29 distinct in cipher_027_v2.txt. 14 Dec 2026: four signs corrected on the scan by a blind human check (cipher_027_v3.txt): run 2 S21 -> S01 (weders), run 3 one S16 removed (voor), run 6 S21 -> S01 and S12 -> S02 (deur)."
       }
     }
   ],
@@ -215,6 +215,12 @@
       "kind": "verification",
       "what": "replay.py applies key.json to cipher_027_v2.txt unchanged: 259 of 259 signs valued, decryption.txt; 44 of 47 cipher words read as they decode, three need a transcription change to be checked on the scan.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "verification",
+      "what": "Blind human check on scan 027 (one reader, specimens A/B from the same page, three controls all as expected; key written first, williams_blindcheck_20261214/): run 2 sign = S01 (weders), run 3 two S16 (voor), run 6 S01 S02 (deur, replacing the conjecture aver). cipher_027_v3.txt carries the four corrections; replay.py on it: 258 signs, all 47 cipher words read as the key gives them (1.0, from 0.936). By William L. L. Williams V (with Claude).",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -224,7 +230,7 @@
       "none"
     ],
     "class": "read in part",
-    "fraction_read": 0.936,
+    "fraction_read": 1.0,
     "grades": {
       "H": "unknown",
       "C": "unknown",
@@ -251,7 +257,7 @@
     "first_break": true,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "reading.md: 47 cipher words, 44 read as they decode; weaers, uooor and abur counted as holes until checked on the scan.",
+    "fraction_read_source": "reading.md: 47 cipher words, 47 read as they decode (replay: 46 exact, 1 marked) after the 14 Dec 2026 round (PR #2378): weders, voor and deur settled by a one-reader A/B sign check on scan 027; before it 44 read, the three counted as holes. A 47-word text: statistical validation of the one-for-one key is not part of this figure.",
     "provenance": "contributed",
     "credits": [
       {
@@ -268,7 +274,7 @@
         "doc": "A23-311 scan 027",
         "label": "Willem Lodewijk to an officer, Leeuwarden, 5 April 1594",
         "transcription": [
-          "cipher_027_v2.txt"
+          "cipher_027_v3.txt"
         ],
         "decryption": [
           "decryption.txt"
@@ -276,18 +282,18 @@
         "reading": "reading.md",
         "translation": "reading.md",
         "reading_review": {
-          "grade": "B",
-          "by": "PR review of #2214 (AI agent, for the maintainers); not a person",
-          "date": "2026-12-14",
+          "grade": "A",
+          "by": "PR review of #2378 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-15",
           "reader_kind": "model",
           "independent": true,
-          "note": "Dutch letter of 5 April 1594 reads as sentences with the bracketed holes; replay.py and docs/_replay.py --check reproduce 44 of 47 words exact (93.6%), three marked; the clear text around the runs matches the scan (KHA A23-311 scan 027 opened); the three doubtful words (weders, voor, aver) are not checked on the image. B (read in part)."
+          "note": "Dutch letter of 5 April 1594 reads as sentences with no holes (47 of 47 words, replay reproduces: 46 exact, 1 marked); the three doubtful words were settled by a one-reader A/B sign check on scan 027 (PR 2378); scan not re-opened by this review. A for the reading; the blind check is one lay reader. Replaces the grade B review of PR #2214 (14 Dec 2026), which was written for 44 of 47."
         },
         "language": "nl",
         "summary": "The recipient must hold out until the end of June: the wet weather keeps the field unusable and the States' troops will not be ready before May; the reinforcement of soldiers he asks for is put off until he answers better. Run-up to the siege of Groningen, 1594.",
-        "read_share": 0.936,
+        "read_share": 1.0,
         "cipher_words": 47,
-        "holes": 3,
+        "holes": 0,
         "state": "read in part"
       }
     ]

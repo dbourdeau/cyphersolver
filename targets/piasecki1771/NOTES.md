@@ -1,6 +1,8 @@
 # piasecki1771 - Archival & Cryptanalytic Notes
 
-Status: attempted, open (decoded, not read; docs/_check_reading.py reading_4980.md 1/68 = 0.015, reading_4938.md 3/27 = 0.111, target clean share 0.044)
+The [four additional Wessel letters](#wessel) use the published key unchanged. All six documents remain decoded, not read.
+
+Original pair, #4980 and #4938, attempted, open (decoded, not read; docs/_check_reading.py reading_4980.md 1/68 = 0.015, reading_4938.md 3/27 = 0.111, target clean share 0.044)
 
 ## 1. Archival Provenance & Public Domain Terms
 - Archive: Archiwum Panstwowe w Lodzi, *Teki Wessla* (1771), letters from Antoni Piasecki to Teodor Wessel:
@@ -403,7 +405,7 @@ All `364` cell edits (`18.6%` of `1,960` grid slots: `253` in `#4980`, `111` in 
 | `4980_p4_R20_c17` | 1 | `myło` | `cha` | Pierzchała. | post-fit Stage 25-26g | scan_05_p4.jpg: 18th-c. cursive minim/loop resolution ('myło' -> 'cha') |
 | `4980_p4_R20_c20` | 1 | `gą.` | `ła.` | Pierzchała. | post-fit Stage 25-26g | scan_05_p4.jpg: 18th-c. cursive minim/loop resolution ('gą.' -> 'ła.') |
 
-## 3. Verbatim `docs/_check_reading.py` Output
+## 3. Original pair only · verbatim `docs/_check_reading.py` Output
 ```
 not a reading  0.015  1/68 sentences  holes 0.547  pl reading  tr=y  decode_4980_c4.txt  [decoded, not read]
 not a reading  0.015  1/68 sentences  holes 0.548  pl reading  tr=y  reading_4980.md  [decoded, not read]
@@ -468,9 +470,24 @@ Stage 24 41-orbit `C4_CCW` full reproduction (`python targets/piasecki1771/verif
 
 Fit A vs Fit B orbit agreement: `100/100` (and `100/100` against bundled `key.tsv`). Locked `key.tsv` `--quick` cross-check on `transcription_v16.txt`: `#4980 o5=-2.8548`, `#4938 o5=-2.7575`.
 
-Archival neighbor sweep: Direct public-domain `photos.szukajwarchiwach.gov.pl` scans from `catalogue.json` confirmed that `#4937` (unit `6537302` scan 5, 27 Feb 1771) and `#4939` (unit `6537302` scan 16, 19 Mar 1771) are additional 20x20 Piasecki Cardan grille pages with identical brown-ink registration corners, accompanied by three clear Piasecki autograph letters used as paleographic ground truth. Both `#4937` and `#4939` are separate `catalogue.json` entries outside `targets/piasecki1771/` and are not bundled or scored in this folder.
+Archival neighbor sweep: Direct public-domain `photos.szukajwarchiwach.gov.pl` scans from `catalogue.json` confirmed that `#4937` (unit `6537302` scan 5, 27 Feb 1771) and `#4939` (unit `6537302` scan 16, 19 Mar 1771) are additional 20x20 Piasecki Cardan grille pages with identical brown-ink registration corners, accompanied by three clear Piasecki autograph letters used as paleographic ground truth. Both letters were outside the original fit and tests. Their separate applications appear below.
 
 ## Transcription doubts
+
+For the four additions, [the collation log](wessel_changes.tsv) preserves the first editor’s proposals, including disputed ones. A proposed change in that log can have been rejected in the reading. The [gap register](wessel_gaps.tsv) gives each uncertain word or unparsed stretch in order, with the underlying letters or figures. Case, punctuation and spaces are removed there. Physical coordinates are one-based.
+
+- #4937 (p. 1 R06C03/05) - read: o [?sekret]. Checked against image, decode and second transcription. The short initial stroke of *se* resembles R07C18 more than the loop of *d* at R09C01. Both saved grids have *ode | kret*. R09C08/10 suggests *bardziey* with descending y. The request concerns secrecy to avoid further harassment.
+- #4937 (R03C10/12, R09C11, R11C08/10/13, R13C02, R16C13, R18C01) - read: probable *zaraz*, raised m after 90, later figure possibly 6000. Checked against image, decode and second transcription. The verb is insecure and one cell cancelled. The last sentence permits *Tu ia … nie zaczynam* or *Tu się … nie zaczyna*. The ending *pluralitatę* is conjectural.
+- #4939 (R06C18/20, R07C05) - read: [?skonczone]. Checked against image, decode and second transcription. Both first readings have *sko | now. | ne.*. The proposed double s in the collation is unsupported. The majority vote is visible, its outcome uncertain.
+- #4939 (R16C18/20 to R19C05) - read: possible return with six thousand ducats. Checked against image, decode and second transcription. The name ends *sie* or *nie* before a proposed *rie*. R17C05/07/10 may read *po | wro | cił* and R19C01/03/05 *przy | wio | zł*. Only *Tysięcy* survives unchanged in this clause. At R03C20 and R04C04 *same* and *dawne* compete.
+- #4939 (R09C15, R10C02, R19C09/12/14/18) - read: do [?Porty] and [?nogi] [?Panskie]. Checked against image, decode and second transcription. The first pair admits *Por | ty*. The descent and dot at R19C09 support the formula “I clasp your feet”. The intervening restriction on sending letters may include Latin *privata authoritate*.
+- #4679 (p. 1 R04C17, R19C19, R20C04) - read: possibly two letters, then *nie, bo* at the later join. Checked against image and decode. Neither the action affecting the army nor a proposed departure can be supplied securely.
+- #4679 (p. 2 R02C10, R03C02/05/13, R04C06) - read: [?Jozef] [?Chomentowski]. Checked against image, decode and second transcription. The first projection has *figura sorcf ohomcntowski manu propria aa*. The name needs s→J, r→z, c→e, o→C, c→e. The formula does not authenticate the hand. Both trailing letters remain unresolved.
+- #4681 (p. 1 R19C05/07/10/13/16/19) - read: possible *pomieszczenie* followed by a title. Checked against image, decode and second transcription. A formal appointment is uncertain. The three possible mentions of Dumouriez have different endings (R03C20, R10C13, R09C15). The army clause permits opposing senses.
+- #4681 (p. 2 R05C02/12, R06C05) - read: restored Easter greeting. Checked against image and decode. The changes *te → łe*, *tua → luia*, *iew → ię* leave only *Panu* unchanged. In the warning *na listy nasze* survives, while *bardzo czatuią* depends on two edits.
+
+### Original pair
+
 - 18th-century Polish cursive lookalikes across `#4980` and `#4938` (`dz` ligatures, `4938_p2_R06 c07 sluz`, `4938_p1_R03 c15 ciem`, `4980_p2_R03 c09,c13 cha/la,`, `4980_p2_R02 c14 klo,`, `4980_p2_R08 c09 Maz`, `4980_p3_R03 c08 la`) - read: verified on calibrated 12x/120x audit crops in `transcription_v16.txt`; checked: image, decode, transcription
 - Unlined freehand row/column drift on 5 rows (`4980_p1_R01`, `4980_p2_R13`, `4980_p2_R18`, `4980_p2_R19`, `4980_p4_R14`) and 7 staggered `(c <-> c+1)` pairs - read: aligned to 20-column grid coordinates; checked: image, decode, transcription
 
@@ -541,12 +558,87 @@ Archival neighbor sweep: Direct public-domain `photos.szukajwarchiwach.gov.pl` s
 - Stage 26a-26g 4x Lanczos visual audit across all 6 pages (`transcription_v26d.txt`, `364` total cell edits from `transcription_v16.txt`, `253` in `#4980` and `111` in `#4938`, `38` pre-fit in Stages 23-24 and `326` post-fit in Stages 25-26g; see complete 364-row table in Section 2 and `cell_changes_v16_to_v26d.tsv`): resolved recurring 18th-century Polish `ł/t`, `dz/dl`, `sz/st`, nasal-hook, and ligature confusions and bracketed all remaining non-words and orphaned syllable shards (`docs/_replay.py` self-decode alignment of `reading_*.md` against its own `key.tsv` + `transcription_v26d.txt` decode: `847/971 = 87.2%`, `22` marked, `102` unread, `0` unmarked, `0` dropped; `#4980` `561/661 = 84.87%`, `#4938` `286/310 = 92.26%`) - read: verified on calibrated 4x Lanczos plates; checked: image, decode, transcription
 
 ## Remaining gaps
-- Full-page sentence continuity across `#4980` (4 pages) and `#4938` (2 pages) (`docs/_check_reading.py` clean-sentence ratio `reading_4980.md` `1/68 = 0.015`, `reading_4938.md` `3/27 = 0.111`, target clean share `0.044` under the locked 100-orbit `C4_CCW` turning grille whose 41 pinned orbits use rows inspected across all six pages; `docs/_replay.py` `847/971 = 87.2%` is a self-decode alignment against `key.tsv` + `transcription_v26d.txt`) - blocker: workable; 18th-century Polish orthography outside `pl.json.gz`, diplomatic abbreviations, and 124 remaining `[?...]` / `[...]` word holes across 971 words keep automated sentence checks below the `read in part` threshold.
+- Full-page sentence continuity across `#4980` (4 pages) and `#4938` (2 pages) (`docs/_check_reading.py` clean-sentence ratio `reading_4980.md` `1/68 = 0.015`, `reading_4938.md` `3/27 = 0.111`, target clean share `0.044` under the locked 100-orbit `C4_CCW` turning grille whose 41 pinned orbits use rows inspected across all six pages; `docs/_replay.py` `847/971 = 87.2%` is a self-decode alignment against `key.tsv` + `transcription_v26d.txt`) - blocker: illegible. Cursive syllables and abbreviations remain ambiguous after the image audit. The original pair has 124 word holes across 971 entries.
+
+- #4937, the payment clause and ending - blocker: illegible. A cancellation and competing letter shapes leave the figure, verb and closing uncertain.
+- #4939, vote, subsidy, correspondence and journey - blocker: illegible. Neither the ink nor later reports fix the disputed wording.
+- #4679, broken clauses and restored name - blocker: illegible. Several letters in the closing admit different values and there is no matching clear copy.
+- #4681, the itinerary, army clause and much of page 2 - blocker: illegible. The groups have ambiguous strokes and word divisions without a parallel text.
 
 ## Escalation
+- [x] siblings: checked the original Piasecki pair and the earlier #4680 comparison. The latter uses an earlier table, as recorded in [its input manifest](../chomentowski1771/verification/local-freezes/PRETRAIN.sha256.txt).
+- [x] clear-pages: reviewed the archive surveys of /144, /154 and /162, including separately dated letters, clear closings and the reply in the opposite direction. No matching clear copy was identified.
+- [x] print: checked the [printed parallels and their dates](PRIOR_ART.md). The separate two-volume history was only partly accessible.
+- [x] retry: compared a second transcription of the two Piasecki sheets and samples of the other letters, then revisited disputed strokes. Neither inspection nor alternate grilles supplied a secure continuation.
+
 - [x] siblings: checked AP Lodz *Teki Wessla* units `6537312` (`#4980`) and `6537302` (`#4938`) and confirmed shared 20x20 grille geometry via the pre-registered holdout (`RESULT_v1.json` `z = +5.76`) and shared physical Row-9 cutouts `[c01, c03, c08, c10, c12]`.
 - [x] clear-pages: checked all adjacent clear headers, closings, and address leaves (`scan_07_p6_addr.jpg`); none is a decipherment of the cipher text.
 - [x] known-keys: checked neighboring *Teki Wessla* keys (`wessel1771` pigpen `#4981`, `lasocki1771` numerical `#4690-4691`); `#4980`/`#4938` is a distinct 20x20 syllable Cardan grille transposition.
-- [x] print: checked Cyphersolver catalogue and *Teki Wessla* finding aids; no printed decipherment of `#4980` or `#4938` exists.
+- [x] print: checked Cyphersolver catalogue and *Teki Wessla* finding aids; found no printed decipherment of `#4980` or `#4938` in those sources.
 - [x] key-rebuild: fitted Stage 22 `#4980`-only 100-orbit 90-degree `C4_CW` and `V4` turning grilles (`C4_CW` blind `#4938 o5 = -2.7711`), and locked active Stage 24 `C4_CCW` `key.tsv` (`400/400` C4 orbit cells, `[100,100,100,100]`, `adj=0`; `41` pinned orbits use rows inspected across all six pages `#4980` p1-p4 and `#4938` p1-p2, while the `59` interior orbits converge `100/100` identically on `#4980` alone or all 6 pages; unedited `v16` `#4980 o5 = -2.8548`, `#4938 o5 = -2.7575` vs. post-edit `v26d` `#4980 o5 = -2.4921`, `#4938 o5 = -2.4387` after `364` cell edits).
 - [x] retry: ran 200-trial shuffled-`#4980` refit holdout controls (Stage 22 single-restart `P=3 o5` `p=0.0099/0.0297`, `C4 m5_spaced` `p=0.0396/0.0396`; Stage 23 converged unpinned `C4` `z=+10.02/+10.42`, `p=0.00990`, `0/200` controls) and relabeled honestly as `not read` / `decoded, not read`.
+
+## Wessel
+
+### Four further letters, 15 December 2026
+
+The [Stage 24 grille](key.tsv) gives connected passages on six more pages without changing a cell assignment, rotation or pass order. All four documents remain **decoded, not read**. The authors report news, plans and rumours. A deciphered report alone cannot establish that a payment, journey or negotiation took place.
+
+Archiwum Państwowe w Łodzi, Archiwum rodziny Bartoszewiczów, *Teki Wessla*, 39/592/0/1.4. [Scan URLs, dimensions and hashes](frames.tsv). The readings retain the clear text outside ⟦ ⟧. The last column links to the literal pass output on the collated grids. Each page starts again with pass 3, then 0, 2, 1, in physical row order. The second page of #4679 has seven rows.
+
+| Letter | Unit and scans | Polish | English | First grid | Collated | Output |
+|---|---|---|---|---|---|---|
+| #4937, Piasecki, 27 February | [/154](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6537302), 5 | [Text](reading_4937.md) | [Translation](translation_4937.md) | [Grid](transcription_4937_blind.txt) | [Grid](transcription_4937.txt) | [Passes](decode_4937_c4.txt) |
+| #4939, Piasecki, 19 March | /154, 16 | [Text](reading_4939.md) | [Translation](translation_4939.md) | [Grid](transcription_4939_blind.txt) | [Grid](transcription_4939.txt) | [Passes](decode_4939_c4.txt) |
+| #4679, Chomentowski, 5 February | [/144](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6537291), 11–12 | [Text](reading_4679.md) | [Passages](translation_4679.md) | [Grid](transcription_4679_blind.txt) | [Grid](transcription_4679.txt) | [Passes](decode_4679_c4.txt) |
+| #4681, probably the marshal of Wieluń, 27 March | [/162](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/6537311), 2–3 | [Text](reading_4681.md) | [Excerpts](translation_4681.md) | [Grid](transcription_4681_blind.txt) | [Grid](transcription_4681.txt) | [Passes](decode_4681_c4.txt) |
+
+- **#4937.** The Dresden report, illness and pension offer survive. The request appears to concern **secrecy**. The reference to war does not settle whether the two rulers would fight together or against one another.
+- **#4939.** Both instances of *Generał Korczynski* refer to the **Korczyn general assembly**. Its provinces are to raise levies. Entry into Poland depends on the legion actually existing and on the recapture of Kraków. The marshal of Kraków's likely destination is the **Ottoman Porte**. See the [resolution and April parallel](PRIOR_ART.md#printed-evidence).
+- **#4679.** The probable cipher signature is restored. [Konopczyński named Józef Chomentowski in 1931, p. 187, PDF p. 217](https://bc.radom.pl/Content/46307/PU-758.pdf#page=217). Neither a new identification nor an authenticated autograph is claimed. The risk to the Confederation is conditional.
+- **#4681.** The letter acknowledges one written on the sixteenth. Morzkowski and Wessel are probable parties. Scan 4 is a separate wrapper. The Easter greeting on the fragmentary second page is restored.
+
+### Counting the cipher words
+
+A strict word is an unbracketed contiguous spelling in the collated projection. The first column further requires every contributing cell to have the same spelling and no doubt flag on the first grid. This counts the final word divisions on two grids. It does not count words known before inspecting the output. Compare after NFC, case and punctuation only. Figures, abbreviated titles, doubtful words, supplied letters and all unparsed stretches are holes. The first editor's changes affect 101, 77, 71 and 93 positions respectively. The printed proposals sometimes depart from that editor's choices. Every departure is bracketed.
+
+| Letter | First | Including collation | Minimum holes | Unparsed runs | Alphabetic cells masked / replayed |
+|---|---:|---:|---:|---:|---:|
+| #4937 | 106 | 164 | 42 | 0 | 87 / 398 |
+| #4939 | 103 | 141 | 49 | 15 | 145 / 399 |
+| #4679 | 121 | 161 | 48 | 30 | 197 / 537 |
+| #4681 | 170 | 235 | 71 | 37 | 378 / 800 |
+
+The repository counter takes a bare […] as one hole of unknown extent. A sized mark gives a minimum at discernible divisions, e.g. five words around the damaged army clause in #4681. The last three word denominators are minima, so their shares remain unknown. For #4937 the share is conditional on taking each proposed word as one slot. The totals measure spellings at proposed boundaries. Even a perfect match can have the wrong division or sense.
+
+Replay substitutes a mask the width of the underlying letters for each entire gap or proposal before alignment. For the additions, ł maps to l on both sides of the mechanical check only. A cell touching a mask is unread. The pure figures at #4937 R11C13 and #4679 p. 1 R08C14 are holes in the word audit and outside letter replay. Two cancellations and two blank positions have no letter output. On #4681 p. 2 alone, 248 of 400 cells touch a gap. The original #4980 and #4938 comparisons and their own word conventions are unchanged.
+
+### Test of the published grille
+
+The first grids were fixed locally before projection, with no public timestamp for these new tests. Earlier work had sampled the collection, including four rows on each Piasecki sheet. The two restricted runs omit the opening rows previously used in [the Chomentowski comparisons](../chomentowski1771/NOTES.md). Each includes all of its second page. Full and restricted runs overlap.
+
+The score is mean unspaced Polish four-letter log probability, using the repository's pl-modern model. Higher is better. The table gives the best of 10,000 draws per control. The first two controls permute within physical rows or choose a random phase for each rotational orbit before sorting labels 3, 0, 2, 1. That phase ordering makes unequal turns. The second pair uses fresh row permutations and masks with consecutive counterclockwise quarter-turns, one mask shared across pages.
+
+| First grid | Letters | Score | Row | Phase | Fresh row | Consecutive turns |
+|---|---:|---:|---:|---:|---:|---:|
+| #4937 | 1072 | −2.84011 | −3.10359 | −3.03914 | −3.10207 | −3.04086 |
+| #4939 | 1084 | −2.74215 | −2.83901 | −2.82052 | −2.86144 | −2.82646 |
+| #4679 | 1192 | −2.90873 | −3.38663 | −3.24346 | −3.37866 | −3.29206 |
+| #4679 p. 1 rows 14–20 + p. 2 | 564 | −2.93473 | −3.37871 | −3.29471 | −3.41018 | −3.28625 |
+| #4681 | 2126 | −2.75025 | −2.96873 | −2.92091 | −2.95400 | −2.91301 |
+| #4681 p. 1 rows 7–20 + p. 2 | 1794 | −2.76798 | −2.96494 | −2.91863 | −2.97070 | −2.91128 |
+
+No control tied or beat the published table in those six runs. Random masks can have touching apertures. In additional internal checks, some close masks without touching apertures scored higher, and one of 10,000 consecutive-turn masks beat the published grille on #4939 after removing its four pilot rows. These results support transfer. They cannot identify a unique historical stencil or validate individual words. The substitution refit in docs/_validate.py is inapplicable to this transposition.
+
+Run from the repository root, with NumPy and the shared Polish model. The first run of the model loader can fetch the corpus. The saved table used here has SHA-256 `07b8d084e6f5911c84de1f1941588eff838cefdd67e46ae5540068fd28fabf1e`.
+
+    python -B targets/piasecki1771/test_wessel_grille.py
+    python -B targets/piasecki1771/check_wessel.py
+    python -B docs/_replay.py piasecki1771 --check
+    python -B targets/piasecki1771/verify_4980.py
+
+### Credit and assistance
+
+**impossiblebearclaw** (git author zambrjan) contributed the original pair and recovered the grille in [#1842](https://github.com/dbourdeau/cyphersolver/pull/1842), [#2021](https://github.com/dbourdeau/cyphersolver/pull/2021) and [#2209](https://github.com/dbourdeau/cyphersolver/pull/2209). The Piasecki additions use a known correspondence key. The other two test this published table on related correspondence. Daniel Bourdeau and the archive survey identified the witnesses. Andrew Beling's [#2165](https://github.com/dbourdeau/cyphersolver/pull/2165) preceded these comparisons and used an earlier grille. [Prior work and printed sources](PRIOR_ART.md).
+
+Craig Vander Galien directed the four additions. Google Gemini transcribed and collated the grids and drafted readings. OpenAI Codex made a second transcription of the Piasecki sheets and samples of the other letters, checked the tests, and revised the Polish and English. The second-page samples followed disclosure of the proposed signature and greeting. Model reviews were internal. No maintainer grade is asserted.

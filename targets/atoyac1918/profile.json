@@ -164,48 +164,10 @@
       "what": "Separated words and supplied punctuation and accents. Kept extricta as transmitted. Both copies end with a rank alone.",
       "result": "worked"
     },
-    {
-      "date": "2026-12-13",
-      "kind": "verification",
-      "technique": [
-        "statistical test",
-        "language-model scoring"
-      ],
-      "what": "Statistical validation (docs/_validate.py): 270 tokens, 26 types, es-modern order 4: reading -2.163 per letter; random keys -7.029 (z 7.0); key annealed onto shuffled ciphertext best -3.506 (mean -3.702, z 15.5); annealer on the real text -2.67. Verdict: pass.",
-      "result": "worked"
-    }
+    {"date": "2026-12-14", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 270 tokens, 26 types, es-modern order 4: reading -2.163 per letter; random keys -7.029 (z 7.0); key annealed onto shuffled ciphertext best -3.506 (mean -3.702, z 15.5); annealer on the real text -2.67. Verdict: pass.", "result": "worked"}
   ],
   "outcome": {
-    "validation": {
-      "date": "2026-12-13",
-      "model": "es-modern",
-      "file": "validation.tsv",
-      "tokens": 270,
-      "types": 26,
-      "tokens_per_type": 10.38,
-      "score": -2.163,
-      "nulls": {
-        "random keys": {
-          "n": 200,
-          "mean": -7.029,
-          "sd": 0.698,
-          "max": -4.987,
-          "z": 7.0,
-          "p": 0.005
-        },
-        "shuffled refit": {
-          "n": 6,
-          "mean": -3.702,
-          "sd": 0.099,
-          "max": -3.506,
-          "z": 15.5,
-          "p": 0.1429
-        }
-      },
-      "power": -2.67,
-      "verdict": "pass",
-      "notes": "The damaged group and an artificial separator between telegrams are the two unscored rows. No four-gram crosses either gap. All other groups have a single reading."
-    },
+    "validation": {"date": "2026-12-14", "model": "es-modern", "file": "validation.tsv", "tokens": 270, "types": 26, "tokens_per_type": 10.38, "score": -2.163, "nulls": {"random keys": {"n": 200, "mean": -7.029, "sd": 0.698, "max": -4.987, "z": 7.0, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.702, "sd": 0.099, "max": -3.506, "z": 15.5, "p": 0.1429}}, "power": -2.67, "verdict": "pass", "notes": "claimed per-occurrence score -2.163; polyphony 0.0; 2 unread tokens left out; annealer on the real text from random keys reached -2.67"},
     "class": "read",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
@@ -218,9 +180,7 @@
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
     "fraction_read_source": "replay.py counts the words inside ⟦⟧ in each reading. A word containing a supplied letter counts as one hole. Word boundaries are editorial.",
-    "verification": [
-      "statistical test"
-    ],
+    "verification": ["statistical test"],
     "key_evidence": "The same assignments read the entire Rodríguez reply without altering the input or adding a sign. Some phrases recur. This is a cross-message check with no prospective freeze.",
     "provenance": "contributed",
     "credits": [

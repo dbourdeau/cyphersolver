@@ -1,0 +1,39 @@
+# wangqinquan1933: transcription of 最簡便最確實最適於戰時用之三種密電新法 ("three new cipher-telegram methods, the
+# simplest, surest and best suited to wartime"), proposed by Wang Qinquan (王琴泉), infantry colonel, Peiping, to
+# Chiang Kai-shek, dated 民國二十二年十一月三十日 (30 Nov 1933).
+# Source: Academia Historica (國史館), Chiang Kai-shek papers 002-080200-00357-004 (一般資料—專件（三）), 40 images;
+# the cipher proposal is P.35-P.40 (P.1-P.34 are two other proposals). Read on the viewer on 14 Dec 2026.
+# Brush, one hand; the figures in the examples are in pen.
+#
+# GRID: the 百格圖 (hundred-grid) of P.37, labels as drawn. Cell (row r, column c) holds the two-digit number
+# r c in natural order (rows 00-09 ... 90-99 down, units across). The labels are the key 軍密 (P.37-38:
+# "軍密 | 2357918406 / — 4321567098": | for the vertical labels, — for the horizontal).
+GRID 軍密 | left 2357918406 | top 4321567098
+## Rule (P.37-38): the chosen two digits of the plain code are found in the grid and replaced by the label on the left
+##   edge, then the label on the top edge (改取格之左邊與上邊所列之密碼).
+##   前密 = the first two digits, 後密 = the last two, 中密 = the middle two, 端密 = the two end digits, 全密 = front and back.
+## A telegram may use several, e.g. 軍機密: the first two digits by 軍密, the last two by 機密 (P.38).
+EX G1 | P.38 | 軍前密 | plain 0015 | cipher 2415
+EX G2 | P.38 | 軍後密 | plain 0015 | cipher 0036
+EX G3 | P.38 | 軍中密 | plain 0015 | cipher 0235
+EX G4 | P.38 | 軍端密 | plain 0015 | cipher 2016
+EX G5 | P.38 | 軍全密 | plain 0015 | cipher 2436
+#
+# SUB: 單碼代替法 (single-digit substitution), key 統密 (P.39), as written in two rows.
+SUB 統密 | plain 1234567890 | cipher 4356908127
+## Rule: "凡明碼內遇一改列為四，遇二改列為三，遇三改列為五，遇四改列為六，其餘類推".
+EX S1 | P.39 | 統密 | plain 0352 | cipher 7543
+#
+# ADD: 單碼加減法 (single-digit add/subtract), four keys (P.39), each written under 0000.
+ADD 捷密 | +2500
+ADD 報密 | -0570
+ADD 連密 | +5040
+ADD 來密 | -0709
+## Rule (P.39-40): add or subtract digit by digit in place; a carry is dropped (加數至十不向上位增數，捨十錄餘數於本位),
+##   and a short subtraction borrows nothing (減數本位不足亦不由上位借數，即虛加一十數可也).
+EX A1 | P.40 | 捷密 | plain 3825 | cipher 5325
+EX A2 | P.40 | 報密 | plain 5234 | cipher 5964
+EX A3 | P.40 | 連密 | plain 5060 | cipher 0000
+EX A4 | P.40 | 來密 | plain 3810 | cipher 3111
+## P.40 also gives changing keys by character count (no examples): 捷密 +2500 for 20 characters, then +0340 for 30,
+##   -5700 for 20, -4020 for 50; 報密 +0250 for 30, -3900 for 40, +2800 for 50.
