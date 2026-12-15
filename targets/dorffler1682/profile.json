@@ -744,6 +744,14 @@
         "date": "2026-12-10",
         "source": "https://github.com/aaymeloglu/unsolved-ciphers/tree/main/dorffler-1690",
         "published": true
+      },
+      {
+        "who": "minimumnz",
+        "role": "solution",
+        "note": "transcription of image 416 right (7 January 1689), decipherment with the original key, German reading and English translation (PR #2412, files in p416/); worked with Gemini 4 Neon (Medium), no person checked the scans",
+        "date": "2026-12-15",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/2412",
+        "published": false
       }
     ],
     "texts": [
@@ -915,7 +923,14 @@
         "read_share": 0.987,
         "cipher_words": 75,
         "holes": 1,
-        "note": "75 cipher words (clear bridges excluded): 73 literal, 1 one-digit slip inside a multi-group word (R02 224 for 124 in anhe[ro], counted as read), and 1 hole (R05 ver[sprochen]e, where Dörffler wrote clear sprochen, crossed it out, and omitted its cipher groups): 74 of 75 (0.987). Transcribed and read by minimumnz with Gemini 4 Neon (Medium); no person checked the scans."
+        "note": "75 cipher words (clear bridges excluded): 73 literal, 1 one-digit slip inside a multi-group word (R02 224 for 124 in anhe[ro], counted as read), and 1 hole (R05 ver[sprochen]e, where Dörffler wrote clear sprochen, crossed it out, and omitted its cipher groups): 74 of 75 (0.987). Transcribed and read by minimumnz with Gemini 4 Neon (Medium); no person checked the scans.",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #2412 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-15",
+          "reader_kind": "model",
+          "note": "Read the German as sentences against the decryption, the key and the translation: it construes. German construes (Auß Dantzig schreibet der Abt Hacki an mich, dass er auf der Reyse anhe[ro] begriffen sey ... Bethune diesen Abt zu sich beruffen habe, umb sich seiner ... zu gebrauchen ... arcana Gallicae machinationis). The Latin tail is a short genitive phrase. Not a person's check."
+        }
       }
     ],
     "key_file": [
@@ -982,6 +997,11 @@
         "item": "[p540] the last group of L02 (31 and a digit in the fold; 314 is Holstein)",
         "blocker": "needs-physical-access",
         "detail": "the digit is hidden in the binding fold of the scan"
+      },
+      {
+        "item": "[p416] one word where Dörffler wrote clear 'sprochen', struck it out and omitted its groups (ver[sprochen]e, R05)",
+        "blocker": "no-key-material",
+        "detail": "the ink has 209 (ver), the struck clear syllable and then 18 (e); the missing groups are supplied from sense"
       }
     ]
   }
