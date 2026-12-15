@@ -144,7 +144,7 @@
         "note": "WBH survey and catalogue entry 8541."
       },
       {
-        "who": "polish-cipher-bureau",
+        "who": "polish-cipher-bureau-1920",
         "role": "key or decipherment used",
         "source": "https://web.archive.org/web/20200703141720id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_631_3.pdf#page=51",
         "note": "Contemporary solved table, CAW I.301.8.631/3 p.51."
@@ -159,6 +159,14 @@
     "texts": [
       {
         "doc": "8541",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2401 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-15",
+          "note": "Key sheet 'Kaspij' (CAW I.301.8.631/3 p.51, fol. 251, Enzeli-Baku) opened: key.tsv values agree with the sheet (rows 0, 1, 2, 4, 6, 8; 35 and 44 as dividers). Wire (665/2 p.127) first 14 lines compared with wire.txt: agree. replay.py and _replay.py --check reproduce 14/21; strict literal count is 12/21 (two words carry one supplied letter each). Reads as sense: Gornyj asks Horvat to speak for him about the Az Brigade and to send a report by courier."
+        },
         "label": "Kaspij, Baku radiogram 3155 for Horvat",
         "language": "ru",
         "state": "read in part",

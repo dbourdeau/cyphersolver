@@ -1,6 +1,6 @@
 # Kaspij · Baku radio 3155 for Horvat, July 1921
 
-**Read in part · 14 of 21 estimated cipher words.** Gorny asks Horvat to speak on his behalf about the future of the Az Brigade and to send a thorough report by courier. Interference interrupts a question about functions. The opening mentions a photographer and inkstands. The relation between them is unclear.
+**Read in part · 14 of 21 estimated cipher words (12 literal, 57.1%; two more repaired by one digit each).** Gorny asks Horvat to speak on his behalf about the future of the Az Brigade and to send a thorough report by courier. Interference interrupts a question about functions. The opening mentions a photographer and inkstands. The relation between them is unclear.
 
 [Intercept](wire.txt) · [Literal decryption](decode.tsv) · [Russian](ru.txt) · [English](en.txt) · [Word count](words.tsv) · [Key](key.tsv) · [Prior art](PRIOR_ART.md)
 
