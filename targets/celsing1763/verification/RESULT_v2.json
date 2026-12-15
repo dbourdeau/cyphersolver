@@ -1,0 +1,49 @@
+{
+  "target": "celsing1763",
+  "holdout_bare_image": "R0003897_00041 (left page, 0041L)",
+  "glossed_twin_image": "R0003897_00038 (left page, 0038L)",
+  "key_v1_entries": 420,
+  "key_v2_entries": 438,
+  "shared_0038L_span_210_codes": {
+    "key_v1": {
+      "n_codes": 210,
+      "n_val": 171,
+      "n_null4": 10,
+      "n_open": 29,
+      "coverage": 0.8619,
+      "whole_in_match": 162,
+      "part_in_match": 7,
+      "outside_match": 2,
+      "sm_ascii": 0.8699,
+      "sm_sv": 0.8678,
+      "ctrl_mean": 0.1912,
+      "ctrl_std": 0.0406,
+      "ctrl_best": 0.288,
+      "z_score": 16.71
+    },
+    "key_v2": {
+      "n_codes": 210,
+      "n_val": 177,
+      "n_null4": 10,
+      "n_open": 23,
+      "coverage": 0.8905,
+      "whole_in_match": 166,
+      "part_in_match": 9,
+      "outside_match": 2,
+      "sm_ascii": 0.879,
+      "sm_sv": 0.8769,
+      "ctrl_mean": 0.1854,
+      "ctrl_std": 0.0385,
+      "ctrl_best": 0.2768,
+      "z_score": 18.04
+    }
+  },
+  "full_bare_0041L_232_codes": {
+    "key_v1_coverage": 0.875,
+    "key_v2_coverage": 0.9009,
+    "key_v2_val_codes": 198,
+    "key_v2_null4_codes": 11,
+    "key_v2_open_codes": 23
+  },
+  "verdict_vs_bar_0.80": "PASS"
+}

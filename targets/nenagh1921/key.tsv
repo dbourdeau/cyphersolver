@@ -1,0 +1,33 @@
+# nenagh1921 key: cipher letter -> plain letter, recovered from the cipher text alone (simulated annealing over reciprocal alphabets on English 4-grams; 40 of 40 restarts reach it).
+# The table is reciprocal: each pair works both ways. H stands for itself; J is not in the alphabet.
+# It is exactly the period layout with the keyword PASTURE (see NOTES.md): top row PASTUREBCDFGH, bottom row ZYXWVQONMLKI under the first twelve, H for itself.
+#   P A S T U R E B C D F G H
+#   Z Y X W V Q O N M L K I H
+# occurrences = times the cipher letter occurs in transcription.txt, dummies included (108 letters).
+cipher	plain	occurrences
+A	y	4
+B	n	7
+C	m	3
+D	l	6
+E	o	8
+F	k	0
+G	i	9
+H	h	4
+I	g	0
+J	j	0
+K	f	1
+L	d	2
+M	c	3
+N	b	4
+O	e	10
+P	z	2
+Q	r	7
+R	q	0
+S	x	1
+T	w	3
+U	v	3
+V	u	2
+W	t	9
+X	s	3
+Y	a	11
+Z	p	6

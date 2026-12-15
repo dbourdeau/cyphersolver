@@ -55,7 +55,7 @@
         "partial": false
       },
       "length": {
-        "tokens": 271,
+        "tokens": 575,
         "unit": "letters",
         "measured": true,
         "file": "contributor_dudout_7102_7105/transcription.txt"
@@ -64,7 +64,7 @@
         "by": "llm from images",
         "source": "Biblioteca Nacional Digital de Mexico, IIB-UNAM, https://repositorio.unam.mx/contenidos/3240 (screen capture by Brice Dudout, study copy, not redistributed; CC BY-NC-ND 4.0)",
         "image_quality": "fair",
-        "notes": "Western Union copy, very pale typing; two passes differ on two letters (c/o), kept as ?. Only the body sheet was captured; the catalogue calls it a two-sheet telegram, and the other sheet was not seen. All 271 cipher letters of the captured sheet are decoded (147 plain letters)."
+        "notes": "Western Union copy, very pale typing, two sheets. Sheet 1: two passes, arbitrated; on 14 Dec 2026 Brice Dudout checked 13 letters on the image (blind form, 2 of 2 controls right; contributor_dudout_7102_7105/image_check_7103.md). Sheet 2 (500 px, the largest size served): two blind passes by Claude Opus agents, one difference arbitrated on pitch (contributor_dudout_7102_7105/transcription_7103_sheet2.txt); on 14 Dec 2026 Brice Dudout checked its 4 word-bearing letters on the image (blind form, 2 of 2 controls right): three confirmed, the c/o of TRYCHD undecidable (e, c or o), no letter changed (contributor_dudout_7102_7105/image_check_7103_sheet2.md)."
       },
       "places": {
         "from": "Mexico City",
@@ -206,16 +206,17 @@
       "key from archive"
     ],
     "attack": "key from archive",
-    "human_role": "Brice Dudout directed the work, captured the images in his browser and decided what to publish. Claude (Opus agents) made two independent transcriptions; Claude (Sonnet) arbitrated them, chose the keys by addressee or by structural fit before decoding, froze and timestamped the protocol, ran the single measure and wrote this up. No human palaeographer checked the transcriptions.",
+    "human_role": "Brice Dudout directed the work, captured the images in his browser and decided what to publish. Claude (Opus agents) made two independent transcriptions; Claude (Sonnet) arbitrated them, chose the keys by addressee or by structural fit before decoding, froze and timestamped the protocol, ran the single measure and wrote this up. No human palaeographer checked the transcriptions. On 14 Dec 2026 Brice Dudout read the doubtful letters of 7103 on the image himself.",
     "models": [
       "Claude Opus 5.5 (Anthropic), two transcription passes",
       "Claude Sonnet 5.5 (Anthropic), arbitration, protocol, measure, reading, write-up",
       "maintainer review by Claude (AI agent) for Daniel Bourdeau, round 32",
       "OpenAI ChatGPT/Codex (Youngwoo Yoon, issue #2196)",
-      "PR review of #2196 by an AI agent for the maintainers"
+      "PR review of #2196 by an AI agent for the maintainers",
+      "Claude Opus 5.5 (Anthropic), image-check form and re-reading of 7103 (14 Dec 2026)"
     ],
     "first_date": "2026-12-09",
-    "last_date": "2026-12-13"
+    "last_date": "2026-12-14"
   },
   "solution": [
     {
@@ -303,19 +304,70 @@
       "kind": "reading",
       "what": "7107 read as a proposal that Francisco Rivas be named interim governor of Coahuila, with five letters supplied (64 of 69 literal, 92.8%; 5 of 8 cipher words literal). 7104: 64 of 85 symbols have a key value; first passage conspiración contra nuestro Gobierno, names tentative (twelve question marks filled from the 30 May relay and conjecture). 7108: only VERACRUZ is exact, PUEBLA/PUEKLA/PUESLA open.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "verification",
+      "what": "Image check of 7103 asked in PR #1654: Brice Dudout read 13 letters on his capture of UNAM 3240 sheet 1 (blind form, letter shapes from the clear typing as options, 2 of 2 controls right). 9 letters change (t?hl -> tohl, yo?d -> yood, gn -> gm, hn -> hm, yc -> yo, el -> ol, pc -> po, tc -> to, el -> cl); de, lr, ch, tdco confirmed. With sheet v22 as it is, the faulty pairs go from 11 (+1 missing letter) to 4 (de, lr, od, ol; +1 missing letter). No key change; not a measure (the portion was already seen).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "reading",
+      "what": "7103 re-read after the image check: 10 of 17 cipher words sure (diciembre and declaracion now decode in full), 7 probable (six with one letter emended: elecciones, ejecutivo, iniciativa, tres, expedirase, legal; minimun decodes in full and is kept probable for its spelling), none restored or unresolved: 100 % read by sense on the captured sheet, 59 % sure. The document stays read in part: second sheet unread, the lot measure failed, no held-out test.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "transcription",
+      "what": "Sheet 2 of 7103 (UNAM 3240 image 2, 500 px, 'pv sheet 2', signed P. Werther): two blind passes (Claude Opus agents, no key, no reading of sheet 1), agreeing on 303 of 304 cipher letters; the one difference (14 or 15 letters in TMPRTINSHMTOCI) settled on the typewriter pitch before decoding.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "statistics",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "PREREG-F2 (frozen, DigiCert 14 Dec 2026 08:19:31 UTC): sheet v22 as it is on the 10 spans of sheet 2, a portion never seen before, with the statistic and threshold of PREREG-0912. car 0.911 against best of 200 matched controls 0.509, margin +0.402; n 157 decoded characters < 300, so the frozen script says NOT VALIDATED (the prereg text spoke of 304 cipher letters: ambiguity declared, no validation claimed).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "reading",
+      "what": "Sheet 2 read: 17 of 21 cipher words sure, 4 probable with one emendation each (padre, gobernadores, Sinaloa, gobernador), none restored or unresolved; 152 pairs, 3 invalid (ha, et, yc), 1 valid but wrong (cs). Hostile re-read by a fresh agent: accepted with corrections. Telegram 7103: 27 of 38 sure, 100 % read by sense.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "transcription",
+      "what": "Image check of sheet 2 (after the measure, which is unchanged): Brice Dudout read 4 letters on his capture of UNAM 3240 image 2 (blind form, letter shapes from the clear typing of sheet 2 as options, 2 of 2 controls right). The a of TSHAPOQDCO, the s of TOCS and the m of TMPRTINSHMTOCI confirmed; the letter of TRYCHD cannot be decided on the image (e, c or o) and is left as typed. No letter and no word change: 17 of 21 sure, 4 probable.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "sibling key",
+      "what": "Escalation record for the read-in-part stop rule: sibling targets of the CMXV fonds (mccarty1911, dallas1911, duron1911, hernandez1911, mexico1911, nuevaclave1911, madero1910) opened; none carries a copy or gloss of 7103, 7104, 7107 or 7108; the other cards of the box were already tried on siblings (duron1911 preregistered run: none applies; nuevaclave1911: none reads them). No new reading.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "literature search",
+      "what": "One Spanish web search for printed or catalogued decipherments, keys or editions of the 24 May 1911 Madero and Werther telegrams: only UNAM repository records of clear telegrams found. The printed Madero correspondence was not read.",
+      "result": "failed"
     }
   ],
   "outcome": {
     "validation": {
       "date": "2026-12-09",
       "verdict": "fail",
-      "notes": "Contributor's own pre-registered measure (PREREG-0912, frozen and timestamped before decoding), on the whole lot of six: car 0.516 vs best of 200 controls 0.266, margin +0.25 (< +0.30). The pieces published here (7102, 7103 here; 7105 now in targets/mccarty1911) were chosen after the measure; they are not validated. Not docs/_validate.py."
+      "notes": "Contributor's own pre-registered measure (PREREG-0912, frozen and timestamped before decoding), on the whole lot of six: car 0.516 vs best of 200 controls 0.266, margin +0.25 (< +0.30). The pieces published here (7102, 7103 here; 7105 now in targets/mccarty1911) were chosen after the measure; they are not validated. Not docs/_validate.py. 14 Dec 2026: on sheet 2 of 7103 (a fresh portion), the pre-registered measure PREREG-F2 gives car 0.911 against 0.509 (margin +0.402) but n = 157 decoded characters < 300: not validated by its own rule (contributor_dudout_7102_7105/prereg_7103_sheet2/MEASURE-NOTE.md)."
     },
     "class": "read in part",
     "key": "partial",
     "method": "read after matching with key from external sources",
     "method_basis": "The archive key sheet 'R. Domínguez' (v22) of CMXV.16.1557.1, in González Garza's papers (CEHM-Carso), applied as it is to telegrams in the Madero archive (BNDM): chosen for 7102 by its addressee and for 7103 by structural fit before decoding; the Spanish that comes out (names, an election calendar) is the evidence; the pre-registered measure on the whole lot failed.",
-    "key_evidence": "Structural fit before decoding (100 % of the letters of 7102 and 92 % of 7103 parse as pairs of the sheet) and the sense of the decoded Spanish; the sheet's label names the addressee of 7102. The pre-registered measure on the lot of six failed, and no held-out test was run. 7104, 7107, 7108: sheet v19 (Bonilla Gobernadores, same CMXV file), identified by Dudout; the table order is the unique best of 2,177,280 for 7107 (64 against 62) and for selected May runs (50 against 47), and the clear letter of 4 July matches 26 of 27 letters.",
+    "key_evidence": "Structural fit before decoding (100 % of the letters of 7102 and 92 % of 7103 parse as pairs of the sheet) and the sense of the decoded Spanish; the sheet's label names the addressee of 7102. The pre-registered measure on the lot of six failed, and no held-out test was run. 7104, 7107, 7108: sheet v19 (Bonilla Gobernadores, same CMXV file), identified by Dudout; the table order is the unique best of 2,177,280 for 7107 (64 against 62) and for selected May runs (50 against 47), and the clear letter of 4 July matches 26 of 27 letters. Sheet 2 of 7103, decoded after a frozen prereg, gives names that fit 24 May 1911 (Barra, García Cuéllar, Sinaloa, Sonora, Bonilla, Vázquez) at 0.911 against 0.509 for shuffled keys; too short for the 300 rule.",
     "contribution": [
       "transcription"
     ],
@@ -328,7 +380,7 @@
       {
         "who": "dudout",
         "role": "solution",
-        "note": "transcription from the UNAM images, choice of keys, pre-registered measure (failed), partial reading of 7102 and 7103 (post-hoc selection), with AI agents; 7105 now in targets/mccarty1911",
+        "note": "transcription from the UNAM images, choice of keys, pre-registered measure (failed), partial reading of 7102 and 7103 (post-hoc selection), with AI agents; 7105 now in targets/mccarty1911; image check of 7103 (14 Dec 2026); transcription, pre-registered measure (not validated, n < 300) and reading of 7103 sheet 2, and its image check by Brice Dudout (14 Dec 2026)",
         "date": "2026-12-09",
         "source": "https://github.com/dbourdeau/cyphersolver/pull/1654"
       },
@@ -362,19 +414,14 @@
     ],
     "gaps": [
       {
-        "item": "7103: the faulty pairs inside elecciones, ejecutivo, expedirase, minimo, legal, diciembre and declaracion, the doubtful letter of tres, and the probable iniciativa (the sheet gives o)",
+        "item": "7103: four faulty pairs left after the image check (de in elecciones, lr in ejecutivo, od in tres, ol in legal), the letter missing in expedirase, iniciativa (the sheet gives o)",
         "blocker": "workable",
-        "detail": "very pale typing; the letters can be checked on the UNAM image (repositorio.unam.mx/contenidos/3240), which this session's network proxy refuses (not an outside blocker)"
+        "detail": "checked on the image on 14 Dec 2026 (image_check_7103.md): these letters are as typed, so they are errors of the copy or of the cipher clerk; a second copy (the sender's draft, or the CEHM side) would settle them"
       },
       {
-        "item": "7103: the second sheet of the telegram (the catalogue calls it a two-sheet telegram)",
+        "item": "7103 sheet 2: four emended words (padre: ha; gobernadores: cs; Sinaloa: et; gobernador: yc, a letter the image does not decide), and the clear word 'ordele'",
         "blocker": "workable",
-        "detail": "not captured by the contributor; the UNAM viewer is refused by this session's proxy"
-      },
-      {
-        "item": "the key: no held-out test of sheet v22 on this traffic",
-        "blocker": "workable",
-        "detail": "the contributor's lot measure failed (0.516 against 0.266, margin under +0.30); a glossed telegram in the R. Domínguez key, or a decipherment of the time in BNDM or CEHM, would test it"
+        "detail": "checked on the image on 14 Dec 2026 (image_check_7103_sheet2.md): a and s confirmed as typed, the letter of yc cannot be decided on the image, et was not asked (a swap); only another copy (the sender's draft, or the CEHM side) would settle them"
       },
       {
         "item": "7104: the twelve signs without a value in the middle passage and the names Andrés and Garza Galán (tentative)",
@@ -415,23 +462,47 @@
       },
       {
         "doc": "bndm-7103",
-        "label": "F. Werther to A. Wagner, Hotel Sheldon, El Paso, Mexico 24 May 1911 (BNM Ms.M/T.1442)",
+        "label": "F. Werther to A. Wagner, Hotel Sheldon, El Paso, Mexico 24 May 1911 (BNM Ms.M/T.1442) - sheet 1",
         "transcription": "contributor_dudout_7102_7105/transcription.txt",
         "decryption": "contributor_dudout_7102_7105/decryption.txt",
         "reading": "contributor_dudout_7102_7105/reading.md",
         "translation": "contributor_dudout_7102_7105/translation.md",
         "language": "es",
         "state": "read in part",
-        "read_share": 0.47,
-        "summary": "Werther to Wagner at El Paso: Number 4 instructs Barra to make known the plan of the elections: the Executive's initiative to Congress, the convocation, primaries on 5 November, secondaries two weeks later, a declaration on the 15th; accepts Hernández. 8 of 17 cipher words sure; the faulty pairs keep 9 holes.",
+        "read_share": 0.59,
+        "summary": "Number 4 instructs Barra to make known the election plan: on receipt the Executive will present to Congress an initiative of convocation; three months later it is issued; legal minimum: five November primaries, two weeks later secondaries, revision, fifteen December declaration. Accepts Hernandez. 10 of 17 sure, 17 of 17 with probable (sheet 1; image-checked 14 Dec 2026).",
         "reading_review": {
           "grade": "B",
-          "by": "Claude (Sonnet), for Brice Dudout",
-          "date": "2026-12-09",
-          "note": "Coherent election calendar; 9 of 17 cipher words are probable, restored or unresolved. Round-32 review: the whole captured sheet is decoded, not only its first part."
+          "by": "Claude (Opus), for Brice Dudout; the contributor's own agent, not a person",
+          "reader_kind": "model",
+          "independent": false,
+          "date": "2026-12-14",
+          "note": "Coherent election calendar; every word now reads, 6 of 17 with one letter emended (4 faulty pairs confirmed on the image, 1 missing letter, 'iniciativo') and 'minimun' kept probable for its spelling although every pair is valid; second sheet unread; post-hoc selection, key not validated."
         },
         "cipher_words": 17,
-        "holes": 9
+        "holes": 7
+      },
+      {
+        "doc": "bndm-7103",
+        "label": "F. Werther to A. Wagner, Hotel Sheldon, El Paso, Mexico 24 May 1911 (BNM Ms.M/T.1442) - sheet 2 (\"pv sheet 2\")",
+        "transcription": "contributor_dudout_7102_7105/transcription_7103_sheet2.txt",
+        "decryption": "contributor_dudout_7102_7105/decryption_7103_sheet2.txt",
+        "reading": "contributor_dudout_7102_7105/reading_7103_sheet2.md",
+        "translation": "contributor_dudout_7102_7105/translation_7103_sheet2.md",
+        "language": "es",
+        "state": "read in part",
+        "read_share": 0.81,
+        "summary": "Already spoken to through his {father}; all ministers to be here on Friday; Barra has dealt with the {governors} of {Sinaloa} and Sonora; the {governor} of the District resigns; Barra asks about García Cuéllar while [he] takes office as Minister of Gobernación; Díaz wishes it for guarantees; peace arrangements go on; the last ten words: Vázquez, Bonilla governors and at the same time ministers, correct the anomaly. 17 of 21 sure, 21 of 21 with probable; both sheets 27 of 38 sure, 38 of 38 with probable.",
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (Opus), fresh hostile reviewer for Brice Dudout; the contributor's own agent, not a person",
+          "reader_kind": "model",
+          "independent": false,
+          "date": "2026-12-14",
+          "note": "Sheet 2 re-decoded with its own decoder and the frozen measure re-run: identical. Accepted with corrections (pair count 152, alternative one-letter emendations podre / gobernador en, unit = plaintext words). 4 of 21 words hold by one emendation (padre, gobernadores, Sinaloa, gobernador); measure too short (n 157 < 300, not validated); historical sense not checked (Vázquez [Gómez], who wishes guarantees). Sheet 1 as reviewed on 14 Dec."
+        },
+        "cipher_words": 21,
+        "holes": 4
       },
       {
         "doc": "bndm-7107",
@@ -483,10 +554,10 @@
         "note": "16 of 19 letters have a key value; the 'gober' run and the Puebla reading are open."
       }
     ],
-    "fraction_read": 0.591,
+    "fraction_read": 0.744,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "contributor_dudout_7102_7105/reading.md, by cipher words: 7102 5 read of 5, 7103 8 read of 17 = 13 read of 22 total cipher words (0.591). Counted again in the round-32 review; 7105 (Clave G.A. card) moved to targets/mccarty1911. 13 Dec 2026: this figure counts 7102 and 7103 only; 7107 (read with five letters supplied, 64 of 69 letters literal), 7104 (64 of 85 symbols) and 7108 (16 of 19) are in texts[] by letters.",
+    "fraction_read_source": "contributor_dudout_7102_7105/reading.md and reading_7103_sheet2.md, by cipher words (plaintext words): 7102 5 of 5, 7103 27 of 38 (sheet 1 10 of 17, sheet 2 17 of 21, 14 Dec 2026) = 32 sure of 43 (0.744); with probable 43 of 43. 7107, 7104 and 7108 are in texts[] by letters.",
     "key_file": "contributor_dudout_7102_7105/key_v22_dominguez.tsv",
     "notes": "Three of six letter telegrams of the BNDM Madero set, read in part; selection after a FAILED pre-registered measure (0.516, margin +0.25 < 0.30). 7104, 7107 and 7108 read with sheet v19 in the contributor folder of 13 Dec 2026 (7107 read with five letters supplied, 7104 and 7108 in part); 7106 numeric code, no key. Images are CC BY-NC-ND and not in this PR; URLs in the document records."
   }

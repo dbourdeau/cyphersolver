@@ -94,6 +94,15 @@ the omitted sign is the i), *fra{g}en* to *fr{ag}en* (the transposed pair gives 
 (as written *diooes*). The same three were moved in the line-by-line block of the page. `HCP513_reading.md`, the
 sentence version, carries no marks and points to reading.txt for them.
 
+## Image check and two sign alternatives (issue 2234, 14 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all internal) compared all six lines (164 letters and 5 digit signs) with `ct.txt` and the bcdefg table: the reading stands. He reads two signs differently from `ct.txt`:
+
+- L5, sign 139 (in `kqqrix`): v, not r, so `kqqvix`. Run through `decrypt.py` here without the r-for-v slip, it gives "dioses", so the word would need only the di{e}ses slip, one slip fewer.
+- L6, last sign (in `ktroqq`): g, not q, so `ktroqg`; with a transposition of the last two signs (gq) it gives "folgen" (as written it gives "folgod"). The slip would then be a transposition, not q for g.
+
+The repaired text is unchanged either way ("hatte die auffindung dieses plans in"), and the 9 slipped words stay 9. These are shape readings that only the image can settle (his coordinates are on the HCPortal image, 1698,1315 and 1708,1452, not in the repository). `ct.txt`, the SLIPS list in `decrypt.py` and the braces in `reading.txt` stay as they are until a person has looked at f. 249 at those two positions; then `replay.py` is rerun.
+
 ## Remaining gaps
 
 None in the cipher. The heading's addressee ("A?ud", in clear, Kurrent) is not read with confidence, and the

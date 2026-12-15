@@ -34,6 +34,43 @@ def decode():
     return output
 
 
+# Interface for docs/_replay.py. The manuscript runs on. Use one span
+# per editorial word so that a gap cannot pull in signs from the next.
+DIVIDED = False
+SOURCES = {
+    'key': 'key.tsv',
+    'transcription': 'transcription.tsv + shape_review.tsv',
+    'reading': 'reading_es.txt + word_alignment.tsv',
+}
+
+
+def text_words(reading):
+    body = '\n'.join(line for line in reading.splitlines() if not line.startswith('#'))
+    clear = re.findall(r'⟨([^⟩]+)⟩', body)
+    # Check brackets as well as the spelling in the published Spanish text.
+    cipher_body = re.sub(r'⟨[^⟩]*⟩', '', body)
+    tokens = re.findall(r'\[\?[^]]+\]|\w+', cipher_body.casefold())
+    return tokens, clear
+
+
+def spans():
+    for row in rows('word_alignment.tsv'):
+        if row['status'] in ('read', 'probable', 'unread'):
+            yield row['from'], slice(int(row['first']) - 1, int(row['last']))
+
+
+def reading():
+    words, _ = text_words((HERE / 'reading_es.txt').read_text(encoding='utf-8'))
+    return dict(zip((label for label, _ in spans()), words, strict=True))
+
+
+def mechanical():
+    units = [(sign, None if value == '?' else value)
+             for line in decode()
+             for sign, value in zip(line[3].split(), line[4], strict=True)]
+    return [(label, [units[span]]) for label, span in spans()]
+
+
 if __name__ == '__main__':
     import sys
     data = decode()
@@ -78,8 +115,12 @@ if __name__ == '__main__':
         assert entry['read_share'] == outcome['fraction_read'] == round(statuses['read'] / cipher_words, 6)
         assert entry['clear_markup'] == '⟨⟩'
         reading = (HERE / entry['reading']).read_text()
-        body = '\n'.join(line for line in reading.splitlines() if not line.startswith('#'))
-        assert re.findall(r'⟨([^⟩]+)⟩', body) == clear_words
+        tokens, clear_words_in_text = text_words(reading)
+        assert clear_words_in_text == clear_words
+        expected = [r['reading'] if r['status'] == 'read' else '[?' + r['reading'] + ']'
+                    for r in rows('word_alignment.tsv')
+                    if r['status'] in ('read', 'probable', 'unread')]
+        assert tokens == [word.casefold() for word in expected]
         reviewed_lines = {row[0]: list(zip(row[3].split(), row[-1])) for row in data}
         heading = []
         for i, sign in enumerate(rows('heading.tsv'), 1):

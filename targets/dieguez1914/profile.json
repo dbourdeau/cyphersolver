@@ -185,6 +185,15 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 208 tokens, 40 types, es-modern order 4: reading -2.668 per letter; random keys -6.658 (z 9.5); key annealed onto shuffled ciphertext best -3.347 (mean -3.39, z 18.6); annealer on the real text -2.851. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "All 20 body lines (211 groups) compared with transcription and key.tsv: 210 of 211 first-pass choices matched, 83 (p2 L3 g12) agrees, 97 (p1 L2 g14) stays open, fraguado against Irapuato not resolved; no change to key or reading (issue #2236, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -292,6 +301,13 @@
     "role": "pointer",
     "note": "catalogue 1462, and this telegram named as the villa1914 follow-up (commit a64929ac6c, issue #845)",
     "date": "2026-11-26"
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: 211 groups compared with the transcription, 97 left open, no change to key or reading",
+    "date": "2026-12-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2236"
    }
   ],
   "gaps": [
