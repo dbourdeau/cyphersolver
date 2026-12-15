@@ -1,0 +1,115 @@
+{
+ "cap": 3999,
+ "params": {
+  "nomen": 1764.9797927960904,
+  "p_single": 0.3621231415711815,
+  "homo": 1.9761694437933128,
+  "overlap": 0.08455609380487022,
+  "p_null": 0.1878203420744618,
+  "p_pool": 0.5196204121653138,
+  "p_sticky": 0.6446371932888293,
+  "ab_rot": 1,
+  "p_jump": 0.8756099350388361
+ },
+ "table_size": 3676,
+ "fit_matches": 15,
+ "fit_distance": 29.3726048103866,
+ "missed": [
+  "b_len1",
+  "c_hapax_tokens",
+  "c_hapax_types",
+  "d_adj_ld1",
+  "f_irrev",
+  "j_jacc_excess"
+ ],
+ "fit_values": {
+  "d_adj_exact": 0.009029994535990567,
+  "d_adj_ld1": 0.0206194461219912,
+  "j_jacc_excess": 0.10021740045604832,
+  "k_jsd_halves": 0.052298484510642285,
+  "a_h0_raw": 4.321928094887363,
+  "a_h1_raw": 3.916374928378538,
+  "a_h2_raw": 2.1664295659403363,
+  "a_h3_raw": 1.805903616904848,
+  "a_h2_mrg": 2.4031938502228236,
+  "a_h3_mrg": 2.0675049627616744,
+  "b_len_mean": 5.631420026456548,
+  "b_len_sd": 1.7646258435161044,
+  "b_len1": 0.00011502846954621269,
+  "b_len9": 0.07465347673549204,
+  "c_zipf": -1.1046029613877708,
+  "c_ttr": 0.14090987519411055,
+  "c_hapax_types": 0.39653061224489794,
+  "c_hapax_tokens": 0.055875079082072815,
+  "c_heaps": 0.7369745644631851,
+  "f_irrev": 0.175,
+  "f_lock": 0.6489618680623455
+ },
+ "seeds": {
+  "1": {
+   "fit": 15,
+   "missed": [
+    "b_len1",
+    "c_hapax_tokens",
+    "c_hapax_types",
+    "d_adj_ld1",
+    "f_irrev",
+    "j_jacc_excess"
+   ]
+  },
+  "2": {
+   "fit": 14,
+   "missed": [
+    "b_len1",
+    "c_hapax_tokens",
+    "c_hapax_types",
+    "d_adj_exact",
+    "d_adj_ld1",
+    "f_irrev",
+    "j_jacc_excess"
+   ]
+  },
+  "3": {
+   "fit": 14,
+   "missed": [
+    "b_len1",
+    "b_len9",
+    "c_hapax_tokens",
+    "c_hapax_types",
+    "d_adj_ld1",
+    "f_irrev",
+    "j_jacc_excess"
+   ]
+  },
+  "4": {
+   "fit": 14,
+   "missed": [
+    "b_len1",
+    "c_hapax_tokens",
+    "c_hapax_types",
+    "d_adj_exact",
+    "d_adj_ld1",
+    "f_irrev",
+    "j_jacc_excess"
+   ]
+  },
+  "5": {
+   "fit": 12,
+   "missed": [
+    "b_len1",
+    "b_len9",
+    "b_len_mean",
+    "c_hapax_tokens",
+    "c_hapax_types",
+    "d_adj_exact",
+    "d_adj_ld1",
+    "f_irrev",
+    "j_jacc_excess"
+   ]
+  }
+ },
+ "mean_fit_5": 13.8,
+ "trials": 226,
+ "prereg_sha256": "98081d25673fefad7ea806bd76e645e959859e72ebf0f362a854ad8178c7a590",
+ "reading": "between"
+}

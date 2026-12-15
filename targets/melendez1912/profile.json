@@ -1,0 +1,253 @@
+{
+  "schema_version": 1,
+  "target": "melendez1912",
+  "title": "N. Meléndez to Federico González Garza on two emissaries in Puebla, 6 March 1912 (catalogue 10766)",
+  "documents": [
+    {
+      "id": "10766",
+      "read": "read",
+      "shelfmark": "CEHM-Carso, Archivo Federico González Garza, CMXV.24.2331.2-4, record 12992, recto and verso",
+      "date": "6 March 1912",
+      "year": 1912,
+      "country": "Mexico",
+      "route": "N. Meléndez (Puebla) → Federico González Garza (Mexico City)",
+      "places": {
+        "from": "Puebla",
+        "to": "Mexico City"
+      },
+      "language": "Spanish",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "A pencil instruction asks for a telephone call after decipherment. The related report from Del Pozo in 2331.3-4 is a separate message."
+      },
+      "length": {
+        "tokens": 137,
+        "distinct": 38,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://www.cehm.org.mx/Buscador/FichaBasica/12992?Tipo=A (both images linked in NOTES.md)",
+        "image_quality": "good",
+        "notes": "Internal image collation after seeing the proposed transcription. The first 3.4 represents two groups. Run 7, group 10 is a faint 8."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Two numbered alphabets on one sheet, used together. Each sign has two possible numbers. The signs include ch, ll and rr.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "1-2",
+      "separation": "mixed"
+    },
+    "distinct_symbols": 80,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true,
+      "max_per_vowel": 2,
+      "max_per_consonant": 2
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "none",
+    "notes": "The sheet assigns two numbers to each of 30 alphabetic signs and ten digits. Only letters and rr occur here. Numbers are separated by spaces except for the opening dot."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "No aligned decipherment located. Narváez (2019) and González Garza (1936) were not searched in full. See PRIOR_ART.md.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "key from archive",
+      "published key"
+    ],
+    "attack": "key from archive",
+    "human_role": "Craig Vander Galien directed the work and reviewed the reading. Gemini made the transcription and key match. Codex checked the images, reading and controls and prepared the edition. Model reviews were internal.",
+    "tools": [
+      "CEHM-Carso viewer",
+      "Python",
+      "replay.py",
+      "controls.py",
+      "Cyphersolver Spanish lexicon and es-modern model"
+    ],
+    "models": [
+      "Google Gemini",
+      "OpenAI Codex"
+    ],
+    "first_date": "2026-12-14",
+    "last_date": "2026-12-14"
+  },
+  "solution": [
+    {
+      "date": "2026-12-14",
+      "kind": "transcription",
+      "what": "Transcribed the full telegraph copy. Checked the recto and verso, including the cipher runs embedded in the clear Spanish.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "key from source",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Matched scan 21 among the Mexican tables. The firm columns cover 80 and 53 groups separately. Combined them and used the two faint z values as transcribed by Andrew Beling’s AI agent. This covers all 137 groups.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "reading",
+      "what": "Compared the name sequence with the Del Pozo telegram and CEHM record 12993. The last surname gives ramires. Counted its proposed normalization as a hole.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Permuted the alphabetic labels over intact pairs. Neither statistic was equalled in 10,000 draws, including on a repeat that masked both z numbers. This tests the chosen key conditionally.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 137 tokens, 38 types, es-modern order 4: reading -2.425 per letter; random keys -6.738 (z 8.3); key annealed onto shuffled ciphertext best -3.002 (mean -3.192, z 6.2); annealer on the real text -2.482. Verdict: pass.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-14",
+      "model": "es-modern",
+      "file": "validation.tsv",
+      "tokens": 137,
+      "types": 38,
+      "tokens_per_type": 3.61,
+      "score": -2.425,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -6.738,
+          "sd": 0.517,
+          "max": -5.285,
+          "z": 8.3,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.192,
+          "sd": 0.123,
+          "max": -3.002,
+          "z": 6.2,
+          "p": 0.1429
+        }
+      },
+      "power": -2.482,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -2.425; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.482"
+    },
+    "class": "read",
+    "key": "not applicable",
+    "method": "read after matching with key from external sources",
+    "method_basis": "CEHM-Carso CMXV.16.1557.1, scan 21, was filed separately and had no established link to this telegram. Both alphabet columns are used together.",
+    "key_evidence": "The period sheet and Andrew Beling’s earlier AI transcription in ornelas1914 supply every value. The Del Pozo report independently supports the names Pozo, Arriaga, González and Tremari.",
+    "contribution": [
+      "transcription"
+    ],
+    "fraction_read": 0.9583333333333334,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "replay.py checks strict_words.tsv against every group and the marked Spanish text. 23 of 24 cipher words are exact, excluding the initials J. and Z. and counting ramires as one hole.",
+    "codes_open": {
+      "open": 0,
+      "total": 38,
+      "tokens_open": 0
+    },
+    "verification": [
+      "matched control",
+      "historical consistency",
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "texts": [
+      {
+        "doc": "10766",
+        "label": "N. Meléndez to Federico González Garza, Puebla, 6 March 1912",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "cipher_markup": "**",
+        "language": "es",
+        "state": "read",
+        "read_share": 0.9583333333333334,
+        "cipher_words": 24,
+        "holes": 1,
+        "summary": "Meléndez asks whether the Secretary of Finance sent Agustín del Pozo and J. Z. Moreno to negotiate with rebels in the Sierra Norte. He distrusts both and reports the arrival of Cándido Aguilar under arrest.",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #2358 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-15",
+          "note": "reading.md read against translation.md and decryption.txt: a continuous Spanish telegram (congratulation on the appointment; request to ask the Secretary of Finance whether he commissioned Agustin del Pozo and J. Z. Moreno to negotiate with the rebels of the Sierra Norte; neither inspires confidence; Candido Aguilar arrived under arrest). Nine cipher runs, 23 of 24 words read; the one hole is a surname. Runs 1 and 3 and the key table (CEHM scan 21) compared with the images: all agree."
+        }
+      }
+    ],
+    "key_file": "key.tsv",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "note": "Craig Vander Galien directed and reviewed the AI-assisted match and reading of the nine runs.",
+        "date": "2026-12-14"
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Daniel Bourdeau with Codex identified and vetted the Puebla telegram as catalogue 10766 in the González Garza papers.",
+        "date": "2026-12-13"
+      },
+      {
+        "who": "ajbeling",
+        "role": "key or decipherment used",
+        "note": "Andrew Beling with AI agents supplied the transcription of both alphabets, alfabeto_21.tsv in the ornelas1914 comparison material (PR #1032).",
+        "date": "2026-11-25"
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "The numbered alphabets on CEHM-Carso CMXV.16.1557.1, image 0021."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Run 3 ends in ramires. The spelling Ramírez has no parallel here.",
+        "blocker": "too-short",
+        "detail": "The name occurs once. The other telegram and its description do not supply this surname."
+      }
+    ]
+  }
+}
