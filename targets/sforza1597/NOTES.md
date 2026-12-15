@@ -279,7 +279,9 @@ s57 v, s59 e. Checked and written up with Claude:
   English translation, summary, count). `r5464_reading_draft.md` (7 Nov) is superseded.
 - **Count** (`docs/_replay.py sforza1597`): 621 of 862 words read, 72 %, read in part, key corrected by context; 488 words exact key output,
   49 with bracketed letters, 240 unread. 71 words listed as unmarked are mostly alignment slips of the replay on a
-  text without word division (identical words among them).
+  text without word division (identical words among them). The 72 % counts those 71 words as read although their reading
+  differs from the key output with no marker (not checked word by word): exact key output is 488 of 862 (56.6 %), exact or
+  marked 537 of 862 (62.3 %). PR review of #2231, 15 Dec 2026.
 - **Content.** A Milanese envoy at the court of the king (Naples is named, L76) on Pier Felice's mission: sent
   without writing, a gracious audience, the king's offer of a league for the mutual defence of the two states, secret
   or public, and Pier Felice's return to Milan. Writer, date and addressee are not in the cipher read so far.
