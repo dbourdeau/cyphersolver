@@ -56,7 +56,7 @@
    },
    "length": {
     "tokens": 644,
-    "unit": "cells",
+    "unit": "symbols",
     "measured": true,
     "file": "s2-3_transcription.txt"
    },
@@ -235,7 +235,11 @@
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "The grille is the set of filled cells of the verso, which was written through one position only; confirmed by a pre-registered bigram test against 1,000 random grilles (p < 0.001) and corrected after the test to 81 holes, one per orbit (G0), each correction fixed by the recto.",
+  "method_basis": "The grille is the set of filled cells of the verso, which was written through one position only; confirmed by a pre-registered bigram test against 1,000 random grilles (p < 0.001) and corrected after the test to 81 holes, one per orbit (G0), each correction fixed by the recto. Scans 2-3 (a second block, 17 x 17 turning grille): key recovered from the period decipherment of the sister letter no. 129 of the same series (key recovered based on adjacent plaintext); not reproducible from this repository, because the images and transcription of 129 are not published here and measure2.py and the PREREG2 files are not in the folder.",
+  "parts": [
+   {"label": "Scans 5-6 (one leaf, recto and verso)", "method": "key recovered from ciphertext-only", "extent": "partial", "basis": "grille read off the verso of the letter itself; pre-registered bigram test"},
+   {"label": "Scans 2-3 (17 x 17 turning grille)", "method": "key recovered based on adjacent plaintext", "extent": "partial", "basis": "grille fitted to the period decipherment of the sister letter no. 129 (hill climbing on 72 orbits, 72 of 72 agreeing); only the resulting s2-3_key.tsv is shipped"}
+  ],
   "contribution": [
    "key recovered",
    "transcription"

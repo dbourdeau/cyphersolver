@@ -206,6 +206,7 @@ scored by the longest common subsequence with the plaintext. Turn order (0, 1, 2
 grid 1); (0, 3, 2, 1) fits (268 of 300). The three grids give the same grille independently, 72 of 72 orbits; every
 orbit holds by a margin of at least 3 (total LCS 855 of 965 letters). The centre is blank in all three grids. 129 is
 not part of this PR (its images are not ours to publish; its reading is the period one).
+This step is not reproducible from the repository: only the resulting `s2-3_key.tsv` is shipped, and the derivation from 129, `measure2.py` and the PREREG2 files are not in the folder. The key of scans 2-3 comes from adjacent plaintext (the period decipherment of 129); the key of scans 5-6 is from the ciphertext alone.
 
 **Pre-registration and measurement.** PREREG2 (frozen before the key touched scans 2-3 and before their new
 transcription passes; SHA-256 manifest timestamped by DigiCert, RFC 3161, 12:27:24 GMT, 14 Dec 2026; not posted on
