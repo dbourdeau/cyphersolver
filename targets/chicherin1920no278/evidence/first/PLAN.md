@@ -1,0 +1,3 @@
+# 6216, exploratory fit after the width search
+
+Use just the archive transcription 6216, with the width of 21 and initial column order already found by Sol high. Fit the positions of holes in four-letter groups and, as an alternative, deletions in six-letter groups together with the column order. Keep a ledger of all substitutions and dropped letters. The radio interruption absorbs the length difference under the tentative 840-slot hypothesis. Freeze the code before running. Seek two intact plausible 15-character spans, improved score versus the baseline and clear separation from at least 19 shuffled fits with equal budget. The fit is exploratory. Use neither the 1920 edition nor its proposed cribs. No inferred padding counts as a reading.
