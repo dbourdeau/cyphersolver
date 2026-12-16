@@ -33,7 +33,7 @@ Run `python3 replay.py` to check the transcription, decryption, totals and predi
 
 - ADRESS, INITIAL, FRER, MEFI, PREUV - blocker: too-short. Abbreviations stop before the proposed endings. No choice of letter for a printed number supplies the missing endings. FRER and MEFI also rely on the revised F.
 - RMC and the extra N - blocker: no-key-material. The first two initials fit independently, but the difference between the two addressees prevents treating the last as certain. A single use of 4 cannot distinguish a second N from a slip.
-- The clear initials, p. n. and the last travel abbreviations remain unexplained.
+- The clear initials, p. n. and the last travel abbreviations remain unexplained - blocker: too-short. Each occurs once in the printed notice, with no second use or witness to explain it.
 
 ## Escalation
 

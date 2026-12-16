@@ -1,9 +1,9 @@
 # Hussey, Moscow, to Wellington Koo, Peiping, R29, 24 July 1932 (catalogue 7141)
 
-Status: in progress (write-up owed). Read in part (16 Dec 2026): 26 of 29 body groups, in English, through Bentley's
+Status: read in part (16 Dec 2026), written up as docs/hussey1932.html: 26 of 29 body groups, in English, through Bentley's
 Complete Phrase Code after a letter substitution (reciprocal, 13 pairs). Submitted as issue #2498 by `prinz-ai` (AI-assisted;
 the tool is not named in the part of the issue read here); integrated from the issue and a reproduction by the PR review
-(an AI agent, for the maintainers). No page yet: a later step writes it.
+(an AI agent, for the maintainers). Page: docs/hussey1932.html (16 Dec 2026).
 
 ## The document
 

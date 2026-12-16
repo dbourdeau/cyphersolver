@@ -2,7 +2,7 @@
 
 **Outcome (16 Dec 2026): read in part, open avenues. A key for about 94 percent of the groups (a syllabary with homophones and a separate unbarred series) was proposed by prinz-ai with GPT-6.3 Astra (issue #2501), from this project's transcription; the reading is continuous seventeenth-century Spanish. Nine unbarred word codes (seven guessed from context, two open), four silent signs and three cancellations are conjectural or inferred; the five transcription doubts below are unresolved. Earlier outcome (4 Nov 2026): not solved; transcribed, one control failed.**
 
-Status: read in part, open avenues (16 Dec 2026, write-up owed). Was "attempted, open"; no site page yet.
+Status: read in part, open avenues (16 Dec 2026). Was "attempted, open"; page docs/leopold1680.html rewritten 16 Dec 2026 (claims review owed).
 
 ## Source
 
@@ -85,15 +85,15 @@ Files: `key.tsv` (75 numbers), `decode.py` (regenerates the interlinear), `readi
   horizontal stroke normally marks a letter or syllable; an unbarred number is a separate entry (the unbarred 36 at line 2, group 4).
 - **Reproduced.** `decode.py` applied to `transcription.txt` reproduces the 20 interlinear rows of the issue exactly (PR review, an AI
   agent, 16 Dec 2026). The text reads, for example, "Estimare mucho si ... encargara a su [embajador] en Venecia de dar parte al mio
-  que reside en la misma villa ..." and ends with "Guarde Dios a V. Magd. ... Buen tio y hermano ... Leopoldo": running, natural
-  diplomatic Spanish, which a fit to a mixed alphabet by chance cannot give.
-- **Measured.** 236 of 250 groups carry a key value (94.4 percent, by our count from `key.tsv`); 85 distinct numbers. The 13 unkeyed
-  groups: 224 four times (treated as silent, function unclear; one falls inside INTENTO) and 154, 181, 72, 202, 48, 119, 150, 139, 44
+  que reside en la misma villa ..." and ends with "Guarde Dios a V. Magd. ... Buen tio y hermano ... Leopoldo": continuous
+  diplomatic Spanish (support: the statistical test, not fluency; a key fitted to shuffled text scores -2.10 against -1.91).
+- **Measured.** 236 of 250 groups carry a key value (94.4 percent, by our count from `key.tsv`); 85 distinct numbers. The 14 unkeyed
+  groups: 224 four times (treated as silent, function unclear; one falls inside INTENTO), the unbarred 36 at line 2, group 4 (decode.py override [36]), and 154, 181, 72, 202, 48, 119, 150, 139, 44
   once each. Nine unbarred word codes: seven are expanded only from context and marked ? by the submitter (cuidado, Dios, embajador, materia,
   noticia, orden, V. Magd.), 72 and 154 are left open. 44 = Dios is supported by the clear "Guarde Dios" that follows. Three groups
   (181? line 6.4, 104? line 15.3, 14 line 19.10) are treated as cancelled because of apparent double strokes, to make the text fit; a
-  43 (R) is proposed for the 13 at line 17, group 11 (position 214). The submitter's own count: 230 of 250 groups firm outside four
-  disputed positions (28, 162, 214, 233); 94 of 107 word slots without a word-code gap (88 percent). Not recounted by us.
+  43 (R) is proposed for the 13 at line 17, group 11 (position 214). The submitter's own count: 230 of 250 groups with a proposed unit outside four
+  disputed positions (28, 162, 214, 233); 94 of 107 word slots with no word-code gap or disputed unit (88 percent). Not recounted by us.
   By the README read bar (95 percent, no guesses) this is not yet "read"; by the open-avenues tier it is "read in part".
 - **How the key was reached.** The submitter chose "from plaintext beside the ciphertext" on the form: that is exact for 37 = G, 126 = AR
   and 44 in the closing; most of the key came from the structure of the syllable blocks and Spanish language statistics. We record
@@ -109,7 +109,7 @@ Files: `key.tsv` (75 numbers), `decode.py` (regenerates the interlinear), `readi
 ## Files
 
 `transcription.txt`, `key.tsv`, `decode.py`, `reading.md`, `profile.json`, `WORKLOG.md`, `solve_homophonic.py`, `check_candidates.py` and `key_search.md` (11 Dec 2026, PR #1783), `img/` (images, git-ignored).
-Catalogue 1599 and the DECODE queue (skip: no record) were updated the same day.
+Catalogue 1599 and the DECODE queue (skip: no record) were updated the same day. `validation.tsv` is the reading aligned with the key; `python docs/_validate.py leopold1680 --write` gave a pass on 16 Dec 2026 (-1.91 per letter against -3.29 for random keys, best fit on shuffled text -2.10). No replay.py yet.
 
 ## 11 Dec 2026 — the 1664 Grana excerpt, two Spanish general codes and the Vienna key collection
 

@@ -1,9 +1,9 @@
 # Saltillo, 13 May 1912: Roque González Garza to Federico González Garza (catalogue 10765)
 
-Status: in progress (write-up owed). Read after matching with an existing key (16 Dec 2026): 111 of 112 groups, the card
+Status: read after matching with an external key (16 Dec 2026), written up as docs/saltillo1912.html: 111 of 112 groups, the card
 Clave No. 0 of the Archivo Federico González Garza (CEHM-Carso CMXV.16.1557.1, scan 2). Submitted as issue #2465 by
 Kazuma Hakushi (`kazumah1`, with OpenAI Codex); integrated here from the issue and a reproduction by the PR review
-(an AI agent, for the maintainers). No page yet: a later step writes it.
+(an AI agent, for the maintainers). Page: docs/saltillo1912.html (16 Dec 2026).
 
 ## The document
 

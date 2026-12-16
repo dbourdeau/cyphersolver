@@ -26,7 +26,7 @@ The closing is partly inferred from the clear text that follows it. The translat
 
 Nine unbarred word codes (36 at line 2.4, 44, 48, 72, 119, 139, 150, 154, 202), four unbarred 224 treated as silent, three double-marked
 groups treated as cancelled (181? line 6.4, 104? line 15.3, 14 line 19.10), a proposed 43 (R) for 13 at line 17, group 11 (not
-used in `decode.py`), and the open readings 83, 128 and 120?. The submitter's count: 230 of 250 groups with a firm unit outside four
+used in `decode.py`), and the open readings 83, 128 and 120?. The submitter's count: 230 of 250 groups with a proposed unit outside four
 disputed positions (28, 162, 214, 233); 94 of 107 word slots without a word-code gap or disputed unit (88 percent). Our count from
-`key.tsv`: 236 of 250 groups carry a key value (94.4 percent), the 13 unkeyed groups being 224 four times and 154, 181, 72, 202,
+`key.tsv`: 236 of 250 groups carry a key value (94.4 percent), the 14 unkeyed groups being 224 four times, the unbarred 36 at line 2, group 4, and 154, 181, 72, 202,
 48, 119, 150, 139, 44 once each.
