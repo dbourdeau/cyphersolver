@@ -44,3 +44,18 @@ Strictly kept out of `key.tsv` so `key.tsv == verification/key_v1.tsv`:
 - `?` (`00183L` L05 group 3) - read: `?` (`91=de` in *Pferde*); checked: image, decode; ink blot covers second digit after `9`.
 - `412` (`00183R` L04 group 3) - read: `412` (likely scribal/visual slip for `472=feld` in *die Feld-Regimenter*); checked: image, decode; `1` vs `7` stroke ambiguity.
 - `101`/`107`, `27`/`24`, `226`/`216`, `?`/`323`, `517`/`577` (`00185L–R` positions 164, 197, 223, 288, 366, 508) - read: masked as `?` in `transcription_00185.txt` and `verification/holdout_00185.txt`; checked: image, decode, transcription; the 6 positions out of 509 where independent blind Readers A and B differed (`503/509 = 98.82%` consensus) were conservatively replaced with `?` prior to freezing `MANIFEST_v1.sha256`.
+
+## Remaining gaps
+
+- 00185: 22 holes in 147 words, 14 codes found after measurement with probable values (section 4) - blocker: workable; the glossed duplicate 00187R-00190 and leaves 00184/00186 were left unopened on purpose before the key freeze.
+- 00183: unattested code 290 and one blotted group - blocker: workable; other glossed leaves of R0000913 may attest it.
+- Human check of the digits against the scan - blocker: workable; both blind transcribers were AI sessions (98.82% agreement on 00185, 6 positions masked `?`).
+
+## Escalation
+
+- [x] siblings: lewenhaupt1706 key applied and corrected; 00187R viewed before the freeze; 00187R-00190 otherwise not yet opened.
+- [x] clear-pages: no clear copy found in the repository.
+- [x] known-keys: the lewenhaupt1706 key tried and extended (33 new codes, 6 fixes).
+- [n/a] print: no printed edition identified.
+- [x] key-rebuild: key extended on 00182-00183, frozen, applied blind to 00185.
+- [x] retry: the 14 post-measurement codes retried on 00185 and kept out of the frozen key.

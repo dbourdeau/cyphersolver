@@ -225,12 +225,41 @@
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
     "fraction_read_source": "Measured across the three reading files using strictly pre-registered key.tsv (442 of 467 cipher words read without holes: 152/153 on 00182, 165/167 on 00183, 125/147 on virgin holdout 00185).",
+    "gaps": [
+      {
+        "item": "00185: 22 holes in 147 words, 14 post-measurement codes named with probable values",
+        "blocker": "workable",
+        "detail": "The glossed duplicate 00187R-00190 and the leaves 00184/00186 were deliberately left unopened and may attest them."
+      },
+      {
+        "item": "00183: one unattested code (290) and one blotted group",
+        "blocker": "workable",
+        "detail": "Other glossed leaves may attest 290."
+      },
+      {
+        "item": "No human check of the transcribed digits against the scan",
+        "blocker": "workable",
+        "detail": "Both blind readers were AI sessions."
+      }
+    ],
     "verification": [
       "matched control",
       "statistical test"
     ],
     "provenance": "contributed",
     "credits": [
+      {
+        "who": "dudout",
+        "role": "key or decipherment used",
+        "note": "key of targets/lewenhaupt1706 (Brice Dudout), extended and corrected here",
+        "date": "2026-12-16"
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "contemporary interlinear-glossed duplicate 00187R-00190 of R0000913; only 00187R (glosses 00182L and the first lines of 00182R) was viewed before the key freeze",
+        "date": "2026-12-16"
+      },
       {
         "who": "kvant",
         "role": "solution",
@@ -253,9 +282,9 @@
         "holes": 1,
         "reading_review": {
           "grade": "A",
-          "by": "Viktor Kvant (AI-assisted reading check)",
-          "date": "2026-12-15",
-          "note": "100% of legible numeric groups (511/511) decoded cleanly into coherent chancery German; single blotted group in Poloz[ko]."
+          "by": "PR review of #2481 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-16",
+          "note": "Reads as continuous German chancery prose; 0 code holes in about 153 cipher words (3 bracketed restorations); key fitted on this page, so its fit is not independent evidence."
         },
         "summary": "Lewenhaupt explains that Russian seizure of the Danzig post (including King Stanislaus's letter to Prince Wiśniowiecki) forces him to use cipher, and reports Russian forces with Cossacks, Tatars, and infantry assembling at Dünaburg with river barges to threaten Riga."
       },
@@ -273,9 +302,9 @@
         "holes": 2,
         "reading_review": {
           "grade": "A",
-          "by": "Viktor Kvant (AI-assisted reading check)",
-          "date": "2026-12-15",
-          "note": "Coherent German military report (554/555 numeric groups covered); only one unattested number code (290) and one blotted group."
+          "by": "PR review of #2481 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-16",
+          "note": "Continuous German; 2 holes in 167 words (290 unattested, one blot)."
         },
         "summary": "Lewenhaupt reports Russian regiments from Viborg filling Polish Livonia up to Pskov and Muscovites moving toward Vilnius per General Zawisza, compelling him to draw regiments into Riga once the Dvina ice clears."
       },
@@ -293,9 +322,9 @@
         "holes": 22,
         "reading_review": {
           "grade": "B",
-          "by": "Viktor Kvant (AI-assisted reading check)",
-          "date": "2026-12-15",
-          "note": "Fully coherent German prose with 481/503 consensus groups decoded by frozen key_v1.tsv; 14 unattested codes appearing only on this virgin spread are kept bracketed rather than added post-hoc."
+          "by": "PR review of #2481 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-16",
+          "note": "Read in part: 22 holes in 147 words (85.0%); frozen key applied blind; the German is coherent where it reads but nearly every sentence has a bracketed gap."
         },
         "summary": "Lewenhaupt describes pledging his own modest property to Riga burghers to outfit the Åbo County Regiment, reports Field Hetman Sapieha marching from Tilsit into Samogitia, and relates telling Prince Wiśniowiecki to declare himself publicly and strike the Muscovites like Śmigielski."
       }
