@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "1314",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "CAW-WBH I.301.8.663/2, PDF pp. 12–13, Toruń 1178, no. 1314, catalogue 6856",
       "date": "18 February 1921",
       "year": 1921,
@@ -34,7 +34,7 @@
     },
     {
       "id": "Kopp",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "NARA RG 59, 861.00, M316-041-0544, second block, digital copy RG 64, part of catalogue 669",
       "date": "22 March 1921 (sheet date only)",
       "year": 1921,
@@ -92,7 +92,7 @@
     },
     {
       "id": "91",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "NARA RG 59, 861.00, M316-041-0544, third block, no. 91, digital copy RG 64, part of catalogue 669",
       "date": "15 March 1921",
       "year": 1921,
@@ -252,7 +252,8 @@
       "OpenAI Codex",
       "Claude Opus 5.5",
       "Gemini Carbon"
-    ]
+    ],
+    "last_date": "2026-12-16"
   },
   "solution": [
     {
@@ -467,6 +468,12 @@
         "statistical test"
       ],
       "result": "worked"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "reading",
+      "what": "Retain 1314, Kopp block 2 and no. 91 as proposals alongside no. 74. Count only 785, 786 and 3064 as partial readings.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -506,7 +513,7 @@
         "doc": "1314",
         "label": "1314 · 18 February 1921 · CAW-WBH I.301.8.663/2, PDF pp. 12–13, Toruń 1178, no. 1314, catalogue 6856",
         "language": "ru",
-        "state": "read in part",
+        "state": "decoded, not read",
         "transcription": "1314/cipher.txt",
         "decryption": [
           "1314/literal.txt",
@@ -515,8 +522,8 @@
         "reading": "1314/ru.txt",
         "translation": "1314/en.txt",
         "clear_markup": "⟨⟩",
-        "summary": "The writer mentions Moscow, visas for specialists, courier baggage and horses. Several connections and a name remain uncertain.",
-        "note": "Estimated prose spans. Every bracketed word is a hole. Clear text and service material are excluded.",
+        "summary": "Proposed interpretation only. The writer mentions Moscow, visas for specialists, courier baggage and horses. Several connections and a name remain uncertain.",
+        "note": "Estimated prose spans. Every bracketed word is a hole. Clear text and service material are excluded. Excluded from the reading total.",
         "cipher_words": 58,
         "holes": 29,
         "read_share": 0.5
@@ -525,7 +532,7 @@
         "doc": "Kopp",
         "label": "Kopp · 22 March 1921 (sheet date only) · NARA RG 59, 861.00, M316-041-0544, second block, digital copy RG 64, part of catalogue 669",
         "language": "ru",
-        "state": "read in part",
+        "state": "decoded, not read",
         "transcription": "Kopp/cipher.txt",
         "decryption": [
           "Kopp/literal.txt",
@@ -534,8 +541,8 @@
         "reading": "Kopp/ru.txt",
         "translation": "Kopp/en.txt",
         "clear_markup": "⟨⟩",
-        "summary": "Work is held up. Kopp’s block mentions a bureau, a newspaper and a hospital and asks for material. The names are conjectural.",
-        "note": "Estimated prose spans. Every bracketed word is a hole. Clear text and service material are excluded.",
+        "summary": "Proposed interpretation only. Work is held up. Kopp’s block mentions a bureau, a newspaper and a hospital and asks for material. The names are conjectural.",
+        "note": "Estimated prose spans. Every bracketed word is a hole. Clear text and service material are excluded. Excluded from the reading total.",
         "cipher_words": 50,
         "holes": 38,
         "read_share": 0.24
@@ -563,7 +570,7 @@
         "doc": "91",
         "label": "91 · 15 March 1921 · NARA RG 59, 861.00, M316-041-0544, third block, no. 91, digital copy RG 64, part of catalogue 669",
         "language": "ru",
-        "state": "read in part",
+        "state": "decoded, not read",
         "transcription": "91/cipher.txt",
         "decryption": [
           "91/literal.txt",
@@ -572,8 +579,8 @@
         "reading": "91/ru.txt",
         "translation": "91/en.txt",
         "clear_markup": "⟨⟩",
-        "summary": "Kopp mentions marks and the Berlin cash office. A request for funds and a second appeal concerning travel are candidate interpretations. The encrypted names are uncertain.",
-        "note": "Both transcriptions must agree. The proposed name Софии remains a hole. The reading of the transactions and the travel appeal remains tentative.",
+        "summary": "Proposed interpretation only. Kopp mentions marks and the Berlin cash office. A request for funds and a second appeal concerning travel are candidate interpretations. The encrypted names are uncertain.",
+        "note": "Both transcriptions must agree. The proposed name Софии remains a hole. The reading of the transactions and the travel appeal remains tentative. Excluded from the reading total.",
         "cipher_words": 67,
         "holes": 50,
         "read_share": 0.253731
@@ -703,10 +710,10 @@
         "detail": "One field is missing and a few figures are faint or overwritten. No other reception is known."
       }
     ],
-    "fraction_read": 0.5149700598802395,
+    "fraction_read": 0.7169811320754716,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "172/334 estimated cipher words and figure places in the six partial readings, measured from extent.tsv and the marked Russian texts by replay.py. Clear text and service spans excluded. All brackets count as holes. No. 74 is decoded only (6/89) and excluded.",
+    "fraction_read_source": "114/159 estimated cipher words and figure places in 785, 786 and 3064, measured by replay.py from extent.tsv and the marked Russian texts. Brackets count as holes. Clear text, service spans and the proposals for 1314, Kopp block 2, 74 and 91 are excluded.",
     "validation": {
       "date": "2026-12-15",
       "model": "ru-dvp-vi",

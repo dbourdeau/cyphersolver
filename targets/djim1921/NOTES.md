@@ -7,12 +7,12 @@
 | [785 · 6722](https://cyphersolver.com/solve/6722.html) | [Cipher warning](785/ru.txt) | [Translation](785/en.txt) | 24 | 36/50 | 14 |
 | [786 · 6723](https://cyphersolver.com/solve/6723.html) | [Credit and instructions](786/ru.txt) | [Translation](786/en.txt) | 25 | 40/53 | 13 |
 | [3064 · 6872](https://cyphersolver.com/solve/6872.html) | [Foreign trade](3064/ru.txt) | [Translation](3064/en.txt) | 18 | 38/56 | 18 |
-| [1314 · 6856](https://cyphersolver.com/solve/6856.html) | [Visas and baggage](1314/ru.txt) | [Translation](1314/en.txt) | 21 | 29/58 | 29 |
-| [Kopp block 2 · part of 669](https://cyphersolver.com/solve/669.html) | [Work held up](Kopp/ru.txt) | [Translation](Kopp/en.txt) | 16 | 12/50 | 38 |
+| [1314 · 6856](https://cyphersolver.com/solve/6856.html) | [Decoded, not read](1314/ru.txt) | [Proposals](1314/en.txt) | 21 | 29/58 | 29 |
+| [Kopp block 2 · part of 669](https://cyphersolver.com/solve/669.html) | [Decoded, not read](Kopp/ru.txt) | [Proposals](Kopp/en.txt) | 16 | 12/50 | 38 |
 | [74 · 9126](https://cyphersolver.com/solve/9126.html) | [Decoded, not read](74/ru.txt) | [Proposals](74/en.txt) | 26 | 6/89 | 83 |
-| [91 · part of 669](https://cyphersolver.com/solve/669.html) | [Berlin cash office](91/ru.txt) | [Translation](91/en.txt) | 17 | 17/67 | 50 |
+| [91 · part of 669](https://cyphersolver.com/solve/669.html) | [Decoded, not read](91/ru.txt) | [Proposals](91/en.txt) | 17 | 17/67 | 50 |
 
-The six partial readings give **172/334** estimated words and figure places. Every bracketed word or number in the cipher text counts as a hole. The planned test of 91 failed. Its connected interpretation remains tentative. **No. 875 (6768) stays out, decoded, not read.** Interference left gaps in the Berlin wire of 30 December. The 29-column order failed its forecast at 1/10. Prior solution unknown.
+Only 785, 786 and 3064 are read in part. They give **114/159** estimated words and figure places (71.7%). The counts for 1314, Kopp block 2, 74 and 91 show what the key yields. Too many connections between words depend on guesses to count these four as readings. Their proposals remain available for comparison. Every bracketed word or number in the cipher text counts as a hole. The planned test of 91 failed. Its connected interpretation remains tentative. **No. 875 (6768) stays out, decoded, not read.** Interference left gaps in the Berlin wire of 30 December. The 29-column order failed its forecast at 1/10. Prior solution unknown.
 
 [One key and its evidence](key.tsv) · [All changed words](changes.tsv) · [Checks](tests/README.md) · [Prior art](PRIOR_ART.md) · [Replay](#reproduction-and-credit)
 
@@ -96,7 +96,9 @@ continuation notice gives no warrant for appending the next page.
 **15 March 1921, Kopp no. 91.** The third block on the same NARA sheet
 addresses Chicherin in Moscow. The address gives the number and date.
 The indicator appears to read *DJIM23*. The clear signature is *KOPP*.
-Catalogue 669 covers a larger file. Only these two blocks belong here.
+Of the seven wires here, only the undated Kopp block 2 and no. 91
+(block 3) belong to catalogue 669. See [targets/kopp1921](../kopp1921/)
+for the wider file and the other systems used in it.
 
 **Candidate interpretation.** Kopp may be reporting a payment in marks.
 The wording around *нынешнем … берлинской кассы … невозможно* suggests
@@ -382,9 +384,9 @@ catalogue identifications. Thanks to CAW-WBH, the Internet Archive,
 NARA, the DVP editors and the Cyphersolver contributors. The earlier
 transliteration comparison used the conventions of [Stomoniakov](../stomoniakov1921/NOTES.md)
 by Gemini 4 Carbon via tttzqw. No Stomoniakov key was used. OpenAI Codex
-recovered the table and solved 1314, the undated Kopp block and 74.
+recovered the table and decoded 1314, the undated Kopp block and 74.
 Claude Opus 5.5 transcribed doubtful fields blind and reviewed those
-three internally. Claude Opus 5.5 found the reading of no. 91. OpenAI
+three internally. Claude Opus 5.5 proposed the text of no. 91. OpenAI
 Codex made the second transcription, wrote a separate solver for the
 internal review and prepared the revised package.
 
