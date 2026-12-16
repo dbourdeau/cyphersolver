@@ -124,9 +124,13 @@ None of these lines is used on p. 216. At I.7 the edition prints « Tanta e amar
 - **Bare p. 216** (`decryption_v65p216_v2_mazzini1842.txt`): `marianasimoniluigtzappacaterinabro | ggimariafraschiccv |
   gnerri | (tutti) luga (etc.)`, 58 of 62 letters, matching Mariana Simoni, Luigi[a] Zappa, Caterina Broggi, Maria
   Fraschi[na], Gnerri, Luga[no]. « Gnerri » is the married name of Maria Fraschina (Atto Vannucci, *I martiri della libertà
-  italiana*: « Maria Fraschina, vedova Gnerri »; the clear address near vol. 65 p. 386, noted above as « Maria Fraschina
+  italiana*, 1880 printing, vol. III p. 111, in the section on the Milan imprisonments: « la Contessa Maria Fraschina,
+  vedova Gnerri, di Cremona »; Internet Archive `imartiridellali00foregoog`, leaf n120 (file _0121); the index of the
+  same volume lists « Fraschina Maria, Vedova Gnorri [OCR], III, 111 »; the clear address near vol. 65 p. 386, noted above as « Maria Fraschina
   Guerri », is from the OCR and not re-checked here). The edition was chosen for its
-  provenance, not for the fit.
+  provenance, not for the fit. It was the only printed edition opened for this step (besides the Gutenberg text of v1.0
+  and Gemini's unnamed text); it was not chosen blind, because v1.1 had already shown which readings of lines 8 and 13
+  fit p. 192 and p. 216.
 - **Held-out p. 192** (`heldout/decryption_v65p192_v2_mazzini1842.txt`): 71 of 86 = 0.826 (v1.0 60/86). 0 of 5,000 key
   shuffles and 0 of 5,000 ciphertext shuffles at seeds 20261112 and 7.
 - **Blind check** (sheet MF, `williams_blindcheck_20261215/`; key stored with its SHA-256 before the sheet went out):
