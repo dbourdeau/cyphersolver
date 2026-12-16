@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "target": "kubaniec1920",
+  "title": "General Bulak-Balakhovich crosses the border, Kubaniec radio 13, received 2 December 1920",
+  "documents": [
+    {
+      "id": "13",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH, NDWP Division II, I.301.8.664/4, PDF pp. 84 and 77, Kubaniec no. 13, L.dz. 1460",
+      "date": "2 December [1920], 14.05 (Polish reception)",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "9 OF and 0 LH as copied, probably to the intelligence staff of the Sixteenth Army",
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No interlinear or matching translation of 13 located in 664/4. The Bureau worked no. 14 and filed the Kubaniec table in I.301.8.631/1."
+      },
+      "length": {
+        "tokens": 99,
+        "distinct": 96,
+        "unit": "code groups",
+        "measured": true,
+        "file": "13.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703144208id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_664_4.pdf#page=84",
+        "corrections": 2,
+        "image_quality": "fair",
+        "notes": "Base text from p. 84. The pen copy on p. 77 repeats the same reception. Each has 98 sixes and one short field. The heading states 121 groups and the receipt 100. No conjectural digits inserted."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "superencipherment"
+    ],
+    "summary": "Kubaniec. Subtract alternating 164320 and 023461 from the six-figure groups, then read the resulting pairs in the Bureau’s Russian table.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "6",
+      "separation": "spaces"
+    },
+    "distinct_symbols": 29,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "keyword-derived",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "The Polish Cipher Bureau had the key. A contemporary reading of no. 13 may have existed. No such text found in 664/4 or in the publications searched. See PRIOR_ART.md."
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "known plaintext",
+      "cleartext context"
+    ],
+    "attack": "known plaintext",
+    "human_role": "Craig Vander Galien reviewed this reading.",
+    "models": [
+      "OpenAI Codex (transcription, table, collation, reading and tests)",
+      "Google Gemini (internal blind transcription and review)"
+    ],
+    "tools": [
+      "Python, pikepdf, Pillow and Tesseract for page screening",
+      "Cyphersolver replay and validator with the Russian Wikipedia corpus from stomoniakov1921"
+    ],
+    "first_date": "2026-12-13",
+    "last_date": "2026-12-13"
+  },
+  "solution": [
+    {
+      "date": "2026-12-13",
+      "kind": "literature search",
+      "what": "Checked the catalogue, project surveys and print for the telegram. Located accounts of the event but no matching text.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "sibling key",
+      "what": "Reconstructed pair values from the Polish Cipher Bureau’s glosses on another dispatch, no. 14 on 664/4 p. 80. The original vote misread 27 as р.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "reading",
+      "what": "Applied both starting phases and each possible single change. The best coverage gives the crossing report. The dateline and end remain defective.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "transcription",
+      "what": "Rechecked the base image against a blind internal transcription. Corrected fields 32 and 84. Compared every field with the pen copy on p. 77, including the variant ending at field 71.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "sibling key",
+      "what": "Reread the annotations for 076288 and 416930, checked the two faulty votes against p. 82 and tested the corrected table on p. 81.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "key from source",
+      "what": "Located the named Kubaniec sheet on 631/1 p. 43 after the initial reading. It confirms the additive and all 22 recovered nonzero entries. Applied its full table and marked the remaining repairs.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "what": "Compared the two witnesses with the whole of 664/4, including detached prose. No matching contemporary reading found.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "control",
+      "what": "Tested the entire base copy against random keys and refits to shuffled text. The negative control failed. The checks are retrospective.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "key_file": "key.tsv",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "The reading first came from the Polish Cipher Bureau’s glosses on radio 14 in the same file. Its separately filed table then supplied the remaining alphabet and checked the reading.",
+    "key_evidence": "I.301.8.664/4 pp. 80–82 and I.301.8.631/1 p. 43, headed Kubaniec and giving both additives.",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "decipherment with ambiguous key"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "validation": {
+      "date": "2026-12-13",
+      "model": "ru-stomoniakov-wiki",
+      "file": "validation.tsv",
+      "tokens": 289,
+      "types": 27,
+      "tokens_per_type": 10.7,
+      "score": -3.215,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -6.151,
+          "sd": 0.267,
+          "max": -5.589,
+          "z": 11.0,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -4.415,
+          "sd": 0.039,
+          "max": -4.351,
+          "z": 30.9,
+          "p": 0.1429
+        }
+      },
+      "power": -3.816,
+      "verdict": "pass",
+      "notes": "Whole typescript, with gaps and an explicit break at interference and at the broken ending. The Russian adapter uses the corpus of stomoniakov1921. Selection and phase comparison are retrospective."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "new cipher with solution",
+        "date": "2026-12-13",
+        "note": "AI-assisted collation, comparison with the archival key and partial reading of radio 13."
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "Polish Cipher Bureau, Division II. Interlinear Russian on radio 14 and the contemporary Kubaniec key in I.301.8.631/1."
+      }
+    ],
+    "fraction_read": 0.588235,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "replay.py aligns words.tsv and the marked cipher passages in 13-ru.md to the full output from 13.txt. Each supplied or repaired word and each unknown run counts as a hole. Word extent across losses is estimated.",
+    "texts": [
+      {
+        "doc": "13",
+        "label": "Kubaniec 13 · L.dz. 1460 · received 2 December [1920]",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "13.txt",
+        "decryption": "13-raw.tsv",
+        "reading": "13-ru.md",
+        "translation": "13-en.md",
+        "cipher_markup": "⟦⟧",
+        "summary": "General Bulak-Balakhovich has crossed the border with the remnants of his group. The report describes disarmament by the Poles and cites deserters.",
+        "note": "Two witnesses of one reception, counted once. Every bracketed word or unmeasurable break counts as a hole.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2212 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-14",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Russian dispatch (Bulak-Balakhovich crosses the border, disarmament by the Poles) reads as sentences where decoded; 30 of 49 replay words exact (58.8% of 51 cipher words); replay and validation (score -3.215 vs random max -5.589) reproduce; the page 84 groups agree with 13.txt; 41% of the words carry repairs and the phase choice (276 vs 275 positions) is retrospective. B (read in part)."
+        },
+        "cipher_words": 51,
+        "holes": 21,
+        "read_share": 0.588235
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Address, date and report number",
+        "blocker": "needs-physical-access",
+        "detail": "The two witnesses share damaged wording and neither supplies a reliable day. A separate reception or original could settle it."
+      },
+      {
+        "item": "Crossing and second disarmament clause",
+        "blocker": "too-short",
+        "detail": "The two copies share defective groups. The pen version improves field 71 but does not settle the nearby wording."
+      },
+      {
+        "item": "After артснаб and final title",
+        "blocker": "needs-physical-access",
+        "detail": "Both have the same five-figure field, interference notice and abrupt ending. The lost extent is unknown."
+      }
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+T1/T2 p366 four: MATTIEPROM / ISED|5|TO|5|B|5| / MY|5|WIFE|555|
+T1/T2 p366 two: ?NIIT????? / T??Y|5|I?|5|?|5| / ?D|5|?T??|555|
+T1/T2 p369 four: BACCO|555|
+T1/T2 p369 two: ?N???|555|
+T3 groups per variant: 11
+T3 11 four V/R/L=111 doubt-mask (0, 0, 0, 0) ZADT 5 DTZDADD 555 
+T3 11 four V/R/L=111 doubt-mask (0, 0, 0, 1) ZADT 5 DTZDAAD 555 
+T3 11 four V/R/L=111 doubt-mask (0, 0, 1, 0) ZADA 5 DTZDADD 555 
+T3 11 four V/R/L=111 doubt-mask (0, 0, 1, 1) ZADA 5 DTZDAAD 555 
+T3 11 four V/R/L=111 doubt-mask (0, 1, 0, 0) ZADT 5 DTZDADD 555 
+T3 11 four V/R/L=111 doubt-mask (0, 1, 0, 1) ZADT 5 DTZDAAD 555 
+T3 11 four V/R/L=111 doubt-mask (0, 1, 1, 0) ZADA 5 DTZDADD 555 
+T3 11 four V/R/L=111 doubt-mask (0, 1, 1, 1) ZADA 5 DTZDAAD 555 
+T3 11 four V/R/L=111 doubt-mask (1, 0, 0, 0) ZADT 5 DTZDADD 555 
+T3 11 four V/R/L=111 doubt-mask (1, 0, 0, 1) ZADT 5 DTZDAAD 555 
+T3 11 four V/R/L=111 doubt-mask (1, 0, 1, 0) ZADA 5 DTZDADD 555 
+T3 11 four V/R/L=111 doubt-mask (1, 0, 1, 1) ZADA 5 DTZDAAD 555 
+T3 11 four V/R/L=111 doubt-mask (1, 1, 0, 0) ZADT 5 DTZDADD 555 
+T3 11 four V/R/L=111 doubt-mask (1, 1, 0, 1) ZADT 5 DTZDAAD 555 
+T3 11 four V/R/L=111 doubt-mask (1, 1, 1, 0) ZADA 5 DTZDADD 555 
+T3 11 four V/R/L=111 doubt-mask (1, 1, 1, 1) ZADA 5 DTZDAAD 555 
+T3 11 four V/R/L=222 doubt-mask (0, 0, 0, 0) &NYI 5 YI&YNYY 555 
+T3 11 four V/R/L=222 doubt-mask (0, 0, 0, 1) &NYI 5 YI&YNNY 555 
+T3 11 four V/R/L=222 doubt-mask (0, 0, 1, 0) &NYN 5 YI&YNYY 555 
+T3 11 four V/R/L=222 doubt-mask (0, 0, 1, 1) &NYN 5 YI&YNNY 555 
+T3 11 four V/R/L=222 doubt-mask (0, 1, 0, 0) &NYI 5 YI&YNYY 555 
+T3 11 four V/R/L=222 doubt-mask (0, 1, 0, 1) &NYI 5 YI&YNNY 555 
+T3 11 four V/R/L=222 doubt-mask (0, 1, 1, 0) &NYN 5 YI&YNYY 555 
+T3 11 four V/R/L=222 doubt-mask (0, 1, 1, 1) &NYN 5 YI&YNNY 555 
+T3 11 four V/R/L=222 doubt-mask (1, 0, 0, 0) &NYI 5 YI&YNYY 555 
+T3 perfect readings: 160
+--- T3 restricted to assignments where the three shapes get different digits (four) or where | is merged with \ or / (two-shape reading)
+T3inj 5 four V/R/L=132 (0, 1, 0, 1) ?AUI 5 ????EE? 555 
+T3inj 5 four V/R/L=132 (0, 1, 1, 1) ?AUE 5 ????EE? 555 
+T3inj 5 four V/R/L=132 (1, 1, 0, 1) ?AUI 5 ????EE? 555 
+T3inj 5 four V/R/L=132 (1, 1, 1, 1) ?AUE 5 ????EE? 555 
+T3inj 5 four V/R/L=241 (0, 1, 0, 1) ?NLT 5 ????OO? 555 
+T3inj 5 four V/R/L=241 (0, 1, 1, 1) ?NLO 5 ????OO? 555 
+T3inj 5 four V/R/L=241 (1, 1, 0, 1) ?NLT 5 ????OO? 555 
+T3inj 5 four V/R/L=241 (1, 1, 1, 1) ?NLO 5 ????OO? 555 
+T3inj 4 four V/R/L=132 (0, 0, 0, 1) ?A?I 5 ????EE? 555 
+T3inj 4 four V/R/L=132 (0, 0, 1, 1) ?A?E 5 ????EE? 555 
+T3inj 4 four V/R/L=132 (0, 1, 0, 0) ?AUI 5 ????E?? 555 
+T3inj 4 four V/R/L=132 (0, 1, 1, 0) ?AUE 5 ????E?? 555 
+T3two-shape 11 two V/R/L=112 (0, 0, 0, 0) MNCT 5 YIQUORS 555 
+T3two-shape 11 two V/R/L=112 (0, 0, 0, 1) MNCT 5 YIQUOOS 555 
+T3two-shape 11 two V/R/L=112 (0, 0, 1, 0) MNCO 5 YIQUORS 555 
+T3two-shape 11 two V/R/L=112 (0, 0, 1, 1) MNCO 5 YIQUOOS 555 
+T3two-shape 11 two V/R/L=112 (0, 1, 0, 0) MNLT 5 YIQUORS 555 
+T3two-shape 11 two V/R/L=112 (0, 1, 0, 1) MNLT 5 YIQUOOS 555 
+T3two-shape 11 two V/R/L=112 (0, 1, 1, 0) MNLO 5 YIQUORS 555 
+T3two-shape 11 two V/R/L=112 (0, 1, 1, 1) MNLO 5 YIQUOOS 555 
+T3two-shape 11 two V/R/L=112 (1, 0, 0, 0) WNCT 5 YIQUORS 555 
+T3two-shape 11 two V/R/L=112 (1, 0, 0, 1) WNCT 5 YIQUOOS 555 
+T3two-shape 11 two V/R/L=112 (1, 0, 1, 0) WNCO 5 YIQUORS 555 
+T3two-shape 11 two V/R/L=112 (1, 0, 1, 1) WNCO 5 YIQUOOS 555 
+T3two-shape 11 two V/R/L=112 (1, 1, 0, 0) WNLT 5 YIQUORS 555 
+T3two-shape 11 two V/R/L=112 (1, 1, 0, 1) WNLT 5 YIQUOOS 555 
+T3two-shape 11 two V/R/L=112 (1, 1, 1, 0) WNLO 5 YIQUORS 555 
+T3two-shape 11 two V/R/L=112 (1, 1, 1, 1) WNLO 5 YIQUOOS 555 
+--- English check of T3 with / = 1 and both \ and | = 2 (assignment V/R/L = 212), two-element code
+T3 reading / = 1, \ and | = 2: (0, 0, 0, 0) MALT 5 LIQUORS 555 
+T3 reading / = 1, \ and | = 2: (0, 0, 1, 1) MALO 5 LIQUOOS 555 

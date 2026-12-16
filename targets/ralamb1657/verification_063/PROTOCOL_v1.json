@@ -1,0 +1,18 @@
+{
+  "name": "ralamb1657 bare letter images 63-64 (Silistria, 1/11 May 1657) out-of-sample test of existing 2026-11-06 key",
+  "manifest": "MANIFEST_v1.sha256",
+  "key": "key_v1.tsv",
+  "holdout": "holdout_063.txt",
+  "lexicon": "../../karl12_1706_rehnskiold/verification/lexicon_sv_v1.txt",
+  "metric": "lex",
+  "min_word": 4,
+  "min_groups": 2,
+  "threshold": 0.45,
+  "margin": 0.2,
+  "controls": 200,
+  "seed": 1657,
+  "result": "RESULT_v1.json",
+  "timestamp": {
+    "rfc3161": "MANIFEST_v1.sha256.tsr"
+  }
+}

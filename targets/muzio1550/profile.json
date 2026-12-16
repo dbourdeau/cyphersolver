@@ -63,7 +63,7 @@
         "source": "An early hand, not Muzio's: seven letters over cipher line C8 on c. 5r, and a decipherment of the c. 5v passage in the left margin. Date of the hand not established."
       },
       "length": {
-        "tokens": 339,
+        "tokens": 340,
         "distinct": 39,
         "unit": "symbols",
         "measured": false,
@@ -265,6 +265,15 @@
       ],
       "what": "Statistical validation (docs/_validate.py): 849 tokens, 37 types, it-cinquecento order 4: reading -1.882 per letter; random keys -4.679 (z 8.8); key annealed onto shuffled ciphertext best -3.187 (mean -3.194, z 203.7); annealer on the real text -1.882. Verdict: pass.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "verification",
+      "technique": [
+        "manual reconstruction"
+      ],
+      "what": "Issue #2369: C1-C9 of c. 5r compared with transcription_c5.txt. Two scan-confirmed changes applied (crops of C9 and C5 on the Estense IIIF image, 15 Dec 2026, one AI reader): a cross (r) between FF and y on C9, so raffredato without a restored letter, and the divider on C5 moved from between the second I and 4 to after the first I. decryption_c5, units_c5 and counts_c5 regenerated (340 units, 328 read by the key, 96.47%); no key value and nothing on c. 3r changed (issue #2369, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader)",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -348,6 +357,13 @@
         "note": "lead row 17 of research/dudout_leads_2026-10-29/candidates.json, merged as catalogue 1564 on 29 Oct 2026; the folder's documents are in that lead (credit for the lead's finder, issue #969)",
         "date": "2026-10-29",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/969"
+      },
+      {
+        "who": "vandergalien",
+        "role": "verification",
+        "note": "with Gemini (transcription) and OpenAI Codex (image check) as AI tools under his direction, all model work internal; he reports having reviewed the check: C1-C9 of c. 5r compared with the transcription: a cross missing on C9 (raffredato) and a divider moved on C5; both confirmed on the scan and applied; no key values changed",
+        "date": "2026-12-14",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2369"
       }
     ],
     "gaps": [

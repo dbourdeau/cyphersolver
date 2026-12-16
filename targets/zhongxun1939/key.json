@@ -1,0 +1,8 @@
+{
+  "source": "the printed keys of the training text, as transcribed in transcription.txt (KEY lines)",
+  "arithmetic": "digit by digit, no carry and no borrow (加法逢十不進，減法借位不還)",
+  "M1": {"name": "直線加減法固定式", "底碼": "82495", "rule": "key digits run on cyclically and are added to the code digits; the receiver subtracts. Alternating form: segments of the key length are added and subtracted in turn"},
+  "M2": {"name": "直線加減法連環式", "暗碼": "6937", "rule": "first code + 暗碼; every later code + the previous plain code"},
+  "M3": {"name": "文體加減法", "text": "萬里赴戎機", "底碼": "5502 6849 6384 2051 2894", "rule": "the agreed text's codes added cyclically code by code"},
+  "M4": {"name": "複式對照法", "明": "0123456789", "rows": ["2561793804", "4783915026", "7016248359", "1450682793", "6905137248"], "rule": "each digit of the code through the next row in turn, cycling over the five rows"}
+}

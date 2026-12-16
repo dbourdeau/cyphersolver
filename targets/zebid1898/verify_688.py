@@ -86,7 +86,7 @@ def main() -> int:
     expected_fr = round((tot_w - tot_h) / tot_w, 4)
     assert abs(prof["outcome"]["fraction_read"] - expected_fr) < 1e-6, f"Whole-target outcome.fraction_read mismatch: {prof['outcome']['fraction_read']} != {expected_fr}"
     assert prof["outcome"]["fraction_read_unit"] == "words", "fraction_read_unit must be 'words'"
-    assert prof["outcome"]["codes_open"]["open"] == 2, f"Distinct open symbol count mismatch: {prof['outcome']['codes_open']['open']} != 2"
+    assert prof["outcome"]["codes_open"]["open"] == 1, f"Distinct open symbol count mismatch: {prof['outcome']['codes_open']['open']} != 1"
     print(f"  [PASS] reading.md word/hole parity ({tot_w - tot_h}/{tot_w} = {prof['outcome']['fraction_read']:.4f} words) & distinct codes_open.open ({prof['outcome']['codes_open']['open']}) verified.")
 
     rj = json.loads((HERE / "replay.json").read_text(encoding="utf-8"))

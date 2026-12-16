@@ -190,6 +190,15 @@
    "kind": "verification",
    "what": "Maintainer review (round 20): replayed the frozen test (python3 -I mesure_a2.py ...): score 0.8870, best control 0.5538, gap 0.3332, VERDICT VALIDE; the four frozen input hashes and the note hash (e71767b7...) match; the DigiCert reply carries the same digest and 7 Dec 2026 09:44:48 GMT. Sampled both readings as sentences: coherent, grade B stands. Not checked: the images, the gloss transcription against the page, the timing of the run relative to the stamp.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "First eight cipher rows (r01-r08) compared with a112.tsv, the decode table and decryption_v4.txt: the eight literal rows reproduced here; his shape remarks (b/h at r03, the open sign at r05, h at r06, the divider at r08) and the 304-entry count not checked; no change (issue #2371, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -299,6 +308,13 @@
     "role": "transcription",
     "note": "Document found in BnF fr. 15952, cipher and gloss transcribed, key rebuilt and validated by a pre-registered measurement, both letters read and translated, by Claude agents (Anthropic; one API run for proposals) run by Brice Dudout. Brice Dudout checked 16 sign shapes on a review sheet. Images: Gallica, linked only.",
     "date": "2026-12-07"
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: eight cipher rows compared with the transcription, decode table and decryption_v4.txt; no change",
+    "date": "2026-12-15",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2371"
    }
   ],
   "gaps": [

@@ -1,0 +1,122 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+B37/23	ma re sä mo bi my bi na vu wo bi	rasaoloqaeno	ras[p]oloqaeno	marked
+B37/50	bu vu ma ba hi sä ru	deritsqk	der[qa]itsqk,	marked
+B37/59	ke	{ke}	[s]	marked
+B37/60	vu ma re be ba	erami	################	unread
+B37/93	sa vu hi äm ma vu	petqere	[qc]etqere	marked
+B37/99	sa vu hi äm ma vu	petqere	[qc]etqere,	marked
+B37/109	sa vu hi äm ma vu	petqere	[qc]etqere	marked
+B37/135	lu ka re wo bi my ku ma lu bu ba bi bi	wwanolqrrwdioo	#############	unread
+B37/151	go vu vu wo bi pi bi ma li vo bi be	peenogorqu{vo}om	pe###########	unread
+B37/166	be vu ke ru de	me{ke}qkc	me[s]qkc	marked
+B37/171	wo wi bu ba hi	nudit	#####	unread
+no1/11	go ru hi wo mo si üv re za	pqktnadqsat	pqktnad[c]at[qr].	marked
+no1/20	ho pa sa by ne	kop{by}qk	kop[i]qk	marked
+no1/38	bi pa or	oos	#####	unread
+no1/43	va re sä za dy	qcast{dy}	qcast[i]	marked
+no1/73	ty po sä za ma bi or hi	mestrost	mest[n]ost[qr]	marked
+no1/84	bi go po vi mo üv da ba	operaqsii	opera[c][i]i	marked
+no1/92	so re	ba	#####	unread
+no1/99	or bi bi hi lu vu za or hi ka vu za sä hi or hi ka wi vu hi	sootwetstwetststwuet	sootwetstw[etst]##wuet.	unread
+no1/135	pa	o	#	unread
+no1/136	wo mo ko si va ka	naqcdqcw	naqcd[i]w	marked
+no1/149	pa pa	oo	##	unread
+no1/158	ar mo ba de lu	zaicw	za[qi]c[e]w.	marked
+no1/163	bu ka mo si üv mo hi	dwadqsat	dwad[c]at[qr]	marked
+no1/181	or av uh wo mo bu de mo za	s{av}{uh}nadcat	###nadcat[qr]	unread
+no1/195	pa	o	#	unread
+no1/196	sä hi mu bu vu wo da üv mo	st{mu}deniqsa	st[u]deni[c]a.	marked
+A103b/1	lü	{lü}	#######	no-value
+A103b/12	sa pu za ku	p{pu}tqr	p[qk]tqr	marked
+A103b/29	ty mo pa	mao	ma[qk]	marked
+A103b/40	wo vu ty vu bi my vu wo ca pa	nemeolenno	neme[d]lenno	marked
+A103b/63	ma chu ka wo äm we	ruwnqeh	ru[qc]nqeh	marked
+A103b/76	mo sä za le ru so öi ba go pa bu sä lu da my ku	astzqkbkipodswilqr	#######################	unread
+A103b/108	öi	k	#########	unread
+no16/1	vi re hi re vi ty	ratarm	[rad]arm	marked
+no16/7	sa ne za ca re si üv re za ri	pqktnadqsatqr	pqktnad[c]at[qr].	marked
+no16/42	bu bi ba bi üv ri bu ka bi vu hi bi za ba vu wo mo re bi ma wi sä ku	doioqsqrdwoetotienaaorusqr	#######################	unread
+no16/86	ka vu ma sä hi	werst	werst[qe]	marked
+no16/91	go mo vu ha go	paepp	#####	unread
+no16/108	bu chu ma ka wi ma lu	durwurw	############	unread
+no16/128	za vi da si üv re za ri	tridqsatqr	trid[c]atqr,	marked
+no16/151	ko po ga su vi po	qcepqere	qce[t]qere,	marked
+no16/190	sa re za ri	patqr	p[qk]tqr.	marked
+no16/194	za pa ko öi lu	toqckw	toqck[a].	marked
+no16/199	ca lu my ba va ba da cha pa	nwliqciigo	##########################################	unread
+no16/241	ca sä ty po vi	nsmer	[no]mer	marked
+no16/263	si lu re bu po	dwade	#############	unread
+no16/300	ca pa lä fi	nol{fi}	nol[qr].	marked
+no16/311	sa po	pe	###########.	unread
+no4/7	pa ma vu vu da sä sa	oreeisp	################	unread
+no4/23	sä lä	sl	#######################################	unread
+no4/62	vv	{vv}	#####	no-value
+no4/86	ma pa ca ru hi ku	ronqktqr	[obo]ronqktqr	marked
+no4/92	lä da ca da ök	lini{ök}	lini[qu]	marked
+no4/97	ma bi vi ma vu ar ba ca ma	rorrezinr	#########	unread
+no4/106	av	{av}	###	no-value
+no4/109	hi da ka ca da öi	tiwnik	[pro]tiwnik	marked
+no4/115	mo go vu ma vu	apere	################	unread
+no4/131	hä	{hä}	[s]	marked
+no4/132	chu hi ma me	utr{me}	utr[a]	marked
+no4/136	hi vi da bu üv re hi ku	tridqsatqr	trid[c]atqr	marked
+no4/147	go vu ma vu da hi da	pereiti	pere[qi]ti	marked
+no4/155	ca me sä hi chu go lä vu ca da vu	n{me}stuplenie	n[a]stuplenie	marked
+no4/166	bu la ru	d{la}qk	d[l]qk	marked
+no4/169	pa lu lä ma bu vu ca da ru	owlrdeniqk	owl[a]deniqk	marked
+no4/178	mä me da pa ca	{mä}{me}ion	[ra][qi]on[om]	marked
+no4/183	bu co	d{co}	d#	unread
+no4/185	di po lä da va re no äm	beliqca{no}qe	beliqca[n]qe	marked
+no4/193	dy da ho chu lä da ko ba	{dy}ikuliqci	[m]ikuliqci	marked
+no4/201	wo po pi pa ca da ka ba	negoniwi	negoni[qc]i	marked
+no4/209	ru ma ha da my po vi da ba sä öi pa da	qkrpileriiskoi	[art]i[l]leri[qi]sko[qi]	marked
+no4/228	pr	{pr}	#############	no-value
+no4/241	sa mo ka bu da ka	pawdiw	###############	unread
+no4/256	mq	{mq}	##########################################################################################	no-value
+no4/346	bu vu sä ru hi bä	desqkt{bä}	desqkt[i]	marked
+no4/352	va sä bi lu	qcsow	qc[a]sow	marked
+no4/367	go vu ma vu da hi da	pereiti	pere[qi]ti	marked
+no4/375	ca mo sä hi chu vo lä vu wo da po	nastu{vo}lenie	nastu[p]lenie	marked
+no4/386	de vu lä ku öe	celqr{öe}	celqr[qu]	marked
+no4/391	ho pa ty di ma da ma chu	kombriru	kombri[g]u	marked
+no4/471	po ka lä mo bu vu wo da vu	ewladenie	[o]wladenie	marked
+no4/523	cha my chu ga bi da	glupoi	glu[h]o[qi]	marked
+no4/532	ra	{ra}	###############################	no-value
+no4/579	po wo po vi cha da ko wo gu li	energiqcn{gu}qu	[qd]nergiqcn[u]qu	marked
+no4/598	wo mo sä	nas	#####################	unread
+no4/641	ca sä za chu go lä vu ca ba vu	nstuplenie	n[a]stuplenie	marked
+no4/651	za ma vu di chu li ta vu po	trebuqu{ta}ee	trebuqu[qt]ee	marked
+no4/670	ca go vi ne na vu ca da vu	nprqkqaenie	n[a]prqkqaeni[qk]	marked
+no4/683	vu wo vu ma cha da ba	energii	[qd]nergii.	marked
+no4/695	co mo sä hi chu go my vu ca da vu	{co}astuplenie	[n]astupleni[qk]	marked
+no4/718	pa bu ca pa ka mo vu ty vu ca wo äm ty	odnowaemennqem	odnow[r]emennqem	marked
+no4/745	wo ma sä hi chu öo lä vu ca da vu	nrstu{öo}lenie	n[a]stu[p]lenie	marked
+no4/759	bu mo bu vu hi	dadet	dad[u]t	marked
+no4/764	go ma la hi da ka cu du öi io	pr{la}tiw{cu}{du}k{io}	pr[o]tiw[niku]	marked
+no15/1	do re fa za mo ar re sa wi	iaqstazapu	[n]aqstazapu.	marked
+no15/20	si lu re si üv re za ri	dwadqsatqr	dwad[c]atqr	marked
+no15/66	go ne za si po or ne za	pqktdesqkt	pqkt[qr]desqkt	marked
+no15/74	sä vu si vy ty pa da	sed{vy}moi	sed[qr]mo[qi]	marked
+no15/93	my da wo ba öh	lini{öh}	lini[qu]	marked
+no15/98	op a le ne ca	{op}{a}zqkn	[ko]zqkn[qe]	marked
+no15/103	ar sa ra	zp{ra}	zp[t]	marked
+no15/112	po lu cha vi chu sa go da	ewgruppi	[s]ewgrupp[oqi]	marked
+no15/121	or lu da lä ni	swilf	[swilqe]	marked
+no15/126	sä ho pa so re ko	skobaqc	#######	unread
+no15/145	ra	{ra}	################	no-value
+no15/186	mo vi za po cha pa wo ri	artegonqr	art[o]gonqr	marked
+no15/194	vi re da pa wo po	raione	ra[qi]one	marked
+no15/225	wa pa lä ri	{wa}olqr	[n]olqr	marked
+no15/238	si po lu ne za ri or pa ra	dewqktqrso{ra}	dewqktqrso[t]	marked
+no15/247	si lu re si üv re za ri	dwadqsatqr	dwad[c]atqr	marked
+no15/258	ra da vi po	{ra}ire	[t]ire	marked
+no17/11	hi ma ba üv mo za pa pi bi	triqsatogo	tri[dc]atogo	marked
+no17/21	ty re re	maa	ma[qk].	marked
+no17/43	ur ko mo sä za ho vu	{ur}qcastke	[u]qcastke	marked
+no17/50	de da ka da le ba ba	ciwizii	[d]iwizii	marked
+no17/77	vo go my ku	{vo}plqr	[no]lqr	marked
+no17/90	ko po sa su ma po	qcepqere	qce[t]qere	marked
+no17/122	vu mo wo pu za äm wo sä ho ba da	ean{pu}tqenskii	#######nski[qi],	unread
+no17/134	ma pa vu wo so pa ty	roenbom	[w]oen[k]om	marked
+no17/141	sä	s	######.	unread

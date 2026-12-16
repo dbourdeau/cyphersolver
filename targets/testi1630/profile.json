@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "testi1630",
- "title": "Francesco I d'Este, countersigned Fulvio Testi, to Ottavio Bolognesi, 1630-1636 (catalogue 1567): cipher of seven letters read, c. 13r in part, five letters unread",
+ "title": "Francesco I d’Este correspondence, catalogue 1567. Bolognesi, Forni and Ottonelli cipher passages, 1630–1647",
  "documents": [
   {
    "id": "c7r",
@@ -343,13 +343,75 @@
     "notes": "Three-line cipher postscript with word gaps; one pass, after the measure."
    },
    "pages": 1
+  },
+  {
+   "id": "f4",
+   "read": "read in part",
+   "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera F, Francesco I, duca di Modena, c. 4r",
+   "date": "25 October 1642",
+   "year": 1642,
+   "country": "Italy",
+   "route": "Modena -> Francesco Ottonelli",
+   "language": "Italian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the examined leaves."
+   },
+   "length": {
+    "tokens": 123,
+    "unit": "symbols",
+    "measured": true,
+    "file": "ottonelli/transcription-1642.txt",
+    "distinct": 26
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Estense IIIF, 25 percent, see ottonelli/README.md",
+    "image_quality": "good",
+    "notes": "Pairing reconstructed with one three-digit group. See the recorded alternatives."
+   },
+   "pages": 1
+  },
+  {
+   "id": "f5",
+   "read": "read in part",
+   "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera F, Francesco I, duca di Modena, c. 5r",
+   "date": "25 May 1647",
+   "year": 1647,
+   "country": "Italy",
+   "route": "Modena -> Francesco Ottonelli",
+   "language": "Italian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the examined leaves."
+   },
+   "length": {
+    "tokens": 55,
+    "unit": "symbols",
+    "measured": true,
+    "file": "ottonelli/transcription-1647.txt",
+    "distinct": 22
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Estense IIIF, 25 percent, see ottonelli/README.md",
+    "image_quality": "good",
+    "notes": "Pairing reconstructed with one three-digit group. See the recorded alternatives."
+   },
+   "pages": 1
   }
  ],
  "system": {
   "types": [
    "monoalphabetic"
   ],
-  "summary": "Simple substitution of Italian: 20 signs for the 20 letters a b c d e f g h i l m n o p q r s t u/v z. No word breaks, nulls, homophones or code groups in any page read. The same table in 1630 and 1636; the letters to Forni use another.",
+  "summary": "The Bolognesi letters use a simple substitution with 20 signs in 1630 and 1636. The Forni letters have a separate homophonic key. The two Ottonelli letters use numerical groups with homophones and possible padding.",
   "symbol_kind": "symbols",
   "distinct_symbols": 20,
   "diacritics": {
@@ -494,6 +556,19 @@
    "kind": "verification",
    "what": "Preregistered held-out test on all the cipher of c. 53r (566 signs, two blind passes): lexical coverage with Doglio's Testi letters as lexicon, car 0.884 against the best of 200 permuted keys 0.422 (margin 0.462); thresholds 0.85 and +0.30 met. c. 72r then decoded (dudout/forni/MEASURE.txt).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "crib",
+   "technique": ["crib testing", "repeat/pattern analysis"],
+   "what": "Ottonelli letters only. Paired digits from adjacent prose, recurring Italian words and the open oval. Retained the conflicts in the three 1642 passages.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "verification",
+   "what": "Retrospective comparison of 576 assignments for 20 and 2u per letter. See ottonelli/ovals.py. No held-out score.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -501,7 +576,7 @@
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "first_break": false,
-  "method_basis": "Key built by aligning the cipher of c. 23r with c. 22, a later clear copy in the same file; not by cryptanalysis. Tested on held-out c. 13r against c. 15r.",
+  "method_basis": "Bolognesi only, c. 23r aligned to the later clear copy c. 22 and tested on c. 13r against c. 15r. Forni uses the rendering on c. 54r with a separate test on c. 53r. The partial Ottonelli numerical key comes from Italian cribs suggested by adjoining clear text and repetitions within the same two letters. Both letters informed the key. Neither was held out.",
   "contribution": [
    "transcription",
    "key recovered",
@@ -509,7 +584,7 @@
   ],
   "fraction_read": 0.7,
   "fraction_read_method": "estimated",
-  "fraction_read_source": "The historical target-wide estimate covers seven Bolognesi letters and eight lines of c. 13r (4,860 sign positions) and predates the Forni work. It is retained provisionally because the unread material lacks a full count. The three Forni leaves separately contain 243 secure words of 271 (89.7%).",
+  "fraction_read_source": "0.7 is the original November estimate for the folder before the Forni and Ottonelli readings. Its basis was seven Bolognesi letters and eight lines of c. 13r (4,860 sign positions). A revised overall share is unknown because some passages lack full counts. Separate secure word counts are 243/271 for Forni, 19/35 for Ottonelli 1642 and 9/14 for Ottonelli 1647 (ottonelli/words.txt, one word per opaque group). These word counts cannot be pooled with the sign estimate.",
   "verification": [
    "independent clear copy",
    "independent verification",
@@ -566,6 +641,12 @@
     "role": "solution",
     "note": "Forni cipher (cc. 53, 54, 72): key from c. 54r, preregistered held-out test on c. 53r (0.884 vs 0.422), the three letters read; see dudout/forni/README.md",
     "date": "2026-11-17"
+   },
+   {
+    "who": "minimumnz",
+    "role": "solution",
+    "note": "Ottonelli cc. 4–6, numerical key and partial readings with OpenAI Codex GPT-6. May dateline and docket.",
+    "date": "2026-12-13"
    }
   ],
   "gaps": [
@@ -575,9 +656,9 @@
     "detail": "The images are good and c. 15 covers them, so this is a transcription job."
    },
    {
-    "item": "c. 4 (25 Oct 1642) and cc. 5-6 (25 Oct 1647), to Francesco Ottonelli, Lettera F, Francesco I, duca di Modena",
-    "blocker": "not-attempted",
-    "detail": "Digits and letters, not this system by eye."
+    "item": "c. 4 (25 Oct 1642) and cc. 5-6 (25 May 1647), to Francesco Ottonelli, Lettera F, Francesco I, duca di Modena",
+    "blocker": "too-short",
+    "detail": "Ottonelli numerical key recovered in part. Open groups include 51, the proposed 600 and the underlined 176. See ottonelli/README.md."
    },
    {
     "item": "Doubtful words [?compiamo], [?roliet], [?coni], [?prometterci]",
@@ -805,13 +886,47 @@
     "read_share": 0.75,
     "summary": "Forni is to report His Highness's mind in detail, using the cipher where needed.",
     "note": "12/16 secure words; 16/16 including probable readings. Decoded after the test. The reading file includes the translation."
+   },
+   {
+    "doc": "f4",
+    "label": "c. 4r, 25 October 1642 (Ottonelli)",
+    "transcription": "ottonelli/transcription-1642.txt",
+    "decryption": "ottonelli/decryption-1642.txt",
+    "reading": "ottonelli/reading-1642.md",
+    "translation": "ottonelli/translation-1642.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.543,
+    "summary": "The clergy and an agreement with Parma. A later passage mentions a negotiation in trouble.",
+    "note": "Conservative estimate counting each opaque group as a word. Cipher only. Separate key in ottonelli/key.tsv."
+   },
+   {
+    "doc": "f5",
+    "label": "c. 5r, 25 May 1647 (Ottonelli)",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2036 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-14",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read reading-1647.md/translation-1647.md as Italian sentences framed by clear text; dateline 'li 25 Mag. 1647' checked on c. 5r by IIIF; replay reproduces 9 of 14 words, 55 groups. Key built from cribs inside the same letters, no held-out test; short."
+    },
+    "transcription": "ottonelli/transcription-1647.txt",
+    "decryption": "ottonelli/decryption-1647.txt",
+    "reading": "ottonelli/reading-1647.md",
+    "translation": "ottonelli/translation-1647.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.643,
+    "summary": "Two earlier letters were sent by special messenger. The person or institution at 176 is unresolved.",
+    "note": "Conservative estimate counting each opaque group as a word. Cipher only. Separate key in ottonelli/key.tsv."
    }
   ],
-  "key_file": "key.tsv",
+  "key_file": ["key.tsv", "dudout/forni/key_forni.tsv", "ottonelli/key.tsv"],
   "validation": {
    "date": "2026-11-03",
    "verdict": "not applicable",
-   "notes": "The key was tested in the target's own held-out test (c. 13r, 289 sign positions, against the clear copy c. 15r: 286/289 visual, 232/289 machine with no language; 100-200 shuffled tables at best 43.6%). The n-gram validator was not run."
+   "notes": "The Bolognesi key alone was tested in this held-out test (c. 13r, 289 sign positions, against the clear copy c. 15r: 286/289 visual, 232/289 machine with no language; 100-200 shuffled tables at best 43.6%). The n-gram validator was not run."
   }
  }
 }

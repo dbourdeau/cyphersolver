@@ -95,6 +95,12 @@
    "kind": "verification",
    "what": "Transcription checked against the fifteen IACR photographs.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "what": "Issue #2183 (Luxia): String A position 13 read O, not S, on bar 13.1; we enlarged line 2 of images/13.1.jpg and agree (only this bar was reopened). readings.py gets four variants with A[12] = O; with H = ..DBY the strings are 24 of 26 letters at exactly ten (21 as published, 22 with H = ..DBY alone, 23 with A[12] = O alone). Three further IACR photographs (5.2, 6.1, 8.1) and the Tao v. Citibank citation recorded; the logo dating, the 12.1 header and the Enigma-K remark were withdrawn by the contributor and are not recorded.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -103,6 +109,15 @@
   "verification": [
    "historical consistency"
   ],
-  "notes": "Two independent lines (statistics, object dating) agree."
+  "notes": "Two independent lines (statistics, object dating) agree.",
+  "credits": [
+   {
+    "who": "luxia",
+    "role": "verification",
+    "note": "Re-read bar 13.1: String A position 13 is O, not S (we confirmed on the enlarged photograph); listed both readings of H and three further IACR photographs; with AI tools under his direction. Credited by his chosen name.",
+    "date": "2026-12-15",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2183"
+   }
+  ]
  }
 }
