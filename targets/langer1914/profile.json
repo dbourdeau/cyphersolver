@@ -1,0 +1,182 @@
+{
+ "schema_version": 1,
+ "target": "langer1914",
+ "title": "Cipher postcard to Mrs. Emil Langer, Vágújhely 13 May 1914 (catalogue 5504): read, West Slovak in a 20-sign substitution",
+ "documents": [
+  {
+   "id": "5504",
+   "read": "read",
+   "shelfmark": "Private collection of István Simon; published by Benedek Láng, kripto.blog.hu, 13 July 2016 (image keplap.jpg)",
+   "date": "1914-05-13 (postmark VÁGÚJHELY 14 MÁJ 13)",
+   "year": 1914,
+   "country": "Hungary (now Slovakia)",
+   "route": "Vágújhely (Nové Mesto nad Váhom) to Mrs. Emil Langer, Szelec, post Vágváralja",
+   "language": "Slovak",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 347,
+    "distinct": 20,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://m.blog.hu/kr/kripto/image/keplap.jpg",
+    "notes": "13 lines transcribed by Google Gemini, checked line by line against the scan by Anthropic Claude; six deciding places read blind by William L. L. Williams V on sheet LG (check item right). Two signs hidden by ink blots. Accents and carons over some signs not transcribed."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Each of 20 letters has one invented sign (digits, bars and letter-like shapes); the writer adds the Slovak accents and carons over the signs. No word spaces; commas and full stops in clear.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 20,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "Láng (2016) published the card as unsolved; his post and its five comments give a sign list and no reading (PRIOR_ART.md)."
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "William L. L. Williams V directed the work and read six deciding places blind on sheet LG (key hashed and stored first; the check item right). His answers turned two filled-in letters under ink blots back into holes.",
+  "tools": [
+   "Python (replay.py, control.py)"
+  ],
+  "models": [
+   "Google Gemini (key recovery, transcription)",
+   "Anthropic Claude Opus 5.5 (checks against the scan, blind sheet, this folder)"
+  ],
+  "first_date": "2026-12-16",
+  "last_date": "2026-12-16"
+ },
+ "solution": [
+  {
+   "date": "2026-12-16",
+   "kind": "hypothesis",
+   "technique": [
+    "frequency analysis",
+    "repeat/pattern analysis"
+   ],
+   "what": "The address is Hungarian, so earlier readers tried Hungarian; the letter patterns fit Slovak instead.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "reading",
+   "what": "A 20-sign simple substitution reads the whole card as West Slovak dialect prose (a daughter writing home after a visit).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "control.py: with the reading's word boundaries, key.tsv gives 29 of 79 words that are common Slovak function words; 2000 random keys give mean 2.6, max 12.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "verification",
+   "what": "Blind sheet LG (reader 1): check item right; smets and nens stand as written; nothing readable under the two blots, so both stay holes.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-16",
+   "model": "none",
+   "file": "validation.tsv",
+   "tokens": 345,
+   "types": 20,
+   "verdict": "not applicable",
+   "notes": "No Slovak model in lang/; control.py is the test"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key found from the ciphertext alone (sign frequencies and Slovak word patterns); no text from outside the card was used.",
+  "key_evidence": "One key turns all 13 lines into connected Slovak; the opening and closing formulas (zbohom, dovidena, pozdravujeme vsetci, bozkavam) and the names Marisenka, Emil, Pista, Annuska come out of it.",
+  "verification": [
+   "key confirms",
+   "matched control",
+   "independent verification"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "williamsv",
+    "role": "solution",
+    "date": "2026-12-16",
+    "note": "William L. L. Williams V, with Google Gemini and Anthropic Claude; blind reader of sheet LG."
+   }
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.975,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "replay.py and docs/_replay.py: 77 of 79 words of the reading come out of the key; the 2 others each hold one sign hidden by an ink blot.",
+  "gaps": [
+   {
+    "item": "Line 5, one sign (bol#, probably boli)",
+    "blocker": "illegible",
+    "detail": "Ink blot; blind reader saw nothing readable, perhaps an upright stroke with a loop."
+   },
+   {
+    "item": "Line 12, one sign (#ich, probably bych)",
+    "blocker": "illegible",
+    "detail": "Ink blot; nothing readable."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "5504",
+    "label": "The whole message side of the card",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "sk",
+    "state": "read",
+    "cipher_words": 79,
+    "holes": 2,
+    "read_share": 0.975,
+    "summary": "Annuška tells her family at Szelec that she got home safely at half past five, that nothing is new except the mess the roofer made, and that she would rather be anywhere than Nové Mesto.",
+    "note": "Word count from the reading (the card has no word spaces)."
+   }
+  ]
+ }
+}
