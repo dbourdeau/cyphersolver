@@ -194,7 +194,13 @@
    "what": "PR review (an AI agent): key.tsv and decode.py written from the issue's key table; applied to transcription.txt they reproduce all 20 interlinear rows of the issue. 236 of 250 groups carry a key value (94.4 percent); 14 unkeyed groups (224 x4; the unbarred 36 at line 2 group 4; 154, 181, 72, 202, 48, 119, 150, 139, 44). The BNE image was not opened; the five transcription doubts (181?, 75?, 45?, 104?, 120?) and position 214 are unresolved.",
    "result": "worked"
   },
-  {"date": "2026-12-16", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 235 tokens, 73 types, es-golden-age-nospace order 4: reading -1.91 per letter; random keys -3.288 (z 9.9); key annealed onto shuffled ciphertext best -2.097 (mean -2.127, z 8.7); annealer on the real text -2.094. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-16", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 235 tokens, 73 types, es-golden-age-nospace order 4: reading -1.91 per letter; random keys -3.288 (z 9.9); key annealed onto shuffled ciphertext best -2.097 (mean -2.127, z 8.7); annealer on the real text -2.094. Verdict: pass.", "result": "worked"},
+  {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "what": "In PR #2407, fauxnatty compared two full-page transcriptions of BNE RES/261/58, scan 5, from two runs of the same model. The runs agreed on 246/250 digit groups and all 250 stroke labels (237 crossed, 12 uncrossed, 1 uncertain). The project keeps 13 at 17.11 pending human review of the proposed 43 and the crossing at 20.5. See full_page.tsv and check_full_page.py.",
+   "result": "partial"
+  }
  ],
  "outcome": {"validation": {"date": "2026-12-16", "model": "es-golden-age-nospace", "file": "validation.tsv", "tokens": 235, "types": 73, "tokens_per_type": 3.22, "score": -1.91, "nulls": {"random keys": {"n": 200, "mean": -3.288, "sd": 0.14, "max": -2.887, "z": 9.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.127, "sd": 0.025, "max": -2.097, "z": 8.7, "p": 0.1429}}, "power": -2.094, "verdict": "pass", "notes": "claimed per-occurrence score -1.91; polyphony 0.0; 15 unread tokens left out; annealer on the real text from random keys reached -2.094"}, 
   "method": "key recovered based on adjacent plaintext",
@@ -226,6 +232,12 @@
     "note": "Credit asked: prinz and GPT-6.3 Astra. A key and a reading of the whole letter on this project's transcription (OpenAI ChatGPT / Codex, Python, PyTorch, NumPy, a C++ search program).",
     "date": "2026-12-16",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/2501"
+   },
+   {
+    "who": "fauxnatty",
+    "role": "verification",
+    "note": "With OpenAI Codex; compared two full-page transcriptions: 246/250 digits, flagged a possible 43 at 17.11 (PR #2407)",
+    "date": "2026-12-14"
    }
   ],
   "texts": [
