@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "A20",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "British Library, Add MS 15948, ff. 38–52 (series attribution). Bell II, pp. 96–98, cipher on p. 97.",
    "date": "20 August 1649",
    "year": 1649,
@@ -108,7 +108,7 @@
    "known plaintext"
   ],
   "attack": "known plaintext",
-  "human_role": "Craig Vander Galien reviewed the reading. Codex did the initial recovery and packaging. Gemini audited the print and Claude Opus conducted an internal review.",
+  "human_role": "Craig Vander Galien’s review is pending. Codex made the initial recovery and prepared the files. Gemini audited the print and Claude Opus conducted an internal review.",
   "tools": [
    "replay.py",
    "docs/_replay.py",
@@ -121,7 +121,7 @@
    "Anthropic Claude Opus"
   ],
   "first_date": "2026-12-07",
-  "last_date": "2026-12-15"
+  "last_date": "2026-12-16"
  },
  "solution": [
   {
@@ -174,6 +174,12 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 128 tokens, 21 types, en-1640s order 4: reading -2.559 per letter; random keys -6.471 (z 6.0); key annealed onto shuffled ciphertext best -2.949 (mean -3.267, z 3.0); annealer on the real text -3.117. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "reading",
+   "what": "Keep the five words of A20 as a frame. Only S06 gives a partial reading in connected prose.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -218,8 +224,8 @@
   ],
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read": 0.363636,
-  "fraction_read_source": "v10_relabel.measure_detail on the two readings, counting only ⟦ ⟧. Twelve of 33 estimated cipher word slots read, with 21 holes. No clear prose or 16 August text counted.",
+  "fraction_read": 0.411765,
+  "fraction_read_source": "S06_reading.md, cipher spans marked ⟦ ⟧ only. Seven of 17 estimated cipher words read, with ten holes. A20 is decoded, not read. The 16 August comparison and clear prose are excluded.",
   "codes_open": {
    "open": 8,
    "total": 8,
@@ -235,7 +241,7 @@
     "who": "vandergalien",
     "role": "new cipher with solution",
     "date": "2026-12-15",
-    "note": "Partial readings, transcription and key reconstruction with AI assistance."
+    "note": "Identified the cipher in Bell, transcribed it, reconstructed the key and read part of 6 September with AI assistance."
    },
    {
     "who": "bell1849",
@@ -269,12 +275,13 @@
     "decryption": "A20_decryption.txt",
     "reading": "A20_reading.md",
     "language": "en",
-    "state": "read in part",
+    "state": "decoded, not read",
     "cipher_markup": "⟦⟧",
     "cipher_words": 16,
     "holes": 11,
     "read_share": 0.3125,
-    "summary": "White discusses the fighting near Dublin, confiscated estates and negotiations with Scotland. In the passage on a purchase the cipher gives the grammatical frame. Its object and location remain open."
+    "summary": "White discusses the fighting near Dublin, confiscated estates and negotiations with Scotland. In the passage on a purchase the cipher gives the grammatical frame. Its object and location remain open.",
+    "note": "The five isolated words form a grammatical frame only. Excluded from the reading total."
    },
    {
     "doc": "S06",

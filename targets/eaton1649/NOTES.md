@@ -3,23 +3,30 @@
 **Status: read in part.** On 6 September, immediately after discussing the
 import of French wines, White writes “⟦your turne⟧, will be ⟦[…]⟧, to be
 ⟦swalowed⟧”. Only the words in double brackets come from cipher. The
-preceding clause still has several holes. The 20 August
-letter gives much less. In the passage on making a purchase, the prepositions
-and article survive, but the object and the place remain open.
+preceding clause still has several holes. **20 August (A20) is decoded, not read.** Its five
+words give a grammatical frame for a purchase. The object and place
+remain open.
 
 | Letter and source | Groups with values | Strict words | Holes | Words accepted in order |
 |---|---:|---:|---:|---|
 | [20 August](https://archive.org/details/memorialsofcivil02belluoft/page/97/mode/1up) | 58/67 | 5/16 | 11 | will, of, of, the, in |
 | [6 September](https://archive.org/details/memorialsofcivil02belluoft/page/101/mode/1up) | 70/80 | 7/17 | 10 | wee, doe, our, your, turne, swalowed, persons |
 
-The strict total is 12 of 33 estimated cipher words. Clear prose contributes
-nothing to it. Read the letters in [August](A20_reading.md) and
-[September](S06_reading.md). The full printed texts are [A20](A20.txt)
+Only [6 September (S06)](S06_reading.md) counts as read in part, with
+**7 of 17** estimated cipher words. Clear prose and the
+[August frame](A20_reading.md) are excluded. The full printed texts are [A20](A20.txt)
 and [S06](S06.txt). The literal decryptions
 ([August](A20_decryption.txt), [September](S06_decryption.txt)) retain
 every unvalued group in braces, with no corrections or supplied letters.
 
 ## Source and identity
+
+A search for runs of figures in the Internet Archive’s OCR of printed
+correspondence led to the three White letters in volume II of Bell.
+We checked the numbers against the page scans and found the clear
+parallel to 16 August on the next page. The two later passages had
+no entries in the Cyphersolver catalogue. Its related entry 8837
+concerns a different collection, Add MS 78221.
 
 Robert Bell, ed., *Memorials of the Civil War* (London, 1849), II,
 pp. 93–98 and 100–102, supplies the print throughout. Bell
@@ -100,9 +107,9 @@ python3 docs/_validate.py eaton1649 --pairs targets/eaton1649/separated.tsv
 The first command checks the four specified alignments, the key, the
 clear prose, the literal files and both validation inputs. Add `--write`
 to regenerate the literal files and pairs. Replay expands each hole to
-one mask character per group before comparison. It finds 12 exact
-words, 14 unread and seven classified as having no value. All 21 holes
-count against the word share. Of 147 groups, 46 give letters in accepted
+one mask character per group before comparison. Across both letters replay finds 12 exact
+words, 14 unread and seven classified as having no value. Only the ten
+September holes count against the reading share. Of 147 groups, 46 give letters in accepted
 words, 82 give letters in masked slots and 19 have no assigned value.
 
 Validation scores the whole later ciphertext under the key, including
@@ -138,7 +145,7 @@ Simpson OCR was absent.
 
 ## Credit and assistance
 
-Craig Vander Galien reviewed the partial readings. OpenAI Codex recovered
+Craig Vander Galien’s review is pending. OpenAI Codex recovered
 the initial key and prepared this edition. Google Gemini audited the print
 and identified the parallel. Anthropic Claude Opus conducted an internal
 review and reconstructed the key from Bell's parallel. Both model checks
