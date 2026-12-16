@@ -1833,7 +1833,7 @@
     "prabal-rje",
     "Prabal"
    ],
-   "note": "Found the reciprocal alphabet and number code of the Branicki letters of 1756-57 (AGAD 446, 1398-1400) and the consonant-and-digit cipher of Charles V to Ferrante Gonzaga, 11 August 1542 (Biblioteca Estense), and the number-for-letter cipher of the Polish exiles' letter of 4 February 1736 (AGAD 1401), issues #316, #317, #318 and #320; repository prabal-rje/branicki-1757. Offered independent partial reads of the Sforza cipher records R5464 and R5465 (catalogue 2409, 2411) built on the sforza1597 sign tokens, issue #492."
+   "note": "Found the reciprocal alphabet and number code of the Branicki letters of 1756-57 (AGAD 446, 1398-1400) and the consonant-and-digit cipher of Charles V to Ferrante Gonzaga, 11 August 1542 (Biblioteca Estense), and the number-for-letter cipher of the Polish exiles' letter of 4 February 1736 (AGAD 1401), issues #316, #317, #318 and #320; repository prabal-rje/branicki-1757. Offered independent partial reads of the Sforza cipher records R5464 and R5465 (catalogue 2409, 2411) built on the sforza1597 sign tokens, issue #492. Issues #2102 and #2103 (12-13 Dec 2026): reported partial ciphertext-only reads of 16 Vatican dispatches of 1633-34 (DECODE R5667, R5672-R5686, one shared key, catalogue 880) and of R5422 (catalogue 2405), solver held for a preprint; recorded as reports, not as solved records; credited by name for the key and the transcriptions."
   },
   {
    "id": "vlnas",
@@ -3564,6 +3564,14 @@
   "kind": "historical",
   "aliases": ["Sbornik RIO", "Sbornik of the Imperial Russian Historical Society"],
   "note": "Collection of the Imperial Russian Historical Society; vol. 50 (St Petersburg, 1886) prints the despatches of Charles Whitworth, English envoy at Moscow, from March 1708 in English with a Russian translation, from the copies deciphered in the Secretary of State's office (whitworth1708)."
+ },
+ {
+  "id": "agp1p7",
+  "name": "Hamilton",
+  "kind": "person",
+  "github": ["agp1p7"],
+  "bio": "Independent blind transcription and solve of castillo1527; also reports a partial reading of Heiligenkreuz Cod. 250 and a Spanish letter of 1497 (held).",
+  "note": "Issue #2302 (14-15 Dec 2026): blind verification of castillo1527, all 36 lines transcribed and solved before opening the target (63-sign inventory, 598 tokens, C# annealing solver with a Castilian 4-gram model, with Gemini); agrees with the published reading and changes no key value. Issues #2308 (partial reading of Heiligenkreuz Cod. 250 fol. 168r, held for crops) and #2460 (ACA Sástago 193, DECODE R10176, held) are not credited. Named 'Hamilton' in #2302 and #2308 and 'Feng-Yi (Hamilton) Wang' in #2460: which name to show is asked of him."
  }
 ]
 }

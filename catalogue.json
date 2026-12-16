@@ -20268,14 +20268,14 @@
    "counted": true,
    "year": 1914,
    "date": "20 Aug 1914",
-   "title": "Japanese Navy numeral telegram to HMS Newcastle sent by Otoshi and Yokosuka radio stations, 38 five-digit groups",
-   "correspondents": "Navy Ministry adjutant (Otoshi/Yokosuka radio) → British cruiser HMS Newcastle",
-   "place": "Japan (Otoshi radio station)",
+   "title": "Japanese Navy numeral telegram to HMS Newcastle relayed by Ochiishi and Yokosuka radio stations, 68 five-digit groups",
+   "correspondents": "Navy Ministry adjutant (Ochiishi/Yokosuka radio) → British cruiser HMS Newcastle; enclosed in a covering letter of 20 Aug 1914 from the British naval attaché Hubert Brand to Captain Taniguchi",
+   "place": "Japan (Ochiishi radio station)",
    "language": "unknown",
    "region": "Other",
    "period": "1901-1950",
    "shelfmark": "JACAR C11080235200; 防衛省防衛研究所, 海軍省-武往文-T-6-28, 日英海軍交渉関係書類 大正3年8月~大正6年1月",
-   "folio_note": "2 frames; 38 five-digit groups in the record text",
+   "folio_note": "2 frames; frame 0025 holds 68 five-digit groups then TOKYO (the record text gives 38); frame 0024 is the relay order. Sibling telegram of 22 Aug 1914: C11080235500, frame 0052, 16 groups",
    "cls": "C",
    "status": "The record text gives the instruction to pass 'a numeral telegram' to Newcastle and then the groups. No key; likely a Royal Navy or joint Anglo-Japanese code, which would be outside this repository. Not viewed, not on DECODE",
    "why": "A numeral cipher passed between the Japanese and British navies in the first month of the First World War; short, so mostly a lead for the Anglo-Japanese naval files",
@@ -20326,7 +20326,10 @@
    },
    "access": "online",
    "access_note": "online (set 4 Nov 2026 from vetting.seen, transcription: https://www.jacar.archives.go.jp/das/meta/C11080235200 (record text read 2 Nov 2026: 38 five-digit groups); fr)",
-   "repository": "jacar"
+   "repository": "jacar",
+   "known": "Corrected on 15 Dec 2026 from issue #2167 (shimakaze-maker, 13 Dec; image transcription AI-assisted with Gemini in Antigravity; not yet checked by a second person, and we did not open the JACAR frames): frame 0025 of C11080235200 has 68 five-digit groups (seven to a line on nine lines, five on the last) closed by the plain word TOKYO, not 38; the relay order on frame 0024 names Ochiishi (落石) as well as Yokosuka. The covering letter of 20 Aug 1914 is C11080247500, frame 0718, from Hubert Brand, British naval attaché, to Captain Taniguchi, asking that the enclosure go to HMS Newcastle, so the Japanese Navy is the relay and not shown to be the author of the ciphertext. A second telegram to Newcastle, C11080235500 frame 0052 (22 Aug 1914), has 16 groups and shares 75267 and 14284 with this one (Brand's letter C11080258500 frame 0846 summarises its content, a Canadian report of a cruiser near Prince Rupert; that is not a reading). Groups repeat (39109 five times, 75267, 93377 and 14284 three times each). Transcriptions: research/jacar716_shimakaze_2026-12-15.md. No codebook identified and no group has a value (0/68, 0/16).",
+   "open": "A second reader for the digit lines of frames 0025 and 0052; whether the two telegrams share one code; the code itself (probably Royal Navy or joint Anglo-Japanese, outside this repository).",
+   "as_of": "2026-12-15"
   },
   {
    "id": 717,
@@ -20805,7 +20808,7 @@
    "shelfmark": "AGS, EST,LEG,1367-1386 (Génova): EST,LEG,1367,56-57; EST,LEG,1367,149-150; EST,LEG,1369,232-233; EST,LEG,1376,16-17; EST,LEG,1379,14-18; EST,LEG,1380,7-8; EST,LEG,1380,9; EST,LEG,1380,10-11; EST,LEG,1380,37-38; EST,LEG,1382,23; EST,LEG,1383,20-22; EST,LEG,1383,242; EST,LEG,1383,265-266; EST,LEG,1383,296; EST,LEG,1383,308-311; EST,LEG,1383,312; EST,LEG,1383,351-353; EST,LEG,1383,364; EST,LEG,1386,1; EST,LEG,1386,92",
    "folio_note": "20 items; images online",
    "cls": "C",
-   "status": "PARES hits (27 Oct 2026, \"carta cifrada\"/\"cifrada\"), item titles \"Carta cifrada de Gómez Suárez de Figueroa ...\" or \"Duplicado de carta cifrada ...\". PARES full-text search matches words, not the phrase, so a term hit is a pointer; the hit-list title says the letter is in cipher, not whether a decipherment is filed with it. Not in the repo (known.py: no hits for the legajos; the Suárez de Figueroa hits are Lorenzo, Venice 1504). 28 Oct 2026: a further ciphered piece in the same legajo run, not in the list above, is catalogue 840 (EST,LEG,1380,151-154, 1549); its sender is not stated, so it may not be Figueroa. 11 Nov 2026 (targets/figueroa1534/): prior art found. Tomokiyo, 'Spanish Ciphers during the Reign of Emperor Charles V' (cryptiana.web.fc2.com/code/spanish2.htm) lists 18 of the 20 records by PARES number under four ciphers with reconstructed keys: the Simple Cipher of 1529-1538 (1367,56-57; 1367,149-150; 1369,232-233), the Figueroa-Philip Cipher of 1543 (1376,16-17, the letter the key was rebuilt on), the Imperial Cipher of 1544-1554 (1379,14-18; 1380,7-8; 1382,23; the eight items of 1383) and the Doria-Figueroa-Philip Cipher of 1548 (1380,9; 1380,10-11; 1380,37-38). He gives keys, not readings; no printed text of the letters was found. Only the two 1557 items (1386,1; 1386,92) are not in his lists. So this is not a ciphertext-only target (class C stands only until the entry is split by cipher): the work left is transcription and applying the published keys. No image was fetched on 11 Nov 2026 (PARES refused the machine).",
+   "status": "PARES hits (27 Oct 2026, \"carta cifrada\"/\"cifrada\"), item titles \"Carta cifrada de Gómez Suárez de Figueroa ...\" or \"Duplicado de carta cifrada ...\". PARES full-text search matches words, not the phrase, so a term hit is a pointer; the hit-list title says the letter is in cipher, not whether a decipherment is filed with it. Not in the repo (known.py: no hits for the legajos; the Suárez de Figueroa hits are Lorenzo, Venice 1504). 28 Oct 2026: a further ciphered piece in the same legajo run, not in the list above, is catalogue 840 (EST,LEG,1380,151-154, 1549); its sender is not stated, so it may not be Figueroa. 11 Nov 2026 (targets/figueroa1534/): prior art found. Tomokiyo, 'Spanish Ciphers during the Reign of Emperor Charles V' (cryptiana.web.fc2.com/code/spanish2.htm) lists 18 of the 20 records by PARES number under four ciphers with reconstructed keys: the Simple Cipher of 1529-1538 (1367,56-57; 1367,149-150; 1369,232-233), the Figueroa-Philip Cipher of 1543 (1376,16-17, the letter the key was rebuilt on), the Imperial Cipher of 1544-1554 (1379,14-18; 1380,7-8; 1382,23; the eight items of 1383) and the Doria-Figueroa-Philip Cipher of 1548 (1380,9; 1380,10-11; 1380,37-38). He gives keys, not readings; no printed text of the letters was found. Corrected 15 Dec 2026 (issue #2194, shimakaze-maker; checked on his pages): the two 1557 items are in his articles on Philip II's ciphers, not missing: 1386,92 is the Cg.1 letter of Figueroa to Juana, 26 Mar 1557 (spanish3.htm), and 1386,1 is dated 15 Mar 1577 (PARES says 1557), is not a Figueroa letter (Idiaquez and Gonzalez de Mendoza to Philip II) and was deciphered by Carlos Köpte (spanish3Idiaquez.htm). So this is not a ciphertext-only target (class C stands only until the entry is split by cipher): the work left is transcription and applying the published keys. No image was fetched on 11 Nov 2026 (PARES refused the machine).",
    "why": "A long run of one ambassador's cipher letters (Doria, Corsica 1553, the Farnese and Vasto affairs): cipher originals with sibling clear copies or duplicates give cribs; any without a descifrado are open.",
    "importance": 3,
    "solvability": 3,
@@ -20931,7 +20934,10 @@
     "verdict": "open",
     "key_held": "In print, not held in the repo and not tested: Tomokiyo's reconstructed keys for the Simple Cipher 1529-1538 (partial), the Figueroa-Philip Cipher 1543, the Imperial Cipher 1544-1554 (after Meister 1906 and Bertomeu Masiá 2009) and the Doria-Figueroa-Philip Cipher 1548, shown as images on his page; for the two 1557 items he names the Imperial Cipher of 1555 (Meister) and Cg.1 of 1556 as Figueroa's ciphers of those years."
    },
-   "repository": "ags"
+   "repository": "ags",
+   "known": "Tomokiyo gives keys for 18 of the 20 records, and his Philip II articles cover the other two: 1386,92 (Cg.1 letter to Juana, 26 Mar 1557) and 1386,1 (15 Mar 1577, Idiaquez and Gonzalez de Mendoza to Philip II, deciphered by Carlos Köpte; PARES gives 1557). Partial work reported by shimakaze-maker (issue #2194, with Codex, v3 bundle of 135 files, not downloaded or checked here): 1,102 of 1,130 cipher words of 6 Sep 1534 'strictly read' and five other documents, the 1543 postscript and one other as a collation against contemporary decipherments; the counts are the contributor's and not independently verified. targets/figueroa1534 holds the 1553 letters decoded with the Imperial-cipher key, with holes (Craig Vander Galien's 1548 letter is in targets/eraso1552).",
+   "open": "The bundle's transcriptions, key tables and scripts (waiting for a maintainer's approval to download, or a pull request); a second reader for any of the reported readings; the 1534, 1536, 1543 and 1557 letters are not yet read here.",
+   "as_of": "2026-12-15"
   },
   {
    "id": 745,
@@ -26122,9 +26128,9 @@
    "ark": "",
    "scored": "vetted",
    "outcome": "attempted, open",
-   "known": "targets/francia346: 22 records decoded with the published Ceva key and the ceva1632 ledger, class not read (93.8% of 10,919 code tokens show a value, 639 tokens open; every record 'decoded, not read'; status in progress). targets/francia346b: R5634, R5638, R5639 decoded with a key recovered from the ciphertext, class not read (status in progress); the clerk's interlinear decipherment stands on R5634 and R5639. Both by prabal-rje. R5625 (f. 147) is a letter in clear. Nothing here for the other 36 records.",
-   "open": "The 17 records in other signs (R5667, R5668, R5672-R5686), not attempted; the 10 records in another cipher (R5660-R5666, R5669-R5671), no decode; R5627-R5633, R5641, R5644 not filed in this repository; no reading of any record yet (francia346: 639 code tokens with no value, four pages that do not decode and three records with few read digits; francia346b: working drafts only).",
-   "as_of": "2026-11-27",
+   "known": "targets/francia346: 22 records decoded with the published Ceva key and the ceva1632 ledger, class not read (93.8% of 10,919 code tokens show a value, 639 tokens open; every record 'decoded, not read'; status in progress). targets/francia346b: R5634, R5638, R5639 decoded with a key recovered from the ciphertext, class not read (status in progress); the clerk's interlinear decipherment stands on R5634 and R5639. Both by prabal-rje. R5625 (f. 147) is a letter in clear. Nothing here for the other 36 records. Reported by prabal-rje (issue #2102, filed 12-13 Dec 2026; commits c422f5d 02:59 UTC, 25b4442 04:06 UTC and 9bc24b7 05:25 UTC of 12 Dec 2026 in prabal-rje/branicki-1757, folder francia-346-full): 16 dispatches of 1633-34 in three capital letters with digits, R5667 and R5672-R5686 (8 Madrid, 7 Vienna, 1 Brussels; 18 transcribed pages, 366 rows, 24,789 signs), partial reads from the ciphertext with one 80-entry key (67 firm, 13 probable) fitted on R5673, R5676 p.2 and R5678 p.1 and then applied with no refit; short checks on R5660, R5664, R5666, R5669 and R5670 suggest the earlier ten records share the cipher. Reported, not reproduced: we applied his key-madrid-1633.tsv to his transcription of R5673 and got Italian runs with many gaps; his solver and logs are held for a preprint, and no count of words read is given, so the extent is not stated. He says 15 of the 16 DECODE records carry a contemporary decipherment leaf he did not open (R5673 has none; R5668 is interlinear, no blind read). DECODE misbinding he found: the decipherment of R5678 p.1 (f. 436r) is bound into R5677 p.3 (f. 435r), and R5678 p.2 (f. 437r) deciphers a letter whose cipher leaf is not on DECODE (not checked here).",
+   "open": "The 17 records in other signs (R5667, R5668, R5672-R5686): 16 reported as partial reads by prabal-rje (issue #2102, unverified, extent not counted; R5668 not read blind), none attempted here; the 10 records in another cipher (R5660-R5666, R5669-R5671), no decode; R5627-R5633, R5641, R5644 not filed in this repository; no reading of any record yet (francia346: 639 code tokens with no value, four pages that do not decode and three records with few read digits; francia346b: working drafts only).",
+   "as_of": "2026-12-15",
    "vetting_note": "DECODE R5625 record page is public (WebFetch: ASV_i1025_SdS_Francia_346_1, status N/A, 9 pages, two thumbnails, no attachments, 'Available Documents: Paper') but the page images need a DECODE login, so I could not see whether R5625-R5686 are ciphertext, key sheets or clear copies. Web searches (Lasry Francia 346 / Ceva key, Barberini Ceva cipher) found no publication of these letters; known.py shows only targets/ceva1632 (R74-R84) and bagno1652 NOTES. Needs a logged-in look at a few images and a test of the ceva1632 key.",
    "vetting": {
     "date": "2026-11-02",
@@ -40063,7 +40069,13 @@
     ],
     "verdict": "open"
    },
-   "repository": "pma"
+   "repository": "pma",
+   "reserved": {
+    "by": "obvioussss",
+    "since": "2026-12-15",
+    "until": "2026-12-29",
+    "kind": "claim"
+   }
   },
   {
    "id": 1288,
@@ -49473,7 +49485,16 @@
     "verdict": "open"
    },
    "access": "online",
-   "repository": "hstad"
+   "repository": "hstad",
+   "reserved": {
+    "by": "deansyme",
+    "since": "2026-12-15",
+    "until": "2026-12-29",
+    "kind": "claim"
+   },
+   "known": "Reported by deansyme (claim and result, issue #2329, 14-15 Dec 2026; notes file not downloaded, nothing here rechecked): images 100-101 of the 102 are the key sheet, not a cipher text: a reciprocal 'AMORE' alphabet (AMOREBCDFGHI / KLNPQSTUWXYZ), a number table and a code for 15 people and 5 places (for example Fürst v. Zollern = H / 30 / Hector, Heron; Stuttgard = Tunis, Tripoli), with two worked examples that he says check out ('Gnad' = xoku; 'in 3 Tagen' = 'in p. ckxqo'). He found no text in this cipher on any of the other 100 images, which he reads as family and court letters of 1685-1699 in clear German and French. His proposed date for the key is about 1697-98 (Eberhard Ludwig's court after his 1697 marriage; Durlach among the places), not checked against published genealogy. He worked at reduced resolution and the last word of the second example is unread. Our own vetting of 2 Nov 2026 saw about 25 leaves in a continuous symbol script addressed to Dorothea Charlotte (image 040), which does not agree with his 'no ciphertext' result; the two readings of the file have not been reconciled.",
+   "open": "Whether the symbol-script letters our vetting saw (about 25 leaves, image 040 viewed full size) are in the AMORE cipher, in another one, or clear text read as symbols; deansyme's notes file (download not yet approved; he can send it as a pull request into research/); the date of the key.",
+   "as_of": "2026-12-15"
   },
   {
    "id": 1639,
@@ -73289,7 +73310,10 @@
     "key_in_volume": "cart. 1597 nos. 1-114 and 169-171 (DECODE R5301-R5414, R5469-R5471); all viewed, none matched or tested against these letters yet."
    },
    "repository": "asmi",
-   "scored": "vetted"
+   "scored": "vetted",
+   "known": "R5422 (cart. 1597 no. 122) page 1: partial reading reported by prabal-rje (issue #2103, filed 12-13 Dec 2026; commit 94f37ad of 12 Dec 2026 07:27 UTC in prabal-rje/branicki-1757, folder sforza-160-records): 933 active signs in 18 cipher rows split into six stretches by six inline clear phrases; a key of 52 sign shapes recovered from the ciphertext alone (his statement; solver and logs held for a preprint); readable Italian runs of a 15th-century military dispatch to the Duke of Milan (circa quaranta a cavalli, pigliare bon partito ne asperare la risposta, piu uolte, ueniciani, cinquecento o seicento paghe, trecento paghe). We applied his key-r5422-page1.tsv to his transcription on 13 Dec and these runs are there, so the cipher is real; unverified: the key file gives several values for some signs and his printed decode uses per-position choices that are not in the file, and the share of the page read is not counted. His opening lines C01-C02, C07, C15-C18 and the names are open. Not credited as a solved record; no DECODE transcription of his is used.",
+   "open": "The other ten records of the family; for R5422 the exact sign-to-letter table with the rule for alternates, the share of the page read, and the solver log (asked of the contributor on 13 Dec); a second reader.",
+   "as_of": "2026-12-15"
   },
   {
    "id": 2406,
@@ -124086,7 +124110,13 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahn"
+   "repository": "ahn",
+   "reserved": {
+    "by": "miguelvb",
+    "since": "2026-12-15",
+    "until": "2026-12-29",
+    "kind": "claim"
+   }
   },
   {
    "id": 4030,
@@ -124160,7 +124190,13 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahn"
+   "repository": "ahn",
+   "reserved": {
+    "by": "miguelvb",
+    "since": "2026-12-15",
+    "until": "2026-12-29",
+    "kind": "claim"
+   }
   },
   {
    "id": 4031,
@@ -124234,7 +124270,13 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahn"
+   "repository": "ahn",
+   "reserved": {
+    "by": "miguelvb",
+    "since": "2026-12-15",
+    "until": "2026-12-29",
+    "kind": "claim"
+   }
   },
   {
    "id": 4032,
@@ -214858,7 +214900,13 @@
    "language": "French (probable)",
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "reserved": {
+    "by": "Ephyrean",
+    "since": "2026-12-15",
+    "until": "2026-12-29",
+    "kind": "claim"
+   }
   },
   {
    "id": 5520,
@@ -431875,7 +431923,10 @@
     ]
    },
    "repository": "unidentified",
-   "scored": "vetted"
+   "scored": "vetted",
+   "known": "A partial decipherment was reported on 14 Dec 2026 in issue #2308 by agp1p7 (Hamilton): a Greek-letter table calibrated on Altman's glossed Greek passages in the same codex (scriptoria.at fols. 24r, 36v, 45v, 56r) reads the opening word HUNC and the closing lines as 'S. CRUCIS . SCRIBENTE EXODIO ALTMANO PEREGRINO . Lamech . Gynus', with the 58 middle letters negative after four models and 3,000 annealing restarts, and a rubbed-out fourth line ending 'ista littera ... nisi sit iudaica'. Not checked: no crop, sign table or transcription is attached, so we cannot check HUNC or the colophon, and it is recorded as a reported partial reading, not a result. Asked of him: a crop of the three lines, the sign-to-letter table with attestation counts, the 58-letter transcription and the enhanced image of the erased line.",
+   "open": "Everything: the three Greek-script lines are unread here; the reported reading of the opening and the colophon needs the crop and sign table, and the 58 middle letters have no reading.",
+   "as_of": "2026-12-15"
   },
   {
    "id": 8756,
