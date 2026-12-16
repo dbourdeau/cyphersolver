@@ -1,6 +1,6 @@
 # Three German wireless messages from NA to SA, 11–12 March 1915
 
-**Status: read in part.** A keyless 15-column route gives a greeting, a question about the night and a reference to supper. All three carry the heading *Uebchi*. The system is not the [Übchi double transposition](https://www.ww1ciphers.com/code/double-transposition). It needs no keyword, second pass or inserted nulls. The repository method “key recovered from ciphertext-only” here means recovery of a reading order.
+**Status: read in part.** A keyless 15-column route gives a greeting, a question about the night and a reference to supper. All three carry the heading *Uebchi*. The system is not the [Übchi double transposition](https://www.ww1ciphers.com/code/double-transposition). It needs no keyword, second pass or inserted nulls. All three are **read from existing decipherment**. On 16 December 2026 Daniel Bourdeau pointed us to [Vincent Johansson’s modern decryptions](PRIOR_ART.md), dated December 2026. They give the same single transposition. The counts and proposals below describe our 15 December replay. The dates do not establish priority.
 
 French operators intercepted this German Army traffic at Belfort on the Western Front. George Lasry’s [WWI Cipher Repository](https://www.ww1ciphers.com/messages/double-transposition/x-western-front-1914-1915) supplies the transcriptions of [SHD, Vincennes, GR 1 K 686](https://www.servicehistorique.sga.defense.gouv.fr/ark/1482950). The [existing cases](../../research/ww1ciphers_full_cases/CASES.md#L43-L46) reproduce that edition. They are a single witness.
 
@@ -23,7 +23,7 @@ Remove the clear preamble. Keep every body position, including each lost letter 
 The strict total is **21/39** on the adopted layout, **19/39** on the original one. The unspaced text makes the word divisions estimates. An unread slot `[…]` and a proposed word `[?word]` each cost one word. X separators do not count. The clear preambles fall outside the count. Spelling was checked against [davidak](https://github.com/davidak/wortliste) and [enz](https://github.com/enz/german-wordlist). Only intact words with a secure division and sense count.
 
 - **3135.** *Wünsche* renders UE as ü. K and D are separate initials. LB could abbreviate *lieben*. Neither the division HUGO / PA nor the identification of Hugo is secure. Both slots count as holes. The two possible repairs give *zwei* and *auch*.
-- **3136.** The exact words are *Haben Sie alle gut die*. The proposed *Nacht*, *verbracht* and spelled-out *Fragezeichen* require changes. KAST could be a signature and ABCDE could be filler. Each costs one word.
+- **3136.** The exact words are *Haben Sie alle gut die*. The proposed *Nacht* and *verbracht* require changes. The trial also restored *Fragezeichen* from RRALEZEICHEN. This conjecture is distinct from the closing groups and should not be attributed to Johansson. KAST could be a signature and ABCDE could be filler. Each costs one word.
 - **3138.** The place called *Post* is unidentified. The sequence from *aufgehoben* through *gut* is intact on both layouts. The X inside the damaged *schmecken* is retained. Only the two Xs around POST act as separators here.
 
 ## Transcription doubts
@@ -54,12 +54,12 @@ Seven March records with known keys from other stations all scored below zero. T
 
 **Reproducible check with a different score.** [controls.py](controls.py) uses the repository’s [German lexicon](../../lang/lexicons/de.json.gz). It sums the rounded values of 100 × log(1 + frequency) of four-letter sequences within dictionary words, weighted by word frequency. Windows crossing an erasure contribute zero. It tests the full bodies before repairs, using the review route family plus every width on the 75-slot prefix for 3138. Of 10,000 freshly shuffled refits per case, [0, 1 and 0](controls.tsv) respectively match or exceed the chosen route. These are separate tests of letter order. They do not validate the editorial repairs.
 
-**Limits.** The prediction that the route would also read 3137 failed. In the fixed-route test 3,481 of 10,000 shuffles equalled or exceeded its score. No public freeze is claimed. The subsequent search of single and double transpositions through width 9 found no convincing reading, though it recovered a planted width-8 key. Longer keys remain possible. **3133, 3134 and 3137 stay open** and do not enter the word count.
+**Limits.** The prediction that the route would also read 3137 failed. In the fixed-route test 3,481 of 10,000 shuffles equalled or exceeded its score. No public freeze is claimed. The subsequent search of single and double transpositions through width 9 found no convincing reading, though it recovered a planted width-8 key. Longer keys remain possible. 3133, 3134 and 3137 do not enter the word count. See [the separate 13-column test](https://github.com/dbourdeau/cyphersolver/pull/2476) for 3133 and 3134.
 
 ## Remaining gaps
 
-- 3135 initials and ending, 3136 possible signature and filler, identity of the Post in 3138 - blocker: too-short. There is no identifying repetition or parallel text.
-- Suspected slips in all three bodies, lost tail and layout in 3138 - blocker: needs-physical-access. Checking them requires a sheet or independent reception. Even a legible log may lack the tail.
+- 3135 initials, LB and ending, 3136 punctuation and closing groups, identity of the Post in 3138 - blocker: too-short. The short forms and endings lack enough context to establish expansions, names or the functions of the final groups. The route already gives the sense of 3135 and 3136. The marked repairs lower the strict count but do not prevent reading either message.
+- 3138 final four lost positions and layout - blocker: needs-physical-access. The transcription lacks these positions. Only the original sheet or another reception could check the ending and distinguish the layouts.
 
 ## Escalation
 
@@ -81,4 +81,4 @@ python docs/_replay.py ubchi1915 --check
 (cd targets/ubchi1915 && shasum -a 256 -c SHA256SUMS.txt)
 ```
 
-Craig Vander Galien reviewed the reading. OpenAI Codex assisted with the search, readings, translations, tests and preparation. Claude Opus 5.5 performed an internal review and suggested the revised layout. No model review is a maintainer grade.
+Craig Vander Galien’s review is pending. OpenAI Codex assisted with the search, readings, translations, tests and preparation. Claude Opus 5.5 performed an internal review and suggested the revised layout. No model review is a maintainer grade.

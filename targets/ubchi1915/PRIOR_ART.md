@@ -1,10 +1,20 @@
-# Search for earlier readings, 15 December 2026
+# Search for earlier readings
+
+## 16 December 2026
+
+- [3135](https://www.ww1ciphers.com/message/shd-1k686-134-19150312-sa-v-na-0550-double-transposition), modern decryption by Vincent Johansson, December 2026, as shown on ww1ciphers.com when checked on 16 December 2026.
+- [3136](https://www.ww1ciphers.com/message/shd-1k686-134-19150312-sa-v-na-0603-double-transposition), modern decryption by Vincent Johansson, December 2026, as shown on ww1ciphers.com when checked on 16 December 2026.
+- [3138](https://www.ww1ciphers.com/message/shd-1k686-134-19150312-sa-v-na-1850-double-transposition), modern decryption by Vincent Johansson, December 2026, as shown on ww1ciphers.com when checked on 16 December 2026.
+
+Daniel Bourdeau pointed out these readings on 16 December 2026, after the route search and partial readings of 15 December. The pages give a month without a day, so the order of publication is unknown. All three pages give single transposition with a keyless 15-column route. We classify the three messages as read from existing decipherment. The files preserve the earlier trial and controls. In 3136 the proposed spelled-out question mark is our conjecture.
+
+## 15 December 2026
 
 No matching reading turned up. Priority remains unknown. The archive file and the full text of one recent paper could not be checked.
 
 ## Source and other March traffic
 
-George Lasry’s [Western Front list](https://www.ww1ciphers.com/messages/double-transposition/x-western-front-1914-1915) lists all six NA to SA messages as undeciphered. The records for [05:50](https://www.ww1ciphers.com/message/shd-1k686-134-19150312-sa-v-na-0550-double-transposition), [06:03](https://www.ww1ciphers.com/message/shd-1k686-134-19150312-sa-v-na-0603-double-transposition) and [18:50](https://www.ww1ciphers.com/message/shd-1k686-134-19150312-sa-v-na-1850-double-transposition) are the sources for these readings. Their body hashes match [Cyphersolver’s copies](../../research/ww1ciphers_full_cases/cases.jsonl#L21-L24). See the [terms for those cases](../../research/ww1ciphers_full_cases/README.md). The pages supply no images. The [SHD catalogue](https://www.servicehistorique.sga.defense.gouv.fr/ark/1482950) presented a JavaScript and cookie check. The original log, adjoining leaves and other physical volumes could not be checked for a contemporary reading.
+George Lasry’s [Western Front list](https://www.ww1ciphers.com/messages/double-transposition/x-western-front-1914-1915) listed all six NA to SA messages as undeciphered on that check. The records for [05:50](https://www.ww1ciphers.com/message/shd-1k686-134-19150312-sa-v-na-0550-double-transposition), [06:03](https://www.ww1ciphers.com/message/shd-1k686-134-19150312-sa-v-na-0603-double-transposition) and [18:50](https://www.ww1ciphers.com/message/shd-1k686-134-19150312-sa-v-na-1850-double-transposition) are the sources for these readings. Their body hashes match [Cyphersolver’s copies](../../research/ww1ciphers_full_cases/cases.jsonl#L21-L24). See the [terms for those cases](../../research/ww1ciphers_full_cases/README.md). The pages supply no images. The [SHD catalogue](https://www.servicehistorique.sga.defense.gouv.fr/ark/1482950) presented a JavaScript and cookie check. The original log, adjoining leaves and other physical volumes could not be checked for a contemporary reading.
 
 The [Übchi description](https://www.ww1ciphers.com/code/double-transposition) and other dated cases give comparisons. Six March BF/ZB messages including [4 March](https://www.ww1ciphers.com/message/shd-1k686-134-19150304-zb-v-bf-1745-double-transposition) and [16 March](https://www.ww1ciphers.com/message/shd-1k686-134-19150316-zb-v-bf-1115-double-transposition) use a ten-column permutation and three nulls. The [6 March DO/BF case](https://www.ww1ciphers.com/message/shd-1k686-134-19150306-bf-v-do-0941-double-transposition) also involves substitution. Neither comparison identifies a key for NA to SA.
 

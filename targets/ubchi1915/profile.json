@@ -17,7 +17,7 @@
         "location": [
           "none"
         ],
-        "source": "Clear preamble only. The published case gives no decipherment."
+        "source": "Clear preamble only in the case file. For the modern decryption see conditions.prior_solution."
       },
       "length": {
         "tokens": 60,
@@ -48,7 +48,7 @@
         "location": [
           "none"
         ],
-        "source": "Clear preamble only. The published case gives no decipherment."
+        "source": "Clear preamble only in the case file. For the modern decryption see conditions.prior_solution."
       },
       "length": {
         "tokens": 59,
@@ -79,7 +79,7 @@
         "location": [
           "none"
         ],
-        "source": "Clear preamble only. The published case gives no decipherment."
+        "source": "Clear preamble only in the case file. For the modern decryption see conditions.prior_solution."
       },
       "length": {
         "tokens": 73,
@@ -121,16 +121,16 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "unknown",
-      "where": "No matching reading located in the searches in PRIOR_ART.md. The original file and some full texts remain unchecked.",
-      "found": "not found",
-      "used": false
+      "exists": "online",
+      "where": "3135 https://www.ww1ciphers.com/message/shd-1k686-134-19150312-sa-v-na-0550-double-transposition (modern decryption by Vincent Johansson, December 2026, as shown on ww1ciphers.com when checked on 16 December 2026). 3136 https://www.ww1ciphers.com/message/shd-1k686-134-19150312-sa-v-na-0603-double-transposition (modern decryption by Vincent Johansson, December 2026, as shown on ww1ciphers.com when checked on 16 December 2026). 3138 https://www.ww1ciphers.com/message/shd-1k686-134-19150312-sa-v-na-1850-double-transposition (modern decryption by Vincent Johansson, December 2026, as shown on ww1ciphers.com when checked on 16 December 2026). Daniel Bourdeau pointed out these readings on 16 December 2026, after the route search and partial readings of 15 December.",
+      "found": "after reading",
+      "used": true
     },
     "inputs": [
       "transcription"
     ],
     "attack": "ciphertext-only",
-    "human_role": "Craig Vander Galien reviewed the reading. No check of the original sheets is claimed.",
+    "human_role": "Craig Vander Galien’s review is pending. No original sheet was checked.",
     "tools": [
       "Columnar and route searches, German letter statistics, word lists and shuffled refits",
       "replay.py and controls.py"
@@ -140,7 +140,7 @@
       "Claude Opus 5.5 (internal review)"
     ],
     "first_date": "2026-12-15",
-    "last_date": "2026-12-15"
+    "last_date": "2026-12-16"
   },
   "solution": [
     {
@@ -202,6 +202,12 @@
       "kind": "verification",
       "what": "Checked the literal outputs, masks, source positions and send times. The times fit a greeting, a question about the night and a reference to supper.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "reading",
+      "what": "Compare the trial with the modern decryptions by Vincent Johansson. Record the existing decipherments and distinguish editorial uncertainty from missing source material.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -212,11 +218,10 @@
     },
     "class": "read in part",
     "key": "not applicable",
-    "method": "key recovered from ciphertext-only",
-    "method_basis": "The recovered object is the order of positions alone. The fixed route requires no secret key. The overflow convention for 3138 was chosen after reading the text.",
+    "method": "read from existing decipherment",
+    "method_basis": "Vincent Johansson gives single transposition on 15 columns for all three. The 15 December search found this route before we saw his readings on 16 December. The 75+2 layout for 3138 was chosen after seeing the output.",
     "contribution": [
-      "catalogue correction",
-      "key recovered"
+      "catalogue correction"
     ],
     "key_file": "route.json",
     "provenance": "contributed",
@@ -239,7 +244,7 @@
         "who": "vandergalien",
         "role": "solution",
         "date": "2026-12-15",
-        "note": "Route, partial German readings, English translations and controls with OpenAI Codex and internal review by Claude Opus 5.5."
+        "note": "Independent route search, partial readings, translations and controls with OpenAI Codex and internal review by Claude Opus 5.5. Vincent Johansson’s modern decryptions are cited in conditions.prior_solution."
       }
     ],
     "texts": [
@@ -271,7 +276,7 @@
         "cipher_words": 10,
         "holes": 5,
         "read_share": 0.5,
-        "note": "The question mark appears to have been spelled out. The last two slots, KAST and ABCDE, could be a signature and test letters. Each counts as one estimated unread word. The three proposed repairs are also holes."
+        "note": "The trial’s spelled-out question mark is conjectural. The separate final groups KAST and ABCDE have uncertain functions. Each counts as one hole, as do the three proposed repairs."
       },
       {
         "doc": "3138",
@@ -291,16 +296,18 @@
     ],
     "gaps": [
       {
-        "item": "3135 initials and uncertain ending, 3136 signature and possible filler, identification of the Post in 3138",
+        "item": "3135 initials, LB and ending, 3136 punctuation and final groups, 3138 identity of the Post",
         "blocker": "too-short",
-        "detail": "No unambiguous expansion, second occurrence or parallel text."
+        "detail": "The abbreviations and possible signature or test letters occur once in these contexts. The trial cannot establish their expansions, the names or the function of the closing groups. Repairs are marked for comparison and do not block the route."
       },
       {
-        "item": "Suspected letter errors in all three messages, four missing slots and the layout of 3138",
+        "item": "3138 final four lost positions and original layout",
         "blocker": "needs-physical-access",
-        "detail": "No original sheet or independent reception available for collation. Lost letters may be unrecoverable even from the log."
+        "detail": "The transcription lacks the last four positions. Only another reception or the original sheet could check the ending and distinguish the layouts."
       }
     ],
-    "notes": "Only the three Uebchi-headed messages are counted. The original reading of 3138 is retained for comparison. No external review grade or priority claim."
+    "notes": "Only the three Uebchi-headed messages are counted. The original reading of 3138 is retained for comparison. No external review grade or priority claim.",
+    "first_break": false,
+    "key_evidence": "Johansson’s published method agrees with the keyless route. The strict counts measure only the earlier local readings. No priority claimed."
   }
 }
