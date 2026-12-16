@@ -4,7 +4,7 @@ Contributor: Feng-Yi (Hamilton) Wang (Taiwan). The work was done with an AI codi
 
 ## What is here
 
-- `decode_10176_v1_blind.txt`: the Pass 1 transcription (55 lines, 1,809 tokens, 45 labels), unedited, made from DECODE's images before Parisi (2004) was found.
+- `decode_10176_v1_blind.txt`: the Pass 1 transcription (55 cipher lines, 1,809 cipher tokens, 45 cipher labels; 56 file lines, 1,818 whitespace tokens, 46 distinct strings including the `*` sentinel used once as a page-break line at line 41 between P1 and P2 and 8 times inline for unenciphered nomenclator/plaintext slots), unedited, made from DECODE's images before Parisi (2004) was found. `Crack10176.cs` (line 63) treats `*` as an n-gram boundary (`seq[i] = -1`, rendered as the 9 `|` separators in `annealing_10176_v1_blind.log`) and excludes it from `N=1809` and `S=45`.
 - `annealing_10176_v1_blind.log`: the simulated-annealing run on Pass 1 (`Crack10176.cs`, models from `build_esp_lm.py`).
 - `decode_10176_key_v1.txt`: the key sent to DECODE. The annealing left eight rare labels wrong (the log shows them); they were set by context afterwards: `O-`=F, `E`=B, `A^`=Z, `+`=X, `R#`=G, `m`=G, `n`=G, `P2`=C.
 - `relabel_proposals_v2.tsv`, `decode_10176_v2_proposed.txt`, `decode_10176_key_v2.txt`, `decode_10176_paired_v2.txt`: Pass 1 with 106 relabels proposed from the decrypted reading (see below), and the unedited decryption under the v2 key.
