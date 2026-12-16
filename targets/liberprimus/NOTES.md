@@ -30,7 +30,7 @@ Every rune belongs to the 29-symbol Anglo-Saxon Futhorc table released by Cicada
 24:ᚪ=A(97) 25:ᚫ=AE(101) 26:ᚣ=Y(103) 27:ᛡ=IA/IO(107) 28:ᛠ=EA(109)
 ```
 
-`verify_lp.py --fetch` (or `--rtkd-master <path>`) decrypts and re-encrypts all **2,977 / 2,977** runes across the 17 deciphered runic pages with **0** mismatches:
+`verify_lp.py --fetch` (or `--rtkd-master <path>`) decrypts and re-encrypts all **2,977 / 2,977** runes across the 17 deciphered runic pages with **0** mismatches. These 2,977 runes are not a new decipherment: the round-trip check reproduces and verifies the existing 2014 community solutions, while the 12,956-rune open `LP2` block remains unread:
 
 - `01.jpg` (`184` runes): *"A WARNING"*, monoalphabetic Atbash `p = (28 - c) mod 29`.
 - `03.jpg-04.jpg` (`251 + 264 = 515` runes): *"WELCOME"* and *"WIDSOM [sic]"*, mod-29 Vigenere subtraction with 8-rune key `DIVINITY` (`[23, 10, 1, 10, 9, 10, 16, 26]`) and **11** literal `ᚠ` (`F`, index `0`) passthroughs (`[48, 74, 84, 132, 159, 160, 250]` on `03.jpg`; spread indices `[421, 443, 465, 514]` on `04.jpg`). Every plaintext `F` passes through unenciphered as `ᚠ` without advancing the key pointer, including consecutive `ᚠᚠ` at `[159, 160]` in `SUFFERING YOUR` (`ᛋ-ᚢ-ᚠ-ᚠ-ᛖ-ᚱ-ᛝ`).
@@ -66,4 +66,8 @@ Scope of exclusions: these statistical tests and matched controls exclude the sp
 
 ## 6. Credits
 
-Contributed by Jason Yao (`yao`, new cipher and verification, December 2026, working with Gemini): reconciled the 75-page / 15,933-rune *Liber Primus* ledger for Top 25 no. 4 from the 2014 witnesses and `Dukotah/cicada3301` (MIT), verified exact 2,977 / 2,977 round-trip decryption across all 17 deciphered runic pages via 14 literal-`F` passthroughs (including consecutive `ᚠᚠ` in `SUFFERING YOUR` on `03.jpg`), verified the `LP2 p15` Fibonacci-prime spiral and `LP2 pp. 49-51` 256-byte base-60 payload, and built `verify_lp.py` with the five `N = 12,956` matched synthetic controls.
+- **Cicada 3301** (January to April 2014, original cipher release): two-drop release of the 75 *Liber Primus* page images (`LP1` and onion7 `LP2`).
+- **Cicada 3301 community solvers** (2014, `prior solution`, Uncovering Cicada wiki): original 2014 decipherments of the 17 solved runic pages (`2,977` runes; checked round-trip here, not newly deciphered).
+- **`rtkd/iddqd`** (`transcription`): master runic transcription `liber-primus__transcription--master.txt` (pinned commit `f2267b0c2f1e1d2662806b90b9c3a2953b3a7023`, `54,478` bytes; referenced by commit and SHA-256 rather than redistributed).
+- **`Dukotah/cicada3301`** (MIT License, 2026, `verification` and `historical research`, including community contributions by `RETSAM3301` on `#12` page numbering and `njloof` on `#14` `p15` spiral closed form): open statistical testbed, page-numbering reconciliation, and `p15` spiral analysis.
+- **Jason Yao** (`yao`, `transcription` and `verification`, December 2026, working with Gemini): reconciled the 75-page / 15,933-rune *Liber Primus* ledger for Top 25 no. 4, prepared the scan-verified 256-token base-60 grid `texts/lp2_grid256.txt`, and built `verify_lp.py` (exact 2,977 / 2,977 round-trip verification of existing 2014 solutions via 14 literal-`F` passthroughs, `p15` spiral check, and five `N = 12,956` matched synthetic controls).
