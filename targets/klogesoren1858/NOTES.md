@@ -245,6 +245,12 @@ Tomokiyo or Lasry, and no edition. The same 1977 inventory lists other key mater
 opløsning af kodeskrift"; item 47, "et blad med en kode og alfabetisk opløsning heraf"), not seen. **Not verified on paper:**
 B. Rørbye, *Kloge folk og skidtfolk. Kvaksalveriets epoke i Danmark* (1976), which deals with cypriani.
 
+## Image check (issue 2385, 15 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all internal) checked the right-hand charm under *Skudfrid* and the first left-hand charm below *dölge en Bösse* on p. 30 (both pages) against Brice Dudout's `key.tsv`, `frozen/KEY.json` and the later comparison. His edited readings (*Bøsse, beholdt dit Skud lige*; *saa reent som Jomfru Maria*; *beholdt sin Jomfrudom i*; *Amal, Asmal, Artilasia, dette skal bæres paa Legemet for bestandig*; *I Navnet Gud Fader, Gud Søn og Gud den Hellige Aand. Amen*) are the corrected readings of section `030` of `decryption.txt` (read here, not re-derived from the key). His dot and chevron observations (the dot recurring in *dette*, *bæres*, *Legemet*, *bestan-*; three dots for C4 in *Bøsse* and *Søn*; dotted vowels in *reent*; the final chevron of *Maria*) are shape readings of the 2500-pixel scan, which was not opened here. He would leave the frozen transcription and its score unchanged, and so does this folder.
+
+His "human review" is his own check with AI tools, not a second independent reader.
+
 ## Remaining gaps
 
 - the 136 pages of the second session (007 R, 008 R - 079 R, 098; the contributor classes 266 words unresolved and 76 restored, worst on 064 L and 010 R) - blocker: illegible; stained and faded passages by the contributor's account; no sign-level transcription exists, so neither the holes nor the words classed read can be checked from the files, and the pages were not re-read at the integration

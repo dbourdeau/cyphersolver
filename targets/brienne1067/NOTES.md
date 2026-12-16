@@ -95,3 +95,9 @@ The full-texts check (`docs/_texts.py`) reported "no decryption file" for George
 only as the reading. It is now also listed as the entry's decryption. No text was changed and nothing was re-deciphered here.
 His report status: 6/6 pages transcribed; 4/4 cipher pages deciphered. Still open: the transcription of the cipher itself, which is not in the
 PDF or in this folder; it has been requested from George Lasry (`research/reading_audit/TRANSCRIPTIONS_WANTED.md`).
+
+## Image check (issue 2388, 15 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all internal) checked the two cipher lines on f. 226r and the first seven on f. 226v against George Lasry's chart and readable text (97 positions). The folder holds only Lasry's excerpt (`lasry_excerpt_reading.md`), not his chart or `readable.md`, so his table was not reproduced here, and the scans were not opened. He agrees with *xviiie* in the clear text of f. 226r and with *assez* on 226v cipher line 3, and would remove the question mark after *assez* in `readable.md`; that file is Lasry's, so this is a note for him, not applied here. No key or reading change.
+
+His "human review" is his own check with AI tools, not a second independent reader.

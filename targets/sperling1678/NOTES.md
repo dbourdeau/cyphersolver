@@ -124,6 +124,12 @@ code occurs on the other Sperling leaves of July-August 1678 in R0003391 (00018L
 null, so they stay unread, as he also concludes. The leaves 00018L and 00021L are his check, not repeated here.
 Count and class unchanged: 5518 41 of 44, the target read in part.
 
+## Image check (issue 2349, 15 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all internal) checked the five cipher lines of `00008L` (61 numbers, catalogue 5519) against Viktor Kvant's `key.tsv`. Reproduced here: the numbers of `transcription_5519.txt` equal his table on every line (61 numbers, including `147` at the seventh number of L5 and `159` at the sixth of L2), and `key.tsv` gives his key output, equal to `decryption_5519.txt`. The alternatives he mentions (`144` for `147`, `157` for `159`, `10` for `16`, `132` for `137`) are his shape readings of the scan; the transcription already carries his preferred values and the scan was not opened here. The other two letters (5517, 5518) were outside his check. No key or reading change.
+
+His "human review" is his own check with AI tools, not a second independent reader.
+
 ## Remaining gaps
 
 - Codes 189 and 207 before "2000 tunnor miöl" (5518) - blocker: open-codes; not in Bonde's key or on the glossed leaves 00019L and 00020R, and used nowhere else (also not on 00018L and 00021L, by the contributor's check of 9 Dec 2026)

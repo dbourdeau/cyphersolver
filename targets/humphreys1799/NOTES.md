@@ -286,6 +286,12 @@ April 1799 A (notes in `profile.json`).
 - Nothing has been checked by a person: the transcriptions, the pairs, the test and the readings are AI agents' work,
   checked by a second AI agent of ours.
 
+## Image check (issue 2361, 15 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all internal) checked the 56 groups of No. 188 of 19 March 1799 (frame 0294, right page) and the 16 groups of the April despatch (frame 0364, left page) against `key/table_frozen_v1.tsv`. Reproduced here: his 56 groups equal `transcriptions/no188_groups.txt` and his 16 groups equal `transcriptions/april1799_0364.txt`, with the same doubts (`74[2?]`, the `[?]` before `411` and `405`). His readings of `1267`, of `935` left unresolved and of the last digit of `74[2?]` are shape readings of the scans; the scans were not opened here. No key or reading change.
+
+His "human review" is his own check with AI tools, not a second independent reader.
+
 ## Remaining gaps
 
 - No. 214: 12 groups with digits hidden in the binding on frames 0415 and 0417 - blocker: needs-physical-access; no second copy on M31 rolls 5-7; the volume itself or another copy of the despatch would restore them.
