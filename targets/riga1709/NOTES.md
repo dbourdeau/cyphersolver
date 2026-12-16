@@ -24,7 +24,7 @@ To prevent any leakage between key building and holdout scoring:
 
 ## 3. Unattested 3-Digit Nomenclator Codes (Not Included in `key.tsv`)
 
-Following strict evidence rules, the 8 unglossed 3-digit codes appearing in `00377R`, `00379L`, and `00380` are **excluded** from `key.tsv` and left bracketed in the mechanical decryptions and German readings. Their alphabetical positions inside the `139–418` block strongly constrain their probable meanings:
+Following strict evidence rules, the 9 unglossed 3-digit codes appearing in `00377R`, `00379L`, and `00380` are **excluded** from `key.tsv` and left bracketed in the mechanical decryptions and German readings. Their alphabetical positions inside the `139–418` block strongly constrain their probable meanings:
 
 | Code | Surrounding attested codes | Occurrences & context | Probable meaning (unattested) |
 |---:|---|---|---|

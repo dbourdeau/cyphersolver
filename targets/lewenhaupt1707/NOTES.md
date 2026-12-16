@@ -1,5 +1,7 @@
 # Paleographic, Structural, and Cryptographic Notes (`lewenhaupt1707`)
 
+Status: read in part, open avenues.
+
 ## 1. Archival Context and Transparency on `00187R`–`00190`
 
 In Riksarkivet *Livonica II* (`SE/RA/2402/2402.1/C/III/122`, digital volume `R0000913`), Adam Ludwig Lewenhaupt's nine-page unglossed cipher original of **7 April 1707** (`00181R`–`00186R`, signed *"Riga d. 7 Aprilis Ao 1707 — Adam Lewenhaupt"* on `00186R`) is followed immediately by a contemporary interlinear-glossed chancery duplicate (`00187R`–`00190`).
@@ -54,8 +56,13 @@ Strictly kept out of `key.tsv` so `key.tsv == verification/key_v1.tsv`:
 ## Escalation
 
 - [x] siblings: lewenhaupt1706 key applied and corrected; 00187R viewed before the freeze; 00187R-00190 otherwise not yet opened.
-- [x] clear-pages: no clear copy found in the repository.
+- [x] clear-pages: the glossed duplicate 00187R-00190 is in the same volume; 00187R was viewed before the freeze (it glosses 00182L and the opening lines of 00182R), 00188-00190 are not opened (see Open avenues). No clear copy of 00182-00185 is in the repository.
 - [x] known-keys: the lewenhaupt1706 key tried and extended (33 new codes, 6 fixes).
 - [n/a] print: no printed edition identified.
 - [x] key-rebuild: key extended on 00182-00183, frozen, applied blind to 00185.
 - [x] retry: the 14 post-measurement codes retried on 00185 and kept out of the frozen key.
+
+## Open avenues
+
+- Open the glossed duplicate 00187R-00190 and the unopened leaves 00184 and 00186L, which may attest the 14 post-measurement codes of section 4, code 290 and the blotted group on 00183, and may give the 22 holes of 00185 a second witness. Re-read 00185 with the extended key afterwards and test the extension on a new passage; the frozen holdout does not cover it.
+- Have a person compare the transcribed digits of 00182, 00183 and 00185 with the images.
