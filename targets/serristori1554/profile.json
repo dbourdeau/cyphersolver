@@ -256,7 +256,8 @@
         "holes": 71,
         "read_share": 0.804408,
         "summary": "Serristori relays reports of preparations in Castro and passes on news from Captain Franciosino of Perugia.",
-        "note": "The 80.44% word count covers only c. 193v. The full B replay and the revised verso units are supplied separately. Capitalized doubts are explicit holes. Each V.E. counts as two words and each bare gap as one, making 363 a minimum denominator."
+        "note": "The 80.44% word count covers only c. 193v. The full B replay and the revised verso units are supplied separately. Capitalized doubts are explicit holes. Each V.E. counts as two words and each bare gap as one, making 363 a minimum denominator.",
+        "reading_review": {"grade": "B", "by": "PR review of #2029 (AI agent, for the maintainers); not a person", "reader_kind": "model", "independent": true, "date": "2026-12-16", "note": "Read reading_193v.md and translation_193v.md against decryption.txt: the Italian builds sentences (Siena/Castro fort, ladders and bridges, Captain Franciosino at Montefiascone and Bolsena) with the holes marked; 19 of 31 sentences clean in the diagnostic. Reran replay.py, edition_audit.py (292/363, 71 holes, 0 silent changes) and SHA256SUMS: all reproduce. The share is one word above 80% and covers c. 193v only (43% of the figures); c. 193r is a literal decode. Scans not opened."}
       }
     ],
     "key_file": [
