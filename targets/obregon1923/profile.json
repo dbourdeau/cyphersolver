@@ -121,6 +121,15 @@
       "kind": "verification",
       "what": "Write-up review: compared the profile with NOTES and the holdout RESULT files. The official measure.py verdict is NOT VALIDATED (best control above the real score); key_evidence and the verification step now say so. No scan was fetched for the write-up, so the transcription was not re-checked on the image here.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "verification",
+      "technique": [
+        "manual reconstruction"
+      ],
+      "what": "Telegram S.P. K.601 (fol. 241, compared with 242-243): 28 groups and 139 letters agree with transcription.txt, key.tsv gives the same Spanish sentence, overstruck j in group 22 and five struck-out characters before group 27 confirmed on PDF p. 43, and a pound-like mark under Afectuosamente noted outside the cipher; no change to key or reading (issue #2221, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -155,6 +164,13 @@
         "role": "solution",
         "note": "Ciphertext-only recovery of 20-letter monoalphabetic substitution key on Training slice and pre-registered unseen Holdout + _validate.py validation.",
         "date": "2026-12-11"
+      },
+      {
+        "who": "vandergalien",
+        "role": "verification",
+        "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: transcription of 28 groups compared with the scan, pound-like mark noted, no change to key or reading",
+        "date": "2026-12-14",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2221"
       }
     ],
     "texts": [

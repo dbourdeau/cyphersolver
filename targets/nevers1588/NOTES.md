@@ -96,6 +96,16 @@ Key changes from f. 131 (`key.md`): a bare 1 = i; the old two-character signs "1
 1 + e (t), which also fits f. 62 "failly", "avoit", "remueroit" without changing those readings; b-like sign = y
 (once, "Roy", glossed); h and 1s carry "qu"; codes 9, 72, 73 glossed.
 
+## Second look at the scan (issue 2223, 15 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all model work internal; he reports having reviewed the check himself, so it is an AI-assisted check, not counted as a second human reader) compared runs R01-R07 and the eight external numbers of f. 62 (canvas 111, native 4895 x 6440) with `ciphertext.txt` and `reading.tsv`, and single shapes on R19 of f. 62 and on f. 131 (G01, G04, G07). The French reading agrees with his except in the points below. **None of his shape readings was checked against the scan here**; they are recorded as proposals, and nothing in `reading.tsv`, `key.md`, the read share (350 of 353) or the code numbers was changed.
+
+- **Already done.** His one key request, bare `r` in the g row, is in `key.md` (bare r under g, from f. 139 "argent a rente", added 14 Dec 2026) and R05 in `reading.tsv` already starts with it. His observation is independent of that addition.
+- **R05.** He reads `l s` (n e) for the transcribed `1s` in *bien et* (a tall undotted stroke like the l of R03, then a separate s), and `6` where the string has `b` after the hooked e (the curved stroke is nearer the 6 of R04 than the b of *Roy* on f. 131). Both would use the table's own values (n = l, e = s, d = 6); as transcribed, `1s` for n and `b` for d are values `key.md` does not list (`1s` is c/qu, the b-like sign is y). Proposal, not applied.
+- **R06.** `16` for `1b` (dotted stroke and open 6, as in *perissoit*, G04). The key lists both signs under p, so the letter does not change; no i-sign sits between `6 f`, and the alignment gives *d[i]sposent* as before.
+- **R04, R01, R03.** R04 ends in one e-sign where the alignment gives *ee* (the page prints *assiste[e]*); `5` rather than `s` in R04 and R01 (the key lists both as e); the crossed sign at the end of R03 is `q` (alignment uses it as y) where the transcription has `y`, which the key gives as b. Underlined: the 10 on L5 and the 24 on L7.
+- **L1.** He prefers *je diz* to the first pass's *je croy*; the reading above already has *je diz*. R01 (*Fougeres?*) stays open; the outside runs keep their code values open.
+
 ## Remaining gaps
 
 - R01 name: letters read (f-o-u-g/j-e-r-e-s), the person not identified. Blocker: none from outside;

@@ -72,3 +72,9 @@ Brice Dudout reports (https://github.com/dbourdeau/cyphersolver/pull/549#issueco
 
 - One reader (an agent), on a microfilm 1334 px wide; 3/5, 4/9 and 23/24 are easy to confuse. No human palaeographic check.
 - One training page; 44-46 rests on one word.
+
+## Image check (issue 2355, 15 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all internal) checked the ten cipher lines of scan 477 (30 word groups `477.01`-`477.30`, 175 numbers with letter values and 5 nulls) against Brice Dudout's `key.tsv`. Reproduced here: for all 30 groups the numbers of `transcription.txt` equal his table (175 numbers) and the output equals `decryption.txt` (u/v folded as he does). His shape remarks (`85` in `477.01`, *Radzivill?*, *animirr* beside the gloss *animirt*, the open endings of *Littaw* and *erworbene*, `23` over `73` at the end of `477.16`, `22` under *nehmen*, `71` over `41` in `477.25`, `29` after `39` on line 10) are his readings of the scan; the scan was not opened here. No key or reading change.
+
+His "human review" is his own check with AI tools, not a second independent reader.
