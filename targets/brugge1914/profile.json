@@ -146,6 +146,12 @@
     "source": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-1248/T1022-1248-00513.tif"
    },
    {
+    "who": "lasry",
+    "role": "key or decipherment used",
+    "note": "George Lasry's WWI Cipher Repository (ww1ciphers.com): Verkehrsbuch entries and Schieber strips used as key material, message page nara-rg242-t1022-r1248-0513-vb.",
+    "source": "https://www.ww1ciphers.com/message/nara-rg242-t1022-r1248-0513-vb"
+   },
+   {
     "who": "williamsv",
     "role": "solution",
     "note": "Found with Google Gemini and checked with Claude, 15 Dec 2026: the decipherment on frame 0513, the reply on frame 0514, and the two-setting Schieber I key (Gemini proposed, Claude re-ran and checked the attestations)."
@@ -159,6 +165,12 @@
     "translation": "translation.txt",
     "language": "de",
     "state": "read",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2491 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-16",
+     "note": "Sixteen words of clear German (Reserveschlüssel A, Schlüssel A kompromittiert, tritt sofort in Kraft, bescheinigen); the clerk's text is confirmed by four attested VB numbers; I did not check the Kurrent against the TIFF."
+    },
     "summary": "The Admiralty Staff tells the Marine Division at Bruges that key A is compromised and that reserve key A takes effect immediately; receipt to be certified."
    }
   ],
