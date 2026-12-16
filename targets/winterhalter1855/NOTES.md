@@ -1,6 +1,6 @@
 # Catalogue 787 — Which Winterhalter did Friedman see?
 
-Status: in progress (archive access needed). Method: **not applicable** (item not reached). Extent: **none**.
+Status: attempted, open (archive access needed). Method: **not applicable** (item not reached). Extent: **none**.
 
 The best match is Franz Xaver Winterhalter’s *L’Impératrice Eugénie entourée des dames de sa cour*
 (1855, Château de Compiègne, **MMPO 941**). All eight attendants turn up in the first three pages of
