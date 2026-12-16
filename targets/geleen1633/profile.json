@@ -125,6 +125,15 @@
    "kind": "verification",
    "what": "Marks added to reading.md after the decrypt audit: 11 words that the key does not give letter for letter put in { } (probable), no letter changed; one header line states the spelling convention that covers 6 more, one lists the 11 and says the count table of 4 Nov 2026 does not include them. Page: the held-out lines sentence now says it is the normalised reading and gives the key's forms. read_share and counts not recomputed.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Issue #2382: first six cipher-bearing lines of fol. 184r (172 pairs) compared with the frozen transcription and key; no key value changes; six digit proposals (P1.2 pair count, P1.4 35, P1.5 three places, P1.6 clear text and last run). Crops of P1.2 and P1.4 on the MDZ view 653 (15 Dec 2026, one AI reader) too small to settle the digits. Held as proposals; the frozen transcription, reading, key and counts unchanged (issue #2382, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader)",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -160,6 +169,13 @@
     "role": "pointer",
     "note": "WAINUT found the lead (no. 2183): this ciphered letter in BSB Clm 10406 (Camerariana 56).",
     "date": "2026-11-04"
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "note": "with Gemini (transcription) and OpenAI Codex (image check) as AI tools under his direction, all model work internal; he reports having reviewed the check: six cipher lines of fol. 184r (172 pairs) compared with the frozen transcription; six digit proposals on P1.2-P1.6; no key values changed",
+    "date": "2026-12-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2382"
    }
   ],
   "gaps": [
