@@ -1,0 +1,16 @@
+groups: ('GTICY', 'LZRRI', 'PEAEU') default starts: (481, 486, 491)
+candidate interval (1-based, inclusive): 366 495
+full: 598 anchor cells; maximum 8, null maximum 7, null >= real 0/499
+full: default score -9
+  74+75: net 7, tied 1, starts (one-based) [(391, 396, 440)]
+  75+76: net 5, tied 1, starts (one-based) [(391, 435, 440)]
+  all: net 8, tied 1, starts (one-based) [(391, 413, 440)]
+  contiguous: net 3, tied 1, starts (one-based) [(391, 396, 401)]
+  on-five: net 5, tied 2, starts (one-based) [(391, 396, 476), (391, 446, 476)]
+masked: 589 anchor cells; maximum 8, null maximum 7, null >= real 0/499
+masked: default score 0
+  74+75: net 7, tied 1, starts (one-based) [(391, 396, 440)]
+  75+76: net 5, tied 12, starts (one-based) [(391, 435, 440), (391, 476, 481), (391, 477, 482), (391, 478, 483), (391, 479, 484), (391, 480, 485), (391, 481, 486), (391, 482, 487), (391, 483, 488), (391, 484, 489), (391, 485, 490), (391, 486, 491)]
+  all: net 8, tied 1, starts (one-based) [(391, 413, 440)]
+  contiguous: net 3, tied 1, starts (one-based) [(391, 396, 401)]
+  on-five: net 5, tied 14, starts (one-based) [(391, 396, 476), (391, 396, 481), (391, 396, 486), (391, 396, 491), (391, 446, 476), (391, 446, 481), (391, 446, 486), (391, 446, 491), (391, 476, 481), (391, 476, 486), (391, 476, 491), (391, 481, 486)]

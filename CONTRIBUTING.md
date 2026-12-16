@@ -134,6 +134,28 @@ the reason. Do not edit `research/leads.json` or `catalogue.json` in a pull requ
 
 Not on GitHub? Email <picture><source media="(prefers-color-scheme: dark)" srcset="docs/email-dark.png"><img src="docs/email.png" alt="email address (see image)" height="22"></picture> with the same details. The entry is made for you and credited the same way.
 
+## Before you open a pull request
+
+Every push to an open pull request sends the maintainers an email; a pull request updated a hundred times is a hundred
+emails, and a pull request that keeps changing cannot be reviewed (issue #2495, 15 Dec 2026).
+
+1. **Finish the work before you open the pull request.** Work on a branch in your fork and push to it as often as you
+   like: that notifies nobody. Open the pull request only when the work is as far along as you can take it. For a
+   reading, that is past the 95% read bar (README, Conventions), with every gap you could not close listed in
+   `## Remaining gaps` with its blocker. "Decoded, not read" is a fine state to submit when it is where you stopped,
+   not a step on the way.
+2. **Run the checks locally first** (`python docs/_check_reading.py <folder>`, `python docs/_check_profile.py
+   <folder>`), so CI is not the loop that drives your fixes.
+3. **Once it is open, push rarely.** Answer review comments in one batched push, not one push per fix. Do not open a
+   follow-up pull request to fix your own open one.
+4. **Do not merge `main` into your branch to keep it current.** Conflicts in generated files (`docs/*.html`,
+   `_dates.json`) are resolved by the maintainers at merge time. Merge `main` only when a maintainer asks.
+5. **Group related work.** Several documents from one target or series go in one pull request, not a series of
+   near-identical ones.
+
+A pull request that keeps receiving work-in-progress pushes may be closed with a note asking you to reopen it when it
+is finished. Nothing is lost, and the credit stays yours.
+
 ## Pull requests
 
 A pull request is welcome for any of the above. The layout is in [README.md](README.md) (Repository layout,

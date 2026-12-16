@@ -165,6 +165,12 @@
    ],
    "what": "PR #1870, later commits: 62 39 direction test (4 of 432 slot allocations give one direction at all six edges); dropping the single 52 at L18:4 gives the only five-group repeat (59 129 104 62 39), no other single omission, value pair, swap or one-homophone equivalence does; in Balbases letters such one-omission repeats come from plaintext groups (de, mi, mo); published null rules of DECODE 423, 425 and 443 tested, none accepted; 224 as separator or silent group, no structure; eight February-1680 and six Flanders-government Spanish phrases at the opening and at every start against 99/999 shuffles, no fit beyond chance (best 55 of 999); stroke states added for three groups of line 19; archival leads for a parallel witness (AGS Estado 3921/3937/3948-3954, Milan Belgioioso cart. 2, Lucca Buonvisi ms. 49, HHStA Spanien Varia 35-37 and DK 62/1, Seilern papers, Brussels I 677) listed, none seen. Replays reproduced at review.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "what": "In PR #2407, fauxnatty compared two full-page transcriptions of BNE RES/261/58, scan 5, from two runs of the same model. The runs agreed on 246/250 digit groups and all 250 stroke labels (237 crossed, 12 uncrossed, 1 uncertain). The project keeps 13 at 17.11 pending human review of the proposed 43 and the crossing at 20.5. See full_page.tsv and check_full_page.py.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -185,6 +191,12 @@
     "note": "With OpenAI Codex: tested the 1664 Grana excerpt and the Cg.51/52 limits against the letter (negative), located candidate Vienna key sheets R1673, R1687, R1688 and archive witnesses (PR #1783)",
     "date": "2026-12-11",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1783"
+   },
+   {
+    "who": "fauxnatty",
+    "role": "verification",
+    "note": "With OpenAI Codex; compared two full-page transcriptions: 246/250 digits, flagged a possible 43 at 17.11 (PR #2407)",
+    "date": "2026-12-14"
    }
   ],
   "notes": "Next: compare the full numerical keys in Leopold I’s fascicle (DECODE R1673, R1687, R1688) and look for a counterpart in the Spanish Council of State or the Grana correspondence. See key_search.md for files, dates and checks."

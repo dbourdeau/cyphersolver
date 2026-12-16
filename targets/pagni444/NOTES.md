@@ -111,6 +111,12 @@ So: **late 1555 to early 1557, unresolved.** `timestamps/stamped/DATE_MATRIX.tsv
 
 None found; priority not established. Checked on 11-12 Nov 2026: this repository; inventory VII pp. 385-398; archive.org full text of Sauze, Romier II, Serristori's Legazioni, Desjardins III (OCR, not page by page); Calendar of State Papers Venice VI nos. 418-431; web searches. Not checked: the Medici Archive Project database (login), Cantagalli, Ancel, the Cifrari series of the archive (not digitised). Babbi's cipher in the same filza is a different system (`timestamps/stamped/KEY_COMPARATOR.md`).
 
+## Image check (issue 2383, 15 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all internal) compared the opening five cipher rows of c. 315r with Malcolm McBratney's edition (`units.tsv`, `adjudication.tsv`, `overrides.tsv`). Reproduced here: his sign rows and key rows for R01, R03 and R04 equal `decryption.txt`; R02 and R05 differ from it only at the two places he flags. At R02 unit 1 he leaves the value open (`[loop?]`; `decryption.txt` has `x"` with the key row `<x"?>`, as item 3 of `adjudication.tsv` records), and at R05 unit 41 he writes `[x'/x]` where `decryption.txt` has `x'` (item 20 allows both; both give z). His count of 46 shapes against the edition's 48 units on R02 was not recounted, and the scan was not opened here. No key or reading change.
+
+His "human review" is his own check with AI tools, not a second independent reader.
+
 ## Remaining gaps
 
 - 8 unread signs (`holes.md` 1), among them a looped sign that stands three times at the start of a clause - blocker: illegible; no larger image than the archive's 2000 px.

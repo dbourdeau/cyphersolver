@@ -1,0 +1,55 @@
+{
+ "T1_share_of_labels_used_by_own_page_beyond_chance": {
+  "all_len2": {
+   "label_tokens": 895,
+   "S": 103,
+   "null_mean": 90.11,
+   "null_sd": 7.09,
+   "excess_share": 0.0144,
+   "upper95_share": 0.0274
+  },
+  "all_len5": {
+   "label_tokens": 667,
+   "S": 47,
+   "null_mean": 39.44,
+   "null_sd": 4.75,
+   "excess_share": 0.0113,
+   "upper95_share": 0.0231
+  },
+  "pharma_len2": {
+   "label_tokens": 239,
+   "S": 18,
+   "null_mean": 16.86,
+   "null_sd": 2.98,
+   "excess_share": 0.0048,
+   "upper95_share": 0.0253
+  },
+  "bio_len2": {
+   "label_tokens": 117,
+   "S": 25,
+   "null_mean": 23.26,
+   "null_sd": 2.29,
+   "excess_share": 0.0149,
+   "upper95_share": 0.0471
+  },
+  "zodiac_len2": {
+   "label_tokens": 340,
+   "S": 38,
+   "null_mean": 32.79,
+   "null_sd": 4.41,
+   "excess_share": 0.0153,
+   "upper95_share": 0.0367
+  }
+ },
+ "T2_power_planted_name_link": {
+  "pairs": 12,
+  "observed": 3,
+  "null_95th_percentile": 7,
+  "power_by_share_of_pairs": {
+   "0.25": 0.16,
+   "0.5": 0.799,
+   "0.75": 0.996,
+   "1.0": 1.0
+  }
+ }
+}

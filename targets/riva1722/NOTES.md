@@ -184,6 +184,16 @@ marking of code 226 was not changed. Page `docs/riva1722.html`, section 05: the 
 to emend or supply is not read" now names the eleven exceptions. `v2_score.py` hole rate before and after: 10 Jun 0.101
 and 0.106; 29 Jul 0.156 and 0.162; 8 Aug 0.155 and 0.165; 12 Aug 0.171 and 0.177; 20 Mar 1726 0.186 and 0.193.
 
+## Second look at 2r line 8 (issue 2370, 15 Dec 2026)
+
+Craig Vander Galien (issue #2370, 14 Dec 2026; Gemini and OpenAI Codex as tools under his direction, all model work internal; he reports reviewing the check) checked the numbers on 2r.L3-L14 of the Olivazzi letter of 17 Apr 1725 and the clear words round the numbers on L8. He reads *e non vi* ... *saputo far bene* where the consensus transcription and reading give *e non mi* ... *seguito far bene*. Both differences were present in his first pass. He proposes no key value; the numbers differ from ours only by readings he already marks (`25?`, `64_?`, `6?`), and the first-pass `40` on L3 and `109` on L7 were his own slips (the table has `80` and `179`).
+
+- **Before `2 40_`**: he favors *vi* (a rounded opening stroke and a dotted i; compare *galantuomini* on L6). Our blind pass A of the letter already read `{e non vi}` (`timestamps/olivazzi_1725-04-17/stamped/L1725__tx__olivazzi_17apr1725_passA.txt`); the consensus took *mi*. Our look (15 Dec 2026, an AI agent for the maintainers, one reader, crop of 2r.L8 on the Estense IIIF image) : the group has a dotted i after two humps and the crop does not decide between m and v.
+- **After `178`**: he reads *sap-* ... *-uto*, *saputo*, as in *saprò* on L12, and expands the abbreviated last word as *massimamente*. Our crop of the opening letters reads s-a-p-u-t-o; *seguito* does not fit it. Pass A had *soggetto per bene*, so three readers differ here.
+- Provisional English from him: *saputo far bene*, "known how to do good"; the three unresolved groups after *sin* (`{50_} {5_} {178}`) keep the clause open, and the key's `40_` = STATO is still doubtful on this line.
+
+Not applied: the clear words of `transcriptions/olivazzi_1725-04-17.txt`, its decryption and reading, and the page are unchanged (clear text only; no count or key row depends on it). If a second reader confirms *saputo*, change the line to `{e non vi} ... {saputo far bene massimamente}` and the translation with it.
+
 ## Remaining gaps
 
 - Codes: 201 units, 74 different numbers; none is counted read - blocker: open-codes; `holes.md` 2 lists each with the proposed value, if any (only 288 V.S. and 214 Olanda have a gloss of the time)

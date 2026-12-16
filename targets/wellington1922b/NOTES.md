@@ -73,8 +73,8 @@ Images on the CEHM viewer, linked here, not committed:
   1922 (CEHM catalogue, as quoted in `../wellington1922/NOTES.md`). Image .0001 is the pencil slip, headed "Nº 1" and ending
   "J. W. Wellington". 11 groups, 256 signs.
   http://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/6/624/1/DCXXI.6.624.1.0001.jpg to ...0003.jpg
-- **DCXXI.7.647.1**: typed letter, image .0002, typed entirely in red; the day and the signer are not recorded in our
-  files. Image .0001 is the pencil slip. 11 groups, 258 signs.
+- **DCXXI.7.647.1**: typed letter, image .0002, typed entirely in red, dated 30 October 1922, to Jose Gonzalez ("N.O."), signed in ink J. W. Wellington (read and
+  checked 15 Dec 2026, issue 2362; see the section below). Image .0001 is the pencil slip. 11 groups, 258 signs.
   http://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/7/647/1/DCXXI.7.647.1.0001.jpg and ...0002.jpg
 - **DCXXI.7.657.2** (CEHM record 91779): typed letter, images .0004-.0006, purple with 19 runs of letters typed in red,
   Wellington, 7 Nov 1922 (catalogue). Images .0001-.0003 are the pencil slips; .0006 holds only the closing and
@@ -241,6 +241,18 @@ not in this folder.
   red runs here are the same family with shifts 4-3-2.
 - `../argumedo1921/`: Narváez's table of two-digit numbers 01-37 for the 27-letter alphabet (A=34, E=01). The
   Wellington number-letter table is a different one.
+
+## Second look at the scan (issue 2362, 15 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all model work internal; he reports having reviewed the check himself, so it is an AI-assisted check, not counted as a second human reader) compared the date, address, signature and all 11 number-letter runs of DCXXI.7.647.1, image .0002 (2063 x 2596), with `key_v1.tsv` and `settle/groups_settled.tsv`. The 258 signs agree with `settle/groups_settled.tsv` once separators are normalised and the last overtyped sign of L4.01 is taken as N (uncertain, x 1410, y 975); the plus-like mark between 24 and 03 (x 1035, y 895) separates two numbers; the output agrees with `decryption_DCXXI.7.647.1.txt`, with its question mark printed as `[11]`; *RECOGLDO* and *PARAMD[11]ICO* are kept as they come out; sign 11 stays open. No key value changes.
+
+**Date and correspondents, which the Documents section above and the profile say were not recorded.** On image .0002:
+
+- the typed date reads *30 de octubre de 1922.* (x 910-1415, y 205);
+- the address reads *Senor don Jose Gonzalez,* (x 625-1180, y 325), with *N.O.* on the next line at the right (x 1420, y 395);
+- the ink signature reads as *J. W. Wellington* (x 795-1290, y 2220).
+
+**Checked here on the image (15 Dec 2026):** crops of the head and of the foot of the sheet show the typed date and the address exactly as he gives them; the ink signature is a flourish in which the initials and *llington* can be made out, which fits his reading and the other Wellington signature on this file (DCXXI.6.624.1, .0003). The date and the correspondents are therefore entered above, in the profile and in the reading header. The letter is dated 30 Oct 1922, between the letters of 5 Oct (DCXXI.6.624.1) and 7 Nov 1922 (DCXXI.7.657.2).
 
 ## Remaining gaps
 
