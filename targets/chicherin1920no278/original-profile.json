@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "target": "chicherin1920no278",
+  "title": "Chicherin to Litvinov, dispatch 278 intercepted 14 February 1920",
+  "documents": [
+    {
+      "id": "6216",
+      "read": "read in part",
+      "shelfmark": "Central Military Archive, Polish Military Historical Bureau, Division II NDWP, I.301.8.653 part 1, pencil folios 22–23, PDF pp. 23–24",
+      "date": "14 February 1920 (reception)",
+      "year": 1920,
+      "country": "Russia",
+      "route": "Georgy Chicherin → Maxim Litvinov at Copenhagen, Polish radio intercept",
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "The 1958 DVP SSSR II item 239, pp. 370–371, has the same day and parties without the serial. The full surviving edition differs from the fit in content and length."
+      },
+      "length": {
+        "tokens": 724,
+        "unit": "letters",
+        "measured": true,
+        "file": "transcription.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703161835id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_1.pdf#page=23",
+        "image_quality": "fair",
+        "notes": "Two image passes agree on 723 of 724 letters and all 145 group boundaries. KEOAI supersedes KEPAI."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "A 21-column transposition at 40 rows explains sustained phrases. The 840-cell layout, interference gap and five local edits are fitted.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 24,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "not applicable",
+    "word_division": "none",
+    "notes": "Received five-letter group breaks are transmission formatting. Two absent columns are freely exchangeable under the fitted mask."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "Related ROSSIA readings cover other serials. DVP SSSR II item 239 is a same-day comparison. No exact prior full reading located.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Andrew Beling directed the work. AI sessions transcribed the tape, fitted the permutation, read the result independently and checked the printed comparison.",
+    "models": [
+      "Sol high"
+    ],
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12"
+  },
+  "solution": [
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "technique": [
+        "language-model scoring"
+      ],
+      "what": "A registered width search favoured 21 columns but missed its global margin threshold. The first coordinated fit also missed its criterion for continuous reading.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "Two passes over both pages confirm all 145 groups and change KEPAI to KEOAI in one group.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "With the inherited width and 840-cell shape, jointly refitted the block order and the five anomalous received groups, retaining an explicit 115-cell interference gap.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "what": "Two independent readings of the supplied fit identified connected material about Soviet Ukraine and a separate Poland rumour. The counted edition partitions every cell.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "what": "The refit exceeded 19 shuffled controls. Single-column swaps and rotations failed to improve the anchored reading. A same-day DVP comparison is incompatible in full under the grid hypothesis.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Ciphertext-only optimisation using the period transliteration model and an inherited width and length hypothesis. Russian interpretation and archival comparison followed the fit.",
+    "key_evidence": "key.json",
+    "key_file": "key.json",
+    "contribution": [
+      "transcription",
+      "decipherment with ambiguous key"
+    ],
+    "fraction_read": 0.186207,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "estimated",
+    "fraction_read_source": "27 exact editorial words across 145 counted words. Forty-eight supported words with supplied or corrected letters and 70 estimated unread words count as holes. The denominator follows the ROSSIA precedent for unresolved stretches.",
+    "verification": [
+      "matched control"
+    ],
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "identification",
+        "note": "Identified this Warsaw interception in catalogue 6216, including the source pages and the radiogram identifiers.",
+        "date": "2026-12-08",
+        "source": "https://cyphersolver.com/unsolved.htm"
+      },
+      {
+        "who": "ajbeling",
+        "role": "solution",
+        "note": "With AI agents. Fitted and replayed a partial reading of this one dispatch with the reception anomalies explicit.",
+        "date": "2026-12-12",
+        "source": "NOTES.md"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Interference allocation and malformed groups",
+        "blocker": "needs-physical-access",
+        "detail": "A second reception or official copy could establish loss, recover the 115 hypothesized cells, and check the five fitted group edits."
+      },
+      {
+        "item": "Uncertain words, names and tail",
+        "blocker": "needs-physical-access",
+        "detail": "The residual fragments and proposed STOPX boundary need an independent copy or decipherment."
+      },
+      {
+        "item": "Prior full reading",
+        "blocker": "needs-physical-access",
+        "detail": "The Soviet 1958 same-day item differs in content and length. No serial-bearing contemporary witness has been collated."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "6216",
+        "transcription": "transcription.tsv",
+        "decryption": "decryption.txt",
+        "reading": [
+          "reading.tsv",
+          "reading-ru.md"
+        ],
+        "translation": "translation.md",
+        "state": "read in part",
+        "language": "ru",
+        "summary": "Fragments concern a Polish agreement with Petliura, Soviet Ukraine's status and an All-Ukrainian Congress of Soviets, and rumours of an attack on Poland.",
+        "cipher_words": 145,
+        "holes": 118,
+        "read_share": 0.186207,
+        "note": "The 145 editorial word estimate and 118 word holes are independent of the counts of 145 ink groups and 118 unknown grid cells."
+      }
+    ],
+    "provenance": "contributed"
+  }
+}
