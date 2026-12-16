@@ -112,6 +112,37 @@ census/DESIGN_v1_0.md, census/census.py, census/summarise.py). Figure of record 
 removals, 20 bare L-band Mazzini letters plus one non-Mazzini passage (census/REVIEW_L_BAND_v1_0.md, arithmetic there).
 The M and S bands were not reviewed one by one; volumes not on archive.org are not covered.
 
+## Key text from Mazzini's own Dante (William L. L. Williams V, 15 Dec 2026)
+
+Google Gemini proposed replacing the Gutenberg text of Inferno I with a « 19th-century » text without naming an edition. We
+looked instead for the edition Mazzini himself had: *La Commedia di Dante Allighieri illustrata da Ugo Foscolo*,
+completed and published by Mazzini (Londra: P. Rolandi, 1842-43). Inferno I is in the volume on the Internet Archive as
+`bub_gb_XUxSEmz49rkC` (PDF pp. 14-17, text pp. 1-4). Its lines 1-13 are in `key_v2_mazzini1842.txt`. They differ from
+Gemini's text at I.4 (Ah), I.9 (ch' io v' ho), I.10 (I non so ben ridir, com' io v' entrai) and I.11 (in su quel punto).
+None of these lines is used on p. 216. At I.7 the edition prints « Tanta e amara », but p. 216 does not use that letter.
+
+- **Bare p. 216** (`decryption_v65p216_v2_mazzini1842.txt`): `marianasimoniluigtzappacaterinabro | ggimariafraschiccv |
+  gnerri | (tutti) luga (etc.)`, 58 of 62 letters, matching Mariana Simoni, Luigi[a] Zappa, Caterina Broggi, Maria
+  Fraschi[na], Gnerri, Luga[no]. « Gnerri » is the married name of Maria Fraschina (Atto Vannucci, *I martiri della libertà
+  italiana*, 1880 printing, vol. III p. 111, in the section on the Milan imprisonments: « la Contessa Maria Fraschina,
+  vedova Gnerri, di Cremona »; Internet Archive `imartiridellali00foregoog`, leaf n120 (file _0121); the index of the
+  same volume lists « Fraschina Maria, Vedova Gnorri [OCR], III, 111 »; the clear address near vol. 65 p. 386, noted above as « Maria Fraschina
+  Guerri », is from the OCR and not re-checked here). The edition was chosen for its
+  provenance, not for the fit. It was the only printed edition opened for this step (besides the Gutenberg text of v1.0
+  and Gemini's unnamed text); it was not chosen blind, because v1.1 had already shown which readings of lines 8 and 13
+  fit p. 192 and p. 216.
+- **Held-out p. 192** (`heldout/decryption_v65p192_v2_mazzini1842.txt`): 71 of 86 = 0.826 (v1.0 60/86). 0 of 5,000 key
+  shuffles and 0 of 5,000 ciphertext shuffles at seeds 20261112 and 7.
+- **Blind check** (sheet MF, `williams_blindcheck_20261215/`; key stored with its SHA-256 before the sheet went out):
+  William L. L. Williams V read the boxed words on the 1842 page, 5/5. They were « Questa » (I.5), « rinova » (I.6),
+  « Tanta » (I.7), « ch' ivi » (I.8) and « ch' io » (I.13). The other six items on the sheet are for fec1955.
+- **Remaining misses.** V.5 gives t where Luigi or Luigia needs i or a. « 7. 1. 1.13. » gives ccv where Fraschina needs
+  na. Unapplied lead: if the middle « 1. » stood for Roman I (line 1), the group would read I.1 = n, I.13 = a, so
+  « fraschina » exactly. But on the scan of the 1933 print (archive.org scrittieditiedin65mazz, n231) that sign is a
+  digit 1 (flagged top), unlike the Roman I. (serifed both sides) elsewhere on the page. Only Mazzini's autograph can
+  settle it, so nothing is changed here.
+- **State:** left as filed by the contributor, for the maintainers to judge (58/62 = 0.935 letters).
+
 ## Remaining gaps
 - Letters 53-58 "itdrri" (XIII.26.29.17, VIII.5.7.21): unread under both keys. Blocker: workable (the spelling of the Dante edition Mazzini used is unknown; lines 8 and 13 may differ).
 - Letters 50-52 "ccv" (III.1.1.13): possibly a mis-set group in the print. Blocker: illegible (the autograph is needed).

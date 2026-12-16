@@ -1,0 +1,53 @@
+{
+  "keyword": "командир",
+  "alphabet": "абвгдежзиклмнопрстуфхцчшщьыюя",
+  "starts": [
+    1,
+    8,
+    15,
+    22,
+    29,
+    21,
+    14,
+    7
+  ],
+  "row": "кбсщшпровтьчлимгуыцздаефюяхжн",
+  "map": {
+    "01": "к",
+    "02": "б",
+    "03": "с",
+    "04": "щ",
+    "05": "ш",
+    "06": "п",
+    "07": "р",
+    "08": "о",
+    "09": "в",
+    "10": "т",
+    "11": "ь",
+    "12": "ч",
+    "13": "л",
+    "14": "и",
+    "15": "м",
+    "16": "г",
+    "17": "у",
+    "18": "ы",
+    "19": "ц",
+    "20": "з",
+    "21": "д",
+    "22": "а",
+    "23": "е",
+    "24": "ф",
+    "25": "ю",
+    "26": "я",
+    "27": "х",
+    "28": "ж",
+    "29": "н"
+  },
+  "subtract": [
+    "188797",
+    "334255"
+  ],
+  "method": "Subtract each candidate modulo 1000000. Prefer more pairs in 01–29, first candidate on ties. Mask incomplete groups and triples with fewer than two valid pairs. Mask individual invalid pairs.",
+  "source": "I for the reconstructed row. CAW I.301.8.631/1 pp.47 and 80 give the construction. 631/3 pp.48–49, 70 and 77 give the additive under Море. No table labelled Konsul located.",
+  "A_annealed": "кбсщшпровтьчлимгуыфздаехюяцжн"
+}

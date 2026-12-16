@@ -163,6 +163,15 @@
    "kind": "verification",
    "what": "Claims review by a second reader applied. The headline share is now certain words only on the held-out images: 130 of 176 = 73.9% (was 161 of 179 = 89.9%, which counted probable words; with probable words 172 of 176). outcome.fraction_read set to unknown so that no sample figure is shown as a share of the whole book. The nine first pages recounted by the rule of the held-out pages: 459 words (was 447), 449 without a doubt mark (was 437), 1 supplied, 9 doubtful; not graded certain or probable. The verifier's re-run margin of 0.247 is stated as not meeting the declared 0.25. The order of events of the held-out test is given as by the contributor's record.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Two charms on p. 30 compared with key.tsv, frozen/KEY.json and the later comparison: his edited readings agree with section 030 of decryption.txt; his dot and chevron observations not checked against the scan; frozen transcription and score unchanged (issue #2385, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -215,6 +224,13 @@
     "note": "copied and deciphered the book ('Afskrevet og tydet af Ohrt. = kop 79.4', G. Henningsen's 1977 inventory, as quoted by the contributor from fynhistorie.dk/node/16123; the page was not reachable by script and the quotation was not seen by the project); found after the reading, not consulted, not used",
     "date": "2026-11-11",
     "published": false
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: two charms on p. 30 compared with the key and the later comparison; frozen score unchanged",
+    "date": "2026-12-15",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2385"
    }
   ],
   "gaps": [
