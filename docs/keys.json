@@ -7507,6 +7507,14 @@
    "by": "Satoshi Tomokiyo",
    "year": 1584,
    "note": "Partial reconstruction from the interlinear French in BnF Français 15567."
+  },
+  {
+   "id": "k-morganpercy1577",
+   "label": "Morgan–Percy alphabet",
+   "kind": "rebuilt here",
+   "by": "cyphersolver",
+   "year": 1577,
+   "note": "Sign-by-sign substitution rebuilt from Scott's (2017) photographs of SP 53/10/99, with Boyd's printed decipherment (Calendar of State Papers, Scotland, V, no. 282, 1907) consulted for doubtful letters and references; see targets/morganpercy1577/NOTES.md."
   }
  ],
  "links": [
@@ -12417,6 +12425,12 @@
    "target": "hautefort1584",
    "how": "adapted",
    "note": "Corrected on the first hand and extended to the second in Français 15568."
+  },
+  {
+   "key": "k-morganpercy1577",
+   "target": "morganpercy1577",
+   "how": "rebuilt from",
+   "note": "Alphabet and person signs in SP 53/10/99, rebuilt with Boyd's 1907 decipherment to hand."
   }
  ],
  "sources": [
@@ -14621,6 +14635,10 @@
   {
    "source": "s-decode",
    "key": "k-albertoni97-alessandro1452"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-morganpercy1577"
   }
  ],
  "unlinked": {

@@ -7,6 +7,7 @@ lasry-bnf markers. It was part of _build_site.py until 10 Nov 2026.
 """
 # slug, nav label, year label, sort year, place, status class, status text, title, blurb, quote, rights
 PAGES = [
+    dict(slug='morganpercy1577', label='Morgan to Anne Percy', year='1577', y=1577, place='Paris', st='solved', stt='key from external plaintext', title='Thomas Morgan to Anne Percy, Paris, 25 December 1577', blurb='Letters to Lord Seaton exposed servants of Mary Stuart in England. The cipher also records a request for Morgan and Percy’s shared alphabet.', quote='A copie of th’alphabet', rights='The National Archives, SP 53/10/99, via Jade Scott (2017).'),
     dict(slug='tsas187240', label='Cambridge Geniza pen trial', year='undated', y=0, place='Cairo Geniza', st='stuck', stt='glyph passage unread',
          title='A Cairo Geniza pen trial with unread signs (Cambridge T-S AS 187.240)',
          blurb='A dotted alphabet and a quotation from Psalm 45 identify two Hebrew exercises. The separate glyph passage repeats, but a proposed alphabet reading fails on the next row.',
@@ -5309,3 +5310,5 @@ IMAGES['nabih75'] = ('nabih75_runs.jpg', 'The lower runs on p. 137 of the letter
 IMAGES['salmen1901'] = None
 IMAGES['schnaitheim1902'] = None
 IMAGES['tangmi1916'] = None
+
+IMAGES['morganpercy1577'] = ('morganpercy1577_cipher.jpg', 'Detail from the first long cipher block. Lord Seaton’s name runs across the fifth and sixth cipher lines.', 'The National Archives, SP 53/10/99, first body page, photograph in Jade Scott (2017), PDF p. 340')
