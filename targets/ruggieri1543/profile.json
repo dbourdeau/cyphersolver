@@ -202,7 +202,8 @@
    "kind": "reading",
    "what": "Assembled word_audit.tsv, reading.md, translation.md, and transcription_v2.txt (1 image-checked Pass-2 fix on f1v_CL03 seq 22: suspitirne -> suspitione). First-pass conservative corpus-verified word share: 153/184 = 0.832 (31 holes, including 1-letter concord slips and Ferrarese spellings outside the corpus lexicon; v2 gives 154/184 = 0.837). Filed as read in part.",
    "result": "partial"
-  }
+  },
+  {"date": "2026-12-15", "kind": "verification", "what": "Independent AI blind transcription and decode of f1r_CL01-03 and f1v_CL01-04 from the Alvin master TIFFs (minimumnz with Gemini 4 Neon, issue 2427): key confirmed, other lines agree. Seven glyph readings on f1v_CL04 (F at seq 2, 5, 18, 23; x_ac at seq 4, 16, 22) would decode the line as camassimamentetretandolacosisumarerssimamente (reproduced here from key.tsv); not adopted, recorded as a third reader's alternative in NOTES; frozen v1/v2 and the 153/184 count unchanged; master TIFF not opened here. Stale SHA256SUMS.txt (profile.json, reading.md) reproduced and refreshed. No person checked the scans.", "result": "partial", "technique": ["other"]}
  ],
  "outcome": {
   "validation": {
@@ -255,7 +256,8 @@
   },
   "verification": [
    "statistical test",
-   "historical consistency"
+   "historical consistency",
+   "independent verification"
   ],
   "first_break": true,
   "provenance": "contributed",
@@ -271,7 +273,8 @@
     "role": "transcription",
     "note": "Waller Ms it-01133, ff. 1r-1v (13 cipher lines, 557 symbols, correcting catalogue estimate of 14 lines) and clear framing, from Uppsala Alvin master TIFFs, with Google Gemini",
     "date": "2026-12-06"
-   }
+   },
+   {"who": "minimumnz", "role": "verification", "note": "With Gemini 4 Neon (Medium), an AI: blind transcription and decode of f1r_CL01-03 and f1v_CL01-04 from the Alvin master TIFFs; key confirmed; proposes seven glyph corrections on f1v_CL04 (held as a doubt, not adopted) and found the stale SHA256SUMS.txt. No person checked the scans.", "date": "2026-12-15", "source": "https://github.com/dbourdeau/cyphersolver/issues/2427"}
   ],
   "gaps": [
    {

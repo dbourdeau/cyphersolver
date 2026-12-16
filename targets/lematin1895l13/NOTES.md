@@ -46,6 +46,7 @@ Le Matin, 1893-1897, with Atbash flagged it and found no other.
 
 - Key replay: reproduces, every difference marked (`replay.tsv`).
 - `docs/_validate.py`: 139 letters, fr-modern, reading -2.184 per letter, random keys -7.019 (z 7.7); verdict pass.
+- Independent check (issue 2430, 15 Dec 2026): minimumnz, with Gemini 4 Neon (Medium) as an AI tool, made a blind transcription of the printed notices from Gallica f4 and decoded it with `key.tsv`: 100% letter agreement; its counts (37 cipher groups (18 + 19), 139 letters (67 + 72)) match the repo. `python docs/_replay.py lematin1895l13` run here: 41 words, 39 exact (95.1%), 2 marked (the printing slips aim[e] and [m]ais), "reproduces". Both keys are trivial, so the value of the check is the transcription and the reading; the profile's `reading_review` is not changed (no grade was given). No person checked the scans; the facsimile was not opened here.
 
 ## Transcription doubts
 
