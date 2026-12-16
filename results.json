@@ -14,6 +14,30 @@
    ],
    "rows": [
     {
+     "target": "**Intercepted cipher telegram, no sender or addressee given (copy typed by the Intelligence Officer, 2nd Southern Division, I.R.A., in despatch No. 132 to G.H.Q., 29 Oct 1921)**, Military Archives (Dublin), Collins Papers IE-MA-CP-05-02-01, PDF p. 70 (Andrew Beling with AI agents)",
+     "date": "28 Oct 1921",
+     "landed": "14 Dec 2026",
+     "extent": "14 of 14 cipher words",
+     "result": "**Key recovered from the ciphertext alone**: a reciprocal letter alphabet from the keyword MICHAEL in the period layout (MICHAELBDFGKN over ZYXWVUTSRQPO, N for itself), found by a dictionary search under a plan frozen and time-stamped (DigiCert, RFC 3161) before decoding; margin 1.15 per scored quadgram over the best of 20 shuffled controls (pass mark 0.25); the first three and last three letters are dummies. Replay: 14 of 14 words and 62 of 62 body letters equal to the key's output; the repository's statistical test returns too short (68 letters). *Is there suficient room at your station to mount an aeraial fity yards long?* (three typing slips, printed as written). Open: sender, addressee and the telegram form are not in the copy; the reading grade A is from AI reviewers, no person has checked the transcription or the reading.",
+     "where": "[`targets/aerial1921/`](targets/aerial1921/) · [write-up](https://cyphersolver.com/aerial1921.html)"
+    },
+    {
+     "target": "**Mexico City (\"El General\", sender inferred as Silvestre G. Mariscal) → Major Leopoldo N. Gatica (Iguala) and Colonel Enrique Rodríguez (C. Bravos)**, two Clave Atoyac telegrams, CEHM Fondo DLXXIII, DLXXIII.2.41.41-41 and 2.41.40-41 (catalogue #1468, part, class A; Craig Vander Galien with Google Gemini and OpenAI Codex)",
+     "date": "22 Jan 1918",
+     "landed": "13 Dec 2026",
+     "extent": "45 of 46 cipher words",
+     "result": "**Key recovered from the ciphertext alone**: a shifted digit alphabet (01 = j, 18 = a, 26 = i) with three extra vowel signs (34 = a, 38 = e, 48 = o), found by annealing and an exhaustive search of 456,976 settings on the Gatica groups without the one damaged group; the same table reads all 109 groups of the Rodríguez telegram with no new value. Replay: 45 of 46 words equal to the table (the one difference is the marked *Eli[s]eo*); statistical test pass (z 7.0 against 200 random keys). To Gatica: the general has learned of Captain Eli[s]eo Pacheco's defection and urges vigilance; to Rodríguez: he acknowledges a cipher telegram and urges vigilance and forceful action against the enemies of order. Open: one damaged group; the signs 02, 14 and 17 are untested; the reading grade A is from an AI review, no person has checked the transcription against the scans.",
+     "where": "[`targets/atoyac1918/`](targets/atoyac1918/) · [write-up](https://cyphersolver.com/atoyac1918.html)"
+    },
+    {
+     "target": "**Álvaro Obregón (El Fuerte) → General Luis Gutiérrez (San Luis Potosí)**, telegram SP.K-124, FAPECFT Archivo Fernando Torreblanca, Fondo Álvaro Obregón inv. 786 (1) fols. 41–43, UNM 6695 pp. 47–49 (catalogue #8437, class B; Craig Vander Galien with Google Gemini and OpenAI Codex)",
+     "date": "1 Nov 1923",
+     "landed": "13 Dec 2026",
+     "extent": "27 of 27 cipher words",
+     "result": "**Key recovered from the ciphertext alone**: a four-row digit table, RBG- (signs 01–26, 27–52, 53–78 count forward through A–Z from R, B, G; no sign above 78 occurs, so the fourth row is unknown), found by an exhaustive Spanish four-gram search on 173 groups; the same letters win on each half of the telegram and with both *Coahuila* removed. Replay: 27 of 27 words and 173 of 173 groups equal to the table; statistical test pass (z 10.1 against 200 random keys). Obregón, from messages received from Coahuila, thinks order may be disturbed there and asks Gutiérrez to concentrate his troops at San Luis Potosí so that they can leave quickly for Coahuila while the city stays garrisoned. Enrique Arriola printed part of the message in 1983 (found after the key was recovered; no key given): no first break claimed. Open: row four of the table (79–00), unattested; the reading grade A is from an AI review, no person has checked the transcription against the scans.",
+     "where": "[`targets/gutierrez1923/`](targets/gutierrez1923/) · [write-up](https://cyphersolver.com/gutierrez1923.html)"
+    },
+    {
      "target": "**The JULES notices**, two personal notices in Le Matin, Paris, 21 and 23 May 1897, to a woman called *ma grande aimée* and *ma chérie*, p. 4 (Gallica; catalogue #9661-9662, class C)",
      "date": "May 1897",
      "landed": "14 Dec 2026",
@@ -1238,7 +1262,7 @@
      "where": "[`targets/fr14765p351/`](targets/fr14765p351/) · [write-up](https://cyphersolver.com/fr14765p351.html)"
     },
     {
-     "target": "Unidentified to Unidentified, Undated (Français 3575 — f56r)",
+     "target": "Ventadour to Montmorency, December 1593 or later (Français 3575 — f56r)",
      "date": "Undated",
      "landed": "13 Oct 2026",
      "extent": "complete",
@@ -3771,6 +3795,14 @@
    ],
    "rows": [
     {
+     "target": "**Alessandro Sforza → \"Signore\" (presumably Francesco Sforza), cipher postscript signed \"Idem A. Sfortia\"**, Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco cart. 1597 no. 140 (DECODE R5447; one of six records in catalogue entry 2403, which is not split here); key of 1 Aug 1452 in Cremona, Biblioteca Statale, ms. Albertoni 97 (DECODE R2853) (Andrew Beling's DECODE session, read with AI agents)",
+     "date": "undated; after 1 Aug 1452 (the key)",
+     "landed": "14 Dec 2026",
+     "extent": "complete (211 of 213 words are the key's output, 99.1%; 197 of 213, 92.5%, without two sign values fixed after the test)",
+     "result": "**Read after matching with key from external sources**: Alessandro Sforza's own homophonic key with word signs, syllables, names and nulls, dated 1 Aug 1452 in the Milanese chancery's key register, found by a sweep of 89 unread Milan records and applied to the letter he signed; two blind AI readers, a plan frozen and time-stamped before decoding, passed in both arms (z 3.4 and 3.3, none of 1,000 shuffled keys at or above); replay reproduces; statistical test pass (z 8.1). *Signore, pensate et conmandate quello havemo a fare, et presto presto.* He asks for money to end his negotiations or lose his credit, and says the enemy is on a strong mountain, foraging and supplied without escort. Open: one stretch in line 9 (`con l[...]`); two sign values (per, a) chosen after the test; date, place and recipient not named (reading grade B from an AI review, no person has compared the transcription with the DECODE images).",
+     "where": "[`targets/alessandrosforza1452/`](targets/alessandrosforza1452/) · [write-up](https://cyphersolver.com/alessandrosforza1452.html)"
+    },
+    {
      "target": "**Anonymous advertiser (O. P. Q.) → an unnamed correspondent**, two personal notices in Le Figaro, Paris, 12 Apr 1877 and 6 Oct 1877, Gallica cb34355551z/date18770412 and date18771006, Müller crops 18770412-OPQ.jpg and 18771006-OPQ.jpg (catalogue items 5622, 5633; contributed by Craig Vander Galien with AI agents)",
      "date": "12 Apr 1877; 6 Oct 1877",
      "landed": "13 Dec 2026",
@@ -4418,11 +4450,11 @@
      "where": "[`targets/dederding1903/`](targets/dederding1903/) · [write-up](https://cyphersolver.com/dederding1903.html)"
     },
     {
-     "target": "**Álvaro Obregón (Nogales, Sonora) → Fernando Torreblanca (Mexico City) for Ing. Francisco A. Salido**, telegram no. 30 in numeric figures (Clave Enrique), FAPECFT inv. 827 (2) ff. 72–77, UNM 6761 pp. 26–31 (contributed by Craig Vander Galien, PR #2078)",
+     "target": "**Álvaro Obregón (Nogales, Sonora) → Fernando Torreblanca (Mexico City) for Ing. Francisco A. Salido**, telegram no. 30 in numeric figures (Clave Enrique), FAPECFT inv. 827 (2) ff. 72–77, UNM 6761 pp. 26–31; and Enrique Torreblanca's telegram no. 12 of Cajeme, 15 Jun 1925, UNM 7103 p. 51 (contributed by Craig Vander Galien, PR #2078 and the 14 Dec 2026 addition)",
      "date": "30 Apr 1927",
      "landed": "13 Dec 2026",
-     "extent": "partial (104 of 110 cipher words exact, 94.5%; 6 repaired from context, 0 unread)",
-     "result": "**Deciphered with a known key**: the four-column Clave Enrique offsets Daniel Bourdeau published on 8 Dec 2026 from El Colegio de México SP.B.786, applied to 578 figures in 36 runs (577 carry key values); a Spanish test passes (z 12.3 against 200 random keys) and the clerks' pencil glosses on neighbouring telegrams agree. Obregón quotes de Lima, accuses him of putting off a decision, says delay endangers the Hammond and Whitney commitments over the Richardson plan, and asks Salido to take the matter to President Calles and the finance secretary. Open: six single-figure repairs (Salido, para, situación, interesados, el, Banco) with no second copy to collate; the reading grade A is from an AI review, no person has checked it.",
+     "extent": "partial (120 of 129 cipher words exact, 93.0%: 104 of 110 in no. 30 and 16 of 19 in Cajeme no. 12; 9 repaired from context, 0 unread)",
+     "result": "**Deciphered with a known key**: the four-column Clave Enrique offsets Daniel Bourdeau published on 8 Dec 2026 from El Colegio de México SP.B.786, applied to 578 figures in 36 runs (577 carry key values); a Spanish test passes (z 12.3 against 200 random keys) and the clerks' pencil glosses on neighbouring telegrams agree. Obregón quotes de Lima, accuses him of putting off a decision, says delay endangers the Hammond and Whitney commitments over the Richardson plan, and asks Salido to take the matter to President Calles and the finance secretary. The same table also reads Cajeme no. 12 (15 Jun 1925), a proposal that a newspaper be asked indirectly for the general's opinion, with three repairs (the missing i, the last g, d in juicdos). Open: nine single-figure repairs (six in no. 30: Salido, para, situación, interesados, el, Banco; three in no. 12) with no second copy to collate; the reading grade A is from an AI review, no person has checked it.",
      "where": "[`targets/claveenrique1927/`](targets/claveenrique1927/) · [write-up](https://cyphersolver.com/claveenrique1927.html)"
     },
     {

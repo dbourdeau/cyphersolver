@@ -1,0 +1,7 @@
+# WORKLOG — ralamb1657 extension (catalogue 2258, images 112–113 and 115–116)
+
+- 2026-12-15: Checked `targets/ralamb1657/NOTES.md` and GitHub issues; confirmed catalogue 2258 is unclaimed and images 112–113 and 115–116 (the rest of the 3 June and 12 June 1657 bare letters around image 114) were never transcribed or read.
+- 2026-12-15: Fetched Riksarkivet IIIF manifest (`https://lbiiif.riksarkivet.se/arkis!40008933/manifest`) and full-resolution scans of images 112 (4310×3492), 113 (4350×3478), 115 (4348×3500), and 116 (4320×3498); cropped all bare cipher runs.
+- 2026-12-15: Transcribed all 13 bare runs of images 112–113 (`transcription_112_113.txt`, 23 words) and all 22 bare runs of images 115–116 (`transcription_115_116.txt`, 27 words).
+- 2026-12-15: Applied WAINUT's `key.tsv`; identified four new/corrected code values from multiple independent bare words (`63 = c` in *conseruera*, *assecurationen*; `61 = q` in *reciproque*; `97 = o` in *okunnigheet*, *libero*, and resolving open `114 L04` *orden*; `67 = b` in *bref*, *libero*, and *Bassa Silistrie*, replacing single-use `p` in `key.tsv`). Recorded in `key_extended.tsv` without altering `key.tsv` or `key_frozen.tsv`.
+- 2026-12-15: Generated `decryption_112_113.txt` and `decryption_115_116.txt` via `scripts/decrypt.py`, wrote marked readings and English translations, verified every mark with `scripts/reading.py`, and re-verified WAINUT's `scripts/check_marks.py` and `scripts/heldout.py`.

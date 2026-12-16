@@ -1,0 +1,68 @@
+{
+ "sheet": "SG",
+ "reader": 1,
+ "raw": "CHECK SG (reader 1) | 1=32; 2=14; 3=75; 4=17; 5=23; 6=16 [It looks extremely close to a 26.]; 7=06; 8=19; 9=15; 10=34",
+ "items": {
+  "c_f": {
+   "answer": "32",
+   "expected": "32",
+   "kind": "control",
+   "match": true
+  },
+  "t_et": {
+   "answer": "14",
+   "expected": "14",
+   "kind": "test",
+   "match": true
+  },
+  "t_nav": {
+   "answer": "75",
+   "expected": "75",
+   "kind": "test",
+   "match": true
+  },
+  "t_che": {
+   "answer": "17",
+   "expected": "17",
+   "kind": "test",
+   "match": true
+  },
+  "t_quel": {
+   "answer": "23",
+   "expected": "23",
+   "kind": "test",
+   "match": true
+  },
+  "t_non": {
+   "answer": "16",
+   "expected": "16",
+   "kind": "test",
+   "match": true,
+   "note": "It looks extremely close to a 26."
+  },
+  "c_z": {
+   "answer": "06",
+   "expected": "06",
+   "kind": "control",
+   "match": true
+  },
+  "t_per": {
+   "answer": "19",
+   "expected": "19",
+   "kind": "test",
+   "match": true
+  },
+  "t_con": {
+   "answer": "15",
+   "expected": "15",
+   "kind": "test",
+   "match": true
+  },
+  "t_ss": {
+   "answer": "34",
+   "expected": "34",
+   "kind": "test",
+   "match": true
+  }
+ }
+}

@@ -1,0 +1,215 @@
+{
+ "schema_version": 1,
+ "target": "zhongxun1939",
+ "title": "Four telegraph-code ciphers without a code book (直線加減法, 連環式, 文體加減法, 複式對照法): exercises and keys in a Central Training Corps training text of about 1939, Chen Cheng papers (Academia Historica 008-011001-00018-020)",
+ "documents": [
+  {
+   "id": "ex1b",
+   "read": "read",
+   "shelfmark": "Academia Historica (國史館), 陳誠副總統文物, 中央訓練團訓練教材彙輯, item 008-011001-00018-020, P.5 (exercise 1B, printed received telegram, method 1)",
+   "date": "unknown",
+   "year": 1939,
+   "country": "China",
+   "route": "worked example in a method document (no sender or recipient)",
+   "language": "Chinese",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate paragraph"
+    ],
+    "source": "The training text uses 信仰三民主義 as the clear text of every exercise (P.4).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 6,
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Academia Historica online viewer, member account, read at reading size on 14 Dec 2026",
+    "image_quality": "good",
+    "notes": "Length counted from the EX lines of transcription.txt by decode.py's layout. "
+   }
+  },
+  {
+   "id": "ex2b",
+   "read": "read",
+   "shelfmark": "Academia Historica (國史館), 陳誠副總統文物, 中央訓練團訓練教材彙輯, item 008-011001-00018-020, P.7-P.8 (exercise 2B, printed received telegram, method 2)",
+   "date": "unknown",
+   "year": 1939,
+   "country": "China",
+   "route": "worked example in a method document (no sender or recipient)",
+   "language": "Chinese",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate paragraph"
+    ],
+    "source": "The training text uses 信仰三民主義 as the clear text of every exercise (P.4).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 6,
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Academia Historica online viewer, member account, read at reading size on 14 Dec 2026",
+    "image_quality": "good",
+    "notes": "Length counted from the EX lines of transcription.txt by decode.py's layout. "
+   }
+  }
+ ],
+ "system": {
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "none",
+  "types": [
+   "code",
+   "superencipherment"
+  ],
+  "summary": "The standard Chinese telegraph code superenciphered digit by digit without carry by a repeating number, an autokey, a running text key, or a cycle of five digit-substitution rows.",
+  "distinct_symbols": 10,
+  "notes": "Teaching exercises; the clear text is 信仰三民主義 throughout. A student's pencil answers to two encryption exercises agree with the keys (decryption.tsv)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The training text states the clear text of the exercises (信仰三民主義) on P.4; the received telegrams are its encipherments.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "key from archive",
+   "known plaintext"
+  ],
+  "attack": "key from archive",
+  "tools": [
+   "decode.py"
+  ],
+  "human_role": "Andrew Beling chose the archive and set the rules (pace, evidence); AI agents opened the item, transcribed, froze and replayed. No person has checked the transcription yet.",
+  "models": [
+   "Claude Opus 5.5"
+  ],
+  "first_date": "2026-12-14",
+  "last_date": "2026-12-14"
+ },
+ "solution": [
+  {
+   "date": "2026-12-14",
+   "kind": "access",
+   "what": "All 11 images opened on Academia Historica's online viewer, one request at a time.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "transcription",
+   "what": "Rules, keys, exercises and the student's pencil answers transcribed (transcription.txt).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "control",
+   "what": "Before the freeze: plants 1,200/1,200 round trips; 1,000 random keys score at most 0 characters on the two received telegrams; bound frozen (RFC 3161, DigiCert) at 1 of 6.",
+   "technique": [
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "reading",
+   "what": "decode.py decrypts both printed received telegrams to 信仰三民主義 (6/6 each) and reproduces the student's answers to exercises 1C (6/6 groups) and 4A (5/5).",
+   "technique": [
+    "key matching"
+   ],
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not a cipher",
+  "key": "recovered",
+  "method": "not applicable",
+  "method_basis": "The training text prints the keys, the rules and the clear text of its exercises; the replay applies them unchanged.",
+  "first_break": false,
+  "contribution": [
+   "transcription"
+  ],
+  "codes_open": {
+   "open": 0,
+   "total": 12,
+   "tokens_open": 0
+  },
+  "verification": [
+   "contemporary decipherment",
+   "key confirms"
+  ],
+  "validation": {
+   "date": "2026-12-14",
+   "verdict": "not applicable",
+   "notes": "the clear text is stated in the training text; random keys score 0 of 12 characters (verification/pre_freeze_2026-12-14.txt)"
+  },
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the Central Training Corps training text of about 1939 with its keys, rules and exercises, and a student's pencil answers (Academia Historica 008-011001-00018-020)",
+    "date": "1939"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "note": "found the item, transcribed the rules, keys, exercises and the student's answers from the archive's images, and replayed the exercises (14 Dec 2026)",
+    "date": "2026-12-14"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "ex1b",
+    "label": "Exercise 1B: received telegram, fixed add/subtract key 82495",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.tsv",
+    "reading": "reading.md",
+    "translation": "reading.md",
+    "language": "zh",
+    "state": "not prose",
+    "note": "A printed exercise telegram of a training text; the clear text 信仰三民主義 is printed as the answer. Not prose and not a message.",
+    "read_share": 1.0,
+    "summary": "The clear text 信仰三民主義, enciphered with the running key 82495 as a decryption exercise."
+   },
+   {
+    "doc": "ex2b",
+    "label": "Exercise 2B: received telegram, autokey from 暗碼 6937",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.tsv",
+    "reading": "reading.md",
+    "translation": "reading.md",
+    "language": "zh",
+    "state": "not prose",
+    "note": "A printed exercise telegram of a training text; the clear text 信仰三民主義 is printed as the answer. Not prose and not a message.",
+    "read_share": 1.0,
+    "summary": "The clear text 信仰三民主義, enciphered by the chained (autokey) method from 6937 as a decryption exercise."
+   }
+  ],
+  "key_file": "key.json"
+ }
+}
