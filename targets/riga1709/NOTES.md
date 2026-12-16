@@ -54,3 +54,20 @@ Following strict evidence rules, the 8 unglossed 3-digit codes appearing in `003
 - `29` (`00380R` L08 group 7) - read: `29` (scribe's 1-row column slip for `32=y` in *January*); checked: image, decode; 3x zoomed crop confirms clear `29` distinct from `32` (`Maytt` on L05), corresponding to the adjacent grid cell directly above `32=y`.
 - `?` (`00380R` L02 end) - read: clipped terminal digit (`20=t` in *unterdrücket*); checked: image, decode; right paper edge cuts off the second digit after `2`.
 
+
+## Remaining gaps
+
+- Nine unattested nomenclator codes (175, 238, 240, 244, 254, 287, 295, 300, 398) - blocker: workable; other glossed leaves of R0000913 may attest them, only 00375-00377L was used.
+- Torn right margin of 00377R (about 23 words with bracket-restored letters) - blocker: illegible; restorations are unambiguous in context but are the reader's.
+- Human check of the digits against the scan - blocker: workable; both blind transcribers were AI sessions.
+
+The ciphertext-only break of the 24-letter grid by a 5-gram solver is reported by the contributor and is not reproduced here (no solver script or log in the repository). The nomenclator values come from adjacent plaintext.
+
+## Escalation
+
+- [x] siblings: the glossed duplicate 00375-00377L was used for the nomenclator; other glossed leaves of R0000913 not yet opened.
+- [x] clear-pages: no clear copy of 00377R-00380 found in the repository.
+- [x] known-keys: lewenhaupt1706 key compared, all 28 shared code numbers differ.
+- [n/a] print: no printed edition identified.
+- [x] key-rebuild: letters annealed, nomenclators from the gloss, validated on the 00379L holdout.
+- [x] retry: unread groups retried with the full key; the nine codes stay open.

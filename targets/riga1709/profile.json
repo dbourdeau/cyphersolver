@@ -225,8 +225,8 @@
     },
     "class": "read",
     "key": "recovered",
-    "method": "key recovered from ciphertext-only",
-    "method_basis": "All 23 monoalphabetic letters present on 00377R recovered ciphertext-only via 5-gram German model with zero glosses, confirmed 100% and supplemented with 34=q and 23 nomenclators from companion glossed leaves 00375-00377L, then validated one-shot on virgin blind holdout 00379L.",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "The 24-letter grid on 00377R was reported recovered ciphertext-only via a 5-gram German model with zero glosses (solver script and log not shipped: reported, not reproduced); the 23 nomenclator values (139-418) come from the glossed duplicate 00375-00377L (adjacent plaintext). The letters were confirmed 100% and supplemented with 34=q and 23 nomenclators from companion glossed leaves 00375-00377L, then validated one-shot on virgin blind holdout 00379L.",
     "key_evidence": "Pre-registered DigiCert RFC 3161 holdout on virgin 00379L (970 groups, 100% blind A/B agreement, 99.90% coverage, lex = 0.8144 vs best control 0.3775, z = +10.07, 0/200 controls, VALIDATED; tools/holdout/check.py valid) and exact mechanical replay across 2,964 numeric groups (99.63% direct key coverage).",
     "contribution": [
       "transcription",
@@ -236,6 +236,23 @@
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
     "fraction_read_source": "Measured across the three reading files (572 of 585 cipher words read cleanly with 13 unattested 3-digit nomenclator holes left bracketed: 214/219 on 00377R, 171/172 on 00379L, 187/194 on 00380).",
+    "gaps": [
+      {
+        "item": "Nine unattested nomenclator codes (175, 238, 240, 244, 254, 287, 295, 300, 398)",
+        "blocker": "workable",
+        "detail": "Left bracketed with guessed meanings; other glossed leaves of R0000913 may attest them."
+      },
+      {
+        "item": "Torn right margins on 00377R (about 23 words carry bracket-restored letters)",
+        "blocker": "illegible",
+        "detail": "Restorations are the reader's, unambiguous in context."
+      },
+      {
+        "item": "No human check of the transcribed digits against the scan",
+        "blocker": "workable",
+        "detail": "Both blind readers were AI sessions."
+      }
+    ],
     "verification": [
       "matched control",
       "statistical test"
@@ -263,10 +280,10 @@
         "cipher_words": 219,
         "holes": 5,
         "reading_review": {
-          "grade": "A",
-          "by": "Viktor Kvant (AI-assisted reading check)",
-          "date": "2026-12-15",
-          "note": "Coherent early-18th-century chancery German throughout; 5 occurrences of 3 unattested nomenclators (287, 244, 240) and minor right-margin tears cleanly marked."
+          "grade": "B",
+          "by": "PR review of #2477 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-16",
+          "note": "Continuous chancery German; 5 holes of 219 words (codes 287, 244, 240 left bracketed); about 23 words carry bracket-restored letters at torn margins, all unambiguous in context. B not A because the restorations are the reader's."
         },
         "summary": "Adam Ludwig Lewenhaupt opens his secret report to Charles XII by describing how General-Governor Carl Gustaf Frölich verbally abuses him in the open War Council and demands blind obedience whenever Lewenhaupt, the deputy governor, and the magistrate protest Frölich's beer/salt tolls and double-stamped caroliner coins."
       },
@@ -284,9 +301,9 @@
         "holes": 1,
         "reading_review": {
           "grade": "A",
-          "by": "Viktor Kvant (AI-assisted reading check)",
-          "date": "2026-12-15",
-          "note": "Coherent, dramatic German prose with 969/970 groups decoded directly and only a single unattested nomenclator (254) across the entire page."
+          "by": "PR review of #2477 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-16",
+          "note": "Builds full sentences; 1 hole (254) of 172 words; the one frozen holdout page, readable in the stated language."
         },
         "summary": "Lewenhaupt warns Charles XII that Frölich is summoning the Riga City Council and burghers almost daily under threat of heavy fines, imprisonment, and swift military execution to force acceptance of double-stamped 5-öre coins, risking armed resistance and bloodshed ('Mord und Todschlag')."
       },
@@ -303,10 +320,10 @@
         "cipher_words": 194,
         "holes": 7,
         "reading_review": {
-          "grade": "A",
-          "by": "Viktor Kvant (AI-assisted reading check)",
-          "date": "2026-12-15",
-          "note": "Coherent German closing reporting Russian Major-General Bauer's raid on Kockenhusen and ending with the enciphered signature 'Adam L. Lewenhaupt, Riga den 30[ten] Januar[y]'; 5 unattested geographical/military nomenclators left bracketed."
+          "grade": "B",
+          "by": "PR review of #2477 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-16",
+          "note": "Coherent; 6 code holes (398, 300, 175, 295, 238) with plausible guessed meanings kept in brackets; scribal slips marked."
         },
         "summary": "Lewenhaupt reports that provisions will last only until mid-February, describes Russian Major-General Bauer's burning raid at Kockenhusen and withdrawal before Swedish cavalry at Sunzel, prays for news of Charles XII's victories, and signs 'Adam L. Lewenhaupt, Riga den 30[ten] Januar[y]'."
       }
