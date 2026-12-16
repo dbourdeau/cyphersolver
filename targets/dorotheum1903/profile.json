@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "target": "dorotheum1903",
+  "title": "Numerical Dorotheum postcard from Vienna to Sophie Halbgebauer in Bärn (June 1903)",
+  "documents": [
+    {
+      "id": "wien-museum-304524",
+      "read": "read in part",
+      "shelfmark": "Wien Museum 304524 (online object 2812336; Bonartes PKdM_2024.11.29)",
+      "date": "15 Jun 1903",
+      "year": 1903,
+      "country": "Austria-Hungary",
+      "route": "Vienna -> Bärn (Moravský Beroun), Moravia",
+      "places": {
+        "from": "Vienna",
+        "to": "Bärn"
+      },
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 125,
+        "distinct": 20,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Bonartes PKdM_2024.11.29 recto and verso scans (1535x998 px, 1535x1001 px)",
+        "corrections": 0,
+        "image_quality": "good",
+        "notes": "Dual-pass independent visual transcription from true-geometry upright margin crops, audited via local 16x paleographic plates and locked with DigiCert RFC 3161 timestamp before cryptanalysis."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Monoalphabetic decade-marked A1Z26 numerical substitution: base numerals 1-10 with 0, 1, or 2 supra-digit x marks representing +0, +10, and +20.",
+    "symbol_kind": "digits and symbols",
+    "digit_groups": {
+      "width": "1-2",
+      "separation": "spaces"
+    },
+    "distinct_symbols": 26,
+    "diacritics": {
+      "used": true,
+      "note": "Supra-digit x adds +10 (K-T) and double xx adds +20 (U-Z) to base numerals 1-10 (A-J)."
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "separator symbol",
+    "doubled_letters": "written once",
+    "notes": "Dashes separate words except across two line wraps on Margin 1 and one corner wrap between Margin 1 and Margin 2. The verso also carries a 315-degree tilted 5-Heller stamp (Briefmarkensprache)."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "where": "Crackciphers problem 228 (partial reading reported in catalogue #7159; full write-up pending, never consulted)",
+      "found": "before attempt",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "supplied catalogue target and clean-room pipeline specification",
+    "tools": [
+      "reproduce_controls.py (Training-only Family A/B/C sweep and 20 period-matched 1903 Austrian German controls)",
+      "tools/holdout/measure.py (9,999 controls, '|' word breaks, DigiCert RFC 3161)",
+      "docs/_validate.py (de-modern order-4 LM)"
+    ],
+    "models": [
+      "gemini-4-neon"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-16",
+    "last_date": "2026-12-16"
+  },
+  "solution": [
+    {
+      "date": "2026-12-16",
+      "kind": "access",
+      "what": "Downloaded Bonartes recto (1535x998 px), verso (1535x1001 px), and curatorial commentary; verified Wien Museum Online Sammlung (object 2812336, 348x256 px public previews), Vienna departure (c. 13-14 Jun 1903) vs Bärn arrival (15 Jun 1903) postmarks, and zero decipherment.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "transcription",
+      "what": "Cut true-geometry upright margin crops, ran dual-pass transcription audited on local 16x paleographic plates, locked 125 tokens (21 cipher words), and froze a 94/31 (75.2%/24.8%) split with '|' word breaks and DigiCert RFC 3161.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "statistics",
+      "what": "Training-only diagnostics showed 19 distinct (base, mark) symbols, IC = 0.0645, base numerals strictly 1-10 (0 only in 10x), and three mark tiers (plain, x, xx).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "control",
+      "what": "Validated Family A2 solver via reproduce_controls.py --full on 20 period-matched 1903 Austrian German postcard controls (20/20 exact key recovery).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "solver",
+      "technique": [
+        "key-structure hypothesis",
+        "language-model scoring"
+      ],
+      "what": "Swept Families A, B, and C on Training only (reproduce_controls.py --full); Family A2 direct A1Z26 (base + 10*n_x) achieved 97.87% lexicon coverage and -2.610 LM score.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "verification",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "One-shot holdout on unseen 31-token Margins 2-3 (RESULT_v1.json, 9,999 controls, '|' word breaks): lex 0.7419 vs controls best 0.5806 (bar 0.7306), mean 0.0772, z = 7.28, p = 0.0001, 0/9999 controls at or above -> VALIDATED; tools/holdout/check.py valid.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "verification",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Statistical validation (docs/_validate.py) on 125 tokens against de-modern: reading -2.006, null-1 z = 9.1 (p = 0.005), null-2 z = 14.0, verdict pass; negative control (--control) verdict fail.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Decade-marked A1Z26 numerical key (base 1-10 + 10*n_x) recovered from Margin 1 Training slice alone (94 tokens), frozen, and validated on the unseen 31-token Margins 2-3 holdout.",
+    "key_evidence": "Pre-registered one-shot holdout on unseen Margins 2-3 (verification/RESULT_v1.json, 9,999 controls, '|' word breaks): lex 0.7419 vs controls best 0.5806 (bar 0.7306, z = 7.28, p = 0.0001 -> VALIDATED).",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "replay.json / reading.md: 19 exact of 21 cipher words (2 marked writer-slip holes: Freund[s]chaft, entz[w]ein); 124 of 125 cipher units (99.2%) exact.",
+    "fraction_read": 0.905,
+    "verification": [
+      "matched control",
+      "historical consistency",
+      "statistical test"
+    ],
+    "validation": {
+      "date": "2026-12-16",
+      "model": "de-modern",
+      "file": "validation.tsv",
+      "tokens": 125,
+      "types": 20,
+      "score": -2.006,
+      "verdict": "pass",
+      "notes": "docs/_validate.py dorotheum1903 pass (125 read tokens, 20 types, polyphony 0.0; random keys -6.947 z=9.1, shuffled refit -4.012 z=14.0); --control returned fail."
+    },
+    "gaps": [
+      {
+        "item": "M2L1 W21 (Freund[s]chaft, 6 8x 5 1xx 4x 4 9 3 8 1 6 10x)",
+        "blocker": "needs-physical-access",
+        "detail": "Writer omitted the supra-digit x over 9 on the unique postcard; no second contemporary copy exists to confirm the slip externally."
+      },
+      {
+        "item": "M3L1 W23 (entz[w]ein, 5 4x 10x 6xx 5 9 4x)",
+        "blocker": "needs-physical-access",
+        "detail": "Writer omitted 3xx between 6xx and 5 on the unique postcard; no second contemporary copy exists to confirm the slip externally."
+      },
+      {
+        "item": "M3L1 clear closing signature ({Mit Gruß [?v. Ella.]})",
+        "blocker": "needs-physical-access",
+        "detail": "Faint abraded pencil strokes (8-12 px tall in the 1535x998 Bonartes JPEG; Wien Museum online portal serves only 348x256 previews) require physical inspection of Wien Museum I.N. 304.524 or an offline master TIFF."
+      }
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "impossiblebearclaw",
+        "role": "solution",
+        "note": "Ciphertext-only recovery of decade-marked A1Z26 key on Training slice, pre-registered 9,999-control holdout validation (VALIDATED), and reproducible control suite.",
+        "date": "2026-12-16"
+      },
+      {
+        "who": "impossiblebearclaw",
+        "role": "transcription",
+        "note": "First full dual-pass visual transcription of all three recto margins (125 cipher tokens) from Bonartes scans.",
+        "date": "2026-12-16"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "wien-museum-304524",
+        "label": "Dorotheum postcard from Vienna to Sophie Halbgebauer in Bärn (June 1903)",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "reading_section": "Recto Margins",
+        "translation": "translation.md",
+        "language": "de",
+        "state": "read in part",
+        "read_share": 0.905,
+        "cipher_words": 21,
+        "holes": 2,
+        "cipher_markup": "⟦⟧",
+        "summary": "A rhyming four-line German postcard verse dedicating a greeting of friendship to Fräulein Sophie Halbgebauer while teasing that if reciprocation keeps waiting, their friendship may fall apart (19 of 21 cipher words exact, 2 unconfirmed writer-slip holes)."
+      }
+    ],
+    "key_file": "key.tsv"
+  }
+}
