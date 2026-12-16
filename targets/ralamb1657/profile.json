@@ -1,8 +1,43 @@
 {
  "schema_version": 1,
  "target": "ralamb1657",
- "title": "Clas Rålamb and Gotthard Vellingk, Constantinople, to Charles X Gustav, 1657 (catalogue 2258): number code rebuilt from the glossed letter of 27 May and tested on a held-out glossed copy; the bare runs of image 104 deciphered (one short phrase), those of image 114 in part",
+ "title": "Clas Rålamb and Gotthard Vellingk, Silistria and Constantinople, to Charles X Gustav, 1657 (catalogue 2258): number code rebuilt from the glossed letter of 27 May and tested on held-out glossed image 75 and bare images 63-64; bare runs of images 63-64 (1/11 May, Silistria) and 104 deciphered, those of image 114 in part",
  "documents": [
+  {
+   "id": "img063_may1657",
+   "read": "read",
+   "shelfmark": "Stockholm, Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/2/2 (image series 40008933), images 63 and 64 left (dated and signed on 64 right)",
+   "date": "1657-05-01 / 1657-05-11 (1/11 Maij Ao. 1657)",
+   "year": 1657,
+   "country": "Sweden",
+   "route": "Clas Rålamb, Silistria (Dröster) -> Charles X Gustav",
+   "places": {
+    "from": "Silistria (Dröster)",
+    "to": "unknown"
+   },
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "pages": 2,
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on images 63-64. Deciphered using the pre-existing key from glossed images 22-23 and 75, extending it with newly witnessed codes (107 e, 93 p, 15 x, 106 a, 79 m, 77 ö, and nulls 109, 30, 3) in key_063.tsv."
+   },
+   "length": {
+    "tokens": 204,
+    "distinct": 49,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_063.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Riksarkivet IIIF images 40008933_00063 and _00064 at max resolution (lbiiif.riksarkivet.se)",
+    "image_quality": "good",
+    "notes": "Two independent blind AI readers (transcription_063_pass1.txt and transcription_063_pass2.txt; neither shown any key; no human palaeographer checked the signs) agreed on 201/204 groups (98.53%). The 3 disagreements were adjudicated on 4x crops before applying any key; L11 tok 17 (28) and L15 tok 14 (86) were agreed by both readers and kept verbatim."
+   }
+  },
   {
    "id": "img114_jun1657",
    "read": "read in part",
@@ -165,11 +200,11 @@
    "present": "unknown"
   },
   "nulls": {
-   "present": "unknown"
+   "present": true
   },
   "key_order": "random",
   "word_division": "kept",
-  "notes": "Key: 57 numbers frozen from the glossed runs of images 22-23, 6 values added after the held-out test (72 g, 86 d, 105 ö and 50 k confirmed by the image-75 gloss; 67 p and 7 z from one bare-run word each). Open: 15, 93 (or 97), 97, 108, 2. The catalogue's numbers in the 800s were not met in the passages worked. Exceptions: 79 = t once (image 22, at the fold, could be 74) against m twice in 75; 9 = m once in 75; 31 = s once in the pairs."
+  "notes": "Key: 57 numbers frozen from the glossed runs of images 22-23, 6 values added after the held-out test (72 g, 86 d, 105 ö and 50 k confirmed by the image-75 gloss; 67 p and 7 z from one bare-run word each). Open: 15, 93 (or 97), 97, 108, 2. The catalogue's numbers in the 800s were not met in the passages worked. Exceptions: 79 = t once (image 22, at the fold, could be 74) against m twice in 75; 9 = m once in 75; 31 = s once in the pairs. Images 63-64 (14 Dec 2026, key_063.tsv) confirm 107 = e (7x), 93 = p (wänskap, confirming 114 uplopp), 15 = x (exaggerade), 106 = a (wara), 79 = m (3rd witness: Portam), 77 = ö (4x), and word/clause-end nulls 109 (4x), 30 (2x), 3 (1x); 28 (L11 owänska[28]) remains open (unattested p homophone or slip for 18)."
  },
  "conditions": {
   "prior_solution": {
@@ -193,7 +228,7 @@
    "AI language-model agents (WAINUT), viewing the images"
   ],
   "first_date": "2026-11-06",
-  "last_date": "2026-11-06"
+  "last_date": "2026-12-15"
  },
  "solution": [
   {
@@ -264,7 +299,29 @@
   "kind": "reading",
   "what": "Decrypted with scripts/decrypt.py (reproduced exactly at the PR review). 112-113: 24 words, 18 verbatim (75.0%), 3 marked repairs, 3 binding-fold holes; 115-116: 28 words, 22 verbatim (78.6%), 1 marked repair, 5 holes; no open codes. Bare runs inside clear Swedish, labelled not prose; scripts/reading.py and scripts/check_marks.py pass.",
   "result": "worked"
- }
+ },
+  {
+   "date": "2026-12-14",
+   "kind": "transcription",
+   "what": "Two independent blind AI readers transcribed the 10 bare cipher runs of images 63-64 (Silistria, 1/11 May 1657, 204 groups) from full-resolution IIIF scans: 201/204 raw agreement (98.53%); 3 disagreements adjudicated on 4x crops before applying any key.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Pre-registered out-of-sample holdout (verification_063/, frozen with DigiCert RFC 3161 at 2026-12-14T15:40:51Z and pushed before measurement) testing the pre-existing 6 Nov 2026 key (61 codes) on bare images 63-64 against independent Swedish lexicon_sv_v1.txt: lex = 0.3476 vs 200 controls (mean 0.0542, best 0.2353, 0/200 controls at or above real, z = +7.18, p = 0.005); missed the pre-registered 0.45 bar because high-frequency 107 = e (7x) was absent from the 6 Nov key and 77 was mapped to y rather than ö.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "reading",
+   "what": "Extended key_063.tsv (leaving key_frozen.tsv and key.tsv untouched) decodes images 63-64 mechanically via scripts/decrypt.py: 31 of 33 cipher words verbatim from the signs (93.9%), with reading_063.md and translation_063.md.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "class": "read in part",
@@ -277,7 +334,7 @@
   ],
   "fraction_read": 0.1,
   "fraction_read_method": "estimated",
-  "fraction_read_source": "Four bare image groups (104, 114, 112-113 and 115-116; 35 of the 44 cipher words of 104 and 114, 18 of 24 of 112-113 and 22 of 28 of 115-116 verbatim from the signs) out of about 30 images with number runs seen on the inspected contact sheets of the 132-image volume (sheets of images 49-72, 85-103 and 121-132 not inspected); the glossed letters are not counted. The bare images are short runs inside clear letters, marked not prose in the texts. A rough estimate from images, not counted groups.",
+  "fraction_read_source": "Five bare image groups (104, 114, 63-64, 112-113 and 115-116; 35 of the 44 cipher words of 104 and 114, 31 of 33 of 63-64, 18 of 24 of 112-113 and 22 of 28 of 115-116 verbatim from the signs) out of about 30 images with number runs seen on the inspected contact sheets of the 132-image volume (sheets of images 49-72, 85-103 and 121-132 not inspected); the glossed letters are not counted. The bare images are short runs inside clear letters, marked not prose in the texts. A rough estimate from images, not counted groups.",
   "verification": [
    "independent verification",
    "contemporary decipherment",
@@ -318,9 +375,38 @@
    "date": "2026-12-15",
    "source": "https://github.com/dbourdeau/cyphersolver/pull/2406",
    "published": false
-  }
+  },
+   {
+    "who": "kvant",
+    "role": "solution",
+    "note": "Dual blind AI transcription, DigiCert RFC 3161 pre-registered holdout, extended key_063.tsv (resolving 107=e, 93=p, 15=x, 106=a, 79=m, 77=ö, nulls 109/30/3), and full reading/translation of bare Silistria letter (images 63-64, 1/11 May 1657).",
+    "date": "2026-12-14"
+   }
   ],
   "texts": [
+   {
+    "doc": "img063_may1657",
+    "label": "Images 63-64, letter of 1/11 May 1657 (Silistria): 10 bare runs",
+    "transcription": "transcription_063.txt",
+    "decryption": "decryption_063.txt",
+    "reading": "reading_063.md",
+    "translation": "translation_063.md",
+    "language": "sv",
+    "state": "read in part",
+    "read_share": 0.939,
+    "cipher_words": 33,
+    "holes": 2,
+    "summary": "Rålamb's audience with Melek Ahmed Pasha in Silistria (the same letter that describes drinking coffee and sherbet): the Pasha was at first haughty, so Rålamb stood firm on Charles X Gustav's honour, spoke sharply about Swedish friendship or enmity, moved him most by exaggerating Muscovite strength and the Tsar's envoys in Venice, and reports that affairs at the Porte are in poor condition.",
+    "note": "31 of 33 cipher words (93.9%) verbatim from the signs via scripts/decrypt.py with key_063.tsv; 1 open/scribal code (28 in owänska[28]) and 1 re-inked scribal slip (86 for 80 in {s/d}lätte). Pre-registered out-of-sample holdout of the pre-existing 6 Nov 2026 key (verification_063/RESULT_v1.json) gave lex = 0.3476, z = +7.18, 0/200 controls (NOT VALIDATED vs 0.45 bar due to newly attested 107 = e and 77 = ö).",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2332 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-15",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read reading_063.md and translation_063.md as sentences against the clear text around the runs; the Swedish builds coherent sentences with two holes (28, 86) in 33 cipher words; the lines break mid-word and the translation normalises them. New key values are learned from the same letter. Replaces the contributor's own self-graded review, which does not count."
+    }
+   },
    {
     "doc": "img114_jun1657",
     "label": "Image 114, letter of June 1657: 30 bare runs",
@@ -384,7 +470,8 @@
   ],
   "key_file": [
    "key.tsv",
-   "key_frozen.tsv"
+   "key_frozen.tsv",
+   "key_063.tsv"
   ],
   "gaps": [
    {

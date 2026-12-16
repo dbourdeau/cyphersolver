@@ -143,6 +143,12 @@ or in MID files 9140-103 and 4131-44, which are not digitised. A web search (Olg
   and 59. The item is no longer "not viewed".
 - **Prior art:** read by the Bureau in 1917; the text of that reading is not located.
 
+## Image check (issue 2376, 15 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all internal) checked all eight lines of the two copies of the symbol message (NARA M1085 roll 302, frames 0039 and 0058, with the key strips on 0042 and 0059) against the filed key and minimumnz's `key.tsv`. Reproduced here: the eight output lines of his table (*AL DELEGADO ALEMAN*, *MEXICO ACETO PROPOSI*, *CIONES SUBMARINOS*, *AVASTECERAN PUERTO*, *PRONTO ATAQUE FRONTE*, *CHIHUAHUA ESPEREN*, *ORDENES*, *HOROTSWISCHKA*) equal `minimumnz/decryption.txt` line by line. His shape labels (the 121 signs) were not recounted, and his remarks on the three provisional readings (*ACETO* with no separate P, the weak F and E of *FRONTE*, the extra zig before the W of *HOROTSWISCHKA*) are his readings of the scans, which were not opened here. No key or reading change.
+
+His "human review" is his own check with AI tools, not a second independent reader.
+
 ## Remaining gaps
 
 - ACETO on L2, FRONTE across the damaged edge and HOROTSWISCHKA on L8 - blocker: illegible. Check the L2 wedge, the end of L5 and the uncertain W and K in the signature against a clearer copy.
