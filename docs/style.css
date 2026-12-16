@@ -1970,6 +1970,17 @@ table.ptsb tfoot th{border-top:1px solid var(--rule);text-align:left}
 table.ptsb tfoot th.n{text-align:right;font-variant-numeric:tabular-nums}
 ol.ptop{font-family:var(--ui);font-size:var(--fs-sm);padding-left:1.4rem}
 ol.ptop li{margin:.25rem 0}
+.scurve{max-width:34rem;margin:1.2rem 0}
+.scurve svg{display:block;overflow:visible}
+.scurve .sc-c{fill:none;stroke:var(--gold);stroke-width:2}
+.scurve .sc-g{stroke:var(--rule);stroke-width:1}
+.scurve .sc-t{fill:var(--muted);font:11px var(--ui)}
+.scurve .sc-d{stroke:var(--bg,#0b0f17);stroke-width:1;fill-opacity:.85}
+.scurve .sc-d.full,.scurve .sc-k.full{fill:#f2c45a;background:#f2c45a}
+.scurve .sc-d.part,.scurve .sc-k.part{fill:#3987e5;background:#3987e5}
+.scurve .sc-d.resolve,.scurve .sc-k.resolve{fill:#8a94a0;background:#8a94a0}
+.scurve .sc-leg{display:flex;gap:1rem;font:var(--fs-sm) var(--ui);margin:.4rem 0 .2rem}
+.scurve .sc-k{display:inline-block;width:.7rem;height:.7rem;border-radius:50%;margin-right:.35rem;vertical-align:-.05rem}
 
 /* home-page sponsor band (sponsors_band in _build_site.py, data in sponsors.json); the wall on sponsors.html shares .sp */
 .spband{margin:1.2rem 0 2rem;padding:1rem 1.3rem;border:1px solid var(--rule);border-radius:var(--radius);background:var(--panel);display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.4rem}

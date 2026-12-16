@@ -16,7 +16,7 @@ else, not a re-solve of the project's own result); a later independent re-solve 
 direct credit earns a flat amount, once per target.  Credits for a key or decipherment used, or an earlier solution,
 record sources and earn nothing.  Everything is computed at build time; nothing is stored.
 """
-import collections
+import collections, html
 import _methods as M
 import _ranking as RK
 
@@ -52,16 +52,28 @@ def is_full(p):
     return o.get('class') == 'read' or (isinstance(fr, (int, float)) and fr >= READ_BAR)
 
 
+def share_of(p):
+    """The share read, 0-1: fraction_read, else 1 for a read target and PARTIAL_UNMEASURED for a partial one."""
+    o = (p or {}).get('outcome') or {}
+    fr = o.get('fraction_read')
+    if isinstance(fr, (int, float)): return max(0.0, min(1.0, fr))
+    return 1.0 if is_full(p) else PARTIAL_UNMEASURED if o.get('class') == 'read in part' else 0.0
+
+
+def completeness(p):
+    """The completeness factor: 1 for a full read, share ** PARTIAL_EXP for a partial one, 0 for a text not read."""
+    o = (p or {}).get('outcome') or {}
+    if is_full(p): return 1.0
+    return share_of(p) ** PARTIAL_EXP if o.get('class') == 'read in part' else 0.0
+
+
 def solve_value(folder, p):
     """(points, full, score, scored) for a solution of this target, before the re-solve discount."""
     o = (p or {}).get('outcome') or {}
     m = o.get('method')
     if m not in METHOD: return 0, False, None, False
     full = is_full(p)
-    fr = o.get('fraction_read')
-    if full: comp = 1.0
-    elif o.get('class') == 'read in part': comp = min(1.0, fr if isinstance(fr, (int, float)) else PARTIAL_UNMEASURED) ** PARTIAL_EXP
-    else: comp = 0.0                    # key obtained, text not read
+    comp = completeness(p)              # 0 when the key was obtained but the text not read
     sc = scores().get(folder)
     s = sc if sc is not None else DEFAULT_SCORE[m]
     return BASE * METHOD[m] * comp * 2 ** (s - 3), full, s, sc is not None
@@ -69,7 +81,7 @@ def solve_value(folder, p):
 
 def points(ent, profiles, authored=lambda f: True):
     """{'total', 'by': Counter(kind -> points), 'n': Counter(kind -> targets), 'solves': [(pts, folder, full)], 'n_full'}"""
-    by, n, solves = collections.Counter(), collections.Counter(), []
+    by, n, solves, curve = collections.Counter(), collections.Counter(), [], []
     roles = collections.defaultdict(set)
     for f, c in ent['items']: roles[f].add(c['role'])
     for f, rs in roles.items():
@@ -81,13 +93,14 @@ def points(ent, profiles, authored=lambda f: True):
                 if kind == 'resolve': v *= RESOLVE
                 by[kind] += v; n[kind] += 1
                 solves.append((v, f, full and kind != 'resolve'))
+                curve.append((share_of(p), completeness(p), f, kind))
         if 'new cipher' in rs or 'new cipher with solution' in rs:
             v = FLAT['new cipher'] if 'new cipher' in rs else NEW_WITH_SOLUTION_BONUS
             by['new cipher'] += v; n['new cipher'] += 1
         for r in ('verification', 'key corrected', 'transcription', 'identification', 'pointer'):
             if r in rs: by[r] += FLAT[r]; n[r] += 1
     by = collections.Counter({k: round(v) for k, v in by.items()})
-    return dict(total=sum(by.values()), by=by, n=n, solves=sorted(solves, reverse=True), n_full=n['full'])
+    return dict(total=sum(by.values()), by=by, n=n, solves=sorted(solves, reverse=True), n_full=n['full'], curve=curve)
 
 
 def fmt(v):
@@ -136,3 +149,29 @@ def rules_html():
 <div class="tw"><table class="ctable"><thead><tr><th>Other credits, once per target</th><th class="n">Points</th></tr></thead><tbody>{flat}</tbody></table></div>
 </div>
 <p class="cmuted">Credits for a key or decipherment used, or for an earlier solution, record the sources a reading built on and earn no points. Points are worked out at every build from the profiles and the ranking, so a new credit or a rescored row moves the table at the next build.</p>'''
+
+
+def curve_svg(pr, label):
+    """The solve curve: share read (x) against the share of a full solve's points it earns (y), the curve itself and one
+    dot per solution of theirs.  label(folder) gives a dot's tooltip text."""
+    W, H, L, R, T, B = 340, 210, 40, 14, 14, 34
+    X = lambda x: L + x * (W - L - R)
+    Y = lambda y: T + (1 - y) * (H - T - B)
+    pts = ' '.join(f'{X(i / 100):.1f},{Y((i / 100) ** PARTIAL_EXP):.1f}' for i in range(0, int(READ_BAR * 100) + 1))
+    path = f'<polyline class="sc-c" points="{pts}"/><polyline class="sc-c" points="{X(READ_BAR):.1f},{Y(READ_BAR ** PARTIAL_EXP):.1f} {X(READ_BAR):.1f},{Y(1):.1f} {X(1):.1f},{Y(1):.1f}"/>'
+    grid = ''.join(f'<line class="sc-g" x1="{X(0)}" x2="{X(1):.1f}" y1="{Y(v):.1f}" y2="{Y(v):.1f}"/><text class="sc-t" x="{X(0) - 6}" y="{Y(v) + 4:.1f}" text-anchor="end">{v:g}</text>' for v in (0, .25, .5, .75, 1))
+    grid += ''.join(f'<text class="sc-t" x="{X(v):.1f}" y="{H - B + 16}" text-anchor="middle">{int(v * 100)}%</text>' for v in (0, .25, .5, .75, 1))
+    grid += f'<text class="sc-t" x="{X(.5):.1f}" y="{H - 3}" text-anchor="middle">share of the text read</text>'
+    dots = []
+    for share, comp, f, kind in sorted(pr.get('curve') or [], key=lambda d: d[3] == 'full'):
+        cls = 'full' if kind == 'full' else 'resolve' if kind == 'resolve' else 'part'
+        tip = html.escape(f'{label(f)}: {int(round(share * 100))}% read, earns {comp:.2f} of a full solve' + (' (a re-solve, a quarter of that)' if kind == 'resolve' else ''), quote=True)
+        dots.append(f'<circle class="sc-d {cls}" cx="{X(share):.1f}" cy="{Y(comp):.1f}" r="4" data-tip="{tip}"><title>{tip}</title></circle>')
+    n_full = sum(1 for d in pr.get('curve') or [] if d[3] == 'full'); n_part = sum(1 for d in pr.get('curve') or [] if d[3] == 'partial')
+    return (f'<figure class="dcard scurve"><figcaption>The solve curve: what a reading earns, by how much of it is read</figcaption>'
+            f'<svg viewBox="0 0 {W} {H}" width="100%" role="img" aria-label="Solve curve with {n_full} full and {n_part} partial solves">'
+            f'<text class="sc-t" x="10" y="{Y(.5):.1f}" transform="rotate(-90 10 {Y(.5):.1f})" text-anchor="middle">share of a full solve</text>'
+            f'{grid}{path}{"".join(dots)}</svg>'
+            f'<p class="sc-leg"><span><i class="sc-k full"></i>full solve ({n_full})</span><span><i class="sc-k part"></i>partial ({n_part})</span>'
+            + ('<span><i class="sc-k resolve"></i>re-solve</span>' if any(d[3] == 'resolve' for d in pr.get('curve') or []) else '')
+            + f'</p><p class="cmuted">Below {int(READ_BAR * 100)}% read, a reading earns the share read to the power {PARTIAL_EXP}; at {int(READ_BAR * 100)}% it counts as read and earns the full amount.</p></figure>')

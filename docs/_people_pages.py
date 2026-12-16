@@ -416,7 +416,7 @@ def one_page(w, c, ent, ctx, shell):
 <h2 id="badges">Badges</h2>
 <p>Eleven badges in five tiers each, Bronze, Silver, Gold, Diamond and Master, earned from the credits below; the bar under each shows the way to the next tier. Honours are one-off distinctions. <a href="contributors.html#badges">Who holds what &rarr;</a></p>
 {A.cabinet_html(st, hon)}
-{f'<h2 id="points">Points</h2><p>{P.EXPLAIN} <a href="contributors.html#points">The scoring in full &rarr;</a></p>' + P.breakdown_html(pr, lambda f: plain_link(f, pages_by_folder, profiles)) + f'<h2 id="activity">Activity</h2><p>Every day with a direct contribution (a solution, a new cipher, a check, a key correction, a transcription, an identification, historical research or a pointer), dated by the credit or by the day its write-up went up. Hover a square for the day.</p>' + A.heatmap(ds, ctx['today'], big=True) if ds else ''}
+{f'<h2 id="points">Points</h2><p>{P.EXPLAIN} <a href="contributors.html#points">The scoring in full &rarr;</a></p>' + P.breakdown_html(pr, lambda f: plain_link(f, pages_by_folder, profiles)) + P.curve_svg(pr, lambda f: plain_title(pages_by_folder[f]) if f in pages_by_folder else ((profiles.get(f) or {}).get('title') or f)) + f'<h2 id="activity">Activity</h2><p>Every day with a direct contribution (a solution, a new cipher, a check, a key correction, a transcription, an identification, historical research or a pointer), dated by the credit or by the day its write-up went up. Hover a square for the day.</p>' + A.heatmap(ds, ctx['today'], big=True) if ds else ''}
 <h2 id="mix">What they add</h2>
 <p>Their targets counted once per kind of credit.</p>
 {A.mix_bar(A.mix_counts(ent), 'mixbar big')}
