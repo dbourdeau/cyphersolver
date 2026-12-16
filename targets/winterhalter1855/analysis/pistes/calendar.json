@@ -1,0 +1,202 @@
+{
+  "header": {
+    "prefixes": [
+      [
+        1,
+        "51 22 31 15"
+      ],
+      [
+        2,
+        "52 41 23 33"
+      ],
+      [
+        3,
+        "24 33 52 23"
+      ],
+      [
+        4,
+        "43 52 23 41"
+      ],
+      [
+        5,
+        "21 34 29 27"
+      ],
+      [
+        6,
+        "21 44 42 23"
+      ],
+      [
+        7,
+        "28 01 52 23"
+      ],
+      [
+        8,
+        "22 52 11 52"
+      ],
+      [
+        9,
+        "27 02 23 22"
+      ]
+    ],
+    "first_unique": 8,
+    "margin_distinct": 15,
+    "count_before": [
+      3,
+      6,
+      9,
+      10,
+      12,
+      15
+    ]
+  },
+  "fit": {
+    "start": {
+      "3": {
+        "windows": 23,
+        "min_symbols": 8
+      },
+      "4": {
+        "windows": 22,
+        "min_symbols": 9,
+        "fits": []
+      },
+      "6": {
+        "windows": 20,
+        "min_symbols": 12
+      },
+      "8": {
+        "windows": 18,
+        "min_symbols": 16,
+        "with_breaks": []
+      }
+    },
+    "end": {
+      "3": {
+        "windows": 23,
+        "min_symbols": 11
+      },
+      "4": {
+        "windows": 22,
+        "min_symbols": 13,
+        "fits": []
+      },
+      "6": {
+        "windows": 20,
+        "min_symbols": 17
+      },
+      "8": {
+        "windows": 18,
+        "min_symbols": 18,
+        "with_breaks": []
+      }
+    },
+    "anchor": {
+      "3": {
+        "windows": 20,
+        "min_symbols": 4
+      },
+      "4": {
+        "windows": 19,
+        "min_symbols": 7,
+        "fits": [
+          {
+            "offset": -2,
+            "forward": false,
+            "kind": "md",
+            "count": 2160
+          },
+          {
+            "offset": -1,
+            "forward": true,
+            "kind": "dm",
+            "count": 5112
+          }
+        ]
+      },
+      "6": {
+        "windows": 17,
+        "min_symbols": 11
+      },
+      "8": {
+        "windows": 15,
+        "min_symbols": 15,
+        "with_breaks": []
+      }
+    }
+  },
+  "fit_alt": {
+    "start": {
+      "3": {
+        "windows": 23,
+        "min_symbols": 8
+      },
+      "4": {
+        "windows": 22,
+        "min_symbols": 9,
+        "fits": []
+      },
+      "6": {
+        "windows": 20,
+        "min_symbols": 12
+      },
+      "8": {
+        "windows": 18,
+        "min_symbols": 16,
+        "with_breaks": []
+      }
+    },
+    "end": {
+      "3": {
+        "windows": 23,
+        "min_symbols": 11
+      },
+      "4": {
+        "windows": 22,
+        "min_symbols": 13,
+        "fits": []
+      },
+      "6": {
+        "windows": 20,
+        "min_symbols": 17
+      },
+      "8": {
+        "windows": 18,
+        "min_symbols": 18,
+        "with_breaks": []
+      }
+    },
+    "anchor": {
+      "3": {
+        "windows": 20,
+        "min_symbols": 4
+      },
+      "4": {
+        "windows": 19,
+        "min_symbols": 7,
+        "fits": [
+          {
+            "offset": -2,
+            "forward": false,
+            "kind": "md",
+            "count": 2160
+          },
+          {
+            "offset": -1,
+            "forward": true,
+            "kind": "dm",
+            "count": 5112
+          }
+        ]
+      },
+      "6": {
+        "windows": 17,
+        "min_symbols": 11
+      },
+      "8": {
+        "windows": 15,
+        "min_symbols": 15,
+        "with_breaks": []
+      }
+    }
+  }
+}

@@ -1,51 +1,94 @@
 {
  "schema_version": 1,
  "target": "winterhalter1855",
- "title": "Catalogue 787 — Cipher texts reported on a photographic copy after Winterhalter (Friedman Item 1040)",
+ "title": "Catalogue 787 — Inscriptions on a reproduction of Florinda after Winterhalter (Friedman Item 1040)",
  "documents": [
   {
    "id": "1040",
    "shelfmark": "George C. Marshall Foundation, William F. Friedman Collection, Item 1040, photographs and worksheets",
-   "date": "Marks undated. The candidate painting is dated 1855.",
+   "date": "Undated inscriptions on a reproduction of Florinda. The date of the engraving does not date the marks.",
    "year": "unknown",
    "country": "unknown",
-   "language": "unknown",
-   "cleartext_in_document": "unknown",
-   "plaintext": "unknown",
-   "length": "unknown",
-   "transcription": {
-    "by": "unknown",
-    "image_quality": "no images",
-    "notes": "Item 1040 not seen. The numbers in sitters.tsv belong to BnF De Vinck 16672 only."
+   "language": "English titles with French forms and proper names",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
    },
-   "read": "not read"
+   "length": {
+    "tokens": 282,
+    "distinct": 35,
+    "unit": "symbols",
+    "measured": true,
+    "file": "analysis/pistes/ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Item 1040, pp. 1–4, checked against the Friedman worksheets, pp. 5–13.",
+    "image_quality": "fair",
+    "notes": "Photo reading preferred. Eight positions flagged in readings.csv. Numerals identify symbols only."
+   },
+   "read": "read in part",
+   "pages": 13
   }
  ],
  "system": {
-  "types": ["undetermined"],
-  "summary": "No sign series can be verified without the photographic copy or the worksheets.",
-  "symbol_kind": "unknown",
-  "distinct_symbols": "unknown",
-  "diacritics": "unknown",
-  "homophones": "unknown",
-  "nomenclator": "unknown",
-  "nulls": "unknown",
-  "key_order": "unknown"
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Pigpen-style alphabet in pairs across three angles, a nine-cell grid and the remaining angle. Double dots mark probable nulls.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 35,
+  "diacritics": {
+   "used": true,
+   "note": "Zero or one dot selects a letter. Two dots indicate apparent filler."
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true,
+   "count": 13
+  },
+  "key_order": "alphabetical"
  },
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "No matching reading located. Sheldon records Friedman's unsuccessful attempt.",
+   "where": "No prior reading identified in the documented searches. Priority unverified.",
    "found": "not found",
    "used": false
   },
-  "inputs": ["cleartext context"],
-  "attack": "none",
-  "human_role": "Selected the target. No human verification of signs claimed.",
-  "tools": ["web search", "GitHub CLI", "curl", "Python", "Pillow", "Poppler", "ImageMagick", "Playwright"],
-  "models": ["OpenAI Codex (GPT-6)"],
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Selected the target and supplied the scan. No independent plaintext reading provided.",
+  "tools": [
+   "web search",
+   "GitHub CLI",
+   "curl",
+   "Python",
+   "Pillow",
+   "Poppler",
+   "ImageMagick",
+   "Playwright",
+   "NumPy",
+   "C++17",
+   "OpenCV",
+   "CypherSolver lang"
+  ],
+  "models": [
+   "OpenAI Codex (GPT-6)"
+  ],
   "first_date": "2026-12-15",
-  "last_date": "2026-12-15"
+  "last_date": "2026-12-16"
  },
  "solution": [
   {
@@ -57,7 +100,9 @@
   {
    "date": "2026-12-15",
    "kind": "hypothesis",
-   "technique": ["contextual inference"],
+   "technique": [
+    "contextual inference"
+   ],
    "what": "Compared all eight attendants of MMPO 941 with Vizetelly pp. 70–72. The composition fits but the photographic copy is unconfirmed.",
    "result": "partial"
   },
@@ -72,25 +117,244 @@
    "kind": "access",
    "what": "No identifiable image of the photographic copy or worksheets located in public records.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "access",
+   "what": "User supplied a 13-page Item 1040 scan. Page 3 identifies the image as Florinda.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "transcription",
+   "what": "Compared nine lines and nine labels with the worksheets. Eight readings remain uncertain.",
+   "result": "partial",
+   "technique": [
+    "manual reconstruction"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "verification",
+   "what": "Image registration supports a crop of the Eichens engraving family. Exact edition unknown.",
+   "result": "partial",
+   "technique": [
+    "contextual inference"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "statistics",
+   "what": "Compared labels, dot patterns, positions and intervals. Found a nonunique association with line starts.",
+   "result": "partial",
+   "technique": [
+    "statistical test",
+    "repeat/pattern analysis"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "hypothesis",
+   "what": "One exclusive 2–8 digit run per line is impossible in the working transcription.",
+   "result": "ruled out",
+   "technique": [
+    "exhaustive search"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "solver",
+   "what": "Tested mixed alphabets, paired signs, ternary dots and keyed geometric alphabets in three languages.",
+   "result": "failed",
+   "technique": [
+    "simulated annealing",
+    "exhaustive search",
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "control",
+   "what": "Tested synthetic records, structured permutations and seven leave-one-out refits. Those solvers failed.",
+   "result": "partial",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "hypothesis",
+   "what": "Removing the two-dot signs leaves a distinct common index in each margin and at each line start. Inferred labels A to I.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "solver",
+   "what": "One of 5760 pair alphabets gives the nine initials. Projected the order to all signs.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "control",
+   "what": "The same key ranks first on the bodies from sign five in three languages, even dropping one row. Three matched synthetic keys recovered.",
+   "result": "worked",
+   "technique": [
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "reading",
+   "what": "Recovered all nine labels and a list of the Empress and her court. Retained the raw irregularities.",
+   "result": "partial",
+   "technique": [
+    "manual reconstruction"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "verification",
+   "what": "Cross-checked against the already known Compiègne roster after key derivation. Third identification particularly uncertain.",
+   "result": "partial",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "verification",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "Toggled the eight doubtful sign positions independently under the fixed key. All 256 cases preserve the labels. Only the bodies of G and H vary.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 282 tokens, 35 types, en-modern order 4: reading -3.638 per letter; random keys -7.489 (z 5.7); key annealed onto shuffled ciphertext best -3.964 (mean -4.113, z 4.3); annealer on the real text -3.713. Verdict: pass.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "offline only",
-  "key": "none",
-  "method": "not applicable",
-  "method_basis": "The reported texts in Item 1040 could not be reached. Their location and content remain unknown.",
-  "credits": [
-   {"who": "obvioussss", "role": "identification", "date": "2026-12-15", "note": "Read the Friedman Collection guide (Item 1040) closely, matched the reported painting to Winterhalter's 1855 Compiegne group, and compiled the table of sitters (PR #2475).", "source": "https://github.com/dbourdeau/cyphersolver/pull/2475"}
+  "validation": {
+   "date": "2026-12-16",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 282,
+   "types": 35,
+   "tokens_per_type": 8.06,
+   "score": -3.638,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.489,
+     "sd": 0.679,
+     "max": -5.751,
+     "z": 5.7,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.113,
+     "sd": 0.11,
+     "max": -3.964,
+     "z": 4.3,
+     "p": 0.1429
+    }
+   },
+   "power": -3.713,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -3.638; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.713"
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Successive line starts and marginal labels imply A to I after suppressing two-dot signs. The other letters follow by geometry.",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "catalogue correction"
   ],
-  "contribution": ["catalogue correction"],
-  "verification": ["none"],
+  "verification": [
+   "matched control",
+   "statistical test",
+   "historical consistency"
+  ],
   "gaps": [
    {
-    "item": "All reported texts in Item 1040",
+    "item": "B and C, titles and names",
+    "blocker": "too-short",
+    "detail": "COUMTESSE and CZONUTESSE occur once each. PGERRE and MSNESSIA cannot establish the expected spellings or ranks. The roster favours the third identification only in context."
+   },
+   {
+    "item": "D, F and I, irregular spellings",
+    "blocker": "too-short",
+    "detail": "Each surname occurs once. The repeated 17 in MATARET gives T both times. MONTABELLP and MAURAOURGH remain literal. A second witness could distinguish author spellings from copying errors."
+   },
+   {
+    "item": "E, SHE and the ending",
+    "blocker": "too-short",
+    "detail": "The six consecutive 07 signs are clear. A single entry cannot decide what the four extra S signs and YS mean. The name Eugénie comes from the portrait."
+   },
+   {
+    "item": "G and H, disputed dots and strokes",
     "blocker": "needs-physical-access",
-    "detail": "Archive request ar-370. Seek full photographs including backs and mounts, together with all worksheet pages."
+    "detail": "The alternative signs yield D insertions or change MARQUISE and MARIAMAS. Inspect the original print and any other photographs to resolve the marks. None of the recorded variants restores either expected name."
+   },
+   {
+    "item": "K, Y and Z in C, E, F and G",
+    "blocker": "too-short",
+    "detail": "K and Y appear once and Z twice, always in doubtful passages. The order of the grid predicts them. There is no independent example here. J, V, W and X are absent."
    }
   ],
-  "notes": "Source identification proposed by obvioussss. No reading or measurable denominator. The year in the folder name applies to the proposed painting only."
+  "notes": "Nine letter labels and a roster with English titles, French forms and local anomalies. Historical identifications are separate from the key output.",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "analysis/pistes/readings.csv, sum of sens_retenu including 99 probable nulls and excluding 24 flagged letters. The non-prose list has no sentence score.",
+  "fraction_read": 0.9148936170212766,
+  "fraction_read_unit": "tokens",
+  "texts": [
+   {
+    "doc": "1040",
+    "transcription": "analysis/pistes/ciphertext.txt",
+    "decryption": "analysis/pistes/decryption.txt",
+    "reading": "analysis/pistes/reading.txt",
+    "state": "not prose",
+    "language": "en",
+    "label": "Item 1040, nine labels and nine entries on a reproduction of Florinda",
+    "translation": "analysis/pistes/english.txt",
+    "note": "An indexed list of titles and names. Spaces and apostrophe are editorial. Bracketed letters flag uncertain sense. Coverage is measured in signs.",
+    "summary": "The entries appear to name the Empress and the eight women in a different Winterhalter painting, the 1855 group portrait. This does not identify the models of Florinda."
+   }
+  ],
+  "key_evidence": "The independently printed De Vinck 16672 spelling ESSELING and the museum roster support the interpretation. These comparisons were known in advance. The line bodies separately select the same grid in three models. No holdout was preregistered.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "obvioussss",
+    "role": "identification",
+    "date": "2026-12-15",
+    "note": "Matched the Vizetelly names to the 1855 group portrait and compiled the sitters table (PR #2475). The later scan identifies the picture itself as Florinda.",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2475"
+   },
+   {
+    "who": "obvioussss",
+    "role": "solution",
+    "date": "2026-12-16",
+    "note": "Obtained Item 1040 for research. Transcription, reconstructed alphabet, partial reading and reproducibility checks with OpenAI Codex (GPT-6)."
+   }
+  ],
+  "key_file": "analysis/pistes/key.csv"
  }
 }

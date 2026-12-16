@@ -1,0 +1,647 @@
+{
+  "search_space": 5760,
+  "winners": 1,
+  "key": [
+    31,
+    41,
+    33,
+    43,
+    34,
+    44,
+    1,
+    11,
+    2,
+    12,
+    3,
+    13,
+    4,
+    14,
+    5,
+    15,
+    6,
+    16,
+    7,
+    17,
+    8,
+    18,
+    9,
+    19,
+    32,
+    42
+  ],
+  "lines": [
+    "APRINCESSDESSELING",
+    "BCOUMTESSEDEPGERRE",
+    "CCZONUTESSEDEMSNESSIA",
+    "DBARONEDEMATARET",
+    "ESHEEMPRESSSSSSYS",
+    "FZOUNTESSDEMONTABELLP",
+    "GDUCHESSDEBASSSNOK",
+    "HMARQUISELASMARIAMAS",
+    "IMADAMEDELATOURMAURAOURGH"
+  ],
+  "margins": [
+    "A",
+    "C",
+    "B",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I"
+  ],
+  "link": {
+    "dots": [
+      0,
+      1
+    ],
+    "assignment": [
+      0,
+      2,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "ids": [
+      31,
+      41,
+      33,
+      43,
+      34,
+      44,
+      1,
+      11,
+      2
+    ]
+  },
+  "leave_one_out": [
+    {
+      "line": 1,
+      "candidates": 1,
+      "predicted": [
+        31
+      ],
+      "actual": 31,
+      "group": "1a"
+    },
+    {
+      "line": 2,
+      "candidates": 1,
+      "predicted": [
+        41
+      ],
+      "actual": 41,
+      "group": "1c"
+    },
+    {
+      "line": 3,
+      "candidates": 1,
+      "predicted": [
+        33
+      ],
+      "actual": 33,
+      "group": "1b"
+    },
+    {
+      "line": 4,
+      "candidates": 1,
+      "predicted": [
+        43
+      ],
+      "actual": 43,
+      "group": "1d"
+    },
+    {
+      "line": 5,
+      "candidates": 1,
+      "predicted": [
+        34
+      ],
+      "actual": 34,
+      "group": "2a"
+    },
+    {
+      "line": 6,
+      "candidates": 1,
+      "predicted": [
+        44
+      ],
+      "actual": 44,
+      "group": "2b"
+    },
+    {
+      "line": 7,
+      "candidates": 1,
+      "predicted": [
+        1
+      ],
+      "actual": 1,
+      "group": "2c"
+    },
+    {
+      "line": 8,
+      "candidates": 1,
+      "predicted": [
+        11
+      ],
+      "actual": 11,
+      "group": "3a"
+    },
+    {
+      "line": 9,
+      "candidates": 2,
+      "predicted": [
+        2,
+        4
+      ],
+      "actual": 2,
+      "group": "3b"
+    }
+  ],
+  "rotations": {
+    "any_order": 5532864,
+    "total": 11736071353125
+  },
+  "orders_with_ABC": 6,
+  "orders": [
+    [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    [
+      1,
+      2,
+      5,
+      6,
+      3,
+      4,
+      7,
+      8,
+      9
+    ],
+    [
+      3,
+      4,
+      1,
+      2,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    [
+      3,
+      4,
+      5,
+      6,
+      1,
+      2,
+      7,
+      8,
+      9
+    ],
+    [
+      5,
+      6,
+      1,
+      2,
+      3,
+      4,
+      7,
+      8,
+      9
+    ],
+    [
+      5,
+      6,
+      3,
+      4,
+      1,
+      2,
+      7,
+      8,
+      9
+    ]
+  ],
+  "synthetic": {
+    "trials": 120,
+    "truth_included": 120,
+    "unique": 14,
+    "all_letters_correct_unique": 14
+  },
+  "variants": [
+    {
+      "variant": "0000",
+      "lines": [
+        "APRINCESSDESSELING",
+        "BCOUMTESSEDEPGERRE",
+        "CCZONUTESSEDEMSNESSIA",
+        "DBARONEDEMATARET",
+        "ESHEEMPRESSSSSSYS",
+        "FZOUNTESSDEMONTABELLP",
+        "GDUCHESSDEBASSSNOK",
+        "HMARQUISELASMARIAMAS",
+        "IMADAMEDELATOURMAURAOURGH"
+      ],
+      "margins": [
+        "A",
+        "C",
+        "B",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I"
+      ]
+    },
+    {
+      "variant": "0001",
+      "lines": [
+        "APRINCESSDESSELING",
+        "BCOUMTESSEDEPGERRE",
+        "CCZONUTESSEDEMSNESSIA",
+        "DBARONEDEMATARET",
+        "ESHEEMPRESSSSSSYS",
+        "FZOUNTESSDEMONTABELLP",
+        "GDUCHESSDEBASSSNOK",
+        "HMARQUISELASMARKAMAS",
+        "IMADAMEDELATOURMAURAOURGH"
+      ],
+      "margins": [
+        "A",
+        "C",
+        "B",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I"
+      ]
+    },
+    {
+      "variant": "0010",
+      "lines": [
+        "APRINCESSDESSELING",
+        "BCOUMTESSEDEPGERRE",
+        "CCZONUTESSEDEMSNESSIA",
+        "DBARONEDEMATARET",
+        "ESHEEMPRESSSSSSYS",
+        "FZOUNTESSDEMONTABELLP",
+        "GDUCHESSDEBASSSNOK",
+        "HMALKUISELASMARIAMAS",
+        "IMADAMEDELATOURMAURAOURGH"
+      ],
+      "margins": [
+        "A",
+        "C",
+        "B",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I"
+      ]
+    },
+    {
+      "variant": "0011",
+      "lines": [
+        "APRINCESSDESSELING",
+        "BCOUMTESSEDEPGERRE",
+        "CCZONUTESSEDEMSNESSIA",
+        "DBARONEDEMATARET",
+        "ESHEEMPRESSSSSSYS",
+        "FZOUNTESSDEMONTABELLP",
+        "GDUCHESSDEBASSSNOK",
+        "HMALKUISELASMARKAMAS",
+        "IMADAMEDELATOURMAURAOURGH"
+      ],
+      "margins": [
+        "A",
+        "C",
+        "B",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I"
+      ]
+    },
+    {
+      "variant": "0100",
+      "lines": [
+        "APRINCESSDESSELING",
+        "BCOUMTESSEDEPGERRE",
+        "CCZONUTESSEDEMSNESSIA",
+        "DBARONEDEMATARET",
+        "ESHEEMPRESSSSSSYS",
+        "FZOUNTESSDEMONTABELLP",
+        "GDUCHESSDEBASSSNOK",
+        "HMARQUISELASMARIAMAS",
+        "IMADAMEDELATOURMAURAOURGH"
+      ],
+      "margins": [
+        "A",
+        "C",
+        "B",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I"
+      ]
+    },
+    {
+      "variant": "0101",
+      "lines": [
+        "APRINCESSDESSELING",
+        "BCOUMTESSEDEPGERRE",
+        "CCZONUTESSEDEMSNESSIA",
+        "DBARONEDEMATARET",
+        "ESHEEMPRESSSSSSYS",
+        "FZOUNTESSDEMONTABELLP",
+        "GDUCHESSDEBASSSNOK",
+        "HMARQUISELASMARKAMAS",
+        "IMADAMEDELATOURMAURAOURGH"
+      ],
+      "margins": [
+        "A",
+        "C",
+        "B",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I"
+      ]
+    },
+    {
+      "variant": "0110",
+      "lines": [
+        "APRINCESSDESSELING",
+        "BCOUMTESSEDEPGERRE",
+        "CCZONUTESSEDEMSNESSIA",
+        "DBARONEDEMATARET",
+        "ESHEEMPRESSSSSSYS",
+        "FZOUNTESSDEMONTABELLP",
+        "GDUCHESSDEBASSSNOK",
+        "HMALKUISELASMARIAMAS",
+        "IMADAMEDELATOURMAURAOURGH"
+      ],
+      "margins": [
+        "A",
+        "C",
+        "B",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I"
+      ]
+    },
+    {
+      "variant": "0111",
+      "lines": [
+        "APRINCESSDESSELING",
+        "BCOUMTESSEDEPGERRE",
+        "CCZONUTESSEDEMSNESSIA",
+        "DBARONEDEMATARET",
+        "ESHEEMPRESSSSSSYS",
+        "FZOUNTESSDEMONTABELLP",
+        "GDUCHESSDEBASSSNOK",
+        "HMALKUISELASMARKAMAS",
+        "IMADAMEDELATOURMAURAOURGH"
+      ],
+      "margins": [
+        "A",
+        "C",
+        "B",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I"
+      ]
+    },
+    {
+      "variant": "1000",
+      "lines": [
+        "APRINCESSDESSELING",
+        "BCOUMTESSEDEPGERRE",
+        "CCZONUTESSEDEMSNESSIA",
+        "DBARONEDEMATARET",
+        "ESHEEMPRESSSSSSYS",
+        "FZOUNTESSDEMONTABELLP",
+        "GDUCHESSDEBASSSNOK",
+        "HMARQUISELASMARIAMAS",
+        "IMADAMEDELATOURMAURAOURGH"
+      ],
+      "margins": [
+        "A",
+        "C",
+        "B",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I"
+      ]
+    },
+    {
+      "variant": "1001",
+      "lines": [
+        "APRINCESSDESSELING",
+        "BCOUMTESSEDEPGERRE",
+        "CCZONUTESSEDEMSNESSIA",
+        "DBARONEDEMATARET",
+        "ESHEEMPRESSSSSSYS",
+        "FZOUNTESSDEMONTABELLP",
+        "GDUCHESSDEBASSSNOK",
+        "HMARQUISELASMARKAMAS",
+        "IMADAMEDELATOURMAURAOURGH"
+      ],
+      "margins": [
+        "A",
+        "C",
+        "B",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I"
+      ]
+    },
+    {
+      "variant": "1010",
+      "lines": [
+        "APRINCESSDESSELING",
+        "BCOUMTESSEDEPGERRE",
+        "CCZONUTESSEDEMSNESSIA",
+        "DBARONEDEMATARET",
+        "ESHEEMPRESSSSSSYS",
+        "FZOUNTESSDEMONTABELLP",
+        "GDUCHESSDEBASSSNOK",
+        "HMALKUISELASMARIAMAS",
+        "IMADAMEDELATOURMAURAOURGH"
+      ],
+      "margins": [
+        "A",
+        "C",
+        "B",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I"
+      ]
+    },
+    {
+      "variant": "1011",
+      "lines": [
+        "APRINCESSDESSELING",
+        "BCOUMTESSEDEPGERRE",
+        "CCZONUTESSEDEMSNESSIA",
+        "DBARONEDEMATARET",
+        "ESHEEMPRESSSSSSYS",
+        "FZOUNTESSDEMONTABELLP",
+        "GDUCHESSDEBASSSNOK",
+        "HMALKUISELASMARKAMAS",
+        "IMADAMEDELATOURMAURAOURGH"
+      ],
+      "margins": [
+        "A",
+        "C",
+        "B",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I"
+      ]
+    },
+    {
+      "variant": "1100",
+      "lines": [
+        "APRINCESSDESSELING",
+        "BCOUMTESSEDEPGERRE",
+        "CCZONUTESSEDEMSNESSIA",
+        "DBARONEDEMATARET",
+        "ESHEEMPRESSSSSSYS",
+        "FZOUNTESSDEMONTABELLP",
+        "GDUCHESSDEBASSSNOK",
+        "HMARQUISELASMARIAMAS",
+        "IMADAMEDELATOURMAURAOURGH"
+      ],
+      "margins": [
+        "A",
+        "C",
+        "B",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I"
+      ]
+    },
+    {
+      "variant": "1101",
+      "lines": [
+        "APRINCESSDESSELING",
+        "BCOUMTESSEDEPGERRE",
+        "CCZONUTESSEDEMSNESSIA",
+        "DBARONEDEMATARET",
+        "ESHEEMPRESSSSSSYS",
+        "FZOUNTESSDEMONTABELLP",
+        "GDUCHESSDEBASSSNOK",
+        "HMARQUISELASMARKAMAS",
+        "IMADAMEDELATOURMAURAOURGH"
+      ],
+      "margins": [
+        "A",
+        "C",
+        "B",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I"
+      ]
+    },
+    {
+      "variant": "1110",
+      "lines": [
+        "APRINCESSDESSELING",
+        "BCOUMTESSEDEPGERRE",
+        "CCZONUTESSEDEMSNESSIA",
+        "DBARONEDEMATARET",
+        "ESHEEMPRESSSSSSYS",
+        "FZOUNTESSDEMONTABELLP",
+        "GDUCHESSDEBASSSNOK",
+        "HMALKUISELASMARIAMAS",
+        "IMADAMEDELATOURMAURAOURGH"
+      ],
+      "margins": [
+        "A",
+        "C",
+        "B",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I"
+      ]
+    },
+    {
+      "variant": "1111",
+      "lines": [
+        "APRINCESSDESSELING",
+        "BCOUMTESSEDEPGERRE",
+        "CCZONUTESSEDEMSNESSIA",
+        "DBARONEDEMATARET",
+        "ESHEEMPRESSSSSSYS",
+        "FZOUNTESSDEMONTABELLP",
+        "GDUCHESSDEBASSSNOK",
+        "HMALKUISELASMARKAMAS",
+        "IMADAMEDELATOURMAURAOURGH"
+      ],
+      "margins": [
+        "A",
+        "C",
+        "B",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I"
+      ]
+    }
+  ]
+}
