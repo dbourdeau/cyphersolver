@@ -81,6 +81,15 @@ full Readable text by folio). The page now shows it at the top. Measured: whole 
 deciphered passages 0.968. His status: 2/15 pages transcribed; 2 more in part; 2/15 pages deciphered; 2 more in part. Outcome: read in part. He translates the excerpt only
 (`lasry/report/translation_excerpt.md`).
 
+## Second look at f. 86r rows 3 and 7 (issue 2387, 15 Dec 2026)
+
+Craig Vander Galien (issue #2387, 14 Dec 2026; Gemini and OpenAI Codex as tools under his direction, all model work internal; he reports reviewing the check) compared the first six cipher rows and the beginning of row 7 through *au* with George Lasry's System A chart and `lasry/report/readable.md` (the mixed line after *faire scauoir* counted as row 1; row 7 added after consulting the report). The light interlinear reading was visible throughout. He proposes no key value:
+
+- **Row 3** (955-1180, 490): above the dark signs after *en nostre endroit* the light hand reads *du Roy dangleterre* (850-1150, 450). The first dark sign, a long stroke and a comma, fits the chart's *de/du*, so he would fill the first question mark from the gloss; the remaining shapes cannot be assigned one by one. The dotted 15 for the King of England on ff. 112v and 113v is a different form.
+- **Row 7** (1030-1350, 775): the gloss above the gap after *et parler* supports *ouuertement*. The dark signs are barred 95, a u-shaped sign, a crossed loop, the r form, the double stem, three points and barred 70. If the crossed loop repeats the preceding sign the chart gives `ou + u + u + r + t + e + ment`, *ouuurtement*; reading *ouuertement* puts e for the third consecutive u. He would print *ouu[e]rtement* with the repair marked. The next dotted 75 gives *au*.
+
+Our look (15 Dec 2026, an AI agent for the maintainers, one reader, crops of rows 3 and 7 on the Gallica IIIF image (view 148)) : the light-hand glosses are there, *du Roy dangleterre* above row 3 and *ouuertement* above row 7 (the end of the word is cut by the crop). The sign-by-sign decomposition of row 7 was not checked against the chart here. The rows are outside the lines of f. 86r that `TRANSCRIPTION.txt` covers (it starts at 86r.11), so no file here changes. Not applied: key, counts and `key_additions.md` unchanged; the proposed *ouu[e]rtement* is held for a second reader.
+
 ## Remaining gaps
 
 - ff86r-87r, f112r: 10 unread groups, 3 doubtful words (1,099 of 1,145 elements identified) - blocker: no-key-material; interlinear plaintext only at ff86r-86v and 112r.

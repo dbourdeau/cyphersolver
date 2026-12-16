@@ -42,7 +42,7 @@ holds the 233 page.row → word pairs pulled from Chu et al.'s wordbanks:
 
 - 1078 system: pages run to about 764 (`764.[14]- you`, `762.[11]= write`), rows ≤ 29, alphabetical
   over about 780 pages (`486 paper`, `556 receive`, `652 subject`).
-- 1096 system: pages run to about 432 (`430.[8]- world`, `432.[17]- weak`), rows up to 40, alphabetical
+- 1096 system: pages run to about 430 (`430.[8]- world`; `432.[17]- weak` is out of order after *world* and is not used), rows up to 40, alphabetical
   over about 430 pages (`163 glory`, `303 receive`, `376 this`).
 
 Chu et al. pooled the two into one wordbank, so the 1096 pages were scored against references from
@@ -103,6 +103,11 @@ interpolated rank, and a word-trigram beam search picks the text. On Chu et al.'
 485 tokens) it scores **58.6%**, below their 75.1%. GPT-2 rescoring (`rescore.py`) gives 57.9%. The ceiling is the
 number of known values (about 110 table and 160 dictionary codes), not the language model. More of them are on
 pages we cannot reach: Chu et al.'s Drive scans and spreadsheets are deleted, and the LoC reproductions are not online.
+
+Candidate window (14 Dec 2026, PR #2244; details in WORKLOG): a wider window between anchors puts the true word among
+the top 40 candidates for 38 of 104 held-out dictionary codes instead of 21 (`cand_recall.out`); that recall change is
+the evidence for it. End to end the excerpt moves from 58.4% to 58.8% (`eval_after_sigma.out`). A 0.4-point change on
+485 tokens and one run is a small gain, not a result.
 
 ## Remaining gaps
 

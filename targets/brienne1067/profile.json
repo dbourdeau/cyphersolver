@@ -120,6 +120,15 @@
       "kind": "verification",
       "what": "outcome.texts: George Lasry's Readable text by folio from his report PDF of 24 Oct 2026 (lasry/report/readable.md, extracted unedited; attribution in lasry/report/ATTRIBUTION.md) is now listed as the entry's decryption as well as its reading; it was listed only as the reading, so the full-texts check reported no decryption file. No text changed, nothing re-deciphered. His report status: 6/6 pages transcribed; 4/4 cipher pages deciphered. The transcription of the cipher is not in the PDF or the folder (requested from him, research/reading_audit/TRANSCRIPTIONS_WANTED.md); that message stays open.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "verification",
+      "technique": [
+        "manual reconstruction"
+      ],
+      "what": "Two cipher lines on f. 226r and seven on f. 226v compared with George Lasry's chart and readable text: not reproduced here (only the excerpt is in the folder), scans not opened; his suggestion to drop the question mark after assez in Lasry's readable.md is a note for him, not applied; no change (issue #2388, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -152,6 +161,13 @@
         "note": "with ChatGPT Astra 6 and Anthropic Opus 5.5; BnF cipher research",
         "date": "2026-10-10",
         "source": "BnF cipher research (report sent to Daniel Bourdeau, 13 Oct 2026)"
+      },
+      {
+        "who": "vandergalien",
+        "role": "verification",
+        "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: 97 positions on f. 226r-v compared with Lasry's chart; not reproduced here; no change",
+        "date": "2026-12-15",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2388"
       }
     ],
     "notes": "Result by George Lasry, not by this project. Spot-check 13 Oct 2026 (batch B): confirmed. Fully interlined by a contemporary hand; 99.7% identified. Recipient Queen of Poland (Marie-Louise Gonzague) fits the Nevers/Mantua content.",

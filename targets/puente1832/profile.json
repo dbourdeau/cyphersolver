@@ -132,7 +132,8 @@
    "what": "Read share recounted over cipher words only (README Conventions, 16 Nov 2026). The dateline is in clear and is marked in reading.txt (markup only; no word changed); the 22 cipher lines hold 124 words read and 25 holes: 124 of 149 = 0.832 (was 0.86, 127 of 147 in the transcription). Under the 95% bar, so the entry is read in part, as the class already was. v10_relabel.py with clear_markup reproduces 0.832.",
    "result": "partial"
   },
-  {"date": "2026-12-01", "kind": "control", "what": "Key replay added (replay.py, docs/_replay.py): decode.py's vowel-mask KEY applied to transcription.txt and compared with reading.txt, the page as one run, V.E. as a clear anchor, the dateline left out; [?] and bracketed transcriber's groups open, [?] in the reading a hole. 123 of 132 cipher words exact (93.2%), 511 of 513 valued signs exact. Two unmarked differences: 'impondrá a' (no a in the cipher) and the r of r[ecurs]os outside its bracket; marked in reading.txt, no letter changed: impondr[á] [a], [recurs]os, with a header and a '## Reading' heading added above the text (v2_score word count unchanged at 148; v10 holes 25 -> 27, 124/149 -> 122/149). Replay: reproduces. Weak as a check: only the vowels are enciphered, and the key was recovered from this page.", "result": "worked"}
+  {"date": "2026-12-01", "kind": "control", "what": "Key replay added (replay.py, docs/_replay.py): decode.py's vowel-mask KEY applied to transcription.txt and compared with reading.txt, the page as one run, V.E. as a clear anchor, the dateline left out; [?] and bracketed transcriber's groups open, [?] in the reading a hole. 123 of 132 cipher words exact (93.2%), 511 of 513 valued signs exact. Two unmarked differences: 'impondrá a' (no a in the cipher) and the r of r[ecurs]os outside its bracket; marked in reading.txt, no letter changed: impondr[á] [a], [recurs]os, with a header and a '## Reading' heading added above the text (v2_score word count unchanged at 148; v10 holes 25 -> 27, 124/149 -> 122/149). Replay: reproduces. Weak as a check: only the vowels are enciphered, and the key was recovered from this page.", "result": "worked"},
+  {"date": "2026-12-15", "kind": "verification", "technique": ["manual reconstruction"], "what": "Proposals only, not checked against the scan: L9-11, L14-15, L17 (previene for proximo, which would remove the only literal x), smaller points and names; decode.py reproduces his words from his signs; no count, key value or text file changed (issue #2224, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -165,6 +166,15 @@
    {
     "item": "lines 18-22 (several words), signature",
     "blocker": "illegible"
+   }
+  ],
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: L1-22 and the dateline compared; L9-11, L14-15, L17 and smaller readings proposed, not checked against the scan; the literal-x case pr.Xxm. questioned",
+    "date": "2026-12-15",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2224"
    }
   ],
   "texts": [
