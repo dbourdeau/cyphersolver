@@ -1,6 +1,6 @@
 # Radiogram 48, closing groups: "I continue reporting in cipher number 49"
 
-**Rafael Urdaneta to Relaciones, Santiago, late June 1947.** Catalogue 5020. Status: read in part.
+**Rafael Urdaneta to Relaciones, Santiago, late June 1947.** Catalogue 5020. Status: decoded, not read.
 
 The seven groups at the foot of PDF p. 188 (f. 123) are `FOKUZ RALIS BECOX FABOR LAMOT GAMEL TABEN`. They follow the clear sentence ending ARMAMENTOS and read *[Continúo] [informando] en cifrado número [49]*, then the end marker TABEN. The message points to radiogram no. 49 (30 June 1947, pp. 190–198), which sends the United Press questionnaire material in code. The cipher run carries no news of its own.
 

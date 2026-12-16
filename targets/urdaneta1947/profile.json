@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "48",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "SRE, Acervo Histórico Diplomático Genaro Estrada, AEMCHI-1-3, PDF p. 188 (f. 123). Radiogram 49 and worksheets, pp. 190-198.",
       "date": "late June 1947",
       "year": 1947,
@@ -123,7 +123,7 @@
     }
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "not read",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
     "method_basis": "Code values of dealba1948 and the worksheets of radiogram 49 (pp. 196-198) give three groups. Alphabetical bounds and a pencilled note on the sheet give three more. TABEN is an end marker.",
@@ -189,14 +189,14 @@
         "decryption": "decryption.tsv",
         "reading": "reading_es.md",
         "translation": "translation_en.md",
-        "state": "read in part",
+        "state": "decoded, not read",
         "language": "es",
         "cipher_markup": ">",
         "cipher_words": 6,
         "holes": 3,
         "read_share": 0.5,
         "summary": "The closing groups say that the embassy continues reporting in cipher no. 49. They carry no news of their own.",
-        "note": "TABEN is an end marker, not counted as a word."
+        "note": "Marked \"decoded, not read\" because the text is one sentence of six words, three of them restored, and the key is not validated. TABEN is an end marker, not counted as a word."
       }
     ]
   }
