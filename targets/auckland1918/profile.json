@@ -162,6 +162,24 @@
    "kind": "verification",
    "what": "Read share recounted over cipher words only, sure words only (README rule of PR #728): cable 1 16/16 (read), cable 2 41/50 (0.82, read in part); the nine restored letters are now marked in the text of reading.md, not only in its header.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "what": "Verification report (issue #1916, ajbeling with AI agents, 11 Dec 2026): both cables transcribed in full from NARA frames 0113-0114 before the repository text, and rows 2-4 of the reply read blind by a second agent. All letters agree except group 10 letter 7 (read as u struck with i, not h; only u gives period under FEBRUARY), plus possible overstrikes at group 28 letter 10 and group 6 letter 1. The frame was not opened here, so no change to transcription.txt or decryption.txt: a doubt line was added to NOTES only. Read share unchanged (period stays a hole). No person checked the images.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "sibling key",
+   "what": "Escalation check for the read-in-part stop rule. Siblings: M367 roll 83 and the neighbouring rolls were swept by the OCR sweep that found Kobe 1918 (different system); no further Auckland leaf; no catalogue sibling. Clear pages: despatch no. 375 and the Philomel letter give the context but not the cable text. Known keys: only FEBRUARY exists. Retry: nothing to extend; the holes are transmission slips.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "literature search",
+   "what": "One web search for a printed decipherment or edition of the 1918 Auckland cables (Winslow, Philomel, automatic station on 2,000 m): only this repository's PR #165 and issue #1916 found; RNZN communications-security history chapter 8 and a book on New Zealand wartime censorship surfaced but were not read for these cables.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -194,6 +212,13 @@
     "role": "solution",
     "note": "key found and checked on the held-out cable; both cables read, garbles listed, English translation",
     "date": "2026-10-28"
+   },
+   {
+    "who": "ajbeling",
+    "role": "verification",
+    "note": "with AI agents (no person checked the images), transcribed both cables in full (94 + 305 letters) from the NARA frames 0113-0114 before seeing the repository text; a second agent read rows 2-4 of the reply blind; all letters agree except one overstruck letter (group 10 letter 7: u struck with i, not h) and two further overstrikes noted",
+    "date": "2026-12-11",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1916"
    }
   ],
   "texts": [
@@ -240,9 +265,9 @@
   "provenance": "contributed",
   "gaps": [
    {
-    "item": "Nine reply words with a restored letter",
+    "item": "Nine reply words with a restored letter (six transmission errors, two overstrikes, one omitted O)",
     "blocker": "illegible",
-    "detail": "Compare another copy of the reply if one is available."
+    "detail": "Compare another copy of the reply if one is available; none known. Group 10 letter 7 (u struck with i or h) needs a look at NARA frame 0114."
    }
   ]
  }

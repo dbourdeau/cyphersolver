@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "target": "alzey1900",
+  "title": "Two family cipher postcards from Philaforum, 1900 and probably 1902",
+  "documents": [
+    {
+      "id": "rose",
+      "read": "read in part",
+      "shelfmark": "Jens's family postcard collection, Philaforum attachment 411197, picture side",
+      "date": "1 September 1900",
+      "year": 1900,
+      "country": "Germany",
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {"location": ["none"]},
+      "length": {"tokens": 249, "distinct": 24, "unit": "symbols", "measured": true, "file": "rose-cipher.txt"},
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://philaforum.com/attachment/411197-screenshot-20250103-221020-3-png/",
+        "image_quality": "fair",
+        "notes": "Body, closing and rotated edge. Date and uncertain place-name are in clear text outside the cipher count. Some numeral forms, capitals and vowel marks are uncertain."
+      }
+    },
+    {
+      "id": "alzey",
+      "read": "read in part",
+      "shelfmark": "Jens's family postcard collection, Philaforum attachment 411196, picture side",
+      "date": "2 April [1902?]",
+      "year": 1902,
+      "country": "Germany",
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {"location": ["none"]},
+      "length": {"tokens": 234, "distinct": 19, "unit": "symbols", "measured": true, "file": "alzey-cipher.txt"},
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://philaforum.com/attachment/411196-screenshot-20250103-220749-png/",
+        "image_quality": "poor",
+        "notes": "Writing fades at the lower-right edge. The year is probable. The printed Alzey view and clear date are outside the cipher count."
+      }
+    }
+  ],
+  "system": {
+    "types": ["monoalphabetic"],
+    "summary": "One-sign substitution using digits and letter-like shapes, with one two-dot sign for ch.",
+    "symbol_kind": "digits and symbols",
+    "digit_groups": {"width": "1", "separation": "mixed"},
+    "distinct_symbols": 24,
+    "diacritics": {"used": true, "note": "Ordinary-looking vowel marks occur on some written signs. The two stacked dots form the cipher sign for ch."},
+    "homophones": {"used": "unknown"},
+    "nomenclator": {"present": false},
+    "nulls": {"present": false},
+    "key_order": "partly alphabetical",
+    "word_division": "separator symbol",
+    "doubled_letters": "written twice",
+    "notes": "The 18 core values are secure. The 24 figure is the number of mapped labels in the cold key, including six candidate capitals. Allography and several context-dependent substitutions remain open."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "No earlier reading was located in the material consulted. PRIOR_ART.md gives the search scope. The first and cold readings preserved here were produced within the same project."
+    },
+    "inputs": ["images"],
+    "attack": "ciphertext-only",
+    "human_role": "Andrew Beling directed the research. Jens supplied the two family postcard scans in his 3 January 2025 Philaforum post.",
+    "models": ["OpenAI Sol (high)"],
+    "tools": ["replay.py", "verify.py"],
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12"
+  },
+  "solution": [
+    {"kind": "transcription", "what": "Read the ciphered writing on both picture sides in two separate passes, keeping the line breaks and doubtful glyphs.", "result": "worked"},
+    {"kind": "crib", "technique": ["repeat/pattern analysis", "contextual inference"], "what": "Infer a German substitution using the arrival phrase and repeated terms of address on the rose card.", "result": "worked"},
+    {"kind": "control", "technique": ["statistical test"], "what": "Use the frozen rose-card key on the Alzey card and compare with seeded alphabet shuffles. Keep the two passes' lexical scores separate from exact word counts.", "result": "worked"},
+    {"kind": "reading", "what": "Translate both messages, retain literal outputs, and mark uncertain words and repairs in the collated reading.", "result": "partial"}
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "The two image passes inferred the same 18 values from the rose card's German cipher text, then used a frozen key on the separate Alzey card.",
+    "key_evidence": "The independently transcribed Alzey postcard carries readable German under the fixed rose-card map. Both local shuffle comparisons support the transfer. The shared opening was visible during preliminary inspection.",
+    "contribution": ["transcription", "key recovered", "decipherment with ambiguous key"],
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "The collated reading files have 38 exact of 52 rose-card groups and 42 exact of 54 Alzey groups. Every bracketed group counts as a hole. verify.py recomputes the totals.",
+    "fraction_read": 0.7547169811320755,
+    "verification": ["matched control"],
+    "provenance": "contributed",
+    "key_file": "key.tsv",
+    "credits": [
+      {
+        "who": "ajbeling",
+        "role": "new cipher with solution",
+        "date": "2026-12-12",
+        "note": "Recovered the shared sign key and read both postcard faces with AI agents.",
+        "source": "https://philaforum.com/forum/thread/42579-verschluesselte-postkarten-1900-1902/?postID=552995#post552995"
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-12",
+        "note": "Preserved two independent image transcriptions and their disagreements."
+      },
+      {
+        "who": "sellighsphire",
+        "role": "pointer",
+        "date": "2025-01-03",
+        "note": "Posted the scans of both postcards from his family collection.",
+        "source": "SOURCES.tsv"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "A, opening and faded words at the lower right",
+        "blocker": "illegible",
+        "detail": "The initial term of address, recurrent Liebchen, wording after Bahn and final figures depend on faint ink. The local copies support marked readings."
+      },
+      {
+        "item": "B, overwritten vowel and wording after nächsten",
+        "blocker": "illegible",
+        "detail": "Will is contextually strong. The disputed T/Zogen group probably means Tagen. The rose card also carries closely similar sign forms where different letters are expected."
+      },
+      {
+        "item": "Place, year digit, authorship and addressees",
+        "blocker": "needs-physical-access",
+        "detail": "B's place heading and A's final date digit stay qualified. The visible picture sides give no addresses, and only B visibly signs Johannes."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "rose",
+        "label": "Rose card, 1 September 1900",
+        "state": "read in part",
+        "language": "de",
+        "transcription": "rose-cipher.txt",
+        "decryption": "rose-decryption.txt",
+        "reading": "rose-reading.md",
+        "translation": "rose-translation.md",
+        "reading_review": {"grade": "B", "by": "PR review of #2096 (AI agent, for the maintainers); not a person", "date": "2026-12-13", "note": "Both cards build German sentences (arrival verse and family greetings on the rose card; a note about pain, the station and 'schreibe mir doch bitte' on the Alzey card) with 25% of words bracketed; key transfer verified by verify.py (194 vs 28, 212 vs 41). Raw in places, so B."},
+        "summary": "Johannes has just arrived, is well, is satisfied with his lodgings and plans to write again. The edge asks the reader to greet a sister and brother-in-law.",
+        "note": "Brackets mark contextual restorations and doubtful words. Vowel marks omitted from the fixed replay are conservatively counted as holes.",
+        "cipher_words": 52,
+        "holes": 14,
+        "read_share": 0.7307692307692307
+      },
+      {
+        "doc": "alzey",
+        "label": "Alzey view, 2 April [1902?]",
+        "state": "read in part",
+        "language": "de",
+        "transcription": "alzey-cipher.txt",
+        "decryption": "alzey-decryption.txt",
+        "reading": "alzey-reading.md",
+        "translation": "alzey-translation.md",
+        "reading_review": {"grade": "B", "by": "PR review of #2096 (AI agent, for the maintainers); not a person", "date": "2026-12-13", "note": "Both cards build German sentences (arrival verse and family greetings on the rose card; a note about pain, the station and 'schreibe mir doch bitte' on the Alzey card) with 25% of words bracketed; key transfer verified by verify.py (194 vs 28, 212 vs 41). Raw in places, so B."},
+        "summary": "The writer went to Nagel again, mentions pain and an outing to the station, and asks how the recipient is doing.",
+        "note": "Both faint Liebchen groups are counted as holes. The final clause after Bahn is probable.",
+        "cipher_words": 54,
+        "holes": 12,
+        "read_share": 0.7777777777777778
+      }
+    ]
+  }
+}

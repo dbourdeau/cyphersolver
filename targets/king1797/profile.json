@@ -249,6 +249,15 @@
       ],
       "what": "Read share recounted over cipher words only (README Conventions, 16 Nov 2026): the italic decoded words of reading_no29.md, 76 (the italic heading Note. excluded), 11 holes (ten [?word], overtur[e]). Result: No. 29 read_share 0.994 (whole despatch with clear words) -> 0.855 (65/76); class read in part unchanged; fraction_read 0.855 unchanged.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "verification",
+      "technique": [
+        "manual reconstruction"
+      ],
+      "what": "All cipher passages (119 groups on 13 lines, 82 distinct, 6 marks) compared with no29_transcription.txt and key.tsv: groups reproduced here from the file; his readings 1051 (R12, R16), the unvalued mark on R08 and 269/769 on R14-R15 agree with the transcription; scan not opened; no change to key or reading (issue #2353, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -311,6 +320,13 @@
         "role": "key or decipherment used",
         "note": "Life and Correspondence of Rufus King 2:172-75, 3:436-38, 472-73: coded words in italics, used to check the key and align 24 values (v2)",
         "date": "1895"
+      },
+      {
+        "who": "vandergalien",
+        "role": "verification",
+        "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: 119 groups (13 lines) compared with no29_transcription.txt and key.tsv; no change",
+        "date": "2026-12-15",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2353"
       }
     ],
     "gaps": [

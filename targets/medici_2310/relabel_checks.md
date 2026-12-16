@@ -1,0 +1,17 @@
+# Relabel & Adjudication Audit (`medici_2310`)
+
+## 1. Strict Freeze Integrity
+Nothing inside `verification/` was modified after `MANIFEST_v1.sha256` was frozen (`2026-12-13T13:10:04Z`) and RFC 3161 timestamped by DigiCert (`2026-12-13T13:10:05Z`, `MANIFEST_v1.sha256.tsr`). All refinements below apply strictly to the post-validation working transcription (`transcription.txt`) and extended key (`key.tsv`).
+
+## 2. Independent Dual Blind Transcription of Holdout `doc. 214r`
+Before any decoding of `doc. 214r`, two isolated readers (`Blind Reader A` and `Blind Reader B`) independently transcribed all 12 lines (`845` vs `846` tokens) from 4× deskewed line-segment plates using purely neutral shape labels calibrated against `doc. 213r L01–L03` (zero plaintext, zero language hint, zero key):
+- **Exact raw token agreement:** `825 / 846` (`97.52%`, `SM = 0.9758`), with identical line lengths on 9 of 12 lines and `100.0%` agreement on `L02` and `L10`.
+- Both readers independently introduced the same three geometric labels for shapes absent from `doc. 213r`: `\` (single left-leaning slash = `b`), `mu` (Greek `μ` = `ss`), and `dplus`/`tt` (double-crossed bar = `a` on `L12`).
+- Blind Reader A independently flagged the visual distinction between flat-top `ph` (no upper stem = null) and tall-stem `PH` (stem projecting above bowl = `f`) before decoding (`Note #6`: `L05_s4[6,7]`, `L09_s1[10]` directly adjacent to tall `PH`, `L11_s1[1]`).
+
+## 3. Post-Validation Visual Adjudications (`transcription.txt`)
+1. **Tall-stem `PH` (`f`) vs. flat-top `ph` (null):** Verified on 4× crops of both slips. Every tall-stem `Φ` (`13×` on `doc. 213r`, `17×` on `doc. 214r`) decodes to `f`; every flat-top `φ` lacking an upper stem (`7×` on `doc. 213r`, `4×` on `doc. 214r`) functions as a cipher null.
+2. **Round capital `G` (`o`) vs. numeral `6` (null):** On `doc. 214r`, 10 instances read as `6` by the blind readers were visually re-checked on 4× plates and show the open right jaw / serif of `G` (`homicidii`, `amico`, `turpioris`, `loco` ×2, `solos`, `ludo`, `facio`, `cibo`, `mortem`). Genuine `6` (tall curved ascender, often doubled `6 6`) remains a null.
+3. **Pass A vs. Pass B adjudication (`doc. 214r`):** Resolved 12 Pass A/B disagreements in favour of Pass B on 4× plate inspection (`L01` `x`, `4`, `o`; `L03` `d`; `L04` `j`; `L06` `box`, `x`; `L07` `rr`; `L08` `hb`, `K`; `L09` `xc`; plus `L06` `\\`, `L07` `8t`, `L10` `D`, `L12` `j`).
+4. **Dual role of `9` (primary null / secondary Latin `x`):** Visually, the `9` in `e[9]aminare` (`doc. 213r L02`), `ale[9]andri` (`doc. 214r L03`), `ma[9]ime` (`L03`), `u[9]ore` (`L04`), and `di[9]isse` (`L07`) is graphically identical to null `9` (`40+` occurrences). Because the 20-letter Renaissance Italian sign alphabet had no dedicated `x` sign, the scribe borrowed `9` when writing Latin/Latinate `x`. In deterministic `key.tsv` replay, `9` is kept as empty (`null`) and those 5 words are graded `W_typo` rather than silently hard-coding context-dependent switching.
+5. **Remaining scribal ambiguities kept open (never forced):** `ps`/`4` hesitation in 4 Latin words (`rentntiatum`, `uxore`, `ctmueniret`, `fertnt`), `box`/`sqb` (`e`/`o`) swaps (`teta`, `frequentasso`, `respendisse`, `alerot`), `d` omitted in `eius[d]em`, `clan[d]estine`, `inten[d]entes` (where `1` appears right at the missing `d` in all three — possible minor secondary/scribal convention, kept as `1 = null` and graded `W_typo`), and the unresolved stretches marked `H` in `reading_words.tsv`.

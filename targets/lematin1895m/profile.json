@@ -1,0 +1,268 @@
+{
+ "schema_version": 1,
+ "target": "lematin1895m",
+ "title": "Le Matin, Petite correspondance, the \"M.\" notices of 13 and 19 January 1895 (catalogue 9646-9647)",
+ "documents": [
+  {
+   "id": "1895-01-13",
+   "shelfmark": "Le Matin (Paris), 13 January 1895, p. 4, Petite correspondance (Gallica bpt6k556120v, view f4); catalogue 9646",
+   "date": "1895-01-13",
+   "year": 1895,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 110,
+    "unit": "letters",
+    "measured": true,
+    "file": "texts/1895-01-13.cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k556120v (view f4), fetched from openapi.bnf.fr IIIF",
+    "image_quality": "good",
+    "notes": "M. M. notice, 25 cipher groups (110 letters) after the clear label, with the numbers 2 and 2 in clear. The BnF OCR reads axrejf as \"axreif\", keyye as \"keyve\" and drops the 2 before keyyev; the facsimile is clear."
+   },
+   "read": "read"
+  },
+  {
+   "id": "1895-01-19",
+   "shelfmark": "Le Matin (Paris), 19 January 1895, p. 4, Petite correspondance (Gallica bpt6k5561264, view f4); catalogue 9647",
+   "date": "1895-01-19",
+   "year": 1895,
+   "country": "France",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 109,
+    "unit": "letters",
+    "measured": true,
+    "file": "texts/1895-01-19.cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/bpt6k5561264 (view f4), fetched from openapi.bnf.fr IIIF",
+    "image_quality": "good",
+    "notes": "M. notice, 26 cipher groups (109 letters) with the numbers 3 and 13 in clear. The BnF OCR reads 3 and 13 as \"1\" and \"18\", osaplej as \"osaplei\", ljsl as \"Jjsl\"; the facsimile is clear. An unsigned clear notice follows in the next paragraph (Pas dimanche ... Punition. M'ennuie à mourir ...), not counted."
+   },
+   "read": "read in part"
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "homophonic"
+  ],
+  "summary": "Simple substitution with a mixed alphabet (plain a = cipher s, c = h, d = n, e = e, ...), plain u written x or z; whole French words in lower-case Latin letters, word division kept, apostrophes dropped, numbers left in clear.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 21,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 2
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "not found",
+   "used": false,
+   "where": "Catalogue vetting (13 Dec 2026): no DECODE, Cryptiana, Lasry, HistoCrypt or Cryptologia match. Web searches for the groups (osaplej, yfxofxjv) and for ciphered notices in Le Matin, 14 Dec 2026, returned nothing. The Figaro Petite Correspondance database covers another newspaper and was not checked for Le Matin."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "None during the attack. Anthropic Claude Opus 5.5 recovered the key, read the notices and checked them against the facsimiles, on the goal set by the maintainer.",
+  "models": [
+   "Anthropic Claude Opus 5.5"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-14",
+   "kind": "access",
+   "what": "Took the two notices from the BnF Europeana OCR export (.archive850/le_matin.zip, 1895/18950113 and 18950119, contentAsText[3]) and located them on page 4 of the Gallica facsimiles (openapi.bnf.fr IIIF) by OCR-matching strips of the page (easyocr).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "transcription",
+   "what": "Transcribed both notices from the facsimile crops; corrected the OCR (3 and 13 for \"1\" and \"18\", osaplej, axrejf, keyye, ljsl).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "hypothesis",
+   "what": "Tried the B. B. Caesar shift of 15 and Atbash on the groups: neither gives French.",
+   "result": "failed",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "crib",
+   "what": "Pattern words: osaplej after \"2\" and \"13\" taken as janvier (o=j, s=a, a=n, p=v, l=i, e=e, j=r); yfxofxjv fits toujours (y=t, f=o, x=u, v=s); Osl = J'ai, ey = et.",
+   "result": "worked",
+   "technique": [
+    "crib testing",
+    "repeat/pattern analysis"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "crib",
+   "what": "Extended the key word by word (nsav dans, axrejf numéro, afxpekke nouvelle, glepje fièvre, rsksne malade, Djevlneay Président, szofzjnbzl aujourd'hui): 19 cipher letters, plain u written both x and z.",
+   "result": "worked",
+   "technique": [
+    "repeat/pattern analysis",
+    "manual reconstruction"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "reading",
+   "what": "Read both notices; five groups need a one-letter correction of the print (jebz re[ç]u, sufjee a[d]orée, azkejfv nu[m]éros, nlrsanbe diman[c]he, pfqj vo[i]r), marked as emendations; keyye/keyyev = lette(s), the writer's spelling of lettre, read as written.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "sibling key",
+   "what": "Swept every Petite correspondance section of Le Matin 1893-1897 in the OCR export with this key: no other notice decodes. The issues the notices cite (2 and 3 January 1895) have no Petite correspondance on page 4 (OCR and the 3 Jan facsimile).",
+   "result": "failed",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "other"
+   ],
+   "what": "Key replay (docs/_replay.py): reproduces, every difference marked (53 of 58 words; five letters differ from the key output, one per corrected word, so 214 of 219 are unchanged; the replay counts 216, leaving out the two letters with no key value).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 217 tokens, 19 types, fr-modern order 4: reading -2.19 per letter; random keys -6.616 (z 6.9); key annealed onto shuffled ciphertext best -3.676 (mean -3.869, z 11.9); annealer on the real text -2.19. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-14",
+   "model": "fr-modern",
+   "file": "validation.tsv",
+   "tokens": 217,
+   "types": 19,
+   "tokens_per_type": 11.42,
+   "score": -2.19,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.616,
+     "sd": 0.645,
+     "max": -5.079,
+     "z": 6.9,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.869,
+     "sd": 0.141,
+     "max": -3.676,
+     "z": 11.9,
+     "p": 0.1429
+    }
+   },
+   "power": -2.19,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.19; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.19"
+  },
+  "class": "read in part",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The key came from the cipher groups alone: osaplej after a day number gave janvier, the pattern of yfxofxjv gave toujours, and the remaining letters followed word by word. No plaintext or existing key was used.",
+  "key": "recovered",
+  "verification": [
+   "key confirms",
+   "historical consistency",
+   "statistical test"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.902,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md, strict count of the read bar: 51 cipher groups in 2 notices; 46 read from the key unchanged; 5 holes (marked emendations of printing slips)",
+  "codes_open": {
+   "open": 0,
+   "total": 0,
+   "tokens_open": 0
+  },
+  "texts": [
+   {
+    "doc": [
+     "1895-01-13",
+     "1895-01-19"
+    ],
+    "label": "Le Matin, the two M. notices, 13 and 19 January 1895 (a section per notice)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.902,
+    "cipher_words": 51,
+    "holes": 5,
+    "summary": "A man writing to a woman he calls adorée: he has had her two letters, waits for news feverishly, asks if she is ill, has written to \"the President\" and will come on Sunday.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Anthropic Claude Opus 5.5, the session that recovered the key; not a person",
+     "date": "2026-12-14",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "Both notices read as French sentences against the facsimiles. 5 of 51 cipher words are holes (marked emendations of printing slips): 13 Jan 23/25 (re[ç]u, a[d]orée), read under the short-text floor; 19 Jan 23/26 (nu[m]éros, diman[c]he, vo[i]r), read in part. The writer spells lettre as lette three times (keyye, keyyev); read as written."
+    }
+   }
+  ],
+  "gaps": [
+   {
+    "item": "5 groups read only after a correction of the print (jebz, sufjee, azkejfv, nlrsanbe, pfqj)",
+    "blocker": "needs-physical-access",
+    "detail": "the Gallica print is the only witness online; the slips look like a compositor misreading a handwritten copy (n for h, u for n, k for r), which only the copy sent to the paper could settle"
+   }
+  ]
+ }
+}

@@ -117,11 +117,12 @@
   ],
   "models": [
    "Claude Opus 5.5",
-   "Claude Fable 5.2"
+   "Claude Fable 5.2",
+   "OpenAI Codex GPT-6 (ff. 160v and 161r unmasked readings)"
   ],
   "sessions": 2,
   "first_date": "2026-11-16",
-  "last_date": "2026-12-02"
+  "last_date": "2026-12-14"
  },
  "solution": [
   {
@@ -227,6 +228,176 @@
    ],
    "what": "PR #1829 (minimumnz with OpenAI Codex): sign transcriptions, decodes with the unchanged key_hand1_v3.json, French readings and English translations of the first-hand blocks f. 158r (26 lines, 171/213 words), f. 158v (57/70), f. 160r (105/126), f. 160v ll. 16-23 (42/49), f. 161r ll. 15-26 (65/78) and f. 161v (67/81), made with the contemporary interlinear values visible. PR review: replay of each lines.tsv reproduces its decryption.tsv exactly; recounts agree within three words; fr-1600-letters first on all six; f. 161v ll. 1-3 and the f. 158r opening checked on the BnF scans. All six read in part (80-86%).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "minimumnz with OpenAI Codex GPT-6. Collated f. 160v lines 1–15 against both earlier passes and the BnF image. Restored the glossed passages. Of 58 aligned glossed signs 51 retain the pass 2 label. Proposed de Revol after two sign revisions. The blind test is unchanged.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "minimumnz with OpenAI Codex GPT-6. Restored f. 161r lines 1–14 including haïr rien. Compared the Glandaige dispute on 208v and measured all 15 diamonds on 158v and 161r. Blind test unchanged.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "minimumnz with OpenAI Codex GPT-6. Compared the cropped sign at 207v.25.31 with the other 26 n, s and e labels on the last three lines. Read L for n in entendre across the page turn. The joined reading gains one word.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "minimumnz with OpenAI Codex GPT-6. Compared 26 signs on 208v.4–9. Read D at 5.29 and gamma at 8.7. The parallel sa maieste and upturned terminals support three m readings. Kept the 207v vowel open.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "minimumnz with OpenAI Codex GPT-6. Tested both values of 1 on 207r.5 against the French lexicon. La Huguerye pairs gems and money on the same mission. Retained bagues as conjectural. See f207r/escus.md.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "minimumnz with OpenAI Codex GPT-6. Read 32 as mais six times across both hands. Tested the 209v.5 construction in five volumes of Henri IV correspondence. See mais.md.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "minimumnz with OpenAI Codex GPT-6. Compared seven z and 3 signs on 207v.14–16 and five gamma forms. Read pouvoit and parmi. See f207v/pouvoit.md.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "minimumnz with OpenAI Codex GPT-6. Read atendu after testing the fork in two contexts and the collocation against period letters. Identified plain q on 207v.7. Retained eux and mesmement as conjectures.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "minimumnz with OpenAI Codex GPT-6. Tested Beck’s quoy against both DD contexts in Henri IV correspondence. Compared both names after Monsieur de on 207r and retained both gaps.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "minimumnz with OpenAI Codex GPT-6. Tested Beck’s 17 against spelled titles in both hands. Read ten sieur and one Monsieur in the first hand. Kept the mou prefix tentative on 158r.23.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "minimumnz with OpenAI Codex GPT-6. Compared repeated literal sequences after all 50 first-hand two-digit groups. Read dit or dite for twelve instances of 15. Left the title before Revol tentative.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "minimumnz with OpenAI Codex GPT-6. Matched ce qu’en 33 to ce qu’en est on 208v and car il 33 in both hands. Applied est at four first-hand sites. Left 13 conjectural.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "minimumnz with OpenAI Codex GPT-6. Compared all grouped and separate 1 and 4 pairs with two uses of fait ouyr in Hautefort’s letter to Gordes of 10 February 1574. Read fait at four first-hand positions.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "minimumnz with OpenAI Codex GPT-6. Compared all eleven stars with spelled roi after que le and before de Navarre. Read four first-hand stars including the gap on 160r.5.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "minimumnz with OpenAI Codex GPT-6. Compared the sign after roi de on 160r.4 with three same-page n signs and six second-hand Navarre signs. Proposed de [Navarre] for den. No change in holes.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "minimumnz with OpenAI Codex. Compared fauxbourz across the page turn with the spelling in a 1573 letter. Compared the faint diagonal at 161v.9.35 against 36 fours and seven crosses. Corrected + to 4 for auoir. Three words on the closing page remain conjectural.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "minimumnz with OpenAI Codex. Compared the triangular sign at 161v.9.29 with the one in Beck’s proposed préfaces on 207v.9.21. The existing bowl comparison and the two word frames support f. Applied it in the proposed replays only.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -236,16 +407,16 @@
    {
     "label": "f. 161r ll. 1-14",
     "records": "BnF fr. 15567 f. 161r",
-    "method": "read with known key",
+    "method": "key recovered based on adjacent plaintext",
     "extent": "partial",
-    "basis": "key_hand1.json, preregistered measurement MESURE-B-f161r.json"
+    "basis": "Unmasked edition: read with the interlinear glosses visible, so the key is Tomokiyo's table corrected on the glosses; not blind. The masked pre-registered test is the only unaided figure. key_hand1.json, preregistered measurement MESURE-B-f161r.json. The current edition uses key_hand1_v3.json and restores the glossed passages from the image."
    },
    {
     "label": "f. 160v ll. 1-15",
     "records": "BnF fr. 15567 f. 160v",
-    "method": "read with known key",
+    "method": "key recovered based on adjacent plaintext",
     "extent": "partial",
-    "basis": "key_hand1_v3.json, preregistered measurement MESURE-C-f160v.json (failed the contributor's pre-registered bar)"
+    "basis": "Unmasked edition: read with the interlinear glosses visible, so the key is Tomokiyo's table corrected on the glosses; not blind. The masked pre-registered test is the only unaided figure. key_hand1_v3.json, preregistered measurement MESURE-C-f160v.json (failed the contributor's pre-registered bar). The current edition restores the glossed passages from the image and compares both passes."
    },
    {
     "label": "f. 207v ll. 1-11",
@@ -310,53 +481,62 @@
    "matched control"
   ],
   "provenance": "contributed",
-  "notes": "Brice Dudout's session (Claude), 16-17 Nov 2026. Status: in progress. Reading reviews of ff. 161r, 160v and 207v by the integration review of PR #711 (AI agent, 27 Nov 2026; grade B), replacing the contributor's own; no person has checked the work. Blind tests: B 0.519 vs 0.246 (contributor's earlier thresholds 0.40/+0.20), C 0.787 vs 0.505 (pre-registered test failed), D not measurable (287 signs), H (second hand, f. 207v) 0.879 vs 0.536 (passed). Strict read shares (sure words): 0.711, 0.649, 0.712. The freeze order rests on file times in the contributor's folder (protocol/README.md): by the contributor's record. Both transcription passes of each portion are by the same agent. Images: Source gallica.bnf.fr / BnF. ff. 207r, 208r-209r are training material (single LLM pass), read only in Fable's unvalidated draft. The six-page document fr15568-f207-209 has a continuous French and English edition in f207-209. Its strict unmarked share is 896/972 minimum word positions (92.2%); this figure applies to that document alone.",
+  "notes": "Brice Dudout's session (Claude), 16-17 Nov 2026. Status: in progress. Reading reviews of the earlier masked ff. 161r and 160v and of f. 207v by the integration review of PR #711 (AI agent, 27 Nov 2026; grade B), replacing the contributor's own; no person has checked the work. Blind tests: B 0.519 vs 0.246 (contributor's earlier thresholds 0.40/+0.20), C 0.787 vs 0.505 (pre-registered test failed), D not measurable (287 signs), H (second hand, f. 207v) 0.879 vs 0.536 (passed). Strict read shares (sure words): 0.711, 0.649, 0.712. The freeze order rests on file times in the contributor's folder (protocol/README.md): by the contributor's record. Both transcription passes of each portion are by the same agent. Images: Source gallica.bnf.fr / BnF. ff. 207r, 208r-209r are training material (single LLM pass), read only in Fable's unvalidated draft. The six-page document fr15568-f207-209 has a continuous French and English edition in f207-209. The previous review counted 896/972 minimum word positions (92.2%). The revised text has 949/971 (97.7%); the joined edition, f. 161r, f. 160v and f. 158r carry a maintainers' review by an AI agent (PR #2046, grade B, 14 Dec 2026), no person has checked the work.",
   "texts": [
    {
     "doc": "f158-161",
     "label": "fr. 15567 f. 161r ll. 1-14, March 1584",
     "transcription": [
-     "f161/read1.txt",
-     "f161/read2.txt"
+     "f161r/lines.tsv"
     ],
     "decryption": [
-     "f161/read_final.txt"
+     "f161r/decryption.tsv"
     ],
-    "summary": "Hautefort reports from Grenoble on Lesdiguières' estrangement, suspicion of the Huguenots and the threat of Spain and the Duke of Savoy in Dauphiné.",
+    "summary": "Hautefort recalls the Gouvernet dispute and reports an argument against suspecting the Huguenots. The proposed reference to the Inquisition remains conjectural.",
     "language": "fr",
-    "reading": "f161/reading_en.md",
-    "translation": "f161/reading_en.md",
+    "reading": "f161r/reading_fr.txt",
+    "translation": "f161r/reading_en.txt",
+    "read_share": 0.96,
+    "state": "read in part",
+    "note": "Read qu’en directly from B L at 10.2–3. Read 20 as nous after the deletion on line 7. Read occasion across lines 12–13 (occasion.md). Read Glandaige by comparison with 208v.11. Read veuz after comparing the slope with all ten b signs. Read 15 as dit. Read 17 as sieur. Read the spelling feniere under the unchanged key. Its referent is uncertain. Earlier blind reading and review preserved separately. Reviewed in the PR #2046 check (grade B).",
+    "clear_markup": "⟨⟩",
+    "cipher_words": 100,
+    "holes": 4,
     "reading_review": {
      "grade": "B",
-     "by": "integration review of PR #711 (AI agent, for the maintainers); not a person",
-     "date": "2026-11-27",
-     "note": "Read as sentences against f161/read_final.txt and f161/reading_en.md: Lesdiguières estranged, suspicion of the Huguenots, the Spaniard and the Duke of Savoy are in the decode and build sentences; holes at codes 15 and 17, C2, f2 and several runs without sure sense, more in ll. 1-5 and 12. Strict share 64/90 = 0.711, read in part. Not a second transcription; the images were checked in part on 16 Nov (about 110 signs of view 167); no person has checked the work."
-    },
-    "read_share": 0.711,
-    "state": "read in part"
+     "by": "PR review of #2046 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-14",
+     "note": "Recounted reading_fr.txt: 100 cipher words, 4 holes = profile; hooks.py replays first-hand folios; French reads as sentences with the bracketed proposals marked. B, not A: shares count words resting on proposed values (codes 15, 14, 17, 13, 32, 33, x, J) as read; unmasked f160v/161r are read with glosses visible, not blind; one Gallica crop sampled; no person has checked the work."
+    }
    },
    {
     "doc": "f158-161",
     "label": "fr. 15567 f. 160v ll. 1-15, March 1584",
     "transcription": [
-     "f160/read1.txt",
-     "f160/read2.txt"
+     "f160v/lines.tsv"
     ],
     "decryption": [
-     "f160/read_final.txt"
+     "f160v/decryption.tsv"
     ],
-    "summary": "Hautefort on a person's anger at having had no answer from the Duke of Savoy, and hopes of his own early return.",
+    "summary": "The wait for an answer from Savoy, an apparent warning about posts under His Highness, and a possible reference to Revol as a source of information.",
     "language": "fr",
-    "reading": "f160/reading_en.md",
-    "translation": "f160/reading_en.md",
+    "reading": "f160v/reading_fr.txt",
+    "translation": "f160v/reading_en.txt",
+    "read_share": 0.923913,
+    "state": "read in part",
+    "cipher_words": 92,
+    "holes": 7,
+    "note": "Read dire at 2.16–19 after comparing all 36 descenders labelled q or 9. Read frequente and Revol after comparing line 14 with lines 8 and 11. The identity remains tentative. Read S for four short returns on lines 3, 5 and 8. Also read ses and son after comparing seven sites with other lines. One gap after retour of unknown extent, counted once. The previous B review applies to the masked text only, preserved in f160v/earlier-review.json. Reviewed in the PR #2046 check (grade B).",
     "reading_review": {
      "grade": "B",
-     "by": "integration review of PR #711 (AI agent, for the maintainers); not a person",
-     "date": "2026-11-27",
-     "note": "Read as sentences against f160/read_final.txt and f160/reading_en.md: the anger at no answer from the Duke of Savoy and the hope of an early return build sentences; most probables are the ∂ forms read m where sense wants s (plum, emperance), and runs such as 'ecrementement', 'abutreil', 'iaumonalte' have no sure sense. Strict share 50/77 = 0.649, read in part. The pre-registered test on this leaf failed (0.787 < 0.85). No person has checked the work."
-    },
-    "read_share": 0.649,
-    "state": "read in part"
+     "by": "PR review of #2046 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-14",
+     "note": "Recounted reading_fr.txt: 92 cipher words, 7 holes = profile; hooks.py replays first-hand folios; French reads as sentences with the bracketed proposals marked. B, not A: shares count words resting on proposed values (codes 15, 14, 17, 13, 32, 33, x, J) as read; unmasked f160v/161r are read with glosses visible, not blind; one Gallica crop sampled; no person has checked the work."
+    }
    },
    {
     "doc": "fr15568-f207-209",
@@ -382,14 +562,17 @@
     "summary": "Calignon reports the duke of Savoy’s offer to Lesdiguières and the warning sent to the king of Navarre. Hautefort assesses what he heard and the risk to France if the young prince falls.",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.922,
+    "read_share": 0.977,
+    "cipher_words": 971,
+    "holes": 22,
+    "note": "Read the arch as q at 207r.14.1 and D at 207r.7.23 in m’a. Read Beck’s préfaces after comparing the two triangular signs in triangle_f.md. Read et on 207v.19. Read Toutesfois, il on 209r. Read ilz, qu’ilz and gentilzhommes with plural z. Read estoient after comparing 208r.8–9. Read feniere on 208v. Read DD as quoy on 207r. Read atendu on 208v. Read pouvoit and parmi on 207v. Read 32 as mais. Read Majesté, mieulx and m’en on 208v. Read entendre at the 207v/208r join. Read X-flat as p. Read arch as q. Read 15 as dict. Read G in Alexandre and vous a pleu. 207r.6.27 read as S in escus. Previous review archived in f207-209/earlier-review.json. Reviewed in the PR #2046 check (grade B).",
     "reading_review": {
      "grade": "B",
-     "by": "PR review of #1831 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-11",
+     "by": "PR review of #2046 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "independent": true,
-     "note": "All six replays with the unchanged key_hand2.json reproduce their decryption.tsv; join_reading.py reproduces the joined French and English. Recount: 896 unmarked, 70 conjectural, 6 gaps of 972 minimum positions (0.922). French narrative (fr-1600-letters first) across the five page joins; f. 209v ll. 4, 5, 9 checked sign by sign on view 218. Per page: 207r 183/202, 207v 148/165, 208r 177/191, 208v 166/184, 209r 166/172, 209v 60/63. B, read in part: gaps at f. 207r (4), the f. 207v interruption and f. 208v l. 24; codes 13, 14, 15, 16, 32, 33 and the rr/c/p/t sign values are proposals; the earlier blind test covered f. 207v ll. 1-11 only."
+     "date": "2026-12-14",
+     "note": "Recounted reading_fr.txt: 971 cipher words, 22 holes = profile; join_reading.py reproduces the joined French and English editions from the six folios; French reads as sentences with the bracketed proposals marked. B, not A: shares count words resting on proposed values (codes 15, 14, 17, 13, 32, 33, x, J) as read; one Gallica crop sampled; no person has checked the work."
     }
    },
    {
@@ -406,15 +589,10 @@
     "summary": "Calignon reports how Lesdiguières came to meet Seigneur Alexandre at modern Remollon near Gap. The next morning Lesdiguières went out for recreation in the direction from which Alexandre was expected.",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.906,
-    "reading_review": {
-     "grade": "B",
-     "by": "PR review of #1831 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-11",
-     "reader_kind": "model",
-     "independent": true,
-     "note": "Page of the continuous edition (whole-letter entry, read in part, 0.922). Replay with the unchanged key_hand2.json reproduces f207r/decryption.tsv; 183 of 202 French words unmarked in the recount. Gaps at four places on the page. B: graded with the whole letter; codes and the rr/c/p/t sign values are proposals."
-    }
+    "read_share": 0.965,
+    "cipher_words": 202,
+    "holes": 7,
+    "note": "Read the arch as q at 207r.14.1 and D at 207r.7.23 in m’a. Read qu’ilz and gentilzhommes with plural z. Read DD as quoy on 207r. Read X-flat as p. Read arch as q. Read 15 as dict. 207r.6.27 read as S in escus. Previous review archived in f207r/earlier-review.json. Revised text awaits review."
    },
    {
     "doc": "fr15568-f207-209",
@@ -430,15 +608,10 @@
     "language": "fr",
     "summary": "Alexandre offers Lesdiguières a cavalry or infantry command or the means to make war on his own. The looped lambda in guerre and guerres helps identify rr in five further words.",
     "state": "read in part",
-    "read_share": 0.897,
-    "reading_review": {
-     "grade": "B",
-     "by": "PR review of #1831 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-11",
-     "reader_kind": "model",
-     "independent": true,
-     "note": "Page of the continuous edition (whole-letter entry, read in part, 0.922). Replay with the unchanged key_hand2.json reproduces f207v/decryption.tsv; 148 of 165 French words unmarked in the recount. The interruption after devers Monsieur de (exceptional signs of unknown extent) is open. B: graded with the whole letter; codes and the rr/c/p/t sign values are proposals."
-    }
+    "read_share": 0.976,
+    "note": "Read Beck’s préfaces after comparing the two triangular signs in triangle_f.md. Read et across the cancellation on line 19. Read plain q at 7.21. Read pouvoit and parmi on 207v. Read entendre at the 207v/208r join. Read arch as q. Read 15 as dict. Read G in Alexandre on line 8. Earlier B review archived in f207v/earlier-review.json. Revised text awaits review.",
+    "cipher_words": 165,
+    "holes": 4
    },
    {
     "doc": "fr15568-f207-209",
@@ -454,15 +627,10 @@
     "summary": "Lesdiguières asked about the king of Navarre’s role. His insistence on the king’s knowledge and consent ended the exchange. Calignon said he later regretted speaking so soon and alerted the king at once.",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.927,
-    "reading_review": {
-     "grade": "B",
-     "by": "PR review of #1831 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-11",
-     "reader_kind": "model",
-     "independent": true,
-     "note": "Page of the continuous edition (whole-letter entry, read in part, 0.922). Replay with the unchanged key_hand2.json reproduces f208r/decryption.tsv; 177 of 191 French words unmarked in the recount. B: graded with the whole letter; codes and the rr/c/p/t sign values are proposals."
-    }
+    "read_share": 0.989,
+    "note": "Read 4 at 2.6 and 6.2. Read ilz with plural z. Read estoient treating 12.7 as cancelled. Read 32 as mais. Read entendre at the 207v/208r join. Read X-flat as p. Read 15 as dict. Earlier B review archived in f208r/earlier-review.json. Revised text awaits review.",
+    "cipher_words": 190,
+    "holes": 2
    },
    {
     "doc": "fr15568-f207-209",
@@ -478,15 +646,10 @@
     "summary": "Hautefort distinguishes the kings of Navarre and France. He explains why he hesitated to report what Lesdiguières said while they were settling a quarrel.",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.902,
-    "reading_review": {
-     "grade": "B",
-     "by": "PR review of #1831 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-11",
-     "reader_kind": "model",
-     "independent": true,
-     "note": "Page of the continuous edition (whole-letter entry, read in part, 0.922). Replay with the unchanged key_hand2.json reproduces f208v/decryption.tsv; 166 of 184 French words unmarked in the recount. The nine sign groups at l. 24 are open. B: graded with the whole letter; codes and the rr/c/p/t sign values are proposals."
-    }
+    "read_share": 0.973,
+    "note": "Read feniere on 208v. Read atendu on 208v. Read 32 as mais. Read Majesté, mieulx and m’en on 208v. Read X-flat as p. Read arch as q. Read 15 as dict. Read G in vous a pleu on line 8. Earlier B review archived in f208v/earlier-review.json. Revised text awaits review.",
+    "cipher_words": 184,
+    "holes": 5
    },
    {
     "doc": "fr15568-f207-209",
@@ -502,15 +665,10 @@
     "summary": "Calignon volunteered his account. Hautefort fears that the prince still expects to profit from the ruin of France, sustained by his prospect of marriage to a Spanish infanta.",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.965,
-    "reading_review": {
-     "grade": "B",
-     "by": "PR review of #1831 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-11",
-     "reader_kind": "model",
-     "independent": true,
-     "note": "Page of the continuous edition (whole-letter entry, read in part, 0.922). Replay with the unchanged key_hand2.json reproduces f209r/decryption.tsv; 166 of 172 French words unmarked in the recount. Labelled read in part, not read: one page of a letter read in part, with proposed code values; the author's A grade was self-review. B: graded with the whole letter; codes and the rr/c/p/t sign values are proposals."
-    }
+    "read_share": 0.988,
+    "note": "Read Toutesfois, il after checking 7o and the cancellation. Read X-flat as p. Read 15 as dict. Earlier B review archived in f209r/earlier-review.json. Revised text awaits review.",
+    "cipher_words": 172,
+    "holes": 2
    },
    {
     "doc": "fr15568-f207-209",
@@ -526,15 +684,9 @@
     "summary": "The writer hopes a young prince will act more prudently. Someone could profit by his ruin to France’s detriment.",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.952,
-    "reading_review": {
-     "grade": "B",
-     "by": "PR review of #1831 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-11",
-     "reader_kind": "model",
-     "independent": true,
-     "note": "Page of the continuous edition (whole-letter entry, read in part, 0.922). Replay with the unchanged key_hand2.json reproduces f209v/decryption.tsv; 60 of 63 French words unmarked in the recount. Labelled read in part, not read: the closing page of a letter read in part; code 13 and the sign after avons are open; ll. 4, 5, 9 checked on view 218; the author's A grade was self-review. B: graded with the whole letter; codes and the rr/c/p/t sign values are proposals."
-    }
+    "read_share": 0.968,
+    "note": "Read 32 as mais. Earlier B review archived in f209v/earlier-review.json. Revised text awaits review.",
+    "holes": 2
    },
    {
     "doc": "fr15568-f207-209",
@@ -593,16 +745,11 @@
     "translation": "f161v/reading_en.txt",
     "summary": "The isolated bastion would be of little use. If the Huguenots are given longer to return their fortified towns, Hautefort asks that they be made to return the artillery.",
     "language": "fr",
-    "read_share": 0.827,
+    "read_share": 0.975,
     "state": "read in part",
-    "reading_review": {
-     "grade": "B",
-     "by": "PR review of #1829 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-11",
-     "reader_kind": "model",
-     "independent": true,
-     "note": "Replay reproduces decryption.tsv; ll. 1–3 checked sign by sign on view 168 left; 67 of 81 words unmarked (0.83); the request to have the Huguenots return their artillery reads as French. B: C2, 15 and the deffendu clause conjectural."
-    }
+    "note": "Read fere fere after comparing the two triangular signs in triangle_f.md. Corrected + to 4 in auoir at 9.35, see four_stroke.md. Read fauxbourz as suburbs, see fauxbourz.md. Read souvenés and moings on lines 6–7. Read et qu’il at 8–9 as on 161r.9 and 22. Barred Q at 2.26 gives prese. Read 15 as dit and co|mence across the page turn (f161v/README.md). Hook comparison in hooks.md. Previous review archived at f161v/earlier-review.json. Revised text awaits review.",
+    "cipher_words": 81,
+    "holes": 2
    },
    {
     "doc": "f158-161",
@@ -617,16 +764,11 @@
     "translation": "f160r/reading_en.txt",
     "summary": "Espiart’s cousin and the warning conveyed through Plesis. Hautefort suspects Servain because he spent so long in Montpellier. Chastillon’s role is discussed.",
     "language": "fr",
-    "read_share": 0.833,
+    "read_share": 0.953,
     "state": "read in part",
-    "reading_review": {
-     "grade": "B",
-     "by": "PR review of #1829 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-11",
-     "reader_kind": "model",
-     "independent": true,
-     "note": "Replay reproduces decryption.tsv; French sentences on Espiart's cousin, Servain, Chastillon and Montpellier; 105 of 125 words unmarked (0.84). B: code 14 and Chastillon's role conjectural."
-    }
+    "cipher_words": 128,
+    "holes": 6,
+    "note": "Read quele as on the verso, see f160r/README.md. Read sobsoner and ne soit on lines 12–13. The force of ne is uncertain. Read occasion after comparing 11.22 with the other loops on the page and 161r.12–13. Read the pointed m in mesme. The expansion of N in roi de N. remains conjectural. Read the star as roi. Read 14 as fait. Read 15 as dit. Read 17 as sieur. The comparison with 158r.18 suggests grouping 1 and 4 after Servain. Previous review archived at f160r/earlier-review.json. Revised passage awaits review."
    },
    {
     "doc": "f158-161",
@@ -641,16 +783,11 @@
     "translation": "f160v-end/reading_en.txt",
     "summary": "Hautefort will inquire about what Espiart’s cousin delivered to Gouvernet and leans toward Councillor Marquet’s opinion.",
     "language": "fr",
-    "read_share": 0.857,
+    "read_share": 0.939,
     "state": "read in part",
-    "reading_review": {
-     "grade": "B",
-     "by": "PR review of #1829 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-11",
-     "reader_kind": "model",
-     "independent": true,
-     "note": "Replay reproduces decryption.tsv; 42 of 49 words unmarked (0.86); joins the measured ll. 1–15. B: the m-shaped value and the star (roi?) are proposals."
-    }
+    "note": "Read 33 as est. Read 15 as dit. Diamond comparison in diamonds.md. Previous review archived at f160v-end/earlier-review.json. Revised text awaits review.",
+    "cipher_words": 49,
+    "holes": 3
    },
    {
     "doc": "f158-161",
@@ -665,16 +802,11 @@
     "translation": "f161r-end/reading_en.txt",
     "summary": "Captain Hercule on the coast of Provence, with Marseille and Toulon. Advice on earthworks at Carmagnola, probably addressed to Laficte.",
     "language": "fr",
-    "read_share": 0.833,
+    "read_share": 0.974,
     "state": "read in part",
-    "reading_review": {
-     "grade": "B",
-     "by": "PR review of #1829 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-11",
-     "reader_kind": "model",
-     "independent": true,
-     "note": "Replay reproduces decryption.tsv; 65 of 78 words unmarked (0.83); Saluces, the faubourgs and the bastion of Carmagnola build sentences. B: Laficte's surname and Carmaignole need a g where the table gives i."
-    }
+    "note": "Restored 4 at 161r.22.10 in mandé. 161r.15.2 is X. Its proposed p remains bracketed, see middle-leaves.md. Read fauxbourz as suburbs, see fauxbourz.md. Read the tall diamond as g in Carmaignole, see upright.py. Read the pointed m in mesmement and Marseile. Read the star as roi. Read 17 as sieur. Hook comparison in hooks.md. Previous review archived at f161r-end/earlier-review.json. Revised text awaits review.",
+    "cipher_words": 78,
+    "holes": 2
    },
    {
     "doc": "f158-161",
@@ -689,15 +821,18 @@
     "translation": "f158r/reading_en.txt",
     "summary": "Maugiron fears the arrival of Montpensier. Saint-Jullin holds Quirieu. The keeper of Château-Dauphin has withdrawn.",
     "language": "fr",
-    "read_share": 0.803,
+    "read_share": 0.934,
     "state": "read in part",
+    "cipher_words": 213,
+    "holes": 14,
+    "note": "Read the star as roi. Read 14 as fait. Read 33 as est. Read 15 as dit. Read 17 as sieur. Read 32 as mais. The pointed loop at 13.24 gives m in mon dit sieur de Montpensier. Restored the earlier 9 at 15.23 in vouldra. Read the steep hooks at 23.4 and 23.17 as proposed z in estastz and promectz. Read bourrera at 21.12–19. The English sense remains tentative. The word Estats remains conjectural. Sign 13 of line 25 corrected to 2 for n in done. The n in the opening Monsieur is supplied. The proposed tout at sign 6 of line 4 remains bracketed. Review of the previous version archived in f158r/earlier-review.json. Reviewed in the PR #2046 check (grade B).",
     "reading_review": {
      "grade": "B",
-     "by": "PR review of #1829 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-11",
+     "by": "PR review of #2046 (AI agent, for the maintainers); not a person",
      "reader_kind": "model",
      "independent": true,
-     "note": "Replay of f158r/lines.tsv with the unchanged key_hand1_v3.json reproduces decryption.tsv exactly; French builds sentences (fr-1600-letters first); about 174 of 216 words unmarked (0.80); first lines checked against view 164 right. B: the keeper of Château-Dauphin, the name at l. 17, the company clause at ll. 24–25 and codes 14/15/17/32/33 are conjectural."
+     "date": "2026-12-14",
+     "note": "Recounted reading_fr.txt: 213 cipher words, 14 holes = profile; hooks.py replays first-hand folios; French reads as sentences with the bracketed proposals marked. B, not A: shares count words resting on proposed values (codes 15, 14, 17, 13, 32, 33, x, J) as read; one Gallica crop sampled; no person has checked the work."
     }
    },
    {
@@ -711,24 +846,20 @@
     ],
     "reading": "f158v/reading_fr.txt",
     "translation": "f158v/reading_en.txt",
-    "summary": "The writer questions a man’s integrity. Maugiron left yesterday and fell ill at probable Moyrenc (Moirans). News from Languedoc is enclosed.",
+    "summary": "The writer questions a man’s integrity. Maugiron left yesterday and fell ill at Moyrenc (probably Moirans). News from Languedoc is enclosed.",
     "language": "fr",
-    "read_share": 0.814,
+    "read_share": 0.958,
     "state": "read in part",
-    "reading_review": {
-     "grade": "B",
-     "by": "PR review of #1829 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-11",
-     "reader_kind": "model",
-     "independent": true,
-     "note": "Replay reproduces decryption.tsv; French sentences (Maugiron left yesterday, fell ill at Moyrenc, news from Languedoc enclosed); 58 of 71 words unmarked (0.82). B: ◊ = y rests on interlinear marks, 33 = est is a proposed expansion."
-    }
+    "note": "Read the steep hook at 9.24 as z in les extraictz. Read 33 as est. Read 32 as mais. Read D in aimons at 6.4 after aligning both faces of the leaf. Read charge by comparison with 207v.11. Moyrenc follows the interlinear y and diamond comparison in diamonds.md. Previous review archived at f158v/earlier-review.json. Revised text awaits review.",
+    "cipher_words": 71,
+    "holes": 3
    }
   ],
   "key_file": [
    "key_hand1.json",
    "key_hand1_v3.json",
-   "key_hand2.json"
+   "key_hand2.json",
+   "key_proposals.json"
   ],
   "credits": [
    {
@@ -751,7 +882,7 @@
     "date": "2026-12-11",
     "covers": "fr. 15568 ff. 207r–209v, continuous edition",
     "source": "f209v/README.md",
-    "note": "With OpenAI Codex, reconciled f. 209v transcription and bilingual edition, checking the earlier reading of impossiblebearclaw. Comparisons for gamma, K, Lv, 32 and the identification of Alexandre. Also collated ff. 208v and 209r and compared the hooked c/cc and proposed p with earlier leaves. Collated the opening recto, identified Romolon with modern Remollon and joined the last word ébat across ff. 207r–v. Collated f. 207v ll. 12–25 and checked the rr sign across the letter, confirming impossiblebearclaw’s closing conditional. New edition of f. 208r with comparison of three possible plural endings and the identification of Captain Beauregard. Extended f. 207v through the clear interruption and joined all six folio editions with a separate full-letter review."
+    "note": "With OpenAI Codex, reconciled f. 209v transcription and bilingual edition, checking the earlier reading of impossiblebearclaw. Comparisons for gamma, K, Lv, 32 and the identification of Alexandre. Also collated ff. 208v and 209r and compared the hooked c/cc and proposed p with earlier leaves. Collated the opening recto, identified Romolon with modern Remollon and joined the last word ébat across ff. 207r–v. Collated f. 207v ll. 12–25 and checked the rr sign across the letter, confirming impossiblebearclaw’s closing conditional. New edition of f. 208r with comparison of three possible plural endings and the identification of Captain Beauregard. Extended f. 207v through the clear interruption and joined all six folio editions with a separate full-letter review. Compared A in both hands and the mission evidence for bagues."
    },
    {
     "who": "beck",
@@ -779,9 +910,9 @@
     "who": "minimumnz",
     "role": "solution",
     "date": "2026-12-11",
-    "covers": "fr. 15567 ff. 158r–158v, 160r, 160v ll. 16–23, 161r ll. 15–26, 161v",
+    "covers": "fr. 15567 ff. 158r–158v, 160r, 160v, 161r, 161v",
     "source": "f161v/README.md",
-    "note": "With OpenAI Codex, sign transcription and partial reading of f. 161v, recto junction and first-hand evidence for C2 and 15. F. 160r, independent historical and dating comparisons, and evidence for 14. Middle leaves, evidence for y, C2 and the star, and primary-source comparisons. Also the addressed letter on both faces of f. 158, see f158-enclosure.md."
+    "note": "With OpenAI Codex, sign transcription and partial reading of f. 161v, recto junction and first-hand evidence for C2 and 15. F. 160r, independent historical and dating comparisons, and evidence for 14. Middle leaves, evidence for y, C2 and the star, and primary-source comparisons. Also the addressed letter on both faces of f. 158, see f158-enclosure.md. Unmasked 160v lines 1–15 and proposed Revol with OpenAI Codex GPT-6 on 13 December. Restored 161r lines 1–14 and compared 208v and the diamond forms on 13 December. Checked the dotted oval and the crossbar in presé on 161v. Marked the supplied n of Monsieur on 158r and tabulated the proposed replay values."
    }
   ]
  }

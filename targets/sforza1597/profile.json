@@ -421,20 +421,26 @@
    "kind": "verification",
    "what": "Review of pull request 825 for the maintainers (an AI agent; no person re-checked it). Each key table applied to its rows with our own decoder: all 10 decodes of this folder equal his line for line (46 of 46 counting the 36 pages of cart. 1598 in targets/sforza1598). The 'Agree' figures of his check.md recount exactly: 5,925 of 6,590 letters shown in his frozen reads (24,483 of 27,152 for cart. 1598). Solver control of the first review (a plain hill-climbing solver on each page and on a shuffled copy of it; reported in the pull request, not run again for the fold): on R5445 p. 1, and on R5516 p. 1, R5564 p. 1 and R5583 p. 1 of cart. 1598, his key scores below what the solver reaches on the shuffled signs, so nothing in the folder confirms those four keys; he marked them 'key not confirmed'. R5445: his answer that its key table takes its values from his frozen read, which by his record gives the firm letters of the decode with his key of R5516, R5519 and R5522, agrees with the files and with his public page of 19 Nov 2026. The rows were not compared with the DECODE images.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "reading",
+   "what": "R5464: 14 values of key_refined.txt changed by William L. L. Williams V with Google Gemini (checked here: the gain in dictionary coverage is the same on shuffled tokens, so the evidence is the sentences, not the score); s07, s29, s37, s55 declared mixed and read by context; reading in sentences with translation (r5464_reading.md), replay.py; 621 of 862 words; the 13 small s37 marks split off as a null by size, 72 %.",
+   "result": "partial"
   }
  ],
  "outcome": {
-  "method": "not solved",
-  "method_basis": "Language is Italian (controls), but the sign reader and 60-homophone key give only 24% dictionary-word coverage; no sentences build.",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "R5464 (no. 164) read in part from a key recovered from the ciphertext alone (the project's CTTS solve of 7 Nov 2026, 14 values changed by William L. L. Williams V with Google Gemini, four clusters read as mixed): 621 of 862 words of the reading, 72 %; the count includes 71 words whose reading differs from the key output with no marker (replay alignment slips on an unspaced text, not checked word by word): exact key output is 56.6 %, exact or marked 62.3 %. The other letters of the box are not read.",
   "contribution": [
    "none"
   ],
-  "class": "not read",
+  "class": "read in part",
   "fraction_read": 0,
   "verification": [
    "matched control"
   ],
-  "notes": "Image resolution (15-25 px signs) is the limit; the unsent request to ASMi asks for 400 dpi images of leaves 158-159 and 164-165. outcome.parts lists only the pages contributed by prabal-rje (pull request 825, folded in on 20 Nov 2026), one part for each catalogue entry, all decoded, not read; outcome.method and method_basis describe the project's own work.",
+  "notes": "Image resolution (15-25 px signs) is the limit; the unsent request to ASMi asks for 400 dpi images of leaves 158-159 and 164-165. outcome.parts lists only the pages contributed by prabal-rje (pull request 825, folded in on 20 Nov 2026), one part for each catalogue entry, all decoded, not read; outcome.method and method_basis describe the project's own work. 13 Dec 2026: R5464 read in part (r5464_reading.md), contributed; not checked against the image (DECODE login needed).",
   "parts": [
    {
     "label": "Family C, catalogue 2401 (contributed by prabal-rje, pull request 825)",
@@ -477,6 +483,13 @@
     "method": "key recovered from ciphertext-only",
     "extent": "none",
     "basis": "Two pages decoded with keys that prabal-rje recovered from the ciphertext alone, one key table for each page; no key sheet or clear text checks them. Decoded, not read: no word division, no reading in sentences. Our split of 6 Nov 2026 called both records clear leaves; his rows give 1,397 and 1,443 cipher signs (1,428 and 1,453 with the signs he does not read). The images were not looked at again."
+   },
+   {
+    "label": "R5464 (no. 164), sign family F2, catalogue 2409 (contributed by William L. L. Williams V, 13 Dec 2026)",
+    "records": "R5464 pp. 1-2",
+    "method": "key recovered from ciphertext-only",
+    "extent": "partial",
+    "basis": "The project's machine transcription (ctts/r5464_best/tokens.txt) and solver key, with 14 values changed (s22 d, s30 l, s39 per, s42 qve, s49 et, s50 et, s56 qve, s15 null ...) the 13 small s37 marks split off as a null (s37x, by mark size), and s07, s29, s37, s55 read as mixed clusters, each other value bracketed in the reading. 621 of 862 words read (72 %), measured by docs/_replay.py: read in part, key corrected by context. Builds on prabal-rje's independent key and decode of R5464 (PR #494, outside_prabal-rje_2026-11-12/r5464/): 46 of 60 values and 2,591 of the 3,191 valued signs agree; new here are the syllable and word signs, two nulls and the word-divided reading and translation (NOTES, 14 Dec 2026). Not checked against the image."
    }
   ],
   "provenance": "mixed",
@@ -495,6 +508,27 @@
     "date": "2026-11-19",
     "note": "keys from the ciphertext alone for 10 pages, the decodes and the frozen reads; every page decoded, not read (pull request 825)",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/825",
+    "published": true
+   },
+   {
+    "who": "ajbeling",
+    "role": "identification",
+    "date": "2026-12-12",
+    "note": "Identified and transcribed the five-line parallel manuscript text on R5391 with AI agents.",
+    "source": "https://de-crypt.org/decrypt-web/RecordsView/5391"
+   },
+   {
+    "who": "williamsv",
+    "role": "key corrected",
+    "date": "2026-12-13",
+    "note": "R5464: 14 key values with Google Gemini; reading, translation and replay with Claude"
+   },
+   {
+    "who": "prabal",
+    "role": "key or decipherment used",
+    "date": "2026-11-12",
+    "note": "R5464: his independent key and decode (PR #494) came first; 46 of 60 values agree with the 13 Dec reading, which builds on them",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/494",
     "published": true
    }
   ],
@@ -617,6 +651,32 @@
     "state": "decoded, not read",
     "language": "it",
     "note": "Decoded, not read; cipher words not counted (the decode has no word division). Catalogue 2402, sign family D. Decoded by prabal-rje (pull request 825) with a key he recovered from the ciphertext alone; key table outside_prabal-rje_2026-11-19/key/R5456_p1_key.tsv; his frozen read is kept apart in the same folder; record page outside_prabal-rje_2026-11-19/r5456.md."
+   },
+   {
+    "doc": "R5464",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2231 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-15",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "R5464 (cart. 1597 no. 164) reads as Italian sentences where the key output is read (for example 'per lo piv presto', 'liga et inteligentia ... ad defesa deli stati'), with a quarter of the words unread and four clusters read by context. B, not A: 240 of 862 words are unread, 71 words differ from the key output with no marker, and 14 key values were chosen after seeing the reading, so the reading is not blind. Replay reproduced by the reviewer (862 words, 488 exact, 49 marked, 240 unread). Images not checked; DECODE images need a login."
+    },
+    "label": "R5464, ASMi Carteggio Sforzesco cart. 1597 no. 164, pp. 1-2",
+    "transcription": [
+     "ctts/r5464_best/tokens_s37split.txt"
+    ],
+    "decryption": [
+     "r5464_decryption.txt"
+    ],
+    "reading": "r5464_reading.md",
+    "translation": "r5464_reading.md",
+    "language": "it",
+    "summary": "A Milanese envoy at the king's court (Naples) reports on Pier Felice's mission: sent without writing for fear of intercepted letters, a gracious audience, the king's offer of a league and understanding for the mutual defence of both states; the envoy weighs keeping it secret against making it public and hesitates over Pier Felice's return to Milan.",
+    "read_share": 0.72,
+    "cipher_words": 862,
+    "holes": 241,
+    "state": "read in part"
    }
   ]
  }

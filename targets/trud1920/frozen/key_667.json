@@ -1,0 +1,68 @@
+{
+ "added": {
+  "87": "ф",
+  "83": "ц"
+ },
+ "shift": {
+  "p020": 0,
+  "p045": 0,
+  "p094": 0
+ },
+ "gaps": {
+  "p020": [
+   6,
+   2,
+   6
+  ],
+  "p045": [],
+  "p094": [
+   6,
+   3
+  ]
+ },
+ "second_copy_pairs": {
+  "2": [
+   40,
+   59
+  ]
+ },
+ "controls": {
+  "6957": [
+   39.2,
+   5.4,
+   98.9,
+   -30.4
+  ],
+  "6965": [
+   32.1,
+   3.2,
+   25.0,
+   -35.1
+  ],
+  "p020": [
+   89.1,
+   2.3,
+   161.1,
+   -163.9
+  ],
+  "p045": [
+   61.5,
+   3.9,
+   125.6,
+   -73.0
+  ],
+  "p074": [
+   58.5,
+   3.6,
+   116.6,
+   -63.6
+  ],
+  "p094": [
+   51.1,
+   4.3,
+   95.3,
+   -87.8
+  ]
+ },
+ "note": "Apply added to the final layer of key.json. Each shift is added to the received pair modulo 100. Gap widths count unread pair positions, including unpaired figures. Second-copy positions are one-based within the indicated segment of no. 98."
+}

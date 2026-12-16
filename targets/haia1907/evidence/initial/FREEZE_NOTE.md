@@ -1,0 +1,4 @@
+# Model freeze
+Train only on the final ciphertext portion of transmitted no. 2 and the published plaintext in FUNAG printed p. 35. The key stream restarts for every printed letter group. A is zero in the ordinary 26-letter alphabet. Subtract IPOSB cyclically. No corrections are made to transmitted characters by the decoder. The second and third cipher strips of this group set give independent seven-character streams IPOSBIP. The first gives IPMSB at the visible transcription DPAFV, preserving the probable transmission error. Clipped bare letters stay '?' at the relevant position.
+
+Transfer to no. 3 will be judged from the uncorrected outputs against the FUNAG clear edition. The prior reading is public and was seen before application of the key. The fixed-key replay is a documentary validation. It is not a cold solution or a novel reading claim. Keep plausible transmission corrections out of the strict count.

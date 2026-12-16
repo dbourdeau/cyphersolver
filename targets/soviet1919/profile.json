@@ -347,6 +347,15 @@
    "kind": "literature search",
    "what": "cyphersolver catalogue and repository searched (M336 roll 75, Riga, Latvia, indicators, names): nothing on these letters.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Proposal EDSAI for EDEAI in Fortsetzung 4 (L2 group 10): decrypt.py on the changed ciphertext gives GROSSEPERLEN, the German reading's grosse Perlen, reproduced; scan not checked, files unchanged; eight uncertain letters in Fortsetzung 3 recorded (issue #2363, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
+   "result": "partial"
   }
  ],
  "outcome": {"validation": {"date": "2026-11-08", "verdict": "not applicable", "notes": "Transposition: no substitution key whose values could be scored against a shuffled key; the German 4-gram score that found the keys and the German sentences of the readings are the evidence"}, 
@@ -380,6 +389,13 @@
     "role": "prior solution",
     "note": "State Department English translations of five parts, 1920 (frames 0456, 0468-0470)",
     "source": "https://catalog.archives.gov/id/574886726"
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: Fortsetzung 3 and 4 compared; EDSAI for EDEAI proposed (reproduced with decrypt.py: GROSSE for GROESE) and eight uncertain letters in Fortsetzung 3 recorded; not checked against the scan; files unchanged",
+    "date": "2026-12-15",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2363"
    }
   ],
   "gaps": [

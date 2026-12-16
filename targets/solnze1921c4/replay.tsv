@@ -1,0 +1,43 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+S05	96 85 49 72 52	afagbfalao	##########	unread
+S05	96 73 17 44 72 99 64	afamblbaalakak	##############	unread
+S05	56 42 34 14 52 18 12	baaqapbgaobmbe	##############	unread
+S05	22 43 76 09 84 87	aqarapbhafak	############	unread
+S05	68 36	aoar	####	unread
+S05	83 19 84 74 75 99	aebnafanaoak	##########	unread
+S05	83 19 84 74 75 99	aebnafanaoak	###	unread
+V01	73 67 63 62 87	amanahagak	##########	unread
+V01	14 61 01 71 82 26	bgafarakadbc	############	unread
+V01	52 43	aoar	####	unread
+V01	76 76 47 54	apapbdaq	#########	unread
+041-0778	78 10 94 97 56	arboadagba	##########	unread
+041-0778	42 43 61 83	aqarafae	#######################	unread
+041-0778	11 55 91 52 23 64 87	bdaraaaoarakak	##############	unread
+041-0778	14 59 79 70 64 14 52 91 10 51 21 92 87 33 64 63 91 13 64 10	bgbdbabbakbgaoaaboanapabakaoakahaabfakbo	##################	unread
+041-0778	14 59 79 70 64 14 52 91 10 51 21 92 87 33 64 63 91 13 64 10	bgbdbabbakbgaoaaboanapabakaoakahaabfakbo	######################	unread
+041-0778	13 61 21	bfafap	#######	unread
+041-0778	52 91 51 61 14 61 52 18 61	aoaaanafbgafaobmaf	##################	unread
+041-0778	72 75 91 55 79 18 43 61 63 61 43 81 64 55 56 21 81 42 43 61 83 42 41 31 21 62 61 52	alaoaaarbabmarafahafaracakarbaapacaqarafaeaqapamapagafao	############	unread
+041-0778	72 75 91 55 79 18 43 61 63 61 43 81 64 55 56 21 81 42 43 61 83 42 41 31 21 62 61 52	alaoaaarbabmarafahafaracakarbaapacaqarafaeaqapamapagafao	######################	unread
+041-0778	72 75 91 55 79 18 43 61 63 61 43 81 64 55 56 21 81 42 43 61 83 42 41 31 21 62 61 52	alaoaaarbabmarafahafaracakarbaapacaqarafaeaqapamapagafao	#######################	unread
+041-0778	83 61 43 63 64 52 52 43	aeafarahakaoaoar	############	unread
+041-0778	83 61 43 63 64 52 52 43	aeafarahakaoaoar	####	unread
+041-0778	42 10 70	aqbobb	######	unread
+041-0778	88 95 78 34 88 99	alaearapalak	##########	unread
+041-0778	88 95 78 34 88 99	alaearapalak	###	unread
+041-0787	gap	{gap}	#########	no-value
+041-0787	75 61 52 91 73 96 05 53 18 74	aoafaoaaamafbdapbman	####################	unread
+041-0787	95 84 99 91 66 75 64 74 73 99 72	aeafakaaamaoakanamakal	################	unread
+041-0787	95 84 99 91 66 75 64 74 73 99 72	aeafakaaamaoakanamakal	########################	unread
+041-0787	69 93 91 52 81 98 51 38 54 43 61 93 39 54 23 84 95 97 38 61 44 21	apacaaaoacahanbbaqarafacbcaqarafaeagbbafbaap	######	unread
+041-0787	69 93 91 52 81 98 51 38 54 43 61 93 39 54 23 84 95 97 38 61 44 21	apacaaaoacahanbbaqarafacbcaqarafaeagbbafbaap	########################	unread
+041-0787	69 93 91 52 81 98 51 38 54 43 61 93 39 54 23 84 95 97 38 61 44 21	apacaaaoacahanbbaqarafacbcaqarafaeagbbafbaap	#####################	unread
+041-0787	52 71 90 91 72 99 51 24 83 95 51 90 64	aoakalaaalakanbaaeaeanalak	##############	unread
+041-0787	52 71 90 91 72 99 51 24 83 95 51 90 64	aoakalaaalakanbaaeaeanalak	############	unread
+041-0787	93 56 58 04 54 91 70 17 45 40 86 35 01	acbabcbcaqaabbblbbbgahaqar	################	unread
+041-0787	93 56 58 04 54 91 70 17 45 40 86 35 01	acbabcbcaqaabbblbbbgahaqar	##########	unread
+041-0787	15 61 57 28 17 95 84 93 10 70 18 81 45 81 43 76 82 41	bhafbbbeblaeafacbobbbmacbbacarapadap	##########	unread
+041-0787	15 61 57 28 17 95 84 93 10 70 18 81 45 81 43 76 82 41	bhafbbbeblaeafacbobbbmacbbacarapadap	############	unread
+041-0787	15 61 57 28 17 95 84 93 10 70 18 81 45 81 43 76 82 41	bhafbbbeblaeafacbobbbmacbbacarapadap	##############	unread
+041-0787	98 84 71 92 69 58 02 32 21 61 61 82	ahafakabapbcbaanapafafad	#########################	unread

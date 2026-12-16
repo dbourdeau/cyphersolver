@@ -1,4 +1,4 @@
-# Bunker Hill and Sullivan Mining Co., coded telegrams of May-August 1899 in McNeill's Code (University of Idaho, MG 367; catalogue 5468-5472)
+# Bunker Hill and Sullivan Mining Co., coded telegrams of May-August 1899 in McNeill's Code (University of Idaho, MG 367; catalogue 5468, 5469, 5470, 5471, 5472)
 
 Status: in progress. The 11 December source check confirms all eight code words of #5469 and “interests” in #5471, bringing the total to **48/59 (81.4%)**. See [the August witnesses](august_witnesses.md) for the manuscript decoding, the Carlin correspondence and the two proceedings in #5470.
 

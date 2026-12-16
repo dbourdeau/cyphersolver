@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "target": "kopp1920no671",
+  "title": "Viktor Kopp to Georgy Chicherin, SALAMBO dispatch 671, 7 December 1920",
+  "documents": [
+    {
+      "id": "6757",
+      "read": "not read",
+      "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Division II, I.301.8.660 part 7, folio 907 upper, PDF p. 67",
+      "date": "7 December 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Viktor Kopp, Berlin → Georgy Chicherin, Moscow, via Nauen",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "The copy preserves clear routing and service text. The sources checked yielded no exact same-serial plaintext or earlier decipherment."
+      },
+      "length": {
+        "tokens": 275,
+        "distinct": 25,
+        "unit": "letters",
+        "measured": true,
+        "file": "frozen/ink.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://wbh-wyszukiwarka.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_7.pdf#page=67",
+        "image_quality": "fair",
+        "notes": "The first literal transcription includes 12 masks among 275 positions and retains both overstruck groups. The fitted 265-cell variant removes the two overstruck groups. A separate image pass and collation preserve the 275-cell consensus and the 265-cell preferred and conservative streams."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Single ragged columnar transposition, width 26, of Latin-script Russian under the 265-position cancellation hypothesis.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 25,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "not applicable",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12",
+    "human_role": "Andrew Beling directed the work. AI agents transcribed, fitted and checked the manuscript.",
+    "models": [
+      "Sol high (AI readers)"
+    ],
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "The catalogue and saved overlap checks distinguish this serial from other SALAMBO messages. See PRIOR_ART.md."
+    },
+    "attack": "ciphertext-only",
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "tools": [
+      "Ragged-column simulated annealing, a Russian four-gram model with masked-cell marginals, and fixed-order positional replay"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "Recorded 275 body positions and 12 masks. The two overstruck groups on row 6 resemble two groups already typed on row 5. Dropping both gives 265 positions, matching the suffix of the independent service checks.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "A width 8 to 34 screen of both layouts favored the 265-position width-26 candidate for its score and connected Russian. The extended refit recovered the saved rank.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "what": "Under the selected configuration the score was 0.663487 per cell, compared with 0.314569 for the highest of 19 shuffled refits. The fixed rank reproduces the 265-cell projection and inverse. It yields none of five exact word anchors on the full 275-cell input.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "what": "A separate reader froze the division and tentative translation from the fitted projection. A later collation changes nine cells under the fixed order. The edition retains the conservative counts from the fitted reading.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Permutations were scored from the masked ciphertext and the service-length hypothesis. The historical cancellation is conditional on interpreting the overstruck groups. Contextual Russian was supplied in a separate reading pass.",
+    "key_file": [
+      "key.json"
+    ],
+    "contribution": [
+      "transcription",
+      "decipherment with ambiguous key",
+      "key recovered"
+    ],
+    "verification": [
+      "matched control"
+    ],
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "identification",
+        "note": "Catalogued the exact Warsaw intercept, date and routing.",
+        "date": "2026-12-08",
+        "source": "https://cyphersolver.com/solve/6757.html"
+      },
+      {
+        "who": "ajbeling",
+        "role": "solution",
+        "note": "With AI agents. Recovered a column order under the 265-cell hypothesis and produced the partial reading.",
+        "date": "2026-12-12",
+        "source": "NOTES.md"
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "note": "With AI agents. Transcribed and independently collated the Warsaw reception copy.",
+        "date": "2026-12-12",
+        "source": "frozen/collation-groups.tsv"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Exact text of the overstrikes and row 3 letters",
+        "blocker": "illegible",
+        "detail": "The visible repeated pair and service count support a 265-cell layout. The typed overstrike and crowded positions leave the original transmitted sequence uncertain."
+      },
+      {
+        "item": "Traveler’s surname, trip wording and final routing",
+        "blocker": "illegible",
+        "detail": "Bronsky and Berlin require contextual repairs. The literal POEZDKI V POEZDKU repeats the trip wording; its intended continuation is unresolved."
+      },
+      {
+        "item": "Independent clear or repeat witness",
+        "blocker": "needs-physical-access",
+        "detail": "The local searches yielded neither a clear text nor a second reception of dispatch 671."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "6757",
+        "transcription": [
+          "ink-rechecked.txt",
+          "frozen/ink.txt"
+        ],
+        "decryption": [
+          "decryption-rechecked.txt",
+          "decryption.txt"
+        ],
+        "reading": "reading-ru.md",
+        "translation": "translation.md",
+        "state": "decoded, not read",
+        "language": "ru",
+        "summary": "A man probably named Bronsky reports that a telegram via Reval, in the NIMA key, was enciphered using a nonexistent page. He renews a travel inquiry and seeks an answer, probably via Berlin.",
+        "note": "The Latin projections preserve their different masks. The conservative measure counts all conjectures and open readings as holes."
+      }
+    ],
+    "provenance": "contributed"
+  }
+}
