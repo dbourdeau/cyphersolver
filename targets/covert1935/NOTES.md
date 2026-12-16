@@ -1,6 +1,6 @@
 # John Covert's figures for 15–17 September
 
-Status: in progress. Catalogue [1287](https://cyphersolver.com/solve/1287.html), **ciphertext-only break**, partial numerical decipherment. Keep the financial series open.
+Status: read in part. Catalogue [1287](https://cyphersolver.com/solve/1287.html), **ciphertext-only break**, partial numerical decipherment. Keep the financial series open.
 
 On Tuesday Covert put three short entries beside his list of calls. Under a line he wrote their sum. The two identical entries give **65 each**, the third gives **35**, and the total is **165**. Farther down the same column a running figure rises from **4,998** by **963** to **5,961**. The last number reappears in a seven-place account, where it helps explain a much larger total.
 

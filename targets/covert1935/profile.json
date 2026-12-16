@@ -76,6 +76,10 @@
     "method": "key recovered from ciphertext-only",
     "key": "partial",
     "method_basis": "The ciphertext's repeated amounts and exact additions yield the digits without a supplied value, clear equivalent or archival key.",
+    "credits": [
+      {"who": "obvioussss", "role": "transcription", "date": "2026-12-15", "note": "Transcribed the numerals worksheet from the reproduction (two model readers; 329 of 330 firm positions identical)."},
+      {"who": "obvioussss", "role": "solution", "date": "2026-12-15", "note": "Recovered the 14 digit shapes by exact arithmetic closure of the stated additions and subtractions (PR #2472).", "source": "https://github.com/dbourdeau/cyphersolver/pull/2472"}
+    ],
     "contribution": ["key recovered", "transcription", "catalogue correction"],
     "verification": ["matched control"],
     "fraction_read": 0.945,
