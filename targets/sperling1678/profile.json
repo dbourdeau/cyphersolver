@@ -263,6 +263,15 @@
     "key matching"
    ],
    "result": "failed"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Five cipher lines of 00008L (61 numbers) compared with transcription_5519.txt and key.tsv: numbers and key output reproduced here (equal to decryption_5519.txt); his shape alternatives (144/147, 157/159, 10/16, 132/137) not checked against the scan; no change (issue #2349, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -332,6 +341,13 @@
     "note": "his Bonde key (targets/bonde1676/key.tsv), used here to check the shifted-table claim",
     "date": "2026-11-12",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/453"
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: five cipher lines (61 numbers) compared with the transcription and key.tsv; no change",
+    "date": "2026-12-15",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2349"
    }
   ],
   "gaps": [

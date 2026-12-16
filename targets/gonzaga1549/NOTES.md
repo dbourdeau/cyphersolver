@@ -593,7 +593,7 @@ Folder `williams_blindcheck_14nov1549/` (README, answers, reconciled reading, re
 - Seven words rest on a 2-to-1 vote (otro, hazer, y, conuernia, sus, pura, eficacia); eficacia counts in 884 and not in 883.
 - Not applied: the three rows of `proposed_sign_changes.tsv` (two rest on reader 1 alone; 61v L11 loopg is supported by readers 2 and 3 on A/B specimens), and the five rejected words (empresa, si en, gran, imperio, asi) stay holes. They would feed a recount only through the project's own count.
 - Provenance: the keys were committed after the answers and carry no hashes; the README's file times (keys 06:01-06:58, answers 06:14-07:00) cannot be checked in the repository.
-- Credit: William L. L. Williams V, to be added to `outcome.credits` once `williamsv` exists in `contributors.json` (#2214).
+- Credit: William L. L. Williams V (`williamsv`), recorded in `outcome.credits` as verification (14 Dec 2026).
 
 ## Remaining gaps
 - 14 Nov 1549: hallarse / hallarnos (60v B21-B22), the one difference between sure words of the two readings left open on 1 Dec 2026 (22 of the 23 settled, below), and the systematic table differences (R, N, f / ff) - blocker: illegible; the two image comparisons do not agree there (Andrew Beling's two readers split; Brice Dudout reads nos, with a blind human shape check of 28 Nov 2026, and on 2 Dec 2026 described the sign in a second, non-blind pass, still favouring nos as probable; decision by Daniel Bourdeau, 3 Dec 2026: no change); a blind comparison of the sign by a second reader would settle it

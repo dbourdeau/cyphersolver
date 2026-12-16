@@ -73454,6 +73454,429 @@
    "ark": "",
    "access": "archive",
    "scored": "sweep"
+  },
+  {
+   "id": 10783,
+   "counted": true,
+   "year": 1928,
+   "date": "1928-1931",
+   "title": "Erich Pieper's diary, cipher passages in a German Sütterlin diary",
+   "correspondents": "Erich Pieper, archaeology student (diary)",
+   "place": "Hamburg",
+   "language": "German",
+   "region": "Germany",
+   "period": "1901-1950",
+   "shelfmark": "Private collection, Thomas Lieschke (Pieper diary, 1928-1931)",
+   "folio_note": "Five excerpts published by Schmeh in January 2020; more cipher text unpublished.",
+   "cls": "C",
+   "status": "Schmeh EBL 00101, listed unsolved, but solved: Gerry Haynaly read it within a day (simple substitution with stacked letters), and Schmeh published the key and plaintexts on 8 Jan 2020.",
+   "why": "Listed for completeness: the EBL flag is stale.",
+   "importance": 1,
+   "solvability": 5,
+   "difficulty": 1,
+   "score_note": "Schmeh Encrypted Book List import, 15 Dec 2026 (research/schmeh_ebl/). Closed as read.",
+   "verify": "None: read.",
+   "links": [
+    {
+     "label": "Schmeh 2020, solved",
+     "href": "https://scienceblogs.de/klausis-krypto-kolumne/2020/01/08/solved-an-encrypted-diary-from-the-interwar-period/"
+    }
+   ],
+   "seen": "image",
+   "source": "Klaus Schmeh, Encrypted Book List, EBL 00101",
+   "prior_art": "Read by Gerry Haynaly, Jan 2020 (Cipherbrain).",
+   "needs_archive_scan": "no",
+   "ark": "",
+   "scored": "sweep",
+   "access": "online",
+   "vetting": {
+    "date": "2026-12-15",
+    "by": "Claude session 15 Dec 2026 (Claude Opus 5.5), Schmeh EBL import",
+    "seen": {
+     "kind": "scan",
+     "where": "https://scienceblogs.de/klausis-krypto-kolumne/2020/01/04/unsolved-an-encrypted-diary-from-the-interwar-period/",
+     "extent": "Five excerpts (Cipherbrain, 4 Jan 2020); not viewed here, the key and plaintexts are published.",
+     "cipher": "A symbol substitution with stacked letters inside a Sütterlin diary."
+    },
+    "prior_art": {
+     "decode": "DECODE keyword search (de-crypt.org RecordsList, 15 Dec 2026) for \"Erich Pieper\": no record. known.py on the title, owner and shelfmark: no catalogue entry or lead.",
+     "tomokiyo": "Tomokiyo, cryptiana unsolved.htm (fetched 15 Dec 2026) grepped for \"Erich Pieper\": no hit.",
+     "lasry": "Lasry GL.htm list (cryptiana.web.fc2.com/code/GL.htm, fetched 15 Dec 2026) grepped for \"Erich Pieper\": no hit.",
+     "edition": "Read by Gerry Haynaly, Jan 2020 (Cipherbrain).",
+     "literature": "Schmeh EBL 00101, listed unsolved, but solved: Gerry Haynaly read it within a day (simple substitution with stacked letters), and Schmeh published the key and plaintexts on 8 Jan 2020."
+    },
+    "key_check": "Not needed: see the closing reason.",
+    "duplicates": "known.py \"Erich Pieper\": no catalogue entry or lead.",
+    "verdict": "read",
+    "closed": "Read: Gerry Haynaly solved it in January 2020 (simple substitution with stacked letters); Schmeh published the key and plaintexts, Cipherbrain 8 Jan 2020. The EBL 'unsolved' flag is stale."
+   }
+  },
+  {
+   "id": 10784,
+   "counted": true,
+   "year": 1972,
+   "date": "1972",
+   "title": "Guy de Cointet, A Captain from Portugal?, artist's book in several ciphers",
+   "correspondents": "Guy de Cointet (artist's book)",
+   "place": "California",
+   "language": "English and French",
+   "region": "Americas",
+   "period": "1951-2000",
+   "shelfmark": "Museum of Modern Art, New York, 1639.2012 (printed edition of 500)",
+   "folio_note": "About 40 pages: a polygon-letter substitution, a pigpen page, a music-note page, a 12x12 square and drawings.",
+   "cls": "C",
+   "status": "Schmeh EBL 00112, mostly solved. Readers read the polygon alphabet (Armin Krauß: Haggard and Verne), the pigpen page (Rimbaud, Le Bateau ivre), the 12x12 square (Cummins and Midlo 1943) and the music page. Open are only a few uncertain symbols and drawings that may not be ciphers.",
+   "why": "Listed for completeness: the text is read.",
+   "importance": 1,
+   "solvability": 5,
+   "difficulty": 1,
+   "score_note": "Schmeh Encrypted Book List import, 15 Dec 2026 (research/schmeh_ebl/). Closed as read.",
+   "verify": "None: read.",
+   "links": [
+    {
+     "label": "Schmeh 2021, solved",
+     "href": "https://scienceblogs.de/klausis-krypto-kolumne/encryption-of-the-artist-guy-de-cointet-solved/"
+    },
+    {
+     "label": "Cipher Mysteries 2022",
+     "href": "https://ciphermysteries.com/2022/04/26/guy-de-cointets-a-captain-from-portugal-1972"
+    }
+   ],
+   "seen": "image",
+   "source": "Klaus Schmeh, Encrypted Book List, EBL 00112",
+   "prior_art": "Read by Cipherbrain readers, 2021-2022.",
+   "needs_archive_scan": "no",
+   "ark": "",
+   "scored": "sweep",
+   "access": "online",
+   "vetting": {
+    "date": "2026-12-15",
+    "by": "Claude session 15 Dec 2026 (Claude Opus 5.5), Schmeh EBL import",
+    "seen": {
+     "kind": "scan",
+     "where": "https://scienceblogs.de/klausis-krypto-kolumne/encryption-of-the-artist-guy-de-cointet-solved/",
+     "extent": "Sample pages (Cipherbrain, 29 Apr 2021); not viewed here, the readings are published.",
+     "cipher": "A polygon-sign letter substitution, a pigpen page, music notes and a 12x12 square."
+    },
+    "prior_art": {
+     "decode": "DECODE keyword search (de-crypt.org RecordsList, 15 Dec 2026) for \"Captain from Portugal\": no record. known.py on the title, owner and shelfmark: no catalogue entry or lead.",
+     "tomokiyo": "Tomokiyo, cryptiana unsolved.htm (fetched 15 Dec 2026) grepped for \"Captain from Portugal\": no hit.",
+     "lasry": "Lasry GL.htm list (cryptiana.web.fc2.com/code/GL.htm, fetched 15 Dec 2026) grepped for \"Captain from Portugal\": no hit.",
+     "edition": "Read by Cipherbrain readers, 2021-2022.",
+     "literature": "Schmeh EBL 00112, mostly solved. Readers read the polygon alphabet (Armin Krauß: Haggard and Verne), the pigpen page (Rimbaud, Le Bateau ivre), the 12x12 square (Cummins and Midlo 1943) and the music page. Open are only a few uncertain symbols and drawings that may not be ciphers."
+    },
+    "key_check": "Not needed: see the closing reason.",
+    "duplicates": "known.py \"Captain from Portugal\": no catalogue entry or lead.",
+    "verdict": "read",
+    "closed": "Read: Cipherbrain readers read the polygon alphabet (Krauss), the pigpen page, the 12x12 square and the music page, 2021-2022; only a few uncertain symbols and drawings remain."
+   }
+  },
+  {
+   "id": 10785,
+   "counted": true,
+   "year": 1814,
+   "date": "1814",
+   "title": "Joseph Rosseel's diary in shorthand (EBL 'Joseph Russeel')",
+   "correspondents": "Joseph Rosseel, agent of David Parish at Ogdensburg, NY (diary)",
+   "place": "Ogdensburg, New York (probably)",
+   "language": "probably French",
+   "region": "Americas",
+   "period": "1801-1900",
+   "shelfmark": "Private collection (Rosseel diary, 1814)",
+   "folio_note": "One photocopied two-page opening on the EBL; extent unknown.",
+   "cls": "C",
+   "status": "Schmeh EBL 00055, unbroken, 'diary in shorthand'. The opening shows dated entries in cursive shorthand with some plain words. Rosseel's correspondent LeRay de Chaumont wrote to him in 1817 in French Thévenot-type tachygraphy, read by Cipherbrain readers in 2015; the diary probably uses the same shorthand.",
+   "why": "Shorthand, not a cipher.",
+   "importance": 1,
+   "solvability": 4,
+   "difficulty": 2,
+   "score_note": "Schmeh Encrypted Book List import, 15 Dec 2026 (research/schmeh_ebl/). Closed as not a cipher.",
+   "verify": "None for the catalogue; a shorthand reader could transcribe it with the 1817 letter's table.",
+   "links": [
+    {
+     "label": "EBL photo",
+     "href": "https://scienceblogs.de/klausis-krypto-kolumne/files/2013/12/00055-Rosseel-Diary.jpg"
+    },
+    {
+     "label": "Schmeh 2015, 1817 shorthand letter read",
+     "href": "https://scienceblogs.de/klausis-krypto-kolumne/2015/01/10/verschluesselter-brief-aus-dem-jahr-1817-loesung-gefunden/"
+    }
+   ],
+   "seen": "image",
+   "source": "Klaus Schmeh, Encrypted Book List, EBL 00055",
+   "prior_art": "No reading of the diary; the related 1817 LeRay letter was read in 2015.",
+   "needs_archive_scan": "no",
+   "ark": "",
+   "scored": "sweep",
+   "access": "online",
+   "vetting": {
+    "date": "2026-12-15",
+    "by": "Claude session 15 Dec 2026 (Claude Opus 5.5), Schmeh EBL import",
+    "seen": {
+     "kind": "scan",
+     "where": "https://scienceblogs.de/klausis-krypto-kolumne/files/2013/12/00055-Rosseel-Diary.jpg",
+     "extent": "One photocopied two-page opening.",
+     "cipher": "Dated entries in cursive shorthand with some plain words."
+    },
+    "prior_art": {
+     "decode": "DECODE keyword search (de-crypt.org RecordsList, 15 Dec 2026) for \"Rosseel\": no record. known.py on the title, owner and shelfmark: no catalogue entry or lead.",
+     "tomokiyo": "Tomokiyo, cryptiana unsolved.htm (fetched 15 Dec 2026) grepped for \"Rosseel\": no hit.",
+     "lasry": "Lasry GL.htm list (cryptiana.web.fc2.com/code/GL.htm, fetched 15 Dec 2026) grepped for \"Rosseel\": no hit.",
+     "edition": "No reading of the diary; the related 1817 LeRay letter was read in 2015.",
+     "literature": "Schmeh EBL 00055, unbroken, 'diary in shorthand'. The opening shows dated entries in cursive shorthand with some plain words. Rosseel's correspondent LeRay de Chaumont wrote to him in 1817 in French Thévenot-type tachygraphy, read by Cipherbrain readers in 2015; the diary probably uses the same shorthand."
+    },
+    "key_check": "Not needed: see the closing reason.",
+    "duplicates": "known.py \"Rosseel\": no catalogue entry or lead.",
+    "verdict": "not_cipher",
+    "closed": "Not a cipher: the diary is in cursive shorthand (EBL: 'diary in shorthand'), probably the French tachygraphy of LeRay's 1817 letter to Rosseel, read in 2015."
+   }
+  },
+  {
+   "id": 10786,
+   "counted": true,
+   "year": 1850,
+   "date": "undated (Schmeh: probably second half of the 19th century)",
+   "title": "Masonic Rebus Book, four pages of picture rebus",
+   "correspondents": "unknown, probably a Freemason (book)",
+   "place": "England (probably)",
+   "language": "English",
+   "region": "England",
+   "period": "unknown",
+   "shelfmark": "Library and Museum of Freemasonry, London (Masonic rebus book; no shelfmark published)",
+   "folio_note": "Cover and four pages on Cipherbrain.",
+   "cls": "C",
+   "status": "Schmeh EBL 00081, status '?'. An English picture rebus in boxes mixed with words (THE ... AS WELL AS THE Rs AND Gs, OF R.A.F.M., SECRETS, PRESERVE). Partial readings by Ellie Velinska in the comments. A rebus, not a cipher.",
+   "why": "A rebus, not a cipher.",
+   "importance": 1,
+   "solvability": 4,
+   "difficulty": 2,
+   "score_note": "Schmeh Encrypted Book List import, 15 Dec 2026 (research/schmeh_ebl/). Closed as not a cipher.",
+   "verify": "None for the catalogue.",
+   "links": [
+    {
+     "label": "Schmeh 2016, Freemasonic rebus book",
+     "href": "https://scienceblogs.de/klausis-krypto-kolumne/2016/08/29/who-can-solve-this-freemasonic-rebus-book/"
+    }
+   ],
+   "seen": "image",
+   "source": "Klaus Schmeh, Encrypted Book List, EBL 00081",
+   "prior_art": "Partial readings in the 2016 comments; no full solution.",
+   "needs_archive_scan": "no",
+   "ark": "",
+   "scored": "sweep",
+   "access": "online",
+   "vetting": {
+    "date": "2026-12-15",
+    "by": "Claude session 15 Dec 2026 (Claude Opus 5.5), Schmeh EBL import",
+    "seen": {
+     "kind": "scan",
+     "where": "https://scienceblogs.de/klausis-krypto-kolumne/2016/08/29/who-can-solve-this-freemasonic-rebus-book/",
+     "extent": "Cover and four pages.",
+     "cipher": "An English picture rebus in boxes mixed with words."
+    },
+    "prior_art": {
+     "decode": "DECODE keyword search (de-crypt.org RecordsList, 15 Dec 2026) for \"Rebus Book\": no record. known.py on the title, owner and shelfmark: no catalogue entry or lead.",
+     "tomokiyo": "Tomokiyo, cryptiana unsolved.htm (fetched 15 Dec 2026) grepped for \"Rebus Book\": no hit.",
+     "lasry": "Lasry GL.htm list (cryptiana.web.fc2.com/code/GL.htm, fetched 15 Dec 2026) grepped for \"Rebus Book\": no hit.",
+     "edition": "Partial readings in the 2016 comments; no full solution.",
+     "literature": "Schmeh EBL 00081, status '?'. An English picture rebus in boxes mixed with words (THE ... AS WELL AS THE Rs AND Gs, OF R.A.F.M., SECRETS, PRESERVE). Partial readings by Ellie Velinska in the comments. A rebus, not a cipher."
+    },
+    "key_check": "Not needed: see the closing reason.",
+    "duplicates": "known.py \"Rebus Book\": no catalogue entry or lead.",
+    "verdict": "not_cipher",
+    "closed": "Not a cipher: an English picture rebus mixed with words, not a cipher system."
+   }
+  },
+  {
+   "id": 10787,
+   "counted": true,
+   "year": 1965,
+   "date": "1960s",
+   "title": "'Loretta's' diary, a New York woman's cipher diary known from Donald McCormick",
+   "correspondents": "anonymous woman, called Loretta by McCormick (diary)",
+   "place": "New York area",
+   "language": "English (probably)",
+   "region": "Americas",
+   "period": "1951-2000",
+   "shelfmark": "Unknown owner; known only from Donald McCormick, Love in Code (Eyre Methuen, 1980), p. 167",
+   "folio_note": "One printed page reproduced on the EBL (June 6-7 entry, two or three short cipher lines and a drawing).",
+   "cls": "C",
+   "status": "Schmeh EBL 00024, 'broken (some parts are still unbroken)', no breaker named. Only source is McCormick 1980, which is not online. No owner known.",
+   "why": "A 1960s personal cipher; parts said to be unread.",
+   "importance": 1,
+   "solvability": 2,
+   "difficulty": 2,
+   "score_note": "Schmeh Encrypted Book List import, 15 Dec 2026 (research/schmeh_ebl/). Not vetted: the ciphertext beyond one printed page is not seen.",
+   "verify": "See McCormick 1980, p. 167, for the reproduced ciphertext and what he says was read.",
+   "links": [
+    {
+     "label": "EBL photo of the printed page",
+     "href": "https://scienceblogs.de/klausis-krypto-kolumne/files/2013/12/00024-Loretta-Diary.jpg"
+    }
+   ],
+   "seen": "catalogue",
+   "source": "Klaus Schmeh, Encrypted Book List, EBL 00024",
+   "prior_art": "Listed as broken in part by Schmeh; McCormick 1980 not seen.",
+   "needs_archive_scan": "no",
+   "ark": "",
+   "scored": "sweep"
+  },
+  {
+   "id": 10788,
+   "counted": true,
+   "year": 1941,
+   "date": "1940-1946 (EBL: 1941-1945)",
+   "title": "Europa Redux manuscript, about 6,900 small pictures with captions in an unknown language",
+   "correspondents": "unknown (illustrated manuscript)",
+   "place": "Switzerland (presumably)",
+   "language": "unknown",
+   "region": "Other",
+   "period": "1901-1950",
+   "shelfmark": "Formerly Honey & Wax Booksellers, Brooklyn (Europa Redux manuscript); present owner unconfirmed",
+   "folio_note": "106 large sheets of about 6,900 coloured pictures, each with a one- to three-word caption.",
+   "cls": "C",
+   "status": "Schmeh EBL 00102, unsolved. Schmeh ruled out simple, polyalphabetic and digraph substitution and fixed transposition, and thinks 'no meaning' most likely; commenters suggest an invented language. Whether it is a cipher at all is unsettled.",
+   "why": "Possibly an invented language or a private cipher; held until that is settled.",
+   "importance": 1,
+   "solvability": 1,
+   "difficulty": 4,
+   "score_note": "Schmeh Encrypted Book List import, 15 Dec 2026 (research/schmeh_ebl/). Not vetted: cipher status unsettled, present owner unknown.",
+   "verify": "Find the present owner; decide whether the captions are a cipher, an invented language or nonsense.",
+   "links": [
+    {
+     "label": "Schmeh 2020",
+     "href": "https://scienceblogs.de/klausis-krypto-kolumne/2020/03/10/the-europa-redux-manuscript-a-fascinating-mystery/"
+    },
+    {
+     "label": "Futility Closet 2026",
+     "href": "https://www.futilitycloset.com/2026/07/31/the-europa-redux-manuscript/"
+    }
+   ],
+   "seen": "image",
+   "source": "Klaus Schmeh, Encrypted Book List, EBL 00102",
+   "prior_art": "No decipherment; Schmeh's tests negative.",
+   "needs_archive_scan": "no",
+   "ark": "",
+   "scored": "sweep"
+  },
+  {
+   "id": 10789,
+   "counted": true,
+   "year": 1935,
+   "date": "1930s (uncertain)",
+   "title": "Ludwig Göbel's notebook, five-letter groups and number groups",
+   "correspondents": "Ludwig Göbel (1889-1964), painter (notebook)",
+   "place": "Ingelheim or Munich",
+   "language": "German",
+   "region": "Germany",
+   "period": "1901-1950",
+   "shelfmark": "Private collection, Göbel family (notebook, 20 pp.)",
+   "folio_note": "Nine images in Schmeh's 2020 post and eight pages in the 2022 follow-up.",
+   "cls": "C",
+   "status": "Schmeh EBL 00106, unsolved. The supposed key page reads as a German maxim (Armin Krauß). Torbjörn Andersson identified Morse Q-codes on pp. 7-8 and the groups as probable Morse practice text. Held, as on 8 Dec 2026 (research/sweep_2026-12-08_scans1000_progress/), pending evidence that the groups encode a private text.",
+   "why": "Probably radio practice material; held until shown to be a cipher.",
+   "importance": 1,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Schmeh Encrypted Book List import, 15 Dec 2026 (research/schmeh_ebl/). Not vetted: probably not a cipher.",
+   "verify": "Test the five-letter groups against Morse training-text conventions before any cipher attack.",
+   "links": [
+    {
+     "label": "Schmeh 2020",
+     "href": "https://scienceblogs.de/klausis-krypto-kolumne/2020/12/09/unsolved-the-encrypted-notebook-of-painter-ludwig-goebel/"
+    },
+    {
+     "label": "Schmeh 2022, still unsolved",
+     "href": "https://scienceblogs.de/klausis-krypto-kolumne/still-unsolved-the-encrypted-notebook-of-the-painter-ludwig-goebel/"
+    }
+   ],
+   "seen": "image",
+   "source": "Klaus Schmeh, Encrypted Book List, EBL 00106",
+   "prior_art": "Key page read as a maxim; Q-codes identified; no reading of the groups.",
+   "needs_archive_scan": "no",
+   "ark": "",
+   "scored": "sweep"
+  },
+  {
+   "id": 4317,
+   "counted": false,
+   "year": 1577,
+   "date": "25 December 1577",
+   "title": "Thomas Morgan to Anne Percy, Countess of Northumberland",
+   "correspondents": "Thomas Morgan → Anne Percy",
+   "place": "Paris → unspecified location",
+   "language": "English",
+   "region": "England",
+   "period": "1560-1589",
+   "shelfmark": "TNA, SP 53/10/99",
+   "folio_note": "Three body pages reproduced at Scott 2017 PDF pp. 340–342. Dense cipher occupies the lower half of body page one, several sections on body page two and its postscript. The third page is clear.",
+   "cls": "C",
+   "status": "Read. Boyd printed all cipher passages in 1907. An independent reconstruction reads the text on both manuscript pages, with an unnamed person sign remaining.",
+   "why": "An intercepted letter between two supporters of Mary, Queen of Scots, within the Catholic exile network.",
+   "importance": 4,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Clear manuscript photographs and surrounding English survive. Some standalone person symbols have contemporary or conjectural readings.",
+   "verify": "See targets/morganpercy1577/NOTES.md and the sign-by-sign replay.",
+   "source": "Jade Scott, University of Glasgow thesis (2017), edition of the letters",
+   "seen": "image",
+   "access": "online",
+   "needs_archive_scan": "no",
+   "repository": "tna",
+   "links": [
+    {
+     "label": "Original manuscript photographs",
+     "href": "https://theses.gla.ac.uk/8463/1/2017ScottPhD.pdf#page=340"
+    },
+    {
+     "label": "Scott transcription",
+     "href": "https://theses.gla.ac.uk/8463/1/2017ScottPhD.pdf#page=343"
+    },
+    {
+     "label": "Scott 2024 editorial principles",
+     "href": "https://api.pageplace.de/preview/DT0400.9781805432067_A47300518/preview-9781805432067_A47300518.pdf#page=17"
+    },
+    {
+     "label": "Lasry et al. citation of the clear portion",
+     "href": "https://www.tandfonline.com/doi/full/10.1080/01611194.2022.2160677"
+    },
+    {
+     "label": "Boyd, no. 282, published decipherment",
+     "href": "https://electricscotland.com/history/records/Calendar_of_the_State_Papers_Relating_to05.pdf#page=282"
+    }
+   ],
+   "vetting": {
+    "date": "2026-12-07",
+    "by": "Codex",
+    "seen": {
+     "kind": "facsimile",
+     "where": "https://theses.gla.ac.uk/8463/1/2017ScottPhD.pdf#page=340",
+     "extent": "Two pages with several substantial cipher blocks and a short cipher postscript. The whole three-page body was inspected.",
+     "cipher": "Numerals, letters and drawn symbols appear in continuous rows between clear English clauses. No interlinear reading accompanies the dense blocks. Scott marks them with editorial coded placeholders."
+    },
+    "prior_art": {
+     "decode": "Exact shelfmark, sender and recipient checked with known.py and public DECODE-directed searches. No match was located.",
+     "tomokiyo": "Searches for Morgan, Anne Percy, Northumberland and the date found no exact Cryptiana reading.",
+     "lasry": "Lasry, Biermann and Tomokiyo (2023), note 325, quote Boyd's reading of the first cipher block.",
+     "edition": "Boyd (1907), Calendar of the State Papers Relating to Scotland, V, no. 282, pp. 250-252, prints the substance of every cipher passage and records the letter as deciphered.",
+     "literature": "Scott marks the passages coded. Boyd gives their contents throughout the entry."
+    },
+    "key_check": "One reconstructed substitution reads both pages and the postscript. Checked against Boyd's independent printed account. See targets/morganpercy1577/NOTES.md.",
+    "duplicates": "known.py searches for SP 53/10/99, 53/10 no.99, and Morgan to the countess yielded no local match. This is separate from Mary-to-Morgan 1577 letters and the decoded 1578–1584 French correspondence.",
+    "searches": [
+     {
+      "query": "Thomas Morgan Northumberland 25 December 1577 SP 53/10/99 cipher",
+      "result": "Manuscript facsimile and Scott’s explicit unresolved placeholders found. The 2023 paper cites clear text from the calendar."
+     },
+     {
+      "query": "Boyd, no. 282, pp. 250-252, collated against Scott's photographs",
+      "result": "The calendar reproduces the substance of all cipher blocks including the postscript."
+     }
+    ],
+    "verdict": "read"
+   },
+   "ark": "",
+   "scored": "vetted"
   }
  ]
 }
