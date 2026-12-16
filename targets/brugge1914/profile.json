@@ -63,7 +63,7 @@
   "human_role": "William L. L. Williams V chose the target from the catalogue and asked for the work; Google Gemini found the decipherment on the frame; Claude checked both frames and wrote it up.",
   "tools": [
    "NARA microfilm scans",
-   "Python (image crops)"
+   "Python (image crops, slider replay)"
   ],
   "models": [
    "Google Gemini",
@@ -97,25 +97,46 @@
    "technique": [
     "other"
    ],
-   "what": "The reply drafted on the back of the same form confirms the subject: 'Telegramm betreffend Reserveschlüssel A. erhalten.' The key is not recovered, so the decipherment is not checked word by word against the code.",
-   "result": "partial"
+   "what": "The reply drafted on the back of the same form confirms the subject: 'Telegramm betreffend Reserveschlüssel A. erhalten.'",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "key matching"
+   ],
+   "what": "Key recovery with the clerk's decipherment as crib (Google Gemini, checked by Claude). Each ten-letter word split into Stamm (3 figures) and End (2 figures) using table entries attested on WWI Cipher Repository pages; Schieber I (strips as in targets/kz2208/deslide.py) undone with setting 376 for words 1-3 and 624 for words 4-8. 8/8 rows consistent (vbkey.py). Three one-letter emendations of the form, marked in reading.tsv: vbvag -> [o]bvag, acial -> a[x]ial, epoga -> e[g]oga (all three to attested table words). Stamm INHAB = 506 and the entries CAVEZ, AJEMB, IGEMO are not attested elsewhere.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Independent attestations of the plain VB numbers the key gives: 28986 = '32.', 28846 = 'vom Admiralstabe der Marine', 48402 = 'kompromittiert', 33526 = 'bescheinigen' (the same cipher group 38856 under setting 624 decodes to bescheinigen in the 16 Dec 1914 message nara-rg242-t1022-r1213-0246). All four match the clerk's text; the last word, first read 'bestätigen' here, is corrected to 'bescheinigen'. Words 3 and 6 are different cipher groups under the two settings and both give 57954, next to the attested 57955 'Reserveschlüssel A sofort in Gebrauch nehmen'. docs/_replay.py: reproduces, every difference marked.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read",
   "method": "read from existing decipherment",
-  "method_basis": "The receiving office's contemporary decipherment is written under the code words on the same telegram form. The VB key used (older ten-letter Stamm/End form) is not recovered here.",
-  "key": "none",
+  "method_basis": "The receiving office's contemporary decipherment is written under the code words on the same telegram form. The key was then recovered: Verkehrsbuch with Schieber I, setting 376 (key A) for words 1-3 and 624 (reserve key A) for words 4-8 (vbkey.py). Four words give attested VB entries that match the decipherment.",
+  "key": "recovered",
   "first_break": "unpublished prior",
   "contribution": [
    "transcription",
+   "key recovered",
    "catalogue correction"
   ],
   "fraction_read": 1.0,
   "fraction_read_method": "measured",
-  "fraction_read_source": "16 of 16 plaintext words from the contemporary decipherment (15 of 16 if the doubtful 'kompromittiert' is bracketed); reading.md.",
+  "fraction_read_source": "16 of 16 plaintext words from the contemporary decipherment; reading.md. 'kompromittiert' (VB 48402) and 'bescheinigen' (VB 33526) confirmed by the key.",
   "verification": [
-   "contemporary decipherment"
+   "contemporary decipherment",
+   "key confirms"
   ],
   "credits": [
    {
@@ -127,7 +148,7 @@
    {
     "who": "williamsv",
     "role": "solution",
-    "note": "Found with Google Gemini and checked with Claude, 15 Dec 2026: the decipherment on frame 0513 and the reply on frame 0514."
+    "note": "Found with Google Gemini and checked with Claude, 15 Dec 2026: the decipherment on frame 0513, the reply on frame 0514, and the two-setting Schieber I key (Gemini proposed, Claude re-ran and checked the attestations)."
    }
   ],
   "texts": [
@@ -138,9 +159,9 @@
     "translation": "translation.txt",
     "language": "de",
     "state": "read",
-    "summary": "The Admiralty Staff tells the Marine Division at Bruges that key A is compromised and that reserve key A takes effect immediately; receipt to be confirmed."
+    "summary": "The Admiralty Staff tells the Marine Division at Bruges that key A is compromised and that reserve key A takes effect immediately; receipt to be certified."
    }
   ],
-  "notes": "Catalogue 3147 (WWI Cipher Repository: listed as not deciphered, checked 22 Nov 2026). Reading from the contemporary decipherment on the form; key not recovered."
+  "notes": "Catalogue 3147 (WWI Cipher Repository: listed as not deciphered, checked 22 Nov 2026). Reading from the contemporary decipherment on the form; key recovered and replayed (vbkey.py, replay.py)."
  }
 }

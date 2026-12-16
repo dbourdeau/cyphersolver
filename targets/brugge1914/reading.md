@@ -2,4 +2,4 @@
 
 ## Reading
 
-32 Vom Admiralstab der Marine. Reserveschlüssel A. Schlüssel A kompromittiert. Reserveschlüssel A tritt sofort in Kraft. Bestätigen.
+32 Vom Admiralstab der Marine. Reserveschlüssel A. Schlüssel A kompromittiert. Reserveschlüssel A tritt sofort in Kraft. Bescheinigen.
