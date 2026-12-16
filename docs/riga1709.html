@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adam Ludwig Lewenhaupt to Charles XII, Riga, 30 January 1706</title>
+<meta name="description" content="A cipher dispatch of 30 January 1706 from the governor of Riga to Charles XII, on the dispute with Governor-General Frölich over double-stamped coins and a Russian raid on Kockenhusen. The key, a letter grid and 23 nomenclator words, came from a glossed duplicate in the same volume and was tested on an unopened page: 572 of 585 words read.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+
+<section class="hero">
+<div class="cipherstrip" translate="no"><span>21 24 14 254 22 13 20 24 13 25 24 22</span><span>d e r ? m i t e i n e m</span><span>21 d &middot; 24 e &middot; 14 r &middot; 254 ? &middot; 22 m &middot; 13 i &middot; 20 t &middot; 25 n</span></div>
+<p class="kicker">Riga &rarr; Charles XII &middot; letter grid and alphabetical nomenclator &middot; 30 January 1706 &middot; key recovered from a glossed duplicate, 572 of 585 words</p>
+<h1>Adam Ludwig Lewenhaupt to Charles XII, Riga, 30 January 1706</h1>
+<p class="sub">A dispatch enciphered to the signature: the key from a glossed duplicate in the same volume reads an unopened page at 99.4% and the whole dispatch at 97.8% of its words, with nine nomenclator words unread.</p>
+<p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from adjacent plaintext &middot; deciphered &middot; 572 of 585 words</span></p>
+<dl>
+  <dt>The letter</dt><dd>Adam Ludwig Lewenhaupt, at Riga, to Charles XII, 30 January 1706, in German. The cipher runs for about six pages, and even the closing greeting, signature, place and date are enciphered.</dd>
+  <dt>Where</dt><dd>Riksarkivet, Stockholm, <i>Livonica II</i>, <i>Skrivelser fr&aring;n guvern&ouml;rer i Riga 1706&ndash;1709</i>, SE/RA/2402/2402.1/C/III/122, digital volume R0000913, images 00377R, 00379L and 00380. The folder is named <code translate="no">riga1709</code> after the volume&rsquo;s span, before the letter was dated.</dd>
+  <dt>The cipher</dt><dd>A one-to-one grid of 24 letters, numbered 12 to 35 in steps of three down each column, plus an alphabetical nomenclator of three-digit numbers from 139 to 418. No homophones and no nulls.</dd>
+  <dt>How it was deciphered</dt><dd>A German letter solver was reported to recover the grid from the first page alone. The glosses of a companion duplicate (images 00375 to 00377L) confirmed every letter and gave 23 nomenclator values. The key was frozen and time-stamped, and then tested once on page 00379L, which had not been opened.</dd>
+  <dt>What it says</dt><dd>Frölich, the Governor-General, has the council and burghers of Riga summoned almost daily to take double-stamped five-öre coins and may use force; provisions will last only to mid-February; a Russian major-general has burned the district around Kockenhusen.</dd>
+  <dt>Still open</dt><dd>Nine three-digit codes with no gloss (175, 238, 240, 244, 254, 287, 295, 300, 398), torn right margins on 00377R, and a check of the digits by a person.</dd>
+  <dt>Credit</dt><dd>Viktor Kvant (<code translate="no">kvant</code>), whose AI agents made the transcriptions, the key and the readings, pull request #2477.</dd>
+</dl>
+</div>
+
+<h2 id="the-letter"><span class="num">01</span> The letter and its date</h2>
+<p>The notes count the dispatch as six pages, 00377R to 00380R. Three images are transcribed and read here: the opening page 00377R (984 numeric groups), the left page of the next spread 00379L (970 groups) and the closing spread 00380 (1,010 groups), 2,964 groups in all (<code translate="no">transcription_*.txt</code>); the notes do not say what 00378 and 00379R hold. No date is written in clear. The enciphered closing gives it: <i>Riga den 30[ten] Januar[y]</i>, over the sender&rsquo;s signature, and the year follows from the letter itself. It refers to two earlier letters of 24 November 1705 and 13 January, and to Frölich&rsquo;s double-stamping of <i>caroliner</i> and five-öre coins in late 1705 and a Russian raid on Kockenhusen. The writer is Adam Ludwig Lewenhaupt, who stands in for Frölich as governor in 1706 in the notes (this background was not checked here).</p>
+<p>The same volume holds a glossed duplicate of a dispatch of 21 October 1705 (images 00375 to 00377L), with a German postscript calling it a revised duplicate with additions. Its interlinear glosses are the nearest plaintext to the cipher of the three pages worked here, which have no glosses.</p>
+
+<h2 id="the-key"><span class="num">02</span> The key</h2>
+<p>The key file has 47 entries (<code translate="no">key.tsv</code>): 24 letters and 23 alphabetical nomenclator words.</p>
+<ul>
+<li><strong>Letters.</strong> Two-digit numbers 12 to 35 fill an 8 by 3 grid, stepping three down each column, with i and j and u and v merged. 21 is d, 24 is e, 14 is r, 25 is n, 22 is m, 13 is i, 20 is t. The grid was reported recovered from the ciphertext of 00377R alone, by a five-gram German letter model with no glosses, and all 23 letters present on that page were confirmed by the gloss of the duplicate. The solver script and its log are not in the repository, so this step is reported and not reproduced here.</li>
+<li><strong>Nomenclator.</strong> The 23 three-digit values between 139 and 418, overbarred in the manuscript, were taken from the glosses of 00375 to 00377L: admiral 139, also 151, commission 174 and on in alphabetical order to zu 418, with und 390 and nicht 324. 34 is q, found in <i>equipage</i> and <i>consequences</i>.</li>
+<li><strong>Not the 1706 key.</strong> It is a different key from the one of <code translate="no">targets/lewenhaupt1706</code>, the letters of Charles XII to Lewenhaupt: the 28 code numbers the two share all have different values.</li>
+</ul>
+
+<h2 id="the-test"><span class="num">03</span> The test on a page not yet opened</h2>
+<p>The key and a German word list of 85,340 forms were frozen on 15 December 2026 (RFC 3161 time-stamp 15:02:48 UTC, commit 2fce006980c, pushed) before any image of 00379 or 00380 was opened. Two independent readers, both AI sessions, then transcribed 00379L blind and agreed on all 970 groups. The manifest was frozen and stamped at 15:10:46 UTC (commit 57ae50ed4ca), and the measurement was run once. The score was 0.8144, against a best of 0.3775 and a mean of 0.1179 in 200 controls with shuffled keys: z = +10.07, none of the 200 at or above, verdict validated (<code translate="no">verification/RESULT_v1.json</code>; the repository&rsquo;s holdout checker accepts it). 969 of the 970 groups take a value from the frozen key.</p>
+<p>The test covers the key as frozen. The nine nomenclator codes left open are not in it, and the order of the freeze rests on the stamps and the commits, not on a public comment.</p>
+
+<h2 id="the-reading"><span class="num">04</span> The reading</h2>
+<p>The three pages build continuous chancery German. The opening of 00379L, as the key gives it, with the one unglossed code in brackets:</p>
+<blockquote translate="no"><p>&hellip; der [254] mit einem gestempeltem und in doppeltem Werth geseztem F&uuml;nf-&Ouml;r-St&uuml;cke nicht thun m&ouml;gen. Weil aber weder dieser sichtbahre Effect noch andere sonnenklare Vorstellungen erwehnten General von diesem verderblichen Zwecke abzubringen verm&ouml;gen &hellip;</p></blockquote>
+<p>In English: <i>&hellip; the [254: commoners?] will not do with a five-öre coin stamped and set at double its value. Since neither this visible effect nor other crystal-clear representations can bring the said General away from this ruinous aim &hellip;</i> The three leaves say in turn:</p>
+<ul>
+<li><b>00377R.</b> Lewenhaupt, not knowing whether his letters of 24 November 1705 and 13 January arrived, reports the state of Riga by every means left after communication was cut. Frölich abuses him in the open war council and demands blind obedience when he, the deputy governor and the magistrate protest the beer and salt tolls and the double-stamped coins. 214 of 219 words read.</li>
+<li><b>00379L.</b> Frölich summons the council and the burghers almost daily and presses the stamped money on them under threat of heavy fines and prison. Lewenhaupt fears &ldquo;Mord und Todschlag&rdquo; and asks the king how to act. 171 of 172 words read.</li>
+<li><b>00380.</b> Provisions will last for the field troops only to mid-February. Major-General Bauer has raided at Kockenhusen and withdrawn toward Polish Livonia as the local cavalry gathers at Sunzel. Lewenhaupt prays for news of the king&rsquo;s approach and signs. 187 of 194 words read.</li>
+</ul>
+<p>The strict count is <b>572 of 585 cipher words (97.8%)</b>. The thirteen holes are mostly nomenclator codes without gloss, which stay bracketed. The mechanical replay of the key over all 2,964 groups has no mismatch, and 99.63% of the groups take a direct value from the key (<code translate="no">verify_replay.py</code>).</p>
+
+<h2 id="how-sure"><span class="num">05</span> How sure it is</h2>
+<ul>
+<li><strong>The holdout.</strong> 00379L reads at 99.4% from a key frozen before it was opened, with the controls above. This is the strongest evidence for the letters.</li>
+<li><strong>The statistical test.</strong> Over the whole transcription (2,954 tokens, 31 types) the German model scores &minus;2.024 per letter. Random keys reach at best &minus;4.755; six keys refitted by annealing on shuffled text reach &minus;4.229. Verdict: pass.</li>
+<li><strong>The reading check.</strong> An AI agent reviewing the pull request graded 00379L A, and 00377R and 00380 B (the restorations at torn margins are the reader&rsquo;s). This is not a person&rsquo;s check. Both blind transcribers were AI sessions, and no person has compared the digits with the images.</li>
+<li><strong>Contamination.</strong> The neighbouring duplicate carries contemporary glosses, which supplied the nomenclator values; the three pages read here have none. No printed edition of this letter was identified. The cipher was not in DECODE or in the catalogue.</li>
+<li><strong>Doubtful signs.</strong> The right edge of 00377R is torn on 17 lines, which clips the last digit or two; the clipped digits are kept as <code translate="no">?</code>. On 00379L, four blotted or overwritten groups (25, 29, 35 and 14) were each read the same by both readers. On 00380 the scribe wrote 29 for 32 in the last letter of <i>January</i>, and slips such as <i>magisurat</i> for <i>Magistrat</i> and <i>nachricterwarten</i> are marked as the writer&rsquo;s. The restorations are in brackets in the reading.</li>
+</ul>
+
+<h2 id="open"><span class="num">06</span> What remains open</h2>
+<p>Nine three-digit codes have no gloss and are not in the key. Their alphabetical places between glossed neighbours suggest the meanings below, which are conjectures and are not adopted:</p>
+<table translate="no">
+<tr><th>Code</th><th>Between</th><th>Where</th><th>Guess</th></tr>
+<tr><td>175</td><td>174 Commission, 197 Defensions</td><td>00380L</td><td>Curland</td></tr>
+<tr><td>238</td><td>212 dennoch, 253 General</td><td>00380R</td><td>Feind</td></tr>
+<tr><td>240</td><td>212 dennoch, 253 General</td><td>00377R</td><td>Festung</td></tr>
+<tr><td>244</td><td>212 dennoch, 253 General</td><td>00377R</td><td>a prefix (er-, aus-)</td></tr>
+<tr><td>254</td><td>253 General, 258 g&auml;nzlich</td><td>00379L</td><td>Gemeine</td></tr>
+<tr><td>287</td><td>286 ist, 296 Landt</td><td>00377R</td><td>K&ouml;nig or Ihre K&ouml;nigl. Maj:t</td></tr>
+<tr><td>295</td><td>286 ist, 296 Landt</td><td>00380L</td><td>Litauen</td></tr>
+<tr><td>300</td><td>296 Landt, 305 macht</td><td>00380L</td><td>Liefland</td></tr>
+<tr><td>398</td><td>391 unter, 418 zu</td><td>00380L</td><td>vier</td></tr>
+</table>
+<ul>
+<li><b>The nine codes</b> could be settled by other glossed leaves of R0000913 (only 00375 to 00377L was used), which are not yet opened.</li>
+<li><b>Torn margins.</b> About 23 words on 00377R carry letters restored at the torn right edge; the restorations are unambiguous in context (blocker: illegible).</li>
+<li><b>A person&rsquo;s check</b> of the digits against the images, and a script or log for the first solver run.</li>
+<li><b>Other images.</b> The folder transcribes 00377R, 00379L and 00380 only; whether 00378 and 00379R hold more of the dispatch is not recorded in the notes.</li>
+</ul>
+
+<h2 id="sources"><span class="num">07</span> Sources and credit</h2>
+<ul>
+<li>Riksarkivet, Stockholm, <i>Livonica II</i>, SE/RA/2402/2402.1/C/III/122, digital volume R0000913 (folder wrapper marked <i>Lewenhauptska Bref (?)</i>). The images are not reproduced and none is held in the repository.</li>
+<li>Transcriptions, key, readings and translations: Viktor Kvant (<code translate="no">kvant</code>) with Gemini agents, pull request #2477, with the project&rsquo;s maintainer corrections of the readings and gaps.</li>
+</ul>
+<p class="muted">Transcriptions, key, readings, translations, verification files and notes: <code translate="no">targets/riga1709/</code> in the repository.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

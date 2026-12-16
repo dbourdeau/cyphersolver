@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cipher postcard to Miss Powditch, Southwold, 2 September 1904</title>
+<meta name="description" content="A holiday postcard of 2 September 1904 to Miss Powditch at Southwold, written entirely in a pencil sign alphabet. The key was recovered from the signs themselves, and 21 of the 24 words read: Dear Hilda, thanks for P.C. ... send me a P.C. soon, Sid. Three single letters stay open.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+
+<section class="hero">
+<div class="cipherstrip" translate="no"><span>+ x - 2 &middot; A &divide; W + -</span><span>d e a r &middot; h i l d a</span><span>+ d &middot; x e &middot; - a &middot; 2 r &middot; A h &middot; &divide; i &middot; W l</span></div>
+<p class="kicker">Southwold &middot; pencil sign alphabet, one sign per letter &middot; 2 September 1904 &middot; key recovered from the ciphertext, partly deciphered: 21 of 24 words</p>
+<h1>Cipher postcard to Miss Powditch, Southwold, 2 September 1904</h1>
+<p class="sub">A holiday postcard from &ldquo;Sid&rdquo; to Hilda, written in pencil signs on the address side: the key comes from the signs themselves, and the card reads as a plain thank-you and a request for another card.</p>
+<p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from the ciphertext &middot; partly deciphered &middot; 21 of 24 words</span></p>
+<dl>
+  <dt>The card</dt><dd>A picture postcard of <i>The Grampians</i>, after S. J. Barnes, postmarked SP 2 / 04, addressed to Miss [H.?] Powditch, [Graham?] Villa, Southwold, Suffolk. The whole message is in cipher: 7 rows, 80 signs of 22 kinds.</dd>
+  <dt>Where</dt><dd>HCPortal collection, cryptogram 1482 (<code translate="no">pc_hcp_163</code>). Catalogue 7191. The picture alone does not say where the sender was.</dd>
+  <dt>The cipher</dt><dd>A simple substitution: one pencil sign for each letter, with no nulls. Two forms of the sign Z, with a flat and a rising foot, stand for k and o.</dd>
+  <dt>How it was deciphered</dt><dd>The table was fitted to the signs with English word patterns, starting from five values that an earlier partial attempt by Tom&aacute;&scaron; Pavuk had guessed. The message is too short for a statistical test, so the reading rests on the words it makes.</dd>
+  <dt>What it says</dt><dd>&ldquo;Dear Hilda, thanks for P.C. You would like to be here. It is [such] a pretty place, send [m]e a P.C. soon. Lo[v]e, Sid.&rdquo;</dd>
+  <dt>Still open</dt><dd>Three single letters: <i>such</i> in row 4, the <i>m</i> of <i>me</i> in row 5 and the <i>v</i> of <i>Love</i> in row 6. No person has compared the signs with the card.</dd>
+  <dt>Credit</dt><dd>Craig Vander Galien (<code translate="no">vandergalien</code>), with AI assistance: the key and the reading, pull request #2042. Tom&aacute;&scaron; Pavuk (JOPPA5), 30 October 2026: <i>Dear Linda</i> and <i>Sid?</i>, five of whose values were kept.</dd>
+</dl>
+</div>
+
+<h2 id="the-card"><span class="num">01</span> The card</h2>
+<p>The card was posted on 2 September 1904 to a Miss Powditch at Southwold in Suffolk. The address is in clear, written across the card at right angles to the message: <i>Miss [H.?] Powditch / [Graham?] Villa / Southwold / Suffolk</i>. The postmark reads SP 2 / 04, and the printed caption names the picture as <i>The Grampians</i>, after S. J. Barnes. The picture does not locate the sender.</p>
+<p>The message is in cipher from the first sign to the last: seven short rows of pencil signs turned clockwise from the address. The transcription has 80 signs of 22 kinds (<code translate="no">transcription.txt</code>); line labels and separators are not counted. The pictures of both sides are linked under Sources. No image is held in the repository, so none is shown here.</p>
+
+<h2 id="the-key"><span class="num">02</span> Recovering the key</h2>
+<p>The key is a table of one sign for each letter (<code translate="no">key.json</code>). It was fitted to the signs and not taken from any list.</p>
+<ul>
+<li><strong>The starting guess.</strong> Tom&aacute;&scaron; Pavuk (JOPPA5) had tried the card with Claude Opus 5.5 on 30 October 2026 and proposed <i>Dear Linda</i> and <i>Sid?</i>. Five of his values, + = d, x = e, dash = a, 2 = r and &divide; = i, stand in the table here. The first copy of the signs was made before his notes were consulted, but they were seen before the table was fitted, so <i>Sid</i> cannot count as a new prediction.</li>
+<li><strong>The footed peak.</strong> The sign A, a peak with a foot, occurs in <i>thanks</i> and <i>here</i>, which fixes it as h. The three-stroke zigzag W begins <i>like</i> and occurs in <i>would</i>, which fixes it as l. The second word then reads A &divide; W + - = <i>Hilda</i>, not <i>Linda</i>. The two-stroke V gives n in <i>thanks</i>, <i>send</i> and <i>soon</i>.</li>
+<li><strong>Two shapes of Z.</strong> With one value for Z the English word-pattern search found no consistent fit. A flat foot (k) and a rising foot (o) separate <i>thanks</i>, <i>like</i> and <i>for</i>, <i>you</i>, <i>would</i>, <i>to</i>, <i>soon</i> and <i>lose</i>. Two further copies told the two shapes apart from the strokes alone. Even without the disputed word in row 4, the fits beginning <i>Dear</i> kept <i>Hilda</i>, <i>send</i> and <i>Sid</i>. Other fits can begin <i>year</i>, so the key is not shown to be unique.</li>
+<li><strong>Rows 5 to 7.</strong> The first transfer of the table to the lower rows gave <i>place</i>, <i>send</i> and <i>Sid</i>, with an extra dash and several uncertain signs between. A separate reader copied all seven rows without seeing the proposed text, and comparison on the larger scan removes the dash and gives <i>soon</i> with the values already found. This was a local comparison with no public freeze.</li>
+</ul>
+
+<h2 id="the-reading"><span class="num">03</span> The reading</h2>
+<p>The literal decryption, row by row (<code translate="no">decryption.txt</code>), with the doubtful letters as the table gives them:</p>
+<table translate="no">
+<tr><th>Row</th><th>Literal output</th></tr>
+<tr><td>1</td><td>dearhildathanks</td></tr>
+<tr><td>2</td><td>forpcyouwould</td></tr>
+<tr><td>3</td><td>liketobehere</td></tr>
+<tr><td>4</td><td>itisstchapretty</td></tr>
+<tr><td>5</td><td>placesend?eap</td></tr>
+<tr><td>6</td><td>csoonlose</td></tr>
+<tr><td>7</td><td>sid</td></tr>
+</table>
+<p>Capitals, punctuation and word breaks are editorial, and P.C. counts as one word every time, including across rows 5 and 6. The three bracketed letters are conjectures:</p>
+<blockquote translate="no"><p>Dear Hilda, thanks for P.C. You would like to be here. It is [such] a pretty place, send [m]e a P.C. soon. Lo[v]e, Sid.</p></blockquote>
+<p>The message is the one a holiday card would carry. Sid thanks Hilda for a postcard, says she would like the place and asks her to send another soon.</p>
+
+<h2 id="how-sure"><span class="num">04</span> How sure it is</h2>
+<ul>
+<li><strong>The words.</strong> The strict count is 21 of 24 words, with each P.C. counted once. The replay of the table over the transcription gives the same 21 words as the key&rsquo;s own output; three differ, and each is marked in the reading (<code translate="no">replay.tsv</code>).</li>
+<li><strong>The names.</strong> The 1901 census transcription for Southwold by Suzie Morley, <a href="https://debenham-ops.org.uk/g0/p210.htm#i6285">checked after the reading</a>, places a <a href="https://debenham-ops.org.uk/g0/p210.htm#i6288">Hilda Sophia Powditch</a> and a <a href="https://debenham-ops.org.uk/g0/p210.htm#i6287">Sidney Bardwell Powditch</a>, siblings, in William Powditch&rsquo;s household at 50 Stradbroke Road. These census names are the main outside support for taking the writer and the reader to be those two. The handwriting and the identity of the villa are not verified.</li>
+<li><strong>A statistical test.</strong> The message is too short. The validator scores 73 four-letter sequences of the 79 letters (the unvalued peak splits them into two runs) and needs 80, so the test neither supports nor rejects the reading (docs/_validate.py, English model, verdict &ldquo;too short&rdquo;).</li>
+<li><strong>The reading check.</strong> A review of the pull request, by an AI agent working for the maintainers and not a person, read the decryption against the reading and graded it B: a plain English holiday card with three bracketed letters. It did not open the scans. No human sign check is claimed; the transcribers and checkers were AI models (OpenAI GPT-6.3 Astra, Anthropic Claude Opus 5.5, OpenAI Codex).</li>
+<li><strong>Prior work.</strong> Priority is unknown. Pavuk&rsquo;s attempt is the only earlier one found, and it did not reach a connected reading. DECODE was not checked, because it needs a login. HCPortal lists the card as &ldquo;Not solved&rdquo; with no linked key, and searches of Cyphersolver, the AI Decipherment Register, Zenodo and the web found no reading (<a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/powditch1904/PRIOR_ART.md"><code translate="no">PRIOR_ART.md</code></a>; Zenodo and DataCite answered with errors on some later queries).</li>
+</ul>
+<p>Doubtful signs, each checked in the notes against the images, the decode and the transcriptions: the two forms of Z (rows 1 to 3 and 6); the zigzag W and the T, where the rising stroke overshoots in <i>you</i> and <i>pretty</i>; the Bj of <i>would</i>, which sits under the printed notice; the bar of the t, which varies; the faint second slant of <i>pretty</i>, which lies under the notice; and the s hook of <i>lose</i>, which both copies give.</p>
+
+<h2 id="open"><span class="num">05</span> What remains open</h2>
+<ul>
+<li><b><i>[such]</i> in row 4.</b> The opening strokes of the word are crossed by the watermark. The chosen copy gives s t c h, with one bar on the second sign, and the other copy differs. A clean image of the card is needed (blocker: needs physical access).</li>
+<li><b>The <i>m</i> of <i>[m]e</i> in row 5.</b> The bare peak occurs once and has no value of its own, so <i>m</i> is a guess (blocker: the message is too short).</li>
+<li><b>The <i>v</i> of <i>Lo[v]e</i> in row 6.</b> Both copies give the s hook, which reads <i>lose</i>. No clear example of v shows whether it is the writer&rsquo;s slip or a near-identical sign (blocker: no key material).</li>
+</ul>
+
+<h2 id="sources"><span class="num">06</span> Sources and credit</h2>
+<ul>
+<li>HCPortal: <a href="https://crypto.hcportal.eu/dashboard/cryptograms/1482">cryptogram 1482</a>, with the images of the <a href="https://api.hcportal.eu/media/4507/pc_hcp_163_adr.JPG">address and cipher side</a> and the <a href="https://api.hcportal.eu/media/4506/pc_hcp_163_pic.JPG">picture side</a>. Linked and not reproduced.</li>
+<li>Key and reading: Craig Vander Galien (<code translate="no">vandergalien</code>), with AI assistance, pull request #2042.</li>
+<li>Earlier attempt: Tom&aacute;&scaron; Pavuk (JOPPA5), <a href="https://github.com/JOPPA5/hcsolve/blob/48e850e25723f701fed87fd7fec1f8c95861aee6/ciphers/hcp-1482/NOTES.md">hcsolve, ciphers/hcp-1482</a>, 30 October 2026.</li>
+<li>1901 census, Southwold: Suzie Morley&rsquo;s transcription at <a href="https://debenham-ops.org.uk/g0/p210.htm#i6285">debenham-ops.org.uk</a>.</li>
+<li>No portrait is shown: the two correspondents are private people with no public portrait.</li>
+</ul>
+<p class="muted">Transcription, key, reading, replay and notes: <code translate="no">targets/powditch1904/</code> in the repository.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

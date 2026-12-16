@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Averardo Serristori to Cosimo I, Rome, 9 April 1554</title>
+<meta name="description" content="A dispatch of 9 April 1554 from the Florentine ambassador in Rome to Cosimo I, with a long insert in figures. A key recovered from a 1552 interlinear gloss reads 292 of at least 363 words (80.4%) of the verso of the insert, c. 193v, about ladders and bridges at Castro and a captain at Montefiascone. The rest of the dispatch is decoded but not read.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+
+<section class="hero">
+<div class="cipherstrip" translate="no"><span>?9 06 32 0 23 89 36 85 61 56 61</span><span>? ti u ? ma to u n se ne se</span><span>06 ti &middot; 32 u &middot; 23 ma &middot; 89 to &middot; 36 u &middot; 85 n &middot; 61 se &middot; 56 ne</span></div>
+<p class="kicker">Rome &rarr; Cosimo I de&rsquo; Medici &middot; numerical cipher, units of one to three figures &middot; 9 April 1554 &middot; key recovered from a 1552 gloss, partly deciphered: 292 of 363 words of c. 193v</p>
+<h1>Averardo Serristori to Cosimo I, Rome, 9 April 1554</h1>
+<p class="sub">A dispatch with a long figure insert: a key recovered from a gloss on a 1552 insert reads about 80% of the words on the verso, and the rest of the figures are decoded but not read.</p>
+<p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from adjacent plaintext &middot; partly deciphered &middot; 292 of 363 words (c. 193v only)</span></p>
+<dl>
+  <dt>The dispatch</dt><dd>Averardo Serristori, the Florentine ambassador in Rome, to Cosimo I, 9 April 1554. The cipher is a single insert across cc. 193r and 193v and three shorter passages among clear text, 54 lines of figures on five folios in all.</dd>
+  <dt>Where</dt><dd>Archivio di Stato di Firenze, Mediceo del Principato 425, cc. 192v&ndash;195r. Catalogue 2341.</dd>
+  <dt>The cipher</dt><dd>Unspaced figures in units of one, two or three, which stand for single letters, syllables, word signs and nulls, with dots and superscripts on some figures. Table B has 100 distinct entries.</dd>
+  <dt>How it was deciphered</dt><dd>The starting values come from the interlinear decipherment on a separate 1552 insert (MdP 410 c. 1006r), which the inventory attributes to Serristori provisionally. They were extended on the figures of this dispatch and the unit boundaries chosen with an Italian letter model.</dd>
+  <dt>What it says</dt><dd>On c. 193v Serristori passes on a report of ladders and bridges prepared against a fort at Castro, and the news brought by a messenger of Captain Franciosino of Perugia, who has only a few companions at Montefiascone.</dd>
+  <dt>Still open</dt><dd>c. 193r (2,218 figures) and the three shorter passages have literal decodes only, and 71 holes remain on c. 193v. The original decipherment of the chancery is in volumes outside the digitised series.</dd>
+  <dt>Credit</dt><dd>Craig Vander Galien (<code translate="no">vandergalien</code>), with AI assistance, pull request #2029. The anonymous interlinear gloss of MdP 410 c. 1006r supplied the seed values.</dd>
+</dl>
+</div>
+
+<h2 id="the-dispatch"><span class="num">01</span> The dispatch and its insert</h2>
+<p>The dispatch is a duplicate, partly in cipher, in the Medici correspondence from Rome. The figures of cc. 193r and 193v make up one insert. Three other passages in figures stand among clear text, on cc. 192v, 194r and 195r. The whole cipher body was transcribed: 54 lines, 4,446 figures. The recto of the insert has 2,218 of them and the verso, c. 193v, 1,927, that is 43% of the figures (<code translate="no">transcription.txt</code>). The scans are in the archive&rsquo;s public viewer and are linked under Sources, not reproduced.</p>
+<p>The reading below is of c. 193v only. The 80.4% applies to that leaf and not to the dispatch: a literal decode exists for the other four folios, and it is not edited into sentences.</p>
+
+<h2 id="the-key"><span class="num">02</span> The key from the 1552 gloss</h2>
+<p>The catalogue entry pointed to a separate insert of 1552, ASF MdP 410 c. 1006r, with an interlinear decipherment written over its figures. The inventory attributes that insert to Serristori, provisionally. Aligning its figures with its gloss gave the first values (<code translate="no">key_from_gloss.txt</code>); recurring stretches of figures on c. 193r extended the table (table A, 86 entries), and both sides of c. 193 refined it (table B, 100 entries, <code translate="no">key_B.txt</code>). A four-gram Italian letter model chooses where one unit ends and the next begins, and which value a polyphonic figure takes. The system mixes single letters, syllables, word signs and nulls, so the same figure string can be cut in more than one way.</p>
+<p>The replay applies table B to all five folios and keeps the last of the two assignments for 56. On c. 193v table A assigned 1,819 of 1,927 figures and table B 1,872; the revised reading follows a separate collation of the verso, which assigns 1,874 figures and leaves 31 open units among 970. The Italian model bundled with the decoder keeps the published cuts; a comparison with the shared <code translate="no">it-cinquecento</code> model changes 23 of the 54 literal lines, so the cuts depend on the model (<code translate="no">compare_model.py</code>).</p>
+<p>The decoder&rsquo;s own training texts include Canestrini&rsquo;s 1853 edition of Serristori&rsquo;s legations, so wording that matches that edition is partly a measure of the training and not independent. Cosimo&rsquo;s reply and Simoncelli&rsquo;s study, below, are the outside check.</p>
+
+<h2 id="the-reading"><span class="num">03</span> The reading of c. 193v</h2>
+<p>The opening of the verso, as the edited reading gives it (holes in brackets, a question mark inside a bracket marks a doubtful name):</p>
+<blockquote translate="no"><p>[&hellip;] un Senese, il quale in camera [dello] [?Abate] et in [altri] loghi [publicamente] ha detto molto male del [&hellip;], ha fatto intendere al Cardinale di Carpi come [?i Senesi] [&hellip;] lo stato di Castro si [faceano] gran [provisioni] di scale et ponti et altri [instrumenti] simili, co&rsquo; quali dice che [&hellip;] ha[nno] [disegno] di [&hellip;] et battere il forte.</p></blockquote>
+<p>In English: <i>a Sienese man who spoke very badly of [&hellip;] in the chamber of the [?abbot] and publicly in other places has informed the Cardinal of Carpi that the Sienese [&hellip;] the state of Castro were making great provision of ladders and bridges and other such equipment, with which he says they [&hellip;] have a plan to [&hellip;] and batter the fort.</i></p>
+<p>The leaf goes on to say that Serristori thinks there is little to fear but has passed it on, that the equipment might be used elsewhere than against the fort, and that a man sent by Captain Franciosino of Perugia has just arrived. The captain, the messenger says, has only five of his companions at Montefiascone and has left others at Orvieto and three at Bolsena, for fear of being discovered. The Italian and English of the whole leaf, with every hole kept, are in <code translate="no">reading_193v.md</code> and <code translate="no">translation_193v.md</code>.</p>
+<p>The count is made with the strict rule of the repository: each <i>V.E.</i> counts as two words, each bare gap as one word, and every capitalised doubtful name with a question mark counts as a hole. It gives <b>292 of at least 363 cipher words (80.44%)</b>, 71 holes, one word above the 80% threshold of 291. Some gaps span more than one word, so the true denominator is larger and the share of the leaf actually read is lower. If both readings of <i>l&rsquo;ordine</i> that depend on 96 = <i>lo</i> are bracketed, the count falls to 288.</p>
+
+<h2 id="how-sure"><span class="num">04</span> How sure it is</h2>
+<ul>
+<li><strong>Language scores.</strong> On c. 193v, 468 of 1,421 eligible output letters fall in matched vocabulary substrings, against maxima of 48 and 41 in 200 key shuffles and 200 figure shuffles. A stricter shuffle that fixes the gloss assignments reaches at most 141. These are language scores, not a held-out test: the available Git record holds table A and its verso output in the same snapshot, so a freeze before decoding cannot be shown.</li>
+<li><strong>An independent transcription.</strong> A model transcribed four consecutive lines separately, 371 figures. Table A assigned 350 of them and matched 80 of 273 eligible letters.</li>
+<li><strong>The statistical test.</strong> The whole-cipher validation with the revised verso passes (2,154 valued units and 70 unvalued): &minus;2.020 per letter against &minus;2.569 for the best refit on shuffled text. Both validations treat selected variants as separate types.</li>
+<li><strong>Outside evidence.</strong> Cosimo&rsquo;s reply of 12 April 1554 (MdP 31, cc. 100r&ndash;103r) acknowledges the dispatch and names Franciosino at Montefiascone, Cardinal Santa Fiore and Paolo, and its continuation names Alberto da Sipicciano, which supports a variant figure pair on c. 193r. Paolo Simoncelli described the interception of French money in 2018 from Cosimo&rsquo;s instructions and reply.</li>
+<li><strong>The dots.</strong> The marked values 9 = <i>su</i>, 8 = <i>so</i>, 10 = <i>tu</i> and, provisionally, 4 = <i>pu</i>, and 96 = <i>lo</i> in all 14 places, were each checked outside the place where they were fitted. In the Italian lexicon 10 of 13 selected forms matched; swapping <i>pu</i> and <i>su</i> ties that score, and longer phrases in Canestrini separate them. The checks fix word boundaries and do not prove a general rule about dots. The readings around 96 stay broken on lines 3, 7 and 9.</li>
+<li><strong>The reading check.</strong> An AI agent reviewing the pull request graded the Italian B: it builds sentences, with 19 of 31 clean in the diagnostic. It reran the replay, the edition audit (292 of 363, 71 holes, no silent changes) and the file hashes. This is not a person&rsquo;s check, and no human reading review is recorded.</li>
+<li><strong>Prior work.</strong> No earlier reading of this dispatch was found. Cantagalli&rsquo;s book was not available and private DECODE holdings could not be searched in full. A different cipher, the key of the 1538 Barcelona dispatch, is a separate target; the gloss key fails on it.</li>
+</ul>
+<p>Doubtful figures listed in the notes include the rounded digit of 17 03 or 17 83 on c. 193r line 18, the figure 81 (seven contexts disagree), the dotted 501 on c. 194r, and three figures at the start of line 14 and the ends of lines 20 and 22 of c. 193v where the copies do not settle the digits. Each was checked against the image, the decode and the transcription, and those that stayed unsettled keep their marks.</p>
+
+<h2 id="open-avenues">Open avenues</h2>
+<p>The gaps are in the notes with their blockers. Several can still be worked:</p>
+<ul>
+<li><b>The unscanned original.</b> Compare the doubtful units with the chancery decipherment in MdP 3273, or with a corresponding register copy in MdP 3470 (outside the digitised series; needs a visit or a request to the archive).</li>
+<li><b>The recto, c. 193r.</b> It has 2,218 figures and a literal decode only. Table B, the supplementary marks of <code translate="no">dot_pass.py</code> and the anchors found in Cosimo&rsquo;s reply (Porcena, Baccano, Signor Alberto da Sipicciano) could be turned into an edited reading and a second counted text.</li>
+<li><b>The three short passages.</b> On c. 192v, after &ldquo;al quale non farò intendere cosa alcuna&rdquo;, Cardinals Parigi, Carpi and Ferrara are legible; on c. 194r, &ldquo;[&hellip;] de Serragli&rdquo; follows the clear &ldquo;La lettera se ben mostra esser data in Siena, però è scritta in Roma&rdquo;; on c. 195r the cipher decodes to &ldquo;l&rsquo;Orso di Venetia&rdquo;, with the title or name open.</li>
+<li><b>Names and counts.</b> The official near the fort and the two headcounts, the name before <i>de Serragli</i> (511 and the dotted 501) and the figure group that may be <i>Marta</i> have no explanation in Cosimo&rsquo;s replies.</li>
+<li><b>A retry of the open dots and figures.</b> Individual signs can be checked against the best available witness before the word count is revised.</li>
+</ul>
+
+<h2 id="sources"><span class="num">05</span> Sources and credit</h2>
+<ul>
+<li>ASF, Mediceo del Principato 425: <a href="https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=576373&amp;ua=425">c. 192v</a>, <a href="https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=576374&amp;ua=425">c. 193r</a>, <a href="https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=576375&amp;ua=425">c. 193v</a>, <a href="https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=576376&amp;ua=425">c. 194r</a>, <a href="https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=576378&amp;ua=425">c. 195r</a>. Linked and not reproduced; no image is held in the repository.</li>
+<li>The 1552 glossed insert, ASF MdP 410 c. 1006r, described in <a href="https://archiviodistatofirenze.cultura.gov.it/asfi/fileadmin/risorse/allegati_inventari_on_line/s27-5_carteggio_universale_v_inv.pdf">Inventory V, p. 224</a>.</li>
+<li>Cosimo&rsquo;s reply, MdP 31: <a href="https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=234135&amp;ua=464">c. 100r</a>, <a href="https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=234139&amp;ua=464">c. 102r</a>, <a href="https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=234140&amp;ua=464">c. 102v</a>, <a href="https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=234141&amp;ua=464">c. 103r</a>; Paolo Simoncelli, <i>La Repubblica fiorentina in esilio</i>, vol. I, near nn. 124&ndash;125, <a href="https://iris.uniroma1.it/handle/11573/1671200">IRIS Sapienza</a>.</li>
+<li>Training text for the Italian model: Canestrini, <i>Legazioni di Averardo Serristori</i> (1853), <a href="https://archive.org/download/bub_gb_eAY_I94htiwC/bub_gb_eAY_I94htiwC_djvu.txt">Internet Archive OCR</a>, with Project Gutenberg texts of Manzoni, Machiavelli and Villari (listed in the notes).</li>
+<li>Key, transcription and reading: Craig Vander Galien (<code translate="no">vandergalien</code>), with AI assistance, pull request #2029. The notes name Anthropic Claude Fable, OpenAI Codex, OpenAI GPT-6.3 Astra, Google Gemini and Anthropic Claude Opus among the tools; the Cyphersolver Florence sweep identified the duplicate and pointed to the gloss.</li>
+</ul>
+<p class="muted">Transcription, tables A and B, the decoder, readings, translation and notes: <code translate="no">targets/serristori1554/</code> in the repository.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>
