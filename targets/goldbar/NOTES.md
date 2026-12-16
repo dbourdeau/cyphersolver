@@ -62,7 +62,7 @@ than we had it, and it agrees with the statistics from a completely different di
 * the year is given in the **Gregorian** calendar rather than the Republican (Minguo) reckoning a 1933
   Chinese document would use
 * some characters are **simplified forms** not made official until 1955-56
-* one bar references **1948**
+* one bar references **1948** (doubtful: no source found, see the end of this note)
 
 Nick Pelling's reading is that they are a post-war fake, probably early-to-mid 1950s, produced in the
 context of a live legal dispute over a claimed $300 million bank deposit - that is, with a fraud motive
@@ -90,7 +90,7 @@ not otherwise; most strings appear on three or more bars, which is what makes th
 
 | string | letters | bars where read | result |
 |---|---|---|---|
-| SKCDKJCDJCYQSZKTZJPXPWIRN | 25 | 5, 10 (three times), 13 | matches |
+| SKCDKJCDJCYQSZKTZJPXPWIRN | 25 | 5, 10 (three times), 13 | matches on the first pass; **corrected 15 Dec 2026: position 13 is an O, not an S, on bar 13.1** (issue #2183, see the section below) |
 | MQOLCSJTLGAJOKBSSBOMUPCE | 24 | 9, 10 (three times), 11, 13 | matches |
 | RHZVIYQIYSXVNQXQWIOVWPJO | 24 | 9, 10 (twice), 13 | matches |
 | FEWGDRHDDEEUMFFTEEMJXZR | 23 | 9 (twice), 10 (twice), 11, 13 (twice) | matches |
@@ -131,3 +131,44 @@ or two is exactly the pattern.
 
 Working files: the fifteen downloaded images and the crops are in `work/` (ignored by git); the four bars
 already tracked are enough to re-check H (bar 12) and the confirmed strings.
+
+## Corrections and additions from issue #2183 (Luxia, 15 Dec 2026)
+
+**String A, position 13 is O, not S (bar 13.1).** Luxia reported that the thirteenth letter of String A,
+SKCDKJCDJCY**Q**SZ..., reads O on `images/13.1.jpg`. We enlarged line 2 of that photograph: the glyph after YQ is round,
+like an O and not like an S, so the first-pass line "matches" for String A above was wrong at that one place. Only the
+one bar was opened; the S may stand on the other bars that carry String A (5.1, 10.1, 10.2), which were not re-read.
+Our recount from `corpus.py` with the reading changed (`python readings.py`; Luxia's table gives the same figures):
+
+| reading | letters | exactly ten | off by | chi-squared (25 df) | P |
+|---|---|---|---|---|---|
+| McCurley 1996 as published | 263 | 21 | E+1 I+3 O-1 S+1 T-1 | 1.251 | 9.3e-13 |
+| A[12] = O | 263 | 23 | E+1 I+3 T-1 | 1.053 | 1.2e-13 |
+| A[12] = O, H = UGMNCBXCFLDEY | 262 | 22 | B-1 E+1 I+3 T-1 | 1.176 | 4.4e-13 |
+| A[12] = O, H = UGMNCBXCFLDBY | 262 | 24 | I+3 T-1 | 0.977 | 4.8e-14 |
+
+The two readings of H stay both listed: `..DEY` is on bars 5.1 and 12.1, `..DBY` on bar 7.2 (Luxia confirms this), and
+the 24 of 26 figure holds only with the second. The conclusion does not move (chi-squared about 1 where random sampling
+predicts 25, the same constructed-filler result); what changes is that the letters off ten shrink to I and T.
+
+**Three more IACR photographs**, in addition to the fifteen listed above, all under
+`https://www.iacr.org/misc/china/images/`: `5.2.jpg`, `6.1.jpg`, `8.1.jpg` (each also as `.half.jpg`). Luxia
+reports all six return HTTP 200; we have not downloaded them. Luxia states that `10.2.jpg` and `5.2.jpg` carry the same inscription.
+
+**Provenance pointers from the same issue, not checked by us** (listed so a reader can follow them, not as findings):
+Luxia reports that the Chinese site `xys.org` archived, in May 2005, a 9 May 2005 article by a PRC claimant group that
+quotes the `10.2.jpg` inscription and links to the IACR page (`http://www.xys.org/xys/ebooks/others/science/dajia6/jindi59.txt`),
+and a 10-11 May 2005 discussion that already noted the Gregorian-style year and simplified characters
+(`.../jindi60.txt`), and a Beijing court judgment of 20 Dec 2005, (2005) Xicheng Minchu no. 2181
+(`.../jindi71.txt`). On the US side the IACR page's 1996 contact, Bin-Jiang Tao, litigated against Citibank, N.A.: *Bin-Jiang Tao v.
+Citibank, N.A.*, 445 F. App'x 951 (9th Cir. 2011), cert. denied, 565 U.S. 1200 (2012), 9th Cir. No. 09-56992
+(docket: `https://dockets.justia.com/docket/circuit-courts/ca9/09-56992`). The citation and the claim that the PRC
+article predates Pelling's by ten years have not been checked here.
+
+**Withdrawn by the contributor, not recorded:** the dating "no earlier than 1976" from a Citicorp logo on `6.2.jpg`, the
+reading of a four-character header on `12.1.jpg`, and the remark about Enigma-K. The post-1956 terminus above (simplified
+characters on `10.2.jpg`) stays as the bound.
+
+**Source check on the list above.** Luxia could not find a source for the bullet "one bar references 1948" in
+Schmeh (2017), Pelling (2015) or the IACR page text. It is **not confirmed by any bar we have read** and we cannot say where the bullet came from; treat
+it as doubtful until someone finds it on a photograph or in a source.

@@ -16,6 +16,17 @@ The correspondent's letter of the 15th brings news from the imperial court: Trau
 
 Letters are two-digit numbers in alphabet order from a = 30 to z = 67 (b = 25 is an exception; 32 two-digit values stand for letters, several letters having a twin, such as 37 and 77 for e and 30 and 70 for a, and the writer's 3 and 7 in the first digit are hard to tell apart, so the transcription writes 3). A word may end in one single digit for its last vowel (5 a, 6 e, 7 i, 8 o, 9 u). A few short numbers stand for whole words: 2 "che", 18 "non" and 1 "e" from context; about ten other code groups (10, 11, 12, 13, 14, 16, 20, 26, 92, 93) stay unread and probably stand for names and titles. `key.tsv` has every number.
 
+## Second look at c. 15r (issue 2381, 15 Dec 2026)
+
+Craig Vander Galien (issue #2381, 14 Dec 2026; Gemini and OpenAI Codex as tools under his direction, all model work internal; he reports reviewing the check) compared the opening and cipher lines 1-7 of c. 15r with Prabal Gupta's `transcription.txt`, `key.tsv` and `decryption.txt` (2612 x 3741 canvas). He proposes no key value:
+
+- **L05.4**: he reads `6337`; the second and third digits have an angular head and a return at the foot, the last has the simpler arc of 7. The file has `6377?` (the same letters, *se*); his first-pass reading was `6337` and the edition's `6377?` gives *se* too.
+- **L05.8**: after `126` his first-pass punctuation reading is less convincing than the short dotted 1 of `1261?`; the question mark stays.
+- **L06.6-8**: he favors joining `25` to `376241` (compare `2537467` on L03); the key gives *berg* after *star em*, consistent with Starhemberg. The file has `25 776241`, the 3 or 7 of the first digit having been settled as 3 by the transcription header. The strokes after it could be `1 2` or `12`; the spacing allows the former. He would keep `{12}` open.
+- L07: his first pass split several runs; on L07 the last digit of `45436` is overwritten. On L04 he accepts the 7 in `37463637` after considering 1.
+
+Our look (15 Dec 2026, an AI agent for the maintainers, one reader, crops of L05 and L06 on the Estense IIIF image of c. 15r at original size) : the digits are written very small and light, and the crops did not separate 3 from 7 or the dotted 1. Nothing decided. Not applied: `transcription.txt`, `decryption.txt`, the key and the counts are unchanged.
+
 ## Remaining gaps
 
 - Ten code groups (10, 11, 12, 13, 14, 16, 20, 26, 92, 93) unread or doubtful, probably names and titles; 92 93 before "per cui" may stand for the Emperor, a guess - blocker: open-codes; each occurs once to a few times and no text fixes it
