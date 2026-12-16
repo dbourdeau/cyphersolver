@@ -55,10 +55,11 @@ Checked 7 Dec 2026 on the 1654-px scan, enlarged, and against the decode of 16 D
 - 45? (line 14, group 6) - read: 45; checked: image, decode; 45 or 40; 45 = Q gives QUIEN, which fits; unresolved
 - 104? (line 15, group 3) - read: 104; checked: image, decode; overwritten by the stroke; the key treats the group as cancelled (x); unresolved
 - 120? (line 19, group 2) - read: 120; checked: image, decode; the middle figure is blotted; 120 = RI fits CONCURIR; unresolved
+- 13? (line 17, group 11, position 214) - read: 13; checked: image (two full-page model passes, fauxnatty), decode, independent transcription (full_page.tsv); both passes give 43, the submitter proposes 43 = R, decode.py keeps 13; unresolved
 
 ### Full-page comparison, 14 December 2026
 
-**Please check 17.11 (group 214).** Both passes favor `43` where [transcription.txt](transcription.txt)
+Please check **17.11 (group 214).** Both passes favor `43` where [transcription.txt](transcription.txt)
 has `13`. A faint diagonal meets a short lower bar. Compare the dotted `13` at 17.7 and the
 `43` at 11.10 and 15.11 on [BNE RES/261/58, scan 5][leopold-scan5]. This is the only
 unflagged group where both passes agree on a different number. Keep both possibilities open.
@@ -152,8 +153,9 @@ Files: `key.tsv` (75 numbers), `decode.py` (regenerates the interlinear), `readi
   proposed change at position 214. None has been looked at again on the BNE image (viewer page 5, CC BY 4.0). The submitter's
   "full-page reproduction" is a twimg URL: not used here; the BNE page is the source.
 - **Overtaken.** The December checks and `solve_homophonic.py` (a key is needed first) are not wrong, but the key is now proposed. The
-  stroke observations of `strokes.txt` cover lines 1-6, 20 and three groups of line 19; the bar states of lines 7-19 are not
-  transcribed, so the claim that unbarred numbers are separate entries is checked only for 36 (line 2, group 4, against the barred 36 elsewhere).
+  stroke observations of `strokes.txt` cover lines 1-6, 20 and three groups of line 19 by hand; `full_page.tsv` (fauxnatty, PR #2407, 14 Dec 2026) adds
+  stroke labels for all 250 groups from two model runs that agree (237 crossed, 12 uncrossed, 1 uncertain), so the claim that unbarred numbers are separate
+  entries is checked by hand only for 36 (line 2, group 4, against the barred 36 elsewhere) and not yet against the 12 uncrossed groups of the full-page labels.
 
 ## Files
 

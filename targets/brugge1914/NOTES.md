@@ -89,14 +89,11 @@ Strict measure: 16 / 16. The one doubtful word, "kompromittiert", is now confirm
 
 ## Transcription doubts
 
-- "kompromittiert" (decipherment, line 2, first word): read kompromittiert on the image (faint middle letters);
-  **confirmed by the key** (word 5 = VB 48402 = kompromittiert).
-- Last word of the decipherment: first read "bestätigen" here; **corrected to "bescheinigen"**. The key gives VB
-  33526 = bescheinigen, and the Kurrent letters fit it on re-reading.
-- Code word 7 - read: ilnijigemo; checked: image. The WWI Cipher Repository has "ilnujigemo"; the third letter after
-  "l" carries an i-dot, unlike the breve-marked u in word 8 (fiuppepoga).
-- Code word 6 - read: inhabajemb; checked: image. A small mark stands over the a; not counted as a letter.
-- Struck-out "ins" before word 7: a false start, not part of the code text.
+- "kompromittiert" (decipherment, line 2, first word) - `read: kompromittiert` · `checked: image, decode`. Faint middle letters on the image; confirmed by the key (word 5 = VB 48402 = kompromittiert).
+- Last word of the decipherment - `read: bescheinigen` · `checked: image, decode`. First read "bestätigen" here; corrected after the key gave VB 33526 = bescheinigen and the Kurrent letters fit it on re-reading.
+- Code word 7 - `read: ilnijigemo` · `checked: image, decode`. The WWI Cipher Repository has "ilnujigemo"; the third letter after "l" carries an i-dot, unlike the breve-marked u in word 8 (fiuppepoga). The key row (group 49997, setting 624, VB 48767, "tritt sofort in Kraft") was run on the read form.
+- Code word 6 - `read: inhabajemb` · `checked: image, decode`. A small mark stands over the a; not counted as a letter. The key row (group 50614, setting 624, VB 57954) fits.
+- Struck-out "ins" before word 7 - `read: ins (struck out)` · `checked: image, decode`. A false start, not part of the code text; the key reads the eight words without it.
 
 ## Remaining gaps
 

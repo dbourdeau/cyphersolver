@@ -75,12 +75,12 @@
 <p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key from adjacent plaintext &middot; complete</span></p>
 <dl>
 <dt>The letters</dt><dd>Two letters from Fran&ccedil;ois d&rsquo;Aerssen (Aerssens), the States&rsquo; agent in France, to Villeroy, written at The Hague on 9 and 13 March 1607. The body of the first is entirely in cipher, by his secretary; the second he wrote and enciphered himself, with clear passages between.</dd>
-<dt>Where</dt><dd>Biblioth&egrave;que nationale de France, Fran&ccedil;ais 15952, Gallica views 112&ndash;114 (9 March) and 116&ndash;118 (13 March). The notes did not check DECODE for this shelfmark.</dd>
+<dt>Where</dt><dd>Biblioth&egrave;que nationale de France, Fran&ccedil;ais 15952, Gallica views 112&ndash;114 (9 March) and 116&ndash;118 (13 March). The notes did not check DECODE for this shelfmark; Dudout&rsquo;s comments on issue #1516 report no DECODE record for fr. 15952, Aerssen or Buzanval.</dd>
 <dt>The cipher</dt><dd>About 45 letter signs with several signs for the commonest letters, and a nomenclator of two-digit numbers in two series told apart by an overline: syllables and short words, and names and words, each in alphabetical order.</dd>
 <dt>How it was read</dt><dd>A clerk of 1607 wrote the plaintext above every cipher line. The key was rebuilt from that gloss on views 112, 113, 114, 116 and 118, and tested once, as pre-registered, on view 117: score 0.887 against 0.554 for the best of 200 permuted tables, on 531 decoded characters.</dd>
 <dt>What it says</dt><dd>Aerssen tells Villeroy that the Archdukes, through a Franciscan envoy, offer to treat with the States as sovereign, that an eight-month truce is drafted, that Prince Maurice alone opposes it, and that only French money can stop it.</dd>
 <dt>Still open</dt><dd>The rare nomenclator codes (one to three occurrences), valued by context and not by the test; the crossed q (m) in the secretary&rsquo;s hand, normalised in the reading; 140 probable and 5 unresolved words. The test covers one page.</dd>
-<dt>Credit</dt><dd>Brice Dudout: choice of the volume, the rules, the pre-registered test and the shape review of 16 signs. AI agents: transcriptions, alignment, key table, reading and translation. No person has read the reading.</dd>
+<dt>Credit</dt><dd>Brice Dudout: found the volume in his sweep of Gallica (recorded as a new cipher, not as a solution, because a clerk of 1607 had already deciphered it), the rules, the pre-registered test and the shape review of 16 signs. AI agents: transcriptions, alignment, key table, reading and translation. Craig Vander Galien (verification, issue #2371, 15 December 2026): a check of the first eight cipher rows of 9 March against the transcription and the decode table, made with AI tools; it changed nothing. No person has read the reading.</dd>
 </dl>
 </div>
 
@@ -129,7 +129,8 @@
 <li>In the secretary&rsquo;s hand (views 112&ndash;114) the crossed q (m) was transcribed as plain q in many places and the reading normalises it. A sign-by-sign recoding on the images was not done; it does not change the counts.</li>
 <li>Five words stay unresolved (&ldquo;fa lle&rdquo;, &ldquo;oedetb&rdquo;, &ldquo;eaages&rdquo; and two more) and 140 are probable.</li>
 <li>No other letter in this key is known, and view 117 was the only page kept out, so the test is one page, with the caveats of section 04.</li>
-<li>Printed editions of Aerssen&rsquo;s letters were not searched; the gloss already deciphers both letters. DECODE was not checked for this shelfmark.</li>
+<li>Printed editions of Aerssen&rsquo;s letters were not searched; the gloss already deciphers both letters. The notes did not check DECODE for this shelfmark (see Sources for the comments on issue #1516).</li>
+<li>Craig Vander Galien checked the first eight cipher rows of 9 March (view 112) against the transcription and the decode table (issue #2371). The eight rows he typed equal rows r01&ndash;r08 of the decryption here; his remarks on four shapes (r03, r05, r06, r08) and his count of 304 entries were not checked, the scan was not opened for it, and it is his own check with AI tools, not a second independent reader. No change to the key or the reading.</li>
 </ul>
 
 <!-- texts:start -->
@@ -1852,7 +1853,8 @@ d&#x27;Aerssen. The mistake my servant made in the previous letter obliged me to
 <ul>
 <li>Biblioth&egrave;que nationale de France, D&eacute;partement des manuscrits, Fran&ccedil;ais 15952, <a href="https://gallica.bnf.fr/ark:/12148/btv1b90609143" rel="noopener">Gallica ark:/12148/btv1b90609143</a>, views 112&ndash;114 and 116&ndash;118. Images linked; the crop on this page is credited in its caption.</li>
 <li>Brice Dudout, with AI agents (one API run for the rare-code proposals): transcriptions of cipher and gloss, key table, pre-registered test with DigiCert token, shape review, readings and translations, in <code translate="no">targets/aerssens1607/</code>. Key licence CC BY 4.0.</li>
-<li>Prior art: searched 7 December 2026 in the catalogue, the leads, the targets and the open pull requests for Aerssen, Villeroy, 1607 and 15952: nothing on fr. 15952. DECODE and the printed literature were not searched.</li>
+<li>Prior art: searched 7 December 2026 in the catalogue, the leads, the targets and the open pull requests for Aerssen, Villeroy, 1607 and 15952: nothing on fr. 15952. Brice Dudout&rsquo;s comments on issue #1516 (8 and 9 December 2026) report Vreede (1846, which ends in November 1606) and DECODE (no record for fr. 15952, Aerssen or Buzanval) checked empty; the notes do not repeat that check, and the printed literature was not searched.</li>
+<li>Craig Vander Galien, <a href="https://github.com/dbourdeau/cyphersolver/issues/2371">issue #2371</a>, 15 December 2026: the check of eight cipher rows described above.</li>
 </ul>
 <p class="rights">Manuscript rights: Source gallica.bnf.fr / BnF.</p>
 <p class="muted">Key, transcriptions, test, readings and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/aerssens1607" rel="noopener">targets/aerssens1607/</a> in the repository.</p>

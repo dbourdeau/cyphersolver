@@ -52,7 +52,7 @@
    ]
   },
   "saltillo1912": {
-   "writeup": null,
+   "writeup": "https://cyphersolver.com/saltillo1912.html",
    "key": {
     "file": "targets/saltillo1912/key.tsv",
     "lang": "es",
@@ -73,8 +73,23 @@
     }
    }
   },
+  "powditch1904": {
+   "skip": "Not a DECODE record: HCPortal collection cryptogram 1482 (catalogue 7191 lists no decode_ids). DECODE was not checked for this write-up (login needed), so nothing on DECODE is known to need correcting; the page and the repository folder carry the reading."
+  },
+  "serristori1554": {
+   "skip": "No DECODE record known: catalogue 2341 lists no decode_ids and DECODE was not searched again for this write-up (private holdings could not be searched in full), so nothing on DECODE is known to need correcting; the page and the repository folder carry the reading."
+  },
+  "lewenhaupt1707": {
+   "skip": "Not a DECODE record: Riksarkivet Livonica II, digital volume R0000913 (uncatalogued, no decode_ids); nothing to queue. Hold: Viktor Kvant (kvant) has not been asked about any DECODE use."
+  },
+  "riga1709": {
+   "skip": "Not a DECODE record: Riksarkivet Livonica II, digital volume R0000913 (uncatalogued, no decode_ids); nothing to queue. Hold: Viktor Kvant (kvant) has not been asked about any DECODE use."
+  },
   "hussey1932": {
    "skip": "Not a DECODE record: Columbia RBML, Koo papers telegram R29 (catalogue 7141, no decode_ids); nothing to queue. Hold: prinz-ai has not been asked about any DECODE use."
+  },
+  "brugge1914": {
+   "skip": "Not a DECODE record: NARA RG 242 telegram (catalogue 3147, WWI Cipher Repository); no decode_ids, nothing to queue."
   },
   "morosini1588": {
    "writeup": "https://cyphersolver.com/morosini1588.html",
@@ -14663,7 +14678,7 @@
    "skip": "No DECODE record for BnF Fr. 13020 f. 297 (profile names none, not in the catalogue); nothing on DECODE to correct."
   },
   "leopold1680": {
-   "skip": "No DECODE record for BNE RES/261/58 (Leopold I to Charles II, Prague 14 Apr 1680; catalogue 1599, known.py checked 4 Nov 2026); nothing on DECODE to correct. A transcription (targets/leopold1680/transcription.txt, 250 groups) could go with a new record if Daniel wants one."
+   "skip": "No DECODE record for BNE RES/261/58 (Leopold I to Charles II, Prague 14 Apr 1680; catalogue 1599, known.py checked 4 Nov 2026); nothing on DECODE to correct. A transcription (targets/leopold1680/transcription.txt, 250 groups) could go with a new record if Daniel wants one. Since 16 Dec 2026 a key (key.tsv, prinz-ai, issue #2501) and a reading of 94 of 107 word slots exist; a new DECODE record with transcription, key and the partial reading would be a separate proposal to George Lasry and Beata Megyesi."
   },
   "vaudreuil1760": {
    "skip": "Not on DECODE: no record for catalogue 1391 or for 1388-1390, which were merged into this target on 25 Nov 2026 (checked 28 Oct and 4 Nov 2026, vetting and web search); nothing to correct or transcribe for DECODE."
@@ -17786,6 +17801,10 @@
     }
    ]
   }
+ },
+ "paets1674-oct24": {
+  "writeup": "https://cyphersolver.com/paets1674-oct24.html",
+  "skip": "Not a DECODE target: catalogue 4337 (Nationaal Archief 3.01.18 inv. 385, scans 0124R-0128R) has no DECODE record (PRIOR_ART.md of the sibling letters: the public DECODE search found nothing for Paets or inv. 385; records visible only after login were not searched), so there is no record to correct. The corrected result is 350 of 351 cipher words read with tables A, B, C and E (indicator 4) and all 14 codes, 336 = Paus; the transcription, key and reading are in the target folder if DECODE wants them, and are minimumnz's contribution (PR #1490), so ask before sending them."
  },
  "paets1673-1674": {
   "writeup": "https://cyphersolver.com/paets1673-1674.html",
