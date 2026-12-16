@@ -1,0 +1,184 @@
+{
+ "schema_version": 1,
+ "target": "stgall1334",
+ "title": "A proverb in two vowel ciphers added in 1334 to a St Gall manuscript (HAB Cod. Guelf. 17.5 Aug. 4°, f. 91v; catalogue 3811): read",
+ "documents": [
+  {
+   "id": "3811",
+   "read": "read",
+   "shelfmark": "Herzog August Bibliothek Wolfenbüttel, Cod. Guelf. 17.5 Aug. 4°, f. 91v (scan 00186)",
+   "date": "1334 (the year written above the cipher; the hand not dated otherwise)",
+   "year": 1334,
+   "country": "Switzerland",
+   "route": "Annotation by an unidentified reader of the St Gall manuscript",
+   "language": "Latin",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 64,
+    "distinct": 18,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://diglib.hab.de/mss/17-5-aug-4f/max/00186.jpg",
+    "notes": "Lines 3 and 4 transcribed from the max scan (4950 x 6229) by Google Gemini and Anthropic Claude; three deciding places read blind by William L. L. Williams V on sheet SG. Length: 64 units of lines 3-4 (letters; a dot group counts as one unit), 18 distinct. Line 2 only provisional, not counted."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "The same saying twice: line 3 writes each vowel as the next letter of the alphabet (a e i o u -> b f k p x), line 4 writes each vowel as one to five dots; consonants are written plain in both.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 18,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "Heinemann (1900) names 'Sprüche in Geheimschrift' with no reading; the HAB catalogues and the Cyphersolver catalogue give none (PRIOR_ART.md). Proverb collections not checked for this manuscript."
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "William L. L. Williams V directed the work and read the deciding places blind on sheet SG (key hashed and stored before; both controls right). His answers overturned the first AI reading of the last word.",
+  "tools": [
+   "Python (replay.py, control.py)"
+  ],
+  "models": [
+   "Google Gemini (first reading of lines 3-4, line 2 tests)",
+   "Anthropic Claude Opus 5.5 (checks on the scan, blind sheet, this folder)",
+   "Anthropic Claude (Duet agent: line 2 transcription and tests)"
+  ],
+  "first_date": "2026-12-16",
+  "last_date": "2026-12-16"
+ },
+ "solution": [
+  {
+   "date": "2026-12-16",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "repeat/pattern analysis"
+   ],
+   "what": "Line 3 has no vowels and clusters such as pmnkb and dpmknxs: the vowel-to-next-consonant cipher reads it as omnia dat dominus non habet ergo m?nus.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "reading",
+   "what": "Line 4: dot groups as vowels in alphabetical order (1 a ... 5 u) read the same saying.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "control",
+   "technique": [
+    "exhaustive search"
+   ],
+   "what": "control.py: all 120 assignments of the dot counts to the vowels on line 4; only a-e-i-o-u gives 7 of 7 Latin words (next best 4).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "verification",
+   "what": "Blind sheet SG (reader 1): both controls right; the deciding letter of line 3 is the k-form and the deciding group of line 4 has three dots, so both lines give minus (the first AI reading had manus).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "transcription",
+   "what": "Line 2 transcribed twice (Duet, Gemini) and tested against medieval cipher families, shifts, swaps, reversals and annealed substitution: no words. Not read.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-16",
+   "model": "la",
+   "file": "validation.tsv",
+   "tokens": 64,
+   "types": 18,
+   "verdict": "too short",
+   "notes": "64 units; the two lines are independent witnesses of the same text, and control.py tests the dot order"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Both keys are standard medieval vowel ciphers recognised from the ciphertext's shape (no vowels in line 3; dot groups in place of vowels in line 4); no text from outside the page was used. The two lines confirm each other.",
+  "key_evidence": "Each key reads its line as seven Latin words, and the two lines give the same text; on line 4 only the alphabetical dot order of 120 gives seven words.",
+  "verification": [
+   "key confirms",
+   "matched control",
+   "independent verification"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "williamsv",
+    "role": "solution",
+    "date": "2026-12-16",
+    "note": "William L. L. Williams V, with Google Gemini and Anthropic Claude; blind reader of sheet SG."
+   }
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "replay.py and docs/_replay.py: 14 of 14 cipher words of lines 3 and 4 come out of the keys (habet with the declared double value of b). Line 2 is not shown to be cipher and is not counted; it is listed in gaps.",
+  "gaps": [
+   {
+    "item": "Line 2 (about four words between the date and the cipher)",
+    "blocker": "illegible",
+    "detail": "Two AI transcriptions differ in several letters; it writes vowels, so it is not the line-3 cipher, and no tested cipher family gives words. Perhaps names in clear (-son, ze). Needs a reader of fourteenth-century German hands."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "3811",
+    "label": "Lines 3 and 4 of f. 91v: the same Latin saying in two vowel ciphers",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "la",
+    "state": "read",
+    "cipher_words": 14,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Omnia dat Dominus, non habet ergo minus: the Lord gives everything and has no less for it, written twice in two ciphers under the year 1334.",
+    "note": "Line 2 not counted (gaps)."
+   }
+  ]
+ }
+}
