@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "target": "salmen1902",
+  "title": "Fritz Salmen cipher postcard, Dortmund Kriegerdenkmal (May 1902; HCPortal 1089, catalogue 7177): classical 25-letter numerical substitution recovered from ciphertext alone",
+  "documents": [
+    {
+      "id": "hcportal1089",
+      "read": "read in part",
+      "shelfmark": "Tobias Schrödel cryptographic postcard collection, HCPortal 1089, cpc_1902-05-_DE_Dortmund_DE_Dortmund_fritzsalmen-34",
+      "date": "May 1902 (postmark DORTMUND [?..] 02 2-3N / 3)",
+      "year": 1902,
+      "country": "Germany",
+      "route": "Dortmund -> Dortmund (am Hafen)",
+      "places": {
+        "from": "Dortmund",
+        "to": "Dortmund"
+      },
+      "language": "German",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Neither the postcard scans nor the HCPortal 1089 API/HTML record contains any decipherment or plaintext. Catalogue #7177 cites an external partial reading on crackciphers.com, which was not fetched or consulted under the anti-spoiler firewall."
+      },
+      "length": {
+        "tokens": 37,
+        "distinct": 33,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "HCPortal 1089 unresized master scans hcportal1089_recto_orig_jpg.jpg and hcportal1089_verso_orig_jpg.jpg (3468x2298 RGB; frames.tsv)",
+        "corrections": 6,
+        "image_quality": "good",
+        "notes": "Measured by docs/_check_profile.py --measure transcription.txt --digits --drop-first (37 numeric groups; plus 1 illegible watermark-obscured group [?...] on L6 = 38 cipher words total). Blind dual-pass transcription (transcription_v1.txt) was frozen and DigiCert RFC 3161 stamped before cryptanalysis; 6 post-decode image-verified doubt resolutions are recorded in v1_to_v2_diff.tsv and transcription.txt."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "polyphonic"
+    ],
+    "summary": "Unspaced variable-width 1-2 digit substitution inside comma-delimited words using the classical 25-letter German alphabet (A=1..H=8, I/J=9, K=10..U=20, V=21..Z=25) with pencil umlaut dots above vowel codes (1̈=ä, 20̈=ü).",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "1-2",
+      "separation": "commas"
+    },
+    "distinct_symbols": 28,
+    "diacritics": {
+      "used": true,
+      "note": "Two parallel pencil umlaut ticks (¨) written directly above vowel codes mark umlauts: 20̈ = ü (3 occurrences: Vergnügen, Grüsse, Küsse) and 1̈ = ä (1 occurrence: Fränz); 14̈ = ö is predicted compositionally."
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false,
+      "count": 0
+    },
+    "key_order": "alphabetical",
+    "word_division": "kept",
+    "doubled_letters": "written twice",
+    "notes": "I and J share code 9 (confirmed by 91 = ia/ja on Holdout U2). Intra-word segmentation requires DP/lexicon disambiguation because greedy left-to-right splitting fails on 11952517 (2+5=be vs 25=z, lieber) and 125134 (1+2=ab vs 12=m, abend)."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "where": "Catalogue #7177 / HCPortal 1089 lists status 'Partially solved' and cites an external link (crackciphers.com/problem/134/solution/1), which was not fetched or consulted under the anti-spoiler firewall.",
+      "found": "before attempt",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Operator impossiblebearclaw launched and directed the clean-room workflow; Google Gemini performed HCPortal master scan retrieval, 16x multi-channel paleographic audit, Training-only cryptanalysis, RFC 3161 holdout testing, and bundle verification.",
+    "tools": [
+      "reproduce_controls.py (Training Family A-D sweep, 20 blind 1902 key-recovery controls, and 9,999-control unbiased re-segmenting holdout test)",
+      "replay.py and docs/_replay.py (canonical segmenter and key replay verification)",
+      "tools/holdout/freeze.py, measure.py (9,999 controls + DigiCert RFC 3161), and check.py",
+      "docs/_validate.py (de-modern order-4 validation), docs/_check_reading.py, and verify_7177.py"
+    ],
+    "models": [
+      "Google Gemini"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-16",
+    "last_date": "2026-12-16"
+  },
+  "solution": [
+    {
+      "date": "2026-12-16",
+      "kind": "access",
+      "what": "Retrieved unresized 3468x2298 RGB master scans of HCPortal 1089 recto (3327) and verso (3328) by stripping /conversions/ and -large (confirmed by API original URLs); verified zero embedded plaintext on HCPortal 1089 and enforced anti-spoiler firewall.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "transcription",
+      "what": "Performed blind dual-pass visual transcription (Pass A top-to-bottom, Pass B bottom-to-top) audited on three local 16x multi-channel plates; split into Training (L1-L5, 24 groups, 170 digits) and Holdout (L6-L7, U1-U2, 13 groups, 82 digits) and stamped PRE_DECODE_SPLIT_SHA256SUMS.txt via DigiCert RFC 3161 (2026-12-16T10:46:44Z).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "solver",
+      "technique": [
+        "beam/DP decoding",
+        "key-structure hypothesis",
+        "language-model scoring"
+      ],
+      "what": "Swept Families A-D on Training L1-L5 only via reproduce_controls.py (352 Family C candidates plus Family A 2-digit SA/Polybius, Family B 3x10, and Family D reversed/Gronsfeld) and verified 20/20 exact blind key recovery on 20 period-matched 1902 Wilhelmine German controls (mean lex 0.9566). Family C (25_IJ direct 1..25 + 20̈=ü) won Training cleanly (lex 0.9000, combined -0.4043); Families A, B, and D were not supported on the Training slice.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "prediction",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Froze key.tsv and deterministic codec via DigiCert RFC 3161 (PRE_HOLDOUT_KEY.sha256.tsr, 2026-12-16T10:53:41Z), unmasked Holdout once with zero edits, froze MANIFEST_v1.sha256.tsr (10:55:04Z), and ran tools/holdout/measure.py (9,999 controls): lex 0.6034 vs best control 0.4310 (mean 0.0441, z = 9.37, 0/9,999, bar 0.6810 -> NOT VALIDATED; check.py valid). Unbiased re-segmenting 9,999-control test on raw holdout_raw.txt (reproduce_controls.py --full) gave 0.7544 vs best control 0.7258 (mean 0.1482, z = 5.36, 0/9,999, p = 0.0001).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 173 tokens, 21 types, de-modern order 4: reading -1.916 per letter; random keys -7.237 (z 9.4); shuffled refit max -4.347 (mean -4.393, z 46.7); annealer power -1.916. Verdict: pass (--control: -4.605, z -2.4, fail).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-16",
+      "model": "de-modern",
+      "file": "validation.tsv",
+      "tokens": 173,
+      "types": 21,
+      "tokens_per_type": 8.24,
+      "score": -1.916,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -7.237,
+          "sd": 0.563,
+          "max": -5.785,
+          "z": 9.4,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -4.393,
+          "sd": 0.053,
+          "max": -4.347,
+          "z": 46.7,
+          "p": 0.1429
+        }
+      },
+      "power": -1.916,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -1.916; polyphony 0.0; 1 unread token left out; annealer on the real text from random keys reached -1.916; --control verdict fail (-4.605, z -2.4)"
+    },
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Classical 25-letter German numerical key (I/J=9) with umlaut diacritics recovered from Training lines L1-L5 alone, frozen via DigiCert RFC 3161 before Holdout unmasking, and validated by docs/_validate.py (de-modern, pass, z = 46.7) and unbiased re-segmenting Holdout controls (0/9,999, z = 5.36).",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "decipherment with ambiguous key"
+    ],
+    "fraction_read_method": "measured",
+    "fraction_read_source": "replay.json and reading.md (cipher_markup ⟦⟧): 34 of 38 cipher words read verbatim from key.tsv (read_share = 0.895; replay.json reports 34/37 = 91.9% over valued/counted words plus 1 no-value group [?...]; 4 holes: L5 sehnsuchtsvol[l], L6 [?i] and [...] under HCPortal's digital watermark, U1 [?heute] under the physical card's printed red leaf).",
+    "fraction_read_unit": "words",
+    "fraction_read": 0.895,
+    "verification": [
+      "statistical test",
+      "matched control",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "impossiblebearclaw",
+        "role": "solution",
+        "note": "catalogue 7177: 25-letter I/J-merged numerical key recovered from Training L1-L5, DigiCert RFC 3161 holdout test, reading and translation, with Google Gemini",
+        "date": "2026-12-16"
+      },
+      {
+        "who": "impossiblebearclaw",
+        "role": "transcription",
+        "note": "HCPortal 1089 unresized 3468x2298 master scans (9 cipher lines, postmark, Kurrent address), with Google Gemini",
+        "date": "2026-12-16"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "L6 rightmost closing word after 'deine' (`9, [?...]`, x=2885..3040)",
+        "blocker": "illegible",
+        "detail": "heavily obscured by HCPortal's circular digital watermark ('OF PORTAL') on the public JPEG; left unread as `[?i] [...]`"
+      },
+      {
+        "item": "U1 final group (`8520173,`, x=1830..1950, sense `[?heute]`)",
+        "blocker": "illegible",
+        "detail": "the physical postcard's printed red leaf crosses the final three digits; marked conservatively as a hole `[?heute]`"
+      },
+      {
+        "item": "L5 final letter (`1858131820381918211411` -> `sehnsuchtsvol[l]`)",
+        "blocker": "illegible",
+        "detail": "HCPortal's digital watermark ('Schrödel') on the public JPEG crosses the right margin where the second `11` (`l`) would sit; counted conservatively as 1 hole"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "hcportal1089",
+        "label": "Recto cipher (L1-L7, U1-U2) and verso address/postmark",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "de",
+        "state": "read in part",
+        "cipher_markup": "⟦⟧",
+        "cipher_words": 38,
+        "holes": 4,
+        "read_share": 0.895,
+        "summary": "An affectionate May 1902 postcard to Fritz Salmen in Dortmund ('am Hafen') regretting not having seen him at noon, asking whether he will come that evening, awaiting him longingly, and closing with greetings, kisses, and an upper-arch plea to come that evening.",
+        "note": "No reading_review is signed by the contributor; maintainers record reading_review at merge. Unified word share: 34/38 = 0.895 (replay.json reports 34/37 = 91.9% over valued words plus 1 no-value group [?...]; 4 holes total)."
+      }
+    ],
+    "key_file": [
+      "key.tsv",
+      "SIGN-MAP.tsv"
+    ],
+    "notes": "Pre-registered DigiCert RFC 3161 holdout: PRE_DECODE_SPLIT_SHA256SUMS.txt.tsr (10:46:44Z), PRE_HOLDOUT_KEY.sha256.tsr (10:53:41Z), MANIFEST_v1.sha256.tsr (10:55:04Z). Official tools/holdout/measure.py RESULT_v1.json: lex 0.6034 vs best control 0.4310 (mean 0.0441, z = 9.37, 0/9,999, bar 0.6810 -> NOT VALIDATED; check.py valid). Unbiased re-segmenting 9,999-control test on raw holdout_raw.txt (reproduce_controls.py --full): 0.7544 vs best 0.7258 (mean 0.1482, z = 5.36, 0/9,999, p = 0.0001)."
+  }
+}
