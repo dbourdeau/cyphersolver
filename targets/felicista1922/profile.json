@@ -12,18 +12,18 @@
    "country": "Mexico",
    "route": "[Juan] Ochoa -> Fernández y Torres",
    "places": {
-    "from": "Zamora",
-    "to": "León"
+    "from": "Zamora, Michoacán",
+    "to": "León, Guanajuato"
    },
    "language": "Spanish",
    "cleartext_in_document": "interspersed",
    "pages": 2,
    "plaintext": {
     "location": [
-     "none"
+     "interlinear"
     ],
-    "partial": false,
-    "source": "No decipherment on the pages."
+    "partial": true,
+    "source": "Faint erased or blotted pencil traces between the number lines on both pages; not transcribed (NOTES.md, Interlinear traces)."
    },
    "length": {
     "tokens": 320,
@@ -49,7 +49,7 @@
    "route": "Pedro Fernández -> Enrique Torres [Jesús D. Ibarra]",
    "places": {
     "from": "Irapuato",
-    "to": "León"
+    "to": "León, Guanajuato"
    },
    "language": "Spanish",
    "cleartext_in_document": "interspersed",
@@ -84,7 +84,7 @@
    "country": "Mexico",
    "route": "[Luis] Berber -> José Mina [Pablo Ariza]",
    "places": {
-    "from": "León",
+    "from": "León, Guanajuato",
     "to": "Mexico City"
    },
    "language": "Spanish",
@@ -135,7 +135,7 @@
   "nulls": {
    "present": false
   },
-  "key_order": "keyword-derived",
+  "key_order": "partly alphabetical",
   "word_division": "partial"
  },
  "conditions": {
@@ -158,6 +158,7 @@
   ],
   "models": [
    "Gemini (Antigravity)",
+   "Claude",
    "Codex (internal review)"
   ],
   "first_date": "2026-12-14",
@@ -200,9 +201,54 @@
    "what": "The four letter changes in #10772 each preserve a row or column. Eleven predicted cells do not occur in the transcription.",
    "result": "worked"
   },
-  {"date": "2026-12-14", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 603 tokens, 70 types, es-modern order 4: reading -2.291 per letter; random keys -7.543 (z 11.9); key annealed onto shuffled ciphertext best -3.879 (mean -3.999, z 18.8); annealer on the real text -2.786. Verdict: pass.", "result": "worked"}
+  {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 603 tokens, 70 types, es-modern order 4: reading -2.291 per letter; random keys -7.543 (z 11.9); key annealed onto shuffled ciphertext best -3.879 (mean -3.999, z 18.8); annealer on the real text -2.786. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "what": "Write-up check of the CEHM scans: found faint erased interlinear traces on both pages of #10771, partly resembling the key letters; not transcribed and not counted as evidence.",
+   "result": "partial"
+  }
  ],
- "outcome": {"validation": {"date": "2026-12-14", "model": "es-modern", "file": "validation.tsv", "tokens": 603, "types": 70, "tokens_per_type": 8.61, "score": -2.291, "nulls": {"random keys": {"n": 200, "mean": -7.543, "sd": 0.44, "max": -6.407, "z": 11.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.999, "sd": 0.091, "max": -3.879, "z": 18.8, "p": 0.1429}}, "power": -2.786, "verdict": "pass", "notes": "claimed per-occurrence score -2.291; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.786"},
+ "outcome": {
+  "validation": {
+   "date": "2026-12-14",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 603,
+   "types": 70,
+   "tokens_per_type": 8.61,
+   "score": -2.291,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.543,
+     "sd": 0.44,
+     "max": -6.407,
+     "z": 11.9,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.999,
+     "sd": 0.091,
+     "max": -3.879,
+     "z": 18.8,
+     "p": 0.1429
+    }
+   },
+   "power": -2.786,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.291; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.786"
+  },
   "class": "read in part",
   "key": "recovered",
   "key_file": [
@@ -238,6 +284,12 @@
     "role": "transcription",
     "date": "2026-12-14",
     "note": "Blind transcription of DCXXI.4.355.1, 409.1, and 418.1 from CEHM scans with AI agents."
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Daniel Bourdeau with Codex identified and vetted the three letters as catalogue 10770, 10771 and 10772 in the Archivo de Félix Díaz.",
+    "date": "2026-12-13"
    }
   ],
   "texts": [

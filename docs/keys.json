@@ -7077,7 +7077,7 @@
    "kind": "rebuilt here",
    "by": "impossiblebearclaw with Gemini agents",
    "year": 1916,
-   "note": "Numbers 01-26, 27-52, 53-78 and 79-99 with 00 (= 100) each run through the alphabet from their own start letter (B, Z, B, K); fitted to the 2 May telegram alone and tested once on the 4 May addendum. Same rule as carranza1915, other start letters. targets/carranza1916/key.tsv."
+   "note": "Numbers 01-26, 27-52, 53-78 and 79-99 with 00 (= 100) each run through the alphabet from their own start letter (B, Z, B, K); fitted to the 2 May telegram alone and tested once on the 4 May addendum. Same rule as carranza1915, other start letters. targets/carranza1916/key.tsv. Applied unchanged to 34 further telegrams of 28 April to 10 May."
   },
   {
    "id": "k-castro1916",
@@ -7093,7 +7093,7 @@
    "kind": "rebuilt here",
    "by": "impossiblebearclaw with Gemini agents",
    "year": 1916,
-   "note": "Numbers 01-26, 27-52, 53-78 and 79-99 each run through the alphabet from their own start letter (Q, J, S, V); fitted to the first 136 groups of the 8 May telegram and tested once on the last 50. Same rule as carranza1915, other start letters. targets/gonzalez1916/key.tsv."
+   "note": "Numbers 01-26, 27-52, 53-78 and 79-99 each run through the alphabet from their own start letter (Q, J, S, V); fitted to the first 136 groups of the 8 May telegram and tested once on the last 50. Same rule as carranza1915, other start letters. targets/gonzalez1916/key.tsv. Applied unchanged to three further telegrams (5524, 5766, 5772)."
   },
   {
    "id": "k-millan1916",
@@ -7507,6 +7507,319 @@
    "by": "cyphersolver",
    "year": 1577,
    "note": "Sign-by-sign substitution rebuilt from Scott's (2017) photographs of SP 53/10/99, with Boyd's printed decipherment (Calendar of State Papers, Scotland, V, no. 282, 1907) consulted for doubtful letters and references; see targets/morganpercy1577/NOTES.md."
+  },
+  {
+   "id": "k-myer1868",
+   "label": "Myer's signal codes (General Service Code and four-element alphabet)",
+   "kind": "contemporary key",
+   "by": "Albert J. Myer",
+   "year": 1868,
+   "note": "A Manual of Signals (1868), pp. 68 and 107; a published code, not a secret key."
+  },
+  {
+   "id": "k-figaro1900-carta",
+   "label": "Portuguese numeric notices, Le Figaro 1900: 14 numbers for letters (1 = c, 2 = n, 7 = a, 9 = e, 23 = l ...)",
+   "kind": "scholar's key",
+   "by": "Daniel Navarro Leiva",
+   "year": 1900,
+   "found": 2026,
+   "note": "Published 10 Dec 2026 in Dani-Navarr0/Ciphers; David Oranchak recovered the same key independently."
+  },
+  {
+   "id": "k-muller-42b",
+   "label": "Didier Müller's table 42b [2120] (Le Figaro archive): digits and letters for letters (0 = l, 7 = a, f = t ...)",
+   "kind": "scholar's key",
+   "by": "Didier Müller",
+   "year": 1884,
+   "note": "Published at apprendre-en-ligne.net/crypto/Figaro/codes.php; the folder also calls its full form 42bis."
+  },
+  {
+   "id": "k-chicherin1919no1576",
+   "label": "Indicator 37650 column order, 6239 (26 columns)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien (with AI tools)",
+   "year": 1919,
+   "note": "Recovered from the ciphertext with a gap-aware search derived from the Stomoniakov solver, no crib. targets/chicherin1919no1576/key.json."
+  },
+  {
+   "id": "k-chicherin1920no53",
+   "label": "Chicherin dispatch 53 column order, 6242 (27 columns)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien (with AI tools)",
+   "year": 1920,
+   "note": "Recovered from the ciphertext with a column search derived from the Stomoniakov solver, no crib. targets/chicherin1920no53/key.json."
+  },
+  {
+   "id": "k-kopp1920no551",
+   "label": "Kopp SALAMBO 551 column order (22 columns)",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling (with AI agents)",
+   "year": 1920,
+   "note": "Recovered from the ciphertext with a ragged-column search and Russian four-gram model, no crib. targets/kopp1920no551/key.json."
+  },
+  {
+   "id": "k-violet1920no658",
+   "label": "VIOLET 658 column order (17 columns)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien (with AI tools)",
+   "year": 1920,
+   "note": "Recovered from the ciphertext by simulated annealing with a Russian language model, no crib. targets/violet1920no658/key.json."
+  },
+  {
+   "id": "k-kopp1920no534",
+   "label": "Column order of Kopp's radiogram 534, 1920 (25 columns)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien with AI tools",
+   "year": 1920,
+   "note": "Recovered from the typed reception without a crib and applied unchanged to the handwritten one; targets/kopp1920no534/key.json."
+  },
+  {
+   "id": "k-kopp1920no577",
+   "label": "Column order of Kopp's radiogram 577, 1920 (19 columns)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien with AI tools",
+   "year": 1920,
+   "note": "Recovered from the ciphertext alone with a gap-aware search; targets/kopp1920no577/key.json."
+  },
+  {
+   "id": "k-violet1921no953",
+   "label": "VIOLET 82640 column order, radiogram 953 (24 columns)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien (with AI tools)",
+   "year": 1921,
+   "note": "Recovered from the ciphertext by simulated annealing, no crib. targets/violet1921no953/key.json."
+  },
+  {
+   "id": "k-sirius1921",
+   "label": "SIRIUS digit-pair table and column orders (20 and 19 columns)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien (with AI tools)",
+   "year": 1921,
+   "note": "Recovered from the ciphertext, no period key. targets/sirius1921/key.tsv and orders.json."
+  },
+  {
+   "id": "k-epstein-ml-4100",
+   "label": "Andrew Epstein's five-column route for the M.L. notices (Müller 4100 ML)",
+   "kind": "scholar's key",
+   "by": "Andrew Epstein",
+   "year": 1894,
+   "note": "Rows of five, no padding, taken down the columns from the left; published for Le Figaro notices of 22 and 29 July and 5 August 1894."
+  },
+  {
+   "id": "k-lejournal1899vb",
+   "label": "V. B. number alphabet (Le Journal, November 1899): 19 numbers for letters",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien",
+   "year": 1899,
+   "note": "Rebuilt from the clear French of the 25 November notice; the four numbers of an 18 November notice agree."
+  },
+  {
+   "id": "k-alzey1900",
+   "label": "Family postcards, c. 1900: digits and letter-like signs, two dots for ch (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling with AI agents",
+   "year": 1900,
+   "note": "Inferred from the rose card of 1 September 1900 and applied unchanged to the Alzey card; targets/alzey1900/key.tsv."
+  },
+  {
+   "id": "k-villarreal1920",
+   "label": "Villarreal-Obregón telegram, 28 July 1920: four-row digit table COEN (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien with OpenAI Codex and Anthropic Claude",
+   "year": 1920,
+   "note": "Four alphabets of two-digit signs, 01-26 from C, 27-52 from O, 53-78 from E, 79-00 from N, 00 = i; fitted by exhaustive search of row starts. targets/villarreal1920/key.tsv."
+  },
+  {
+   "id": "k-zertuche1920",
+   "label": "Zertuche-Obregón telegrams, June-July 1920: four-row digit table DTOR (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien with OpenAI Codex and Anthropic Claude",
+   "year": 1920,
+   "note": "Four alphabets of two-digit signs, 01-26 from D, 27-52 from T, 53-78 from O, 79-99 from R; 00 has no value; fitted on telegram 5508 and applied to 5509. targets/zertuche1920/key.tsv."
+  },
+  {
+   "id": "k-estrada1916",
+   "label": "Estrada 1916: four-row digit table, \"Clave Dieguez\" (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien with OpenAI Codex and Anthropic Claude",
+   "year": 1916,
+   "note": "Four alphabets of two-digit signs, 01-26 from R, 27-52 from D, 53-78 from T, 79-99 from U; 00 has no value. The telegram names its key \"Clave Dieguez\". targets/estrada1916/key.tsv."
+  },
+  {
+   "id": "k-murguia1916",
+   "label": "Obregon and Murguia 1916: four-row digit table (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien with OpenAI Codex and Anthropic Claude",
+   "year": 1916,
+   "note": "Four alphabets of two-digit signs, 01-26 from O, 27-52 from H, 53-78 from Q, 79-00 from T; 00 is the 100th sign. targets/murguia1916/key.tsv."
+  },
+  {
+   "id": "k-finerus",
+   "label": "Finérus family substitution (working reconstruction)",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling (with AI agents)",
+   "year": null,
+   "note": "Recovered from the ciphertext alone; alphabet reconstructed editorially. targets/finerus/key.tsv."
+  },
+  {
+   "id": "k-peter1721",
+   "label": "Peter I to Golovkin, letter substitution of 1721",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling (with AI agents)",
+   "year": 1721,
+   "note": "Recovered from the ciphertext alone. targets/peter1721/key.tsv."
+  },
+  {
+   "id": "k-shafirov-tables",
+   "label": "Shafirov cipher tables (published by T. A. Bazarova)",
+   "kind": "contemporary key",
+   "year": null,
+   "note": "Two tables; neither fits the 1721 letter."
+  },
+  {
+   "id": "k-golovkin-holland",
+   "label": "Key headed for Alexander Golovkin in Holland (reproduced by T. A. Soboleva)",
+   "kind": "contemporary key",
+   "year": null,
+   "note": "Needs two-digit groups; does not fit the 1721 letter."
+  },
+  {
+   "id": "k-hcp1199-a1z25",
+   "label": "Number alphabet 1 = A to 25 = Z, I and J sharing 9, as applied by Eugen Antal to the December 1903 Neumühlen postcard",
+   "kind": "scholar's key",
+   "by": "Familiar alphabet; applied to HCPortal 1199 by Eugen Antal",
+   "year": 1903,
+   "found": 2026,
+   "note": "HCPortal item 1199 report, pp. 4-5 (register entry 1809)."
+  },
+  {
+   "id": "k-benedictsson1887",
+   "label": "Victoria Benedictsson's sign alphabet, two signs for D, K and T and two blind signs",
+   "kind": "contemporary key",
+   "by": "Victoria Benedictsson; presented by the family site",
+   "year": 1887,
+   "note": "victoriabenedictsson.se/VB_chiffer/Nyckel_01_400px.jpg; transcribed in targets/benedictsson1887/key-read.tsv."
+  },
+  {
+   "id": "k-klingenberg-journal1666",
+   "label": "Danish letter signs and code numbers from the glosses in Klingenberg's journal, 1665-67",
+   "kind": "rebuilt here",
+   "by": "Viktor Kvant with AI agents",
+   "year": 1666,
+   "note": "21 letter signs and 81 numbers copied from marginally glossed passages in TKUA unit 673416; targets/charisius1655/key_danish_chancery_1655_1667.tsv."
+  },
+  {
+   "id": "k-luanco-ms40",
+   "label": "Luanco's digit table for the Receptari xifrat (Barcelona Ms 40)",
+   "kind": "scholar's key",
+   "by": "José Ramón de Luanco",
+   "year": 1687,
+   "found": 1889,
+   "note": "0=s 1=a 2=e 3=i 4=o 5=u 6=l 7=m 8=n; in checked words of entry 992, 7=n and 8=m."
+  },
+  {
+   "id": "k-nenagh1921",
+   "label": "Nenagh police telegram, 16 May 1921: reciprocal alphabet from the keyword PASTURE",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling with AI agents (Claude Opus 5.5)",
+   "year": 1921,
+   "note": "Recovered from the ciphertext alone (40 of 40 restarts); the keyword PASTURE in the period layout PASTUREBCDFGH over ZYXWVQONMLKI, H for itself. targets/nenagh1921/key.tsv."
+  },
+  {
+   "id": "k-oxfords1921",
+   "label": "Oxfordshires to Killenaule, December 1921: Playfair square, keyword HALCYON",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling with AI agents (Claude Opus 5.5)",
+   "year": 1921,
+   "note": "HALCY ONBDE FGIKM PQRST UVWXZ, I=J; found by a frozen keyword search, the same square reached by keyword-free annealing. targets/oxfords1921/key.txt."
+  },
+  {
+   "id": "k-riobranco1907",
+   "label": "Rio Branco to Rui Barbosa, June 1907: five-letter Vigenère key IPOSB, restarted at every group",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling, with AI agents",
+   "year": 1907,
+   "note": "Recovered from three groups of telegram no. 2 set against the draft printed by CHDD/FUNAG (2014). targets/haia1907/key.txt."
+  },
+  {
+   "id": "k-rodriguez-frias1839",
+   "label": "Clave para la correspondencia of the B. to Frías letters, Buenos Aires, 1839, as printed by G. F. Rodríguez",
+   "kind": "scholar's key",
+   "by": "Gregorio F. Rodríguez",
+   "year": 1839,
+   "found": 1921,
+   "note": "One sign per letter, b/v and s/z alike; Contribución histórica y documental, vol. II, p. 454.",
+   "image": {
+    "src": "frias1839_key.jpg",
+    "credit": "G. F. Rodríguez, Contribución histórica y documental, vol. II (1921), p. 454, via Wikimedia Commons",
+    "caption": "The printed alphabet",
+    "page": "frias1839"
+   }
+  },
+  {
+   "id": "k-karl12-rehnskiold-1703",
+   "label": "Karl XII to Rehnskiöld letter cipher of 1703-1706, rebuilt from the deciphered letters",
+   "kind": "rebuilt here",
+   "by": "Viktor Kvant with Gemini 4",
+   "year": 1703,
+   "found": 2026,
+   "note": "Letters 29-60, dots and ring for ä å ö, six three-digit name codes; A0069169 images 0257-0299."
+  },
+  {
+   "id": "k-orlyk-latin-1713",
+   "label": "Orlyk's Latin syllable nomenclator, rebuilt from the glossed letters of 1713-1714",
+   "kind": "scholar's key",
+   "by": "Viktor Kvant with AI agents",
+   "year": 1713,
+   "found": 2026,
+   "note": "Letters 36-59, syllables 103-299, names in the 400s, two null blocks; 13 values added or changed from the 1723 gloss."
+  },
+  {
+   "id": "k-arroyo1865",
+   "label": "Arroyo's 77-position route through cover text, New York, January 1865 (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien with AI tools (Google Gemini, OpenAI Codex)",
+   "year": 1865,
+   "note": "Cell positions on a 15-line layout, inferred in scan coordinates; 1-63 from the contemporary decipherment VII-3.2.107.1 of No. 4, 64-77 fitted by collating two copies of No. 3. No physical grille found. targets/arroyo1865/key.tsv."
+  },
+  {
+   "id": "k-diaz-reyes1886",
+   "label": "Clave del Sr. Presidente, Díaz-Reyes 1886: partial table (KEY_FROZEN.tsv)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien with AI tools (Google Gemini, OpenAI Codex), building on Jacob Houtrouw's pilot",
+   "year": 1886,
+   "note": "673 entries (letters, syllables, dictionary words, special groups) reconstructed from 1,682 observations on 105 related CEHM-Carso telegrams with contemporary texts. targets/diaz1886/KEY_FROZEN.tsv."
+  },
+  {
+   "id": "k-cehm-cmxv-16-1557-21",
+   "label": "Two numbered alphabets, CEHM-Carso CMXV.16.1557.1 scan 21 (González Garza papers)",
+   "kind": "archive key",
+   "year": null,
+   "note": "Typed sheet with columns I and II; for the Meléndez telegram of 1912 both columns are used together. Transcribed by Andrew Beling with AI agents."
+  },
+  {
+   "id": "k-felicista1922",
+   "label": "9×9 two-digit grid, Ochoa/Fernández/Berber letters, 1922",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien, with AI agents",
+   "year": 1922,
+   "note": "81 cells, three homophones per letter, common column order in three blocks. targets/felicista1922/key.tsv."
+  },
+  {
+   "id": "k-reyes-border1890",
+   "label": "Two-digit key of Reyes's letters to Lojero and García, 1890-91 (48 numbers)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien",
+   "year": 1890,
+   "note": "column pattern across three families of tens digits"
+  },
+  {
+   "id": "k-reyes-vega1902",
+   "label": "Block homophonic number key of Reyes to De la Vega, 1902",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien",
+   "year": 1902,
+   "note": "34 numbers valued, one code (72) open"
   }
  ],
  "links": [
@@ -12417,6 +12730,228 @@
    "target": "morganpercy1577",
    "how": "rebuilt from",
    "note": "Alphabet and person signs in SP 53/10/99, rebuilt with Boyd's 1907 decipherment to hand."
+  },
+  {
+   "key": "k-armstrong972",
+   "target": "adams1811",
+   "how": "partial",
+   "note": "the 972 table applied unchanged identifies the code (368 of 473 groups have a value, 316 agree with the decipherment of 1811); the reading itself follows that decipherment"
+  },
+  {
+   "key": "k-myer1868",
+   "target": "castle1864",
+   "how": "read unchanged",
+   "note": "39 of 39 fully visible letter groups give a letter; the 1864 stroke-to-figure assignment is inferred"
+  },
+  {
+   "key": "k-figaro1900-carta",
+   "target": "figaro1900carta",
+   "how": "read unchanged",
+   "note": "10 of 10 cipher words of both notices"
+  },
+  {
+   "key": "k-muller-42b",
+   "target": "figaro1884letters",
+   "how": "read unchanged",
+   "note": "six notices of 1884; every sign that occurs agrees with the table"
+  },
+  {
+   "key": "k-chicherin1919no1576",
+   "target": "chicherin1919no1576",
+   "how": "rebuilt from",
+   "note": "Dispatch 1576 (6239). Recovered from the ciphertext by a solver derived from the Stomoniakov one."
+  },
+  {
+   "key": "k-chicherin1920no53",
+   "target": "chicherin1920no53",
+   "how": "rebuilt from",
+   "note": "Recovered on dispatch 53 (6242) and applied unchanged to the first continuations of 75810 (10616) and radio 184 (10614)."
+  },
+  {
+   "key": "k-kopp1920no551",
+   "target": "kopp1920no551",
+   "how": "rebuilt from",
+   "note": "Fitted on this telegram, with five lost cells placed by the search."
+  },
+  {
+   "key": "k-violet1920no658",
+   "target": "violet1920no658",
+   "how": "rebuilt from",
+   "note": "Fitted on this radiogram; one lost group placed by inference."
+  },
+  {
+   "key": "k-kopp1920no534",
+   "target": "kopp1920no534",
+   "how": "rebuilt from",
+   "note": "21 of 26 cipher words exact"
+  },
+  {
+   "key": "k-kopp1920no577",
+   "target": "kopp1920no577",
+   "how": "rebuilt from",
+   "note": "24 of 35 cipher words exact; z 10.95 against 2,000 random orders"
+  },
+  {
+   "key": "k-violet1921no953",
+   "target": "violet1921no953",
+   "how": "rebuilt from",
+   "note": "Radiogram 953 (catalogue 6706)."
+  },
+  {
+   "key": "k-sirius1921",
+   "target": "sirius1921",
+   "how": "rebuilt from",
+   "note": "Table recovered on the 25 March telegram (7098) and carried to the 20 March one."
+  },
+  {
+   "key": "k-epstein-ml-4100",
+   "target": "figaro1894eet",
+   "how": "read unchanged",
+   "note": "applied unchanged to the unsigned notice of 26 August 1894"
+  },
+  {
+   "key": "k-lejournal1899vb",
+   "target": "lejournal1899vb",
+   "how": "rebuilt from",
+   "note": "recovered from the surrounding French"
+  },
+  {
+   "key": "k-alzey1900",
+   "target": "alzey1900",
+   "how": "rebuilt from",
+   "note": "Inferred from the rose card's cipher; the fixed map reads the Alzey card in part."
+  },
+  {
+   "key": "k-villarreal1920",
+   "target": "villarreal1920",
+   "how": "rebuilt from",
+   "note": "33 of 35 cipher words"
+  },
+  {
+   "key": "k-zertuche1920",
+   "target": "zertuche1920",
+   "how": "rebuilt from",
+   "note": "97 of 120 cipher words"
+  },
+  {
+   "key": "k-estrada1916",
+   "target": "estrada1916",
+   "how": "rebuilt from",
+   "note": "14 of 26 cipher words exact; the rest wrong or faint digits"
+  },
+  {
+   "key": "k-murguia1916",
+   "target": "murguia1916",
+   "how": "rebuilt from",
+   "note": "all 44 cipher words"
+  },
+  {
+   "key": "k-finerus",
+   "target": "finerus",
+   "how": "rebuilt from",
+   "note": "From the twelve-line message itself."
+  },
+  {
+   "key": "k-peter1721",
+   "target": "peter1721",
+   "how": "rebuilt from",
+   "note": "From the cipher body of the letter itself."
+  },
+  {
+   "key": "k-hcp1199-a1z25",
+   "target": "hesse-steen1902",
+   "how": "read unchanged",
+   "note": "all 16 words of the January 1902 card"
+  },
+  {
+   "key": "k-benedictsson1887",
+   "target": "benedictsson1887",
+   "how": "partial",
+   "note": "91 of 96 word groups"
+  },
+  {
+   "key": "k-klingenberg-journal1666",
+   "target": "charisius1655",
+   "how": "rebuilt from",
+   "note": "77 of 83 tokens, 32 of 38 cipher words"
+  },
+  {
+   "key": "k-luanco-ms40",
+   "target": "receptari1687",
+   "how": "adapted",
+   "note": "7 and 8 exchanged in checked words of entry 992"
+  },
+  {
+   "key": "k-nenagh1921",
+   "target": "nenagh1921",
+   "how": "rebuilt from",
+   "note": "24 of 24 words from the key (replay)"
+  },
+  {
+   "key": "k-oxfords1921",
+   "target": "oxfords1921",
+   "how": "rebuilt from",
+   "note": "58 of 62 letter pairs exact, four marked (replay)"
+  },
+  {
+   "key": "k-riobranco1907",
+   "target": "haia1907",
+   "how": "rebuilt from",
+   "note": "Training on no. 2; applied unchanged to nos. 3 and 5"
+  },
+  {
+   "key": "k-rodriguez-frias1839",
+   "target": "frias1839",
+   "how": "read unchanged",
+   "note": "8 of 10 words; also checked on six signs of the 2 July letter"
+  },
+  {
+   "key": "k-karl12-rehnskiold-1703",
+   "target": "karl12-1706-rehnskiold",
+   "how": "rebuilt from",
+   "note": "from the 1703-1704 letters in the same volume; applied to images 0325-0327"
+  },
+  {
+   "key": "k-orlyk-latin-1713",
+   "target": "orlyk1713",
+   "how": "rebuilt from",
+   "note": "from the 1713-1714 letters in R0000481; extended from the 1723 gloss"
+  },
+  {
+   "key": "k-arroyo1865",
+   "target": "arroyo1865",
+   "how": "rebuilt from",
+   "note": "279 of 292 words of No. 3"
+  },
+  {
+   "key": "k-diaz-reyes1886",
+   "target": "diaz1886",
+   "how": "rebuilt from",
+   "note": "950 read, 907 in part (52 of 61 cipher words), seven in fragments"
+  },
+  {
+   "key": "k-cehm-cmxv-16-1557-21",
+   "target": "melendez1912",
+   "how": "read unchanged",
+   "note": "both columns combined; 23 of 24 cipher words"
+  },
+  {
+   "key": "k-felicista1922",
+   "target": "felicista1922",
+   "how": "rebuilt from",
+   "note": "fitted on DCXXI.4.409.1; 104 of 122 cipher words"
+  },
+  {
+   "key": "k-reyes-border1890",
+   "target": "reyes1890",
+   "how": "rebuilt from",
+   "note": "rebuilt from the clear Spanish around the cipher in the four letters"
+  },
+  {
+   "key": "k-reyes-vega1902",
+   "target": "reyes1902",
+   "how": "rebuilt from",
+   "note": "rebuilt from the clear Spanish around the cipher in the letter"
   }
  ],
  "sources": [
@@ -14625,6 +15160,106 @@
   {
    "source": "s-cyphersolver",
    "key": "k-morganpercy1577"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-chicherin1919no1576"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-chicherin1920no53"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-kopp1920no551"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-violet1920no658"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-kopp1920no534"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-kopp1920no577"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-violet1921no953"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-sirius1921"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-lejournal1899vb"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-alzey1900"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-villarreal1920"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-zertuche1920"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-estrada1916"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-murguia1916"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-finerus"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-peter1721"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-klingenberg-journal1666"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-nenagh1921"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-oxfords1921"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-riobranco1907"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-arroyo1865"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-diaz-reyes1886"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-felicista1922"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-reyes-border1890"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-reyes-vega1902"
   }
  ],
  "unlinked": {
@@ -16489,6 +17124,176 @@
    "key": "k-gowna1920",
    "target": "aerial1921",
    "note": "the keyword INTERVAL of the Gowna table was among the six keywords tried in both G.H.Q. set-ups and gives no English (NOTES, known-keys)"
+  },
+  {
+   "key": "k-jqa1385",
+   "target": "adams1811",
+   "note": "Adams's despatch code (the = 1385): 30 of 313 agree, shuffle level"
+  },
+  {
+   "key": "k-chicherin1919no1499",
+   "target": "chicherin1919no1576",
+   "note": "width 22; the NOTES record that the orders of dispatches 1499 and 1586 have other widths, so they cannot read this width-26 grid"
+  },
+  {
+   "key": "k-chicherin1919no1586",
+   "target": "chicherin1919no1576",
+   "note": "width 20; the NOTES record that the orders of dispatches 1499 and 1586 have other widths, so they cannot read this width-26 grid"
+  },
+  {
+   "key": "k-rossia1920-6243",
+   "target": "chicherin1920no53",
+   "note": "the NOTES record that the 27-column order differs from the other orders in the ROSSIA target"
+  },
+  {
+   "key": "k-rossia1920-6245",
+   "target": "chicherin1920no53",
+   "note": "the NOTES record that the 27-column order differs from the other orders in the ROSSIA target"
+  },
+  {
+   "key": "k-rossia1920-6217",
+   "target": "chicherin1920no53",
+   "note": "the NOTES record that the 27-column order differs from the other orders in the ROSSIA target"
+  },
+  {
+   "key": "k-rossia1920-6284",
+   "target": "chicherin1920no53",
+   "note": "the NOTES record that the 27-column order differs from the other orders in the ROSSIA target"
+  },
+  {
+   "key": "k-kopp1920",
+   "target": "kopp1920no551",
+   "note": "The three published SALAMBO orders (27, 31, 23 columns) on four versions of the body: all twelve tests missed."
+  },
+  {
+   "key": "k-kopp1920",
+   "target": "kopp1920no534",
+   "note": "the 25-column order differs from the 27, 31 and 23 column SALAMBO orders"
+  },
+  {
+   "key": "k-kopp1920",
+   "target": "kopp1920no577",
+   "note": "the SALAMBO orders of 608, 669 and 673 have other widths (27, 31, 23 against 19)"
+  },
+  {
+   "key": "k-gonzalez1916",
+   "target": "villarreal1920",
+   "note": "scored on the training signs and did not fit"
+  },
+  {
+   "key": "k-carranza1916",
+   "target": "villarreal1920",
+   "note": "scored on the training signs and did not fit"
+  },
+  {
+   "key": "k-castro1916",
+   "target": "villarreal1920",
+   "note": "scored on the training signs and did not fit"
+  },
+  {
+   "key": "k-millan1916",
+   "target": "villarreal1920",
+   "note": "scored on the training signs and did not fit"
+  },
+  {
+   "key": "k-pablogonzalez1916",
+   "target": "villarreal1920",
+   "note": "scored on the training signs and did not fit"
+  },
+  {
+   "key": "k-pesqueira1916",
+   "target": "villarreal1920",
+   "note": "scored on the training signs and did not fit"
+  },
+  {
+   "key": "k-trevino1916",
+   "target": "villarreal1920",
+   "note": "scored on the training signs and did not fit"
+  },
+  {
+   "key": "k-gonzalez1916",
+   "target": "zertuche1920",
+   "note": "scored on the training signs and did not fit"
+  },
+  {
+   "key": "k-carranza1916",
+   "target": "zertuche1920",
+   "note": "scored on the training signs and did not fit"
+  },
+  {
+   "key": "k-castro1916",
+   "target": "zertuche1920",
+   "note": "scored on the training signs and did not fit"
+  },
+  {
+   "key": "k-millan1916",
+   "target": "zertuche1920",
+   "note": "scored on the training signs and did not fit"
+  },
+  {
+   "key": "k-pablogonzalez1916",
+   "target": "zertuche1920",
+   "note": "scored on the training signs and did not fit"
+  },
+  {
+   "key": "k-pesqueira1916",
+   "target": "zertuche1920",
+   "note": "scored on the training signs and did not fit"
+  },
+  {
+   "key": "k-trevino1916",
+   "target": "zertuche1920",
+   "note": "scored on the training signs and did not fit"
+  },
+  {
+   "key": "k-shafirov-tables",
+   "target": "peter1721",
+   "note": "Both fail on the opening."
+  },
+  {
+   "key": "k-golovkin-holland",
+   "target": "peter1721",
+   "note": "Repertoire needs two-digit groups where the letter has single signs."
+  },
+  {
+   "key": "k-gowna1920",
+   "target": "nenagh1921",
+   "note": "the Gowna table's keyword INTERVAL is not this key (NOTES, known-keys)"
+  },
+  {
+   "key": "k-warministry1885",
+   "target": "diaz1886",
+   "note": "the two-digit Revueltas key cannot take these groups (NOTES, known-keys)"
+  },
+  {
+   "key": "k-cehm-cmxv-16-1557-21",
+   "target": "ornelas1914",
+   "note": "compared column by column; the Ornelas telegram was read with another sheet (scan 3)"
+  },
+  {
+   "key": "k-narvaez-argumedo",
+   "target": "felicista1922",
+   "note": "does not fit"
+  },
+  {
+   "key": "k-wellington1922b-nl",
+   "target": "felicista1922",
+   "note": "does not fit"
+  },
+  {
+   "key": "k-warministry1885",
+   "target": "reyes1890",
+   "note": "the reyes1886 key does not match"
+  },
+  {
+   "key": "k-reyes-border1890",
+   "target": "reyes1902",
+   "note": "does not match"
+  },
+  {
+   "key": "k-warministry1885",
+   "target": "reyes1902",
+   "note": "the reyes1886 key does not match"
   }
  ]
 }
