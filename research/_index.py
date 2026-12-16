@@ -52,7 +52,7 @@ OVERRIDE = {
     'verify_2026-10': 'vetting',
     'dudout_2026-10-29': 'contributed', 'dudout_sarmiento_ms2093': 'contributed', 'dudout_dorffler1773': 'contributed',
     'laurens_bourdieu_1782': 'contributed', 'wujing1044': 'contributed', 'issue_leads_2026-12-01': 'contributed', 'issue_leads_2026-12-03': 'contributed', 'issue_leads_2026-12-03_lead2253_split': 'contributed',
-    'catalogue_harvest': 'survey', 'cryptoole': 'survey', 'oldest': 'survey', 'top50': 'survey', 'mtc3': 'survey',
+    'catalogue_harvest': 'survey', 'cryptoole': 'survey', 'oldest': 'survey', 'top50': 'survey', 'schmeh_ebl': 'survey', 'mtc3': 'survey',
     'siena2308': 'survey',
     'figaro_1887_1888_polyphone': 'contributed',
     'siena2308': 'survey', 'ww1ciphers_full_cases': 'survey',

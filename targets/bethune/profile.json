@@ -352,7 +352,16 @@
    "what": "Integration check of pull request #603 (Brice Dudout). Halphen 1889 could not be reached here: HathiTrust answers 403 to a script (not got round), archive.org has no copy, the Gallica search answers with its bot check; what it prints is by the contributor's record. The two measurements (0.507 and 0.535 against a declared bar of 0.85) could not be re-run and their hashes could not be recomputed, because the declarations, scripts and reference text are not in the repository: published as failed by the declared bar, with the margin over shuffled keys (best 0.291 and 0.319) stated separately. An own first-value decoder over ct_f33_v2.txt and ct_22nov.txt puts the eight code groups fixed from the print where the quoted phrases need them, next to spelled-out words that agree (r 44 ff g, x Cm r 4 g ff = '. Prince .. mirane' for du Prince de la Mirande; g, p t a ff x 28 = 'la voie . Espagne'; 26 x, B S 28 = 'France que l l Espagne'; 70 72 = 'partant vous'). On the Gallica image of f. 46r (canvas 99) the clear words read 'et pareillement' (l. 10) and 'que Je veux' (l. 24) as the print is quoted, and l. 4 reads 'que des com.ns que Je vous ay faict': reading_22nov.md corrected in these three places from the image. f. 31v (canvas 70) is dated 'le ix.me jour de Novembre': the leaf map's 8 Nov corrected to 9 Nov. Outcome kept at read in part: the printed text of the 9 and 22 Nov letters is not in the repository, the strict share the cipher alone confirms is 0.37 of the printed words on both letters (130 of 353; 136 of 371, the contributor's count), and bringing the text in is a workable gap.",
    "result": "partial"
   },
-  {"date": "2026-11-16", "kind": "verification", "what": "Read share recounted over cipher words only (README Conventions, 16 Nov 2026) on reading_10nov.md: the *italic* enciphered passages inside the > blockquote counted, the roman clear text left out; holes by words with the v2_score rules: 186 words, 6 holes ([que], [car autrement], [seroit …], [faites semblant]). 0.993 (measured on the commentary outside the blockquote) -> 0.968; 10 Nov stays read; class read in part unchanged (9 and 22 Nov decoded, not read).", "result": "worked"}
+  {"date": "2026-11-16", "kind": "verification", "what": "Read share recounted over cipher words only (README Conventions, 16 Nov 2026) on reading_10nov.md: the *italic* enciphered passages inside the > blockquote counted, the roman clear text left out; holes by words with the v2_score rules: 186 words, 6 holes ([que], [car autrement], [seroit …], [faites semblant]). 0.993 (measured on the commentary outside the blockquote) -> 0.968; 10 Nov stays read; class read in part unchanged (9 and 22 Nov decoded, not read).", "result": "worked"},
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Issue #2386: f. 33r lines 4-8 of ct_f33_v2.txt compared with key.tsv and the later notes; no key value changes. Proposals: L04 66 s, q ff e 71 for 66 5, q ff v 71; L05 and L07 dotted forms labelled e: and t:; L06 ff: left unvalued. Crops of L04 and of the L19 comparison on the Gallica IIIF image (15 Dec 2026, one AI reader): the L19 sequence s, x ff 71 is visible, the L04 crop too small to decide. Held as proposals; ct_f33_v2.txt, key and counts unchanged (issue #2386, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader)",
+   "result": "partial"
+  }
  ],
  "outcome": {
   "validation": {
@@ -436,6 +445,13 @@
     "note": "f. 53r cipher lines transcribed and aligned with their verbatim gloss: 72 = vous, standalone 6 = Sa Sainteté, 66 = sa (pull request #597)",
     "date": "2026-11-14",
     "source": "targets/bethune/f53r_alignment.md"
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "note": "with Gemini (transcription) and OpenAI Codex (image check) as AI tools under his direction, all model work internal; he reports having reviewed the check: lines 4-8 of f. 33r compared with ct_f33_v2.txt and the key; proposed 66 s, q ff e 71 on L04 and unvalued dotted shapes on L05-L07; no key values changed",
+    "date": "2026-12-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2386"
    }
   ],
   "texts": [

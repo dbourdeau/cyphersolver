@@ -166,6 +166,15 @@
     "key matching"
    ],
    "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "All 20 printed figures compared with figures.txt: figures reproduced here, and each 1680 number equals the printed figure minus 7; his elements column not recounted against key_shifted.tsv; the printed leaf was not opened; no change (issue #2364, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -215,6 +224,13 @@
     "role": "solution",
     "note": "found that the 1678 figures are the 1680 numbers plus 7 and checked it (glosses on the page images, controls), working with Claude (Anthropic); PR #526",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/526"
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: 20 printed figures compared with figures.txt; no change",
+    "date": "2026-12-15",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2364"
    }
   ],
   "notes": "Key identified by Malcolm McBratney (PR #526): Tomokiyo's reconstruction of Ormond-Longford Cipher 1 (1680) with every number 7 higher. Read in part: 10/20 figures (50%) carry a gloss-attested value; 5 interpolated or context values and 5 figures without a value are holes. 'but it seems to Ormond not credible' reads; the first run reads only in part. Not a new break of the key.",

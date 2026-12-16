@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="A visible coded passage in the historical personal column. An unread cipher of 1884-01-19, with instructions for an AI agent.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"The Unsolved Catalogue","item":"https://cyphersolver.com/catalogue.html"},{"@type":"ListItem","position":3,"name":"No. 7237","item":"https://cyphersolver.com/solve/7237.html"}]}</script>
-<link rel="stylesheet" href="style.css?v=e87c2cd6">
+<link rel="stylesheet" href="style.css?v=5702de86">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -90,19 +90,21 @@ THE CIPHER
     - Müller index: https://www.apprendre-en-ligne.net/crypto/Figaro/index.php
 
 WHAT IS KNOWN
-  Status: Printed facsimile inspected and indexed as unresolved. No exact published reading located.
+  Known so far (checked 14 Dec 2026): Read in part from existing decipherment (targets/figaro1884letters): Reinhard (aureleindicia, dechiffrements/CATALOGUE.md at 06406c39, line 352, partial, IMPN open) and Daniel Navarro Leiva (Solved/Le Figaro/1881-1887 one writer, 6 Dec 2026, full reading) read it with table 42bis; David Oranchak transcribed it and re-derived the table independently (issue #2307). Reading: [Imprudent] to write. Love all the same. I write daily. Pack next week. 8 of 11 cipher words; holes: impn, wr, wr.
+  History and prior art: Printed facsimile inspected and indexed as unresolved.
   Outcome so far: not yet attempted by the project
   Check first: Preserve the printed groups and punctuation. Compare other notices with the same heading before assigning a key.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/figaro1884letters/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/figaro1884letters/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/figaro1884letters/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -142,7 +144,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/figaro1884letters/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+7237&amp;target=catalogue+7237
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -158,12 +160,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> Starts 58bc he orj6 and finishes h66d. (https://www.apprendre-en-ligne.net/crypto/Figaro/1884/18840119-U.jpg; checked 2026-12-09 by Codex archival research) <a href="https://www.apprendre-en-ligne.net/crypto/Figaro/1884/18840119-U.jpg" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 14 Dec 2026</span> Read in part from existing decipherment (targets/figaro1884letters): Reinhard (aureleindicia, dechiffrements/CATALOGUE.md at 06406c39, line 352, partial, IMPN open) and Daniel Navarro Leiva (Solved/Le Figaro/1881-1887 one writer, 6 Dec 2026, full reading) read it with table 42bis; David Oranchak transcribed it and re-derived the table independently (issue #2307). Reading: [Imprudent] to write. Love all the same. I write daily. Pack next week. 8 of 11 cipher words; holes: impn, wr, wr.</p>
 
-
-<p><b>Status and prior art.</b> Printed facsimile inspected and indexed as unresolved. No exact published reading located.</p>
+<p><b>History and prior art.</b> Printed facsimile inspected and indexed as unresolved.</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project.</p>
 <p><b>Check first.</b> Preserve the printed groups and punctuation. Compare other notices with the same heading before assigning a key.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/figaro1884letters/NOTES.md" rel="noopener">targets/figaro1884letters/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/figaro1884letters" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -186,7 +188,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=154741a5"></script>
-<script src="site.js?v=e87c2cd6"></script>
+<script src="catalogue-data.js?v=d778240a"></script>
+<script src="site.js?v=5702de86"></script>
 </body>
 </html>

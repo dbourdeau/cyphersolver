@@ -50,40 +50,6 @@ export async function gallery(){
   refresh()
 }
 
-function sky(data){
-  const chart=make('section','x-sky',`<div class="x-skyhead"><span class="x-cap">The collection · by century</span><select aria-label="Filter discoveries by century"><option value="">All centuries</option></select></div><div class="x-field"></div><a class="x-starlink"></a>`)
-  const field=$('.x-field',chart), link=$('a',chart), select=$('select',chart)
-  const records=Object.entries(data.pages).filter(([,p])=>p.y && p.method && p.method!=='notsolved').sort((a,b)=>a[1].y-b[1].y)
-  for(const c of new Set(records.map(([,p])=>Math.floor(p.y/100))))select.add(new Option(c+'00s',c))
-  function draw(){
-    const pool=records.filter(([,p])=>!select.value||Math.floor(p.y/100)===+select.value)
-    field.replaceChildren()
-    const count=Math.min(pool.length,innerWidth<650?27:64)
-    const nodes=[]
-    const points=[]
-    for(let i=0;i<count;i++){
-      const [key,p]=pool[Math.floor(i*pool.length/count)]
-      const star=make('button','x-star')
-      star.setAttribute('aria-label',p.y+' · '+p.title)
-      const x=4+92*(i+.5)/count,y=12+76*((i*0.618034+(p.y%7)/55)%1)
-      points.push([x,y])
-      star.style.cssText=`left:${x}%;top:${y}%;--size:${i%5+4}px`
-      star.onfocus=star.onpointerenter=star.onclick=()=>{
-        for(const n of nodes)n.classList.toggle('x-lit',n===star)
-        link.href=key+'.html'
-        link.innerHTML=`${picture(data,key)}<span><small class="x-cap">${p.y}  ·  Open discovery ↗</small>${esc(p.title)}</span>`
-      }
-      nodes.push(star)
-      field.append(star)
-    }
-    field.insertAdjacentHTML('afterbegin',`<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${points.slice(4).map(([x,y],i)=>`<path d="M${x},${y} L${points[i+(i%2?-1:1)].join(',')}" vector-effect="non-scaling-stroke"/>`).join('')}</svg>`)
-    nodes[Math.floor(count/2)]?.click()
-  }
-  select.onchange=draw
-  draw()
-  return chart
-}
-
 export async function home(){
   const data=await collection()
   const featured=$('.cards.featured')
@@ -95,14 +61,13 @@ export async function home(){
     const a=$('a',row)
     if(!$('.fth',row)&&a)row.prepend(make('span','fth x-mini',picture(data,slug(a.href))))
   }
-  $('#scoreboard h2')?.after(sky(data))
   const board=$('.homeboard .lboard')
   if(board){
     const podium=make('div','x-podium')
     all('tbody tr',board).slice(0,3).forEach((tr,i)=>{
       const a=$('.who a',tr)
       if(!a)return
-      podium.insertAdjacentHTML('beforeend',`<a href="${esc(a.href)}"><small class="x-cap">Rank 0${i+1}</small>${esc(a.textContent)}<b>${esc(tr.cells[2].textContent)} targets</b></a>`)
+      podium.insertAdjacentHTML('beforeend',`<a href="${esc(a.href)}"><small class="x-cap">Rank 0${i+1}</small>${esc(a.textContent)}<b>${esc(tr.cells[2].textContent)} points</b></a>`)
     })
     board.parentNode.before(podium)
   }

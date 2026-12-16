@@ -1,0 +1,25 @@
+{
+ "sheet": "CL2",
+ "reader": 1,
+ "raw": "CHECK CL2 (reader 1) | 1=aussy; 2=des; 3=Can't tell",
+ "items": {
+  "d2_aussy": {
+   "answer": "aussy",
+   "expected": "aussy",
+   "kind": "control",
+   "match": true
+  },
+  "d1_des": {
+   "answer": "des",
+   "expected": "des",
+   "kind": "test",
+   "match": true
+  },
+  "d2_ret": {
+   "answer": "Can't tell",
+   "expected": "retirent",
+   "kind": "control",
+   "match": false
+  }
+ }
+}

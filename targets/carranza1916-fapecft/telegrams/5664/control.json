@@ -1,0 +1,102 @@
+{
+ "name": "5664",
+ "method": "OCR screen",
+ "item": 502,
+ "pages": "73",
+ "source_pdf_sha256": "8322b7494c5ff0a3d74c4938844b2755c6609ecdb7dc3c3e3cf661b1ae37b3a3",
+ "signs": 63,
+ "train": 34,
+ "reserve": 29,
+ "choice_models": [
+  [
+   "BZBK",
+   true
+  ],
+  [
+   "BZBK",
+   false
+  ]
+ ],
+ "known_train_reserve": {
+  "QJSV": [
+   -3.7309598677298603,
+   -4.195475027478975
+  ],
+  "BZBK": [
+   -2.0165020166074528,
+   -2.582606219012162
+  ],
+  "UTLH": [
+   -3.895307109636419,
+   -4.598877257314221
+  ],
+  "ZFLH": [
+   -4.233259285197539,
+   -4.103047227037364
+  ],
+  "JKGM": [
+   -4.258787558359258,
+   -4.3722015948131165
+  ],
+  "CEED": [
+   -4.471167907995336,
+   -4.42330120760819
+  ],
+  "RBHD": [
+   -4.444756914587582,
+   -4.079807269162145
+  ]
+ },
+ "native_heads": "BZBK",
+ "native_zero": false,
+ "runner_margin_nats": 3.806112289428711,
+ "target": {
+  "observed": [
+   -2.582606219012162,
+   -2.582606219012162
+  ],
+  "exceedances": [
+   0,
+   0
+  ],
+  "choice_adjusted_ge": 0,
+  "null_max": -3.024170298000862,
+  "null_mean": -3.5578564962162713,
+  "shuffles": 199
+ },
+ "plant": {
+  "heads": "ZWPU",
+  "zero": false,
+  "margin": 10.359630584716797,
+  "correct": 29,
+  "legible": 29,
+  "null": {
+   "observed": [
+    -2.0742687192456475
+   ],
+   "exceedances": [
+    0
+   ],
+   "choice_adjusted_ge": 0,
+   "null_max": -2.5315219163894653,
+   "null_mean": -3.3117148930646167,
+   "shuffles": 199
+  }
+ },
+ "literal_by_model": {
+  "BZBK+": [
+   "ymehablaba",
+   "entusiasmo",
+   "ectividaddesus",
+   "comomexicbnomesentimortif",
+   "cado"
+  ],
+  "BZBK-": [
+   "ymehablaba",
+   "entusiasmo",
+   "ectividaddesus",
+   "comomexicbnomesentimortif",
+   "cado"
+  ]
+ }
+}
