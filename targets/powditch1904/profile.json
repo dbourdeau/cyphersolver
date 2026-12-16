@@ -178,7 +178,8 @@
         "summary": "Sid thanks Hilda for a postcard, says she would like the place and asks for another card soon.",
         "read_share": 0.875,
         "cipher_words": 24,
-        "holes": 3
+        "holes": 3,
+        "reading_review": {"grade": "B", "by": "PR review of #2042 (AI agent, for the maintainers); not a person", "reader_kind": "model", "independent": true, "date": "2026-12-16", "note": "Read decryption.txt against reading.md: plain English holiday postcard (Dear Hilda ... such a pretty place ... Love, Sid) with three bracketed single letters. Reran replay.py (21/24 words, 3 holes), docs/_replay.py --check and docs/_validate.py (too short: 73 of 80 letters, so no statistical support either way). Five of the values came from Pavuk's attempt and are disclosed. Identification of Hilda and Sid rests on the 1901 Southwold census transcription. Scans not opened."}
       }
     ]
   }
