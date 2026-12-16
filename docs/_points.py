@@ -6,7 +6,8 @@ A solution credit is worth
 
   method        outcome.method: ciphertext-only counts most, a reading taken from an existing decipherment least
   completeness  1 when the target is read (class "read", or fraction_read >= 0.95); a partial reading earns
-                PARTIAL x fraction_read, so a full solve is worth four times a partial one at the same share and more
+                fraction_read ** PARTIAL_EXP of it (15 Dec 2026: a scale on the share read, steepest near the bottom, so
+                90% read earns 0.81 of a full solve, 50% earns 0.25, 20% earns 0.04)
   rank          2 ** (score - 3), the target's SOLVED_RANKING composite (_ranking.py); a target with no ranked row takes
                 DEFAULT_SCORE for its method
 
@@ -22,7 +23,8 @@ import _ranking as RK
 BASE = 10_000
 METHOD = {M.CT: 3.0, M.ADJ_PT: 2.0, M.EXT_PT: 2.0, M.EXT_KEY: 1.25, M.KNOWN: 0.75, M.DECIPH: 0.25}
 DEFAULT_SCORE = {M.CT: 3.4, M.ADJ_PT: 3.1, M.EXT_PT: 3.1, M.EXT_KEY: 2.9, M.KNOWN: 2.6, M.DECIPH: 2.2}
-PARTIAL = 0.25
+PARTIAL_EXP = 2
+PARTIAL_UNMEASURED = 0.5       # share assumed when a partial reading has no fraction_read
 READ_BAR = 0.95
 RESOLVE = 0.25
 NEW_WITH_SOLUTION_BONUS = 1_500
@@ -58,7 +60,7 @@ def solve_value(folder, p):
     full = is_full(p)
     fr = o.get('fraction_read')
     if full: comp = 1.0
-    elif o.get('class') == 'read in part': comp = PARTIAL * (fr if isinstance(fr, (int, float)) else 0.5)
+    elif o.get('class') == 'read in part': comp = min(1.0, fr if isinstance(fr, (int, float)) else PARTIAL_UNMEASURED) ** PARTIAL_EXP
     else: comp = 0.0                    # key obtained, text not read
     sc = scores().get(folder)
     s = sc if sc is not None else DEFAULT_SCORE[m]
@@ -98,7 +100,7 @@ LABEL = {M.CT: 'ciphertext-only', M.ADJ_PT: 'adjacent plaintext', M.EXT_PT: 'ext
          M.EXT_KEY: 'matched with an outside key', M.KNOWN: 'known key', M.DECIPH: 'existing decipherment'}
 EXPLAIN = (f'A full solve earns {BASE:,} points times its method (ciphertext-only &times;{METHOD[M.CT]:g}) times its ranking score '
            f'(&times;2 for each point above 3 on the <a href="https://github.com/dbourdeau/cyphersolver/blob/main/SOLVED_RANKING.md">solved ranking</a>); '
-           f'a partial one earns {PARTIAL:g} of that times the share read. Checks, new ciphers and other credits add a fixed amount.')
+           f'a partial one earns a share that scales with how much is read (the share read squared: 90% read earns 81%). Checks, new ciphers and other credits add a fixed amount.')
 
 
 def breakdown_html(pr, link, n=10):
@@ -121,10 +123,11 @@ def rules_html():
         ('New cipher, on top of its solution', NEW_WITH_SOLUTION_BONUS), ('Key correction', FLAT['key corrected']),
         ('Transcription', FLAT['transcription']), ('Identification of a sender or date', FLAT['identification']), ('Pointer to a source', FLAT['pointer'])))
     ex = BASE * METHOD[M.CT] * 2 ** (4.0 - 3)
+    partial_ex = ', '.join(f'{int(f * 100)}% read earns &times;{f ** PARTIAL_EXP:.2f}' for f in (0.9, 0.75, 0.5, 0.2))
     return f'''<p>The leaderboard is ranked by points. A solution is worth <b>{BASE:,} &times; method &times; completeness &times; rank</b>:</p>
 <ul>
 <li><b>Method</b>, how the text was obtained (<a href="glossary.html">the methods</a>): recovering the key from the ciphertext alone counts most.</li>
-<li><b>Completeness</b>: &times;1 when the target is read (95% of it reads as sense); a partial reading earns &times;{PARTIAL:g} times the share read, so a full solve is worth at least four times a partial one.</li>
+<li><b>Completeness</b>: &times;1 when the target is read (95% of it reads as sense); a partial reading earns a scale on the share read, the share squared: {partial_ex}.</li>
 <li><b>Rank</b>: &times;2<sup>score&nbsp;&minus;&nbsp;3</sup>, from the target&rsquo;s composite score (1&ndash;5) on the <a href="https://github.com/dbourdeau/cyphersolver/blob/main/SOLVED_RANKING.md">solved ranking</a>, which weighs difficulty, historical weight, novelty, research, profile and verification. A 4.0 doubles the points, a 2.0 halves them. A target not yet on the ranking takes the default score for its method.</li>
 </ul>
 <p>So a full ciphertext-only solve scored 4.0 is worth {fmt(ex)} points. A solution counts in full on a result the person authored; a later independent re-solve of something already solved earns {RESOLVE:g} of it.</p>
