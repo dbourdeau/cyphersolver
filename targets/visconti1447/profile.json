@@ -71,7 +71,8 @@
   {"date": "2026-10-28", "kind": "key from source", "technique": ["key matching"], "what": "R5324 fits f. 15 from the first words ('Per vostre lettere date a undece del presente havemo inteso ...').", "result": "worked"},
   {"date": "2026-10-28", "kind": "transcription", "what": "Deskewed and tiled the slip; transcribed 15 lines, 722 sign tokens (87 distinct), sign by sign.", "result": "worked"},
   {"date": "2026-10-28", "kind": "reading", "technique": ["contextual inference"], "what": "Deciphered with R5324: 686 of 722 tokens read (98.0% of non-null tokens). Code words not on the key copy read in context: cab = quello, ba = Conte, cel = se. The slip ends with the Duke's full title in cipher.", "result": "worked"},
-  {"date": "2026-10-28", "kind": "verification", "technique": ["plaintext matching"], "what": "Compared token by token with the clear text f. 16: 604 of 629 text tokens agree (96.0%); the rest are wording and spelling variants, so f. 16 is a parallel minute.", "result": "worked"}
+  {"date": "2026-10-28", "kind": "verification", "technique": ["plaintext matching"], "what": "Compared token by token with the clear text f. 16: 604 of 629 text tokens agree (96.0%); the rest are wording and spelling variants, so f. 16 is a parallel minute.", "result": "worked"},
+  {"date": "2026-12-15", "kind": "verification", "technique": ["manual reconstruction"], "what": "Proposals: b for the filled-bowl sign at L5.2 (value e, a crop checked here fits) and the curled sign at L5.41 as the o-row sign; fine strokes not counted as tokens; token file and counts unchanged (issue #2357, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).", "result": "partial"}
  ],
  "outcome": {
   "class": "read",
@@ -89,7 +90,8 @@
   "credits": [
    {"who": "contemporary", "role": "prior solution", "note": "clear text f. 16 on the same mount", "date": "1447"},
    {"who": "decode", "role": "key or decipherment used", "note": "key record R5324 (ASMi cart. 1597 no. 24), uploaded 2023", "date": "2023-07", "source": "https://de-crypt.org/decrypt-web/RecordsView/5324"},
-   {"who": "mazzatinti", "role": "identification", "note": "inventory entry for f. 15", "date": "1883", "source": "Mazzatinti, Inventario delle carte dell'archivio sforzesco, Archivio storico lombardo 1883"}
+   {"who": "mazzatinti", "role": "identification", "note": "inventory entry for f. 15", "date": "1883", "source": "Mazzatinti, Inventario delle carte dell'archivio sforzesco, Archivio storico lombardo 1883"},
+   {"who": "vandergalien", "role": "verification", "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: L1-L6 compared; b (= e) at L5.2 and the o-row sign at L5.41 proposed, with the fine strokes explained as not counted; a crop of L5.2 checked by the maintainer pass fits; token file, key and counts unchanged", "date": "2026-12-15", "source": "https://github.com/dbourdeau/cyphersolver/issues/2357"}
   ],
   "gaps": [
    {"item": "five signs between the date and the title, seven after the title", "blocker": "too-short"},

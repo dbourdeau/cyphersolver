@@ -140,6 +140,12 @@ unidentified. Cryptoole XX1678-1 is open. Web search on 27 Oct 2026 (the quotati
 cipher) found only the NLI catalogue records. HMC 6th Report App. p. 719 (1877) is a short descriptive list of the
 Kilkenny papers and is not expected to print the letter. It was not seen; no scan was found on IA.
 
+## Image check (issue 2364, 15 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all internal) checked all 20 figures of the printed passage (HMC Ormonde n.s. IV p. 93, Internet Archive leaf n122; the manuscript was not seen) against `figures.txt`. Reproduced here: his 20 figures equal `figures.txt` in order, and his 1680 numbers are each the printed figure minus 7 (445 to 438 and so on). His elements column (ten values supported by glosses or a parallel rendering, four interpolations, one contextual proposal, five numbers open) was not recounted against `identification/key_shifted.tsv` here, and the leaf was not opened. No key or reading change.
+
+His "human review" is his own check with AI tools, not a second independent reader.
+
 ## Remaining gaps
 
 - figures 445, 342, 726, 700, 720 (1680 numbers 438, 335, 719, 693, 713) - blocker: no-key-material; no gloss for these

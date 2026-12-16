@@ -71,6 +71,12 @@ Lasry sent his report on this item as a PDF (`lasry/report/55_francais-2999-ture
 `research/reading_audit/lasry_pdf_extract.py` into `lasry/report/`. The page shows it at the top.
 Measured: whole text 1.0 (v10_relabel.measure); deciphered passages alone 0.994. His report: 1/2 pages deciphered, 1 more in part. Outcome: read in part. He translates only the excerpt (`lasry/report/translation_excerpt.md`); no full translation.
 
+## Image check (issue 2389, 15 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all internal) compared the first six cipher-bearing rows of f. 13r with George Lasry's chart, readable text and the interlinear French. The folder holds only Lasry's excerpt for rows 2-4 (`lasry_excerpt_reading.md`); his C2-C4 reading (*ne qu'il face, ie pance que le vouloir qu'il a de se vanger des Florentins et du duc de Ferrare lui feroist faire*) agrees with it, but his table was not otherwise reproduced and the scan was not opened. He proposes two clear-text readings across the C5-C6 break, *avons* where Lasry's report has *a bons ?* and *aussi bien affaire quil* for the word left open after *aussi bien*. That is a proposal (not checked against the scan), not applied here; the proposed value of the chart signs is unchanged. No key or reading change.
+
+His "human review" is his own check with AI tools, not a second independent reader.
+
 ## Remaining gaps
 
 - f13v: 10 of 785 elements unidentified (5 unidentified signs, 2 uncertain readings); page deciphered in part - blocker: no-key-material; no value in his 46-symbol key; the interlinear plaintext does not cover them.

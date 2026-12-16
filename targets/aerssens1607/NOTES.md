@@ -125,6 +125,12 @@ stopped on the rare codes). **Independent reading by a Claude API run, not read 
 p < 5·10⁻⁵ against 20 000 shuffles; merged series 0.55), 18 rare codes sure, 15 probable, 4 hypotheses. None of
 them entered the measured table; in the reading every value that rests on them is marked `{…}`.
 
+## Image check (issue 2371, 15 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all internal) checked the first eight cipher rows of the letter of 9 March (Gallica view 112) against Brice Dudout's `dudout/transcription/a112.tsv` and `decode_table_v3.tsv`. Reproduced here: his eight literal rows equal the rows `a112 r01`-`r08` of `dudout/decryption_v4.txt` (spaces ignored; r05 carries the dash and the `[?]`). His other points (`[b/h]` kept at r03, the open sign before the 2 of *differe[?]tes* at r05, h at the end of `venus 9 8 f dcurl h` at r06, the divider before `21` at r08) are shape readings of the scan; the scan was not opened here and his count of 304 entries was not reproduced. No key or reading change.
+
+His "human review" is his own check with AI tools, not a second independent reader.
+
 ## Remaining gaps
 
 - Rare nomenclator codes (one to three attestations: 25, 27, 31, 38, 41, 47, 55, 59, 61, 62, 66, 69, 70, 71, 76-78, 85, 87, 95, 96, 98 and several overlined) are valued by context, the gloss and the alphabetical-order argument, not by the measurement - blocker: open-codes; workable with a further page or a second letter in this key.

@@ -134,6 +134,12 @@ Prior reading: none found (Hagen 1875 no edition; Anquez 1887 OCR, contributor; 
 described by S. Tomokiyo (Cryptiana, "Catalogue of Ciphers Related to Jacques Bongars in BnF fr.7125-7132", no. 29),
 who does not connect it with the Bern letter-book.
 
+## Image check (issue 2374, 15 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all internal) checked the cipher passages of both letters (Cod. B 149 (A) 451 and 452) against Brice Dudout's transcription, `names.tsv` and the table of BnF fr. 7131, f. 548. His nine rows G1-G9 agree with `names.tsv` as to status: G1, G2 and G5 open; G3 (*les Estats*) and G6 (Queen of England) by context only; G4 *Roy d'Espagne*; G7 read *br-u-n-z-vi-c* if the marks are as in the edition; G8 *Administrateur de Magdebourg*; G9 *L'Empereur*. He reads *si [G6] [hook?] veut aller* and `[4 or 7]0. mille florins` as doubtful points; those are his shape readings, and the scans (658 x 895 px) were not opened here. No key or reading change.
+
+His "human review" is his own check with AI tools, not a second independent reader.
+
 ## Remaining gaps
 - G1 (f. 360r line 1: a figure under a tilde, then digits with marks) - blocker: illegible; the marks that tell the letters apart cannot be read on the 658 x 895 px catalogue image, the only one online
 - G2 (f. 360r line 2, double cross with dots) and G5 (f. 360r line 16, 4 with a bar) - blocker: illegible; each occurs once and at this image size is not told apart from two or three table signs (candidates: Comte Palatin; Madame soeur du Roy)
