@@ -14,6 +14,15 @@ reading.md: 79 words, 77 read, 2 holes (one sign under each ink blot). Readings 
 - skrillicar (line 8): read as škridličiar, roofer (Slovak dialect from škridla, roof tile).
 - ratsej #ich sa vselsi videla (line 12): radšej bych sa všeli(čo) videla, "I'd rather see anything else"; one sign under the blot.
 
+## Transcription doubts
+- line 5, sign 7 (bol#) - read: hole; checked: enlarged image, decode, blind sheet LG3 (nothing readable under the ink blot; the reader thought it might be an upright stroke with a loop). The decode suggests i (boli), not printed.
+- line 12, sign 7 (#ich) - read: hole; checked: enlarged image, decode, blind sheet LG4 (nothing readable). The decode suggests b (bych), not printed.
+- line 9, last sign of smets - read: 6 (s) as written; checked: enlarged image, decode, blind sheet LG1 (round 6). Standard Slovak would be smetí; left as written.
+- line 13, sign in nens - read: 6 (s) as written; checked: enlarged image, decode, blind sheet LG2 (round 6). Standard Slovak neni; left as written.
+- line 6, first two signs after a - read: 44 (kk, akkurat); checked: enlarged image, blind sheet LG5 (the same sign twice).
+- 5 (i) against 3 (r): two similar signs, the flat-topped 5 and the round 3; checked: enlarged image and the decode throughout, blind sheet LG6 (check item, right).
+- accents and carons over signs - not transcribed; they agree with the Slovak words where they occur (á, ó, č, š, ž). Independent transcription: Láng's provisional sign list (2016) only, not a full transcription.
+
 ## Checks
 - replay.py and docs/_replay.py --check: reproduces, 77 of 79 words exact, 2 unread.
 - control.py: 29 of 79 words are common Slovak function words under key.tsv; 2000 random keys give mean 2.6, max 12 (z 13.0).
