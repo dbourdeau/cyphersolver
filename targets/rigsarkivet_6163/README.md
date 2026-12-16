@@ -1,6 +1,6 @@
 # Intercepted Swedish 1717 Dispatch in Baron H. G. von Müllern's 4-Digit Chancery Cipher (Catalogue #6163)
 
-**Status:** `in progress` (`read in part`: 271/419 = 64.7% pure glossed `W` tokens, 309/419 = 73.7% `W + S` with `+1` grid homophones; 352/419 = 84.0% including 31 context proposals/nulls marked honestly as holes).  
+**Status:** `decoded, not read` (key recovered from adjacent plaintext in Riksarkivet `40006088`/`40006086`: 271/419 = 64.7% pure glossed `W` tokens, 309/419 = 73.7% `W + S` with `+1` grid homophones; 67 open tokens and 31 context proposals/nulls remain holes, leaving most sentences incomplete).  
 **Cyphersolver Catalogue:** `#6163` (Class C, Sweden, 1716–1718; ArkivDigital `AID v258798.b3850`, Rigsarkivet Copenhagen Daisy `3137642`, vol. 5 bundle F).  
 **Writer / Recipient Identified:** Commission Secretary **Joachim Fredrik Preis** (The Hague, 1717) → **Baron Henrik Gustaf von Müllern** (*Eders Excellentz*), Swedish field chancery in Lund.  
 **Credits:** Transcribed, identified, reconstructed, and validated by **Viktor Kvant (ORCID 0009-0005-3886-6007)** / **Tydverk** (with AI agents). Contemporary interlinear decipherments in Riksarkivet `40006088` & `40006086` (`contemporary`, 1715–1716) supplied the key source.
@@ -32,7 +32,7 @@ Both verification runs are committed in `verification/` with DigiCert RFC 3161 t
 1. **`PROTOCOL_v1.json` (Frozen 846-code glossed `key_v1.tsv` → untouched 9 Dec blind Pass A of `#6163`, 421 groups, `metric = lex`, `min_groups = 2`, `min_word = 4`, RFC 3161 `2026-12-13T14:37:59Z`):**
    - **`coverage = 0.6295`**, **`lex score = 0.1964`** vs. 200 shuffled controls (best `0.1079`, mean `0.0469`, **`z = +9.47`**, **0/200 controls at or above**, `p <= 0.005`).
    - Reported honestly as `NOT VALIDATED` against the pre-set `0.35` bar because `min_groups = 2` excludes all 1-group whole words (`och`, `till`, `intet`, `Swerige`, `Konung`, etc.) and 37% of rare codes were unmapped in `key_v1.tsv` (including the `+1` homophones).
-2. **`PROTOCOL_v2.json`** *(set up after H1 missed; tests the key on its own sibling volume rather than on `#6163`, so the reading of `#6163` stands on the continuous Swedish decryption rather than on a passed held-out test on `#6163`)* —  (Exact same unchanged `key_v1.tsv` → untouched contemporary-glossed `40006088` images `115L` + `132L`, 44 groups, `metric = char`, RFC 3161 `2026-12-13T14:52:45Z`):**
+2. **`PROTOCOL_v2.json`** *(set up after H1 missed; tests the key on its own sibling volume rather than on `#6163`, so H2 validates the recovered key on `40006088` while `#6163` itself remains `decoded, not read`)* — (Exact same unchanged `key_v1.tsv` → untouched contemporary-glossed `40006088` images `115L` + `132L`, 44 groups, `metric = char`, RFC 3161 `2026-12-13T14:52:45Z`):
    - **`coverage = 0.8182`**, **`char score = 0.7883`** vs. 200 shuffled controls (best `0.4745`, mean `0.3173`, margin `+0.3138`, **`z = +8.91`**, **0/200 controls at or above**, bar `0.7245`) → **`VALIDATED`**!
 
 ---

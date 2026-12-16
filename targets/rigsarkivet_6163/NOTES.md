@@ -15,12 +15,14 @@
 
 ## Remaining gaps
 
-- **67 unmapped cipher tokens in `#6163` (16.0% of 419 tokens) — blocker: `workable`.** Mechanical decode with glossed `W` codes is `271/419` (`64.7%`), rising to `309/419` (`73.7%`) with structurally derived `+1` homophones (`W+S`).
-- **31 context-inferred / suspected null codes (`3000`, `4500`, `6000`, `7000`, `0009`, `8448`, `8999`, `9559`, `9988`, etc., tagged `I`) — blocker: `workable`.** Counted as holes until witnessed in glossed leaves or an archival key sheet.
-- **Missing opening and closing leaves of `#6163` (date and signature) — blocker: `needs-physical-access`.** Requires access to the adjacent frames of Rigsarkivet Daisy `3137642` vol. 5 bundle F (ArkivDigital subscription or Rigsarkivet reading room).
-- **Independent human sign check — blocker: `workable`.** No human has yet compared digits on `v258798.b3850` or `40006088` directly against the images.
+- 67 unmapped cipher tokens in `#6163` (16.0% of 419 tokens) — blocker: workable. Mechanical decode with glossed `W` codes is `271/419` (`64.7%`), rising to `309/419` (`73.7%`) with structurally derived `+1` homophones (`W+S`).
+- 31 context-inferred / suspected null codes (`3000`, `4500`, `6000`, `7000`, `0009`, `8448`, `8999`, `9559`, `9988`, etc., tagged `I`) — blocker: workable. Counted as holes until witnessed in glossed leaves or an archival key sheet.
+- Missing opening and closing leaves of `#6163` (date and signature) — blocker: needs-physical-access. Requires access to the adjacent frames of Rigsarkivet Daisy `3137642` vol. 5 bundle F (ArkivDigital subscription or Rigsarkivet reading room).
+- Independent human sign check — blocker: workable. No human has yet compared digits on `v258798.b3850` or `40006088` directly against the images.
 
 ## Escalation
 
-1. **Archive/image access for adjacent leaves & key bundle:** Inspect the preceding/following leaves of `v258798.b3850` (vol. 5 bundle F) to confirm the exact date and signature of `#6163`, and check vol. 5 bundle E (*chiffernycklar*) or additional glossed leaves of `40006088`/`40006086` and *Diplomatica Hollandica* (`SE/RA/2109/I/27/341–348`) to witness the 67 open codes and 31 `I` codes directly.
-2. **Human verification:** Spot-check a passage of `transcription_6163.txt` directly against `v258798.b3850` to record `outcome.human_check`.
+- [x] siblings: checked Riksarkivet `40006088` and `40006086` (23 glossed leaves transcribed; additional glossed leaves remain in both volumes and undigitised Preis Hollandica `SE/RA/2109/I/27/341–348`)
+- [x] clear-pages: no clear copy found in the available spread
+- [ ] archive-keys: Danish Rigsarkivet Daisy `3137642` vol. 5 bundle E (*chiffernycklar*) and adjacent frames of bundle F not yet accessed (needs ArkivDigital subscription or reading-room access)
+- [ ] human-eye: spot-check of `transcription_6163.txt` against `v258798.b3850` pending

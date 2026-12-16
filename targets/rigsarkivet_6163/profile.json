@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "ra-dk-3137642-v258798-b3850",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Rigsarkivet, Copenhagen, Tyske Kancelli, Udenrigske Afdeling, Opsnappede svenske breve fra Store Nordiske Krigs tid (Daisy 3137642), vol. 5 bundle F; ArkivDigital NAD DK/RA/301 vol. 8, image 3850 (AID v258798.b3850)",
       "date": "inferred 1717 (unsigned spread in nominal box 1716-1718; inferred from vol. 5 bundle F register entry and internal diplomatic content)",
       "year": 1717,
@@ -157,10 +157,10 @@
       "verdict": "underdetermined",
       "notes": "claimed per-occurrence score -2.25; polyphony 0.0; 110 unread tokens left out; annealer on the real text from random keys reached -1.807"
     },
-    "class": "read in part",
+    "class": "not read",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
-    "method_basis": "Key rebuilt from contemporary interlinear Swedish glosses in Riksarkivet 40006088 and 40006086 (Müllern 1715-1716). H1 on #6163 itself missed its 0.35 lex bar (0.1964, z=+9.47); H2 subsequently validated the same frozen key on two glossed pages of 40006088 (char 0.7883, z=+8.91). The reading of #6163 rests on the continuous Swedish decryption.",
+    "method_basis": "Key rebuilt from contemporary interlinear Swedish glosses in Riksarkivet 40006088 and 40006086 (Müllern 1715-1716). H1 on #6163 itself missed its 0.35 lex bar (0.1964, z=+9.47); H2 subsequently validated the same frozen key on two glossed pages of 40006088 (char 0.7883, z=+8.91). On #6163 itself, 309/419 tokens (73.7% W+S) decode mechanically, leaving holes in most sentences (8/51 clean sentences), so the text is decoded, not read.",
     "contribution": [
       "transcription",
       "key recovered",
@@ -184,7 +184,7 @@
       {
         "who": "kvant",
         "role": "solution",
-        "note": "blind dual-reader transcription of #6163, identification of Preis -> von Müllern 1717 and 40006088/40006086 sibling key, zero-padding and +1 homophone laws, dual RFC 3161 holdout tests, and partial reading, with AI agents",
+        "note": "blind dual-reader transcription of #6163, identification of Preis -> von Müllern 1717 and 40006088/40006086 sibling key, zero-padding and +1 homophone laws, dual RFC 3161 holdout tests, and mechanical decode (decoded, not read), with AI agents",
         "date": "2026-12-13"
       }
     ],
@@ -197,15 +197,9 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "sv",
-        "state": "read in part",
-        "summary": "Joachim Fredrik Preis in The Hague reports confidential Dutch talks on protecting Dutch-Swedish trade and navigation, countering the pro-English party to keep the Dutch Republic neutral, and intelligence of a plan to send a distinguished envoy to Charles XII.",
-        "read_share": 0.737,
-        "reading_review": {
-          "grade": "B",
-          "by": "Viktor Kvant (AI-assisted reading check)",
-          "date": "2026-12-15",
-          "note": "Coherent Swedish diplomatic dispatch (Preis to von Müllern, 1717, #6163), RFC 3161 holdout validated, normalized in reading.md and translated in translation.md."
-        }
+        "state": "decoded, not read",
+        "summary": "Decoded, not read (309/419 = 73.7% W+S tokens mapped mechanically; holes remain in most sentences). Decoded phrases and interspersed clear text indicate a Hague diplomatic dispatch (inferred: J. F. Preis to H. G. von Müllern, 1717) concerning Swedish-Dutch trade and navigation, keeping the Dutch Republic neutral against the pro-English faction, and intelligence of a plan to send a distinguished envoy to Charles XII.",
+        "read_share": 0.737
       }
     ],
     "key_file": [
@@ -224,6 +218,6 @@
         "detail": "Published facsimile crop omits lower lines, date, and signature; full volume is in Rigsarkivet Copenhagen (Daisy 3137642) / ArkivDigital AID v258798.b3850."
       }
     ],
-    "key_evidence": "H1 (verification/RESULT_v1.json, on #6163 itself, lex 0.1964 vs bar 0.35, z=+9.47, 0/200) did not reach its pre-registered bar (NOT VALIDATED). H2 (verification/RESULT_v2.json, set up after H1 missed, testing unchanged key_v1.tsv on two untouched contemporary-glossed pages 115L/132L of sibling volume 40006088) scored char 0.7883 vs best control 0.4745 (z=+8.91, 0/200 -> VALIDATED). The reading of #6163 itself rests on the continuous Swedish decryption (271/419 glossed W, 309/419 W+S), not on a passed held-out test on #6163."
+    "key_evidence": "H1 (verification/RESULT_v1.json, on #6163 itself, lex 0.1964 vs bar 0.35, z=+9.47, 0/200) did not reach its pre-registered bar (NOT VALIDATED). H2 (verification/RESULT_v2.json, set up after H1 missed, testing unchanged key_v1.tsv on two untouched contemporary-glossed pages 115L/132L of sibling volume 40006088) scored char 0.7883 vs best control 0.4745 (z=+8.91, 0/200 -> VALIDATED). H2 validates the recovered key on its sibling volume; on #6163 itself, 271/419 tokens decode from glossed W and 309/419 from W+S, leaving holes in most sentences (decoded, not read)."
   }
 }

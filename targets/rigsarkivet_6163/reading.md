@@ -1,6 +1,6 @@
-# Diplomatic Swedish Reading — Catalogue #6163 (`ArkivDigital AID v258798.b3850`)
+# Decoded, Not Read — Draft Swedish Normalization for Catalogue #6163 (`ArkivDigital AID v258798.b3850`)
 
-**Status:** `read in part` (`in progress`).  
+**Status:** `decoded, not read` (key recovered from adjacent plaintext in Riksarkivet `40006088`/`40006086`; 309/419 = 73.7% `W + S` tokens mapped mechanically, leaving holes in most sentences and below the 80%/95% read bar).  
 **Mechanical replay (`verify_replay.py`):** 419 four-digit cipher tokens, **0 mismatches**.  
 - **Pure `W` (strictly glossed on Riksarkivet `40006088` & `40006086`):** **271 / 419 (64.7%)**
 - **`W + S` (adding `+1` homophone pairs on the `+2` letter/syllable grid `1924–2615`):** **309 / 419 (73.7%)**
