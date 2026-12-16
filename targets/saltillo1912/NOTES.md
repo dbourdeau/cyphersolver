@@ -48,8 +48,7 @@ against the image. Images: CEHM-Carso; a write-up would use a snip of the typesc
 
 ## Transcription doubts
 
-- Passage 02, 131 (manuscript) against the typescript; passage 11, 23 (manuscript) against the typescript. read: 131 = se (intereses),
-  23 = m (iniciarcampana). checked: submitter's collation of both copies; not by us.
+- Passage 02 (131 in the manuscript, the typescript differs) and passage 11 (23 in the manuscript, the typescript differs). read: 131 = se (intereses), 23 = m (iniciarcampana). checked: image, decode, transcription; image means the typescript 2560.1-2 lines visible only (the manuscript images were not opened); the submitter collated both copies.
 
 ## Remaining gaps
 

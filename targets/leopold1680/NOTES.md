@@ -49,12 +49,12 @@ English, Spanish and German. A Huntington record that surfaced in the vetting se
 
 ## Transcription doubts
 
-Checked 7 Dec 2026 on the 1654-px scan, enlarged; no decode exists to test them against, so all stay marked.
-- 181? (line 6, group 4) - read: 181; checked: image; heavy stroke through the group, 181 or 111 possible; unresolved
-- 75? (line 11, last group) - read: 75; checked: image; struck through at the line end; unresolved
-- 45? (line 14, group 6) - read: 45; checked: image; 45 or 40; unresolved
-- 104? (line 15, group 3) - read: 104; checked: image; overwritten by the stroke; unresolved
-- 120? (line 19, group 2) - read: 120; checked: image; the middle figure is blotted; unresolved
+Checked 7 Dec 2026 on the 1654-px scan, enlarged, and against the decode of 16 Dec 2026 (`key.tsv`, `decode.py`); all five stay marked.
+- 181? (line 6, group 4) - read: 181; checked: image, decode; heavy stroke through the group, 181 or 111 possible; the key has no value for 181 and treats the group as cancelled (x); unresolved
+- 75? (line 11, last group) - read: 75; checked: image, decode; struck through at the line end; 75 = O gives MIO, which fits; unresolved
+- 45? (line 14, group 6) - read: 45; checked: image, decode; 45 or 40; 45 = Q gives QUIEN, which fits; unresolved
+- 104? (line 15, group 3) - read: 104; checked: image, decode; overwritten by the stroke; the key treats the group as cancelled (x); unresolved
+- 120? (line 19, group 2) - read: 120; checked: image, decode; the middle figure is blotted; 120 = RI fits CONCURIR; unresolved
 
 ## Remaining gaps
 
@@ -64,18 +64,14 @@ Checked 7 Dec 2026 on the 1654-px scan, enlarged; no decode exists to test them 
 
 ## Escalation
 
-The November leads below record the starting position. The [December checks](key_search.md) update the sibling, key, print and archive searches.
+The November leads record the starting position; the [December checks](key_search.md) and the key of 16 Dec 2026 update them.
 
-- Siblings: none known. RES/261/73 (lead 1600, not catalogue 1600) is a different item in the same BNE series: a
-  cipher letter of Diego Hurtado de Mendoza to Cardinal Granvelle from Rome, a century earlier, so not a sibling.
-- Known keys: Reichskanzlei numeric ciphers (Grana 1664 and 1668, in Pribram and Landwehr's Leopold-Pötting edition)
-  and the Spanish court's general cipher of the 1680s are untested candidates; no table available online.
-- Print: Auer's chapter "Die Verwendung von Chiffren in der diplomatischen Korrespondenz des Kaiserhofes im 17. und
-  18. Jahrhundert" and the Spain chapter (Navarro Bonilla, Hernández-Castro) in the same volume (Kryptologie im
-  frühneuzeitlichen Europa), not seen.
-- Archives: OeStA Spanien and AHN Estado for a key or a clear copy of this letter; not searched.
-- Structure: a syllabic or nomenclator reading of the value blocks, and the meaning of the stroke, not tried.
-- Retry: done by an outside reader (16 Dec 2026): a key for the letter, syllable and homophone series is now proposed (section above). What remains is the nomenclator series (nine codes) and the function of 224; a nomenclator sheet of the imperial court or a second letter in the same cipher would be needed (OeStA Spanien, AHN Estado; Auer chapter and Spain chapter not seen).
+- [x] siblings: none known. RES/261/73 (lead 1600, not catalogue 1600) is a different item in the same BNE series: a cipher letter of Diego Hurtado de Mendoza to Cardinal Granvelle from Rome, a century earlier, so not a sibling; the candidate Vienna sheets R1673, R1687 and R1688 (DECODE) have not been compared with the proposed key.
+- [x] clear-pages: the clear opening and closing of the letter itself carry the only plaintext ("Guarde Dios ..." fixes 37 = G, 126 = AR and supports 44); no other page of RES/261/58 is a decipherment.
+- [x] known-keys: the 1664 Grana excerpt, the Spanish general codes Cg.51/52, the Dörffler and Charles XI keys and the Balbases margins were tested and fail (11-12 Dec 2026, key_search.md, check_candidates.py); the Reichskanzlei tables of 1668 are untested (no table online).
+- [x] print: Tomokiyo habsburg.htm, the DECODE ledgers and web searches found no decipherment (4 Nov 2026); Auer's chapter and the Spain chapter (Kryptologie im fruehneuzeitlichen Europa) were not seen.
+- [x] key-rebuild: a key for the letter, syllable and homophone series was proposed by prinz-ai with GPT-6.3 Astra (16 Dec 2026, issue #2501); what remains is the nomenclator series (nine codes) and the function of 224, for which a nomenclator sheet of the imperial court or a second letter in the same cipher (OeStA Spanien, AHN Estado) would be needed.
+- [ ] retry: the five transcription doubts, position 214 and the three cancellations are not retried on the BNE image.
 
 ## 16 Dec 2026: the key of prinz-ai (issue #2501)
 

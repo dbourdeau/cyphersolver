@@ -41,20 +41,27 @@ here); no running decryption. Nothing earlier in the repository (Bentley appears
 as another text's source; `wellington1922` and `wellington1922b` are different telegrams). The review of #2186 left the cable
 unread, and catalogue 7141 recorded the structural note only (indicator FRANK, 29 groups, leading-pair collisions).
 
+## Transcription doubts
+
+- none beyond the submitter's: the four lines were transcribed by prinz-ai and agree with Jason Yao's 30 groups (#2186). read: as `transcription.txt`; checked: transcription (two independent transcriptions agree); the scan was not opened by the PR review, and the decode gives a continuous English sentence, which would break on a wrong letter in most positions.
+
 ## Remaining gaps
 
 - FRANK, the opening indicator (blocker: no-key-material; function unknown; Bentley suggests COLOC as an optional indicator on p. v).
 - KHKJE x2 -> ZYZWO and KHLKH -> ZYUZY, blank private entries of the code book (blocker: no-key-material; needs Koo's own
   code book; Fudan box 290 folder 5 is a lead, not shown to be this one).
-- The six glosses not found in the OCR text, and the page numbers, are the submitter's (workable: read pp. 8, 95, 124, 156, 161,
-  212 and 242 of the scan).
+
+Checks owed on the reading (not unread pieces): the six glosses not found in the OCR text (UGDEH, WUSEL, KAVSO, HUSVO, OFJYR,
+OKVEG) and all page numbers are the submitter's; read pp. 8, 95, 124, 156, 161, 212 and 242 of the scan of Bentley.
 
 ## Escalation
 
-- [x] known-keys: Bentley's Complete Phrase Code, 1921 printing (this reading).
-- [x] siblings: catalogue 7141's neighbours (the 20 July telegram) are not in this folder; Jason Yao's 30 groups (#2186) agree.
-- [x] print: Jin Guangyao 1999 cites the telegrams; no reading found.
-- [ ] key rebuild for the blanks: Koo papers, Fudan Tecang box 23 folder 15 (1932 telegrams) and box 290 folder 5 (code book).
+- [x] siblings: the 20 July telegram of the same exchange is not in this folder; Jason Yao's 30 groups (#2186) agree with the transcription.
+- [n/a] clear-pages: the telegram has no clear text beyond the address.
+- [x] known-keys: Bentley's Complete Phrase Code, 1921 printing (this reading); Koo's own code book (Fudan box 290 folder 5) not seen.
+- [x] print: Jin Guangyao 1999 cites the telegrams; no running reading found.
+- [n/a] key-rebuild: the three blank entries and FRANK have no value in the printed code and no text to give one.
+- [x] retry: every group re-run by script with the key (16 Dec 2026); the blanks stay blank.
 
 ## Credit
 
