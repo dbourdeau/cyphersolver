@@ -312,6 +312,15 @@
    ],
    "what": "The contributor's follow-up commit c0538294 to pull request 414 (after the integration above): his own reading review of the 1813 reading (grade A), and the reading file now marks two supplied words ([the] in [?to] [the]; marke[12] for the word that had a hole) and two reread groups ([?the] in on [?the] part, [?seas]) that the project's write-up already marked. Checked against the file and the page: no figure of the groups moves; the supplied [the] is counted like [be], so the strict count is 248 of 294 word places (0.844; was 248 of 293, 0.846).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Proposals, not checked against the scans: 137 for 127? in the Duplicate (B.4 position 102), the raised s on 971, 338 and 485 as already rereadings, 737/618; note pointing to the two published rereadings added; no file or count changed (issue #2354, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -429,6 +438,13 @@
     "note": "study photographs of the Poinsett Papers sent by the staff, among them the 29 June 1811 despatch with its interlinear decode, from which the 13 code values were taken; with thanks to the staff; images not reproduced",
     "date": "2026-11-03",
     "source": "Historical Society of Pennsylvania, Joel R. Poinsett Papers (Gilpin collection), vol. 1, folder 10"
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: both witnesses compared (123 RC and 121 Duplicate groups); 137 for 127? in the Duplicate and a raised s on 971 proposed, not checked against the scans; note on the two published rereadings (338, 485) added; no key value changed",
+    "date": "2026-12-15",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2354"
    }
   ],
   "gaps": [
