@@ -1961,6 +1961,15 @@ table.ledger .st{font-size:var(--fs-xs)}
 .lb-intro{font-size:var(--fs-ui);color:var(--ink2)}
 table.lboard td.rk{color:var(--muted);width:2rem}
 table.lboard tbody tr:nth-child(-n+3) td.rk{color:var(--gold2);font-weight:600}
+/* points (_points.py, 15 Dec 2026) */
+.ctable td.pts{font-variant-numeric:tabular-nums;white-space:nowrap;padding-left:1rem}
+.homeboard table.lboard td.who{white-space:normal;min-width:11rem}
+.ctable td.pts b{color:var(--head);font-weight:600}
+table.ptsb{max-width:34rem}
+table.ptsb tfoot th{border-top:1px solid var(--rule);text-align:left}
+table.ptsb tfoot th.n{text-align:right;font-variant-numeric:tabular-nums}
+ol.ptop{font-family:var(--ui);font-size:var(--fs-sm);padding-left:1.4rem}
+ol.ptop li{margin:.25rem 0}
 
 /* home-page sponsor band (sponsors_band in _build_site.py, data in sponsors.json); the wall on sponsors.html shares .sp */
 .spband{margin:1.2rem 0 2rem;padding:1rem 1.3rem;border:1px solid var(--rule);border-radius:var(--radius);background:var(--panel);display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.4rem}
