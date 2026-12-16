@@ -569,7 +569,8 @@
    "kind": "verification",
    "what": "Retrospective comparison of 576 assignments for 20 and 2u per letter. See ottonelli/ovals.py. No held-out score.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-15", "kind": "verification", "what": "Independent AI blind transcription and decode of c. 11r ll. 4-11 (287 signs counting the l. 9 divider) from the stitched Estense tiles (minimumnz with Gemini 4 Neon, issue 2426): all eight decoded lines identical to decryption_cc11r_1630-02-15.txt; per-line sign counts reproduced here from the transcription file. Second sign-level check of c. 11r only. No person checked the scans; scan not opened here.", "result": "worked", "technique": ["other"]}
  ],
  "outcome": {
   "class": "read in part",
@@ -647,7 +648,8 @@
     "role": "solution",
     "note": "Ottonelli cc. 4–6, numerical key and partial readings with OpenAI Codex GPT-6. May dateline and docket.",
     "date": "2026-12-13"
-   }
+   },
+   {"who": "minimumnz", "role": "verification", "note": "With Gemini 4 Neon (Medium), an AI: blind transcription and decode of c. 11r ll. 4-11 (287 signs) from the Estense IIIF scan; every sign agrees. No person checked the scans.", "date": "2026-12-15", "source": "https://github.com/dbourdeau/cyphersolver/issues/2426"}
   ],
   "gaps": [
    {
