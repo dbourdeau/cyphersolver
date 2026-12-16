@@ -44,6 +44,16 @@ f. 16, the clear text, has sat on the same mount since the letters were filed: t
 here is the key's identification (R5324 is unlabelled on DECODE) and its check against a clear text. The clear text was
 in view during the transcription (worker A calibrated the slip's sign shapes on it).
 
+## Second look at the scan (issue 2357, 15 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all model work internal; he reports having reviewed the check himself, so it is an AI-assisted check, not counted as a second human reader) compared selected groups on L1-L6 of the 15-line slip on f. 15 (canvas 17, native 7746 x 5332; 296 positions across those lines in `texts/f15_tokens.tsv`) with the published account of R5324 (`key.md`). L7-L15 and the clear copy on f. 16 were outside his check. He took the published positions for comparison and accepts the published readings; his own first pass split some compounds, joined others and recorded fine strokes separately. **Not applied; the two sign proposals were looked at here only for L5.2.**
+
+- **L5.2 (x 4280, y 1210).** A dark mass with a distinct upright on the left and a filled bowl on the right, as in an inked-in b; the table has `●` with `e[?]`. He favours `b = e`, in the continuation of *vedere*. **A crop of the line (checked here)** shows a filled bowl with an upright on its left, which fits his description; the letter is e either way, so only the sign label would change. Not changed in the token file.
+- **L5.41 (x 6560, y 1250).** `ʒ` where the table has `ꝑ` with `o[?]`, the two curves resembling L2.17 and L4.18; the o row of the key gives `ʒ`; this supports *cossi*. Not checked here.
+- **L5.4-5 (x 4470, y 1220).** He first wrote `ol` together and now sees a loop with a short stroke to the left and a distinct L; he cannot separate `6` from `ꝺ` here and keeps `n[?]` (the published comparison with f. 16 already notes *ne* against *no*).
+- **L2 after 34 (x 5990, y 1030) and after 49 (x 6840, y 1060).** A fine vertical stroke touches the arm of `4` between *fideli* and *favorevoli*, and another comes before *record-*; similar strokes occur on L3-L5, absent from the sign lists, perhaps dividers. He would not count them as tokens, and asks for a note on how the transcription treats them: the token file counts none (the 722 tokens are unchanged).
+- First-pass differences he accepts for comparison: `am` for `cim` at L1.1 and `ceb` for `cab` at L1.38 (the key notes derive `cab` from the clear copy); the second v of *favorevoli* is supplied; the dots and crossed stems before *areri* on L6 stay uncertain.
+
 ## Remaining gaps
 
 - five signs between the date and the title, and seven after the title - blocker: too-short; isolated groups with no

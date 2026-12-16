@@ -87,6 +87,26 @@ reading of every value on image 37.
 - The merge question (hopken1735 / hopken1739 / this passage) is unchanged: the code-by-code comparison of the two filed
   keys promised in round 34 is still owed by us.
 
+## Round 37 (13 Dec 2026): addendum 0381R-0382 and the img_0037 twin (PR #2192)
+
+Files: `addendum_0381/` (frozen protocols v1 and v2 with RFC 3161 stamps, the extended key, the transcription of the bare
+passage 0381R-0382 of 12/23 May 1739, its decryption, reading and translation, `verify_replay_0381.py`). Viktor Kvant, with AI agents.
+
+- **Replay.** `verify_replay_0381.py`: 120 active four-digit groups, 0 mismatches, 120 of 120 on glossed values under the
+  extended key (7 codes added and 1346 corrected from ou to lig after the holdout was measured; the frozen key_sys1_v1 is
+  main's key_sys1.tsv with v/w folding). 37 cipher words (48 counting compounds and enclitics).
+- **Holdout: NOT VALIDATED.** v2 (frozen 16:02:18 UTC, measured 3 s later): lex 0.3791 (bar 0.35), best control 0.2153, z 6.87,
+  0 of 200, but the margin bar (best control + 0.25 = 0.4653) was not reached. v1 was frozen 56 s earlier and replaced by v2
+  before it was measured. The reading rests on the extended key with archival glosses, not on a passed blind test.
+- **Readers.** The two blind transcription readers are AI sessions of one model family; their agreement on 120 groups does not
+  show that a person read the image. The maintainers' check opened 0381R (clear Swedish opening, the first run of seven groups
+  decodes to a sentence on the procedure of the King of Prussia); not all 120 groups were compared.
+- **Twin.** `img_0037` (bare) and `img_0022` (glossed in the interlinear) carry the same code lines, line for line
+  (checked on the images, 0037L L1 = 0022L L1, 0037R L1 = 0022R L1 and the following openings). Image 37 therefore has a
+  contemporary decipherment in the same volume (escalation: siblings). The H3 test stays a test of the key.
+- **Key.** 1346 is `ou` in `key_sys1.tsv` but `lig` (four glosses) in the addendum; no existing reading contains 1346. The
+  file is hash-frozen (verification/MANIFEST_v1.sha256) and was not changed here.
+
 ## Remaining gaps
 
 - Image 37 as sentences: the reading file and translation exist (PR #1841), but 8 of its 9 sentences have holes, so it is "decoded, not read" (86 of 115 words read, 74.8%) - blocker: workable; the 23 HOLE words (unattested groups) and 6 emended words, against the image and further glossed passages
@@ -98,7 +118,7 @@ reading of every value on image 37.
 
 ## Escalation
 
-- [ ] siblings: glossed duplicates of the image-37 despatch elsewhere in I/9/23 or I/9/21 not searched
+- [x] siblings: image 37 = image 22 (glossed twin, same volume), found 13 Dec (PR #2192); the other 8 bare duplicates the contributor lists are not yet compared
 - [ ] clear-pages: not checked whether a clear copy of the 1738 despatch exists
 - [x] known-keys: hopken1735, hopken1739, hopken1740 keys compared (above)
 - [ ] print: no edition of the 1738 despatches searched

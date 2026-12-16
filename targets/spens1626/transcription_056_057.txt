@@ -1,0 +1,139 @@
+# Sir James Spens to King Gustav II Adolf — 20 September 1626 (Latin with numeric cipher)
+# Primary witness: Riksarkivet R0002227_00056R ("d. 20 Sept 1626", "Suppl 4")
+# Collated witness: Riksarkivet R0002227_00057R ("20. Septembr. 626.", "Suppl 5")
+# Note: Overlapping lines between crop_056R_top.png and crop_056R_bot.png (body lines 21-24,
+#       including S56R_L11 and S56R_L12) have been deduplicated cleanly.
+# Conventions:
+#   - Only cipher-bearing lines of 056R are numbered (S56R_L01 through S56R_L16);
+#     original manuscript body-line numbers (after salutation "Serenissime Rex") are noted in comments.
+#   - Latin cleartext words on cipher-bearing lines are enclosed in {...}.
+#   - Numeric cipher groups are space-separated with commas and flanking dots stripped.
+#   - Genuinely ambiguous/overwritten numbers are marked with '?'.
+#   - Intervening cleartext-only lines are provided in "# Context" comments for continuity.
+#   - "# Witness 057R:" comments record all differences, cleartext substitutions, omissions,
+#     and clarifications in R0002227_00057R.
+
+# Heading (056R): d. 20 Sept 1626 | Suppl 4 | Salutation: Serenissime Rex
+# Heading (057R): 20. Septembr. 626. | Suppl 5 | Salutation: Ser: Rex
+
+# [056R body line 1]
+S56R_L01: {In} 17 22 34 28 46 18 25 49 {gratiam Literas commendatorias ad}
+# Witness 057R: places "gratiam" before the cipher run ("In gratiam 17 22 34 28 46 18 25 49 Literas commendatorias ad M. V. dedi, nisi"); all 8 cipher tokens identical.
+
+# Context (056R body lines 2-3):
+#   V. M.tem dedi, nisi autem veritus fuissem, quod de me recusante conqueri
+#   voluisset eius votis in hac re non respondissem, hucusq3 mea opera ab hoc
+
+# [056R body line 4]
+S56R_L02: {itinere} 58 56 19 80 66 43 23 38 {est, neq3 ante hiemem sequentem}
+# Note (056R): a heavily crossed-out 2-digit number (with comma) stands cancelled between 56 and 19.
+# Witness 057R: WRITES CLEARTEXT "retentus" in place of 056R's 8-token cipher run 58 56 19 80 66 43 23 38 ("ab hoc itinere retentus est, neq3 ante hiemem sequen-").
+
+# [056R body line 5]
+S56R_L03: 76 73 86 72 80 38 62 73 86 38 56? 67 {nisi} 293 {hoc} 296 {inci=}
+# Note (056R): token 11 ("56?") has a heavy ink overwrite/blot in the lower loop (upper hook matches 6; overwritten digit could be 56 or 58).
+# Witness 057R: WRITES CLEARTEXT "discessisset" in place of 056R's 12-token cipher run 76 73 86 72 80 38 62 73 86 38 56? 67 ("tem discessisset, nisi 293 hoc 296 incidisset"); retains identical 293 and 296.
+
+# Context (056R body line 6):
+#   disset, ad quem (cum istac sit iturus) hinc potissimum cum literis est
+
+# [056R body line 7]
+S56R_L04: {missus. Quamuis non solum} 61 32 42 52 40 55 {sed, (ni fallor)} 85 56
+# Witness 057R: all 8 cipher tokens identical ("Quamuis non solum, 61 32 42 52 40 55 sed / (ni fallor) 85 56 ...").
+
+# [056R body line 8]
+S56R_L05: 58 48 32 18 16 82 73 47 62 {etiam comperietur, tamen si V. Ma.ti}
+# Witness 057R: all 9 cipher tokens identical ("58 48 32 18 16 82 73 47 62 etiam reperietur, tamen si V. Ma.ti"); minor Latin variant "reperietur" for "comperietur".
+
+# Context (056R body lines 9-10):
+#   visum foret, quamplurimi illum facere et humaniter tractare, adeo
+#   vt perspicuè et euidenter innotescat, me interea commonefaciens, vt
+
+# [056R body line 11]
+S56R_L06: {vt. M. V.rae seruum} 37 70 18 19 16 33 43 25 71 85 {certiorem face=}
+# Note (056R): dittography "vt / vt." across lines 10-11.
+# Witness 057R: NUMERIC DIFFERENCE at position 3 — clearly writes "28" where 056R clearly writes "18" ("vt Ma.tis V.rae seruum 37 70 28 19 / 16 33 43 25 71 85 certiorem facerem,"); all other 9 tokens identical; omits dittography "vt".
+
+# [056R body line 12]
+S56R_L07: {rem, qui eum} 773 {tam suspitiosum reddet vt difficulter admodum}
+# Witness 057R: identical ("qui eum 773 tam suspitiosum reddet").
+
+# Context (056R body line 13):
+#   illi fidem adhibebunt, et præterea si videretur periculum facere quomodo
+
+# [056R body line 14]
+S56R_L08: {sit affectus promittendo} 785 {si quoddam seruitium in} 772 {præstaret}
+# Note (056R): 772 is written with flanking dots ".772.".
+# Witness 057R: identical ("promittendo 785 si quoddam seruitium in 772 præstaret", without flanking dots on 772).
+
+# Context (056R body line 15):
+#   quale . V. M.tas in mandatis daret, eius violentiam aliquantulum mitigaret
+
+# [056R body line 16]
+S56R_L09: {Quod si} 250 {oblatam amplexus fuerit, in Vestris erit manibus,}
+# Note (056R): "fuerint" is crossed out before "fuerit".
+# Witness 057R: WRITES CLEARTEXT "conditionem" in place of 056R's cipher token 250 ("Quod si / conditionem oblatam amplexus fuerit, in vestris manibus erit,").
+
+# Context (056R body lines 17-19):
+#   vel fidem adhibere (quod minime persuaderem) vel penitus obruere,
+#   verum prudentiori Ma.tis vestræ considerationi omnia relinquo. De da=
+#   norum Regis a Tylleo expugnatione, et gallorum regis proposita in
+
+# [056R body line 20]
+S56R_L10: {angliam vindicatione,} 853 {Literis commonefecit. Quatuor illa regi=}
+# Witness 057R: identical ("angliam vindicatione, 853, Literis commonefecit").
+
+# Context (056R body lines 21-22, overlap region between crop_056R_top and crop_056R_bot):
+#   menta anglorum quæ sunt in hollandia ad Regem daniæ sunt profectura
+#   simulac pecunia ad [cancelled word] transportandum et persoluendum acquiri pote=
+
+# [056R body line 23 — deduplicated from top/bot overlap]
+S56R_L11: {rit, sed vt apparet ante finitum sequentem mensem} 687 18 22 42
+# Note (056R): 687 is immediately followed by a small raised vertical tick/apostrophe (687') with no comma; "18" has slightly heavy ink on the 8.
+# Witness 057R: WRITES CLEARTEXT "pecunia non acquirentur" in place of 056R's entire 15-token cipher run across S56R_L11 and S56R_L12 ("sed vt / apparet ante finitum sequentem mensem pecunia non acquirentur, Quod ad").
+
+# [056R body line 24 — deduplicated from top/bot overlap]
+S56R_L12: 16 24 30 23 25 38 32 42 19 71 58 {Quod ad debita, habenda est}
+# Witness 057R: covered by cleartext "pecunia non acquirentur" (see S56R_L11), followed by "Quod ad / debita habenda est...".
+
+# Context (056R body lines 25-29):
+#   patientia, donec a subditis nummi exigantur. Quod ad res gallicas
+#   Dominus basanpetrus, vt gallorum regis Legatus, est hic Londini breui
+#   adfuturus, præsentia [cancelled word] concedetur, vt commissionem patefaciat
+#   sed nec humaniter et generose, sicut prius alij, tractabitur, nec hospitio
+#   nisi proprio sumptu accipietur. Hoc ipso namq3 modo S R. M brittanniæ
+
+# [056R body line 30]
+S56R_L13: {Legatum galli tractarunt,} 193 {interim dum} 17 40 33 57 25 38
+# Note (056R): 193 is written with flanking dots ".193.".
+# Witness 057R: all 7 cipher tokens identical ("Legatum galli tractarunt. 193, interim dum 17 40 / 33 57 25 38 aliquantulum satisfacere vult videri,").
+
+# Context (056R body line 31):
+#   aliquantulum satisfacere vult videri, callidissimos et obstinatissimos
+
+# [056R body line 32]
+S56R_L14: {totius} 115? 732 {apud} 58 32 17 49 66 64 61 {collocat, et quo suorum}
+# Note (056R): ".115." has flanking dots, and the first digit has a slight top hook (reads 115 or possibly 215); "32" is tightly squeezed/inserted between 58 and 17 without a comma after 58.
+# Witness 057R: NUMERIC DIFFERENCE / CLARIFICATION — writes ".125." (clear straight 1, flat-based 2, 5) where 056R has ".115." (or ".215."); cleanly separates "58, 32, 17, 49, 66, 64, 61," confirming 056R's cramped "58 32 17".
+
+# [056R body line 33]
+S56R_L15: {inceptorum exitus, melius, celaret} 441 {um aliquot in seruitium} 852
+# Note (056R): superscript Latin inflectional ending "um" is written above the comma after 441 (441^um).
+# Witness 057R: OMISSION — omits "441^um aliquot in seruitium" completely, reading "inceptorum exitus melius celaret 852, 840. commouit,"; retains identical 852.
+
+# [056R body line 34]
+S56R_L16: 840 {commouit, sed apud} 25 57 81 40 37 1 14 {præsertim} 333
+# Note (056R): literally written "1, 14," with an internal comma separating "1" and "14".
+# Witness 057R: TWO DIFFERENCES — (1) writes "82," (curved top and right-turning foot resembling 2, though narrower than 2 in "25"; possibly 82 or hooked 81) where 056R clearly writes "81,"; (2) writes "114," as a single 3-digit token with NO internal comma, clarifying 056R's "1, 14," ("840. commouit, sed apud 25, 57, 82, / 40 37, 114, præsertim 333 consanguinei...").
+
+# Closing cleartext (056R body lines 35-43 — no further cipher):
+#   consanguinei sunt plurimum valentes et præcipui. Triginta illæ
+#   naues diu abhinc promissæ iam tandem paratæ (licet in intempestiuo
+#   anni tempore) ad mare properant. Viginti [alij cancelled] armatæ naues a Lon=
+#   dinensibus cum viginti alijs, quæ a reliquis ciuitatibus sunt expositæ
+#   Angliæ et hiberniæ littora sunt defensuræ, in scotia autem ad nosmet=
+#   ipsos defendendos paucas quasdam preparauimus. Quidam autem scoti
+#   qui literas permissorias a rege procurarunt, quinq3 naues hamburgenses
+#   opulenter oneratas in hispaniam tendentes, nuper apprehenderunt.
+#   et hæc quod ad noua.
+# (Witness 057R adds closing date: "20 sept: 1626.")

@@ -1,0 +1,29 @@
+# Review of [Camacho and Noetzlin telegrams, September to December 1900](../sweep_2026-12-13_limantour_1900/README.md)
+
+No complete or published decipher was located for these six messages. The word comparisons below are hypotheses. They have no independent alignment to contemporary plaintext for these dates. For the five London cables the working and frozen [Núñez](../../targets/nunez1899/key_frozen.tsv) and [Speyer](../../targets/limantour1905/key_frozen.tsv) tables were compared by literal lowercase lookup. The samples omit uncertain spellings and do not exhaust the text.
+
+We excluded the [21 December](https://www.cehm.org.mx/Buscador/FichaBasica/158846?Tipo=A) and [31 December](https://www.cehm.org.mx/Buscador/FichaBasica/158858?Tipo=A) London files. Each has a contemporary translation of its own message. The [November 1901 decoder](https://www.cehm.org.mx/Buscador/FichaBasica/218504?Tipo=A) belongs to another telegram. Its Magdaleon pairing merits testing here.
+
+## CEHM-Carso, CDLIV.2a.1900.8.17324
+
+The first of two handwritten images gives a sterling amount between code words. The continuation has two occurrences of Necios and the signature. The scan appears to read “Indice Verden Raton Emulsion”. No aligned decipher on the inspected images. CEHM flags coded material. Its synopsis gives no continuous translation. No published reading located for CDLIV.2a.1900.8.17324. Sample checked without inferring missing words or conjugations (indice raton emulsion credencial necios harpoon terceto). The frozen and working Núñez tables in targets/nunez1899 give these possible matches across the two tables — indice = Hoy, emulsion = deposito. No exact match in the corresponding Speyer tables in targets/limantour1905. These isolated proposals do not establish a reading or key continuity.
+
+## CEHM-Carso, CDLIV.2a.1900.8.17326
+
+One handwritten form. Amsterdam occurs near the opening. The coded text extends almost to the signature. The scan appears to read “helmeted disputo”. No aligned decipher on the inspected images. CEHM flags coded material. Its synopsis gives no continuous translation. No published reading located for CDLIV.2a.1900.8.17326. Sample checked without inferring missing words or conjugations (amsterdam plagiar helmeted disputo final monterey transito). The frozen and working Núñez tables in targets/nunez1899 give these possible matches across the two tables — final = emprestito. No exact match in the corresponding Speyer tables in targets/limantour1905. These isolated proposals do not establish a reading or key continuity.
+
+## CEHM-Carso, CDLIV.2a.1900.8.17334
+
+Two handwritten images, with faint writing continuing on the second. John Brown and Clydebank interrupt the code words. The scan appears to read “Huge distillery”. No aligned decipher on the inspected images. CEHM flags coded material. Its synopsis gives no continuous translation. No published reading located for CDLIV.2a.1900.8.17334. Sample checked without inferring missing words or conjugations (huge distillery blotted clydebank abejeras centralise remero raton). The frozen and working Núñez tables in targets/nunez1899 give these possible matches across the two tables — remero = Presidente. No exact match in the corresponding Speyer tables in targets/limantour1905. These isolated proposals do not establish a reading or key continuity.
+
+## CEHM-Carso, CDLIV.2a.1900.8.17337
+
+One handwritten telegram with mixed English and Spanish vocabulary. Emulsion recurs on two lines. The scan appears to read “emulsion con Credencial”. No aligned decipher on the inspected images. CEHM flags coded material. Its synopsis gives no continuous translation. No published reading located for CDLIV.2a.1900.8.17337. Sample checked without inferring missing words or conjugations (cablegrama emulsion credencial supurante harness excursion siete dias). The frozen and working Núñez tables in targets/nunez1899 give these possible matches across the two tables — emulsion = deposito. No exact match in the corresponding Speyer tables in targets/limantour1905. These isolated proposals do not establish a reading or key continuity.
+
+## CEHM-Carso, CDLIV.2a.1900.8.17343
+
+Two handwritten images. The first gives 120000 and names Banco Central Mexicano. The second continues the message through the signature. The scan appears to read “Credencial hemlock Impulsar”. No aligned decipher on the inspected images. CEHM flags coded material. Its synopsis gives no continuous translation. No published reading located for CDLIV.2a.1900.8.17343. Sample checked without inferring missing words or conjugations (credencial hemlock impulsar harvest colonial vario abrego corchado emulsiones). The frozen and working Núñez tables in targets/nunez1899 give these possible matches across the two tables — vario = telegrafio, abrego = Ud., corchado = autorizado, emulsiones = depositos. No exact match in the corresponding Speyer tables in targets/limantour1905. These isolated proposals do not establish a reading or key continuity.
+
+## CEHM-Carso, CDLIV.2a.1900.8.17322
+
+One typed telegram. Fourteen apparent code words precede discuter avec eux. Fulminique is split across a line on its first occurrence. The scan appears to read “Foliaces grillees aiguille dynamite”. No aligned decipher on the inspected images. CEHM flags coded material. Its synopsis gives no continuous translation. No published reading located for CDLIV.2a.1900.8.17322. Sample checked without inferring missing words or conjugations (foliaces grillees aiguille dynamite petrissent argile declorees fulminique ceinture boulingrin magdaleon debrutiez halali fulminique). The November 1901 Noetzlin decoder (CEHM 218504) pairs Magdaleon with vous. No other exact code word of the September message was located on that sheet. The later pairing is unconfirmed here.

@@ -358,6 +358,9 @@ three are data files you edit by hand; each is a few lines, and skipping one lea
   stated formula (0.25 D + 0.25 H + 0.20 N + 0.10 R + 0.10 F + 0.10 V, two decimals), and the reasons in the last cell.
   Renumber the ranks below it (equal scores share a rank). No separate provisional table, preamble sentence or
   arithmetic line.
+  End the last cell with the folder tag `<!-- t:<folder> -->` (several folders comma-separated, no spaces) just
+  before the closing `|`: the leaderboard points (`docs/_points.py`) read the row's score through it
+  (`docs/_ranking.py`), and a row without one scores its target at the method's default.
 - `catalogue.json` (catalogue items only): the catalogue holds open targets only, so **take the entry out**.
   If the target was read, partly read, resolved or found already in print, delete its entry (ids are never
   reused) and add its id to the list in `CATALOGUE.md` under "Read or resolved here, and removed". If the entry

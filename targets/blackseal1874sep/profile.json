@@ -1,0 +1,158 @@
+{
+ "schema_version": 1,
+ "target": "blackseal1874sep",
+ "title": "The Times, Black Seal personal notice, 15 September 1874",
+ "documents": [
+  {
+   "id": "10608",
+   "shelfmark": "The Times (London), 1874-09-15, personal notices, Black Seal, catalogue 10608",
+   "date": "15 September 1874",
+   "year": 1874,
+   "country": "United Kingdom",
+   "route": "unknown writer -> unknown reader (personal column)",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 181,
+    "distinct": 25,
+    "unit": "letters",
+    "measured": true,
+    "file": "ciphertext.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "Ciphers of the Times OCR corpus (libraryponders), Newspapers/0FFO-1874-SEP15-001.txt, lines 13-17, following PILGRIMAGE TO WHAT",
+    "image_quality": "no images",
+    "notes": "OCR only; the Times Digital Archive images (Gale) were not seen by the contributor or by the review. Letters in the OCR are wrong in places."
+   },
+   "read": "not read"
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "Vigenere with a four-letter key (RICE, A=0) over the body letters of an English personal notice, with fitted phase changes (a rotation of the key at each break).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "none",
+  "notes": "Phase breaks may be slips of the encipherer or OCR losses; unknown."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "The contributor's searches and the review's web search found no earlier solution; Palmer's Agony Column not consulted."
+  },
+  "inputs": [
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "The contributor chose the targets from the catalogue and read the results; no person checked a letter against the print.",
+  "tools": [
+   "custom Python and C++ solver",
+   "Cyphersolver en-modern model",
+   "replay.py"
+  ],
+  "models": [
+   "OpenAI Codex (GPT-6), emelele",
+   "integration review (AI agent for the maintainers): replay"
+  ],
+  "first_date": "2026-12-14",
+  "last_date": "2026-12-15"
+ },
+ "solution": [
+  {
+   "date": "2026-12-14",
+   "kind": "transcription",
+   "what": "OCR lines of the notice taken from the Ciphers of the Times corpus (hash match to the maintainers' sweep reported by the contributor); heading and signature left out of the body.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ],
+   "what": "Simple substitution and short-period Vigenere screens failed; ordinary, inverse and Beaufort shifts with dictionary scoring led to RICE on each notice; exhaustive period-four search with English five-letter scores and a 180 penalty per phase change recovered the cycle on both notices.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "control",
+   "what": "Shuffled refits (19 per notice) did not reach the original score; synthetic period-four controls (LAMP 86 letters, FROG 181 letters) recovered both cycles. Both notices were used in discovery: exploratory, no hold-out. With the en-modern model alone RICE ranks 58th on August, first on September.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "replay.py applies key.tsv to the quoted body and reproduces the issue's mechanical line; English words in the output (see NOTES) are not chance. Print, corpus file and model runs not checked.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "key confirms"
+  ],
+  "provenance": "contributed",
+  "method_basis": "A four-letter Vigenere cycle found by exhaustive search on each notice separately, with fitted phase breaks; both texts were used in discovery, no hold-out. Only fragments of English read: decoded, not read.",
+  "fraction_read": 0.421,
+  "fraction_read_method": "estimated",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "the contributor's v10_relabel.measure_text count (16 of 38 words as sense), not reproduced here",
+  "credits": [
+   {
+    "who": "emelele",
+    "role": "solution",
+    "date": "2026-12-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2414",
+    "note": "found the shared four-letter key and the phase breaks and proposed the readings, with OpenAI Codex"
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "10608",
+    "label": "The Times, Black Seal personal notice, 15 September 1874",
+    "state": "decoded, not read",
+    "language": "en",
+    "transcription": "ciphertext.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_en.md",
+    "summary": "A longer cipher notice under the heading BLACK SEAL. RICE, restarted at five fitted points, gives TIMES OF AUGUST, SENT, NEUCHATEL, BEJA-LISBON, REGISTERED TO and OXFORD; the rest is OCR noise.",
+    "read_share": 0.421,
+    "note": "The share is the contributor's count of words as sense; the OCR is noisy and the reading is editorial."
+   }
+  ]
+ }
+}

@@ -51,6 +51,9 @@ Catalogue item 183. First session 2026-09-21 (attempted, not read; kept below).
 - [x] key-rebuild: key rebuilt from the f. 128 gloss (PR #24); f. 130-only signs valued from context
 - [x] retry: open signs re-read against the key by the contributor and here; still unclear
 
+## Transcription doubts
+- f. 128, line G (issue #1905, ajbeling with AI agents): the final e of "d'escorte" is a transcribed sign (f128_signs.txt ends "Y c n 1", decoded in texts/f128_decryption.md), so it is no longer bracketed as a gap; only "Vesou[l]" stays a hole. The "[blot]" token after the cipher is kept for now: the reviewers saw no sign under the ink blot but cannot exclude one. Whether to drop that token is Daniel's decision. With "escorte" counted, f. 128 would be 42/44 = 0.955 (reporter's recount, 41/44 = 0.932 recorded here; with the blot token dropped, 42/43 = 0.977). The recorded read_share (0.932) and the state "read in part" are left unchanged until that decision; the page still carries them.
+
 ## First session, 21 Sept 2026 (superseded)
 
 ## What the leaf is

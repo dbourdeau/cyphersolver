@@ -1,0 +1,57 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v2.json",
+ "name": "torstenson1645 second held-out test: untouched Latin letter Bil. N:o 23 (R0001382_00079R, 383 bare groups)",
+ "measured_at": "2026-12-14T16:20:31Z",
+ "manifest": "MANIFEST_v2.sha256",
+ "manifest_sha256": "e6946ad6f1d7852402dd4aae3964b9b9c70d07241357301ce1c2014ff3037862",
+ "frozen_files": {
+  "PROTOCOL_v2.json": "0c1e6e89ba8f16fa5f95899b4300bd4a80a6e6d6dfe7a7d6ae86504f2ed46bf0",
+  "key_v2.tsv": "b2b923c8b1ec7b51c18e87a7c08449192228c41e6c92dd08b8809d08c4c3d21b",
+  "holdout_079R.txt": "a10126bd817cf94c1dac357a018806e893d2ddea9b4e90a7a28acc5da359c445",
+  "../../carpi1515/verification/r1_2026-11-28/lex_latin.txt": "33a8070bcf007d525f05c1e0bfb3bb35dde571313cc7e9f6543f7ee58dbe0d8c",
+  "../transcription_079R.txt": "3c80fa20cd8e78d52d29c8cc4e380fe17bb62bcb32f86bb04d90a2fd3f3af186",
+  "../transcription_079R_pass1.txt": "d29542b1e19ef65a489df46f7948d7ef03adbf17add70393f3032dcad10a9a44",
+  "../transcription_079R_pass2.txt": "d29542b1e19ef65a489df46f7948d7ef03adbf17add70393f3032dcad10a9a44"
+ },
+ "git": {
+  "manifest_commit": "74ec7a89651e6b0f0a4a970f726e2d5b8b5f508e",
+  "manifest_commit_on_remote": [
+   "fork/torstenson1645-brno-r0001382"
+  ],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v2.sha256.tsr",
+   "time": "2026-12-14T16:20:15Z"
+  },
+  "head_at_measure": "74ec7a89651e6b0f0a4a970f726e2d5b8b5f508e"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.15.2",
+ "metric": "lex",
+ "groups": 400,
+ "coverage": 0.955,
+ "score": 0.6324,
+ "controls": {
+  "n": 200,
+  "seed": 16452,
+  "best": 0.1108,
+  "p95": 0.0872,
+  "mean": 0.0388,
+  "sd": 0.0249,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 23.86,
+ "criterion": {
+  "threshold": 0.55,
+  "margin": 0.2,
+  "bar": 0.55
+ },
+ "verdict": "VALIDATED"
+}

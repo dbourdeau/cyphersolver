@@ -220,6 +220,9 @@
   {"id": "naa", "name": "National Archives of Australia", "short": "National Archives of Australia", "city": "Canberra", "country": "Australia", "kind": "archive", "match": ["\\bNAA\\b", "National Archives of Australia"]},
   {"id": "awm", "name": "Australian War Memorial", "city": "Canberra", "country": "Australia", "kind": "archive", "match": ["Australian War Memorial", "\\bAWM"]},
 
+  {"id": "saam", "name": "Smithsonian American Art Museum", "short": "SAAM Washington", "city": "Washington, D.C.", "country": "United States", "kind": "museum", "url": "https://americanart.si.edu/", "match": ["Smithsonian American Art Museum"]},
+  {"id": "uiuc-rbml", "name": "University of Illinois Urbana-Champaign, Rare Book & Manuscript Library", "short": "Illinois RBML", "city": "Urbana, Illinois", "country": "United States", "kind": "library", "url": "https://www.library.illinois.edu/rbx/", "match": ["University of Illinois Urbana-Champaign, Rare Book"]},
+  {"id": "moma", "name": "Museum of Modern Art", "short": "MoMA New York", "city": "New York", "country": "United States", "kind": "museum", "url": "https://www.moma.org/", "match": ["Museum of Modern Art, New York"]},
   {"id": "unidentified", "name": "Holding archive not yet identified", "short": "not yet identified", "city": "", "country": "", "kind": "unknown", "match": []},
   {"id": "private", "name": "Private collections", "city": "", "country": "", "kind": "private", "match": ["Private collection"]},
   {"id": "print", "name": "Known only from a printed edition (manuscript not located)", "short": "printed edition only", "city": "", "country": "", "kind": "print", "match": ["Mémoires et correspondance", "\\(pulp magazine\\)", "levelezese", "Holding not named"], "fallback": ["Letters and Papers", "\\bLP\\b", "Calendar of", "CSP ", "Catalogue of the Manuscripts", "ed\\. "]}

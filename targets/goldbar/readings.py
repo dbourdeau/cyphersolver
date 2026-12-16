@@ -8,18 +8,28 @@ McCurley's 1996 transcription was checked letter for letter against his fifteen 
   K  KOWVRSRKWTMLDH (14): the K after RSR is not visible on bars 5, 7 or 13, but the crops are too
      coarse to rule it out.
 
+A (SKCDKJCDJCYQSZKTZJPXPWIRN, 25) has an O at position 13 where McCurley has S (bar 13.1, line 2, the glyph after YQ is
+  round); added 15 Dec 2026 from issue #2183. McCurley's S is then one over by his own count, as O was one under.
+
 Run: python readings.py   (needs scipy)
 """
 import collections
 from corpus import CRYPTOGRAMS
 
 AL = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'
+A_O = dict(CRYPTOGRAMS)['A'][:12] + 'O' + dict(CRYPTOGRAMS)['A'][13:]
 VARIANTS = [
     ('McCurley 1996 as published', {}),
     ('H = UGMNCBXCFLDEY', {'H': 'UGMNCBXCFLDEY'}),
     ('H = UGMNCBXCFLDBY', {'H': 'UGMNCBXCFLDBY'}),
     ('H = ..DEY, K = KOWVRSRWTMLDH', {'H': 'UGMNCBXCFLDEY', 'K': 'KOWVRSRWTMLDH'}),
     ('H = ..DBY, K = KOWVRSRWTMLDH', {'H': 'UGMNCBXCFLDBY', 'K': 'KOWVRSRWTMLDH'}),
+    # Added 15 Dec 2026 (issue #2183, Luxia; we enlarged line 2 of images/13.1.jpg and the glyph after YQ is round):
+    # string A has an O, not an S, at position 13.
+    ('A[12] = O', {'A': A_O}),
+    ('A[12] = O, H = ..DEY', {'A': A_O, 'H': 'UGMNCBXCFLDEY'}),
+    ('A[12] = O, H = ..DBY', {'A': A_O, 'H': 'UGMNCBXCFLDBY'}),
+    ('A[12] = O, H = ..DBY, K = ..RWTMLDH', {'A': A_O, 'H': 'UGMNCBXCFLDBY', 'K': 'KOWVRSRWTMLDH'}),
 ]
 
 def main():

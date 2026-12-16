@@ -42,6 +42,15 @@ with `decryption.txt` letter by letter.
   it (232 words, 24 holes): it cannot see the repairs the reading makes without a bracket, and its capitals pattern
   skips the one-letter coded words (Y, A, O). The hand count above is the figure of record.
 
+## Second look at seven telegrams (issue 2379, 15 Dec 2026)
+
+Craig Vander Galien (issue #2379, 14 Dec 2026; Gemini and OpenAI Codex as tools under his direction, all model work internal; he reports reviewing the check) checked all cipher runs of seven telegrams (1.24.1, 1.29.1, 1.32.1, 1.33.1, 1.39.1, 1.40.1, 1.42.1) against Prabal Gupta's transcription and `key.tsv`. 558 positions agree. He proposes no key value. The CEHM scans are reachable at `visor.cehm.org.mx/assets/docx/fondos/jzd/CDLXXX/<n>/CDLXXX.<n>.0001.jpg` (fetched 15 Dec 2026), which the first notes here said they were not.
+
+- **1.42.1 has 94 pairs, not 95.** The 1 of *Clave numero 1.-* labels the key; four groups follow it on the first line, then 20, 20, 20, 20 and 10. Reproduced here from `transcription.txt` (block t06: 4 + 20 + 20 + 20 + 20 + 10 = 94). `profile.json` had 95 for this item; corrected to 94. The other six item lengths in the profile (159, 55, 21, 40, 63, 126) agree with his counts.
+- **1.33.1 clear words**: *Ya encuentranse* (with an n before *se*) and *Salúdolo.*, where the transcription had *encuentrase* and *Salúdole*. Our look (15 Dec 2026, an AI agent for the maintainers, one reader, crops of 1.33.1 on the CEHM scan) : both confirmed, typed *encuentranse* and *Salúdolo.* Applied to `transcription.txt` and `decryption.txt`. Clear text only: no cipher group, count or reading share changes.
+- **1.33.1, fourteenth group on line 2**: the digit is overtyped; he had `84?` in his first pass and keeps the edition's `88?` (T in *HERMATOS*; an N would need a repair). On our crop the overtyped digit is an 8 struck over another figure; we cannot tell which. Left as `88?`.
+- Overlapping type, recorded and not decided: the last digits of `62?`, `81?` and `06?` on 1.42.1 (he cannot tell the order of strikes); the fourth letter of 1.32.1, which looks like ñ (the partial key leaves it open, and *pertrechos* needs t; the existing gap "a sign like ñ where t is needed").
+
 ## Remaining gaps
 
 - The name of the general in 1.42.1, "[Cosío Rovelo?]", the contributor's guess from the letters ICLNEO GENERAL CIOCIOROVEOO - blocker: illegible; the sheet carries no other occurrence and the typed letters do not fix it
