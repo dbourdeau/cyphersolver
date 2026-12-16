@@ -1,6 +1,6 @@
 # Kod St I, the Polish General Staff code of 1919-1920: two hundred and twelve outgoing telegrams, January to December 1920
 
-Status: read in part. The two hundred and twelve messages yield 4377 of 8525 cipher words (51.3%). Seven have matching outgoing drafts (for 6732, the draft of the order 279/II).
+Status: in progress (decoded, not read as a whole; not written up, 15 December 2026)
 A related order helps with 6756. The text of 6442, the order corresponding to 7169 and a question from 6559 were already in print.
 The short message listed as read (6731) meets the short-text floor. The counts below exclude clear text.
 

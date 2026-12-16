@@ -227,6 +227,12 @@
       "kind": "verification",
       "what": "The Russian adapter to docs/_validate.py passed on all 474 assigned suffixes (-3.105, best of six shuffled refits -3.492). The artificial control scored -3.655 (underdetermined).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "verification",
+      "what": "Write-up check: the key replay run, one typed image compared with the transcription of its opening groups, and the headline share restricted to the documents counted as read in part (README, a reading must read).",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -236,10 +242,10 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.105263,
+    "fraction_read": 0.122449,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "words.tsv gives 8 strict occurrences in 76 estimated cipher words, including fragments. No clear heading, punctuation group, trailer or duplicate.",
+    "fraction_read_source": "words.tsv gives 6 strict occurrences in 49 estimated cipher words in the documents counted as read in part. With the documents marked decoded, not read: 8 of 76. No clear heading, punctuation group, trailer or duplicate.",
     "key": "recovered",
     "key_file": "key.json",
     "key_evidence": "Single-wire row recovery and fixed-table transfers to both Moscow fragments. See controls.json and transfer.json.",

@@ -5493,6 +5493,106 @@ Feuquières and Catinat); **B** partial key in print (Tomokiyo) or known family;
 
 ## Read or resolved here, and removed
 
+- **6190 — Lida Soviet Sixteenth Army delegation to its commissar at Mogilev, 13 January 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/xviarmy1921.html).
+- **6196 — Slonim liaison cipher telegram no. 236/b to the Soviet Sixteenth Army, 11 January 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/xviarmy1921.html).
+- **6197 — Estrin’s Mogilev cipher telegram no. 75/sz to Bulatowski, 13 January 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/xviarmy1921.html).
+- **6198 — Slonim liaison cipher telegram no. 243/b to Estrin, 15 January 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/xviarmy1921.html).
+- **6200 — Iordanskii’s Minsk cipher telegram no. 286/szyfr, 16 January 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/xviarmy1921.html).
+- **6201 — Bulatowski’s Slonim cipher telegram no. 248/op to Estrin, 17 January 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/xviarmy1921.html).
+- **6202 — Mogilev cipher telegram no. 34/op to Anienkow at Lida, 18 January 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/xviarmy1921.html).
+- **6203 — Estrin’s operational cipher telegram no. 337/op to Lida and Minsk, 18 January 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/xviarmy1921.html).
+- **6205 — Estrin’s Mogilev cipher telegram no. 70/sz to Bulatowski, 26 January 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/xviarmy1921.html).
+- **7004 — Sevastopol cipher-office radiogram no. 53 (unglossed tail)**: read after matching with key from external sources, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/sevastopol1921no53.html).
+- **6453 — Nauen–Moscow cipher radiogram 287 to Chicherin (1921-04-23)**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/solnze1921c1.html).
+- **9025 — Soviet diplomatic cipher radiogram 558, Yuri Lutovinov to Georgy Chicherin, 23 June 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/solnze1921c1.html).
+- **9227 — Soviet diplomatic cipher radiogram 309, Viktor Kopp to Georgy Chicherin, 28 April 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/solnze1921c1.html).
+- **6920 — Moscow to Brodovsky at Berlin, four-digit cipher telegram 3566**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/solnze1921c3.html).
+- **8436 — Álvaro Obregón to Joaquín Amaro (SP.K-131), 1923-11-01**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/amaro1923.html).
+- **8438 — Joaquín Amaro to Álvaro Obregón (No. 2420), 1923-11-02**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/amaro1923.html).
+- **3706 — Four-line cipher note beneath the Greek text in Barocci 122**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/barocci122.html).
+- **9606 — Bura radio 184, station log 220, relay 1865, 11 February 1921**: read after matching with key from external sources, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/burja1921.html).
+- **8575 — Enrique Colunga to Álvaro Obregón (Gobernación 17, service line 679), 1923-11-08**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/colunga1923.html).
+- **10643 — Krauklis and Ivanov to the Seventh Division liaison delegate, cipher dispatch 148/d, 26 December 1920 (year inferred)**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/delegat1920.html).
+- **9539 — Bieniakonie relay with Kinval, no. 38, 2 December 1920**: read after matching with key from external sources, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/kinval1920.html).
+- **9538 — Radio platoon 11 copy, no. 641, 30 October 1920**: read after matching with key from external sources, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/klub1920.html).
+- **9599 — Klub radio 642, Station 5 and Lwów copies, 30 October 1920 (year inferred)**: read after matching with key from external sources, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/klub1920.html).
+- **4202 — Roberto V. Pesqueira Morales to Venustiano Carranza, partly ciphered telegram, 27 April 1917**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/pesqueira1917.html).
+- **8541 — Baku radiogram 3155 for Horwat, intercepted at Lwów**: read after matching with key from external sources, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/kaspij1921.html).
+- **9589 — Zara dispatch to Krauklis, relay 3176, 24 December 1920**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/zara1920.html).
+- **9601 — Radio 239, Lwów reception 1261, 26 October 1920**: read after matching with key from external sources, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/pechatkino1920.html).
+- **8532 — Station 14 receipt 1020, two-sheet cavalry radiogram**: key recovered based on adjacent plaintext, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/kawalerja1920.html).
+- **6210 — Berlin–Moscow radiogram 285 to Chicherin (1921-04-22)**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6222 — Berlin–Moscow Swet radiogram 192 to Chicherin (1921-04-06)**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6223 — Berlin–Moscow Swet radiogram 678 to Chicherin (1921-07-20)**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6224 — Berlin–Moscow Swet radiogram 668 to Chicherin (1921-07-19)**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6250 — Berlin → Moscow cipher radiogram 609 (1921-07-06)**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6251 — Berlin → Moscow cipher radiogram 588 (1921-06-30)**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6253 — Berlin → Moscow cipher radiogram 592 (1921-07-01)**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6273 — Berlin → Riga → Moscow cipher radiogram 464 (1921-05-30)**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6326 — Soviet diplomatic cipher radiogram no. 661, Berlin to Moscow, 18 July 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6327 — Soviet diplomatic cipher radiogram no. 667, Berlin to Moscow, 18 July 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6329 — Soviet diplomatic cipher radiogram no. 662, Berlin to Moscow, 18 July 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6331 — Soviet diplomatic cipher radiogram no. 653, Berlin to Moscow, 15 July 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6332 — Soviet diplomatic cipher radiogram no. 654, Berlin to Moscow, 15 July 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6333 — Soviet diplomatic cipher radiogram no. 649, Berlin to Moscow, 14 July 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6334 — Soviet diplomatic cipher radiogram no. 627, Berlin to Moscow, 12 July 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6336 — Soviet diplomatic cipher radiogram no. 689, Berlin to Moscow, 21 July 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6342 — Soviet diplomatic cipher radiogram no. 313, Moscow to Berlin, 6 July 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6454 — Nauen–Moscow cipher radiogram 184 to Chicherin (1921-04-05)**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6456 — Nauen–Moscow cipher radiogram 327 to Chicherin (1921-05-02)**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6460 — Berlin–Moscow Swet radiogram 264 to Chicherin (1921-04-19)**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6462 — Berlin–Moscow Swet radiogram 294 to Chicherin (1921-04-25)**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6463 — Berlin–Moscow Swet radiogram 295 to Chicherin (1921-04-25)**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6464 — Berlin–Moscow Swet radiogram 176 to Chicherin (1921-04-05)**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6483 — Berlin → Moscow cipher radiogram 329 (1921-05-03)**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6484 — Berlin → Moscow cipher radiogram 352 (1921-05-09)**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6485 — Berlin → Moscow cipher radiogram 354 (1921-05-07)**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6533 — Soviet cipher radiogram no. 402, Berlin to Moscow, 19 May 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6536 — Soviet cipher radiogram no. 410, Berlin to Moscow, 21 May 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6537 — Soviet cipher radiogram no. 411, Berlin to Moscow, 21 May 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6538 — Soviet cipher radiogram no. 375, Berlin to Moscow, 13 May 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6540 — Soviet cipher radiogram no. 367, Berlin to Moscow, 13 May 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6542 — Soviet cipher radiogram no. 382, Berlin to Moscow, 17 May 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6543 — Soviet cipher radiogram no. 381, Berlin to Moscow, 17 May 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6544 — Soviet cipher radiogram no. 378, Berlin to Moscow, 14 May 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6546 — Soviet cipher radiogram no. 388, Berlin to Moscow, 18 May 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6618 — Soviet cipher radiogram no. 372, Berlin to Moscow, 14 May 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6619 — Soviet cipher radiogram no. 377, Berlin to Moscow, 14 May 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6621 — Soviet cipher radiogram no. 326, Berlin to Moscow, 2 May 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6623 — Soviet cipher radiogram no. 194, Moscow to Berlin, 11 May 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6627 — Soviet cipher radiogram no. 533, Berlin to Moscow, 16 June 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6628 — Soviet cipher radiogram no. 534, Berlin to Moscow, 16 June 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6669 — Soviet cipher radiogram no. 536, Berlin to Moscow, 17 June 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6671 — Soviet cipher radiogram, relay no. 179, Berlin to Moscow, 16 June 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **9005 — Soviet diplomatic cipher radiogram 638, Kopp to Chicherin, 12 July 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **9011 — Soviet diplomatic cipher radiogram 630, Kopp to Chicherin, 11 July 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **9024 — Soviet diplomatic cipher radiogram 62 K, Kopp to Chicherin, 12 July 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **9027 — Soviet diplomatic cipher radiogram 628, Unsigned to Georgy Chicherin, 11 July 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **9028 — Soviet diplomatic cipher radiogram 650, Viktor Kopp to Georgy Chicherin, 14 July 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **9035 — Soviet diplomatic cipher radiogram 645, Kopp to Chicherin, 14 July 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **9036 — Soviet diplomatic cipher radiogram 646, Kopp to Chicherin, 14 July 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **9037 — Soviet diplomatic cipher radiogram 647, Kopp to Chicherin, 14 July 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **9077 — Soviet diplomatic cipher radiogram 305 (probable), Kopp to Chicherin, 28 April 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **9078 — Soviet diplomatic cipher radiogram 306, Kopp to Chicherin, 28 April 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **9097 — Soviet diplomatic cipher radiogram 180, Lev Karakhan to Viktor Kopp, 7 May 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **9099 — Soviet diplomatic cipher radiogram 346, Yuri Lutovinov (probable) to Georgy Chicherin, 7 May 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **9153 — Soviet diplomatic cipher radiogram 554, Lutovinov to Chicherin, 22 June 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **9179 — Soviet diplomatic cipher radiogram 606, Viktor Kopp to Georgy Chicherin, 5 July 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **9184 — Soviet diplomatic cipher radiogram relay 23, Viktor Kopp to Georgy Chicherin, 2 August 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **9186 — Soviet diplomatic cipher radiogram relay 24, Stefan Brodowski to Georgy Chicherin, 2 August 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **9188 — Soviet diplomatic cipher radiogram 728, Stefan Brodowski to Georgy Chicherin, 2 August 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **9190 — Soviet diplomatic cipher radiogram 573, Stefan Brodowski to Georgy Chicherin, 27 June 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **9225 — Soviet diplomatic cipher radiogram 130, Viktor Kopp to Georgy Chicherin, 22 April 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **9228 — Soviet diplomatic cipher radiogram 307, Viktor Kopp to Georgy Chicherin, 28 April 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **9229 — Soviet diplomatic cipher radiogram 308, Viktor Kopp to Georgy Chicherin, 28 April 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921.html).
+- **6275 — Berlin → Moscow cipher radiogram 202 (1921-04-09)**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921-latin.html).
+- **6330 — Soviet diplomatic cipher radiogram no. 655, Berlin to Moscow, 15 July 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921-latin.html).
+- **6534 — Soviet cipher radiogram no. 407, Berlin to Moscow, 20 May 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921-latin.html).
+- **9038 — Soviet diplomatic cipher radiogram 644 (relay 172), Kopp to Chicherin, 14 July 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921-latin.html).
+- **9075 — Soviet diplomatic cipher radiogram 290, Kopp to Chicherin, 23 April 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921-latin.html).
+- **9178 — Soviet diplomatic cipher radiogram 605, Viktor Kopp to Georgy Chicherin, 7 July 1921 (reception)**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921-latin.html).
+- **9185 — Soviet diplomatic cipher radiogram relay 26, Stefan Brodowski to Georgy Chicherin, 2 August 1921 (probable)**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921-latin.html).
+- **9224 — Soviet diplomatic cipher radiogram 289, Berlin mission to Georgy Chicherin, 23 April 1921**: key recovered from ciphertext-only, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/swet1921-latin.html).
 - **766 — Davis E. Castle, Signal Corps officer's journals with two coded passages**: read with known key, read in part, 15 Dec 2026; [write-up](https://cyphersolver.com/castle1864.html).
 - **6151 — Le Figaro personal advertisement (2), 1900-06-25**: read from existing decipherment, read, 15 Dec 2026; [write-up](https://cyphersolver.com/figaro1900carta.html).
 - **6152 — Le Figaro personal advertisement (unheaded cipher), 1900-07-15**: read from existing decipherment, read, 15 Dec 2026; [write-up](https://cyphersolver.com/figaro1900carta.html).
