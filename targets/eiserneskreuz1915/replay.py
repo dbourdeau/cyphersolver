@@ -6,7 +6,7 @@ import re
 
 HERE = Path(__file__).resolve().parent
 SOURCES = {"key": "key.json", "transcription": "../../research/ww1ciphers_full_cases/cases.jsonl",
-           "reading": "texts/*_reading.md (one label per estimated word, all conjectures masked)"}
+           "reading": "texts/*_reading.md (one label per estimated word, repairs marked, unresolved slots masked)"}
 DIVIDED = False
 POLYPHONY = {}
 
@@ -98,11 +98,20 @@ def aligned():
                 number += 1
                 label = f"{doc}.{number:02}"
                 word = words[number - 1].strip(".,!?")
-                if not re.fullmatch(r"\[…\]|\[\?[a-zA-Z]+\]|[a-zA-Zü]+", word):
+                if not re.fullmatch(r"(?:[A-Za-zü]|\[[A-Za-z]+\]|\[…\])+", word):
                     raise ValueError(f"{label}: invalid word or hole")
-                masked = "[…]" if word.startswith("[") else word.upper().replace("Ü", "UE")
-                if masked != "[…]" and masked != value:
-                    raise ValueError(f"{label}: supplied word must be marked")
+                masked = word.upper().replace("Ü", "UE")
+                if "[…]" in masked:
+                    prefix, suffix = masked.split("[…]")
+                    if not value.startswith(prefix) or not value.endswith(suffix):
+                        raise ValueError(f"{label}: partial word does not match")
+                    masked = "[…]"
+                else:
+                    # Each repair replaces letters in place. Check every unmarked
+                    # letter before passing brackets to the shared comparator.
+                    pattern = re.sub(r"\[([A-Z]+)\]", lambda m: "." * len(m[1]), masked)
+                    if not re.fullmatch(pattern, value):
+                        raise ValueError(f"{label}: supplied letter must be marked")
             yield label, f"{start+1}-{end}", source, value, word, masked
             start = end
         if start != len(literal) or number != len(words):
@@ -123,6 +132,6 @@ def reading():
 
 
 if __name__ == "__main__":
-    print("slot\tplain\tcase_positions\tliteral\treading\tstrict")
+    print("slot\tplain\tcase_positions\tliteral\treading\treplay")
     for row in aligned():
         print(*row, sep="\t")

@@ -1,14 +1,16 @@
 # German wireless traffic intercepted at Belfort, 5–12 March 1915
 
-**Status: read in part.** A 13-column order recovers *Wetter famos* in one NA to SA message and *um sieben Uhr* in another. A message from PA to MA six days earlier gives a fragment under a closely related order. The proposed readings account for **11 of 37** estimated cipher words. The time in 3134 is the weakest passage.
+**Status: read in part.** 3133 opens with a remark about the weather. 3131 appears to report aircraft and submarines. The two readings give **11 of 23** estimated words or groups exactly and **20 of 23** with nine marked repairs. **3134 is decoded, not read.** Its possible time is excluded from both totals.
+
+On 16 December 2026 Daniel Bourdeau pointed out [Vincent Johansson’s modern decryption of 3131](PRIOR_ART.md), dated December 2026. We had already recovered the single-pass order with the two R ranks exchanged. We list 3131 as **read from existing decipherment**. The date on the page does not settle priority.
 
 French operators intercepted these German Army messages on the Western Front. George Lasry collected and transcribed them for the [X Western Front series](https://www.ww1ciphers.com/messages/double-transposition/x-western-front-1914-1915) of his [WWI Cipher Repository](https://www.ww1ciphers.com/). His transcriptions and the existing Cyphersolver cases agree on all 231 body letters. Each message has one witness. No image of the [SHD originals, Vincennes, GR 1 K 686](https://www.servicehistorique.sga.defense.gouv.fr/ark/1482950) was available.
 
-| Catalogue and existing case | Lasry record and send time | Link and heading | Strict words | Texts |
+| Catalogue and existing case | Lasry record and send time | Link and heading | Exact / total (including repairs) | Texts |
 |---|---|---|---:|---|
-| [3133](../../research/ww1ciphers_full_cases/cases.jsonl#L19) | [11 March, 14:17](https://www.ww1ciphers.com/message/shd-1k686-134-19150311-sa-v-na-1417-double-transposition) | NA to SA, CHI | 4/11 | [Literal](texts/3133_decryption.txt) · [German](texts/3133_reading.md) · [English](texts/3133_translation.md) |
-| [3134](../../research/ww1ciphers_full_cases/cases.jsonl#L20) | [12 March, 04:10](https://www.ww1ciphers.com/message/shd-1k686-134-19150312-sa-v-na-0410-double-transposition) | NA to SA, ZIF | 3/14 | [Literal](texts/3134_decryption.txt) · [German](texts/3134_reading.md) · [English](texts/3134_translation.md) |
-| [3131](../../research/ww1ciphers_full_cases/cases.jsonl#L29) | [5 March, 15:00](https://www.ww1ciphers.com/message/shd-1k686-134-19150305-ma-v-pa-1500-double-transposition) | PA to MA, CHI | 4/12 | [Literal](texts/3131_decryption.txt) · [German](texts/3131_reading.md) · [English](texts/3131_translation.md) |
+| [3133](../../research/ww1ciphers_full_cases/cases.jsonl#L19) | [11 March, 14:17](https://www.ww1ciphers.com/message/shd-1k686-134-19150311-sa-v-na-1417-double-transposition) | NA to SA, CHI | 4/11 (8/11) | [Literal](texts/3133_decryption.txt) · [German](texts/3133_reading.md) · [English](texts/3133_translation.md) |
+| [3134](../../research/ww1ciphers_full_cases/cases.jsonl#L20) | [12 March, 04:10](https://www.ww1ciphers.com/message/shd-1k686-134-19150312-sa-v-na-0410-double-transposition) | NA to SA, ZIF | 3/14, decoded only | [Literal](texts/3134_decryption.txt) · [German](texts/3134_reading.md) · [English](texts/3134_translation.md) |
+| [3131](../../research/ww1ciphers_full_cases/cases.jsonl#L29) | [5 March, 15:00](https://www.ww1ciphers.com/message/shd-1k686-134-19150305-ma-v-pa-1500-double-transposition) | PA to MA, CHI | 7/12 (12/12) | [Literal](texts/3131_decryption.txt) · [German](texts/3131_reading.md) · [English](texts/3131_translation.md) |
 
 ## Recovery of the order
 
@@ -29,11 +31,11 @@ The messages headed *Uebchi* in [PR #2473](https://github.com/dbourdeau/cypherso
 
 ## Reading decisions
 
-The [alignment](alignment.tsv) lists the one-based positions in the plaintext and in the received body after the heading. Each `[…]` or `[?word]` costs one estimated word. Separators, intermediate nulls and clear headings are excluded. All 26 doubtful words are masked before replay, including conjectures and words with uncertain boundaries. The spelling checks used [davidak](https://github.com/davidak/wortliste) and [enz](https://github.com/enz/german-wordlist).
+The [alignment](alignment.tsv) maps each word to one-based positions in the received body. The [literal outputs](texts/) are unchanged. Square brackets identify letters restored in place. For two separate changes the brackets cover the whole word. Each repair costs one word in the strict count. Replay compares the marked repairs with the key and masks only unresolved slots. It includes 3134 for comparison, giving 14 exact, nine marked and 14 unread across all three messages. Separators, clear headings and nulls are excluded.
 
-- **3133** gives WETTER, FAMOS, DASS and HABE. *Schade*, *ich*, *keinen* and *Ansonsten* require changes. BRUDER lacks a secure left boundary. The final division into two words is tentative.
-- **3134** gives UM, SIEBEN and UHR. O interrupts the expression between SIEBEN and UHR. It is treated as a doubtful separator and remains in the literal output. A later UM lacks a secure boundary. The opening, action and remainder are unread.
-- **3131** gives UND, IN, LUEFTEN and BEI. The reading prints UE as ü. DIN would need a change to give *den*. FLUGZEUGE and SEEBOOTE are parts of damaged compounds and receive no separate credit. The fragment does not identify an event or place.
+- **3133** has four intact words. Two instances of G where C makes sense support the same repair in *Schade* and *ich*. Compare the same substitution in 3135 and 3136. *Keinen* requires two changes and *Ansonsten* one. The key gives BRUDER at the end of a longer group. The X separators enclose the whole compound, so its visible ending earns no separate word. The last 15 letters are divided into two slots tentatively, extent unknown.
+- **3131** has five proposed repairs. HADORL, LT and Q are literal, bounded by X or the end of the message. They count as transmitted groups only. The spelling, identity of a place and expansion of the sign-off remain open. The odd reference to the air stays in its original position.
+- **3134** gives a possible time if O separates SIEBEN from UHR. The lexicon test below does not corroborate the transfer. We retain the fragment for checking.
 
 ## Transcription doubts
 
@@ -43,6 +45,9 @@ The numbers below refer to one-based positions in the received body. The case an
 - 3133 (52 and 36) - read: X and D. Checked: decode and same-edition transcription, image unavailable. K and N would give *keinen*.
 - 3133 (47) - read: U. Checked: decode and same-edition transcription, image unavailable. O would give *Ansonsten*.
 - 3134 (65) - read: O. Checked: decode and same-edition transcription, image unavailable. The usual separator here would be X.
+- 3131 (31 and 67) - read: O and N. Checked: decode and same-edition transcription, image unavailable. The proposed adjective needs C and the next noun begins with W in the reading.
+- 3131 (51 and 39) - read: E and L. Checked: decode and same-edition transcription, image unavailable. The second noun requires N and T.
+- 3131 (6 and 18) - read: S and I. Checked: decode and same-edition transcription, image unavailable. The proposed reporting verb requires G and E.
 - 3131 (group four, 16–20) - read: the inserted group in the position given by Lasry. Checked: decode and same-edition transcription, image unavailable. Position 16 gives the I of DIN. E would give *den*.
 
 ## Tests on the full bodies
@@ -63,17 +68,18 @@ This score supports the order on 3133 and 3131. It does **not** corroborate 3134
 
 ## Remaining gaps
 
-- 3133 damaged clause and ending, 3134 opening and remainder, 3131 compounds and article - blocker: needs-physical-access. Checking the apparent slips requires the SHD sheets or an independent reception.
-- 3131 possible place, initials and ending, 3134 short groups and word boundaries - blocker: too-short. No identifying repetition or parallel supplies the missing context.
+- 3133 unresolved first element before BRUDER and final two slots - blocker: too-short. Neither has a repeat or parallel that fixes the sense or the division.
+- 3131 identification of HADORL, LT and Q and scope of the phrase about the air - blocker: too-short. The groups are legible in the output. The message alone does not identify them or explain the odd wording.
+- 3134 before and after the possible time - blocker: no-key-material. Neither a key sheet nor a parallel confirms the transfer, and the lexicon test gives no support.
 
 ## Escalation
 
 - [x] siblings: compared the March traffic on both links and the other Western Front cases. No second reception found for these three.
 - [x] clear-pages: checked the headings and published notes for a contemporary reading. The physical log and adjoining sheets were unavailable.
 - [x] known-keys: the March BF/ZB key, the transposition component of DO/BF and the 15-column route did not resolve these messages together.
-- [x] print: searched [indexes and editions](PRIOR_ART.md) for the archive reference, key and distinctive phrases. No matching text found.
+- [x] print: searched [indexes and editions](PRIOR_ART.md) for the archive reference, key and distinctive phrases. The 15 December search found no match. The 16 December check located Johansson’s decryption of 3131.
 - [x] key-rebuild: tried free orders, phrases, alternative tie orders, passes, offsets, gaps and irregular last rows. Extra flexibility gave no reliable extension.
-- [x] retry: checked each complete output and its inverse against the existing cases. Kept doubtful words out of the strict reading.
+- [x] retry: checked each complete output and its inverse against the existing cases. Compared the bracketed repairs against the literal output. They remain outside the strict count.
 
 ## Reproduction and credit
 
@@ -86,4 +92,4 @@ python3 docs/_replay.py eiserneskreuz1915 --check
 (cd targets/eiserneskreuz1915 && shasum -a 256 -c SHA256SUMS.txt)
 ```
 
-Craig Vander Galien reviewed the reading. OpenAI Codex assisted with the searches, readings, translations, controls and packaging. Claude Opus 5.5 performed an internal review. The maintainer grades remain open.
+Craig Vander Galien’s review is pending. OpenAI Codex assisted with the searches, readings, translations, controls and packaging. Claude Opus 5.5 performed an internal review. The maintainer grades remain open.
