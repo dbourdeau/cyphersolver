@@ -1,0 +1,54 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "ascheberg1677 H1 (two-stage pre-registered key_v1.tsv from 21 Sept 1677 on virgin blind double-read 8 Apr 1678 page 0012, 198 groups, 195/198 = 98.48% A/B consensus)",
+ "measured_at": "2026-12-16T07:42:34Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "c4018d5807cc85dc9dac0f134b9f540e97c051bb2aa3a797212afe94a7c1bb35",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "901a167b9e0f6eb24ee05d65434bb4d907691fafffe918a57097401d04b6f858",
+  "key_v1.tsv": "ca58033333e01cb7b9a033ffac261de51a6ef8874aed67f4dafb170196c371be",
+  "holdout_0012.txt": "23a79d79541a42d56fbcac91f7108d6a65b6db81d7340291daa937aae629d7a2",
+  "lexicon_de_v1.txt": "67097766505268df665a778d13e5e9f7cd238453848dd342619d5903597b2ebe"
+ },
+ "git": {
+  "manifest_commit": "38c3b7ca26b7c3095fd4101e82335d2395e1eae1",
+  "manifest_commit_on_remote": [
+   "fork/ascheberg1677-uub-e472"
+  ],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-16T07:41:52Z"
+  },
+  "head_at_measure": "38c3b7ca26b7c3095fd4101e82335d2395e1eae1"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.15.2",
+ "metric": "lex",
+ "groups": 198,
+ "coverage": 0.9343,
+ "score": 0.6149,
+ "controls": {
+  "n": 200,
+  "seed": 20261216,
+  "best": 0.2517,
+  "p95": 0.1781,
+  "mean": 0.0972,
+  "sd": 0.0445,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 11.63,
+ "criterion": {
+  "threshold": 0.45,
+  "margin": 0.2,
+  "bar": 0.4517
+ },
+ "verdict": "VALIDATED"
+}
