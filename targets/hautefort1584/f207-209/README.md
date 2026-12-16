@@ -19,6 +19,8 @@ The five words split across physical page turns are *l’ébat*, *entendre*, *av
 
 Six gaps remain. Four are on f. 207r: the signs after the salutation, the missing verb before *portées*, and the two names or designations after *Monsieur de*. One on f. 207v spans the interruption at *Je vous diray* and the unusual signs before *prié*. The three words in ordinary French are fully transcribed on the page and discussed there. Their place in the surrounding sentence remains open. The sixth gap is the group after *particulièrement* on f. 208v. The spelling [*feniere*](../bowl.md) is clear on that page. The location remains uncertain.
 
+The [search for a third letter or an original key](witnesses.md) compares the two hands with an October 1584 alphabet and lists the other manuscript pages checked.
+
 The sign rows build on work by Brice Dudout with Claude Fable, Larry Beck with ChatGPT and impossiblebearclaw. Beck supplied the first continuous draft through f. 209r. Impossiblebearclaw reported the concluding page and the address. The present collation, continuous bilingual edition and historical comparisons are by minimumnz with OpenAI Codex. The page notes distinguish earlier readings from corrections and document the sources for the identifications. Source gallica.bnf.fr / Bibliothèque nationale de France.
 
 ## Reproduce the joined edition
