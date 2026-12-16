@@ -42,7 +42,7 @@
    "id": "DCXXI.7.647.1",
    "read": "read in part",
    "shelfmark": "CEHM-Carso, Fondo DCXXI Archivo de Félix Díaz, DCXXI.7.647.1",
-   "date": "1922 (day and month not recorded in our files)",
+   "date": "1922-10-30",
    "year": 1922,
    "country": "Mexico",
    "route": "unknown in our files",
@@ -210,7 +210,8 @@
    "result": "worked"
   },
   {"date": "2026-11-28", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1080 tokens, 46 types, es-modern order 4: reading -2.338 per letter; random keys -7.529 (z 8.3); key annealed onto shuffled ciphertext best -4.027 (mean -4.083, z 44.1); annealer on the real text -2.526. Verdict: pass.", "result": "worked"},
-  {"date": "2026-12-01", "kind": "verification", "what": "Write-up (AI agent, Claude Opus 5.5, for the maintainers): the page docs/wellington1922b.html, ledgers and key web written from NOTES.md and this profile; the word counts rerun with docs/_check_reading.py (225 of 258, as in results/word_counts_marked.txt) and the readings looked through against the decryptions. No DECODE record for the three shelfmarks. The text reviews by OpenAI Codex (29 Nov) are recorded as the contributor's note; the page's separate claims review is still owed. No change to the reading, key or counts.", "result": "worked"}
+  {"date": "2026-12-01", "kind": "verification", "what": "Write-up (AI agent, Claude Opus 5.5, for the maintainers): the page docs/wellington1922b.html, ledgers and key web written from NOTES.md and this profile; the word counts rerun with docs/_check_reading.py (225 of 258, as in results/word_counts_marked.txt) and the readings looked through against the decryptions. No DECODE record for the three shelfmarks. The text reviews by OpenAI Codex (29 Nov) are recorded as the contributor's note; the page's separate claims review is still owed. No change to the reading, key or counts.", "result": "worked"},
+  {"date": "2026-12-15", "kind": "verification", "technique": ["manual reconstruction"], "what": "Date (30 October 1922), addressee (Jose Gonzalez, N.O.) and signer (J. W. Wellington) read on image .0002 and checked on the CEHM image (typed date and address clear; signature a flourish consistent with J. W. Wellington); entered in NOTES, the profile and the reading header; no key value or sign changed (issue #2362, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).", "result": "worked"}
  ],
  "outcome": {
   "class": "read in part",
@@ -263,6 +264,13 @@
     "note": "number-letter key and red-run shift rebuilt from the slips filed with the letters and tested frozen on held-out text, with AI agents",
     "date": "2026-11-28",
     "source": "pull request (this folder)"
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: date 30 October 1922, address Jose Gonzalez and signature J. W. Wellington read on DCXXI.7.647.1 .0002 and confirmed on the CEHM image by the maintainer pass; all 258 signs agree with the settled transcription; no key value changed",
+    "date": "2026-12-15",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2362"
    }
   ],
   "texts": [

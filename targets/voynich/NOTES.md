@@ -1095,3 +1095,11 @@ freezes the Italian sample; run it first), `parse_ivtff.py` (IVTFF to TSV; see t
 generator samples), `NOTES_draft.md` (the synthesis agent's draft this file was edited from), `SOURCES.md`
 (the five literature sweeps with strengths and sources). `d1_linebreak.py` (the #1520 line-break check) and
 `contributor_jaeger_linebreak/` (Andreas Jäger's bridge files from #1520).
+
+## Origin dossier (15 Dec 2026)
+
+Where and when the book was made is a separate question from whether it has text. `ORIGIN_DOSSIER.md` collects
+the published evidence and ten checks made on library scans (zodiac cycles scored twice, the castle
+battlements, the Latin-letter notes, month names, dress, vessels, the Arizona radiocarbon report read in
+full); working reports are in `origin/`. Reading: Alpine belt, about 1405 to 1440, weight somewhat on the
+German-speaking side. Comparison composites that contain other libraries' images are kept out of the repository.

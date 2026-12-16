@@ -7499,6 +7499,14 @@
    "by": "Milanese ducal chancery (register of keys, 1444-1466)",
    "year": 1452,
    "note": "Heading: 'MccccLij die primo augusti prope Quinzanum / Zifra novissima cum Illustri domino Alexandro Sfortia' (PDF p. 55, right half). Homophonic alphabet of two or three signs a letter, 10 word signs, 6 nulls, 59 vowel-consonant syllables and 34 names. The sign values were read from the images here (targets/alessandrosforza1452/key_albertoni97_alessandro1452.tsv); the last three alphabet columns are doubtful. A second key with him of 26 Oct 1460 (PDF p. 127 right) was not tried."
+  },
+  {
+   "id": "k-morganpercy1577",
+   "label": "Morgan–Percy alphabet",
+   "kind": "rebuilt here",
+   "by": "cyphersolver",
+   "year": 1577,
+   "note": "Sign-by-sign substitution rebuilt from Scott's (2017) photographs of SP 53/10/99, with Boyd's printed decipherment (Calendar of State Papers, Scotland, V, no. 282, 1907) consulted for doubtful letters and references; see targets/morganpercy1577/NOTES.md."
   }
  ],
  "links": [
@@ -12403,6 +12411,12 @@
    "target": "alessandrosforza1452",
    "how": "read unchanged",
    "note": "the letter signed 'Idem A. Sfortia' (ASMi cart. 1597 no. 140, DECODE R5447) read with it: 211 of 213 words are the key's output, 14 of them resting on two sign values fixed after the frozen test; frozen test passed in both blind arms"
+  },
+  {
+   "key": "k-morganpercy1577",
+   "target": "morganpercy1577",
+   "how": "rebuilt from",
+   "note": "Alphabet and person signs in SP 53/10/99, rebuilt with Boyd's 1907 decipherment to hand."
   }
  ],
  "sources": [
@@ -14607,6 +14621,10 @@
   {
    "source": "s-decode",
    "key": "k-albertoni97-alessandro1452"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-morganpercy1577"
   }
  ],
  "unlinked": {

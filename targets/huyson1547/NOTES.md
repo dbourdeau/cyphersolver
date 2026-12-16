@@ -47,6 +47,15 @@ Charrière II gives summaries. Austro-Turcica 1995 not consulted.
 
 Method: (1) starting key = Malvezzi’s alphabet preserved with Ferdinand I’s letter to Malvezzi of 23 January 1548 (DECODE R367, read by Daniel Bourdeau), calibrated on another ciphered copy in the same series whose contemporary decipherment survives (7-3-20), then frozen (SHA-256 fingerprint) before any reading of 7-2-18; (2) held-out validation: on an unglossed copy of a ciphered letter of 1550 (8-3-8), decoding frozen before its contemporary decipherment was opened: 92.5% of letters agree with the gloss (84.3% mechanically from the key alone), against 20% on average and 31% at most for permuted keys; (3) atlas of the copyist’s letter forms (the “8” family is told apart by its foot); (4) line-by-line reading of 7-2-18 on the native AIS images, with no known text, counting sure, probable and unresolved groups; the show-through on 145v was digitally subtracted for reading; (5) blind visual review by Brice Dudout of 20 doubtful signs presented as shapes, on two sheets that AI agents built and scored (19 confirmed, one re-examined; see "Sign checks" below); (6) Ribier and Charrière were used to identify people and check the sense, never to fix a value.
 
+## Second look at fol. 143r lines 1-5 (issue 2384, 15 Dec 2026)
+
+Craig Vander Galien (issue #2384, 14 Dec 2026; Gemini and OpenAI Codex as tools under his direction, all model work internal; he reports reviewing the check) compared the first five lines of the right leaf (fol. 143r) with Brice Dudout's transcription of Malvezzi's copy (`transcription.txt`), the K-C01 chart and the extended working values in `decryption.txt`. He proposes no key value:
+
+- **143r.2**: at about (2520-2620, 165) on the 3652 x 2692 spread the dotted A-like shape leads straight into the two P signs; he would shorten `‹A· 8̊ P P›` to `‹A· P P›`. At about (2985, 145) a small raised v-shaped mark sits between the final grid and *Ras*, with an unclear attachment; the heading stays unresolved.
+- **143r.5**: at about (2895, 355), above the loop after `P F h`, a small angular 7 like the ordinary i sign; read as an insertion it gives *omni* before the doubtful loop, which supports the beginning of the edition's *omni{que}* (the ending still depends on context). He agrees on the h near (3140, 390).
+
+The image is behind the Archivinformationssystem session route and was not opened here, so none of the three points was checked against the scan. Not applied: `transcription.txt` (143r.2 still has `‹A· 8̊ P P›`), `decryption.txt`, the counts and the read share are unchanged. Open the spread at the cited places if the sign needs a decision.
+
 ## Remaining gaps
 
 - 18 groups left unresolved (4 in Malvezzi's Italian heading, 143r l. 2); {Bareo} and one group in 145v l. 17 not identified.

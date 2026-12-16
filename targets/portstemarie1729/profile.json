@@ -164,6 +164,15 @@
    "kind": "verification",
    "what": "Marked the unmarked departures found by the decrypt audit: in texts/p5_reading.md, [ ] round the supplied letters of four words (adr[es]se, [?fe]r[ez], sçavoi[r], Mande[z]); no letter changed. The dropped syllable 'se' of group 1019 is stated in the header, not marked. Header corrected and the two normalised spellings stated. Page: the same marks in the quoted reading and three words added to the sentence on brackets. Audit script: 4 of 83 words depart. v2_score hole rate of the reading line 0.259 before, 0.286 after; read_share not changed.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Issue #2377: all 13 lines (141 groups) compared with ct_p5.txt; 138 agree, L3.2 = 163 already in the file. Proposals: L6.10 754 for 254, L9.11 926 for 726, L6.1 214 for 274. Crops on the Huntington IIIF image (15 Dec 2026, one AI reader) agree for 754 and 214 and, as a close call, for 926 (Beling read 726 in newcastle1729). Held as proposals; ct_p5.txt, key and counts unchanged (116 of 141; 118 if both 754 and 926 are accepted) (issue #2377, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader)",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -199,7 +208,15 @@
    "notes": "code table read off contemporary glosses, not recovered by search"
   },
   "notes": "The agent complains that Keene leaves him without orders during the accommodation and asks Newcastle for instructions. Group 1118 is open: filled here as 'trouver' from the sense, but glossed 'tain' in mssBLA 194 (HDL 60893 l. 14, retouched ink), recorded in targets/newcastle1729/. targets/newcastle1729 is the same document and key (duplicate folder, in progress).",
-  "credits": [],
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "note": "with Gemini (transcription) and OpenAI Codex (image check) as AI tools under his direction, all model work internal; he reports having reviewed the check: 13 lines (141 groups) of p. 5 compared; proposed 754 at L6.10, 926 at L9.11 and 214 at L6.1; no key values changed",
+    "date": "2026-12-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2377"
+   }
+  ],
   "texts": [
    {
     "doc": "mssBLA191-p5",

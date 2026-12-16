@@ -579,6 +579,12 @@
       "kind": "verification",
       "what": "Escalation record for the read-in-part stop rule: key-rebuild marked done with its failed outcome (frozen recto-to-verso fit of 10 Dec 2026 NOT VALIDATED, 41.92% against an 85% bar, best of 200 controls 27.95%); retry marked n/a because no extended key exists; siblings, clear-pages, known-keys and print were already recorded. No new analysis was run.",
       "result": "failed"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "verification",
+      "what": "Issue #2302 (agp1p7, Hamilton): an independent blind transcription of all 36 lines (598 tokens, 63 provisional sign labels) and a solve with his own annealing solver, made before he opened this folder; he reports about 98% word agreement with reading_es.txt, no change to any key value, and six places that were already bracketed. Taken as an outside verification. Not reproduced here: his solver and sign inventory are not in the repository, and his recto source is the 566 x 796 px catalogue facsimile, not the AGI image. No count in this profile or in NOTES changes.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -641,6 +647,13 @@
         "covers": "independent recto transcription and heading",
         "note": "With Claude, proposed the four-letter heading, reported two independent recto sign passes and compared them with the published key.",
         "source": "https://github.com/dbourdeau/cyphersolver/pull/1671#issuecomment-7578527332"
+      },
+      {
+        "who": "agp1p7",
+        "role": "verification",
+        "note": "Blind transcription of all 36 lines and his own solve before opening the folder, with Gemini and a C# annealing solver; about 98% word agreement, no key value changed. Not rerun here: solver and sign inventory are not in the repository.",
+        "date": "2026-12-15",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2302"
       }
     ],
     "gaps": [
