@@ -143,6 +143,13 @@ counted once (the 112 of the decoder check counts its two halves). Each is score
 - Class unchanged: **read in part**. The unit figures (537 of 587 by the reviewer's rule) are sign counts and stay as
   they are, beside the word figure.
 
+## Second look at c. 1r, line 12 (issue 2368, 15 Dec 2026)
+
+Craig Vander Galien (issue #2368, 14 Dec 2026; Gemini and OpenAI Codex as tools under his direction, all model work internal; he reports reviewing the check) compared the cipher words of L01-L18 of c. 1r with `transcription.txt`, `review.tsv` and the published key and aliases, and lists the 72 bracketed groups in the edition's line order. He proposes no key value. One place differs from the frozen transcription, two are confirmed:
+
+- **L12, third cipher word**: he reads `R3qcngc`, with no separate 7 between the lower arm of R and the curved 3; on L02 `R73qcng` has a clear bar and diagonal. With the L02 values the word gives *peuosto*, and *p[r]evosto* would have the r supplied. The frozen L12 transcription has `R73qcngc` (*preuosto*). Our look (15 Dec 2026, an AI agent for the maintainers, one reader, crops of L12 and L02 from the Estense IIIF image) : L12 shows R followed by a curved 3 with no separate angular 7; L02 shows R, an angular 7, then 3. The observation holds at that crop. Recorded as an apparatus note only: the stamped transcription, the reading, the counts and the key are not changed.
+- L09 first word: he keeps the edition's `f6c7tc` (a supplied from context; the fold hides the left side of the sign, which he first took for 4). L16 first word: he agrees with `pυl4oc` (*ingano*), already adopted after issue 427.
+
 ## Remaining gaps
 
 - codes for persons: I. (five times), PP., 25. and .50. (twice, in the clear text) - blocker: open-codes; not identified, and no other letter of the correspondence has been looked for

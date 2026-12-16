@@ -1,0 +1,54 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "riga1709 H1 (pre-registered key_v1.tsv on virgin blind double-read R0000913_00379L, 970 groups, 100.00% A/B agreement)",
+ "measured_at": "2026-12-15T15:11:07Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "7da57e6d1abd57150bda37ea2838500575e58828f3e55ad94a052a79d57b0df0",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "adc9af93916fba471f16a9389ed4a41337a0de6848c73db1e86c2c632db7a2e8",
+  "key_v1.tsv": "3d52a391ebc2be9b11ca9860a7c46d82d9015c24bda0f979b8554e021cc47c32",
+  "holdout_00379L.txt": "bed809cc9e757e271231b425f9d7d17dc9dd1534cd8bd0100489c40c703466a7",
+  "lexicon_de_v1.txt": "67097766505268df665a778d13e5e9f7cd238453848dd342619d5903597b2ebe"
+ },
+ "git": {
+  "manifest_commit": "57ae50ed4cad9488755e96cda7248690afb87860",
+  "manifest_commit_on_remote": [
+   "fork/riga1709-r0000913"
+  ],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-15T15:10:46Z"
+  },
+  "head_at_measure": "57ae50ed4cad9488755e96cda7248690afb87860"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.15.2",
+ "metric": "lex",
+ "groups": 970,
+ "coverage": 0.999,
+ "score": 0.8144,
+ "controls": {
+  "n": 200,
+  "seed": 20261215,
+  "best": 0.3775,
+  "p95": 0.2449,
+  "mean": 0.1179,
+  "sd": 0.0692,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 10.07,
+ "criterion": {
+  "threshold": 0.45,
+  "margin": 0.2,
+  "bar": 0.5775
+ },
+ "verdict": "VALIDATED"
+}
