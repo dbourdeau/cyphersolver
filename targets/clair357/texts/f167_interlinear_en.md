@@ -22,10 +22,10 @@ relying on one side, the same is done from elsewhere, [?to your servants].
 
 I have sent to Randan the letters for the Queen of Navarre, and I believe she will have them soon. [I] received
 yesterday a letter from Villeroy, who wrote to me that, to satisfy Monsieur de Mayenne at his urging, prayers and
-requests, [the King] has made his [?edict] at the first [?return], as the reiters and Swiss and the rest are also
+requests, he has been [?promised] his return, as the reiters and Swiss and the rest are also
 withdrawing. For I [?myself] believe that, for want of everything, and even of men, he could not do […]; nevertheless
 this occasion will be used to conclude the peace, and if some advantage is given to the Huguenots, they will rely
 [on the] breaking up of this army, which will come and pass over our bellies and finish ruining this poor country.
-[He] is well, [?I am your servant]. I send [you] [?letters] from M. de la Forest.
+[He] is well, [?I am your servant]. I send [you] letters from M. de la Forest.
 
 28 October 1586.

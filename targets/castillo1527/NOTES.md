@@ -10186,3 +10186,18 @@ for face in ("179r", "179v"):
 ~~~
 
 The [minimum word sets for the landing date](CHECKS.md#12-december-2026--how-few-words-locate-the-landing-date) isolate the dependence on sign 63 at position 71.
+
+## Independent blind check by Hamilton (agp1p7, issue #2302, 15 Dec 2026)
+
+agp1p7 (named Hamilton in the issue) reports an independent blind transcription and solve of both faces, made before he
+opened this folder: 36 lines, 598 cipher tokens, 63 provisional sign labels (the four look-alike pairs open-arch d / closed-loop n,
+circled l / a, b / m and Rx / m were separated in a second pass), a C# annealing solver with a 4-gram model of 1520s Castilian,
+with Gemini for the visual transcription. He reports about 98% word-level agreement with `reading_es.txt`, no key value to
+change, and six places where his first blind pass differed or stayed uncertain, all already bracketed here (r.1.3-4
+`[?presente]`, r.4.4-8 `[?cinco]` and `[?con]`, r.8.17-9.4 `[?fleyte]`, v.1.13-17 `allá i` against `allí`, the cursive `dhos`
+on v.10, and v.14 `+3` as `Z3` = `l`, supporting `que [?lo]`).
+**Recorded as an outside verification; nothing in the counts, the key or the reading changes.** What we could not check:
+his solver and his full sign inventory are not in the repository (the issue prints his labelled transcription and the
+Pass B keystream only), his recto source is the 566 x 796 px facsimile of the Costa Rica exhibition catalogue and Mena
+Garcia's p. 251, not the AGI image, and his "Z = +22.71" is against a random-key null he built himself. We have not
+re-derived it. The "98%" is his own figure, not a count made here.
