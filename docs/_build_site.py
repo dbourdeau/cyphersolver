@@ -1109,12 +1109,18 @@ def sponsors_band():
     rest = [x for x in act if x.get('tier') != 'patron']
     top = (f'  <div class="sp-top"><p class="sp-h">Supported by</p><div class="sp-row">{"".join(_sponsor_item(x, False) for x in patrons)}</div></div>\n'
            if patrons else '')
-    row = ''.join(_sponsor_item(x, False) for x in rest) + '<a class="sp empty" href="sponsors.html#tiers">Sponsor from $100 &rarr;</a>'
-    return ('<!-- sponsors:start -->\n<section class="spband" aria-labelledby="sp-h">\n' + top +
-            '  <p class="sp-h" id="sp-h">Made possible by</p>\n'
-            f'  <div class="sp-row">{row}</div>\n'
-            '  <p class="sp-cta"><span>Help keep Cyphersolver free and ad-free.</span> '
-            '<a href="support.html">Give any amount &rarr;</a></p>\n</section>\n<!-- sponsors:end -->')
+    row = ''.join(_sponsor_item(x, False) for x in rest)
+    credits = (f'  <div class="sp-credits"><p class="sp-h">Made possible by</p><div class="sp-row">{row}</div></div>\n'
+               if row else '')
+    return ('<!-- sponsors:start -->\n<section class="spband" aria-labelledby="sp-h">\n' + top + credits +
+            '  <div class="sp-pitch">\n'
+            '    <div class="sp-copy"><p class="sp-h">Sponsorship</p>\n'
+            '      <h2 id="sp-h">Help decipher the next letter</h2>\n'
+            '      <p>Your sponsorship pays for AI computing time, expert review and hosting so everyone can explore the archive for free, without ads.</p>\n'
+            '    </div>\n'
+            '    <div class="sp-actions"><a href="sponsors.html#tiers">Sponsor from $100 <span aria-hidden="true">&rarr;</span></a>'
+            '<a href="support.html">Give any amount</a></div>\n'
+            '  </div>\n</section>\n<!-- sponsors:end -->')
 
 def sponsors_wall():
     act = sponsor_list()
@@ -1401,8 +1407,7 @@ FEATURED = ['qaysarani1350', 'burr1804', 'siena12', 'stade1710', 'lejava1921', '
 BROWSE_LANGS = 6        # languages listed under "Browse the write-ups"; the filter on writeups.html has the rest
 
 def press_html():
-    """The home page hero's "As seen in" line, from press.json: one link per published piece, newest first (press.json lists them oldest first). A piece with
-    no url (announced, not yet out) is not shown."""
+    """Show published coverage from press.json, newest first."""
     items = [x for x in json.loads((HERE.parent / 'press.json').read_text(encoding='utf-8'))['items'] if x.get('url')]
     if not items:
         return '<!-- press:start -->\n<!-- press:end -->'
@@ -1411,15 +1416,16 @@ def press_html():
         lang = f' hreflang="{x["lang"]}"' if x.get('lang') else ''
         name = html.escape(x.get('label') or x['outlet'])
         # a logo (a file in docs/) stands for the name when the entry has one and the file is there; it is drawn in the
-        # hero's ink unless "logo_colours" keeps its own colours (a logo that is a filled box would become a blank one)
+        # page's ink unless "logo_colours" keeps its own colours (a logo that is a filled box would become a blank one)
         logo = x.get('logo')
         if logo and (HERE / logo).exists():
-            cls = 'lg' if x.get('logo_colours') else 'lg mono'
+            cls = 'lg' if x.get('logo_colours') else 'lg press-ink'
             return (f'<a class="haslogo" href="{html.escape(x["url"], quote=True)}" rel="noopener"{lang}{tip}>'
                     f'<img class="{cls}" src="{html.escape(logo, quote=True)}" alt="{name}" loading="lazy"></a>')
         return f'<a href="{html.escape(x["url"], quote=True)}" rel="noopener"{lang}{tip}>{name}</a>'
-    return ('<!-- press:start -->\n  <p class="seen"><span>As seen in</span> ' + ' &middot; '.join(link(x) for x in reversed(items))
-            + '</p>\n<!-- press:end -->')
+    return ('<!-- press:start -->\n<section class="coverage" aria-labelledby="press-title">\n'
+            '  <h2 id="press-title">As seen in</h2>\n  <div class="press-links">\n    '
+            + '\n    '.join(link(x) for x in reversed(items)) + '\n  </div>\n</section>\n<!-- press:end -->')
 
 
 def browse_html():
@@ -1758,7 +1764,7 @@ def process(path):
     s = re.sub(r'<h2((?![^>]*\bid=)[^>]*)>(.*?)</h2>', add_id, s, flags=re.S)
     # contents strip
     s = re.sub(r'<nav class="toc".*?</nav>\n*', '', s, flags=re.S)      # also eat blank lines an earlier build left
-    if slug not in ('index', 'findings'):
+    if slug not in ('index', 'findings', 'sponsors'):
         toc = toc_html(s)
         if toc: s = re.sub(r'<main>\n*', lambda m: '<main>\n' + toc, s, count=1)
     # lead figure: pages that have an image in the manifest but no figure of their own get one after the contents strip

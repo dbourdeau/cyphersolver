@@ -551,7 +551,7 @@ main .duo .listhead {margin:1.9rem 0 0}
 
 /* Project introduction between the live totals and the films. */
 .project {width:var(--spread);margin:0 auto;border-bottom:var(--fine)}
-.project-grid,.project-links {
+.project-grid {
   display:grid;grid-template-columns:minmax(0,1.17fr) minmax(0,1fr);
   gap:clamp(2rem,4.5vw,4.6rem);align-items:center;
 }
@@ -573,34 +573,74 @@ main .duo .listhead {margin:1.9rem 0 0}
   content:"";width:10px;height:12px;border:1.5px solid currentColor;border-radius:2px;
   box-shadow:-3px -3px 0 -1px var(--gold),-4px -4px 0 -1px currentColor;
 }
-.project .jl-k,.project .seen span,.project .sp-h {
-  font:600 .73rem/1.4 var(--ui);color:var(--gold);text-transform:uppercase;letter-spacing:.14em;
+.project .jl-k,.coverage h2,.spband .sp-h {
+  font:600 .73rem/1.4 var(--ui);color:var(--gold);text-transform:uppercase;letter-spacing:.16em;
 }
-.project-links {padding:1.25rem 0;border-top:1px solid var(--rule)}
-.project .seen {
-  display:flex;align-items:center;gap:.65rem 1rem;flex-wrap:wrap;
-  font:.88rem/1.4 var(--ui);color:var(--muted);margin:0;
+.coverage,.spband {width:var(--spread);margin:0 auto}
+.coverage {padding:clamp(2rem,3vw,3rem) 0}
+.coverage h2 {
+  display:flex;align-items:center;justify-content:center;gap:1.2rem;
+  margin:0 0 1.45rem;padding:0;border:0;
 }
-.project .seen a.haslogo {border:0;display:flex}
-.project .seen .lg {height:2.6rem;width:auto;max-width:15rem}
-:root:not([data-theme="light"]) .project .seen .lg.mono {filter:brightness(0) invert(.93) sepia(.2)}
-.project .spband {
-  padding:0;margin:0;gap:.35rem 1.25rem;border:0;background:none;color:var(--muted);
-  font:.875rem/1.5 var(--ui);align-items:center;
+.coverage h2::before,.coverage h2::after {content:"";width:4rem;height:1px;background:currentColor;opacity:.5}
+.press-links {
+  display:flex;flex-wrap:wrap;justify-content:space-evenly;align-items:center;
+  gap:1rem clamp(.8rem,2vw,2rem);max-width:74rem;margin:auto;
 }
-.project .spband .sp-cta {display:contents;font-size:.84rem}
-.project .spband .sp-cta span {flex-basis:100%}
-.project .spband .sp-cta a {border:0;font-size:.875rem;white-space:nowrap}
-.project .spband .sp-row {order:1}
-.project .spband:has(.sp-row > .sp:not(.empty)) .sp-cta {display:block;flex-basis:100%;order:2}
-@media(min-width:761px) and (max-width:1120px){
-  .project .seen span {flex-basis:100%}
-  .project .seen {gap:.7rem .55rem}
-  .project .seen .lg {height:2.1rem}
+.press-links a {
+  display:flex;align-items:center;justify-content:center;min-height:48px;border:0;color:var(--ink);
+  font:italic 600 1.34rem/1.05 Georgia,serif;letter-spacing:-.035em;text-align:center;
+  transition:opacity .2s;
 }
-.project .spband .sp.empty {border:0;border-radius:0;padding:0;color:var(--gold2)}
-.project .spband a:hover {text-decoration:underline;text-underline-offset:.2em;background:none}
-.project .spband:has(.sp-row > .sp.empty:only-child):not(:has(.sp-top)) .sp-h {display:none}
+.press-links a:hover {opacity:.76}
+.press-links .lg {height:2.4rem;width:auto;max-width:12rem;object-fit:contain}
+.press-links .lg:not(.press-ink) {height:2.85rem}
+:root:not([data-theme="light"]) .press-links .press-ink {filter:brightness(0) invert(.94) sepia(.15)}
+.spband {
+  display:block;padding:0;border:1px solid #82653f;border-radius:9px;
+  background:radial-gradient(ellipse 50% 160% at 0 50%,#25343d,transparent),linear-gradient(110deg,#142435,#101c2b 70%,#182738);
+  color:#d6dee5;--gold:#efc17a;--gold2:#ffdfaa;
+}
+.spband .sp-top,.spband .sp-credits {
+  display:flex;align-items:center;flex-wrap:wrap;gap:1rem;padding:1.5rem 4%;border-bottom:1px solid var(--hairline);
+}
+.sp-pitch {
+  display:grid;grid-template-columns:auto 1fr auto;align-items:center;
+  gap:clamp(1.5rem,3vw,3rem);padding:clamp(2rem,3vw,3rem) 4%;
+}
+.sp-pitch::before {
+  content:"";width:clamp(8rem,13vw,12rem);aspect-ratio:1;
+  background:url(compass.svg) center/40% no-repeat,url(sponsor-dial.svg) center/contain no-repeat;
+}
+.sp-copy h2 {
+  margin:.55rem 0 .75rem;padding:0;border:0;color:#fff6e5;
+  font:400 clamp(2rem,3.25vw,3.25rem)/1.06 "Times New Roman",serif;letter-spacing:-.035em;text-wrap:balance;
+}
+.sp-copy p:last-child {margin:0;max-width:58ch;font:1rem/1.6 var(--ui);text-wrap:pretty}
+.sp-actions {display:grid;justify-items:center;gap:.55rem;font:600 .96rem/1.4 var(--ui)}
+.sp-actions a {display:flex;align-items:center;justify-content:center;min-height:44px;color:#ffe0aa;border:0}
+.sp-actions a:first-child {gap:1rem;background:#efc17a;color:#161e27;border-radius:5px;padding:.8rem 1.3rem}
+.sp-actions span {font-size:1.3rem;line-height:1}
+.sp-actions a:first-child:hover {background:#ffdaa1}
+.sp-actions a:last-child:hover {text-decoration:underline;text-underline-offset:.25em}
+@media(max-width:1060px){
+  .press-links a:last-child:nth-child(odd) {grid-column:1/-1}
+  .press-links {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:34rem}
+  .sp-pitch {grid-template-columns:auto 1fr}
+  .sp-pitch::before {grid-row:span 2}
+  .sp-actions {display:flex;flex-wrap:wrap;gap:.5rem 1.3rem}
+}
+@media(max-width:700px){
+  .press-links {gap:.7rem 1rem}
+  .press-links a {font-size:clamp(1rem,4.5vw,1.3rem);text-wrap:balance}
+  .press-links .lg {max-width:100%;height:1.85rem}
+  .press-links .lg:not(.press-ink) {height:2.15rem}
+  .sp-pitch {display:flex;flex-direction:column;text-align:center;gap:1.2rem;padding:1.8rem 6% 1rem}
+  .sp-pitch::before {width:6.5rem}
+  .sp-copy p:last-child {font-size:.94rem;text-wrap:balance}
+  .sp-actions {flex-direction:column;width:100%;gap:.25rem}
+  .sp-actions a:first-child {width:min(100%,19rem)}
+}
 .project .hc-notice {margin:0;padding-block:1rem;font:.925rem/1.6 var(--ui);border-bottom:0}
 .hc-notice summary {font-weight:500}
 .hc-notice .bar {border-radius:6px;background:var(--panel2);overflow:hidden}
@@ -669,15 +709,11 @@ footer .in nav {display:flex;flex-wrap:wrap;gap:.65rem 1.25rem}
   main .duo .folds.open > h2 {font:var(--title);margin-top:2rem}
   main .duo .cs-src {margin-top:1rem}
   main .duo .cattop .t {font-size:.95rem}
-  .project-grid,.project-links {display:flex;flex-direction:column;align-items:stretch;gap:1.3rem}
-  .project .spband {gap:.35rem 1rem}
+  .project-grid {display:flex;flex-direction:column;align-items:stretch;gap:1.3rem}
   .project-copy p {font-size:.94rem}
   .project-copy .meta {font-size:.79rem}
   .project .joinline {padding:0;border:0;gap:.6rem}
   .project .joinline code {font-size:.83rem}
-  .project .seen {gap:.65rem;font-size:.85rem}
-  .project .seen span {flex-basis:100%}
-  .project .seen .lg {height:2.2rem}
   footer {padding-bottom:6rem}
 }
 @media(max-width:365px){
