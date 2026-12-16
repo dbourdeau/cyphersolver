@@ -3,8 +3,8 @@
 Cipher instructions from Danish Chancery secretary **Conrad Biermann** (Copenhagen) to Danish Resident **Christopher Lindenow** in Stockholm, January–April 1675, on the eve of the Scanian War (*Skånska kriget*).
 
 - **Archive:** Rigsarkivet (Copenhagen), TKUA Almindelig del, *Conrad Biermanns kopibog over udgående skrivelser til danske ministre i udlandet 1675* (Daisy `heid 2130515`, unit `S-1418`; Arkivalieronline `epid 15552891`, images `014R–015L`, `022L`, `071L–R`, `130R–131L`).
-- **Catalogue entry:** Unsolved Catalogue `#465` (sibling family to `targets/biermann1675/`, previously listed as keyless: *"Lindenow, Stockholm | French | 700-986 | unknown"*).
-- **Coverage:** 379 / 390 cipher groups mapped (97.2%) across all 4 cipher-bearing Lindenow letters in the 1675 copybook; 176 / 193 cipher words sure (91.2%, read in part).
+- **Catalogue entry & prior work:** Unsolved Catalogue `#465` (sibling family to `targets/biermann1675/`). First broken in part by **Tomáš Pavuk** in PR `#721` (issue `#679`, 16 Nov 2026: 56-code key and partial reading of 22 Feb 1675), building on **Daniel Bourdeau's** copybook survey and 20 Feb Meyercron clear parallel crib. This update extends `key.tsv` to **158 entries** with **7 substantive corrections** against PR `#721` (`10: l→s`, `22: z→s`, `26: y→c`, `564: de→du`, `578: et→dans`, `852: present→par`, `942: on→son`), adds readings and English translations for 11 Jan, 18 Jan, and 12 Apr 1675, and expands 22 Feb 1675 from `54/84` to `79/84` sure cipher words.
+- **Coverage:** 379 / 390 cipher groups mapped (97.2%) across all 4 cipher-bearing Lindenow letters in the 1675 copybook; 176 / 193 cipher words sure (91.2%, read in part, open avenues).
 
 ## Historical highlights
 

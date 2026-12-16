@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "lindenow1675",
-  "title": "Conrad Biermann (Copenhagen) to Danish Resident Christopher Lindenow (Stockholm), Jan–Apr 1675: keyless French cipher dispatches in Biermann's copybook (Catalogue #465)",
+  "title": "Conrad Biermann (Copenhagen) to Danish Resident Christopher Lindenow (Stockholm), Jan–Apr 1675: extended key (158 entries, 7 corrections) and readings across all four cipher letters (Catalogue #465)",
   "documents": [
     {
       "id": "jan1675",
@@ -22,7 +22,7 @@
         "location": [
           "none"
         ],
-        "source": "Unglossed copybook register; kept unopened until after Stage 1 RFC 3161 key freeze."
+        "source": "Unglossed copybook register; our two AI readers inspected only the Rigsarkivet JPEG scans without opening targets/lindenow1675/texts/ on main, though 1675-01-11 and 1675-01-18 were already committed on main in PR #721 (16 Nov 2026)."
       },
       "length": {
         "tokens": 71,
@@ -131,17 +131,17 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "where": "Catalogue #465 and targets/biermann1675/NOTES.md record the Lindenow Stockholm 700-986 family as keyless; no matching key sheet was found in TKUA Chiffer 1670-1709 (heid 2132747).",
-      "found": "not found",
-      "used": false
+      "exists": "partial",
+      "where": "Already in this repository on main since PR #721 (issue #679, Tomáš Pavuk, 16 Nov 2026): same catalogue entry (#465), same 20 Feb Meyercron parallel crib (found by Daniel Bourdeau in targets/biermann1675/NOTES.md), a 56-code key, transcriptions of all four letters, and a partial reading of 22 Feb 1675.",
+      "found": "before attempt",
+      "used": true
     },
     "inputs": [
       "images",
       "crib"
     ],
     "attack": "crib",
-    "human_role": "Viktor Kvant directed AI agents that aligned the 070R Meyercrone parallel crib against 071R, reconstructed the 5-vowel syllabary and homophonic sign/number alphabets across 071L-R and 130R-131L, froze key_v1.tsv with DigiCert RFC 3161 before opening the Jan 1675 letters, ran independent dual blind transcription on virgin 014R+015L+022L (71/71 = 100% agreement), executed one-shot holdout measurement, and produced readings and English translations for all four letters.",
+    "human_role": "Tomáš Pavuk chose the target, produced the first 56-code key and partial reading of 22 Feb 1675 (PR #721, 16 Nov 2026), using Daniel Bourdeau's Meyercron crib pointer. Viktor Kvant subsequently directed AI agents to extend the key to 158 entries (correcting 7 substantive values), produce a unified set of transcriptions, French readings, and English translations for all four letters (11 Jan, 18 Jan, 22 Feb, 12 Apr 1675), and run a two-stage RFC 3161 holdout on 11 & 18 Jan 1675 (images inspected directly without opening main's text files, though those letters were already on main).",
     "models": [
       "Gemini (Viktor Kvant's AI agents)"
     ],
@@ -222,8 +222,8 @@
     },
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
-    "first_break": true,
-    "key_evidence": "Exact 29-token parallel crib on 071R vs Meyercrone 070R, full 5-vowel French syllabary geometry across 400-986, two-stage DigiCert RFC 3161 blind holdout on virgin Jan 1675 letters (0/200 controls, z = +3.72, tools/holdout/check.py valid), and deterministic replay across all 4 cipher-bearing Lindenow letters (379/390 = 97.2% tokens mapped).",
+    "first_break": false,
+    "key_evidence": "Exact 29-token parallel crib on 071R vs Meyercrone 070R (first pointed out by Daniel Bourdeau; first 56-code key by Tomáš Pavuk in PR #721), extended here to 158 entries with full 5-vowel French syllabary geometry across 400-986 and 7 substantive corrections against PR #721 (10: l->s, 22: z->s, 26: y->c, 564: de->du, 578: et->dans, 852: present->par, 942: on->son). Two-stage DigiCert RFC 3161 holdout on Jan 1675 (0/200 controls, z = +3.72, lex = 0.2661 vs bar 0.3572, NOT VALIDATED; tools/holdout/check.py valid; readers did not open main's files, though 11 & 18 Jan were already committed on main). Deterministic replay maps 379/390 tokens (97.2%) across all 4 letters.",
     "contribution": [
       "transcription",
       "key recovered"
@@ -239,10 +239,60 @@
     "provenance": "contributed",
     "credits": [
       {
-        "who": "kvant",
+        "who": "pavuk",
         "role": "solution",
-        "note": "Crib alignment, syllabary and homophonic key recovery across all 4 Lindenow 1675 letters (Catalogue #465), two-stage RFC 3161 blind holdout, transcriptions, French readings, and English translations.",
+        "note": "catalogue 465, the Lindenow cipher of the Biermann copybook: key rebuilt on the letter of 22 February 1675 from the clear Meyercron letter and read in part, with OpenAI GPT-6 (Codex) and an independent review by Claude (Anthropic); issue #679",
+        "date": "2026-11-15",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/679"
+      },
+      {
+        "who": "pavuk",
+        "role": "transcription",
+        "note": "the four letters to Lindenow (11 and 18 January, 22 February, 12 April 1675) from the Rigsarkivet images, with AI agents",
+        "date": "2026-11-16"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "the copybook survey and the find that the Lindenow letter of 22 February runs nearly word for word with the clear Meyercron letter of 20 February (targets/biermann1675/NOTES.md)"
+      },
+      {
+        "who": "kvant",
+        "role": "key corrected",
+        "note": "extended key from 56 to 158 entries with 7 substantive corrections (10, 22, 26, 564, 578, 852, 942), added readings and English translations for 11 Jan, 18 Jan, and 12 Apr 1675, expanded 22 Feb reading (79/84 sure words), and ran pre-registered two-stage RFC 3161 holdout, with AI agents",
         "date": "2026-12-15"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Seven open codes on 11 January 1675: 568, 966, 291, 378, 858, 185, 825",
+        "blocker": "open-codes",
+        "detail": "Each occurs once in 11 Jan 1675 and does not recur in the other three cipher-bearing letters."
+      },
+      {
+        "item": "Open codes 607 and ALF (formerly G18) and partially opaque run 'sont par-e-ment' on 22 February 1675",
+        "blocker": "open-codes",
+        "detail": "607 and ALF occur once each; a fifth letter or draft would fix them."
+      },
+      {
+        "item": "Two open codes on 12 April 1675: 39 and 32",
+        "blocker": "open-codes",
+        "detail": "Proper-name/title code [39] and terminal verb code [32] occur once each."
+      },
+      {
+        "item": "Short clear quotation after 'ses propres mots' (22 February 1675)",
+        "blocker": "illegible",
+        "detail": "A few words in clear (perhaps German) not read on the scan."
+      },
+      {
+        "item": "Copybook drafts and Lindenow's incoming 1675 dispatches",
+        "blocker": "needs-physical-access",
+        "detail": "TKUA Almindelig del 1 nr. 130 (Daisy unit 2951037) and TKUA Speciel del Sverige (units 12924151, 12928820) are paper-only in Rigsarkivet."
+      },
+      {
+        "item": "Original archival key sheet for the Lindenow 1675 family",
+        "blocker": "no-key-material",
+        "detail": "No matching key sheet was found in TKUA Chiffer 1670-1709 (heid 2132747), though one may survive elsewhere in Rigsarkivet."
       }
     ],
     "texts": [
@@ -258,12 +308,6 @@
         "read_share": 0.7674,
         "cipher_words": 43,
         "holes": 10,
-        "reading_review": {
-          "grade": "B",
-          "by": "Viktor Kvant (AI-assisted reading check)",
-          "date": "2026-12-15",
-          "note": "Blind double-read (71/71 exact A/B agreement); 64/71 tokens mapped (90.1%), 33/43 cipher words sure; seven open name/word codes ([568], [966], [291], [378], [858], [185], [825]) and scribal anomalies marked rather than forced."
-        },
         "summary": "Dutch Estates debate sending allied troops into Swedish German territory to live off the land as the Swedes do in Brandenburg, while a hawkish faction finds this remedy not vigorous enough and urges immediate open rupture with Sweden (11 Jan); King is pleased with Lindenow's enclosed list (18 Jan)."
       },
       {
@@ -278,12 +322,6 @@
         "read_share": 0.9405,
         "cipher_words": 84,
         "holes": 5,
-        "reading_review": {
-          "grade": "B",
-          "by": "Viktor Kvant (AI-assisted reading check)",
-          "date": "2026-12-15",
-          "note": "194/196 tokens mapped (99.0%), 79/84 cipher words sure; third passage verified verbatim against Meyercrone 20 Feb crib (070R); two opaque tokens ([607], [ALF]) and 'sont par-e-ment' left open."
-        },
         "summary": "Commends Lindenow's assessment of Sweden's military build-up in Germany, laments that those feeling its hardships take so little trouble to set it right, and reports that Count Niels Brahe's draft treaty is wholly to Sweden's advantage without the slightest substance for Denmark."
       },
       {
@@ -298,16 +336,12 @@
         "read_share": 0.9697,
         "cipher_words": 66,
         "holes": 2,
-        "reading_review": {
-          "grade": "A",
-          "by": "Viktor Kvant (AI-assisted reading check)",
-          "date": "2026-12-15",
-          "note": "121/123 tokens mapped (98.4%), 64/66 cipher words sure; continuous idiomatic 17th-century French reading with only person code [39] and terminal verb code [32] left bracketed."
-        },
         "summary": "Swedish ambassador Count Niels Brahe raises Charles XI's marriage suit to Danish Princess Ulrika Eleonora alongside stalled Gottorp talks and is told the two matters must not be mixed, that this manner of making love is scarcely gallant, and that the Princess deserves a separate negotiation."
       }
     ],
-    "key_file": "key.tsv",
+    "key_file": [
+      "key.tsv"
+    ],
     "class": "read in part"
   }
 }
