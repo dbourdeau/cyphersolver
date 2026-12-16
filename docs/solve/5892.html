@@ -90,19 +90,22 @@ THE CIPHER
     - UNM archive item description: https://econtent.unm.edu/digital/collection/fapecft/id/493
 
 WHAT IS KNOWN
-  Status: Original cipher facsimile reviewed. The long group sequence differs from the 1 May telegram in item 498, f. 41, and from the published Scott–Obregón memorandum. The other 2 May military report starts differently.
+  Known so far (checked 16 Dec 2026): Read here: 41 of 41 cipher words, 0 holes (targets/carranza1916-fapecft, read with known key (the BZBK key of impossiblebearclaw, PR #1857)); PDF p. 59 bears folio number 112. Counts from the profile outcome.texts, checked 16 Dec 2026; credits as in the profile (Craig Vander Galien: solution; impossiblebearclaw: the BZBK key). Raised in issue #2485, Craig Vander Galien, 16 Dec 2026 (no solve credit asked). The scan was not opened for this update; the earlier status text predates the reading.
+  Still open: Nothing counted open; see the target's NOTES for repairs marked.
+  History and prior art: Original cipher facsimile reviewed. The long group sequence differs from the 1 May telegram in item 498, f. 41, and from the published Scott–Obregón memorandum. The other 2 May military report starts differently.
   Outcome so far: not yet attempted by the project
   Check first: Compare the original facsimile and associated correspondence before transcription.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/carranza1916-fapecft/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/carranza1916-fapecft/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/carranza1916-fapecft/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -142,7 +145,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/carranza1916-fapecft/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+5892&amp;target=catalogue+5892
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -158,12 +161,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> 07 28 70 19 95 32 87 71 14 (https://econtent.unm.edu/digital/api/collection/fapecft/id/493/download#page=59; checked 2026-12-08 by dbourdeau with Codex) <a href="https://econtent.unm.edu/digital/api/collection/fapecft/id/493/download#page=59" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 16 Dec 2026</span> Read here: 41 of 41 cipher words, 0 holes (targets/carranza1916-fapecft, read with known key (the BZBK key of impossiblebearclaw, PR #1857)); PDF p. 59 bears folio number 112. Counts from the profile outcome.texts, checked 16 Dec 2026; credits as in the profile (Craig Vander Galien: solution; impossiblebearclaw: the BZBK key). Raised in issue #2485, Craig Vander Galien, 16 Dec 2026 (no solve credit asked). The scan was not opened for this update; the earlier status text predates the reading.</p><p class="ko"><i class="o">open</i> Nothing counted open; see the target's NOTES for repairs marked.</p>
 
-
-<p><b>Status and prior art.</b> Original cipher facsimile reviewed. The long group sequence differs from the 1 May telegram in item 498, f. 41, and from the published Scott–Obregón memorandum. The other 2 May military report starts differently.</p>
+<p><b>History and prior art.</b> Original cipher facsimile reviewed. The long group sequence differs from the 1 May telegram in item 498, f. 41, and from the published Scott–Obregón memorandum. The other 2 May military report starts differently.</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project.</p>
 <p><b>Check first.</b> Compare the original facsimile and associated correspondence before transcription.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/carranza1916-fapecft/NOTES.md" rel="noopener">targets/carranza1916-fapecft/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/carranza1916-fapecft" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -186,7 +189,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=576f27cc"></script>
+<script src="catalogue-data.js?v=05157116"></script>
 <script src="site.js?v=5702de86"></script>
 </body>
 </html>
