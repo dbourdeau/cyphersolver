@@ -56,7 +56,7 @@
   </div>
 </div>
 <section class="hero">
-<div class="hero-ms" aria-hidden="true" style="--fl:1;--fd:1"><img src="sicilies1862_t29.jpg" width="1099" height="377" decoding="async" alt=""></div><!-- /hero-ms -->
+<div class="hero-ms" aria-hidden="true" style="--fl:1;--fd:1"><img src="sicilies1862_t29.jpg" width="1099" height="377" decoding="async" srcset="thumbs/sicilies1862_t29-480.webp 480w, thumbs/sicilies1862_t29-800.webp 800w, sicilies1862_t29.jpg 1099w" sizes="(max-width: 1000px) 100vw, 940px" alt=""></div><!-- /hero-ms -->
 <div class="cipherstrip" translate="no"><span>50 &middot; 254 &middot; 271 222 173 63 &middot; 648 &middot; 26 &middot; 92 99 123 &middot; 84 &middot; 62 205 163</span><span>[indicator] per e&middot;qui&middot;vo&middot;co [dispaccio] 5 gi&middot;ug&middot;no fu ci&middot;fra&middot;to</span><span>the first group shifts the row and the column of a 27 &times; 10 syllabary</span></div>
 <p class="kicker">Vienna &rarr; Rome &middot; shifted syllabary with fixed codes &middot; April 1861 &ndash; August 1862 &middot; key from the ciphertext alone, partial</p>
 <h1>Two Sicilies telegrams from Vienna, 1861&ndash;62</h1>
@@ -84,7 +84,7 @@
 
 <h2 id="file"><span class="num">01</span> The file</h2>
 <p>Gesandtschaft Wien 1703 is a file in the Bayerisches Hauptstaatsarchiv. After the fall of Gaeta, the Bourbon government of the Two Sicilies in exile sent telegrams from Vienna to Rome in cipher through the Bavarian legations. The file keeps the cipher sheets with French covering notes and telegraph receipts, and the covers and receipts give the dates. The telegrams covered here are numbered T19 to T31 in image order, which is not quite date order. In T19, of 29 April 1861, only the last 51 groups are in this system. The 15 before them belong to another and are copied for continuity only. The other twelve, T20 to T31, run from 1 April to 16 August 1862.</p>
-<figure data-credit="Bayerisches Hauptstaatsarchiv, Gesandtschaft Wien 1703, image 56 (f. 179), via the BayHStA IIIF viewer (crop)"><img src="sicilies1862_t29.jpg" width="1100" height="377" alt="Handwritten line headed Communication = followed by five lines of numbers separated by commas: 50, 254, 271, 222, 173, 63, 648, 26 and so on, ending 109, 157, 151" loading="lazy"><figcaption>T29, whose telegraph receipt is dated 8 June 1862. After <i>Communication =</i>, the indicator 50 and the groups that read <i>Per equivoco [dispaccio] 5 giugno fu cifrato con la chiave&hellip;</i> <span class="credit">Image: Bayerisches Hauptstaatsarchiv, Gesandtschaft Wien 1703, image 56 (f. 179), via the BayHStA IIIF viewer (crop).</span></figcaption></figure>
+<figure data-credit="Bayerisches Hauptstaatsarchiv, Gesandtschaft Wien 1703, image 56 (f. 179), via the BayHStA IIIF viewer (crop)"><img src="sicilies1862_t29.jpg" srcset="thumbs/sicilies1862_t29-480.webp 480w, thumbs/sicilies1862_t29-800.webp 800w, sicilies1862_t29.jpg 1099w" sizes="(max-width: 1000px) 100vw, 940px" width="1100" height="377" alt="Handwritten line headed Communication = followed by five lines of numbers separated by commas: 50, 254, 271, 222, 173, 63, 648, 26 and so on, ending 109, 157, 151" loading="lazy"><figcaption>T29, whose telegraph receipt is dated 8 June 1862. After <i>Communication =</i>, the indicator 50 and the groups that read <i>Per equivoco [dispaccio] 5 giugno fu cifrato con la chiave&hellip;</i> <span class="credit">Image: Bayerisches Hauptstaatsarchiv, Gesandtschaft Wien 1703, image 56 (f. 179), via the BayHStA IIIF viewer (crop).</span></figcaption></figure>
 
 <h2 id="system"><span class="num">02</span> The system</h2>
 <p>The table has 27 rows of ten cells. The first group of a telegram, the indicator K, gives a row shift (K divided by ten) and a column shift (the last figure of K). Every later group under 300 is deciphered by taking off the two shifts separately, row modulo 27 and column modulo 10, and looking up the cell. The first rows pair <i>ba be bi bo bu</i> with <i>ab eb ib ob ub</i> and repeat that vowel order through the consonants. Later rows hold clusters such as <i>gra</i>, <i>pre</i> and <i>sto</i>, single letters, numbers and a few short words. Groups of 300 and above keep their value whatever the indicator. Several of them come in pairs 200 apart with the same value: S.M. is 621 or 821, V.E. 660 or 860, the full stop 662 or 862.</p>
@@ -132,7 +132,6 @@
 <li><strong>The rest of the file.</strong> Telegrams in other systems in Gesandtschaft Wien 1703 are not covered here and stay open in catalogue 583. Fascio 1668 at Naples could still hold the key itself (blocker: needs access to the archive).</li>
 </ul>
 
-<!-- texts:start -->
 <!-- texts:start -->
 <h2 id="texts">Full texts</h2>
 <p>The transcription and the decryption of every document on this page, so that the reading can be used and checked. Short files are shown here; all are in the repository.</p>
@@ -1225,13 +1224,13 @@ Il Ministro Petrulla</pre></details>
 <p class="muted">Working files: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/sicilies1862">targets/sicilies1862</a> (transcriptions, line tables, key, word ledger, controls).</p>
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Craig Vander Galien, “Two Sicilies telegrams from Vienna, 1861–62”, Cyphersolver, posted 17 December 2026, repository commit bde8290c6a, https://cyphersolver.com/sicilies1862.html.</p>
-<p class="citebtns"><button type="button" data-copy="Craig Vander Galien, “Two Sicilies telegrams from Vienna, 1861–62”, Cyphersolver, posted 17 December 2026, repository commit bde8290c6a, https://cyphersolver.com/sicilies1862.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-sicilies1862,
+<p class="citetext">Craig Vander Galien, “Two Sicilies telegrams from Vienna, 1861–62”, Cyphersolver, posted 17 December 2026, repository commit 33250cbdff, https://cyphersolver.com/sicilies1862.html.</p>
+<p class="citebtns"><button type="button" data-copy="Craig Vander Galien, “Two Sicilies telegrams from Vienna, 1861–62”, Cyphersolver, posted 17 December 2026, repository commit 33250cbdff, https://cyphersolver.com/sicilies1862.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-sicilies1862,
   author = {Craig Vander Galien},
   title = {Two Sicilies telegrams from Vienna, 1861–62},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 17 December 2026, repository commit bde8290c6a},
+  note = {posted 17 December 2026, repository commit 33250cbdff},
   url = {https://cyphersolver.com/sicilies1862.html}
 }">Copy BibTeX</button></p>
 </details>
