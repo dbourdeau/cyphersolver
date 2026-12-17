@@ -79847,14 +79847,14 @@
    "counted": true,
    "year": 1450,
    "date": "15th century (DECODE placeholder 1450)",
-   "title": "Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1598, sign family L (5 records)",
+   "title": "Sforza chancery cipher slip, ASMi Carteggio Sforzesco cart. 1598 no. 108, lower slip (R5582; narrowed from sign family L)",
    "correspondents": "unknown",
    "place": "unknown",
    "language": "Italian",
    "region": "Italy",
    "period": "15th century",
-   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 (cart. 1591 where marked), nos. 90, 91, 108, 109, 110 (DECODE R5564, R5565, R5582, R5583, R5584)",
-   "folio_note": "Sign hand: ta, delta, square, double-cross, A f k, H x, superscript letters. Short letters; R5582 is two leaves.",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598, no. 108, lower slip (DECODE R5582)",
+   "folio_note": "The lower of the two slips on the R5582 image (stamped 164): a dense run of cipher with long runs of crossed and barred signs, in another cipher from the upper slip. The upper slip and R5564, R5565, R5583, R5584 (family L) are read in part in targets/genova1458 (17 Dec 2026).",
    "cls": "A",
    "status": "Split from catalogue 1311 on 14 Nov 2026 (targets/sforza1598/): the 110 cart. 1598/1591 cipher records are not one cipher. Grouped here by sign hand on 110-dpi text strips of the DECODE PDFs; R5481, R5483, R5494, R5525, R5552, R5557, R5566, R5569, R5578 are clear or nearly clear leaves and are left out; the groups are a proxy for keys, not proven keys, and may split further once a key sheet is matched. DECODE: status N/A, no metadata, no decipherment on the leaves.",
    "why": "Second half of the unread Sforza cipher pool; clear decipherments filed with it would make key recovery likely.",
@@ -79862,41 +79862,25 @@
    "solvability": 4,
    "difficulty": 3,
    "score_note": "Scored from full-page PDFs of every record in the family, viewed 14 Nov 2026 (targets/sforza1598/)",
-   "verify": "Pool and solve.",
+   "verify": "Family L split on 17 Dec 2026 (issue #2611): the R5582 lower slip is another cipher; try the key sheets of cart. 1597/1598 and Albertoni 97 on it.",
    "links": [
-    {
-     "label": "DECODE R5564",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5564"
-    },
-    {
-     "label": "DECODE R5565",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5565"
-    },
     {
      "label": "DECODE R5582",
      "href": "https://de-crypt.org/decrypt-web/RecordsView/5582"
-    },
-    {
-     "label": "DECODE R5583",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5583"
     }
    ],
    "seen": "image",
    "source": "DECODE Venice/Milan sweep",
    "prior_art": "open (checked 28 Oct 2026: CATALOGUE.md cat. 292 note; no published readings found)",
    "decode_ids": [
-    5564,
-    5565,
-    5582,
-    5583,
-    5584
+    5582
    ],
    "needs_archive_scan": "no",
    "access_note": "scans on DECODE (free login)",
    "ark": "",
-   "known": "Nothing read. prabal-rje recovered one key from the ciphertext alone and decoded R5564, R5565, R5582 p. 1 (rows 1 to 16), R5583 and R5584 (PR #825, 20 Nov 2026; targets/sforza1598/outside_prabal-rje_2026-11-19/): decoded, not read. Our own decoder reproduces his decodes; no key sheet or clear text checks the key. Key not confirmed on R5564 p. 1 and R5583 p. 1 (503 signs on 64 labels, 439 on 51: in the review of PR #825 his key scores below a hill-climb on the shuffled signs).",
-   "open": "A reading in sentences (the decodes have no word division). The rest of R5582 is not covered. His rows were not compared with the images.",
-   "as_of": "2026-11-20",
+   "known": "Nothing read of the lower slip. Family L (R5564, R5565, the R5582 upper slip, R5583, R5584), which this entry held until 17 Dec 2026, is read in part with a key Jakub Frąckiewicz recovered from the ciphertext alone (issue #2611; targets/genova1458, 750 of 773 cipher words); prabal-rje's decode of R5582 p. 1 (PR #825) covers rows 1 to 16, the upper slip, only.",
+   "open": "The lower slip of R5582: not transcribed, no key tried; the family L key does not apply (another sign set, by the contributor and the image).",
+   "as_of": "2026-12-17",
    "access": "online",
    "vetting_note": "Blocked: DECODE records (cart. 1598/1591) need login; no other image source. 'Da cifra' leaf unverified.",
    "vetting": {
