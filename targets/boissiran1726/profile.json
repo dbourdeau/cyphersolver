@@ -197,6 +197,13 @@
    "kind": "verification",
    "what": "Per-group recount by Brice Dudout (issue #2514): three sure words of A not given by the digits as transcribed become probable (p1.23 06 'a' gives au/ac; p2.16 06 685 'a cause' has 5 digits for 6 letters). A 425 -> 422 of 487 (0.873 -> 0.867); A and B 649 -> 646 of 743 (0.873 -> 0.869); sure + probable unchanged (699). Denominator by groups would be 727 (634/727 = 0.872); not adopted. Checked at review against key.tsv and transcription_A.txt. Not a measurement.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "reading",
+   "what": "Escalation of the write-up: initial reading pass of letter C, the gap left not-attempted. Every legible group of transcription_C.txt (unchanged) expanded under key.tsv, matched against lang/lexicons/fr.json.gz with elisions, and read by sense (AI agent, no image, no reader). reading_C.md: 668 words in the legible groups (out-of-focus line starts outside the count), 523 sure (0.783), 50 probable, 3 supplied, 92 unread; 0.862 with probable and supplied. Not counted: C stays 'decoded, not read', fraction_read unchanged (646/743 on A and B). Correction from the pass: p2.08 '6027752 40 90795' gives 'Garnier ma tante', not 'ta tante Garnier'.",
+   "result": "partial",
+   "technique": ["key matching", "contextual inference"]
   }
  ],
  "outcome": {
@@ -240,9 +247,9 @@
     "detail": "p. 1 left half (17 line starts) and p. 3 top (6 lines) out of focus on the photographs, p. 3 holed; sharp photographs asked for through the volunteer"
    },
    {
-    "item": "Letter C, the legible rest (p. 1 right half, p. 2, p. 3 below the top)",
-    "blocker": "not-attempted",
-    "detail": "decoded with the key sheet, not yet read as sentences"
+    "item": "Letter C, the legible rest (p. 1 right half, p. 2, p. 3 below the top): 92 unread groups and 50 probable words of 668 after the initial reading pass",
+    "blocker": "needs-physical-access",
+    "detail": "initial reading pass 17 Dec 2026 (reading_C.md: 523 of 668 sure); the unread groups give no fitting word under the key as transcribed and most carry an [x/y] doubt or a ?; settling the digits needs the private photographs, and the pass waits for a reader's check, so C is not counted"
    },
    {
     "item": "Probable words of A",
@@ -316,7 +323,7 @@
     "decryption": "decryption_C.txt",
     "language": "fr",
     "state": "decoded, not read",
-    "summary": "Decoded with the key; not read: line starts out of focus on the photographs."
+    "summary": "Decoded with the key; line starts out of focus on the photographs. Initial reading pass of the legible rest (17 Dec 2026, reading_C.md, not counted, not checked by a reader): 523 of 668 words sure. Two letters from him, small goods, a child of about fifteen months, a woman who speaks ill of him, the aunt Garnier, someone driven from Rochefort, and the closing 'adieu mon cher petit mari'."
    }
   ],
   "key_file": "key.tsv",
