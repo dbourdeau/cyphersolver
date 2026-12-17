@@ -34,11 +34,14 @@ Blind re-read: a Sonnet-model agent that saw neither the transcription nor the r
 - 28? (P1-22, 2nd group) - read: 28; checked: image, decode; 29 gives "escrúpulo": probable.
 - 1?? (P2-09, 1st group) - read: illegible; blind re-read 16; checked: image, decode; 16 gives g: probable.
 - 1?? (P2-10, 1st group) - read: illegible; checked: image, decode; 12 would give c: restored.
-- 17 (P1-14, 17th group) - read: 17 by both readers; decode gives v for "oficial"; 27 would give f: restored.
-- 12 (P2-17, last group, edge of the page) - read: 12; 13 gives "revoludionarias": 12 kept (sure by sense).
+- 17 (P1-14, 17th group) - read: 17 by both readers; checked: image (transcriber and blind re-read, which also gives 17, not re-opened in the maintainers' review), decode (17 gives v in "oficial"; 27 would give f); restored.
+- 12 (P2-17, last group, edge of the page) - read: 12; checked: image (transcriber, and the blind re-read gives "13 or 12", cut by the right edge, 13 retained, not re-opened in the maintainers' review), decode (13 gives "revoludionarias", 12 gives "revolucionarias"); 12 kept (sure by sense).
 Other doubts of the transcription (P1-08, P1-11, P2-03, P2-07, P2-20 and the left-edge cuts) change no word and are listed in the transcription notes.
 
 ## Remaining gaps
+
+- ‹adalli› (P1-11, one word; letters certain, read "a dalli") - blocker: workable; a name or place: a search of the 1917 Jalisco candidates and officials could name it.
+- Three restored letters (o[f]icial, rea[c]cionario, vot[o]) and the four probable words - blocker: needs-physical-access; the watermarked scan does not settle 17/27, the P2-10 group or the overstruck groups; a reading of the original would.
 
 The unresolved word; the three restored letters; a reading of the 17 / 27 and the P2-10 group on the original (not the watermarked scan) would settle them. A second human reading is missing. Who "Joaquín" is and which election this is are not established: the text says only "diputado" and "the sixteenth electoral district". A possible lead, unverified (one weak secondary source, a Wikipedia mirror, and not confirmed for 1917): a "Joaquín Aguirre Berlanga" is listed for the 16th federal district of Jalisco (1916-17, constituent congress); a Manuel Aguirre Berlanga is described as Under-Secretary of the Interior under Carranza in 1917 (dates not confirmed for 5 March). The sheet is not read as saying more than the text.
 
@@ -53,6 +56,13 @@ Images: the FAPECFT/El Colegio de México scan, from the public catalogue link; 
 Files: `transcription.txt`, `key.tsv`, `decryption.txt`, `reading.md`, `translation.md`, `profile.json`, `scripts/` (Python, standard library only; paths are relative: the scripts read `verification/TRANSCRIPTION-PROFIL.md`, the working transcription in French, and `targets/esp318/lit/quijote.txt`), `verification/`.
 
 ## Escalation
+- [ ] siblings: not confirmed that the other 11 pages of the file were opened (asked of the author). Other Mexican cipher telegrams in the repository (dieguez1914, rubio1913, PR #2587 obregon1916) are listed under Neighbours.
+- [ ] clear-pages: not confirmed that the other 11 pages of the file were opened (asked of the author); no decipherment slip on pp. 1-2.
+- [x] known-keys: the key is the heading's code word DAMASCO.
+- [x] print: web search 17 Dec 2026 (Jalisco 16th district 1917, Aguirre Berlanga): no published decipherment.
+- [n/a] key-rebuild: a 7-letter keyword recovered whole; every group decodes.
+- [x] retry: the probable and restored groups retried with the alternatives recorded before decipherment (Transcription doubts).
+
 - **"adalli" (unresolved, one word, P1-11):** the decoded letters are certain as typed and are read as "a dalli" after "triunfante"; no Spanish word or name was found for them. What was tried: reading the string in two words and checking the sense of the sentence (it needs a name or a place: "bring out victorious … X"). What was NOT tried: a search of Jalisco place names and 1917 political figures for a match, and a second reading of the digits on the original. Blocker: no candidate; a historian of the Jalisco 1917 elections could name the person or place.
 - **Three restored letters** (oficial f, reaccionario c, voto o): each is a letter whose group was unreadable or absent in both readings (17 read by both readers where 27 would give f; first group of P2-10 illegible, 12 would give c; final o absent). Blocker: image resolution; a second reader on the original would settle each.
 - **Overwritten groups:** the groups listed under "Transcription doubts" carry the alternatives recorded before decipherment (32 / 21 / 29 for the three probable words). Blocker: the same, the scan.
