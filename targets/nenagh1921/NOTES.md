@@ -39,14 +39,20 @@ All work was done on 14 Dec 2026 by AI agents (Claude Opus 5.5) run by Andrew Be
 ## Transcription doubts
 
 - The nine G's (L1 group 4 letter 1; L2 g3 l3, g4 l2; L3 g1 l1, g2 l2, g3 l1, g4 l2; L5 g3 l5, g4 l3) - read: G; checked: image, decode. The writer makes G like a 9 or a hooked S; his S (SZP, line 6) is a different shape. Both readers read G; read as S they give no words.
-- L3 g3 l2 and g4 l3 (D with a stroke across the top; D drawn as a triangle) - read: D; checked: image. Both give l, in Birdhi(l) and rai(l) (groups GDNAQ = ilbyr, YGDYN = ailab); D is also the l of "constable lenihan" elsewhere, so the reading does not hang on these two.
-- L4 g1 l2-3 (V with a dot; W with a bar) - read: V, W; checked: image; decode u, t: EVWXO gives "outse", the end of "about" and the start of "seven".
-- Line 6: the writer puts a stop after QOZDA and a stop under the P of SZP, then a dash; punctuation, not letters.
+- L3 g3 l2 and g4 l3 (D with a stroke across the top; D drawn as a triangle) - read: D; checked: image, decode. Both give l, in Birdhi(l) and rai(l) (groups GDNAQ = ilbyr, YGDYN = ailab); D is also the l of "constable lenihan" elsewhere, so the reading does not hang on these two.
+- L4 g1 l2-3 (V with a dot; W with a bar) - read: V, W; checked: image, decode; decodes u, t: EVWXO gives "outse", the end of "about" and the start of "seven".
+
+Not a sign doubt: on line 6 the writer puts a stop after QOZDA and a stop under the P of SZP, then a dash; punctuation, not letters.
 
 ## Remaining gaps
 
-- The copy, not the telegram form: the text is the I.R.A. officer's hand copy. No police original or Post Office form is known; the copy's letters all decode, so no copying slip shows.
+None in the reading: 24 of 24 words come out of the key, and no code group or letter is left unread.
+
+Outside the reading:
+
+- The text is the I.R.A. officer's hand copy. No police original or Post Office form is known; the copy's letters all decode, so no copying slip shows.
 - Constable Lenihan is not identified further, and the date rests on "yesterday" in a despatch of 17 May 1921.
+- Not done: other brigade intelligence files (IE-MA-CP-05-02-xx, 04-xx) say they hold police ciphers; not all were searched page by page. Such messages would be targets of their own.
 
 ## Escalation
 
@@ -55,4 +61,4 @@ All work was done on 14 Dec 2026 by AI agents (Claude Opus 5.5) run by Andrew Be
 - [x] known-keys: PORTSAID, PERSIAN GULF, CUMBERLAND, SICAMORE (this file) and INTERVAL (gowna1920) are not this key; PASTURE is named as a keyword to try in G.H.Q.'s letter to Louth Brigade of 15 Apr 1921 (IE-MA-CP-05-02-25 p. 13).
 - [x] print: Archer (BMH WS 819 pp. 18-19), Sharkey (WS 1100 pp. 9-11) and Mulcahy (WS 1468 p. 8) describe the system; none gives this message.
 - [x] key-rebuild: recovered from the cipher text alone and then matched to PASTURE.
-- [ ] other Collins Papers files: other brigade intelligence files (05-02-xx, 04-xx) say they hold police ciphers; not all were searched page by page.
+- [n/a] retry: every letter decodes; there is no unread group or doubtful reading left.

@@ -1,6 +1,6 @@
 """Flatten every targets/<target>/profile.json into one analysis table for the LLM-performance paper.
 
-  python docs/_export_profiles.py [outdir]      default outdir: papers/lasry
+  python docs/_export_profiles.py [outdir]      default outdir: papers/lasry (git-ignored)
 
 Writes targets.csv (one row per document; target-level fields repeated on each row) and codebook.md
 (every column with its description and allowed values, taken from profile.schema.json). Profiles that

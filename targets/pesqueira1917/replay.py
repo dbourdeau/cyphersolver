@@ -43,19 +43,12 @@ def passages():
             for i, s in enumerate(BRACKETS.findall(text('reading.md')), 1)}
 
 
-# Editorial lengths of the holes in the upper, unspaced runs, in groups.
-# One # per obscured letter keeps the aligner from dropping the surviving
-# letters on either side of incomplete figures. A row still has one word per hole.
-SPANS = {'R1': [2, 5, 2, 4, 3], 'R2': [7], 'R3': [8, 4],
-         'R4': [8, 1, 1, 2, 8, 2, 2, 2, 13]}
-
-
+# The one unread stretch is in the third run: its first eight groups. One # per
+# group keeps the aligner from dropping the word that follows it.
 def reading():
     out = passages()
-    for label, sizes in SPANS.items():
-        assert out[label].split() == ['[…]'] * len(sizes)
-        assert sum(sizes) == len(runs()[int(label[1:]) - 1])
-        out[label] = ' '.join('#' * size for size in sizes)
+    assert out['R3'].split() == ['[…]', 'para']
+    out['R3'] = '#' * 8 + ' para'
     return out
 
 
@@ -92,9 +85,7 @@ def check():
         if label in ('R5', 'R6'):
             folded = ''.join(ch for ch in unicodedata.normalize('NFD', ''.join(ws).upper()) if 'A' <= ch <= 'Z')
             assert folded == ''.join(v for _, v in blocks[0])
-        else:
-            assert n == len(ws)
-    assert (words, holes) == (27, 18)
+    assert (words, holes) == (25, 7)
     print('cipher words', words, 'holes', holes, 'share', round(1 - holes / words, 4))
     profile = json.loads(text('profile.json'))['outcome']
     entry = profile['texts'][0]

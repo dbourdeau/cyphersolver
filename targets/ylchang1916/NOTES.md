@@ -39,6 +39,12 @@ Doubtful letters were re-read on the scans by Brice Dudout in blind panels befor
 
 Jason Yao (`yao`, GitHub y22t19053) re-read rows of this target on the JACAR scans and listed them in issue #2185 (14 Dec 2026), with the old and new value of each; the full list for this target is `proposed_rereads_issue2185.tsv`. Every old value (code or letters, character, status `douteux`) matched this folder's files before the change. 4 rows change a code (0144a #4 cice -> cici; 0145 #41 faho -> faha and #42 jilu -> jelu; 0160a #36 taqo -> toqo) and 3 rows change only the status (0115b #26, #33, #36, the same code belo). The four changes are applied in `transcription.txt` and `decryption.txt` and kept `douteux`, so the count does not move (233 of 266). Crops for 0144a #4 and 0145 #41-42 are in the issue and were not seen here; for 0160a #36 none is stated. If a second reader confirms all seven, the count would be 240 of 266 (90.2%); by telegram, 0145 would reach 45/47 and 0144a 13/15, while 0115b (45/55) and 0160a (36/40) stay under the floor, so the target stays read in part.
 
+## Second reading of the doubtful letters (issue #2532, 16 Dec 2026)
+
+Brice Dudout answered a blind shape sheet on 16 Dec 2026 (issue #2532): 23 doubtful letters and 8 controls, all 8 controls correct; he is not independent (he knows the reading); one question (thirtieth1915 0255 #5) set aside for a badly framed crop. Fewer than 8 target letters per folder, so no `sign_check` record.
+
+- 0095a #10 (嶞, read 無), #16 (巴, read 如), 0091a #6 (穎, read 當): the sheet confirms the letters as transcribed, so the codes give characters the reading emends: they stay holes (the contributor counted 0095a 20/20 and 0091a 19/20). 0091a #12 (o where the files read a): not confirmed. Count unchanged: 233 of 266.
+
 ## Remaining gaps
 - Seven proposed upgrades (issue #2185: 4 code changes, 3 status-only) held as douteux until a second reader has checked the scans - blocker: workable
 

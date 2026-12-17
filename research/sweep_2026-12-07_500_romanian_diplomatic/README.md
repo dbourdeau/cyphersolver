@@ -15,3 +15,17 @@ The National Library of Romania inventory identifies a single cipher telegram fr
 The Royal House inventory identifies one cipher telegram and a separate report from Costa-Foru to Carol in its 1875 Cabinet external-affairs item 7. The two dates listed cannot yet be assigned to the respective witnesses. A different packet from Filipescu at St Petersburg in 1874–75 was held because Iorga prints or summarizes several reports and telegrams from that mission within the same date range. [Royal House inventory, pp. 96–97](https://biblioteca-digitala.ro/reviste/carte/arhivele-nationale/casa-regala-documente-oficiale_1866-1900-inventar-arhivistic_vol-I_2003.pdf#page=112)
 
 The Kog?lniceanu inventory separately identifies one 1869 cipher note from the Interior Ministry to the prefects at Gala?i and Hu?i in AIFK LXXVII/10. Published ministry correspondence checked for the year covered different prefectures. The length and any annotations require a scan. The Berlin 1903 telegram in FSXX/4 is held while the accompanying German typescripts are checked for a possible clear counterpart. [Kog?lniceanu inventory, p. 88](https://bibnat.ro/wp-content/uploads/2024/09/Arhiva-istorica-Inventar-Fond-Kogalniceanu-actualizat-2024.pdf#page=88)
+
+## Follow-up: catalogue 4750, Brătianu to Beldiman, wire 15718 (issue #2492, Brice Dudout, 15 Dec 2026)
+
+Brice Dudout (with AI agents) reports that the Beldiman wires use a one-part code book (a five-digit group for a word or
+short phrase), not a keyed cipher, and built a 60-group dictionary from the glossed Karlsbad wire of the same packet
+(BV-F-00157-32-60, scans 4, 5, 7, 8; for example 42090 *samedi* three times, 54613 *télégraphiquement* twice, 14612
+*de*, 23099 *fait*). The richest glossed source of the fonds is item BV-F-00157-32-98 (media id 10446220), a
+Sturdza-Beldiman wire from Bucharest on the Peace Conference with 60 groups and 56 hand glosses; item -97 (10446219)
+has 17 groups and a clear note on the same page. On the 53 groups of wire 15718 this gives 10 words (4 sure: *de* three
+times and *fait*; 6 probable: *si*, *et*, *signe*, *convention(s)*, *en*, *sont*), 43 groups unread. His pre-registered
+hold-out measure (six neighbouring items, transcribed blind) had 2 eligible pairs of 68, under the N >= 20 he set, so it
+is "not validable" and no reading is claimed. Checked here: every group he names (14612 three times, 23099, 63414,
+18200, 23781, 25801, 30988) is in the vetting transcription of the target; the glosses were not seen here. The same
+dictionary bears on catalogue 4751 (Sturdza, 29 Sept 1907), which shares 14612. Entry 4750 stays open (19% of groups).

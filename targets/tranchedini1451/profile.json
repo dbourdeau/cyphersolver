@@ -1,0 +1,323 @@
+{
+ "schema_version": 1,
+ "target": "tranchedini1451",
+ "title": "Nicodemo Tranchedini, Florence, two cipher postscripts to Francesco Sforza, Milan State Archives, Carteggio Visconteo-Sforzesco cart. 1597 nos. 133 and 135 (DECODE R5433, R5435; catalogue 2412), read with his key sheet DECODE R5318 'Nicodemus'",
+ "documents": [
+  {
+   "id": "R5433",
+   "read": "read",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 no. 133 (DECODE R5433)",
+   "date": "undated postscript (early 1450s, inferred)",
+   "year": "unknown",
+   "country": "Italy",
+   "route": "Nicodemo Tranchedini, Florence -> Francesco Sforza",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found. Read with the key sheet DECODE R5318 'Nicodemus' (pencil date January 1451).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 120,
+    "distinct": 72,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_r5433.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE R5433 image (Milan State Archives), read by Jakub Frackiewicz (one AI-assisted reader, Claude, who knew the context and any earlier decode); his sign list copied unchanged",
+    "image_quality": "fair",
+    "notes": "Token count by --measure --drop-first includes words in clear and gap marks. Row 1 compared sign by sign with the DECODE image (1290 x 586 px) at the write-up, 17 Dec 2026: agrees."
+   },
+   "places": {
+    "from": "Florence",
+    "to": "Milan"
+   }
+  },
+  {
+   "id": "R5435",
+   "read": "read",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 no. 135 (DECODE R5435)",
+   "date": "undated postscript (1451-55, inferred)",
+   "year": "unknown",
+   "country": "Italy",
+   "route": "Nicodemo Tranchedini, Florence -> Francesco Sforza",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found. Read with the key sheet DECODE R5318 'Nicodemus' (pencil date January 1451).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 144,
+    "distinct": 71,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_r5435.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE R5435 image (Milan State Archives), read by Jakub Frackiewicz (one AI-assisted reader, Claude, who knew the context and any earlier decode); his sign list copied unchanged",
+    "image_quality": "fair",
+    "notes": "Token count by --measure --drop-first includes words in clear and gap marks. The five signs the contributor marked doubtful compared with the DECODE image (945 x 579 px) and with R5318 at the write-up, 17 Dec 2026: four resolved, one (ra, row 4) kept doubtful."
+   },
+   "places": {
+    "from": "Florence",
+    "to": "Milan"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Homophonic alphabet with syllable signs, word and name signs (Cosmo, Venetiani, la S. V., ambassadore, Fiorentini, Re de Ragona) and nulls, on the key sheet R5318.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 71,
+  "diacritics": {
+   "used": true,
+   "note": "dots and bars distinguish sign variants"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": "unknown",
+   "kinds": [
+    "syllables",
+    "names",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "sibling_key": "the same sheet R5318 as the key of Tranchedini's 1446 and 1448 letters (targets/tranchedini1446, Brice Dudout)",
+  "notes": "71 labels in key_r5318.tsv: the signs used in the two postscripts, by the contributor (MIT); they agree with Brice Dudout's pass A of R5318 on the shared signs compared by the review."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No reading of R5433 or R5435 found; R5318 identified as the key of Tranchedini's correspondence by Brice Dudout (PR #630) but not applied to them.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Contributed from outside (issue #2570): Jakub Frackiewicz applied Brice Dudout's identified key sheet and read the postscripts with an AI assistant; this project reproduced the decodes and recorded the result.",
+  "tools": [
+   "the contributor's Python scripts (not run here)",
+   "an independent decoder written for the issue review"
+  ],
+  "models": [
+   "Claude (the contributor's AI-assisted reader; model not stated)",
+   "Claude Opus 5.5 (issue review and intake agents)"
+  ],
+  "sessions": "unknown",
+  "first_date": "2026-12-17",
+  "last_date": "2026-12-17"
+ },
+ "solution": [
+  {
+   "date": "2026-11-14",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Brice Dudout (PR #630): the key sheet DECODE R5318 'Nicodemus' identified as Nicodemo Tranchedini's key and transcribed twice (targets/tranchedini1446/r5318/).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "transcription",
+   "what": "Outside (issue #2570): sign lists of R5433 and R5435 and a table of the R5318 signs they use (exp31 at 1764eef), one AI-assisted reader, no blind second transcription.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Outside: word division, edition, translations; the name signs fall next to clear words that continue the sentence.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "what": "Issue review of #2570: independent decoder reproduces every edition row (0 departures); his R5318 values agree with Brice Dudout's independent pass A on every shared sign compared (a, b, e, i, l, m, r, s, u, g, ca, ce, co, di). Letter images and R5318 not seen.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "control",
+   "what": "Intake: reading files built from his edition and measured (88 cipher words, 0 holes; five doubtful signs in R5435 read as sense).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Write-up: R5433 row 1 compared sign by sign with the DECODE image (agrees, with a struck sign and 'o- x' written above it); the five doubtful signs of R5435 compared with the image and with R5318: se, t (= i, a dagger-like cross), fa and me2 (a plain left triangle, one of R5318's two me signs; d'accor{+do}{-me} stays an emendation) resolved; ra kept doubtful.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "literature search",
+   "what": "Print escalation: web search for an edition of Nicodemo Tranchedini's Florentine dispatches of the early 1450s (Carteggi diplomatici fra Milano sforzesca e Firenze; Fieschi and Campofregoso 1451): none found online; print volumes not reachable here.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "method": "read with known key",
+  "method_basis": "The key sheet DECODE R5318 'Nicodemus' had been identified as Tranchedini's key by Brice Dudout (PR #630); the contributor applied it to the two postscripts signed 'Idem Nicodemus'.",
+  "key_evidence": "Key sheet R5318 (DECODE), identified by Brice Dudout; the contributor's values agree with Dudout's independent transcription of the sheet.",
+  "contribution": [
+   "none"
+  ],
+  "class": "read",
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading_r*.md, cipher words only (clear in {} left out), v10_relabel measure: 88 words, 0 holes; five doubtful signs in R5435 read as sense and are not counted as holes.",
+  "key": "recovered",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "notes": "Contributed. One AI-assisted reader made both sign lists; no blind second transcription. At the write-up (17 Dec 2026) the DECODE images of both letters and of R5318 were looked at: R5433 row 1 and the doubtful signs of R5435 agree with the sign lists. Sibling of targets/tranchedini1446 (same key sheet).",
+  "provenance": "contributed",
+  "gaps": [
+   {
+    "item": "one doubtful sign in R5435 (ra, row 4, in prasta)",
+    "blocker": "illegible"
+   },
+   {
+    "item": "the clear 'M.' in R5435 row 1",
+    "blocker": "workable"
+   },
+   {
+    "item": "people and year of both postscripts",
+    "blocker": "workable"
+   },
+   {
+    "item": "printed Tranchedini letters not seen (no edition found online, 17 Dec 2026)",
+    "blocker": "needs-physical-access"
+   },
+   {
+    "item": "sign lists are one AI-assisted reader's; no blind second transcription",
+    "blocker": "workable"
+   }
+  ],
+  "credits": [
+   {
+    "who": "decode",
+    "role": "key or decipherment used",
+    "note": "key sheet DECODE R5318 'Nicodemus' and the images of the letters (Milan State Archives), published by the DECODE project (Beata Megyesi and the DECODE team)"
+   },
+   {
+    "who": "dudout",
+    "role": "identification",
+    "date": "2026-11-14",
+    "note": "identified DECODE R5318 as Nicodemo Tranchedini's key and transcribed the sheet twice (targets/tranchedini1446)",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/630",
+    "published": true
+   },
+   {
+    "who": "kubafracek",
+    "role": "solution",
+    "date": "2026-12-17",
+    "note": "sign lists, readings and translations of R5433 and R5435 with R5318, with Claude; one AI-assisted reader",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2570",
+    "published": true
+   }
+  ],
+  "texts": [
+   {
+    "doc": "R5433",
+    "label": "R5433: messer Roberto goes over to Venice",
+    "transcription": [
+     "transcription_r5433.txt"
+    ],
+    "decryption": [
+     "decryption_r5433.txt"
+    ],
+    "reading": [
+     "reading_r5433.md"
+    ],
+    "translation": [
+     "translation_en.md"
+    ],
+    "state": "read",
+    "language": "it",
+    "summary": "Nicodemo passes on a warning from Andrea Donato to Cosimo de' Medici: 'messer Roberto nostro' has taken service with Venice with a thousand horse; Cosimo asks that Andrea not be named.",
+    "read_share": 1.0,
+    "cipher_words": 39,
+    "holes": 0,
+    "clear_markup": "{}",
+    "reading_review": {
+     "grade": "B",
+     "by": "Issue review of #2570 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-17",
+     "note": "Short connected Italian with English; decode reproduced from the contributor's sign lists and his R5318 table (0 departing rows); his R5318 values agree with Brice Dudout's pass A of the sheet; letter images and R5318 not seen here; five doubtful signs in R5435."
+    },
+    "note": "39 cipher words, 0 holes: read on the full bar."
+   },
+   {
+    "doc": "R5435",
+    "label": "R5435: Gian Filippo Fieschi and Ludovico da Campofregoso",
+    "transcription": [
+     "transcription_r5435.txt"
+    ],
+    "decryption": [
+     "decryption_r5435.txt"
+    ],
+    "reading": [
+     "reading_r5435.md"
+    ],
+    "translation": [
+     "translation_en.md"
+    ],
+    "state": "read",
+    "language": "it",
+    "summary": "The Florentine ambassador reports a plan with the King of Aragon; Gian Filippo Fieschi is apt to drive the ruler (probably the Doge of Genoa) from his state, and Ludovico da Campofregoso is almost agreed with him; Nicodemo urges support for Fieschi.",
+    "read_share": 1.0,
+    "cipher_words": 49,
+    "holes": 0,
+    "clear_markup": "{}",
+    "reading_review": {
+     "grade": "B",
+     "by": "Issue review of #2570 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-17",
+     "note": "Short connected Italian with English; decode reproduced from the contributor's sign lists and his R5318 table (0 departing rows); his R5318 values agree with Brice Dudout's pass A of the sheet; letter images and R5318 not seen here; five doubtful signs in R5435."
+    },
+    "note": "Five doubtful signs (fa se si e; fa prasta; d'accor{+do}{-me}) read as sense; not counted as holes."
+   }
+  ],
+  "key_file": [
+   "key_r5318.tsv"
+  ]
+ }
+}

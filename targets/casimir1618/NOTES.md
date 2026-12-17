@@ -1,6 +1,6 @@
 # Ernst Casimir's cipher keys, KHA A23-311 (1590s-1627)
 
-Status: read in part (13 Dec 2026, contributed: key recovered, issue #2213; 44 of 47 cipher words, three to check on the scan). Before: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked) (keys inventoried; the 1594 cipher letter attempted, open: its key is not in the folder)
+Status: read (17 Dec 2026, round 12 review: 47 of 47 cipher words measured by `docs/_replay.py` (46 exact, the doubled word sign *soldaten* marked), reading review grade A by the PR review of #2378, statistical validation pass; class set from the measured count). Before: read in part (13 Dec 2026, contributed: key recovered, issue #2213; 44 of 47 cipher words; 14 Dec 2026: the three doubtful words settled on the scan, 47 of 47, class left to the reviewer; 17 Dec 2026: the same key and reading had been reported earlier, independently, in issue #1927 by Prabal Gupta, 11 Dec 2026, credited as solution). Before: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked) (keys inventoried; the 1594 cipher letter attempted, open: its key is not in the folder)
 
 ## Source
 
@@ -121,21 +121,58 @@ William L. L. Williams V, with Google Gemini, recovered the key from the ciphert
 - Contents: hold out until the end of June; wet weather keeps the field unusable; the States' troops not ready
   before May; the reinforcement asked for is put off. Run-up to the siege of Groningen, 1594.
 - S06, S14, S25 and S29 occur once each; their values are fixed by context only.
-- Not checked against the scan by a person. Prior solution: none found (this file's escalation list, DECODE,
-  HistoCrypt proceedings).
+- Not checked against the scan by a person (until the check of 14 Dec below). Prior solution: no published
+  decipherment found (this file's escalation list, DECODE, HistoCrypt proceedings).
+
+## Earlier independent report (issue #1927, 11 Dec 2026)
+
+Prabal Gupta (prabal-rje) posted a key and a reading of all nine runs in issue #1927 on 11 Dec 2026, 21:10 UTC, about
+49 hours (48 h 53 min) before issue #2213 (13 Dec, 22:03 UTC), from his own solver (withheld until his preprint; he states that the 19 letter signs and the
+word dividers came from the cipher runs alone and only the two word signs from sheet 028). His key gives the same 19
+letter values as `key.json` (a S21, b S12, c S18, d S01, e S02, g S19, h S13, i S09, k S15, l S05, m S29, n S03, o S16,
+p S14, r S22, s S23, t S07, u/v S10, w S20), the same nulls (his six "word dividers" S04, S08, S11, S17, S26, S27, with
+S25 taken as S17) and the same two word signs. He read the one-off S06 as s (*lesten*), `key.json` has z (*lezten*);
+he left run 6 `abvr` open, which the scan check settled as *deur*. Decided 17 Dec 2026 (maintainer): he is credited as
+an independent earlier solution; his method is not verified here, so the method label stays that of the replay of
+issue #2213. His four sign proposals:
+
+- run 2 token 13 S21 -> S01 (*weders*): confirmed by the scan check of 14 Dec.
+- run 3 group 2, two S16, not three (*voor*): confirmed by the scan check of 14 Dec.
+- run 1 token 7 S06 -> S23 (*lesten* for *lezten*): not checked (Remaining gaps).
+- run 2 token 29 S25 -> S17 (one null for another): not checked (Remaining gaps).
+
+## Scan check of the three doubtful words (14 Dec 2026, contributed)
+
+William L. L. Williams V, with Claude. One reader compared each doubtful sign of scan 027 (Koninklijke Verzamelingen
+rendition 168640) with two example signs from the same page, A and B, without seeing which reading each would give,
+and counted the signs of the run 3 group; three control signs (S21 in *haluen*, S01 in run 1, S02 in run 2) came out as
+expected. The key of expected answers was written before the answers (`williams_blindcheck_20261214/`).
+
+- Run 2: the sign matches S01, not S21: *weders*.
+- Run 3: two S16, not three: *voor*.
+- Run 6: the first sign matches S01, not S21, and the second S02, not S12: *deur* (door). The recheck of 25 Oct had
+  changed that S02 to S12; the image does not support it. *aver* (two letters changed) is withdrawn.
+
+`cipher_027_v3.txt` is `cipher_027_v2.txt` with these four corrections (258 signs); `replay.py` now reads it. All 47
+cipher words read as the key gives them (47 of 47; was 44 of 47). The class is left to the reviewer: a second reader of
+the reading is still wanted.
 
 ## Transcription doubts
-- S01 / S21 (run 2, side by side) - read: two signs; checked: image (`crops/rc_*`), transcription; S01 has a straight stem, S21 a stem bent into a flag. Kept apart.
-- S18 / S23 - read: two signs; checked: image; one open bowl with a hook against two open bowls. Kept apart.
-- S10 / S11 - read: two signs; checked: image; looped curl against a closed small 8. Kept apart.
-- S24 -> S05, S33 -> S10 (moderate confidence), S31 -> S32 - checked: image; merged in `cipher_027_v2.txt` (`recheck_027.md`).
-- S30 - checked: image; not a sign (top stroke of the S21 before it), deleted.
-- Run 2 `weaers` (S20 S02 S21 S02 S22 S23) - read: S21; checked: decode; *weders* wants S01 (the known S01/S21 pair). Open: check on the image.
-- Run 3 `uooor` (S10 S16 S16 S16 S22) - read: three S16; checked: decode; *voor* wants two, likely a crop duplicate. Open: check on the image.
-- Run 6 position 24 (S12 in `abur`) - read: S12 (recheck, was S02); checked: decode; *aver* is a conjecture from the sense and needs two letters changed (S12 b to v, S10 u to e). Open: check on the image.
+- S01 / S21 (run 2, side by side) - read: two signs, d and a; checked: image (`crops/rc_*`), decode, transcription; S01 has a straight stem, S21 a stem bent into a flag; kept apart, every word with them reads (*den*, *weders*, *dat*, *deur*).
+- S18 / S23 - read: two signs, c and s; checked: image, decode; one open bowl with a hook against two open bowls; kept apart, the words with them read (*vochtigen*, *kriegsvolck*, *versterckung*; *seer*, *deser*, *swaerlick*).
+- S10 / S11 - read: two signs, u/v and a null; checked: image, decode; looped curl against a closed small 8; kept apart, the runs read with S11 left out.
+- S24 -> S05, S33 -> S10 (moderate confidence), S31 -> S32 - read: S24 as S05 (l), S33 as S10 (u), S31 as S32 (soldaat); checked: image, decode; merged in `cipher_027_v2.txt` (`recheck_027.md`); the merged signs read in their words.
+- S30 - read: not a sign (top stroke of the S21 before it), deleted; checked: image, decode; the run reads without it.
+- Run 2 `weaers` (S20 S02 S21 S02 S22 S23) - read: S01 (14 Dec 2026, was S21); checked: image (blind human check against S01 and S21 specimens from the same page), decode: *weders*.
+- Run 3 `uooor` (S10 S16 S16 S16 S22) - read: two S16 (14 Dec 2026, was three; a crop duplicate); checked: image (blind count), decode: *voor*.
+- S06 (run 1, token 7) - read: S06 = z (*lezten*); checked: image (round 12 review, 17 Dec 2026, AI agent, not blind: the sign between *le* and *ten* is a tall open curve with a two-bowled 3 at its head, while the S23 of *deser* (run 4) and *seer* (run 2) is the same curve with a smaller closed bowl), decode; prabal-rje (issue #1927) reads it as S23 (s, *lesten*). The two shapes are close and the image does not settle them; both give the same word. Kept as S06, open.
+- S25 (run 2, token 29) - read: S25, a null; checked: image (round 12 review, 17 Dec 2026, AI agent, not blind: the sign after *dat* is a wavy omega with a hooked tail, as `signs_027.md` describes S25, not the looped e of S17), decode; prabal-rje (issue #1927) reads it as S17, also a null. No effect on the reading.
+- Run 6 positions 23-24 (`abur`) - read: S01 S02 (14 Dec 2026, was S21 S12; the recheck's S02 -> S12 reverted); checked: image (blind human check against S01/S21 and S02/S12 specimens), decode: *deur* (door, through), replacing the conjecture *aver*.
 
 ## Remaining gaps
-- run 2 `weaers`, run 3 `uooor`, run 6 `abur` (3 of 47 cipher words) - blocker: workable; each reads only with a transcription change (see Transcription doubts).
+No cipher word is unread after the scan check of 14 Dec 2026 (47 of 47; the three doubtful words were settled on the image, see Transcription doubts). The reading review of PR #2378 (grade A, an AI agent, not a person) is the second reader; a person has not reviewed it.
+
+- run 1 token 7 S06 (z in `key.json`, *lezten*; s in prabal-rje's report, *lesten*) and run 2 token 29 S25 (a null; S17 in his report) - blocker: workable; looked at on scan 027 on 17 Dec 2026 (round 12 review, not blind): S25 matches the S25 shape, S06 against S23 is not settled; a blind A/B check would settle S06; only S06 changes the reading, and both forms are the same word.
 - the recipient and a clear copy - blocker: no-key-material; the key or a clear copy may be in KHA A22-278 (1594 outgoing letters) or the A22 geheimschrift files (A22-51, -191, -195), none scanned (needs-physical-access), or in Tresoar 323 inv. 5592.52 (catalogue 2713, not digitised).
 
 ## Escalation
@@ -144,4 +181,7 @@ William L. L. Williams V, with Google Gemini, recovered the key from the ciphert
 - [x] known-keys: 028 applied straight (-6.0 per char); 003, 016, 029 compared; 012, 017, 030, 031, 040 mapped and tested (-4.6 to -6.5 as matched); the eight numeric keys are for other letters.
 - [x] print: no reading of this letter is known; not on DECODE, not in the catalogue before this folder.
 - [x] key-rebuild: free anneals (nl-1600 -2.29, fr-1600-letters -2.31, de-modern -2.77) and 777 crib placements (best -3.13): nothing readable.
-- [n/a] retry: no key or partial key exists to rerun the runs with.
+- [x] retry: with the recovered key every run reread; the three doubtful words retried on the scan (14 Dec 2026), S06 and S25 looked at on the scan (17 Dec 2026).
+
+## Validation (17 Dec 2026)
+`docs/_validate.py` on `validation.tsv` (the key applied to `cipher_027_v3.txt`; clear text and gaps left unread), model nl-1600: 258 tokens, 29 types; reading -2.156 per letter, random keys -6.159 (z 6.3), key annealed onto shuffled ciphertext best -3.291 (z 14.7), annealer power -2.66. Verdict: pass. A 47-word text, so the test is weak in absolute terms; the clear text around every run is the stronger check.

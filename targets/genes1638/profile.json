@@ -20,9 +20,9 @@
    "cleartext_in_document": "separate passages",
    "plaintext": {
     "location": [
-     "none"
+     "separate folio"
     ],
-    "source": "No plain copy found among EST,LEG,3594,110-242."
+    "source": "EST,LEG,3594,153 (PARES 3586887), a plain copy of the same letter signed Siruela, reported by Brice Dudout on 16 Dec 2026 (issue #2531) after the reading; not checked by the reviewer (PARES 403/429). The survey of 28 Oct 2026 had found none among 3594,110-242."
    },
    "length": {
     "tokens": 240,
@@ -99,9 +99,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "Catalogue 755 open; no target folder in this repository; no plain copy of 3594,156 in the bundle (PARES survey 28 Oct 2026).",
-   "found": "not found",
+   "exists": "in archive",
+   "where": "AGS Estado leg. 3594 no. 153 (PARES 3586887): contemporary plain copy of 156, reported by Brice Dudout 16 Dec 2026 (issue #2531); the PARES survey of 28 Oct 2026 had missed it. Catalogue 755; no other reading known.",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -160,7 +160,9 @@
    "what": "3594,156 transcribed and read with K3f (+ hnf = Vuestra Majestad).",
    "result": "worked"
   },
-  {"date": "2026-11-18", "kind": "verification", "what": "Read share recounted over cipher words only, sure words only (README rule of PR #728): 89 of 94 on the repository files (0.947), 87 of 94 (0.926) on the corrected files; class read -> read in part.", "result": "partial"}
+  {"date": "2026-11-18", "kind": "verification", "what": "Read share recounted over cipher words only, sure words only (README rule of PR #728): 89 of 94 on the repository files (0.947), 87 of 94 (0.926) on the corrected files; class read -> read in part.", "result": "partial"},
+  {"date": "2026-12-17", "kind": "literature search", "what": "Brice Dudout (issue #2531) found a contemporary plain copy of 156, AGS Estado 3594 no. 153 (PARES 3586887), read once on screen by an AI agent; it gives aqui, quien, instancias, faltando, haciendo (code 205) and marques at the same places, 197 perhaps Don Francisco de Melo (probable), and provision for the cipher's provisiones. Headline set to the strict 87 of 94 (sign check G corrections); 93 of 94 under the read bar once 153 is transcribed into validation/ and the corrected files are committed. Not checked on the image by the reviewer (PARES 403/429).", "result": "partial"},
+  {"date": "2026-12-17", "kind": "verification", "what": "Escalation steps recorded: known-keys (K3k of philip1638, same Genoa family, lists 205 = haciendo from its C06 learning on the 151/150 pairs, not re-derived; 197 not in K3k); print (web search for an edition of Siruela's 1638 Genoa letters, none found); key-rebuild (197 and 205 occur once each; no rebuild from the cipher can value them); retry (regraded with K3k: 205 kept restored until C06's independence is confirmed, 197 none, the probable words are sign or sense questions). No change to the count.", "result": "partial"}
  ],
  "outcome": {"validation": {"date": "2026-11-02", "verdict": "not applicable", "notes": "The key was validated in the target's own pre-registered held-out test (3594,160 against its clear copy 3594,159: 0.896 of characters, 0.784 of words; 200 permuted-value controls at the 99th percentile 0.343 and 0.204); the n-gram validator was not rerun."}, 
   "class": "read in part",
@@ -171,9 +173,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.947,
+  "fraction_read": 0.926,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Cipher words only, sure words only (18 Nov 2026): 89 of 94 cipher words certain on the repository files (3 probable, 1 restored, 1 unresolved as holes); 87 of 94 (0.926) on the corrected transcription and reading proposed on PR #710. Before: 93 of 94 (0.989), probable counted as read.",
+  "fraction_read_source": "Cipher words only, sure words only (17 Dec 2026, issue #2531): 87 of 94 on the corrections of sign check G (5 probable, 1 restored, 1 unresolved as holes); the committed files, not yet recoded, give 89 of 94 (0.947); 93 of 94 once the plain copy 3594,153 is transcribed (NOTES). Before: 93 of 94 (0.989), probable counted as read.",
   "first_break": true,
   "verification": [
    "matched control",
@@ -210,7 +212,7 @@
      "date": "2026-10-31",
      "note": "Read as sentences 31 Oct 2026: coherent Spanish dispatch (Palavesín delaying the royal order on munitions money); one unresolved group (197, a name) and a few {probable} words, scattered."
     },
-    "read_share": 0.947,
+    "read_share": 0.926,
     "note": "18 Nov 2026, cipher words only, sure words only: 89 of 94 words certain on the repository files (94.7%); 87 of 94 (92.6%) on the corrected files proposed on #710 (18 Nov 2026). Probable, restored and unresolved words are holes."
    },
    {

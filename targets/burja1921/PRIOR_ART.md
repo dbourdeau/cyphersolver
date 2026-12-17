@@ -1,0 +1,20 @@
+# Radio 184 · searches on 14 December 2026
+
+Prior solution unknown. The Bureau had the key and read several neighbouring dispatches. Neither a translation of no. 184 nor a Soviet publication of the message was located.
+
+## A close parallel
+
+[CAW I.301.8.632/7 p.45](https://web.archive.org/web/20200703141358id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_632_7.pdf#page=45) is translation 1523, received 12 February. Wielman reports to the head of the Caspian Fleet political department on mobilising Communists and a departure for the front the next morning. [Page 46](https://web.archive.org/web/20200703141358id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_632_7.pdf#page=46), translation 1522, concerns his deputy. Both refer to Wakulin. Neither addresses the communications commissar or gives the sequence Dmitriev, Bocharnikov, Kozlov. The dates and mobilisation are contextual evidence. The opponent’s name cannot be supplied from these translations.
+
+## Other Bureau material
+
+I visually screened the translation forms on 632/7 pp.8–67, including the dates and routes of faint sheets, and enlarged the closest parallels. Pages 31, 58 and 59 concern a commutator or stores, different messages covered by [issue 2395](https://github.com/dbourdeau/cyphersolver/issues/2395). Also screened 632/6 pp.100, 105, 108, 110–111, 114–115, 119, 123, 127, 129–130, 658/2 pp.4, 13, 20, 22, 64–65, 79, 89, 107, 125, and 658/3 pp.1–27, 47–54, 131–138. There are extensive Bureau interlinears here. Compare [658/3 p.25](https://web.archive.org/web/20200703141616id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_658_3.pdf#page=25), a fragment with the first-section formula, different numbers and a different close.
+
+All intact runs of four triples or longer were sought as four-field windows across 12,352 OCR pages in 100 parts including 632/1–9, 649/1–6, 655/1–5 and 658/1–3. The string 430361900606 also occurs in the material for no.197 on 658/3 p.1. The hits for 096340085535 cross group boundaries at 658/2 p.79 and 658/3 p.22. None matches the text. Searches combined Бочарников, Boczarnikow, Дмитриев, Козлов, коммунист and Polish variants with communications, radio, political and Wakulin terms. The 632/6 p.112 hit is a different route. Even no.184 itself is poorly indexed. No inference of absence from OCR alone.
+
+## Print and indexes
+
+- The CAW print concordance and DVP SSSR II–VI yielded no matching text for Бочарников, комиссару службы связи or распоряжением политотделения. Russian web and Books queries included "Бочарников" "Дмитриев" "Козлов" "Вакулина" Астрахань 1921, "распоряжением политотделения" "следующие коммунисты", and docs.historyrussia.org with службы связи, Астрахань, февраля, 1921. Fleet histories and index pages surfaced, no matching dispatch. The 1971 Baku naval collection is catalogued as 1918–1920. Its full text and Soviet archives remain unchecked.
+- Polish searches included "Boczarnikow" "Kozłow" "Astrachań", komuniści and radiowywiad. Within Google Books, Nowik (3yhBAQAAIAAJ, -NIaAQAAIAAJ), Bitwa o Ukrainę (YgX8vn_r6h4C, c88XJxZATCAC), Bitwa warszawska (Q4HiAAAAMAAJ, 7sdWAAAAYAAJ) and Pepłoński (9lUMAQAAMAAJ) gave no Boczarnikow or Burja. Nowik snippets for Astrachań, Kozłow and komisarza służby łączności include station lists, a place index and unrelated communications references. These are partial indexes.
+- DECODE public records, HCPortal, Tomokiyo’s Cryptiana index and Lasry’s GL list were searched for I.301.8.658, Burja, Бочарников and 290 238 064 327. No match. Zenodo records and depositors searched with "Burja" AND "Baku", "I.301.8.658" and "290 238 064 327" returned no records.
+- GitHub, dbourdeau/cyphersolver. Checked the catalogue, solved ledger, target notes and profiles, [ATH–BAK survey](https://github.com/dbourdeau/cyphersolver/tree/main/research/sweep_2026-12-13_baku24), WBH surveys, all open issues and PRs, closed items updated since 30 November and recent comments including work claims. Searched by 9606, route, names, serial, groups and file. R9606 in Sánchez belongs to 1522. The Ali Fuad target in 658/3 uses another cipher. No competing claim found.

@@ -1,0 +1,104 @@
+{
+ "source": "PR #1893 (akmathes), targets/fapecft1916_more/controls.json at 93691b94c, keys 'castro' and 'witness_replays.5783'",
+ "castro": {
+  "training": {
+   "cipher": "18 25 11 40 48 ?? 72 35 15 04 71 42 07 43 63 98 32 01 27 18 07 14 01 34 26 11 46 68 45 98",
+   "reading": "llegó Félix Díaz a Ayutla Guatemala"
+  },
+  "frozen": {
+   "18": "l",
+   "25": "l",
+   "11": "e",
+   "40": "g",
+   "48": "o",
+   "72": "e",
+   "35": "l",
+   "15": "i",
+   "04": "x",
+   "71": "d",
+   "42": "i",
+   "07": "a",
+   "43": "z",
+   "63": "a",
+   "98": "a",
+   "32": "y",
+   "01": "u",
+   "27": "t",
+   "14": "g",
+   "34": "a",
+   "26": "t",
+   "46": "m",
+   "68": "a",
+   "45": "l"
+  },
+  "holdout": [
+   {
+    "cipher": "66 07 52 98 18 15 48",
+    "reading": "ya salió"
+   },
+   {
+    "cipher": "69 23 09 41 80 98 27 11",
+    "reading": "Suchiate"
+   }
+  ],
+  "decoded": [
+   "?a?alio",
+   "?????ate"
+  ],
+  "exact": 8,
+  "length": 15,
+  "best_control": 5,
+  "controls_at_least_as_close": 0,
+  "plant": {
+   "recovered": 12,
+   "length": 15
+  },
+  "full": {
+   "18": "l",
+   "25": "l",
+   "11": "e",
+   "40": "g",
+   "48": "o",
+   "72": "e",
+   "35": "l",
+   "15": "i",
+   "04": "x",
+   "71": "d",
+   "42": "i",
+   "07": "a",
+   "43": "z",
+   "63": "a",
+   "98": "a",
+   "32": "y",
+   "01": "u",
+   "27": "t",
+   "14": "g",
+   "34": "a",
+   "26": "t",
+   "46": "m",
+   "68": "a",
+   "45": "l",
+   "66": "y",
+   "52": "s",
+   "69": "s",
+   "23": "u",
+   "09": "c",
+   "41": "h",
+   "80": "i"
+  }
+ },
+ "witness_replay": {
+  "symbols": 45,
+  "covered": 37,
+  "windows": 16,
+  "score": -6.26134,
+  "median_control": -7.62605,
+  "best_control": -6.52781,
+  "controls_beating": 0,
+  "raw": [
+   "l?eg?e??ixdiazaayu?laguatemala",
+   "yasaliz",
+   "s?c??ate"
+  ]
+ }
+}
