@@ -86,7 +86,7 @@
    "cleartext context"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Contributor impossiblebearclaw ran the clean-room dual-pass transcription, 16x paleographic audit (recto, red bars, full Kurrent verso, 1915 sibling), online archival sweep, RFC 3161 pre-decode split freeze, 1915 hypergeometric/MC overlap test, and reproducible equal-effort matched German controls with Google Gemini.",
+  "human_role": "Contributor impossiblebearclaw ran the clean-room dual-pass transcription, 16x paleographic audit (recto, red bars, full Kurrent verso, 1915 sibling), online archival sweep, pre-decode split (RFC 3161 request, files not committed), 1915 hypergeometric/MC overlap test, and reproducible equal-effort matched German controls with Google Gemini.",
   "tools": [
    "pypdf / pypdfium2 native JP2 XObject extraction and 400 DPI rendering",
    "reproduce_controls.py (exact hypergeometric & 100k MC sibling overlap, de-modern order-4 LM equal-effort simulated annealing, 20 matched German controls)",
@@ -138,7 +138,7 @@
   "class": "not read",
   "key": "none",
   "method": "not solved",
-  "method_basis": "No codebook or 1904 Konzept survives online. Complete recto+verso diplomatic transcription (including Kurrent endorsement, red-pencil divider map, and bundled sibling_1915.txt), exact hypergeometric and 100k MC 1915 sibling key-identity proof (p=1.799e-06 distinct, conditional contiguous-bigram p=0.00457), and reproducible equal-effort matched German controls filed; substitution tests are underdetermined at N=52 (0/20 cardinality-matched controls) and ~33 of 41 1904 code groups are unseen in 1915.",
+  "method_basis": "No codebook or 1904 Konzept survives online. Complete recto+verso diplomatic transcription (including Kurrent endorsement, red-pencil divider map, and bundled sibling_1915.txt), exact hypergeometric and 100k MC 1915 sibling key-identity test (p=1.799e-06 distinct, conditional contiguous-bigram p=0.00457), and reproducible equal-effort matched German controls filed; substitution tests are underdetermined at N=52 (0/20 cardinality-matched controls) and ~33 of 41 1904 code groups are unseen in 1915.",
   "contribution": [
    "transcription"
   ],
