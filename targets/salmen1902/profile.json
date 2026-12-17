@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "salmen1902",
-  "title": "Fritz Salmen cipher postcard, Dortmund Kriegerdenkmal (May 1902; HCPortal 1089, catalogue 7177): classical 25-letter numerical substitution recovered from ciphertext alone",
+  "title": "Fritz Salmen cipher postcard, Dortmund Kriegerdenkmal (May 1902; HCPortal 1089, catalogue 7177): read with known 25-letter Salmen numerical alphabet (independently reproduced in clean-room run)",
   "documents": [
     {
       "id": "hcportal1089",
@@ -20,9 +20,10 @@
       "cleartext_in_document": "separate passages",
       "plaintext": {
         "location": [
-          "none"
+          "unrelated source"
         ],
-        "source": "Neither the postcard scans nor the HCPortal 1089 API/HTML record contains any decipherment or plaintext. Catalogue #7177 cites an external partial reading on crackciphers.com, which was not fetched or consulted under the anti-spoiler firewall."
+        "source": "https://crackciphers.com/problem/134/solution/1 (offgramercy, 2026-09-08); https://ai.hcportal.eu/register/docs/HCPortal_FritzSalmen_34_report.pdf (Eugen Antal, 2026-11-03). Neither the postcard scans nor the HCPortal 1089 API/HTML record contains any decipherment; external sources were not consulted during the clean-room run.",
+        "partial": true
       },
       "length": {
         "tokens": 37,
@@ -74,8 +75,8 @@
   "conditions": {
     "prior_solution": {
       "exists": "partial",
-      "where": "Catalogue #7177 / HCPortal 1089 lists status 'Partially solved' and cites an external link (crackciphers.com/problem/134/solution/1), which was not fetched or consulted under the anti-spoiler firewall.",
-      "found": "before attempt",
+      "where": "25-letter I/J=9 Salmen alphabet used by Gerry and Lisa (2020), published by offgramercy at https://crackciphers.com/problem/134/solution/1 (2026-09-08), and applied in Eugen Antal's HCPortal report https://ai.hcportal.eu/register/docs/HCPortal_FritzSalmen_34_report.pdf (card 34 / API ID 1089, 2026-11-03); also documented in sibling targets/salmen1901 (catalogue 7176).",
+      "found": "after reading",
       "used": false
     },
     "inputs": [
@@ -95,7 +96,7 @@
     ],
     "sessions": 1,
     "first_date": "2026-12-16",
-    "last_date": "2026-12-16"
+    "last_date": "2026-12-17"
   },
   "solution": [
     {
@@ -139,6 +140,12 @@
       ],
       "what": "Statistical validation (docs/_validate.py): 173 tokens, 21 types, de-modern order 4: reading -1.916 per letter; random keys -7.237 (z 9.4); shuffled refit max -4.347 (mean -4.393, z 46.7); annealer power -1.916. Verdict: pass (--control: -4.605, z -2.4, fail).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "literature search",
+      "what": "In PR review, cross-referenced sibling targets/salmen1901 (catalogue 7176) and compared our reading against Eugen Antal's 3 November 2026 HCPortal report (HCPortal_FritzSalmen_34_report.pdf), confirming agreement on the main message and documenting new readings from the 3468x2298 master scan (L3 'lieb', L6-L7 'deine ... Fränz.', U2 'ja, lieb?' establishing 9=I/J, and verso address/stamp).",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -174,11 +181,10 @@
     },
     "class": "read in part",
     "key": "recovered",
-    "method": "key recovered from ciphertext-only",
-    "method_basis": "Classical 25-letter German numerical key (I/J=9) with umlaut diacritics recovered from Training lines L1-L5 alone, frozen via DigiCert RFC 3161 before Holdout unmasking, and validated by docs/_validate.py (de-modern, pass, z = 46.7) and unbiased re-segmenting Holdout controls (0/9,999, z = 5.36).",
+    "method": "read with known key",
+    "method_basis": "The 25-letter I/J=9 Salmen numerical alphabet and a partial reading of this card were published earlier (Gerry and Lisa 2020; offgramercy 2026-09-08; Eugen Antal 2026-11-03; sibling targets/salmen1901). Our clean-room run operated under an anti-spoiler firewall, independently reproduced the alphabet from Training L1-L5 alone, extended the reading from the 3468x2298 master scan ('lieb', 'deine ... Fränz.', 'ja, lieb?'), and validated via docs/_validate.py (de-modern, pass, z = 46.7) and unbiased re-segmenting Holdout controls (0/9,999, z = 5.36).",
     "contribution": [
       "transcription",
-      "key recovered",
       "decipherment with ambiguous key"
     ],
     "fraction_read_method": "measured",
@@ -195,7 +201,7 @@
       {
         "who": "impossiblebearclaw",
         "role": "solution",
-        "note": "catalogue 7177: 25-letter I/J-merged numerical key recovered from Training L1-L5, DigiCert RFC 3161 holdout test, reading and translation, with Google Gemini",
+        "note": "catalogue 7177: independent clean-room reproduction of the 25-letter I/J=9 Salmen alphabet, DigiCert RFC 3161 holdout test, extended reading ('lieb', 'deine ... Fränz.', 'ja, lieb?') and translation, with Google Gemini",
         "date": "2026-12-16"
       },
       {
@@ -203,6 +209,18 @@
         "role": "transcription",
         "note": "HCPortal 1089 unresized 3468x2298 master scans (9 cipher lines, postmark, Kurrent address), with Google Gemini",
         "date": "2026-12-16"
+      },
+      {
+        "who": "offgramercy",
+        "role": "prior solution",
+        "note": "published the 25-letter I/J=9 Salmen alphabet (used by Gerry and Lisa in 2020) and partial reading at https://crackciphers.com/problem/134/solution/1 (not used in our clean-room run)",
+        "date": "2026-09-08"
+      },
+      {
+        "who": "antal_eugen",
+        "role": "prior solution",
+        "note": "HCPortal Fritz Salmen card 34 (API ID 1089) decipherment report at https://ai.hcportal.eu/register/docs/HCPortal_FritzSalmen_34_report.pdf (found in PR review, not used in our clean-room run)",
+        "date": "2026-11-03"
       }
     ],
     "gaps": [
