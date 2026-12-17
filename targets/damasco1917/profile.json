@@ -1,0 +1,174 @@
+{
+ "schema_version": 1,
+ "target": "damasco1917",
+ "title": "Clave \"Damasco\": confidential telegram of 5 March 1917, Under-Secretary of the Interior to Gen. M. M. Diéguez (catalogue 10815), read in part",
+ "documents": [
+  {
+   "id": "cm-cfce-0020-1919-tt44ps16j",
+   "read": "partial",
+   "shelfmark": "FAPECFT, CM_CFCE_0020_1919 (tt44ps16j), pp. 1-2",
+   "date": "5 Mar 1917",
+   "year": 1917,
+   "country": "Mexico",
+   "route": "Mexico City -> Guadalajara",
+   "places": {
+    "from": "Mexico City",
+    "to": "Guadalajara, Jalisco"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Typed telegram with cipher groups; no contemporary decipherment in the file."
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "FAPECFT / El Colegio de México scan",
+    "image_quality": "good"
+   },
+   "length": {
+    "tokens": 685,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "Additive polyalphabetic cipher on two-digit groups 10-36, 27-letter Spanish alphabet, key word DAMASCO (period 7) restarting at every cipher passage",
+  "symbol_kind": "digits",
+  "distinct_symbols": 27,
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "diacritics": {
+   "used": false
+  },
+  "key_order": "keyword",
+  "word_division": "none inside cipher passages"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Not in the repository (catalogue 10815 listed as 'help solve it', no target, no pull request on 17 Dec 2026, origin/main b58e45ee1fa).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext only",
+  "first_date": "2026-12-16",
+  "last_date": "2026-12-17",
+  "human_role": "Brice Dudout chose the target and set the rules (protocol hashed before calculation, held-out measurement against 200 controls, one measurement, sure/probable/restored/unresolved reading sheet); the AI agent (Claude) transcribed, searched, measured and wrote up. Not independent of the reading.",
+  "models": [
+   "Claude Sonnet 5.5 (Anthropic)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-16",
+   "kind": "transcription",
+   "what": "Transcription of pages 1-2 with doubts listed before any decipherment attempt.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "attack",
+   "technique": [
+    "hill-climbing"
+   ],
+   "what": "Free monoalphabetic substitution with a Quijote quadgram model: held-out -4.418 against controls up to -4.113 (7 of 200 at or above).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "attack",
+   "technique": [
+    "hill-climbing"
+   ],
+   "what": "54 structured keys (shifted or reversed alphabets): best -8.565, 192 of 200 controls at or above.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "analysis",
+   "technique": [
+    "index of coincidence"
+   ],
+   "what": "Descriptive period test with the key restarting at each passage: IC 0.0728 at period 7, 0.044-0.054 elsewhere.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "control",
+   "technique": [
+    "held-out test"
+   ],
+   "what": "Additive polyalphabetic key, period 7, 11 of 34 segments held out, one measurement: -2.495 against controls at most -7.794 (0 of 200 at or above). Key DAMASCO.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "reading",
+   "what": "Spanish reading: 111 sure, 4 probable, 3 restored, 1 unresolved of 119 cipher words.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "partial",
+  "key": "recovered",
+  "method": "ciphertext only, additive polyalphabetic key found by a measured held-out test",
+  "method_basis": "Period 7 from the index of coincidence, key learned on 23 segments and measured on 11 held-out segments against 200 controls; the recovered key word is the code word of the telegram heading.",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "reading"
+  ],
+  "fraction_read": 0.933,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "Cipher words, sure words only: 111 of 119 (0.933); with 4 probable 115 of 119 (0.966); with 3 restored 118 of 119 (0.992).",
+  "first_break": true,
+  "verification": [
+   "held-out test",
+   "historical consistency"
+  ],
+  "key_file": "key.tsv",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "target chosen, rules set; transcription, key search, measurement and reading by the AI agent (Claude); not independent of the reading",
+    "date": "2026-12-17",
+    "source": "this pull request"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "cm-cfce-0020-1919-tt44ps16j",
+    "label": "Mexico City, 5 March 1917, to Gen. Manuel M. Diéguez (catalogue 10815)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "partial",
+    "summary": "Confidential and personal: supporters of Joaquín complain of official pressure against his candidacy for deputy in the sixteenth electoral district; the sender will not solicit official help for a friend but asks that the authorities give freedom to the vote and not make war on a popular revolutionary candidate.",
+    "read_share": 0.933
+   }
+  ]
+ }
+}
