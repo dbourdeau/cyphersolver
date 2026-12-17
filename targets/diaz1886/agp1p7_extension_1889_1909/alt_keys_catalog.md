@@ -1,6 +1,6 @@
 # Secondary / Alt-Key Telegrams in Sample (Unsolved — Catalogued Only)
 
-Four of the 22 downloaded CEHM-Carso Fondo DLI telegrams do **not** use *Clave del Sr. Presidente* (`150–6300`). They are recorded here with their raw transcriptions and basic statistics as separate, currently unsolved cipher systems, and are excluded from the 18-telegram *Clave del Sr. Presidente* reading counts.
+Four of the 29 downloaded CEHM-Carso Fondo DLI telegrams do **not** use *Clave del Sr. Presidente* (`150–6300`). They are recorded here with their raw transcriptions and basic statistics as separate, currently unsolved cipher systems, and are excluded from the 25-telegram *Clave del Sr. Presidente* reading counts.
 
 | DLI | Date | Correspondents | Cipher Profile | $N$ | $K$ | $N/K$ | IC |
 | :--- | :--- | :--- | :--- |---:|---:|---:|---:|

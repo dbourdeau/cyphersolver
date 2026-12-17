@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Verify alphabetical monotonicity of new_keys.tsv against ../KEY_FROZEN.tsv
-and replay coverage across all 18 Clave del Sr. Presidente telegrams (1889-1909).
+and replay coverage across all 25 Clave del Sr. Presidente telegrams (1889-1909).
 """
 import csv
 import glob
