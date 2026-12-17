@@ -250,7 +250,7 @@ part), the 70-of-128 sure-word count, or the read share.
 
 He also states that he holds a transcription of 113 right L19-L33 (301 groups, two blind passes and an arbiter), frozen on
 14 Nov 2026 as his held-out portion and never decoded, and offers to add it to the target. It came the same day as PR #1432
-(open, not merged; see "Held-out test reported in open PR #1432" below).
+(merged with this PR; see "Held-out test of PR #1432: merged" below).
 If it is added it gives the held-out test this target lacks (see Remaining gaps) and should be decoded once with the
 System 2 table, unchanged, before anyone looks at the result against the gloss. `docs/` has no page for this target.
 
@@ -284,34 +284,27 @@ transcription or Brice Dudout's frozen copy, the cells 161-169 and 212-246) are 
 No escalation step was closed in this round. Status stays **in progress**; the "read in part" in the state line
 above describes the reading so far, not a class.
 
-## Held-out test reported in open PR #1432 (Brice Dudout, 7 Dec 2026; not merged)
+## Held-out test of PR #1432: merged (Brice Dudout, 7 and 14 Dec 2026; landed 17 Dec 2026)
 
-Recorded here on 10 Dec 2026 so that the result is on main whatever happens to the PR. (Superseded when #1432 is merged: the files and the reading are then in this folder, see the section dated 7 Dec 2026 above.) Brice Dudout (`bdudout`, with
-AI agents) opened PR #1432 on 7 Dec 2026 with the transcription he offered on issue #1311 and one held-out test of Viktor
-Kvant's System 2 table. The PR is open and not merged; none of its files are in this folder. The figures below are taken
-from the PR description and the maintainer's comment on it (7 Dec 2026), not re-run in this round.
+A note of 10 Dec 2026 recorded here the figures of PR #1432 while it was open, from the PR description and the
+maintainer's comment. The PR is now merged, so its files and its reading are in this folder: the transcription, the
+frozen test and the 7 Dec word reading are described in the section dated 7 Dec 2026 above, and the KEY_v10 second
+measurement and the updated reading (36 sure of 71 words) in the section dated 14 Dec 2026 below.
 
-- **Input.** His transcription of 113 right L19-L33: 301 numbers, two blind passes and an arbiter, frozen on 14 Nov 2026;
-  its SHA-256 is the one already published in `protocol/PREREG-CODE246-ADDENDUM-1.md`. The key is System 2
-  (`contributor_kvant/nyckel_sys2.tsv`), used unchanged; credit for the table and the +10/+9 structure is Viktor Kvant's.
-- **Reference.** The clear of these lines in the period gloss, G10 word 4 to G19 word 3: 71 words, 318 letters, bounds
-  fixed on 27 Nov 2026 from the training alignments only.
-- **Result (one run).** Character score **0.748**; best of 200 shuffled controls 0.289 (mean 0.156, z 12.19, no control
-  at or above). **Not validated** at the preregistered 0.85 bar; a clear signal over the controls. The prognosis written
-  before the run was 0.55-0.80.
-- **Replay.** The maintainer's comment on the PR (7 Dec 2026) reports that the test was replayed here with the same
-  figure, and that the hashes and the order of the freeze match. The PR is held because this repository merges by
-  rebase, which rewrites the freeze commit, so `tools/holdout/check.py` needs a second proof of order (an RFC 3161 token
-  or an issue comment quoting the manifest hash from before the run); that was asked of the contributor.
-- **Reported in the PR, not adopted here.** His word reading of these lines (71 words: 32 sure, 32 probable, 2 restored,
-  5 unresolved; 0.451 by the strict count); his corrections to the gloss reading of G16-G18 from the cipher and the
-  full-size image (G16 `så olyckelig att uthslutas`, G17 `alla andra thes undersåtare`, G18 `af thet ähr wäl sant`), which
-  would change the letter's summary ("all His other subjects", not "the other ministers"); and his observations on the
-  table (161 = å; 34 reads a in some words and v in others; 212 wants gg once; 216 ll and 246 tt hold throughout; context
-  values 101 g, 125 h, 142 t, 96 c, 165 ä). These lines are now burnt as a held-out test for System 2.
+- **Order of the freeze.** The PR was held because a rebase would rewrite the freeze commit 42a3e20f, and
+  `tools/holdout/check.py` reads the order of manifest and result from git. It was landed by merge, not rebase, so the
+  freeze commit is kept and check.py passes on git order alone ("order shown by git: manifest 42a3e20f5f before result
+  7d54d10821"). As further proof, the fork's GitHub activity log shows the branch created at 42a3e20f at
+  2026-12-07T08:21:11Z, 19 seconds before the `measured_at` of the result (08:21:30Z); no RFC 3161 token was needed.
+- **Result (one run).** Character score **0.748**; best of 200 shuffled controls 0.289 (z 12.19). **Not validated** at
+  the preregistered 0.85 bar. The passage is burnt for tests; the KEY_v10 decode of 14 Dec (0.7233) is a second
+  measurement on it, not a test.
+- **Reviewed on landing.** The 14 Dec reading was reviewed for the maintainers (grade B, `outcome.texts` in
+  `profile.json`): the word counts were recounted from the line table, and the gloss corrections of G16-G18 (`så olyckelig
+  att uthslutas`, `alla andra thes undersåtare`, `af thet är wäl sant`) were checked on the full-size image.
 
-What this changes: System 2 has one held-out test, below its bar. It does not change the class (in progress, read in part),
-the read share or the gloss readings on main; those wait for the PR or the files.
+What this changes: System 2 has one held-out test, below its bar, and the cipher of 113 right L19-L33 is read in part
+(0.507 sure). The gloss files on main are not edited; the reading file gives the corrected G16-G18.
 
 ## KEY_v10, remapped, on 113 right L19-L33: a second measurement and the reading updated (Brice Dudout, 14 Dec 2026)
 
