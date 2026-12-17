@@ -71,10 +71,10 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "unknown",
+      "exists": "partial",
       "found": "after reading",
       "used": false,
-      "where": "PR #1902 (targets/calles1916/NOTES.md and known_tables.py, Craig Vander Galien, 11 Dec 2026) already named table LFVC for #5774 without publishing a transcription, key file, reading, translation, or target folder; this workspace recovered LFVC independently from #5774 Training R02 before inspecting calles1916. PR #1861/1883 reserved #5774 under ZZZR without reading it; PR #1893 and issue #1885 do not contain #5774. Fabela, Documentos historicos XII, and Narvaez (2019) remain unchecked."
+      "where": "Key named before this work: targets/calles1916 (PR #1902) named table LFVC for #5774; no reading published. PR #1902 (targets/calles1916/NOTES.md and known_tables.py, Craig Vander Galien, 11 Dec 2026) already named table LFVC for #5774 without publishing a transcription, key file, reading, translation, or target folder; this workspace recovered LFVC independently from #5774 Training R02 before inspecting calles1916. PR #1861/1883 reserved #5774 under ZZZR without reading it; PR #1893 and issue #1885 do not contain #5774. Fabela, Documentos historicos XII, and Narvaez (2019) remain unchecked."
     },
     "inputs": [
       "images",
@@ -148,11 +148,10 @@
   "outcome": {"validation": {"date": "2026-12-17", "model": "es-modern", "file": "validation.tsv", "tokens": 29, "types": 24, "tokens_per_type": 1.21, "score": -1.931, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -1.931; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
     "class": "read",
     "key": "recovered",
-    "method": "key recovered from ciphertext-only",
-    "method_basis": "Four-band 01-indexed table LFVC recovered blindly on Training R02 (16 tokens, rank #1/456,976) and confirmed on Holdout R01 (13 tokens, 'falta de parque'); distinct from all 12 published 1916-1920 FAPECFT tables.",
+    "method": "read with known key",
+    "method_basis": "Table LFVC was already named for #5774 in targets/calles1916 (PR #1902, 11 Dec 2026), so the key counts as known. Reproduction: four-band 01-indexed table LFVC recovered blindly on Training R02 (16 tokens, rank #1/456,976) and confirmed on Holdout R01 (13 tokens, 'falta de parque'); distinct from all 12 published 1916-1920 FAPECFT tables.",
     "contribution": [
-      "transcription",
-      "key recovered"
+      "transcription"
     ],
     "fraction_read": 1.0,
     "fraction_read_method": "measured",
@@ -181,7 +180,7 @@
       },
       {
         "who": "vandergalien",
-        "role": "pointer",
+        "role": "key or decipherment used",
         "date": "2026-12-11",
         "source": "https://github.com/dbourdeau/cyphersolver/pull/1902",
         "note": "Named table LFVC for #5774 in targets/calles1916/NOTES.md and known_tables.py (PR #1902), without a published transcription, reading, or target folder"
@@ -202,6 +201,7 @@
         "cipher_words": 5,
         "holes": 0,
         "read_share": 1.0,
+        "reading_review": {"grade": "A", "by": "PR review of #2587 (AI agent, for the maintainers); not a person", "date": "2026-12-17", "note": "Checked all 29 groups against UNM item 507 p. 35 and decrypted them with LFVC: 'falta de parque' and 'para remit\u00edrselos' are exact and complete the clear sentences of the telegram (Estrada's report on lack of ammunition; wait a few days to send it). No holes.", "reader_kind": "model", "independent": true},
         "summary": "Alvaro Obregon acknowledges Plutarco Elias Calles's relay of General Enrique Estrada's message reporting a lack of ammunition (falta de parque) and asks Calles to wait a few days to send supplies (para remitirselos).",
         "note": "5 of 5 cipher words (29 of 29 cipher groups) read exactly under four-row table LFVC with zero slips and zero holes."
       }
