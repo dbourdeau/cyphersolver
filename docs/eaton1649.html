@@ -26,7 +26,7 @@
   <dt>The cipher</dt><dd>Small numbers stand for letters in two alphabetical runs (27 a &hellip;, 1 n &hellip;) with 50 for m; higher numbers look like codes and have no value.</dd>
   <dt>How it was deciphered</dt><dd>Bell prints one cipher sentence of 16 August and, after the signature, its clear text. Aligning the two gave 14 sure values; the alphabetical order filled the rest of a 23-entry table.</dd>
   <dt>What it says</dt><dd>After news of a proclamation on French wines, the writer warns that &ldquo;your turne&rdquo; will be next &ldquo;to be swalowed&rdquo;.</dd>
-  <dt>Still open</dt><dd>Ten of the seventeen cipher words of 6 September: eight code numbers with no key, short signs of unknown function, and forms only the manuscripts could settle. The 20 August passage does not yet make sentences.</dd>
+  <dt>Still open</dt><dd>Ten of the seventeen cipher words of 6 September: five code numbers with no key (133, 232, 238 and 236 twice), and five forms (<i>busenes</i>, <i>souldiery</i>, <i>next</i>, <i>papistg</i>, <i>chaualier</i>) beside short signs of unknown function, which only the manuscripts could settle. The 20 August passage does not yet make sentences.</dd>
   <dt>Credit</dt><dd>Craig Vander Galien found the cipher in Bell and directed the work with AI tools (pull request #2480); Robert Bell printed the figures and the clear sentence.</dd>
 </dl>
 </div>
@@ -53,7 +53,7 @@
 
 <h2 id="how-sure"><span class="num">04</span> How sure it is</h2>
 <ul>
-<li><strong>The key.</strong> The 14 shared values rest on a printed clear sentence; the other nine rest on the assumption that the runs follow the alphabet. All seven words read in September need at least one inferred value (8 for <i>u</i>, 9 for <i>w</i>, 11 for <i>y</i> or 32 for <i>f</i>), and an alphabet with a separate <i>v</i> after <i>u</i> would change <i>wee</i> and <i>your</i>.</li>
+<li><strong>The key.</strong> The 14 shared values rest on a printed clear sentence; the other nine rest on the assumption that the runs follow the alphabet. Five of the seven words read in September (<i>wee</i>, <i>our</i>, <i>your</i>, <i>turne</i>, <i>swalowed</i>) need at least one inferred value (8 for <i>u</i>, 9 for <i>w</i> or 11 for <i>y</i>); <i>doe</i> and <i>persons</i> rest on the shared values alone, and an alphabet with a separate <i>v</i> after <i>u</i> would change <i>wee</i> and <i>your</i>.</li>
 <li><strong>The statistical test.</strong> Over 128 tokens of the two later letters an English model of the 1640s scores the key&rsquo;s output at &minus;2.559 per letter, against &minus;6.471 on average for 200 random keys (best &minus;4.881, z = 6.0). Keys refitted to shuffled ciphertext come closer (best &minus;2.949, z = 3.0, but only six refits). Verdict: pass.</li>
 <li><strong>No blind test.</strong> The first key fit used both August ciphertexts, with September set aside only locally; there was no registered held-out test, and Bell&rsquo;s text with p. 96 was available to the models at the time. The route from the 16 August sentence alone can be repeated with <code translate="no">replay.py</code>.</li>
 <li><strong>The reading check.</strong> An AI agent reviewing the pull request read the September decryption inside Bell&rsquo;s sentences and graded it B. This is not a person&rsquo;s check; Craig Vander Galien&rsquo;s own review is pending.</li>

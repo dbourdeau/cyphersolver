@@ -60,4 +60,4 @@ None found: catalogue 10609 vetting (13 Dec 2026; DECODE, Cryptiana, Lasry, the 
 
 ## Catalogue and ledgers
 
-Catalogue 10609 is corrected to KATE to FRANK (title, correspondents, known/open; the heading on the contributor's reading of the print, image not seen). No DECODE record is involved (the Times); nothing is queued for DECODE. Credit: Bex (`bex`, GitHub bexisbored), solution and new-cipher correction, issue #2564.
+Catalogue 10609 was removed from catalogue.json on 17 Dec 2026 (integration commit c2c06838bd9), now that the notice is read; SOLVED_CATALOGUE row 717 carries it as KATE to FRANK ("catalogue 10609, removed"; the heading on the contributor's reading of the print, image not seen). No DECODE record is involved (the Times); nothing is queued for DECODE. Credit: Bex (`bex`, GitHub bexisbored), solution and new-cipher correction, issue #2564.

@@ -65,6 +65,6 @@ Counting rule: square brackets in a Slovak word enclose each supplied or changed
 
 ## Catalogue and ledgers
 
-Catalogue 5489 (the four September sheets as one case) and 5488 (80226) are refreshed with known/open text; 5489 counts as one entry what the one-key-one-entry rule (Lasry, 14 Oct 2026) splits by key: 80263, 80264 together with 80226, 80267 and 80268 are four keys, so four entries are proposed (new ids, 5489 not reused). Adding entries is for the maintainers through the sanctioned route; nothing was added by hand.
+Catalogue 5489 (the four September sheets as one case) and 5488 (80226) were removed from catalogue.json on 17 Dec 2026 (integration commit c2c06838bd9), now that the sheets are read; SOLVED_CATALOGUE carries them as "catalogue 5489, removed" (and 5488 for 80226). Under the one-key-one-entry rule (Lasry, 14 Oct 2026) the case is four keys: 80263; 80264 with 80226; 80267; 80268. Each has its own SOLVED_CATALOGUE row (718-721); ids 5488 and 5489 are not reused.
 
 No DECODE record is involved (HCPortal material); nothing is queued for DECODE. Page: docs/polyak80268.html (17 Dec 2026); the claims review and the shared-ledger records are applied by the lead of the integration branch.

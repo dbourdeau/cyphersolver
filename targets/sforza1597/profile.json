@@ -484,11 +484,17 @@
    "kind": "verification",
    "what": "Issue #2521 (KubaFracek, with OpenAI Codex, DECODE research access): image check of the 24 places in R5464 where s07 is followed by s15 (the 7 Nov rule of token_rules.py, s07 + s15 = s00 t): in all 24 the two boxes cover one sign, t, including L17.07-08, L45.18-19, L27.19 and L41.09. Caveats: done by eye with the expected reading known, no person checked it; his first image test failed as a control (t also in 70 of 75 other s07 + neighbour joins), the second test was designed after it on the same signs, so 24/24 against 1/75 is not an independent error rate. L41.06 (s07 + s29, proposed t) and fin tanto at L45 are proposals, not applied. Counts and key unchanged; the images were not re-checked here.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "control",
+   "what": "R5464 recount with docs/_replay.py sforza1597 (claims review of the rewritten page): 862 words counted, 488 exact, 14 declared polyphony, 49 marked, 58 silent, 13 dropped, 240 unread, 5 added by the reading (outside the 862). Read count 622 of 862 (72 %); the earlier 621 had subtracted the proposed [?ad], which is one of the 5 added words and not among the 862. Key and reading unchanged.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "method": "key recovered from ciphertext-only",
-  "method_basis": "R5464 (no. 164) read in part from a key recovered from the ciphertext alone (the project's CTTS solve of 7 Nov 2026, 14 values changed by William L. L. Williams V with Google Gemini, four clusters read as mixed): 621 of 862 words of the reading, 72 %; the count includes 71 words whose reading differs from the key output with no marker (replay alignment slips on an unspaced text, not checked word by word): exact key output is 56.6 %, exact or marked 62.3 %. The other letters of the box are not read.",
+  "method_basis": "R5464 (no. 164) read in part from a key recovered from the ciphertext alone (the project's CTTS solve of 7 Nov 2026, 14 values changed by William L. L. Williams V with Google Gemini, four clusters read as mixed): 622 of 862 words of the reading, 72 %; the count includes 71 words whose reading differs from the key output with no marker (replay alignment slips on an unspaced text, not checked word by word): exact key output is 56.6 %, exact or marked 62.3 %. The other letters of the box are not read.",
   "contribution": [
    "none"
   ],
@@ -546,7 +552,7 @@
     "records": "R5464 pp. 1-2",
     "method": "key recovered from ciphertext-only",
     "extent": "partial",
-    "basis": "The project's machine transcription (ctts/r5464_best/tokens.txt) and solver key, with 14 values changed (s22 d, s30 l, s39 per, s42 qve, s49 et, s50 et, s56 qve, s15 null ...) the 13 small s37 marks split off as a null (s37x, by mark size), and s07, s29, s37, s55 read as mixed clusters, each other value bracketed in the reading. 621 of 862 words read (72 %), measured by docs/_replay.py: read in part, key corrected by context. Builds on prabal-rje's independent key and decode of R5464 (PR #494, outside_prabal-rje_2026-11-12/r5464/): 46 of 60 values and 2,591 of the 3,191 valued signs agree; new here are the syllable and word signs, two nulls and the word-divided reading and translation (NOTES, 14 Dec 2026). Not checked against the image."
+    "basis": "The project's machine transcription (ctts/r5464_best/tokens.txt) and solver key, with 14 values changed (s22 d, s30 l, s39 per, s42 qve, s49 et, s50 et, s56 qve, s15 null ...) the 13 small s37 marks split off as a null (s37x, by mark size), and s07, s29, s37, s55 read as mixed clusters, each other value bracketed in the reading. 622 of 862 words read (72 %), measured by docs/_replay.py: read in part, key corrected by context. Builds on prabal-rje's independent key and decode of R5464 (PR #494, outside_prabal-rje_2026-11-12/r5464/): 46 of 60 values and 2,591 of the 3,191 valued signs agree; new here are the syllable and word signs, two nulls and the word-divided reading and translation (NOTES, 14 Dec 2026). Not checked against the image."
    },
    {
     "label": "Family F3, catalogue 2410: R5463, read from prabal-rje's second-read key with context refinements (contributed, issue #2533)",
