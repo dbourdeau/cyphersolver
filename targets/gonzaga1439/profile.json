@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "target": "gonzaga1439",
+  "title": "Gianfrancesco Gonzaga to Cosimo de’ Medici, 24 January 1439 (catalogue 2946, prior publication)",
+  "documents": [
+    {
+      "id": "2946",
+      "shelfmark": "ASF, Mediceo avanti il Principato, filza XI, c. 215 (image 432)",
+      "year": 1439,
+      "date": "24 Jan 1439",
+      "country": "Mantua",
+      "language": "Italian",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": ["separate collection"],
+        "source": "Jonathan Shobrook, working paper v1, §4, https://doi.org/10.5281/zenodo.24426552",
+        "partial": true
+      },
+      "length": {"tokens": 452, "unit": "symbols", "measured": false},
+      "transcription": {
+        "by": "published",
+        "source": "https://zenodo.org/records/24426552/files/Shobrook_Gonzaga1439_transcription.txt",
+        "notes": "Token count reported in Shobrook §6. Some labels depend on context."
+      }
+    }
+  ],
+  "system": {
+    "types": ["homophonic", "nomenclator"],
+    "summary": "Shobrook reports homophones, multiletter signs, a null and numerical codes.",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": "unknown",
+    "diacritics": {"used": "unknown"},
+    "homophones": {"used": true},
+    "nomenclator": {"present": true},
+    "nulls": {"present": true},
+    "key_order": "unknown",
+    "word_division": "kept",
+    "sibling_key": "Shobrook used the glosses on MAP XI images 691–694 (lead 2947)."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "where": "Jonathan Shobrook, 21 November 2026, https://doi.org/10.5281/zenodo.24426552",
+      "found": "before attempt",
+      "used": false
+    },
+    "inputs": ["published reading", "published key", "transcription"],
+    "attack": "none",
+    "human_role": "Selected catalogue 2946 and supplied the project brief.",
+    "models": ["OpenAI Codex (GPT-6)"],
+    "first_date": "2026-12-17",
+    "last_date": "2026-12-17"
+  },
+  "solution": [
+    {
+      "date": "2026-12-17",
+      "kind": "literature search",
+      "what": "Matched Zenodo 24426552 to the exact shelfmark, catalogue number and image URL.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "method": "unknown",
+    "method_basis": "Prior publication report only. Shobrook derived his key from adjacent plaintext. No project decipherment was attempted here.",
+    "contribution": ["catalogue correction"],
+    "provenance": "unknown",
+    "verification": ["none"]
+  }
+}
