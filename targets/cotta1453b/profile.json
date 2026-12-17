@@ -223,6 +223,21 @@
    ],
    "what": "Read in passages only; strict per-document share (read words, unread stretches counted as words of about 5 letters): R5437 0.379, R5443 0.588, R5444 0.370, R5467 0.538. All under 60%: decoded, not read.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Outside (issue #2553, Jakub Frackiewicz): sign lists made again for the four letters and read as sentences with English; the lambda read by its dot (dotted = g, plain = a) instead of by a trigram choice. Frozen decode and his edition share 79-86% of letters in order (difflib on letters, run here, rough).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "what": "His run.py, run in a scratch copy of his layout, decodes his sign lists with his key and reproduces his editions; the sign lists and the lambda rule were not compared with the DECODE images. Counts and read shares of this target left unchanged.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -275,6 +290,14 @@
     "who": "ajbeling",
     "role": "solution",
     "note": "identification of the letters as Cotta's, blind transcriptions, settlement and partial decode with AI agents (Claude Opus 5.5), 14 Dec 2026"
+   },
+   {
+    "who": "fracek",
+    "role": "verification",
+    "date": "2026-12-16",
+    "note": "Issue #2553: outside sign lists and sentence readings of R5437, R5443, R5444 and R5467, with a proposed key revision (dotted lambda g, plain lambda a); one AI-assisted reader, DECODE images not checked here. Recorded in NOTES as a proposal: frozen files, counts and read shares unchanged",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2553",
+    "published": true
    }
   ],
   "texts": [
