@@ -121,6 +121,12 @@
    "kind": "verification",
    "what": "Blind sheet FM (reader 1, William L. L. Williams V): seven items, two controls right (the second with a box drawn too tight, noted by the reader). The v and l signs differ, the left-edge sign of row 8 is present, the opening and closing initials are one sign, two signs visible under the postmark. Row 1 sign 5 has dots above and below (the c sign), not one dot (d): the word d-is-[appo]-int is counted as a hole.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "what": "Write-up check of the four doubtful places on the 1024 px HCPortal scan, enlarged with no overlay, against the decode: the row-8 edge sign and the THETA/CIRCLINE difference hold; row 1 sign 5 (one dot or two) and the signs under the postmark cannot be settled at this size and keep their marks.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -208,7 +214,12 @@
     "read_share": 0.9375,
     "summary": "The writer must disappoint Florence again: he is leaving on the afternoon train for Greycourt and will write from there.",
     "note": "English; no translation needed. Read by the short-text floor.",
-    "reading_review": {"grade": "B", "by": "PR review of #2554 (AI agent, for the maintainers); not a person", "date": "2026-12-17", "note": "Builds a coherent English sentence (must disappoint you again; leaving on P.M. train for Greycourt, will write from there) with one hole and one lost opening word; 16 cipher words, short text. Raw decryption is unspaced and is normalised in reading.md, so B. Key rests on an earlier partial reading (hcsolve hcp-1487) completed here."}
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2554 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-17",
+     "note": "Builds a coherent English sentence (must disappoint you again; leaving on P.M. train for Greycourt, will write from there) with one hole and one lost opening word; 16 cipher words, short text. Raw decryption is unspaced and is normalised in reading.md, so B. Key rests on an earlier partial reading (hcsolve hcp-1487) completed here."
+    }
    }
   ]
  }

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cipher postcard to Miss Florence Miller, Pine Bush, 31 August 1908</title>
+<meta name="description" content="A postcard posted at Pine Bush, N.Y., on 31 August 1908 to Miss Florence Miller at Crawford, its message in a pencil sign alphabet. An earlier partial key was completed from the card itself: 15 of 16 cipher words come out of the key. The writer must disappoint Florence again: he is leaving on the P.M. train for Greycourt and will write from there.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+
+<section class="hero">
+<div class="cipherstrip" translate="no"><span>LBAR BOX ARCBAR HH DIV CUP HT BOX XBOX</span><span>g r e y c o u r t</span><span>one pencil symbol for each letter &middot; P.M. in clear</span></div>
+<p class="kicker">Pine Bush &rarr; Crawford, N.Y. &middot; pencil sign alphabet, one symbol per letter &middot; 31 August 1908 &middot; key recovered from the ciphertext, 15 of 16 cipher words</p>
+<h1>Cipher postcard to Miss Florence Miller, Pine Bush, 31 August 1908</h1>
+<p class="sub">A picture postcard from Pine Bush whose message is in pencil signs: an earlier partial key was completed from the card itself, and the writer says he is leaving on the afternoon train for Greycourt.</p>
+<p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from the ciphertext &middot; 15 of 16 cipher words</span></p>
+<dl>
+  <dt>The card</dt><dd>A picture postcard, <i>On the Bend, Pine Bush, N.Y.</i>, published by A. R. Armstrong of Pine Bush. It is addressed in clear to Miss Florence Miller, Crawford, N.Y., and postmarked Pine Bush, Aug 31 1908, 4 PM. The message fills the left half in nine rows of pencil signs.</dd>
+  <dt>Where</dt><dd>A private card, on HCPortal as cryptograms 55 and 1487 (the same card twice). Catalogue 5315. The sender is not named in clear.</dd>
+  <dt>The cipher</dt><dd>A simple substitution: one pencil sign for each letter (bars, cups, arches, boxes, circles, crosses), with commas and full stops on the card and <i>P.M.</i> written in clear.</dd>
+  <dt>How it was deciphered</dt><dd>Tom&aacute;&scaron; Pavuk&rsquo;s project had a partial key and reading. Here the place name <i>Greycourt</i>, an Erie Railroad junction, was fitted to nine signs of row 6. That fixed y and u, which then gave <i>must</i> and <i>you</i> elsewhere with no other change.</dd>
+  <dt>What it says</dt><dd>&ldquo;&hellip;must, [d]is[appo]int you again, for I am leaving on P.M. train for Greycourt, will write from there.&rdquo;</dd>
+  <dt>Still open</dt><dd>Four signs of <i>disappoint</i> under a postmark, and its first sign, which has the dots of c rather than d. The opening and closing initials, and who the sender was.</dd>
+  <dt>Credit</dt><dd>William L. L. Williams V (<code translate="no">williamsv</code>), with Google Gemini and Anthropic Claude: the completed key and the reading, pull request #2554. Tom&aacute;&scaron; Pavuk&rsquo;s project (JOPPA5/hcsolve, hcp-1487), 30 October 2026: the earlier transcription, partial key and partial reading.</dd>
+</dl>
+</div>
+
+<h2 id="the-card"><span class="num">01</span> The card</h2>
+<p>The picture side is <i>On the Bend, Pine Bush, N.Y.</i>, card No. 11 of A. R. Armstrong of Pine Bush, made in Germany. On the address side the card is addressed in clear to <i>Miss Florence Miller, Crawford, N.Y.</i> and postmarked <i>Pine Bush, N.Y., Aug 31 1908, 4 PM</i>. A second postmark, probably that of the receiving office, falls across the first two rows of the message.</p>
+<p>The message is in pencil on the left half: nine rows of signs, with commas and full stops between words and <i>P.M.</i> written in clear in row 5. The first row holds two signs that are initials, and the last row ends with one. The transcription names each sign by its shape and has 71 visible signs of 20 kinds, counting the initials but not the four signs under the postmark or the clear <i>P.M.</i> (<code translate="no">transcription.txt</code>). The only image found is the 1024 &times; 654 px scan on HCPortal, linked under Sources; no image is held in the repository, so none is shown here.</p>
+
+<h2 id="the-key"><span class="num">02</span> The key</h2>
+<p>The key (<code translate="no">key.tsv</code>) gives one sign to each of 18 letters:</p>
+<table translate="no">
+<tr><th>a</th><th>c</th><th>e</th><th>f</th><th>g</th><th>h</th><th>i</th><th>l</th><th>m</th><th>n</th><th>o</th><th>r</th><th>s</th><th>t</th><th>u</th><th>v</th><th>w</th><th>y</th></tr>
+<tr><td>DASH</td><td>DIV</td><td>ARCBAR</td><td>CUPBAR</td><td>LBAR</td><td>NEQ</td><td>TLEFT</td><td>CIRCLINE</td><td>OPLUS</td><td>ARC</td><td>CUP</td><td>BOX</td><td>ZIG</td><td>XBOX</td><td>HT</td><td>THETA</td><td>XARC</td><td>HH</td></tr>
+</table>
+<p>Every valued sign reads the same letter wherever it stands. No sign gives d: the one place that wants d has the c sign. A one-dot sign proposed for d is listed in the key file but occurs nowhere in the transcription. The opening EYE HDOT and the closing HDOT are initials and have no value.</p>
+<ul>
+<li><strong>The starting point.</strong> Tom&aacute;&scaron; Pavuk&rsquo;s project (JOPPA5/hcsolve, hcp-1487) had transcribed the card on 30 October 2026, in a run by Claude Opus 5.5, and read <i>again, for I am leaving on [ ] P.M. train &hellip; will write</i>. Its signs for u, y, s and h were weak or in conflict, and rows 1, 2 and 6 were not read. That partial key was the starting point here and was seen before the work began.</li>
+<li><strong>Greycourt.</strong> Google Gemini named every sign by shape again on 16 December 2026. Row 6 has nine signs ending in the r and t of the partial key. <i>Greycourt</i>, a junction on the Erie Railroad in Orange County, fits them and suits &ldquo;P.M. train for&rdquo;. It fixes y and u, and those two values then give <i>must</i> in row 1 and <i>you</i> in row 2 with no other change. The place name was a guess from the sense of the card, a crib, and not a value taken from outside it.</li>
+<li><strong>Row 8.</strong> A sign at the cut left edge of row 8 makes the row <i>from, there</i>. The earlier reading had <i>you, there</i>, which put two signs on u.</li>
+</ul>
+
+<h2 id="the-reading"><span class="num">03</span> The reading</h2>
+<p>The key&rsquo;s output word by word, from <code translate="no">decryption.txt</code>:</p>
+<table translate="no">
+<tr><th>Row</th><th>Key output</th></tr>
+<tr><td>1&ndash;2</td><td>must &middot; cis????int &middot; you</td></tr>
+<tr><td>3</td><td>again &middot; for</td></tr>
+<tr><td>4</td><td>i &middot; am &middot; leaving</td></tr>
+<tr><td>5</td><td>on &middot; P.M. (clear) &middot; train</td></tr>
+<tr><td>6</td><td>for &middot; greycourt</td></tr>
+<tr><td>7</td><td>will &middot; write</td></tr>
+<tr><td>8</td><td>from &middot; there</td></tr>
+</table>
+<p>With punctuation and capitals added, and the initials in brackets:</p>
+<blockquote translate="no"><p>[EYE HDOT.] &hellip;must, [d]is[appo]int you again, for I am leaving on P.M. train for Greycourt, will write from there. [HDOT]</p></blockquote>
+<p>The plaintext is English. The writer tells Florence that he must disappoint her again: he is leaving on the afternoon train for Greycourt and will write from there. The opening <i>must</i> follows a lost or implied first word, perhaps the initials. Greycourt, near Chester in Orange County, was a junction on the Erie Railroad main line where the Newburgh Branch and the Lehigh &amp; Hudson River line met it, which fits &ldquo;P.M. train for&rdquo;; the route the writer took from Pine Bush is not checked here.</p>
+
+<h2 id="how-sure"><span class="num">04</span> How sure it is</h2>
+<ul>
+<li><strong>The words.</strong> 15 of the 16 cipher words come out of the key with nothing supplied (93.8%). The one hole is <i>[d]is[appo]int</i>. The replay of the key over the transcription gives 67 of 68 signs exact, with the [d] marked and the four hidden signs open (<code translate="no">replay.tsv</code>). The text is under 40 cipher words with one hole, so it is counted as fully deciphered under the short-text floor of the project&rsquo;s conventions.</li>
+<li><strong>A control.</strong> The key reads 13 of the 15 fully legible words as words of the project&rsquo;s English word list (<i>leaving</i> and <i>Greycourt</i> are not in it). 10,000 random one-to-one keys over the same signs reach at most 6, with a mean of 1.02 (z 11.9; <code translate="no">control.py</code>).</li>
+<li><strong>A statistical test.</strong> The message is too short: 65 letters, so the validator gives no verdict (docs/_validate.py, verdict &ldquo;too short&rdquo;).</li>
+<li><strong>The blind check.</strong> Seven boxed places on crops of the scan were shown to William L. L. Williams V with no letters, words or expected answers; the answer key was stored before the sheet was built (sheet FM). Both controls came out right. His answer for row 1 sign 5, dots above and below (the c sign) rather than one dot (d), was used, and <i>disappoint</i> is counted as a hole. He also directed the work, so this is a check of the signs, not an independent reading.</li>
+<li><strong>The reading check.</strong> A review of the pull request, by an AI agent working for the maintainers and not a person, read the decryption against the reading and graded it B: a coherent English sentence with one hole and a lost opening word, with the raw output normalised in the reading.</li>
+<li><strong>Prior work.</strong> Pavuk&rsquo;s partial reading is the only earlier one found, and its key was the starting point here. HCPortal listed both records as not solved on 16 December 2026, and no printed solution was found (<a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/pinebush1908/PRIOR_ART.md"><code translate="no">PRIOR_ART.md</code></a>).</li>
+</ul>
+<p>Doubtful signs, each checked in the notes against the scan, the decode and the blind sheet: the first sign of <i>disappoint</i>, where the 1024 px scan shows a bar with a mark above and a graphite smear below, so one dot against two cannot be settled at this size; the signs under the postmark, of which two or three marks show and none can be identified; the sign at the cut edge of row 8, which is there and gives <i>from</i>; and the circle with a dark centre in <i>leaving</i> (v), which differs from the circles on a line in <i>will</i> (l).</p>
+
+<h2 id="open"><span class="num">05</span> What remains open</h2>
+<ul>
+<li><b><i>dis[appo]int</i>, rows 1&ndash;2.</b> Four signs lie under the second postmark; the number is estimated from the word. The first sign has the dots of c, not d. Blocker: illegible.</li>
+<li><b>The initials.</b> EYE HDOT at the opening and HDOT at the close are initials only. Blocker: too short.</li>
+<li><b>The sender.</b> No name is written in clear, and the scan shows only the address side. Blocker: needs physical access to the picture side or to other cards of the series.</li>
+</ul>
+
+<h2 id="sources"><span class="num">06</span> Sources and credit</h2>
+<ul>
+<li>HCPortal: <a href="https://crypto.hcportal.eu/dashboard/cryptograms/55">cryptogram 55</a> and its duplicate <a href="https://crypto.hcportal.eu/dashboard/cryptograms/1487">cryptogram 1487</a>, with the <a href="https://api.hcportal.eu/media/152/conversions/49771655374309-large.jpg">scan of the address side</a>. Linked and not reproduced.</li>
+<li>Key and reading: William L. L. Williams V (<code translate="no">williamsv</code>), with Google Gemini (sign names, key completion, first decode) and Anthropic Claude Opus 5.5 (checks on the scan, blind sheet, the folder), pull request #2554.</li>
+<li>Earlier partial key and reading: Tom&aacute;&scaron; Pavuk&rsquo;s project, <a href="https://github.com/JOPPA5/hcsolve/blob/main/ciphers/hcp-1487/SOLUTION.md">JOPPA5/hcsolve, ciphers/hcp-1487</a>, 30 October 2026.</li>
+<li>No portrait is shown: the recipient is a private person and the sender is not named.</li>
+</ul>
+<p class="muted">Transcription, key, reading, replay, control and notes: <code translate="no">targets/pinebush1908/</code> in the repository.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

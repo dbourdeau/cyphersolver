@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Polyak to the Slovak legation in Bern, telegrams 80226 and 80264, August&ndash;September 1944</title>
+<meta name="description" content="Two Slovak Foreign Ministry telegrams to the legation in Bern, of 7 August and 10 September 1944, in one three-stage columnar transposition key. The key was recovered with a published Madrid telegram as trial text and gives 60 of 65 words: a passport instruction, and the government&rsquo;s denial that Czech troops were in Slovakia.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+
+<section class="hero">
+<div class="cipherstrip" translate="no"><span>3370 zmecv yoias geaoa dpevs evrsa izvek</span><span>Na Slovensku niet v&ocirc;be[c] &ccaron;sl. alebo &hellip; vojsk</span><span>rows of 17, 19 and 20 columns &middot; one key, two starting ranks</span></div>
+<p class="kicker">Bratislava &rarr; Bern &middot; triple columnar transposition &middot; 7 August and 10 September 1944 &middot; key from a published trial text, 60 of 65 words</p>
+<h1>Polyak to the Slovak legation in Bern, telegrams 80226 and 80264, August&ndash;September 1944</h1>
+<p class="sub">Two Slovak Foreign Ministry telegrams to Bern in the same transposition key, recovered with another telegram&rsquo;s published text as a guide: the September one denies that Czech troops are in Slovakia, the August one is about a passport.</p>
+<p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from external plaintext &middot; partial &middot; 60 of 65 words</span></p>
+<dl>
+  <dt>The telegrams</dt><dd>Polyak, at the Slovak Foreign Ministry in Bratislava, to the Slovak legation in Bern: 80264/1944 of 10 September (54 groups, heading 3370) and 80226/1944 of 7 August (20 groups, heading 3100).</dd>
+  <dt>Where</dt><dd>Slovak National Archives, Bratislava, Ministry of Foreign Affairs, box 42; HCPortal 411 (80264) and 393 (80226). Formerly our catalogue 5489 (part) and 5488.</dd>
+  <dt>The cipher</dt><dd>Three columnar transpositions in a row, with rows of 17, 19 and 20 columns, after an indicator group is set aside. The two telegrams use the same rows, started from a different rank.</dd>
+  <dt>How it was deciphered</dt><dd>The contributor shortened the published Slovak text of a parallel Madrid telegram into a guess at 80264 and searched for the rows that fit it; the rows then gave the whole sheet. Turned to start from rank 2, the same rows give the August telegram.</dd>
+  <dt>What it says</dt><dd>80264: there are no Czechoslovak or Czech troops in Slovakia, only bands of saboteurs and misled Slovaks, and the &ldquo;cleansing&rdquo; of Slovakia is nearly complete (the government&rsquo;s claims). 80226: communicate instruction no. 80216 and take back the diplomatic passport.</dd>
+  <dt>Still open</dt><dd>Four words of 80264 and one of 80226 with a letter typed wrong or missing on the sheet; the August telegram&rsquo;s heading says &ldquo;Va&scaron;e 21&rdquo; where its text says 22.</dd>
+  <dt>Credit</dt><dd>Transcription, key and reading by prinz-ai (credited as &ldquo;prinz and GPT-6.3 Astra&rdquo;), issues #2526 and #2527. The trial text was Tom&aacute;&scaron; Pavuk&rsquo;s published reading of the Madrid telegram (HCPortal 409), in his hcsolve repository (GitHub JOPPA5). Checks and the image pass here by AI agents.</dd>
+</dl>
+</div>
+
+<h2 id="telegrams"><span class="num">01</span> The two telegrams</h2>
+<p>Both sheets are typed copies headed <i>Slowakische Gesandtschaft</i> and Bern, signed Polyak, with a handwritten receipt note and date stamps. 80264 of 10 September is the continuation of telegram 80263 of the same day; the Stockholm consulate general received the same message as 80268, in other words and another key. 80226 of 7 August is a short instruction under the heading <i>Va&scaron;e 21</i> (&ldquo;your 21&rdquo;). The two are on one page because they share one key; 80263, 80267 and 80268 are each in a different key, with their own pages.</p>
+<figure data-credit="Slovensk&yacute; n&aacute;rodn&yacute; arch&iacute;v, Bratislava, Ministry of Foreign Affairs, box 42, telegram 80264/1944, via the Historic Ciphers Portal (HCPortal 411)"><img src="polyak80264_sheet.jpg" alt="Typed sheet headed Slowakische Gesandtschaft Bern with the number 3370 and seven lines of five-letter groups" loading="lazy"><figcaption>Telegram 80264, 10 September 1944. The first group of the second line, <i>gsbrk</i>, is the indicator. In the sixth group of line 5 and of line 6 two letters are struck at one place.</figcaption></figure>
+<figure data-credit="Slovensk&yacute; n&aacute;rodn&yacute; arch&iacute;v, Bratislava, Ministry of Foreign Affairs, box 42, telegram 80226/1944, via the Historic Ciphers Portal (HCPortal 393)"><img src="polyak80264_80226.jpg" alt="Typed sheet headed BERN, Slowakische Gesandtschaft, Vase 21, with the number 3100 and three lines of five-letter groups" loading="lazy"><figcaption>Telegram 80226, 7 August 1944, under the heading <i>Va&scaron;e 21</i>. The first group of the second line, <i>otgsb</i>, is the indicator.</figcaption></figure>
+
+<h2 id="cipher"><span class="num">02</span> The cipher and the key</h2>
+<p>Each text is enciphered by three columnar transpositions in succession, one row of ranks for each. To decipher, the indicator group is removed (the ninth group of 80264, the eighth of 80226), the letters are written into a rectangle as wide as the last row (20 columns), filled column by column in the order of the ranks and taken off row by row; then the same with the second row (19 columns) and the first (17 columns). The rows are in <code translate="no">key.tsv</code>, and <code translate="no">decode.py</code> applies them.</p>
+<p>The rows of 80226 are the rows of 80264 turned round: each list of columns is rotated (by 15, 6 and 3 places), so that the key starts from rank 2 instead of rank 4. That was reproduced here, and it is why the two telegrams are one target.</p>
+<h3>How the key was found</h3>
+<p>The contributor&rsquo;s account: the Slovak text of the Madrid telegram 80262 (HCPortal 409), published with its decipherment by Tom&aacute;&scaron; Pavuk (JOPPA5), is in a different system (a Kryha machine) but carries a parallel text. Shortened into a guess at 80264, it served as a trial text for a search over three-stage keys of 16 to 22 columns and starting ranks 1 to 9; the best rows matched 219 of the 265 letters of the guess, and then gave the whole sheet. Turned to start from rank 2, they gave 80226 with no guess at its text. The search programs were not run here. The key is accepted on the output: continuous Slovak from both sheets, and in the August telegram the number 80216, which is the subject the archive&rsquo;s own description gives for 80226.</p>
+<p>The project files this under &ldquo;key recovered from external plaintext&rdquo; for both telegrams. For 80226 the key was already in hand from 80264, so &ldquo;read after matching with a key from external sources&rdquo; would also fit; the profile leaves that choice to the maintainer.</p>
+
+<h2 id="t80264"><span class="num">03</span> 80264, 10 September</h2>
+<p>The key gives 265 letters, with X as a separator. Made into sentences, with every letter the key does not give in square brackets:</p>
+<blockquote lang="sk"><p>Na Slovensku niet v&ocirc;be[c] &ccaron;sl. alebo &ccaron;esk&yacute;[c]h vojsk. S&uacute; len tlupy z&aacute;&scaron;kodn[&iacute;]kov a zaveden&iacute; Slov&aacute;ci, ktor&yacute;m &ccaron;esk&iacute; agenti nahovorili, &zcaron;e ide o povstanie ako pomstu za zavra&zcaron;denie prezidenta Tisu a zatknutie vl&aacute;dy. V&scaron;etko obyvate&lcaron;stvo Slovenska okrem spomenut&yacute;ch agentov je za samostatnos&tcaron;. O&ccaron;istenie Slovenska sa dokon[&ccaron;]uje.</p></blockquote>
+<p>In English: There are no Czechoslovak or Czech troops in Slovakia at all. There are only bands of saboteurs and misled Slovaks whom Czech agents have persuaded that the uprising is an act of revenge for the assassination of President Tiso and the arrest of the government. The entire population of Slovakia, apart from the agents mentioned, supports independence. The &ldquo;cleansing&rdquo; of Slovakia is nearing completion. The claims are the sender&rsquo;s.</p>
+<p><b>The count.</b> 41 of 45 words come out of the key unchanged (91.1%); four carry a supplied letter. Before the image pass of 17 December 2026 it was 40: in line 6 an h and an o are struck at one place, the closed bowl of the o clear under the h, and the o is the letter <i>alebo</i> needs, so it is now transcribed o.</p>
+
+<h2 id="t80226"><span class="num">04</span> 80226, 7 August</h2>
+<p>The key gives 95 letters:</p>
+<blockquote lang="sk"><p>Moju &uacute;pravu &ccaron;&iacute;slo osemdesiat tis&iacute;c dva sto &scaron;estn&aacute;s&tcaron; ozn&aacute;m a diplomatick&yacute; pas odober. T&yacute;[m] je vybaven&eacute; i va&scaron;e dva dva.</p></blockquote>
+<p>In English: Communicate my instruction no. 80216 and take back the diplomatic passport. This also deals with your no. 22.</p>
+<p><b>The count.</b> 19 of 20 words; the m of <i>t&yacute;m</i> is not on the sheet. Under 40 words the project allows up to two holes for a complete reading, so 80226 counts as complete with one hole. The heading says <i>Va&scaron;e 21</i> and the text <i>va&scaron;e dva dva</i> (22); which is right is open.</p>
+<p>The two readings were graded A (coherent, scattered holes) by the AI agents that reviewed the issues; the Slovak has not been checked by a person.</p>
+
+<h2 id="checks"><span class="num">05</span> Checks made here</h2>
+<ul>
+<li><b>Replay.</b> <code translate="no">decode.py</code>, written here from the issue texts, gives the contributor&rsquo;s output for both sheets, and enciphering the output again gives back the typed letters exactly (265 and 95).</li>
+<li><b>Image pass at full size (17 December 2026).</b> The portal&rsquo;s original photographs (3,024 by 4,032 pixels) were compared line by line with the transcriptions. Besides the h and o above, the second letter of <i>ivvyr</i> (line 5 of 80264) is a u and a v struck together, neither of them the &ccaron; that <i>dokon&ccaron;uje</i> needs; the other supplied letters of 80264 are on the sheet as transcribed. In 80226 every group agrees; the second letter of <i>vaeps</i> is an a and an e struck together, the a being the one <i>dva sto</i> needs.</li>
+<li><b>Prior work.</b> JOPPA5&rsquo;s hcsolve has a note on 80226 (HCPortal 393) with a working transcription and no key or plaintext, and nothing for 80264. The entries pc_hcp_393 and pc_hcp_411 of the portal&rsquo;s AI Decipherment Register belong to its postcard series, not to these telegrams. No earlier decipherment of either telegram was found.</li>
+</ul>
+
+<h2 id="open"><span class="num">06</span> What remains open</h2>
+<ul>
+<li><b>80264, four words:</b> v&ocirc;bec, &ccaron;esk&yacute;ch, z&aacute;&scaron;kodn&iacute;kov and dokon&ccaron;uje, each with one letter typed wrong (or, in dokon&ccaron;uje, overstruck) on the sheet. Blocker: needs physical access; only a clear draft or a received copy, if one survives in the Ministry files, could give the letters as intended.</li>
+<li><b>80226:</b> the m of t&yacute;m, absent from the sheet, and the number of the legation&rsquo;s telegram (21 or 22). Same blocker: the legation&rsquo;s telegram or a clear draft in the Slovak National Archives, not online.</li>
+<li><b>Not checked here:</b> the contributor&rsquo;s solver runs (his replay folder returned an error at the time of review), the Madrid text itself, his report that the 80226 setting also deciphers telegram 75261/1943 (HCPortal 311), and the HistoCrypt 2020 paper by Antal, Zajac and Gro&scaron;ek that he cites for the procedure.</li>
+</ul>
+
+<h2 id="sources"><span class="num">07</span> Sources</h2>
+<ul>
+<li>Slovensk&yacute; n&aacute;rodn&yacute; arch&iacute;v, Bratislava, Ministry of Foreign Affairs, box 42: telegram 80264/1944, <a href="https://crypto.hcportal.eu/dashboard/cryptograms/411">HCPortal 411</a>, <a href="https://api.hcportal.eu/media/1141/92821655400640.jpg">original photograph</a>; telegram 80226/1944, <a href="https://crypto.hcportal.eu/dashboard/cryptograms/393">HCPortal 393</a>, <a href="https://api.hcportal.eu/media/1094/59011655400569.jpg">original photograph</a>.</li>
+<li>Madrid telegram 80262/1944, <a href="https://crypto.hcportal.eu/dashboard/cryptograms/409">HCPortal 409</a>, and its decipherment by Tom&aacute;&scaron; Pavuk in <a href="https://github.com/JOPPA5/hcsolve/blob/main/ciphers/hcp-409/SOLUTION.md">hcsolve</a> (GitHub JOPPA5), used as the trial text.</li>
+<li>Instruction 80216/1944, <a href="https://crypto.hcportal.eu/dashboard/cryptograms/388">HCPortal 388</a>, the earlier dispatch that 80226 cites (not opened here).</li>
+<li>Transcription, key and reading: prinz-ai, with OpenAI ChatGPT and Codex (GPT-6 family), Python and a C++ belief-propagation solver, <a href="https://github.com/dbourdeau/cyphersolver/issues/2526">issue #2526</a> and <a href="https://github.com/dbourdeau/cyphersolver/issues/2527">issue #2527</a> (16 December 2026).</li>
+</ul>
+<p>The first part of the September message is <a href="polyak80263.html">telegram 80263</a>; the Stockholm versions are <a href="polyak80267.html">80267</a> and <a href="polyak80268.html">80268</a>, each in a different key, with its own page.</p>
+<p class="muted">Transcriptions, key, decoder, literal decryptions, readings, translations and notes: <code translate="no">targets/polyak80264/</code> in the repository.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

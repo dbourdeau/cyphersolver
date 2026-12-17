@@ -124,7 +124,7 @@
   "conditions": {
     "prior_solution": {
       "exists": "online",
-      "where": "3131 https://www.ww1ciphers.com/message/shd-1k686-134-19150305-ma-v-pa-1500-double-transposition (modern decryption by Vincent Johansson, December 2026, as shown on ww1ciphers.com when checked on 16 December 2026). Daniel Bourdeau pointed out the 3131 decryption on 16 December 2026, after the 15 December search. No prior reading of 3133 or 3134 was found in the sources checked.",
+      "where": "3131 https://www.ww1ciphers.com/message/shd-1k686-134-19150305-ma-v-pa-1500-double-transposition (modern decryption by Vincent Johansson, December 2026, as shown on ww1ciphers.com when checked on 16 December 2026). Daniel Bourdeau pointed out the 3131 decryption on 16 December 2026, after the 15 December search. No prior reading of 3133 or 3134 was found in the sources checked. On 17 December 2026 the 3133 and 3134 pages showed a modern decryption by Mark Allan, December 2026, with the same key and raw output (absent on 16 December; priority and independence unknown).",
       "found": "after reading",
       "used": true
     },
@@ -206,6 +206,12 @@
       "kind": "reading",
       "what": "Record Johansson’s modern decryption of 3131. Mark nine repairs in 3131 and 3133 and leave three slots unresolved. Retain 3134 as decoded, not read.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "literature search",
+      "what": "Rechecked the three ww1ciphers.com records during the write-up. 3133 and 3134 now carry Mark Allan's modern decryption (December 2026; key EISERNES KREUZ, nulls BO and KA; raw output identical to ours; 3134 normalized as a full sentence). Not present on 16 December. Prior reading found for 3133 and 3134; classification and credit left to the maintainers.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -258,7 +264,12 @@
         "label": "Catalogue 3133, NA to SA, 11 March 1915, 14:17",
         "language": "de",
         "state": "read in part",
-        "reading_review": {"grade": "B", "by": "PR review of #2476 (AI agent, for the maintainers); not a person", "date": "2026-12-17", "note": "Key output WETTERXFAMOSXSGHADEXDASSXIGH... reads as German: Wetter famos, Schade (G for C), dass ich (G for C); keinen and Ansonsten need one to two marked repairs; the first element before BRUDER and the last two groups stay open. A short but coherent sentence; every repair is bracketed."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2476 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-17",
+          "note": "Key output WETTERXFAMOSXSGHADEXDASSXIGH... reads as German: Wetter famos, Schade (G for C), dass ich (G for C); keinen and Ansonsten need one to two marked repairs; the first element before BRUDER and the last two groups stay open. A short but coherent sentence; every repair is bracketed."
+        },
         "transcription": "https://github.com/dbourdeau/cyphersolver/blob/1d04850420865d9402980f4f7ee578838af09797/research/ww1ciphers_full_cases/cases.jsonl#L19",
         "decryption": "texts/3133_decryption.txt",
         "reading": "texts/3133_reading.md",
@@ -289,7 +300,12 @@
         "label": "Catalogue 3131, PA to MA, 5 March 1915, 15:00",
         "language": "de",
         "state": "read in part",
-        "reading_review": {"grade": "B", "by": "PR review of #2476 (AI agent, for the maintainers); not a person", "date": "2026-12-17", "note": "Key output GEGNERISOHENASSERFLUGZEUGEUNDUELERSEEBOOTEINDINLUEFTENBEIXHADORL... reads as one German sentence (hostile seaplanes and submarines in the air near Hadorl, reported) after five bracketed repairs; HADORL, LT and Q are left unexpanded. Matches Johansson's published decryption."},
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2476 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-17",
+          "note": "Key output GEGNERISOHENASSERFLUGZEUGEUNDUELERSEEBOOTEINDINLUEFTENBEIXHADORL... reads as one German sentence (hostile seaplanes and submarines in the air near Hadorl, reported) after five bracketed repairs; HADORL, LT and Q are left unexpanded. Matches Johansson's published decryption."
+        },
         "transcription": "https://github.com/dbourdeau/cyphersolver/blob/1d04850420865d9402980f4f7ee578838af09797/research/ww1ciphers_full_cases/cases.jsonl#L29",
         "decryption": "texts/3131_decryption.txt",
         "reading": "texts/3131_reading.md",

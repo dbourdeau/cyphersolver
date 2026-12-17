@@ -68,10 +68,10 @@ Seven boxed places on crops of the scan, shown to reader 1 (William L. L. Willia
 
 ## Transcription doubts
 
-- Row 1 sign 5, DIV or BAR1DOT. Read: DIV. Checked: blind sheet FM item 1.
-- Row 1, signs under the postmark. Read: not read (?). Checked: blind sheet FM item 7 (two marks seen).
-- Row 8 sign 1, at the cut edge. Read: CUPBAR. Checked: blind sheet FM item 4.
-- Row 4 sign 7 (THETA) against row 7 sign 3 (CIRCLINE). Read: different. Checked: blind sheet FM item 3.
+- DIV or BAR1DOT (row 1 sign 5) - read: DIV (c); checked: image, decode, transcription; on the 1024 px scan (17 Dec 2026, enlarged, no overlay) a bar with a mark above is clear and the space below is smeared by graphite, so one dot against two cannot be settled at this size; the blind reader (sheet FM item 1) saw dots above and below; the decode wants d (*disappoint*), so the word is counted as a hole and the sign keeps its mark.
+- signs under the postmark (row 1, end) - read: not read (? ? ? ?); checked: image, decode, transcription; the receiving postmark ring crosses the end of row 1 and two or three pencil marks show under it on the scan, none identifiable; the blind reader saw two marks (sheet FM item 7); the decode needs *appo* (four letters), an estimate from the word. Unresolved: marked.
+- CUPBAR (row 8 sign 1, at the cut left edge) - read: CUPBAR (f); checked: image, decode, transcription; a sign is visible at the edge on the scan, its left part cut; the blind reader saw a sign there (sheet FM item 4); the decode gives *from*, with o, m, r read elsewhere. Resolved.
+- THETA (row 4 sign 7) against CIRCLINE (row 7 signs 3-4) - read: different signs; checked: image, decode, transcription; on the scan the row-4 sign is a circle with a dark centre and the row-7 signs are circles on a through line; the blind reader judged them different (sheet FM item 3); the decode gives *leaving* and *will*. Resolved.
 
 ## Credits and tools
 

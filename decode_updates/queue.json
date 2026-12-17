@@ -1,6 +1,9 @@
 {
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE.",
  "targets": {
+  "eaton1649": {
+   "skip": "Not a DECODE record: the letters are known only from Robert Bell's print (Memorials of the Civil War II, 1849) and British Library Add MS 15948, and the DECODE metadata search of 15 Dec 2026 (PRIOR_ART.md) found no record for Evelyn, Eaton, Eyton, Thomas White, Mons. Smyth or 15948; nothing to correct or queue."
+  },
   "fitzhugh1425": {
    "writeup": null,
    "cite": "M. R. James, A Descriptive Catalogue of the Manuscripts in the Library of Corpus Christi College, Cambridge, vol. I (1912), p. 184 (signs printed, no reading); B. Bischoff, 'Übersicht über die nichtdiplomatischen Geheimschriften des Mittelalters' (1954), p. 27 (the q/p struck 1-5 times for the vowels); attempted here 13 Dec 2026 (targets/fitzhugh1425/NOTES.md).",
@@ -76,6 +79,9 @@
   "powditch1904": {
    "skip": "Not a DECODE record: HCPortal collection cryptogram 1482 (catalogue 7191 lists no decode_ids). DECODE was not checked for this write-up (login needed), so nothing on DECODE is known to need correcting; the page and the repository folder carry the reading."
   },
+  "pinebush1908": {
+   "skip": "Not a DECODE record: HCPortal cryptograms 55 and 1487 (catalogue 5315 lists no decode_ids; its vetting found no DECODE record by title, place or date). Nothing on DECODE is known to need correcting; the page and the repository folder carry the reading."
+  },
   "serristori1554": {
    "skip": "No DECODE record known: catalogue 2341 lists no decode_ids and DECODE was not searched again for this write-up (private holdings could not be searched in full), so nothing on DECODE is known to need correcting; the page and the repository folder carry the reading."
   },
@@ -87,6 +93,9 @@
   },
   "hussey1932": {
    "skip": "Not a DECODE record: Columbia RBML, Koo papers telegram R29 (catalogue 7141, no decode_ids); nothing to queue. Hold: prinz-ai has not been asked about any DECODE use."
+  },
+  "djim1921": {
+   "skip": "Not a DECODE record: Polish intercepts CAW-WBH I.301.8.660/6 and I.301.8.663 and NARA M316-041-0544 (catalogue 6722, 6723, 6872, 6856, 9126 and part of 669; no decode_ids); nothing to queue."
   },
   "brugge1914": {
    "skip": "Not a DECODE record: NARA RG 242 telegram (catalogue 3147, WWI Cipher Repository); no decode_ids, nothing to queue."
@@ -15128,6 +15137,9 @@
   },
   "pagni444": {
    "skip": "No DECODE record: Mediceo del Principato 444 c. 315 is not on DECODE in the repository's index (the live database was not queried; DECODE's ASFi records are 17th-18th c. volumes). Key, transcriptions and reading are in targets/pagni444/ (Malcolm McBratney, PR #454)."
+  },
+  "lindenow1675": {
+   "skip": "No DECODE record: the Biermann copybook 1675 is not on DECODE in the repository's index (the live database was not queried). Key, transcriptions, readings and translations of the four Lindenow letters are in targets/lindenow1675/ (Tomáš Pavuk, PR #721; Viktor Kvant, PR #2483)."
   },
   "klingenberg1675": {
    "skip": "No DECODE record: the Biermann copybook 1675 and its Koncepter unit are not on DECODE in the repository's index (the live database was not queried). Key, maps, transcriptions and readings are in targets/klingenberg1675/ (Malcolm McBratney, PR #455)."

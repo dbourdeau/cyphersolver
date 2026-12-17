@@ -113,9 +113,20 @@
    ],
    "what": "PR review (an AI agent): key.tsv and decode.py written from the issue text; decode.py gives the contributor's literal output for every sheet of this folder and the output encrypts back to the typed body letter for letter; word counts recomputed from the bracketed Slovak lines and equal to the contributor's; group-by-group comparison of the typed lines with the 1024 px HCPortal photographs (HCP 410). The contributor's replay folder returned 404; his solver runs were not repeated; the repaired single letters are not resolvable at 1024 px.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "transcription",
+   "what": "Write-up (an AI agent): the HCPortal original photograph of HCP 410 (3024 x 4032 px) read line by line against transcription.txt and every group carrying a supplied letter enlarged. Line 9 group 7 is UCENK, not UEENK: transcription corrected, decryption regenerated with decode.py, the hole in ČSR closed (68 -> 69 of 82 words). The other 13 supplied letters are typed on the sheet as transcribed: slips of the sheet, kept as holes.",
+   "result": "worked"
   }
  ],
- "outcome": {"validation": {"date": "2026-12-16", "verdict": "not applicable", "notes": "a transposition: the plaintext letters are only moved, so there is no token-to-reading key whose n-gram score can be tested against random or refitted keys; the check is that the rows re-encrypt the typed body exactly (decode.py)"}, 
+ "outcome": {
+  "validation": {
+   "date": "2026-12-16",
+   "verdict": "not applicable",
+   "notes": "a transposition: the plaintext letters are only moved, so there is no token-to-reading key whose n-gram score can be tested against random or refitted keys; the check is that the rows re-encrypt the typed body exactly (decode.py)"
+  },
   "method": "key recovered based on plaintext from external sources",
   "method_basis": "Key from the archival draft of 75211/1943 (HCP 289, a Bern telegram of 1943: an approximate plaintext for its own ciphertext), rows converted to ranks and rotated; contributor's account, the 1943 sheet not opened here.",
   "contribution": [
@@ -123,7 +134,7 @@
   ],
   "class": "read in part",
   "key": "recovered",
-  "fraction_read": 0.829,
+  "fraction_read": 0.841,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "fraction_read_source": "reading*.md: words, a word with a supplied letter counted as a hole (contributor's rule, recomputed by the PR review from the bracketed Slovak lines)",
@@ -153,7 +164,7 @@
      "reader_kind": "model",
      "independent": true,
      "date": "2026-12-17",
-     "note": "Continuous Slovak (Reuters 31 Aug, instruction to inform local officials and foreign representatives, Benes and the uprising); key re-encrypts the typed body exactly; 14 single-letter repairs inside words, no word guessed."
+     "note": "Continuous Slovak (Reuters 31 Aug, instruction to inform local officials and foreign representatives, Benes and the uprising); key re-encrypts the typed body exactly; 14 single-letter repairs inside words, no word guessed. (17 Dec 2026 write-up: 13 after the image pass, one transcription error corrected.)"
     },
     "language": "sk",
     "transcription": "transcription.txt",
@@ -162,19 +173,19 @@
     "translation": "english.txt",
     "summary": "Polyak (Bratislava) to the Slovak legation in Bern: Reuters of 31 Aug reports the London government's request for Allied help; the legation is to tell officials and foreign representatives that restoring Czechoslovakia has hardly any supporters among the Allies and that Benes had the sabotage movement started by his agents. The wartime Slovak government's claims, as the sender's.",
     "cipher_words": 82,
-    "holes": 14,
-    "read_share": 0.829,
+    "holes": 13,
+    "read_share": 0.841,
     "floor_used": false,
     "note": "Counted by the contributor's bracket rule (a word with any supplied letter is a hole), recomputed by the PR review from the bracketed Slovak lines; not run through research/reading_audit/v2_score.py."
    }
   ],
   "gaps": [
    {
-    "item": "80263/1944: 14 words with a supplied letter (Reuter, vláda, Slovensku, sú, vládou, domácich, zástupcov, USA, ruskej, svojím, samostatným, presné, musel, ČSR): single-letter type confusions in the typed ciphertext (N/U, O/C and the like)",
-    "blocker": "workable",
-    "detail": "second image pass at full resolution on the HCPortal 'Original photograph' of HCP 410 would settle them; no outside blocker. Closing them would lift 80263 from 68 of 82 words (82.9%) over the 95% bar"
+    "item": "80263/1944: 13 words with a supplied letter (Reuter, vláda, Slovensku, sú, vládou, domácich, zástupcov, USA, ruskej, svojím, samostatným, presné, musel): single letters typed wrong on the sheet itself, seen at full resolution",
+    "blocker": "needs-physical-access",
+    "detail": "only a clear draft or a received copy of 80263, if one survives in the Ministry files of the Slovak National Archives, could give the intended letters; none is online"
    }
   ],
-  "notes": "Read in part, open avenues: 68 of 82 words (82.9%); the 14 holes are single supplied letters, scattered type confusions, and an image pass at full resolution is the next step. Catalogue 5489 is the combined entry for the four September sheets; by the one-key-one-entry rule it is split in four (maintainers, new ids)."
+  "notes": "Read in part: 69 of 82 words (84.1%) after the full-resolution image pass of the write-up (17 Dec 2026), which corrected one transcription error (UCENK); the 13 holes are single letters typed wrong on the sheet. Catalogue 5489 is the combined entry for the four September sheets; by the one-key-one-entry rule it is split in four (maintainers, new ids)."
  }
 }

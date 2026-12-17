@@ -58,7 +58,7 @@ In `reading.md`, the in-word editorial brackets in `Freund[s]chaft` and `entz[w]
 
 - M2L1 W21 (`Freund[s]chaft`, `6 8x 5 1xx 4x 4 9 3 8 1 6 10x`) - blocker: illegible (a writer slip; access to the card cannot improve it); writer omitted the supra-digit `x` over `9` on the unique postcard, and no second contemporary copy exists to confirm the slip externally.
 - M3L1 W23 (`entz[w]ein`, `5 4x 10x 6xx 5 9 4x`) - blocker: illegible (a writer slip; access to the card cannot improve it); writer omitted `3xx` between `6xx` and `5` on the unique postcard, and no second contemporary copy exists to confirm the slip externally.
-- M3L1 clear closing signature (`{Mit Gruß [?v. Ella.]}`) - blocker: needs-physical-access; faint abraded pencil strokes (`8-12 px` tall in the `1535x998` Bonartes JPEG; Wien Museum online portal serves only `348x256` previews) require physical inspection of Wien Museum `I.N. 304.524` or an offline museum master TIFF.
+- M3L1 clear closing signature (`{Mit Gruß [?v. Ella.]}`) - blocker: illegible; faint abraded pencil strokes in Kurrent. Correction (write-up, 17 Dec 2026): the Wien Museum online collection does serve full images of the card (3500x2572 px, CC0; images 3342001 recto, 3342002 verso), not only `348x256` previews. Looked at on the recto at that size, the words after the cipher read *Mit Gruß* and a short name ending in a period; the name is still not certain (*v. Ella.* or similar). Not a cipher word, so it is outside the count. A reader of Kurrent hands, or the museum's master file, could settle it.
 
 ## Transcription doubts
 
@@ -72,6 +72,6 @@ In `reading.md`, the in-word editorial brackets in `Freund[s]chaft` and `entz[w]
 - [x] siblings: checked Wien Museum inventory 304524, Bonartes commentary (companion Dorotheum staircase card), and catalogue/DECODE for sibling postcards to Sophie Halbgebauer; none carry a cipher or key.
 - [x] clear-pages: inspected both recto and verso scans plus Bonartes commentary; no contemporary decipherment or key table exists.
 - [x] known-keys: checked published turn-of-the-century numerical postcard schemes and DECODE/Tomokiyo/Lasry; no prior key table found.
-- [x] print: checked Wien Museum Online Collection (HTTP 200, 348x256 px previews), Martina Nußbaumer's Bonartes article (PKdM_2024.11.29), Cryptiana, and Lasry; catalogue #7159 notes Crackciphers problem 228 reported a partial reading with write-up pending, never consulted.
+- [x] print: checked Wien Museum Online Collection (object 2812336; full images 3500x2572 px under CC0, found at the write-up on 17 Dec 2026), Martina Nußbaumer's Bonartes article (PKdM_2024.11.29), Cryptiana, and Lasry; catalogue #7159 notes Crackciphers problem 228 reported a partial reading with write-up pending, never consulted.
 - [x] key-rebuild: reconstructed complete 26-letter decade-marked A1Z26 table from Training Margin 1 alone and validated on unseen 31-token Holdout.
 - [x] retry: re-checked both writer-slip words and the faint clear closing signature against 16x multi-channel/FFT-suppressed crops; both cipher omissions and the abraded clear signature are physical defects of the unique postcard.

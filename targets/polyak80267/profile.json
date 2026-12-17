@@ -113,9 +113,20 @@
    ],
    "what": "PR review (an AI agent): key.tsv and decode.py written from the issue text; decode.py gives the contributor's literal output for every sheet of this folder and the output encrypts back to the typed body letter for letter; word counts recomputed from the bracketed Slovak lines and equal to the contributor's; group-by-group comparison of the typed lines with the 1024 px HCPortal photographs (HCP 414). The contributor's replay folder returned 404; his solver runs were not repeated; the repaired single letters are not resolvable at 1024 px.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "transcription",
+   "what": "Write-up (an AI agent): the HCPortal original photograph of HCP 414 (3024 x 4032 px) read line by line against transcription.txt; all 92 groups agree. The seven first-pass changes are overstrikes or clear letters at full size; the supplied letters at decryption positions 15 and 409 are typed as transcribed (slips of the sheet), position 171 (JOSES) is crossed by a stamp line. No change.",
+   "result": "worked"
   }
  ],
- "outcome": {"validation": {"date": "2026-12-16", "verdict": "not applicable", "notes": "a transposition: the plaintext letters are only moved, so there is no token-to-reading key whose n-gram score can be tested against random or refitted keys; the check is that the rows re-encrypt the typed body exactly (decode.py)"}, 
+ "outcome": {
+  "validation": {
+   "date": "2026-12-16",
+   "verdict": "not applicable",
+   "notes": "a transposition: the plaintext letters are only moved, so there is no token-to-reading key whose n-gram score can be tested against random or refitted keys; the check is that the rows re-encrypt the typed body exactly (decode.py)"
+  },
   "method": "key recovered based on plaintext from external sources",
   "method_basis": "Key recovered with the reading of the Bern sheet 80263 (a sibling message of the same batch, itself read with an outside key) as trial text; contributor's account. Daniel Bourdeau decides whether a plaintext found for another telegram of the same batch counts as external or adjacent.",
   "contribution": [
@@ -170,9 +181,9 @@
   ],
   "gaps": [
    {
-    "item": "80267/1944: 3 words with a supplied letter ([a]ugust, domá[c]ich, vyvol[a]ť): 81 of 84 words = 96.4%, above the bar; they are scattered type confusions, not a gap in the key",
-    "blocker": "workable",
-    "detail": "full-resolution image pass on the HCPortal original of HCP 414 would settle them; not needed for the read bar"
+    "item": "80267/1944: 3 words with a supplied letter ([a]ugust, domá[c]ich, vyvol[a]ť): 81 of 84 words = 96.4%, above the bar; two slips of the sheet and one letter under a stamp line, seen at full resolution",
+    "blocker": "needs-physical-access",
+    "detail": "only the paper or a clear draft in the Slovak National Archives could settle them"
    }
   ],
   "notes": "Read: 81 of 84 words (96.4%, 3 holes, single supplied letters)."

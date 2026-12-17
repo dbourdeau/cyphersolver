@@ -67,11 +67,11 @@ Five boxed places shown to reader 1 (William L. L. Williams V) with no letters, 
 
 ## Transcription doubts
 
-- L4, the dots of *dominus* (first group, beside the d's stroke) and of *non*. Read: 4 and 4. Checked: max scan only.
-- L4, last word, dots between m and n. Read: 3. Checked: blind sheet SG item 1.
-- L3, last word, second letter. Read: k. Checked: blind sheet SG item 4.
-- L4, first word, dots before *mn*. Read: 4. Checked: blind sheet SG item 3.
-- L2, letters listed above. Read: provisional. Checked: max scan by two AI readers, not by a person.
+- dots of *dominus* and *non* (L4, words 3 and 4) - read: 4 and 4; checked: image (max scan 00186, enlarged without overlay, 17 Dec 2026), decode (o in *dominus* and *non*, agreeing with L3 *dpmknxs*, *npn*); settled.
+- dots between m and n (L4, last word) - read: 3; checked: image (max scan, enlarged, 17 Dec 2026), decode (*minus*, as L3), blind sheet SG item 1 (three dots); settled.
+- second letter (L3, last word) - read: k; checked: image (max scan, enlarged, 17 Dec 2026), decode (*minus*, as L4), blind sheet SG item 4 (k-form); settled.
+- dots before *mn* (L4, first word) - read: 4; checked: image (max scan, enlarged, 17 Dec 2026), decode (*omnia*, as L3 *pmnkb*), blind sheet SG item 3; settled.
+- letters of line 2 (L2, listed under Remaining gaps) - read: provisional; checked: image (max scan, by two AI readers, not by a person), decode (no tested cipher family gives words); open, not counted.
 
 ## Credits and tools
 

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KATE to FRANK, The Times, 7 May 1874</title>
+<meta name="description" content="A four-line personal notice in The Times of 7 May 1874, headed KATE to FRANK, in a Vigen&egrave;re cipher with the ten-letter key KIDNABUDJA started again at every full stop. The key was recovered from the cipher alone; the English asks Frank to write to a Molton Street address, and 27 of its 33 words come out clean.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<!-- site:nav -->
+
+<section class="hero">
+<div class="cipherstrip" translate="no"><span>S eubtf ord ty xxzp dixat.</span><span>I wrote [y]ou to Pump Court.</span><span>key K I D N A B U D J A, restarted after each full stop</span></div>
+<p class="kicker">London &middot; Vigen&egrave;re, ten-letter key &middot; 7 May 1874 &middot; key recovered from the cipher alone, 27 of 33 words</p>
+<h1>KATE to FRANK, The Times, 7 May 1874</h1>
+<p class="sub">A lovers&rsquo; notice in the personal column of The Times, in a Vigen&egrave;re cipher whose key was recovered from the four printed lines alone: Kate wants to see Frank and asks him to write to an address in Molton Street.</p>
+<p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from ciphertext-only &middot; partial &middot; 27 of 33 words</span></p>
+<dl>
+  <dt>The notice</dt><dd>Four lines of cipher under the heading KATE to FRANK in the personal column of The Times, Thursday 7 May 1874; the senders are not identified.</dd>
+  <dt>Where</dt><dd>The Times (London), issue 27996, p. 1. Formerly our catalogue 10609, which had the heading as LATE from the newspaper corpus&rsquo;s machine transcription.</dd>
+  <dt>The cipher</dt><dd>Vigen&egrave;re with the ten-letter key KIDNABUDJA, begun again at the start of every sentence; word division and punctuation are kept.</dd>
+  <dt>How it was deciphered</dt><dd>The contributor recovered the key from the cipher letters alone, by hill-climbing on English letter statistics. Applied here, it gives 131 letters of English with six single letters wrong.</dd>
+  <dt>What it says</dt><dd>&ldquo;I wrote you to Pump Court. Want very much to see you. Please write to twenty Sth Molton St. Letter will be quite safe. You may trust my discretion. Give me some Address.&rdquo;</dd>
+  <dt>Still open</dt><dd>Six words with one wrong letter, which the newspaper corpus has too; the print itself was not seen here.</dd>
+  <dt>Credit</dt><dd>Key, reading, the corrected heading and the fourth line by Bex (GitHub bexisbored), GitHub issue #2564, working with Claude and ChatGPT. Checks here by AI agents.</dd>
+</dl>
+</div>
+
+<h2 id="notice"><span class="num">01</span> The notice</h2>
+<p>The notice stands in the personal column on the front page of The Times of 7 May 1874, below a notice headed TO MINE and before one beginning &ldquo;IF the GENTLEMEN&rdquo;, according to the contributor. As he reads the print, the four lines after the heading KATE to FRANK are:</p>
+<pre translate="no">S eubtf ord ty xxzp dixat.
+Giqg vflb vump wb sfy vxu. Zthnsf qurto br gwihwh Sdp
+sbluiq Bt. Vmwges glul lm thiuy vjfo. Iwx zaz nudsu ub qitwun-
+tswq. Qqyr mf mrve Klgeetm.</pre>
+<p>The notice came into the catalogue from the Agony Column corpus of the project Ciphers of The Times, a machine transcription of the column. There the heading reads LATE, and the fourth line is missing. The contributor reads KATE on the print (a large K running into the second line) and supplies the fourth line from it. No image of the print is shown here: the Times Digital Archive is not open, and the project has not seen the page.</p>
+
+<h2 id="cipher"><span class="num">02</span> The cipher and the key</h2>
+<p>Each letter is shifted back by the next letter of the key K I D N A B U D J A (with A as 0: 10 8 3 13 0 1 20 3 9 0). The key starts again at K after every full stop, including the one after the abbreviation <i>Bt.</i> (St.), but not at line breaks and not after <i>Sdp</i> (Sth). There are no nulls, and the key is not a word. It is in <code translate="no">key.tsv</code>; <code translate="no">decode.py</code> applies it.</p>
+<p>The restart rule is a choice fitted to the text. The first three sentences have 20, 20 and 30 letters, whole multiples of the key, so a restart there makes no difference. The fourth has 21, and without restarts the key gives English to the end of the fourth sentence and then nonsense; with them, the last two sentences come out too. So the rule is tested at two places only.</p>
+<h3>How the key was found</h3>
+<p>The contributor&rsquo;s account: hill-climbing on English four-letter statistics over Vigen&egrave;re, Beaufort and variant Beaufort keys of 1 to 20 letters, restarted at each sentence, with Claude (Anthropic) for the first analysis and ChatGPT, Python and C++ for comparing the scan and checking. He reports that a separate run on the corpus transcription alone, with newspaper letter frequencies, found the same key; that run was not seen here. The key is accepted on its output: 131 letters of grammatical English from a ten-letter key, including the fourth line that the corpus lacked, whose first four letters <i>tswq</i> complete the word <i>discretion</i> broken at the end of line 3.</p>
+
+<h2 id="reading"><span class="num">03</span> The reading</h2>
+<p>The key&rsquo;s output, unedited:</p>
+<pre translate="no">i wrote uou to pump court. want very much to see sou. please write to twhnty sth polton st. letter mill be quite safe. you may trusk my discretion. give me some address.</pre>
+<p>With the six wrong letters put right (in square brackets):</p>
+<blockquote><p>KATE to FRANK. I wrote [y]ou to Pump Court. Want very much to see [y]ou. Please write to twen[t]y Sth [M]olton St. Letter [w]ill be quite safe. You may trus[t] my discretion. Give me some Address.</p></blockquote>
+<p><b>The count.</b> 125 of the 131 letters are as the key gives them. By words, 27 of 33 come out unchanged (81.8%), counting <i>Sth</i> and <i>St</i> as one word each; the six with a changed letter count as holes. For a text under 40 words the project allows at most two holes for a complete reading, so the extent is partial, although the sense is plain. The reading was graded A (coherent, scattered holes) by the AI agent that reviewed the issue; no person has checked it against the print.</p>
+<p>The contributor takes Pump Court to be the court of barristers&rsquo; chambers in the Temple and the address to be 20 South Molton Street, and he names men called Frank who had chambers in Pump Court a few years later. That is his inference from other sources and is not an identification; none of it was checked here.</p>
+
+<h2 id="checks"><span class="num">04</span> Checks made here</h2>
+<ul>
+<li><b>Replay.</b> <code translate="no">decode.py</code>, written here from the issue text, gives the output above. The six letters that differ are positions 7, 38, 56, 63, 77 and 102 of the 131.</li>
+<li><b>The corpus transcription (17 December 2026).</b> The Agony Column corpus has the first three lines of the notice, 110 letters. Compared letter by letter with the contributor&rsquo;s transcription, it has the same letter as he does at all six places where the key&rsquo;s output is wrong (the o of <i>ord</i>, the v of <i>vxu</i>, and so on). At 12 other letters the corpus differs from the contributor (<i>Glog</i> for <i>Giqg</i>, <i>St.</i> for <i>Bt.</i> and others); with the corpus letters the key gives non-words there (&ldquo;courtwdlt vhry much tu sse&rdquo;), with the contributor&rsquo;s it gives English, so his reading of the print is the better one there. The agreement at the six places supports their being printed so, as slips of the person who enciphered the notice or of the compositor, but it does not prove it: the contributor may have started from the corpus and does not say whether he checked those six letters on the print.</li>
+<li><b>Prior work.</b> The catalogue vetting of 13 December 2026 found no reading in DECODE, Cryptiana or Lasry&rsquo;s lists, and the contributor found none. Jean Palmer&rsquo;s <i>The Agony Column Codes &amp; Ciphers</i> (2005) was not compared. The other Times notices on this site use other keys.</li>
+</ul>
+
+<h2 id="open"><span class="num">05</span> What remains open</h2>
+<ul>
+<li><b>Six words</b> (you twice, twenty, Molton, will, trust), each with one wrong letter that the corpus has too. Blocker: needs physical access; only the print itself (the Times Digital Archive or a library copy) could confirm the letters and the heading, and no other witness of the notice is known.</li>
+<li><b>The context:</b> the addresses, the Franks of Pump Court, and the contributor&rsquo;s statement that no other notice in the column from 1860 to 1879 uses this key. Not checked; the sources he names are the Morning Post of 21 May and 9 June 1874 and Shaw&rsquo;s Inns of Court Calendar (1877).</li>
+<li><b>Palmer 2005</b>, a printed book that may hold a reading; not seen.</li>
+</ul>
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>The Times (London), 7 May 1874, issue 27996, p. 1, personal column (not seen here; Times Digital Archive).</li>
+<li>Ciphers of The Times, Agony Column corpus, <a href="https://github.com/libraryponders/ciphersofthetimes">ciphersofthetimes</a> (file <code translate="no">Newspapers/0FFO-1874-MAY07-001.txt</code>, lines 7&ndash;9); <a href="https://libraryponders.github.io/resources.html">corpus description</a>.</li>
+<li>Key, reading, the heading and the fourth line: Bex (bexisbored), <a href="https://github.com/dbourdeau/cyphersolver/issues/2564">issue #2564</a> (16 December 2026).</li>
+<li>J. Palmer (T. Gaffney), <i>The Agony Column Codes &amp; Ciphers</i> (2005), not compared.</li>
+</ul>
+<p>Other notices from the same column: <a href="timesdominoes1853.html">DOMINOES, 1853</a> and <a href="timesaibara1854.html">AIBARA, 1854</a>, with other keys.</p>
+<p class="muted">Transcription, key, decoder, literal decryption, reading and notes: <code translate="no">targets/times1874kate/</code> in the repository.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

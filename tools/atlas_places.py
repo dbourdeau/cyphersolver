@@ -15,6 +15,9 @@ ATLAS = ROOT / 'docs' / 'atlas.json'
 
 # places added with the 25 Oct 2026 backfill (lat, lon); names are what the atlas shows
 NEW_PLACES = {
+    'Bern': [46.95, 7.45],  # polyak80263, polyak80264
+    'Glückstadt': [53.79, 9.43],  # pentz1630
+    'Bärn': [49.8, 17.44],  # dorotheum1903 (Moravský Beroun)
     'Lida': [53.89, 25.3],  # xviarmy1921
     'Slonim': [53.09, 25.32],  # xviarmy1921
     'Sevastopol': [44.62, 33.53],  # karmen1922
@@ -106,7 +109,7 @@ NEW_PLACES = {
 }
 # words in a route that stand for a gazetteer place
 ALIASES = {
-    'Hannover': 'Hanover', 'Whitehall': 'Westminster', 'St Germain': 'Saint-Germain-en-Laye', 'Pall Mall': 'London',
+    'Glueckstadt': 'Glückstadt', 'Hannover': 'Hanover', 'Whitehall': 'Westminster', 'St Germain': 'Saint-Germain-en-Laye', 'Pall Mall': 'London',
     'Charing Cross': 'London', 'Coire': 'Chur', 'Jászvásár': 'Iași', 'Lwow': 'Lwów', 'Lemberg': 'Lwów', 'Valtellina': 'Sondrio',
     'Agenais': 'Agen', 'Gergeau': 'Jargeau', 'Chalons': 'Châlons', 'Guyenne': 'Bordeaux', 'Basel': 'Basle',
     'Landriano': 'Landriano', 'Locate': 'Locate', 'Gdańsk': 'Danzig', 'Wrocław': 'Breslau', 'Bratislava': 'Pozsony',

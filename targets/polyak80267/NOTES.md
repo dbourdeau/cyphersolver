@@ -1,6 +1,6 @@
 # polyak80267: Slovak MZV telegram 80267/1944, Bratislava to Stockholm, 11 Sep 1944 (HCPortal 414; catalogue 5489, part)
 
-Status: read (17 Dec 2026), key recovered from external plaintext. New target from issue #2526; no page yet (write-up, claims review and results record owed).
+Status: read (17 Dec 2026), key recovered from external plaintext. New target from issue #2526; written up 17 Dec 2026 (docs/polyak80267.html; claims review owed).
 
 ## Source
 
@@ -28,6 +28,8 @@ None of the contributor's search runs (belief propagation, trial text shortening
 - 80267/1944: Compared by this review (17 Dec 2026) with the HCPortal 'large' JPEG (1024 px) of HCP 414 (header 6460, 'Slowakisches Generalkonsulat Stockholm'): all 92 groups read as typed at that size; groups in lines 3-5 are faint or overstruck and individual letters there are not resolved, so the seven typed repairs are not checked.
 - Word counts recomputed from the bracketed Slovak lines with the README rule (a letter supplied inside a word is a hole); they match the contributor's: 80267/1944 81 of 84 (96.4%).
 - Not done: the contributor's replay folder (github.com/prinz-ai/historical-ciphers/slovakia-1944, with verify.py and trials.py) returned 404 at review time (the repository exists), so neither script was run; the solver runs, the 1943 draft, JOPPA5's Madrid text and the FRUS cable the contributor cites for the 31 August Reuters item were not opened; no Slovak reader has checked the Slovak or the English.
+- **Full-resolution image pass (write-up, 17 Dec 2026).** The HCPortal original photograph of HCP 414 (3024 x 4032 px) was read line by line against `transcription.txt`: all 92 groups agree. The seven letters changed from the first pass are overstrikes, visible at full size: in XEBUB an x and an r, and a b and an h, struck at one place, in MVNNS an m and a u, and an n and an r (line 3); which stroke is on top cannot be seen, and in each pair the transcribed letter is the one the decode needs; SIPMT, VCIHP (line 3) and MACCM (line 7) read as transcribed. The letters the reading supplies are typed as transcribed in VUUVV (line 2, fifth letter V, decryption position 15) and VCIHP (line 3, fourth letter H, position 409): slips of the sheet. In JOSES (line 4, second letter, position 171) a grey stamp line crosses the right side of the letter, which could be the c the sense wants (domácich) or the o of the transcription; it stays O and a hole. No change to the transcription.
+- The sheet (same photograph): headed "Slowakisches Generalkonsulat Stockholm", 6460 before the first group, "Polyák" and "80267" typed below, a handwritten receipt note and date stamps; the archive's round stamp printed over the scan.
 
 ## Reading and its repairs
 
@@ -45,12 +47,12 @@ Counting rule: square brackets in a Slovak word enclose each supplied or changed
 
 ## Transcription doubts
 
-- seven typed letters changed from the first pass (typed positions 91, 93, 96, 98, 109, 112, 245, in lines 3-5) - read: as in transcription.txt (X, B, M, N, M, C, M); checked: image, decode; the sheet is faint and overstruck there, the 1024 px image shows the groups but not the letters; the decode (continuous Slovak) is the only check; unresolved
-- the 3 supplied letters of the reading (decryption positions 15, 171, 409) - read: bracketed in reading.md; checked: image, decode; each is a letter the typed ciphertext gives differently; not resolvable at 1024 px; unresolved
+- seven typed letters changed from the first pass (typed positions 91, 93, 96, 98, 109, 112, 245, counted over every letter of the sheet; lines 3 and 7) - read: as in transcription.txt (X, B, M, N, M, C, M); checked: image, decode; at full resolution (17 Dec 2026) 91, 93, 96 and 98 are overstrikes (x and r, b and h, m and u, n and r at one place each) and the transcribed letter of each pair is the one the decode needs; 109, 112 and 245 read as transcribed; settled
+- the 3 supplied letters of the reading (decryption positions 15, 171, 409) - read: bracketed in reading.md; checked: image, decode; at full resolution (17 Dec 2026) positions 15 (VUUVV) and 409 (VCIHP) are typed as transcribed, slips of the sheet; position 171 (JOSES, second letter) is crossed by a stamp line and could be c or o; unresolved
 
 ## Remaining gaps
 
-- 80267/1944: 3 words with a supplied letter ([a]ugust, domá[c]ich, vyvol[a]ť): 81 of 84 words = 96.4%, above the bar; they are scattered type confusions, not a gap in the key. Blocker: workable (full-resolution image pass on the HCPortal original of HCP 414 would settle them; not needed for the read bar).
+- 80267/1944: 3 words with a supplied letter ([a]ugust, domá[c]ich, vyvol[a]ť): 81 of 84 words = 96.4%, above the bar. Blocker: needs-physical-access (two are slips of the sheet, seen at full resolution on 17 Dec 2026; the third, JOSES, is crossed by the archive's stamp on the photograph; only the paper or a clear draft in the Slovak National Archives could settle them).
 
 ## Escalation
 
@@ -59,10 +61,10 @@ Counting rule: square brackets in a Slovak word enclose each supplied or changed
 - [x] known-keys: the trial text was the reading of 80263; no other known key was tested here.
 - [x] print: one web search (17 Dec 2026, Slovak Foreign Ministry telegram of Sep 1944, Bern, Stockholm, Reuters, Benes) found no printed edition or reading of these telegrams; it surfaced the HistoCrypt 2020 paper on the Slovak diplomatic ciphers (Antal, Zajac, Grosek), cited by the contributor and not read here, and FRUS 1944 vol. III documents on the uprising (not opened). Slovak document editions (the Slovak National Archive and Military History Institute collections) were not searched.
 - [x] key-rebuild: the rows were recovered by the contributor (see above) and replayed here by `decode.py`; nothing further to extend.
-- [ ] retry: the supplied letters and the overtyped or faint groups are not retried on a full-resolution image.
+- [x] retry: 17 Dec 2026, full-resolution HCPortal photograph: every group re-read and the supplied and overstruck letters enlarged; no change to the transcription (two slips of the sheet, one letter under the stamp).
 
 ## Catalogue and ledgers
 
 Catalogue 5489 (the four September sheets as one case) and 5488 (80226) are refreshed with known/open text; 5489 counts as one entry what the one-key-one-entry rule (Lasry, 14 Oct 2026) splits by key: 80263, 80264 together with 80226, 80267 and 80268 are four keys, so four entries are proposed (new ids, 5489 not reused). Adding entries is for the maintainers through the sanctioned route; nothing was added by hand.
 
-No DECODE record is involved (HCPortal material); nothing is queued for DECODE. No page exists yet: the write-up, the claims review and the results record are owed.
+No DECODE record is involved (HCPortal material); nothing is queued for DECODE. Page: docs/polyak80267.html (17 Dec 2026); the claims review and the shared-ledger records are applied by the lead of the integration branch.

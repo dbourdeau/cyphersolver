@@ -145,6 +145,12 @@
       ],
       "what": "Statistical validation (docs/_validate.py) on 125 tokens against de-modern: reading -2.006, null-1 z = 9.1 (p = 0.005), null-2 z = 14.0, verdict pass; negative control (--control) verdict fail.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "access",
+      "what": "Write-up: opened the Wien Museum online images of the card (3500x2572 px, CC0, images 3342001 and 3342002), cropped Margin 1 and the recto for the page, and looked at the clear closing at that size: Mit Gruss and a short name, still not certain. The opening group of Margin 1 matches the transcription (3x 9 10x - 4 9 5 9x 5 8x).",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -189,8 +195,8 @@
       },
       {
         "item": "M3L1 clear closing signature ({Mit Gruß [?v. Ella.]})",
-        "blocker": "needs-physical-access",
-        "detail": "Faint abraded pencil strokes (8-12 px tall in the 1535x998 Bonartes JPEG; Wien Museum online portal serves only 348x256 previews) require physical inspection of Wien Museum I.N. 304.524 or an offline master TIFF."
+        "blocker": "illegible",
+        "detail": "Faint abraded pencil strokes in Kurrent. The Wien Museum online collection serves the card at 3500x2572 px (CC0; corrected 17 Dec 2026, not only 348x256 previews); at that size the closing reads Mit Gruß and a short name ending in a period, still not certain. Not a cipher word and outside the count."
       }
     ],
     "provenance": "contributed",

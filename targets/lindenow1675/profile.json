@@ -146,7 +146,7 @@
       "Gemini (Viktor Kvant's AI agents)"
     ],
     "first_date": "2026-12-15",
-    "last_date": "2026-12-15"
+    "last_date": "2026-12-17"
   },
   "solution": [
     {
@@ -318,6 +318,24 @@
       ],
       "what": "Statistical validation (docs/_validate.py): 392 tokens, 133 types, fr-modern order 4: reading -1.909 per letter; random keys -3.564 (z 10.0); key annealed onto shuffled ciphertext best -2.148 (mean -2.178, z 11.8); annealer on the real text -2.083. Verdict: pass.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "literature search",
+      "technique": [
+        "other"
+      ],
+      "what": "Write-up escalation (section 0a): web search for Lindenow, Stockholm 1675, Biermann and cipher found no decipherment; the earlier print checks (Vaupell, Aarsberetninger VI, Fabricius 1909-10 as reported in issue #1232) and the TKUA Chiffer key sweep (keyhunt.md) recorded under known-keys and print in NOTES.md.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "transcription",
+      "technique": [
+        "other"
+      ],
+      "what": "Write-up check of the doubtful sign on 130R L08 (token 2, read 1 = b in ensemble) at 2x on copybook image 130 by Claude Opus 5.5: the sign matches the 7 that begins 718 beside it, so the copy may read 7 (u), ensemule. Left as transcribed and marked open in NOTES.md; the word is certain from sense and no count changes.",
+      "result": "partial"
     }
   ],
   "outcome": {

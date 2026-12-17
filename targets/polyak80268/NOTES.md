@@ -1,6 +1,6 @@
 # polyak80268: Slovak MZV telegram 80268/1944, Bratislava to Stockholm, 11 Sep 1944 (HCPortal 415; catalogue 5489, part)
 
-Status: read (17 Dec 2026), key recovered from external plaintext. New target from issue #2526; no page yet (write-up, claims review and results record owed).
+Status: read (17 Dec 2026), key recovered from external plaintext. New target from issue #2526; written up 17 Dec 2026 (docs/polyak80268.html; claims review owed).
 
 ## Source
 
@@ -28,6 +28,8 @@ None of the contributor's search runs (belief propagation, trial text shortening
 - 80268/1944: Compared by this review (17 Dec 2026) with the HCPortal 'large' JPEG (1024 px) of HCP 415: all 8 lines (57 groups) match the typed lines and the header 7285.
 - Word counts recomputed from the bracketed Slovak lines with the README rule (a letter supplied inside a word is a hole); they match the contributor's: 80268/1944 45 of 47 (95.7%).
 - Not done: the contributor's replay folder (github.com/prinz-ai/historical-ciphers/slovakia-1944, with verify.py and trials.py) returned 404 at review time (the repository exists), so neither script was run; the solver runs, the 1943 draft, JOPPA5's Madrid text and the FRUS cable the contributor cites for the 31 August Reuters item were not opened; no Slovak reader has checked the Slovak or the English.
+- **Full-resolution image pass (write-up, 17 Dec 2026).** The HCPortal original photograph of HCP 415 (3024 x 4032 px) was read line by line against `transcription.txt`: all 57 groups agree. The two letters the reading supplies: in ZLCOO (line 3, group 2, third letter; decryption position 169) the letter is a c with a gap on the right, unlike the closed o beside it, so C stays (the sense wants O, slov.); in OLNGS (line 7, group 5, fourth letter; position 274) a g carries a second, smudged stroke that cannot be read as the c the sense wants (dokončuje). Both stay holes. No change to the transcription.
+- The sheet (same photograph): headed "Stockholm" and "Slowakisches Generalkonsulat", 7285 before the first group, "Polyák" and "80268" typed below, a handwritten receipt note and date stamps; the archive's round stamp printed over the scan.
 
 ## Reading and its repairs
 
@@ -45,12 +47,12 @@ Counting rule: square brackets in a Slovak word enclose each supplied or changed
 
 ## Transcription doubts
 
-- typed position 88 (line 2, group 4 of the typed lines, the C) - read: C; checked: image, decode; the contributor notes it could be an open O; the 1024 px image does not settle it; the decode (continuous Slovak) reads with C; unresolved
-- the 2 supplied letters of the reading (decryption positions 169 and 274) - read: bracketed in reading.md; checked: image, decode; each is a letter the typed ciphertext gives differently; not resolvable at 1024 px; unresolved
+- typed position 88 counted over every letter of the sheet (line 3, group 2, ZLCOO, third letter; decryption position 169) - read: C; checked: image, decode; the contributor notes it could be an open O; at full resolution (17 Dec 2026) it is a c with a gap on the right, unlike the closed o beside it; the sense wants O (slov.); kept C, a hole; unresolved
+- the 2 supplied letters of the reading (decryption positions 169 and 274) - read: bracketed in reading.md; checked: image, decode; 169 is the c above; 274 (OLNGS, line 7, fourth letter) is a g with a second smudged stroke at full resolution, not readable as c; unresolved
 
 ## Remaining gaps
 
-- 80268/1944: 2 words with a supplied letter (sl[o]v., dokon[č]uje): 45 of 47 words = 95.7%, above the bar; scattered type confusions, not a gap in the key. Blocker: workable (full-resolution image pass on the HCPortal original of HCP 415; not needed for the read bar).
+- 80268/1944: 2 words with a supplied letter (sl[o]v., dokon[č]uje): 45 of 47 words = 95.7%, above the bar. Blocker: needs-physical-access (both letters seen at full resolution on 17 Dec 2026: a c and a g with a smudged second stroke; only the paper or a clear draft in the Slovak National Archives could settle them).
 
 ## Escalation
 
@@ -59,10 +61,10 @@ Counting rule: square brackets in a Slovak word enclose each supplied or changed
 - [x] known-keys: the trial text was JOPPA5's published Madrid reading of HCP 409 (shortened); no other known key was tested here.
 - [x] print: one web search (17 Dec 2026, Slovak Foreign Ministry telegram of Sep 1944, Bern, Stockholm, Reuters, Benes) found no printed edition or reading of these telegrams; it surfaced the HistoCrypt 2020 paper on the Slovak diplomatic ciphers (Antal, Zajac, Grosek), cited by the contributor and not read here, and FRUS 1944 vol. III documents on the uprising (not opened). Slovak document editions (the Slovak National Archive and Military History Institute collections) were not searched.
 - [x] key-rebuild: the rows were recovered by the contributor (see above) and replayed here by `decode.py`; nothing further to extend.
-- [ ] retry: the supplied letters and the overtyped or faint groups are not retried on a full-resolution image.
+- [x] retry: 17 Dec 2026, full-resolution HCPortal photograph: every group re-read and the two supplied letters enlarged; no change to the transcription.
 
 ## Catalogue and ledgers
 
 Catalogue 5489 (the four September sheets as one case) and 5488 (80226) are refreshed with known/open text; 5489 counts as one entry what the one-key-one-entry rule (Lasry, 14 Oct 2026) splits by key: 80263, 80264 together with 80226, 80267 and 80268 are four keys, so four entries are proposed (new ids, 5489 not reused). Adding entries is for the maintainers through the sanctioned route; nothing was added by hand.
 
-No DECODE record is involved (HCPortal material); nothing is queued for DECODE. No page exists yet: the write-up, the claims review and the results record are owed.
+No DECODE record is involved (HCPortal material); nothing is queued for DECODE. Page: docs/polyak80268.html (17 Dec 2026); the claims review and the shared-ledger records are applied by the lead of the integration branch.

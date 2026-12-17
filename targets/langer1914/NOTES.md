@@ -1,5 +1,7 @@
 # Postcard to Mrs. Emil Langer, 1914 (catalogue 5504)
 
+Status: **read** (77 of 79 words, 97.5%; key recovered from the ciphertext alone; two single signs under ink blots open).
+
 ## What it is
 A picture postcard posted at Vágújhely (Hungarian; Slovak Nové Mesto nad Váhom) on 13 May 1914, addressed in Hungarian to "Őnagysága Langer Emilné úrasszonynak", u.p. Vágváralja, Szelec. The message side is 13 lines in invented signs, with the name Annus in clear at the end of line 1.
 
@@ -34,9 +36,9 @@ reading.md: 79 words, 77 read, 2 holes (one sign under each ink blot). Readings 
 - line 12, sign 7 (#ich) - read: hole; checked: enlarged image, decode, blind sheet LG4 (nothing readable). The decode suggests b (bych), not printed.
 - line 9, last sign of smets - read: 6 (s) as written; checked: enlarged image, decode, blind sheet LG1 (round 6). Standard Slovak would be smetí; left as written.
 - line 13, sign in nens - read: 6 (s) as written; checked: enlarged image, decode, blind sheet LG2 (round 6). Standard Slovak neni; left as written.
-- line 6, first two signs after a - read: 44 (kk, akkurat); checked: enlarged image, blind sheet LG5 (the same sign twice).
-- 5 (i) against 3 (r): two similar signs, the flat-topped 5 and the round 3; checked: enlarged image and the decode throughout, blind sheet LG6 (check item, right).
-- accents and carons over signs - not transcribed; they agree with the Slovak words where they occur (á, ó, č, š, ž). Independent transcription: Láng's provisional sign list (2016) only, not a full transcription.
+- line 6, first two signs after a - read: 44 (kk, akkurat); checked: enlarged image, decode, blind sheet LG5 (the same sign twice; the decode gives akkurat, a doubled k as written).
+- 5 (i) against 3 (r), throughout - read: flat-topped 5 = i, round 3 = r; checked: image, decode, blind sheet LG6 (check item, right; every word with either sign reads).
+- accents and carons over signs (throughout) - read: not transcribed; checked: image, decode (they agree with the Slovak words where they occur: á, ó, č, š, ž). Independent transcription: Láng's provisional sign list (2016) only, not a full transcription.
 
 ## Checks
 - replay.py and docs/_replay.py --check: reproduces, 77 of 79 words exact, 2 unread.

@@ -157,9 +157,20 @@
    ],
    "what": "PR review (an AI agent): key.tsv and decode.py written from the issue text; decode.py gives the contributor's literal output for every sheet of this folder and the output encrypts back to the typed body letter for letter; word counts recomputed from the bracketed Slovak lines and equal to the contributor's; group-by-group comparison of the typed lines with the 1024 px HCPortal photographs (HCP 411; HCP 393). The contributor's replay folder returned 404; his solver runs were not repeated; the repaired single letters are not resolvable at 1024 px.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "transcription",
+   "what": "Write-up (an AI agent): the HCPortal original photographs of HCP 411 and HCP 393 (3024 x 4032 px) read line by line against the transcriptions, every group carrying a supplied or overtyped letter enlarged. 80264 line 6 group 6, third letter: an h and an o struck at one place, transcribed O (the sense wants alebo); decryption regenerated with decode.py, 40 -> 41 of 45 words. The u/v overstrike of line 5 group 6 gives neither the Č of dokončuje; the other supplied letters are typed as transcribed (slips of the sheet). 80226: all 20 groups agree; VAEPS shows an a and an e struck at one place, the A wanted by the sense being on the sheet.",
+   "result": "worked"
   }
  ],
- "outcome": {"validation": {"date": "2026-12-16", "verdict": "not applicable", "notes": "a transposition: the plaintext letters are only moved, so there is no token-to-reading key whose n-gram score can be tested against random or refitted keys; the check is that the rows re-encrypt the typed body exactly (decode.py)"}, 
+ "outcome": {
+  "validation": {
+   "date": "2026-12-16",
+   "verdict": "not applicable",
+   "notes": "a transposition: the plaintext letters are only moved, so there is no token-to-reading key whose n-gram score can be tested against random or refitted keys; the check is that the rows re-encrypt the typed body exactly (decode.py)"
+  },
   "method": "key recovered based on plaintext from external sources",
   "method_basis": "80264: key recovered with a shortened trial from JOPPA5's published Madrid reading of HCP 409; 80226: the same key rotated to start rank 2 (the contributor calls it an existing key newly matched; classed here with the key's origin, external plaintext, the key being nowhere on record before it was rebuilt). Daniel Bourdeau decides whether 80226 is better classed 'read after matching with key from external sources'.",
   "contribution": [
@@ -167,7 +178,7 @@
   ],
   "class": "read in part",
   "key": "recovered",
-  "fraction_read": 0.908,
+  "fraction_read": 0.923,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "fraction_read_source": "reading*.md: words, a word with a supplied letter counted as a hole (contributor's rule, recomputed by the PR review from the bracketed Slovak lines)",
@@ -205,7 +216,7 @@
      "reader_kind": "model",
      "independent": true,
      "date": "2026-12-17",
-     "note": "Continuous Slovak (no Czechoslovak troops in Slovakia, bands of saboteurs, cleansing nearly complete); parallel to JOPPA5's 80262 text; 5 single-letter repairs."
+     "note": "Continuous Slovak (no Czechoslovak troops in Slovakia, bands of saboteurs, cleansing nearly complete); parallel to JOPPA5's 80262 text; 5 single-letter repairs. (17 Dec 2026 write-up: 4 after the image pass, one overstrike read as the o the sense wants.)"
     },
     "language": "sk",
     "transcription": "transcription_80264.txt",
@@ -214,8 +225,8 @@
     "translation": "english_80264.txt",
     "summary": "Polyak to Bern, the continuation: no Czechoslovak or Czech troops in Slovakia, only bands of saboteurs and misled Slovaks; the whole population except the Czech agents is for independence; the 'cleansing' is nearly complete (the sender's claims).",
     "cipher_words": 45,
-    "holes": 5,
-    "read_share": 0.889,
+    "holes": 4,
+    "read_share": 0.911,
     "floor_used": false,
     "note": "Counted by the contributor's bracket rule (a word with any supplied letter is a hole), recomputed by the PR review from the bracketed Slovak lines; not run through research/reading_audit/v2_score.py."
    },
@@ -246,16 +257,16 @@
   ],
   "gaps": [
    {
-    "item": "80264/1944: 5 words with a supplied letter (vôbe[c], aleb[o], český[c]h, záškodn[í]kov, dokon[č]uje) and the two overtyped letters at typed positions 187 and 228 in 80264",
-    "blocker": "workable",
-    "detail": "second image pass at full resolution on the HCPortal 'Original photograph' of HCP 411; no outside blocker. Closing them would lift 80264 from 40 of 45 words (88.9%) over the 95% bar"
+    "item": "80264/1944: 4 words with a supplied letter (vôbe[c], český[c]h, záškodn[í]kov, dokon[č]uje): single letters typed wrong on the sheet, or a u/v overstrike, seen at full resolution",
+    "blocker": "needs-physical-access",
+    "detail": "only a clear draft or a received copy of 80264, if one survives in the Ministry files of the Slovak National Archives, could give the intended letters; none is online"
    },
    {
-    "item": "80226/1944: one word with a supplied letter (Ty[m]) and the heading/body number mismatch (21 against 22)",
-    "blocker": "workable",
-    "detail": "full-size image of HCP 393; one hole in 20 words is within the short-text floor (at most 2 holes under 40 words)"
+    "item": "80226/1944: Ty[m] (the letter is absent from the sheet) and the heading 'Vase 21' against the body's 'vaše dva dva' (22)",
+    "blocker": "needs-physical-access",
+    "detail": "the legation's telegram no. 21 or 22, or a clear draft of 80226, in the Slovak National Archives; not online; one hole in 20 words is within the short-text floor"
    }
   ],
-  "notes": "Read in part: 80264 40 of 45 words (88.9%, 5 holes), 80226 19 of 20 words (95.0%, one hole, short-text floor); 59 of 65 words (90.8%) together. 80264 and 80226 are one target because their rank rows are cyclic rotations of each other (by 15, 6 and 3 places)."
+  "notes": "Read in part: 80264 41 of 45 words (91.1%, 4 holes) after the full-resolution image pass of the write-up (17 Dec 2026; 40 of 45 before), 80226 19 of 20 words (95.0%, one hole, short-text floor); 60 of 65 words (92.3%) together. 80264 and 80226 are one target because their rank rows are cyclic rotations of each other (by 15, 6 and 3 places). Catalogue 5489 is the combined entry for the four September sheets; by the one-key-one-entry rule it is split in four (maintainers, new ids); 80226 is catalogue 5488."
  }
 }

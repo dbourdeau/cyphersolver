@@ -1,5 +1,15 @@
 # Search for earlier readings
 
+## 17 December 2026
+
+Rechecked the three ww1ciphers.com records during the write-up. All three now carry a modern decryption:
+
+- [3133](https://www.ww1ciphers.com/message/shd-1k686-134-19150311-sa-v-na-1417-double-transposition): "Modern decryption by Mark Allan, December 2026"; note 2 "Solved by Mark Allan." Key EISERNES KREUZ (1 5 10 2 8 7 3 11 6 9 4 12 13), 13 columns, nulls BO. Raw letters identical to texts/3133_decryption.txt. The German he gives fills the compound as *Törtelbruder* and leaves the end unread.
+- [3134](https://www.ww1ciphers.com/message/shd-1k686-134-19150312-sa-v-na-0410-double-transposition): modern decryption by Mark Allan, December 2026, same key, nulls KA. Raw letters identical to texts/3134_decryption.txt. He normalizes it as a full sentence (Station TT moves off at seven and will call again at nine); his note 3 says the direct reading differs from the German in 16 of 69 letters.
+- [3131](https://www.ww1ciphers.com/message/shd-1k686-134-19150305-ma-v-pa-1500-double-transposition): Vincent Johansson, December 2026, as on 16 December.
+
+The 3133 and 3134 decryptions were not on those pages at the 16 December check (section below). The pages give a month without a day. Our order for 3133 and 3134 was found by the free search recorded on 15 December; whether Allan's work is independent of it, and which came first, is not settled by the pages. Neither page cites this repository.
+
 ## 16 December 2026
 
 - [3131](https://www.ww1ciphers.com/message/shd-1k686-134-19150305-ma-v-pa-1500-double-transposition), modern decryption by Vincent Johansson, December 2026, as shown on ww1ciphers.com when checked on 16 December 2026.

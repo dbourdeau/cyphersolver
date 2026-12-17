@@ -4,6 +4,8 @@
 
 On 16 December 2026 Daniel Bourdeau pointed out [Vincent Johansson’s modern decryption of 3131](PRIOR_ART.md), dated December 2026. We had already recovered the single-pass order with the two R ranks exchanged. We list 3131 as **read from existing decipherment**. The date on the page does not settle priority.
 
+**17 December 2026:** the ww1ciphers.com pages for 3133 and 3134 now show a modern decryption by Mark Allan, December 2026, with the same key (EISERNES KREUZ, nulls BO and KA) and the same raw output ([PRIOR_ART.md](PRIOR_ART.md)). They showed none on 16 December. The classification of 3133 and 3134 and his credit are open for the maintainers; the status line above predates this check.
+
 French operators intercepted these German Army messages on the Western Front. George Lasry collected and transcribed them for the [X Western Front series](https://www.ww1ciphers.com/messages/double-transposition/x-western-front-1914-1915) of his [WWI Cipher Repository](https://www.ww1ciphers.com/). His transcriptions and the existing Cyphersolver cases agree on all 231 body letters. Each message has one witness. No image of the [SHD originals, Vincennes, GR 1 K 686](https://www.servicehistorique.sga.defense.gouv.fr/ark/1482950) was available.
 
 | Catalogue and existing case | Lasry record and send time | Link and heading | Exact / total (including repairs) | Texts |

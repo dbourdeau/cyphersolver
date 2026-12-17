@@ -62,13 +62,13 @@ The Lindenow 1675 system is a classic Danish Chancery homophonic nomenclator + 5
 
 ## Transcription doubts
 
-*(All transcriptions and 3x zoom checks in this update were performed by AI vision sessions; no person has yet compared the signs directly against the Rigsarkivet scans.)*
+All transcriptions and 3x zoom checks in this update were performed by AI vision sessions; no person has yet compared the signs directly against the Rigsarkivet scans.
 
 - `961 y` (`014R` L01, `629 961 y 568`) - read: `961 y` (`te r`); checked: image, decode; visually clear on 3x zoom (matching `961` on `022L` L03 and `071L` L03), not `985` (`vo`), though `faire te-r` likely reflects a copyist slip for *faire [en]trer*.
 - `825 4` (`015L` L05, `895 S 964 892 825 4 442 717 277`) - read: `825 4` (`[825] m`); checked: image, decode; both tokens are crisp on 3x zoom (`4 = m` attested elsewhere), leaving `[825] m` unresolved.
 - `717 719 f` (`022L` L02, `717 719 f 871`) - read: `la li s`; checked: image, decode; visually clear without tokens for `t e`, pointing to a scribal omission or abbreviation for *la liste*.
 - `+` (`071R` L03 token 3) - read: `+` (`t` in *se mettent*); checked: image, decode; descending tail of `f` from L02 touches the left arm of `+`, and 3x zoom confirms `+`, not `4`.
-- `1` (`130R` L08 token 2, `932 4 1 718`) - read: `1` (`b` in *ensemble*); checked: image, decode; lacks the horizontal top bar of `7` (`u`) and matches the slanted `1` in `718` beside it.
+- `1` (`130R` L08 token 2, `932 4 1 718`) - read: `1` (`b` in *ensemble*); checked: image, decode; lacks the horizontal top bar of `7` (`u`) and matches the slanted `1` in `718` beside it. Open, 17 Dec 2026 (write-up check by Claude Opus 5.5 at 2x on copybook image 130, `targets/biermann1675/book/130_48574081.jpg`, an AI reading, not a person's): the sign has a hooked top stroke and matches the `7` that begins `718` beside it, not the `1` inside it, so the copy may read `7` (`u`), *ensemule*, as PR #721 had it. The word *ensemble* is certain from the sense either way and the counts do not change; the key entry `1 = b` rests on this one place only and is unconfirmed until a person looks at the sign.
 - `942 + 852 p- 749` & `SIG TH 607 q=== ALF` (`071L` L05, L07) - read: `son t par e ment` & `e n [607] r [ALF]`; checked: image, decode; digit/sign readings are visually secure on 3x zoom, while the sense remains partially opaque and is left unforced.
 
 ## Remaining gaps
@@ -93,12 +93,15 @@ The Lindenow 1675 system is a classic Danish Chancery homophonic nomenclator + 5
 
 - Check earlier and later Biermann outgoing copybooks (1674 and 1676) or Lindenow's incoming Stockholm dispatches (when digitized or consulted in the Rigsarkivet reading room) for additional letters in this exact 1–986 French cipher that repeat the 11 hapax codes above.
 - Consult the paper-only copybook drafts (`TKUA Almindelig del 1 nr. 130`, Daisy `2951037`) for clear versions of the 11 Jan, 18 Jan, 22 Feb, and 12 Apr 1675 letters.
-- Spot-check individual disputed signs (`+` on `071R` L03, `1` on `130R` L08, `961 y` on `014R` L01) by human eye against the Rigsarkivet scans.
+- Spot-check individual disputed signs (`+` on `071R` L03, `1` on `130R` L08, which looks like `7` at 2x, `961 y` on `014R` L01) by human eye against the Rigsarkivet scans.
 
 ## Escalation
 
 - [x] siblings: all 255 images of Conrad Biermann's 1675 copybook (`S-1418`) surveyed; all 4 cipher-bearing Lindenow letters transcribed and decoded
 - [x] clear-pages: 20 February 1675 Meyercron clear parallel (`070R`) aligned against `071R`
-- [x] archive-keys: TKUA Chiffer 1670–1709 (`heid 2132747`) swept in `targets/biermann1675/keyhunt.md`; no matching key sheet found in that volume (does not exclude survival elsewhere in Rigsarkivet)
+- [x] known-keys: K55 (TKUA Chiffer image 55) uses other code numbers and does not fit image 130 (catalogue 465 vetting, 3 Nov 2026); the TKUA Chiffer 1670-1709 volume (`heid 2132747`) swept in `targets/biermann1675/keyhunt.md`: sheets 097, 120-122, 227-230, 287/288 and the 1674-75 Danish key 305-308 tried on Lindenow 015L or ruled out by date, none fits; 307-309 looked at again on 15 Nov 2026 (PR #721), no sheet for this family
+- [x] print: Vaupell and the Aarsberetninger VI searched on 15 Nov 2026 (PR #721), no text of these letters; Fabricius, Historisk Tidsskrift 8. r. II (1909-10), deciphered only the Meyercrone originals and found no key for the other copybook dispatches (contributor's report, issue #1232, not checked here); no Tomokiyo or Lasry/GL.htm item on the Danish chancery ciphers (catalogue 465 vetting, 3 Nov 2026); web search of 17 Dec 2026 (Lindenow, Stockholm 1675, cipher, Biermann) found no decipherment
+- [x] key-rebuild: alphabetical bracketing of the syllabary and word blocks placed 564, 578, 852 and 942 and the 102 new entries; the 11 codes left open occur once each, so bracketing gives only their initial letter
+- [x] retry: `verify_replay.py` reruns every group of the four letters with the 158-entry key: 379 of 390 mapped; the doubtful signs were rechecked on 3x zoom (## Transcription doubts)
 - [ ] reading-room: paper-only drafts (`TKUA Almindelig del 1 nr. 130`, unit `2951037`) and Lindenow's incoming 1675 reports (`units 12924151`, `12928820`) not yet consulted
 - [ ] human-eye: no human reader has yet checked signs directly against the scans

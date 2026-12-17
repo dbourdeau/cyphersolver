@@ -9192,11 +9192,11 @@
     ]
    },
    "restored_from": "removed_2026-11-02 #465",
-   "known": "Under key K55 (image 55 of the TKUA 'Chiffer' volume), outside this entry: every letter to Høeg and Meyercrone is read (targets/biermann1675 and Brice Dudout), the Meyercrone orders as re-readings from the copybook copies: Knud Fabricius deciphered the originals in 1909-10 (Historisk Tidsskrift 8. r. II, part 1 p. 37, note 2; contributor's report, issue #1232, not checked here; the Høeg letters possibly not in his text, unchecked). Inside this entry: the Gioë letter of 12 Jan 1675 is read in part with K55 (44 of 49 words sure; Tomáš Pavuk, issue #720, targets/biermann1675). Lindenow: key rebuilt from adjacent plaintext on the letter of 22 Feb 1675, read in part (54 of 84 cipher words plain, 64.3%); 11 and 18 Jan and 12 Apr decoded, not read (Tomáš Pavuk, issue #679, targets/lindenow1675, in progress, no page). Klingenberg: key rebuilt from the ciphertext, eleven letters read in part (3,648 of 4,709 tokens, 77.5%; Malcolm McBratney, targets/klingenberg1675, klingenberg1675.html).",
-   "open": "Letters to Lilienkron (German, numbers 14-707 with the signs Δ θ), Reetz, Lincker, Lente, Gioë in Moscow, Meyercrone of 2 Jan and Høeg of 21 June: no key found, not attempted. Gioë in England (other letters) and Schröder: K55 family, not yet tested; the 12 Jan Gioë letter has codes 123 and 488, an open square and 31 open. Lindenow: 11 and 18 Jan and 12 Apr decoded but not read (56 groups without value), 22 Feb has 25 marked words; the draft and Lindenow's reports (TKUA, paper only) not seen. Klingenberg: read in part, open word codes and sixteen key-building letters with no count of record; no longer counted in this entry's open work.",
+   "known": "Under key K55 (image 55 of the TKUA 'Chiffer' volume), outside this entry: every letter to Høeg and Meyercrone is read (targets/biermann1675 and Brice Dudout), the Meyercrone orders as re-readings from the copybook copies: Knud Fabricius deciphered the originals in 1909-10 (Historisk Tidsskrift 8. r. II, part 1 p. 37, note 2; contributor's report, issue #1232, not checked here; the Høeg letters possibly not in his text, unchecked). Inside this entry: the Gioë letter of 12 Jan 1675 is read in part with K55 (44 of 49 words sure; Tomáš Pavuk, issue #720, targets/biermann1675). Lindenow: key recovered based on adjacent plaintext (the clear Meyercron letter of 20 Feb 1675; 56 codes by Tomáš Pavuk, issue #679, extended to 158 by Viktor Kvant with AI agents, PR #2483); all four letters (11 and 18 Jan, 22 Feb, 12 Apr) read in part, 176 of 193 cipher words (91.2%), with open avenues (targets/lindenow1675, lindenow1675.html). Klingenberg: key rebuilt from the ciphertext, eleven letters read in part (3,648 of 4,709 tokens, 77.5%; Malcolm McBratney, targets/klingenberg1675, klingenberg1675.html).",
+   "open": "Letters to Lilienkron (German, numbers 14-707 with the signs Δ θ), Reetz, Lincker, Lente, Gioë in Moscow, Meyercrone of 2 Jan and Høeg of 21 June: no key found, not attempted. Gioë in England (other letters) and Schröder: K55 family, not yet tested; the 12 Jan Gioë letter has codes 123 and 488, an open square and 31 open. Lindenow: eleven codes that occur once each (568, 966, 291, 378, 858, 185, 825, 607, ALF, 39, 32), a short clear quotation on 71L and a person's check of the signs; the drafts and Lindenow's reports (TKUA, paper only) not seen. Klingenberg: read in part, open word codes and sixteen key-building letters with no count of record; no longer counted in this entry's open work.",
    "needs": "Whether these are key lookups: the chancery key volume has further keys naming these envoys (images 145-147, 305-308), not fully applied. May be more than one key; split when known. Klingenberg: done in part (targets/klingenberg1675/).",
    "repository": "rigsarkivet",
-   "outcome": "attempted, open: the Klingenberg letters (targets/klingenberg1675/, 12 Nov 2026), the Lindenow letter of 22 Feb (targets/lindenow1675/, 16 Nov 2026) and the Gioë letter of 12 Jan (targets/biermann1675/) read in part; the other families (Lilienkron, Reetz, Lincker, Lente) not read"
+   "outcome": "attempted, open: the Klingenberg letters (targets/klingenberg1675/, 12 Nov 2026), the four Lindenow letters (targets/lindenow1675/, 16 Nov and 15 Dec 2026) and the Gioë letter of 12 Jan (targets/biermann1675/) read in part; the other families (Lilienkron, Reetz, Lincker, Lente) not read"
   },
   {
    "id": 467,
@@ -17960,9 +17960,9 @@
     "by": "claude frame check 06"
    },
    "outcome": "attempted, open",
-   "known": "Letter traffic (columnar transposition, a key per telegram): two telegrams deciphered in part with keys recovered from the ciphertext, targets/lejava1921 (9 of 21 words, 42.9%) and targets/voikov1921 (63 of 105 words, 60.0%); targets/voikov1921b decoded, not read, and targets/stomoniakov1921 unbroken (both in progress). Figure traffic: two messages in a digit-pair table with a square transposition, Krassin Nr 451 and Lutowinoff Nr 523 (M316 roll 43), deciphered in part by Harumi-Matsuba (targets/krassin1921, krassin1921.html, 87.2% of cipher words). The four-figure tables (Kopp, Nr 417; targets/kopp1921, kopp1921.html) and the five-figure traffic and the Karakhan table (targets/karakhan1921, in progress): no group value recovered. SIRIUS, 20 March 1921 to Kerzhentsev (frame 0543): digit-pair table with column transposition, key recovered from ciphertext-only, 18 of 47 words (targets/sirius1921).",
-   "open": "The figure traffic, the core of this entry: the four-figure tables and the five-figure traffic, no group value recovered (targets/kopp1921, targets/karakhan1921). The rest of the letter traffic (voikov1921b, stomoniakov1921) and the unread words of lejava1921 and voikov1921. Not checked: GC&CS HW 12 (1921) for the Soviet side, RG 457 6707N (MI-8 copies), Auswärtiges Amt files for the German side.",
-   "as_of": "2026-12-15",
+   "known": "Letter traffic (columnar transposition, a key per telegram): two telegrams deciphered in part with keys recovered from the ciphertext, targets/lejava1921 (9 of 21 words, 42.9%) and targets/voikov1921 (63 of 105 words, 60.0%); targets/voikov1921b decoded, not read, and targets/stomoniakov1921 unbroken (both in progress). Figure traffic: two messages in a digit-pair table with a square transposition, Krassin Nr 451 and Lutowinoff Nr 523 (M316 roll 43), deciphered in part by Harumi-Matsuba (targets/krassin1921, krassin1921.html, 87.2% of cipher words). The four-figure tables (Kopp, Nr 417; targets/kopp1921, kopp1921.html) and the five-figure traffic and the Karakhan table (targets/karakhan1921, in progress): no group value recovered. SIRIUS, 20 March 1921 to Kerzhentsev (frame 0543): digit-pair table with column transposition, key recovered from ciphertext-only, 18 of 47 words (targets/sirius1921). DJIM table (targets/djim1921, djim1921.html; key recovered from ciphertext-only on CAW-WBH intercepts): Kopp block 2 (M316-041-0544, undated, 12 of 50 words) and Kopp no. 91 (15 March 1921, 17 of 67 words) decoded, not read; the planned test on no. 91 failed.",
+   "open": "The figure traffic, the core of this entry: the four-figure tables and the five-figure traffic, no group value recovered (targets/kopp1921, targets/karakhan1921). The rest of the letter traffic (voikov1921b, stomoniakov1921) and the unread words of lejava1921 and voikov1921. Not checked: GC&CS HW 12 (1921) for the Soviet side, RG 457 6707N (MI-8 copies), Auswärtiges Amt files for the German side. Kopp block 2 and no. 91 in the DJIM table: decoded, not read (targets/djim1921).",
+   "as_of": "2026-12-17",
    "vetting": {
     "date": "2026-11-02",
     "by": "claude vetting batch L04",
@@ -43740,18 +43740,18 @@
    "language": "Spanish",
    "region": "Americas",
    "period": "1901-1950",
-   "shelfmark": "CEHM-Carso, Fondo DLXXIII (Manuscritos del General Guillermo Rubio Navarrete), DLXXIII.1.29.11-30, 1.29.12-30, 1.30.5-49, 1.30.15-49 (clave núm. 10, Lampazos 10 Jul 1913), 1.30.17-49 (transcribes in cipher an order of President Huerta, 19 Jul 1913), 1.30.27-49, 1.31.29-30, 1.32.3-41, 1.32.5-41, 1.32.6-41, 1.32.21-41, 2.41.1-41, 2.41.17-41, 2.41.18-41, 2.41.19-41, 2.41.22-41, 2.41.23-41; 2.41.39-41 (Jan 1918)",
+   "shelfmark": "CEHM-Carso, Fondo DLXXIII (Manuscritos del General Guillermo Rubio Navarrete), DLXXIII.1.29.11-30, 1.29.12-30, 1.30.15-49 (clave núm. 10, Lampazos 10 Jul 1913), 1.30.17-49 (transcribes in cipher an order of President Huerta, 19 Jul 1913), 1.31.29-30, 1.32.3-41, 1.32.5-41, 1.32.6-41, 1.32.21-41, 2.41.1-41, 2.41.17-41, 2.41.18-41, 2.41.19-41, 2.41.22-41, 2.41.23-41; 2.41.39-41 (Jan 1918)",
    "folio_note": "About 20 telegrams and letters recorded only as \"EN CLAVE\" (some incomplete); the same legajos hold the keys: DLXXIII.1.28.8-23 (alphabet and syllables), 1.28.14-23 (\"Clave núm. 109, Secretaría de Guerra y Marina\", military vocabulary), 1.29.15-30 (alphabets, syllables and numbers, Zacatecas)",
    "cls": "A",
-   "status": "CEHM: \"EN CLAVE\", no translation; a few siblings carry summaries (1.29.9-30, 2.41.18-41: railway repaired to Gutiérrez north of Fresnillo). Key sheets of the Secretaría de Guerra filed with them. Narrowed 30 Oct 2026: three telegrams in Clave núm. 109 (1.30.16-49, 2.41.9-41, 2.41.13-41) were read by Brice Dudout (write-up rubio1913); the other pieces use other tables and are unread. Narrowed 14 Dec 2026: the two Clave Atoyac telegrams of 22 Jan 1918 (2.41.40-41 and 2.41.41-41) were read with a key recovered from the ciphertext alone (write-up atoyac1918).",
+   "status": "CEHM: \"EN CLAVE\", no translation; a few siblings carry summaries (1.29.9-30, 2.41.18-41: railway repaired to Gutiérrez north of Fresnillo). Key sheets of the Secretaría de Guerra filed with them. Narrowed 30 Oct 2026: three telegrams in Clave núm. 109 (1.30.16-49, 2.41.9-41, 2.41.13-41) were read by Brice Dudout (write-up rubio1913); the other pieces use other tables and are unread. Narrowed 14 Dec 2026: the two Clave Atoyac telegrams of 22 Jan 1918 (2.41.40-41 and 2.41.41-41) were read with a key recovered from the ciphertext alone (write-up atoyac1918). Narrowed 17 Dec 2026: the two telegrams in a four-row two-figure table (1.30.5-49, José Posada; 1.30.27-49, Rubio to the President, 8 Aug 1913) were read with keys recovered from the ciphertext alone (write-up rubionavarrete1913).",
    "why": "Federal army operations against Pablo González and Carranza in the Northeast (Lampazos, Candela, Cañón de Sabinas, Nov 1913) and the defence of Zacatecas before June 1914; Huerta-side cipher is rarely seen.",
    "importance": 3,
    "solvability": 5,
    "difficulty": 1,
    "score_note": "Scored from the CEHM online catalogue record during the Oct 2026 Mexico sweep (research/latam_mexico/); not viewed",
    "outcome": "attempted, open",
-   "known": "targets/rubio1913 (written up, docs/rubio1913.html; class read, 67 of 67 cipher words, Brice Dudout): three telegrams in Clave núm. 109 (DLXXIII.1.30.16-49, 2.41.9-41, 2.41.13-41), read with the printed key sheet 1.28.14-23 and validated on the contemporary pair 2.41.18-41 / 1.29.9-30. targets/atoyac1918 (written up, docs/atoyac1918.html; class read, 45 of 46 cipher words, Craig Vander Galien): the two Clave Atoyac telegrams of 22 Jan 1918 (2.41.40-41, 2.41.41-41), key recovered from the ciphertext alone.",
-   "open": "The other 'en clave' pieces, which use other tables (rubio1913 NOTES: these tables are not in the file): an alphabetical numerical syllabary 1-255 for the traffic with Téllez and the División del Bravo (the draft 1.30.17-49 carries a pencil interlinear decipherment), a two-figure code (1.30.5-49, 1.30.27-49), a presidential code (1.31.29-30, 2.41.17-41, 2.41.19-41) and a 'Clave nº 99' (2.41.1-41). The rest of the listed pieces (1.29.11-30, 1.29.12-30, 1.30.15-49, 1.32.3-41, 1.32.5-41, 1.32.6-41, 1.32.21-41, 2.41.22-41, 2.41.23-41, 2.41.39-41) not attempted here.",
+   "known": "targets/rubio1913 (written up, docs/rubio1913.html; class read, 67 of 67 cipher words, Brice Dudout): three telegrams in Clave núm. 109 (DLXXIII.1.30.16-49, 2.41.9-41, 2.41.13-41), read with the printed key sheet 1.28.14-23 and validated on the contemporary pair 2.41.18-41 / 1.29.9-30. targets/atoyac1918 (written up, docs/atoyac1918.html; class read, 45 of 46 cipher words, Craig Vander Galien): the two Clave Atoyac telegrams of 22 Jan 1918 (2.41.40-41, 2.41.41-41), key recovered from the ciphertext alone. targets/rubionavarrete1913 (written up, docs/rubionavarrete1913.html; class read, 25 of 29 cipher words, William L. L. Williams V): José Posada (1.30.5-49) and Rubio to the President, 8 Aug 1913 (1.30.27-49), a table of four rows of 26 two-figure groups with a key per telegram, keys recovered from the ciphertext alone.",
+   "open": "The other 'en clave' pieces, which use other tables (rubio1913 NOTES: these tables are not in the file): an alphabetical numerical syllabary 1-255 for the traffic with Téllez and the División del Bravo (the draft 1.30.17-49 carries a pencil interlinear decipherment), a presidential code (1.31.29-30, 2.41.17-41, 2.41.19-41) and a 'Clave nº 99' (2.41.1-41). The rest of the listed pieces (1.29.11-30, 1.29.12-30, 1.30.15-49, 1.32.3-41, 1.32.5-41, 1.32.6-41, 1.32.21-41, 2.41.22-41, 2.41.23-41, 2.41.39-41) not attempted here.",
    "as_of": "2026-11-27",
    "verify": "View the key sheets (1.28.8-23, 1.28.14-23, 1.29.15-30) and one telegram (1.30.17-49) at CEHM.",
    "links": [
@@ -57959,7 +57959,7 @@
    "solvability": 4,
    "difficulty": 2,
    "score_note": "Scored from the scan (page 2 of I 242,29 viewed in Chrome, 2 Nov 2026) and from the Hispana records of the series",
-   "verify": "Transcribe the three leaves (58438217, 58438218, 58678720) and apply targets/anover1610/key.tsv; read further glossed siblings (I 242,66 and idBib 58438206, 58438211, 58438294, 58678722, 58678826, 58678829, 58678890, 58678891) for the values still open (U01, 101, 114, 241, e, fo).",
+   "verify": "I 242,35, 59 and 60 were transcribed from screenshots and deciphered with targets/anover1610/key.tsv extended (Damien Bauchau, issue #2529, 17 Dec 2026; about 87% and 95% of words): map them to the three leaves (58438217, 58438218, 58678720), check the transcriptions against the manuscripts, compare I 242,35 with the glossed I 242,33; read further glossed siblings (I 242,66 and idBib 58438206, 58438211, 58438294, 58678722, 58678826, 58678829, 58678890, 58678891) for the values still open (U01, 101, 114, 241, e, fo).",
    "links": [
     {
      "label": "Memoria de Madrid viewer",
@@ -78920,89 +78920,6 @@
    "ark": "",
    "scored": "vetted",
    "repository": "asf"
-  },
-  {
-   "id": 2565,
-   "counted": true,
-   "year": 1630,
-   "date": "c. Feb 1630 (1629/30, undated letter)",
-   "title": "Christian Pentz, governor of Glückstadt, to Christian IV, c. 1629/30: a whole page of two-digit number cipher, no decipherment",
-   "correspondents": "Christian Pentz (Glückstadt) -> Christian IV of Denmark",
-   "place": "Glückstadt",
-   "language": "German (number cipher)",
-   "region": "Scandinavia",
-   "period": "1611-1650",
-   "shelfmark": "Rigsarkivet (Copenhagen), Christian rigsgreve Pentz, guvernør i Glückstadt: relationer til kongen 1629-45 (SHLK A IV 89), Arkivalieronline unit 274999",
-   "folio_note": "Unit 274999 (503 images). Image 2: full page, about 30 lines of two-digit numbers (range about 14-37) with a few code groups; image 3 (left page) continues; image 4 the address panel to the King. Images 1-136 were viewed by this project (8-up, about 650 px): only images 2-3 are in cipher. Images 137-503 (1639-45) not viewed.",
-   "cls": "B",
-   "status": "Bare: no interlinear or marginal decipherment at 700 px (13 Nov) or on the 750 px sheets (12 Nov). Decoded once by this project with Pentz's 1636 table unchanged: 25 of 68 word units read (36.8%), clearly German (Hamburg, Admiral, Norwegen, Proviant, Constables, Feuerwerker, Vestung) but below any read bar; figure 28 stands where o is expected, a homophone outside the 1636 table. Not read. Issue #540 (Brice Dudout, 13 Nov 2026): the letter continues on image 3 (left page), a page of about 240 figures (239 by his count) ending with the clear date '14/24 Februar' (seen here on image 52788771, 14 Nov 2026), not yet transcribed in targets/pentz1636; his frozen key (Vienna 1636 table 1 plus 28 = o) failed one preregistered measure on that verso (N 0.244 against a control maximum of 0.204, bar 0.75; by his record), so he claims no reading. Images 321-323 and 402-425 (1644-45) of the same unit use the later glossed system now in targets/pentz1636 (PR #545), not the 1630 one.",
-   "why": "The Glückstadt governor's secret report to Christian IV in the winter after the Peace of Lübeck: fortress, artillery crews, provisions, Hamburg and the fleet, at the start of the Elbe toll quarrel.",
-   "importance": 3,
-   "solvability": 4,
-   "difficulty": 2,
-   "score_note": "Scored from the scan during the b169 backfill pass, 13 Nov 2026 (found by the Code Breaking project's b157 sweep, 12 Nov 2026)",
-   "verify": "Transcribe image 2 and 3 in full; extend the 1636 table (catalogue 2543's cipher family) with the o-homophone and other gaps; check whether the Christian IV letter-books answer it.",
-   "links": [
-    {
-     "label": "Rigsarkivet image 2 (full size JPEG)",
-     "href": "https://api.rigsarkivet.dk/ao/v1/images/52788770"
-    },
-    {
-     "label": "image 3",
-     "href": "https://api.rigsarkivet.dk/ao/v1/images/52788771"
-    },
-    {
-     "label": "Fridericia, Danmarks ydre politiske Historie 1629-1660, vol. 1 (1876)",
-     "href": "https://archive.org/details/danmarksydrepoli01frid"
-    }
-   ],
-   "seen": "image",
-   "source": "Rigsarkivet Arkivalieronline (Pentz Glückstadt relations), b169 backfill, Nov 2026",
-   "prior_art": "open (checked 13 Nov 2026: DECODE 'Pentz' 0, Tomokiyo nothing, Fridericia vol. 1 full text opened, web)",
-   "needs_archive_scan": "no",
-   "access_note": "free on Arkivalieronline, no login; image list via api.rigsarkivet.dk/ao/v1/billedviser/billed-reference-lister?bsid=274999; full-size JPEG at api.rigsarkivet.dk/ao/v1/images/52788770",
-   "vetting": {
-    "date": "2026-11-13",
-    "by": "claude cloud sweep 13 Nov b169_backfill",
-    "seen": {
-     "kind": "scan",
-     "where": "Rigsarkivet unit 274999, image 2 (api.rigsarkivet.dk/ao/v1/images/52788770) at 700 px on 13 Nov 2026; images 1-136 on 650-750 px sheets and image 2 at full size by trackB b157 on 12 Nov 2026",
-     "extent": "Image 2: one full page, about 30 lines of two-digit numbers (about 68 word units decoded in the trial); image 3 left page continues",
-     "cipher": "Black-and-white microfilm of a single leaf: spaced two-digit numbers (about 14-37) in Pentz's chancery hand, a few larger code numbers, no clear text except the archive's later note at the foot; nothing written between the lines or in the margin."
-    },
-    "prior_art": {
-     "decode": "de-crypt.org/decrypt-web/RecordsList?search=Pentz returned 0 records (13 Nov 2026); 'Gluckstadt' 3 records, all Trauttmansdorff papers at Klášter, not this letter; 'Christian IV' 0. [Checked for unit 274999, c. Feb 1630 (1629/30, undated letter).]",
-     "tomokiyo": "Repo copy unsolved.htm: no 'Pentz' or 'Glückstadt'; web search 'site:cryptiana.web.fc2.com Danish cipher Christian IV' returned no Tomokiyo page on a Pentz or 1630 Danish cipher. [Checked for unit 274999, c. Feb 1630 (1629/30, undated letter).]",
-     "lasry": "Repo docs/lasry/ (56 folders) has no Danish item; web search 'George Lasry Danish 17th century cipher Rigsarkivet Christian IV' returned his papal and Mary Stuart papers only. [Checked for unit 274999, c. Feb 1630 (1629/30, undated letter).]",
-     "edition": "Fridericia, Danmarks ydre politiske Historie 1629-1660 vol. 1 (1629-35; archive.org danmarksydrepoli01frid full text opened 13 Nov 2026): cites Pentz's reports (e.g. 6 July 1629 on Krempe) from the Danske Kancelli files but prints no text, and 'chiff'/'ziffer' occur nowhere in the volume. Christian IV's own letters (Bricka and Fridericia) print the King's outgoing letters, not Pentz's reports. [Checked for unit 274999, c. Feb 1630 (1629/30, undated letter).]",
-     "literature": "Web searches on Pentz, Glückstadt 1629-30, cipher and Christian IV returned lex.dk biography, coin pages and Christian IV letter files; no study or decipherment of Pentz's cipher. Klaus Schmeh's page on Norbert Biermann's solves (opened) concerns Louvois-Lauzun 1690, not Pentz. [Checked for unit 274999, c. Feb 1630 (1629/30, undated letter).]"
-    },
-    "key_check": "Pentz's 1636 cipher table (the two-digit cipher of catalogue 2543, Vienna 1636, as rebuilt by this project) tried unchanged on image 2: 25/68 = 36.8% of word units, German but incomplete; the Zobel index key is ruled out by structure (no figure below 14). Not a reading on record.",
-    "key_held": "Pentz 1636 table: held in this project's trackB b157 work (not in the repo); tested as above, reads German fragments only.",
-    "duplicates": "Searched catalogue.json, leads.json, SOLVED_CATALOGUE.md and targets for '274999', '52788770', 'Pentz', 'Glückstadt': only catalogue 2543 (Pentz in Vienna 1636, unit 260651, a different letter and unit) and unrelated Glückstadt entries (lead 1653 Stade 1683).",
-    "verdict": "open",
-    "searches": [
-     {
-      "query": "Christian Pentz Glückstadt 1629 1630 chiffre Brief Christian IV entziffert",
-      "result": "coin pages, Hanse documents, lex.dk biography, KB letter PDFs of Christian IV; no decipherment"
-     },
-     {
-      "query": "Christian Pentz governor Glückstadt cipher letters Christian IV 1630 Hamburg Admiral Norway",
-      "result": "Christian IV letter files and biographies; nothing on Pentz's cipher"
-     },
-     {
-      "query": "\"Pentz\" cryptiana OR \"Kong Christian den Fjerdes egenhændige breve\" chiffer Pentz 1630",
-      "result": "tekster.kb.dk King's letters and the archive.org edition of Christian IV's letters (the King's side only)"
-     },
-     {
-      "query": "grep 'Pentz' and 'chiff|ziffer' in Fridericia vol. 1 djvu text",
-      "result": "Pentz cited about 30 times, no text printed, no cipher mentioned"
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "rigsarkivet"
   },
   {
    "id": 2566,
@@ -116716,82 +116633,6 @@
    },
    "repository": "print",
    "scored": "vetted"
-  },
-  {
-   "id": 3811,
-   "title": "Ciphered sayings beside a 1334 note in a St Gall manuscript",
-   "date": "Later addition beside the year 1334 in a manuscript made around 920",
-   "year": 1334,
-   "period": "14th century (annotation context)",
-   "region": "Europe",
-   "place": "Wolfenbüttel, Germany (repository)",
-   "shelfmark": "Herzog August Bibliothek, Cod. Guelf. 17.5 Aug. 4°, f. 91v, scan 00186",
-   "correspondents": "Unidentified annotator",
-   "language": "Undetermined (Latin context)",
-   "source": "Otto von Heinemann and Stefanie Westphal, HAB catalogue descriptions; HAB facsimile",
-   "seen": "image",
-   "access": "online",
-   "cls": "B",
-   "counted": true,
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 3,
-   "folio_note": "Below the later musical entry are the year 1334 and several annotations. One of the lower lines visibly mixes letter forms with groups of dots and strokes.",
-   "why": "The surviving letters and the number of dots in each group give a concrete way to test a medieval vowel-substitution scheme against the original line.",
-   "status": "Heinemann identifies later sayings in cipher. The archive image shows the annotation. No published reading of the dotted line was located.",
-   "verify": "Separate the musical notation, the date and the added text on f. 91v. Transcribe the dotted line from the original image and test the distinct dot and letter forms against known medieval vowel ciphers.",
-   "score_note": "The association between the date and the cipher hand awaits palaeographic comparison.",
-   "links": [
-    {
-     "label": "HAB original scan of f. 91v",
-     "href": "https://diglib.hab.de/mss/17-5-aug-4f/00186.jpg"
-    },
-    {
-     "label": "Heinemann catalogue",
-     "href": "https://diglib.hab.de/?catalog=Heinemann&db=mss&id=17-5-aug-4f&list=ms"
-    },
-    {
-     "label": "Westphal catalogue",
-     "href": "https://diglib.hab.de/?catalog=Westphal&db=mss&id=17-5-aug-4f&list=ms&mode=print"
-    }
-   ],
-   "vetting": {
-    "date": "2026-11-23",
-    "by": "Codex (GPT-6), catalogue research",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "HAB images 00184–00187 viewed. Folio numbers on 00185 and 00187 identify 00186 as 91v.",
-     "extent": "At least one short cipher line below the musical entry and the note bearing 1334. Heinemann describes ciphered sayings on the page.",
-     "cipher": "The lower line has apparent alphabetic signs separated by groups of tiny dots and strokes. The music lies in a separate block above and there is no aligned plaintext expansion of the dotted line."
-    },
-    "prior_art": {
-     "decode": "Live DECODE search for 17-5-aug-4f returned zero rows. The numeric shelfmark variant returned unrelated number matches.",
-     "tomokiyo": "No match for the shelfmark or its digital identifier in the local Cryptiana unsolved list.",
-     "lasry": "No match for the shelfmark or its digital identifier in the local Lasry GL index.",
-     "edition": "Heinemann’s holding description identifies later enciphered sayings but gives no plaintext in the description surfaced. Westphal’s catalogue identifies the St Gall codex and its underlying works. No separate edition of the dotted line was found.",
-     "literature": "Searches combining shelfmark, year, folio, cipher, St Gall and the modern cataloguer found manuscript descriptions without a reading of the dotted line."
-    },
-    "key_check": "The visual appearance suggests testing medieval vowel ciphers using groups of dots. No mapping specific to the line or successful application was found during vetting.",
-    "duplicates": "The current catalogue, leads, solved ledger and open issue search have no match for the archive ID or exact shelfmark.",
-    "searches": [
-     {
-      "query": "17.5 Aug. 4 1334 Geheimschrift Wolfenbüttel Entzifferung Sprüche",
-      "result": "Found the holding catalogue description without a plaintext expansion."
-     },
-     {
-      "query": "17-5-aug-4f cipher Wolfenbüttel 91v 1334",
-      "result": "Located and inspected the original image and both adjacent folio numbers."
-     },
-     {
-      "query": "17.5 Aug. 4 1334 St Gallen Gallus Wolfenbüttel 91v Anno Domini",
-      "result": "Found the catalogue of the St Gall codex and descriptions of its main contents. No separate reading of the dotted line surfaced."
-     }
-    ]
-   },
-   "repository": "unidentified",
-   "scored": "vetted",
-   "correction_note": "Corrected 7 Dec 2026 (round 20, issue #1419): reading by the contributor (dot-vowel rule), replay of the sign table passes; HAB image 00186 and the printed catalogues not re-opened here"
   },
   {
    "period": "15th century",
@@ -202340,79 +202181,6 @@
    "repository": "unidentified"
   },
   {
-   "id": 5315,
-   "counted": true,
-   "year": 1908,
-   "date": "1908-08-31",
-   "title": "Cipher postcard to Florence Mieler, Pine Bush, 31 August 1908",
-   "correspondents": "Unidentified sender to Florence Mieler",
-   "place": "New York to Crawford, New York",
-   "language": "English probable from postal context, underlying message still unknown.",
-   "region": "Americas",
-   "period": "1901-1950",
-   "shelfmark": "Private historical postcard, HCPortal cryptogram 55, Encrypted postcard from 1908 - On The Bend, Pine Bush, N. Y.",
-   "folio_note": "Lines of geometric signs, boxes, strokes and ticks run across the stamp-side message area. The destination and postmark are in clear. Some ink is covered by the postal stamp.",
-   "cls": "C",
-   "status": "HCPortal records 55 and 1487 reproduce one physical card. About three of the nine cipher rows have secure readings. The target is the remaining substantial passage.",
-   "why": "The written cipher and contemporary postal information are visible on the original.",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 4,
-   "score_note": "The geometric or alphanumeric symbols are readable enough to transcribe. No matching key has been identified.",
-   "verify": "Transcribe the cipher from the full scan and separate the postal marks, visible clear information and message symbols.",
-   "source": "HCPortal, published facsimile and record 55.",
-   "links": [
-    {
-     "label": "Original cipher side",
-     "href": "https://api.hcportal.eu/media/152/conversions/49771655374309-large.jpg"
-    },
-    {
-     "label": "HCPortal record",
-     "href": "https://crypto.hcportal.eu/dashboard/cryptograms/55"
-    },
-    {
-     "label": "Independent scan and cipher analysis",
-     "href": "https://raw.githubusercontent.com/JOPPA5/hcsolve/main/ciphers/hcp-1487/SOLUTION.md"
-    },
-    {
-     "label": "Duplicate HCPortal record for the same card",
-     "href": "https://crypto.hcportal.eu/dashboard/cryptograms/1487"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://api.hcportal.eu/media/152/conversions/49771655374309-large.jpg",
-     "extent": "Lines of geometric signs, boxes, strokes and ticks run across the stamp-side message area. The destination and postmark are in clear. Some ink is covered by the postal stamp.",
-     "cipher": "Lines of geometric signs, boxes, strokes and ticks run across the stamp-side message area. The destination and postmark are in clear. Some ink is covered by the postal stamp."
-    },
-    "prior_art": {
-     "decode": "No matching DECODE record found by exact title or equivalent place/date.",
-     "tomokiyo": "No exact Cryptiana reading found.",
-     "lasry": "No exact Lasry reading found.",
-     "edition": "The HCPortal record is currently marked Not solved. Checked the live decipherment register by record ID and title and searched the exact date, name and place. No matching running reading surfaced.",
-     "literature": "HCPortal records 55 and 1487 reproduce one physical card. About three of the nine cipher rows have secure readings. The target is the remaining substantial passage."
-    },
-    "key_check": "The public record identifies no linked key that has been matched to this card. The visible symbols require transcription.",
-    "duplicates": "HCPortal records 55 and 1487 are two scans of one card, counted once. No separate Cyphersolver entry for the duplicate is known.",
-    "searches": [
-     {
-      "query": "Florence Mieler Pine Bush 31 August 1908 cipher postcard 55",
-      "result": "The HCPortal record is currently marked Not solved. Checked the live decipherment register by record ID and title and searched the exact date, name and place. No matching running reading surfaced."
-     }
-    ]
-   },
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
    "id": 5316,
    "counted": true,
    "year": 1907,
@@ -212680,178 +212448,6 @@
    "repository": "ahnob"
   },
   {
-   "id": 5488,
-   "counted": true,
-   "year": 1944,
-   "date": "7 August 1944",
-   "title": "Slovak diplomatic cipher telegram 80226/1944",
-   "correspondents": "Polyák, Slovak Foreign Ministry → Slovak legation in Bern",
-   "place": "Bratislava → Bern",
-   "region": "Central Europe",
-   "period": "1901-1950",
-   "shelfmark": "Slovenský národný archív, Bratislava, Ministerstvo zahraničných vecí, box 42, telegram 80226/1944; HCPortal 393",
-   "folio_note": "Three full lines of typewritten cipher groups follow numerical header 3100. The archival subject references a passport instruction in docket 80216/1944.",
-   "cls": "C",
-   "status": "The exact public cryptanalytic attempt has a 100-letter working transcription and no plaintext or key. Docket 80216/1944 has an archival reading of the earlier instruction, while the original 80226 points to that different instruction and has its own ciphered dispatch.",
-   "why": "Three full lines of typewritten cipher groups follow numerical header 3100. The archival subject references a passport instruction in docket 80216/1944.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 4,
-   "score_note": "The exact public cryptanalytic attempt has a 100-letter working transcription and no plaintext or key. Docket 80216/1944 has an archival reading of the earlier instruction, while the original 80226 points to that different instruction and has its own ciphered dispatch.",
-   "verify": "Check a proposed reading against the exact cipher facsimile and compare any archival counterpart.",
-   "source": "Slovak National Archives original photograph via Historic Ciphers Portal.",
-   "links": [
-    {
-     "label": "HCPortal 393",
-     "href": "https://crypto.hcportal.eu/dashboard/cryptograms/393"
-    },
-    {
-     "label": "Original cipher facsimile 393",
-     "href": "https://api.hcportal.eu/media/1094/conversions/59011655400569-large.jpg"
-    },
-    {
-     "label": "Exact published analysis",
-     "href": "https://raw.githubusercontent.com/JOPPA5/hcsolve/main/ciphers/hcp-393/SOLUTION.md"
-    },
-    {
-     "label": "Earlier related dispatch",
-     "href": "https://crypto.hcportal.eu/dashboard/cryptograms/388"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "gate": 1,
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://api.hcportal.eu/media/1094/conversions/59011655400569-large.jpg",
-     "extent": "Three full lines of typewritten cipher groups follow numerical header 3100. The archival subject references a passport instruction in docket 80216/1944.",
-     "cipher": "Three full lines of typewritten cipher groups follow numerical header 3100. The archival subject references a passport instruction in docket 80216/1944."
-    },
-    "prior_art": {
-     "decode": "The exact public cryptanalytic attempt has a 100-letter working transcription and no plaintext or key. Docket 80216/1944 has an archival reading of the earlier instruction, while the original 80226 points to that different instruction and has its own ciphered dispatch.",
-     "tomokiyo": "No matching exact running reading found by docket, sender and recipient search or in the current Cyphersolver catalogue unless noted as context.",
-     "lasry": "No matching exact running reading found by docket, sender and recipient search or in the current Cyphersolver catalogue unless noted as context.",
-     "edition": "The exact public cryptanalytic attempt has a 100-letter working transcription and no plaintext or key. Docket 80216/1944 has an archival reading of the earlier instruction, while the original 80226 points to that different instruction and has its own ciphered dispatch.",
-     "literature": "The exact public cryptanalytic attempt has a 100-letter working transcription and no plaintext or key. Docket 80216/1944 has an archival reading of the earlier instruction, while the original 80226 points to that different instruction and has its own ciphered dispatch."
-    },
-    "key_check": "No verified key found for the exact cipher body.",
-    "duplicates": "No matching exact running reading found by docket, sender and recipient search or in the current Cyphersolver catalogue unless noted as context. The exact public cryptanalytic attempt has a 100-letter working transcription and no plaintext or key. Docket 80216/1944 has an archival reading of the earlier instruction, while the original 80226 points to that different instruction and has its own ciphered dispatch.",
-    "searches": [
-     {
-      "query": "Slovak diplomatic HCPortal 393 80226/1944 Polyák, Slovak Foreign Ministry → Slovak legation in Bern plaintext",
-      "result": "The exact public cryptanalytic attempt has a 100-letter working transcription and no plaintext or key. Docket 80216/1944 has an archival reading of the earlier instruction, while the original 80226 points to that different instruction and has its own ciphered dispatch. No matching exact running reading found by docket, sender and recipient search or in the current Cyphersolver catalogue unless noted as context."
-     }
-    ]
-   },
-   "language": "Slovak",
-   "ark": "",
-   "scored": "vetted",
-   "outcome": "read (80226, short-text floor), key of 80264 rotated; prinz-ai, 17 Dec 2026 (targets/polyak80264)",
-   "known": "Issue #2527 (prinz-ai with GPT-6.3 Astra, 16 Dec 2026; contributed): the key of 80264 (HCP 411, entry 5489) with start rank 2 instead of 4 (the three rank rows are cyclic rotations, by 15, 6 and 3 places, reproduced here) reads this telegram: 'communicate my instruction No. 80216 and take back the diplomatic passport; this also deals with your No. 22'. 19 of 20 words (95.0%), one supplied letter (Ty[m]), under the short-text floor. The number 80216 is the docket named in the archive's own description (HCP 388). Re-encryption reproduces all 95 letters; 19 of 20 groups agree with the 1024 px scan. Target folder targets/polyak80264 (with 80264). JOPPA5's analysis had no key or plaintext. No page yet.",
-   "open": "The heading says Vase 21, the body ends 'vase dva dva' (22); group 5 of line 1 (VAEPS or VEEPS) on a full-size image; the write-up.",
-   "as_of": "2026-12-17",
-   "repository": "unidentified"
-  },
-  {
-   "id": 5489,
-   "counted": true,
-   "year": 1944,
-   "date": "10–11 September 1944",
-   "title": "Slovak diplomatic cipher dispatches on partisans to Bern and Stockholm, 10–11 September 1944",
-   "correspondents": "Polyák, Slovak Foreign Ministry → Slovak missions in Bern and Stockholm",
-   "place": "Bratislava → Bern and Stockholm",
-   "region": "Central Europe",
-   "period": "1901-1950",
-   "shelfmark": "Slovenský národný archív, Bratislava, Ministerstvo zahraničných vecí, box 42, telegram 80263–80264 and 80267–80268/1944; HCPortal 410, 411, 414, 415",
-   "folio_note": "Four separately numbered covers contain seven to twelve lines each of five-letter groups. The Bern headings are explicit on the manuscripts, correcting a misleading Madrid location in their catalogue descriptions. Both destination pairs share date, sender and archival topic. Counted as one correspondence case pending message-level comparison between the copies.",
-   "cls": "C",
-   "status": "All exact records display unsolved with scan-only correspondence content. The separate dockets 80265 and 80269 have archival readings on distinct subjects and routes. The public hcsolve tree and AI register do not identify exact cases for these four dockets.",
-   "why": "Four separately numbered covers contain seven to twelve lines each of five-letter groups. The Bern headings are explicit on the manuscripts, correcting a misleading Madrid location in their catalogue descriptions. Both destination pairs share date, sender and archival topic. Counted as one correspondence case pending message-level comparison between the copies.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 4,
-   "score_note": "All exact records display unsolved with scan-only correspondence content. The separate dockets 80265 and 80269 have archival readings on distinct subjects and routes. The public hcsolve tree and AI register do not identify exact cases for these four dockets.",
-   "verify": "Check a proposed reading against the exact cipher facsimile and compare any archival counterpart.",
-   "source": "Slovak National Archives original photograph via Historic Ciphers Portal.",
-   "links": [
-    {
-     "label": "HCPortal 410",
-     "href": "https://crypto.hcportal.eu/dashboard/cryptograms/410"
-    },
-    {
-     "label": "Original cipher facsimile 410",
-     "href": "https://api.hcportal.eu/media/1139/conversions/68451655400638-large.jpg"
-    },
-    {
-     "label": "HCPortal 411",
-     "href": "https://crypto.hcportal.eu/dashboard/cryptograms/411"
-    },
-    {
-     "label": "Original cipher facsimile 411",
-     "href": "https://api.hcportal.eu/media/1141/conversions/92821655400640-large.jpg"
-    },
-    {
-     "label": "HCPortal 414",
-     "href": "https://crypto.hcportal.eu/dashboard/cryptograms/414"
-    },
-    {
-     "label": "Original cipher facsimile 414",
-     "href": "https://api.hcportal.eu/media/1148/conversions/46031655400650-large.jpg"
-    },
-    {
-     "label": "HCPortal 415",
-     "href": "https://crypto.hcportal.eu/dashboard/cryptograms/415"
-    },
-    {
-     "label": "Original cipher facsimile 415",
-     "href": "https://api.hcportal.eu/media/1150/conversions/82991655400653-large.jpg"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "gate": 1,
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://api.hcportal.eu/media/1139/conversions/68451655400638-large.jpg",
-     "extent": "Four separately numbered covers contain seven to twelve lines each of five-letter groups. The Bern headings are explicit on the manuscripts, correcting a misleading Madrid location in their catalogue descriptions. Both destination pairs share date, sender and archival topic. Counted as one correspondence case pending message-level comparison between the copies.",
-     "cipher": "Four separately numbered covers contain seven to twelve lines each of five-letter groups. The Bern headings are explicit on the manuscripts, correcting a misleading Madrid location in their catalogue descriptions. Both destination pairs share date, sender and archival topic. Counted as one correspondence case pending message-level comparison between the copies."
-    },
-    "prior_art": {
-     "decode": "All exact records display unsolved with scan-only correspondence content. The separate dockets 80265 and 80269 have archival readings on distinct subjects and routes. The public hcsolve tree and AI register do not identify exact cases for these four dockets.",
-     "tomokiyo": "No matching exact running reading found by docket, sender and recipient search or in the current Cyphersolver catalogue unless noted as context.",
-     "lasry": "No matching exact running reading found by docket, sender and recipient search or in the current Cyphersolver catalogue unless noted as context.",
-     "edition": "All exact records display unsolved with scan-only correspondence content. The separate dockets 80265 and 80269 have archival readings on distinct subjects and routes. The public hcsolve tree and AI register do not identify exact cases for these four dockets.",
-     "literature": "All exact records display unsolved with scan-only correspondence content. The separate dockets 80265 and 80269 have archival readings on distinct subjects and routes. The public hcsolve tree and AI register do not identify exact cases for these four dockets."
-    },
-    "key_check": "No verified key found for the exact cipher body.",
-    "duplicates": "No matching exact running reading found by docket, sender and recipient search or in the current Cyphersolver catalogue unless noted as context. All exact records display unsolved with scan-only correspondence content. The separate dockets 80265 and 80269 have archival readings on distinct subjects and routes. The public hcsolve tree and AI register do not identify exact cases for these four dockets.",
-    "searches": [
-     {
-      "query": "Slovak diplomatic HCPortal 410 411 414 415 80263–80264 and 80267–80268/1944 Polyák, Slovak Foreign Ministry → Slovak missions in Bern and Stockholm plaintext",
-      "result": "All exact records display unsolved with scan-only correspondence content. The separate dockets 80265 and 80269 have archival readings on distinct subjects and routes. The public hcsolve tree and AI register do not identify exact cases for these four dockets. No matching exact running reading found by docket, sender and recipient search or in the current Cyphersolver catalogue unless noted as context."
-     }
-    ]
-   },
-   "language": "Slovak",
-   "ark": "",
-   "scored": "vetted",
-   "outcome": "read in part (80263, 80264) and read (80267, 80268), keys recovered from external plaintext by prinz-ai (17 Dec 2026; targets/polyak80263, polyak80264, polyak80267, polyak80268)",
-   "known": "Issue #2526 (prinz-ai with GPT-6.3 Astra, 16 Dec 2026; contributed): four keys recovered with outside plaintext (the 1943 archival draft of 75211/HCP 289 for 80263; JOPPA5's published Madrid reading of HCP 409 for 80264 and 80268; the Bern reading for 80267), three-stage columnar transpositions with an indicator group. 80263 (HCP 410, Bern) targets/polyak80263: read in part, 68 of 82 words (82.9%). 80264 (HCP 411, Bern) targets/polyak80264, one folder with 80226 because its rank rows are rotations of 80226's: read in part, 40 of 45 words (88.9%). 80267 (HCP 414, Stockholm) targets/polyak80267: read, 81 of 84 words (96.4%). 80268 (HCP 415, Stockholm) targets/polyak80268: read, 45 of 47 words (95.7%). Continuous Slovak, the Stockholm sheets being copies of the Bern messages in other words. Checked by replaying the rows (decode.py: all four outputs equal the contributor's and re-encrypt to the typed body) and by a group-by-group comparison of the typed lines with the 1024 px HCPortal photographs; the contributor's replay folder returned 404 and his solver runs were not repeated. No page yet.",
-   "open": "Single-letter repairs in 80263 (14 words) and 80264 (5 words) need a full-resolution image pass; the split of this entry into four (one key per entry), for the maintainers; the write-ups and claims reviews.",
-   "as_of": "2026-12-17",
-   "repository": "unidentified"
-  },
-  {
    "id": 5490,
    "counted": true,
    "year": 1660,
@@ -213811,76 +213407,6 @@
    "ark": "",
    "scored": "vetted",
    "repository": "rigsarkivet"
-  },
-  {
-   "id": 5504,
-   "counted": true,
-   "year": 1914,
-   "date": "May 1914 (postmark day appears 13)",
-   "title": "Cipher postcard to Mrs. Emil Langer, Vágújhely to Szelec",
-   "correspondents": "Unidentified sender → Mrs. Emil Langer",
-   "place": "Vágújhely (Nové Mesto nad Váhom) → Szelec (Selec), then Kingdom of Hungary",
-   "region": "Central Europe",
-   "period": "1901-1950",
-   "shelfmark": "István Simon postcard collection, Láng’s publication Langer Emilné titka",
-   "folio_note": "Twelve densely written lines of discrete geometric and letter-like glyphs cover the handwritten side of the card, alongside the ordinary Hungarian address. The cancellation reads Vágújhely and appears to date the card to 13 May 1914. The other face is an uninscribed photograph.",
-   "cls": "C",
-   "status": "Historian Benedek Láng published both scans from collector István Simon. The discussion includes full provisional sign transcription and frequency analysis, with no running decipherment or established key. Exact name, location and ciphertext-incipit searches uncovered no later reading.",
-   "why": "Twelve densely written lines of discrete geometric and letter-like glyphs cover the handwritten side of the card, alongside the ordinary Hungarian address. The cancellation reads Vágújhely and appears to date the card to 13 May 1914. The other face is an uninscribed photograph.",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 4,
-   "score_note": "Historian Benedek Láng published both scans from collector István Simon. The discussion includes full provisional sign transcription and frequency analysis, with no running decipherment or established key. Exact name, location and ciphertext-incipit searches uncovered no later reading.",
-   "verify": "Check the postmark date and punctuation against the original scans when transcribing the full symbol sequence.",
-   "source": "István Simon collection, published by Benedek Láng.",
-   "links": [
-    {
-     "label": "Láng publication and transcription discussion",
-     "href": "https://kripto.blog.hu/2016/07/13/langer_emilne_titka"
-    },
-    {
-     "label": "Original cipher and address facsimile",
-     "href": "https://m.blog.hu/kr/kripto/image/keplap.jpg"
-    },
-    {
-     "label": "Original illustrated face, numbered 2062",
-     "href": "https://m.blog.hu/kr/kripto/image/keplap_eleje.jpg"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "gate": 1,
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://m.blog.hu/kr/kripto/image/keplap.jpg",
-     "extent": "Twelve densely written lines of discrete geometric and letter-like glyphs cover the handwritten side of the card, alongside the ordinary Hungarian address. The cancellation reads Vágújhely and appears to date the card to 13 May 1914. The other face is an uninscribed photograph.",
-     "cipher": "Twelve densely written lines of discrete geometric and letter-like glyphs cover the handwritten side of the card, alongside the ordinary Hungarian address. The cancellation reads Vágújhely and appears to date the card to 13 May 1914. The other face is an uninscribed photograph."
-    },
-    "prior_art": {
-     "decode": "Historian Benedek Láng published both scans from collector István Simon. The discussion includes full provisional sign transcription and frequency analysis, with no running decipherment or established key. Exact name, location and ciphertext-incipit searches uncovered no later reading.",
-     "tomokiyo": "Exact title, holder, recipient, place and archive image checked against the current catalogue and Historic Ciphers Portal register. The HCP shortlist supplied no matching witness.",
-     "lasry": "Exact title, holder, recipient, place and archive image checked against the current catalogue and Historic Ciphers Portal register. The HCP shortlist supplied no matching witness.",
-     "edition": "Historian Benedek Láng published both scans from collector István Simon. The discussion includes full provisional sign transcription and frequency analysis, with no running decipherment or established key. Exact name, location and ciphertext-incipit searches uncovered no later reading.",
-     "literature": "Historian Benedek Láng published both scans from collector István Simon. The discussion includes full provisional sign transcription and frequency analysis, with no running decipherment or established key. Exact name, location and ciphertext-incipit searches uncovered no later reading."
-    },
-    "key_check": "No key found. The reported symbol inventory has not yielded a reading.",
-    "duplicates": "Exact title, holder, recipient, place and archive image checked against the current catalogue and Historic Ciphers Portal register. The HCP shortlist supplied no matching witness.",
-    "searches": [
-     {
-      "query": "Langer Emilné Szelec Vágújhely cipher postcard Benedek Láng decipherment",
-      "result": "Historian Benedek Láng published both scans from collector István Simon. The discussion includes full provisional sign transcription and frequency analysis, with no running decipherment or established key. Exact name, location and ciphertext-incipit searches uncovered no later reading. Exact title, holder, recipient, place and archive image checked against the current catalogue and Historic Ciphers Portal register. The HCP shortlist supplied no matching witness."
-     }
-    ]
-   },
-   "language": "Hungarian",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
   },
   {
    "id": 5505,
@@ -286823,144 +286349,6 @@
    "repository": "unidentified"
   },
   {
-   "id": 6722,
-   "counted": true,
-   "title": "Viktor Kopp to Georgy Chicherin, cipher radiogram 785, 18 December 1920",
-   "date": "1920-12-18",
-   "year": 1920,
-   "period": "1901-1950",
-   "region": "Germany",
-   "correspondents": "Viktor Kopp → Georgy Chicherin",
-   "place": "Berlin → Moscow",
-   "language": "Russian expected, with multilingual radio headings",
-   "shelfmark": "CAW-WBH I.301.8.660, part 6, PDF p. 29, Berlin dispatch 785",
-   "folio_note": "PDF pp. 29, lower–30, upper. Berlin relay 275, station 5385. Lower numeric cipher begins below the separate SALAMBO intercept. Kopp signs at the end of the next sheet before another heading.",
-   "cls": "B",
-   "status": "Cipher body and routing details visually verified. No exact reading located in the sources checked.",
-   "why": "Signed and dated dispatch with an identifiable cipher body and documented relay or original serial.",
-   "importance": 3,
-   "solvability": 2,
-   "difficulty": 4,
-   "score_note": "A substantial cipher body and the original radio identifiers support comparison with parallel intercepts.",
-   "verify": "PDF pp. 29, lower–30, upper. Berlin relay 275, station 5385. Lower numeric cipher begins below the separate SALAMBO intercept. Kopp signs at the end of the next sheet before another heading. Locate DOCHIM and the groups 32012 13027 33097 98339.",
-   "source": "Central Military Archive, Military Historical Bureau, Warsaw. NDWP Division II radio intercept files.",
-   "links": [
-    {
-     "label": "CAW-WBH scan, exact dispatch page",
-     "href": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=29"
-    },
-    {
-     "label": "Soviet–German diplomatic documents",
-     "href": "https://docs.historyrussia.org/ru/indexes/values/427617"
-    },
-    {
-     "label": "Kopp’s reports to Chicherin, Nowak",
-     "href": "https://rcin.org.pl/ihpan/Content/248163/WA303_284923_A453-SzDR-60-3-SI_Nowak.pdf"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "Codex",
-    "seen": {
-     "kind": "scan",
-     "where": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=29",
-     "extent": "PDF pp. 29, lower–30, upper. Berlin relay 275, station 5385. Lower numeric cipher begins below the separate SALAMBO intercept. Kopp signs at the end of the next sheet before another heading.",
-     "cipher": "DOCHIM. Identifying groups 32012 13027 33097 98339."
-    },
-    "prior_art": {
-     "decode": "Checked catalogue and DECODE references for the route, serial and cipher groups. No exact matching transcription or solution identified.",
-     "tomokiyo": "Checked indexed historical cipher leads by parties, range, and cipher label. No exact dispatch reading identified.",
-     "lasry": "No exact match under this diplomatic route and dated dispatch in the project's prior-art checks.",
-     "edition": "Checked Soviet diplomatic volume III (https://dvp.sssr.su/III.pdf) and the Soviet–German documentary index (https://docs.historyrussia.org/ru/indexes/values/427617) for these parties, dates, and serials. No exact reading found.",
-     "literature": "Checked Nowak's study of Kopp’s reports (https://rcin.org.pl/ihpan/Content/248163/WA303_284923_A453-SzDR-60-3-SI_Nowak.pdf) and the project’s separate 1921 American intercept case #669. This is a 1920 dispatch with its own serial and body."
-    },
-    "key_check": "The intercept and comparison sources give no working key or reading for this body.",
-    "duplicates": "Compared the exact date, serial or relay 785 and groups 32012 13027 33097 98339 against the local catalogue and intake. Combined numbered continuation scans and distinguished separately headed bodies on the same page.",
-    "checks": [
-     {
-      "query": "Viktor Kopp → Georgy Chicherin, 18 December 1920, 785 32012 13027 33097 98339",
-      "result": "No exact plaintext or matching catalogue body found."
-     }
-    ],
-    "verdict": "open"
-   },
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
-   "id": 6723,
-   "counted": true,
-   "title": "Viktor Kopp to Georgy Chicherin, cipher radiogram 786, 18 December 1920",
-   "date": "1920-12-18",
-   "year": 1920,
-   "period": "1901-1950",
-   "region": "Germany",
-   "correspondents": "Viktor Kopp → Georgy Chicherin",
-   "place": "Berlin → Moscow",
-   "language": "Russian expected, with multilingual radio headings",
-   "shelfmark": "CAW-WBH I.301.8.660, part 6, PDF p. 30, Berlin dispatch 786",
-   "folio_note": "PDF pp. 30, lower–31. Berlin relay 276, station 5385. This explicitly headed DOCHIM dispatch begins below the no. 785 closing and finishes in the typed portion of p. 31.",
-   "cls": "B",
-   "status": "Cipher body and routing details visually verified. No exact reading located in the sources checked.",
-   "why": "Signed and dated dispatch with an identifiable cipher body and documented relay or original serial.",
-   "importance": 3,
-   "solvability": 2,
-   "difficulty": 4,
-   "score_note": "A substantial cipher body and the original radio identifiers support comparison with parallel intercepts.",
-   "verify": "PDF pp. 30, lower–31. Berlin relay 276, station 5385. This explicitly headed DOCHIM dispatch begins below the no. 785 closing and finishes in the typed portion of p. 31. Locate DOCHIM and the groups 44358 20345 76636.",
-   "source": "Central Military Archive, Military Historical Bureau, Warsaw. NDWP Division II radio intercept files.",
-   "links": [
-    {
-     "label": "CAW-WBH scan, exact dispatch page",
-     "href": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=30"
-    },
-    {
-     "label": "Soviet–German diplomatic documents",
-     "href": "https://docs.historyrussia.org/ru/indexes/values/427617"
-    },
-    {
-     "label": "Kopp’s reports to Chicherin, Nowak",
-     "href": "https://rcin.org.pl/ihpan/Content/248163/WA303_284923_A453-SzDR-60-3-SI_Nowak.pdf"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "Codex",
-    "seen": {
-     "kind": "scan",
-     "where": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=30",
-     "extent": "PDF pp. 30, lower–31. Berlin relay 276, station 5385. This explicitly headed DOCHIM dispatch begins below the no. 785 closing and finishes in the typed portion of p. 31.",
-     "cipher": "DOCHIM. Identifying groups 44358 20345 76636."
-    },
-    "prior_art": {
-     "decode": "Checked catalogue and DECODE references for the route, serial and cipher groups. No exact matching transcription or solution identified.",
-     "tomokiyo": "Checked indexed historical cipher leads by parties, range, and cipher label. No exact dispatch reading identified.",
-     "lasry": "No exact match under this diplomatic route and dated dispatch in the project's prior-art checks.",
-     "edition": "Checked Soviet diplomatic volume III (https://dvp.sssr.su/III.pdf) and the Soviet–German documentary index (https://docs.historyrussia.org/ru/indexes/values/427617) for these parties, dates, and serials. No exact reading found.",
-     "literature": "Checked Nowak's study of Kopp’s reports (https://rcin.org.pl/ihpan/Content/248163/WA303_284923_A453-SzDR-60-3-SI_Nowak.pdf) and the project’s separate 1921 American intercept case #669. This is a 1920 dispatch with its own serial and body."
-    },
-    "key_check": "The intercept and comparison sources give no working key or reading for this body.",
-    "duplicates": "Compared the exact date, serial or relay 786 and groups 44358 20345 76636 against the local catalogue and intake. Combined numbered continuation scans and distinguished separately headed bodies on the same page.",
-    "checks": [
-     {
-      "query": "Viktor Kopp → Georgy Chicherin, 18 December 1920, 786 44358 20345 76636",
-      "result": "No exact plaintext or matching catalogue body found."
-     }
-    ],
-    "verdict": "open"
-   },
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
    "id": 6724,
    "counted": true,
    "title": "Viktor Kopp to Georgy Chicherin, cipher radiogram 726, 13 December 1920",
@@ -290055,7 +289443,11 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "outcome": "attempted, open",
+   "known": "targets/djim1921 (djim1921.html): worked in the DJIM table; the 29-column order failed its forecast at 1/10 and interference left gaps: decoded, not read, not counted.",
+   "open": "The whole wire: the column order and the gaps left by interference.",
+   "as_of": "2026-12-17"
   },
   {
    "id": 6769,
@@ -296154,7 +295546,11 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "outcome": "attempted, open",
+   "known": "targets/djim1921 (djim1921.html): the DJIM table, recovered from the ciphertext alone, applied at a 21-column order gives 29 of 58 estimated words letter for letter (visas for specialists, courier baggage, horses proposed), but too many connections rest on guesses: decoded, not read, not counted. Clear closing Brodowski.",
+   "open": "The reading of the whole wire: short fields 100, 109, 110 and the repeated 10143 (illegible), unassigned signs and a conjectural name; no second reception.",
+   "as_of": "2026-12-17"
   },
   {
    "id": 6857,
@@ -297299,87 +296695,6 @@
     "searches": [
      {
       "query": "Georgy Chicherin to Viktor Kopp, PALLADA radiogram 3037 7 February 1921 07996 44132 51443 80518 24318",
-      "result": "No prior catalogue case or public reading identified in the checked sources."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
-   "id": 6872,
-   "counted": true,
-   "year": 1921,
-   "date": "7 February 1921",
-   "title": "Georgy Chicherin to Stefan Brodovsky, DJIN radiogram 3064",
-   "correspondents": "Georgy Chicherin → Stefan Brodovsky",
-   "place": "Moscow → Berlin",
-   "language": "Russian likely, with clear transit headings",
-   "region": "Central Europe",
-   "period": "1901-1950",
-   "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.663, part 2, Georgy Chicherin to Stefan Brodovsky, DJIN radiogram 3064",
-   "source": "Polish Military Historical Bureau, Central Military Archive",
-   "folio_note": "PDF pp. 78, 79. Toruń 948 leaves 216–217, lower p. 78 beginning Moscow relay 37 with Berlin routing no. 757; p. 79 closes 3064 from Chicherin.",
-   "cls": "C",
-   "importance": 3,
-   "solvability": 2,
-   "difficulty": 4,
-   "access": "image",
-   "needs_archive_scan": "no",
-   "seen": "image",
-   "status": "Open as far as checked. The contemporary intercept preserves the enciphered body.",
-   "why": "The original listening copy has DJIN with cipher groups 10340 33041 63224 14914 21492. The visible cipher segment contains multiple lines of numerical groups. The cipher body survives without a reading on its inspected witnesses.",
-   "verify": "Collate parallel radio witnesses and check government files or intercept translations for the exact dispatch.",
-   "links": [
-    {
-     "label": "WBH original scan, part 2 PDF p. 78",
-     "href": "https://web.archive.org/web/20200706011032id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_663_2.pdf#page=78"
-    },
-    {
-     "label": "WBH original scan, part 2 PDF p. 79",
-     "href": "https://web.archive.org/web/20200706011032id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_663_2.pdf#page=79"
-    },
-    {
-     "label": "Grajek, Documents of Polish-Soviet War Codebreaking, §4.18",
-     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=5"
-    },
-    {
-     "label": "Documents of Soviet Foreign Policy, volume III",
-     "href": "https://docs.historyrussia.org/ru/nodes/278557-dokumenty-vneshney-politiki-sssr-t-iii-1-iyulya-1920-g-18-marta-1921-g"
-    },
-    {
-     "label": "Moscow–Berlin, 1920–1933, published source edition",
-     "href": "https://militera.org/books/pdf/docs/sb_moskva-berlin1.pdf"
-    },
-    {
-     "label": "Soviet–German diplomatic documents, 1919–1922",
-     "href": "https://www.docs.historyrussia.org/ru/indexes/values/427617?page=3&view=list"
-    }
-   ],
-   "score_note": "The surviving cipher body and exact radio or diplomatic identifiers support direct comparison with alternate witnesses.",
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://web.archive.org/web/20200706011032id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_663_2.pdf#page=78",
-     "extent": "Toruń 948 leaves 216–217, lower p. 78 beginning Moscow relay 37 with Berlin routing no. 757; p. 79 closes 3064 from Chicherin.",
-     "cipher": "The original listening copy has DJIN with cipher groups 10340 33041 63224 14914 21492. The visible cipher segment contains multiple lines of numerical groups. The cipher body survives without a reading on its inspected witnesses."
-    },
-    "prior_art": {
-     "edition": "Compared dated dispatch and relay serials with Documents of Soviet Foreign Policy III, Moscow–Berlin 1920–1933, and the 1971 Soviet–German relations collection. Targeted searches returned nearby material without an exact cleartext.",
-     "literature": "Grajek §4.18 provides archive context. Searches of historical Polish and Russian cryptologic literature located no matching read.",
-     "decode": "Searches by exact date, participants and code label did not locate a matching indexed DECODE item.",
-     "tomokiyo": "Targeted Cryptiana searches surfaced no matching work on the exact dispatch.",
-     "lasry": "Targeted searches for a Lasry reading by route and group anchor located none."
-    },
-    "key_check": "No applicable populated key or parallel reading was identified for the exact message.",
-    "duplicates": "Compared route, original and radio serials, and group sequences against adjacent contemporary witnesses and project research. Repeat and continuation sheets are grouped. This dispatch is dated before the start of the US interception run grouped in project case 669, in March 1921.",
-    "searches": [
-     {
-      "query": "Georgy Chicherin to Stefan Brodovsky, DJIN radiogram 3064 7 February 1921 10340 33041 63224 14914 21492",
       "result": "No prior catalogue case or public reading identified in the checked sources."
      }
     ]
@@ -314202,77 +313517,6 @@
    "known": "Values for most groups proposed by Jason Yao (issue #2182, 14 Dec 2026), with strict shares of 56.7-81.8% by his count; not adopted here (files in targets/qing1909t331/yao_2026-12-14).",
    "open": "Scan check of 13 slip groups; 7831/7071 = Ma/Fei against our Item 139 values (mouth radical).",
    "as_of": "2026-12-14"
-  },
-  {
-   "id": 7159,
-   "counted": true,
-   "year": 1903,
-   "language": "German (clear closing); ciphertext numerical",
-   "region": "Central Europe",
-   "period": "1901-1950",
-   "cls": "B",
-   "status": "A strong partial reading has been reported. The faint continuation and signature remain unresolved.",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 3,
-   "source": "Wien Museum, Online Collection, postcard inventory 304524. Digitized on both sides by the Bonartes postcard project.",
-   "date": "1903-06-13",
-   "title": "Numerical Dorotheum postcard from Vienna to Sophie Halbgebauer in Bärn",
-   "correspondents": "Uncertain sender, signature possibly Ella → Sophie Halbgebauer",
-   "place": "Vienna → Bärn (Moravský Beroun), Moravia",
-   "shelfmark": "Wien Museum 304524, online object 2812336, Dorotheum in Wien, Kaiser Franz Josef-Saal.",
-   "folio_note": "The original face bears more than a hundred handwritten digits, divided by dashes, with numerous handwritten x marks above selected positions. The text wraps the right, top and left margins and ends with a clear Mit Gruß closing. The verso shows the addressee and a 13 June 1903 Bärn receiving postmark.",
-   "why": "A substantial example of private numerical postcard correspondence from Habsburg Vienna to Moravia.",
-   "score_note": "Focus on the faint continuation and signature. Preserve the supra-digit X marks when transcribing.",
-   "verify": "Both faces were visually inspected. Bonartes discusses the ciphertext format. Crackciphers problem 228 reports a strong partial reading, with the faint continuation and signature still unresolved; its full write-up is pending.",
-   "links": [
-    {
-     "label": "Cipher on original recto",
-     "href": "https://postkarten.bonartes.org/tl_files/Postkarten_des_Monats/PKdM_ab2022/PKdM_2024.11.29_%23125_Nussbaumer_Doppelt-chiffriert_r.jpg"
-    },
-    {
-     "label": "Address and date on original verso",
-     "href": "https://postkarten.bonartes.org/tl_files/Postkarten_des_Monats/PKdM_ab2022/PKdM_2024.11.29_%23125_Nussbaumer_Doppelt-chiffriert_v.jpg"
-    },
-    {
-     "label": "Wien Museum catalogue",
-     "href": "https://sammlung.wienmuseum.at/en/object/2812336-1-dorotheergasse-17-dorotheum-kaiser-franz-josef-saal-ansichtskarte/"
-    },
-    {
-     "label": "Bonartes specialist study",
-     "href": "https://postkarten.bonartes.org/index.php/herausgegriffen-detail/Doppelt-chiffriert.html"
-    },
-    {
-     "label": "Reported partial reading, problem 228",
-     "href": "https://crackciphers.com/problem/228"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "Codex archival research",
-    "seen": {
-     "kind": "scan",
-     "where": "https://postkarten.bonartes.org/tl_files/Postkarten_des_Monats/PKdM_ab2022/PKdM_2024.11.29_%23125_Nussbaumer_Doppelt-chiffriert_r.jpg",
-     "extent": "Full recto and verso inspected; substantial numeric writing along three margins of the recto.",
-     "cipher": "Handwritten dash-delimited digit sequences with X marks over selected digits."
-    },
-    "prior_art": {
-     "decode": "No matching Wien Museum inventory number or recipient found in the catalogue and linked DECODE records.",
-     "tomokiyo": "Exact item and recipient searches found no match in Cryptiana.",
-     "lasry": "Exact item and recipient searches found no matching published Lasry solution.",
-     "edition": "Wien Museum documents secret writing; Martina Nußbaumer’s Bonartes article reproduces both sides and leaves the numerical text unresolved.",
-     "literature": "Both faces were visually inspected. Bonartes discusses the ciphertext format. Crackciphers problem 228 reports a strong partial reading, with the faint continuation and signature still unresolved; its full write-up is pending."
-    },
-    "key_check": "Neither side has a key or interlinear reading. Bonartes discusses the postage stamp separately and gives no applicable key for the handwritten numerals.",
-    "duplicates": "Checked inventory 304524, online object 2812336, and recipient Sophie Halbgebauer against catalogue and leads; no match.",
-    "verdict": "open"
-   },
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
   },
   {
    "id": 7160,
@@ -449943,7 +449187,11 @@
     ]
    },
    "repository": "print",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "attempted, open",
+   "known": "targets/djim1921 (djim1921.html): the DJIM table applied at a 26-column order gives 6 of 89 estimated words; all connected sense (Rhine occupation, Ruhr) is conjectural: decoded, not read, not counted.",
+   "open": "The whole wire: damaged opening, broken sequence and lost columns at the end (illegible); unassigned signs; no secure signature.",
+   "as_of": "2026-12-17"
   },
   {
    "id": 9127,
@@ -474794,102 +474042,6 @@
      }
     ]
    },
-   "repository": "unidentified",
-   "scored": "vetted"
-  },
-  {
-   "id": 10609,
-   "counted": true,
-   "year": 1874,
-   "date": "1874-05-07",
-   "title": "The Times, KATE to FRANK personal notice, 1874-05-07",
-   "correspondents": "Unidentified correspondents (KATE to FRANK, printed heading as read by the contributor; the corpus OCR has LATE)",
-   "place": "London, England (publication)",
-   "language": "English context",
-   "region": "United Kingdom",
-   "period": "1801-1900",
-   "shelfmark": "The Times (London), 7 May 1874, issue 27996, p. 1, personal notices, KATE to FRANK",
-   "folio_note": "Newspapers/0FFO-1874-MAY07-001.txt, lines 7–9, OCR markers Zthnaf and gwihwh.",
-   "cls": "C",
-   "status": "Three lines follow a farewell in clear text. The address ends at the dash before the isolated S. Broken words at both line endings and the uncertain first initial need checking. The machine transcription preserves no explicit reading in this span. The dated searches and checked literature indexes yielded no matching solution for Zthnaf and gwihwh. The original issue and Palmer anthology still need comparison.",
-   "why": "No matching register or issue entry located for Zthnaf or gwihwh. Three lines follow a farewell in clear text. The address ends at the dash before the isolated S. Broken words at both line endings and the uncertain first initial need checking.",
-   "importance": 2,
-   "solvability": 2,
-   "difficulty": 3,
-   "score_note": "The original spelling and line divisions could affect any proposed reading.",
-   "verify": "Check the print image for misread letters and line breaks. Look for replies and repetitions under the same heading.",
-   "source": "The Times (London), 1874-05-07, personal notices, LATE to FRANK, Ciphers of The Times, Agony Column corpus",
-   "links": [
-    {
-     "label": "Agony Column corpus, ZIP",
-     "href": "https://github.com/libraryponders/ciphersofthetimes/blob/main/corpora/Newspapers.zip?raw=true"
-    },
-    {
-     "label": "Corpus description",
-     "href": "https://libraryponders.github.io/resources.html"
-    }
-   ],
-   "seen": "transcription",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-13",
-    "by": "dbourdeau with Codex (GPT-6)",
-    "verdict": "open",
-    "seen": {
-     "kind": "transcription",
-     "where": "https://github.com/libraryponders/ciphersofthetimes/blob/main/corpora/Newspapers.zip?raw=true",
-     "extent": "Newspapers/0FFO-1874-MAY07-001.txt, lines 7–9, OCR markers Zthnaf and gwihwh.",
-     "cipher": "Three lines follow a farewell in clear text. The address ends at the dash before the isolated S. Broken words at both line endings and the uncertain first initial need checking. The machine transcription preserves no explicit reading in this span."
-    },
-    "prior_art": {
-     "decode": "No matching DECODE, HCPortal or Cryptoole item for Zthnaf gwihwh.",
-     "tomokiyo": "No Cryptiana correspondence found for Zthnaf gwihwh.",
-     "lasry": "No Lasry key match located for Zthnaf gwihwh.",
-     "edition": "Inspected the Gale-derived Agony Column transcription in Ciphers of The Times, Newspapers/0FFO-1874-MAY07-001.txt, lines 7–9, OCR markers Zthnaf and gwihwh. Three lines follow a farewell in clear text. The address ends at the dash before the isolated S. Broken words at both line endings and the uncertain first initial need checking.",
-     "literature": "The dated searches and checked literature indexes yielded no matching solution for Zthnaf and gwihwh. The original issue and Palmer anthology still need comparison."
-    },
-    "key_check": "No working key for Zthnaf found in the notice or in the checked key indexes. A personal heading alone cannot establish the system.",
-    "duplicates": "No matching register or issue entry located for Zthnaf or gwihwh. Three lines follow a farewell in clear text. The address ends at the dash before the isolated S. Broken words at both line endings and the uncertain first initial need checking.",
-    "searches": [
-     {
-      "query": "The Times (London), 1874-05-07, personal notices, LATE to FRANK",
-      "result": "Three lines follow a farewell in clear text. The address ends at the dash before the isolated S. Broken words at both line endings and the uncertain first initial need checking. The machine transcription preserves no explicit reading in this span."
-     },
-     {
-      "query": "DECODE, HCPortal and Cryptoole | Zthnaf gwihwh",
-      "result": "No matching DECODE, HCPortal or Cryptoole item for Zthnaf gwihwh."
-     },
-     {
-      "query": "Cryptiana and Lasry | Zthnaf gwihwh",
-      "result": "No Cryptiana correspondence found for Zthnaf gwihwh. No Lasry key match located for Zthnaf gwihwh."
-     },
-     {
-      "query": "Newspapers/0FFO-1874-MAY07-001.txt, lines 7–9, OCR markers Zthnaf and gwihwh.",
-      "result": "Inspected the Gale-derived Agony Column transcription in Ciphers of The Times, Newspapers/0FFO-1874-MAY07-001.txt, lines 7–9, OCR markers Zthnaf and gwihwh. Three lines follow a farewell in clear text. The address ends at the dash before the isolated S. Broken words at both line endings and the uncertain first initial need checking."
-     },
-     {
-      "query": "Registers and issues | Zthnaf gwihwh",
-      "result": "No matching register or issue entry located for Zthnaf or gwihwh. Three lines follow a farewell in clear text. The address ends at the dash before the isolated S. Broken words at both line endings and the uncertain first initial need checking."
-     },
-     {
-      "query": "\"Zthnaf\" \"qitwun\" Times 1874 ciphertext decryption",
-      "result": "No matching published reading located for LATE to FRANK on 1874-05-07."
-     },
-     {
-      "query": "\"7 May 1874\" \"to Frank\" London Times personal cipher key Gaffney",
-      "result": "No matching published reading located for LATE to FRANK on 1874-05-07."
-     },
-     {
-      "query": "\"Kate to Frank\" coded advertisements 1874 agony columns plaintext cryptogram",
-      "result": "No matching published reading located for LATE to FRANK on 1874-05-07."
-     }
-    ]
-   },
-   "outcome": "read in part, key recovered from ciphertext-only by Bex (17 Dec 2026, targets/times1874kate/)",
-   "known": "Issue #2564 (Bex, bexisbored, with Claude and ChatGPT, 16 Dec 2026; contributed): the heading is KATE, not LATE, and the notice has a fourth line the corpus OCR lost, both read from the print by the contributor (image not seen here: the Times Digital Archive is gated). Vigenere, key KIDNABUDJA, restarted at each sentence; no nulls. Replayed here (targets/times1874kate/decode.py): 125 of 131 letters equal the proposed English, six single letters differ; 'I wrote you to Pump Court. Want very much to see you. Please write to twenty Sth Molton St. Letter will be quite safe. You may trust my discretion. Give me some address.' 27 of 33 words = 81.8%, read in part (the short-text floor allows 2 holes under 40 words). The restart rule is testable only after the fourth sentence (21 letters), where it is needed. The contributor's context (Pump Court, 20 South Molton Street, four Franks, no other notice of 1860-79 with this key) is not checked. No page yet.",
-   "open": "The Times print (heading KATE, line 4, the six repaired letters); the contributor's position-by-position CSV (not linked in the issue); Palmer 2005 not compared; the context claims; the write-up.",
-   "as_of": "2026-12-17",
    "repository": "unidentified",
    "scored": "vetted"
   },

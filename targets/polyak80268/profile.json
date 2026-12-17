@@ -113,9 +113,20 @@
    ],
    "what": "PR review (an AI agent): key.tsv and decode.py written from the issue text; decode.py gives the contributor's literal output for every sheet of this folder and the output encrypts back to the typed body letter for letter; word counts recomputed from the bracketed Slovak lines and equal to the contributor's; group-by-group comparison of the typed lines with the 1024 px HCPortal photographs (HCP 415). The contributor's replay folder returned 404; his solver runs were not repeated; the repaired single letters are not resolvable at 1024 px.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "transcription",
+   "what": "Write-up (an AI agent): the HCPortal original photograph of HCP 415 (3024 x 4032 px) read line by line against transcription.txt; all 57 groups agree. ZLCOO (decryption position 169) has a c with a gap, unlike the closed o beside it; OLNGS (position 274) a g with a smudged second stroke. Both stay holes; no change.",
+   "result": "worked"
   }
  ],
- "outcome": {"validation": {"date": "2026-12-16", "verdict": "not applicable", "notes": "a transposition: the plaintext letters are only moved, so there is no token-to-reading key whose n-gram score can be tested against random or refitted keys; the check is that the rows re-encrypt the typed body exactly (decode.py)"}, 
+ "outcome": {
+  "validation": {
+   "date": "2026-12-16",
+   "verdict": "not applicable",
+   "notes": "a transposition: the plaintext letters are only moved, so there is no token-to-reading key whose n-gram score can be tested against random or refitted keys; the check is that the rows re-encrypt the typed body exactly (decode.py)"
+  },
   "method": "key recovered based on plaintext from external sources",
   "method_basis": "Key recovered with a shortened trial from JOPPA5's published Madrid reading of HCP 409; contributor's account, his solver not run here.",
   "contribution": [
@@ -177,9 +188,9 @@
   ],
   "gaps": [
    {
-    "item": "80268/1944: 2 words with a supplied letter (sl[o]v., dokon[č]uje): 45 of 47 words = 95.7%, above the bar; scattered type confusions, not a gap in the key",
-    "blocker": "workable",
-    "detail": "full-resolution image pass on the HCPortal original of HCP 415; not needed for the read bar"
+    "item": "80268/1944: 2 words with a supplied letter (sl[o]v., dokon[č]uje): 45 of 47 words = 95.7%, above the bar; a c and a g with a smudged stroke on the sheet, seen at full resolution",
+    "blocker": "needs-physical-access",
+    "detail": "only the paper or a clear draft in the Slovak National Archives could settle them"
    }
   ],
   "notes": "Read: 45 of 47 words (95.7%, 2 holes, single supplied letters); scan compared on all 57 groups at 1024 px."
