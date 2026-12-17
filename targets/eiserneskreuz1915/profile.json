@@ -243,6 +243,13 @@
         "role": "solution",
         "date": "2026-12-15",
         "note": "Column searches, readings from the literal output, translations and controls with OpenAI Codex and internal review by Claude Opus 5.5. The modern decryption of 3131 is Vincent Johansson’s."
+      },
+      {
+        "who": "johansson",
+        "role": "prior solution",
+        "date": "2026-12",
+        "note": "Modern decryption of 3131 (single transposition, two R ranks exchanged) on ww1ciphers.com; found on 16 December 2026, after the 15-column route had been found here. Priority unknown (the page gives a month without a day).",
+        "source": "https://www.ww1ciphers.com/message/shd-1k686-134-19150305-ma-v-pa-1500-double-transposition"
       }
     ],
     "texts": [
@@ -251,6 +258,7 @@
         "label": "Catalogue 3133, NA to SA, 11 March 1915, 14:17",
         "language": "de",
         "state": "read in part",
+        "reading_review": {"grade": "B", "by": "PR review of #2476 (AI agent, for the maintainers); not a person", "date": "2026-12-17", "note": "Key output WETTERXFAMOSXSGHADEXDASSXIGH... reads as German: Wetter famos, Schade (G for C), dass ich (G for C); keinen and Ansonsten need one to two marked repairs; the first element before BRUDER and the last two groups stay open. A short but coherent sentence; every repair is bracketed."},
         "transcription": "https://github.com/dbourdeau/cyphersolver/blob/1d04850420865d9402980f4f7ee578838af09797/research/ww1ciphers_full_cases/cases.jsonl#L19",
         "decryption": "texts/3133_decryption.txt",
         "reading": "texts/3133_reading.md",
@@ -281,6 +289,7 @@
         "label": "Catalogue 3131, PA to MA, 5 March 1915, 15:00",
         "language": "de",
         "state": "read in part",
+        "reading_review": {"grade": "B", "by": "PR review of #2476 (AI agent, for the maintainers); not a person", "date": "2026-12-17", "note": "Key output GEGNERISOHENASSERFLUGZEUGEUNDUELERSEEBOOTEINDINLUEFTENBEIXHADORL... reads as one German sentence (hostile seaplanes and submarines in the air near Hadorl, reported) after five bracketed repairs; HADORL, LT and Q are left unexpanded. Matches Johansson's published decryption."},
         "transcription": "https://github.com/dbourdeau/cyphersolver/blob/1d04850420865d9402980f4f7ee578838af09797/research/ww1ciphers_full_cases/cases.jsonl#L29",
         "decryption": "texts/3131_decryption.txt",
         "reading": "texts/3131_reading.md",
