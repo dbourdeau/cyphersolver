@@ -20,12 +20,17 @@ The lane's control, rerun by the review: with the key, 87 of the 114 decoded let
 
 An OpenAI GPT-6.2 Sol review re-read the disputed signs on the full IIIF image: `k 4 8 8 2`, `d 2 8 7 2 5 7 5 h 9 z 5 g` and the last line `G 9 5 0 u n [d?] / K 5 [overwritten] 1 d 4 6 f`. The 8s of *komme* and the 7s of *neun* settle the order of m and n.
 
+Second reader, 14 Dec 2026 (issue 2341): Brice Dudout, a maintainer, with Claude Opus 5.5 drafting, made a blind transcription of lines 1-4 from the public image, decoded it with the published key and compared: the plaintext and all nine key values agree. Lines 5-9 were not checked. Its three remarks are in "Transcription doubts" (none changes the plaintext). It counts 51 signs in lines 1-4 where `transcription.txt` has 54 tokens (15 + 13 + 13 + 13, counted here); which three were left out was asked, with no effect on the result. Credited as a verification; not counted as independent verification, as the reader is a maintainer.
+
 ## Transcription doubts
 
 - 7(?) in line 8 - read: 7 (n of nebst); checked: image, decode; the stroke is faint; nebst is certain from the other signs.
 - f(?) in line 9 - read: f (Adolf); checked: image, decode; the last stroke runs into the edge.
 - [d?] at the end of line 8 - read: not legible; checked: image (review), decode; the sign is cut off at the edge of the museum's image; the word is und.
 - {[..]} after Ku in line 9 - read: not legible; checked: image, decode; written over; the word is Kuß.
+- d at the end of line 1 - read: d (Lud|wigsburg); checked: image, decode (a second reader, an AI drafting for Brice Dudout, 14 Dec 2026, issue 2341; not re-checked against the image here); cut by the card's wavy edge, an upright stroke with a small mark; 1 (a) by shape, but "luda" is not a word.
+- s, 4th sign of line 2 - read: s; checked: image, decode (the same second reader); an open looped glyph, digit 0 (s) or a Kurrent s; s either way, as key 0 = s.
+- ch (line 1) and g (line 2) - read: as transcribed; checked: image, decode (the same second reader); nearly the same descender, told apart by the word only.
 
 ## Remaining gaps
 

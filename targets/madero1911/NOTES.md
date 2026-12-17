@@ -1,10 +1,10 @@
-# madero1911 - Madero-era telegrams of May-July 1911 in the key sheets of CMXV.16.1557.1 (catalogue 7102, 7103; 7104, 7107, 7108)
+# madero1911 - Madero-era telegrams of May-July 1911 in the key sheets of CMXV.16.1557.1 (catalogue 7102, 7103; 7104, 7107, 7108; 4442)
 
-Status: in progress (round-32 review, 9 Dec 2026). 13 read of 22 total cipher words (7102: 5 of 5; 7103: 8 of 17). The
-pre-registered measure on the contributor's lot FAILED and the pieces were chosen after it; the 7103 gaps can still be
-worked on the image, which this session could not open (proxy), so this is not written up yet.
+Status: in progress (round-32 review, 9 Dec 2026). 32 read of 43 total cipher words (7102: 5 of 5; 7103: 27 of 38, sheet 1 10 of 17 after its image check of 14 Dec 2026, 8 of 17 before; sheet 2 17 of 21). The
+pre-registered measure on the contributor's lot FAILED and the pieces were chosen after it; on 14 Dec 2026 the contributor
+checked the faulty letters of 7103 on the image (section "Image check of 7103" below); its second sheet was transcribed, measured (pre-registered, not validated: too short) and read on 14 Dec 2026 (section "Sheet 2 of 7103" below).
 13 Dec 2026: a second contributor folder (`contributor_yoon_7104_7107_7108`, issue #2196) adds 7107 (read, five letters
-supplied) and partial readings of 7104 and 7108 with sheet v19; see its section below. The whole target stays in progress.
+supplied) and partial readings of 7104 and 7108 with sheet v19; see its section below. The whole target stays in progress. 17 Dec 2026: the printed excerpt of catalogue 4442 (Sirión Sarabia to Madero, 8 Oct 1911, issue #2530) is read in the v19 sheet by the short-text floor (section "Catalogue 4442" below), outside these counts.
 
 Contributed by Brice Dudout (PR #1654, 9 Dec 2026), with AI agents (Claude Opus for two transcription passes, Claude Sonnet
 for arbitration, protocol, measure and reading). No human palaeographer checked the transcriptions.
@@ -44,7 +44,8 @@ method: read after matching with key from external sources (a sheet in another a
 - **7103**: "Número 4 encarga **Barra** ponga su conocimiento **plan {elecciones}** al recibirse **[ejecutivo]** presentará
   **congreso {iniciativa}** de **convocatoria {tres}** meses después **[expídase] [mínimo] [legal]** cinco **noviembre
   primarias dos** semanas después **secundarias** revisión etc quince **[diciembre] [declaración]** acepta a Hernández."
-  An election calendar. 8 read of 17 cipher words.
+  An election calendar. 8 read of 17 cipher words (reading of 9 Dec 2026, before the image check; see "Image check of
+  7103" below for the current reading, 10 of 17).
 
 ## Checked in the round-32 review (9 Dec 2026)
 
@@ -94,11 +95,68 @@ translations, the contributor's script (`reproduce.py`, run here: it prints ever
 - Transcriptions not compared with the scans here (UNAM viewer; Madero images are CC BY-NC-ND 4.0 and not redistributed).
   The ninth column and the five emendations are the contributor's.
 
+## Image check of 7103 (14 Dec 2026, contributor follow-up to PR #1654)
+
+Asked in the round-32 review: "the faulty pairs of 7103 checked on the image". Brice Dudout read 13 letters on his capture
+(UNAM 3240, sheet 1). Nine letters change; with the sheet as it is, seven faulty spots become valid pairs and diciembre and
+declaración decode in full. 7103 now: **10 sure** of 17 (barra, plan, congreso, convocatoria, noviembre, primarias, dos,
+secundarias, diciembre, declaración), **7 probable** (six with one letter emended: elecciones, ejecutivo, iniciativa, tres,
+expedirase, legal; minimun decodes in full, kept probable for its spelling), none restored or unresolved. The text: "Número 4 encarga Barra ponga su conocimiento plan
+elecciones, al recibirse ejecutivo presentará congreso iniciativa de convocatoria tres meses después; expedirase mínimun
+legal cinco noviembre primarias, dos semanas después secundarias, revisión etc., quince diciembre declaración. Acepta a
+Hernández." The key is not changed and this is not a measure (the portion was seen before); the lot measure still failed,
+the second sheet was unread at that point (see "Sheet 2 of 7103").
+
+## Sheet 2 of 7103 (14 Dec 2026)
+
+The second sheet ("pv sheet 2", signed P. Werther; UNAM 3240 image 2, 500 px) was transcribed by two blind passes (no key,
+no reading of sheet 1), which agree on 303 of 304 cipher letters; the one difference was settled on the typewriter pitch
+before decoding. A measure was then frozen and timestamped (PREREG-F2, DigiCert 14 Dec 2026 08:19:31 UTC): sheet v22 as
+it is, the statistic and threshold of PREREG-0912, 200 matched controls. One run: car 0.911 against 0.509 at best for the
+controls (margin +0.402), but n = 157 decoded characters < 300, so the frozen script says NOT VALIDATED; no validation is
+claimed (`contributor_dudout_7102_7105/prereg_7103_sheet2/MEASURE-NOTE.md`).
+Reading (`reading_7103_sheet2.md`): **17 sure** of 21 cipher words, **4 probable** with one emendation each (padre,
+gobernadores, Sinaloa, gobernador), none restored or unresolved: "Ya se procedió hablarle conducto padre ordele todos
+ministros estén aquí viernes. Ya procedió Barra gobernadores Sinaloa Sonora, gobernador Distrito renuncia. Pregunta Barra
+García Cuéllar mientras toma posesión ministro Gobernación. Deséalo por garantías Díaz. Sigo arreglos pacificación. Diez
+últimas palabras son, fíjese: Vázquez Bonilla gobernadores a la vez ministros. Corrija anomalía." The ten words announced
+are exactly ten. Whole telegram: 27 of 38 sure, 38 of 38 with probable. Hostile re-read by a fresh agent: accepted with
+corrections, grade B. 7103 stays read in part: four emended words, no validated measure.
+Image check of sheet 2 (14 Dec 2026, after the measure; `contributor_dudout_7102_7105/image_check_7103_sheet2.md`): Brice
+Dudout read the four word-bearing letters on his capture (blind form, 2 of 2 controls right). The a of TSHAPOQDCO, the s of
+TOCS and the single m of TMPRTINSHMTOCI are confirmed; the letter of TRYCHD cannot be decided on the image (e, c or o)
+and is left as typed, so gobernador stays probable. No letter and no word change: 17 of 21 sure.
+
+## Catalogue 4442: an excerpt of the Sirión Sarabia letter of 8 Oct 1911 (issue #2530, 16 Dec 2026)
+
+William L. L. Williams V (GitHub willwilliams111; Google Gemini found the match, Claude checked) matched the Bonilla Gobernadores sheet (v19) to
+the five cipher groups that Roberto Narváez prints from a letter of Antonio Sirión Sarabia to Madero, Parras, 8 Oct 1911 (FHFM
+folio 19930; Narváez 2011, p. 27 n. 3). Folder `contributor_williams_4442/` (transcription of the printed excerpt, decryption,
+`decode.py`, reading, translation). One key, one target: it belongs with the v19 documents; its sibling 4443 (another system) is in
+`../mccarty1911/williams_4443/`.
+
+- **What was checked here** (PR review of #2530, 17 Dec 2026): the Narváez article (Documenta & Instrumenta 9, 2011) opened, text layer, pp. 27-28:
+  the excerpt and the folio match the issue. The contributor's snippet was run against `key_v19_bonilla_gobernadores.tsv`
+  (`python targets/madero1911/contributor_williams_4442/decode.py` from the repository root): HRFMTI TLKMFA PRTISOPR OTOHRFM PMFMHAPO
+  give tro pas conc ?ntr arse, all 17 complete pairs decode (the chance of 17 pairs falling inside the sheet's 9 x 9 letters is
+  about 1e-15), the bare O gives no pair. The Clave G.A. card on the same groups gives question marks only, and v19 on 4443
+  likewise: the two letters use different systems, as Narváez says.
+- **Reading**: "Suplícote telegrafiarme motivo Emilio ordena, (Clave Adrian) **tropas** esta **conc[?e]ntrarse**": 2 cipher words, 1 hole
+  (the letter before ntr; only e makes a word). Read by the README short-text floor (under 40 words, at most 2 holes), outside the
+  count of the lot above. "esta" is clear text between the groups and is not glossed. The excerpt is 35 cipher letters of a letter we do not have.
+- **Outcome method**: read after matching with key from external sources (a sheet filed elsewhere, matched to these letters); the contributor agrees.
+- **What is not shown**: that v19 is the "Clave Adrian" of the clear text rests on the decode alone, the card does not carry the name Adrian.
+  The Fondo Histórico Francisco I. Madero originals are not online (needs-physical-access); the full letter stays unread.
+- **Prior art**: none found by the contributor or at the review (Narváez prints no decipherment; the catalogue lists no exact decipherment).
+- **Credits**: willwilliams111 (the match); Youngwoo Yoon (v19 transcription, #2196) and Brice Dudout (identified v19, #1654) for the sheet;
+  Narváez as the source of the excerpt.
+
 ## Remaining gaps
 
-- 7103: faulty pairs in seven words, the letter of tres, iniciativa - blocker: workable; elecciones, ejecutivo, expídase,
-  mínimo, legal, diciembre, declaración; check the letters on the UNAM image (proxy-refused here)
-- 7103: the second sheet of the telegram - blocker: workable; not captured; the UNAM viewer is proxy-refused here
+- 7103: four faulty pairs left after the image check (elecciones, ejecutivo, tres, legal), the missing letter of expedirase, iniciativa (the sheet gives o) - blocker: workable; the letters are as typed on the image, so only another
+  copy (the sender's draft, a CEHM copy) would settle them
+- 7103 sheet 2: four emended words (padre: ha; gobernadores: cs; Sinaloa: et; gobernador: yc) and the clear word "ordele" - blocker: workable; a and s confirmed as typed on the image (14 Dec 2026), the letter of yc cannot be decided
+  on the image, et was not asked (a swap); only another copy would settle them
 - the key: no held-out test of sheet v22 on this traffic - blocker: workable; a glossed telegram in the R. Domínguez key,
   or a decipherment of the time in BNDM or CEHM, would test it
 - 7104: twelve signs without a value in the middle passage, the names Andrés and Garza Galán (tentative) - blocker: workable;
@@ -108,30 +166,38 @@ translations, the contributor's script (`reproduce.py`, run here: it prints ever
 - 7107: the five supplied letters and the o/e shapes against the image - blocker: workable; open Ms.M/2509 on the UNAM
   viewer (system 000041911)
 - the ninth column heading of sheet v19 (a loop, read as e) - blocker: workable; the sheet's other uses in the CMXV file
+- 4442: the rest of the letter of 8 Oct 1911 (FHFM folio 19930) and the link of v19 to the name "Clave Adrian" - blocker: needs-physical-access; the Fondo Histórico Francisco I. Madero originals are not online, the card does not carry the name
 
 ## Escalation
 
-- [ ] siblings: other Robles Domínguez telegrams of May-June 1911 in AMA and in CMXV not searched
-- [ ] clear-pages: the second sheet of 7103 not seen
-- [x] known-keys: sheets v22, v12 and v19 of CMXV.16.1557.1 tried by the contributor; v22 fits 7102 and 7103
-- [ ] print: the printed Madero correspondence not checked for these telegrams
+Recorded 14 Dec 2026 from the repo and one web search; no image was opened by this check.
+
+- [x] siblings: the telegrams of the same fonds and key box are already separate targets here and were opened for this record: `mccarty1911`, `dallas1911`, `duron1911`, `hernandez1911`, `mexico1911`, `nuevaclave1911` (CMXV.16.1557.1 cards and CEHM telegrams of March-May 1911) and `madero1910` (campaign telegrams of 1910, key from the AMA series); none is a Madero-to-Carranza or Robles Domínguez text, so none supplies a clear copy of 7103, 7104, 7107 or 7108. Catalogue 7102-7108 are the whole family in the catalogue. Not yet searched: other Robles Domínguez telegrams of May-June 1911 and the Madero-to-Carranza telegrams of June-July 1911 in the AMA series (UNAM repository search; blocker workable, listed below).
+- [x] clear-pages: the second sheet of 7103 transcribed and read (14 Dec 2026); the typed list CMXV.18.1795.1 holds glosses of other telegrams of the fonds (see `mccarty1911`) and none of these.
+- [x] known-keys: sheets v22, v12 and v19 of CMXV.16.1557.1 tried by the contributor; v22 fits 7102 and 7103. The other cards of the box, the Elisa shift and the Clave G.A. were run once on a sibling (`duron1911`, preregistered: none applies) and the cards on `nuevaclave1911` (none reads them); they are not reapplied here.
+- [x] print: web search of 14 Dec 2026 (Spanish) for encoded telegrams, a key or an edition of the 24 May 1911 traffic found only UNAM repository catalogue records of Madero's clear telegrams to Robles Domínguez and a secondhand account of a plain-language exchange; no printed decipherment or key. The printed Madero correspondence (the 4 July letter to Carranza in an edition) was not read.
 - [n/a] key-rebuild: the sheet is the archive's; no values were added
-- [ ] retry: after the image check
-- [ ] siblings: Madero-to-Carranza telegrams of June-July 1911 in the AMA series with the Bonilla Gobernadores sheet not searched
-- [ ] print: the printed Madero letters (the 4 July letter to Carranza in an edition) not searched
+- [x] retry: after the image check (14 Dec 2026: 10 of 17 sure, 7 probable)
 
 ## Transcription doubts
 
-- 7103 t?hlcolrh (span 3, second letter) - read: ?; checked: transcription (pass A o, pass B c), decode (to/tc: only to is
-  a pair of the sheet, giving e of ejecutivo); not checked on the image here
-- 7103 nbhrgdpdyo?d (last span before "meses despues") - read: ?; checked: transcription (pass A c, pass B o), decode (cd =
-  s gives tres; the sheet has no row o); not checked on the image here
-- 7103 pale typing throughout (c/o) - read: as arbitrated; checked: transcription (two passes); not checked on the image
+- 7103, checked on the image by Brice Dudout on 14 Dec 2026 (`contributor_dudout_7102_7105/image_check_7103.md`; blind form,
+  2 of 2 controls right): t?hl read o (pass A), yo?d read o (pass B); gn -> gm, hn -> hm, yc -> yo, el -> ol (span 11),
+  pc -> po, tc -> to, el -> cl (last span); de, lr, the h of tscho and the o of tdco confirmed. With v22 as it is, the faulty
+  pairs go from 11 (+1 missing letter) to 4 (de, lr, od, ol; +1 missing letter between c and h of tscho, not seen).
+- 7103 the four pairs left (de, lr, od, ol) - read: as typed on the image; they are errors of the copy or of the cipher
+  clerk (two are an o where the sheet needs a c); emended one letter each, the words are counted probable.
+- 7103 sheet 2, checked on the image by Brice Dudout on 14 Dec 2026 (`contributor_dudout_7102_7105/image_check_7103_sheet2.md`;
+  blind form, 2 of 2 controls right): the a of TSHAPOQDCO, the s of TOCS and the m of TMPRTINSHMTOCI (one letter, 14 in
+  all) confirmed; the letter of TRYCHD undecidable on the image (e, c or o), left as typed. Pairs with v22 as it is,
+  unchanged: 3 invalid (ha, et, yc), 1 valid but wrong (cs).
 
 ## Credits
 
 7104, 7107, 7108 (13 Dec 2026): reading, o/e split, relay and 4 July checks and the table-order test by Youngwoo Yoon
 (issue #2196, with OpenAI ChatGPT/Codex); the Bonilla Gobernadores sheet identified and first tried by Brice Dudout.
+
+4442 (16 Dec 2026): the match of sheet v19 to the excerpt of the letter of 8 Oct 1911 by William L. L. Williams V (issue #2530; Google Gemini and Claude as disclosed); the excerpt is printed in Narváez 2011.
 
 Key sheet: the archive's (CMXV.16.1557.1); sheet transcription by Brice Dudout (12 Nov 2026), earlier used in
 `mccarty1911` (v12) and `dallas1911` (v04); catalogue entries 7102-7108 by Daniel Bourdeau.

@@ -76,9 +76,10 @@
     {"kind": "transcription", "what": "Read the ciphered writing on both picture sides in two separate passes, keeping the line breaks and doubtful glyphs.", "result": "worked"},
     {"kind": "crib", "technique": ["repeat/pattern analysis", "contextual inference"], "what": "Infer a German substitution using the arrival phrase and repeated terms of address on the rose card.", "result": "worked"},
     {"kind": "control", "technique": ["statistical test"], "what": "Use the frozen rose-card key on the Alzey card and compare with seeded alphabet shuffles. Keep the two passes' lexical scores separate from exact word counts.", "result": "worked"},
-    {"kind": "reading", "what": "Translate both messages, retain literal outputs, and mark uncertain words and repairs in the collated reading.", "result": "partial"}
-  ],
-  "outcome": {
+    {"kind": "reading", "what": "Translate both messages, retain literal outputs, and mark uncertain words and repairs in the collated reading.", "result": "partial"},
+    {"date": "2026-12-15", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 472 tokens, 24 types, de-modern order 4: reading -1.985 per letter; random keys -6.914 (z 6.0); key annealed onto shuffled ciphertext best -4.103 (mean -4.173, z 31.8); annealer on the real text -1.977. Verdict: pass.", "result": "worked"}
+   ],
+  "outcome": {"validation": {"date": "2026-12-15", "model": "de-modern", "file": "validation.tsv", "tokens": 472, "types": 24, "tokens_per_type": 19.67, "score": -1.985, "nulls": {"random keys": {"n": 200, "mean": -6.914, "sd": 0.819, "max": -5.126, "z": 6.0, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.173, "sd": 0.069, "max": -4.103, "z": 31.8, "p": 0.1429}}, "power": -1.977, "verdict": "pass", "notes": "claimed per-occurrence score -1.985; polyphony 0.0; 11 unread tokens left out; annealer on the real text from random keys reached -1.977"}, 
     "class": "read in part",
     "key": "partial",
     "method": "key recovered from ciphertext-only",
@@ -89,7 +90,7 @@
     "fraction_read_unit": "words",
     "fraction_read_source": "The collated reading files have 38 exact of 52 rose-card groups and 42 exact of 54 Alzey groups. Every bracketed group counts as a hole. verify.py recomputes the totals.",
     "fraction_read": 0.7547169811320755,
-    "verification": ["matched control"],
+    "verification": ["matched control", "statistical test"],
     "provenance": "contributed",
     "key_file": "key.tsv",
     "credits": [
@@ -105,6 +106,13 @@
         "role": "transcription",
         "date": "2026-12-12",
         "note": "Preserved two independent image transcriptions and their disagreements."
+      },
+      {
+        "who": "sellighsphire",
+        "role": "pointer",
+        "date": "2025-01-03",
+        "note": "Posted the scans of both postcards from his family collection.",
+        "source": "SOURCES.tsv"
       }
     ],
     "gaps": [

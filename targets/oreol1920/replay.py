@@ -195,13 +195,15 @@ def check():
         if doc in texts:
             t = texts[doc]
             assert (n, counts['hole'], round(counts['sure']/n, 5)) == (t['cipher_words'], t['holes'], t['read_share'])
-            total += n
-            sure += counts['sure']
+            if t['state'] != 'decoded, not read':
+                total += n
+                sure += counts['sure']
     assert pairs == [tuple(line.split('\t')) for line in read('validation.tsv').splitlines() if not line.startswith('#')]
     assert read('five.tsv') == read('validation.tsv').split('# no15\n')[0]
     assert set(texts) == set(DOCS[:5])
     assert outcome['fraction_read'] == round(sure/total, 5)
-    print(f'Five texts: {sure}/{total} sure. Two historical checks excluded.')
+    assert (sure, total) == (48, 91)
+    print(f'Three counted texts: {sure}/{total} sure. no16, no4 and two historical checks excluded.')
 
 
 if __name__ == '__main__':

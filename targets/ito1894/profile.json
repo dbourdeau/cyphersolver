@@ -237,6 +237,12 @@
       "kind": "reading",
       "what": "Applied key.tsv (equivalently the closed form) to the 4641 cipher span and to 4652: both decode to continuous Japanese kana (closedform.py replays every segment). 4641: Inoue adds that the 130,000-yen loan at the turn of the year included 70,000 yen lent in silver, and urges that specie be insisted upon. 4652: Major Nakagawa's report of attacks by insurgents on Captain Tamai's party and on two sergeants' parties, in Kangwon Province. Two single signs decode against the reading: 4641 unit 208 (stream ニ, decodes ネ, the reading 一途ニ needs ネ in the cipher) and 4652 unit 'メ' in 今井軍曹ノメコウ (the reading 一行). 4650 read as plain katakana: a report of Major General Fukuhara of 14 November 1894 that the Second Army advances on Port Arthur on the 15th.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "literature search",
+      "what": "Drew Carlson's Zenodo note (v1.0, 11 Dec 2026, 15:52 UTC) reads all five enciphered telegrams of folder 344 (344-5, 344-7, 344-15, 344-16, 344-18) with the fold i <-> 22 - i (mod 45), the closed form later proposed in issue #2181 (13 Dec). It came after PR #1862 was opened (12:08 UTC) and before it was merged (17:26 UTC), and before #2181 for 4641 and 4652. Not used for the readings here; credited as above.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -301,6 +307,22 @@
         "role": "transcription",
         "date": "2026-12-13",
         "note": "Cipher streams of 4641 (278 kana) and 4652 (343 kana) from the NDL scans (issue #2181)."
+      },
+      {
+        "who": "carlson",
+        "role": "prior solution",
+        "date": "2026-12-11",
+        "covers": "4641 and 4652",
+        "note": "Readings of 4641 (344-16) and 4652 (344-18), with the table stated as the fold i <-> 22 - i (mod 45) of the 45-kana iroha, published two days before issue #2181; found afterwards and not used here.",
+        "source": "Zenodo 10.5281/zenodo.25096001 (v1.0, created 2026-12-11 15:52 UTC; current v1.3 10.5281/zenodo.25199166)"
+      },
+      {
+        "who": "carlson",
+        "role": "solution",
+        "date": "2026-12-11",
+        "covers": "4651 and 4637",
+        "note": "Independent readings of 4651 (344-5) and 4637 (344-7) with the same table, the same day as PR #1862 (PR opened about 12:08 UTC, Zenodo record 15:52 UTC, PR merged 17:26 UTC).",
+        "source": "Zenodo 10.5281/zenodo.25096001 (v1.0, created 2026-12-11 15:52 UTC; current v1.3 10.5281/zenodo.25199166)"
       }
     ],
     "texts": [

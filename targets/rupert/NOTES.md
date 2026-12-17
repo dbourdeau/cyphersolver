@@ -1,6 +1,62 @@
-# Prince Rupert / Royalist ciphers 1645-46 — cryptiana unsolved items #5 and #6
+# Prince Rupert / Royalist ciphers 1644-46 — cryptiana unsolved items #5 and #6
 
-Status: read in part, written up 9 Oct 2026 (docs/rupert.html). Cryptiana #5 (Maurice) and #6 (f. 9/f. 10) not solved: no key in Add MS 72438 fits; f. 104 deciphered in part with Lasry's SP106-8 (22 Oct), R8433 not solved; f. 107 (R8728) deciphered 95.3% of words with the f. 106 alphabet. Profile: primary method 'read with known key' (f. 107), parts 'not solved' for the rest; fraction_read 122/1,412 = 8.6%.
+Status: read in part. The 1644 addition uses this folder’s key 118. The earlier findings on Cryptiana #5 and #6, Trevor, f. 104 and f. 107 stand. The figures in the dated entries below refer to the documents then under review.
+
+Catalogue 8841. Digby to Rupert, Newbury, 27 October 1644, decoded, not read. The 11 July letter of Charles I to Rupert is a separate, uncatalogued partial reading.
+
+## Two letters printed by Warburton (15 December 2026)
+
+**Charles I, Evesham, 11 July 1644.** After Marston Moor, Charles asks Rupert to believe what Sir Lewis Dives
+tells him “concerning ⟦[…] AND GENERALL GORING⟧”. Dives had to throw away his letters. The verb and both
+sides of the clause survive. Only the first object of “concerning” is missing. Three of four cipher words
+read by the strict count. No short-text floor is claimed. The narrative above the letter also names Goring.
+
+**George Digby, Newbury, 27 October 1644.** The printed groups give `e . . . [k4] s i x . . d a y e s .`
+with dots for nulls. The phrase suits the following comment about how long the enemy can stay in the field.
+The isolated e makes no word. The edition omits the cipher after “as many colours” and breaks off again
+just before the e. Even with the proposed OR, the comparison beginning “than we” is incomplete.
+SIX DAYES accounts for two of the four minimum slots in the printed run. The extent of the missing text is unknown.
+
+**Method.** Read after matching with key from external sources. Daniel Bourdeau’s project transcribed the
+alphabet and nulls from [key 118](https://searcharchives.bl.uk/catalog/040-001967027), BL Add MS 72438
+ff. 59r–60v (DECODE R8655). The earlier trials below concerned other letters. No letter or null in
+`keys.py` was adjusted. The declarative copy `key118.tsv` adds a1 = and from Carte and Tomokiyo.
+Lois Newby’s [reconstruction for Folger X.c.125](https://www.folger.edu/blogs/collation/reconstructing-a-royalist-cipher-key/)
+gives k4 = or. It also puts 71 under T where the sheet transcription gives X. The transfer of k4 remains
+a proposal, marked [?OR] and counted as a hole. No missing number of days has been supplied.
+
+**Checks.** Thomas Carte printed the interlinear decipherment of Digby to Ormonde, 26 September 1645.
+In the selected units in `carte1645.tsv`, 15 of 18 spelled words agree after u/v folding. The three misses
+are endeavr / endeavour, effecfing / effecting and setlement / settlements. Both a1 glosses read “and”.
+The sample checks the system, not every sign. In particular, 73 and 67 lack exact parallels in this sample.
+
+With the 24 letter identities randomly reassigned to entire classes 20,000 times, no draw equalled Charles’s
+bigram score or its 14 letters of dictionary coverage. For Digby the counts were 1,367 and 104 respectively.
+The dictionary found SIX and YES, skipping DA. It does not verify DAYES. These exploratory controls omit
+word codes, preserve nulls and use the three Warburton OCR volumes, including the surrounding text.
+There was no fitted key or registered holdout. The shared validator finds each run and even their combination
+too short for a refit test. The 31 assigned groups in `validation.tsv` include seven nulls and cover only these
+two passages. The profile retains the older mixed token measure across the folder, with 15 sense-bearing
+groups added for Charles and none for Digby. It is not a pooled test or a measure of words in either letter.
+
+**Texts and replay.** The `*_transcription.txt` and `*_reading.txt` files preserve the letters as printed, with
+the cipher inside ⟦ ⟧. The `*_decryption.txt` files align the printed groups with their unedited output in
+order. The two key 118 passages alone are checked by `python targets/rupert/replay.py` and
+`python docs/_replay.py rupert --check`. For the controls run `python targets/rupert/key118_nulls.py DIR`
+with the three specified OCR files. See [sources and searches](PRIOR_ART.md).
+
+**AI disclosure.** Claude assisted Craig Vander Galien with transcription, key matching, controls and drafting.
+OpenAI Codex checked the printed images, reapplied the key, repeated the controls, searched for prior work
+and prepared the files. Both model reviews were internal. No manuscript image or human sign check is claimed
+for these additions.
+
+## Transcription doubts
+
+- A 1 (Charles, II p. 471) - read: a1. Checked: image, decode, transcription. The small capital and 1 form the code glossed twice by Carte. The raised 1 after the final 19 points to the footnote.
+- k4 (Digby, III p. 30) - read: k4. Checked: image, decode, transcription. The enlarged print and OCR agree. The group is clear even though its value is tentative.
+
+## Earlier work on the 1645–46 documents
+
 **22 Oct 2026, reading audit** (George Lasry's test: can sentences be built and translated?): the five numeric documents (Maurice 1645, ff. 9, 10, 104, R8433) carried no state in profile.json and so counted as read by default; each is an undeciphered ciphertext and is now marked *decoded, not read*. Claim unchanged (fraction_read already counts them at 0).
 
 **22 Oct 2026, re-read (reading audit b10, Claude Opus 5.5; `f104_reread_log.md`)**: George Lasry's five reconstructed
@@ -170,6 +226,10 @@ f. 9/f. 10 texts against every key in ff. 25-109.
   correspondents, before Oct 1645 (not provable from the text).
 
 ## Remaining gaps
+
+- Charles, 11 July, 422 - blocker: open-codes. Last entry in the W range. The word itself is unavailable.
+- Digby, 27 October, k4 - blocker: open-codes. Check the proposed OR on key 118. The adjacent e cannot be completed from the print.
+- Digby, “[ciphers]”, “[unintelligible.]” and “[illegible]” - blocker: needs-physical-access. Warburton gives no lengths. BL Add MS 18981 ff. 312r–313v has no public images in the catalogue.
 - f. 9 (R8623), whole cipher text: - blocker: no-key-material; none of the 73 Add MS 72438 keys nor Lasry's five SP 106 keys fits, and 108 letter
   groups are too few for a ciphertext-only rebuild.
 - f. 10 (R8624), whole cipher text: - blocker: no-key-material; the key is identified (14 Nov 2026, issue #554: Digby-cabinet key no. 129, of
@@ -182,6 +242,12 @@ f. 9/f. 10 texts against every key in ff. 25-109.
 - f. 107 (R8728), 6 words (header "=≡↑ŧ̥", "≡≡=" after kild, ":≡0" before my heart, the blotted word, "=7L" before for you, the end of "rese.."): - blocker: illegible; blot and writer slips, the gloss skips them, no second copy.
 
 ## Escalation
+- [x] known-keys: the table for 118 and the small codes published by Tomokiyo and Newby were compared. The BL images are unavailable and the restricted DECODE sheets were not opened.
+- [x] siblings: Carte I pp. 91, 94–95 supplies a1. Folger X.c.125 supplies the proposal for k4. No gloss for 422 was found.
+- [x] clear-pages: checked both printed letters, the surrounding narrative and Warburton’s footnote. No replacement for the omitted groups.
+- [x] print: checked the editions and searches in PRIOR_ART.md. Only a sample of Tibbutt’s relevant chapter was public.
+- [x] key-rebuild: n/a for these two runs. The alphabet survives and each open word code occurs only once.
+- [x] retry: collated all the groups with the page images again and checked the letter output against the existing table.
 - [x] siblings: all 115 DECODE records of Add MS 72438 / 18982 / 18983 listed; all 73 keys of Add MS 72438 screened by range; 6 letter tables applied; f. 106 (R8727) next to f. 107 proved to be its key; R8433 (Trevor, 18982 ff. 51-52) transcribed.
 - [x] clear-pages: none with the intercepts f. 9/f. 10 or f. 104; f. 25r index read (keys 80-139 with correspondents); f. 107's interlinear gloss used as crib.
 - [x] known-keys: 22 Oct 2026: Lasry's SP 106, SP106-2, -3, -5, -8 keys (sibling targets hm1645, sp106r787, goring1645, rupert1645/sp106r929, sp106r924) on all five numeric texts: SP106-8 deciphers f. 104 in part (Charles I to the Prince of Wales), the rest gibberish. Earlier: keys 118, 123, 125, the Digby-Walsingham key, R8744/R8745, the Parliament key R8741, Tomokiyo's 1644-45 royalist keys (Ormond-Rupert, Nicholas-Rupert May/July 1645): no fit on f. 9, f. 10, f. 104, R8433 or Maurice; f. 106 lower alphabet reads f. 107.

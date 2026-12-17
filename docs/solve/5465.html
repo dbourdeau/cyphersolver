@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="The lower part of original folio 111r has a long block of uninterrupted glyph cipher. The archival duplicate’s facs_6–8 also retain long cipher lines, including the continuation in facs_7. An unread cipher of 18 March 1624, with instructions for an AI agent.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"The Unsolved Catalogue","item":"https://cyphersolver.com/catalogue.html"},{"@type":"ListItem","position":3,"name":"No. 5465","item":"https://cyphersolver.com/solve/5465.html"}]}</script>
-<link rel="stylesheet" href="style.css?v=e87c2cd6">
+<link rel="stylesheet" href="style.css?v=5702de86">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -92,19 +92,22 @@ THE CIPHER
     - Same-letter duplicate, original dated ending: https://gams.uni-graz.at/o:kuse.l.hbg.16240318.b/facs_8
 
 WHAT IS KNOWN
-  Status: Original ciphertext scan visually verified. QhoD omits the glyph passage in diplomatic transcription. It provides a subject summary, but the visually checked same-letter duplicate retains the cipher, with no interlinear reading across the main blocks. The three other QhoD Kurtz cases previously tracked in the catalogue have different dates or recipients.
+  Known so far (checked 16 Dec 2026): The QhoD edition prints a contemporary decipherment of the cipher passage: on a later leaf of 16240318 (facs_10, after a docket) page 6 is in clear and begins 'Unndt gebuert mir zu e. May. gnugsamben information ...' about Ahmet Begh and Ofen, while page 2 is marked [chiffre]. Read from existing decipherment, not by this project; the contributor's description of the opening and the closing (information, a promise to report in person) agrees with it. Pointer from issue #2459, Craig Vander Galien, 16 Dec 2026 (no solve credit asked); the TEI text was read, the facsimiles were not viewed. See also catalogue 5466, 1227 and targets/kurtz1623.
+  Still open: A line-by-line reading of the cipher blocks against the contemporary decipherment (not made here).
+  History and prior art: Original ciphertext scan visually verified. QhoD omits the glyph passage in diplomatic transcription. It provides a subject summary, but the visually checked same-letter duplicate retains the cipher, with no interlinear reading across the main blocks. The three other QhoD Kurtz cases previously tracked in the catalogue have different dates or recipients.
   Outcome so far: not yet attempted by the project
   Check first: Transcribe the cipher from the linked original. Compare any contemporary alternate witness before drawing conclusions about the reading.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/kurtz1623/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/kurtz1623/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/kurtz1623/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -144,7 +147,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/kurtz1623/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+5465&amp;target=catalogue+5465
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -160,12 +163,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> The lower part of original folio 111r has a long block of uninterrupted glyph cipher. The archival duplicate’s facs_6–8 also retain long cipher lines, including the continuation in facs_7. (https://gams.uni-graz.at/iiif/o:kuse.l.hbg.16240318/facs_1/full/850,/0/default.jpg; checked 2026-12-08 by dbourdeau with Codex) <a href="https://gams.uni-graz.at/iiif/o:kuse.l.hbg.16240318/facs_1/full/850,/0/default.jpg" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 16 Dec 2026</span> The QhoD edition prints a contemporary decipherment of the cipher passage: on a later leaf of 16240318 (facs_10, after a docket) page 6 is in clear and begins 'Unndt gebuert mir zu e. May. gnugsamben information ...' about Ahmet Begh and Ofen, while page 2 is marked [chiffre]. Read from existing decipherment, not by this project; the contributor's description of the opening and the closing (information, a promise to report in person) agrees with it. Pointer from issue #2459, Craig Vander Galien, 16 Dec 2026 (no solve credit asked); the TEI text was read, the facsimiles were not viewed. See also catalogue 5466, 1227 and targets/kurtz1623.</p><p class="ko"><i class="o">open</i> A line-by-line reading of the cipher blocks against the contemporary decipherment (not made here).</p>
 
-
-<p><b>Status and prior art.</b> Original ciphertext scan visually verified. QhoD omits the glyph passage in diplomatic transcription. It provides a subject summary, but the visually checked same-letter duplicate retains the cipher, with no interlinear reading across the main blocks. The three other QhoD Kurtz cases previously tracked in the catalogue have different dates or recipients.</p>
+<p><b>History and prior art.</b> Original ciphertext scan visually verified. QhoD omits the glyph passage in diplomatic transcription. It provides a subject summary, but the visually checked same-letter duplicate retains the cipher, with no interlinear reading across the main blocks. The three other QhoD Kurtz cases previously tracked in the catalogue have different dates or recipients.</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project.</p>
 <p><b>Check first.</b> Transcribe the cipher from the linked original. Compare any contemporary alternate witness before drawing conclusions about the reading.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/kurtz1623/NOTES.md" rel="noopener">targets/kurtz1623/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/kurtz1623" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -188,7 +191,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=154741a5"></script>
-<script src="site.js?v=e87c2cd6"></script>
+<script src="catalogue-data.js?v=a37c0540"></script>
+<script src="site.js?v=5702de86"></script>
 </body>
 </html>

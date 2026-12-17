@@ -29,9 +29,9 @@ Run `python3 replay.py` from the target folder. It checks both first-pass transc
 
 ## Remaining gaps
 
-- The fork in the second cipher word and b/v in the final name (blocker: illegible) leave two of ten word positions open for a conservative count.
-- The E-shaped postscript mark (blocker: workable) could be an initial or a personal sign. Its expansion remains tentative.
-- The exact publication history of the 10 July reading and the writer behind B. (blocker: workable) remain open. Rodríguez qualifies his attribution.
+- The fork in the second cipher word (c/n) and b/v in the final name - blocker: illegible; they leave two of ten word positions open for a conservative count. Seen again on 15 Dec 2026 on the image embedded in the 1941 PDF (1437 x 2113): the stem under the fork is shorter than the tails of the n signs and longer than a plain V has, so it stays marked.
+- The E-shaped postscript mark - blocker: workable; it could be an initial or a personal sign, and its expansion remains tentative.
+- The exact publication history of the 10 July reading and the writer behind B. - blocker: workable; Rodríguez qualifies his attribution.
 
 ## Escalation
 

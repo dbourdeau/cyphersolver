@@ -1,0 +1,175 @@
+{
+ "schema_version": 1,
+ "target": "oddfellows1908",
+ "title": "Odd Fellows ritual captions in a 1919 Bureau of Investigation report (catalogue 3643): read, a first-letter code",
+ "documents": [
+  {
+   "id": "3643",
+   "read": "read",
+   "shelfmark": "NARA, RG 65, M1085, roll 324, frame 0060 (case 7510)",
+   "date": "1919-07-08",
+   "year": 1919,
+   "country": "United States",
+   "route": "Booklet from Special Agent Stroud, Milwaukee; reported by Special Employe Florence Skadden, Bureau of Investigation, Washington",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 26,
+    "distinct": 10,
+    "unit": "letters",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://catalog.archives.gov/id/369566114?objectPage=60",
+    "notes": "Typed captions transcribed from the NARA frame by Anthropic Claude Opus 5.5; the WWI Cipher Repository's grouping 'I F D' differs from the frame, where I stands on its own line."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "other"
+  ],
+  "summary": "First-letter code: each letter is the first letter of a word of the ritual captions.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 10,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "The Bureau's agents did not identify it (frame 0061); the WWI Cipher Repository lists it as not deciphered (PRIOR_ART.md)."
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "crib",
+  "human_role": "William L. L. Williams V directed the work.",
+  "tools": [
+   "Python (replay.py, control.py)",
+   "Tesseract OCR (search of the case file)"
+  ],
+  "models": [
+   "Anthropic Claude (Duet agent; the reading)",
+   "Anthropic Claude Opus 5.5 (transcription from the NARA frame, case-file search, this folder)"
+  ],
+  "first_date": "2026-12-16",
+  "last_date": "2026-12-17"
+ },
+ "solution": [
+  {
+   "date": "2026-12-16",
+   "kind": "hypothesis",
+   "technique": [
+    "repeat/pattern analysis"
+   ],
+   "what": "The repeated group O T D O after F D, S D and T D read as 'or the degree of' after First, Second and Third Degree.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "reading",
+   "what": "The following initials are the Odd Fellows virtues in order (Friendship, Brotherly Love, Truth); T U W = The Unwritten Work.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "control.py: real captions fit 6 of 6 pattern parts; 20000 letter shuffles fit at most 1.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "what": "Transcription checked against NARA frame 0060; case file frames 0040-0140 searched for a later identification (none).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-17",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 26,
+   "types": 10,
+   "verdict": "not applicable",
+   "notes": "First-letter code; control.py is the test"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "The words come from the Odd Fellows' published degree names (Initiatory; Friendship; Brotherly Love; Truth) and the Order's term 'unwritten work'.",
+  "key_evidence": "Every one of the 26 letters is the first letter of the reading's words, and the repeated O T D O frames the three virtues in the Order's own sequence.",
+  "verification": [
+   "key confirms",
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "williamsv",
+    "role": "solution",
+    "date": "2026-12-17",
+    "note": "William L. L. Williams V, with Anthropic Claude."
+   }
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "replay.py: 26 of 26 letters.",
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "3643",
+    "label": "Chapter captions of the booklet, as copied in the 1919 report",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "read",
+    "cipher_words": 26,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {
+    "grade": "A",
+    "by": "PR review of #2591 (AI agent, for the maintainers); not a person",
+    "date": "2026-12-17",
+    "note": "Checked the captions on NARA M1085 roll 324 frame 0060 (letter for letter). The expansion gives the four IOOF lodge degrees in their order with their virtues (Friendship, Brotherly Love, Truth) and 'The Unwritten Work'; control.py reproduced (6/6 vs best 1 of 20000 shuffles). Short text, 26 letters, no holes."
+    },
+    "summary": "The booklet is an Odd Fellows lodge ritual (1908 revision): The Unwritten Work, the Initiatory degree, and the First, Second and Third Degrees of Friendship, Brotherly Love and Truth.",
+    "note": "Short text: 26 letters."
+   }
+  ]
+ }
+}
