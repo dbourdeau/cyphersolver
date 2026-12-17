@@ -103,7 +103,8 @@
       ],
       "what": "Statistical validation (docs/_validate.py): 202 tokens, 28 types, hu-modern order 4: reading -2.086 per letter; random keys -6.065 (z 11.4); key annealed onto shuffled ciphertext best -3.659 (mean -3.816, z 16.9); annealer on the real text -2.637. Verdict: pass.",
       "result": "worked"
-    }
+    },
+    {"date": "2026-12-14", "kind": "verification", "what": "Second-reader blind transcription of L3, L4 and the start of L5 and decode with the published key (Brice Dudout, a maintainer, with Claude Opus 5.5 drafting, issue 2341): all key values agree; its remarks were already in the transcription doubts; leszal accent not checked. Image not re-opened here.", "result": "worked", "technique": ["other"]}
   ],
   "outcome": {
     "validation": {
@@ -156,7 +157,8 @@
         "role": "pointer",
         "note": "12 October 2026. Tried Kedves and flagged virág and hófehér as possible fragments without accepting a connected reading.",
         "source": "https://github.com/JOPPA5/hcsolve/blob/48e850e25723f701fed87fd7fec1f8c95861aee6/ciphers/hcp-917/NOTES.md"
-      }
+      },
+      {"who": "dudout", "role": "verification", "date": "2026-12-14", "source": "https://github.com/dbourdeau/cyphersolver/issues/2341", "note": "Blind transcription of L3, L4 and the start of L5 and decode with the published key (Claude Opus 5.5 drafting for Brice Dudout); all agree; the leszal accent not checked."}
     ],
     "key_file": "key.json",
     "gaps": [

@@ -1,14 +1,14 @@
 # Oreol, Red Army radio traffic in May 1920
 
-**Status.** Key recovered based on adjacent plaintext. Four documents read in part; the fifth (OCA no. 4) is decoded, not read. The word count gives 122 secure words out of an estimated 310 (39.4%). The source is the Polish Central Military Archive, Division II of the Supreme Command, I.301.8.666, [part 1](https://web.archive.org/web/20200703142658id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_666_1.pdf#page=103) and [part 2](https://web.archive.org/web/20200704051310id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_666_2.pdf#page=37). A and B refer to those PDF parts. Times are those in the service headings.
+**Status.** Key recovered based on adjacent plaintext. Three documents read in part; no. 16 and OCA no. 4 are decoded, not read. The counted three give 48 secure words out of an estimated 91 (52.7%). The source is the Polish Central Military Archive, Division II of the Supreme Command, I.301.8.666, [part 1](https://web.archive.org/web/20200703142658id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_666_1.pdf#page=103) and [part 2](https://web.archive.org/web/20200704051310id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_666_2.pdf#page=37). A and B refer to those PDF parts. Times are those in the service headings.
 
 | Dispatch | Call signs and date | Cipher groups | Sure | Holes | Share |
 |---|---|---:|---:|---:|---:|
 | [B37](B37/reading.txt), no. 15 | 3GN → 4GK, 30 May 14:00 | 62 | 21/37 | 16 | 56.8% |
 | [No. 1](no1/reading.txt), B129–130 and B139–140 | 0QU → 4OÜ, 29 May 18:30 | 68 | 16/33 | 17 | 48.5% |
 | [A103b](A103b/reading.txt), no. 18, lower message | 9ZT → 8UC, 20 May 01:00 | 39 | 11/21 | 10 | 52.4% |
-| [No. 16](no16/reading.txt), B112–114 | 2ÖF → 3QU, 30 May 21:35 | 108 | 28/55 | 27 | 50.9% |
-| [OCA](no4/reading.txt), no. 4 and associated appeal | OCA → 5DC, 9ZL, 3TN, 29 May | 284 letter groups | 46/164 | 118 | 28.0% |
+| [No. 16](no16/reading.txt), B112–114 | 2ÖF → 3QU, 30 May 21:35 | 108 | 28/55 | 27 | 50.9% (decoded, not read; not counted) |
+| [OCA](no4/reading.txt), no. 4 and associated appeal | OCA → 5DC, 9ZL, 3TN, 29 May | 284 letter groups | 46/164 | 118 | 28.0% (decoded, not read; not counted) |
 
 The OCA count includes previously summarized material and one hole for each unread numerical passage. It measures the Russian reading of the surviving text. It cannot measure how much of the original order survives.
 

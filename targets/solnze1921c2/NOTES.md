@@ -23,7 +23,7 @@ NARA RG 59, Central Decimal File 861.00, M316 rolls 40–48, digital copies in R
 | 044-0193 | [M316-044-0193.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-044/M316-044-0193.jpg) | external | 11/27 | 16 | read in part | A request for two hundred thousand to organize work. The name is uncertain and no currency is specified. |
 | 044-0821 | [M316-044-0821.jpg](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-044/M316-044-0821.jpg) [044-0826 duplicate](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-044/M316-044-0826.jpg) | external | 5/16 | 11 | decoded, not read | A reference to the Murmansk coast. The action and the person aboard are lost or garbled. |
 
-Across the complete edition **83 of 200 estimated cipher words** (41.5%), 117 holes. This includes strict occurrences inside fragments. Only entries marked read in part are offered as prose. Allegations and proposals are what the senders reported.
+Across the five texts read in part **69 of 159 estimated cipher words** (43.4%), 90 holes. This includes strict occurrences inside fragments. The three texts decoded, not read (S09, S14, 044-0821; 41 words, 14 of them strict) are left out of both figures. Only entries marked read in part are offered as prose. Allegations and proposals are what the senders reported.
 
 ## Key and method
 
@@ -112,3 +112,7 @@ Craig Vander Galien. Daniel Bourdeau and the Cyphersolver project identified the
 AI disclosure. OpenAI Codex recovered the keys, proposed readings and prepared the edition. Google Gemini worked on the structural analysis, checked readings and retranscribed selected scans. Claude Code coordinated the work. All model reviews were internal.
 
 Human review: Craig Vander Galien reviewed this reading.
+
+## Write-up (15 Dec 2026)
+
+Page `docs/solnze1921c2.html` added. The images are crops of the NARA frames (US federal records); no CAW-WBH scan is reproduced, as its reuse terms are not known. The maintainer review added reading_review blocks to profile.json after the contributor sealed SHA256SUMS.txt, so replay.py stopped on profile.json. The digests for profile.json and NOTES.md were refreshed; no key, transcription or reading file changed.

@@ -74,7 +74,7 @@
       "published reading"
     ],
     "attack": "published key",
-    "human_role": "OpenAI GPT-6.3 Astra copied the six panels using JOPPA5’s published digit key and proposed the double upper mark for umlauts. Anthropic Claude Opus 5.5 read that proposal before checking B4–7, parts of A and C, and D on the image and reapplying the table. OpenAI Codex prepared the files and checked the readings against the scans. No person collated the signs for this submission.",
+    "human_role": "OpenAI GPT-6.3 Astra copied the six panels using JOPPA5’s published digit key and read paired upper marks as umlauts on this card. Anthropic Claude Opus 5.5 saw that reading before checking B4–7, parts of A and C, and D on the image and reapplying the table. OpenAI Codex prepared the files and checked the readings against the scans. No person collated the signs for this submission.",
     "models": [
       "OpenAI GPT-6.3 Astra",
       "Anthropic Claude Opus 5.5",
@@ -151,13 +151,21 @@
       {
         "who": "vandergalien",
         "role": "solution",
-        "note": "Extended the German reading to the end of B4, B5–7, column A and panels C–F with AI assistance. Proposed a double upper mark for umlauts."
+        "note": "Extended the reading of the 26 March 1903 card to the end of B4, B5–7 and much of A and C–F with AI assistance."
       },
       {
         "who": "pavuk",
         "role": "key or decipherment used",
-        "note": "JOPPA5 (Tomáš Pavuk), hcsolve 1030 and 1346. Identified the sister-card key, distinguished the W and Z marks and read B1–4 in part.",
+        "note": "JOPPA5 (Tomáš Pavuk) matched HCP 1030 to the HCP 1346 key, distinguished W and Z, read B1–4 in part and suggested ä in B4.",
         "source": "https://github.com/JOPPA5/hcsolve/blob/48e850e25723f701fed87fd7fec1f8c95861aee6/ciphers/hcp-1030/NOTES.md"
+      },
+      {
+        "who": "biermann",
+        "role": "identification",
+        "covers": "the Christmas 1903 and Bonn 1904 cards",
+        "note": "Writing as Norbert, linked the two cards and named August Dederding and Maria Scheck. Described the paired umlaut marks on the Bonn card on 13 May 2015.",
+        "date": "2016-02-06",
+        "source": "https://scienceblogs.de/klausis-krypto-kolumne/2016/02/06/wer-loest-diese-verschluesselte-weihnachtspostkarte-aus-dem-jahr-1903/#comment-658918"
       }
     ],
     "key_file": "key.tsv",

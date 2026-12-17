@@ -22,7 +22,7 @@
    },
    "length": {
     "tokens": 285,
-    "distinct": 34,
+    "distinct": 33,
     "unit": "symbols",
     "measured": true,
     "file": "decryption.tsv"
@@ -30,7 +30,7 @@
    "transcription": {
     "by": "llm from images",
     "source": "https://humanities-collections.exeter.ac.uk/dame/files/original/614c0e9b866bee0d4f37e43127e26b7338196296.pdf#page=12",
-    "notes": "Groups in reading order. Pair across joins within each passage. Count the damaged ?6 as a distinct sign."
+    "notes": "Groups in reading order. Pair across joins within each passage. The blotted ?6 was read as 26 on 14 Dec 2026 (human blind check)."
    }
   }
  ],
@@ -41,7 +41,7 @@
   ],
   "summary": "Two-digit hijāʾī table with gaps. Two pairs stand for لا and ال. The second possible kāf is uncertain.",
   "symbol_kind": "digits",
-  "distinct_symbols": 34,
+  "distinct_symbols": 33,
   "diacritics": {
    "used": false
   },
@@ -82,7 +82,7 @@
    "OpenITI al-Jahiz, Rasail (ar-jahiz)"
   ],
   "first_date": "2026-12-12",
-  "last_date": "2026-12-12"
+  "last_date": "2026-12-15"
  },
  "solution": [
   {
@@ -128,46 +128,64 @@
    "result": "worked"
   },
   {
-   "date": "2026-12-12",
+   "date": "2026-12-14",
    "kind": "verification",
    "technique": [
     "statistical test",
     "language-model scoring"
    ],
-   "what": "Statistical validation (docs/_validate.py): 283 tokens, 32 types, ar-jahiz order 4: reading -2.758 per letter; random keys -5.337 (z 8.3); key annealed onto shuffled ciphertext best -3.388 (mean -3.435, z 12.8); annealer on the real text -3.168. Verdict: pass.",
+   "what": "Statistical validation (docs/_validate.py): 284 tokens, 32 types, ar-jahiz order 4: reading -2.769 per letter; random keys -5.342 (z 8.4); key annealed onto shuffled ciphertext best -3.337 (mean -3.431, z 8.8); annealer on the real text -2.73. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "The blotted last digit of D20 (4918?) read as 2 on the Exeter PDF p. 12, proposed by Gemini and checked blind by one human reader against a clear 2 and a clear 3 from the same page (williams_blindcheck_20261214/; both digit controls correct). 4918? -> 49182, ?6 -> 26 = د (existing key value), حوا[د]ث -> حوادث; 62/65. Replay and evidence.py rerun.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Second reader, nine options, H = 2, controls 3/3 (williams_blindcheck_20261215/). The reader, an unnamed family member of the author, was shown the boxed D20 digit with nine lettered examples (one clear 1-9 each, cut from line D2 of the same page, shuffled letters) plus None and Can't tell. Both readers were arranged by the author; the sheet was prepared with Claude.",
    "result": "worked"
   }
  ],
  "outcome": {
   "validation": {
-   "date": "2026-12-12",
+   "date": "2026-12-14",
    "model": "ar-jahiz",
    "file": "validation.tsv",
-   "tokens": 283,
+   "tokens": 284,
    "types": 32,
-   "tokens_per_type": 8.84,
-   "score": -2.758,
+   "tokens_per_type": 8.88,
+   "score": -2.769,
    "nulls": {
     "random keys": {
      "n": 200,
-     "mean": -5.337,
-     "sd": 0.309,
-     "max": -4.469,
-     "z": 8.3,
+     "mean": -5.342,
+     "sd": 0.307,
+     "max": -4.505,
+     "z": 8.4,
      "p": 0.005
     },
     "shuffled refit": {
      "n": 6,
-     "mean": -3.435,
-     "sd": 0.053,
-     "max": -3.388,
-     "z": 12.8,
+     "mean": -3.431,
+     "sd": 0.075,
+     "max": -3.337,
+     "z": 8.8,
      "p": 0.1429
     }
    },
-   "power": -3.168,
+   "power": -2.73,
    "verdict": "pass",
-   "notes": "283/285 cipher pairs assigned. Four CLEAR boundaries, ?6 and 65 account for six gaps. Zero polyphony. The model strips isolated hamza."
+   "notes": "claimed per-occurrence score -2.769; polyphony 0.0; 5 unread tokens left out; annealer on the real text from random keys reached -2.73"
   },
   "class": "read in part",
   "key": "recovered",
@@ -178,10 +196,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.938462,
+  "fraction_read": 0.953846,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "Marked runs in reading.md. Count the 64 divided words plus one conservative hole for 65. Exclude three uncertain words and that sign.",
+  "fraction_read_source": "Marked runs in reading.md. Count the 64 divided words plus one conservative hole for 65. Exclude two uncertain words and that sign. 14 Dec 2026: the blotted digit of D20 read as 2 (human blind check, one reader), so حوادث is read: 62/65.",
   "verification": [
    "key confirms",
    "statistical test"
@@ -193,6 +211,12 @@
     "role": "solution",
     "date": "2026-12-12",
     "note": "Craig Vander Galien directed the work. OpenAI Codex transcribed the figures, aligned the p. 13 draft, recovered the table and prepared the Arabic, English and replay. Anthropic Claude Opus 5.5 consulted the transcription convention for 2 and 3, checked rows 7–13 against the image and wrote a separate decoder. No human sign check or outside verification is claimed."
+   },
+   {
+    "who": "williamsv",
+    "role": "verification",
+    "date": "2026-12-14",
+    "note": "William L. L. Williams V (with Google Gemini and Claude): blotted digit of D20 read as 2 in human blind checks with controls (two readers; the second, an unnamed family member of the author, chose among nine options on 15 Dec 2026); 61/65 -> 62/65."
    }
   ],
   "key_file": "KEY.tsv",
@@ -209,7 +233,7 @@
     "cipher_markup": "⟦⟧",
     "cipher_words": 65,
     "holes": 4,
-    "read_share": 0.938462,
+    "read_share": 0.953846,
     "summary": "The governor reports ordering a reserve of a hundred men in gendarmerie uniform and an army alert in case of several incidents.",
     "note": "Only the cipher words enter the count. The transcription of the surrounding clear prose is tentative. See NOTES.md for the marks."
    }

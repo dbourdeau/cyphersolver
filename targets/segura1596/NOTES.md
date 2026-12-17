@@ -8,7 +8,7 @@ BnF espagnol 336 no. 99 ff.196r–198r; Gallica btv1b100325613 views 336–340. 
 Tomokiyo's GL.htm marks the volume Most Solved after Lasry's 2023 work on other letters; spanish3.htm and unsolved.htm still explicitly list this short letter undeciphered. The live pages were obtained over HTTP with a descriptive User-Agent after HTTPS failed. No external plaintext for this target was found or used. This is the last item on that list, not an independent audit of every letter in the volume.
 
 ## Access
-Gallica highres, IIIF, item and manifest requests failed with 403; the browser failed too. Wikimedia Commons mirrors supplied the full-resolution images using a descriptive User-Agent. Files are named `Espagnol_336_-_btv1b100325613_(338_of_366).jpg` (substitute view number). The public-domain manuscript is BnF's; only small attributed crops are published here. Views 334–342 and nearby later letters were inspected, including all five written target pages; no decipherment was visible. The dateline and signature are on view 340.
+Gallica highres, IIIF, item and manifest requests failed with 403; the browser failed too. Wikimedia Commons mirrors supplied the full-resolution images using a descriptive User-Agent. (Update, 14-15 Dec 2026: an outside verifier fetched native crops of f337 and f338 from the `openapi.bnf.fr` IIIF v3 host, so the 403 above no longer holds for that host; see "Independent check" below. Not re-tested here.) Files are named `Espagnol_336_-_btv1b100325613_(338_of_366).jpg` (substitute view number). The public-domain manuscript is BnF's; only small attributed crops are published here. Views 334–342 and nearby later letters were inspected, including all five written target pages; no decipherment was visible. The dateline and signature are on view 340.
 
 ## Result
 
@@ -45,6 +45,10 @@ No cipher token lacks a proposed value. Six tentative singleton assignments are 
 - [x] print: GL.htm, spanish3.htm, spanish4.htm, unsolved.htm and web/library searches checked; target still listed undeciphered.
 - [x] key-rebuild: three annealing variants, then image-based segmentation and extension to every sign used.
 - [x] retry: every run decoded with final key; six context-dependent tokens retained as M rather than claimed certain.
+
+## Independent check (issue 2408, 14 Dec 2026)
+
+minimumnz, with Gemini 4 Neon (Medium) as an AI tool, made a blind transcription of both cipher passages (125 tokens, f. 196v and f. 197r) from Gallica IIIF crops and compared it sign by sign with `cipher_final.txt`: no differences. The token counts match the repo (125 in all, 38 in passage A and 87 in passage B), checked here from `cipher_final.txt`. The check supports the six grade-M singleton shapes (Hd, rd, openC, Q, X, ud) as inked shapes only; their values stay context-dependent, because there is no external key, so no grade, count or outcome changes. The verifier read `key.json` first, so the sign labels are this folder's inventory: blind to the transcription, not to the sign set. No person checked the scans, and this is not a review of the reading as sentences. The scan itself was not opened here.
 
 ## Reproduction and publication
 
