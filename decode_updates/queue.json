@@ -14426,9 +14426,11 @@
   "duran1718": {
    "writeup": null,
    "key": {
-    "none": "No key found: the nine legation keys R10189-R10197 do not cover the range (112 of 317 groups above 530) and none reads; the 1718 war-office code is not on DECODE or in print."
+    "file": "targets/duran1718/key_ciphertext_only.tsv",
+    "lang": "es",
+    "how": "122-entry syllable and word code recovered from the ciphertext alone by Vincent Johansson (GitHub OrjanLax345, with an AI assistant), issue #2537, 16 Dec 2026; applied here to the 520-group transcription it decodes 457 groups (87.9%). Not tested held-out; 34 of the 120 entries in use are singletons. HELD: do not send until the contributor has agreed to the DECODE credit and the key has had a held-out test."
    },
-   "cite": null,
+   "cite": "Vincent Johansson (OrjanLax345, with Antigravity / Gemini), key and decode of R10181 from the ciphertext alone, https://github.com/OrjanLax345/computational-philology-cryptanalysis (results_france_spain.json), issue #2537, 16 Dec 2026; checked here 17 Dec 2026 (targets/duran1718/NOTES.md).",
    "fields": {
     "sender": "Miguel Fernández Durán, Secretario del Despacho de Guerra",
     "receiver": "Vicente Bacallar y Sanna, marqués de San Felipe, Spanish envoy at Genoa",
@@ -14442,7 +14444,7 @@
     "R10181": {
      "decode_status": "Non-decrypted",
      "proposed": "Non-decrypted",
-     "note": "Despatch of Miguel Fernández Durán (war secretariat) to the marqués de San Felipe at Genoa, El Pardo 30 Nov 1718 (cover 'en Zifra', clear closing and signature). Three pages of numerical code groups, 520 groups (176 distinct, values 10-877): image P4, 17 lines beginning 80 40 112 379 652, is the first page (a cross at its head), then P2 and P3 (found and transcribed by cmerchant98, issue #1501, 8 Dec 2026); transcription of all three pages attached, checked on the images (P4 line by line; P2-P3 against NoAutopilot's two-pass transcription, 14 doubtful groups marked). The record's four images are cover (P1), first page (P4), and the opening P2-P3 with the clear closing and signature. The nine keys of the same legation archive on DECODE (R10189-R10197, 1711-1718) were all tested and none fits; a one-part (alphabetical) ciphertext-only attack failed. Attempted 28 Oct 2026, cyphersolver targets/duran1718.",
+     "note": "Despatch of Miguel Fernández Durán (war secretariat) to the marqués de San Felipe at Genoa, El Pardo 30 Nov 1718 (cover 'en Zifra', clear closing and signature). Three pages of numerical code groups, 520 groups (176 distinct, values 10-877): image P4, 17 lines beginning 80 40 112 379 652, is the first page (a cross at its head), then P2 and P3 (found and transcribed by cmerchant98, issue #1501, 8 Dec 2026); transcription of all three pages attached, checked on the images (P4 line by line; P2-P3 against NoAutopilot's two-pass transcription, 14 doubtful groups marked). The record's four images are cover (P1), first page (P4), and the opening P2-P3 with the clear closing and signature. The nine keys of the same legation archive on DECODE (R10189-R10197, 1711-1718) were all tested and none fits; a one-part (alphabetical) ciphertext-only attack failed. Attempted 28 Oct 2026, cyphersolver targets/duran1718. 17 Dec 2026 (issue #2537): a 122-entry key recovered from the ciphertext alone by Vincent Johansson decodes 457 of 520 groups (87.9%) of this transcription into coherent Spanish about the arms and munitions shortage in Sicily after the surrender of Messina (Marqués de Lede, the English squadron in the Mediterranean, muskets and powder to be bought and sent); not tested held-out, so the status stays Non-decrypted and the record is not proposed as Decrypted. The date is 30 Nov 1718 (cover and closing line), not 1 Nov. Credit: Vincent Johansson. HELD until he has agreed.",
      "reading": null,
      "reading_not_needed": true,
      "transcription": [
