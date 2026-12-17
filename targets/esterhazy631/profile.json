@@ -1,0 +1,168 @@
+{
+ "schema_version": 1,
+ "target": "esterhazy631",
+ "title": "German enciphered letter of 1744 from the Esterházy papers, box 631 (Slovak National Archives; catalogue 5302)",
+ "documents": [
+  {
+   "id": "SNA_Esterhazi_box631_fig7",
+   "read": "not read",
+   "shelfmark": "Slovenský národný archív, Bratislava, fond Esterházi - čeklíska vetva, box 631, sole cipher letter, Tatra 2022 fig. 7",
+   "date": "1744 (exact date unknown)",
+   "year": 1744,
+   "country": "Habsburg Monarchy",
+   "route": "Unidentified -> unidentified (Esterházy family diplomatic papers, čeklíska vetva)",
+   "language": "German",
+   "pages": 4,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None found online. Antal & Marák (2022, p. 73, fig. 7) reproduce 12 lines of ciphertext without a reading; Antal et al. (HistoCrypt 2023, §2.1) describe box 631 as holding one 4-page German cipher letter of 1744; 2026 checks of HHCS (10.1109/ACCESS.2026.3654267), HCKC (10.1109/ACCESS.2026.3725489), and HistoCrypt 2026 (HCPortal) found no full-folio box 631 scan or matching 1744 key online.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 187,
+    "distinct": 121,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Antal & Marák (2022), Tatra Mountains Mathematical Publications 82(2), p. 73, fig. 7 (PDF SHA-256 0f6a04876aec353346466fbba5f4c5b78b4707465e4a10faac0c036ec0f586e1; native CMYK JPEG XObject tatra_p09_x00.jpg, 998 x 498 px; frames.tsv)",
+    "corrections": 12,
+    "image_quality": "fair",
+    "notes": "Dual independent visual passes (Pass A top-to-bottom, Pass B bottom-to-top) agreed on 177/187 tokens; 10 inter-pass discrepancies were settled on 16x raw + CIELAB ink-separated plates, and a pre-PR centered 16x re-audit corrected L03 g02 (795 -> 495, matching L01 g05 495) and L03 g05 (441 -> 471, wavy-top 7 middle digit), and verified L03 g11 (753, or 453), L04 g02 (766), L05 g02 (321), L07 g01 (216), and L12 g01 (814). All 12 left/right margins are intact."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Dot-separated 1-to-3-digit numerical cipher (values 2-998, zero 4-digit groups; 187 tokens, 121 distinct, IC 0.0063) with recto underlining on 3-digit groups; consistent with a 3-digit (<=999) 1744 Habsburg/Esterházy German nomenclator or codebook, distinct from box 635 fig. 6 (reaches 1178) and box 636 fig. 6 (reaches 3297).",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "dots"
+  },
+  "distinct_symbols": 121,
+  "diacritics": {
+   "used": true,
+   "note": "Recto horizontal underlining marks 3-digit groups (individually or in 2-4 group spans) while 1-digit and most 2-digit groups are un-underlined (except L2:33 inside 419.33.308)."
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "unknown",
+  "sibling_key": "SNA box 635 (Tatra 2022 fig. 6, 1741/1744 interlinear German, 22 distinct incl. 1178): 1 shared value (631, p=0.9353 pop=1000). SNA box 636 (targets/esterhazy1744, 1744 Moscow letter, values 7-1737 and 3018-3297): 14 shared distinct values (p=0.09013 pop=1000, 0 shared bigrams). Both siblings use different keys.",
+  "notes": "Post-hoc preceding-digit echo observation: 14/14 un-underlined single-digit tokens echo a digit of the immediately preceding 3-digit token (p < 0.001, exact binomial p=1.152e-08 vs p0=0.271; 8/14 exact final digit d3, p < 0.001, exact p=1.721e-05 vs p0=0.10, which holds regardless of L03 g05 471 vs initial 441, 14/14 vs 13/14, both p < 0.001). This suggests the un-underlined single digits may function as echo nulls or modifiers skipped when underlining the 3-digit lookup groups (consistent with Viennese obfuscation practice, Antal, Mírka & Kováč 2025/2026). Exact 4-token repeat 308.8.651.217 on L2 and L4. Stripping un-underlined tokens (underlined N=171, V=112) or first/last digits (P_drop_first V=69, P_drop_last V=67) does not collapse V."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found in Antal & Marák (2022), Antal et al. (HistoCrypt 2023), Antal, Mírka & Kováč (Cryptologia 50(3), 2025/2026, Vienna obfuscation survey + box 634), Antal et al. HHCS (IEEE Access 2026, 10.1109/ACCESS.2026.3654267; builder.hcportal.eu/datasets hhcs_digits_seg = 41 box 634 images), HCKC (IEEE Access 2026, 10.1109/ACCESS.2026.3725489), HistoCrypt 2026 (HCPortal), DECODE, HCPortal, or catalogue #5302.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Contributor impossiblebearclaw ran the clean-room dual-pass transcription, centered 16x LAB ink-vs-bleed-through plate audit, 2022-2026 archival sibling sweep (including box 635 fig. 6 and box 636 fig. 6), DigiCert RFC 3161 pre-decode split freeze, and reproducible leave-one-out 1740s German controls with Google Gemini.",
+  "tools": [
+   "pypdf / pypdfium2 native XObject extraction and 600 DPI rendering",
+   "reproduce_controls.py (100% stdlib structural diagnostics, Viennese null-digit projections, exact hypergeometric box-635 & box-636 overlap, 20 leave-one-out 1740s German controls)",
+   "OpenSSL RFC 3161 DigiCert timestamping"
+  ],
+  "models": [
+   "Google Gemini"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-16",
+  "last_date": "2026-12-16"
+ },
+ "solution": [
+  {
+   "date": "2026-12-16",
+   "kind": "access",
+   "what": "Downloaded Antal & Marák (2022) Tatra Mt. Math. Publ. 82 PDF (HTTP 200, 4,275,865 bytes, 22 pp., SHA-256 0f6a04876aec353346466fbba5f4c5b78b4707465e4a10faac0c036ec0f586e1), extracted native Figure 7 (box 631) and Figure 6 (box 635) CMYK JPEG XObjects and 600 DPI renders, and verified 2026 HHCS (10.1109/ACCESS.2026.3654267), HCKC (10.1109/ACCESS.2026.3725489), and HistoCrypt 2026 (HCPortal) host no full-folio box 631 scan or matching 1744 key.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "transcription",
+   "what": "Dual independent visual transcription of Figure 7 (12 lines, 187 dot-separated numeric tokens, 121 distinct, 0 clear words): 177/187 agreed between passes; 10 inter-pass discrepancies settled on 16x raw + CIELAB plates, and centered 16x re-audit corrected L03 g02 (795 -> 495) and L03 g05 (441 -> 471) and verified L03 g11 (753, or 453), L04 g02 (766), L05 g02 (321), L07 g01 (216), and L12 g01 (814). Also transcribed 23 visible codes (22 distinct) and interlinear German glosses of sibling box 635 fig. 6.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "statistics",
+   "technique": [
+    "repeat/pattern analysis",
+    "statistical test"
+   ],
+   "what": "Pre-registered 75/25 line split (Lines 1-9 train N=148; Lines 10-12 holdout) stamped via DigiCert RFC 3161 (Dec 16 14:15:39 2026 GMT). Null-digit projections do not collapse V (P_drop_first V=69, P_drop_last V=67 on full 12 lines). Cross-box comparisons show chance overlap with both box 635 fig. 6 (1 shared value 631, p=0.9353 pop=1000, box 635 reaches 1178) and box 636 fig. 6 (14 shared values, p=0.09013 pop=1000, 0 shared bigrams, box 636 reaches 3297).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "control",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Ran standalone stdlib reproduce_controls.py --full (leave-one-out order-3 German LM, identical restarts=4, iters=3000 across real, 20 shuffled, and 20 LOO 1740s German controls plus FR/LA screens): pure 2-opt swap monoalphabetic (K<=26) LOO controls recover 19/20 (95%, mean 0.951), whereas all 6 real streams (raw, underlined, P_drop_first, P_drop_last, cont_2digit, d1_3digit) score at shuffle baseline (z=-1.22 to +1.83) and cardinality-matched LOO controls (K=121, 112, 69, 67, 83, 9) recover 0/20: underdetermined at 12 lines.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "none",
+  "method": "not solved",
+  "method_basis": "Only a 12-line paragraph (187 tokens, 121 distinct, values 2-998) of the 4-page 1744 German letter in SNA box 631 is published online (Tatra 2022 fig. 7), and no matching 1744 key survives online (including 2026 HHCS/HCKC/HCPortal). Complete dual-pass diplomatic transcription, centered 16x ink-vs-bleed-through audit, cross-box 635 & 636 comparisons, and reproducible leave-one-out 1740s German controls filed; high-V substitution and ~1,000-code nomenclators are underdetermined at 12 lines (0/20 cardinality-matched LOO controls).",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0,
+  "verification": [
+   "none"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "impossiblebearclaw",
+    "role": "transcription",
+    "note": "Dual-pass diplomatic transcription of Tatra 2022 fig. 7 (SNA box 631, 12 lines, 187 tokens, 121 distinct) and sibling box 635 fig. 6 audited on centered 16x LAB plates",
+    "date": "2026-12-16"
+   },
+   {
+    "who": "impossiblebearclaw",
+    "role": "solution",
+    "note": "Attempt recorded (not solved): 2022-2026 archival sweep, Viennese null-digit projections, cross-box 635 & 636 comparisons, and reproducible LOO 1740s German controls (reproduce_controls.py)",
+    "date": "2026-12-16"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Full 4-page 1744 German cipher letter in SNA Bratislava, fond Esterházi - čeklíska vetva, box 631",
+    "blocker": "needs-physical-access",
+    "detail": "Only a 12-line paragraph (187 tokens) is published as Figure 7 of Antal & Marák (2022); 2026 HHCS/HCKC/HCPortal checks confirm the remaining pages remain unpublished in the Slovak National Archives, Drotárska cesta 42, Bratislava."
+   },
+   {
+    "item": "1744 3-digit (<=999) Habsburg/Esterházy German nomenclator key",
+    "blocker": "no-key-material",
+    "detail": "No matching 1744 key is digitized on DECODE, HCPortal, or HCKC; candidates include HHStA R1562 (1743 German, <1000) and the 3-digit Maria Theresa-Esterházy key reported in the ÖStA for the 31 July 1744 Dorotheum letter."
+   }
+  ]
+ }
+}
