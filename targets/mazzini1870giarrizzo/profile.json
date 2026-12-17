@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "11035",
-      "read": "read",
+      "read": "not read",
       "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXXIX (Epistolario LVI), letter VMMMMLXXXVI, pp. 6; Inedita. Da una copia, di pugno d'Aurelio Saffi (Museo del Risorgimento di Roma)",
       "date": "[Genova], 9 febbraio [1870]",
       "year": 1870,
@@ -219,9 +219,9 @@
     },
     "class": "read in part",
     "key": "recovered",
-    "method": "read after matching with key from external sources",
-    "method_basis": "The key text is named by Mazzini in a letter to the same correspondent (vol. LXXXIX p. 255); the system is his known verse index (mazzini1870, mazzini1859_lugano).",
-    "key_evidence": "Mazzini names 'Sparse le treccie morbide etc. dell'Ermengarda' as the key fixed with Giarrizzo (p. 255); all 66 groups decode with it; Mazzini's copy drops the S of 'Sguardo' (line VI), forced by six groups.",
+    "method": "read with known key",
+    "method_basis": "Mazzini names the key text to Giarrizzo himself (vol. LXXXIX p. 255; also pp. 170 and 279-280); the system is his known verse index (mazzini1870, mazzini1859_lugano).",
+    "key_evidence": "Mazzini names 'Sparse le treccie morbide etc. dell'Ermengarda' as the key fixed with Giarrizzo (p. 255); all 66 groups decode with Manzoni's printed stanza ('Sparsa', 'trecce'), except that Mazzini's copy drops the S of 'Sguardo' (line VI), forced by six groups.",
     "verification": [
       "key confirms",
       "matched control"
@@ -243,22 +243,27 @@
     "fraction_read": 0.953,
     "fraction_read_method": "measured",
     "fraction_read_unit": "tokens",
-    "fraction_read_source": "285 of 299 numbers give the reading's letter exactly (docs/_replay.py). By words: 59 of 66 cipher groups read with nothing supplied (61 of 68 words). Words Mazzini abbreviated himself (', etc.') are counted as read; NOTES.md gives the strict count.",
+    "fraction_read_source": "285 of 299 numbers give the reading's letter exactly (docs/_replay.py). By cipher words (one per printed group): 59 of 66 give the reading exactly; the 2 in 11035 are unidentified names (decoded, not read), so 57 of 64 in the four read letters. Mazzini's own ', etc.' abbreviations count as read.",
     "gaps": [
       {
-        "item": "11041: pre[s]en (s not given), trabo[c]ca[n]do (key gives trabocado), [nel] centr (III. missing before 3.2.1), [agite] (key gives aote: 12 printed for 1.2), [agir] (key gives ocgir)",
+        "item": "11041: pre[s]en, trabo[c]ca[n]do, [nel] centr, [agite] (12 printed for 1.2), [agir] (key gives ocgir)",
         "blocker": "needs-physical-access",
         "detail": "The printed edition is the only witness used; the copies in Aurelio Saffi's hand (Museo del Risorgimento, Rome) would settle the numbers."
       },
       {
         "item": "11042: one group not read (key gives sgilo)",
         "blocker": "needs-physical-access",
-        "detail": "The printed edition is the only witness used; the copies in Aurelio Saffi's hand (Museo del Risorgimento, Rome) would settle the numbers."
+        "detail": "Same copies."
       },
       {
         "item": "11050: one abbreviation not identified (key gives dap.)",
         "blocker": "needs-physical-access",
-        "detail": "The printed edition is the only witness used; the copies in Aurelio Saffi's hand (Museo del Risorgimento, Rome) would settle the numbers."
+        "detail": "Same copies."
+      },
+      {
+        "item": "11035: two names (castelai, calf.) decoded but not identified",
+        "blocker": "workable",
+        "detail": "Castellani (the jeweller) is a lead for castelai; needs a source naming him with Giarrizzo."
       },
       {
         "item": "Bare code numbers in all five letters (5., 7., 19., 20., 44., 55., 70., 71. and others): people and places",
@@ -268,7 +273,7 @@
       {
         "item": "11036 (to Aristide Salvatori, pp. 21-22): another key",
         "blocker": "no-key-material",
-        "detail": "Not Manzoni, Byron or Foscolo; not part of this target."
+        "detail": "Not Manzoni stanza 1, Byron, Foscolo 1-7 or Berchet. Lead: on p. 170 Mazzini asks for verses 20 and 21 of the Ermengarda chorus to decipher two words, so a correspondent used the chorus beyond stanza 1; to test on 11036 with the whole chorus. Not part of this target."
       }
     ],
     "texts": [
@@ -280,12 +285,12 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "it",
-        "state": "read",
+        "state": "decoded, not read",
         "cipher_words": 2,
         "holes": 0,
         "read_share": 1.0,
         "summary": "The jeweller noted to 9 and Castelai, whom we shall from now on call 70.",
-        "note": "All cipher words read."
+        "note": "Both cipher words decode letter for letter (castelai, calf.) but are names not yet identified. Lead (Gemini, not checked by us): a footnote to letter VMMMMCXLI (to Le Piane, 16 Apr 1870) names 'l'orefice' as Alessandro Castellani, the Roman jeweller in Naples; 11035 speaks of 'il gioielliere'. Not adopted until checked."
       },
       {
         "doc": "11038",
@@ -311,11 +316,11 @@
         "translation": "translation.md",
         "language": "it",
         "state": "read in part",
-        "cipher_words": 28,
+        "cipher_words": 27,
         "holes": 5,
-        "read_share": 0.821,
+        "read_share": 0.815,
         "summary": "If 19, it would mean quiet on the continent.",
-        "note": "5 holes in 28 cipher words, over the floor of 2."
+        "note": "5 holes in 27 cipher words, over the floor of 2."
       },
       {
         "doc": "11042",
@@ -326,12 +331,12 @@
         "translation": "translation.md",
         "language": "it",
         "state": "read",
-        "cipher_words": 17,
+        "cipher_words": 16,
         "holes": 1,
-        "read_share": 0.941,
-        "summary": "I can only tell you this: may God, 8, 7 and Italy bless the decision; 19.7, if it takes place, would be [#] by us?",
-        "floor_used": true,
-        "note": "Read by the short-text floor: 1 hole(s) in 17 cipher words."
+        "read_share": 0.938,
+        "summary": "I can only tell you this: may God, 8, 7 and Italy bless the decision; 19.7, if it takes place, will be [#] by us?",
+        "note": "Read by the short-text floor: 1 hole(s) in 16 cipher words.",
+        "floor_used": true
       },
       {
         "doc": "11050",
@@ -346,8 +351,8 @@
         "holes": 1,
         "read_share": 0.889,
         "summary": "As for me, [#] I ask for a congress in 55, where you settle 19 [on the] continent, or leave me free, with a renewed pledge of 20, of course.",
-        "floor_used": true,
-        "note": "Read by the short-text floor: 1 hole(s) in 9 cipher words."
+        "note": "Read by the short-text floor: 1 hole(s) in 9 cipher words.",
+        "floor_used": true
       }
     ]
   }

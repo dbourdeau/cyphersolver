@@ -12,11 +12,11 @@ The only important things to see to now are: to spread the work ever wider in **
 
 ## 11041: to Alfonso Giarrizzo, [Genova], 21 maggio [1870]
 
-If 19, it would mean quiet on the **continent**. [..] If 20, and so without **my presence**, each must act as he can and as he sees fit. [..] Things in our **cities** are at the point where one **drop** would make it **overflow**. And if there were 20.44 among you, we too would probably be **in motion** by now. Now, if the **bands** in **Calabria** come **back to life**, **act**. If you soon hear of a **rising in the centre**, **act**. If **in the north**, **act**. If nothing, **wait**. I shall write again. [..] Our men in **Reggio** and **Cosenza** stayed idle for reasons not worth telling. In the cases I mentioned they should **[act]**. Here is a line for **Tomaso Elati** of **Reggio**, whom Del. must know.
+If 19, it would mean quiet on the **continent**. [..] If 20, and so without **my presence**, each must act as he can and as he sees fit. [..] Things in our **cities** are at the point where one **drop** would make it **overflow**. And if there were 20.44 among you, we too would probably be **in motion** by now. Now, if the **bands** in **Calabria** come **back to life**, **act**. If you soon hear of a **rising in the centre**, **act**. If **in the north**, **act**. If nothing, **wait**. I shall write again. [..] Our men in **Reggio** and **Cosenza** stayed idle for reasons not worth telling. In the cases I mentioned they should **[act]**. Here is a line for **Tomaso Alati** of **Reggio**, whom Del. must know.
 
 ## 11042: to Alfonso Giarrizzo, [Genova], 2 giugno [1870]
 
-I can only tell you this: may **God**, 8, 7 and **Italy** **bless** the **decision**; 19.7, if it **takes place**, **would be** [#] **by** **us**? I too am writing to 44 and elsewhere in the **southern** **continent** [the mainland south]. It may still be that 19 **sets out** **from** the **continent**. And in that case I need not even tell you: **act at once**.
+I can only tell you this: may **God**, 8, 7 and **Italy** **bless** the **decision**; 19.7, if it **takes place**, **will be** [#] **by** **us**? I too am writing to 44 and elsewhere in the **southern** **continent** [the mainland south]. It may still be that 19 **sets out** **from** the **continent**. And in that case I need not even tell you: **act at once**.
 
 ## 11050: to Alfonso Giarrizzo, Messina, [Genova, .... luglio 1870]
 
