@@ -58,12 +58,13 @@ The unchanged grid gives T23 *ignoriamo oggetto*, T28 *ripeto arciduca Alberto i
 - T25 overstrike - blocker: illegible. The stroke is obscured and there is no undamaged duplicate.
 - Spelling defects, numbers and doubtful name forms - blocker: too-short. No second occurrence settles these readings.
 - Individual identifications and the purpose of the dispensation - blocker: too-short. The cover does not name the parties.
+- ASN Borbone fascio 1668 (Vienna legation key) - blocker: needs-physical-access. The closer Naples lead is not in DECODE; the ten DECODE sheets of fascio 1666 (R9532–R9541) do not match.
 
 ## Escalation
 
 - [x] siblings: checked the 60-image file and divided the systems. Compared recurrent addresses, signatures and the related Vienna and Rome traffic.
 - [x] clear-pages: checked covers and receipts including images 40, 43 and 60. No parallel reading found.
-- [ ] known-keys: checked the public previews of [DECODE R9532–R9541](PRIOR_ART.md). The maintainers will compare the ten full sheets with the reconstructed table. A match would change the method label to “read with known key”.
+- [x] known-keys: compared the ten full DECODE sheets R9532–R9541 on 17 Dec 2026 (PR review of #2326): all are alphabetical one-part code lists, none a 27 x 10 shifted syllabary; the S.M., V.E. and punctuation values differ; no match ([PRIOR_ART.md](PRIOR_ART.md)). The method stays key recovered from ciphertext-only.
 - [x] print: checked the official inventory, catalogues and phrase searches. No matching text found. The exile correspondence is not exhausted.
 - [x] key-rebuild: tested separate row and column shifts, repeated syllables, endings and the unshifted high values.
 - [x] retry: revisited doubtful signs, including the T31 variant. Later conjectures have no part in the strict count.

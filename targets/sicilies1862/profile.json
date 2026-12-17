@@ -411,7 +411,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "unknown",
-   "where": "Comparison with the full key sheets in DECODE R9532–R9541 is pending. See PRIOR_ART.md."
+   "where": "Compared on 17 Dec 2026 (PR review of #2326) with the ten full DECODE key sheets R9532–R9541 (ASN Borbone fascio 1666): all are alphabetical one-part code lists, none the shifted 27 x 10 syllabary; no match. The closer lead, ASN Borbone fascio 1668 (Vienna legation), is not in DECODE and is unchecked. See PRIOR_ART.md."
   },
   "inputs": [
    "images",
@@ -468,6 +468,15 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 807 tokens, 156 types, it-modern order 4: reading -2.164 per letter; random keys -4.073 (z 11.3); key annealed onto shuffled ciphertext best -2.468 (mean -2.502, z 12.7); annealer on the real text -2.463. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "control",
+   "technique": [
+    "key matching"
+   ],
+   "what": "PR review of #2326: the ten full-resolution DECODE key sheets R9532-R9541 (ASN Borbone fascio 1666; 21 images) compared with the reconstructed table. Every sheet is an alphabetical one-part code list of words and syllables with a second homophone column; none is a 27 x 10 grid, none has the ba be bi bo bu / ab eb ib ob ub order or an indicator shifting rows and columns. Spot checks of the unshifted high codes (S.M. 621/821, V.E. 660/860, stop 662/862, comma 664/666) against R9532 (S.M. 545/1390, virgola 554-556/1399-1401, punto 622-623/1467-1468) and R9535 (V.E. 1894/295, virgola 1886/287): no agreement. No match; the method stays key recovered from ciphertext-only.",
+   "result": "ruled out"
   }
  ],
  "outcome": {
@@ -520,7 +529,8 @@
     "read_share": 0.857143,
     "cipher_markup": "⟦⟧",
     "summary": "An expected visit by Count Trani.",
-    "note": "Estimated word divisions in words.tsv. Clear headings and indicators excluded. Only the tail beginning at group 16 is counted."
+    "note": "Estimated word divisions in words.tsv. Clear headings and indicators excluded. Only the tail beginning at group 16 is counted.",
+    "reading_review": {"grade": "B", "by": "PR review of #2326 (AI agent, for the maintainers); not a person", "reader_kind": "model", "independent": true, "date": "2026-12-17", "note": "One coherent sentence (Trani, the Empress) with two holes and the Empress as a guessed high code; tail of 51 groups only."}
    },
    {
     "doc": [
@@ -538,7 +548,8 @@
     "read_share": 0.882353,
     "cipher_markup": "⟦⟧",
     "summary": "Deserters arrive and ask for money.",
-    "note": "Estimated word divisions in words.tsv. Clear headings and indicators excluded."
+    "note": "Estimated word divisions in words.tsv. Clear headings and indicators excluded.",
+    "reading_review": {"grade": "A", "by": "PR review of #2326 (AI agent, for the maintainers); not a person", "reader_kind": "model", "independent": true, "date": "2026-12-17", "note": "Deserters arriving on the Adriatic, money asked, Carini telegraphed: coherent, two scattered holes."}
    },
    {
     "doc": [
@@ -556,7 +567,8 @@
     "read_share": 0.952381,
     "cipher_markup": "⟦⟧",
     "summary": "Accounts sent by post with a request for leave.",
-    "note": "Estimated word divisions in words.tsv. Clear headings and indicators excluded."
+    "note": "Estimated word divisions in words.tsv. Clear headings and indicators excluded.",
+    "reading_review": {"grade": "A", "by": "PR review of #2326 (AI agent, for the maintainers); not a person", "reader_kind": "model", "independent": true, "date": "2026-12-17", "note": "Coherent sentence on the accounts and a request for leave; one hole (signature)."}
    },
    {
     "doc": [
@@ -574,7 +586,8 @@
     "read_share": 0.833333,
     "cipher_markup": "⟦⟧",
     "summary": "Payment instructions and a report on an audience.",
-    "note": "Estimated word divisions in words.tsv. Clear headings and indicators excluded."
+    "note": "Estimated word divisions in words.tsv. Clear headings and indicators excluded.",
+    "reading_review": {"grade": "B", "by": "PR review of #2326 (AI agent, for the maintainers); not a person", "reader_kind": "model", "independent": true, "date": "2026-12-17", "note": "Second half coherent (Empress better, Austria will not support deserters, stop payments); first clause has three holes."}
    },
    {
     "doc": [
@@ -592,7 +605,8 @@
     "read_share": 0.666667,
     "cipher_markup": "⟦⟧",
     "summary": "A departure for Gratz. The purpose is unknown.",
-    "note": "Estimated word divisions in words.tsv. Clear headings and indicators excluded."
+    "note": "Estimated word divisions in words.tsv. Clear headings and indicators excluded.",
+    "reading_review": {"grade": "B", "by": "PR review of #2326 (AI agent, for the maintainers); not a person", "reader_kind": "model", "independent": true, "date": "2026-12-17", "note": "Veneziani to Gratz, men induced to desert, purpose unknown: coherent frame, several holes (12/18)."}
    },
    {
     "doc": [
@@ -610,7 +624,8 @@
     "read_share": 0.7,
     "cipher_markup": "⟦⟧",
     "summary": "A proposed loan and a promised letter.",
-    "note": "Estimated word divisions in words.tsv. Clear headings and indicators excluded."
+    "note": "Estimated word divisions in words.tsv. Clear headings and indicators excluded.",
+    "reading_review": {"grade": "B", "by": "PR review of #2326 (AI agent, for the maintainers); not a person", "reader_kind": "model", "independent": true, "date": "2026-12-17", "note": "Loan offer and a letter to Szechenij: sense clear, several high-code guesses held as holes (21/30)."}
    },
    {
     "doc": [
@@ -628,7 +643,8 @@
     "read_share": 0.888889,
     "cipher_markup": "⟦⟧",
     "summary": "Illness and a shortage of money.",
-    "note": "Estimated word divisions in words.tsv. Clear headings and indicators excluded."
+    "note": "Estimated word divisions in words.tsv. Clear headings and indicators excluded.",
+    "reading_review": {"grade": "A", "by": "PR review of #2326 (AI agent, for the maintainers); not a person", "reader_kind": "model", "independent": true, "date": "2026-12-17", "note": "Very ill, cannot write; men arriving in crowds; money short; payments made. Coherent, two holes."}
    },
    {
     "doc": [
@@ -646,7 +662,8 @@
     "read_share": 0.846154,
     "cipher_markup": "⟦⟧",
     "summary": "Arrivals and plans to leave Trieste.",
-    "note": "Estimated word divisions in words.tsv. Clear headings and indicators excluded."
+    "note": "Estimated word divisions in words.tsv. Clear headings and indicators excluded.",
+    "reading_review": {"grade": "A", "by": "PR review of #2326 (AI agent, for the maintainers); not a person", "reader_kind": "model", "independent": true, "date": "2026-12-17", "note": "Lieutenant Borelli's arrival, others joining the Austrian army, leaving Trieste on doctors' orders: coherent, scattered holes."}
    },
    {
     "doc": [
@@ -664,7 +681,8 @@
     "read_share": 0.611111,
     "cipher_markup": "⟦⟧",
     "summary": "Inquiry about health.",
-    "note": "Estimated word divisions in words.tsv. Clear headings and indicators excluded."
+    "note": "Estimated word divisions in words.tsv. Clear headings and indicators excluded.",
+    "reading_review": {"grade": "B", "by": "PR review of #2326 (AI agent, for the maintainers); not a person", "reader_kind": "model", "independent": true, "date": "2026-12-17", "note": "Sense clear (news of the King's health; the Empress returned in bad state) but carried largely by high-code guesses held as holes; 11/18."}
    },
    {
     "doc": [
@@ -682,7 +700,8 @@
     "read_share": 0.741935,
     "cipher_markup": "⟦⟧",
     "summary": "Archduke Alberto has recovered.",
-    "note": "Estimated word divisions in words.tsv. Clear headings and indicators excluded."
+    "note": "Estimated word divisions in words.tsv. Clear headings and indicators excluded.",
+    "reading_review": {"grade": "B", "by": "PR review of #2326 (AI agent, for the maintainers); not a person", "reader_kind": "model", "independent": true, "date": "2026-12-17", "note": "Archduke Albrecht recovered, the Empress no better: coherent; opening clauses holed (23/31)."}
    },
    {
     "doc": [
@@ -700,7 +719,8 @@
     "read_share": 0.809524,
     "cipher_markup": "⟦⟧",
     "summary": "An apology for using the wrong cipher setting.",
-    "note": "Estimated word divisions in words.tsv. Clear headings and indicators excluded."
+    "note": "Estimated word divisions in words.tsv. Clear headings and indicators excluded.",
+    "reading_review": {"grade": "A", "by": "PR review of #2326 (AI agent, for the maintainers); not a person", "reader_kind": "model", "independent": true, "date": "2026-12-17", "note": "The 5 June dispatch enciphered with the wrong key, apology: coherent; the key numbers are composites held as holes."}
    },
    {
     "doc": [
@@ -718,7 +738,8 @@
     "read_share": 0.676471,
     "cipher_markup": "⟦⟧",
     "summary": "A request for instructions and cheaper accommodation.",
-    "note": "Estimated word divisions in words.tsv. Clear headings and indicators excluded."
+    "note": "Estimated word divisions in words.tsv. Clear headings and indicators excluded.",
+    "reading_review": {"grade": "B", "by": "PR review of #2326 (AI agent, for the maintainers); not a person", "reader_kind": "model", "independent": true, "date": "2026-12-17", "note": "Services useless for now, asks leave to await orders at a cheaper residence: coherent second half, first clause holed (23/34)."}
    },
    {
     "doc": [
@@ -736,7 +757,8 @@
     "read_share": 0.71875,
     "cipher_markup": "⟦⟧",
     "summary": "A request, a dispensation and a contract. The parties remain uncertain.",
-    "note": "Estimated word divisions in words.tsv. Clear headings and indicators excluded."
+    "note": "Estimated word divisions in words.tsv. Clear headings and indicators excluded.",
+    "reading_review": {"grade": "B", "by": "PR review of #2326 (AI agent, for the maintainers); not a person", "reader_kind": "model", "independent": true, "date": "2026-12-17", "note": "Szecheniy leaves with the request concerning Maria Annunziata and the dispensation; contract to be made here: coherent with names and several holes (23/32). Body groups 41-45 follow the later scan reading."}
    }
   ],
   "key_file": "key.json",
@@ -750,6 +772,11 @@
     "item": "T25 overstrike",
     "blocker": "illegible",
     "detail": "No duplicate found."
+   },
+   {
+    "item": "ASN Borbone fascio 1668 (Vienna legation key)",
+    "blocker": "needs-physical-access",
+    "detail": "The closer Naples lead (Vienna legation, Trieste and Venice during Petrulla's mission) is not in DECODE; the ten DECODE sheets of fascio 1666 do not match."
    }
   ],
   "validation": {

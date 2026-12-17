@@ -1,6 +1,6 @@
 # Government in exile, Vienna–Rome · 14 December 2026
 
-Prior solution unknown. The available material does not establish whether the reconstructed table survives in Naples.
+Prior solution unknown. The ten DECODE key sheets of ASN Borbone fascio 1666 do not match the reconstructed table (full-sheet comparison below, 17 Dec 2026); the closer lead, fascio 1668, is not online.
 
 ## Naples key comparison
 
@@ -22,6 +22,10 @@ The full DECODE public list supplied ten key records omitted from the smaller ba
 | [9541](https://de-crypt.org/decrypt-web/RecordsView/9541) | Genoa | 1859 | 2 |
 
 The previews are 200 pixels wide. If a sheet matches the reconstructed table, the method label changes to “read with known key” and the reading stands. “Simple substitution” is a catalogue description, insufficient to exclude an ordered syllabary. Compare ba be bi bo bu / ab eb ib ob ub, the transition from za to cluster rows, separate row and column shifts, codes 45 30 and 44 under indicator 50, and the unshifted punctuation pairs 661/861 and 662/862. No identity or contradiction can yet be established. Esteri 2337 records 9568 and 9574 concern Munich and Trieste in 1860. Their previews show correspondence, not a legible table. No images are reproduced.
+
+### Full-sheet comparison, 17 Dec 2026
+
+The maintainers compared the full-resolution DECODE images of R9532–R9541 (21 images: one cover and one sheet per record, R9539 with a cover, a wrapper and one sheet; PR review of #2326). Every one of the ten sheets is an alphabetical one-part code list of words and syllables (a, ab-ba, abbia ... zu, then punctuation), numbered in sequence with a second homophone column. None is a 27 × 10 grid, none has the ba be bi bo bu / ab eb ib ob ub vowel order, and none uses an indicator that shifts rows and columns. Spot checks of the unshifted high codes of Code 2 (S.M. 621/821, V.E. 660/860, stop 662/862, comma 664/666): R9532 (Algiers) has S.M. 545/1390, virgola 554–556/1399–1401, punto 622–623/1467–1468; R9535 (Brussels) has V.E. o E.V. 1894/295, virgola 1886/287. No agreement. **No match**: the method stays "key recovered from ciphertext-only". Fascio 1668 (Vienna legation) is not in DECODE and remains a needs-physical-access gap. No images are reproduced.
 
 ## Search record
 
