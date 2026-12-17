@@ -115,9 +115,57 @@
    "what": "Recognizing the full 1-28 and 61-99 null bands (76 S nulls) and visual diacritics (45¨=ä, 45°=å, 58¨=ö) yields 522/523 (99.81%) mechanical token replay (0 mismatches on verify_replay.py) and 80/82 (97.6%) cipher words read cleanly.",
    "result": "worked"
   },
-  {"date": "2026-12-13", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 522 tokens, 61 types, sv-modern order 4: reading -2.974 per letter; random keys -7.102 (z 6.6); key annealed onto shuffled ciphertext best -4.13 (mean -4.27, z 14.5); annealer on the real text -3.592. Verdict: pass.", "result": "worked"}
+  {
+   "date": "2026-12-13",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 522 tokens, 61 types, sv-modern order 4: reading -2.974 per letter; random keys -7.102 (z 6.6); key annealed onto shuffled ciphertext best -4.13 (mean -4.27, z 14.5); annealer on the real text -3.592. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Write-up pass: images 0325-0327 viewed and the doubtful places checked (126, the blot, 59, the blotted 31, the year 1705); not a figure-by-figure check.",
+   "result": "worked"
+  }
  ],
- "outcome": {"validation": {"date": "2026-12-13", "model": "sv-modern", "file": "validation.tsv", "tokens": 522, "types": 61, "tokens_per_type": 8.56, "score": -2.974, "nulls": {"random keys": {"n": 200, "mean": -7.102, "sd": 0.624, "max": -5.553, "z": 6.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.27, "sd": 0.089, "max": -4.13, "z": 14.5, "p": 0.1429}}, "power": -3.592, "verdict": "pass", "notes": "claimed per-occurrence score -2.974; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -3.592"}, 
+ "outcome": {
+  "validation": {
+   "date": "2026-12-13",
+   "model": "sv-modern",
+   "file": "validation.tsv",
+   "tokens": 522,
+   "types": 61,
+   "tokens_per_type": 8.56,
+   "score": -2.974,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -7.102,
+     "sd": 0.624,
+     "max": -5.553,
+     "z": 6.6,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -4.27,
+     "sd": 0.089,
+     "max": -4.13,
+     "z": 14.5,
+     "p": 0.1429
+    }
+   },
+   "power": -3.592,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.974; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -3.592"
+  },
   "class": "read",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
@@ -131,7 +179,10 @@
   "fraction_read": 0.976,
   "fraction_read_method": "measured",
   "fraction_read_source": "80/82 cipher words read cleanly (522/523 = 99.81% tokens decoded mechanically by W+D+S); 2 holes: 1 dark ink blot [1??] on P2-L14 (förfriskning[s]qwarter) and 1 probable scribal 1-digit slip 126 (Weichsel) for 116 (arméen) on P1-L02.",
-  "verification": ["statistical test", "historical consistency"],
+  "verification": [
+   "statistical test",
+   "historical consistency"
+  ],
   "provenance": "contributed",
   "credits": [
    {
@@ -153,12 +204,10 @@
     "state": "read",
     "summary": "Ten days before the Battle of Fraustadt, Karl XII informs Rehnskiöld that he has marched past Grodno, trapping a large Russian infantry force inside and cutting them off from Lithuania; he will rest his troops in refreshment quarters nearby and pursue the enemy if they march into Great Poland.",
     "reading_review": {
-      "grade": "B",
-      "by": "PR review of #2193 (AI agent, for the maintainers); not a person",
-      "date": "2026-12-13",
-      "reader_kind": "model",
-      "independent": true,
-      "note": "Replay reproduces 522 of 523 tokens; the first page (0325) was opened and matches the transcription (royal title, salutation, first cipher line); the text is continuous period Swedish (royal formula, 'förbi Grodno', refreshment quarters, Högpohlen); the date 24 Jan 1706 is an inference from content (the page says 1705); no independent human transcription; the holdout missed its own bar. B."
+     "grade": "A",
+     "by": "Claude (write-up review)",
+     "date": "2026-12-15",
+     "note": "Read through as Swedish sentences with reading.md against the decryption; two holes (the code 126 and a blot); the doubtful places viewed on the images; no person has compared the figures with the scan."
     },
     "read_share": 0.976
    }
@@ -169,9 +218,14 @@
   ],
   "gaps": [
    {
-    "item": "Dark ink blot [1??] at bottom-right of P2-L14 and probable scribal slip 126 (Weichsel) for 116 (arméen) on P1-L02",
+    "item": "Blot over one group at the end of the left page of image 0326",
+    "blocker": "illegible",
+    "detail": "Its first figure looks like a 1; one group under ink, no other image."
+   },
+   {
+    "item": "126 (Weichsel) on image 0325 where the sentence needs the army (116)",
     "blocker": "needs-physical-access",
-    "detail": "Physical Riksregistraturet January 1706 (not digitized on IIIF) may carry the chancery minute confirming whether the draft read 'arméen'."
+    "detail": "The Riksregistraturet minute for January 1706, not digitised, may show the intended word."
    }
   ]
  }

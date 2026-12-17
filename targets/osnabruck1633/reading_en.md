@@ -12,13 +12,13 @@
 
 > Cont[r]a co[n]ceptam bonam spem modo circum circa ciuitas hoste cincta est. Vtinam **[250100]** citius reuoca[t]us fuisset! Incipiunt ciues dubitare [si] illi iurare aut suo mandato obedire co[n]stricti sint, cum quondam *Berghum* [Hauptmann Berghun] commendantem receperint **[120: et/ac]** se cum illo mutuo iuramento constrinxerint, cum illo uiuere et mori parat[i].
 >
-> Metuo insperatum, quem tamen Deus auertat, exitum. **[250100]** capitulares, con[s]iliarios et ciues spoliare, uerberare, etiam peiora sepius comminatus est. Capitulum mille et quingentos imperiales receptori uestrae ce[l]situdinis in usum prouisionis arcis Petrinae numerauerat; duris uerbis exegit et egit pecuniam sib[i] numeratam **[120: ac/et]** in eum finem c[r]editam. Vtinam bonus dispensator inueniatur!
+> Metuo insperatum, quem tamen Deus auertat, exitum. **[250100]** capitulares, con[s]iliarios et ciues spoliare, uerberare, etiam peiora sepius comminatus est. Capitulum mille et quingentos imperiales receptori uestrae ce[l]situdinis in usum prouisionis arcis Petrinae numerauerat; duris uerbis exegit et egit pecuniam sib[i] numeratam **[120: ac/et]** in eum finem c[r]editam. Vtinam bonus dispensato[r] inueniatur!
 >
 > Peto, si possum per interpositas personas saluum conductum eundi Coloniam obtinere **[110: ab]** hoste, **[170: si/an]** sit licitum et concessum. Circumdux[i] signo literam, ne possit alius literas addere **[120: et/vel]** inde confusio oriri. [D]eus triumph[a]tor fortis det nobis de inimicis triumphum.
 >
 > *Datum Raptissime Osnabrugi 1633. 13 Aug.*
 
-*(Minor scribal slips in the mechanical cipher decode: `conta` = contra, `coceptam` = conceptam, `reuocaeus` = reuocatus [`2` for `e`], `sr` = si [`g` for `3`], `costricti` = constricti, `parata` = parati, `coniliarios` = consiliarios, `cebsitudinis` = celsitudinis [`10` for `50`], `ausum` = usum, `siba` = sibi, `cgeditam` = creditam [`7` for `g`], `circumduxa` = circumduxi, `ceus` = deus [`20` for `30`], `triumphtog` = triumphator.)*
+*(Minor scribal slips in the mechanical cipher decode: `conta` = contra, `coceptam` = conceptam, `reuocaeus` = reuocatus [`2` for `e`], `sr` = si [`g` for `3`], `costricti` = constricti, `parata` = parati, `coniliarios` = consiliarios, `cebsitudinis` = celsitudinis [`10` for `50`], `ausum` = usum, `siba` = sibi, `cgeditam` = creditam [`7` for `g`], `circumduxa` = circumduxi, `ceus` = deus [`20` for `30`], `triumphtog` = triumphator, `dispensatog` = dispensator [`7` for `g`, L19: read so at issue 2429, 15 Dec 2026; the frozen transcription has `g`].)*
 
 ---
 

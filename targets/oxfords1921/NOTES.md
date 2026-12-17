@@ -35,14 +35,21 @@ All work was done on 14 Dec 2026 by AI agents (Claude Opus 5.5) run by Andrew Be
 
 ## Transcription doubts
 
-- None that touches the reading: both readers agree on every letter. The typist's struck group at the start of line 2 of O1 is a cancelled duplicate of TPFUT.
-- The four garbled pairs are not reading doubts on the image: the copy has PO, HL, MP (O1) and YF (O2) where the readings need DO (be), UL (wh), MD (ke) and VF (ug); each is one cipher letter away, and for each the listed pair is the only one-letter change that gives it. Whether the slip is the I.R.A. typist's (whose machine was "about gone") or the Army encipherer's cannot be told.
+The two transcriptions agree on every letter. Four cipher pairs give a garbled plaintext pair; each was compared again with the page of the PDF (by the pull-request reviewing agent) and is as typed, so the copy's letters are kept. The typist's struck group at the start of line 2 of O1 is a cancelled duplicate of TPFUT.
+
+- PO (O1, rebels) - read: PO; checked: image, decode, transcription; gives fh where the sense needs be; DO is the only cipher pair that gives be.
+- HL (O1, who) - read: HL; checked: image, decode, transcription; gives ya where the sense needs wh; UL is the only pair that gives wh.
+- MP (O1, likely) - read: MP; checked: image, decode, transcription; gives ft where the sense needs ke; MD is the only pair that gives ke.
+- YF (O2, you get) - read: YF; checked: image, decode, transcription; gives hm where the sense needs ug; VF is the only pair that gives ug.
+
+Each needed pair is one letter away from the copy. Whether the slip is the I.R.A. typist's (whose machine was "about gone") or the Army encipherer's cannot be told.
 
 ## Remaining gaps
 
-- O1: re[be]ls, [wh]o and li[ke]ly rest on one restored pair each; the place-name decrypts as Kilenfaule (Killenaule), a spelling, not a restoration.
-- O2: yo[ug]et ("you get") rests on one restored pair.
-- Which Oxfordshire battalion, and who sent and received the messages, is not established (context, not a reading gap).
+- O1 re[be]ls, [wh]o and li[ke]ly, one restored pair each - blocker: needs-physical-access; the only witness is the I.R.A. typed copy, and no Army original or telegraph form is known.
+- O2 yo[ug]et ("you get"), one restored pair - blocker: needs-physical-access; the same limitation.
+
+Context, not reading gaps: which Oxfordshire battalion this was, and who sent and received the messages, is not established. The place-name decrypts as Kilenfaule (Killenaule); it is counted as read, as the encipherer's spelling. Counted strictly it would be a hole as well (22 of 28 words).
 
 ## Escalation
 
@@ -51,3 +58,4 @@ All work was done on 14 Dec 2026 by AI agents (Claude Opus 5.5) run by Andrew Be
 - [x] known-keys: the 19 R.I.C. keywords of 1921 from the Collins Papers are not this key.
 - [x] print: Mulcahy (BMH WS 1468 p. 8) on military Playfair; no printed reading of these messages found.
 - [x] key-rebuild: found by the dictionary search and independently by keyword-free annealing.
+- [x] retry: 15 Dec 2026, each of the four garbled pairs tried against every cipher pair under the square: exactly one gives the letters the sense needs, and it differs from the copy in one letter. The copy's letters are kept and the four stay marked.

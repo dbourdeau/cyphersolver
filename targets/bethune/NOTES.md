@@ -552,6 +552,16 @@ README Conventions, 16 Nov 2026: the read share counts the words written in ciph
 - The class stays read in part (the 9 and 22 Nov letters are decoded, not read); `fraction_read` (0.2, estimated) is
   unchanged.
 
+## Second look at f. 33r lines 4-8 (issue 2386, 15 Dec 2026)
+
+Craig Vander Galien (issue #2386, 14 Dec 2026; Gemini and OpenAI Codex as tools under his direction, all model work internal; he reports reviewing the check) checked `ct_f33_v2.txt` lines 4-8 against the Gallica image (1963 x 2671 overview) with `key.tsv` and the later notes; the text of Halphen's 1889 edition (pp. 16-18) is known to him only through Brice Dudout's quotations in `halphen_check.md`. He proposes no key value:
+
+- **L04** (1350-1520, 375): `66 s, q ff e 71` for `66 5, q ff v 71`. The little S and comma resemble the start of `s, x ff 71` in *promotion* on L19 (710, 1480); the sign before 71 is a closed loop with a trailing stroke. The table gives *sa pro t e c tion*, and the gloss comparison supports `66` as *sa*. This changes the alignment of these signs, and explains the older automatic output *la [5,] sition*.
+- **L05 and L07** (840-900, 440 and 1060-1090, 570): the forms before `f,` have two dots above a curved body, unlike the upright cross; he uses the existing label `e:` (as on L11) and leaves its value open. On L05 the preceding cross (845, 440) has a single bar and two short marks above; he prefers `t:` (*de*) to `ff`. On L07 after `63` the dotted sign has a low foot; not identified.
+- **L06** (1150-1170, 520 and 1490, 515): a low comma follows the 2-shaped sign (the notes give `R2,` as *par* elsewhere); the cross between `p` and `g` has two bars and two dots, labelled `ff:` with no value.
+
+Our look (15 Dec 2026, an AI agent for the maintainers, one reader, crops of L04 and of the L19 comparison from the Gallica IIIF image (native 100 px steps, small output)) : the L19 crop does show `s, x` then a barred cross and `71` in *promotion*, which is the comparison he draws on; the L04 crop is too small to separate `s,` from `5,` or `e` from `v`. The other points were not looked at. Not applied: `ct_f33_v2.txt`, `key.tsv`, the decode files and the counts are unchanged; the two dotted shapes stay unvalued (he keeps them without a new value pending an aligned parallel). Status line unchanged (in progress).
+
 ## Remaining gaps
 
 The 9 Nov 1601 (f. 33) and 22 Nov 1601 cipher runs are decoded, not read (2,849 tokens; reading audit 22 Oct 2026); the two letter lines below carry their blockers. The glyph transcription (~70% accurate) caps the decode; re-transcribe on full-resolution crops, using the glossed leaves ff. 49v-50r, 53r, 56r to fix the confusable glyphs.

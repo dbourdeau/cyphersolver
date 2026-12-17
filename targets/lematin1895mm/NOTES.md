@@ -1,5 +1,7 @@
 # Le Matin, Petite correspondance, "M. M." / "M." notices, 13 and 19 January 1895 (catalogues 9646, 9647)
 
+Status: no write-up (duplicate of lematin1895m, which has the page; 15 Dec 2026). The same two notices, key and transcription; kept for the contributor's separate solution (PR #2301, minimumnz).
+
 Status: read in part (14 Dec 2026). Key recovered from ciphertext-only; key state: recovered (monoalphabetic substitution with `x`/`z` both mapping to *u*, 19 active cipher letters).
 
 Two consecutive personal notices in the *Petite correspondance* column of *Le Matin* (Paris), p. 4, col. 1 (bottom-left):

@@ -1,0 +1,160 @@
+{
+ "sheet": "LB",
+ "written": "2026-12-15T12:58:09",
+ "order": [
+  "c_7",
+  "t_lon",
+  "t_blot",
+  "c_4",
+  "t_promis",
+  "c_9"
+ ],
+ "letters": {
+  "A": "8",
+  "B": "1",
+  "C": "7",
+  "D": "9",
+  "E": "5",
+  "F": "3",
+  "G": "4",
+  "H": "2",
+  "I": "6"
+ },
+ "items": {
+  "t_blot": {
+   "what": "latakia1947 D20 last digit of 4918? under the blot (second reader, many options)",
+   "expected": "no fixed answer; PR #2394 proposes 2 = letter H",
+   "kind": "test"
+  },
+  "c_7": {
+   "what": "control: clear 7 in 14673 (D line 2)",
+   "expected": "C",
+   "kind": "control"
+  },
+  "c_4": {
+   "what": "control: clear 4 in 61454",
+   "expected": "G",
+   "kind": "control"
+  },
+  "c_9": {
+   "what": "control: clear 9 in 94314",
+   "expected": "D",
+   "kind": "control"
+  },
+  "t_lon": {
+   "what": "clair357 f.167v l.15 first word before luy (PR #2443 reads lon; old text son)",
+   "expected": "no fixed answer; PR reads lon",
+   "kind": "test"
+  },
+  "t_promis": {
+   "what": "clair357 f.167v l.15 word after 'a' (PR #2443 reads promis; old text premier)",
+   "expected": "no fixed answer; PR reads promis",
+   "kind": "test"
+  }
+ },
+ "options_as_shown": {
+  "c_7": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "G",
+   "H",
+   "I",
+   "None of these",
+   "Can't tell"
+  ],
+  "t_lon": [
+   "son",
+   "lon",
+   "bon",
+   "Can't tell"
+  ],
+  "t_blot": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "G",
+   "H",
+   "I",
+   "None of these",
+   "Can't tell"
+  ],
+  "c_4": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "G",
+   "H",
+   "I",
+   "None of these",
+   "Can't tell"
+  ],
+  "t_promis": [
+   "premier",
+   "pareil",
+   "promis",
+   "Can't tell"
+  ],
+  "c_9": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "G",
+   "H",
+   "I",
+   "None of these",
+   "Can't tell"
+  ]
+ },
+ "images": "latakia: Exeter EUL MS 215/1/6 p.12 (lat12.png, 1440x2048); clair: Gallica btv1b9001053r view 332 crop j1 (1300x170)",
+ "boxes": {
+  "t_blot": [
+   184,
+   781,
+   21,
+   20
+  ],
+  "c_7": [
+   1199,
+   756,
+   12,
+   14
+  ],
+  "c_4": [
+   300,
+   780,
+   11,
+   21
+  ],
+  "c_9": [
+   1267,
+   753,
+   17,
+   15
+  ],
+  "t_lon": [
+   343,
+   62,
+   68,
+   52
+  ],
+  "t_promis": [
+   598,
+   60,
+   168,
+   60
+  ]
+ }
+}

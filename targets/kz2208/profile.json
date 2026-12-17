@@ -111,6 +111,15 @@
    "kind": "verification",
    "what": "Checked the complete German text against frame 800 and distinguished observed digits from restorations.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Proposals, not checked against the TIFF: rows 17 and 19 alternatives (69885 -> 67475; 313?6 -> 331?6, between befindlich and dort) reproduced with deslide.py; row 39 as before; groups stay open, reading.tsv unchanged (issue #2348, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -141,6 +150,13 @@
     "role": "key or decipherment used",
     "note": "German Admiralty Staff typewritten decipherment, used for the complete text.",
     "source": "https://catalog.archives.gov/medialz/dc-metro/rg-242/315246058/T1022/T1022-1056/T1022-1056.pdf#page=800"
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: all 43 groups compared; alternatives for rows 17 (69885) and 19 (313?6) recorded and their VB positions reproduced with deslide.py; not checked against the TIFF; groups kept open",
+    "date": "2026-12-15",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2348"
    }
   ],
   "texts": [

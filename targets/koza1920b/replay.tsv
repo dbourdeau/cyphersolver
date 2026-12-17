@@ -1,0 +1,17 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+K7	07	{07}	#####	no-value
+K7	48	ac	##	unread
+K7	72	am	##	unread
+K7	82	{82}	#####	no-value
+K7	61 64	babb	####	unread
+K7	65 43 34 67 60 48 43 64	beaabnbcaqacaabb	##############	unread
+K7	65 43 34 67 60 48 43 64	beaabnbcaqacaabb	##	unread
+K7	41 78 42 64 30 71 67 60 66	adaaahbbbhafbcaqao	##################	unread
+K7	48	ac	##	unread
+K7	22	{22}	###########	no-value
+K7	70	{70}	#	no-value
+K7	60 72 67 39 40 61 39	aqambcbrabbabr	##############	unread
+K7	17	{17}	#######	no-value
+K7	68 61 60 74 42 48 71 44 47	arbaaqakahacafaeaf	###################	unread
+K7	96	{96}	####	no-value

@@ -15,6 +15,36 @@ def tsv(name):
         return list(csv.DictReader(source, delimiter="\t"))
 
 
+# Adapter for docs/_replay.py. That comparator keeps only ASCII letters, so each Cyrillic letter is
+# written as a fixed two-letter code from a-h (brackets and word breaks of the reading are kept).
+DIVIDED = False
+POLYPHONY = {}
+SOURCES = {"key": "key.tsv", "transcription": "transcription.tsv", "reading": "reading.md"}
+ALPHABET = "абвгдежзийклмнопрстуфхцчшщъыьэюя"
+
+
+def encode(text):
+    out = []
+    for char in text.lower():
+        if char in ALPHABET:
+            n = ALPHABET.index(char)
+            out.append("abcdefgh"[n // 8] + "abcdefgh"[n % 8])
+        else:
+            out.append(char)
+    return "".join(out)
+
+
+def mechanical():
+    """One run of signs: pen gaps are not word divisions. The overwritten sign has no value."""
+    key = {row["sign"]: row["reading"] for row in tsv("key.tsv")}
+    signs = [char for row in tsv("transcription.tsv") for char in row["cipher"] if char not in " ^"]
+    return [("1", [[(c, None if key[c] == "·" else encode(key[c])) for c in signs]])]
+
+
+def reading():
+    return {"1": encode((ROOT / "reading.md").read_text(encoding="utf-8").splitlines()[2])}
+
+
 def check():
     transcription = tsv("transcription.tsv")
     key_rows = tsv("key.tsv")

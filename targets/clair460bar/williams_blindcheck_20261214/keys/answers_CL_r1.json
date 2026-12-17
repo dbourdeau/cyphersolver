@@ -1,0 +1,87 @@
+{
+ "sheet": "CL",
+ "reader": 1,
+ "raw": "CHECK CL (reader 1) | 1=Vandosme; 2=S.t; 3=dongnon; 4=aussitost; 5=luy; 6=leur; 7=commerce; 8=de Conty; 9=lres; 10=las; 11=Villeroy; 12=revenir; 13=Icy",
+ "note5": "Your red box is not well placed. May need you to fix this and redo.",
+ "items": {
+  "c1": {
+   "answer": "Vandosme",
+   "expected": "Vandosme",
+   "match": true,
+   "kind": "control"
+  },
+  "i1": {
+   "answer": "S.t",
+   "expected": "S.t",
+   "match": true,
+   "kind": "test"
+  },
+  "i2": {
+   "answer": "dongnon",
+   "expected": "dongnon",
+   "match": true,
+   "kind": "test"
+  },
+  "i5": {
+   "answer": "aussitost",
+   "expected": "aussitost",
+   "match": true,
+   "kind": "test"
+  },
+  "j1a": {
+   "answer": "luy",
+   "expected": "luy",
+   "match": true,
+   "kind": "test",
+   "status": "void: box misplaced (cut across lon/luy), not counted"
+  },
+  "i3": {
+   "answer": "leur",
+   "expected": "les",
+   "match": false,
+   "kind": "test"
+  },
+  "c2": {
+   "answer": "commerce",
+   "expected": "commerce",
+   "match": true,
+   "kind": "control"
+  },
+  "i6": {
+   "answer": "de Conty",
+   "expected": "de Conty",
+   "match": true,
+   "kind": "test"
+  },
+  "j2": {
+   "answer": "lres",
+   "expected": "lres",
+   "match": true,
+   "kind": "test"
+  },
+  "i4": {
+   "answer": "las",
+   "expected": "lar",
+   "match": false,
+   "kind": "test"
+  },
+  "c3": {
+   "answer": "Villeroy",
+   "expected": "Villeroy",
+   "match": true,
+   "kind": "control"
+  },
+  "j1b": {
+   "answer": "revenir",
+   "expected": "revenir",
+   "match": true,
+   "kind": "test"
+  },
+  "i7": {
+   "answer": "Icy",
+   "expected": "Icy",
+   "match": true,
+   "kind": "test"
+  }
+ }
+}
