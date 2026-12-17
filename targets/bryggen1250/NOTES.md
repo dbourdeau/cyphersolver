@@ -1,6 +1,6 @@
 # Catalogue 3892 · The four fish on Bryggen stick N B287
 
-Status: in progress — known key applied, extent **none (text not read)**. This submission records a completed attempt. The inscription remains open.
+Status: attempted, open — known key applied, extent **none (text not read)**. This submission records a completed attempt. The inscription remains open.
 
 The third sign is the test of whether the two four-sign groups repeat. **The third fish has three right fins. The third loop has four right punctures.** On [Nordby’s drawings, pp. 324–330][n] the sequences therefore give `arii` and `arai`. Changing the alphabet cannot make their equality patterns agree under a single one-to-one key. The most useful new evidence would be a close photograph of b9.3 under oblique light.
 
