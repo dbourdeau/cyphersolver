@@ -18,7 +18,7 @@ PAGES = [
          title='Two fragments of a Cairo Genizah cipher recipe book',
          blurb='A repeated word on the Cambridge strip and a provisional incense list on the reverse of the New York strip. Both carry a heading for ophthalmia.',
          quote='&ldquo;quickly, quickly&rdquo;', rights='Jewish Theological Seminary, ENA 3211.2'),
-    dict(slug='perf844', card_image='perf844_print.jpg', card_status='key recovered &middot; surviving phrases', label='The Ihnās papyrus', year='9th c.', y=850, place='Ihnās, Egypt', st='stuck', stt='key from the ciphertext',
+    dict(slug='perf844', card_image='perf844_papyrus.jpg', card_status='key recovered &middot; surviving phrases', label='The Ihnās papyrus', year='9th c.', y=850, place='Ihnās, Egypt', st='stuck', stt='key from the ciphertext',
          title='The secret writing on the Ihnās papyrus (Vienna PERF 844)',
          blurb='Two halves of a broken letter give the same values for eleven cipher signs.',
          quote='&ldquo;About the news&rdquo; &middot; row 1', rights='Austrian National Library, A.P. 24215 and 11016, and Karabacek, exhibition catalogue (1894), p. 226.'),
