@@ -44,7 +44,7 @@ Blind sheet HU (16 Dec 2026): five doubtful figures and one control, crops only,
 
 - 41 (Posada, form (2), line 10, group 3) - read: 41; checked: image, decode, blind reader (41); 41 is d, giving *Casso Dopez*. The ink is clear, so it is a sender's slip; the reading keeps the figure and marks [L]ópez as a hole.
 - 25 (Posada, form (3), line 4, group 1) - read: 25; checked: image, decode, blind reader (25, "or possibly 75"; ink blot); 25 = j gives *dejársele*, 75 = t would give *detársele*. Kept 25; the word is counted as read.
-- 01 (8 August, line 3, group 6) - read: 01; checked: image, decode, blind reader (07); the writer crosses his 7 (*47*, and 07 = x in *México*, line 6) and gives his 1 a hooked uncrossed stroke (01 in lines 4, 6, 7 and 8). This figure is uncrossed: 01 = r (*servicio*). Not an emendation.
+- 01 (8 August, line 3, group 6) - read: 01; checked: image, decode, blind reader (07); the writer crosses his 7 (*47*, and 07 = x in *México*, line 6) and gives his 1 a hooked uncrossed stroke (01 in lines 4, 6, 7 and 8). Ambiguous 01/07 at native resolution; read as 01 by the sense (*servicio*), counted as a one-sign slip. Not an emendation.
 - 99, 89 (8 August, line 8, groups 6 and 8) - read: 99, 89; checked: image, blind reader (99, 89). Their values rest on the sense (row 4); holes.
 - 31 (Posada, form (2), line 5, group 1) - read: 31; checked: image, decode; the first figure is written over another stroke. 31 = t (*Trucy*); 21 would be f. No second reader.
 - [struck] (Posada, form (2), line 9) - a struck-out word after *General*; checked: image; illegible under the strike, outside the cipher.

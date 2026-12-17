@@ -95,7 +95,7 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "unknown",
+   "exists": "no",
    "found": "not found",
    "used": false,
    "where": "No earlier reading located; see PRIOR_ART.md. rubio1913/NOTES.md lists both pieces as unread, in 'a two-figure code'."
@@ -283,8 +283,10 @@
     "summary": "Posada urges that Torreón be retaken at all costs, says General Trucy cannot lead troops to victory, asks that command go to Casso López with freedom of action, and promises an easier cipher by post.",
     "cipher_words": 14,
     "holes": 2,
+    "floor_used": true,
     "read_share": 0.8571,
-    "note": "Short text (under 40 cipher words, two holes): read by the floor for short texts. [?Té]llez and Casso [L]ópez are the holes."
+    "note": "Short text (under 40 cipher words, two holes): read by the floor for short texts. [?Té]llez and Casso [L]ópez are the holes.",
+    "reading_review": {"grade": "B", "by": "PR review of #2525 (AI agent, for the maintainers); not a person", "date": "2026-12-17", "note": "Short texts (14 and 15 cipher words, two holes each) inside clear Spanish telegram text; the groups decode to coherent Spanish (retake Torreon at all costs, Trucy not capable, Casso Lopez; leave to come to Mexico to confer, for the good of the service). Cipher words unspaced in the raw decryption and normalised in the reading, so B. 8 August group 2.6 reads 01 by sense though the pencil figure looks like 07."}
    },
    {
     "doc": "agosto",
@@ -299,8 +301,10 @@
     "summary": "Rubio Navarrete asks the President's leave to come to Mexico City to confer with him, for the good of the service.",
     "cipher_words": 15,
     "holes": 2,
+    "floor_used": true,
     "read_share": 0.8667,
-    "note": "Short text: read by the floor for short texts. con and Ud. are holes (row 4 set by sense)."
+    "note": "Short text: read by the floor for short texts. con and Ud. are holes (row 4 set by sense).",
+    "reading_review": {"grade": "B", "by": "PR review of #2525 (AI agent, for the maintainers); not a person", "date": "2026-12-17", "note": "Short texts (14 and 15 cipher words, two holes each) inside clear Spanish telegram text; the groups decode to coherent Spanish (retake Torreon at all costs, Trucy not capable, Casso Lopez; leave to come to Mexico to confer, for the good of the service). Cipher words unspaced in the raw decryption and normalised in the reading, so B. 8 August group 2.6 reads 01 by sense though the pencil figure looks like 07."}
    }
   ],
   "fraction_read": 0.8621
