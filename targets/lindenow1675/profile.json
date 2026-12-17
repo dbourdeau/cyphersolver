@@ -150,6 +150,137 @@
   },
   "solution": [
     {
+      "date": "2026-11-15",
+      "kind": "access",
+      "what": "The four Lindenow letters and the clear Meyercron letter fetched from Arkivalieronline (images 14, 15, 22, 67-72, 130, 131); the repository's notes on the copybook saved with them.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-11-15",
+      "kind": "transcription",
+      "what": "22 February: 196 groups read from the scan by a helper session that had no key; the reading frozen before any decoding.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-11-15",
+      "kind": "crib",
+      "technique": [
+        "crib testing",
+        "plaintext matching"
+      ],
+      "what": "The 32 groups between the clear words 'a presenté est' and 'portant en substance' aligned word for word with the Meyercron sentence of 20 February: no consistent assignment.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-11-15",
+      "kind": "crib",
+      "technique": [
+        "crib testing",
+        "plaintext matching"
+      ],
+      "what": "The same 32 groups aligned with 'de la Suede' in place of 'du Roy son Maistre': 'tout entier a l'avantage de la Suede sans qu'il y ayt la moindre realite pour sa Majeste', with both 892 groups kept (moind-re re-alite). Letters, syllables and five word codes fixed.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-11-15",
+      "kind": "hypothesis",
+      "technique": [
+        "contextual inference",
+        "key-structure hypothesis"
+      ],
+      "what": "The values carried through the other three cipher runs of the letter and the open groups read from context: 'l'armement de la Suede en Allemagne', 'les incommoditez', 'se peut faire c'est de plaindre leur malheur'. 24 values rest on one place each and on context alone; four more are single in the letter and recur only in the fitted April reading.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-11-15",
+      "kind": "transcription",
+      "what": "14 corrections to the frozen reading made against the scan and recorded (961 against 561, 20, 817, 894, the signs G26 and G27).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-11-15",
+      "kind": "prediction",
+      "technique": [
+        "key matching"
+      ],
+      "what": "A candidate key frozen and applied once to the 12 April letter (image 130), transcribed without the key: 61 of 93 groups with a value; runs 'cette', 'il ne les', 'mesler en se', no continuous text. The candidate had 24 = n, later corrected to a from the February letter, so the pass does not test the present key.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-11-15",
+      "kind": "hypothesis",
+      "technique": [
+        "contextual inference"
+      ],
+      "what": "12 April read further from context (a marriage proposal for a princess): some 25 values proposed, with three conflicts left open (ensemule for ensemble, 13 or 15, 10 where s is wanted). None taken into the key.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-11-15",
+      "kind": "sibling key",
+      "technique": [
+        "key matching"
+      ],
+      "what": "The key volume TKUA Chiffer 1670-1709, images 307-309, looked at again (309 mirrored and contrast-raised): no sheet for this family; 307 has 277 = Sielland.",
+      "result": "ruled out"
+    },
+    {
+      "date": "2026-11-15",
+      "kind": "verification",
+      "what": "Independent review by Claude Fable 5.2: all 196 groups read on the scan with no difference (not blind); the key applied by a second script; verdict revise, a partial reading only. Findings: 30 single values labelled 'supported'; the clause with 880 and 942 rests on two single values; stems in D listed for 607 against the number order.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-11-15",
+      "kind": "hypothesis",
+      "technique": [
+        "contextual inference"
+      ],
+      "what": "607 with the signs r and G18 tried as expulser, exclure, esloigner, empescher: several fit the syntax, none is fixed. Left unread.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-11-15",
+      "kind": "literature search",
+      "what": "Drafts of the copybook, Lindenow's reports and legation papers located in the Rigsarkivet catalogue (paper only, not seen); Vaupell and Aarsberetninger VI searched: no text of this letter.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-11-16",
+      "kind": "transcription",
+      "what": "11 January, 18 January and 12 April checked on the scan by Claude Fable 5.2: three groups changed (858, 559, 15).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-11-16",
+      "kind": "control",
+      "technique": [
+        "key matching"
+      ],
+      "what": "The key as it stands applied to the three other letters (decode.py): 33 of 57, 12 of 14 and 85 of 123 groups with a value; runs of French, no sentence. The letters had been seen during the work on the key, so this is a cross-letter check, not a held-out test.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-11-16",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 194 tokens, 83 types, fr-1600-letters order 4: reading -1.76 per letter; random keys -3.191 (z 10.1); key annealed onto shuffled ciphertext best -2.048 (mean -2.061, z 22.0); annealer on the real text -1.978. Verdict: pass.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-11-16",
+      "kind": "control",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "The repository's statistical validation (docs/_validate.py, model fr-1600-letters) on the 22 February letter: reading -1.760 against random keys of the same structure -3.191 (z 10.1) and keys annealed onto the shuffled ciphertext -2.061 (22 sd), above the annealer on the real text (-1.978). Verdict pass. The key was built on this letter, so this shows the reading is not what fitting alone gives; it does not test single values.",
+      "result": "worked"
+    },
+    {
       "date": "2026-12-15",
       "kind": "crib",
       "technique": [
@@ -308,7 +439,13 @@
         "read_share": 0.7674,
         "cipher_words": 43,
         "holes": 10,
-        "summary": "Dutch Estates debate sending allied troops into Swedish German territory to live off the land as the Swedes do in Brandenburg, while a hawkish faction finds this remedy not vigorous enough and urges immediate open rupture with Sweden (11 Jan); King is pleased with Lindenow's enclosed list (18 Jan)."
+        "summary": "Dutch Estates debate sending allied troops into Swedish German territory to live off the land as the Swedes do in Brandenburg, while a hawkish faction finds this remedy not vigorous enough and urges immediate open rupture with Sweden (11 Jan); King is pleased with Lindenow's enclosed list (18 Jan).",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2483 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-17",
+          "note": "Read the French reading and English translation against the decryption: cipher runs build sentences (Swedish troops into Brandenburg; the Dutch Estates' debate; partly read, 10 holes), holes are marked and not filled. Signs were not checked against the Rigsarkivet scan in this review; the January digits agree with the independent transcription already on main."
+        }
       },
       {
         "doc": "feb1675",
@@ -322,7 +459,13 @@
         "read_share": 0.9405,
         "cipher_words": 84,
         "holes": 5,
-        "summary": "Commends Lindenow's assessment of Sweden's military build-up in Germany, laments that those feeling its hardships take so little trouble to set it right, and reports that Count Niels Brahe's draft treaty is wholly to Sweden's advantage without the slightest substance for Denmark."
+        "summary": "Commends Lindenow's assessment of Sweden's military build-up in Germany, laments that those feeling its hardships take so little trouble to set it right, and reports that Count Niels Brahe's draft treaty is wholly to Sweden's advantage without the slightest substance for Denmark.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2483 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-17",
+          "note": "Read the French reading and English translation against the decryption: cipher runs build sentences (Lindenow's report on Swedish armament; the draft treaty), holes are marked and not filled. Signs were not checked against the Rigsarkivet scan in this review; the January digits agree with the independent transcription already on main."
+        }
       },
       {
         "doc": "apr1675",
@@ -336,7 +479,13 @@
         "read_share": 0.9697,
         "cipher_words": 66,
         "holes": 2,
-        "summary": "Swedish ambassador Count Niels Brahe raises Charles XI's marriage suit to Danish Princess Ulrika Eleonora alongside stalled Gottorp talks and is told the two matters must not be mixed, that this manner of making love is scarcely gallant, and that the Princess deserves a separate negotiation."
+        "summary": "Swedish ambassador Count Niels Brahe raises Charles XI's marriage suit to Danish Princess Ulrika Eleonora alongside stalled Gottorp talks and is told the two matters must not be mixed, that this manner of making love is scarcely gallant, and that the Princess deserves a separate negotiation.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2483 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-17",
+          "note": "Read the French reading and English translation against the decryption: cipher runs build sentences (the Swedish marriage suit), holes are marked and not filled. Signs were not checked against the Rigsarkivet scan in this review; the January digits agree with the independent transcription already on main."
+        }
       }
     ],
     "key_file": [
