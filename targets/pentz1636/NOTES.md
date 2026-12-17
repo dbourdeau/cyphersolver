@@ -316,3 +316,7 @@ other names on the sheet, Prizmic's paper, prior art for the sheet.
 - [x] siblings (documents 5-9): the 1645 letters at images 402-405, 408-409, 411-412, 420 transcribed and decoded with key v3 (PR #545, second part); strict 68-88 %, read in part.
 - [ ] retry (documents 5-9): settle the corrected decodes on the original; compare the later word glosses; a blind second transcription.
 - [ ] retry (documents 3-4): re-decode the Vienna letter with key v3 (64, 63, 12, 11, 9, 8 as index numbers) in a new, separately counted pass.
+
+## Second transcription of the Glückstadt letter (`pentz1630`, PR #2300)
+
+The Glückstadt letter of 14/24 Feb (1644 inferred; SHLK A IV 89, unit 274999, images 2-3) was transcribed and read a second time, independently of `astra_glueckstadt1644/`, in `targets/pentz1630/` (impossiblebearclaw, with a frozen protocol and a token-by-token comparison with this folder). The two readings differ at 26 positions (e.g. p1_L05 "nu keine" against "nur eine"); both are kept, neither is treated as the correction of the other.

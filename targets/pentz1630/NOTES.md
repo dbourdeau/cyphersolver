@@ -1,6 +1,8 @@
 # Catalogue #2565 (`pentz1630`): Christian von Pentz to King Christian IV (14/24 February, no year on leaf; 1644 inferred)
 
-Status: in progress
+Status: read in part
+
+See also: the same letter was transcribed and read independently in `targets/pentz1636/astra_glueckstadt1644/` (PR #2391, Dan Stinga). This folder is the second transcription and reading; the token-by-token comparison (26 differing positions) is in the Diff table below. One key, one letter: the two folders are kept apart because the frozen protocol and hashes of this one are path-bound.
 
 ## Archival Source, Prior Art & Workspace Disclosure
 
