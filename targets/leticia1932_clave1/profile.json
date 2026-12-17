@@ -126,7 +126,7 @@
    "length": {
     "tokens": 679,
     "unit": "code groups",
-    "measured": false,
+    "measured": true,
     "file": "transcription_garv232_ff75-76_of13.txt"
    },
    "transcription": {
@@ -157,9 +157,9 @@
     "partial": false
    },
    "length": {
-    "tokens": "unknown",
+    "tokens": 139,
     "unit": "code groups",
-    "measured": false,
+    "measured": true,
     "file": "transcription_garv241_f46_no358.txt"
    },
    "transcription": {
@@ -255,9 +255,9 @@
   "contribution": [
    "transcription"
   ],
-  "fraction_read": 0.949,
+  "fraction_read": 0.939,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Words, probable and unresolved as holes: No. 143 26/26, Pasto No. 17 57/59, Tunja No. 359 29/33: 112 of 118 = 0.949. Unread: GARV..2.3.2 ff. 75r-76r and 2.4.1 f. 46r (about 600 numbers), not attempted.",
+  "fraction_read_source": "Words, probable and unresolved as holes: 231 of 246 cipher words certain across the five texts (112/118 earlier three: No. 143 26/26, Pasto No. 17 57/59, Tunja No. 359 29/33; 119/128 the two added 17 Dec: Of. No. 13 102/109, No. 358 17/19) = 0.939. Counts from reading_ext.md, reproduced in the review of #2622 (17 Dec 2026).",
   "verification": [
    "statistical test",
    "historical consistency"
@@ -358,13 +358,20 @@
     "reading": "reading_ext.md",
     "translation": "translation_ext.md",
     "language": "es",
-    "state": "decoded, not read",
+    "state": "read in part",
     "read_share": 0.936,
     "summary": "The Pasto accountants report on 2nd Lt. Lara: mules and lorries hired for the medical company, vouchers signed against the Department of Nariño, one supplier (José María Trujillo) refusing to present them while a fraud inquiry against the officer is before the court.",
     "floor_used": false,
     "cipher_words": 109,
     "holes": 7,
-    "note": "Mechanical decoding with the frozen Clave No. 1 and a word-by-word reading by an AI agent (reading_ext.md: certain / probable counts in read_share); not yet reviewed by a person, so left as decoded, not read until a reviewer records reading_review."
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2622 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-17",
+     "independent": true,
+     "note": "Redecoded the frozen transcription of Of. No. 13 with the committed key: identical to decryption_ext.txt. reading_ext.md builds one connected telegraphic report (Lara's vouchers for mules and lorries, Trujillo refusing while a fraud inquiry is before the court, signed Rodríguez Moreno and Aquilino Bejarano). 109 words, 102 certain, 7 probable. Grade B: telegraphic, seven probable words, transcription hash taken after the first decoding."
+    },
+    "note": "Mechanical decoding with the frozen Clave No. 1 and a word-by-word reading by an AI agent (reading_ext.md: certain / probable counts in read_share). Re-classed read in part in the maintainers' review of #2622 (17 Dec 2026)."
    },
    {
     "doc": "garv241-358",
@@ -374,26 +381,33 @@
     "reading": "reading_ext.md",
     "translation": "translation_ext.md",
     "language": "es",
-    "state": "decoded, not read",
+    "state": "read in part",
     "read_share": 0.895,
-    "summary": "A short list of character ratings of 2nd Lt. Lara: frank, firm, needs control of drinking, selfless, energetic, hard-working.",
+    "summary": "A short list of character ratings of 2nd Lt. Lara: frank and firm, good military conduct, needs watching because he likes drink, selfless, energetic, makes himself respected and liked by his subordinates, hard-working.",
     "floor_used": false,
     "cipher_words": 19,
     "holes": 2,
-    "note": "Mechanical decoding with the frozen Clave No. 1 and a word-by-word reading by an AI agent (reading_ext.md: certain / probable counts in read_share); not yet reviewed by a person, so left as decoded, not read until a reviewer records reading_review."
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2622 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-17",
+     "independent": true,
+     "note": "Redecoded No. 358 with the committed key: identical to decryption_ext.txt. Read with the clear words it is a ratings list (frank and firm; good military conduct; needs watching because he likes drink; sociable, dutiful and keen; tireless at work; energetic and serious on campaign; makes himself respected and liked by subordinates; studious). 19 words, 17 certain, 2 probable. translation_ext.md must be corrected ('respects, wants to learn' is wrong)."
+    },
+    "note": "Mechanical decoding with the frozen Clave No. 1 and a word-by-word reading by an AI agent (reading_ext.md: certain / probable counts in read_share). Re-classed read in part in the maintainers' review of #2622 (17 Dec 2026)."
    }
   ],
   "key_file": "key_minguerra_clave1.tsv",
   "gaps": [
    {
-    "item": "GARV..2.3.2 ff. 75r-76r (Pasto, 16 Oct 1932, about 600 numbers) and GARV..2.4.1 f. 46r, in Clave No. 1",
-    "blocker": "not-attempted",
-    "detail": "the key is in hand; not yet transcribed"
-   },
-   {
     "item": "No. 359: three probable words and one unresolved number; Pasto No. 17: two probable words",
     "blocker": "illegible",
     "detail": "proofread by Brice Dudout (proofreading_c03.txt in leticia1932)"
+   },
+   {
+    "item": "Of. No. 13: 7 probable words; No. 358: 2 probable words",
+    "blocker": "illegible",
+    "detail": "clerk's slips or doubtful numbers; no second reading of the images"
    }
   ]
  }
