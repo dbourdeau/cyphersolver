@@ -135,6 +135,12 @@
    "kind": "reading",
    "what": "Reading by an independent model reader on the arbitrated decoding, strict rule: 252 words, 173 certain (68.7 %), 68 probable, 10 restored, 1 unresolved. Three signs added to the key (bare r = p, D** = f, U** = h) after the first reading.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "what": "Second transcription of the six articles received (issue #2536, OrjanLax345; AI-made, not blind), compared by the PR review: key equal on 22 of 24 signs (differences: bare r = p against r with one dot = p; U** = h against U2 = r); 1,049 of our 1,354 glyphs align with its 1,327 (77%), the largest difference 23 places with bare r against r with one dot. Bears on the open dot-count check; not an image check. No change to key.tsv, class or shares.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -165,6 +171,14 @@
     "note": "Key learned from the glossed reply of 10 April, three-pass transcription, decoding and reading of the 24 March letter, with Claude Opus 5.5 and Sonnet 5.5 agents; not checked by a person. Scans: Archiwum Państwowe w Łodzi, not reproduced.",
     "date": "2026-12-09",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1643"
+   },
+   {
+    "who": "orjanlax345",
+    "role": "verification",
+    "date": "2026-12-16",
+    "note": "Issue #2536: a second, AI-made transcription of the six left-column articles (not blind, made with Antigravity / Gemini): 77% of our glyphs align with it, 23 places where it has r with one dot against our bare r; key equal on 22 of 24 signs. Counted as a second transcription pass, not as a reading; class and shares unchanged",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2536",
+    "published": true
    }
   ],
   "gaps": [

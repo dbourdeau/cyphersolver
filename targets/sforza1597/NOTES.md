@@ -1,6 +1,6 @@
 # Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1597 (catalogue 1310; DECODE R5380-R5474)
 
-Status: in progress. R5464 read in part, key corrected by context (13 Dec 2026, contributed; builds on prabal-rje's key of PR #494: 621 of 862 words, 72 %, `r5464_reading.md`; before: 7 Nov 2026, 27 % of letters in 4+ letter words, key from the ciphertext alone); R5465, R5463 and family A show signals; the rest unread. Details at the end of this file.
+Status: in progress. R5464 read in part, key corrected by context (13 Dec 2026, contributed; builds on prabal-rje's key of PR #494: 621 of 862 words, 72 %, `r5464_reading.md`; before: 7 Nov 2026, 27 % of letters in 4+ letter words, key from the ciphertext alone); R5463 read (16 Dec 2026, contributed, issue #2533, one AI-assisted reader; image not checked here); R5465 and family A show signals; the rest unread. Details at the end of this file.
 
 ## Fetched (6 Nov 2026, via the DECODE cookie, `fetch_all.py`)
 All 174 cart. 1597 records: 115 key sheets (record_type 2, R5301-R5414, R5469-R5471, nos. 1-114, 169-171) and 59 ciphertext
@@ -317,3 +317,31 @@ tokens; the sentences are the evidence).
 - s07 / s29 / s37 / s55 - read: one cluster each; checked: decode; each holds two or more shapes (above). Open: re-split on the image.
 - s15 at L04 (scri-ere) - read: null; checked: decode; *scrivere* wants a v there. Open.
 - L50 and L83-L84 - read: as tokenised; checked: decode; no Italian: probably segmentation errors (closing lines, signature). Open.
+
+## 16 Dec 2026: R5463 read (contributed, issue #2533, Jakub Frąckiewicz; added 17 Dec 2026)
+
+R5463 is catalogue 2410, one page, 37 rows, ASMi Carteggio Visconteo-Sforzesco cart. 1597 no. 163 (DECODE R5463, image I30503). Its own sign hand and key (split from catalogue 2404 for that reason), so it is kept as a part of its own, as R5464 is.
+
+- **What was submitted.** A word-divided Italian reading with English of the whole page, built on prabal-rje's second-read transcription (`R5463_p_signs.txt`, 37 rows) and key (23 values), repository prabal-rje/branicki-1757 at commit 8adfb9ea0159dda5f4910bb3876f976a57e7a63f (`sforza-1597/`). Changes against his key, made by the contributor: 3 key values (G094 a to *con*, G112 and G047 l and e to *et*) and 13 single places from the DECODE image (9 by shape, 3 struck out, 1 kept as written). Files, copied unchanged under the MIT licence of his repository: `outside_KubaFracek_2026-12-16/r5463/` (edition, corrections, per-cell reading table, write-up, script). prabal-rje's own second-read files are not copied: his repository has no licence file, and the reply on the issue asks him to confirm that they may be added here (the script downloads them from the pinned commit, hash-checked).
+- **Reproduced here** (17 Dec 2026, `run.py --fetch` in a scratch folder): 1,140 cells, 1,135 with a value, 23 distinct values (21 letters, *con*, *et*), basis key 1,110 / key change 17 / shape 9 / struck 3 / kept 1, *et* in 13 places; the edition equals the decode of the cells row by row. The text is Italian-like (e 166, i 128, a 119, o 87, r 86, n 68, t 59). The note under the text, "figure xxiij senza nulle", agrees with 23 values if the two dotted variants (s, n) are merged; the contributor says he decided that after reading the note, so it is not an independent test.
+- **Count** (by the PR review of #2533 from the reading text, not by `docs/_replay.py`): 251 words. Ten contain a sign whose value was set from context (*con* three times, *conpagno*, *etiam*, *letera*, *fareti* twice, *haveti*) or a letter supplied ([p]er, row 21, where the cipher gives *mer*): 241 of 251 = 96.0 % without them. If the 8 standalone *et* are also counted as holes it is 233 of 251 = 92.8 %; we do not count them (one key value used 13 times with consistent sense). Read at the bar, narrowly.
+- **Method.** Key recovered from the ciphertext alone by prabal-rje (first pass PR #494, `outside_prabal-rje_2026-11-12/r5463/`, a different and earlier key: our own refined key agreed with it on 48.8 % of signs, 669 of 1,372, see the check above); second read and the context refinements by the contributor. Not checked here: the DECODE image (the full-size image is refused to new accounts; the 1,671 px copy is too small for sign calls). One AI-assisted reviewer, no blind second transcription, and the reviewer knew the expected text (his own caveat). The 17 key and place changes were proposed from the Italian context and then compared with the image, so the sense of those words is not an independent test of them.
+- **Content.** The writer promises Messer Zohane Antonio, at the lord's wish and for the sake of the pupil's father, to teach him the cipher craft; he sends an easy cipher to solve and asks for the answer in the same one; he says that in thirty years in the craft he has never seen a rule for solving, but has heard that Zohane Antonio da Pavia has some in writing and would like to see them. The addressee and the third person share a name and the letter treats them as different people (an oddity, not resolved). Writer, pupil, father, lord and date are not identified. R5463 may itself be the easy cipher the letter announces; the text can equally refer to a separate enclosure.
+- **Prior art.** First partial reading: prabal-rje (PR #494, Nov 2026, in this folder). No complete reading found by the contributor or by the review (web search for "Zohane Antonio da Pavia", "mestiero de zifrare", the ASMi cipher letters). Not consulted: Cerioni, *La diplomazia sforzesca* (1970); Cicco Simonetta's rules (Pavia, 4 July 1474) are not linked to this name.
+- **Reading review.** Grade A, by the PR review of #2533 (an AI agent for the maintainers; not a person), 17 Dec 2026: 37 rows of continuous 15th-century Italian, cells join to the stated reading, one letter supplied; transcription not checked against the DECODE image.
+- **Credit.** prabal-rje: transcription, key, first partial reading; Jakub Frąckiewicz (KubaFracek): reading, context refinements of the key, translation.
+
+### Remaining gaps (R5463)
+- the 17 key and place changes and the five cells without a value (3 struck out, 2 marks) not checked against the DECODE image by anyone but the contributor - blocker: workable; images: DECODE full-image permission needed (see R5464 above)
+- whose error *l'errore del conpagno* means; writer, pupil, father, lord, date - blocker: workable
+- Cerioni 1970 and the printed Sforza correspondence not consulted - blocker: needs-physical-access
+- prabal-rje's second-read transcription and key are not in this folder until he confirms the licence - blocker: contributor reply
+
+### Escalation (R5463)
+- known-keys: none exists (the key was recovered from the ciphertext). Siblings: R5464 and R5465 have other hands. Print: Cerioni 1970 not seen. Key rebuild: done by prabal-rje and refined by the contributor. Image check: not done here.
+
+### Transcription doubts (R5463)
+- the 13 changed places (corrections.tsv): read as listed; checked by sense and by the contributor's shape reasons only; not seen on the image.
+- the three value changes *con* (G094), *et* (G112, G047): read from context; the two *et* signs look like one on the image.
+- the dotted s (twice) and the n with two dots below (six times): taken as quick forms of s and n.
+- row 21 *mer* for *per* and the final *et*: kept as the cipher gives them.
