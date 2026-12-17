@@ -9,7 +9,7 @@ nor immoderate nor inconsistent with a sy[st]em rigorously and {?inflexibly} def
 for the evacuation of Prussia by the French troops as [1508] {?preliminary} {?to} negotiation. But the very point upon
 which the {?ambassador} manifested the most sensibility in speaking of Prince Kurakin's last note was that it held out a
 {?proposition} with which it would be dishonourable in France to comply. He [1185] it as a demonstration that the Emperor
-Alexander had determined not to negotiate at all - it [570] he {?said} - such a proposal as France had never
+Alexander had determined not to negotiate at all - it was, he {?said} - such a proposal as France had never
 thought of mak[ing] [to] Russia even after the bat{+tle} of Friedland. [...] An army of reserve is forming there, and it is
 [thus] probable that if great success on the, on the side of the French should mark the commencement of the war, the Emperor
 Napoleon will {?attempt} to penetrate dir{+ect}ly to that centre of the {?empire} [rather] than along the shores of the Baltic.
@@ -18,6 +18,10 @@ Napoleon will {?attempt} to penetrate dir{+ect}ly to that centre of the {?empire
 
 177 words: 164 read (161 sure, 3 on a one-digit slip inside a word), 8 probable, 2 restored ([thus], [rather]),
 3 unresolved ([1508], [1185], [570]). **164 of 177 = 0.927**, under 95%: read in part.
+
+17 Dec 2026: the group on l. 11 read as 500 (was), not 570, after shimakaze-maker's report (issue #2016); two AI looks
+at the crop of frame 0207 agree, no person has checked it. 165 read, 2 unresolved ([1508], [1185]): **165 of 177 =
+0.932**, still under 95%: read in part.
 
 One-digit slips counted as read (the group on the image, the sheet value the word wants):
 
@@ -37,7 +41,9 @@ PR #596, before the image check and the one-digit rule, 161 of 177 = 0.910.
 - [1508]: the sheet gives acious (alphabetical sheet) or account (numerical sheet); neither fits "as ... preliminary".
 - [1185]: the sheet gives wick. The image shows 1185 and a stroke cut by the gutter. "He considered it" (118 consider)
   would fit, but that is not what is written.
-- [570]: the sheet gives tol (alphabetical) or toe (numerical, faint). "it was, he said" would want 500.
+- was (formerly [570]): the sheet gives 570 tol (alphabetical) or toe (numerical, faint), which does not read; "it was,
+  he said" wants 500 = was. On 17 Dec 2026 the group was read as 500 on frame 0207 (joined zeros like the glossed 500
+  on frame 0206, no descender like the 7 of 570 there), after issue #2016; two AI looks, no person.
 - [thus]: the gutter leaves 55x; of 550-559 (enemy, those, thought, thousand, thr, three, thrice, thro, thus, thy) only
   558 thus fits.
 - [rather]: the image shows 927 (sheet: oud); 727 is rather, and 7/9 are confused in this hand. JQA wrote only em
