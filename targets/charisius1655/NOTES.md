@@ -32,4 +32,9 @@ Both independent blind transcriptions of image `441` (80/84 = 95.24% raw exact m
 - [x] known-keys: extracted and tested the complete 21-sign graphic alphabet and 74-entry nomenclator from Klingenberg Journal A (unit 673416), validating out-of-sample on #2542 (RFC 3161 holdout lex 0.8226, z = +5.59, 0/200).
 - [x] print: searched DECODE / Cyphersolver catalogue, Satoshi Tomokiyo's Cryptiana (cryptiana.web.fc2.com), and George Lasry's GL.htm index for other letters or keys in this Danish-Hague Charisius/Klingenberg nomenclator (no prior publication or key found); verified d'Estrades (1663-1668) and Chanut (June 1655, Thurloe State Papers vol. III) in print.
 - [ ] key-rebuild: remaining 5 single-code nomenclator entries (105_bar, 142, 145, 272, 283) can be attested by sampling additional glossed spreads in Klingenberg Journal A (unit 673416, 740 images total).
-- [ ] retry: re-run verify_replay.py once additional Klingenberg spreads attest the remaining 5 codes.
+- [ ] retry: re-run verify_replay.py once additional Klingenberg spreads attest the remaining 5 codes. 15 Dec 2026 (write-up): replay.py re-applied the key (77 of 83 tokens, 32 of 38 words, no unmarked difference); none of the 5 codes is in the key files under verification/; no further spread could be sampled (api.rigsarkivet.dk refused connections).
+
+## Checks at write-up (15 Dec 2026)
+- validation.tsv carried a header line containing a tab, which docs/_validate.py counted as a 78th token. With the header corrected, the rerun gives 77 tokens, random keys z 5.0, shuffled refit z 2.5 (n = 6): verdict **weak**, not the "pass" of 13 Dec. docs/_reading_verdict.py therefore says "not established"; the evidence for the key is the glossed journal and the holdout of 13 Dec, whose frozen key was the letter signs plus 6 = der and 10 = die only.
+- Counts by replay: 50 letter-sign tokens (all valued) and 33 number tokens (27 valued); the earlier "51/51 and 26/32" was off by one. The key file holds 21 letter signs and 81 numbers.
+- No crop of image 441 on the page: api.rigsarkivet.dk refused connections on 15 Dec 2026.

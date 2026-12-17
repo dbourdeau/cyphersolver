@@ -1329,8 +1329,12 @@ def join_txt():
 
 def card_html(p):
     im = IMAGES.get(p['slug'])
-    thumb = f'    <img class="thumb" src="{im[0]}" alt="" loading="lazy">\n' if im else ''
-    return (f'  <a class="card{" hasthumb" if im else ""}" href="{p["slug"]}.html">\n' + thumb +
+    # A card can reuse an illustration from the article without adding a second lead image.
+    if p.get('card_status'):
+        p = dict(p, st='partial', stt=p['card_status'])
+    src = p.get('card_image') or (im[0] if im else '')
+    thumb = f'    <img class="thumb" src="{src}" alt="" loading="lazy">\n' if src else ''
+    return (f'  <a class="card{" hasthumb" if src else ""}" href="{p["slug"]}.html">\n' + thumb +
             f'    <div class="eyebrow"><span>{p["place"]} &middot; {p["year"]}</span><span class="st {p["st"]}">{p["stt"]}</span></div>\n'
             f'    <h3>{p["title"]}</h3>\n    <p>{p["blurb"]}</p>\n    <p class="quote">{p["quote"]}</p>\n    {avatars_html(p["slug"])}<span class="go">read &rarr;</span>\n  </a>\n')
 
@@ -1403,7 +1407,7 @@ def mirror_findings(s, n=RECENT_VISIBLE):
             f'<p class="allws"><a href="writeups.html">All {len(LISTED_WRITEUPS)} write-ups &rarr;</a></p>')
     return s[:m.start(2)] + head + s[m.end(2):]
 
-FEATURED = ['qaysarani1350', 'burr1804', 'siena12', 'stade1710', 'lejava1921', 'army1902']   # three of the project's, three contributed (Lasry, Dudout, Harumi-Matsuba); qaysarani1350 (oldest key recovered here) replaced lannoy1527 on 16 Nov 2026
+FEATURED = ['perf844', 'burr1804', 'siena12', 'stade1710', 'lejava1921', 'army1902']   # three project findings and three contributed
 BROWSE_LANGS = 6        # languages listed under "Browse the write-ups"; the filter on writeups.html has the rest
 
 def press_html():

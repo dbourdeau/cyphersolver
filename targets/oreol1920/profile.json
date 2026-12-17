@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "oreol1920",
-  "title": "Oreol in Polish radio intercepts of May 1920, five partially read Red Army documents",
+  "title": "Oreol in Polish radio intercepts of May 1920, three Red Army documents read in part and two decoded",
   "documents": [
     {
       "id": "B37",
@@ -98,7 +98,7 @@
     },
     {
       "id": "no16",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "CAW-WBH I.301.8.666/2, PDF pp. 112–114",
       "date": "1920-05-30",
       "year": 1920,
@@ -129,7 +129,7 @@
     },
     {
       "id": "no4",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "CAW-WBH I.301.8.666/2, PDF pp. 66, 75, 104–106, 108–110, 118–128 and 131–136",
       "date": "1920-05-29",
       "year": 1920,
@@ -325,6 +325,12 @@
       ],
       "what": "Statistical validation (docs/_validate.py): 2005 tokens, 59 types, ru-stomoniakov1921 order 4: reading -3.228 per letter; random keys -6.055 (z 13.9); key annealed onto shuffled ciphertext best -4.361 (mean -4.397, z 45.5); annealer on the real text -3.875. Verdict: pass.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "verification",
+      "what": "Claims review: no16 (mostly numbers and broken station data) and the OCA order are marked decoded, not read, and left out of the word count, which is now 48/91.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -366,7 +372,7 @@
         "records": "targets/oreol1920",
         "method": "key recovered based on adjacent plaintext",
         "extent": "partial",
-        "basis": "Syllable table rebuilt from the Polish decipherer's pencil glosses in CAW I.301.8.666/2 (p. 39 checked in review); 122 of 310 words secure."
+        "basis": "Syllable table rebuilt from the Polish decipherer's pencil glosses in CAW I.301.8.666/2 (p. 39 checked in review); 48 of 91 words secure in B37, no1 and A103b; no16 and no4 are decoded, not read."
       },
       {
         "label": "OCA no4, run P (brigade tasks for 30 May)",
@@ -420,10 +426,10 @@
         "note": "tttzqw with Gemini 4 Carbon supplied the Russian Wikipedia corpus in stomoniakov1921 used for validation."
       }
     ],
-    "fraction_read": 0.39355,
+    "fraction_read": 0.52747,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "122/310 cipher words in B37, no1, A103b, no16 and no4, from words.tsv and no4/codes.tsv. Count each reading once, including the previously summarized brigade tasks. Brackets are holes. Unread stretches are estimated, with one hole per opaque number block. Excludes clear matter, punctuation and two comparison reports.",
+    "fraction_read_source": "48/91 cipher words in B37, no1 and A103b, from words.tsv. no16 and no4 are decoded, not read, and are not counted. Brackets are holes. Unread stretches are estimated. Excludes clear matter, punctuation and two comparison reports.",
     "texts": [
       {
         "doc": "B37",
@@ -503,7 +509,7 @@
       {
         "doc": "no16",
         "label": "no16 · 30 May 1920, 21:35 · 2ÖF → 3QU (no. 16, Station 22)",
-        "state": "read in part",
+        "state": "decoded, not read",
         "language": "ru",
         "transcription": "no16/transcription.txt",
         "decryption": "no16/decryption.txt",

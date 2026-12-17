@@ -15279,7 +15279,7 @@
    "skip": "No DECODE record known for John Graham to Madison, 12 Nov and [22 Nov] 1806 (Library of Congress, Burr Conspiracy Collection; catalogue 482): the NOTES and profile cite none and a grep of the local DECODE harvest (research/catalogue_harvest/decode) of 23 Nov 2026 for 'John Graham' and 'Burr Conspiracy' finds none; DECODE itself was not searched again. Attempted and open, not read. Owed if a record appears: the corrected metadata (the code is not Weber's WE023, not the Pinckney legation cipher and not Armstrong's code; 12 groups unread and 6 conjectured in the [22 Nov] extract) and the sibling note (Graham's 2 Jan 1806 letter, NARA T260 roll 8, naId 221215877, frames 0006-0012, is in Weber's WE023 and does not share the extract's code). HOLD: targets/graham1806/beling/transcription_2jan1806.txt is Andrew Beling's (ajbeling, pull request #899); it is not sent to DECODE before he agrees."
   },
   "diaz1886": {
-   "skip": "No DECODE record: the NOTES and profile of diaz1886 name none (CEHM-Carso, fondo DLI, ten telegrams of catalogue 1460), and the catalogue vetting of 29 Oct 2026 found no DECODE hit. Transcribed, not read; in progress under the contributor's claim (19 Nov to 3 Dec 2026). HOLD: the ten transcriptions and numerals_v4.tsv are Jacob Houtrouw's (TheLightningCount, pull request #837); nothing is sent to DECODE before he agrees."
+   "skip": "No DECODE record: the NOTES and profile of diaz1886 name none (CEHM-Carso, fondo DLI, ten telegrams of catalogue 1460), and the catalogue vetting of 29 Oct 2026 found no DECODE hit. Read in part (15 Dec 2026) (19 Nov to 3 Dec 2026). HOLD: the ten transcriptions and numerals_v4.tsv are Jacob Houtrouw's (TheLightningCount, pull request #837); nothing is sent to DECODE before he agrees."
   },
   "botti1710": {
    "writeup": "https://github.com/dbourdeau/cyphersolver/blob/main/targets/botti1710/NOTES.md (notes only, no site page)",
@@ -17710,6 +17710,18 @@
      "sent": false
     }
    }
+  },
+  "chicherin1919no1576": {
+   "skip": "Not a DECODE record: the dispatch is in the Polish CAW-WBH collection (I.301.8.653/2) and catalogue 6239, not on DECODE (PRIOR_ART.md: DECODE searches by shelfmark, correspondents and indicator found nothing), so there is no record to correct."
+  },
+  "chicherin1920no53": {
+   "skip": "Not a DECODE record: the messages are in the Polish CAW-WBH collection (I.301.8.653), catalogue 6242, 10614 and 10616; PRIOR_ART.md records DECODE searches with no matching record, so there is nothing to correct."
+  },
+  "barocci122": {
+   "skip": "Not a DECODE record: a marginal note in Bodleian MS. Barocci 122 (catalogue 3706); PRIOR_ART.md records DECODE searches with no matching witness, so there is nothing to correct."
+  },
+  "lcva1930": {
+   "skip": "Not a DECODE record: LCVA f. 671 ap. 1 b. 88 (catalogue 4953); the catalogue vetting records no matching unit in DECODE, so there is nothing to correct."
   }
  },
  "rauchhaupt1580": {
