@@ -38,6 +38,29 @@ Printed type, one page (p. 336, leaf n333 of scrittieditiedin87mazz). The doubts
 - g01 and g14 (two places) and g05 (Gen[ova]) - blocker: needs-physical-access (the autograph in Rome).
 - Bare code numbers 19., 24.23.25., 40., 41. - blocker: open-codes.
 
+## Escalation
+
+- [x] siblings: the other open Mazzini catalogue letters (11036, 11051-11063, 11065-11067) were tried with all four
+  keys of the Mazzini set (mazzini1870, mazzini1870giarrizzo and this target) and with Berchet's Profughi di Parga:
+  none fits, so no sibling letter is missing from this target (contributor, PR #2606).
+- [x] clear-pages: the edition prints the numbers bare, with no decipherment (vol. LXXXVII pp. 335-336); the clear
+  text around each group is what the reading is checked against.
+- [x] known-keys: the Clarina, the key Mazzini names for his Naples correspondence (vol. LXXXIX p. 162), gives all 14
+  groups; the other keys of the set were tried on the siblings above.
+- [x] print: vol. LXXXVII and LXXXIX searched (LXXXIX OCR grepped) and a web search made: no printed decipherment (PRIOR_ART.md).
+- [n/a] key-rebuild: the key is Berchet's printed stanza, complete for every position the groups use; there is
+  nothing to extend.
+- [x] retry: every single-number change tried on g01 and g14 (PR review of #2606, 17 Dec 2026): g01 (vlr) gives
+  var, ver, vir among others, g14 (maod) gives mand, mard, maid among others; context does not single one out, so
+  both stay holes. g05 is the one change (II.2 for III.2) that gives Gen[ova].
+
+## Sibling letters and 11062
+
+PR #2606 tested 11062 (vol. LXXXVII, 1868, to Giuseppe Nathan) with the four keys and the Profughi di Parga: none
+fits. The mazzini1870 NOTES (PR #2595) say that 11062 "seems to use the Byron key", unchecked there on the page
+images. The two do not agree; until 11062 is decoded with a stated key, take it as fitting no known key, and correct
+the mazzini1870 line when that target is next touched.
+
 ## Checks
 
 - `python3 replay.py --write`; `python3 docs/_replay.py mazzini1869clarina --check`: reproduces (every difference marked).

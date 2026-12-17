@@ -94,6 +94,15 @@
       ],
       "what": "11/11 checkable words; 2000 line-wise shuffles at most 2.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "verification",
+      "technique": [
+        "exhaustive search"
+      ],
+      "what": "PR review of #2606: every single-number change (each Roman numeral to I-VI, each letter number to 1-21) tried on g01 (V.15.3.5 = vlr) and g14 (II.16.9.VI.2.3 = maod). g01 gives var, ver, vir among others; g14 gives mand, mard, maid among others. Context does not single one out, so both stay holes.",
+      "result": "failed"
     }
   ],
   "outcome": {
@@ -163,7 +172,8 @@
         "holes": 3,
         "read_share": 0.786,
         "summary": "Mazzini sets the rising for mid-August 1869, with Genoa, Milan and the Centre to follow, and asks for work in Salerno.",
-        "note": "3 holes in 14 cipher words, one over the short-text floor of 2."
+        "note": "3 holes in 14 cipher words, one over the short-text floor of 2.",
+        "reading_review": {"grade": "A", "by": "PR review of #2606 (AI agent, for the maintainers); not a person", "reader_kind": "model", "independent": true, "date": "2026-12-17", "note": "Read reading.md as Italian sentences in the edition's clear text; coherent, three holes marked. Independent decode with Berchet's Clarina stanza 1 (Wikisource, 1849 printing) reproduces all 14 groups; replay and control rerun. Scan not opened."}
       }
     ]
   }
