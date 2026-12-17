@@ -101,6 +101,72 @@
     "measured": false,
     "file": "transcription_garv314_f178_no359.txt"
    }
+  },
+  {
+   "id": "garv232-of13",
+   "read": "read in part",
+   "shelfmark": "AGN Colombia, CO.AGN.AP.GARV..2.3.2, ff. 75r-76r (Oficial No. 13)",
+   "date": "16 October 1932",
+   "year": 1932,
+   "country": "Colombia",
+   "route": "Maj. Velasco, Comando Junín, Pasto -> Minguerra, Bogotá",
+   "places": {
+    "from": "Pasto",
+    "to": "Bogotá"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No contemporary decipherment found.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 679,
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription_garv232_ff75-76_of13.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "AGN Colombia DataViva images (not reproduced)",
+    "image_quality": "good"
+   }
+  },
+  {
+   "id": "garv241-358",
+   "read": "read in part",
+   "shelfmark": "AGN Colombia, CO.AGN.AP.GARV..2.4.1, f. 46r (No. 358)",
+   "date": "18 November 1932",
+   "year": 1932,
+   "country": "Colombia",
+   "route": "Cdt. Torrente, Tunja -> Jefatura Civil y Militar",
+   "places": {
+    "from": "Tunja",
+    "to": "Puerto Asís"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No contemporary decipherment found.",
+    "partial": false
+   },
+   "length": {
+    "tokens": "unknown",
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription_garv241_f46_no358.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "AGN Colombia DataViva images (not reproduced)",
+    "image_quality": "good"
+   }
   }
  ],
  "system": {
@@ -283,6 +349,36 @@
      "independent": false,
      "note": "Read N359: a list of ratings that construes; 29 of 33 words certain, three probable and one unresolved (the number before 'merece'); 'dirigido' rests on the sense after the proofreading of '01'."
     }
+   },
+   {
+    "doc": "garv232-of13",
+    "label": "Of. No. 13, Pasto 16 Oct 1932, Maj. Velasco to Minguerra (GARV..2.3.2 ff. 75r-76r, numeric Clave No. 1, a few clear words)",
+    "transcription": "transcription_garv232_ff75-76_of13.txt",
+    "decryption": "decryption_ext.txt",
+    "reading": "reading_ext.md",
+    "translation": "translation_ext.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.936,
+    "summary": "The Pasto accountants report on 2nd Lt. Lara: mules and lorries hired for the medical company, vouchers signed against the Department of Nariño, one supplier (José María Trujillo) refusing to present them while a fraud inquiry against the officer is before the court.",
+    "floor_used": false,
+    "cipher_words": 109,
+    "holes": 7
+   },
+   {
+    "doc": "garv241-358",
+    "label": "No. 358, Tunja 18 Nov 1932, Cdt. Torrente: character ratings of 2nd Lt. Lara (GARV..2.4.1 f. 46r, numbers mixed with clear words)",
+    "transcription": "transcription_garv241_f46_no358.txt",
+    "decryption": "decryption_ext.txt",
+    "reading": "reading_ext.md",
+    "translation": "translation_ext.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.895,
+    "summary": "A short list of character ratings of 2nd Lt. Lara: frank, firm, needs control of drinking, selfless, energetic, hard-working.",
+    "floor_used": false,
+    "cipher_words": 19,
+    "holes": 2
    }
   ],
   "key_file": "key_minguerra_clave1.tsv",
