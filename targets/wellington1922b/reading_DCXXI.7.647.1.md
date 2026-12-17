@@ -1,6 +1,6 @@
 Written by an AI agent (Claude Opus 5.5) for Andrew Beling, 28 Nov 2026. No person has checked it.
 
-# Reading of DCXXI.7.647.1: typed letter of the same network, 1922 (signer and day not recorded in our files); image .0002, slip .0001
+# Reading of DCXXI.7.647.1: typed letter of the same network, 30 October 1922, to Jose Gonzalez, signed J. W. Wellington (issue 2362); image .0002, slip .0001
 
 One row per cipher group, in the order of the letter. "Clear words before" are the last typed clear words before
 the group, as the transcribers recorded them (settle/groups_settled.tsv); the rest of the clear text of the letter is

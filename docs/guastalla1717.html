@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Duke of Guastalla (1717) — ciphertext-only break, partial</title><!-- title: The Duke of Guastalla (1717) &mdash; Read in part #f7356e -->
 <meta name="description" content="A partly ciphered Italian letter of Antonio Ferdinando Gonzaga, Duke of Guastalla, 24 September 1717, in a two-digit number cipher whose key Prabal Gupta found from the letter&hellip;">
-<link rel="stylesheet" href="style.css?v=e87c2cd6">
+<link rel="stylesheet" href="style.css?v=5702de86">
 <meta name="date" content="2026-11-08">
-<meta name="last-modified" content="2026-12-06">
+<meta name="last-modified" content="2026-12-16">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -21,7 +21,7 @@
 <meta property="og:description" content="A partly ciphered Italian letter of Antonio Ferdinando Gonzaga, Duke of Guastalla, 24 September 1717, in a two-digit number cipher whose key Prabal Gupta found from the letter&hellip;">
 <meta property="og:image" content="https://cyphersolver.com/hero_poster.png">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"The Duke of Guastalla on a “lettera reversale”, 24 September 1717","description":"A partly ciphered Italian letter of Antonio Ferdinando Gonzaga, Duke of Guastalla, 24 September 1717, in a two-digit number cipher whose key Prabal Gupta found from the letter…","url":"https://cyphersolver.com/guastalla1717.html","mainEntityOfPage":"https://cyphersolver.com/guastalla1717.html","inLanguage":"en","image":["https://cyphersolver.com/hero_poster.png"],"isPartOf":{"@type":"WebSite","name":"Cyphersolver","url":"https://cyphersolver.com/"},"author":[{"@type":"Person","name":"Prabal Gupta"},{"@type":"Person","name":"Brice Dudout"}],"datePublished":"2026-11-08T12:36:50Z","dateModified":"2026-12-06"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"The Duke of Guastalla on a “lettera reversale”, 24 September 1717","description":"A partly ciphered Italian letter of Antonio Ferdinando Gonzaga, Duke of Guastalla, 24 September 1717, in a two-digit number cipher whose key Prabal Gupta found from the letter…","url":"https://cyphersolver.com/guastalla1717.html","mainEntityOfPage":"https://cyphersolver.com/guastalla1717.html","inLanguage":"en","image":["https://cyphersolver.com/hero_poster.png"],"isPartOf":{"@type":"WebSite","name":"Cyphersolver","url":"https://cyphersolver.com/"},"author":[{"@type":"Person","name":"Prabal Gupta"},{"@type":"Person","name":"Brice Dudout"},{"@type":"Person","name":"Craig Vander Galien"}],"datePublished":"2026-11-08T12:36:50Z","dateModified":"2026-12-16"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Write-ups","item":"https://cyphersolver.com/writeups.html"},{"@type":"ListItem","position":3,"name":"Duke of Guastalla 1717","item":"https://cyphersolver.com/guastalla1717.html"}]}</script>
 <!-- social:end -->
 </head>
@@ -62,9 +62,9 @@
   <h1>The Duke of Guastalla on a &ldquo;lettera reversale&rdquo;, 24 September 1717</h1>
 <p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
   <p class="sub">A partly ciphered Italian letter of the Duke of Guastalla, catalogued as dated July and as unread, was deciphered with a key that Prabal Gupta reports finding from the letter alone: the duke refuses a condition that would give up his rights.</p>
-  <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-11-08">8 November 2026</time> &middot; updated <time datetime="2026-12-06">6 December 2026</time></p>
+  <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-11-08">8 November 2026</time> &middot; updated <time datetime="2026-12-16">16 December 2026</time></p>
 <p class="outcome">Method: <a href="glossary.html#ct" title="key recovered from ciphertext-only">ciphertext-only break</a> &middot; Extent: partial (90% of cipher tokens valued, not the word count)</p><!-- /outcome -->
-<p class="credits">Contributed by <a href="contributors.html#prabal">Prabal Gupta</a> (solution) and <a href="contributors.html#dudout">Brice Dudout</a> (new cipher)</p><!-- /credits -->
+<p class="credits">Contributed by <a href="contributors.html#prabal">Prabal Gupta</a> (solution) and <a href="contributors.html#dudout">Brice Dudout</a> (new cipher) and <a href="contributors.html#vandergalien">Craig Vander Galien</a> (verification)</p><!-- /credits -->
 <div class="seal partial" aria-hidden="true"><span class="long">ciphertext-only</span></div>
 </section>
 
@@ -76,16 +76,16 @@
   <dt>The letter</dt><dd>A letter of Antonio Ferdinando Gonzaga, Duke of Guastalla, dated &ldquo;Guastalla 24 7bre 1717&rdquo; (September; the catalogue says July), to a correspondent not named: clear opening and closing, cipher between.</dd>
   <dt>Where</dt><dd>Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera A, &ldquo;Antonio Ferdinando, duca di Guastalla&rdquo;, cc. 15&ndash;16; ledger entry 1569, which listed it with two other Campori letters in other ciphers.</dd>
   <dt>The cipher</dt><dd>Two-digit numbers for letters in alphabet order from a = 30 to z = 67, a single last digit for a final vowel, and a few code numbers for words and names.</dd>
-  <dt>How it was deciphered</dt><dd>Prabal Gupta reports that he found the key from this letter alone by count matching on Italian letter counts. Checked here: the key decrypts the letter into Italian and a sequence match against his decryption gives 95.2%; a word-list control against 300 shuffled keys is weak, and the scans were not seen.</dd>
+  <dt>How it was deciphered</dt><dd>Prabal Gupta reports that he found the key from this letter alone by count matching on Italian letter counts. Checked here: the key decrypts the letter into Italian and a sequence match against his decryption gives 95.2%; a word-list control against 300 shuffled keys is weak, and this check did not use the scans.</dd>
   <dt>What it says</dt><dd>The duke cannot answer until he is told whether the claim of a &ldquo;lettera reversale&rdquo; has been dropped, which he calls &ldquo;una tacita abdicazione delle mie ragioni&rdquo;; he will take the land only in the form of the old investitures.</dd>
-  <dt>Still open</dt><dd>Ten code groups, a few doubtful passages, no comparison with the scans, and the recipient&rsquo;s papers and the Vienna archives not searched.</dd>
-  <dt>Credit</dt><dd>The key, the transcription and the reading are Prabal Gupta&rsquo;s (issue #329; <a href="https://github.com/prabal-rje/branicki-1757">repository</a>, CC BY 4.0). The scans were not seen here and are not reproduced.</dd>
+  <dt>Still open</dt><dd>Ten code groups, a few doubtful passages, no full comparison with the scans, and the recipient&rsquo;s papers and the Vienna archives not searched.</dd>
+  <dt>Credit</dt><dd>The key, the transcription and the reading are Prabal Gupta&rsquo;s (issue #329; <a href="https://github.com/prabal-rje/branicki-1757">repository</a>, CC BY 4.0). The scans were not compared in full here and are not reproduced.</dd>
 </dl>
 </div>
 
 <h2 id="the-letter"><span class="num">01</span> The letter</h2>
 <p>Four pages in the Autografoteca Campori of the Biblioteca Estense in Modena (Lettera A, &ldquo;Antonio Ferdinando, duca di Guastalla&rdquo;, cc. 15&ndash;16), in Italian: a clear opening and closing, and a cipher of numbers between them. The signature is &ldquo;Ant. Ferd. Gonzaga&rdquo;, Antonio Ferdinando Gonzaga, Duke of Guastalla; the correspondent is not named. The Estense record calls it &ldquo;Lettera parzialmente cifrata&rdquo;, mentions no decipherment and dates it 24 July 1717. The dateline of the letter reads &ldquo;Guastalla 24 7bre 1717&rdquo;, and in letters of the time &ldquo;7bre&rdquo; means September, so the date here is 24 September 1717.</p>
-<p>The ledger listed the letter with two other Campori letters (Augustoni, 1612; Olivazzi, 1725) in one entry; they use other ciphers and stay there. The contributor, Prabal Gupta, read the letter from the scans; the project could not reach them (the Estense images are licensed CC BY-NC-SA) and worked from his files.</p>
+<p>The ledger listed the letter with two other Campori letters (Augustoni, 1612; Olivazzi, 1725) in one entry; they use other ciphers and stay there. The contributor, Prabal Gupta, read the letter from the scans; the project worked from his files (the Estense images are licensed CC BY-NC-SA).</p>
 
 <h2 id="the-key"><span class="num">02</span> The key and its test</h2>
 <figure class="creveal" data-src="reveal/guastalla1717.json"></figure>
@@ -101,7 +101,7 @@
 <ul>
 <li>Ten code groups (10, 11, 12, 13, 14, 16, 20, 26, 92, 93) are unread or doubtful. Counting the cipher part of the reading as 356 units, with a code group in brackets counted as one, 34 carry an unread code group or a question mark, so 322 of 356 (90.4%) read.</li>
 <li>Doubtful passages marked [?] in the reading: page 1 line 15, page 3 line 4, page 4 line 9 and a few single words, where the shapes of 3 and 7 or other digits are ambiguous and only the sense chose between readings.</li>
-<li>The scans were not seen by the project, so the transcription (two passes agreeing on 92.0% of 3,064 digits, by the contributor&rsquo;s count) has not been compared with them (the transcription file itself holds 3,095 digits), and no human has repeated the check.</li>
+<li>The transcription (two passes agreeing on 92.0% of 3,064 digits, by the contributor&rsquo;s count) has not been compared with the scans in full (the transcription file itself holds 3,095 digits); crops of lines 5 and 6 of c. 15r (15 December 2026) could not separate 3 from 7, and no human has repeated the check.</li>
 <li>The recipient&rsquo;s papers, the Gonzaga of Guastalla papers in Parma and Mantua and the imperial archives in Vienna were not searched; a draft or clear copy may survive there, and the letter may be known to historians.</li>
 <li>No statistical validation is recorded for the key.</li>
 </ul>
@@ -385,13 +385,13 @@ The duke writes to an agent at the imperial court, or in touch with it. The cour
 <p class="muted">The documentation, the key, the transcription, the reading and the check are in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/guastalla1717">targets/guastalla1717</a>.</p>
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Prabal Gupta and Brice Dudout, “The Duke of Guastalla on a “lettera reversale”, 24 September 1717”, Cyphersolver, posted 8 November 2026, updated 6 December 2026, repository commit 7cefc444e1, https://cyphersolver.com/guastalla1717.html.</p>
-<p class="citebtns"><button type="button" data-copy="Prabal Gupta and Brice Dudout, “The Duke of Guastalla on a “lettera reversale”, 24 September 1717”, Cyphersolver, posted 8 November 2026, updated 6 December 2026, repository commit 7cefc444e1, https://cyphersolver.com/guastalla1717.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-guastalla1717,
-  author = {Prabal Gupta and Brice Dudout},
+<p class="citetext">Prabal Gupta, Brice Dudout and Craig Vander Galien, “The Duke of Guastalla on a “lettera reversale”, 24 September 1717”, Cyphersolver, posted 8 November 2026, updated 16 December 2026, repository commit 92d576f336, https://cyphersolver.com/guastalla1717.html.</p>
+<p class="citebtns"><button type="button" data-copy="Prabal Gupta, Brice Dudout and Craig Vander Galien, “The Duke of Guastalla on a “lettera reversale”, 24 September 1717”, Cyphersolver, posted 8 November 2026, updated 16 December 2026, repository commit 92d576f336, https://cyphersolver.com/guastalla1717.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-guastalla1717,
+  author = {Prabal Gupta and Brice Dudout and Craig Vander Galien},
   title = {The Duke of Guastalla on a “lettera reversale”, 24 September 1717},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 8 November 2026, updated 6 December 2026, repository commit 7cefc444e1},
+  note = {posted 8 November 2026, updated 16 December 2026, repository commit 92d576f336},
   url = {https://cyphersolver.com/guastalla1717.html}
 }">Copy BibTeX</button></p>
 </details>
@@ -402,7 +402,7 @@ The duke writes to an agent at the imperial court, or in touch with it. The cour
   <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="wackerbarth1717.html" rel="prev">&larr; Wackerbarth 1715&ndash;17 1715&ndash;17</a><a href="nunzio1718.html" rel="next">Nunziatura di Spagna 1718 1718&ndash;20 &rarr;</a><a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=verification.yml&amp;title=Verification%3A+guastalla1717&amp;page=https%3A%2F%2Fcyphersolver.com%2Fguastalla1717.html" rel="noopener">Contest or verify this reading &#8599;</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
 </div></footer>
 <script src="cipher-reveal.js?v=2ca93935" defer></script>
-<script src="solve-replay.js?v=e87c2cd6" defer></script>
-<script src="site.js?v=e87c2cd6"></script>
+<script src="solve-replay.js?v=5702de86" defer></script>
+<script src="site.js?v=5702de86"></script>
 </body>
 </html>

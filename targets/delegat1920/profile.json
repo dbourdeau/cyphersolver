@@ -202,7 +202,10 @@
   "outcome": {
     "class": "read in part",
     "key": "partial",
-    "key_file": "key.json",
+    "key_file": [
+      "key.json",
+      "key_curated.tsv"
+    ],
     "method": "key recovered from ciphertext-only",
     "method_basis": "Fit the opening of 148/d and the January exchange wire. Inspect the post-switch ending as a training comparison. Refine the automatic table on those texts alone. Search the declared ten offsets on 222/e. No matching plaintext or period key was used to fit the table.",
     "contribution": [
@@ -247,7 +250,7 @@
           "grade": "B",
           "by": "PR review of #2287 (AI agent, for the maintainers); not a person",
           "date": "2026-12-14",
-          "note": "Replay, _replay.py --check, reserve.py and ru_validate.py reproduce 55/111 words; scans not opened by the reviewer."
+          "note": "Replay, _replay.py --check, reserve.py and ru_validate.py reproduce 55/111 words over all four bodies (the count now excludes U136 and U247: 42/78); scans not opened by the reviewer."
         }
       },
       {
@@ -301,14 +304,14 @@
           "grade": "B",
           "by": "PR review of #2287 (AI agent, for the maintainers); not a person",
           "date": "2026-12-14",
-          "note": "Replay, _replay.py --check, reserve.py and ru_validate.py reproduce 55/111 words; scans not opened by the reviewer."
+          "note": "Replay, _replay.py --check, reserve.py and ru_validate.py reproduce 55/111 words over all four bodies (the count now excludes U136 and U247: 42/78); scans not opened by the reviewer."
         }
       }
     ],
-    "fraction_read": 0.495495,
+    "fraction_read": 0.538462,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "55 literal of 111 estimated cipher words across all bodies including decodes. See words.tsv. Copies, clear routing, service words and padding do not count.",
+    "fraction_read_source": "42 literal of 78 estimated cipher words in the two connected texts (10643 and U222); U136 and U247 are decoded, not read, and are not counted. See words.tsv. Copies, clear routing, service words and padding do not count.",
     "validation": {
       "date": "2026-12-14",
       "model": "ru-caw",

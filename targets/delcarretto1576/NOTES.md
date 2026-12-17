@@ -88,6 +88,12 @@ them).
 Not gaps of this reading (scope): the clear part of the letter is not transcribed here; the persons named in the cipher
 (Beccaria, Spinola, Signor Pietro) are not identified.
 
+## Independent check (issue 2421, 14 Dec 2026)
+
+minimumnz, with Gemini 4 Neon (Medium) as an AI tool, made a blind transcription and decode of L01-L11 from the Estense IIIF scan. Reproduced here with a longest-match replay script (not saved): `key_groups.tsv` applied to `transcription.txt` gives the letters of `decryption.txt` on all 16 lines (L01-L11, M1-M5; the punctuation signs not mapped by the key aside), and the blind reading of L01-L11 agrees in sense with `reading.md`.
+
+One claim is **not applied**: the verifier says its blind pass read the key-correct sign in nine of the 25 probable words (meglio L02, far L05, nostro, apporti, difficulta L06, debito L09, per, procura, havranno L11), so that those departures would be slips of our single-pass transcription. The issue gives no sign-level list (which sign in which word, what shape) and no transcription file, and the scan was not opened here, so the nine words stay probable and the 149 / 25 counts are unchanged. A request for the sign list and the blind transcription was drafted for the contributor. If it holds on the tiles (Estense, c. 10r), `transcription.txt` is corrected at those signs, `decryption.txt` regenerated, the confirmed words become sure (149 + n of 182) and the gap above shrinks by n. No person checked the scans.
+
 ## Escalation
 
 - [x] siblings: c. 9 (Vienna 1574, same agents) is in clear; cc. 1-8 (letters to the Gonzaga, 1559-65) show no cipher; no other piece in this cipher found online

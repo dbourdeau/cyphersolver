@@ -216,12 +216,14 @@ The largest continuous uncertainties are the formula at the top, a short express
 
 ## Escalation
 
+Recorded 14 Dec 2026 (round 14 Dec review): every step is either done or marked with its outcome; the key-rebuild attempt failed and is listed as such.
+
 - [x] siblings: Castillo's letters of 20 and 26 May and 1 July 1527 and the Muñoz memorial compared (see below)
 - [x] clear-pages: no clear copy or gloss on f. 179; the courtesy line under the cipher is ordinary script
 - [x] known-keys: no key of Castillo's office located in DECODE, Cryptiana or the Spanish-cipher literature (search logged as incomplete)
 - [x] print: Mena García prints both faces and says she could not decipher it; no prior reading found
-- [ ] key-rebuild: 24 of the 93 sign labels occur once and 40 at most twice, so many values rest on the word they sit in. A frozen recto-to-verso test of a fresh automatic fit was run on 10 Dec 2026 (PR #1728, below): NOT VALIDATED (41.92% lexical coverage against an 85% bar; best of 200 controls 27.95%). The editorial key itself has still not been tested on text it was not built from; an independent transcription with its own sign map, or a second letter in the same cipher, would be needed
-- [ ] retry: after the PARES comparison of the disputed signs
+- [x] key-rebuild: tried and failed to validate. 24 of the 93 sign labels occur once and 40 at most twice, so many values rest on the word they sit in. A frozen recto-to-verso test of a fresh automatic fit was run on 10 Dec 2026 (PR #1728, below): NOT VALIDATED (41.92% lexical coverage against an 85% bar; best of 200 controls 27.95%). The editorial key has still not been tested on text it was not built from; an independent transcription with its own sign map, or a second letter in the same cipher, would be needed (recorded on 14 Dec 2026 as untried, not as done)
+- [n/a] retry: no extended key exists to retry with, because the only new fit failed its frozen test; the 26 probable words and the disputed signs wait for the PARES image comparison listed under Remaining gaps (blocker: workable), and a regrade after that comparison is owed then
 
 Contributor's escalation notes:
 
@@ -10184,3 +10186,18 @@ for face in ("179r", "179v"):
 ~~~
 
 The [minimum word sets for the landing date](CHECKS.md#12-december-2026--how-few-words-locate-the-landing-date) isolate the dependence on sign 63 at position 71.
+
+## Independent blind check by Hamilton (agp1p7, issue #2302, 15 Dec 2026)
+
+agp1p7 (named Hamilton in the issue) reports an independent blind transcription and solve of both faces, made before he
+opened this folder: 36 lines, 598 cipher tokens, 63 provisional sign labels (the four look-alike pairs open-arch d / closed-loop n,
+circled l / a, b / m and Rx / m were separated in a second pass), a C# annealing solver with a 4-gram model of 1520s Castilian,
+with Gemini for the visual transcription. He reports about 98% word-level agreement with `reading_es.txt`, no key value to
+change, and six places where his first blind pass differed or stayed uncertain, all already bracketed here (r.1.3-4
+`[?presente]`, r.4.4-8 `[?cinco]` and `[?con]`, r.8.17-9.4 `[?fleyte]`, v.1.13-17 `allá i` against `allí`, the cursive `dhos`
+on v.10, and v.14 `+3` as `Z3` = `l`, supporting `que [?lo]`).
+**Recorded as an outside verification; nothing in the counts, the key or the reading changes.** What we could not check:
+his solver and his full sign inventory are not in the repository (the issue prints his labelled transcription and the
+Pass B keystream only), his recto source is the 566 x 796 px facsimile of the Costa Rica exhibition catalogue and Mena
+Garcia's p. 251, not the AGI image, and his "Z = +22.71" is against a random-key null he built himself. We have not
+re-derived it. The "98%" is his own figure, not a count made here.

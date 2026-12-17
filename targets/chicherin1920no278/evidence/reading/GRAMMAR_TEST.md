@@ -1,0 +1,5 @@
+# Column check planned after the first reading
+
+The score uses expected transliteration letters from the frozen initial reading. A visible match scores +1, a visible mismatch −1, and a question mark zero. The dot in an expected span omits a position. The 40-row start used to number coordinates remains fixed. No external language model or published plaintext enters this check.
+
+Test all 210 pairs of plaintext columns for a swap, all 39 nonzero cyclic rolls of each one of the 21 columns, and all 39 nonzero whole-row rolls. The last operation changes the apparent start, not the cyclic text. A one-column change is worth keeping only if it recovers at least three alphabetic matches across at least two clauses, loses at most one previously matching visible letter, and gives a score gain above the 99th percentile of 499 shuffled controls. The controls permute the anchored expected letters within each column, leave their row positions fixed, and repeat the same swap and one-column roll search. The whole-row rolls are descriptive only. The phrase anchors come from these same rows, so this is a grammar consistency check without independent key validation.

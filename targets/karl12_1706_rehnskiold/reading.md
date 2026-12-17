@@ -10,7 +10,7 @@
 > *CARL med Gudz nåde, Sweriges, Giöthes och Wendes Konung, Storförste till Finland, Hertig uti Skåne, Estland, Lifland, Carelen, Brehmen, Verden, Stetin Pommern, Cassuben och Wenden, Förste till Rügen, Herre öfwer Ingermanland och Wismar, så ock PfaltzGrefwe wid Rhein, i Beÿern, till Jülich, Clewe och Bergen Hertig.*
 > *Wår gunst och nådige benägenhet med Gudh alzmächtig Troo man, General och Gouverneur.*
 >
-> Wij låte Eder härmed i nåder weta att **wi med {126=Weichsel [probable slip for 116=arméen]} äre komne hit förbi Grodno, så** att samma **stad nu kommer at ligga bak om oss.**
+> Wij låte Eder härmed i nåder weta att **wi med {126=Weichsel [probable slip for 116=arméen]} äre komne hit förbi Grodno, så** att samma **stad nu kommer at ligga bak om o[s]s.**
 > Hwarest **en ansenlig del af ryska fotfolket sig har inneslutit** samt således **ifrån Lithouen** och den **öfriga muscouitiske mackten nästan blifwit afskuren.**
 > Och som **wi ärne här i neyden förläggia wåre troupper uti förfriskning{[1??]=s}qwarter til des wi warde widare förnimmandes hwad mått fienden taga will,** lärandes **i fall wi förmärka att han** med ber:de **des infanterie skulle willa rycka in uti Högpohlen** eÿ underlåta **at gifwa derpå akt** och **hon{t→o}m eftersätia.**
 > Altså hafwe wij i nåder för godt funnit **at gifwa Eder sådant til kienna til Eder behörige underrättelse.**

@@ -1,6 +1,10 @@
 # Earlier readings of HCPortal 1085
 
-[Klaus Schmeh’s 2020 discussion](https://scienceblogs.de/klausis-krypto-kolumne/2020/01/28/two-encrypted-postcards-from-1900/) and the comments concern the Salmen correspondence. [offgramercy, CrackCiphers 134](https://crackciphers.com/problem/134/solution/1) published the shared alphabet and fragments of this card on 8 September 2026. The public write-up was used. The accompanying code was unavailable.
+[Klaus Schmeh’s English post](https://scienceblogs.de/klausis-krypto-kolumne/2020/01/28/two-encrypted-postcards-from-1900/) concerns the Dortmund cards of 6 September and 10 October 1900. On 15 December 2026 we read all 5 comments and searched the blog’s posts and pages for Salmen. We found no German counterpart or follow-up on these cards.
+
+On 28 January 2020 [Gerry](https://scienceblogs.de/klausis-krypto-kolumne/2020/01/28/two-encrypted-postcards-from-1900/#comment-1617633) read 6 17 9 19 25 as *Fritz* and noted I = J. On 11 February [Lisa](https://scienceblogs.de/klausis-krypto-kolumne/2020/01/28/two-encrypted-postcards-from-1900/#comment-1627481) specified I = J = 9 and posted readings of the pink card and [the red card](https://scienceblogs.de/klausis-krypto-kolumne/2020/01/28/two-encrypted-postcards-from-1900/#comment-1627488), leaving the signature uncertain. Her comment prints “B=1”. The table used here has B = 2. Neither solver discussed the 8 February 1901 card in this thread.
+
+[offgramercy, CrackCiphers 134](https://crackciphers.com/problem/134/solution/1) printed the full alphabet and fragments of HCP 1085 on 8 September 2026, explicitly acknowledging the 2020 discussion. The public write-up was used. The accompanying code was unavailable.
 
 [Eugen Antal’s 3 November report](https://ai.hcportal.eu/register/docs/HCPortal_FritzSalmen_16_report.pdf) gives the opening, the question about coming over and parts of R11–17. His “wünsche mir” is reconsidered here. The report leaves the closing and the skating note open. The 8 December Cyphersolver [Salmen sweep](https://github.com/dbourdeau/cyphersolver/tree/main/research/sweep_2026-12-08_scans1000_salmen_open_margins) also identified the margins as unfinished. Antal’s later entries on other cards make the exact HCPortal number important.
 

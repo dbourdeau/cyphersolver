@@ -1,6 +1,6 @@
 # Rio Branco's cipher telegrams to Rui Barbosa, 11–12 June 1907
 
-**Status: read in part, open avenues.** The five-letter Vigenère key `IPOSB` reads all the sampled messages. Restart the key at every transmitted group. Of 317 cipher groups, 264 agree with the comparison text without a marked repair. The remaining 53 include doubtful characters, probable transmission slips, spelling differences and two groups carrying a word absent from the draft. No. 2 has 28 of 35, no. 3 has 175 of 215, and no. 5 has 61 of 67. The strict group count is separate from the edit-similarity results and excludes routing and clear words. Published plaintext predates this dossier. [Group counts](COUNTS.tsv) · [Marks](group-doubts.tsv)
+**Status: read in part, open avenues.** The five-letter Vigenère key `IPOSB` reads all the sampled messages. Restart the key at every transmitted group. Of 317 cipher groups, 268 agree with the comparison text without a marked repair. The remaining 49 include doubtful characters, probable transmission slips, spelling differences and two groups carrying a word absent from the draft. No. 2 has 32 of 35 (after four glyphs were re-read from the image on 15 Dec 2026), no. 3 has 175 of 215, and no. 5 has 61 of 67. The strict group count is separate from the edit-similarity results and excludes routing and clear words. Published plaintext predates this dossier. [Group counts](COUNTS.tsv) · [Marks](group-doubts.tsv)
 
 The original telegraph forms are held by the Fundação Casa de Rui Barbosa in the Arquivo Rui Barbosa. Rio Branco's office wrote and enciphered them. The Centro de História e Documentação Diplomática, with editorial coordination by Maria do Carmo Strozzi Coutinho, published the clear drafts through Fundação Alexandre de Gusmão in 2014. The editors compared Itamaraty drafts with the Fundação Casa de Rui Barbosa holdings. Some of those housed copies were in clear. Andrew Beling directed the present research. OpenAI Sol at high effort transcribed the wire strips, recovered the key and checked the received forms against the edition. A separate Sol session at high effort transcribed no. 5 before seeing the key, earlier transcript or reference text. [Editorial introduction](https://funag.gov.br/loja/download/II-conferencia-da-paz-daia-1907.pdf#page=5) · [Clear edition, pp. 35–39](https://funag.gov.br/loja/download/II-conferencia-da-paz-daia-1907.pdf#page=35)
 
@@ -34,7 +34,8 @@ Similarity is one minus sectionwise letter edit distance divided by the sum of t
 
 ## Transcription doubts
 
-- **No. 2.** read: restored opening and Vão. checked: image, decode and FUNAG parallel. The literal `NOTVL FGRAM MA` stands behind the restored opening, and `VAMNU` behind the supplied `Vão`. The record keeps the printed cipher groups separately from repairs based on the clear text.
+- **No. 2, four glyphs.** read: W in `VDHWM` (was `VDHNM`), M in `MVFSN` (was `NVFSN`), M in `MGBG` (was `NGBG`), W in `BTZW` (was `BTZN`). checked: image enlarged without overlay, decode, FUNAG parallel (15 Dec 2026, on the full image of page 47510). Each glyph matches the W or M printed elsewhere on the same strips, and the groups now give `NOTEL EGRAM MA`, `ERNO` and `TELE`. The frozen training file `evidence/initial/no2-cipher.tsv` is unchanged; the corrected transcription is `evidence/writeup/no2-cipher.tsv`. None of the four groups was used to recover the key.
+- **No. 2, rest.** read: supplied `Vão`; `UB` kept. checked: image, decode and FUNAG parallel. `VAMNU` stands behind `Vão`. In `UB` the second glyph carries an ink blot and could be a D, which would give the expected `MO` of *resumo*; it stays B and the group stays marked.
 - **No. 3 first sheet.** read: points 1–3 with five group repairs. checked: image, decode and FUNAG parallel. The sequence `CONCE NIENCIA` requires a restoration for `conveniencia`. Four further groups require marks. The apparent opening figure 5 is preserved in this note apart from the cipher-only data. The broken-off paragraph continues on the next sheet.
 - **No. 5.** read: ZIQ and KGSV, with ZTQ as a supplied alternative. checked: enlarged image, decode and independent transcription. The stamp crosses the middle and end of run 1 group 3. The cold transcript keeps `ZIQ → RTC`. The plausible supplied `ZTQ → REC` and earlier `ZTR → RED` stay alternatives. In run 3 the second glyph of `KGSV` has G's inward bar and lower curl. It gives `CRED` next to `ITOS`. In run 6 `ADOVMQ → SOADLI` and `QDFVP → IORDO` are retained, with their contextual readings marked. `COMMUNICACAO`, `DESPEZAS`, `QUESTOENS`, `ADHESAO` and `HAYA` preserve wire spelling. [Marked groups](group-doubts.tsv) · [Independent readings](evidence/cold/disputed-readings.tsv)
 
@@ -48,7 +49,9 @@ The cipher directly gives **TRIBUNAL ARBITRAL PERMANENTE** where the draft has o
 
 ## Remaining gaps
 
-- No. 2 and no. 3 damaged or anomalous groups - blocker: workable. Check repeated received copies or retransmissions before attributing a specific discrepancy to encoding or the wire.
+- No. 2, three groups (`UB`, `DPGAOA`, `DPAFV`) - blocker: workable. Look for a repeated received copy or retransmission.
+- No. 3 anomalous groups (40 marked) - blocker: workable. Check repeated received copies or retransmissions before attributing a specific discrepancy to encoding or the wire.
+- No. 3 scan 3, two letters of `O??K` - blocker: illegible. A punched hole covers them.
 - No. 5 run 1 group 3 - blocker: illegible. The stamp crosses the disputed positions and the higher-contrast inspection could not distinguish them securely.
 - No. 5 other anomalous groups - blocker: workable. A second received copy could discriminate between wire and office variants for the groups marked in the diplomatic reading.
 
@@ -59,4 +62,4 @@ The cipher directly gives **TRIBUNAL ARBITRAL PERMANENTE** where the draft has o
 - [x] known-keys. Replayed the fixed key and 119 alternative orders. No separately identified key for this specific June 1907 wire subset surfaced in the comparison records.
 - [x] print. Checked the edition's editorial rules and nos. 2, 3 and 5. Preserved both the original and corrected alignment scores.
 - [x] key-rebuild. Three seven-position cribs establish the five shifts, including two positions beyond the first cycle.
-- [x] retry. The independent no. 5 transcript and alternate transcriptions were replayed; the received anomalies and uncertain repairs are marked.
+- [x] retry. The independent no. 5 transcript and alternate transcriptions were replayed; the received anomalies and uncertain repairs are marked. On 15 Dec 2026 the no. 2 image was re-read where the decode failed (four glyphs corrected); the no. 3 groups `WKOUBU` and `KGS` and the no. 5 group `ADOVMQ` were looked at again and left as transcribed.

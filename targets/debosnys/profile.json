@@ -6,10 +6,11 @@
   {
    "id": "verse",
    "shelfmark": "Debosnys papers, 'monographe verse' (images c4a.png, c4b.png)",
-   "year": "unknown",
+   "date": "1882-1883",
+   "year": 1883,
    "country": "United States",
    "route": "unknown",
-   "language": "unknown",
+   "language": "fr",
    "cleartext_in_document": "separate passages",
    "plaintext": {
     "location": [
@@ -26,15 +27,16 @@
     "by": "llm from images",
     "source": "verse_transcription.py, from 4x crops",
     "image_quality": "fair",
-    "notes": "20 lines; line 12 under a stain. Counts from NOTES; transcription kept in a .py file. Glyph identity decisions are the weak point."
+    "notes": "20 lines; line 12 under a stain. Counts from NOTES (272 pure cipher glyphs plus 7 inline pictograms); transcription kept in a .py file. Glyph identity decisions are the weak point."
    }
   },
   {
    "id": "no9",
    "shelfmark": "Debosnys papers, passage No. 9 (c2a.png, c2b.png)",
-   "year": "unknown",
+   "date": "1882-1883",
+   "year": 1883,
    "country": "United States",
-   "language": "unknown",
+   "language": "fr",
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
@@ -42,24 +44,27 @@
     ]
    },
    "length": {
-    "tokens": 597,
-    "distinct": 239,
+    "tokens": 602,
+    "distinct": 240,
     "unit": "symbols",
-    "measured": false
+    "measured": true,
+    "file": "n9_transcription.py"
    },
    "transcription": {
-    "by": "llm from images",
+    "by": "mixed",
     "source": "n9_transcription.py",
+    "corrections": 2,
     "image_quality": "fair",
-    "notes": "25 lines, plus 40 pictograms, clear initials and the numeral 516 not counted."
+    "notes": "26 lines incl. the 6-glyph collar signature line above .L.M.F. and N9_24/N9_25 zoomed-crop fixes (duplicate UPS_RING removed; B3 in verso goatee bleed-through corrected to OM2N), plus 40 pictograms, 6 clear initials and numeral 516 not counted."
    }
   },
   {
    "id": "no10",
    "shelfmark": "Debosnys papers, page No. 10 cipher lines (c3.png)",
-   "year": "unknown",
+   "date": "1882-1883",
+   "year": 1883,
    "country": "United States",
-   "language": "unknown",
+   "language": "fr",
    "cleartext_in_document": "separate passages",
    "plaintext": {
     "location": [
@@ -76,20 +81,47 @@
     "by": "llm from images",
     "source": "n10_transcription.py",
     "image_quality": "fair",
-    "notes": "4 lines incl. 6 pictograms, above a clear French poem."
+    "notes": "4 lines incl. 6 pictograms (93 pure cipher glyphs), above a clear French poem; 12.9% nasal-glyph share matches No. 9 prose."
+   }
+  },
+  {
+   "id": "c1",
+   "shelfmark": "Debosnys papers, self-portrait slip (c1.png)",
+   "date": "1882-1883",
+   "year": 1883,
+   "country": "United States",
+   "language": "fr",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 114,
+    "distinct": 81,
+    "unit": "symbols",
+    "measured": true,
+    "file": "c1_transcription.py"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "c1_transcription.py",
+    "image_quality": "fair",
+    "notes": "LLM transcription from images, human-checked on zoomed crops: 6 lines beside self-portrait (verso lower third of No. 9 / c2b.png), plus 6 pictograms, Roman numeral IX. and double-underlined 66 not counted."
    }
   }
  ],
  "system": {
   "types": [
-   "undetermined"
+   "syllabic"
   ],
-  "summary": "Composite invented glyphs, about 333 types in 969 tokens; line lengths and couplet rhymes point to a French syllabary, not proven.",
+  "summary": "Non-product phonetic French syllabary: 1,081 pure cipher glyphs of 350 unified types across all four surviving cipher passages (plus 59 inline pictograms/numerals/initials); rhyme-fixed controls exclude separable featural grids and 19th-century geometric shorthands.",
   "symbol_kind": "symbols",
-  "distinct_symbols": 333,
+  "distinct_symbols": 350,
   "diacritics": {
-   "used": "unknown",
-   "note": "Glyphs are built from sub-glyph components (tilde, dots, crosses); whether these act as diacritics is unsettled."
+   "used": true,
+   "note": "Overhead tildes (N_* and TCURL) mark French nasalization; remaining sub-glyph marks act as non-homomorphic visual composites rather than a separable phoneme grid."
   },
   "homophones": {
    "used": "unknown"
@@ -104,7 +136,7 @@
   "word_division": "unknown",
   "doubled_letters": "unknown",
   "sibling_key": "none",
-  "notes": "Verse is 20 lines of rhyming couplets (9 of 10 line-final glyph pairs identical). Sektu (2017) counted 1,188 tokens of 425 types in an unreleased transcription."
+  "notes": "Verse is 20 lines of rhyming couplets (9 of 10 line-final glyph pairs identical; couplet 8 shares a two-glyph rich rhyme DSMALL MARS_II). Top glyph XD (88/1,081 = 8.14%, 0/56 line-initial, 8 adjacent XD XD doubles, couplet-2 rhyme, post-comma ', XD' on V11) matches non-initial spoken French /e/ (lowercase et/est and final -é/-er/-ez/-ée: 7.39% in 19th-c. French verse, 6.0 expected /e/+/e/ doubles per 1,081 syllables). Sektu (2017) counted 1,188 tokens of 425 types incl. pictograms/initials in an unreleased transcription."
  },
  "conditions": {
   "prior_solution": {
@@ -118,7 +150,7 @@
    "cleartext context"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Project-level: obtained a DECODE login with privileges and passed its session cookie (from the browser developer tools) to the model, set up Claude Code with Fable 5.1 or Opus 5, and posed the problem with /goal; occasionally offered encouragement or chose which of the model-identified leads to pursue. No target-specific intervention recorded.",
+  "human_role": "Project-level: obtained a DECODE login with privileges and passed its session cookie (from the browser developer tools) to the model, set up Claude Code with Fable 5.1 or Opus 5, and posed the problem with /goal; occasionally offered encouragement or chose which of the model-identified leads to pursue. Dec 2026 update: contributor Jason Yao (@y22t19053) with Gemini verified zoomed crops, transcribed c1.png and the collar line, ran archival/codicological checks and 206-volume verse exclusions.",
   "tools": [
    "verse.py",
    "unitstats.py",
@@ -126,14 +158,16 @@
    "versesearch.py",
    "shape.py",
    "monogram.py",
+   "c1_transcription.py",
    "syllsolve.py (syllabary annealing with control)"
   ],
   "models": [
-   "claude-opus-5"
+   "claude-opus-5",
+   "gemini"
   ],
-  "sessions": 1,
+  "sessions": 3,
   "first_date": "2026-09-15",
-  "last_date": "2026-09-15"
+  "last_date": "2026-12-15"
  },
  "solution": [
   {
@@ -183,17 +217,65 @@
    "kind": "control",
    "what": "Clean syllabary of 1,000-20,000 syllables: annealing recovers 0-5 %; unicity distance about 800-2,000 glyphs.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "transcription",
+   "what": "Transcribed c1.png (6 lines, 114 pure cipher glyphs) and No. 9 line 26 (6-glyph collar signature above .L.M.F.), corrected N9_24 (duplicate UPS_RING) and N9_25 (B3 -> OM2N in verso goatee bleed-through), and unified cross-file aliases (N_EQ -> TCURL, BARS_II -> EQ_II, STAR2 -> HASH, DBLWAVE_XX -> N_EQ_XX): 1,081 pure cipher glyphs of 350 unified types (220 hapax), plus 59 inline pictograms/numerals/initials.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "literature search",
+   "what": "Bleed-through codicology reconstructs Sheet A (c2a+c2b recto = No. 9 lines 1-26, OLUMP. bust, 516 = May 16, 1836; c3+c1 verso = No. 10 + severed lower-third self-portrait headed IX., explaining the '. No 11. (nex page la suite)' cut) and Sheet B (c4a+c4b recto; verso Greek stitched from Moore's front-matter ode lines 1-6, 8-19, 35 plus mirror-enhanced Catullus 58.1-4 'Illa Lesbia... Nunc, &c.' from Moore's 1804+ Ode LVIII footnote); identified direct institutional parallel in Alexandre Lacassagne (1881, Les tatouages, p. 90, obs. 540) and Lombroso (1894, Les palimpsestes des prisons, pp. 42-51) documenting stenography-like secret prison-journal scripts at the Bab-el-Oued French military penitentiary in Algiers alongside bottle-and-initials rebuses and clasped-hands 3-letter mottos (.L.M.F. = 7-7-6).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "statistics",
+   "technique": ["frequency analysis", "repeat/pattern analysis"],
+   "what": "Resolved the XD frequency (8.14%) and doubling (8x XD XD) anomaly: merged non-initial spoken French /e/-/ɛ/ (lowercase mid-line et/est + final -é/-er/-ez/-ée, with capitalised line-initial Et/É- using a separate sign so XD is 0/56 line-initial) has 7.39% share in 19th-c. French verse and predicts 13.2 total adjacent syllable doubles per 1,081 syllables (6.0 of them /e/+/e/, matching 12 observed total doubles and 8 XD XD).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "hypothesis",
+   "technique": ["key-structure hypothesis", "simulated annealing", "statistical test"],
+   "what": "Tested separable (onset base x rhyme diacritic) featural grids, 19th-century geometric shorthands (Duployé, Aimé Paris, Prévost-Delaunay), and octosyllabic onset+rime demisyllable splits against a rhyme-preserving shuffle control (SHUF_RHYME) and rhyme-homomorphism constraints (9/10 identical final composites and couplet-8 rich rhyme DSMALL MARS_II despite ~40% French onset divergence): all compositional models fall within -0.64 to +1.87 sigma of SHUF_RHYME, and a planted 1,083-syllable control with a pinned 6-glyph signature crib reaches only 22.5% token accuracy.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "crib",
+   "technique": ["crib testing", "EM alignment", "beam/DP decoding"],
+   "what": "Expanded known-plaintext verse search >110x from 28 volumes (7,821 windows) to 206 volumes (899,658 clean verse lines: 9 French Anacreon translations, French Moore and Aeneid V, Béranger, 36 Masonic songbooks, 48 French bagne/guillotine/Nouméa/complainte volumes, and 37 Quebec/Franco-American volumes) across contiguous 20-line spoken-syllable EM, skipped-couplet DP subsequence search (9,060 sequences), free cross-poem cento EM over 6,931^10 combinations (planted 10%-noise cento control scores 193, 8/10 couplets recovered), and 38,739 question-final paragraphs for No. 10: every real maximum sits inside the 20-trial SHUF_RHYME null envelope.",
+   "result": "failed"
   }
  ],
  "outcome": {
   "method": "not solved",
-  "method_basis": "Rhyme scheme and syllable-unit statistics were found, but crib searches against verse sources and syllabary annealing failed; a matched control shows the text is below the unicity distance.",
+  "method_basis": "All four surviving passages (1,081 pure cipher glyphs, 350 unified types) are now transcribed; rhyme-fixed controls exclude separable featural grids and geometric shorthands, and a 206-volume (899,658-line) verse search (contiguous, skipped-couplet DP, and free cento) returned no match above the SHUF_RHYME null.",
   "contribution": ["transcription"],
   "class": "not read",
   "fraction_read": 0,
   "verification": [
    "matched control"
   ],
-  "notes": "Too short for a crib-free attack on a syllabary; needs a known plaintext (Essex County Historical Society papers)."
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "yao",
+    "role": "transcription",
+    "date": "2026-12-15",
+    "note": "c1.png (6 lines, 114 glyphs) and No. 9 line 26 collar signature; N9_24/N9_25 image corrections and cross-passage alias unification"
+   },
+   {
+    "who": "yao",
+    "role": "historical research",
+    "date": "2026-12-15",
+    "note": "Sheet A/B bleed-through codicology, Catullus 58.1-4 verso footnote (Moore 1804+), Lacassagne (1881, p. 90, obs. 540) Bab-el-Oued military-prison script parallel, XD=/e/ phonetic resolution, SHUF_RHYME compositional falsification, and 206-volume (899,658-line) verse exclusion"
+   }
+  ],
+  "notes": "Complete 4-page corpus (1,081 pure cipher glyphs, 350 unified types) stays below the unicity distance of a non-product phonetic syllabary; requires either the unphotographed continuation leaf No. 11 at the Essex County Historical Society or an unindexed 1880-1882 local Franco-American newspaper clipping (e.g. Le Drapeau national, Glens Falls / Plattsburgh NY)."
  }
 }

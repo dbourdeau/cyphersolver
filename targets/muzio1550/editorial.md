@@ -36,4 +36,4 @@ The letter turns the page at "et mille / altri rispetti". c. 6r is blank. c. 6v 
 - `e ha (?)`: the signs give "e ha per farsi"; the verb before it is plural ("havevano"). Left as written.
 - `dallo [?]`: one sign (ring with a crossed tail), found nowhere else; by position a code for a person.
 - `contradi[?o] [?g]agliardo`: the signs give "contradi", the stop sign, "a", a null, "gliardo". The early hand writes o over the stop sign. Our proposal is "contradio, gagliardo officio".
-- `raff[r]edato`: the signs give "raffedato".
+- `raffredato` (c. 5r C9): the signs now give "raffredato". A second look on the scan (issue 2369, 15 Dec 2026) found a cross (r) between the FF sign and y that the first transcription had left out, so the earlier restoration raff[r]edato is not needed.
