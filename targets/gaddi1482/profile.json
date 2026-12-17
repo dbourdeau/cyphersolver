@@ -216,7 +216,10 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 176 tokens, 37 types, it-cinquecento order 4: reading -2.071 per letter; random keys -3.873 (z 6.3); key annealed onto shuffled ciphertext best -2.442 (mean -2.487, z 13.5); annealer on the real text -2.338. Verdict: pass.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-17", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Shuffled-refit control with 200 draws (refit_control.py; B. Dudout's review of PR #1661). A: docs/_validate.py null 2 with 200 shuffles: reading -2.071, refits to shuffled XLIX 8 mean -2.451, sd 0.050, best -2.325, 0 of 200 at or above, z 7.6, p 0.005. B: solve.py's fit (gloss values fixed, others annealed, 5-gram, 40,000 iterations x 4) on the real cipher -1.877 per token (weakest of 8 runs) against 200 token-shuffled copies, mean -2.593, best -2.413, z 10.4, p 0.005. C: only the 19 non-gloss signs shuffled among their own places, mean -1.984, best -1.926, z 4.9, p 0.005. All on the training text.", "result": "worked"},
+  {"date": "2026-12-17", "kind": "sibling key", "what": "Held-out search: XLVIII 209 has a single 4-sign group (too short). The archive.org OCR of Morandini vols 1-3 gives other Gaddi letters of Nov 1482-Dec 1483 (XLI 390 In Campania 22 Nov 1482; XXXIX 15, XCVI 134, n. 227 Rome Apr 1483; Milan letters LI 194, XCVI 140-141, LXVII 170). None could be opened: cultura.gov.it timed out from curl and Chrome all session. Held-out test not done.", "result": "failed"},
+  {"date": "2026-12-17", "kind": "transcription", "what": "Model spot-check (Claude Opus 5.5, not a human reader) of transcription.txt against the 9 Dec ASF images at 4-5x: N1-N4, N6 agree as far as the signs can be separated; doubts noted (N2 Th may be o; N6 Th has a curl; the 9s of N6 look like q; N3 sign 8 is 4 or 6). Gloss A3 'Io sono stato advertito' confirms q read s, o, a under the gloss itself. No change made.", "result": "partial"}
  ],
  "outcome": {
   "validation": {
@@ -237,17 +240,17 @@
      "p": 0.005
     },
     "shuffled refit": {
-     "n": 6,
-     "mean": -2.487,
-     "sd": 0.031,
-     "max": -2.442,
-     "z": 13.5,
-     "p": 0.1429
+     "n": 200,
+     "mean": -2.451,
+     "sd": 0.05,
+     "max": -2.325,
+     "z": 7.6,
+     "p": 0.005
     }
    },
    "power": -2.338,
    "verdict": "pass",
-   "notes": "claimed per-occurrence score -2.007; polyphony 0.051; 42 unread tokens left out; annealer on the real text from random keys reached -2.338"
+   "notes": "claimed per-occurrence score -2.007; polyphony 0.051; 42 unread tokens left out; annealer on the real text from random keys reached -2.338; shuffled refit rerun with 200 draws on 17 Dec 2026 (refit_control.py, PR #1661 review; the 9 Dec run had n 6, mean -2.487, max -2.442, p 0.143); 20 power runs from random starts mean -2.370, best -2.250"
   },
   "class": "read in part",
   "key": "partial",

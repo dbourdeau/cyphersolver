@@ -76,6 +76,49 @@ legible.
 - [x] key-rebuild: annealing with the gloss values fixed and the Italian 5-gram model, per-occurrence polyphony; 16 sign values added to the 27 from the gloss, each checked in context
 - [x] retry: every unread stretch re-run with the extended key and all values of its polyphonic signs (Ph v/a, q o/s/a/u, 6 i/n, 2 a/o, 9 u/o/s); none builds a word with confidence
 
+## Controls asked in review (17 Dec 2026, PR #1661)
+
+B. Dudout's review (15 Dec) asked for a shuffled-refit control with at least 100 draws, a held-out passage, and a
+look at the ASF images. `refit_control.py` (results with every draw in `refit_control.json`), 200 draws each; p is
+(draws at or above the real score + 1) / 201, so 0.005 is the smallest it can give:
+
+- A, `docs/_validate.py` null 2 with 200 shuffles instead of 6 (same annealer, same iterations, 2 restarts per
+  shuffle): reading -2.071 per letter; keys refitted to shuffled XLIX 8 tokens mean -2.451, sd 0.050, best -2.325;
+  0 of 200 reach the reading, z 7.6, p 0.005. The annealer run on the real text from 20 random starts reaches
+  -2.370 on average, -2.250 at best, below the reading.
+- B, the fit as it was made (`solve.py`: gloss values fixed, the other signs annealed over the letters with the
+  5-gram model, polyphony per occurrence, 40,000 iterations, 4 restarts), on the real cipher of XLIX 8 and XLVIII 5
+  and on 200 copies with the tokens shuffled across the segments: real -1.877 per token (the weakest of 8 runs;
+  all 8 lie in -1.877 to -1.872), shuffled mean -2.593, sd 0.069, best -2.413; 0 of 200, z 10.4, p 0.005.
+- C, as B but only the tokens of the 19 signs not fixed by the gloss shuffled among their own places (the gloss signs
+  stay where they are), which tests the November extension of the key by itself: shuffled mean -1.984, sd 0.022,
+  best -1.926, against -1.877; 0 of 200, z 4.9, p 0.005.
+
+All three are on the training text (XLIX 8 and the gloss of XLVIII 5); none replaces a held-out test. B and C score
+the annealer's best fit, not the hand-kept key. The model files used are the main checkout's `it-cinquecento`
+(order 4 built from a 26.5 MB it-nunziature corpus): a fresh `lang` fetch on 17 Dec gave a 15.3 MB it-nunziature and
+scores 0.09 lower (-2.157 for the reading), so scores are comparable only within one build.
+
+**Held-out passage: not done, blocked.** XLVIII 209 has only the 4-sign group "2 7 q̄ U" (above): too short to test.
+The archive.org OCR of Morandini's inventory (vols 1-3) lists other Gaddi letters of the same months, any of which
+may carry the same signs: XLI 390 (*In Campania*, 22 Nov 1482, nine days after XLIX 8), XXXIX 15 (Rome, 19 Apr
+1483), XCVI 134 (Rome, 26 Apr 1483), n. 227 (Rome, 24 Apr 1483; after the OCR heading "LXXXEX", so LXXXIX, but the
+headings XC-XCIII are missing from the OCR, check the filza), LI 194 and XCVI 140 (Milan, 24 Jan 1483), XCVI 141
+(7 Feb 1483), LXVII 170 (14 Feb 1483), n. 41 (Milan, 13 Dec 1483; heading "XCVIN", probably XCVII). Filze are taken
+from the OCR's headings; the inventory does not say which letters are in cipher. On 17 Dec the whole cultura.gov.it domain timed out from curl and from Chrome (a background retry ran for
+about an hour), so none could be opened. Next step: open XLI 390 first, then the three Roman letters of April 1483,
+freeze key.tsv before reading any of them, and decode.
+
+**Images, 17 Dec (a model's look, not a human reading).** The ASF images saved on 9 Dec (XLIX 8 pos 17, XLVIII 5
+pos 9, 1272 and 1360 px) were re-cropped at 4-5x and compared with transcription.txt by Claude Opus 5.5. N1, N2, N3,
+N4 (first half) and N6 agree sign for sign with the transcription as far as the model could separate the signs.
+Points of doubt: in N2 the sign after W (transcribed Th) looks like a plain small circle (o) at this size; in N6
+the sign after R (Th) has a curl more like ϑ; in N6 the signs transcribed 9 look the same as q to the model, so
+9 (u/o/s) and q (o/s/a) may be one sign class, not two; the eighth sign of N3 (4) could be 4 or 6. On the gloss of
+XLVIII 5, A3 *Io sono stato advertito* sits over "6 2 q m U q Al Th G e m q n Pi 4 v", where the three q's carry s,
+o and a under the gloss itself, so q's polyphony comes from the gloss alignment and not only from the November fit.
+No transcription was changed on this look.
+
 ## Transcription doubts
 
 - rho (N1, 2nd sign) - read: ρ, no value; checked: image at 9x, decode; occurs once; *onor* is read from the other four signs
