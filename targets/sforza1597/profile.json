@@ -427,6 +427,12 @@
    "kind": "reading",
    "what": "R5464: 14 values of key_refined.txt changed by William L. L. Williams V with Google Gemini (checked here: the gain in dictionary coverage is the same on shuffled tokens, so the evidence is the sentences, not the score); s07, s29, s37, s55 declared mixed and read by context; reading in sentences with translation (r5464_reading.md), replay.py; 621 of 862 words; the 13 small s37 marks split off as a null by size, 72 %.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "verification",
+   "what": "Issue #2521 (KubaFracek, with OpenAI Codex, DECODE research access): image check of the 24 places in R5464 where s07 is followed by s15 (the 7 Nov rule of token_rules.py, s07 + s15 = s00 t): in all 24 the two boxes cover one sign, t, including L17.07-08, L45.18-19, L27.19 and L41.09. Caveats: done by eye with the expected reading known, no person checked it; his first image test failed as a control (t also in 70 of 75 other s07 + neighbour joins), the second test was designed after it on the same signs, so 24/24 against 1/75 is not an independent error rate. L41.06 (s07 + s29, proposed t) and fin tanto at L45 are proposals, not applied. Counts and key unchanged; the images were not re-checked here.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -529,6 +535,14 @@
     "date": "2026-11-12",
     "note": "R5464: his independent key and decode (PR #494) came first; 46 of 60 values agree with the 13 Dec reading, which builds on them",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/494",
+    "published": true
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "date": "2026-12-16",
+    "note": "R5464: image check of the 24 s07 + s15 pairs (one sign, t) with OpenAI Codex; expected reading known, no person checked; test designed after a failed first control",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2521",
     "published": true
    }
   ],
