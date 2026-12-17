@@ -58,7 +58,15 @@ postscript is Kvant's transcription; it is not counted and was not checked word 
   the page; both blind readers; 121 would give "tiigu".
 - 152 in "man" (R6, last word) - read: 152; checked: image, decode, transcription; the 2 is written over another stroke;
   152 = m gives "man" after "tusen".
-- none further: the two blind readers agree on all 121 groups.
+- 154" in "bästa" (R7, token 4) - read: 154" (ä); checked: image, decode (a third reader, an AI, 14 Dec 2026, issue 2419); it
+  sees one curved hook rather than two ticks; 154" and the single-hook form are both ä in key_sys2.tsv, so the decode
+  does not change. Not checked against the scan here.
+- none further: the two blind readers agree on all 121 groups (the third reader, 14 Dec 2026, differs only at the hook
+  above).
+
+## Independent check (issue 2419, 14 Dec 2026)
+
+minimumnz, with Gemini 4 Neon (Medium) as an AI tool, made a blind transcription of all 121 groups of the eight runs from the Riksarkivet image R0003592_00265 and decoded it with key_sys2.tsv: every base code agrees (121/121). The figures were recounted here from transcription_img265.txt: 121 groups, 4 overbars, 2 rings, 6 tick marks, the same as the issue. The reading (24 of 26 words, 168 and 105 open) does not change. No person checked the scans; the scan itself was not opened here.
 
 ## Remaining gaps
 

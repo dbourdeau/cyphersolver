@@ -30,7 +30,7 @@
     "notes": "r7524-words.txt (5 Oct 2026) keeps the writer's word division: 53 cipher words, 232 figures, 77 distinct; clear Polish and Latin words in brackets. The older flat files r7524-cipher.txt and R7524-tokens.txt read 30 at figures 46 and 201 where r7524-words.txt reads 36 (P1 shows 36 at figure 46, checked 14 Oct 2026; decipherment confirms 36='w' at figure 201 in 'kiiowskim', 29 Nov 2026)."
    },
    "read": "read",
-   "date": "18 March 1714"
+   "date": "16 March 1714"
   }
  ],
  "system": {
@@ -211,6 +211,15 @@
    "kind": "verification",
    "what": "Verified mechanical decryption of all 232 figures and 0 alphabetical order inversions across both sections (decrypt_r7524.py), settled figure 201 as 36='w' (kiiowskim), and confirmed March 1714 historical facts (Adam Mikołaj Sieniawski = Pan Krakowski, Józef Potocki = Voivode of Kyiv, Maria Zofia Sieniawska b. 15 Apr 1699, Stanisław Potocki b. 14 Mar 1698).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Issue #1949 (ajbeling, AI agents): the heading and the first six cipher lines of P1 transcribed blind from the DECODE image by two AI readers; every figure agrees with r7524-words.txt; a third AI reader reading the heading alone finds 16, not 18 (the writer's 6 has a tall stem, his 8 two stacked loops), as DECODE's metadata has. Date corrected everywhere it is stated.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -233,6 +242,13 @@
     "role": "solution",
     "note": "Ciphertext-only recovery of the alphabetical 12-157 letter+CV-syllabary key and full Polish-Latin reading of R7524 (with Gemini 4 Neon in Antigravity and OpenAI Codex gpt-6.2-astra)",
     "date": "2026-11-29"
+   },
+   {
+    "who": "ajbeling",
+    "role": "verification",
+    "date": "2026-12-12",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1949",
+    "note": "AI agents compared the passage with the images; no person checked the images. The heading and the first six cipher lines of P1 (about 100 figures); the heading reads 16, not 18 March."
    }
   ],
   "key_file": "key_r7524.tsv",
@@ -245,7 +261,7 @@
   "texts": [
    {
     "doc": "R7524",
-    "label": "R7524, Józef Wandalin Mniszech to Jakub Dunin, Dukla, 18 March 1714 (ASang_teka_290/6)",
+    "label": "R7524, Józef Wandalin Mniszech to Jakub Dunin, Dukla, 16 March 1714 (ASang_teka_290/6)",
     "language": "pl",
     "transcription": "r7524-words.txt",
     "decryption": "decryption_r7524.txt",

@@ -905,6 +905,10 @@ def check_slug(slug):
         ledgers = ('SOLVED_CATALOGUE.md', 'SOLVED_RANKING.md') if st != 'stuck' else ()
         for f in ledgers:
             item(name.lower() in read(ROOT / f).lower(), f'{f} mentions "{name}" (checked by name, confirm the row by eye)')
+        if ledgers:
+            import _ranking as RK
+            item(folder in RK.scores(), f'SOLVED_RANKING.md row for {folder} ends with <!-- t:{folder} --> (leaderboard points read its score; '
+                 f'python docs/_ranking.py --tag proposes it)', warn=True)
     print('  result:', 'complete' if ok else 'INCOMPLETE - see MISS lines')
     return ok
 

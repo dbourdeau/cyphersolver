@@ -239,6 +239,12 @@ syllable groups hyphenated (plain 0.333). The reading is now written out with wo
 `texts/ps30aug1808_reading.md`, the supplied ending qualifi[ed] and the emended last group Irish[?man] marked: plain
 0.75, explicit 1.0; the one sentence under the plain bar fails on the name Russel. Keeps read.
 
+## Image check (issue 2360, 15 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all internal) checked the eight lines of the coded postscript against `decode972.py` and the reconstructed THE=972 table. Reproduced here: the 49 numbers of `texts/ps30aug1808_transcription.txt` equal his table in order (his L8 ends `555`, which the transcription takes as a slip for `1555`, as he also notes: reading *Irish[?man]* depends on restoring the leading 1). He reads `1319` at the L4 caret and `972` at the left of L2, and counts the small s under `1116` separately from the numbers. The scan was not opened here. No key or reading change.
+
+His "human review" is his own check with AI tools, not a second independent reader.
+
 ## Remaining gaps
 
 - PS 30 Aug 1808, qualifi[ed]: group 1048 sits between 1046 *fi* and 1050 *fi*, so the code gives *fi* and the ending is supplied; its one other use, ver-i-fi(ed) in the 27 Dec 1807 despatch, needs the same supplied ending, and no pencil covers it - blocker: too-short; one hole in the read share (16 Nov 2026).

@@ -215,7 +215,8 @@
    "result": "worked"
   },
   {"date": "2026-10-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 464 tokens, 44 types, fr-1600-letters order 4: reading -2.141 per letter; random keys -5.261 (z 8.2); key annealed onto shuffled ciphertext best -3.016 (mean -3.115, z 15.5); annealer on the real text -2.599. Verdict: pass.", "result": "worked"},
-  {"date": "2026-10-22", "kind": "verification", "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): f. 62 ciphertext.txt with reading.tsv and the NOTES reading copied to texts/f62_reading.md; f. 131 transcription, ciphertext, reading.md and reading.tsv; key key.md", "result": "worked"}
+  {"date": "2026-10-22", "kind": "verification", "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): f. 62 ciphertext.txt with reading.tsv and the NOTES reading copied to texts/f62_reading.md; f. 131 transcription, ciphertext, reading.md and reading.tsv; key key.md", "result": "worked"},
+  {"date": "2026-12-15", "kind": "verification", "technique": ["manual reconstruction"], "what": "Proposals only, not checked against the scan: R05 `l s` for `1s` and `6` for `b`, R06 `16` for `1b`, R04 e-sign count, `5` for `s`, R03 crossed sign as q; bare r in the g row was already in key.md since 14 Dec 2026; no key value, count or reading changed (issue #2223, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).", "result": "partial"}
  ],
  "outcome": {"validation": {"date": "2026-10-11", "model": "fr-1600-letters", "file": "validation.tsv", "tokens": 464, "types": 44, "tokens_per_type": 10.55, "score": -2.141, "nulls": {"random keys": {"n": 200, "mean": -5.261, "sd": 0.379, "max": -4.504, "z": 8.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.115, "sd": 0.063, "max": -3.016, "z": 15.5, "p": 0.1429}}, "power": -2.599, "verdict": "pass", "notes": "claimed per-occurrence score -1.875; polyphony 0.06; 13 unread tokens left out; annealer on the real text from random keys reached -2.599"}, 
   "method": "key recovered based on adjacent plaintext",
@@ -238,7 +239,8 @@
   },
   "verification": ["historical consistency", "contemporary decipherment", "statistical test"],
   "credits": [
-    {"who": "contemporary", "role": "key or decipherment used", "note": "interlinear decipherments on f. 131 (and f. 139 glosses) of the same informant's letters"}
+    {"who": "contemporary", "role": "key or decipherment used", "note": "interlinear decipherments on f. 131 (and f. 139 glosses) of the same informant's letters"},
+    {"who": "vandergalien", "role": "verification", "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: R01-R07 and the eight external numbers of f. 62 compared; bare r under g (already in key.md), R05/R06/R04/R03 shape readings proposed, not checked against the scan", "date": "2026-12-15", "source": "https://github.com/dbourdeau/cyphersolver/issues/2223"}
   ],
   "texts": [
    {

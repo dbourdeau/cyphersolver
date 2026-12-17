@@ -1,0 +1,54 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "lewenhaupt1707 H1 (pre-registered extended 319-code key_v1.tsv on virgin blind double-read R0000913_00185L-R, 503/509 consensus groups, 98.82% A/B agreement)",
+ "measured_at": "2026-12-15T15:52:49Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "c147fb6ede6ca52d6dcd23084d305aec3825578908ddcb99dde5e9c1f6044514",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "44d257498e2f9be8ce32031e3376f505385de1f11e3bcb947f9f1d6621f273d8",
+  "key_v1.tsv": "2e8501a9e0fff0acb6497ff5c5a5f504a287cad2d158a37efd7769ec25687aaf",
+  "holdout_00185.txt": "5c02807e1eb6a3383055755ca086135a28ee1cd26d085a242a51b69e80b0d7e6",
+  "lexicon_de_v1.txt": "67097766505268df665a778d13e5e9f7cd238453848dd342619d5903597b2ebe"
+ },
+ "git": {
+  "manifest_commit": "41fdfd3bdde27fe415c817f6d1625978663453c3",
+  "manifest_commit_on_remote": [
+   "fork/lewenhaupt1707-r0000913"
+  ],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-15T15:52:33Z"
+  },
+  "head_at_measure": "41fdfd3bdde27fe415c817f6d1625978663453c3"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.15.2",
+ "metric": "lex",
+ "groups": 509,
+ "coverage": 0.945,
+ "score": 0.6369,
+ "controls": {
+  "n": 200,
+  "seed": 20261215,
+  "best": 0.2935,
+  "p95": 0.2477,
+  "mean": 0.1754,
+  "sd": 0.0404,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 11.43,
+ "criterion": {
+  "threshold": 0.45,
+  "margin": 0.2,
+  "bar": 0.4935
+ },
+ "verdict": "VALIDATED"
+}

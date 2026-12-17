@@ -115,7 +115,13 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 4 tokens, 4 types, en-modern order 4: reading -2.124 per letter; Verdict: too short.",
    "result": "partial"
-  }
+  },
+   {
+    "date": "2026-12-12",
+    "kind": "verification",
+    "what": "Write-up for the site: cropped the cipher snip from the LAC image e008466370 (greyscale, 815 x 340 px), built the word-by-word reveal from key.tsv and the transcription, and re-read every figure on the page against NOTES.md and this profile. Checked by arithmetic that Brown's three Scarth offsets (-3452, -3431, -3443) each equal -3456 plus the day. No new reading or key change.",
+    "result": "worked"
+   }
  ],
  "outcome": {
   "validation": {

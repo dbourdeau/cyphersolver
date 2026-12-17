@@ -15,6 +15,34 @@ ATLAS = ROOT / 'docs' / 'atlas.json'
 
 # places added with the 25 Oct 2026 backfill (lat, lon); names are what the atlas shows
 NEW_PLACES = {
+    'Lida': [53.89, 25.3],  # xviarmy1921
+    'Slonim': [53.09, 25.32],  # xviarmy1921
+    'Sevastopol': [44.62, 33.53],  # karmen1922
+    'Novorossiysk': [44.72, 37.77],  # karmen1922
+    'Chihuahua': [28.635, -106.089],  # pesqueira1917
+    'Puebla': [19.04, -98.2],  # melendez1912
+    'Zamora, Michoacán': [19.99, -102.28],  # felicista1922
+    'León, Guanajuato': [21.12, -101.68],  # felicista1922
+    'Irapuato': [20.68, -101.35],  # felicista1922
+    'Matamoros': [25.87, -97.5],  # reyes1890
+    'Mier': [26.43, -99.15],  # reyes1890
+    'Quintana Roo': [19.6, -88.0],  # reyes1902
+    'Nenagh': [52.862, -8.197],  # nenagh1921
+    'Newport, Co. Tipperary': [52.711, -8.406],  # nenagh1921
+    'Tipperary': [52.473, -8.156],  # oxfords1921
+    'Killenaule': [52.567, -7.672],  # oxfords1921
+    'Grodno': [53.68, 23.83],  # karl12_1706_rehnskiold
+    'Thessaloniki': [40.64, 22.94],  # orlyk1713
+    'Empalme': [27.962, -110.813],  # estrada1916
+    'Altona': [53.55, 9.935],  # hesse-steen1902
+    'Reval': [59.437, 24.754],  # peter1721
+    'Guadalajara': [20.66, -103.35],  # villarreal1920
+    'Tapachula': [14.905, -92.26],  # zertuche1920
+    'Culiacán': [24.809, -107.394],  # zertuche1920
+    'Kiel': [54.323, 10.123],  # dresden1913: S.M.S. Dresden, sent from Kiel to the Adriatic, radios Berlin through Neumünster, 10 Apr 1913
+    'Ankara': [39.93, 32.86],  # alifuad1921: Ali Fuad's report from Moscow to Ankara, 1921
+    'New Orleans': [29.951, -90.072],  # hyde1818: Hyde de Neuville at Washington to the consul at New Orleans, 26 Jan 1820
+    'Qaen': [33.726, 59.184], 'Isfahan': [32.655, 51.668],  # kain1915: telegram from Kain (Qaen) to the German consulate at Isfahan, about 27 Jul 1915
     'Anklam': [53.856, 13.689],  # tocht1676: Van der Tocht at the headquarters near Anklam to Fagel, 21/31 Aug 1676
     'Bourg-sur-Gironde': [45.041, -0.559],  # colbert1650: relation dated Bourg, 12 Sept 1650
     'Mobile, Alabama': [30.695, -88.040], 'Tuscumbia, Alabama': [34.731, -87.703],  # maury1864: Maury at Mobile to Beauregard at Tuscumbia, 13 Nov 1864 (both places are on the telegram form)
@@ -70,6 +98,11 @@ NEW_PLACES = {
     'Utrecht': [52.091, 5.122],  # dumas1777: Dumas's first report to the Committee, dated from Utrecht, 30 April 1776
     'Great Barrington, Massachusetts': [42.196, -73.362], 'Canaan, Connecticut': [42.027, -73.329],  # briggs1905: postcard postmarked Great Barrington to Briggs at Canaan, 12 Aug 1905
     'Celaya': [20.5235, -100.8157],  # obregon1923: Obregón at Celaya, Guanajuato, to Serrano in Mexico City, 14 Nov 1923
+    'Agua Prieta': [31.3267, -109.5480],  # calles1916: Calles at Agua Prieta, Sonora, to Obregón at Ciudad Juárez, 10 May 1916
+    'Ciudad Juárez': [31.6904, -106.4245],  # calles1916, carranza1916, gonzalez1916: Obregón's headquarters in May 1916
+    'Oaxaca': [17.0732, -96.7266],  # castro1916: Castro at Oaxaca
+    'Durango': [24.0277, -104.6532],  # gonzalez1916: the governor's telegram No. 8 to Obregón, 8 May 1916
+    'Deutschlandsberg': [46.8133, 15.2167],  # deutschlandsberg1901: postcard posted at Deutsch-Landsberg, 29 July 1901
 }
 # words in a route that stand for a gazetteer place
 ALIASES = {

@@ -16,6 +16,7 @@ of findings.html all carry the day the finding landed, from _dates.json, which t
 import os, re, sys, pathlib, html, json, hashlib, datetime
 from urllib.parse import urlencode
 import _images as IMG
+import _historians as HIST
 HERE = pathlib.Path(__file__).parent
 ICONS = ('<link rel="icon" href="favicon.svg" type="image/svg+xml">\n<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">\n'
          '<link rel="apple-touch-icon" href="apple-touch-icon.png">\n')
@@ -75,6 +76,7 @@ GENERATED = [
     r'<!-- cattop:start -->.*?<!-- cattop:end -->\n?', r'<!-- start:start -->.*?<!-- start:end -->\n?', r'<!-- board:start -->.*?<!-- board:end -->\n?', r'<!-- sponsors:start -->.*?<!-- sponsors:end -->',
     r'(?<=<span data-ib=")\w+">[\d,]+(?=</span>)',      # iceberg.html: the live counts (iceberg_counts)
     r'<!-- press:start -->.*?<!-- press:end -->\n?', r'<!-- help:start -->.*?<!-- help:end -->\n?', r'<!-- browse:start -->.*?<!-- browse:end -->\n?', r' data-mirror',
+    r'<!-- historian:start -->.*?<!-- historian:end -->\n?',
     r'<!-- lasry:start -->.*?<!-- lasry:end -->\n?',
     r'\n?<p class="outcome">.*?</p><!-- /outcome -->',
     r'\n?<p class="credits">.*?</p><!-- /credits -->', r'<!-- contrib:start -->.*?<!-- contrib:end -->\n?',
@@ -148,7 +150,10 @@ def meta_html(p, rec, old, slug=None):
         if flat and not DATEISH.match(flat): keep.append(part.strip())
     verb = verb_of(p) if p else 'posted'
     if p and p['slug'] in SURVEYS: verb = 'posted'
-    bits = [author, f'{verb} <time datetime="{rec["first"]}">{fmt_date(rec["first"])}</time>']
+    if slug == 'index':
+        verb = verb.capitalize()
+    first = f'{verb} <time datetime="{rec["first"]}">{fmt_date(rec["first"])}</time>'
+    bits = [author + '<br>' + first] if slug == 'index' else [author, first]
     if rec['updated'] != rec['first']:
         bits.append(f'updated <time datetime="{rec["updated"]}">{fmt_date(rec["updated"])}</time>')
     return '<p class="meta">' + ' &middot; '.join(bits + keep) + '</p>'
@@ -165,7 +170,7 @@ def stamp_finding(li):
     iso = DATES['findings'].setdefault(key, TODAY)
     stamp = f'<time class="fdate" datetime="{iso}">{fmt_date(iso, short=True)}</time>'
     li = re.sub(r'<span class="fth">.*?</span><!-- /fth -->', '', li, flags=re.S)
-    slugs = [x for x in re.findall(r'href="([a-z0-9-]+)\.html', li) if x in IMAGES or any(q['slug'] == x for q in PAGES)]
+    slugs = [x for x in re.findall(r'href="([a-z0-9_-]+)\.html', li) if x in IMAGES or any(q['slug'] == x for q in PAGES)]
     th = mini_thumb(slugs[-1], 'fth') if slugs else ''
     if th: stamp = th + '<!-- /fth -->' + stamp
     return li.replace('<li>', '<li>' + stamp, 1)
@@ -465,9 +470,12 @@ def lasry_report_html(page):
     return (f'{LR_START}\n<section class="lreport">\n<h2 id="lasry-report">George Lasry&rsquo;s decipherment</h2>\n'
             + '\n'.join(out) + f'\n</section>\n{LR_END}\n')
 
+def writeup_credits(p):
+    return [c for c in (p.get('credits') or []) + (p.get('page_credits') or []) if c.get('who') in CONTRIB]
+
 def lead_contributors(p, order=None):
     """The people the hero names after 'Contributed by' (provenance contributed) or 'With' (mixed), in display order."""
-    cs = [c for c in p.get('credits') or [] if c.get('who') in CONTRIB]
+    cs = writeup_credits(p)
     if order is None:
         order = sorted(dict.fromkeys(c['who'] for c in cs),
                        key=lambda w: (CONTRIB[w]['kind'] != 'person', min(CR.ROLES.index(c['role']) for c in cs if c['who'] == w)))
@@ -476,7 +484,7 @@ def lead_contributors(p, order=None):
 
 def credits_html(p):
     """The hero's credits line: everyone credited on the page's target(s), grouped by person, linked to contributors.html."""
-    cs = [c for c in (p.get('credits') or []) + (p.get('page_credits') or []) if c.get('who') in CONTRIB]
+    cs = writeup_credits(p)
     if not cs: return ''
     people = {}
     for c in cs:
@@ -515,6 +523,7 @@ EXPLORE_GROUPS = [
                            ('coverage', 'Sweep coverage', 'Which archive volumes hold cipher, and which nobody has searched'),
                            ('keys', 'Key web', 'Which key opened which letter')]),
     ('Try and take part', [('secret', 'Write a secret letter', 'Seal a message in a real historical cipher'),
+                           ('historians', 'For historians', 'Study a document and publish with us'),
                            ('contribute', 'Contribute', 'Send a solution, a new cipher or a check of a reading'),
                            ('support', 'Support', 'Keep the ledger free: any amount, or your logo on the site from $100')]),
     ('Reference', [('glossary', 'Glossary', 'How each cipher was solved, and the terms used'),
@@ -900,7 +909,7 @@ def readme_notes():
     for r in R.rows():
         st, cells = status[r['section']], r['cells']
         target, date, result, where = cells[0], cells[1], cells[-2], cells[-1]
-        pages = re.findall(r'(?:cyphersolver\.com|dbourdeau\.github\.io/cyphersolver)/([a-z0-9-]+)\.html', where)   # the site's address, or the one before 3 Nov 2026
+        pages = re.findall(r'(?:cyphersolver\.com|dbourdeau\.github\.io/cyphersolver)/([a-z0-9_-]+)\.html', where)   # the site's address, or the one before 3 Nov 2026
         if pages:
             for slug in pages:
                 if slug in slugs: seen_pages.add(slug)
@@ -1100,12 +1109,18 @@ def sponsors_band():
     rest = [x for x in act if x.get('tier') != 'patron']
     top = (f'  <div class="sp-top"><p class="sp-h">Supported by</p><div class="sp-row">{"".join(_sponsor_item(x, False) for x in patrons)}</div></div>\n'
            if patrons else '')
-    row = ''.join(_sponsor_item(x, False) for x in rest) + '<a class="sp empty" href="sponsors.html#tiers">+ Your logo &middot; from $100 &rarr;</a>'
-    return ('<!-- sponsors:start -->\n<section class="spband" aria-labelledby="sp-h">\n' + top +
-            '  <p class="sp-h" id="sp-h">Made possible by</p>\n'
-            f'  <div class="sp-row">{row}</div>\n'
-            '  <p class="sp-cta">Cyphersolver is free, with no ads. Sponsors pay for the AI model time, the hosting, the archive sweeps and the review work. '
-            '<a href="support.html">Support any amount &rarr;</a></p>\n</section>\n<!-- sponsors:end -->')
+    row = ''.join(_sponsor_item(x, False) for x in rest)
+    credits = (f'  <div class="sp-credits"><p class="sp-h">Made possible by</p><div class="sp-row">{row}</div></div>\n'
+               if row else '')
+    return ('<!-- sponsors:start -->\n<section class="spband" aria-labelledby="sp-h">\n' + top + credits +
+            '  <div class="sp-pitch">\n'
+            '    <div class="sp-copy"><p class="sp-h">Sponsorship</p>\n'
+            '      <h2 id="sp-h">Help decipher the next letter</h2>\n'
+            '      <p>Your sponsorship pays for AI computing time, expert review and hosting so everyone can explore the archive for free, without ads.</p>\n'
+            '    </div>\n'
+            '    <div class="sp-actions"><a href="sponsors.html#tiers">Sponsor from $100 <span aria-hidden="true">&rarr;</span></a>'
+            '<a href="support.html">Give any amount</a></div>\n'
+            '  </div>\n</section>\n<!-- sponsors:end -->')
 
 def sponsors_wall():
     act = sponsor_list()
@@ -1392,8 +1407,7 @@ FEATURED = ['qaysarani1350', 'burr1804', 'siena12', 'stade1710', 'lejava1921', '
 BROWSE_LANGS = 6        # languages listed under "Browse the write-ups"; the filter on writeups.html has the rest
 
 def press_html():
-    """The home page hero's "As seen in" line, from press.json: one link per published piece, newest first (press.json lists them oldest first). A piece with
-    no url (announced, not yet out) is not shown."""
+    """Show published coverage from press.json, newest first."""
     items = [x for x in json.loads((HERE.parent / 'press.json').read_text(encoding='utf-8'))['items'] if x.get('url')]
     if not items:
         return '<!-- press:start -->\n<!-- press:end -->'
@@ -1402,15 +1416,16 @@ def press_html():
         lang = f' hreflang="{x["lang"]}"' if x.get('lang') else ''
         name = html.escape(x.get('label') or x['outlet'])
         # a logo (a file in docs/) stands for the name when the entry has one and the file is there; it is drawn in the
-        # hero's ink unless "logo_colours" keeps its own colours (a logo that is a filled box would become a blank one)
+        # page's ink unless "logo_colours" keeps its own colours (a logo that is a filled box would become a blank one)
         logo = x.get('logo')
         if logo and (HERE / logo).exists():
-            cls = 'lg' if x.get('logo_colours') else 'lg mono'
+            cls = 'lg' if x.get('logo_colours') else 'lg press-ink'
             return (f'<a class="haslogo" href="{html.escape(x["url"], quote=True)}" rel="noopener"{lang}{tip}>'
                     f'<img class="{cls}" src="{html.escape(logo, quote=True)}" alt="{name}" loading="lazy"></a>')
         return f'<a href="{html.escape(x["url"], quote=True)}" rel="noopener"{lang}{tip}>{name}</a>'
-    return ('<!-- press:start -->\n  <p class="seen"><span>As seen in</span> ' + ' &middot; '.join(link(x) for x in reversed(items))
-            + '</p>\n<!-- press:end -->')
+    return ('<!-- press:start -->\n<section class="coverage" aria-labelledby="press-title">\n'
+            '  <h2 id="press-title">As seen in</h2>\n  <div class="press-links">\n    '
+            + '\n    '.join(link(x) for x in reversed(items)) + '\n  </div>\n</section>\n<!-- press:end -->')
 
 
 def browse_html():
@@ -1434,7 +1449,7 @@ def browse_html():
 # The larger of them keep their rules in a sheet of their own, docs/pg-<slug>.css, linked after style.css on that page
 # alone (slug -> a hash of the file); the rest, and pg-solve, stay in style.css.
 PAGE_CSS = {f.stem[3:]: hashlib.sha1(f.read_bytes().replace(b'\r\n', b'\n')).hexdigest()[:8] for f in sorted(HERE.glob('pg-*.css'))}
-PAGE_STYLED = {'archives', 'coverage', 'atlas', 'catalogue', 'further', 'goldbar', 'highlights', 'huangxing', 'keys', 'key-evolution', 'roosevelt', 'secret', 'sunintercepts', 'sunyatsen', 'iceberg', 'sponsors', 'support'}
+PAGE_STYLED = {'historians', 'archives', 'coverage', 'atlas', 'catalogue', 'further', 'goldbar', 'highlights', 'huangxing', 'keys', 'key-evolution', 'roosevelt', 'secret', 'sunintercepts', 'sunyatsen', 'iceberg', 'sponsors', 'support'}
 SHARED_INLINE = ('.why', '.w-yes', '.w-no', '.w-lang', '.w-otp', '.w-short', '.w-fake', '.w-open', '.item', '.item h3', '.item .meta2', '.ct', '.callout', '.callout h3', '.tw')
 
 def credit_figures(s):
@@ -1554,10 +1569,9 @@ def structured_data(slug, s, page, rec, desc, image):
     if slug == 'index':
         return [jsonld({'@context': 'https://schema.org', **SITE_NODE, 'alternateName': 'cyphersolver.com', 'description': text, 'inLanguage': lang})]
     if page and slug not in SURVEYS:
-        people = {plain(c['name']): c.get('kind') for c in CONTRIB.values()}
         art = {'@context': 'https://schema.org', '@type': 'Article', 'headline': plain(page['title']), 'description': text,
                'url': url, 'mainEntityOfPage': url, 'inLanguage': lang, 'image': [BASE_URL + image], 'isPartOf': SITE_NODE,
-               'author': [{'@type': 'Person' if people.get(n, 'person') == 'person' else 'Organization', 'name': n} for n in cite_authors(page)]}
+               'author': [{'@type': 'Person', 'name': n} for n in cite_authors(page)]}
         if rec: art.update(datePublished=rec.get('posted') or rec['first'], dateModified=rec['updated'])
         return [jsonld(art), jsonld(crumb(('Cyphersolver', BASE_URL), ('Write-ups', BASE_URL + 'writeups.html'), (plain(page['label']), url)))]
     if slug == 'catalogue':
@@ -1627,20 +1641,25 @@ def readjump_html(page, lr, tb):
     else: return ''
     return f'<p class="readjump"><a href="{href}">{label} &darr;</a></p><!-- /readjump -->'
 
-CITE_ROLES = [r for r in CR.DIRECT if r != 'pointer']      # a pointer to a source, or a key used, is credited, not cited
+CITE_ROLES = [r for r in CR.DIRECT if r not in ('pointer', 'historical research')]  # separate publication authorship is agreed with researchers
+
+def contributor_names(ids):
+    """A single registry credit can represent several coauthors."""
+    return list(dict.fromkeys(plain(n) for w in ids
+                              for n in CONTRIB[w].get('citation_names', [CONTRIB[w]['name']])))
+
 def cite_authors(page):
     """The authors a citation names. A contributed or mixed result names only the people on the hero's
     'Contributed by' / 'With' line who have a citable role (the page's author only if named there, user's rule
-    1 Dec 2026). Otherwise the page's author and every person who contributed directly to its target(s)."""
+    1 Dec 2026). Otherwise cite direct contributors to the page and its targets before the page author."""
+    cs = [c for c in writeup_credits(page) if c.get('role') in CITE_ROLES and CONTRIB[c['who']]['kind'] == 'person']
     lead = lead_contributors(page)
     if lead:
-        cited = [w for w in lead if any(c.get('who') == w and c.get('role') in CITE_ROLES for c in page.get('credits') or [])] or lead
-        return list(dict.fromkeys(plain(CONTRIB[w]['name']) for w in cited))
+        cited = [w for w in lead if any(c['who'] == w for c in cs)] or lead
+        return contributor_names(cited)
     own = plain(page.get('author', 'Daniel Bourdeau'))
-    cs = [c for c in page.get('credits') or [] if c.get('role') in CITE_ROLES and CONTRIB.get(c.get('who'), {}).get('kind') == 'person']
     order = sorted({c['who'] for c in cs}, key=lambda w: (min(CITE_ROLES.index(c['role']) for c in cs if c['who'] == w), CONTRIB[w]['name']))
-    names = [n for n in dict.fromkeys(plain(CONTRIB[w]['name']) for w in order) if n not in own]
-    return names + [own] if page.get('provenance') == 'contributed' else [own] + names
+    return [n for n in contributor_names(order) if n != own] + [own]
 
 def _commit():
     """Short hash of the commit the site is built from, for 'Cite this page' (a page changes under one URL)."""
@@ -1665,6 +1684,52 @@ def cite_html(page, rec):
     return (f'<!-- cite:start -->\n<details class="cite" id="cite"><summary>Cite this page</summary>\n<p class="citetext">{esc(text)}</p>\n'
             f'<p class="citebtns"><button type="button" data-copy="{esc(text)}">Copy citation</button>'
             f'<button type="button" data-copy="{esc(bib)}">Copy BibTeX</button></p>\n</details>\n<!-- cite:end -->\n')
+
+def check_citation(page, markup):
+    """Check the rendered write-up against its source records, independently of cite_authors."""
+    slug = page['slug']
+    def require(ok, reason):
+        if not ok:
+            raise ValueError(f'{slug}.html: {reason}')
+
+    credits = [c for f in page['folders'] for c in CR.credits_of(PROFILES[f])]
+    credits.extend(page.get('page_credits') or [])
+    direct = {}
+    for c in credits:
+        who, role = c.get('who'), c.get('role')
+        require(who in CONTRIB and role in CR.ROLES, f'unknown credit {who!r} ({role!r})')
+        if CONTRIB[who]['kind'] == 'person' and role in CITE_ROLES:
+            direct.setdefault(who, []).append(CITE_ROLES.index(role))
+
+    # Contributed/mixed pages follow the displayed lead order. A project page
+    # lists its contributors by role, then its own author exactly once.
+    hero = re.search(r'<p class="credits">(.*?)</p>', markup, re.S)
+    links = re.findall(r'href="contributors.html#([^"]+)"', hero[1] if hero else '')
+    require(set(direct) <= set(links), f'missing contributor links: {set(direct) - set(links)}')
+    if page['provenance'] in ('mixed', 'contributed') and lead_contributors(page):
+        require(hero and hero[1].startswith(('With ', 'Contributed by ')), 'missing lead credits')
+        leads = re.findall(r'href="contributors.html#([^"]+)"', hero[1].split('Also credited')[0])
+        names = contributor_names([w for w in leads if w in direct] if direct else leads)
+        require(set(direct) <= set(leads), 'direct contributor missing from lead credits')
+    else:
+        names = contributor_names(sorted(direct, key=lambda w: (min(direct[w]), CONTRIB[w]['name'])))
+        own = plain(page.get('author', 'Daniel Bourdeau'))
+        names = [n for n in names if n != own] + [own]
+
+    blocks = re.findall(r'<details class="cite" id="cite">(.*?)</details>', markup, re.S)
+    require(len(blocks) == 1, 'expected exactly one citation')
+    visible = re.findall(r'<p class="citetext">(.*?)</p>', blocks[0], re.S)
+    copies = [html.unescape(v) for v in re.findall(r'data-copy="([^"]*)"', blocks[0])]
+    byline = ', '.join(names[:-1]) + ' and ' + names[-1] if len(names) > 1 else names[0]
+    require(len(visible) == 1 and html.unescape(visible[0]).partition(', “')[0] == byline,
+            f'expected citation by {byline}')
+    require(len(copies) == 2 and copies[0] == html.unescape(visible[0]), 'Copy citation differs from visible text')
+    bib = ' and '.join('{' + n + '}' if ',' in n else n for n in names)
+    require(re.findall(r'^  author = \{(.*)\},$', copies[1], re.M) == [bib], f'expected BibTeX authors {bib}')
+    if slug not in SURVEYS:
+        records = [json.loads(v) for v in re.findall(r'<script type="application/ld\+json">(.*?)</script>', markup, re.S)]
+        authors = [r.get('author') for r in records if r.get('@type') == 'Article']
+        require(authors == [[{'@type': 'Person', 'name': n} for n in names]], f'expected Article authors {names}')
 
 def process(path):
     slug = path.stem
@@ -1699,7 +1764,7 @@ def process(path):
     s = re.sub(r'<h2((?![^>]*\bid=)[^>]*)>(.*?)</h2>', add_id, s, flags=re.S)
     # contents strip
     s = re.sub(r'<nav class="toc".*?</nav>\n*', '', s, flags=re.S)      # also eat blank lines an earlier build left
-    if slug not in ('index', 'findings'):
+    if slug not in ('index', 'findings', 'sponsors'):
         toc = toc_html(s)
         if toc: s = re.sub(r'<main>\n*', lambda m: '<main>\n' + toc, s, count=1)
     # lead figure: pages that have an image in the manifest but no figure of their own get one after the contents strip
@@ -1820,7 +1885,7 @@ def process(path):
     s = re.sub(r'<link rel="(?:icon|apple-touch-icon)"[^>]*>\n?', '', s)
     s = s.replace('</head>', ICONS + '</head>', 1)
     # page scripts carry a hash of their own content, so an edit reaches browsers without a VERSION bump
-    s = re.sub(r'<script src="(secret|cipher-reveal|atlas|archmap|catmap|herovid|catalogue-data|iceberg-try|iceberg)\.js(?:\?[^"]*)?"',
+    s = re.sub(r'<script src="(secret|cipher-reveal|atlas|archmap|catmap|herovid|hero-dial|catalogue-data|iceberg-try|iceberg)\.js(?:\?[^"]*)?"',
                lambda m: f'<script src="{m.group(1)}.js?v={hashlib.sha1((HERE / (m.group(1) + ".js")).read_bytes().replace(b"\r\n", b"\n")).hexdigest()[:8]}"', s)
     s = re.sub(r'<script src="site.js[^"]*"></script>\s*', '', s)
     s = s.replace('</body>', f'<script src="site.js?v={VERSION}"></script>\n</body>', 1)
@@ -1839,8 +1904,9 @@ def process(path):
         import _contributors_page as CP
         s = re.sub(r'<!-- help:start -->.*?<!-- help:end -->', lambda m: CP.helpband(PAGES, PROFILES, DATES['pages'], TODAY), s, flags=re.S)
         s = re.sub(r'\n*<!-- (?:start|board):start -->.*?<!-- (?:start|board):end -->', '', s, flags=re.S)
-        s = s.replace('<!-- help:end -->', '<!-- help:end -->\n\n' + CP.leaderboard(LISTED_WRITEUPS, PROFILES, CONTRIB, DATES['pages'])
-                      + '\n\n' + start_html(), 1)
+        s = s.replace('<!-- cards:start -->', CP.leaderboard(LISTED_WRITEUPS, PROFILES, CONTRIB, DATES['pages'])
+                      + '\n\n<!-- cards:start -->', 1)
+        s = s.replace('<!-- help:end -->', '<!-- help:end -->\n\n' + start_html(), 1)
         s = re.sub(r'<!-- browse:start -->.*?<!-- browse:end -->', lambda m: browse_html(), s, flags=re.S)
         s = re.sub(r'<!-- press:start -->.*?<!-- press:end -->', lambda m: press_html(), s, flags=re.S)
         s = re.sub(r'<!-- sponsors:start -->.*?<!-- sponsors:end -->', lambda m: sponsors_band(), s, flags=re.S)
@@ -1853,7 +1919,7 @@ def process(path):
         s = re.sub(r'(<div class="%s">.*?)(\s*</div>)' % live_at, lambda m: m.group(1) + '\n' + live_html() + m.group(2), s, count=1, flags=re.S)
         s = s.replace('</body>', f'<script src="home.js?v={VERSION}" defer></script>\n</body>', 1)
         feat = [next(p for p in PAGES if p['slug'] == f) for f in FEATURED]
-        cards = ('<!-- cards:start -->\n<h2 id="featured">Start with these</h2>\n<div class="cards featured">\n' + ''.join(card_html(p) for p in feat) + '</div>\n'
+        cards = ('<!-- cards:start -->\n<h2 id="featured">Featured decipherments</h2>\n<div class="cards featured">\n' + ''.join(card_html(p) for p in feat) + '</div>\n'
                  '<p class="allws"><a href="highlights.html">Twenty favourites: the funny, the historic, the ingenious, the hardest &rarr;</a></p>\n<!-- cards:end -->')
         s = re.sub(r'<!-- catintro:start -->.*?<!-- catintro:end -->', lambda m: catintro_html(), s, flags=re.S)
         # the hero's open count follows the catalogue on every build; the rest of the hero's counts come from _build_stats.py
@@ -1868,12 +1934,18 @@ def process(path):
     jump = readjump_html(page, lr, tb) if page else ''
     if jump and '<section class="hero">' in s:
         s = re.sub(r'(<section class="hero">.*?</h1>(?:\s*<div class="parties">.*?</div><!-- /parties -->)?)', lambda m: m.group(1) + '\n' + jump, s, count=1, flags=re.S)
+    # Keep research invitations separate from the dated text of the write-up.
+    s = re.sub(r'<!-- historian:start -->.*?<!-- historian:end -->\n?', '', s, flags=re.S)
+    if slug in HIST.PROJECTS:
+        s = s.replace('</main>', HIST.invitation(slug) + '</main>', 1)
     # how to cite the page, at the end of the body
     s = re.sub(r'<!-- cite:start -->.*?<!-- cite:end -->\n?', '', s, flags=re.S)
     if page and '</main>' in s: s = s.replace('</main>', cite_html(page, rec) + '</main>', 1)
     s = head_tags(slug, s, page, rec)
     s = IMG.annotate(s)
     s = protect_text(s)
+    if page:
+        check_citation(page, s)
     after = content_hash(s)
     if after != rec['hash']:     # a generated element normalise() does not know about
         print(f'  note: {slug} rehashed after build; check normalise()')
@@ -2025,6 +2097,7 @@ def shared_checkout_note():
 
 if __name__ == '__main__':
     if shared_checkout_note(): print(shared_checkout_note())
+    HIST.build(PAGES)
     print('findings moved from index.html to findings.html:', absorb_findings())
     print('solution replays:', write_steps())
     import _catalogue_page as C                 # catalogue.html reads results.json and open PRs too: rebuilt every time
@@ -2086,4 +2159,6 @@ if __name__ == '__main__':
     (atfiles, attexts), (atopen, atopenall), atstories, atpeople = AD.build(PAGES, PROFILES, IMAGES)
     print(f'atlas: {atfiles} write-ups with panel data, {attexts} letters with a text, {atopen} of {atopenall} open letters placed, {atstories} chapters, {atpeople} letters with their own people')
     print('key web: %d keys, %d links, %d tried' % check_keys(meta))
+    import _exhibit
+    _exhibit.build(HERE)
     print('built', ', '.join(done))

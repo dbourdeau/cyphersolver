@@ -5,6 +5,8 @@ key (nyckel.tsv), decodes every cipher group with the key and nothing else, and 
   - decryption_memorial_letter.txt : rows of 638-643 V (the cipher letter whose clear copy is the memorial 645-649)
   - decryption_personal_letter.txt : rows of 643 H, 644 V, 644 H (the separate letter with no clear copy)
   - replay.out                      : agreement of the decryption with the memorial and with his decode
+Before decoding, the image-checked fixes in ../transcription_fixes_image_only.tsv (if present) replace single groups
+of his transcription; his deposit under research/ is left untouched.
 A group with no key value is written [n]; a group he marks as cut off or unsure ('5?', '87?') is written as he gives it,
 decoded only when the digits before the '?' are a whole group in the key (then marked with a trailing ?).
 """
@@ -34,6 +36,27 @@ def load_page(p):
                             delimiter='\t'):
         rows.append((p, r['rad'], r['typ'], r['tal'], r['tolkning']))
     return rows
+
+def apply_fixes(rows):
+    """Replace groups named in ../transcription_fixes_image_only.tsv (row, CH-group index from 1, old, new)."""
+    path = os.path.join(HERE, '..', 'transcription_fixes_image_only.tsv')
+    if not os.path.exists(path):
+        return rows, 0
+    fixes = {}
+    for r in csv.DictReader(open(path, encoding='utf-8'), delimiter='\t'):
+        fixes[(r['row'], int(r['group']))] = (r['old'], r['new'])
+    out = []; n = {}; done = 0
+    for p, rad, typ, tal, tolk in rows:
+        if typ == 'CH':
+            lab = '%d %s' % (p, rad)
+            n[lab] = n.get(lab, 0) + 1
+            f = fixes.get((lab, n[lab]))
+            if f:
+                assert tal == f[0], 'fix %s group %d: expected %r, found %r' % (lab, n[lab], f[0], tal)
+                tal = f[1]; done += 1
+        out.append((p, rad, typ, tal, tolk))
+    assert done == len(fixes), 'only %d of %d fixes applied' % (done, len(fixes))
+    return out, done
 
 def decode_tok(t, key):
     base = re.sub(r'[ᵃ-ᶻᵉᵒᶜ]+$', '', t)          # superscript letters he records after a group
@@ -107,6 +130,7 @@ def main():
     rows = []
     for p in range(638, 645):
         rows += load_page(p)
+    rows, nfix = apply_fixes(rows)
     def personal(p, rad):
         return (p == 643 and rad.startswith('H')) or p == 644
     out = {'memorial': [], 'personal': []}
@@ -136,6 +160,8 @@ def main():
             for lab, toks in out[part]:
                 f.write('%-9s: %s\n' % (lab, ''.join(toks)))
     log = []
+    if nfix:
+        log.append('image-checked fixes applied from transcription_fixes_image_only.tsv: %d groups' % nfix)
     for part in out:
         n, ok, bad = stats[part]
         log.append('%s: %d cipher groups, %d with a key value, %d without (cut, unsure or unvalued)' % (part, n, ok, bad))
@@ -181,6 +207,8 @@ def main():
             f.write('# Viktor Kvant\'s adjudicated transcription (corpus D, Zenodo 10.5281/zenodo.24869555) of Riksarkivet\n')
             f.write('# 40008936, one line per manuscript row (image, side V left / H right, row); groups as he gives them\n')
             f.write('# (n? = cut by the binding or unsure, superscript letters kept); clear text in < >. Written by replay_stanislas.py.\n')
+            if nfix:
+                f.write('# %d groups (all in the personal letter) replaced from transcription_fixes_image_only.tsv (image-checked, 14 Dec 2026).\n' % nfix)
             line = None; buf = []
             for p, rad, typ, tal, tolk in rows:
                 if not lab_ok(p, rad) or typ not in ('CH', 'KLAR'):
@@ -199,7 +227,8 @@ def main():
     for part in out2:
         with open(os.path.join(HERE, 'decryption_%s_letter.txt' % part), 'w', encoding='utf-8') as f:
             f.write('# Mechanical decryption with key_replay.tsv (Kvant nyckel.tsv, Zenodo 10.5281/zenodo.24869555, with five\n')
-            f.write('# values corrected from the memorial, see NOTES) of his transcription D_corpus/D; one line per row;\n')
+            f.write('# values corrected from the memorial and nine from the clear copy 00636-00637, see NOTES) of his\n')
+            f.write('# transcription D_corpus/D with the fixes in transcription_fixes_image_only.tsv; one line per row;\n')
             f.write('# [n] group with no key value, [n?=v] group cut by the binding or marked unsure; <...> clear text.\n')
             for lab, toks in out2[part]:
                 f.write('%-9s: %s\n' % (lab, ''.join(toks)))

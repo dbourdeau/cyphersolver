@@ -1,0 +1,9 @@
+# Vetting, dbourdeau (2026-12-12)
+
+Reviewed with Codex (GPT-6). Three signed numeric dispatches. The date of the middle one is less secure. The final fragment lacks its address.
+
+| ID | Reference | Scope |
+|---|---|---|
+| 9214 | I.301.8.660, part 1, PDF 85–87, Funkspruch 400 | Open. Polish intercept, PDF 85–87, checked via overviews, 1500-pixel-wide details and full-sheet line spacing. No interlinear decipherment or associated reading identified. Berlin transmission 258, count 214, reception 3492 dated 21 May. Five-digit groups over three leaves include 53311 00788 79265 and 89465 04237. Ends 78570 90000 and Lutowinoff. Distinct from #6534 and #6535 by original date, serial and count. Three consecutive sheets with the same reception number. |
+| 9215 | I.301.8.660, part 1, PDF 88–89, Funkspruch 3527/s | Open. Polish intercept, PDF 88–89, checked via overviews, 1500-pixel-wide details and full-sheet line spacing. No interlinear decipherment or associated reading identified. Lower telegram on p. 88, service 267, count 110, addressed to Lutowinow in Berlin. Urgent SWET, apparent number 276. Includes 90150 81946 00032, ending 59533 01230 15119 and Chicherin on p. 89. Day read as 19/6, year inferred from sequence. Separate from the Dresden text above it and the following Litvinov close. Cryptoole record ID 3527 and a numeric run in research notes are substring matches only. |
+| 9216 | I.301.8.660, part 1, PDF 90, Funkspruch 3623/s | Open. Polish intercept, PDF 90, checked via overviews, 1500-pixel-wide details and full-sheet line spacing. No interlinear decipherment or associated reading identified. Upper fragment only. Eleven lines of hyphen-separated groups precede the explicit date, number and Litvinov signature. Closing groups 44934 65318 37180. No addressee visible. Distinct from 3527/s on the previous leaf and transmission 278 starting below. DECODE substring 3623s occurs in a Marburg shelfmark. No other copy identified. |

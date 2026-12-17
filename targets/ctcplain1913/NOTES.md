@@ -46,7 +46,12 @@ four-digit standard telegraph code (電報新編), with no additive (here the di
 with status and emendations), `reading.md` (Chinese text, doubtful codes in {braces}), `translation.md` (English).
 Doubtful letters were re-read on the scans by Brice Dudout in blind panels before publication.
 
+## Proposed re-reads (issue #2185, Jason Yao, 14 Dec 2026)
+
+Jason Yao (`yao`, GitHub y22t19053) re-read rows of this target on the JACAR scans and listed them in issue #2185 (14 Dec 2026), with the old and new value of each; the full list for this target is `proposed_rereads_issue2185.tsv`. Every old value (code or letters, character, status `douteux`) matched this folder's files before the change. 71 rows are proposed, 64 with a changed code and 7 status-only. 58 changed codes are applied in `transcription.txt` and `decryption.txt` and kept `douteux`; the 6 rows that change three or four digits (N34 #41 2812 -> 6208, #48 2746 -> 2974, #49 1526 -> 2948, #166 2599 -> 1353, #181 2585 -> 0603; V4F #20 6397 -> 6703) are not applied until a crop is given for each; the 7 status-only rows change nothing. The sure count does not move (684 of 765, 89.4%, 11 of 20 telegrams under the floor). For the V4I group 5-8 (1565 2502 1824 7134 = 巨星忽隕, fitting the 2 Nov 1916 date) the contributor's crop is in the issue; the maintainers' review could not confirm single digits on it. For five N20 rows (#3 悉, #9 寄, #28 付, #30 登, #41 向) the crop shows the clerk's own ink glosses beside the codes, which the review saw and which is independent of the decoding; they are still held as `douteux` until a second reader looks. For the other rows the issue gives a JACAR coordinate and no other basis. If a second reader confirmed all 65 non-excluded rows the count would be 749 of 765, and every telegram would be at 95% or more except those holding one of the six open rows (N34); the target would then be read, with a person's review of the readings still owed. The issue also corrects its first message: V4I is the condolence telegram for Huang Xing (died 31 October 1916), not for Song Jiaoren.
+
 ## Remaining gaps
+- 65 proposed re-reads and 7 status-only upgrades (issue #2185) held as douteux until a second reader has checked the scans; 6 rows with three or four digit changes (N34 #41, #48, #49, #166, #181; V4F #20) need a crop each and are not applied - blocker: workable
 
 - Codes marked doubtful (status "douteux") or unread ([?]) in `decryption.txt` / `reading.md`.
 

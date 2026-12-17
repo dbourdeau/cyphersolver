@@ -226,6 +226,15 @@
    "kind": "access",
    "what": "PARES search for Wilkinson 1787-1807: AGI CUBA,2374 is catalogued (id 61524: 1790-1795, 450 hojas; senders Wilkinson, Moultrie, O'Fallon, Sebastián, Gayoso, Carondelet; recipients Miró, Moultrie, Gayoso, Carondelet), with siblings CUBA,2373 (1786-1796) and CUBA,2375 (1796-1813); the viewer answers \"No se han encontrado las imágenes\" for all three. For the write-up, the two page images printed by Chu, Valenti and Knight (arXiv 2010.04746 source files 3044-pt2.png and 3049.png) were used as the cipher snip.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "solver",
+   "what": "decode.py candidate window: sigma = max(1.5 x ranks per position, 2.0, 0.25 x span); the old floor of 2.0 held the window to about +-6 vocabulary ranks between anchors a median 381 ranks apart. Candidate recall on Chu et al.'s held-out LoC 3044-3045 excerpt (cand_recall.py, top 40, codes not in the wordbanks): dictionary codes 21 -> 38 of 104, table codes 19 of 59 unchanged. End to end (decode.py eval, 485 tokens): 58.4 % -> 58.8 %. By William L. L. Williams V (with Google Gemini and Claude), PR #2244.",
+   "technique": [
+    "beam/DP decoding"
+   ],
+   "result": "partial"
   }
  ],
  "outcome": {

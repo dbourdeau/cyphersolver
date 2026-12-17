@@ -1,0 +1,9 @@
+# Toruń copies of March and April 1921 radiograms
+
+Reviewed with Codex (GPT-6). One March repeat and two April wires. Pages 120–122 also repeat catalogue 9062. In the sequence 36768 19015 the next group appears as 29446 on page 120 and 29444 on page 101. Both terminate in 19000 before Kopp. Count that message once.
+
+| ID | Reference | Scope |
+|---|---|---|
+| 9066 | I.301.8.660, part 3, PDF 119–120, Funkspruch 130 | Open. Polish intercept, PDF 119–120, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Toruń 2992, received 10 April. Berlin relay 99 explicitly marks a repeat dated 22 March. The number appears to read 130. SWET 24860 precedes 74221. Later in that row are 19910 04560 59443 45753. Ends 79629 23250 before Kopp. Count the repeat once. The lower block on 120 begins a repeat of catalogue 9062 and is excluded. |
+| 9067 | I.301.8.660, part 3, PDF 135–137, Funkspruch 258 | Open. Polish intercept, PDF 135–137, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Berlin relay 289, count 185, received 22 April. SWET 26048 56395 precedes 92766 34866. Page 136 includes 98950 84992. The upper block on 137 ends 84040 before Kopp. Catalogue 9029 is a Moscow dispatch in the opposite direction. The new Berlin heading below the signature is relay 291. |
+| 9068 | I.301.8.660, part 3, PDF 137–138, Funkspruch 260 | Open. Polish intercept, PDF 137–138, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Berlin relay 291, count 136. SWET 64248 followed by a line including 42542 37938 35816 44891. Page 138 ends with repeated 65778, then 22000 and an abbreviated K. ar. Sender inferred from initial and adjacent signed wire 258. New heading and count distinguish it from that dispatch. Catalogue 6762 uses 291 on the London to Reval route. |

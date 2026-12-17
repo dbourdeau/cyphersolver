@@ -20,12 +20,17 @@ The lane's control, rerun by the review: with the key, 87 of the 114 decoded let
 
 An OpenAI GPT-6.2 Sol review re-read the disputed signs on the full IIIF image: `k 4 8 8 2`, `d 2 8 7 2 5 7 5 h 9 z 5 g` and the last line `G 9 5 0 u n [d?] / K 5 [overwritten] 1 d 4 6 f`. The 8s of *komme* and the 7s of *neun* settle the order of m and n.
 
+Second reader, 14 Dec 2026 (issue 2341): Brice Dudout, a maintainer, with Claude Opus 5.5 drafting, made a blind transcription of lines 1-4 from the public image, decoded it with the published key and compared: the plaintext and all nine key values agree. Lines 5-9 were not checked. Its three remarks are in "Transcription doubts" (none changes the plaintext). It counts 51 signs in lines 1-4 where `transcription.txt` has 54 tokens (15 + 13 + 13 + 13, counted here); which three were left out was asked, with no effect on the result. Credited as a verification; not counted as independent verification, as the reader is a maintainer.
+
 ## Transcription doubts
 
 - 7(?) in line 8 - read: 7 (n of nebst); checked: image, decode; the stroke is faint; nebst is certain from the other signs.
 - f(?) in line 9 - read: f (Adolf); checked: image, decode; the last stroke runs into the edge.
 - [d?] at the end of line 8 - read: not legible; checked: image (review), decode; the sign is cut off at the edge of the museum's image; the word is und.
 - {[..]} after Ku in line 9 - read: not legible; checked: image, decode; written over; the word is Kuß.
+- d at the end of line 1 - read: d (Lud|wigsburg); checked: image, decode (a second reader, an AI drafting for Brice Dudout, 14 Dec 2026, issue 2341; not re-checked against the image here); cut by the card's wavy edge, an upright stroke with a small mark; 1 (a) by shape, but "luda" is not a word.
+- s, 4th sign of line 2 - read: s; checked: image, decode (the same second reader); an open looped glyph, digit 0 (s) or a Kurrent s; s either way, as key 0 = s.
+- ch (line 1) and g (line 2) - read: as transcribed; checked: image, decode (the same second reader); nearly the same descender, told apart by the word only.
 
 ## Remaining gaps
 
@@ -43,6 +48,6 @@ An OpenAI GPT-6.2 Sol review re-read the disputed signs on the full IIIF image: 
 
 ## Sources and credit
 
-Museumsstiftung Post und Telekommunikation, inv. 4.2019.869 ([record](https://onlinesammlung.museumsstiftung.de/detail/collection/bd45a681-5d47-4a13-982a-6bbd6509ba5f)). Daniel Bourdeau catalogued the card (catalogue 5463). This edition contains a transcription and a link; no image is reproduced.
+Museumsstiftung Post und Telekommunikation, inv. 4.2019.869 ([record](https://onlinesammlung.museumsstiftung.de/detail/collection/bd45a681-5d47-4a13-982a-6bbd6509ba5f)). Daniel Bourdeau catalogued the card (catalogue 5463). The museum's record gives the image credit "© CC BY SA 4.0 Museumsstiftung Post und Telekommunikation" (checked 12 Dec 2026), so the site shows a crop of the message panel with that credit (`docs/backnang1914_card.jpg`). No earlier reading of this card was found; the museum solved a sibling card (inv. 4.2019.873), so this folder does not claim a first break.
 
 AI tools were used under Craig Vander Galien's direction: Claude Fable 5.2 transcribed the card, found the key and read it; an OpenAI GPT-6.2 Sol review reran the decode and the control and re-read the disputed signs (our own toolchain, not independent verification); Claude Opus 5.5 packaged the folder. Responsibility rests with Craig Vander Galien.
