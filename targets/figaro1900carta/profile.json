@@ -66,7 +66,7 @@
   "types": [
    "monoalphabetic"
   ],
-  "summary": "Portuguese letters replaced by numbers, commas joining the letters of a word, spaces between words. 14 signs occur in the two notices (1 c, 2 n, 4 i, 5 m, 6 u, 7 a, 8 o, 9 e, 10 r, 13 s, 15 d, 17 t, 21 h, 23 l); the table used 1-23 for the 23-letter Portuguese alphabet, and the other nine numbers do not occur. The printed full stops fall inside words.",
+  "summary": "Portuguese letters replaced by numbers, commas joining the letters of a word, spaces between words. 14 signs occur in the two notices (1 c, 2 n, 4 i, 5 m, 6 u, 7 a, 8 o, 9 e, 10 r, 13 s, 15 d, 17 t, 21 h, 23 l), numbers from 1 to 23; the other nine numbers in that range do not occur. The printed full stops fall inside words.",
   "symbol_kind": "digits",
   "distinct_symbols": 14,
   "diacritics": {
@@ -130,13 +130,33 @@
    "technique": [
     "key matching"
    ],
-   "what": "Oranchak's key (reached from the ciphertext alone, independently of Navarro Leiva's, before he knew of it) matches Navarro Leiva's table letter for letter. Applied to both notices: nada encontrei estou immensamente triste (58 letters) and leia carta amanha no Matin (22 letters); no hole. Nine of the 11 signs of 6152 also occur in 6151, so the second notice is a test of the first. Four signs occur once, each in a word the sense fixes: 15 d (nada), 6 u (estou), 21 h (amanha) and 23 l (leia; Navarro Leiva marks it uncertain, peia not being a word).",
+   "what": "Oranchak's key (reached from the ciphertext alone, independently of Navarro Leiva's, before he knew of it) matches Navarro Leiva's table letter for letter. Applied to both notices: nada encontrei estou immensamente triste (36 letters) and leia carta amanha no Matin (22 letters); no hole. Nine of the 11 signs of 6152 also occur in 6151, so the second notice is a test of the first. Four signs occur once, each in a word the sense fixes: 15 d (nada), 6 u (estou), 21 h (amanha) and 23 l (leia; Navarro Leiva marks it uncertain, peia not being a word).",
    "result": "worked"
   },
-  {"date": "2026-12-14", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 58 tokens, 14 types, pt-modern order 4: reading -2.043 per letter; Verdict: too short.", "result": "partial"}
+  {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 58 tokens, 14 types, pt-modern order 4: reading -2.043 per letter; Verdict: too short.",
+   "result": "partial"
+  }
  ],
  "outcome": {
-  "validation": {"date": "2026-12-14", "model": "pt-modern", "file": "validation.tsv", "tokens": 58, "types": 14, "tokens_per_type": 4.14, "score": -2.043, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -2.043; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"},
+  "validation": {
+   "date": "2026-12-14",
+   "model": "pt-modern",
+   "file": "validation.tsv",
+   "tokens": 58,
+   "types": 14,
+   "tokens_per_type": 4.14,
+   "score": -2.043,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "claimed per-occurrence score -2.043; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"
+  },
   "class": "read",
   "key": "recovered",
   "method": "read from existing decipherment",
@@ -145,7 +165,10 @@
   "contribution": [
    "transcription"
   ],
-  "verification": ["key confirms", "independent verification"],
+  "verification": [
+   "key confirms",
+   "independent verification"
+  ],
   "fraction_read": 1.0,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
@@ -186,7 +209,7 @@
   "texts": [
    {
     "doc": "6151",
-    "label": "6151 · 1900-06-25",
+    "label": "6151 · 1900-06-25 (as catalogued)",
     "state": "read",
     "reading_review": {
      "grade": "B",

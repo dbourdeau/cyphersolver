@@ -10,6 +10,7 @@
       "year": 1902,
       "country": "Germany",
       "route": "Altona -> Hamburg",
+      "places": {"from": "Altona", "to": "Hamburg"},
       "language": "German",
       "pages": 1,
       "cleartext_in_document": "none",
@@ -101,7 +102,7 @@
       "result": "worked"
     }
   ],
-  "outcome": {
+  "outcome": {"validation": {"date": "2026-12-15", "verdict": "not applicable", "notes": "known letter-value alphabet applied; no key was recovered by the project"}, 
     "class": "read",
     "key": "none",
     "method": "read after matching with key from external sources",
@@ -150,7 +151,12 @@
         "translation": "translation.md",
         "language": "de",
         "state": "read",
-        "reading_review": {"grade": "A", "by": "PR review of #2093 (AI agent, for the maintainers); not a person", "date": "2026-12-13", "note": "16 German words in 5 coherent lines, 82/82 figures replay under the A=1 I/J-merged alphabet and match the museum photograph at sampled positions; no holes. Known alphabet, not a new key."},
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (write-up review)",
+          "date": "2026-12-15",
+          "note": "Read as sentences and compared by eye with the museum photograph: 16 German words, no holes. Known alphabet, not a new key."
+        },
         "summary": "Ida sends Franz a thousand warm greetings and kisses and asks him to behave.",
         "read_share": 1.0,
         "cipher_words": 16,

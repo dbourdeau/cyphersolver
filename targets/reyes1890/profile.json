@@ -40,7 +40,7 @@
   },
   {
    "id": "cat_10745",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo DLI-1, DLI-1.5.2430",
    "date": "23 September 1890",
    "year": 1890,
@@ -118,7 +118,7 @@
    "route": "Bernardo Reyes -> Lorenzo García",
    "places": {
     "from": "Monterrey",
-    "to": "Monterrey"
+    "to": "Mier"
    },
    "language": "Spanish",
    "cleartext_in_document": "interspersed",
@@ -191,7 +191,8 @@
   ],
   "models": [
    "Gemini (Antigravity)",
-   "Codex (internal review)"
+   "Codex (internal review)",
+   "Claude"
   ],
   "first_date": "2026-12-14",
   "last_date": "2026-12-14"
@@ -233,10 +234,58 @@
    "what": "The cross-check #10753 was inconclusive and excluded. Full-text replay and validation use the extended key.",
    "result": "worked"
   },
-  {"date": "2026-12-14", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 134 tokens, 48 types, es-modern order 4: reading -2.22 per letter; random keys -6.168 (z 9.3); key annealed onto shuffled ciphertext best -2.508 (mean -2.677, z 4.3); annealer on the real text -2.542. Verdict: pass.", "result": "worked"}
+  {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 134 tokens, 48 types, es-modern order 4: reading -2.22 per letter; random keys -6.168 (z 9.3); key annealed onto shuffled ciphertext best -2.508 (mean -2.677, z 4.3); annealer on the real text -2.542. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Write-up check against the CEHM scan of #10745: 58 in espia and 67.55.60.71.50 confirmed; latr[o]s proposed for latrs (not counted). Class set by the read bar with the short-text floor: 21 of 22 cipher words.",
+   "result": "partial"
+  }
  ],
- "outcome": {"validation": {"date": "2026-12-14", "model": "es-modern", "file": "validation.tsv", "tokens": 134, "types": 48, "tokens_per_type": 2.79, "score": -2.22, "nulls": {"random keys": {"n": 200, "mean": -6.168, "sd": 0.425, "max": -4.861, "z": 9.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.677, "sd": 0.106, "max": -2.508, "z": 4.3, "p": 0.1429}}, "power": -2.542, "verdict": "pass", "notes": "claimed per-occurrence score -2.22; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.542"},
-  "class": "read in part",
+ "outcome": {
+  "validation": {
+   "date": "2026-12-14",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 134,
+   "types": 48,
+   "tokens_per_type": 2.79,
+   "score": -2.22,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.168,
+     "sd": 0.425,
+     "max": -4.861,
+     "z": 9.3,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.677,
+     "sd": 0.106,
+     "max": -2.508,
+     "z": 4.3,
+     "p": 0.1429
+    }
+   },
+   "power": -2.542,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.22; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.542"
+  },
+  "class": "read",
   "key": "recovered",
   "key_file": [
    "key.tsv",
@@ -303,18 +352,19 @@
     "reading": "reading_10745.md",
     "translation": "translation_10745.md",
     "language": "es",
-    "state": "read in part",
+    "state": "read",
     "summary": "Reyes reports two men serving as spies among Santiago Montemayor’s rebels.",
     "cipher_words": 5,
     "holes": 1,
     "read_share": 0.8,
-    "note": "The key gives latrs. Count that word as a hole.",
+    "note": "The key gives latrs; latr[o]s is a proposal and is counted as the one hole. Read under the short-text floor (fewer than 40 cipher words, at most 2 holes).",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #2437 (AI agent, for the maintainers); not a person",
      "date": "2026-12-15",
      "note": "Spy report: 'entre los [?] revoltosos que encabeza Santiago Montemayor'; coherent Spanish with one open span before revoltosos (latrs). Cipher lines R1, R3 and R4 compared with the scan (DLI-1.5.2430); in R2 the fourth group of espia looks like 55 with a flourish where the transcription reads 58 (the sense favours 58); the author should add that doubt to Transcription doubts."
-    }
+    },
+    "floor_used": true
    },
    {
     "doc": "cat_10751",

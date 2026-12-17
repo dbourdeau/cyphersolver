@@ -11,12 +11,17 @@
       "year": 1920,
       "country": "Soviet Russia",
       "route": "Viktor Kopp, Berlin → Georgy Chicherin, Moscow",
-      "places": {"from": "Berlin", "to": "Moscow"},
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
       "language": "Russian in Latin transliteration",
       "pages": 1,
       "cleartext_in_document": "separate passages",
       "plaintext": {
-        "location": ["none"],
+        "location": [
+          "none"
+        ],
         "source": "The intercept preserves clear service text. Searches found no original, clear copy or earlier decipherment of this serial."
       },
       "length": {
@@ -35,14 +40,24 @@
     }
   ],
   "system": {
-    "types": ["transposition"],
+    "types": [
+      "transposition"
+    ],
     "summary": "Ragged single columnar transposition, width 22, on a 376-position reconstruction of Latin-script Russian.",
     "symbol_kind": "letters",
     "distinct_symbols": 26,
-    "diacritics": {"used": false},
-    "homophones": {"used": false},
-    "nomenclator": {"present": false},
-    "nulls": {"present": "unknown"},
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": "unknown"
+    },
     "key_order": "not applicable",
     "word_division": "partial"
   },
@@ -50,7 +65,9 @@
     "first_date": "2026-12-12",
     "last_date": "2026-12-12",
     "human_role": "Andrew Beling directed and checked the work with AI agents.",
-    "models": ["OpenAI Codex Sol (high)"],
+    "models": [
+      "OpenAI Codex Sol (high)"
+    ],
     "prior_solution": {
       "exists": "unknown",
       "found": "not found",
@@ -58,8 +75,13 @@
       "where": "Exact serial, archive leaf and date were checked against the catalogue, related targets and printed diplomatic collections. See PRIOR_ART.md."
     },
     "attack": "ciphertext-only",
-    "inputs": ["images", "transcription"],
-    "tools": ["Ragged-column simulated annealing, a Russian four-gram model with masked-cell marginals, and a fixed-order positional replay"]
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "tools": [
+      "Ragged-column simulated annealing, a Russian four-gram model with masked-cell marginals, and a fixed-order positional replay"
+    ]
   },
   "solution": [
     {
@@ -77,7 +99,11 @@
     {
       "date": "2026-12-12",
       "kind": "solver",
-      "technique": ["simulated annealing", "language-model scoring", "exhaustive search"],
+      "technique": [
+        "simulated annealing",
+        "language-model scoring",
+        "exhaustive search"
+      ],
       "what": "A screen across widths 10–35 and nine layouts selected width 22 with the five masks at cut 300. Across all 372 insertion cuts, fixing the cut-300 order, cut 305 scored highest.",
       "result": "worked"
     },
@@ -95,22 +121,42 @@
     }
   ],
   "outcome": {
+    "validation": {
+      "date": "2026-12-15",
+      "verdict": "not applicable",
+      "notes": "A columnar transposition permutes positions; the substitution-pairs test cannot score it. The order is tested by the equally budgeted shuffled refits in frozen/final-fits.tsv."
+    },
     "class": "read in part",
     "key": "partial",
     "method": "key recovered from ciphertext-only",
     "method_basis": "Scored permutations of the cipher stream, placing five hypothesized losses under a length constraint from the indicators. No same-message plaintext or crib entered the search.",
-    "key_file": ["key.json"],
-    "contribution": ["transcription", "decipherment with ambiguous key", "key recovered"],
+    "key_file": [
+      "key.json"
+    ],
+    "contribution": [
+      "transcription",
+      "decipherment with ambiguous key",
+      "key recovered"
+    ],
     "fraction_read": 0.56896552,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
     "fraction_read_source": "33 literal lexical words of 58 bounded slots in frozen/positions.tsv. All 20 editorial restorations and five unresolved slots count as holes. Five transmitted stops and four isolated X signs are excluded.",
-    "verification": ["matched control"],
+    "verification": [
+      "matched control"
+    ],
     "credits": [
       {
         "who": "bourdeau",
         "role": "identification",
         "note": "Catalogued the exact Polish intercept and its identifiers, source and routing.",
+        "date": "2026-12-08",
+        "source": "https://cyphersolver.com/solve/6897.html"
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogue 6897.",
         "date": "2026-12-08",
         "source": "https://cyphersolver.com/solve/6897.html"
       },
@@ -127,20 +173,6 @@
         "note": "With AI agents. Transcribed and collated the Polish copy, with the disputed cells and terminal variants visible.",
         "date": "2026-12-12",
         "source": "ink-rechecked.txt"
-      },
-      {
-        "who": "gemini4carbon",
-        "role": "key or decipherment used",
-        "note": "tttzqw with Gemini 4 Carbon published the Stomoniakov columnar solver, frozen Russian Wikipedia material and transliteration model that served as the solver precedent. The 22-column order for this telegram was fitted separately.",
-        "date": "2026-12-12",
-        "source": "PRIOR_ART.md"
-      },
-      {
-        "who": "vandergalien",
-        "role": "pointer",
-        "note": "Craig Vander Galien and collaborators read separate Kopp witnesses (6208, 6644, 6645); their published orders were tested as comparison orders on four versions of 551 and missed.",
-        "date": "2026-12-12",
-        "source": "PRIOR_ART.md"
       }
     ],
     "gaps": [
@@ -163,8 +195,14 @@
     "texts": [
       {
         "doc": "6897",
-        "transcription": ["ink-rechecked.txt", "frozen/ink.txt"],
-        "decryption": ["decryption-rechecked.txt", "decryption.txt"],
+        "transcription": [
+          "ink-rechecked.txt",
+          "frozen/ink.txt"
+        ],
+        "decryption": [
+          "decryption-rechecked.txt",
+          "decryption.txt"
+        ],
         "reading": "reading-ru.md",
         "translation": "translation.md",
         "state": "read in part",

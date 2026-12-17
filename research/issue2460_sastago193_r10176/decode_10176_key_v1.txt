@@ -1,0 +1,59 @@
+# Reconstructed Homophonic Substitution Key for DECODE Record 10176
+# Method: Ciphertext-only simulated annealing (Old Spanish 3/4-gram LM) followed by full 55-line contextual audit
+# Symbols: 45 distinct cipher symbols (1809 tokens, IoC = 0.0371)
+# Format: <cipher_symbol> <plaintext_letter>  # frequency and audit notes
+# Note: In the initial transcription, manuscript M was partially merged into '4' (L) and hooked P ('9') into 'g' (A).
+
+4	L	# count=140; Primary value L; initial transcription also merged manuscript M variant into '4' (e.g., MAESTRE -> LAESTRE, MANDAMOS -> LANDALOS).
+g	A	# count=139; Primary value A; initial transcription also merged hooked P variant ('9') into 'g' (e.g., DESPUES -> DESAUES, POR -> AOR).
+H#	U	# count=107; Old Spanish U/V; consistently follows Z (Q).
+X	R	# count=107
+8	O	# count=96
+h	E	# count=73
+k	E	# count=69
+q	A	# count=63
+UU	S	# count=55
+P1	I	# count=55; Old Spanish I/Y.
+o	A	# count=54
+H1	E	# count=54
+s	N	# count=50
+a	E	# count=48
+B	O	# count=47
+f	D	# count=46
+7	O	# count=46
+6	N	# count=43
+PI	S	# count=39
+H2	E	# count=37
+U+	T	# count=35
+PP	I	# count=35; Old Spanish I/Y.
+F2	C	# count=34; C/G/C-cedilla.
+R#	G	# count=34; Primary value G (guerra, tregua, amigo, Yglesia, liga, haga, agora, lugar, digays); occasional Q in que/porque/aunque.
+σ	N	# count=29
+D2	T	# count=25
+T2	S	# count=24
+H3	U	# count=23; Old Spanish U/V; consistently follows Z (Q).
+OO	H	# count=18; H (e.g., havia, hazer, haga).
+SS	D	# count=18
+A^	Z	# count=17; Z (16/17 occurrences: paz, fazer, hazer, razon, fiziese, haze).
+1	A	# count=16
+I:	C	# count=16; C/G.
+2	L	# count=16
+F3	Y	# count=16; Old Spanish Y/I (e.g., DIGAYS AL REY).
+E	B	# count=15; B (14/14 occurrences: embaxadores, embiamos, obediente, nombrando, bien, cabo, enbiar, tambien, saber).
+p	I	# count=14; Old Spanish I/Y.
+Z	Q	# count=14; Q; 12/12 occurrences followed by H#/H3 (U).
++	X	# count=12; X (embaxadores, embaxada, dixeron, deximos).
+O-	F	# count=12; F (12/12 occurrences: fijo, fazer, confederados, fuera, Fernan, justificacion, fiziese).
+L	R	# count=9
+m	G	# count=6; G (6/6 occurrences: general, enemigos, tregua, guerra, liga).
+n	G	# count=1; G (1 occurrence in guerra, P1 L10).
+e	T	# count=1; T (1 occurrence in 'et' = 'y', P1 L36).
+P2	C	# count=1; C (1 occurrence in justificacion, P2 L09).
+
+# Cleartext Nomenclator Codewords (appearing unencrypted in manuscript)
+# <be> = el rey de Francia (King Charles VIII of France) [confirmed (Parisi 2004)]
+# <ab> = el papa (Pope Alexander VI) [confirmed (Parisi 2004)]
+# <ba> = Holy League sovereign (singular masculine 'del [ba]', likely Maximilian I or Henry VII) [contextual inference]
+# <cm> = Holy League plural member ('los [cm]', likely Venice / Venetians) [contextual inference]
+# <bur> = Holy League member (likely Duke of Milan) [contextual inference]
+# <ab ba bi bo bar ber bir bor bur cif> = Enumerated Holy League member codewords to be named in the general truce [contextual inference]

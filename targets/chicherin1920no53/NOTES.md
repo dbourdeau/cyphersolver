@@ -57,14 +57,14 @@ A search with a five-cell gap returned the dispatch 53 order. Four placements ti
 
 ## Transcription doubts
 
-- Radio 184 (p. 5, rows 1–2 and 12) - read: otlsz, ateal, ctrkh. Checked enlargements, both transcriptions and decode. The first two disputed stems have no dot and the c is open. Retain both gtaps/ftaps and ainre/tinre in the transcription. The typescript does not decide which was intended.
-- Radio 184 (p. 5, rows 14–15) - read: six question marks as six unidentified groups. Checked image, decode and second transcription. A further missing group is inferred from the indicator and grid.
-- Radio 184 (p. 37) - read: cnl?a, l???? and lerlo. Checked enlarged type, decode and second transcription. The b/t and struck letters stay masked. A lone d above dreia is recorded off the row. The tall fourth sign in lerlo differs from the catalogue’s tentative i.
+- Radio 184 (p. 5, rows 1–2 and 12) - read: otlsz, ateal, ctrkh. checked: image, decode, transcription; enlargements and both transcriptions compared. The first two disputed stems have no dot and the c is open. Retain both gtaps/ftaps and ainre/tinre in the transcription. The typescript does not decide which was intended.
+- Radio 184 (p. 5, rows 14–15) - read: six question marks as six unidentified groups. checked: image, decode, transcription; against the second transcription. A further missing group is inferred from the indicator and grid.
+- Radio 184 (p. 37) - read: cnl?a, l???? and lerlo. checked: image, decode, transcription; the enlarged type and the second transcription. The b/t and struck letters stay masked. A lone d above dreia is recorded off the row. The tall fourth sign in lerlo differs from the catalogue’s tentative i.
 
 
-- KIREN and MUITAN (A5 and A16, p. 50) - read: `kvrsa` and `mitaa`, as Daniel Bourdeau suggested. Checked against the enlarged image, first transcription and decode. A5 has an undotted second sign and a final a. A16 shows one dotted i and one crossed t. It fills the former five-cell mask and supports `nami`, `protivnik` and, with A96, `parohodah`.
-- Doubtful c/e/s, o/e, r/z and joined strokes (pp. 50–52) - read: question marks at the unresolved positions listed in the second pass. Checked against the images, first transcription and decode. The last sign of B13 falls at a presumed name marker and stays masked. No doubtful letter earns an exact word.
-- Terminal OLHE (B99, p. 52) - read: retain the four terminal signs. Checked against the image, second transcription and 494-cell decode.
+- KIREN and MUITAN (A5 and A16, p. 50) - read: `kvrsa` and `mitaa`, as Daniel Bourdeau suggested. checked: image, decode, transcription; the enlarged image and the first transcription. A5 has an undotted second sign and a final a. A16 shows one dotted i and one crossed t. It fills the former five-cell mask and supports `nami`, `protivnik` and, with A96, `parohodah`.
+- Doubtful c/e/s, o/e, r/z and joined strokes (pp. 50–52) - read: question marks at the unresolved positions listed in the second pass. checked: image, decode, transcription; against the first transcription. The last sign of B13 falls at a presumed name marker and stays masked. No doubtful letter earns an exact word.
+- Terminal OLHE (B99, p. 52) - read: retain the four terminal signs. checked: image, decode, transcription; the second transcription and the 494-cell decode.
 - BTEIPS and UPIP (part B p. 52) - read: bkips and icpip; checked: image, decode, transcription; the second reader saw five letters in each. The alternatives for individual strokes are in the sample.
 - R or Z in the manuscript (both blocks) - read: retain the transcribed r in forms of raniat; checked: image, decode, transcription; the hand makes the signs similar. The Russian reading brackets the forms of занят.
 - Overwritten or confusable letters in the pencil sample (pp. 50, 52) - read: forms in the collation, uncertainties retained in the sample; checked: image, decode, transcription; words requiring a change or a conjecture are bracketed.

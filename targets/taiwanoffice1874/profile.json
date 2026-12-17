@@ -259,7 +259,7 @@
    "what": "Local Sol high sentence and lexical review. 76/79 cipher words read including direct period glosses, 71/79 with key lookup alone. The no. 180 digit-order and May-table comparisons leave uncertain groups marked."
   }
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-15", "verdict": "not applicable", "notes": "documented period code tables applied, not a recovered key; kana phrase code with Japanese plaintext"}, 
   "class": "read in part",
   "key": "partial",
   "method": "read with known key",
@@ -270,6 +270,12 @@
   "verification": [
    "contemporary decipherment",
    "independent clear copy"
+  ],
+  "key_file": [
+   "key/waseda_mixed.tsv",
+   "key/waseda_numeric.tsv",
+   "key/amendments.tsv",
+   "key/refinements.tsv"
   ],
   "texts": [
    {

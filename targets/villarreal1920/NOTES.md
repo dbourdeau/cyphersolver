@@ -10,6 +10,10 @@
 
 - **5511** (1920-07-28, Antonio I. Villarreal, secretary of Agriculture and Development → Álvaro Obregón). The secretary of agriculture asks Obregón to approach small farmers of progressive views to suggest competent personnel for a regional development agency. The corrected signs name Sinaloa. He asks for the same procedure in Nayarit and Colima, both of which read exactly. Rectificado labels the archival copy. The next day's acknowledgment refers to the cipher but does not supply the requested names or this plaintext.
 
+## Places, dates and context
+
+From the vetting of catalogue item 5511 (8 December 2026, dbourdeau with Codex), recorded here because the entry leaves the catalogue; not re-checked against the images for the write-up. The sheet is a pink telegraph slip, No. 1475, headed Mexico, 28 July 1920, with a Guadalajara receipt stamp (PDF p. 18). An acknowledgement of 29 July (p. 19) refers to the previous day's cipher message and says the matter will be discussed in Mexico City. `telegrams/5511/witness.json` records a check on another sheet of the same item: the first twelve signs of a cipher passage on PDF p. 11 decode with COEN as "persistentem", which is how the clear first line on p. 10 reads.
+
 ## The key
 
 The four rows begin at signs 01, 27, 53 and 79 and count forward through A–Z, with wraparound, from the letters C O E N. Fitted to the training signs of 5511 alone (130 signs); COEN led the next row starts by 27 nats, and the 86 reserved signs scored 0 of 199 shuffles. 00 is the 100th sign.

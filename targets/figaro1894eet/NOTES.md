@@ -5,7 +5,7 @@
 | Text | Full line |
 |---|---|
 | [Print](notices/7219/transcription.txt) | `E.e.t.ugeen2scenevcfsunoerueuinarey.` |
-| [Literal decryption](notices/7219/decryption.tsv) | `envoie2centsfraucsurgeueeennuyee` |
+| [Literal decryption](notices/7219/decryption.txt) ([positions](notices/7219/decryption.tsv)) | `envoie2centsfraucsurgeueeennuyee` |
 | [French](notices/7219/reading.txt) | Envoie 2 cents fra[n]cs. Urge[nc]e. Ennuyée. |
 | [English](notices/7219/english.txt) | Send two hundred [francs]. [Urgent.] Troubled. |
 
