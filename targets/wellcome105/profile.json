@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "target": "wellcome105",
+  "title": "Four Latin recipes with cipher words in a 15th-century medical miscellany (Wellcome MS.105, catalogue 3900): read in part",
+  "documents": [
+    {
+      "id": "3900",
+      "read": "read in part",
+      "shelfmark": "Wellcome Collection MS.105, f. 101v, column 2 (IIIF b32892378_0205)",
+      "date": "15th century (codex copied before 1435)",
+      "year": 1435,
+      "country": "Germany (German-speaking lands)",
+      "route": "Recipes added by a reader in a medical miscellany",
+      "language": "Latin",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 44,
+        "distinct": 14,
+        "unit": "symbols",
+        "file": "transcription.txt",
+        "measured": true
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://iiif.wellcomecollection.org/image/b32892378_0205.jp2/full/1450,/0/default.jpg",
+        "notes": "Transcribed by the Gemini agent from the Wellcome image; checked by Claude Opus 5.5 on the image; the L09 initial settled by blind sheet WB (6 items, William L. L. Williams V)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "An invented sign alphabet, one sign per letter, used only for the key words of the recipes (body parts and ingredients); the instructions are in clear Latin. Word division kept.",
+    "symbol_kind": "symbols",
+    "distinct_symbols": 14,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "No reading found in the Wellcome catalogue, DECODE, the repository or a web search (PRIOR_ART.md)."
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "William L. L. Williams V directed the work and read blind sheet WB (6 items on the L09 initial and a check item; key hashed and stored first; all 6 as expected).",
+    "tools": [
+      "Python (replay.py, control.py)"
+    ],
+    "models": [
+      "Google Gemini (transcription, key)",
+      "Anthropic Claude Opus 5.5 (checks on the image, blind sheet, this folder)"
+    ],
+    "first_date": "2026-12-16",
+    "last_date": "2026-12-17"
+  },
+  "solution": [
+    {
+      "date": "2026-12-16",
+      "kind": "hypothesis",
+      "technique": [
+        "repeat/pattern analysis"
+      ],
+      "what": "Cipher words placed where a recipe names a body part or ingredient: ad mamillas ... lac ... mamillarum fixes a, d, m, l, c, i, s from Recipe 1 alone.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Held-out split: the 7 signs of Recipe 1 give d____s, _c_l_s, ___ias, _sas in Recipes 2-4 unchanged; dentes and oculos complete them.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "verification",
+      "what": "Blind sheet WB (reader 1): the L09 initial is the clear capital A of 'Ad' (as in L18), not a cipher sign; L09 cipher word has 6 signs. All 6 items as expected.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "control.py: key.tsv 6/6 fully read words vs 5000 random keys max 2.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-17",
+      "model": "none",
+      "file": "decryption.txt",
+      "tokens": 44,
+      "types": 14,
+      "verdict": "not applicable",
+      "notes": "Too short for a language model; control.py is the test"
+    },
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "The key was found from the cipher words and the clear Latin of the same recipes on the same page; no outside text was used.",
+    "key_evidence": "Seven signs fixed by Recipe 1 alone give d____s, _c_l_s and ___ias in the other recipes before any further value is set; dentes and oculos then fit the recipe headings (teeth: alum and salt held on the aching place; eyes: rose water on the eyes at night).",
+    "verification": [
+      "key confirms",
+      "matched control",
+      "independent verification"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "williamsv",
+        "role": "solution",
+        "date": "2026-12-17",
+        "note": "William L. L. Williams V, with Google Gemini and Anthropic Claude; blind reader of sheet WB."
+      }
+    ],
+    "contribution": [
+      "key recovered",
+      "transcription"
+    ],
+    "key_file": "key.tsv",
+    "fraction_read": 0.932,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "tokens",
+    "fraction_read_source": "41 of 44 cipher signs have a key value (the 3 without: SX twice and SH, in the two plant words of L24). By words: 6 of 9 cipher words read with nothing supplied; the holes are mam[i]llas (the scribe left out the i, supplied), and the two L24 words. 3 holes is one over the short-text floor of 2, so read in part.",
+    "gaps": [
+      {
+        "item": "L24, two plant words #u#ias #sas (signs SX twice, SH once)",
+        "blocker": "no-key-material",
+        "detail": "SX and SH occur nowhere else in the manuscript; 'rubias rosas' fits the sense but is not read."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "3900",
+        "label": "f. 101v col. 2: four recipes (breasts, teeth, eyes, an eye water)",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "la",
+        "state": "read in part",
+        "cipher_words": 9,
+        "holes": 3,
+        "read_share": 0.667,
+        "summary": "For breasts swollen with milk; for the teeth (alum and salt); for the eyes (rose water); an eye water of two unread plants.",
+        "note": "Cipher words only are counted; the clear Latin is given for sense."
+      }
+    ]
+  }
+}
