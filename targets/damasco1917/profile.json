@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "cm-cfce-0020-1919-tt44ps16j",
-   "read": "partial",
+   "read": "read in part",
    "shelfmark": "FAPECFT, CM_CFCE_0020_1919 (tt44ps16j), pp. 1-2",
    "date": "5 Mar 1917",
    "year": 1917,
@@ -56,8 +56,8 @@
   "diacritics": {
    "used": false
   },
-  "key_order": "keyword",
-  "word_division": "none inside cipher passages"
+  "key_order": "keyword-derived",
+  "word_division": "none"
  },
  "conditions": {
   "prior_solution": {
@@ -69,7 +69,7 @@
   "inputs": [
    "images"
   ],
-  "attack": "ciphertext only",
+  "attack": "ciphertext-only",
   "first_date": "2026-12-16",
   "last_date": "2026-12-17",
   "human_role": "Brice Dudout chose the target and set the rules (protocol hashed before calculation, held-out measurement against 200 controls, one measurement, sure/probable/restored/unresolved reading sheet); the AI agent (Claude) transcribed, searched, measured and wrote up. Not independent of the reading.",
@@ -86,36 +86,36 @@
   },
   {
    "date": "2026-12-17",
-   "kind": "attack",
+   "kind": "solver",
    "technique": [
-    "hill-climbing"
+    "hill climbing"
    ],
    "what": "Free monoalphabetic substitution with a Quijote quadgram model: held-out -4.418 against controls up to -4.113 (7 of 200 at or above).",
    "result": "failed"
   },
   {
    "date": "2026-12-17",
-   "kind": "attack",
+   "kind": "solver",
    "technique": [
-    "hill-climbing"
+    "hill climbing"
    ],
    "what": "54 structured keys (shifted or reversed alphabets): best -8.565, 192 of 200 controls at or above.",
    "result": "failed"
   },
   {
    "date": "2026-12-17",
-   "kind": "analysis",
+   "kind": "statistics",
    "technique": [
-    "index of coincidence"
+    "repeat/pattern analysis"
    ],
    "what": "Descriptive period test with the key restarting at each passage: IC 0.0728 at period 7, 0.044-0.054 elsewhere.",
    "result": "worked"
   },
   {
    "date": "2026-12-17",
-   "kind": "control",
+   "kind": "statistics",
    "technique": [
-    "held-out test"
+    "statistical test"
    ],
    "what": "Additive polyalphabetic key, period 7, 11 of 34 segments held out, one measurement: -2.495 against controls at most -7.794 (0 of 200 at or above). Key DAMASCO.",
    "result": "worked"
@@ -128,22 +128,20 @@
   }
  ],
  "outcome": {
-  "class": "partial",
+  "class": "read in part",
   "key": "recovered",
-  "method": "ciphertext only, additive polyalphabetic key found by a measured held-out test",
+  "method": "key recovered from ciphertext-only",
   "method_basis": "Period 7 from the index of coincidence, key learned on 23 segments and measured on 11 held-out segments against 200 controls; the recovered key word is the code word of the telegram heading.",
   "contribution": [
    "transcription",
-   "key recovered",
-   "reading"
+   "key recovered"
   ],
   "fraction_read": 0.933,
   "fraction_read_method": "measured",
   "fraction_read_source": "Cipher words, sure words only: 111 of 119 (0.933); with 4 probable 115 of 119 (0.966); with 3 restored 118 of 119 (0.992).",
   "first_break": true,
   "verification": [
-   "held-out test",
-   "historical consistency"
+   "statistical test"
   ],
   "key_file": "key.tsv",
   "provenance": "contributed",
@@ -154,6 +152,13 @@
     "note": "target chosen, rules set; transcription, key search, measurement and reading by the AI agent (Claude); not independent of the reading",
     "date": "2026-12-17",
     "source": "this pull request"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-17",
+    "source": "#2578",
+    "note": "Identified the target (catalogue 10815) in the 17 Dec 2026 sweep."
    }
   ],
   "texts": [
@@ -165,10 +170,18 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "es",
-    "state": "partial",
+    "state": "read in part",
     "summary": "Confidential and personal: supporters of Joaquín complain of official pressure against his candidacy for deputy in the sixteenth electoral district; the sender will not solicit official help for a friend but asks that the authorities give freedom to the vote and not make war on a popular revolutionary candidate.",
-    "read_share": 0.933
+    "read_share": 0.933,
+    "cipher_words": 119,
+    "holes": 8
    }
-  ]
+  ],
+  "validation": {
+   "date": "2026-12-17",
+   "verdict": "pass",
+   "file": "verification/mesure3.log",
+   "notes": "Contributor's held-out test (not docs/_validate.py): protocol PROTOCOLE-3.md and script damasco3.py hashed before the run (verification/frozen/), key D A M A S C O recovered without the keyword, one measurement on the held-out passages: -2.495 against a best control of -7.794 (0 of 200). Maintainer reran the committed script with the same result (#2602)."
+  }
  }
 }
