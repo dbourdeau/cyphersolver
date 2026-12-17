@@ -1,0 +1,7 @@
+# R5568: reading
+
+From the edition of Jakub Frąckiewicz (`outside_KubaFracek_2026-12-17/edition.txt`, rows joined, MIT licence), in this repository's marks: `{clear}` words written in clear in the letter; `{+x}` a letter the reader supplied and `{-y}` the clerk's letter he replaced (a one-letter emendation inside a word read from the cipher); `[...]` a hole; `[word?]` a doubtful word; `[sign = X]` a word or name sign read with its value. One AI-assisted reader made the sign lists; there is no blind second transcription.
+
+## Reading
+
+{Scrissi a questi dia vostra excellentia} del fatto de Antonio venetiano, el quale poi mostrava esser per andar a Venetia, {la qual cosa} me dava admiratione e pensamento grande, per che l'e homo tutto preso de podagra, lo qual se fa portare, ne puo cavalcare {et la magior parte del tempo} sta a letto. Tanto piu me era sospetta la cosa, quanto che lui fu quello chi altra volta fece la liga tra li Vinitiani e meser Tomaso da Campofregoso, alora duxe. {Credo} che 'l ditto Antonio habia movuta da se questa pratica, per che e homo chi molto volentieri se intromette de tale cose, e che questi signori Fregosi li desseno orechie come quelli chi erano un poco de mala voglia per quello che havea scritto Gotardo de le pratiche che faceano li ambassatori de Borgogna, de che loro non sapeano niente, per vedere come riuscia la cosa e per haver qualche capo in mano dove atacarse. {Hora parmi} la cosa sia refrigerata, per che 'l ditto Antonio mette l'andata sua in lungo, e credo questi signori habiano extincta quella pratica.
