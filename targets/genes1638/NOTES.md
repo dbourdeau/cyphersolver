@@ -1,6 +1,8 @@
 # Count of Siruela to Philip IV, Genoa, 19 May 1638 (catalogue 755, item EST,LEG,3594,156)
 
-Status: read in part (18 Nov 2026, recounted over cipher words, sure words only: 89 of 94, 94.7%; 87 of 94, 92.6%, on the corrected files). Was read (Brice Dudout, 28 Oct 2026; 93 of 94 words read in their sense, 89 certain, 3 probable, 1 restored, 1 unresolved; Daniel Bourdeau's 95% rule).
+Status: read in part (17 Dec 2026: 87 of 94, 92.6%, sure words only, on the corrections of sign check G; the committed files still
+give 89 of 94 until they are recoded. A contemporary plain copy of this letter, 3594,153, was reported on 16 Dec 2026: see the last section).
+Before: read in part (18 Nov 2026, recounted over cipher words, sure words only: 89 of 94, 94.7%; 87 of 94, 92.6%, on the corrected files). Was read (Brice Dudout, 28 Oct 2026; 93 of 94 words read in their sense, 89 certain, 3 probable, 1 restored, 1 unresolved; Daniel Bourdeau's 95% rule).
 
 Contributed by Brice Dudout (Europe chiffrée), 28 Oct 2026. Published write-up:
 https://bdudout.github.io/europe-chiffree/en/documents.html#genes-1638
@@ -20,6 +22,7 @@ Entry 755 lists 20 cipher letters (1638-1651). For the 1638 letters of Velasco y
 contemporary plain copies next to most of them: 143/142, 146/145, 147/144, 158/157, 160/159, 169/168 (and, per our
 inventory, 149/148, 151/150, 165/164). These are existing decipherments and were used only to rebuild and test the key.
 **3594,156 has no plain copy** among items 3594,110-242 (PARES records surveyed one by one): it is the reading contributed here.
+Corrected 17 Dec 2026: Brice Dudout reports that 3594,153 (PARES 3586887) is a plain copy of 156 (issue #2531; last section).
 The letters of 1643-1651 (3598, 3600, 3602, 3637) are in other ciphers and were not attempted.
 
 ## System
@@ -77,6 +80,7 @@ Files: `transcription.txt`, `decryption.txt` (each line and its token values), `
 ## Escalation
 
 - [x] siblings: parallel decipherments in AGS Estado 3594 supplied and checked the key.
+- [x] clear-pages: 3594,153 reported as the plain copy of 156 (Brice Dudout, 16 Dec 2026, issue #2531); to be transcribed into validation/.
 - [ ] retry: look for codes 197 and 205 in other letters using this table.
 
 ## Sign check G, 18 Nov 2026
@@ -129,3 +133,35 @@ comment of 18 Nov on #710 kept "read" by counting probable words as read (97.9%)
 of #728. One reviewer. `research/reading_audit/v10_relabel.py` (PR #728 branch) does not reproduce this count: it does not treat {x} or ‹x› as holes, and this reading declares no cipher or clear markup.
 
 Floor for short texts (README, 19 Nov 2026): does not apply, 94 cipher words (the floor is for fewer than 40).
+
+## Parallel plain copy 3594,153 (issue #2531, 16-17 Dec 2026)
+
+Reported by Brice Dudout: AGS Estado leg. 3594 no. 153 (PARES 3586887, free reproduction) carries the text of 156 in plain
+Spanish, signed Siruela, "Génova y Mayo 19 de 1638" (the PARES notice gives 25 May). It was read once on screen by an AI
+agent for him, not blind and not compared with the image by a person. It was not checked by the reviewer: PARES answered
+403 to curl and 429 in Chrome on 17 Dec 2026. It was found after the reading and played no part in building or testing K3f.
+
+What 153 gives, at the same place of the same phrase, for the words of 156 that are not sure: aquí (l.4-5), quien (l.8),
+instancias (l.6), faltando (l.7), haciendo (l.6, the only attestation of code 205), marqués (l.2: "el Marqués Pablo Gerónimo
+Palavesin", with no "de Leganés"). Code 197: "Don Fran. de Mlo" (l.3-4), perhaps Don Francisco de Melo; abbreviated and
+heavily inked, probable only. Word 40: the cipher of 156 gives "provisiones" (207 Ɉ yo x g 37 18 he l), 153 has "provisión".
+
+How it is counted (answers of 17 Dec 2026 to the four questions of #2531):
+1. A contemporary plain copy of the same letter is "the plain text beside it" of the read bar (README Conventions, 19 Nov
+   2026): a word it gives at the same place, and that the signs do not contradict, is read. That makes **93 of 94 (98.9%)**,
+   197 the one hole. It is applied only when (a) 153 is transcribed into `validation/153_plain.txt` with its PARES id and
+   line numbers, and (b) the #710 and sheet G corrections are committed to `transcription.txt`, `decryption.txt` and
+   `reading.md`. Until then the figure is 87 of 94 and the class read in part.
+2. Word 40 stays sure: the key gives "provisiones" from sure signs, and the reading follows the cipher. The singular of 153
+   is a copyist's variant, noted here; it is not a hole.
+3. The series values ut = mu and in = pi are key values from the structure of the K3f series (in `key_K3f.tsv`, key
+   validated on 160/159), not values taken from context: the words that use them stay sure.
+4. [haciendo] becomes a sure word on 153 under answer 1 (code 205 = haciendo, from the copy), not {haciendo}.
+
+The blind sheet of 16 Dec 2026 (4 of 4 controls; same reader as sheet G, who knows the reading) answered "hooked 86" for
+aquí and quien and 17 for instancias, against "plain 86" and 12 on sheet G of 18 Nov. One reader giving two answers is not
+counted either way; with 153 those words no longer depend on the sign.
+
+Contamination: the letter has a plain copy of its time in the same bundle (`conditions.prior_solution`: in archive, found
+after reading). The key was recovered here from other pairs and is unaffected; whether the reading still counts as a first
+break is for the maintainer (`outcome.first_break`).

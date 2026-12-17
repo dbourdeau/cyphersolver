@@ -12,4 +12,4 @@ Chinese text with punctuation; {x} doubtful code (reading or source); [?] unread
 
 ## 0382 | 16 March 1916 | Tokyo → “Junzaburo”, Shanghai | JACAR B03050088100, PDF page 47
 
-今日由正金{電}匯陳其美收，日金{卄}一萬元，請撥{梓}{琴}滬洋萬元。諸事望慎而圖之，務期萬全效果。文。銑。
+今日由正金{電}匯陳其美收，日金卄一萬元，請撥梓琴滬洋萬元。諸事望慎而圖之，務期萬全效果。文。銑。
