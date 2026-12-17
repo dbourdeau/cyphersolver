@@ -1,0 +1,310 @@
+{
+ "schema_version": 1,
+ "target": "verulano1514",
+ "title": "Two Sforza letters on the bishop of Veroli, Milan, about 1513-1515 (ASMi cart. 1598 nos. 26 and 79; DECODE R5500, R5553; catalogue 2636), key recovered from the ciphertext (contributed)",
+ "documents": [
+  {
+   "id": "R5500",
+   "read": "read in part",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, Potenze sovrane, Cancelleria segreta, Chiavi e cifrari, cart. 1598, no. 26 (DECODE R5500)",
+   "date": "undated; about 1513-1515, inferred by the contributor from the people (Filonardi's nunciature, Schiner, Massimiliano Sforza's duchy); the 1514 of the folder name is that inference",
+   "year": "unknown",
+   "country": "Italy",
+   "route": "several unnamed writers (siamo stati) -> [V. Ex.], probably the Duke of Milan (inferred)",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found; read with a key recovered from the ciphertext alone (contributed, issue #2583)."
+   },
+   "length": {
+    "tokens": 917,
+    "distinct": 85,
+    "unit": "symbols",
+    "measured": true,
+    "file": "r5500_signs.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE R5500 image (Milan State Archives); sign list by Jakub Frąckiewicz (one AI-assisted reader, Anthropic Claude; no blind second transcription)",
+    "image_quality": "fair",
+    "notes": "23 rows. --measure --drop-first counts 917 tokens with gap marks and clear words; the review's decoder counts 914 signs (81 labels, 3 nulls, 3 holes, 4 doubtful). Row 1 checked on the image by the review of #2583; the rest not checked here."
+   }
+  },
+  {
+   "id": "R5553",
+   "read": "read in part",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, Potenze sovrane, Cancelleria segreta, Chiavi e cifrari, cart. 1598, no. 79 (DECODE R5553)",
+   "date": "undated; about 1513-1515, inferred by the contributor (as R5500)",
+   "year": "unknown",
+   "country": "Italy",
+   "route": "an unnamed writer -> la Signoria Vostra, probably the Duke of Milan (inferred)",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found; read with the key recovered from R5500 (contributed, issue #2583)."
+   },
+   "length": {
+    "tokens": 1039,
+    "distinct": 79,
+    "unit": "symbols",
+    "measured": true,
+    "file": "r5553_signs.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE R5553 image (Milan State Archives); sign list by Jakub Frąckiewicz (one AI-assisted reader, Anthropic Claude; no blind second transcription)",
+    "image_quality": "poor",
+    "notes": "32 rows; the right edge is torn away in rows 1-17 and a large hole cuts rows 28-31. --measure --drop-first counts 1,039 tokens with gap marks; the review's decoder counts 1,015 signs (73 labels, 7 nulls, 24 gaps or holes, 4 doubtful). Not checked on the image here."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Homophonic substitution of about 90 signs, mostly two letters written together, with signs for ll, ff, ss, et and loro and six code signs for people and places; no word division.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 94,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "titles",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "unknown",
+  "word_division": "none",
+  "doubled_letters": "ll, ff, ss",
+  "sibling_key": "none known; the key sheets of cart. 1597 and 1598 not compared",
+  "notes": "94 labels in the key table (distinct_symbols counts labels). After g the writers use u-signs where the word needs n (12 of 12 places, all four u-homophones). Nulls O., li, la, Lu, Li, lu, /// stand at the head of the letters and of sentences."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No decipherment found: DECODE N/A, catalogue 2636 open, no reading in the repository; printed editions (Eidgenössische Abschiede, Falck's correspondence) not searched.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Contributed from outside (issue #2583): Jakub Frąckiewicz transcribed and read the letters with an AI assistant; this project reproduced the decode, re-ran the key recovery independently and filed the result.",
+  "tools": [
+   "the contributor's Python scripts (outside_KubaFracek_2026-12-17/run.py)",
+   "decode.py (this folder)",
+   "the review's simulated-annealing re-run (scratch, not kept)"
+  ],
+  "models": [
+   "Anthropic Claude (the contributor's AI-assisted reader; model not stated)"
+  ],
+  "sessions": "unknown",
+  "first_date": "2026-12-17",
+  "last_date": "2026-12-17"
+ },
+ "solution": [
+  {
+   "date": "2026-12-17",
+   "kind": "transcription",
+   "what": "Outside (issue #2583): sign lists of R5500 (23 rows) and R5553 (32 rows) made from the DECODE images by one AI-assisted reader; holes, blots and the torn edge of R5553 marked.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Outside: key recovered from the ciphertext of R5500 by simulated annealing on four-letter runs of Renaissance Italian, several signs allowed per letter; then applied to R5553.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "reading",
+   "technique": [
+    "contextual inference",
+    "manual reconstruction"
+   ],
+   "what": "Outside: rare signs (some 14 seen once), the multi-letter signs and the six code signs set by hand from the words; word division, sentences and English of both letters; supplements at the torn edge of R5553 and the u-for-n habit after g marked.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Outside: letter pairs of three other Sforza editions score the two decodes at -2.35 a letter; the best of 200 keys with shuffled values -3.42.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "what": "Review of #2583: own decoder on the issue's key and rows gives his decode on 23 of 23 (R5500) and 32 of 32 (R5553) rows; decode.py here equal on every row, and his edition departs from the decode only at marked places. R5500 row 1 checked by eye on the full-resolution DECODE image.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Independent ciphertext-only re-run by the review (scratch script, not kept): homophonic simulated annealing, one letter per sign, a 4-gram model of Renaissance Italian built from lang/corpora (it-renaissance, it-quattrocento-tuscan, it-nunziature, Roman numerals removed), a unigram KL penalty, random starts, the contributor's values not used, code signs dropped. R5500 and R5553 together (1,909 signs, 88 labels): all 6 restarts converge to the same text, 97.3-97.8% sign agreement with his key (1,806-1,815 of 1,856 signs), 59-62 of 74 single-letter labels equal. R5500 alone with 4 x 300k iterations did not converge (39% at best).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "literature search",
+   "what": "Prior art: catalogue 2636 open, no repository hits for R5500, R5553 or Verulano, DECODE N/A. The Swiss editions (Eidgenössische Abschiede, Peter Falck's correspondence) and Cerioni (1970) not searched.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "One key for both letters, recovered from the ciphertext of R5500 by the contributor (issue #2583) and applied to R5553; the review of #2583 re-ran the recovery independently from the ciphertext and reached the same text (97% sign agreement).",
+  "contribution": [
+   "none"
+  ],
+  "class": "read in part",
+  "fraction_read": 0.851,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.md, cipher words of both letters (bold text): 418 of 491 unmarked; code tags, supplied or corrected letters (the [n<u] places included) and holes counted as unread (review of #2583 counts, 17 Dec 2026).",
+  "key": "partial",
+  "key_evidence": "The key built on R5500 reads R5553, a second letter in the same sign set, as connected Italian; an independent ciphertext-only re-run (review of #2583) reached 97% sign agreement with it.",
+  "codes_open": {
+   "open": 4,
+   "total": 6,
+   "tokens_open": 9
+  },
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "notes": "Contributed. R5500 207 of 229 cipher words unmarked (90.4%; 96.1% if code tags and the gn habit count as read, the review's figure); R5553 211 of 262 (80.5%), with physical loss along the right edge and a hole. One AI-assisted reader, no blind second transcription. Not written up yet: print not searched.",
+  "provenance": "contributed",
+  "gaps": [
+   {
+    "item": "R5553: 15 holes along the torn right edge (rows 1-17) and in the hole at rows 28-31, with the long supplements there",
+    "blocker": "illegible",
+    "detail": "physical loss: the paper is gone"
+   },
+   {
+    "item": "code signs dolus, mq, Lxo, Pet without a value; R// [V. Ex.] and Q2 [papa] with probable values only",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "R5500 letters supplied where the cipher has none or a blot (cu[m], c[a]valcta, manda[ta], Iul[i]ano, Geno[a], nom[i]nare) and R5553 Pr[o]spero",
+    "blocker": "workable",
+    "detail": "each place to be looked at on the DECODE image by a second reader"
+   },
+   {
+    "item": "the gn habit, 12 places marked [n<u]",
+    "blocker": "workable",
+    "detail": "counted as holes until a reader decides on the image"
+   },
+   {
+    "item": "sign lists by one AI-assisted reader; R5553 not checked on the image",
+    "blocker": "workable"
+   }
+  ],
+  "credits": [
+   {
+    "who": "kubafracek",
+    "role": "solution",
+    "date": "2026-12-17",
+    "note": "sign lists, key recovered from the ciphertext alone, readings and translations of R5500 and R5553, with Anthropic Claude; one AI-assisted reader",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2583",
+    "published": true
+   },
+   {
+    "who": "decode",
+    "role": "key or decipherment used",
+    "note": "images of the letters (DECODE records 5500 and 5553, Milan State Archives), published by the DECODE project"
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "R5500",
+    "label": "R5500, cart. 1598 no. 26: talks with the bishop of Veroli",
+    "transcription": [
+     "r5500_signs.txt"
+    ],
+    "decryption": [
+     "r5500_decryption.txt"
+    ],
+    "reading": [
+     "reading.md"
+    ],
+    "translation": [
+     "translation.md"
+    ],
+    "language": "it",
+    "state": "read in part",
+    "summary": "Several writers report talks with the bishop of Veroli: the cardinal de' Medici and Giuliano have sent a man, Gorio, whom the writers think bribed by [dolus]; the [papa] has written to the cardinal of Sion and offers, through Constantio and Petro Falco, a larger pension, to take twenty thousand men into his pay and to give back Parma and Piacenza.",
+    "cipher_words": 229,
+    "holes": 22,
+    "read_share": 0.904,
+    "reading_review": {
+     "grade": "B",
+     "by": "Issue review of #2583 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-17",
+     "note": "R5500: connected Italian on the bishop of Veroli, the Medici, Gorio, Schiner and Falck; decode reproduced (23 of 23 rows) and key recovery re-run independently (97% sign agreement with R5553). 229 words, 207 plain, 8 code tags, 12 marked (5 the writer's u for n after g), 2 holes. B, not A: several clauses stay obscure (pera sono, vello intende, la pa praticre, the Genoa clause). Row 1 checked on the image."
+    }
+   },
+   {
+    "doc": "R5553",
+    "label": "R5553, cart. 1598 no. 79: Veroli at Vigevano, Gorio's letters",
+    "transcription": [
+     "r5553_signs.txt"
+    ],
+    "decryption": [
+     "r5553_decryption.txt"
+    ],
+    "reading": [
+     "reading.md"
+    ],
+    "translation": [
+     "translation.md"
+    ],
+    "language": "it",
+    "state": "read in part",
+    "summary": "One writer reports a long talk with the bishop of Veroli at Vigevano with the duke: the Pope's commission, the Medici cardinal and Giuliano, the choice of Prospero as captain, the opposition to the [mq], and Gorio's request to send five hundred men-at-arms and five thousand foot to [Lxo]; the right edge of the leaf is lost.",
+    "cipher_words": 262,
+    "holes": 51,
+    "read_share": 0.805,
+    "reading_review": {
+     "grade": "B",
+     "by": "Issue review of #2583 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-17",
+     "note": "R5553: connected Italian where the leaf survives (Veroli at Vigevano, Prospero, Gorio's letters, 500 men-at-arms and 5,000 foot for [Lxo]); decode reproduced (32 of 32 rows). 262 words, 211 plain, 15 holes along the torn right edge and in the hole at rows 28-31, 25 supplemented. Read in part; the gaps are physical. Not checked on the image."
+    }
+   }
+  ]
+ }
+}

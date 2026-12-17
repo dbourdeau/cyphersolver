@@ -1,0 +1,248 @@
+{
+ "schema_version": 1,
+ "target": "capituli1520",
+ "title": "A summary of eight articles of a condotta with 'these [nauta]', Sforza chancery, undated (ASMi cart. 1598 no. 19; DECODE R5493; from catalogue 2637), key recovered from the ciphertext (contributed)",
+ "documents": [
+  {
+   "id": "R5493",
+   "read": "read in part",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, Potenze sovrane, Cancelleria segreta, Chiavi e cifrari, cart. 1598, no. 19 (DECODE R5493)",
+   "date": "undated; no date or names on the page. Neighbouring sheets of cart. 1598 are of the 1520s (no. 11 is of January 1529); the 1520 of the folder name is that inference only",
+   "year": "unknown",
+   "country": "Italy",
+   "route": "unknown (a summary of articles agreed with 'these [nauta]', hired lords)",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found; read with a key recovered from the ciphertext alone (contributed, issue #2582)."
+   },
+   "length": {
+    "tokens": 616,
+    "distinct": 34,
+    "unit": "symbols",
+    "measured": true,
+    "file": "r5493_signs.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE R5493 image (Milan State Archives); sign list by Jakub Frąckiewicz (one AI-assisted reader, Anthropic Claude; no blind second transcription)",
+    "image_quality": "fair",
+    "notes": "22 rows. --measure --drop-first counts 616 tokens with the clear words and gap marks; the review's decoder counts 612 signs on 30 labels (nulls 0, holes 1, doubtful 1). Heading, article 1 and row 2a checked on the image by the review of #2582."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "nomenclator"
+  ],
+  "summary": "Simple substitution of mostly two-letter signs with a few homophones (a, i, e, o, perhaps h), one sign for tt and four code signs (erit = che, pp, M+, nauta); no word division.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 30,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "unknown",
+  "word_division": "none",
+  "doubled_letters": "tt (b-), ff (mi, seen once)",
+  "sibling_key": "none known; R5490, filed with it in catalogue 2637, is in another sign set by the look of the image",
+  "notes": "30 labels in the key table, all used. The erit sign opens every article and is read che from the sense."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No decipherment found: DECODE N/A, catalogue 2637 open, no reading in the repository; print not searched.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Contributed from outside (issue #2582): Jakub Frąckiewicz transcribed and read the page with an AI assistant; this project reproduced the decode, re-ran the key recovery independently and filed the result.",
+  "tools": [
+   "the contributor's Python scripts (outside_KubaFracek_2026-12-17/run.py)",
+   "decode.py (this folder)",
+   "the review's simulated-annealing re-run (scratch, not kept)"
+  ],
+  "models": [
+   "Anthropic Claude (the contributor's AI-assisted reader; model not stated)"
+  ],
+  "sessions": "unknown",
+  "first_date": "2026-12-17",
+  "last_date": "2026-12-17"
+ },
+ "solution": [
+  {
+   "date": "2026-12-17",
+   "kind": "transcription",
+   "what": "Outside (issue #2582): sign list of R5493 (22 rows) made from the DECODE image by one AI-assisted reader.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Outside: key recovered from the ciphertext alone by simulated annealing on four-letter runs of Renaissance Italian, one value to a sign.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Outside: the last values and erit = che set by hand from the words; pp, M+ and nauta left as code tags; word division, sentences and English of the eight articles.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Outside: letter pairs of three other Sforza editions score the decode at -2.52 a letter; the best of 200 keys with shuffled values -3.23.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "what": "Review of #2582: own decoder on the issue's key and rows gives his decode on 22 of 22 rows; decode.py here equal on every row, and his edition departs from the decode only at marked places. Heading, article 1 and row 2a checked by eye on the full-resolution DECODE image.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Independent ciphertext-only re-run by the review (scratch script, not kept): homophonic simulated annealing, one letter per sign, a 4-gram model of Renaissance Italian built from lang/corpora (it-renaissance, it-quattrocento-tuscan, it-nunziature, Roman numerals removed), a unigram KL penalty, random starts, the contributor's values not used, code signs dropped. 596 signs, 26 labels: best of 3 restarts 84.5% sign agreement with his key (503 of 595), 18 of 25 single-letter labels equal, same text; his key scores higher than the solver's best under the same model (-2.209 against -2.306 a sign).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "R5490, the other record of catalogue 2637: the review looked at its image (page 1, 200 dpi) and saw a different hand and sign set (h-, Z- and y-shaped signs, ach groups, no erit openings); the R5493 key was not applied to it (no transcription). Kept apart as a separate candidate.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "literature search",
+   "what": "Prior art: catalogue 2637 open, no repository hits for R5493, DECODE N/A; print not searched.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key recovered from the ciphertext alone by the contributor (issue #2582); the review of #2582 re-ran the recovery independently from the ciphertext and reached the same text (84.5% sign agreement, his key scoring higher).",
+  "contribution": [
+   "none"
+  ],
+  "class": "read in part",
+  "fraction_read": 0.889,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.md, cipher words (bold text): 136 of 153 unmarked; code tags ([che] 9, [pp.] 4, [X] 2, [nauta] 1) and the supplied letter of of[f]esi counted as unread (review of #2582 counts, 17 Dec 2026). With [che] as read: 145 of 153 (94.8%).",
+  "key": "partial",
+  "codes_open": {
+   "open": 3,
+   "total": 4,
+   "tokens_open": 7
+  },
+  "verification": [
+   "matched control"
+  ],
+  "notes": "Contributed. Read in part, narrowly: 88.9% unmarked, 94.8% with the erit sign as che. One AI-assisted reader, no blind second transcription. Not written up yet: print not searched, no date.",
+  "provenance": "contributed",
+  "gaps": [
+   {
+    "item": "code signs pp [pp.] (4), M+ [X] (2), nauta (1) without a sure value",
+    "blocker": "open-codes",
+    "detail": "pp very probably papa"
+   },
+   {
+    "item": "erit read che from the sense (9 places)",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "of[f]esi: the ff sign occurs once, f set from the word",
+    "blocker": "too-short"
+   },
+   {
+    "item": "sign list by one AI-assisted reader; image checked for the heading and articles 1-2 only",
+    "blocker": "workable"
+   }
+  ],
+  "credits": [
+   {
+    "who": "kubafracek",
+    "role": "solution",
+    "date": "2026-12-17",
+    "note": "sign list, key recovered from the ciphertext alone, reading and translation of R5493, with Anthropic Claude; one AI-assisted reader",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2582",
+    "published": true
+   },
+   {
+    "who": "decode",
+    "role": "key or decipherment used",
+    "note": "image of the page (DECODE record 5493, Milan State Archives), published by the DECODE project"
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "R5493",
+    "label": "R5493, cart. 1598 no. 19: summary of the articles concluded with 'these [nauta]'",
+    "transcription": [
+     "r5493_signs.txt"
+    ],
+    "decryption": [
+     "r5493_decryption.txt"
+    ],
+    "reading": [
+     "reading.md"
+    ],
+    "translation": [
+     "translation.md"
+    ],
+    "language": "it",
+    "state": "read in part",
+    "summary": "Eight articles of a condotta: the hired lords ([nauta]) are to serve with person, state and company, help those hired by the [pp.] (very probably the Pope) or the [X], take an advance of five pays and ride within twenty days, hold the muster, obey the captains of the [pp.] and ratify within fifteen days.",
+    "cipher_words": 153,
+    "holes": 17,
+    "read_share": 0.889,
+    "reading_review": {
+     "grade": "A",
+     "by": "Issue review of #2582 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-17",
+     "note": "R5493: a summary of eight articles for hired lords (service, quarters, advance of five pays, muster, obedience to the captains of [pp.]), plain Italian. Decode reproduced (22 of 22 rows); key recovery re-run independently from the ciphertext (84.5% sign agreement, same text). 153 words, 1 supplied letter; codes nauta, M+ and pp not explained. Heading and articles 1-2 checked on the image."
+    }
+   }
+  ]
+ }
+}
