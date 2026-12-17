@@ -342,11 +342,11 @@
      "where": "[`targets/gonzalez1916/`](targets/gonzalez1916/) · [write-up](https://cyphersolver.com/gonzalez1916.html)"
     },
     {
-     "target": "**Venustiano Carranza, Álvaro Obregón and others, 36 cipher telegrams in one table**, 28 April to 10 May 1916, FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, UNM items 493 to 509; catalogue 5525–5528, 5646–5664, 5751–5753, 5764, 5769, 5777, 5780, 5781, 5892–5898, 5970; contributed by impossiblebearclaw (PR #1857) and Craig Vander Galien (PRs #1861, #1883)",
-     "date": "28 April to 10 May 1916",
+     "target": "**Venustiano Carranza, Álvaro Obregón and others, 37 cipher telegrams in one table**, 28 April to 11 May 1916, FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, UNM items 493 to 509; catalogue 5525–5528, 5646–5664, 5751–5753, 5764, 5769, 5777, 5780, 5781, 5785, 5892–5898, 5970; contributed by impossiblebearclaw (PR #1857) and Craig Vander Galien (PRs #1861, #1883) and akmathes (PR #1893)",
+     "date": "28 April to 11 May 1916",
      "landed": "11 Dec 2026",
-     "extent": "partial (1,670 of 1,841 cipher words, 90.7%, over 36 telegrams: 179 of 194 in 5527 and 5653, 1,491 of 1,647 in the other 34)",
-     "result": "**Key recovered from the ciphertext alone** (impossiblebearclaw): a four-band shifted-alphabet number cipher (start letters B, Z, B, K) fitted to the telegram of 2 May, frozen (RFC 3161) and validated once on that of 4 May (lex 0.7018 vs best control 0.2398, z +15.83). **Read with that known key** (Craig Vander Galien with AI tools): 34 further telegrams of 28 April to 10 May between Carranza, Obregón, Serrano and Almada on the talks with General Scott, the memorandum and the Sonora command. Open: 171 words (table slips needing a second copy, damaged or cut places, sign 98 for e in 5525, one place name); no person has compared the transcriptions with the scans.",
+     "extent": "partial (1,676 of 1,850 cipher words, 90.6%, over 37 telegrams: 179 of 194 in 5527 and 5653, 1,491 of 1,647 in 34 others, 6 of 9 in 5785)",
+     "result": "**Key recovered from the ciphertext alone** (impossiblebearclaw): a four-band shifted-alphabet number cipher (start letters B, Z, B, K) fitted to the telegram of 2 May, frozen (RFC 3161) and validated once on that of 4 May (lex 0.7018 vs best control 0.2398, z +15.83). **Read with that known key** (Craig Vander Galien with AI tools): 34 further telegrams of 28 April to 10 May between Carranza, Obregón, Serrano and Almada on the talks with General Scott, the memorandum and the Sonora command. akmathes (Allen Matheson, PR #1893, with AI tools): 5785, Enríquez to Obregón of 11 May, read with the same key (55 of his own 57 fitted values agree with it). Open: 174 words (table slips needing a second copy, damaged or cut places, sign 98 for e in 5525, one place name); no person has compared the transcriptions with the scans.",
      "where": "[`targets/carranza1916/`](targets/carranza1916/) · [write-up](https://cyphersolver.com/carranza1916.html)"
     },
     {
@@ -686,11 +686,11 @@
      "where": "[`targets/millan1916/`](targets/millan1916/) · [write-up](https://cyphersolver.com/millan1916.html)"
     },
     {
-     "target": "**General J. A. Castro (Oaxaca) ↔ Álvaro Obregón (Ciudad Juárez)**, two cipher telegrams in the four-row table UTLH: 5651 (4 May 1916, 2 leaves) and 5768 (9 May 1916), FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 75 fols. 1–2 and inventory 80 fol. 44, UNM items 501 and 506; catalogue items 5651 and 5768, class B; contributed by Craig Vander Galien, PR #1861",
-     "date": "4 May 1916; 9 May 1916",
+     "target": "**General J. A. Castro (Oaxaca) ↔ Álvaro Obregón (Ciudad Juárez)**, three cipher telegrams in the four-row table UTLH: 5651 (4 May 1916, 2 leaves), 5783 (8 May 1916) and 5768 (9 May 1916), FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 75 fols. 1–2, inventory 79 f. 95 and inventory 80 fol. 44, UNM items 501, 505 and 506; catalogue items 5651, 5783 and 5768, class B; contributed by Craig Vander Galien, PR #1861, and akmathes, PR #1893 (5783)",
+     "date": "4 May 1916; 8 May 1916; 9 May 1916",
      "landed": "11 Dec 2026",
-     "extent": "partial (47 of 67 cipher words, 70.1%: 38 of 56 and 9 of 11)",
-     "result": "**Key recovered from the ciphertext alone**: four rows of the alphabet starting at U, T, L, H (100 signs; every letter has three or four signs), found by an exhaustive fit of all 456,976 starts on the first leaf of 5651, held out on the second (64 signs, 0 of 199 shuffles, margin 2.6 nats) and found again on the separate telegram 5768 (12.7 nats ahead). Planted-passage control: 61 of 61 legible signs; docs/_validate.py passes (z 11.0 and 6.5). Castro relays Colonel González's report of firing across the Guatemalan border, the dead taken across the Suchiate and an invasion planned from Guatemala; Obregón orders the strictest possible watch. Open: 20 words (5 table slips needing a second copy, 15 at a torn or faint edge), no person's check against the scans, Narváez (2019) and Fabela not checked.",
+     "extent": "partial (51 of 76 cipher words, 67.1%: 38 of 56, 4 of 9 and 9 of 11)",
+     "result": "**Key recovered from the ciphertext alone**: four rows of the alphabet starting at U, T, L, H (100 signs; every letter has three or four signs), found by an exhaustive fit of all 456,976 starts on the first leaf of 5651, held out on the second (64 signs, 0 of 199 shuffles, margin 2.6 nats) and found again on the separate telegram 5768 (12.7 nats ahead). Planted-passage control: 61 of 61 legible signs; docs/_validate.py passes (z 11.0 and 6.5). Castro relays Colonel González's report of firing across the Guatemalan border, the dead taken across the Suchiate and an invasion planned from Guatemala; Obregón orders the strictest possible watch. 5783 (akmathes, PR #1893): Félix Díaz has reached Ayutla, Guatemala, read with the same table. Open: 25 words (10 table slips needing a second copy, 15 at a torn or faint edge), no person's check against the scans, Narváez (2019) and Fabela not checked.",
      "where": "[`targets/castro1916/`](targets/castro1916/) · [write-up](https://cyphersolver.com/castro1916.html)"
     },
     {
@@ -2515,6 +2515,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Luis Cabrera (Mexico City) ↔ Juan N. Amador, Under-Secretary of Foreign Relations (Ciudad Juárez)**, three telegrams in one reciprocal letter key: 5754 (7 May), 5765 and telegram no. 623 (5782, 8 May), FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inv. 78 f. 23 and inv. 79 fols. 79–89 (UNM items 504 and 505); contributed by akmathes, PR #1893 (key, 5754, 5765) and Craig Vander Galien, PR #1959 (5782)",
+     "date": "7–8 May 1916",
+     "landed": "11 Dec 2026",
+     "extent": "partial (327 of 433 cipher words, 75.5%: 32 of 38, 127 of 166 and 168 of 229)",
+     "result": "**Key recovered from adjacent plaintext** (akmathes, Allen Matheson, with AI tools): twelve reciprocal pairs from eight cribs on f. 79 of the typed telegram 5765, chosen from the clear words around the cipher; held out on ff. 80–81, on 5754 and on 5782 (0 of 1,000 shuffles as high). 5782 **read with that key** by Craig Vander Galien, plus the pair j/k added by reciprocal closure. Amador asks that Obregón be given a free hand with Scott; Cabrera puts the prevention of further border incidents before the withdrawal, and in 623 asks that the new incident be kept apart from the earlier negotiations and all responsibility put on the First Chief. Open: 106 cipher words with a replaced or supplied letter or word (in 5782 44 signs illegible, 30 slips, 4 missing letters; eight overprinted signs in 5765); no person has compared the transcriptions with the scans.",
+     "where": "[`targets/cabrera1916/`](targets/cabrera1916/) · [write-up](https://cyphersolver.com/cabrera1916.html)"
+    },
     {
      "target": "**Blasio de Gradi (Genoa) → Francesco Sforza, Duke of Milan**, five letters, three signed by Blasio and two unsigned slips, Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco cart. 1597 nos. 91, 159, 160 and cart. 1598 nos. 94 (first slip), 100 (DECODE R5391, R5459, R5460, R5568, R5574; from catalogue 2408 and 2641 in part and 2404; contributed by Jakub Fr&#261;ckiewicz, issues #2572, #2573, #2580)",
      "date": "about 1459–1463 (inferred; the key is of 22 Nov 1458)",
@@ -5248,14 +5256,6 @@
      "extent": "complete (1,569 of 1,622 cipher words, 0.967: 398 of 408, 885 of 920 and 286 of 294)",
      "result": "**Deciphered with Paets's published key; 1,569 of 1,622 cipher words read (0.967).** minimumnz's five letter tables and 29 code values applied unchanged, and nine code values added from clerks' glosses on other letters of the volume; three letters, each above 0.95 (408 words, 10 holes; 920, 35; 294, 8). The 21 June 1673 decryption was frozen and tested against the clerk's decipherment on a second copy of the same letter (261 and 263 of 284 words found; shifted, swapped or shuffled tables at most 18); controls with the published tables score 175 of 236, 325 of 512 and 131 of 173 words against none with shifted or swapped tables. Paets cannot see Spain entering the war alone unless France attacks it directly, the ratifications and the secret convention, the Messina rebellion and the great offices of the King's household. Open: nine codes without a gloss (14 words), 35 slips of the encipherer and 4 lost digits. Transcription and reading by Craig Vander Galien with AI sessions (pull request #1972); no person has checked the digits against the images; the held-out and control scripts are not in the folder.",
      "where": "[`targets/paets1673_1674/`](targets/paets1673_1674/) · [write-up](https://cyphersolver.com/paets1673-1674.html)"
-    },
-    {
-     "target": "**Luis Cabrera (Mexico City) → Juan N. Amador, Under-Secretary of Foreign Relations (Ciudad Juárez)**, telegram no. 623, FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inv. 79, fols. 82–89 (UNM item 505, PDF pp. 82–89; catalogue 5782); reciprocal letter substitution; contributed by Craig Vander Galien, PR #1959, with the key of akmathes, PR #1893",
-     "date": "8 May 1916",
-     "landed": "11 Dec 2026",
-     "extent": "partial (168 of 229 cipher words, 73.4%)",
-     "result": "**Read with known key**: the 24-letter reciprocal key that akmathes (Allen Matheson) recovered from the typed telegram 5765 in PR #1893, plus the pair j/k added here by reciprocal closure (jefe, mensaje); tested on image-only transcriptions that played no part in the key's recovery (z 18.7 and 18.1 against random reciprocal keys). Cabrera tells Amador to keep the new incident apart from the earlier negotiations, to cut the memorandum to its concrete points, to put all responsibility on the First Chief, and says that the clause on the American withdrawal, made live by Boquillas, is why Carranza rejected the memorandum. Open: 61 cipher words with a replaced, supplied or left-out letter (44 signs illegible, 30 slips, 4 missing letters); no person has compared the transcription with the scans.",
-     "where": "[`targets/cabrera1916/`](targets/cabrera1916/) · [write-up](https://cyphersolver.com/cabrera1916.html)"
     },
     {
      "target": "**\"Pepouš\" (sender not otherwise identified) → Anna Tichá, teacher at Žirovnice near Počátky**, picture postcard pc_hcp_245, HCPortal cryptographic postcard collection, record 1564 (catalogue 5462, class B, removed; contributed by Craig Vander Galien, PR #1863; not on DECODE)",
