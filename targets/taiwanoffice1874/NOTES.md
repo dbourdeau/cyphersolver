@@ -59,6 +59,10 @@ An earlier Nagasaki office table or another coded copy could settle the early va
 - [ ] key-rebuild — Several early marks in no. 180 remain open and the early branch row assignments need a separate witness.
 - [x] retry — The prior erroneous head for no. 39 was withdrawn after a new image check. The recollated August and selective October tables were rerun with the gap retained.
 
+## Write-up checks, 15 December 2026
+
+The write-up session fetched the three coded files as PDFs from the National Archives of Japan Digital Archive and looked at frame 9 of A03030338200 again, enlarged: the sign before 一 in no. 39 cannot be made out, and the gap stays. The archive's secondary-use page (https://www.digital.archives.go.jp/secondary-use) allows free copying and redistribution of its digital images with the source named; the page crops three code leaves and leaves out the JACAR mark in the frame margin. `replay.py` for docs/_replay.py was not written (that script compares Latin letters only); `key_output.py --check` is the replay here.
+
 ## Credits and related work
 
 Credit the contemporary office clerks for the glosses and clean copies, Tetsuya Ōno for the history of the numerical table and August column change, and Satoshi Tomokiyo for identifying and documenting the layer changes. The local access survey identified these three files and already read no. 156 and no. 35. Sol high collated the whole batch and prepared the fixed replay and the October comparison. [Ōno](https://ua-mis.mints.ne.jp/repository/nc2/html/htdocs/index.php?action=pages_view_main&active_action=repository_action_common_download&attribute_id=22&block_id=25&file_no=1&item_id=184&item_no=1&page_id=13), [Tomokiyo](https://cryptiana.web.fc2.com/code/meijijapan.htm).
@@ -71,3 +75,5 @@ Brice Dudout’s #386 covers the Army 1–7 square. #1970 covers Motono’s Nove
 ## Unworked continuations
 
 The August 14–15 reply draft and the 12 November Shinagawa document have different headings. Neither contributes a cipher word to this dossier. Seek coded counterparts before counting either separately. The Amoy circular records the August 20 rollout of the revised table and is a separate line of inquiry into branch delivery and variants. The parallel Diplomatic Archives file is another place to look for a securely dated branch key. [August reply draft](https://www.digital.archives.go.jp/img/662280#1) · [Shinagawa reply](https://www.digital.archives.go.jp/img/663134#10) · [Amoy circular](https://www.jacar.archives.go.jp/das/meta/A03030202400) · [Diplomatic Archives comparison](https://www.jacar.archives.go.jp/das/meta/B13080285000)
+
+Reuse terms, read in Chrome on 15 December 2026 (https://www.digital.archives.go.jp/secondary-use, which refuses scripted requests): digital content may be copied, altered and redistributed, commercially or not, with no application; naming the source is recommended and alterations should be stated. The write-up's figures are crops of the National Archives of Japan's images, credited to it.

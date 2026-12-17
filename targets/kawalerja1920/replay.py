@@ -182,7 +182,7 @@ if __name__ == '__main__':
     if '--write' not in sys.argv:
         out = json.loads(read('profile.json'))['outcome']
         entry, = out['texts']
-        assert (entry['cipher_words'], entry['holes']) == (count, holes)
+        assert (entry['cipher_words'], entry['holes']) == (count, holes)  # NOTES and profile are not hashed
         assert out['fraction_read'] == entry['read_share'] == round(1-holes/count, 3)
         for line in read('SHA256SUMS.txt').splitlines():
             sha, name = line.split('  ')

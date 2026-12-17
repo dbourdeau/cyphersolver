@@ -156,7 +156,9 @@ def audit(write=False):
     if not write:
         o = json.loads(read(D/'profile.json'))['outcome']
         assert [r['doc'] for r in o['texts']] == ids
-        assert round(a/b,6)==o['fraction_read']
+        counted = [r for r in o['texts'] if r['state'] != 'decoded, not read']
+        n = sum(r['cipher_words'] for r in counted)
+        assert round((n-sum(r['holes'] for r in counted))/n,6)==o['fraction_read']
         for r in o['texts']:
             u,v,_ = totals[r['doc']]
             assert (v,v-u,round(u/v,6))==(r['cipher_words'],r['holes'],r['read_share'])

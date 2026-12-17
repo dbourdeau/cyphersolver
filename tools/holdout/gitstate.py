@@ -19,8 +19,10 @@ def rel(root, path):
 
 
 def adding_commit(root, path):
-    """The commit that first added `path` (oldest), or None if it was never committed."""
-    code, out = git(root, 'log', '--diff-filter=A', '--format=%H', '--', rel(root, path))
+    """The commit that first added `path` (oldest), or None if it was never committed.
+    `-m` also lists merge commits, so a file that arrived through a merge (a branch merged without its own commit
+    being first-parent) is still found; the oldest line is then the real adding commit."""
+    code, out = git(root, 'log', '-m', '--diff-filter=A', '--format=%H', '--', rel(root, path))
     lines = out.splitlines() if code == 0 else []
     return lines[-1] if lines else None
 

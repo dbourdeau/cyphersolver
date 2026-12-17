@@ -145,7 +145,7 @@
    "known plaintext"
   ],
   "attack": "known plaintext",
-  "human_role": "Craig Vander Galien directed the work. Gemini transcribed the sheets and fitted the route. OpenAI Codex checked images and controls and revised the counts. Model reviews were internal.",
+  "human_role": "Craig Vander Galien directed the work. Gemini transcribed the sheets and fitted the route (Codex reconstructed the ending). OpenAI Codex checked images and controls and revised the counts. Model reviews were internal.",
   "tools": [
    "CEHM-Carso public images",
    "Distinct-cell alignment, geometric extraction and paired string search",
@@ -230,7 +230,11 @@
    "historical consistency",
    "statistical test"
   ],
-  "validation": {"date": "2026-12-14", "verdict": "not applicable", "notes": "Geometric transposition with filler. There is no substitution table. See check_order.py for the cell-order tests."},
+  "validation": {
+   "date": "2026-12-14",
+   "verdict": "not applicable",
+   "notes": "Geometric transposition with filler. There is no substitution table. See check_order.py for the cell-order tests."
+  },
   "provenance": "contributed",
   "fraction_read": 0.95548,
   "fraction_read_unit": "words",
@@ -274,7 +278,7 @@
     "label": "No. 4, Reservada of 22 January 1865 (VII-3.2.106.1 p. 5)",
     "method": "read from existing decipherment",
     "extent": "complete",
-    "basis": "108 of 108 words from the contemporary Ministry decipherment VII-3.2.107.1; transcribed and checked here, not a reading of ours, so it is not counted in outcome.texts."
+    "basis": "108 of 108 words from the contemporary Ministry decipherment VII-3.2.107.1; transcribed and checked here; listed in outcome.texts but not counted in fraction_read."
    }
   ],
   "texts": [
@@ -324,6 +328,28 @@
      "by": "PR review of #2450 (AI agent, for the maintainers); not a person",
      "date": "2026-12-15",
      "note": "Same text from the original copy, 7 holes of 142 (0.951); the two copies agree after collation and differ only in a few words. Read against the translation; the route itself not independently re-derived."
+    }
+   },
+   {
+    "doc": "no4",
+    "label": "VII-3.2.106.1 p. 5 (Reservada No. 4, 22 January 1865); read from the Ministry decipherment",
+    "transcription": [
+     "transcription_p05.tsv"
+    ],
+    "decryption": "decryption_no4.txt",
+    "reading": "reading_no4.md",
+    "translation": "translation_no4.md",
+    "contemporary": "ref107_clear.txt",
+    "language": "es",
+    "state": "read",
+    "read_share": 1.0,
+    "summary": "Arroyo quotes the French consul: nothing to fear from the Juárez party, but people in New York work for Santa Anna and the Church party, have money and plan a newspaper against the Empire.",
+    "note": "Read from the contemporary decipherment VII-3.2.107.1; not counted in fraction_read.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (write-up review)",
+     "date": "2026-12-15",
+     "note": "reading_no4.md read as sentences against translation_no4.md: coherent Spanish with no holes. Text compared with ref107_clear.txt as filed in the folder; images not opened."
     }
    }
   ],

@@ -1,14 +1,18 @@
 # Álvaro Obregón to Francisco Murguía, 9 May 1916: a telegram in the OHQT table
 
-**Read in part.** 1 telegram of the Obregón–Murguía line, all in one four-row table, OHQT. 40 of 44 cipher words are read (90.9%); the 4 holes are listed with their blockers under Remaining gaps.
+**Read.** 1 telegram of the Obregón–Murguía line, all in one four-row table, OHQT. All 44 cipher words come out of the table (100%), after three transcription errors were corrected against the page images on 15 December 2026.
 
 | Telegram | Date | From → to | Cipher words | Holes | Read | English |
 |---|---|---|---:|---:|---:|---|
-| [5767](telegrams/5767/reading.md) | 1916-05-09 | Álvaro Obregón → Francisco Murguía | 44 | 4 | 90.9% | [English](telegrams/5767/translation.md) |
+| [5767](telegrams/5767/reading.md) | 1916-05-09 | Álvaro Obregón → Francisco Murguía | 44 | 0 | 100.0% | [English](telegrams/5767/translation.md) |
 
 ## What the telegrams say
 
 - **5767** (1916-05-09, Álvaro Obregón → Francisco Murguía). Obregón says he is receiving frequent complaints about men of Murguía's division, especially near Villa de Ocampo. He reports that in one place they had hanged local civil authorities. He asks Murguía to put a stop to the abuses and says peaceful residents had to leave Villa de Ocampo. The hanging is an allegation in the telegram. Its precise location and the fate of the officials are not independently established.
+
+## Check of 15 December 2026
+
+The write-up session (Claude) checked the four unread words against the page images (1275 px, PDF pages 30-31 of item 506). Page 30 has 34 where the first transcription had 84; page 31 has 39 where it had 89, and 05 (a 5 struck over another digit) where it had 06. These give *atropellos* twice and *las*. The fragment *sa* is the plural *s* of the clear word *llegada* and the word *a*: *las fuerzas llegadas a aquel lugar*. The frozen transcription and the controls under `telegrams/5767/frozen/` and `control.json` are unchanged and refer to the first pass, on which the key was fitted.
 
 ## The key
 
@@ -32,21 +36,22 @@ The originals are in the Fondo Álvaro Obregón of the Fideicomiso Archivos Plut
 
 ## Remaining gaps
 
-- 5767: atrypellos (atropellos), adropellos (atropellos), lat (las) - blocker: needs-physical-access; slip with no parallel: every sign is legible and the table gives a wrong letter; only another copy of the telegram (the other office’s copy, not among these scans) could show whose slip it is
-- 5767: sa - blocker: illegible; letters lost where the paper is torn, punched or cut on the only copy
+- none: every cipher word is the table's output
 
 ## Escalation
 
-- [x] siblings - compared the other telegrams of the same correspondence in the Obregón papers, documentary duplicates and retransmissions; no second copy of these telegrams was found among the scans.
-- [x] clear-pages - read the clear passages around each cipher run and the archival abstracts for the decipherment of the time; none gives the cipher passages.
-- [x] known-keys - tested the seven previously studied four-row tables and every table of this correspondence on each telegram.
+- [x] siblings - compared the other telegrams of the same correspondence in the Obregón papers; no second copy of this telegram was found among the scans.
+- [x] clear-pages - read the clear passages round each cipher run and the archival abstracts; none gives the cipher passages.
+- [x] known-keys - tested the seven previously studied four-row tables and every table of this correspondence.
 - [x] print - searched the 1918 *Libro Rojo* (Cándido Aguilar), FRUS 1916, Cyphersolver and GitHub; the full Narváez (2019) and Fabela volumes are not available to us (see Prior-art search).
-- [x] key-rebuild - an exhaustive search of all 456,976 row starts on the training signs; the reserved signs and planted passages tested the result.
-- [x] retry - replayed every run under the table; the transcriptions were checked against the scans, with the doubtful signs listed under Transcription doubts; each remaining hole has the blocker given above.
+- [x] key-rebuild - an exhaustive search of all 456,976 row starts on the training signs; the table needs no change.
+- [x] retry - 15 Dec 2026: the four unread words checked against the page images; all resolve.
 
 ## Transcription doubts
 
-- none: no sign of these transcriptions was left unresolved; uncertain letters of words are marked in the readings and counted as holes
+- 05 (page 31, in *las*) - read: 05; checked: image, decode, transcription; a 5 struck over another digit; the first pass had 06
+- 34 (page 30, in *atropellos*) - read: 34; checked: image, decode, transcription; clearly typed, the first pass had 84
+- 39 (page 31, in *atropellos*) - read: 39; checked: image, decode, transcription; clearly typed, the first pass had 89
 
 ## Prior-art search
 

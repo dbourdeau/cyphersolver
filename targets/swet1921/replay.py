@@ -298,7 +298,7 @@ def supplements(write):
 
 
 def state(n, counts):
-    if n in ("181", "269"):
+    if n in ("181", "269", "446", "0120", "240", "241", "278"):
         return "decoded, not read"
     if counts["read_share"] >= .95 or (counts["cipher_words"] < 40 and counts["holes"] <= 2):
         return "read"
@@ -340,8 +340,10 @@ def audit(write=False):
         share = round(1 - holes / total, 6)
         counts[n] = {"cipher_words": total, "holes": holes, "read_share": share}
         print(f"{n}: {total - holes}/{total} words, {holes} holes")
-    total = sum(r["cipher_words"] for r in counts.values())
-    holes = sum(r["holes"] for r in counts.values())
+    counted = [r for n, r in counts.items() if state(n, r) != "decoded, not read"]
+    total = sum(r["cipher_words"] for r in counted)
+    holes = sum(r["holes"] for r in counted)
+    assert (len(counted), total - holes, total) == (104, 5648, 7407)
     print(f"{total - holes}/{total} words, {holes} holes")
     if not write:
         check_index(counts)

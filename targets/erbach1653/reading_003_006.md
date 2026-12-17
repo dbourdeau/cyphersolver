@@ -28,5 +28,5 @@ April 1666.
 "... in May or June, God willing, our division of property will go ahead ..." (the same division as point 7 of
 letter 004).
 
-Slips or misreadings: the first pair reads 5,2 (i) where the sense needs 5,3 (b); the eleventh is unclear on
+Slips or misreadings: the first pair reads 5,2 (i) where the sense needs 5,3 (b); the twelfth is unclear on
 both films (7,7 = a as read; the sense needs s, e.g. 7,6).

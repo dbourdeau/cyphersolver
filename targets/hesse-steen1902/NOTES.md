@@ -6,6 +6,8 @@ The Museum für Kommunikation Nürnberg reproduces the picture face in its perma
 
 The [transcription](transcription.tsv) follows the top line, three bottom lines and the right margin, read with the image turned clockwise a quarter turn. Dots separate numerals and dashes separate words. The conventional consecutive alphabet assigns `1=A, 9=I, 10=K, …, 25=Z`, with one place for I/J. It returns all 82 signs in 16 word groups, including the literal spellings `GRUESZE` and `KUESSE`. There are 18 different values in the message. The printed verse and series number are outside the word count. The [reading](reading.md) edits case and punctuation and preserves the underlining of the last word as emphasis. See the [literal decryption](decryption.txt) and [English translation](translation.md).
 
+On 15 December 2026 the write-up session looked at the museum photograph again and found the lines as transcribed. The museum foundation's imprint requires written consent before its site's contents are reproduced, so no image is published on the project page. [Impressum](https://www.mfk-nuernberg.de/impressum/)
+
 `python3 -IB replay.py` from this folder regenerates the literal reading and the counts. The cipher uses an established alphabet. The museum describes an in-gallery decipherment activity, and the searches found no separately published transcript of this face. Details are in [prior art](PRIOR_ART.md).
 
 ## AI disclosure

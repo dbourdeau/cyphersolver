@@ -115,20 +115,23 @@ THE CIPHER
     - image id 79949: https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=79949
 
 WHAT IS KNOWN
-  Status: No gloss on these pages (contact sheet and 800 px), and the paging matched none of them with a filed clear text; some may be covered by the unheaded clear copies 284, 306, 316, 332, 337, 344, 347, 350, 365-366 and 419 (not aligned). Pairs in the filza: 281/285, 287/288, 290/291-292, 293/335, 308 (glossed)/313, 315/316, 317/348, 320/321, 330/331, 334/332, 338/339, 340/341, 342/343, 346/345, 349/348; glossed 318, 319; decipherments 368 ("Decifrato ... a Lorenzo"), 366 ("tratti di cifra"). The first pass recorded 215 (1514, interlinear) as the key text of this system.
+  Known so far (checked 16 Dec 2026): Read in part (targets/pandolfini1514, Brice Dudout, 9 Nov 2026, recount 19 Nov): the cipher passage of MAP LXXII 333 is read (28 of 29 sure words); 307, 309, 310, 311 and 322 are read in part (sure words 70.4%, 71.1%, 66.3%, 63.9%, 46.7%). Document 297 (copy to the Otto, 22 Jan 1514 st. fior.) and other items listed here are not in the target and stay open. The catalogue says 310 begins 25 February; the target's NOTES give 26 February to 2 March (to be corrected in the date above). Raised in issue #2485, Craig Vander Galien, 16 Dec 2026 (no solve credit asked).
+  Still open: 297 and the other listed items not in the target; the unread parts of 307, 309, 310, 311 and 322.
+  History and prior art: No gloss on these pages (contact sheet and 800 px), and the paging matched none of them with a filed clear text; some may be covered by the unheaded clear copies 284, 306, 316, 332, 337, 344, 347, 350, 365-366 and 419 (not aligned). Pairs in the filza: 281/285, 287/288, 290/291-292, 293/335, 308 (glossed)/313, 315/316, 317/348, 320/321, 330/331, 334/332, 338/339, 340/341, 342/343, 346/345, 349/348; glossed 318, 319; decipherments 368 ("Decifrato ... a Lorenzo"), 366 ("tratti di cifra"). The first pass recorded 215 (1514, interlinear) as the key text of this system.
   Outcome so far: not yet attempted by the project
   Prior-art check: open as far as checked (6 Nov 2026): known.py finds nothing on the filza and document; not flagged as cipher in the MAP inventory (vol. 3, archive.org OCR); DECODE dumps in the repo have no ASF MAP ciphertext record; Tomokiyo and Lasry not searched in this run. Marco Vito (Vienna) works on encrypted MAP letters of 1486-1491 (research/medici_bia/README.md): check overlap.
   Check first: Align 287 with 288 and 342 with 343 to rebuild the table (superscripts as homophone marks); read the seven; check each against the unheaded clear copies first.
   Class A: a sibling letter with a decipherment is in the same volume or series, so matching it is the first move.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/pandolfini1514/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/pandolfini1514/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/pandolfini1514/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -168,7 +171,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/pandolfini1514/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+2389&amp;target=catalogue+2389
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -184,12 +187,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> Latin letters and digits with superscript figures 1-5 (e.g. 307 "or w y we r w g 7 φ q r 4 y S F S x φ 7 t ...", 333 "3 4 φ 2 y 3 3 5 3 c L ..."), with dotted numeral groups ("3.20.", "3.c.2."). No gloss on any of the six. Filed clear texts checked by heading and date: 284 copy of 2 Jan 1515; 306 copy of 28 Jan; 313 copy of 20 Feb (clear text of 308); 316 paired with 315; 332 copy of 27 Dec 1514 to the Otto = decipherment of 334 (the Otto letter), not of 333's covering-note lines; 337 copy of 2x Mar 1515; 344 and 350 copies of Apr and later 1515; 365 extract "tratte di cifra" of 2x Mar 1515; 366 extract of 6 Oct 1514 (Abbeville) and "Copia de capitoli scripti a Roma tratti di cifra" (c. 469, about 45 lines on the Milan enterprise, far longer than 322 and with none of 322's clear frame: archdeacon, Rocciafort, Alfonso Ariosti); 368 "Decifrato" of letters of the 21st to Lorenzo and the 22nd to the Otto; 419 copy of 6 Dec 1514. None deciphers 307, 309, 310, 311, 322 or 333. 368 matches 297 (to the Otto, 22 Jan 1515: 309 and 310 show Pandolfini wrote to Lorenzo on 20 Feb and to the Otto on 20 and 25 Feb, so the 21st/22nd must be January; 297 has about 280 cipher signs for 368's second text of about 600 letters, roughly the ratio of the cipher in 334 to the clear text in 332), so 297 is taken out of the lead. (ASF MAP LXXII at the server maximum (1256-1400 px), 6 Nov 2026: 307 https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100072/A0000747.ptif-750; 309 A0000755-758; 310 A0000759-762; 311 A0000763-766; 322 A0000801-802; 333 A0000837-840; 297 A0000719-720; the filza's clear copies and decipherments 284 (A0000675), 306 (745), 313 (771), 316 (783), 332 (833), 334 (841), 337 (849), 344 (877), 347 (887), 350 (897), 365 (935), 366 (939, 941-942), 368 (947-948), 419 (1067); checked 2026-11-06 by claude leads review batch n19) <a href="https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100072/A0000747.ptif-750" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 16 Dec 2026</span> Read in part (targets/pandolfini1514, Brice Dudout, 9 Nov 2026, recount 19 Nov): the cipher passage of MAP LXXII 333 is read (28 of 29 sure words); 307, 309, 310, 311 and 322 are read in part (sure words 70.4%, 71.1%, 66.3%, 63.9%, 46.7%). Document 297 (copy to the Otto, 22 Jan 1514 st. fior.) and other items listed here are not in the target and stay open. The catalogue says 310 begins 25 February; the target's NOTES give 26 February to 2 March (to be corrected in the date above). Raised in issue #2485, Craig Vander Galien, 16 Dec 2026 (no solve credit asked).</p><p class="ko"><i class="o">open</i> 297 and the other listed items not in the target; the unread parts of 307, 309, 310, 311 and 322.</p>
 
-
-<p><b>Status and prior art.</b> No gloss on these pages (contact sheet and 800 px), and the paging matched none of them with a filed clear text; some may be covered by the unheaded clear copies 284, 306, 316, 332, 337, 344, 347, 350, 365-366 and 419 (not aligned). Pairs in the filza: 281/285, 287/288, 290/291-292, 293/335, 308 (glossed)/313, 315/316, 317/348, 320/321, 330/331, 334/332, 338/339, 340/341, 342/343, 346/345, 349/348; glossed 318, 319; decipherments 368 ("Decifrato ... a Lorenzo"), 366 ("tratti di cifra"). The first pass recorded 215 (1514, interlinear) as the key text of this system.</p>
+<p><b>History and prior art.</b> No gloss on these pages (contact sheet and 800 px), and the paging matched none of them with a filed clear text; some may be covered by the unheaded clear copies 284, 306, 316, 332, 337, 344, 347, 350, 365-366 and 419 (not aligned). Pairs in the filza: 281/285, 287/288, 290/291-292, 293/335, 308 (glossed)/313, 315/316, 317/348, 320/321, 330/331, 334/332, 338/339, 340/341, 342/343, 346/345, 349/348; glossed 318, 319; decipherments 368 ("Decifrato ... a Lorenzo"), 366 ("tratti di cifra"). The first pass recorded 215 (1514, interlinear) as the key text of this system.</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: open as far as checked (6 Nov 2026): known.py finds nothing on the filza and document; not flagged as cipher in the MAP inventory (vol. 3, archive.org OCR); DECODE dumps in the repo have no ASF MAP ciphertext record; Tomokiyo and Lasry not searched in this run. Marco Vito (Vienna) works on encrypted MAP letters of 1486-1491 (research/medici_bia/README.md): check overlap..</p>
 <p><b>Check first.</b> Align 287 with 288 and 342 with 343 to rebuild the table (superscripts as homophone marks); read the seven; check each against the unheaded clear copies first.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/pandolfini1514/NOTES.md" rel="noopener">targets/pandolfini1514/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/pandolfini1514" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -212,7 +215,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=d778240a"></script>
+<script src="catalogue-data.js?v=81ee9fe5"></script>
 <script src="site.js?v=5702de86"></script>
 </body>
 </html>

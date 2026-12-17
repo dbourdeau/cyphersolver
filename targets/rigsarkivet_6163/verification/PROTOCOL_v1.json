@@ -1,0 +1,19 @@
+{
+  "name": "rigsarkivet_6163 H1 (1715-16 von Mullern glossed key from 40006088/40006086 on untouched 9 Dec blind Pass A of #6163)",
+  "manifest": "MANIFEST_v1.sha256",
+  "key": "key_v1.tsv",
+  "holdout": "holdout_v1.txt",
+  "lexicon": "lexicon_sv_v1.txt",
+  "metric": "lex",
+  "min_word": 4,
+  "min_groups": 2,
+  "threshold": 0.35,
+  "margin": 0.2,
+  "controls": 200,
+  "seed": 20261213,
+  "result": "RESULT_v1.json",
+  "timestamp": {
+    "rfc3161": "MANIFEST_v1.sha256.tsr"
+  },
+  "notes": "Key built strictly from contemporary interlinear glosses in Riksarkivet 40006088 & 40006086 (zero contact with #6163). Lexicon exported verbatim from lang/lexicons/sv.json.gz (sha256 a7454c77c1e3306434bb768af8cbe0176db3a99ee1573d9d317f31bc1f255ab9); key values folded v/w->u, j->i to match sv.json.gz. Holdout exported from untouched 9 Dec 2026 blind Pass A bare_A.txt (sha256 619e85c6f8b6f78fc0e3dabf36b72a5fda943612d6309195c4b9c06c299c4ffb)."
+}

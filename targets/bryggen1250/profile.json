@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "target": "bryggen1250",
+  "title": "Bryggen stick N B287 with figurative cipher runes (catalogue 3892)",
+  "documents": [
+    {
+      "id": "B287",
+      "shelfmark": "N B287 (BRM 0/29888), Universitetsmuseet i Bergen, both broad faces",
+      "read": "not read",
+      "date": "c. 1250",
+      "year": 1250,
+      "country": "Norway",
+      "language": "Undetermined (Old Norse hypothesis)",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No reliable clear copy of the possible binary passages. The counting initials are separate."
+      },
+      "length": {
+        "tokens": 27,
+        "distinct": 23,
+        "unit": "symbols",
+        "measured": true,
+        "file": "cipher.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "K. Jonas Nordby (2018), pp. 324–330, drawings and edition. Compared Runor N B287, Liestøl p. 18 and photographs by Zilmer and Liestøl.",
+        "image_quality": "fair",
+        "notes": "One unit per picture or distinct candidate binary sign, including damaged signs. Original unavailable. All 13 groups transcribed. Only the eight possible binary passages enter the count."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "other"
+    ],
+    "summary": "Medieval binary runes. Counts select a futhark row and position. Several figurative signs may contain multiple pairs.",
+    "symbol_kind": "symbols",
+    "distinct_symbols": 16,
+    "diacritics": {
+      "used": "unknown",
+      "note": "Secondary punctures on the last fish may indicate a dotted i. Excluded from the fin counts."
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "none",
+    "sibling_key": "Schleswig rib DR Schl12, side a, earlier system key in Nordby pp. 185–186 and 291.",
+    "notes": "Futhark order with rows 3, 2, 1. Baseline 1/3 m, 1/4 l. Reversed variant tested. No extra symbols assigned to the unresolved groups."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "where": "Liestøl (1964), p. 18, Nordby (2018), pp. 324–330, and Runor N B287 give mechanical values, hypotheses and an interpretation of the separate number initials. No secure full reading located.",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "published key",
+      "published reading",
+      "cleartext context"
+    ],
+    "attack": "published key",
+    "human_role": "Supplied the catalogue brief with source links and published counts. No human sign verification claimed.",
+    "tools": [
+      "Poppler pdfimages and pdftotext",
+      "Pillow",
+      "Python 3.12",
+      "replay.py",
+      "check_drawing.py",
+      "compare.py",
+      "lang.lm.DenseLM with NumPy",
+      "Scandinavian Runic-text Database, SRD2014"
+    ],
+    "models": [
+      "OpenAI Codex (GPT-6)"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-16",
+    "last_date": "2026-12-16"
+  },
+  "solution": [
+    {
+      "date": "2026-12-16",
+      "kind": "literature search",
+      "what": "Compared catalogue, Runor, RuneS, Liestøl, Nordby, Zilmer, Cryptiana and DECODE. Prior counts and proposals found. No complete decipherment located.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "transcription",
+      "what": "Mapped by form across the differing divisions of Runor and Nordby. Kept all 13 groups and the uncertain strokes.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "key from source",
+      "what": "Used Nordby's published B287 application of the medieval row/place key. Checked the table against DR Schl12.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "verification",
+      "what": "Disconnected-component counting lost punctures touching the outlines on b9.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "verification",
+      "what": "Recounted nine simple signs using selected transects and strips in the drawings at three cutoffs. The right counts of a1.3 and b9.3 differ by one.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "control",
+      "what": "Replayed six synthetic examples, all 16 cells, and the published B266, B13 and B384 reference pairs.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "statistics",
+      "what": "Counted 27 graphic units in eight possible binary passages. The nine simple signs give four different pairs.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "hypothesis",
+      "what": "Tested exact repetition across the fish and loops. Their equality patterns differ even before letter assignment.",
+      "result": "ruled out",
+      "technique": [
+        "repeat/pattern analysis"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "control",
+      "what": "Two different four-sign inputs collapse to the same observed fin counts under one added or lost mark. Three constructed masked words rank first, with one ambiguous lookup.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "solver",
+      "what": "Searched the medieval Norwegian SRD2014 comparison set for exact strings, one-count variants, alternative a2 and a3 orders and restorations of b4, b6 and b7. Some published suggestions fit but depend on lost marks.",
+      "result": "partial",
+      "technique": [
+        "exhaustive search",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "crib",
+      "what": "Checked the tally and initials, the b6 formula against N B584 and the a1 ownership phrase against N 614. None supplies matching clear text.",
+      "result": "failed",
+      "technique": [
+        "crib testing"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "hypothesis",
+      "what": "Tested 120 common orders on b10.2 and b10.3. Two give the same possible pair also attested on B599. Neither extends to b10.1.",
+      "result": "partial",
+      "technique": [
+        "exhaustive search",
+        "repeat/pattern analysis"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "verification",
+      "what": "Widened upper counts and relaxed boundaries. Additional matches appear. No restoration adopted.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "reading",
+      "what": "Retained 27 bracketed signs. The figurative groups yield no secure words.",
+      "result": "failed"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "method": "read with known key",
+    "method_basis": "Nordby already applied the row and place system to B287. The system gives mechanical values but the text does not read. Extent none.",
+    "key_evidence": "DR Schl12 records the row and place convention. B266 repeats a name in clear and binary signs. Neither resolves the missing marks or order on B287.",
+    "contribution": [
+      "transcription"
+    ],
+    "fraction_read": 0,
+    "fraction_coherent": 0,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "tokens",
+    "fraction_read_source": "reading.tsv checked against transcription.tsv by replay.py. Zero of 27 possible binary units gives secure sense. Separate tally and clear initials excluded.",
+    "verification": [
+      "matched control"
+    ],
+    "credits": [
+      {
+        "who": "rundata",
+        "role": "key or decipherment used",
+        "note": "Runor N B287, partial sign readings and number initials used for comparison. Binary key and B287 application from K. Jonas Nordby (2018), pp. 291 and 324–330.",
+        "source": "https://runor.raa.se/inscription?id=f09cd436-95e1-438e-bb68-35c3e5f10dbb"
+      },
+      {
+        "who": "obvioussss",
+        "role": "transcription",
+        "date": "2026-12-16",
+        "note": "Transcription of all 13 groups on both broad faces, the alignment, the fin recount, the corpus comparison and the controls (PR #2519)."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "a1 and b9",
+        "blocker": "too-short",
+        "detail": "Two four-sign sequences differ at III. No secure word or clear parallel decides the intended counts."
+      },
+      {
+        "item": "a1.4 and b9.3",
+        "blocker": "needs-physical-access",
+        "detail": "Inspect the contact at the gill and the four right punctures on b9.3 under oblique light. Public photographs leave their status uncertain."
+      },
+      {
+        "item": "a2 and a3",
+        "blocker": "no-key-material",
+        "detail": "The table does not specify the grouping or order of rays and nested contours. The crack in a3.1 obscures a possible branch."
+      },
+      {
+        "item": "b1 and end of b3",
+        "blocker": "illegible",
+        "detail": "The start of the tally and the end of the number series are damaged. The surviving initials have an existing interpretation."
+      },
+      {
+        "item": "b2 and b5",
+        "blocker": "too-short",
+        "detail": "Nine opposed wedges can give one rune or a tally. The two fragmentary ordinary signs in b5 provide no secure word."
+      },
+      {
+        "item": "b4, b6 and b7",
+        "blocker": "illegible",
+        "detail": "Loss of lower marks and staves prevents selection of rows. The name and instruction tests depend on restorations."
+      },
+      {
+        "item": "b8",
+        "blocker": "illegible",
+        "detail": "Two possibly stripped staves and a detached branch leave the sequence unresolved."
+      },
+      {
+        "item": "b10",
+        "blocker": "no-key-material",
+        "detail": "No demonstrated order for the shared staves. The first is badly damaged and the proposed paired reading fails to extend to it."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "B287",
+        "label": "N B287, faces a and b, groups a1–a3 and b1–b10",
+        "transcription": "transcription.tsv",
+        "decryption": "decryption.tsv",
+        "reading": "reading.tsv",
+        "state": "decoded, not read",
+        "read_share": 0,
+        "note": "The alignment covers the whole object. All possible binary signs remain bracketed in the reading. No secure words in those passages."
+      }
+    ],
+    "key_file": "key.tsv",
+    "notes": "External contribution by obvioussss with OpenAI Codex (GPT-6). No claim of a solution. Checks apply to published drawings and mechanical controls."
+  }
+}

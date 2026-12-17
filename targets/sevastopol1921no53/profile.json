@@ -9,7 +9,7 @@
    "date": "21 Feb 1921",
    "year": 1921,
    "country": "Soviet Russia",
-   "route": "Black Sea Fleet cipher office, Sevastopol -> unknown (intercepted at Lwow)",
+   "route": "AS? (not identified) -> RAR, Black Sea Fleet cipher office, Sevastopol (intercepted at Lwow)",
    "language": "Russian",
    "cleartext_in_document": "interspersed",
    "plaintext": {
@@ -17,20 +17,20 @@
      "interlinear"
     ],
     "partial": true,
-    "source": "Red Polish interlinear over the opening 15 groups on the plate (reported by the contributor; not seen here)."
+    "source": "Red interlinear in Russian letters over the opening 15 groups on the plate (period Polish reading; seen on the scan 15 Dec 2026)."
    },
    "length": {
     "tokens": 48,
     "distinct": 48,
     "unit": "code groups",
-    "measured": false,
+    "measured": true,
     "file": "ciphertext.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "ragEWHeG, issue #2457, from the WBH scan (PDF p. 100)",
-    "image_quality": "unknown",
-    "notes": "48 six-digit groups; not compared with the scan here. The five-digit groups lower on the page are not part of this key and are not transcribed."
+    "image_quality": "good",
+    "notes": "48 six-digit groups; all compared with the scan 15 Dec 2026 and unchanged. The five-digit groups lower on the page are not part of this key and are not transcribed."
    },
    "read": "read in part"
   }
@@ -61,13 +61,13 @@
   },
   "key_order": "keyword-derived",
   "word_division": "none",
-  "sibling_key": "The Niemiedlenno table of CAW I.301.8.631 (the key's name stands in the clear heading); same book of keys as bandit1920 and radioservice1920.",
-  "notes": "Key order not verified against the sheet; the column-1 order in key.tsv is the contributor's."
+  "sibling_key": "The Niemiedlenno table of CAW I.301.8.631 (part 2 sheet 200, copy on part 3 sheet 202); the key's name stands in the clear heading; same book of keys as bandit1920 and radioservice1920.",
+  "notes": "Six columns are fixed offsets of column 1. The two period copies differ by one code in columns 1, 2, 4 and 5."
  },
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "Red Polish interlinear over the opening 15 groups (per the contributor); no reading of the continuation found.",
+   "where": "Red interlinear over the opening 15 groups on the plate; no reading of the continuation found.",
    "found": "before attempt",
    "used": true
   },
@@ -77,7 +77,7 @@
    "published key"
   ],
   "attack": "key from archive",
-  "human_role": "The contributor identified the key by the quoted word in the heading and read the table from the scan; no person checked a sign against the scan.",
+  "human_role": "The contributor identified the key by the quoted word in the heading and read the table from the scan; the scan and both sheets were checked in the write-up session by an AI agent, not by a person.",
   "tools": [
    "Python 3",
    "replay.py"
@@ -85,7 +85,8 @@
   "models": [
    "Grok (xAI): found the key",
    "Claude (Anthropic): table, column fit, reading (ragEWHeG)",
-   "integration review (AI agent for the maintainers): replay and recount"
+   "integration review (AI agent for the maintainers): replay and recount",
+   "write-up session (Claude): scan and key-sheet check, both copies applied"
   ],
   "first_date": "2026-12-15",
   "last_date": "2026-12-15"
@@ -117,6 +118,21 @@
    "kind": "reading",
    "what": "Reading by the contributor, counted by the integration review at 18 of 25 words with 7 holes or supplied letters (72%): a notice of the keys in force (Avangard / Nemedlenno, Barrikada / Prestuplenie) and that the cipher Rekord sent is [...].",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Write-up check: all 48 groups compared with the scan (PDF p. 100), both table sheets opened. Sheet 200 values 132 of 144 pairs, sheet 202 126, one or the other 141. Choosing the sheet per pair gives continuous Russian and settles Tochka; three letters remain one digit off the table, two pairs have no value.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "what": "The five-digit groups on the page were run as pairs under the table at all six column phases: values at about chance, so they are not a continuation in this key.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -124,18 +140,18 @@
   "key": "partial",
   "method": "read after matching with key from external sources",
   "first_break": false,
-  "method_basis": "The key's name stands in the clear heading; the table is in the Polish book of solved keys (CAW I.301.8.631 part 2, sheet 200), matched to this radiogram by the contributor and replayed here from his table; the sheet itself was not opened.",
-  "key_evidence": "The table of sheet 200 and its copy on sheet 202, named by the heading; 132 of 144 pairs fall in the 29 codes where chance is about 42.",
+  "method_basis": "The key's name stands in the clear heading; the table is in the Polish book of solved keys (CAW I.301.8.631 part 2 sheet 200, copy part 3 sheet 202), matched to this radiogram by the contributor; both sheets were checked on the scans for the write-up.",
+  "key_evidence": "The two period table sheets, named by the heading; 141 of 144 pairs take a value in one copy or the other; the red interlinear agrees with the opening.",
   "contribution": [
    "transcription"
   ],
   "verification": [
    "key confirms"
   ],
-  "fraction_read": 0.72,
+  "fraction_read": 0.75,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading_ru.md: 18 of 25 words without a bracket (cipher words only; the heading is clear text and not counted)",
+  "fraction_read_source": "reading_ru.md: 18 of 24 cipher words without a bracket; the clear heading is not counted",
   "provenance": "contributed",
   "credits": [
    {
@@ -144,18 +160,35 @@
     "date": "2026-12-15",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/2457",
     "note": "transcribed the 48 groups, matched the Niemiedlenno table and read the text, with Grok and Claude"
+   },
+   {
+    "who": "polish-cipher-bureau-1920",
+    "role": "key or decipherment used",
+    "date": "1921-02",
+    "source": "CAW-WBH I.301.8.631 part 2 sheet 200 and part 3 sheet 202; interlinear on I.301.8.658 part 2 PDF p. 100",
+    "note": "the period table of the key and the red interlinear over the opening 15 groups"
    }
   ],
   "gaps": [
    {
-    "item": "the 12 pairs outside the sheet-200 table and the pairs where sheets 200 and 202 differ by one code",
-    "blocker": "workable",
-    "detail": "open WBH PDF p. 100 and 631 part 3 sheet 202, compare pair by pair"
+    "item": "the stretch after 'пять' (two pairs with no value in either table)",
+    "blocker": "too-short",
+    "detail": "no second reception of the message"
    },
    {
-    "item": "end of the sentence after the cut-off word and the gap after the figure",
-    "blocker": "workable",
-    "detail": "depends on the pair check"
+    "item": "'х ка' after 'што'",
+    "blocker": "too-short",
+    "detail": "letters given by both copies but no word"
+   },
+   {
+    "item": "the word after 'зап'",
+    "blocker": "needs-physical-access",
+    "detail": "the six-digit text stops at group 48 though the heading announces 79 groups"
+   },
+   {
+    "item": "supplied letters in Немедленно, Преступление, Посланный",
+    "blocker": "too-short",
+    "detail": "each pair one digit off the table on a plain scan"
    },
    {
     "item": "five-digit groups lower on the page",
@@ -170,11 +203,11 @@
     "label": "Radiogram no. 53, 21 Feb 1921",
     "reading_review": {
      "grade": "B",
-     "by": "Review of issue #2457 (AI agent, for the maintainers); not a person",
+     "by": "Claude (write-up review)",
      "reader_kind": "model",
-     "independent": true,
+     "independent": false,
      "date": "2026-12-15",
-     "note": "Applying the contributor's table to the ciphertext puts 132 of 144 pairs in the table (he reports 134); the Russian reads as sense: a notice that the keys Avangard (indicator Nemedlenno) and Barrikada (indicator Prestuplenie) are in force and that the cipher Rekord was sent; 18 of 25 words read, holes marked. The scan and the other 12 pairs were not checked."
+     "note": "Read the Russian as sentences: a notice that the keys Avangard (indicator Nemedlenno) and Barrikada (indicator Prestuplenie) are in force and that the cipher Rekord was sent; holes marked; 18 of 24 words. Earlier review of issue #2457 also graded B."
     },
     "state": "read in part",
     "language": "ru",
@@ -182,11 +215,11 @@
     "decryption": "decryption.txt",
     "reading": "reading_ru.md",
     "translation": "translation_en.md",
-    "summary": "A notice of the keys in force in the Black Sea Fleet cipher service: Avangard with the indicator Nemedlenno, Barrikada with Prestuplenie, and that the cipher Rekord sent is [...].",
-    "read_share": 0.72,
-    "cipher_words": 25,
-    "holes": 7,
-    "note": "Contributor's reading, recounted here; 7 holes or supplied letters."
+    "summary": "A notice of the keys in force, addressed to the Black Sea Fleet cipher office at Sevastopol: Avangard with the indicator Nemedlenno, Barrikada with Prestuplenie, and that the cipher Rekord sent is [...].",
+    "read_share": 0.75,
+    "cipher_words": 24,
+    "holes": 6,
+    "note": "Contributor's reading, checked against the scan and both key sheets; 6 holes or supplied letters."
    }
   ]
  }

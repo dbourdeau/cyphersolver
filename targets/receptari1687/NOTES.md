@@ -50,16 +50,19 @@ The phrasing and order of the Spanish body correspond to Kircher's *Ars magna lu
 
 ## Remaining gaps
 
-- Selected passages - blocker: illegible; 37 slots remain open. The ledger retains uncertain pen strokes, editorial supplies and four word joins. The rest of the volume was outside the selection.
+- 29 word slots with uncertain, probable or unresolved strokes (18 uncertain, 7 probable, 3 unresolved and the editorial c52620 on p. 503) - blocker: illegible; checked on the public scan, the stroke or ending stays open. The ledger is scope.tsv.
+- 5 editorial slots that give Spanish words under the local exchange (p. 503 574 -> uno; p. 505 2702731r1 -> enseniara, 2705c317 -> ensucian, 37c32rt4 -> incierto, 37f3c3472 -> inficione) - blocker: workable; next step is to check the angular or rounded shape of each 7 and 8 on the image, then count them or not.
+- 3 words split across a line break (algalia on p. 351, apariencia and puesto on p. 504) - blocker: workable; held out by the strict one-run rule; next step is to check each join on the image.
 - Source of no. 992 - blocker: workable; The sequence closely follows Kircher, but the particular edition or intermediary is uncertain.
 
 ## Escalation
 
 - [x] siblings. Checked the neighboring manuscript leaves, including the head and tail of no. 992 and the next heading.
 - [x] clear-pages. Compared surrounding clear text and the catalogue excerpt. The Spanish body continues beyond the excerpt.
-- [x] known-keys. Applied Luanco’s table and compared the two mappings of 7 and 8 against the manuscript.
-- [x] print. Compared Luanco, Font i Sagué, MCEM and Kircher’s 1646 text. The source list distinguishes their coverage.
+- [x] known-keys. Applied Luanco's table and compared the two mappings of 7 and 8 against the manuscript.
+- [x] print. Compared Luanco, Font i Sagué, MCEM and Kircher's 1646 text. The source list distinguishes their coverage.
 - [x] key-rebuild. Tested the angular and looped signs across pages 503–505 against the earlier controls. Kept both maps.
+- [x] retry. 15 Dec 2026 (write-up): applied both tables as text to every editorial, joined and unresolved slot; five give Spanish words only or first under the exchange (listed above). No new ink check, so the count is unchanged.
 
 ## Reproduction and attribution
 
