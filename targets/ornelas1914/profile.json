@@ -162,6 +162,15 @@
    ],
    "what": "AI reading review of the ink line at the foot: a fresh Claude Opus 5.5 agent, own session, given only a crop of the line and the full image, not told the candidates or the decode, transcribed '¿Es cierto que viene ésta mi general Avila?' (last word probable, about 80 percent; alternatives Avilu, Anila, Arila, Aula; not Villa).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "All 5 pencil lines (61 groups) compared with transcription and key.tsv: groups and the 97 key letters reproduced here from the files; his shape remarks (Avila in the ink line, Es/Ez open) not checked against the scan; no change to key or reading (issue #2345, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -247,6 +256,13 @@
     "role": "pointer",
     "note": "catalogue 1462 (the telegram listed as undeciphered) and the key sheets CMXV.16.1557.1",
     "date": "2026-10-28"
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: five lines (61 groups) compared with the transcription and key.tsv; no change",
+    "date": "2026-12-15",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2345"
    }
   ],
   "gaps": [

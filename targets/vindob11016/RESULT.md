@@ -1,6 +1,10 @@
 # Vienna A.P. 11016 (PERF 844)
 
+**16 December 2026 · [Recovered key and partial reading](SOLUTION.md).** The two parts give matching values for eleven shared signs. The following record preserves the earlier investigation.
+
 **Attempted, open · 22 November 2026, updated 7 December 2026.** Eleven right-to-left lines on the recto of this ninth-century papyrus from Ihnas remain unread. Their signs mix Greek-looking letters and Arabic forms. An ordinary Arabic letter follows. The verso contains a declaration and witnesses. Neither passage provides a parallel text for the eleven lines. [ÖNB manuscript record](https://data.onb.ac.at/dtl/4865249)
+
+**Update, 12 December 2026.** [The reunited fragments and working sheets](NOTES.md) locate all three examples on this document. The tests below used A.P. 11016 alone. The earlier statement about the missing location of “your crops” applies only to that portion.
 
 ## What Karabacek read
 

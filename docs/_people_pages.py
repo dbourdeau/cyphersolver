@@ -7,6 +7,7 @@ solve/ and further/ pages do from theirs.  A person who leaves the registry or l
 """
 import html, collections, datetime, re, json, urllib.parse
 import _credits as CR
+import _points as P
 import _methods as M
 from _check_writeup import FAMOUS
 
@@ -15,6 +16,23 @@ SITE = 'https://cyphersolver.com/'
 REPO = 'https://github.com/dbourdeau/cyphersolver'
 e = lambda s: html.escape(str(s), quote=True)
 MONTHS = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split()
+
+BIO_MAX = 200
+
+
+def short_desc(c):
+    """The one line shown under a contributor's name: their bio (contributors.json), or the note when it is already short.
+    The note is the full credit log and grows with every contribution; a long note with no bio falls back to its first
+    sentence, clipped (python docs/_people_pages.py --missing-bios lists the entries that need a bio written)."""
+    if c.get('bio'): return c['bio']
+    note = (c.get('note') or '').strip()
+    if len(note) <= BIO_MAX: return note
+    first = re.split(r'(?<=[a-z0-9)])\. (?=[A-Z])', note, maxsplit=1)[0].rstrip('.')
+    return first if len(first) <= BIO_MAX else first[:BIO_MAX - 1].rsplit(' ', 1)[0] + '…'
+
+
+def missing_bios(reg):
+    return sorted(w for w, c in reg.items() if not c.get('bio') and len((c.get('note') or '').strip()) > BIO_MAX)
 
 
 def day(d, year=True):
@@ -145,11 +163,42 @@ def checkers(ranked):
 
 
 # ---- one page --------------------------------------------------------------------------------------------------------
+# Canonical language names. Profiles write the language freely ("fr", "Scots English", "Low Saxon / Middle Dutch",
+# "Italian (Ferrara chancery)"), so the first word alone counts one language several times and keeps fragments such as
+# "Low" or "Old". LANG_ALIASES maps ISO codes and multi-word names to one name; LANG_NAMES are names kept as written.
+LANG_NAMES = ('Arabic', 'Catalan', 'Chinese', 'Danish', 'Dutch', 'Egyptian', 'English', 'French', 'German', 'Greek',
+              'Hebrew', 'Hungarian', 'Italian', 'Japanese', 'Latin', 'Polish', 'Portuguese', 'Russian', 'Scots',
+              'Serbian', 'Spanish', 'Swedish', 'Castilian', 'Ottoman Turkish', 'Turkish', 'Persian', 'Czech',
+              'Croatian', 'Romanian', 'Norwegian', 'Finnish', 'Irish', 'Welsh', 'Armenian', 'Syriac', 'Coptic')
+LANG_ALIASES = {
+    'ar': 'Arabic', 'ca': 'Catalan', 'zh': 'Chinese', 'da': 'Danish', 'nl': 'Dutch', 'en': 'English', 'fr': 'French',
+    'de': 'German', 'el': 'Greek', 'he': 'Hebrew', 'hu': 'Hungarian', 'it': 'Italian', 'ja': 'Japanese', 'la': 'Latin',
+    'pl': 'Polish', 'pt': 'Portuguese', 'ru': 'Russian', 'sco': 'Scots', 'sr': 'Serbian', 'es': 'Spanish',
+    'sv': 'Swedish', 'tr': 'Turkish', 'fa': 'Persian', 'cs': 'Czech',
+    'castilian': 'Spanish', 'scots english': 'Scots', 'low german': 'Low German', 'low saxon': 'Low German',
+    'middle dutch': 'Dutch', 'old east norse': 'Old Norse', 'old west norse': 'Old Norse', 'old norse': 'Old Norse',
+    'old french': 'French', 'old swedish': 'Swedish', 'judeo-arabic': 'Judaeo-Arabic', 'judaeo-arabic': 'Judaeo-Arabic',
+    'ottoman turkish': 'Ottoman Turkish', 'ottoman': 'Ottoman Turkish',
+}
+_LANG_FIND = re.compile(r'\b(' + '|'.join(sorted(map(re.escape, LANG_NAMES), key=len, reverse=True)) + r')\b')
+
+
+def canon_lang(l):
+    """One canonical name for a profile's free-text language, or None when it names no language ("none (nulls
+    only)"). The first named language counts: "Italian, address Latin" is Italian."""
+    if not isinstance(l, str) or not l.strip() or l.strip().lower() == 'unknown': return None
+    head = re.split(r'\s*(?:[,;(/]|\band\b|\bwith\b)\s*', l.strip(), maxsplit=1)[0].strip()
+    if head.lower() in LANG_ALIASES: return LANG_ALIASES[head.lower()]
+    if head in LANG_NAMES: return LANG_ALIASES.get(head.lower(), head)
+    m = _LANG_FIND.search(l)
+    return LANG_ALIASES.get(m.group(1).lower(), m.group(1)) if m else None
+
+
 def lang_of(p):
     for d in p.get('documents') or []:
-        l = d.get('language')
+        l = d.get('language') if isinstance(d, dict) else None
         if isinstance(l, str) and l and l != 'unknown':
-            return re.split(r'[\s,(;/]', l.strip())[0]
+            return canon_lang(l)
     return None
 
 
@@ -194,6 +243,13 @@ def months_html(ds):
         mo += 1
         if mo > 12: y, mo = y + 1, 1
     return '<div class="cmonths">' + ''.join(cells) + '</div>'
+
+
+def plain_link(f, pages_by_folder, profiles):
+    """A target's title linked to its write-up, or to its notes when it has none."""
+    p = pages_by_folder.get(f)
+    if p: return f'<a href="{p["slug"]}.html">{p["title"]}</a>'
+    return f'<a href="{REPO}/tree/main/targets/{e(f)}" rel="noopener">{e((profiles.get(f) or {}).get("title") or f)}</a> <span class="cmuted">notes</span>'
 
 
 def target_li(f, crs, pages_by_folder, profiles):
@@ -268,9 +324,19 @@ def figures(w, c, ent, ctx):
     ds = credit_dates(ent, dates, pages_by_folder)
     authored = authored_by(w, ent, profiles)
     sol_targets = [f for f in ent['targets'] if lead or authored(f)]
-    if lead: sol_targets = [f for f in sol_targets if ((profiles.get(f) or {}).get('outcome') or {}).get('method') in M.KEY_RECOVERED | {M.EXT_KEY, M.KNOWN}]
+    if lead:
+        # the lead's own solutions: a key recovered or applied here, on a result not contributed from outside and with no
+        # one else's solution credit (a target someone else solved and the project checked is theirs, not the lead's)
+        def own(f):
+            o = (profiles.get(f) or {}).get('outcome') or {}
+            if o.get('method') not in M.KEY_RECOVERED | {M.EXT_KEY, M.KNOWN} or CR.provenance_of(profiles.get(f)) == 'contributed': return False
+            return not any(isinstance(x, dict) and x.get('who') != w and x.get('role') in ('solution', 'new cipher with solution')
+                           for x in o.get('credits') or [])
+        sol_targets = [f for f in sol_targets if own(f)]
     ct = [f for f in sol_targets if (pages_by_folder.get(f, {}).get('method') or ((profiles.get(f) or {}).get('outcome') or {}).get('method')) == M.CT]
-    st = A.stats(w, ent, ctx, n_sol, n_new, n_chk, n_key, n_tr, len(ct), ds)
+    brk = [f for f in sol_targets if (pages_by_folder.get(f, {}).get('method') or ((profiles.get(f) or {}).get('outcome') or {}).get('method')) in M.KEY_RECOVERED]
+    st = A.stats(w, ent, ctx, n_sol, n_new, n_chk, n_key, n_tr, len(brk), ds, sol_targets)
+    st['pts'] = ((ctx.get('points') or {}).get(w) or (ctx.get('lead_points') or {}).get(w) or {}).get('total', 0)
     return dict(n_sol=n_sol, n_new=n_new, n_chk=n_chk, n_key=n_key, n_tr=n_tr, ds=ds, sol_targets=sol_targets, ct=ct, st=st)
 
 
@@ -289,29 +355,37 @@ def one_page(w, c, ent, ctx, shell):
     hon = []
     r = ranks.get(w)
     if r:
+        if r['points'] <= 10: hon.append(('top', 'Top 10 &middot; points', f'#{r["points"]} of {ctx["n_ranked"]}', 'Ranked by leaderboard points'))
         if r['targets'] <= 10: hon.append(('top', f'Top 10 &middot; targets', f'#{r["targets"]} of {ctx["n_ranked"]}', 'Ranked by targets credited'))
         if r.get('sol') and r['sol'] <= 10: hon.append(('top', 'Top 10 &middot; solutions', f'#{r["sol"]} of {ctx["n_sol"]}', 'Ranked by targets with a solution credit'))
         if r.get('chk') and r['chk'] <= 10: hon.append(('top', 'Top 10 &middot; checks', f'#{r["chk"]} of {ctx["n_chk"]}', 'Ranked by independent checks of readings'))
     pio = ctx.get('pioneers', {}).get(w)
     if pio: hon.append(('pioneer', 'Pioneer', f'#{pio} to be credited', f'Among the first ten contributors, by the date of their first direct contribution ({day(first)})'))
     dated_p = A.dated
-    ys = [(pages_by_folder[f]['y'], f) for f in sol_targets if dated_p(pages_by_folder.get(f, {}))]
+    # Oldest solved counts cryptanalysis only: a key recovered here (M.KEY_RECOVERED), not a text read with an existing
+    # key or from an existing decipherment (9 Dec 2026, bdd9f4cb53b; lost in the badge-cabinet rewrite, restored 10 Dec).
+    meth = lambda f: pages_by_folder.get(f, {}).get('method') or ((profiles.get(f) or {}).get('outcome') or {}).get('method')
+    ys = [(pages_by_folder[f]['y'], f) for f in sol_targets if dated_p(pages_by_folder.get(f, {})) and meth(f) in M.KEY_RECOVERED]
     if ys:
         y, f = min(ys)
-        hon.append(('oldest', 'Oldest solved', e(pages_by_folder[f]['year']), 'Oldest solved: ' + plain_title(pages_by_folder[f])))
+        hon.append(('oldest', 'Oldest solved', pages_by_folder[f]['year'],   # the page's year is HTML already (c. 1325&ndash;60)
+                    'Oldest key recovered by cryptanalysis: ' + plain_title(pages_by_folder[f])))
     if st['streak'] >= 3: hon.append(('streak', 'Streak', f'{st["streak"]} weeks running', 'Their longest run of consecutive weeks with a direct contribution'))
-    # rank card
+    # rank card: points (_points.py), 15 Dec 2026
+    pr = ctx['points'].get(w) or ctx['lead_points'].get(w) or P.points(ent, profiles)
     if lead:
-        rank = (f'<p class="rk-k">Project lead</p><p class="rk-n">{len(ent["targets"])}</p><p class="rk-s">targets: the project&rsquo;s own, '
-                f'the ones crediting them, and the outside solutions checked and filed here</p>')
+        rank = (f'<p class="rk-k">Project lead &middot; not ranked</p><p class="rk-n">{P.fmt(pr["total"])}</p><p class="rk-s">points, scored like everyone else from '
+                f'the project&rsquo;s own targets, the ones crediting them and the outside solutions checked here. <a href="#points">How &rarr;</a></p>')
     else:
-        pos = r['targets']; above = ctx['ladder'][pos - 2] if pos > 1 else None
-        gap = (f'{len(above[1]["targets"]) - len(ent["targets"]) + 1} more target{"s" if len(above[1]["targets"]) - len(ent["targets"]) + 1 != 1 else ""} '
-               f'to pass #{pos - 1}, <a href="{href(above[0])}">{e(ctx["reg"][above[0]]["name"])}</a>.') if above else 'First in the table.'
-        rank = f'<p class="rk-k">Rank among {ctx["n_ranked"]} contributors</p><p class="rk-n">#{pos}</p><p class="rk-s">by targets credited. {gap}</p>'
+        pos = r['points']; above = ctx['ladder'][pos - 2] if pos > 1 else None
+        need = (ctx['points'][above[0]]['total'] - pr['total'] + 1) if above else 0
+        gap = (f'{P.fmt(need)} more points to pass #{pos - 1}, <a href="{href(above[0])}">{e(ctx["reg"][above[0]]["name"])}</a>.') if above else 'First on the leaderboard.'
+        rank = (f'<p class="rk-k">Rank among {ctx["n_ranked"]} contributors</p><p class="rk-n">#{pos}</p>'
+                f'<p class="rk-s"><b>{P.fmt(pr["total"])}</b> points. {gap} <a href="#points">How &rarr;</a></p>')
     stats = ''.join(f'<div><b>{n:,}</b><span>{l}</span></div>' for n, l in (
-        (len(ent['targets']), 'targets'), (n_sol, 'solutions'), (n_chk, 'checks'), (n_new, 'new ciphers')))
-    counts = [('solutions', n_sol), ('new ciphers', n_new), ('checks', n_chk), ('key corrections', n_key), ('transcriptions and identifications', n_tr)]
+        (pr['n_full'], 'full solves'), (len(ent['targets']), 'targets'), (n_sol, 'solutions'), (n_chk, 'checks')))
+    counts = [('solutions', n_sol), ('new ciphers', n_new), ('checks', n_chk), ('key corrections', n_key), ('transcriptions and identifications', n_tr),
+              ('historical research contributions', len({f for f, c in ent['items'] if c['role'] == 'historical research'}))]
     summ = summary(ent, profiles, pages_by_folder, counts)
     links = ''.join(f'<a href="https://github.com/{e(g)}" rel="noopener">github.com/{e(g)}</a>' for g in gh)
     if c.get('url') and not str(c['url']).startswith('https://github.com/'):
@@ -329,7 +403,7 @@ def one_page(w, c, ent, ctx, shell):
   <div class="pmain">
     <div class="pid">{avatar(c, 88, "pav")}<div><h1>{e(c["name"])}</h1><p class="plinks">{links}</p></div></div>
     <p class="psum">{summ}</p>
-    {f'<p class="sub">{e(c["note"])}</p>' if c.get('note') else ''}
+    {f'<p class="sub pbio">{e(short_desc(c))}</p>' if short_desc(c) else ''}
     <a class="pmedals" href="#badges" aria-label="Their badges">{A.medal_strip(st, 6, 30)}<span class="pml">{sum(1 for b in A.badges(st) if b[2])} of {len(A.TRACKS)} badges &rarr;</span></a>
     <div class="pshare"><a class="btn alt" href="writeups.html#by={w}">Their write-ups, filtered</a><button type="button" class="btn alt" data-copy="{url}">Copy link</button><a class="btn alt" href="{e(share)}" rel="noopener">Share on X</a></div>
   </div>
@@ -340,9 +414,9 @@ def one_page(w, c, ent, ctx, shell):
 <main>
 <div class="an">
 <h2 id="badges">Badges</h2>
-<p>Ten badges in four tiers each, Bronze, Silver, Gold and Diamond, earned from the credits below; the bar under each shows the way to the next tier. Honours are one-off distinctions. <a href="contributors.html#badges">Who holds what &rarr;</a></p>
+<p>Eleven badges in five tiers each, Bronze, Silver, Gold, Diamond and Master, earned from the credits below; the bar under each shows the way to the next tier. Honours are one-off distinctions. <a href="contributors.html#badges">Who holds what &rarr;</a></p>
 {A.cabinet_html(st, hon)}
-{f'<h2 id="activity">Activity</h2><p>Every day with a direct contribution (a solution, a new cipher, a check, a key correction, a transcription, an identification or a pointer), dated by the credit or by the day its write-up went up. Hover a square for the day.</p>' + A.heatmap(ds, ctx['today'], big=True) if ds else ''}
+{f'<h2 id="points">Points</h2><p>{P.EXPLAIN} <a href="contributors.html#points">The scoring in full &rarr;</a></p>' + P.breakdown_html(pr, lambda f: plain_link(f, pages_by_folder, profiles)) + P.curve_svg(pr, lambda f: plain_title(pages_by_folder[f]) if f in pages_by_folder else ((profiles.get(f) or {}).get('title') or f)) + f'<h2 id="activity">Activity</h2><p>Every day with a direct contribution (a solution, a new cipher, a check, a key correction, a transcription, an identification, historical research or a pointer), dated by the credit or by the day its write-up went up. Hover a square for the day.</p>' + A.heatmap(ds, ctx['today'], big=True) if ds else ''}
 <h2 id="mix">What they add</h2>
 <p>Their targets counted once per kind of credit.</p>
 {A.mix_bar(A.mix_counts(ent), 'mixbar big')}
@@ -354,6 +428,7 @@ def one_page(w, c, ent, ctx, shell):
 <p>Every target {"the project took on or that credits them" if lead else "their name is on"}, grouped by how its text was obtained (<a href="glossary.html">the methods</a>), oldest cipher first. The grey line under each says what the credit is for.</p>
 {worklist(ent, pages_by_folder, profiles, lead)}
 
+{f'<details class="plog"><summary>Full credit record</summary><p>{e(c["note"])}</p></details>' if (c.get('note') or '').strip() not in ('', short_desc(c)) else ''}
 <h2 id="correct">Is this you?</h2>
 <p>Credits come from each target&rsquo;s profile. If one is missing or wrong, or you want your name, link or picture shown differently, <a href="{e(issue)}" rel="noopener">open an issue</a> or write through <a href="contribute.html#email">the contact address</a>. Your picture is your GitHub avatar, shown only when your GitHub login is on record.</p>
 </main>
@@ -404,23 +479,30 @@ def plain_title(p):
 
 def context(pages, profiles, reg, dates):
     """Everything the people pages, contributors.html and credits.html share, computed once."""
+    import _contributors_page as CP
     real = {f: p for f, p in profiles.items() if f not in FAMOUS}
     t = CR.tally(real, reg)
-    ranked = CR.ranked(t, reg)
+    by_targets = CR.ranked(t, reg)
+    # points (_points.py): a solution counts in full on a result they authored, as for the Codebreaker badge
+    pts = {w: P.points(ent, real, authored_by(w, ent, real)) for w, ent in by_targets}
+    lead_pts = {c['id']: P.points(CP.lead_entry(c['id'], t, real), real) for c in CP.leads(reg)}
+    ranked = sorted(by_targets, key=lambda we: (-pts[we[0]]['total'], -len(we[1]['targets']), reg[we[0]]['name']))
     pages_by_folder = {f: p for p in pages for f in p.get('folders', [])}
     sol = sorted([(w, ent) for w, ent in ranked if any(c['role'] in ('solution', 'new cipher with solution') for f, c in ent['items'])],
                  key=lambda we: (-len({f for f, c in we[1]['items'] if c['role'] in ('solution', 'new cipher with solution')}), we[0]))
     chk = checkers(ranked)
     ranks = collections.defaultdict(dict)
-    for i, (w, _) in enumerate(ranked, 1): ranks[w]['targets'] = i
+    for i, (w, _) in enumerate(ranked, 1): ranks[w]['points'] = i
+    for i, (w, _) in enumerate(by_targets, 1): ranks[w]['targets'] = i
     for i, (w, _) in enumerate(sol, 1): ranks[w]['sol'] = i
     for i, (w, *_) in enumerate([r for r in chk if r[2]], 1): ranks[w]['chk'] = i
     models = {w: models_of(w, ent, real) for w, ent in ranked}
     ctx = dict(profiles=real, pages_by_folder=pages_by_folder, dates=dates)
     sts = {w: figures(w, reg[w], ent, ctx)['st'] for w, ent in ranked}
+    for w in sts: sts[w]['pts'] = pts[w]['total']
     firsts = sorted((st['first'], w) for w, st in sts.items() if st['first'])
     pioneers = {w: i for i, (_, w) in enumerate(firsts[:10], 1)}
-    return dict(sts=sts, pioneers=pioneers, today=datetime.date.today().isoformat(), real=real, profiles=real, tally=t, ranked=ranked, ladder=ranked, reg=reg, pages_by_folder=pages_by_folder,
+    return dict(sts=sts, pioneers=pioneers, today=datetime.date.today().isoformat(), real=real, profiles=real, tally=t, ranked=ranked, ladder=ranked, by_targets=by_targets, points=pts, lead_points=lead_pts, reg=reg, pages_by_folder=pages_by_folder,
                 dates=dates, ranks=ranks, models=models, n_ranked=len(ranked), n_sol=len(sol), n_chk=len([r for r in chk if r[2]]),
                 checkers=chk)
 
@@ -455,3 +537,12 @@ def build_pages(pages, profiles, reg, dates):
     for f in out.glob('*.html'):
         if f.name not in keep: f.unlink()
     return len(keep)
+
+
+if __name__ == '__main__':
+    import sys
+    if '--missing-bios' in sys.argv:
+        reg = {c['id']: c for c in json.load(open(HERE.parent / 'contributors.json', encoding='utf-8'))['contributors']}
+        miss = missing_bios(reg)
+        for w in miss: print(w)
+        print(f'result: {len(miss)} long notes without a bio')

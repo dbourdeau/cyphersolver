@@ -162,11 +162,28 @@ Files: `contributor_kvant/r31_2026-12-09/` (`key_sperling1679_v3.tsv`, `bare_onl
 - **What would settle them:** a further glossed System 3 leaf that uses these codes, or a held-out test of the table frozen
   before it is measured (`tools/holdout/`). The target stays **in progress**.
 
+## Round 37 (10 Dec 2026): R0003391 paged for a further glossed leaf (issue #1569, item N10)
+
+- **Paged.** Images 00095-00211 of R0003391 (Oct 1678 - June 1679) fetched at 700 px and viewed as contact sheets; the
+  frames after 00211 (after June 1679) were fetched but not viewed. Besides his ten glossed leaves and the six catalogued
+  letters, System 3 number passages stand on many more Sperling dispatches, for example 00102R, 00103R, 00110R, 00114L,
+  00128R, 00129L, 00131R, 00132L-R, 00133L, 00134L-R (Jan 1679, long), 00138R, 00139L, 00142R, 00143L, 00151L-R, 00152L-R,
+  00153L, 00156R, 00157L, 00160L, 00164R and 00165L. At 700 px a gloss cannot be told from the cipher, so seven of them
+  were opened at 1,800 px: 00128R, 00133L, 00134R, 00142R, 00152L, 00152R and 00157L. All seven are bare. No further
+  glossed System 3 leaf was found; one may still be among the leaves not opened at full size.
+- **Held-out test not frozen.** A held-out test of key v3 on a bare passage would use the `lex` metric of
+  `tools/holdout/` (no reference exists) and needs a frozen transcription of the passage, which was not made in this
+  round. The measurement also needs the freeze on GitHub (a pushed commit, an issue comment or an RFC 3161 stamp), and
+  this session does not push. Proposed passage: 00133L (January 1679, about 330 groups, plainly written, bare, not among
+  the letters the key or the readings use), with 00134 as a second; the 40 codes are scored by whether the words they
+  fall in make sense there.
+- **Count unchanged:** the 40 codes stay holes under the strict count (round 32).
+
 ## Remaining gaps
 
 - Eighteen words with the writer's slips across the six letters (now including `s{+ke}pp` in 5871; `fö{+r}` in 5973 checked on the image) - blocker: illegible
 - Guessed words (`[?så]`, `[?kos]`, `[?ut]sände`, `[?simmf]`, `[?mäckn]`, `[?däman]`) - blocker: open-codes
-- 40 codes given by no gloss (his v3 list, round 32; 34 in `code_evidence.tsv`, 23 of them used in one letter only): their values rest on the alphabetical slot and the sense; counted as holes, four letters fall under the bar; a further glossed System 3 leaf or a frozen held-out test would settle them - blocker: open-codes
+- 40 codes given by no gloss (his v3 list, round 32; 34 in `code_evidence.tsv`, 23 of them used in one letter only): their values rest on the alphabetical slot and the sense; counted as holes, four letters fall under the bar; a further glossed System 3 leaf or a frozen held-out test would settle them; round 37 paged 00095-00211 and opened seven further System 3 leaves at full size, all bare; a held-out test on 00133L is proposed, not frozen - blocker: open-codes
 - Transcription not compared with the images here, apart from the lines named in rounds 28-31 - blocker: not-attempted
 
 ## Escalation
@@ -200,3 +217,16 @@ From his file, settled between his two readers or on his enlarged crops; none ch
 Viktor Kvant (Precatio), with AI agents (Google Gemini, his own Python scripts): transcription, the syllabary from the volume's
 glossed dispatches, the held-out test, the decode, readings and translations. The Swedish chancery's interlinear decipherments
 of other System 3 dispatches are the plaintext the key rests on.
+
+## 14 Dec 2026: two dropped digits and two reading marks
+
+William L. L. Williams V (with Google Gemini and Claude). Gemini proposed fixes from the Riksarkivet images (`lbiiif.riksarkivet.se`, R0003391). Applied as an overlay read by `replay/replay_malmo.py` from `transcription_fixes_image_only.tsv`; `contributor_kvant/` is left as deposited. Column `human_blind_check` says how each row was checked.
+
+- #5873 00120R L01: the last group is `300` (så), transcribed `3`. A reader copying the boxed number without seeing the proposal wrote "300".
+- #5873 00120R L03: the last group is `190` (ko; with 255 on L04, *koos*), transcribed `19`. Blind copy "190".
+- #5873 00121L L24: `måge{+n}` -> `måge`. The codes give må-ge with no n; the plural subjunctive *måge* needs none. Reviewer please confirm.
+- #5974 00212R L04: `dher{+u}ti` -> `dheruti`. Code 39 is u in the key, so the u is not supplied.
+
+Replay: 454 -> 458 of 480 cipher words (94.6% -> 95.4%); no other line changes. Not applied: Gemini's four key changes from glosses on other folios (`key_updates_proposed_unapplied.tsv`, not human-checked) and the candidates in `candidate_fixes_unapplied.tsv`. `profile.json` (read share, credits) is left to the reviewer. Answers and the key written before them: `williams_blindcheck_20261214/`.
+
+Maintainer note on PR #2325 (15 Dec 2026): `profile.json` now records fraction_read 0.954 (the replay count, 458 of 480) with a step and the williamsv credit (verification). The state stays read in part (`Status: in progress`): the 0.954 crosses the 95% line by four words, on two single-reader digit reads (300 and 190) and two removals of supplied-letter marks (måge, dheruti) that no image check covers, and the read bar also needs every letter read: 22 holes and the writer's slips are still named in Remaining gaps. The two digits were not looked at on the Riksarkivet image by the reviewer.

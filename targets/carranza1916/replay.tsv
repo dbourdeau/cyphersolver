@@ -1,0 +1,158 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+D1_R01	02 66 41 33 69 56 82 30 60 28 70	confrencias	conf[e]rencias	marked
+D1_R07	69 56 19 46 86 04 41	retsren	ret[i]ren	marked
+D1_R08	45 56 19 60 79 99 13	retiken	reti[r]en	marked
+D1_R11	05 20 42 45 94 26 46	fuorzas	fu[e]rzas	marked
+D1_R11	28 64 99 17 60 97 26 41 95 78	americanaa	americana[s].	marked
+D1_R11	20 28	ua	u[n]a	marked
+D1_R12	28 70 89 63 47 14	asulto	asu[n]to	marked
+D1_R12	42 78 69 95	oara	[p]ara	marked
+D1_R12	39 36 56 41 02 60 26 31 14	lienciado	li[c]enciado	marked
+D1_R12	80 64 99 21 28 13 98 42	lmevando	l[l]evando	marked
+D1_R12	97	c	[a]	marked
+D1_R12	88 26 64 43 26 56 13	tampaen	Tam[b][i]en	marked
+D1_R12	70 47 60 39 36 02 99	stilice	[u]tilice	marked
+D1_R12	46 42 17 49 60 54 36 14 87	sorvicios	s[e]rvicios	marked
+D2_R04	75	x	[y]	marked
+5526.1	15 04 86 12 26 65 99 02 82 86	permanecnr	[permanecer]	marked
+5658.1	18 30 14 37 71	scojt	[Scott]	marked
+5658.1	95 02 26 58 28	acaga	[acaba]	marked
+5658.1	17 04 97 08 29 ?? 42	recib{??}o	[recibió]	marked
+5777.3	17 32 30 42 09 36 03 78	recojida	[recogida]	marked
+5777.6	04 23 02 36 19 78 54 60 44 65	excitaciqn	[excitación]	marked
+5777.7	26 19 69 78 73 32 25 66	atravezo	[atravesó]	marked
+5777.8	43 20 29 39 60 30 28 31 03 66	publicaddo	[publicando]	marked
+5777.11	0? 41	{0?}n	[en]	marked
+5777.21	04 23 08 19 28 54 08 42 65	exitacion	[excitación]	marked
+5894.2	58 66 58 60 32 17 82 66	gogierno	[gobierno]	marked
+5894.3	16 31 66 80 00 14	qdolfo	[Adolfo	marked
+5894.3	5? 99	{5?}e	de	marked
+5894.3	90 9?	v{9?}	la	marked
+5894.4	99 43	ep	[el]	marked
+5895.1	05 17 28 11	fral	[Gral.]	marked
+5895.12	20 56	ue	[de?]	marked
+5895.14	02 60 19 78 0? ?4 46	cita{0?}{?4}s	[citados?]	marked
+5895.14	30 42 ?? 19 60 41 48 28 69 11 78 46	co{??}tinuarlas	[continuarlas]	marked
+5896.1	84 04 27 38 45 32 97 59 14 70	pezkrechos	[pertrechos]	marked
+5896.4	36 65 18 88 69 20 54 97 36 13 04 70	instruccines	[instrucciones]	marked
+5525.1	30 14 41 05 56 17 98 13 02 36 28 45	conferdnciar	[conferenciar]	marked
+5525.1	36 13 40 04 55 36 26 19 78 12 32 41 19 98	inmediatamentd	[inmediatamente]	marked
+5525.1	08 65 19 04 45 56 46 26 41 71 98	interesantd	[interesante]	marked
+5646.1	16 89 04 41 56	quene	[quede]	marked
+5646.1	54 89 32 18 71 08 83 11	cuestiol	[cuestión]	marked
+5646.1	36 ?5 08 04 69 41 26 54 60 66 82 95 39	i{?5}iernacional	[internacional]	marked
+5646.2	67 56 17 16	perq	[pero]	marked
+5646.2	18 06	sg	[se]	marked
+5646.3	36 56 13 99	iene	[…tiene]	marked
+5646.3	28 47 86 32 06 80 42	atreglo	[arreglo]	marked
+5646.4	?6 69 08 83	{?6}rio	[…torio]	marked
+5646.5	14	o	[…ido]	marked
+5647.1	02 66 13 56 32 17 99 82 54 08 78 18	coneerencias	[conferencias]	marked
+5647.1	54 32	ce	[de]	marked
+5649.2	15 32 17 02 08 13 18	percins	[Pershing]	marked
+5649.2	17 56 13 31 08 55 16	rendidq	[rendido]	marked
+5649.3	14 15 14 17 26 02 08 14 13 04 46	oporaciones	[operaciones]	marked
+5649.4	73 39 63 26	vlla	[Villa],	marked
+5650.7	06 4? 01 36 04 45 82 66	g{4?}bierno	[gobierno]	marked
+5650.9	08 41 19 04 13 02 36 83 63	intenciol	[intención]	marked
+5650.12	31 36 11	dil	[del]	marked
+5650.16	36 41 19 04 ?? 86 20 15 02 36 66 13	inte{??}rupcion	[interrupción]	marked
+5650.20	02 14 41 18 97 08 31 20 30 36 14 91 26 11 36 18 19	consciduciowalist	[Constitutionalist]	marked
+5650.27	05 20 04 17 28 18	fueras	[fuerzas]	marked
+5650.32	26 12 04 17 08 02 78 13 6?	american{6?}	[americano]	marked
+5650.33	?? 56	{??}e	[de]	marked
+5650.34	02 83 13 46 08 31 56 17 28 40 ?? 87	consideram{??}s	[consideramos]	marked
+5650.44	30 28 17 ?1 20 97 07 14 46	car{?1}uchos	[cartuchos]	marked
+5650.44	16 ?2 04	q{?2}e	[que]	marked
+5650.44	?? 41 71 26 17 32 12 99 65 47 32	{??}ntaremente	[enteramente]	marked
+5650.50	15 69 56 4? ?4 41 88 95 17 26	pre{4?}{?4}ntara	[presentara].	marked
+5650.51	?0 32	{?0}e	[me]	marked
+5650.51	55 08 09 36 09 60 69 99	dijijire	[dirigiré]	marked
+5650.54	98 08 57 60 30 20 11 03 32 87	dificuldes	[dificultades].	marked
+5650.56	?8 14 01 45 99	{?8}obre	[sobre]	marked
+5650.56	?3 48 04 13 26	{?3}uena	[buena]	marked
+5650.56	60 41 ?? 32 65 02 36 14 65	in{??}encion	[intención]	marked
+5650.60	48 ?1	u{?1}	[un]	marked
+5654.3	11 16	lq	[la]	marked
+5654.5	19 32 13 46 03 42	tensdo	[tenido]	marked
+5654.8	26 30 56 15 19 26 27	aceptaz	[aceptar]	marked
+5654.8	02 42 13 03 08 02 36 42 13 18	condicions	[condiciones]	marked
+5654.10	08 13 21 95 18 08 13	invasin	[invasión]	marked
+5654.14	06 ?4 01 08 04 17 41 14 ?8	g{?4}bierno{?8}	[gobiernos]	marked
+5654.15	06 17 ?3 39	gr{?3}l	[Gral.]	marked
+5655.1	40 18 13 31 04	msnde	[mandé]	marked
+5655.2	29 28 39 03 42 40 32 46 14	baldomeso	[Baldomero]	marked
+5655.2	26 39 40 95 03 27	almadz	[Almada]	marked
+5655.4	42 15 32 95 54 60 42 82 99 46	opeaciones	[operaciones]	marked
+5655.5	04 33 43 56 03 36 54 08 42 13	efpedicion	[expedición]	marked
+5656.1	32 66 40 01 17 28 12 36 56 13 88 14	eombramiento	[nombramiento]	marked
+5656.1	?3 32 63	{?3}el	[del]	marked
+5656.1	87 32 49 14 94	sevoz	[señor]	marked
+5656.1	07 48 56 17 47	huert	[Huerta]	marked
+5656.2	15 24 69 28	pyra	[para]	marked
+5656.2	04 18 17 ?5 83	esr{?5}o	estado]	marked
+5656.3	?0	{?0}	#	no-value
+5656.3	07 78 03 36 55 14	hadido	[habido]	marked
+5656.6	95 43 88 36 38 20 55 04 46	aptikudes	[aptitudes]	marked
+5656.7	98 26 69 39 74	darlw	[darle	marked
+5656.7	48 85 78	uqa	una]	marked
+5656.7	64 78 96	mab	[más]	marked
+5656.8	49 32 82 44 26	venqa	[venga]	marked
+5656.8	79 95 07 80 28 45	kahlar	[hablar]	marked
+5656.9	60 82 88 32 17 41 78 54 80 41 26 39 04 87	internaclnales	[internacionales]	marked
+5657.2	20 72	uu	[un]	marked
+5657.5	12 99 40 66 54 28 82 57 20 81	memocanfum	[memorándum],	marked
+5662.1	98 11	dl	[El]	marked
+5662.1	45 56 64 83 18 60 14 65	remosion	[remoción]	marked
+5751.4	60 13 18 63 36 45 78 03 14	inslirado	[inspirado]	marked
+5751.7	02 14 65 30 39 20 54 08 42 82	conclucion	[conclusión]	marked
+5751.7	35 14 69 12 20 80 95 17	hormular	[formular]	marked
+5751.9	60 41 02 83 30 08 32 82 19 56	incociente	[inconsciente]	marked
+5752.1	98 32 01 76	deby	[debía]	marked
+5752.1	32 30	ec	[el]	marked
+5752.2	04 64	em	[el]	marked
+5752.3	60 56 19 60 45 26 03 95	ietirada	[retirada]	marked
+5752.6	43 86 19 32 13 98 36 55 14	prtendido	[pretendido]	marked
+5752.6	85 72 24	quy	[que]	marked
+5752.6	84 80 25 66	plzo	[plazo]	marked
+5752.7	80 41	ln	[lo]	marked
+5752.7	61 20 77 06 41	juzgn	[juzgo]	marked
+5752.7	84 65 17	pnr	[por]	marked
+5764.1	60 41 30 38 31 56 82 71 04	inckdente	[incidente]	marked
+5764.1	40 14 19 46 73 95 69 60 78	motsvaria	[motivaría]	marked
+5764.2	64 28	ma	[la]	marked
+5764.3	89 17	ur	[pro…]	marked
+5764.5	15 48 56 93 63 42	pueylo	[pueblo]	marked
+5764.5	55 32 46 02 66 41 19 99 88 14	desconteto	[descontento]	marked
+5897.1	60 82 18 36 70 19 24	insisty	[insista]	marked
+5897.1	58 41	gn	[en]	marked
+5897.1	58 56 87 04 17 78 39	geseral	[General]	marked
+5897.1	89 04 47 60 45 26 98 28	uetirada	[retirada]	marked
+5897.1	26 40 82 69 60 02 78 82 26 46	amnricanas	[americanas]	marked
+5897.2	67 88 66 30 99 55 28	ptoceda	[proceda]	marked
+5897.2	63	l	el]	marked
+5897.2	12 60 70 81 78	misma	[mismo]	marked
+5897.2	87 99 82 47 0?	sent{0?}	[sentido…]	marked
+5898.3	66 17 31 56 41 18 82 55 83 12 04	ordensndome	[ordenándome]	marked
+5898.5	26 47 42 12 67 78 13 56	atompane	[acompañe]	marked
+5898.10	02 95 11 39 04 99	callee	[Calles]	marked
+5970.1	88 04 41 34 10	tengk	[tengo]	marked
+5970.1	02 42 13 66 30 08 84 36 56 41 19 83	conocipiento	[conocimiento]	marked
+5970.1	56 13 04 64 36 48 14	enemiuo	[enemigo]	marked
+5970.1	95 97 ?8 15 18 11 54 66	ac{?8}pslco	[Acapulco],	marked
+5970.1	95 17 40 28 64 09 65 19 88	armamjntt	[armamento],	marked
+5970.1	67 45 36 70 08 14 82 99 12 42 10	prisionemok	[Prisioneros]	marked
+5970.1	97 19 81 96 28 71 56 87	ctmbates	[combates]	marked
+5970.1	67 12 45 71 86 99 30 59 14 70	pmrtrechos	[pertrechos]	marked
+5970.2	84 32 70 88 17 99 30 35 66 46	pestrechos	[pertrechos]	marked
+5970.3	85 52 99	qye	[que]	marked
+5970.3	88 17 28 65 18 66 86 19 56 18	transortes	[transportes]	marked
+5970.3	58 20 04 86 69 99 17 83	guerrero	[guerreros]	marked
+5970.3	02 95 45 89 78 13 25 28	caruanza	[Carranza]	marked
+5970.3	87 29 63 58 26 82	sblgan	[salgan]	marked
+5970.3	99 70 88 69 60 54 35 28	estricha	[estricta]	marked
+5970.3	49 08 34 80 11 28 13 97 36 26	vigllancia	[vigilancia]	marked
+5785.1	26 02 66 80 15 26 41 94 45 39 82	acolpanzrln	[acompañarle]	marked
+5785.2			[a	added
+5785.2	19 17 94 71 26 69	trztar	tratar]	marked

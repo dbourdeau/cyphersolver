@@ -19,10 +19,10 @@
    "cleartext_in_document": "separate passages",
    "plaintext": {
     "location": [
-     "none"
+     "separate collection"
     ],
-    "source": "none: the Jefferson Papers early-access text (Founders Online, Jefferson/99-01-02-4192) prints the groups as figures with no decipherment",
-    "partial": false
+    "source": "Bowdoin's retained copy of the letter in his letterbook (Bowdoin College, George J. Mitchell Department of Special Collections & Archives, Bowdoin Family Papers, M015.1 vol. 2, pp. 88-92) writes 11 of the 15 code places in clear and keeps the same figures at the other 4 (letterbook.tsv). The Jefferson Papers early-access text (Founders Online, Jefferson/99-01-02-4192) prints the groups as figures with no decipherment.",
+    "partial": true
    },
    "length": {
     "tokens": 53,
@@ -76,9 +76,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "where": "The Jefferson Papers early-access text prints the three groups as figures with no decipherment; no reading of them found. Erving to Madison, 22 June 1807, believes Bowdoin used 'Mr. Monroe's cypher' (targets/erving1807/fo_99-01-02-1802.txt).",
-   "found": "not found",
+   "exists": "in archive",
+   "where": "Bowdoin's own letterbook copy (Bowdoin College M015.1 vol. 2, pp. 88-92) gives the three names in clear at 11 of the 15 places; seen on a library scan of 8 Dec 2026, after the reading, and not used for it. No printed decipherment found: the Jefferson Papers early-access text prints the groups as figures. Erving to Madison, 22 June 1807, believes Bowdoin used 'Mr. Monroe's cypher' (targets/erving1807/fo_99-01-02-1802.txt).",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -123,6 +123,33 @@
    ],
    "what": "Maintainer review: images 0751-0752 read (four more B on 0751, none on 0752) and 0750 checked; check.py rerun; moved from research/ to a target; count 27 read of 30 cipher words (the three Lau[der]dale are holes: the table has der = 828 and Bowdoin did not write it).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Andrew Beling: Bowdoin's retained copy in his letterbook (Bowdoin College M015.1 vol. 2, pp. 88-92), read on a library scan by two AI readers (one blind): at 11 of the 15 code places it has the words in clear, 10 of them at the same place and with the words the key gives (his Lordship 8, Lord Yarmouth 1, Lord Lauderdale 1) and 1 two words earlier in the same sentence, inside a parenthesis the copy revises; at the other 4 it has the same figures. A third AI reader, who had not built the files, read the pages again before seeing letterbook.tsv and agrees. letterbook.tsv, letterbook_check.py.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Maintainer review of PR #1665: letterbook_check.py and check.py rerun (4 places with the same figures, 11 in clear, 10 at the same place; decode unchanged); the count stays 27 read of 30 cipher words (the letterbook writes der in clear but adds no group). The scan was not seen at review. Page updated.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "All 15 occurrences compared with groups.tsv: the 53 numbers agree; the line labels for 0749-0751 were off and were recounted on the LoC images 0749, 0750 and 0751 (0749 B lines 12 and 15; 0750 B 12, C 15-16, B 17, A 21-22; 0751 B 11 and 18) and corrected in groups.tsv, reading.md, decryption.txt, letterbook.tsv and NOTES (issue #2359, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -144,7 +171,8 @@
   },
   "verification": [
    "historical consistency",
-   "matched control"
+   "matched control",
+   "independent clear copy"
   ],
   "provenance": "contributed",
   "credits": [
@@ -165,11 +193,18 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "the State Department's code sheet itself, NARA M97 roll 13 frames 1056-1057 (Weber, WE028)"
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: all 15 occurrences compared (53 numbers agree); line references for 0749-0751 recounted, confirmed on the LoC images by the maintainer pass and corrected; no number or reading changed",
+    "date": "2026-12-15",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2359"
    }
   ],
   "gaps": [
    {
-    "item": "Lau[der]dale, three occurrences (0748 lines 1 and 19, 0750 lines 19-20)",
+    "item": "Lau[der]dale, three occurrences (0748 lines 1 and 19, 0750 lines 21-22)",
     "blocker": "illegible",
     "detail": "Bowdoin's own omission: the table has der = 828 and the cipher has no group for it; nothing can supply it (no blocker type for a writer's omission; as in fersen1677)"
    }

@@ -1,0 +1,17 @@
+# 7070: how each typed group that is not five letters becomes five cells (replay.py, cells()). line = line of the
+# transcription body (comment lines left out). Cells are given as (row, column) of the plaintext rectangle, 0-based, as
+# in cells.tsv. 'needs' = the letters the reading has in those cells. For every group, the other fits that are as good
+# (same number of cells the reading must still correct) are listed; no word counted as read uses a cell where they differ.
+group	line	typed	cells	note
+5	3	toxjun	tojun	six letters typed for five cells; the third letter (x) left out. Cells (20,15), (21,15), (0,24), (1,24), (2,24); needs l o y n n; 3 of 5 cells corrected or supplied in the reading; as good: toxjn, toxun
+16	4	sebnis	sebns	six letters typed for five cells; the fifth letter (i) left out. Cells (9,3), (10,3), (11,3), (12,3), (13,3); needs t a l m s; 4 of 5 cells corrected or supplied in the reading; as good: ebnis, sbnis, sebis, senis
+44	8	ldek	l?dek	four letters typed for five cells; the cell with no letter put second. Cells (17,4), (18,4), (19,4), (20,4), (21,4); needs l e l e k; 2 of 5 cells corrected or supplied in the reading; as good: ld?ek
+48	8	oheniz	ohenz	six letters typed for five cells; the fifth letter (i) left out. Cells (15,11), (16,11), (17,11), (18,11), (19,11); needs o h e m z; 1 of 5 cells corrected or supplied in the reading; as good: oheiz
+51	9	mstrue	mstue	six letters typed for five cells; the fourth letter (r) left out. Cells (8,1), (9,1), (10,1), (11,1), (12,1); needs m s a u e; 1 of 5 cells corrected or supplied in the reading; as good: msrue
+59	10	<52 —>	?????	the operator typed the figures 52 and a dash where a group should stand: a group not received, five cells with no letter. Cells (4,13), (5,13), (6,13), (7,13), (8,13); the reading supplies u u e a l
+66	11	eeeulb	eeeub	six letters typed for five cells; the fifth letter (l) left out. Cells (17,8), (18,8), (19,8), (20,8), (21,8); needs e e e m b; 1 of 5 cells corrected or supplied in the reading; as good: eeelb
+71	11	jednik	jednk	six letters typed for five cells; the fifth letter (i) left out. Cells (20,16), (21,16), (0,2), (1,2), (2,2); needs j t d m k; 2 of 5 cells corrected or supplied in the reading; as good: jedik
+88	13	etud	etu?d	four letters typed for five cells; the cell with no letter put fourth. Cells (17,7), (18,7), (19,7), (20,7), (21,7); needs e t n e l; 3 of 5 cells corrected or supplied in the reading; as good: et?ud, etud?
+89	13	tiellr	tillr	six letters typed for five cells; the third letter (e) left out. Cells (0,18), (1,18), (2,18), (3,18), (4,18); needs t a l l r; 1 of 5 cells corrected or supplied in the reading; as good: tellr
+99	15	xtde	xt?de	four letters typed for five cells; the cell with no letter put third. Cells (6,19), (7,19), (8,19), (9,19), (10,19); needs x t o l e; 2 of 5 cells corrected or supplied in the reading; as good: xtd?e. The x closes "x revalba x", the t ends "szant", the cell with no letter is the o of "tovabbitasat"
+end	16		??	the heading and the close state 572 letters; the groups give 570 cells; the last 2 cells are not on the sheet (the typed text ends with madoz). Cells (20,12), (21,12); the reading supplies p r

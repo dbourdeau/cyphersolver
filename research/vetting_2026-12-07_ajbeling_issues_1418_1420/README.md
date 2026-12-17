@@ -56,7 +56,31 @@ that the glossed letter is "not this row"; in fact the same two rows are glossed
 (Konzepte der Berichte) named in key_check remains unopened. Candidate for a later page, not now: partial reading by
 parallel gloss, no group values.
 
+## Round 37 (10 Dec 2026): catalogue 2567, the open checks of round 20 closed
+
+2567 left the catalogue on 8 Dec 2026 as read from the contemporary decipherment of its duplicate
+(`targets/delagardie1632/`, PR #1489 by minimumnz, review round 23), which settled most of what round 20 left open.
+Checked again here on the Riksarkivet IIIF images (`lbiiif.riksarkivet.se`, reduced full views of 195-198 and two
+full-resolution crops of 196R and one of 197L):
+
+- **"Naboer"** (N36): image 197L, first line, `tt.26.2473.26.80.86.` with the small hand above it: *wåre* over
+  `tt.26` and *Naboer* (or *Naboor*) over `2473.26.80`; the same groups close run R5 of the 26 March letter on 198R
+  ll. 16-17 (where 2473 is broken across the margin as `24.` / `73.`). As the contributor reported.
+- **The recruiting sequences** (N36): image 195R (14 March), `3388.3328.D.C.XXVI.3927, 1103.3328.164.rr.3959.3930½`
+  with the gloss *tractera 1626 till foot*, *ett tusend ... tiugu till häst* above; image 197R (26 March), lines 11-12,
+  `1103.3328.164.rr. 3959.3930½. och 3388.3328. D.C.XXVI.3927.`: the same two sequences in the other order, as the
+  contributor reported.
+- **Group by group** (N37): the gloss on 196R can be aligned with both rows group by group, and was, in
+  `targets/delagardie1632/key.tsv`. `align196.py` writes `alignment_image196.tsv` from that key and the 26 March
+  transcription: all 20 groups of the first row and all 23 of the second have a value (two-digit letter codes,
+  nulls 84-99, the signs `0` att, `rr` och, `ll` intet, `Ll` hans, `dg` till, and the nomenclator 229 an, 2106
+  Konungen i Danmark, 2837 protection, 3185 sigh, 1420 wänskap, 3506 at förlåta), under the gloss words *att Konungen
+  i Danmark sigh antager / Stades protection och* and *intet myckit hafwer sigh hans wänskap till at förlåta*, which
+  are legible on the crop. So the round-20 sentence "no individual number has a value" no longer holds.
+- Not changed: `catalogue_corrections.json` is kept as the record of round 20 (2567 is no longer a catalogue entry).
+
 ## Files
 
 - `catalogue_corrections.json`: proposed field changes for 3763, 3811, 2567.
 - `replay.py`: the two sign tables.
+- `align196.py`, `alignment_image196.tsv`: round 37, the two number rows of 2567 group by group (from `targets/delagardie1632/key.tsv`).

@@ -7,7 +7,8 @@ With the key table:   python3 verify.py --key R5075.tsv [--lexicon fr_words.json
   - decodes every settled page with the cancel rule and compares with decode/<page>.txt;
   - reruns the ground-truth tests against the period clears (1,000 shuffled keys, seed 1717);
   - with a lexicon (JSON list of French words), reruns the language tests too.
-The key table is NOT in this folder (DECODE record R5075, HStA Dresden 10026 Loc. 03233/02 ca. f. 135). Its format:
+The key table is keys/R5075_key.tsv (our transcription of DECODE record R5075, HStA Dresden 10026 Loc. 03233/02 ca.
+f. 135; included 11 Dec 2026). Its format:
 tab-separated `number<TAB>form<TAB>value`, form = plain or struck, value = a letter (a, b, ... ch, st) or a name in
 square brackets; lines starting with '#' or 'number' are skipped.
 """
@@ -143,7 +144,7 @@ def main():
         na = sum(len(r['numbers'].split()) for r in a)
         print(f'  {p}: {na} groups, settled file {"reproduced" if got == want else "DIFFERS"}')
     if '--key' not in args:
-        print('No --key given: decodes and scores need the R5075 table (see the docstring).'); return
+        print('No --key given: decodes and scores need the R5075 table: python3 verify.py --key keys/R5075_key.tsv'); return
     plain, struck = load_key(args[args.index('--key') + 1])
     for p in PAGES:
         lines = []

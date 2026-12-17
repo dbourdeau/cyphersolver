@@ -1,0 +1,33 @@
+# PRIOR ART v1.0, Bonde sister volumes (RA Allmanna Fredskongresser vol 31), bare letters V31-01 and V31-02. Checked 10 Dec 2026 (UTC ~12:35-12:45) by an AI agent; quotations under 15 words.
+
+## Bare letters in scope
+- V31-01: Carl Bonde, Paris 28 Jul/7 Aug 1676, to Bengt Oxenstierna (Nijmegen); 4 cipher lines, 81 figures; PDF vol_31_01 p.1. [measured]
+- V31-02: 'Memorial', signed C. Bonde, K. Lillieroot, c. Aug 1676 (date not yet read), PDF vol_31_01 pp.3-8; c. 6 pages of cipher. [measured; date unverified]
+- Partly glossed letters (b031, b090, b108 of vol_31_02) are NOT treated as bare held-out text here.
+
+## Searches
+| # | source | query / route | date | result |
+|---|---|---|---|---|
+| 1 | Cyphersolver repo (github.com/dbourdeau/cyphersolver), shallow sparse clone, HEAD 1aab54f0815204fb03fb5ffa449fc95a5bb0f213 (10 Dec 2026 06:44 UTC) | GitHub code search 'Fredskongresser' (0 hits), 'Lillieroot', 'Oxenstierna', 'R0003797', 'Allmänna'; read targets/bonde1676/NOTES.md | 10 Dec 2026 | No target or lead for Allmanna Fredskongresser vol 31 or Bonde's letters to Oxenstierna. bonde1676 NOTES l.168: "The sister volumes are not digitised (b130)". targets/bonde1676/contributor_kvant (another contributor) works on R0003797 only (plan_locked.md, 5 Dec 2026). [sourced] |
+| 2 | Web (DECODE / HistoCrypt / general) | "Bonde" "Lillieroot" 1676 memorial chiffer Oxenstierna Nijmegen deciphered; DECODE cipher database Carl Bonde 1676 Paris Swedish envoy cipher Riksarkivet | 10 Dec 2026 | No hit on these letters. Hits only unrelated (Heusner 1637 to Axel Oxenstierna, Tartu thesis; HistoCrypt papers generally). DECODE record pages not opened one by one (no Bonde record known: upstream plan_locked.md says "DECODE: Inga poster för Carl Bonde 1674–78"). [sourced] |
+| 3 | Wimarson, Sveriges krig i Tyskland 1675-1679, I-III | NOT re-read this run (KB OCR not on disk). Earlier upstream enumeration (despatches/PRIOR_ART.md, b104/b120/b124) found II p.176 n.3 "Bonde och Lillieroot till K. M:t 15/25 Juli, 12/22 Aug." and II p.305 n.1 "Härom flera depescher från Bonde och Lillieroot under Augusti månad 1676". | earlier, 12 Nov 2026 | Wimarson paraphrases the envoys' Aug 1676 negotiations (subsidies; peace terms) from despatches to the King. Letters to Oxenstierna in Allm. Fredskongresser not cited in that enumeration (only 'K. M:t' despatches listed); this run did not verify. [sourced via upstream file; unverified this run] |
+| 4 | Höjer 1875; Trolle-Bonde, Anteckningar om Bondesläkten D.1 (1910); Grauers 1926; AAE Corr. pol. Suède; printed Oxenstierna correspondence | not checked (paper/offline; HathiTrust/Google Books need Malcolm's browser) | - | needed, not tried |
+
+## Verdict (V31-01 and V31-02)
+**RISK on content** for the substance: Wimarson II pp.176 and 305 summarise the envoys' Aug 1676 talks from their despatches to the King, and these Oxenstierna letters of the same weeks are likely to repeat that matter. **No decipherment of these two cipher texts found** in Cyphersolver, DECODE or the web as far as checked. Not checked: Höjer 1875, Trolle-Bonde 1910, Grauers 1926, AAE, Wimarson re-read for 'Oxenstierna' citations. Priority of a reading of these ciphertexts: not contradicted, not established.
+
+Phrases for Malcolm's prior-art sheet (browser): HathiTrust/Google Books full text: "Bonde" "Lillieroot" "Memorial" 1676; "Bonde till B. Oxenstierna" 1676; Wimarson vol II register entry "Oxenstierna, Bengt" for Aug 1676 citations.
+
+## v1.1 addendum (10 Dec 2026, ~12:41 UTC): V31-02 is a COPY of a GLOSSED despatch
+- V31-02 (vol_31_01 pp.3-8) is headed 'Copia' / 'Stoormechtigste' and opens "Wåsom här ganska bedröflige tijender äro inkombne om E.K.M:ts fienders progresser". [measured]
+- The original is in Riksarkivet R0003797 (Diplomatica Gallica vol 54), images 262R onward: same opening words, same figures ("134.170.57.99.83.45.37.29.27.24.51.35.168..." on both), WITH an interlinear chancery decipherment. Fetched by plain GET: https://lbiiif.riksarkivet.se/arkis!R0003797_00262/full/2000,/0/default.jpg at 2026-12-10T12:40:54Z (HTTP 200); 262-277 at 500 px at 12:40:34Z. [measured]
+- The same images (265L/R, 267L) are used as training/held-out gloss by another contributor (targets/bonde1676/contributor_kvant/plan_locked.md, 5 Dec 2026). [sourced]
+- **Verdict V31-02: NOT a bare held-out text; a contemporary decipherment exists (RISK, decipherment exists) - not a reading candidate.** Use: an independent check of KEY_v10 against the chancery gloss of 262R ff. (comparison only, never a first reading).
+- V31-01 figures: no 4-figure run of it occurs in the upstream bonde1676 transcriptions (grep of '135 160 25', '29 69 33 117', '105 98 42 121', '126 51 74 159': 0 hits). Verdict V31-01 unchanged: RISK on content (Wimarson), no decipherment found.
+
+## v1.2 addendum (10 Dec 2026 ~12:47 UTC): CONTEMPORARY DECIPHERMENT of the upstream bonde1676 French memorial (6/16 Oct 1676) found in vol 31
+- vol 31 (file vol_31_01) pp.69-76 (V31-18) = a copy of Bonde and Lillieroot's French memorial to Louis XIV 'Sire, Dans l'estat où sont les affaires de Suede ...', the text read in Cyphersolver targets/bonde1676 (R0003797 321R-326R, held-out for KEY_v3, PR #453). [measured]
+- The figures are the same: vol 31 p.69 has "...151.101.79.81.58.97.121.73 pour 23.124.37.79.85.62 / 69.164.81.27.119.159.48.90.23.164.106.79.119.58.69.37.101.97.28..." = upstream transcriptions/f306r_321R.txt R3-R4. [measured]
+- vol 31 p.69 carries an interlinear contemporary French decipherment, e.g. over the figures: "estre plus capables de poursuivre cette victoire et" and "sa Majesté sera bientost en estat par le moyen de ce secours". Crop: evidence_a069_crop.jpg (PDF page 69 at 100 dpi, rows 58-72% of height; local render; source PDF sha256 d079c8d9...3ad3). [measured]
+- Consequence for upstream bonde1676: a contemporary decipherment of the memorial exists in the sister volume (verdict word: RISK, decipherment exists, for any 'first reading' wording). It also gives an independent check of the published reading (compare gloss vs upstream reading, per line). Not done here: the main session decides; NOTE Dan's rule: log and answer by follow-up PR.
+- Also seen (not yet compared): Diplomatica Gallica vol 55 part 02 holds duplicates ('Dupl.') of the envoys' 1676 despatches and French memorials (e.g. p.18 'Dupl. 5/15 Aug 1676', 'Les Envoyés de Suede ont eu l'honneur de representer au Roy...'), many with interlinear glosses (pp.10-23, 54-56) and some apparently bare (pp.24-28, 33, 36-38). These may hold contemporary decipherments of other upstream bonde1676 despatches (12/22 Aug, 6/16 and 13/23 Oct 1676). [measured, gloss status per page unverified]

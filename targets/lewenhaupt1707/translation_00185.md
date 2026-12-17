@@ -1,0 +1,7 @@
+# English Translation: R0000913_00185 (Pre-Registered Holdout Spread, Riga, 7 April 1707 — 00185L–R)
+
+... shall [do/be].
+
+5. Thus it happens that if I am to succeed in certain matters [682: shall/will], I must [442: also] pledge my own modest [498: credit], just as I have now had to contract with several burghers here for once again outfitting the completely stripped (*dis[mo]ndirten*) Åbo County Regiment (*Åbolehnschen Regiments*), and even sign over my own meager property (*Ar[mo]uth*) to them—which nevertheless will [682: avail] very little, since all the remaining regiments likewise require new clothing (*Beklei[du]ngen*).
+
+6. Concerning Field [561: Hetman / Marshal] Sa[170: pie]ha and [632: Prince] Wiśniowiecki: the former is presently preparing to march with his troops from Tilsit into Samogitia (*Samoiten*), whereby the already scarce subsistence (*Subsisten[ce]*) is diminished still further; the [632: Prince], however, has sent [609: to me] Your Royal Majesty's [469: letter/diploma?] regarding the settlement reached with the Sa[170: pie]ha house, and has received from [609: me] the reply that he must now declare himself publicly (*[pu]bli[ce]*) without delay and, as proof (*Bezeu[gu]ng*) of his loyalty, strike against the Muscovites like Śmigielski (*Smiegielski*), whereupon he would be assisted by [609: me] in the best possible way, insofar as can be done without prejudice to Your Royal Majesty's interest. This is therefore (*al[so]*) what I [have to report] to Your Royal Majesty ...

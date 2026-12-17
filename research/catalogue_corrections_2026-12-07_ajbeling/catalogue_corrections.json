@@ -97,19 +97,25 @@
  },
  {
   "id": 7109,
-  "what": "Moras to Pérou, 15 May 1758: the catalogue's sample lines decode with the 1774–75 key of targets/sartine1775, so the code is probably the same. Issue #1619 and PR #1614 by ajbeling (Andrew Beling, with AI agents).",
+  "what": "Moras to Pérou, 15 May 1758: the cipher (702 groups in four runs, ff. 75r-76r, 76v-77r, 77r-77v, 78r-78v; the letter begins on f. 73r) is transcribed and is in the code of targets/sartine1775: the merged key passed a registered, time-stamped held-out test on it (S = 0.216 against 0.20; best of 1,000 shuffles 0.138). Worked in targets/sartine1775 (in progress). Issue #1619, PRs #1614 and #1684 by ajbeling (Andrew Beling, with AI agents).",
   "fields": {
-   "verify": "Transcribe the runs on ff. 75r–78v and decode them with targets/sartine1775/key/key.tsv. With that key the sample `79 589 29 12 638 664` gives “pour la venir et je vous” (pour l'avenir, et je vous), and the f. 75v line `610 196 222 287 615 277 294 178 222 294` gives “s possible de ru[615]ture ou de re…” (… possible de rupture ou de re…, 615 unvalued) (checked at review); only these lines were tried."
+   "title": "Marquis de Moras to consul Pérou, instructions in cipher on Algerine claims (in the code of 1774-75)",
+   "folio_note": "Archives diplomatiques, Nantes, Consulat de France à Alger, 22PO/A/4, ff. 73r–78v (file described through f. 84); received duplicate (\"Duplicata\"). Cipher in four runs: ff. 75r–76r, 76v–77r, 77r–77v and 78r–78v, 702 groups; lines 2-7 of f. 75r too faded on the online scan. In the code of Sartine's letters of 1774-75 (targets/sartine1775, transcription and held-out test of 10 Dec 2026).",
+   "status": "Transcribed and decoded with the key of targets/sartine1775 (in progress, PR #1684); no period decipherment.",
+   "verify": "targets/sartine1775/transcriptions/1758_cipher_settled.txt and reading_1758.md."
   },
-  "seen": "Round 31: the decodes were checked against key.tsv at review; the leaves were not opened."
+  "seen": "Round 33 (10 Dec 2026): the transcription, the frozen test and reading_1758.md read in the repository; the held-out RFC 3161 stamp checked; the leaves were not opened (the archive's viewer is not reachable from the review session)."
  },
  {
   "id": 7110,
-  "what": "Massias to Pérou, 12 June 1758: the catalogue's sample lines decode with the 1774–75 key of targets/sartine1775, so the code is probably the same. Issue #1619 and PR #1614 by ajbeling (Andrew Beling, with AI agents).",
+  "what": "Massiac (not \"Massias\") to Pérou, 12 June 1758: signed on f. 91r by Claude-Louis d'Espinchal, marquis de Massiac, secretary of state for the Marine from the end of May 1758 (Plantet vol. 2 pp. 241-242 prints his letter to the Dey of 5 June 1758 announcing his appointment). The 35 cipher groups are in the code of targets/sartine1775 and were part of its held-out test. Issue #1619, PRs #1614 and #1684 by ajbeling (Andrew Beling, with AI agents).",
   "fields": {
-   "verify": "Transcribe the run on f. 91r and decode it with targets/sartine1775/key/key.tsv. With that key `638 666 530 415 563 503 222 565` gives “je ser[530] bien ai se de [565]” (je serai bien aise de …) and `414 387 165 451 110 536 594 393` gives “l peu pre sion que peut avoi fait” (the start unclear; “… que peut avoir fait”); only these lines were tried."
+   "title": "Massiac to consul Pérou, the cipher postscript to the Algiers dispatch (in the code of 1774-75)",
+   "correspondents": "Claude-Louis d'Espinchal, marquis de Massiac, French secretary of state for the Marine, to Pérou, French consul at Algiers",
+   "status": "Transcribed (35 groups) and decoded with the key of targets/sartine1775 (in progress, PR #1684); no period decipherment.",
+   "verify": "targets/sartine1775/transcriptions/1758_cipher_settled.txt and reading_1758.md."
   },
-  "seen": "Round 31: the decodes were checked against key.tsv at review (387 = peu is an inferred value, 530 and 565 have none); the leaf was not opened."
+  "seen": "Round 33 (10 Dec 2026): the transcription and reading_1758.md read in the repository; the signature reading and Plantet are the contributor's; the leaf was not opened."
  },
  {
   "id": 7142,

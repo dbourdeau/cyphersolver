@@ -109,7 +109,8 @@ used. The clear of the held-out numbers lies in the middle of the gloss (about G
 - gloss/113R_G19-G33_subagents.tsv: G19-G33, read by Opus sub-agents (two passes and an arbiter); many words doubtful.
 - gloss/114L_lines1-5_gloss.tsv: the gloss of 114 left lines 1-5, two passes; many words unread.
 - readings/113R_gloss_G01-G20.md and translations/113R_gloss_G01-G20_en.md: G01-G20 normalised into sentences and
-  translated, with each hole explained. 16 of 161 words are holes (read share 0.90 by research/reading_audit/v2_score.py).
+  translated, with each hole explained. 16 of 161 words are holes (read share 0.90 by research/reading_audit/v2_score.py; 15 of 160, 0.906, after the
+  G16-G18 correction of 17 Dec 2026).
 
 ## The draft key
 
@@ -194,6 +195,7 @@ found. The reading is the chancery's own decipherment of the time, so this is no
 - Brice Dudout: identification of the second code and of the letter, transcriptions, gloss reading and draft key,
   with Claude agents (Opus 5.5 for transcription, checks and key; Fable 5.2 for the gloss of G01-G20).
 - Viktor Kvant (issue #1311, with AI agents): the System 2 table (103 values), an independent transcription of 114 left and its decipherment; found as a shifted sibling of the main Bonde grid.
+- Malcolm McBratney (`mmcbratney`, issue #453): KEY_v10 of the main Bonde table, used through a code remapping on 113 right L19-L33 (14 Dec 2026, below).
 
 ## A second key for the whole code, from issue #1311 (Viktor Kvant, 5 Dec 2026)
 
@@ -248,9 +250,30 @@ from the same pages, so the agreement is partly shared ground, and it does not c
 part), the 70-of-128 sure-word count, or the read share.
 
 He also states that he holds a transcription of 113 right L19-L33 (301 groups, two blind passes and an arbiter), frozen on
-14 Nov 2026 as his held-out portion and never decoded, and offers to add it to the target. It has not been received here.
+14 Nov 2026 as his held-out portion and never decoded, and offers to add it to the target. It came the same day as PR #1432
+(merged with this PR; see "Held-out test of PR #1432: merged" below).
 If it is added it gives the held-out test this target lacks (see Remaining gaps) and should be decoded once with the
 System 2 table, unchanged, before anyone looks at the result against the gloss. `docs/` has no page for this target.
+
+## 113 right L19-L33: transcription, one held-out test of the System 2 table, and a word reading (Brice Dudout, 7 Dec 2026)
+
+Brice Dudout (`bdudout`, with Claude agents) added the transcription offered on #1311: the 301 numbers of 113 right
+L19-L33 (`transcriptions/113R_L19-L33_final.tsv`, two blind passes and an arbiter, 14 Nov 2026; its SHA-256 d428dfd3...e391
+was already published in `protocol/PREREG-CODE246-ADDENDUM-1.md`). Before any decoding, a held-out test was frozen with
+`tools/holdout` (`verification/PREREG_v1.md`, `PROTOCOL_v1.json`, manifest 34d863a4...), the freeze commit pushed to the fork,
+and the test run once: Viktor Kvant's System 2 table, unchanged, against the period gloss of the same passage (G10 word 4
+to G19 word 3), char metric. Score **0.748**; best of 200 shuffled controls 0.289, z 12.19, none at or above. **Not
+validated** at the 0.85 bar; a clear signal over the controls, in line with the prognosis written before (0.55-0.80).
+The passage is now burnt for tests. The credit for the table is Viktor Kvant's.
+
+The decode, cut into the 71 words of the clear (`readings/113R_L19-L33_cipher_sys2.md`), gives 32 sure words (cipher and
+gloss agree), 32 probable, 2 restored, 5 unresolved: 0.451, read in part. Where the two differed the gloss was looked at
+again on the image. The cipher and the image agree on **"så olyckelig att uthslutas"**, **"andra thes undersåtare"** and
+**"af thet ähr wäl sant"** in G16-G18, where the gloss reading on main has "så obilligt att utheslutet", "m#nistrar##" and
+"att the# ör wäl fant"; so the letter speaks of the grace "all his other subjects" can boast of, not "the other ministers".
+The gloss files and the first text summary were left for the maintainers to rule; they were corrected on 17 Dec 2026 (below). Observations on the
+table from this passage (not a test): 161 = å in four words (System 2 has i; the draft key å), 34 reads a five times and v
+twice, 212 = gg once, and 101 g, 125 h, 142 t, 96 c, 165 ä fill codes the table lacks.
 
 ## Round 31 (9 Dec 2026): measure only
 
@@ -262,6 +285,60 @@ transcription or Brice Dudout's frozen copy, the cells 161-169 and 212-246) are 
 No escalation step was closed in this round. Status stays **in progress**; the "read in part" in the state line
 above describes the reading so far, not a class.
 
+## Held-out test of PR #1432: merged (Brice Dudout, 7 and 14 Dec 2026; landed 17 Dec 2026)
+
+A note of 10 Dec 2026 recorded here the figures of PR #1432 while it was open, from the PR description and the
+maintainer's comment. The PR is now merged, so its files and its reading are in this folder: the transcription, the
+frozen test and the 7 Dec word reading are described in the section dated 7 Dec 2026 above, and the KEY_v10 second
+measurement and the updated reading (36 sure of 71 words) in the section dated 14 Dec 2026 below.
+
+- **Order of the freeze.** The PR was held because a rebase would rewrite the freeze commit 42a3e20f, and
+  `tools/holdout/check.py` reads the order of manifest and result from git. It was landed by merge, not rebase, so the
+  freeze commit is kept and check.py passes on git order alone ("order shown by git: manifest 42a3e20f5f before result
+  7d54d10821"). As further proof, the fork's GitHub activity log shows the branch created at 42a3e20f at
+  2026-12-07T08:21:11Z, 19 seconds before the `measured_at` of the result (08:21:30Z); no RFC 3161 token was needed.
+- **Result (one run).** Character score **0.748**; best of 200 shuffled controls 0.289 (z 12.19). **Not validated** at
+  the preregistered 0.85 bar. The passage is burnt for tests; the KEY_v10 decode of 14 Dec (0.7233) is a second
+  measurement on it, not a test.
+- **Reviewed on landing.** The 14 Dec reading was reviewed for the maintainers (grade B, `outcome.texts` in
+  `profile.json`): the word counts were recounted from the line table, and the gloss corrections of G16-G18 (`så olyckelig
+  att uthslutas`, `alla andra thes undersåtare`, `af thet är wäl sant`) were checked on the full-size image.
+
+What this changes: System 2 has one held-out test, below its bar, and the cipher of 113 right L19-L33 is read in part
+(0.507 sure). The gloss reading and its translation (`readings/113R_gloss_G01-G20.md`, `translations/113R_gloss_G01-G20_en.md`) and
+the first text summary were corrected on 17 Dec 2026 from the full-size image: G16-G18 now read `så olyckelig att
+uthslutas`, `alla andra thes undersåtare` and `af thet är wäl sant`, and the letter speaks of the royal grace that all
+the King's other subjects can boast of, not the other ministers. `ministrer [...]` (two words, one hole) became
+`undersåtare` (one word read), so G01-G20 is 145 of 160 words (0.906, was 145 of 161). The Fable transcription
+(`gloss/113R_G01-G20_fable.tsv`) and the frozen reference (`verification/reference_v1.txt`) keep their first reading.
+
+## KEY_v10, remapped, on 113 right L19-L33: a second measurement and the reading updated (Brice Dudout, 14 Dec 2026)
+
+Brice Dudout (`bdudout`, with Claude agents) decoded the burnt passage a second time with Malcolm McBratney's KEY_v10 of
+the main Bonde table (`targets/bonde1676/despatches/keys/KEY_v10.tsv`, md5 f780c0f3, frozen 12 Nov 2026 by the
+contributor's record), unchanged in its file. Applied directly it agrees with nothing here. Read through a remapping
+fixed on the training key only (9-32 +10, 33-160 +9, w written v, and a 161-169 rule fitted onto KEY_v10's three vowels
+å ä ö), it agrees, outside the fitted vowel block, with the training key on 90 of 103 shared codes and with System 2 on
+85 of 89. The offsets were chosen on the same training key, so these figures describe the fit; they are not a test.
+The +10/+9 relation is the one Viktor Kvant found between his two systems. Both tables come from one family of Bonde
+tables, so this is a second derivation, not an independent confirmation. KEY_v10's own values at 161, 164, 165, 166 and
+167 are those of System 2 (i, s, n, h, e): the å/ä/ö of the remapped key there come from the fitted rule, not from KEY_v10.
+
+One run, plan hashed before (`verification/v10_second_measure/`): char **0.7233** against the same reference (0.6824 post
+hoc without the fitted vowel rule), best of 1000 shuffled controls 0.2799, z 13.7, none at or above. **Not validated** at
+0.85; System 2 scored 0.748. This is a **second measurement on a passage burnt on 7 Dec**, made, and its remapping
+written, by readers who knew that result and the passage; it is not a held-out test, and its result file
+(`SECOND_MEASURE_keyv10.json`) is kept outside the `tools/holdout` convention. Its order (plan before result) rests on
+the contributor's record only. `replay_v10.py` replays the key, the remapping and the score from repository files.
+
+The word reading (`readings/113R_L19-L33_cipher_sys2.md`) now lets KEY_v10, through the +10/+9 shift only, fill the
+cells where System 2 has no value (more lenient than the 7 Dec rule, System 2 alone): **36 sure, 29 probable,
+1 restored, 5 unresolved of 71 words (0.507)**, against 32/32/2/5 (0.451). Four words change class: tillfyllest (85 y)
+and the (142 t), from KEY_v10 context values (tier F), väl (21 l) and spara (48 p), from its gloss values (tier A).
+hvadh (125 h, a tier-Q value) and så, nåde, än (161 å, 165 ä, from the fitted rule only) are left probable. KEY_v10 also
+gives "icke måste" in L27-L28, where our gloss reading has "inte muste"; left probable until the gloss is looked at again.
+KEY_v10 has no value for the doubled-letter codes 212-246, where System 2's ll and tt hold. Still read in part.
+
 ## Escalation
 
 - [ ] siblings: not done for this code; the neighbouring leaves 107-112 were looked at under `bonde1676` (see its Escalation), and
@@ -269,11 +346,13 @@ above describes the reading so far, not a class.
 - [x] clear-pages: the chancery's ink gloss on 113 right and 114 left is the period decipherment and was used as the source
   of the draft key and of the reading of the first half.
 - [x] known-keys: Viktor Kvant's System 2 table applied to two independent transcriptions of 114 left (5 Dec 2026), and
-  compared with the draft key by Brice Dudout and here (7 Dec 2026, above). No other key of this code is known.
+  compared with the draft key by Brice Dudout and here (7 Dec 2026, above); Malcolm McBratney's KEY_v10 of the main
+  Bonde table, through a code remapping, on 113 right L19-L33 (14 Dec 2026, above). No other key of this code is known.
 - [ ] print: not searched for this code beyond what was searched for `bonde1676` (Prior art above).
 - [ ] key-rebuild: the draft key was rebuilt from the gloss (resubstitution 0.66, stuck); no rebuild from the System 2 table
   and the gloss together was made here.
-- [ ] retry: 113 right L19-L33 not transcribed here; the System 2 table has had no held-out test of our own.
+- [x] retry: 113 right L19-L33 transcribed and used for one held-out test of the System 2 table (7 Dec 2026: 0.748, not validated at 0.85),
+  then decoded again with KEY_v10, remapped (14 Dec 2026: 0.723 on the burnt passage, not a test).
 
 ## Remaining gaps
 
@@ -282,8 +361,12 @@ above describes the reading so far, not a class.
 - The scattered holes of G01-G20 (listed in the reading); no outside blocker is claimed.
 - The draft key is untested; 113 right L19-L33 are kept aside for one test. Resubstitution is stuck near 0.66 with
   the present gloss reading (Fable's key included); a better reading of G21-G33 would help more than a new key. No outside
-  blocker: Brice Dudout has offered a transcription of 113R L19-L33 (issue #1311, 7 Dec 2026), not yet received.
+  blocker: Brice Dudout's transcription of 113R L19-L33 and his held-out test of System 2 on it (0.748, best control 0.289,
+  not validated at 0.85) are in open PR #1432, not merged; workable.
 - The block table and the doubled-letter cells (Fable's hypotheses) are unchecked against new text; the System 2 table and
-  the 7 Dec 2026 cross-check favour System 2's ll, nn, tt at 216, 224, 246.
+  the 7 Dec 2026 cross-check favour System 2's ll, nn, tt at 216, 224, 246. KEY_v10 has no value for them. A key merging
+  KEY_v10 with System 2's doubled letters would need a passage not yet decoded; none is left in this letter.
+- 113 right L19-L33: 36 of 71 words sure with System 2 and KEY_v10 (14 Dec 2026); icke and måste (L27-L28) wait for a new
+  look at the gloss on the image; workable.
 - The recipient (Hoghusen?) is open. The gloss date is probably 18, not settled (the cipher's 18/28 dates the letter; see The date).
-- 114 left L01-L07 and the unsure cells of the System 2 table (161-169, 212-246) - blocker: no-key-material; 17 holes in the 128-word reading; 113 right L19-L33 not yet transcribed, so the table has no held-out test of our own
+- 114 left L01-L07 and the unsure cells of the System 2 table (161-169, 212-246) - blocker: no-key-material; 17 holes in the 128-word reading; the one held-out test of the table (113 right L19-L33, PR #1432, not merged) gave 0.748, below the 0.85 bar

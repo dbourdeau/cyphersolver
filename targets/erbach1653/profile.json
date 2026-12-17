@@ -278,6 +278,15 @@
    "kind": "control",
    "what": "Key replay added (replay.py, docs/_replay.py): key.txt applied with decode.py's rule to ct_003.txt, ct_004.txt and ct_006.txt, against reading_004.md and reading_003_006.md, each letter as one run; clear text left out on both sides, [X] blots holes, the reading's ⟨x⟩ slip marks taken as marked. Pairs: 589 of 610 give the reading's letter, 19 marked, 2 under blots. Words of the reading in the cipher passages: 70 of 99 the key's output (70.7%), 21 marked, 8 unread. Seven words differed with no mark: two ⟨x⟩ marks beside the slip they meant (consci⟨e⟩n⟨t⟩iam, consi⟨l⟩iis), mutatio⟨n⟩es with the e unmarked, the slip rt for et, and soll, subditorum, befahren carrying a letter no pair gives. Marks widened to con⟨s⟩ci⟨ent⟩iam, cons⟨il⟩iis, mutatio⟨ne⟩s and added as ⟨e⟩t, so[ll], subditoru[m], befa[h]ren, with a note in each reading file; no letter changed. Now every difference is marked (replay: reproduces). The key was rebuilt from this text, so this is a consistency check.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "3,5 for 7,5 (a.2 pair 9; key.txt gives mutationes) and 5,3 for 5,2 (b.1 pair 1; bonorum) proposed, not checked on the film; the doubtful pair of No. 2 counted as the twelfth from ct_006.txt and the gap line corrected from pair 11 to 12; transcriptions unchanged (issue #2366, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -420,6 +429,13 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "Latin outline of letter 004 on a slip filmed beside it, used as the crib"
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: 39 pairs compared; 3,5 for 7,5 (a.2, giving mutationes), 5,3 for 5,2 (b.1, giving bonorum) and the doubtful pair of No. 2 as the twelfth proposed; the pair count was reproduced from ct_006.txt; not checked on the film; transcriptions unchanged",
+    "date": "2026-12-15",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2366"
    }
   ]
  }

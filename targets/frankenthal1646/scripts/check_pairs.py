@@ -81,4 +81,14 @@ for r in rows(ROOT / 'heldout_25069.tsv'):
         diff.append(f'{lid} {got!r} vs gloss {gloss!r}')
 print(f'held-out 25069: {same + len(diff)} words, {same} letter for letter with the gloss; differ: '
       f'{"; ".join(diff) if diff else "none"}; code groups: {"; ".join(code)}')
+# Later manuscript comparisons use the original frozen values.
+for r in rows(ROOT / 'glosses_followup.tsv'):
+    if r[0] == 'frame':
+        continue
+    frame, crop, signs, expected, evidence = r
+    got, _ = dec(signs, key)
+    print(f'{frame} crop {crop}: {got} ({evidence})')
+    if got != expected:
+        print(f'FAIL: expected {expected}')
+        ok = False
 sys.exit(0 if ok else 1)

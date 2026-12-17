@@ -1,0 +1,1 @@
+*(Nesta consideraçam bom fora que V.S.)* fisera *(conhecer q)* [166] *(nada)* [?dezeia] *(mais que)* a uniam *(com)* a rainha *(mas que he necessario salir com)* honrado partido em [?que] *(por hora)* esta *(com)* [170].

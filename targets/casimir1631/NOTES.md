@@ -121,24 +121,54 @@ Files: `contributor_kvant/r31_2026-12-09/` (`casimir_5mar1632_parallel_proof.md`
   00166R-00168R gives every code's letters from a text of the time (key recovered from adjacent plaintext), and a marked
   reading of the five letters with that table could then be counted.
 
+## Round 37 (10 Dec 2026): group table from the whole 5 March alignment, coverage of the five letters, R0002222 paged (issue #1574, item N9)
+
+Files: `round37/group_table.py` (own code), `round37/group_table_0305.tsv`, `round37/coverage_five_letters.tsv`.
+
+- **Group table.** From the whole alignment file of the 5 March 1632 pair (`alignment_0305_original_doublet.tsv`: the bare
+  original 00163-00164 against the glossed Doublet 00166-00168, 230 aligned entries), every aligned word whose original has as
+  many letter groups as the Doublet word has letters (76 words; 46 unequal or with an unread group left out) gives one letter
+  per group. 23 letter groups get values, with counts: e.g. 36 e:45 u:3 i:2 ..., 30 i:16 r:13 ..., 32 t:11 o:7, 50 a:12 d:7,
+  55 s:12 l:6, 27 h:12 a:6, 73 e:23 m:3, 64 n:25. The two-and-three-letter groups of K4 and of Kvant's frozen table come
+  out again from a count that takes no choice; the single stray letters in some rows (27 n, t, u ...) are misalignments
+  of the equal-length rule, not values. 60 word codes are met in the alignment with their gloss or Doublet decode (227
+  assistentz, 543 Frankreich, 1244 Schweden ...). Numbers 13, 33, 34, 48, 56, 63, 94, 95 do not occur in it, and the German
+  text gives no French letters (c 4 times, p 4, no f, q, x; v folded with u).
+- **The five letters against it** (his transcriptions; a cipher word is a run of groups between clear text, so it can
+  hold more than one plaintext word). Most letter groups have a value (5436 250 of 255, 5437 815 of 835, 5392 225 of 227,
+  5348 334 of 346, 5349 49 of 49); the missing ones are 34, 48, 63, 94, 95 and groups he marks unread. What stops a count is
+  the word codes and the polyphony. Cipher words touched by a group with no value or by a word code the alignment does
+  not give: 5436 24 of 74, 5437 45 of 182, 5392 16 of 56, 5348 39 of 101, 5349 2 of 14. So even if every polyphonic choice
+  were right, the strict count is at most 50 of 74 (68%), 137 of 182 (75%), 40 of 56 (71%), 62 of 101 (61%) and 12 of 14.
+  **Key insufficient** for a count by the read bar: no marked reading of the five letters was made, because with
+  a third to a quarter of their words on codes no gloss gives, any reading would rest on sense alone; and every word in a
+  polyphonic group is a choice that the held-out test (0.738) did not support.
+- **R0002222 paged** (all 227 images at 700 px, contact sheets of 24). At that size the interlinear gloss of 00166-00168
+  shows only as dense, dark pages; no other page looks like them. 00105-00106 (dense) opened at 2,000 px: a clear German
+  memorandum, no cipher. No French glossed copy found; a gloss over short runs in a French letter would not show at this
+  size, so the search is not exhaustive. The volume runs 1629 (from 00003) to 1632 (from 00145); many letters of 1629-1631
+  are in clear French.
+
 ## Remaining gaps
 
 - the five catalogued dispatches: decoded with K4 (letter sets), not read; held-out test 0.738 against the 0.85 bar
-  (Dudout); Kvant's frozen v1 table puts 84 of 88 gloss letters in its sets on 32 aligned words of the 5 March doublet
-  (round 32); no marked reading of the five letters - blocker: workable; a key with French values, then a fresh
-  held-out passage (these five are spent for K4)
+  (Dudout); round 37: cipher words touched by an unvalued group or an ungiven word code 24 of 74 (5436), 45 of 182 (5437),
+  16 of 56 (5392), 39 of 101 (5348), 2 of 14 (5349), so the strict count cannot pass 61-86% with this key; no marked
+  reading - blocker: workable; a key with French values and the word codes, then a fresh held-out passage (these five are
+  spent for K4)
 - values for the French letters (c, f, p, q, v, x hardly attested in the German construction letter) and numbers 13, 33,
-  34, 48, 56, 63, 94, 95 - blocker: workable; look for a French glossed copy in R0002222, or check Kvant's 5 March
-  readings on the gloss
-- the nomenclator groups he lists as open (270, 293, 295, 393, 401, 428, 483, 581, 645, 681, 1021, 1211, 1299, 1326, 1327,
-  1339, 1605 ...) - blocker: workable; about 20 code groups were valued by the 5 March alignment (Dudout), not
-  checked one by one
+  34, 48, 56, 63, 94, 95 (none occurs in the 5 March alignment, round 37) - blocker: workable; R0002222 paged at 700 px in
+  round 37 with no French glossed copy seen; a page-by-page look at full size, or Kvant's 5 March readings checked on the
+  gloss, remain
+- the nomenclator groups not met in the 5 March alignment (60 codes are met there, round 37 `group_table_0305.tsv`; the
+  five letters use many others: 270, 293, 295, 393, 401, 428, 483, 581, 645, 681, 1021, 1211, 1299, 1326, 1327, 1339,
+  1605 ...) - blocker: workable; another glossed dispatch of Casimir's would give them
 
 ## Escalation
 
 - [x] siblings: the glossed Doublet of 5 March 1632 (frames 166-168) aligned with the bare original (163-164): polyphony
   confirmed, key K4 (Dudout, 9 Dec 2026). Kvant tested his frozen v1 table on the same pair (PR #1636, filed separately).
-  The rest of R0002222 (more Casimir dispatches) not paged. Kvant's frozen table tested on the same doublet (round 32,
+  R0002222 paged at 700 px in round 37: no other glossed copy seen. Kvant's frozen table tested on the same doublet (round 32,
   his alignment, recomputed here).
 - [n/a] clear-pages: the letters are clear apart from the runs.
 - [x] known-keys: the 1629 Casimir-Camerarius key does not fit (catalogue vetting).

@@ -6,10 +6,10 @@ Page split, 14 Oct 2026 (one key, one entry): this entry was shown on the combin
 pages: this one is `docs/jqa.html`; Erving's letter, a different cipher with its own page, is `docs/erving1807.html`
 (folder `../erving1807/`). `legation.html` is a stub pointing to both.
 
-Status: read in part (24 Oct 2026; kept on 14 Nov 2026, see "Integration check" and "Image check of the seven one-digit groups": remainder 164 of 177 words, 0.927; nine lines 97 of 100, 0.970). The paragraph below is the group count of 22 Sept 2026 (third pass). No. 88, measured with `measure.py`: **380 of 390 code groups read as sense
+Status: read in part (24 Oct 2026; kept on 14 Nov 2026, see "Integration check" and "Image check of the seven one-digit groups": remainder 164 of 177 words, 0.927; nine lines 97 of 100, 0.970; 17 Dec 2026: 570 on rem88 l.11 read as 500, *was*, after issue #2016: remainder 165 of 177, 0.932, still read in part). The paragraph below is the group count of 22 Sept 2026 (third pass). No. 88, measured with `measure.py`: **380 of 390 code groups read as sense
 (0.974)**; the nine lines Ford left out 133/133 (1.000), the remainder 247/257 (0.961). 382/390 groups have a value;
 362/390 (0.928) without the grade-I values. Still open: 7 groups cut by the microfilm gutter (needs the original)
-and 3 single code groups (1508, 1185, 570).
+and 3 single code groups (1508, 1185, 570; 570 read as 500 on 17 Dec 2026, see "570 read as 500" below, so two remain).
 The second pass (earlier on 22 Sept) stood at 0.910; see section 5.
 
 Same code, another copy (27 Oct 2026, contributed by WAINUT): Anthony Morris's despatches from Spain, 1813-15
@@ -49,7 +49,7 @@ the sources (508 rect and ear; 1570 of and occurr; 1173 when and would).
 
 | File | What | Pairs |
 |---|---|---|
-| `pairs_jqa.txt` | clerk's interlinear decode, frames 0206 (No. 88) and 0189 (18 Sept) | ~400 lines, 262 H |
+| `pairs_jqa.txt` | clerk's interlinear decode, frames 0206 (No. 88) and 0189 (No. 83, 28 Apr 1812) | ~400 lines, 262 H |
 | `clerk_0182.tsv` | No. 80, 29 Feb 1812, interlinear decode, single leaf | 91 H, 19 M |
 | `clerk_0184_0185.tsv` | frames 0184 (left, right top) and 0185 (both leaves), 1812, interlinear | 582 H, 518 M |
 | `clerk_0190_etc.tsv` | 0190 (both leaves, continues 0189), 0183 right, 0194 right, 0198 right | 614 H, 327 M |
@@ -578,6 +578,8 @@ they will read speci when regenerated.
 
 For No. 85 (the three files of 21 Nov 2026). The doubts of No. 88 are in the sections on the image checks above.
 
+- 500 (rem88 l.11, between 1440 and 169; formerly transcribed 570) - read: 500 (was); checked: image, decode; frame 0207 against the glossed 500 and a 570 on frame 0206, two AI looks (17 Dec 2026), no person; after shimakaze-maker, issue #2016; see "570 read as 500"
+
 - 548 (no85_two_lines l.2, last group) - read: 548; checked: image, decode, transcription; one blind reader 528 (ei), one 548; the third reader's second look and an enlargement show the open-topped 4; ext-end
 - 1369 (no85_two_lines l.2) - read: 1369; checked: image, decode, transcription; two readers gave 1269 as an alternative (a punctuation sign on the sheet), the third read 1369 without doubt; exp-ect-tation
 - 668 (no85_three_lines l.1) - read: 668; checked: image, decode, transcription; at the gutter; one reader gave 608 (mai) as an alternative
@@ -593,6 +595,26 @@ For No. 85 (the three files of 21 Nov 2026). The doubts of No. 88 are in the sec
 - 1236, 209, 49, 1501, 820 (no85_foot l.2-3) - read: as written; checked: image (1501, 820), decode, transcription; the same in all three transcriptions; the sheet values give no sense (see the reading)
 - 23x, 89x (no85_foot l.1, l.2, last groups) - read: not read; checked: image, decode; cut by the gutter; the decode has no value for them; holes
 
+## 570 read as 500 (17 Dec 2026, issue #2016)
+
+shimakaze-maker (issue #2016, 12 Dec 2026, with AI tools) proposed that the group between 1440 and 169 on rem88 l. 11
+(frame 0207) is 500, *was* on the M97 sheet, not 570 (*tol* / *toe*, which does not read). Our comment of 12 Dec asked for
+a second look before changing the file. Two AI looks (Claude: the round-10 review and the decisions agent of 17 Dec
+2026) compared frame 0207, x1650-2220, y1080-1240, with the glossed 500 on frame 0206 (x930-1110, y1590-1710, "was"
+written above it) and a 570 on the same frame (x925-1140, y1350-1465): the group has the joined zeros of the 500 and no
+stroke below the baseline like the 7 of the 570. Both read 500 and agree with him. **No person has checked the crop.**
+The image check of 22 Sept 2026 ("570 confirmed", Escalation) is superseded for this group. The table value of 570
+(*tol*) is unchanged: 570 occurs here once.
+
+- `rem88.txt` l. 11: `1440 570 169` -> `1440 500 169`.
+- Reading: "Alexander had determined not to negotiate at all - it was, he {?said} - such a proposal as France had never
+  thought of making to Russia".
+- Count (words, strict rule plus the one-digit rule): remainder **165 of 177 = 0.932** (was 164, 0.927), still under
+  95%: read in part. Nine lines unchanged (97 of 100). The group count of 22 Sept (`measure.py`) was not rerun.
+- Not taken up: 118 52[0] (l. 9) and 1374 (l. 17), whose last digits are in the gutter or at the edge, stay candidates
+  (needs-physical-access); the modifier marks and gutter prefixes he proposed stay conjectures. He did not say whether
+  another copy of No. 88 was looked at.
+
 ## Remaining gaps
 
 - rem88 seven groups with lost digits (142x, 21x, 15xx, 11xx, 10xx, 55x, 13xx) - blocker: needs-physical-access; cut by the binding gutter on the microfilm of frame 0207 (every line end); the original and duplicate of No. 88 are not on reel 3, and JQA's letterbook copy (MHS) is not online. Context fixes most of them (in-, pre-, sa-id, tem-p-t) but they are counted unread
@@ -601,12 +623,12 @@ For No. 85 (the three files of 21 Nov 2026). The doubts of No. 88 are in the sec
 - rem88 l.6 669 for 569 to: a one-digit slip on the image, but a whole word, so not covered by the one-digit rule - blocker: needs-physical-access; only the original or the duplicate could show 569 (14 Nov 2026)
 - rem88 l.5 1508 before [pre]-liminary - blocker: no-key-material; the M97 sheet gives acious / account, which does not fit 'as a pre-' (14 Nov 2026)
 - rem88 l.9 1185 ('He [took?] it as a demonstration') - blocker: no-key-material; the M97 sheet gives wick (14 Nov 2026); the image shows 1185 and a stroke cut by the gutter. 22 Nov 2026: in the 1810 test 1185 aligns with Sles-wick in No. 25-D (alignment output, not checked on the film), which supports the sheet value and does not help here
-- rem88 l.11 570 ('it tol he said'): the M97 sheet gives tol / toe, which does not read; the image shows 570, not 500 (was) - blocker: no-key-material
 - no85_three_lines l.2 116x (ex-..-ed: pound 1160 or plain 1138) - blocker: illegible; last figure blotted on frame 0197 (21 Nov 2026)
 - no85_three_lines l.3 1626 (indemnified ... Norway): no such number; in (1426) is one digit away but a whole word - blocker: needs-physical-access; only the original or the letterbook copy could show what was meant (21 Nov 2026)
 - no85_three_lines l.3 9x (Norway ... the loss): cut by the gutter; for (981) fits - blocker: needs-physical-access (21 Nov 2026)
 - no85_foot l.1 23x (exten-), l.2 89x (the lo..), cut by the gutter - blocker: needs-physical-access (21 Nov 2026)
 - no85_foot l.3 49 (United States on the sheet, Sweden 39 wanted) and 1501 (A on the sheet, 'be' wanted) - blocker: needs-physical-access; the numbers are clear on the duplicate (21 Nov 2026)
+- no51 closing cipher (frame 0085, the line and a half Ford left undeciphered): the end of line 1 after 221 and of line 2 after 12.. lost in the dark right edge; 73/78 and 1318/1310 disputed - blocker: illegible; [section below](#dispatch-no-51-26-may-1811), PR #1860 (11 Dec 2026)
 
 ## Escalation
 
@@ -617,13 +639,14 @@ For No. 85 (the three files of 21 Nov 2026). The doubts of No. 88 are in the sec
 - [x] key-rebuild: table rebuilt to 1,166 numbers (`consolidate.py` + `overrides.tsv`, every override with its reason); alphabetical-slot bracketing (`slots.py`, `slot_inferences.tsv`, grade I)
 - [x] retry (14 Nov 2026): the seven one-digit groups looked at on frames 0206 and 0207 enlarged; five read under the one-digit rule, 669 and 1585 stay holes
 - [x] siblings (21 Nov 2026): No. 85's two bare passages on 0197 and the six bare lines of 0196 left read with the code sheet after a pre-registered check against the clerk's decipherment of Nos. 85 and 74 (0.911-0.935, controls at most 0.131); the three 'error' groups of No. 74 read as they stand
-- [x] retry: No. 88 re-read against the image a third time: 792 (not 492), 1061 (not 1081), 588 (not 888), 1384 (not 1385) corrected; 570 confirmed; 1097 and 1383 read as JQA's own overwritten digits
+- [x] retry: No. 88 re-read against the image a third time: 792 (not 492), 1061 (not 1081), 588 (not 888), 1384 (not 1385) corrected; 570 confirmed (superseded 17 Dec 2026 for rem88 l.11: read as 500, see "570 read as 500"); 1097 and 1383 read as JQA's own overwritten digits
+- [x] retry (17 Dec 2026): rem88 l.11 570 looked at again on frame 0207 against the glossed 500 and a 570 of frame 0206, after issue #2016: read as 500 (was)
 
 ## Next
 
 - The original or duplicate of No. 88 (not on M35 reel 3) or JQA's letterbook copy at the MHS would restore the seven
   gutter-cut groups of frame 0207 and the one of frame 0206; with them the remainder would pass 95%.
-- 1508, 1185 and 570 have sheet values that do not read (14 Nov 2026): a further occurrence would not help, only the
+- 1508 and 1185 have sheet values that do not read (14 Nov 2026; 570, the third, was read as 500 on 17 Dec 2026): a further occurrence would not help, only the
   original, the duplicate or the letterbook copy could show the misread digit or slip. Still unaligned: the 1812
   blocks of Nos. 77, 78, 81 and the remaining lines of No. 85
   (0196L 12-23) are not yet aligned.
@@ -634,3 +657,7 @@ For No. 85 (the three files of 21 Nov 2026). The doubts of No. 88 are in the sec
 ## Dispatch No. 55, 22 June 1811
 
 The Department's deciphered copy preserves its clerk's attempted reading of the seven groups omitted by Ford on p. 116. Cernovodeanu supplied the meaning in 1998. The [manuscript and print comparison](beling/no55_2026-11-23/SOURCES.md) identifies the source of the sixth group and gives a code-sheet basis for a conjectural correction of the first. [Transcriptions and replay](beling/no55_2026-11-23/README.md).
+
+## Dispatch No. 51, 26 May 1811
+
+The period decipherment on frames 0082–0083 spells “Dutchy of Oldenburg” where the cipher on 0084 gives marked 1270 followed by 584. WE028 lists punctuation and *hy* at those slots. The same period decipherment and WE028 agree on *lightly* before *deprive*, where Ford prints *likely*, and on *North America* and *when*. The separate closing cipher on 0085, omitted by Ford, has a partial reading using the surviving sheet. In particular, 195 and 760 give *hope* and *trust*. The right edge is dark, and the proposed *President*, *before* and *England* remain marked. [Manuscript comparison, group transcription and key replay](texts/no51_0085_collation.md).

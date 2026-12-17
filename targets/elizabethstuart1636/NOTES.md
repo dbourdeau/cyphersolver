@@ -65,16 +65,51 @@ paywalled text are not checked, by him or here, so an edition of the letter is n
 - What it gives: a second text of the same nomenclator (three persons' numbers) and a clear account of the same week,
   which can serve as context for cribs. It does not give a key.
 
+## Round 37 (10 Dec 2026): the sibling letter transcribed, the transcription compared with the image
+
+- **The sibling of 00074-00075** is transcribed in `sibling_00074-00075.txt` (56 lines, an AI reading of her difficult
+  hand at 2400 px, uncertain words marked; not checked by a person). Its cipher is the three bare numbers already
+  noted (*c'est 118 de 116 qui va a 113 qui me le dit*); there are no glued figure strings.
+- **Who *ma chere Seur* is.** The sibling says *ie suis en peine pour vous ma chere Seur, car on me mande que vous ne
+  vous portez les mieux*; the letter to the mother says *ie suis extremement en peine pour la chere Seur Madame
+  l'Electrice que vos me mandés ne ce porter des mieus* (00076R L23-L25). So the sibling is to the Electress named
+  there, Elizabeth's sister-in-law. That she is Elizabeth Charlotte, Electress of Brandenburg, follows from the family
+  and fits the sibling's *on vous accuse d'estre Suedoise* and *vos enfants ... principallement le cher Prince*; it was
+  not checked against an edition.
+- **Cribs.** The sibling tells the same week in clear (Arundel's letters; Schenkenschans surrendered *mecredy passé*;
+  the garrison at Cleves, at least 4,000 men, asking a passport to Gelderland, granted by the Prince) and reports that
+  she is accused of wanting her children restored only by force, which she heard from *118 de 116 qui va a 113*. That
+  names three persons by number and a setting, but gives no plaintext for any block of the main letter. 116 recurs in
+  the main letter alone (00076R L11) and at the ends of glued strings (00076R L16 `10116`, 00077L L02 `...11611`,
+  00077R L05 `...43116`); its role there does not follow. Nothing is read; the key stays the blocker.
+- **The transcription of 00076R-00077R compared with the images** line by line at full resolution (an AI look): the
+  clear French agrees; the digit doubts are listed under Transcription doubts below. The contributor's file is kept
+  as filed.
+
+## Transcription doubts
+
+Digit readings where the image, as seen here at full resolution, differs from the contributor's transcription
+(`contributor_kvant/D`). Nothing is read, so none of them changes a reading; they are kept for whoever rebuilds the key.
+
+- `102669?` (076_R L09) - read: 102669? (his); checked: image (looks `102663`), decode (none possible, no key); open
+- `321019` (076_R L10) - read: 321019 (his); checked: image (last digit looks `4`: `321014`), decode (none); open
+- `116?` (076_R L11) - read: 116; checked: image (a clear `116`), decode (none); settled, the query can go
+- `1922?` (076_R L16) - read: 1922? (his); checked: image (looks `1927`), decode (none); open
+- `130½`, `1553554355?10` (076_R L18) - read: as his; checked: image (`13½`, the 0 not seen; `155355435610`), decode (none); open
+- superscript over `25λ210` (077_L L06) - read: [dans] (his); checked: image (reads `tons`), decode (none); open
+- `2925x*32551949` (077_L P09) - read: as his; checked: image (`...1849` possible), decode (none); open
+- `113160?` (077_R L04) - read: 113160? (his); checked: image (looks `113166`), decode (none); open
+
 ## Remaining gaps
 
 - The key: one letter of 73 blocks, no sister letter or key sheet known - blocker: no-key-material
-- The sibling letter of the same day on 00074-00075 (to *ma chere Seur*, codes 118, 116, 113) not transcribed or used for cribs; other volumes of the Swedish queens' archive not searched - blocker: not-attempted
+- Other volumes of the Swedish queens' archive (and Elizabeth's letters elsewhere in Riksarkivet) not searched for further letters in this nomenclator - blocker: not-attempted (the sibling of 00074-00075 is transcribed and used, round 37: it gives three numbers and context, no key)
 - Prior art: Akkerman vol. II checked in its public metadata only (no letter of 25 April 1636 to Louise Juliana there, his search of 9 Dec 2026); its printed index, DECODE, Tomokiyo, Lasry - blocker: not-attempted
-- Transcription compared with the image only in outline - blocker: needs-physical-access
+- Digit doubts in the cipher blocks (Transcription doubts above; compared with the image line by line on 10 Dec 2026, an AI look) - blocker: needs-physical-access (a person at the images or the leaves)
 
 ## Escalation
 
-- [x] siblings: no other cipher of this correspondent in the repository; in K 85 a second letter of 25 April with codes 118, 116, 113 found on 00074-00075 (round 31), not yet transcribed.
+- [x] siblings: no other cipher of this correspondent in the repository; in K 85 a second letter of 25 April with codes 118, 116, 113 found on 00074-00075 (round 31), transcribed and used for cribs (round 37): no key from it.
 - [x] clear pages: the clear French around the cipher passages is transcribed; it gives context only, no plaintext of the cipher.
 - [ ] known keys: none found; no key volume checked.
 - [ ] print: editions of the Queen of Bohemia's letters not searched.

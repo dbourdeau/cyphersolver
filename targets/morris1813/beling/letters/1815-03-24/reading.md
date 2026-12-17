@@ -1,5 +1,7 @@
 # Morris to Monroe, Madrid, 24 March 1815 (M31 roll 14)
 
+> The [revised reading](reading.txt) incorporates the contemporary decipherment on frames 0206–0207. The [third-copy comparison](third_copy.md) records the evidence. The original two-copy study follows.
+
 Decoded with `scripts/morris_reversal_decode_2026_10_30.py` (reversal + historical key). Digits and marks: `transcription.txt`. Revisits: `digit_checks.json`.
 
 ## What the frames are

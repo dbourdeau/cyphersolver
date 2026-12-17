@@ -29,6 +29,13 @@ gives the day and the year only (Florentiae xiiij 1510). [*Lettere*, II, p. 815,
   2026). The Fachard edition was identified by Andrew Beling (PR #804, 19 Nov 2026); his own account says AI agents did
   the work and no person has checked it. The 19 November record relied on the PR's citation and the catalogue. On 20 November,
   AI agents compared the two printed editions for Andrew Beling.
+- **Partial check on the images (16 Dec 2026, issue #2520, Jakub Frąckiewicz with OpenAI Codex; AI-assisted, done with
+  the print known, not blind, no person has checked it).** 131 groups (the last two cipher lines of 1r, the opening of 1v,
+  the signature): the eight signature signs give *Luppius tuus*, with the L-sign distinct from the P-sign (which bears on
+  Simonetta's suggestion that *Luppius* is an error for *Puppius*: if it is one, it is the writer's, not a mis-keyed sign;
+  one AI reader, one sample). Fachard's par. 19 alternatives (*poterlo* / *poter più*) are not separated by the ink (two
+  image methods disagree). The raw 1v ending reads *-bbono*, the print *-bbeno* (provisional). No key value changed. Not
+  checked here against the images. [Report](https://github.com/KubaFracek/historical-cipher-decipherment-lab/blob/79231a43942d2bfdbc1b8f7813860d3d3073821c/docs/machiavelli_i3.md)
 - **What this project did.** Vetted the lead on the BNCF images (29 Oct - 2 Nov 2026, one sheet per side, about 26
   and 6 lines of cipher, no gloss on the leaf), corrected the sender (14 Nov 2026), and removed the entry from the
   catalogue (19 Nov 2026). No transcription of the cipher, no key, no decipherment of ours.

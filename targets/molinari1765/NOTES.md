@@ -1,6 +1,6 @@
 # Consul J. A. Molinari's letters from Tunis, 1764-1770: a French 3-digit code run together with nulls 0 and 9 (Riksarkivet R0003585, lead 2260)
 
-Status: in progress
+Status: in progress (all glosses counted, awaiting review)
 
 Stockholm, Riksarkivet, *Diplomatica Turcica, bihang Tunisica*, SE/RA/2119/2119.7/2 (image series R0003585, Public Domain
 Mark), letters of the Swedish consul Johan Adam Molinari at Tunis. Lead 2260 was closed by vetting on 6 Nov 2026 as read:
@@ -56,16 +56,59 @@ read here until the glosses are filed as readings and counted.
   116-119, 132, 139-141, by the vetting list) and the count of the glosses he did transcribe. The target therefore
   stays in progress.
 
+## Round 37 (10 Dec 2026): the duplicate of the corrected row, and the first glosses filed as a reading
+
+- **00366R row 10 checked on the image** (the chancery duplicate of 7 July 1770; IIIF region 2800,2140,1800,140 at full
+  resolution): `3141372765572750142673123331155517384594557617665364902757860.`, exactly his digits. So
+  `...142 673 123 331 155 517 384 594 557 617 665 364 [9 0] 275 [7860]`: the three rebuilt groups of the correction
+  (384, 594, 557) stand on both copies, and the duplicate is not a second, different text. Confirmed.
+- **The gloss of 00011-00012 transcribed** (`reading/glosses_00011_00012.txt`: 00011 left foot, 00011 right, 00012 left;
+  28 gloss lines). The passage: the Dey, out of regard for the Sultan's mediation, has ordered his corsairs to treat
+  Swedish ships as friends, will free the 7 Swedish slaves and renounce further claims, hoping the King will remember
+  his sacrifice and the presents once promised; Molinari calls him extremely avaricious, all to satisfy the Algerians'
+  greed for gold; replies to the Porte, to the envoy and to the King are agreed. Two doubtful words (00012L line 5,
+  *[traiter?] en [païs?] cy haut à la main*). The bare last rows of 00011R and 00012L are the end of the glossed text
+  (his line-lag finding), not checked here.
+- **The glosses counted as the reading** (`reading/count_glosses.py`, output `reading/gloss_counts.json`; a word is a
+  run of letters, an elided *qu'*, *l'*, *d'* counts as a word): his 15 glossed pages (column *klartext* of his files)
+  and the three here give **2,009 gloss words, all read** (none marked illegible in either source). The 7 July 1770
+  gloss of 00364R counts as written, with the clerk's *manque d'autorité* where the cipher has *a toute l'autorité*.
+  This is a count by glossed page, not yet by letter: the glosses of 64, 70-71, 107, 109-110, 116-119, 132 and 139-141
+  are still to be transcribed (111-114, docketed as the duplicate, repeat the letter of 107-110 from the same opening
+  and are not needed for the count). The target stays **in progress**.
+
+## Round 38 (13 Dec 2026): the remaining glosses transcribed and the reading counted by letter
+
+Contributed by William L. L. Williams V (GitHub willwilliams111), transcription with Google Gemini, checked with Claude.
+
+- **Glosses transcribed** from the lbiiif images: 00070L-00071L, 00107R, 00109L-00110R, 00116L-00119L, 00139R-00141L,
+  and one gloss line at the foot of 00363R not in his files (*Il avoit eloigné tout le monde, Ses deux beaux fils
+  seulement etant*, running on into his 00364L line 1). Files `reading/glosses_00070_00071.txt`,
+  `glosses_00107_00109_00110.txt`, `glosses_00116_00117.txt`, `glosses_00118_00119.txt`, `glosses_00139_00141.txt`,
+  `glosses_00363.txt`.
+- **00064R** is a glossed duplicate of 00062R (22 Jan 1765, same nine lines), filed as `reading/duplicate_00064.txt` and
+  not counted. Its line 8 has *à 8000* where his 00062R has *3000*; on the image of 00064R the figure is 8000 (00062R not
+  re-opened here).
+- **00132R** carries no gloss: clear text ending in Molinari's lead-in and one unglossed digit row; the gloss of that
+  letter starts on 00133L.
+- **Grouped by letter**, 11 cipher letters (6 Sept 1764 to 8 July 1765, and 7 July 1770), from the dates on the opening
+  and closing folios (`LETTERS` in `reading/count_glosses.py`); the vetting note's "nine letters" undercounts.
+- **Count** (`python3 reading/count_glosses.py`, output `reading/gloss_counts.json`; same word rule as round 37):
+  **4,383 gloss words on 38 glossed pages, all read** (2,009 before). Not counted: the bare duplicates 00138L, 00153L,
+  00158L, 00366R and the glossed duplicates 00064R and 00111-00114.
+- **Checked on the image here** (IIIF at 3000 px): 00363R foot (the new line, exact), 00070L lines 1-7, 00064R lines 3-9
+  (*8000* confirmed), 00110L lines 1-7, 00118L lines 9-14 (*[Isma?] Bey*: the clerk wrote *Isma*), 00116L lines 1-5,
+  00140L lines 5-13 (*ni en permettre à*, *en* above the line, as transcribed), 00107R lines 1-3: every line checked
+  agrees word for word, and each new gloss file has at least one page checked. The other new lines were not re-read here. The new glosses were not checked against his key (no digits transcribed for these pages).
+
 ## Next steps
 
-- Transcribe the glosses of the glossed pages not in his files, file every gloss as the reading of its letter, and
-  count by words.
-- Open 00366R row 10 on the image.
+- Reviewer: grade the reading (all letters have a counted period decipherment) and set the class.
+- Optional: decode the cipher rows of the new pages with his key as a second check of the transcribed glosses.
 
 ## Remaining gaps
 
-- glosses of the glossed pages not in his files (11-12, 64, 70-71, 107, 109-114, 116-119, 132, 139-141) not transcribed; no gloss filed as a counted reading - blocker: not-attempted
-- 00366R row 10 (the duplicate of the corrected row) not checked on the image - blocker: not-attempted
+- none blocking: every cipher letter has a glossed copy transcribed and counted (round 38)
 
 ## Escalation
 
@@ -74,17 +117,25 @@ read here until the glosses are filed as readings and counted.
 - [ ] known-keys: none looked for.
 - [ ] print: not searched.
 - [n/a] key-rebuild: the glosses give the text; his rebuilt key is replayed (round 31) and used only for the correction.
-- [x] retry: the corrected row checked on the image of 00364R (round 31).
+- [x] retry: the corrected row checked on the image of 00364R (round 31) and of the duplicate 00366R (round 37).
 
 ## Transcription doubts
 
 - the 11 digit disagreements between his two readers (6 of 19 crops) - read: adjudicated; checked: transcription (two readers); not checked on the image here
-- 00364R line 10 (the *autorité* line) - read: as transcribed by him; checked: image (round 31, full-resolution region: the digits agree), decode, transcription (the duplicate 00366R, his comparison)
+- 00364R line 10 (the *autorité* line) - read: as transcribed by him; checked: image (round 31, full-resolution region: the digits agree), decode, transcription (the duplicate 00366R: digits agree on the image, round 37)
+- 00012L gloss line 5, *[traiter?] en [païs?]* - read: doubtful, kept marked; checked: image (full-resolution region); not checked against the decode
+- 00070L gloss line 8, *[secrient?]* - read: doubtful, kept marked; checked: transcription; not checked on the image here or against the decode
+- 00110L gloss line 9, *demeuré au [Carcan?]* (place name) - read: doubtful, kept marked; checked: transcription; not checked against the decode
+- 00118L gloss line 13, *[Isma?] Bey* - read: the clerk wrote *Isma* (Ismaël?), kept marked; checked: image (round 38); not checked against the decode
+- 00118R line 14 / 00119L line 1, *n'argentant* / *n'argenta-* - read: as written by the clerk; checked: transcription; not checked on the image here
+- 00140L line 9, *ni en permettre à* (*en* inserted above) - read: as written; checked: image (round 38)
+- 00064R line 8, *8000* against *3000* in his 00062R - read: 8000 on 00064R; checked: image of 00064R (round 38); 00062R not re-opened
 
 ## Credits
 
 Viktor Kvant (Precatio), with AI agents: transcription of 19 crops, the key rebuilt from the glosses, the 0/9 nulls, the
-correction of the gloss of 7 July 1770. Lead 2260 comes from the project's Riksarkivet Turcica sweep of Nov 2026.
+correction of the gloss of 7 July 1770. William L. L. Williams V (willwilliams111), with Google Gemini and Claude: the
+remaining glosses (round 38), the 00363R foot line, the 00064R duplicate, the grouping into 11 letters and the count. Lead 2260 comes from the project's Riksarkivet Turcica sweep of Nov 2026.
 
 ## Sources
 

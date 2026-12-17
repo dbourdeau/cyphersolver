@@ -86,7 +86,7 @@
    "Viktor Kvant's tools (models not named in the PR)"
   ],
   "first_date": "2026-12-09",
-  "last_date": "2026-12-09"
+  "last_date": "2026-12-10"
  },
  "solution": [
   {
@@ -117,6 +117,15 @@
    "date": "2026-12-09",
    "kind": "verification",
    "what": "Maintainer review: replay 381 glyphs, 0 mismatches; unedited key output made (scripts/decrypt.py); blind and adjudicated compared, 45 of 153 words rest on glyphs relabelled after decoding; facsimile and Luo's table not reachable from the session (proxy), so those words are holes until compared: 107 of 153 (69.9%).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Round 33 (PR #1673): his relabel_checks.md (every relabel of the 45 words checked by him against Luo 2025 p. 111 and pp. 109-110), BLOT_AL removed from the key, verify_replay 162 rows, 381 glyphs, 0 mismatches. revistas.um.es still refused by the session's network proxy, so the relabels are not checked here; count stays 107 of 153.",
+   "technique": [
+    "key matching"
+   ],
    "result": "partial"
   }
  ],

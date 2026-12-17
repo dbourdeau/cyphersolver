@@ -14,9 +14,9 @@ sign not matched; `[word]` supplied; `[…]` unread; `[k̲]` = an unidentified c
 ## Reading
 
 It may please your Majesty to be advertised that, whereas I sent [?letters] to the same by maister Gray of the eight of
-this moneth at five of the clock in the afternoone, and […] Carew [?letters] of the same date written at midnight
+this moneth at five of the clock in the afternoone, and […] [?by] Carew [?letters] of the same date written at midnight
 touching the French King's state, […] I iudge your Majesty will be desirous to be further enformed thereof. […] then
-[…] it […] conuenient to put in to writing the [?hoole] [?discours] of [1̲] [k̲], as I wish your Majesty to have
+[…] it [?not] conuenient to put in to writing the [?hoole] [?discours] of [?such things], as I wish your Majesty to have
 knowledge of, considering the present [?time], have I iudged it best to dispatche this gentelman, to [?whom] [?I]
 enforme the same of the state of all [r̲] here at [?good] lenght, to whom it may [?please] your Majesty to giue credit.
 He [?hath] since [?his] coming on [?this] side done your Majesty diuerse and sundry wais so [?good] and [?painfull]
@@ -36,4 +36,8 @@ felicite. […] Paris the tenth of [?Julii].
 - Open codes: 1̲ k̲ (l. 6, the subject of the discourse), ť (l. 5), r̲ (l. 8; the key's *then* does not fit "of all
   then here"), v̲ (l. 14), ℓ̄ (l. 15, before Paris), the end of l. 4 (`i б υ`) and the sign after *and* in l. 2 (`L T 8`).
 - "to [?whom]" (l. 7): the figures give *who*, with a 4 corrected to 3 before it.
+- 10 Dec 2026 (issue #1766, Youngwoo Yoon), from the abstract of this letter in CSP For. Eliz. i no. 969 (his report, the
+  calendar not seen here): ť (l. 5) = *not*, 1̲ k̲ (l. 6) = *such things*, both now in the reading as [?not] and
+  [?such things]; T at the end of l. 2 = *by* with the last sign a null, now [?by]; V (l. 7) = *can* ("who can enforme")
+  is the alternative to [?I] and is left out of the reading as less secure. Sense only: no letter value changes.
 - The starred insertion after *plainli* (l. 13) keys to the margin note in the separate word code (throck1559margin).

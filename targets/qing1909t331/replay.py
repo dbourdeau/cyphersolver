@@ -28,6 +28,6 @@ def mechanical():
 def reading():
     txt = open(os.path.join(H, 'reading.md'), encoding='utf8').read()
     line = next(l for l in txt.splitlines() if l.startswith('各國'))
-    line = line.replace('[…]', '#')
+    line = line.replace('[…]', '#').replace('{', '').replace('}', '')   # {x}: probable value, still the key's output
     chars = [c for c in line if c == '#' or '一' <= c <= '鿿']
     return {'telegram 331': ' '.join(chars)}

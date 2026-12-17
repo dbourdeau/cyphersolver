@@ -178,6 +178,39 @@ probable, not read; the whole of 7142 is known from the Ministry's quotation (it
 
 readings/SUMMARY.txt counts code 1735 as K1 and so shows 7152 at 33%/45% and all at 37%/54%.
 
+## Values and counts sent by Jason Yao (issue #2190, 14 Dec 2026)
+
+Jason Yao (`yao`, with Gemini) answered the maintainers' five questions of 13 Dec 2026 with four tables, kept as sent in
+`yao_2026-12-14/` (README there: files, what reproduces). **Nothing is merged: `key.tsv` and the reading shares in "Reading share" are
+unchanged** (7142 35.6% with K1, all five 35.6%). No person has seen a scan; his replay script was not run (his tables were checked by
+`yao_2026-12-14/verify_yao_2190.py`). He withdraws "100%" and the 95.89% headline, accepts the repository's hole rule (a value from code order and sense, a
+clerk's slip and an open group are holes) and now counts strictly. His counts, not ours:
+
+| Telegram | Groups | Fixed by a parallel text (his count) | Recomputed from his key and `data/settled_*.tsv` | Holes (his): code order / slip / open |
+|---|---|---|---|---|
+| 7142 | 247 | 232 (93.9%) | 230 (93.1%) | 9 / 5 / 1 |
+| 7151 | 103 | 60 (58.3%) | 60 | 35 / 3 / 5 |
+| 7146 | 113 | 65 (57.5%) | 64 | 43 / 3 / 2 |
+| 7147 | 162 | 99 (61.1%) | 97 | 46 / 14 / 3 |
+| 7152 | 666 | 289 (43.4%) | not recomputed (377 holes listed one by one, 243 + 91 + 43) | 243 / 91 / 43 |
+| All | 1,291 | 745 (57.7%) | | |
+
+The 95.82% and 95.89% in his text count 376 code-order groups and 116 slips as read; they are not a read share. 7142 has 15 holes by his count against our floor of 12 (5% of 247, at least 2), so it is
+not read; three of its six slip and open positions (slips #3, #15, #124, #135, #238 and the open #145) settled on the scan would bring it to 12 holes and over (235 of 247 fixed). The gaps in the recount (two unsettled groups in 7142, a few
+groups in 7146 and 7147 with no row in his key) are listed in the README there. His contradictions in 7142 are repaired as asked (3583 西 with pos 145 a hole, 5033 擬 / 5055 歷, 滬 1206 with pos 3 a hole, 由 6210
+with pos 15 a hole, 之 9183 with pos 135 a hole, 馬非 literal); eighthball888 (credit name Luxia) caught four of the earlier errors (7135 同 against 7131 商, 4864 許 against 4868 詢, unflagged slips in 7152, the dispatch date
+of 7152, 18 Feb 1909), all adopted by him. Both say they do not work together; this cannot be tested here.
+
+**Open questions** (not decided; `yao_2026-12-14/conflicts_with_main.tsv`). His key has 431 rows and differs from `key.tsv` at six of the 187 codes both hold:
+- 1001: `key.tsv` 外 (K3-S, from item 8) against 務. The collation of 7142 with the Ministry's text (item 10) already here (`item10_k4/results/align_7142_item10.tsv`, group 175)
+  puts 1001 between 外 6153 and 部 4379 (外務部); item 8 has only 外部 there. His value is the one the collation gives.
+- 1853: `key.tsv` 蒞 (K3-S) against 何. The same collation has 作何預備 at group 232; item 8 has 蒞滬. His value is the one the collation gives.
+- 1735: `key.tsv` 允 (K1-B, already marked suspect above, twelve places in 7152 that do not fit) against 司. His value comes from code order only; it agrees with Luxia's chain 瑞藩司蔡道 (7219 5398 1735 5388 9404), which was not checked here.
+- 6110: 乞 (K1-B) against 希, and 7274: 沉 (K1-B) against 盼; both of his values rest on code order and the sense (7152 pos 660, 7146 pos 109), neither is fixed by a parallel text.
+- 0123: 減 (K1-B) against 减, the variant with 冫 (standard code 0409), which he keeps apart from 1299 = 減 (standard code 3253); a variant, not a conflict of sense.
+- The 205 values that rest on code order and sense depend on one idea: each Wu page pairs with its digit-reversed page (AB with BA) in the order of the standard telegraph code. It is a claim, not a result. It can be tested on 7142: predict from page order alone the codes that item 8 gives, write the scoring rule first, and run a shuffled-key control. Not done; until it is, those values are holes everywhere, as he counts them.
+- 7152 gap list (`wu_2190_7152_gaps.tsv`): the 43 open groups (with the readers' transcriptions and scan places) are the first to look at on the scan.
+
 ## Catalogue notes (proposals; the maintainers edit the catalogue)
 
 **7142: the date is Guangxu 34/7/18 (14 Aug 1908), not 1907.**
@@ -198,6 +231,8 @@ no marker; 7149 (Wu Tingfang) is in five-figure groups. K1 decodes the 洪 teleg
   docket says 缺譯件).
 - The First Historical Archives of China edited and published the facsimiles, the dockets and the captions. The clear
   copies used here (items 8, 10, 134) are in its edition.
+- Jason Yao (`yao`, with Gemini, 14 Dec 2026, issue #2190): a key of 431 values with its basis, a table of 170 group changes, the 124 code-order groups, the gap list of 7152, and the repair of the 7142 contradictions;
+  eighthball888 (credit name Luxia, not yet in contributors.json) audited the first version independently. Held apart in `yao_2026-12-14/`, not merged.
 - Daniel Bourdeau, with an AI agent, catalogued the group on 7-8 Dec 2026 (research/sweep_2026-12-07_500_qing_shanghai
   and _followup). His catalogue entries and sweep notes record that 0582 reads 午 after the address and link the study below, that item 134 holds an explicit copy of Duanfang's telegram
   of the 18th (item 133, no. 267, the pair K1 comes from), that item 128 is a closely matching clear letter beside 7146,
@@ -216,8 +251,28 @@ no marker; 7149 (Wu Tingfang) is in five-figure groups. K1 decodes the 洪 teleg
 - Code 1735 (允?) and the pair 8170 1735 in 7152 - blocker: open-codes; K1 grade B entry that does not fit its contexts
 - 49 unsettled groups (7152: 36), listed with all readings in data/settled_<cat>.tsv - blocker: illegible; the scan is the only image reached
 - No. 267 pp. 31-35 against the clear copy, where the readings are poor, and the one-digit conflicts between K1 and K2 - blocker: illegible; a better image of these forms is needed (First Historical Archives of China)
-- Collation of 7142 with the Ministry's text in item 10, character by character - blocker: open-codes; item 10 was found late and was compared only on p. 11 of 7142 (through item 8, which it quotes)
-- Item 128 (part 06 pp. 10-11), the clear letter of the same day as 7146 from the same delegates, not collated with the 7146 decode - blocker: open-codes; same subject (縮短洋藥進口年限), not a copy on a first look
+- Whether item 10 counts as the decipherment of 7142 for the read bar (165 of 247 groups face a settled character of the Ministry's text; `item10_k4/`, 11 Dec 2026) - blocker: workable; a maintainers' decision; the counts here are unchanged
+- K4 (41 values from the item-10 alignment, `item10_k4/freeze/K4.tsv`): the stamped held-out test passed by its rule, but all its hits come from 7 values K2 already held (inferred from the same telegrams); the other 34 values are untested, and 12 of the 41 give characters K1 codes otherwise - blocker: open-codes; not merged into key.tsv
+- Item 128 (part 06 pp. 10-11), the clear letter of the same day as 7146 from the same delegates, not collated with the 7146 decode - blocker: open-codes; one blind transcription since 11 Dec 2026 (`item10_k4/transcription/B_item128.txt`), no second reading, not collated
+- the six values of the contributor's key that differ from key.tsv (1001, 1735, 1853, 6110, 7274; 0123 is a variant), and the 43 open groups of 7152 (`yao_2026-12-14/`) - blocker: workable; 1001 and 1853 follow from the item 10 collation already here and could be taken after a maintainers' decision, the rest need the scan
+- the AB-BA page-pair law behind 205 values of the contributor's key, not tested against item 8 for 7142 - blocker: workable; write the scoring rule first, score with a shuffled-key control
+
+## 7142 collated with item 10; K4 tested (11 Dec 2026, Andrew Beling)
+
+`item10_k4/README.md`. The pre-registration was written and stamped by DigiCert's RFC 3161 service before item 10 was
+transcribed (19:26:58 GMT). Item 10 was then transcribed twice: one reader key-blind, 226 of 239 characters agreeing as
+written, 5 left open. Its quotation was aligned with 7142's body, and K4 (41 values) was frozen and stamped (19:33:05
+GMT) before the held-out test ran. The order of the steps after each stamp rests on local file times.
+- Collation: 170 of 247 body groups face the Ministry's text, and all 58 K1-decoded groups among them give its
+  character. The 77 others lie in passages the Ministry left out when quoting the taotai. Item 8 gives those
+  passages, and its characters are what K1 decodes there. Duanfang's own closing is known only from item 10.
+- Test: K1 + K4 on 7146, 7147 and 7152 gives 13 of 42 K4 pairs in the reference bigrams (0.310). Permuted K4 reaches
+  at most 0.214, and random codes average 0.008: a pass by the registered rule, mainly on 7152 (11 of 27); 7146 and
+  7147 are too short to decide alone. A check after the run (`item10_k4/scripts/k4_hits.py`) shows that all 13 hits
+  involve 7 values K2 already held (0356, 1593, 3695, 3871, 4922, 6449, 7364), inferred earlier from these same
+  telegrams, so for them the test is not held out; without them K4 gives 11 pairs and no hit. The test therefore does
+  not support the 34 other values. The alignment does give those 7 K2 values independently of K2.
+- K4 is not merged into `key.tsv`, and the reading shares are unchanged.
 
 ## Escalation
 

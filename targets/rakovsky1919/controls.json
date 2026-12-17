@@ -1,0 +1,50 @@
+{
+ "document": "7064",
+ "model": "de-modern, order 4, no spaces",
+ "cells": 171,
+ "cells_without_letter": 3,
+ "key": {
+  "lm4": -4.4438,
+  "cover": 21
+ },
+ "random_orders": {
+  "n": 2000,
+  "seed": 7064,
+  "lm4": {
+   "mean": -6.3702,
+   "sd": 0.2691,
+   "max": -5.5225,
+   "z": 7.16,
+   "at_least_key": 0
+  },
+  "cover": {
+   "mean": 0.9325,
+   "sd": 2.3872,
+   "max": 20,
+   "z": 8.41,
+   "at_least_key": 0
+  }
+ },
+ "one_step_orders": {
+  "n": 1293,
+  "lm4": {
+   "mean": -5.8336,
+   "sd": 0.5318,
+   "max": -4.4373,
+   "z": 2.61,
+   "at_least_key": 1
+  },
+  "cover": {
+   "mean": 3.5352,
+   "sd": 5.2583,
+   "max": 29,
+   "z": 3.32,
+   "at_least_key": 17
+  }
+ },
+ "other_keys": {
+  "soviet1919 27001 (19 columns)": -6.5032,
+  "soviet1919 27003 (25 columns)": -6.4871
+ },
+ "lexicon": "lang/lexicons/de.json.gz, words of 6-16 letters"
+}

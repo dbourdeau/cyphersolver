@@ -1,0 +1,17 @@
+# Independent Blind Transcription — Pass 1 (Reader A, zero key)
+# Source: 600 DPI crops of HistoCrypt 2023 p. 4, Fig. 10 (SNA Bratislava, Amade-Üchtritz box 150, 28 May 1805)
+# Reader A had no cipher key and no prior reading.
+
+RUN1_RAW=7750355719434743193535312715825719434413471931312747
+RUN1_DIGITS=52
+RUN2_RAW=221935794313313113171947
+RUN2_DIGITS=24
+RUN3_RAW=332715256813313119352725431935
+RUN3_DIGITS=30
+TOTAL_DIGITS=106
+
+# Reader A notes:
+# - Clear text between RUN1 and RUN2 read as "und der" (or "und die").
+# - In RUN1 pos 32-34 ("...825719..."), Reader A inserted an extra "1" between "7" and "9" (resolved on 10x zoom: only two digits "79", matching Reader B).
+# - In RUN2 pos 7 ("3579"), Reader A confirmed "79" (hooked 7 + 9, no 1 between them).
+# - In RUN3 (30 digits), Reader A matched Reader B 30/30 (100.0%).

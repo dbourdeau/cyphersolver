@@ -1,5 +1,7 @@
 # 24876: reading (Italian) and translation
 
+A [second reading from the photographs](second-reading/README.md) gives new sign copies and a historical identification. The counts below refer to the November edition.
+
 Image: Vlnas 2017, appendix zip P_lohy_A_a_B.zip (theses.cz/id/p3p2kb), frame 24876.jpg (original: SOA Zámrsk,
 Rodinný archiv Piccolominiů, inv. 24876). Clear opening (9 lines), cipher block A (5 lines,
 L01-L05 here), 2 clear lines, cipher block B (5 lines, L06-L10). Another hand than 24874, same system; this writer

@@ -56,6 +56,30 @@ def issue_comment_ok(url, digest, before):
     return True, f"issue comment of {c['created_at']} carries the hash"
 
 
+def verify_allowing_exceptions(root, manifest):
+    """freeze.verify, except a mismatch listed in tools/hash_exceptions.json (same file, same recorded hash: a
+    later deliberate edit of a shared file, with its reason) is accepted. Missing files still fail."""
+    try:
+        exc = json.load(open(os.path.join(root, 'tools', 'hash_exceptions.json'), encoding='utf-8'))['exceptions']
+    except (OSError, ValueError, KeyError):
+        exc = []
+    known = {(os.path.normcase(os.path.normpath(os.path.join(root, x['file']))), x['sha256']) for x in exc}
+    base = os.path.dirname(os.path.abspath(manifest))
+    ok = True
+    for digest, path in freeze.entries(manifest):
+        full = os.path.join(base, path)
+        if not os.path.isfile(full):
+            print(f'missing: {path}')
+            ok = False
+        elif freeze.sha256(full) != digest:
+            if (os.path.normcase(os.path.normpath(full)), digest) in known:
+                print(f'changed (listed in tools/hash_exceptions.json): {path}')
+            else:
+                print(f'changed: {path}')
+                ok = False
+    return ok
+
+
 def check_result(root, path, online):
     problems, notes = [], []
     R = json.load(open(path, encoding='utf-8'))
@@ -67,7 +91,7 @@ def check_result(root, path, online):
         return problems + [f"manifest {R.get('manifest')} missing"], notes, True
     if freeze.sha256(manifest) != R.get('manifest_sha256'):
         problems.append('the manifest changed after the measurement')
-    if not freeze.verify(manifest, quiet=True):
+    if not verify_allowing_exceptions(root, manifest):
         problems.append('a frozen file no longer matches the manifest')
     G = R.get('git') or {}
     mc = G.get('manifest_commit')

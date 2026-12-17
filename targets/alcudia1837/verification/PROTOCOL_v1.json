@@ -1,0 +1,19 @@
+{
+  "name": "alcudia1837 (cat. 2425) H1: AMABILISIMO (announced at end of Dispatch 728) on completely untouched 15 Sept 1837 dispatch (img_60 L01-L11, 187 tokens, 183/187 = 97.86% blind C vs D)",
+  "manifest": "MANIFEST_v1.sha256",
+  "key": "key_amabilisimo_v1.tsv",
+  "holdout": "holdout_v1.txt",
+  "lexicon": "lexicon_es_v1.txt",
+  "metric": "lex",
+  "min_word": 4,
+  "min_groups": 2,
+  "threshold": 0.45,
+  "margin": 0.25,
+  "controls": 200,
+  "seed": 18370915,
+  "result": "RESULT_v1.json",
+  "timestamp": {
+    "rfc3161": "MANIFEST_v1.sha256.tsr"
+  },
+  "_notes": "Keyword AMABILISIMO (11 letters, 25-letter alphabet abcdefghijklmnopqrstuvxyz, C=(P+K) mod 25) derived strictly from the decoded closing sentence of Dispatch No. 728 (29 May 1837, img_12-13, key BABILONICO) and verified on Dispatch No. 746 p.1 (img_21). Held-out dispatch img_60 (Vienna, 15 Sept 1837) was NEVER opened or decrypted prior to freezing; L01-L11 (187 tokens, starting at ph0=0 immediately after clear 'Muy Sor. mio:') were blind-transcribed independently by two isolated readers on 2.5x zoomed strips (11/11 exact line-length match, 183/187 = 97.86% unanimous; the 4 single-letter ties are set mechanically to '?'). Lexicon = verbatim upstream lang/lexicons/es.json.gz (30,520 words). Calibration on Dispatch 728 gave real=0.5611 vs best control 0.1991 (z=12.88)."
+}

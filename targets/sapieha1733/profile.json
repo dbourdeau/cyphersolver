@@ -1,0 +1,344 @@
+{
+  "schema_version": 1,
+  "target": "sapieha1733",
+  "title": "August 1733 French numerical cipher letters of Piotr Hiacynt Sliwicki, C.M. to Jozef Stanislaw Sapieha (AGAD pp. 194-195 & 197-198; catalogues 4833 & 4834)",
+  "documents": [
+    {
+      "id": "agad-ar-172-pp194-195",
+      "read": "read in part",
+      "shelfmark": "Archiwum Glowne Akt Dawnych (AGAD, Warsaw), Archiwum Warszawskie Radziwillow, 1/354/0/35/172, pp. 194-195 (unit 25262847, scans 101-102; catalogue 4833)",
+      "date": "1 August 1733",
+      "year": 1733,
+      "country": "Poland-Lithuania",
+      "route": "Warsaw (Piotr Hiacynt Sliwicki, C.M.) -> Jozef Julian Stanislaw Sapieha",
+      "places": {
+        "from": "Warsaw",
+        "to": "Poland-Lithuania"
+      },
+      "language": "French",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No contemporary decipherment or published edition located in DECODE, Cryptiana, Lasry, or Radziwill/Sapieha literature.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 391,
+        "distinct": 29,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_4833.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "AGAD Warsaw official full-resolution scans 101-102 (szukajwarchiwach.gov.pl unit 25262847; Public Domain; logged in frames.tsv)",
+        "corrections": 0,
+        "image_quality": "good",
+        "notes": "Two-pass 6x/12x diplomatic transcription of Cat. 4833 (pp. 194-195) tested blindly against frozen 21-code key_v2.tsv."
+      }
+    },
+    {
+      "id": "agad-ar-172-pp197-198",
+      "read": "read in part",
+      "shelfmark": "Archiwum Glowne Akt Dawnych (AGAD, Warsaw), Archiwum Warszawskie Radziwillow, 1/354/0/35/172, pp. 197-198 (unit 25262847, scans 103-104; catalogue 4834)",
+      "date": "15 August 1733 (after 15 August 1733 Warsaw letter)",
+      "year": 1733,
+      "country": "Poland-Lithuania",
+      "route": "Warsaw (Piotr Hiacynt Sliwicki, C.M.) -> Jozef Julian Stanislaw Sapieha",
+      "places": {
+        "from": "Warsaw",
+        "to": "Poland-Lithuania"
+      },
+      "language": "French",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No contemporary decipherment or published edition located in DECODE, Cryptiana, Lasry, or Radziwill/Sapieha literature.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 746,
+        "distinct": 29,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_4834.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "AGAD Warsaw official full-resolution scans 103-104 (szukajwarchiwach.gov.pl unit 25262847; Public Domain; logged in frames.tsv)",
+        "corrections": 4,
+        "image_quality": "good",
+        "notes": "Dual blind 6x/12x transcription reconciled with impossiblebearclaw's human palaeographic audit (p197_L06 9 vs 7, p197_L13 {1.}, p197_L17 fondement, 20x check on p198_L11/L14)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "nomenclator"
+    ],
+    "summary": "Word-divided French monoalphabetic numerical substitution (23 letter/digraph codes across 1..95, including 22=ll and 18=z) with eight graphic nomenclator symbols (rectangle, crescent, Mars, Venus, Jupiter, Mercury, Earth, triangle).",
+    "symbol_kind": "digits and symbols",
+    "digit_groups": {
+      "width": "1-2",
+      "separation": "dots"
+    },
+    "distinct_symbols": 33,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true,
+      "entries": 8,
+      "kinds": [
+        "names",
+        "titles"
+      ],
+      "unread_groups": 8
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "kept",
+    "sibling_key": "Both Cat. 4833 (pp. 194-195, 1 August 1733) and Cat. 4834 (pp. 197-198, 15 August 1733) in AGAD unit 25262847 use the exact same numerical substitution key.",
+    "notes": "20 letter codes recovered from p. 197 ciphertext alone; 95=b added on p. 198; 18=z and 22=ll confirmed n>=2 across the unified 4833+4834 corpus. Eight graphic symbols and two singleton numeric codes (7, 85) remain open."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "Checked DECODE, Cryptiana, Lasry, SOLVED_CATALOGUE.md, collision_index.json, and GitHub issues/PRs (0 collisions for 4833 and 4834).",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Operator impossiblebearclaw directed the quarantine protocol, performed blind human palaeographic verification of pp. 197-198 (correcting p197_L06 9, p197_L13 {1.}, p197_L17 fondement, and spotting the historical pencil 'a' notes), and directed all verification gates; Google Gemini performed image slicing, transcription, ciphertext-only cryptanalysis, RFC 3161 holdout testing, and validation.",
+    "tools": [
+      "Simulated annealing with fr-modern LM and French lexicon (synthetic_control_and_solve_p197.py)",
+      "Official tools/holdout freeze.py, measure.py (9,999 shuffled controls, DigiCert RFC 3161), and check.py",
+      "Official docs/_validate.py (fr-modern), docs/_replay.py, and docs/_check_reading.py",
+      "Standalone verify_4834.py"
+    ],
+    "models": [
+      "Google Gemini"
+    ],
+    "sessions": 2,
+    "first_date": "2026-12-10",
+    "last_date": "2026-12-10"
+  },
+  "solution": [
+    {
+      "date": "2026-12-10",
+      "kind": "access",
+      "what": "Verified 0 collisions for cat. 4834 and 4833 and AGAD Public Domain reuse status; downloaded ONLY p. 197 (scan 103) under strict p. 198 quarantine.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "control",
+      "what": "Matched synthetic French positive control (119 words, 554 tokens) recovered 554/554 tokens (100.0%) and 119/119 words (100.0%).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring",
+        "frequency analysis"
+      ],
+      "what": "Recovered 20-letter French monoalphabetic numerical key (key_p197_v1.tsv) from p. 197 ciphertext alone.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "verification",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "H1 (PROTOCOL_v1.json, p. 197 -> p. 198): DigiCert RFC 3161 pre-unmasking freeze (PRE_UNMASK_v1.sha256.tsr) + measure.py (9,999 controls) scored lex=0.7033 vs best control 0.1900 (z=25.97, 0/9,999, p=0.0001, bar 0.55) -> VALIDATED.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "key matching"
+      ],
+      "what": "H2 (PROTOCOL_v2.json, pp. 197-198 -> Cat. 4833 pp. 194-195): DigiCert RFC 3161 pre-4833 freeze (PRE_4833_v2.sha256.tsr) + measure.py (9,999 controls) scored lex=0.5093 vs best control 0.1406 (z=24.73, 0/9,999, p=0.0001, bar 0.55 -> NOT VALIDATED on threshold due to line-wrapped/abbreviated words and 22=ll/18=z); tools/holdout/check.py -> 2 result(s) checked, result: valid.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "transcription",
+      "what": "Unified v3 edition (Cat. 4833 + Cat. 4834): applied impossiblebearclaw's palaeographic audit fixes on pp. 197-198, added 18=z and 22=ll (n>=2 across combined corpus), and passed docs/_replay.py --check (0 unmarked, 0 dropped) and docs/_validate.py (fr-modern: score -2.284, shuffled refit z=27.4, verdict: pass).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "verification",
+      "what": "Project review of PR #1692 (round 33). verify_4834.py PASS; _check_profile valid; _replay --check reproduces (1109 of 1119 valued units exact, 10 marked, 18 open codes); tools/holdout/check.py valid for v1 and v2 (RFC 3161 order; TSA chain not verified here); _validate pass (fr-modern). Transcription spot-checked against the contributor's crop of scans 101-102 (p194_L01-L04, p195_L01-L05): figures agree. destem (p194_L02) marked a hole: 273 of 307 cipher words (88.9%). Prior art: catalogue vetting of 8 Dec 2026 found no reading; nothing new found. reading_review A for both letters, key_evidence recorded (held-out p. 198), gaps reclassified for the read-in-part, open-avenues tier. The scans could not be opened from this session.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-10",
+      "model": "fr-modern",
+      "file": "validation.tsv",
+      "tokens": 1119,
+      "types": 23,
+      "tokens_per_type": 48.65,
+      "score": -2.284,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -7.587,
+          "sd": 0.743,
+          "max": -5.337,
+          "z": 7.1,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -4.508,
+          "sd": 0.081,
+          "max": -4.397,
+          "z": 27.4,
+          "p": 0.1429
+        }
+      },
+      "power": -2.284,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -2.284; polyphony 0.0; 18 unread tokens left out; annealer on real text reached -2.284"
+    },
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Recovered a 20-letter French numerical key from p. 197 ciphertext alone, validated on held-out p. 198 (H1: lex 0.7033, z 25.97, 0/9,999); the second held-out test on Cat. 4833 (H2: lex 0.5093, z 24.73) fell under its own 0.55 bar; unified under the 23-code key.tsv (1119/1137 tokens assigned; 273 of 307 cipher words read).",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured on reading.md with research/reading_audit/v10_relabel.py (cipher_markup ⟦⟧), recounted at review (round 33) after destem (p194_L02) was marked a hole: Cat. 4833 96/112 (0.857, 16 holes), Cat. 4834 177/195 (0.908, 18 holes), combined 273/307 (0.889, 34 holes). The contributor's NOTES figure was 274/307.",
+    "fraction_read_unit": "words",
+    "fraction_read": 0.889,
+    "codes_open": {
+      "open": 18,
+      "total": 1137,
+      "tokens_open": 18
+    },
+    "verification": [
+      "matched control",
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "impossiblebearclaw",
+        "role": "solution",
+        "date": "2026-12-10",
+        "source": "PR #1692"
+      },
+      {
+        "who": "impossiblebearclaw",
+        "role": "transcription",
+        "date": "2026-12-10",
+        "source": "PR #1692"
+      }
+    ],
+    "key_file": [
+      "key.tsv",
+      "SIGN-MAP.tsv"
+    ],
+    "gaps": [
+      {
+        "item": "Eight graphic nomenclator symbols (SQ, CRESC, MARS, VENUS, JUP, MERC, EARTH, TRI; 16 tokens) and two single numbers (7 in dant[?7]ig, 85 in rudo[?85]ina), kept [?code]",
+        "blocker": "workable",
+        "detail": "context suggests values for several (SQ Stanislas, MARS the Emperor, VENUS France, CRESC Russian or Saxon troops); the other cipher entries of the same copybook (catalogue described four cipher entries) and the Sapieha and Radziwill papers may carry the same symbols with a clear or glossed value"
+      },
+      {
+        "item": "Scribal slips (bracketed letters in reading.md: p[o]ur, qu' [o]n, crai[n]dre, [c]e, [p][o]u[r], empeche[r], po[w]iat, po[u]rrez, polo[g]ne, po[u]rro[ien]t, polonn[o]ises)",
+        "blocker": "no-key-material",
+        "detail": "the figures are as written on the scans (contributor's crops); no second copy or fair copy of these entries is known"
+      },
+      {
+        "item": "destem (p194_L02, 4.9.86.13.9.8.) after 'persuader de', before a clear 'etc.'",
+        "blocker": "workable",
+        "detail": "the figures decode to destem with the key; neither a French word nor an evident slip; the scan should be re-read at the line"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "agad-ar-172-pp194-195",
+        "transcription": "transcription_4833.txt",
+        "decryption": "decode_v3.txt",
+        "reading": "reading.md",
+        "reading_section": "Cat. 4833 (pp. 194-195, 1 August 1733)",
+        "translation": "translation.md",
+        "state": "read in part",
+        "language": "fr",
+        "cipher_markup": "⟦⟧",
+        "cipher_words": 112,
+        "holes": 16,
+        "read_share": 0.857,
+        "summary": "Cat. 4833 (1 August 1733, AGAD pp. 194-195): news for Sapieha from Warsaw during the interregnum: Holland and another power (tr.) declare to the Emperor (MARS, by context) that a war between him and France (VENUS) over Poland is no case of their alliance; a neutral power will help the Republic if asked; entry of the CRESC into Poland is feared. 96 of 112 cipher words read.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 33)",
+          "date": "2026-12-10",
+          "reader_kind": "model",
+          "independent": false,
+          "note": "Read reading.md section Cat. 4833 as French against decode_v3.txt and transcription_4833.txt (spot-checked against the contributor's crop of scans 101-102, lines p194_L01-L04 and p195_L01-L05: figures agree): the sentences hold (the declaration of Holland to MARS, the casus foederis, the neutral power's help, the CRESC and the remedy). One unbracketed word, 'destem' after 'persuader de' (p194_L02), is not French and was marked destem[?] here (a hole). 16 holes: the nomenclator symbols, the bracketed slips and destem. Not checked against the scans themselves (szukajwarchiwach not reachable from this session)."
+        }
+      },
+      {
+        "doc": "agad-ar-172-pp197-198",
+        "transcription": "transcription_4834.txt",
+        "decryption": "decode_v3.txt",
+        "reading": "reading.md",
+        "reading_section": "Cat. 4834 (pp. 197-198, 15 August 1733)",
+        "translation": "translation.md",
+        "state": "read in part",
+        "language": "fr",
+        "cipher_markup": "⟦⟧",
+        "cipher_words": 195,
+        "holes": 18,
+        "read_share": 0.908,
+        "summary": "Cat. 4834 (15 August 1733, 'Soli. Soli. Soli.', AGAD pp. 197-198): the majority is for SQ (Stanislas Leszczynski, by context) and the election is to be held in five or six days if he reaches Danzig in time; Rudomina writes from Mitau that nothing is to be feared from Muscovy; the Pope refuses to dispense from the oath; Sapieha's arrival is needed because his house is suspected. 177 of 195 cipher words read.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 33)",
+          "date": "2026-12-10",
+          "reader_kind": "model",
+          "independent": false,
+          "note": "Read reading.md section Cat. 4834 as French against decode_v3.txt: coherent from line to line (the plurality for SQ, the election in five or six days, Rudomina from Mitau, the oath at the dietines, the Pope's refusal, the suspicion on the Sapieha house, the starosta of Gulbin). 18 holes, the nomenclator symbols, two single numbers (7 in dant[?7]ig, 85 in rudo[?85]ina) and bracketed slips. Not checked against the scans."
+        }
+      }
+    ],
+    "human_check": {
+      "by": "impossiblebearclaw",
+      "date": "2026-12-10",
+      "result": "corrected",
+      "passage": "AGAD 1/354/0/35/172 pp. 197-198 (Cat. 4834, full 37 cipher lines)",
+      "note": "Blind human palaeographic check against AGAD scans 103-104 corrected p197_L06 9.2.7.1... -> 9.2.9.1... (election, closed top oval loop of 9), identified p197_L13 trailing 1. as clear date numeral {1.} (le 1. jullet), joined p197_L17 fondement, and noted two historical pencil 'a' annotations above 94. on p197_L04 and p197_L06."
+    },
+    "notes": "Unified two-letter edition (Cat. 4833 + Cat. 4834): H1 VALIDATED (z=25.97, 0/9,999), H2 z=24.73 (0/9,999, 0.5093 vs 0.55 bar), docs/_replay.py --check 0 unmarked/0 dropped, docs/_validate.py fr-modern verdict pass (z=27.4), combined v10_relabel read_share=0.893.",
+    "key_evidence": "Held-out passage: the 20-code key recovered from p. 197 alone was frozen (DigiCert RFC 3161, protocol/PRE_UNMASK_v1.sha256.tsr) before p. 198 was transcribed, and read p. 198 at lex 0.7033 against a best of 0.1900 for 9,999 shuffled keys (z 25.97, VALIDATED, tools/holdout/check.py valid). The second test (key_v2 on Cat. 4833) scored 0.5093 against a best control of 0.1406 but under its own 0.55 bar (NOT VALIDATED)."
+  }
+}

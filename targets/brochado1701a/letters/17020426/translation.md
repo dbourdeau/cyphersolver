@@ -1,0 +1,1 @@
+In this situation it would be good for you to let it be known that [166] desires nothing more than union with the queen, but that it is necessary to exit honourably the alignment in which it presently stands with [170].

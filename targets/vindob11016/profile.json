@@ -1,16 +1,16 @@
 {
  "schema_version": 1,
  "target": "vindob11016",
- "title": "Arabic letter in a secret script, Ihnas, 9th c. (ÖNB P.Vindob. A. P. 11016)",
+ "title": "Arabic letter in a secret script, Ihnas, 9th c. (ÖNB P.Vindob. A.P. 24215 and 11016)",
  "documents": [
   {
-   "id": "recto1-11",
-   "shelfmark": "ÖNB Papyrussammlung, P.Vindob. A. P. 11016 recto, lines 1-11",
+   "id": "joined-recto",
+   "shelfmark": "ÖNB Papyrussammlung, P.Vindob. A.P. 24215 and 11016, joined recto",
    "date": "3rd c. AH / 9th c. AD",
    "year": 850,
    "country": "Egypt",
    "route": "unknown (Ihnas / Herakleopolis, Egypt)",
-   "language": "unknown",
+   "language": "Arabic",
    "cleartext_in_document": "separate passages",
    "plaintext": {
     "location": [
@@ -19,28 +19,28 @@
     "source": "none found; ÖNB description: 'Inhalt unbekannt', unpublished"
    },
    "length": {
-    "tokens": 129,
-    "distinct": 36,
+    "tokens": 90,
+    "distinct": 21,
     "unit": "symbols",
     "measured": true,
-    "file": "tr/draft1_signs.txt"
+    "file": "tr/selected.txt"
    },
    "transcription": {
-    "by": "llm from images",
-    "source": "ÖNB IIIF DTL_4865249 canvas 1 at 636 px, line crops upscaled 3x",
+    "by": "mixed",
+    "source": "Karabacek’s drawing in Szemethy, ÖNB, fig. 7. See tr/karabacek19.txt and SOLUTION.md.",
     "image_quality": "poor",
-    "notes": "Four readings (tr/reader1.md, second_reader.md, reader3.md, reader4.md); majority consensus in tr/consensus2.txt: 77 signs with a majority label, 9 wildcards. The measured length is that of draft 1."
+    "notes": "minimumnz transcribed the drawing. The measured length covers the selected groups in solve844.py only."
    },
    "read": "not read"
   }
  ],
  "system": {
   "types": [
-   "undetermined"
+   "monoalphabetic"
   ],
-  "summary": "Right-to-left secret script of about 18 Greek/Coptic-like signs joined like Arabic, with an Arabic-looking word-final group and colon dividers; Karabacek (1894) took it for a substitution cipher of Arabic; system not established.",
+  "summary": "A fixed right-to-left substitution reads Arabic words across the join.",
   "symbol_kind": "letters and symbols",
-  "distinct_symbols": "unknown",
+  "distinct_symbols": 21,
   "diacritics": {
    "used": "unknown"
   },
@@ -54,10 +54,10 @@
    "present": "unknown"
   },
   "key_order": "unknown",
-  "word_division": "unknown",
+  "word_division": "separator symbol",
   "doubled_letters": "unknown",
   "sibling_key": "unknown",
-  "notes": "The circle makes up about a quarter of the signs (null, vowel sign or alif?). The colon marks may be dividers or letter dots."
+  "notes": "Colon-like dividers usually separate words. The ring gives wāw. Some diacritic distinctions remain uncertain."
  },
  "conditions": {
   "prior_solution": {
@@ -68,22 +68,26 @@
   },
   "inputs": [
    "images",
-   "cleartext context"
+   "cleartext context",
+   "published reading"
   ],
   "attack": "ciphertext-only",
   "human_role": "Requested the investigation and publication.",
   "tools": [
    "Python annealer (sa2.py)",
    "Arabic, vocalised Arabic, Coptic and Greek n-gram models",
-   "names lexicon test"
+   "names lexicon test",
+   "join_search.py and join_search.cpp with lang ar-mamluk and ar-jahiz",
+   "solve844.py with al-Ṭabarī, OpenITI Shamela0009783BK1"
   ],
   "models": [
    "Claude Opus 5.5",
-   "Claude Fable 5.2"
+   "Claude Fable 5.2",
+   "OpenAI Codex (GPT-6)"
   ],
-  "sessions": 2,
+  "sessions": 4,
   "first_date": "2026-11-15",
-  "last_date": "2026-12-07"
+  "last_date": "2026-12-16"
  },
  "solution": [
   {
@@ -168,19 +172,97 @@
    ],
    "what": "Names from the verso iqrār (شنوده, اهناس) and letter formulas tested by pattern against every word-aligned window. حالك (line 9) and والله (line 4) fit if the short-upright sign is a second lām and the tailed sign is ه, but the rest of the text stays non-words; judged overfit.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "literature search",
+   "what": "Szemethy (ÖNB, 30 Nov 2026) identifies A.P. 24215 above A.P. 11016 and publishes Karabacek’s notes and drawing in figs. 6–7.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "transcription",
+   "what": "Encoded the 19 rows of the drawing through the two cipher signs on the first mixed line. Line 3 is a gap.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "what": "check_join.py locates the printed groups on lines 5, 8 and 11. The line 5 cup value conflicts with the line 1 and 7 pencil trials if treated as one sign.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "control",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Synthetic substitution at 147 letters recovered 147/147 intact and 138/140 after splitting and masking.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Free and constrained keys on the reunited drawing with marks pooled or separate. The cup varies after omitting lines 1, 5 and 7. No continuous reading.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "repeat/pattern analysis"
+   ],
+   "what": "Pooled free score exceeded 99 within-line and 99 interior shuffles. Four assignments survived each single-row omission, still unverified.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "control",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "ar-jahiz recovered 146/147 clean and 134/140 split. Across two models and four manuscript variants, jointly masking five pairs weakens the article hypothesis. Row 16 depends on pooling the slit loops.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "statistical test"
+   ],
+   "what": "Fit each part separately against a normalized Arabic dictionary. Top keys agree on eleven shared labels. Four joint keys share 19 of 21 assignments. See SOLUTION.md.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "method": "not solved",
-  "method_basis": "The fold reproduces historical assignments but no independently verified sentence. The four reader-9 transcriptions yield no adjacent group pair attested in the documentary-letter corpus.",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "No fixed values in the dictionary search. Each part predicts words on the other under the same substitution.",
   "contribution": [
-   "none"
+   "key recovered",
+   "transcription"
   ],
   "class": "not read",
   "fraction_read": 0,
   "verification": [
-   "none"
+   "key confirms"
   ],
-  "notes": "The group on line 1 matches Karabacek’s printed example. The interpretation of the raised ring on line 4 remains uncertain."
+  "notes": "Words and phrases only. No continuous sentences counted. Claudia Szemethy reported the join in the ÖNB blog, 30 November 2026, fig. 7.",
+  "credits": [
+   {
+    "who": "minimumnz",
+    "role": "transcription",
+    "note": "Karabacek’s drawing of A.P. 24215 and 11016",
+    "date": "2026-12-12"
+   }
+  ],
+  "key": "partial"
  }
 }

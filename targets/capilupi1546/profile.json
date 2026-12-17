@@ -206,6 +206,74 @@
     "from": "Rome",
     "to": "not stated"
    }
+  },
+  {
+   "id": "c2188-44r-44v",
+   "read": "read in part",
+   "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera C, Capilupi Camillo, cc. 44-47 (catalogue 2188); 44r-44v",
+   "date": "11 Dec 1545 (clear dateline 'Da Bolduch alli xi di decemb. 1545', as transcribed; the catalogue gives 10 Dec)",
+   "year": 1545,
+   "country": "Netherlands",
+   "route": "Camillo Capilupi ('Bolduch', 's-Hertogenbosch) -> Ferrante Gonzaga",
+   "language": "Italian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No gloss or decipherment on the leaves (catalogue review batch b68, 4 Nov 2026); none found in the repository.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 1042,
+    "unit": "symbols",
+    "measured": true,
+    "file": "merchant_2188/measure_input_44r44v_pass1.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Jason Alan Merchant (issue #1650, 10 Dec 2026): Gemini from 1:1 Estense IIIF crops (Pass 1), and a post-decode re-check (Pass 2, not blind); not checked on the image here",
+    "image_quality": "unknown",
+    "notes": "System Y. These pages were in the build set of KEY-1555 (Dudout's working dossier), so they are not a test of the key."
+   },
+   "places": {
+    "from": "'s-Hertogenbosch",
+    "to": "not stated"
+   }
+  },
+  {
+   "id": "c2188-46r-46v",
+   "read": "read in part",
+   "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera C, Capilupi Camillo, cc. 44-47 (catalogue 2188); 46r-46v",
+   "date": "11 Dec 1545 (clear dateline 'Da Bolduch alli xi di decemb. 1545', as transcribed; the catalogue gives 10 Dec)",
+   "year": 1545,
+   "country": "Netherlands",
+   "route": "Camillo Capilupi ('Bolduch', 's-Hertogenbosch) -> Ferrante Gonzaga",
+   "language": "Italian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No gloss or decipherment on the leaves (catalogue review batch b68, 4 Nov 2026); none found in the repository.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 348,
+    "unit": "symbols",
+    "measured": true,
+    "file": "merchant_2188/measure_input_46r46v_pass1.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Jason Alan Merchant (issue #1650, 10 Dec 2026): Gemini from 1:1 Estense IIIF crops (Pass 1), and a post-decode re-check (Pass 2, not blind); not checked on the image here",
+    "image_quality": "unknown",
+    "notes": "System Y. Held out of the key build; Gemini had applied the key to 46r before writing Pass 1 (his notes), so only 46v is fully blind."
+   },
+   "places": {
+    "from": "'s-Hertogenbosch",
+    "to": "not stated"
+   }
   }
  ],
  "system": {
@@ -365,6 +433,36 @@
    ],
    "what": "Integration of PR #984: the contributor's patch dudout/capilupi1546-planche-2511.patch applied (02r recoded in transcription_02r.txt, decryption.txt, reading.md and translation.md; the review's decoder, longest code first with KEY-1555.json, gives the patched 02r line exactly). Counts of 02r, sure of 128: 118 (12 Nov) -> 120 after sheets C and R (contiene, sheet R q09; senza, sheet C q05) -> 121 after plate 2511 (quasi, q06 answered 0) -> 122 after the interlinear rule and plate 2511c (suplica, '5 1' confirmed blind, controls 3 of 3). 02r: 122 sure, 4 probable, 0 restored, 2 unresolved = 95.3 % sure (read_share 0.922 -> 0.953). System Y with 02r alone recoded: 635 of 692 sure = 91.8 % (0.912 -> 0.918). The class of 02r stays read in part: every gain comes from sign checks and the interlinear rule, and a sign check does not change a class. The other folios keep the 12 Nov figures; their sheet C and R corrections are in the contributor's local copies only.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Issue #1650, round 34: catalogue 2188 (Camillo Capilupi, Bolduch, 11 Dec 1545, Estense cc. 44-47), decoded by Jason Alan Merchant with KEY-1555.json unchanged (gist jasonm-ai/9d8c7b0, rev 27e50bd; Gemini transcription, Claude Opus 5.5 decode). Re-run here with the frozen measure_1555.py and lexicon (hashes checked) on his Pass-1 digits: 46r+46v M 0.821 (controls max 0.152) PASS; 44r-44v M 0.764; all M 0.778. 44r-44v were in the key's build set, so only 46r-46v are held out (49 words). Strict count, with the post-decode Pass-2 corrections as holes: 191 of 211 cipher words sure (90.5%); 46r-46v 45 of 49. Read in part. Digits not checked on the image (Estense host refused by this session's proxy).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Issue #1650, round 36: blind second digit transcription of catalogue 2188 cc. 44r-46v by Jason Alan Merchant with Claude Opus 5.5 (gist jasonm-ai/f581cd8, rev a86433c; copied to merchant_2188/blind2/), self-reported as made before Pass 1/2, the decode or KEY-1555 were opened. Recomputed here: 1,393 blind digits; line-by-line difflib agreement 1382/1394 with Pass 1 and 1378/1394 with Pass 2; held-out 46r 199/199, 46v 148/149 (46v_01, doubtful in both). Frozen measure_1555.py on the blind 46r+46v: M 0.808 (controls max 0.152) PASS; all 44r-46v M 0.768. His non-blind second look (not checked here; Estense host refused): 3 blind slips, 4 Pass-2 errors (three of them post-decode changes), 8 unsettled. Strict count unchanged, 191 of 211 sure (90.5%).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "literature search",
+   "what": "Escalation print step: web searches in Italian and English for printed editions and prior readings of Ippolito Capilupi's cipher letters to Ferrante Gonzaga. Found: Chiesi's essay on the Capilupi-Ferrante Gonzaga correspondence (print, not online, not seen), Campori 1866 (two clear letters from Rome), and Matthew Kennedy's Zenodo edition (DOI 10.5281/zenodo.24473020) of catalogue 2188 and c. 48-50, which gives no key for cc. 80a-80h.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "sibling key",
+   "what": "Escalation known-keys step: the 1556 and 1560 tables tried in capilupi1545 do not fit (16 of 48 sign names; a dotted syllabary); the keys of gonzaga1542, francescoeste1546 and marignano1546 are shape-sign tables, not digit-string codes, and were not applied.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -404,6 +502,13 @@
     "who": "bourdeau",
     "role": "pointer",
     "note": "catalogue 1555 (Ippolito Capilupi to Ferrante Gonzaga, Estense, Autografoteca Campori, cc. 80a-80h)"
+   },
+   {
+    "who": "jasonm-ai",
+    "role": "transcription",
+    "note": "issue #1650: catalogue 2188 (Camillo Capilupi, cc. 44-47) transcribed (Gemini) and decoded with this target's KEY-1555, reading and counts; system X negative control; capilupi1545 c. 48 and c. 49r re-transcribed",
+    "date": "2026-12-10",
+    "source": "issue #1650"
    }
   ],
   "gaps": [
@@ -413,19 +518,19 @@
     "detail": "about 1,400 digits in another hand and system; the second-hand glosses are partial and not alignable (8 = i on 03r, l on 09r). Not attacked. A table or a clear copy would open it"
    },
    {
-    "item": "'mm' where t or l is needed (code 11)",
-    "blocker": "open-codes",
-    "detail": "dargmmi (04r), imperammor and demmo (05r), inmmender (06r), demmo (06v): a transcription confusion or a missing code; also 'mignor' for 'signor' twice (06r, 06v). To check on the images"
+    "item": "02r: 4 probable and 2 unresolved words",
+    "blocker": "workable",
+    "detail": "122 of 128 sure (95.3 %), read in part by rule; not blocked from outside, not re-checked on the image on 14 Dec 2026"
    },
    {
-    "item": "05r under the read bar",
-    "blocker": "illegible",
-    "detail": "139 of 148 words sure or probable (93.9 %); 8 restored words and 1 unresolved; the restored places to be checked on the image"
+    "item": "05r under the read bar (93.9 %)",
+    "blocker": "workable",
+    "detail": "139 of 148 words sure or probable; 8 restored words and 1 unresolved, to be checked on the online Estense image"
    },
    {
     "item": "the key on capilupi1545 c. 48 and c. 49r",
-    "blocker": "not-attempted",
-    "detail": "same system; the key should apply; not done here"
+    "blocker": "workable",
+    "detail": "same system; the key gives Italian runs on first-pass digits but the pages were in the build set; re-transcribe, compare with Kennedy's Zenodo edition (DOI 10.5281/zenodo.24473020, Part III)"
    },
    {
     "item": "date of the letters",
@@ -438,9 +543,9 @@
     "detail": "labels 01-09 follow the order of the Lodovico images of cc. 80a-80h; the mapping to the cartae has not been checked"
    },
    {
-    "item": "a human reader for transcription and reading",
-    "blocker": "not-attempted",
-    "detail": "no human palaeographer has checked either"
+    "item": "catalogue 2188 (cc. 44-47): 8 unsettled cells, 14 restored words, a human check",
+    "blocker": "workable",
+    "detail": "194 of 211 cipher words sure (91.9 %); Estense images online"
    }
   ],
   "notes": "Two letters of Ippolito Capilupi in two cipher systems. System Y (02r, 04r, 05r, 05v, 06r, 06v, 07r) read with a key proposed by Claude Fable 5.2 and measured on the held-out folio 05r. 670 of 692 words sure or probable (96.8 %), strict 91.8 % since 02r was recoded (PR #984; 668, 96.5 % and 91.2 % before); 05r+05v 94.3 %, read in part. System X (03r, 09r, about 1,400 of 5,773 transcribed digits) not attacked. Same system as Camillo Capilupi's c. 48 and c. 49r (capilupi1545); not the homophonic alphabet of Camillo's 8 May 1545 letter there.",
@@ -536,6 +641,24 @@
     "language": "it",
     "state": "decoded, not read",
     "summary": "Second cipher system with partial second-hand glosses. Not attacked."
+   },
+   {
+    "doc": "c2188-46r-46v",
+    "label": "Camillo Capilupi, Bolduch ('s-Hertogenbosch), 11 Dec 1545, to Ferrante Gonzaga (catalogue 2188, cc. 44r-46v)",
+    "transcription": "merchant_2188/transcription_pass1.txt",
+    "decryption": "merchant_2188/decryption_pass1.txt",
+    "reading": "merchant_2188/reading.md",
+    "translation": "merchant_2188/translation.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.919,
+    "summary": "Camillo reports a talk with the nuncio Dandino about Ferrante's hold on the priory of Barletta, the affair of Parma, the Spaniards and the dissuasion of Milan. The nuncio hints at a compromise: the title stays with Ferrante, and the prior gets a pension until the Pope compensates him. Someone has spoken of Ferrante to the Emperor and found him well disposed.",
+    "reading_review": {
+     "grade": "B",
+     "by": "maintainer review, round 34 (Claude Opus 5.5)",
+     "date": "2026-12-10",
+     "note": "Jason Alan Merchant's reading (issue #1650). The decode was reproduced with the frozen key and measure, and the 16 holes were recounted. Strict share: 194 of 211 cipher words sure (91.9%, Pass-1 digits; corrected 11 Dec 2026 after issue #1650 comments: cotzichi = comunichi and gra[n] [m]ale = gran male, 3 more sure words; the post-decode corrections count as holes). 44r-44v were in the key's build set. The digits and the clear text are one machine transcription, not checked on the image. The English translation was made in this review."
+    }
    }
   ],
   "parts": [

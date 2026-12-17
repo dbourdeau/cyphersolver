@@ -19,6 +19,7 @@ The record identifies the recipient as the Secretariat of State. The working edi
 ## Files and reading order
 - `key.txt`: current CTTS key; `?` remains tentative.
 - `transcription/all.txt`: exact CTTS grouped ciphertext, export order P1/P3/P4/P5.
+- Image ids: the transcription labels the pages P1..P5 (`I30780_P*`); DECODE lists them as I30781-I30785, and the page labelled P3 is f. 6r = I30783 (the first cipher page in reading order).
 - `decryption/all.txt`: exact CTTS automatic key application; not the edited prose.
 - `edited/all.txt`: full existing edited Italian rows, reordered P3/P4/P5/P1.
 - `edited/edits.txt`: original CTTS aggregate.
@@ -34,6 +35,9 @@ The record identifies the recipient as the Secretariat of State. The working edi
 The attack recovered the grouping of a continuous digit stream into single-digit letters, two-digit letters and syllables, and four-digit word/name codes. Repeated Italian words and crib testing constrained the values; the roughly alphabetical nomenclator helped extend them. The manuscript was revisited to correct touching-digit ligatures, duplicated boxes, and the marked 04 = qu versus plain 04 = che. Values were checked across the four cipher pages. No matching historical key or decipherment was used. Clear words interspersed in the letter supply context, not a parallel decipherment of the cipher passages.
 
 The rejected Francia 346 key, noisy OCR, and proposed generic null-5 rule did not supply the solution. No general null-5 rule was accepted. The double-digit ligatures require image checks; they cannot be inferred solely to force fluent language.
+
+## Image verification (issue #1961)
+Andrew Beling (ajbeling), with AI readers, compared f. 6r (P3 = I30783), cipher lines 2-4, with the image: line 2 read blind (56 figures), lines 3-4 with the transcription in hand (110 figures). 166 figures in all (about 4 percent of the letter), no difference from `transcription/all.txt` lines 16-18 (26 + 26 + 33 tokens, 2 of them cleartext). No token division was tested and no value changed. This is an image check by AI readers, not a person's reading review, and it is not counted as one.
 
 ## Remaining gaps
 - 2698 in the Sedan date — blocker: no-key-material. One occurrence after venti; the day must remain twenty-[…], not a guessed precise date.

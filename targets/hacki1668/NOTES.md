@@ -4,7 +4,7 @@ Status: in progress (round 32, 9 Dec 2026). A full decode of the letters without
 Kvant, but it is not yet counted in words, about a hundred of its nomenclator tokens rest on values found only from
 alphabetical position and context, and its glosses and folio list have not been compared with the manuscript from here
 (the Folia viewer is refused by this session's network proxy, which is not an outside blocker). Catalogue 1169 is claimed
-for Viktor Kvant until 23 Dec 2026.
+for Viktor Kvant until 23 Dec 2026. Round 33 (10 Dec 2026, PR #1673): word file counted, 753 of 870 (86.6%) witnessed; not compared with the manuscript.
 
 Montpellier, BU historique de médecine (Université de Montpellier), H 258 (papers of Queen Christina): t. 4, ff. 313-352
 (Foli@ 3642) and t. 4 bis vol. 1, ff. 55-60 (Foli@ 3648). Père Michel Antoine Hacki, Cistercian prior, Christina's agent in
@@ -62,6 +62,30 @@ tokens on AC values are holes until a gloss, a clear copy or a period key suppor
 of them to a short range, which makes them good candidates but not readings. Several letters, by the contributor's own run
 figures, have a fifth or more of their runs on AC values (31 Jan 1669: 19 of 53 runs; 20 Feb 1669: 7 of 29).
 
+## Round 33 (10 Dec 2026): his follow-up files (PR #1673, comment of 10 Dec on issue #1646)
+
+Files: `words_13_letters.tsv` (one row per cipher word: letter, folio, line, run, groups, value, source, status),
+`verify_and_validate.py` (stand-alone replay and validation), `lolo_validation.json` and README brought into line with it.
+
+- **Replay** (`verify_and_validate.py`, run here): 537 runs (6 cut at the gutter) and 870 cipher words, 0 mismatches.
+  Leave-one-letter-out validation over the 7 glossed or clear-copied letters: pooled 0.8448 (1,143 of 1,353 letters),
+  every letter far above its 200 shuffled controls (best control at most 0.291); French lexicon coverage of the pure
+  two-digit runs 0.814 against at most 0.431. He explains the earlier README/JSON differences by unsorted set iteration;
+  the script now reproduces the JSON.
+- **Count** (word file, AC/P/U/gutter words as holes): **753 of 870 cipher words (86.6%)** witnessed (W); 102 AC, 4 P,
+  5 U, 6 gutter. Each W row names the folio and line of its witness; the witnesses were not compared with the manuscript.
+  Per letter he finds 342r-v 9 of 9, 313r-v 26 of 28, bis 57r-58r 25 of 27 (not re-derived here letter by letter).
+- **The 32 AC codes** (102 tokens) occur in none of his seven glossed or clear-copied letters; t. 9 not yet searched.
+- **Glosses, by his image check** (not checked here): 313r-v one glossed run of 16 (313r l. 7, "c o m i t e m"); 317v two
+  fragments ("pro" over 546, "le t" over 4991), the rest of 317r-318r bare; bis 55r-56r is the glossed letter (11 of 12
+  runs), bis 57r-58r has none. **16 Nov 1668**: 328r-v carries no gloss, but the clear copy on 329r-v runs from 328r l. 1
+  to 328v l. 10 (skipping the group 615040080 on 328r l. 2), leaving only the close and the four-line postscript. If this
+  holds on the manuscript, that letter is found deciphered at the time apart from those lines, its words are read from the
+  period copy, and catalogue 1169 narrows accordingly.
+- **Not checked here.** folia.univ-montp3.fr is refused by this session's network proxy (our network, not an outside
+  blocker), so nothing in the word file, the glosses or the f. 329 copy has been compared with the manuscript. In
+  progress: 86.6% under the bar, with the AC codes and the manuscript check workable.
+
 ## Conflicts with issue #1135
 
 - Glossed letters. Brice Dudout listed glosses on t. 4 ff. 313, 316-317, 323-326, 338-339, 344 and bis ff. 55-57. The
@@ -86,6 +110,12 @@ figures, have a fifth or more of their runs on AC values (31 Jan 1669: 19 of 53 
   one of the same sources gives them.
 - Manuscript check of the transcriptions, the glosses, the clear copies on ff. 329 and 345 and the folio list - blocker:
   workable (Folia is refused only by this session's network proxy).
+- The folio count against issue #1135 (section "Conflicts with issue #1135" above) - blocker: workable; our question to
+  Brice Dudout on #1135 (10 Dec 2026, repeated 17 Dec) is unanswered: Viktor Kvant counts ff. 313 and 317 and bis 57r-58r
+  as unglossed and reports a clear copy of 16 Nov 1668 on ff. 329r-v; which runs on those leaves carry glosses, or his
+  88-code gloss key, would let the two counts be compared. #1135 was closed when its last item, the 1172 reading (PR
+  #2479, `targets/delmonte1672`), was merged on 17 Dec 2026; the question is kept here, and a manuscript check of those
+  leaves would settle it without his answer.
 - The six gutter cuts (327v l. 5, 8; 330v l. 8; 349v l. 8, 11; 351v l. 3) and the deleted ink at 327v l. 8 - blocker:
   needs-physical-access for the gutter if the microfilm scan cuts them (to be confirmed on the images).
 

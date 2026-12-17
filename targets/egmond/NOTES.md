@@ -1,6 +1,6 @@
 # Charles of Egmond, BnF français 3015 no. 8
 
-Status: read, with minor uncertainties retained. Already solved by George Lasry in 2023 (key on cryptiana GL.htm §2; he pointed this out on 21 Sept 2026): this reading is an independent re-solution, not a first reading.
+Status: independently re-solved, with minor uncertainties retained. Gédéon Busken Huet and Jacobus Simon van Veen published the decipherment in 1899. George Lasry recovered the key in 2023 (Cryptiana, GL.htm §2). The project found both earlier readings after its own recovery. [Earlier edition and comparison](PRIOR_DECIPHERMENT.md).
 **22 Oct 2026, reading audit:** the ciphered address (three lines, "A mon bon cousin / Monsieur le grant maistre / de France") is *not prose* in profile.json; the letter body reads.
 
 

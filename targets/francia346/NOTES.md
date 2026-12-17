@@ -106,12 +106,139 @@ GitHub attachments, which this session cannot fetch, so the per-token evidence w
   He is right that the two rules conflict for 26. Not resolved here.
 - R5640 stays as it is in the Remaining gaps below; the proposals are a lead for the open-codes gap.
 
+Cross-check by Brice Dudout (@bdudout), issue #1650 comment of 10 Dec 2026 (round 33), recorded from the comment,
+not re-run here. On his own transcription of R5640 f. 237v (frozen before these values were known; the "99" line
+re-checked on the image), decoded with Lasry's key as in `ceva1632/cipher.py` (2x pairs as nulls, 6 as separator), he
+forced each value at every token boundary where it can sit and compared parse costs:
+- Fit in every viable context, no conflict with his nomenclator: 99 nel (1 place, "che non si tronchi nel bel
+  principio"), 494 quando (2; "se" also fits, but quando sits between 493 questa and 495 quanto), 898 lettere (1),
+  130 Pinerolo (1), 330 Sig.r (1; his earlier parse read 33 = gli there, without sense), 458 havendo (2, both before
+  "io"), 480 onde (1).
+- Doubtful or not testable: 457 haver (an infinitive does not fit one of its two places; the other leaves a residue),
+  718 lettera (the preceding residue stays unread), 878 heretici and 943 ministri (each needs an extra null), 448 esser
+  (no viable place in R5640).
+- With the seven fitting values counted as probable, his share of R5640 read rises from 86.3% to about 90.3% (205/227),
+  under 95%. None is confirmed by a contemporary decipherment, so nothing changes in the key files or counts here.
+- His transcription of R5640 is not in this repository; it would let the cross-check be re-run. (A transcription of R5640 by him, posted in issue #501 on 14 Nov 2026, is in `research/dudout_2026-10-29/R5640_f237v_digits.txt`; whether it is the frozen one he used was not checked.)
+
+## Issue #1650, round 34 (10 Dec 2026): Jason Alan Merchant's files and his check against the 1633 decipherments
+
+His files are now in a gist: jasonm-ai/6c93e7522cd52beba7e2b4f5de5061a1, revision 6d2b7c6 of 10 Dec 2026, read here.
+It holds `1-note.md`, `2-R5640-reading.md` (a graded reading in Italian and English with a value table),
+`3-R5640-line-by-line.txt`, `4-joyeuse-f539-corrections.md` (applied in `targets/joyeuse`) and
+`5-clerk-decipherment-check.md`. His R5640 reading is built on Brice Dudout's digits, and he did not compare them with
+the image. He says he worked with AI assistants (Claude, with leads from Gemini).
+
+**The check against the decipherments of the time (his comment of 10 Dec, 19:00, file 5).** DECODE gave him access to
+the images. He transcribed the clerk's decipherment on R5626 f. 155r, R5646 f. 269r and R5655 f. 324r, and he aligned
+each code with the word the clerk has at that place. He reproduces no image.
+- Confirmed by the clerk, as he reports it: 130 Pinerolo (R5646 "ancorché Pinerolo restasse al Re di Francia"; R5655
+  "il pensiero di Pinerolo"), 445 così (R5655 "il maneggio di così sant'opera"; R5646 "col sussidio così grosso"), 898
+  lettere, 330 Sig.r, 943 ministri, 444 come, 440 ancorché, 489 qualche, 450 far, 347 Spagna, 348 Spagnoli, 403 Venetia,
+  404 Veneti, 749 Commissarij, 901 Legatione, 951 Madrid, 101 officij and 710 confini. He also reports that the ledger's
+  451, 481, 491, 493, 495, 110, 153 and 930 hold.
+- New codes: 484 poiché (confirmed); 719 Nuntio and 933 S.M.tà [Christianissima] (strong); 113 perciò and 475 massime
+  (likely).
+- Not supported: 844 Gostavo (the clerk has "di q[…] Sig.ri" there); 931 Mons.r (the R5655 place reads "di una buona
+  pace"). 317 stays open (blotted in the decipherment).
+- 445: the 1632 reading "tanto" (`key.tsv`, from the R75/R84 readings of `targets/ceva1632`) is contradicted twice. That
+  ceva1632 reading needs a re-check (lead, not done here).
+  Answer to his question "where did you get *così* for 445?" (issue #1650, 11 Dec 2026): from him, not from us. *Così* is his own reported
+  value (round 34 comment, three places: R5655 "così sant'opera", R5646 "così grosso", R5633 "se così giudicassero"; his file 6); no one here derived
+  it. `key.tsv` row 445 says *tanto*, from `targets/ceva1632` R75 f. 82r (listed in `R75_reading.md` among the words carried by f. 82r alone,
+  `e<445> sotopo`), where the figures are a code, not a clerk word. A clerk's *tanto* there against three 1633 *così* means a misplaced word
+  in R75 or two values for one code. Not settled: 445 stays *tanto* in `key.tsv`, *così* is a lead, and R75 f. 82r on DECODE needs a re-look (not openable here).
+
+**What was checked here.** The decipherment leaves need a DECODE login, so the clerk's text itself was not seen, and
+his transcription of it is not verified. What could be checked was checked. In this folder's machine transcription
+the codes stand where his quoted clerk words fall:
+- R5646 f. 268r C10 `[910]busidio [445]groso` and C19 `[440][130]`.
+- R5655 f. 323r C12 `noi[113]`, C13 `negio di[445] santopera`, C14 `[475]co nuoui acident`, C19-C20 `[450] [489]` before
+  "cosa", `di [317]ho riconosciuto`, and C21 `di[347]` and `pensiero di [130]`.
+- In Dudout's R5626 digits (`research/dudout_2026-10-29/R5626_f154r_digits.txt`), L02 has 451, 719, 933 and 484 in
+  the order of the clerk's "fatta per il Nuncio da S.M.tà ... che poiché gli Spag.li".
+- The ceva1632 cipher's three-digit codes run in alphabetical order (his structural point), and the new values sit
+  in that order: 484 poiché between 481 però and 489 qualche; 475 massime next to 473 mentre (both m, the order holds by first letter only); 113 perciò in the 1xx p-r
+  run.
+
+**Status of the values.** They rest on a contemporary decipherment, as one contributor reports it, with the positions
+checked here. They are recorded as probable leads. They are not entered in `key.tsv` and do not change the counts of
+this folder. Adopting them means re-grading `key.tsv` and re-decoding the 22 record pages: a workable next step. For
+R5640 (no decipherment survives), four of his proposed values now have outside support (130, 898, 330, 943). 99, 494,
+457, 458, 480, 718, 878 and 448 still have none. On Dudout's count R5640 stays under 95%.
+
+His gist also proposes 757 Casale, 953 Mantova and 175 Regina from three letters with no decipherment (context and
+order only). They are recorded, not checked.
+
+## Issue #1650, round 35 (10 Dec 2026): three more 1633 decipherments, and the final R5640 edition
+
+From issue #1650 by jasonm-ai (Jason Alan Merchant), comment of 10 Dec 2026, 20:36 UTC, and his gist
+jasonm-ai/6c93e7522cd52beba7e2b4f5de5061a1, revision c365c8e (10 Dec 2026, 20:37 UTC), new files
+`6-clerk-decipherment-check-2.md` and `7-R5640-final-edition.md`. Copies of his gist's files on Francia 346 (1, 2, 3, 5,
+6, 7) are now in `merchant_1650/`, unchanged. As before, the clerk's words are his own transcription of DECODE leaves
+that we cannot open, so they are recorded as his report.
+
+**The clerk's decipherments of R5629 f. 173r, R5633 ff. 189r-v and R5637 f. 212v (file 6).** On 173r and 189r-v the
+clerk wrote the words between the cipher rows. He reports:
+- 931 = Mons.r Bichi, four times in R5633 ("a M.r Bichi e comune", "a V.S. et a M.r Bichi", "né M.r Bichi con alcuno",
+  "nella cifra a M.r Bichi"). This settles the round-34 "not supported" note on 931 (he had tried "Mons.r" alone).
+- 718 = cifra, not lettera, twice in R5633 ("La cifra che io scrivo", "nella cifra a M.r Bichi").
+- Confirmed: 457 haver (x3, R5629), 448 esser, 494 quando, 577 Cardinale (x2, R5637), 580 Card. Antonio, 998 nella,
+  445 così (a third time), and again 440, 330, 450, 489, 474, 777 Crequi, 938 Monsieur.
+- New, likely: 581 Card. Richelieu (twice), 109 Pontificato, 879 Imperatore (once).
+- 317, 145 and 937 do not occur in these leaves and stay open.
+
+**Checked here.** These three records are not in this folder; prabal-rje's machine transcription and decode of them
+are in https://github.com/prabal-rje/branicki-1757/tree/main/francia-346-full (commit b647718, read 10 Dec 2026). In
+those decodes each code stands where the clerk word he quotes falls:
+- R5633 f. 189r C01 `[322][718] cheio scriuoa [931]e comunea` ("La cifra che io scrivo a M.r Bichi e comune");
+  C14 `nz[931]alcuno`; f. 189v C06 `{~v.s.}eta [931]`, C11 `[931]con alcuno`, C17 `[998 ?nella]il[718] a[931]`;
+  f. 189r C17 `dopodieci anidi [109][494] niuno piusi ricord`; and `al [330][581 ?cardinale richelieu] se[445]`.
+- R5629 f. 173r C07 `[448]in gratia sua`; C03 `no[457] adato`; C18 and C22 `[457]ebe` (haverebbe); C06 `in personadel
+  [580][457]`.
+- R5637 f. 213r C02 `l ambasciaria [821][879]` and `de [330][577]`.
+So the positions fit. The words themselves rest on his reading of leaves we have not seen.
+
+**The final R5640 edition (file 7).** It is built on Brice Dudout's digits
+(`research/dudout_2026-10-29/R5640_f237v_digits.txt`), with his value grades. He reports an image check (DECODE
+IMG_R5640_I30863_P2): the last digit of Dudout's L19 is 0, not 6 (`...784 60`, not `...784 66`), which gives "di
+Benavides" without emendation; "rottura", "proposito" and "una" are one-digit slips of the scribe; "noto" and "manca"
+each sit on an ink-blotted digit, the second not recorded by Dudout. Not checked here (no access to the image). Dudout's
+file is left as he posted it; the L19 reading is recorded here as Jason Alan Merchant's correction. On his own marks
+the Italian of file 7 has 235 words: 179 from Lasry's key or values already firm here, 33 from values he tags as
+confirmed by the clerk or the repository, 13 weak, strong, emended or blotted, and 10 holes or supplied words. That is
+212 read of 235 total cipher words, 90.2%, if every value he tags as confirmed is accepted, and 76% without them. R5640
+stays under 95%. 145, 317 and 937 stay open.
+
+**Status of the values.** As in round 34: recorded as probable leads from one contributor's reading of the
+decipherments, with positions checked here. `key.tsv` and the counts of this folder are not changed. Of the R5640 values the
+round-34 list of R5640 values with no outside support loses 718 (now cifra, his report) and
+457, 448 and 494 (now confirmed in R5629/R5633, his report). 99, 458, 480 and 878 still have none. Adopting the values
+means re-grading `key.tsv` and re-decoding the 22 record pages: still the workable next step.
+
+## Issue #1650 closed (17 Dec 2026): 445, R5635 and R5636, and the key file
+
+**445.** Both readings are now in `key-and-key-free-read/key.tsv` (row 445) and in `targets/ceva1632/NOTES.md`: *tanto* on R75 f. 82r (1632), which Jason Alan Merchant checked on DECODE on 13 Dec 2026 ("alla quale è tanto sottoposto"), and *così* over 445 in the 1633 interlinear decipherments R5655 f. 324r, R5646 f. 269r and R5633 f. 189r (his report). His reading is that 445 = *così* and the 1632 copy paraphrases. Not settled here; the record pages keep *tanto*.
+
+**R5635 (f. 205r, Rome 12 Mar 1633) and R5636 (ff. 211r-v, Rome 2 Apr 1633): his decodes.** Gist jasonm-ai/c1c4837c5f94811b0182d4539554b1a2, revision d61c813 (`R5635_f205r_digits.txt`, `R5636_ff211r-v_digits.txt`, `ceva1633_converged_key.tsv`, `edition_R5635_R5636.md`), read 17 Dec 2026, not copied here. Neither letter has a clerk decipherment. His digits are a re-read by eye of the DECODE images (R5635 19 of 20 rows, R5636 all 40 rows), with Claude; his key is Lasry 2020 plus 1633 values of mixed grades. **Decoded, not read**: he says so himself, and many of the values are "plausible", not confirmed. Each decode beats ten shuffled-key controls on his own scorer (R5635 -2499.7 against a best control of -2654.4; R5636 -5128.2 against -5442.2); not re-run here.
+
+Compared here with prabal-rje's transcription in `transcription/` (row by row, digits only; his marks `[d?]` and `[a|b?]` taken at their first reading, unresolved runs left out):
+- R5635: 20 rows, 19 differ. In 9 of them prabal-rje's copy has unresolved runs (C06, C10-C13 and C20 are mostly unresolved) that the new copy fills. On the 11 rows without unresolved runs, 762 of his 791 digits align (96.3 %); the commonest differences are a 1 in prabal-rje's copy where he reads 5 (9 times) and a 5 he adds (4).
+- R5636: 40 rows, 32 differ (he counts 28; the difference is in how rows with only marks are counted), 7 of them with unresolved runs in prabal-rje's copy. On the 33 rows without them, 2,518 of his 2,550 digits align (98.7 %); the commonest differences are dropped 5s, 1 against 5, and dropped or doubled 6s. This fits his account (the long-s-shaped 5 of this hand read as 1 or dropped).
+- Neither copy was checked against the images here. The machine copy in `transcription/` is left as it is.
+
+His open codes (547 audienza?, 858 gennaro?, 300, 134, 583, 713, 845, 538, 197) are recorded as his proposals. His point that 197 cannot be *religione cattolica* in R5636 f. 211v C11-12 (*plenipotentiari dell'<197>basciata*) is noted; 197 stays a conjecture.
+
+**`key.tsv` re-graded (17 Dec 2026).** Every value he proposed in this issue (rounds 32 to 35) now has a row, marked `issue #1650 lead` in the last column: the clerk-reported values (rounds 34 and 35) as *probable lead, not read*; the values from context and code order only (99 nel, 458 havendo, 480 onde, 878 heretici, 757 Casale, 953 Mantova, 175 Regina) as *conjecture lead, not read*; 844 with his note against *Gostavo*. Codes the pages do not use have `-` in the page columns. No value on the pages, no page and no count changed: adopting the leads still means re-decoding the 22 record pages.
+
 ## Remaining gaps
 
 - 639 three-digit tokens have no value after the second pass (803 after the first) - blocker: no-key-material; the published key and the ledger give no value for these codes.
 - Four pages in three records do not read: R5642 f. 246r, R5656 f. 337r and R5657 ff. 342r–v - blocker: not-attempted; on these pages 8 is rare and 6 is common, so the transcription may read some 8s as 6. A declared correction of misread digits failed its own check on a page that reads. This folder keeps the first transcription. Our repository decodes a second machine reading of these pages (`francia-346-full/rereads.md`). No person read the images.
 - R5643, R5658 and R5659: most cipher rows hold no read digit - blocker: not-attempted in this folder; the same second machine reading covers these pages.
 - Ledger values that do not fit these letters, such as 470 - blocker: open-codes.
+- The 1633 clerk values reported by Jason Alan Merchant (rounds 34 and 35) are in `key.tsv` as leads (17 Dec 2026), not used by the pages - blocker: workable; check the clerk leaves on DECODE, then re-decode the 22 record pages with the values that hold.
+- His decodes of R5635 and R5636 (gist c1c4837, rev d61c813): decoded, not read - blocker: workable; an image check of his digit copies and confirmation of the plausible values.
 - The 17 records in other signs (R5667, R5668, R5672 to R5686) - blocker: not-attempted; a test before the key found another system.
 
 ## Escalation

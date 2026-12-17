@@ -36,6 +36,19 @@ four-digit standard telegraph code (電報新編), with no additive.
 with status and emendations), `reading.md` (Chinese text, doubtful codes in {braces}), `translation.md` (English).
 Doubtful letters were re-read on the scans by Brice Dudout in blind panels before publication.
 
+## Proposed re-reads (issue #2185, Jason Yao, 14 Dec 2026)
+
+Jason Yao (`yao`, GitHub y22t19053) re-read rows of this target on the JACAR scans and listed them in issue #2185 (14 Dec 2026), with the old and new value of each; the full list for this target is `proposed_rereads_issue2185.tsv`. Every old value (code or letters, character, status `douteux`) matched this folder's files before the change. Three rows are proposed to go from `douteux` to ok with no change of letters (0467 #24 gava 悦, 0498 #1 bave 卄, 0498 #102 heru 槪); a crop is in the issue for the first only, and was not seen here. Nothing is changed in the files. If a second reader confirms them the count would be 433 of 456 (95.0%), and the 0467 and 0498 telegrams would need a recount against the floor.
+
+## Second reading of the doubtful letters (issue #2532, 16 Dec 2026)
+
+Brice Dudout answered a blind shape sheet on 16 Dec 2026 (issue #2532): 23 doubtful letters and 8 controls, all 8 controls correct; he is not independent (he knows the reading); one question (thirtieth1915 0255 #5) set aside for a badly framed crop. Fewer than 8 target letters per folder, so no `sign_check` record.
+
+- 0467 #24 `gava` (悦): the sheet agrees with Jason Yao's status-only row of issue #2185, a reading made outside this project: `confirmé:relecture`; 嘉悦 is read as a name ("Mr Jia [?]" in the translation), not identified.
+- 0494a #3 爝, #6 倩: letters confirmed, but the translation does not use these characters ("the war in Europe goes on", "domestic loans"): a confirmed letter here confirms what the source says, not a reading. Kept as holes, against the contributor's 39 of 39.
+- 0449 #26, #28 (g and h where the files read a and k): not confirmed, kept.
+- **431 of 456 codes sure (0.945)**, from 430. The contributor's total in the issue (417/438) is on another base than this folder's 456 codes.
+
 ## Remaining gaps
 
 - Codes marked doubtful (status "douteux") or unread ([?]) in `decryption.txt` / `reading.md`.
@@ -53,14 +66,14 @@ status column of `decryption.txt`: `ok` and `confirmé:…` are sure; `douteux` 
 | 0416a | 29 | 29 | 1.000 | — | read |
 | 0449 | 35 | 33 | 0.943 | 2 douteux | read (floor) |
 | 0455a | 32 | 32 | 1.000 | — | read |
-| 0467 | 47 | 44 | 0.936 | 3 douteux | read in part |
+| 0467 | 47 | 45 | 0.957 | 2 douteux | read (16 Dec 2026; 44 before) |
 | 0473 | 61 | 58 | 0.951 | 1 illisible, 2 douteux | read |
 | 0489a | 9 | 9 | 1.000 | — | read |
 | 0496a | 45 | 44 | 0.978 | 1 douteux | read |
 | 0498 | 117 | 102 | 0.872 | 14 douteux, 1 illisible | read in part |
 | 0494a | 39 | 37 | 0.949 | 2 douteux | read (floor) |
 
-**430 of 456 codes sure (94.3%)**; 4 of 10 telegrams under the bar, so the target goes **read -> read
+**431 of 456 codes sure (94.5%) after the second reading of 16 Dec 2026, below; 430 of 456 (94.3%) on 18 Nov**; 3 of 10 telegrams under the bar (4 on 18 Nov), so the target goes **read -> read
 in part**. Before, the doubtful codes were counted as read. Many telegrams are short: one doubtful code puts a
 telegram of under 20 codes below 95%. The codes marked `douteux` are counted as they stand; none was re-read on the
 scans for this count. Counted by a script on
@@ -72,7 +85,7 @@ README rule of 19 Nov 2026 (owner's decision): a document of fewer than 40 ciphe
 
 - 0449: 35 codes, 2 holes -> **read** (floor used)
 - 0494a: 39 codes, 2 holes -> **read** (floor used)
-- 0467: 47 codes, 3 holes -> stays read in part (40 or more)
+- 0467: 47 codes, 3 holes -> stays read in part (40 or more); 2 holes after 16 Dec 2026, 0.957, read on its own
 - 0498: 117 codes, 15 holes -> stays read in part (40 or more)
 
 The class stays **read in part**.

@@ -1,0 +1,223 @@
+{
+  "target": "chicherin1919caw6241",
+  "schema_version": 1,
+  "title": "Chicherin to Litvinov, Moscow to Copenhagen, series 82 (17 December 1919, catalogue 6241)",
+  "documents": [
+    {
+      "id": "6241",
+      "read": "read in part",
+      "date": "1919-12-17",
+      "year": 1919,
+      "shelfmark": "CAW-WBH I.301.8.653/2, PDF pp. 20–21, 69–70, 107–108, 114–116. Radio 228, Copenhagen series 82.",
+      "country": "Soviet Russia",
+      "route": "Georgy Chicherin → Maxim Litvinov (Copenhagen)",
+      "language": "Russian in Latin transliteration with an English radio passage",
+      "pages": 9,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear routing and closing survive. No matching plaintext was located for the cipher body."
+      },
+      "length": {
+        "tokens": 2025,
+        "distinct": 25,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_2.pdf#page=20",
+        "notes": "Four documents from two receptions. Station 11 alone preserves the second continuation in Folkman’s manuscript and its Kołomyja typescript. Each 675-cell grid includes the lost positions."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Single columnar transposition. All three parts use the same 27 columns of 25 letters. The opening has a probable two-group restart.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 25,
+    "key_order": "not applicable",
+    "word_division": "none",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": true
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "unknown",
+      "used": false,
+      "where": "No reading of this dispatch identified in the sources searched in PRIOR_ART.md. Three publications, Cryptiana, the Lasry list, British decrypts and the Soviet file copy remain unchecked. The December issue carrying the reported newspaper item has not been identified. The later call book gives context for MSK only."
+    },
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Craig Vander Galien directed the work and takes responsibility for the submission.",
+    "models": [
+      "OpenAI Codex GPT-6.3 Astra",
+      "Anthropic Claude Opus 5.5"
+    ],
+    "tools": [
+      "Columnar search, bigram and trigram beam search, Stomoniakov corpus by tttzqw with Gemini 4 Carbon"
+    ],
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-13"
+  },
+  "solution": [
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "Aligned three documents, retaining the first pass and the subsequent scan corrections.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "what": "The search fitted the ciphertext to transliterated Russian, varying width and column order. A separate adjacency beam search reproduced D27 without a crib. Published parallels entered after recovery.",
+      "result": "worked",
+      "technique": [
+        "language-model scoring",
+        "simulated annealing"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "what": "The initial mask failed to isolate complete words at width 27. Transferring the key to the opening and testing equal losses on the final part gave no connected reading.",
+      "result": "failed",
+      "technique": [
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "what": "Placed rokn at the end of the first continuation. The trial with twelve groups lost before the second continuation and four at the page turn left fragments.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "Collated the full station 11 manuscript against its typescript. Fields 20, 117, 131 and 133 make four more words exact in the first continuation.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "what": "Applied the same order to the second continuation. A bilingual likelihood comparison supports twelve losses at the start, one beside sifxa and three at the turn. Masked both disputed positions. The opening and the hours remain unread.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "reading",
+      "what": "Compared one- and two-group omissions in the opening under D27 without scoring the last five rows. Masked both disputed landing fields. Cells 638–640 give MSK and 663–667 give tolko. The other opening fragments remain unconnected.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "The search fitted the ciphertext to transliterated Russian, varying width and column order. A separate adjacency beam search reproduced D27 without a crib. Published parallels entered after recovery.",
+    "key_file": "key.json",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.481013,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "114 of 237 cipher words across all three parts, including three isolated stops, MSK and tolko in the opening. Each corrected or doubtful word and each unsegmented loss of unknown word extent counts as one hole. Excludes clear text and separators.",
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "validation": {
+      "date": "2026-12-12",
+      "verdict": "not applicable",
+      "notes": "A transposition supplies no substitution pairs. replay.py checks every column on all three parts and their witnesses. check_order.py reproduces the order on the first continuation and tests single swaps."
+    },
+    "provenance": "contributed",
+    "gaps": [
+      {
+        "item": "Opening, missing middle and insecure join",
+        "blocker": "needs-physical-access",
+        "detail": "The opening lacks forty groups between receptions. The exact pair of surplus groups, the wavelength and the words after tolko need another reception or the outgoing copy."
+      },
+      {
+        "item": "First continuation, damaged words, names and amount",
+        "blocker": "needs-physical-access",
+        "detail": "The two receptions do not settle the marked letters, especially tysiac and reiha. A Soviet file copy or further reception could decide them."
+      },
+      {
+        "item": "Second continuation, lost groups, names and timetable",
+        "blocker": "needs-physical-access",
+        "detail": "Both documents derive from the same reception. The loss placement rests on a likelihood comparison. Another reception or the outgoing copy could settle the readings."
+      }
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-12",
+        "note": "AI-assisted recovery of the column order and partial reading."
+      },
+      {
+        "who": "bourdeau",
+        "role": "identification",
+        "note": "Catalogued the Polish intercept."
+      },
+      {
+        "who": "gemini4carbon",
+        "role": "key or decipherment used",
+        "note": "the Stomoniakov tools and frozen ru-wiki corpus (stomoniakov1921) imported for the language model (Gemini 4 Carbon)"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "6241",
+        "label": "Catalogue 6241 · 1919-12-17 · Chicherin → Litvinov, series 82",
+        "state": "read in part",
+        "language": "ru",
+        "clear_markup": ">",
+        "transcription": [
+          "transcription.txt",
+          "stations.tsv",
+          "ciphertext.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading_ru.md",
+        "translation": "translation_en.md",
+        "summary": "The opening preserves the call sign MSK and tolko (“only”) in a damaged radio passage. Two million was sent to Reich through Osipov and six hundred [thousand] through Rotkegel. Gruzenberg took one million in roubles and five hundred thousand each in Austrian crowns and valuables. The Swedes owe considerable sums, to be passed to the Dutch bureau. Money for France is to go via [Reich?], with notice to Holland. The Comintern favours admitting the German Independents without their right, Kautskyan wing, but for now takes a waiting position for fear of complications among the German Communists, and will answer the Independents after their official declaration. Neither the party, the Romanian committee nor Rakovsky gave [Kibich?] and Kagan any authority. The second continuation permits food and medicines across the [Finnish?] border and cites the Helsingfors paper Rassvet on Danish volunteers [going] to Murman. In English it gives a wavelength of 5,000 m, antenna power of 70 to 100-odd kW, damped spark and a 100 m antenna. The hours for sending press news abroad in Middle European time are unread. It asks for books, journals and stationery.",
+        "cipher_words": 237,
+        "holes": 123,
+        "read_share": 0.481013,
+        "note": "The maintainer review from #2079 applies to the earlier edition (113/221), before the opening was realigned. Both continuations are unchanged. The new radio fragment awaits review. Each gap of unknown extent counts once.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2079 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-13",
+          "note": "Replay (113/221 exact), check_order.py (beam returns D27; 0/351 swaps beat it on composite) and check_layout.py (12+1+3 layout first) reproduced. Re-read reading_ru.md as Russian sentences: the first continuation gives coherent clauses (transfers via Osipov and Rotkegel, Independents, Kagan), the second a coherent English technical passage; about half the words are brackets or holes, as stated. Sampled p. 107 of the WBH scan against the transcription: agrees. Letters supplied in brackets not independently checked."
+        }
+      }
+    ]
+  }
+}

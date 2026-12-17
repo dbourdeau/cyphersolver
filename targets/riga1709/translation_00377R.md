@@ -1,0 +1,7 @@
+# English Translation: R0000913_00377R (Opening Page, 30 January 1706)
+
+Most Gracious King,
+
+Since I do not know whether [287: Your Majesty / the King] has received my letters dispatched on 24 November 1705 and 13 January [1706], the extremely distressed circumstances here require me to make our wretched condition known to [287: Your Majesty] by every means and way I can possibly [244: devise/imagine] after our communications have been cut off.
+
+The same consists chiefly in this: that whenever I, together with the local deputy governor (*Statthalter*) and the city magistrate, endeavor out of oath and duty to bring to General [Carl Gustaf] Frölich's mind—and dissuade him from—the grave hardships arising more and more every day not only from the aforementioned beer and salt toll imposed by General Frölich, but also especially from the *caroliner* coins stamped by the said General and set at double their value, he does not hesitate in the open War Council (*im öffentlichen Kriegesconseil*) to attack me with wholly reckless words and very rude expressions, and afterwards also to declare to me in a very imperious manner that here in the [240: fortress] I, with the troops entrusted to me, must depend unconditionally upon his command, obey all his ordinances blindly (*aveuglement*), and fulfill I know not what strange desires—yet for this he has been unable to show me [287: the King's] orders, which I demanded to see, but instead to me ...

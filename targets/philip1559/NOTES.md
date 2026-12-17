@@ -1,6 +1,6 @@
 # Philip II to Juana of Austria, Brussels, 24 April 1559 (catalogue 4734): the Cateau-Cambrésis treaty papers, Luo's cipher B
 
-Status: in progress (maintainer review of 9 Dec 2026, round 32: the contributor reads 154 of 155 cipher words (152 of 153 counting sumario and sustancia once); 45 of them rest on glyphs relabelled after the key was applied, and neither the relabels nor the key table could be compared with Luo's printed panel and table from the maintainer's session, so the count stands at 107 of 153 words sure (69.9%) until that check is made; see "Maintainer review" and "Remaining gaps").
+Status: in progress (maintainer review of 9 Dec 2026, round 32: the contributor reads 154 of 155 cipher words (152 of 153 counting sumario and sustancia once); 45 of them rest on glyphs relabelled after the key was applied, and neither the relabels nor the key table could be compared with Luo's printed panel and table from the maintainer's session, so the count stands at 107 of 153 words sure (69.9%) until that check is made; see "Maintainer review" and "Remaining gaps"). Round 33 (10 Dec 2026, PR #1673): his relabel checks filed, still not comparable with Luo from here; count unchanged.
 
 Contributed by Viktor Kvant (ORCID 0009-0005-3886-6007, Tydverk; GitHub: Precatio), PR #1647 and issue #1648, 9 Dec 2026.
 Files as sent: `README.md`, `key_cifrario_b.tsv`, `blind_pass1_transcription.txt`, `reading_doc24.tsv` (word table, glyphs
@@ -74,6 +74,21 @@ principal treaty only to the Council. The identifications are Kvant's and were n
   reading may exist in Luo's unpublished work; doc. 25 may be a decipherment of the time. Neither was seen.
 - Outcome method: read with known key (Luo's table of cipher B is the key identified for this correspondence, and Luo
   assigns doc. 24 to system B). The contribution is the transcription and the reading, with the key extended (ss).
+
+## Round 33 (10 Dec 2026): his follow-up files (PR #1673, comment of 10 Dec on issue #1648)
+
+- **relabel_checks.md**: one line for every glyph of the 45 words where the adjudicated transcription departs from the blind
+  first pass, each checked by him on 4x/6x crops of the facsimile panel in Luo (2025, p. 111) against her table (pp.
+  109-110): segmentation normalisations (the Omega-loop *n* split as `o d`, base+subscript signs spaced as two tokens),
+  choices among the blind reader's own bracketed alternatives, and the blot in *[Al]va*.
+- **Key.** `BLOT_AL` removed from `key_cifrario_b.tsv`; the blot stays a restoration in `reading_doc24.tsv`
+  (`[BLOT]va`, status `blot_restored_al`). His README now claims only `ss` (*assy*, L6 and L9) as a value not printed by Luo.
+  `verify_replay.py`: 162 rows, 381 glyphs, 0 mismatches.
+- **Count.** He reports 152 of 153 whole words (suma-/rio and sustan-/cia once). Doc. 25: Luo's index (p. 108) lists
+  "doc. 24-25" without her "descifrado" tag, so no companion decipherment is catalogued there (his reading of the index).
+- **Not checked here.** revistas.um.es (Luo's article) is refused by this session's network proxy, as in round 32, so
+  neither his crops nor Luo's table could be compared. The count stays at **107 of 153 words sure (69.9%)** until a session
+  that can open p. 111 checks the relabels. That blocker is our network, not an outside one: the gap stays workable.
 
 ## Remaining gaps
 

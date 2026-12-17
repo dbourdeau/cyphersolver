@@ -1,6 +1,6 @@
 # gonzaga1542: Charles V to Ferrante Gonzaga, viceroy of Sicily, Monzón, 11 August 1542
 
-Status: read (7 Nov 2026, refreshed from the contributor's repository at commit f465095). Contributed by Prabal Gupta (issue #318; repository `prabal-rje/branicki-1757`, folder `charles-v-1542`, CC BY 4.0): a cipher of consonant signs with a small digit above each that adds the vowel, found from the sign statistics of the letter alone and read as Spanish. Checked here against its own files only (`VERIFICATION.md`); the Estense scans are not reachable from the project, so no transcription was compared with a scan here. The contributor checked the transcription on the scans at full size on 7 Nov 2026 and settled the doubtful places (`doubtful_places.md`).
+Status: read (7 Nov 2026, refreshed from the contributor's repository at commit f465095). Contributed by Prabal Gupta (issue #318; repository `prabal-rje/branicki-1757`, folder `charles-v-1542`, CC BY 4.0): a cipher of consonant signs with a small digit above each that adds the vowel, found from the sign statistics of the letter alone and read as Spanish. Checked here against its own files only (`VERIFICATION.md`); the Estense scans are not reachable from the project, so no transcription was compared with a scan here. The contributor checked the transcription on the scans at full size on 7 Nov 2026 and settled the doubtful places (`doubtful_places.md`). On 14 Dec 2026 minimumnz (with Gemini 4 Neon; an AI check, no person; issue #2295) re-read 8 cipher lines of c. 109v (219 signs) and the six marked doubtful places of c. 109r (p1.04, p1.10, p1.12, p1.16, p1.18, p1.19) on the Estense scans and found no difference from `transcription.txt` and `doubtful_places.md`; no reading or count changes, and the other lines (p1.07-p1.09, p1.11, p1.13-p1.31) were not checked on the scan.
 
 ## The document
 
@@ -15,6 +15,17 @@ Sicily cannot pay for its infantry, its galleys and the fort of La Goleta withou
 ## The cipher
 
 A base sign is a consonant and a small digit above it adds the vowel (1 to 5 and 6 to 0 both run a, e, i, o, u); a sign with no digit is a single letter; a further sign marks a doubled or palatal consonant; two shapes are nulls. See `key.tsv`.
+
+**The doubling sign (10 Dec 2026, audit note of issue #1444).** The audit of 7 Dec 2026
+(`research/audit_frostbyrne_2026-12-07/`) noted that the sign `s` has no single key value. That is so by design, not an
+inconsistency between the files: `key.tsv`, `decryption.txt` (where it is printed `=`) and `contributor_notes.md` all give
+it as one sign for the four doubled consonants of the period spelling, ss, ll, rr and ñ (the old nn), with the consonant
+supplied by the word. Its 13 uses, checked here against `reading.md`: 10 admit only one of the four (desse twice,
+señaladamente, necessaria, allá, Perpiñán, Navarra, assiento, querríamos, sucediesse); 2 admit ss or ll and the syntax
+chooses (p1.15 *dessa infantería*, since *della infantería* does not construe; p1.25 *della fuere menester*, since *dessa*
+needs a noun, `doubtful_places.md`); 1 is the doubtful *[?allí]* of p1.10, already marked. No count changes. The value is the
+contributor's, from the solver and the reading, not from a period key; `key.tsv` and `doubtful_places.md` now say this,
+and the page says the sign has no letter of its own.
 
 ## What the reading rests on beyond the key
 

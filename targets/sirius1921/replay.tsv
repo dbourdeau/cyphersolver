@@ -1,0 +1,59 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+7098	?? 15 97 00 14 05 89 12 04 09 21	{??}aqahaeafbaagaaapakaf	[acaqahaeafbaagaaapakaf]	marked
+7098	63 05 20 86 12 03 28 ?? 00 07	arbaaqaraaadaa{??}aebn	[arbaaqaraaadaaapaebn]	marked
+7098	25 32 04 08 69 09 ??	bebdapambgak{??}	[bebdapambgakak]	marked
+7098	63 05 09 97 04 12 17 16 74	arbaakahapaaapakbq	[arbaakahapaaapakaf]	marked
+7098	19 ?? 02 07	bb{??}anbn	[bbakanbn]	marked
+7098	00 20 08 32 31 14 04 11 15 ??	aeaqambdaoafapbcaq{??}	[aeaqambdaoafapbcaqac]	marked
+7098	63 15 87 11 20 ?? 07 01	araqbhbcaq{??}bnbf	[araqbhbcaqacbnbf]	marked
+7098	14 15 ?? 12 05 15 57	afaq{??}aabaaqac	[bcaqacaabaaqac]	marked
+7098	63 05 1? 22 20 19 ?? 20 19 20 06 04 15 19 11 75	arba{1?}acaqbb{??}aqbbaqabapaqbbbcbo	[arbaaaacaqbbaraqbbaqabapaqbbbcbo]	marked
+7098	?? 05 12 22 ??	{??}baaaac{??}	[arbaaaacaq]	marked
+7098	22 01 15 00 ?? 11 75	acbfaqae{??}bcbo	[acbfaqaeakbcbo]	marked
+7098	?? 12 22 28 04 09	{??}aaacaaapak	[adaaacaaapak]	marked
+7098	20 11 08 12 97 ??	aqbcamaaah{??}	[aqbcamaaahaa]	marked
+7098	96	{96}	[#]	no-value
+7098	21 14 ?? 40 69 14 22	afaf{??}brbgafac	[aoafbbbrbgafac]	marked
+7098	19 15 20 06 13 09 ?? 14	bbaqaqabblak{??}af	[bbaqaqabblakbcaf]	marked
+7098	59 87 ?? 11 12 14 38 21	bbbh{??}bcaaafbcaf	[bbbhakbcaaafbcaf]	marked
+7098	26 15 97 21 20 89 04 07 ??	acaqahafaqagapbn{??}	[acaqahaoaqagapbnao]	marked
+7098	63 15 02 20 89 14 04 09 ??	araqanaqagafapak{??}	[araqanaqagafapakak]	marked
+7098	?? 15 02 14 21	{??}aqanafaf	[abaqanafaf]	marked
+7098	32 19 ?? 15 12 09 16	bdbb{??}aqaaakak	[bdbbanaqacakak]	marked
+7098	86 ?? 05 21 03 15 22 20 05 12 01	ar{??}baafadaqacaqbaaabf	[arafbaafadaqacaqbaaabf]	marked
+7098	02 09 11 22 16 04 15 22 07 ??	anakbcacakapaqacbn{??}	[anakbcacakapaqacbnao]	marked
+7098	63 05 09 15 06 27 14 19 11 ??	arbaakaqabbaafbbbc{??}	[arbaakaqabbaafbbbcak]	marked
+7098	00 ??	ae{??}	[aeaq]	marked
+7098	63 05 14 00 19 11 ?? 22 09 11 14 02 40	arbaafaebbbc{??}acakbcafanbr	[arbaafaebbbcaaacakbcafanbr]	marked
+7098	31 15 89 ?? 58	aoaqag{??}ao	[aoaqagafao]	marked
+7098	04 14 32 03 15 ?? 04 07 01	apafbdadaq{??}apbnbf	[apafbdadaqaeapbnbf]	marked
+S25	09 31 14 21 11 37	akaoafafbc{37}	[akaoafafbcaf]	marked
+S25	02 ??	an{??}	[anak]	marked
+S25	86 05 20 ?? 55 ?? 12	arbaaq{??}bk{??}aa	[arbaaqafambcaa]	marked
+S25	02 09 11 22 16 04 ?? 22 12	anakbcacakap{??}acaa	[anakbcacakapaqacaa]	marked
+S25	63 05 14 00 17 11 ?? 22 ?? 14 04 17 15 03 20	arbaafaeapbc{??}ac{??}afapapaqadaq	[arbaafaebbbcaaacanafapapaqadaq]	marked
+S25	09 ??	ak{??}	[akao]	marked
+S25	04 15 05 12 14 88 69 08 ?? 31 ?? 05	apaqbaaaaf{88}bgam{??}ao{??}ba	[apaqbaacafagbbamaqaobd]	marked
+S25	05 05 12 22 09 11 14 ?? 75 19 38 22 32	babaaaacakbcaf{??}bobbbcacbd	[arbaaaacakbcafanbobbbcacbd]	marked
+S25	14 03 ??	afad{??}	[afadaq]	marked
+S25	06 ?? 31 04 15 19 38 75	ab{??}aoapaqbbbcbo	[abbnbcapaqbbbcbo]	marked
+S25	01 05 16 19 11 09 12 04 16 ??	bfbaakbbbcakaaapak{??}	[bfbaakbbbcakaaapakak]	marked
+S25	20 ??	aq{??}	[aqap]	marked
+S25	63 ?? 05 ?? 03 15 22 20 05 33 57	ar{??}ba{??}adaqacaqba{33}ac	[arafbaafadaqacaqbaaqac]	marked
+S25	20 19 17 ?? 22 ??	aqbbap{??}ac{??}	[aqbbapaqacaf]	marked
+S25	02 09 11 22 16 60 15 ?? 28	anakbcacak{60}aq{??}aa	[anakbcacakapaqacaa]	marked
+S25	28 ?? 32 63 69 07	aa{??}bdarbgbn	[ambdarbgbn]	marked
+S25	17 12 63 09 ?? 28 ?? 11	apaaarak{??}aa{??}bc	[apaaarakbaaabqbc]	marked
+S25	?? 12	{??}aa	[apaa]	marked
+S25	17 15 05 63 27 28 67	apaqbaarbaaa{67}	[apaqbaarbaaa#]	unread
+S25	22 ?? 19 ?? 09	ac{??}bb{??}ak	[acafbbbcak]	marked
+S25	?? 21 05 14 03 15 22 20 27 07	{??}afbaafadaqacaqbabn	[arafbaafadaqacaqbabn]	marked
+S25	19 11 15 08 ?? 20 ?? 75 ?? 14	bbbcaqam{??}aq{??}bo{??}af	[bbbcaqamadaqanboaoaf]	marked
+S25	04 15 05 ?? 21 ?? 16 ??	apaqba{??}af{??}ak{??}	[apaqbaacafadakbq]	marked
+S25	02 32 87 43 14	anbdbh{43}af	[anbdbhbkaf]	marked
+S25	?? 09 ?? 08 ??	{??}ak{??}am{??}	[baakbbamaa]	marked
+S25	08 15 04 25 52 97 ?? 20 03 33	amaqapbe{52}ah{??}aqad{33}	[amaqapbebdahapaqadaq]	marked
+S25	15 11 14 97 ?? 12	aqbcafah{??}aa	[aqbcafahaeaa]	marked
+S25	12 ?? 97	aa{??}ah	[akah]	marked
+S25	?? 05 09 19 11 16 12 ?? 09 16	{??}baakbbbcakaa{??}akak	[bfbaakbbbcakaaapakak]	marked

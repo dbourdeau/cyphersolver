@@ -2,6 +2,24 @@
 
 Status: in progress
 
+The [supplementary key](key_proposals.json) lists the existing proposed replay values for each hand. Run `python f161v/replay.py --folio f158r --proposed` or `python f209v/replay.py --folio f207r --proposed` for examples. Each script applies the common values before the folio overrides. The second hand also has a shared group for 207r through 209r. The scripts still locate shape variants, corrections and exceptions by position. Brackets in these proposed outputs show expansions. The readings mark conjectures with [?word]. Without the option the scripts reproduce the original literal outputs.
+
+The first title on 158r now reads *[?Monsieur]* because the n is [supplied](f158-enclosure.md#the-opening-title). Compare the [spelling of s and ss](double_s.md) in both hands. The new [evidence for the journey](f207r/escus.md#why-the-party-went-via-england) supports the distinction between jewels and cash but gives no amount.
+
+[The warning on 160r](navarre.md) now reads *le roi de [Navarre] donoit au roi*. The literal n can stand as an initial. The expansion remains conjectural.
+
+[The eleven stars](star.md) support *roi* in four first-hand passages. On 160r.5 the warning goes *au roi par le sieur de Plesis*.
+
+[Hautefort uses *fait ouyr* twice in 1574](fait.md). This supports *fait* at four first-hand sites, including the separate figures on 160r.14.
+
+[Two comparisons across hands](est_context.md) support 33 as *est* in four first-hand passages. The same note compares the three groups labelled 13.
+
+[Testing code 15 against earlier names](dict_code.md#testing-15-in-the-first-hand) supports *dit* in twelve places. The title before Revol remains tentative.
+
+The [title comparison](sieur.md) supports *sieur* for 17 in the first hand. Eleven words lose uncertainty marks. The prefix *mou* on 158r.23 remains unresolved.
+
+The [complete French and English edition of Hautefort’s letter to Villeroy](f207-209/README.md) covers all 136 lines of Français 15568, ff. 207r–209v (#2841). The PR review of #1831 recounted 896 unmarked words in 972 minimum positions. The [currency ending](f207r/escus.md), [two closed forms of G](closed_g.md) and [code 15](dict_code.md) brought the reading to 919/972. The [three arches](arches.md) and [five p signs](x_arms.md) brought it to 927/972. The [join in entendre](entendre.md) brought it to 928/972. The [three m readings on 208v](m_forms.md) brought it to 931/972. Reading [32 as mais](mais.md) brought it to 934/972. [Pouvoit and parmi](f207v/pouvoit.md) brought it to 936/972. Reading [atendu](f208v/atendu.md) brought it to 937/972. [Both instances of quoy](quoy.md) brought it to 939/972. The [bowl in feniere](bowl.md) brought it to 940/972. The [cancellation in estoient](f208r/README.md#a-cancellation-in-estoient) brought it to 941/972. The [three plural endings](plurals.md) brought it to 944/972. [Toutesfois, il](f209r/README.md#toutesfois-il) brought it to 946/972. The [correction after cavalier](f207v/README.md#the-correction-after-cavalier) brought it to 947/972. The [triangle in préfaces](triangle_f.md), [m’a after Calignon](f207r/README.md#what-calignon-told-hautefort) and [qu’il](arches.md#the-first-sign-on-207r14) brought it to 950/972. Reading [qu’alhors](f208r/README.md#two-short-crosses) as one word gives 949/971 pending review. The document is read in part. The figures below also cover separate letters and earlier stages of work.
+
 **Read in part** (16 Nov 2026). Reading review of ff. 161r, 160v and 207v: integration review of PR #711 (AI agent for the
 maintainers, 27 Nov 2026, grade B), replacing the contributor's own; **no person has checked the work**, and no second
 transcriber has read these leaves. The pre-registered test on f. 160v failed (0.787 < 0.85, the contributor's own
@@ -61,7 +79,6 @@ intention de n'y retourner plus". f. 161r ll. 1-14: Lesdiguières "monstra en es
 The f. 158r decode is in f158/decryption.txt (training material, single pass, mechanical decode with key_hand1_v3.json).
 f. 160v ll. 1-15: "il n'avoit poinct de responce du duc de Savoye … ne tasche qu'a me retirer donnant esperance d'estre bientost
 de retour" (f160/reading_en.md); strict read share 0.649 (sure + probable 0.88). Most probables are ∂ read m where sense wants s.
-
 
 ## Second hand (fr. 15568 ff. 207-209, catalogue 2841) — blind test passed at the pre-registered bar
 * Opus failed on this hand (18 lines, degenerate annealing). One run of Claude Fable 5.2 (API, 16 Nov 2026) received the Gallica
@@ -176,7 +193,29 @@ and 166. Images kept in the session's scratch space, not committed (Source galli
   of our own: the reading of f. 209v is **probable** as a whole, no sure word is added, and the read share and class do not change.
   A checked sign-by-sign transcription in our labels is still owed (Remaining gaps).
 
+## The middle of the signed letter (11 Dec 2026)
+
+The [remaining lines of ff. 160v and 161r](middle-leaves.md) name Gouvernet, Councillor Marquet, Captain Hercule, Marseille and Toulon. Laficte wrote from Carmagnola three days before this letter. His name is a probable reading on f. 161r. Every physical cipher line of the signed letter (ff. 160r–161v) now has a public transcription, in the published blocks and these additions. Earlier measured passages still have glossed positions masked, and there are conjectures in all four pages. The earlier addressed piece on ff. 158–159 remains partial.
+
+## Espiart, Servain and Chastillon (11 Dec 2026)
+
+The [eighteen cipher lines on f. 160r](f160r/README.md) name Espiart, Plesis, Servain, Chastillon and Montpellier. Duplessis’s report to the king of Navarre on 20 February 1584 independently describes the Espiard affair. Code 14 fits *fait* in the Montpellier phrase here and in two clauses on f. 209r in the other hand. The letter’s 16 March 1584 dateline is confirmed by comparison to Hautefort’s 7 March letter and the receiving clerk’s docket.
+
+## Closing passage of the first hand (11 Dec 2026)
+
+The eleven cipher lines on f. 161v ask for the return of Huguenot artillery if the deadline for handing back the fortified towns is extended. The recto names Saluces and Carmagnola. The [edition](f161v/README.md) includes the French and English, the complete sign transcription of this passage, a replay of the first-hand key and the evidence for distinguishing the two letters.
+
 ## Transcription doubts
+
+- Steep stroke before the divider (158r.23.4) - read: separate v, proposed z. Compared the [hooks on lines 6 and 23](hooks.md#the-hook-before-the-divider) and checked the literal and proposed replays. The resulting *estastz* still needs correction to give *Estatz*. Keep the word conjectural.
+
+- 161v.9.35 has a [faint diagonal](four_stroke.md) supporting 4 in *avoir*. The [two occurrences of fauxbourz](fauxbourz.md) give the same noun with two signs for u. The [triangular f](triangle_f.md) gives *fere fere*. Two pronouns on 161v still need emendation.
+
+- f. 160v ll. 16–23 and f. 161r ll. 15–26: the [middle-leaf edition](middle-leaves.md#key-evidence-and-remaining-doubts) records the repeated m-shaped value, the star as distinct from a cancellation, code 18, the first-hand lozenge and the uncertain penultimate sign of Laficte’s surname. Each was checked in the image against independent sign passes and the key.
+
+- f. 160r: s/m (multiple lines), surplus d after *roi* (l. 4), [14] (l. 8), a stamp over the opening of l. 10, *n’esoit* across ll. 12–13, and *sebaouir* (l. 14) were compared with the images, frozen key and separate transcription passes. The [parallel after Servain](f160r/README.md#what-servain-said) now suggests *se [?fait] ouïr [?qu’il]* from the same four following signs as on 158r.18. See [all retained uncertainties](f160r/README.md#difficult-readings).
+
+- f. 161v: abbreviated or uncertain word endings (ll. 1–2, 5–6), D/8 (l. 7), and several signs in the *deffendu* clause (ll. 8–9) were checked against the BnF image, key output and independent AI passes. See the [line-specific decisions, including presé, C2 and 15](f161v/README.md#readings-to-check-against-the-images).
 
 Listed at integration (27 Nov 2026) from the contributor's transcription headers and readings; the maintainers checked about 110 signs of view 167 and 250 of f. 207v on the image on 16 Nov, not these doubts one by one.
 - ∂ with curved head against ∂ with flat head (first hand: f. 160v ll. 1-3, 11; second hand: f. 207v) - read: curved head m (D), flat head s (S) in the first hand, e in the second-hand key; checked: image, decode; arbitrated on enlarged crops by the contributor (`f160/read_final.txt` header, also ẟ with crossed head against ∂ on ll. 4, 7, 12), but the decode wants s where m is read on f. 160v (plum, emperance) and m where e is read on f. 207v (compagnie, demeurer, Monsieur): open, a reading rule to fix on glossed occurrences.
@@ -184,21 +223,66 @@ Listed at integration (27 Nov 2026) from the contributor's transcription headers
 - code 15 (f. 161r ll. 4, 6, 8, 9; f. 160v; f. 207v l. 1 "que le ‹15› personnaige") - read: unread, value open (perhaps l); checked: image, decode; the shape is not in doubt, the value is: issue #999 proposes "dit", which fits f. 207v l. 1 and, on f. 207r, "le ‹15› Calignon" and "du ‹15› Esdiguieres"; PR #1015 (Larry Beck) keeps 15 = "dit" and adds 17 = "sieur" ("dict ‹17›" at f. 208v l. 4, on Brice Dudout's transcription); leads to test, not values.
 - f. 207v l. 5, signs 16-31 of `beck/transcription.tsv` (PR #1015) - read: clear writing "Je vous diray ..." (view 216), not cipher; checked: image (integration review of PR #1015, low resolution), decode (his 16 labels decode to "[?]hroeriphtahtmrt", no sense), independent transcription (Brice Dudout's); the contributor's file gives 16 cipher labels there, and they sit in his 207v sign count (749); Brice Dudout's `f207v/read_final.txt` excludes the clear run. His other line lengths on ll. 1-4 and 6-11 match the image. Not corrected in his file (his data).
 
+- bowl-shaped descending sign (f. 207v l. 23, f. 208v ll. 10 and 17, f. 209r l. 21) - read: [f](bowl.md); checked: image, decode, independent transcription; the same shape gives *fere*, *fort* and *feniere*. The S-shaped sign also labeled y on f. 209r l. 18 differs. See the [meeting passage and comparison](f208v/README.md).
+
+- fork-headed sign with a long descending tail (f. 208v l. 18, f. 209r l. 18) - read: probable t or tt; checked: image, decode, independent transcription; the closed head gives p in *propos*, the open head fits *atendu* and *rabate*. Spelling with one or two t’s is open.
+- nine groups after *particulièrement* (f. 208v l. 24) - read: unresolved; checked: image, decode, independent transcription; the middle curl and following letters could form a ligature. Most of the ink appears unstruck. The word count is unknown.
+
+- long f-shaped sign with a hooked foot (160r.11.20, 161r.12.28, 207r.24.2, 207v.6.22, 209r.8.21 and 209r.12.28) - read: c or cc; checked: image, decode, independent transcription; the [two first-hand signs](occasion.md) occur in occasion. The four second-hand contexts give *acompaigné*, *acorda*, *occasion* and *s’accroistre*. The ordinary n in *acompaigné* has a straight stem.
+- X with a shallow terminal return (208r.24.24, 208v.3.28, 208v.10.17, 209r.3.25) - read: probable p; checked: image, decode, independent transcription; compare the 32 ordinary u/v forms and one overwritten form in the [recto census](f209r/x-controls.tsv).
+- f. 209r ll. 21 and 24 - read: conjectural *toutesfois* and one unread noun after *de ceste*; checked: image, decode, independent transcription; the sign after *toutes* matches [fois](fois.md) but 7o remains provisional, and the final word gives *ueur*. See the [edition and comparisons](f209r/README.md).
+
+## Closing leaf of catalogue 2841 (11 December 2026)
+
+The nine rows reported by impossiblebearclaw in issue 1162 now have a [sign transcription, reading and comparison](f209v/README.md) using the existing second-hand key. Four repetitions of code 20 give *nous*. Three conjunction positions support 32 = *mais*. The manuscript supplies the t in *en son estre* and the looped lambda in *pourroit* (its rr value is supported by *guerre* on f. 207v). The final argument is that another power could take advantage of the young prince’s ruin, to France’s detriment. Comparison with the envoy’s documented proposal to Lesdiguières supports identifying the Alexandre of f. 207r as Alexandre de Constantin. A 1583 Savoyard embassy instruction, described in the Turin State Archives inventory, links Costantino’s approach to Lesdiguières with the proposed Spanish marriage. The French leaves three of 63 word positions conjectural, including 13 = *bonne*. The earlier proposed readings and checks are recorded above.
+
+## The meeting at Romolon on f. 207r
+
+The [edition of the opening page](f207r/README.md) identifies Romolon with Remollon and accounts for the t in the period spelling *Gapt*. The last two signs on the recto join the first on the verso to give the end of *il ala à l’ébat*. The earlier edition already read the time as about seven or eight in the morning.
+
+## The terms offered to Lesdiguières
+
+The [lower half of f. 207v](f207v/README.md) gives Alexandre’s offer of a cavalry or infantry command and the means to make war independently. The looped lambda gives rr in *guerres*, *guerre*, *s’arresta*, *erreur* and three conditional forms of *pouvoir*. The seven contexts correct the earlier editions of the later leaves.
+
+## Lesdiguières’s answer and his report
+
+On [f. 208r](f208r/README.md) Lesdiguières says he could accept nothing without the king of Navarre’s knowledge and consent. The conversation stopped there. Calignon says Lesdiguières regretted losing the opportunity to hear more and reported the approach immediately. Later in the account the captain who served as marshal of his company is probably Esprit Michel, sieur de Beauregard.
+
+## The report from the court of Savoy (13 December 2026)
+
+The [unmasked reading of f. 160v lines 1–15](f160v/README.md) restores passages deliberately excluded from the earlier test. The report continues across *en cele cour et* and *mande en outre*. On line 14, seven signs after 15 give *de Reuol* with two revised identifications. Revol was in touch with Villeroy in early 1584. The identification, title and several pronouns are tentative. The earlier [reading and score](f160/reading_en.md) and its [review](f160v/earlier-review.json) refer to the masked version. The [comparison of all 36 curls](f160v/README.md#which-end-curls-inward) on these lines gives *esperance*, *plus* twice and eight more word tokens with the existing key. The first comparison left the possessive in *ses parens* bracketed. The [short diamond comparison](diamonds.md) adds three words here, including *moyen*. The [hook comparison](hooks.md) adds seven more. The small crescent in *leur* brought the count to 76/92. The [seven curl checks](f160v/README.md#testing-the-short-returns) brought it to 82/92. The [line 14 comparison](f160v/README.md#line-14-at-native-resolution) brought it to 84/92. The [curved foot in *dire*](f160v/README.md#the-curved-foot-in-dire) brings it to 85/92. The seven unresolved tokens include one gap of unknown extent.
+
+## F. 161r, lines 1–14, 13 December 2026
+
+The [comparison of all ten b signs with the three steep hooks](f161r/README.md#the-end-of-veuz) supports *veuz* on 161r.3. The [restored passage](f161r/README.md) gives *haïr rien* and a probable parallel to the Glandaige dispute on 208v. The [rising strokes](f161r/README.md#comparing-the-same-words-in-both-hands) support g in *charge* and *Glandaige*. The [faint upright in *Carmaignole*](f161r/README.md#the-upright-in-carmaignole) gives a third g on 161r.24. The literal output retains the earlier key.
+
+The unmasked shares (f. 160v ll. 1-15 85/92 = 0.924, f. 161r ll. 1-14 96/100 = 0.96, the profile counts of 14 Dec 2026, recounted from reading_fr.txt) are not blind: the interlinear glosses were visible, and the count is not on the strict rule (sure words only) used for the 0.649 and 0.711 above. Only the masked, pre-registered tests are unaided figures. These two passages are labelled "key recovered based on adjacent plaintext" in the profile. All the read shares in the profile count words that rest on proposed values (key_proposals.json: codes 15, 14, 17, 13, 32, 33, x, J) as read, not as holes; no separate count of those words is given. On Windows the scripts in this folder need `PYTHONUTF8=1` (several call `read_text()` without an encoding and fail under `python -I`).
+
+## Crescents and barred signs, 13 December 2026
+
+The [seven crescent sites](crescents.md) support c for l and C2 for f in proposed replay. A check of all 19 q and Q signs on 161r.1–6 corrects three barred Q signs in the literal transcription.
+
 ## Remaining gaps
 
-- ff. 158v-161v of the first hand, beyond the measured lines (f. 158r ll. 21-24, f. 160r cipher, f. 160v l. 16-end, f. 161r l. 15-end, f. 161v) - blocker: not-attempted; untranscribed or transcribed once, workable with the present key
-- ff. 207r-209r of the second hand beyond f. 207v ll. 1-11 - blocker: not-attempted; ff. 207r and 208r now have two transcriptions (Claude Fable 5.2 for Brice Dudout; Larry Beck with ChatGPT, PR #1015), f. 207v ll. 12-25 one (Beck), ff. 208v and 209r one (Fable); neither key is frozen and tested on these pages beyond f. 207v ll. 1-11, so a checked transcription and reading are workable
-- f. 209v, nine cipher lines (view 218 left), the end of the letter - blocker: not-attempted; a transcription and reading are reported in issue #1162, in the contributor's own sign labels with no mapping to ours and no key table; checked line by line on the image on 3 Dec 2026 (section "Addresses and f. 209v on the images": fits, reading probable, l. 2 "à mon advis" open); a sign-by-sign transcription in our labels with the present key is workable from the Gallica image
-- ff. 158-161: one letter or two (f. 160r opens with its own salutation, f. 159v carries an address) - blocker: not-attempted; to be settled on the images and the clear passages
+- F. 161r line 8 after *sieur de*, compare the clear interruption on 207v.5. The missing name and the role of the isolated s remain uncertain. See [the comparison](f161r/README.md). - blocker: open-codes
+
+- F. 160v lines 1–15, especially the group after *retour* on line 10 and the title on line 14 — blocker: open-codes. See [the comparison](f160v/README.md). Check the reference to Revol against BnF fr. 16911.
+
+- ff. 207r–209v have a continuous reading. Six gaps and 16 conjectural words remain, including the interruption after Monsieur de on f. 207v.5–6. [Edition and remaining gaps](f207-209/README.md) - blocker: illegible; the f. 207v interruption (exceptional signs of unknown extent) and the nine structurally different groups at f. 208v l. 24 are not read; the conjectural words rest on proposed codes 13, 14, 15, 16, 32, 33
+- f. 209v now has a nine-line transcription in the project’s notation. Code 13 and the sign after *avons* remain open. See [the edition and controls](f209v/README.md). - blocker: open-codes; code 13 and the sign after avons have too few occurrences to fix a value
+
+- First hand: the 26 cipher lines on f. 158r and the 11 on f. 158v now have sign transcriptions and partial readings. The [comparison of P2 with the other hand](f158-enclosure.md#maugiron-does-everything-he-can) suggests *tout* after 14 on line 4. A [forked sign](f158-enclosure.md#the-word-across-lines-24-and-25) suggests *nette* across lines 24–25. On 158v.8 the [diamond comparison](diamonds.md) supports *Moyrenc*, probably Moirans. The keeper of Château-Dauphin, the identity of [Ruzé](hooks.md) on f. 158r l. 17 and the company clause at ll. 24–25 remain open. With the four blocks on ff. 160r–161v and the earlier measured material, there is a public transcription for every physical cipher line of catalogue 2839. See [the addressed letter](f158-enclosure.md). - blocker: open-codes; the open names and the company clause rest on codes 14, 15, 17, 32, 33 and uncertain signs, still workable against the interlined glosses
+
+- ff. 158–161: f. 160r mentions another enclosed cipher and f. 161v has its own subscription. The identity of the enclosed piece is still open. See [the facing address and salutation](f161v/README.md#the-preceding-page-and-the-date). - blocker: not-attempted; to be settled on the images, the clear passages and the other leaves of the volume
 - The contemporary interlined glosses on ff. 158, 160, 161 (masked in the measured portions) - blocker: not-attempted; to be transcribed, they are partial plaintext for the key
-- Codes 14, 15, 17 and signs C2, f2 (first hand); 14, 16, 7o, DD, &, * and the head-of-letter nomenclator (second hand) - blocker: open-codes; 15 stands before "esdiguieres" and "-e intelligence" (perhaps l), to be tried against the glosses and the unread pages
+- The title before Revol on 160v.14 and the head-of-letter groups on 207r remain open. Compare [15](dict_code.md), [17](sieur.md) and [the star](star.md) in their other contexts. - blocker: open-codes
 - The two ∂ forms (m, s) - blocker: not-attempted; a reading rule, to be fixed on glossed occurrences, not an illegible scan
 - The cross + in the second hand (g, sometimes e/m by sense) - blocker: not-attempted; may be two or three shapes, to be sorted on larger crops
 
 ## Escalation
 
 - [x] siblings: Tomokiyo assigns f. 207 of fr. 15568 to this cipher; ff. 207-209 worked as the second hand (same cipher, test passed); f. 162 / f. 194 are Maygnieulx's Cipher, not this one
-- [ ] clear-pages: the interlined glosses on ff. 158, 160, 161 are masked, not yet transcribed
+- [ ] clear-pages: the restored passages on 160v and 161r use visible glosses. A complete separate transcription of the interlinear glosses is still missing.
 - [x] known-keys: Tomokiyo's partial table (cryptiana henryiii.htm) used as the starting key and credited
 - [n/a] print: no printed edition or decipherment of these letters found (Omont's catalogue lists them; Tomokiyo gives no reading)
 - [x] key-rebuild: key corrected on f. 158r and f. 160r (first hand) and rebuilt for the second hand; tested blind on f. 161r, f. 160v, f. 207v

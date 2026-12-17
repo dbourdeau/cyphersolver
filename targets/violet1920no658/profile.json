@@ -1,0 +1,204 @@
+{
+  "target": "violet1920no658",
+  "schema_version": 1,
+  "title": "Berlin radiogram 658 of 6 December 1920, repeated on 7 January 1921",
+  "documents": [
+    {
+      "id": "6713",
+      "read": "read in part",
+      "date": "1920-12-06",
+      "year": 1920,
+      "shelfmark": "CAW-WBH I.301.8.660/7, fol. 847, PDF p. 7, upper message",
+      "country": "Soviet Russia",
+      "route": "Vanini / Vanina via Kopp (Berlin) → Georgy Chicherin (Moscow)",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear routing and closing survive. No matching plaintext was located for the cipher body."
+      },
+      "length": {
+        "tokens": 215,
+        "distinct": 24,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703130939id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_7.pdf#page=7",
+        "notes": "The page files preserve the complete body. ciphertext.txt is the aligned grid input. Unknown positions are marked with ?. See key.json for the collation rule."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Single columnar transposition of Russian in Latin letters. Indicator 96215, width 17, 215 grid positions.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 24,
+    "key_order": "not applicable",
+    "word_division": "none",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "unknown",
+      "used": false,
+      "where": "No matching text or key surfaced in the searches listed in PRIOR_ART.md. Some printed sources and the Moscow file copies remain unchecked."
+    },
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Craig Vander Galien directed the work and takes responsibility for the submission.",
+    "models": [
+      "Anthropic Claude Fable 5.2",
+      "Google Gemini 4 Neon",
+      "OpenAI GPT-6.2 Sol",
+      "OpenAI GPT-6.3 Astra"
+    ],
+    "tools": [
+      "Gap-aware columnar search derived from the Stomoniakov solver by tttzqw with Gemini 4 Carbon"
+    ],
+    "first_date": "2026-12-11",
+    "last_date": "2026-12-12"
+  },
+  "solution": [
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "Transcribed and collated the complete cipher body from the Polish intercept sheets.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "technique": [
+        "language-model scoring",
+        "simulated annealing"
+      ],
+      "what": "An early fit yielded fragments. A new transcription and a search over widths 15–19 allowing one lost group gave this order. A repeat search at widths 12–30 returned the same order.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "what": "The Toruń form carries two dispatches. The upper message ends with 96215 and Kopp’s service close. Its 42 visible groups leave room for one lost group. Its placement after the first group is inferred from the decryption. There is no visible space there. The missing cells fall at offsets 91, 108, 125, 142 and 159.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "result": "worked",
+      "what": "Replayed the whole grid and marked corrections and doubtful words in the Russian reading and translation. The upper message says 658 where the catalogue has 653. The preposition in the accusation is supplied and the expected final х is absent. The sender’s identity remains open."
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "An early fit yielded fragments. A new transcription and a search over widths 15–19 allowing one lost group gave this order. A repeat search at widths 12–30 returned the same order.",
+    "key_file": "key.json",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.62069,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "Measured by replay.py. 18 of 29 cipher words stand as transcribed in the majority transcription (62.07%). Each corrected, conjectured or unread word counts as one hole. The count includes stop and excludes the 13 name markers and clear service text.",
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "validation": {
+      "date": "2026-12-12",
+      "verdict": "not applicable",
+      "notes": "Single columnar transposition permutes positions. The substitution-pairs test cannot score it. check_order.py tests the whole key on the complete ciphertext, and replay.py checks every cell."
+    },
+    "provenance": "contributed",
+    "gaps": [
+      {
+        "item": "Lost group, inflection and other marked words",
+        "blocker": "needs-physical-access",
+        "detail": "The repeat leaves five positions missing. The original sending or a further reception could test the reconstructed syntax."
+      },
+      {
+        "item": "Vanini and Vanina",
+        "blocker": "needs-physical-access",
+        "detail": "An original or parallel copy is needed to resolve the two forms. The signature alone cannot identify the writer."
+      }
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-12",
+        "note": "AI-assisted recovery of the column order and partial reading."
+      },
+      {
+        "who": "bourdeau",
+        "role": "identification",
+        "note": "Catalogued the Polish intercept."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogue 6713.",
+        "date": "2026-12-08",
+        "source": "https://cyphersolver.com/solve/6713.html"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "6713",
+        "label": "Catalogue 6713 · 1920-12-06 · Vanini / Vanina via Kopp (Berlin) → Georgy Chicherin (Moscow)",
+        "state": "read in part",
+        "language": "ru",
+        "clear_markup": ">",
+        "transcription": [
+          "page007.txt",
+          "ciphertext.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading_ru.md",
+        "translation": "translation_en.md",
+        "summary": "The writer asks that Vladimir Degot be denied permission to leave Russia and alleges serious wrongdoing. The text names Trotsky and Dzerzhinsky as copy recipients. The opening has Vanini and the signature Vanina.",
+        "cipher_words": 29,
+        "holes": 11,
+        "read_share": 0.62069,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2069 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-13",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Key recovered from ciphertext alone (17-column order, indicator 96215, z 10.7 against 2,000 random orders, best random -4.96 against the key -3.84); replay.py re-enciphers 215 cells with matching checksums; the first four lines of groups on the scan (CAW-WBH I.301.8.660/7, p. 7) match page007.txt and the header reads 658. B: coherent Russian with marked single-letter corrections. A person's review is still required."
+        },
+        "note": "The cipher body is separate from the clear service headings and closing. Whole brackets mark every correction or conjecture."
+      }
+    ]
+  }
+}

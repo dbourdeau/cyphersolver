@@ -191,6 +191,12 @@
    ],
    "what": "Recount after the maintainer's review of PR #1006: words counted sure that the digits do not give made probable (A: d'hier, and parle for 'prie'; B: qui, du, avant, que, tien[s]); the cipher's spelling kept in A (visite, voit, grase, j'attent). A 427 -> 425 of 487 sure (0.877 -> 0.873); B 228 -> 224 of 256 (0.891 -> 0.875); read by sense unchanged.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "verification",
+   "what": "Per-group recount by Brice Dudout (issue #2514): three sure words of A not given by the digits as transcribed become probable (p1.23 06 'a' gives au/ac; p2.16 06 685 'a cause' has 5 digits for 6 letters). A 425 -> 422 of 487 (0.873 -> 0.867); A and B 649 -> 646 of 743 (0.873 -> 0.869); sure + probable unchanged (699). Denominator by groups would be 727 (634/727 = 0.872); not adopted. Checked at review against key.tsv and transcription_A.txt. Not a measurement.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -202,10 +208,10 @@
   "class": "read in part",
   "key": "recovered",
   "method": "read with known key",
-  "fraction_read": 0.873,
+  "fraction_read": 0.869,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "sure words over cipher words of A and B (425 + 224 of 487 + 256 = 0.873, recounted 3 Dec 2026 after the review of PR #1006); probable {x}, supplied [x] and unread ‹…› are holes. C is not counted (decoded, not read).",
+  "fraction_read_source": "sure words over cipher words of A and B (422 + 224 of 487 + 256 = 646/743 = 0.869, per-group recount of 16 Dec 2026, issue #2514; 649 = 0.873 after the recount of 3 Dec 2026, review of PR #1006); probable {x}, supplied [x] and unread ‹…› are holes. C is not counted (decoded, not read).",
   "first_break": true,
   "verification": [
    "key confirms",
@@ -273,7 +279,7 @@
     "reading": "reading_A.md",
     "language": "fr",
     "state": "read in part",
-    "summary": "425 of 487 cipher words sure (0.873); with probable words 0.943. A woman's complaint against a 'dangerous' hypocrite who repeats what happens in the house, then estate business: the metayer, the metairie, a miller who burnt a mill (2,000 livres).",
+    "summary": "422 of 487 cipher words sure (0.867); with probable words 0.943. A woman's complaint against a 'dangerous' hypocrite who repeats what happens in the house, then estate business: the metayer, the metairie, a miller who burnt a mill (2,000 livres).",
     "translation": "translation_A.md",
     "reading_review": {
      "grade": "B",

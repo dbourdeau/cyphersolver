@@ -136,7 +136,8 @@ for pixel from the six key fragments. `verify.py` passes.
   reaction to an alliance, calm at home and friendship with neighbours, "au grand desplaisir de Sa Sainteté". Its
   shelfmark and date are not established; it reads like Henri IV writing to his ambassador in Rome, so it may be the
   key's own letter R2077 (Henri IV → Brèves, 5 Jan 1610, fr. 3541 ff. 4-7), but Lasry asks that it not be identified
-  with R2077 without a matching archival image, and that is how it is recorded. Dated 2022 by Lasry; Tomokiyo dates
+  with R2077 without a matching archival image, and that is how it is recorded. (16 Dec 2026: Brice Dudout's BnF reproduction matches
+  b1/b2 to fr. 3541 ff. 5r-5v, see "Correction and image match" below; pending Lasry's confirmation.) Dated 2022 by Lasry; Tomokiyo dates
   the R2077 break (Lasry with Biermann and Tomokiyo) to 2021; kept apart. (3) His decryption of the 10 Nov passage
   (image 3), which agrees with Dudout's reading word for word ("recognoissant leur arogance et sentant sa timidité").
 - **The second s of recognoissant is settled.** It is the repeat sign `s-`, which the longer document uses ten times
@@ -181,7 +182,7 @@ Lasry's reading.
 - barred 72, 79, 86, 90 (6 occurrences) - blocker: no-key-material; the N-Z page of the key is not in hand; values as corroborated by Tomokiyo and, independently, in Lasry's CTTS key (72̄ que, 79̄ re, 86̄ se, 90̄ tion; PR #61)
 
 ## Escalation
-- [x] siblings: R2077 (Henri IV to Brèves, 5 Jan 1610) is the key's own letter; Lasry supplied his CTTS key and a second document in the key (PR #61, 21 Oct 2026), which settles the repeat sign; whether that document is R2077 is not established
+- [x] siblings: R2077 (Henri IV to Brèves, 5 Jan 1610) is the key's own letter; Lasry supplied his CTTS key and a second document in the key (PR #61, 21 Oct 2026), which settles the repeat sign; whether that document is R2077: Brice Dudout's BnF reproduction of fr. 3541 matches b1/b2 to ff. 5r-5v (16 Dec 2026, issue #2293), George Lasry's confirmation pending
 - [x] clear-pages: f. 17v/19v hold show-through only; Brèves's reply of 9 Dec 1610 (Cinq cents de Colbert 351) paraphrases
 - [x] known-keys: the Villeroy 1605 code (fr. 3789 f. 26) ruled out on 21 Sept; fr. 3462 view 112 fits
 - [x] print: Tomokiyo louisxiii.htm and DECODE list both as not deciphered; no edition found
@@ -191,6 +192,20 @@ Lasry's reading.
 ## Dudout corrections, 29 Oct 2026
 - Lasry's b1/b2 (lasry2022 'additional document') are DECODE R2077 views P3 (f. 5v) and P4 (f. 6r), Henri IV to Breves, Paris 5 Jan 1610 (BnF fr. 3541). Lasry's key restricted to the labels seen in R2077 covers 25 of 38 tokens of the 10 Nov passage, all agreeing (200 shuffles: max 0.20); the other 13 are homophones absent from R2077.
 (Brice Dudout, research/dudout_2026-10-29/; his findings, not re-checked here.)
+
+**Correction and image match, 16 Dec 2026 (Brice Dudout, issue #2293; pending George Lasry's confirmation).** Brice Dudout obtained
+a BnF reproduction of fr. 3541 (paid order, private; not attached, not stored here; BnF credit). On it, Lasry's pages b1 and b2 of the
+"additional document" are **f. 5r and f. 5v**, not f. 5v and f. 6r as the 29 Oct 2026 note above gave from the DECODE views: the clear
+lead-in "celuy de Pindare avec la Cheville a esté" is on f. 5r (= b1) and "l'accompagnant de dire que la Halle et le Cormier
+sollicitent tousjours" on f. 5v (= b2). The letter runs ff. 4-6 (Henri IV to Brèves, Paris, 5 Jan 1610, signed Henry, countersigned
+Brulart) = DECODE R2077; f. 6r carries no cipher. The earlier folios came from the DECODE views P3 and P4 (29 Oct note) and are superseded. Also: the description of fr. 3541 f. 39 (Puisieux, 13 Sept 1610) "avec chiffre" does not
+fit: ff. 39r-40v carry no cipher.
+This supplies the "matching archival image" that the NOTES (section on Lasry's CTTS key) say Lasry asked for before b1/b2 are
+identified with R2077; it rests on two lead-in phrases matched by an AI-assisted reader on private images, and the images were not
+available to the project at this update. Lasry's own acceptance is what is asked: the two lead-ins and the folio numbers (no images)
+go to him through Daniel Bourdeau; until he confirms, this note says "identified by Dudout, pending Lasry", not "identified".
+The reading of b1 and b2 stays Lasry's: "read from existing decipherment" in the profile. Nothing was sent to DECODE; the queue
+entry for R2077 carries the corrected folios as a note, with a hold.
 
 ## Read share over cipher words only (16 Nov 2026)
 

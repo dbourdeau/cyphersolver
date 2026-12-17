@@ -1,0 +1,23 @@
+{
+ "n": 44,
+ "verdict": "pass",
+ "names": ["Alvey Augustus Adee (1842-1924), Second Assistant Secretary of State, named in the record title", "White = Henry White, Secretary of Embassy in London (guess: the record reads 's.(White)' and gives no first name; London 12 Mar 1900 fits Henry White's post)"],
+ "searches": [
+  {"query": "known.py Adee White hou00411c00048", "result": "No hits for the shelfmark or record. Hits for 'Adee' were only in battier1686 and kobe1918 notes (the kobe1918 note cites Adee 1900 Blue Code as prior art, not this telegram) and in research/us_loc README (other Adee telegrams, not this one)."},
+  {"query": "decode_search.py Adee telegram", "result": "DECODE 'Adee': 0 pages, 0 rows. DECODE 'telegram': 5 rows shown, all Naples Ministero degli affari esteri 1859-60 and 1869 items, none US or London."},
+  {"query": "grep unsolved.htm for Adee, Alvey, Houghton, hou00411", "result": "unsolved.htm (Tomokiyo snapshot, 91 KB) returned 0 matches for Adee, Alvey, Houghton or hou00411. Grep for 1900 London cipher gave no Adee or White entry."},
+  {"query": "Adee 1900 cipher telegram London White Blue Code typed copy Houghton", "result": "No Houghton record or London telegram of 12 Mar 1900 found. Closest: Adee telegrams of Aug 1900 to Buck and Root in the Library of Congress via the Theodore Roosevelt Center, and FRUS 1900 Adee to Conger (history.state.gov frus1900 d145), none of them this item."},
+  {"query": "site:cryptiana.web.fc2.com Adee", "result": "Search tool returned no cryptiana.web.fc2.com pages; results were unrelated Wikipedia and trading pages. The Tomokiyo check is therefore limited to the local unsolved.htm snapshot."},
+  {"query": "Henry White London March 1900 cipher telegram Hay Adee Blue Code Lasry HistoCrypt", "result": "No March 1900 London cipher telegram from White found. Adjacent: FRUS 1900 Choate to Hay London cipher telegram of 12 Jan 1900 (paraphrase, not this item); Roosevelt Center telegram from Henry White to John Hay (o49460, date not checked). No Lasry or HistoCrypt material on it."}
+ ],
+ "prior_art": {
+  "decode": "Searched 'Adee' (0 rows) and 'telegram' (5 rows, all Naples 1859-69). Not on DECODE under these terms.",
+  "tomokiyo": "unsolved.htm searched for Adee, Alvey, Houghton and hou00411c00048: no match. The shelfmark core is hou00411 and there is no record number, so no entry to check. Not on the Tomokiyo snapshot.",
+  "lasry": "No Lasry reading or HistoCrypt or Cryptologia note found by web search on Adee and White. Not found.",
+  "edition": "FRUS 1900 (Great Britain and US diplomatic correspondence, March 1900) would be the printed edition. Looked for it by web search only; not opened at the 12 Mar 1900 item. FRUS prints decoded telegrams, so an edition entry could carry the plaintext; this is open, not checked. The record is a typed copy of a cipher telegram, so the edition is a possible read route and must be checked before the item is closed.",
+  "literature": "Searched Blue Code history: Blue Code of 1899 (Haswell) with Adee's 1900 date-time addition, per the State Department history (index 2-3 to 2-6), and kobe1918 notes. Nothing identifies a 12 Mar 1900 London telegram. Not found in the literature searched."
+ },
+ "duplicates": "known.py 'Adee' 'White' 'hou00411c00048': no hits on the shelfmark or record. DECODE 'Adee' (0) and 'telegram' (5, Naples only). Not a duplicate.",
+ "edition_unopened": "FRUS 1900 (Great Britain, March 1900), searched via history.state.gov by web search and not opened at this item. It could carry the decoded text of a 12 Mar 1900 London telegram.",
+ "notes": "Harvard Houghton Library, a typed copy of a telegram received in cipher, one leaf, digitised 1 (Librarycloud id hou00411c00048). The record gives no cipher key and no plaintext. The 1900 State Department telegraphic cipher in use was the Blue Code (1899, with Adee's date system added in 1900), so a Blue Code key would be the likely route. kobe1918 and the research/us_loc README cite the same Adee 1900 Blue Code context, so keep this as a sibling to those, not a duplicate. Check the FRUS 1900 Great Britain volume at 12 Mar 1900 before the leaf stage. The Harvard image itself was not seen."
+}

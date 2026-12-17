@@ -62,7 +62,7 @@ throughout. G5's left column is the same memorandum.
 
 ## The system, in words
 
-The key itself is not reproduced here. Cite DECODE record R5075 and the Dresden shelfmark.
+The key table is in `keys/R5075_key.tsv` (our transcription, included since 11 Dec 2026 with DECODE's agreement; see NOTES). Cite DECODE record R5075 and the Dresden shelfmark.
 - Letters are numbers of two digits, three or four homophones each, in alphabetical blocks. A fourth series repeats the
   alphabet. ch and st have their own numbers.
 - Codes of three digits stand for names, places, months, numbers and terms of business. Example: 131 Kirchmann, 126 Mr
@@ -123,7 +123,7 @@ The key itself is not reproduced here. Cite DECODE record R5075 and the Dresden 
    time-stamping authority, at 10:10:23, 10:17:11, 10:57:49, 11:33:04 and 11:38:14 GMT on 9 Dec 2026. The receipts are
    in `freeze/` (`TIMESTAMPS.txt` says which file each one covers). Four of them verify against the manifests here. The
    10:57:49 receipt covers an earlier version of `MANIFEST_addendum2.sha256` that was later overwritten, so it cannot be
-   checked. The manifests list the key table, which is not included, by its working path.
+   checked. The manifests list the key table by its relative path; since 11 Dec 2026 it is included at that path (`keys/R5075_key.tsv`, with the two readings).
    - That each test ran after its stamp rests on local file times only.
    - The pass marks of all seven tests were fixed in the protocol stamped at 10:10.
    - G1, G2 and 0059R: settled files stamped at 10:17:11, results written at 10:17:33 (local file time).

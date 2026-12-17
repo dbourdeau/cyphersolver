@@ -1,0 +1,28 @@
+{
+ "n": 182,
+ "verdict": "pass",
+ "names": [
+  "Charles Edward Stuart (the Young Pretender, 'Bonnie Prince Charlie'), signing as 'Malloch' (cypher name, from the title; identity is the title's own claim)",
+  "Recipient unspecified; the description says possibly the comte d'Argenson (Marc-Pierre de Voyer, comte d'Argenson, French war minister; guess from the description, not checked against the letters)",
+  "Place of writing not stated; likely Paris or the French court, March-April 1744, in preparation for the Jacobite invasion (Dunkirk/Brest plan of 1744)"
+ ],
+ "searches": [
+  {"query": "known.py: \"Malloch\" \"Stuart\" \"hou03184c00836\"", "result": "Malloch: one hit, research/us_societies/README.md line 65, a sentence naming 'Harvard: Prince Charles Edward's 1744 \"Malloch\" letters (cypher name only)'; no catalogue entry, lead or target. Stuart: hits are catalogue entries for other Stuart correspondence (Drake to Charles Stuart 1803 and others), none the same item. Shelfmark: no hits."},
+  {"query": "decode_search.py \"Malloch\" \"Charles Edward\" \"Argenson\" \"Jacobite\"", "result": "DECODE: Malloch 0 rows; Argenson 0 rows; Jacobite 0 rows; Charles Edward 2 rows, both BL Add MS 1644-46 Charles I letters (unrelated)."},
+  {"query": "grep -i in unsolved.htm: malloch, hou03184, Charles Edward, Argenson, Stuart", "result": "No hits for Malloch, the shelfmark or the Argenson name. Stuart hits are Lasry/Tomokiyo entries for Mary Stuart (BnF fr.2988, Mary Stuart's lost letters 1578-84), not this item."},
+  {"query": "WebSearch: Charles Edward Stuart \"Malloch\" cypher name letters 1744 Harvard Houghton", "result": "No result mentions a Malloch cypher name, a 1744 letter set or a Harvard Houghton holding for Charles Edward. Results were general Jacobite-cipher and Bodleian/BL material."},
+  {"query": "WebSearch: Charles Edward Stuart 1744 letters d'Argenson cipher decipherment Jacobite invasion", "result": "No decipherment of a 1744 d'Argenson letter found. Relevant background only: a deciphered 26 Nov 1745 letter from Daniel O'Brien to Charles Edward at TNA (a 1745 document, not this item); a paper on 57 Jacobite cipher keys 1715-45 from the Stuart Papers; Stuart Papers at Windsor (electricscotland PDF, not opened)."},
+  {"query": "site:cryptiana.web.fc2.com Stuart Malloch cipher (WebSearch, no site filter honoured)", "result": "Nothing on Malloch or Charles Edward; results were cryptiana.blogspot.com posts on other ciphers (Maximilian II, Catholic League 1592-93). The fc2 site was not returned; not verified."},
+  {"query": "archive.org full text: \"Malloch\" \"Charles Edward\" 1744 (services/search/beta/page_production)", "result": "Request returned the service envelope only (guest session, curl); no page hits appeared in the portion returned. Not opened further."}
+ ],
+ "prior_art": {
+  "decode": "Searched DECODE for Malloch, Argenson, Jacobite (0 rows each) and Charles Edward (2 rows, BL Add MS Charles I 1644-46, unrelated). Not on DECODE.",
+  "tomokiyo": "unsolved.htm searched for Stuart, Malloch, Argenson and the shelfmark hou03184c00836: no entry for this 1744 set. Stuart hits are Mary Stuart entries only. No Tomokiyo decipherment found.",
+  "lasry": "No Lasry work found on this set in the search results or in unsolved.htm.",
+  "edition": "Looked for a printed edition: Stuart Papers at Windsor (Royal Archives calendar material) and the Jacobite letter literature. Not opened at this item; a Windsor calendar entry for a letter sent by Charles from France in 1744 would be the place to check, and it was not verified. No edition found that prints this letter set.",
+  "literature": "Searched web and archive.org for the Malloch letters, the 1744 d'Argenson correspondence and Jacobite cipher decipherments. Nothing printed or published on this set turned up. The 1745 O'Brien letter (TNA) is a deciphered Jacobite document but a different one."
+ },
+ "duplicates": "known.py terms: Malloch, Stuart, hou03184c00836 (one README mention of the Harvard Malloch letters in research/us_societies/README.md, not a lead or catalogue entry, not the same shelfmark). DECODE terms: Malloch, Charles Edward, Argenson, Jacobite (no matching record). Not a duplicate.",
+ "edition_unopened": "",
+ "notes": "The Malloch letters are cypher-named only in the catalogue; the description says possibly to the comte d'Argenson. research/us_societies/README.md line 65 names this Harvard set, which is a mention in a sweep README, not a lead, so it does not make this a duplicate, but the next stage should know the set is already noticed. Original is Houghton Library, Harvard (id.lib.harvard.edu/ead/c/hou03184c00836). 25 letters, 1744 March 1 - April 21, undigitised per the row. The Windsor Stuart Papers and the TNA Jacobite cipher material are the likeliest places for a key or a parallel letter, not checked against this item. Key status for this set is unknown. Pass because no record reads or duplicates it; a wrong pass costs only one more stage."
+}

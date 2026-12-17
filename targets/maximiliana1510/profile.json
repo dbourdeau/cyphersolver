@@ -366,6 +366,24 @@
    ],
    "what": "Write-up sweep: counts checked against the read bar. fraction_read 0.99 is a line-count estimate of gloss coverage; no gloss or glossed cipher is transcribed, so no document is measured as read (de Burgo, Fürst: worksheets; de Laude, Gattinara: decoded, not read; Colla, Modena: not transcribed). Retry and transcription of the glosses not possible from the session: no AIS images in the repository and archivinformationssystem.at refused by the session's network. Not written up.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Round 37: protocol freeze for a blind run of key_deburgo.md on Malcolm McBratney's 1514 pack written in protocol_deburgo1514/ (PROTOCOL.md, FREEZE.sha256): key named by sha256 0506485b..., value-free sign sheet for a separate mapper, per-reader crosswalks frozen before any value is applied, 2-of-N agreement (agree.py), one decode and a consonant-skeleton lexicon measure from lang la-letters with 200 value-permutation controls (score.py; bar best control + 0.15 and z >= 4). Synthetic positive control (la-letters enciphered with the key, vowels dropped at 0.5, 15% sign noise): 1,451 groups, M 0.473 vs best control 0.276, z 11.7, bar met. Not posted (maintainer's decision) and not run on the pack.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "control",
+   "technique": [
+    "other"
+   ],
+   "what": "Protocol freeze for the blind run of key_deburgo.md on the de Burgo 1514 pack posted on the registry issue #1811 (sha256 of FREEZE.sha256 bc16bf25...4482, of PROTOCOL.md cb3b8602...c148; sha256sum -c passes on main). Binding from the post; nothing applied to the pack yet.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -419,6 +437,11 @@
     "item": "stain-lost glosses in 26-4-9, 26-4-10, 26-4-24, 26-4-25",
     "blocker": "not-attempted",
     "detail": "cipher survives; read with keys later"
+   },
+   {
+    "item": "32-1-4 (de Burgo, Milan, July 1514): Malcolm McBratney's blind pack",
+    "blocker": "not-attempted",
+    "detail": "protocol freeze written in protocol_deburgo1514/ (round 37); awaits the maintainer's post on a new registry issue, then the blind run"
    }
   ],
   "texts": [

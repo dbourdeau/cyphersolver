@@ -147,6 +147,24 @@
     "key matching"
    ],
    "result": "failed"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "transcription",
+   "what": "Paged the 398 images of R0003581 at thumbnail size and listed glossed cipher pages and bare number pages (NOTES round 37); transcribed image 00171 left page (15 lines) before decoding, r37_2026-12-10/transcription_00171.tsv; group 1481 doubtful.",
+   "technique": [
+    "other"
+   ],
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "verification",
+   "what": "Held-out decode of 00171L once with the 5 Dec key unchanged (decode_00171.py): 157 of 160 groups valued, Swedish model z = +4.08, beats 1,000 of 1,000 shuffles. Strict word count (marked_00171L.txt): 44 read of 61 cipher words, 12 probable needing long fitted values (1615 ssadeurs as ssa, 1559 as a null), 5 unread.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "partial"
   }
  ],
  "outcome": {

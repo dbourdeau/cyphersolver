@@ -33,6 +33,9 @@ def main() -> int:
             status = row["status"]
             parts = []
             for g in glyphs:
+                if g == "[BLOT]":
+                    parts.append("[BLOT]")
+                    continue
                 if g not in key:
                     print(f"MISSING KEY GLYPH: {g} at {row['line']}#{row['word_idx']}")
                     mismatches += 1

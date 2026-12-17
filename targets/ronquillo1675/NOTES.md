@@ -120,6 +120,39 @@ A+B output does not match (151 and 27 "MISMATCH" words in the sure-only count), 
 better images, a check of the mismatches against the key, and the code values the clear copies of the other letters
 can give; they are not blocked from outside. So no write-up yet.
 
+## Mismatch table for 4027 and 4028 (10 Dec 2026)
+
+`mismatch/mismatch.py` (outputs `mismatch/mismatch_4027.tsv`, `mismatch_4028.tsv`, `summary.out`) takes every word Craig
+Vander Galien's ledgers class MISMATCH (primary ledger: 126 in 4027, 24 in 4028; the sure-only counts of 151 and 27 add
+the words of tentative glyph calls) and checks it against his `key.json` (layers A and B) and his
+`TRANSCRIPTION_DOUBTS.md`. Each word gets one class:
+
+| class | 4027 | 4028 | what it means |
+|---|---|---|---|
+| glyph call, ledger alternative | 53 | 5 | another reading recorded for one of its signs (Gemini, Claude or Codex) gives the word under the key |
+| glyph call, tentative, no fix | 5 | 0 | holds a likely-only sign; no recorded alternative gives the word |
+| sign with no value | 32 | 14 | a `?` (12 uses; 6), or one of five signs the key leaves unvalued: e, q_, n, u, 13_ (22 uses; 8) |
+| one sign's value differs | 17 | 3 | the word wants another value for one sign (below) |
+| spill across the word boundary | 12 | 2 | output right, letters left over or borrowed |
+| other / no sign | 6 / 1 | 0 / 0 | several signs, or a draft word with no cipher under it |
+
+So most mismatches are glyph calls on the 1,100-pixel images, which only a better image settles, not key gaps.
+The key questions, all from the target letters only:
+
+- **Unvalued signs with one value each, in both letters:** e = i after 79 (*siguiente*, *proseguir*, *siguiendo*,
+  *conseguido* ...) and in *destruir*, 10 places; u = e (*llegado*, *llego*, *queden*, *caualleria*), 6; n = ho (*hora*,
+  *horas*, *holandesa*, *Holandeses*, *horibles*, *Hosnabruc*), 7; q_ = ru (*grueso*, *arruinar*, *destruir*,
+  *Hosnabruc*), 5, against *perdamos*, which would need pe. These look like the contributor's Layer C (target-inferred,
+  neither applied nor counted).
+- **90 = b, read as m before p or b:** *tampoco* (twice), *desampara*, *comuenientes*, *cumpla* (twice), *cumplirle*,
+  *cumple*, and *Sanbra* (the Sambre), 9 places. The key has no single-letter m.
+- **pais** is written F E2 (three times) or F B6, where the key gives *patu* and *pate*.
+
+No code value is adopted: the read bar takes a value from the key or from a parallel clear text, and the witnesses here
+would be the clear copies of 16 Feb, 25 March, 6 April and 13 April. Those are on PARES, which this session's network
+refuses, and they are not transcribed in the repository. The ledger alternatives are not adopted either, because each
+needs its crop looked at. **Recount: unchanged**, 1,807 of 2,018 (4027) and 521 of 584 (4028) sure words.
+
 ## A clear copy of this letter is reported (found after the reading)
 
 The profile first said "no decipherment with the letter". The PARES sweep of 6 Dec 2026
@@ -149,9 +182,12 @@ None of this was transcribed here.
   of 1674); CODOIN was not searched volume by volume.
 - Images 90-91 (end of the 6 April letter) are not transcribed.
 - 9 March 1675 (4027): 211 holes of 2,018 cipher words (151 mismatched words, 25 of them from tentative glyph calls; 18
-  unvalued codes; 29 doubtful signs; 13 probable or emended); 21 June 1675 (4028): 63 of 584. Workable: better images, a check of
-  each mismatch against the key, code values from the clear copies (contributor_vandergalien_*/TRANSCRIPTION_DOUBTS.md,
-  words.tsv).
+  unvalued codes; 29 doubtful signs; 13 probable or emended); 21 June 1675 (4028): 63 of 584. The mismatches are now
+  sorted (section "Mismatch table", 10 Dec 2026): 58 settle with a recorded alternative glyph reading (needs the
+  crops on a better image), 46 hold a `?` or one of five signs the key leaves without a value (e, q_, n, u, 13_, each
+  with one value from context in both letters), 20 differ in one value (90 as m before p/b, 9 places). The values need the clear copies of
+  16 Feb, 25 March, 6 April and 13 April as witnesses - blocker: workable; PARES is refused by this session's network
+  only, and the clear copies are not transcribed in the repository.
 
 ## Escalation
 

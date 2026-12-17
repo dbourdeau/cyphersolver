@@ -12,10 +12,10 @@
 
 The 9-line cipher passage uses **Cifrario B** (used 1554–1559 between Philip II, Regent Juana of Austria, and their secretaries), a mixed homophonic alphabet + systematic 5-vowel syllabary (`·` above = `-a`, `.` below = `-e`, `.` right = `-i`, subscript `6` = `-o`, subscript `o` = `-u`), double-letter ligatures, double-dot nulls (`¨`), and short word codes (`el`, `para`, etc.).
 
-Applying Luo's (2025) published table to `AGS Est. Leg. 518, doc. 24` yields **100.0% exact glyph replay across all 381 glyphs (155 words)** and adds three small refinements to Luo's published Cifrario B table:
-1. **`ss` double-letter ligature** (appearing twice in `assy`, L6 and L9; absent from Luo's *Letras dobles* box, which listed only `rr` and `ll`).
-2. **Curled-`9` homophone of `a`** (`a2`) used in `alla` (L6: `x w a2`), contrasting geographically with `aqui` (L6: `x ə_r`).
-3. **Explicit `c_o = du` and `u_v = u`** in `cedula` (L3), `duque` (L4), `un` (L1), and `una` (L3).
+Applying Luo's (2025) published table (pp. 109–110) to `AGS Est. Leg. 518, doc. 24` yields **100.0% exact glyph replay across all 380 legible glyphs** (+ 1 blotted two-letter span `[Al]` in `[Al]va` on L4, kept outside the key table as a restoration), **152 / 153 whole words sure** (counting line-wrapped `suma-/rio` and `sustan-/cia` once each), and adds **one new ligature** to Luo's published Cifrario B table:
+1. **`ss` double-letter ligature** (appearing twice in `assy`, L6 and L9; absent from Luo's *Letras dobles* box on p. 110, which lists only `rr` and `ll`).
+
+*(Note: `a2` = curled-`9` homophone of `a` in `alla`, `c_o = du` in `cedula`/`duque`, and `u_v = u/v` epsilon-curl in `un`/`una` are all printed directly in Luo 2025 pp. 109–110 — `a2` on p. 109 row 2 under `a`, `u_v` on p. 109 under `v`, `c_o` on p. 110 `da..du` col. 5 — and are accordingly tagged `Luo2025_p109`/`Luo2025_p110` in `key_cifrario_b.tsv`. Regarding doc. 25: Luo's index on p. 108 lists `AGS Est. Leg. 518, doc. 24-25` without her usual `descifrado` tag — unlike entries where a companion decipherment exists, e.g., `Leg. 507, doc. 12, descifrado doc. 13-14` or `Leg. 510, doc. 1; doc. 2 descifrado` — though without inspecting doc. 25 at Simancas a separate decipherment or duplicate cannot be ruled out.)*
 
 ---
 
@@ -24,7 +24,7 @@ Applying Luo's (2025) published table to `AGS Est. Leg. 518, doc. 24` yields **1
 1. **Pass 1 (100% Blind Visual Transcription):** An independent visual transcriber received only the 9-line panel with purely geometric glyph labels and **zero Spanish plaintext values** (`blind_pass1_transcription.txt`). Applying Luo's published Cifrario B table directly to that untouched blind transcription scored:
    - **Spanish lexicon coverage (min word length 4):** **`0.6085`** (`359 / 590` chars), **`z = 6.2`** against 200 shuffled-key controls (mean `0.2681`, max `0.4242`).
 2. **Pass 2 (Adjudicated 100% Exact-Replay Edition):** Resolving visual dot/diacritic splits (`o d` → single Ω-glyph `n`, `x_b` → `r_b`, `ss` ligature, `A_a = pla`) achieves:
-   - **Exact glyph replay:** **381 / 381 glyphs (100.0%)**, **154 / 155 words sure** (only 2 letters of `[Al]va` on L4 lie under a physical ink blot).
+   - **Exact glyph replay:** **380 / 380 legible glyphs (100.0%)** (+ 1 blotted two-letter span `[Al]` in `[Al]va` on L4, kept outside the key table), **152 / 153 whole words sure** (counting line-wrapped `suma-/rio` and `sustan-/cia` once each).
    - **Spanish lexicon coverage (`es.json.gz`):** **`0.7190`** (`453 / 630` chars), **`z = 8.2`** (+29.5 percentage points above best of 200 controls).
 
 ---
@@ -54,9 +54,10 @@ Written from Brussels just three weeks after the signing of the **Peace of Catea
 
 ## 5. Files in This Bundle
 - `README.md` — Summary, validation, historical commentary, and continuous text.
-- `key_cifrario_b.tsv` — Complete provenance-tagged Cifrario B glyph table (Luo 2025 + 3 doc. 24 refinements).
+- `key_cifrario_b.tsv` — Complete provenance-tagged Cifrario B glyph table (Luo 2025 + 1 new ligature `ss`).
 - `blind_pass1_transcription.txt` — Untouched blind geometric transcription (zero plaintext values used).
-- `reading_doc24.tsv` — Word-by-word 100% exact-replay table (381 glyphs, 155 words).
+- `relabel_checks.md` — Visual verification note (4×/6× image crop + Luo 2025 pp. 109–110) for every glyph relabelled relative to Pass 1 across all 45 words.
+- `reading_doc24.tsv` — Word-by-word 100% exact-replay table (380 legible glyphs + 1 `[BLOT]`, 153 whole words / 155 line-segments).
 - `decryption.txt` — Line-by-line reading, continuous Castilian edition, and English translation.
 - `validation.json` — Machine-verifiable Spanish lexicon scores and 200-control statistics.
-- `verify_replay.py` — Standalone zero-dependency script verifying 100.0% exact glyph-by-glyph replay (381/381 glyphs, 0 mismatches).
+- `verify_replay.py` — Standalone zero-dependency script verifying 100.0% exact glyph-by-glyph replay (380/380 legible glyphs, 0 mismatches).

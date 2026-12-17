@@ -48,6 +48,25 @@ Cur{f}irst), 1 restored (zapowiedzie[i]li). Sure words only: **67 of 71 = 94.4%*
 **read -> read in part**. The old 100% counted the probable and restored words as read. Not recounted word by word
 here (the reading's own figures are used); no image re-read. `research/reading_audit/v10_relabel.py` (PR #728 branch) does not reproduce this count: it does not treat {x} or ‹x› as holes, and this reading declares no cipher or clear markup.
 
+## Human sign check of three groups (issue #2560, 16 Dec 2026)
+
+Brice Dudout answered a shape sheet prepared by Claude agents: form descriptions only, no values or reading shown,
+three controls of known value (V6 group 5, V3 group 3, L04 group 9), all answered correctly. He is not independent:
+he knows this reading. Three target questions (fewer than 8), so this is recorded here and as a solution step, not as
+a `sign_check`.
+
+- V2 group 11 (kozdem{u}): he chose the ordinary small-ring rho (the O group, = u) over the large-loop P of `O2`.
+  But he does not see `t33` after it; he sees "a cross topped by a large circle", so neither offered description
+  fits the whole group. If the call is accepted the word is sure and the share is 68/71 = 0.958, which would move
+  the class to read on this one word. **Not applied (review of 17 Dec 2026)**: the reader's own reserve leaves the
+  group's second half undescribed, and a class change should not rest on one non-independent call. The share stays
+  67/71 = 0.944. A reader who has not seen the reading should look at V2 group 11 first.
+- V4 group 4 (Cur{f}irst): he confirms the group is the one not seen elsewhere; its value f is still taken from the
+  word, so the word stays probable.
+- Crosses over D groups (ą): L12 groups 6 and 8 no cross, as transcribed; L05 group 2 and L12 group 11 he saw a
+  cross on the last sign of the group, not over the group ("other form"); no word depends on it.
+- Unit count: the contributor's tokenisation gives 72 units against the filed 71 (67/72 = 0.931); not changed here.
+
 ## Remaining gaps
 
 - The values of the rare groups in kozdem{u} and Cur{f}irst, and the reading of {kogs} (blocker: open-codes).
@@ -56,4 +75,5 @@ here (the reading's own figures are used); no image re-read. `research/reading_a
 ## Escalation
 
 - [x] key-rebuild: key recovered on the front and tested on the held-out reverse.
-- [ ] retry: seek other occurrences of the rare groups and recheck the blotted sign.
+- [ ] retry: seek other occurrences of the rare groups and recheck the blotted sign. A shape sheet of 16 Dec 2026
+  (issue #2560, one reader who knows the reading) leaves kozdem{u} undecided; an independent reader is still owed.

@@ -905,6 +905,10 @@ def check_slug(slug):
         ledgers = ('SOLVED_CATALOGUE.md', 'SOLVED_RANKING.md') if st != 'stuck' else ()
         for f in ledgers:
             item(name.lower() in read(ROOT / f).lower(), f'{f} mentions "{name}" (checked by name, confirm the row by eye)')
+        if ledgers:
+            import _ranking as RK
+            item(folder in RK.scores(), f'SOLVED_RANKING.md row for {folder} ends with <!-- t:{folder} --> (leaderboard points read its score; '
+                 f'python docs/_ranking.py --tag proposes it)', warn=True)
     print('  result:', 'complete' if ok else 'INCOMPLETE - see MISS lines')
     return ok
 
@@ -959,7 +963,7 @@ def audit(brief=False):
     for e in cat: print(f'   #{e.get("id")} {str(e.get("title", ""))[:60]}  (outcome: {e.get("outcome")})')
     problems += len(cat)
 
-    # 4. site pages / results.json / manifest drift, and the README tables written from results.json
+    # 4. site pages / results.json / manifest drift, and the RESULTS.md tables written from results.json
     drift = []
     for s in sorted(set(pages) - SURVEYS - listed_slugs): drift.append(f'docs/{s}.html is in the manifest but results.json has no record linking it')
     # a 'This page has moved' stub left where a target was split or renamed is not a write-up
@@ -969,8 +973,8 @@ def audit(brief=False):
     for s in sorted(set(pages) - set(images) - SURVEYS): drift.append(f'{s} has no IMAGES entry (add one, or None)')
     import _results as R
     drift += [f'results.json: {x}' for x in R.problems()]
-    if R.sync_readme(check=True): drift.append('README.md Results tables differ from results.json: run python docs/_results.py')
-    print(f'D. Manifest / results.json / README / docs drift: {len(drift)}')
+    if R.sync_results(check=True): drift.append('RESULTS.md differs from results.json: run python docs/_results.py')
+    print(f'D. Manifest / results.json / RESULTS.md / docs drift: {len(drift)}')
     for x in drift: print('   ' + x)
     problems += len(drift)
 

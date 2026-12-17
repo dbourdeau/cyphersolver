@@ -1,0 +1,549 @@
+{
+  "schema_version": 1,
+  "target": "medici733",
+  "title": "Cardinal Giulio de' Medici to an unnamed correspondent, Florence, 14 May 1522 (ASFi MAP filza 137, doc. 733)",
+  "documents": [
+    {
+      "id": "MAP137-733",
+      "read": "read in part",
+      "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza 137, doc. 733, cc. 741r–741bisv",
+      "date": "1522-05-14",
+      "year": 1522,
+      "country": "Italy",
+      "language": "Italian",
+      "route": "Florence -> unnamed correspondent (costì, probably Rome; not identified)",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No parallel plaintext of the cipher passages located."
+      },
+      "length": {
+        "tokens": 1104,
+        "unit": "symbols",
+        "measured": true,
+        "file": "prinz_2026-12-17/ledger.tsv"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "ASF scans of 741r/v. The coordinate export from last_line.py covers all 38 cipher-bearing lines and groups 886 of 1,104 candidate positions under 98 repeated full shapes. LAST-LINE.md documents the comparisons. CLEAR-PASSAGES.md records the surrounding Italian. Key-era revision by prinz-ai (issue #2600): positions.tsv records 187 places re-checked on both faces, 54 values changed."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "syllabic",
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "A syllabary in drawn signs: about 25 consonant bases take their vowel from a detached mark (no mark A; two high points or a high curl E; two low points or a low curl I; a bar or a 7 above O; a bar below U), with single-letter signs, double-consonant signs (TTA, SSE, LLE ...), a few word signs (CHE, CON, NON, PER, PIU, QUE), homophones, nulls and stops. 162 forms in prinz-ai's key, six unvalued.",
+    "symbol_kind": "symbols",
+    "distinct_symbols": 162,
+    "diacritics": {
+      "used": true,
+      "note": "the vowel marks above and below the bases"
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true,
+      "kinds": [
+        "syllables",
+        "common words",
+        "names"
+      ],
+      "unread_groups": 3
+    },
+    "nulls": {
+      "present": true,
+      "count": 193
+    },
+    "key_order": "not applicable",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "No decipherment of doc. 733 known: none in this repository, DECODE or a web search (review of #2600, 17 Dec 2026); Prizmic and Corso (Zenodo preprints) leave 733 open. Vetting of 6 Nov 2026: Tomokiyo, Lasry GL.htm, the editions: nothing.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "minimumnz directed OpenAI Codex for the transcription; prinz-ai worked with GPT-6.3 Astra (OpenAI) on the key, the reading and the image re-checks; the maintainers' intake agent (Claude Opus 5.5) reconciled the ledger, reran the checks and compared the 1522 key sheets.",
+    "models": [
+      "OpenAI Codex (GPT-6) for the transcription (minimumnz)",
+      "GPT-6.3 Astra (OpenAI) for the key and reading (prinz-ai)",
+      "Claude Opus 5.5 for the intake review"
+    ]
+  },
+  "solution": [
+    {
+      "kind": "verification",
+      "what": "Compared twelve signs across the faces. Moving one loop two places aligns all twelve bases and eleven full forms. After excluding the discovery passages, none of ten eligible occurrences of this loop has its immediate flanks together on the opposite face. Its value remains unknown.",
+      "result": "worked"
+    },
+    {
+      "kind": "transcription",
+      "what": "Recorded position-level shapes on all 38 cipher-bearing lines. The lower recto was independently segmented in two passes. Competing boundaries and uncertain signs have been retained.",
+      "result": "partial"
+    },
+    {
+      "kind": "verification",
+      "what": "Compared both faces and registered show-through for a seven-sign repeat. An independent reading reproduced it and compared 184 versus 185 candidate positions on the final seven verso rows.",
+      "result": "worked"
+    },
+    {
+      "kind": "verification",
+      "what": "Compared the two scans for five further sites of repetition, distinguishing full marked signs from repeated bases with differing modifiers. The six- and five-sign runs on r10 and v5 recur in the same order.",
+      "result": "worked"
+    },
+    {
+      "kind": "transcription",
+      "what": "Grouped 771 foreground units into 83 provisional sign families. An independent pass inspected ring, three and zigzag variants. Three copies of a passage resolve a split compound and show-through on verso line 8.",
+      "result": "partial"
+    },
+    {
+      "kind": "solver",
+      "technique": [
+        "language-model scoring",
+        "simulated annealing"
+      ],
+      "what": "Fit a fixed letter to each classified sign family on the recto. The held-out verso produced no verified reading. Under the same coverage mask, a synthetic homophonic control recovered 88 of 278 exposed test letters. The favorable 734 control with known nulls removed recovered 111 of 116.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "verification",
+      "what": "Maintainers' review of PR #1755 (round 34): order_check.py and loop_context.py rerun and reproduce (loop flanks 0/10 against 18/456); DECODE R5899 and R5900 confirmed on the live record pages as ASFi_SIVol2_15 and _16, dated 1522, Italian, no correspondent. Both key sheets and the filza 25 folios added to Remaining gaps.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "transcription",
+      "what": "Checked the last verso line against the registered recto. Three marked signs recur together on r8, r16 and v15. Four additional last-line signs match earlier exemplars. Withdrew v15.17 as reverse ink and the uncertain rectangle pairing at v15.19.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "transcription",
+      "what": "PR #1809: compared both faces of 741 at repeat boundaries; removed two double-counted positions (r9.14, v7.3) and added 23 family assignments (1,105 positions, 854 in 95 recurring families, 251 open). Found one four-sign pair (r11.4-7 / v2.20-23) differing only in the upper mark of the third sign. Counts reproduced at review with last_line.py and one_mark.py.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "solver",
+      "technique": [
+        "language-model scoring",
+        "simulated annealing"
+      ],
+      "what": "PR #1809: reran the recto-to-verso fixed-letter trial on the coordinate export (304 held-out windows, mean log score -3.081 vs -3.494 shuffled); synthetic control 141/314, doc. 734 control 111/116. No connected Italian. Not rerun at review.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "PR #1809 (later commits): joined r8.24-25 into one sign (1,104 positions); assigned v3.25, v10.8, v1.23, v7.14 (probable), v4.25, v9.5 (provisional), r13.26 and v11.10 after separating reverse ink on both scans; v8.18, v1.8, r12.19, v10.23 and v15.19 left open. Export: 863 of 1,104 positions in 95 recurring families, 241 open. Reproduced at review with last_line.py.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "technique": [
+        "statistical test",
+        "repeat/pattern analysis"
+      ],
+      "what": "PR #1809: repeat_control.py compares the exact cross-face repeats of 3-7 signs (33, 15, 7, 3, 1 pairs) with 3,000 randomized Euler-circuit shuffles per face that keep every directed sign pair (seed 2395). Control maxima 22, 5, 3, 2, 1: no trial reaches the observed count at lengths 3-6, one ties at length 7. The transcription was partly revised using the repeats themselves. Reproduced at review.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "literature search",
+      "what": "Compared the clear 1,000-ducat request with Schiner’s 15 May letter and the distinct 1,050-ducat instrument of 29 May. No lender securely identified for the request.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "Combined the 741r and 741v image reviews with #1809. Kept the r8.24–25 join, withdrew the v12.9 pairing, kept r14.11 open and checked the two cups at r13.14 and r14.10. The export has 886 of 1,104 positions in 98 recurring families.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "what": "Checked the four matching signs at r4.24–27 and v13.5–8. Found five repeated full triples touching the loan continuation, one four-sign match and no longer match through eight.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "what": "Compared one-gap alignments at lengths 7–9 with 734. Counts are 26, 13, 4 for 733 and 3, 0, 0 for 734. The omission is ambiguous even with a known key.",
+      "result": "worked",
+      "technique": [
+        "repeat/pattern analysis"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "what": "Replayed repeat_control.py on the combined export. Cross-face counts for lengths 3–7 are 36, 16, 7, 3, 1. One of 3,000 pair-preserving controls ties the final count.",
+      "result": "worked",
+      "technique": [
+        "repeat/pattern analysis"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "what": "Checked fixed rotation, base order and missing-sign predictions. Same-line rotation requires at least 22 cycles. Immediate flanks correctly predicted 76 classified families and missed 67.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "what": "Tested full and shortened Appiano and Fossano names and applied the candidate keys outside the loan passage. No verified plaintext.",
+      "result": "failed",
+      "technique": [
+        "plaintext matching"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "what": "Tested the three paired bases, their successor marks and a shared vowel mapping on both faces. The preferred order does not generalize to the other starters.",
+      "result": "failed",
+      "technique": [
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "what": "Reran the fixed-letter trial on 886 classified signs. The held-out score was −3.162 across 310 windows. Synthetic control 152/330, document 734 control 111/116. No verified reading.",
+      "result": "failed",
+      "technique": [
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "Transferred the lower slant of v9.5 to r13.18 and checked the registered reverse at 25 shifts. The trial in crossing_trace.py proposes a crossed seven. The main export leaves the join open.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "Checked the stroke trace against 885 labelled examples and compared whole crops with opposite-face examples. The trial in crossing_controls.py also proposes r17.5 at r6.7. Main export unchanged.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "Compared nearest examples on each face at three crop heights across all families. Of 128 stable classified matches, 126 agree with the ledger. The separate family_controls.py trial proposes a crossed cap at r23.2 and a baseline with two uprights at r4.13.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "Joined four proposals in combined_trial.py and tested their repeat contributions separately. The third occurrence at r4.13 retains 23 of 24 image matches after withholding r6.22 and v2.17. Kept v13.12 open.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "control",
+      "what": "Tested mark agreement across faces with matching adjacent bases in mark_context.py. Following contexts give 106 of 249 against a shuffle mean of 68.277. The different-base result depends on which shapes are included.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "solver",
+      "what": "Compared stopping at gaps with marginalizing unknown letters inside four-letter windows. Ten batches improved masked 734 from 32.7 to 46.9 correct of 85 on average. No unanimous supported test positions on 733.",
+      "result": "failed",
+      "technique": [
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "literature search",
+      "what": "Matched ten May dispatches from Rome and three April or May dispatches from Zürich to decipherments in the Florence inventory. The year alone cannot identify the correspondent of either 1522 key. See dispatch_pairs.tsv and dispatch_index.py.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "control",
+      "what": "Compared gaps within identical ordered pairs across faces in spacing.py. For seven pair types the mean absolute difference after line adjustment is 3.071 pixels with the same preceding sign and 6.447 with a different one. No word boundary inferred.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "control",
+      "what": "Checked six image trials against the coordinate transcription. The optional r18.30 assignment in right_arm.py adds four base matches and no exact repeated pair. The combined alternative classifies 895 of 1104 positions. The main transcription stays at 886.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "control",
+      "what": "Compared image trials on unchanged opposite-face windows with face_test.py. The proposed verso labels score better together than exchanged. No 733 assignment was unanimous across 20 batches. A wrong insertion on masked 734 improved test accuracy over the correct sign.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "control",
+      "what": "Recounted the three comparisons with doc. 734. Tested r17.12 against v9.3 under five reverse weights. An optional third plain cup gives no new repeated pair. No transfer of letter values.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "control",
+      "what": "Matched signs across 741r and 741v at five heights and three reverse weights. Checked the reflected v2.20 bracket behind r2.6. Tested the triangle family at r2.6 separately, with no new repeat or letter assignment.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "control",
+      "what": "Withheld two recto passages from image matching. A trial at v8.18 extends a five-sign repeat to six. The image match fails at higher reverse weights. Kept the position open.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "control",
+      "what": "Tested alternation on new neighbours in both directions and checked against known vowel classes in 734. Current 733 results depend on the training face and representation.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring",
+        "key-structure hypothesis",
+        "contextual inference"
+      ],
+      "what": "prinz-ai with GPT-6.3 Astra (issue #2600): on the PR #1827 ledger, a single-letter substitution gave poor Italian; syllables with single letters, doubles, words and nulls, annealed with Italian letter and syllable frequencies, gave the R and T series, then context and repeated endings the rest: 162 forms. A first key fitted on the first 1,005 positions was saved (SHA-256 ed0d5866...) before v12-v15 were decoded; on those lines it scored 0.4951 nats per letter above a restarted model, 0 of 9,999 shuffles as good (unregistered, the contributor's own check).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "transcription",
+      "what": "prinz-ai re-checked 187 places on both faces of 741 after the key (mirrored reverse, local stroke matching); 54 values changed (e.g. r1.3 FA -> PA, v3.19 TI, v13.19-21 GE NO VA).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "reading",
+      "what": "prinz-ai: reading of all 38 cipher lines in 17 sections (A-Q) with English (Reading.md): 368 word units, 241 strong, 110 probable, 11 tentative, 6 open; section K does not construe.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "verification",
+      "what": "Intake review: verify.py rerun (1,104 positions, 162 forms, 368 units reproduced); prinz-ai's ledger.tsv is identical to the reconciled PR #1827 export; the six disputed signs settled on one record each.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Intake review: the mark column of minimumnz's pre-key ledger against the vowel of the assigned value: no mark A 88/100, dots_below I 79/80, curl E 77/77, bar_above O 61/63, dots_above E 31/31, seven O 27/27, bar_below U 23/23. The vowel follows the recorded mark for every base (the key makers saw the marks, so this is consistency, not a blind test).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "control",
+      "what": "Intake review: PR #1827 scripts rerun on the merged files: gap-test alignments 26, 13, 4 (733) and 3, 0, 0 (734); cross-face exact repeats of 3-7 signs 36, 16, 7, 3, 1, above 3,000 shuffles.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "sibling key",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Intake review: the 1522 key sheets DECODE R5899 (Castellari) and R5900 (Galeotto de' Medici) viewed in full: letter alphabets with homophones, doubles, nulls and a nomenclator, not the base-and-mark syllabary of 733.",
+      "result": "ruled out"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "verification",
+      "what": "Intake review: ASFi scans A0001669-70 fetched (hashes match); v3.12-20 (in scriptis) seen at 3x and matches the ledger shapes.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "literature search",
+      "what": "Prior art: no decipherment of 733 in the repository, DECODE, the contributor's sources (Prizmic, Corso) or a web search.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 1078 tokens, 156 types, it-cinquecento order 4: reading -1.917 per letter; random keys -3.187 (z 13.9); key annealed onto shuffled ciphertext best -2.406 (mean -2.432, z 27.7); annealer on the real text -2.355. Verdict: pass.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "control",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "docs/_validate.py on validation.tsv (mk_validation.py from positions.tsv; it-cinquecento order 4): 1,078 read tokens, 156 types; reading -1.917 per letter against random keys -3.187 (z 13.9) and a key refitted to shuffled text -2.432 (z 27.7); verdict pass.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-17",
+      "model": "it-cinquecento",
+      "file": "validation.tsv",
+      "tokens": 1078,
+      "types": 156,
+      "tokens_per_type": 6.91,
+      "score": -1.917,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -3.187,
+          "sd": 0.091,
+          "max": -2.843,
+          "z": 13.9,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -2.432,
+          "sd": 0.019,
+          "max": -2.406,
+          "z": 27.7,
+          "p": 0.1429
+        }
+      },
+      "power": -2.355,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -1.917; polyphony 0.0; 7 unread tokens left out; annealer on the real text from random keys reached -2.355"
+    },
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "prinz-ai recovered the 162-form syllabary from the coordinate transcription of the cipher alone (annealing with Italian statistics, then context); no key sheet, decipherment or parallel text was used.",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "catalogue correction"
+    ],
+    "first_break": true,
+    "fraction_read": 0.954,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "prinz_2026-12-17/words.tsv grades: 351 strong or probable of 368 word units; holes: 11 tentative, 6 open. Section K's 13 graded units do not build a sentence, so the share read as sense is at most 338 of 368 (91.8%).",
+    "codes_open": {
+      "open": 2,
+      "total": 2,
+      "tokens_open": 3
+    },
+    "verification": [
+      "historical consistency",
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "key_evidence": "The detached marks were described in minimumnz's PR #1827 ledger before any key existed, and the assigned vowels follow them the same way for every base (no mark A 88/100, dots_below I 79/80, curl E 77/77, bar_above O 61/63, seven O 27/27, bar_below U 23/23); the reading agrees with the clear passages of the same letter (the Sion loan, Don Gio., Messer Augustino, Boninsegni).",
+    "credits": [
+      {
+        "who": "prinz-ai",
+        "role": "solution",
+        "note": "Credit asked: prinz and GPT-6.3 Astra. The key (162 forms), the cipher reading, the image re-checks of both faces and the English translation (issue #2600).",
+        "date": "2026-12-17",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2600",
+        "published": true
+      },
+      {
+        "who": "minimumnz",
+        "role": "transcription",
+        "note": "With OpenAI Codex GPT-6: the coordinate transcription of 1,104 positions, the sign comparisons, the statistical tests and the reading of the clear passages (issue #1664, PRs #1688, #1809, #1827; the PR #1827 ledger is the base of the key).",
+        "date": "2026-12-13",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/1827"
+      },
+      {
+        "who": "ajbeling",
+        "role": "identification",
+        "note": "The date, 14 May 1522, from the closing (PR #1577).",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/1577"
+      }
+    ],
+    "texts": [
+      {
+        "doc": [
+          "MAP137-733"
+        ],
+        "label": "Giulio de' Medici, Florence, 14 May 1522 (c. 741r-v)",
+        "transcription": "prinz_2026-12-17/positions.tsv",
+        "decryption": "prinz_2026-12-17/decryption_lines.txt",
+        "reading": "prinz_2026-12-17/Reading.md",
+        "translation": "prinz_2026-12-17/Reading.md",
+        "language": "it",
+        "state": "read in part",
+        "read_share": 0.954,
+        "cipher_words": 368,
+        "holes": 17,
+        "summary": "Giulio reports that Ascanio Colonna's envoy offered help against the Orsini and then a turn against the Duke of Urbino; he refuses to betray the duke, will not answer in writing and will answer Ascanio by another route. After the clear request of the Cardinal of Sion for a loan of 1,000 ducats, the cipher adds that Giulio must also help the undertaking at Genoa.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Claude Opus 5.5 (review round 12, independent of the submitters)",
+          "date": "2026-12-17",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Sections A-J and L-Q read as coherent 1522 Italian sentences consistent with the clear passages; section K (r23.27-v2.14) does not construe; PAPA, QUANTO, TANTO, ANCHORA are context values for single signs. Vowel marks of the pre-key ledger agree with the assigned vowels (dots_below I 79/80, curl E 77/77, bar_above O 61/63). Scans not re-checked."
+        }
+      }
+    ],
+    "key_file": "prinz_2026-12-17/key.tsv",
+    "gaps": [
+      {
+        "item": "section K (r23.27-v2.14, 17 units across the page turn) does not construe",
+        "blocker": "workable"
+      },
+      {
+        "item": "11 tentative units (PAPA x2, ANCHORA x2, QUANTO x2, TANTO, VOLU, UR, CON, NON)",
+        "blocker": "workable"
+      },
+      {
+        "item": "party signs Y (r13.22, r18.5) and X (r17.32-33)",
+        "blocker": "open-codes"
+      },
+      {
+        "item": "open units v1.7-8, v1.17, v11.22",
+        "blocker": "workable"
+      },
+      {
+        "item": "losses at the right edge and the page turn",
+        "blocker": "illegible"
+      },
+      {
+        "item": "the contributor's image re-checks not checked by the project except v3.12-20",
+        "blocker": "workable"
+      },
+      {
+        "item": "no frozen held-out test of the key",
+        "blocker": "workable"
+      },
+      {
+        "item": "the recipient",
+        "blocker": "workable"
+      }
+    ]
+  }
+}

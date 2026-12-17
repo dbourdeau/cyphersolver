@@ -15,7 +15,7 @@
         "from": "unknown",
         "to": "unknown"
       },
-      "language": "fr",
+      "language": "French",
       "cleartext_in_document": "none",
       "plaintext": {
         "location": [
@@ -49,7 +49,7 @@
         "from": "unknown",
         "to": "unknown"
       },
-      "language": "fr",
+      "language": "French",
       "cleartext_in_document": "none",
       "plaintext": {
         "location": [
@@ -169,6 +169,12 @@
         "plaintext matching"
       ],
       "result": "worked"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "verification",
+      "what": "Verification by Brice Dudout (issue #2523, with Claude agents; partly blind: the duke's interlinear decipherment is on the image): letter 2, 00029 P_03-P_08, 68 groups: 61/68 agree raw; 789/759, 383/363, 662/602, 349/359 and 897/887 settled in the repository's favour by the duke's words; P_06 #14 481 or 487 undecided (no gloss; \"au Préfet Fircks\" favours 481); P_05 #5 328 has an overwritten last digit and the duke wrote \"li\" (528); P_07 379 confirmed. No key value changed; counts unchanged.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -197,6 +203,13 @@
         "who": "contemporary",
         "role": "key or decipherment used",
         "note": "Duke Karl's own decipherment of letter 1 (images 00027-00028) and the key 'No 2' bound in the file (00032-00033)"
+      },
+      {
+        "who": "dudout",
+        "role": "verification",
+        "note": "letter 2, image 00029 P_03-P_08 (68 groups) transcribed blind with the key read first: 61/68 groups raw, 5 of the 7 differences resolved in favour of the repository from the duke's interlinear text, 1 undecided (481/487); no key value changed (issue #2523, with AI agents)",
+        "date": "2026-12-16",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2523"
       }
     ],
     "gaps": [
