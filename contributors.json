@@ -3636,39 +3636,12 @@
    "note": "Issue #2520 (16 Dec 2026): partial check of 131 cipher groups on BNCF Carte Machiavelli I/3, done with the print known (luppi1510). Issue #2521 (16 Dec 2026): image check of the 24 places where s07 is followed by s15 in R5464 (sforza1597). Worked with OpenAI Codex; AI-assisted, no person has checked either."
   },
  {
-  "id": "fracek",
-  "name": "Jakub Frąckiewicz",
-  "bio": "Historical Cipher Decipherment Laboratory. Sent AI-assisted readings of Milan Sforza cipher letters of the 1450s-70s (Cotta, Johannes Bonus, Nicolò da Bologna, R5463) in December 2026.",
-  "kind": "person",
-  "github": ["KubaFracek"],
-  "aliases": ["KubaFracek", "Jakub Frackiewicz", "Historical Cipher Decipherment Laboratory"],
-  "note": "Issues #2533, #2552, #2553, #2556, #2557 (16 Dec 2026): word-divided readings with English of R5463 (on prabal-rje's second-read transcription and key), of Pietro Cotta's slips R5495-R5499, R5507, R5437, R5443, R5444, R5467, of Johannes Bonus's R5516, R5519, R5522 and R5445 with the key page Albertoni 97 f. 47r, and of four letters of the spy Nicolò da Bologna (R5488, R5528, R5579, R5581); his key corrections for Cotta's key (dotted lambda g, la Signoria Vostra, che, ef) are recorded as proposals. One AI-assisted reader (Claude), no blind second transcription, DECODE images not checked by this project. Repository KubaFracek/historical-cipher-decipherment-lab (MIT)."
- },
- {
-  "id": "orjanlax345",
-  "name": "Vincent Johansson",
-  "bio": "Sent AI-assisted second transcriptions and decodes (Wessel 1771 pigpen, Taylor 1865 telegrams) in December 2026.",
-  "kind": "person",
-  "github": ["OrjanLax345"],
-  "aliases": ["OrjanLax345"],
-  "note": "Issues #2535 and #2536 (16 Dec 2026): independent decodes of nine Taylor telegrams of 1865 (taylor1865; every telegram and both key changes were already in the folder) and a second transcription of the six Wessel pigpen articles of 24 March 1771 (wessel1771; 77% of glyphs align with the folder's consensus, 23 places with a dot where the folder has a bare r). Made with an AI coding assistant (Antigravity / Gemini). Repository OrjanLax345/computational-philology-cryptanalysis."
- },
- {
   "id": "bauchau",
   "name": "Damien Bauchau",
   "kind": "person",
   "github": ["dbauchau"],
   "bio": "Transcribed three further leaves of catalogue 1988 (Philip III's cédulas to Añover, 1610) and extended the Añover key to them, with Claude Opus 5.5 (Dec 2026).",
   "note": "Issue #2529 (16 Dec 2026), with Claude Opus 5.5: transcriptions of I 242,35, I 242,59 and I 242,60 (Madrid, Biblioteca Histórica Municipal) from Memoria de Madrid screenshots, the mechanical decryption with the key of targets/anover1610 extended to them, and Spanish readings with English translations (targets/anover1610/contributor_bauchau_242_35_59_60). Credited as 'Damien Bauchau & Claude (Anthropic, Opus 5.5)'. Transcriptions not checked against the manuscript."
- },
- {
-  "id": "johanssonv",
-  "name": "Vincent Johansson",
-  "kind": "person",
-  "url": "https://github.com/OrjanLax345",
-  "github": ["OrjanLax345"],
-  "bio": "Recovered from the ciphertext alone a 122-entry code for Fernández Durán's despatch of 30 Nov 1718 and the 2-digit Latin key of the 1739 Swedish-Ottoman treaty, with Gemini (Dec 2026).",
-  "note": "Issues #2537 and #2534 (16 Dec 2026), working with an AI assistant (Antigravity / Gemini) under his direction, as disclosed: a 122-entry syllabic code for DECODE R10181 (targets/duran1718) and a 22-entry 2-digit Latin key for images 288L and 293LR of the Swedish treaty enclosure (targets/hopken1739_treaty2digit), plus a proposed key for the postscript of images 263 and 264L (hopken1739). Credited as Vincent Johansson (GitHub OrjanLax345). Code and plates at github.com/OrjanLax345/computational-philology-cryptanalysis."
  },
  {
   "id": "bex",
@@ -3703,6 +3676,7 @@
  },
  {
   "id": "johansson",
+  "github": ["OrjanLax345"],
   "name": "Vincent Johansson",
   "bio": "Published modern decryptions of WWI field messages on ww1ciphers.com, among them the 1915 Western Front transposition 3131 and the Ubchi-type messages 3135, 3136 and 3138.",
   "kind": "person",
