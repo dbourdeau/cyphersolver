@@ -1,5 +1,7 @@
 # Three German wireless messages from NA to SA, 11–12 March 1915
 
+Status: no write-up
+
 **Status: read in part.** A keyless 15-column route gives a greeting, a question about the night and a reference to supper. All three carry the heading *Uebchi*. The system is not the [Übchi double transposition](https://www.ww1ciphers.com/code/double-transposition). It needs no keyword, second pass or inserted nulls. All three are **read from existing decipherment**. On 16 December 2026 Daniel Bourdeau pointed us to [Vincent Johansson’s modern decryptions](PRIOR_ART.md), dated December 2026. They give the same single transposition. The counts and proposals below describe our 15 December replay. The dates do not establish priority.
 
 French operators intercepted this German Army traffic at Belfort on the Western Front. George Lasry’s [WWI Cipher Repository](https://www.ww1ciphers.com/messages/double-transposition/x-western-front-1914-1915) supplies the transcriptions of [SHD, Vincennes, GR 1 K 686](https://www.servicehistorique.sga.defense.gouv.fr/ark/1482950). The [existing cases](../../research/ww1ciphers_full_cases/CASES.md#L43-L46) reproduce that edition. They are a single witness.
