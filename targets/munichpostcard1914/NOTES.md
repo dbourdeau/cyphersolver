@@ -1,6 +1,6 @@
 # Postcard to Vera Dosch, Munich, 9 June 1914 (catalogue 5475)
 
-Status: read in part
+Status: no write-up
 
 The writer thanks Vera for a card, promises to write to “Mutti” tomorrow and complains of the cold. The news is of the Törring (or Dörring) children and of the Brunswick couple's arrival on Saturday. The writer mentions a *Herzneurose* of many years and signs with a nickname in quotation marks. Its article, *die*, suggests a woman. Every cipher group now has a reading. We count 95 of 111 as sure and mark 16 as doubtful.
 

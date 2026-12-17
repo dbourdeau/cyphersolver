@@ -132,9 +132,9 @@
   "outcome": {
     "validation": {"date": "2026-12-15", "model": "de-modern", "file": "validation.tsv", "tokens": 513, "types": 21, "tokens_per_type": 24.43, "score": -3.082, "nulls": {"random keys": {"n": 200, "mean": -6.518, "sd": 0.419, "max": -5.431, "z": 8.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.454, "sd": 0.045, "max": -4.369, "z": 30.3, "p": 0.1429}}, "power": -3.082, "verdict": "pass", "notes": "claimed per-occurrence score -3.082; polyphony 0.0; 2 unread tokens left out; annealer on the real text from random keys reached -3.082"},
     "class": "read in part",
-    "method": "read with known key",
+    "method": "read from existing decipherment",
     "key_evidence": "The Cipherbrain comments by Armin Krauß, Norbert and Thomas (20 May 2022) were found after the reading. They supplied the clear letters Kr. See https://scienceblogs.de/klausis-krypto-kolumne/2022/05/19/eine-verschluesselte-postkarte-aus-dem-jahr-1914/#comment-1757041",
-    "method_basis": "JOPPA5's published partial table for this card was applied to a fresh transcription and completed by comparison of recurring words. The 2022 solution was found afterwards.",
+    "method_basis": "A full public solution exists from May 2022 (Armin Krauß, Norbert and Thomas on Cipherbrain). It was found on 15 December 2026, after this reading was complete. The reading here is an independent re-reading: JOPPA5's published partial table (hcp-1080) was applied to a fresh transcription of the card, completed sign by sign by comparison of recurring words, and the clear letters Kr. were then taken from the 2022 thread. The reading agrees with the 2022 solution line by line except on the 16 doubtful words.",
     "contribution": [
       "transcription",
       "key extended or corrected",
@@ -160,7 +160,21 @@
         "who": "thomas_cb",
         "role": "prior solution",
         "date": "2022-05-20",
-        "note": "Comments 7 and 9 on Cipherbrain: Einzug der Braunschweig's, and the sentence on Mutti and the 20 Kr. The main solver in that thread is Armin Krauß (comments 5, 6, 8 and 10), who has no contributors.json entry yet. Norbert supplied the opening and closing clues in comment 4.",
+        "note": "Comments 7 and 9 on Cipherbrain: Einzug der Braunschweig's, and the sentence on Mutti and the 20 Kr. Thomas is credited for his own comments; Armin Krauß (comments 5, 6, 8 and 10) and Norbert (comment 4) are credited separately.",
+        "source": "https://scienceblogs.de/klausis-krypto-kolumne/2022/05/19/eine-verschluesselte-postkarte-aus-dem-jahr-1914/"
+      },
+      {
+        "who": "arminkrauss",
+        "role": "prior solution",
+        "date": "2022-05-20",
+        "note": "Main solver of the card in the Cipherbrain comments (5, 6, 8 and 10): nearly the whole text, 20 May 2022.",
+        "source": "https://scienceblogs.de/klausis-krypto-kolumne/2022/05/19/eine-verschluesselte-postkarte-aus-dem-jahr-1914/"
+      },
+      {
+        "who": "norbert_cb",
+        "role": "prior solution",
+        "date": "2022-05-20",
+        "note": "Comment 4 on Cipherbrain: the opening and closing clues (viele Bussis, Mein Verl).",
         "source": "https://scienceblogs.de/klausis-krypto-kolumne/2022/05/19/eine-verschluesselte-postkarte-aus-dem-jahr-1914/"
       },
       {
@@ -248,6 +262,7 @@
         "translation": "translation.md",
         "language": "de",
         "state": "read in part",
+        "reading_review": {"grade": "B", "by": "PR review of #2057 (AI agent, for the maintainers); not a person", "date": "2026-12-17", "note": "Read reading.md and translation.md as German sentences: a thank-you for a card, 'Mutti schreib ich morgen', the Toerring children, the arrival of the Brunswick couple, a Herzneurose, the cold. Coherent period German with 16 doubtful words marked in brackets and consistent with the 2022 public solution, which was found after the reading."},
         "summary": "The writer thanks Vera for a card, promises to write to Mutti tomorrow, describes the Törring (or Dörring) children and the Brunswick couple, and complains of a long-standing Herzneurose and of the cold.",
         "read_share": 0.8558558558558559,
         "cipher_markup": "⟦⟧",
