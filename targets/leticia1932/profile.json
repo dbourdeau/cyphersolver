@@ -68,6 +68,72 @@
     "measured": true,
     "file": "reading_lot2_marked.txt"
    }
+  },
+  {
+   "id": "garv221-f7r",
+   "read": "read in part",
+   "shelfmark": "AGN Colombia, CO.AGN.AP.GARV..2.2.1, f. 7r",
+   "date": "7 June 1932",
+   "year": 1932,
+   "country": "Colombia",
+   "route": "Col. Rodríguez, Florencia -> Gen. Manuel J. Balcázar, Bogotá (copy no. 200, to be passed to the Palace telegraphist)",
+   "places": {
+    "from": "Florencia",
+    "to": "Bogotá"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No contemporary clear found for this piece (not searched beyond GARV..2.2.1, 2.3.1).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 63,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_ext1.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "AGN Colombia DataViva images (not reproduced)",
+    "image_quality": "good"
+   }
+  },
+  {
+   "id": "garv231-f11r",
+   "read": "read in part",
+   "shelfmark": "AGN Colombia, CO.AGN.AP.GARV..2.3.1, f. 11r (no. 83)",
+   "date": "October 1932 (day of month doubtful)",
+   "year": 1932,
+   "country": "Colombia",
+   "route": "El Encanto (sender and addressee not on the page)",
+   "places": {
+    "from": "El Encanto",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No contemporary clear found for this piece.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 27,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_ext1.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "AGN Colombia DataViva images (not reproduced)",
+    "image_quality": "good"
+   }
   }
  ],
  "system": {
@@ -160,6 +226,24 @@
    "kind": "verification",
    "what": "Maintainer review (round 28): the 9 Dec additions split by key (one key, one entry): Clave No. 1 to leticia1932_clave1, Clave No. 2 to leticia1932_clave2, the Presidency key to leticia1932_presidencia; this folder keeps the 1931 day key. Read share recounted with probable words as holes: GARV..2.2.4 759/787, lot 2 547/553, together 1306/1340 = 0.975, read.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Extension: two more pieces in the 1931 key, GARV..2.2.1 f. 7r (Miércoles D) and GARV..2.3.1 f. 11r (Sábado D), alphabet taken from the clear heading, two transcription passes, key unchanged. 90 groups: 77 certain, 7 probable, 6 unresolved (0.856, probable and unresolved as holes).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Protocol and addendum hashed and RFC 3161-timestamped (DigiCert, 17 Dec 2026 23:38:28 GMT) before transcription; one measurement per piece against 2,000 permuted day alphabets (seed 20261218): f. 7r observed -2.068 vs best witness -4.083, f. 11r -3.219 vs -4.117; 0 of 2,000 witnesses at or above in both; criterion (best witness + 0.30) met. No clear text, no held-out portion (short text).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -216,6 +300,12 @@
     "note": "contemporary clear texts of No. 170 (GARV..2.3.1 ff. 44r-46r) and No. 468 (GARV..2.4.1 f. 27r)",
     "date": "1932",
     "published": true
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "extension: two more pieces in the 1931 key (GARV..2.2.1 f. 7r, GARV..2.3.1 f. 11r), read in part; shuffled-key control, protocol timestamped before transcription",
+    "date": "2026-12-18"
    }
   ],
   "gaps": [
@@ -228,6 +318,11 @@
     "item": "30 probable words (24 in GARV..2.2.4, 6 in lot 2): two or more letters corrected from keying slips",
     "blocker": "illegible",
     "detail": "slips of the telegraphists; no second copy for most; counted as holes"
+   },
+   {
+    "item": "six unresolved and seven probable groups in the two added pieces (f. 7r: 4 unresolved incl. coeonos, 5 probable; f. 11r: 2 unresolved, 2 probable)",
+    "blocker": "illegible",
+    "detail": "overstruck groups, one disagreement between the two passes (uzxquole/usxquole), names not attested elsewhere; no second reader, no clear text; counted as holes"
    }
   ],
   "texts": [
@@ -271,6 +366,30 @@
      "independent": false,
      "note": "Read the ten sections of reading_lot2.md as sentences against translation_lot2.md: each telegram construes with its clear words in telegraphic Spanish; No. 170 is the held-out piece and agrees with its contemporary clear; No. 189 repeats No. 181 of the Clave No. 2 folder word for word. Six probable words, counted as holes. The contributor's model review: A."
     }
+   },
+   {
+    "doc": "garv221-f7r",
+    "label": "GARV..2.2.1 f. 7r, 7 June 1932, recommendation of a commissioner for Caquetá (Miércoles D)",
+    "transcription": "transcription_ext1.txt",
+    "decryption": "decryption_ext1.txt",
+    "reading": "reading_ext1.md",
+    "translation": "translation_ext1.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.857,
+    "summary": "Col. Rodríguez at Florencia recommends a named man, high official of the Comptroller's office, as special commissioner of Caquetá."
+   },
+   {
+    "doc": "garv231-f11r",
+    "label": "GARV..2.3.1 f. 11r, no. 83, El Encanto, October 1932 (Sábado D)",
+    "transcription": "transcription_ext1.txt",
+    "decryption": "decryption_ext1.txt",
+    "reading": "reading_ext1.md",
+    "translation": "translation_ext1.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.852,
+    "summary": "Radio-technical message from El Encanto: wavelengths in metres, times, signal strength, volts, Leyden jars and ohms."
    }
   ],
   "key_file": "key_garv114_f44.tsv",

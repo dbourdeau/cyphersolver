@@ -104,6 +104,15 @@ open and GARV..2.2.1, 2.3.1, 2.3.2, 2.4.1 as not worked; no other pull request o
 - Not cipher: 2.4.1 ff. 5r, 9r, 20r, 21r (clear).
 - Twelve doubtful signs in this key proofread by Brice Dudout on 9 Dec 2026 (proofreading_c03.txt, q01-q09 and q11-q13; the other three of the fifteen are in Clave No. 2 and Clave No. 1).
 
+## Extension (18 Dec 2026): two more pieces in the 1931 key, read in part
+
+Two pieces of the fonds never decoded before, `GARV..2.2.1` f. 7r (Florencia, 7 June 1932, Col. Rodríguez to Gen. Balcázar, heading "CLAVE MIERCOLES D") and `GARV..2.3.1` f. 11r (no. 83, El Encanto, October 1932, heading "Sábado D"). The key file is not changed; the alphabet of each piece is the one named in its clear heading, with no other day tried. Two independent transcription passes (same agent, second pass made without reopening the first); only the groups identical in both are decoded, the others are listed (`verification/ACCORD_*.md`). No group falls outside the key.
+
+- Read: 90 cipher groups, 77 certain, 7 probable, 6 unresolved = 0.856 (probable and unresolved as holes): `reading_ext1.md`, `translation_ext1.md`, `decryption_ext1.txt`, `transcription_ext1.txt`. State: read in part. These two pieces are not added to the 1306 of 1340 of the paragraph above, left to the maintainer.
+- Control (`validation_ext1.txt`): protocol and addendum hashed and RFC 3161-timestamped before the transcription; one measurement per piece against 2,000 permuted day alphabets: f. 7r observed -2.068, best witness -4.083, 0 witnesses at or above; f. 11r observed -3.219, best witness -4.117, 0 at or above; criterion (best witness + 0.30) met for both. No contemporary clear text, no held-out portion: the control shows that transcription and key give continuous Spanish, not the word-by-word reading.
+- Limits: second pass by the same agent, no second reader; the two pieces had been glanced at (first groups, by eye) in a triage before the protocol; credit for the earlier work: Brice Dudout.
+- Prior work checked on 18 Dec 2026: no reading of GARV..2.2.1 f. 7r or GARV..2.3.1 f. 11r in the clone (d26954b5) or in open pull requests.
+
 ## Maintainer review (9 Dec 2026, round 28)
 
 - PR #1565 (four commits by Brice Dudout) integrated, then split by key (see Split by key): a folder holds one key.
