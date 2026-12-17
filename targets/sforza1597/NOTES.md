@@ -302,19 +302,37 @@ translation. What is his: the key family and most letter values (2,591 signs agr
 Outcome wording: read in part, key corrected by context (the 14 changes raise the score no more than on shuffled
 tokens; the sentences are the evidence).
 
+### 16 Dec 2026: image check of the s07 + s15 pairs (issue #2521)
+
+KubaFracek (AI-assisted with OpenAI Codex, DECODE research access; the expected reading was known and no person has
+checked it) tested the rule of `token_rules.py` (7 Nov 2026: s07 followed by s15 is one sign, s00 = t, five such pairs
+already in `hand_edits.json`; the priority of the rule is ours) on `tokens_s37split` with key v3: 24 s07 + s15 pairs in 21
+rows (median gap to the next box 4 px against 14 px for 75 other non-final s07; language-model preference for t over m at
+19 of 21 pairs against 16 of 69 others, post hoc). On the DECODE images he reports that in all 24 places the two boxes
+cover one sign, t, including L17.07-08, L45.18-19, L27.19 and L41.09. His first image test failed as a control (t also in
+70 of 75 other s07 + neighbour joins); the second (the second box looks like the right end of a t) gives 24 of 24 against
+1 of 75, but it was designed after the first failed, on the same signs, by eye with the expected reading known, so it is
+not an independent error rate. Status here: the s07 + s15 pairs are **checked: image (one AI reader)**; we did not
+re-check them (the images need DECODE access). The 72 % is unchanged. s07 elsewhere, s29, s37 and s55 stay open.
+
+- **L41.06 (s07 + s29, one complete t): proposed, not applied.** One image reader; a maintainer is to look at the crop
+  before the key edit. If applied, recount with `docs/_replay.py sforza1597`, do not copy a number.
+- **L45 *fin tanto*** (his reading of `osm.aresecretafinm.ant.o`, *... stare secreta fin tanto ...*): noted as a
+  suggestion, not applied.
+
 ## Remaining gaps (R5464)
 - 240 unread words of 862, mostly lines 24-32, 50 and 83-84 - blocker: images; the DECODE copy is 1,671 px wide and signs are 15-25 px tall; a new DECODE account gets "Insufficient permissions to see the full image"
-- the mixed clusters s07 (m/t), s29 (o/p/s/none), s37 (con/b/n/none), s55 (o/e), read by context and bracketed - blocker: workable; a re-split on the images (positions listed in PR #2231's second comment)
+- the mixed clusters s07 (m/t), s29 (o/p/s/none), s37 (con/b/n/none), s55 (o/e), read by context and bracketed - blocker: workable; a re-split on the images (positions listed in PR #2231's second comment); the s07 + s15 pairs are checked on the image by one AI reader (16 Dec 2026, issue #2521, above), s07 elsewhere is not; L41.06 proposed t, not applied
 - s15 at L04 (scri-ere) read as null where *scrivere* wants a v - blocker: workable; same image check
 - writer, date and addressee not read - blocker: workable once lines 50 and 83-84 are segmented again on the image
 
 ## Escalation (R5464)
 - image access: DECODE full-image permission requested (William L. L. Williams V, 13 Dec 2026); ASMi high-resolution request drafted (`asmi_request_draft.md`), not sent
-- a reader with full DECODE access to check the sign spots listed in PR #2231 (s37, s07, s29, s55, s15)
+- a reader with full DECODE access to check the sign spots listed in PR #2231 (s37, s07, s29, s55, s15); the s07 + s15 pairs done by one AI reader on 16 Dec 2026 (issue #2521), a person has not checked them; L41.06 awaits a maintainer
 
 ## Transcription doubts (R5464)
 - s37 small marks - read: s37x (13 marks no taller than 25 px), null; checked: mark sizes from the CTTS positions, decode; not seen on the image.
-- s07 / s29 / s37 / s55 - read: one cluster each; checked: decode; each holds two or more shapes (above). Open: re-split on the image.
+- s07 / s29 / s37 / s55 - read: one cluster each; checked: decode; each holds two or more shapes (above). Open: re-split on the image. The s07 + s15 pairs (24) are checked: image (one AI reader, 16 Dec 2026, issue #2521).
 - s15 at L04 (scri-ere) - read: null; checked: decode; *scrivere* wants a v there. Open.
 - L50 and L83-L84 - read: as tokenised; checked: decode; no Italian: probably segmentation errors (closing lines, signature). Open.
 

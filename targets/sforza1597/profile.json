@@ -478,6 +478,12 @@
    "kind": "verification",
    "what": "R5463: the contributor's script run here on prabal-rje's pinned files (hash-checked): 1,140 cells, 1,135 with a value, 23 values, basis key 1,110 / key change 17 / shape 9 / struck 3 / kept 1; the edition equals the decode row by row. Words counted from the reading text: 251, ten with a context-set sign: 96.0 %, or 92.8 % with the standalone et. DECODE image not checked.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "verification",
+   "what": "Issue #2521 (KubaFracek, with OpenAI Codex, DECODE research access): image check of the 24 places in R5464 where s07 is followed by s15 (the 7 Nov rule of token_rules.py, s07 + s15 = s00 t): in all 24 the two boxes cover one sign, t, including L17.07-08, L45.18-19, L27.19 and L41.09. Caveats: done by eye with the expected reading known, no person checked it; his first image test failed as a control (t also in 70 of 75 other s07 + neighbour joins), the second test was designed after it on the same signs, so 24/24 against 1/75 is not an independent error rate. L41.06 (s07 + s29, proposed t) and fin tanto at L45 are proposals, not applied. Counts and key unchanged; the images were not re-checked here.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -606,6 +612,14 @@
     "source": "https://github.com/dbourdeau/cyphersolver/pull/494",
     "published": true,
     "covers": "R5463"
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "date": "2026-12-16",
+    "note": "R5464: image check of the 24 s07 + s15 pairs (one sign, t) with OpenAI Codex; expected reading known, no person checked; test designed after a failed first control",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2521",
+    "published": true
    }
   ],
   "texts": [
