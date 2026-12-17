@@ -388,16 +388,38 @@ class SolveBigliaPaired
         PrintMapping(res.Item2);
     }
 
+    static string FindFile(string[] candidateDirs, string relPath)
+    {
+        foreach (var d in candidateDirs)
+        {
+            if (string.IsNullOrEmpty(d)) continue;
+            string p = Path.GetFullPath(Path.Combine(d, relPath));
+            if (File.Exists(p)) return p;
+        }
+        throw new FileNotFoundException("Could not locate " + relPath + "; run from agp1p7_audit/ or agp1p7_audit/scripts/ or pass --dir <path>.");
+    }
+
     static void Main(string[] args)
     {
         InitAlphabet();
-        string scriptDir = Path.GetDirectoryName(System.Reflection.Assembly.GetExecutingAssembly().Location);
-        if (string.IsNullOrEmpty(scriptDir)) scriptDir = Directory.GetCurrentDirectory();
-        string baseDir = Path.GetFullPath(Path.Combine(scriptDir, ".."));
-        string wordsPath = Path.Combine(scriptDir, "it_words.txt");
-        if (!File.Exists(wordsPath)) wordsPath = Path.Combine(Directory.GetCurrentDirectory(), "it_words.txt");
-        if (!File.Exists(Path.Combine(baseDir, "letter2_transcription.txt"))) baseDir = Directory.GetCurrentDirectory();
+        string exeDir = Path.GetDirectoryName(System.Reflection.Assembly.GetExecutingAssembly().Location);
+        string cwd = Directory.GetCurrentDirectory();
+        string explicitDir = null;
+        for (int i = 0; i < args.Length - 1; i++)
+            if (args[i] == "--dir") explicitDir = args[i + 1];
 
+        var dirs = new[] {
+            explicitDir,
+            string.IsNullOrEmpty(explicitDir) ? null : Path.Combine(explicitDir, "scripts"),
+            cwd,
+            Path.Combine(cwd, "scripts"),
+            Path.GetFullPath(Path.Combine(cwd, "..")),
+            exeDir,
+            string.IsNullOrEmpty(exeDir) ? null : Path.Combine(exeDir, "scripts"),
+            string.IsNullOrEmpty(exeDir) ? null : Path.GetFullPath(Path.Combine(exeDir, ".."))
+        };
+
+        string wordsPath = FindFile(dirs, "it_words.txt");
         bool noDoubles = args.Contains("--nodoubles");
         bool isControl = args.Contains("--control");
         LoadDictionary(wordsPath, noDoubles);
@@ -408,15 +430,18 @@ class SolveBigliaPaired
             return;
         }
 
+        string l1Path = FindFile(dirs, "letter1_transcription.txt");
+        string l2Path = FindFile(dirs, "letter2_transcription.txt");
+
         // Fit strictly on fol. 7r (lines 1-27 + 33-45) and fol. 7v (lines 1-23),
         // keeping fol. 6v (first 45 non-comment lines of letter1_transcription.txt) held out.
         var lines = new List<string>();
-        var l1All = File.ReadAllLines(Path.Combine(baseDir, "letter1_transcription.txt"), Encoding.UTF8)
+        var l1All = File.ReadAllLines(l1Path, Encoding.UTF8)
             .Select(l => l.Trim().TrimStart('\uFEFF'))
             .Where(l => l.Length > 0 && !l.StartsWith("#"))
             .ToList();
         for (int i = 45; i < l1All.Count; i++) lines.Add(l1All[i]);
-        foreach (var l in File.ReadAllLines(Path.Combine(baseDir, "letter2_transcription.txt"), Encoding.UTF8))
+        foreach (var l in File.ReadAllLines(l2Path, Encoding.UTF8))
         {
             var t = l.Trim().TrimStart('\uFEFF');
             if (t.Length > 0 && !t.StartsWith("#")) lines.Add(t);

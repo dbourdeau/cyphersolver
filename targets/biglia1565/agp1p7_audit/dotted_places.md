@@ -36,12 +36,12 @@
 | `7r34` | 4 | 13 | `1'1` | **N.S.** | Clear dot above first `1` |
 | `7r36` | 12 | 65 | `1'1` | **N.S.** | Line-end `1'1` |
 | `7r40` | 12 | 66 | `1'1` | **N.S.** | Line-end `1'1` |
-| `7r43` | 12 | 58 | `11` | **N.S.** | Line-end; dot not clearly marked in our transcription (needs image re-check) |
+| `7r43` | 12 | 58 | `1'1` | **N.S.** | Line-end; dot clearly visible above first `1` on 4x crop `c7r_L43_45` (omitted `'` in initial `letter2_transcription.txt`) |
 | `7v03` | 6 | 35 | `1'1` | **N.S.** | Clear dot above first `1` |
 | `7v05` | 2 | 6 | `1'1` | **N.S.** | Clear dot above first `1` |
 | `7v06` | 8 | 43 | `1'1` | **N.S.** | Clear dot above first `1` (Dudout notes: *"1er 1 noirci"*) |
 | `7v06` | 13 | 68 | `1'1` | **N.S.** | Line-end `1'1` |
-| `7v10` | 12 | 65 | `11` | **N.S.** | Line-end; dot not clearly marked in our transcription (needs image re-check) |
+| `7v10` | 12 | 65 | `11'` | **N.S.** | Line-end; dot clearly visible above second `1` on 4x crop `c7v_L07_11` (omitted `'` in initial `letter2_transcription.txt`) |
 | `7v14` | 9 | 50 | `1'1` | **N.S.** | Clear dot above first `1` |
 | `7v17` | 9 | 42 | `1'1` | **N.S.** | Clear dot above first `1` |
 | `7v21` | 8 | 40 | `1'1` | **N.S.** | Clear dot above first `1` |
