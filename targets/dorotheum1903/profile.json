@@ -71,7 +71,7 @@
   "conditions": {
     "prior_solution": {
       "exists": "partial",
-      "where": "Crackciphers problem 228 (partial reading reported in catalogue #7159; full write-up pending, never consulted)",
+      "where": "Crackciphers problem 228 (partial reading reported in catalogue #7159; the page, fetched 17 Dec 2026 in the maintainers' PR review, gives no text, key or reading and says the full write-up is not yet prepared; never consulted by the contributor)",
       "found": "before attempt",
       "used": false
     },
@@ -179,13 +179,13 @@
     "gaps": [
       {
         "item": "M2L1 W21 (Freund[s]chaft, 6 8x 5 1xx 4x 4 9 3 8 1 6 10x)",
-        "blocker": "needs-physical-access",
-        "detail": "Writer omitted the supra-digit x over 9 on the unique postcard; no second contemporary copy exists to confirm the slip externally."
+        "blocker": "illegible",
+        "detail": "Writer omitted the supra-digit x over 9 on the unique postcard (a writer slip, not a legibility problem: access to the card cannot improve it); no second contemporary copy exists to confirm the slip externally."
       },
       {
         "item": "M3L1 W23 (entz[w]ein, 5 4x 10x 6xx 5 9 4x)",
-        "blocker": "needs-physical-access",
-        "detail": "Writer omitted 3xx between 6xx and 5 on the unique postcard; no second contemporary copy exists to confirm the slip externally."
+        "blocker": "illegible",
+        "detail": "Writer omitted 3xx between 6xx and 5 on the unique postcard (a writer slip, not a legibility problem: access to the card cannot improve it); no second contemporary copy exists to confirm the slip externally."
       },
       {
         "item": "M3L1 clear closing signature ({Mit Gruß [?v. Ella.]})",
@@ -223,7 +223,13 @@
         "cipher_words": 21,
         "holes": 2,
         "cipher_markup": "⟦⟧",
-        "summary": "A rhyming four-line German postcard verse dedicating a greeting of friendship to Fräulein Sophie Halbgebauer while teasing that if reciprocation keeps waiting, their friendship may fall apart (19 of 21 cipher words exact, 2 unconfirmed writer-slip holes)."
+        "summary": "A rhyming four-line German postcard verse dedicating a greeting of friendship to Fräulein Sophie Halbgebauer while teasing that if reciprocation keeps waiting, their friendship may fall apart (19 of 21 cipher words exact, 2 unconfirmed writer-slip holes).",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2522 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-17",
+          "note": "Read reading.md and translation.md against decryption.txt: a four-line German rhyming greeting, grammatical, with two writer slips repaired in brackets. Checked the opening group M-I-T on the Bonartes scan; the rest was not checked sign by sign. The key was validated out of sample on margins 2-3 (z 7.28)."
+        }
       }
     ],
     "key_file": "key.tsv"

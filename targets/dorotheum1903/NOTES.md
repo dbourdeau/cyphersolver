@@ -14,7 +14,7 @@ Bonartes titled the item *"Doppelt chiffriert"* ("doubly enciphered") because it
 1. **Handwritten numerical cipher (recto):** Dash-delimited numerals with supra-digit `x` and `xx` marks wrapping around the right, top, and left margins, ending in the clear German closing `Mit Gruß` and a faint signature (`[?v. Ella.]`).
 2. **Postage stamp language (*Briefmarkensprache*, verso):** A 5-Heller Austrian stamp (`KAIS. KOENIGL. OESTERR. POST 5 HELLER`) affixed in the lower-left corner at a 315-degree angle (45 degrees counter-clockwise from upright). Per Anett Holzheid (*Das Medium Postkarte*, Berlin 2011), in turn-of-the-century Austro-Hungarian and German *Briefmarkensprache* tables, a 315-degree tilted stamp conveyed romantic/flirtatious messages such as *"Schreibe sofort!"* ("Write immediately!"), *"Behalte mich lieb. Ich warte Dein."* ("Keep loving me. I wait for you."), or *"I love you"*. This playful romantic signal contrasts with the polite formal pronoun *Ihnen* ("to you") and *Freundschaftsgruß* ("greeting of friendship") in the enciphered verse.
 
-Neither the postcard nor the Bonartes commentary contains any decipherment or key. Catalogue #7159 notes that Crackciphers problem 228 reported a partial reading (write-up pending); that external page was never consulted.
+Neither the postcard nor the Bonartes commentary contains any decipherment or key. Catalogue #7159 notes that Crackciphers problem 228 reported a partial reading (write-up pending); the contributor never consulted that page. Fetched on 17 Dec 2026 in the maintainers' PR review, it gives no text, key or reading (listed as partial and open, write-up not yet prepared).
 
 ## Cipher Mechanism
 
@@ -56,8 +56,8 @@ In `reading.md`, the in-word editorial brackets in `Freund[s]chaft` and `entz[w]
 
 ## Remaining gaps
 
-- M2L1 W21 (`Freund[s]chaft`, `6 8x 5 1xx 4x 4 9 3 8 1 6 10x`) - blocker: needs-physical-access; writer omitted the supra-digit `x` over `9` on the unique postcard, and no second contemporary copy exists to confirm the slip externally.
-- M3L1 W23 (`entz[w]ein`, `5 4x 10x 6xx 5 9 4x`) - blocker: needs-physical-access; writer omitted `3xx` between `6xx` and `5` on the unique postcard, and no second contemporary copy exists to confirm the slip externally.
+- M2L1 W21 (`Freund[s]chaft`, `6 8x 5 1xx 4x 4 9 3 8 1 6 10x`) - blocker: illegible (a writer slip; access to the card cannot improve it); writer omitted the supra-digit `x` over `9` on the unique postcard, and no second contemporary copy exists to confirm the slip externally.
+- M3L1 W23 (`entz[w]ein`, `5 4x 10x 6xx 5 9 4x`) - blocker: illegible (a writer slip; access to the card cannot improve it); writer omitted `3xx` between `6xx` and `5` on the unique postcard, and no second contemporary copy exists to confirm the slip externally.
 - M3L1 clear closing signature (`{Mit Gruß [?v. Ella.]}`) - blocker: needs-physical-access; faint abraded pencil strokes (`8-12 px` tall in the `1535x998` Bonartes JPEG; Wien Museum online portal serves only `348x256` previews) require physical inspection of Wien Museum `I.N. 304.524` or an offline museum master TIFF.
 
 ## Transcription doubts
