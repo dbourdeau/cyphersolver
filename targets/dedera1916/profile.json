@@ -1,0 +1,177 @@
+{
+ "schema_version": 1,
+ "target": "dedera1916",
+ "title": "Antonie Dederová to her husband Anton Dedera, 1916 (catalogue 7128): read, Czech with digits and strokes for ten letters",
+ "documents": [
+  {
+   "id": "7128",
+   "read": "read",
+   "shelfmark": "Intercepted by Austro-Hungarian military censorship; reproduced in a University of South Bohemia thesis, appendices 3 and 4 (PDF p. 105)",
+   "date": "c. 1916",
+   "year": 1916,
+   "country": "Austria-Hungary (Bohemia)",
+   "route": "Počátky (Bohemia) to Res. Vormeister Anton Dedera, Ersatzkader Gebirgsartillerie Nr. 8, Brixen (Tyrol)",
+   "language": "Czech",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 464,
+    "distinct": 10,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://dspace.jcu.cz/server/api/core/bitstreams/ee01b5f9-0a5b-46c5-8db2-7f640bfd3ca9/content#page=105",
+    "notes": "32 lines transcribed by Google Gemini, checked line by line against the images by Anthropic Claude, which turned nine unsure words into holes; four places read blind by William L. L. Williams V on sheet DD (check item right)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Mostly clear Czech; ten letters are often written as digits or strokes (2 a, 3 e, 4 r, 5 s, 6 d/b, 8 k/h/g, stroke l, two minims n, three minims m). Word spaces kept.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 10,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "The thesis reproduces the two parts without transcription or reading (PRIOR_ART.md)."
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "William L. L. Williams V directed the work and read four places blind on sheet DD (key hashed and stored first; check item right). His count of 4 strokes, not 5, turned one word into a hole.",
+  "tools": [
+   "Python (replay.py, control.py)"
+  ],
+  "models": [
+   "Google Gemini (key recovery, first transcription)",
+   "Anthropic Claude Opus 5.5 (line-by-line check against the images, holes, blind sheet, this folder)"
+  ],
+  "first_date": "2026-12-16",
+  "last_date": "2026-12-16"
+ },
+ "solution": [
+  {
+   "date": "2026-12-16",
+   "kind": "hypothesis",
+   "technique": [
+    "frequency analysis",
+    "repeat/pattern analysis"
+   ],
+   "what": "The digits and strokes sit inside otherwise clear Czech words, so each stands for a letter; short words (na, se, sem, že) fix them.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "reading",
+   "what": "Ten-sign key gives connected Czech in both parts: a wife's letter to her soldier husband.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "control.py: 174 of 174 words with a cipher sign match the reading under key.tsv; 2000 random keys mean 5.7, max 59.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "verification",
+   "what": "Blind sheet DD (reader 1): check item right; pozdavuju as written; scratched word and the 4-stroke word are holes.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-16",
+   "model": "none",
+   "file": "replay.tsv",
+   "tokens": 464,
+   "types": 10,
+   "verdict": "not applicable",
+   "notes": "No Czech model in lang/; control.py is the test"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Key found from the ciphertext alone (sign frequencies and Slovak word patterns); no text from outside the card was used.",
+  "key_evidence": "One key turns every sign-bearing word of both parts into Czech, including repeated words (modlím se, upřímný, Toníčku), beside the clear 10 korun and 30 krejcarů.",
+  "verification": [
+   "key confirms",
+   "matched control",
+   "independent verification"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "williamsv",
+    "role": "solution",
+    "date": "2026-12-16",
+    "note": "William L. L. Williams V, with Google Gemini and Anthropic Claude; blind reader of sheet DD."
+   }
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.961,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "replay.py and docs/_replay.py: 221 of 230 words read; 9 holes listed in NOTES.md.",
+  "gaps": [
+   {
+    "item": "Nine words (NOTES.md, Transcription doubts)",
+    "blocker": "illegible",
+    "detail": "Signs unclear at the thesis image resolution, a scratched word, and one word whose stroke count does not fit; all left as holes."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "7128",
+    "label": "The letter: postcard (Příloha 3) and continuation sheet (Příloha 4)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "cs",
+    "state": "read",
+    "cipher_words": 230,
+    "holes": 9,
+    "read_share": 0.961,
+    "summary": "Antonie thanks Anton for his cards and prays for his safety, asks whether he got the 10 crowns and the parcel, promises her photograph, and reports the family allowance of 15 gulden 30 kreuzer.",
+    "note": "Postcard 71 of 72 words read, sheet 150 of 158."
+   }
+  ]
+ }
+}
