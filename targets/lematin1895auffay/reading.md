@@ -10,6 +10,9 @@ Letters in square brackets inside a bold word are emendations of a printing slip
 ## 1895-02-24 · Gallica bpt6k5561620, view f4
 > Bb. méchant. Triste et fâché pas reçu lettre. Pourquoi ? M'oubliez ? Que ferez-vous ? **Je** [Yt] **t'aime** [ipxbt]. Bal.
 
+## 1895-03-09 · Gallica bpt6k556175g, view f4
+> Bb. Sans doute **samedi** [hpbtsx]. onze heures. Attendrez-vous, vous verrai-je? Pense à vous. Ecrire **[?je]** [Yt] **[?t'aime]** [ipxbt].
+
 ## 1895-03-16 · Gallica bpt6k556182p, view f4
 > Peut-être pas le 16, ni le 23 non plus. Voudrais nouvelles de santé. Triste. **Je** [Yt] **t'aime** [ipxbt]. For ever B. B.
 
