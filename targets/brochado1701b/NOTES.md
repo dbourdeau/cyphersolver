@@ -19,10 +19,11 @@ Strict words exclude the original clear writing. They count accepted historical 
 
 [Doubtful manuscript signs](doubts.tsv) lists each unresolved marked group by document, scan line and position. A question mark remains where the image does not settle a sign. A damaged group can stand for more writing than is visible. No inferred code expansion earns a strict word. Cipher ganha lacks the expected infinitive ending on 20 April. The day of the June letter and the marginal identification of its cipher remain uncertain.
 
-- Verification by Brice Dudout (issue #2523, 16 Dec 2026, with AI agents): PDF p. 57R, all 7 cipher lines,
-  transcribed from the 300 dpi render with the key read first: 72/72 groups and 13/13 words agree with
-  `letters/17010420/`. `[?ganha]`: groups 8 18 67 24 18 give g-a-n-h-a and no group stands for an r before *tempo*;
-  the only doubt is graphic, the 8 of line 1 (an 8 or, just possibly, a 3). 58L not checked.
+- 8 (57R line 1, 10th group, the g of `[?ganha]`) - read: 8 (g); checked: image, decode, transcription; Brice Dudout's blind transcription from the 300 dpi render (issue #2523, 16 Dec 2026, with AI agents) reads it as an 8, or just possibly a 3; the decode 8 18 67 24 18 = g-a-n-h-a gives the word, and no group stands for an r before *tempo*, so the reading stands.
+
+Verification by Brice Dudout (issue #2523, 16 Dec 2026, with AI agents): PDF p. 57R, all 7 cipher lines,
+transcribed from the 300 dpi render with the key read first: 72/72 groups and 13/13 words agree with
+`letters/17010420/`. The 8 of line 1 above is the only doubt, and it is graphic. 58L not checked.
 
 ## Remaining gaps
 

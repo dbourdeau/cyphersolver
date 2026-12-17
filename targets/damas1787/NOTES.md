@@ -40,8 +40,7 @@ Files: `transcription.txt`, `decryption.txt`, `reading.md`, `translation.md`, `k
 
 - Codes 269, 464, 686 and 190 (4 words, each once) - blocker: no-key-material; not glossed in the K6 key (464 = "ar" in a 1779 gloss gives no sense here)
 - The 10 words restored from the sense (guerre 300, Angleterre 741, d' 808, lieu 644, et 244 four times, Tabago 831 twice) - blocker: no-key-material; the numbers are not attested in K6 nor in the pairs of the time and are forced by the syntax
-- The 3 probable words ({entièrement} 788, {affûts} 90, {attendant} 620) - blocker: no-key-material; one number in each word has no attested value (90 checked on the image, 18 Nov 2026: a clear 90, not 99)
-- 90 = fût is a proposed value from isologue evidence (issue #2507, Brice Dudout: row T10 of the same table in another cipher, grassebouille1779 code M, gives af.fu at the place of af.90.s), not counted until a clear text or gloss confirms it (round 12 review, 17 Dec 2026); {affûts} stays probable.
+- The 3 probable words ({entièrement} 788, {affûts} 90, {attendant} 620) - blocker: no-key-material; one number in each word has no attested value (90 checked on the image, 18 Nov 2026: a clear 90, not 99); 90 = fût is a proposed value from isologue evidence (issue #2507, Brice Dudout: row T10 of the same table in another cipher, grassebouille1779 code M, gives af.fu at the place of af.90.s), not counted until a clear text or gloss confirms it (round 12 review, 17 Dec 2026), so {affûts} stays probable
 
 ## Escalation
 

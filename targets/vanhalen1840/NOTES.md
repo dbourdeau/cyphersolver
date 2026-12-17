@@ -168,10 +168,11 @@ image at review (PARES answered HTTP 403 to scripts on 17 Dec 2026).
 
 - S8 no. 4 (13 in pass 1, 18 in pass 2, read 19 = h for "dichosa") - blocker: illegible; the sign was already doubtful on Brice Dudout's blind sheet of 9 Nov 2026 at 531x648 px; a re-reading on a better image would settle it; PARES refused scripted access (HTTP 429) on 12 Nov 2026
 - the 2 missing in S1 ("ve[n]ir") - blocker: illegible; the image shows "9. 16. 20. 6.", a single point and no 2 (Brice Dudout, 16 Dec 2026); a slip of the cipher clerk or a number lost at the resolution PARES serves
-- the two "58" (caso, Barcelona) - not a hole (read as one number, a); no baseline point is visible between 5 and 8 on the crops, but the blind sheet of 9 Nov 2026 kept the doubt open
 - the transcription of all eight runs against the images - blocker: illegible; made by an AI agent from 531x648 px images with one blind human check of 12 signs; not checked at integration because PARES answered HTTP 429 and no browser was available
 - the key beyond the 24 attested values (40 values given by the structure, conjecture; 10, 23, 35-46, 69, 81-92 open) - blocker: no-key-material; only this letter is known in the cipher and none of those numbers occurs in it
 - a second test of the key - blocker: no-key-material; the held-out runs are used up and the one pre-registered test failed; the Army of Catalonia cipher table of 1839-40 or a sibling letter (fonds 195, N.13/N.15; Archivo General Militar; Espartero papers) would test it
+
+Not a gap, noted as a doubt: the two "58" (caso, Barcelona) are read as one number (a), not a hole; no baseline point is visible between 5 and 8 on the crops, but the blind sheet of 9 Nov 2026 kept the doubt open.
 
 ## Escalation
 
