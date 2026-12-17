@@ -1,9 +1,11 @@
-# Letter 1 — Clean Reading & English Translation (Unpublished in `targets/biglia1565`)
+# Letter 1 — Preliminary Automated Reading (UNPUBLISHED — Held Back Pending Maintainer Permission)
+
+> **UNPUBLISHED NOTICE:** Letter 1 (`fol. 6v` – `7r` l. 27) was first read by Brice Dudout and held back from publication in `targets/biglia1565`. This file is provided solely for line-by-line comparison by the maintainer and remains explicitly marked **unpublished** pending Brice Dudout's permission. The automated dictionary-coverage count below contains unread words and is not a completed reading under the project's bar.
 
 **Manuscript:** Milan, Veneranda Biblioteca Ambrosiana, `Trotti 22`, `fol. 6v` (ll. 1–45) – `fol. 7r` (ll. 1–27)  
 **Heading:** `530014'00` → *al [14'0]* (following `fol. 6r`, dated Vienna, 15 Nov 1565)  
 **Notation:** `{x}` = probable/normalized reading; `[...]` = unread word (or `[... N]` for N consecutive unread words); `[4'9]` etc. = unresolved Sinonimo code.  
-**Automated coverage:** 685 / 794 tokens (`86.3%` resolved by frozen 10-digit paired-letter key + dotted Sinonimi; blind held-out validation on `fol. 6v` `Z = 17.11`).
+**Automated dictionary coverage:** 685 / 793 tokens (`86.4%` via `scripts/validate_and_read.py`; blind held-out validation on `fol. 6v` `172/271 = 63.47%`, `Z = 17.27`).
 
 ---
 
