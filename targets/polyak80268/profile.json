@@ -1,0 +1,198 @@
+{
+ "schema_version": 1,
+ "target": "polyak80268",
+ "title": "Slovak MZV telegram 80268/1944, Bratislava to Stockholm, 11 Sep 1944 (HCPortal 415; catalogue 5489, part)",
+ "documents": [
+  {
+   "id": "80268",
+   "read": "read",
+   "shelfmark": "Slovenský národný archív, Bratislava, Ministerstvo zahraničných vecí, box 42, telegram 80268/1944 (HCPortal 415)",
+   "date": "11 Sep 1944",
+   "year": 1944,
+   "country": "Slovakia",
+   "route": "Bratislava (Polyák, Foreign Ministry) -> Stockholm",
+   "places": {
+    "from": "Bratislava",
+    "to": "Stockholm"
+   },
+   "language": "Slovak",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No earlier reading of this telegram found (hcsolve, the AI register's postcard series is a different set; PR review 17 Dec 2026)."
+   },
+   "length": {
+    "tokens": 280,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "HCPortal photograph of HCP 415, typed by the contributor (prinz-ai with GPT-6.3 Astra, issue #2526) and reviewed by him against the photograph; compared group by group with the 1024 px image by the PR review",
+    "image_quality": "fair",
+    "notes": "Typewritten five-letter groups under a numerical header, indicator group excluded from the body count; faint or overstruck letters in places (see NOTES.md, Transcription doubts)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition",
+   "superencipherment"
+  ],
+  "summary": "Three successive irregular columnar transpositions with one rank row per stage, an indicator group removed first and a numerical header, no code book (the contributor's R / XQ procedure, as in Antal, Zajac and Grosek, HistoCrypt 2020).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true,
+   "count": 3
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "sibling_key": "A separate key from the Bern ones and from 80267; recovered with a trial text from JOPPA5's Madrid reading (HCP 409).",
+  "notes": "Not a substitution: the letters of the Slovak plaintext are only moved. X marks separators and padding."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "no earlier reading of these telegrams found (JOPPA5 hcsolve has only HCP 393 unsolved and HCP 409; the AI register's pc_hcp_* entries are the portal's postcard series)",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Daniel Bourdeau supplied nothing target-specific; the contributor prinz-ai (with GPT-6.3 Astra) transcribed, recovered the keys and read the sheets; the PR review was made by an AI agent for the maintainers.",
+  "tools": [
+   "OpenAI ChatGPT / Codex (GPT-6 family), Python 3 and a C++17 belief-propagation solver with OpenMP (the contributor)",
+   "decode.py (this folder)"
+  ],
+  "models": [
+   "claude-sonnet-5-5"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-16",
+  "last_date": "2026-12-17"
+ },
+ "solution": [
+  {
+   "date": "2026-12-16",
+   "kind": "transcription",
+   "what": "prinz-ai (with GPT-6.3 Astra) transcribed 80268/1944 from the HCPortal photographs, keeping the numerical headings and group breaks, and reviewed the typed letters against the photographs (contributor's work log, issue #2526)",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching",
+    "key matching"
+   ],
+   "what": "80268/1944: Trial text: JOPPA5's published Madrid reading of HCP 409, shortened in a second way (the Stockholm text gives POMSTU and UVEDENYCH where the trial for 80264 used ODVETU and SPOMENUTYCH); the best fixed trial matched 211 of 280 letters (the contributor: score against an imperfect guess) and the rows then read the whole sheet (contributor's account; his solver was not run here).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "PR review (an AI agent): key.tsv and decode.py written from the issue text; decode.py gives the contributor's literal output for every sheet of this folder and the output encrypts back to the typed body letter for letter; word counts recomputed from the bracketed Slovak lines and equal to the contributor's; group-by-group comparison of the typed lines with the 1024 px HCPortal photographs (HCP 415). The contributor's replay folder returned 404; his solver runs were not repeated; the repaired single letters are not resolvable at 1024 px.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "transcription",
+   "what": "Write-up (an AI agent): the HCPortal original photograph of HCP 415 (3024 x 4032 px) read line by line against transcription.txt; all 57 groups agree. ZLCOO (decryption position 169) has a c with a gap, unlike the closed o beside it; OLNGS (position 274) a g with a smudged second stroke. Both stay holes; no change.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-16",
+   "verdict": "not applicable",
+   "notes": "a transposition: the plaintext letters are only moved, so there is no token-to-reading key whose n-gram score can be tested against random or refitted keys; the check is that the rows re-encrypt the typed body exactly (decode.py)"
+  },
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "Key recovered with a shortened trial from JOPPA5's published Madrid reading of HCP 409; contributor's account, his solver not run here.",
+  "contribution": [
+   "none"
+  ],
+  "class": "read",
+  "key": "recovered",
+  "fraction_read": 0.957,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading*.md: words, a word with a supplied letter counted as a hole (contributor's rule, recomputed by the PR review from the bracketed Slovak lines)",
+  "key_file": "key.tsv",
+  "key_evidence": "Continuous Slovak (the Stockholm copy of the 80264 message, in other words); the key was found with a trial text from outside the sheet; scan compared on all 57 groups.",
+  "provenance": "contributed",
+  "verification": [
+   "key confirms"
+  ],
+  "credits": [
+   {
+    "who": "prinz-ai",
+    "role": "solution",
+    "note": "Credit asked: prinz and GPT-6.3 Astra. Transcription, key and reading of 80268/1944 (OpenAI ChatGPT / Codex, Python 3, C++17 belief-propagation solver).",
+    "date": "2026-12-16",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2526"
+   },
+   {
+    "who": "pavuk",
+    "role": "key or decipherment used",
+    "note": "JOPPA5's published Madrid reading of HCP 409 (80262) was shortened and used as the trial text from which the key was recovered.",
+    "date": "2026-10",
+    "source": "https://github.com/JOPPA5/hcsolve/blob/main/ciphers/hcp-409/SOLUTION.md"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "80268",
+    "label": "80268/1944 · Stockholm · 11 Sep 1944",
+    "state": "read",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2526 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-17",
+     "note": "Stockholm copy of the 80264 message; continuous Slovak; 2 single-letter repairs; scan matched by this review on all 57 groups."
+    },
+    "language": "sk",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "english.txt",
+    "summary": "Polyak to Stockholm, the continuation: the Stockholm copy of the 80264 message (no Czech troops, bands of saboteurs, independence, the 'cleansing' nearly complete).",
+    "cipher_words": 47,
+    "holes": 2,
+    "read_share": 0.957,
+    "floor_used": false,
+    "note": "Counted by the contributor's bracket rule (a word with any supplied letter is a hole), recomputed by the PR review from the bracketed Slovak lines; not run through research/reading_audit/v2_score.py."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "80268/1944: 2 words with a supplied letter (sl[o]v., dokon[č]uje): 45 of 47 words = 95.7%, above the bar; a c and a g with a smudged stroke on the sheet, seen at full resolution",
+    "blocker": "needs-physical-access",
+    "detail": "only the paper or a clear draft in the Slovak National Archives could settle them"
+   }
+  ],
+  "notes": "Read: 45 of 47 words (95.7%, 2 holes, single supplied letters); scan compared on all 57 groups at 1024 px."
+ }
+}

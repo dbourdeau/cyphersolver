@@ -1,4 +1,4 @@
-"""Put the date of each finding into the results ledger (results.json, and the README tables written from it) and
+"""Put the date of each finding into the results ledger (results.json, and the RESULTS.md tables written from it) and
 the tables of SOLVED_CATALOGUE.md.
 
 The dates are the ones the site publishes (docs/_dates.json, seeded from the git history by _seed_dates.py):
@@ -30,7 +30,7 @@ def dir_date(name):
 
 
 def row_date(cells):
-    """Date a README row from its links: the write-up page first, then the working directory."""
+    """Date a result row from its links: the write-up page first, then the working directory."""
     text = ' | '.join(cells)
     m = re.search(r'(?:cyphersolver\.com|dbourdeau\.github\.io/cyphersolver)/([a-z0-9]+)\.html', text)   # either address of the site
     if m and m.group(1) in PAGES: return PAGES[m.group(1)]['first']
@@ -88,7 +88,7 @@ def stamp_table(lines, i, header, date_of):
 
 def stamp_results():
     """Refresh the "landed" field of every record in results.json whose section has a Landed column, then rewrite the
-    README tables from it. Returns records stamped."""
+    RESULTS.md tables from it. Returns records stamped."""
     import _results as R
     data, total = R.load(), 0
     for sec in data['sections']:
@@ -98,7 +98,7 @@ def stamp_results():
         print(f'  {sec["heading"][:52]:54} {len(sec["rows"])} rows')
         total += len(sec['rows'])
     R.save(data)
-    R.sync_readme(data)
+    R.sync_results(data)
     return total
 
 # SOLVED_CATALOGUE has no links in its rows, so its targets are matched by name
@@ -144,7 +144,7 @@ def stamp_file(path, tables, date_of):
 
 
 if __name__ == '__main__':
-    print('results.json (and the README tables)')
+    print('results.json (and the RESULTS.md tables)')
     n1 = stamp_results()
     print('SOLVED_CATALOGUE.md')
     n2 = stamp_file(ROOT / 'SOLVED_CATALOGUE.md', {

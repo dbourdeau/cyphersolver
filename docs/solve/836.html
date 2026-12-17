@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 836 · class C · priority 3.6 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 836 · class C · priority 3.6 · closed, not a cipher</p>
   <h1>Owner's notes in cipher dated 1648 and 1651 in a 15th-century Hoccleve/Wyclif miscellany</h1>
   <p class="sub">Civil-war-era private cipher notes by an owner of a Hoccleve autograph manuscript; could identify the owner in the provenance gap before Ashburnham.</p>
   <dl class="facts">
@@ -89,20 +89,23 @@ THE CIPHER
     - HDL mssHM 744: https://hdl.huntington.org/digital/collection/p15150coll7/id/18518
 
 WHAT IS KNOWN
-  Status: HDL page notes as quoted. No reading given. Digitised on HDL. Not in the repo.
-  Outcome so far: not yet attempted by the project
+  Known so far (checked 17 Dec 2026): Issue #2551 (Bex, bexisbored, 16 Dec 2026; contributed): the notes on ff. 1r (1648), 16r (1651) and 18r are English stroke shorthand after John Willis, The Art of Stenographie (13th ed., 1644), not a cipher. The reviewer's look at the HDL crops agrees that they are geometric stroke signs (not a substitution alphabet) and that the longhand commentary above f. 16r is the passage the 1651 note copies, so the contributor's reading (77 of 90 words by his count: 'This Booke was written in the yeare 1386: and me possessor of it: 1648. George Bloxam[?]' and a shorthand copy of the Wycliffite commentary on the third commandment) is partly fitted from that crib. His zip (sign table, alignment) was not opened; the sign table, the counts and the owner 'George Bloxam[?]' are not checked; no shorthand reader has seen it. Same treatment as Sloane MS 3188 (138/139). Not a DECODE record. No write-up owed.
+  Still open: The sign table against Willis 1644 and Metcalfe 1645 and the unread words of f. 16r (a shorthand reader); the owner George Bloxam[?] in the provenance (Dutschke guide, National Archives).
+  History and prior art: HDL page notes as quoted. No reading given. Digitised on HDL. Not in the repo.
+  Outcome so far: closed, not a cipher: English stroke shorthand (Willis 1644), identified by Bex (17 Dec 2026, targets/hoccleve744/)
   Prior-art check: open (checked 28 Oct 2026: HDL notes only)
   Check first: View ff. 1r, 16r, 18r on HDL (p15150coll7 pages 18373, 18403, 18407); transcribe the signs.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/hoccleve744/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/hoccleve744/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/hoccleve744/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -142,7 +145,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/hoccleve744/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+836&amp;target=catalogue+836
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -158,12 +161,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> f. 1r (pageptr 18373, image 9 of 153); also f. 16r = id/18403, f. 18r = id/18407: f. 1r: at head, 'This Booke was written in the yeare 1386' in an English 17th-c. hand, then one line of zigzag cipher-like strokes and a short word. f. 16r: bottom margin, 4 lines of symbol cipher with a date (~1651). f. 18r: short 4-5 character cipher mark in the right margin of line 1. Language of plaintext unknown (English owner). (checked 2026-10-30 by an LLM on the page) <a href="https://hdl.huntington.org/digital/collection/p15150coll7/id/18373" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 17 Dec 2026</span> Issue #2551 (Bex, bexisbored, 16 Dec 2026; contributed): the notes on ff. 1r (1648), 16r (1651) and 18r are English stroke shorthand after John Willis, The Art of Stenographie (13th ed., 1644), not a cipher. The reviewer's look at the HDL crops agrees that they are geometric stroke signs (not a substitution alphabet) and that the longhand commentary above f. 16r is the passage the 1651 note copies, so the contributor's reading (77 of 90 words by his count: 'This Booke was written in the yeare 1386: and me possessor of it: 1648. George Bloxam[?]' and a shorthand copy of the Wycliffite commentary on the third commandment) is partly fitted from that crib. His zip (sign table, alignment) was not opened; the sign table, the counts and the owner 'George Bloxam[?]' are not checked; no shorthand reader has seen it. Same treatment as Sloane MS 3188 (138/139). Not a DECODE record. No write-up owed.</p><p class="ko"><i class="o">open</i> The sign table against Willis 1644 and Metcalfe 1645 and the unread words of f. 16r (a shorthand reader); the owner George Bloxam[?] in the provenance (Dutschke guide, National Archives).</p>
 
-
-<p><b>Status and prior art.</b> HDL page notes as quoted. No reading given. Digitised on HDL. Not in the repo.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: open (checked 28 Oct 2026: HDL notes only).</p>
+<p><b>History and prior art.</b> HDL page notes as quoted. No reading given. Digitised on HDL. Not in the repo.</p>
+<p><b>Outcome so far.</b> closed, not a cipher: English stroke shorthand (Willis 1644), identified by Bex (17 Dec 2026, targets/hoccleve744/) Prior-art check: open (checked 28 Oct 2026: HDL notes only).</p>
 <p><b>Check first.</b> View ff. 1r, 16r, 18r on HDL (p15150coll7 pages 18373, 18403, 18407); transcribe the signs.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/hoccleve744/NOTES.md" rel="noopener">targets/hoccleve744/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/hoccleve744" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -186,7 +189,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=6f16856f"></script>
+<script src="catalogue-data.js?v=497bc7a5"></script>
 <script src="site.js?v=5702de86"></script>
 </body>
 </html>
