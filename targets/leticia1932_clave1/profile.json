@@ -245,6 +245,18 @@
    "kind": "verification",
    "what": "Maintainer review (round 28): split from leticia1932 (one key, one entry). Read share recounted with probable words as holes: 112 of 118 (0.949). Held in progress: the Clave No. 1 telegrams GARV..2.3.2 ff. 75r-76r and 2.4.1 f. 46r are not attempted, and the RFC 3161 tokens of the C02 test are not in the repository.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "reading",
+   "what": "bdudout (PR #2622): Of. No. 13 and No. 358 deciphered with the committed Clave No. 1 key; 102 of 109 and 17 of 19 cipher words certain; overall 231 of 246 (0.939). Redecode reproduced by the PR review agent.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "control",
+   "what": "bdudout (PR #2622): shuffled-key control on the two short texts, no held-out portion; accepted for these two texts only because the key was validated on No. 143 and Pasto No. 17 (maintainers' decision, 17 Dec 2026). Not rerun by the review: its Spanish corpus is not shipped.",
+   "result": "worked"
   }
  ],
  "outcome": {
