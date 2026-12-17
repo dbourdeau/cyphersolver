@@ -166,7 +166,10 @@ def audit(write=False):
         print(i, credited, 'strict of', all_words, 'estimated words,',all_words-credited,'holes,',credited+n['rare'],'selected literal')
     emit(D/'words.tsv', ledger)
     assert read(D/'validation.tsv')=='\n'.join(val)+'\n'
+    unread = {r['doc'] for r in json.loads(read(D/'profile.json'))['outcome']['texts'] if r.get('state')=='decoded, not read'}
     a,b,l = map(sum,zip(*totals.values()))
+    a -= sum(totals[i][0] for i in unread)
+    b -= sum(totals[i][1] for i in unread)
     print('Whole edition',a,'/',b,'holes',b-a)
     if not write:
         o = json.loads(read(D/'profile.json'))['outcome']

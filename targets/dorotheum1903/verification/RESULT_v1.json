@@ -1,0 +1,52 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "dorotheum1903 (#7159) unseen 31-token holdout (Margins 2-3, '|' word breaks) v1",
+ "measured_at": "2026-12-16T09:29:38Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "aed9435d47a6df6f1ae43a4f580d1b5ff026b8e24d2a2b9c7f8651e1b5b529bd",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "4af6927594c132a2227c6d8b4e6f08ceec02eba77bbf3f6311a4d0bba55e27a6",
+  "key_v1.tsv": "dc2e4f936c094b3d53996d04141cf130cf33b86983583d2e189d0edad994193b",
+  "holdout_v1.txt": "9f2e8d56024d6bb57d9f651130477e901c9e82d04d3bb1ee524e9ea736e4830a",
+  "lexicon_de_v1.txt": "a2ec7b2a56de7eb8b51361c5cd5c7eebccecff0f5546599f815bb27db0408479"
+ },
+ "git": {
+  "manifest_commit": "3e4d4e3c8230206756364b357d005d40c192b816",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-16T09:29:30Z"
+  },
+  "head_at_measure": "3e4d4e3c8230206756364b357d005d40c192b816"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.12.10",
+ "metric": "lex",
+ "groups": 31,
+ "coverage": 1.0,
+ "score": 0.7419,
+ "controls": {
+  "n": 9999,
+  "seed": 71591903,
+  "best": 0.5806,
+  "p95": 0.2581,
+  "mean": 0.0772,
+  "sd": 0.0913,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.0001,
+ "z": 7.28,
+ "criterion": {
+  "threshold": 0.45,
+  "margin": 0.15,
+  "bar": 0.7306
+ },
+ "verdict": "VALIDATED"
+}

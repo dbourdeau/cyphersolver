@@ -212,6 +212,14 @@ def totals(r, toks, prev_face=None):
                 starts.setdefault('last rule', k + 1)
             if body[k]['label'] in ('KU-RO', 'KI-RO', 'PO-TO-KU-RO'):
                 starts.setdefault('after last ' + body[k]['label'], k + 1)
+                if 'after last subtotal' not in starts:
+                    # window that starts after the previous subtotal's own amount (issue #2549, 16 Dec 2026;
+                    # added after HT 25b was seen to fail: a post hoc window, see NOTES)
+                    m = k + 1
+                    while (m < i and body[m]['entry'] == body[k]['entry'] and body[m]['cls'] in (
+                            'number', 'fraction', 'fraction-disputed', 'fraction-unvalued', 'quantity-mixed', 'commodity')):
+                        m += 1
+                    starts['after last subtotal'] = m
         res = {}
         segs = {name: body[s:i] for name, s in starts.items()}
         if prev_face:

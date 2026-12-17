@@ -33,9 +33,11 @@ Run `python3 replay.py` to check the transcription, decryption, totals and predi
 
 - ADRESS, INITIAL, FRER, MEFI, PREUV - blocker: too-short. Abbreviations stop before the proposed endings. No choice of letter for a printed number supplies the missing endings. FRER and MEFI also rely on the revised F.
 - RMC and the extra N - blocker: no-key-material. The first two initials fit independently, but the difference between the two addressees prevents treating the last as certain. A single use of 4 cannot distinguish a second N from a slip.
-- The clear initials, p. n. and the last travel abbreviations remain unexplained.
+- The clear initials, p. n. and the last travel abbreviations remain unexplained - blocker: too-short. Each occurs once in the printed notice, with no second use or witness to explain it.
 
 ## Escalation
+
+At the write-up (15 December 2026) the two 18 November crops and the matrimonial notice were fetched again from the BnF and agree with the text above; the 57 figures of 25 November were compared with the print.
 
 - [x] siblings: compared the 8 and 18 November S. O. R. notices and searched neighbouring columns from October to December. The four numbers on 18 November introduce no new value.
 - [x] clear-pages: the earlier address line and the matching matrimonial address support the context.

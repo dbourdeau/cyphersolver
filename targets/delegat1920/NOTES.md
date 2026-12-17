@@ -23,7 +23,7 @@ The last 60 groups of 10643 beginning 182999 and all of U222 were set aside. For
 
 On U222 the automatic table gives орган, рабочие, протест and и. The revised table gives 13, including закрыта газета and подводную лодку и пулеметы. On the tail the corresponding counts are 7 and 11. The 24 reserved words include 22 of at least three letters. The two raw four-letter hit counts of 111 and 108 exceed the respective maxima 85 and 80 of 100 internal shuffled-training refits. The original fixed-key tests also had no tie in 1,999 pair, field or label shuffles per portion. [Replay the counts](reserve.py).
 
-**Whole body** — 55 of 111 estimated cipher words (56 holes), including 31 fit words. The suffix брать immediately after damaged digits may end a longer verb. Its boundary is uncertain despite the exact five letters. The reviewed count includes it. The order to disregard a telegram and the proposed exchange are tentative decodes. Their translations show possibilities only.
+**Connected texts** (10643 and U222) — 42 of 78 estimated cipher words (36 holes), including 18 from the fit text. U136 and U247 are decoded, not read, and are not counted. The suffix брать immediately after damaged digits may end a longer verb. Its boundary is uncertain despite the exact five letters. The reviewed count includes it. The order to disregard a telegram and the proposed exchange are tentative decodes. Their translations show possibilities only.
 
 ## Transcription doubts
 

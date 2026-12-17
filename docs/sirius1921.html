@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chicherin to Kerzhentsev: two SIRIUS radiograms (20 and 25 March 1921) — ciphertext-only break, partial</title><!-- title: Chicherin to Kerzhentsev: two SIRIUS radiograms (20 and 25 March 1921) #57d40b -->
+<meta name="description" content="Two Soviet radiograms from Moscow to Stockholm, 20 and 25 March 1921: a Russian digit-pair substitution under a column transposition with its own order for each message, recovered from the figures&hellip;" data-full="Two Soviet radiograms from Moscow to Stockholm, 20 and 25 March 1921: a Russian digit-pair substitution under a column transposition with its own order for each message, recovered from the figures alone. 59 of 116 cipher words are sure (50.9%). Chicherin prefers talks in Stockholm and asks about better terms from Norway.">
+<link rel="stylesheet" href="style.css?v=5702de86">
+<meta name="date" content="2026-12-15">
+<meta name="last-modified" content="2026-12-15">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- social:start -->
+<link rel="canonical" href="https://cyphersolver.com/sirius1921.html">
+<link rel="alternate" type="application/atom+xml" title="Cyphersolver: new write-ups" href="https://cyphersolver.com/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Cyphersolver">
+<meta property="og:url" content="https://cyphersolver.com/sirius1921.html">
+<meta property="og:title" content="Chicherin to Kerzhentsev: two SIRIUS radiograms (20 and 25 March 1921) — ciphertext-only break, partial">
+<meta property="og:description" content="Two Soviet radiograms from Moscow to Stockholm, 20 and 25 March 1921: a Russian digit-pair substitution under a column transposition with its own order for each message, recovered from the figures&hellip;">
+<meta property="og:image" content="https://cyphersolver.com/sirius1921_lead.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Chicherin to Kerzhentsev: two SIRIUS radiograms, March 1921","description":"Two Soviet radiograms from Moscow to Stockholm, 20 and 25 March 1921: a Russian digit-pair substitution under a column transposition with its own order for each message, recovered from the figures…","url":"https://cyphersolver.com/sirius1921.html","mainEntityOfPage":"https://cyphersolver.com/sirius1921.html","inLanguage":"en","image":["https://cyphersolver.com/sirius1921_lead.jpg"],"isPartOf":{"@type":"WebSite","name":"Cyphersolver","url":"https://cyphersolver.com/"},"author":[{"@type":"Person","name":"Craig Vander Galien"}],"datePublished":"2026-12-16T03:05:23Z","dateModified":"2026-12-15"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Write-ups","item":"https://cyphersolver.com/writeups.html"},{"@type":"ListItem","position":3,"name":"Chicherin to Kerzhentsev, SIRIUS 1921","item":"https://cyphersolver.com/sirius1921.html"}]}</script>
+<!-- social:end -->
+</head>
+<body id="top">
+<header class="nav"><a class="skip" href="#content">Skip to content</a><div class="in">
+  <a class="brand" href="index.html"><span class="glyph">972</span><span>Cyphersolver</span></a>
+  <button class="navtoggle" type="button" aria-expanded="false" aria-controls="sitemenu"><span></span><span></span><span></span><i>Menu</i></button>
+  <nav id="sitemenu" class="links" aria-label="Site">
+    <details class="menu"><summary class="active">Write-ups <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel wp"><div class="foot"><a class="all" href="writeups.html">All write-ups, with filters &rarr;</a><a href="findings.html">All findings, newest first</a><a href="writeups.html#src=notes">Results only in the notes</a></div></div></details>
+    <details class="menu"><summary>Explore <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Six centuries of keys in charts, from an Arabic casebook to code books</span></a></li><li><a href="coverage.html"><b>Sweep coverage</b><span class="d">Which archive volumes hold cipher, and which nobody has searched</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="historians.html"><b>For historians</b><span class="d">Study a document and publish with us</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li><li><a href="support.html"><b>Support</b><span class="d">Keep the ledger free: any amount, or your logo on the site from $100</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="credits.html"><b>Credits ledger</b><span class="d">Every result: how it was obtained, who solved and checked it</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
+    <span class="navlab">Help</span>
+    <a class="navcat" href="catalogue.html"><span class="ncpre">Unsolved </span>catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
+    <a class="navcat" href="further.html">Read further<span class="sticker alt" aria-hidden="true"><span><b>Finish<br>It!</b></span></span></a>
+    <a class="navcat" href="archives.html">To the archive<span class="sticker arc" aria-hidden="true"><span><b>Go<br>Look!</b></span></span></a>
+    <a href="contributors.html">Contributors</a>
+    <a class="navsupport" href="support.html">Support</a>
+    <button class="searchbtn" type="button" aria-label="Search the site" aria-keyshortcuts="/ Control+K"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
+    <button class="theme" type="button" aria-label="Switch between dark and light" title="Dark / light"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>
+  </nav>
+</div><span id="content" tabindex="-1"></span></header>
+<div class="search" id="search" hidden>
+  <div class="sbox" role="dialog" aria-modal="true" aria-label="Search the site">
+    <form class="sform" role="search" onsubmit="return false">
+      <svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <input type="search" id="sq" placeholder="Search names, places, shelfmarks, words of the cipher&hellip;" autocomplete="off" spellcheck="false" aria-label="Search" aria-controls="sres">
+      <button type="button" class="sclose" aria-label="Close search">Esc</button>
+    </form>
+    <div class="sres" id="sres" role="listbox" aria-label="Results"></div>
+    <div class="shint"><span><kbd>&uarr;</kbd><kbd>&darr;</kbd> move</span><span><kbd>&crarr;</kbd> open</span><span><kbd>Esc</kbd> close</span><span class="sn" id="sn"></span></div>
+  </div>
+</div>
+<section class="hero">
+<div class="hero-ms" aria-hidden="true" style="--fl:1;--fd:1"><img src="sirius1921_lead.jpg" width="1200" height="390" decoding="async" srcset="thumbs/sirius1921_lead-480.webp 480w, thumbs/sirius1921_lead-800.webp 800w, sirius1921_lead.jpg 1200w" sizes="(max-width: 1000px) 100vw, 940px" alt=""></div><!-- /hero-ms -->
+<div class="cipherstrip" translate="no"><span>SIRIUS 01500 26302 55707 01220 60012</span><br><span>&hellip; требовать от норвегии более благоприятных условий &hellip;</span><br><span>&ldquo;to demand more favourable terms from Norway&rdquo;</span></div>
+<p class="kicker">Moscow &rarr; Stockholm &middot; digit-pair substitution and column transposition &middot; March 1921 &middot; key recovered from the ciphertext, partly deciphered</p>
+<h1>Chicherin to Kerzhentsev: two SIRIUS radiograms, March 1921</h1>
+<div class="parties"><figure class="party sender"><img src="portrait_georgy-chicherin.jpg" width="192" height="192" decoding="async" alt="Georgy Chicherin" title="Georgy Chicherin: Photograph, 1920s. Wikimedia Commons, public domain." loading="lazy"><figcaption><span class="role">from</span>Georgy Chicherin</figcaption></figure><span class="arrow" aria-hidden="true">&rarr;</span><figure class="party recipient"><img src="portrait_platon-kerzhentsev.jpg" width="192" height="192" decoding="async" alt="Platon Kerzhentsev" title="Platon Kerzhentsev: Engraved portrait, Great Soviet Encyclopedia, 1935. Wikimedia Commons, public domain." loading="lazy"><figcaption><span class="role">to</span>Platon Kerzhentsev</figcaption></figure></div><!-- /parties -->
+<p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
+<p class="sub">Two Soviet telegrams to Stockholm, one caught by the Poles and one filed in Washington, share a substitution recovered from their figures alone and show Moscow weighing talks with Norway.</p>
+<p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-12-15">15 December 2026</time></p>
+<p class="outcome">Method: <a href="glossary.html#ct" title="key recovered from ciphertext-only">ciphertext-only break</a> &middot; Extent: partial (51% of cipher words sure, not the sign count) &middot; <a href="atlas.html#slug=sirius1921">On the map</a></p><!-- /outcome -->
+<p class="credits">Contributed by <a href="contributors.html#vandergalien">Craig Vander Galien</a> (solution) &middot; Also credited &middot; <a href="contributors.html#bourdeau">Daniel Bourdeau</a> (identification)</p><!-- /credits -->
+<figure class="mapsnip"><a href="atlas.html#slug=sirius1921" aria-label="Where these letters travelled: open them on the Atlas"><svg viewBox="0 0 720 277" role="img" aria-label="Map of the routes of this write-up&rsquo;s letters"><rect class="ms-sea" width="720" height="277"/><path class="ms-land" fill-rule="evenodd" d="M278.1,109.7L287.4,108.9L292.8,113.3L290.0,113.6L284.0,119.4L278.7,119.7L277.2,121.4L275.4,126.6L273.2,127.7L273.0,125.8L276.0,121.4L271.4,118.6L270.9,117.5L272.9,115.0L271.1,112.0L277.2,111.7L278.1,109.7ZM229.6,130.2L225.9,133.8L225.5,140.2L227.2,142.4L225.3,143.5L224.1,146.9L220.8,149.1L218.8,154.1L215.9,155.7L218.0,151.3L215.3,146.0L215.9,144.1L215.8,138.0L221.7,130.5L224.4,129.7L225.6,130.5L227.1,128.0L229.6,130.2ZM133.0,187.0L132.6,190.6L129.3,192.5L127.8,195.9L130.3,198.1L130.6,200.9L125.9,203.6L125.3,214.1L122.5,215.3L120.7,211.1L119.5,203.6L114.0,203.3L112.2,199.7L112.5,195.9L111.5,192.3L109.8,191.2L109.4,188.9L114.4,188.1L116.5,184.5L116.8,182.9L119.0,182.3L119.9,183.7L119.9,188.7L121.9,189.5L123.6,184.0L122.6,182.0L127.8,177.9L133.2,179.5L133.6,180.4L132.4,183.4L133.0,187.0ZM104.3,192.0L107.0,200.0L106.4,205.3L104.2,207.5L101.4,207.5L94.7,204.5L92.7,198.9L92.7,194.5L99.1,192.0L102.4,193.4L104.3,192.0ZM734.9,-27.7L734.9,304.6L-2.3,304.6L1.8,303.0L4.2,304.6L7.6,304.6L5.8,303.0L8.3,302.8L4.9,297.2L6.1,293.9L12.8,283.4L17.1,265.9L18.9,266.8L21.4,265.4L25.9,261.5L28.4,256.8L36.3,252.9L47.6,252.1L49.8,255.1L53.2,256.5L51.0,253.7L51.9,248.8L53.4,246.0L59.6,244.9L65.2,245.2L67.6,249.3L66.7,251.3L68.1,252.4L70.0,247.4L72.4,250.1L72.4,253.5L73.0,242.7L74.3,239.9L78.5,241.0L83.1,240.5L88.7,247.7L91.5,249.0L89.3,247.7L84.6,240.5L79.7,238.5L78.5,236.6L78.6,229.4L76.7,228.0L74.8,228.5L74.8,225.5L79.2,223.6L79.4,221.6L75.2,214.7L74.9,209.2L73.6,205.3L75.1,204.5L74.8,199.7L74.3,197.3L67.0,192.3L68.1,181.7L66.9,177.3L67.5,164.3L73.3,165.7L75.1,167.3L76.1,163.7L78.3,161.0L81.0,159.3L82.9,161.8L83.7,153.2L81.6,152.4L79.8,152.9L76.5,161.3L72.1,162.9L69.1,160.4L69.4,157.7L74.3,150.5L86.3,148.8L94.2,137.4L98.7,136.3L103.9,133.0L101.7,136.3L101.5,138.0L102.8,141.0L102.5,146.9L99.1,153.5L99.0,164.0L102.1,166.8L107.5,166.8L108.6,169.0L107.6,172.9L106.1,174.5L102.8,175.7L101.2,173.4L100.3,174.3L99.6,175.4L97.5,184.8L93.5,185.6L95.1,187.8L88.7,195.3L89.9,201.4L86.8,207.8L90.2,208.9L90.8,209.7L90.4,210.8L91.1,214.1L93.2,215.0L95.1,218.0L95.3,220.5L92.9,223.6L96.9,223.0L97.9,225.2L100.2,224.4L105.7,227.7L109.8,226.1L110.6,228.8L109.8,231.6L106.9,234.4L107.6,236.3L115.6,238.0L121.6,232.7L126.2,231.9L133.2,223.6L139.8,225.2L141.6,228.8L146.1,232.7L150.3,232.4L151.6,236.0L152.3,240.7L153.5,242.1L162.9,246.5L162.6,241.6L153.2,239.9L153.1,236.6L151.7,234.9L151.7,233.0L158.0,238.5L159.9,238.8L173.4,232.7L186.8,228.5L192.3,221.3L197.2,220.0L202.7,216.4L214.9,213.3L218.5,213.3L225.0,217.7L225.6,219.1L220.2,215.8L223.7,224.7L226.2,226.3L234.7,225.8L236.9,224.7L241.4,219.1L242.5,215.8L243.0,211.1L249.4,210.3L253.5,206.1L258.6,197.8L260.1,191.7L258.7,199.2L252.2,209.4L256.7,211.4L261.1,210.8L261.9,196.1L259.2,186.5L258.6,174.0L258.7,163.5L259.3,158.5L263.5,152.9L265.1,144.6L269.1,137.7L281.5,133.6L282.8,136.9L290.1,144.6L292.3,151.0L297.7,154.3L301.8,153.2L308.5,146.6L308.2,135.8L307.3,131.9L307.8,128.3L309.7,122.8L310.2,118.6L311.1,117.5L310.8,116.1L307.9,115.3L306.4,117.8L304.5,118.3L299.5,115.8L298.3,111.7L295.6,107.5L295.9,105.9L298.1,103.9L295.4,103.9L294.4,100.3L295.6,98.1L295.0,97.3L295.7,95.1L295.4,92.9L299.6,90.6L304.1,90.1L303.6,87.9L305.6,87.6L308.5,85.1L324.3,83.7L325.5,82.6L325.3,80.4L341.8,82.9L347.0,85.7L360.7,86.8L363.2,82.9L362.5,78.2L363.2,76.5L367.2,79.0L370.1,74.6L373.5,75.7L376.4,75.1L379.4,70.4L393.8,74.0L394.6,71.5L391.8,69.6L387.9,65.2L378.2,65.2L371.8,59.9L369.6,55.5L371.5,56.9L372.0,53.5L369.9,51.6L365.0,54.6L354.3,57.4L350.4,55.5L340.5,59.1L340.3,57.4L341.5,53.8L341.1,53.0L338.3,58.8L335.7,59.1L331.9,57.4L333.2,61.0L329.0,62.9L327.5,61.3L320.1,65.2L311.8,67.4L309.6,69.9L294.9,70.7L290.7,74.9L288.3,75.4L287.4,75.1L290.8,71.3L291.0,69.9L288.0,67.7L286.7,64.6L286.1,64.3L284.3,68.8L280.0,69.6L279.7,66.0L281.9,64.1L280.7,62.7L281.8,59.9L277.0,59.3L270.9,56.3L270.2,54.1L267.4,55.7L264.8,53.8L263.6,43.6L265.9,35.0L265.9,29.4L266.8,29.4L265.7,27.5L267.4,26.4L264.1,17.3L262.2,15.3L263.3,7.3L263.1,5.6L260.8,3.7L259.9,-2.1L260.4,-5.5L265.1,-11.3L265.3,-13.5L268.0,-13.8L266.3,-18.5L271.7,-18.5L277.9,-21.2L276.7,-24.8L278.4,-24.8L277.9,-26.5L279.1,-26.2L280.2,-27.7L240.8,-27.7L239.3,-25.4L236.0,-26.8L236.0,-24.3L233.9,-25.9L232.1,-22.3L229.2,-19.3L225.9,-19.9L226.5,-18.5L222.8,-17.6L221.6,-14.3L218.3,-12.7L221.1,-12.4L220.5,-9.9L216.2,-6.8L211.9,-9.1L213.3,-4.9L212.2,-3.2L214.3,-1.6L208.5,2.6L204.9,0.9L204.3,3.1L205.2,5.6L208.2,8.7L206.4,10.3L204.5,18.6L205.8,23.9L201.8,22.8L202.1,24.5L200.8,26.9L200.9,32.2L201.8,34.1L201.2,35.0L201.8,44.1L203.0,48.0L202.6,51.0L204.2,52.7L207.2,52.7L208.7,55.5L213.1,54.1L216.1,59.1L222.0,63.5L221.6,66.3L225.5,68.2L227.5,72.1L228.4,75.1L228.1,77.1L217.9,85.9L213.3,88.1L215.6,89.3L221.3,86.8L222.9,89.0L220.0,90.1L218.0,95.1L210.1,98.9L198.6,107.8L187.1,108.1L195.7,109.5L197.8,112.2L193.6,113.9L195.4,120.0L194.4,121.4L194.4,128.0L192.9,128.3L192.2,131.1L193.6,139.7L191.1,146.3L191.9,151.6L189.2,161.5L186.2,167.3L184.0,175.1L181.5,177.6L178.5,175.9L165.9,176.8L165.0,177.6L165.4,180.4L162.6,179.8L157.4,185.9L157.2,188.7L159.3,194.2L156.9,197.8L151.4,197.0L144.2,199.2L137.8,197.5L138.5,195.6L139.0,188.1L131.5,173.2L135.1,174.8L136.4,174.0L134.3,169.0L137.3,168.7L138.2,166.8L137.6,164.0L135.2,162.9L133.0,158.5L130.8,156.0L126.8,147.1L125.3,141.0L123.9,141.6L122.8,134.7L120.5,133.6L120.1,126.6L117.9,125.8L116.4,122.5L116.1,116.4L113.4,115.6L113.7,112.5L112.8,101.7L111.9,98.4L112.5,95.9L115.5,96.2L115.2,95.3L107.2,93.1L104.3,87.3L103.7,77.1L102.8,78.7L103.3,81.8L100.8,83.7L101.7,87.6L101.2,90.4L97.5,97.8L96.0,97.3L92.4,99.2L89.5,94.8L88.3,95.1L90.4,97.8L84.6,102.0L85.8,103.4L84.7,105.0L83.5,105.3L72.8,117.5L67.6,121.9L57.1,125.3L50.2,125.3L48.7,123.9L48.9,121.9L48.5,121.7L47.3,121.4L46.2,123.9L43.5,122.5L45.6,119.7L45.2,118.6L41.2,118.3L36.1,115.3L29.3,108.6L28.2,105.6L28.8,98.9L29.6,97.8L36.9,101.7L40.7,98.1L36.9,99.5L33.7,96.5L33.7,95.3L34.9,92.9L34.6,89.8L41.6,82.9L28.8,90.1L25.9,93.4L23.0,93.7L22.4,91.7L24.1,82.6L25.0,80.4L27.5,78.5L32.0,79.8L33.4,77.9L38.6,75.4L32.8,76.0L31.4,74.3L36.4,68.2L37.5,64.1L40.6,60.7L43.1,59.1L43.8,60.5L43.2,66.3L46.1,58.8L50.2,56.3L40.6,58.8L37.6,60.7L34.0,66.3L33.6,68.5L30.9,70.1L27.9,75.1L22.7,80.4L22.1,79.6L22.3,75.1L23.8,71.0L23.2,69.0L23.6,67.9L27.9,68.5L30.8,67.1L24.8,64.6L23.2,61.8L22.6,58.2L30.2,51.3L24.1,54.6L22.3,52.7L21.3,50.8L20.7,41.6L35.2,39.4L41.6,40.5L47.0,38.9L49.8,41.1L50.8,44.1L51.4,43.6L50.8,40.2L59.3,36.9L56.2,36.6L55.4,34.4L56.8,30.8L55.1,32.5L54.4,37.7L52.8,38.0L45.2,36.9L44.3,34.7L42.7,38.6L41.0,39.1L36.6,38.0L25.4,39.7L22.1,37.5L20.8,35.8L20.5,30.8L25.6,29.4L19.5,23.1L19.5,18.4L27.5,17.8L35.7,20.9L42.4,20.3L46.2,18.6L37.3,19.2L27.5,16.4L24.5,16.7L22.9,16.1L22.0,14.2L22.6,10.6L24.1,9.8L25.9,10.9L28.5,6.5L31.2,4.5L34.0,3.4L38.5,5.3L44.0,3.7L45.6,2.0L37.5,3.7L37.2,2.6L40.6,-1.9L49.6,-2.4L57.5,0.1L60.5,-1.3L58.1,-1.9L58.3,-3.5L66.4,-5.2L65.7,-6.3L56.3,-4.6L53.8,-5.7L46.2,-4.9L49.3,-10.7L58.7,-15.4L66.6,-15.1L68.2,-12.4L74.3,-8.5L67.5,-17.1L67.8,-19.3L69.1,-20.7L74.5,-22.1L74.0,-24.6L70.9,-24.8L70.4,-26.5L72.1,-27.7L81.9,-27.7L81.1,-26.5L82.3,-25.4L84.1,-27.7L92.1,-27.7L95.1,-23.5L97.6,-25.4L106.1,-25.4L105.0,-27.7L97.4,-27.7L95.7,-26.8L93.6,-27.1L93.3,-27.7ZM288.2,102.8L285.6,104.2L284.6,103.1L283.0,106.1L281.2,106.7L280.1,106.1L279.2,102.0L274.0,99.8L280.0,98.9L282.8,95.6L284.0,97.8L286.7,98.4L288.2,102.8ZM293.1,110.6L291.9,110.9L288.9,108.9L290.4,107.0L292.9,107.8L293.1,110.6ZM273.0,61.0L270.5,59.9L270.6,57.4L271.8,58.2L273.0,61.0ZM238.4,65.2L237.2,66.5L236.3,65.4L236.7,63.8L237.9,63.5L238.4,65.2ZM241.8,59.1L244.8,60.7L247.3,63.2L246.3,65.2L244.0,65.4L243.9,67.9L239.6,67.7L238.8,62.9L240.2,62.4L240.2,64.6L241.2,64.3L241.5,62.1L240.3,60.7L240.8,59.6L241.8,59.1ZM261.7,-20.4L261.7,-18.7L264.5,-19.6L264.4,-18.2L262.0,-16.8L259.5,-20.4L261.7,-20.4ZM230.9,128.0L230.7,129.7L229.2,128.3L230.7,126.4L233.5,126.9L230.9,128.0ZM191.9,173.2L190.4,174.5L189.9,172.6L190.1,165.4L193.4,156.8L194.8,156.3L198.8,144.6L200.6,144.6L199.6,145.7L199.7,147.7L195.6,159.0L191.9,173.2ZM170.5,208.3L164.4,206.1L165.0,202.2L165.7,200.6L171.1,205.0L170.5,208.3ZM150.0,226.1L150.0,228.8L146.5,227.2L144.9,229.7L141.8,226.3L142.1,221.6L143.0,218.9L145.6,217.2L146.7,219.4L149.2,221.1L148.0,223.8L150.0,226.1ZM132.7,209.7L129.9,210.0L127.2,211.9L126.3,211.4L128.6,207.2L132.7,209.7ZM113.5,210.3L120.7,214.1L121.1,217.7L116.5,219.1L110.3,215.3L110.6,210.5L113.5,210.3ZM95.7,211.9L91.8,211.4L91.4,207.2L94.8,209.2L95.7,211.9ZM105.7,215.8L105.1,215.8L104.0,213.0L108.9,204.5L105.7,215.8ZM103.9,187.3L102.7,187.3L103.0,181.5L104.6,184.5L103.9,187.3ZM113.8,224.9L111.6,224.9L109.8,223.6L111.0,221.9L113.1,222.7L113.8,224.9ZM112.2,144.6L109.8,147.1L107.7,146.3L108.8,144.9L112.2,144.6ZM70.3,213.0L69.4,215.3L69.6,211.4L71.0,207.2L71.8,207.5L70.7,211.7L74.5,211.9L70.3,213.0ZM18.9,262.3L17.4,264.3L16.2,263.2L18.9,259.3L18.9,262.3ZM4.9,299.2L6.7,301.7L4.9,302.2L1.2,300.0L4.9,299.2ZM275.7,60.2L278.4,60.5L279.4,62.1L277.8,62.9L278.5,65.7L277.0,65.7L274.3,62.4L275.7,60.2ZM265.0,55.7L264.8,57.1L262.8,57.1L261.4,53.8L262.3,52.7L265.0,55.7ZM19.9,40.2L17.5,40.5L18.0,37.7L19.3,37.2L20.1,38.6L19.9,40.2ZM66.6,-22.1L63.5,-22.3L62.1,-24.0L66.1,-25.7L67.2,-24.6L66.6,-22.1ZM21.8,61.8L21.8,65.2L20.5,64.9L19.6,62.9L19.9,58.0L21.8,61.8Z"/><path class="ms-rt" style="stroke-width:2.0" d="M505.2,187.9Q380.9,77.2 214.8,89.0"/><circle class="ms-dot" cx="505.2" cy="187.9" r="3.9"/><text class="ms-lbl" x="512.2" y="181.9" text-anchor="start">Moscow</text><circle class="ms-dot" cx="214.8" cy="89.0" r="3.9"/><text class="ms-lbl" x="221.8" y="83.0" text-anchor="start">Stockholm</text></svg></a><figcaption>2 letters on the map &middot; <a href="atlas.html#slug=sirius1921">open on the Atlas</a> &middot; Land: Natural Earth</figcaption></figure><!-- /mapsnip -->
+<div class="seal partial" aria-hidden="true"><span class="long">ciphertext-only</span></div>
+</section>
+<main>
+<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#the-two-intercepts">The two intercepts</a><a href="#table-and-column-orders">Table and column orders</a><a href="#what-they-say">What they say</a><a href="#how-far-it-checks">How far it checks</a><a href="#what-remains-open">What remains open</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; partial (51% of cipher words sure, not the sign count)</span></p>
+<dl>
+  <dt>The messages</dt><dd>Georgy Chicherin in Moscow to Platon Kerzhentsev in Stockholm: a telegram signed 20 March 1921 and a longer one, no. 643, of 25 March.</dd>
+  <dt>Where</dt><dd>CAW-WBH, Warsaw, I.301.8.655/4, PDF pp. 79&ndash;81 (catalogue 7098); US National Archives, RG 59 861.00, M316 roll 41, frame 0543 (part of catalogue 669).</dd>
+  <dt>The cipher</dt><dd>Russian letters written as digit pairs, several pairs for common letters, then moved by whole columns in a separate order for each message; sent in five-figure groups.</dd>
+  <dt>How it was deciphered</dt><dd>Table and column orders recovered from the figures by computer search, with no period key or matching plaintext. Contributed by Craig Vander Galien with AI tools.</dd>
+  <dt>What it says</dt><dd>Stockholm is better than Norway for the talks; can Norway be pressed for better terms; Aschberg agreed to buy a steamer; Russian workers in Denmark.</dd>
+  <dt>Still open</dt><dd>Lost and blotted figures, a handful of pairs with no value, several contradicting letters, and the length of the March 20 text.</dd>
+</dl>
+</div>
+
+<h2 id="the-two-intercepts"><span class="num">01</span> The two intercepts</h2>
+<p>The 25 March message is a Polish intercept of a relay, no. 35, transmitted on 10 April, with the signature dating the text to 25 March. It begins in the middle of a list. It is on <a href="https://web.archive.org/web/20200703143502id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_655_4.pdf#page=79">pp. 79&ndash;81 of I.301.8.655/4</a>. The close gives 189 groups; 178 can be seen. No image of the Polish sheets is reproduced because the archive&rsquo;s reuse terms are not known.</p>
+<p>The 20 March message is a typed intercept from the US High Commission at Constantinople, headed 21 March and signed 20 March. A line in the middle says that two or three groups are missing owing to interference. The two messages have different openings and dates.</p>
+<figure data-credit="US National Archives, RG 59, 861.00, M316 roll 41, frame 0543 (RG 64 digital copy), via the National Archives Catalog"><img src="sirius1921_tape.jpg" width="1200" height="718" decoding="async" srcset="thumbs/sirius1921_tape-960.webp 960w, sirius1921_tape.jpg 1200w" sizes="(max-width: 1000px) 100vw, 940px" alt="Typed radiogram headed March 21st 1921, from Moscow to Stockholm, DELSOVPRA KERGENTZEV, SIRIUS, followed by five-figure groups" loading="lazy"><figcaption>The 20 March telegram as typed by the intercept operator, with the raised 92 above one group and the note about interference. <span class="credit">Image: US National Archives, RG 59, 861.00, M316 roll 41, frame 0543 (RG 64 digital copy), via the National Archives Catalog.</span></figcaption></figure>
+
+<h2 id="table-and-column-orders"><span class="num">02</span> Table and column orders</h2>
+<p>A repeated set of ten check digits in the 25 March telegram suggested how to cut the figures into pairs. A search that fitted the substitution and ragged columns together, scored with Russian letter sequences from the printed <em>Dokumenty vneshnei politiki SSSR</em>, settled on a 20-column order. Context then supplied the extra pairs for common letters.</p>
+<p>The same table, held fixed, was carried to the 20 March telegram, where the losses and the end of the message had to be varied. A 23-column layout scored better per letter only by leaving extra holes. Only 19 columns joined the rows at all three tested phrases, so that order was <strong>chosen with the expected words in view</strong>. The table has 47 assignments for 29 letters and a stop; its values are inferred from the text, with one tentative. The orders, counting columns from zero in the order of transmission, are:</p>
+<p translate="no" style="overflow-wrap:anywhere">25 March: <code translate="no">7 14 3 8 1 5 16 9 2 6 0 10 18 11 17 4 12 15 13 19</code><br>20 March: <code translate="no">9 13 5 0 2 3 8 17 14 16 18 7 12 10 4 11 1 15 6</code></p>
+<p>In the 20-March layout two of the columns are wholly lost, so swapping them changes nothing, and the absolute length of the message stays uncertain.</p>
+
+<h2 id="what-they-say"><span class="num">03</span> What they say</h2>
+<p><strong>25 March.</strong> The surviving start is a list of provisions for an agreement: abstention from propaganda, consular functions, recognition of signatures on documents, postal links, duty-free transit of goods, standing in court, the right of ships to enter harbours, and a right of withdrawal on some months&rsquo; notice. Chicherin then asks whether, as things stand, it is possible to demand more favourable terms from Norway. He reports that in talks with Litvinov, Aschberg agreed to buy a steamer at the expense of a party the text does not name. The last paragraph says that until the Soviet representative arrives in Denmark, Moscow cannot rid that country of Russian workers that Denmark does not want.</p>
+<p><strong>20 March.</strong> He appears to ask whether Stockholm has copies of the draft Litvinov submitted to the Norwegian government at Christiania, needed for talks on that basis. According to Litvinov, merchants are pressing hard on what is read as &ldquo;the Norwegian government&rdquo;, a conjectured abbreviation. It is better, he says, to negotiate in Stockholm than to travel to Norway, and to avoid the risk of an embarrassing departure from Christiania. Much of this message rests on supplied letters; in the word for &ldquo;risk&rdquo; only two letters survive.</p>
+<p>A printed collection of Soviet documents places Kerzhentsev in charge of the Norwegian and Danish negotiations on 15 March. The full Russian texts, literal output, pair tables and English translations are below.</p>
+
+<h2 id="how-far-it-checks"><span class="num">04</span> How far it checks</h2>
+<figure class="creveal" data-src="reveal/sirius1921.json"></figure>
+<p>Each doubtful, supplied or repaired word counts as a hole. The 25 March text has 41 sure words of 69, the 20 March text 18 of 47: 59 of 116 together (50.9%), with the word divisions estimated. The second share is low, and much of that text should be taken as probable rather than established.</p>
+<p>Two internal tests touch the individual letters. On 25 March, predictions for the last groups, fixed beforehand, matched 31 of 32 letters. On 20 March, a second transcriber reread the scan without the key; 28 of 32 previously masked letters agreed, or 28 of 29 among those the table assigns. Both tests rest on the contributor&rsquo;s local record; neither has a public freeze, both telegrams had been seen in earlier work, and the second does not test the message as an unseen text.</p>
+<p>The project&rsquo;s validation of the substitution at the fixed orders gives a score of &minus;2.07 per character against at best &minus;3.48 for a refit on shuffled ciphertext, and passes; a negative control with a fake reading does not pass, as it should not. The test cannot choose the length of the 20 March message or confirm a restored word. Both readings were reviewed by an AI agent for the project, and the contributor records that he reviewed them.</p>
+
+<h2 id="what-remains-open"><span class="num">05</span> What remains open</h2>
+<ul>
+<li>25 March: eleven groups are absent, and one blotted digit hides a letter.</li>
+<li>25 March: four pairs give letters that contradict the words around them (positions 124, 204, 237, 304), the pair 74 and the unassigned 96 are unresolved, and the length of the notice period is unknown.</li>
+<li>20 March: the lost groups leave two columns interchangeable and the length between 275 and 277; six pairs conflict with the reading, and 33, 37, 43, 52, 60, 67 and 88 have no value.</li>
+<li>20 March: the clear serial is 305/C or 505/C.</li>
+</ul>
+<p>No clearer copy or period table is known. No printed text of either telegram was found; the British decrypts (HW 12), RG 457 and the Soviet, Swedish and Norwegian office copies were not checked at document level.</p>
+
+<!-- texts:start -->
+<h2 id="texts">Full texts</h2>
+<p>The transcription and the decryption of every document on this page, so that the reading can be used and checked. Short files are shown here; all are in the repository.</p>
+<h3>7098 · 25 March 1921 · CAW-WBH I.301.8.655/4, PDF pp. 79–81, no. 643, catalogue 7098 <span class="st partial">read in part</span></h3>
+<p>Chicherin asks about better terms from Norway, then mentions Aschberg’s steamer purchase and Russian workers in Denmark.</p>
+<p class="muted">Builds coherent sentences, but under the read bar of 95% of words read as sense (59% of words read sure here); the holes are marked in the reading.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sirius1921/7098/cipher.txt">cipher.txt</a></p><pre translate="no">⟨… =235./ saj de ptg .= nr 670 w 202 le 10/4, 1625.= delsoz ?? kerjenzeew s⟩
+⟨stokholm ztorischno number 35. sirius =⟩
+01500 26302 55707 01220 60012 02506 44011 00720 60692 82212
+20197 40682 02120 90402 16192 00463 11061 22826 63040 90609 05940 34621 01151 20815 04873 82205
+11961 46311 15150 51963 63225 80497 07050 71501 05190 22269 12172 20206 20192 00040 22056 32032 75316
+39705 01009 70907 09161 98607 11001 18915 01612 80919 15201 51922 22148 70914 14090 30305 09119
+70121 59020 90216 55222 11519 97020 51105 22159 26307 11120 00809 63191 91520 40281 41414 12289
+70509 00122 20232 05860 40414 15161 04062 11615 02151 41406 14610 52535 32210 46312 15121 30404
+09320 92219 69191 50309 14159 71559 04570 60804 22384 51103 28120 29704 00401 91109 03200 40509
+32221 12020 89140 76304 27971 41414 15050 40400 11150 60415 09122 10475 15690 15928 28121 15915
+08140 01411 02190 92015 21202 20403 16060 60504 04060 00369 09111 11420 12752 15905 05021 22115
+12050 90907 89191 28612 45141 50563 06022 11563 12194 01945 04750 80975 74142 20915 75022 26?15
+15204 01411 09111 53115 05123 21709 04149 71912 05970 93111 05450 26387 14091 40963 14280 81612 04000
+⟨p. 81⟩
+10806 89140 30105 15142 80031 32870
+⟨=25 march 1921 g numbfr 643./ s tchtcherin =189 gr stop⟩
+⟨polwa n 21. dn 10/4, godz 2309 stop kapr dysterhfnn dysterheld stop . .+ d⟩</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sirius1921/7098/literal.txt">literal.txt</a></p><pre translate="no">. прод . ?оздержание от пропага?ды консульские функци?
+признанию легальнои с?лы подписеи документо?
+восстановление почто?ых сношении транзит ео?аров без пошлин
+пр?вос?особность в судах ?рав? для кораблеи вход?ть в ?авани
+право отказ? _ ее?яцев абза?
+сообщи?е сч?таете ли возеожны? при нынешнем положени?
+требовать от норвегии ?олее благоприятных ус?оаии абзац
+ашберг при п?реговорах с литвиновы? согласился приобрест? пароход за счет абзац
+д? приезда нашего предст?вителя в дании мы не мож?м избавлять ее от неуго?ных еи русских рабочих</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sirius1921/7098/pairs.tsv">pairs.tsv</a></p><pre translate="no">pt	row	column	rank	ct	digit1	digit2	sign	literal
+0	0	0	10	231	86.3	86.4	61	.
+1	0	1	4	92	41.5	42.1	63	п
+2	0	2	8	185	79.1	79.2	05	р
+3	0	3	2	46	23.3	23.4	15	о
+4	0	4	15	347	132.5	133.1	00	д
+5	0	5	5	116	51.3	51.4	61	.
+6	0	6	9	208	lost	lost	??	?
+7	0	7	0	0	1.2	1.3	15	о
+8	0	8	3	69	32.4	32.5	97	з
+9	0	9	7	162	69.5	70.1	00	д
+10	0	10	11	255	96.1	96.2	14	е
+11	0	11	13	301	114.3	114.4	05	р
+12	0	12	16	370	142.1	142.2	89	ж
+13	0	13	18	416	160.3	160.4	12	а
+14	0	14	1	23	14.2	14.3	04	н
+15	0	15	17	393	151.2	151.3	09	и
+16	0	16	6	139	60.4	60.5	21	е
+17	0	17	14	324	123.4	123.5	15	о
+18	0	18	12	278	105.2	105.3	11	т
+19	0	19	19	439	169.4	169.5	63	п
+20	1	0	10	232	86.5	87.1	05	р
+21	1	1	4	93	42.2	42.3	20	о
+22	1	2	8	186	79.3	79.4	86	п
+23	1	3	2	47	23.5	24.1	12	а
+24	1	4	15	348	133.2	133.3	03	г
+25	1	5	5	117	51.5	52.1	28	а
+26	1	6	9	209	lost	lost	??	?
+27	1	7	0	1	1.4	1.5	00	д
+28	1	8	3	70	33.1	33.2	07	ы
+29	1	9	7	163	70.2	70.3	08	к
+30	1	10	11	256	96.3	96.4	15	о
+31	1	11	13	302	114.5	115.1	04	н
+32	1	12	16	371	142.3	142.4	19	с
+33	1	13	18	417	160.5	161.1	32	у
+34	1	14	1	24	14.4	14.5	02	л
+35	1	15	17	394	151.4	151.5	75	ь
+36	1	16	6	140	61.1	61.2	59	с
+37	1	17	14	325	124.1	124.2	08	к
+38	1	18	12	279	105.4	105.5	09	и
+39	1	19	19	440	170.1	170.2	14	е
+40	2	0	10	233	87.2	87.3	25	ф
+41	2	1	4	94	42.4	42.5	32	у
+42	2	2	8	187	79.5	80.1	04	н
+43	2	3	2	48	24.2	24.3	08	к
+44	2	4	15	349	133.4	133.5	69	ц
+45	2	5	5	118	52.2	52.3	09	и
+46	2	6	9	210	lost	lost	??	?
+47	2	7	0	2	2.2	2.3	63	п
+48	2	8	3	71	33.3	33.4	05	р
+49	2	9	7	164	70.4	70.5	09	и
+50	2	10	11	257	96.5	97.1	97	з
+51	2	11	13	303	115.2	115.3	04	н
+52	2	12	16	372	142.5	143.1	12	а
+53	2	13	18	418	161.2	161.3	17	н
+54	2	14	1	25	15.1	15.2	16	и
+55	2	15	17	395	152.1	152.2	74	ю
+56	2	16	6	141	61.3	61.4	02	л
+57	2	17	14	326	124.3	124.4	14	е
+58	2	18	12	280	106.1	106.2	03	г
+59	2	19	19	441	170.3	170.4	28	а
+60	3	0	10	234	87.4	87.5	35	л
+61	3	1	4	95	43.1	43.2	75	ь
+62	3	2	8	188	80.2	80.3	04	н
+63	3	3	2	49	24.4	24.5	15	о
+64	3	4	15	350	134.1	134.2	09	и
+65	3	5	5	119	52.4	52.5	19	с
+66	3	6	9	211	lost	lost	??	?
+67	3	7	0	3	2.4	2.5	02	л
+68	3	8	3	72	33.5	34.1	07	ы
+69	3	9	7	165	71.1	71.2	63	п
+70	3	10	11	258	97.2	97.3	15	о
+71	3	11	13	304	115.4	115.5	00	д
+72	3	12	16	373	143.2	143.3	86	п
+73	3	13	18	419	161.4	161.5	09	и
+74	3	14	1	26	15.3	15.4	19	с
+75	3	15	17	396	152.3	152.4	14	е
+76	3	16	6	142	61.5	62.1	09	и
+77	3	17	14	327	124.5	125.1	00	д
+78	3	18	12	281	106.3	106.4	20	о
+79	3	19	19	442	170.5	171.1	08	к
+80	4	0	10	235	88.1	88.2	32	у
+81	4	1	4	96	43.3	43.4	31	м
+82	4	2	8	189	80.4	80.5	14	е
+83	4	3	2	50	25.1	25.2	04	н
+84	4	4	15	351	134.3	134.4	11	т
+85	4	5	5	120	53.1	53.2	15	о
+86	4	6	9	212	lost	lost	??	?
+87	4	7	0	4	3.2	3.3	57	в
+88	4	8	3	73	34.2	34.3	15	о
+89	4	9	7	166	71.3	71.4	19	с
+90	4	10	11	259	97.4	97.5	59	с
+91	4	11	13	305	116.1	116.2	11	т
+92	4	12	16	374	143.4	143.5	12	а
+93	4	13	18	420	162.1	162.2	04	н
+94	4	14	1	27	15.5	16.1	20	о
+95	4	15	17	397	152.5	153.1	22	в
+96	4	16	6	143	62.2	62.3	02	л
+97	4	17	14	328	125.2	125.3	14	е
+98	4	18	12	282	106.5	107.1	04	н
+99	4	19	19	443	171.2	171.3	16	и
+100	5	0	10	236	88.3	88.4	21	е
+101	5	1	4	97	43.5	44.1	63	п
+102	5	2	8	190	81.1	81.2	15	о
+103	5	3	2	51	25.3	25.4	87	ч
+104	5	4	15	352	134.5	135.1	11	т
+105	5	5	5	121	53.3	53.4	20	о
+106	5	6	9	213	lost	lost	??	?
+107	5	7	0	5	3.4	3.5	07	ы
+108	5	8	3	74	34.4	34.5	01	х
+109	5	9	7	167	71.5	72.1	19	с
+110	5	10	11	260	98.1	98.2	04	н
+111	5	11	13	306	116.3	116.4	15	о
+112	5	12	16	375	144.1	144.2	45	ш
+113	5	13	18	421	162.3	162.4	14	е
+114	5	14	1	28	16.2	16.3	04	н
+115	5	15	17	398	153.2	153.3	09	и
+116	5	16	6	144	62.4	62.5	16	и
+117	5	17	14	329	125.4	125.5	11	т
+118	5	18	12	283	107.2	107.3	05	р
+119	5	19	19	444	171.4	171.5	12	а
+120	6	0	10	237	88.5	89.1	04	н
+121	6	1	4	98	44.2	44.3	97	з
+122	6	2	8	191	81.3	81.4	16	и
+123	6	3	2	52	25.5	26.1	38	т
+124	6	4	15	353	135.2	135.3	14	е
+125	6	5	5	122	53.5	54.1	15	о
+126	6	6	9	214	lost	lost	??	?
+127	6	7	0	6	4.2	4.3	12	а
+128	6	8	3	75	35.1	35.2	05	р
+129	6	9	7	168	72.2	72.3	15	о
+130	6	10	11	261	98.3	98.4	57	в
+131	6	11	13	307	116.5	117.1	06	б
+132	6	12	16	376	144.3	144.4	14	е
+133	6	13	18	422	162.5	163.1	97	з
+134	6	14	1	29	16.4	16.5	63	п
+135	6	15	17	399	153.4	153.5	15	о
+136	6	16	6	145	63.1	63.2	55	ш
+137	6	17	14	330	126.1	126.2	02	л
+138	6	18	12	284	107.4	107.5	09	и
+139	6	19	19	445	172.1	172.2	04	н
+140	7	0	10	238	89.2	89.3	63	п
+141	7	1	4	99	44.4	44.5	05	р
+142	7	2	8	192	81.5	lost	1?	?
+143	7	3	2	53	26.2	26.3	22	в
+144	7	4	15	354	135.4	135.5	20	о
+145	7	5	5	123	54.2	54.3	19	с
+146	7	6	9	215	lost	lost	??	?
+147	7	7	0	7	4.4	4.5	20	о
+148	7	8	3	76	35.3	35.4	19	с
+149	7	9	7	169	72.4	72.5	20	о
+150	7	10	11	262	98.5	99.1	06	б
+151	7	11	13	308	117.2	117.3	04	н
+152	7	12	16	377	144.5	145.1	15	о
+153	7	13	18	423	163.2	163.3	19	с
+154	7	14	1	30	17.1	17.2	11	т
+155	7	15	17	400	154.1	154.2	75	ь
+156	7	16	6	146	63.3	63.4	22	в
+157	7	17	14	331	126.3	126.4	19	с
+158	7	18	12	285	108.1	108.2	32	у
+159	7	19	19	446	172.3	172.4	00	д
+160	8	0	10	239	89.4	89.5	12	а
+161	8	1	4	100	45.1	45.2	01	х
+162	8	2	8	193	lost	lost	??	?
+163	8	3	2	54	26.4	26.5	05	р
+164	8	4	15	355	136.1	136.2	12	а
+165	8	5	5	124	54.4	54.5	22	в
+166	8	6	9	216	lost	lost	??	?
+167	8	7	0	8	5.2	5.3	00	д
+168	8	8	3	77	35.5	36.1	02	л
+169	8	9	7	170	73.1	73.2	40	я
+170	8	10	11	263	99.2	99.3	08	к
+171	8	11	13	309	117.4	117.5	15	о
+172	8	12	16	378	145.2	145.3	05	р
+173	8	13	18	424	163.4	163.5	12	а
+174	8	14	1	31	17.3	17.4	06	б
+175	8	15	17	401	154.3	154.4	02	л
+176	8	16	6	147	63.5	64.1	21	е
+177	8	17	14	332	126.5	127.1	09	и
+178	8	18	12	286	108.3	108.4	22	в
+179	8	19	19	447	172.5	173.1	01	х
+180	9	0	10	240	90.1	90.2	15	о
+181	9	1	4	101	45.3	45.4	00	д
+182	9	2	8	194	lost	lost	??	?
+183	9	3	2	55	27.1	27.2	11	т
+184	9	4	15	356	136.3	136.4	75	ь
+185	9	5	5	125	55.1	55.2	22	в
+186	9	6	9	217	lost	lost	??	?
+187	9	7	0	9	5.4	5.5	12	а
+188	9	8	3	78	36.2	36.3	22	в
+189	9	9	7	171	73.3	73.4	28	а
+190	9	10	11	264	99.4	99.5	04	н
+191	9	11	13	310	118.1	118.2	09	и
+192	9	12	16	379	145.4	145.5	63	п
+193	9	13	18	425	164.1	164.2	05	р
+194	9	14	1	32	17.5	18.1	12	а
+195	9	15	17	402	154.5	155.1	22	в
+196	9	16	6	148	64.2	64.3	15	о
+197	9	17	14	333	127.2	127.3	20	о
+198	9	18	12	287	108.5	109.1	11	т
+199	9	19	19	448	173.2	173.3	08	к
+200	10	0	10	241	90.3	90.4	12	а
+201	10	1	4	102	45.5	46.1	97	з
+202	10	2	8	195	lost	lost	??	?
+203	10	3	2	56	27.3	27.4	96	_
+204	10	4	15	357	136.5	137.1	21	е
+205	10	5	5	126	55.3	55.4	14	е
+206	10	6	9	218	lost	lost	??	?
+207	10	7	0	10	7.2	7.3	40	я
+208	10	8	3	79	36.4	36.5	69	ц
+209	10	9	7	172	73.5	74.1	14	е
+210	10	10	11	265	100.1	100.2	22	в
+211	10	11	13	311	118.3	118.4	12	а
+212	10	12	16	380	146.1	146.2	06	б
+213	10	13	18	426	164.3	164.4	97	з
+214	10	14	1	33	18.2	18.3	28	а
+215	10	15	17	403	155.2	155.3	6?	?
+216	10	16	6	149	64.4	64.5	19	с
+217	10	17	14	334	127.4	127.5	15	о
+218	10	18	12	288	109.2	109.3	20	о
+219	10	19	19	449	173.4	173.5	06	б
+220	11	0	10	242	90.5	91.1	13	щ
+221	11	1	4	103	46.2	46.3	09	и
+222	11	2	8	196	lost	lost	??	?
+223	11	3	2	57	27.5	28.1	14	е
+224	11	4	15	358	137.2	137.3	59	с
+225	11	5	5	127	55.5	56.1	87	ч
+226	11	6	9	219	lost	lost	??	?
+227	11	7	0	11	7.4	7.5	11	т
+228	11	8	3	80	37.1	37.2	12	а
+229	11	9	7	173	74.2	74.3	14	е
+230	11	10	11	266	100.3	100.4	38	т
+231	11	11	13	312	118.5	119.1	21	е
+232	11	12	16	381	146.3	146.4	02	л
+233	11	13	18	427	164.5	165.1	09	и
+234	11	14	1	34	18.4	18.5	26	в
+235	11	15	17	404	155.4	155.5	15	о
+236	11	16	6	150	65.1	65.2	97	з
+237	11	17	14	335	128.1	128.2	21	е
+238	11	18	12	289	109.4	109.5	20	о
+239	11	19	19	450	174.1	174.2	89	ж
+240	12	0	10	243	91.2	91.3	04	н
+241	12	1	4	104	46.4	46.5	07	ы
+242	12	2	8	197	lost	lost	??	?
+243	12	3	2	58	28.2	28.3	63	п
+244	12	4	15	359	137.4	137.5	05	р
+245	12	5	5	128	56.2	56.3	09	и
+246	12	6	9	220	82.1	82.2	04	н
+247	12	7	0	12	8.2	8.3	07	ы
+248	12	8	3	81	37.3	37.4	17	н
+249	12	9	7	174	74.4	74.5	14	е
+250	12	10	11	267	100.5	101.1	45	ш
+251	12	11	13	313	119.2	119.3	04	н
+252	12	12	16	382	146.5	147.1	21	е
+253	12	13	18	428	165.2	165.3	31	м
+254	12	14	1	35	19.1	19.2	63	п
+255	12	15	17	405	156.1	156.2	15	о
+256	12	16	6	151	65.3	65.4	02	л
+257	12	17	14	336	128.3	128.4	20	о
+258	12	18	12	290	110.1	110.2	89	ж
+259	12	19	19	451	174.3	174.4	14	е
+260	13	0	10	244	91.4	91.5	04	н
+261	13	1	4	105	47.1	47.2	09	и
+262	13	2	8	198	lost	lost	??	?
+263	13	3	2	59	28.4	28.5	11	т
+264	13	4	15	360	138.1	138.2	05	р
+265	13	5	5	129	56.4	56.5	14	е
+266	13	6	9	221	82.3	82.4	06	б
+267	13	7	0	13	8.4	8.5	20	о
+268	13	8	3	82	37.5	38.1	22	в
+269	13	9	7	175	75.1	75.2	12	а
+270	13	10	11	268	101.2	101.3	11	т
+271	13	11	13	314	119.4	119.5	75	ь
+272	13	12	16	383	147.2	147.3	15	о
+273	13	13	18	429	165.4	165.5	11	т
+274	13	14	1	36	19.3	19.4	04	н
+275	13	15	17	406	156.3	156.4	20	о
+276	13	16	6	152	65.5	66.1	05	р
+277	13	17	14	337	128.5	129.1	22	в
+278	13	18	12	291	110.3	110.4	14	е
+279	13	19	19	452	174.5	175.1	03	г
+280	14	0	10	245	92.1	92.2	09	и
+281	14	1	4	106	47.3	47.4	16	и
+282	14	2	8	199	lost	lost	??	?
+283	14	3	2	60	29.1	29.2	15	о
+284	14	4	15	361	138.3	138.4	02	л
+285	14	5	5	130	57.1	57.2	14	е
+286	14	6	9	222	82.5	83.1	21	е
+287	14	7	0	14	9.2	9.3	06	б
+288	14	8	3	83	38.2	38.3	02	л
+289	14	9	7	176	75.3	75.4	28	а
+290	14	10	11	269	101.4	101.5	03	г
+291	14	11	13	315	120.1	120.2	15	о
+292	14	12	16	384	147.4	147.5	63	п
+293	14	13	18	430	166.1	166.2	05	р
+294	14	14	1	37	19.5	20.1	09	и
+295	14	15	17	407	156.5	157.1	40	я
+296	14	16	6	153	66.2	66.3	11	т
+297	14	17	14	338	129.2	129.3	04	н
+298	14	18	12	292	110.5	111.1	07	ы
+299	14	19	19	453	175.2	175.3	01	х
+300	15	0	10	246	92.3	92.4	32	у
+301	15	1	4	107	47.5	48.1	19	с
+302	15	2	8	200	lost	lost	??	?
+303	15	3	2	61	29.3	29.4	15	о
+304	15	4	15	362	138.5	139.1	12	а
+305	15	5	5	131	57.3	57.4	09	и
+306	15	6	9	223	83.2	83.3	16	и
+307	15	7	0	15	9.4	9.5	92	а
+308	15	8	3	84	38.4	38.5	06	б
+309	15	9	7	177	75.5	76.1	97	з
+310	15	10	11	270	102.1	102.2	28	а
+311	15	11	13	316	120.3	120.4	69	ц
+312	15	12	16	385	148.1	148.2	12	а
+313	15	13	18	431	166.3	166.4	45	ш
+314	15	14	1	38	20.2	20.3	06	б
+315	15	15	17	408	157.2	157.3	14	е
+316	15	16	6	154	66.4	66.5	05	р
+317	15	17	14	339	129.4	129.5	03	г
+318	15	18	12	293	111.2	111.3	63	п
+319	15	19	19	454	175.4	175.5	05	р
+320	16	0	10	247	92.5	93.1	09	и
+321	16	1	4	108	48.2	48.3	86	п
+322	16	2	8	201	lost	lost	??	?
+323	16	3	2	62	29.5	30.1	05	р
+324	16	4	15	363	139.2	139.3	21	е
+325	16	5	5	132	57.5	58.1	03	г
+326	16	6	9	224	83.4	83.5	15	о
+327	16	7	0	16	10.2	10.3	22	в
+328	16	8	3	85	39.1	39.2	20	о
+329	16	9	7	178	76.2	76.3	05	р
+330	16	10	11	271	102.3	102.4	12	а
+331	16	11	13	317	120.5	121.1	01	х
+332	16	12	16	386	148.3	148.4	19	с
+333	16	13	18	432	166.5	167.1	02	л
+334	16	14	1	39	20.4	20.5	09	и
+335	16	15	17	409	157.4	157.5	11	т
+336	16	16	6	155	67.1	67.2	22	в
+337	16	17	14	340	130.1	130.2	16	и
+338	16	18	12	294	111.4	111.5	04	н
+339	16	19	19	455	176.1	176.2	15	о
+340	17	0	10	248	93.2	93.3	22	в
+341	17	1	4	109	48.4	48.5	07	ы
+342	17	2	8	202	lost	lost	??	?
+343	17	3	2	63	30.2	30.3	19	с
+344	17	4	15	364	139.4	139.5	15	о
+345	17	5	5	133	58.2	58.3	03	г
+346	17	6	9	225	84.1	84.2	02	л
+347	17	7	0	17	10.4	10.5	12	а
+348	17	8	3	86	39.3	39.4	19	с
+349	17	9	7	179	76.4	76.5	09	и
+350	17	10	11	272	102.5	103.1	02	л
+351	17	11	13	318	121.2	121.3	59	с
+352	17	12	16	387	148.5	149.1	40	я
+353	17	13	18	433	167.2	167.3	63	п
+354	17	14	1	40	21.1	21.2	05	р
+355	17	15	17	410	158.1	158.2	09	и
+356	17	16	6	156	67.3	67.4	15	о
+357	17	17	14	341	130.3	130.4	06	б
+358	17	18	12	295	112.1	112.2	27	р
+359	17	19	19	456	176.3	176.4	14	е
+360	18	0	10	249	93.4	93.5	19	с
+361	18	1	4	110	49.1	49.2	11	т
+362	18	2	8	203	lost	lost	??	?
+363	18	3	2	64	30.4	30.5	63	п
+364	18	4	15	365	140.1	140.2	12	а
+365	18	5	5	134	58.4	58.5	05	р
+366	18	6	9	226	84.3	84.4	15	о
+367	18	7	0	18	11.2	11.3	01	х
+368	18	8	3	87	39.5	40.1	20	о
+369	18	9	7	180	77.1	77.2	00	д
+370	18	10	11	273	103.2	103.3	97	з
+371	18	11	13	319	121.4	121.5	28	а
+372	18	12	16	388	149.2	149.3	19	с
+373	18	13	18	434	167.4	167.5	87	ч
+374	18	14	1	41	21.3	21.4	94	е
+375	18	15	17	411	158.3	158.4	11	т
+376	18	16	6	157	67.5	68.1	92	а
+377	18	17	14	342	130.5	131.1	06	б
+378	18	18	12	296	112.3	112.4	97	з
+379	18	19	19	457	176.5	177.1	28	а
+380	19	0	10	250	94.1	94.2	69	ц
+381	19	1	4	111	49.3	49.4	00	д
+382	19	2	8	204	lost	lost	??	?
+383	19	3	2	65	31.1	31.2	63	п
+384	19	4	15	366	140.3	140.4	05	р
+385	19	5	5	135	59.1	59.2	09	и
+386	19	6	9	227	84.5	85.1	14	е
+387	19	7	0	19	11.4	11.5	97	з
+388	19	8	3	88	40.2	40.3	00	д
+389	19	9	7	181	77.3	77.4	12	а
+390	19	10	11	274	103.4	103.5	04	н
+391	19	11	13	320	122.1	122.2	28	а
+392	19	12	16	389	149.4	149.5	45	ш
+393	19	13	18	435	168.1	168.2	14	е
+394	19	14	1	42	21.5	22.1	03	г
+395	19	15	17	412	158.5	159.1	15	о
+396	19	16	6	158	68.2	68.3	63	п
+397	19	17	14	343	131.2	131.3	05	р
+398	19	18	12	297	112.5	113.1	14	е
+399	19	19	19	458	177.2	177.3	00	д
+400	20	0	10	251	94.3	94.4	19	с
+401	20	1	4	112	49.5	50.1	11	т
+402	20	2	8	205	lost	lost	??	?
+403	20	3	2	66	31.3	31.4	22	в
+404	20	4	15	367	140.5	141.1	09	и
+405	20	5	5	136	59.3	59.4	11	т
+406	20	6	9	228	85.2	85.3	14	е
+407	20	7	0	20	13.1	13.2	02	л
+408	20	8	3	89	40.4	40.5	40	я
+409	20	9	7	182	77.5	78.1	22	в
+410	20	10	11	275	104.1	104.2	00	д
+411	20	11	13	321	122.3	122.4	12	а
+412	20	12	16	390	150.1	150.2	04	н
+413	20	13	18	436	168.3	168.4	09	и
+414	20	14	1	43	22.2	22.3	46	и
+415	20	15	17	413	159.2	159.3	31	м
+416	20	16	6	159	68.4	68.5	07	ы
+417	20	17	14	344	131.4	131.5	04	н
+418	20	18	12	298	113.2	113.3	14	е
+419	20	19	19	459	177.4	177.5	31	м
+420	21	0	10	252	94.5	95.1	15	о
+421	21	1	4	113	50.2	50.3	89	ж
+422	21	2	8	206	lost	lost	??	?
+423	21	3	2	67	31.5	32.1	58	м
+424	21	4	15	368	141.2	141.3	09	и
+425	21	5	5	137	59.5	60.1	97	з
+426	21	6	9	229	85.4	85.5	06	б
+427	21	7	0	21	13.3	13.4	12	а
+428	21	8	3	90	41.1	41.2	22	в
+429	21	9	7	183	78.2	78.3	02	л
+430	21	10	11	276	104.3	104.4	40	я
+431	21	11	13	322	122.5	123.1	11	т
+432	21	12	16	391	150.3	150.4	75	ь
+433	21	13	18	437	168.5	169.1	14	е
+434	21	14	1	44	22.4	22.5	21	е
+435	21	15	17	414	159.4	159.5	15	о
+436	21	16	6	160	69.1	69.2	11	т
+437	21	17	14	345	132.1	132.2	04	н
+438	21	18	12	299	113.4	113.5	14	е
+439	21	19	19	460	178.1	178.2	32	у
+440	22	0	10	253	95.2	95.3	03	г
+441	22	1	4	114	50.4	50.5	15	о
+442	22	2	8	207	lost	lost	??	?
+443	22	3	2	68	32.2	32.3	04	н
+444	22	4	15	369	141.4	141.5	07	ы
+445	22	5	5	138	60.2	60.3	01	х
+446	22	6	9	230	86.1	86.2	14	е
+447	22	7	0	22	13.5	14.1	09	и
+448	22	8	3	91	41.3	41.4	05	р
+449	22	9	7	184	78.4	78.5	32	у
+450	22	10	11	277	104.5	105.1	19	с
+451	22	11	13	323	123.2	123.3	59	с
+452	22	12	16	392	150.5	151.1	08	к
+453	22	13	18	438	169.2	169.3	09	и
+454	22	14	1	45	23.1	23.2	01	х
+455	22	15	17	415	160.1	160.2	05	р
+456	22	16	6	161	69.3	69.4	12	а
+457	22	17	14	346	132.3	132.4	06	б
+458	22	18	12	300	114.1	114.2	15	о
+459	22	19	19	461	178.3	178.4	87	ч
+460	23	0	10	254	95.4	95.5	09	и
+461	23	1	4	115	51.1	51.2	01	х</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sirius1921/7098/ru.txt">ru.txt</a></p><pre translate="no">⟨SAJ de PTG. № 670, W 202, 10/4, 1625. Керженцеву, Стокгольм. Повторно № 35. SIRIUS.⟩
+
+[?Воздержание] от [пропаганды], консульские [функции], [?признание] легальной [силы] подписей [документов], восстановление [почтовых] сношений, транзит [товаров] без пошлин, [правоспособность] в судах, [право] для кораблей [входить] в [гавани], право [отказа] […] [месяцев].
+
+[?Сообщите], [считаете] ли [возможным] при нынешнем [положении] требовать от Норвегии [более] благоприятных [условий]?
+
+Ашберг при [переговорах] с [?Литвиновым] согласился [приобрести] пароход за счёт —
+
+[?До] приезда нашего [представителя] в Дании мы не [можем] избавлять её от [неугодных] ей русских рабочих.
+
+⟨25 марта 1921 г. № 643. Чичерин. 189 групп.⟩</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sirius1921/7098/en.txt">en.txt</a></p><pre translate="no">⟨SAJ de PTG. No. 670, W 202, 10/4, 1625. To Kerzhentsev, Stockholm. Repeat of no. 35. SIRIUS.⟩
+
+[Abstention] from [propaganda], consular [functions], [recognition] of the legal [force] of signatures on [documents], restoration of [postal] communications, transit of [goods] free of duty, [legal standing] in court, the [right] of ships [to enter] [harbours], the right [to withdraw] […] [months].
+
+[Let me know] whether you [consider] it [possible] in the present [circumstances] to demand [more] favourable [terms] from Norway.
+
+In [talks] with [Litvinov], Aschberg agreed [to buy] a steamer at the expense of —
+
+[Until] the arrival of our [representative] in Denmark, we [cannot] rid her of Russian workers she considers [undesirable].
+
+⟨25 March 1921. No. 643. Chicherin. 189 groups.⟩</pre></details>
+<h3>S25 · 20 March 1921 · NARA RG 59, 861.00, M316-041-0543, digital copy RG 64, part of catalogue 669 <span class="st partial">read in part</span></h3>
+<p>Chicherin asks about copies of Litvinov’s draft and favours talks in Stockholm over a journey to Norway.</p>
+<p class="muted">Builds coherent sentences, but under the read bar of 95% of words read as sense (38% of words read sure here); the holes are marked in the reading.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sirius1921/S25/cipher.txt">cipher.txt</a></p><pre translate="no">⟨March 21st 1921   5530 P.M.⟩
+⟨FROM MOSCOW TO STOCKHOLM.-----⟩
+⟨DELSOVPRA KERGENTZEV STOCKHOLM.-----# 25 - S I R I U S⟩
+30215 82750 15123
+15190 16009 14021 15325 22758 14332 86007 88225 12020 20160 92208 05759
+73716 20117 51533 20092 72297 14971 20912 14053 12203 67321 22114 16080
+51409 17121 53122 15691 51414 32041 92111 15221 90420 19070 50331 87251
+10822 04750 51512 31040 20711 06031 65522 31062 00522 28110 97516 08970
+51769 14044 01960
+⟨Two or three groups missing owing to interference,--⟩
+01011 71275 67270 99720 09461 41432 09000 92263 14151 51114 63630 53819
+09110 91787 19228 91511 22030 93821 05021 96315 21435 21616 05122 21131
+15111 24511 04281 13102 04050 41215 63631 70587 02150 92011 08031 66317
+15281 92021 09120 20409 14570 65722 02282 00009
+⟨20 MARCH 1921 NUMBER [3 or 5]05/C⟩
+⟨TCHICHERINE.-----⟩
+⟨--P.S.--⟩</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sirius1921/S25/literal.txt">literal.txt</a></p><pre translate="no">имеет_ л? копии про?ш?а литвин?ва преднт?в?енного и?
+норае_цк?м? рравите?ьству в ег? б?мность в христиани? о?
+вам необходим для п?р?говор_в на етои осн?в? _
+по словам литви_о?а ?упцы сильно напи?а?т ?а норпра_
+лучше в?с?и ?ереговоры в сток?о?ь?е чем ездить в нор?е?и?
+и луч_е избежать ?и?к? конф_з?ог_ отез?а ?з ?ристиа?ии</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sirius1921/S25/pairs.tsv">pairs.tsv</a></p><pre translate="no">pt	row	column	rank	ct	digit1	digit2	sign	literal
+0	0	0	3	43	22.2	22.3	09	и
+1	0	1	16	231	82.2	82.3	31	м
+2	0	2	4	58	28.2	28.3	14	е
+3	0	3	5	73	34.2	34.3	21	е
+4	0	4	14	202	70.4	70.5	11	т
+5	0	5	2	28	16.2	16.3	37	_
+6	0	6	18	260	93.5	94.1	02	л
+7	0	7	11	159	lost	lost	??	?
+8	0	8	6	88	40.2	40.3	08	к
+9	0	9	0	0	3.1	3.2	15	о
+10	0	10	13	188	65.1	65.2	63	п
+11	0	11	15	217	76.4	76.5	16	и
+12	0	12	12	174	59.3	59.4	46	и
+13	0	13	1	14	10.1	10.2	86	п
+14	0	14	8	117	51.5	52.1	05	р
+15	0	15	17	246	88.2	88.3	20	о
+16	0	16	9	131	lost	lost	??	?
+17	0	17	7	103	46.2	46.3	55	ш
+18	0	18	10	145	lost	lost	??	?
+19	1	0	3	44	22.4	22.5	12	а
+20	1	1	16	232	82.4	82.5	02	л
+21	1	2	4	59	28.4	28.5	09	и
+22	1	3	5	74	34.4	34.5	11	т
+23	1	4	14	203	71.1	71.2	22	в
+24	1	5	2	29	16.4	16.5	16	и
+25	1	6	18	261	94.2	94.3	04	н
+26	1	7	11	160	lost	lost	??	?
+27	1	8	6	89	40.4	40.5	22	в
+28	1	9	0	1	3.3	3.4	12	а
+29	1	10	13	189	65.3	65.4	63	п
+30	1	11	15	218	77.1	77.2	05	р
+31	1	12	12	175	59.5	60.1	14	е
+32	1	13	1	15	10.3	10.4	00	д
+33	1	14	8	118	52.2	52.3	17	н
+34	1	15	17	247	88.4	88.5	11	т
+35	1	16	9	132	lost	lost	??	?
+36	1	17	7	104	46.4	46.5	22	в
+37	1	18	10	146	lost	lost	??	?
+38	2	0	3	45	23.1	23.2	14	е
+39	2	1	16	233	83.1	83.2	04	н
+40	2	2	4	60	29.1	29.2	17	н
+41	2	3	5	75	35.1	35.2	15	о
+42	2	4	14	204	71.3	71.4	03	г
+43	2	5	2	30	17.1	17.2	20	о
+44	2	6	18	262	94.4	94.5	09	и
+45	2	7	11	161	lost	lost	??	?
+46	2	8	6	90	41.1	41.2	04	н
+47	2	9	0	2	4.1	4.2	15	о
+48	2	10	13	190	65.5	66.1	05	р
+49	2	11	15	219	77.3	77.4	12	а
+50	2	12	12	176	60.2	60.3	14	е
+51	2	13	1	16	11.1	11.2	88	_
+52	2	14	8	119	52.4	52.5	69	ц
+53	2	15	17	248	89.1	89.2	08	к
+54	2	16	9	133	lost	lost	??	?
+55	2	17	7	105	47.1	47.2	31	м
+56	2	18	10	147	lost	lost	??	?
+57	3	0	3	46	23.3	23.4	05	р
+58	3	1	16	234	83.3	83.4	05	р
+59	3	2	4	61	29.3	29.4	12	а
+60	3	3	5	76	35.3	35.4	22	в
+61	3	4	14	205	71.5	72.1	09	и
+62	3	5	2	31	17.3	17.4	11	т
+63	3	6	18	263	95.1	95.2	14	е
+64	3	7	11	162	lost	lost	??	?
+65	3	8	6	91	41.3	41.4	75	ь
+66	3	9	0	3	4.3	4.4	19	с
+67	3	10	13	191	66.2	66.3	38	т
+68	3	11	15	220	77.5	78.1	22	в
+69	3	12	12	177	60.4	60.5	32	у
+70	3	13	1	17	11.3	11.4	22	в
+71	3	14	8	120	53.1	53.2	14	е
+72	3	15	17	249	89.3	89.4	03	г
+73	3	16	9	134	lost	lost	??	?
+74	3	17	7	106	47.3	47.4	06	б
+75	3	18	10	148	lost	lost	??	?
+76	4	0	3	47	23.5	24.1	31	м
+77	4	1	16	235	83.5	84.1	04	н
+78	4	2	4	62	29.5	30.1	15	о
+79	4	3	5	77	35.5	36.1	19	с
+80	4	4	14	206	72.2	72.3	38	т
+81	4	5	2	32	17.5	18.1	75	ь
+82	4	6	18	264	95.3	95.4	57	в
+83	4	7	11	163	55.1	55.2	01	х
+84	4	8	6	92	41.5	42.1	05	р
+85	4	9	0	4	5.1	5.2	16	и
+86	4	10	13	192	66.4	66.5	19	с
+87	4	11	15	221	78.2	78.3	11	т
+88	4	12	12	178	61.1	61.2	09	и
+89	4	13	1	18	12.1	12.2	12	а
+90	4	14	8	121	53.3	53.4	04	н
+91	4	15	17	250	89.5	90.1	16	и
+92	4	16	9	135	lost	lost	??	?
+93	4	17	7	107	47.5	48.1	20	о
+94	4	18	10	149	lost	lost	??	?
+95	5	0	3	48	24.2	24.3	22	в
+96	5	1	16	236	84.2	84.3	12	а
+97	5	2	4	63	30.2	30.3	31	м
+98	5	3	5	78	36.2	36.3	04	н
+99	5	4	14	207	72.4	72.5	21	е
+100	5	5	2	33	18.2	18.3	15	о
+101	5	6	18	265	95.5	96.1	06	б
+102	5	7	11	164	55.3	55.4	01	х
+103	5	8	6	93	42.2	42.3	15	о
+104	5	9	0	5	5.3	5.4	00	д
+105	5	10	13	193	67.1	67.2	09	и
+106	5	11	15	222	78.4	78.5	31	м
+107	5	12	12	179	61.3	61.4	00	д
+108	5	13	1	19	12.3	12.4	02	л
+109	5	14	8	122	53.5	54.1	40	я
+110	5	15	17	251	90.2	90.3	63	п
+111	5	16	9	136	lost	lost	??	?
+112	5	17	7	108	48.2	48.3	05	р
+113	5	18	10	150	lost	lost	??	?
+114	6	0	3	49	24.4	24.5	03	г
+115	6	1	16	237	84.4	84.5	15	о
+116	6	2	4	64	30.4	30.5	22	в
+117	6	3	5	79	36.4	36.5	20	о
+118	6	4	14	208	73.1	73.2	05	р
+119	6	5	2	34	18.4	18.5	33	_
+120	6	6	18	266	96.2	96.3	57	в
+121	6	7	11	165	55.5	56.1	17	н
+122	6	8	6	94	42.4	42.5	12	а
+123	6	9	0	6	6.1	6.2	14	е
+124	6	10	13	194	67.3	67.4	11	т
+125	6	11	15	223	79.1	79.2	15	о
+126	6	12	12	180	61.5	62.1	09	и
+127	6	13	1	20	13.1	13.2	20	о
+128	6	14	8	123	54.2	54.3	19	с
+129	6	15	17	252	90.4	90.5	17	н
+130	6	16	9	137	lost	lost	??	?
+131	6	17	7	109	48.4	48.5	22	в
+132	6	18	10	151	lost	lost	??	?
+133	7	0	3	50	25.1	25.2	67	_
+134	7	1	16	238	85.1	85.2	63	п
+135	7	2	4	65	31.1	31.2	15	о
+136	7	3	5	80	37.1	37.2	19	с
+137	7	4	14	209	73.3	73.4	02	л
+138	7	5	2	35	19.1	19.2	20	о
+139	7	6	18	267	96.4	96.5	22	в
+140	7	7	11	166	56.2	56.3	12	а
+141	7	8	6	95	43.1	43.2	31	м
+142	7	9	0	7	6.3	6.4	02	л
+143	7	10	13	195	67.5	68.1	09	и
+144	7	11	15	224	79.3	79.4	11	т
+145	7	12	12	181	62.2	62.3	22	в
+146	7	13	1	21	13.3	13.4	16	и
+147	7	14	8	124	54.4	54.5	60	_
+148	7	15	17	253	91.1	91.2	15	о
+149	7	16	9	138	lost	lost	??	?
+150	7	17	7	110	49.1	49.2	28	а
+151	7	18	10	152	lost	lost	??	?
+152	8	0	3	51	25.3	25.4	32	у
+153	8	1	16	239	85.3	85.4	63	п
+154	8	2	4	66	31.3	31.4	69	ц
+155	8	3	5	81	37.3	37.4	07	ы
+156	8	4	14	210	73.5	74.1	19	с
+157	8	5	2	36	19.3	19.4	09	и
+158	8	6	18	268	97.1	97.2	02	л
+159	8	7	11	167	56.4	56.5	75	ь
+160	8	8	6	96	43.3	43.4	04	н
+161	8	9	0	8	7.1	7.2	15	о
+162	8	10	13	196	68.2	68.3	17	н
+163	8	11	15	225	79.5	80.1	12	а
+164	8	12	12	182	62.4	62.5	63	п
+165	8	13	1	22	13.5	14.1	09	и
+166	8	14	8	125	lost	lost	??	?
+167	8	15	17	254	91.3	91.4	28	а
+168	8	16	9	139	lost	lost	??	?
+169	8	17	7	111	49.3	49.4	11	т
+170	8	18	10	153	lost	lost	??	?
+171	9	0	3	52	25.5	26.1	12	а
+172	9	1	16	240	85.5	86.1	17	н
+173	9	2	4	67	31.5	32.1	15	о
+174	9	3	5	82	37.5	38.1	05	р
+175	9	4	14	211	74.2	74.3	63	п
+176	9	5	2	37	19.5	20.1	27	р
+177	9	6	18	269	97.3	97.4	28	а
+178	9	7	11	168	57.1	57.2	67	_
+179	9	8	6	97	43.5	44.1	02	л
+180	9	9	0	9	7.3	7.4	32	у
+181	9	10	13	197	68.4	68.5	87	ч
+182	9	11	15	226	80.2	80.3	45	ш
+183	9	12	12	183	63.1	63.2	14	е
+184	9	13	1	23	14.2	14.3	22	в
+185	9	14	8	126	lost	lost	??	?
+186	9	15	17	255	91.5	92.1	19	с
+187	9	16	9	140	lost	lost	??	?
+188	9	17	7	112	49.5	50.1	09	и
+189	9	18	10	154	lost	lost	??	?
+190	10	0	3	53	26.2	26.3	21	е
+191	10	1	16	241	86.2	86.3	05	р
+192	10	2	4	68	32.2	32.3	14	е
+193	10	3	5	83	38.2	38.3	03	г
+194	10	4	14	212	74.4	74.5	15	о
+195	10	5	2	38	20.2	20.3	22	в
+196	10	6	18	270	97.5	98.1	20	о
+197	10	7	11	169	57.3	57.4	27	р
+198	10	8	6	98	44.2	44.3	07	ы
+199	10	9	0	10	8.1	8.2	22	в
+200	10	10	13	198	69.1	69.2	19	с
+201	10	11	15	227	80.4	80.5	11	т
+202	10	12	12	184	63.3	63.4	15	о
+203	10	13	1	24	14.4	14.5	08	к
+204	10	14	8	127	lost	lost	??	?
+205	10	15	17	256	92.2	92.3	20	о
+206	10	16	9	141	lost	lost	??	?
+207	10	17	7	113	50.2	50.3	75	ь
+208	10	18	10	155	lost	lost	??	?
+209	11	0	3	54	26.4	26.5	14	е
+210	11	1	16	242	86.4	86.5	87	ч
+211	11	2	4	69	32.4	32.5	14	е
+212	11	3	5	84	38.4	38.5	31	м
+213	11	4	14	213	75.1	75.2	21	е
+214	11	5	2	39	20.4	20.5	97	з
+215	11	6	18	271	98.2	98.3	00	д
+216	11	7	11	170	57.5	58.1	09	и
+217	11	8	6	99	44.4	44.5	11	т
+218	11	9	0	11	8.3	8.4	75	ь
+219	11	10	13	199	69.3	69.4	22	в
+220	11	11	15	228	81.1	81.2	04	н
+221	11	12	12	185	63.5	64.1	15	о
+222	11	13	1	25	15.1	15.2	05	р
+223	11	14	8	128	lost	lost	??	?
+224	11	15	17	257	92.4	92.5	21	е
+225	11	16	9	142	lost	lost	??	?
+226	11	17	7	114	50.4	50.5	16	и
+227	11	18	10	156	lost	lost	??	?
+228	12	0	3	55	27.1	27.2	16	и
+229	12	1	16	243	87.1	87.2	02	л
+230	12	2	4	70	33.1	33.2	32	у
+231	12	3	5	85	39.1	39.2	87	ч
+232	12	4	14	214	75.3	75.4	43	_
+233	12	5	2	40	21.1	21.2	14	е
+234	12	6	18	272	98.4	98.5	09	и
+235	12	7	11	171	58.2	58.3	97	з
+236	12	8	6	100	45.1	45.2	06	б
+237	12	9	0	12	9.1	9.2	14	е
+238	12	10	13	200	69.5	70.1	89	ж
+239	12	11	15	229	81.3	81.4	28	а
+240	12	12	12	186	64.2	64.3	11	т
+241	12	13	1	26	15.3	15.4	75	ь
+242	12	14	8	129	lost	lost	??	?
+243	12	15	17	258	93.1	93.2	09	и
+244	12	16	9	143	lost	lost	??	?
+245	12	17	7	115	51.1	51.2	08	к
+246	12	18	10	157	lost	lost	??	?
+247	13	0	3	56	27.3	27.4	08	к
+248	13	1	16	244	87.3	87.4	15	о
+249	13	2	4	71	33.3	33.4	04	н
+250	13	3	5	86	39.3	39.4	25	ф
+251	13	4	14	215	75.5	76.1	52	_
+252	13	5	2	41	21.3	21.4	97	з
+253	13	6	18	273	end?	end?	??	?
+254	13	7	11	172	58.4	58.5	20	о
+255	13	8	6	101	45.3	45.4	03	г
+256	13	9	0	13	9.3	9.4	33	_
+257	13	10	13	201	70.2	70.3	15	о
+258	13	11	15	230	81.5	82.1	11	т
+259	13	12	12	187	64.4	64.5	14	е
+260	13	13	1	27	15.5	16.1	97	з
+261	13	14	8	130	lost	lost	??	?
+262	13	15	17	259	93.3	93.4	12	а
+263	13	16	9	144	lost	lost	??	?
+264	13	17	7	116	51.3	51.4	97	з
+265	13	18	10	158	lost	lost	??	?
+266	14	0	3	57	27.5	28.1	05	р
+267	14	1	16	245	87.5	88.1	09	и
+268	14	2	4	72	33.5	34.1	19	с
+269	14	3	5	87	39.5	40.1	11	т
+270	14	4	14	216	76.2	76.3	16	и
+271	14	5	2	42	21.5	22.1	12	а
+272	14	6	18	274	end?	end?	??	?
+273	14	7	11	173	59.1	59.2	09	и
+274	14	8	6	102	45.5	46.1	16	и</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sirius1921/S25/ru.txt">ru.txt</a></p><pre translate="no">⟨21 марта 1921 г. Из Москвы в Стокгольм. Керженцеву, советская делегация. № 25. SIRIUS.⟩
+
+[?Имеете] [ли] копии [проекта] [?Литвинова], [представленного] [им] [норвежскому] [правительству] в [его] [бытность] в [?Христиании]? [?Он] вам необходим для [переговоров] на этой [основе].
+
+По словам [?Литвинова], [?купцы] сильно [напирают] [на] [?норпра].
+
+Лучше [вести] [переговоры] в [?Стокгольме], чем ездить в [?Норвегию], и [лучше] избежать [?риска] [конфузного] [отъезда] [из] [?Христиании].
+
+⟨20 марта 1921 г. № 305/C или 505/C. Чичерин.⟩</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sirius1921/S25/en.txt">en.txt</a></p><pre translate="no">⟨21 March 1921. From Moscow to Stockholm. To Kerzhentsev, Soviet delegation. No. 25. SIRIUS.⟩
+
+[Do] [you have] copies of [Litvinov’s] [draft], [submitted] [by him] to the [Norwegian] [government] during [his] [stay] in [Christiania]? You need [it] for [negotiations] on this [basis].
+
+According to [Litvinov], [merchants] are [pressing] hard [on] [the Norwegian government?].
+
+It is better [to conduct] [negotiations] in [Stockholm] than to travel to [Norway], and [better] to avoid [the risk] of [an embarrassing] [departure] [from] [Christiania].
+
+⟨20 March 1921. No. 305/C or 505/C. Chicherin.⟩</pre></details>
+<p class="ftext">Key: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sirius1921/key.tsv">key.tsv</a>, <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sirius1921/orders.json">orders.json</a></p>
+<!-- texts:end -->
+<!-- replay:start -->
+<figure class="sreplay" data-src="steps/sirius1921.json"></figure>
+<!-- replay:end -->
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>CAW-WBH, I.301.8.655/4, PDF pp. 79&ndash;81, through the Internet Archive.</li>
+<li><a href="https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-041/M316-041-0543.jpg">US National Archives, M316-041-0543</a>.</li>
+<li>Catalogue items <a href="https://cyphersolver.com/solve/7098.html">7098</a> and <a href="https://cyphersolver.com/solve/669.html">669</a>.</li>
+<li><em>Dokumenty vneshnei politiki SSSR</em>: volumes II&ndash;VI searched for the texts, III&ndash;V used for scoring, VI for validation; comparisons against <a href="https://dvp.sssr.su/III.pdf#page=595">DVP III</a> and <a href="https://dvp.sssr.su/IV.pdf#page=51">DVP IV</a>.</li>
+<li>Contributed by Craig Vander Galien. OpenAI Codex recovered the table and orders and prepared the readings, translations and replay; Google Gemini transcribed the scans blind and checked the key and readings. Daniel Bourdeau distinguished the two Stockholm intercepts.</li>
+</ul>
+<p class="muted">Transcriptions, table, orders, tests and replay: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/sirius1921">targets/sirius1921</a>.</p>
+<!-- cite:start -->
+<details class="cite" id="cite"><summary>Cite this page</summary>
+<p class="citetext">Craig Vander Galien, “Chicherin to Kerzhentsev: two SIRIUS radiograms, March 1921”, Cyphersolver, posted 15 December 2026, repository commit 71a00c1cf6, https://cyphersolver.com/sirius1921.html.</p>
+<p class="citebtns"><button type="button" data-copy="Craig Vander Galien, “Chicherin to Kerzhentsev: two SIRIUS radiograms, March 1921”, Cyphersolver, posted 15 December 2026, repository commit 71a00c1cf6, https://cyphersolver.com/sirius1921.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-sirius1921,
+  author = {Craig Vander Galien},
+  title = {Chicherin to Kerzhentsev: two SIRIUS radiograms, March 1921},
+  year = {2026},
+  howpublished = {Cyphersolver},
+  note = {posted 15 December 2026, repository commit 71a00c1cf6},
+  url = {https://cyphersolver.com/sirius1921.html}
+}">Copy BibTeX</button></p>
+</details>
+<!-- cite:end -->
+</main>
+<footer><div class="in">
+  <span>Daniel Bourdeau, September 2026 &middot; Text released under CC BY 4.0 &middot; US National Archives, RG 59 861.00 (M316); Central Military Archive (CAW-WBH), Warsaw.</span>
+  <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="sevastopol1921no53.html" rel="prev">&larr; Sevastopol radiogram no. 53 21 Feb 1921</a><a href="alifuad1921.html" rel="next">Ali Fuad to Ankara 1921 March 1921 &rarr;</a><a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=verification.yml&amp;title=Verification%3A+sirius1921&amp;page=https%3A%2F%2Fcyphersolver.com%2Fsirius1921.html" rel="noopener">Contest or verify this reading &#8599;</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
+</div></footer>
+<script src="cipher-reveal.js?v=2ca93935" defer></script>
+<script src="solve-replay.js?v=5702de86" defer></script>
+<script src="zoom.js?v=5702de86" defer></script>
+<script src="site.js?v=5702de86"></script>
+</body>
+</html>

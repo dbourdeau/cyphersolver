@@ -284,6 +284,36 @@
     "notes": "The one page of the DECODE record. 632 signs by --measure --drop-first, 4 of them not read (`?`). Sign labels are local to each page."
    },
    "read": "not read"
+  },
+  {
+   "id": "R5463",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, Potenze sovrane, Cancelleria segreta, Chiavi e cifrari, cart. 1597, no. 163 (DECODE R5463, image I30503)",
+   "date": "unknown (15th century, Sforza chancery)",
+   "year": "unknown",
+   "country": "Italy",
+   "route": "A cipher teacher (unnamed) -> Messer Zohane Antonio; the lord and the pupil's father are not named",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found. Read here from a key recovered from the ciphertext alone (prabal-rje, second read) with the contributor's context refinements; a line in clear script under the text says 'figure xxiij senza nulle' (23 figures, no nulls)."
+   },
+   "length": {
+    "tokens": 1140,
+    "unit": "symbols",
+    "measured": true,
+    "file": "outside_KubaFracek_2026-12-16/r5463/r5463_reading.tsv"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "prabal-rje's second-read transcription of the DECODE image (R5463_p_signs.txt, 37 rows), compared with the image by the contributor (Jakub Frąckiewicz, one AI-assisted reader, who knew the expected text); 13 single places changed",
+    "image_quality": "poor",
+    "notes": "DECODE copy 1,671 px wide; the full-size image is refused to new accounts. Not checked against the image by this project."
+   },
+   "read": "read"
   }
  ],
  "system": {
@@ -427,11 +457,44 @@
    "kind": "reading",
    "what": "R5464: 14 values of key_refined.txt changed by William L. L. Williams V with Google Gemini (checked here: the gain in dictionary coverage is the same on shuffled tokens, so the evidence is the sentences, not the score); s07, s29, s37, s55 declared mixed and read by context; reading in sentences with translation (r5464_reading.md), replay.py; 621 of 862 words; the 13 small s37 marks split off as a null by size, 72 %.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "transcription",
+   "what": "R5463: prabal-rje's second-read transcription (37 rows, 1,140 cells) and key (23 values) taken as base; the contributor compared all rows with the DECODE image, changed 13 single places (9 by shape, 3 struck out, 1 kept) and read the rest as in the key.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "R5463: three key values set from the Italian context (G094 a to con, G112 and G047 l, e to et) and the reading built in 37 rows with English; the note under the text, 'figure xxiij senza nulle', agrees with 23 values if two dotted variants are merged (counted after reading the note, so not independent).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "what": "R5463: the contributor's script run here on prabal-rje's pinned files (hash-checked): 1,140 cells, 1,135 with a value, 23 values, basis key 1,110 / key change 17 / shape 9 / struck 3 / kept 1; the edition equals the decode row by row. Words counted from the reading text: 251, ten with a context-set sign: 96.0 %, or 92.8 % with the standalone et. DECODE image not checked.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "verification",
+   "what": "Issue #2521 (KubaFracek, with OpenAI Codex, DECODE research access): image check of the 24 places in R5464 where s07 is followed by s15 (the 7 Nov rule of token_rules.py, s07 + s15 = s00 t): in all 24 the two boxes cover one sign, t, including L17.07-08, L45.18-19, L27.19 and L41.09. Caveats: done by eye with the expected reading known, no person checked it; his first image test failed as a control (t also in 70 of 75 other s07 + neighbour joins), the second test was designed after it on the same signs, so 24/24 against 1/75 is not an independent error rate. L41.06 (s07 + s29, proposed t) and fin tanto at L45 are proposals, not applied. Counts and key unchanged; the images were not re-checked here.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "control",
+   "what": "R5464 recount with docs/_replay.py sforza1597 (claims review of the rewritten page): 862 words counted, 488 exact, 14 declared polyphony, 49 marked, 58 silent, 13 dropped, 240 unread, 5 added by the reading (outside the 862). Read count 622 of 862 (72 %); the earlier 621 had subtracted the proposed [?ad], which is one of the 5 added words and not among the 862. Key and reading unchanged.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "method": "key recovered from ciphertext-only",
-  "method_basis": "R5464 (no. 164) read in part from a key recovered from the ciphertext alone (the project's CTTS solve of 7 Nov 2026, 14 values changed by William L. L. Williams V with Google Gemini, four clusters read as mixed): 621 of 862 words of the reading, 72 %; the count includes 71 words whose reading differs from the key output with no marker (replay alignment slips on an unspaced text, not checked word by word): exact key output is 56.6 %, exact or marked 62.3 %. The other letters of the box are not read.",
+  "method_basis": "R5464 (no. 164) read in part from a key recovered from the ciphertext alone (the project's CTTS solve of 7 Nov 2026, 14 values changed by William L. L. Williams V with Google Gemini, four clusters read as mixed): 622 of 862 words of the reading, 72 %; the count includes 71 words whose reading differs from the key output with no marker (replay alignment slips on an unspaced text, not checked word by word): exact key output is 56.6 %, exact or marked 62.3 %. The other letters of the box are not read.",
   "contribution": [
    "none"
   ],
@@ -489,7 +552,14 @@
     "records": "R5464 pp. 1-2",
     "method": "key recovered from ciphertext-only",
     "extent": "partial",
-    "basis": "The project's machine transcription (ctts/r5464_best/tokens.txt) and solver key, with 14 values changed (s22 d, s30 l, s39 per, s42 qve, s49 et, s50 et, s56 qve, s15 null ...) the 13 small s37 marks split off as a null (s37x, by mark size), and s07, s29, s37, s55 read as mixed clusters, each other value bracketed in the reading. 621 of 862 words read (72 %), measured by docs/_replay.py: read in part, key corrected by context. Builds on prabal-rje's independent key and decode of R5464 (PR #494, outside_prabal-rje_2026-11-12/r5464/): 46 of 60 values and 2,591 of the 3,191 valued signs agree; new here are the syllable and word signs, two nulls and the word-divided reading and translation (NOTES, 14 Dec 2026). Not checked against the image."
+    "basis": "The project's machine transcription (ctts/r5464_best/tokens.txt) and solver key, with 14 values changed (s22 d, s30 l, s39 per, s42 qve, s49 et, s50 et, s56 qve, s15 null ...) the 13 small s37 marks split off as a null (s37x, by mark size), and s07, s29, s37, s55 read as mixed clusters, each other value bracketed in the reading. 622 of 862 words read (72 %), measured by docs/_replay.py: read in part, key corrected by context. Builds on prabal-rje's independent key and decode of R5464 (PR #494, outside_prabal-rje_2026-11-12/r5464/): 46 of 60 values and 2,591 of the 3,191 valued signs agree; new here are the syllable and word signs, two nulls and the word-divided reading and translation (NOTES, 14 Dec 2026). Not checked against the image."
+   },
+   {
+    "label": "Family F3, catalogue 2410: R5463, read from prabal-rje's second-read key with context refinements (contributed, issue #2533)",
+    "records": "R5463 p. 1",
+    "method": "key recovered from ciphertext-only",
+    "extent": "complete",
+    "basis": "Key (23 values, 21 letters plus con and et) recovered from the ciphertext alone by prabal-rje; second read and three value changes (con, et) and 13 single-place changes by Jakub Frąckiewicz from the Italian context and the DECODE image. 251 words, 241 (96.0 %) without the ten words whose sign value was set from context (92.8 % if the standalone et are also counted). One AI-assisted reader, no blind second transcription; image not checked by this project."
    }
   ],
   "provenance": "mixed",
@@ -529,6 +599,32 @@
     "date": "2026-11-12",
     "note": "R5464: his independent key and decode (PR #494) came first; 46 of 60 values agree with the 13 Dec reading, which builds on them",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/494",
+    "published": true
+   },
+   {
+    "who": "kubafracek",
+    "role": "solution",
+    "date": "2026-12-16",
+    "note": "R5463: word-divided reading and translation, three key values (con, et) and 13 single-place changes on prabal-rje's second-read transcription and key, with Claude; one AI-assisted reader, image not checked here",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2533",
+    "published": true,
+    "covers": "R5463"
+   },
+   {
+    "who": "prabal",
+    "role": "key or decipherment used",
+    "date": "2026-11-19",
+    "note": "R5463: his second-read transcription and key (repository prabal-rje/branicki-1757, commit 8adfb9e) are the base of the reading; first partial reading in PR #494",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/494",
+    "published": true,
+    "covers": "R5463"
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "date": "2026-12-16",
+    "note": "R5464: image check of the 24 s07 + s15 pairs (one sign, t) with OpenAI Codex; expected reading known, no person checked; test designed after a failed first control",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2521",
     "published": true
    }
   ],
@@ -677,6 +773,33 @@
     "cipher_words": 862,
     "holes": 241,
     "state": "read in part"
+   },
+   {
+    "doc": "R5463",
+    "label": "R5463, cart. 1597 no. 163: a cipher teacher to Messer Zohane Antonio (contributed, issue #2533)",
+    "transcription_missing": "prabal-rje's sign rows (R5463_p_signs.txt, repository prabal-rje/branicki-1757, commit 8adfb9ea0159dda5f4910bb3876f976a57e7a63f) are not copied: the repository has no licence file. The per-cell values are in the reading table.",
+    "decryption": [
+     "outside_KubaFracek_2026-12-16/r5463/r5463_reading.tsv"
+    ],
+    "reading": [
+     "outside_KubaFracek_2026-12-16/r5463/sforza_r5463.md"
+    ],
+    "translation": [
+     "outside_KubaFracek_2026-12-16/r5463/sforza_r5463.md"
+    ],
+    "language": "it",
+    "state": "read",
+    "summary": "A cipher teacher promises Messer Zohane Antonio to teach him the craft, sends an easy cipher to solve and asks for the reply in the same one; he says that in thirty years in the craft he has never seen a rule for solving, but has heard that Zohane Antonio da Pavia has some in writing.",
+    "cipher_words": 251,
+    "holes": 10,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2533 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-17",
+     "note": "R5463: 37 rows of continuous 15th-century Italian (teaching letter between cipher masters); cells join to the stated reading; one letter supplied ([p]er); transcription not checked against the DECODE image by this review."
+    }
    }
   ]
  }
