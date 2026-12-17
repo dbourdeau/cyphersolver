@@ -59,9 +59,12 @@ Seven boxed places on crops of the scan, shown to reader 1 (William L. L. Willia
 
 ## Escalation
 
-- Siblings: other HCPortal cards of the same series (same sender, same dot system) not yet searched; a sibling could carry the sender and the opening word. Blocker: needs the series photographed or listed.
-- Known keys: the dot-and-bar system was matched against the hcsolve partial key only (completed here); no printed key for it is known.
-- Print: no printed solution of this card was found (PRIOR_ART.md).
+- [n/a] siblings - no sibling card is known; other HCPortal cards of the series not yet searched (needs the series listed).
+- [x] clear-pages - the clear P.M. in row 5 and the postmark checked; no clear page or postscript exists.
+- [x] known-keys - the hcsolve hcp-1487 partial key (Pavuk, 30 Oct 2026) was the starting point and was completed here.
+- [x] print - no printed solution of this card found (PRIOR_ART.md).
+- [x] key-rebuild - the partial key was extended from the sense (Greycourt fixed y and u), then tested against 10,000 random keys (control.py).
+- [x] retry - every unread group retried with the extended key; the one hole (dis[appo]int) stays under the postmark.
 
 ## Transcription doubts
 
