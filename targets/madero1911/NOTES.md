@@ -1,10 +1,10 @@
-# madero1911 - Madero-era telegrams of May-July 1911 in the key sheets of CMXV.16.1557.1 (catalogue 7102, 7103; 7104, 7107, 7108)
+# madero1911 - Madero-era telegrams of May-July 1911 in the key sheets of CMXV.16.1557.1 (catalogue 7102, 7103; 7104, 7107, 7108; 4442)
 
 Status: in progress (round-32 review, 9 Dec 2026). 32 read of 43 total cipher words (7102: 5 of 5; 7103: 27 of 38, sheet 1 10 of 17 after its image check of 14 Dec 2026, 8 of 17 before; sheet 2 17 of 21). The
 pre-registered measure on the contributor's lot FAILED and the pieces were chosen after it; on 14 Dec 2026 the contributor
 checked the faulty letters of 7103 on the image (section "Image check of 7103" below); its second sheet was transcribed, measured (pre-registered, not validated: too short) and read on 14 Dec 2026 (section "Sheet 2 of 7103" below).
 13 Dec 2026: a second contributor folder (`contributor_yoon_7104_7107_7108`, issue #2196) adds 7107 (read, five letters
-supplied) and partial readings of 7104 and 7108 with sheet v19; see its section below. The whole target stays in progress.
+supplied) and partial readings of 7104 and 7108 with sheet v19; see its section below. The whole target stays in progress. 17 Dec 2026: the printed excerpt of catalogue 4442 (Sirión Sarabia to Madero, 8 Oct 1911, issue #2530) is read in the v19 sheet by the short-text floor (section "Catalogue 4442" below), outside these counts.
 
 Contributed by Brice Dudout (PR #1654, 9 Dec 2026), with AI agents (Claude Opus for two transcription passes, Claude Sonnet
 for arbitration, protocol, measure and reading). No human palaeographer checked the transcriptions.
@@ -127,6 +127,30 @@ Dudout read the four word-bearing letters on his capture (blind form, 2 of 2 con
 TOCS and the single m of TMPRTINSHMTOCI are confirmed; the letter of TRYCHD cannot be decided on the image (e, c or o)
 and is left as typed, so gobernador stays probable. No letter and no word change: 17 of 21 sure.
 
+## Catalogue 4442: an excerpt of the Sirión Sarabia letter of 8 Oct 1911 (issue #2530, 16 Dec 2026)
+
+William L. L. Williams V (GitHub willwilliams111; Google Gemini found the match, Claude checked) matched the Bonilla Gobernadores sheet (v19) to
+the five cipher groups that Roberto Narváez prints from a letter of Antonio Sirión Sarabia to Madero, Parras, 8 Oct 1911 (FHFM
+folio 19930; Narváez 2011, p. 27 n. 3). Folder `contributor_williams_4442/` (transcription of the printed excerpt, decryption,
+`decode.py`, reading, translation). One key, one target: it belongs with the v19 documents; its sibling 4443 (another system) is in
+`../mccarty1911/williams_4443/`.
+
+- **What was checked here** (PR review of #2530, 17 Dec 2026): the Narváez article (Documenta & Instrumenta 9, 2011) opened, text layer, pp. 27-28:
+  the excerpt and the folio match the issue. The contributor's snippet was run against `key_v19_bonilla_gobernadores.tsv`
+  (`python targets/madero1911/contributor_williams_4442/decode.py` from the repository root): HRFMTI TLKMFA PRTISOPR OTOHRFM PMFMHAPO
+  give tro pas conc ?ntr arse, all 17 complete pairs decode (the chance of 17 pairs falling inside the sheet's 9 x 9 letters is
+  about 1e-15), the bare O gives no pair. The Clave G.A. card on the same groups gives question marks only, and v19 on 4443
+  likewise: the two letters use different systems, as Narváez says.
+- **Reading**: "Suplícote telegrafiarme motivo Emilio ordena, (Clave Adrian) **tropas** esta **conc[?e]ntrarse**": 2 cipher words, 1 hole
+  (the letter before ntr; only e makes a word). Read by the README short-text floor (under 40 words, at most 2 holes), outside the
+  count of the lot above. "esta" is clear text between the groups and is not glossed. The excerpt is 35 cipher letters of a letter we do not have.
+- **Outcome method**: read after matching with key from external sources (a sheet filed elsewhere, matched to these letters); the contributor agrees.
+- **What is not shown**: that v19 is the "Clave Adrian" of the clear text rests on the decode alone, the card does not carry the name Adrian.
+  The Fondo Histórico Francisco I. Madero originals are not online (needs-physical-access); the full letter stays unread.
+- **Prior art**: none found by the contributor or at the review (Narváez prints no decipherment; the catalogue lists no exact decipherment).
+- **Credits**: willwilliams111 (the match); Youngwoo Yoon (v19 transcription, #2196) and Brice Dudout (identified v19, #1654) for the sheet;
+  Narváez as the source of the excerpt.
+
 ## Remaining gaps
 
 - 7103: four faulty pairs left after the image check (elecciones, ejecutivo, tres, legal), the missing letter of expedirase, iniciativa (the sheet gives o) - blocker: workable; the letters are as typed on the image, so only another
@@ -142,6 +166,7 @@ and is left as typed, so gobernador stays probable. No letter and no word change
 - 7107: the five supplied letters and the o/e shapes against the image - blocker: workable; open Ms.M/2509 on the UNAM
   viewer (system 000041911)
 - the ninth column heading of sheet v19 (a loop, read as e) - blocker: workable; the sheet's other uses in the CMXV file
+- 4442: the rest of the letter of 8 Oct 1911 (FHFM folio 19930) and the link of v19 to the name "Clave Adrian" - blocker: needs-physical-access; the Fondo Histórico Francisco I. Madero originals are not online, the card does not carry the name
 
 ## Escalation
 
@@ -171,6 +196,8 @@ Recorded 14 Dec 2026 from the repo and one web search; no image was opened by th
 
 7104, 7107, 7108 (13 Dec 2026): reading, o/e split, relay and 4 July checks and the table-order test by Youngwoo Yoon
 (issue #2196, with OpenAI ChatGPT/Codex); the Bonilla Gobernadores sheet identified and first tried by Brice Dudout.
+
+4442 (16 Dec 2026): the match of sheet v19 to the excerpt of the letter of 8 Oct 1911 by William L. L. Williams V (issue #2530; Google Gemini and Claude as disclosed); the excerpt is printed in Narváez 2011.
 
 Key sheet: the archive's (CMXV.16.1557.1); sheet transcription by Brice Dudout (12 Nov 2026), earlier used in
 `mccarty1911` (v12) and `dallas1911` (v04); catalogue entries 7102-7108 by Daniel Bourdeau.
