@@ -82,7 +82,7 @@
    "OpenITI al-Jahiz, Rasail (ar-jahiz)"
   ],
   "first_date": "2026-12-12",
-  "last_date": "2026-12-14"
+  "last_date": "2026-12-15"
  },
  "solution": [
   {
@@ -144,6 +144,15 @@
     "other"
    ],
    "what": "The blotted last digit of D20 (4918?) read as 2 on the Exeter PDF p. 12, proposed by Gemini and checked blind by one human reader against a clear 2 and a clear 3 from the same page (williams_blindcheck_20261214/; both digit controls correct). 4918? -> 49182, ?6 -> 26 = د (existing key value), حوا[د]ث -> حوادث; 62/65. Replay and evidence.py rerun.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Second reader, nine options, H = 2, controls 3/3 (williams_blindcheck_20261215/). The reader, an unnamed family member of the author, was shown the boxed D20 digit with nine lettered examples (one clear 1-9 each, cut from line D2 of the same page, shuffled letters) plus None and Can't tell. Both readers were arranged by the author; the sheet was prepared with Claude.",
    "result": "worked"
   }
  ],
@@ -207,7 +216,7 @@
     "who": "williamsv",
     "role": "verification",
     "date": "2026-12-14",
-    "note": "William L. L. Williams V (with Google Gemini and Claude): blotted digit of D20 read as 2 in a human blind check with controls (one reader); 61/65 -> 62/65."
+    "note": "William L. L. Williams V (with Google Gemini and Claude): blotted digit of D20 read as 2 in human blind checks with controls (two readers; the second, an unnamed family member of the author, chose among nine options on 15 Dec 2026); 61/65 -> 62/65."
    }
   ],
   "key_file": "KEY.tsv",
