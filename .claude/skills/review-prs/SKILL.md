@@ -323,3 +323,8 @@ xargs -n1 git update-ref -d`). Add any new lesson to the list below and to the `
 - New folders holding hashed files (`*.sha256`) need `python tools/frozen_attributes.py --write` before the integration PR, or `gate` fails on the .gitattributes block.
 - Intake drafts for issues (`comments/I<N>.md`) are posted at landing, not earlier: when GitHub auto-closes the `Closes #N` issues, post the draft plus the landing line on each.
 - `decode_updates/queue.json` is written with indent=1; SOLVED_RANKING edits from agents must match on the row text after the rank, which moves when other rows go in.
+- `docs/_page_sources.json` holds the page review records (`--reviewed`), not just build output: never `git checkout` it after a build or before a commit. Reverting it silently drops every review recorded in the round, and the pages then report "no review record".
+- Brice's (bdudout) threads, when Daniel says "review and apply passing ones": reviewers write exact old/new edit files per issue (`wu/B<N>.json`), and his PRs get maintainer fixes pushed to his branches, then land through the guarded lander like any other.
+- A write-up agent's ledger anchors go stale when several agents anchor on the same last SOLVED_CATALOGUE row: have them use number NEXT and let one applier append rows in order.
+- Frozen folders (a hashed NOTES.md): put a contributor's new notes in a separate file (`NOTES_<issue>.md`), never in the hashed file.
+- Before calling a contributor thread stale, check that its last comment before ours does not already answer our question (round 12: #1650 had answered at 02:22, ours was at 16:08).

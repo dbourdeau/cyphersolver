@@ -10,8 +10,7 @@
    "date": "1916-05",
    "year": 1916,
    "country": "Mexico",
-   "route": "Andrés G. García (consulate, El Paso) → Cándido Aguilar, Secretary of Foreign Relations",
-   "language": "Spanish",
+   "route": "Andrés G. García (consulate, El Paso) → Cándido Aguilar, Secretary of Foreign Relations",   "language": "Spanish",
    "pages": 1,
    "cleartext_in_document": "interspersed",
    "plaintext": {
@@ -30,7 +29,7 @@
    "transcription": {
     "by": "llm from images",
     "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/504/download#page=38",
-    "notes": "Transcribed from the UNM facsimile with AI tools under akmathes's direction (PR #1893); the other passes are in witnesses/5756.md. No person has compared it with the scan; not reopened in the integration of 17 Dec 2026.",
+    "notes": "Transcribed from the UNM facsimile with AI tools under akmathes's direction (PR #1893); the other passes are in witnesses/5756.md. Compared with the scan p. 38 in the maintainers' review of PR #1893 (an AI agent, 11 Dec 2026: matches); no person has compared it; not reopened in the integration of 17 Dec 2026.",
     "image_quality": "fair"
    }
   }
@@ -119,7 +118,19 @@
    "what": "Reading review of 5756 by an AI agent for the maintainers: each reading and translation read as sentences and graded B (coherent, raw literal normalised); scans not opened.",
    "result": "worked"
   },
-  {"date": "2026-12-17", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 63 tokens, 17 types, es-modern order 4: reading -2.104 per letter; Verdict: too short.", "result": "partial"}
+  {"date": "2026-12-17", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 63 tokens, 17 types, es-modern order 4: reading -2.104 per letter; Verdict: too short.", "result": "partial"},
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "what": "Escalation re-run before the write-up (round 12): catalogue.json and research/leads.json searched for other El Paso consular telegrams of 1915-1917 and for this key; none found. Nothing in the cipher is unread; class read (9 of 9 cipher words). Written up as docs/garcia1916.html.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "what": "Recorded from the maintainers' review of PR #1893 (dbourdeau, 11 Dec 2026, written with an AI agent): the UNM scan p. 38 was compared with the transcription of 5756 and found to match, and 5756 decodes to Columbus and the contributor's reading. Not a person's check. Found by the claims review of 17 Dec; also, the catalogue entry calls the day faint in the header where NOTES has it blank.",
+   "result": "worked"
+  }
  ],
  "outcome": {"validation": {"date": "2026-12-17", "model": "es-modern", "file": "validation.tsv", "tokens": 63, "types": 17, "tokens_per_type": 3.71, "score": -2.104, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -2.104; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
   "class": "read",
@@ -160,7 +171,7 @@
     "translation": "translation_5756.md",
     "cipher_markup": "⟦⟧",
     "summary": "Reports that fifty trucks carrying supplies and heavy artillery passed through Columbus.",
-    "note": "All nine cipher words are mechanically recoverable after word division and accenting. The source signature gives Andrés G. García and the day field is blank. Counted by counts.py.",
+    "note": "All nine cipher words are mechanically recoverable after word division and accenting. The source signature gives Andrés G. García and the day field is blank (the catalogue entry: faint in the header). Counted by counts.py.",
     "cipher_words": 9,
     "holes": 0,
     "read_share": 1.0,

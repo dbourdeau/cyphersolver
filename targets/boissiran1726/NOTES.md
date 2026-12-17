@@ -32,7 +32,7 @@ The lexicon (`LEXIQUE-FR-EARLY.txt`, 49,486 forms) is ours and not committed; `m
 Rule: sure = the key gives the word from the transcription as it stands (choosing within each digit's set is the reading), or with a digit settled on the image by a blind sign plate with all controls right; probable `{x}` = one or two digits differ from the transcription, or a reading by sense not yet checked by a reader; supplied `[x]`; unread `‹…›` (`‹… n›` = n words).
 | Doc | Words | Sure | Probable | Supplied | Unread | Sure share |
 |---|---|---|---|---|---|---|
-| A | 487 | 425 | 32 | 2 | 28 | 0.873 |
+| A | 487 | 422 | 35 | 2 | 28 | 0.867 |
 | B | 256 | 224 | 18 | 2 | 12 | 0.875 |
 Read in part. On three portions of letter A over 300 characters, the share read by sense (sure + probable + supplied) is 0.991, 0.960 and 0.975; on the whole letter 0.943. Letter B, after the blind sign plate of 27 Nov 2026 (`blind/planche-2711/ANSWERS.md`: 3/3 controls, 4 digits settled on the image, croire, liure, quinse, iours) and five readings by sense kept probable (auiourdhuy, croiois, a dix sols, a toy, touiour): 0.953 by sense on the whole letter (244/256).
 
@@ -43,6 +43,16 @@ for byte, 3/3 controls (`blind/planche-2711/ANSWERS.md`). Letter B counts:
 - the plate alone (4 digits settled: croire, liure, quinse, iours; p2.06 [8/3] answered 8, no word): 254 / 228 / 5 / 3 / 18 (0.898 sure);
 - with the five readings by sense kept probable, no digit changed: 256 / 228 / 13 / 3 / 12 (0.891 sure, 0.953 by sense).
 - recount of 3 Dec 2026 (maintainer's review of PR #1006: words counted sure that the digits do not give): 256 / 224 / 18 / 2 / 12 (0.875 sure, 0.953 by sense); letter A 487 / 425 / 32 / 2 / 28 (0.873 sure); the cipher's spelling kept in A (visite, voit, grase, j'attent). Details in the readings' count lines.
+- recount of 16 Dec 2026 (Brice Dudout, issue #2514; per group, by script): three sure words of A do not meet the
+  definition "the key gives the word from the transcription as it stands" and become probable: p1.23 `06` "a" (the
+  digits give au/ac, not a) and p2.16 `06 685` "a cause" (5 digits for 6 letters, so neither word is given as
+  transcribed). Same rule as the 3 Dec recount. A 487 / 422 / 35 / 2 / 28 (0.867 sure); A and B together 646 of 743 =
+  0.869 (was 649 = 0.873); sure + probable unchanged at 699 of 743 (0.941). Lead, not counted: p1.23 `06 59675`
+  could be "au logis" if the last 5 is an 8; needs the image. By cipher group the denominator would be 727 (A 479,
+  B 248; 10 groups in A and 6 in B carry two words, two readings span two groups, two unread holes in B have no
+  group): 634 of 727 = 0.872 sure; not adopted, the count stays by words. No word gained; nothing here is a
+  measurement. Per-group table and script: the contributor's RECOMPTE-par-groupe.tsv and recompte_par_groupe.py
+  (local, on request).
 
 ## Content and context
 - **A** (26 May 1726, to M. de Boissiran, address « [conseiller ?] à la table royalle, à Saintes »; what the « table royale » of Saintes was is not known to us). The writer, who signs « votre très humble servante Poussard », denounces a woman she does not name, « hipocrite », « une femme si dangereuse », who repeats outside what happens in the house (« le logis »), went « dimanche dernier » to speak to two gentlemen, and boasts of her power over Boissiran's mind; the writer keeps to her room, speaks of « mes pauure enfans » and writes « je {j'abandonneray} jamais mon sang » (verb probable). Then estate business: the metayer wants the terms of the metairie and whether to mow the meadows, two calves; « {Son} pere », recently dead (probably the metayer's father), had stood « {caution} » for a miller who set fire to a mill, a loss of 2,000 livres.

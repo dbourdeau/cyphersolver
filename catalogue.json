@@ -14797,7 +14797,7 @@
    "shelfmark": "BayHStA, Gesandtschaft Wien 1703",
    "folio_note": "60 images online via the Bayerisches Hauptstaatsarchiv METS (fdd8df97-33ea-4dfe-9324-d5bbad3a2f04); cipher sheets from image 7 to about 59, covering notes in French",
    "cls": "C",
-   "status": "Finding aid as quoted; how the Bavarian legation got them is not stated. Digitised: images in the Archivportal-D/DDB viewer.",
+   "status": "Finding aid as quoted; how the Bavarian legation got them is not stated. Digitised: images in the Archivportal-D/DDB viewer. Narrowed 17 Dec 2026: the telegrams in Code 2 (the tail of T19, 29 Apr 1861, and T20–T31, 1 Apr – 16 Aug 1862, images 42–59) were read in part, 246 of 317 cipher words, with a shifted 27 × 10 syllabary recovered from the ciphertext alone (Craig Vander Galien, PR #2326; write-up sicilies1862). The telegrams in the file's other systems (Codes 1 and 3) are untouched and stay open here.",
    "why": "Bourbon exile diplomacy after the fall of Gaeta; the cipher belongs to the Two Sicilies court, the file is the Bavarian legation's.",
    "importance": 3,
    "solvability": 3,
@@ -43386,15 +43386,15 @@
    "year": 1890,
    "date": "Nov 1885 - Jul 1909",
    "title": "Porfirio Díaz (and his secretary Rafael Chousal) → Gen. Bernardo Reyes: about 45 cipher telegrams the catalogue marks \"sin traducción\"",
-   "correspondents": "President Porfirio Díaz; Rafael Chousal; Ignacio M. Escudero; Felipe Berriozábal; Blas Escontría; J. Y. Limantour → Gen. Bernardo Reyes (Monterrey)",
+   "correspondents": "President Porfirio Díaz; Rafael Chousal; Ignacio M. Escudero; J. Y. Limantour → Gen. Bernardo Reyes (Monterrey)",
    "place": "Mexico City (one from Cuernavaca, one from San Luis Potosí)",
    "language": "Spanish",
    "region": "Americas",
    "period": "1801-1900",
-   "shelfmark": "CEHM-Carso, Fondo DLI (Archivo del General Bernardo Reyes), e.g. DLI.2.397.1 (26 Nov 1885), DLI.4.771.1 (17 Jul 1886), DLI.5.907.1-5.950.1 (eight, Oct 1886), DLI.10.1881.1, 10.1904.1, 10.1945.1 (1889), DLI.11.2057.1, DLI.12.2279.1-2399.1 (six, Jun-Jul 1890), DLI.13.2446.1-2466.1 (1890), DLI.14.2648.1 (1891), DLI.15.2807.1, 15.2821.1 (1891), DLI.19.3627.1 (1893), DLI.24.4649.1 (1895), DLI.25.4925.1 (Berriozábal 1896), DLI.26.5126.1 (1897), DLI.27.5326.1, 28.5406.1, 28.5445.1 (1898), DLI.29.5621.1 (1899), DLI.31.6043.1-6066.1 (Escudero 1891-92), DLI.34.6603.1 (1901), DLI.34.6727.1 (Escontría 1902), DLI.35.6948.1, 35.6966.1 (1904), DLI.39.7706.1, 39.7720.1 (Jul 1909)",
+   "shelfmark": "CEHM-Carso, Fondo DLI (Archivo del General Bernardo Reyes), e.g. DLI.2.397.1 (26 Nov 1885), DLI.4.771.1 (17 Jul 1886), DLI.5.907.1-5.950.1 (eight, Oct 1886), DLI.10.1881.1, 10.1904.1, 10.1945.1 (1889), DLI.11.2057.1, DLI.12.2279.1-2399.1 (six, Jun-Jul 1890), DLI.13.2446.1-2466.1 (1890), DLI.14.2648.1 (1891), DLI.15.2807.1, 15.2821.1 (1891), DLI.19.3627.1 (1893), DLI.24.4649.1 (1895), DLI.26.5126.1 (1897), DLI.27.5326.1, 28.5445.1 (1898), DLI.29.5621.1 (1899), DLI.31.6043.1-6066.1 (Escudero 1891-92), DLI.35.6948.1, 35.6966.1 (1904), DLI.39.7706.1, 39.7720.1 (Jul 1909)",
    "folio_note": "One telegram each; the catalogue lists 52 untranslated cipher records in fondo DLI (list in cehm_sintraduccion.json), about 2,100 records typed \"telegrama cifrado\" in all, most with summaries",
    "cls": "A",
-   "status": "Nine telegrams of 1886 (DLI.4.771.1, DLI.5.907.1-950.1) worked in targets/diaz1886 (15 Dec 2026): a partial key rebuilt from related telegrams; 950 read, 907 in part, the other seven only in fragments. The rest of the run (about 45 telegrams, 1885-1909) untouched by this table; DLI.2.397.1 (1885) has Houtrouw's pilot only. CEHM records them 'Sin traducción'.",
+   "status": "Nine telegrams of 1886 (DLI.4.771.1, DLI.5.907.1-950.1) worked in targets/diaz1886 (15 Dec 2026): a partial key rebuilt from related telegrams; 950 read, 907 in part, the other seven only in fragments. 17 Dec 2026 (PR #2588, Feng-Yi (Hamilton) Wang, agp1p7): 25 telegrams of 1889-1909 (DLI.10.1881.1 to DLI.39.7720.1) decoded with the same table, 1,234 of 1,495 groups, 1,321 with 61 proposed values; draft readings, strict count 676 of 904 cipher words (a word resting on a proposed value is a hole), no reading review yet, so none is counted as read (targets/diaz1886/agp1p7_extension_1889_1909/). Four telegrams of the run in other tables (DLI.25.4925.1, 28.5406.1, 34.6603.1, 34.6727.1) moved to a separate lead under the one-key rule (research/issue_leads_2026-12-17_diaz1886_altkeys/). The rest of the run (Escudero 1891-92, 1897-1899 and others) untouched; DLI.2.397.1 (1885) has Houtrouw's pilot only. CEHM records them 'Sin traducción'.",
    "why": "Díaz's direct orders to his northern proconsul across 25 years (Coahuila 1885-86, the Garza revolt 1891-92, the Reyes crisis of July 1909); the untranslated ones are exactly those whose content is unknown.",
    "importance": 3,
    "solvability": 4,
@@ -72374,10 +72374,10 @@
   {
    "id": 2395,
    "counted": true,
-   "year": 1521,
-   "date": "Florence, May 1520 or 1521 (733; year not re-read)",
-   "title": "Cardinal Giulio de' Medici (the future Clement VII) to Galeotto de' Medici in Rome, May 1520/21: doc. 733, a letter wholly in a sign cipher, bare (doc. 734, in a different cipher, is read in part and written up)",
-   "correspondents": "Card. Giulio de' Medici, vice-chancellor (large autograph signature \"V. Jul. vicecancell.\"; the same as on doc. 735, Rome 19 July 1523) -> Galeotto de' Medici, Rome",
+   "year": 1522,
+   "date": "Florence, 14 May 1522 (Florentiae xiiij Maii M.D.xxij; date review PR #1577)",
+   "title": "Cardinal Giulio de' Medici (the future Clement VII) to an unnamed correspondent, Florence, 14 May 1522: doc. 733, a letter largely in a sign syllabary, read in part (doc. 734, to Galeotto de' Medici, 15 May 1522, in a different cipher, is targets/medici1521)",
+   "correspondents": "Card. Giulio de' Medici, vice-chancellor (autograph \"V. Jul. vicecancell.\") -> a correspondent the address and the MAP inventory do not name (costì, probably Rome)",
    "place": "Florence",
    "language": "Italian (two sign ciphers)",
    "region": "Italy",
@@ -72421,9 +72421,9 @@
    "score_note": "Scored from the images viewed during the second MAP paging pass, 6 Nov 2026 (research/sweep_2026-11_asf_map_paging_2/)",
    "access_note": "scans public on the ASF MAP site, no login, curl works: /map/ricerca/ricerca-su-filza/?f=<filza>&d=<doc> and IIIF /iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100137/A000NNNN.ptif (about 1272 px max); image id = 132517 + position - 1 for filza CXXXVII",
    "seen": "image",
-   "as_of": "2026-12-13",
-   "open": "Doc. 733 (c. 741r-v): about 43 lines in a different sign cipher, no reading on record.",
-   "known": "Doc. 734 (c. 742r) is now in the repository as targets/medici1521 with a reading: key recovered from the ciphertext alone by Willy Nilsson's research agents (issue #1159, PR #1234, contributed), checked against Brice Dudout's independent transcription (250 of 259 active positions agree), read in part (the Italian text builds sentences about Nicolò Martelli and intercepted letters; one conjectural letter, one unresolved final sign and four struck signs open), written up 4 Dec 2026. Doc. 733 is a different cipher and is not covered by that key. Finding aid research/galeotto_1522 (PR #2099, inventory check only) lists early-1522 dispatch and decipherment pairs from the Otto di Pratica inventory, including 29 March and 1-3 April 1522 pairs to compare with 733; a shared key is untested.",
+   "as_of": "2026-12-17",
+   "open": "Section K across the page turn (17 units) does not construe; 11 tentative and 6 open units (the party signs X and Y among them); losses at the right edge; the recipient; no frozen held-out test (targets/medici733/NOTES.md, Remaining gaps).",
+   "known": "Doc. 733 read in part, open avenues (17 Dec 2026, targets/medici733): key recovered from ciphertext-only by prinz-ai (prinz and GPT-6.3 Astra, issue #2600) on minimumnz's 1,104-position transcription (PRs #1688, #1809, #1827): a syllabary of consonant bases with vowel marks, 162 forms; 351 of 368 word units strong or probable; statistical test pass. The 1522 key sheets R5899 and R5900 are a different system. Doc. 734 is targets/medici1521 (a different cipher, read in part, 4 Dec 2026).",
    "needs_archive_scan": "no",
    "prior_art": "open as far as checked (6 Nov 2026): known.py finds nothing on the filza and document or on the writer; no lead or catalogue entry names the writer; DECODE dumps in the repo have no ASF MAP CXXXVII record except leads 2320/2321; Tomokiyo, Lasry and the printed editions not searched in this run.",
    "ark": "",
@@ -72462,7 +72462,8 @@
     "duplicates": "known.py on \"CXXXVII, docs. 733\", \"Giulio de' Medici\", \"Clement VII\": no catalogue entry, other lead or target.",
     "verdict": "open"
    },
-   "repository": "asf"
+   "repository": "asf",
+   "outcome": "attempted, open: read in part, open avenues; key recovered from ciphertext-only (targets/medici733, 17 Dec 2026)"
   },
   {
    "id": 2399,
@@ -72954,14 +72955,14 @@
    "counted": true,
    "year": 1450,
    "date": "15th century (DECODE gives the placeholder 1450)",
-   "title": "Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1597, sign family I (2 records)",
+   "title": "Sforza chancery letter in cipher, ASMi Carteggio Sforzesco cart. 1597 no. 153 (R5453; narrowed from sign family I)",
    "correspondents": "unknown (Sforza ambassadors and agents → the Duke of Milan, to be identified from addresses)",
    "place": "unknown",
    "language": "Italian",
    "region": "Italy",
    "period": "15th century",
-   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 (Chiavi e cifrari), nos. 153, 162 (DECODE R5453, R5462)",
-   "folio_note": "Sign hand: minim-like letter signs, q, g, n, d, o and bars in R5453; d, o and numerals in R5462. R5453 is a dense page with signs in several lines; R5462 is almost all d and o with numerals.",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 (Chiavi e cifrari), no. 153 (DECODE R5453)",
+   "folio_note": "Sign hand: minim-like letter signs, q, g, n, d, o and bars; a dense page with signs in several lines, no word stops. R5462 (no. 162), filed here until 17 Dec 2026, is a different cipher (targets/r5462).",
    "cls": "A",
    "status": "Split from catalogue 1310 on 6 Nov 2026 (targets/sforza1597/): the 59 cart. 1597 cipher records are not one cipher. Grouped here by sign hand on the full-page DECODE PDFs; the groups are a proxy for keys, not proven keys, and may split further once a key sheet is matched. DECODE: status N/A, no metadata, no decipherment on the leaves.",
    "why": "A large body of unread 15th-century Milanese diplomatic ciphers filed with the keys that should read them.",
@@ -72969,30 +72970,25 @@
    "solvability": 3,
    "difficulty": 3,
    "score_note": "Scored from full-page PDFs of every record in the family, viewed 6 Nov 2026 (targets/sforza1597/)",
-   "verify": "Likely two different keys; confirm and split. Sibling pool: catalogue 1311 (cart. 1598 and 1591).",
+   "verify": "Family I split on 17 Dec 2026 (review of issue #2603): R5453 and R5462 are different ciphers; R5462 is in targets/r5462. Sibling pool: catalogue 1311 (cart. 1598 and 1591).",
    "links": [
     {
      "label": "DECODE R5453",
      "href": "https://de-crypt.org/decrypt-web/RecordsView/5453"
-    },
-    {
-     "label": "DECODE R5462",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5462"
     }
    ],
    "seen": "image",
    "source": "DECODE Venice/Milan sweep",
    "prior_art": "open (checked 6 Nov 2026: DECODE N/A, no reading found in web search, Cerioni 1970 edits the keys only; the Milan inventory was not retrievable)",
    "decode_ids": [
-    5453,
-    5462
+    5453
    ],
    "needs_archive_scan": "no",
    "access_note": "scans on DECODE (free login)",
    "ark": "",
-   "known": "Nothing read. prabal-rje recovered one key from the ciphertext alone and decoded R5453 pp. 1-2 (PR #825, 20 Nov 2026; targets/sforza1597/outside_prabal-rje_2026-11-19/): decoded, not read. Our own decoder reproduces his decodes; no key sheet or clear text checks the key.",
-   "open": "A reading in sentences (the decodes have no word division). R5462 is not covered. His rows were not compared with the images. His year lead (30 November 1491) is not checked.",
-   "as_of": "2026-11-20",
+   "known": "Nothing read. prabal-rje recovered one key from the ciphertext alone and decoded R5453 pp. 1-2 (PR #825, 20 Nov 2026), and gave a reading with English (PR #928, 24 Nov 2026; targets/sforza1597/outside_prabal-rje_2026-11-19/); no key sheet or clear text checks the key. R5462, filed here until 17 Dec 2026, is a different cipher and is read in part in targets/r5462 (issue #2603).",
+   "open": "A checked reading of R5453 in sentences; his rows were not compared with the images. His year lead (30 November 1491) is not checked.",
+   "as_of": "2026-12-17",
    "access": "online",
    "vetting_note": "Vetted 6 Nov 2026 on full DECODE PDFs (account cookie): ciphertext seen, all 115 cart. 1597 key sheets viewed, prior art searched; no key matched to this family yet.",
    "vetting": {
@@ -73000,8 +72996,8 @@
     "by": "claude, split of catalogue 1310 and vetting pass",
     "seen": {
      "kind": "scan",
-     "where": "DECODE R5453, R5462: full-resolution PDFs fetched and viewed 6 Nov 2026 (login cookie)",
-     "extent": "2 records, 2 letters or slips of 1-4 pp.; minim-like letter signs, q, g, n, d, o and bars in R5453; d, o and numerals in R5462",
+     "where": "DECODE R5453: full-resolution PDF fetched and viewed 6 Nov 2026 (login cookie); R5462 was viewed with it",
+     "extent": "1 record, a letter of 2 pp.; minim-like letter signs, q, g, n, d, o and bars (R5462, the second record until 17 Dec 2026, is targets/r5462)",
      "cipher": "Sign-cipher text on the leaf; no decipherment written on or with it (the clear-text leaves in the box, R5421, R5423, R5468, are letters, not decipherments)."
     },
     "prior_art": {
@@ -79365,9 +79361,9 @@
    "needs_archive_scan": "no",
    "access_note": "scans on DECODE (free login)",
    "ark": "",
-   "known": "Nothing read. prabal-rje matched the archive's key sheet DECODE R5347 (cart. 1597 no. 47) to this family: with it R5488, R5528 and R5579 (4 pages) decode into Italian without word division (PR #825, 20 Nov 2026; targets/sforza1598/outside_prabal-rje_2026-11-19/). Our own decoder reproduces his decodes from his key-sheet tables. Decoded, not read. R5488, R5528, R5579 and R5581 read in part by Jakub Frąckiewicz (issue #2557, 16 Dec 2026) with key sheet R5347 (matched by prabal-rje, PR 825); targets/nicolobologna1472; the chancery decipherment of R5579 is cited in print (Fumi 1912, p. 384 n. 1; not seen here).",
-   "open": "A second reader on the images; Fumi 1912 and Belotti 1923 compared word for word; the 14 gaps of R5581; identity of the spy (Nicolò da Bologna or Ambrogio Vismara).",
-   "as_of": "2026-11-20",
+   "known": "Read in part, open avenues (17 Dec 2026, targets/nicolobologna1472, written up): the archive's key sheet DECODE R5347 (cart. 1597 no. 47), matched by prabal-rje (PR #825), applied by Jakub Frąckiewicz (issues #2557, #2604) to new sign lists of all four letters, with readings in sentences. Key replay: 1716 of 1740 words the key's output; R5528 201/202, R5579 462/465, R5488 355/356 (read), R5581 698/717 (read in part, fourteen lost stretches). The spy 'Nicolò da Bologna' to Galeazzo Maria Sforza, 21 Aug 1471 - 1 Mar 1472. The chancery decipherment of R5579 is summarised by Fumi (1912, p. 384 n. 1), seen 17 Dec 2026.",
+   "open": "A blind second reading on the images (R5528, R5579, R5488: prabal-rje's transcription compared, differences judged by the first reader only); R5581: no second transcription, fourteen lost stretches and five damaged signs; the chancery decipherment of R5579 (Potenze Estere, Venezia; not online); Nicolò's cipher letter of 23 Feb 1472 (Fumi p. 386 n. 1) not identified; identity of the spy (Nicolò da Bologna or Ambrogio Vismara).",
+   "as_of": "2026-12-17",
    "access": "online",
    "vetting_note": "Blocked: DECODE records (cart. 1598/1591) need login; no other image source. 'Da cifra' leaf unverified.",
    "vetting": {
@@ -79393,7 +79389,8 @@
     "key_in_volume": "cart. 1598 key sheets (93 DECODE key records, list in targets/sforza1598/list1598.json); not yet matched to this family."
    },
    "repository": "asmi",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "attempted, open: read in part, open avenues; read after matching with key from external sources (targets/nicolobologna1472, 17 Dec 2026)"
   },
   {
    "id": 2631,
@@ -181947,6 +181944,7 @@
    "difficulty": 2,
    "score_note": "Short target with substantial local codebook evidence in adjacent sheets. Several individual letters should be checked against the high-resolution scan.",
    "verify": "Transcribe the final line directly from PDF p. 188. The known equivalent BECOX = EN surfaces on the worksheet for no. 49 at p. 198. Compare the rest to the code mappings across pp. 1–350 and test any recovered text against the corresponding press report, not just its general subject.",
+   "outcome": "attempted, open: decoded, not read; the seven groups decoded with the dealba1948 code tables (read with known key), three words direct, three restored, an end marker (targets/urdaneta1947; no write-up)",
    "source": "Official Mexico foreign ministry diplomatic inventory and original Transradio embassy scan, AEMCHI-1-3 PDF p. 188.",
    "links": [
     {
@@ -213033,7 +213031,7 @@
    "access": "image",
    "needs_archive_scan": "no",
    "known": "targets/alvarado1920 (17 Dec 2026, from akmathes, PR #1893 head 93691b94c): Palermo key recovered from the ciphertext, confirmed by the UNM 4490 key card; 45 of 73 cipher words read (61.6%). Write-up pending.",
-   "open": "The 28 holes of 5507 (targets/alvarado1920/NOTES.md, Remaining gaps); the write-up and its claims review; catalogue removal when the page exists.",
+   "open": "The 28 holes of 5507 (targets/alvarado1920/NOTES.md, Remaining gaps). Workable (escalation of 17 Dec 2026): most of the 24 repaired words differ from the needed cipher letters by easily confused shapes (c/e, h/k, i/y, o/n), to be re-read on the scan; the El Colegio de México copy linked here not yet opened. Then the write-up and its claims review; catalogue removal when the page exists.",
    "as_of": "2026-12-17",
    "vetting": {
     "date": "2026-12-08",
@@ -221425,7 +221423,7 @@
    "access": "image",
    "needs_archive_scan": "no",
    "known": "targets/alvarado1916 (17 Dec 2026, from akmathes, PR #1893 head 93691b94c): read with the Marte key; 59 of 96 cipher words read, 25 of the words estimated where the cipher is not divided. Write-up pending.",
-   "open": "The holes and the undivided stretches of 5661 (targets/alvarado1916/NOTES.md, Remaining gaps); the write-up and its claims review; catalogue removal when the page exists.",
+   "open": "The holes and the undivided stretches of 5661 (targets/alvarado1916/NOTES.md, Remaining gaps). Workable (escalation of 17 Dec 2026): a group-by-group phase search gives sense in most of ff. 38-39 (phase_search_5661.txt), to be checked on the figures and adopted in the reading; the El Colegio de México copy of item 502 (pp. 37-39) not yet compared. Then the write-up and its claims review; catalogue removal when the page exists.",
    "as_of": "2026-12-17",
    "vetting": {
     "date": "2026-12-08",
@@ -221449,78 +221447,6 @@
     "searches": [
      {
       "query": "Salvador Alvarado Álvaro Obregón 1916-05-05 telegrama cifrado FAPECFT 502 37–39",
-      "result": "Original image reviewed. No equivalent public complete plaintext located for the target cipher."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
-   "id": 5663,
-   "counted": true,
-   "year": 1916,
-   "date": "1916-05-05",
-   "title": "Sender unsigned on surviving sheet to Venustiano Carranza, Agencia Confidencial Washington cipher telegram, 5 May 1916",
-   "correspondents": "Sender unsigned on surviving sheet → Venustiano Carranza",
-   "place": "Ciudad Juárez, Chihuahua → Mexico City, Mexico",
-   "language": "Spanish framing with five-letter cipher",
-   "region": "Americas",
-   "period": "1901-1950",
-   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 76, fol. 48, UNM item 502.",
-   "folio_note": "A clear discussion reports that Obregón, Scott and senior Mexican officers see a path to U.S. troop withdrawal. The lower half switches to letter groups labeled Clave Agencia confidencial Washington. The surviving sheet ends within the coded matter, with no signature visible.",
-   "cls": "B",
-   "status": "Cipher visually verified on the original. The exact El Colegio de México parallel contains the same ciphertext. This appears to be a separate correspondent’s report about Obregón, with a different cipher format from the surrounding numeric ministerial messages.",
-   "why": "A separately identifiable original cipher telegram in the Álvaro Obregón papers.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Legible numeric passages with a clear service header or identifying filing context.",
-   "verify": "Compare the original facsimile and the associated messages before transcribing.",
-   "source": "Fideicomiso Archivos Plutarco Elías Calles y Fernando Torreblanca. Digitized by the University of New Mexico Libraries and archival partners.",
-   "links": [
-    {
-     "label": "UNM original facsimile, page 48",
-     "href": "https://econtent.unm.edu/digital/api/collection/fapecft/id/502/download#page=48"
-    },
-    {
-     "label": "UNM archive item description",
-     "href": "https://econtent.unm.edu/digital/collection/fapecft/id/502"
-    },
-    {
-     "label": "El Colegio de México parallel copy",
-     "href": "https://repositorio.colmex.mx/downloads/tq57nt46m?locale=es#page=48"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "known": "targets/washington1916 (17 Dec 2026, from akmathes, PR #1893 head 93691b94c): key recovered in part from the ciphertext; 13 of 16 cipher words read (81.2%). Write-up pending.",
-   "open": "The 3 holes and the unrecovered key letters (targets/washington1916/NOTES.md, Remaining gaps); the write-up and its claims review; catalogue removal when the page exists.",
-   "as_of": "2026-12-17",
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://econtent.unm.edu/digital/api/collection/fapecft/id/502/download#page=48",
-     "extent": "A clear discussion reports that Obregón, Scott and senior Mexican officers see a path to U.S. troop withdrawal. The lower half switches to letter groups labeled Clave Agencia confidencial Washington. The surviving sheet ends within the coded matter, with no signature visible.",
-     "cipher": "RNOMO ZHBRP MCPJQ OTMQW QBPQB"
-    },
-    "prior_art": {
-     "decode": "No exact existing record located in the local catalogue checks.",
-     "tomokiyo": "No exact public reading located.",
-     "lasry": "No exact public reading located.",
-     "edition": "The exact El Colegio de México parallel contains the same ciphertext. This appears to be a separate correspondent’s report about Obregón, with a different cipher format from the surrounding numeric ministerial messages.",
-     "literature": "Checked the current Cyphersolver catalogue and the 1918 Mexican diplomatic documentary edition Libro Rojo (conference sequence pp.170–192), plus exact subject or archival searches."
-    },
-    "key_check": "The typist identifies the Washington Confidential Agency’s key, with no table or same-message clear text in the dossier.",
-    "duplicates": "The exact El Colegio de México parallel contains the same ciphertext. This appears to be a separate correspondent’s report about Obregón, with a different cipher format from the surrounding numeric ministerial messages.",
-    "searches": [
-     {
-      "query": "Sender unsigned on surviving sheet Venustiano Carranza 1916-05-05 telegrama cifrado FAPECFT 502 48",
       "result": "Original image reviewed. No equivalent public complete plaintext located for the target cipher."
      }
     ]
@@ -227135,74 +227061,6 @@
    "repository": "bnf"
   },
   {
-   "id": 5756,
-   "counted": true,
-   "year": 1916,
-   "date": "1916-05",
-   "title": "Andrés C. García to Cándido Aguilar, El Paso consular cipher telegram No. 15, May 1916",
-   "correspondents": "Andrés C. García → Cándido Aguilar",
-   "place": "El Paso, Texas → Mexico City",
-   "language": "Spanish framing with letter-group cipher",
-   "region": "Americas",
-   "period": "1901-1950",
-   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 78, fol. 38, UNM item 504.",
-   "folio_note": "Official sealed one-sheet signed Andrés C. García with routing to the secretary of Foreign Affairs. Short letter groups open after Agente en, followed by a longer passage after infórmame ayer pasaron. The day is faint in the telegram’s header and inferred from the 7 May archive sequence.",
-   "cls": "B",
-   "status": "Open cipher verified in the original facsimile. Libro Rojo prints García’s 9 March Columbus message and details on his role interpreting the conferences. This wire uses a different recipient from the 9 March piece and a distinct coded report.",
-   "why": "A separately identifiable original cipher telegram in the Álvaro Obregón papers.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Legible numeric passages with a clear service header or identifying filing context.",
-   "verify": "Compare the original facsimile and the associated messages before transcribing.",
-   "source": "Fideicomiso Archivos Plutarco Elías Calles y Fernando Torreblanca. Digitized by the University of New Mexico Libraries and archival partners.",
-   "links": [
-    {
-     "label": "UNM original facsimile, page 38",
-     "href": "https://econtent.unm.edu/digital/api/collection/fapecft/id/504/download#page=38"
-    },
-    {
-     "label": "UNM archive item description",
-     "href": "https://econtent.unm.edu/digital/collection/fapecft/id/504"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "known": "targets/garcia1916 (17 Dec 2026, from akmathes, PR #1893 head 93691b94c): key recovered from the ciphertext; 9 of 9 cipher words read (too short for the statistical test). Write-up pending.",
-   "open": "The write-up and its claims review; catalogue removal when the page exists.",
-   "as_of": "2026-12-17",
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://econtent.unm.edu/digital/api/collection/fapecft/id/504/download#page=38",
-     "extent": "Official sealed one-sheet signed Andrés C. García with routing to the secretary of Foreign Affairs. Short letter groups open after Agente en, followed by a longer passage after infórmame ayer pasaron. The day is faint in the telegram’s header and inferred from the 7 May archive sequence.",
-     "cipher": "SVGBFUBC, then SZWSBPWTX SXEZV WPCSVW after infórmame ayer pasaron."
-    },
-    "prior_art": {
-     "decode": "No exact existing record located in the local catalogue checks.",
-     "tomokiyo": "No exact public reading located.",
-     "lasry": "No exact public reading located.",
-     "edition": "Libro Rojo prints García’s 9 March Columbus message and details on his role interpreting the conferences. This wire uses a different recipient from the 9 March piece and a distinct coded report.",
-     "literature": "Current catalogue, relevant contemporary documentation in Libro Rojo and exact topical searches checked for an equivalent reading."
-    },
-    "key_check": "No complete working key or matching plaintext was located for the coded portion.",
-    "duplicates": "Libro Rojo prints García’s 9 March Columbus message and details on his role interpreting the conferences. This wire uses a different recipient from the 9 March piece and a distinct coded report.",
-    "searches": [
-     {
-      "query": "Andrés C. García Cándido Aguilar 7 May 1916 telegrama cifrado FAPECFT 504 fol. 38",
-      "result": "Original image checked and no equivalent full reading identified."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
    "id": 5761,
    "counted": true,
    "year": 1916,
@@ -227238,7 +227096,7 @@
    "access": "image",
    "needs_archive_scan": "no",
    "known": "targets/alvarado1916 (17 Dec 2026, from akmathes, PR #1893 head 93691b94c): read with the Marte key; 17 of 19 cipher words read. Write-up pending.",
-   "open": "The 2 holes of 5761 (targets/alvarado1916/NOTES.md, Remaining gaps); the write-up and its claims review; catalogue removal when the page exists.",
+   "open": "The 2 holes of 5761 (targets/alvarado1916/NOTES.md, Remaining gaps); the second Obregón draft in Clave Marte on f. 4 (this entry's vetting) not yet transcribed or tried; the write-up and its claims review; catalogue removal when the page exists.",
    "as_of": "2026-12-17",
    "vetting": {
     "date": "2026-12-08",
@@ -410745,7 +410603,8 @@
     ]
    },
    "repository": "unidentified",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "attempted, open"
   },
   {
    "id": 8568,
@@ -410829,91 +410688,8 @@
     ]
    },
    "repository": "unidentified",
-   "scored": "vetted"
-  },
-  {
-   "id": 8569,
-   "counted": true,
-   "year": 1907,
-   "date": "1907-05-23 (received)",
-   "title": "Lu Zhengxiang’s Hague telegram on request for Shi Shaochang to assist the delegation, 1907-05-23",
-   "correspondents": "Lu Zhengxiang (陸徵祥) to the Qing Ministry of Foreign Affairs (外務部)",
-   "place": "The Hague to Peking (Beijing)",
-   "language": "Chinese probable, five-digit groups",
-   "region": "Other",
-   "period": "1901-1950",
-   "shelfmark": "晚清國際會議檔案, vol. 2, item 96, printed pp. 518–519",
-   "folio_note": "Volume 2, part 4, PDF p. 27 has the receiving docket. Part 4, PDF p. 28 preserves the original telegram.",
-   "cls": "B",
-   "status": "Handwritten five-digit groups on a printed telegraph form addressed to Peking. Tentative horizontal sample 07943 49269 82081 20708. No running gloss visible. The form has seven rows, the last short. The ministry wire in item 97 concerns the land warfare convention, and item 94 has a different opening. Volume 1 index, PDF p. 29, identifies item 96 as 電碼. The subject is a description. Neither docket nor adjacent file supplies a continuous reading of this form.",
-   "why": "Item 96 has its own indexed docket and body. The form has seven rows, the last short. The ministry wire in item 97 concerns the land warfare convention, and item 94 has a different opening. No registry or issue match for this form and numeric sample. The earlier Hague review covers later item numbers in volume 2.",
-   "importance": 3,
-   "solvability": 2,
-   "difficulty": 4,
-   "score_note": "Original numeric traffic with a dated subject heading. Regrouping the tentative sample into 0794 3492 6982 0812 0708 gives 商灘鏦喇吻 (Taiwan) and 商滩锑喇吻 (mainland) with the Unihan tables. Neither gives a coherent phrase. A period codebook or changed grouping remains possible. No applicable key located.",
-   "verify": "Compare the scan of item 96 against the Hague legation copy and contemporary telegraph tables. Check uncertain strokes before using the sample.",
-   "source": "Late Qing International Conference Archives (晚清國際會議檔案), facsimile edition",
-   "links": [
-    {
-     "label": "Original coded form",
-     "href": "https://upload.wikimedia.org/wikipedia/commons/e/ef/SSID-12447206_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_2_part_04.pdf#page=28"
-    },
-    {
-     "label": "Receiving docket",
-     "href": "https://upload.wikimedia.org/wikipedia/commons/e/ef/SSID-12447206_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_2_part_04.pdf#page=27"
-    },
-    {
-     "label": "Volume 1 index",
-     "href": "https://upload.wikimedia.org/wikipedia/commons/6/6e/SSID-12447205_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_1_part_01.pdf#page=29"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-12",
-    "by": "dbourdeau with Codex (GPT-6)",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://upload.wikimedia.org/wikipedia/commons/e/ef/SSID-12447206_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_2_part_04.pdf#page=28",
-     "extent": "Volume 2, part 4, PDF p. 27 has the receiving docket. Part 4, PDF p. 28 preserves the original telegram.",
-     "cipher": "Handwritten five-digit groups on a printed telegraph form addressed to Peking. Tentative horizontal sample 07943 49269 82081 20708. No running gloss visible. The form has seven rows, the last short. The ministry wire in item 97 concerns the land warfare convention, and item 94 has a different opening."
-    },
-    "prior_art": {
-     "decode": "No matching Lu Zhengxiang item 96 or sample found in the DECODE files, HCPortal or Cryptoole.",
-     "tomokiyo": "No Cryptiana listing located for the Hague form of 1907-05-23 with this sample.",
-     "lasry": "No Lasry entry found for Lu Zhengxiang or the sample from item 96.",
-     "edition": "Volume 1 index, PDF p. 29, identifies item 96 as 電碼. The subject is a description. Neither docket nor adjacent file supplies a continuous reading of this form.",
-     "literature": "No matching published text identified for the 1907-05-23 report on request for Shi Shaochang to assist the delegation in searches for the Hague delegation and Chinese subject terms or the HistoCrypt and Cryptologia metadata."
-    },
-    "key_check": "Regrouping the tentative sample into 0794 3492 6982 0812 0708 gives 商灘鏦喇吻 (Taiwan) and 商滩锑喇吻 (mainland) with the Unihan tables. Neither gives a coherent phrase. A period codebook or changed grouping remains possible. No applicable key located.",
-    "duplicates": "Item 96 has its own indexed docket and body. The form has seven rows, the last short. The ministry wire in item 97 concerns the land warfare convention, and item 94 has a different opening. No registry or issue match for this form and numeric sample. The earlier Hague review covers later item numbers in volume 2.",
-    "searches": [
-     {
-      "query": "晚清國際會議檔案 96 陸徵祥 電碼",
-      "result": "Volume 1 index, PDF p. 29, identifies item 96 as 電碼. The subject is a description. Neither docket nor adjacent file supplies a continuous reading of this form."
-     },
-     {
-      "query": "DECODE, HCPortal, Cryptoole, Cryptiana, Lasry | Lu Zhengxiang, Lou Tseng Tsiang, 07943 49269 82081 20708",
-      "result": "No matching Lu Zhengxiang item 96 or sample found in the DECODE files, HCPortal or Cryptoole. No Lasry entry found for Lu Zhengxiang or the sample from item 96. No Cryptiana listing located for the Hague form of 1907-05-23 with this sample."
-     },
-     {
-      "query": "陸徵祥 保和會 1907-05-23 request for Shi Shaochang to assist the delegation",
-      "result": "No matching published text identified for the 1907-05-23 report on request for Shi Shaochang to assist the delegation in searches for the Hague delegation and Chinese subject terms or the HistoCrypt and Cryptologia metadata."
-     },
-     {
-      "query": "Registry and issues | 晚清國際會議檔案, vol. 2, item 96, printed pp. 518–519 07943 49269 82081 20708",
-      "result": "Item 96 has its own indexed docket and body. The form has seven rows, the last short. The ministry wire in item 97 concerns the land warfare convention, and item 94 has a different opening. No registry or issue match for this form and numeric sample. The earlier Hague review covers later item numbers in volume 2."
-     },
-     {
-      "query": "Unihan four-digit lookup | 07943 49269 82081 20708",
-      "result": "Regrouping the tentative sample into 0794 3492 6982 0812 0708 gives 商灘鏦喇吻 (Taiwan) and 商滩锑喇吻 (mainland) with the Unihan tables. Neither gives a coherent phrase. A period codebook or changed grouping remains possible. No applicable key located."
-     }
-    ]
-   },
-   "repository": "unidentified",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "attempted, open"
   },
   {
    "id": 8570,
@@ -411005,7 +410781,8 @@
     ]
    },
    "repository": "unidentified",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "attempted, open"
   },
   {
    "id": 8571,
@@ -411089,91 +410866,8 @@
     ]
    },
    "repository": "unidentified",
-   "scored": "vetted"
-  },
-  {
-   "id": 8572,
-   "counted": true,
-   "year": 1909,
-   "date": "1909-11-16 (received)",
-   "title": "Lu Zhengxiang’s Hague telegram on receipt of three ratification instruments, 1909-11-16",
-   "correspondents": "Lu Zhengxiang (陸徵祥) to the Qing Ministry of Foreign Affairs (外務部)",
-   "place": "The Hague to Peking (Beijing)",
-   "language": "Chinese probable, five-digit groups",
-   "region": "Other",
-   "period": "1901-1950",
-   "shelfmark": "晚清國際會議檔案, vol. 3, item 274, printed pp. 1565–1566",
-   "folio_note": "Volume 3, part 14, PDF p. 37 has the receiving docket. Part 14, PDF p. 38 preserves the original telegram.",
-   "cls": "B",
-   "status": "Handwritten five-digit groups on a printed telegraph form addressed to Peking. Tentative horizontal sample 31631 99106 64297 20004. No running gloss visible. Eleven words marked on the short form, with two full rows and a final group. Item 275 is a ministry memorial forwarding a request from the minister in Italy. Volume 1 index, PDF p. 49, identifies item 274 as 電碼. The subject is a description. Neither docket nor adjacent file supplies a continuous reading of this form.",
-   "why": "Item 274 has its own indexed docket and body. Eleven words marked on the short form, with two full rows and a final group. Item 275 is a ministry memorial forwarding a request from the minister in Italy. No registry or issue match for this form and numeric sample. The earlier Hague review covers later item numbers in volume 2.",
-   "importance": 3,
-   "solvability": 2,
-   "difficulty": 4,
-   "score_note": "Original numeric traffic with a dated subject heading. Regrouping the tentative sample into 3163 1991 0664 2972 0004 gives 洪憁召止丈 (Taiwan) and 洪?召止丈 (mainland) with the Unihan tables. Neither gives a coherent phrase. A period codebook or changed grouping remains possible. No applicable key located.",
-   "verify": "Compare the scan of item 274 against the Hague legation copy and contemporary telegraph tables. Check uncertain strokes before using the sample.",
-   "source": "Late Qing International Conference Archives (晚清國際會議檔案), facsimile edition",
-   "links": [
-    {
-     "label": "Original coded form",
-     "href": "https://upload.wikimedia.org/wikipedia/commons/5/57/SSID-12447207_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_3_part_14.pdf#page=38"
-    },
-    {
-     "label": "Receiving docket",
-     "href": "https://upload.wikimedia.org/wikipedia/commons/5/57/SSID-12447207_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_3_part_14.pdf#page=37"
-    },
-    {
-     "label": "Volume 1 index",
-     "href": "https://upload.wikimedia.org/wikipedia/commons/6/6e/SSID-12447205_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_1_part_01.pdf#page=49"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-12",
-    "by": "dbourdeau with Codex (GPT-6)",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://upload.wikimedia.org/wikipedia/commons/5/57/SSID-12447207_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_3_part_14.pdf#page=38",
-     "extent": "Volume 3, part 14, PDF p. 37 has the receiving docket. Part 14, PDF p. 38 preserves the original telegram.",
-     "cipher": "Handwritten five-digit groups on a printed telegraph form addressed to Peking. Tentative horizontal sample 31631 99106 64297 20004. No running gloss visible. Eleven words marked on the short form, with two full rows and a final group. Item 275 is a ministry memorial forwarding a request from the minister in Italy."
-    },
-    "prior_art": {
-     "decode": "No matching Lu Zhengxiang item 274 or sample found in the DECODE files, HCPortal or Cryptoole.",
-     "tomokiyo": "No Cryptiana listing located for the Hague form of 1909-11-16 with this sample.",
-     "lasry": "No Lasry entry found for Lu Zhengxiang or the sample from item 274.",
-     "edition": "Volume 1 index, PDF p. 49, identifies item 274 as 電碼. The subject is a description. Neither docket nor adjacent file supplies a continuous reading of this form.",
-     "literature": "No matching published text identified for the 1909-11-16 report on receipt of three ratification instruments in searches for the Hague delegation and Chinese subject terms or the HistoCrypt and Cryptologia metadata."
-    },
-    "key_check": "Regrouping the tentative sample into 3163 1991 0664 2972 0004 gives 洪憁召止丈 (Taiwan) and 洪?召止丈 (mainland) with the Unihan tables. Neither gives a coherent phrase. A period codebook or changed grouping remains possible. No applicable key located.",
-    "duplicates": "Item 274 has its own indexed docket and body. Eleven words marked on the short form, with two full rows and a final group. Item 275 is a ministry memorial forwarding a request from the minister in Italy. No registry or issue match for this form and numeric sample. The earlier Hague review covers later item numbers in volume 2.",
-    "searches": [
-     {
-      "query": "晚清國際會議檔案 274 陸徵祥 電碼",
-      "result": "Volume 1 index, PDF p. 49, identifies item 274 as 電碼. The subject is a description. Neither docket nor adjacent file supplies a continuous reading of this form."
-     },
-     {
-      "query": "DECODE, HCPortal, Cryptoole, Cryptiana, Lasry | Lu Zhengxiang, Lou Tseng Tsiang, 31631 99106 64297 20004",
-      "result": "No matching Lu Zhengxiang item 274 or sample found in the DECODE files, HCPortal or Cryptoole. No Lasry entry found for Lu Zhengxiang or the sample from item 274. No Cryptiana listing located for the Hague form of 1909-11-16 with this sample."
-     },
-     {
-      "query": "陸徵祥 保和會 1909-11-16 receipt of three ratification instruments",
-      "result": "No matching published text identified for the 1909-11-16 report on receipt of three ratification instruments in searches for the Hague delegation and Chinese subject terms or the HistoCrypt and Cryptologia metadata."
-     },
-     {
-      "query": "Registry and issues | 晚清國際會議檔案, vol. 3, item 274, printed pp. 1565–1566 31631 99106 64297 20004",
-      "result": "Item 274 has its own indexed docket and body. Eleven words marked on the short form, with two full rows and a final group. Item 275 is a ministry memorial forwarding a request from the minister in Italy. No registry or issue match for this form and numeric sample. The earlier Hague review covers later item numbers in volume 2."
-     },
-     {
-      "query": "Unihan four-digit lookup | 31631 99106 64297 20004",
-      "result": "Regrouping the tentative sample into 3163 1991 0664 2972 0004 gives 洪憁召止丈 (Taiwan) and 洪?召止丈 (mainland) with the Unihan tables. Neither gives a coherent phrase. A period codebook or changed grouping remains possible. No applicable key located."
-     }
-    ]
-   },
-   "repository": "unidentified",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "attempted, open"
   },
   {
    "id": 8573,
@@ -411261,91 +410955,8 @@
     ]
    },
    "repository": "unidentified",
-   "scored": "vetted"
-  },
-  {
-   "id": 8574,
-   "counted": true,
-   "year": 1910,
-   "date": "1910-03-07 (received)",
-   "title": "Lu Zhengxiang’s Hague telegram on supplementary dispatch of convention material, 1910-03-07",
-   "correspondents": "Lu Zhengxiang (陸徵祥) to the Qing Ministry of Foreign Affairs (外務部)",
-   "place": "The Hague to Peking (Beijing)",
-   "language": "Chinese probable, five-digit groups",
-   "region": "Other",
-   "period": "1901-1950",
-   "shelfmark": "晚清國際會議檔案, vol. 3, item 278, printed pp. 1578–1579",
-   "folio_note": "Volume 3, part 15, PDF p. 10 has the receiving docket. Part 15, PDF p. 11 preserves the original telegram.",
-   "cls": "B",
-   "status": "Handwritten five-digit groups on a printed telegraph form addressed to Peking. Tentative horizontal sample 14573 41612 76360 69150. No running gloss visible. The form marked 139 follows a new docket. It has five rows and a short final line. The sample is from the third row. The following memorial concerns the completed translation of the conventions. Volume 1 index, PDF p. 50, identifies item 278 as 電碼. The subject is a description. Neither docket nor adjacent file supplies a continuous reading of this form.",
-   "why": "Item 278 has its own indexed docket and body. The form marked 139 follows a new docket. It has five rows and a short final line. The sample is from the third row. The following memorial concerns the completed translation of the conventions. No registry or issue match for this form and numeric sample. The earlier Hague review covers later item numbers in volume 2.",
-   "importance": 3,
-   "solvability": 2,
-   "difficulty": 4,
-   "score_note": "Original numeric traffic with a dated subject heading. Regrouping the tentative sample into 1457 3416 1276 3606 9150 gives 屝澡嫖燧蜿 (Taiwan) and 屝澡嫖燧? (mainland) with the Unihan tables. Neither gives a coherent phrase. A period codebook or changed grouping remains possible. No applicable key located.",
-   "verify": "Compare the scan of item 278 against the Hague legation copy and contemporary telegraph tables. Check uncertain strokes before using the sample.",
-   "source": "Late Qing International Conference Archives (晚清國際會議檔案), facsimile edition",
-   "links": [
-    {
-     "label": "Original coded form",
-     "href": "https://upload.wikimedia.org/wikipedia/commons/4/40/SSID-12447207_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_3_part_15.pdf#page=11"
-    },
-    {
-     "label": "Receiving docket",
-     "href": "https://upload.wikimedia.org/wikipedia/commons/4/40/SSID-12447207_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_3_part_15.pdf#page=10"
-    },
-    {
-     "label": "Volume 1 index",
-     "href": "https://upload.wikimedia.org/wikipedia/commons/6/6e/SSID-12447205_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_1_part_01.pdf#page=50"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-12",
-    "by": "dbourdeau with Codex (GPT-6)",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://upload.wikimedia.org/wikipedia/commons/4/40/SSID-12447207_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_3_part_15.pdf#page=11",
-     "extent": "Volume 3, part 15, PDF p. 10 has the receiving docket. Part 15, PDF p. 11 preserves the original telegram.",
-     "cipher": "Handwritten five-digit groups on a printed telegraph form addressed to Peking. Tentative horizontal sample 14573 41612 76360 69150. No running gloss visible. The form marked 139 follows a new docket. It has five rows and a short final line. The sample is from the third row. The following memorial concerns the completed translation of the conventions."
-    },
-    "prior_art": {
-     "decode": "No matching Lu Zhengxiang item 278 or sample found in the DECODE files, HCPortal or Cryptoole.",
-     "tomokiyo": "No Cryptiana listing located for the Hague form of 1910-03-07 with this sample.",
-     "lasry": "No Lasry entry found for Lu Zhengxiang or the sample from item 278.",
-     "edition": "Volume 1 index, PDF p. 50, identifies item 278 as 電碼. The subject is a description. Neither docket nor adjacent file supplies a continuous reading of this form.",
-     "literature": "No matching published text identified for the 1910-03-07 report on supplementary dispatch of convention material in searches for the Hague delegation and Chinese subject terms or the HistoCrypt and Cryptologia metadata."
-    },
-    "key_check": "Regrouping the tentative sample into 1457 3416 1276 3606 9150 gives 屝澡嫖燧蜿 (Taiwan) and 屝澡嫖燧? (mainland) with the Unihan tables. Neither gives a coherent phrase. A period codebook or changed grouping remains possible. No applicable key located.",
-    "duplicates": "Item 278 has its own indexed docket and body. The form marked 139 follows a new docket. It has five rows and a short final line. The sample is from the third row. The following memorial concerns the completed translation of the conventions. No registry or issue match for this form and numeric sample. The earlier Hague review covers later item numbers in volume 2.",
-    "searches": [
-     {
-      "query": "晚清國際會議檔案 278 陸徵祥 電碼",
-      "result": "Volume 1 index, PDF p. 50, identifies item 278 as 電碼. The subject is a description. Neither docket nor adjacent file supplies a continuous reading of this form."
-     },
-     {
-      "query": "DECODE, HCPortal, Cryptoole, Cryptiana, Lasry | Lu Zhengxiang, Lou Tseng Tsiang, 14573 41612 76360 69150",
-      "result": "No matching Lu Zhengxiang item 278 or sample found in the DECODE files, HCPortal or Cryptoole. No Lasry entry found for Lu Zhengxiang or the sample from item 278. No Cryptiana listing located for the Hague form of 1910-03-07 with this sample."
-     },
-     {
-      "query": "陸徵祥 保和會 1910-03-07 supplementary dispatch of convention material",
-      "result": "No matching published text identified for the 1910-03-07 report on supplementary dispatch of convention material in searches for the Hague delegation and Chinese subject terms or the HistoCrypt and Cryptologia metadata."
-     },
-     {
-      "query": "Registry and issues | 晚清國際會議檔案, vol. 3, item 278, printed pp. 1578–1579 14573 41612 76360 69150",
-      "result": "Item 278 has its own indexed docket and body. The form marked 139 follows a new docket. It has five rows and a short final line. The sample is from the third row. The following memorial concerns the completed translation of the conventions. No registry or issue match for this form and numeric sample. The earlier Hague review covers later item numbers in volume 2."
-     },
-     {
-      "query": "Unihan four-digit lookup | 14573 41612 76360 69150",
-      "result": "Regrouping the tentative sample into 1457 3416 1276 3606 9150 gives 屝澡嫖燧蜿 (Taiwan) and 屝澡嫖燧? (mainland) with the Unihan tables. Neither gives a coherent phrase. A period codebook or changed grouping remains possible. No applicable key located."
-     }
-    ]
-   },
-   "repository": "unidentified",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "attempted, open"
   },
   {
    "id": 8576,

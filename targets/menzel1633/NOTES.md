@@ -1,6 +1,6 @@
 # menzel1633: Menzel to Maximilian I of Bavaria, Hamburg, 23/13 September 1633 (BayHStA, Kurbayern Äußeres Archiv 2451, ff. 83-84)
 
-Status: read in part (Brice Dudout with Claude agents, 4 Dec 2026; 382 of 413 cipher words sure, 0.925; key not validated: the pre-registered measurement failed, 0.733 < 0.85). Next step: a view of the gutter of f. 83v has been requested from the BayHStA; this folder will be updated when it arrives.
+Status: read in part (Brice Dudout with Claude agents, 4 Dec 2026; 383 of 413 cipher words sure, 0.927 (382 until 16 Dec 2026); key not validated: the pre-registered measurement failed, 0.733 < 0.85). Next step: a view of the gutter of f. 83v has been requested from the BayHStA; this folder will be updated when it arrives.
 
 Contributed by Brice Dudout (L'Europe chiffrée), with Claude agents. **The transcription, the key, the decoding, the counts and the translation were made by Claude Opus 5.5 agents (claude-opus-5-5) and have not been checked by a person.** Catalogue 2191.
 
@@ -57,14 +57,34 @@ Files: decryption.tsv (every cipher group, its decoding and status), reading.md 
 
 | part | cipher words | sure | probable | restored | unresolved | sure share |
 |---|---|---|---|---|---|---|
-| f. 83r | 163 | 157 | 4 | 1 | 1 | 0.963 |
+| f. 83r | 163 | 158 | 4 | 1 | 0 | 0.969 |
 | f. 83v | 220 | 196 | 2 | 21 | 1 | 0.891 |
 | f. 84r | 30 | 29 | 1 | 0 | 0 | 0.967 |
-| whole letter | 413 | 382 | 7 | 22 | 2 | 0.925 |
+| whole letter | 413 | 383 | 7 | 22 | 1 | 0.927 |
 
-By letters: 2,492 of 2,666 decoded letters are in sure words (0.935). Both figures are under 95 %, so the letter is counted as **read in part**, not read. f. 83r alone reaches 0.963, but that split was made after the counts and is given for information only; the figure of record is the whole letter.
+By letters: 2,494 of 2,666 decoded letters are in sure words (0.935). (Table updated 16 Dec 2026: group "14" = a·d, see below.) Both figures are under 95 %, so the letter is counted as **read in part**, not read. f. 83r alone reaches 0.969, but that split was made after the counts and is given for information only; the figure of record is the whole letter.
 
-The 22 restored words are the line ends of f. 83v, lost or cut in the gutter of the binding. The 2 unresolved: a short group "14" on f. 83r (perhaps "ad" in "ad referendum", which the key does not give) and "167" on f. 83v.
+The 22 restored words are the line ends of f. 83v, lost or cut in the gutter of the binding. The 1 unresolved: "167" on f. 83v (until 16 Dec 2026 also the short group "14" on f. 83r, now read a·d = "ad"; the note "the key does not give) and "167" on f. 83v.
+
+## 16 Dec 2026: group "14" = a·d (issue #2508, Brice Dudout)
+
+Group "14" (f. 83r L21) stands between commas after the clear words "welches sie" and before `147671471842119` =
+referendum (sure). Read as one number, 14 = r gives "r referendum", not a word. Read as 1·4 it gives a·d with the
+frozen key (1 = a, 4 = d; numbers are run together inside each word, so splitting a group is the normal reading):
+"welches sie ad referendum angenomben". 1 = a is attested in sure words (`uorha`, f. 83r l. 26; `freindtschaft`,
+f. 83v l. 34). One occurrence. The earlier note "the key gives no ad" was wrong: 1·4 gives a·d. The word moves from
+unresolved to sure; no sure word is downgraded.
+
+Counts, sure words only: whole letter before 382 of 413 = 0.925, after 383 of 413 = 0.927 (7 probable, 22
+restored, 1 unresolved); f. 83r 157 -> 158 of 163 (0.969). By letters 2,494 of 2,666 (0.935). Still read in part: the
+bar needs 393, and even the 7 probable words would give 390 (0.944). Not a measurement: the pre-registered test on
+f. 84r (0.733 < 0.85) stands and the key stays not validated.
+
+Also from the same note, not changed in the counts: all 382 earlier sure words re-encode exactly with key.tsv; in
+`decryption.tsv` the decoded cell of `6147818417155121617` (f. 83v L34) read "freindtschafft" with a doubled f, but
+the key gives "freindtschaft": the cell is corrected. Six probable words with a 2 where the key wants 7 (e) stay
+probable; `{ch}ere` (f. 83r l. 32) may read `5127147` on the scan (one reader, touched by the underline): a second
+reader is wanted before it moves. The 22 gutter words stay restored (BayHStA declined a new view on 7 Dec 2026).
 
 ## Content
 
@@ -78,14 +98,14 @@ Two passes from the scans (A by the main agent, B blind); 5 real disagreements w
 - last digit of 27212/27217 (f. 83v L04, word "zu{e}") - read: probable e (2 or 7, the first kept); checked: image (x2, arbitration of A and B), decode (the word reads "zue"); stays probable.
 - one digit in each of 6 more words (bayerisch{e}, {e}rtheilen, di{e}se, {ch}ere, wolt{e}, w{e}serstrom) - read: as decoded, probable; checked: image (both passes read the digits from the scans, the mark is kept where a pass was unsure), decode (each word reads as German with the digit), transcription (pass B blind); not enlarged again after decoding.
 - line ends of f. 83v (22 restored words) - read: restored from the clear context; checked: image (digits lost or cut in the gutter, where pass B read further than A its digits are kept as probable), decode; stay restored, a flat view of the margin is needed.
-- group "14" (f. 83r L21) - read: unresolved (perhaps "ad" in "ad referendum"); checked: image, decode (the key gives no "ad"), transcription (A and B agree on the digits).
+- group "14" (f. 83r L21) - read: ad (1·4 = a·d; 16 Dec 2026, issue #2508; until then unresolved under the wrong note that the key gives no "ad"); checked: image, decode, transcription (A and B agree on the digits).
 - group "167" (f. 83v L35) - read: unresolved; checked: image, decode (no value fits), transcription.
 - number 22 (a rare unit inside run-together groups) - read: no value; checked: image, decode (no letter fits), transcription; rare unit.
 
 ## Remaining gaps
 
 - f. 83v, 22 words at the line ends, restored from context, lost or cut in the gutter - blocker: needs-physical-access; a flat view of the inner margin has been requested from the BayHStA
-- number 22 without a value, group "14" on f. 83r (perhaps "ad") and group "167" on f. 83v unresolved - blocker: too-short; each occurs once or twice, too little to fix a value
+- number 22 without a value and group "167" on f. 83v unresolved - blocker: too-short; each occurs once or twice, too little to fix a value
 
 ## Escalation
 

@@ -36,7 +36,7 @@ Chinese text with punctuation; {x} doubtful code (reading or source); [?] unread
 
 ## 0402 | 17 March 1916 | Shanghai → “Rosamonda”, Tokyo (34 words, two forms) | JACAR B03050088200, PDF page 20
 
-收到金{十}一萬。桂確於删日電絶{中}央。田試辦鄂，昨匯與三千元，共需萬五千，當照給。湘於原領外再需二萬，明日給林。贛軍隊發動需款，已備。滬異派大活動，擬加急籌備。王統所圖何時可發？能至滬會商否？
+收到金{卄}一萬。桂確於删日電絶{中}央。田試辦鄂，昨匯與三千元，共需萬五千，當照給。湘於原領外再需二萬，明日給林。贛軍隊發動需款，已備。滬異派大活動，擬加急籌備。王統所圖何時可發？能至滬會商否？
 
 ## 0392b | 18 March 1916 | Shanghai → “Rosamonda”, Tokyo (40 words, two forms) | JACAR B03050088200, PDF page 10
 
