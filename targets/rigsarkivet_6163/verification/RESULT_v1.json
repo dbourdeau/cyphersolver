@@ -1,0 +1,52 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "rigsarkivet_6163 H1 (1715-16 von Mullern glossed key from 40006088/40006086 on untouched 9 Dec blind Pass A of #6163)",
+ "measured_at": "2026-12-13T14:38:16Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "52ef513766894947905d059a4404978c3399f93bb2a09ebac4c75d7c97c73379",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "f2056ba26db0c66af375d8a3de69dfae6c918d16c63f29fe069de35dbdce68d0",
+  "key_v1.tsv": "93b3a5e8eea2343b64656f1ce66e68c2903cccbf96596dfd4e5388f6e7e95f91",
+  "holdout_v1.txt": "49813cb7592477b8e4c862ba9f23faddf818943ccb7622e80963c4f3f6242c3a",
+  "lexicon_sv_v1.txt": "8da0d7786ffe646bbc9940a7b5075289acb619ff50dd9fc27d4797bd3fe918a1"
+ },
+ "git": {
+  "manifest_commit": "5f32a1a9fee7a3c1f0319aea3fef2311f6064b78",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-13T14:37:59Z"
+  },
+  "head_at_measure": "5f32a1a9fee7a3c1f0319aea3fef2311f6064b78"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.15.2",
+ "metric": "lex",
+ "groups": 421,
+ "coverage": 0.6295,
+ "score": 0.1964,
+ "controls": {
+  "n": 200,
+  "seed": 20261213,
+  "best": 0.1079,
+  "p95": 0.0732,
+  "mean": 0.0469,
+  "sd": 0.0158,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 9.47,
+ "criterion": {
+  "threshold": 0.35,
+  "margin": 0.2,
+  "bar": 0.35
+ },
+ "verdict": "NOT VALIDATED"
+}

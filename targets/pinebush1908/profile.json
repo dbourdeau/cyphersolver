@@ -1,0 +1,215 @@
+{
+ "schema_version": 1,
+ "target": "pinebush1908",
+ "title": "Pine Bush to Miss Florence Miller at Crawford, N.Y., 31 August 1908 (catalogue 5315): pencil symbol cipher read",
+ "documents": [
+  {
+   "id": "5315",
+   "read": "read",
+   "shelfmark": "Picture postcard 'On the Bend, Pine Bush, N.Y.' (A. R. Armstrong, No. 11), address side; HCPortal #55 (duplicate #1487), private collection",
+   "date": "31 August 1908 (Pine Bush postmark, 4 PM)",
+   "year": 1908,
+   "country": "United States",
+   "route": "Unidentified sender at Pine Bush, N.Y. -> Miss Florence Miller, Crawford, N.Y.",
+   "places": {
+    "from": "Pine Bush, N.Y.",
+    "to": "Crawford, N.Y."
+   },
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 71,
+    "distinct": 20,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "https://api.hcportal.eu/media/152/conversions/49771655374309-large.jpg",
+    "notes": "Signs named by shape from the 1024 x 654 HCPortal scan by Google Gemini, re-checked by Anthropic Claude; seven doubtful places read blind by William L. L. Williams V on sheet FM (williams_blindcheck_20261216/). Four signs under the postmark not read. Length: 71 visible signs (message and initials; the 4 hidden signs and the clear P.M. left out), 20 distinct."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "A home-made alphabet of pencil signs (bars, cups, arches, boxes, circles, crosses), one sign per letter; word division by commas and spaces; P.M. in clear.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 20,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "before attempt",
+   "used": true,
+   "where": "JOPPA5/hcsolve hcp-1487 (Tomáš Pavuk's project; transcription, key and partial reading by Claude Opus 5.5, 30 Oct 2026): 'again, for I am leaving on [ ] P.M. train ... will write', must and you doubtful, marked not solved. See PRIOR_ART.md."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context",
+   "crib"
+  ],
+  "attack": "crib",
+  "human_role": "William L. L. Williams V directed the work and read seven places blind on sheet FM (key hashed and stored before; both controls right). His answers changed one sign (R1 sign 5) and are used as given.",
+  "tools": [
+   "Python (replay.py, control.py)"
+  ],
+  "models": [
+   "Google Gemini (sign transcription, key completion, first reading)",
+   "Anthropic Claude Opus 5.5 (checks on the scan, blind sheet, this folder)"
+  ],
+  "first_date": "2026-12-16",
+  "last_date": "2026-12-16"
+ },
+ "solution": [
+  {
+   "date": "2026-10-30",
+   "kind": "reading",
+   "what": "Earlier partial reading in JOPPA5/hcsolve hcp-1487 (11 words; u, y, s, h weak or conflicting; rows 1, 2, 6 not read).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "transcription",
+   "what": "Signs named by shape on the HCPortal scan, row by row; P.M. in clear; four signs under the second postmark not read.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "contextual inference"
+   ],
+   "what": "Row 6, nine signs ending in the r-t of the partial key, read as Greycourt, an Erie Railroad junction in Orange County, which fits 'P.M. train for'. It fixes y (HH) and u (HT), which then read 'must' (row 1) and 'you' (row 2) without change. A sign at the left edge of row 8 gives 'from' (not 'you').",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "control.py: the key reads 13 of the 15 fully legible words as English words in lang/lexicons/en (leaving and Greycourt are not in that list); 10,000 random one-to-one keys of the same signs: mean 1.02, sd 1.01, max 6, none reaching 13 (z 11.9). docs/_validate.py: too short (65 letters).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "verification",
+   "what": "Blind sheet FM (reader 1, William L. L. Williams V): seven items, two controls right (the second with a box drawn too tight, noted by the reader). The v and l signs differ, the left-edge sign of row 8 is present, the opening and closing initials are one sign, two signs visible under the postmark. Row 1 sign 5 has dots above and below (the c sign), not one dot (d): the word d-is-[appo]-int is counted as a hole.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-16",
+   "model": "en-modern",
+   "file": "validation.tsv",
+   "tokens": 68,
+   "types": 18,
+   "tokens_per_type": 3.78,
+   "score": -1.856,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "65 letters; matched control in control.py instead"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "No text from outside the card: the key was completed from the card's own words with the place name Greycourt as a crib (an Erie Railroad junction in Orange County, suited to 'P.M. train'), starting from the earlier partial key in hcsolve hcp-1487.",
+  "key_evidence": "Each of the 18 valued signs reads the same letter wherever it stands; 13 of 15 legible words are list words against at most 6 for 10,000 random keys; y and u, fixed by Greycourt, read must and you elsewhere.",
+  "verification": [
+   "key confirms",
+   "matched control",
+   "independent verification"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "williamsv",
+    "role": "solution",
+    "date": "2026-12-16",
+    "note": "William L. L. Williams V, with Google Gemini and Anthropic Claude; blind reader of sheet FM."
+   },
+   {
+    "who": "pavuk",
+    "role": "transcription",
+    "note": "JOPPA5/hcsolve hcp-1487: earlier transcription, partial key and reading (Claude Opus 5.5 run, 30 Oct 2026).",
+    "source": "https://github.com/JOPPA5/hcsolve/blob/main/ciphers/hcp-1487/SOLUTION.md"
+   },
+   {
+    "who": "pavuk",
+    "role": "prior solution",
+    "note": "The same hcsolve run had a partial key and a partial reading (again, for I am leaving on [ ] P.M. train ... will write) before this project; this folder started from that partial key and completed it.",
+    "source": "https://github.com/JOPPA5/hcsolve/blob/main/ciphers/hcp-1487/SOLUTION.md"
+   }
+  ],
+  "contribution": [
+   "key extended or corrected",
+   "transcription"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.9375,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "replay.py and docs/_replay.py: 15 of 16 cipher words come out of the key with nothing supplied; the hole is [d]is####int (sign 5 has the dots of c, four signs under the postmark). Read by the short-text floor (under 40 cipher words, one hole). P.M. and the initials are outside the count.",
+  "gaps": [
+   {
+    "item": "dis[appo]int, row 1-2",
+    "blocker": "illegible",
+    "detail": "Four signs under the second postmark (extent estimated from the word; the blind reader saw two marks there). The first sign has the dots of c, not the one dot expected for d."
+   },
+   {
+    "item": "Initials EYE HDOT (opening) and HDOT (closing)",
+    "blocker": "too-short",
+    "detail": "Initials only; the sender is not identified."
+   },
+   {
+    "item": "Sender",
+    "blocker": "needs-physical-access",
+    "detail": "No signature in clear; the scan shows only the address side."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "5315",
+    "label": "Pine Bush to Miss Florence Miller, Crawford, N.Y., 31 Aug 1908",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "en",
+    "state": "read",
+    "cipher_words": 16,
+    "holes": 1,
+    "floor_used": true,
+    "read_share": 0.9375,
+    "summary": "The writer must disappoint Florence again: he is leaving on the afternoon train for Greycourt and will write from there.",
+    "note": "English; no translation needed. Read by the short-text floor.",
+    "reading_review": {"grade": "B", "by": "PR review of #2554 (AI agent, for the maintainers); not a person", "date": "2026-12-17", "note": "Builds a coherent English sentence (must disappoint you again; leaving on P.M. train for Greycourt, will write from there) with one hole and one lost opening word; 16 cipher words, short text. Raw decryption is unspaced and is normalised in reading.md, so B. Key rests on an earlier partial reading (hcsolve hcp-1487) completed here."}
+   }
+  ]
+ }
+}
