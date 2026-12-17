@@ -2,10 +2,6 @@
 
 Cipher words in bold. Abbreviations are expanded in square brackets here only.
 
-## 11037: to Aristide Salvatori, [Milano], 14 March 1870
-
-In **Florence** there is a crowd of **returned** [exiles], **Roman** emigrants and others, but **disorganised**, without **leaders**. First there was **Friges[i]**, but given to speculation, he travels, did nothing and will do nothing except on the day of action. Then **Riccit[...]**: but for the same reasons he travels and is quite useless. [..] a core of young men resolved on anything, as soon as an **initiative** **arose** **elsewhere**. [..] You must put yourself in touch with **Andrea Gianelli**, whom you will find at **via Porta Rossa** no. 14, **first floor**. I am warning him. [..] During your stay you would study the ground at a glance and suggest what could be done to **disorganise** the **defence**.
-
 ## 11039: to Sara Nathan, Lugano, [Genoa, April ...., 1870]
 
 My intention, if nothing changes, is to **act from Sic[ily]** in the **middle** [of] **Aug[ust]**. [..] The **war** changes **from there to the** [#] [#] **and time**. But I cannot now speak except of what I think of **doing**. [..] I can give him a last advice **in time**. [..] Unless we **act before here** (but in my way, not the Milan and Genoa way) I **start four days** or so **after** the little plan is carried out.

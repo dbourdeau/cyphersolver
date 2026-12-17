@@ -1,4 +1,4 @@
-"""Control: does a random key text read as well as the real one? For each key (Byron, Foscolo), shuffle the letters
+"""Control: does a random key text read as well as the real one? Shuffle the letters
 inside each key line (same line lengths, same letters) and decode every group again; count the cipher words that come out
 exactly as the reading has them (holes and marked words excluded; a final '.' ignored). 2000 shuffles, seed 1870.
 Held-out: the Byron key was identified on letter 11047 (and 11043); its result on the other seven letters is printed
@@ -34,7 +34,7 @@ rng = random.Random(1870)
 real = score(base)
 null = [score(shuffled(rng)) for _ in range(2000)]
 print(f"all letters: {real}/{len(pairs)} exact words with the real keys; 2000 shuffled keys: mean {sum(null)/len(null):.2f}, max {max(null)}, >= real: {sum(x>=real for x in null)}")
-held = [l for l in mech if l not in ('L11047', 'L11043', 'L11037')]
+held = [l for l in mech if l not in ('L11047', 'L11043')]
 rh = score(base, held); nh = [score(shuffled(rng), held) for _ in range(2000)]
 print(f"held-out (Byron letters other than 11047, 11043): {rh} exact words; shuffled max {max(nh)}, mean {sum(nh)/len(nh):.2f}")
 for lab in mech:

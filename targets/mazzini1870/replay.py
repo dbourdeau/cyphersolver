@@ -1,4 +1,4 @@
-"""Mazzini 1870 (catalogue 11037, 11039, 11040, 11043-11049): verse-index cipher groups.
+"""Mazzini to Sara Nathan 1870 (catalogue 11039, 11040, 11043-11049): verse-index cipher groups, key Byron (KEY_TEXTS.md).
 A Roman numeral picks a line of the key text (KEY_TEXTS.md), each Arabic number a letter of that line; a group with no
 Roman numeral goes on with the line last named. key.tsv lists every (key, line, position) -> letter.
 Run: python replay.py [--write]   (prints the key output per letter; --write rewrites decryption.txt)"""

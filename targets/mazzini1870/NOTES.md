@@ -1,54 +1,50 @@
-# Catalogue 11037, 11039, 11040, 11043-11049: ten cipher letters of Giuseppe Mazzini, 1870
+# Catalogue 11039, 11040, 11043-11049: nine cipher letters of Giuseppe Mazzini to Sara Nathan, 1870
 
-Status: 113 of 125 cipher words read with nothing supplied (12 holes); 514 of 541 cipher numbers give the reading's
-letter exactly (docs/_replay.py). Seven letters are read (four with no hole, three by the short-text floor of two holes);
-three (11039, 11037 at 3 holes, 11048) are read in part. Every hole is a single number the printer (or Mazzini) got wrong,
-or an English/Italian disagreement between the two printed copies of the same number; two short groups in 11039 are
-not read.
+Status: 94 of 103 cipher words read with nothing supplied (9 holes); 407 of 429 cipher numbers give the reading's
+letter exactly (docs/_replay.py). One cipher word = one printed group, everywhere in this folder. Seven letters are read
+(four with no hole, three by the short-text floor); 11039 and 11048 are read in part. Every hole is a single number the
+printer (or Mazzini) got wrong, or a disagreement between the English text and the editors' Italian translation; two
+short groups in 11039 are not read.
 
 ## What it is
 
-In 1870 Mazzini, hidden in Genoa and Lugano, was preparing a republican rising. The spring attempts (a band in
-Lombardy, hoped-for risings in Tuscany, the soldiers' plot in Milan) failed; he then planned to start the rising himself
-in Sicily, sailed in August, and was arrested on arrival at Palermo on 14 August and held at Gaeta. His letters of that year to Sara Levi Nathan (Lugano), his closest confidante and a main funder of
-the movement, and to Aristide Salvatori, carry the operational words in a numeral cipher: dates ("half August", "Wednesday
-morning"), places ("Sicily", "Tuscany", "Lombardy", "Rapallo", "Frankfurt"), and the people to contact ("Andrea Gianelli,
-via Porta Rossa 14, first floor"). The Edizione Nazionale (vol. LXXXIX, 1940) prints the numbers exactly but gives no
-decipherment.
+In 1870 Mazzini, hidden in Genoa and Lugano, was preparing a republican rising. The spring attempts (a band in Lombardy,
+hoped-for risings in Tuscany, the soldiers' plot in Milan) failed; he then planned to start the rising himself in Sicily,
+sailed in August, and was arrested on arrival at Palermo on 14 August and held at Gaeta. His letters of that year to
+Sara Levi Nathan (Lugano), his closest confidante and a main funder of the movement, carry the operational words in a
+numeral cipher: dates ("half August", "Wednesday morning"), places ("Sicily", "Tuscany", "Lombardy", "Rapallo",
+"Frankfurt"). The Edizione Nazionale (vol. LXXXIX, 1940) prints the numbers exactly but gives no decipherment.
 
-| letter | to | date | key | cipher words | holes | state |
-|---|---|---|---|---|---|---|
-| 11037 | Aristide Salvatori | [Milano], 14 March 1870 | F | 19 | 3 | read in part |
-| 11039 | Sara Nathan | [Genoa, April ...., 1870] | B | 25 | 3 | read in part |
-| 11040 | Sara Nathan | [Genoa, April ...., 1870] | B | 7 | 0 | read |
-| 11043 | Sara Nathan | [Genoa, July ...., 1870] | B | 8 | 1 | read (floor) |
-| 11044 | Sara Nathan | [Genova, .... aprile 1870] | B | 6 | 0 | read |
-| 11045 | Sara Nathan | [Genova], 16 maggio [1870] | B | 19 | 1 | read (floor) |
-| 11046 | Sara Nathan | [Genova, .... maggio 1870] | B | 4 | 0 | read |
-| 11047 | Sara Nathan | [Genoa], July 1st, [1870] | B | 19 | 1 | read (floor) |
-| 11048 | Sara Nathan | [Genova, .... luglio 1870] | B | 17 | 3 | read in part |
-| 11049 | Sara Nathan | [Genoa], July 21st, [1870] | B | 1 | 0 | read |
+| letter | date | cipher words | holes | state |
+|---|---|---|---|---|
+| 11039 | [Genoa, April ...., 1870] | 25 | 3 | read in part |
+| 11040 | [Genoa, April ...., 1870] | 7 | 0 | read |
+| 11043 | [Genoa, July ...., 1870] | 8 | 1 | read (floor) |
+| 11044 | [Genova, .... aprile 1870] | 6 | 0 | read |
+| 11045 | [Genova], 16 maggio [1870] | 19 | 1 | read (floor) |
+| 11046 | [Genova, .... maggio 1870] | 4 | 0 | read |
+| 11047 | [Genoa], July 1st, [1870] | 17 | 1 | read (floor) |
+| 11048 | [Genova, .... luglio 1870] | 16 | 3 | read in part |
+| 11049 | [Genoa], July 21st, [1870] | 1 | 0 | read |
+
+Related targets: mazzini1870salvatori (11037, Foscolo key), mazzini1870giarrizzo (11035, 11038, 11041, 11042, 11050,
+Manzoni key), mazzini1869clarina (11064, Berchet key).
 
 ## The system
 
 Mazzini's verse book cipher (also mazzini1859_lugano): a Roman numeral names a line of a poem both parties know, each
 Arabic number names a letter of that line, counted from 1 over letters only (spaces, punctuation and apostrophes
-dropped, accents folded). The line holds until the next Roman numeral, so a group that starts with an Arabic number
-goes on with the line last named. Words only, never whole sentences; Mazzini often enciphered only the first letters of
-a word and wrote ", etc." after it (the edition prints this), which the reading gives as the abbreviation he wrote.
+dropped, accents folded). The line holds until the next Roman numeral, so a group that starts with an Arabic number goes
+on with the line last named. Words only; Mazzini often enciphered only the first letters of a word and wrote ", etc."
+after it (the edition prints this), which the reading gives as the abbreviation he wrote.
 
-Two keys (KEY_TEXTS.md, key.tsv):
+Key (KEY_TEXTS.md, key.tsv): Byron, Childe Harold's Pilgrimage III, stanza 1, in Byron's own ten printed lines. Byron
+sets "But with a hope.--" and "Awaking with a start," as two lines (Project Gutenberg #5131), so lines V and VI are short.
+The groups confirm the ten-line count: 11048 VIII.11.5.20.3 = five (joining the two short lines would give ohhi), and no
+group asks more than 12 letters of line V.
 
-- B, Byron, Childe Harold's Pilgrimage III, stanza 1, for the nine letters to Sara Nathan. Mazzini numbers the stanza
-  as ten lines: the fifth verse ("But with a hope.—Awaking with a start,") is two lines, V and VI. The split is forced by
-  11048 VIII.11.5.20.3 = five (nine-line numbering gives ohhi) and no group contradicts it (V is 12 letters; no group asks
-  more of it).
-- F, Foscolo, Dei Sepolcri 1-7, for the letter to Salvatori (11037).
-
-How the keys were found: the Gemini agent tested Italian and English verse that Mazzini quotes or that appears in
-reports of his ciphers against the groups; Foscolo matched 11037 (Firenze, Andrea Gianelli, via Porta Rossa) and Byron
-matched 11047. Claude then transcribed every group of the volume from the page images independently, decoded them with
-its own copy of the two texts, and swept all sixteen cipher letters of vol. LXXXIX.
+How the key was found: the Gemini agent tested verse Mazzini quotes against the groups; Byron matched 11047. Claude then
+transcribed every group from the page images independently and decoded them with its own copy of the stanza.
 
 ## Transcription doubts
 
@@ -57,9 +53,6 @@ Printed type, so no handwriting doubts; the doubts are numbers that do not give 
 places where the editors' Italian translation (printed at the foot of the English letters) prints a different number
 from the English text. Each is a hole in the count; none was changed to make the word.
 
-- 11037 g01 `II.4.14.6.10.3.VLL.10.11.` - read: firen[ze]; checked: page image p. 40-42 (leaf = page + 13), zoomed; printed VLL. for VII. (a 7-line key has no line VLL).
-- 11037 g16 `13.1.7.12.5.4.` - read: p[rimo]; checked: page image p. 40-42 (leaf = page + 13), zoomed; printed digit 1 where the Roman I is needed (13 = p on line II, then I.7.12.5.4 = rimo).
-- 11037 g17 `13.12.8.22., etc.` - read: pia[n].; checked: page image p. 40-42 (leaf = page + 13), zoomed; as printed, line II carries over from the misprinted group before (22 = r); with the Roman I restored, 22 = n.
 - 11039 g04 `17.1.34.II.26.` - read: mi[ddl]; checked: page image p. 132-133 (leaf = page + 13), zoomed; English text prints II.26.; the Italian translation at the foot prints II.2.6. (= dl).
 - 11039 g12 `IV.8.17.2.4.III.9.4., etc.` - read: #######; checked: page image p. 132-133 (leaf = page + 13), zoomed; key gives wontin; not read (a printing error is likely, not identified).
 - 11039 g13 `III.6.3.6.8.` - read: ####; checked: page image p. 132-133 (leaf = page + 13), zoomed; key gives aeat; not read.
@@ -76,41 +69,54 @@ from the English text. Each is a hole in the count; none was changed to make the
 - 11048 g12 `III.1.2.3.IV.12.3.` - read: wher[e]; checked: page image p. 299-303 (leaf = page + 13), zoomed; IV.3 = d where the sense needs e.
 - 11048 g13 `II.20.21.21.23.24., etc.` - read: ho[u]se; checked: page image p. 299-303 (leaf = page + 13), zoomed; the Italian translation prints II.20.21.22.23.24. (= house).
 - Digit 1 against Roman I: in this type the two are distinct (the Roman I has serifs top and bottom and stands taller).
-  Zoomed checks: 11045 "1.17.18.22.9." (digit, both copies), "I.2.8.4.9.17." and "I.17.1.10." (Roman); 11037 "13.1.7.12.5.4."
-  (digit 1).
-- Two readers: Claude's image transcription and the Gemini agent's (made separately) agree group for group in all ten
+  Zoomed checks: 11045 "1.17.18.22.9." (digit, both copies), "I.2.8.4.9.17." and "I.17.1.10." (Roman).
+- Two readers: Claude's image transcription and the Gemini agent's (made separately) agree group for group in all nine
   letters. No blind sheet was used: the text is clean print, not handwriting.
 - none other.
 
 ## Remaining gaps
 
 - Each hole above - blocker: needs-physical-access. The autographs (Rome, Museo Centrale del Risorgimento, fondo E.
-  Nathan; for 11037 the edition used a copy) would show whether the error is Mazzini's or the 1940 printer's.
-- 11039 groups g12 (wontin) and g13 (aeat) - blocker: needs-physical-access. Context: "the war changes from there to the
-  ___ ___ and time"; no single-number change gives a clear word.
-- Not in this target: 11035, 11036, 11038, 11041 (and, unchecked, 11042, 11050) use a third key (lines to IX, letters to
-  46) - blocker: no-key-material. 11062 (vol. LXXXVII, 1868, to Giuseppe Nathan) seems to use the Byron key but has not
-  been checked on the page images by us; left for a separate PR.
+  Nathan) would show whether the error is Mazzini's or the 1940 printer's.
+- 11039 groups g12 (key gives wontin) and g13 (aeat) - blocker: needs-physical-access. Context: "the war changes from
+  there to the ___ ___ and time".
+- 11062 (vol. LXXXVII, 1868, to Giuseppe Nathan), not in this target: the Gemini agent decodes it with this Byron key,
+  with one misprinted group (G01 gives bipwipno for bisogno) and one group on line X. We have not checked its page images
+  ourselves, so it stays out. (The range "11051-11063" in the body of #2606 should have said 11051-11061 and 11063: those
+  letters fit none of the known keys; 11062 was not part of that sweep.)
+
+## Escalation
+
+- Second witness: for the English letters the editors print an Italian translation at the foot that repeats the cipher
+  numbers. Every group was compared with it; the differences (11039 g04, 11045 g01 and g11, 11047 g13, 11048 g13) are
+  listed above. Where the Italian copy gives the expected word (11039 g04 mi-ddl-, 11048 g13 house) the word is still a
+  hole, because the reading follows the English text.
+- Single-number changes: for every hole, each number of the group was replaced in turn by every other line and position
+  of the key, and the results scored against English and Italian word lists (wordfreq). For the holes listed above, the
+  change that gives the word is the one stated there (e.g. 11048 g05 II -> I gives Rapallo). 11039 g12 (wontin.) has no
+  one-number change that gives a word. 11039 g13 (aeat) gives beat, heat, seat, meat with one change (III.6 -> III.7 gives
+  seat). A reading "to the contin[ent], seat and time" would fit the context, but g12 would need its line changed as well
+  as a number (line IV has no c), so it is not adopted: both groups stay holes.
+- Other keys: groups g12 and g13 of 11039 were decoded with Foscolo, Manzoni and Berchet as well: nothing.
+- Other copies: the autographs are in Rome (fondo E. Nathan); no facsimile found online. Next step: ask the Museo for
+  scans of 11039 and 11048 (Will has written to Italian archives before).
 
 ## Counting
 
-Cipher words = the cipher groups as Mazzini divided them, split where one run of numbers covers two words (11047 "act a
-failure", 11048 "and Janet"): 122. A word abbreviated by Mazzini (", etc.") is counted as read when every number gives
-the letter he wrote; 36 of the 122 are such abbreviations. A stricter count that treats every abbreviation as a hole
-would give 78 of 122 read (0.639); we report it here so the reviewer can choose: the edition's ", etc." shows the short form is the
-writer's own, so the letters are not supplied by us.
+One cipher word = one printed group (103 in all). Where a group runs over two words (11047 "act a failure", 11048 "and
+Janet") it still counts once. A word abbreviated by Mazzini (", etc.") counts as read when every number gives the letter
+he wrote; 25 of the 103 are such abbreviations. Treating every abbreviation as a hole would give 69 of 103.
 
 ## Checks
 
-- `python3 replay.py --write`; `python3 docs/_replay.py mazzini1870 --check`: words 122, exact 110, marked 10, unmarked 0,
-  unread 2: reproduces.
-- `python3 control.py`: real keys read 110/110 checkable words; 2000 line-wise shuffles of the same keys (seed 1870): mean
-  0.32, max 6. Held out (the eight letters other than 11047 and 11043, where Byron was first tried): 71 words, shuffled
-  max 5.
+- `python3 replay.py --write`; `python3 docs/_replay.py mazzini1870 --check`: words 103, exact 94: reproduces (every
+  difference marked).
+- `python3 control.py`: 94/94 checkable words; 2000 line-wise shuffles of the key: mean 0.30, max 5. Held out
+  (the seven letters other than 11047 and 11043, where Byron was first tried): 71 words, shuffled max 4.
 - `docs/_check_profile.py`: valid. `docs/_check_terms.py`: 0. `docs/_check_reading.py`: last line in the PR.
 
 ## Who
 
-William L. L. Williams V (williamsv) directed the work. The Gemini agent (Google) identified both key texts and made the
-first transcriptions. Anthropic Claude Opus 5.5 (lead) transcribed every group from the page images, found the ten-line
-numbering, swept the volume, and wrote this folder.
+William L. L. Williams V (williamsv) directed the work. The Gemini agent (Google) identified the key text and made the
+first transcriptions. Anthropic Claude Opus 5.5 (lead) transcribed every group from the page images, swept the volume,
+and wrote this folder.

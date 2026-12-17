@@ -1,16 +1,9 @@
-# Reading, Mazzini 1870 cipher groups (catalogue 11037, 11039, 11040, 11043-11049)
+# Reading, Mazzini to Sara Nathan 1870 cipher groups (catalogue 11039, 11040, 11043-11049)
 #
 # Each letter: the passage with the cipher words in bold, clear text as printed in the edition, then the cipher words
-# in order (the line replay.py checks). Conventions: a cipher word is given as the key spells it; a final '.' marks a
-# word Mazzini abbreviated himself (the edition prints ', etc.' after the group); [x] is a letter the key does not give
-# for the group as printed (a correction or a supplied letter: a hole); # is a letter not read. [..] marks clear text
-# left out here. i/j and u/v are not distinguished. Translation in translation.md.
-
-## 11037: VMMMMCXIII, to Aristide Salvatori, [Milano], 14 March 1870 (pp. 40-42)
-
-In **firen[ze]** è moltitudine di **reduc.**, etc. emigrati **rom.**, etc. e altri, ma **disordinat.**, etc. senza **capi**. Prima fu **friges.**, etc. ma dato a speculazioni, viaggia, nulla fece e nulla farà, se non il giorno dell'azione. Poi **riccit.**, etc. Ma per le stesse cagioni, viaggia ed è assolutamente inutile. [..] un nucleo di giovani risoluti a ogni fatto, appena **iniz.**, etc. — **sorgess.**, etc. — **altrove**. [..] Sul punto, è necessario che vi poniate a contatto con **andrea** — **gianelli** — che troverete **via** — **porta** — **rossa** — n. 14 — **p[rimo]** — **pia[n].**, etc. Lo avverto. [..] Durante il soggiorno studiereste a volo d'occhio il terreno e suggerireste anche ciò che possa farsi per **disorganizar** la **difesa**.
-
-⟦firen[ze] reduc. rom. disordinat. capi friges. riccit. iniz. sorgess. altrove andrea gianelli via porta rossa p[rimo] pia[n]. disorganizar difesa⟧
+# in order (the line replay.py checks), one token per cipher group. A final '.' marks a word Mazzini abbreviated
+# himself (the edition prints ', etc.' after the group); [x] is a letter the key does not give for the group as printed
+# (a hole); # is a letter not read. [..] marks clear text left out here. i/j and u/v are not distinguished.
 
 ## 11039: VMMMMCLIX, to Sara Nathan, Lugano, [Genoa, April ...., 1870] (pp. 132-133)
 
