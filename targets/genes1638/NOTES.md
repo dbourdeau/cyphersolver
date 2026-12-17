@@ -176,7 +176,7 @@ How it is counted (answers of 17 Dec 2026 to the four questions of #2531):
 
 The blind sheet of 16 Dec 2026 (4 of 4 controls; same reader as sheet G, who knows the reading) answered "hooked 86" for
 aquí and quien and 17 for instancias, against "plain 86" and 12 on sheet G of 18 Nov. One reader giving two answers is not
-counted either way; with 153 those words no longer depend on the sign.
+counted either way; with 153 those words no longer depend on the sign. Two AI model readings of the same crops (Claude Sonnet and Claude Opus, 17 Dec 2026, issue #2624: blind to the reading, 4 of 4 controls each, brief hashed before the runs, hash kept by Brice Dudout) both give hooked 86 for aquí and quien and 12 for instancias. They are machine readings, not a human sign check, and are not counted; a human look at the hook against the hooked 86s of 158, 160 and 169 is still open.
 
 Contamination: the letter has a plain copy of its time in the same bundle (`conditions.prior_solution`: in archive, found
 after reading). The key was recovered here from other pairs and is unaffected; whether the reading still counts as a first
