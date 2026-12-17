@@ -1,5 +1,7 @@
 # SOLNZE C4 · Kopp and the Moscow return traffic, April–May 1921 (669, 6482, 9226)
 
+Status: in progress (decoded, not read as a whole: 6 of 49 words on the strict count; not written up, 15 December 2026)
+
 **Read in part. Key recovered from ciphertext-only.**
 
 **Only two strict words per telegram.** Of 33 selected literal words, eight meet the frequency and transcription rule. The evidence supports the table more strongly than the proposed sentences.
@@ -104,3 +106,9 @@ Craig Vander Galien. Daniel Bourdeau and the Cyphersolver project identified the
 AI disclosure. OpenAI Codex recovered the keys, proposed readings and prepared the edition. Google Gemini worked on the structural analysis, checked readings and retranscribed selected scans. Claude Code coordinated the work. All model reviews were internal.
 
 Human review: Craig Vander Galien reviewed this reading.
+
+## Write-up check (15 Dec 2026)
+
+- Headline share: 6 of 49 estimated cipher words (12.2%), the documents counted as read in part only (README, "A reading must read"). The 8 of 76 above includes the documents marked decoded, not read.
+- replay.py no longer hashes profile.json or NOTES.md (ledger files that change after the edition); the other hashes are kept.
+- M316-041-0778 opened and the page crop cut from it. No image of the CAW pages is published.

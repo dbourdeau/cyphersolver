@@ -50,6 +50,10 @@ be reached from here. Files in `contributor_kvant/`.
 Outcome: **key recovered based on adjacent plaintext** (the gloss of the same letter), class read in part (0.92), key
 recovered, codes open 0.
 
+## Independent check (issue 2455, 14-15 Dec 2026)
+
+Brice Dudout, a maintainer, with Claude drafting, made a blind transcription of the six lines (121 groups, Riksarkivet R0002229_00334) and applied the key unchanged: all 121 groups agree with `transcription.txt` and the key gives `decryption.txt` letter for letter, except one group its blind pass could not read (L4 g13, the blot). Doubtful signs were put to a human reader on shape plates with control questions (3/3 and 3/3 right, shapes only, values converted afterwards): L4 g13 is 34 (see above), [h]inten is 36 (not 63, three crops), and L4 g17 = 70, L1 g20 = 46, L5 g7 = 98 are confirmed. The questions were chosen where a count could move, so agreements are informative and a "change" answer is no error rate. Not strictly blind: the transcription was made before the detailed reading of `transcription.txt`, but the verifier cannot rule out having seen it. The count stays 23/25 (92.0%); 95% is not reachable. Checked here from the issue; the scan was not opened.
+
 ## Prior art
 
 The chancery gloss on the leaf (above). DECODE, editions and literature not searched here; his plan records no target
@@ -59,8 +63,9 @@ folder or PR for the item on 9 Dec 2026.
 
 - [h]inten (line 4): the cipher has 36 (e) where the sense wants h - blocker: illegible; a writer's slip, read as written
   and counted as a hole
-- D[o]rff (line 4): the group after 30 is overwritten (read 34, e) - blocker: illegible; the overwritten figure cannot be
-  read with certainty on the archive's largest image
+- D[o]rff (line 4): the group after 30 reads 34 (e), where the sense wants o - blocker: too-short; a writer's overwriting or
+  slip kept as a hole; both digits were readable to a human on a shape plate (14-15 Dec 2026, issue 2455), so it is no
+  longer illegible, and 21 (o) is not supported
 
 ## Escalation
 
@@ -70,12 +75,11 @@ folder or PR for the item on 9 Dec 2026.
 - [n/a] known-keys: the table is rebuilt from the gloss of the same letter.
 - [x] print: one web search (9 Dec 2026: Wrangel, 1628, Liebenau, Cossacks, dragoons, cipher): no edition or decipherment found; the printed series of letters to Gustav II Adolf not searched by hand.
 - [x] key-rebuild: every group of the six lines has a value.
-- [x] retry: both holes re-read on the image in round 29; the overwrite stays unread.
+- [x] retry: both holes re-read on the image in round 29; the overwrite was not read then; a human plate answer (issue 2455) reads it as 34 (e), a slip kept as a hole.
 
 ## Transcription doubts
 
-- the group after 30 in line 4 (*derff*) - read: 34 (e); checked: image, decode; heavily overwritten, the figure under or
-  over it not certain; the sense wants o (17, 19 or 21); counted as a hole.
+- the group after 30 in line 4 (*derff*) - read: 34 (e); checked: image, decode; heavily overwritten; a human reader (Brice Dudout, shape plate, 14-15 Dec 2026, issue 2455) read the first digit as 3 and the last as 4, so 34 as read here, and 21 (o) is not supported; the sense wants o (17, 19 or 21), so a writer's slip counted as a hole.
 - 36 in line 4 (*einten*) - read: 36 (e); checked: image, decode; clearly 36 on the image; the sense wants h (60, 62, 63);
   a writer's slip, counted as a hole.
 - 94·98 in line 5 (*hulle*) - read: 94 98 (his); checked: image, decode (94 and 98 are both l); the second group looks like 94 on the image; both are l,

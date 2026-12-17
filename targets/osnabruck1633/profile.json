@@ -139,7 +139,8 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 778 tokens, 21 types, la-letters order 4: reading -2.234 per letter; random keys -6.871 (z 8.9); key annealed onto shuffled ciphertext best -4.161 (mean -4.227, z 27.7); annealer on the real text -2.234. Verdict: pass.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-15", "kind": "verification", "what": "Independent AI blind transcription and decode of L01-L20 (104 words) from the MDZ scan, plus a 4x re-check of the six discrepancies in NOTES (minimumnz with Gemini 4 Neon, issue 2429): five agree with the adopted reading; the last glyph of L19 word 2 is read as 7, a writer's slip for g (dispensator), supported by a 3x crop at the AI review. Recorded in NOTES and the slips list of reading_en.md; the frozen transcription.txt and decryption.txt are not edited. verify_replay.py rerun here. No person checked the scans.", "result": "worked", "technique": ["other"]}
  ],
  "outcome": {
   "validation": {
@@ -185,7 +186,8 @@
   ],
   "verification": [
    "statistical test",
-   "historical consistency"
+   "historical consistency",
+   "independent verification"
   ],
   "provenance": "contributed",
   "credits": [
@@ -194,7 +196,8 @@
     "role": "new cipher with solution",
     "note": "first break of catalogue #2184 (BSB Clm 10415 fol. 161r, besieged Osnabrück 13 Aug 1633): dual blind transcription, automatic ciphertext-only SA solve, RFC 3161 split-half validation, Latin reading and English translation",
     "date": "2026-12-13"
-   }
+   },
+   {"who": "minimumnz", "role": "verification", "note": "With Gemini 4 Neon (Medium), an AI: blind transcription and decode of L01-L20 (104 words) from the MDZ scan, 4x re-check of the six NOTES discrepancies; read the last glyph of L19 word 2 as 7 (writer's slip for g). No person checked the scans.", "date": "2026-12-15", "source": "https://github.com/dbourdeau/cyphersolver/issues/2429"}
   ],
   "gaps": [
    {

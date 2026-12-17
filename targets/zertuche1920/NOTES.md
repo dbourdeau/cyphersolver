@@ -12,6 +12,10 @@
 - **5508** (1920-06, Juan C. Zertuche → Álvaro Obregón). Zertuche discusses a circular and an order concerning federal troops entering Chiapas. Parts of the name, verbs and final date word are damaged. Marginal pencil letters are visible on the opening numbers. They were not used to choose the table; the two words under them are the table's exact output.
 - **5509** (1920-07-19, Juan C. Zertuche → Álvaro Obregón). In telegram 783, marked Indescifrable in the margin, Zertuche warns of serious disturbances, reports Villista activity in [Chihuahua] and discontent in the capital, and blames the government's ineptitude. He criticizes Calles and the president, whose attitude he calls complacencia apostólica. His predictions and political accusations are attributed to him. The June and July fits agree on the first three bands; of the four July signs in the fourth band, three read with the June table, which is used here.
 
+## Places, dates and context
+
+From the vetting of catalogue items 5508 and 5509 (8 December 2026, dbourdeau with Codex), recorded here because the entries leave the catalogue; not re-checked against the images for the write-up. 5508 is telegram No. 34 from Tapachula, Chiapas, with a Culiacán office stamp of 30 June 1920 (the day on the form is 29 or 30); PDF pp. 6–7 are the retransmission of 2 July from Arriaga. Obregón's telegram of 6 July (p. 8) asks about the missing repeat of the urgent cipher of 30 June. 5509 is telegram No. 783, Mexico City, 19 July 1920, with "Indescifrable" written across the first page; a telegram of 20 July in UNM item 3317, p. 16, reports that Zertuche's message could not be deciphered.
+
 ## The key
 
 The four rows begin at signs 01, 27, 53 and 79 and count forward through A–Z, with wraparound, from the letters D T O R. Fitted to the training signs of 5508 (143 signs); DTOR led the next row starts by 20 nats; its own 14-sign reserve is weak (1 of 199 shuffles as high). The same table reads the separate July telegram 5509 (0 of 199 shuffles). 00 has no value.

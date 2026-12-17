@@ -2,7 +2,7 @@
 
 A sign token is one whitespace-separated token of signs.tsv that is not a grouping slash (/), a punctuation
 token (. , ; =) or a clear word marked with !. Photographed nulls count as sign tokens. On that rule the upper
-notice has 133 sign tokens and the lower 362; a plain split that keeps the punctuation gives 137 and 375."""
+notice has 133 sign tokens and the lower 360; a plain split that keeps the punctuation gives 137 and 373."""
 import csv
 from pathlib import Path
 

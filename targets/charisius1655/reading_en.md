@@ -2,7 +2,7 @@
 
 **Shelfmark:** Rigsarkivet (Copenhagen), Tyske Kancelli, Udenrigske Afdeling (TKUA), Speciel del, Nederlandene B.44 (1646–59), inner folder *Relationer fra Resident Peder Charisius 1655*, Arkivalieronline unit `261381`, image `441` right (API image `48902531`). Catalogue `#2542`.
 
-**Key source:** 100% external — reconstructed strictly from marginally-glossed passages in Paul von Klingenberg's embassy journal A (`TKUA Nederlandene`, Arkivalieronline unit `673416`, pp. 270, 685–686, 851–854, 886, 894–896, 946–947, 1086–1088, 1280, 1288–1289; 1666–1667). Zero parameters fitted on `#2542`. **77/83 (92.77%)** non-deleted cipher tokens decode mechanically (`51/51` graphic letter signs = 100%; `26/32` nomenclator numbers = 81.25%).
+**Key source:** 100% external — reconstructed strictly from marginally-glossed passages in Paul von Klingenberg's embassy journal A (`TKUA Nederlandene`, Arkivalieronline unit `673416`, pp. 270, 685–686, 851–854, 886, 894–896, 946–947, 1086–1088, 1280, 1288–1289; 1666–1667). Zero parameters fitted on `#2542`. **77/83 (92.77%)** non-deleted cipher tokens decode mechanically (`50/50` graphic letter signs; `27/33` numbers).
 
 ---
 

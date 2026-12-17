@@ -1,0 +1,7 @@
+# English Translation: R0000913_00183 (Riga, 7 April 1707 — Spread 00183L–R)
+
+... communication with Riga is thereby made all the more difficult. Indeed, the enemy also feels his own share of hardship herein, since the Cossacks' and Tatars' horses must presently feed on stubble in the fields and on the heath; yet the convenience that they receive supplies downriver by barges (*Strusen*) from Vitebsk and Polotsk enables them to restore their men and horses to strength faster than ours and to make good their shortage of provisions.
+
+2. Since reliable intelligence also arrives at this very moment that on this side of the Dvina all of Polish Livonia up to Pskov (*Plesko*) is likewise already filled with the regiments that had been before Viborg—[up to [290] strong]—and General Zawisza likewise reports that many Muscovites are moving down through Lithuania toward Vilnius (*Wilna*); from which it is to be inferred that the field regiments and the city of Riga are to be attacked from all sides simultaneously, I am forced to weaken the field troops and, first of all, to draw Major-General [Schlippenbach's / Schiz's?] and my own regiment, as well as [Sachs's] and Stahl's battalions, into the city as soon as the ice leaves the Dvina, and with the remaining field troops consequently to take such measures as I shall judge most advantageous to Your Royal Majesty's interest in view of the enemy's movements.
+
+3. Meanwhile it is to be lamented that I almost ...
