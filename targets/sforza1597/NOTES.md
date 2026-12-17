@@ -431,3 +431,10 @@ R5463 is catalogue 2410, one page, 37 rows, ASMi Carteggio Visconteo-Sforzesco c
 - the three value changes *con* (G094), *et* (G112, G047): read from context; the two *et* signs look like one on the image.
 - the dotted s (twice) and the n with two dots below (six times): taken as quick forms of s and n.
 - row 21 *mer* for *per* and the final *et*: kept as the cipher gives them.
+
+## 17 Dec 2026 (later): families E2, F1, F4, H and J record moved to register-key targets (pointers; issues #2569, #2570, #2573, #2579, #2580)
+- **Family F4 (catalogue 2411; R5465):** read with Federico da Montefeltro's key, Albertoni 97 f. 75r, in `targets/montefeltro1458/`. The 6 Nov split of F4 from R5464 (2409) was wrong: the same key sheet (issue review of #2579/#2581). Our first machine key and prabal-rje's partial decode (`outside_prabal-rje_2026-11-12/r5465/`) stay here and are credited there.
+- **Family H (catalogue 2406; R5448, R5449):** read with the key with Otto del Carretto, Albertoni 97 f. 69v, in `targets/ottocarretto1458/` (R5448 read in part, burnt top). The family note "possibly a syllabic table" was right: f. 69v has a vowel-consonant group table.
+- **Family E2 (catalogue 2412; R5433, R5435):** read with DECODE R5318 'Nicodemus' (Brice Dudout's identification) in `targets/tranchedini1451/`, a sibling of `targets/tranchedini1446/`.
+- **Family J (catalogue 2408):** R5391 read in `targets/gradi1461/` with the key 'Cum nobili Blasio de Gradi'; Andrew Beling's `r5391_parallel_text.md` stays here: the small text at the foot is a decipherment of the cipher passages. R5380 and R5439 stay in 2408.
+- **Family F1 (catalogue 2404; R5459, R5460):** read in `targets/gradi1461/` with the same Blasio de Gradi key. Correction to the 6 Nov notes below: the R5460 postscript reads *soto p(ro)misione de la fede che retornera de qui a uno meise* (not *pretensione de la fera ... mese*), and R5460 is cart. 1597 no. 160 (the leaf is marked 153), not "cart. 153". The 6 Nov text is kept as history.

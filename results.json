@@ -30,14 +30,6 @@
      "where": "[`targets/times1874kate/`](targets/times1874kate/) · [write-up](https://cyphersolver.com/times1874kate.html)"
     },
     {
-     "target": "Sforza chancery letters in graphic signs, Milan, undated (1450s&ndash;60s), ASMi Carteggio Visconteo-Sforzesco, Potenze sovrane, Cancelleria segreta, Chiavi e cifrari, cart. 1597: no. 164, stamped leaves 158&ndash;159 (DECODE R5464, catalogue 2409) and no. 163 (DECODE R5463, catalogue 2410); read in part",
-     "date": "unknown",
-     "landed": "7 Nov 2026",
-     "extent": "partial",
-     "result": "Two letters, each in its own sign alphabet and key recovered from the ciphertext. R5464 (an envoy at the king's court on Pier Felice's mission and a league for the defence of both states): 622 of 862 words (72%; exact key output 56.6%, exact or marked 62.3%) on the project's CTTS key of 7 Nov 2026 with 14 values changed by William L. L. Williams V with Gemini (13 Dec 2026); Prabal Gupta's independent key agrees on 46 of 60 values; four mixed clusters read by context; not checked on the image. R5463 (a cipher teacher to Messer Zohane Antonio): 241 of 251 words (96.0%) by Jakub Fr&#261;ckiewicz (issue #2533) on Prabal Gupta's transcription and key, three values and 13 places changed; one AI review, image not checked here. The box's other letters: decoded, not read",
-     "where": "[`targets/sforza1597/`](targets/sforza1597/) · [write-up](https://cyphersolver.com/sforza1597.html)"
-    },
-    {
      "target": "**DJIM radiograms**, Berlin ↔ Moscow, nos. 785 and 786 (18 Dec 1920) and 3064 (7 Feb 1921), CAW-WBH I.301.8.660/6 pp. 29–31 and I.301.8.663/2 pp. 78–79 (catalogue 6722, 6723 and 6872 removed; 1314, 74 and two blocks of 669 decoded, not read; contributed by Craig Vander Galien, PR #2482)",
      "date": "18 Dec 1920–7 Feb 1921",
      "landed": "15 Dec 2026",
@@ -4354,6 +4346,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "Sforza chancery letters in graphic signs, Milan, undated (R5464 probably 1458&ndash;60), ASMi Carteggio Visconteo-Sforzesco, Potenze sovrane, Cancelleria segreta, Chiavi e cifrari, cart. 1597: no. 164, stamped leaves 158&ndash;159 (DECODE R5464, catalogue 2409) and no. 163 (DECODE R5463, catalogue 2410); read in part (both letters read, the box's other letters decoded, not read)",
+     "date": "unknown",
+     "landed": "7 Nov 2026",
+     "extent": "partial (the two letters: 1,184 of 1,204 cipher words, 98.3%)",
+     "result": "**Read after matching with key from external sources** (R5464): Jakub Fr&#261;ckiewicz (issue #2581) matched R5464 to Federico da Montefeltro's key sheet of 10 June 1457, Biblioteca Statale di Cremona, ms. Albertoni 97, f. 75r (DECODE R2853; the key of targets/montefeltro1458, catalogue 2411 and 2633), made a new sign list and read the whole letter: 943 of 953 words unmarked (98.9%), decode reproduced on 83 of 83 rows. The writer (Federico, inferred) reports his envoy Pierofelice's mission to the King of Sicily: a league for the defence of the states and a contract shared in thirds with the Pope, no attack without the Florentines (probably mid-1458 to early 1460, inferred). It replaces the 72% reading of 13 Dec 2026 (the project's CTTS key with 14 values changed by William L. L. Williams V; Prabal Gupta's key first), of whose 610 read words 433 agree. R5463 (a cipher teacher to Messer Zohane Antonio), key from the ciphertext: 241 of 251 words (96.0%) by Jakub Fr&#261;ckiewicz (issue #2533) on Prabal Gupta's transcription and key. One AI-assisted reader for each; images checked here at one row. The box's other letters: decoded, not read",
+     "where": "[`targets/sforza1597/`](targets/sforza1597/) · [write-up](https://cyphersolver.com/sforza1597.html)"
+    },
     {
      "target": "**Adam Ludwig Lewenhaupt (Riga) → Charles XII**, cipher dispatch of 7 April 1707, Riksarkivet, Livonica II, SE/RA/2402/2402.1/C/III/122, digital volume R0000913, images 00182, 00183 and 00185 (uncatalogued; contributed by Viktor Kvant with AI agents, PR #2481)",
      "date": "7 Apr 1707",
