@@ -7,7 +7,7 @@
    "id": "R5500",
    "read": "read in part",
    "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, Potenze sovrane, Cancelleria segreta, Chiavi e cifrari, cart. 1598, no. 26 (DECODE R5500)",
-   "date": "undated; about 1513-1515, inferred by the contributor from the people (Filonardi's nunciature, Schiner, Massimiliano Sforza's duchy); the 1514 of the folder name is that inference",
+   "date": "undated; about 1513-1515, inferred by the contributor from the people; likely Nov 1513 - summer 1514 if Gorio is Goro Gheri, then nuncio with Filonardi in Switzerland (Wirz 1895; an inference); the 1514 of the folder name is that inference",
    "year": "unknown",
    "country": "Italy",
    "route": "several unnamed writers (siamo stati) -> [V. Ex.], probably the Duke of Milan (inferred)",
@@ -31,14 +31,14 @@
     "by": "llm from images",
     "source": "DECODE R5500 image (Milan State Archives); sign list by Jakub Frąckiewicz (one AI-assisted reader, Anthropic Claude; no blind second transcription)",
     "image_quality": "fair",
-    "notes": "23 rows. --measure --drop-first counts 917 tokens with gap marks and clear words; the review's decoder counts 914 signs (81 labels, 3 nulls, 3 holes, 4 doubtful). Row 1 checked on the image by the review of #2583; the rest not checked here."
+    "notes": "23 rows. --measure --drop-first counts 917 tokens with gap marks and clear words; the review's decoder counts 914 signs (81 labels, 3 nulls, 3 holes, 4 doubtful). Row 1 checked on the image by the review of #2583; the rest not checked here. Doubtful signs looked at on the image 17 Dec 2026 (NOTES.md, Transcription doubts)."
    }
   },
   {
    "id": "R5553",
    "read": "read in part",
    "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, Potenze sovrane, Cancelleria segreta, Chiavi e cifrari, cart. 1598, no. 79 (DECODE R5553)",
-   "date": "undated; about 1513-1515, inferred by the contributor (as R5500)",
+   "date": "undated; about 1513-1515, inferred by the contributor (as R5500); Gorio's letters to the Pope suggest the same months as R5500 (an inference)",
    "year": "unknown",
    "country": "Italy",
    "route": "an unnamed writer -> la Signoria Vostra, probably the Duke of Milan (inferred)",
@@ -62,7 +62,7 @@
     "by": "llm from images",
     "source": "DECODE R5553 image (Milan State Archives); sign list by Jakub Frąckiewicz (one AI-assisted reader, Anthropic Claude; no blind second transcription)",
     "image_quality": "poor",
-    "notes": "32 rows; the right edge is torn away in rows 1-17 and a large hole cuts rows 28-31. --measure --drop-first counts 1,039 tokens with gap marks; the review's decoder counts 1,015 signs (73 labels, 7 nulls, 24 gaps or holes, 4 doubtful). Not checked on the image here."
+    "notes": "32 rows; the right edge is torn away in rows 1-17 and a large hole cuts rows 28-31. --measure --drop-first counts 1,039 tokens with gap marks; the review's decoder counts 1,015 signs (73 labels, 7 nulls, 24 gaps or holes, 4 doubtful). Not checked on the image here. Doubtful signs looked at on the image 17 Dec 2026 (NOTES.md, Transcription doubts)."
    }
   }
  ],
@@ -100,7 +100,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "No decipherment found: DECODE N/A, catalogue 2636 open, no reading in the repository; printed editions (Eidgenössische Abschiede, Falck's correspondence) not searched.",
+   "where": "No decipherment found: DECODE N/A, catalogue 2636 open, no reading in the repository; Wirz, Akten ... Curie zu der Schweiz (1895) searched 17 Dec 2026, no copy or parallel; Eidgenössische Abschiede, Büchi's Schiner correspondence and any Falck edition not searched.",
    "found": "not found",
    "used": false
   },
@@ -178,9 +178,79 @@
    "kind": "literature search",
    "what": "Prior art: catalogue 2636 open, no repository hits for R5500, R5553 or Verulano, DECODE N/A. The Swiss editions (Eidgenössische Abschiede, Peter Falck's correspondence) and Cerioni (1970) not searched.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 1909 tokens, 88 types, it-cinquecento order 4: reading -2.115 per letter; random keys -4.52 (z 6.5); key annealed onto shuffled ciphertext best -2.876 (mean -2.893, z 63.4); annealer on the real text -2.355. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Top strips of all 93 key records of ASMi cart. 1598 and all 115 key sheets of cart. 1597 scanned for an alphabet of two-letter signs. R5300, R5311 (Stephanus Taberna) and R5313 have one; none has this key's values (a = ab, c = ca, e = dx, o = q). R5311 turned out to be the key of capituli1520.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "literature search",
+   "what": "Wirz, Akten über die diplomatischen Beziehungen der römischen Curie zu der Schweiz 1512-1552 (Quellen zur Schweizer Geschichte 16, 1895), archive.org OCR full text, searched for Verulan-, Falco, Goro/Gheri, Constantio, Parma, Piacenza, Vigevano: no copy or parallel of R5500/R5553; context found for Goro Gheri (sent to the Swiss with Filonardi in autumn 1513, recalled to Rome), a protonotary Constantio (briefs of Oct 1513), Pietro Falco of Fribourg, the Swiss pensions and Parma/Piacenza (Cardinal de' Medici to Filonardi, 3 Apr 1515). Eidgenössische Abschiede 3.2, Büchi's Schiner correspondence and any Falck edition not found online and not searched.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "what": "The 8 signs marked doubtful in the two sign lists looked at on the full-resolution DECODE images (rows cropped and enlarged): two at the edges of the large hole of R5553 and one at its torn edge are partly lost; one in each letter is blotted or written over; three are clear but seen once.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Key replay (replay.py, docs/_replay.py): of 447 words of the reading in the cipher passages 422 are the key's output (94.4%), 25 differ with a mark, 0 without; 20 code-sign places without a key value.",
+   "result": "worked"
   }
  ],
  "outcome": {
+  "validation": {
+   "date": "2026-12-17",
+   "model": "it-cinquecento",
+   "file": "validation.tsv",
+   "tokens": 1909,
+   "types": 88,
+   "tokens_per_type": 21.69,
+   "score": -2.115,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -4.52,
+     "sd": 0.372,
+     "max": -3.748,
+     "z": 6.5,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.893,
+     "sd": 0.012,
+     "max": -2.876,
+     "z": 63.4,
+     "p": 0.1429
+    }
+   },
+   "power": -2.355,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.115; polyphony 0.0; 20 unread tokens left out; annealer on the real text from random keys reached -2.355"
+  },
   "method": "key recovered from ciphertext-only",
   "method_basis": "One key for both letters, recovered from the ciphertext of R5500 by the contributor (issue #2583) and applied to R5553; the review of #2583 re-ran the recovery independently from the ciphertext and reached the same text (97% sign agreement).",
   "contribution": [
@@ -191,7 +261,7 @@
   "fraction_read_method": "measured",
   "fraction_read_source": "reading.md, cipher words of both letters (bold text): 418 of 491 unmarked; code tags, supplied or corrected letters (the [n<u] places included) and holes counted as unread (review of #2583 counts, 17 Dec 2026).",
   "key": "partial",
-  "key_evidence": "The key built on R5500 reads R5553, a second letter in the same sign set, as connected Italian; an independent ciphertext-only re-run (review of #2583) reached 97% sign agreement with it.",
+  "key_evidence": "R5500 and R5553 are two letters in the same sign set and the one key reads both as connected Italian (the contributor built it on R5500 and applied it to R5553, setting the rare signs of each from its words); an independent ciphertext-only re-run (review of #2583) reached 97% sign agreement with it; the statistical test passes (random keys z 6.5, above every shuffled refit). No key sheet or parallel text was found (17 Dec 2026).",
   "codes_open": {
    "open": 4,
    "total": 6,
@@ -199,9 +269,10 @@
   },
   "verification": [
    "matched control",
-   "historical consistency"
+   "historical consistency",
+   "statistical test"
   ],
-  "notes": "Contributed. R5500 207 of 229 cipher words unmarked (90.4%; 96.1% if code tags and the gn habit count as read, the review's figure); R5553 211 of 262 (80.5%), with physical loss along the right edge and a hole. One AI-assisted reader, no blind second transcription. Not written up yet: print not searched.",
+  "notes": "Contributed. R5500 207 of 229 cipher words unmarked (90.4%; 96.1% if code tags and the gn habit count as read, the review's figure); R5553 211 of 262 (80.5%), with physical loss along the right edge and a hole. One AI-assisted reader, no blind second transcription. Written up 17 Dec 2026 as read in part, open avenues; key sheets of cart. 1597/1598 and Wirz (1895) searched, no key and no parallel text.",
   "provenance": "contributed",
   "gaps": [
    {

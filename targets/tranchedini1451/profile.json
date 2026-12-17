@@ -31,8 +31,12 @@
    "transcription": {
     "by": "llm from images",
     "source": "DECODE R5433 image (Milan State Archives), read by Jakub Frackiewicz (one AI-assisted reader, Claude, who knew the context and any earlier decode); his sign list copied unchanged",
-    "image_quality": "poor",
-    "notes": "Token count by --measure --drop-first includes words in clear and gap marks. Seen by this project only as a small image."
+    "image_quality": "fair",
+    "notes": "Token count by --measure --drop-first includes words in clear and gap marks. Row 1 compared sign by sign with the DECODE image (1290 x 586 px) at the write-up, 17 Dec 2026: agrees."
+   },
+   "places": {
+    "from": "Florence",
+    "to": "Milan"
    }
   },
   {
@@ -63,8 +67,12 @@
    "transcription": {
     "by": "llm from images",
     "source": "DECODE R5435 image (Milan State Archives), read by Jakub Frackiewicz (one AI-assisted reader, Claude, who knew the context and any earlier decode); his sign list copied unchanged",
-    "image_quality": "poor",
-    "notes": "Token count by --measure --drop-first includes words in clear and gap marks. Seen by this project only as a small image; five signs marked doubtful by the contributor."
+    "image_quality": "fair",
+    "notes": "Token count by --measure --drop-first includes words in clear and gap marks. The five signs the contributor marked doubtful compared with the DECODE image (945 x 579 px) and with R5318 at the write-up, 17 Dec 2026: four resolved, one (ra, row 4) kept doubtful."
+   },
+   "places": {
+    "from": "Florence",
+    "to": "Milan"
    }
   }
  ],
@@ -162,6 +170,21 @@
    "kind": "control",
    "what": "Intake: reading files built from his edition and measured (88 cipher words, 0 holes; five doubtful signs in R5435 read as sense).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Write-up: R5433 row 1 compared sign by sign with the DECODE image (agrees, with a struck sign and 'o- x' written above it); the five doubtful signs of R5435 compared with the image and with R5318: se, t (= i, a dagger-like cross), fa and me2 (a plain left triangle, one of R5318's two me signs; d'accor{+do}{-me} stays an emendation) resolved; ra kept doubtful.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "literature search",
+   "what": "Print escalation: web search for an edition of Nicodemo Tranchedini's Florentine dispatches of the early 1450s (Carteggi diplomatici fra Milano sforzesca e Firenze; Fieschi and Campofregoso 1451): none found online; print volumes not reachable here.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -180,19 +203,15 @@
    "key confirms",
    "historical consistency"
   ],
-  "notes": "Contributed. One AI-assisted reader made both sign lists; no blind second transcription; the letters and R5318 were not seen here. Sibling of targets/tranchedini1446 (same key sheet).",
+  "notes": "Contributed. One AI-assisted reader made both sign lists; no blind second transcription. At the write-up (17 Dec 2026) the DECODE images of both letters and of R5318 were looked at: R5433 row 1 and the doubtful signs of R5435 agree with the sign lists. Sibling of targets/tranchedini1446 (same key sheet).",
   "provenance": "contributed",
   "gaps": [
    {
-    "item": "five doubtful signs in R5435",
-    "blocker": "workable"
+    "item": "one doubtful sign in R5435 (ra, row 4, in prasta)",
+    "blocker": "illegible"
    },
    {
     "item": "the clear 'M.' in R5435 row 1",
-    "blocker": "workable"
-   },
-   {
-    "item": "R5318 and the letters not seen by the maintainers",
     "blocker": "workable"
    },
    {
@@ -200,7 +219,7 @@
     "blocker": "workable"
    },
    {
-    "item": "printed Tranchedini letters not searched",
+    "item": "printed Tranchedini letters not seen (no edition found online, 17 Dec 2026)",
     "blocker": "needs-physical-access"
    },
    {

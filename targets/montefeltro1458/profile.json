@@ -32,7 +32,7 @@
     "by": "llm from images",
     "source": "DECODE R5559 image (Milan State Archives), read by Jakub Frackiewicz (one AI-assisted reader, Claude, who knew the context and any earlier decode); his sign list copied unchanged",
     "image_quality": "fair",
-    "notes": "Token count by --measure --drop-first includes words in clear and gap marks. Row 5 compared at full resolution by the issue review of #2567; the rest not checked."
+    "notes": "Token count by --measure --drop-first includes words in clear and gap marks. Row 5 compared at full resolution by the issue review of #2567; the doubtful sign of row 1 at the write-up (17 Dec 2026); the rest not checked."
    }
   },
   {
@@ -64,7 +64,7 @@
     "by": "llm from images",
     "source": "DECODE R5556 image (Milan State Archives), read by Jakub Frackiewicz (one AI-assisted reader, Claude, who knew the context and any earlier decode); his sign list copied unchanged",
     "image_quality": "fair",
-    "notes": "Token count by --measure --drop-first includes words in clear and gap marks. Not compared sign by sign with the images by this project except where NOTES.md says so; DECODE login needed."
+    "notes": "Token count by --measure --drop-first includes words in clear and gap marks. The doubtful signs (NOTES.md, Transcription doubts) and row 5 of R5556 compared on the full-resolution DECODE image at the write-up (17 Dec 2026); the rest not compared sign by sign."
    }
   },
   {
@@ -96,7 +96,7 @@
     "by": "llm from images",
     "source": "DECODE R5556 image (Milan State Archives), read by Jakub Frackiewicz (one AI-assisted reader, Claude, who knew the context and any earlier decode); his sign list copied unchanged",
     "image_quality": "fair",
-    "notes": "Token count by --measure --drop-first includes words in clear and gap marks. Not compared sign by sign with the images by this project except where NOTES.md says so; DECODE login needed."
+    "notes": "Token count by --measure --drop-first includes words in clear and gap marks. The doubtful signs (NOTES.md, Transcription doubts) and row 5 of R5556 compared on the full-resolution DECODE image at the write-up (17 Dec 2026); the rest not compared sign by sign."
    }
   },
   {
@@ -128,7 +128,7 @@
     "by": "llm from images",
     "source": "DECODE R5555 image (Milan State Archives), read by Jakub Frackiewicz (one AI-assisted reader, Claude, who knew the context and any earlier decode); his sign list copied unchanged",
     "image_quality": "fair",
-    "notes": "Token count by --measure --drop-first includes words in clear and gap marks. Not compared sign by sign with the images by this project except where NOTES.md says so; DECODE login needed."
+    "notes": "Token count by --measure --drop-first includes words in clear and gap marks. Not compared sign by sign with the image by this project."
    }
   },
   {
@@ -160,7 +160,7 @@
     "by": "llm from images",
     "source": "DECODE R5563 image (Milan State Archives), read by Jakub Frackiewicz (one AI-assisted reader, Claude, who knew the context and any earlier decode); his sign list copied unchanged",
     "image_quality": "fair",
-    "notes": "Token count by --measure --drop-first includes words in clear and gap marks. Not compared sign by sign with the images by this project except where NOTES.md says so; DECODE login needed."
+    "notes": "Token count by --measure --drop-first includes words in clear and gap marks. The doubtful signs (NOTES.md, Transcription doubts) and row 5 of R5556 compared on the full-resolution DECODE image at the write-up (17 Dec 2026); the rest not compared sign by sign."
    }
   },
   {
@@ -192,7 +192,7 @@
     "by": "llm from images",
     "source": "DECODE R5465 image (Milan State Archives), read by Jakub Frackiewicz (one AI-assisted reader, Claude, who knew the context and any earlier decode); his sign list copied unchanged",
     "image_quality": "fair",
-    "notes": "Token count by --measure --drop-first includes words in clear and gap marks. Rows 1.22-1.23 compared on the image by the issue review of #2579 (the clerk slip mandar[e<b] is on the leaf); p. 3 not seen by this project."
+    "notes": "Token count by --measure --drop-first includes words in clear and gap marks. Rows 1.22-1.23 compared on the image by the issue review of #2579 (the clerk slip mandar[e<b] is on the leaf). The local P2 image is a two-page spread (stamped 161, 162) holding pp. 2 and 3: rows 2.01 and 3.01 and every doubtful sign compared on the image at the write-up (17 Dec 2026)."
    }
   }
  ],
@@ -309,6 +309,18 @@
    "kind": "control",
    "what": "Intake: reading files built from his edition in this repository's marks and measured (2,446 cipher words, 18 holes); decryption files written by the review decoder.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "control",
+   "what": "Write-up: every doubtful sign of the six sign lists compared with the full-resolution DECODE images (enlarged, no overlay): 5 resolved (R5559 row 1 phi; R5556 row 21 lambda with a dot, the signature F; R5465 2.22m xo/phi both o; 2.34 an I with serifs where the sense needs n, the clerk's slip on the leaf; 3.25 a lying 8), 9 left marked (torn edges, folds, the slip's hole, faint ink), and the c- of R5465 1.19 found to be a reversed c with a bar. The local R5465 P2 image is a two-page spread holding pp. 2 and 3 (rows 2.01 and 3.01 matched), so p. 3 was seen after all.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "control",
+   "what": "Write-up: the name sign c under a wave compared in both encipherments (R5559 and R5556 row 5) at full resolution: c and a wave only, no small letter above, so the letters cannot tell Dux Calabrie from Florentini.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -327,7 +339,7 @@
    "key confirms",
    "historical consistency"
   ],
-  "notes": "Contributed. One AI-assisted reader made every sign list; no blind second transcription. Open: the c~ name sign (Florentini or Dux Calabrie), the R5465 p. 2 margin note, R5465 p. 3 not seen here.",
+  "notes": "Contributed. One AI-assisted reader made every sign list; no blind second transcription. Open: the c~ name sign (Florentini or Dux Calabrie; both letters show only c and the wave), the R5465 p. 2 margin note, the reversed-c sign of R5465 row 1.19. R5464, in the same key, is read in targets/sforza1597.",
   "provenance": "contributed",
   "gaps": [
    {
@@ -343,12 +355,12 @@
     "blocker": "workable"
    },
    {
-    "item": "R5465 p. 1 row 19: a c with one bar not on the sheet",
+    "item": "R5465 p. 1 row 19: a reversed c with a bar, not on the sheet as transcribed",
     "blocker": "workable"
    },
    {
-    "item": "R5465 p. 3 not seen by this project",
-    "blocker": "workable"
+    "item": "doubtful signs at torn edges, folds and the slip's hole (R5556 rows 16, 19, slip row 3; R5465 rows 2.22m-n, 3.05, 3.13, 3.23; R5563 row 1.07)",
+    "blocker": "illegible"
    },
    {
     "item": "holes in R5559 rows 6 and 11, R5556 rows 20-21 (filled from the twin copy)",

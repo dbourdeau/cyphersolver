@@ -5,9 +5,9 @@
  "documents": [
   {
    "id": "R5493",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, Potenze sovrane, Cancelleria segreta, Chiavi e cifrari, cart. 1598, no. 19 (DECODE R5493)",
-   "date": "undated; no date or names on the page. Neighbouring sheets of cart. 1598 are of the 1520s (no. 11 is of January 1529); the 1520 of the folder name is that inference only",
+   "date": "undated; no date or names on the page. The 1520 of the folder name came from the neighbouring sheets of cart. 1598 (1520s; no. 11 is of January 1529); the key sheet R5311 'Stephanus Taberna' (cart. 1597 no. 11), found on 17 Dec 2026, names a Cardinal of Valencia and a King of Aragon, which would point earlier; neither dates this page, and the year stays unknown",
    "year": "unknown",
    "country": "Italy",
    "route": "unknown (a summary of articles agreed with 'these [nauta]', hired lords)",
@@ -18,7 +18,7 @@
     "location": [
      "none"
     ],
-    "source": "No decipherment found; read with a key recovered from the ciphertext alone (contributed, issue #2582)."
+    "source": "No decipherment found; read with a key recovered from the ciphertext alone (contributed, issue #2582), then found on the key sheet R5311 'Stephanus Taberna' (cart. 1597 no. 11)."
    },
    "length": {
     "tokens": 616,
@@ -57,18 +57,18 @@
    ]
   },
   "nulls": {
-   "present": false
+   "present": true
   },
   "key_order": "unknown",
   "word_division": "none",
   "doubled_letters": "tt (b-), ff (mi, seen once)",
-  "sibling_key": "none known; R5490, filed with it in catalogue 2637, is in another sign set by the look of the image",
-  "notes": "30 labels in the key table, all used. The erit sign opens every article and is read che from the sense."
+  "sibling_key": "Key sheet 'Stephanus Taberna', ASMi cart. 1597 no. 11 (DECODE R5311): the same alphabet (all 20 letters used in R5493 agree) and the word signs che = erit, ff = mi, tt = b-; found by this project on 17 Dec 2026 after the key had been recovered. R5490, filed with R5493 in catalogue 2637, is in another sign set by the look of the image",
+  "notes": "30 labels in the key table, all used. The erit sign opens every article; the contributor read it che from the sense, and the key sheet R5311 gives che = erit. The sheet lists ll, gg, pp, ss, long s and ff as nulls ('insignificanti'); R5493's struck pp stands where a noun is needed and is left open."
  },
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "No decipherment found: DECODE N/A, catalogue 2637 open, no reading in the repository; print not searched.",
+   "where": "No decipherment found: DECODE N/A, catalogue 2637 open, no reading in the repository; print not searched (no date or names to look up). The key sheet R5311 in cart. 1597 (DECODE: key, no link to R5493) was found by this project after the reading.",
    "found": "not found",
    "used": false
   },
@@ -80,7 +80,8 @@
   "tools": [
    "the contributor's Python scripts (outside_KubaFracek_2026-12-17/run.py)",
    "decode.py (this folder)",
-   "the review's simulated-annealing re-run (scratch, not kept)"
+   "the review's simulated-annealing re-run (scratch, not kept)",
+   "key-sheet strips of cart. 1597 and 1598 (targets/sforza1597/sheets/ka, targets/sforza1598/sheets/kt*), viewed by eye"
   ],
   "models": [
    "Anthropic Claude (the contributor's AI-assisted reader; model not stated)"
@@ -152,48 +153,53 @@
   {
    "date": "2026-12-17",
    "kind": "literature search",
-   "what": "Prior art: catalogue 2637 open, no repository hits for R5493, DECODE N/A; print not searched.",
+   "what": "Prior art: catalogue 2637 open, no repository hits for R5493, DECODE N/A; print not searched (no date and no names in clear, so no edition can be chosen).",
    "result": "partial"
-  }
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "literature search",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Known-keys escalation (write-up session): the alphabet rows of all 93 key records of cart. 1598 (top strips sheets/kt00-kt07) and the 115 of cart. 1597 (strips sheets/ka, viewed in montages at reduced size) were looked over for an alphabet of paired Latin letters like R5493's. Three have one: R5300 (cart. 1598) and R5313 (cart. 1597) use the same kind of pair-letter alphabet with other values (R5300 agrees on d = bi, l = pu, t = f only); R5311 'Stephanus Taberna' (cart. 1597 no. 11) fits.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "R5311 read at full size from the DECODE image (key_r5311.tsv): all 20 letters used in R5493 have the contributor's sign among the sheet's forms (h = bj and i = mp by close shape), and the word signs che = erit, ff = mi and tt = b- agree. So the contributor's [che] (9 places) and the ff of offesi are the key's values. The sheet's names (Cardinale de Valenza, Papa, Re de Ragona, Veneziani) and nulls (ll, gg, pp, ss, long s, ff) do not give pp, M+ or nauta a value; it lists pp as a null, while R5493's pp is struck through and stands where a noun is needed, so it stays open.",
+   "result": "worked"
+  },
+  {"date": "2026-12-17", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 605 tokens, 27 types, it-cinquecento order 4: reading -2.109 per letter; random keys -4.846 (z 5.8); key annealed onto shuffled ciphertext best -3.073 (mean -3.092, z 56.2); annealer on the real text -2.701. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-17", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 605, "types": 27, "tokens_per_type": 22.41, "score": -2.109, "nulls": {"random keys": {"n": 200, "mean": -4.846, "sd": 0.473, "max": -3.593, "z": 5.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.092, "sd": 0.017, "max": -3.073, "z": 56.2, "p": 0.1429}}, "power": -2.701, "verdict": "pass", "notes": "claimed per-occurrence score -2.109; polyphony 0.0; 7 unread tokens left out; annealer on the real text from random keys reached -2.701"}, 
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Key recovered from the ciphertext alone by the contributor (issue #2582); the review of #2582 re-ran the recovery independently from the ciphertext and reached the same text (84.5% sign agreement, his key scoring higher).",
+  "method_basis": "Key recovered from the ciphertext alone by the contributor (issue #2582); the review of #2582 re-ran the recovery independently from the ciphertext and reached the same text (84.5% sign agreement, his key scoring higher). Afterwards this project found the same alphabet and the word signs che, ff and tt on the key sheet 'Stephanus Taberna' (ASMi cart. 1597 no. 11, DECODE R5311).",
   "contribution": [
    "none"
   ],
-  "class": "read in part",
-  "fraction_read": 0.889,
+  "class": "read",
+  "fraction_read": 0.954,
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading.md, cipher words (bold text): 136 of 153 unmarked; code tags ([che] 9, [pp.] 4, [X] 2, [nauta] 1) and the supplied letter of of[f]esi counted as unread (review of #2582 counts, 17 Dec 2026). With [che] as read: 145 of 153 (94.8%).",
-  "key": "partial",
+  "fraction_read_source": "reading.md, cipher words (bold text): 153; 136 plain, 9 [che] and of[f]esi read as the key sheet R5311 gives them (erit = che, mi = ff), 7 code tags unread ([pp.] 4, [X] 2, [nauta] 1): 146 of 153 = 95.4%. Before the sheet: 136 of 153 (88.9%).",
+  "key": "recovered",
   "codes_open": {
    "open": 3,
    "total": 4,
    "tokens_open": 7
   },
-  "verification": [
-   "matched control"
-  ],
-  "notes": "Contributed. Read in part, narrowly: 88.9% unmarked, 94.8% with the erit sign as che. One AI-assisted reader, no blind second transcription. Not written up yet: print not searched, no date.",
+  "verification": ["matched control", "key confirms", "statistical test"],
+  "notes": "Contributed reading; key confirmed by the key sheet R5311 found here. 146 of 153 cipher words read (95.4%); the code signs pp, M+ and nauta are open. One AI-assisted reader made the sign list, no blind second transcription. No date: the folder's 1520 is an inference from the neighbouring sheets, and the key sheet's names point earlier.",
   "provenance": "contributed",
   "gaps": [
    {
-    "item": "code signs pp [pp.] (4), M+ [X] (2), nauta (1) without a sure value",
+    "item": "code signs pp [pp.] (4), M+ [X] (2), nauta (1) without a value",
     "blocker": "open-codes",
-    "detail": "pp very probably papa"
-   },
-   {
-    "item": "erit read che from the sense (9 places)",
-    "blocker": "open-codes"
-   },
-   {
-    "item": "of[f]esi: the ff sign occurs once, f set from the word",
-    "blocker": "too-short"
-   },
-   {
-    "item": "sign list by one AI-assisted reader; image checked for the heading and articles 1-2 only",
-    "blocker": "workable"
+    "detail": "not on the key sheet R5311; it lists pp among the nulls, but R5493's pp is struck through and stands where a noun is needed; a sibling letter in the same key or a parallel text could settle them"
    }
   ],
   "credits": [
@@ -229,11 +235,11 @@
      "translation.md"
     ],
     "language": "it",
-    "state": "read in part",
-    "summary": "Eight articles of a condotta: the hired lords ([nauta]) are to serve with person, state and company, help those hired by the [pp.] (very probably the Pope) or the [X], take an advance of five pays and ride within twenty days, hold the muster, obey the captains of the [pp.] and ratify within fifteen days.",
+    "state": "read",
+    "summary": "Eight articles of a condotta: the hired lords ([nauta]) are to serve with person, state and company, help those hired by the [pp.] or the [X], take an advance of five pays and ride within twenty days, hold the muster, obey the captains of the [pp.] and ratify within fifteen days. Undated; the key is the sheet 'Stephanus Taberna' of cart. 1597.",
     "cipher_words": 153,
-    "holes": 17,
-    "read_share": 0.889,
+    "holes": 7,
+    "read_share": 0.954,
     "reading_review": {
      "grade": "A",
      "by": "Issue review of #2582 (AI agent, for the maintainers); not a person",
@@ -243,6 +249,7 @@
      "note": "R5493: a summary of eight articles for hired lords (service, quarters, advance of five pays, muster, obedience to the captains of [pp.]), plain Italian. Decode reproduced (22 of 22 rows); key recovery re-run independently from the ciphertext (84.5% sign agreement, same text). 153 words, 1 supplied letter; codes nauta, M+ and pp not explained. Heading and articles 1-2 checked on the image."
     }
    }
-  ]
+  ],
+  "key_evidence": "The key sheet 'Stephanus Taberna', ASMi cart. 1597 no. 11 (DECODE R5311), found after the key was recovered: all 20 letters used in R5493 and the word signs che = erit, ff = mi, tt = b- agree with the recovered key (key_r5311.tsv)."
  }
 }

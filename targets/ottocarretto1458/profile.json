@@ -32,7 +32,7 @@
     "by": "llm from images",
     "source": "DECODE R5486 image (Milan State Archives), read by Jakub Frackiewicz (one AI-assisted reader, Claude, who knew the context and any earlier decode); his sign list copied unchanged",
     "image_quality": "fair",
-    "notes": "Token count by --measure --drop-first includes words in clear and gap marks. Not compared sign by sign with the images by this project except where NOTES.md says so; DECODE login needed."
+    "notes": "Token count by --measure --drop-first includes words in clear and gap marks. Doubtful signs compared with the full-resolution image by this project, 17 Dec 2026 (NOTES.md, Transcription doubts); the rest not compared sign by sign."
    }
   },
   {
@@ -64,7 +64,7 @@
     "by": "llm from images",
     "source": "DECODE R5487 image (Milan State Archives), read by Jakub Frackiewicz (one AI-assisted reader, Claude, who knew the context and any earlier decode); his sign list copied unchanged",
     "image_quality": "fair",
-    "notes": "Token count by --measure --drop-first includes words in clear and gap marks. Not compared sign by sign with the images by this project except where NOTES.md says so; DECODE login needed."
+    "notes": "Token count by --measure --drop-first includes words in clear and gap marks. Doubtful signs compared with the full-resolution image by this project, 17 Dec 2026 (NOTES.md, Transcription doubts); the rest not compared sign by sign."
    }
   },
   {
@@ -127,14 +127,14 @@
    "transcription": {
     "by": "llm from images",
     "source": "DECODE R5449 image (Milan State Archives), read by Jakub Frackiewicz (one AI-assisted reader, Claude, who knew the context and any earlier decode); his sign list copied unchanged",
-    "image_quality": "poor",
-    "notes": "Token count by --measure --drop-first includes words in clear and gap marks. Seen by this project only as a small 110-dpi image."
+    "image_quality": "fair",
+    "notes": "Token count by --measure --drop-first includes words in clear and gap marks. Compared at full resolution by this project in one row (R5448 row 32, R5449 row 23; all signs agree), 17 Dec 2026."
    }
   },
   {
    "id": "R5448",
    "read": "read in part",
-   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 no. 148 (DECODE R5448); burnt and torn at the top",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 no. 148 (DECODE R5448); the upper middle of the leaf burnt away",
    "date": "after 19 Aug 1458 (inferred)",
    "year": 1458,
    "country": "Italy",
@@ -159,8 +159,8 @@
    "transcription": {
     "by": "llm from images",
     "source": "DECODE R5448 image (Milan State Archives), read by Jakub Frackiewicz (one AI-assisted reader, Claude, who knew the context and any earlier decode); his sign list copied unchanged",
-    "image_quality": "poor",
-    "notes": "Token count by --measure --drop-first includes words in clear and gap marks. Seen by this project only as a small 110-dpi image; row 1 lost, rows 2-11 fragments."
+    "image_quality": "fair",
+    "notes": "Token count by --measure --drop-first includes words in clear and gap marks. Compared at full resolution by this project in one row (R5448 row 32, R5449 row 23; all signs agree), 17 Dec 2026; row 1 lost, rows 2-11 fragments."
    }
   }
  ],
@@ -264,6 +264,21 @@
    "kind": "control",
    "what": "Intake: reading files built from his edition in this repository's marks and measured (863 cipher words, 19 holes; R5448 0.948).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Write-up: the seven doubtful signs of R5486 and R5487 compared on the full-resolution DECODE images. R5487 row 9: the c carries a wave (c~ = im, so secretisimi is as written and the emendation [im<id] is a misreading) and B is clear (r); R5487 row 5 first sign is r-shaped, not a plain ring (unresolved); the rest agree with the key's shapes. One row each of R5448 (row 32) and R5449 (row 23) compared sign by sign: all agree. R5448's top: the paper is burnt away.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "literature search",
+   "what": "Print: Pastor, Ungedruckte Akten zur Geschichte der Paepste I (1904, Internet Archive full text) prints Carretto's letters to the Duke of July-Aug 1458 (nos. 56, 57, 62, 65, 66) but none of the Duke's letters to Carretto; J. P. Adams's csun.edu 1458 pages reproduce the same; web searches found no edition of the ducal letters to Carretto. Cerioni 1970 not seen.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -283,19 +298,19 @@
    "key confirms",
    "historical consistency"
   ],
-  "notes": "Contributed. One AI-assisted reader made every sign list; no blind second transcription. R5448 read in part: row 1 lost and rows 2-11 fragments (burnt leaf). Catalogue correction: R5530 has a decipherment on the leaf.",
+  "notes": "Contributed. One AI-assisted reader made every sign list; no blind second transcription. R5448 read in part: row 1 lost and rows 2-11 fragments (the upper middle of the leaf is burnt away). Written up as read in part, open avenues (17 Dec 2026). Catalogue correction: R5530 has a decipherment on the leaf.",
   "provenance": "contributed",
   "gaps": [
    {
-    "item": "R5448 row 1 lost, rows 2-11 fragmentary (burnt top)",
-    "blocker": "needs-physical-access"
+    "item": "R5448 row 1 lost, rows 2-11 fragmentary (the upper middle of the leaf is burnt away; no other copy known)",
+    "blocker": "illegible"
    },
    {
-    "item": "R5487 rows 4-5 exact wording and six doubtful signs",
+    "item": "R5487 rows 4-5 exact wording (le nle cose re sono) and the r-shaped first sign of row 5",
     "blocker": "workable"
    },
    {
-    "item": "R5448 and R5449 not compared with full-resolution images",
+    "item": "R5448 and R5449 compared with the full-resolution images in one row each only",
     "blocker": "workable"
    },
    {
@@ -303,7 +318,7 @@
     "blocker": "workable"
    },
    {
-    "item": "printed Sforza-Rome correspondence not searched",
+    "item": "printed Sforza-Rome correspondence other than Pastor 1904 (Cerioni 1970, ducal minutes to Rome) not seen",
     "blocker": "needs-physical-access"
    },
    {

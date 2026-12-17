@@ -12,6 +12,7 @@ was changed here.
   where the cipher has *o*. Code signs are given as tags: `[che]` (the `erit` sign, value set from the sense), `[pp.]`
   (struck double p, very probably *papa*), `[X]` (struck M- or x-like sign, a feminine noun, not known), `[nauta]` (the
   other party, not known). u and v are one sign.
+- **Key sheet** (added 17 Dec 2026 at the write-up, NOTES.md; the contributor's text below is unchanged): the sheet "Stephanus Taberna", ASMi cart. 1597 no. 11 (DECODE R5311), has the same alphabet and gives *che* = `erit` and *ff* = `mi`. So `[che]` and *of[f]esi* below are the key's own values, and the count is 146 of 153 cipher words read; `[pp.]`, `[X]` and `[nauta]` are not on the sheet.
 - **Count** (17 Dec 2026, NOTES.md): 153 cipher words: 136 plain, 9 `[che]`, 1 with a supplied letter (*of[f]esi*),
   7 unresolved code tags (`[pp.]` 4, `[X]` 2, `[nauta]` 1).
 

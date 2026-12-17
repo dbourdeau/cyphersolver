@@ -1,6 +1,6 @@
 # tranchedini1451: two cipher postscripts of Nicodemo Tranchedini from Florence to Francesco Sforza (DECODE R5433, R5435), read with his key sheet DECODE R5318 "Nicodemus" (catalogue 2412)
 
-Status: in progress (write-up owed). **Read** (method: read with known key). Contributed: the sign lists, the table of the signs used, readings and translations are by Jakub Frąckiewicz (issue #2570, 17 Dec 2026), made with one AI-assisted reader (Claude); there is no blind second transcription of either postscript. Folded in here on 17 Dec 2026 by an intake agent for the maintainers. The year in the folder name is the pencil date on the key sheet (January 1451); the postscripts are undated and fit 1451-55 (inferred).
+Status: read (written up 17 Dec 2026; 88 of 88 cipher words, measured). **Read** (method: read with known key). Contributed: the sign lists, the table of the signs used, readings and translations are by Jakub Frąckiewicz (issue #2570, 17 Dec 2026), made with one AI-assisted reader (Claude); there is no blind second transcription of either postscript. At the write-up (17 Dec 2026) the DECODE images of both letters and of R5318 were looked at: R5433 row 1 and the doubtful signs of R5435 agree with his sign lists. Folded in here on 17 Dec 2026 by an intake agent for the maintainers. The year in the folder name is the pencil date on the key sheet (January 1451); the postscripts are undated and fit 1451-55 (inferred).
 
 **Sibling target.** `targets/tranchedini1446/` (Brice Dudout's work, unchanged here) holds the same key sheet R5318 as the key of Tranchedini's letters of 1446 and, in a later state, 1448. These two postscripts are kept in their own folder because R5318 carries the date January 1451 and they fit the early 1450s; if the maintainers treat R5318 as one key across 1446-1451, they move to `tranchedini1446/` under the one-key rule. Lead 1317 there stays reserved for Brice Dudout; these are other records (Milan, cart. 1597, not BnF).
 
@@ -24,23 +24,28 @@ Status: in progress (write-up owed). **Read** (method: read with known key). Con
 `reading_r*.md` as in the other Sforza intakes: `{clear}`, `{+x}{-y}` an emendation inside a word read from the cipher (*d'accor{+do}{-me}*: the sign for *me* where *do* is expected; the two are triangles pointing opposite ways), `[...]` holes. The sign for *Fiorentini* stands where the sense needs *fiorentino*; *mentoate* for *mentovate*.
 
 ## Transcription doubts
-The signs the contributor marked doubtful (`?` in his sign lists), with the value the key gives. None of them has an independent transcription; the reading keeps them where they give sense.
-- `se` (R5435 row 02) - read: se; checked: decode only; not compared with the image by this project; marked doubtful in the contributor's sign list
-- `t` (R5435 row 02) - read: i; checked: decode only; not compared with the image by this project; marked doubtful in the contributor's sign list
-- `fa` (R5435 row 04) - read: fa; checked: decode only; not compared with the image by this project; marked doubtful in the contributor's sign list
-- `ra` (R5435 row 04) - read: ra; checked: decode only; not compared with the image by this project; marked doubtful in the contributor's sign list
-- `me2` (R5435 row 06) - read: me; checked: decode only; not compared with the image by this project; marked doubtful in the contributor's sign list
+The signs the contributor marked doubtful (`?` in his sign lists), with the value the key gives. Checked 17 Dec 2026 at the write-up on the DECODE image of R5435 (945 x 579 px, the full size DECODE serves; rows cropped and enlarged three times, no overlay) and on the key sheet R5318 (1576 x 2169 px). No independent transcription of the letter exists.
+- `se` (R5435 row 02) - read: se; checked: image, decode; the sign is a box open to the left with an upright, the shape of *se* on R5318 (column sa/se/si/so/su); resolved
+- `t` (R5435 row 02) - read: i; checked: image, decode; a cross whose stem runs well below the bar, unlike the balanced + (e) next to it, and like the third *i* sign (a dagger) on R5318; resolved, *si*
+- `fa` (R5435 row 04) - read: fa; checked: image, decode; a bar followed by three rings, the same shape as *fa* in row 2 and on R5318; resolved
+- `ra` (R5435 row 04) - read: ra; checked: image, decode; an h-like sign with a hook below, last on the row after *p*; it fits the contributor's table, and R5318's r-column entry is smaller and harder to compare on this image; kept doubtful
+- `me2` (R5435 row 06) - read: me; checked: image, decode; a plain triangle pointing left, without the bar of the *me* sign later in the same row; R5318 gives *me* two signs, the barred and the plain left triangle, and gives *do* triangles pointing down; so the clerk wrote *me*, and *d'accor{+do}{-me}* stays an emendation; resolved as a clerk's slip
 
 ## Remaining gaps
-- five doubtful signs in R5435 (rows 2, 4, 5, 6) - blocker: workable (full-resolution image; the letters were seen here only as small images)
+- one doubtful sign left in R5435 (*ra* in row 4, in *prasta*); the other four checked on the image (see Transcription doubts) - blocker: illegible (the image DECODE serves is 945 px wide; a sharper photograph would settle it)
 - the clear "M." in R5435 row 1 (Milan?) - blocker: workable
-- R5318 itself not seen by the maintainers (DECODE login) - blocker: workable
 - R5433's Andrea Donato, messer Roberto and the peace; exact year of both - blocker: workable
-- the printed Tranchedini letters not searched - blocker: needs-physical-access
-- both sign lists are one AI-assisted reader's; no blind second transcription - blocker: workable
+- the printed Tranchedini letters not seen (web search 17 Dec 2026 found no edition of his 1450s dispatches online; the ISIME *Carteggi diplomatici* volumes and Cerioni 1970 are print only) - blocker: needs-physical-access
+- both sign lists are one AI-assisted reader's; no blind second transcription; row 1 of R5433 and the doubtful signs of R5435 checked on the images here - blocker: workable
 
 ## Escalation
-[x] known-keys: R5318 applied (Brice Dudout's identification). [x] the key values checked against Brice Dudout's independent pass A of the sheet. [ ] the letters' images not compared sign by sign here. [ ] second blind reader not made. [ ] printed letters not searched.
+- [x] siblings: R5318 is the key of `targets/tranchedini1446` (1446 and 1448 letters, Brice Dudout); the other "Idem Nicodemus" leaves of cart. 1597 in catalogue 2412 are these two.
+- [x] clear-pages: the clear words of both postscripts read and fit the sentences; no decipherment on the leaves.
+- [x] known-keys: R5318 applied (Brice Dudout's identification); the contributor's values agree with Dudout's independent pass A of the sheet.
+- [x] print: web search 17 Dec 2026 (Tranchedini dispatches, *Carteggi diplomatici fra Milano sforzesca e Firenze*, Fieschi/Campofregoso 1451): no edition of these letters found online; the print volumes are not reachable here.
+- [n/a] key-rebuild: not needed; every sign of both postscripts has a value on the contributor's R5318 table.
+- [x] retry: the five doubtful signs looked at on the image (17 Dec 2026): four resolved, *ra* kept doubtful.
+- [x] images: R5433 row 1 compared with the DECODE image sign by sign (agrees: *me SS + re 2 n. o- J + C*, a struck sign with *o- x* (d, o) written above it, then *na to 2 ./. 8 sa*, the name signs Cosmo, che, l, Signore: *messere Andrea Donato avisa Cosmo che 'l Signore*); R5435 rows 2, 4 and 6 compared at the doubtful signs; key sheet R5318 viewed. [ ] second blind reader not made.
 
 ## Credits
 Jakub Frąckiewicz (`kubafracek`: sign lists, readings, translations; issue #2570); Brice Dudout (`dudout`: identification of R5318 as Tranchedini's key and two transcriptions of the sheet, PR #630, issues 630 and 642, `targets/tranchedini1446/`); DECODE (key sheet R5318 and the images). Files from the contributor are copied under the MIT licence of his repository (`outside_KubaFracek_2026-12-17/README.md`). Prior art: `PRIOR_ART.md`.

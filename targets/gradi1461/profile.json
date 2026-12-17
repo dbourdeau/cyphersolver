@@ -97,6 +97,10 @@
     "source": "DECODE R5574 image (Milan State Archives), read by Jakub Frackiewicz (one AI-assisted reader, Claude, who knew the context and any earlier decode); his sign list copied unchanged",
     "image_quality": "fair",
     "notes": "Token count by --measure --drop-first includes words in clear and gap marks. Not compared sign by sign with the images by this project except where NOTES.md says so; DECODE login needed."
+   },
+   "places": {
+    "from": "Genoa",
+    "to": "Milan"
    }
   },
   {
@@ -129,6 +133,10 @@
     "source": "DECODE R5459 image (Milan State Archives), read by Jakub Frackiewicz (one AI-assisted reader, Claude, who knew the context and any earlier decode); his sign list copied unchanged",
     "image_quality": "poor",
     "notes": "Token count by --measure --drop-first includes words in clear and gap marks. Not checked on the image."
+   },
+   "places": {
+    "from": "Genoa",
+    "to": "Milan"
    }
   },
   {
@@ -161,6 +169,10 @@
     "source": "DECODE R5460 image (Milan State Archives), read by Jakub Frackiewicz (one AI-assisted reader, Claude, who knew the context and any earlier decode); his sign list copied unchanged",
     "image_quality": "good",
     "notes": "Token count by --measure --drop-first includes words in clear and gap marks. Full-resolution image (2217x1475): row 1 and the clear postscript checked by the issue review of #2580."
+   },
+   "places": {
+    "from": "Genoa",
+    "to": "Milan"
    }
   }
  ],
@@ -282,9 +294,54 @@
    "what": "Intake: reading files built from his editions and measured (604 cipher words, 1 hole).",
    "result": "worked"
   },
-  {"date": "2026-12-17", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 2649 tokens, 66 types, it-cinquecento order 4: reading -2.125 per letter; random keys -4.979 (z 6.6); key annealed onto shuffled ciphertext best -3.049 (mean -3.07, z 58.9); annealer on the real text -2.192. Verdict: pass.", "result": "worked"}
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 2649 tokens, 66 types, it-cinquecento order 4: reading -2.125 per letter; random keys -4.979 (z 6.6); key annealed onto shuffled ciphertext best -3.049 (mean -3.07, z 58.9); annealer on the real text -2.192. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "what": "Write-up: the six signs the contributor marked doubtful (R5391 row 4, R5460 row 1, R5568 rows 6 and 9, R5574 rows 5 and 15) looked at on the full-resolution DECODE images, enlarged, no overlay: none contradicts the value the key gives; two are damaged (a spot in R5574 row 5, the edge of the hole in row 15); the marks are kept. Page docs/gradi1461.html written from NOTES and profile.",
+   "result": "worked"
+  }
  ],
- "outcome": {"validation": {"date": "2026-12-17", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 2649, "types": 66, "tokens_per_type": 40.14, "score": -2.125, "nulls": {"random keys": {"n": 200, "mean": -4.979, "sd": 0.433, "max": -3.934, "z": 6.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.07, "sd": 0.016, "max": -3.049, "z": 58.9, "p": 0.1429}}, "power": -2.192, "verdict": "pass", "notes": "claimed per-occurrence score -2.125; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.192"}, 
+ "outcome": {
+  "validation": {
+   "date": "2026-12-17",
+   "model": "it-cinquecento",
+   "file": "validation.tsv",
+   "tokens": 2649,
+   "types": 66,
+   "tokens_per_type": 40.14,
+   "score": -2.125,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -4.979,
+     "sd": 0.433,
+     "max": -3.934,
+     "z": 6.6,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.07,
+     "sd": 0.016,
+     "max": -3.049,
+     "z": 58.9,
+     "p": 0.1429
+    }
+   },
+   "power": -2.192,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.125; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.192"
+  },
   "method": "key recovered based on adjacent plaintext",
   "parts": [
    {
@@ -312,37 +369,18 @@
   "fraction_read_method": "measured",
   "fraction_read_source": "reading_r*.md, cipher words only (clear in {} left out), v10_relabel measure: 604 words, 1 hole.",
   "key": "recovered",
-  "verification": ["contemporary decipherment", "key confirms", "historical consistency", "statistical test"],
-  "notes": "Contributed. One AI-assisted reader made every sign list; no blind second transcription. R5568 slips 2-3 (other ciphers) are not part of this target. Catalogue correction: R5460 postscript and shelf number.",
+  "verification": [
+   "contemporary decipherment",
+   "key confirms",
+   "historical consistency",
+   "statistical test"
+  ],
+  "notes": "Contributed. One AI-assisted reader made every sign list; no blind second transcription. R5568 slips 2-3 (other ciphers) are not part of this target. Catalogue correction: R5460 postscript and shelf number. Open checks, not unread pieces: R5568 slips 2 and 3 are other ciphers, not part of this target (catalogue 2641, unread); sense of 'invagita' (R5459 row 5), clear sign by sign; the years (R5574 1461-63; R5459/R5460 1459-60) by inference, not checked against the DBI; no full sign-by-sign comparison with the images and no blind second transcription; his readings of Beling's open words in the R5391 decipherment not checked on the image; printed Sforza correspondence not searched.",
   "provenance": "contributed",
   "gaps": [
    {
-    "item": "R5568 slips 2 and 3, in other ciphers, unread",
-    "blocker": "workable"
-   },
-   {
-    "item": "the sense of 'invagita' (R5459 row 5)",
-    "blocker": "workable"
-   },
-   {
-    "item": "the years (R5574 1461-63; R5459/R5460 1459-60) by inference",
-    "blocker": "workable"
-   },
-   {
-    "item": "R5568, R5574, R5459 not compared with full-resolution images",
-    "blocker": "workable"
-   },
-   {
-    "item": "his readings of Beling's open words in the R5391 decipherment not checked on the image",
-    "blocker": "workable"
-   },
-   {
-    "item": "printed Sforza correspondence not searched",
-    "blocker": "needs-physical-access"
-   },
-   {
-    "item": "sign lists are one AI-assisted reader's; no blind second transcription",
-    "blocker": "workable"
+    "item": "R5574 rows 16-17: one word lost in the hole of the leaf, supplied as [et] from the sense",
+    "blocker": "illegible"
    }
   ],
   "credits": [
