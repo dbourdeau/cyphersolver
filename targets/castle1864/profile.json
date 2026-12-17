@@ -99,14 +99,14 @@
     {"kind": "hypothesis", "technique": ["exhaustive search"], "what": "Tried every assignment of the three stroke shapes to figures in both codes, with four doubtful strokes switched (1,152 readings); only / = 1, \\ = 2 in the two-element code gives English.", "result": "worked"},
     {"kind": "reading", "what": "Read '... malt liquors', 'Mattie promised to b[e] my wife' and '... bacco'; the lines above each are cut off by the photographs.", "result": "partial"}
   ],
-  "outcome": {
+  "outcome": {"validation": {"date": "2026-12-15", "verdict": "not applicable", "notes": "Not a key recovered from the ciphertext: the reading comes from a decipherment of the time or a published code, so the annealing comparison does not apply."}, 
     "class": "read in part",
     "key": "recovered",
     "method": "read with known key",
     "method_basis": "The codes are Myer's printed alphabets (1868 manual, pp. 68 and 107); every group of the 1865 figures is a letter in the four-element table, and the 1864 stroke assignment was found by exhaustive trial.",
     "key_evidence": "Myer's printed tables give every value; two independent readings of the tables agree on all values used.",
     "key_file": "key.tsv",
-    "contribution": ["transcription", "sender or date identified"],
+    "contribution": ["transcription"],
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
     "fraction_read_source": "replay.py: 8 of 11 counted words read; the two p224 lines count as one hole each (extent unknown) and b[e] as one hole; lines cut off by the photographs are not counted.",

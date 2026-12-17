@@ -11,6 +11,7 @@
    "year": 1811,
    "country": "United States",
    "route": "St Petersburg -> Paris",
+   "places": {"from": "St Petersburg", "to": "Paris"},
    "language": "English",
    "pages": 6,
    "cleartext_in_document": "interspersed",
@@ -18,7 +19,7 @@
     "location": [
      "separate folio"
     ],
-    "source": "Pages 3-4 of the same item: a decipherment of all four code passages in a second hand, taken to be Jonathan Russell's (inferred; not compared with a signed sample). It leaves out seven words that are in the code (such; want of strength upon; it is)."
+    "source": "Pages 3-4 of the same item: a decipherment of all four code passages in a second hand, taken to be Jonathan Russell's (inferred; not compared with a signed sample). It leaves out six words that are in the code (such; want of, upon; it is) and the clear word strength."
    },
    "length": {
     "tokens": 473,
@@ -140,7 +141,7 @@
   {
    "date": "2026-12-06",
    "kind": "reading",
-   "what": "Word-by-word alignment of all 473 groups with the reading (alignment_adams1811.tsv, checked against the transcription by scripts/build.py). Russell's decipherment leaves out seven words the code has: 'such' before 'paroxysms', 'want of strength upon' before 'the element', and 'it is' in 'here but it is expected'.",
+   "what": "Word-by-word alignment of all 473 groups with the reading (alignment_adams1811.tsv, checked against the transcription by scripts/build.py). Russell's decipherment leaves out seven words of the passages (six in code, one in clear): 'such' before 'paroxysms', 'want of strength upon' before 'the element', and 'it is' in 'here but it is expected'.",
    "result": "worked"
   },
   {
@@ -150,7 +151,7 @@
    "result": "partial"
   }
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-15", "verdict": "not applicable", "notes": "Not a key recovered from the ciphertext: the reading comes from a decipherment of the time or a published code, so the annealing comparison does not apply."}, 
   "class": "read",
   "key": "partial",
   "method": "read from existing decipherment",
@@ -159,7 +160,7 @@
    "transcription"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "alignment_adams1811.tsv via scripts/build.py: 335 code words, every one read (328 under the decipherment of the time; 7 it leaves out, read from the code). Clear words not counted.",
+  "fraction_read_source": "alignment_adams1811.tsv via scripts/build.py: 335 code words, every one read (329 under the decipherment of the time; 6 it leaves out, read from the code). Clear words not counted.",
   "fraction_read": 1.0,
   "codes_open": {
    "open": 0,
@@ -241,10 +242,11 @@
     "read_share": 1.0,
     "cipher_words": 335,
     "holes": 0,
-    "summary": "Adams answers Russell's report from Paris: as long as England keeps her maritime system nothing better can be expected from France, whose 'necessity' for annexing Holland and the Hanseatic cities is as strong a necessity for the Berlin and Milan decrees; soft words are harder to guard against than hard ones; America lacks not spirit but 'strength upon the element where our rights are violated'. From St Petersburg: war is expected; Austria professes neutrality but watches for its chance; the Russian troops have left Finland; Russia is faithful to France but remembers articles 12 and 25 of Tilsit; Denmark and Prussia would side with France.",
+    "summary": "Adams answers Russell's report from Paris: as long as England keeps her maritime system nothing better can be expected from France, whose 'necessity' for annexing Holland and the Hanseatic cities is as strong a necessity for the Berlin and Milan decrees; soft words are harder to guard against than the outburst that dictated the letter of 5 August, since Americans infer almost as much from soft words as from hard deeds; America lacks not spirit but 'strength upon the element where our rights are violated'. From St Petersburg: war is expected; Austria professes neutrality but watches for its chance; the Russian troops have left Finland; Russia is faithful to France but remembers articles 12 and 25 of Tilsit; Denmark and Prussia would side with France.",
     "note": "The whole letter, clear and code together, is in letter_adams1811.txt. English throughout, so no translation is given."
    }
   ],
+  "key_file": "../armstrong/key972.js",
   "notes": "No person has checked the transcription or the reading. No images are included: the scan is a research copy from the John Hay Library."
  }
 }

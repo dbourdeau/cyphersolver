@@ -1,0 +1,121 @@
+{
+ "schema_version": 1,
+ "target": "hoccleve744",
+ "title": "Huntington mssHM 744 (Hoccleve / Wyclif miscellany): shorthand notes of 1648 and 1651, ff. 1r, 16r, 18r (catalogue 836)",
+ "documents": [
+  {
+   "id": "mssHM744-notes",
+   "read": "not applicable",
+   "shelfmark": "San Marino, Huntington Library, mssHM 744, ff. 1r, 16r (lower margin), 18r (right margin); HDL p15150coll7 items 18373, 18403, 18407",
+   "date": "1648 and 1651",
+   "year": 1651,
+   "country": "England",
+   "route": "unknown",
+   "language": "English",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None filed; the contributor's reading (issue #2551) is partly fitted from the longhand commentary above f. 16r."
+   },
+   "length": {
+    "tokens": "unknown",
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "HDL IIIF crops; the contributor's sign-by-sign transcription is in a zip that was not opened",
+    "image_quality": "good",
+    "notes": "Not transcribed here; crops viewed by the PR review."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "not a cipher"
+  ],
+  "summary": "English stroke shorthand (John Willis, The Art of Stenographie, 13th ed., 1644; identification by the contributor), with the date and signature line in the same strokes.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": true,
+   "note": "small signs placed beside a stroke mark vowels (Willis, per the contributor)"
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Dutschke's Huntington guide lists the notes with no reading; none found by the contributor",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "The contributor (Bex) identified the system and offered a reading; no human shorthand reader has checked it. The PR review was made by an AI agent for the maintainers.",
+  "tools": [
+   "OpenAI Astra 6.3 and Claude Opus 5.5 (the contributor)"
+  ],
+  "models": [
+   "claude-sonnet-5-5"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-16",
+  "last_date": "2026-12-17"
+ },
+ "solution": [
+  {
+   "date": "2026-12-16",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "contextual inference"
+   ],
+   "what": "The contributor identified the signs as English stroke shorthand after Willis 1644 and aligned the 1651 lines with the longhand commentary above them (issue #2551)",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "what": "PR review (an AI agent): the HDL crops of f. 1r, f. 16r and f. 18r show geometric stroke signs, not a substitution alphabet; the longhand above f. 16r matches the quoted passage, so the 1651 reading is partly built from that crib; the zip, the sign table and the word counts were not checked",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "method": "not applicable",
+  "method_basis": "Shorthand notes, not a cipher; the contributor's reading is not counted.",
+  "contribution": [
+   "catalogue correction"
+  ],
+  "class": "not a cipher",
+  "verification": [
+   "historical consistency"
+  ],
+  "notes": "Not a cipher: English stroke shorthand (Willis 1644). Reading offered by Bex (77 of 90 words by his count, partly fitted from the longhand), unchecked by a shorthand reader and not counted. Owner George Bloxam[?] unchecked.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bex",
+    "role": "solution",
+    "note": "Bex: identified the notes of ff. 1r, 16r, 18r as English stroke shorthand (Willis 1644) and offered a sign table and a partial reading (issue #2551)",
+    "date": "2026-12-16",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2551"
+   }
+  ]
+ }
+}

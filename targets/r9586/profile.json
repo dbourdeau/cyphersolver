@@ -132,6 +132,12 @@
    "kind": "verification",
    "what": "Entry split on 14 Oct 2026 under the one-key rule (George Lasry, 14 Oct 2026) from castelcicala1816, which had included R9586 and R9588, two Castelcicala letters in a different code (values about 100-1100), with the despatches in the Segreteria di Stato code. This profile keeps R9586 and R9588 only.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "key from source",
+   "what": "Issue #2015 (prabal-rje): a surviving key reported on BL Add MS 32297 ff. 76-77 (DECODE R3586, index R3588). His 322-entry table applied to our two transcriptions: 528 of 537 tokens (R9586) and 416 of 432 (R9588), his counts reproduced. Not checked against the sheet (images restricted); no reading counted here; his files are not in the repository; no credit recorded until verified.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -150,8 +156,8 @@
   "gaps": [
    {
     "item": "R9586 and R9588 (different code, values 100-1100)",
-    "blocker": "not-attempted",
-    "detail": "faint pencil syllabic glosses noted but not aligned; no key"
+    "blocker": "workable",
+    "detail": "a surviving key sheet is reported (BL Add MS 32297 ff. 76-77, DECODE R3586; issue #2015), table applies to our transcriptions but is not checked against the sheet; needs his pull request or a transcription of the table by a person with DECODE access"
    }
   ],
   "credits": []

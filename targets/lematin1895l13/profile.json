@@ -156,7 +156,8 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 139 tokens, 19 types, fr-modern order 4: reading -2.184 per letter; random keys -7.019 (z 7.7); key annealed onto shuffled ciphertext best -3.481 (mean -3.753, z 9.2); annealer on the real text -2.184. Verdict: pass.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-15", "kind": "verification", "what": "Independent AI blind transcription of the printed notices from Gallica f4 and decode with key.tsv (minimumnz with Gemini 4 Neon, issue 2430): 100% letter agreement; counts match the repo. docs/_replay.py run here: 41 words, 39 exact (95.1%), 2 marked (the printing slips aim[e] and [m]ais); reproduces. reading_review (the key-recovery session) not changed. No person checked the scans.", "result": "worked", "technique": ["other"]}
  ],
  "outcome": {
   "validation": {
@@ -196,7 +197,8 @@
   "verification": [
    "key confirms",
    "historical consistency",
-   "statistical test"
+   "statistical test",
+   "independent verification"
   ],
   "key_file": "key.tsv",
   "fraction_read": 0.946,
@@ -243,7 +245,8 @@
     "role": "new cipher with solution",
     "note": "Brice Dudout set the goal and chose the Le Matin personal notices (PR #2289, which reads the same notices independently with the same key)",
     "date": "2026-12-14"
-   }
+   },
+   {"who": "minimumnz", "role": "verification", "note": "With Gemini 4 Neon (Medium), an AI: blind transcription of the printed notices from Gallica f4 and decode with key.tsv; 100% letter agreement; docs/_replay.py reproduces. No person checked the scans.", "date": "2026-12-15", "source": "https://github.com/dbourdeau/cyphersolver/issues/2430"}
   ]
  }
 }

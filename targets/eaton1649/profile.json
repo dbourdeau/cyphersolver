@@ -1,0 +1,305 @@
+{
+ "schema_version": 1,
+ "target": "eaton1649",
+ "title": "“Tho. White” to John Evelyn, 20 August and 6 September 1649, in Robert Bell’s Memorials of the Civil War",
+ "documents": [
+  {
+   "id": "A20",
+   "read": "not read",
+   "shelfmark": "British Library, Add MS 15948, ff. 38–52 (series attribution). Bell II, pp. 96–98, cipher on p. 97.",
+   "date": "20 August 1649",
+   "year": 1649,
+   "country": "England",
+   "route": "Tho. White to John Evelyn (Mons. Smyth) in Paris",
+   "language": "English",
+   "pages": 3,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 67,
+    "distinct": 26,
+    "unit": "code groups",
+    "measured": true,
+    "file": "A20.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/memorialsofcivil02belluoft/page/97/mode/1up",
+    "image_quality": "good",
+    "notes": "Bell's print, with the clear prose checked against the scan. The original was not inspected. In the fourth line with figures the print has 9 where the OCR has 0."
+   }
+  },
+  {
+   "id": "S06",
+   "read": "read in part",
+   "shelfmark": "British Library, Add MS 15948, ff. 38–52 (series attribution). Bell II, pp. 100–102, cipher on p. 101.",
+   "date": "6 September 1649",
+   "year": 1649,
+   "country": "England",
+   "route": "Tho. White to John Evelyn (Mons. Smyth) in Paris",
+   "language": "English",
+   "pages": 3,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 80,
+    "distinct": 28,
+    "unit": "code groups",
+    "measured": true,
+    "file": "S06.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/memorialsofcivil02belluoft/page/101/mode/1up",
+    "image_quality": "good",
+    "notes": "Bell's print, with the clear prose checked against the scan. The wide space after 27 divides a word. The original was not inspected."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "nomenclator"
+  ],
+  "summary": "Two ordered runs of letter values and 50 for m. The higher numbers appear to include codes. No value is assigned to them.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1–3",
+   "separation": "commas"
+  },
+  "distinct_symbols": 34,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "unread_groups": 9
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "doubled_letters": "Repeated groups, as in the end of will.",
+  "notes": "Eight proposed code types above 74 occur nine times in the two letters. The other ten unresolved occurrences are 26 and 71–74. The 16 August comparison also has 13 and 246."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "Bell II, p. 96 supplies the 16 August sentence only. The two later letters may carry manuscript decipherments. See PRIOR_ART.md for the gaps.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Craig Vander Galien’s review is pending. Codex made the initial recovery and prepared the files. Gemini audited the print and Claude Opus conducted an internal review.",
+  "tools": [
+   "replay.py",
+   "docs/_replay.py",
+   "docs/_validate.py",
+   "research/reading_audit/v10_relabel.py"
+  ],
+  "models": [
+   "OpenAI Codex",
+   "Google Gemini",
+   "Anthropic Claude Opus"
+  ],
+  "first_date": "2026-12-07",
+  "last_date": "2026-12-16"
+ },
+ "solution": [
+  {
+   "date": "2026-12-07",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Tried the published Charles I–Browne, Hyde–Browne, Nicholas–Ormonde and Ormonde–Rupert values. None gave connected English.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "solver",
+   "technique": [
+    "language-model scoring",
+    "key-structure hypothesis"
+   ],
+   "what": "The first fit used both August ciphertexts with a model of the Hamilton and Nicholas papers. The one-to-one fit gave longer ordered runs than a flexible fit. September was set aside locally. No public freeze was registered.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching",
+    "key-structure hypothesis"
+   ],
+   "what": "Gemini identified the printed clear sentence on Bell II p. 96. Claude Opus aligned it with p. 95. Four alignments share 14 values. Completing two alphabetical runs recovers all 23 entries in key.tsv without fitting either later letter. The reviewer knew the earlier result.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "literature search",
+   "what": "The British Library catalogue identifies Peter Eaton as White. De Beer and the Letterbooks editors favour Kenrick Eyton. The catalogue and both editions agree on Evelyn as recipient. No published reading of the later passages was located in the sources checked.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "reading",
+   "what": "Reapplied the table to every group. Retained only whole words that require no repair and have secure boundaries. The five August words supply syntax. The September warning follows a reference to French wine.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 128 tokens, 21 types, en-1640s order 4: reading -2.559 per letter; random keys -6.471 (z 6.0); key annealed onto shuffled ciphertext best -2.949 (mean -3.267, z 3.0); annealer on the real text -3.117. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "reading",
+   "what": "Keep the five words of A20 as a frame. Only S06 gives a partial reading in connected prose.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-15",
+   "model": "en-1640s",
+   "file": "validation.tsv",
+   "tokens": 128,
+   "types": 21,
+   "tokens_per_type": 6.1,
+   "score": -2.559,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.471,
+     "sd": 0.653,
+     "max": -4.881,
+     "z": 6.0,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.267,
+     "sd": 0.235,
+     "max": -2.949,
+     "z": 3.0,
+     "p": 0.1429
+    }
+   },
+   "power": -3.117,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.559; polyphony 0.0; 19 unread tokens left out; annealer on the real text from random keys reached -3.117"
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The 16 August letter in Bell II, pp. 93–96, prints the clear counterpart of the cipher on p. 95 after the signature. A16.txt and A16_decryption.txt document that evidence separately.",
+  "key_evidence": "The 23 values recovered using Bell's clear sentence and the period alphabet agree with the initial August fit. Only the 16 August text is needed to reproduce the key in replay.py.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read": 0.411765,
+  "fraction_read_source": "S06_reading.md, cipher spans marked ⟦ ⟧ only. Seven of 17 estimated cipher words read, with ten holes. A20 is decoded, not read. The 16 August comparison and clear prose are excluded.",
+  "codes_open": {
+   "open": 8,
+   "total": 8,
+   "tokens_open": 9
+  },
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "new cipher with solution",
+    "date": "2026-12-15",
+    "note": "Identified the cipher in Bell, transcribed it, reconstructed the key and read part of 6 September with AI assistance."
+   },
+   {
+    "who": "bell1849",
+    "role": "key or decipherment used",
+    "source": "https://archive.org/details/memorialsofcivil02belluoft/page/96/mode/1up",
+    "note": "Robert Bell printed the figures and the clear 16 August sentence used to derive the key."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Codes 95, 133, 173, 232, 236, 238, 250 and 315",
+    "blocker": "no-key-material",
+    "detail": "No matching list or gloss. Only 236 repeats. The 16 August code 246 is also open."
+   },
+   {
+    "item": "Signs 26 and 71–74, plus 13 in the comparison",
+    "blocker": "too-short",
+    "detail": "Too few contexts to establish their functions or the adjoining word boundaries."
+   },
+   {
+    "item": "Incomplete or anomalous forms in both letters",
+    "blocker": "needs-physical-access",
+    "detail": "The print cannot decide between a copying error, a spelling and a different value. Check the received originals for variants and interlinear notes."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "A20",
+    "label": "20 August 1649",
+    "transcription": "A20.txt",
+    "decryption": "A20_decryption.txt",
+    "reading": "A20_reading.md",
+    "language": "en",
+    "state": "decoded, not read",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 16,
+    "holes": 11,
+    "read_share": 0.3125,
+    "summary": "White discusses the fighting near Dublin, confiscated estates and negotiations with Scotland. In the passage on a purchase the cipher gives the grammatical frame. Its object and location remain open.",
+    "note": "The five isolated words form a grammatical frame only. Excluded from the reading total."
+   },
+   {
+    "doc": "S06",
+    "label": "6 September 1649",
+    "transcription": "S06.txt",
+    "decryption": "S06_decryption.txt",
+    "reading": "S06_reading.md",
+    "language": "en",
+    "state": "read in part",
+    "reading_review": {"grade": "B", "by": "PR review of #2480 (AI agent, for the maintainers); not a person", "date": "2026-12-17", "note": "Read the 6 September decryption inside Bell's clear sentences: 'if wee doe our [...], in [...], say your turne, will be [...], to be swalowed', and 'are the sole persons, to be confounded'. The seven recovered words are English, fit the printed context (a proclamation on French wines) and agree with the key from the 16 August gloss. Only 7 of 17 estimated cipher words are read; the rest are open codes."},
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 17,
+    "holes": 10,
+    "read_share": 0.411765,
+    "summary": "After news of Ireland, White mentions a proclamation on French wines and reports a warning to the recipient. A later passage names a message about the Covenant. Who is to be confounded remains uncertain."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "Bell's attribution to Sir Richard Browne was conjectural. The British Library catalogue for Add MS 15948 names Peter Eaton and John Evelyn. See de Beer II p. 558 n. 4 and Letterbooks I letters 8 and 14 on Kenrick Eyton. The manuscripts were not seen."
+ }
+}

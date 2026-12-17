@@ -88,6 +88,19 @@ be 140 certain and 46 probable, certain + probable unchanged at 186 of 221). On 
 lines read: ..." now says that the sentence is the reading with the spelling normalised and gives the key's forms.
 The same sentence in "System and key" and "Method" above is to be read with this section.
 
+## Second look at fol. 184r (issue 2382, 15 Dec 2026)
+
+Craig Vander Galien (issue #2382, 14 Dec 2026; Gemini and OpenAI Codex as tools under his direction, all model work internal; he reports reviewing the check) compared the first six cipher-bearing lines of fol. 184r (MDZ `bsb00116454`, view 653) with the frozen transcription and `key.tsv`; 172 pairs in his table. The transcription is frozen and he leaves it intact. He proposes six digit readings and no key value (our transcription lines in brackets):
+
+1. **P1.2**: ten pairs before *anlangt*, one `12` between `17` and the final `23` (ours has `17 12 12 23`, 11 pairs); the final curved digit is 3 after first considering 5. Result *Hildesheim* without a doubled i.
+2. **P1.4**: after `38 31` a single `35` before `13` (ours `30 15`); compare the last two figures in `35 27 35`. Gives *?ntsetzt*.
+3. **P1.5** (115-230): both 8s in `30 18 18 17 23` have the same pinched middle (ours `30 15 18 17 23`); he favors *allem* over the mechanical *aulem*.
+4. **P1.5** (425-675): the same shape after `21` in *feindlichem*; `18` for the edition's `15`, with the raised `12` above the line as the edition has it.
+5. **P1.5** (995-1185): one `15` between `22` and the heavy `12`, in place of `21 18`; the result is *conseruirt*.
+6. **P1.6** (310-1270): *Zu welchem endt wir den* for the approximate clear text; the two narrow figures after `30` may be 8s again, and the last run looks like `19 30 36 25 35`, giving *Wacht* (ours `19 30 30 25 25`). Brice Dudout's earlier check supports `19 30 30 25 25`; the difference stays open.
+
+He accepts `23` in *uom* on P1.1 after first writing `25`, leaves *shah* as written, and would leave `38` (e in *Weg* and *entsetzt*) and `33` (g, resting on the same guess at *Weg*) unassigned. Our look (15 Dec 2026, an AI agent for the maintainers, one reader, crops of P1.2 and P1.4 from the MDZ IIIF image of view 653 (1,353 px wide), enlarged three times) : the digits are too small and the ink too faint to settle a 12 against 15, an 18 against a 15 or a 5 against a 3, so no point was confirmed or refuted. Not applied: `transcription.txt`, `decryption.txt`, `reading.md`, the key and the counts are unchanged; a full-resolution image from the BSB would be needed.
+
 ## Remaining gaps
 
 - 19 words cut or lost where the line ends of fol. 184v vanish into the gutter - blocker: needs-physical-access; the volume was microfilmed bound, only the original or a new photograph shows them (caps the reading at 91.4%)

@@ -499,6 +499,15 @@
    "kind": "verification",
    "what": "Marking round of the decrypt audit: ten of the eleven unmarked words bracketed in five reading files without changing a letter (i[m]pegnar- x3, port[e]rebbe x2, riport[e]rebbe, soffert[i] da[lli], mandargliel[e], on[o]rari); incomodato has a dropped letter and stays unmarked. The conventions line of those files now says these units are still counted read in units.tsv, which was not rebuilt. The page sentence on emended groups was corrected. The five read units 'gitazioni' missing from the 8 Aug reading are listed in NOTES, not added.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Issue #2370: numbers of 2r.L3-L14 and the clear words of L8 compared; no key value changes. Proposal: clear words e non vi ... saputo far bene (consensus has e non mi ... seguito far bene; blind pass A already read vi). Crop of L8 on the Estense IIIF image (15 Dec 2026, one AI reader): saputo confirmed, vi/mi not decided. Recorded as a proposal in NOTES; transcription, reading, counts unchanged (issue #2370, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader)",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -595,6 +604,13 @@
     "note": "lead row 21 of research/dudout_leads_2026-10-29/candidates.json, merged as catalogue 1568 on 29 Oct 2026; the folder's documents are in that lead (credit for the lead's finder, issue #969)",
     "date": "2026-10-29",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/969"
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "note": "with Gemini (transcription) and OpenAI Codex (image check) as AI tools under his direction, all model work internal; he reports having reviewed the check: 2r.L3-L14 numbers and the clear words of L8 compared; proposed e non vi ... saputo far bene; no key values changed",
+    "date": "2026-12-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2370"
    }
   ],
   "gaps": [

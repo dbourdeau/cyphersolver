@@ -1,0 +1,204 @@
+{
+ "schema_version": 1,
+ "target": "washington1916",
+ "title": "An unsigned telegram to Venustiano Carranza, 5 May 1916, in the key of the Agencia Confidencial in Washington (catalogue 5663)",
+ "documents": [
+  {
+   "id": "5663",
+   "read": "read in part",
+   "shelfmark": "FAPECFT, Fondo Álvaro Obregón, inv. 76, f. 48",
+   "date": "1916-05-05",
+   "year": 1916,
+   "country": "Mexico",
+   "route": "Unsigned on surviving sheet → Venustiano Carranza",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No matching clear decipherment used."
+   },
+   "length": {
+    "tokens": 95,
+    "distinct": 16,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_5663.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/502/download#page=48",
+    "notes": "Transcribed from the UNM facsimile with AI tools under akmathes's direction (PR #1893); the other passes are in witnesses/5663.md. No person has compared it with the scan; not reopened in the integration of 17 Dec 2026.",
+    "image_quality": "fair"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Reciprocal letter substitution in twelve pairs (V and Y not in the text), five-letter groups between clear text; the key is named in clear 'Agencia Confidencial Washington'.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 16,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "not found",
+   "used": false,
+   "where": "No reading of this telegram in the GitHub submissions #1845, #1854, #1857, #1861, #1883 and #1902 (review of #1893, 11 Dec 2026). Fabela's Documentos históricos and Narváez (2019) not seen by the contributor or the reviewers."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Allen Matheson (akmathes) directed the work and filed issue #1885 and PR #1893; Claude and ChatGPT/Codex produced and checked it under his direction. No human image-to-text audit is recorded.",
+  "tools": [
+   "replay.py (PR #1893)",
+   "counts.py",
+   "docs/_replay.py",
+   "docs/_check_profile.py"
+  ],
+  "models": [
+   "Anthropic Claude",
+   "OpenAI ChatGPT/Codex"
+  ],
+  "first_date": "2026-12-10",
+  "last_date": "2026-12-17"
+ },
+ "solution": [
+  {
+   "date": "2026-12-10",
+   "kind": "transcription",
+   "what": "akmathes: transcribed the two cipher runs (95 letters) of UNM 502 p. 48 with AI tools; two image passes agree on 95 characters.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "akmathes: reciprocal substitution fit on both runs with Spanish five-gram scoring (-4.983 over 87 windows; best of 1,000 order shuffles -6.850, of 1,000 random reciprocal keys -7.237; Palermo key as control -7.592).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "akmathes: each run fitted alone; the last 45 letters predict the first 50 at 48/48 shared positions, the reverse only 9/40; three reciprocal plants recovered at 98.95%, 100% and 97.89%.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "what": "akmathes: reading and translation; two s-for-a repairs and the break at 'act' marked.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "what": "Split from PR #1893 (head 93691b94c) into this folder, one key per folder: 5663. Files copied byte for byte (SHA256SUMS.txt); replay.py --check and docs/_replay.py --check reproduce every literal with every difference marked; counts.py recounts the readings.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "what": "Reading review of 5663 by an AI agent for the maintainers: each reading and translation read as sentences and graded B (coherent, raw literal normalised); scans not opened.",
+   "result": "worked"
+  },
+  {"date": "2026-12-17", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 95 tokens, 16 types, es-modern order 4: reading -2.101 per letter; random keys -5.889 (z 6.8); key annealed onto shuffled ciphertext best -3.286 (mean -3.44, z 9.6); annealer on the real text -2.101. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-17", "model": "es-modern", "file": "validation.tsv", "tokens": 95, "types": 16, "tokens_per_type": 5.94, "score": -2.101, "nulls": {"random keys": {"n": 200, "mean": -5.889, "sd": 0.556, "max": -4.161, "z": 6.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.44, "sd": 0.139, "max": -3.286, "z": 9.6, "p": 0.1429}}, "power": -2.101, "verdict": "pass", "notes": "claimed per-occurrence score -2.101; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.101"}, 
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "akmathes fitted the reciprocal key to the two cipher runs of 5663 alone (Spanish scoring, reciprocal closure).",
+  "key_evidence": "Within the one text only: the second run predicts the first at 48/48 shared positions; no second text in this key and no key card are known.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": ["matched control", "statistical test"],
+  "fraction_read": 0.8125,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading_5663.md cipher spans: 13 of 16 cipher words read exactly, 3 holes (counts.py).",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "akmathes",
+    "role": "solution",
+    "date": "2026-12-11",
+    "note": "Recovered the key from the ciphertext, transcribed, decoded, read and translated 5663 (with AI tools).",
+    "covers": "5663",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1893"
+   }
+  ],
+  "key_file": "keys/washington.json",
+  "texts": [
+   {
+    "doc": "5663",
+    "label": "5663 · Unsigned on surviving sheet → Venustiano Carranza · 1916-05-05",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "transcription_5663.txt",
+    "decryption": "decryption_5663.txt",
+    "reading": "reading_5663.md",
+    "translation": "translation_5663.md",
+    "cipher_markup": "⟦⟧",
+    "summary": "Urges approval of the withdrawal arrangement with one amendment and cites the urgency of importing munitions.",
+    "note": "The two contextual S emendations and incomplete ACT give three affected words. The surviving page breaks off, and the sender is unsigned. Counted by counts.py.",
+    "cipher_words": 16,
+    "holes": 3,
+    "read_share": 0.8125,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1893 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-17",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read as Spanish: 'Como el factor tiempo en e[s]te asunto es importantí[s]imo para' and 'importación gran cantidad municiones detenidas act[...]'; two single-letter repairs, the sheet breaks off at 'act'. Raw literal normalised in the reading. Scan not opened by the reviewer."
+    }
+   }
+  ],
+  "gaps": [
+   {
+    "item": "e[s]te, importantí[s]imo",
+    "blocker": "needs-physical-access",
+    "detail": "slip or value the 95 letters cannot settle; no sending copy among the scans"
+   },
+   {
+    "item": "act[...] and the rest of the telegram",
+    "blocker": "needs-physical-access",
+    "detail": "the surviving sheet stops; no continuation among the scans"
+   },
+   {
+    "item": "V and Y have no value",
+    "blocker": "too-short",
+    "detail": "they do not occur in the text"
+   }
+  ]
+ }
+}

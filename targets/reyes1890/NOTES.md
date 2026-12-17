@@ -1,6 +1,6 @@
 # `reyes1890` — Bernardo Reyes 1890–1891 Border Intelligence Key (CEHM-Carso DLI-1: `#10745`, `#10749`, `#10751`, `#10752`)
 
-Status: **read in part** (21/22 cipher words exact = 95.5% overall; 3 of 4 letters 100% read; `#10745` carries 1 marked anomaly `latrs` before `-revoltosos`).
+Status: **read** (21 of 22 cipher words, 95.5%; three of the four letters complete; `#10745` 4 of 5 words, read under the short-text floor of 19 Nov 2026 with 1 hole, `latrs` before `-revoltosos`). Until the write-up of 15 Dec 2026 the folder was labelled read in part.
 
 ## Summary
 
@@ -29,9 +29,12 @@ Only seven complete five-letter windows survive the gaps on the reserved text. I
 - `10752p2_R1` pos 1 — read: 42 or 92. Checked: image, decode. The curved first stroke also resembles the next 9. Both values give m in the proposed key. Treat 42 as tentative.
 - `10752p2_R2` pos 3–4 — read: 18 and 71, tentatively. Checked: image, decode. A separate first look gave 15 and 11. The local forms and Spanish favour 18 and 71.
 
+- `10745_R2` pos 4 (`58` vs `55`) — read: `58` (`i` in `espía`); checked: image, decode, transcription; enlarged, the faint second figure has the thin lower-left loop and cross-stroke of the hand's `8` (as in `18` of R1) and lacks the heavy starting blob of its `5`. `55` would give `espaa`.
+- `10745_R3` pos 5 (`50` vs `53`) — read: `50` (`s`); checked: image, decode, transcription; the last figure is a closed `0`, not a `3`.
+
 ## Remaining gaps
 
-- `10745_R3` — blocker: too-short. The scan gives 67.55.60.71.50, hence *latrs*. The expansion before *revoltosos* is unresolved.
+- `10745_R3` — blocker: too-short. The scan gives 67.55.60.71.50, hence *latrs*, joined by a dash to *revoltosos*. *latr[o]s* (an o left out, "thieves") would fit the sense; it occurs once and no parallel tests it, so it is a proposal and counts as a hole.
 
 ## Escalation
 
@@ -40,7 +43,7 @@ Only seven complete five-letter windows survive the gaps on the reserved text. I
 - [x] known-keys: tested `reyes1886`, `meza1901`, `limantour1909`, and `diaz1886` keys; none matches the 1890–1891 table.
 - [x] print: checked CEHM catalogue records (50610, 51373, 59137, 60935), DECODE, Lasry, Cryptiana/Tomokiyo, Zenodo, and Google Books full-text searches; no printed edition or reading found.
 - [x] key-rebuild: the 48 observed assignments apply without a second value. Several are singletons.
-- [x] retry: the enlarged scan confirms the five figures in #10745 R3. On #10752 page 2 compare 18 with the 8 of 58 and 71 with the preceding line.
+- [x] retry: the enlarged scan confirms the five figures in #10745 R3 (checked again at the write-up, 15 Dec 2026, with the 58 of R2). On #10752 page 2 compare 18 with the 8 of 58 and 71 with the preceding line.
 
 ## AI Disclosure
 

@@ -42,8 +42,41 @@ Status: in progress. **Read in part** (method: read after matching with key from
 - word sign B03: header not legible at DECODE resolution; value "che" from four contexts - blocker: workable (a better image of f. 48r)
 - small marks settled after the test (er/el dots, b in "bon", f in "farne") - blocker: workable (a better image of f. 48r)
 - date, recipient, Ser Leonardo and the Illustrious Lord not identified; the covering letter ("data ut in litteris") not found - blocker: workable
-- the other five slips of family D (R5496-R5499, R5507) not yet tried with this key - blocker: workable
+- the other five slips of family D (R5496-R5499, R5507): an outside reading of 16 Dec 2026 exists (issue #2552, see "Outside readings of the five further slips" below) and is not yet checked by a second reader - blocker: workable
 - printed literature not checked: Cerioni 1970 and printed Sforza correspondence - blocker: needs-physical-access
 
 ## Escalation
 [x] known-keys: the period key found in Albertoni 97 and applied (frozen test passed). [ ] better image of f. 48r not yet requested. [ ] family D siblings not yet decoded. [ ] Cerioni 1970 not seen.
+
+## Outside readings of the five further slips and a key revision proposal (issue #2552, Jakub Frąckiewicz, 16 Dec 2026; added 17 Dec 2026)
+
+This is the follow-up the gap above asked for. **Nothing here changes the frozen result of R5495** (read in part, 91.9 %, frozen test passed), the frozen files in `verification/`, `key_albertoni97_f48r.tsv` or `reading_r5495.md`, or the counts in `profile.json`. The material is recorded as received, with what was reproduced and what was not.
+
+- **Received.** Readings with English of R5496, R5497, R5498 (upper slip only), R5499 and R5507 (cart. 1598 nos. 21-25 and 33; DECODE R5496-R5499, R5507; catalogue 2631, family D), a reading of R5495 with a changed key, and a key table of 126 labels read again from f. 48r, by one AI-assisted reader (Claude, for Jakub Frąckiewicz, Historical Cipher Decipherment Laboratory). His method statement: the sign lists were made while knowing the Italian context and Beling's decodes; no blind second transcription, no frozen test. R5498's two other slips (other ciphers) are not covered. Files, copied unchanged under the MIT licence of his repository (commit bcfa47c8a41e50ca564437c8e1fda95ccef33396): `outside_KubaFracek_2026-12-16/` (sign lists `signs_r5495` to `r5507`, `key.tsv`, `edition.txt` for all eleven records of his experiment, `run.py`, his two write-ups).
+- **Reproduced here** (17 Dec 2026): his `run.py`, run in a scratch copy of his folder layout, decodes every sign list with the key and finds no departure of the edition from the decode. A mechanical re-decode of the sign blocks by the PR review of #2552 matched his decodes at 1.000 (R5495-R5498), 0.998 (R5499) and 0.995 (R5507) sequence ratio (differences are bracket and tilde tokens). So the readings follow his signs and key; the signs themselves are not checked against the DECODE images by anyone but him (DECODE needs a login).
+- **Key changes he proposes, against the frozen key and cotta1453b** (proposal, not checked against f. 48r here; the frozen key table is untouched):
+
+| Sign | Frozen / cotta1453b | Proposed | His ground |
+|---|---|---|---|
+| lambda with a dot below | a or g by a trigram score (cotta1453b) | g | dot visible on the key and in the letters |
+| plain lambda | a or g by a trigram score | a | the same |
+| arc, v, long dash with two minims below (B11) | read la Signoria vostra, header "la e vra" doubtful (frozen); quando or como in cotta1453b | la Signoria Vostra; with a plain long dash it is *como* | minims on the key |
+| arc and crossed v (B03) | che, value from four contexts, header not legible | che | heading legible on the key |
+| reversed c with two bars closed by an upright | es (D1.23) and ef (D1.16), told apart by one dot (frozen) | ef | Stefano, defeto, efeto; which frozen cell he means is not compared sign by sign here |
+
+If the lambda rule holds, the g or a choice no longer needs a language model; this may be why about half of each cotta1453b decode was non-words (see cotta1453b). It is not tested here. Question put to him: where does the dotted lambda show most clearly on the key image?
+- **R5495 under his key.** His reading (`edition.txt`, 5495): "Ser Leonardo haveva richiesto me Pietro che io vedesse impetrare dal illustre Signore duxe ch'el mandasse da Vostra Sig[n]oria ... et crediamo sia mandato per intendere la intentione de la Signoria Vostra gli sia avixo." Against the frozen reading, L2 "e [..]" becomes "duxe" (our open gap "uxe": the Doge, not a name of the Illustrious Lord) and L6 "de como" becomes "de la Signoria Vostra". Recorded as a proposal; the frozen reading and its 62-word count stand.
+- **The five slips** (his readings; word counts are of his reading text in `sforza_cotta_texts.md`, not measured by `docs/_replay.py`): R5496 and R5497 are two encipherments of one letter (415 words together, one printed copy; Cotta, from Genoa, asks to be recalled because he fears that Niccolo Soderini told everything to a spy of the Doge; the writer's "new Florentine ambassador" and "if Soderini were here" put it after Soderini's recall); R5498 upper slip (102 words, "with a leaden foot": the Doge may not be sincere about the subsidy); R5499 (copy of R5443, see cotta1453b; Beling found the copy); R5507 (78 words, an ambassador's own words). Holes and doubts he lists: R5496 row 14 (a hole, R5497 gives the missing *mo*), R5497 upper right corner folded, R5498 rows 3-4 two blots, R5507 rows 4-6 two doubtful signs and a stain, the key's third word sign (header unreadable, not in these letters), *os* and *om*, *r* and *ot* separated by small strokes and sense.
+- **Internal check, his figure, not recomputed here.** The two copy pairs (R5443 with R5499; R5496 with R5497) were encipherments of one text with homophones chosen afresh, so decodes under the right values must agree whatever the language: likeness 0.937 against a best of 0.782 for 200 shuffled keys (R5443/R5499) and 0.957 against 0.789 (R5496/R5497). Run after the reading, as he says; it supports the grouping of homophones, not each value.
+- **Reading review (provisional; PR review of #2552, AI agent for the maintainers, not a person, 17 Dec 2026).** R5496/R5497: grade A (coherent Genoa letter asking recall; the two copies agree); R5498, R5499, R5507: grade B (connected Italian with English; images not checked). These are recorded here only; the five slips are not yet documents of `profile.json`, so no state or share is entered.
+- **Date, an inference.** No slip is dated. The key is of 8 March 1453. Niccolo Soderini's second Genoa mission was May to 25 September 1453 (Dizionario Biografico, as he cites it; not checked here), so R5496/R5497 are probably of the autumn of 1453 or later. The year in the folder name stays inferred.
+- **Prior art.** None found by him or by the review for R5496-R5498 and R5507; Cerioni 1970 and the printed Sforza correspondence are not checked by either side.
+
+### Remaining gaps (outside readings)
+- his sign lists and key values (lambda, la Signoria Vostra, che, ef) are one reader's and not checked against the DECODE images of the slips and of f. 48r - blocker: workable; images: a second reader with DECODE access (or a better image of f. 48r)
+- whether the lambda rule explains the half-unread cotta1453b letters (R5437, R5443, R5444, R5467): untested - blocker: workable
+- the five slips are not counted in `profile.json`: word shares to be measured with `docs/_replay.py` after a second reading of the signs - blocker: workable
+- R5498's two other slips; the key's third word sign - blocker: workable / illegible at DECODE resolution
+
+### Escalation (outside readings)
+- siblings: done by the contributor (five slips); known key: applied; key rebuild: proposed, not checked; print: Cerioni 1970 not seen; image check: not done here.

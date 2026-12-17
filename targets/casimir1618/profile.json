@@ -68,7 +68,7 @@
   "conditions": {
     "prior_solution": {
       "exists": "no",
-      "where": "None known; not on DECODE.",
+      "where": "No published decipherment known; not on DECODE. On this repository's issue tracker, an independent earlier report of the same key and reading: Prabal Gupta (prabal-rje), issue #1927, 11 Dec 2026, 25 hours before issue #2213; his solver is withheld until his preprint.",
       "found": "not found",
       "used": false
     },
@@ -221,6 +221,12 @@
       "kind": "verification",
       "what": "Blind human check on scan 027 (one reader, specimens A/B from the same page, three controls all as expected; key written first, williams_blindcheck_20261214/): run 2 sign = S01 (weders), run 3 two S16 (voor), run 6 S01 S02 (deur, replacing the conjecture aver). cipher_027_v3.txt carries the four corrections; replay.py on it: 258 signs, all 47 cipher words read as the key gives them (1.0, from 0.936). By William L. L. Williams V (with Claude).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "literature search",
+      "what": "Maintainer decision (Daniel Bourdeau, delegated, 17 Dec 2026) on issue #1927 (prabal-rje, 11 Dec 2026 21:10 UTC): his report gives the same 19 letter values, the same nulls (his six word dividers, S25 taken as S17) and the same two word signs, 25 hours before issue #2213. Credited as an independent earlier solution. Of his four sign proposals, two were confirmed by the 14 Dec scan check (run 2 token 13 S21 -> S01, weders; run 3 two S16, voor); run 1 token 7 S06 -> S23 (lesten for lezten) and run 2 token 29 S25 -> S17 (null for null) are unchecked and listed as gaps. His method is not verified here (solver withheld), so the method label stays that of the replay of issue #2213. No transcription, key or count changed.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -240,12 +246,12 @@
     "verification": [
       "key confirms"
     ],
-    "notes": "Key contributed by William L. L. Williams V with Google Gemini (issue #2213, 13 Dec 2026) and replayed on the project's transcription unchanged. Not yet checked against the scan.",
+    "notes": "Key contributed by William L. L. Williams V with Google Gemini (issue #2213, 13 Dec 2026) and replayed on the project's transcription unchanged; the three doubtful words were settled on scan 027 by a one-reader blind check on 14 Dec 2026. The same key and reading had been reported earlier, independently, by Prabal Gupta (issue #1927, 11 Dec 2026), whose solver is withheld until his preprint.",
     "gaps": [
       {
-        "item": "three words (run 2 weaers, run 3 uooor, run 6 abur)",
+        "item": "run 1 token 7 S06 (z in key.json: lezten; s in issue #1927: lesten) and run 2 token 29 S25 (a null; S17 in issue #1927)",
         "blocker": "workable",
-        "detail": "Each reads only with a transcription change (S21->S01; one S16 fewer; for run 6, aver is a two-letter conjecture, S12 b to v and S10 u to e); to be checked on the full-size scan."
+        "detail": "Two sign proposals of prabal-rje (11 Dec 2026) not yet checked on scan 027; one more blind A/B check would settle them. Only S06 changes the reading (lezten / lesten, both the same word); S25 and S17 are both nulls."
       },
       {
         "item": "recipient and context",
@@ -266,6 +272,13 @@
         "date": "2026-12-13",
         "note": "issue #2213: key and reading, with Google Gemini; replay checked with Claude",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/2213"
+      },
+      {
+        "who": "prabal",
+        "role": "solution",
+        "date": "2026-12-11",
+        "note": "issue #1927: the same key (19 letters, the nulls, the two word signs of sheet 028) and a reading of all nine runs, reported independently 25 hours before issue #2213, with four sign proposals, two of them confirmed on the scan (weders, voor); reported as ciphertext-only, method not verified here (solver withheld until his preprint)",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/1927"
       }
     ],
     "key_file": "key.json",

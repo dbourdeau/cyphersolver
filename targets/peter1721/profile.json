@@ -11,6 +11,7 @@
       "year": 1721,
       "country": "Russia",
       "route": "Peter I at Reval → Alexander Golovkin in Berlin",
+      "places": {"from": "Reval", "to": "Berlin"},
       "language": "Russian",
       "pages": 1,
       "cleartext_in_document": "interspersed",
@@ -113,9 +114,10 @@
       "kind": "literature search",
       "what": "Verified Golikov’s 1794 summary on page 199 and traced the St Petersburg commission copy. Exact archival folio and earlier full reading remain open.",
       "result": "partial"
-    }
-  ],
-  "outcome": {
+    },
+    {"date": "2026-12-15", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 336 tokens, 28 types, ru-dvp-vi order 4: reading -2.804 per letter; random keys -4.238 (z 9.4); key annealed onto shuffled ciphertext best -3.468 (mean -3.492, z 33.9); annealer on the real text -3.481. Verdict: pass.", "result": "worked"}
+   ],
+  "outcome": {"validation": {"date": "2026-12-15", "model": "ru-dvp-vi", "file": "validation.tsv", "tokens": 336, "types": 28, "tokens_per_type": 12.0, "score": -2.804, "nulls": {"random keys": {"n": 200, "mean": -4.238, "sd": 0.152, "max": -3.862, "z": 9.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.492, "sd": 0.02, "max": -3.468, "z": 33.9, "p": 0.1429}}, "power": -3.481, "verdict": "pass", "notes": "claimed per-occurrence score -2.804; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -3.481"}, 
     "class": "read in part",
     "key": "partial",
     "method": "key recovered from ciphertext-only",
@@ -131,10 +133,7 @@
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
     "fraction_read_source": "61 of 69 editorial words in reading.md. Seven words contain context-dependent sign values and one contains an obscured glyph. All eight count as gaps.",
-    "verification": [
-      "matched control",
-      "historical consistency"
-    ],
+    "verification": ["matched control", "historical consistency", "statistical test"],
     "credits": [
       {
         "who": "ivan-golikov",

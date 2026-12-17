@@ -117,7 +117,8 @@
    "kind": "verification",
    "what": "Write-up pass: checked the museum record's image credit (CC BY SA 4.0, Museumsstiftung Post und Telekommunikation), which allows a crop of the message panel on the site with attribution; looked at the full IIIF image again and cut the crop. Removed first_break: the museum solved sibling card inv. 4.2019.873 and a prior reading of other cards of the series is possible, so the project does not claim a first break.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-14", "kind": "verification", "what": "Second-reader blind transcription of lines 1-4 and decode with the published key (Brice Dudout, a maintainer, with Claude Opus 5.5 drafting, issue 2341): plaintext and all nine key values agree; three new remarks (cut-off d of line 1, looped s of line 2, ch against g) recorded as doubts; lines 5-9 not checked; 54 tokens in lines 1-4 here against 51 in the issue (counted from transcription.txt). Image not re-opened here.", "result": "worked", "technique": ["other"]}
  ],
  "outcome": {
   "validation": {
@@ -153,7 +154,8 @@
     "who": "bourdeau",
     "role": "identification",
     "note": "Catalogued the card (catalogue 5463) from the museum's online collection."
-   }
+   },
+   {"who": "dudout", "role": "verification", "date": "2026-12-14", "source": "https://github.com/dbourdeau/cyphersolver/issues/2341", "note": "Blind transcription of lines 1-4 and decode with the published key (Claude Opus 5.5 drafting for Brice Dudout); plaintext and all nine key values agree; lines 5-9 not checked. No person's sign-by-sign reading of the scan is claimed beyond the plate-free remarks."}
   ],
   "texts": [
    {
