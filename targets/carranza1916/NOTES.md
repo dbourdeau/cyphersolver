@@ -1,6 +1,6 @@
-# carranza1916: Venustiano Carranza, Alvaro Obregon and others, 36 telegrams in the BZBK table (April-May 1916)
+# carranza1916: Venustiano Carranza, Alvaro Obregon and others, 37 telegrams in the BZBK table (April-May 1916)
 
-Status: read in part (1670 of 1841 cipher words, 90.7%, 171 holes; under the 95% bar, every unread piece with an outside blocker). 5527 and 5653: 179/194 (92.3%, `docs/_replay.py` count), key recovered from the ciphertext alone. 34 further telegrams merged on 15 December 2026 from the staging folder `carranza1916-fapecft`: 1491/1647 (90.5%, `replay_added.py`), deciphered with that key, unchanged. `docs/_replay.py` on all of them together: 1703 of 1855 words exact (91.8%), 152 marked, 0 unmarked (it splits words differently from the per-telegram audits); 9324 of 9475 units exact.
+Status: read in part (1676 of 1850 cipher words, 90.6%, 174 holes; under the 95% bar, every unread piece with an outside blocker). 5527 and 5653: 179/194 (92.3%, `docs/_replay.py` count), key recovered from the ciphertext alone. 34 further telegrams merged on 15 December 2026 from the staging folder `carranza1916-fapecft`: 1491/1647 (90.5%, `replay_added.py`), deciphered with that key, unchanged. 5785 (Enríquez to Obregón, 11 May) added on 17 December 2026 from akmathes's PR #1893: 6/9, read with the key unchanged (section below). `docs/_replay.py` on all of them together: 1709 of 1863 words exact (91.7%), 154 marked, 0 unmarked (it splits words differently from the per-telegram audits); 9360 of 9515 units exact.
 
 ## Archival Sources and Adjacent-Folio Vetting
 
@@ -145,6 +145,18 @@ Credit: transcriptions, readings and translations by Craig Vander Galien with AI
 - **UNM 507 f.33** (1916-05-10, Álvaro Obregón → Venustiano Carranza). Obregón asks Carranza's approval to keep Amador in Ciudad Juárez for a few days while the international question is settled. The original says en esta, meaning here. The place comes from the clear dateline.
 - **UNM 507 f.80** (1916-05-10, Álvaro Obregón → Venustiano Carranza). Obregón acknowledges Carranza's instruction and says he will refrain from making the declarations in question. The recovered words give only the verb phrase. The independent BZBK table predicts it. The short internal fit selects a different table.
 
+## 5785, from PR #1893 (merged 17 December 2026)
+
+Credit: transcription, reading and translation by akmathes (Allen Matheson) with AI tools, PR #1893 (head 93691b94c) and issue #1885; integrated and reviewed here by an AI agent for the maintainers (scan not reopened).
+
+| Telegram | Date | From → to | Cipher words | Holes | Read | English |
+|---|---|---|---:|---:|---:|---|
+| [5785](telegrams/5785/reading.md) | 1916-05-11 | Ignacio C. Enríquez → Álvaro Obregón | 9 | 3 | 66.7% | [English](telegrams/5785/translation.md) |
+
+- **5785** (1916-05-11, Ignacio C. Enríquez → Álvaro Obregón; FAPECFT inv. 82 f. 45, [UNM item 508, PDF p. 45](https://econtent.unm.edu/digital/api/collection/fapecft/id/508/download#page=45)). Enríquez, signing as interim governor of Chihuahua (service no. 17, catalogue entry 5785), acknowledges Obregón's message of the day before and asks to be told when Obregón passes on his way south: he would like the honour of accompanying him to Mexico City, where he needs to discuss matters of great importance. The cipher carries *me permita honor [acompañarle] a México* and *ir [a tratar]*; the rest is clear.
+
+akmathes first read 5785 with 57 values of his own fitted on 5650 (a weak test on its own: 3 of 1,000 shuffles as high); 55 of them equal BZBK, which was published in PR #1857 before his issue, and BZBK gives his later literal at 38 of 40 signs and z for the two 94s his table left open. So 5785 is read here with BZBK unchanged (read with known key) and his table is an independent check ([controls](telegrams/5785/CONTROLS.md); his tables and replays in `telegrams/5785/akmathes/`). His *ir [a] tr[a]tar* is written *ir [a tratar]* here, since this folder brackets whole words; by this folder's count the bracket is two holes (akmathes counted 8 words and 2 holes, leaving out the supplied *a*).
+
 ## The key (added telegrams)
 
 The four rows begin at signs 01, 27, 53 and 79 and count forward through A–Z, with wraparound, from the letters B Z B K. Published by impossiblebearclaw in PR #1857 (5527 and 5653). It was recovered independently in PR #1861 from 5527 and returned again by separate exhaustive searches on each of the eight telegrams of that PR (722.5 nats ahead of the runner-up together). Here it is applied unchanged as a known key. 00 is the 100th sign (F).
@@ -165,7 +177,7 @@ Full cipher bodies: 5646, 5647, 5648, 5649, 5650, 5654, 5656, 5657, 5664, 5751, 
 
 ## Related folders (added telegrams)
 
-The other telegrams of PRs #1861 and #1883 are in `castro1916` (UTLH), `millan1916` (ZFLH), `pablogonzalez1916` (JKGM), `pesqueira1916` (CEED), `trevino1916` (RBHD), `murguia1916` (OHQT), `estrada1916` (RDTU), `villarreal1920` (COEN), `zertuche1920` (DTOR), `gonzalez1916` (QJSV). Each folder holds one table.
+The other telegrams of PR #1893 are in `alvarado1916` (Marte), `alvarado1920` (Palermo), `washington1916`, `garcia1916`, `cabrera1916` (Cabrera–Amador) and `castro1916` (5783). The other telegrams of PRs #1861 and #1883 are in `castro1916` (UTLH), `millan1916` (ZFLH), `pablogonzalez1916` (JKGM), `pesqueira1916` (CEED), `trevino1916` (RBHD), `murguia1916` (OHQT), `estrada1916` (RDTU), `villarreal1920` (COEN), `zertuche1920` (DTOR), `gonzalez1916` (QJSV). Each folder holds one table.
 
 ## Sources and rights (added telegrams)
 
@@ -253,6 +265,7 @@ The maintainers' session moved the staging folder's telegrams, frozen inputs, co
 - 5970: ac?pslco (Acapulco) - blocker: illegible; a damaged, faint, overtyped or doubtful sign on the only scan; listed under Transcription doubts where the digit itself is in doubt
 - 5970: reconcodo (Recodo?) - blocker: no-key-material; the letters are the table’s output but the name is not identified
 - 5970: 1 loss of paper or text marked [gap] in the transcription (extent unknown, not counted) - blocker: illegible; the paper is torn or the line is cut on the only copy, so the number of lost words cannot be measured
+- 5785: acolpanzrln (acompañarle), trztar with a supplied a (a tratar) - blocker: needs-physical-access; slip with no parallel: the signs are legible as transcribed and the table gives other letters; no second copy of the telegram is among the scans
 
 ## Escalation
 
@@ -265,6 +278,7 @@ The maintainers' session moved the staging folder's telegrams, frozen inputs, co
 
 ## Transcription doubts
 
+- sign 13 of 5785 (run 1, *honor*) — read: 42 = o, as in akmathes's selected pass; a separate pass of his reads 12 (m); checked: image, decode, second transcription (akmathes); 42 gives *honor*.
 - second digit of `35` (fol. 42 line 1, `no se han`) - read: `35` = h, giving `han`; checked: image, decode, transcription; doubtful, faint. At 400 dpi on UNM 499 p. 42 (PR #1857 review, 11 Dec 2026) the digit is an open-left bowl like the `5` of `95` beside it, not a closed-left `6`; the first reading, `36` (i), would give `ian`, not `han`; the Colmex copy of the same received telegram shows the same digit.
 - `45` (fol. 43 line 7, `es preciso`) - read: `45` = r; checked: image, decode, transcription; flat top bar of the `5` at 20x, the decode gives `preciso`, and the Colmex copy agrees.
 - marginal `99` (fol. 43 lines 17-18, typed below `06`) - read: `99` = e, a spurious overtype, deleted with the adjacent `[a]`; checked: image, decode, transcription; seen at 20x on UNM and on the Colmex copy; the sentence reads without it.

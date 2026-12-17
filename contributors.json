@@ -3484,7 +3484,7 @@
   "name": "shimakaze-maker",
   "kind": "person",
   "github": ["shimakaze-maker"],
-  "note": "Issue #2048 (12-13 Dec 2026): paired two Höpken and Carlson dispatches of 1740 in Riksarkivet R0003628 (catalogue 2246, hopken1740) with their glossed copies; works with Codex. Credited by his GitHub handle. Issue #2168 (13 Dec 2026): column transcription, Japanese reading and English translation of the plain-katakana telegram 4650 (targets/ito1894/4650), with Codex (GPT-6.3 Astra) and the second witness JACAR C06061852400. Issue #2171 (13-15 Dec 2026): both blocks of catalogue 2331 (ASF Mediceo del Principato 457, c. 592r) with a 139-entry working key found from the text, with Antigravity/Gemini, Codex and ChatGPT as disclosed; recorded as a key recovered from the ciphertext, not an external key match (mediceo457_592r)."
+  "note": "Issue #2048 (12-13 Dec 2026): paired two Höpken and Carlson dispatches of 1740 in Riksarkivet R0003628 (catalogue 2246, hopken1740) with their glossed copies; works with Codex. Credited by his GitHub handle. Issue #2168 (13 Dec 2026): column transcription, Japanese reading and English translation of the plain-katakana telegram 4650 (targets/ito1894/4650), with Codex (GPT-6.3 Astra) and the second witness JACAR C06061852400. Issue #2171 (13-15 Dec 2026): both blocks of catalogue 2331 (ASF Mediceo del Principato 457, c. 592r) with a 139-entry working key found from the text, with Antigravity/Gemini, Codex and ChatGPT as disclosed; recorded as a key recovered from the ciphertext, not an external key match (mediceo457_592r). Issue #2016 (12 Dec 2026): re-read a group of John Quincy Adams's No. 88 (1812) as 500 *was*, not 570, applied 17 Dec 2026 after two AI looks at the crop (jqa)."
  },
  {
   "id": "ragewheg",
@@ -3590,7 +3590,7 @@
   "kind": "person",
   "github": ["agp1p7"],
   "bio": "Independent blind transcription and solve of castillo1527; also reports a partial reading of Heiligenkreuz Cod. 250 and a Spanish letter of 1497 (held).",
-  "note": "Issue #2302 (14-15 Dec 2026): blind verification of castillo1527, all 36 lines transcribed and solved before opening the target (63-sign inventory, 598 tokens, C# annealing solver with a Castilian 4-gram model, with Gemini); agrees with the published reading and changes no key value. Issues #2308 (partial reading of Heiligenkreuz Cod. 250 fol. 168r, held for crops) and #2460 (ACA Sástago 193, DECODE R10176, held) are not credited. Named 'Hamilton' in #2302 and #2308 and 'Feng-Yi (Hamilton) Wang' in #2460: which name to show is asked of him."
+  "note": "Issue #2302 (14-15 Dec 2026): blind verification of castillo1527, all 36 lines transcribed and solved before opening the target (63-sign inventory, 598 tokens, C# annealing solver with a Castilian 4-gram model, with Gemini); agrees with the published reading and changes no key value. Issues #2308 (partial reading of Heiligenkreuz Cod. 250 fol. 168r, held for crops) and #2460 (ACA Sástago 193, DECODE R10176, held) are not credited. Named 'Hamilton' in #2302 and #2308 and 'Feng-Yi (Hamilton) Wang' in #2460 and #2592: which name to show is asked of him. PR #2592 (17 Dec 2026): found that CEHM DLXXIII.2.41.1-41 and 2.41.19-41 carry one report and recovered both tables from the pair (credited, veracruz1914)."
  }
 ,
  {
@@ -3632,8 +3632,8 @@
    "github": [
     "KubaFracek"
    ],
-   "bio": "AI-assisted image checks (with OpenAI Codex) of Machiavelli I/3 and of the R5464 s07 + s15 sign pair (Dec 2026).",
-   "note": "Issue #2520 (16 Dec 2026): partial check of 131 cipher groups on BNCF Carte Machiavelli I/3, done with the print known (luppi1510). Issue #2521 (16 Dec 2026): image check of the 24 places where s07 is followed by s15 in R5464 (sforza1597). Worked with OpenAI Codex; AI-assisted, no person has checked either."
+   "bio": "Reads Sforza chancery cipher letters with the keys of the Cremona register (Albertoni 97) and of Milan, with an AI assistant (Claude): letters of Federico da Montefeltro, of Francesco Sforza to Otto del Carretto, of Nicodemo Tranchedini and of Blasio de Gradi (Dec 2026); earlier AI-assisted image checks (with OpenAI Codex) of Machiavelli I/3 and of R5464.",
+   "note": "Issue #2520 (16 Dec 2026): partial check of 131 cipher groups on BNCF Carte Machiavelli I/3, done with the print known (luppi1510). Issue #2521 (16 Dec 2026): image check of the 24 places where s07 is followed by s15 in R5464 (sforza1597). Worked with OpenAI Codex; AI-assisted, no person has checked either. Issues #2567-#2580 (17 Dec 2026): sign lists and readings of the Federico da Montefeltro, Otto del Carretto, Tranchedini and Blasio de Gradi letters (montefeltro1458, ottocarretto1458, tranchedini1451, gradi1461), with Claude; one AI-assisted reader, no blind second transcription."
   },
  {
   "id": "bauchau",
@@ -3682,6 +3682,14 @@
   "kind": "person",
   "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150305-ma-v-pa-1500-double-transposition",
   "note": "Prior solution on ww1ciphers.com (December 2026): the modern decryption of 3131 (eiserneskreuz1915) and of 3135, 3136 and 3138 (ubchi1915), found here on 16 December 2026 after the independent readings; priority unknown."
+ },
+ {
+  "id": "markallan",
+  "name": "Mark Allan",
+  "bio": "Published modern decryptions of WWI field messages on ww1ciphers.com, among them the 1915 Western Front double transpositions 3133 and 3134 (key EISERNES KREUZ).",
+  "kind": "person",
+  "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150311-sa-v-na-1417-double-transposition",
+  "note": "Prior solution on ww1ciphers.com (December 2026): the modern decryptions of 3133 and 3134 (eiserneskreuz1915), seen here on 17 December 2026 (absent on 16 December); the key search here of 15 December was independent; order of publication unknown."
  },
  {
   "id": "carlson",

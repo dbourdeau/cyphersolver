@@ -1,46 +1,56 @@
-"""Key replay for R5464 (cart. 1597 no. 164), for docs/_replay.py, and a direct run.
+"""Key replay for R5464 (cart. 1597 no. 164), for docs/_replay.py: the reading of 17 Dec 2026 (issue #2581).
 
-`python replay.py` applies r5464_key_v3.tsv to ctts/r5464_best/tokens_s37split.txt (tokens.txt with the 13 small s37 marks relabelled s37x by size; nothing else changed) and writes
-r5464_decryption.txt, one line per detected line, nulls shown as '.'. The four mixed clusters (s07, s29, s37, s55)
-decode to their main value; the reading brackets every place where context gives another (declared in POLYPHONY)."""
-import pathlib, re
+Key: outside_KubaFracek_2026-12-17/r5464/key.tsv (the f. 75r key sheet of ms. Albertoni 97, as read by the contributor).
+Transcription: outside_KubaFracek_2026-12-17/r5464/signs_r5464.txt (83 rows). Reading: outside_KubaFracek_2026-12-17/r5464/edition.txt,
+the text of r5464_f75r_reading.md laid out by rows. Nulls ('-') and gap marks are left out; clear text {..} anchors the alignment.
+The replay of the 13 Dec 2026 reading (r5464_key_v3.tsv, ctts/r5464_best/tokens_s37split.txt, r5464_reading.md) is replay_v3.py."""
+import csv, pathlib, re
 
 HERE = pathlib.Path(__file__).resolve().parent
+D = HERE / 'outside_KubaFracek_2026-12-17' / 'r5464'
 DIVIDED = False
-POLYPHONY = {'s07': ['t'], 's29': ['p', 's', ''], 's37': ['b', 'n'], 's55': ['e']}
-SOURCES = {'key': 'r5464_key_v3.tsv', 'transcription': 'ctts/r5464_best/tokens_s37split.txt', 'reading': 'r5464_reading.md'}
+POLYPHONY = {}
+SOURCES = {'key': 'outside_KubaFracek_2026-12-17/r5464/key.tsv',
+           'transcription': 'outside_KubaFracek_2026-12-17/r5464/signs_r5464.txt',
+           'reading': 'outside_KubaFracek_2026-12-17/r5464/edition.txt'}
 LABEL = 'R5464'
 
 
 def _key():
-    k = {}
-    for line in (HERE / 'r5464_key_v3.tsv').read_text(encoding='utf-8').splitlines()[1:]:
-        p = line.split('\t')
-        k[p[0]] = '' if p[2] == '(null)' else p[2]
-    return k
+    with open(D / 'key.tsv', encoding='utf-8') as f:
+        return {r['sign']: r['value'] for r in csv.DictReader(f, delimiter='\t', quoting=3)}
 
 
-def _lines():
-    return [l.split() for l in (HERE / 'ctts' / 'r5464_best' / 'tokens_s37split.txt').read_text(encoding='utf-8').splitlines() if l.strip()]
+def _rows():
+    out = []
+    for s in (D / 'signs_r5464.txt').read_text(encoding='utf-8').splitlines():
+        if s and s[0] != '#':
+            n, rest = s.split(' ', 1)
+            out.append((n, re.findall(r'\{[^}]*\}|\[[^\]]*\]|\S+', rest)))
+    return out
 
 
 def mechanical():
-    k = _key()
-    return [(LABEL, [[(t, k[t]) for t in line if k[t] != ''] for line in _lines()])]
+    k, words = _key(), []
+    for n, toks in _rows():
+        w = []
+        for t in toks:
+            if t[0] == '{':
+                w.append((None, t[1:-1])); continue
+            if t[0] == '[':
+                continue
+            s = t.strip('<>').rstrip('?!')
+            v = '-' if t.endswith('!') else k[s]
+            if v != '-':
+                w.append((s, v))
+        words.append(w)
+    return [(LABEL, words)]
 
 
 def reading():
-    text = (HERE / 'r5464_reading.md').read_text(encoding='utf-8')
-    body = text[text.index('## Reading'):text.index('## Translation')]
-    lines = [re.sub(r'^\d\d ', '', l) for l in body.splitlines() if re.match(r'\d\d ', l)]
-    s = '\n'.join(lines)
-    s = re.sub(r'-\n-', '', s).replace('\n', ' ')
-    s = re.sub(r'\[\.\.\. (\d+)\]', lambda m: ' '.join(['[...]'] * int(m.group(1))), s)
+    lines = [l.split(' ', 1)[1] for l in (D / 'edition.txt').read_text(encoding='utf-8').splitlines() if l.startswith('5464.')]
+    s = ''
+    for l in lines:
+        s = s[:-1] + l if s.endswith('-') else (s + ' ' + l if s else l)
+    s = re.sub(r'\[([^\]<]*)<[^\]]*\]', r'[\1]', s)   # [l<h]: the reading's l, marked
     return {LABEL: s}
-
-
-if __name__ == '__main__':
-    k = _key()
-    out = [f"{i:02d} " + ''.join(k[t] or '.' for t in line) for i, line in enumerate(_lines(), 1)]
-    (HERE / 'r5464_decryption.txt').write_text('\n'.join(out) + '\n', encoding='utf-8')
-    print('lines', len(out), 'signs', sum(len(l) for l in _lines()))

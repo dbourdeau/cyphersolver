@@ -8349,6 +8349,78 @@
    "by": "Bex (bexisbored), with Claude and ChatGPT",
    "year": 1874,
    "note": "Recovered by the contributor from the cipher letters alone (hill-climbing on English four-letter statistics); gives 131 letters of English with six single letters wrong. targets/times1874kate/key.tsv."
+  },
+  {
+   "id": "k-r5318-nicodemus",
+   "label": "Key sheet 'Nicodemus' of Nicodemo Tranchedini, Milan State Archives, Carteggio Sforzesco cart. 1597 (DECODE R5318)",
+   "kind": "DECODE key record",
+   "by": "Milanese ducal chancery (identified as Tranchedini's key by Brice Dudout, PR #630)",
+   "year": 1451,
+   "note": "Alphabet of two to four signs a letter, a table of vowel-consonant syllables, signs for che, et, non, con and doubled letters, nulls ('insignificanti') and about forty names and words; a later pencil note at the foot gives January 1451. Two transcriptions of the sheet by Brice Dudout in targets/tranchedini1446/r5318/; the table of the signs used in R5433 and R5435 by Jakub Frąckiewicz in targets/tranchedini1451/key_r5318.tsv."
+  },
+  {
+   "id": "k-albertoni97-carretto1458",
+   "label": "Cipher key with Otto del Carretto, Cremona, ms. Albertoni 97 f. 69v (DECODE R2853)",
+   "kind": "archive key",
+   "by": "Milanese ducal chancery (register of keys, 1444-1466)",
+   "year": null,
+   "note": "Heading 'Cum d. Otone de Carreto' (DECODE R2853, image P82, left page). Homophonic alphabet of one to three signs a letter, a table of vowel-consonant groups (ab ... ux), word signs (qua, che, per, non, nuy, vuy), names (Papa, Collegium, La S.ta soa, Rex aragonum, Dux Mutine ...) and nulls. The sign table is the contributor's (Jakub Frąckiewicz, targets/ottocarretto1458/key_albertoni97_f69v.tsv); the issue review compared a to g with the sheet. The sheet is undated in the notes. Not the key 'Johannes de Carretto' of 20 May 1457 (P87, left page)."
+  },
+  {
+   "id": "k-albertoni97-federico1457",
+   "label": "Cipher key with Federico da Montefeltro, count of Urbino, 10 June 1457, Cremona, ms. Albertoni 97 f. 75r (DECODE R2853)",
+   "kind": "archive key",
+   "by": "Milanese ducal chancery (register of keys, 1444-1466)",
+   "year": 1457,
+   "note": "Heading 'Mcccclvii x Junii in Mediolano. Cum M.co d.no Federicho comite Urbini' (DECODE R2853, image P87, right page). Homophonic alphabet of two or three signs a letter, word signs, nulls and a column of names (Papa, Rex aragonum, Dux Calabrie, Florentini, Comes Jacobus, d. Sigismundus ...), several of them a c under a wave told apart by a small letter above. The sign table is the contributor's (Jakub Frąckiewicz, targets/montefeltro1458/key_albertoni97_f75r.tsv); the issue reviews compared heading, alphabet rows, nulls and name column with the sheet. The Urbino copy, Urb. lat. 998 f. 26v (Parisi), was not seen."
+  },
+  {
+   "id": "k-albertoni97-gradi1458",
+   "label": "Cipher key with Blasio de Gradi, 22 Nov 1458, Cremona, ms. Albertoni 97 (DECODE R2853, image P97 left)",
+   "kind": "archive key",
+   "by": "Milanese ducal chancery (register of keys, 1444-1466)",
+   "year": 1458,
+   "note": "Heading: 'Mcccclviii xxii Novemb. ... Cum nobili Blasio de Gradi'. Homophonic alphabet with nulls and a list of names (Papa, Re de Franza, Zenoa, Adorni, Spinoli, Fregosi, Johane dal Carreto ...). Spot-checked a to i against the contributor's table by the issue review of #2572; the table used here (targets/gradi1461/key_albertoni97_gradi.tsv, 68 labels) is Jakub Frackiewicz's."
+  },
+  {
+   "id": "k-capituli1520",
+   "label": "Key of R5493 (summary of the articles with the nauta), recovered from the ciphertext: paired-letter substitution with word signs (targets/capituli1520/key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Jakub Frąckiewicz (kubafracek), with Claude",
+   "year": null,
+   "note": "Recovered by the contributor by simulated annealing on Renaissance Italian (issue #2582); re-run independently by the review of #2582 (84.5% sign agreement, same text). The same alphabet is on the key sheet R5311 'Stephanus Taberna'."
+  },
+  {
+   "id": "k-asmi1597-11-taberna",
+   "label": "Key sheet 'Stephanus Taberna', ASMi Carteggio Visconteo-Sforzesco cart. 1597 no. 11 (DECODE R5311)",
+   "kind": "archive key",
+   "by": "Milanese ducal chancery",
+   "year": null,
+   "note": "Undated. Alphabet of paired Latin letters (a = a°/b3, l = pu, u = so ...), nulls ll gg pp ss long s ff, and word and name signs: che = erit, ff = mi, tt = barred b, Cardinale de Valenza, Papa, Re de Ragona, Veneziani. Read here from the DECODE image (targets/capituli1520/key_r5311.tsv)."
+  },
+  {
+   "id": "k-verulano1514",
+   "label": "Key of two Sforza letters on the bishop of Veroli, about 1513-1515: homophonic, about 90 two-letter signs with code signs (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Jakub Frąckiewicz (KubaFracek), with Anthropic Claude",
+   "year": null,
+   "note": "Recovered by the contributor from the ciphertext of R5500 alone (simulated annealing on Renaissance Italian, several signs per letter; rare signs set from the words) and applied to R5553 (issue #2583); re-run independently from the ciphertext by the review (97% sign agreement). Not among the key sheets of ASMi cart. 1597/1598 (top strips scanned 17 Dec 2026). targets/verulano1514/key.tsv."
+  },
+  {
+   "id": "k-veracruz1914-clave99",
+   "label": "Clave nº 99, 1914: numbers for letters and syllables, consonants in alphabetical order 63 c to 87 z (clave99-key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Hamilton (agp1p7) with an AI model",
+   "year": 1914,
+   "note": "39 values recovered from the clear words of the parallel telegram DLXXIII.2.41.19-41 (PR #2592). The consonant block has the layout of the printed Clave núm. 109 (k-rubio-clave109). targets/veracruz1914/clave99-key.tsv."
+  },
+  {
+   "id": "k-veracruz1914-presidential",
+   "label": "Presidential table, 1914: numbers for letters and syllables in no order seen (huerta-key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Hamilton (agp1p7) with an AI model",
+   "year": 1914,
+   "note": "46 values recovered from the clear words of the parallel telegram DLXXIII.2.41.1-41 (PR #2592). Not the table of DLXXIII.2.41.17-41 (23 of 101 groups valued, no Spanish). targets/veracruz1914/huerta-key.tsv."
   }
  ],
  "links": [
@@ -13853,6 +13925,72 @@
    "target": "times1874kate",
    "how": "rebuilt from",
    "note": "27 of 33 words; six words with one wrong letter"
+  },
+  {
+   "key": "k-r5318-nicodemus",
+   "target": "tranchedini1451",
+   "how": "read unchanged",
+   "note": "the two postscripts signed 'Idem Nicodemus' (R5433, R5435): 88 of 88 cipher words; reading by Jakub Frąckiewicz"
+  },
+  {
+   "key": "k-albertoni97-carretto1458",
+   "target": "ottocarretto1458",
+   "how": "read unchanged",
+   "note": "five letters of Francesco Sforza to Otto del Carretto: 844 of 863 cipher words; R5530 agrees 0.914 with the decipherment of its time; reading by Jakub Frąckiewicz"
+  },
+  {
+   "key": "k-albertoni97-federico1457",
+   "target": "montefeltro1458",
+   "how": "read unchanged",
+   "note": "R5555, R5556, R5559, R5563, R5465: 2,428 of 2,446 cipher words; reading by Jakub Frąckiewicz"
+  },
+  {
+   "key": "k-albertoni97-federico1457",
+   "target": "sforza1597",
+   "how": "read unchanged",
+   "note": "R5464 (cart. 1597 no. 164): 943 of 953 words unmarked, matched and read by Jakub Frąckiewicz (issue #2581); the other letters of the box are in other keys"
+  },
+  {
+   "key": "k-albertoni97-gradi1458",
+   "target": "gradi1461",
+   "how": "rebuilt from",
+   "note": "values first taken from the contemporary decipherment at the foot of R5391 (Beling, PR #2017) and read R5568 and R5574; the register sheet, found afterwards, confirms them (Jakub Frackiewicz, #2572, #2573)"
+  },
+  {
+   "key": "k-albertoni97-gradi1458",
+   "target": "gradi1461",
+   "how": "read unchanged",
+   "note": "the unsigned slips R5459 and R5460 read with the sheet, its nulls and its word signs Galee, Zenoa, Re de Sicilia (#2580)"
+  },
+  {
+   "key": "k-capituli1520",
+   "target": "capituli1520",
+   "how": "rebuilt from",
+   "note": "146 of 153 cipher words; the code signs pp, M+, nauta open"
+  },
+  {
+   "key": "k-asmi1597-11-taberna",
+   "target": "capituli1520",
+   "how": "read unchanged",
+   "note": "found after the key was recovered from the ciphertext: all 20 letters and the word signs che, ff, tt used in R5493 agree; it settles erit = che and mi = ff"
+  },
+  {
+   "key": "k-verulano1514",
+   "target": "verulano1514",
+   "how": "rebuilt from",
+   "note": "418 of 491 cipher words of R5500 and R5553; R5553 has lost its right edge; four code signs open"
+  },
+  {
+   "key": "k-veracruz1914-clave99",
+   "target": "veracruz1914",
+   "how": "rebuilt from",
+   "note": "DLXXIII.2.41.1-41: 16 of 19 cipher words"
+  },
+  {
+   "key": "k-veracruz1914-presidential",
+   "target": "veracruz1914",
+   "how": "rebuilt from",
+   "note": "DLXXIII.2.41.19-41: 26 of 32 cipher words"
   }
  ],
  "sources": [
@@ -16339,6 +16477,34 @@
   {
    "source": "s-cyphersolver",
    "key": "k-xviarmy1921"
+  },
+  {
+   "source": "s-decode",
+   "key": "k-r5318-nicodemus"
+  },
+  {
+   "source": "s-decode",
+   "key": "k-albertoni97-carretto1458"
+  },
+  {
+   "source": "s-decode",
+   "key": "k-albertoni97-federico1457"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-capituli1520"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-verulano1514"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-veracruz1914-clave99"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-veracruz1914-presidential"
   }
  ],
  "unlinked": {
@@ -18477,6 +18643,16 @@
    "key": "k-swet1921",
    "target": "swet1921-latin",
    "note": "the Russian table gives no reading of these passages; no value agrees at the same address"
+  },
+  {
+   "key": "k-rubio-clave109",
+   "target": "veracruz1914",
+   "note": "Clave 109 gives no Spanish on either telegram (NOTES, known-keys)"
+  },
+  {
+   "key": "k-veracruz1914-presidential",
+   "target": "rubio1913",
+   "note": "the presidential table on DLXXIII.2.41.17-41 gives 23 of 101 groups and no Spanish (veracruz1914 NOTES, siblings)"
   }
  ]
 }
