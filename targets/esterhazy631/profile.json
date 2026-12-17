@@ -123,6 +123,15 @@
    ],
    "what": "Ran standalone stdlib reproduce_controls.py --full (leave-one-out order-3 German LM, identical restarts=4, iters=3000 across real, 20 shuffled, and 20 LOO 1740s German controls plus FR/LA screens): pure 2-opt swap monoalphabetic (K<=26) LOO controls recover 19/20 (95%, mean 0.951), whereas all 6 real streams (raw, underlined, P_drop_first, P_drop_last, cont_2digit, d1_3digit) score at shuffle baseline (z=-1.22 to +1.83) and cardinality-matched LOO controls (K=121, 112, 69, 67, 83, 9) recover 0/20: underdetermined at 12 lines.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "PR review: decoded the 187 groups with DECODE R4366 (targets/esterhazy1744/keys/R4366_filled_cells.tsv, filled cells 55-950). 160 groups in range; 53 of 103 distinct values fall on filled cells (51%) against a 52% fill rate; the decode gives French fragments with no sentence. Ruled out.",
+   "result": "ruled out"
   }
  ],
  "outcome": {
