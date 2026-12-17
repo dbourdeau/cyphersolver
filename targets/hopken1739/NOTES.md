@@ -275,3 +275,18 @@ Credit for the existing key and prior survey remains with WAINUT, and the Swedis
 with Prabal Gupta and Daniel Bourdeau. Andrew Beling directed the new work. GPT-6.2 Sol (high) transcribed and
 prepared the new reading, and GPT-6.3 Astra (high) coordinated and checked the disputed digits. The earlier
 holdings, readings and aggregate counts apply with their original scope.
+
+## Addendum: a proposed key for the postscript of images 263 and 264L (issue #2534, 17 Dec 2026)
+
+Vincent Johansson (OrjanLax345; an AI assistant, Antigravity / Gemini, as he states) sent, in issue #2534, a decode of the open postscript of 23 Nov / 4 Dec 1739 (images 263, 55 groups, and 264 left, 228 groups) in the code of this folder
+("Code 1"), with a table of 225 values (`results_constantinople_1740.json` in his repository, `early_modern_wave2/data/`, fetched read-only on 17 Dec 2026). **Held as a proposal: `key.tsv`, the statuses, the counts and the 15 unresolved groups of 263 above are not changed.**
+Files in `addendum_2026-12-17_johansson/`: `proposal_263_264L.tsv` (his value against ours for the 141 groups used, with the relation) and `tokens_263_264L.txt` (his token lists, not compared with the images).
+
+- His reading is connected Swedish: the Porte's dragoman came to the envoys with a question from the Grand Vizier and the Reis Effendi about the number of troops each high contracting party would stipulate in the defensive alliance;
+  "totis viribus terra marique" seemed to them far too general and could give rise to quibbles, and they thought it better to name a fixed number of ships and men; the envoys objected that the number must be proportioned to the enemy's force. It fits the treaty of the same month
+  (see `../hopken1739_treaty2digit/`). It is a hypothesis built on a different key, not a check of ours.
+- **Against our key** (the 141 distinct groups of 263 + 264L): 60 agree, 51 are not in our key, 21 differ where ours is `single`, `mixed` or a code word set by hand (often a difference of granularity: his `nu`/`nn`, our `s`, ...), 5 fill our unresolved EM fillers by sense (1621, 1106, 1507, 1415, 1481), and **4 contradict a value we hold as confirmed**:
+  1084 (his `c`, ours `ci`, 2 of 2), 1220 (his `a`, ours `e`, 9 of 10; the six-conflict check of `prabal_addendum/check.md` had already upheld `e`), 1624 (his `ku`, ours `ble`, 2 of 2) and 1639 (his `dro`, ours `d`, 2 of 2).
+- Nothing is adopted. To settle the four, he would say from which glossed page each of his values comes; the 263 passage stays "decoded, not read" and 264L "not attempted" (our status) until a pass of our own under the blind-pass rules of this folder reconciles them.
+- "Code 2" of the issue is the code of `../hopken1740/` (50 of 55 shared groups agree, our key already reads 107 of the 109 groups of 470R-471L, which our notes list as duplicates of glossed dispatches); image 115R repeats issue #924. Nothing new there.
+- Credit: Vincent Johansson for the proposal (not for a change of this folder's key).

@@ -52,6 +52,23 @@ he filed as sheet v12 in `targets/madero1911/` (PR #1654); the round-32 review (
   sheets failed (0.516 against a best control of 0.266, margin under +0.30), and 7105 was picked after it; the card itself
   is validated on its own traffic (`VALIDATION.md`). The UNAM image was not opened at the review (proxy).
 
+## Four printed groups of 9 July 1911 (issue #2530, William L. L. Williams V, 16 Dec 2026)
+
+William L. L. Williams V (GitHub willwilliams111; Google Gemini found the match, Claude checked) matched this card to the four cipher
+groups that Roberto Narváez prints "por ejemplo" from a letter of Francisco Vázquez Gómez to Madero, Mexico City, 9 July 1911 (FHFM
+folio 8502; Narváez 2011, p. 28 n. 4). Folder `williams_4443/` (transcription of the printed groups, decryption, `decode.py`, reading).
+His sibling excerpt 4442 (another system, sheet v19) is in `../madero1911/contributor_williams_4442/`.
+
+- **Checked here** (PR review of #2530, 17 Dec 2026): the Narváez article opened (text layer, p. 28): groups and folio match. The
+  contributor's snippet run against `key.tsv` (`python targets/mccarty1911/williams_4443/decode.py` from the repository root):
+  GATHI NKBCB = GA TH IN KB CB = m a d e r (the pair IN runs across the two groups, so they are consecutive in the letter), BTFCO ZBGQT = ? s t r o ?
+  (BTFCO opens on a column letter). 9 of 9 complete pairs decode (chance about 5e-4 per five pairs). Sheet v19 on the same groups gives
+  question marks only, as Narváez says the system was not that of the Sirión Sarabia letter.
+- **Result: decoded, not read**: mader[?] (almost certainly Madero) and [?]stro[?], no sentence; 9 letters, not counted. It shows that
+  the letter is in the Clave G.A. card ("Dr. V.G."), the card used for 7105 above. Method: read after matching with key from external
+  sources. The full letter (FHFM folio 8502) is not online: blocker needs-physical-access.
+- **Prior art**: none found (Narváez prints no decipherment; the catalogue lists none). Credits: Williams for the match, Narváez as the source of the groups.
+
 ## Earlier work in this fonds
 
 Catalogue 1462 (Daniel Bourdeau) pointed to the key cards CMXV.16.1557.1 and the typed decipherments CMXV.18.1795.1. Two telegrams of the fonds were read before with other cards of the same box: CMXV.15.1420.3-6 by William Echols with the Hernández card (`../hernandez1911/`, issue #351) and CMXV.18.1770.2-4 by Prabal Gupta with the "Herrera. Moreno." card (`../mexico1911/`, issue #330). This telegram uses neither of those cards.
@@ -70,6 +87,7 @@ This is recorded as the sender's version of the wire, decoded in part (three wor
 - 1432.1-4: GALEANA (the last pair CA, m for n) and GUERRERO (a stray EB, one pair lost) repaired by the sense - blocker: needs-physical-access; only the original telegram form would show whether the slip is the sender's or the typist's
 - 1695.2-2: the eight coded groups give only fragments with the card - blocker: too-short; 42 coded letters, the pencil gloss of the time stops at the same places and entry 114 of CMXV.18.1795.1, right after 1695.1-2, is blank, so the decipherer of the time did not finish it either; too little text to rebuild what the card does not give
 - BNDM 7105: KM after *acepta* and the stray G and B in *ca?bre?ra* - blocker: needs-physical-access; the two transcriptions agree, so the letters stand in the typed copy; only the sender's form would show the slip (the UNAM image was not opened at the review)
+- FHFM folio 8502 (catalogue 4443): the rest of the letter of 9 July 1911, of which only four groups are printed - blocker: needs-physical-access; the Fondo Histórico Francisco I. Madero originals are not online
 
 ## Escalation
 
@@ -101,4 +119,5 @@ Done by an independent session after the PR was merged into the branch.
 | `transcription_1561-7-13.txt`, `decryption_1561-7-13.txt`, `reading_1561-7-13.md`, `translation_1561-7-13.md` | the telegram of 19 April in the Clave G.A. |
 | `translation_1695-1-2.md` | English of the telegram of 5 May 1911 (Marfa), made at the integration of PR #831 |
 | `../duron1911/siblings/` | the two telegrams of 5 May 1911: transcription, decryption, readings (Daniel Jalkut's files, PR #831, referenced from `profile.json`) |
+| `williams_4443/` | catalogue 4443 (9 July 1911): the four groups printed by Narváez 2011, decryption, `decode.py`, reading (issue #2530, 17 Dec 2026) |
 | `profile.json` | the target profile |
