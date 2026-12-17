@@ -37,7 +37,7 @@ The first AI reading (Google Gemini) took the last word as *manus*, "hands", and
 
 ## How it was read
 
-Method: key recovered from ciphertext-only. Line 3 shows no vowels at all, and its consonant clusters (*pmnkb*, *dpmknxs*) are the mark of the vowel-to-next-consonant cipher, which reads it at once. In line 4 the vowels are dots; counting them gives a, e, i, o, u in alphabetical order, and the line reads the same saying. Google Gemini read both lines first; Anthropic Claude checked them on the max scan, found the deciding letter of the last word in doubt in both lines, and built the blind sheet.
+Method: key recovered from adjacent plaintext (the words *omnia dat* stand in clear on the dark band below the four lines; the two systems are the documented vowel-to-next-letter cipher and a five-dot vowel system). Line 3 shows no vowels at all, and its consonant clusters (*pmnkb*, *dpmknxs*) are the mark of the vowel-to-next-consonant cipher, which reads it at once. In line 4 the vowels are dots; counting them gives a, e, i, o, u in alphabetical order, and the line reads the same saying. Google Gemini read both lines first; Anthropic Claude checked them on the max scan, found the deciding letter of the last word in doubt in both lines, and built the blind sheet.
 
 ## Checks
 
@@ -55,6 +55,12 @@ Five boxed places shown to reader 1 (William L. L. Williams V) with no letters, 
 
 - Line 2, between the date and the cipher, about four words. Provisional readings: *hvnd(e/a)nſon qpde(r/ſ)ſon (z)(d) …* (Duet) and *h(v/u)nd(e/a)nſ(o/a)n (q/g)pde(x/r)(ſ/f)(o/a)n zd …* (Gemini). It writes vowels, so it is not the line-3 cipher; Caesar shifts, vowel-only and consonant-only shifts, pair swaps, reversals and annealed substitution gave no Latin or German words (both agents' reports). It may be names in clear (two words in *-son*, then *ze*, "at"), but *qpd-* does not suit clear text. Blocker: illegible (needs a reader of fourteenth-century German hands; doubtful letters listed below).
 - Whether the date, line 2 and the cipher are one hand: both agents judged them alike; not checked by a palaeographer.
+
+## Escalation
+
+- Siblings: other lines or cipher notes in Cod. Guelf. 17.5 Aug. 4° and sister HAB manuscripts not searched. Blocker: needs a catalogue pass of the HAB.
+- Known keys: both systems are documented medieval vowel ciphers (Boniface/Hrabanus type and the dot system); no further key is needed for lines 3 and 4. Line 2 matches no tested family.
+- Print: Walther proverb collections not checked for this saying (PRIOR_ART.md); Heinemann (1900) names the lines without a reading.
 
 ## Transcription doubts
 

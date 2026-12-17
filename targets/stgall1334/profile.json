@@ -130,8 +130,8 @@
   },
   "class": "read",
   "key": "recovered",
-  "method": "key recovered from ciphertext-only",
-  "method_basis": "Both keys are standard medieval vowel ciphers recognised from the ciphertext's shape (no vowels in line 3; dot groups in place of vowels in line 4); no text from outside the page was used. The two lines confirm each other.",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Both keys are standard medieval vowel ciphers recognised from the ciphertext's shape (no vowels in line 3; dot groups in place of vowels in line 4); the words *omnia dat* stand in clear on the dark band below the four lines, adjacent plaintext that is the opening of the saying both lines then read. The two lines confirm each other.",
   "key_evidence": "Each key reads its line as seven Latin words, and the two lines give the same text; on line 4 only the alphabetical dot order of 120 gives seven words.",
   "verification": [
    "key confirms",
@@ -177,7 +177,8 @@
     "holes": 0,
     "read_share": 1.0,
     "summary": "Omnia dat Dominus, non habet ergo minus: the Lord gives everything and has no less for it, written twice in two ciphers under the year 1334.",
-    "note": "Line 2 not counted (gaps)."
+    "note": "Line 2 not counted (gaps).",
+    "reading_review": {"grade": "A", "by": "PR review of #2555 (AI agent, for the maintainers); not a person", "date": "2026-12-17", "note": "The proverb Omnia dat Dominus, non habet ergo minus comes out twice, from a letter cipher and a dot cipher with independent keys; 14 of 14 words, no holes; checked against the HAB scan. Line 2 not counted."}
    }
   ]
  }
