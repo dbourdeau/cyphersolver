@@ -46,7 +46,7 @@
    "code",
    "nomenclator"
   ],
-  "summary": "Unsuperenciphered 3-digit (000-999) Austro-Hungarian Silesian police/provincial codebook (52 triplets, 41 distinct, IC 0.0128, plus 4 clear German words). Exact hypergeometric overlap with the contemporarily deciphered 7 May 1915 sibling (sibling_1915.txt: 8 shared distinct triplets, p=1.799e-06; 2 shared contiguous ordered pairs 266 178 and 836 607, unconditional MC p<=1.0e-05, conditional MC p=0.00457) proves the same codebook was used across 1904-1915; substitution tests are underdetermined at N=52 (0/20 cardinality-matched controls).",
+  "summary": "Unsuperenciphered 3-digit (000-999) Austro-Hungarian Silesian police/provincial codebook (52 triplets, 41 distinct, IC 0.0128, plus 4 clear German words). Exact hypergeometric overlap with the contemporarily deciphered 7 May 1915 sibling (sibling_1915.txt: 8 shared distinct triplets, p=1.799e-06; 2 shared contiguous ordered pairs 266 178 and 836 607, unconditional MC p<=1.0e-05, conditional MC p=0.00457) is strong statistical evidence of a shared code across 1904-1915; substitution tests are underdetermined at N=52 (0/20 cardinality-matched controls).",
   "symbol_kind": "digits",
   "digit_groups": {
    "width": "3",
@@ -72,7 +72,7 @@
   "key_order": "unknown",
   "word_division": "unknown",
   "sibling_key": "ZAO sign. 1159, kart. 163 (7 May 1915, PDF pp. 53-54, sibling_1915.txt): glossed 1915 sibling (28 triplets for ~19 German words) sharing 8 distinct triplets (p=1.799e-06) and 2 contiguous ordered pairs (conditional MC p=0.00457); yields sparse anchors (488=und, 522=von, 193=reist/Reise, 765=zurück) but ~33 of 41 1904 groups remain unseen.",
-  "notes": "Single-pass 000=A..999=Z alphabetical order is disproved by 918/952 in 1915 Clause 1, 073 in Verdächtige Personen, and 936 for halten after 765 (zurück), though the 4 locked anchors (193<488<522<765) are monotonic (multi-section or non-alphabetical codebook)."
+  "notes": "Single-pass 000=A..999=Z alphabetical order is contradicted by 918/952 in 1915 Clause 1, 073 in Verdächtige Personen, and 936 for halten after 765 (zurück), though the 4 locked anchors (193<488<522<765) are monotonic (multi-section or non-alphabetical codebook)."
  },
  "conditions": {
   "prior_solution": {
@@ -86,11 +86,11 @@
    "cleartext context"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Contributor impossiblebearclaw ran the clean-room dual-pass transcription, 16x paleographic audit (recto, red bars, full Kurrent verso, 1915 sibling), online archival sweep, RFC 3161 pre-decode split freeze, 1915 hypergeometric/MC proof, and reproducible equal-effort matched German controls with Google Gemini.",
+  "human_role": "Contributor impossiblebearclaw ran the clean-room dual-pass transcription, 16x paleographic audit (recto, red bars, full Kurrent verso, 1915 sibling), online archival sweep, RFC 3161 pre-decode split freeze, 1915 hypergeometric/MC overlap test, and reproducible equal-effort matched German controls with Google Gemini.",
   "tools": [
    "pypdf / pypdfium2 native JP2 XObject extraction and 400 DPI rendering",
    "reproduce_controls.py (exact hypergeometric & 100k MC sibling overlap, de-modern order-4 LM equal-effort simulated annealing, 20 matched German controls)",
-   "OpenSSL RFC 3161 DigiCert timestamping"
+   "OpenSSL RFC 3161 timestamp request (DigiCert; files not committed)"
   ],
   "models": [
    "Google Gemini"
@@ -119,7 +119,7 @@
     "repeat/pattern analysis",
     "statistical test"
    ],
-   "what": "Pre-registered line split (Lines 1-5 train N=43, Lines 6-7 holdout N=9) stamped via DigiCert RFC 3161 (Dec 16 11:28:21 2026 GMT). Exact hypergeometric and 100,000-trial seeded MC contiguous-bigram overlap with sibling_1915.txt (28 triplets, 24 distinct): 8 shared distinct triplets (train p=3.791e-07, full p=1.799e-06) and 2 shared contiguous ordered pairs 266 178 and 836 607 (unconditional MC p<=1.0e-05; conditional MC given 8 shared types: train p=0.00570, full p=0.00457), proving the same unsuperenciphered 3-digit codebook across 1904-1915.",
+   "what": "Pre-registered line split (Lines 1-5 train N=43, Lines 6-7 holdout N=9) recorded as an RFC 3161 timestamp request (16 Dec 2026 11:28:21 GMT; timestamp files not in the folder, so unverifiable here). Exact hypergeometric and 100,000-trial seeded MC contiguous-bigram overlap with sibling_1915.txt (28 triplets, 24 distinct): 8 shared distinct triplets (train p=3.791e-07, full p=1.799e-06) and 2 shared contiguous ordered pairs 266 178 and 836 607 (unconditional MC p<=1.0e-05; conditional MC given 8 shared types: train p=0.00570, full p=0.00457), strong statistical evidence of a shared 3-digit code across 1904-1915 (not a proof that no other variation exists).",
    "result": "worked"
   },
   {
@@ -155,9 +155,15 @@
     "date": "2026-12-16"
    },
    {
+    "who": "bourdeau",
+    "role": "transcription",
+    "note": "The 7 Dec 2026 Opava telegram sweep (dbourdeau with Codex, research/sweep_2026-12-07_500_opava_telegram/TRANSCRIPTIONS.md) made the first transcription of the 52 groups and the comparison with the 1915 sibling, with its 8 shared codes and 2 shared pairs, before this PR",
+    "date": "2026-12-07"
+   },
+   {
     "who": "impossiblebearclaw",
     "role": "solution",
-    "note": "Attempt, not solved: online archival sweep, 1915 sibling hypergeometric/MC key-identity proof, and reproducible equal-effort matched German controls (reproduce_controls.py)",
+    "note": "Attempt: online archival sweep, 1915 sibling hypergeometric/MC key-identity test, and reproducible equal-effort matched German controls (reproduce_controls.py)",
     "date": "2026-12-16"
    }
   ],
