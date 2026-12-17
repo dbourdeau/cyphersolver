@@ -292,6 +292,12 @@
    "kind": "verification",
    "what": "Moved to the 'read in part, open avenues' tier (owner's decision of 9 Dec 2026): cipher_words and holes per despatch (295/25, 103/3, 187/9; 548 of 585); key evidence from the clerks' glosses of twelve other despatches and the held-out test; the gaps on the public ANOM images relabelled workable.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "transcription",
+   "what": "Brice Dudout (bdudout) with Claude agents: four more glossed despatches of 1761 transcribed (nos. 247, 256, 263, 277; C13A 42; 37, 103, 31 and 79 cipher lines), no key in view, not checked by a person (PR #2562). Not yet used for codes 107, 209 or the Pusch-only groups.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -322,6 +328,13 @@
     "role": "key or decipherment used",
     "date": "2008",
     "note": "Donald E. Pusch, 'Kerlérec's Cipher', Louisiana History 49 (2008) 463-480: rebuilt the code book (Table 2), says these three despatches could be decoded with it and summarises nos. 206 and 207 (pp. 474-475); his table was used to segment the clerks' glosses of the first round, and 124 of his values were used for codes with no clerk's pair (key/pusch_values_used.tsv); after the follow-up of 14 Nov 2026 nine of them (11 groups) are still used, and his Table 1 guided the choice of further glossed despatches."
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-17",
+    "note": "Brice Dudout, with Claude agents: four glossed despatches of 1761 (nos. 247, 256, 263, 277; ANOM COL C13A 42) transcribed with no key in view; AI readings, not checked by a person (PR #2562).",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2562"
    }
   ],
   "contribution": [
