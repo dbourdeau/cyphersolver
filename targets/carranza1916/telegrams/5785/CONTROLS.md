@@ -1,0 +1,5 @@
+# Controls for 5785
+
+akmathes (PR #1893) first deciphered 5785 with 57 sign values of his own, fitted on aligned spans of 5650 ([akmathes/obregon_frozen.json](akmathes/obregon_frozen.json), training spans in [akmathes/obregon_training.tsv](akmathes/obregon_training.tsv)): 35 of the 40 signs covered, −5.580 log10 per five-gram over 12 windows, against a median of −7.475 and a best of −5.298 for 1,000 shuffled controls, 3 of which scored as high. That is a weak test on its own; a planted passage was recovered 40/40. [Numerical results](control.json) · [frozen replay](akmathes/decryption_5785_frozen.txt).
+
+His 57 values are the BZBK table of this folder at 55 places (one of the two others is a u/v difference; review of #1893, 11 Dec 2026), and the BZBK table, published in PR #1857 before his issue #1885, gives his later literal at 38 of the 40 signs; it supplies z at the two occurrences of 94, which his table left open. The telegram is therefore read here with BZBK unchanged (read with known key), and his own table counts as an independent check of it.

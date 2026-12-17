@@ -156,8 +156,8 @@ too visible a display, and asks for instructions.
 ## Count
 
 Measured by `docs/_replay.py sforza1597` (`replay.json`, `replay.tsv`): 862 words of reading over the cipher, 240 of
-them unread (`[...]`), 1 proposed from context (`[?ad]`): **621 of 862 words read, 72 %: read in part, key corrected by context**. Of the
-words read, 488 are the key's output exactly and 49 carry bracketed letters (mixed clusters, missed or merged
+them unread (`[...]`); the word proposed from context (`[?ad]`) is carried by no sign and is not among the 862: **622 of 862 words read, 72 %: read in part, key corrected by context**. Of the
+words read, 488 are the key's output exactly, 14 take a value the notes declare for a polyphonic sign and 49 carry bracketed letters (mixed clusters, missed or merged
 signs). The replay also lists 71 words as unmarked differences; most of them are alignment slips of the replay on a
 text with no word division and many holes (identical words such as *de/de*, *lo/lo*, *cose/cose* are among them),
 the rest are run-on letters at hole edges. Lines 50 and 83-84 and much of 24-32 do not read.

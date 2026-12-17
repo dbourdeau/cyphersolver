@@ -340,7 +340,7 @@ three are data files you edit by hand; each is a few lines, and skipping one lea
 
 ## 3. The ledgers in the repository root
 
-- `results.json` (the results ledger; the README `## Results` tables are written from it and are never edited by
+- `results.json` (the results ledger; the `RESULTS.md` tables are written from it and are never edited by
   hand): one record in the section of the target's outcome method (`docs/_methods.py` SECTION: Key
   recovered from ciphertext-only / ... based on plaintext from external sources / ... based on adjacent plaintext /
   Read after matching with key from external sources / Read with known key / Read from existing decipherment / Not
@@ -351,7 +351,7 @@ three are data files you edit by hand; each is a few lines, and skipping one lea
   The where link is what marks the record as written up; without it the record lists as "notes only". Write the
   record as one JSON object in a scratch file and run `python docs/_results.py --add <key> <file>`: it puts the
   record at the head of its section, replaces an earlier record for the same page or folder (in whatever section
-  it was), and rewrites the README tables. `python docs/_results.py --check` must print `result: valid`.
+  it was), and rewrites `RESULTS.md`. `python docs/_results.py --check` must print `result: valid`.
 - `SOLVED_CATALOGUE.md` (solved and partly read only): next number, same columns as the rows above it.
 - `SOLVED_RANKING.md` (solved and partly read only): one row in the single `## Composite ranking` table, inserted
   at its score position and marked `†` (provisional) after the rank: the six axis scores, the score computed with the

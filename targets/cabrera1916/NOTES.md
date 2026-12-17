@@ -1,16 +1,22 @@
-# Cabrera–Amador reciprocal key, 1916: Luis Cabrera to Juan N. Amador, telegram no. 623, 8 May 1916
+# Cabrera–Amador reciprocal key, 1916: three telegrams between Luis Cabrera and Juan N. Amador, 7–8 May 1916
 
-Status: read in part. The whole cipher body of the eight leaves is transcribed and read with the reciprocal key that
-akmathes (Allen Matheson) published in PR #1893. 168 of the 229 cipher words read exactly (73.4%); the other 61 each
-carry a replaced, supplied or left-out letter and are counted as holes. Every hole has an outside blocker (Remaining
-gaps). This folder builds on PR #1893, which holds the key and grades this telegram "decoded, not read", and is
-meant to be the one Cabrera–Amador folder that the review of #1893 asks for (Where this folder belongs).
+Status: read in part. Three telegrams in the reciprocal key that akmathes (Allen Matheson) recovered in PR #1893 from
+cribs on 5765 f. 79: 327 of 433 cipher words read exactly (75.5%), every hole with an outside blocker (Remaining
+gaps). 5782 (telegram no. 623, eight leaves): 168 of 229, transcribed and read by Craig Vander Galien (#1959) with
+akmathes's key. 5754 and 5765: transcribed, decoded, read and translated by akmathes (PR #1893, head 93691b94c),
+added here on 17 December 2026 when #1893 was split by key (section 5754 and 5765, from PR #1893). Method: key
+recovered based on adjacent plaintext (5765, 5754); 5782 read with the known key (profile outcome.parts).
 
 | Telegram | Date | From → to | Cipher words | Holes | Read | English |
 |---|---|---|---:|---:|---:|---|
 | [5782](reading.md) | 8 May 1916 | Cabrera (Mexico City) → Amador (Ciudad Juárez) | 229 | 61 | 73.4% | [English](translation.md) |
+| [5754](telegrams/5754/reading.md) | 7 May 1916 | Amador (Ciudad Juárez) → Cabrera (Mexico City) | 38 | 6 | 84.2% | [English](telegrams/5754/translation.md) |
+| [5765](telegrams/5765/reading.md) | 8 May 1916 | Cabrera (Mexico City) → Amador (Ciudad Juárez) | 166 | 39 | 76.5% | [English](telegrams/5765/translation.md) |
 
 ## Where this folder belongs (depends on PR #1893)
+
+Done on 17 December 2026: the integration of #1893 split it by key and put 5754 and 5765 here (next section). The
+paragraphs below are the plan as it stood before.
 
 The Cabrera–Amador key is shared by three telegrams: 5754 (Amador to Cabrera, 7 May), 5765 (Cabrera to Amador, 8 May,
 typed; the key was recovered from it) and 5782. All three are in akmathes's open PR #1893, in
@@ -28,6 +34,40 @@ if it gets another name, these 5782 files move into it in place of #1893's 5782 
 change, or the maintainers can in their integration branch. Until then catalogue 5782 is in both #1893 and this pull
 request, and only one of the two should be merged. Nothing of #1893 is copied except the 24 key letters, which
 key.tsv repeats with their source on every line so that the replay runs on main without #1893.
+
+## 5754 and 5765, from PR #1893 (added 17 December 2026)
+
+Credit: transcriptions, decodings, readings and translations by akmathes (Allen Matheson) with AI tools, PR #1893
+(head 93691b94c) and issue #1885; integrated and reviewed by an AI agent for the maintainers. The scans were not
+reopened in the integration.
+
+- **5754** (7 May 1916, Amador at Ciudad Juárez to Cabrera; FAPECFT inv. 78 f. 23, [UNM item 504, PDF p. 23](https://econtent.unm.edu/digital/api/collection/fapecft/id/504/download#page=23)).
+  Amador went with Obregón to the day's conference with Scott and asks Cabrera to grasp *lo delicado de la situación
+  aquí* and the need to give Obregón powers to settle it *con libertad de criterio*; acting *con demasiado rigor* would
+  only push towards *un rompimiento inminente*. 32 of 38 cipher words exact; the six holes are one- or two-letter repairs.
+- **5765** (8 May 1916, Cabrera at Mexico City to Amador; FAPECFT inv. 79 ff. 79–81, [UNM item 505, PDF pp. 79–81](https://econtent.unm.edu/digital/api/collection/fapecft/id/505/download#page=79)).
+  Typed, the cipher between clear words. Cabrera puts the prevention of further incidents before the withdrawal from
+  Chihuahua: Boquillas was the work of bands organized in the United States, so the American government must watch its
+  side of the border too; Carranza has told Obregón to seek a military arrangement on the placing of Mexican and
+  American forces, the reciprocal-crossing agreement could go on meanwhile, and Washington and Scott should keep
+  American soldiers from crossing. 127 of 166 cipher words exact; eight overprinted signs on f. 79 are not counted.
+
+Files: `telegrams/<id>/` holds `transcription.txt` (akmathes's five-letter groups, `?` a doubtful sign),
+`decryption.txt` (the key's letter for every sign, written by `replay.py --write`), `reading.md`, `translation.md` and
+`witnesses.md` (his other passes). His key file, decodings and the controls of PR #1893 for these telegrams are in
+`akmathes/`. Counting: the words of the reading's cipher spans; a word touched by a bracket is a hole; `[...]` is not
+counted.
+
+Changes against PR #1893: replayed under key.tsv, which adds j/k, the literal differs from his at three signs where his
+table had none (`conke`, and `jefe` twice); 5765's two *[J]efe* are therefore exact here, and the count is 127/166
+against his 125/166. His 5765 denominator was marked as estimated (the eight overprinted signs); the 166 here are the
+words of the reading's cipher spans, without the overprint. 5754 is 32/38 as in the PR.
+
+Key recovery (akmathes, PR #1893): eight contextual cribs on 5765 f. 79 (*segundo lugar*, *que compliquen cada vez
+más*, *frontera*, *organizadas en Estados Unidos*, *de parte Gobierno americano* ...) gave the twelve pairs; held-out,
+5765 ff. 80 and 81, 5754 and the leaves of 5782 each scored above all 1,000 shuffles (`akmathes/controls.json`). He
+classes this as a key recovered from adjacent plaintext, the cribs being chosen from the clear words around the
+cipher; this folder follows his classification. The controls were not re-run here.
 
 ## The document
 
@@ -141,13 +181,17 @@ attached to a word) and so reports 169 exact and 60 marked; `replay.py` counts i
 - *esfu[+erz]o* (88.8/89.1) and *i[+n]cidente* (82.7): 4 letters missing from the sheet - blocker: needs-physical-access; clipped or lost by the receiving clerk, three of them at the turn from f. 88 to f. 89; only another copy could supply them.
 - *[más]* (86.4, sheet m-c-a-s) - blocker: needs-physical-access; slip with no parallel: *más* with a stray letter or *muchas* with two letters missing; another copy of the telegram would decide.
 
+- 5754: ne[c]esidad, g[e]neral, fa[c]u[l]tades, libe[r]tad, crit[e]rio, d[e]ntro - blocker: needs-physical-access; slip with no parallel, or a doubtful typed letter on the only copy; the sender's draft or another copy would decide.
+- 5765: 39 words with repaired letters or supplied words (e.g. *[general]*, *[internacional]*, *[Chihuahua]* twice, *[concentrara]*, *[fronteras]*) - blocker: needs-physical-access; slip with no parallel or a stretch the key does not give as sense; no second copy of the telegram is among the scans.
+- 5765: eight overprinted signs on f. 79 after *trae como consecuencia* (`[...]`, extent unknown, not counted) - blocker: illegible; two impressions overlap on the only copy; a clean impression or another copy would decide.
+
 The clear *a uno* (86.3) is not a hole (the letters are plain) but its sense is open; it has the same blocker.
 
 ## Escalation
 
-- [x] siblings - UNM item 505 pp. 76–78 and 90–96 were looked at for a second copy or a clear copy of no. 623: they are unrelated clear telegrams to Obregón (forage allowance, garrison reports, a Pesqueira relay); pp. 79–81 are the typed 5765, a different telegram of the same day in the same key (in PR #1893). Amador's telegram of 7 May, which this one answers, is 5754 (UNM 504 f. 23, in PR #1893); neither restates the cipher passages of no. 623.
+- [x] siblings - 5754 and 5765 are siblings of 5782 under the one key and are now in this folder. UNM item 505 pp. 76–78 and 90–96 were looked at for a second copy or a clear copy of no. 623: they are unrelated clear telegrams to Obregón (forage allowance, garrison reports, a Pesqueira relay); pp. 79–81 are the typed 5765, a different telegram of the same day in the same key (in PR #1893). Amador's telegram of 7 May, which this one answers, is 5754 (UNM 504 f. 23, in PR #1893); neither restates the cipher passages of no. 623.
 - [x] clear-pages - the clear header, the clear passages between the runs and the closing were read; no decipherment of the time was recorded on the eight forms by either witness or by the reread.
-- [x] known-keys - the published key reads the whole text; the one pair it leaves, j/k, is closed here by reciprocity. No other table is needed.
+- [x] known-keys - 5754 and 5765: read with the key recovered from 5765 itself; no other table is needed. 5782: the published key reads the whole text; the one pair it leaves, j/k, is closed here by reciprocity. No other table is needed.
 - [x] print - the 1918 *Libro Rojo* (none of seventeen distinctive phrases of the reading occurs in its OCR text), Google Books full text, Zenodo, GitHub, DECODE, Cryptiana and Lasry's list (PRIOR_ART.md); Fabela's *Documentos históricos de la Revolución Mexicana* XII and Narváez (2019) are not available to us in full.
 - [x] key-rebuild - not needed: all 26 letters have a value, and the key is tested on this telegram with random-key, shuffle and planted controls (The key).
 - [x] retry - every slipped, illegible and missing sign was rechecked on enlarged crops (1.6× to 4×); after the cross-provider review the f. 89 group was reread and the reading changed from *[y] [a]mistad {d}e* to *e[n] [v]ista de*.
@@ -170,6 +214,8 @@ letter for letter, 46 match one and 42 match neither (a strict comparison in whi
 
 ## Transcription doubts
 
+- 5754, the glyph in `y?yis`, the isolated `?` and the cancelled span after the cipher (f. 23) - read: akmathes's first pass kept; checked: image, decode, second transcription (akmathes, PR #1893); a reread made with the key in view suggests g in the first case and groups the isolated sign differently.
+- 5765, eight overlapping glyphs on f. 79 after *trae como consecuencia* and a stain on f. 80 - read: unknown, `?`; checked: image, decode, second transcription (akmathes, PR #1893); his two passes agree at 795 of about 930 aligned positions, with 52 conflicts (witnesses.md).
 - t in `yz[t>p]gp` (82.4) - read: slip for p; checked: image, decode; a small raised letter between z and g, shaped like t; *comprendo* needs p.
 - `[>z][?>q]spy` (82.7) - read: n supplied, faint first sign as q; checked: image, decode, transcription; four visible letters where five are needed; *i[+n][c]idente*.
 - z in `[z>s]vqsg` (82.7) - read: slip for s; checked: image, decode; *negoc[i]aciones*.
@@ -229,7 +275,7 @@ python3 docs/_validate.py cabrera1916
 python3 targets/cabrera1916/controls.py          # the key test and controls (fetches the Libro Rojo text; a few seconds)
 ```
 
-[SHA256SUMS](SHA256SUMS) lists the hashes of the transcription, key, decryption, word audit, reading and translation;
+[SHA256SUMS](SHA256SUMS) lists the hashes of the transcription, key, decryption, word audit, reading and translation, and of the four files of each telegram in `telegrams/`;
 `replay.py` checks them with carriage returns removed, so a Windows checkout still verifies.
 
 ## Review record
@@ -245,6 +291,11 @@ three points are taken up here. The review is not a `reading_review`: it was mad
 pending.
 
 ## Credit and AI disclosure
+
+5754 and 5765: transcription, decoding, reading and translation by akmathes (Allen Matheson), made with AI tools
+(Anthropic Claude and OpenAI ChatGPT/Codex, as he records in PR #1893); the readings come from PR #1893 head
+93691b94c. Integration and the reading review (grade B for both) by an AI agent for the maintainers; no person has
+compared them with the scans.
 
 Key and first decoding of 5782: akmathes (Allen Matheson), PR #1893 and issue #1885, 11 December 2026. Transcription of
 the eight leaves, the pair j/k, the connected reading and the translation: Craig Vander Galien, made with AI tools under

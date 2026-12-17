@@ -1,0 +1,183 @@
+{
+ "schema_version": 1,
+ "target": "thun1904",
+ "title": "Josef Filip von Thun-Hohenstein to the head of the Moravská Ostrava police, 7 July 1904 (catalogue 4663)",
+ "documents": [
+  {
+   "id": "ZAO_5971_k116_1904-07-07",
+   "read": "not read",
+   "shelfmark": "Zemský archiv v Opavě, Policejní ředitelství Moravská Ostrava fonds (NAD 67), sign. 5971, kart. 116 (Počtete si? exhibition PDF pp. 51-52)",
+   "date": "7 Jul 1904",
+   "year": 1904,
+   "country": "Austria-Hungary",
+   "route": "Count Josef Filip von Thun-Hohenstein (Silesian Provincial President, Troppau/Opava) -> Head of the k.k. Police Commissariat, Moravská Ostrava",
+   "places": {
+    "from": "Opava",
+    "to": "Moravská Ostrava"
+   },
+   "language": "German",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None found online; the exhibition PDF (pp. 51-52) states the content is unknown and the period codebook has not survived in the fonds. Online probes of ZAO Opava, ÖStA/AVA Vienna (A 38.57, A 39.23, A 39.24, A 39.37, A 39.38), NA Prague, and Szukaj w Archiwach found no digitized codebook or 1904 Konzept. The contemporarily deciphered 7 May 1915 sibling (sign. 1159, kart. 163, PDF pp. 53-54, bundled in sibling_1915.txt) carries a contemporary German decipherment of a different dispatch.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 52,
+    "distinct": 41,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Zemský archiv v Opavě exhibition PDF (poctete_si_ZAO_2025-26.pdf, SHA-256 1f98353504f9fdfbe3f4d6f961373b2f3bbbd21d191caa733b1d2e4e717a0310, native JP2 XObjects pp. 51-54; frames.tsv)",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "Dual independent visual passes (Pass A top-to-bottom, Pass B bottom-to-top) agreed on 52/52 triplets and 4/4 clear German words ({und}, {morgens}, {nach}, {ersuche}), verified on 16x plates alongside the red-pencil divider bar map and complete Kurrent verso reading ('Dem Auftrage [or Ansuchen] wurde entsprochen, somit Ad acta 11/7 904'). Compared afterwards against research/sweep_2026-12-07_500_opava_telegram/TRANSCRIPTIONS.md: 51/52 triplets agree; Line 4 group 3 reads 445 on the 16x plate (sweep notes read 475)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "nomenclator"
+  ],
+  "summary": "Unsuperenciphered 3-digit (000-999) Austro-Hungarian Silesian police/provincial codebook (52 triplets, 41 distinct, IC 0.0128, plus 4 clear German words). Exact hypergeometric overlap with the contemporarily deciphered 7 May 1915 sibling (sibling_1915.txt: 8 shared distinct triplets, p=1.799e-06; 2 shared contiguous ordered pairs 266 178 and 836 607, unconditional MC p<=1.0e-05, conditional MC p=0.00457) is strong statistical evidence of a shared code across 1904-1915; substitution tests are underdetermined at N=52 (0/20 cardinality-matched controls).",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "3",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 41,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "word parts"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "unknown",
+  "sibling_key": "ZAO sign. 1159, kart. 163 (7 May 1915, PDF pp. 53-54, sibling_1915.txt): glossed 1915 sibling (28 triplets for ~19 German words) sharing 8 distinct triplets (p=1.799e-06) and 2 contiguous ordered pairs (conditional MC p=0.00457); yields sparse anchors (488=und, 522=von, 193=reist/Reise, 765=zurück) but ~33 of 41 1904 groups remain unseen.",
+  "notes": "Single-pass 000=A..999=Z alphabetical order is contradicted by 918/952 in 1915 Clause 1, 073 in Verdächtige Personen, and 936 for halten after 765 (zurück), though the 4 locked anchors (193<488<522<765) are monotonic (multi-section or non-alphabetical codebook)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found online: ZAO exhibition PDF pp. 51-52, Oct-Nov 2025 iDNES/Novinky interviews, catalogue #4663 vetting, and online probes of ZAO Opava, ÖStA/AVA Vienna, NA Prague, Szukaj w Archiwach, and ÖNB ANNO.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Contributor impossiblebearclaw ran the clean-room dual-pass transcription, 16x paleographic audit (recto, red bars, full Kurrent verso, 1915 sibling), online archival sweep, pre-decode split (RFC 3161 request, files not committed), 1915 hypergeometric/MC overlap test, and reproducible equal-effort matched German controls with Google Gemini.",
+  "tools": [
+   "pypdf / pypdfium2 native JP2 XObject extraction and 400 DPI rendering",
+   "reproduce_controls.py (exact hypergeometric & 100k MC sibling overlap, de-modern order-4 LM equal-effort simulated annealing, 20 matched German controls)",
+   "OpenSSL RFC 3161 timestamp request (DigiCert; files not committed)"
+  ],
+  "models": [
+   "Google Gemini"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-16",
+  "last_date": "2026-12-16"
+ },
+ "solution": [
+  {
+   "date": "2026-12-16",
+   "kind": "access",
+   "what": "Downloaded poctete_si_ZAO_2025-26.pdf (HTTP 200, 17,925,346 bytes, 55 pp., SHA-256 1f98353504f9fdfbe3f4d6f961373b2f3bbbd21d191caa733b1d2e4e717a0310), extracted native JP2 XObjects and 400 DPI renders for pp. 50-55, and ran programmatic online probes of ZAO Opava (Radware-gated), ÖStA/AVA Vienna (A 38.57, A 39.23, A 39.24, A 39.37, A 39.38: all HTTP 200, 0 digital surrogates online), NA Prague, Szukaj w Archiwach, and ÖNB ANNO.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "transcription",
+   "what": "Independent dual-pass visual transcription of 1904 recto+verso (transcription.txt) and 1915 glossed sibling recto+verso (sibling_1915.txt) verified on three 16x plates: 52/52 triplets and 4/4 clear words agree between passes; settled 1904 L4g3 as 445 (vs sweep 475), mapped all red-pencil vertical divider bars, transcribed complete 1904 Kurrent verso ('Dem Auftrage [or Ansuchen] wurde entsprochen, somit Ad acta 11/7 904'), and verified 1915 pos 17/27 as 765 (crossed 7) and verso 'Befolgt / Ad acta / M. Ostrau 8/V 1915'.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "statistics",
+   "technique": [
+    "repeat/pattern analysis",
+    "statistical test"
+   ],
+   "what": "Pre-registered line split (Lines 1-5 train N=43, Lines 6-7 holdout N=9) recorded as an RFC 3161 timestamp request (16 Dec 2026 11:28:21 GMT; timestamp files not in the folder, so unverifiable here). Exact hypergeometric and 100,000-trial seeded MC contiguous-bigram overlap with sibling_1915.txt (28 triplets, 24 distinct): 8 shared distinct triplets (train p=3.791e-07, full p=1.799e-06) and 2 shared contiguous ordered pairs 266 178 and 836 607 (unconditional MC p<=1.0e-05; conditional MC given 8 shared types: train p=0.00570, full p=0.00457), strong statistical evidence of a shared 3-digit code across 1904-1915 (not a proof that no other variation exists).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "control",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Ran reproduce_controls.py (de-modern order-4 LM, de-gutenberg normalized modern/no-spaces, identical restarts=2 and iters=1200 across real, 20 shuffled, and 20 cardinality-matched synthetic controls) on full triplets, P12, P23, P13, continuous 2-digit pairs, and d1: real streams score at shuffle level (z=-3.04 to +1.07 on full; deterministic affine/Gronsfeld 2-digit rules -6.235 to -7.170), and all cardinality-matched controls recover 0/20 (mean accuracy 0.107-0.201): underdetermined at N=52.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "none",
+  "method": "not solved",
+  "method_basis": "No codebook or 1904 Konzept survives online. Complete recto+verso diplomatic transcription (including Kurrent endorsement, red-pencil divider map, and bundled sibling_1915.txt), exact hypergeometric and 100k MC 1915 sibling key-identity test (p=1.799e-06 distinct, conditional contiguous-bigram p=0.00457), and reproducible equal-effort matched German controls filed; substitution tests are underdetermined at N=52 (0/20 cardinality-matched controls) and ~33 of 41 1904 code groups are unseen in 1915.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0,
+  "verification": [
+   "none"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "impossiblebearclaw",
+    "role": "transcription",
+    "note": "Dual-pass diplomatic transcription of 1904 recto+verso (52 triplets, L4g3=445, red-pencil bar map, full Kurrent verso) and 1915 glossed sibling (sibling_1915.txt)",
+    "date": "2026-12-16"
+   },
+   {
+    "who": "bourdeau",
+    "role": "transcription",
+    "note": "The 7 Dec 2026 Opava telegram sweep (dbourdeau with Codex, research/sweep_2026-12-07_500_opava_telegram/TRANSCRIPTIONS.md) made the first transcription of the 52 groups and the comparison with the 1915 sibling, with its 8 shared codes and 2 shared pairs, before this PR",
+    "date": "2026-12-07"
+   },
+   {
+    "who": "impossiblebearclaw",
+    "role": "solution",
+    "note": "Attempt: online archival sweep, 1915 sibling hypergeometric/MC key-identity test, and reproducible equal-effort matched German controls (reproduce_controls.py)",
+    "date": "2026-12-16"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "ZAO Opava outgoing cleartext Konzept (fond Zemská vláda slezská v Opavě, Prezidiální spisy, 6-7 Jul 1904) and NAD 67 Präsidial-Einreichungsprotokoll entry 5971/Pr. + glossed sibling telegrams in Sv. I/1 (pomůcka č. 874 / ev. č. 875, kart. 116-163)",
+    "blocker": "needs-physical-access",
+    "detail": "Not digitized online (digi.archives.cz gated by Radware; no item-level regest or scan published outside the exhibition PDF)."
+   },
+   {
+    "item": "Centrally issued Cisleithanian Interior Ministry 3-digit Chiffreschlüssel / Satzbuch (AT-OeStA/AVA Inneres MdI Präs A 39.23, A 39.24, A 39.37, A 39.38, A 38.57) and crownland copies in MZA Brno (fond B 14) and NA Prague (PM)",
+    "blocker": "no-key-material",
+    "detail": "Verified HTTP 200 on archivinformationssystem.at with zero digital surrogates attached online; physical archival access required."
+   }
+  ]
+ }
+}

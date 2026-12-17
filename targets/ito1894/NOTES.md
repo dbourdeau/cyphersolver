@@ -56,6 +56,8 @@ organising principle of Sasaki's Table 13 is not compared.
 
 Searches of JACAR, NDL Lab OCR, the Ministry of Foreign Affairs volume indexes and Google Books used 占領地処分令, 小官意見書, 川上中将, 民政費用, 勅令案 and 真鍋副官. They found related legislation and correspondence, but no matching text of either Miyoji telegram. The Itō Miyoji correspondence in Hanawa volume 2 and the examples in Sasaki’s paper have yet to be checked in full. [Related February consultation](https://www.jacar.archives.go.jp/das/meta/C06061296400) · [NDL collection guide](https://ndlsearch.ndl.go.jp/rnavi/kensei/itouhirobumi1) · [Journal contents](https://www.yumani.co.jp/np/inner/111111119).
 
+Drew Carlson's Zenodo note ([10.5281/zenodo.25096001](https://doi.org/10.5281/zenodo.25096001), v1.0 created 11 Dec 2026 15:52 UTC; current v1.3 [10.5281/zenodo.25199166](https://doi.org/10.5281/zenodo.25199166)) reads all five enciphered telegrams of folder 344 (344-5, 344-7, 344-15, 344-16, 344-18) with the fold i <-> 22 - i (mod 45), the closed form later proposed in issue #2181. For 4651 and 4637 it is independent and of the same day as PR #1862 (opened about 12:08 UTC, merged 17:26 UTC); for 4641 and 4652 it is two days before #2181. Found afterwards and not used for the readings here; credited in the profile (PR #2504).
+
 ## Write-up pass, 11 Dec 2026
 
 - The NDL record of 344-5 (4651) labels the sender Privy Council secretary-general, and that of 344-7 (4637) Cabinet secretary-general. This folder gives the title as secretary-general (書記官長) without choosing between the two labels; which body he served by each date was not checked against a biography here.

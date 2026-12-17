@@ -32,11 +32,11 @@ The word alignment covers all 537 pairs. Clear service text is quoted separately
 
 ## Transcription doubts
 
-- g14–17 (A, p. 59) - read: retain all four under the purple stroke. Checked the image, decode and W2. The stated count and the date sequence both include them. The stroke may be an analyst’s mark.
-- Handwritten 6 or 7 and final digits (A against W2) - read: follow A at g16, 17, 26, 27, 42, 62, 81, 84, 105, 108, 114, 131 and 134. Checked enlarged digits, the two transcriptions and the output in decryption.tsv. At g26–27 the short loops favour 516920 411662. W2 gives 517920 411762. The remaining differences at g145 and g158 agree with W3 on A’s readings 501664 and 516841.
-- Relay differences (p. 63) - read: 267025, 412249, 406234 and 416733. Checked image, transcription and decode against g142, 153, 164 and 168. Only g153 supplies a further whole word. The other variants disrupt Симоновичи, the staff title and the number.
-- Incomplete groups 03980 and 35714. (p. 66) - read: unresolved. Checked the enlarged type and pencil against both extractions. Neither fixes 26. Complete 395523 and 295284 give х for 23.
-- Subscription (p. 60) - read: джечи?кии and носыревн. Checked image, output and both relays. The first would need р for д as well as ц for 26. The office supports the suggested name. The last word and the Polish operator’s surname remain doubtful.
+- g14–17 (A, p. 59) - read: retain all four under the purple stroke; checked: image, decode, transcription; compared with W2. The stated count and the date sequence both include them. The stroke may be an analyst’s mark.
+- Handwritten 6 or 7 and final digits (A against W2) - read: follow A at g16, 17, 26, 27, 42, 62, 81, 84, 105, 108, 114, 131 and 134; checked: image, decode, transcription; enlarged digits, the two transcriptions and the output in decryption.tsv. At g26–27 the short loops favour 516920 411662. W2 gives 517920 411762. The remaining differences at g145 and g158 agree with W3 on A’s readings 501664 and 516841.
+- Relay differences (p. 63) - read: 267025, 412249, 406234 and 416733; checked: image, decode, transcription; against g142, 153, 164 and 168. Only g153 supplies a further whole word. The other variants disrupt Симоновичи, the staff title and the number.
+- Incomplete groups 03980 and 35714. (p. 66) - read: unresolved; checked: image, decode, transcription; the enlarged type and pencil against both extractions. Neither fixes 26. Complete 395523 and 295284 give х for 23.
+- Subscription (p. 60) - read: джечи?кии and носыревн; checked: image, decode, transcription; both relays. The first would need р for д as well as ц for 26. The office supports the suggested name. The last word and the Polish operator’s surname remain doubtful.
 
 ## Remaining gaps
 

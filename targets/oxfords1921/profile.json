@@ -149,9 +149,18 @@
    ],
    "what": "Independent AI reader given only the decrypted pairs: same words; proposed the same one-pair restorations (rebels, who, likely; you get); 81% (O1, with the place-name) and 86% (O2) of letters in words as decrypted.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Each of the four garbled cipher pairs tried against every pair under the HALCYON square: for each exactly one pair gives the letters the sense needs (DO, UL, MD, VF), one letter from the copy (PO, HL, MP, YF).",
+   "result": "partial"
   }
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-15", "verdict": "not applicable", "notes": "Playfair digraph cipher: the key is a 5x5 square, not a value per sign, so the per-sign statistical test does not apply; the frozen keyword test beat 20 shuffled controls by 1.57 per quadgram (work/run_kcontrols_O1O2.txt)."}, 
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -213,11 +222,11 @@
     "summary": "With reference to today's Irish papers, report the rebels in the Killenaule area who are likely to back up de Valera.",
     "reading_review": {
      "grade": "B",
-     "by": "PR review of #2296 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-14",
+     "by": "Claude (write-up review)",
+     "date": "2026-12-15",
      "reader_kind": "model",
      "independent": true,
-     "note": "Re-applied key.txt (HALCYON) by playfair.py: decryption.txt is literal; replay 58/62 digraphs, 23/27 words exact, 4 marked restorations (PO/HL/MP/YF, one letter off each). Read as English sentences (Irish papers, rebels, de Valera; leave to manoeuvre over fields). Ciphertext compared with the Collins Papers PDF p. 104 figure for figure: identical; the 4 odd pairs are as typed."
+     "note": "PR review of #2296 (an AI agent for the maintainers, 14 Dec 2026): Re-applied key.txt (HALCYON) by playfair.py: decryption.txt is literal; replay 58/62 digraphs, 23/27 words exact, 4 marked restorations (PO/HL/MP/YF, one letter off each). Read as English sentences (Irish papers, rebels, de Valera; leave to manoeuvre over fields). Ciphertext compared with the Collins Papers PDF p. 104 figure for figure: identical; the 4 odd pairs are as typed. Re-read as sentences for the write-up (15 Dec 2026); replay rerun, four marked pairs."
     }
    },
    {
@@ -235,11 +244,11 @@
     "summary": "Asks whether the troops get leave from the owners before manoeuvring over fields.",
     "reading_review": {
      "grade": "B",
-     "by": "PR review of #2296 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-14",
+     "by": "Claude (write-up review)",
+     "date": "2026-12-15",
      "reader_kind": "model",
      "independent": true,
-     "note": "Re-applied key.txt (HALCYON) by playfair.py: decryption.txt is literal; replay 58/62 digraphs, 23/27 words exact, 4 marked restorations (PO/HL/MP/YF, one letter off each). Read as English sentences (Irish papers, rebels, de Valera; leave to manoeuvre over fields). Ciphertext compared with the Collins Papers PDF p. 104 figure for figure: identical; the 4 odd pairs are as typed."
+     "note": "PR review of #2296 (an AI agent for the maintainers, 14 Dec 2026): Re-applied key.txt (HALCYON) by playfair.py: decryption.txt is literal; replay 58/62 digraphs, 23/27 words exact, 4 marked restorations (PO/HL/MP/YF, one letter off each). Read as English sentences (Irish papers, rebels, de Valera; leave to manoeuvre over fields). Ciphertext compared with the Collins Papers PDF p. 104 figure for figure: identical; the 4 odd pairs are as typed. Re-read as sentences for the write-up (15 Dec 2026); replay rerun, four marked pairs."
     }
    }
   ],

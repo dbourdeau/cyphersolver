@@ -8,6 +8,9 @@ Words in square brackets are supplied for sense. The notices are telegraphic; in
 ## 1895-02-24 · Gallica bpt6k5561620, view f4
 > Bb., unkind one. Sad and vexed, no letter received. Why? Are you forgetting me? What will you do? I love you. Bal.
 
+## 1895-03-09 · Gallica bpt6k556175g, view f4
+> Bb. Probably Saturday. Eleven o'clock. Will you wait, will I see you? Thinking of you. Write. [?I love you.]
+
 ## 1895-03-16 · Gallica bpt6k556182p, view f4
 > Perhaps not the 16th, nor the 23rd either. Would like news of [your] health. Sad. I love you. For ever B. B.
 

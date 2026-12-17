@@ -1,14 +1,18 @@
 # Enrique Estrada to Álvaro Obregón, 11 May 1916: a telegram in the RDTU table
 
-**Read in part.** 1 telegram of Estrada’s telegram, all in one four-row table, RDTU. 10 of 22 cipher words are read (45.5%); the 12 holes are listed with their blockers under Remaining gaps.
+**Read in part.** 1 telegram from Estrada to Obregón, all in one four-row table, RDTU. 14 of 26 cipher words are exact under the table (53.8%); the 12 holes are listed with their blockers under Remaining gaps.
 
 | Telegram | Date | From → to | Cipher words | Holes | Read | English |
 |---|---|---|---:|---:|---:|---|
-| [5784](telegrams/5784/reading.md) | 1916-05-11 | Enrique Estrada → Álvaro Obregón | 22 | 12 | 45.5% | [English](telegrams/5784/translation.md) |
+| [5784](telegrams/5784/reading.md) | 1916-05-11 | Enrique Estrada → Álvaro Obregón | 26 | 12 | 53.8% | [English](telegrams/5784/translation.md) |
 
 ## What the telegrams say
 
-- **5784** (1916-05-11, Enrique Estrada → Álvaro Obregón). Estrada sends a numerical return for the Yaqui columns. The provisional tally begins with twenty-five, apparently battalions, and separately counts officers and troops. Several digits are indistinct and several number words are defective. No reconstructed force total is credited. Estrada states in clear text that he sent the same message to Calles.
+- **5784** (1916-05-11, Enrique Estrada → Álvaro Obregón). The message is headed in clear *Clave Diéguez, columnas del Yaqui compuestas*. In cipher: twenty-five battalions and eight regiments, which passed in review with 142 *jefes*, 1,130 officers and 11,585 troops (several of these words rest on restored letters). In clear: the 10th Infantry Brigade, the Mayo regional forces and two battalions are not counted, a general strength return follows, and the same message went to Calles. *Clave Diéguez* is the name the telegram gives its key; it is not the 1914 grid of `dieguez1914`, a different system.
+
+## Re-read of 15 December 2026
+
+The write-up session (Claude) re-read every digit from the native page image (1275 × 976 px, PDF page 42 of item 508, SHA-256 as frozen). It had seen the first transcription and knew the expected sense, so the re-read is not blind. The first pass had 145 signs; the first of them, 13, is the letters AS of the clear word COMPUESTAS. The new transcription has 144 signs, four of them with a doubtful digit. The frozen transcription and the controls under `telegrams/5784/frozen/` and `control.json` are unchanged and refer to the first pass, on which the key was fitted.
 
 ## The key
 
@@ -32,20 +36,29 @@ The originals are in the Fondo Álvaro Obregón of the Fideicomiso Archivos Plut
 
 ## Remaining gaps
 
-- 5784: d, batwl?ones (batallones), ochn (ocho), regimiejtzncos (regimiejtzncos?), nasaron (pasaron), rewista (revista), cuarensaidos (cuarenta y dos?), msmcjentotrdintjqficiameoyontce (msmcjentotrdintjqficiameoyontce?), quinientns (quinientos), bo (bo?) - blocker: illegible; a damaged, faint, overtyped or doubtful sign on the only scan; listed under Transcription doubts where the digit itself is in doubt
+- 5784: z (y), ochn (ocho), trdinta (treinta), ontce (once), quinientns (quinientos), cjento (ciento), cuarensai (cuarenta y) - blocker: needs-physical-access; the digit as read gives a wrong letter; only another copy (the sent form or the copy to Calles) could show whose slip it is
+- 5784: bat?llones (batallones), regimientos?os (regimientos), re?ista (revista), b? (de) - blocker: illegible; one digit too faint to read, or signs repeated, on the only copy
 
 ## Escalation
 
-- [x] siblings - compared the other telegrams of the same correspondence in the Obregón papers, documentary duplicates and retransmissions; no second copy of these telegrams was found among the scans.
-- [x] clear-pages - read the clear passages around each cipher run and the archival abstracts for the decipherment of the time; none gives the cipher passages.
-- [x] known-keys - tested the seven previously studied four-row tables and every table of this correspondence on each telegram.
+- [x] siblings - compared the other telegrams of the same correspondence in the Obregón papers, documentary duplicates and retransmissions; no second copy of this telegram was found among the scans.
+- [x] clear-pages - read the clear passages round the cipher run and the archival abstracts; none gives the cipher passage.
+- [x] known-keys - tested the seven previously studied four-row tables and every table of this correspondence.
 - [x] print - searched the 1918 *Libro Rojo* (Cándido Aguilar), FRUS 1916, Cyphersolver and GitHub; the full Narváez (2019) and Fabela volumes are not available to us (see Prior-art search).
-- [x] key-rebuild - an exhaustive search of all 456,976 row starts on the training signs; the reserved signs and planted passages tested the result.
-- [x] retry - replayed every run under the table; the transcriptions were checked against the scans, with the doubtful signs listed under Transcription doubts; each remaining hole has the blocker given above.
+- [x] key-rebuild - an exhaustive search of all 456,976 row starts on the training signs; the table needs no change under the re-read.
+- [x] retry - 15 Dec 2026: every digit re-read from the page image; the run now reads continuously (see above).
 
 ## Transcription doubts
 
-- ?1 (5784, run 1, sign 18) — read: ?; checked: image, decode; the sign remains unresolved.
+- ?5 (sign 15, in *batallones*) - read: ?; checked: image, decode; 55 or 85, and 85 would give the a the word needs
+- ?3 (in *regimientos*, second repeated group) - read: ?; checked: image, decode; 53 or 63, inside a repeated *-os* group
+- 4? (in *revista*) - read: ?; checked: image, decode; 45 or 46, and 45 would give v
+- 9? (first sign of the last typed line, in *de*) - read: ?; checked: image, decode; smudged
+- 09 (for *y*) - read: 09; checked: image, decode, transcription; 09 or 08 (the first pass read 08, which would give the *y* the sense needs); read as 09, which gives *z*
+- 21 (in *batallones*) - read: 21; checked: image, decode, transcription; first digit faint (2 or 3), the first pass left it unread
+- 58 (after "43 10", for *y*) - read: 58; checked: image, decode; could be 68 on the image; 58 gives the *y* the sense needs
+- 48 (for *y*) - read: 48; checked: image, decode, transcription; faint second digit
+- 13 (first sign of the first pass) - read: clear text; checked: image, decode, transcription; the letters AS of COMPUESTAS
 
 ## Prior-art search
 

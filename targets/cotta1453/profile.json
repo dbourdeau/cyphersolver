@@ -125,6 +125,18 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 205 tokens, 72 types, it-cinquecento order 4: reading -2.225 per letter; random keys -3.58 (z 7.0); key annealed onto shuffled ciphertext best -2.246 (mean -2.305, z 2.1); annealer on the real text -2.208. Verdict: underdetermined.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "sibling key",
+   "what": "Outside (issue #2552, Jakub Frackiewicz): the five further slips of family D (R5496, R5497, R5498 upper slip, R5499, R5507) read with the same key; two encipherments of one letter (R5496, R5497) agree at 0.957 against 0.789 for shuffled keys (his figure, post hoc); key changes proposed (dotted lambda g, plain a, la Signoria Vostra, che, ef); R5495 reread with 'duxe'.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "what": "His run.py, run in a scratch copy of his layout, decodes his sign lists with his key and reproduces his editions; the key changes and the sign lists were not compared with the DECODE images (login needed). Counts and read shares of this target left unchanged.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -210,6 +222,14 @@
     "who": "ajbeling",
     "role": "solution",
     "note": "pairing, blind transcriptions, frozen test and reading with AI agents (Claude Opus 5.5), 12-14 Dec 2026"
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "date": "2026-12-16",
+    "note": "Issue #2552: outside readings of the five further slips of family D (R5496-R5499, R5507), and a proposed revision of the key (dotted lambda g, plain lambda a, la Signoria Vostra, che, ef) and of R5495 (duxe); one AI-assisted reader, DECODE images not checked here. Recorded in NOTES as a proposal: frozen files, counts and read shares unchanged",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2552",
+    "published": true
    }
   ],
   "texts": [
