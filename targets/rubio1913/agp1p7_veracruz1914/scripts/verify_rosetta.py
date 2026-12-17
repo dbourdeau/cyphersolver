@@ -25,7 +25,8 @@ def verify_doc(txt_fn, key):
     for line in text.splitlines():
         if line.startswith("#") or line.startswith("[p"):
             continue
-        for m in re.finditer(r"\b\d+(?:[.\-]\d+)+\b", line):
+        clean = re.sub(r"\[struck:[^\]]+\]-?", "", line)
+        for m in re.finditer(r"\b\d+(?:[.\-]\d+)+\b", clean):
             for n in map(int, re.findall(r"\d+", m.group(0))):
                 tot += 1
                 if n in key:
