@@ -1,0 +1,21 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+s2	c5:22	{c5:22}	#	no-value
+s2	c6:92	{c6:92}	#	no-value
+s2	c1:16	bl	#	unread
+s2	c2:95 c3:97 c4:05 c5:15 c6:06	akanakdkbl	alanakdkbl	polyphony
+s3	c1:47 c2:17 c3:94	fndmak	fndnak	polyphony
+s3	c4:48 c5:98 c6:06	gnanbl	#	unread
+s3	c4:48 c5:98 c6:06	gnanbl	#	unread
+s3	c4:48 c5:98 c6:06	gnanbl	#	unread
+s4	c1:37 c2:03 c3:95 c4:27 c5:94 c6:18 c1:39 c2:09 c3:08	elblaldmakdlencmcm	elblaldnakdlencmcm	polyphony
+s4	c1:08	ak	al	polyphony
+s4	c2:96 c3:94 c4:08 c5:04 c6:07 c1:17 c2:18 c3:08 c4:18 c5:09 c6:01	alakanblbmbldncmclcmbk	amakanblbmbldncmclcmbk	polyphony
+s5	c1:37 c2:08	elcl	elcm	polyphony
+s6	c3:92 c4:19 c5:29 c6:10 c1:22 c2:24 c3:23 c4:05	{c3:92}cmfmclcmelelak	[bk]cmfmclcmelelak	marked
+s7	c3:96 c4:04 c5:98 c6:06 c1:18 c2:04 c3:17 c4:19 c5:08 c6:11 c1:11	amakanblbmbldncmclcman	amakanblbmbldncmclcmbk	polyphony
+s7	c2:97 c3:24 c4:18 c5:97 c6:20 c1:18 c2:97 c3:07 c4:19 c5:24 c6:16 c1:22	amemclamdnbmamclcmelcncm	amemcm[al]dnbnamclcmelcncm	marked
+s7	c2:17 c3:94 c4:48 c5:98 c6:06	dmakgnanbl	dnakhkanbl	polyphony
+s8	c1:09 c2:95 c3:94 c4:18 c5:04 c6:26 c1:37 c2:27 c3:13	alakakclblelelfkcn	amak[al]clblelelfkcn	marked
+s8	c2:25 c3:08 c4:07 c5:95 c6:27 c1:42	emcmamakemfm	emcmanakemfm	polyphony
+s8	c2:15 c3:18 c4:18 c5:16 c6:11 c1:30 c2:96 c3:15	dkekcldlcmdmaldl	dlekcldlcmdnaldl	polyphony

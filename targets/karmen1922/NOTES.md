@@ -55,7 +55,7 @@ The April fit used pp.71, 82–83 and 84. We maximized Russian four-letter count
 ## Remaining gaps
 
 - 142 and 170, initial damage, interference, job and names - blocker: illegible; neither the other reception nor the fragment supplies clean digits throughout.
-- 196 and 334, titles, verb, name, visit and damaged tails - blocker: no-key-material; same-reception copies cannot repair corrupt groups and no matching alphabet survives in the inspected books.
+- 196 and 334, titles, verb, name, visit and damaged tails - blocker: illegible; corrupt or doubtful digits in these words, which same-reception copies cannot repair (the key itself is recovered; blocker relabelled from no-key-material at write-up, 15 Dec 2026).
 - 329, worn digits, crossed repeat and QRM - blocker: illegible; the two readings of the same impression still disagree.
 - 248 and 233, place, payment and service details - blocker: too-short; the variants and the few clear words do not fix the names or amounts.
 
