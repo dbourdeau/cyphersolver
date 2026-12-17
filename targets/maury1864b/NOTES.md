@@ -85,6 +85,12 @@ The copy also leaves out the clear words "force at Pensacola" that the received 
 - 22 Nov, group 2 - read: N; checked: image, decode, transcription; a small letter between dashes at the line end; the blind reader allowed M or N. N gives the S of DESERTERS.
 - 22 Nov, letters that differ from the replay (K K T in group 1, G H in group 4, G K in group 7, Z in group 9, J in group 15) - read: as written; checked: image, decode, transcription; both readers agree on each, so they are counted as errors of the copy, not doubts. The Rosenbach photograph shows the replay's X X V, Y X and Y at the first five of these.
 
+## Image check (issue 2365, 15 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all internal) checked the six cipher groups visible on the front of the received telegram (Rosenbach AMs 434/16) with the key `COMPLETEVICTORY`. Reproduced here by script: running the key through the 40 cipher letters of his six groups (`FSETCXXVN`, `NTHA`, `WYTFMVFXL`, `JGMGM`, `SZEJH`, `FWZYKEIL`) gives his literal outputs *DESERTERS*, *FROM*, *FARRAGUTS*, *FLEET*, *EIGHT* and *THOURAND*. His letter choices (N at the first dash, X before the L of the third group, J in `SZEJH`) agree with the notes above (the received copy's `XX`, `N` and `SZEJH`); his K near the right edge of the last group, which gives *THOURAND* where *THOUSAND* would need L, is his reading of the 640-pixel photograph and is not compared with the scan here. No key or reading change.
+
+His "human review" is his own check with AI tools, not a second independent reader.
+
 ## Remaining gaps
 
 - 19 Nov, HUNDRED: one cipher letter under a hole in the paper - blocker: illegible; no other copy of this telegram is known (the Louisiana National Guard Taylor Papers, record 8, are unseen; see Prior readers).

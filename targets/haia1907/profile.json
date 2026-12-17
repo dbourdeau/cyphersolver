@@ -150,13 +150,14 @@
     "attack": "known plaintext",
     "human_role": "Andrew Beling directed the archival research and commissioned the independent check.",
     "models": [
-      "OpenAI Sol (high)"
+      "OpenAI Sol (high)",
+      "Claude (write-up session)"
     ],
     "tools": [
       "replay.py"
     ],
     "first_date": "2026-12-12",
-    "last_date": "2026-12-12"
+    "last_date": "2026-12-15"
   },
   "solution": [
     {
@@ -187,6 +188,12 @@
       "kind": "verification",
       "what": "Collate the remaining sheets of no. 3 against the author's draft, retaining the two punched positions and the marked handwritten variant.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "verification",
+      "what": "Re-read the no. 2 strips on the full image where the decode failed. Four glyphs were corrected (two W read as N, two M read as N); four marked groups now agree with the edition, giving 268 of 317 groups.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -202,8 +209,8 @@
     ],
     "fraction_read_unit": "tokens",
     "fraction_read_method": "measured",
-    "fraction_read_source": "COUNTS.tsv and group-doubts.tsv. 28/35, 175/215 and 61/67. Exact received groups without recorded doubts or differences from the draft. The wire-only ARBITRAL is legible but excluded from this agreement count.",
-    "fraction_read": 0.832807570977918,
+    "fraction_read_source": "COUNTS.tsv and group-doubts.tsv. 32/35, 175/215 and 61/67. Exact received groups without recorded doubts or differences from the draft. The wire-only ARBITRAL is legible but excluded from this agreement count.",
+    "fraction_read": 0.8454258675078864,
     "verification": [
       "matched control",
       "independent clear copy",
@@ -234,19 +241,24 @@
     ],
     "gaps": [
       {
-        "item": "No. 2 and no. 3 anomalous transmitted groups",
+        "item": "No. 2 groups UB, DPGAOA, DPAFV",
         "blocker": "workable",
-        "detail": "Another received copy or retransmission could clarify the letter-level discrepancies."
+        "detail": "Another received copy or retransmission could clarify them."
       },
       {
-        "item": "No. 5 run 1 group 3",
-        "blocker": "illegible",
-        "detail": "Postmark crosses the disputed positions. Keep both the cold group and the crib-supported alternative."
+        "item": "No. 3 anomalous transmitted groups",
+        "blocker": "workable",
+        "detail": "Another received copy or retransmission could clarify the letter-level discrepancies."
       },
       {
         "item": "No. 3 scan 3, section 8",
         "blocker": "illegible",
         "detail": "The punched hole covers two letters of O??K. Keep the restoration from the draft as conjecture."
+      },
+      {
+        "item": "No. 5 run 1 group 3",
+        "blocker": "illegible",
+        "detail": "Postmark crosses the disputed positions. Keep both the cold group and the crib-supported alternative."
       },
       {
         "item": "No. 5 remaining anomalous groups",
@@ -266,17 +278,17 @@
         "translation": "no2-translation.md",
         "summary": "The next telegram will summarize instructions issued by the United States. The numbered topics can be referred to separately.",
         "cipher_words": 35,
-        "holes": 7,
+        "holes": 3,
         "reading_review": {
-         "grade": "A",
-         "by": "PR review of #2108 (AI agent, for the maintainers); not a person",
-         "reader_kind": "model",
-         "independent": true,
-         "date": "2026-12-13",
-         "note": "Decrypted no. 5 myself with IPOSB (restart per group) and compared with FUNAG 2014 p. 37, which I fetched: coherent Portuguese with the wire's own spellings; the group counts (264/317; 28/35, 175/215, 61/67; 53 marked) and 8 score comparisons reproduce with replay.py --check. Counts are cipher groups, not words. The scans were not opened, so the transcription is not checked against images. A."
+          "grade": "A",
+          "by": "PR review of #2108 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-13",
+          "note": "Decrypted no. 5 myself with IPOSB (restart per group) and compared with FUNAG 2014 p. 37, which I fetched: coherent Portuguese with the wire's own spellings; the group counts (264/317; 28/35, 175/215, 61/67; 53 marked) and 8 score comparisons reproduce with replay.py --check. Counts are cipher groups, not words. The scans were not opened, so the transcription is not checked against images. A."
         },
-        "read_share": 0.8,
-        "note": "The printed wire group is the counting unit, even where a group crosses a lexical boundary. Marked groups include source-supported repairs."
+        "read_share": 0.9142857142857143,
+        "note": "The printed wire group is the counting unit, even where a group crosses a lexical boundary. Four glyphs were re-read from the image on 15 Dec 2026, after the review dated 13 Dec, whose counts are the earlier ones."
       },
       {
         "doc": "no3",
@@ -291,12 +303,12 @@
         "cipher_words": 215,
         "holes": 40,
         "reading_review": {
-         "grade": "A",
-         "by": "PR review of #2108 (AI agent, for the maintainers); not a person",
-         "reader_kind": "model",
-         "independent": true,
-         "date": "2026-12-13",
-         "note": "Decrypted no. 5 myself with IPOSB (restart per group) and compared with FUNAG 2014 p. 37, which I fetched: coherent Portuguese with the wire's own spellings; the group counts (264/317; 28/35, 175/215, 61/67; 53 marked) and 8 score comparisons reproduce with replay.py --check. Counts are cipher groups, not words. The scans were not opened, so the transcription is not checked against images. A."
+          "grade": "A",
+          "by": "PR review of #2108 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-13",
+          "note": "Decrypted no. 5 myself with IPOSB (restart per group) and compared with FUNAG 2014 p. 37, which I fetched: coherent Portuguese with the wire's own spellings; the group counts (264/317; 28/35, 175/215, 61/67; 53 marked) and 8 score comparisons reproduce with replay.py --check. Counts are cipher groups, not words. The scans were not opened, so the transcription is not checked against images. A."
         },
         "read_share": 0.813953488372093,
         "note": "The printed wire group is the counting unit, even where a group crosses a lexical boundary. Marked groups include source-supported repairs."
@@ -314,21 +326,21 @@
         "cipher_words": 67,
         "holes": 6,
         "reading_review": {
-         "grade": "A",
-         "by": "PR review of #2108 (AI agent, for the maintainers); not a person",
-         "reader_kind": "model",
-         "independent": true,
-         "date": "2026-12-13",
-         "note": "Decrypted no. 5 myself with IPOSB (restart per group) and compared with FUNAG 2014 p. 37, which I fetched: coherent Portuguese with the wire's own spellings; the group counts (264/317; 28/35, 175/215, 61/67; 53 marked) and 8 score comparisons reproduce with replay.py --check. Counts are cipher groups, not words. The scans were not opened, so the transcription is not checked against images. A."
+          "grade": "A",
+          "by": "PR review of #2108 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-13",
+          "note": "Decrypted no. 5 myself with IPOSB (restart per group) and compared with FUNAG 2014 p. 37, which I fetched: coherent Portuguese with the wire's own spellings; the group counts (264/317; 28/35, 175/215, 61/67; 53 marked) and 8 score comparisons reproduce with replay.py --check. Counts are cipher groups, not words. The scans were not opened, so the transcription is not checked against images. A."
         },
         "read_share": 0.9104477611940298,
         "note": "The printed wire group is the counting unit, even where a group crosses a lexical boundary. Marked groups include source-supported repairs."
       }
     ],
     "validation": {
-      "date": "2026-12-12",
+      "date": "2026-12-15",
       "verdict": "not applicable",
-      "notes": "The standard single-value substitution test does not model this repeating key. Each letter has five phase-dependent values. SCORES.tsv records the comparison against every other permutation of the five shifts, the masked check and their scope."
+      "notes": "Repeating-key cipher: the single-value substitution test does not model it; SCORES.tsv compares the key with all 119 other orders of its five shifts."
     }
   }
 }

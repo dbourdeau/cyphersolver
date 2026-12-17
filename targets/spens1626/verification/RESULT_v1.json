@@ -1,0 +1,59 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "spens1626 held-out test: Sir James Spens bare October 1626 Latin letter to Gustav II Adolf (Riksarkivet R0002227_00059R, 151 two-digit letter tokens across 19 runs; 3-digit nomenclator codes excluded)",
+ "measured_at": "2026-12-14T17:48:17Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "9aa10f3a80bab503d8460b590f73fffa68ea58bf4313c2fa58886157e91afe72",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "dfcf4c2fc54654686305a3fe3f8d3b939bbbc24a77108ed75b789aa0b3ef0b6f",
+  "key_v1.tsv": "09a02db32fcf06ed5300f527e379445f668a7cbfae3a0b40e37d2d39dba71860",
+  "holdout_059.txt": "4e7c0643b1215148d18e34c6e082046e6b9e6ea75ce6a8cc4bca6b30f9361933",
+  "lexicon_la.txt": "6af4e3380609bf8e61d978d77f91e23d6281aebb87158cb8d3aa96ccb841f513",
+  "../transcription_059.txt": "76fe3cb738d4565a4b2f9447351234d16684af9ce12cd736573533d5e6a71837",
+  "../transcription_059_pass1.txt": "76fe3cb738d4565a4b2f9447351234d16684af9ce12cd736573533d5e6a71837",
+  "../transcription_059_pass2.txt": "2a40920d9678bf975e5a5ece735b559708ca193b895efee470d3ad1c29ef6bdf",
+  "../transcription_054_055.txt": "8316fda1990ba54bff328115e32c6d81b3ce15241ea34a1b4cd1b6e42412401a",
+  "../transcription_056_057.txt": "d7f7fdd777729355d55beccffc80eff24280b838492133ba660d581ce0aab0a2"
+ },
+ "git": {
+  "manifest_commit": "4ab31881b960ccdbdb39029b2360d3538dee71f4",
+  "manifest_commit_on_remote": [
+   "fork/spens1626-r0002227"
+  ],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-14T17:48:13Z"
+  },
+  "head_at_measure": "4ab31881b960ccdbdb39029b2360d3538dee71f4"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.15.2",
+ "metric": "lex",
+ "groups": 151,
+ "coverage": 0.9934,
+ "score": 0.7533,
+ "controls": {
+  "n": 200,
+  "seed": 16261001,
+  "best": 0.1933,
+  "p95": 0.1133,
+  "mean": 0.0601,
+  "sd": 0.0388,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 17.86,
+ "criterion": {
+  "threshold": 0.45,
+  "margin": 0.2,
+  "bar": 0.45
+ },
+ "verdict": "VALIDATED"
+}

@@ -95,7 +95,7 @@ It is a working copy: words struck out and rewritten, among them "langu[age] abo
 to "proportionate", and "42" to "12". It follows the code closely, even where the code is odd ("for the the
 justification", "in of event of war").
 
-It leaves out seven words that the code has:
+It leaves out seven words of the coded passages (six in code, and strength, written in clear):
 - **"such":** "to guard against {+such} paroxysms as those which dictated the letter of [the] fifth August". 854 = such (H),
   as twice elsewhere in the letter.
 - **"want of strength upon":** "our difficulty lies in the {+want of strength upon} the element where our rights are

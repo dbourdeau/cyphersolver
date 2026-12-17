@@ -222,6 +222,15 @@
       ],
       "what": "Follow-up to the recount (16 Nov 2026): the two codes .50., set in the clear lines of the transcription, are code groups with no value and so cipher words and holes. Result: read_share and fraction_read 0.739 -> 0.726 (82/113); class read in part unchanged.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "verification",
+      "technique": [
+        "manual reconstruction"
+      ],
+      "what": "Issue #2368: L01-L18 of c. 1r compared with transcription.txt, review.tsv, key and aliases; no key value changes. One proposal, L12 word 3 read R3qcngc without the 7 of R73qcngc (peuosto for preuosto). Crops of L12 and L02 on the Estense IIIF image (15 Dec 2026, one AI reader) show R plus a curved 3 on L12 and R, 7, 3 on L02, so the point holds at that crop. Recorded as an apparatus note; the stamped transcription, reading, key and counts unchanged. L09 and L16 confirmed as already recorded (issue #2368, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader)",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -298,6 +307,13 @@
         "note": "lead row 22 of research/dudout_leads_2026-10-29/candidates.json, merged as catalogue 1569 on 29 Oct 2026; the folder's documents are in that lead (credit for the lead's finder, issue #969)",
         "date": "2026-10-29",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/969"
+      },
+      {
+        "who": "vandergalien",
+        "role": "verification",
+        "note": "with Gemini (transcription) and OpenAI Codex (image check) as AI tools under his direction, all model work internal; he reports having reviewed the check: L01-L18 of c. 1r compared; L12 word 3 may lack the 7 (R3qcngc); no key value changes",
+        "date": "2026-12-14",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2368"
       }
     ],
     "gaps": [
