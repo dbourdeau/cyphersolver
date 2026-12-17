@@ -69,7 +69,7 @@
 <div class="seal partial" aria-hidden="true"><span class="long">adjacent plaintext</span></div>
 </section>
 <main>
-<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#documents">The telegrams</a><a href="#reading">The two readings</a><a href="#method">The key and its test</a><a href="#uncertain">What remains uncertain</a><a href="#open">Open avenues</a><a href="#texts">Full texts</a><a href="#sources">Sources and credit</a></nav>
+<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#documents">The telegrams</a><a href="#reading">The two readings</a><a href="#method">The key and its test</a><a href="#uncertain">What remains uncertain</a><a href="#later">Later telegrams</a><a href="#open">Open avenues</a><a href="#texts">Full texts</a><a href="#sources">Sources and credit</a></nav>
 <div class="callout glance">
 <p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key from adjacent plaintext &middot; partial (85% of cipher words sure, not the sign count)</span></p>
 <dl>
@@ -79,6 +79,7 @@
   <dt>How it was done</dt><dd>A table of 673 entries was rebuilt from 105 related telegrams that have contemporary clear texts, and tested internally on seven others.</dd>
   <dt>What it says</dt><dd>On 26 October D&iacute;az tells Reyes that appointments will wait for his word. On 8 October he discusses a company of men for Trevi&ntilde;o&rsquo;s hacienda, with a limit of sixty men.</dd>
   <dt>Still open</dt><dd>Seven telegrams do not yet build sentences. Across all nine, 156 of 212 cipher words are secure.</dd>
+  <dt>Later telegrams</dt><dd>Twenty-five more telegrams of 1889&ndash;1909 have been decoded with the same table and draft readings. Counted strictly, 676 of 904 of their cipher words are deciphered. They have no reading review yet and are not counted above.</dd>
   <dt>Credit</dt><dd>Jacob Houtrouw transcribed the telegrams with Claude models and made the earlier reconstruction and tests; Craig Vander Galien directed the extension, with Google Gemini (key and predictions) and OpenAI Codex (checks and readings). All model reviews were internal.</dd>
 </dl>
 </div>
@@ -122,12 +123,17 @@
 </ul>
 <p>Every doubtful sign the reviewers noted is listed, with what was checked, in the <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/diaz1886/NOTES.md">notes</a>. No other solution of these nine telegrams was found in the material examined; Narv&aacute;ez (2019), a 2009 article by &Aacute;ngel &Aacute;ngel and Morales-Luna and D&iacute;az&rsquo;s own papers were not checked in full, so priority is open.</p>
 
+<h2 id="later"><span class="num">05</span> Later telegrams, 1889&ndash;1909</h2>
+<p>Feng-Yi (Hamilton) Wang applied the same table, unchanged, to 25 more of the untranslated telegrams of catalogue 1460, from June 1889 to July 1909 (<a href="https://github.com/dbourdeau/cyphersolver/pull/2588">pull request 2588</a>, made with an AI coding agent). He transcribed them from the CEHM viewer, decoded them, proposed 61 new values from context and the table&rsquo;s alphabetical order, and wrote Spanish readings with English translations. They run from short acknowledgements to two telegrams of July 1909 that the contributor places in the Reyes crisis of that year. With the frozen table, 1,234 of the 1,495 groups get a value; with the proposed values, 1,321. None of the 61 values has yet been checked against a contemporary clear text.</p>
+<p>Counted strictly, a word that rests on a proposed value is a hole, like a word the reading marks. On that count, 676 of the 904 cipher words of the 25 are deciphered (74.8%). Of the 228 holes, 154 are marked in the readings and 74 rest on proposed values. Leaving out the four telegrams the contributor marks as not yet building sentences, the figure is 472 of 606 (77.9%). The words are cut from the readings, and the reading of the four-page telegram of 1893 gives only its connected passages. No telegram of this extension has had a separate reading review, so none is counted in the figures at the top of this page. Four other telegrams in the same run use different two- and three-figure tables. Under the rule of one key per entry they have been moved to a separate lead. The files and the count are in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/diaz1886/agp1p7_extension_1889_1909">agp1p7_extension_1889_1909</a>.</p>
+
 <h2 id="open">Open avenues</h2>
 <ul>
 <li>Check a separate copy of 907 for the noun represented twice by 2804. Newly opened clerk texts suggest <i>fuerza</i> there and <i>negocios</i> for 4016 on 920; both stay unscored.</li>
 <li>Test a revised table on fresh sheets.</li>
 <li>Find another impression or copy of the disputed groups on 910, 924 and 933, and recheck the disputed citation on telegram 890.</li>
 <li>Recover both the action and the destination of 909.</li>
+<li>For the 1889&ndash;1909 telegrams: a reading review of each, a check of the transcriptions against the scans, and a clear text for the proposed values that carry the sense.</li>
 </ul>
 
 <!-- texts:start -->
@@ -424,10 +430,11 @@ Enterado de su mensaje de ayer,
 <!-- replay:start -->
 <figure class="sreplay" data-src="steps/diaz1886.json"></figure>
 <!-- replay:end -->
-<h2 id="sources"><span class="num">05</span> Sources and credit</h2>
+<h2 id="sources"><span class="num">06</span> Sources and credit</h2>
 <ul>
 <li>CEHM-Carso, Fundaci&oacute;n Carlos Slim, Fondo DLI, Archivo del General Bernardo Reyes, linked above; comparison telegrams <a href="https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/5/812/1/DLI.5.812.1.0001.jpg">812</a>, <a href="https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/6/1155/1/DLI.6.1155.1.0001.jpg">1155</a>, <a href="https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/5/870/1/DLI.5.870.1.0001.jpg">870</a> and <a href="https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/6/1059/1/DLI.6.1059.1.0001.jpg">1059</a>.</li>
 <li>Jacob Houtrouw, transcription and pilot (<a href="https://github.com/dbourdeau/cyphersolver/pull/837#issuecomment-7569222882">pull request 837 and follow-up</a>); his private table was not used.</li>
+<li>Feng-Yi (Hamilton) Wang, transcriptions, decodes and draft readings of the 1889&ndash;1909 telegrams (<a href="https://github.com/dbourdeau/cyphersolver/pull/2588">pull request 2588</a>).</li>
 <li>Prior work and checks: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/diaz1886/PRIOR_ART.md">PRIOR_ART.md</a>; test: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/diaz1886/test/README.md">test/README.md</a>.</li>
 </ul>
 <p class="muted">Working files: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/diaz1886">targets/diaz1886</a> (transcriptions, key, word audit, scripts).</p>
