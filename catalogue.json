@@ -93814,7 +93814,7 @@
   },
   {
    "id": 3131,
-   "counted": true,
+   "counted": false,
    "year": 1915,
    "date": "March 5, 1915",
    "title": "SHD 1K686, March 5, 1915 (MA v PA, 1500)",
@@ -93827,7 +93827,7 @@
    "seen": "catalogue",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Listed as undeciphered by the WWI Cipher Repository.",
+   "status": "Modern decryption by Vincent Johansson (December 2026) on the WWI Cipher Repository: single transposition, 13 columns, the EISERNES KREUZ order with the two R ranks exchanged. Deciphered in part here independently (targets/eiserneskreuz1915), classed read from existing decipherment.",
    "why": "Western Front 1914–1915",
    "repository": "shd",
    "links": [
@@ -93844,7 +93844,9 @@
    "solvability": 3,
    "difficulty": 4,
    "scored": "rule",
-   "score_note": "Provisional WWI score from source metadata. Importance reflects named wartime operation, command traffic or diplomatic episode in the series. Solvability and difficulty reflect the material listed: UBCHI (double transposition) has a layered system; the source index lists 20 deciphered messages under that system."
+   "score_note": "Provisional WWI score from source metadata. Importance reflects named wartime operation, command traffic or diplomatic episode in the series. Solvability and difficulty reflect the material listed: UBCHI (double transposition) has a layered system; the source index lists 20 deciphered messages under that system.",
+   "outcome": "read elsewhere: a modern decryption by Vincent Johansson, in George Lasry's WWI Cipher Repository (read from existing decipherment); independent partial reading in targets/eiserneskreuz1915",
+   "note": "Off George Lasry's undeciphered list when checked on 16 Dec 2026: his page gives Vincent Johansson's modern decryption. Not counted. The order was also recovered here by a separate search (eiserneskreuz1915, no write-up page)."
   },
   {
    "id": 3132,
@@ -93882,7 +93884,7 @@
   },
   {
    "id": 3133,
-   "counted": true,
+   "counted": false,
    "year": 1915,
    "date": "March 11, 1915",
    "title": "SHD 1K686, March 11, 1915 (SA v NA, 1417)",
@@ -93895,7 +93897,7 @@
    "seen": "catalogue",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Listed as undeciphered by the WWI Cipher Repository.",
+   "status": "Modern decryption by Mark Allan (December 2026) on the WWI Cipher Repository: double transposition, key EISERNES KREUZ, nulls BO. Deciphered in part here independently (targets/eiserneskreuz1915, free search of 15 Dec 2026), classed read from existing decipherment.",
    "why": "Western Front 1914–1915",
    "repository": "shd",
    "links": [
@@ -93912,11 +93914,13 @@
    "solvability": 3,
    "difficulty": 4,
    "scored": "rule",
-   "score_note": "Provisional WWI score from source metadata. Importance reflects named wartime operation, command traffic or diplomatic episode in the series. Solvability and difficulty reflect the material listed: UBCHI (double transposition) has a layered system; the source index lists 20 deciphered messages under that system."
+   "score_note": "Provisional WWI score from source metadata. Importance reflects named wartime operation, command traffic or diplomatic episode in the series. Solvability and difficulty reflect the material listed: UBCHI (double transposition) has a layered system; the source index lists 20 deciphered messages under that system.",
+   "outcome": "read elsewhere: a modern decryption by Mark Allan, in George Lasry's WWI Cipher Repository (read from existing decipherment); independent partial reading in targets/eiserneskreuz1915",
+   "note": "Off George Lasry's undeciphered list when checked on 17 Dec 2026 (absent on 16 Dec): his page gives Mark Allan's modern decryption, same key and raw output as the independent search here. Not counted; no write-up page."
   },
   {
    "id": 3134,
-   "counted": true,
+   "counted": false,
    "year": 1915,
    "date": "March 12, 1915",
    "title": "SHD 1K686, March 12, 1915 (SA v NA, 0410)",
@@ -93929,7 +93933,7 @@
    "seen": "catalogue",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Listed as undeciphered by the WWI Cipher Repository.",
+   "status": "Modern decryption by Mark Allan (December 2026) on the WWI Cipher Repository: double transposition, key EISERNES KREUZ, nulls KA. Decoded here independently with the same key (targets/eiserneskreuz1915), not read here as sentences; classed read from existing decipherment.",
    "why": "Western Front 1914–1915",
    "repository": "shd",
    "links": [
@@ -93946,7 +93950,9 @@
    "solvability": 3,
    "difficulty": 4,
    "scored": "rule",
-   "score_note": "Provisional WWI score from source metadata. Importance reflects named wartime operation, command traffic or diplomatic episode in the series. Solvability and difficulty reflect the material listed: UBCHI (double transposition) has a layered system; the source index lists 20 deciphered messages under that system."
+   "score_note": "Provisional WWI score from source metadata. Importance reflects named wartime operation, command traffic or diplomatic episode in the series. Solvability and difficulty reflect the material listed: UBCHI (double transposition) has a layered system; the source index lists 20 deciphered messages under that system.",
+   "outcome": "read elsewhere: a modern decryption by Mark Allan, in George Lasry's WWI Cipher Repository (read from existing decipherment); decoded, not read, in targets/eiserneskreuz1915",
+   "note": "Off George Lasry's undeciphered list when checked on 17 Dec 2026 (absent on 16 Dec): his page gives Mark Allan's modern decryption, same key and raw output as the independent search here. Not counted; no write-up page."
   },
   {
    "id": 3135,
@@ -254747,7 +254753,7 @@
      "tomokiyo": "The exact message did not surface with Cryptiana and Tomokiyo name queries.",
      "lasry": "The exact message did not surface with Lasry name queries.",
      "edition": "The June 2022 article dates the four-line scan to 23 July. The November 2026 version repeats LDKX at its first line break. Neither witness supplies a reading.",
-     "literature": "Schmeh, Dunin and Leach's November 2026 status remains open. The 4 December examination compares print variants and does not publish a decipherment."
+     "literature": "Schmeh, Dunin and Leach's November 2026 status remains open. The 4 December examination compares print variants and does not publish a decipherment. 16 Dec 2026, issue #2543 (eighthball888, signing as Luxia): a keyboard-geometry analysis reports that the 77 letters alternate hands more than shuffles of themselves (the posted script reproduces; not corrected for its many metrics and layouts; it does not identify a machine); not a reading, and not adopted as an outcome."
     },
     "key_check": "The published analyses suggest several candidates for cipher type without a reproducible key or readable text.",
     "duplicates": "Checked catalogue and intake for the name, address and exact opening. Treat both typesettings as the same advertisement.",
