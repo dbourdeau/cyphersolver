@@ -37,6 +37,8 @@ Run `python3 replay.py` to check the transcription, decryption, totals and predi
 
 ## Escalation
 
+At the write-up (15 December 2026) the two 18 November crops and the matrimonial notice were fetched again from the BnF and agree with the text above; the 57 figures of 25 November were compared with the print.
+
 - [x] siblings: compared the 8 and 18 November S. O. R. notices and searched neighbouring columns from October to December. The four numbers on 18 November introduce no new value.
 - [x] clear-pages: the earlier address line and the matching matrimonial address support the context.
 - [n/a] known-keys: no catalogue key accompanies this exchange. The prior alphabet screen found no fit.

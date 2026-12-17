@@ -38,7 +38,7 @@ The whole-text validator returns **too short** with 44 assigned pairs and 39 sco
 ## Remaining gaps
 
 - Movement and destination - blocker: too-short. No intact parallel supplies the final soft sign of the verb, the preposition or both missing letters of the place.
-- Signature - blocker: open-codes. Pair 99 has no value. The disputed digit changes 30 to 20 but leaves the other gap.
+- Signature - blocker: illegible. Pair 99 falls outside the 29-letter table (01–29), so the received digits are corrupt. The disputed digit changes 30 to 20 but leaves the other gap.
 
 ## Escalation
 

@@ -161,6 +161,15 @@
       ],
       "what": "Statistical validation (docs/_validate.py): 220 tokens, 55 types, es-modern order 4: reading -2.283 per letter; random keys -6.529 (z 8.7); key annealed onto shuffled ciphertext best -2.928 (mean -3.04, z 8.7); annealer on the real text -2.905. Verdict: pass.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Write-up pass: reproduced replay and statistical test; read the UNM rights field (CC BY-NC-ND 4.0, FAPECFT), so no crop of the scans is published; built the reveal from transcription.txt and key.tsv.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -293,7 +302,15 @@
         "cipher_words": 15,
         "holes": 5,
         "read_share": 0.6667,
-        "note": "Fitted OBKX. With OBK- from the order alone, 8 of 15 are exact."
+        "note": "Fitted OBKX. With OBK- from the order alone, 8 of 15 are exact.",
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (write-up review)",
+          "date": "2026-12-15",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Read as sentences: the reply holds together with five marked words; \"Facultarme mas ... caso salida\" stays awkward. Scan not compared in this review."
+        }
       }
     ],
     "gaps": [

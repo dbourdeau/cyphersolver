@@ -11,6 +11,10 @@
       "shelfmark": "CAW-WBH I.301.8.660/7, fol. 847, PDF p. 7, upper message",
       "country": "Soviet Russia",
       "route": "Vanini / Vanina via Kopp (Berlin) → Georgy Chicherin (Moscow)",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
       "language": "Russian in Latin transliteration",
       "pages": 1,
       "cleartext_in_document": "separate passages",
@@ -129,7 +133,11 @@
       "key confirms",
       "statistical test"
     ],
-    "validation": {"date": "2026-12-12", "verdict": "not applicable", "notes": "Single columnar transposition permutes positions. The substitution-pairs test cannot score it. check_order.py tests the whole key on the complete ciphertext, and replay.py checks every cell."},
+    "validation": {
+      "date": "2026-12-12",
+      "verdict": "not applicable",
+      "notes": "Single columnar transposition permutes positions. The substitution-pairs test cannot score it. check_order.py tests the whole key on the complete ciphertext, and replay.py checks every cell."
+    },
     "provenance": "contributed",
     "gaps": [
       {
@@ -154,6 +162,13 @@
         "who": "bourdeau",
         "role": "identification",
         "note": "Catalogued the Polish intercept."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogue 6713.",
+        "date": "2026-12-08",
+        "source": "https://cyphersolver.com/solve/6713.html"
       }
     ],
     "texts": [
