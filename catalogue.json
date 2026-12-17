@@ -24392,6 +24392,10 @@
     "date": "2026-10-30",
     "by": "claude frame check 05"
    },
+   "outcome": "closed, not a cipher: English stroke shorthand (Willis 1644), identified by Bex (17 Dec 2026, targets/hoccleve744/)",
+   "known": "Issue #2551 (Bex, bexisbored, 16 Dec 2026; contributed): the notes on ff. 1r (1648), 16r (1651) and 18r are English stroke shorthand after John Willis, The Art of Stenographie (13th ed., 1644), not a cipher. The reviewer's look at the HDL crops agrees that they are geometric stroke signs (not a substitution alphabet) and that the longhand commentary above f. 16r is the passage the 1651 note copies, so the contributor's reading (77 of 90 words by his count: 'This Booke was written in the yeare 1386: and me possessor of it: 1648. George Bloxam[?]' and a shorthand copy of the Wycliffite commentary on the third commandment) is partly fitted from that crib. His zip (sign table, alignment) was not opened; the sign table, the counts and the owner 'George Bloxam[?]' are not checked; no shorthand reader has seen it. Same treatment as Sloane MS 3188 (138/139). Not a DECODE record. No write-up owed.",
+   "open": "The sign table against Willis 1644 and Metcalfe 1645 and the unread words of f. 16r (a shorthand reader); the owner George Bloxam[?] in the provenance (Dutschke guide, National Archives).",
+   "as_of": "2026-12-17",
    "status_append": "2 Nov 2026 vetting: f. 1r, 16r, 18r viewed; f. 16r has 4 lines (about 110 signs) of symbols dated 1651; shorthand systems of the period not yet compared.",
    "vetting": {
     "date": "2026-11-02",
@@ -212727,6 +212731,10 @@
    "language": "Slovak",
    "ark": "",
    "scored": "vetted",
+   "outcome": "read (80226, short-text floor), key of 80264 rotated; prinz-ai, 17 Dec 2026 (targets/polyak80264)",
+   "known": "Issue #2527 (prinz-ai with GPT-6.3 Astra, 16 Dec 2026; contributed): the key of 80264 (HCP 411, entry 5489) with start rank 2 instead of 4 (the three rank rows are cyclic rotations, by 15, 6 and 3 places, reproduced here) reads this telegram: 'communicate my instruction No. 80216 and take back the diplomatic passport; this also deals with your No. 22'. 19 of 20 words (95.0%), one supplied letter (Ty[m]), under the short-text floor. The number 80216 is the docket named in the archive's own description (HCP 388). Re-encryption reproduces all 95 letters; 19 of 20 groups agree with the 1024 px scan. Target folder targets/polyak80264 (with 80264). JOPPA5's analysis had no key or plaintext. No page yet.",
+   "open": "The heading says Vase 21, the body ends 'vase dva dva' (22); group 5 of line 1 (VAEPS or VEEPS) on a full-size image; the write-up.",
+   "as_of": "2026-12-17",
    "repository": "unidentified"
   },
   {
@@ -212817,6 +212825,10 @@
    "language": "Slovak",
    "ark": "",
    "scored": "vetted",
+   "outcome": "read in part (80263, 80264) and read (80267, 80268), keys recovered from external plaintext by prinz-ai (17 Dec 2026; targets/polyak80263, polyak80264, polyak80267, polyak80268)",
+   "known": "Issue #2526 (prinz-ai with GPT-6.3 Astra, 16 Dec 2026; contributed): four keys recovered with outside plaintext (the 1943 archival draft of 75211/HCP 289 for 80263; JOPPA5's published Madrid reading of HCP 409 for 80264 and 80268; the Bern reading for 80267), three-stage columnar transpositions with an indicator group. 80263 (HCP 410, Bern) targets/polyak80263: read in part, 68 of 82 words (82.9%). 80264 (HCP 411, Bern) targets/polyak80264, one folder with 80226 because its rank rows are rotations of 80226's: read in part, 40 of 45 words (88.9%). 80267 (HCP 414, Stockholm) targets/polyak80267: read, 81 of 84 words (96.4%). 80268 (HCP 415, Stockholm) targets/polyak80268: read, 45 of 47 words (95.7%). Continuous Slovak, the Stockholm sheets being copies of the Bern messages in other words. Checked by replaying the rows (decode.py: all four outputs equal the contributor's and re-encrypt to the typed body) and by a group-by-group comparison of the typed lines with the 1024 px HCPortal photographs; the contributor's replay folder returned 404 and his solver runs were not repeated. No page yet.",
+   "open": "Single-letter repairs in 80263 (14 words) and 80264 (5 words) need a full-resolution image pass; the split of this entry into four (one key per entry), for the maintainers; the write-ups and claims reviews.",
+   "as_of": "2026-12-17",
    "repository": "unidentified"
   },
   {
@@ -474770,13 +474782,13 @@
    "counted": true,
    "year": 1874,
    "date": "1874-05-07",
-   "title": "The Times, LATE to FRANK personal notice, 1874-05-07",
-   "correspondents": "Unidentified correspondents (LATE to FRANK, printed or OCR label)",
+   "title": "The Times, KATE to FRANK personal notice, 1874-05-07",
+   "correspondents": "Unidentified correspondents (KATE to FRANK, printed heading as read by the contributor; the corpus OCR has LATE)",
    "place": "London, England (publication)",
    "language": "English context",
    "region": "United Kingdom",
    "period": "1801-1900",
-   "shelfmark": "The Times (London), 1874-05-07, personal notices, LATE to FRANK",
+   "shelfmark": "The Times (London), 7 May 1874, issue 27996, p. 1, personal notices, KATE to FRANK",
    "folio_note": "Newspapers/0FFO-1874-MAY07-001.txt, lines 7–9, OCR markers Zthnaf and gwihwh.",
    "cls": "C",
    "status": "Three lines follow a farewell in clear text. The address ends at the dash before the isolated S. Broken words at both line endings and the uncertain first initial need checking. The machine transcription preserves no explicit reading in this span. The dated searches and checked literature indexes yielded no matching solution for Zthnaf and gwihwh. The original issue and Palmer anthology still need comparison.",
@@ -474854,6 +474866,10 @@
      }
     ]
    },
+   "outcome": "read in part, key recovered from ciphertext-only by Bex (17 Dec 2026, targets/times1874kate/)",
+   "known": "Issue #2564 (Bex, bexisbored, with Claude and ChatGPT, 16 Dec 2026; contributed): the heading is KATE, not LATE, and the notice has a fourth line the corpus OCR lost, both read from the print by the contributor (image not seen here: the Times Digital Archive is gated). Vigenere, key KIDNABUDJA, restarted at each sentence; no nulls. Replayed here (targets/times1874kate/decode.py): 125 of 131 letters equal the proposed English, six single letters differ; 'I wrote you to Pump Court. Want very much to see you. Please write to twenty Sth Molton St. Letter will be quite safe. You may trust my discretion. Give me some address.' 27 of 33 words = 81.8%, read in part (the short-text floor allows 2 holes under 40 words). The restart rule is testable only after the fourth sentence (21 letters), where it is needed. The contributor's context (Pump Court, 20 South Molton Street, four Franks, no other notice of 1860-79 with this key) is not checked. No page yet.",
+   "open": "The Times print (heading KATE, line 4, the six repaired letters); the contributor's position-by-position CSV (not linked in the issue); Palmer 2005 not compared; the context claims; the write-up.",
+   "as_of": "2026-12-17",
    "repository": "unidentified",
    "scored": "vetted"
   },
