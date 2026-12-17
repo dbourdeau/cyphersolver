@@ -272,6 +272,12 @@ n = 1 and "No. 29 only" while describing the second occurrence; corrected here (
 No. 29 (frame 0092) was not fetched again; it was checked at the integration of pull request #398. No reading changes;
 class and method are unchanged.
 
+## Image check (issue 2353, 15 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all internal) checked all cipher passages of Dispatch No. 29 on frame 0092 right page (119 code groups on R07-R21, 82 distinct, six chevron marks) against `key.tsv`. Reproduced here: the 13 cipher lines of `no29_transcription.txt` equal his table group for group (119 groups, 82 distinct, 6 marks). He favours `1051` at R12 and R16 (as the transcription header already has it; `1057` stays possible), leaves the mark after `769` on R08 unvalued, and reads `269` and `769` at the line ends of R14-R15 as transcribed. The scan was not opened here. No key or reading change.
+
+His "human review" is his own check with AI tools, not a second independent reader.
+
 ## Remaining gaps
 
 - No. 29: the eight grade-I values (717, 389, 1279, 1074, 1490, 507, 1440, 269), behind nine words, and the 769 written where "and" is needed (ten marked words in all) - blocker: open-codes; none occurs under a clerk's word in the 72 transcribed frames, No. 59 or the print checks (retry, 11 Nov 2026); a clear copy (King's letterbook at N-YHS, the Pickering Papers) or an occurrence in the coded frames not yet transcribed would settle them

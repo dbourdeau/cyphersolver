@@ -135,6 +135,7 @@ images of 1080_0376/0380 only, independent of our transcription. No emendation p
 - mrkmrkcbd (1643 905.1) - read: mrkmrkcbd; checked: decode (tartarien under LC_KEY_v1), image (could be mrkmrkkcbd), copy 1 gloss 'Tartarien'.
 - 0 (1640 583, blotted group) - read: illegible; checked: image, decode ('?'), copy 617 (57), independent transcription (reader 2 reads '57?').
 - 12 (1640 583) - read: 12; checked: image, decode ('?', not in KEY_v2), gloss 617 (b).
+- Four letter-cipher shapes of the 1640 postscript (issue 2241, 14 Dec 2026, Craig Vander Galien with Gemini and OpenAI Codex as tools, all internal; scan 583): the end of "Gmrootd" as "td"; r against k in "rbd p"; c against e in "lrdgcnlm" (agrees with blind reader 2, who has c where the v2 transcription has e); and "boocde" for the v2 "boode" (an extra c, new). Image variants only: the frozen v2 transcription is not changed, the letter groups are not tested on held-out text, and no key changes. His 56 of 57 number groups agree; the second digit of N10 is 57 or 59 on scan 583 and the copy on scan 617 supports 57, as above. His eleven number outputs with KEY_v2 equal `letters/1640/decryptions/decode_1640_firstpass.tsv`, and KEY_B_v1 applied to his seven letter groups gives the outputs he lists (rechecked here).
 
 ## Exposure (honest record)
 - The transcriber had KEY_v2 in context for 1640 and 1643; disclosed in each METHOD. The blind second readers (no key) agree on 56/57 and 85/86 groups.

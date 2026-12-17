@@ -1,0 +1,227 @@
+{
+ "schema_version": 1,
+ "target": "figaro1876jean",
+ "title": "Jean X. Z. in Le Figaro, 2 September 1876",
+ "documents": [
+  {
+   "id": "5615",
+   "shelfmark": "Le Figaro, Paris, 1876-09-02, personal notices, 18760902-Jean. Catalogue 5615.",
+   "year": 1876,
+   "date": "1876-09-02",
+   "country": "France",
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 40,
+    "distinct": 14,
+    "unit": "symbols",
+    "measured": true,
+    "file": "notices/5615/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1876/18760902-Jean.jpg",
+    "image_quality": "good",
+    "notes": "Didier Müller's crop of the Gallica scan, transcribed by the contributor (OpenAI Codex); compared with the crop in the maintainer review. Double brackets mark the seven cipher groups; the printed heading (Jean X. Z. rempla. acc. aigu par f grave par a.) is in clear."
+   },
+   "read": "read in part"
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Simple substitution of letters and digits, read with the table Müller's catalogue gives for the DIX PAUL notice of 7 Sep 1876: 15 of its 17 entries have a value, two are marked unknown there.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 14,
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept",
+  "diacritics": {
+   "used": false
+  },
+  "notes": "The 40 body signs use 14 distinct signs, 12 of which have a value in the table. The clear heading tells the reader to put f for the acute accent and a for the grave; no accent appears in the body."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "where": "Müller's index of 2 Sep 1876 lists the notice with no reading (seen 13 Dec 2026). Its sibling, DIX PAUL of 7 Sep 1876, has a published key and a partial reading credited to Vijay (v)."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Anxo (@jgs) submitted the key match and partial reading (issue #2058). The maintainer review (an AI agent) checked the transcription against both crops and decoded by hand and by replay. No human sign check is claimed.",
+  "models": [
+   "OpenAI Codex (GPT-6), research, crop review, Python checks, translation and drafting (contributor)",
+   "AI agent for the maintainers, review"
+  ],
+  "tools": [
+   "Python 3",
+   "docs/_replay.py"
+  ],
+  "first_date": "2026-12-12",
+  "last_date": "2026-12-13"
+ },
+ "solution": [
+  {
+   "date": "2026-12-12",
+   "kind": "transcription",
+   "what": "Transcribed the 40 body signs in seven groups from Müller's crop of 2 Sep 1876.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Compared the groups with the DIX PAUL crop of 7 Sep 1876 and Müller's table for it: Zaev and m46qz7cn of DIX against Zaev and m46qn here; DIX has vafu7n (soldat) where this notice has vafv 7n, differing in the fourth sign only.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Applied the 17-entry DIX PAUL table (z=V a=O e=U v=S 7=A q=I m=E n=T 4=C 6=R f=L c=N u=D). The first 11 signs read VOUS AI ECRIT with no exception; 38 of the 40 signs have a value (s and 5 have none).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Proposed M before sign 12, D for v at signs 17 and 22 (a printer's u/v slip; DIX has u there), G for s and Z for 5 so that the end reads SOIGNEZ-V[OUS], giving 'Vous ai écrit mercredi. Soldat a-t-il écrit? Soignez-vous.' G and Z are conjectural.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Maintainer review: compared both crops with the transcription and decoded by hand; replay (docs/_replay.py) gives 5 of 7 cipher groups as the key's output and two marked emendations, no unmarked difference. Calendar check: 2 Sep 1876 was a Saturday, so mercredi is 30 Aug. Müller's reading of DIX PAUL includes 'Soldat écrivant paraît rien savoir', in the same vein as the question here.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "literature search",
+   "what": "Müller's index of 2 Sep 1876 shows no reading of this notice; no other reading found in a quick web search by the reviewer and the contributor.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-13",
+   "verdict": "not applicable",
+   "notes": "40 signs; too short for the pairs test (docs/_validate.py)."
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Müller's DIX PAUL table (credited to Vijay, v) applied to a notice that shares 12 of its signs; the table gives 38 of the 40 signs; the rest is the contributor's proposal.",
+  "contribution": [
+   "transcription",
+   "decipherment with ambiguous key"
+  ],
+  "verification": [
+   "key confirms"
+  ],
+  "fraction_read": 0.714286,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "5 of 7 printed cipher groups in notices/5615/decryption.tsv are the key's output; two carry bracketed emendations (docs/_replay.py). By signs, 36 of 40 are the key's output unmarked.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "anxo-jgs",
+    "role": "solution",
+    "date": "2026-12-12",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2058",
+    "note": "Matched the DIX PAUL key to this notice, transcribed it and proposed the partial reading."
+   },
+   {
+    "who": "vijay",
+    "role": "key or decipherment used",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php",
+    "note": "Credited by Müller's index with the DIX PAUL table and reading of 7 Sep 1876."
+   },
+   {
+    "who": "didier-muller",
+    "role": "pointer",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php",
+    "note": "Cropped and indexed the Gallica facsimiles."
+   },
+   {
+    "who": "daniel-navarro-leiva",
+    "role": "transcription",
+    "source": "https://github.com/Dani-Navarr0/Ciphers/blob/7db9e9ec16bdc30110f2cb9e1fcc2b0c4000c996/Le%20Figaro%20Unsolved/Samedi%202.9.1876%20-%2018760902-Jean.md",
+    "note": "Published a transcription of the notice (listed as unsolved there)."
+   }
+  ],
+  "key_file": "key.tsv",
+  "key_evidence": "Müller's published table for the DIX PAUL notice of 7 Sep 1876 (credited to Vijay, v); 12 of its 15 valued signs recur here, the first 11 body signs read VOUS AI ECRIT, and DIX and Jean share the words vous and soldat.",
+  "texts": [
+   {
+    "doc": "5615",
+    "label": "5615 · 1876-09-02 · Jean X. Z.",
+    "state": "read in part",
+    "language": "fr",
+    "transcription": "notices/5615/transcription.txt",
+    "decryption": "notices/5615/decryption.tsv",
+    "reading": "notices/5615/reading.txt",
+    "translation": "notices/5615/english.txt",
+    "summary": "Short notice signed or headed Jean X. Z.: 'Vous ai écrit [mercredi]. [Soldat] a-t-il écrit? [Soignez-vous].' The opening in clear tells the reader to write f for the acute accent and a for the grave.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2058 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-13",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Transcription matches the crops (as checked in the review); key applied by hand and by replay.py: VOUS AI ECRIT exact, the rest needs four emendations and two signs the table does not give. Too short for the sentence check, so B."
+    },
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 7,
+    "holes": 2,
+    "read_share": 0.714286,
+    "note": "5 of 7 cipher groups are the key's output; the other two carry bracketed emendations. Counted as holes."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Signs s (position 36) and 5 (position 39) have no value in Müller's table; G and Z are conjecture.",
+    "blocker": "workable",
+    "detail": "Other notices in the DIX PAUL system, or an extended table, may supply them."
+   },
+   {
+    "item": "Initial M of MERCREDI is not printed; the T that would end ECRIT before the last group is not printed.",
+    "blocker": "needs-physical-access",
+    "detail": "The crop is cut from the Gallica scan; only another exemplar shows whether the print omits them."
+   },
+   {
+    "item": "v read as D at signs 17 and 22 (the table gives v=S, u=D; DIX has u in soldat).",
+    "blocker": "too-short",
+    "detail": "Forty signs cannot settle whether this is a printer's slip."
+   }
+  ]
+ }
+}

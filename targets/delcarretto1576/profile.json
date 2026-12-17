@@ -119,7 +119,8 @@
    "what": "Decrypt audit: key.tsv re-applied to transcription.txt and compared with reading.md. The 33 of 150 departing words were artefacts of the audit script (it applied the key sign by sign to the groups oPo/oP/oPo./oP., which key.tsv names 1, 2, 3; and it took the line labels for signs). With the documented tokenisation decryption.txt is reproduced word for word, the 149 certain words have the key's letters and the 33 others are all marked; no unmarked emendation. key_groups.tsv added (same values, groups written as in the transcription) and listed in outcome.key_file; after: 9 of 158, all at line labels; 0 of 148 with labels removed.",
    "result": "worked"
   },
-  {"date": "2026-11-18", "kind": "verification", "what": "Read share recounted over cipher words only, sure words only (README rule of PR #728), from the reading's own count: 149 of 182 (0.819); class read -> read in part.", "result": "partial"}
+  {"date": "2026-11-18", "kind": "verification", "what": "Read share recounted over cipher words only, sure words only (README rule of PR #728), from the reading's own count: 149 of 182 (0.819); class read -> read in part.", "result": "partial"},
+  {"date": "2026-12-14", "kind": "verification", "what": "Independent AI blind transcription and decode of L01-L11 from the Estense IIIF scan (minimumnz with Gemini 4 Neon, issue 2421): agrees in sense with reading.md; a longest-match replay of key_groups.tsv on transcription.txt gives the letters of decryption.txt on 16/16 lines (checked here, punctuation signs aside). The claim that nine probable words (meglio, far, nostro, apporti, difficulta, debito, per, procura, havranno) are read key-correct on the ink is not applied: no sign-level list, scan not opened here; counts unchanged. No person checked the scans.", "result": "partial", "technique": ["other"]}
  ],
  "outcome": {
   "class": "read in part",
@@ -135,7 +136,8 @@
   "fraction_read_source": "Cipher words only, sure words only (18 Nov 2026): 149 of 182 cipher words certain (block L01-L11 174, margin M1-M5 8; the reading's own count); 25 probable (one sign departing from the key, settled by the sense), 2 restored, 6 unresolved are holes. Before: 0.956 (certain + probable).",
   "verification": [
    "statistical test",
-   "historical consistency"
+   "historical consistency",
+   "independent verification"
   ],
   "validation": {
    "date": "2026-11-04",
@@ -156,7 +158,8 @@
     "role": "pointer",
     "note": "catalogue entry 2164 (Estense sweep, Nov 2026)",
     "date": "2026-11-04"
-   }
+   },
+   {"who": "minimumnz", "role": "verification", "note": "With Gemini 4 Neon (Medium), an AI: blind transcription and decode of L01-L11 from the Estense IIIF scan; the key replay reproduces the letters of decryption.txt on 16/16 lines. States that nine probable words are read correctly on the ink (unconfirmed: no sign-level list yet). No person checked the scans.", "date": "2026-12-14", "source": "https://github.com/dbourdeau/cyphersolver/issues/2421"}
   ],
   "gaps": [
    {

@@ -327,7 +327,7 @@
     "partial": false
    },
    "length": {
-    "tokens": 95,
+    "tokens": 94,
     "unit": "letters",
     "measured": false,
     "file": "transcription.txt"
@@ -425,6 +425,15 @@
    "kind": "verification",
    "what": "Read share recounted over cipher words only (README Conventions, 16 Nov 2026), holes by words, sure words only: the capitals of reading.md taken as the cipher words (273, single-letter words included), each word aligned with decryption.txt; a word is a hole where the reading brackets a repair or a guess (25) or repairs a letter the decryption gives otherwise without a bracket (15), the keys being rebuilt so the slip rule does not apply. 0.965 (number tokens giving the letter as typed) -> 0.853 (233 of 273 words); by the brackets alone 0.908. The one document goes read -> read in part, and the target with it. cipher_markup CAPS declared; v10_relabel.py gives 0.906 with it, because it cannot see the unbracketed repairs and skips one-letter words.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Issue #2379: cipher runs of seven telegrams compared with the transcription and key; 558 positions agree, no key value changes. 1.42.1 has 94 pairs, not 95: reproduced from transcription.txt (4+20+20+20+20+10) and profile length corrected. 1.33.1 clear words encuentranse and Salúdolo confirmed on the CEHM scan (crops, 15 Dec 2026, one AI reader) and applied to transcription.txt and decryption.txt; the overtyped 88? left unchanged (not decidable on the crop) (issue #2379, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader)",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -451,6 +460,13 @@
     "role": "solution",
     "note": "keys, transcription and reading of ten CDLXXX telegrams; issue #321; repository prabal-rje/branicki-1757, CC BY 4.0",
     "date": "2026-11-07"
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "note": "with Gemini (transcription) and OpenAI Codex (image check) as AI tools under his direction, all model work internal; he reports having reviewed the check: cipher runs of seven telegrams (1.24.1, 1.29.1, 1.32.1, 1.33.1, 1.39.1, 1.40.1, 1.42.1) compared with the transcription and key: 94 pairs on 1.42.1 (the profile had 95), Ya encuentranse and Salúdolo on 1.33.1; no key values changed",
+    "date": "2026-12-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2379"
    }
   ],
   "gaps": [

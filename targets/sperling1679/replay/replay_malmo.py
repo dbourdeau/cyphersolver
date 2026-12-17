@@ -3,7 +3,9 @@ the three Sperling systems. The same file sits in targets/sperling1677, sperling
 the folder it is in.
 
 1. Re-decodes every cipher line of the contributor's line-by-line transcription (the `CT:` lines of his system file in
-   contributor_kvant/) with his key (malmo_all4_keys.json) and compares the result with his `PT:` line.
+   contributor_kvant/) with his key (malmo_all4_keys.json), overlaying the image-checked transcription and reading fixes
+   in transcription_fixes_image_only.tsv when that file is present (contributor_kvant/ itself is left untouched), and
+   compares the result with his `PT:` line. A line changed by an overlay is not compared with his PT line.
 2. Counts each document by the read bar: words of his coherent reading that stand for cipher (his [bracketed] clear text
    left out), holes = words he marks ({+x} a letter supplied for a slip, [?x] a guess, [code] unread) plus words where his
    reading departs from the mechanical decode without a mark (found by aligning the two letter strings). Departures judged
@@ -14,7 +16,7 @@ the folder it is in.
 
 Run from the repository root: python -I targets/<folder>/replay/replay_malmo.py
 """
-import re, json, difflib, pathlib, collections
+import re, json, difflib, pathlib, collections, csv
 
 HERE = pathlib.Path(__file__).resolve().parent.parent
 FOLDER = HERE.name
@@ -30,6 +32,18 @@ else:
     key = dict(K['system3_sperling_syllabary'])
 val = lambda v: v['val'] if isinstance(v, dict) else v
 NOM = r'Eders Kongl\. Maj:t[sz]?|Guarnizonen|Flottan|Landskrona|Christianstad'
+
+# Image-checked overlays (contributor_kvant/ deposit left untouched)
+ct_fixes = collections.defaultdict(list)
+rd_fixes = collections.defaultdict(list)
+fa_path = HERE / 'transcription_fixes_image_only.tsv'
+if fa_path.exists():
+    with open(fa_path, encoding='utf-8') as f:
+        for row in csv.DictReader(f, delimiter='\t'):
+            if row['old_ct'] != row['new_ct']:
+                ct_fixes[(row['doc_id'], row['folio'], row['line'])].append((row['old_ct'], row['new_ct']))
+            if row['old_reading'] != row['new_reading']:
+                rd_fixes[row['doc_id']].append((row['old_reading'], row['new_reading']))
 
 # departures from the decode that are not holes (judged by reading the two strings side by side, 9 Dec 2026)
 NOT_HOLES = {
@@ -53,7 +67,7 @@ def norm(s):
 
 docs, cur, mism, unkeyed = collections.OrderedDict(), None, 0, collections.Counter()
 lines = open(C / SYS[1], encoding='utf-8').read().split('\n')
-last = None
+last, last_overlaid = None, False
 for i, l in enumerate(lines):
     m = re.match(r'## Document \d+: Target #(\d+)', l)
     if m:
@@ -61,10 +75,20 @@ for i, l in enumerate(lines):
     if cur and 'Word count' in l and not docs[cur]['claim']:
         docs[cur]['claim'] = re.sub(r'[*`]', '', l.split(':', 1)[1]).strip()
     if cur and l.startswith('### Coherent Reading'):
-        docs[cur]['rd'] = lines[i + 1]
+        rd = lines[i + 1]
+        for old_r, new_r in rd_fixes.get(cur, []):
+            assert old_r in rd, f'File A reading fix not found in #{cur}: {old_r!r}'
+            rd = rd.replace(old_r, new_r, 1)
+        docs[cur]['rd'] = rd
     m = re.match(r'(\S+) (L\d+) \| CT: `(.*)`', l)
     if m:
-        toks = [t for t in re.split(r'[\s.]+', re.sub(r'\[[^\]]*\]', ' ', m.group(3))) if t]
+        folio, lineno, ct_str = m.group(1), m.group(2), m.group(3)
+        toks = [t for t in re.split(r'[\s.]+', re.sub(r'\[[^\]]*\]', ' ', ct_str)) if t]
+        last_overlaid = False
+        for old_c, new_c in ct_fixes.get((cur, folio, lineno), []):
+            idx = len(toks) - 1 - toks[::-1].index(old_c)
+            toks[idx] = new_c
+            last_overlaid = True
         out = []
         for t in toks:
             docs[cur]['tokens'] += 1
@@ -80,12 +104,15 @@ for i, l in enumerate(lines):
         p = re.sub(r'\[PLAIN:[^\]]*\]|\[SYM:[^\]]*\]|\[CUT:[^\]]*\]', '', m.group(3))
         p = re.sub(r'\[(' + NOM + r')\]', '#', p).replace('[och]', 'och')
         p = re.sub(r'\{[A-Z]\}|·', '', p).replace(' ', '')
-        if norm(p) != norm(last):
+        if not last_overlaid and norm(p) != norm(last):
             mism += 1; print('  decode differs:', cur, m.group(1), m.group(2), p, '|', last)
-        docs[cur]['pt'] += p
+        docs[cur]['pt'] += (last if last_overlaid else p)
 print(f'{FOLDER}: system {SYS[0]}, {sum(d["tokens"] for d in docs.values())} cipher tokens in {len(docs)} documents; '
-      f'lines whose decode differs from his PT line: {mism}; tokens with no key value (nulls, stray letters, unread codes): '
+      f'lines whose decode differs from his PT line (unoverlaid): {mism}; tokens with no key value (nulls, stray letters, unread codes): '
       f'{sum(unkeyed.values())} {dict(unkeyed)}')
+if fa_path.exists():
+    print(f'  overlays applied: {sum(len(v) for v in ct_fixes.values())} transcription fixes, {sum(len(v) for v in rd_fixes.values())} reading fixes '
+          f'(transcription_fixes_image_only.tsv)')
 
 tot_w = tot_h = 0
 for d, v in docs.items():

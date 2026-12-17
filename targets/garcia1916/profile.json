@@ -1,0 +1,185 @@
+{
+ "schema_version": 1,
+ "target": "garcia1916",
+ "title": "Andrés G. García (El Paso) to Cándido Aguilar, May 1916: consular telegram no. 15 (catalogue 5756)",
+ "documents": [
+  {
+   "id": "5756",
+   "read": "read",
+   "shelfmark": "FAPECFT, Fondo Álvaro Obregón, inv. 78, f. 38",
+   "date": "1916-05",
+   "year": 1916,
+   "country": "Mexico",
+   "route": "Andrés G. García (consulate, El Paso) → Cándido Aguilar, Secretary of Foreign Relations",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No matching clear decipherment used."
+   },
+   "length": {
+    "tokens": 63,
+    "distinct": 17,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_5756.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/504/download#page=38",
+    "notes": "Transcribed from the UNM facsimile with AI tools under akmathes's direction (PR #1893); the other passes are in witnesses/5756.md. No person has compared it with the scan; not reopened in the integration of 17 Dec 2026.",
+    "image_quality": "fair"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Reciprocal letter substitution (t for itself), letter groups between clear words.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 17,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "not found",
+   "used": false,
+   "where": "No reading of this telegram in the GitHub submissions #1845, #1854, #1857, #1861, #1883 and #1902 (review of #1893, 11 Dec 2026). Fabela's Documentos históricos and Narváez (2019) not seen by the contributor or the reviewers."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Allen Matheson (akmathes) directed the work and filed issue #1885 and PR #1893; Claude and ChatGPT/Codex produced and checked it under his direction. No human image-to-text audit is recorded.",
+  "tools": [
+   "replay.py (PR #1893)",
+   "counts.py",
+   "docs/_replay.py",
+   "docs/_check_profile.py"
+  ],
+  "models": [
+   "Anthropic Claude",
+   "OpenAI ChatGPT/Codex"
+  ],
+  "first_date": "2026-12-10",
+  "last_date": "2026-12-17"
+ },
+ "solution": [
+  {
+   "date": "2026-12-10",
+   "kind": "transcription",
+   "what": "akmathes: transcribed the 63 cipher letters of UNM 504 p. 38 with AI tools; an independent facsimile pass agrees.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "akmathes: substitution fit with reciprocal closure on the first 31 letters; the pairs cover the last 32, which read 'provisiones y artillería grueso calibre' with no new pair (-4.990 log10/5-gram; best of 1,000 shuffles -6.291; plant 63/63; an unrestricted solver made one V error).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "what": "akmathes: reading and translation; all nine cipher words read.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "what": "Split from PR #1893 (head 93691b94c) into this folder, one key per folder: 5756. Files copied byte for byte (SHA256SUMS.txt); replay.py --check and docs/_replay.py --check reproduce every literal with every difference marked; counts.py recounts the readings.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "what": "Reading review of 5756 by an AI agent for the maintainers: each reading and translation read as sentences and graded B (coherent, raw literal normalised); scans not opened.",
+   "result": "worked"
+  },
+  {"date": "2026-12-17", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 63 tokens, 17 types, es-modern order 4: reading -2.104 per letter; Verdict: too short.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-17", "model": "es-modern", "file": "validation.tsv", "tokens": 63, "types": 17, "tokens_per_type": 3.71, "score": -2.104, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -2.104; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
+  "class": "read",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "akmathes fitted the reciprocal key on the first 31 cipher letters of 5756; reciprocal closure then read the last 32 unchanged.",
+  "key_evidence": "Within the one text: the held-out last 32 letters read as Spanish with no new pair; no second text in this key is known.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": ["matched control"],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading_5756.md cipher spans: 9 of 9 cipher words (counts.py).",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "akmathes",
+    "role": "solution",
+    "date": "2026-12-11",
+    "note": "Recovered the key from the ciphertext, transcribed, decoded, read and translated 5756 (with AI tools).",
+    "covers": "5756",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1893"
+   }
+  ],
+  "key_file": "keys/garcia.json",
+  "texts": [
+   {
+    "doc": "5756",
+    "label": "5756 · Andrés G. García → Cándido Aguilar · 1916-05 (day unclear)",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_5756.txt",
+    "decryption": "decryption_5756.txt",
+    "reading": "reading_5756.md",
+    "translation": "translation_5756.md",
+    "cipher_markup": "⟦⟧",
+    "summary": "Reports that fifty trucks carrying supplies and heavy artillery passed through Columbus.",
+    "note": "All nine cipher words are mechanically recoverable after word division and accenting. The source signature gives Andrés G. García and the day field is blank. Counted by counts.py.",
+    "cipher_words": 9,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1893 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-17",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read as Spanish: 'Columbus', 'cincuenta camiones con provisiones y artillería grueso calibre'; every letter is the key's output. Raw grouped literal normalised in the reading. Scan not opened by the reviewer."
+    }
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the pairs of the key that do not occur in the 63 letters",
+    "blocker": "too-short",
+    "detail": "only another telegram in this key could supply them"
+   }
+  ]
+ }
+}

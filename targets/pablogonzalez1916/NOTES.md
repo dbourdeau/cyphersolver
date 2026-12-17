@@ -69,3 +69,9 @@ The control scripts need NumPy and the three Project Gutenberg files listed in [
 ## Credit and AI disclosure
 
 Readings, translations and transcriptions by Craig Vander Galien, made with AI tools under his direction: OpenAI Codex (sign transcription, key fitting, readings and translations), Anthropic Claude (checks against the images, the regrouping by key, the hole counts). Responsibility for the readings rests with Craig Vander Galien.
+
+## Write-up notes (11 Dec 2026)
+
+- Images: the University of New Mexico rights record (item 504) gives the scans as CC BY-NC-ND 4.0, rights held by FAPECFT. That licence does not allow adapted copies, so the page publishes no crop and links the scans (decision of the write-up, 11 Dec 2026; the coordinator may decide otherwise).
+- Cross-check with a second table: Obregón's wire to Millán of 8 May (5762, in millan1916, table ZFLH) reports González's complaint that Topilejo and other places are still ungarrisoned and asks for them to be garrisoned against an enemy attack on the rear. 5755 (table JKGM) says the same: Topilejo, enemigo, retaguardia. This is agreement of content only, not a statistical test, and both readings are by the same team. It does not change the reading verdict (not established) or the label (read in part).
+- The decipher-reveal shows the whole cipher run of 5757 (69 signs).

@@ -17,7 +17,7 @@ their PARES number**, sorts them under four ciphers, and shows a reconstructed k
 | Figueroa-Philip Cipher (1543), vowel indicators | 1376,16-17 | reconstructed by Tomokiyo on this very letter, from the plaintext of the letter of 17 Nov 1543 (PARES 3561997) (`CharlesV1543.jpg`) |
 | Imperial Cipher of 1544-1554, two series of syllables with vowel indicators | 1379,14-18; 1380,7-8; 1382,23; 1383,20-22; 1383,242; 1383,265-266; 1383,296; 1383,308-311; 1383,312; 1383,351-353; 1383,364 | reconstructed (Meister 1906; Bertomeu Masiá 2009; reorganised by Tomokiyo; `CharlesV2.jpg`, `CharlesV3.gif`) |
 | Doria-Figueroa-Philip Cipher (1548), vowel indicators with heavy superscripts | 1380,9; 1380,10-11; 1380,37-38 | reconstructed from deciphered letters, two of them these items (`CharlesV1548.jpg`) |
-| not in Tomokiyo's lists | 1386,1; 1386,92 (1557) | Tomokiyo says Figueroa wrote to the regent Juana in the Imperial Cipher of 1555 (Meister pp. 218-219, 283-284) and in Cg.1 of 1556 (his `spanish3.htm`); neither tested |
+| Cg.1 of 1556 and the cipher of 1577 (`spanish3.htm`) | 1386,1; 1386,92 (1557, but see the correction below) | `spanish3.htm` lists 1386,92 (PARES 3568297, with the duplicate 3568418) as Figueroa to the regent Juana, 26 March 1557, the example letter of Cg.1; 1386,1 is not a Figueroa letter of 1557 but Idiaquez and Gonzalez de Mendoza to Philip II of 15 March 1577 (PARES gives 1557; the manuscript says 1577), deciphered by Carlos Köpte on `spanish3Idiaquez.htm`; neither tested here |
 
 The item-by-item table, with Tomokiyo's dates and his notes ("undeciphered", "duplicate", "used in
 reconstruction"), is `prior_art.tsv`.
@@ -57,6 +57,25 @@ That check has since been made (next section).
   here; they show the published keys do give Spanish on these letters, and they are prior work to credit and to
   compare against once the images are in hand.
 
+## Corrections and a held bundle from issue #2194 (15 Dec 2026)
+
+shimakaze-maker (issue #2194, 13-14 Dec 2026, working with Codex) made two corrections, both checked against Tomokiyo's
+pages on 15 Dec: the earlier statement here that 1386,1 and 1386,92 are "not in Tomokiyo's lists" and "cipher not
+identified" was wrong (see the table and the last item of the open points). Catalogue 744 is corrected the same way.
+
+The same issue reports readings: 6 September 1534 (AGS EST,LEG,1367,149-150, PARES 3665816) at 1,102 of 1,130 cipher
+words (4,540 of 4,760 signs), 2 July 1534 39/45, 20 August 1536 292/311, the postscript of 20 November 1543
+(EST,LEG,1376,16-17, PARES 3562080, images 03-04, clear witness on image 05) 131/139, 28 May 1553 102/170 and 26 March
+1557 252/293, from a bundle of 135 files (`catalogue-744-v3.zip`, SHA-256 e4cb1fce9cc162de5f88093412e3d6d580cdf82a9e7345a99edad5ebfe1cbaff).
+**Held, not taken:** the bundle has not been downloaded (nobody has agreed to download it), no transcription, key table or
+script has been seen, and the counts are the contributor's own "strictly read" words from a Codex pass ("the word counts are
+not independently verified"; the 1543 postscript and one other document are a collation against contemporary decipherment
+copies, not a first decipherment). None of these counts enters the profile, the read shares or the table above. The
+bundle would go under `targets/figueroa1534/shimakaze/` and be replayed against the key tables here, with the
+contamination note that the clear sibling copy of 1543 is on the same record. Asked of the contributor (15 Dec): which of the
+135 files hold the sign-by-sign transcription and the key table for 6 September 1534, and how many words rest on the key
+as published by Tomokiyo against words fitted.
+
 ## Prior-art search (11 Nov 2026)
 
 - Tomokiyo, `spanish2.htm` and `spanish2A.htm` (the 1529 Figueroa-Charles V cipher, EST,LEG,1362): above.
@@ -90,7 +109,7 @@ family too; whether they should join that folder when read is left open (this fo
   be lifted for the other records, not tried for them.
 - **Tomokiyo's five key images not transcribed.** No blocker since 11 Nov 2026 (they download with a browser user
   agent and referer, see the integration check); not done because no ciphertext is in hand to test them on.
-- **1386,1 and 1386,92 (1557): cipher not identified.** Candidates named above, untested.
+- **1386,1 and 1386,92: identified on 15 Dec 2026** (correction by shimakaze-maker, issue #2194; both checked on Tomokiyo's pages the same day). 1386,92 is the Cg.1 letter of Figueroa to Juana of 26 March 1557 (`spanish3.htm`); 1386,1 is dated 15 March 1577, not 1557, and is the letter of Juan de Idiaquez and Pedro Gonzalez de Mendoza to Philip II in the cipher whose key Tomokiyo gives with Carlos Köpte's transcription and decipherment (`spanish3Idiaquez.htm`; the key is said there to be the same as for the letter before it). Neither is tested here, and 1386,1 is not a Figueroa letter.
 
 ## Escalation
 

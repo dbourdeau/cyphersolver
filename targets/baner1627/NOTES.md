@@ -66,6 +66,7 @@ literature not searched here.
 ## Transcription doubts
 
 - P3 L5 second group (after 34, *u?fordrde*) - read: unread; checked: image, decode, his crops; on R0000623_00357 at full size (4930 px, 9 Dec 2026) "skola wara 34," is followed only by a stroke at the edge of the gutter; counted as a hole.
+- P3 L5 first group (*hop*) - read: 46 (p); checked: image, decode, ajbeling's AI readers (issue #1924): 45, 46 (full size) and 48 for the second digit, the hooked top and closed lower loop read as this hand's 6; only 46 is in the key and the clear letter (353) has "en hop"; kept as 46, read.
 - P7 L18 third group (*va?or*) - read: 3? (he takes it for 36, r, from the parallel); checked: image, decode, his crops; at full size "100, 116, 3" with the second figure lost in the gutter; counted as a hole.
 - P6 L15 last group (*fr|i*) - read: 78 (r); checked: image, decode, his two readers (7? / 76), the parallel *frij*; at full size "91, 7" with the second figure clipped at the gutter; 78 = r is attested in *utforda*.
 - P1 L0 last group (*stadsen*) - read: 56 (n); checked: image, decode, his wider crop, the parallel *Stadzens*; at full size "96, 5" with the second figure clipped at the gutter.

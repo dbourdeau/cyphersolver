@@ -173,6 +173,40 @@
     "from": "Ciudad Juarez",
     "to": "Mexico City"
    }
+  },
+  {
+   "id": "fhfm-8502",
+   "read": "not read",
+   "shelfmark": "Fondo Histórico Francisco I. Madero (FHFM), folio 8502; four groups printed in Narváez 2011, p. 28 n. 4 (catalogue 4443)",
+   "date": "9 July 1911",
+   "year": 1911,
+   "country": "Mexico",
+   "route": "Francisco Vázquez Gómez (Mexico City) -> Francisco I. Madero",
+   "language": "Spanish",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment: Narváez 2011 prints four groups 'por ejemplo' from a longer cryptogram and no decipherment; the catalogue lists none. The full letter is not online.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 20,
+    "unit": "letters",
+    "measured": true,
+    "file": "williams_4443/transcription.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "Roberto Narváez, 'La criptografía maderista en la Revolución Mexicana (1910-1911)', Documenta & Instrumenta 9 (2011), p. 28 and n. 4 (https://revistas.ucm.es/index.php/DOCU/es/article/download/38056/36817/43528); the four groups as quoted in issue #2530 and compared with the article's text layer in the PR review.",
+    "image_quality": "no images",
+    "notes": "Four groups quoted as examples; BTFCO opens on a column letter, so it does not follow NKBCB directly. The FHFM original was not seen."
+   },
+   "places": {
+    "from": "Mexico City",
+    "to": "Mexico"
+   }
   }
  ],
  "system": {
@@ -212,10 +246,12 @@
   "models": [
    "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout (transcription, validation of the card, readings, write-up)",
    "Claude Fable 5.2 (Anthropic), one API run (pointed out the joined groups of 1561.7-13)",
-   "Claude Opus 5.5 (Anthropic) in Claude Code, run by Daniel Jalkut (1695.1-2 and 1695.2-2, PR #831)"
+   "Claude Opus 5.5 (Anthropic) in Claude Code, run by Daniel Jalkut (1695.1-2 and 1695.2-2, PR #831)",
+   "Google Gemini and Claude (William L. L. Williams V, issue #2530), the match of the card to the printed groups of 4443",
+   "PR review of #2530 by an AI agent for the maintainers (17 Dec 2026)"
   ],
   "first_date": "2026-11-11",
-  "last_date": "2026-12-09"
+  "last_date": "2026-12-17"
  },
  "solution": [
   {
@@ -322,6 +358,24 @@
     "key matching"
    ],
    "result": "partial"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Clave G.A. (key.tsv) applied to the wire of 19 April 1911 in CMXV.16.1561.12-13 from the groups Craig Vander Galien gives: IEGBT AZLWF COGLP YTLWO = armisticit (memoir: armisticio, one letter off), PNIBK FIEMS = de paz, GOWBT HZOCQ = trato (memoir: tratos); reproduced by hand; sender's version in Vazquez Gomez, Memorias politicas 1909-1913; the rest of the wire not transcribed, not counted (issue #2215, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "PR review of #2530 (AI agent, for the maintainers): the contributor's snippet run against key.tsv: GATHI NKBCB = m a d e r and BTFCO ZBGQT = ? s t r o ? (9 of 9 complete pairs; chance about 5e-4 per five pairs); sheet v19 on the same groups gives question marks only, as Narváez (p. 28) says the system was not the one of the Sirión Sarabia letter. Filed as decoded, not read, outside the count.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -385,6 +439,27 @@
     "note": "BNDM 7105 (catalogue 7105): two transcriptions from the UNAM images, the Clave G.A. card applied, partial decoding (3 of 6 cipher words), with AI agents; PR #1654",
     "date": "2026-12-09",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1654"
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: applied the Clave G.A. card to the wire CMXV.16.1561.12-13 and compared it with the sender's memoir text (armisticit, de paz, trato); no solve credit asked",
+    "date": "2026-12-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2215"
+   },
+   {
+    "who": "williamsv",
+    "role": "identification",
+    "date": "2026-12-16",
+    "note": "Matched the Clave G.A. card of this target to the four groups Narváez 2011 prints from the Vázquez Gómez letter of 9 Jul 1911 (catalogue 4443): mader and ?stro?; worked with Google Gemini (found the match) and Claude (checked the card and the printed groups) as disclosed; no reading claimed.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2530"
+   },
+   {
+    "who": "narvaez",
+    "role": "pointer",
+    "date": "2011-01-01",
+    "note": "Printed the four groups of the 9 Jul 1911 letter (Documenta & Instrumenta 9 (2011), p. 28 n. 4) and noted that the system differs from the Sirión Sarabia letter of 8 Oct 1911.",
+    "source": "https://revistas.ucm.es/index.php/DOCU/es/article/download/38056/36817/43528"
    }
   ],
   "gaps": [
@@ -422,6 +497,11 @@
     "item": "BNDM 7105: the letters KM after acepta and the stray G and B in ca?bre?ra",
     "blocker": "needs-physical-access",
     "detail": "two independent transcriptions agree on the letters, so they stand in the typed received copy; only the sender's form would show whether the slip is the sender's or the telegraphist's (as for 1432.1-4); the UNAM image was not opened at the review (proxy)"
+   },
+   {
+    "item": "FHFM folio 8502 (catalogue 4443): the rest of the letter of 9 Jul 1911",
+    "blocker": "needs-physical-access",
+    "detail": "only four groups are printed by Narváez 2011; the Fondo Histórico Francisco I. Madero originals are not online"
    }
   ],
   "notes": "Two telegrams read with the archive's Clave G.A. card; the card was validated beforehand on period decipherments of eight sibling telegrams (A = 0.866, passed). By the README rule (words) 39 of 41 = 95.1% over both, but 1432.1-4 alone is 18 of 20 = 90% (two words repaired by the sense), so the target is read in part; 1561.7-13 is read in full. The card's transcription is the contributor's, checked by no second reader. The three telegrams in the turning grille are on nuevaclave1911, a different cipher with its own page. Added 21 Nov 2026 from PR #831 (Daniel Jalkut): 1695.1-2 of 5 May 1911, read from the decipherment of the time (2 of 2 cipher words), and 1695.2-2, decoded, not read; neither is in the 39 of 41.",
@@ -521,6 +601,19 @@
     "state": "decoded, not read",
     "summary": "Madero at Ciudad Juárez to Vázquez Gómez in Mexico City: someone does not accept, perhaps Cabrera, for the sub-secretariat; wait for Madero's arrival, and wait likewise for the sub-secretariat of Fomento. 3 sure of 6 cipher words; the first span does not yet build a sentence.",
     "note": "Moved here from targets/madero1911 in the round-32 review (the contributor's sheet v12 is this card). Not compared with the image at the review."
+   },
+   {
+    "doc": [
+     "fhfm-8502"
+    ],
+    "label": "Vázquez Gómez to Madero, Mexico City, 9 Jul 1911 (FHFM folio 8502): four groups printed by Narváez 2011",
+    "transcription": "williams_4443/transcription.txt",
+    "decryption": "williams_4443/decryption.txt",
+    "reading": "williams_4443/reading.md",
+    "language": "es",
+    "state": "decoded, not read",
+    "summary": "Four groups decode with the Clave G.A. card to mader[?] and [?]stro[?] (9 of 9 complete pairs): the letter is in the Clave G.A. card ('Dr. V.G.'), 'mader' is almost certainly Madero's name. No sentence; not counted as read.",
+    "note": "The pairs run across GATHI and NKBCB. The full letter (FHFM folio 8502) is not online."
    }
   ],
   "parts": [
@@ -551,6 +644,13 @@
     "method": "read with known key",
     "extent": "none",
     "basis": "the Clave G.A. card gives subsecretaria fomento and acepta ?? o ca?bre?ra (3 sure of 6 cipher words); Brice Dudout, PR #1654"
+   },
+   {
+    "label": "FHFM folio 8502 = catalogue 4443 (9 Jul 1911): decoded, not read",
+    "records": "fhfm-8502",
+    "method": "read after matching with key from external sources",
+    "extent": "none",
+    "basis": "the Clave G.A. card of this target matched to four printed groups: mader and ?stro? (9 of 9 pairs; question marks only with the sheet v19); William L. L. Williams V, issue #2530"
    }
   ]
  }

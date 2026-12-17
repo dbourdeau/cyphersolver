@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "target": "jessze1900",
+  "title": "A Hungarian verse postcard to Mariska Jessze, Inaszó, circa 1900 (catalogue 5503)",
+  "documents": [
+    {
+      "id": "5503",
+      "shelfmark": "Tobias Schrödel collection, HCPortal 917 (cpc_--__Kop_HU__)",
+      "date": "Undated, circa 1900 (catalogue estimate)",
+      "year": 1900,
+      "country": "Hungary",
+      "language": "Hungarian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 202,
+        "distinct": 28,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://api.hcportal.eu/media/2811/cpc_--__Kop_HU___pic.jpg",
+        "image_quality": "good",
+        "notes": "Count the signs with --drop-first. Line labels and separators are excluded."
+      },
+      "read": "read"
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "A letter substitution with digits, drawn signs, H and h unchanged and raised marks for vowel length.",
+    "symbol_kind": "symbols",
+    "distinct_symbols": 28,
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "not applicable",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "See PRIOR_ART.md. DECODE was not checked. 12 October 2026. Tried Kedves and flagged virág and hófehér as possible fragments without accepting a connected reading.",
+      "found": "after reading",
+      "used": false
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "OpenAI GPT-6.3 Astra transcribed the card and reconstructed the key. Anthropic Claude Opus 5.5 checked the signs and challenged the reading. OpenAI Codex prepared and tested this submission. No human sign check is claimed.",
+    "models": [
+      "OpenAI GPT-6.3 Astra",
+      "Anthropic Claude Opus 5.5",
+      "OpenAI Codex"
+    ]
+  },
+  "solution": [
+    {
+      "kind": "transcription",
+      "what": "Copied all five rows, noticing a possible Hungarian greeting. The sign before gy was unclear.",
+      "result": "worked"
+    },
+    {
+      "kind": "solver",
+      "what": "The greeting and repeated flower refrain supplied a Hungarian sign table from the first three rows. A separate unseeded language fit recovered the same base letters. The last two rows continue the verse and give the closing.",
+      "result": "worked",
+      "technique": [
+        "crib testing",
+        "repeat/pattern analysis",
+        "simulated annealing"
+      ]
+    },
+    {
+      "kind": "reading",
+      "what": "The first table gave ?gy. Comparison of both copies with the photograph identifies a blotted 4 and the accent in leszál. An extra l is editorial.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 202 tokens, 28 types, hu-modern order 4: reading -2.086 per letter; random keys -6.065 (z 11.4); key annealed onto shuffled ciphertext best -3.659 (mean -3.816, z 16.9); annealer on the real text -2.637. Verdict: pass.",
+      "result": "worked"
+    },
+    {"date": "2026-12-14", "kind": "verification", "what": "Second-reader blind transcription of L3, L4 and the start of L5 and decode with the published key (Brice Dudout, a maintainer, with Claude Opus 5.5 drafting, issue 2341): all key values agree; its remarks were already in the transcription doubts; leszal accent not checked. Image not re-opened here.", "result": "worked", "technique": ["other"]}
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-12",
+      "model": "hu-modern",
+      "file": "validation.tsv",
+      "tokens": 202,
+      "types": 28,
+      "tokens_per_type": 7.21,
+      "score": -2.086,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -6.065,
+          "sd": 0.35,
+          "max": -4.72,
+          "z": 11.4,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.816,
+          "sd": 0.102,
+          "max": -3.659,
+          "z": 16.9,
+          "p": 0.1429
+        }
+      },
+      "power": -2.637,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -2.086; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.637"
+    },
+    "class": "read",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "The greeting and repeated flower refrain supplied a Hungarian sign table from the first three rows. A separate unseeded language fit recovered the same base letters. The last two rows continue the verse and give the closing.",
+    "key": "recovered",
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "note": "Key and reading with AI assistance."
+      },
+      {
+        "who": "pavuk",
+        "role": "pointer",
+        "note": "12 October 2026. Tried Kedves and flagged virág and hófehér as possible fragments without accepting a connected reading.",
+        "source": "https://github.com/JOPPA5/hcsolve/blob/48e850e25723f701fed87fd7fec1f8c95861aee6/ciphers/hcp-917/NOTES.md"
+      },
+      {"who": "dudout", "role": "verification", "date": "2026-12-14", "source": "https://github.com/dbourdeau/cyphersolver/issues/2341", "note": "Blind transcription of L3, L4 and the start of L5 and decode with the published key (Claude Opus 5.5 drafting for Brice Dudout); all agree; the leszal accent not checked."}
+    ],
+    "key_file": "key.json",
+    "gaps": [
+      {
+        "item": "leszá[l]l in row 2",
+        "blocker": "too-short",
+        "detail": "The card has only one final l. No second occurrence or parallel text establishes whether the spelling was deliberate or a slip."
+      },
+      {
+        "item": "Clear initials below the frame",
+        "blocker": "illegible",
+        "detail": "The two flourishes are too small for a secure attribution. They are outside the cipher count."
+      }
+    ],
+    "fraction_read": 0.9722222222222222,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "Words in the quoted cipher message in reading.md. Each word with a bracket counts as one hole. Clear writing is excluded.",
+    "texts": [
+      {
+        "doc": "5503",
+        "label": "A Hungarian verse postcard to Mariska Jessze, Inaszó, circa 1900 (catalogue 5503)",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "language": "hu",
+        "state": "read",
+        "summary": "The writer dreams of snow-white flowers falling from trees, each petal bearing Mariska’s face, and signs off as a bold thinker.",
+        "read_share": 0.9722222222222222,
+        "cipher_words": 36,
+        "holes": 1,
+        "translation": "translation.md",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2041 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-13",
+          "note": "Source image hash matches the transcription header; replay.py (202 signs, 35 of 36 words) and docs/_replay.py --check reproduce; docs/_validate.py passes (random-key z 11.4). The refrain 'hofeher viragok' repeats identically in the cipher and in the image. Natural Hungarian verse, 97% of words read. Limits: the shuffled-refit null has n=6 only, and DECODE was not checked (login needed)."
+        }
+      }
+    ]
+  }
+}

@@ -13,15 +13,24 @@ initial of « naviles » (chosen twice as a q-like descender shape, not consiste
 « Thomas » (the h was chosen twice as z), « de Conty », « Icy », « …lier », « dessein / dernier » (see NOTES.md).
 Most other `?` are at the gutter fold (line starts of p. 285, line ends of p. 286) and are not visible on the Gallica
 images either.
+14 Dec 2026 (williamsv: William L. L. Williams V, with Google Gemini and Claude): five more holes filled from the period
+interlinear on Gallica IIIF v3 view 149 (f149), each confirmed by a blind check (sheet CL, reader 1, hidden controls 3/3;
+answer key hashed before the answers): « S.t » and « dongnon » (p. 286 l. 1), « aussitost » (l. 7), « de Conty » (l. 8),
+« Icy » (l. 11). Two other candidates failed the blind check and stay unread: « pour les » (read « leur ») and « de l'ar- »
+(read « las »). The gloss over p. 286 l. 1 reads « au du dongnon » (the comte du Daugnon); Lasry's « duc » is kept.
 -->
 
-# Clairambault 460, pp. 285–287 — Lasry's reading with three changes from blind plates 138 and 143
+# Clairambault 460, pp. 285–287 — Lasry's reading with changes from blind plates 138 and 143 and blind sheet CL
 
 | place | Lasry | here | basis |
 |---|---|---|---|
 | p. 285, line 1 | `? pour Don Louis de Haro` | `…dre? pour Don Louis de Haro` | plates 138 (e) + 143 (r): word end of a word that runs into the fold; probable only |
 | p. 285, lines 2–3 | `espace de te- / ? sans pouvoir` | `espace de temps / sans pouvoir` | plate 138: t and m confirmed; the word is whole at the end of line 2, the hole is filled; sure |
 | p. 287, line 1 | `Roquemis qui` | `Roquebia? qui` | plate 138: e, b, a confirmed (a also on plate 137, which failed its controls and is not counted); the sign Lasry read as m is a b; name not attested in print as of 29 Nov 2026, so probable |
+| p. 286, line 1 | `? Thomas au duc ?` | `S.t Thomas au duc dongnon` | sheet CL (14 Dec 2026): gloss « S.t » and « dongnon » chosen blind; sure |
+| p. 286, line 7 | `aussi ?` | `aussitost` | sheet CL: the gloss is one word, « aussitost », with a filler stroke after it; sure |
+| p. 286, line 8 | `au Prince ?` | `au Prince de Conty` | sheet CL: gloss « de Conty » chosen blind; sure |
+| p. 286, line 11 | `? pour le moins` | `Icy pour le moins` | sheet CL: gloss « Jcy » (Icy) chosen blind; sure |
 
 # Clairambault460 — pp285–287
 
@@ -73,7 +82,7 @@ images either.
 
 ## p286
 
-**Londre,** 19 **aoust. ? Thomas au duc ?**
+**Londre,** 19 **aoust. S.t Thomas au duc dongnon**
 
 **Les nouvelles courent icy que l'armée navalle ?**
 
@@ -85,17 +94,17 @@ images either.
 
 **lever. Jay trouvé des gens qui me fourniront de ?**
 
-**gent, que je vous prie de faire acquitter aussi ?**
+**gent, que je vous prie de faire acquitter aussitost**
 
 **que** vous aurez receu la lettre**.**
 
-**Londre,** 26 **aoust. Barriere au Prince ?**
+**Londre,** 26 **aoust. Barriere au Prince de Conty**
 
 **Par ma derniere je mandois a Vre Alte que je ?**
 
 **?** faire quelque chose **avec ces messieu[rs]**
 
-**? pour le moins de l'establir le commerce de ?**
+**Icy pour le moins de l'establir le commerce de ?**
 
 **deaux** avec **cete republique, ce que l'on m'atan?**
 

@@ -1,0 +1,191 @@
+{
+ "schema_version": 1,
+ "target": "polyak80263",
+ "title": "Slovak MZV telegram 80263/1944, Bratislava to Bern, 10 Sep 1944 (HCPortal 410; catalogue 5489, part)",
+ "documents": [
+  {
+   "id": "80263",
+   "read": "read in part",
+   "shelfmark": "Slovenský národný archív, Bratislava, Ministerstvo zahraničných vecí, box 42, telegram 80263/1944 (HCPortal 410)",
+   "date": "10 Sep 1944",
+   "year": 1944,
+   "country": "Slovakia",
+   "route": "Bratislava (Polyák, Foreign Ministry) -> Bern",
+   "places": {
+    "from": "Bratislava",
+    "to": "Bern"
+   },
+   "language": "Slovak",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No earlier reading of this telegram found (hcsolve, the AI register's postcard series is a different set; PR review 17 Dec 2026)."
+   },
+   "length": {
+    "tokens": 435,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "HCPortal photograph of HCP 410, typed by the contributor (prinz-ai with GPT-6.3 Astra, issue #2526) and reviewed by him against the photograph; compared group by group with the 1024 px image by the PR review",
+    "image_quality": "fair",
+    "notes": "Typewritten five-letter groups under a numerical header, indicator group excluded from the body count; faint or overstruck letters in places (see NOTES.md, Transcription doubts)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition",
+   "superencipherment"
+  ],
+  "summary": "Three successive irregular columnar transpositions with one rank row per stage, an indicator group removed first and a numerical header, no code book (the contributor's R / XQ procedure, as in Antal, Zajac and Grosek, HistoCrypt 2020).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true,
+   "count": 3
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "sibling_key": "No key shared with the other three September sheets (different widths and ranks); the key came from the archival draft of 75211/1943 (HCP 289), a Bern telegram of 1943.",
+  "notes": "Not a substitution: the letters of the Slovak plaintext are only moved. X marks separators and padding."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "no earlier reading of these telegrams found (JOPPA5 hcsolve has only HCP 393 unsolved and HCP 409; the AI register's pc_hcp_* entries are the portal's postcard series)",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Daniel Bourdeau supplied nothing target-specific; the contributor prinz-ai (with GPT-6.3 Astra) transcribed, recovered the keys and read the sheets; the PR review was made by an AI agent for the maintainers.",
+  "tools": [
+   "OpenAI ChatGPT / Codex (GPT-6 family), Python 3 and a C++17 belief-propagation solver with OpenMP (the contributor)",
+   "decode.py (this folder)"
+  ],
+  "models": [
+   "claude-sonnet-5-5"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-16",
+  "last_date": "2026-12-17"
+ },
+ "solution": [
+  {
+   "date": "2026-12-16",
+   "kind": "transcription",
+   "what": "prinz-ai (with GPT-6.3 Astra) transcribed 80263/1944 from the HCPortal photographs, keeping the numerical headings and group breaks, and reviewed the typed letters against the photographs (contributor's work log, issue #2526)",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching",
+    "key matching"
+   ],
+   "what": "80263/1944: The archival draft of 75211/1943 (HCP 289, another Bern telegram) gave an approximate plaintext for its own ciphertext; the contributor took its three recovered extraction orders (GAMHUNOEPQTFCDJSIRBLK, PABJRLQSKCGIDMFHNEOT, BAPHCQDKRJSEMIOFLNG, A = leftmost column), converted them to ranks and moved rank 3 cyclically to the first column; that reads 80263 directly, 419 days after the 1943 message, with no guess for the 80263 body (contributor's account; the 1943 sheet and its draft were not opened here).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "PR review (an AI agent): key.tsv and decode.py written from the issue text; decode.py gives the contributor's literal output for every sheet of this folder and the output encrypts back to the typed body letter for letter; word counts recomputed from the bracketed Slovak lines and equal to the contributor's; group-by-group comparison of the typed lines with the 1024 px HCPortal photographs (HCP 410). The contributor's replay folder returned 404; his solver runs were not repeated; the repaired single letters are not resolvable at 1024 px.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "transcription",
+   "what": "Write-up (an AI agent): the HCPortal original photograph of HCP 410 (3024 x 4032 px) read line by line against transcription.txt and every group carrying a supplied letter enlarged. Line 9 group 7 is UCENK, not UEENK: transcription corrected, decryption regenerated with decode.py, the hole in ČSR closed (68 -> 69 of 82 words). The other 13 supplied letters are typed on the sheet as transcribed: slips of the sheet, kept as holes.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-16",
+   "verdict": "not applicable",
+   "notes": "a transposition: the plaintext letters are only moved, so there is no token-to-reading key whose n-gram score can be tested against random or refitted keys; the check is that the rows re-encrypt the typed body exactly (decode.py)"
+  },
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "Key from the archival draft of 75211/1943 (HCP 289, a Bern telegram of 1943: an approximate plaintext for its own ciphertext), rows converted to ranks and rotated; contributor's account, the 1943 sheet not opened here.",
+  "contribution": [
+   "none"
+  ],
+  "class": "read in part",
+  "key": "recovered",
+  "fraction_read": 0.841,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading*.md: words, a word with a supplied letter counted as a hole (contributor's rule, recomputed by the PR review from the bracketed Slovak lines)",
+  "key_file": "key.tsv",
+  "key_evidence": "Continuous Slovak after a three-stage transposition with 21, 20 and 19 columns (Reuters of 31 Aug, instruction to inform local officials; the Stockholm sheet 80267 carries the same message in other words and a different key); the key came from outside the sheet (the archival draft of 75211/1943), and the output re-encrypts to the typed body exactly.",
+  "provenance": "contributed",
+  "verification": [
+   "key confirms"
+  ],
+  "credits": [
+   {
+    "who": "prinz-ai",
+    "role": "solution",
+    "note": "Credit asked: prinz and GPT-6.3 Astra. Transcription, key and reading of 80263/1944 (OpenAI ChatGPT / Codex, Python 3, C++17 belief-propagation solver).",
+    "date": "2026-12-16",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2526"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "80263",
+    "label": "80263/1944 · Bern · 10 Sep 1944",
+    "state": "read in part",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2526 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-17",
+     "note": "Continuous Slovak (Reuters 31 Aug, instruction to inform local officials and foreign representatives, Benes and the uprising); key re-encrypts the typed body exactly; 14 single-letter repairs inside words, no word guessed. (17 Dec 2026 write-up: 13 after the image pass, one transcription error corrected.)"
+    },
+    "language": "sk",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "english.txt",
+    "summary": "Polyak (Bratislava) to the Slovak legation in Bern: Reuters of 31 Aug reports the London government's request for Allied help; the legation is to tell officials and foreign representatives that restoring Czechoslovakia has hardly any supporters among the Allies and that Benes had the sabotage movement started by his agents. The wartime Slovak government's claims, as the sender's.",
+    "cipher_words": 82,
+    "holes": 13,
+    "read_share": 0.841,
+    "floor_used": false,
+    "note": "Counted by the contributor's bracket rule (a word with any supplied letter is a hole), recomputed by the PR review from the bracketed Slovak lines; not run through research/reading_audit/v2_score.py."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "80263/1944: 13 words with a supplied letter (Reuter, vláda, Slovensku, sú, vládou, domácich, zástupcov, USA, ruskej, svojím, samostatným, presné, musel): single letters typed wrong on the sheet itself, seen at full resolution",
+    "blocker": "needs-physical-access",
+    "detail": "only a clear draft or a received copy of 80263, if one survives in the Ministry files of the Slovak National Archives, could give the intended letters; none is online"
+   }
+  ],
+  "notes": "Read in part: 69 of 82 words (84.1%) after the full-resolution image pass of the write-up (17 Dec 2026), which corrected one transcription error (UCENK); the 13 holes are single letters typed wrong on the sheet. Catalogue 5489 is the combined entry for the four September sheets; by the one-key-one-entry rule it is split in four (maintainers, new ids)."
+ }
+}

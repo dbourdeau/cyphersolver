@@ -1,0 +1,379 @@
+{
+  "schema_version": 1,
+  "target": "eiserneskreuz1915",
+  "title": "Eisernes Kreuz. German wireless messages intercepted at Belfort, 5–12 March 1915",
+  "documents": [
+    {
+      "id": "3133",
+      "read": "read in part",
+      "shelfmark": "Service historique de la Défense, Vincennes, GR 1 K 686, NA to SA, catalogue 3133",
+      "date": "11 March 1915, 14:17",
+      "year": 1915,
+      "country": "Germany",
+      "language": "German",
+      "route": "NA to SA, intercepted at Belfort",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear preamble only. The published case gives no decipherment."
+      },
+      "length": {
+        "tokens": 82,
+        "distinct": 18,
+        "unit": "letters",
+        "measured": true,
+        "file": "../../research/ww1ciphers_full_cases/cases.jsonl"
+      },
+      "transcription": {
+        "by": "published",
+        "source": "George Lasry, WWI Cipher Repository. https://www.ww1ciphers.com/message/shd-1k686-134-19150311-sa-v-na-1417-double-transposition",
+        "corrections": 0,
+        "image_quality": "no images",
+        "notes": "Use cat_id 3133, ct after the clear first line. All body letters retained."
+      }
+    },
+    {
+      "id": "3134",
+      "read": "not read",
+      "shelfmark": "Service historique de la Défense, Vincennes, GR 1 K 686, NA to SA, catalogue 3134",
+      "date": "12 March 1915, 04:10",
+      "year": 1915,
+      "country": "Germany",
+      "language": "German",
+      "route": "NA to SA, intercepted at Belfort",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear preamble only. The published case gives no decipherment."
+      },
+      "length": {
+        "tokens": 71,
+        "distinct": 18,
+        "unit": "letters",
+        "measured": true,
+        "file": "../../research/ww1ciphers_full_cases/cases.jsonl"
+      },
+      "transcription": {
+        "by": "published",
+        "source": "George Lasry, WWI Cipher Repository. https://www.ww1ciphers.com/message/shd-1k686-134-19150312-sa-v-na-0410-double-transposition",
+        "corrections": 0,
+        "image_quality": "no images",
+        "notes": "Use cat_id 3134, ct after the clear first line. All body letters retained."
+      }
+    },
+    {
+      "id": "3131",
+      "read": "read in part",
+      "shelfmark": "Service historique de la Défense, Vincennes, GR 1 K 686, PA to MA, catalogue 3131",
+      "date": "5 March 1915, 15:00",
+      "year": 1915,
+      "country": "Germany",
+      "language": "German",
+      "route": "PA to MA, intercepted at Belfort",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear preamble only in the case file. For the modern decryption see conditions.prior_solution."
+      },
+      "length": {
+        "tokens": 78,
+        "distinct": 19,
+        "unit": "letters",
+        "measured": true,
+        "file": "../../research/ww1ciphers_full_cases/cases.jsonl"
+      },
+      "transcription": {
+        "by": "published",
+        "source": "George Lasry, WWI Cipher Repository. https://www.ww1ciphers.com/message/shd-1k686-134-19150305-ma-v-pa-1500-double-transposition",
+        "corrections": 0,
+        "image_quality": "no images",
+        "notes": "Use cat_id 3131, ct after the clear first line. All body letters retained. The fourth group follows the edition’s insertion."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Irregular columnar transposition. The ranks of EISERNES KREUZ apply twice with two intermediate nulls to NA to SA. PA to MA uses one pass with the two R ranks exchanged.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 21,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": true,
+      "count": 4
+    },
+    "key_order": "keyword-derived",
+    "word_division": "partial",
+    "notes": "Two nulls each in 3133 and 3134. None in 3131. The phrase is a mnemonic for the recovered ranks. No period key sheet is known for these messages."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "where": "3131 https://www.ww1ciphers.com/message/shd-1k686-134-19150305-ma-v-pa-1500-double-transposition (modern decryption by Vincent Johansson, December 2026, as shown on ww1ciphers.com when checked on 16 December 2026). Daniel Bourdeau pointed out the 3131 decryption on 16 December 2026, after the 15 December search. No prior reading of 3133 or 3134 was found in the sources checked. On 17 December 2026 the 3133 and 3134 pages showed a modern decryption by Mark Allan, December 2026, with the same key and raw output (absent on 16 December; priority and independence unknown). Maintainer decision 17 Dec 2026: all three readings are classed read from existing decipherment, with our 15 Dec key search recorded as independent work.",
+      "found": "after reading",
+      "used": true
+    },
+    "inputs": [
+      "transcription"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Craig Vander Galien’s review is pending. No original sheet was checked.",
+    "tools": [
+      "Free simulated annealing and hill climbing, German letter probabilities and spelling lists",
+      "replay.py and controls.py, using the repository’s German lexicon for the shuffle check"
+    ],
+    "models": [
+      "OpenAI Codex",
+      "Claude Opus 5.5 (internal review)"
+    ],
+    "first_date": "2026-12-15",
+    "last_date": "2026-12-16"
+  },
+  "solution": [
+    {
+      "date": "2026-12-15",
+      "kind": "access",
+      "what": "Verified every body letter in the existing cases against George Lasry’s transcriptions. No image was available.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "sibling key",
+      "what": "The March BF/ZB key, the transposition component of DO/BF and the keyless route of PR #2473 gave no joint reading here.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "solver",
+      "what": "A free search of the entire 3133 and 3134 pair recovered the best double-transposition order at width 13 with two nulls. Wider single passes scored higher overall.",
+      "result": "worked",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "hypothesis",
+      "what": "A later phrase list included EISERNES KREUZ. Its ordinary ranks match that order. The two nulls fit the two-word rule. Both messages had already entered the search in full.",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "solver",
+      "what": "A single pass with the two R ranks exchanged gave a fragment in 3131. A separate free width-13 search on 3131 alone recovered this exact variant.",
+      "result": "worked",
+      "technique": [
+        "hill climbing",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "control",
+      "what": "On each of 3133 and 3131 none of 12 million random-key trials reached the selected German score. The separate lexicon test in controls.tsv gives weak evidence for 3134.",
+      "result": "partial",
+      "technique": [
+        "statistical test"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "reading",
+      "what": "Counted intact words only. Masked every doubtful word for replay. The time is the only accepted passage of 3134.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "reading",
+      "what": "Record Johansson’s modern decryption of 3131. Mark nine repairs in 3131 and 3133 and leave three slots unresolved. Retain 3134 as decoded, not read.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "literature search",
+      "what": "Rechecked the three ww1ciphers.com records during the write-up. 3133 and 3134 now carry Mark Allan's modern decryption (December 2026; key EISERNES KREUZ, nulls BO and KA; raw output identical to ours; 3134 normalized as a full sentence). Not present on 16 December. Prior reading found for 3133 and 3134; classification and credit left to the maintainers.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Maintainer decision (Daniel Bourdeau, delegated, 17 Dec 2026): a reading of 3133 and 3134 is published on ww1ciphers.com by Mark Allan (December 2026, same key and raw output) and of 3131 by Vincent Johansson, so all three parts are classed read from existing decipherment and the target gets no write-up page (NOTES Status: no write-up; Perwich precedent). Our free search of 15 Dec is recorded as independent work; publication by others came first or alongside, and the pages give no day. Mark Allan credited as prior solution. No text, key or count changed.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-15",
+      "verdict": "not applicable",
+      "notes": "A columnar transposition rearranges positions. The substitution validator cannot model this operation. Replay inverts the complete permutations and checks all received positions. controls.py tests the unedited bodies against shuffles."
+    },
+    "class": "read in part",
+    "key": "recovered",
+    "method": "read from existing decipherment",
+    "method_basis": "Modern decryptions of all three messages are published on ww1ciphers.com (3131 by Vincent Johansson; 3133 and 3134 by Mark Allan, December 2026, same key EISERNES KREUZ and the same raw output). The NA to SA order was also found here by a free search on 15 December 2026, independently, and the 3131 variant by a separate search; the published readings came first or alongside, so the method is that of the existing decipherment. See the separate parts.",
+    "contribution": [
+      "key recovered"
+    ],
+    "key_file": "key.json",
+    "provenance": "contributed",
+    "fraction_read": 0.478,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "v10_relabel.measure_text on the German readings of 3133 and 3131 gives 11 intact words or groups in 23 estimated slots. Nine marked repairs and three unresolved slots count as holes. Excludes 3134, headings, separators and nulls.",
+    "verification": [
+      "matched control",
+      "historical consistency"
+    ],
+    "credits": [
+      {
+        "who": "lasry",
+        "role": "transcription",
+        "note": "Collected and transcribed the messages in the WWI Cipher Repository. Replay uses Cyphersolver’s existing cases.",
+        "source": "https://www.ww1ciphers.com/messages/double-transposition/x-western-front-1914-1915"
+      },
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-15",
+        "note": "Column searches, readings from the literal output, translations and controls with OpenAI Codex and internal review by Claude Opus 5.5. The modern decryption of 3131 is Vincent Johansson’s."
+      },
+      {
+        "who": "johansson",
+        "role": "prior solution",
+        "date": "2026-12",
+        "note": "Modern decryption of 3131 (single transposition, two R ranks exchanged) on ww1ciphers.com; found on 16 December 2026, after the 15-column route had been found here. Priority unknown (the page gives a month without a day).",
+        "source": "https://www.ww1ciphers.com/message/shd-1k686-134-19150305-ma-v-pa-1500-double-transposition"
+      },
+      {
+        "who": "markallan",
+        "role": "prior solution",
+        "date": "2026-12",
+        "note": "Modern decryptions of 3133 and 3134 on ww1ciphers.com (December 2026): key EISERNES KREUZ (1 5 10 2 8 7 3 11 6 9 4 12 13), double transposition, nulls BO and KA; raw letters identical to ours. Seen here on 17 December 2026 (absent on 16 December); our free search of 15 December was independent. Order of publication unknown (the pages give a month without a day).",
+        "source": "https://www.ww1ciphers.com/message/shd-1k686-134-19150311-sa-v-na-1417-double-transposition"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "3133",
+        "label": "Catalogue 3133, NA to SA, 11 March 1915, 14:17",
+        "language": "de",
+        "state": "read in part",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2476 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-17",
+          "note": "Key output WETTERXFAMOSXSGHADEXDASSXIGH... reads as German: Wetter famos, Schade (G for C), dass ich (G for C); keinen and Ansonsten need one to two marked repairs; the first element before BRUDER and the last two groups stay open. A short but coherent sentence; every repair is bracketed."
+        },
+        "transcription": "https://github.com/dbourdeau/cyphersolver/blob/1d04850420865d9402980f4f7ee578838af09797/research/ww1ciphers_full_cases/cases.jsonl#L19",
+        "decryption": "texts/3133_decryption.txt",
+        "reading": "texts/3133_reading.md",
+        "translation": "texts/3133_translation.md",
+        "summary": "The sender praises the weather and expresses regret. The word ending in BRUDER and the end of the message remain incomplete.",
+        "cipher_words": 11,
+        "holes": 7,
+        "read_share": 0.364,
+        "note": "Four intact words and four marked repairs give eight of eleven estimated words with repairs included. The partial compound and the last two slots remain unresolved. The strict count excludes all seven."
+      },
+      {
+        "doc": "3134",
+        "label": "Catalogue 3134, NA to SA, 12 March 1915, 04:10",
+        "language": "de",
+        "state": "decoded, not read",
+        "transcription": "https://github.com/dbourdeau/cyphersolver/blob/1d04850420865d9402980f4f7ee578838af09797/research/ww1ciphers_full_cases/cases.jsonl#L20",
+        "decryption": "texts/3134_decryption.txt",
+        "reading": "texts/3134_reading.md",
+        "translation": "texts/3134_translation.md",
+        "summary": "Only a possible time, seven o’clock, emerges.",
+        "cipher_words": 14,
+        "holes": 11,
+        "read_share": 0.214,
+        "note": "Decoded, not read. The time fragment assumes O as a separator. The lexicon control gives no support. Excluded from the reading total."
+      },
+      {
+        "doc": "3131",
+        "label": "Catalogue 3131, PA to MA, 5 March 1915, 15:00",
+        "language": "de",
+        "state": "read in part",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2476 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-17",
+          "note": "Key output GEGNERISOHENASSERFLUGZEUGEUNDUELERSEEBOOTEINDINLUEFTENBEIXHADORL... reads as one German sentence (hostile seaplanes and submarines in the air near Hadorl, reported) after five bracketed repairs; HADORL, LT and Q are left unexpanded. Matches Johansson's published decryption."
+        },
+        "transcription": "https://github.com/dbourdeau/cyphersolver/blob/1d04850420865d9402980f4f7ee578838af09797/research/ww1ciphers_full_cases/cases.jsonl#L29",
+        "decryption": "texts/3131_decryption.txt",
+        "reading": "texts/3131_reading.md",
+        "translation": "texts/3131_translation.md",
+        "summary": "A report appears to mention seaplanes and submarines. The wording about the air is anomalous. The group after the preposition and the sign-off are unidentified.",
+        "cipher_words": 12,
+        "holes": 5,
+        "read_share": 0.583,
+        "note": "Read from existing decipherment. Seven exact groups include the three unexpanded, X-delimited groups HADORL, LT and Q. Five repaired words count as holes. UE is printed as ü."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "3133 first element before BRUDER and the two estimated final slots",
+        "blocker": "too-short",
+        "detail": "No repeat or parallel fixes the first element, the ending or its division. The restored words elsewhere are marked in the reading."
+      },
+      {
+        "item": "3131 possible place, sign-off and unusual wording",
+        "blocker": "too-short",
+        "detail": "The groups can be transcribed exactly. Their referents and the intended scope of the phrase about the air cannot be established from this message."
+      },
+      {
+        "item": "3134 context on either side of the possible time",
+        "blocker": "no-key-material",
+        "detail": "No independent key sheet or parallel confirms the transfer of the 3133 order. The control does not support a reading."
+      }
+    ],
+    "notes": "The two partial readings give 20 of 23 slots when nine editorial repairs are included. Those repairs are excluded from the strict fraction. No blind test or priority claim.",
+    "parts": [
+      {
+        "label": "NA to SA, 11 March",
+        "records": "3133",
+        "method": "read from existing decipherment",
+        "extent": "partial",
+        "basis": "Mark Allan's modern decryption on ww1ciphers.com (December 2026) gives the same key and raw output. The free search on both NA to SA bodies here recovered the 13-column order independently on 15 December 2026."
+      },
+      {
+        "label": "NA to SA, 12 March",
+        "records": "3134",
+        "method": "read from existing decipherment",
+        "extent": "none",
+        "basis": "Mark Allan's modern decryption on ww1ciphers.com (December 2026) gives the same key and raw output and normalizes it as a full sentence. Here: decoded, not read; the time fragment lacks statistical support in the lexicon test."
+      },
+      {
+        "label": "PA to MA, 5 March",
+        "records": "3131",
+        "method": "read from existing decipherment",
+        "extent": "partial",
+        "basis": "Vincent Johansson’s single transposition agrees with the order found here. His modern decryption came to our attention on 16 December 2026."
+      }
+    ],
+    "key_evidence": "A separate search on 3131 recovered the order with the R ranks exchanged. Johansson gives the same order. The 3133 and 3134 reserves had already been used in the search."
+  }
+}

@@ -1,0 +1,93 @@
+{
+ "name": "5970",
+ "method": "OCR screen",
+ "item": 495,
+ "pages": "70-71",
+ "source_pdf_sha256": "3fb98d04a786fbe0f7552d9055d1def647816502867d478fd43443a6a6f6e4d9",
+ "signs": 381,
+ "train": 209,
+ "reserve": 172,
+ "choice_models": [
+  [
+   "BZBK",
+   true
+  ]
+ ],
+ "known_train_reserve": {
+  "QJSV": [
+   -4.304033731406738,
+   -4.135254386552544
+  ],
+  "BZBK": [
+   -2.724565478032856,
+   -2.549634752231975
+  ],
+  "UTLH": [
+   -4.338228624403191,
+   -4.396859104550162
+  ],
+  "ZFLH": [
+   -4.252282447649532,
+   -4.243605897870174
+  ],
+  "JKGM": [
+   -4.296959248632118,
+   -4.34155297002127
+  ],
+  "CEED": [
+   -4.383766609905792,
+   -4.295897262040959
+  ],
+  "RBHD": [
+   -4.24138942157459,
+   -4.470273855813714
+  ]
+ },
+ "native_heads": "BZBK",
+ "native_zero": true,
+ "runner_margin_nats": 94.13301627337933,
+ "target": {
+  "observed": [
+   -2.549634752231975
+  ],
+  "exceedances": [
+   0
+  ],
+  "choice_adjusted_ge": 0,
+  "null_max": -3.3822534604128016,
+  "null_mean": -3.595410525377814,
+  "shuffles": 199
+ },
+ "plant": {
+  "heads": "NYLU",
+  "zero": false,
+  "margin": 189.7584029436112,
+  "correct": 172,
+  "legible": 172,
+  "null": {
+   "observed": [
+    -2.0158331383799397
+   ],
+   "exceedances": [
+    0
+   ],
+   "choice_adjusted_ge": 0,
+   "null_max": -3.2703736822965532,
+   "null_mean": -3.5094917804064583,
+   "shuffles": 199
+  }
+ },
+ "literal_by_model": {
+  "BZBK+": [
+   "tengkconocipientoquehacjptcosdiasenemiuodesembarctenrecoscododelapalmainrediatoapuertoac",
+   "pslcoarmamjnttmunicionjsfeqzinoppisionemokhbchosgnrehijmtesctmbatesypmrtrechosreclgidosconfirma",
+   "estoigualmesteinformasemeq",
+   "esalgadoesperafuertecantidadmestrechoqconpfopmsitoata",
+   "quelpuerto",
+   "qyetransortesguerrerojesvscaruanzaypacificnsblganae",
+   "ercerestrihhavigllanciasobrec",
+   "stasdesdbmanzanilloa",
+   "alinacroz"
+  ]
+ }
+}
