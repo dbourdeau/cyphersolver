@@ -14,6 +14,22 @@
    ],
    "rows": [
     {
+     "target": "Two unsigned Sforza cipher letters on the bishop of Veroli (several writers; one writer) → [V. Ex.], probably the Duke of Milan, ASMi Carteggio Visconteo-Sforzesco cart. 1598 nos. 26 and 79 (DECODE R5500, R5553; catalogue 2636 removed; contributed by Jakub Frąckiewicz, issue #2583)",
+     "date": "undated, about 1513-1515 (inferred)",
+     "landed": "17 Dec 2026",
+     "extent": "partial (418 of 491 cipher words; read in part, open avenues)",
+     "result": "**Key recovered from ciphertext-only** (Jakub Frąckiewicz with Anthropic Claude, issue #2583; reproduced here, and re-run independently from the ciphertext by the review: 97% sign agreement): a homophonic cipher of about 90 two-letter signs with six code signs. R5500 207 of 229 cipher words, R5553 211 of 262 (torn right edge and a hole). Gorio, a Medici man the writers think bribed, may go back to Rome; the Pope offers the Swiss a larger pension, to hire twenty thousand of them and to give back Parma and Piacenza; Gorio asks for 500 men-at-arms and 5,000 foot. Statistical test pass; replay 422 of 447 words, every difference marked. Open: the lost paper of R5553; code signs dolus, mq, Lxo, Pet; supplied letters and the u-for-n habit after g; no key sheet in cart. 1597/1598; Wirz (1895) gives context (Goro Gheri, Falck), no parallel text.",
+     "where": "[`targets/verulano1514/`](targets/verulano1514/) · [write-up](https://cyphersolver.com/verulano1514.html)"
+    },
+    {
+     "target": "**Summary of the articles concluded with \"these [nauta]\"**, eight articles of a condotta, Sforza chancery, Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco cart. 1598 no. 19 (DECODE R5493; from catalogue 2637, narrowed to R5490); key sheet \"Stephanus Taberna\", cart. 1597 no. 11 (DECODE R5311) (contributed by Jakub Frąckiewicz, issue #2582)",
+     "date": "undated (no date or names on the page)",
+     "landed": "17 Dec 2026",
+     "extent": "complete (146 of 153 cipher words, 95.4%; three code signs open)",
+     "result": "**Key recovered from ciphertext-only**: a substitution of paired Latin letters (bz = a, pu = l, so = u) with word signs, recovered by the contributor by simulated annealing and re-run independently by the review of #2582 (84.5% sign agreement, same text); afterwards this project found the same alphabet and the word signs che = erit, ff = mi, tt = b- on the key sheet R5311, which settles the erit sign and offesi. Statistical test pass (z 5.8). *Che habiino ad obedire li capitanii del [pp.]* Hired lords are to serve with person, state and company, take five pays in advance and ride within twenty days. Open: the code signs pp (4; listed among the sheet's nulls, but a noun on the page), M+ (2), nauta (1); date and parties (one AI-assisted reader, no blind second transcription).",
+     "where": "[`targets/capituli1520/`](targets/capituli1520/) · [write-up](https://cyphersolver.com/capituli1520.html)"
+    },
+    {
      "target": "Willem Lodewijk of Nassau, stadholder of Friesland → an unnamed officer, Leeuwarden, Koninklijk Huisarchief A23-311 scan 027 (in Ernst Casimir's key folder; not on DECODE, not in the catalogue; contributed by William L. L. Williams V, issue #2213, and earlier, independently, by Prabal Gupta, issue #1927)",
      "date": "5 Apr 1594",
      "landed": "14 Dec 2026",
@@ -2500,6 +2516,14 @@
    ],
    "rows": [
     {
+     "target": "**Blasio de Gradi (Genoa) → Francesco Sforza, Duke of Milan**, five letters, three signed by Blasio and two unsigned slips, Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco cart. 1597 nos. 91, 159, 160 and cart. 1598 nos. 94 (first slip), 100 (DECODE R5391, R5459, R5460, R5568, R5574; from catalogue 2408 and 2641 in part and 2404; contributed by Jakub Fr&#261;ckiewicz, issues #2572, #2573, #2580)",
+     "date": "about 1459–1463 (inferred; the key is of 22 Nov 1458)",
+     "landed": "17 Dec 2026",
+     "extent": "complete (603 of 604 cipher words, 99.8%)",
+     "result": "**Key recovered based on adjacent plaintext** (the three signed letters; R5459 and R5460 read after matching with the same key): Jakub Fr&#261;ckiewicz took the letter values from the decipherment of the time at the foot of R5391 (identified and transcribed by Andrew Beling, PR #2017), read R5568 and R5574 with them, then found the register sheet 'Cum nobili Blasio de Gradi', 22 Nov 1458 (Cremona, Biblioteca Statale, ms. Albertoni 97, DECODE R2853 P97), which confirms them, and read the two unsigned slips with it. R5391 against its old decipherment 0.966 (not independent); decode reproduced with no departing row; statistical test pass (z 6.6). The truce; Antonio the Venetian and the Fregoso; the Castelletto for the archbishop while Savona is French; the galleys of Genoa and Provence and the corsairs. Open: one word in a hole of R5574; the years and people by inference; *invagita*; one AI-assisted reader, images checked in places only. Prabal Gupta's ciphertext-only rows of R5574 (PR 825) came first.",
+     "where": "[`targets/gradi1461/`](targets/gradi1461/) · [write-up](https://cyphersolver.com/gradi1461.html)"
+    },
+    {
      "target": "**Conrad Biermann (Copenhagen) → Christopher Lindenow (Stockholm)**, four French letters in Biermann's copybook, Rigsarkivet, TKUA Almindelig del, Conrad Biermanns kopibog 1675 (unit S-1418), images 14R-15L, 22L, 71L-71R, 130R-131L (part of catalogue 465; contributed by Tomáš Pavuk, PR #721, and Viktor Kvant, PR #2483)",
      "date": "11 Jan – 12 Apr 1675",
      "landed": "16 Nov 2026",
@@ -4347,6 +4371,22 @@
    ],
    "rows": [
     {
+     "target": "**Federico da Montefeltro, count of Urbino → Francesco Sforza, Duke of Milan**, cipher letters (with Count Jacopo Piccinino's letter of 5 December to his envoy Antonio, in Federico's key), Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco cart. 1598 nos. 81, 82, 85, 89 and cart. 1597 no. 165 (DECODE R5555, R5556, R5559, R5563, R5465; catalogue 2633 and 2411; contributed by Jakub Frąckiewicz, issues #2567 and #2579)",
+     "date": "winter 1457-58 to Dec 1458 or Jan 1459 (inferred)",
+     "landed": "17 Dec 2026",
+     "extent": "complete (2,428 of 2,446 cipher words, 99.3%)",
+     "result": "**Read after matching with key from external sources**: Federico's key sheet of 10 June 1457 in the chancery register, Cremona, Albertoni 97 f. 75r (DECODE R2853 P87 right), found by the contributor after he had built letter values on Prabal Gupta's ciphertext-only decodes (PRs 825, 494); sign lists by one AI-assisted reader; decodes reproduced here row for row (0 departures). R5559 and R5556 are one letter of 14 January in two encipherments (0.922; the shuffled-key control reaches 0.810, so weak). Federico warns that Piccinino is deceiving the King of Aragon and himself; a postscript and a slip urge caution and secrecy; Piccinino sets out his terms for giving back Assisi (5 Dec, very probably 1458); in R5465 (winter 1457-58) Federico explains his part in the war on Sigismondo Malatesta, the plague in Urbino and why Pierantonio has not come. 2,428 of 2,446 cipher words (99.3%). Doubtful signs checked on the full-resolution images at the write-up (5 settled, 9 at torn edges or folds stay marked). Open: one name sign (c under a wave: the Florentines or the Duke of Calabria), the R5465 margin note, two signs left out, the year of the 14 January letter; no blind second transcription. R5464, in the same key, is in targets/sforza1597.",
+     "where": "[`targets/montefeltro1458/`](targets/montefeltro1458/) · [write-up](https://cyphersolver.com/montefeltro1458.html)"
+    },
+    {
+     "target": "**Francesco Sforza → Otto del Carretto, his ambassador in Rome**, five cipher letters and postscripts, Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco cart. 1598 nos. 12, 13, 56 and cart. 1597 nos. 148, 149 (DECODE R5486, R5487, R5530, R5448, R5449; catalogue 2640 and 2406; contributed by Jakub Frąckiewicz, issues #2568 and #2569)",
+     "date": "c. 1455-58 (two in summer 1458, inferred)",
+     "landed": "17 Dec 2026",
+     "extent": "partial (844 of 863 cipher words, 97.8%; R5448 burnt at the top)",
+     "result": "**Read after matching with key from external sources**: the key sheet \"Cum d. Otone de Carreto\" in the chancery register, Cremona, Albertoni 97 f. 69v (DECODE R2853 P82 left), matched and applied by the contributor with an AI-assisted reader; decodes reproduced here row for row (0 departures); R5530 agrees 0.914 with the decipherment of the time written under it (best of 200 shuffled keys 0.341), which the catalogue had missed. Siena and the King of Aragon; the cardinals of Fermo and Colonna on Bologna; Guido da Risignono and the Duke of Modena; what to do while Calixtus III is dying; a French protonotary recommended at King René's pressing but not meant. Read in part, open avenues: R5486, R5487, R5530, R5449 read; R5448 0.948 (row 1 lost, rows 2-11 fragments: the paper is burnt away). Doubtful signs checked on the full-resolution images (in R5487 row 9 the sign is c~ = im, so *secretisimi* stands as written). Open: R5487 rows 4-5 wording, a full image comparison of R5448 and R5449, most dates; Pastor's Ungedruckte Akten (1904) prints Carretto's letters, not these; one AI-assisted reader, no blind second transcription.",
+     "where": "[`targets/ottocarretto1458/`](targets/ottocarretto1458/) · [write-up](https://cyphersolver.com/ottocarretto1458.html)"
+    },
+    {
      "target": "Sforza chancery letters in graphic signs, Milan, undated (R5464 probably 1458&ndash;60), ASMi Carteggio Visconteo-Sforzesco, Potenze sovrane, Cancelleria segreta, Chiavi e cifrari, cart. 1597: no. 164, stamped leaves 158&ndash;159 (DECODE R5464, catalogue 2409) and no. 163 (DECODE R5463, catalogue 2410); read in part (both letters read, the box's other letters decoded, not read)",
      "date": "unknown",
      "landed": "7 Nov 2026",
@@ -5105,6 +5145,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Nicodemo Tranchedini (Florence) → Francesco Sforza**, two cipher postscripts signed \"Idem Nicodemus\", Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco cart. 1597 nos. 133 and 135 (DECODE R5433, R5435; catalogue 2412; contributed by Jakub Frąckiewicz, issue #2570)",
+     "date": "undated (1451-55, inferred)",
+     "landed": "17 Dec 2026",
+     "extent": "complete (88 of 88 cipher words)",
+     "result": "**Read with known key**: the key sheet \"Nicodemus\" (DECODE R5318, same box; pencil note January 1451), identified as Tranchedini's key by Brice Dudout (PR #630), applied by the contributor with an AI-assisted reader; decodes reproduced here row for row (0 departures), his sign values agree with Dudout's independent transcription of the sheet; R5433 row 1 and the five doubtful signs of R5435 checked on the DECODE images (four resolved). Messer Roberto has taken service with Venice with a thousand horse; Gian Filippo Fieschi could drive the ruler (probably the Doge of Genoa) from his state, with Ludovico da Campofregoso almost agreed with him. Open: one doubtful sign (*ra* in *prasta*), the place \"M.\", the year (1451-55 inferred) and some people; printed Tranchedini letters not seen; one AI-assisted reader, no blind second transcription.",
+     "where": "[`targets/tranchedini1451/`](targets/tranchedini1451/) · [write-up](https://cyphersolver.com/tranchedini1451.html)"
+    },
     {
      "target": "**Christian von Pentz (Glückstadt) → King Christian IV**, Rigsarkivet SHLK A IV 89, Arkivalieronline unit 274999 images 2-4 (catalogue 2565; contributed by impossiblebearclaw, PR #2300)",
      "date": "14/24 Feb, no year (1644 inferred; filed c. 1630)",

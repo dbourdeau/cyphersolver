@@ -79700,76 +79700,6 @@
    "scored": "vetted"
   },
   {
-   "id": 2636,
-   "counted": true,
-   "year": 1450,
-   "date": "15th century (DECODE placeholder 1450)",
-   "title": "Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1598, sign family I (2 records)",
-   "correspondents": "unknown",
-   "place": "unknown",
-   "language": "Italian",
-   "region": "Italy",
-   "period": "15th century",
-   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 (cart. 1591 where marked), nos. 26, 79 (DECODE R5500, R5553)",
-   "folio_note": "Sign hand: cursive pseudo-Latin letters (a b f, long s, barred o), superscript letters. Full pages.",
-   "cls": "A",
-   "status": "Split from catalogue 1311 on 14 Nov 2026 (targets/sforza1598/): the 110 cart. 1598/1591 cipher records are not one cipher. Grouped here by sign hand on 110-dpi text strips of the DECODE PDFs; R5481, R5483, R5494, R5525, R5552, R5557, R5566, R5569, R5578 are clear or nearly clear leaves and are left out; the groups are a proxy for keys, not proven keys, and may split further once a key sheet is matched. DECODE: status N/A, no metadata, no decipherment on the leaves.",
-   "why": "Second half of the unread Sforza cipher pool; clear decipherments filed with it would make key recovery likely.",
-   "importance": 4,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Scored from full-page PDFs of every record in the family, viewed 14 Nov 2026 (targets/sforza1598/)",
-   "verify": "Pool and solve; letters may be a shifted alphabet.",
-   "links": [
-    {
-     "label": "DECODE R5500",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5500"
-    },
-    {
-     "label": "DECODE R5553",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5553"
-    }
-   ],
-   "seen": "image",
-   "source": "DECODE Venice/Milan sweep",
-   "prior_art": "open (checked 28 Oct 2026: CATALOGUE.md cat. 292 note; no published readings found)",
-   "decode_ids": [
-    5500,
-    5553
-   ],
-   "needs_archive_scan": "no",
-   "access_note": "scans on DECODE (free login)",
-   "ark": "",
-   "access": "online",
-   "vetting_note": "Blocked: DECODE records (cart. 1598/1591) need login; no other image source. 'Da cifra' leaf unverified.",
-   "vetting": {
-    "date": "2026-11-14",
-    "by": "claude, split of catalogue 1311",
-    "seen": {
-     "kind": "scan",
-     "where": "DECODE R5500, R5553: full-resolution PDFs fetched and viewed 14 Nov 2026 (login cookie)",
-     "extent": "2 records, 2 letters or slips of 1-4 pp.; cursive pseudo-Latin letters (a b f, long s, barred o), superscript letters",
-     "cipher": "Sign-cipher text on the leaf; no decipherment written on or with it (the clear leaves in the box are letters, not decipherments; the Da cifra reading of the vetting note was not confirmed)."
-    },
-    "prior_art": {
-     "decode": "cart. 1597/1598 records N/A on DECODE; images opened, no decipherment on leaves viewed.",
-     "tomokiyo": "Not found: web search 'Sforza chancery ciphers cart. 1597 1598' returned Simonetta rules and Tranchedino codex only.",
-     "lasry": "No Lasry/Meister/Somogyi reading of cart. 1597/1598 letters found.",
-     "edition": "No edition; Simonetta's rules and the Tranchedino codex (Vienna Cod. 2398) are the printed context.",
-     "literature": "Tranchedino codex lists c. 300 Milanese keys; not matched to these letters."
-    },
-    "key_check": "The 93 key sheets of cart. 1598 (DECODE R5235-R5611, record_type 2) and the 115 of cart. 1597 were fetched; none has yet been compared with this family, and no transcription was made.",
-    "duplicates": "Split from catalogue 1311 (same box); sibling box cart. 1597 is catalogue 1310, split into ids 2399-2408 (targets/sforza1597); no shared DECODE records.",
-    "verdict": "open",
-    "key_in_volume": "cart. 1598 key sheets (93 DECODE key records, list in targets/sforza1598/list1598.json); not yet matched to this family."
-   },
-   "repository": "asmi",
-   "scored": "vetted",
-   "known": "Read in part 17 Dec 2026 (targets/verulano1514/): one key recovered from the ciphertext alone by Jakub Frąckiewicz (issue #2583), re-run independently by the review (97% sign agreement); R5500 207 of 229 cipher words unmarked, R5553 211 of 262 (right edge lost). Two letters on the bishop of Veroli, about 1513-1515 (inferred). Not written up yet.",
-   "open": "R5553's torn edge and hole (physical loss); code signs dolus, mq, Lxo, Pet; supplied letters to check on the image; print (Eidgenössische Abschiede, Falck's correspondence) not searched.",
-   "as_of": "2026-12-17"
-  },
-  {
    "id": 2637,
    "counted": true,
    "year": 1450,
@@ -79781,7 +79711,7 @@
    "region": "Italy",
    "period": "15th century",
    "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 (cart. 1591 where marked), no. 16 (DECODE R5490)",
-   "folio_note": "Sign hand: cursive pseudo-Latin letters with b z, r b, Z. R5490 one page with address leaf. Narrowed 17 Dec 2026: R5493 (no. 19), filed with it in family J, is in another sign set (R5490 has h-, Z- and y-shaped signs and ach groups and no erit article openings, seen on the image by the review of #2582) and was read in part with its own key (targets/capituli1520/, issue #2582); the R5493 key was not applied to R5490, which has no transcription.",
+   "folio_note": "Sign hand: cursive pseudo-Latin letters with b z, r b, Z. R5490 one page with address leaf. Narrowed 17 Dec 2026: R5493 (no. 19), filed with it in family J, is in another sign set (R5490 has h-, Z- and y-shaped signs and ach groups and no erit article openings, seen on the image by the review of #2582) and was read (146 of 153 cipher words) with its own key (targets/capituli1520/, issue #2582), which is the key sheet R5311 'Stephanus Taberna' (cart. 1597 no. 11); the R5493 key was not applied to R5490, which has no transcription.",
    "cls": "A",
    "status": "Split from catalogue 1311 on 14 Nov 2026 (targets/sforza1598/): the 110 cart. 1598/1591 cipher records are not one cipher. Grouped here by sign hand on 110-dpi text strips of the DECODE PDFs; R5481, R5483, R5494, R5525, R5552, R5557, R5566, R5569, R5578 are clear or nearly clear leaves and are left out; the groups are a proxy for keys, not proven keys, and may split further once a key sheet is matched. DECODE: status N/A, no metadata, no decipherment on the leaves.",
    "why": "Second half of the unread Sforza cipher pool; clear decipherments filed with it would make key recovery likely.",
@@ -79831,7 +79761,7 @@
    "repository": "asmi",
    "scored": "vetted",
    "known": "Nothing read in R5490. Its former sibling R5493 is in targets/capituli1520/.",
-   "open": "R5490: transcription and key; test the R5493 key on it first.",
+   "open": "R5490: transcription and key; test the R5493 key (key sheet R5311, cart. 1597 no. 11) on it first.",
    "as_of": "2026-12-17"
   },
   {

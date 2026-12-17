@@ -14896,7 +14896,8 @@
    "key": {
     "file": "targets/capituli1520/key.tsv",
     "lang": "it",
-    "how": "recovered from the ciphertext alone by the contributor (simulated annealing on Renaissance Italian; last values and the erit = che sign set from the words); re-run independently from the ciphertext by the review of #2582"
+    "how": "recovered from the ciphertext alone by the contributor (simulated annealing on Renaissance Italian; last values and the erit = che sign set from the words); re-run independently from the ciphertext by the review of #2582; the same key is the sheet 'Stephanus Taberna', ASMi cart. 1597 no. 11 (DECODE R5311), found here on 17 Dec 2026 (che = erit, ff = mi)",
+    "decode": "5311"
    },
    "cite": "Jakub Frąckiewicz with Anthropic Claude, issue #2582 of dbourdeau/cyphersolver (17 Dec 2026); files in targets/capituli1520/outside_KubaFracek_2026-12-17/ (MIT).",
    "fields": {
@@ -14907,8 +14908,8 @@
    "records": {
     "R5493": {
      "decode_status": "N/A (catalogue vetting, 14 Nov 2026)",
-     "proposed": "Partially decrypted",
-     "note": "Summary (Summario) of eight articles (capituli) of a condotta concluded with 'these [nauta]', hired lords with states and a company of horse: service, quarters, help to those hired by the [pp.] (very probably the Pope) or the [X], an advance of five pays, the muster, obedience to the captains of the [pp.], ratification within fifteen days. Undated, no names in clear. Key recovered from the ciphertext alone; 136 of 153 cipher words unmarked (145 with the erit sign as che); open: the code signs pp, M+ and nauta. Different cipher from R5490 (no. 16), with which it was grouped.",
+     "proposed": "Decrypted",
+     "note": "Summary (Summario) of eight articles (capituli) of a condotta concluded with 'these [nauta]', hired lords with states and a company of horse: service, quarters, help to those hired by the [pp.] (perhaps the Pope) or the [X], an advance of five pays, the muster, obedience to the captains of the [pp.], ratification within fifteen days. Undated, no names in clear. Key recovered from the ciphertext alone, and the same as the key sheet R5311 'Stephanus Taberna' (cart. 1597 no. 11), which gives che = erit and ff = mi: 146 of 153 cipher words read; open: the code signs pp, M+ and nauta. Different cipher from R5490 (no. 16), with which it was grouped.",
      "reading": "targets/capituli1520/reading.md",
      "transcription": [
       "targets/capituli1520/r5493_signs.txt"
@@ -14923,11 +14924,22 @@
      "reading": null,
      "sent": false,
      "reading_not_needed": true
+    },
+    "R5311": {
+     "decode_status": "N/A (key record)",
+     "proposed": "(no change)",
+     "note": "Key sheet headed 'Stephanus Taberna' (undated): the key of R5493 (cart. 1598 no. 19), matched on 17 Dec 2026 (all 20 letters and the word signs che = erit, ff = mi, tt = barred b used in R5493 agree). Associated record: R5493. Transcription of the sheet: targets/capituli1520/key_r5311.tsv.",
+     "reading": null,
+     "reading_not_needed": true,
+     "transcription": [
+      "targets/capituli1520/key_r5311.tsv"
+     ],
+     "sent": false
     }
    }
   },
   "verulano1514": {
-   "writeup": null,
+   "writeup": "https://cyphersolver.com/verulano1514.html",
    "hold": "HOLD: contributed transcription and reading (Jakub Frąckiewicz, issue #2583); not cleared with him for DECODE. Do not send the transcription or the reading until he agrees (credit as in the profile).",
    "key": {
     "file": "targets/verulano1514/key.tsv",
@@ -14938,7 +14950,7 @@
    "fields": {
     "plaintext_lang": "Italian",
     "cipher_types": "homophonic substitution of about 90 two-letter signs with code signs for names",
-    "date": "undated; about 1513-1515 (inferred from the people)"
+    "date": "undated; about 1513-1515 (inferred from the people); R5500 likely Nov 1513 - summer 1514 if Gorio is Goro Gheri (Wirz 1895; inferred)"
    },
    "records": {
     "R5500": {
@@ -17815,7 +17827,7 @@
    "skip": "Not a DECODE record: LCVA f. 671 ap. 1 b. 88 (catalogue 4953); the catalogue vetting records no matching unit in DECODE, so there is nothing to correct."
   },
   "montefeltro1458": {
-   "writeup": null,
+   "writeup": "https://cyphersolver.com/montefeltro1458.html",
    "key": {
     "decode": "R2853, image P87, right page: Cremona, Biblioteca Statale, ms. Albertoni 97 f. 75r, 'Mcccclvii x Junii in Mediolano. Cum M.co d.no Federicho comite Urbini' (key of Federico da Montefeltro, 10 June 1457)",
     "lang": "IT"
@@ -17855,7 +17867,7 @@
     "R5465": {
      "decode_status": "N/A",
      "proposed": "Decrypted",
-     "note": "Federico da Montefeltro (unsigned; inferred) to Francesco Sforza, winter 1457-58 (after 30 Oct 1457), three pages wholly in cipher. Italian. Key: R2853 P87 right (Albertoni 97 f. 75r), the key of R5555, R5556, R5559, R5563 and R5464. Read 17 Dec 2026 (targets/montefeltro1458); p. 2 margin note partly read.",
+     "note": "Federico da Montefeltro (unsigned; inferred) to Francesco Sforza, winter 1457-58 (after 30 Oct 1457), three pages wholly in cipher. Italian. Key: R2853 P87 right (Albertoni 97 f. 75r), the key of R5555, R5556, R5559, R5563 and R5464. Read 17 Dec 2026 (targets/montefeltro1458); p. 2 margin note deciphered only in part.",
      "reading": null,
      "sent": false
     },
@@ -17869,7 +17881,7 @@
    }
   },
   "ottocarretto1458": {
-   "writeup": null,
+   "writeup": "https://cyphersolver.com/ottocarretto1458.html",
    "key": {
     "decode": "R2853, image P82, left page: Cremona, Biblioteca Statale, ms. Albertoni 97 f. 69v, 'Cum d. Otone de Carreto' (key with Otto del Carretto)",
     "lang": "IT"
@@ -17923,7 +17935,7 @@
    }
   },
   "tranchedini1451": {
-   "writeup": null,
+   "writeup": "https://cyphersolver.com/tranchedini1451.html",
    "key": {
     "decode": "R5318 (key sheet 'Nicodemus', Milan State Archives, Carteggio Sforzesco cart. 1597; pencil note 'gennaio 1451'), identified as Nicodemo Tranchedini's key by Brice Dudout (PR #630)",
     "lang": "IT"

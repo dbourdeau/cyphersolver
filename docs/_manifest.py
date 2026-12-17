@@ -89,6 +89,11 @@ PAGES = [
          blurb='The last cipher in a Mamluk secretary&rsquo;s book of cipher verses (University of Pennsylvania, LJS 51, f. 106v) lost its solution with the end of the manuscript. Its 22-sign alphabet was recovered from a red gloss over the first five signs, the word for eyelids repeated three times, and the &#7789;aw&#299;l metre. The seven lines are two Arabic love verses; one damaged word is not read. Corrected on 23 November 2026 after Alan Elbaum&rsquo;s review (the sender&rsquo;s name and seven points of reading).',
          quote='I lay awake, though my eyelids are sound, and did not sleep; she slept and did not lie awake, though her eyelids are sick',
          rights='Images: University of Pennsylvania Libraries, LJS 51, public domain, via OPenn'),
+    dict(slug='tranchedini1451', footer_date='December 2026', label='Nicodemo Tranchedini postscripts', year='undated, 1451&ndash;55 (inferred)', y=1451.5, place='Florence &rarr; Milan', st='solved', stt='known key applied',
+         title='Nicodemo Tranchedini to Francesco Sforza, two cipher postscripts (early 1450s)',
+         blurb='Two short postscripts signed &ldquo;Idem Nicodemus&rdquo;, sent from Florence by Nicodemo Tranchedini to Francesco Sforza, deciphered with his key sheet &ldquo;Nicodemus&rdquo; (DECODE R5318), which Brice Dudout had identified. Jakub Fr&#261;ckiewicz made the sign lists and the reading; here the decodes were reproduced and the doubtful signs checked on the images. 88 of 88 cipher words read: messer Roberto has gone over to Venice, and Gian Filippo Fieschi and Ludovico da Campofregoso are close to agreement against the ruler of Genoa.',
+         quote='&ldquo;messere Roberto nostro e aconzo con Venetiani con mile cavali&rdquo;',
+         rights='Letters: Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 nos. 133 and 135, via DECODE R5433 and R5435 (images not republished); key: the same box, via DECODE R5318'),
     dict(slug='alessandrosforza1452', footer_date='December 2026', label='Alessandro Sforza postscript 1452', year='undated, after 1 August 1452', y=1452.6, place='Milan State Archives (place not named)', st='solved', stt='external key applied',
          title='Alessandro Sforza, cipher postscript signed &ldquo;Idem A. Sfortia&rdquo; (after 1 August 1452)',
          blurb='A cipher postscript signed by Alessandro Sforza: he asks his lord for money to bring his negotiations to an end, says the enemy is right before their eyes on a strong mountain, and asks for orders &ldquo;presto presto&rdquo;. It was read with his own key of 1 August 1452 from the Milanese chancery&rsquo;s key register in Cremona, found by a sweep of unread Milan records; two blind readers and a plan time-stamped before decoding passed the test, and 211 of 213 words are the key&rsquo;s output.',
@@ -104,11 +109,26 @@ PAGES = [
          blurb='A secret instruction from Francesco Sforza, Duke of Milan, countersigned Cichus, written at Lodi on 25 June 1454 between the Peace of Lodi and the Italian League, and filed in the Medici papers at Florence. The contributor tttzqw, with AI agents, recovered a 75-sign homophonic key with nomenclator monograms and nulls by annealing and read 442 of 547 cipher words as sure (80.8%). The leaf is one sheet, not two, the year is written on it, and it carries no address, so the entry&rsquo;s &ldquo;to Cosimo de&rsquo; Medici&rdquo; is not supported. Five monograms and a few runs stay open.',
          quote='&ldquo;lo [?cane] scotato dal aqua calda ha paura dela freda&rdquo;',
          rights='Transcription, key and reading: tttzqw with AI agents; the Archivio di Stato di Firenze photographs are not reproduced'),
+    dict(slug='ottocarretto1458', footer_date='December 2026', label='Francesco Sforza to Otto del Carretto', year='about 1455&ndash;1458', y=1457.5, place='Milan chancery &rarr; Rome', st='partial', stt='external key applied',
+         title='Francesco Sforza to Otto del Carretto in Rome, five cipher letters (about 1455&ndash;1458)',
+         blurb='Five cipher letters of Francesco Sforza to his ambassador at the papal court, Otto del Carretto: Siena, Bologna, the dying Calixtus III and a French protonotary the Duke recommended without meaning it. Jakub Fr&#261;ckiewicz matched them to the key the chancery made for Otto (Cremona, Albertoni 97 f. 69v) and read them; one letter carries the decipherment of its time, and the decode agrees with it at 0.914. 844 of 863 cipher words read; the burnt top of one letter is lost.',
+         quote='&ldquo;Q[ue]sto voria es[s]ere secreto.&rdquo;',
+         rights='Letters: Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 nos. 12, 13, 56 and cart. 1597 nos. 148, 149, via DECODE R5486, R5487, R5530, R5448, R5449 (images not republished); key: Biblioteca Statale di Cremona, ms. Albertoni 97 f. 69v, via DECODE R2853'),
+    dict(slug='montefeltro1458', footer_date='December 2026', label='Federico da Montefeltro to Francesco Sforza', year='1457&ndash;1459', y=1458.0, place='Urbino &rarr; Milan', st='solved', stt='external key applied',
+         title='Federico da Montefeltro to Francesco Sforza, cipher letters (1457&ndash;1459)',
+         blurb='Cipher letters of Federico da Montefeltro, count of Urbino, to the Duke of Milan, and one of Count Jacopo Piccinino in the same key: Piccinino&rsquo;s double game with the King of Aragon, the war on Sigismondo Malatesta, the plague in Urbino and the price of giving back Assisi. Jakub Fr&#261;ckiewicz matched them to Federico&rsquo;s key of 10 June 1457 in the chancery&rsquo;s register (Cremona, Albertoni 97 f. 75r) and read them; 2,428 of 2,446 cipher words read, one name sign open.',
+         quote='&ldquo;me ne so acertato et charamente veduto che ello ingana Re de Aragona et mi&rdquo;',
+         rights='Letters: Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 nos. 81, 82, 85, 89 and cart. 1597 no. 165, via DECODE R5555, R5556, R5559, R5563, R5465 (images not republished); key: Biblioteca Statale di Cremona, ms. Albertoni 97 f. 75r, via DECODE R2853'),
     dict(slug='sforza1597', label='Sforza cipher, cart. 1597', year='1450s&ndash;60s', y=1460.0, place='Milan', st='partial', stt='read in part',
          title='Two Sforza chancery letters in graphic signs (cart. 1597, R5464 and R5463)',
          blurb='Two Italian letters from the Sforza chancery box in Milan, each in its own alphabet of graphic signs. R5464, a report (by Federico da Montefeltro, inferred) on his envoy Pierofelice&rsquo;s mission and the King of Sicily&rsquo;s offer of a league, is deciphered with Federico&rsquo;s key sheet of 1457 at Cremona, matched by Jakub Fr&#261;ckiewicz: 943 of 953 words. R5463, a cipher teacher&rsquo;s letter to Messer Zohane Antonio, gives 241 of 251 words on Prabal Gupta&rsquo;s key as refined by Jakub Fr&#261;ckiewicz.',
          quote='&egrave; gran diferentia da hauerlo secreto ad hauerlo publico &middot; non gli vidi mai rasone n&eacute; regula',
          rights='Images: Archivio di Stato di Milano, via DECODE (not republished)'),
+    dict(slug='gradi1461', footer_date='December 2026', label='Blasio de Gradi letters c. 1461', year='about 1459&ndash;1463 (inferred)', y=1461.0, place='Genoa &rarr; Francesco Sforza, Milan', st='solved', stt='key from adjacent plaintext',
+         title='Blasio de Gradi in Genoa to Francesco Sforza: five cipher letters (about 1459&ndash;1463)',
+         blurb='Five short cipher letters from Genoa to Francesco Sforza, three signed by his agent Blasio de Gradi and two unsigned slips, on a truce, a gouty Venetian go-between, the Castelletto promised to the archbishop, and the galleys and corsairs of Genoa and Provence. The letter values were first taken from a decipherment of the time at the foot of one letter, and the Milanese chancery&rsquo;s register sheet &ldquo;Cum nobili Blasio de Gradi&rdquo; of 22 November 1458, found afterwards, confirms them. 603 of 604 cipher words; one is lost in a hole. Contributed by Jakub Fr&#261;ckiewicz.',
+         quote='&ldquo;l&rsquo;e homo tutto preso de podagra, lo qual se fa portare, ne puo cavalcare&rdquo;',
+         rights='Letters: Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 nos. 91, 159, 160 and cart. 1598 nos. 94, 100, via DECODE (images not republished); key: Biblioteca Statale di Cremona, ms. Albertoni 97, via DECODE R2853'),
     dict(slug='prokhor1470', label='Prokhor&rsquo;s Kormchaia notes', year='3rd quarter 15th c.', y=1465, place='Russia (held in Perm)', st='stuck', stt='not solved',
          title='Bishop Prokhor&rsquo;s Kormchaia: five cipher notes',
          blurb='Four short notes after article endings and a red marginal note, in a round, looped, Greek-looking script, in the Kormchaia that Prokhor, Bishop of Sarai and Podon, gave to the Ferapontov monastery. Marks above the signs look like the manuscript&rsquo;s own superscript vowels. Three notes may open with article numbers (21, 23, 24), two of them the numbers Korogodina proposed; the rest is not deciphered.',
@@ -139,6 +159,11 @@ PAGES = [
     dict(slug='claver1497', footer_date='November 2026', label='Juan Claver to the Catholic Monarchs', year='19 June 1497', y=1497, place='Milan', st='solved', stt='read',
          title='Juan Claver to the Catholic Monarchs', blurb='Claver relays reports of troops leaving Burgundy after the archduke sought French support.', quote='', rights='Archive images linked in Sources'),
     dict(slug='spinelli1512', label='Spinelli to Pedro de Urrea', year='1512', y=1512, place='Venice', st='partial', stt='read in part', title='News from Venice after Ravenna (1512)', blurb='In two letters dated the same day, Giovanni Battista Spinelli reports on the Venetian council, dealings with the pope and the military losses after Ravenna.', quote='65/83 and 71/81 cipher words', rights='Text edition. See the archival references in the sources.'),
+    dict(slug='capituli1520', footer_date='December 2026', label='Summary of the articles with the nauta', year='undated', y=1520.0, place='Milan State Archives (place not named)', st='solved', stt='key from the ciphertext',
+         title='Summary of the articles with the &ldquo;nauta&rdquo;, a Sforza cipher page (undated)',
+         blurb='An undated page in the Sforza cipher box in Milan sums up eight articles binding a party of hired lords, the &ldquo;nauta&rdquo;, to serve with person, state and company, ride within twenty days of an advance of five pays and obey the captains of the [pp.]. Jakub Fr&#261;ckiewicz recovered the key from the ciphertext alone; this project then found the same alphabet, and the signs for <em>che</em>, <em>ff</em> and <em>tt</em>, on the key sheet headed &ldquo;Stephanus Taberna&rdquo; in the same archive. 146 of 153 cipher words read; three code signs stay open.',
+         quote='Che habiino ad obedire li capitanii del [pp.]',
+         rights='Document: Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 19, via DECODE R5493 (image not republished); key sheet: the same series, cart. 1597 no. 11, via DECODE R5311'),
     dict(slug='adrian1520', label='Adrian of Utrecht to Charles V 1520', year='1520', y=1520.69, place='Valladolid &rarr; Charles V', st='solved', stt='key from external plaintext',
          title='Adrian of Utrecht to Charles V, 9 September 1520',
          blurb='Six cipher lines in the regent of Castile&rsquo;s letter during the Comuneros revolt, printed in 1897 without them as not translatable. Brice Dudout rebuilt the Cardinal&rsquo;s dotted trigraph code from his other letters, validated it on a fresh pair (0.882 of characters), and read the paragraph: 43 of 46 words.',
@@ -1973,6 +1998,11 @@ PAGES = [
          blurb='One page of Italian in invented signs and Latin cover words, filed in Maximilian I&rsquo;s chancery papers with its torn clear-text slip. An envoy is to recommend his master to the Pope, who is said to be trading Parma and Piacenza to the Emperor for Modena and Reggio, and to offer money in place of the Duke of Ferrara&rsquo;s. A key rebuilt from the slip reads 123 of 127 cipher words and restores ten words the slip has lost. No person has checked the signs.',
          quote='&ldquo;che noi habiamo esse Citta cha che altro cha noi le habia&rdquo;',
          rights='Haus-, Hof- und Staatsarchiv, Vienna (images not reproduced); transcription, key and reading by Andreas J&auml;ger with Claude (issue #1497)'),
+    dict(slug='verulano1514', label='Bishop of Veroli letters 1513-15', year='undated, about 1513&ndash;1515', footer_date='December 2026', y=1514.0, place='Milan State Archives (places not named)', st='partial', stt='key recovered from ciphertext, partial',
+         title='Two Sforza cipher letters on the bishop of Veroli (about 1513&ndash;1515)',
+         blurb='Two unsigned, undated letters in the Sforza chancery&rsquo;s box of ciphers report talks with the bishop of Veroli, the papal nuncio to the Swiss: a Medici agent called Gorio, whom the writers think bribed; the cardinal of Sion; and the Pope&rsquo;s offer of a larger pension, twenty thousand men hired and Parma and Piacenza given back. One key, recovered from the ciphertext alone by Jakub Fr&#261;ckiewicz and re-run independently here, reads 418 of 491 cipher words. The rest is a torn edge and a hole, four open code signs and letters still to be checked on the image.',
+         quote='&ldquo;estimamo che questo Gorio sia corupto dal [dolus]&rdquo;',
+         rights='Archivio di Stato di Milano, via DECODE (images not reproduced); sign lists, key and readings by Jakub Fr&#261;ckiewicz with Anthropic Claude (issue #2583)'),
     dict(slug='vich1515', label='Vich 1515', year='1515', y=1515.82, place='Pedrezuela &rarr; Rome', st='stuck', stt='key recovered, not read',
          title='Ferdinand the Catholic to Jer&oacute;nimo de Vich, Pedrezuela, 1515',
          blurb='Ferdinand&rsquo;s letter of 26 October 1515 to his ambassador at Rome, almost all in cipher and with no decipherment (AHN Estado 8715 N.73). It is not in the 1511&ndash;12 nomenclator but in a code of three-letter groups and signs that no deciphered letter shares. Transcribed in full, 3,177 tokens. Michael Brackx recovered its symbol alphabet from the ciphertext alone: the code groups stand for syllables inside spelled words as well as for words. A printed quotation of the letter then confirmed a long stretch; it is still decoded, not read.',
@@ -5117,6 +5147,12 @@ IMAGES['claudiamedici1646'] = None
 IMAGES['mazzinghi1478'] = None
 IMAGES['sarzana1477'] = None
 IMAGES['alessandrosforza1452'] = None
+IMAGES['verulano1514'] = None
+IMAGES['capituli1520'] = None
+IMAGES['gradi1461'] = None
+IMAGES['montefeltro1458'] = None
+IMAGES['ottocarretto1458'] = None
+IMAGES['tranchedini1451'] = None
 IMAGES['brandolini1453'] = None
 IMAGES['majesty1624'] = None
 IMAGES['deboli1787'] = None
