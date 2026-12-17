@@ -170,6 +170,40 @@
         "from": "Ciudad Juárez",
         "to": "México"
       }
+    },
+    {
+      "id": "fhfm-4442",
+      "read": "read",
+      "shelfmark": "Fondo Histórico Francisco I. Madero (FHFM), folio 19930; excerpt printed in Narváez 2011, p. 27 n. 3 (catalogue 4442)",
+      "date": "8 October 1911",
+      "year": 1911,
+      "country": "Mexico",
+      "route": "Antonio Sirión Sarabia (Parras) -> Francisco I. Madero",
+      "language": "Spanish",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment: Narváez 2011 prints the excerpt without one, and the catalogue lists it as having no exact decipherment located. The full letter is not online.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 35,
+        "unit": "letters",
+        "measured": true,
+        "file": "contributor_williams_4442/transcription.txt"
+      },
+      "transcription": {
+        "by": "published",
+        "source": "Roberto Narváez, 'La criptografía maderista en la Revolución Mexicana (1910-1911)', Documenta & Instrumenta 9 (2011), p. 27 and n. 3 (https://revistas.ucm.es/index.php/DOCU/es/article/download/38056/36817/43528); the excerpt as quoted in issue #2530 and compared with the article's text layer in the PR review.",
+        "image_quality": "no images",
+        "notes": "Five cipher groups inside a clear sentence; the group OTOHRFM starts with a bare column letter O (a row letter is missing in the letter or in the print). The FHFM original was not seen."
+      },
+      "places": {
+        "from": "Parras",
+        "to": "Mexico"
+      }
     }
   ],
   "system": {
@@ -213,10 +247,13 @@
       "maintainer review by Claude (AI agent) for Daniel Bourdeau, round 32",
       "OpenAI ChatGPT/Codex (Youngwoo Yoon, issue #2196)",
       "PR review of #2196 by an AI agent for the maintainers",
-      "Claude Opus 5.5 (Anthropic), image-check form and re-reading of 7103 (14 Dec 2026)"
+      "Claude Opus 5.5 (Anthropic), image-check form and re-reading of 7103 (14 Dec 2026)",
+      "Google Gemini (William L. L. Williams V, issue #2530), found the match with the key card",
+      "Claude (William L. L. Williams V, issue #2530), checked the cards and the printed groups",
+      "PR review of #2530 by an AI agent for the maintainers (17 Dec 2026)"
     ],
     "first_date": "2026-12-09",
-    "last_date": "2026-12-14"
+    "last_date": "2026-12-17"
   },
   "solution": [
     {
@@ -355,6 +392,24 @@
       "kind": "literature search",
       "what": "One Spanish web search for printed or catalogued decipherments, keys or editions of the 24 May 1911 Madero and Werther telegrams: only UNAM repository records of clear telegrams found. The printed Madero correspondence was not read.",
       "result": "failed"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "key from source",
+      "technique": [
+        "key matching"
+      ],
+      "what": "willwilliams111 (with Google Gemini, checked with Claude; issue #2530) matched the Bonilla Gobernadores sheet (v19) to the five cipher groups Narváez 2011 prints from the Sirión Sarabia letter of 8 Oct 1911 (FHFM folio 19930); the card images were looked at on the CEHM viewer by him, none attached.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "verification",
+      "technique": [
+        "key matching"
+      ],
+      "what": "PR review of #2530 (AI agent, for the maintainers): opened the Narváez article (pp. 27-28, text layer): the excerpt and the folio match; ran the contributor's snippet against key_v19_bonilla_gobernadores.tsv: HRFMTI TLKMFA PRTISOPR OTOHRFM PMFMHAPO = tro pas conc ?ntr arse, all 17 complete pairs decode (chance of 17 pairs inside the sheet's 9 x 9 letters about 1e-15). Clave G.A. on the same groups gives question marks only, and v19 on 4443 likewise, so the two letters use different systems, as Narváez says. Filed as read by the short-text floor.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -410,6 +465,20 @@
         "date": "2026-12-09",
         "note": "Identified the Bonilla Gobernadores sheet (v19) as the key for 7104, 7107 and 7108 and tried it on all three before issue #2196 (PR #1654 and follow-up); Yoon builds on his transcriptions and measure.",
         "source": "https://github.com/dbourdeau/cyphersolver/pull/1654"
+      },
+      {
+        "who": "williamsv",
+        "role": "solution",
+        "date": "2026-12-16",
+        "note": "Matched the Bonilla Gobernadores sheet (v19) to the excerpt of the Sirión Sarabia letter of 8 Oct 1911 and decoded it (catalogue 4442); worked with Google Gemini (found the match) and Claude (checked the cards and the printed groups) as disclosed.",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2530"
+      },
+      {
+        "who": "narvaez",
+        "role": "pointer",
+        "date": "2011-01-01",
+        "note": "Printed the excerpt of the 8 Oct 1911 letter (Documenta & Instrumenta 9 (2011), p. 27 n. 3) and noted that the letters of 1911 do not all use one system.",
+        "source": "https://revistas.ucm.es/index.php/DOCU/es/article/download/38056/36817/43528"
       }
     ],
     "gaps": [
@@ -552,6 +621,30 @@
         "read_share": 0.84,
         "summary": "Madero to González Garza: he is telegraphing the Doctor, will settle the (Puebla) matter on arrival, prefers Cabrera for Veracruz and asks that he prepare the work. Only VERACRUZ is exact.",
         "note": "16 of 19 letters have a key value; the 'gober' run and the Puebla reading are open."
+      },
+      {
+        "doc": "fhfm-4442",
+        "label": "Antonio Sirión Sarabia to Madero, Parras, 8 Oct 1911 (FHFM folio 19930): the excerpt printed by Narváez 2011",
+        "transcription": "contributor_williams_4442/transcription.txt",
+        "decryption": "contributor_williams_4442/decryption.txt",
+        "reading": "contributor_williams_4442/reading.md",
+        "translation": "contributor_williams_4442/translation.md",
+        "language": "es",
+        "state": "read",
+        "read_share": 1.0,
+        "summary": "'Please telegraph me the reason Emilio orders (Clave Adrian) the troops ... to concentrate.' Two cipher words, tropas and conc[e]ntrarse, with one letter supplied; the rest of the letter is not online.",
+        "note": "Read by the short-text floor of the README (under 40 words, at most 2 holes): floor_used. Outside the count of fraction_read, which is Dudout's lot. That sheet v19 is the 'Clave Adrian' of the clear text rests on the decode alone; the card does not carry the name.",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #2530 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-17",
+          "note": "17 pairs decode to tropas conc?ntrarse with v19; one letter supplied (e); excerpt as printed by Narváez 2011."
+        },
+        "cipher_words": 2,
+        "holes": 1,
+        "floor_used": true
       }
     ],
     "fraction_read": 0.744,

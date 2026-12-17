@@ -32,6 +32,15 @@ The independent reader froze 334 baseline slots, including one overwrite. The bl
 - Lines 11 and 12, terminal crosses - read: ь from поступить and прислать; checked: image, decode, transcription; Both words remain bracketed.
 - Line 12, pointed and rounded signs - read: the two pointed 5s give а and the rounded s gives м; checked: image, decode, transcription; This resolves the original baseline’s angular and round readings differently in указы к вамъ.
 
+## Checks of 15 Dec 2026 (write-up)
+
+`validate_ru.py` runs the repository validator on the 336 valued signs with the Russian count model of
+`targets/sirius1921` (ъ scored as ь). The reading scores −2.804 per letter against −3.468 for the best of the
+refits on shuffled ciphertext; verdict pass, and the artificial control does not pass. The model is modern diplomatic
+prose, not Petrine Russian. `python docs/_replay.py peter1721` applies key.tsv to transcription.tsv: 68 of 69
+editorial words are the key's output, the other (пров[и]нции) differs with a mark. The key gives the seven
+context-only words too, so the replay does not test those four values.
+
 ## Remaining gaps
 
 - Line 5, пров[и]нции - blocker: illegible; An ink overwrite masks one baseline glyph. The reading supplies и from context.
@@ -45,4 +54,4 @@ The independent reader froze 334 baseline slots, including one overwrite. The bl
 - [x] known-keys: Tried Bazarova’s two Shafirov tables and compared the 1714 assignment and Soboleva’s Holland table.
 - [x] print: Verified Golikov’s 1794 and 1838 summaries and screened Bychkov’s relevant index. The relationship of the commission witness and the priority of a full reading remain open.
 - [x] key-rebuild: Two separately transcribed inputs gave independent statistical fits. Their reconciliation preserves four contextual values.
-- [x] retry: Compared original image choices by position and rechecked the raised signs, terminal crosses and pointed 5s.
+- [x] retry: Compared original image choices by position and rechecked the raised signs, terminal crosses and pointed 5s. On 15 Dec 2026, `validate_ru.py --context` scored every letter for each of the four context-only signs: the adopted value ranks first of 30 for X, p and 2, and second for a (в scores 0.01 higher per letter than ф; the model is modern Soviet prose, and в is the spelling Вердене). The eight bracketed words stay as they are.

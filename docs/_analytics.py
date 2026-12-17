@@ -100,7 +100,7 @@ def stats(w, ent, ctx, n_sol, n_new, n_chk, n_key, n_tr, n_ct, days, sol_targets
     langs = collections.Counter(l for f in (ent['targets'] if sol_targets is None else sol_targets) if (l := PP.lang_of(profiles.get(f) or {})))
     cents = collections.Counter(century_of(pbf[f]['y']) for f in (ent['targets'] if sol_targets is None else sol_targets) if dated(pbf.get(f)))
     weeks = weeks_of(days)
-    return dict(sol=n_sol, new=n_new, chk=n_chk, key=n_key, scribe=n_tr, ct=n_ct, pt=n_pt, langs=langs, cents=cents,
+    return dict(pts=0, sol=n_sol, new=n_new, chk=n_chk, key=n_key, scribe=n_tr, ct=n_ct, pt=n_pt, langs=langs, cents=cents,
                 n_lang=len(langs), n_cent=len(cents), weeks=len(weeks), streak=longest_streak(weeks), days=days,
                 first=days[0] if days else None, targets=len(ent['targets']))
 
@@ -110,6 +110,7 @@ TIERS = ['Bronze', 'Silver', 'Gold', 'Diamond', 'Master']
 NT = len(TIERS)
 # (key, name, stat, unit singular/plural, thresholds for the five tiers, what it is for, glyph)
 TRACKS = [
+    ('scorer', 'High scorer', 'pts', ('point', 'points'), (10_000, 50_000, 100_000, 250_000, 500_000), 'leaderboard points: full solves weighted by method and ranking score, plus checks, new ciphers and other credits'),
     ('solver', 'Solver', 'sol', ('solution', 'solutions'), (1, 10, 50, 150, 400), 'targets with a solution credit'),
     ('breaker', 'Codebreaker', 'ct', ('key recovered', 'keys recovered'), (1, 5, 20, 50, 100), 'keys recovered by cryptanalysis (from the ciphertext alone, from adjacent plaintext or from external plaintext), on results they authored'),
     ('checker', 'Checker', 'chk', ('check', 'checks'), (1, 10, 50, 120, 300), 'independent checks of readings already here'),
@@ -123,6 +124,7 @@ TRACKS = [
 ]
 # 24x24 line glyphs, drawn in the medal's ink
 GLYPH = {
+    'scorer': '<path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4"/><path d="M12 13v4M8.5 20h7M10 17h4"/>',
     'solver': '<circle cx="8" cy="12" r="3.6"/><path d="M11.6 12H20M17 12v3M20 12v2.4"/>',
     'breaker': '<rect x="5.5" y="11" width="13" height="9" rx="1.6"/><path d="M8.5 11V8a3.5 3.5 0 0 1 6.8-1.2"/><path d="M12 14.6v2"/>',
     'checker': '<path d="M5 12.5l4.2 4.2L19 7"/>',
@@ -359,7 +361,7 @@ def podium(top3, reg, sts, href, avatar):
         lead = max((k for k, _, _ in MIX[:5]), key=lambda k: mc[k])
         lab = dict((k, l) for k, l, _ in MIX)[lead]
         out.append(f'<a class="pod p{i + 1}" href="{href(w)}"><span class="pr">{i + 1}</span>{avatar(c, 72 if i == 0 else 60, "pav")}'
-                   f'<b>{e(c["name"])}</b><span class="pn">{len(ent["targets"]):,} targets</span><span class="pm">mostly {e(lab.lower())}</span>'
+                   f'<b>{e(c["name"])}</b><span class="pn">{st.get("pts", 0):,} points</span><span class="pm">mostly {e(lab.lower())}</span>'
                    f'{medal_strip(st, 3, 20)}<span class="pstep"></span></a>')
     return '<div class="podium">' + ''.join(out) + '</div>'
 
@@ -418,7 +420,7 @@ def dashboard(ctx, sts, today, reg, href, avatar, model_counts):
 <figure class="dcard"><figcaption>Centuries of the ciphers</figcaption>{cents}</figure>
 </div>
 <h3 class="listhead" id="badges">Badges</h3>
-<p>Ten badges, each in five tiers: <b>Bronze</b>, <b>Silver</b>, <b>Gold</b>, <b>Diamond</b> and <b>Master</b>. They come from the same credits as the table, so a new credit moves a person up at the next build. Each person&rsquo;s page shows their cabinet, with the progress to the next tier.</p>
+<p>Eleven badges, each in five tiers: <b>Bronze</b>, <b>Silver</b>, <b>Gold</b>, <b>Diamond</b> and <b>Master</b>. They come from the same credits as the table, so a new credit moves a person up at the next build. Each person&rsquo;s page shows their cabinet, with the progress to the next tier.</p>
 {badge_hall(sts, reg, href, avatar)}
 </div>'''
 

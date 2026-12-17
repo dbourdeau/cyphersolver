@@ -45,7 +45,7 @@
       "monoalphabetic",
       "nomenclator"
     ],
-    "summary": "Four monoalphabetic numeric letter alphabets switched by section via single-digit indicators (6: 10-32 forward; 3: 10-32 shifted; 5: 33-55 forward; 1: newly recovered Alphabet F 70=a, 100=c..109=n, 90=o..99=y) with period-separated words plus 3-digit nomenclator codes. No homophones within a section.",
+    "summary": "Four numeric alphabets with single-digit switches (6 for A, 3 for B, 5 for C and 4 for E), period-separated words and three-digit nomenclator codes. On 0125R, table E runs from 78 = a to 100 = z.",
     "symbol_kind": "digits",
     "digit_groups": {
       "width": "1-3",
@@ -67,19 +67,19 @@
         "places",
         "common words"
       ],
-      "unread_groups": 1
+      "unread_groups": 0
     },
     "nulls": {
       "present": false
     },
     "key_order": "alphabetical",
     "word_division": "kept",
-    "sibling_key": "Same monoalphabetic-by-section system as targets/paets1673_feb/ (4332), targets/paets1673_mar/ (4333), targets/paets1674_oct/ (4336), targets/paets1675_feb/ (4339), targets/paets1675_mar/ (4340), and targets/paets1675_jun/ (4341), extended here with newly recovered Alphabet F (indicator 1)."
+    "sibling_key": "Same monoalphabetic-by-section system as targets/paets1673_feb/ (4332), targets/paets1673_mar/ (4333), targets/paets1674_oct/ (4336), targets/paets1675_feb/ (4339), targets/paets1675_mar/ (4340), and targets/paets1675_jun/ (4341). Table E matches paets1673_mar (indicator 4)."
   },
   "conditions": {
     "prior_solution": {
       "exists": "no",
-      "where": "No contemporary decipherment on scans 0124R-0128R and no glossed duplicate in inv. 385; no printed edition found. Thirteen of the 14 three-digit codes are attested by contemporary glosses on sibling Paets letters in inv. 385.",
+      "where": "No contemporary decipherment on scans 0124R-0128R and no glossed duplicate in inv. 385; no printed edition found. Sibling glosses support all 14 codes, including 336 on 0138L–R.",
       "found": "not found",
       "used": false
     },
@@ -90,7 +90,7 @@
       "sibling key"
     ],
     "attack": "sibling key",
-    "human_role": "minimumnz (contributor) directed the AI sessions that transcribed all nine pages (0124R-0128R), applied Alphabets A-C and 13 sibling-glossed codes, recovered Alphabet F (indicator 1) on 0125R, ran 2x-3x zoomed re-checks, and produced the Dutch reading and English translation.",
+    "human_role": "minimumnz (contributor) directed the AI sessions that transcribed all nine pages (0124R-0128R), applied Alphabets A-C and 13 sibling-glossed codes, transcribed the switch on 0125R, ran 2x-3x zoomed re-checks, and produced the Dutch reading and English translation.",
     "tools": [
       "decode.py (stateful deterministic key application)",
       "Nationaal Archief IIIF crops"
@@ -99,7 +99,7 @@
       "LLM vision and cryptanalysis sessions"
     ],
     "first_date": "2026-12-08",
-    "last_date": "2026-12-08"
+    "last_date": "2026-12-15"
   },
   "solution": [
     {
@@ -120,12 +120,12 @@
     {
       "date": "2026-12-08",
       "kind": "hypothesis",
-      "what": "Recovered Alphabet F (indicator 1: 70=a, 100=c..109=n, 90=o..99=y) from the 32-word cipher passage on scan 0125R (19 distinct letters attested in continuous Dutch diplomatic prose).",
+      "what": "Originally proposed a sixth alphabet on 0125R. Withdrawn by minimumnz in #2055 after comparison with table E.",
       "technique": [
         "key-structure hypothesis",
         "contextual inference"
       ],
-      "result": "worked"
+      "result": "failed"
     },
     {
       "date": "2026-12-08",
@@ -138,13 +138,19 @@
       "kind": "verification",
       "what": "Maintainer review, round 23: 351 cipher words, 2 holes (1 code, 1 slip), 349 sure, 0.9943, recounted from the reading; the reading-audit counter gives 393 words read and 2 holes (393 of 395), 0.995. decode.py reproduces the decryption (89 runs, 1,818 groups, 80 distinct). The inv. 385 sweep rests on the contributor's record (archive not reachable from the review); the code values agree across the seven Paets folders. Read, method read with known key (A, B, C unchanged and 13 code values from sibling glosses; F, about 9% of the cipher words, recovered here from the ciphertext). first_break removed and 'contemporary decipherment' taken off the verification list. The retry line was missing and is added.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "verification",
+      "what": "CraigVG proposed the two corrections in #2055. On the full scans minimumnz preferred indicator 4 (table E) and 336 = Paus. The conversion reproduces all 156 letters in 25R-06 through 25R-14. The original transcription is preserved.",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read",
     "key": "partial",
     "method": "read with known key",
-    "method_basis": "Paets's Alphabets A, B, and C (indicators 6, 3, 5) and 13 contemporarily glossed sibling codes from inv. 385, extended with newly recovered Alphabet F (indicator 1, 19 attested letters on 0125R), decode 349 of 351 cipher words across all nine pages (0.9943); 1 unglossed 3-digit code (336) and 1 single-letter slip ([h]et) remain holes. All 176 scans of inv. 385 have been checked.",
+    "method_basis": "Paets’s tables A, B, C and E (indicators 6, 3, 5 and 4) and 14 sibling glosses give the reading, including 336 = Paus on the evidence of 0138L–R.",
     "contribution": [
       "key extended or corrected",
       "transcription"
@@ -158,7 +164,7 @@
       {
         "who": "minimumnz",
         "role": "solution",
-        "note": "complete 9-page transcription of scans 0124R-0128R (89 runs, 1,818 tokens), recovery of Alphabet F (indicator 1), application of Alphabets A-C and 13 sibling-glossed codes, Dutch reading with italic cipher markup, and English translation",
+        "note": "Transcribed and decoded all nine pages, wrote the Dutch reading and English translation, and checked the proposed corrections against the full scans in #2055.",
         "date": "2026-12-08",
         "source": "https://github.com/minimumnz",
         "published": false
@@ -166,7 +172,7 @@
       {
         "who": "contemporary",
         "role": "key or decipherment used",
-        "note": "contemporary interlinear glosses on sibling 1673-1675 Paets letters in inv. 385 attesting 13 nomenclator codes (137, 160, 255, 263, 308, 312, 323, 364, 366, 390, 397, 401, 404)",
+        "note": "contemporary interlinear glosses on sibling 1673-1675 Paets letters in inv. 385 attesting 14 nomenclator codes (137, 160, 255, 263, 308, 312, 323, 336, 364, 366, 390, 397, 401, 404)",
         "date": "1673",
         "published": false
       }
@@ -183,35 +189,36 @@
         "state": "read",
         "cipher_markup": "*",
         "summary": "Paets reports Imperial Ambassador's assessment that peace on the Treaty of the Pyrenees is impossible without settling for Franche-Comte alone, urges cultivating Charles II and Parliament, exposes Spanish judicial corruption and bribery over the confiscated ship de Nathan, defends Tromp's fleet withdrawal from Catalonia, reports Madrid's reaction to the lifting of the siege of Oudenaarde, and adds a 25 Oct postscript on the Queen Regent's complaints.",
-        "read_share": 0.9943,
+        "read_share": 0.9972,
         "cipher_words": 351,
-        "holes": 2,
-        "note": "Counted strictly over *italicized* cipher words in reading_1674-10-24.md (each *{code}* counts as 1 cipher word): 349 sure cipher words of 351 (0.9943). Two holes: 1 unglossed 3-digit code ([336]) + 1 single-letter encipherer slip ([h]et). Zero untranscribed pages.",
+        "holes": 1,
+        "note": "Each italicized code in braces counts as one word. Code 336 gives Paus. The supplied article [den] is outside the cipher. Only [h]et remains a hole. The review below predates #2055.",
         "reading_review": {
           "grade": "A",
-          "by": "Claude (maintainer review, 8 Dec 2026)",
-          "date": "2026-12-08",
+          "by": "PR review of #2487 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-16",
           "reader_kind": "model",
-          "note": "Read as sentences by the maintainer review (a model): continuous Dutch across 0124R-0128R, the Alphabet F passage included; only one code and one slip are holes."
+          "independent": true,
+          "note": "Re-read reading_1674-10-24.md and translation against the corrected decryption: continuous Dutch across 0124R-0128R, the 0125R passage now under table E (indicator 4); decode.py reruns (89 runs, 1,818 groups); the table E rows equal paets1673_mar's; 336 = Paus is consistent with the gloss on scan 0138 (opened, hard to read) and the context. One slip ([h]et) is open. Earlier review (8 Dec 2026) read the F passage."
         }
       }
     ],
     "key_file": "key.tsv",
-    "notes": "Catalogue 4337 (NL-HaNA 3.01.18 inv. 385, scans 0124-0128). 100% of all nine pages transcribed in full, Alphabet F (indicator 1) newly recovered, and all 176 scans of inv. 385 inspected.",
-    "fraction_read": 0.9943,
+    "notes": "Catalogue 4337. The switch on 0125R is 4 (table E). The original transcription retains the earlier labels for comparison in #2055.",
+    "fraction_read": 0.9972,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "reading_1674-10-24.md: 349 sure *italicized* cipher words of 351 (2 holes: 1 unglossed 3-digit code + 1 encipherer slip)",
+    "fraction_read_source": "reading_1674-10-24.md, 350 of 351 italicized cipher words, counting each braced code once. The slip [h]et is the only hole.",
     "codes_open": {
-      "open": 1,
+      "open": 0,
       "total": 14,
-      "tokens_open": 1
+      "tokens_open": 0
     },
     "gaps": [
       {
-        "item": "1 unglossed 3-digit nomenclator code, 336 (1 occurrence)",
-        "blocker": "open-codes",
-        "detail": "all 176 scans (0001-0176) of inv. 385 inspected; 336 does not appear glossed anywhere in the inventory; probable value stays a hole"
+        "item": "[h]et at 28L-01",
+        "blocker": "no-key-material",
+        "detail": "The clerk wrote 13 (d) in place of 17 (h). No glossed duplicate settles the slip."
       }
     ]
   }

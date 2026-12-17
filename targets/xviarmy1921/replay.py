@@ -88,6 +88,7 @@ def audit(write=False):
     projections(write)
     words=['wire\tstart\tend\tstatus\toutput_without_nulls\teditorial']
     total=right=0
+    unread=set() if write else {t['doc'] for t in json.loads(read('profile.json'))['outcome']['texts'] if t.get('state')=='decoded, not read'}
     for n in wires:
         ps,_=build(n)
         plain=string(ps)
@@ -124,11 +125,12 @@ def audit(write=False):
             item=next(t for t in o['texts'] if t['doc']==n)
             assert (count,count-exact,round(exact/count,6))==(item['cipher_words'],item['holes'],item['read_share']),n
         print(f'{n}  {exact}/{count}   {count-exact} holes')
-        total+=count
-        right+=exact
+        if n not in unread:
+            total+=count
+            right+=exact
     output('words.tsv','\n'.join(words)+'\n',write)
     if not write:assert round(right/total,6)==o['fraction_read']
-    print(f'All transmissions {right}/{total} estimated words. {total-right} holes.')
+    print(f'Messages read in part {right}/{total} estimated words. {total-right} holes.')
 
 # docs/_replay strips Cyrillic. Use an injective two-letter transport avoiding
 # its i/j and u/v mergers. Compare the diplomatic division, including every

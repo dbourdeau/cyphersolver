@@ -113,6 +113,15 @@
    "kind": "control",
    "what": "Project check: the key decrypts the 1,668 letters of the cipher groups; 95.2% of them agree with the contributor's decryption; against 300 shuffled keys a word-list test gives 35.2% for the key, mean 17.7% and best 34.5% for the shuffles, a weak separation (VERIFICATION.md). No scan compared.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Issue #2381: opening and cipher lines 1-7 of c. 15r compared with transcription.txt, key.tsv and decryption.txt; no key value changes. Proposals: L05.4 6337 for 6377?, L05.8 dotted 1 for the punctuation reading, L06.6-8 25 joined to 376241 with {12} left open. Crops of L05 and L06 on the Estense IIIF image (15 Dec 2026, one AI reader) do not separate 3 from 7. Held as proposals; transcription, key and counts unchanged (issue #2381, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader)",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -146,6 +155,13 @@
     "note": "lead row 22 of research/dudout_leads_2026-10-29/candidates.json, merged as catalogue 1569 on 29 Oct 2026; the folder's documents are in that lead (credit for the lead's finder, issue #969)",
     "date": "2026-10-29",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/969"
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "note": "with Gemini (transcription) and OpenAI Codex (image check) as AI tools under his direction, all model work internal; he reports having reviewed the check: lines 1-7 of c. 15r compared with the transcription and key; proposed 6337 at L05.4, a dotted 1 at L05.8 and 25 joined to 376241 on L06; no key values changed",
+    "date": "2026-12-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2381"
    }
   ],
   "gaps": [

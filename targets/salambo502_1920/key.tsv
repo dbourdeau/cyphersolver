@@ -1,0 +1,34 @@
+# Column read-out order (plaintext columns numbered from 1 at the left): fill the cipher down the columns in this order, then read across (issue #2243).
+# 502 only: 50 blank positions are inserted after cipher group 65 (ukniv) and 5 after group 179 (vokiv), counted on the unpadded text, so that 933 + 55 = 988 = 31 x 32; both placements are provisional (neither is marked on the scan).
+position	plaintext_column
+1	5
+2	27
+3	1
+4	8
+5	3
+6	7
+7	9
+8	29
+9	4
+10	26
+11	11
+12	10
+13	12
+14	22
+15	30
+16	20
+17	13
+18	18
+19	23
+20	31
+21	16
+22	28
+23	17
+24	2
+25	14
+26	19
+27	24
+28	21
+29	6
+30	15
+31	25

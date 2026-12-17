@@ -327,7 +327,7 @@ def build():
     if IM_START in s: s = re.sub(re.escape(IM_START) + r'.*?' + re.escape(IM_END), lambda _: iblock, s, flags=re.S)
     else: s = s.replace('\nSURVEYS = (', '\n' + iblock + '\nSURVEYS = (', 1)
     bs.write_text(s, encoding='utf-8')
-    # results ledger (results.json; the README tables are written from it): the write-up link goes to the item's page
+    # results ledger (results.json; the RESULTS.md tables are written from it): the write-up link goes to the item's page
     sys.path.insert(0, str(ROOT / 'docs'))
     import _results as R
     data = R.load()
@@ -337,7 +337,7 @@ def build():
                 row['where'] = re.sub(r'(\[`targets/%s/`\]\(targets/%s/\) · \[write-up\]\(https://(?:cyphersolver\.com|dbourdeau\.github\.io/cyphersolver)/)lasry-bnf\.html\)'
                                       % (re.escape(m['slug']), re.escape(m['slug'])), r'\g<1>%s.html)' % m['slug'], row['where'])
     R.save(data)
-    R.sync_readme(data)
+    R.sync_results(data)
     print(len(man), 'pages')
 
 

@@ -22,4 +22,6 @@ The alphabet outside the observed signs follows from the proposed rule. A second
 
 Source gallica.bnf.fr / Bibliothèque nationale de France. Didier Müller cropped and indexed the facsimiles. Daniel Navarro Leiva published comparison transcriptions. Craig Vander Galien directed the AI-assisted reading and takes responsibility for it. [Source index](https://www.apprendre-en-ligne.net/crypto/Figaro/index.php) · [Prior-art checks](PRIOR_ART.md)
 
+Second reader, 14 Dec 2026 (issue 2341): Brice Dudout, a maintainer, with Claude Opus 5.5 drafting, made a blind transcription of the whole notice from the public image and decoded it with the published key: all 25 numbers agree. The smeared seventh number (23) has both digits visible, as in "Transcription doubts". The unused letters rest on the alphabet rule, as stated here. Credited as a verification, not as independent verification (a maintainer).
+
 The [key](key.tsv) replay: `python docs/_replay.py figaro1882linette --check` applies the key to the transcription and compares the output with the French reading: all 25 numbers are the key's output. `python3 targets/figaro1882linette/replay.py` also checks the decryption and validation files and that the key follows the stated alphabet rule. The repository's French statistical test reports "too short" for this notice.

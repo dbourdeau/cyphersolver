@@ -1,0 +1,272 @@
+{
+ "schema_version": 1,
+ "target": "polyak80264",
+ "title": "Slovak MZV telegrams 80264/1944 (Bern, 10 Sep 1944, HCPortal 411; catalogue 5489, part) and 80226/1944 (Bern, 7 Aug 1944, HCPortal 393; catalogue 5488), one key",
+ "documents": [
+  {
+   "id": "80264",
+   "read": "read in part",
+   "shelfmark": "Slovenský národný archív, Bratislava, Ministerstvo zahraničných vecí, box 42, telegram 80264/1944 (HCPortal 411)",
+   "date": "10 Sep 1944",
+   "year": 1944,
+   "country": "Slovakia",
+   "route": "Bratislava (Polyák, Foreign Ministry) -> Bern",
+   "places": {
+    "from": "Bratislava",
+    "to": "Bern"
+   },
+   "language": "Slovak",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No earlier reading of this telegram found (hcsolve, the AI register's postcard series is a different set; PR review 17 Dec 2026)."
+   },
+   "length": {
+    "tokens": 265,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_80264.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "HCPortal photograph of HCP 411, typed by the contributor (prinz-ai with GPT-6.3 Astra, issue #2526) and reviewed by him against the photograph; compared group by group with the 1024 px image by the PR review",
+    "image_quality": "fair",
+    "notes": "Typewritten five-letter groups under a numerical header, indicator group excluded from the body count; faint or overstruck letters in places (see NOTES.md, Transcription doubts)."
+   }
+  },
+  {
+   "id": "80226",
+   "read": "read",
+   "shelfmark": "Slovenský národný archív, Bratislava, Ministerstvo zahraničných vecí, box 42, telegram 80226/1944 (HCPortal 393)",
+   "date": "7 Aug 1944",
+   "year": 1944,
+   "country": "Slovakia",
+   "route": "Bratislava (Polyák, Foreign Ministry) -> Bern",
+   "places": {
+    "from": "Bratislava",
+    "to": "Bern"
+   },
+   "language": "Slovak",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No earlier reading of this telegram found (hcsolve, the AI register's postcard series is a different set; PR review 17 Dec 2026)."
+   },
+   "length": {
+    "tokens": 95,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_80226.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "HCPortal photograph of HCP 393, typed by the contributor (prinz-ai with GPT-6.3 Astra, issue #2527) and reviewed by him against the photograph; compared group by group with the 1024 px image by the PR review",
+    "image_quality": "fair",
+    "notes": "Typewritten five-letter groups under a numerical header, indicator group excluded from the body count; faint or overstruck letters in places (see NOTES.md, Transcription doubts)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition",
+   "superencipherment"
+  ],
+  "summary": "Three successive irregular columnar transpositions with one rank row per stage, an indicator group removed first and a numerical header, no code book (the contributor's R / XQ procedure, as in Antal, Zajac and Grosek, HistoCrypt 2020).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 26,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true,
+   "count": 3
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "sibling_key": "80226 (HCP 393) uses the key of 80264 (HCP 411) with another start rank; the key was recovered from 80264 first.",
+  "notes": "Not a substitution: the letters of the Slovak plaintext are only moved. X marks separators and padding."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "no earlier reading of these telegrams found (JOPPA5 hcsolve has only HCP 393 unsolved and HCP 409; the AI register's pc_hcp_* entries are the portal's postcard series)",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "known plaintext",
+   "sibling key"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Daniel Bourdeau supplied nothing target-specific; the contributor prinz-ai (with GPT-6.3 Astra) transcribed, recovered the keys and read the sheets; the PR review was made by an AI agent for the maintainers.",
+  "tools": [
+   "OpenAI ChatGPT / Codex (GPT-6 family), Python 3 and a C++17 belief-propagation solver with OpenMP (the contributor)",
+   "decode.py (this folder)"
+  ],
+  "models": [
+   "claude-sonnet-5-5"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-16",
+  "last_date": "2026-12-17"
+ },
+ "solution": [
+  {
+   "date": "2026-12-16",
+   "kind": "transcription",
+   "what": "prinz-ai (with GPT-6.3 Astra) transcribed 80264/1944, 80226/1944 from the HCPortal photographs, keeping the numerical headings and group breaks, and reviewed the typed letters against the photographs (contributor's work log, issue #2526 and #2527)",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching",
+    "key matching"
+   ],
+   "what": "80264/1944: Trial text: JOPPA5's published Madrid reading of HCP 409 (80262, a Kryha-machine telegram, different system) shortened in two different ways, one for 80264 and one for 80268; a three-stage belief-propagation search over widths 16-22 and start ranks 1-9 gave rows whose best fixed trial matched 219 of 265 letters of 80264 (the contributor: scores against imperfect guesses), and the rows then read the whole sheet (contributor's account; his solver was not run here). The same rows, rotated, read 80226.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching",
+    "key matching"
+   ],
+   "what": "80226/1944: The key of 80264 (rows FPHAELQBGINKDOMCJ, KGFAORPJEQDHMCINSBL and TDIAQKEOCJNRGBHFLSPM as extraction orders, A = leftmost column) rotated so that rank 2 starts each row instead of rank 4. The contributor says this needed no guess for the August plaintext and that the same setting also reads all 19 groups of 75261/1943 (HCP 311), which has an archival draft (not checked here). A retrospective letter-pair comparison with the Madrid text ranked the recovered setting first of 6,460 rotations; made after the key was recovered, not used here as evidence.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "PR review (an AI agent): key.tsv and decode.py written from the issue text; decode.py gives the contributor's literal output for every sheet of this folder and the output encrypts back to the typed body letter for letter; word counts recomputed from the bracketed Slovak lines and equal to the contributor's; group-by-group comparison of the typed lines with the 1024 px HCPortal photographs (HCP 411; HCP 393). The contributor's replay folder returned 404; his solver runs were not repeated; the repaired single letters are not resolvable at 1024 px.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "transcription",
+   "what": "Write-up (an AI agent): the HCPortal original photographs of HCP 411 and HCP 393 (3024 x 4032 px) read line by line against the transcriptions, every group carrying a supplied or overtyped letter enlarged. 80264 line 6 group 6, third letter: an h and an o struck at one place, transcribed O (the sense wants alebo); decryption regenerated with decode.py, 40 -> 41 of 45 words. The u/v overstrike of line 5 group 6 gives neither the Č of dokončuje; the other supplied letters are typed as transcribed (slips of the sheet). 80226: all 20 groups agree; VAEPS shows an a and an e struck at one place, the A wanted by the sense being on the sheet.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-16",
+   "verdict": "not applicable",
+   "notes": "a transposition: the plaintext letters are only moved, so there is no token-to-reading key whose n-gram score can be tested against random or refitted keys; the check is that the rows re-encrypt the typed body exactly (decode.py)"
+  },
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "80264: key recovered with a shortened trial from JOPPA5's published Madrid reading of HCP 409; 80226: the same key rotated to start rank 2 (the contributor calls it an existing key newly matched; classed here with the key's origin, external plaintext, the key being nowhere on record before it was rebuilt). Daniel Bourdeau decides whether 80226 is better classed 'read after matching with key from external sources'.",
+  "contribution": [
+   "none"
+  ],
+  "class": "read in part",
+  "key": "recovered",
+  "fraction_read": 0.923,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading*.md: words, a word with a supplied letter counted as a hole (contributor's rule, recomputed by the PR review from the bracketed Slovak lines)",
+  "key_file": "key.tsv",
+  "key_evidence": "Continuous Slovak from both sheets under one key (80264 and, with another start rank, 80226, whose text cites no. 80216, the docket named in the archive's own description of 80226); the Stockholm sheet 80268 carries the same message with a different key; the key was found with a trial text from outside (JOPPA5's Madrid reading), not from the sheet.",
+  "provenance": "contributed",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "credits": [
+   {
+    "who": "prinz-ai",
+    "role": "solution",
+    "note": "Credit asked: prinz and GPT-6.3 Astra. Transcription, key and reading of 80264/1944, 80226/1944 (OpenAI ChatGPT / Codex, Python 3, C++17 belief-propagation solver).",
+    "date": "2026-12-16",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2526 ; https://github.com/dbourdeau/cyphersolver/issues/2527"
+   },
+   {
+    "who": "pavuk",
+    "role": "key or decipherment used",
+    "note": "JOPPA5's published Madrid reading of HCP 409 (80262) was shortened and used as the trial text from which the key was recovered.",
+    "date": "2026-10",
+    "source": "https://github.com/JOPPA5/hcsolve/blob/main/ciphers/hcp-409/SOLUTION.md"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "80264",
+    "label": "80264/1944 · Bern · 10 Sep 1944",
+    "state": "read in part",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2526 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-17",
+     "note": "Continuous Slovak (no Czechoslovak troops in Slovakia, bands of saboteurs, cleansing nearly complete); parallel to JOPPA5's 80262 text; 5 single-letter repairs. (17 Dec 2026 write-up: 4 after the image pass, one overstrike read as the o the sense wants.)"
+    },
+    "language": "sk",
+    "transcription": "transcription_80264.txt",
+    "decryption": "decryption_80264.txt",
+    "reading": "reading_80264.md",
+    "translation": "english_80264.txt",
+    "summary": "Polyak to Bern, the continuation: no Czechoslovak or Czech troops in Slovakia, only bands of saboteurs and misled Slovaks; the whole population except the Czech agents is for independence; the 'cleansing' is nearly complete (the sender's claims).",
+    "cipher_words": 45,
+    "holes": 4,
+    "read_share": 0.911,
+    "floor_used": false,
+    "note": "Counted by the contributor's bracket rule (a word with any supplied letter is a hole), recomputed by the PR review from the bracketed Slovak lines; not run through research/reading_audit/v2_score.py."
+   },
+   {
+    "doc": "80226",
+    "label": "80226/1944 · Bern · 7 Aug 1944",
+    "state": "read",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2527 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-17",
+     "note": "One 20-word Slovak instruction citing no. 80216 and the diplomatic passport; key re-encrypts all 95 letters; one supplied letter (Ty[m]); scan matched on 19 of 20 groups at 1024 px."
+    },
+    "language": "sk",
+    "transcription": "transcription_80226.txt",
+    "decryption": "decryption_80226.txt",
+    "reading": "reading_80226.md",
+    "translation": "english_80226.txt",
+    "summary": "Polyak to the legation in Bern, 7 Aug 1944: communicate instruction No. 80216 and take back the diplomatic passport; this also deals with your No. 22 (the heading says 21).",
+    "cipher_words": 20,
+    "holes": 1,
+    "read_share": 0.95,
+    "floor_used": true,
+    "note": "Read only by the short-text floor (README Conventions): 20 cipher words, 1 hole, under 40 words. The contributor's count; recounted by the PR review."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "80264/1944: 4 words with a supplied letter (vôbe[c], český[c]h, záškodn[í]kov, dokon[č]uje): single letters typed wrong on the sheet, or a u/v overstrike, seen at full resolution",
+    "blocker": "needs-physical-access",
+    "detail": "only a clear draft or a received copy of 80264, if one survives in the Ministry files of the Slovak National Archives, could give the intended letters; none is online"
+   },
+   {
+    "item": "80226/1944: Ty[m] (the letter is absent from the sheet) and the heading 'Vase 21' against the body's 'vaše dva dva' (22)",
+    "blocker": "needs-physical-access",
+    "detail": "the legation's telegram no. 21 or 22, or a clear draft of 80226, in the Slovak National Archives; not online; one hole in 20 words is within the short-text floor"
+   }
+  ],
+  "notes": "Read in part: 80264 41 of 45 words (91.1%, 4 holes) after the full-resolution image pass of the write-up (17 Dec 2026; 40 of 45 before), 80226 19 of 20 words (95.0%, one hole, short-text floor); 60 of 65 words (92.3%) together. 80264 and 80226 are one target because their rank rows are cyclic rotations of each other (by 15, 6 and 3 places). Catalogue 5489 is the combined entry for the four September sheets; by the one-key-one-entry rule it is split in four (maintainers, new ids); 80226 is catalogue 5488."
+ }
+}

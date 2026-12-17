@@ -1,0 +1,54 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "funck_perman1711 H1 (Perman/Funck/Müllern 1711 key -> untouched Funck 40006065 0070L-0070R dispatch, 305 codes)",
+ "measured_at": "2026-12-13T18:58:59Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "5d777afb8ef893b72abfccaa4272cfb43d4450f081fa6c0d1e125ee9c325d94e",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "848de812e4604d68527910b41f2c83903ddb35a7bdbfe63b23e3d9fdcf0e96d3",
+  "key_v1.tsv": "580bc0f8213892faff3098a69d771cb28ecdb7f034229b91b6782c907e7ff7f9",
+  "holdout_0070.txt": "f07cc9786a0ee929c926ebbb2a39c1b1239a19b501f0281b02f45cbe7cbd0028",
+  "holdout_reference_0070.txt": "05d843b11dca88ec517fa22fc83e87a30896704519ad6faa763fd31822cbe456"
+ },
+ "git": {
+  "manifest_commit": "6bc9ac05e88b315c615dea315dce42c42d31e1a0",
+  "manifest_commit_on_remote": [
+   "fork/funck_perman1711"
+  ],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-13T18:58:41Z"
+  },
+  "head_at_measure": "6bc9ac05e88b315c615dea315dce42c42d31e1a0"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.15.2",
+ "metric": "char",
+ "groups": 305,
+ "coverage": 0.9016,
+ "score": 0.6845,
+ "controls": {
+  "n": 200,
+  "seed": 20261213,
+  "best": 0.2797,
+  "p95": 0.2341,
+  "mean": 0.1689,
+  "sd": 0.0412,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 12.52,
+ "criterion": {
+  "threshold": 0.75,
+  "margin": 0.3,
+  "bar": 0.75
+ },
+ "verdict": "NOT VALIDATED"
+}

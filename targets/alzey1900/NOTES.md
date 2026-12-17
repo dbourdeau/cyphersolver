@@ -14,6 +14,8 @@ The cold direct word counts were 44/54 for Alzey and 38/52 for the rose card. It
 
 From the repository root, run `python -I targets/alzey1900/verify.py` and `python docs/_replay.py alzey1900 --check`. The first script reproduces both sets of shuffle scores with the repository's German lexicon and checks the bracket accounting. The second checks that the key reproduces the editorial reading wherever it is unmarked.
 
+The write-up added a letter-model test (`python docs/_validate.py alzey1900`, 15 December 2026): `mk_validation.py` pairs each sign of both cards with its `key.tsv` value in `validation.tsv`. On 472 valued signs, model de-modern, the key output scores -1.985 per letter, random keys -6.914 (z 6.0, n=200) and the best of six refits on shuffled ciphertext -4.103; verdict pass.
+
 ## Transcription doubts
 
 - A opening and line 2 - read: `K3d:28` with *Kindchen* supplied, `d?9` for *dir*; checked: image, decode, two transcriptions. The inner sign of the endearment and the middle pronoun figure remain faint.

@@ -1,0 +1,183 @@
+{
+ "target": "wartenberg1632",
+ "schema_version": 1,
+ "title": "Count Johann of Hohenzollern-Sigmaringen to Bishop Franz Wilhelm von Wartenberg, Munich, 26 February 1632: seven cipher runs read, key rebuilt from the clerk's marginal decipherment",
+ "documents": [
+  {
+   "id": "f493r",
+   "read": "read",
+   "shelfmark": "Niedersächsisches Landesarchiv, Abteilung Osnabrück, Rep 100 Abschnitt 1 Nr. 43, fol. 493r-v",
+   "date": "1632-02-26",
+   "year": 1632,
+   "country": "Holy Roman Empire",
+   "route": "München, Johann Graf von Hohenzollern(-Sigmaringen) → Franz Wilhelm von Wartenberg, Bishop of Osnabrück (answering his letters from Brussels of 31 Jan and 6 Feb 1632)",
+   "language": "German",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "margin"
+    ],
+    "source": "Contemporary decipherment in the left margin of fol. 493r, each note keyed to its run by a mark (α β γ δ ε ξ H)."
+   },
+   "length": {
+    "tokens": 648,
+    "distinct": 17,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://arcinsys-digitalisate.niedersachsen.de/nla_os/rep_100/abschnitt_1_nr._43/m_os_rep_100_abschnitt_1_nr._43_aufn_0500.jpg",
+    "image_quality": "good",
+    "notes": "Transcribed by Duet (Claude), checked on the image by Claude (seven words corrected), and nine doubtful signs read blind by a human reader (sheet HZ, williams_blindcheck_20261216/)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One sign per letter in a set of 17 signs (digit shapes, Greek-like shapes, a cross); several signs stand for two or three letters (+ r/t, w s/f, c c/z, m u/v/w, 8 i/ü/y, E e/ö). Word division kept; no code words seen.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 17,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "before attempt",
+   "used": true,
+   "where": "The clerk's decipherment in the margin of fol. 493r. research/vetting_legacy_2026-11/out_04.json (9 Nov 2026) noted it and proposed closing the entry; no key or reading was filed."
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "William Williams directed the work and read nine doubtful signs blind (sheet HZ; answers hashed and stored before; both controls right).",
+  "tools": [
+   "Python (replay.py, heldout.py)"
+  ],
+  "models": [
+   "Anthropic Claude (Duet agent: transcription, alignment, first reading)",
+   "Anthropic Claude (image check, corrections, write-up)"
+  ],
+  "first_date": "2026-12-16",
+  "last_date": "2026-12-16"
+ },
+ "solution": [
+  {
+   "date": "2026-12-16",
+   "kind": "transcription",
+   "what": "Seven cipher runs of fol. 493r transcribed sign by sign from the NLA image; the clerk's margin notes transcribed as a separate layer (margin.txt).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "solver",
+   "what": "Each run aligned with its margin note letter by letter; the key rebuilt from the alignment (key.tsv).",
+   "result": "worked",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "verification",
+   "what": "Leave one run out (heldout.py): the values seen in six runs give 647 of 648 letters of the seventh; 200 random pairings of words of the same length: mean 0.833, max 0.863, against 0.998 (z 12.7).",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "reading",
+   "what": "Reading in the cipher's own spelling; clerk and cipher compared word by word: the clerk normalises spelling but has no wrong word.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "verification",
+   "what": "Blind sheet HZ (key SHA-256 8a2a53a3525c25837cb783c8faa7b33e8b2c76d92054b38d42c0201873ce457a stored before the sheet): reader 1 answered nine items, both controls right; his answers settled was, auf, haben, Notturft and the sign of Durchleichtigkheit on L02.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The clerk's marginal decipherment, aligned with each run.",
+  "key_file": "key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "sender or date identified"
+  ],
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "replay.py counts the cipher words inside ⟦⟧; a word with a supplied letter is a hole.",
+  "verification": [
+   "contemporary decipherment",
+   "key confirms",
+   "independent verification"
+  ],
+  "key_evidence": "Leave one run out (heldout.py): the values seen in six runs give 647 of 648 letters of the seventh (the miss is the 4-shaped cross, seen once). 200 random pairings of words of the same length: mean 0.833, sd 0.013, max 0.863; real 0.998.",
+  "provenance": "contributed",
+  "gaps": [
+   {
+    "item": "Clear German between the runs and the rest of fol. 493v",
+    "blocker": "workable",
+    "detail": "Read for context; a few words uncertain and marked; not counted."
+   }
+  ],
+  "credits": [
+   {
+    "who": "williamsv",
+    "role": "solution",
+    "date": "2026-12-16",
+    "note": "William Williams, with Anthropic Claude (Duet agent for transcription and alignment)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f493r",
+    "label": "fol. 493r-v · Hohenzollern to Wartenberg, Munich, 26 Feb 1632",
+    "state": "read",
+    "language": "de",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.tsv",
+    "reading": "reading.txt",
+    "translation": "translation.txt",
+    "cipher_markup": "⟦⟧",
+    "summary": "Hohenzollern has passed Wartenberg's Brussels letters to the Elector of Bavaria, who is pleased and has him give thanks; he awaits a final answer from Brussels; on the main business the Electors of Bavaria and Cologne have set out their opinion in full, to which he refers.",
+    "cipher_words": 98,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "B",
+     "by": "B. Dudout (review assisted by Claude, Sonnet 5.5)",
+     "reader_kind": "model",
+     "date": "2026-12-17",
+     "note": "Spot check by a model reader (B. Dudout with Claude Sonnet 5.5), 17 Dec 2026, on NLA Osnabrueck Rep 100 Abschnitt 1 Nr. 43, aufn_0500 (fol. 493r): the margin carries 7 marks, and 3 words checked against the key and the image (herrn, das, durchleichtigkheit) match the transcription. This is a sample, not a full line-by-line comparison; the replay and the held-out check pass on main."
+    }
+   }
+  ],
+  "fraction_read": 1.0
+ }
+}

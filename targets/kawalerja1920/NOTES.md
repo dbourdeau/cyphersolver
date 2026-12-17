@@ -6,7 +6,7 @@ Catalogue 8532 is the [station 14 reception](https://web.archive.org/web/2020070
 
 [Russian reading](reading.md) · [English translation](translation.md) · [Group-by-group decryption](decryption.tsv) · [Key](key.json) · [Prior work and searches](PRIOR_ART.md)
 
-The Polish Cipher Bureau broke the Soviet field cipher it called **Kawalerja** in 1920. Its analysts deciphered the closing lines on these sheets. We found no period decipherment of the address or the order here. This is a reading of that passage with the Bureau’s own key. We make no claim of first decipherment.
+The Polish Cipher Bureau broke the Soviet field cipher it called **Kawalerja** in 1920. **The Bureau had already deciphered this telegram.** A typed copy of the station 14 reception, [I.301.8.665/1, pp. 77–78](https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=77), carries a Russian interlinear decipherment of the address, the order and the signatures. Craig Vander Galien reported it after the merge (PR #2166, issue #2328; Google Gemini located the copy). The edition below was made before it was seen, with the key rebuilt from the Bureau's other workings. No first decipherment is claimed.
 
 The address names the chiefs of staff of the 11th Army and the troops of Te[r]ek oblast, the Dagestan oblast military commissar and probably the chief of staff of the Caucasian Labour Army. The last title breaks off at «Кавтрудово[…]». The date in cipher is 23 December. The clear header gives 24 December at 21:10 for transmission. The year follows from the file and the Caucasus Front heading in the signature block. Station and relay dates on the forms are later.
 
@@ -56,6 +56,18 @@ The unannotated body on p. 55, rows 5–11 (B1–B65, 195 signs), gives **29 exa
 
 The key replay finds three changed letters, no silent differences and four unmapped signs. It counts the bracketed а at B91 as mechanically exact and excludes the final pair without a value. The stricter figure above counts both uncertainties against the share. The reassembled ending reads неразборчиво, literally “illegible”. We do not infer another person’s name from it.
 
+## The Bureau's decipherment (pp. 77–78), checked 15 December 2026
+
+Page 77 was opened from the archived PDF. Its header gives 311/3549, 132 groups, 24/12 21:10; page 78 has four further groups without glosses and the station 14 footer. The interlinear hand agrees with the edition on the addressees, the order, orders 2480 and 2553, the number 3549/моб and the names Бузников and Гельман. For the places the edition marks:
+
+- the address ends «Кавтрудовои», with no further word;
+- the hand writes «примите» and «руководствуясь»;
+- before the surname it writes «наштакавказ фронт Н. Бузников», an initial where the edition has «фронт[а]»;
+- after «неразборчиво» a dash follows and no further letter;
+- at Те[р]области the letters at the line end were not settled here.
+
+The sheet was not collated word for word, and the counts below are unchanged: they measure what the received figures give with the rebuilt key.
+
 ## Transcription doubts
 
 - Station 14 address (665/1, p. 74) - read: 226653 056671 at A12–A13. Checked: image, decode, transcription. The descending stroke and loop of the third digit at A12 match the 6 beside it. The catalogue sample has 220653. Stations 5 and 11 both give 226653 (бла). Crossed strokes before A5 supply no extra group. Red ink crosses 33528? at A5 and the second digit of 3?4652 at A17 is ambiguous. Neither doubtful digit is supplied from the other copies.
@@ -78,15 +90,15 @@ The key replay finds three changed letters, no silent differences and four unmap
 
 ## Remaining gaps
 
-- Те[р]области, Прими[т]е and ру[к]оводствуясь - blocker: needs-physical-access. The shared slips require a clear outgoing copy to confirm the intended letters.
-- Кавтрудово[…] - blocker: needs-physical-access. Stations 5, 11 and 14 agree on the unusable 232222. A clear original or another complete reception would decide the title.
-- наштакавказфронт[а] - blocker: needs-physical-access. Only a clear copy or full staff signature could settle the word boundary here.
+- Те[р]области, Прими[т]е and ру[к]оводствуясь - blocker: needs-physical-access. The received figures share the slips. The Bureau's interlinear (p. 77) writes примите and руководствуясь; only a clear outgoing copy would show what was enciphered.
+- Кавтрудово[…] - blocker: needs-physical-access. Stations 5, 11 and 14 agree on the unusable 232222. The Bureau wrote Кавтрудовои and nothing after it; a clear original would decide whether a word is lost.
+- наштакавказфронт[а] - blocker: needs-physical-access. The Bureau took the letter as the initial Н. of Бузников; the figures give а. A clear copy would settle it.
 - Last sign - blocker: too-short. One unassigned pair cannot identify padding or a further letter.
 
 ## Escalation
 
 - [x] siblings. Compared 287/288, the other worked messages on pp. 34 and 40, all four 311 receptions, the station 11 typescript and pp. 59–60.
-- [x] clear-pages. Checked the nearby clear versions including pp. 43, 47–48 and 51. They concern different traffic. No clear outgoing 311 was located.
+- [x] clear-pages. Checked the nearby clear versions including pp. 43, 47–48 and 51. They concern different traffic. No clear outgoing 311 was located. The Bureau's own decipherment of 311 is on pp. 77–78 of I.301.8.665/1 (see above).
 - [x] known-keys. Checked the Bureau’s own additives and letter pairs against the closing calculations. The January workings on pp. 24 and 31 use other additives. No second applicable key surfaced in the catalogue or DECODE.
 - [x] print. Checked the Polish and Russian material in [Prior art](PRIOR_ART.md). Access to both Nowik volumes was limited to indexed results and snippets.
 - [x] key-rebuild. Reconstructed each pair from the other sheets. Reset the phase at the clear stop. The damaged final groups give no basis for extending the table.
