@@ -14,6 +14,21 @@ reading.md: 79 words, 77 read, 2 holes (one sign under each ink blot). Readings 
 - skrillicar (line 8): read as škridličiar, roofer (Slovak dialect from škridla, roof tile).
 - ratsej #ich sa vselsi videla (line 12): radšej bych sa všeli(čo) videla, "I'd rather see anything else"; one sign under the blot.
 
+## Remaining gaps
+
+- Line 5, one sign (*bol#*, probably *boli*) - blocker: illegible; ink blot, nothing readable on the scan or the blind sheet.
+- Line 12, one sign (*#ich*, probably *bych*) - blocker: illegible; ink blot, nothing readable.
+- Accents and carons over signs are not transcribed - blocker: too short; the key does not depend on them.
+
+## Escalation
+
+- [n/a] siblings - no sibling record is known; Lang's blog post (2016) is the only other material on this card.
+- [x] clear-pages - the clear word Annus in line 1 and the address side (Langer Emilne, Vagvaralja, Szelec, postmark Vagujhely) checked.
+- [n/a] known-keys - a 20-sign simple substitution recovered from the ciphertext alone; no series key is known.
+- [x] print - Lang's kripto.blog.hu post (2016) gives a provisional sign list and no reading; no other print found (PRIOR_ART.md).
+- [n/a] key-rebuild - the key is complete for the 20 signs used.
+- [x] retry - the two hole words retried with the full key; both stay under ink blots.
+
 ## Transcription doubts
 - line 5, sign 7 (bol#) - read: hole; checked: enlarged image, decode, blind sheet LG3 (nothing readable under the ink blot; the reader thought it might be an upright stroke with a loop). The decode suggests i (boli), not printed.
 - line 12, sign 7 (#ich) - read: hole; checked: enlarged image, decode, blind sheet LG4 (nothing readable). The decode suggests b (bych), not printed.
