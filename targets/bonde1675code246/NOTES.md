@@ -109,7 +109,8 @@ used. The clear of the held-out numbers lies in the middle of the gloss (about G
 - gloss/113R_G19-G33_subagents.tsv: G19-G33, read by Opus sub-agents (two passes and an arbiter); many words doubtful.
 - gloss/114L_lines1-5_gloss.tsv: the gloss of 114 left lines 1-5, two passes; many words unread.
 - readings/113R_gloss_G01-G20.md and translations/113R_gloss_G01-G20_en.md: G01-G20 normalised into sentences and
-  translated, with each hole explained. 16 of 161 words are holes (read share 0.90 by research/reading_audit/v2_score.py).
+  translated, with each hole explained. 16 of 161 words are holes (read share 0.90 by research/reading_audit/v2_score.py; 15 of 160, 0.906, after the
+  G16-G18 correction of 17 Dec 2026).
 
 ## The draft key
 
@@ -270,7 +271,7 @@ gloss agree), 32 probable, 2 restored, 5 unresolved: 0.451, read in part. Where 
 again on the image. The cipher and the image agree on **"så olyckelig att uthslutas"**, **"andra thes undersåtare"** and
 **"af thet ähr wäl sant"** in G16-G18, where the gloss reading on main has "så obilligt att utheslutet", "m#nistrar##" and
 "att the# ör wäl fant"; so the letter speaks of the grace "all his other subjects" can boast of, not "the other ministers".
-The gloss files and the first text summary are left unchanged here for the maintainers to rule. Observations on the
+The gloss files and the first text summary were left for the maintainers to rule; they were corrected on 17 Dec 2026 (below). Observations on the
 table from this passage (not a test): 161 = å in four words (System 2 has i; the draft key å), 34 reads a five times and v
 twice, 212 = gg once, and 101 g, 125 h, 142 t, 96 c, 165 ä fill codes the table lacks.
 
@@ -304,7 +305,12 @@ measurement and the updated reading (36 sure of 71 words) in the section dated 1
   att uthslutas`, `alla andra thes undersåtare`, `af thet är wäl sant`) were checked on the full-size image.
 
 What this changes: System 2 has one held-out test, below its bar, and the cipher of 113 right L19-L33 is read in part
-(0.507 sure). The gloss files on main are not edited; the reading file gives the corrected G16-G18.
+(0.507 sure). The gloss reading and its translation (`readings/113R_gloss_G01-G20.md`, `translations/113R_gloss_G01-G20_en.md`) and
+the first text summary were corrected on 17 Dec 2026 from the full-size image: G16-G18 now read `så olyckelig att
+uthslutas`, `alla andra thes undersåtare` and `af thet är wäl sant`, and the letter speaks of the royal grace that all
+the King's other subjects can boast of, not the other ministers. `ministrer [...]` (two words, one hole) became
+`undersåtare` (one word read), so G01-G20 is 145 of 160 words (0.906, was 145 of 161). The Fable transcription
+(`gloss/113R_G01-G20_fable.tsv`) and the frozen reference (`verification/reference_v1.txt`) keep their first reading.
 
 ## KEY_v10, remapped, on 113 right L19-L33: a second measurement and the reading updated (Brice Dudout, 14 Dec 2026)
 

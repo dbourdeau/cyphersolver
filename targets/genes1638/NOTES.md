@@ -81,7 +81,23 @@ Files: `transcription.txt`, `decryption.txt` (each line and its token values), `
 
 - [x] siblings: parallel decipherments in AGS Estado 3594 supplied and checked the key.
 - [x] clear-pages: 3594,153 reported as the plain copy of 156 (Brice Dudout, 16 Dec 2026, issue #2531); to be transcribed into validation/.
-- [ ] retry: look for codes 197 and 205 in other letters using this table.
+- [x] known-keys (17 Dec 2026): K3k of `targets/philip1638` (Philip IV to Siruela, 20 Nov 1638, same Genoa family, 219
+  rows) lists 205 = haciendo with source C06, which its header gives as values learnt on the pairs 151/150 (not re-derived
+  here), so [haciendo] has support outside the sense; 197 is not in K3k and stands unvalued in 3594,312 too (philip1638
+  NOTES, l. 61 of its transcription). The six key sets K3-K3f of this folder are the same series. The Rome embassy keys of
+  Philip IV (1643-45) have another nomenclator (philip1638 known-keys step). Erratum from philip1638: 97 = camino in
+  `key_K3f.tsv` is 94; not used in 156.
+- [x] print (17 Dec 2026): web search for an edition of Siruela's Genoa letters of 1638 (Spanish and Italian titles; and
+  scienceblogs.de, cryptiana): none found; catalogue 755 and the PARES record are the only descriptions known. Tomokiyo's
+  and Lasry's lists were not searched page by page.
+- [x] key-rebuild (17 Dec 2026): 197 and 205 occur once each in 156, so no rebuild from the cipher can value them; 205 comes
+  from K3k and from the plain copy 3594,153, and 197 only from 153 ("Don Fran. de Mlo", probable). No other unread group.
+- [x] retry (17 Dec 2026): the two unread groups and the probable words regraded with K3k. 205 now has a key value
+  (haciendo) but stays restored here until the source of K3k's C06 value is confirmed to be independent of this letter;
+  197 has none. The five probable words ({marqués}, {aquí}, {quien}, {instancias}, {faltando}) are questions of the sign
+  or the sense, not of the key, so no key change moves them. Next, outside the key: transcribe the plain copy 3594,153
+  into `validation/153_plain.txt` (PARES 403 to curl, 429 in Chrome on 17 Dec 2026) and commit the sheet G corrections,
+  then apply answer 1 of the last section (93 of 94).
 
 ## Sign check G, 18 Nov 2026
 
