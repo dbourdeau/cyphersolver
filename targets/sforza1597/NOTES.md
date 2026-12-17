@@ -1,6 +1,6 @@
 # Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1597 (catalogue 1310; DECODE R5380-R5474)
 
-Status: in progress. R5464 read in part, key corrected by context (13 Dec 2026, contributed; builds on prabal-rje's key of PR #494: 622 of 862 words, 72 %, `r5464_reading.md`; before: 7 Nov 2026, 27 % of letters in 4+ letter words, key from the ciphertext alone); R5463 read (16 Dec 2026, contributed, issue #2533, one AI-assisted reader; image not checked here); R5465 and family A show signals; the rest unread. Details at the end of this file.
+Status: in progress (the box: its other letters are decoded, not read, or unread). Read in part overall; the two letters of the write-up are read. **R5464 read** (17 Dec 2026, contributed, issue #2581, Jakub Frąckiewicz): read after matching with the key sheet Biblioteca Statale di Cremona, ms. Albertoni 97, f. 75r (Federico da Montefeltro's key of 10 June 1457, the key of `targets/montefeltro1458/`), 943 of 953 words unmarked (98.9 %), `r5464_f75r_reading.md`; it replaces the reading of 13 Dec 2026 (622 of 862 words, 72 %, key corrected by context by William L. L. Williams V on prabal-rje's and the project's keys, `r5464_reading.md`, kept as earlier partial work). **R5463 read** (16 Dec 2026, contributed, issue #2533; 241 of 251 words, 96.0 %; one AI-assisted reader; image not checked here). The two together: 1,184 of 1,204 cipher words (98.3 %). R5465 and family A show signals; the rest unread. Details at the end of this file.
 
 ## Fetched (6 Nov 2026, via the DECODE cookie, `fetch_all.py`)
 All 174 cart. 1597 records: 115 key sheets (record_type 2, R5301-R5414, R5469-R5471, nos. 1-114, 169-171) and 59 ciphertext
@@ -321,21 +321,88 @@ re-check them (the images need DECODE access). The 72 % is unchanged. s07 elsewh
 - **L45 *fin tanto*** (his reading of `osm.aresecretafinm.ant.o`, *... stare secreta fin tanto ...*): noted as a
   suggestion, not applied.
 
+## 17 Dec 2026: R5464 read with the key sheet f. 75r (issue #2581)
+
+Jakub Frąckiewicz (KubaFracek; one AI-assisted reader, Anthropic Claude, who knew the earlier partial text, prabal-rje's
+decode and these notes, and says so) matched R5464 to the key sheet **Biblioteca Statale di Cremona, ms. Albertoni 97, f. 75r**
+([DECODE R2853](https://de-crypt.org/decrypt-web/RecordsView/2853), image P87, right page), headed "Mcccclvii x Junii in
+Mediolano. Cum Magnifico domino Federicho comite Urbini etc.", made a new sign list from the scans and read the whole letter.
+His files, unchanged (MIT): `outside_KubaFracek_2026-12-17/r5464/` (commit 478012f9d4fb7de094dd58d994f89d2656f8d230).
+
+- **One key, three entries.** The sheet is the one matched to catalogue 2633 (issue #2567) and to catalogue 2411, R5465 (issue
+  #2579), now `targets/montefeltro1458/`. So catalogue 2409 (R5464), 2411 and 2633 are one key. The split of 6 Nov 2026 (R5464
+  apart from R5465) came from the homophone mix, not the key: in his two sign lists 44 labels are shared, 3,000 of 3,157 R5464
+  signs fall on shared labels, and the clerk of R5464 prefers other homophones for the same letters (a: `x` 369 times in R5464
+  against `+` 491 in R5465; i: `t` 254 against `I`/`I1` 396; o: `f` 260 against `xo`/`8-` 363; review of #2581). R5464 stays
+  in this folder (maintainers' decision, 17 Dec 2026); `targets/montefeltro1458/` holds the key and the other letters in it.
+- **Additions over the R5465 table:** `6` for f (38 times), `qq` *la S. V.* (24), `c=` *la Maestà soa* (12), `vd` g, `pk` *con*,
+  nulls `2~` and `q3`. The review saw the 6 under f and the S. V. sign at the end of the word-sign row on the sheet image.
+- **Files here:** `outside_KubaFracek_2026-12-17/r5464/signs_r5464.txt` (83 rows; `--measure --drop-first` 3,162 tokens, 58
+  distinct, with clear words and gap marks; 3,157 signs on 55 labels, 24 nulls, 5 holes or cancelled marks by the review's
+  decoder) and `key.tsv`; `r5464_f75r_decryption.txt`, the unedited key output, written by `r5464_f75r_decode.py`
+  (`python r5464_f75r_decode.py outside_KubaFracek_2026-12-17/r5464/key.tsv outside_KubaFracek_2026-12-17/r5464/signs_r5464.txt
+  r5464_f75r_decryption.txt`); `r5464_f75r_reading.md`, his text with marks, English, date and people, doubts.
+- **Reproduced.** The review's own decoder on the issue's key and rows gives his decode on 83 of 83 rows; no sign lacks a value.
+  Re-done here with `r5464_f75r_decode.py` (17 Dec 2026): every row equal, and his edition departs from the decode only at
+  marked places (letters compared row by row, `[x<y]` taken as the cipher's y). Image: the review checked row 1.08 by eye on
+  the full-resolution DECODE PDF (2507 x 3506 at 300 dpi): `- x L v 6 v % t oo f 2p t 8h L t x L - x 8h v % v - ...` fits, and
+  at *[l<h]a conclusione* there is one bar (h), as he says. Nothing else was checked on the image.
+- **Count** (review of #2581, from the text of the reading): 953 words, 943 unmarked, 10 with supplied or corrected letters
+  (*[l<h]a*, *quan[do]* twice, *h[a<l]rà*, *[ad]*, *scrip[t]ure*, *[r]eferire*, *[me]*, *l[a]*, *conmandament[o]*), no holes:
+  **943 of 953, 98.9 %: read.** Open: the sign before *Quanto* (1.46, two short uprights through one bar; the sheet gives z,
+  which makes no sense there; left out) and a faint stroke in 1.02.
+- **Method:** read after matching with key from external sources (it was "key recovered from ciphertext-only", key corrected by
+  context). His control (letter pairs of the four Urbino letters of his EXP29: −2.37 a letter against −2.96 for the best of 200
+  shuffled keys) shows little; the sheet is the evidence.
+- **Comparison with the 13 Dec reading** (`r5464_reading.md`; the review's `cmp5464.py`, aligning after case, u/v, accents and
+  brackets are normalised; on its tokenisation the old reading has 848 words, 610 read and 238 holes, against the official
+  862 / 622 / 240): **433 of the 610 read words are the same** in his text; 28 more differ only in word division (*dele* / *de
+  le*, *pier felice* / *pierfelice*), *que* / *che* or *l* / *h*; **about 150 differ in substance**, and his text makes sense at
+  nearly every one (*que* becomes *che*: s42/s56 read as *qve*, where the sheet has a separate sign for *che*; *lauere*,
+  *lauerlo* become *hauere*, *hauerlo*: s30 was l, the sheet's h is a bar; the *la S. V.* and *la Maestà soa* signs stood as
+  letters or holes; *tanto* becomes *tamen*, *de ferito* becomes *ha deferito più dì*, *e un errore* becomes *è uero*,
+  *defendere* becomes *ofendere*, *tera o* becomes *terzo con lo Papa*); **all 238 holes are filled**, including lines 24-32,
+  50 and 83-84, which were put down to segmentation errors. The L41.06 and *fin tanto* items of 16 Dec are settled: his text
+  has *fintanto*. What his text confirms of the old one: the content summary (Pier Felice's mission, the league for the defence
+  of the states, secret or public, his return to Milan) and the Williams V reading where it was read.
+- **Content.** The writer has not written sooner because he ordered his envoy Pierofelice not to write about his mission to the
+  King of Sicily. The King wants a league and understanding with the addressee for the defence of the states, and a contract
+  for the writer shared in thirds with the Pope; he will not attack anyone unless the Florentines agree. The writer weighs
+  having the Pope secretly against publicly, and asks whether Pierofelice should come to Milan.
+- **Date and people (the contributor's inferences, not proofs):** writer Federico da Montefeltro (the key is Federico's, the
+  writer is a captain with a shared contract); Pierofelice very probably Piero Felici, chancellor of Urbino; addressee
+  Francesco Sforza (*la S. V.*, "affinity" with the King); the King Ferrante rather than Alfonso (*lo re de Sicilia*, not the
+  sheet's *Rex Aragonum* sign), so between mid-1458 and the beginning of 1460, before Federico entered the joint pay of Milan,
+  the King and the Church in January 1460. No document outside the cipher confirms the date.
+- **Reading review:** grade A, by the review of #2581 (AI agent for the maintainers; not a person), 17 Dec 2026; it replaces
+  the grade B of #2231 as the review of the main reading.
+- **Credit:** Jakub Frąckiewicz: the key match, the new transcription, the reading and translation (the solution of R5464).
+  Earlier partial work, kept: this project's machine transcription and first key (Nov 2026), Prabal Gupta (prabal-rje: key and
+  partial decode, PR #494), William L. L. Williams V (14 key changes and the 72 % reading, PR #2231), as the contributor asks.
+
 ## Remaining gaps (R5464)
-- 240 unread words of 862, mostly lines 24-32, 50 and 83-84 - blocker: images; the DECODE copy is 1,671 px wide and signs are 15-25 px tall; a new DECODE account gets "Insufficient permissions to see the full image"
-- the mixed clusters s07 (m/t), s29 (o/p/s/none), s37 (con/b/n/none), s55 (o/e), read by context and bracketed - blocker: workable; a re-split on the images (positions listed in PR #2231's second comment); the s07 + s15 pairs are checked on the image by one AI reader (16 Dec 2026, issue #2521, above), s07 elsewhere is not; L41.06 proposed t, not applied
-- s15 at L04 (scri-ere) read as null where *scrivere* wants a v - blocker: workable; same image check
-- writer, date and addressee not read - blocker: workable once lines 50 and 83-84 are segmented again on the image
+- the sign before *Quanto* (1.46; the sheet gives z, no sense) and a faint stroke in 1.02, left out - blocker: illegible; two marks with no readable value on the DECODE image
+- the 10 marked places (*[l<h]a*, *h[a<l]rà* and eight supplied letters; *[r]eferire* under a hole) - blocker: illegible; the clerk's slips and a hole, the cipher has no other sign there
+- sign list by one AI-assisted reader who knew the earlier text (four rows corrected and re-checked by him) - blocker: workable; a blind second transcription of a sample of rows on the DECODE image
+- the box's other letters (R5415, R5416, R5419, R5421, R5432, R5439, R5445, R5453, R5456 decoded, not read; the rest unread) - blocker: workable; each key family is owed its own entry and reading
 
 ## Escalation (R5464)
-- image access: DECODE full-image permission requested (William L. L. Williams V, 13 Dec 2026); ASMi high-resolution request drafted (`asmi_request_draft.md`), not sent
-- a reader with full DECODE access to check the sign spots listed in PR #2231 (s37, s07, s29, s55, s15); the s07 + s15 pairs done by one AI reader on 16 Dec 2026 (issue #2521), a person has not checked them; L41.06 awaits a maintainer
+- [x] known-keys: the key sheet Albertoni 97 f. 75r matched (issue #2581); the 115 key sheets of this box were viewed on 6 Nov 2026 and none matched.
+- [x] siblings: R5465 (catalogue 2411) and the letters of catalogue 2633 are in the same key (`targets/montefeltro1458/`).
+- [n/a] clear-pages: no clear copy of R5464 is known; the clear leaves of the box are other letters.
+- [ ] print: Cerioni (1970), the *Dispacci sforzeschi da Napoli*, Federico's published letters and the rest of the Carteggio not checked (the contributor's caveat).
+- [n/a] key-rebuild: the key is the period sheet, not a rebuild.
+- [x] retry: every sign has a value; the old holes were retried with the sheet (all 238 filled).
+- image access: DECODE full-image permission requested (William L. L. Williams V, 13 Dec 2026); ASMi high-resolution request drafted (`asmi_request_draft.md`), not sent.
 
 ## Transcription doubts (R5464)
-- s37 small marks - read: s37x (13 marks no taller than 25 px), null; checked: mark sizes from the CTTS positions, decode; not seen on the image.
-- s07 / s29 / s37 / s55 - read: one cluster each; checked: decode; each holds two or more shapes (above). Open: re-split on the image. The s07 + s15 pairs (24) are checked: image (one AI reader, 16 Dec 2026, issue #2521).
-- s15 at L04 (scri-ere) - read: null; checked: decode; *scrivere* wants a v there. Open.
-- L50 and L83-L84 - read: as tokenised; checked: decode; no Italian: probably segmentation errors (closing lines, signature). Open.
+- row 1.08 *[l<h]a conclusione* - read: one bar, h, where the sense wants l; checked: image (the review of #2581, by eye), decode.
+- row 1.22 *h[a<l]rà* - read: two bars (l) where the sense wants a; checked: decode; image: the contributor's reading only, not seen here.
+- row 1.46, the sign before *Quanto* - read: two short uprights through one bar, `[zz]`, left out; checked: decode and the key sheet (z, no sense); image: the contributor's reading only.
+- row 2.22 *[r]eferire* - read: a hole has destroyed most of the sign (a bar with a dot above is left), r supplied; checked: decode (the row decodes with the gap); image: the contributor's reading only.
+- rows 1.32, 1.39, 2.23 - read: cancelled signs, left out; checked: decode (the rows read without them); image: the contributor's reading only.
+- rows 1.29, 1.34, 2.03, 2.22 - read: as corrected by the contributor while drafting (the 2.22 correction withdrawn); checked: decode; image: the contributor's re-check only, not seen here.
+- the 13 Dec transcription's clusters s07, s29, s37, s55, s15 at L04, L50 and L83-84 - read: superseded (they belong to the project's machine transcription, `ctts/r5464_best/`); checked: decode, against the new sign list, which separates the shapes; image: not seen here.
 
 ## 16 Dec 2026: R5463 read (contributed, issue #2533, Jakub Frąckiewicz; added 17 Dec 2026)
 
