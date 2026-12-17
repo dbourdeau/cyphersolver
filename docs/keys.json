@@ -8405,6 +8405,22 @@
    "by": "Jakub Frąckiewicz (KubaFracek), with Anthropic Claude",
    "year": null,
    "note": "Recovered by the contributor from the ciphertext of R5500 alone (simulated annealing on Renaissance Italian, several signs per letter; rare signs set from the words) and applied to R5553 (issue #2583); re-run independently from the ciphertext by the review (97% sign agreement). Not among the key sheets of ASMi cart. 1597/1598 (top strips scanned 17 Dec 2026). targets/verulano1514/key.tsv."
+  },
+  {
+   "id": "k-veracruz1914-clave99",
+   "label": "Clave nº 99, 1914: numbers for letters and syllables, consonants in alphabetical order 63 c to 87 z (clave99-key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Hamilton (agp1p7) with an AI model",
+   "year": 1914,
+   "note": "39 values recovered from the clear words of the parallel telegram DLXXIII.2.41.19-41 (PR #2592). The consonant block has the layout of the printed Clave núm. 109 (k-rubio-clave109). targets/veracruz1914/clave99-key.tsv."
+  },
+  {
+   "id": "k-veracruz1914-presidential",
+   "label": "Presidential table, 1914: numbers for letters and syllables in no order seen (huerta-key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Hamilton (agp1p7) with an AI model",
+   "year": 1914,
+   "note": "46 values recovered from the clear words of the parallel telegram DLXXIII.2.41.1-41 (PR #2592). Not the table of DLXXIII.2.41.17-41 (23 of 101 groups valued, no Spanish). targets/veracruz1914/huerta-key.tsv."
   }
  ],
  "links": [
@@ -13963,6 +13979,18 @@
    "target": "verulano1514",
    "how": "rebuilt from",
    "note": "418 of 491 cipher words of R5500 and R5553; R5553 has lost its right edge; four code signs open"
+  },
+  {
+   "key": "k-veracruz1914-clave99",
+   "target": "veracruz1914",
+   "how": "rebuilt from",
+   "note": "DLXXIII.2.41.1-41: 16 of 19 cipher words"
+  },
+  {
+   "key": "k-veracruz1914-presidential",
+   "target": "veracruz1914",
+   "how": "rebuilt from",
+   "note": "DLXXIII.2.41.19-41: 26 of 32 cipher words"
   }
  ],
  "sources": [
@@ -16469,6 +16497,14 @@
   {
    "source": "s-cyphersolver",
    "key": "k-verulano1514"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-veracruz1914-clave99"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-veracruz1914-presidential"
   }
  ],
  "unlinked": {
@@ -18607,6 +18643,16 @@
    "key": "k-swet1921",
    "target": "swet1921-latin",
    "note": "the Russian table gives no reading of these passages; no value agrees at the same address"
+  },
+  {
+   "key": "k-rubio-clave109",
+   "target": "veracruz1914",
+   "note": "Clave 109 gives no Spanish on either telegram (NOTES, known-keys)"
+  },
+  {
+   "key": "k-veracruz1914-presidential",
+   "target": "rubio1913",
+   "note": "the presidential table on DLXXIII.2.41.17-41 gives 23 of 101 groups and no Spanish (veracruz1914 NOTES, siblings)"
   }
  ]
 }

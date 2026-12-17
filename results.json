@@ -438,11 +438,11 @@
      "where": "[`targets/lematin1895l13/`](targets/lematin1895l13/) · [write-up](https://cyphersolver.com/lematin1895l13.html)"
     },
     {
-     "target": "**M. M. / M. and the woman he calls adorée**, two personal notices in Le Matin, Paris, 13 and 19 Jan 1895, p. 4 (Gallica; catalogue #9646-9647, class C)",
-     "date": "Jan 1895",
+     "target": "**M. M. / M. and the woman he calls adorée**, seven printings of six personal notices in Le Matin, Paris, 28 Nov 1894 - 19 Jan 1895, p. 4 (Gallica; catalogue #9646-9647, class C)",
+     "date": "Nov 1894-Jan 1895",
      "landed": "14 Dec 2026",
-     "extent": "partial (46 of 51 cipher words, 90.2%)",
-     "result": "**Key recovered from the ciphertext alone**: a mixed-alphabet substitution (plain u written x or z), rebuilt from *osaplej* = *janvier* after the day numbers and the pattern of *yfxofxjv* = *toujours*. Read in part: 46 of 51 groups read directly; 5 after a marked one-letter correction of the print (counted as holes). A man to the woman he calls *adorée*: *Es-tu malade ? ... J'irai diman[c]he te vo[i]r. Je t'aime.* Both notices transcribed again from the facsimiles. Statistical test: pass (217 letters, z 6.9). Open: the five slips; the people.",
+     "extent": "partial (99 of 115 cipher words, 86.1%; the January pair 46 of 51)",
+     "result": "**Key recovered from the ciphertext alone**: a mixed-alphabet substitution (plain u written x or z), rebuilt from *osaplej* = *janvier* after the day numbers and the pattern of *yfxofxjv* = *toujours*. Read in part: 99 of 115 groups read directly (the January pair 46 of 51); 16 holes: slips of the print, 6 words needing a proposed value (c = b, t = g, u = x), *gfd*, *a a*. Five earlier printings (28 and 29 Nov, 19 and 26 Dec 1894, 3 Jan 1895) found by minimumnz (#2576) by template matching on the page images. A man to the woman he calls *adorée*: *Es-tu malade ? ... J'irai diman[c]he te vo[i]r. Je t'aime.* Statistical test: pass (533 letters, z 6.5). Open: the slips, the proposed values; the people.",
      "where": "[`targets/lematin1895m/`](targets/lematin1895m/) · [write-up](https://cyphersolver.com/lematin1895m.html)"
     },
     {
@@ -454,11 +454,11 @@
      "where": "[`targets/dresden1913/`](targets/dresden1913/) · [write-up](https://cyphersolver.com/dresden1913.html)"
     },
     {
-     "target": "**B. B. and the woman he courted**, twenty personal notices in Le Matin, Paris, 1 Feb - 19 Aug 1895, p. 4 (Gallica; catalogue #9648-9658, class C)",
+     "target": "**B. B. and the woman he courted**, twenty-one personal notices in Le Matin, Paris, 1 Feb - 19 Aug 1895, p. 4 (Gallica; catalogue #9648-9658, class C)",
      "date": "Feb-Aug 1895",
      "landed": "13 Dec 2026",
-     "extent": "partial (73 of 90 cipher words, 81.1%; 88 with marked corrections of the print)",
-     "result": "**Key recovered from the ciphertext alone**: a Caesar shift of 15 (plain a = cipher p), found from two pattern words of the series (*idjydjgh* = *toujours*, *yt ipxbt* = *je t'aime*). Read in part: 73 of 90 groups read directly; 15 more after a marked one- or two-letter correction of the print (counted as holes under the read bar; four are conjectures); 2 unread (*RVH*, *Ddx*). A courtship of a soldier (*semaine, consigné, permission, manœuvre*) and a young woman seeking family consent (*oncle, mère, parents*): *Venez dimanc[h]e minuit, [j]'ai 2 jours. Voudrai embrasser BB avant départ.* Every notice transcribed again from the facsimile (the BnF OCR misreads many). Statistical test: pass (479 letters, z 7.4). Open: RVH, Ddx; the people behind B. B.",
+     "extent": "partial (74 of 93 cipher words, 79.6%; 89 with marked corrections of the print)",
+     "result": "**Key recovered from the ciphertext alone**: a Caesar shift of 15 (plain a = cipher p), found from two pattern words of the series (*idjydjgh* = *toujours*, *yt ipxbt* = *je t'aime*). Read in part: 74 of 93 groups read directly; 15 more after a marked one- or two-letter correction of the print (counted as holes under the read bar; four are conjectures); 2 unread (*RVH*, *Ddx*); 2 blotted (9 Mar, found by minimumnz, #2577). A courtship of a soldier (*semaine, consigné, permission, manœuvre*) and a young woman seeking family consent (*oncle, mère, parents*): *Venez dimanc[h]e minuit, [j]'ai 2 jours. Voudrai embrasser BB avant départ.* Every notice transcribed again from the facsimile (the BnF OCR misreads many). Statistical test: pass (492 letters, z 7.3). Open: RVH, Ddx, the two blotted groups of 9 Mar; the people behind B. B.",
      "where": "[`targets/lematin1895auffay/`](targets/lematin1895auffay/) · [write-up](https://cyphersolver.com/lematin1895auffay.html)"
     },
     {
@@ -2108,6 +2108,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**[Gen. Guillermo Rubio Navarrete] (Tamarindo) → the Secretary of War and Navy, and → President Victoriano Huerta**, two Federal army telegrams carrying one report from the Veracruz front, CEHM Fondo DLXXIII, DLXXIII.2.41.1-41 (Clave nº 99) and 2.41.19-41 (presidential table) (catalogue #1468, part, class A; contributed by Hamilton (agp1p7), PR #2592)",
+     "date": "28 Apr 1914",
+     "landed": "17 Dec 2026",
+     "extent": "partial (42 of 51 cipher words, 82.4%: Clave nº 99 16 of 19, presidential table 26 of 32)",
+     "result": "**Key recovered based on plaintext from external sources**: the two telegrams carry the same report, each leaving in clear words the other enciphers, so each table (numbers for letters and syllables, 39 and 46 values) comes from the other telegram's clear words. The Veracruz Volunteers repulse an American cavalry patrol near La Antigua; enemy forces at Vergara, repairing the Interoceanic line and landing at the bar of La Antigua; Maass's column not found. Open: two words whose groups occur once ([..]pla[..], the group before Maass); five words written with a wrong figure or a letter left out (151 and 154 on 2.41.19-41 p. 1, checked on the scan). Statistical test underdetermined (231 tokens, 85 types). Reading grade B from an AI review.",
+     "where": "[`targets/veracruz1914/`](targets/veracruz1914/) · [write-up](https://cyphersolver.com/veracruz1914.html)"
+    },
     {
      "target": "**Polyák (Slovak Foreign Ministry, Bratislava) → Slovak consulate general in Stockholm**, telegram 80268/1944, Slovenský národný archív, MZV box 42, HCPortal 415 (catalogue 5489, part; contributed by prinz-ai, issue #2526)",
      "date": "11 Sep 1944",
