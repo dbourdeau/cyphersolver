@@ -34,7 +34,7 @@
     },
     {
       "id": "B",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Warsaw, CAW-WBH, NDWP Division II, I.301.8.664/5 PDF pp.67–68, 70, 72, 74–76, fols. 626–627, 629, 631, 633–635.",
       "date": "26 April 1921",
       "year": 1921,
@@ -229,7 +229,7 @@
         "doc": "B",
         "label": "B · no. 28, 489/rw and 490/rw · 26 April 1921",
         "language": "ru",
-        "state": "read in part",
+        "state": "decoded, not read",
         "transcription": "texts/B/tape.txt",
         "decryption": "texts/B/decode.tsv",
         "reading": "texts/B/ru.txt",
@@ -250,10 +250,10 @@
         }
       }
     ],
-    "fraction_read": 0.358491,
+    "fraction_read": 0.347222,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "38 literal tokens in 106 estimated cipher words in words.tsv, including both damaged endings. Clear fields and duplicates excluded.",
+    "fraction_read_source": "25 literal tokens in 72 estimated cipher words of message A in words.tsv, including its damaged ending. Message B is decoded, not read, and is not counted. Clear fields and duplicates excluded.",
     "validation": {
       "date": "2026-12-14",
       "model": "ru-caw",

@@ -45,6 +45,12 @@ Method: (1) table of groups built only from the contemporary glosses of 2-2-9 (2
 
 Prior work, checked on 27 October 2026: Daniel Bourdeau’s catalogue lists no. 498 as open; nothing on Cryptiana or in a web search; the letter is not printed in Gévay’s Urkunden und Actenstücke.
 
+## Image check (issue 2375, 15 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all internal) checked the eight code groups on f. 60r (scans 1-3 of the ÖStA getimage service) against Brice Dudout's `decryption.txt`. Reproduced here: the eight groups and values of his table (`547` Martino Lucio, `Q19` Ragusa, `520` ambasciatore, `521` Francia, `518` S. Vito, `D7` luglio, `D19` 1532, `543` Niccolò Ferducci) equal the rows of `decryption.txt`, and `transcription.txt` has them in the same order (`Q19`, not `219`). His reasons for `Q19` (the left loop) and for the angular 7 of `547` are shape readings; the scans were not opened here. No key or reading change.
+
+His "human review" is his own check with AI tools, not a second independent reader.
+
 ## Remaining gaps
 
 - Clear-text readings marked {x} (a peschara, a divotione, ve se avisarà, Lanbergher): palaeography, not cipher.

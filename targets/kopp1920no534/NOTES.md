@@ -14,7 +14,7 @@ Both receptions give SALAMBO 34191 and Polish service count w 54. The difference
 
 ## Transcription doubts
 
-- ASCNL (p. 21, line 1, group 10, and p. 24) - read: ascnl; checked: image, decode, transcription; the manuscript agrees with the typescript and both give simonsa.
+- ASCNL (p. 21, line 1, group 10, and p. 24) - read: ascnl; checked: image, decode, transcription; the manuscript agrees with the typescript; the letters of simonsa come from several columns, not from this group alone.
 - CK OQR, OUONC, POICT, APQNE, CAAEF and TJTSX (p. 21) - read: ckoqr, ouonc, poict, apqne, caaef and tjtsx in the base transcription; checked: image, decode, transcription; the overstrikes and alternatives are listed in the reception notes.
 - N.MELE and the stamp masking the end (p. 24) - read: nmele in the normalized grid with the adjacent dot preserved in the page transcription. Unknown letters under the stamp stay masked; checked: image, decode, transcription; the other reception supplies the affected positions.
 - W of SOVETUW (p. 24) - read: w, rendered ю; checked: image, decode, transcription; the word is clear from the manuscript. The transliteration has a single instance here.

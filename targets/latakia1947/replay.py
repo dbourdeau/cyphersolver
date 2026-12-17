@@ -40,13 +40,11 @@ rows = {k: cut(seq) for k, seq in groups.items()}
 
 
 def restore(label, text):
-    # Compare in Arabic, reversing only the three marked editorial decisions.
+    # Compare in Arabic, reversing only the two remaining marked editorial decisions.
     if label == 'A':
         text = text.replace('لت[ك]', 'لتك')
     elif label == 'C':
         text = text.replace('باعما[ل]', 'باعما')
-    elif label == 'D':
-        text = text.replace('حوا[د]ث', 'حوا[…]ث')
     return text.replace(' ', '')
 
 

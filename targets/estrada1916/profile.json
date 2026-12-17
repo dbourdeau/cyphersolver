@@ -15,22 +15,26 @@
    "pages": 1,
    "cleartext_in_document": "interspersed",
    "length": {
-    "tokens": 145,
+    "tokens": 144,
     "distinct": 54,
     "unit": "code groups",
     "measured": true,
-    "file": "telegrams/5784/frozen/TRANSCRIPTION.txt"
+    "file": "telegrams/5784/transcription.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/508/download#page=42",
-    "notes": "The marked cipher runs follow the visual transcription. The faint carbon supports RDTU and the substance of the report. The readings of several signs differ between transcribers. The ten-word count is provisional, including ochenta. No reconstructed troop total is credited. "
+    "notes": "Re-read from the native page image on 15 Dec 2026 by the write-up session (a model, which had seen the first transcription and knew the expected sense; not blind). The first pass had 145 signs, one of them the letters AS of the clear word COMPUESTAS read as 13. Four digits are left as ?. The key was fitted on the first transcription."
    },
    "plaintext": {
     "location": [
      "none"
     ],
     "source": "No complete parallel plaintext identified for the credited passage."
+   },
+   "places": {
+    "from": "Empalme",
+    "to": "Ciudad Juárez"
    }
   }
  ],
@@ -71,10 +75,11 @@
   "human_role": "Craig Vander Galien directed the work and takes responsibility for the submission.",
   "models": [
    "OpenAI Codex (sign transcription, key fitting, readings and translations)",
-   "Anthropic Claude (checks against the images, regrouping by key, hole counts)"
+   "Anthropic Claude (checks against the images, regrouping by key, hole counts)",
+   "Claude (write-up session, 15 Dec 2026: re-read of the digits from the image)"
   ],
   "first_date": "2026-12-11",
-  "last_date": "2026-12-11"
+  "last_date": "2026-12-15"
  },
  "solution": [
   {
@@ -106,24 +111,72 @@
    "what": "Regrouped the telegrams of PRs #1861 and #1883 by key (one table per folder), as the maintainers asked; classified every bracketed word as a slip, a damaged sign, lost letters or a variant and recorded its blocker; counted cipher words and holes per telegram with replay.py.",
    "result": "worked"
   },
-  {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 144 tokens, 54 types, es-modern order 4: reading -3.723 per letter; random keys -6.529 (z 6.5); key annealed onto shuffled ciphertext best -2.587 (mean -2.75, z -6.8); annealer on the real text -2.737. Verdict: underdetermined.", "result": "partial"}
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 140 tokens, 50 types, es-modern order 4: reading -2.895 per letter; random keys -6.175 (z 7.4); key annealed onto shuffled ciphertext best -2.43 (mean -2.532, z -4.4); annealer on the real text -2.466. Verdict: underdetermined.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "transcription",
+   "what": "Re-read all the digits of 5784 from the native page image (1275 x 976 px), with enlarged row crops. 144 signs; four left uncertain. Under the unchanged RDTU table the run now forms a continuous strength return: 25 battalions and 8 regiments, 142 commanding officers, 1,130 officers and 11,585 troops.",
+   "result": "worked"
+  }
  ],
- "outcome": {"validation": {"date": "2026-12-11", "model": "es-modern", "file": "validation.tsv", "tokens": 144, "types": 54, "tokens_per_type": 2.67, "score": -3.723, "nulls": {"random keys": {"n": 200, "mean": -6.529, "sd": 0.431, "max": -5.503, "z": 6.5, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.75, "sd": 0.143, "max": -2.587, "z": -6.8, "p": 1.0}}, "power": -2.737, "verdict": "underdetermined", "notes": "claimed per-occurrence score -3.723; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -2.737"}, 
+ "outcome": {
+  "validation": {
+   "date": "2026-12-15",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 140,
+   "types": 50,
+   "tokens_per_type": 2.8,
+   "score": -2.895,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.175,
+     "sd": 0.444,
+     "max": -5.201,
+     "z": 7.4,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.532,
+     "sd": 0.082,
+     "max": -2.43,
+     "z": -4.4,
+     "p": 1.0
+    }
+   },
+   "power": -2.466,
+   "verdict": "underdetermined",
+   "notes": "claimed per-occurrence score -2.895; polyphony 0.0; 4 unread tokens left out; annealer on the real text from random keys reached -2.466"
+  },
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Fitted to the training signs of 5784 alone (87 signs); RDTU led the next row starts by 8 nats, and the 58 reserved signs scored 0 of 199 shuffles. The carbon is faint. 00 has no value.",
+  "method_basis": "The four row starts were fitted to the training signs of 5784 alone (87 signs, first transcription); RDTU led the next row starts by 8 nats and the 58 reserved signs scored 0 of 199 shuffles. 00 has no value.",
   "key_file": "key.tsv",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.4545,
+  "fraction_read": 0.5385,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "10 of 22 cipher words read, 12 holes, counted per telegram from the word audits by replay.py (each word once; a bracketed word is a hole). Losses of unknown extent are listed in NOTES.md and not counted.",
-  "verification": ["key confirms", "matched control"],
-  "key_evidence": "Fitted to the training signs of 5784 alone (87 signs); RDTU led the next row starts by 8 nats, and the 58 reserved signs scored 0 of 199 shuffles. The carbon is faint. 00 has no value.",
+  "fraction_read_source": "14 of 26 cipher words exact under the table, 12 holes, counted by replay.py from the word audit of the 15 Dec 2026 re-read (each word once; a bracketed word is a hole).",
+  "verification": [
+   "key confirms",
+   "matched control"
+  ],
+  "key_evidence": "The four row starts were fitted to the training signs of 5784 alone (87 signs, first transcription); RDTU led the next row starts by 8 nats and the 58 reserved signs scored 0 of 199 shuffles. 00 has no value. The fit was made before the 15 Dec re-read, under which the unchanged table gives a continuous Spanish strength return.",
   "provenance": "contributed",
   "credits": [
    {
@@ -144,18 +197,29 @@
     "reading": "telegrams/5784/reading.md",
     "translation": "telegrams/5784/translation.md",
     "cipher_markup": "⟦⟧",
-    "summary": "Estrada sends a numerical return for the Yaqui columns. The provisional tally begins with twenty-five, apparently battalions, and separately counts officers and troops. Several digits are indistinct and several number words are defective. No reconstructed force total is credited. Estrada states in clear text that he sent the same message to Calles.",
-    "cipher_words": 22,
+    "summary": "Estrada reports the make-up of the Yaqui columns: twenty-five battalions and eight regiments, which passed in review with 142 commanding officers, 1,130 officers and 11,585 troops; several of these words rest on restored letters. In clear he adds which units are not counted and that the same message went to General Calles. The message is headed 'Clave Diéguez'.",
+    "cipher_words": 26,
     "holes": 12,
-    "read_share": 0.4545,
-    "note": "10 of 22 cipher words read; 12 holes, each listed with its blocker in NOTES.md. Counted by replay.py."
+    "read_share": 0.5385,
+    "note": "14 of 26 cipher words exact, 12 holes (digits typed or legible as a different letter, or too faint). The sense of every hole is clear from the words round it. Counted by replay.py.",
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (write-up review)",
+     "date": "2026-12-15",
+     "note": "Read as Spanish: one continuous strength return. Restored words are bracketed; the reviewer also made the re-reading, so it is not independent."
+    }
    }
   ],
   "gaps": [
    {
-    "item": "5784: d, batwl?ones (batallones), ochn (ocho), regimiejtzncos (regimiejtzncos?), nasaron (pasaron), rewista (revista), cuarensaidos (cuarenta y dos?), msmcjentotrdintjqficiameoyontce (msmcjentotrdintjqficiameoyontce?), quinientns (quinientos), bo (bo?)",
+    "item": "5784: z (y), ochn (ocho), trdinta (treinta), ontce (once), quinientns (quinientos), cjento (ciento), cuarensai (cuarenta y)",
+    "blocker": "needs-physical-access",
+    "detail": "the digit as read gives a wrong letter; only another copy (the sent form, or the copy to Calles) could show whose slip it is"
+   },
+   {
+    "item": "5784: batallones, regimientos, revista, de",
     "blocker": "illegible",
-    "detail": "a damaged, faint, overtyped or doubtful sign on the only scan; listed under Transcription doubts where the digit itself is in doubt"
+    "detail": "one digit too faint to read, or repeated signs, on the only copy"
    }
   ]
  }

@@ -95,6 +95,17 @@ this country ..."; P4 "... of this govern-ment [901] the ..."; P6 "... re-[12]-p
   WE025 decode (39 = should, 462 1495 = dra-w) is `beling/tests/heldout_1814_result.txt`.
 - The contributor's reading header and the profile step of 11 Nov keep "pp. 470-480" and 0.916: his text, see above.
 
+## Second look at the scan (issue 2354, 15 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all model work internal; he reports having reviewed the check himself, so it is an AI-assisted check, not counted as a second human reader) compared both cipher passages in both witnesses (123 groups in the Recipient's Copy, f. 39v, frame 0098; 121 in the Duplicate, f. 40v, frame 0100) with the WE025 key table (`beling/key/we025_poinsett.tsv`, `we025_corrections.tsv`, `we025_postfreeze_corrections.tsv`). With the two rereadings already in `reading_1814.md` (338 and 485) he gets the same WE025 elements for the 123 RC positions. **None of his shape readings was checked against the scans here**; `transcription_1814.tsv`, `ciphertext_1814.txt`, the key and the reading are unchanged.
+
+- **Duplicate, B.4, position 102 (frame 0100, x 1950, y 2470).** `137` (*war*) for the transcribed `127?`: the middle digit has the two turns of the 3 in `1397`, compare the foot of the 2 in `1332`; the RC also has `137`. The Copy differences above say the Duplicate writes `127?` for the RC's `137`; on his reading both copies have `137`. Proposal, not applied.
+- **Duplicate, A.5, position 64 (x 2665, y 1255).** A small raised s on `971` with two opposite bends; the table uses a degree sign for a plural mark. Both readings give *countries*.
+- **RC, A.5, position 53 (x 1015, y 850).** `338`, as in the published rereading (short filled foot like the 8 of `1182`; gloss *never*); the Duplicate goes from `792` to `1182`.
+- **B.3, RC 86 and Duplicate 85.** `485`, clearest in the Duplicate (two loops on the middle digit), giving *dom* after `559` (*sel*).
+- **Other.** `737` at position 9 in both copies, `618` at RC 74 from the Duplicate, the mark under `696` clear in the RC and faint in the Duplicate, the clipped ends (`1215`, `1425`, `1179`, `480`, the final `1495`) read from the Duplicate; `hu` three times for `1315` with [a] supplied; `39 = should`; the supplied [are] has no group.
+- **Suggested note.** `ciphertext_1814.txt` and the parallel transcription keep the first-pass `337` and `435`, and the published test uses them as starting readings before substituting `338` and `485`; he asks for a note beside those numbers pointing to the two published rereadings. That is what this paragraph records: the starting readings stay, and the two rereadings are the ones in `reading_1814.md`.
+
 ## Remaining gaps
 - P0, f. 37r (frame 0092), about three lines of groups - blocker: illegible; the microfilm frame is nearly black;
   needs a new scan of the original (NARA RG 59) or the 1813 duplicate if one survives

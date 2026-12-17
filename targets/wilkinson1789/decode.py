@@ -142,7 +142,10 @@ class Key:
         else:
             est = lo[1] + (hi[1] - lo[1]) * (p - lo[0]) / (hi[0] - lo[0])
         span = max(hi[1] - lo[1], 1)
-        sigma = max(span / max(hi[0] - lo[0], 1) * 1.5, 2.0)
+        # The spread must follow the interpolation uncertainty between the two anchors. The density term alone
+        # (vocabulary ranks per position) is below 1 for the dictionary, so the old floor of 2.0 held the window
+        # to +-6 ranks between anchors a median 381 ranks apart (fixed 13 Dec 2026; see WORKLOG).
+        sigma = max(span / max(hi[0] - lo[0], 1) * 1.5, 2.0, 0.25 * span)
         a, b = max(lo[1], int(est - 3 * sigma)), min(hi[1], int(est + 3 * sigma) + 1)
         out = [(self.vocab[r], -((r - est) / sigma) ** 2 / 2) for r in range(a, b + 1)]
         out.sort(key=lambda x: -x[1])
