@@ -114,6 +114,11 @@
     }
   ],
   "outcome": {
+    "validation": {
+      "date": "2026-12-15",
+      "verdict": "not applicable",
+      "notes": "digit key published by Luanco (1889), not recovered here; the local 7/8 exchange is checked on images and by replay"
+    },
     "class": "read in part",
     "key": "partial",
     "method": "read with known key",
@@ -160,9 +165,19 @@
     ],
     "gaps": [
       {
-        "item": "Ambiguous or incomplete cipher runs within the sample",
+        "item": "29 word slots with uncertain, probable or unresolved strokes",
         "blocker": "illegible",
-        "detail": "Overwritten or ambiguous strokes, words broken across lines, and possible editorial completions in the sample. The uncertainty ledger is scope.tsv."
+        "detail": "18 uncertain, 7 probable, 3 unresolved and one editorial ending; ledger in scope.tsv."
+      },
+      {
+        "item": "5 editorial slots that give Spanish words under the local 7/8 exchange",
+        "blocker": "workable",
+        "detail": "uno, enseniara, ensucian, incierto, inficione; the 7 and 8 shapes of these runs are still to be checked on the image."
+      },
+      {
+        "item": "3 words split across a line break (algalia, apariencia, puesto)",
+        "blocker": "workable",
+        "detail": "Held out by the strict one-run rule; joins still to be checked on the image."
       },
       {
         "item": "Edition or intermediate source for no. 992",

@@ -1,0 +1,95 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+142	03 08 19 17 06 29 06 07 02 16 23 08 10 02 04 24 19 16 24 24 13 03 06 04 28 09 08 25 03 19 14 04 04 12 21	araababfaqbeaqaoakadapaabcakbbafbaadafafacaraqbbbmanaabqarbabnbbbbbdae	[################]	unread
+142	03 08 19 17 06 29 06 07 02 16 23 08 10 02 04 24 19 16 24 24 13 03 06 04 28 09 08 25 03 19 14 04 04 12 21	araababfaqbeaqaoakadapaabcakbbafbaadafafacaraqbbbmanaabqarbabnbbbbbdae	[############]	unread
+142	03 08 19 17 06 29 06 07 02 16 23 08 10 02 04 24 19 16 24 24 13 03 06 04 28 09 08 25 03 19 14 04 04 12 21	araababfaqbeaqaoakadapaabcakbbafbaadafafacaraqbbbmanaabqarbabnbbbbbdae	[##############]	unread
+142	03 08 19 17 06 29 06 07 02 16 23 08 10 02 04 24 19 16 24 24 13 03 06 04 28 09 08 25 03 19 14 04 04 12 21	araababfaqbeaqaoakadapaabcakbbafbaadafafacaraqbbbmanaabqarbabnbbbbbdae	[##############]	unread
+142	03 08 19 17 06 29 06 07 02 16 23 08 10 02 04 24 19 16 24 24 13 03 06 04 28 09 08 25 03 19 14 04 04 12 21	araababfaqbeaqaoakadapaabcakbbafbaadafafacaraqbbbmanaabqarbabnbbbbbdae	[############]	unread
+142	03 08 19 17 06 29 06 07 02 16 23 08 10 02 04 24 19 16 24 24 13 03 06 04 28 09 08 25 03 19 14 04 04 12 21	araababfaqbeaqaoakadapaabcakbbafbaadafafacaraqbbbmanaabqarbabnbbbbbdae	[###]	unread
+142	03 08 19 06 17 06 21 09 23 24 22 03 02 29	araabaaqbfaqaeanapafbharakbe	[################]	unread
+142	03 08 19 06 17 06 21 09 23 24 22 03 02 29	araabaaqbfaqaeanapafbharakbe	[############]	unread
+142	23 24 06 11 06 21 02 07	apafaqabaqaeakao	[################]	unread
+142	02 23 10 19 03 16 08 07 06	akapbcbaaradaaaoaq	[##################]	unread
+142	03 24 19 24	arafbaaf	[#################]	unread
+142	06 08 23 15 24 08 27 19 04 05 22 25 29 06 09 26 23 06 04 10	aqaaapbgafaabrbabbambhbqbeaqanagapaqbbbc	[########################]	unread
+142	06 08 23 15 24 08 27 19 04 05 22 25 29 06 09 26 23 06 04 10	aqaaapbgafaabrbabbambhbqbeaqanagapaqbbbc	[################]	unread
+142	??	{??}	[###]	no-value
+142	07 16 27 08 11 06 10 08 23 24 06 01 07 06 26 23 08	aoadbraaabaqbcaaapafaqahaoaqagapaa	[######]	unread
+142	07 16 27 08 11 06 10 08 23 24 06 01 07 06 26 23 08	aoadbraaabaqbcaaapafaqahaoaqagapaa	[##########]	unread
+142	07 16 27 08 11 06 10 08 23 24 06 01 07 06 26 23 08	aoadbraaabaqbcaaapafaqahaoaqagapaa	[##################]	unread
+196	12 03 19 08 13 09 27 25 20 02 02 10 05 07 06 26 23 24 02	bdarbaaaacanbrbqblakakbcamaoaqagapafak	[######################]	unread
+196	12 03 19 08 13 09 27 25 20 02 02 10 05 07 06 26 23 24 02	bdarbaaaacanbrbqblakakbcamaoaqagapafak	[################]	unread
+196	13 06 05 19 22 16	acaqambabhad	[############]	unread
+196	02	ak	[###]	unread
+196	19 08 11 06 10 08 10	baaaabaqbcaabc	[##############]	unread
+196	03 06	araq	[#################]	unread
+196	03 07 16 06 13 06 19 02 10 24	araoadaqacaqbaakbcaf	[####################]	unread
+196	23 08 22 06 04 06 11 06 16 06 06 10 21	apaabhaqbbaqabaqadaqaqbcae	[######]	unread
+196	23 08 22 06 04 06 11 06 16 06 06 10 21	apaabhaqbbaqabaqadaqaqbcae	[##############]	unread
+196	23 08 22 06 04 06 11 06 16 06 06 10 21	apaabhaqbbaqabaqadaqaqbcae	[###########]	unread
+196	03 18 27 07 06 07 12	arbkbraoaqaobd	[###############]	unread
+196	02 19 02 24 01 21 06 22 24 23	akbaakafahaeaqbhafap	[############]	unread
+196	02 19 02 24 01 21 06 22 24 23	akbaakafahaeaqbhafap	[########]	unread
+170	13	ac	[#############]	unread
+170	04 20 09 08 25 03 08 19 21	bbblanaabqaraabaae	[###########]	unread
+170	07 02 09 02 22	aoakanakbh	[######]	unread
+170	07 02 09 02 22	aoakanakbh	[###]	unread
+170	07 24 09 23 02 22 13 06	aoafanapakbhacaq	[#################]	unread
+170	04 10 06 21 24 13	bbbcaqaeafac	[############]	unread
+334	11 06 14 02 04 07 02 17 08 02 09 06 13 02 22	abaqbnakbbaoakbfaaakanaqacakbh	[##########]	unread
+334	11 06 14 02 04 07 02 17 08 02 09 06 13 02 22	abaqbnakbbaoakbfaaakanaqacakbh	[####################]	unread
+334	23 24 07 24 21 04 24 23 23 08 16 06 06 11 24 01 08 10 24 09 23 08 16 06 18 08 21 02 06	apafaoafaebbafapapaaadaqaqabafahaabcafanapaaadaqbkaaaeakaq	[########################]	unread
+334	23 24 07 24 21 04 24 23 23 08 16 06 06 11 24 01 08 10 24 09 23 08 16 06 18 08 21 02 06	apafaoafaebbafapapaaadaqaqabafahaabcafanapaaadaqbkaaaeakaq	[########################]	unread
+334	23 24 07 24 21 04 24 23 23 08 16 06 06 11 24 01 08 10 24 09 23 08 16 06 18 08 21 02 06	apafaoafaebbafapapaaadaqaqabafahaabcafanapaaadaqbkaaaeakaq	[##########]	unread
+334	23 08 21 24 27 10 04 27	apaaaeafbrbcbbbr	[################]	unread
+334	26 21 08 10	agaeaabc	[########]	unread
+334	03 19 02 24 01 24 08 07	arbaakafahafaaao	[##############]	unread
+334	03 19 02 24 01 24 08 07	arbaakafahafaaao	[######]	unread
+329	06 11 07 14 23 27 02 10 24	aqabaobnapbrakbcaf	[##################]	unread
+329	01 06 09 06 10 06 13 08 09 02 19 28	ahaqanaqbcaqacaaanakbabm	[############]	unread
+329	01 06 09 06 10 06 13 08 09 02 19 28	ahaqanaqbcaqacaaanakbabm	[####]	unread
+329	01 06 09 06 10 06 13 08 09 02 19 28	ahaqanaqbcaqacaaanakbabm	[########]	unread
+329	11 28 23 05 08 02 23 24 24 09 19 26 02 10 09	abbmapamaaakapafafanbaagakbcan	[##########]	unread
+329	11 28 23 05 08 02 23 24 24 09 19 26 02 10 09	abbmapamaaakapafafanbaagakbcan	[##]	unread
+329	11 28 23 05 08 02 23 24 24 09 19 26 02 10 09	abbmapamaaakapafafanbaagakbcan	[####]	unread
+329	11 28 23 05 08 02 23 24 24 09 19 26 02 10 09	abbmapamaaakapafafanbaagakbcan	[##############]	unread
+329	23 24 01 08 23 02 07 08 02 10 09 04 11 24 05 24 10 19 02 04 10 02 05 06 02	apafahaaapakaoaaakbcanbbabafamafbcbaakbbbcakamaqak	[####]	unread
+329	23 24 01 08 23 02 07 08 02 10 09 04 11 24 05 24 10 19 02 04 10 02 05 06 02	apafahaaapakaoaaakbcanbbabafamafbcbaakbbbcakamaqak	[####################]	unread
+329	23 24 01 08 23 02 07 08 02 10 09 04 11 24 05 24 10 19 02 04 10 02 05 06 02	apafahaaapakaoaaakbcanbbabafamafbcbaakbbbcakamaqak	[##########################]	unread
+329	08 01	aaah	[##]	unread
+329	08 01	aaah	[###############################]	unread
+329	03 10 24 19 02 04 06 13 28 13 08 12 10 24 01 08 13 19 11 06 13 08 23 28 17	arbcafbaakbbaqacbmacaabdbcafahaaacbaabaqacaaapbmbf	[######################]	unread
+329	05 06 10 19 08 11 08 23 21 28	amaqbcbaaaabaaapaebm	[####################]	unread
+329	04 22 09 02 10 24 19 08 10 12 19 06 02 21 08 13 08 02	bbbhanakbcafbaaabcbdbaaqakaeaaacaaak	[####]	unread
+329	04 22 09 02 10 24 19 08 10 12 19 06 02 21 08 13 08 02	bbbhanakbcafbaaabcbdbaaqakaeaaacaaak	[######################]	unread
+329	04 22 09 02 10 24 19 08 10 12 19 06 02 21 08 13 08 02	bbbhanakbcafbaaabcbdbaaqakaeaaacaaak	[###########]	unread
+329	09 23 13 28 03 06 09 23 24 23 02 27 19 08 11 06 10 18 08 23 24 08 13 08 20 06	anapacbmaraqanapafapakbrbaaaabaqbcbkaaapafaaacaablaq	[####]	unread
+329	09 23 13 28 03 06 09 23 24 23 02 27 19 08 11 06 10 18 08 23 24 08 13 08 20 06	anapacbmaraqanapafapakbrbaaaabaqbcbkaaapafaaacaablaq	[####################]	unread
+329	09 23 13 28 03 06 09 23 24 23 02 27 19 08 11 06 10 18 08 23 24 08 13 08 20 06	anapacbmaraqanapafapakbrbaaaabaqbcbkaaapafaaacaablaq	[############]	unread
+329	09 23 13 28 03 06 09 23 24 23 02 27 19 08 11 06 10 18 08 23 24 08 13 08 20 06	anapacbmaraqanapafapakbrbaaaabaqbcbkaaapafaaacaablaq	[##]	unread
+329	09 23 13 28 03 06 09 23 24 23 02 27 19 08 11 06 10 18 08 23 24 08 13 08 20 06	anapacbmaraqanapafapakbrbaaaabaqbcbkaaapafaaacaablaq	[####]	unread
+329	09 23 13 28 03 06 09 23 24 23 02 27 19 08 11 06 10 18 08 23 24 08 13 08 20 06	anapacbmaraqanapafapakbrbaaaabaqbcbkaaapafaaacaablaq	[#############]	unread
+248	13 28 27 04 23 02	acbmbrbbapak	[############]	unread
+248	04 03 06 04 06 10 28 24 18 24 03 10 08 13 28 05 06 23 04 10 08 23 10 02 23 06 03 09 02 03 06 19 10 13 08 29	bbaraqbbaqbcbmafbkafarbcaaacbmamaqapbbbcaaapbcakapaqaranakaraqbabcacaabe	[##############]	unread
+248	04 03 06 04 06 10 28 24 18 24 03 10 08 13 28 05 06 23 04 10 08 23 10 02 23 06 03 09 02 03 06 19 10 13 08 29	bbaraqbbaqbcbmafbkafarbcaaacbmamaqapbbbcaaapbcakapaqaranakaraqbabcacaabe	[################]	unread
+248	04 03 06 04 06 10 28 24 18 24 03 10 08 13 28 05 06 23 04 10 08 23 10 02 23 06 03 09 02 03 06 19 10 13 08 29	bbaraqbbaqbcbmafbkafarbcaaacbmamaqapbbbcaaapbcakapaqaranakaraqbabcacaabe	[##########################]	unread
+248	04 03 06 04 06 10 28 24 18 24 03 10 08 13 28 05 06 23 04 10 08 23 10 02 23 06 03 09 02 03 06 19 10 13 08 29	bbaraqbbaqbcbmafbkafarbcaaacbmamaqapbbbcaaapbcakapaqaranakaraqbabcacaabe	[##]	unread
+248	04 03 06 04 06 10 28 24 18 24 03 10 08 13 28 05 06 23 04 10 08 23 10 02 23 06 03 09 02 03 06 19 10 13 08 29	bbaraqbbaqbcbmafbkafarbcaaacbmamaqapbbbcaaapbcakapaqaranakaraqbabcacaabe	[########]	unread
+248	04 03 06 04 06 10 28 24 18 24 03 10 08 13 28 05 06 23 04 10 08 23 10 02 23 06 03 09 02 03 06 19 10 13 08 29	bbaraqbbaqbcbmafbkafarbcaaacbmamaqapbbbcaaapbcakapaqaranakaraqbabcacaabe	[##########]	unread
+248	08 02 06	aaakaq	[######]	unread
+233	04 10 14 24 13 08 08 27 06 10 03 11 08 13 02 08 19 06 17 06 21 24 11 08 10 12 07 14 08 18 24 02 26 24 23 06 02 13 08 21 15 08 10 01 06 08 06 10 23 02 05 06 13 09 06 07 08	bbbcbnafacaaaabraqbcarabaaacakaabaaqbfaqaeafabaabcbdaobnaabkafakagafapaqakacaaaebgaabcahaqaaaqbcapakamaqacanaqaoaa	[################]	unread
+233	04 10 14 24 13 08 08 27 06 10 03 11 08 13 02 08 19 06 17 06 21 24 11 08 10 12 07 14 08 18 24 02 26 24 23 06 02 13 08 21 15 08 10 01 06 08 06 10 23 02 05 06 13 09 06 07 08	bbbcbnafacaaaabraqbcarabaaacakaabaaqbfaqaeafabaabcbdaobnaabkafakagafapaqakacaaaebgaabcahaqaaaqbcapakamaqacanaqaoaa	[##############]	unread
+233	04 10 14 24 13 08 08 27 06 10 03 11 08 13 02 08 19 06 17 06 21 24 11 08 10 12 07 14 08 18 24 02 26 24 23 06 02 13 08 21 15 08 10 01 06 08 06 10 23 02 05 06 13 09 06 07 08	bbbcbnafacaaaabraqbcarabaaacakaabaaqbfaqaeafabaabcbdaobnaabkafakagafapaqakacaaaebgaabcahaqaaaqbcapakamaqacanaqaoaa	[##############]	unread
+233	04 10 14 24 13 08 08 27 06 10 03 11 08 13 02 08 19 06 17 06 21 24 11 08 10 12 07 14 08 18 24 02 26 24 23 06 02 13 08 21 15 08 10 01 06 08 06 10 23 02 05 06 13 09 06 07 08	bbbcbnafacaaaabraqbcarabaaacakaabaaqbfaqaeafabaabcbdaobnaabkafakagafapaqakacaaaebgaabcahaqaaaqbcapakamaqacanaqaoaa	[##########]	unread
+233	04 10 14 24 13 08 08 27 06 10 03 11 08 13 02 08 19 06 17 06 21 24 11 08 10 12 07 14 08 18 24 02 26 24 23 06 02 13 08 21 15 08 10 01 06 08 06 10 23 02 05 06 13 09 06 07 08	bbbcbnafacaaaabraqbcarabaaacakaabaaqbfaqaeafabaabcbdaobnaabkafakagafapaqakacaaaebgaabcahaqaaaqbcapakamaqacanaqaoaa	[##########]	unread
+233	04 10 14 24 13 08 08 27 06 10 03 11 08 13 02 08 19 06 17 06 21 24 11 08 10 12 07 14 08 18 24 02 26 24 23 06 02 13 08 21 15 08 10 01 06 08 06 10 23 02 05 06 13 09 06 07 08	bbbcbnafacaaaabraqbcarabaaacakaabaaqbfaqaeafabaabcbdaobnaabkafakagafapaqakacaaaebgaabcahaqaaaqbcapakamaqacanaqaoaa	[##########]	unread
+233	04 10 14 24 13 08 08 27 06 10 03 11 08 13 02 08 19 06 17 06 21 24 11 08 10 12 07 14 08 18 24 02 26 24 23 06 02 13 08 21 15 08 10 01 06 08 06 10 23 02 05 06 13 09 06 07 08	bbbcbnafacaaaabraqbcarabaaacakaabaaqbfaqaeafabaabcbdaobnaabkafakagafapaqakacaaaebgaabcahaqaaaqbcapakamaqacanaqaoaa	[############]	unread
+233	04 10 14 24 13 08 08 27 06 10 03 11 08 13 02 08 19 06 17 06 21 24 11 08 10 12 07 14 08 18 24 02 26 24 23 06 02 13 08 21 15 08 10 01 06 08 06 10 23 02 05 06 13 09 06 07 08	bbbcbnafacaaaabraqbcarabaaacakaabaaqbfaqaeafabaabcbdaobnaabkafakagafapaqakacaaaebgaabcahaqaaaqbcapakamaqacanaqaoaa	[####################]	unread
+233	04 10 14 24 13 08 08 27 06 10 03 11 08 13 02 08 19 06 17 06 21 24 11 08 10 12 07 14 08 18 24 02 26 24 23 06 02 13 08 21 15 08 10 01 06 08 06 10 23 02 05 06 13 09 06 07 08	bbbcbnafacaaaabraqbcarabaaacakaabaaqbfaqaeafabaabcbdaobnaabkafakagafapaqakacaaaebgaabcahaqaaaqbcapakamaqacanaqaoaa	[########]	unread
+233	23 08 03 19 08 13 09 24 23 02 02 08 16 24 23 10 18 08 01 13 24 21 28 13 08 10 06 09 22 06 02 18 08 11 06 10 28	apaaarbaaaacanafapakakaaadafapbcbkaaahacafaebmacaabcaqanbhaqakbkaaabaqbcbm	[####################]	unread
+233	23 08 03 19 08 13 09 24 23 02 02 08 16 24 23 10 18 08 01 13 24 21 28 13 08 10 06 09 22 06 02 18 08 11 06 10 28	apaaarbaaaacanafapakakaaadafapbcbkaaahacafaebmacaabcaqanbhaqakbkaaabaqbcbm	[############]	unread
+233	23 08 03 19 08 13 09 24 23 02 02 08 16 24 23 10 18 08 01 13 24 21 28 13 08 10 06 09 22 06 02 18 08 11 06 10 28	apaaarbaaaacanafapakakaaadafapbcbkaaahacafaebmacaabcaqanbhaqakbkaaabaqbcbm	[##############################]	unread
+233	23 08 03 19 08 13 09 24 23 02 02 08 16 24 23 10 18 08 01 13 24 21 28 13 08 10 06 09 22 06 02 18 08 11 06 10 28	apaaarbaaaacanafapakakaaadafapbcbkaaahacafaebmacaabcaqanbhaqakbkaaabaqbcbm	[############]	unread
+233	26 08 09 06 13 23 24 03 12 25 24 24 02 24 21 10 13 28 19 21 02 02 10 24	agaaanaqacapafarbdbqafafakafaebcacbmbaaeakakbcaf	[################]	unread
+233	26 08 09 06 13 23 24 03 12 25 24 24 02 24 21 10 13 28 19 21 02 02 10 24	agaaanaqacapafarbdbqafafakafaebcacbmbaaeakakbcaf	[############]	unread
+233	26 08 09 06 13 23 24 03 12 25 24 24 02 24 21 10 13 28 19 21 02 02 10 24	agaaanaqacapafarbdbqafafakafaebcacbmbaaeakakbcaf	[####################]	unread

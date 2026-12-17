@@ -145,7 +145,8 @@
    "technique": ["key matching"],
    "what": "Write-up, 11 Dec 2026: page written from NOTES and profile; the crops of 21 Aug and 12 Sep 1887 (Müller's crops of Gallica) compared with the transcriptions (all groups agree, including the printed g and !) and used as cipher snips; 'watch it decipher' file built for the 12 Sep notice from the published table.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-15", "kind": "verification", "what": "Second-reader blind transcription of both notices (Brice Dudout, a maintainer, with Claude drafting, issue 2455): identical to the repo transcription; the ! of 23!68 may be a compositor's slip for 1 (same letter u), recorded as a doubt; counts unchanged; signature 62761 still open. Images not re-opened here.", "result": "worked", "technique": ["other"]}
  ],
  "outcome": {
   "validation": {
@@ -215,7 +216,8 @@
     "role": "transcription",
     "source": "https://github.com/Dani-Navarr0/Ciphers/",
     "note": "Published transcriptions of these historical notices and a dated solution index."
-   }
+   },
+   {"who": "dudout", "role": "verification", "date": "2026-12-15", "source": "https://github.com/dbourdeau/cyphersolver/issues/2455", "note": "Blind transcription of both notices and decode with the published key; all agree (70/75 signs); signature 62761 still open."}
   ],
   "texts": [
    {

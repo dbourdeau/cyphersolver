@@ -1,5 +1,7 @@
 # SALAMBO 546 · Berlin to Chicherin
 
+Status: in progress (decoded, not read as a whole; not written up, 15 December 2026)
+
 **Read in part, positions 751–986 only.** The mission predicts that Piłsudski would lack a majority if the Sejm and Senate elected the president. The passage runs from `pri` to `kampanii` (zero-based positions). The dispatch goes on to allege that a deputy, possibly Kazimierz Lutosławski, made an appeal against Piłsudski. The wording is unusual and the allegation is uncorroborated. Outside this passage the fragments remain **decoded, not read**. All restorations count as holes.
 
 [Russian](reading.md) · [English](translation.md) · [Word ledger](words.tsv) · [Original tape](original.txt) · [Collation](transcription.txt) · [Both decryptions](decryption.tsv) · [Order](key.json)

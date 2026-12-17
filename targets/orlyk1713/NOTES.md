@@ -1,27 +1,71 @@
-# orlyk1713 — Notes
+# orlyk1713: Pylyp Orlyk to State Secretary von Höpken, 1/12 July 1723 (Riksarkivet R0000481)
 
-## Scope & Nature of Result
+Status: written up (the text is the contemporary decipherment's; the key was rebuilt and tested)
 
-- **Method:** `key recovered based on adjacent plaintext` (not a new reading of an unread document). Both the 1713–1714 training letters and the 1723 Thessaloniki letter (`0141–0143`) carry contemporary Latin interlinear decipherments written directly above the cipher numbers in `Riksarkivet R0000481`. Because the interlinear Latin gloss is visible on `0141–0143` (and quoted in the reader logs), the transcribers saw the plaintext on the page.
-- **What the RFC 3161 holdout proves:** `verification/MANIFEST_v1.sha256.tsr` (`2026-12-13T18:30:29Z`) proves that the frozen 1713–1714 key (`key_v1.tsv`, 308 entries) and 1723 holdout files existed unchanged prior to running `measure.py`. It does **not** prove human image checking or blind invisibility of the glosses on `0141–0143`.
+## Scope and nature of the result
+
+- Method: key recovered based on adjacent plaintext. The 1713-1714 training letters and the 1723 Thessaloniki letter
+  carry contemporary Latin interlinear decipherments above the cipher numbers in Riksarkivet R0000481, so the text of the
+  1723 letter is not new. What is added is the key (from the 1713-1714 glosses, by Viktor Kvant with AI agents), its test
+  on the 1723 letter, and on 15 December 2026 a corrected transcription, the first page of the letter and the addressee.
+- The RFC 3161 holdout (`verification/MANIFEST_v1.sha256.tsr`, 2026-12-13T18:30:29Z) shows that the frozen key and the
+  1723 holdout files existed unchanged before `measure.py` ran. It does not show that the key was built without sight of
+  the glosses on 0141-0143, which are on the page and quoted in the reader logs. Score (images 0141-0143, frozen
+  transcription): coverage 0.9604 (437/455), char score 0.8676 against a best of 0.2547 in 200 shuffled controls
+  (z = 19.87), bar 0.80, VALIDATED.
+- The training transcriptions (16 pages, 3,561 tokens) are not in this folder, so the derivation of `key_v1.tsv` cannot be
+  rerun from the repository.
+
+## Added on 15 December 2026 (write-up pass, Claude)
+
+- **The letter starts on image 0140**, which the earlier 394-image audit missed: salutation, 43 cipher codes, and a
+  Swedish docket, "Fält-Herren Orliks bref till Hr. StatsSecret. v. Höpken af d. 1/12 Julii 1723, anhåller om något till
+  sitt underhåll och om K. M:ts intercession till att han måtte ställas på fri fot igen". The addressee is State
+  Secretary von Höpken, not the King. A line at the head of the page appears to record reading before the King in
+  Council on 3 February 1724.
+- The frozen 1713-1714 key, never applied to 0140 before, has a value for 42 of its 43 codes; the run 43 49 46 215 112,
+  which has no gloss, gives "Holmiam" (Stockholm).
+- **Image check of 0141-0143:** five figures of the frozen transcription were misread (0141L run 3 token 30 54->52, which
+  settles the flagged "meditetranei" as "mediterranei"; 0141R run 5 token 5 267->265; 0142L run 2 token 9 209->269; 0142L
+  run 3 token 3 128->123; 0142R run 6 token 10 155->135). The corrected file is `transcription_1723.txt`; the frozen
+  files and their score are unchanged.
+- **Corrections to the earlier English reading:** the daughter reports on "her mother, my wife" (not "my mother and my
+  wife"); 404 in this letter is England (the gloss: "legatus Angliae apud Portam"), not Adrianople; 447 is the King of
+  England (gloss "Regis / a Rege Angliae"), not Sieniawski. The 1713-1714 key has Adrianopoli and Siniawski for 404 and
+  447: either the nomenclator was changed or those two values were wrong; not tested.
+- **The earlier statement that no other cipher letter stands in the volume is wrong.** Image 0144 (a later letter, to an
+  "Illustrissime ac Magnifice Domine", endorsed 1725 or 1728) has a cipher run glossed "Dominus Dirling residens
+  Imperatoris Romanorum ad Portam". It was not transcribed; the rest of the volume was not rechecked.
+- Values the 1713-1714 key lacks or has differently are in `key_1723_gloss.tsv`. Replay: `replay.py` (0 unmarked
+  differences over 141 words). Statistical test: pass (`validation.tsv`). Holdout figures above are not affected.
 
 ## Transcription doubts
 
-- **Human check status:** All training transcriptions (16 pages of 1713–1714), both transcriptions of `0141–0143` (`blind_reader_A_1723.txt`, `blind_reader_B_1723.txt`), and the zoom adjudication were performed by AI vision sessions (`Gemini / Antigravity`). **No person has yet compared individual cipher numbers directly against the Riksarkivet scans.**
-- **Raw dual-reader agreement on `0141–0143`:** `452 / 455` (`99.34%`) exact token match. All 3 discrepancies occur in `0141L RUN_03`:
-  1. **Token 7:** `256` (Reader A) vs `266` (Reader B) — adjudicated `256` (`re` in *deducere*).
-  2. **Token 29:** `267` (Reader A) vs `261` (Reader B) — adjudicated `267` (`te` in *mediterranei*).
-  3. **Token 30:** `52` (Reader A) vs `54` (Reader B) — adjudicated `54` (`t` -> `meditetranei`, whereas Reader A's `52 = r` yields `mediterranei`; flagged for human check against scan `0141`).
+- 42 (0141R run 5, "matre-") - read: 42; checked: image, decode, transcription; the figure is a 2; the key has g where the gloss reads m, a clerk's slip
+- 166 and 170 (0143 run 1) - read: 166, 170; checked: image, decode, transcription; clear on the image; the gloss needs ta and tu (266, 270 in the table)
+- 208 (0142R run 4, "famil-") - read: 208; checked: image, decode, transcription; clear on the image; 208 is le where the gloss needs li (209)
+- 461 (0140, after "Saphorin") - read: 461; checked: image, decode; clear on the image; the gloss has nothing for it
+- 160 130 and the figure below the line (end of 0142 left page) - read: 160 130, with 208 written below as a catchword or carry-over; checked: image, decode, transcription; the next page repeats 160 130 208 ("facile")
+
+No person has compared the cipher figures with the Riksarkivet images. Image 0140 has had one AI reader.
 
 ## Remaining gaps
 
-- **18 open tokens in `0141–0143` (12 distinct codes not attested in the 1713–1714 training pages) — blocker: `workable`:**
-  - Syllables (strict alphabetical slots): `107` (×1, *af* in *afflictam*), `160` (×5, *fa* in *familiae*, *fata*, *faci[le]*), `166` (×1, *fi* in *incifissum* / *incissum*), `170` (×1, *fu* / *tu* in *redactus*), `181` (×1, *ha* / *in*), `198` (×1, *io* in *maiore*), `224` (×1, *ny* in *Stanyan*), `281` (×1, *va* in *privatus*).
-  - Nomenclator names/titles (400-series): `412` (×1, *Constantinopolem*), `444` (×1, *Portam* / Ottoman Porte), `452` (×2, *Rex Sueciae* / Swedish Majesty), `457` (×1, *Rex* / *Caesar* / proper name at start of `0143L RUN_01`).
-- **Untranscribed 1713 pages (`0041–0042`) — blocker: `workable`.** Transcribing those two remaining glossed 1713 spreads could attest some of the 8 rare syllables above.
-- **Independent human sign check — blocker: `workable`.** No person has compared cipher digits against the `R0000481` IIIF scans (`outcome.human_check` not yet populated).
+- code 461 on image 0140 - blocker: open-codes; one occurrence, the gloss writes nothing for it and the 1713-1714 value (Stanislaus) does not fit
 
 ## Escalation
 
-1. **Human paleographic spot-check:** Compare `0141L RUN_03` (especially tokens 7, 29, 30) and a sample of training/holdout runs against `R0000481` scans to record `outcome.human_check`.
-2. **Extend key from `0041–0042` or other Orlyk archives:** Check `0041–0042` in `R0000481` and Orlyk's unglossed letters in Swedish or French archives (e.g., *Diariusz* / *Diplomatica Turcica*) where this 1713–1723 key can be tested on genuinely unglossed cipher passages.
+- [x] siblings: 1713-1714 letters (the key's source) used; image 0144 noted as a further cipher letter, not needed for this one
+- [x] clear-pages: the clear Latin on 0140-0143 transcribed; images 0139 (a wrapper) and 0144 (another letter) viewed
+- [x] known-keys: the 1713-1714 key rebuilt from the same volume; no other key known
+- [n/a] print: the text of the letter is the contemporary decipherment's; no printed edition was searched for
+- [x] key-rebuild: thirteen values taken from the 1723 gloss (`key_1723_gloss.tsv`)
+- [x] retry: all cipher runs decoded again with the extended key and the corrected transcription
+
+Possible further work (not part of this letter): transcribe the untouched 1713 pages 0041-0042 and the later cipher
+letter from image 0144; test the key on an unglossed Orlyk letter if one is found.
+
+## Credits
+
+Viktor Kvant, with AI agents: the audit of R0000481, the key from the 1713-1714 glosses, the two blind readings of
+0141-0143 and the holdout. The decipherment in the manuscript is the contemporary Swedish one.

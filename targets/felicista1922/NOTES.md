@@ -14,6 +14,10 @@ The fit used the word separators, clear context and recurring groups of #10771. 
 
 Count one word for *ase[gure]*. The counts exclude 5 of 19 words in #10770, 9 of 67 in #10771 and 4 of 36 in #10772. The two unaltered spellings *conprometido* and *exijen* are retained.
 
+## Interlinear traces on #10771 (write-up check, 15 Dec 2026)
+
+Both pages of #10771 carry faint pencil writing between the number lines, erased or inked over. This corrects the statement that only #10770 has a gloss. On page 1, under the first cipher block, are dark blots, one per group for part of the second line, and under the start of the third line four marks that resemble m, i, e, n (the key gives 32-78-91-31 = m, i, e, n). On page 2, small marks stand above groups 41, 15, 28 and 31: those over 41 and 31 resemble e and n, which the key gives; those over 15 and 28 do not read as y and q. These are readings of an enlarged public viewer image by one AI model that already knew the proposed text, so they are not counted as a check of the key. They were not transcribed and played no part in the recorded recovery. A better photograph (higher resolution or raking light) might recover more.
+
 ## Transcription doubts
 
 - `10771_R3a` right end (`p2_L1`, under CEHM watermark) — read: `ase[gure]` (4 groups obscured by watermark); checked: image, decode; watermark obscures the last 4 pairs of line 1 on page 2, so the reading `gure` is kept bracketed as a hole.
@@ -34,11 +38,11 @@ Count one word for *ase[gure]*. The counts exclude 5 of 19 words in #10770, 9 of
 ## Escalation
 
 - [x] siblings: checked neighboring Fondo DCXXI.4 items (`#10770`, `#10771`, `#10772` all share this 9×9 key; `#10742` uses the Ariza table, while `argumedo1921` and `wellington1922b` use other Felicista keys).
-- [x] clear-pages: checked both pages of all three items; only `10770_R1` has a partial pencil gloss (`Michoacán Jalisco`), with all other 592 groups unglossed.
+- [x] clear-pages: checked both pages of all three items; `10770_R1` has a legible partial pencil gloss (`Michoacán Jalisco`); #10771 has faint erased or blotted interlinear traces that are not legible on the viewer images (see "Interlinear traces").
 - [x] known-keys: tested `argumedo1921`, `wellington1922`, `wellington1922b`, and the Ariza table; none matches this 81-cell 9×9 grid.
 - [x] print: checked the CEHM catalogue, repository searches and Narváez (2015), §§2–3. See PRIOR_ART.md for the unchecked 2019 book.
 - [x] key-rebuild: checked the shared column order, including the proposed assignments in unused cells.
-- [x] retry: checked the watermark and questionable digits. The reading files distinguish repairs from mechanical output.
+- [x] retry: checked the watermark and questionable digits. The reading files distinguish repairs from mechanical output. Write-up check 15 Dec 2026: scans of #10771 and #10770 reopened; #10770 page 1 confirms the gloss, page 2 reads "que es lo indicado para el sobre" after the name in run 6 (reading and translation corrected).
 
 ## AI Disclosure
 
