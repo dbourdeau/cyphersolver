@@ -34,10 +34,10 @@ def main():
     assert initial == written
     summary, _ = written
     words = summary["words"]
-    assert words["counted"] == 96 and words["exact"] == 91 and words["unread"] == 5
+    assert words["counted"] == 96 and words["exact"] == 91 and words["marked"] == 4 and words["unread"] == 1
     assert words["silent"] == words["dropped"] == words["added"] == 0
     assert summary["lines_without_reading"] == summary["reading_lines_without_transcription"] == []
-    print("91 of 96 cipher word groups replay exactly. Five are explicitly unread.")
+    print("91 of 96 cipher word groups replay exactly. Four are bracketed and one is unread.")
 
 
 if __name__ == "__main__":

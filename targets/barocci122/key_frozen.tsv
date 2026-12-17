@@ -1,0 +1,19 @@
+# Frozen 180-degree-inverted Byzantine Greek key for #3706 (Bodleian MS. Barocci 122, f. 22v)
+# Recovered strictly from TRAIN (L1 + L2: μηνὶ Σεπτεβρι..., ἔτους, τοῦ, βαπτισμένου) before touching HOLDOUT (L3 + L4).
+# Format: glyph	greek	train_evidence
+R	α	L2(βαπτισμενου)
+8	β	L1(Σεπτεβρι),L2(βαπτισμενου)
+L	γ	L1(ιγ),L2(inverted Gamma)
+c	ε	L1(Σεπτεβρι)
+q	ε	L1(ετους)
+S	ι	L1(μινι,Σεπτεβρι,ιγ),L2(βαπτισμενου)
+M	μ	L1(μινι),L2(βαπτισμενου)
+Y	ν	L1(μινι),L2(βαπτισμενου)
+O	ο	L1(ετους),L2(του,βαπτισμενου)
+H	π	L1(Σεπτεβρι),L2(βαπτισμενου)
+b	ρ	L1(Σεπτεβρι)
+C	σ	L1(Σεπτεβρι,ετους),L2(βαπτισμενου; note reversed epsilon with dot was merged into C in pass 1)
+T	τ	L1(Σεπτεβρι,ετους),L2(του,βαπτισμενου)
+n	υ	L1(ετους),L2(του,βαπτισμενου)
+K	κ	180-deg rotated kappa
+X	χ	180-deg rotated chi

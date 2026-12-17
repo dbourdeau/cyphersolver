@@ -51,6 +51,17 @@ v10 count from 124 of 149 to 122 of 149 (0.819; read_share in the profile not ye
 vowels are enciphered, so the consonants of the transcription are the plaintext's own letters, and the key was
 recovered from this page.
 
+## Second look at the scan (issue 2224, 15 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all model work internal; he reports having reviewed the check himself, so it is an AI-assisted check, not counted as a second human reader) compared the heading, L1-22 and the dateline of the single sheet (1290 x 2278) with `transcription.txt` and the vowel key of `decode.py`. L1, L2, L6 and L13 agree with his reading (a possible dash under the L1 watermark aside). **His other readings were not checked against the scan here**; they are recorded as proposals and doubtful. `transcription.txt`, `reading.txt`, the key and the count (124 of 149 cipher words, 83.2%) are unchanged.
+
+- **L9-11.** *por esa Division, me he resuelto de acuerdo con el S. [R?]incon, a esperar que V.E. dicte una combinacion* for the reading's *por la direccion, sin [?] usted de acuerdo con el S[r] [?], con esperanza que V.E. dara una combinacion*. His grounds: a capital and three crosses in `Dxvxsx.n`, the short `mi` and `hi risuilt.`, a separate dash before `ispir-r` with no room for `nz-`. Applying `decode.py` to his signs gives exactly these words.
+- **L14-15.** *pues* for `p.r`, *en Laja* for the unread sign, a dash closing `fxcult-`, and *saber el movimiento* (b, final r and a separate tall l) for *subito movimiento*.
+- **L17.** `privxini` = *como V.E. previene* for *con V.E. proximo*: the single x is the ordinary i-sign and the final point is low, unlike the o-marks of `c.m.`. `decode.py` turns `privxini` into *previene*.
+- **Smaller points.** L3-5 (*devia*, *ocuparia*, *a Palo Gacho o la Laja*), word breaks at L7-8, L11-12, L16-17 and L20-21, singular *se ha* on L8, the h of *emprehendido*, *sea pronto* and *y perecemos* on L18-22, and the tentative names *S. [R?]incon* and *[Duran?]* (signature after the equals sign). The dateline fades after *a*.
+
+**Doubt on the literal x.** The System section says a written x and a real letter x look alike, with *proximo* = `pr.Xxm.` as the case. That L17 group is the only place the transcription reads a literal x (capital X). If his L17 reading holds, no literal x remains and the five vowel values stand unchanged; he asks that `pr.Xxm.` be withdrawn as evidence. It is **doubtful here, not withdrawn**: the scan has to be compared first.
+
 ## Remaining gaps
 - line 4 (five words) and the end of line 3 ("que oc...") - blocker: illegible; cursive vowel marks run together, single scan
 - words in lines 5, 8, 10, 14, 17, 19 and the Sr. named in line 10 - blocker: illegible; single scan

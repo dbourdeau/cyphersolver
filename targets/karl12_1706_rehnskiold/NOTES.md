@@ -36,20 +36,22 @@ pencil note in the top margin of the page reads "1705 / Jan. 24".
 
 ## Transcription doubts
 
-- P1 line 2, `126` (Weichsel) in "wi med [126] äre komne": almost certainly a slip for 116 (armé); counted as a hole.
-- P2 line 14, a dark blot between förfriskning and qwarter hides the s; counted as a hole (`[1??]`).
-- P3 line 9, `59` for `58` in "honom": a slip of the clerk, read as written.
-- P3 line 13, the heavily blotted 7th group of "underrättelse" (30 or 31).
-- The year 1705 on image 0327 (see Date).
-- Limits: the transcription is two AI readers (522 of 523 tokens agree); no palaeographer or person compared the digits
-  with the scan. A reviewer opened image 0325 and found the royal title, the salutation and the first cipher line as
-  transcribed.
+- 126 (0325 cipher line 2) - read: 126; checked: image, decode, transcription; the figures are clear; 126 is Weichsel in the 1703-1704 key and the sentence needs the army (116), so it is counted as a hole
+- [1??] (end of the left page of 0326) - read: unread; checked: image, decode; heavy blot; the first figure looks like a 1, so the group may be a null (1-28) rather than the s (39) of "förfrisknings"; counted as a hole either way
+- 59 (0326 right page, "honom") - read: 59; checked: image, decode, transcription; the clerk wrote t where o (58) is needed
+- 31 (0326 right page, "underrättelse") - read: 31; checked: image, decode; the second figure is blotted; both blind readers wrote 30
+- 1705 (0327 dateline) - read: 1705; checked: image, decode; written so in the clear dateline; 1706 is an inference from the decoded content
+
+Limits: the cipher figures of 0325-0327 were read by two AI readers (522 of 523 tokens agree); no palaeographer or person
+compared them with the scan. A reviewer opened image 0325, and on 15 December 2026 the write-up pass (Claude) viewed
+0325-0327 and the places listed above; neither is a full figure-by-figure check.
 
 ## Remaining gaps
 
-- the blot and the slip 126 for 116 - blocker: needs-physical-access; the Riksregistraturet minute for January 1706
-  (not digitised) may show whether the draft read "arméen"
-- an independent digit check of 0325-0327 by a person - blocker: needs-physical-access; none made
+- the blot at the end of the left page of 0326 - blocker: illegible; one group under ink, no other image
+- the word with 126 where the army is meant - blocker: needs-physical-access; the Riksregistraturet minute for January 1706 (not digitised) may show whether the draft read "arméen"
+
+A digit-by-digit check of 0325-0327 by a person has not been made.
 
 ## Escalation
 
@@ -58,8 +60,8 @@ pencil note in the top margin of the page reads "1705 / Jan. 24".
 - [x] known-keys: the 1703-1706 Karl XII system key from the same volume used; no other key known.
 - [x] print: SOURCES.md argues that Carlson 1893 prints autographs only (not checked here); a web search found no edition
   or reading of this letter.
-- [ ] key-rebuild: a key with the unwitnessed nulls completed has not been tested on a second frozen page.
-- [ ] retry: not done after a rebuild.
+- [n/a] key-rebuild: every token with a legible figure already has a value; completing the null bands was done after the holdout and no second letter is at hand to test it on.
+- [n/a] retry: nothing to retry; the two open places are a blot and a clerk's slip.
 
 ## Credits
 

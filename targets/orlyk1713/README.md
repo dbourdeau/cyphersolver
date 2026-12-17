@@ -1,5 +1,9 @@
 # Pylyp Orlyk (Bender / Chotzin / Thessaloniki) to the Swedish Chancery, 1713–1723 (`Riksarkivet R0000481`)
 
+*Correction, 15 December 2026 (write-up pass, see NOTES.md): the 1723 letter begins on image 0140, not 0141; it is
+addressed to State Secretary von Höpken; image 0144 carries another cipher letter, so the statement below that no other
+cipher stands in the volume is wrong.*
+
 ## 1. Archival Source & Full 394-Page Volume Audit
 
 - **Repository:** Riksarkivet (Stockholm), *Diplomatica Muscovitica: Diplomatica Cosacica*, `SE/RA/2113/2113.2/2` (1711–1741), IIIF manifest `https://lbiiif.riksarkivet.se/arkis!R0000481/manifest` (394 digitized images, Public Domain Mark).

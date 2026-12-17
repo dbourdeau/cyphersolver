@@ -125,6 +125,15 @@ of the reading changed. `solve/measure.py` ignores these brackets, so the measur
 `reading.md`, the polished prose, is not marked: it already departs from `reading_aligned.txt` in places (*de esto de
 algun* there is *de algun*).
 
+## Second look at 9v lines 1-5 (issue 2373, 15 Dec 2026)
+
+Craig Vander Galien (issue #2373, 14 Dec 2026; Gemini and OpenAI Codex as tools under his direction, all model work internal; he reports reviewing the check) checked the first five lines of the second paragraph of c. 9v (after *Segũ aca hauemos entendido*, through `den 7 tz`) and one group on c. 10v. He proposes no key value:
+
+- **9v L3, token 87**: he favors `tin` for the group recorded as `tmi`. Between `s` and `zer` the cross-stroke of t leads into three short downstrokes with one dot near the right end, the same sequence as the group transcribed `tin` before the closing `11` in `0010v_L06` (10v, about 525-620, 1285). He finds no fourth downstroke on 9v; in his first pass the preceding s and the small group ran together. With the existing `tin = aqui` the text reads *estan aqui muy esca[n]dalezados*, parallel to *que ternemos aqui* in the other passage; the n of *esca[n]dalezados* is still supplied.
+- **9v L4, tokens 109-110**: after the raised 3 at position 108 he cannot separate a free-standing open 4 before `fib` (111); he would mark `g# 4s` as uncertain and leave *ha[?] s[?]* open.
+
+Our look (15 Dec 2026, an AI agent for the maintainers, one reader, crops of the 9v group and of the 10v `tin` on the Estense IIIF images) : both groups show a crossed t, three short downstrokes and a dot, and look alike at that crop. Tokens 109-110 were not looked at. Not applied: `tmi` stays an unvalued code group (it is one of the 14 unread types under Remaining gaps), and the key, the replay, the counts and the read share are unchanged. If a second reader accepts `tin`, that token moves from unread to read as *aqui*.
+
 ## Remaining gaps
 - code groups lax pax, zaz, giq, xup, fub, gas, lex, tri, tmi, lir, rez, riz, bel, ten (14 types, 17 tokens; each once or twice: places, owners of galleys, rare words) - blocker: too-short; each group occurs once or twice, so the letter holds too little text to fix a value by context or by frequency, and no repeat or sibling letter in the same code exists (2026-11-21 re-run of solve/kwic.py on all 14: the contexts give at most a candidate resting on one occurrence, e.g. tri = otr in "entre otros" as a syllable group, and a person, place or title for lir, riz and rez; none is adopted, so the reading and the counts are unchanged)
 - 9v L25 blotted sign under a superscript 3, and 9v L34 the water-washed last line - blocker: illegible; one image, the ink is gone

@@ -1,0 +1,92 @@
+# Kiwer, CAW I.301.8.665/1, PDF pp. 53–58. Reconciled tape.
+#
+# Visual calibration of the worn Hughes printer type wheel from clear-text numerals
+# on p. 54 ('305.487', '28.1850-'), p. 58 ('487', '2./4.-', '17./,0-', '423./', '3./4.-', '1 dca'),
+# and the human-typed null-digit run '123456789076543210' on p. 55 S6 g10 - S7 g7:
+#   - '4': compact closed triangular apex with right-protruding horizontal crossbar.
+#   - '9': tall upright U-like upper bowl (thin top arc often open) with vertical/curved right stem, no right crossbar.
+#   - '1': narrow vertical stem (middle often light/broken) with small curved bottom-right foot.
+#   - '0': tall rectangular/oval loop (top bar often faint, looking U-like).
+#
+# Conventions:
+#   - Explicit clear-text interference breaks printed on tape are marked '(przeszkoda)'.
+#   - Physical paper-tape splices without missing clear text are marked '[splice]' (informational only; no digit break).
+#   - Duplicated garbled tail on p. 56 S7 (after Bureau vertical pencil bar) is marked '|dup: ...' and excluded from the body stream because S8 appears to restart it.
+#   - Trailing possible key-bounce punctuation after a complete 5-digit group ('33041:', '00471:', '98421:', '73471.') is noted in comments and excluded from the numeric stream; internal low dot in 5-position fields ('320.9', '920.5') and illegible/damaged characters are marked '?' in the numeric stream.
+#   - Visually borderline digits (documented in disagreements.tsv) are kept conservative here:
+#       p. 55 S4 g1 d1: 49588 (borderline 99588; identical sealed-key letter 'е' via 24=29)
+#       p. 55 S4 g2 d1: 41198 (borderline 91198; sensitivity tested)
+#       p. 58 S2 g11 d1: 43220 (borderline worn '1' 13220; conservative 43220 tested against 13220)
+#       p. 58 S5 g13 d3: 91134 (worn '1' with stray left dot; sensitivity vs 91434 tested)
+
+# === PAGE 53 (2474x3999) — Cover sheet ===
+# Pencil folio top-right: '52'; purple crayon: '26'; red crayon underlined: 'Kiwer'. No ciphertext.
+
+# === PAGE 54 (2772x601) — Header flap + 7 opening groups (pencil folio '53', crossed-out '46') ===
+# Strip 1 (torn left): ... 5.- va ja sar nr 305.487 gr 28.1850- sekretno
+# Strip 2 prefix:      noveoekoenkom brigu 8:.- (kiwer) =   ['kiwer' circled in black pencil, underlined blue]
+# Strip 2 trailing cut edge after g7: partial '1' (cut at x=2514..2536)
+>S17_kiwer_p54_reconciled
+22335 40382 50029 38322 93048 1764 90402
+
+# === PAGE 55 (2765x2081) — Purple 'VI 8.4.-', pencil folio '54', crossed-out '44' ===
+# Strip 1 opens with clear text: 'przeszkoda )' before '72 3253' (omitted in locked_tapes.txt).
+# Trailing Hughes bounce ':' on S6 g1 ('33041:') and S7 g3 ('00471:'). Right cut edge after S8 g13.
+>S17_kiwer_p55_reconciled
+(przeszkoda) 72 3253 72025 74232 99798 63617 02544 22426 25772 72570 43944
+50025 237?4 25291 42804 48800 48304 83329 00579 44787 20085 71772 90427 04088
+68545 03258 05704 98594 20299 40025 51330 96442 ????2 02922 91050 85520 39442
+49588 41198 02008 38781 20058 32540 24040 17404 91312 03395 04025 44284 20257
+29250 18382 99055 50204 79422 03422 04029 14202 03482 50125 21770 42782 59550
+33041 34200 50220 38322 52857 35148 46320 40852 50325 28318 82053 63429 55862
+57028 04917 00471 36205 39404 32524 21420 35897 29422 53254 02383 72003 42294
+42704 00475 00832 04864 22031 31351 85020 37480 57856 78748 26338 57942 29058
+49130 53422 29085 44233 54049 91783 7256 37850 13088 77849 06422 20869 24882
+
+# === PAGE 56 (2752x2070) — Purple 'VII 8.4.-', pencil folio '55', crossed-out '42' ===
+# Explicit '( przeszkoda )' ONLY on Strip 5 after '27880'.
+# S6 g7 prints '2769.' (4 digits + dot). S9 g6 prints '320.9' (internal dot -> '?').
+# S7 ends after '78904' with Bureau pencil bar '|' and 4 repeated/garbled fields '3990 45046 1340 340'
+#   which S8 immediately restarts and corrects as '3990 45046 1340 1340 ...'.
+# S8 has a standalone '0' between '66342' and '023'.
+# S9 has a pasted patch splice before g12 '96905 09332'.
+>S17_kiwer_p56_reconciled
+99788 94925 59447 88255 88818 80449 7855 25585 38522 99833 29942 24233 55947
+85320 05884 88200 94478 88889 77500 25517 10407 87838 20202 02527 87424 04063
+62558 58782 04083 82926 36255 58558 86964 20043 94978 22592 52250 06004 24259
+42632 25382 32098 33209 02025 77872 07857 66604 ?9728 50255 83772 22034 20203
+97994 22528 58292 78794 96362 52040 74794 27880 (przeszkoda) 44392 04004 49426
+32255 02220 08332 42857 78883 60400 2769 42420 21713 52130 50378 34232 01834
+94569 00563 6134 50178 92567 89056 29017 83567 45945 78904 |dup: 3990 45046 1340 340
+3990 45046 1340 1340 17890 5686 20195 66342 0 023 20183 42010 23270 78620 18576
+67045 97885 62008 37722 0342 320?9 78723 20394 76042 01178 04578 [splice] 96905 09332
+
+# === PAGE 57 (2760x2089) — Purple 'VIII 8.4.-', pencil folio '56', crossed-out '43' ===
+# No '(przeszkoda)' on p. 57. Trailing bounce ':' on S1 g3 ('98421:').
+# Two physical tape splices on S5 (after g2 '32294' and after g7 '42037').
+# S5 g1 '35?48': 3rd position faint/damaged right stroke only; cannot secure '0'.
+# S8 g7 prints '920.5' (internal dot -> '?'). S9 g6 '70455' has a tiny ink speck between 7 and 0 (no spacing).
+# S10 g11 '0577' is a 4-digit group with no written break after it.
+>S17_kiwer_p57_reconciled
+20985 41762 98421 04388 78544 87634 25494 92030 23354 29225 37830 54298 17635
+4133? 00783 20378 40542 90177 35448 76325 00204 17804 37870 23743 83420 31305
+04787 83229 47240 47948 78483 32540 ?4352 04250 98322 54484 78748 76325 09254
+94317 62984 87298 72125 40434 21298 80324 31340 46423 29329 42530 54043 42720
+35?48 32294 [splice] 17888 49439 45633 25402 42037 [splice] 24504 23425 40509 43787 20985 40437
+87910 85658 92540 94257 78705 42941 72290 42404 52985 04254 17604 37876 97504
+83713 41048 04209 04358 72944 28424 35429 09495 07047 63004 52007 86044 21917
+99124 27256 50425 45096 98423 63478 920?5 89501 27654 52568 34286 29405 38547
+88487 63720 09436 34254 02320 70455 86889 13450 17895 45201 58904 51780 45290
+13750 17890 23943 63325 40232 03856 25413 48372 07948 78713 0577 84850 94363
+
+# === PAGE 58 (2755x2091) — Purple 'IX 8.4.- g 22.55', pencil folio '57', crossed-out '44' ===
+# Trailing bounce '.' on S1 g7 ('73471.'). S3 g12 '3943' is a 4-digit group.
+# Strip 6 clear footer: = gr 487 stop dn 2./4.- godz 17./,0- stop sierz majewski stop
+# Strip 7 clear footer: = nr 423./ radjo / tajne dn 3./4.- st radiotelegr . nr 24.- ciezki opor . 1 dca =
+>S17_kiwer_p58_reconciled
+12570 23279 50220 08337 87943 78720 73471 37504 78472 09426 30253 02420 97230
+54294 04563 82006 37698 74405 42741 78348 42725 29497 87918 43220 34240 45586
+20729 87818 56056 20142 34242 56290 85683 42905 89889 13050 77930 3943 69025
+70232 00856 63320 46340 47979 04713 46906 34201 18420 14234 24357 97469 74878
+34298 34305 42984 23044 88797 88342 03024 25478 42001 73834 20342 41902 91134
+50378

@@ -34,3 +34,14 @@ Run `python deslide.py` from this directory to check the group worksheet. The sc
 - 14??? (§3, englisch) - read: 14335 by reconstruction; checked: image, decode, transcription; the opening digits are visible and independently attested VB 14185 supplies the rest at setting 376.
 - 02942 (§4, Abwehr) - read: 22942 by emendation; checked: image, decode, transcription; the pencil first digit appears to be 0. Substituting 2 yields the attested Abwehr, as in the typewritten compound.
 - 69485 and 39306 (§2) - read: unresolved numerical correspondence; checked: image, decode, transcription; the apparent groups yield VB positions outside the expected alphabetical ranges, while the typewritten copy and the forwarded order agree on Verteidigung and bereithalten.
+
+## Second look at the scan (issue 2348, 15 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all model work internal; he reports having reviewed the check himself, so it is an AI-assisted check, not counted as a second human reader) compared all 43 code groups of items 1-4 on frame 35 (5256 x 7280) with `cipher_groups.txt`, `reading.tsv` and `deslide.py` at setting 376. He reproduces the 43 conversions of the worksheet. **His shape readings were not checked against the TIFF here.** The two open numbers stay open, and nothing in `reading.tsv` (which holds the tested groups) was changed. What he proposes, with what could be reproduced from files in this folder:
+
+- **Item 2, row 17 (x 2380, y 2420), *Verteidigung*.** First pass `69885` (the third digit has a narrow upper turn, its foot meets the ruled line and lacks the lower loop of the next 8); the published `69485` cannot be ruled out. `python deslide.py 69885` gives `67475`, which lies before `67651` (*verwenden*), the place alphabetical order expects for *Verteidigung*; `69485` gives `67775`, as printed above. Order alone cannot identify the entry.
+- **Item 2, row 19 (x 3700, y 2400), *bereithalten*.** He leans to `313?6` (the second digit sloping like those of `11677`; a faded 9 cannot be excluded, the fourth digit is abraded). All ten completions of `313?6` convert to `331?6` (`deslide.py` run on them), which lies between `32427` (*befindlich*) and `36817` (*dort*), where *bereithalten* belongs; the tested `39306` gives `37166`, outside that range. Neither number is attested independently by this calculation.
+- **Item 4, row 39 (x 2200, y 4150).** The first digit is a narrow loop with a foot, more closed than the next 2, so it could be 0; this is the `02942` / `22942` question already above.
+- Row 11 `11677` favoured; rows 15 (`43532?`), 22 (`40643?`) and 28 (`14335?`) faint; the worksheet reconstructions are kept for lookup.
+
+Both group numbers for *Verteidigung* and *bereithalten* therefore stay open here, with the alternatives `69885` (VB `67475`) and `313?6` (VB `331?6`) recorded.

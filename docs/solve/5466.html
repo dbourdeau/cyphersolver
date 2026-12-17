@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="The manuscript’s folio of departure under the dated 3.X heading consists almost entirely of regular glyph cipher, with a few inserted German words. After the cipher, the next image opens the clear continuation with a reference to Lustrier’s letter. An unread cipher of 3 October 1624, with instructions for an AI agent.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"The Unsolved Catalogue","item":"https://cyphersolver.com/catalogue.html"},{"@type":"ListItem","position":3,"name":"No. 5466","item":"https://cyphersolver.com/solve/5466.html"}]}</script>
-<link rel="stylesheet" href="style.css?v=e87c2cd6">
+<link rel="stylesheet" href="style.css?v=5702de86">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -92,19 +92,22 @@ THE CIPHER
     - Different same-day letter to Ferdinand II: https://gams.uni-graz.at/o:kuse.l.hbg.16241003a1
 
 WHAT IS KNOWN
-  Status: Original ciphertext scan visually verified. The edition’s marked cipher omission and facsimile correspond. Its other same-day letter to Ferdinand II, object 16241003a1, is a separately worded communication that the editors explicitly describe as unencrypted and to be sent discreetly. It does not match the ciphertext on this folio.
+  Known so far (checked 16 Dec 2026): The QhoD edition prints a contemporary decipherment: in 16241003a page 1 is [chiffre] and page 4 (facs_3) is the clear text ('Damit mein langes alhier sein ...'). Christian Jaeger's own reading (targets/kurtz1623/contributor_jaeger/daten/lesefassung_16241003a.md) says so himself: the plain text of the same passage was known to him, so his reading was not blind and serves as a key control. Read from existing decipherment (the edition's), not by this project. Pointer from issue #2459, Craig Vander Galien, 16 Dec 2026 (no solve credit asked); the TEI text was read, the facsimiles were not viewed. The identifier note (16241003a1 is a different unencrypted letter) stands. See also catalogue 5465, 1227 and targets/kurtz1623.
+  Still open: A line-by-line reading of the cipher blocks against the edition's decipherment (not made here).
+  History and prior art: Original ciphertext scan visually verified. The edition’s marked cipher omission and facsimile correspond. Its other same-day letter to Ferdinand II, object 16241003a1, is a separately worded communication that the editors explicitly describe as unencrypted and to be sent discreetly. It does not match the ciphertext on this folio.
   Outcome so far: not yet attempted by the project
   Check first: Transcribe the cipher from the linked original. Compare any contemporary alternate witness before drawing conclusions about the reading.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/kurtz1623/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/kurtz1623/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/kurtz1623/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -144,7 +147,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/kurtz1623/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+5466&amp;target=catalogue+5466
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -160,12 +163,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> The manuscript’s folio of departure under the dated 3.X heading consists almost entirely of regular glyph cipher, with a few inserted German words. After the cipher, the next image opens the clear continuation with a reference to Lustrier’s letter. (https://gams.uni-graz.at/iiif/o:kuse.l.hbg.16241003a/facs_1/full/850,/0/default.jpg; checked 2026-12-08 by dbourdeau with Codex) <a href="https://gams.uni-graz.at/iiif/o:kuse.l.hbg.16241003a/facs_1/full/850,/0/default.jpg" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 16 Dec 2026</span> The QhoD edition prints a contemporary decipherment: in 16241003a page 1 is [chiffre] and page 4 (facs_3) is the clear text ('Damit mein langes alhier sein ...'). Christian Jaeger's own reading (targets/kurtz1623/contributor_jaeger/daten/lesefassung_16241003a.md) says so himself: the plain text of the same passage was known to him, so his reading was not blind and serves as a key control. Read from existing decipherment (the edition's), not by this project. Pointer from issue #2459, Craig Vander Galien, 16 Dec 2026 (no solve credit asked); the TEI text was read, the facsimiles were not viewed. The identifier note (16241003a1 is a different unencrypted letter) stands. See also catalogue 5465, 1227 and targets/kurtz1623.</p><p class="ko"><i class="o">open</i> A line-by-line reading of the cipher blocks against the edition's decipherment (not made here).</p>
 
-
-<p><b>Status and prior art.</b> Original ciphertext scan visually verified. The edition’s marked cipher omission and facsimile correspond. Its other same-day letter to Ferdinand II, object 16241003a1, is a separately worded communication that the editors explicitly describe as unencrypted and to be sent discreetly. It does not match the ciphertext on this folio.</p>
+<p><b>History and prior art.</b> Original ciphertext scan visually verified. The edition’s marked cipher omission and facsimile correspond. Its other same-day letter to Ferdinand II, object 16241003a1, is a separately worded communication that the editors explicitly describe as unencrypted and to be sent discreetly. It does not match the ciphertext on this folio.</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project.</p>
 <p><b>Check first.</b> Transcribe the cipher from the linked original. Compare any contemporary alternate witness before drawing conclusions about the reading.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/kurtz1623/NOTES.md" rel="noopener">targets/kurtz1623/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/kurtz1623" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -188,7 +191,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=79e20cfe"></script>
-<script src="site.js?v=e87c2cd6"></script>
+<script src="catalogue-data.js?v=81ee9fe5"></script>
+<script src="site.js?v=5702de86"></script>
 </body>
 </html>

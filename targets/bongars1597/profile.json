@@ -183,6 +183,15 @@
    ],
    "what": "BnF fr. 7131 f. 548r-v (Cryptiana no. 29) tried: X = Roy d'Espagne (G4), Z = L'Empereur (G9), cross over an S-shaped tail = Administrateur de Magdebourg (G8), and G7 spells br-u-n-z-vi-c, Brunswick. G4 and G9 agree with the contributor's context readings made without the table; G8 (Cardinal de Lorraine) and the G7 candidate (Magdeburg) are replaced. G3 and G6 are not confirmed by the table; G1, G2, G5 stay open (marks and small signs not legible at the image size).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Cipher passages of both letters (nine group rows G1-G9) compared with names.tsv and the f. 548 table: status of each row agrees with names.tsv (three open, two by context only, four keyed); his shape remarks (hook after G6, [4 or 7]0 mille florins) not checked against the scans; no change (issue #2374, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -233,6 +242,13 @@
     "date": "2019",
     "source": "http://cryptiana.web.fc2.com/code/bongars.htm",
     "published": true
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: nine group rows compared with names.tsv and the f. 548 table; no change",
+    "date": "2026-12-15",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2374"
    }
   ],
   "gaps": [
