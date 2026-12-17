@@ -57,6 +57,12 @@ Seven boxed places on crops of the scan, shown to reader 1 (William L. L. Willia
 - Opening and closing initials (EYE HDOT; HDOT). Blocker: too short.
 - The sender: no name in clear on the address side. Blocker: needs physical access (the picture side or other cards of the series).
 
+## Escalation
+
+- Siblings: other HCPortal cards of the same series (same sender, same dot system) not yet searched; a sibling could carry the sender and the opening word. Blocker: needs the series photographed or listed.
+- Known keys: the dot-and-bar system was matched against the hcsolve partial key only (completed here); no printed key for it is known.
+- Print: no printed solution of this card was found (PRIOR_ART.md).
+
 ## Transcription doubts
 
 - Row 1 sign 5, DIV or BAR1DOT. Read: DIV. Checked: blind sheet FM item 1.

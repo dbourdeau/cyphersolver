@@ -159,10 +159,16 @@
     "role": "transcription",
     "note": "JOPPA5/hcsolve hcp-1487: earlier transcription, partial key and reading (Claude Opus 5.5 run, 30 Oct 2026).",
     "source": "https://github.com/JOPPA5/hcsolve/blob/main/ciphers/hcp-1487/SOLUTION.md"
+   },
+   {
+    "who": "pavuk",
+    "role": "prior solution",
+    "note": "The same hcsolve run had a partial key and a partial reading (again, for I am leaving on [ ] P.M. train ... will write) before this project; this folder started from that partial key and completed it.",
+    "source": "https://github.com/JOPPA5/hcsolve/blob/main/ciphers/hcp-1487/SOLUTION.md"
    }
   ],
   "contribution": [
-   "key recovered",
+   "key extended or corrected",
    "transcription"
   ],
   "key_file": "key.tsv",
@@ -198,9 +204,11 @@
     "state": "read",
     "cipher_words": 16,
     "holes": 1,
+    "floor_used": true,
     "read_share": 0.9375,
     "summary": "The writer must disappoint Florence again: he is leaving on the afternoon train for Greycourt and will write from there.",
-    "note": "English; no translation needed. Read by the short-text floor."
+    "note": "English; no translation needed. Read by the short-text floor.",
+    "reading_review": {"grade": "B", "by": "PR review of #2554 (AI agent, for the maintainers); not a person", "date": "2026-12-17", "note": "Builds a coherent English sentence (must disappoint you again; leaving on P.M. train for Greycourt, will write from there) with one hole and one lost opening word; 16 cipher words, short text. Raw decryption is unspaced and is normalised in reading.md, so B. Key rests on an earlier partial reading (hcsolve hcp-1487) completed here."}
    }
   ]
  }
