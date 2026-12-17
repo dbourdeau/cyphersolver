@@ -613,6 +613,16 @@
    "note": "Published the shorter version of Vilumson’s 2 August 1920 radiogram in На Варшаву! (1928), appendix 7."
   },
   {
+   "id": "fauxnatty",
+   "name": "fauxnatty",
+   "kind": "person",
+   "url": "https://github.com/fauxnatty",
+   "github": [
+    "fauxnatty"
+   ],
+   "note": "With OpenAI Codex, transcribed the Falces dispatches and reconstructed a partial table from the April 1680 letter (PR #2410)."
+  },
+  {
    "id": "contemporary",
    "name": "Contemporary key or decipherment",
    "kind": "archive",
@@ -1087,6 +1097,13 @@
    "name": "Albert Berzeviczy",
    "kind": "historical",
    "note": "Aragoniai Beatrix magyar királyné életére vonatkozó okiratok (1914)."
+  },
+  {
+   "id": "bell1849",
+   "name": "Robert Bell",
+   "kind": "historical",
+   "url": "https://archive.org/details/memorialsofcivil02belluoft/page/96/mode/1up",
+   "note": "Editor of Memorials of the Civil War (1849). Volume II prints the 1649 White letters and, on p. 96, the clear counterpart of the cipher sentence on p. 95."
   },
   {
    "id": "birch",
@@ -3576,11 +3593,12 @@
  },
  {
   "id": "agp1p7",
-  "name": "Hamilton",
+  "name": "Feng-Yi (Hamilton) Wang",
+  "aliases": ["Hamilton"],
   "kind": "person",
   "github": ["agp1p7"],
   "bio": "Independent blind transcription and solve of castillo1527; also reports a partial reading of Heiligenkreuz Cod. 250 and a Spanish letter of 1497 (held).",
-  "note": "Issue #2302 (14-15 Dec 2026): blind verification of castillo1527, all 36 lines transcribed and solved before opening the target (63-sign inventory, 598 tokens, C# annealing solver with a Castilian 4-gram model, with Gemini); agrees with the published reading and changes no key value. Issues #2308 (partial reading of Heiligenkreuz Cod. 250 fol. 168r, held for crops) and #2460 (ACA Sástago 193, DECODE R10176, held) are not credited. Named 'Hamilton' in #2302 and #2308 and 'Feng-Yi (Hamilton) Wang' in #2460: which name to show is asked of him."
+  "note": "Issue #2302 (14-15 Dec 2026): blind verification of castillo1527, all 36 lines transcribed and solved before opening the target (63-sign inventory, 598 tokens, C# annealing solver with a Castilian 4-gram model, with Gemini); agrees with the published reading and changes no key value. Issues #2308 (partial reading of Heiligenkreuz Cod. 250 fol. 168r, held for crops) and #2460 (ACA Sástago 193, DECODE R10176, held) are not credited. Named 'Hamilton' in #2302 and #2308 and 'Feng-Yi (Hamilton) Wang' in #2460; he asked to be listed as Feng-Yi (Hamilton) Wang (PR #2499)."
  }
 ,
  {
@@ -3591,6 +3609,55 @@
   "note": "Issue #2414 (14 Dec 2026): the shared four-letter Vigenere key RICE of the two Black Seal notices of The Times, 29 August and 15 September 1874 (catalogue 10607 and 10608; blackseal1874aug, blackseal1874sep), with phase breaks and a proposed reading, decoded, not read; worked with OpenAI Codex (GPT-6). Credited by his GitHub handle."
  },
  {
+  "id": "obvioussss",
+  "name": "obvioussss",
+  "kind": "person",
+  "url": "https://github.com/obvioussss",
+  "github": ["obvioussss"],
+  "bio": "Contributor of the John Covert September 1935 numerals worksheet (covert1935) and the Winterhalter 1855 sitters table (winterhalter1855), December 2026.",
+  "note": "Pull requests #2472 (covert1935: exact-arithmetic recovery of the 14 digit shapes, 15 Dec 2026) and #2475 (winterhalter1855: Friedman Collection Item 1040 and the sitters table, 15 Dec 2026)."
+ },
+ {
+  "id": "kazumah1",
+  "name": "Kazuma Hakushi",
+  "kind": "person",
+  "github": ["kazumah1"],
+  "bio": "With OpenAI Codex, matched the fonds card Clave No. 0 to the Saltillo telegram of 13 May 1912 and read it (Dec 2026).",
+  "note": "Issue #2465 (16 Dec 2026): transcribed the 13 enciphered passages of the Saltillo telegram of 13 May 1912 (Roque Gonzalez Garza to Federico Gonzalez Garza, CEHM-Carso CMXV.26.2557.1, catalogue 10765) from both copies, matched the card Clave No. 0 (CMXV.16.1557.1) to it by applying it across all passages (111 of 112 groups) and gave a reading and translation (saltillo1912). Worked with OpenAI Codex; working edition and checks at github.com/kazumah1/historical-findings."
+ },
+ {
+  "id": "prinz-ai",
+  "name": "prinz-ai",
+  "kind": "person",
+  "github": ["prinz-ai"],
+  "bio": "AI-assisted letter substitution plus Bentley's Complete Phrase Code reading of Hussey's Moscow telegram of 24 July 1932, and a key for Leopold I's cipher letter of 1680 (Dec 2026).",
+  "note": "Issue #2498 (15 Dec 2026): the reciprocal 13-pair letter substitution and the Bentley's Complete Phrase Code lookups that read 26 of 29 groups of Hussey's telegram R29 (catalogue 7141; hussey1932). Issue #2501 (15-16 Dec 2026): a key for Leopold I's cipher letter to Charles II of 14 April 1680 (catalogue 1599; leopold1680), asked to be credited as 'prinz and GPT-6.3 Astra', on this project's transcription; worked with OpenAI ChatGPT / Codex (GPT-6 family). Credited by his GitHub handle; he gives no other name."
+ },
+ {
+  "id": "arminkrauss",
+  "name": "Armin Krauß",
+  "bio": "Cipherbrain commenter who solved the 1914 postcard to Vera Dosch (HCPortal 1080) on 20 May 2022.",
+  "kind": "person",
+  "aliases": ["Armin Krauss"],
+  "note": "Commenter on Klaus Schmeh's Cipherbrain blog, post of 19 May 2022 (comments 5, 6, 8 and 10): gave nearly the whole text of the postcard of 9 June 1914 (munichpostcard1914). Found here on 15 December 2026, after the independent reading."
+ },
+ {
+  "id": "norbert_cb",
+  "name": "Norbert (Cipherbrain)",
+  "bio": "Cipherbrain commenter who found the opening and closing words of the 1914 postcard to Vera Dosch on 20 May 2022.",
+  "kind": "person",
+  "aliases": ["Norbert"],
+  "note": "Commenter on Klaus Schmeh's Cipherbrain blog, post of 19 May 2022 (comment 4): viele Bussis and Mein Verl on the postcard of 9 June 1914 (munichpostcard1914)."
+ },
+ {
+  "id": "johansson",
+  "name": "Vincent Johansson",
+  "bio": "Published modern decryptions of WWI field messages on ww1ciphers.com, among them the 1915 Western Front transposition 3131 and the Ubchi-type messages 3135, 3136 and 3138.",
+  "kind": "person",
+  "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150305-ma-v-pa-1500-double-transposition",
+  "note": "Prior solution on ww1ciphers.com (December 2026): the modern decryption of 3131 (eiserneskreuz1915) and of 3135, 3136 and 3138 (ubchi1915), found here on 16 December 2026 after the independent readings; priority unknown."
+ },
+ {
   "id": "carlson",
   "name": "Drew Carlson",
   "kind": "person",
@@ -3598,5 +3665,6 @@
   "github": ["drew2apps"],
   "aliases": ["drew2apps", "D. Carlson"],
   "note": "Zenodo 10.5281/zenodo.25096001 (v1.0, 11 Dec 2026; concept DOI 10.5281/zenodo.25096000): the five enciphered Itō-papers telegrams of NDL folder 344 read with the fold i <-> 22 - i (mod 45) of the 45-kana iroha; made with AI tools (Anthropic Claude) under his direction."
- }]
+ }
+]
 }

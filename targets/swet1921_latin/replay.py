@@ -182,8 +182,10 @@ def audit(write=False):
         project(folder(n) + "reading.txt", text, write)
         en = read(folder(n) + "en.txt")
         assert en.strip() and en.count("[") == en.count("]") > 0
-    total = sum(c["cipher_words"] for c in counts.values())
-    holes = sum(c["holes"] for c in counts.values())
+    counted = [c for n, c in counts.items() if n != "347"]  # 347: decoded, not read
+    total = sum(c["cipher_words"] for c in counted)
+    holes = sum(c["holes"] for c in counted)
+    assert (total - holes, total) == (576, 848)
     if not write:
         out = json.loads(read("profile.json"))["outcome"]
         assert len(out["texts"]) == len(counts) == 15
@@ -194,7 +196,7 @@ def audit(write=False):
         for line in read("SHA256SUMS.txt").splitlines():
             value, file = line.split("  ", 1)
             assert digest(file) == value, file
-    print(f"{len(counts)} readings, {total - holes}/{total} words, {holes} holes")
+    print(f"{len(counts)} readings, {len(counted)} counted, {total - holes}/{total} words, {holes} holes")
     return counts
 
 

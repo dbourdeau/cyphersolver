@@ -51,7 +51,8 @@ def complete_wire():
 
 def wires():
     return {
-        "no2": numbered(FIRST / "no2-cipher.tsv"),
+        # Image re-reading of four glyphs, 15 Dec 2026; the frozen training file is kept unchanged.
+        "no2": numbered(HERE / "evidence/writeup/no2-cipher.tsv"),
         "no3": complete_wire(),
         "no5": cold_runs("cold-run-transcription.tsv", "cipher"),
     }

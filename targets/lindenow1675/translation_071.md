@@ -1,0 +1,5 @@
+# English Translation — 22 February 1675 (image 071L–071R)
+
+*(Clear text)* Your packets of the 10th and 13th of this month have been delivered to me, and Monseigneur the Grand Chancellor has reported to the King what was noteworthy in them. Your thoughts concerning *(cipher)* **the armament of Sweden in Germany, the ease it has of increasing it in the quarters [which they hold / ?`sont par-e-ment`], the means [whereby one] might [607, ?prevent] them [ALF, ?and] what His Majesty himself might have to fear from it in time,** *(clear)* have been found very prudent and judicious; but since *(cipher)* **the very people who already feel its hardships take so little trouble to put it in order,** *(clear)* all that *(cipher)* **can be done is to pity their misfortune.**
+
+*(Clear text)* It turns out that the draft treaty presented by Count Niels Brahe is *(cipher)* **wholly to the advantage of Sweden, without there being the slightest substance in it for His Majesty,** *(clear)* stating in substance that the two Kings shall maintain a perfect understanding together...

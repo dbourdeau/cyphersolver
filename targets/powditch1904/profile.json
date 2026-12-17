@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "target": "powditch1904",
+  "title": "Cipher postcard to Miss Powditch, Southwold, 2 September 1904 (catalogue 7191)",
+  "documents": [
+    {
+      "id": "7191",
+      "shelfmark": "HCPortal collection, cryptogram 1482 (pc_hcp_163)",
+      "date": "1904-09-02",
+      "year": 1904,
+      "country": "England",
+      "language": "English",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 80,
+        "distinct": 22,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://api.hcportal.eu/media/4507/pc_hcp_163_adr.JPG",
+        "image_quality": "fair",
+        "notes": "Count the signs with --drop-first. Line labels and separators are excluded."
+      },
+      "read": "read in part"
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Pencil sign alphabet. The flat and rising feet of two Z forms distinguish k from o. The t sign varies and the bare peak is unassigned.",
+    "symbol_kind": "symbols",
+    "distinct_symbols": 22,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": "unknown"
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "not applicable",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "See PRIOR_ART.md. DECODE was not checked. 30 October 2026. Proposed Dear Linda and Sid? and correctly identified d, e, a, r and i. These guesses were seen before fitting the table.",
+      "found": "during attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "crib"
+    ],
+    "attack": "crib",
+    "human_role": "OpenAI GPT-6.3 Astra transcribed the card and reconstructed the key. Anthropic Claude Opus 5.5 checked the signs and challenged the reading. OpenAI Codex prepared and tested this submission. No human sign check is claimed.",
+    "models": [
+      "OpenAI GPT-6.3 Astra",
+      "Anthropic Claude Opus 5.5",
+      "OpenAI Codex"
+    ]
+  },
+  "solution": [
+    {
+      "kind": "transcription",
+      "what": "Copied the seven rows before consulting JOPPA5’s partial attempt. The first copy did not distinguish the two feet of Z.",
+      "result": "worked"
+    },
+    {
+      "kind": "solver",
+      "what": "With one Z value the English word-pattern search failed. Splitting by foot angle allowed thanks, like, for, you, would and to. Printed text obscures the end of would and part of pretty.",
+      "result": "partial",
+      "technique": [
+        "repeat/pattern analysis",
+        "crib testing"
+      ]
+    },
+    {
+      "kind": "reading",
+      "what": "The first transfer gave place, send and Sid, with the intervening signs uncertain. A second copy and the larger scan support a single dash and the sequence r Zr Zr v for soon. The bare peak is unvalued. The literal stch and lose remain in the decryption.",
+      "result": "partial"
+    },
+    {
+      "kind": "verification",
+      "what": "The Southwold household recorded in the 1901 census supports Hilda and Sid as possible siblings. The signature had already been suggested.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 79 tokens, 21 types, en-modern order 4: reading -2.609 per letter; Verdict: too short.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-12",
+      "model": "en-modern",
+      "file": "validation.tsv",
+      "tokens": 79,
+      "types": 21,
+      "tokens_per_type": 3.76,
+      "score": -2.609,
+      "nulls": {},
+      "verdict": "too short",
+      "notes": "claimed per-occurrence score -2.609; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached n/a"
+    },
+    "class": "read in part",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "We saw Tomáš Pavuk’s guesses Dear Linda and Sid? after copying the card and before fitting the key. We kept his five values + = d, x = e, - = a, 2 = r and ÷ = i. Sid? also suggested r = s, which fits thanks and is. From repetitions and English word patterns we found A = h, W = l, v = n, 7 and N = t, 1 = s, % = f, ∞ = p, o = c, T = y, B = u, Bj = w, | = b, Zf = k and Zr = o. The bare peak remains open. The cribs were guesses from this card. No clear copy or known key was available.",
+    "key": "partial",
+    "verification": [
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "note": "Key and reading with AI assistance."
+      },
+      {
+        "who": "pavuk",
+        "role": "pointer",
+        "note": "30 October 2026. Proposed Dear Linda and Sid? and correctly identified d, e, a, r and i. These guesses were seen before fitting the table.",
+        "source": "https://github.com/JOPPA5/hcsolve/blob/48e850e25723f701fed87fd7fec1f8c95861aee6/ciphers/hcp-1482/NOTES.md"
+      }
+    ],
+    "key_file": "key.json",
+    "gaps": [
+      {
+        "item": "[such] in row 4",
+        "blocker": "needs-physical-access",
+        "detail": "The watermark covers the opening strokes. The chosen copy gives stch, with a single bar on the second sign. The other copy differs. A clean image could settle the strokes."
+      },
+      {
+        "item": "[m]e in row 5",
+        "blocker": "too-short",
+        "detail": "The bare peak occurs only here. The proposed m has no second example."
+      },
+      {
+        "item": "Lo[v]e in row 6",
+        "blocker": "no-key-material",
+        "detail": "Both copies have the s hook, giving lose. No unambiguous v or surviving alphabet establishes a distinct shape."
+      }
+    ],
+    "fraction_read": 0.875,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "Words in the quoted cipher message in reading.md. Each word with a bracket counts as one hole. Clear writing is excluded. Each P.C. counts once, including the one crossing rows 5 and 6.",
+    "texts": [
+      {
+        "doc": "7191",
+        "label": "Cipher postcard to Miss Powditch, Southwold, 2 September 1904 (catalogue 7191)",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "language": "en",
+        "state": "read in part",
+        "summary": "Sid thanks Hilda for a postcard, says she would like the place and asks for another card soon.",
+        "read_share": 0.875,
+        "cipher_words": 24,
+        "holes": 3,
+        "reading_review": {"grade": "B", "by": "PR review of #2042 (AI agent, for the maintainers); not a person", "reader_kind": "model", "independent": true, "date": "2026-12-16", "note": "Read decryption.txt against reading.md: plain English holiday postcard (Dear Hilda ... such a pretty place ... Love, Sid) with three bracketed single letters. Reran replay.py (21/24 words, 3 holes), docs/_replay.py --check and docs/_validate.py (too short: 73 of 80 letters, so no statistical support either way). Five of the values came from Pavuk's attempt and are disclosed. Identification of Hilda and Sid rests on the 1901 Southwold census transcription. Scans not opened."}
+      }
+    ]
+  }
+}

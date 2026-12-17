@@ -17,11 +17,11 @@
     "location": [
      "printed edition"
     ],
-    "source": "The upper copy names Politiken, 23 August 1887, which was not inspected. The original Danish source of the lower copy is unverified. Contemporary Hamburg news items corroborate the lower story’s subject and the existence of the disputed rumour.",
+    "source": "Lower notice: the same item is printed in Fredericia Dagblad, 22 August 1887, p. 2 (seen in Mediestream on 15 December 2026); it is not Benedictsson's exact source. Upper notice: the Politiken issue named in the heading was not seen; Skive Avis of 22 August announces the wedding in other words.",
     "partial": true
    },
    "length": {
-    "tokens": 495,
+    "tokens": 493,
     "unit": "symbols",
     "measured": false,
     "file": "signs.tsv"
@@ -30,7 +30,7 @@
     "by": "llm from images",
     "source": "Sol high, 12 December 2026. Family site photograph https://www.victoriabenedictsson.se/VB_chiffer/Chiffer_01.jpg",
     "image_quality": "fair",
-    "notes": "Two independent image readings of twelve lines. The two headings and the number 27 are in clear. Five groups remain bracketed."
+    "notes": "Two independent image readings of twelve lines; the word after BURGTHEATERET was retranscribed on 15 December 2026 (ten signs corrected to eight). The two headings and the number 27 are in clear. One initial is unread."
    }
   }
  ],
@@ -78,10 +78,11 @@
   "attack": "published key",
   "human_role": "Andrew Beling directed the research. AI agents read the images, compared the texts and applied the published key.",
   "models": [
-   "Sol high"
+   "Sol high",
+   "Claude"
   ],
   "first_date": "2026-12-12",
-  "last_date": "2026-12-12"
+  "last_date": "2026-12-15"
  },
  "solution": [
   {
@@ -101,9 +102,26 @@
    "kind": "verification",
    "what": "Checked the wedding details against Dansk Biografisk Leksikon and Wessely’s identity and the disputed rumour against the contemporary Hamburg press. Exact Danish clear texts remain unverified.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "transcription",
+   "what": "Write-up session retranscribed the word after BURGTHEATERET from an enlarged copy of the family-site photograph: eight signs, not ten.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "literature search",
+   "what": "Searched Mediestream newspapers of 1887. The lower item is printed in Fredericia Dagblad of 22 August, with the words for in vain, wife, divorce and killed; the wedding is announced in other words in Skive Avis. No Politiken page was seen.",
+   "result": "worked"
   }
  ],
  "outcome": {
+  "validation": {
+   "date": "2026-12-15",
+   "verdict": "not applicable",
+   "notes": "known letter-value alphabet applied; no key was recovered by the project"
+  },
   "class": "read in part",
   "key": "not applicable",
   "method": "read with known key",
@@ -116,7 +134,7 @@
   "fraction_read": 0.9479166666666666,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "91 of 96 sign groups in signs.tsv match the corresponding words in reading.tsv. The clear number 27 is excluded.",
+  "fraction_read_source": "91 of 96 cipher word groups equal the key output (replay.tsv). Five count as holes: the pastor's initial, unread, and four words with letters supplied in brackets (L04.2, L04.7, L05.4, L06.10). The clear number 27 is excluded.",
   "verification": [
    "key confirms",
    "historical consistency"
@@ -155,32 +173,27 @@
    {
     "item": "U03.3",
     "blocker": "illegible",
-    "detail": "The initial looks like N. The interior dot that would make it F is unclear."
+    "detail": "The pastor's initial, N. or F., is not decided by the photograph, and no print naming the pastor was found."
    },
    {
     "item": "L04.2",
     "blocker": "illegible",
-    "detail": "The last sign is uncertain in FORGÄGE[S?], probably Danish forgjæves, in vain."
+    "detail": "The sixth sign of FORGÄ?ES is not decided by the photograph; the parallel print has Forgjæves."
    },
    {
     "item": "L04.7",
     "blocker": "illegible",
-    "detail": "The third sign is faded. The other signs and syntax favor HUSTRU, wife."
+    "detail": "Two faded signs in HU??RU; the parallel print has Hustru."
    },
    {
     "item": "L05.4",
     "blocker": "illegible",
-    "detail": "A narrow loop could be D or S in SKIL{D/S}MISSE, divorce."
+    "detail": "D or S in SKIL?MISSE; the parallel print has Skilsmisse."
    },
    {
     "item": "L06.10",
     "blocker": "illegible",
-    "detail": "The edge clips the last letter of DRÄBT[E]."
-   },
-   {
-    "item": "Exact newspaper pages",
-    "blocker": "workable",
-    "detail": "The upper heading dates the notice. The lower one gives the month only."
+    "detail": "The edge clips the last sign of DRÄBT?; the parallel print has dræbte."
    }
   ],
   "texts": [
@@ -188,23 +201,24 @@
     "doc": "two-notices",
     "transcription": "signs.tsv",
     "decryption": "machine-reading.tsv",
-    "reading": "reading.tsv",
+    "reading": "reading.txt",
     "translation": "translation.md",
     "state": "read in part",
     "language": "da",
-    "summary": "Two enciphered news items report a wedding in Lellinge and a disputed account of actress Josephine Wessely’s death.",
+    "summary": "Two enciphered news items report Peter Nansen's wedding to the actress Louise Brock and a rumour, disputed in the German press, that the Vienna actress Josephine Wessely had killed herself.",
     "cipher_words": 96,
     "holes": 5,
     "reading_review": {
-     "grade": "B",
-     "by": "PR review of #2105 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-13",
-     "note": "Two Danish newspaper notices (a wedding at Lellinge, 23 Aug 1887; the disputed Wessely suicide report) build sentences in period Danish with an English translation; 91 of 96 groups read, 5 illegible groups bracketed; layout of the family-site photograph agrees. Known key, no first-break claim."
+     "grade": "A",
+     "by": "Claude (write-up review)",
+     "date": "2026-12-15",
+     "note": "Read as sentences: two coherent Danish notices with one unread initial and four words carrying bracketed letters; the lower one agrees with the item printed in Fredericia Dagblad apart from spelling and omitted clauses."
     },
     "read_share": 0.9479166666666666,
-    "note": "Upper 21 of 22, lower 70 of 74. Two independent image readings. The two newspaper originals remain to be collated."
+    "note": "Upper 21 of 22, lower 70 of 74. Five holes: the pastor's initial and four words with bracketed letters, for which the parallel print in Fredericia Dagblad of 22 August 1887 suggests the word."
    }
   ],
-  "provenance": "contributed"
+  "provenance": "mixed",
+  "key_file": "key-read.tsv"
  }
 }

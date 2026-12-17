@@ -6,6 +6,8 @@ Status: read in part (14 Dec 2026). 6 notices, 50 of 62 cipher words read (0.806
 
 Table 42b and its extension 42bis. In the latter, a gives G. The readings use the digit 0 for L where it occurs. The English notice 7237 also needs four 42bis signs the French notices do not use (d = k, g = y, h = w, l = x); they are added to key.tsv from the same table, as Reinhard's reading of the notice and Navarro Leiva's full reading both require them. The single initial printed before each body stays outside the key.
 
+Table check, 15 Dec 2026 (write-up): Müller's [codes.php](https://www.apprendre-en-ligne.net/crypto/Figaro/codes.php) lists tables 42 [2119] and 42b [2120] (« légères modifications par rapport au code 42 »). Table 42b as listed there agrees with every row of key.tsv, both the rows labelled 42b and those labelled 42bis, including a = g, d = k, g = y, h = w and l = x. So the key is Müller's published table 42b; « 42bis » above is the folder's label for it.
+
 Reinhard (aureleindicia) published the [transcriptions](https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/transcriptions.tsv), [readings](https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/CATALOGUE.md) and [key rules](https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/verifier.py). The last link implements tables named in [Müller’s index](https://www.apprendre-en-ligne.net/crypto/Figaro/index.php) and extensions documented by Reinhard. Parallel readings by Daniel Navarro Leiva are linked where available.
 
 Catalogue | Print | Prior work | Sure words | Reading
@@ -24,6 +26,7 @@ Catalogue | Print | Prior work | Sure words | Reading
 - 7245. read: cp → [C.P.], touj → touj[ours]. checked: image, decode, transcription. TOUJ lacks the ending. C.P. is retained as initials, probably carte postale.
 - 7246. read: pass → [passionnément]. checked: image, decode, transcription. PASS is short. Passionnément is a possible expansion only.
 - 7237. read: impn → [imprudent], wr → wr[ite] twice. checked: image, decode, transcription. The crop was opened by the PR review of issue #2307 (an AI agent) and not again for this folder. The printed first sign of the third group is o, read as the digit 0 (both give L; Navarro Leiva reads o as a misprint of 0). The first group 58bc gives IMPN literally; Oranchak proposes that the printed c is a misprint of e (58be gives IMPR, imprudent), Reinhard leaves IMPN open, Navarro Leiva reads Imp[ossible](?). Held as a hole; the proposal is not counted. Prior reading: Reinhard (partial, CATALOGUE.md line 352) and Navarro Leiva (full reading, 6 Dec 2026); Oranchak's transcription and his re-derivation of the table came after the published table.
+- 7237, fourth sign of the first group (checked again 15 Dec 2026). read: c, as printed (impn). checked: image, decode; the Müller crop enlarged with no overlay shows an open c, unlike the e of the next group, so the proposed 58be is a supposed misprint and not a misreading of the scan.
 - 7249. read: tenv → [T’envoie], souv → [souvenir]. checked: image, decode, transcription. TENV and SOUV are abbreviated. The morning greeting supplies context.
 
 ## Remaining gaps
@@ -41,6 +44,7 @@ Catalogue | Print | Prior work | Sure words | Reading
 - [x] known-keys: reapplied tables 42b and 42bis; 7237 needed four more 42bis signs, taken from the same table (Reinhard's and Navarro Leiva's readings of the notice).
 - [n/a] key-rebuild: no key was recovered here; the signs of 7237 beyond the French notices are fixed by single words (k in pack and week, y in daily, w in wr and week, x in next), so a rebuild would add nothing.
 - [x] retry: the first group of 7237 retried with Oranchak's 58be (impr) and with Navarro Leiva's Imp[ossible](?); neither is settled by the print, so it stays a hole.
+- [x] print: Müller's table page checked 15 Dec 2026; table 42b agrees with key.tsv on all 24 signs.
 - [x] siblings. Compared recurring groups in the published series where available.
 - [n/a] clear-pages. These are short newspaper notices.
 
