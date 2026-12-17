@@ -1,0 +1,284 @@
+{
+ "schema_version": 1,
+ "target": "huerta1920",
+ "title": "Two four-row tables of May 1920 in the Obregón papers: Alvarado's wire of 19 May (UNM 2522), Obregón's of 8 May and de la Huerta's of 10 May (UNM 5830)",
+ "documents": [
+  {
+   "id": "2522-alvarado",
+   "read": "not read",
+   "shelfmark": "FAPECFT (Obregón papers), University of New Mexico Libraries, UNM 2522, pp. 1-3 (cipher pp. 1-2, Spanish clear p. 3)",
+   "date": "19 May 1920",
+   "year": 1920,
+   "country": "Mexico",
+   "route": "Alvarado -> recipient not given in the folder",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "UNM 2522 p. 3 (Spanish clear); not recorded as compared with the cipher",
+    "partial": "unknown"
+   },
+   "length": {
+    "tokens": 189,
+    "distinct": 58,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_alvarado_2522_pp1-2_v2.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "UNM Libraries scan, 300 dpi (images linked, not copied)",
+    "image_quality": "fair",
+    "notes": "Hand-written digits; some 1/7 and 3/5 ambiguities. Version 2 read in bands of 3 lines; the header lists the corrections made over v1 and the remaining doubtful places. The count of 189 includes one sign marked ?."
+   }
+  },
+  {
+   "id": "5830-p2-obregon",
+   "read": "not read",
+   "shelfmark": "FAPECFT (Obregón papers), University of New Mexico Libraries, UNM 5830, pp. 2-3 (cipher p. 2, clear p. 3)",
+   "date": "8 May 1920",
+   "year": 1920,
+   "country": "Mexico",
+   "route": "Obregón -> Adolfo de la Huerta",
+   "places": {
+    "from": "Mexico",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "UNM 5830 p. 3 (Spanish clear of the same wire)",
+    "partial": false
+   },
+   "length": {
+    "tokens": 86,
+    "distinct": 47,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_obregon_5830p2.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "UNM Libraries scan (images linked, not copied)",
+    "image_quality": "good",
+    "notes": "Typed digits; one run per line, the clear words between runs as in the file. 86 cipher signs measured with --digits."
+   }
+  },
+  {
+   "id": "5830-p7-llekens",
+   "read": "not read",
+   "shelfmark": "FAPECFT (Obregón papers), University of New Mexico Libraries, UNM 5830, p. 7 (\"Clave llekens\")",
+   "date": "10 May 1920",
+   "year": 1920,
+   "country": "Mexico",
+   "route": "Adolfo de la Huerta -> Obregón",
+   "places": {
+    "from": "Hermosillo",
+    "to": "Obregón (place not given in the folder)"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Pencilled letters under the groups on the original; they agree in general with the output of the key and were not used to fit it",
+    "partial": true
+   },
+   "length": {
+    "tokens": 180,
+    "distinct": 55,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_llekens_5830p7.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "UNM Libraries scan, 260 dpi (images linked, not copied)",
+    "image_quality": "good",
+    "notes": "Typed digits, one row per typed line."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Four alphabetic rows of two-digit signs, each counting forward A-Z from a start letter (T-G-U-Z on 2522 and 5830 p. 2, E-C-P-? on 5830 p. 7).",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 99,
+  "diacritics": {
+   "used": "unknown"
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 4,
+   "max_per_consonant": 4
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "unknown",
+  "sibling_key": "Same four-row construction as zertuche1920, villarreal1920 and pesqueira1916 (their models guided the search); T-G-U-Z gives noise on the April 1920 wires 5521/5522, and 5507 uses the Palermo reciprocal table (akmathes, #1893).",
+  "notes": "Distinct symbols are the 99 signs of key_TGUZ.tsv (01-99). The E-C-P table has 78 signs (three rows); the fourth row start is not established."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "unknown"
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Transcription and key search by Brice Dudout with Claude (NOTES.md, Credits); his exact share is not recorded in the folder.",
+  "tools": [
+   "decode_llekens.py (row starts by unigram frequencies)",
+   "test_obregon0805.py (row starts and T-G-U-Z against the clear of 5830 p. 2)"
+  ],
+  "models": [
+   "Claude Sonnet 5.5 (Anthropic), from the Co-Authored-By trailer of the folder's commit"
+  ],
+  "sessions": "unknown",
+  "first_date": "2026-12-16",
+  "last_date": "2026-12-16"
+ },
+ "solution": [
+  {
+   "kind": "transcription",
+   "what": "Transcribed the cipher of 2522 pp. 1-2 (v2, 300 dpi, bands of 3 lines, corrections over v1), 5830 p. 2 (typed digits) and 5830 p. 7 (typed digits, 260 dpi).",
+   "result": "partial"
+  },
+  {
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "Table T-G-U-Z: four rows starting at signs 01, 27, 53, 79, each counting forward A-Z from T, G, U, Z, found on the wire of 19 May 1920 (UNM 2522). How the four starts were found is not recorded in the folder.",
+   "result": "worked"
+  },
+  {
+   "kind": "control",
+   "what": "Out-of-sample check of T-G-U-Z on Obregón's wire of 8 May 1920 (UNM 5830 pp. 2-3) against its clear text on the next page: 86 of 86 signs read as the clear text (rows T 31, G 26, U 19, Z 10). The key was written down before 5830 was opened but not hashed or pushed beforehand: informal, not a held-out run under the repository's convention.",
+   "result": "worked"
+  },
+  {
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "frequency analysis"
+   ],
+   "what": "Table E-C-P-? on de la Huerta's wire of 10 May 1920 (UNM 5830 p. 7): row starts fitted by unigram frequencies on the typed signs (decode_llekens.py), then checked against the first pencilled words, which were not used to fit the key.",
+   "result": "partial"
+  },
+  {
+   "kind": "reading",
+   "what": "First reading of 5830 p. 7 (reading_llekens_5830p7.md): probable, not measured; doubtful words suhrema, cnn, nmnimodas, aceitas, plnme and the last row.",
+   "result": "partial"
+  },
+  {
+   "kind": "control",
+   "what": "Other wires of the papers compared with the tables: 5507 (Alvarado, Oct 1920) uses the Palermo reciprocal table already read by akmathes (#1893); 5520 (García Vigil) is a different, unresolved system; the April 1920 wires 5521/5522 (UNM 5845) give noise with T-G-U-Z.",
+   "result": "ruled out"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "T-G-U-Z found on the wire of 19 May 1920 and confirmed on 5830 p. 2 against its clear text on the next page (86 of 86 signs); E-C-P fitted by unigram frequencies on the signs of 5830 p. 7, not measured.",
+  "key_evidence": "86 of 86 signs of Obregón's wire of 8 May 1920 (UNM 5830 pp. 2-3) read as its clear text with T-G-U-Z; key written down before the wire was opened, not hashed or pushed beforehand.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "key_file": [
+   "key_TGUZ.tsv",
+   "key_ECP.tsv"
+  ],
+  "fraction_read": "unknown",
+  "fraction_read_method": "estimated",
+  "verification": [
+   "independent clear copy"
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "Transcriptions of the three wires, and the T-G-U-Z and E-C-P tables found with Claude (PR #2494)",
+    "date": "2026-12"
+   },
+   {
+    "who": "vandergalien",
+    "role": "pointer",
+    "note": "Four-row table construction of zertuche1920, villarreal1920 and pesqueira1916, the model for the search",
+    "date": "2026-12-11"
+   },
+   {
+    "who": "akmathes",
+    "role": "pointer",
+    "note": "Palermo reciprocal table of 5507 (#1893): context, shown not to be one of these tables",
+    "date": "2026"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "UNM 2522 pp. 1-2: hand-written digits (1/7, 3/5) and the doubtful places listed in the transcription header",
+    "blocker": "illegible",
+    "detail": "one scan, no typed copy; needs a second reader of the images"
+   },
+   {
+    "item": "UNM 2522 pp. 1-2: no reading file",
+    "blocker": "not-attempted",
+    "detail": "the table was found on this wire but the folder holds no decryption of it"
+   },
+   {
+    "item": "UNM 5830 p. 7: first reading probable and not measured; doubtful words suhrema, cnn, nmnimodas, aceitas, plnme, last row",
+    "blocker": "workable",
+    "detail": "needs a held-out measure and a second reader of the typed digits and pencilled letters"
+   },
+   {
+    "item": "E-C-P table row 4 (signs 79 on)",
+    "blocker": "no-key-material",
+    "detail": "start letter not established; only sign 92 falls in it"
+   },
+   {
+    "item": "Held-out gate on other May 1920 Sonora wires",
+    "blocker": "not-attempted",
+    "detail": "key frozen and pushed before the wire is opened"
+   },
+   {
+    "item": "English translations, replay.py and controls",
+    "blocker": "not-attempted"
+   },
+   {
+    "item": "UNM 5520 and 5521/5522",
+    "blocker": "no-key-material",
+    "detail": "other systems; T-G-U-Z gives noise"
+   }
+  ],
+  "notes": "No full reading of any wire is claimed: the target is in progress (NOTES.md, Status)."
+ }
+}
