@@ -111,3 +111,49 @@ Every reading below corresponds directly to the raw transcription in `texts/<DLI
 - **Spanish**: Me refiero al Telegrama de Ud. de ayer, manifestándole que en efecto fué ya reproducida en algunos periódicos de esta capital su contestación á los clubs de fecha veinticinco del corriente; y aunque por su propio carácter queda bajo el [213][8] público para su [2524], yo recomendaré á mis amigos que en todo caso sus comentarios los hagan en términos comedidos y como corresponde á todo pueblo civilizado.
 - **English**: I refer to your telegram of yesterday, informing you that indeed your reply to the clubs dated the twenty-fifth of the current month has already been reproduced in some newspapers of this capital; and although by its very nature it remains under public [scrutiny/213][8] for its [examination/2524], I shall recommend to my friends that in all cases they make their comments in measured terms and as befits every civilized people.
 - **Coverage**: `61/63` (`96.8%`; `KEY_FROZEN`: `53/63`).
+
+---
+
+## Batch 2 Additions (7 Additional 1890 *Clave del Sr. Presidente* Telegrams)
+
+### 19. `DLI.12.2349.1` — 30 June 1890 (Porfirio Díaz → Gov. Gen. Bernardo Reyes)
+- **Context**: Instructions regarding the Sandoval case (`causa de Sandoval`), engaging Pierce, and authorizing necessary expenses (`los gastos que sean necesarios`).
+- **Spanish**: Enterado de su mensaje relativo á [2524] de la causa de Sando[413]al. Me parece muy bien que haga usted ocupado á Pierce y le [3721]o que puede[2cs] hacer los gastos que sean necesarios.
+- **English**: Informed of your message regarding [2524] of the Sandoval case. It seems very good to me that you engage Pierce and [3721] him that he may make the expenses that are necessary.
+- **Coverage**: `32/36` (`88.9%`; `KEY_FROZEN`: `31/36`).
+
+### 20. `DLI.12.2355.1` — 2 July 1890 (Porfirio Díaz → Gov. Gen. Bernardo Reyes)
+- **Context**: Instructions on handling reports about Martínez's associates and ensuring no weakness (`un rasgo de debilidad`).
+- **Spanish**: Enterado de su mensaje de ayer. Gracias por aviso. Se procurará [2115] la noticia de que [4248]s de Martínez están [3172]dos de su [3182]. Sólo puede dejarse hacer estando plenamente seguro de que [1297] no es capaz de un rasgo de debilidad.
+- **English**: Informed of your message of yesterday. Thanks for the notice. Efforts will be made to [2115] the report that [4248]s of Martínez are [3172]ed from his [3182]. It can only be allowed to proceed while being fully certain that [1297] is not capable of a sign of weakness.
+- **Coverage**: `39/44` (`88.6%`; `KEY_FROZEN`: `37/44`).
+
+### 21. `DLI.12.2364.1` — 4 July 1890 (Porfirio Díaz → Gen. Bernardo Reyes, 3 pages)
+- **Context**: Detailed 3-page judicial/political directive regarding the prisoners of Ruiz Sandoval (`de Ruiz Sandoval`), federal jurisdiction (`jurisdicción federal`), public opinion (`opinión pública`), and the penalty of eight or ten years at San Juan de Ulúa (`pena de ocho ó diez años en Ulúa`).
+- **Spanish**: Si á la fecha en que reciba usted este mensaje no habrían sido [2185]dos los [4508]s [1330]s de Ruiz Sandoval, consérvelos usted en prisión consignándolos á juez de distrito de toda su confianza. El delito es evidentemente de jurisdicción federal y ése es el [2802] que le corresponde. Me [4110]a que proceda usted [110] por las razones siguientes: por mucha confianza que tenga usted en [1297] que ha salido [al] otro lado, [4256]a evaporarse [557] ó adivinarse por la opinión pública, y en ese caso [1498]rá en el criterio público de manera muy favorable á nosotros la conducta benigna que observamos con [4508]s [4774] [1251][16cs] infraganti delito con los [1073]s que podrían hacernos, y porque la pena de ocho ó diez años en Ulúa para lo que indudablemente encontrará [3595] el juez es lo […].
+- **English**: If by the date you receive this message the [4508]s [1330]s of Ruiz Sandoval have not been [2185]ed, keep them in prison and commit them to a district judge of your complete trust. The offense is evidently of federal jurisdiction and that is the [2802] that corresponds to it. I [4110] that you proceed [110] for the following reasons: however much confidence you may have in [1297] who has crossed to the other side, it [could] evaporate [557] or be guessed by public opinion, and in that case it will [1498] in public judgment very favorably to us the lenient conduct we observe toward [4508]s caught in *flagrante delicto* with the [1073]s they could do to us, and because the penalty of eight or ten years in Ulúa—for which the judge will undoubtedly find [3595]—is […].
+- **Coverage**: `150/168` (`89.3%`; `KEY_FROZEN`: `141/168`).
+
+### 22. `DLI.12.2380.1` — 8 July 1890 (Rafael Chousal → Gov. Gen. Bernardo Reyes)
+- **Context**: Acknowledgment awaiting Reyes's confidential dispatch (`el más reservada`).
+- **Spanish**: Espero el más reservada á que se refiere usted en el suyo de esta fecha.
+- **English**: I await the most confidential [dispatch] to which you refer in yours of today's date.
+- **Coverage**: `5/5` (`100.0%`; `KEY_FROZEN`: `5/5`).
+
+### 23. `DLI.12.2399.1` — 14 July 1890 (Porfirio Díaz → Gov. Gen. Bernardo Reyes)
+- **Context**: Brief instruction regarding the capture of smugglers (`aprehensión de contrabandistas`).
+- **Spanish**: Enterado. Si logra usted aprehensión de contrabandistas avise.
+- **English**: Informed. If you achieve the apprehension of smugglers, notify me.
+- **Coverage**: `10/10` (`100.0%`; `KEY_FROZEN`: `7/10`).
+
+### 24. `DLI.13.2446.1` — 31 July 1890 (Porfirio Díaz → Gov. Bernardo Reyes, 2 pages)
+- **Context**: Instructions regarding completing an arrangement (`hacer bien hecho el cuadro`) and compensating a coachman financially (`pecuniariamente`).
+- **Spanish**: Enterado de su mensaje de ayer. Si puede usted hacer bien hecho el cuadro, proceda. Al cochero [52][27]ría bueno [2879][206] pecuniariamente aun cuando más tarde se le [224]ría [4280] la [1268] [1853] [599] poder[29cs] hacerse [3953] no.
+- **English**: Informed of your message of yesterday. If you can make the arrangement well done, proceed. For the coachman it would be good to [2879][206] pecuniarily, even though later [4280] the [1268] [1853] [599] […].
+- **Coverage**: `37/47` (`78.7%`; `KEY_FROZEN`: `37/47`).
+
+### 25. `DLI.13.2466.1` — 18 August 1890 (Porfirio Díaz → Governor [Bernardo Reyes])
+- **Context**: Request to report the final outcome (`resultado definitivo`) concerning Néstor Jiménez.
+- **Spanish**: Enterado de su mensaje de antier relativo á Néstor Jiménez. Avise resultado definitivo.
+- **English**: Informed of your message of the day before yesterday regarding Néstor Jiménez. Report the definitive result.
+- **Coverage**: `12/12` (`100.0%`; `KEY_FROZEN`: `11/12`).

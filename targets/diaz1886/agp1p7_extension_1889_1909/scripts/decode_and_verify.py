@@ -58,7 +58,8 @@ def main():
         sys.exit(1)
 
     tot_f = tot_e = tot_n = 0
-    for path in sorted(glob.glob(os.path.join(EXT_DIR, "texts", "*_transcription.txt"))):
+    files = sorted(glob.glob(os.path.join(EXT_DIR, "texts", "*_transcription.txt")))
+    for path in files:
         tid = os.path.basename(path).replace("_transcription.txt", "")
         with open(path, encoding="utf-8") as f:
             body = "\n".join(l for l in f if not l.startswith("#"))
@@ -76,7 +77,7 @@ def main():
         tot_n += len(tokens)
         print(f"  {tid:15s}: KEY_FROZEN={nf:3d}/{len(tokens):3d} ({100*nf/len(tokens):5.1f}%)  +new_keys={ne:3d}/{len(tokens):3d} ({100*ne/len(tokens):5.1f}%)")
 
-    print(f"TOTAL (18 telegrams): KEY_FROZEN={tot_f}/{tot_n} ({100*tot_f/tot_n:.1f}%)  +new_keys={tot_e}/{tot_n} ({100*tot_e/tot_n:.1f}%)")
+    print(f"TOTAL ({len(files)} telegrams): KEY_FROZEN={tot_f}/{tot_n} ({100*tot_f/tot_n:.1f}%)  +new_keys={tot_e}/{tot_n} ({100*tot_e/tot_n:.1f}%)")
 
 if __name__ == "__main__":
     main()
