@@ -76,7 +76,7 @@
     "prior_solution": {
       "exists": "partial",
       "where": "25-letter I/J=9 Salmen alphabet used by Gerry and Lisa (2020), published by offgramercy at https://crackciphers.com/problem/134/solution/1 (2026-09-08), and applied in Eugen Antal's HCPortal report https://ai.hcportal.eu/register/docs/HCPortal_FritzSalmen_34_report.pdf (card 34 / API ID 1089, 2026-11-03); also documented in sibling targets/salmen1901 (catalogue 7176).",
-      "found": "after reading",
+      "found": "before attempt",
       "used": false
     },
     "inputs": [
@@ -254,6 +254,7 @@
         "cipher_words": 38,
         "holes": 4,
         "read_share": 0.895,
+        "reading_review": {"grade": "B", "by": "PR review of #2524 (AI agent, for the maintainers); not a person", "date": "2026-12-17", "note": "Read reading.md and translation.md against decryption.txt: short German postcard text, 4 marked holes under the watermark and red leaf. Checked the first body row on the HCPortal image; main message agrees with the HCPortal card 34 report of 3 Nov 2026; the additions (lieb, deine ... Fr\u00e4nz., ja, lieb?) read as sense but rest on this transcription only.", "reader_kind": "model", "independent": true},
         "summary": "An affectionate May 1902 postcard to Fritz Salmen in Dortmund ('am Hafen') regretting not having seen him at noon, asking whether he will come that evening, awaiting him longingly, and closing with greetings, kisses, and an upper-arch plea to come that evening.",
         "note": "No reading_review is signed by the contributor; maintainers record reading_review at merge. Unified word share: 34/38 = 0.895 (replay.json reports 34/37 = 91.9% over valued words plus 1 no-value group [?...]; 4 holes total)."
       }
