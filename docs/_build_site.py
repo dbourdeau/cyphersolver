@@ -1109,12 +1109,18 @@ def sponsors_band():
     rest = [x for x in act if x.get('tier') != 'patron']
     top = (f'  <div class="sp-top"><p class="sp-h">Supported by</p><div class="sp-row">{"".join(_sponsor_item(x, False) for x in patrons)}</div></div>\n'
            if patrons else '')
-    row = ''.join(_sponsor_item(x, False) for x in rest) + '<a class="sp empty" href="sponsors.html#tiers">Sponsor from $100 &rarr;</a>'
-    return ('<!-- sponsors:start -->\n<section class="spband" aria-labelledby="sp-h">\n' + top +
-            '  <p class="sp-h" id="sp-h">Made possible by</p>\n'
-            f'  <div class="sp-row">{row}</div>\n'
-            '  <p class="sp-cta"><span>Help keep Cyphersolver free and ad-free.</span> '
-            '<a href="support.html">Give any amount &rarr;</a></p>\n</section>\n<!-- sponsors:end -->')
+    row = ''.join(_sponsor_item(x, False) for x in rest)
+    credits = (f'  <div class="sp-credits"><p class="sp-h">Made possible by</p><div class="sp-row">{row}</div></div>\n'
+               if row else '')
+    return ('<!-- sponsors:start -->\n<section class="spband" aria-labelledby="sp-h">\n' + top + credits +
+            '  <div class="sp-pitch">\n'
+            '    <div class="sp-copy"><p class="sp-h">Sponsorship</p>\n'
+            '      <h2 id="sp-h">Help decipher the next letter</h2>\n'
+            '      <p>Your sponsorship pays for AI computing time, expert review and hosting so everyone can explore the archive for free, without ads.</p>\n'
+            '    </div>\n'
+            '    <div class="sp-actions"><a href="sponsors.html#tiers">Sponsor from $100 <span aria-hidden="true">&rarr;</span></a>'
+            '<a href="support.html">Give any amount</a></div>\n'
+            '  </div>\n</section>\n<!-- sponsors:end -->')
 
 def sponsors_wall():
     act = sponsor_list()
@@ -1401,8 +1407,7 @@ FEATURED = ['qaysarani1350', 'burr1804', 'siena12', 'stade1710', 'lejava1921', '
 BROWSE_LANGS = 6        # languages listed under "Browse the write-ups"; the filter on writeups.html has the rest
 
 def press_html():
-    """The home page hero's "As seen in" line, from press.json: one link per published piece, newest first (press.json lists them oldest first). A piece with
-    no url (announced, not yet out) is not shown."""
+    """Show published coverage from press.json, newest first."""
     items = [x for x in json.loads((HERE.parent / 'press.json').read_text(encoding='utf-8'))['items'] if x.get('url')]
     if not items:
         return '<!-- press:start -->\n<!-- press:end -->'
@@ -1411,15 +1416,16 @@ def press_html():
         lang = f' hreflang="{x["lang"]}"' if x.get('lang') else ''
         name = html.escape(x.get('label') or x['outlet'])
         # a logo (a file in docs/) stands for the name when the entry has one and the file is there; it is drawn in the
-        # hero's ink unless "logo_colours" keeps its own colours (a logo that is a filled box would become a blank one)
+        # page's ink unless "logo_colours" keeps its own colours (a logo that is a filled box would become a blank one)
         logo = x.get('logo')
         if logo and (HERE / logo).exists():
-            cls = 'lg' if x.get('logo_colours') else 'lg mono'
+            cls = 'lg' if x.get('logo_colours') else 'lg press-ink'
             return (f'<a class="haslogo" href="{html.escape(x["url"], quote=True)}" rel="noopener"{lang}{tip}>'
                     f'<img class="{cls}" src="{html.escape(logo, quote=True)}" alt="{name}" loading="lazy"></a>')
         return f'<a href="{html.escape(x["url"], quote=True)}" rel="noopener"{lang}{tip}>{name}</a>'
-    return ('<!-- press:start -->\n  <p class="seen"><span>As seen in</span> ' + ' &middot; '.join(link(x) for x in reversed(items))
-            + '</p>\n<!-- press:end -->')
+    return ('<!-- press:start -->\n<section class="coverage" aria-labelledby="press-title">\n'
+            '  <h2 id="press-title">As seen in</h2>\n  <div class="press-links">\n    '
+            + '\n    '.join(link(x) for x in reversed(items)) + '\n  </div>\n</section>\n<!-- press:end -->')
 
 
 def browse_html():
@@ -1563,10 +1569,9 @@ def structured_data(slug, s, page, rec, desc, image):
     if slug == 'index':
         return [jsonld({'@context': 'https://schema.org', **SITE_NODE, 'alternateName': 'cyphersolver.com', 'description': text, 'inLanguage': lang})]
     if page and slug not in SURVEYS:
-        people = {plain(c['name']): c.get('kind') for c in CONTRIB.values()}
         art = {'@context': 'https://schema.org', '@type': 'Article', 'headline': plain(page['title']), 'description': text,
                'url': url, 'mainEntityOfPage': url, 'inLanguage': lang, 'image': [BASE_URL + image], 'isPartOf': SITE_NODE,
-               'author': [{'@type': 'Person' if people.get(n, 'person') == 'person' else 'Organization', 'name': n} for n in cite_authors(page)]}
+               'author': [{'@type': 'Person', 'name': n} for n in cite_authors(page)]}
         if rec: art.update(datePublished=rec.get('posted') or rec['first'], dateModified=rec['updated'])
         return [jsonld(art), jsonld(crumb(('Cyphersolver', BASE_URL), ('Write-ups', BASE_URL + 'writeups.html'), (plain(page['label']), url)))]
     if slug == 'catalogue':
@@ -1637,6 +1642,12 @@ def readjump_html(page, lr, tb):
     return f'<p class="readjump"><a href="{href}">{label} &darr;</a></p><!-- /readjump -->'
 
 CITE_ROLES = [r for r in CR.DIRECT if r not in ('pointer', 'historical research')]  # separate publication authorship is agreed with researchers
+
+def contributor_names(ids):
+    """A single registry credit can represent several coauthors."""
+    return list(dict.fromkeys(plain(n) for w in ids
+                              for n in CONTRIB[w].get('citation_names', [CONTRIB[w]['name']])))
+
 def cite_authors(page):
     """The authors a citation names. A contributed or mixed result names only the people on the hero's
     'Contributed by' / 'With' line who have a citable role (the page's author only if named there, user's rule
@@ -1645,11 +1656,10 @@ def cite_authors(page):
     lead = lead_contributors(page)
     if lead:
         cited = [w for w in lead if any(c['who'] == w for c in cs)] or lead
-        return list(dict.fromkeys(plain(CONTRIB[w]['name']) for w in cited))
+        return contributor_names(cited)
     own = plain(page.get('author', 'Daniel Bourdeau'))
     order = sorted({c['who'] for c in cs}, key=lambda w: (min(CITE_ROLES.index(c['role']) for c in cs if c['who'] == w), CONTRIB[w]['name']))
-    names = [n for n in dict.fromkeys(plain(CONTRIB[w]['name']) for w in order) if n not in own]
-    return names + [own]
+    return [n for n in contributor_names(order) if n != own] + [own]
 
 def _commit():
     """Short hash of the commit the site is built from, for 'Cite this page' (a page changes under one URL)."""
@@ -1674,6 +1684,52 @@ def cite_html(page, rec):
     return (f'<!-- cite:start -->\n<details class="cite" id="cite"><summary>Cite this page</summary>\n<p class="citetext">{esc(text)}</p>\n'
             f'<p class="citebtns"><button type="button" data-copy="{esc(text)}">Copy citation</button>'
             f'<button type="button" data-copy="{esc(bib)}">Copy BibTeX</button></p>\n</details>\n<!-- cite:end -->\n')
+
+def check_citation(page, markup):
+    """Check the rendered write-up against its source records, independently of cite_authors."""
+    slug = page['slug']
+    def require(ok, reason):
+        if not ok:
+            raise ValueError(f'{slug}.html: {reason}')
+
+    credits = [c for f in page['folders'] for c in CR.credits_of(PROFILES[f])]
+    credits.extend(page.get('page_credits') or [])
+    direct = {}
+    for c in credits:
+        who, role = c.get('who'), c.get('role')
+        require(who in CONTRIB and role in CR.ROLES, f'unknown credit {who!r} ({role!r})')
+        if CONTRIB[who]['kind'] == 'person' and role in CITE_ROLES:
+            direct.setdefault(who, []).append(CITE_ROLES.index(role))
+
+    # Contributed/mixed pages follow the displayed lead order. A project page
+    # lists its contributors by role, then its own author exactly once.
+    hero = re.search(r'<p class="credits">(.*?)</p>', markup, re.S)
+    links = re.findall(r'href="contributors.html#([^"]+)"', hero[1] if hero else '')
+    require(set(direct) <= set(links), f'missing contributor links: {set(direct) - set(links)}')
+    if page['provenance'] in ('mixed', 'contributed') and lead_contributors(page):
+        require(hero and hero[1].startswith(('With ', 'Contributed by ')), 'missing lead credits')
+        leads = re.findall(r'href="contributors.html#([^"]+)"', hero[1].split('Also credited')[0])
+        names = contributor_names([w for w in leads if w in direct] if direct else leads)
+        require(set(direct) <= set(leads), 'direct contributor missing from lead credits')
+    else:
+        names = contributor_names(sorted(direct, key=lambda w: (min(direct[w]), CONTRIB[w]['name'])))
+        own = plain(page.get('author', 'Daniel Bourdeau'))
+        names = [n for n in names if n != own] + [own]
+
+    blocks = re.findall(r'<details class="cite" id="cite">(.*?)</details>', markup, re.S)
+    require(len(blocks) == 1, 'expected exactly one citation')
+    visible = re.findall(r'<p class="citetext">(.*?)</p>', blocks[0], re.S)
+    copies = [html.unescape(v) for v in re.findall(r'data-copy="([^"]*)"', blocks[0])]
+    byline = ', '.join(names[:-1]) + ' and ' + names[-1] if len(names) > 1 else names[0]
+    require(len(visible) == 1 and html.unescape(visible[0]).partition(', “')[0] == byline,
+            f'expected citation by {byline}')
+    require(len(copies) == 2 and copies[0] == html.unescape(visible[0]), 'Copy citation differs from visible text')
+    bib = ' and '.join('{' + n + '}' if ',' in n else n for n in names)
+    require(re.findall(r'^  author = \{(.*)\},$', copies[1], re.M) == [bib], f'expected BibTeX authors {bib}')
+    if slug not in SURVEYS:
+        records = [json.loads(v) for v in re.findall(r'<script type="application/ld\+json">(.*?)</script>', markup, re.S)]
+        authors = [r.get('author') for r in records if r.get('@type') == 'Article']
+        require(authors == [[{'@type': 'Person', 'name': n} for n in names]], f'expected Article authors {names}')
 
 def process(path):
     slug = path.stem
@@ -1708,7 +1764,7 @@ def process(path):
     s = re.sub(r'<h2((?![^>]*\bid=)[^>]*)>(.*?)</h2>', add_id, s, flags=re.S)
     # contents strip
     s = re.sub(r'<nav class="toc".*?</nav>\n*', '', s, flags=re.S)      # also eat blank lines an earlier build left
-    if slug not in ('index', 'findings'):
+    if slug not in ('index', 'findings', 'sponsors'):
         toc = toc_html(s)
         if toc: s = re.sub(r'<main>\n*', lambda m: '<main>\n' + toc, s, count=1)
     # lead figure: pages that have an image in the manifest but no figure of their own get one after the contents strip
@@ -1848,8 +1904,9 @@ def process(path):
         import _contributors_page as CP
         s = re.sub(r'<!-- help:start -->.*?<!-- help:end -->', lambda m: CP.helpband(PAGES, PROFILES, DATES['pages'], TODAY), s, flags=re.S)
         s = re.sub(r'\n*<!-- (?:start|board):start -->.*?<!-- (?:start|board):end -->', '', s, flags=re.S)
-        s = s.replace('<!-- help:end -->', '<!-- help:end -->\n\n' + CP.leaderboard(LISTED_WRITEUPS, PROFILES, CONTRIB, DATES['pages'])
-                      + '\n\n' + start_html(), 1)
+        s = s.replace('<!-- cards:start -->', CP.leaderboard(LISTED_WRITEUPS, PROFILES, CONTRIB, DATES['pages'])
+                      + '\n\n<!-- cards:start -->', 1)
+        s = s.replace('<!-- help:end -->', '<!-- help:end -->\n\n' + start_html(), 1)
         s = re.sub(r'<!-- browse:start -->.*?<!-- browse:end -->', lambda m: browse_html(), s, flags=re.S)
         s = re.sub(r'<!-- press:start -->.*?<!-- press:end -->', lambda m: press_html(), s, flags=re.S)
         s = re.sub(r'<!-- sponsors:start -->.*?<!-- sponsors:end -->', lambda m: sponsors_band(), s, flags=re.S)
@@ -1887,6 +1944,8 @@ def process(path):
     s = head_tags(slug, s, page, rec)
     s = IMG.annotate(s)
     s = protect_text(s)
+    if page:
+        check_citation(page, s)
     after = content_hash(s)
     if after != rec['hash']:     # a generated element normalise() does not know about
         print(f'  note: {slug} rehashed after build; check normalise()')

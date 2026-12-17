@@ -64,7 +64,8 @@
    "what": "Applied the filed strip from 42 and 59 with context and the reported Spanish spelling avasteceran. The opening reads Al delegado alemán.",
    "result": "worked"
   },
-  {"date": "2026-12-13", "kind": "verification", "what": "Read roll 308 frames 2005, 2039 and 2040 and the MID cards. Across lines, Houtrouw’s unchanged v3 classes agree on 89 of 112 assignments. Even the best fixed assignment differs at 18 of 118 classified positions. This comparison uses the same images and a known clue. It is not a blind test.", "result": "partial"}
+  {"date": "2026-12-13", "kind": "verification", "what": "Read roll 308 frames 2005, 2039 and 2040 and the MID cards. Across lines, Houtrouw’s unchanged v3 classes agree on 89 of 112 assignments. Even the best fixed assignment differs at 18 of 118 classified positions. This comparison uses the same images and a known clue. It is not a blind test.", "result": "partial"},
+  {"date": "2026-12-15", "kind": "verification", "technique": ["manual reconstruction"], "what": "Eight lines of the two copies compared with minimumnz key.tsv: his eight output lines reproduced here (equal to minimumnz/decryption.txt); the 121 shape labels not recounted and his remarks on ACETO, FRONTE and HOROTSWISCHKA not checked against the scans; no change (issue #2376, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).", "result": "worked"}
  ],
  "outcome": {
   "class": "read in part",
@@ -83,7 +84,8 @@
    {"who": "lccompany", "role": "pointer", "note": "Bureau reports in OG 3410: the 1917 reading in Spanish and Kolbeck's confession", "date": "2026-10-27"},
    {"who": "houtrouw", "role": "transcription", "note": "blind transcriptions of the message (120 signs, 17 classes) and a sealed substitution attempt that missed (houtrouw2026/); also read roll 302 frames 30-70 for a typed plaintext, none found", "date": "2026-11-18", "source": "https://github.com/dbourdeau/cyphersolver/pull/874"},
    {"who": "contemporary", "role": "prior solution", "note": "Bureau of Investigation read the note in 1917 (E. E. Swift, OG 3410); text not located", "date": "1917", "source": "https://catalog.archives.gov/id/369510329"},
-   {"who": "minimumnz", "role": "solution", "date": "2026-12-13", "note": "Partial reading with the filed strip, image collation and comparison with v3 using OpenAI Codex GPT-6."}
+   {"who": "minimumnz", "role": "solution", "date": "2026-12-13", "note": "Partial reading with the filed strip, image collation and comparison with v3 using OpenAI Codex GPT-6."},
+   {"who": "vandergalien", "role": "verification", "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: eight lines compared with minimumnz key.tsv; output lines reproduced; no change", "date": "2026-12-15", "source": "https://github.com/dbourdeau/cyphersolver/issues/2376"}
   ],
   "gaps": [
    {"item": "ACETO, FRONTE and HOROTSWISCHKA", "blocker": "illegible", "detail": "Check the wedge on L2, damage at the end of L5 and W and K on L8. The extent of further edge loss is unknown."},

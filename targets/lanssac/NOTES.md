@@ -262,6 +262,16 @@ Target: **read -> read in part**. Softer counts, for the record: with the gutter
 token measure, not the read share. A gap line for the doubtful and supplied words is added under Remaining gaps; the
 Escalation steps already cover them (pass 3 re-read every open group at 2x; one microfilm only).
 
+## Second look at the scan (issue 2356, 15 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all model work internal; he reports having reviewed the check himself, so it is an AI-assisted check, not counted as a second human reader) compared both cipher blocks on f. 124 (canvas 242, native 4417 x 6483; 106 positions) with `f124_tokens.txt`, `key.tsv`, `ct_f124.txt` and `reading.txt`. He agrees with the reading of the second passage (*pour le moins este retenu ou empesche de passer oultre. Mais*) and finds some support for the i suggested in *francois* and *service* after *vostre*. **None of his shape readings was checked against the scan here**; the token file, the key, the reading and the read share are unchanged and what follows is a set of proposals he asks to keep provisional.
+
+- **Two forms under `phi`.** Four signs on the leaf are an oval with a stem projecting above (L2.2, L3.10, L10.12, L11.6: r in *qu'encontrent*, *ser...*, *retenu*, *passer*); three are two adjoining loops on a stem (L2.17, L2.21, L3.12: i? in *francois*, before *passent*, *ser...*). His first transcription gave the last three a separate name; he would now group them provisionally and test i for them.
+- **L2.11-18** `of F T s cross c phi g` with the two-loop sign as i gives `f r a n c o i s`, the strongest case; at L2.19-21 (tall arch, angular sign, two loops) the gloss supports *qui passent*, but assigning i at 21 leaves the first two signs to explain, and `G` usually gives e.
+- **L3.8-14** `Lo G phi c phi cross ast` gives `s e r o i? c? e` with cross = c and i for the loops; the fourth sign still gives o where *service* needs v, so the word stays open. The penultimate sign (x 1980, y 925) has a curled horizontal arm like L2.15; the token file calls both L3.13 and L10.25 `cross` (two straight bars at L10.25) and the reading uses h at both: he asks that the curled cross of L3 and the double bar of L10 be distinguished.
+- **Start of L3.** The linked circles with a central cross (x 1010, y 955) were counted as one `o+o` (`u2` in the key); a crossed stroke (x 890, y 975) overlaps the end of the gloss *passent*; `et u2` cannot be settled by counting circles.
+- **L11.15 (x 2145, y 1710).** A looped sign with a long return like the endings of *rencontrent* and *passent* (L2.4, L2.27), unlike the arch at L2.19. The token file has `et`, the reading has `qq` in *mais*, the early `qq` row of the key gives i / qui, a later row gives *par* on other leaves: he asks that the `et` and `qq` labels be clarified. Three short ticks on L2 are left unvalued; labels vary elsewhere (the reading uses `Zc` for *Allemagne*, the token file `Z`).
+
 ## Remaining gaps
 
 65 tokens are open over all the cipher pages (61 on ff. 154-174, 4 on f. 124); each was retried at 2x with the extended key and Tomokiyo's table.

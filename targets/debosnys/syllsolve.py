@@ -8,7 +8,7 @@ Control: N syllables of held-out French encoded one-to-one (each syllable type i
 share of tokens whose recovered syllable is right. If the control fails at the cipher's length, no key-only
 solve of the Debosnys corpus is possible, whatever the real plaintext is.
 
-Usage: python syllsolve.py control N   |   python syllsolve.py real
+Usage: python syllsolve.py stats   |   python syllsolve.py control N   |   python syllsolve.py real
 """
 import collections, glob, math, os, random, re, sys
 
@@ -19,6 +19,23 @@ from unitstats import verse_lines
 
 TOPN = 600
 HOLDOUT = os.environ.get('HOLDOUT', 'fr17899.txt')
+
+# Cross-file transcription aliases for identical signs given different descriptive names across passages.
+ALIAS = {
+    'N_EQ': 'TCURL',
+    'BARS_II': 'EQ_II',
+    'STAR2': 'HASH',
+    'DBLWAVE_XX': 'N_EQ_XX',
+}
+
+
+def real_tokens():
+    from verse_transcription import lines
+    from n9_transcription import tokens as t9
+    from n10_transcription import tokens as t10
+    from c1_transcription import tokens as tc1
+    raw = [g for l in lines() for g in l if not g.startswith('PIC')] + t10(True) + t9() + tc1()
+    return [ALIAS.get(g, g) for g in raw]
 
 
 def corpus_syllables(files):
@@ -80,6 +97,14 @@ def anneal(seq, lm, rnd, iters=200000):
 
 
 def main():
+    if sys.argv[1:2] == ['stats']:
+        seq = real_tokens()
+        c = collections.Counter(seq)
+        print('%d pure cipher glyphs, %d unified types, %d hapax'
+              % (len(seq), len(c), sum(1 for v in c.values() if v == 1)))
+        for k, v in c.most_common(10):
+            print('  %-12s %3d (%.2f%%)' % (k, v, 100 * v / len(seq)))
+        return
     files = sorted(glob.glob(os.path.join(HERE, 'corpus', 'fr*.txt')))
     train = [f for f in files if not f.endswith(HOLDOUT)]
     lm = LM(corpus_syllables(train))
@@ -102,10 +127,7 @@ def main():
         print('   plain :', ' '.join(plain[:40]))
         print('   solved:', ' '.join(best[2][:40]))
     else:
-        from verse_transcription import lines
-        from n9_transcription import tokens as t9
-        from n10_transcription import tokens as t10
-        seq = [g for l in lines() for g in l] + t10(True) + t9()
+        seq = real_tokens()
         real = max((anneal(seq, lm, random.Random(r)) for r in range(3)), key=lambda x: x[0])
         sh = list(seq); random.Random(5).shuffle(sh)
         ctrl = max((anneal(sh, lm, random.Random(r)) for r in range(3)), key=lambda x: x[0])

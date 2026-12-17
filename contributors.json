@@ -2,11 +2,27 @@
  "_about": "Everyone credited on a target (profile.json outcome.credits[].who is an id here). kind: project = this project; lead = the person who runs it (shown first on the Contributors page and the landing strip, not counted from credits); person = a living or modern contributor, scholar or organisation (ranked on the Contributors page); historical = earlier scholarship whose keys or editions are used (listed, not ranked); archive = contemporary keys and decipherments, chanceries, deciphering offices; database = DECODE and similar. github: logins, for matching pull requests and issues. aliases: other spellings found in the notes. Add a contributor here before crediting them; docs/_check_profile.py rejects an unknown id. bio: one sentence of at most 200 characters, shown on the contributor's page and card in place of the note; note is the full credit log, kept and shown folded on the person page. Write a bio whenever a note grows past 200 characters.",
  "contributors": [
   {
+   "id": "johnhay",
+   "name": "John Hay Library, Brown University",
+   "kind": "archive",
+   "aliases": [
+    "Brown University Library"
+   ],
+   "note": "Holds the Jonathan Russell Papers; found and scanned John Quincy Adams's coded letter to Russell of 5 May 1811 (A 5871), with its decipherment of the time, in December 2026 (adams1811). The scan is a research copy and is not in this repository."
+  },
+  {
    "id": "offgramercy",
    "name": "offgramercy",
    "kind": "person",
    "url": "https://crackciphers.com/problem/134/solution/1",
    "note": "Published the shared Salmen number alphabet and partial readings of the Dortmund postcards on CrackCiphers, problem 134 (8 September 2026)."
+  },
+  {
+   "id": "enrique-arriola",
+   "name": "Enrique Arriola",
+   "kind": "historical",
+   "url": "https://books.google.com/books?id=UcBHY5xetNQC&pg=PA27",
+   "note": "La rebelión delahuertista (1983), p. 27, with notes 28–29 on p. 66. Describes the Amaro order and quotes part of Obregón’s telegram to Luis Gutiérrez."
   },
   {
    "id": "busken-huet-van-veen-1899",
@@ -420,6 +436,13 @@
    ]
   },
   {
+   "id": "luanco",
+   "name": "José Ramón de Luanco",
+   "kind": "historical",
+   "url": "https://archive.org/details/b24852077",
+   "note": "Published the digit key and selected decipherments of the 1687 Barcelona recipe manuscript in La alquimia en España, vol. I (1889), pp. 25–47."
+  },
+  {
    "id": "lccompany",
    "name": "WAINUT",
    "kind": "person",
@@ -588,6 +611,16 @@
    "kind": "historical",
    "url": "https://djvu.online/file/rDKfaM4WzDMnW",
    "note": "Published the shorter version of Vilumson’s 2 August 1920 radiogram in На Варшаву! (1928), appendix 7."
+  },
+  {
+   "id": "fauxnatty",
+   "name": "fauxnatty",
+   "kind": "person",
+   "url": "https://github.com/fauxnatty",
+   "github": [
+    "fauxnatty"
+   ],
+   "note": "With OpenAI Codex, transcribed the Falces dispatches and reconstructed a partial table from the April 1680 letter (PR #2410)."
   },
   {
    "id": "contemporary",
@@ -885,6 +918,19 @@
    ]
   },
   {
+   "id": "sola",
+   "name": "Emilio Sola",
+   "bio": "Historian; editor of the Archivo de la Frontera, which publishes Spanish frontier documents of the sixteenth century with images and transcriptions.",
+   "kind": "person",
+   "url": "https://www.archivodelafrontera.com/",
+   "aliases": [
+    "Emilio Sola Castaño",
+    "Sola",
+    "E. Sola"
+   ],
+   "note": "Archivo de la Frontera: published the images of Charles V's letter to Empress Isabel of 11 June 1532 (AGS Estado 636, docs. 145-146) with the continuous reading from the court decipherment and paired cipher and clear snippets (ratisbona1532)."
+  },
+  {
    "id": "krajcovic",
    "name": "Jozef Krajčovič",
    "kind": "person",
@@ -1067,6 +1113,15 @@
    "kind": "historical"
   },
   {
+   "id": "jadescott",
+   "name": "Jade Scott",
+   "kind": "historical",
+   "aliases": [
+    "Scott"
+   ],
+   "note": "Her 2017 University of Glasgow PhD thesis prints photographs and a transcription of Thomas Morgan's cipher letter to Anne Percy, 25 December 1577 (TNA SP 53/10/99, thesis PDF pp. 340-346); the sign-by-sign reading of morganpercy1577 works from her photographs."
+  },
+  {
    "id": "boyd",
    "name": "William K. Boyd",
    "kind": "historical",
@@ -1219,6 +1274,13 @@
    "bio": "Editor of Ludwig von Ompteda's political papers, 1804-1813 (Jena 1869), with his cipher reports to Münster.",
    "kind": "historical",
    "note": "Editor of Politischer Nachlaß des hannoverschen Staats- und Cabinets-Ministers Ludwig von Ompteda aus den Jahren 1804 bis 1813 (Jena 1869), which prints Ompteda's cipher reports to Münster from his papers."
+  },
+  {
+   "id": "deleeuw",
+   "name": "Karl de Leeuw",
+   "kind": "historical",
+   "url": "https://pure.uva.nl/ws/files/3074971/12767_UBA002000046_07.pdf#page=22",
+   "note": "Identified Jaupain’s Rossi–Torcy copies and d’Alonne’s worksheets, and cited the French correspondence volumes (The Historical Journal, 1999, pp. 153–154, n. 88)."
   },
   {
    "id": "legrand",
@@ -1506,6 +1568,20 @@
    "note": "Matched the horizontal alphabet strip of DECODE R4325 to the Riksarkivet numerical letter R4284 and decoded it, with AI assistance (issue #98, October 2026)."
   },
   {
+   "id": "sbenedictsson",
+   "name": "Staffan Benedictsson",
+   "kind": "person",
+   "url": "https://www.victoriabenedictsson.se/",
+   "note": "Published the photograph of Victoria Benedictsson's cipher notices and a modern presentation of her key on the family site."
+  },
+  {
+   "id": "sellighsphire",
+   "name": "Jens (Sellighsphire)",
+   "kind": "person",
+   "url": "https://philaforum.com/forum/thread/42579-verschluesselte-postkarten-1900-1902/?postID=552995#post552995",
+   "note": "Posted scans of two ciphered family postcards of about 1900 from his collection on Philaforum in January 2025."
+  },
+  {
    "id": "schaefer",
    "name": "Dietrich Schäfer",
    "kind": "historical",
@@ -1776,7 +1852,7 @@
     "prabal-rje",
     "Prabal"
    ],
-   "note": "Found the reciprocal alphabet and number code of the Branicki letters of 1756-57 (AGAD 446, 1398-1400) and the consonant-and-digit cipher of Charles V to Ferrante Gonzaga, 11 August 1542 (Biblioteca Estense), and the number-for-letter cipher of the Polish exiles' letter of 4 February 1736 (AGAD 1401), issues #316, #317, #318 and #320; repository prabal-rje/branicki-1757. Offered independent partial reads of the Sforza cipher records R5464 and R5465 (catalogue 2409, 2411) built on the sforza1597 sign tokens, issue #492."
+   "note": "Found the reciprocal alphabet and number code of the Branicki letters of 1756-57 (AGAD 446, 1398-1400) and the consonant-and-digit cipher of Charles V to Ferrante Gonzaga, 11 August 1542 (Biblioteca Estense), and the number-for-letter cipher of the Polish exiles' letter of 4 February 1736 (AGAD 1401), issues #316, #317, #318 and #320; repository prabal-rje/branicki-1757. Offered independent partial reads of the Sforza cipher records R5464 and R5465 (catalogue 2409, 2411) built on the sforza1597 sign tokens, issue #492. Issues #2102 and #2103 (12-13 Dec 2026): reported partial ciphertext-only reads of 16 Vatican dispatches of 1633-34 (DECODE R5667, R5672-R5686, one shared key, catalogue 880) and of R5422 (catalogue 2405), solver held for a preprint; recorded as reports, not as solved records; credited by name for the key and the transcriptions."
   },
   {
    "id": "vlnas",
@@ -2441,6 +2517,41 @@
    "note": "Holds the Joel R. Poinsett Papers (Gilpin collection, not digitised); its staff sent study photographs of the 1811 despatches in November 2026, used for poinsett1813."
   },
   {
+   "id": "dsv-viii-1976",
+   "name": "Editors of Декреты Советской власти, vol. VIII (1976)",
+   "kind": "historical",
+   "url": "https://docs.historyrussia.org/ru/nodes/10698",
+   "note": "Document 56b reproduces the 27 April 1920 decree on the temporary board of Centrosoyuz. The note records the instruction to relay the decision to Litvinov."
+  },
+  {
+   "id": "dvp-ii-1958",
+   "name": "Editors of Документы внешней политики СССР, vol. II (1958)",
+   "kind": "historical",
+   "url": "https://dvp.sssr.su/II.pdf",
+   "note": "The Moscow edition prints part of Chicherin’s telegram of 14 February 1920 to Litvinov and related diplomatic notes and agreements."
+  },
+  {
+   "id": "vi-kpss-1969",
+   "name": "Вопросы истории КПСС (1969)",
+   "kind": "historical",
+   "url": "https://books.google.com/books?id=xYI5AQAAIAAJ",
+   "note": "The volume for nos. 1–6 quotes two ROSSIA telegrams on Longuet and the Comintern. The likely source is F. I. Firsov, no. 4, pp. 56–67. The attribution still needs checking against the article."
+  },
+  {
+   "id": "lenin-collected-works",
+   "name": "Editors and translators of Lenin’s collected works",
+   "kind": "historical",
+   "url": "https://www.marxists.org/archive/lenin/works/1920/feb/18b.htm",
+   "note": "George Hanna translated Lenin’s February 1920 interview for the English edition, vol. 30. The Russian edition, ПСС 40, includes the article on the Communist movement."
+  },
+  {
+   "id": "ukraine-documents-1967",
+   "name": "Editors of Гражданская война на Украине, vol. II (1967)",
+   "kind": "historical",
+   "url": "https://docs.historyrussia.org/ru/nodes/454980",
+   "note": "The Kyiv documentary edition prints Rakovsky’s appeal to Poland of 22 February 1920 as document 753."
+  },
+  {
    "id": "british-admiralty-1920",
    "name": "British Admiralty, August 1920 wireless release",
    "kind": "historical",
@@ -2745,6 +2856,30 @@
    "note": "Cataloguer of the Blankenburg manuscripts of the Herzog August Bibliothek (Die Blankenburger Handschriften, Frankfurt am Main 1966); p. 131 reports the cipher in Cod. Guelf. 123 Blank., without a reading."
   },
   {
+   "id": "kremsmuenster-catalogue",
+   "name": "Bibliotheca Cremifanensis manuscript catalogue (Kremsmünster, c. 1903-1913)",
+   "bio": "Kremsmünster's manuscript catalogue (Mayr and Lehner after Hugo Schmid, c. 1903-1913); named the cipher in Codex 381, now Penn LJS 382.",
+   "kind": "historical",
+   "aliases": [
+    "Kremsmünster catalogue",
+    "Bibliotheca Cremifanensis",
+    "CCn 1824"
+   ],
+   "note": "Manuscript catalogue of the Kremsmünster library compiled by Sebastian Mayr and Beda Lehner from Hugo Schmid, c. 1903-1913 (CCn 1824, leaf 101c, item 28): gives the clear title Quinta essentia ad aurum potabile for ff. 57r-60r of Codex 381 (now Penn LJS 382) and says the writing that follows is a cipher, without a reading."
+  },
+  {
+   "id": "cermann",
+   "name": "Regina Cermann",
+   "bio": "Art historian; her 2022 manuscripta.at description traced the lost Kremsmünster Codex 381 to Penn (LJS 382) and marked ff. 57r-60v as secret writing.",
+   "kind": "person",
+   "url": "https://manuscripta.at/?ID=39294",
+   "aliases": [
+    "Cermann",
+    "R. Cermann"
+   ],
+   "note": "Description of Kremsmünster, Codex 381 on manuscripta.at (May 2022): identified the codex with Penn LJS 382, marked ff. 57r-60v as secret writing and placed the book in Bohemia in the 1460s, without a reading of the cipher."
+  },
+  {
    "id": "lelabo_cambrai",
    "name": "Le LABO, Cambrai (bibliothèque patrimoniale)",
    "bio": "Cambrai heritage library: sent scans of the chevalier de Luxembourg's 1710 cipher letter for private use.",
@@ -2938,7 +3073,7 @@
    "CraigVG",
    "Craig VG"
   ],
-  "note": "Contributor (GitHub CraigVG, ORCID 0009-0002-7714-2210); publishes cipher editions on Zenodo under CC BY 4.0, made with AI tools under his direction: the Imperial-cipher Simancas pair (Figueroa 1548, the Eraso memorandum) and the Liliencron dispatches of 1675 (issue #1386), and K 259 images 87-89 (issue #1389, 6 Dec 2026); issue #1407 (7 Dec 2026): an independent full reading of George I Rákóczi to Queen Christina, 22 Feb 1644, catalogue 4022, read in part (rakoczi1644); PR #1464 (8 Dec 2026): a positional key for the six squares of the Kaliningrad bottle post (kaliningrad), found with AI tools, not yet checked against the lyrics here; issue #1549 (9 Dec 2026): Jan Borch to Michał Borch, 8 June 1777, catalogue 4567, read in part (borch1777); issue #1550 (9 Dec 2026): two Colbert relations of September 1650 in BnF Clairambault 460; issue #1544 (9 Dec 2026): three ADFGVX squares in targets/adfgvx/keys.json shifted by one cell, corrected; PR #1825 (11 Dec 2026): Portales to Lavalle 1836, catalogue 7097 (portales1836); issue #1876 (11 Dec 2026): image check of 35 probable words of Kurtz von Senftenau's letters of 1623-24 (kurtz1623); issue #1878 (11 Dec 2026): the Briggs postcard of 1905 compared with its scan (briggs1905). Issue #1793 and PR #1825 (10-11 Dec 2026), with OpenAI Codex and Anthropic Claude: portales1836 (catalogue 7097), Portales to Lavalle, 27 Dec 1836: a key fitted to pages 1-3 and frozen, a second transcription, a reading collated with the 2001 and 2007 printed texts found afterwards. PR #1861 (11 Dec 2026): castro1916 (catalogue 5651, 5768), AI-assisted transcriptions, a four-row digit table fitted from the ciphertext, readings and translations of the 1916 Obregón telegrams. PR #1861 (11 Dec 2026): millan1916 (catalogue 5758, 5762, 5763), AI-assisted transcriptions, a four-row digit table fitted from the ciphertext, readings and translations of the 1916 Obregón telegrams. PR #1861 (11 Dec 2026): pablogonzalez1916 (catalogue 5755, 5757), AI-assisted transcriptions, a four-row digit table fitted from the ciphertext, readings and translations of the 1916 Obregón telegrams."
+  "note": "Contributor (GitHub CraigVG, ORCID 0009-0002-7714-2210); publishes cipher editions on Zenodo under CC BY 4.0, made with AI tools under his direction: the Imperial-cipher Simancas pair (Figueroa 1548, the Eraso memorandum) and the Liliencron dispatches of 1675 (issue #1386), and K 259 images 87-89 (issue #1389, 6 Dec 2026); issue #1407 (7 Dec 2026): an independent full reading of George I Rákóczi to Queen Christina, 22 Feb 1644, catalogue 4022, read in part (rakoczi1644); PR #1464 (8 Dec 2026): a positional key for the six squares of the Kaliningrad bottle post (kaliningrad), found with AI tools, not yet checked against the lyrics here; issue #1549 (9 Dec 2026): Jan Borch to Michał Borch, 8 June 1777, catalogue 4567, read in part (borch1777); issue #1550 (9 Dec 2026): two Colbert relations of September 1650 in BnF Clairambault 460; issue #1544 (9 Dec 2026): three ADFGVX squares in targets/adfgvx/keys.json shifted by one cell, corrected; PR #1825 (11 Dec 2026): Portales to Lavalle 1836, catalogue 7097 (portales1836); issue #1876 (11 Dec 2026): image check of 35 probable words of Kurtz von Senftenau's letters of 1623-24 (kurtz1623); issue #1878 (11 Dec 2026): the Briggs postcard of 1905 compared with its scan (briggs1905). Issue #1793 and PR #1825 (10-11 Dec 2026), with OpenAI Codex and Anthropic Claude: portales1836 (catalogue 7097), Portales to Lavalle, 27 Dec 1836: a key fitted to pages 1-3 and frozen, a second transcription, a reading collated with the 2001 and 2007 printed texts found afterwards. PR #1861 (11 Dec 2026): castro1916 (catalogue 5651, 5768), AI-assisted transcriptions, a four-row digit table fitted from the ciphertext, readings and translations of the 1916 Obregón telegrams. PR #1861 (11 Dec 2026): millan1916 (catalogue 5758, 5762, 5763), AI-assisted transcriptions, a four-row digit table fitted from the ciphertext, readings and translations of the 1916 Obregón telegrams. PR #1861 (11 Dec 2026): pablogonzalez1916 (catalogue 5755, 5757), AI-assisted transcriptions, a four-row digit table fitted from the ciphertext, readings and translations of the 1916 Obregón telegrams. Issue #2243 (14-15 Dec 2026): the column orders of SALAMBO 501 and 502 (catalogue 9208, 9209), reproduced by the review (salambo501_1920, salambo502_1920); no solve credit was asked for the parallels, the orders are credited as a key recovered from external plaintext. Issues #2223, #2224, #2347, #2348, #2351, #2352, #2354, #2356, #2357, #2359, #2362, #2363 and #2366 (15 Dec 2026), AI-assisted second looks at the scan (Gemini, OpenAI Codex; he reports reviewing each): nevers1588, puente1832, r4817 (two dots over the bar of L5 sign 10 confirmed), kz2208, hesse1672, neufville1779 (du facteur on L16 applied), poinsett1813, lanssac, visconti1447, bowdoin1806 (line references for images 0749-0751 corrected), wellington1922b (date 30 October 1922, addressee and signer read on DCXXI.7.647.1) and soviet1919 and erbach1653 (proposals checked against the key files, not the scans). Recorded in each target's NOTES and credited as verification; most of his shape readings are held as proposals until a person compares the scan. Issues #2368, #2369, #2370, #2372, #2373, #2377, #2379, #2381, #2382, #2384, #2386 and #2387 (14 Dec 2026), the same kind of image check with Gemini and OpenAI Codex as tools under his direction: augustoni1612 (L12 third word), muzio1550 (the cross on C9 and the divider on C5 of the sister letter, applied after a look at the scan), riva1722 (the clear words of 2r.L8), memoire1560 (last sign of L06), lannoy1527 (token 87 on 9v), portstemarie1729 (754, 926 and 214), carranza1915 (94 pairs on 1.42.1, Ya encuentranse and Salúdolo on 1.33.1, applied), guastalla1717, geleen1633, huyson1547, bethune and jeannin1607 (proposals held in NOTES). Issues #2345-#2389 and #2328, #2395, #2435, #2445, #2466, #2468 (15 Dec 2026): image checks by Craig Vander Galien of 18 published pages (verification credits; his reproducible tables were recomputed from the repository files, the scans not opened) and catalogue corrections for six batches (prior readings and links recorded under known/open; no solve credit asked)."
  },
  {
   "id": "nikhilapatel",
@@ -2999,6 +3134,7 @@
  {
   "id": "chuvalentiknight",
   "name": "Christopher Chu, Raphael Valenti and Kevin Knight",
+  "citation_names": ["Christopher Chu", "Raphael Valenti", "Kevin Knight"],
   "bio": "Solved historical dictionary codes with a neural language model (EMNLP 2020), including Wilkinson's letters.",
   "kind": "person",
   "url": "https://arxiv.org/abs/2010.04746",
@@ -3348,7 +3484,7 @@
   "name": "shimakaze-maker",
   "kind": "person",
   "github": ["shimakaze-maker"],
-  "note": "Issue #2048 (12-13 Dec 2026): paired two Höpken and Carlson dispatches of 1740 in Riksarkivet R0003628 (catalogue 2246, hopken1740) with their glossed copies; works with Codex. Credited by his GitHub handle. Issue #2168 (13 Dec 2026): column transcription, Japanese reading and English translation of the plain-katakana telegram 4650 (targets/ito1894/4650), with Codex (GPT-6.3 Astra) and the second witness JACAR C06061852400."
+  "note": "Issue #2048 (12-13 Dec 2026): paired two Höpken and Carlson dispatches of 1740 in Riksarkivet R0003628 (catalogue 2246, hopken1740) with their glossed copies; works with Codex. Credited by his GitHub handle. Issue #2168 (13 Dec 2026): column transcription, Japanese reading and English translation of the plain-katakana telegram 4650 (targets/ito1894/4650), with Codex (GPT-6.3 Astra) and the second witness JACAR C06061852400. Issue #2171 (13-15 Dec 2026): both blocks of catalogue 2331 (ASF Mediceo del Principato 457, c. 592r) with a 139-entry working key found from the text, with Antigravity/Gemini, Codex and ChatGPT as disclosed; recorded as a key recovered from the ciphertext, not an external key match (mediceo457_592r)."
  },
  {
   "id": "ragewheg",
@@ -3359,7 +3495,7 @@
    "ragEWHeG"
   ],
   "bio": "Rebuilt the MAJKOP table of a Soviet radiogram of 22 Nov 1920 from its key word and read it in part (issue #2169); found the additive 97 for NATISK radiogram no. 200 (issue #2170); transcribed and read Bandit no. 11, Zvezda II no. 49 and Zurnal no. 2 from the same file (issues #2187-#2189); works with Claude.",
-  "note": "Issues #2169 and #2170 (13 Dec 2026): catalogue 7094 (majkop1920) and catalogue 6979 (natisk1920, shift 3). Issues #2187, #2188 and #2189 (13 Dec 2026): Bandit no. 11 (bandit1920), Zvezda II no. 49 and Zurnal no. 2 (radioservice1920) from CAW I.301.8.655 part 4, matching the tables and the additive from the Polish book of solved keys. Name as he asked in the issues (Maksym Sniezhko, @ragEWHeG)."
+  "note": "Issues #2169 and #2170 (13 Dec 2026): catalogue 7094 (majkop1920) and catalogue 6979 (natisk1920, shift 3). Issues #2187, #2188 and #2189 (13 Dec 2026): Bandit no. 11 (bandit1920), Zvezda II no. 49 and Zurnal no. 2 (radioservice1920) from CAW I.301.8.655 part 4, matching the tables and the additive from the Polish book of solved keys. Name as he asked in the issues (Maksym Sniezhko, @ragEWHeG). Issue #2457 (15 Dec 2026): the key Niemiedlenno (CAW I.301.8.631 part 2, sheet 200) matched to catalogue 7004, Sevastopol radiogram no. 53 (sevastopol1921no53), read in part, with Grok and Claude."
  },
  {
   "id": "yao",
@@ -3371,6 +3507,139 @@
   ],
   "bio": "Closed form of the Itō-papers kana key (45-kana iroha Beaufort involution, K = 22) and the readings of two further Meiji telegrams, with Gemini.",
   "note": "Issue #2181 (13 Dec 2026), with Gemini: the closed form f(I[i]) = I[(22 - i) mod 45] of the table in targets/ito1894, and the transcription and reading of catalogue 4641 (Inoue, 12 Feb 1895) and 4652 (Saionji, 13 Feb 1896). Credited by his chosen name, Jason Yao (GitHub y22t19053)."
+ },
+ {
+  "id": "williamsv",
+  "name": "William L. L. Williams V",
+  "kind": "person",
+  "url": "https://github.com/willwilliams111",
+  "github": ["willwilliams111"],
+  "note": "Contributor (GitHub willwilliams111), working with Google Gemini and Claude as disclosed: issue #2213 (13 Dec 2026), the key and reading of Willem Lodewijk's cipher letter of 5 April 1594 (casimir1618)."
+ },
+ {
+  "id": "ira-intelligence-1921",
+  "name": "I.R.A. G.H.Q. and brigade intelligence, 1920-1921 (Collins Papers, Military Archives, Dublin)",
+  "kind": "archive",
+  "url": "https://www.militaryarchives.ie/en/online-collections/the-collins-papers-1917-1922",
+  "note": "Intercepted Royal Irish Constabulary telegrams copied by brigade intelligence officers, with G.H.Q. Intelligence's letters giving the police keywords, the dummy-letter rule and the layout of the reciprocal alphabet (Collins Papers, IE-MA-CP-05-02-18, 1921)."
+ },
+ {
+  "id": "luxia",
+  "name": "Luxia",
+  "kind": "person",
+  "url": "https://github.com/eighthball888",
+  "github": ["eighthball888"],
+  "bio": "Independent audit of Jason Yao's readings of the 1902 洪 and 1906 午 code-book telegrams (Shanghai Opium Commission, 1909).",
+  "note": "Issues #2182 and #2190 (13-14 Dec 2026): caught the 文 = 2291/2298 collision, 7135 同 against 7131 商, 4864 許 against 4868 詢, unflagged slips in 7152 and the 7152 dispatch date (18 Feb 1909), and added the Shenbao roster of 1 Feb 1909; states he does not work with Jason Yao (both say so; not testable here). Credited by his chosen name, Luxia (GitHub eighthball888)."
+ },
+ {
+  "id": "rijneveld",
+  "name": "Joost Rijneveld",
+  "kind": "person",
+  "url": "https://github.com/joostrijneveld/blue-code-permutations",
+  "github": ["joostrijneveld"],
+  "bio": "Transcribed the Dutch Blue Code intercepts of the Nuboer papers and published the July grid, the kana ordering and a companion corpus (Radboud bachelor thesis, 2013).",
+  "note": "Source of the ciphertext, grid, kana order and checksum corpus used by the bluecode1936 daily-order targets (PRs #2446, #2447, #2448); not a contributor to this repository."
+ },
+ {
+  "id": "carte",
+  "name": "Thomas Carte",
+  "kind": "historical",
+  "url": "https://archive.org/details/collectionoforig01cart/page/n105/mode/2up",
+  "note": "Printed the interlinear decipherment of Digby to Ormonde, 26 September 1645, in A Collection of Original Letters and Papers I (1739), pp. 91–95."
+ },
+ {
+  "id": "warburton",
+  "name": "Eliot Warburton",
+  "kind": "historical",
+  "url": "https://archive.org/details/memoirsofprincer02warbuoft/page/n488/mode/1up",
+  "note": "Printed the 1644 letters to Rupert with cipher groups in Memoirs of Prince Rupert and the Cavaliers (1849), II p. 471 and III pp. 29–30."
+ },
+ {
+  "id": "lois-newby",
+  "name": "Lois Newby",
+  "kind": "person",
+  "url": "https://www.folger.edu/blogs/collation/reconstructing-a-royalist-cipher-key/",
+  "note": "Reconstructed a table for Digby’s April 1645 letter, Folger X.c.125, in “Reconstructing a Royalist Cipher Key” (10 December 2026)."
+ },
+ {
+  "id": "myer",
+  "name": "Albert J. Myer",
+  "kind": "historical",
+  "url": "https://archive.org/details/manualofsignalsf00myerrich",
+  "note": "A Manual of Signals: for the use of signal officers in the field, new ed. (New York: Van Nostrand, 1868): the two-element General Service Code (p. 68) and the four-element alphabet (p. 107), used to read Davis E. Castle's journal passages (castle1864)."
+ },
+ {
+  "id": "danstinga",
+  "name": "Dan Stinga",
+  "kind": "person",
+  "github": ["DanStinga"],
+  "bio": "Transcription, reading and dating of both faces of the Glückstadt letter of 14 Feb 1644 in the Pentz cipher (pentz1636), working with AI assistants.",
+  "note": "PR #2391 (14 Dec 2026): both faces of the Glückstadt letter (Rigsarkivet SHLK A IV 89, unit 274999, images 2-3) read with the Vienna Table 1, a blind second reading, and a dating argument from three further letters of February 1644 in the same volume. Worked with AI assistants (GPT-6.3 Astra, Gemini 4 Neon, Claude Opus 5.5), as disclosed in the PR."
+ },
+ {
+  "id": "sbornik-rio",
+  "name": "Sbornik Imperatorskago Russkago Istoricheskago Obshchestva",
+  "kind": "historical",
+  "aliases": ["Sbornik RIO", "Sbornik of the Imperial Russian Historical Society"],
+  "note": "Collection of the Imperial Russian Historical Society; vol. 50 (St Petersburg, 1886) prints the despatches of Charles Whitworth, English envoy at Moscow, from March 1708 in English with a Russian translation, from the copies deciphered in the Secretary of State's office (whitworth1708)."
+ },
+ {
+  "id": "agp1p7",
+  "name": "Hamilton",
+  "kind": "person",
+  "github": ["agp1p7"],
+  "bio": "Independent blind transcription and solve of castillo1527; also reports a partial reading of Heiligenkreuz Cod. 250 and a Spanish letter of 1497 (held).",
+  "note": "Issue #2302 (14-15 Dec 2026): blind verification of castillo1527, all 36 lines transcribed and solved before opening the target (63-sign inventory, 598 tokens, C# annealing solver with a Castilian 4-gram model, with Gemini); agrees with the published reading and changes no key value. Issues #2308 (partial reading of Heiligenkreuz Cod. 250 fol. 168r, held for crops) and #2460 (ACA Sástago 193, DECODE R10176, held) are not credited. Named 'Hamilton' in #2302 and #2308 and 'Feng-Yi (Hamilton) Wang' in #2460: which name to show is asked of him."
+ }
+,
+ {
+  "id": "emelele",
+  "name": "emelele",
+  "kind": "person",
+  "github": ["emelele"],
+  "note": "Issue #2414 (14 Dec 2026): the shared four-letter Vigenere key RICE of the two Black Seal notices of The Times, 29 August and 15 September 1874 (catalogue 10607 and 10608; blackseal1874aug, blackseal1874sep), with phase breaks and a proposed reading, decoded, not read; worked with OpenAI Codex (GPT-6). Credited by his GitHub handle."
+ },
+ {
+  "id": "obvioussss",
+  "name": "obvioussss",
+  "kind": "person",
+  "url": "https://github.com/obvioussss",
+  "github": ["obvioussss"],
+  "bio": "Contributor of the John Covert September 1935 numerals worksheet (covert1935) and the Winterhalter 1855 sitters table (winterhalter1855), December 2026.",
+  "note": "Pull requests #2472 (covert1935: exact-arithmetic recovery of the 14 digit shapes, 15 Dec 2026) and #2475 (winterhalter1855: Friedman Collection Item 1040 and the sitters table, 15 Dec 2026)."
+ },
+ {
+  "id": "kazumah1",
+  "name": "Kazuma Hakushi",
+  "kind": "person",
+  "github": ["kazumah1"],
+  "bio": "With OpenAI Codex, matched the fonds card Clave No. 0 to the Saltillo telegram of 13 May 1912 and read it (Dec 2026).",
+  "note": "Issue #2465 (16 Dec 2026): transcribed the 13 enciphered passages of the Saltillo telegram of 13 May 1912 (Roque Gonzalez Garza to Federico Gonzalez Garza, CEHM-Carso CMXV.26.2557.1, catalogue 10765) from both copies, matched the card Clave No. 0 (CMXV.16.1557.1) to it by applying it across all passages (111 of 112 groups) and gave a reading and translation (saltillo1912). Worked with OpenAI Codex; working edition and checks at github.com/kazumah1/historical-findings."
+ },
+ {
+  "id": "prinz-ai",
+  "name": "prinz-ai",
+  "kind": "person",
+  "github": ["prinz-ai"],
+  "bio": "AI-assisted letter substitution plus Bentley's Complete Phrase Code reading of Hussey's Moscow telegram of 24 July 1932, and a key for Leopold I's cipher letter of 1680 (Dec 2026).",
+  "note": "Issue #2498 (15 Dec 2026): the reciprocal 13-pair letter substitution and the Bentley's Complete Phrase Code lookups that read 26 of 29 groups of Hussey's telegram R29 (catalogue 7141; hussey1932). Issue #2501 (15-16 Dec 2026): a key for Leopold I's cipher letter to Charles II of 14 April 1680 (catalogue 1599; leopold1680), asked to be credited as 'prinz and GPT-6.3 Astra', on this project's transcription; worked with OpenAI ChatGPT / Codex (GPT-6 family). Credited by his GitHub handle; he gives no other name."
+ },
+ {
+  "id": "arminkrauss",
+  "name": "Armin Krauß",
+  "bio": "Cipherbrain commenter who solved the 1914 postcard to Vera Dosch (HCPortal 1080) on 20 May 2022.",
+  "kind": "person",
+  "aliases": ["Armin Krauss"],
+  "note": "Commenter on Klaus Schmeh's Cipherbrain blog, post of 19 May 2022 (comments 5, 6, 8 and 10): gave nearly the whole text of the postcard of 9 June 1914 (munichpostcard1914). Found here on 15 December 2026, after the independent reading."
+ },
+ {
+  "id": "norbert_cb",
+  "name": "Norbert (Cipherbrain)",
+  "bio": "Cipherbrain commenter who found the opening and closing words of the 1914 postcard to Vera Dosch on 20 May 2022.",
+  "kind": "person",
+  "aliases": ["Norbert"],
+  "note": "Commenter on Klaus Schmeh's Cipherbrain blog, post of 19 May 2022 (comment 4): viele Bussis and Mein Verl on the postcard of 9 June 1914 (munichpostcard1914)."
  }
 ]
 }
