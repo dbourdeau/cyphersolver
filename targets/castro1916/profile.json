@@ -65,6 +65,37 @@
     ],
     "source": "No complete parallel plaintext identified for the credited passage."
    }
+  },
+  {
+   "id": "5783",
+   "read": "read in part",
+   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 79, fol. 95, UNM item 505",
+   "date": "1916-05-08",
+   "year": 1916,
+   "country": "Mexico",
+   "route": "Ignacio L. Pesqueira (Mexico City), relaying J. Agustín Castro (Oaxaca) and Colonel José A. González (Chiapas) → Álvaro Obregón",
+   "places": {"from": "Mexico City", "to": "Ciudad Juárez"},
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "length": {
+    "tokens": 45,
+    "distinct": 30,
+    "unit": "code groups",
+    "measured": true,
+    "file": "telegrams/5783/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/505/download#page=95",
+    "notes": "akmathes's transcription (PR #1893, made with AI tools), with groups 8, 15 and 39 read 53, 68 and 28 on his reread of 12 Dec 2026; earlier passes in witnesses.md. Split here into the three runs between the clear words. No person has compared it with the scan; not reopened in the integration of 17 Dec 2026."
+   },
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "5652 (inv. 75 f. 3, Marte key, targets/alvarado1916) relays the same González report; it gives the words, not the figures."
+   }
   }
  ],
  "system": {
@@ -107,7 +138,7 @@
    "Anthropic Claude (checks against the images, regrouping by key, hole counts)"
   ],
   "first_date": "2026-12-11",
-  "last_date": "2026-12-11"
+  "last_date": "2026-12-17"
  },
  "solution": [
   {
@@ -162,10 +193,14 @@
    "what": "Regrouped the telegrams of PRs #1861 and #1883 by key (one table per folder), as the maintainers asked; classified every bracketed word as a slip, a damaged sign, lost letters or a variant and recorded its blocker; counted cipher words and holes per telegram with replay.py.",
    "result": "worked"
   },
-  {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 366 tokens, 66 types, es-modern order 4: reading -2.488 per letter; random keys -6.916 (z 11.0); key annealed onto shuffled ciphertext best -3.028 (mean -3.227, z 6.5); annealer on the real text -2.936. Verdict: pass.", "result": "worked"},
-  {"date": "2026-12-11", "kind": "verification", "technique": ["other"], "what": "Write-up pass: read the University of New Mexico rights record (CC BY-NC-ND 4.0, FAPECFT) and published no crop of the scans, because the licence does not allow adapted copies; built the decipher-reveal from the whole cipher run of 5768 (62 signs) with key.tsv. The catalogue places 5651 at Oaxaca; the forename José Agustín in the notes may be wrong (the Oaxaca governor of 1916 is Jesús Agustín Castro Rivera in Spanish Wikipedia): not resolved, the page uses the initials.", "result": "partial"}
+  {"date": "2026-12-17", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 411 tokens, 70 types, es-modern order 4: reading -2.64 per letter; random keys -6.917 (z 11.5); key annealed onto shuffled ciphertext best -3.18 (mean -3.29, z 8.0); annealer on the real text -2.937. Verdict: pass.", "result": "worked"},
+  {"date": "2026-12-11", "kind": "verification", "technique": ["other"], "what": "Write-up pass: read the University of New Mexico rights record (CC BY-NC-ND 4.0, FAPECFT) and published no crop of the scans, because the licence does not allow adapted copies; built the decipher-reveal from the whole cipher run of 5768 (62 signs) with key.tsv. The catalogue places 5651 at Oaxaca; the forename José Agustín in the notes may be wrong (the Oaxaca governor of 1916 is Jesús Agustín Castro Rivera in Spanish Wikipedia): not resolved, the page uses the initials.", "result": "partial"},
+  {"date": "2026-12-12", "kind": "transcription", "what": "akmathes (PR #1893): transcribed 5783 (UNM 505 p. 95) from the facsimile with AI tools; on his reread of 12 Dec 2026 groups 8, 15 and 39 read 53, 68 and 28.", "result": "worked"},
+  {"date": "2026-12-10", "kind": "crib", "technique": ["plaintext matching"], "what": "akmathes (PR #1893): 24 figure values fitted on the first 30 figures of 5783 against the parallel relay 5652 and tested on the last two runs: 8 of 15 letters exact, best of 1,000 shuffles 5 of 15, plant 12 of 15; 19 of the 24 values agree with UTLH, the other five fall on misread figures or slips.", "result": "partial"},
+  {"date": "2026-12-17", "kind": "reading", "what": "5783 integrated from PR #1893 (head 93691b94c) into telegrams/5783: read with this folder's UTLH table, word audit written, akmathes's [F]élix written [Félix] (whole-word brackets); 4 of 9 cipher words exact, 5 one-letter slips, each the word the parallel 5652 gives.", "result": "partial"},
+  {"date": "2026-12-17", "kind": "verification", "what": "Reading review of 5783 by an AI agent for the maintainers: read as a Spanish sentence with its clear frame and graded B; replay.py and docs/_replay.py --check pass; scan not opened.", "result": "worked"}
  ],
- "outcome": {"validation": {"date": "2026-12-11", "model": "es-modern", "file": "validation.tsv", "tokens": 366, "types": 66, "tokens_per_type": 5.55, "score": -2.488, "nulls": {"random keys": {"n": 200, "mean": -6.916, "sd": 0.403, "max": -5.712, "z": 11.0, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.227, "sd": 0.113, "max": -3.028, "z": 6.5, "p": 0.1429}}, "power": -2.936, "verdict": "pass", "notes": "claimed per-occurrence score -2.488; polyphony 0.0; 14 unread tokens left out; annealer on the real text from random keys reached -2.936"}, 
+ "outcome": {"validation": {"date": "2026-12-17", "model": "es-modern", "file": "validation.tsv", "tokens": 411, "types": 70, "tokens_per_type": 5.87, "score": -2.64, "nulls": {"random keys": {"n": 200, "mean": -6.917, "sd": 0.372, "max": -6.052, "z": 11.5, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.29, "sd": 0.081, "max": -3.18, "z": 8.0, "p": 0.1429}}, "power": -2.937, "verdict": "pass", "notes": "claimed per-occurrence score -2.64; polyphony 0.0; 14 unread tokens left out; annealer on the real text from random keys reached -2.937"}, 
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -175,10 +210,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.7015,
+  "fraction_read": 0.6711,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "47 of 67 cipher words read, 20 holes, counted per telegram from the word audits by replay.py (each word once; a bracketed word is a hole). Losses of unknown extent are listed in NOTES.md and not counted.",
+  "fraction_read_source": "51 of 76 cipher words read, 25 holes (38/56, 9/11 and 4/9), counted per telegram from the word audits by replay.py (each word once; a bracketed word is a hole). Losses of unknown extent are listed in NOTES.md and not counted.",
   "verification": ["key confirms", "matched control", "statistical test"],
   "key_evidence": "Fitted to the signs of 5651 f.1 alone and held out on 5651 f.2 (64 signs, 0 of 199 shuffles as high; margin over the runner-up 2.6 nats). The separate outgoing telegram 5768 tests it again: an exhaustive training-only fit on 5768 returned UTLH, 12.7 nats ahead of the next row starts, and its reserve scored 0 of 199 shuffles. 00 is the 100th sign (C).",
   "provenance": "contributed",
@@ -188,6 +223,14 @@
     "role": "solution",
     "date": "2026-12-11",
     "note": "Craig Vander Galien directed the AI-assisted transcriptions, readings and translations."
+   },
+   {
+    "who": "akmathes",
+    "role": "transcription",
+    "date": "2026-12-12",
+    "note": "Allen Matheson transcribed, decoded, read and translated 5783 (with AI tools) and checked the table independently with values fitted on the parallel 5652 (19 of 24 agree with UTLH).",
+    "covers": "5783",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1893"
    }
   ],
   "texts": [
@@ -238,6 +281,30 @@
     "holes": 2,
     "read_share": 0.8182,
     "note": "9 of 11 cipher words read; 2 holes, each listed with its blocker in NOTES.md. Counted by replay.py."
+   },
+   {
+    "doc": "5783",
+    "label": "5783 · Ignacio L. Pesqueira, relaying J. Agustín Castro and José A. González → Álvaro Obregón · 1916-05-08",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "telegrams/5783/transcription.txt",
+    "decryption": "telegrams/5783/decryption.tsv",
+    "reading": "telegrams/5783/reading.md",
+    "translation": "telegrams/5783/translation.md",
+    "cipher_markup": "⟦⟧",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1893 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-17",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read with its clear frame as Spanish: 'tengo conocimiento que ayer llegó Félix Díaz a Ayutla, Guatemala. Comandante Militar Tapachula ya salió para Suchiate'; the five holes are one-letter slips (lsego, eelix, diaj, huatemala, buchiate), each confirmed by the parallel relay 5652; raw literal normalised. Scan not opened by the reviewer."
+    },
+    "summary": "Pesqueira forwards to Obregón Castro's relay of Colonel González's report of 4 May: Félix Díaz arrived the day before at Ayutla, Guatemala, and the military commander of Tapachula left for Suchiate. The same report reached Obregón from Alvarado in the Marte key (5652). Pesqueira adds that the key is the one Castro communicates to Obregón directly.",
+    "cipher_words": 9,
+    "holes": 5,
+    "read_share": 0.4444,
+    "note": "4 of 9 cipher words read; 5 holes, each a one-letter slip listed with its blocker in NOTES.md. Counted by replay.py. Reading and transcription by akmathes (PR #1893)."
    }
   ],
   "gaps": [
@@ -270,6 +337,11 @@
     "item": "5768: estric?a (estricta)",
     "blocker": "illegible",
     "detail": "a damaged, faint, overtyped or doubtful sign on the only scan; listed under Transcription doubts where the digit itself is in doubt"
+   },
+   {
+    "item": "5783: lsego (llegó), eelix (Félix), diaj (Díaz), huatemala (Guatemala), buchiate (Suchiate)",
+    "blocker": "needs-physical-access",
+    "detail": "slip with no parallel in this copy: the figures are legible as transcribed and the table gives another letter; 5652 confirms the words, not the figures; only a sending copy or another UTLH witness of these words could separate transmission slips from alternate values (huatemala also occurs in 5768)"
    }
   ]
  }
