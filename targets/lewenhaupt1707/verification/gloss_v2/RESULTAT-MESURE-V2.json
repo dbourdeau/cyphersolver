@@ -1,0 +1,23 @@
+{
+  "A_per_reader": [
+    0.814,
+    0.7762,
+    0.7957
+  ],
+  "A_obs_median": 0.7957,
+  "codes_per_reader": [
+    247,
+    247,
+    247
+  ],
+  "median_len_decryption": 403,
+  "median_len_gloss": 421,
+  "controls": 200,
+  "seed": 20261217,
+  "best_control": 0.2823,
+  "mean_control": 0.256,
+  "controls_ge_obs": 0,
+  "criterion": "0/200 controls >= A_obs AND A_obs >= best+0.3 AND A_obs >= 0.6",
+  "measurable": true,
+  "verdict": "PASS"
+}
