@@ -8518,6 +8518,14 @@
    "by": "Hamilton (agp1p7) with an AI model",
    "year": 1914,
    "note": "46 values recovered from the clear words of the parallel telegram DLXXIII.2.41.1-41 (PR #2592). Not the table of DLXXIII.2.41.17-41 (23 of 101 groups valued, no Spanish). targets/veracruz1914/huerta-key.tsv."
+  },
+  {
+   "id": "k-gaddi1482",
+   "label": "Francesco Gaddi's sign cipher (1482-83): partial key",
+   "kind": "rebuilt here",
+   "by": "Daniel Bourdeau, with Claude",
+   "year": 1482,
+   "note": "Aligned on the contemporary interlinear decipherment of Gaddi's letter of 22 April 1483 (ASF MAP XLVIII 5) and extended on the copy of 13 November 1482 (XLIX 8): 43 signs with values, several polyphonic (q o/s/a, 6 i/n, 2 a/o); eight rare signs and one code group without value."
   }
  ],
  "links": [
@@ -14148,6 +14156,12 @@
    "target": "veracruz1914",
    "how": "rebuilt from",
    "note": "DLXXIII.2.41.19-41: 26 of 32 cipher words"
+  },
+  {
+   "key": "k-gaddi1482",
+   "target": "gaddi1482",
+   "how": "rebuilt from",
+   "note": "key from the gloss of XLVIII 5, extended on XLIX 8; 36 of 47 words of XLIX 8 deciphered"
   }
  ],
  "sources": [
@@ -16683,6 +16697,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-veracruz1914-presidential"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-gaddi1482"
   }
  ],
  "unlinked": {
