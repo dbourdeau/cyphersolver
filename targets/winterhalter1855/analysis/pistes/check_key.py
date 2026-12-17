@@ -27,13 +27,17 @@ def run():
     tbl=list(csv.DictReader(open('readings.csv')))
     assert [int(r['signe'])for r in tbl]==flat(ct)
     cov=obj('coverage')
-    assert cov['total']==282 and cov['threshold']==268 and cov['uncertain']==sum(bool(r['remarque'])for r in tbl)==8
+    assert cov['total']==282 and cov['uncertain']==sum(bool(r['remarque'])for r in tbl)==8
     assert cov['flagged_positions']==[r['ligne']+'.'+r['position']for r in tbl if r['sens_retenu']=='0']
     assert cov['flagged']==len(cov['flagged_positions'])==24
     assert cov['retained']==sum(int(r['sens_retenu'])for r in tbl)==258
     assert cov['fillers']==sum(r['sortie_brute']=='·' for r in tbl)==99
     assert cov['letters']==sum(r['statut']=='lettre' for r in tbl)==159
     spaced=Path('reading.txt').read_text().splitlines()
+    words=[w for line in spaced if re.match(r'^[1-9]\s',line) for w in line.split()[2:]]
+    clean_words=sum('[' not in w for w in words)
+    assert (clean_words,len(words))==(15,27)
+    assert cov['words']==dict(cipher_words=27,holes=12,clean=15,read_share=clean_words/len(words))
     for i,(r,rec) in enumerate(zip(ct,a,strict=True)):
         letters=[mapping.get(v,'·') for v in r]
         assert clean[3*i]==fmt(r) and clean[3*i+1].split()==letters
@@ -55,5 +59,5 @@ def run():
         assert v['control']['rank']==v['photo']['rank']==1
         assert v['photo']['best_key']==k and v['photo']['ties']==1
         assert v['photo']['omit_one']==[1]*9 and v['photo']['fourgrams']==134
-    print('OK · A–I · 183 letter positions round-trip · 99 recorded fillers · 24 sense reservations')
+    print('OK · A–I · 183 letter positions round-trip · 99 probable nulls · 24 sense reservations')
 if __name__=='__main__':run()

@@ -2,6 +2,7 @@
 from data import *
 from alphabet import infer, decrypt, ABC
 from roster import sections, marks, compare, who, notes
+from replay import load_reading, word_coverage
 labels=[str(i+1) for i in range(9)]+codes
 
 def write():
@@ -64,7 +65,8 @@ def write():
         for a,b in zip(ABC,who):print(a+'   '+b,file=f)
     full=len(table)
     dump('coverage.json',dict(total=full,letters=count['lettre'],flagged=count['réserve'],fillers=count['remplissage'],
-        retained=sum(t[-1] for t in table),threshold=int(np.ceil(.95*full)),lines={k:sum(r[1]==k for r in table) for k in labels},
+        retained=sum(t[-1] for t in table),words=word_coverage(load_reading()),
+        lines={k:sum(r[1]==k for r in table) for k in labels},
         uncertain=sum(bool(r['note']) for r in evidence),
         flagged_positions=[str(r[1])+'.'+str(r[2]) for r in table if not r[-1]]))
 if __name__=='__main__':write()

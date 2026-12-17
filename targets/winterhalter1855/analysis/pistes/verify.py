@@ -68,5 +68,5 @@ def verify():
     h=J('imprint');assert h['grids']*h['alphabets']==1487616 and len(h['words'])==27
     assert [h['outputs'][l]['ranks']['held']for l in languages]==[9,10,3]
     assert all(h['outputs'][l]['results']['ctrl0']['known'][1]['letters']==40 for l in languages)
-    print('OK · 282 positions · 258 retained in context · 64 sensitivity analyses · 96 configurations · 30 record witnesses')
+    print('OK · 15 of 27 words clean (55.6%) · 12 holes · 282 positions · 64 sensitivity analyses · 96 configurations · 30 record witnesses')
 if __name__=='__main__':verify()

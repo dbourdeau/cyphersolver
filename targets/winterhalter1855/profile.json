@@ -29,7 +29,7 @@
     "image_quality": "fair",
     "notes": "Photo reading preferred. Eight positions flagged in readings.csv. Numerals identify symbols only."
    },
-   "read": "read in part",
+   "read": "not read",
    "pages": 13
   }
  ],
@@ -37,7 +37,7 @@
   "types": [
    "monoalphabetic"
   ],
-  "summary": "Pigpen-style alphabet in pairs across three angles, a nine-cell grid and the remaining angle. Double dots mark probable nulls.",
+  "summary": "Pigpen-style alphabet in pairs across three angles, a nine-cell grid and the remaining angle. The key treats the 99 two-dot occurrences as probable nulls, a fitted hypothesis.",
   "symbol_kind": "symbols",
   "distinct_symbols": 35,
   "diacritics": {
@@ -88,7 +88,7 @@
    "OpenAI Codex (GPT-6)"
   ],
   "first_date": "2026-12-15",
-  "last_date": "2026-12-16"
+  "last_date": "2026-12-17"
  },
  "solution": [
   {
@@ -184,7 +184,7 @@
   {
    "date": "2026-12-16",
    "kind": "hypothesis",
-   "what": "Removing the two-dot signs leaves a distinct common index in each margin and at each line start. Inferred labels A to I.",
+   "what": "After setting aside two-dot signs, the marginal labels matched the line starts. Their order on Friedman's worksheet (p. 8) suggested A to I.",
    "result": "worked",
    "technique": [
     "key-structure hypothesis"
@@ -245,6 +245,18 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 282 tokens, 35 types, en-modern order 4: reading -3.638 per letter; random keys -7.489 (z 5.7); key annealed onto shuffled ciphertext best -3.964 (mean -4.113, z 4.3); annealer on the real text -3.713. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "transcription",
+   "what": "Two further AI passes on the same photographs without the key or names agreed at 270 of 282 positions. Both suggest COUNTESS on F, but both also introduce an extra N before F. Preserved the original transcription and all brackets.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "what": "Measured 15 of 27 words clean (55.6%) under the README word rule. The target adapter separately checks mechanical agreement with the 165 body letters. The sign audit checks both copies of each index and all 183 letter positions.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -278,10 +290,10 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -3.638; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.713"
   },
-  "class": "read in part",
-  "key": "partial",
+  "class": "not read",
+  "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Successive line starts and marginal labels imply A to I after suppressing two-dot signs. The other letters follow by geometry.",
+  "method_basis": "The A–I hypothesis used adjacent material, specifically the order of the line starts on Friedman's worksheet (p. 8). The worksheet supplied no plaintext for the search. The Compiègne names were known beforehand and were excluded from the geometric key search. No holdout was registered.",
   "contribution": [
    "transcription",
    "key recovered",
@@ -319,26 +331,29 @@
     "detail": "K and Y appear once and Z twice, always in doubtful passages. The order of the grid predicts them. There is no independent example here. J, V, W and X are absent."
    }
   ],
-  "notes": "Nine letter labels and a roster with English titles, French forms and local anomalies. Historical identifications are separate from the key output.",
+  "notes": "Provisional submission as decoded, not read, pending maintainer classification. The recovered key assigns each observed sign a letter or a proposed null. K, Y and Z have weak support. The Foundation supplied the scans for personal research. Permission to publish the numeric transcription remains unconfirmed.",
   "fraction_read_method": "measured",
-  "fraction_read_source": "analysis/pistes/readings.csv, sum of sens_retenu including 99 probable nulls and excluding 24 flagged letters. The non-prose list has no sentence score.",
-  "fraction_read": 0.9148936170212766,
-  "fraction_read_unit": "tokens",
+  "fraction_read_source": "README word rule on analysis/pistes/reading.txt, rows 1–9 after the index letters. 15 of 27 words clean (55.6%). Each word containing a bracketed letter counts as one hole, 12 in all. Excludes margins, editorial identifications and 99 fitted two-dot nulls. See analysis/pistes/coverage.json.",
+  "fraction_read": 0.5555555555555556,
+  "fraction_read_unit": "words",
   "texts": [
    {
     "doc": "1040",
     "transcription": "analysis/pistes/ciphertext.txt",
     "decryption": "analysis/pistes/decryption.txt",
     "reading": "analysis/pistes/reading.txt",
-    "state": "not prose",
+    "state": "decoded, not read",
+    "cipher_words": 27,
+    "holes": 12,
+    "read_share": 0.5555555555555556,
     "language": "en",
     "label": "Item 1040, nine labels and nine entries on a reproduction of Florinda",
     "translation": "analysis/pistes/english.txt",
-    "note": "An indexed list of titles and names. Spaces and apostrophe are editorial. Bracketed letters flag uncertain sense. Coverage is measured in signs.",
+    "note": "An indexed list of titles and names with editorial spaces and apostrophe. 15 of 27 words clean (55.6%). The 99 two-dot signs are a fitted null hypothesis and contribute no words.",
     "summary": "The entries appear to name the Empress and the eight women in a different Winterhalter painting, the 1855 group portrait. This does not identify the models of Florinda."
    }
   ],
-  "key_evidence": "The independently printed De Vinck 16672 spelling ESSELING and the museum roster support the interpretation. These comparisons were known in advance. The line bodies separately select the same grid in three models. No holdout was preregistered.",
+  "key_evidence": "One of 5,760 candidate alphabets fits the proposed A–I order. The line bodies select the same key in three language models in retrospective tests. The De Vinck 16672 spelling ESSELING and the museum roster were known beforehand. No holdout was registered.",
   "provenance": "contributed",
   "credits": [
    {
@@ -352,7 +367,7 @@
     "who": "obvioussss",
     "role": "solution",
     "date": "2026-12-16",
-    "note": "Obtained Item 1040 for research. Transcription, reconstructed alphabet, partial reading and reproducibility checks with OpenAI Codex (GPT-6)."
+    "note": "Obtained Item 1040 for research. Transcription, reconstructed alphabet, annotated decode and reproducibility checks with OpenAI Codex (GPT-6)."
    }
   ],
   "key_file": "analysis/pistes/key.csv"

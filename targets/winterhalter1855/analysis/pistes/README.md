@@ -4,6 +4,8 @@ Lire d’abord **NOTES.md**, puis **PROVENANCE.md** pour les détails de l’ide
 
 ## Vérification rapide
 
+Depuis la racine du dépôt, `python3 docs/_replay.py winterhalter1855 --check` compare le corps des neuf lignes à la sortie de la clé. Les 27 mots correspondent mécaniquement, y compris les lettres entre crochets. Puis `python3 targets/winterhalter1855/replay.py` vérifie les 183 lettres, les repères et le décompte du README. Chaque mot avec une lettre entre crochets constitue une lacune. Il reste 15 mots sans crochets sur 27 (55,6 %). Les 99 signes à deux points sont des remplissages supposés. `python3 targets/winterhalter1855/analysis/pistes/check_dots.py` teste séparément les points du titre F et les contours répétés.
+
 Avec Python 3 seul, lancer `python3 replay.py` pour retrouver les neuf lignes. Le test fait aussi varier indépendamment les huit signes discutés. Les 256 combinaisons conservent les repères A à I avec la clé fixée. Les 16 variantes de la recherche structurelle et les 64 tests du modèle de dates répondent à des questions différentes.
 
 Depuis ce dossier, utiliser Python 3.10 ou plus récent et NumPy. Le calcul original a utilisé Python 3.12 et NumPy 2.2.6. Lancer `python3 verify.py`. Ce test lit les sorties jointes et vérifie aussi la séparation des lignes, la preuve sur les deux premières lignes, les identifiants, les chiffres de synthèse et les témoins. La vérification ne requiert ni scans ni connexion.
