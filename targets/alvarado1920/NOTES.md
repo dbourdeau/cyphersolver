@@ -1,6 +1,6 @@
 # Salvador Alvarado to Álvaro Obregón, 8 October 1920: a telegram in the Palermo key (catalogue 5507)
 
-Status: in progress (split from PR #1893 on 17 Dec 2026; read in part, 45 of 73 cipher words, 61.6%; write-up and claims review not yet done)
+Status: in progress (split from PR #1893 on 17 Dec 2026; read in part, 45 of 73 cipher words, 61.6%). Not written up: the escalation of 17 Dec 2026 (round 12) found the repaired words workable (a second copy and a re-reading of the scan), so not every gap has an outside blocker, and at 62% the target is under the open-avenues tier (see Escalation).
 
 The key, transcription, decryption, reading and translation are akmathes's (Allen Matheson), from PR #1893
 (`targets/fapecft1916_more/`, head 93691b94c, 13 Dec 2026), issue #1885. This folder holds the one telegram of that
@@ -75,8 +75,8 @@ not reopened in this integration.
 
 ## Remaining gaps
 
-- `eibn` (decoded `npue`) after *de [Estados] Unidos*, shown as `[...]` in the reading - blocker: needs-physical-access; the four letters are legible and give no sense under the card; only another copy of the telegram (the El Paso consulate's) could show whether they are a slip or an indicator.
-- 24 repaired words in the English and Spanish cipher spans, most of them one or two letters (reading_5507.md) - blocker: needs-physical-access; slip with no parallel: the received form gives another letter, and no second copy of this telegram is among the scans.
+- `eibn` (decoded `npue`) after *de [Estados] Unidos*, shown as `[...]` in the reading - blocker: needs-physical-access; the four letters are legible and give no sense under the card; only another copy of the telegram (the El Paso consulate's, or the El Colegio de México copy named in the catalogue, not yet opened) could show whether they are a slip or an indicator.
+- 24 repaired words in the English and Spanish cipher spans, most of them one or two letters (reading_5507.md) - blocker: workable; most of the letters the sense needs differ from the transcribed ones by a shape a reader confuses (c/e, h/k, i/y, m/n, o/n, x/z), so they may be misreadings of the scan rather than slips on the form, and the catalogue names a second copy (Escalation, 17 Dec 2026).
 - `w?jp`, `n?pvt`, `w?vkj` and the doubtful shapes listed under Transcription doubts - blocker: illegible; faint or overtyped type on the only copy.
 - *[decidiráse] [el] [reconocimiento] [del]* (4 words) - blocker: needs-physical-access; damaged literal with no parallel; only another copy or the sender's draft could confirm the wording.
 
@@ -90,6 +90,24 @@ Not a cipher gap: the identity of the intermediary; the telegram does not name h
 - [x] print - FRUS 1920 III (26 Oct 1920) was cited by akmathes for the Creel context; the full Fabela and Narváez (2019) editions have not been seen by either side.
 - [x] key-rebuild - not needed: the card gives the whole key.
 - [x] retry - every unread sign was retried under the card by akmathes (witness file); the gaps above remain.
+
+Escalation re-run on 17 Dec 2026 (round 12 of the review), before a write-up. It turned up two workable avenues, so
+the target stays in progress:
+
+- [ ] retry (transcription) - for each repaired word, the cipher letters the reading needs were computed under the
+  card and compared with the transcription (`replay.tsv`). Most of the letters that differ differ by a pair of shapes
+  easily confused on a typed or handwritten form: c for e four times (*lea[rn]ed* `oc` for `qe`, *out[lin]ing*,
+  *d[e]claracio[n]es*, *[reconocimiento]*), o for n twice (*Cre[e]l*, *[President-elect]*), h for k twice
+  (*po[l]icy*, *[decidiráse]*), i for y twice (*[g]ive*, *[Washington]* `ri` for `ey`), and once each m/n (*d[e]*),
+  c/k (*[President-elect]*), b/k (*out[lin]ing*), x/z (*[h]is*), g/y (*Obre[gón]*), u/q (*se[ñ]o[r]*), y/r (*[que]*). Others are missing letters (*Art[i]cle*,
+  *Obreg[ón]*, *Twent[y-S]e[ven]*). The repairs are not listed under Transcription doubts, so they were not checked on
+  the image letter by letter; a misreading here is corrected in the transcription and needs no repair (README
+  Conventions, one-digit slips). Next step: re-read the form at each of these letters (UNM 2522, p. 18), blind to the
+  sense where possible, and correct the transcription where the scan shows the needed letter.
+- [ ] siblings (second copy) - catalogue entry 5507 links an "El Colegio de México parallel copy"
+  (<https://repositorio.colmex.mx/pdf_viewer/4t64gq62q?locale=en#page=19>). Not opened in this session (a PDF
+  download, not authorised here). If it is another copy of the form, it decides the repaired letters, `eibn` and the
+  damaged Spanish clause; if it is another image of the same sheet, it still helps the re-reading above.
 
 ## Prior work
 

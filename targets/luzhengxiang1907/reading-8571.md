@@ -1,15 +1,21 @@
 # Catalogue 8571: decode (state: decoded, not read)
 
-Marks: plain = sure (PR #1873 strict table, the key tested in T1, or fixed by the docket of item 274); {x} = probable (a value of
-the wider K0plus table outside the strict one, or the signature 祥); ‹code› = unresolved. One code = one character, counted as one word.
-Key: `key_k0plus.tsv` only. The 29-value extension that FAILED test T2 (see NOTES.md) is not used anywhere in these files.
+Marks: plain = sure (grade C in `key.tsv`: a parallel clear text, the docket of 8572, Sa Yintu 2199, the Paris 7157
+quotation, or the PR #1873 strict table); {x} = probable (grade P in `key.tsv`); [x] = proposed value (`proposals.tsv`: Yao
+#2182 or a context value of issue #2596), shown, not read; ‹code› = no value. One code = one character, counted as one word.
+Key of 17 Dec 2026 (`key.tsv`); decryption: `decryption-8571.txt`. The decode of 14 Dec 2026 (key_k0plus.tsv) is in the git history.
+The 29-value extension that FAILED test T2 (see NOTES.md) is not used.
 
-洪｜‹1273›‹2894›‹3582›‹0794›‹3473›‹0134›本‹0030›‹1816›‹8030›‹7941›{邀}‹5003›‹5730›‹7592›‹2214›‹6612›‹0332›‹7720›‹4692›‹1022›‹8722›‹8520›‹0924›‹4302›‹0160›‹0441›‹9910›‹6642›‹9722›‹9?31›‹6721›‹3767›‹0630›‹7540›‹1871›‹0743›‹0081›‹0260›‹2115›‹1340›‹7542›‹4210›‹6740›‹0823›‹3400›‹0090›{麟}‹9429›‹7156›‹8030›‹3926›‹3610›‹4540›‹0446›‹7611›‹4112›‹8426›‹8174›‹8212›‹8235›‹4926›‹8536›‹5647›‹6366›‹8210›‹1260›‹2890›事‹3816›‹9816›‹6962›‹0041›海‹6233›‹6593›‹5824›{杜}‹4460›
+洪｜[庚]敬悉和‹3473›‹0134›本‹003?›‹????›{又}詢和外部‹3543›‹0759›據[稱]此次係{接}收[期][內]畫押之批准本‹29?3›外實[難]同[受]如果將[八]約同‹2421›{交}[去]殊不合[式]‹9715›詢以‹6361›使之[言]‹1411›有‹6817›‹4821›特聞請[酌]{餘}[詳][函][初]七日電[過]{承}[獎][飾][感]‹3582›祥[佳]
 
-BURNED. 8571 was held out for test T2 of the 29-value extension, which failed (p = 0.30). Whatever key is tried next, 8571 can no
-longer serve as a test. As transcribed, the stream decodes to almost nothing (6 of 79 codes): one figure is probably missing near group 7
-(a shift), which is not corrected here. No reading is claimed.
+Fragments: 敬悉和‹›‹›本 "respectfully noted, the Netherlands … copies"; 詢和外部 "asked the Dutch Foreign Ministry"; 此次係{接}收[期][內]畫押之批准本 "this time [they] receive the ratified copies of [the conventions] signed within the time limit"; 特聞 "respectfully report".
 
-Count: 79 characters; 3 sure, 3 probable, 0 restored, 73 unresolved. Given a value 6/79 (8%); sure 3/79 (4%).
-Holes (unresolved + probable) 76/79. Under the read bar (95 % of words read as sense) and under "read in part" (coherent sentences):
-neither. Shown so that others can improve the transcription or the key.
+BURNED for tests: 8571 was held out for test T2 of the 29-value extension, which failed (p = 0.30); it cannot serve as a test
+again. As transcribed on 14 Dec 2026 it decoded to almost nothing (6 of 79 codes): a whole faded, underlined group at form row 3
+col. 1 had been skipped (found by Luxia, #2596; checked on the image 17 Dec 2026). With ????? in its place the form has the 65
+groups of its header and the frame comes right: 42 of 80 codes are sure. Four figures were also corrected on the image (NOTES.md,
+Transcription doubts). 14 codes have no value; ‹003?› ‹????› hold the unread group and ‹29?3› an unread figure.
+
+Count: 80 characters; 42 sure, 5 probable, 19 proposed, 14 without a value. Sure 42/80 (52.5 %); holes 38.
+Holes in most sentences: decoded, not read (under 60 %, or the sentences hold only with the proposed values). Not counted in the
+target's extent. Shown so that others can improve the transcription or the key.

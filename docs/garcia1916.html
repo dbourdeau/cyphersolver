@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Garc&iacute;a to Aguilar, the El Paso consular telegram no. 15 (May 1916)</title>
+<meta name="description" content="Consular telegram no. 15 of Andr&eacute;s G. Garc&iacute;a at El Paso to C&aacute;ndido Aguilar, Secretary of Foreign Relations, May 1916 (day blank or faint on the form): an agent in Columbus reports fifty trucks with supplies and heavy artillery. akmathes recovered the reciprocal letter key from the 63 cipher letters alone; all nine cipher words decipher with it.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+<div class="cipherstrip" translate="no"><span>SVGBFUBC &middot; SZWSBPWTX SXFZV WPCSVW &hellip;</span><span>columbus &middot; cincuenta camiones con &hellip;</span><span>s c &middot; v o &middot; g l &middot; b u &middot; f m &middot; z i &middot; w n &middot; t t</span></div>
+<p class="kicker">El Paso consulate &rarr; Secretary of Foreign Relations &middot; reciprocal letter substitution &middot; May 1916 &middot; key recovered from the ciphertext alone, complete</p>
+<h1>Garc&iacute;a to Aguilar, El Paso consular telegram no. 15, May 1916</h1>
+<p class="sub">A Mexican consul at El Paso reports fifty trucks with supplies and heavy artillery passing Columbus; the contributor recovered the letter key from the 63 cipher letters, and all nine cipher words decipher.</p>
+<p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from the ciphertext alone &middot; complete, 9 of 9 cipher words</span></p>
+<dl>
+  <dt>The telegram</dt><dd>Consular telegram no. 15, signed Andr&eacute;s G. Garc&iacute;a at El Paso and routed to the Secretary of Foreign Relations, C&aacute;ndido Aguilar. May 1916; the day is blank or too faint to read on the form (the folder&rsquo;s notes: blank; the catalogue entry: faint). Catalogue number 5756.</dd>
+  <dt>Where</dt><dd>Fideicomiso Archivos Plutarco El&iacute;as Calles y Fernando Torreblanca (FAPECFT), Fondo &Aacute;lvaro Obreg&oacute;n, inventory 78, f. 38; University of New Mexico item 504, PDF p. 38.</dd>
+  <dt>The cipher</dt><dd>A reciprocal letter substitution (each pair of letters stands for each other, and t for itself), written in letter groups between clear words: 63 cipher letters in two runs.</dd>
+  <dt>How it was deciphered</dt><dd>akmathes fitted the key to the first 31 cipher letters, scoring candidate keys with a letter model. The pairs then gave the last 32 letters, from the middle of <i lang="es">provisiones</i> to <i lang="es">calibre</i>, with no new pair.</dd>
+  <dt>What it says</dt><dd>An agent in Columbus reports that fifty trucks with supplies and heavy-calibre artillery passed the day before.</dd>
+  <dt>Still open</dt><dd>Nothing in the cipher. The pairs that do not occur in the 63 letters have no value, and the day of the month is blank or faint on the form. An AI agent&rsquo;s review compared the transcription with the scan; no person has.</dd>
+  <dt>Credit</dt><dd>akmathes (Allen Matheson): key, transcription, decryption, reading and translation, with Anthropic Claude and OpenAI ChatGPT/Codex under his direction (issue #1885, PR #1893).</dd>
+</dl>
+</div>
+
+<h2 id="the-telegram"><span class="num">01</span> The telegram</h2>
+<p>This is one of the Mexican telegrams of May 1916 in the &Aacute;lvaro Obreg&oacute;n papers at FAPECFT, scanned by the University of New Mexico (UNM). It is a one-sheet consular telegram, numbered 15, signed Andr&eacute;s G. Garc&iacute;a and routed to the Secretary of Foreign Relations, C&aacute;ndido Aguilar. The signature gives G as the middle initial; the catalogue entry has C. The day of the date is blank on the form as transcribed; the catalogue entry calls it faint in the header and dates it from the 7 May sequence of the file.</p>
+<p>The clear words frame two short cipher runs: the place after <i lang="es">Agente en</i>, and the cargo after <i lang="es">inf&oacute;rmame ayer pasaron</i>. Its key occurs in no other telegram known here, so it has its own page; the other telegrams of the pull request it came from are in other keys, each with its own page (for example <a href="cabrera1916.html">cabrera1916</a>).</p>
+
+<h2 id="the-reading"><span class="num">02</span> The reading</h2>
+<p>The figure below deciphers the whole telegram letter by letter. Every cipher letter is the key&rsquo;s output; only word division and accents are added.</p>
+<table>
+<tr><th>Spanish</th><th>English</th></tr>
+<tr><td lang="es" translate="no">Agente en <b>Columbus</b> inf&oacute;rmame ayer pasaron <b>cincuenta camiones con provisiones y artiller&iacute;a grueso calibre</b>.</td><td>An agent in <b>Columbus</b> tells me that yesterday <b>fifty trucks with supplies and heavy-calibre artillery</b> passed.</td></tr>
+</table>
+<p>The cipher words are in bold. Columbus, New Mexico, was the base of the American Punitive Expedition into Mexico in 1916. (This background is not from the sources and was not checked here.)</p>
+
+<h2 id="the-key"><span class="num">03</span> The key and how sure it is</h2>
+<p>The key is a reciprocal substitution: a/x, b/u, c/s, e/p, f/m, g/l, i/z, n/w, o/v, r/y, and t for itself (<code translate="no">keys/garcia.json</code>). The pairs that do not occur in the 63 letters have no value.</p>
+<ul>
+<li><strong>The fit.</strong> akmathes fitted the key on the first 31 cipher letters, with reciprocal closure (a pair found one way is used the other way too). Those pairs cover the last 32 letters, which then read, from the middle of <i lang="es">provisiones</i> on, <i lang="es">provisiones y artiller&iacute;a grueso calibre</i> exactly after word division, so the second half is a held-out check inside the one telegram.</li>
+<li><strong>His controls.</strong> The reading scores &minus;4.990 (log10 per five-letter window); the best of 1,000 shuffles scores &minus;6.291. A planted passage was recovered 63 of 63. A separate solver with no reciprocal restriction made one error, at V. These numbers are in the notes of PR #1893; no separate controls file was supplied for this key, and the runs carry no outside timestamp.</li>
+<li><strong>The repository&rsquo;s test.</strong> The site&rsquo;s statistical test (63 letters, 17 letter types) gives the verdict &ldquo;too short&rdquo;: a text this short cannot be told apart statistically from a key fitted to shuffled letters.</li>
+<li><strong>The replay.</strong> Applying the key to the transcription gives the reading&rsquo;s letters for all 9 cipher words (63 of 63 letters).</li>
+<li><strong>The reading check.</strong> An AI agent reviewing the pull request read the reading and translation as sentences and graded them B (coherent, a raw literal normalised). That is a model&rsquo;s check, not a person&rsquo;s.</li>
+<li><strong>Earlier readings.</strong> None found in the pull requests and issues of this repository that carry FAPECFT telegrams (#1845, #1854, #1857, #1861, #1883, #1902). Fabela&rsquo;s <i>Documentos hist&oacute;ricos de la Revoluci&oacute;n Mexicana</i> and Narv&aacute;ez (2019) were not checked.</li>
+</ul>
+<p>Limits: one telegram of 63 letters; no second text in this key is known.</p>
+
+<h2 id="open"><span class="num">04</span> What remains open</h2>
+<ul>
+<li><b>The key&rsquo;s missing pairs.</b> Letters that do not occur in the 63 have no value. Only another telegram in this key could supply them. Blocker: too short.</li>
+<li><b>The day of the month</b>, blank on the form (faint, by the catalogue entry): a question of dating, not of the cipher. A dated dispatch register or a duplicate would fix it.</li>
+<li><b>The transcription</b> was made from the scan with AI tools under the contributor&rsquo;s direction, with an independent second pass for the cipher. The review of PR #1893 (an AI agent for the maintainers, 11 December 2026) compared p. 38 with the transcription and found that it matches; no person has compared them, and the scan was not reopened when this page was written.</li>
+</ul>
+
+<h2 id="sources"><span class="num">05</span> Sources and credit</h2>
+<ul>
+<li>Scan, linked and not copied: <a href="https://econtent.unm.edu/digital/api/collection/fapecft/id/504/download#page=38">UNM item 504, PDF p. 38</a>. The original is in the FAPECFT, Fondo &Aacute;lvaro Obreg&oacute;n; UNM provides the facsimile and names FAPECFT as the rights holder, with the digital surrogates under CC BY-NC-ND 4.0 (<a href="https://econtent.unm.edu/digital/api/singleitem/collection/fapecft/id/504">UNM rights record</a>). That licence does not allow adaptations, so no crop of the scan is published here; the hero strip shows the transcribed letters and the figure in section 02 the letter-by-letter decipherment.</li>
+<li>Key, transcription, decryption, reading and translation: akmathes (Allen Matheson), issue #1885 and PR #1893 of this repository (head 93691b94c), 10&ndash;12 December 2026, made with Anthropic Claude and OpenAI ChatGPT/Codex under his direction. The split of PR #1893 into one folder per key and the reading review: an AI agent (Claude) for the maintainers, 17 December 2026.</li>
+</ul>
+<p class="muted">Transcription, key, reading, translation and replay scripts: <code translate="no">targets/garcia1916/</code> in the repository.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

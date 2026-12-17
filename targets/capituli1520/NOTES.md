@@ -4,6 +4,8 @@ Status: read. Key recovered from ciphertext-only (contributed), and confirmed by
 
 **The year in the folder name (1520) is an inference from the neighbours only.** The page has no date and no names in clear. Other sheets in this part of cart. 1598 are of the 1520s, and no. 11 is dated January 1529 (the contributor's note). That does not date this page; nothing in the text was used to date it, and `profile.json` keeps the year "unknown". The key sheet R5311 (below) names a *Cardinale de Valenza*, the *Papa* and a *Re de Ragona*, and is headed with the name Stephanus Taberna; if those point to the years of Stefano Taverna and a Cardinal of Valencia of the 1490s, the 1520 of the folder name is too late. That identification is not from the sources and was not checked here; the sheet itself is undated.
 
+- 17 Dec 2026 (maintainers' decision, round 12): the key sheet is headed "Stephanus Taberna". Stefano Taverna, a Milanese envoy around 1500, is a possible match, so a date in the 1490s is possible. **Not checked** (no source for Taverna's dates or missions was consulted). The folder name `capituli1520` and the profile year ("unknown") stay as they are; the page says "undated".
+
 **The reading comes from one AI-assisted reader** (the contributor, with Anthropic Claude, who made the sign list from the DECODE image). There is no blind second transcription. The heading, article 1 and row 2a were checked by eye on the image by the review of #2582.
 
 ## The document

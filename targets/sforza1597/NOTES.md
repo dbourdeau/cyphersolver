@@ -1,9 +1,9 @@
 # Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1597 (catalogue 1310; DECODE R5380-R5474)
 
-Status: in progress (the box: its other letters are decoded, not read, or unread). Read in part overall; the two letters of the write-up are read. **R5464 read** (17 Dec 2026, contributed, issue #2581, Jakub Frąckiewicz): read after matching with the key sheet Biblioteca Statale di Cremona, ms. Albertoni 97, f. 75r (Federico da Montefeltro's key of 10 June 1457, the key of `targets/montefeltro1458/`), 943 of 953 words unmarked (98.9 %), `r5464_f75r_reading.md`; it replaces the reading of 13 Dec 2026 (622 of 862 words, 72 %, key corrected by context by William L. L. Williams V on prabal-rje's and the project's keys, `r5464_reading.md`, kept as earlier partial work). **R5463 read** (16 Dec 2026, contributed, issue #2533; 241 of 251 words, 96.0 %; one AI-assisted reader; image not checked here). The two together: 1,184 of 1,204 cipher words (98.3 %). R5465 and family A show signals; the rest unread. Details at the end of this file.
+Status: read in part, open avenues (17 Dec 2026: the two letters of the write-up are read, 1,184 of 1,204 cipher words, 98.3 %; the box's other letters are decoded, not read, or unread, and stay open). **R5464 read** (17 Dec 2026, contributed, issue #2581, Jakub Frąckiewicz): read after matching with the key sheet Biblioteca Statale di Cremona, ms. Albertoni 97, f. 75r (Federico da Montefeltro's key of 10 June 1457, the key of `targets/montefeltro1458/`), 943 of 953 words unmarked (98.9 %), `r5464_f75r_reading.md`; it replaces the reading of 13 Dec 2026 (622 of 862 words, 72 %, key corrected by context by William L. L. Williams V on prabal-rje's and the project's keys, `r5464_reading.md`, kept as earlier partial work). **R5463 read** (16 Dec 2026, contributed, issue #2533; 241 of 251 words, 96.0 %; one AI-assisted reader; image not checked here). The two together: 1,184 of 1,204 cipher words (98.3 %). R5465 and family A show signals; the rest unread. Details at the end of this file.
 
 ## Fetched (6 Nov 2026, via the DECODE cookie, `fetch_all.py`)
-All 174 cart. 1597 records: 115 key sheets (record_type 2, R5301-R5414, R5469-R5471, nos. 1-114, 169-171) and 59 ciphertext
+All 174 cart. 1597 records: 115 key sheets (record_type 2, R5301-R5414 less R5380 and R5391, R5469-R5471; nos. 1-114 less 80 and 91, 169-171) and 59 ciphertext
 records (record_type 1, R5380, R5391, R5415-R5468, R5472-R5474). PDFs in `pdf/`, page renders in `png/`, contact sheets in
 `sheets/` (all git-ignored: DECODE images are not ours to republish). Record pages in `rec/`.
 
@@ -385,12 +385,13 @@ His files, unchanged (MIT): `outside_KubaFracek_2026-12-17/r5464/` (commit 47801
 - the 10 marked places (*[l<h]a*, *h[a<l]rà* and eight supplied letters; *[r]eferire* under a hole) - blocker: illegible; the clerk's slips and a hole, the cipher has no other sign there
 - sign list by one AI-assisted reader who knew the earlier text (four rows corrected and re-checked by him) - blocker: workable; a blind second transcription of a sample of rows on the DECODE image
 - the box's other letters (R5415, R5416, R5419, R5421, R5432, R5439, R5445, R5453, R5456 decoded, not read; the rest unread) - blocker: workable; each key family is owed its own entry and reading
+- the printed volumes not opened (*Dispacci sforzeschi da Napoli* II, ed. Senatore, 4 July 1458 - 30 Dec 1459; Cerioni 1970; Federico's published letters): an edition or calendar of R5464, or a dispatch that dates it - blocker: needs-physical-access; not online in full (web search of 17 Dec 2026 found none of them)
 
 ## Escalation (R5464)
 - [x] known-keys: the key sheet Albertoni 97 f. 75r matched (issue #2581); the 115 key sheets of this box were viewed on 6 Nov 2026 and none matched.
 - [x] siblings: R5465 (catalogue 2411) and the letters of catalogue 2633 are in the same key (`targets/montefeltro1458/`).
 - [n/a] clear-pages: no clear copy of R5464 is known; the clear leaves of the box are other letters.
-- [ ] print: Cerioni (1970), the *Dispacci sforzeschi da Napoli*, Federico's published letters and the rest of the Carteggio not checked (the contributor's caveat).
+- [x] print: web search, 17 Dec 2026 (round 12 review), for an edition of the letter (Federico, Pierofelice/Piero Felici, the King of Sicily's league, Sforza, 1458-60): no edition or decipherment of R5464 found. The volumes most likely to hold the letter or its context were identified but not opened: *Dispacci sforzeschi da Napoli* II (4 July 1458 - 30 Dec 1459, ed. F. Senatore), Cerioni, *La diplomazia sforzesca* (1970), Federico's published letters. Lasry GL.htm and Tomokiyo not checked for this letter. Kept as a gap (needs-physical-access).
 - [n/a] key-rebuild: the key is the period sheet, not a rebuild.
 - [x] retry: every sign has a value; the old holes were retried with the sheet (all 238 filled).
 - image access: DECODE full-image permission requested (William L. L. Williams V, 13 Dec 2026); ASMi high-resolution request drafted (`asmi_request_draft.md`), not sent.

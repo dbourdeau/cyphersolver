@@ -1,20 +1,22 @@
 # Catalogue 8567: decode (state: decoded, not read)
 
-Marks: plain = sure (PR #1873 strict table, the key tested in T1, or fixed by the docket of item 274); {x} = probable (a value of
-the wider K0plus table outside the strict one, or the signature 祥); ‹code› = unresolved. One code = one character, counted as one word.
-Key: `key_k0plus.tsv` only. The 29-value extension that FAILED test T2 (see NOTES.md) is not used anywhere in these files.
+Marks: plain = sure (grade C in `key.tsv`: a parallel clear text, the docket of 8572, Sa Yintu 2199, the Paris 7157
+quotation, or the PR #1873 strict table); {x} = probable (grade P in `key.tsv`); [x] = proposed value (`proposals.tsv`: Yao
+#2182 or a context value of issue #2596), shown, not read; ‹code› = no value. One code = one character, counted as one word.
+Key of 17 Dec 2026 (`key.tsv`); decryption: `decryption-8567.txt`. The decode of 14 Dec 2026 (key_k0plus.tsv) is in the git history.
+The 29-value extension that FAILED test T2 (see NOTES.md) is not used.
 
-{祥}‹0379›日銷‹0523›{回}‹0794›請{代}{奏}{餘}‹0318›陳‹1499›‹0446›
+祥[今]日銷[假]回和請{代}{奏}{餘}‹0318›陳祥[佳]
 
-No sentence can be built: holes between almost every pair of characters. Fragments only: 請{代}{奏} "please [memorialise] on
-[our] behalf" (a common phrase); 日銷 "day … cancel(?)". The signature {祥} stands first, not last: the reading order of the form may
-be wrong, or the code is not 祥 here.
+Fragments: 祥[今]日銷[假]回和 "Xiang [today] ended [his leave] and returned to Holland"; 請{代}{奏} "please memorialise on [my] behalf".
 
 Docket: item 91 of vol. 2 (PDF page 14 of vol. 2 part 04), 爲銷假回荷乞代奏事, received 光緒三十三年四月初十日 (May 1907). Summary on the docket:
 銷假回和乞代奏由 "[asks the Ministry] to memorialise on his behalf that he has ended his leave and returned to Holland".
-The decode 日銷‹0523›{回}‹0794›請{代}{奏} has the same shape (銷 … 回 … 代奏); ‹0523› and ‹0794› would be 假 and 和. This alignment was made after decoding and is not counted: the codes it would fix keep their marks above. Code ‹0794› occurs
-7 times (8567, 8569, 8570 four times, 8571); 和 would fit the places in 8567, 8569 and 8570 (和會, 和政府, 和‹›國), untested.
+With the key of 17 Dec 2026 the decode follows the docket: 日銷[假]回和請{代}{奏} (和 is now sure, from parallel V2-120). The
+signature 祥 stands first (group 1 is 44990) and again before the day code ([佳], 9th). ‹0318› before 陳 is one figure from 續 5318 (strict table), but the Hong key here is rebuilt, not the period book,
+so the one-digit rule of README Conventions does not apply: it stays a hole. Group 11 82149 → 82449 (17 Dec 2026, checked on
+the image: NOTES.md, Transcription doubts).
 
-Count: 15 characters; 4 sure, 5 probable, 0 restored, 6 unresolved. Given a value 9/15 (60%); sure 4/15 (27%).
-Holes (unresolved + probable) 11/15. Under the read bar (95 % of words read as sense) and under "read in part" (coherent sentences):
-neither. Shown so that others can improve the transcription or the key.
+Count: 15 characters; 8 sure, 3 probable, 3 proposed, 1 without a value. Sure 8/15 (53.3 %); holes 7.
+Holes in most sentences: decoded, not read (under 60 %, or the sentences hold only with the proposed values). Not counted in the
+target's extent. Shown so that others can improve the transcription or the key.

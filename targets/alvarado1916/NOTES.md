@@ -1,6 +1,6 @@
 # Salvador Alvarado and Álvaro Obregón, May 1916: three telegrams in the Marte key (catalogue 5652, 5661, 5761)
 
-Status: in progress (split from PR #1893 on 17 Dec 2026; read in part, 86 of 132 cipher words, 65.2%, 25 of the words estimated; write-up and claims review not yet done)
+Status: in progress (split from PR #1893 on 17 Dec 2026; read in part, 86 of 132 cipher words, 65.2%, 25 of the words estimated). Not written up: the escalation of 17 Dec 2026 (round 12) found workable gaps, so the target does not meet "read in part" with every gap blocked, and at 65% it is under the open-avenues tier (see Escalation).
 
 The key, transcriptions, decryptions, readings and translations are akmathes's (Allen Matheson), from PR #1893
 (`targets/fapecft1916_more/`, head 93691b94c, 13 Dec 2026), issue #1885. This folder holds the three telegrams of that
@@ -74,7 +74,7 @@ scans were not reopened in this integration.
 - 5652: seven repaired words (*conocimi[e]nto*, *[Guatemala]*, *Com[a]n[d]ante*, *mi[l]itar*, *Tapac[h]ula*, *p[a]ra*, *Suchi[a]te*) - blocker: needs-physical-access; slip with no parallel in this copy: the received sheet gives another figure; the clear relay 5783 confirms the words but not the figures, and no second copy of 5652 is among the scans.
 - 5652: the penultimate group `15` - blocker: illegible; uncertain second figure on the only copy.
 - 5661: the surname *Pine[...]* (decoded `pineibo`) - blocker: needs-physical-access; slip or damaged figures with no parallel; the related 5651 names a Pinero in a different report and does not settle it.
-- 5661: the stretches of ff. 38–39 that do not decode to sense (estimated 25 words) and 12 repaired words - blocker: needs-physical-access; the keyword phase is lost there on the only copy and the candidate resets were chosen on the text; only an intact sending copy, a contemporary decipherment or another transmission could fix the alignment.
+- 5661: the stretches of ff. 38–39 that do not decode to sense (estimated 25 words) and 12 repaired words - blocker: workable; a group-by-group phase search (17 Dec 2026, `phase_search.py`, below) gives sense in most of them; the reading, the replay resets and the counts have still to be redone from it, and the El Colegio de México copy (Escalation) compared.
 - 5661: the unread `??` on f. 38 - blocker: illegible.
 - 5761: *[a]contecimientos* (the first figure falls before the visible start) and *fo[r]ma* - blocker: needs-physical-access; slip with no parallel; no duplicate among the scans.
 
@@ -84,8 +84,33 @@ scans were not reopened in this integration.
 - [x] clear-pages - the clear frames of all three forms were read; no decipherment of the time is written on them.
 - [x] known-keys - the key's name is on 5761 (*Clave Marte*) and the keyword reads all three telegrams; an ordinary homophonic fit had failed on them first (akmathes). The four-row tables of PRs #1857, #1861 and #1883 were not tried on these figures: the period-five recurrence does not fit a one-table substitution.
 - [x] print - FRUS 1916 and the Cyphersolver submissions were searched by akmathes; the full Fabela and Narváez (2019) editions have not been seen.
-- [x] key-rebuild - the whole key (keyword and alphabet) is known; only 5661's phase on ff. 38–39 is open, and it cannot be fixed without selecting on the target words (see gaps).
+- [x] key-rebuild - the whole key (keyword and alphabet) is known; only 5661's phase on ff. 38–39 is open, and it cannot be fixed without selecting on the target words (see gaps). Superseded on 17 Dec 2026: a group-by-group phase search gives sense in most of it (below).
 - [x] retry - every group was replayed under the key, with and without the resets of 5661 (decryption_5661_continuous.txt).
+
+Escalation re-run on 17 Dec 2026 (round 12 of the review), before a write-up. It turned up three workable avenues, so
+the target stays in progress:
+
+- [ ] key-rebuild (phase) - `phase_search.py` searches the keyword phase group by group (beam of 3,000, Spanish
+  five-gram model `es-modern` without spaces, a penalty for each phase change; output in `phase_search_5661.txt`,
+  the same at penalties 10 and 25 on the lines below). The resets of `replay.py` change phase only at the start of a
+  row; the search finds the changes inside rows, where a group was dropped or doubled. With them, rows that the
+  reading leaves as `[...]` give sense (proposed, not yet in the reading, which is akmathes's):
+  - f. 38, rows 9–11: *y los cuales han [s]ido [r]ecogidos y trasladados por fuerzas refer[i]das al otro lado*
+    (phase changes after *han* and after *traslada*; `s` missing, `lecogi` for *recogi*);
+  - f. 39, rows 1–4: *por reciente organización gru[p]o villista o f[e]licista en …* and *… [que] situación difícil en
+    la frontera* (phase changes at `68`, the second group of f. 39, and inside rows 3–4).
+  Still without sense: f. 38 rows 2–3 after *guatemalte[c]o* (about 20 groups before *[Han] asumido*), f. 38 row 12
+  (`34 22 35 10 ?? 14 13`) and f. 39 row 3, groups 8–11. The search scores the text it chooses, so each proposed phase
+  change has to be checked against the figures on the scan before the reading is changed. Next step: adopt the phase
+  changes in `replay.py` (`MARTE_RESETS` cannot express a change inside a row), redo `reading_5661.md`, the counts and
+  the profile, with akmathes's agreement since the reading is his.
+- [ ] siblings (second copy) - catalogue entry 5661 links an El Colegio de México copy of the same telegrams
+  (<https://repositorio.colmex.mx/downloads/tq57nt46m?locale=es#page=37>, pp. 37–39). Not opened in this session (a
+  16 MB PDF; the download was not authorised here). If it is a separate transmission, it settles whether the phase
+  slips and the repaired letters are on the received sheet or in the transcription.
+- [ ] siblings (Obregón's other draft) - the vetting of catalogue entry 5761 records a second signed draft of 8 May
+  to Alvarado in Clave Marte about his cipher of the 5th, on f. 4 (opening `37 14 12 11 11 25`). It is in none of the
+  readings here and has not been transcribed or tried under the key.
 
 ## Prior work
 
