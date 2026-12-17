@@ -4,7 +4,9 @@ Status: read in part
 
 The writer asks whether Fritz is coming over and adds that there is skating again. The card shows Dortmund’s Betenstraße. It gives no secure skating venue or time. The strict count is 41 of 62 cipher words, with 21 holes.
 
-**Read with known key.** [offgramercy](https://crackciphers.com/problem/134/solution/1) published the alphabet and fragments. [Eugen Antal](https://ai.hcportal.eu/register/docs/HCPortal_FritzSalmen_16_report.pdf) read the opening through R10 and parts of the lower column. This reading fills out R11–17, the foot and the left and top margins.
+**Read with known key.** On 28 January 2020 [Gerry](https://scienceblogs.de/klausis-krypto-kolumne/2020/01/28/two-encrypted-postcards-from-1900/#comment-1617633) read 6 17 9 19 25 as *Fritz* and noted that I and J share a number. On 11 February [Lisa](https://scienceblogs.de/klausis-krypto-kolumne/2020/01/28/two-encrypted-postcards-from-1900/#comment-1627481) used the same alphabet to read both Salmen cards from 1900.
+
+For the 8 February 1901 card, [offgramercy](https://crackciphers.com/problem/134/solution/1) printed the known alphabet and gave fragments. [Eugen Antal](https://ai.hcportal.eu/register/docs/HCPortal_FritzSalmen_16_report.pdf) read the opening through R10 and parts of the lower column. Our reading extends R11–17 and adds the foot and the skating note in the left and top margins.
 
 In R11 the visible endings are 745 and 38. *Würde mich* gives 22 20∗ 17 4 5 and 12 9 3 8. Antal’s *wünsche mir* would give 22 20∗ 13 18 3 8 5 and 12 9 17. Both endings favor the correction, as does *sehr freuen* in R12. The interior strokes remain weak.
 
@@ -41,11 +43,11 @@ Run `python replay.py` in this folder to check the literal output, validation pa
 
 - [x] siblings - Compared the published Salmen series, including Antal’s reports for 930, 1084 and 1087–89. None gives a parallel copy of this note.
 - [n/a] clear-pages - The address and view identify the card. Neither gives a clear copy.
-- [x] known-keys - Applied the shared alphabet published by offgramercy and compared Antal’s report through its final page.
+- [x] known-keys - Applied the shared alphabet as printed by offgramercy and compared Antal’s report through its final page.
 - [x] print - See PRIOR_ART.md for publications, catalogue sweeps and searches.
 - [n/a] key-rebuild - The known alphabet supplies the values. Ambiguity remains in the strokes and number boundaries.
 - [x] retry - Rechecked the endings under the watermark and the digits over the dark print. Compared alternative divisions and the longer railway spelling.
 
 ## AI disclosure
 
-OpenAI GPT-6.3 Astra transcribed the numbers and chose the word divisions with offgramercy’s alphabet and Eugen Antal’s partial reading in hand. Anthropic Claude Opus 5.5 saw that proposal before checking the lower column and margins on the image and reapplying the key. OpenAI Codex prepared the files and checked the readings against the scans. No person collated the signs for this submission. See [earlier readings and search limits](PRIOR_ART.md).
+OpenAI GPT-6.3 Astra transcribed the numbers and chose the word divisions with the alphabet as printed by offgramercy and Eugen Antal’s partial reading in hand. Anthropic Claude Opus 5.5 saw that proposal before checking the lower column and margins on the image and reapplying the key. OpenAI Codex prepared the files and checked the readings against the scans. No person collated the signs for this submission. See [earlier readings and search limits](PRIOR_ART.md).

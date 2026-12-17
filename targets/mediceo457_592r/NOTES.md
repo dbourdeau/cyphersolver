@@ -1,6 +1,6 @@
 # Informazione of 30 January 1556 (1557), ASF Mediceo del Principato 457, c. 592r (catalogue 2331)
 
-Status: read in part (15 Dec 2026). A working key of 139 types, found by shimakaze-maker (issue #2171, with Antigravity/Gemini, OpenAI Codex and ChatGPT) from the text of the two blocks; NOT an external key match. 155 of 171 words read as sense (90.6%, counted here), 114 of them on grade A signs only. Not on the site yet: write-up owed.
+Status: in progress (read in part, 15 Dec 2026; held back from write-up until the doubtful signs can be checked on the folio). A working key of 139 types, found by shimakaze-maker (issue #2171, with Antigravity/Gemini, OpenAI Codex and ChatGPT) from the text of the two blocks; NOT an external key match. 155 of 171 words read as sense (90.6%, counted here), 114 of them on grade A signs only. Not on the site yet: write-up owed.
 
 ## The document
 
@@ -46,6 +46,13 @@ Bernardo Navagero, dispatch no. 207, Rome, 9 January 1557, ed. Daniele Santarell
 - [x] print: Navagero (Santarelli ed.) for context; no printed reading of this letter found by the contributor or the review
 - [x] key-rebuild: the key was built from the text (this is the key)
 - [ ] retry: not done; waits on the second reading of the superscripts
+
+## Write-up session checks (15 Dec 2026)
+
+- ASF images not reachable: the PAD page for c. 592r (id 625000, ua 1016) timed out by curl and showed an error page in Chrome; no Wayback copy. No sign was compared with the scan, so the image check that the "Transcription doubts" rule asks for is still owed.
+- `python docs/_validate.py mediceo457_592r --write` (model it-cinquecento, pairs from `mk_validation.py`): pass. Reading -2.066 per letter; shuffled-text refits at best -2.198 (z 9.5, n = 6); random keys at best -2.721. The key was fitted to this text, so this speaks to chance and overfitting by the annealer, not to independent evidence for the key.
+- `replay.py` now also serves docs/_replay.py: 176 of 177 words exact, the one difference marked ([27^m]).
+- No write-up yet: with workable gaps a partial reading needs the open-avenues tier, which asks for evidence for the key from outside the text it reads. What is held (three cells read from a slide screenshot, which give no word on their own; the inventory summary, used as a crib; Navagero for context) was judged too thin. A second reading of the scan, a held-out text in the same cipher or the F. III key sheet would change that.
 
 ## Credit
 

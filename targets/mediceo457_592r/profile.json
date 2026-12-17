@@ -136,9 +136,10 @@
    ],
    "what": "replay.py: all 399 groups have a value; grades A 329, B 52, C 12, open 6 and 40 proposed nulls as reported; the key's output lines up with the Italian letter for letter (795 letters). Word count by the review: 155 of 171 words (0.906); 114 on A signs only. Scan not opened.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-15", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 393 tokens, 135 types, it-cinquecento order 4: reading -2.066 per letter; random keys -2.884 (z 12.9); key annealed onto shuffled ciphertext best -2.198 (mean -2.223, z 9.5); annealer on the real text -2.215. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-15", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 393, "types": 135, "tokens_per_type": 2.91, "score": -2.066, "nulls": {"random keys": {"n": 200, "mean": -2.884, "sd": 0.063, "max": -2.721, "z": 12.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.223, "sd": 0.017, "max": -2.198, "z": 9.5, "p": 0.1429}}, "power": -2.215, "verdict": "pass", "notes": "claimed per-occurrence score -2.066; polyphony 0.0; 6 unread tokens left out; annealer on the real text from random keys reached -2.215"}, 
   "class": "read in part",
   "key": "partial",
   "method": "key recovered from ciphertext-only",
@@ -147,9 +148,7 @@
    "transcription",
    "key recovered"
   ],
-  "verification": [
-   "key confirms"
-  ],
+  "verification": ["key confirms", "statistical test"],
   "provenance": "contributed",
   "fraction_read": 0.906,
   "fraction_read_method": "measured",

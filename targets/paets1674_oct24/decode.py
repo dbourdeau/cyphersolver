@@ -35,6 +35,16 @@ def load_key(path: Path):
     return indicators, alphabets, nomenclator
 
 
+def corrected_groups(run_id, cipher):
+    # Only this passage uses the old copy's 70 and 100–109 for 78 and 80–89.
+    # Elsewhere a genuine 100 in E means z.
+    if not "25R-06" <= run_id <= "25R-14":
+        return cipher
+    if run_id == "25R-06":
+        cipher = re.sub(r"^1(?=\.)", "4", cipher)
+    return re.sub(r"\b(70|10[0-9])\b", lambda m: "78" if m[0] == "70" else str(int(m[0]) - 20), cipher)
+
+
 def decode_run(cipher_str: str, active: str, indicators, alphabets, nomenclator):
     words_out = []
     tokens = []
@@ -71,7 +81,7 @@ def main():
     active = "A"
     out_lines = [
         "# Mechanical decryption of transcription_1674-10-24.txt via key.tsv",
-        "# Indicators: <6>=10-32 forward (A), <3>=10-32 shifted (B), <5>=33-55 forward (C), <1>=70,100-109,90-99 (F).",
+        "# Indicators: <6>=10-32 forward (A), <3>=10-32 shifted (B), <5>=33-55 forward (C), <4>=78-100 (E, 25R-06 to 25R-14, after correcting the original copy).",
         "# Contemporarily glossed nomenclator codes appear in {braces}; unglossed 3-digit codes in [brackets].",
         "",
     ]
@@ -82,7 +92,7 @@ def main():
         if not line or line.startswith("#"):
             continue
         run_id, ctx, cipher = [p.strip() for p in line.split("|", 2)]
-        dec, active, toks = decode_run(cipher, active, indicators, alphabets, nomenclator)
+        dec, active, toks = decode_run(corrected_groups(run_id, cipher), active, indicators, alphabets, nomenclator)
         all_tokens.extend(toks)
         run_count += 1
         out_lines.append(f"{run_id:<6} | {ctx:<45} | {dec}")

@@ -49,6 +49,7 @@ then reads every group of both notices.
 
 - Key replay: reproduces, no difference (`replay.tsv`).
 - `docs/_validate.py`: 94 letters, fr-modern, reading -2.213 per letter, random keys -6.551 (z 5.7); verdict pass.
+- Independent check (issue 2430, 15 Dec 2026): minimumnz, with Gemini 4 Neon (Medium) as an AI tool, made a blind transcription of the printed notices from Gallica f4 and decoded it with `key.tsv`: 100% letter agreement; its counts (17 cipher words (8 + 9), 94 letters (43 + 51)) match the repo. `python docs/_replay.py lematin1897jules` run here: 45 words, 45 exact (100%), none marked, "reproduces". Both keys are trivial, so the value of the check is the transcription and the reading; the profile's `reading_review` is not changed (no grade was given). No person checked the scans; the facsimile was not opened here.
 
 ## Transcription doubts
 
