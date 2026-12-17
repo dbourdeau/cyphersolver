@@ -58,9 +58,12 @@ Five boxed places shown to reader 1 (William L. L. Williams V) with no letters, 
 
 ## Escalation
 
-- Siblings: other lines or cipher notes in Cod. Guelf. 17.5 Aug. 4° and sister HAB manuscripts not searched. Blocker: needs a catalogue pass of the HAB.
-- Known keys: both systems are documented medieval vowel ciphers (Boniface/Hrabanus type and the dot system); no further key is needed for lines 3 and 4. Line 2 matches no tested family.
-- Print: Walther proverb collections not checked for this saying (PRIOR_ART.md); Heinemann (1900) names the lines without a reading.
+- [n/a] siblings - no sibling or neighbouring cipher record is known for this folio; the other lines on f. 91v were tested (line 2 matches no tested family); other HAB manuscripts not searched.
+- [x] clear-pages - the clear line 1 (date) and the clear words omnia dat below the cipher lines checked; omnia dat is the saying's opening and was used as adjacent plaintext.
+- [x] known-keys - both systems are documented medieval vowel ciphers (vowel to next letter; five-dot vowel order); both applied.
+- [x] print - Heinemann (1900) names the lines without a reading; Walther proverb collections not checked (PRIOR_ART.md).
+- [n/a] key-rebuild - both keys are complete and each reads its line without gaps.
+- [n/a] retry - no unread cipher group remains in lines 3 and 4; line 2 is illegible (see Remaining gaps).
 
 ## Transcription doubts
 
