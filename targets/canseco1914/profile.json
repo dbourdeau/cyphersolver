@@ -1,0 +1,204 @@
+{
+ "target": "canseco1914",
+ "schema_version": 1,
+ "title": "Seven ciphered telegrams of October-November 1914 to and from the Governor of Oaxaca, in two keys: the Oaxaca governor's syllabary and the 'Clave uno circular' (CEHM-Carso Fondo CCCLXXX)",
+ "documents": [
+  {
+   "id": "system1",
+   "read": "read",
+   "shelfmark": "Centro de Estudios de Historia de México (CEHM-Carso), Fondo CCCLXXX, CCCLXXX.1.30, CCCLXXX.1.31, CCCLXXX.1.32, CCCLXXX.1.39",
+   "date": "1914",
+   "year": 1914,
+   "country": "Mexico",
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Interlinear pencil glosses of the time over the cipher groups; a clear copy on 1.39 p. 2."
+   },
+   "length": {
+    "tokens": 770,
+    "unit": "code groups",
+    "measured": true,
+    "file": "agp1p7_ccclxxx/scripts/verify_ccclxxx.py"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CCCLXXX/1/ (one folder per item, sources.tsv)",
+    "notes": "Transcribed by agp1p7 (PR #2610, with an AI model); CEHM 1.74 p.1 checked by the maintainers' review (round 16)."
+   }
+  },
+  {
+   "id": "system2",
+   "read": "read",
+   "shelfmark": "Centro de Estudios de Historia de México (CEHM-Carso), Fondo CCCLXXX, CCCLXXX.1.48, CCCLXXX.1.71, CCCLXXX.1.74",
+   "date": "1914",
+   "year": 1914,
+   "country": "Mexico",
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Interlinear pencil glosses of the time; clear copies on 1.48 p. 2 and 1.71 p. 1."
+   },
+   "length": {
+    "tokens": 124,
+    "unit": "code groups",
+    "measured": true,
+    "file": "agp1p7_ccclxxx/scripts/verify_ccclxxx.py"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CCCLXXX/1/ (one folder per item, sources.tsv)",
+    "notes": "Transcribed by agp1p7 (PR #2610, with an AI model); CEHM 1.74 p.1 checked by the maintainers' review (round 16)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic"
+  ],
+  "summary": "Two numeric tables of single letters and syllables: the Oaxaca governor's syllabary (groups 1-973, 194 distinct in the texts) and the Clave uno circular (groups 10-255, 37 distinct). Tables rebuilt from the glosses (oaxaca_syllabary_key.tsv, clave_uno_circular_key.tsv).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 231,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "before attempt",
+   "used": true,
+   "where": "Pencil glosses of the time over the cipher groups and clear copies (1.39 p. 2, 1.48 p. 2, 1.71 p. 1) on the CEHM scans."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "agp1p7 (Feng-Yi (Hamilton) Wang) transcribed the telegrams and their glosses and rebuilt both tables, with an AI model.",
+  "models": [
+   "unknown (the contributor's AI model is not named in PR #2610)",
+   "Anthropic Claude Opus 5.5 (maintainers' review)"
+  ],
+  "first_date": "2026-12-18",
+  "last_date": "2026-12-18"
+ },
+ "solution": [
+  {
+   "date": "2026-12-18",
+   "kind": "transcription",
+   "what": "PR #2610 (agp1p7): seven ciphered telegrams and one clear telegram of Fondo CCCLXXX transcribed with their pencil glosses.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "key from source",
+   "what": "Two tables rebuilt from the glosses and clear copies: 194 groups of the syllabary, 37 of the Clave uno circular; 892 of 894 tokens carry a gloss.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "verification",
+   "what": "Review round 16: verify_ccclxxx.py reproduces System 1 770/770 unambiguous, System 2 115/124 (9 ambiguous: 24 i/c, 33 r/e); CEHM 1.74 p.1 glosses checked (trajo, 50 = m); the 1.74 reading line corrected to follow 50 = m.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "method": "read from existing decipherment",
+  "key": "recovered",
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "contribution": [
+   "transcription"
+  ],
+  "provenance": "contributed",
+  "texts": [
+   {
+    "doc": "system1",
+    "label": "CCCLXXX.1.30-1.39 · Oaxaca governor's syllabary",
+    "state": "read",
+    "language": "es",
+    "transcription": [
+     "agp1p7_ccclxxx/texts/1.30_transcription.txt",
+     "agp1p7_ccclxxx/texts/1.31_transcription.txt",
+     "agp1p7_ccclxxx/texts/1.32_transcription.txt",
+     "agp1p7_ccclxxx/texts/1.39_transcription.txt"
+    ],
+    "decryption": [
+     "agp1p7_ccclxxx/texts/1.30_decryption.txt",
+     "agp1p7_ccclxxx/texts/1.31_decryption.txt",
+     "agp1p7_ccclxxx/texts/1.32_decryption.txt",
+     "agp1p7_ccclxxx/texts/1.39_decryption.txt"
+    ],
+    "translation": "agp1p7_ccclxxx/reading_es_en.md",
+    "reading_review": {
+     "grade": "B",
+     "by": "dbourdeau (review round 16, model-assisted)",
+     "date": "2026-12-18",
+     "note": "Contemporary pencil glosses checked on CEHM 1.74 p.1; replay reproduces; reading follows glosses; 1.74 has 24 faint and 33 double-valued."
+    },
+    "summary": "Acting governor Miguel Martínez and A. J. Machuca in Oaxaca to Governor Francisco Canseco in Mexico City, 2-3 October 1914, on the state's affairs."
+   },
+   {
+    "doc": "system2",
+    "label": "CCCLXXX.1.48, 1.71, 1.74 · Clave uno circular",
+    "state": "read",
+    "language": "es",
+    "transcription": [
+     "agp1p7_ccclxxx/texts/1.48_transcription.txt",
+     "agp1p7_ccclxxx/texts/1.71_transcription.txt",
+     "agp1p7_ccclxxx/texts/1.74_transcription.txt"
+    ],
+    "decryption": [
+     "agp1p7_ccclxxx/texts/1.48_decryption.txt",
+     "agp1p7_ccclxxx/texts/1.71_decryption.txt",
+     "agp1p7_ccclxxx/texts/1.74_decryption.txt"
+    ],
+    "translation": "agp1p7_ccclxxx/reading_es_en.md",
+    "reading_review": {
+     "grade": "B",
+     "by": "dbourdeau (review round 16, model-assisted)",
+     "date": "2026-12-18",
+     "note": "Contemporary pencil glosses checked on CEHM 1.74 p.1; replay reproduces; reading follows glosses; 1.74 has 24 faint and 33 double-valued."
+    },
+    "summary": "Three Jefes Políticos (Cuicatlán, San Carlos, Silacayoapam) to the Governor of Oaxaca, October-November 1914."
+   }
+  ],
+  "key_file": [
+   "agp1p7_ccclxxx/oaxaca_syllabary_key.tsv",
+   "agp1p7_ccclxxx/clave_uno_circular_key.tsv"
+  ],
+  "credits": [
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "note": "Feng-Yi (Hamilton) Wang: transcribed the seven ciphered telegrams and their pencil glosses, rebuilt both tables from the glosses and clear copies, and wrote the reading and translation, with an AI model",
+    "date": "2026-12-18",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2610"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "pencil glosses of 1914 over the cipher groups, and the clear copies on 1.39 p. 2, 1.48 p. 2 and 1.71 p. 1"
+   }
+  ]
+ }
+}
