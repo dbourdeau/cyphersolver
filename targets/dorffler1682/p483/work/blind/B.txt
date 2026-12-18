@@ -1,0 +1,184 @@
+# Reader B. Digits only, as the ink has them; no key, no decoding, interlinear hand ignored for digit choices.
+# How I worked: pass 1 from my own 2.5x tiles of page.png (three overlapping columns, nine bands); pass 2 from
+#   per-row stacks at 3.3x cut with different edges; the two passes were compared and every disagreement or doubtful
+#   group was looked at again in 6x to 14x plain-resize crops (crops/z*.png, y*.png, d_*.png, c_*.png).
+#   Line starts were checked on left-edge crops (crops/L0..L8.png, page x 60-560; leftedge_2x.png measured identical to an enlargement of page.png),
+#   line ends on tiles of rightedge_2x.png (crops/RE0..RE7.png). The supplied 2x images are plain enlargements of
+#   page.png, so they add no detail. Plain resizing only (LANCZOS/BICUBIC); nothing sharpened or thresholded.
+# Digit forms of the main hand:
+#   8 is usually OPEN: a cup or small loop whose right end curls up to the upper right (like a Greek upsilon/delta/sigma),
+#     often running straight into the next digit (87 looks like "u7"). A closed two-loop 8 occurs a few times
+#     (R02 78, R03 98 and 38, R15 84, R28 78).
+#   0 is a closed oval with no tail. 0 against open 8 is decided by the tail only.
+#   5 mostly has no flag and looks like a small "s" (145 = "14s").
+#   7 has a wavy or hooked top bar, sometimes a round hook and a small cross tick on the stem; the stem is straight.
+#   3 has two bowls, sometimes a flat top; told from 7 by the lower bowl.
+#   9 is a loop with a long thick descender slanting down to the left. 6 is a "b": stem/ascender on the left, bowl
+#     at the lower right, often with an ink blob inside the bowl.
+#   4 is closed at the top like a small "A" with a crossbar (R27 42, R30 43) or open like "u" with a stem.
+#   2 has a round hook and a base stroke to the right (sometimes "z"-like). 1 is a plain slanted stem.
+#   "92" and "192" are several times written with a small raised 2.
+# Conventions in the rows: every group is closed with a dot here, also where the ink has none (missing dots are
+#   listed in the notes). Counting rule for the counts at the end: a slashed group counts as one group, a "?" would
+#   count as one group, a [struck ...] entry is NOT counted, words in {braces} are not counted.
+# No margin groups found (no M rows). Digits visible left of the fold belong to the facing page.
+
+R01 | {Diese tage, hatt man stark geredet daß} 149.156.107.34.131.61.33.16.92.
+R02 | 298.311.145.27.42.122.35.60.39.24.32.177.78/18.54.146.58.77.66.124.28.143.44.
+R03 | 124.36.589/59.98.146.209.204.165.34.27.177.154.196.33.17.121.54.127.38.156.317.
+R04 | 131.25.92.29.133.21.223.156.49.22.54.150.157.101.28.17.131.87.28.49.28.33.133.
+R05 | 88.122.28.101.33.127.28.215.209.107.38.28.167.166.76.93.54.145.15.123.28.87.54.
+R06 | 154.49.22.53.231.18.101.80.28.47.150.157.122.177.33.131.21.87.102.21.34.215.
+R07 | 76.162.159.14.16.133.35.49.131.34.67.114.27.107.54.222.157.109.87.159.82.35.
+R08 | 29.123.132.28.158.94.82.33.101.33.[struck ?].27.28.204.14.26.18.231.33.133.27.108.21.
+R09 | 209.112.22.107.54.156.317.222.77. {nothwendig durch ein} 14.26.87.107.38.
+R10 | 112.33.157.14.77.25.74.28.35.55.73.122.28.215.231.18/108.28.122.177.33.131.21.
+R11 | 73/23.27.82.25.77.91.25.132.28.110.33.127.54. {diese antreprise nun} 122.157.
+R12 | 128.18.156.157.101.29.17.131.87.28.130.42.92.54.162.145.34.122.23.67.
+R13 | 28.220.115.34.145.87/67.129.32.87.54.179.154.156.317.162.159.127.33.109.34.
+R14 | 137.25/35.158.209.33.134.32.67.112.54.218.71.54.69.39.102.32.59.21.113.28.59.98.
+R15 | 33.231.18.27.121.34.22.145.84.25.87.159.23.60.22.124.113.126.208.33.231.
+R16 | 166/160.30.123.28.34.142.28.145.67.137.32.16.50.59.132.25.103.87.28.67.19.103.
+R17 | 33.127.28.127.38.28.222.77.129.165.239.18.54.159.14.26.93.18.128.87.108.
+R18 | 113.33.60.123.211.316.108.215.269.108/100.165.127.23.132.28.94.33.60.114.34.
+R19 | 93.21.145.127.38.28.154.67.129/126.21.132.27.298.311.28.220.33.231.18.116.58.34.
+R20 | 92.38.127.22.58.40.15.87.114.33.167.28.295/265.165.233.139.25.14.28.54.29.16.
+R21 | 22.159.139.38.139.157.211.119.127.54.215.128.121.18.44.28.223.149.156.260.
+R22 | 211.75.25.53.196.129.127.48.32.18.37.14.169/109.122.103.67.32.131.133.59.31.61.40.
+R23 | 27.35.23.54.78.16.131.18.75.118.78.112.215.156.204.33.41.91.34.65.107/101.23.59.
+R24 | 132.58.141.209.38.59.98.221.27.211.157.107.118/18.23.33.24.231.101.29.87.59.107.67.
+R25 | 28.209.33.56.129.16.92.28.225.17.33.231.44.128.23.132.91.51.132.28.87/81.59.
+R26 | 34.156.231.34.143.87.179.129.169.157.123.33.59.132.92.34.74.28.23.35.29.
+R27 | 42.133.27.218.159.114.32.107.87.21.123.19.82.28.215.192.231.18.27.87.25.17.
+R28 | 130.15.128.78.54.40.33.128.59.133.58.34.222.157.109.16.22.132.76.192.
+R29 | 165.204.19.122.61.28.77.106.42.92.28.215.192.156.165.95.25.20.159.101.28.
+R30 | 43.131.87.76.158.317.33.116.32.60.92.38.30.121.35.14.103.122.28.129.51.
+
+NOTES ON THE ROWS (group numbers count groups from the left, struck entry not counted)
+note R01: line opens with main-hand words, numbers start at mid-line. 107: the 7 has a wavy top and a tick above it. A comma-like stroke before 33.
+note R02: g13 78/18: a heavy grey-brown stroke of the interlinear hand comes down from the upper left exactly onto the top of the first digit and hides whether the stem has a 7-bar of its own; second digit is a closed 8. No dot seen between 146 and 58. After 60 a hooked stroke with a dot (interlinear ascender from the line below, not a digit).
+note R03: g3 589/59: smudged and crossed by a long interlinear descender. I see a small "s"-like first sign (5, less likely 3), a dark overlapped middle that looks like a small loop (open 8) or is only the crossing stroke, and a clear final 9. Two dots stand between 36 and this group. g11 177: the middle digit is crossed by an interlinear stroke. g15 17: a drip under the 1.
+note R04: no dot between 131 and 87.
+note R05: g2 122: last 2 thickened / gone over. No dot between 209 and 107.
+note R07: g4 14: a blot right of the 4 is the loop of an interlinear descender (g of the word above), not a digit. After 114 a raised loop is again an interlinear g-tail. No dots: 131|34, 114|27, 222|157, 109|87. g16 222: last 2 has a blotted loop. Double tick (") above 109. A ruled line runs under the whole row and an overline over its right half.
+note R08: marginal dash left of the row; ruled lines above and below. Between "33." and "27" stands a small X/Y-shaped sign with a blot at its foot: two crossing strokes, probably a struck or abandoned digit; I cannot say which digit, entered as [struck ?]. No dot between 101 and 33. The 2 of the following 27 is "v"-like.
+note R09: vertical bar after 77 before the words. No dot between 209 and 112. g7 317: first digit blotted at the foot. g12 87: open 8 with an extra loop.
+note R10: marginal dash left of the row. g16 18/108: the ink has four signs before the 28 with no dot anywhere: a 1; a narrow "c" open to the right; a tilted oval joined to it with a heavy upper right; and a small loop with a stem rising to the upper right. The last sign hangs at mid-height from a long interlinear descender and I take it for that descender's loop, not a digit (same kind of curl as after 114 in R07 and after 121 in R21). Signs two and three together are as wide as the looped open 8 of 87 in R07/R16 (cup plus loop), which gives 18; taken as two digits they give 0 and open 8, i.e. 108. If the hanging loop is a digit after all, there is one more 8 here.
+note R11: g1 73/23: first digit has a round hook, a straight stem and a small cross tick, no base stroke that I can see; a long interlinear loop crosses it. The same hook-and-tick form is the 7 of 137 in R14. g4 25: the 2 is crossed by a long interlinear diagonal. g10 110: double tick (") above. A bracket-like stroke ")" after 54 before the words. The interlinear word above 122.157 is written over / struck.
+note R12: g18 122: middle 2 crossed by an interlinear descender. No dot between 131 and 87.
+note R13: g1 28: underlined with a short stroke, and a long thin stroke leads into it from the upper right (interlinear descender, not a 1). No dot between 220 and 115. g6 87/67: a heavy double interlinear descender lies exactly where a 6 would have its ascender; what is left is a full-height cup with a curl at the upper right (open 8), but a 6 cannot be excluded.
+note R14: g1 137: a long thin loop of the interlinear hand makes the 1 look like an "A". g2 25/35: first digit has a round hook at the top and a small knot/loop at the foot from which a thin interlinear loop runs down; hook plus knot is a 2 with a looped foot, but the knot could be a very small lower bowl of a 3. No dot after the last group 98.
+note R15: g1 33 has a long interlinear loop before it. g7 22 and g15 22: first 2 crossed. A small dash under the 0 of 60.
+note R16: g1 166/160: third digit is a closed oval with a blob at its top right; it is followed by a comma, not a dot. g2 30: a long thin brown stroke leaves the foot of the 0 down to the left; it runs straight on into the long s of the interlinear word below and is much thinner than the descender of a 9, so 0. g6 142: a long interlinear descender runs past the 2 and can make it look like a 9; base stroke of the 2 is visible. g14 59: the first digit is crossed by two interlinear strokes; read 5 from what shows. g15 132: the 2 has a long base sweeping right, partly under interlinear ink. g18 87: two interlinear loops (one descending from above, one rising from the line below) surround the 8 and can be mistaken for a 1 or 0 before it; I read a thick cup with a curled right end plus 7. g22 103: first digit under a heavy interlinear blot. An overline above 145.67.137. No dot after the last group.
+note R17: g2 127: after 1, 2 and a 7 (blob-hooked top) stands a FOURTH sign: a thick dark stem, taller than the digits, with a small tick near its foot. Its top is covered by the last letter (two minims) of the interlinear word directly above, so I cannot see whether it has a bar of its own. The stem is as dark as the digits. I have entered 127 and left the stem out as interlinear/stray, but the ink may well hold four digits (1,2,7 and 1 or 7) with a lost dot, i.e. two groups such as 12|77, 12|71 or 127|7; that would make this row 22 groups. A tick (') above the 2 of the following 28. g7 222: third 2 crossed. g8 77: second 7 blotted.
+note R18: g7 108: 0 is a closed oval, 8 is an oval with a rising curled tail. g5 211: a large "("-shaped stroke encloses the last 1; its thick upper part stands where the middle 1 should be. g6 316: the top of the 6 runs into an interlinear loop and a thin tail hangs below it. No dots: 316|108, 94|33, 114|34. g10 108/100: third sign is an oval followed by a detached stroke that falls to the right; I take it for the tail of an open 8. Double ticks (") above 94 and above 114.
+note R19: heavy dash/blot in the margin before 93. g9 129/126: the loop sits low and a stem rises from its left into interlinear ink (6), but a detached stroke leaves the foot of the loop down to the left (9). g16 220: middle 2 crossed by an interlinear descender.
+note R20: g1 92: a heavy interlinear stroke lies across the top of the 9. g4 22: first 2 crossed. g13 295/265: middle digit has a stem on the left with an arch to the right ("h/b" shape) and a long stroke running down-left from it into the interlinear line below. g21 29: a heavy interlinear stroke lies over the top of the group.
+note R21: marginal dash left of the row. g5 139: the 1 lies under an interlinear descender and has a small hook at the upper left. No dot between 215 and 128. After 121 a raised curl is the tail of the interlinear word above.
+note R22: g8 48: open 8. g13 169/109: middle digit is an oval with a blob at the top right; interlinear ink sits where an ascender would be.
+note R23: an "f"-like interlinear stroke stands before the first group 27. g14 156: the 1 is blotted, the 6 is a large spiral with a dot inside. g21 107/101: last digit has a short wavy bar reaching back over the 0. No dot after the last group 59.
+note R24: g22 107 and g23 67: both end in a 7 with a wavy bar and a straight stem (no lower bowl, so not 3). A dash comes in from the margin to the foot of the first 1. g13 118/18: a heavy "L"-shaped interlinear stroke stands directly before it; I see two short stems and an open 8, the first stem may belong to the L. No dots: 107|118, 33|24. g17 231: the 1 is thick and overlapped by an interlinear descender.
+note R25: g14 128: first digit heavily blotted with a flag to the upper right. g21 87/81: second digit is a thin stem with a heavy blob at the top. g22 59: the 9 has a stroke of the interlinear hand through its loop and a tick at the end of the descender. No dot after it.
+note R26: a bracket-like stroke between 157 and 123. Ruled line under the row.
+note R27: marginal dash left of the row, touching the foot of the 4. No dots: 192|231|18. Ruled lines above and below.
+note R28: g4 78: the first digit is very heavy and dark, a 7 written over something else (7 is on top; what is under it cannot be read); the 8 is a closed, crossed 8. Two dots after 16. No dot between 132 and 76; a drip below the 2 of 132. Last group 192 has a raised 2. Ruled lines above and below.
+note R29: no dots: 122|61, 28|77, 92|28, 95|25, 20|159. g18 20: closed oval, no tail. A small "~" mark under 101. Ruled lines above and below.
+note R30: no dots: 131|87|76, 158|317. A small mark (tick, or a tiny 4-like sign) above the last digit of 131. Double tick (") above 121.
+
+EXTRA ROWS
+X1 | 132.78.59.129.25.35.23.122.
+# X1 note: this is the first line of number groups on the next page; it has a ruled line above it and no interlinear words over it. A dot stands above the 3 of 23. The line continues 54.99.54.132 and then a bracket and plain words; a double tick stands above 99.
+
+CLERK
+R01 | auch der Littauische Feldtherr (above the numbers only)
+R02 | zum Comte Reinchen werde. Baron Zierowski aber versichert mich
+R03 | daß nichts daran seÿ; der König solle hefftig wieder ihn auf den Landtägen
+R04 | instigiren laßen, und [..]ret es dahin zu bringen, daß Ihm eine
+R05 | ladung auf den Reichstag gelegt, und dadurch die Activität be-
+R06 | nommen werden möge. Die Favoriten des Hoffes laßen sich alle-
+R07 | [..]stimmig vernehmen, der König werde
+R08 | (none)
+R09 | allgemeines (above 14.26.87.107.38 only)
+R10 | den Adle convociren und einen Reichstag im Felde
+R11 | halten müßen ... [one word above 122.157, written over: werden?]
+R12 | sie auf den Landtägen suchen durchzutreiben, weil ihnen zu besorgen
+R13 | ist daß der König durch dieses Mittle des verstorbenen Unter Cantzlers
+R14 | Gninskj seinem [..] folge. Die inthronisation seines Vettern
+R15 | zu bewerckstelligen, beflißen seÿn werde. so trachten die hiesige
+R16 | Ministri von Keyser [..] und Churfürstl. Seiten höchst [..]
+R17 | zu seÿn, daß besagten Feldtherrn, General [..] Parthej sehr abnehme
+R18 | [..] und so, ob wohl annoch die Woÿwoden von Posen und
+R19 | Siradien, wie auch der bischoff von Culm, nicht so sehr ex amore
+R20 | Libertatis quam vindictae cupidine, und der Cron Schatzmeister Za-
+R21 | moyskj, welchen von den Medicis kein langes Leben versprochen
+R22 | wird, seine Seite halten, fast der eintzige ist. So nun dieser
+R23 | [..] conjunctim unter die Arme gegriffen, und mit [..]
+R24 | geldt subsidio assistirt werden möchte, damit er sich formiren
+R25 | möchte und mit deren hülf die Landtage, da der Königliche Parthej
+R26 | praevaliren solte, dissolviren möchte.
+R27 | (none)
+R28 | (none)
+R29 | (none)
+R30 | (none)
+
+LEAST SURE
+R02 g13 78/18 | interlinear stroke covers the top of the first digit.
+R03 g3 589/59 | smudge plus crossing stroke; first sign 5 rather than 3, middle sign may not be a digit at all.
+R08 [struck ?] | crossed sign between 33 and 27; could be a deleted single digit; not counted.
+R11 g1 73/23 | hook-and-tick form under an interlinear loop.
+R13 g6 87/67 | interlinear descender covers the place of a 6's ascender.
+R16 g1 166/160 | third digit oval with blob; both earlier passes read 6.
+R16 g14 59 | first digit under interlinear strokes (5 from the part that shows; 8 not excluded).
+R16 g18 87 | interlinear loops before the 8; a reader could take them for a leading 1.
+R10 g16 18/108 | four signs in the ink; depends on whether "c"+oval is one looped 8 or 0 and 8, and on the hanging loop being interlinear.
+R14 g2 25/35 | knot at the foot of the first digit.
+R16 g2 30 | thin stroke from the foot of the 0 taken as interlinear (not 39).
+R17 g2 127 | a fourth dark stem follows; may be a digit (1 or 7), which would split the ink into two groups and add one to the row count.
+R01 g3 107, R24 g22 107, R24 g23 67 | wavy-barred 7 of "z" shape; read 7 because the stem is straight with no lower bowl.
+R18 g5 211 | middle 1 coincides with a bracket-like stroke; could be read 21 with a bracket.
+R18 g6 316 | last digit 6 with a tail below (9 less likely).
+R18 g10 108/100 | tail of the last sign detached.
+R19 g9 129/126 | low loop with stem up and a stroke down.
+R20 g13 295/265 | middle digit; 245 less likely.
+R21 g5 139 | first digit under an interlinear descender.
+R22 g13 169/109 | middle digit.
+R23 g21 107/101 | last digit; looks like 1 at low magnification and like a short-barred 7 enlarged.
+R24 g13 118/18 | first stem may be interlinear ink.
+R25 g14 128 | first digit blotted.
+R25 g21 87/81 | second digit.
+R28 g4 78 | first digit overwritten; the under-writing is lost.
+Open 8 against 0 in general | decided on the tail alone: R21 g12 128, R21 g14 18, R22 g8 48, R28 g8 128, R30 g5 158 were all settled this way; R29 g18 20 and R16 g13 50 have no tail.
+
+NUMBER OF GROUPS IN EACH ROW
+R01 = 9
+R02 = 22
+R03 = 21
+R04 = 23
+R05 = 23
+R06 = 22
+R07 = 22
+R08 = 22
+R09 = 14
+R10 = 22
+R11 = 15
+R12 = 20
+R13 = 20
+R14 = 23
+R15 = 21
+R16 = 22
+R17 = 21
+R18 = 20
+R19 = 22
+R20 = 22
+R21 = 20
+R22 = 23
+R23 = 23
+R24 = 23
+R25 = 22
+R26 = 21
+R27 = 22
+R28 = 20
+R29 = 21
+R30 = 21
+TOTAL R01-R30 = 622 groups in 30 rows (the [struck ?] in R08 not counted; X1 not included)
+X1 = 8
