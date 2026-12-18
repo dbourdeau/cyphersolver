@@ -1,0 +1,174 @@
+# Reader A. Blind transcription of page.png; digits as the ink has them, no decoding, no use of meaning.
+# The supplied strip*_2x.png files are plain 2x enlargements of page.png (checked by halving strip1 and differencing), so they add no detail.
+# Method: first pass of every line from my own 3x tiles (crops/tNN_J_*.png, three overlapping column segments);
+#   second pass from 4x single-line crops with different edges (crops/rNN_J.png, four overlapping segments);
+#   targeted 7-9x zooms (crops/z_*.png) and two comparison sheets (crops/sh_51.png, crops/sh_6x.png) for doubtful digits;
+#   first group of every row checked against leftedge_2x.png (crops/le_*.png), last group against rightedge_2x.png (crops/re_*.png).
+#   Plain bicubic resizing only. The image is JPEG-blocky at source size; zoom above about 8x adds nothing.
+# 28 main-hand rows carry numbers. No margin groups seen (the strip left of the fold belongs to the facing page).
+# Digit forms of this writer:
+#   1 = plain downstroke, thick top, no left hook.   7 = tick at left + top bar + tapering downstroke, never a base stroke.
+#   2 has two forms: round with a head loop, and an angular z-form (tick, top bar, diagonal, BASE stroke; the base sometimes
+#     sits like a cross stroke). Base stroke present = 2, absent = 7.
+#   3 = flat top with tick, angle, lower bowl ending in a blob at lower left.   5 = body with lower-left blob and a flag to upper right.
+#   4 = open-topped form or pointed A-form with crossbar.   9 = small closed head, long tail down-left below the line.
+#   0 = small full-height oval.   6 = b-form, ascender reaching into the line above.   8 = open S-like loop; after 1 or 0 it is a circle with a curl over the top.
+#   5+1 against 5+7 and 6+1 against 6+7 are the hard pairs: the flag of the 5 (or a lead-in from the bowl of the 6) can look like the bar of a 7.
+#     I read 7 only where a separate bar is seen in addition to the flag/lead-in.
+# In the rows a dot stands between all groups even where the ink has none or has a comma/slash; such places are listed under NOTES.
+# A final dot is written only where the ink has one.
+R01 | {Er am Monntage wieder zurück;} 223.108.58.126.58.144/114.36.59.98.126
+R02 | 21.34.129.52.165.192.77.53.342.105.33.133.21.22.165.214.87.60.125.
+R03 | 28.42.97.28.91.67.28.
+R04 | {In der letzt} 145.126.27/21.107.28.87.91.57.132.112.28.74.28.82.122.28.39.
+R05 | 165.137.22.54.139/132.156.316.188.18.108/198.113.33.132.58.66.124.28.143.44.
+R06 | 124.62.33.98.87.31.48/148.54.217.40.28.156.54.221.32.87.33.131.51/57.60.156.
+R07 | 107/103.34.131.35.33.16.92.21.124.59.82.25.43.311.23.54.106.49.54.132.113.
+R08 | 125.28.47.156.30.81.51/57.60.39.47.121.19/14.188.44.54.126.16.92.204.197.
+R09 | 139.25.215.131.30.82.58.93.44.57/51.132.215.86.28.34.188.164.59.16.22.
+R10 | 104.33.127.54.136.122.50.231.18.74.28.59.133.135.208.231.145.87.92.58.
+R11 | 129.156.19.121.35.44.28.30.81.57/51.60.39.47.121.83.28.140.54.178.18.54.
+R12 | 87.122.42.22.34.126.107.54.150/158.231.23.87.58.102.38.137.49.127.209.
+R13 | 81.28.47.188.127.64.28.99.28.132. {Allein ob were zu besorgen, das}
+R14 | 156.347/317.23.48.53/57.49.28.159.101.54.87.145/195.36/34.16.22.127/137.58.81.25.102.54.
+R15 | 215.165.108.54.17.188.218.156.101.33.60.140.58.77.?.42/47.75.27.68.122.
+R16 | 28.110.59.124.28.67.212.14.41.136.28.54.159.?.33.231.18.27/21.14/74.53.
+R17 | 107.28.79.59.132.92.28.77.78.61/67.23.128.29.28.23.48.27.40.15.33.116
+R18 | 28.59.133.47.87.106.42.22.34.140.32.77.215.156.218.298.311.33.105
+R19 | 59.65.96.127.25.68.87.14.28.204.143.18.92.28.129.25.132. {Deshalben}
+R20 | {hielt er für hoch nöthig, dass die} 67.111.16.22.66.32.132.119/149.132.54.131.
+R21 | 132.28.77.22.122.58.94.92.33.49.28.132.122.33.127.93.165.218.61.165.
+R22 | 128.122.60.67.126.21.132.53.298.311.28.23.54.158.127.28.117.32.129.
+R23 | 48.54.154.23.67/61.33.35.18.131.54.78.218.87.17.125.43.125.16.50.34.215.
+R24 | 18.54.43.188.114.60.22.102.38.157.140.58.77.192.231.165.130.19.83.
+R25 | 126.54.132.28.95.25.45.82.130.16.75.32.122.28.109.42.48.132.28.
+R26 | {welche aber nicht} 49.54.92.18.122.33.106.42.22.60.129.54.156.28.
+R27 | 23.54.231.18.27.209.33.42.95.33.211/201.66.22.122.54.87.159.17.108.34.
+R28 | 132.51/57.28.67.33.132.92.54.110.33.132.106.33.127.54.59.231.209.109.
+X1 | 87.29.152.159.127.29.59.16.
+
+CLERK
+R01 | Wie mir Sarnowski sagt, solle Er mit
+R02 | dem Ungern lustig herumb getrunken haben
+R03 | (none)
+R04 | zusammen gehaltenen conferenz erwehnte der Kayserliche Minister
+R05 | Baron Zierowski gegen dem andern, welcher gestalt der Littauische Groß Feldherr
+R06 | in maintenirung des Pfaltz gräflichen Hauses sich noch wohl und tapfer hielte und gäntzlich
+R07 | entschlossen were, keine Constitution einzugehen, so der Frauen Pfaltzgräfin an
+R08 | ihren gerechtsahmen auf einigerley weise verfänglich seyn könte
+R09 | (none)
+R10 | (none)
+R11 | (none)
+R12 | (none)
+R13 | (none)
+R14 | der König ihm in die länge zu seiner seithen(?) und Er endlich unter der Last werde suc-
+R15 | cumbiren müssen, bevorab, wann die unter ihnen commencirende division
+R16 | ihm abspänstig gemacht würde und der Unterfeldherr Sluzka(?) selbiger aufsichtigte(?)
+R17 | solt (one word at the start of the line only)
+R18 | (none)
+R19 | (none)
+R20 | Brandenburgische(?) Potentaten(?), deren hohes interesse   [above the number part of the line]
+R21 | hierunter versirt, bey ihren(?) Creditoren(?) in dessen(?) ... das jus vetandi unterdrucket(?)
+R22 | und endlich noch begraben würde / mit einer subsidiaren hülffe succurriren möchten
+R23 | (none)
+R24 | (none)
+R25 | (none)
+R26 | (none)
+R27 | in Heeres macht, sondern in einem vorschuß von bahren geld mitteln bestehen müsten
+R28 | maßen sein Vermögen bey diesen schwehren(?) depensen dahero nicht zulangen würde
+
+LEAST SURE
+R15 g15 ?       : wholly under the big ink blot. A vertical stroke shows at the blot's left edge and a curved tail (9- or 0-like) and the group's dot at its right edge. One group, by the width.
+R16 g14 ?       : starts with a clear z-form 2; the rest (about one digit wide) is under the lower tip of the blot; only the bottom of a bowl shows before the dot.
+R14 g16 127/137 : middle digit sits under the upper edge of the same blot; only a top bar and a right-hand curve are seen.
+R14 g13 36/34   : second digit blotted (a short spike and a bowl).
+R14 g12 145/195 : middle digit dark and smudged, with a clerk loop running into it from below; a closed top is seen, which fits the A-form 4 and also a 9 head.
+R14 g2 347/317  : middle digit dark and smeared, crowded by clerk strokes; reads as a narrow 4, could be 1.
+R14 g5 53/57    : second digit is small: top tick and a lower-left blob are seen (the 3 shape), the part between them is unclear.
+R12 g9 150/158  : third digit blotted: arch top visible, lower left under a smear.
+R05 g5 139/132  : third digit looped, with the clerk's g written over it.
+R05 g10 108/198 : middle digit a full-height oval with a clerk long-s through it.
+R27 g11 211/201 : a 2, then two thick strokes; a thin brown loop (probably the clerk's d from the line below) runs round them and can make the first stroke look like a 0.
+R20 g8 119/149  : middle digit is a vertical with a low cross stroke and a thin tail; not this writer's usual 4, not his usual 1.
+R16 g18 27/21, g19 14/74 : clerk ascender and a clerk loop cross the tops of the second digit of g18 and the first digit of g19, just where a 7-bar would be.
+R01 g6 144/114  : middle digit has a crossbar to the left like the 4 after it, but is narrower.
+R04 g3 27/21    : second digit under a clerk descender; bar seen, tick not.
+R06 g7 48/148   : thin pale strokes before the 4, probably clerk; could be a faint 1.
+R07 g1 107/103  : last digit under clerk strokes; no bowl seen.
+R08 g12 19/14   : heavy clerk slash through the second digit.
+5/6 + 1-or-7    : R06 g19 51/57, R08 g7 51/57, R28 g2 51/57 (one horizontal element only, so 1 first);
+                  R09 g10 57/51, R11 g10 57/51 (flag plus a separate wavy bar, so 7 first);
+                  R17 g10 61/67 (only a short hooked lead-in from the 6, no separate bar, so 1 first); R23 g5 67/61 (the lead-in is longer and reads as a bar, so 7 first);
+                  for comparison R21 g19 "61" has a plain 1 with no lead-in, and R03/R16/R20/R22/R28 "67" have a clear bar (sheet crops/sh_6x.png).
+                  Ink observation only: R08 and R11 share the run 30.81.5x.60.39.47.121, where I see 51 in R08 and 57 in R11.
+R15 g16 42/47   : z-form with a short base stroke, crossed by a clerk stroke.
+Read without alternative but not clean:
+R22 g8 53       : second digit smeared on its right side. What shows is a blob at the top with a second blob below it at lower left: that is the 3 shape, and it rules out 1 and 7 (no lower blob) and 5 (its flag sits to the upper right). The smear runs on to the right along the baseline as far as g9 and may hide the dot.
+R22 g17 32      : the 2 is crossed by a long clerk descender coming down from the word above (not a strike-through, the stroke continues above and below); head loop and base stroke of the 2 are seen.
+R16 g4 124      : clerk g-descender touches the third digit; I see the open-topped 4.
+R27 g17 159     : the 9 lies under clerk loops; head and long tail visible.
+R27 g13 22      : first 2 crossed by clerk strokes; its base stroke is seen.
+R27 g19 108, R15 g3 108 : 8 in the circle-with-curl form (as in the 188 groups), clerk strokes over it. In both the third digit differs from the plain oval 0 beside it and has no tail, so not 100 and not 109 (sheet crops/sh_108.png).
+R19 g15 129     : 9 crossed by clerk ascenders from the line below.
+R24 g5 114      : second 1 has a small flick to the upper right (not a left bar).
+
+NOTES
+Top : the four main-hand lines above R01 are plain writing with no number groups; one of them has the numeral 2 inside a sentence ("... 2 nächte ..."), which I have not counted as a row.
+R01 : line begins with main-hand words; numbers fill the right half. No dot between g3 58 and g4 126; no dot after the last group.
+R03 : short line (7 groups), ends mid-line; underline flourish after it.
+R04 : begins with main-hand words {In der letzt}. Tick above the 3 of g9 132.
+R05 : comma after g3 22.
+R06 : no unusual marks beyond those under LEAST SURE.
+R07 : ";" after g6 16, "," after g10 59. g13 43 and g17 106 lie under clerk strokes but read.
+R08 : "," after g4 156, after g15 54 and after the last group 197.
+R09 : double tick (like a ditto mark) above g13 86; slash stroke after g7 58.
+R10 : double tick above the 6 of g5 136; "," after g4 54; dash instead of dot between g15 208 and g16 231; no dot between g18 87 and g19 92.
+R11 : no dot between g3 19 and g4 121; double tick above g14 121; slash stroke between g16 28 and g17 140.
+R12 : no dot between g3 42 and g4 22, nor between g15 38 and g16 137; slash strokes after g8 54 and after g18 127. Double tick below the start of the line (belongs to R13 g1).
+R13 : double tick above g1 81; numbers fill the left half, main-hand words follow. No dot between g9 28 and g10 132. The 2 of g7 28 is the z-form with a cross stroke.
+R14 : g15 22 is two z-forms with cross strokes. "," after g6 49; no dot seen between g8 159 and g9 101, nor between g11 87 and g12. Upper edge of the big blot over g16.
+R15 : "," after g18 27. Big ink blot over g15 (see LEAST SURE).
+R16 : no dot after g2 110. Lower tip of the blot over g14. Clerk letter over the 9 of g13 159.
+R17 : "," after g4 59; double tick above g6 92 and above the last group 116; no dot between g12 128 and g13 29; no dot after the last group.
+R18 : double tick above g10 140; "," after g12 77 and after g17 311; no dot after the last group.
+R19 : numbers end with 132. and a bracket-like stroke, then the main-hand word {Deshalben}.
+R20 : begins with main-hand words. g4 22 is two z-forms with base strokes. Clerk descender through the 1 of g9 132.
+R21 : "," after g4 22; small stroke between g17 165 and g18 218.
+R22 : "," after g3 60 and after g11 28.
+R24 : double tick above g11 140.
+R25 : double tick above g5 95 and above g15 109; no dot after g15 109 nor between g18 132 and g19 28.
+R26 : begins with main-hand words. ":" after g1 49; "," after g12 54 and after g13 156.
+R27 : slash strokes after g3 231; ";" after g11.
+R28 : slash strokes after g2, after g5 33 and after g11 132; no dot after g9 110, nor between g17 231 and g18 209; ' after g16 59. The 3 and 1 of g17 231 are run together.
+Underlines / rules are drawn between many rows (under R02, R03, R08-R13, R16-R19, R22-R25); they are not strike-throughs. No struck numbers, no numbers above the line, no carets seen.
+
+GROUP COUNTS
+R01 : 10
+R02 : 19
+R03 : 7
+R04 : 17
+R05 : 19
+R06 : 21
+R07 : 21
+R08 : 20
+R09 : 20
+R10 : 20
+R11 : 21
+R12 : 19
+R13 : 10
+R14 : 21
+R15 : 20
+R16 : 20
+R17 : 21
+R18 : 19
+R19 : 17
+R20 : 11
+R21 : 20
+R22 : 19
+R23 : 21
+R24 : 19
+R25 : 19
+R26 : 14
+R27 : 20
+R28 : 19
+TOTAL : 504 groups in 28 rows

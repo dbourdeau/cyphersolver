@@ -578,6 +578,114 @@
         "image_quality": "good",
         "notes": "27 cipher lines, 616 groups. Two AI passes of the whole page agreed on the first reading of 608 of 616 groups; a third read the six lines where they differed; the majority text was frozen and hashed before decoding (p326/work/transcription.txt), with the groups either side of the page that complete its first and last words (p326/work/edges.txt). In 6 places another reader's reading is taken (kind alt) and 4 groups are read with one digit changed inside a word (kind slip, not applied in the transcription). One independent AI review against the image, read-only (Gemini 4 Neon through Antigravity): before opening any file it read 36 groups from the image, which agree with the frozen text except that it put 220 before 229 at the sixth group of R19. Mike German's one-pass transcription has 616 groups and agrees at 606. Not compared with the image by a person. See p326/VERIFY.md."
       }
+    },
+    {
+      "id": "1685-03-09-v101p277",
+      "read": "read",
+      "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/101 (R0003595), image 277 right (cipher, 31 lines): the third of four pages with cipher in the despatch of Warsaw, 9 March 1685, which begins on image 276 right and ends on image 278 left; no catalogue entry for this volume",
+      "date": "1685-03-09",
+      "year": 1685,
+      "country": "Poland",
+      "route": "Simon Dörffler (Swedish resident, Warsaw) -> Charles XI",
+      "places": {
+        "from": "Warsaw",
+        "to": "Stockholm"
+      },
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "A contemporary Stockholm chancery decipherment between the lines above the cipher on image 277 right. It was on the crops the readers worked from and they wrote it down, loosely; at each of the ten one-digit slips the wanted word is his, except schlecht (v101p277/README.md). Not transcribed as a text here; the readers' versions are in v101p277/work/blind/.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 562,
+        "distinct": 145,
+        "unit": "code groups",
+        "measured": true,
+        "file": "v101p277/transcription_1685-03-09.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF image R0003595_00277 (full size), right-hand page",
+        "image_quality": "good",
+        "notes": "31 cipher lines, 562 groups. Two AI passes of the whole page agreed on the first reading of 557 of 562 groups; a third read the five lines where they differed; the majority text was frozen and hashed before decoding (v101p277/work/transcription.txt), with the groups either side of the page that complete its first and last words (v101p277/work/edges.txt). In 5 places another reader's reading is taken (kind alt; the four words that rest on them are counted as holes) and 10 groups are read with one digit changed inside a word (kind slip, not applied in the transcription). Two independent AI reviews against the image, read-only (Gemini 4 Neon through Antigravity; a GPT model through Codex): they are divided at three of the ten slips (197, 299, 133) and at 361 against 261. Mike German's one-pass transcription has 582 groups and agrees at 530. Not compared with the image by a person. See v101p277/VERIFY.md."
+      }
+    },
+    {
+      "id": "1689-03-25-p468",
+      "read": "read in part",
+      "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/102 (R0003596), image 468 right (cipher, 28 lines): the third of four pages with cipher in the despatch of Warsaw, 25 March 1689, which begins on image 467 right and is dated on image 469 left; catalogue 1773",
+      "date": "1689-03-25",
+      "year": 1689,
+      "country": "Poland",
+      "route": "Simon Dörffler (Swedish resident, Warsaw) -> Charles XI",
+      "places": {
+        "from": "Warsaw",
+        "to": "Stockholm"
+      },
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "A contemporary Stockholm chancery decipherment between the lines above the cipher on image 468 right. It was on the crops the readers worked from and they wrote it down, loosely; the word wanted at each hole is his (p468/README.md). Not transcribed as a text here; the readers' versions are in p468/work/blind/.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 504,
+        "distinct": 131,
+        "unit": "code groups",
+        "measured": true,
+        "file": "p468/transcription_1689-03-25.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF image R0003596_00468 (full size), right-hand page",
+        "image_quality": "fair",
+        "notes": "28 cipher lines, 504 groups; the paper is browned, the other side shows through and an ink blot lies over three lines. Two AI passes of the whole page agreed on the first reading of 487 of 504 groups; a third read the eleven lines where they differed; the majority text was frozen and hashed before decoding (p468/work/transcription.txt), with the first groups of the next page (p468/work/edges.txt). Two groups under the blot are not read. In 7 places another reader's reading is taken (kind alt; the seven words that rest on them are counted as holes) and 1 group is read with one digit changed inside a word (kind slip, not applied in the transcription). One independent AI review against the image, read-only (Gemini 4 Neon through Antigravity). Mike German's one-pass transcription has 508 groups and agrees at 476. Not compared with the image by a person. See p468/VERIFY.md."
+      }
+    },
+    {
+      "id": "1689-04-15-p483",
+      "read": "read in part",
+      "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/102 (R0003596), image 483 right (cipher, 30 lines): the second of three pages with cipher in the despatch of Warsaw, 15 April 1689, which begins on image 483 left and is dated on image 484 right; catalogue 1773",
+      "date": "1689-04-15",
+      "year": 1689,
+      "country": "Poland",
+      "route": "Simon Dörffler (Swedish resident, Warsaw) -> Charles XI",
+      "places": {
+        "from": "Warsaw",
+        "to": "Stockholm"
+      },
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "A contemporary Stockholm chancery decipherment between the lines above the cipher on image 483 right. It was on the crops the readers worked from and they wrote it down, loosely; the word wanted at each hole and each slip is his, except wurde (p483/README.md). Nothing is written above the last four lines. Not transcribed as a text here; the readers' versions are in p483/work/blind/.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 622,
+        "distinct": 140,
+        "unit": "code groups",
+        "measured": true,
+        "file": "p483/transcription_1689-04-15.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF image R0003596_00483 (full size), right-hand page",
+        "image_quality": "fair",
+        "notes": "30 cipher lines, 622 groups; the paper is browned and the other side shows through, and the hand has an open 8 easily taken for 0, 6 or 9. Two AI passes of the whole page differed at 18 groups in 14 lines and in the count of line 17; a third read those fifteen lines; the majority text was frozen and hashed before decoding (p483/work/transcription.txt), with the first groups of the next page (p483/work/edges.txt). In 8 places another reader's reading is taken (kind alt; the eight words that rest on them are counted as holes) and 13 groups are read with one digit changed inside a word (kind slip, not applied in the transcription). One independent AI review against the image, read-only (Gemini 4 Neon through Antigravity): before opening any file it read 109 and 102 at two of the slips (209, 107), which are therefore probably the readers' misreadings. Mike German's one-pass transcription, which reads this page's 8 as 0 throughout, has 622 groups and agrees at 522. Not compared with the image by a person. See p483/VERIFY.md."
+      }
     }
   ],
   "system": {
@@ -1110,6 +1218,30 @@
         "date": "2026-12-10",
         "source": "https://github.com/aaymeloglu/unsolved-ciphers/tree/main/dorffler-1683-03",
         "published": true
+      },
+      {
+        "who": "aymeloglu",
+        "role": "solution",
+        "note": "transcription of 19/101 image 277 right (562 groups, two blind AI passes and a third on five lines), decipherment with the original key, German reading and English translation; worked with Claude, reviewed by Gemini and Codex (files in v101p277/)",
+        "date": "2026-12-18",
+        "source": "https://github.com/aaymeloglu/unsolved-ciphers/tree/main/dorffler-1685",
+        "published": true
+      },
+      {
+        "who": "aymeloglu",
+        "role": "solution",
+        "note": "transcription of image 468 right (504 groups, two blind AI passes and a third on eleven lines), decipherment with the original key, German reading and English translation, read in part; worked with Claude, reviewed by Gemini (files in p468/)",
+        "date": "2026-12-18",
+        "source": "https://github.com/aaymeloglu/unsolved-ciphers/tree/main/dorffler-1689-03",
+        "published": true
+      },
+      {
+        "who": "aymeloglu",
+        "role": "solution",
+        "note": "transcription of image 483 right (622 groups, two blind AI passes and a third on fifteen lines), decipherment with the original key, German reading and English translation, read in part; worked with Claude, reviewed by Gemini (files in p483/)",
+        "date": "2026-12-18",
+        "source": "https://github.com/aaymeloglu/unsolved-ciphers/tree/main/dorffler-1689-04",
+        "published": true
       }
     ],
     "texts": [
@@ -1466,6 +1598,51 @@
           "reader_kind": "model",
           "note": "Read the German as sentences against the translation and the decryption: it construes throughout (the burned cipher, the Treasurer's letter on the King's health, the Brandenburgers' alarm), with five scattered holes. Eight lines (R01, R12-R14, R19-R21, R27) compared group by group with Riksarkivet image R0003594_00326: all agree; R19 group 6 is 220 or 229 as stated. decode.py, verify.py and variants.py reproduce 197 of 202 (0.975). ablauffe[n] and weil counted as read; with both as holes 195 of 202 (0.965). Not a person's check."
         }
+      },
+      {
+        "doc": "1685-03-09-v101p277",
+        "label": "9 March 1685, cipher on 19/101 image 277 right (31 lines)",
+        "transcription": "v101p277/transcription_1685-03-09.txt",
+        "decryption": "v101p277/decryption_1685-03-09.txt",
+        "reading": "v101p277/reading_1685-03-09.md",
+        "translation": "v101p277/translation_1685-03-09.md",
+        "language": "de",
+        "state": "read",
+        "summary": "The Imperial minister at Warsaw tells Dörffler he will get nowhere with empty hands, and reports the Queen's design, at Béthune's prompting, for an embassy to France: since Poland cannot raise the infantry for the coming campaign, the King of France is to be asked for it. To forestall this the Emperor and his allies should give a corps of eight to ten thousand men, and Charles XI the auxiliaries once promised under King Michael. The chief aim of the embassy is a marriage of Prince Jakub with a Mademoiselle de Bourbon; neither Sweden nor the Emperor could suffer a French queen in Poland, and he asks whether Dörffler has orders to work with him against it.",
+        "read_share": 0.962,
+        "cipher_words": 210,
+        "holes": 8,
+        "note": "Counted by v101p277/work/verify.py over v101p277/work/words.txt (E. K. Mt. as three words, clear words left out): 210 cipher words, 192 as the key gives them, 10 with a one-digit slip inside a word (gar 59 for 58, Methode 197 for 107, verantworten 299 for 209, Spesen 29 for 28, wolte 133 for 132, schlecht 41 for 42, darauss 33 for 32, würde 126 for 226, Alliirten 21 for 25, Printz 35 for 39), 8 holes: 4 that do not read (gen, the group read 361 where 261 Brandenburg is wanted, ta for ein, g for de) and 4 that read only with a reader's second reading of a doubtful digit (rathsamsten, gerechnet, bey, eine), counted as holes as probable. 202 of 210 (0.962). The figure depends on the slips: none counted, 192 of 210 (0.914). Two reviewing models are divided on the digit in the ink at three of them (197, 299, 133); with those three counted as holes, 199 of 210 (0.948), under the bar. Other variants (v101p277/work/variants.py): second readings counted as read 206 of 210 (0.981); the closing word die[ses], ended on the next page, as a hole 201 of 210 (0.957); hete as a hole 201 of 210 (0.957), which is one reviewing model's count; hete, verhutten and euserst as holes 199 of 210 (0.948); without the four half-words finished in clear 198 of 206 (0.961). One page of a despatch with cipher on four: images 276 right, 277 left and 278 left are not read."
+      },
+      {
+        "doc": "1689-03-25-p468",
+        "label": "25 March 1689, cipher on image 468 right (28 lines)",
+        "transcription": "p468/transcription_1689-03-25.txt",
+        "decryption": "p468/decryption_1689-03-25.txt",
+        "reading": "p468/reading_1689-03-25.md",
+        "translation": "p468/translation_1689-03-25.md",
+        "language": "de",
+        "state": "read in part",
+        "summary": "Sarnowski says the King went drinking with the Hungarian. At the last conference the Imperial minister Baron Zierowski reported that the Lithuanian Grand Hetman still holds out for the Pfalzgräfin's cause and will accept no statute of the Diet that prejudices her rights, but that the King may in the long run prove too heavy for him, above all if his division is drawn away to the Field Hetman Słuszka; the neighbouring powers should therefore help him, not with troops but with an advance of money.",
+        "read_share": 0.874,
+        "cipher_words": 143,
+        "holes": 18,
+        "note": "Counted by p468/work/verify.py over p468/work/words.txt (clear words left out): 143 cipher words, 124 as the key gives them with 223 wie (key_corrections.tsv), 1 with a one-digit slip inside a word (einzugehen 58 for 54), 18 holes: 11 that do not read or rest on a digit no reader could see (geqhn, gantlich, wun, wchser, mindlich, the two groups under the ink blot in succumbiren and unter, untergedrudruckt, succurren, gedied, and the closing Vermo, whose end on the next page reads 87.29 where 87.28 is wanted) and 7 that read only with a reader's second reading of a doubtful digit (Sarnowski, gehaltenen, Littausche, hielte, König, müssen, Commendo), counted as holes as probable. 125 of 143 (0.874): read in part. Variants (p468/work/variants.py): second readings counted as read 132 of 143 (0.923); those and gantlich 133 of 143 (0.930); Verschus, desssen or besagtem as a hole, or the slip not counted, 124 of 143 (0.867) each. No way of counting reaches the bar. One page of a despatch with cipher on four: images 467 right, 468 left and 469 left are not read."
+      },
+      {
+        "doc": "1689-04-15-p483",
+        "label": "15 April 1689, cipher on image 483 right (30 lines)",
+        "transcription": "p483/transcription_1689-04-15.txt",
+        "decryption": "p483/decryption_1689-04-15.txt",
+        "reading": "p483/reading_1689-04-15.md",
+        "translation": "p483/translation_1689-04-15.md",
+        "language": "de",
+        "state": "read in part",
+        "summary": "Talk that the Lithuanian Hetman would submit is denied by Baron Zierowski. The King is having feeling stirred up against him at the dietines so that a summons takes his voice in the Diet from him; the court's favourites say the King must call out the nobility and hold a Diet in the field, by which he is thought to aim at the enthronement of his prince. The Imperial and Electoral ministers therefore judge that the Hetman, almost the only one who stands in the breach, should be jointly supported with a subsidy in money.",
+        "read_share": 0.892,
+        "cipher_words": 212,
+        "holes": 23,
+        "note": "Counted by p483/work/verify.py over p483/work/words.txt (E. K. Mt. as three words, clear words left out): 212 cipher words, 176 as the key gives them with 223 wie and 225 wir (key_corrections.tsv), 13 with a one-digit slip inside a word (wurde 146 for 140, heftig 29 for 20, Favoriten 82 for 81, werden 122 for 222, Landtagen 29 for 28, Untercantzlers 69 for 60, Schatzmeister 41 for 42, Zamoyski 209 for 109, langes 29 for 28, Leben 107 for 102, Seite 128 for 127, conjunctim 29 for 28, subsidio 54 for 55), 23 holes: 15 that do not read (tal, lasmn, der, nut, motwel, Ithronisation, abgenosetn, 295 E. K. Mt. where the clerk has und, counted as three, zwey, sich, Mepicis, norme, pravaliren) and 8 that read only with a reader's second reading of a doubtful digit (im, bewerckstelligen, von, Kayserlich, Churfürstlicher, Siradien, versprochen, fast), counted as holes as probable. 189 of 212 (0.892): read in part. Variants (p483/work/variants.py): second readings counted as read 197 of 212 (0.929); E. K. Mt. as one word 189 of 210 (0.900); host as a hole 188 of 212 (0.887); the closing word sol[te], ended on the next page, as a hole 188 of 212 (0.887); no slip counted 176 of 212 (0.830). No way of counting reaches the bar. One page of a despatch with cipher on three: images 483 left and 484 left are not read."
       }
     ],
     "key_file": [
@@ -1557,6 +1734,46 @@
         "item": "[p418] two groups clipped at the binding (10~ in [le]ydet, 9~ in Span[he]im) and the opening 35.8.18.2.3 before hiesigen",
         "blocker": "needs-physical-access",
         "detail": "the digits run into the fold of images 418-419 (the gloss has leydet and Spanheim); the division of the opening digits is doubtful and gives no word"
+      },
+      {
+        "item": "[v101p277] the head of the page (gen, the end of ledigen begun on the facing page) and three groups one digit from the clerk's word that are whole words or single letters (361 for 261 Brandenburg, 131 for 231 ein, 47 for 77 de)",
+        "blocker": "illegible",
+        "detail": "a short group may be hidden in the binding of the facing page; the readers agree at 131 and 47 and two reviewing models are divided at 361; a whole-word group cannot count as a one-digit slip"
+      },
+      {
+        "item": "[v101p277] four words that rest on a reader's second reading of a doubtful digit (rathsamsten, gerechnet, bey, eine)",
+        "blocker": "illegible",
+        "detail": "probable, counted as holes; no person has made a blind call on the shapes"
+      },
+      {
+        "item": "[p468] two groups under an ink blot (the su of succumbiren, line 15; the group where the sense wants unter, line 16) and the word at its upper edge (schwer, line 14)",
+        "blocker": "needs-physical-access",
+        "detail": "the blot covers the digits on the scan; whether they show on the paper is not known"
+      },
+      {
+        "item": "[p468] three words the writer left short or doubled (gantlich, succurren, untergedrudruckt) and the closing word Vermo, whose end on the next page reads 87.29 where 87.28 is wanted",
+        "blocker": "no-key-material",
+        "detail": "the digits are sure; the writer's own errors"
+      },
+      {
+        "item": "[p468] four words one or two digits from the clerk's word (geqhn for gegen, wun for an, mindlich for endlich, gedied for Geld) and seven words that rest on a reader's second reading of a doubtful digit (Sarnowski, gehaltenen, Littausche, hielte, König, müssen, Commendo)",
+        "blocker": "illegible",
+        "detail": "browned paper with show-through; the second readings are probable and counted as holes; no person has made a blind call on the shapes"
+      },
+      {
+        "item": "[p483] eleven places where the numbers as read are a digit or a group from the clerk's word (tal for solle, lasmn for lassen, 156 for 150 auf, nut for ihnen, motwel for Mittel, abgenosetn for abgenommen, 295 for 215 und, 233 for 229 zwar, 204 for 284 Cron, Mepicis for Medicis, norme for Arme)",
+        "blocker": "illegible",
+        "detail": "the open 8 of this hand, browned paper and show-through; several are whole-word groups, which cannot count as slips"
+      },
+      {
+        "item": "[p483] two words that lack a letter (Ithronisation, pravaliren)",
+        "blocker": "no-key-material",
+        "detail": "the digits are sure; the writer's own errors"
+      },
+      {
+        "item": "[p483] eight words that rest on a reader's second reading of a doubtful digit (im, bewerckstelligen, von, Kayserlich, Churfürstlicher, Siradien, versprochen, fast)",
+        "blocker": "illegible",
+        "detail": "probable, counted as holes; no person has made a blind call on the shapes"
       }
     ]
   }
