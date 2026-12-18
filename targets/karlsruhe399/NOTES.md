@@ -4,13 +4,13 @@ Status: read. 7 cipher words, 5 read with nothing supplied; 2 with letters suppl
 
 ## What it is
 
-A line added in the fifteenth century on f. 229r of Karlsruhe, Badische Landesbibliothek, Karlsruhe 399. Bernhard Bischoff printed it in his survey of medieval non-diplomatic ciphers (MIÖG 62, 1954, p. 6, §16c), "so nach der Hs. berichtigt" (corrected from the manuscript), under irregular letter exchange, and left it "ungelesen". No image of the leaf is online; this reading starts from Bischoff's print.
+A line added in the fifteenth century on f. 229r of Karlsruhe, Badische Landesbibliothek, Karlsruhe 399. Bernhard Bischoff printed it in his survey of medieval non-diplomatic ciphers (MIÖG 62, 1954, p. 6, §16c), "so nach der Hs. berichtigt" (corrected from the manuscript), under §16, "Vertauschung der Buchstaben nach anderen Schlüsseln" (exchange of letters by other keys), as a system like those of 16a and 16b ("Ein solches System scheint ... vorzuliegen"), and left it "ungelesen". No image of the leaf is online; this reading starts from Bischoff's print.
 
 It reads as the opening of Psalm 50 (51), the Miserere: "Miserere mei, Deus, secundum magnam misericordiam tuam" — "Have mercy on me, O God, according to thy great mercy". It is the most often recited of the penitential psalms. A reader who copied it into a book in cipher was most likely practising the system on words he knew by heart.
 
 ## The system and the key
 
-A reciprocal letter swap: eight pairs of letters exchange places (a/h, c/q, d/t, e/i, f/s, g/r, m/n, o/u), so one table both writes and reads the cipher; the other letters stay as they are. It is the kind Bischoff lists as "reziproke Vertauschung" (§12), not an irregular one. Five pairs are seen both ways in the line (d/t, e/i, g/r, m/n, o/u); a/h, c/q and f/s are seen one way and assumed reciprocal like the rest.
+A reciprocal letter swap: eight pairs of letters exchange places (a/h, c/q, d/t, e/i, f/s, g/r, m/n, o/u), so one table both writes and reads the cipher; the other letters stay as they are. It is the kind Bischoff lists as "reziproke Vertauschung" (§12), although he placed this line under §16. Five pairs are seen both ways in the line (d/t, e/i, g/r, m/n, o/u); a/h, c/q and f/s are seen one way and assumed reciprocal like the rest.
 
 The key was found from the line itself: "nie" and "tiof" read as "mei" and "deus" under swaps that the other words then confirm (Nefigigi = miserere with the same e/i, f/s, g/r). The Gemini agent found it; Claude rechecked every letter against Bischoff's print.
 
