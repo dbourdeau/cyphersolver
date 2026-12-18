@@ -1,6 +1,6 @@
 # Catalogue 11035, 11038, 11041, 11042, 11050: five cipher letters of Giuseppe Mazzini to Alfonso Giarrizzo, 1870
 
-Status: one cipher word = one printed group, everywhere in this folder. 59 of 66 cipher words give the reading exactly
+Status: read in part, open avenues. One cipher word = one printed group, everywhere in this folder. 59 of 66 cipher words give the reading exactly
 (7 holes); 285 of 299 cipher numbers give the reading's letter (docs/_replay.py). By letter: 11038 read (no hole); 11042 and
 11050 read by the short-text floor; 11041 read in part (5 holes in 27 words, all misprints or slips); 11035 decoded, not
 read (its two cipher words are names not yet identified). Mazzini's bare code numbers for people and places are a
@@ -52,38 +52,63 @@ All groups are transcribed from the printed edition (archive.org scrittieditiedi
 type. The doubts are numbers that do not give the word the context requires, numbers that sit next to a group, and the
 names. Each misprint is a hole in the count; none was changed to make the word.
 
-- 11035 g01 `IV.14.12.17.6.7.9.II.8.IV.2.` - read: castelai; checked: page image p. 6 (leaf = page + 13); a name; not identified.
-- 11035 g02 `I.13.3.II.3.6., etc.` - read: calf.; checked: page image p. 6 (leaf = page + 13); a name, abbreviated; not identified.
-- 11038 g08 `II.1.2.3.` - read: sul; checked: page image p. 113-114 (leaf = page + 13); printed '19.II.1.2.3.'; 19 is a code number used alone elsewhere in the letter, not part of the group.
-- 11038 g12 `II.14.III.14.15.11.12.I.1.II.1., etc.` - read: promess.; checked: page image p. 113-114 (leaf = page + 13); printed with spaces: 'II. 14. III. 14.15.11.12.I.1.II.1.'.
-- 11041 g03 `2.4.8.11.IV.13., etc.` - read: pre[s]en.; checked: page image p. 189-190 (leaf = page + 13); line I carried over; key gives preen, the s is not given.
-- 11041 g06 `IV.6.5.12.10.4.14.16.1.4., etc.` - read: trabo[c]ca[n]do; checked: page image p. 189-190 (leaf = page + 13); key gives trabocado; two letters not given.
-- 11041 g16 `3.2.1.IV.14.7.13.6.5., etc.` - read: [nel] centr.; checked: page image p. 189-190 (leaf = page + 13); as printed 3.2.1 goes on with line IV (= mid); III. is missing before it (III.3.2.1 = nel, as in the group after next).
-- 11041 g17 `V.3.12.14.5.` - read: [agite]; checked: page image p. 189-190 (leaf = page + 13); key gives aote; 12 printed where 1.2 is needed (V.3.1.2.14.5 = agite, twice in this letter).
-- 11041 g24 `VI.6.7.1.15.4., etc.` - read: [agir.]; checked: page image p. 189-190 (leaf = page + 13); key gives ocgir; context 'dovrebbero agir[e]'; not read.
-- 11041 g26 `6.7.III.5.4.17.` - read: alati; checked: page image p. 189-190 (leaf = page + 13); line I carried over; the surname Alati (Reggio Calabria).
-- 11042 g07 `II.1.V.1.V.2.6.12.` - read: #####; checked: page image p. 212-213 (leaf = page + 13); key gives sgilo; not read.
-- 11042 g08 `IV.1.12.` - read: da; checked: page image p. 212-213 (leaf = page + 13); printed 'IV.1.12.?' (question mark of the sentence).
-- 11042 g12 `I.2.3.4.9., etc.` - read: part.; checked: page image p. 212-213 (leaf = page + 13); printed '19.I.2.3.4.9.'; 19 is a code number (also '19.7.' earlier in the letter).
-- 11050 g01 `III.18.19.8., etc.` - read: ###.; checked: page image p. 326-327 (leaf = page + 13); key gives dap., an abbreviation not identified.
-- 11050 g04 `I.12.16.III.3.4., etc.` - read: cont.; checked: page image p. 326-327 (leaf = page + 13); printed '19.I.12.16.III.3.4.'; 19 is a code number.
-- Two readers: Claude's image transcription and the Gemini agent's (made separately) agree group for group in all five
+- 11035 g01 `IV.14.12.17.6.7.9.II.8.IV.2.` - read: castelai; checked: image, decode, transcription (second reader); page image p. 6 (leaf = page + 13); a name; not identified.
+- 11035 g02 `I.13.3.II.3.6., etc.` - read: calf.; checked: image, decode, transcription (second reader); page image p. 6 (leaf = page + 13); a name, abbreviated; not identified.
+- 11038 g08 `II.1.2.3.` - read: sul; checked: image, decode, transcription (second reader); page image p. 113-114 (leaf = page + 13); printed '19.II.1.2.3.'; 19 is a code number used alone elsewhere in the letter, not part of the group.
+- 11038 g12 `II.14.III.14.15.11.12.I.1.II.1., etc.` - read: promess.; checked: image, decode, transcription (second reader); page image p. 113-114 (leaf = page + 13); printed with spaces: 'II. 14. III. 14.15.11.12.I.1.II.1.'.
+- 11041 g03 `2.4.8.11.IV.13., etc.` - read: pre[s]en.; checked: image, decode, transcription (second reader); page image p. 189-190 (leaf = page + 13); line I carried over; key gives preen, the s is not given.
+- 11041 g06 `IV.6.5.12.10.4.14.16.1.4., etc.` - read: trabo[c]ca[n]do; checked: image, decode, transcription (second reader); page image p. 189-190 (leaf = page + 13); key gives trabocado; two letters not given.
+- 11041 g16 `3.2.1.IV.14.7.13.6.5., etc.` - read: [nel] centr.; checked: image, decode, transcription (second reader); page image p. 189-190 (leaf = page + 13); as printed 3.2.1 goes on with line IV (= mid); III. is missing before it (III.3.2.1 = nel, as in the group after next).
+- 11041 g17 `V.3.12.14.5.` - read: [agite]; checked: image, decode, transcription (second reader); page image p. 189-190 (leaf = page + 13); key gives aote; 12 printed where 1.2 is needed (V.3.1.2.14.5 = agite, twice in this letter).
+- 11041 g24 `VI.6.7.1.15.4., etc.` - read: [agir.]; checked: image, decode, transcription (second reader); page image p. 189-190 (leaf = page + 13); key gives ocgir; context 'dovrebbero agir[e]'; not read.
+- 11041 g26 `6.7.III.5.4.17.` - read: alati; checked: image, decode, transcription (second reader); page image p. 189-190 (leaf = page + 13); line I carried over; the surname Alati (Reggio Calabria).
+- 11042 g07 `II.1.V.1.V.2.6.12.` - read: #####; checked: image, decode, transcription (second reader); page image p. 212-213 (leaf = page + 13); key gives sgilo; not read.
+- 11042 g08 `IV.1.12.` - read: da; checked: image, decode, transcription (second reader); page image p. 212-213 (leaf = page + 13); printed 'IV.1.12.?' (question mark of the sentence).
+- 11042 g12 `I.2.3.4.9., etc.` - read: part.; checked: image, decode, transcription (second reader); page image p. 212-213 (leaf = page + 13); printed '19.I.2.3.4.9.'; 19 is a code number (also '19.7.' earlier in the letter).
+- 11050 g01 `III.18.19.8., etc.` - read: ###.; checked: image, decode, transcription (second reader); page image p. 326-327 (leaf = page + 13); key gives dap., an abbreviation not identified.
+- 11050 g04 `I.12.16.III.3.4., etc.` - read: cont.; checked: image, decode, transcription (second reader); page image p. 326-327 (leaf = page + 13); printed '19.I.12.16.III.3.4.'; 19 is a code number.
+Two readers: Claude's image transcription and the Gemini agent's (made separately) agree group for group in all five
   letters. No blind sheet: the text is clean print, not handwriting.
-- none other.
+- none other: every other group gives, with the key, a word that fits its sentence.
 
 ## Remaining gaps
 
 - 11041 (five holes), 11042 g07 (sgilo), 11050 g01 (dap.) - blocker: needs-physical-access. Saffi's copies in the Museo del
   Risorgimento, Rome, would show whether the slip is the copyist's or the printer's.
-- 11035, two names (castelai, calf.) - blocker: workable. Lead (from the Gemini agent, not checked by us): a footnote to
-  letter VMMMMCXLI (to Le Piane, 16 Apr 1870) names "l'orefice" as Alessandro Castellani, the Roman jeweller in Naples;
-  11035 speaks of "il gioielliere". Filed as decoded, not read until a source ties the name to Giarrizzo.
-- The bare code numbers (5., 7., 19., 20., 44., 55., 70., 71., and the letters B., D., Del., T.) - blocker: open-codes. No
+- 11035, two names (castelai, calf.) - blocker: workable. Lead (from the Gemini agent), footnote checked 17 Dec 2026 in the
+  edition's text: letter VMMMMCXLI (to Niccolò Le Piane, a Napoli, [Genova] 16 Apr 1870, p. 95) has "Mi duole
+  dell'orefice: (1)", and footnote (1) reads "Alessandro Castellani, romano (1824-1883), esule fino dal 1853. Dal 1867
+  aveva preso dimora a Napoli, dove fece parte del Comitato per l'Alleanza Repubblicana". The footnote exists as the
+  agent said but does not itself call him a jeweller (that is the letter's "orefice"); 11035 speaks of "il
+  gioielliere". Filed as decoded, not read until a source ties the name to Giarrizzo.
+- The bare code numbers (5., 7., 8., 9., 19., 20., 44., 55., 70., 71., and the letters B., D., Del., T.) - blocker: open-codes. No
   list of Mazzini's numbers for 1870 has been found.
 - Not in this target: 11036 (to Aristide Salvatori) - blocker: no-key-material. Lead: the p. 170 letter shows the chorus
   used beyond stanza 1 (verses 20-21); 11036 needs lines of up to 46 letters, so the whole chorus is the next key to test.
 
 ## Escalation
+
+Checklist (write-up, 17 Dec 2026):
+- [x] siblings: the volume's other cipher letters were swept (mazzini1870 profile step 3); the three other letters that
+  name this key (pp. 170, 255, 279-280) were read for it; 11036 (to Salvatori) does not fit it (Remaining gaps).
+- [n/a] clear-pages: a printed edition of Saffi's copies; the clear text is the letter itself and the editors give no
+  decipherment (PRIOR_ART.md).
+- [x] known-keys: the holes decoded with Byron, Foscolo and Berchet (below) and, at the write-up, with the Dante
+  Inferno I key of mazzini1859_lugano (mesel, asr, lpcin; 11035 qilanovh, alrr): nothing.
+- [x] print: the edition's footnotes, Cyphersolver issues and catalogue, web searches; Sinagra's pamphlet (online PDF)
+  seen at the write-up: other Manzoni choruses, not this one (PRIOR_ART.md).
+- [ ] key-rebuild: the stanza is fixed by Mazzini's own letter; the chorus past stanza 1 (p. 170) is untested on these
+  letters.
+- [x] retry: every hole retried with single-number changes and with the other keys (below).
+
+## Open avenues
+
+- 11035, two names (castelai, calf.): find a source tying Alessandro Castellani (footnote to VMMMMCXLI, p. 95, checked
+  17 Dec 2026) to Giarrizzo, and look for a Calf[...] in the Messina network in the volume's index.
+- The bare code numbers: a list of Mazzini's 1870 Dizionario numbers, if one survives.
+
+Details:
+
 
 - Single-number changes: for every hole, each number of the group was replaced in turn by every line and position of the
   key and scored against Italian word lists (wordfreq). 11041 g16 (III. missing) and g17 (12 for 1.2; one change also gives
@@ -98,7 +123,7 @@ names. Each misprint is a hole in the count; none was changed to make the word.
 ## Counting
 
 One cipher word = one printed group (66). Where a group runs over two words (11041 "[nel] centr.", 11042 "a decisione")
-it counts once. 34 groups are Mazzini's own ", etc." abbreviations, counted as read when every number gives the letter
+it counts once. 39 of the 66 groups carry ", etc."; 34 of the 59 that match are Mazzini's own abbreviations, counted as read when every number gives the letter
 he wrote; treating them as holes would give 25 of 66.
 
 ## Checks
