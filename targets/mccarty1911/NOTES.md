@@ -77,7 +77,9 @@ Catalogue 1462 (Daniel Bourdeau) pointed to the key cards CMXV.16.1557.1 and the
 
 Craig Vander Galien (with Gemini and OpenAI Codex as tools, all internal) pointed to the wire of 19 April 1911 from Francisco Vázquez Gómez (Washington) to Madero, care of Federico González Garza in El Paso, received at 4:08 p.m., which the CEHM lists as partly read (CMXV.16.1561.12-13) and which Vázquez Gómez gives in his *Memorias políticas 1909-1913*, part I, chapter XI (armistice section; antorcha.net, the text was not opened here). With `key.tsv` (the Clave G.A. card, transcribed by Dudout), pairs of the groups IEGBT AZLWF COGLP YTLWO give IE GB TA ZL WF CO GL PY TL WO = *armisticit* (one letter off the memoir's *armisticio*, o written t); PNIBK FIEMS give *de paz* and GOWBT HZOCQ give *trato* (the memoir has *tratos*). Reproduced here by hand from the card. He says the references to Chihuahua, Sonora, Coahuila, peace terms and commissions follow in the same order; that was not checked here.
 
-This is recorded as the sender's version of the wire, decoded in part (three words and *armisticio*), with the rest of the lot open. The telegram is not transcribed in full in this folder, so it is not in the word count above (39 of 41 words) and the class stays read in part. Credit: Craig Vander Galien (pointer to the wire and the memoir, application of the card), Brice Dudout (the card).
+This is recorded as the sender's version of the wire, decoded in part (three words and *armisticio*), with the rest of the lot open. Credit: Craig Vander Galien (pointer to the wire and the memoir, application of the card), Brice Dudout (the card).
+
+Issue #2636 (Vincent Johansson, GitHub OrjanLax345, AI-assisted, 17 Dec 2026) transcribed the whole wire and decoded the other runs with `key.tsv` unchanged (`transcription_1561-12-13.txt`, `decryption_1561-12-13.txt`, `reading_1561-12-13.md`): ZTWBG LZNKA MLMK PBZF GOTH = *triunfo está* (two pairs repaired, zt for zo and mk for mj), GTHBI BKHZN = *tregua* (gt for go, hb for wb; its a fused to the clear *atratare*), PYZQN ZAIBX = *con Méx* (n and x clear inside the run). Checked at the round-14 review: the typed text compared with the CEHM scan line by line and every pair redecoded from the card. The pencil notes of the time over the runs (*armisticio*, *riunf*, *esta*, *co mex*) and the vertical "(No se entiende)" show the receiver got that far and stopped. The contributor's statement that the wire had no mention in this repository is wrong (this section). Count 45 of 48 words (93.8%); not added to the 39 of 41 above, class unchanged (read in part). Credit: Vincent Johansson (full transcription and the remaining runs).
 
 ## Remaining gaps
 
@@ -87,6 +89,7 @@ This is recorded as the sender's version of the wire, decoded in part (three wor
 - 1432.1-4: GALEANA (the last pair CA, m for n) and GUERRERO (a stray EB, one pair lost) repaired by the sense - blocker: needs-physical-access; only the original telegram form would show whether the slip is the sender's or the typist's
 - 1695.2-2: the eight coded groups give only fragments with the card - blocker: too-short; 42 coded letters, the pencil gloss of the time stops at the same places and entry 114 of CMXV.18.1795.1, right after 1695.1-2, is blank, so the decipherer of the time did not finish it either; too little text to rebuild what the card does not give
 - BNDM 7105: KM after *acepta* and the stray G and B in *ca?bre?ra* - blocker: needs-physical-access; the two transcriptions agree, so the letters stand in the typed copy; only the sender's form would show the slip (the UNAM image was not opened at the review)
+- 1561.12-13: *armisticio*, *triunfo* and *tregua* rest on repaired pairs (five one-letter slips in the received copy) - blocker: needs-physical-access; only the sender's form, or the memoir's printed text (not opened), would settle them
 - FHFM folio 8502 (catalogue 4443): the rest of the letter of 9 July 1911, of which only four groups are printed - blocker: needs-physical-access; the Fondo Histórico Francisco I. Madero originals are not online
 
 ## Escalation
@@ -117,6 +120,7 @@ Done by an independent session after the PR was merged into the branch.
 | `key.tsv` | the "Clave G.A." card |
 | `VALIDATION.md` | the preregistered test of the card on sibling telegrams |
 | `transcription_1561-7-13.txt`, `decryption_1561-7-13.txt`, `reading_1561-7-13.md`, `translation_1561-7-13.md` | the telegram of 19 April in the Clave G.A. |
+| `transcription_1561-12-13.txt`, `decryption_1561-12-13.txt`, `reading_1561-12-13.md` | the wire of 19 April 1911 from Vázquez Gómez (Washington), CMXV.16.1561.12-13, in full (issue #2636, 17 Dec 2026) |
 | `translation_1695-1-2.md` | English of the telegram of 5 May 1911 (Marfa), made at the integration of PR #831 |
 | `../duron1911/siblings/` | the two telegrams of 5 May 1911: transcription, decryption, readings (Daniel Jalkut's files, PR #831, referenced from `profile.json`) |
 | `williams_4443/` | catalogue 4443 (9 July 1911): the four groups printed by Narváez 2011, decryption, `decode.py`, reading (issue #2530, 17 Dec 2026) |

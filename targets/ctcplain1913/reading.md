@@ -36,7 +36,7 @@ Chinese text with punctuation; {x} doubtful code (reading or source); [?] unread
 
 ## N20 | 13 June 1916 | Mukden (奉天) → Tokyo | JACAR B03050089400, PDF page 4
 
-陽電{悉}。已詢正隆，前{寄}爲替手形一六九號，由它向第三銀行請其停{付}，並{登}報三日，聲明前票作廢；再{向}該行商酌補付。季。文。
+陽電悉。已詢正隆，前寄爲替手形一六九號，由它向第三銀行請其停付，並登報三日，聲明前票作廢；再向該行商酌補付。季。文。
 
 ## N22 | 13 June 1916 | Tokyo → Mukden (奉天) | JACAR B03050089400, PDF page 13
 

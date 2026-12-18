@@ -1,32 +1,22 @@
 # Catalogue 8570: decode (state: decoded, not read)
 
-Marks: plain = sure (PR #1873 strict table, the key tested in T1, or fixed by the docket of item 274); {x} = probable (a value of
-the wider K0plus table outside the strict one, or the signature 祥); ‹code› = unresolved. One code = one character, counted as one word.
-Key: `key_k0plus.tsv` only. The 29-value extension that FAILED test T2 (see NOTES.md) is not used anywhere in these files.
+Marks: plain = sure (grade C in `key.tsv`: a parallel clear text, the docket of 8572, Sa Yintu 2199, the Paris 7157
+quotation, or the PR #1873 strict table); {x} = probable (grade P in `key.tsv`); [x] = proposed value (`proposals.tsv`: Yao
+#2182 or a context value of issue #2596), shown, not read; ‹code› = no value. One code = one character, counted as one word.
+Key of 17 Dec 2026 (`key.tsv`); decryption: `decryption-8570.txt`. The decode of 14 Dec 2026 (key_k0plus.tsv) is in the git history.
+The 29-value extension that FAILED test T2 (see NOTES.md) is not used.
 
-洪｜‹2787›‹3587›‹0794›會‹3102›約‹4430›‹2016›定有‹2852›‹7168›‹1725›‹2852›‹0092›‹4430›‹2016›{者}‹3729›請批准‹0219›‹6692›‹2852›續願‹4888›‹2016›{者}名‹3481›入約‹4481›‹7454›{催}‹2291›‹0017›‹7160›入約‹2291›件‹0791›‹6653›‹0794›{政}府不{必}批准{上}次‹4888›‹2016›之陸{地}‹1965›{例}約{即}{未}‹6653›批准‹3972›是‹0219›{例}‹0064›此次擬續‹2016›五約‹1923›於‹2852›‹0092›{未}經‹4430›‹2016›‹1725›先{即}‹3729›‹3876›入約辦{法}辦理如一‹1255›將批准本‹6653›‹0082›‹0794›{政}府‹6308›‹7063›{接}‹0187›請將{上}年‹4430›‹2016›三約‹7462›{催}批准本‹0791›宗‹0219›續‹2016›五約查‹3876›入約辦{法}如‹0794›‹6329›國‹7208›‹5152›‹2962›約‹5873›九十三‹3102›‹5873›二‹5912›{所}‹6281›‹7756›理{祥}‹7701›‹0000›
+洪｜[歌]悉和會[條]約畫押定有[期][限]在[期][內]畫押者應請批准[其][逾][期]續願[補]押者名[曰]入約[祇][須]{催}文並[附]入約文件[咨][送]和{政}府不{必}批准{上}次[補]押之陸{地}[戰]{例}約{即}{未}[送]批准‹3972›是[其]{例}[也]此次擬續押五約‹1923›於[期][內]{未}經畫押在先{即}應照入約辦法辦理如一[并]將批准本[送][去]和{政}府[轉][難]{接}[受]請將{上}年畫押三約‹7462›{催}批准本[咨]寄[其]續押五約查照入約辦法如和[解]國際[紛][爭]約[第]九十三[條][第]二[節]{所}[載]‹7756›理祥[魚]
 
-Holes in every sentence: decoded, not read. The fragments below are what the tested key gives; the gaps are not filled.
-- …會‹›約‹›‹›定有‹›… "… conference … convention(s) … fixed …"
-- …{者}‹›請批准 "those who … request ratification"
-- …續願‹›‹›{者}名‹›入約 "those who wish to … afterwards are called … 'acceding' (入約)"
-- …入約‹›件‹›‹›‹›{政}府，不{必}批准 "… accession … instrument … [to the …] Government, with no need of ratification"
-- {上}次‹›‹›之陸{地}‹›{例}約，{即}{未}‹›批准，‹›是‹›{例}‹› "the convention on the … laws … on land that we … last time
-  was not … ratified: this is the precedent(?)"
-- 此次擬續‹›五約 "this time [we] intend to … five more conventions"
-- …入約辦{法}辦理，如一 "… be handled by the accession procedure, uniformly". The first 辦 comes from one figure corrected on the
-  second shape sheet (LZ2): group 77 read 51344 by both passes, 51346 on the sheet, so code 4756 becomes 6756 = 辦 (strict table).
-  ‹7756› before 理 (near the end) is one figure from 辦 too, but the sheet confirmed the 7: it stays unresolved; 辦 there would only
-  be a restoration from sense and is not counted.
-- ‹›將批准本‹›‹›‹›{政}府 "… [send] the ratified copies … to the … Government"
-- 請將{上}年‹›‹›三約‹›{催}批准 "please … the three conventions … last year … press for ratification"
-- 續‹›五約，查‹›入約辦{法} "for the further five conventions, [follow] the accession procedure"
-- …約‹›九十三‹›‹›二‹›{所}‹›‹›理。{祥}‹›‹0000› "… convention … ninety-three … two … Xiang." (‹0000› is probably padding,
-  counted as a hole here.) The convention on the pacific settlement of disputes of 1907 has its accession clause in article 93 — context,
-  not a reading of ‹5873› or ‹3102›.
+Fragments: 此次擬續押五約 "this time [we] intend to sign five more conventions"; 入約辦法辦理 "to be handled by the accession procedure"; 請將{上}年畫押三約‹›{催}批准本[咨]寄 "please … the three conventions signed last year … the ratified copies … send".
 
-Shape sheet LZ2 also confirmed group 56 (43972, figure 2 = 3): ‹3972› before 是 stays unresolved.
+Docket: item 272 of vol. 3, 爲保和會條約畫押事, received 宣統元年九月初七. The 1907 conventions are the subject: 畫押 "signature",
+批准 "ratification", 入約 "accession", 和政府 "the Netherlands Government", 九十三 "ninety-three" (article 93 of the convention
+on the pacific settlement of disputes is its accession clause: context, not a reading of [條]). 63 % of the codes are sure, but
+40 proposed values ([期], [條], [戰], [紛][爭], [解] ...) sit in almost every clause, and the sentences hold only with them, so the
+telegram is decoded, not read. The convention titles ([解]... [紛][爭]約, 陸{地}[戰]{例}約) need a parallel text to be read.
+‹0000› at the end is padding and is not counted.
 
-Count: 164 characters; 71 sure, 21 probable, 0 restored, 72 unresolved. Given a value 92/164 (56%); sure 71/164 (43%).
-Holes (unresolved + probable) 93/164. Under the read bar (95 % of words read as sense) and under "read in part" (coherent sentences):
-neither. Shown so that others can improve the transcription or the key.
+Count: 163 characters; 103 sure, 16 probable, 40 proposed, 4 without a value. Sure 103/163 (63.2 %); holes 60.
+Holes in most sentences: decoded, not read (under 60 %, or the sentences hold only with the proposed values). Not counted in the
+target's extent. Shown so that others can improve the transcription or the key.

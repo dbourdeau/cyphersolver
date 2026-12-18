@@ -494,6 +494,37 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 294 tokens, 133 types, es-modern order 4: reading -2.022 per letter; random keys -2.539 (z 6.8); key annealed onto shuffled ciphertext best -1.805 (mean -1.843, z -6.8); annealer on the real text -1.854. Verdict: underdetermined.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "transcription",
+   "what": "PR #2588 (agp1p7, Feng-Yi (Hamilton) Wang, with an AI coding agent): 29 more untranslated telegrams of catalogue 1460 (1889-1909) transcribed from the CEHM viewer (agp1p7_extension_1889_1909/texts, sources.tsv). Four of them are in other systems (two- and three-figure groups) and were split off as a separate lead under the one-key rule.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "agp1p7 applied KEY_FROZEN.tsv unchanged to the 25 telegrams in the Clave del Sr. Presidente: 1,234 of 1,495 groups get a value (decode_and_verify.py; the maintainers re-ran it and matched all 25 coverage lines).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "contextual inference"
+   ],
+   "what": "agp1p7 proposed 61 new values (new_keys.tsv) from context and the alphabetical bounds of the frozen table (no order violation); coverage 1,321 of 1,495 groups. None is checked against a contemporary clear text.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "reading",
+   "what": "agp1p7 wrote Spanish readings and English translations of the 25 with a state line each (readings_es_en.md): four marked decoded, not read. Maintainers' strict count (strict_count.py; a word resting on a proposed value is a hole): 676 of 904 cipher words read in all 25, 472 of 606 in the 21 not marked decoded, not read. No reading review yet; the extension stays outside outcome.texts and the extent.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -573,6 +604,14 @@
     "role": "solution",
     "note": "Partial key from translated siblings, test, Spanish texts and English translations with AI assistance.",
     "date": "2026-12-14"
+   },
+   {
+    "who": "agp1p7",
+    "role": "transcription",
+    "note": "Feng-Yi (Hamilton) Wang: 29 telegrams of 1889-1909, with an AI coding agent; decodes of 25 with the frozen table, 61 proposed values and draft readings (not yet counted in the extent)",
+    "date": "2026-12-17",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2588",
+    "covers": "the 1889-1909 extension"
    }
   ],
   "notes": "Read in part, open avenues. Internal test only. No public freeze or Cyphersolver holdout certification. A pencil lo over 296 and prior access to nearby 1200 exclude 1202 from the blind score. All eight give 227/251. Seven eligible give 197/214. The earlier 1885 table is outside this extension.",
