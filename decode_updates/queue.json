@@ -9984,11 +9984,10 @@
    "records": {
     "R8755": {
      "decode_status": "Non-decrypted",
-     "proposed": "Non-decrypted",
-     "note": "Not read. Torcy to the French plenipotentiaries at Geertruidenberg (maréchal d'Huxelles, abbé de Polignac), Versailles, 3 April 1710; intercepted, endorsed 'Mr Blencowe cannot decypher them'. The dorse date '3 April 1709' is a slip for 1710 (f. 38r is dated 1710; Legrelle iv 546 n. 2 cites the letter under 3 April 1710 with the French copy in AE CP Hollande t. 223, not digitised). The letter opens in clear on f. 38r-38v (Vanderdussen's plea for the R.P.R. ministers); the DOC transcription omits it ('...'), so a transcription of the clear text is attached. Notation in the DOC: '11^0' = 110, '31^6' = 316, '311^' = 311, '7*29' = 729 (confirmed by the repeat '288 729'); otherwise the DOC agrees with the images. 690 cipher groups (285 distinct, values 1-823), a two-part code of 800+ values; no key fits (R8766, R8767, R587, Tomokiyo 11B, BnF fr. 6204 keys). R8756 is a different code (queued under villars1710).",
-     "reading": null,
+     "proposed": "Partially decrypted",
+     "note": "Read in part (18 Dec 2026, key and reading by prinz and GPT-6.3 Astra, cyphersolver issue #2665): the French minute of this letter is in AE Correspondance politique Hollande 54CP/223 ff. 196r-198r (La Courneuve, online), and the plenipotentiaries' 1710 dispatches in 54CP/223-225 use the same code with interlinear decipherments; 285 values rebuilt, 398 of 455 words read. Earlier note: Torcy to the French plenipotentiaries at Geertruidenberg (maréchal d'Huxelles, abbé de Polignac), Versailles, 3 April 1710; intercepted, endorsed 'Mr Blencowe cannot decypher them'. The dorse date '3 April 1709' is a slip for 1710 (f. 38r is dated 1710; Legrelle iv 546 n. 2 cites the letter under 3 April 1710 with the French copy in AE CP Hollande t. 223, not digitised). The letter opens in clear on f. 38r-38v (Vanderdussen's plea for the R.P.R. ministers); the DOC transcription omits it ('...'), so a transcription of the clear text is attached. Notation in the DOC: '11^0' = 110, '31^6' = 316, '311^' = 311, '7*29' = 729 (confirmed by the repeat '288 729'); otherwise the DOC agrees with the images. 690 cipher groups (285 distinct, values 1-823), a two-part code of 800+ values; no key fits (R8766, R8767, R587, Tomokiyo 11B, BnF fr. 6204 keys). R8756 is a different code (queued under villars1710).",
+     "reading": "targets/geertruidenberg/reading_torcy.md",
      "sent": false,
-     "reading_not_needed": true,
      "fields": {
       "sender": "Jean-Baptiste Colbert, marquis de Torcy",
       "receiver": "the French plenipotentiaries at Geertruidenberg, the maréchal d'Huxelles and the abbé Melchior de Polignac",
