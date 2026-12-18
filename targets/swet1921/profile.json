@@ -3665,6 +3665,138 @@
         "from": "Berlin",
         "to": "Moscow"
       }
+    },
+    {
+      "id": "621",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH I.301.8.660 part 1, middle message · catalogue 11197",
+      "date": "9 July 1921",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin to Moscow",
+      "language": "Russian",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 52,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/621/cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "good",
+        "source": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=96",
+        "notes": "Handwritten Polish interception copy, one pass, with a blind second pass on all 52 groups (identical). Counts the opener and 51 body fields, excluding the service counter 00025. Address line reads Litvinov, Moscow; Berlin 91."
+      },
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      }
+    },
+    {
+      "id": "619",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH I.301.8.660 part 1, PDF pp. 104 lower-105 upper · catalogue 11213",
+      "date": "8 July 1921",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin to Moscow",
+      "language": "Russian",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 70,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/619/cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=104",
+        "notes": "Handwritten Polish interception copy, one pass, no second pass. Counts the opener and body fields, excluding two service counters. Illegible digits are marked ?. Berlin 93."
+      },
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      }
+    },
+    {
+      "id": "676",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH I.301.8.660 part 1, PDF p. 76, typed · catalogue 11202",
+      "date": "20 July 1921",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin via Riga to Moscow",
+      "language": "Russian",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 115,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/676/cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=76",
+        "notes": "Typed Polish interception copy, one pass plus a blind second pass (115 groups, 7 differ: overstruck digits, see verification/ext2/SECOND-PASS.md). Counts the opener and body fields, excluding four service counters. Polpred Riga, Berlin 81."
+      },
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      }
+    },
+    {
+      "id": "322",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH I.301.8.660 part 1, PDF pp. 55-56 · catalogue 11214",
+      "date": "3 May 1921",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin to Moscow",
+      "language": "Russian",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 173,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/322/cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=55",
+        "notes": "Handwritten Polish interception copy, one pass, no second pass. Counts the opener and body fields after removing three copy doublons (82792, a second 00242, 44129), excluding six service counters. Berlin 189 (service 26)."
+      },
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      }
     }
   ],
   "system": {
@@ -3707,10 +3839,11 @@
       "cleartext context",
       "crib"
     ],
-    "human_role": "Craig Vander Galien reviewed the earlier edition. The additional reading of 458 has had internal model review.",
+    "human_role": "Craig Vander Galien reviewed the earlier edition. The additional reading of 458 has had internal model review. Nos. 621, 619, 676 and 322 have a single model reader of the Russian and no human reader.",
     "models": [
       "OpenAI Codex",
-      "Google Gemini"
+      "Google Gemini",
+      "Anthropic Claude"
     ]
   },
   "solution": [
@@ -3852,6 +3985,69 @@
       "kind": "verification",
       "what": "Claims review: nos. 181, 269, 446, 0120, 240, 241 and 278 of 21 April are marked decoded, not read, and left out of the word count, which is now 5648/7407 over 104 bodies.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "prediction",
+      "what": "Order 007 (width 30) and length 234 digits (fill 1) read from the indicator groups of 621, taken from the sealed bank without any search.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "verification",
+      "what": "One measurement of 621 with the frozen table: mean 1.478 per pair against a best of -1.276 over 1,999 permuted controls (mean -1.833, sd 0.188; 0/1,999 at or above). The protocol and the SHA-256 of the transcription were fixed locally before the measurement.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "reading",
+      "what": "The 117 pairs read as one Russian message in 28 words: 26 sure, 1 probable, 1 restored after the measurement. One pair near the start decodes to an unresolved sign.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "transcription",
+      "what": "One transcription pass of Nos. 621, 619, 676 and 322 from the Polish interception copies (CAW-WBH I.301.8.660 part 1), frozen by SHA-256 before the measurement. A second, blind pass by a different model agrees on 52/52 groups of 621 and on 108/115 of 676 (7 groups with overstruck digits).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "prediction",
+      "what": "Orders and lengths for 621 (007, fill 1), 619 (091, fill 3) and 676 (007, fill 0) were read from the indicator groups against the sealed order bank; no search, no refit. For 676 the late indicator group 37007 is ambiguous (0/8 overstrike) and was kept because it makes the two indicators equal.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "control",
+      "what": "One measurement per document against 1,999 permuted controls (same group-shape classes, same order and fill): 621 1.478 per pair (best control -1.276), 619 0.831 (-1.238), 676 1.325 (-1.385), 322 0.9495 (-1.034); 0/1,999 controls at or above in each case. The pre-fixed criterion was rank 1 and best control + 0.30. The protocol was hashed locally only, not published before the measurement (convention of #1014 not met).",
+      "technique": [
+        "statistical test"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "solver",
+      "what": "No. 322 (indicator 081, not in the order bank): width 22 found by two-stage annealing (column pairing from the pair statistic, then pair order) after a sweep of widths 14-44 on the observed message; controls underwent the same full search.",
+      "technique": [
+        "simulated annealing"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "solver",
+      "what": "No. 193 (catalogue 11199, indicator 071, 486 digits): order search over widths 12-40 (even widths by two stages, width 27 with 60 restarts) found no order that stands out (best -0.48, -0.57, -1.12). Not measured, not read.",
+      "technique": [
+        "simulated annealing"
+      ],
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "reading",
+      "what": "Readings by one model reader, who also ran the measurement. Words restored after the measurement by a one-digit repair are listed apart and not counted: 621 1, 619 6, 676 1, 322 14.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -3892,6 +4088,18 @@
         "role": "pointer",
         "date": "2026-12",
         "note": "Russian Wikipedia sample in the Stomoniakov target used for the statistical check."
+      },
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-18",
+        "note": "The frozen table key.tsv (SHA-256 7d0a1868...) and the order bank were applied unchanged to Nos. 621, 619, 676 and 322; no cell refitted."
+      },
+      {
+        "who": "dudout",
+        "role": "solution",
+        "date": "2026-12-18",
+        "note": "Extension to Nos. 621, 619, 676 and 322: transcription, order prediction (621, 619, 676) and search (322), one measurement per document, readings. Prepared with Claude agents."
       }
     ],
     "texts": [
@@ -6877,6 +7085,82 @@
         "holes": 10,
         "read_share": 0.893617,
         "note": "The count treats two damaged runs as one hole each. The interlinear corrections form part of the primary transcription. See alternatives.tsv and NOTES."
+      },
+      {
+        "doc": "621",
+        "label": "No. 621 · catalogue 11197",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "texts/621/cipher.txt",
+        "decryption": [
+          "texts/621/literal.txt",
+          "texts/621/pairs.tsv"
+        ],
+        "reading": "texts/621/ru.txt",
+        "translation": "texts/621/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "Kopp to Litvinov (address line): everything depends on Peters's earliest return to Germany; the writer expects his arrival in Berlin.",
+        "cipher_words": 28,
+        "holes": 2,
+        "read_share": 0.928571,
+        "note": "read_share counts sure words only (the project's strict rule); probable, restored-after-measurement and unresolved words are holes. Words restored after the measurement are not counted. One reader, who also ran the measurement; no human reader of the Russian. See verification/ext2/FICHE-LECTURE.md for both rates."
+      },
+      {
+        "doc": "619",
+        "label": "No. 619 · catalogue 11213",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "texts/619/cipher.txt",
+        "decryption": [
+          "texts/619/literal.txt",
+          "texts/619/pairs.tsv"
+        ],
+        "reading": "texts/619/ru.txt",
+        "translation": "texts/619/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "Kopp to Chicherin: Peters's absence delays matters; a visa issued by Radek to a Foreign Trade employee, and a request for sanction.",
+        "cipher_words": 36,
+        "holes": 14,
+        "read_share": 0.611111,
+        "note": "read_share counts sure words only (the project's strict rule); probable, restored-after-measurement and unresolved words are holes. Words restored after the measurement are not counted. One reader, who also ran the measurement; no human reader of the Russian. See verification/ext2/FICHE-LECTURE.md for both rates."
+      },
+      {
+        "doc": "676",
+        "label": "No. 676 · catalogue 11202",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "texts/676/cipher.txt",
+        "decryption": [
+          "texts/676/literal.txt",
+          "texts/676/pairs.tsv"
+        ],
+        "reading": "texts/676/ru.txt",
+        "translation": "texts/676/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "Mikhalsky's report of the French government's view that the Soviet government will not cope with the food crisis, and of anti-Soviet action.",
+        "cipher_words": 70,
+        "holes": 10,
+        "read_share": 0.857143,
+        "note": "read_share counts sure words only (the project's strict rule); probable, restored-after-measurement and unresolved words are holes. Words restored after the measurement are not counted. One reader, who also ran the measurement; no human reader of the Russian. See verification/ext2/FICHE-LECTURE.md for both rates."
+      },
+      {
+        "doc": "322",
+        "label": "No. 322 · catalogue 11214",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "texts/322/cipher.txt",
+        "decryption": [
+          "texts/322/literal.txt",
+          "texts/322/pairs.tsv"
+        ],
+        "reading": "texts/322/ru.txt",
+        "translation": "texts/322/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "Kopp to Chicherin: Polish policy on anti-German sanctions, the Polish-Lithuanian conference, the Polish army and currency; numbers passed on to Berzin and Davydov.",
+        "cipher_words": 90,
+        "holes": 17,
+        "read_share": 0.811111,
+        "note": "read_share counts sure words only (the project's strict rule); probable, restored-after-measurement and unresolved words are holes. Words restored after the measurement are not counted. One reader, who also ran the measurement; no human reader of the Russian. See verification/ext2/FICHE-LECTURE.md for both rates."
       }
     ],
     "fraction_read": 0.762522,
