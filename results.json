@@ -14,6 +14,22 @@
    ],
    "rows": [
     {
+     "target": "Four Latin recipes with cipher words, added in a 15th-century hand to a German medical miscellany copied before 1435, Wellcome Collection MS.105, f. 101v col. 2, with the front-flyleaf sign list (catalogue 3900; contributed by William L. L. Williams V, PRs #2594, #2631)",
+     "date": "15th century (codex copied before 1435)",
+     "landed": "17 Dec 2026",
+     "extent": "partial (6 of 9 cipher words)",
+     "result": "**Key recovered from ciphertext-only** (William L. L. Williams V with Google Gemini and Anthropic Claude): one invented sign per letter, used only for the key words of four recipes; the clear Latin of Recipe 1 gives ad mamillas and lac, whose seven letters give d____s and _c_l_s in the next recipes before any other value is set (dentes, oculos; 5,000 random keys at most 2 of 6 words). The front-flyleaf sign list is the scribe's alphabet a-u, x (8 of 8 shared signs in place; 100,000 shuffles at most 5) and gives SX = r. Blind sheets WB and WF. 6 of 9 cipher words with nothing supplied, 43 of 44 signs valued. Open: sign SH of the plant words ru#ias r[o]sas (rubias rosas would need SH = b; not the flyleaf's b, f or g), and two letters the scribe did not write; too short for the statistical test.",
+     "where": "[`targets/wellcome105/`](targets/wellcome105/) · [write-up](https://cyphersolver.com/wellcome105.html)"
+    },
+    {
+     "target": "Roberto Hernández Fernández (Tepic) → General Plutarco Elías Calles (Torreón), cipher telegram, FAPECFT, Archivo Plutarco Elías Calles, El Colegio de México MX CM_CFCE_0020_3430 p. 1 (UNM Calles 3520; catalogue 10816; contributed by fauxnatty, PR #2627)",
+     "date": "3 March 1924 (Torreón stamp 8 March 1924)",
+     "landed": "17 Dec 2026",
+     "extent": "partial (46 of 67 cipher words)",
+     "result": "**Key recovered from ciphertext-only** (fauxnatty with OpenAI Codex, PR #2627): a fixed letter substitution whose alphabet is the QWERTY letter keys read backwards from the bottom right (a = M, b = N, c = B …), found from the repeats PYC, AMOM and M YV (que, para, a Ud.) and long words; the rule re-enciphers all 340 letters; statistical test pass (z 7.4 and 16.2). 46 of 67 cipher words exact; the reading follows the message to the end with 27 marked letter changes in 21 words, four of them conjectures. On behalf of J. M. Terán, a man sent to report by telegraph and ask for orders has not come back. A second transmission (MX CM_CFCE_0020_3752 p. 17) repeats every defect; the clear exchange of 5 March names J. M. Terán and Samuel Yúdico as the key holders. Open: the 21 changed words; H, Q, E and R from the layout only; no person has checked the full transcription.",
+     "where": "[`targets/tepic1924/`](targets/tepic1924/) · [write-up](https://cyphersolver.com/tepic1924.html)"
+    },
+    {
      "target": "A Sforza agent in Genoa → the Duke of Milan (Signoria Vostra), five unsigned cipher slips, ASMi Carteggio Visconteo-Sforzesco cart. 1598 nos. 90, 91, 108 (upper slip), 109, 110 (DECODE R5564, R5565, R5582, R5583, R5584; catalogue 2639, narrowed to the R5582 lower slip; contributed by Jakub Frąckiewicz, issue #2611)",
      "date": "undated, about 1457-1458 (inferred)",
      "landed": "17 Dec 2026",
@@ -4435,6 +4451,30 @@
    ],
    "rows": [
     {
+     "target": "**Giuseppe Mazzini (Milan) → Aristide Salvatori**, letter VMMMMCXIII, Edizione Nazionale vol. LXXXIX pp. 40-42, printed from a copy of the R. Commissione (catalogue 11037; contributed by William L. L. Williams V, PR #2626)",
+     "date": "14 Mar 1870",
+     "landed": "17 Dec 2026",
+     "extent": "partial (16 of 19 cipher words)",
+     "result": "**Read after matching with key from external sources**: Foscolo's Dei Sepolcri, verses 1-7, as the verse key, identified by the contributor's Gemini agent; 107 of 112 numbers give the reading's letter, 2,000 shuffled keys at most 1 word, and the maintainers' own decode agrees. The Florentine republicans are many but disorganised and without leaders; Salvatori is to contact Andrea Gianelli at via Porta Rossa 14. Open: firen[ze], p[rimo], pia[n] from two misprints (VLL. for VII., digit 1 for I.); 11036, to Salvatori in another key, stays open.",
+     "where": "[`targets/mazzini1870salvatori/`](targets/mazzini1870salvatori/) · [write-up](https://cyphersolver.com/mazzini1870salvatori.html)"
+    },
+    {
+     "target": "**Giuseppe Mazzini (Genoa) → Sara Levi Nathan (Lugano)**, nine cipher letters, Mazzini, Scritti editi ed inediti, Edizione Nazionale vol. LXXXIX (Epistolario LVI, Imola 1940), letters VMMMMCLIX, VMMMMCLX, VMMMMCXLVI, VMMMMCLXXVIII, VMMMMCLXXXI, VMMMMCCXLIV, VMMMMCCLI, VMMMMCCLV, VMMMMCCLVIII (catalogue 11039, 11040, 11043-11049; contributed by William L. L. Williams V, PR #2595)",
+     "date": "Apr-Jul 1870",
+     "landed": "17 Dec 2026",
+     "extent": "partial (94 of 103 cipher words)",
+     "result": "**Read after matching with key from external sources**: Mazzini's verse book cipher (Roman numeral = line, Arabic number = letter of the line) with the first stanza of Byron's Childe Harold III in Byron's ten printed lines, identified by the contributor's Gemini agent on 11047 and applied unchanged to the other letters (held out: 71 words; 2,000 shuffled keys at most 4); every group transcribed twice from the page images. 407 of 429 numbers give the reading's letter. Mazzini means to act from Sicily in mid-August, asks Sara Nathan to meet him and Janet at Rapallo, and follows the bands in Lombardy and Tuscany. Open: nine holes, each a misprinted number or a disagreement with the editors' Italian translation (two groups of 11039 unread); the autographs (Museo del Risorgimento, Rome) not seen. Sinagra's pamphlet prints an unattributed key sheet of the same stanza in a nine-line numbering, applied to no letter.",
+     "where": "[`targets/mazzini1870/`](targets/mazzini1870/) · [write-up](https://cyphersolver.com/mazzini1870.html)"
+    },
+    {
+     "target": "**Adam Ludwig Lewenhaupt (Riga) → Charles XII**, cipher dispatch of 7 April 1707, Riksarkivet, Livonica II, SE/RA/2402/2402.1/C/III/122, digital volume R0000913, images 00182, 00183 and 00185 (uncatalogued; contributed by Viktor Kvant with AI agents, PR #2481)",
+     "date": "7 Apr 1707",
+     "landed": "15 Dec 2026",
+     "extent": "partial (450 of 467 cipher words, 96.36%; 00185 at 89.8%)",
+     "result": "**Read after matching with key from external sources**: the 795-code nomenclator of Brice Dudout's lewenhaupt1706 target, 93.2% coverage on the first two spreads, corrected in six places and extended by 33 codes (319 entries), frozen and time-stamped (RFC 3161) and measured once on the unopened spread 00185 (509 groups, lex 0.6369 against a best control of 0.2935, z = +11.43, 0 of 200). The dispatch reports the Russian build-up at Dunaburg, regiments in Polish Livonia and the pledging of Lewenhaupt's property to outfit a regiment. A second pre-registered test against the blind-read contemporary gloss of the duplicate (00188-00191) passed on the fresh page 00191 (0.7957 against a best control of 0.2823, 0 of 200; Brice Dudout, PR #2632) and filled eight holed words. Open: 15 holes on 00185, among them 682, 442 and 632, whose probable values the gloss contradicts; code 290; leaves 00184 and 00186 not transcribed; a person's check of the digits; stays open (reading grades A and B from an AI review; the first two spreads cannot test the key).",
+     "where": "[`targets/lewenhaupt1707/`](targets/lewenhaupt1707/) · [write-up](https://cyphersolver.com/lewenhaupt1707.html)"
+    },
+    {
      "target": "Lu Zhengxiang (The Hague) → the Qing Foreign Ministry (Waiwubu), eight telegrams of the Chinese minister 陸徵祥 in the Hong (洪) code book of 1902, First Historical Archives of China, 晚清國際會議檔案 vol. 2 items 91, 94, 96 and vol. 3 items 272-278 (catalogue 8567-8574; first work by Brice Dudout, PRs #2311 and #2316; parallels by Luxia, issue #2596)",
      "date": "1907-1910",
      "landed": "14 Dec 2026 (parallels 17 Dec 2026)",
@@ -4473,14 +4513,6 @@
      "extent": "partial (the two letters: 1,184 of 1,204 cipher words, 98.3%)",
      "result": "**Read after matching with key from external sources** (R5464): Jakub Fr&#261;ckiewicz (issue #2581) matched R5464 to Federico da Montefeltro's key sheet of 10 June 1457, Biblioteca Statale di Cremona, ms. Albertoni 97, f. 75r (DECODE R2853; the key of targets/montefeltro1458, catalogue 2411 and 2633), made a new sign list and read the whole letter: 943 of 953 words unmarked (98.9%), decode reproduced on 83 of 83 rows. The writer (Federico, inferred) reports his envoy Pierofelice's mission to the King of Sicily: a league for the defence of the states and a contract shared in thirds with the Pope, no attack without the Florentines (probably mid-1458 to early 1460, inferred). It replaces the 72% reading of 13 Dec 2026 (the project's CTTS key with 14 values changed by William L. L. Williams V; Prabal Gupta's key first), of whose 610 read words 433 agree. R5463 (a cipher teacher to Messer Zohane Antonio), key from the ciphertext: 241 of 251 words (96.0%) by Jakub Fr&#261;ckiewicz (issue #2533) on Prabal Gupta's transcription and key. One AI-assisted reader for each; images checked here at one row. The box's other letters: decoded, not read",
      "where": "[`targets/sforza1597/`](targets/sforza1597/) · [write-up](https://cyphersolver.com/sforza1597.html)"
-    },
-    {
-     "target": "**Adam Ludwig Lewenhaupt (Riga) → Charles XII**, cipher dispatch of 7 April 1707, Riksarkivet, Livonica II, SE/RA/2402/2402.1/C/III/122, digital volume R0000913, images 00182, 00183 and 00185 (uncatalogued; contributed by Viktor Kvant with AI agents, PR #2481)",
-     "date": "7 Apr 1707",
-     "landed": "15 Dec 2026",
-     "extent": "partial (442 of 467 cipher words, 94.65%; 00185 at 85.0%)",
-     "result": "**Read after matching with key from external sources**: the 795-code nomenclator of Brice Dudout's lewenhaupt1706 target, 93.2% coverage on the first two spreads, corrected in six places and extended by 33 codes (319 entries), frozen and time-stamped (RFC 3161) and measured once on the unopened spread 00185 (509 groups, lex 0.6369 against a best control of 0.2935, z = +11.43, 0 of 200). The dispatch reports the Russian build-up at Dunaburg, regiments in Polish Livonia and the pledging of Lewenhaupt's property to outfit a regiment. Open: the glossed duplicate 00187R-00190 and leaves 00184 and 00186L (unopened, workable), 22 holes on 00185, 14 codes seen after the measurement (not in the frozen key), code 290, a person's check of the digits; stays open (reading grades A and B from an AI review; the first two spreads cannot test the key).",
-     "where": "[`targets/lewenhaupt1707/`](targets/lewenhaupt1707/) · [write-up](https://cyphersolver.com/lewenhaupt1707.html)"
     },
     {
      "target": "**Hussey (Moscow) → V. K. Wellington Koo (Peiping)**, telegram R29, Columbia University RBML, V. K. Wellington Koo papers (4078997), KOO-0023-015, Peiping journal no. 0035, Columbia Global Centers Koo exhibition vol. 1, PDF p. 20 left (catalogue item 7141; contributed by prinz-ai, AI-assisted)",
@@ -5225,6 +5257,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Giuseppe Mazzini (Genoa) → Alfonso Giarrizzo (Messina)**, five cipher letters, Edizione Nazionale vol. LXXXIX, letters VMMMMLXXXVI, VMMMMCLII, VMMMMCLXXXVIII, VMMMMCCVII, VMMMMCCLXVI, printed from Aurelio Saffi's copies (catalogue 11035, 11038, 11041, 11042, 11050; contributed by William L. L. Williams V, PR #2598)",
+     "date": "9 Feb - Jul 1870",
+     "landed": "17 Dec 2026",
+     "extent": "partial (57 of 64 cipher words in four letters; read in part, open avenues)",
+     "result": "**Read with known key**: the key Mazzini names to Giarrizzo on 27 June 1870 (p. 255; also pp. 170, 279-280), the first stanza of Manzoni's chorus for Ermengarda (Adelchi IV) as Manzoni printed it, except that six groups need line VI to begin 'Guardo' for 'Sguardo'; 285 of 299 numbers give the reading's letter, 2,000 shuffled keys at most 2 words. Spread the work to all the secondary towns; two months are needed; if the bands in Calabria revive or the centre or the north rises, act; the rising of a people must not depend on a fixed day. Open: five misprints or slips in 11041, one word each in 11042 and 11050, the two names of 11035 (decoded, not read), the bare number code; Saffi's copies not seen.",
+     "where": "[`targets/mazzini1870giarrizzo/`](targets/mazzini1870giarrizzo/) · [write-up](https://cyphersolver.com/mazzini1870giarrizzo.html)"
+    },
     {
      "target": "**Nicodemo Tranchedini (Florence) → Francesco Sforza**, two cipher postscripts signed \"Idem Nicodemus\", Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco cart. 1597 nos. 133 and 135 (DECODE R5433, R5435; catalogue 2412; contributed by Jakub Frąckiewicz, issue #2570)",
      "date": "undated (1451-55, inferred)",
