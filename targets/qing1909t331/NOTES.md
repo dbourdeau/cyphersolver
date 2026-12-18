@@ -149,6 +149,9 @@ As sent (evidence in `hong7150/README.md`, "The five disagreements"):
 - Transcription: 7150 gives 贊 = 6421 and 大 = 1211, where this transcription has 6422 and 1215; our readers also read
   6421 and 1211 in this telegram. Our readers read 2328 for 2228, but 7150's 決 group is itself unsettled (2324 or
   2328). 7150 gives 見 = 6611, as read here (our readers read 4611). Item 139 has 先, not 允, after 均經 on the facsimile.
+- 1402 律 in the 7150 table (`hong7150/key_hong7150.tsv`, H1-B frozen, one occurrence on an unsettled group) is a slip
+  (17 Dec 2026): 1402 is 川 in four places in `targets/luzhengxiang1907/parallels.tsv` (pairs V2-106, V2-120 twice,
+  V2-137; issue #2596), and 律 is 1422 (grade C in `key.tsv` here). The frozen table is kept as sent.
 
 ## Values and counts sent by Jason Yao (issues #2175, #2182, #2184, 14 Dec 2026)
 

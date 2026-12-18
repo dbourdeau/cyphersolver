@@ -1,6 +1,6 @@
 # Andrés G. García (El Paso) to Cándido Aguilar, May 1916: consular telegram no. 15 (catalogue 5756)
 
-Status: in progress (split from PR #1893 on 17 Dec 2026; read, 9 of 9 cipher words; write-up and claims review not yet done)
+Status: read, 9 of 9 cipher words (key recovered from ciphertext-only by akmathes, PR #1893). Written up 17 Dec 2026 (`docs/garcia1916.html`); the claims review is pending.
 
 The key, transcription, decryption, reading and translation are akmathes's (Allen Matheson), from PR #1893
 (`targets/fapecft1916_more/`, head 93691b94c, 13 Dec 2026), issue #1885. This folder holds the one telegram of that
@@ -16,8 +16,8 @@ that head (`SHA256SUMS.txt`); only `replay_config.json` is cut down to this key.
 Catalogue 5756. FAPECFT, Fondo Álvaro Obregón, inv. 78 f. 38; University of New Mexico facsimile, fapecft item 504, PDF
 p. 38 ([scan](https://econtent.unm.edu/digital/api/collection/fapecft/id/504/download#page=38)). A one-sheet consular
 telegram, no. 15, signed Andrés G. García, routed to the Secretary of Foreign Relations (Cándido Aguilar). The signature
-gives G as the middle initial; the catalogue entry has C. The day of the date is blank on the form; the catalogue entry
-infers it from the 7 May archive sequence. 63 cipher letters in two runs.
+gives G as the middle initial; the catalogue entry has C. The day of the date is blank on the form as transcribed; the catalogue entry
+calls it faint in the header and infers it from the 7 May archive sequence (not rechecked on the scan). 63 cipher letters in two runs.
 
 ## What the telegram says
 
@@ -45,13 +45,14 @@ division and accents are editorial. Counting: each word inside ⟦ ⟧ is one ci
 
 ## Transcription doubts
 
-- signature and date (f. 38) - read: Andrés G. García; May, day blank; checked: image, an independent facsimile pass for the cipher (akmathes).
+- signature and date (f. 38) - read: Andrés G. García; May, day blank; checked: image, decode (both are clear words outside the cipher, so the decode does not bear on them), an independent facsimile pass for the cipher (akmathes).
 
-No person has compared the transcription with the scan; the scan was not reopened in this integration.
+The maintainers' review of PR #1893 (dbourdeau, 11 Dec 2026, written with an AI agent) compared p. 38 of the scan with the
+transcription and found that it matches. No person has compared them; the scan was not reopened in this integration.
 
 ## Remaining gaps
 
-- Nothing in the cipher is unread. The day of the month is blank on the form (a dating question, not a cipher gap); a dated dispatch register or a duplicate would fix it.
+- Nothing in the cipher is unread. The day of the month is blank on the form, or faint by the catalogue entry (a dating question, not a cipher gap); a dated dispatch register or a duplicate would fix it.
 - The pairs of the key that do not occur in the 63 letters have no value - blocker: too-short; only another telegram in this key could supply them.
 
 ## Escalation
@@ -62,6 +63,11 @@ No person has compared the transcription with the scan; the scan was not reopene
 - [x] print - the *Libro Rojo* entry above; the Cyphersolver submissions; the full Fabela and Narváez (2019) editions have not been seen.
 - [x] key-rebuild - not needed for the text.
 - [x] retry - the held-out half reads with no new pair.
+
+Escalation re-run on 17 Dec 2026 (round 12 of the review): the catalogue and `research/leads.json` were searched for
+other El Paso consular telegrams of 1915–1917 and for this key; none was found, so no sibling can supply the pairs that
+do not occur. Nothing in the cipher is unread, so no further step applies. The text is read under the read bar (9 of 9
+cipher words, no hole; under 40 words, the floor was not needed).
 
 ## Prior work
 

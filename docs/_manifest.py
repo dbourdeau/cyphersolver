@@ -119,6 +119,11 @@ PAGES = [
          blurb='Cipher letters of Federico da Montefeltro, count of Urbino, to the Duke of Milan, and one of Count Jacopo Piccinino in the same key: Piccinino&rsquo;s double game with the King of Aragon, the war on Sigismondo Malatesta, the plague in Urbino and the price of giving back Assisi. Jakub Fr&#261;ckiewicz matched them to Federico&rsquo;s key of 10 June 1457 in the chancery&rsquo;s register (Cremona, Albertoni 97 f. 75r) and read them; 2,428 of 2,446 cipher words read, one name sign open.',
          quote='&ldquo;me ne so acertato et charamente veduto che ello ingana Re de Aragona et mi&rdquo;',
          rights='Letters: Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 nos. 81, 82, 85, 89 and cart. 1597 no. 165, via DECODE R5555, R5556, R5559, R5563, R5465 (images not republished); key: Biblioteca Statale di Cremona, ms. Albertoni 97 f. 75r, via DECODE R2853'),
+    dict(slug='genova1458', footer_date='December 2026', label='A Sforza agent in Genoa, 1457-58', year='undated, about 1457&ndash;1458 (inferred)', y=1458.1, place='Genoa &rarr; the Duke of Milan', st='partial', stt='key from the ciphertext &middot; partial',
+         title='A Sforza agent in Genoa on the Doge and the French party: five cipher slips (about 1457&ndash;1458)',
+         blurb='Five unsigned cipher slips from Genoa in the Sforza key box in Milan (cart. 1598 nos. 90, 91, 108, 109, 110): the gentlemen of the French party press the Doge and pay for galleys, the Duke of Calabria is back at Marseille with archers and galleys, and Iacomo dal Fiescho comes to treat with the Doge, who has hay gathered in the Castelletto. One key, recovered from the ciphertext alone by Jakub Fr&#261;ckiewicz and tested on two held-out letters, reads 750 of 773 cipher words. The open rectangle read <i>Re de Aragona</i> stays a hypothesis.',
+         quote='&ldquo;Lo Doxe fa congregare grande quantit&agrave; de feno in Castelleto, signo di timore et di futura novit&agrave;&rdquo;',
+         rights='Archivio di Stato di Milano, via DECODE (images not reproduced); sign lists, key and readings by Jakub Fr&#261;ckiewicz with Anthropic Claude (issue #2611)'),
     dict(slug='sforza1597', label='Sforza cipher, cart. 1597', year='1450s&ndash;60s', y=1460.0, place='Milan', st='partial', stt='read in part',
          title='Two Sforza chancery letters in graphic signs (cart. 1597, R5464 and R5463)',
          blurb='Two Italian letters from the Sforza chancery box in Milan, each in its own alphabet of graphic signs. R5464, a report (by Federico da Montefeltro, inferred) on his envoy Pierofelice&rsquo;s mission and the King of Sicily&rsquo;s offer of a league, is deciphered with Federico&rsquo;s key sheet of 1457 at Cremona, matched by Jakub Fr&#261;ckiewicz: 943 of 953 words. R5463, a cipher teacher&rsquo;s letter to Messer Zohane Antonio, gives 241 of 251 words on Prabal Gupta&rsquo;s key as refined by Jakub Fr&#261;ckiewicz.',
@@ -134,9 +139,14 @@ PAGES = [
          blurb='Four short notes after article endings and a red marginal note, in a round, looped, Greek-looking script, in the Kormchaia that Prokhor, Bishop of Sarai and Podon, gave to the Ferapontov monastery. Marks above the signs look like the manuscript&rsquo;s own superscript vowels. Three notes may open with article numbers (21, 23, 24), two of them the numbers Korogodina proposed; the rest is not deciphered.',
          quote='A &delta; and its mirror image between two dots: perhaps the number 24.',
          rights='Plates from R. G. Pikhoya, Istoricheskii arkhiv 2001 no. 1 (Perm State Humanitarian Pedagogical University, Perm. 1)'),
-    dict(slug='sarzana1477', label='Sforza informer at Sarzana', year='c. 1477&ndash;79', y=1478.0, place='Sarzana &rarr; Milan', st='partial', stt='key from the ciphertext',
-         title='A Sforza informer at Sarzana, seven cipher letters (c. 1477&ndash;1479)',
-         blurb='Seven undated cipher letters in the Sforza archive in Milan, written from Sarzana about messer Ludovico, Tomasino and Corsica. A homophonic key of about 35 signs was recovered here from one letter alone and read the other six unchanged; the letters read as Italian sentences with a few open words (0.897 measured).',
+    dict(slug='nicolobologna1472', label='Nicol&ograve; da Bologna to Galeazzo Maria Sforza 1471&ndash;72', year='1471&ndash;72', y=1471.6, place='Colleoni&rsquo;s household &rarr; Milan', st='partial', stt='external key &middot; partial',
+         title='The spy Nicol&ograve; da Bologna at Colleoni&rsquo;s side: four cipher letters of 1471&ndash;1472',
+         blurb='Four cipher letters in the Sforza archive in Milan (DECODE R5528, R5579, R5581, R5488) from a spy in Bartolomeo Colleoni&rsquo;s household to Galeazzo Maria Sforza, during the Duke&rsquo;s challenge to a pitched fight. The archive&rsquo;s own key sheet, DECODE R5347, which ends &ldquo;El nome mio fia Nicolo da Bologna&rdquo;, deciphers them: prabal-rje matched it to the letters, Jakub Fr&#261;ckiewicz made new sign lists and the readings. 1716 of 1740 words are the key&rsquo;s output; R5581 has fourteen lost stretches. The chancery&rsquo;s own decipherment of R5579 is summarised by Fumi (1912).',
+         quote='&ldquo;prorrogare el tempo del facto d&rsquo;arme per uno ano, per non disturbare l&rsquo;obstare al periculo del Turcho&rdquo;',
+         rights='Letters and key sheet: Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597-1598, via DECODE'),
+    dict(slug='sarzana1477', label='Sforza informer at Sarzana', year='undated, prob. 1464&ndash;68', y=1466.0, place='Sarzana &rarr; Milan', st='partial', stt='key from the ciphertext',
+         title='A Sforza informer at Sarzana, eight cipher letters (undated, probably 1464&ndash;1468)',
+         blurb='Eight undated cipher letters on seven DECODE records in the Sforza archive in Milan, written from Sarzana about messer Ludovico, Tomasino, Genoa and Corsica. A homophonic key of about 35 signs was recovered here from one letter alone and deciphered the others unchanged; the letters give Italian sentences with a few open words (872 of 1,044 words, measured). A second reader, Jakub Frąckiewicz, found the second slip of R5573 and showed that one sign is z: Genoa, not Siena.',
          quote='&ldquo;meser Ludovico e Tomasino sono in molte diferentie&rdquo;',
          rights='Letters: Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598, via DECODE (images not republished)'),
     dict(slug='cardona1478', label='Cardona to John II of Aragon', year='1478', y=1478, place='Trapani', st='partial', stt='read in part', title='A glossed accusation in Cardona’s letter (1478)', blurb='Cardona tells the king about an interrogation, discusses Don Gismundo’s poverty and invokes the king’s justice.', quote='71 of 99 cipher words', rights='Text edition. See the archival references in the sources.'),
@@ -159,6 +169,11 @@ PAGES = [
     dict(slug='claver1497', footer_date='November 2026', label='Juan Claver to the Catholic Monarchs', year='19 June 1497', y=1497, place='Milan', st='solved', stt='read',
          title='Juan Claver to the Catholic Monarchs', blurb='Claver relays reports of troops leaving Burgundy after the archduke sought French support.', quote='', rights='Archive images linked in Sources'),
     dict(slug='spinelli1512', label='Spinelli to Pedro de Urrea', year='1512', y=1512, place='Venice', st='partial', stt='read in part', title='News from Venice after Ravenna (1512)', blurb='In two letters dated the same day, Giovanni Battista Spinelli reports on the Venetian council, dealings with the pope and the military losses after Ravenna.', quote='65/83 and 71/81 cipher words', rights='Text edition. See the archival references in the sources.'),
+    dict(slug='r5462', footer_date='December 2026', label='A fly on a rudder (R5462)', year='undated', y=1450.0, place='Milan State Archives (place not named)', st='partial', stt='key from the ciphertext &middot; partial',
+         title='&ldquo;A fly on a rudder&rdquo;: an undated Sforza cipher letter on peace and a march from Basel (R5462)',
+         blurb='An undated, unsigned letter in the Sforza key box in Milan (cart. 1597 no. 162): peace must be held dear for the good of [Li], one must drink the cup, the matter will end as with &ldquo;that sum of thirty thousand Rhenish florins&rdquo;, and the prince of <em>Lorengia</em> has left Basel with six thousand men. Jakub Fr&#261;ckiewicz recovered the key, small letters written over d, 2 and cross signs, from the ciphertext alone; no key sheet was found in cart. 1597 or Albertoni 97. 93 of 103 cipher words read; three name codes open.',
+         quote='he ser&agrave; una mosca sopra uno timone',
+         rights='Document: Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 no. 162, via DECODE R5462 (image not republished)'),
     dict(slug='capituli1520', footer_date='December 2026', label='Summary of the articles with the nauta', year='undated', y=1520.0, place='Milan State Archives (place not named)', st='solved', stt='key from the ciphertext',
          title='Summary of the articles with the &ldquo;nauta&rdquo;, a Sforza cipher page (undated)',
          blurb='An undated page in the Sforza cipher box in Milan sums up eight articles binding a party of hired lords, the &ldquo;nauta&rdquo;, to serve with person, state and company, ride within twenty days of an advance of five pays and obey the captains of the [pp.]. Jakub Fr&#261;ckiewicz recovered the key from the ciphertext alone; this project then found the same alphabet, and the signs for <em>che</em>, <em>ff</em> and <em>tt</em>, on the key sheet headed &ldquo;Stephanus Taberna&rdquo; in the same archive. 146 of 153 cipher words read; three code signs stay open.',
@@ -1922,6 +1937,11 @@ PAGES = [
          blurb='A letter almost entirely in a nomenclator, deciphered in the nineteenth century by Claudio P&eacute;rez Gredilla and printed in 1899. The key was rebuilt by aligning the ciphertext with his text. It corrects the dead king from England to Manuel I of Portugal and decodes or corrects about seventeen of the groups he left blank.',
          quote='&ldquo;los Reyes de Portugal tienen [alianza] antigua con los de Francia, y creemos que los franceses no estar&aacute;n perezosos&rdquo;',
          rights='Manuscript images: Archivo General de Simancas (PARES)'),
+    dict(slug='medici733', label='Giulio de&rsquo; Medici, 14 May 1522', year='1522', y=1522.365, place='Florence &rarr; an unnamed correspondent', st='partial', stt='key from the ciphertext &middot; partial',
+         title='Cardinal Giulio de&rsquo; Medici&rsquo;s cipher letter of 14 May 1522 (doc. 733)',
+         blurb='Two pages of geometric signs in a letter of Cardinal Giulio de&rsquo; Medici, the future Clement VII, to a correspondent the letter does not name (ASFi, Mediceo avanti il Principato, filza 137, doc. 733). prinz-ai, with GPT-6.3 Astra, recovered the key from the cipher alone on minimumnz&rsquo;s sign-by-sign transcription: a syllabary whose signs take their vowel from a detached mark. Giulio turns down an offer from Ascanio Colonna&rsquo;s envoy to turn against the Duke of Urbino, refuses to answer in writing, and must also help the undertaking at Genoa. 351 of 368 words strong or probable; the passage across the page turn does not construe.',
+         quote='&ldquo;El predetto homo voleva che noi gli dessimo el tutto in scriptis, il che non ci &egrave; parso di fare.&rdquo;',
+         rights='Manuscript: Archivio di Stato di Firenze, Mediceo avanti il Principato, filza 137 (digital image on the archive&rsquo;s site)'),
     dict(slug='medici1521', label='Medici to Galeotto de&rsquo; Medici 1522', year='1522', y=1522.37, place='Florence &rarr; Rome', st='partial', stt='read in part',
          title='Cardinal Giulio de&rsquo; Medici to Galeotto de&rsquo; Medici, 15 May 1522',
          blurb='Twelve lines of a homophonic cipher with three null signs, on one leaf of the Medici papers in Florence. Willy Nilsson&rsquo;s AI research agents recovered the key from the ciphertext alone, and Brice Dudout&rsquo;s independent transcription agrees with it at 250 of 259 active positions. The Italian reads as an order about Nicol&ograve; Martelli and his intercepted letters; one conjectural letter, one unresolved final sign and four struck signs are open, and the people named are not identified.',
@@ -2378,6 +2398,16 @@ PAGES = [
          blurb='Three telegrams between Luis Cabrera, in Mexico City, and Juan N. Amador, Under-Secretary of Foreign Relations, at Ciudad Ju&aacute;rez, sent around the Boquillas raid during the talks on the Punitive Expedition. They share a reciprocal substitution of letters; akmathes recovered 24 of its 26 letters from cribs on the typed telegram 5765, the pair j/k was added for telegram 623, and 327 of 433 cipher words come out exactly. Cabrera asks that the new incident be kept apart from the earlier negotiations and that all responsibility be put on the First Chief.',
          quote='que toda la responsabilidad se concentre en el Primer Jefe',
          rights='Fideicomiso Archivos Plutarco El&iacute;as Calles y Fernando Torreblanca, Fondo &Aacute;lvaro Obreg&oacute;n, via the University of New Mexico (CC BY-NC-ND 4.0); key, 5754 and 5765 by akmathes with AI tools (PR #1893); transcription and reading of 5782 by Craig Vander Galien with AI tools (PR #1959)'),
+    dict(slug='washington1916', footer_date='December 2026', label='Unsigned to Carranza 1916', year='5 May 1916', y=1916.34, place='Ciudad Ju&aacute;rez &rarr; Carranza', st='partial', stt='key from the ciphertext',
+         title='An unsigned telegram to Carranza, Agencia Confidencial Washington key, 5 May 1916',
+         blurb='A sheet addressed to Venustiano Carranza from the Ciudad Ju&aacute;rez talks on the withdrawal of United States troops, with two cipher runs in the key named on it &ldquo;Agencia Confidencial Washington&rdquo;. akmathes recovered the reciprocal letter key from the 95 cipher letters alone; 13 of 16 cipher words come out with nothing supplied. The writer urges speed: the arrangement lets the government import a large quantity of munitions that are being held. The sheet breaks off unsigned.',
+         quote='como el factor tiempo en e[s]te asunto es important&iacute;[s]imo',
+         rights='Fideicomiso Archivos Plutarco El&iacute;as Calles y Fernando Torreblanca, Fondo &Aacute;lvaro Obreg&oacute;n, via the University of New Mexico (CC BY-NC-ND 4.0; no image reproduced); key, transcription and reading by akmathes with AI tools (PR #1893)'),
+    dict(slug='garcia1916', footer_date='December 2026', label='Garc&iacute;a to Aguilar 1916', year='May 1916', y=1916.346, place='El Paso &rarr; Secretary of Foreign Relations', st='solved', stt='key recovered from the ciphertext alone',
+         title='Garc&iacute;a to Aguilar, El Paso consular telegram no. 15, May 1916',
+         blurb='Consular telegram no. 15 of Andr&eacute;s G. Garc&iacute;a at El Paso to C&aacute;ndido Aguilar, Secretary of Foreign Relations, with the day blank or faint on the form. An agent in Columbus reports fifty trucks with supplies and heavy-calibre artillery. akmathes recovered the reciprocal letter key from the 63 cipher letters alone: fitted on the first 31, it gives the last 32 with no new pair, and all nine cipher words decipher.',
+         quote='cincuenta camiones con provisiones y artiller&iacute;a grueso calibre',
+         rights='Fideicomiso Archivos Plutarco El&iacute;as Calles y Fernando Torreblanca, Fondo &Aacute;lvaro Obreg&oacute;n, via the University of New Mexico (CC BY-NC-ND 4.0; no image reproduced); key, transcription and reading by akmathes with AI tools (PR #1893)'),
     dict(slug='murguia1916', label='Obreg&oacute;n and Murgu&iacute;a 1916', year='9 May 1916', footer_date='December 2026', y=1916.35, place='Ciudad Ju&aacute;rez &rarr; Durango', st='solved', stt='key recovered from the ciphertext alone', title='Obreg&oacute;n to Murgu&iacute;a: a rebuke in figures, 9 May 1916', blurb='Obreg&oacute;n, Secretary of War and Navy, tells General Francisco Murgu&iacute;a that he has had frequent complaints of abuses by Murgu&iacute;a&rsquo;s troops, above all around Villa de Ocampo, with the charges sent in figures. A table of four alphabets starting at O, H, Q and T was recovered from the ciphertext alone. All 44 cipher words come out of it after three miscopied signs were corrected against the images.', quote='cometen toda clase de excesos y atropellos', rights='Fondo &Aacute;lvaro Obreg&oacute;n, Archivo Fernando Torreblanca, FAPECFT, via the University of New Mexico Digital Repository (item 506, CC BY-NC-ND 4.0); transcription, key and readings by Craig Vander Galien with OpenAI Codex and Anthropic Claude (PR #1883); three signs re-read from the images in the write-up session'),
     dict(slug='trevino1916', footer_date='December 2026', label='Trevi&ntilde;o and Obreg&oacute;n 1916', year='10&ndash;11 May 1916', y=1916.36, place='Trevi&ntilde;o &harr; Obreg&oacute;n', st='partial', stt='key from the ciphertext',
          title='Trevi&ntilde;o and Obreg&oacute;n, five cipher telegrams, 10&ndash;11 May 1916',
@@ -3449,6 +3479,11 @@ PAGES = [
          blurb='The letter on mourning paper seized among Rose Greenhow&rsquo;s papers on 23 August 1861 (NARA naId 1634036) deciphers in part with the key recovered in 1864. An unsigned interpretation filed separately as naId 1634041 bears the heading 31st July. It supplies Edwards Ferry and Baltimore at paper losses and corroborates the end of the reverse. The figures on the separate scrap remain unresolved.',
          quote='&ldquo;Attack is hourly expected. They beleive this: the atta[ck] will [b]e simultaneou[s]&rdquo;',
          rights='National Archives (NARA), RG 59, Seized Correspondence of Rose O&rsquo;Neal Greenhow, and RG 45, M1091, via the National Archives Catalog'),
+    dict(slug='sicilies1862', label='Two Sicilies telegrams 1861&ndash;62', year='April 1861 &ndash; August 1862', y=1862.3, place='Vienna &rarr; Rome', st='partial', stt='key from the ciphertext alone, partial',
+         title='Two Sicilies telegrams from Vienna, 1861&ndash;62',
+         blurb='Thirteen cipher telegrams of the exiled Bourbon government of the Two Sicilies, sent from Vienna to Rome through the Bavarian legations and kept in a Bavarian legation file. Craig Vander Galien rebuilt their system, a 27 &times; 10 Italian syllabary whose row and column are shifted by the first group, with fixed codes above 300, from the telegrams alone, and tested it on three set aside. 246 of 317 cipher words: deserters, money, illness, a dispatch enciphered with the wrong key, and a request concerning a dispensation and a contract.',
+         quote='&ldquo;Per equivoco [dispaccio?] 5 giugno fu cifrato con la chiave [69?]&rdquo;',
+         rights='Bayerisches Hauptstaatsarchiv, Gesandtschaft Wien 1703, via the BayHStA IIIF viewer; key and readings contributed by Craig Vander Galien (PR #2326)'),
     dict(slug='milroy', label='Milroy telegrams 1861&ndash;62', year='1861&ndash;62', y=1862.9, place='Washington &rarr; Milroy', st='solved', stt='known key applied',
          title='The Milroy telegrams, 1861&ndash;62',
          blurb='Two Union telegrams to General Robert Milroy in Stager Cipher No. 7, a word route transposition in six fixed columns whose indicator word gives the number of lines. Richard Bean solved them with Claude Opus 5 in 2026; two routes of Milroy&rsquo;s own copy were checked here against his grid and nothing was added.',
@@ -3729,6 +3764,11 @@ PAGES = [
          blurb='A Vienna picture postcard (P. Ledermann, Wien I, 20059) of 8 October 1908 to Anny Kurz at Bad Gastein, in a private Willhaben listing, whose message mixes clear German Kurrent with words in a hand-drawn symbol alphabet. The clear words beside the cipher gave cribs; a later ciphertext-only search is recorded in the notes as recovering substantially the same key (no file or score kept), which is partial. 17 of 21 cipher words read with nothing supplied; the opening sentence is doubtful. Hoping for an answer, and please do not be cross about this card. Contributed by Craig Vander Galien with AI tools.',
          quote='&ldquo;Bitte nicht b&ouml;se sein wegen dieser Karte.&rdquo;',
          rights='Private collection, Willhaben listing 1255220151 (photograph linked, not reproduced); transcription, key and reading by Craig Vander Galien with AI tools'),
+    dict(slug='luzhengxiang1907', label='Lu Zhengxiang to the Foreign Ministry 1907&ndash;1910', year='1907&ndash;1910', footer_date='December 2026', y=1908.9, place='The Hague &rarr; Peking', st='partial', stt='read in part',
+         title='Lu Zhengxiang at The Hague to the Qing Foreign Ministry, eight Hong code telegrams, 1907&ndash;1910',
+         blurb='Eight numerical telegrams from China&rsquo;s minister at The Hague to the Waiwubu in Peking, on the Peace Conference of 1907 and on ratifying and acceding to its conventions, in the Ministry&rsquo;s Hong code book of 1902. The book&rsquo;s values rebuilt by others from parallel texts were tested on them before decoding (p = 0.001); six clear/numeric pairs in the same edition, found by Luxia and checked on the images, add 91 values. Telegram 8572 counts as read under the short-text rule (9 of 10 words), 8569 (a request for Shi Shaochang) and 8574 (thirteen conventions ratified) in part: 54 of 64 words; five more are decoded, not read.',
+         quote='&ldquo;&#21644;&#26371;&#38656;&#21729;&rdquo; &middot; the Conference needs staff (8569)',
+         rights='First Historical Archives of China, &#26202;&#28165;&#22283;&#38555;&#26371;&#35696;&#27284;&#26696; vols. 2, 3 and 5 (facsimile PDFs on Wikimedia Commons)'),
     dict(slug='qing1909t331', label='Liu Yulin to the Foreign Ministry 1909', year='26 February 1909', footer_date='December 2026', y=1909.15, place='Shanghai &rarr; Peking', st='partial', stt='read in part',
          title='Liu Yulin and the Opium Commission delegates to the Qing Foreign Ministry, Hong code telegram, 26 February 1909',
          blurb='A numerical telegram from the Chinese delegates at the International Opium Commission in Shanghai to the Foreign Ministry in Peking, in the Ministry&rsquo;s Hong code book of 1902. The decode of a Hong telegram the same delegates sent to Duanfang that day, filed beside it, repeats its list of China&rsquo;s three proposals; with their clear letter of the 10th day and the docket summary, these fix 76 groups; an independent key to the same book, recovered by Andrew Beling from another telegram whose clear text is in print, confirms 10 probable groups and corrects 3. 89 of 118 groups read; 24 stay probable and five open.',
@@ -4666,9 +4706,9 @@ PAGES = [
          blurb='Arrangements to send money to Lyon and check Swiss muster rolls; a promised payment by the end of April and a mission to the aldermen of Lyon.',
          quote='facent monstre sur les vieu? rooles parce qu’il y va grand perte. Rasseure le Roy qui l’au',
          author='George Lasry'),
-    dict(slug='casimir1618', label='Willem Lodewijk 1594', year='1594', y=1594.26, place='Leeuwarden &rarr; an officer', st='partial', stt='key from the ciphertext, partial',
+    dict(slug='casimir1618', label='Willem Lodewijk 1594', year='1594', y=1594.26, place='Leeuwarden &rarr; an officer', st='solved', stt='key from the ciphertext',
          title='Willem Lodewijk to an officer, Leeuwarden, 1594',
-         blurb='A Dutch letter of the Frisian stadholder, 5 April 1594, with nine runs of Greek-like signs (259 signs, 29 distinct), filed in Ernst Casimir&rsquo;s folder of cipher keys (KHA A23-311). The letter says the old cipher was kept because the newest was too hard; none of the folder&rsquo;s alphabets fits, and the project&rsquo;s own substitution solves gave nothing readable because they gave the nulls letter values. In December 2026 the key was recovered from the ciphertext alone, by Prabal Gupta (issue #1927, 11 December, method not verified here) and independently by William L. L. Williams V (issue #2213, 13 December), and after a blind check of three doubtful signs on the scan all 47 cipher words give sense: hold out until the end of June, the field too wet, the States&rsquo; troops not ready before May.',
+         blurb='A Dutch letter of the Frisian stadholder, 5 April 1594, with nine runs of Greek-like signs (258 signs, 29 distinct), filed in Ernst Casimir&rsquo;s folder of cipher keys (KHA A23-311). The letter says the old cipher was kept because the newest was too hard; none of the folder&rsquo;s alphabets fits, and the project&rsquo;s own substitution solves gave nothing readable because they gave the nulls letter values. In December 2026 the key was recovered from the ciphertext alone, by Prabal Gupta (issue #1927, 11 December, method not verified here) and independently by William L. L. Williams V (issue #2213, 13 December), and after a blind check of three doubtful signs on the scan all 47 cipher words give sense: hold out until the end of June, the field too wet, the States&rsquo; troops not ready before May.',
          quote='&ldquo;onse laetste cyffer seer duncker&rdquo; &hellip; &ldquo;die olde&rdquo;',
          rights='Koninklijk Huisarchief, The Hague, via Koninklijke Verzamelingen'),
     dict(slug='paleologue1562', label='Marguerite Paléologue', year='1562', y=1562.0, place='BnF Français 4687', st='partial', stt='read in part',
@@ -5152,9 +5192,12 @@ IMAGES['piccolomini1646'] = None
 IMAGES['claudiamedici1646'] = None
 IMAGES['mazzinghi1478'] = None
 IMAGES['sarzana1477'] = None
+IMAGES['nicolobologna1472'] = ('nicolobologna1472_cipher.jpg', 'R5528, rows 1-4: Per lettere de miser Theofilo de 18 d[e] questo', 'Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 54, via DECODE R5528 (image I30602)')
 IMAGES['alessandrosforza1452'] = None
 IMAGES['verulano1514'] = None
 IMAGES['capituli1520'] = None
+IMAGES['r5462'] = None
+IMAGES['genova1458'] = None
 IMAGES['gradi1461'] = None
 IMAGES['montefeltro1458'] = None
 IMAGES['ottocarretto1458'] = None
@@ -5192,6 +5235,7 @@ IMAGES['partyet1721'] = None
 IMAGES['genes1638'] = None
 IMAGES['feynman'] = None
 IMAGES['greenhow1861'] = ('greenhow1861_lead.jpg', 'Side 1, lines 4&ndash;10: &hellip;ck is hourly expec[r]ted. they beleive this: the atta[ck] will [b]e simultaneou[s] &hellip;', 'National Archives, RG 59, Seized Correspondence of Rose O&rsquo;Neal Greenhow, naId 1634036, image 1, via the National Archives Catalog')
+IMAGES['sicilies1862'] = ('sicilies1862_t29.jpg', 'T29, 8 June 1862: the indicator 50 and the groups of <i>Per equivoco [dispaccio] 5 giugno fu cifrato&hellip;</i>', 'Bayerisches Hauptstaatsarchiv, Gesandtschaft Wien 1703, image 56 (f. 179), via the BayHStA IIIF viewer')
 IMAGES['jordan1861'] = ('jordan1861_lead.jpg', 'The left block of the burnt fragment, inverted: HAR with &ldquo;h a r&rdquo; under it, SCOTT, HANS FIELD FORTIFICATION', 'National Archives, RG 59, Seized Correspondence of Rose O&rsquo;Neal Greenhow, naId 6925618, image 1, via the National Archives Catalog; inverted and contrast-stretched here')
 IMAGES['puebla1506'] = None
 IMAGES['comenius1655'] = ('comenius1655_lead.jpg', 'The cipher sentence of 4 August 1655 as printed by Patera', 'A. Patera, Jana Amosa Komensk&eacute;ho korrespondence (Praha 1892), p. 182, via the Internet Archive (bub_gb_xnVMAAAAYAAJ)')
@@ -5383,6 +5427,7 @@ IMAGES['nucci1549'] = ('nucci1549_lead.jpg', '395 c. 130r, Nucci to Cosimo I, 8 
 
 IMAGES['musty1864'] = None
 IMAGES['medici1521'] = ('medici1521_lead.jpg', 'c. 742r, the salutation and the first three lines of the cipher', 'Archivio di Stato di Firenze, Mediceo avanti il Principato, filza 137, c. 742r, via the archive\'s digital image')
+IMAGES['medici733'] = ('medici733_cipher.jpg', 'c. 741v, cipher lines 2-4, with in scriptis on the third line', 'Archivio di Stato di Firenze, Mediceo avanti il Principato, filza 137, doc. 733, c. 741v (image A0001670), via the archive\'s digital images')
 IMAGES['amherst1759'] = None
 IMAGES['menzel1633'] = None
 IMAGES['becker1865'] = None
@@ -5392,6 +5437,7 @@ IMAGES['oginski1772'] = None
 IMAGES['hpbk1896'] = None
 IMAGES['zebid1898'] = None
 IMAGES['kobe1918'] = None
+IMAGES['luzhengxiang1907'] = ('luzhengxiang1907_8569.jpg', 'Telegram 8569 (1907): the address Waiwupu Peking in clear, then the Hong code body in five-figure groups', 'First Historical Archives of China, &#26202;&#28165;&#22283;&#38555;&#26371;&#35696;&#27284;&#26696; vol. 2, item 96, vol. 2 part 04 PDF p. 28, via Wikimedia Commons')
 IMAGES['qing1909t331'] = ('qing1909t331_lead.jpg', 'Telegram 331, form 1: the address to the Foreign Ministry in the public code, then the Hong code body', 'First Historical Archives of China, &#26202;&#28165;&#22283;&#38555;&#26371;&#35696;&#27284;&#26696; vol. 7, item 138, p. 3844, via Wikimedia Commons')
 IMAGES['haga1623-1628'] = None
 IMAGES['kerlerec1759'] = None
@@ -5480,6 +5526,8 @@ IMAGES['millan1916'] = None
 IMAGES['pablogonzalez1916'] = None
 IMAGES['pesqueira1916'] = None
 IMAGES['cabrera1916'] = None
+IMAGES['washington1916'] = None
+IMAGES['garcia1916'] = None
 IMAGES['trevino1916'] = None
 IMAGES['lacroix1607'] = ('lacroix1607_cipher.jpg', 'The cipher lines B02 to B11 at the foot of the recto: cipher signs, overbars and dots, with ordinary-script words such as plombier and la plate forme among them', 'Biblioth&egrave;que nationale de France, Fran&ccedil;ais 16913, canvas 536 (probably f. 37r), via Gallica (IIIF)')
 IMAGES['noceto1537'] = None

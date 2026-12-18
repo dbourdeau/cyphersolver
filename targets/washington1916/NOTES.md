@@ -1,6 +1,6 @@
 # An unsigned telegram to Venustiano Carranza, 5 May 1916, in the key of the Agencia Confidencial in Washington (catalogue 5663)
 
-Status: in progress (split from PR #1893 on 17 Dec 2026; read in part, 13 of 16 cipher words, 81.2%; write-up and claims review not yet done)
+Status: read in part, 13 of 16 cipher words (81.2%), every gap with an outside blocker (key recovered from ciphertext-only by akmathes, PR #1893). Written up 17 Dec 2026 (`docs/washington1916.html`); the claims review is pending.
 
 The key, transcription, decryption, reading and translation are akmathes's (Allen Matheson), from PR #1893
 (`targets/fapecft1916_more/`, head 93691b94c, 13 Dec 2026), issue #1885. This folder holds the one telegram of that
@@ -57,7 +57,7 @@ No person has compared the transcription with the scan; the scan was not reopene
 
 ## Remaining gaps
 
-- *e[s]te*, *importantí[s]imo*: the key gives a for s twice - blocker: needs-physical-access; slip with no parallel, or a value the 95 letters cannot settle; a sending copy would decide; none is among the scans (the COLMEX digitisation, above, is not known to be another copy).
+- *e[s]te*, *importantí[s]imo*: the key gives a for s twice - blocker: needs-physical-access; the sheet has `b` at both places (contributor's image check), a slip with no parallel or a value the 95 letters cannot settle; a sending copy would decide; none is among the scans (the COLMEX digitisation is reported by the catalogue vetting to carry the same ciphertext, so it is not known to be another copy).
 - *act[...]* and the rest of the telegram - blocker: needs-physical-access; the surviving sheet stops; the continuation and the signature are not among the scans.
 - V and Y have no value - blocker: too-short; they do not occur in the 95 letters.
 
@@ -70,6 +70,14 @@ No person has compared the transcription with the scan; the scan was not reopene
 - [x] key-rebuild - every letter of the text has a value; the two open letters do not occur.
 - [x] retry - each run was refitted alone (above); the two s-for-a places remain.
 
+Escalation re-run on 17 Dec 2026 (round 12 of the review): the catalogue and `research/leads.json` were searched for
+"Agencia Confidencial" and other letter-group telegrams of May 1916; none is in this key. The catalogue vetting of
+entry 5663 (8 Dec 2026) describes the El Colegio de México digitisation
+(<https://repositorio.colmex.mx/downloads/tq57nt46m?locale=es#page=48>) as an exact parallel with the same
+ciphertext; a second image of the same sheet cannot show a different letter where the sheet itself has `b`, and the
+contributor's image check reads `EATEA` and `TIAIM` as transmitted. It was not opened in this session (a 16 MB PDF
+download, not authorised here). The holes are 3 of 16 words, so the short-text floor (at most 2 holes) does not apply.
+
 ## Prior work
 
 No reading of this telegram was found in the GitHub submissions #1845, #1854, #1857, #1861, #1883 and #1902 (review of
@@ -79,7 +87,7 @@ No reading of this telegram was found in the GitHub submissions #1845, #1854, #1
 
 The original is in the Fondo Álvaro Obregón of the Fideicomiso Archivos Plutarco Elías Calles y Fernando Torreblanca
 (FAPECFT). The University of New Mexico provides the facsimiles and names FAPECFT as the rights holder, with the digital
-surrogates under CC BY-NC-ND 4.0 ([UNM rights record](https://econtent.unm.edu/digital/api/singleitem/collection/fapecft/id/504)).
+surrogates under CC BY-NC-ND 4.0 ([UNM rights record of the same series, item 504](https://econtent.unm.edu/digital/api/singleitem/collection/fapecft/id/504)).
 The scan is linked, not copied.
 
 ## Reproduce
