@@ -76,7 +76,7 @@ Files: `transcription.txt`, `decryption.txt` (each line and its token values), `
 
 ## Human comparison of five signs (planche of 18 Dec 2026)
 
-Fact observed. A sign sheet whose rule was written and hashed before the sheet was built (SHA-256 49ffe7b0...0402d; answer key kept outside the sheet, checked after the answers) was put to one human reader, Brice Dudout, who declared that he had not seen the expected reading. The sheet had four witnesses of known answer across all its questions (not only this letter's), all four answered correctly. Answers for this letter, by the rule fixed beforehand:
+Fact observed. A sign sheet whose rule was written and hashed before the sheet was built (SHA-256 49ffe7b0...0402d; answer key kept outside the sheet, checked after the answers) was put to one human reader, Brice Dudout, who declared that they had not seen the expected reading. The sheet had four witnesses of known answer across all its questions (not only this letter's), all four answered correctly. Answers for this letter, by the rule fixed beforehand:
 
 | Sign | Place | Answer | Effect |
 |---|---|---|---|
@@ -86,7 +86,7 @@ Fact observed. A sign sheet whose rule was written and hashed before the sheet w
 | D | L04, e/o of {me} | e ("et") | me sure; L04 recoded ot -> et |
 | E | 32/37 | 32 | no change |
 
-On A and B the reader remarked that the hooked 86 and the plain 86 are the same sign 86 (his words: "tes 2 signes sont 86"); that is his observation, not a measurement. The sign check G of 18 Nov 2026 and the sheet of 16 Dec 2026 had given him contradictory answers on A and B (plain 86, then hooked 86); A, B, C and D had been shown to him before (sheet G of 18 Nov 2026, sheet of 16 Dec 2026). He declares this reading independent (witnesses correct, expected reading not seen), and by the rule it is counted. The two AI model readings of 17 Dec 2026 (#2624) that gave hooked 86 are not counted either way.
+On A and B the reader remarked that the hooked 86 and the plain 86 are the same sign 86 (their words: "tes 2 signes sont 86"); that is their observation, not a measurement. The sign check G of 18 Nov 2026 and the sheet of 16 Dec 2026 had given them contradictory answers on A and B (plain 86, then hooked 86); A, B, C and D had been shown to them before (sheet G of 18 Nov 2026, sheet of 16 Dec 2026). They declare this reading independent (witnesses correct, expected reading not seen), and by the rule it is counted. The two AI model readings of 17 Dec 2026 (#2624) that gave hooked 86 are not counted either way.
 
 Effect on the count, sure words only. Before the sheet (corrections of sheet G): 87 of 94 = 92.6%; filed files: 89 of 94 = 94.7%. After: 90 of 94 = 95.7%, holes: {marqués}, {faltando}, [haciendo], ‹197›. Sure plus probable unchanged at 93 of 94 once the restored word is counted, as before. The class is NOT changed here.
 
