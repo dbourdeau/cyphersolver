@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "swet1921",
-  "title": "SWET, Berlin and Moscow, April–August 1921 · 111 dispatches under the Russian table (669 and Polish copies)",
+  "title": "SWET, Berlin and Moscow, April–August 1921 · 115 dispatches under the Russian table (669 and Polish copies)",
   "documents": [
     {
       "id": "638",
@@ -3988,6 +3988,12 @@
     },
     {
       "date": "2026-12-18",
+      "kind": "verification",
+      "what": "Nos. 621, 619, 676 and 322 added to wires.json and the replay. ru_validate.py rerun on the 115 bodies: 32,217 alphabetic pairs, mean -2.545 against a best of -4.591 across 200 random keys and -4.113 across six shuffled refits; verdict pass. The word count is now 5828/7631 over 108 bodies.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-18",
       "kind": "prediction",
       "what": "Order 007 (width 30) and length 234 digits (fill 1) read from the indicator groups of 621, taken from the sealed bank without any search.",
       "result": "worked"
@@ -7158,42 +7164,42 @@
         "clear_markup": "⟨⟩",
         "summary": "Kopp to Chicherin: Polish policy on anti-German sanctions, the Polish-Lithuanian conference, the Polish army and currency; numbers passed on to Berzin and Davydov.",
         "cipher_words": 90,
-        "holes": 17,
-        "read_share": 0.811111,
-        "note": "read_share counts sure words only (the project's strict rule); probable, restored-after-measurement and unresolved words are holes. Words restored after the measurement are not counted. One reader, who also ran the measurement; no human reader of the Russian. See verification/ext2/FICHE-LECTURE.md for both rates."
+        "holes": 18,
+        "read_share": 0.8,
+        "note": "read_share counts sure words only (the project's strict rule); probable, restored-after-measurement and unresolved words are holes. Words restored after the measurement are not counted. One reader, who also ran the measurement; no human reader of the Russian. See verification/ext2/FICHE-LECTURE.md for both rates. The replay counts номер (printed немер, word 79) as restored, so 18 holes here against 17 in FICHE-LECTURE.md; the replay count stands."
       }
     ],
-    "fraction_read": 0.762522,
+    "fraction_read": 0.763727,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "5648/7407 estimated cipher words over the 104 bodies read or read in part. The seven decoded, not read (181, 269, 446, 0120, 240, 241, 278 of 21 April) are not counted. Every doubtful or supplied word counts as a hole. Excludes clear matter, punctuation and duplicate receptions. See division.txt and NOTES.",
+    "fraction_read_source": "5828/7631 estimated cipher words over the 108 bodies read or read in part. The seven decoded, not read (181, 269, 446, 0120, 240, 241, 278 of 21 April) are not counted. Every doubtful or supplied word counts as a hole. Excludes clear matter, punctuation and duplicate receptions. See division.txt and NOTES.",
     "validation": {
-      "date": "2026-12-15",
+      "date": "2026-12-18",
       "model": "ru-caw",
       "file": "validation.tsv",
-      "tokens": 31305,
+      "tokens": 32217,
       "types": 96,
-      "tokens_per_type": 326.09,
+      "tokens_per_type": 335.59,
       "score": -2.545,
       "nulls": {
         "random keys": {
           "n": 200,
           "mean": -4.877,
           "sd": 0.114,
-          "max": -4.592,
+          "max": -4.591,
           "z": 20.4,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -4.124,
-          "sd": 0.006,
-          "max": -4.115,
-          "z": 266.4,
+          "mean": -4.127,
+          "sd": 0.011,
+          "max": -4.113,
+          "z": 144.6,
           "p": 0.1429
         }
       },
-      "power": -3.485,
+      "power": -3.566,
       "verdict": "pass",
       "notes": "Full primary bodies with fixed routes. Russian Wikipedia model via ru_validate.py. Punctuation and unknown values break windows. The target adapter raises the default scoring cap to cover all wires."
     },
@@ -7252,6 +7258,26 @@
         "item": "458",
         "blocker": "illegible",
         "detail": "The damaged passage before Poincaré and the reading of Panafieu lack a second reception. No parallel settles the exact wording of the demobilization report."
+      },
+      {
+        "item": "619, the segment after здесь and the surname",
+        "blocker": "illegible",
+        "detail": "The pairs read де?ра и не and копиль do not give words, and the visa holder’s surname (вытьяне…) is unresolved, as is ?занова after мужа. Six words were restored after the measurement. There is no second reception and no second transcription pass."
+      },
+      {
+        "item": "676, overstrikes in groups 16, 18, 58, 87 and 95",
+        "blocker": "illegible",
+        "detail": "The typed copy has overstruck figures that leave two possible digits each. The key chooses the digit that gives sense in продовольственного, дословно, России, странах and Россией, which the image alone does not confirm. бюль, Польминодел and поелму remain doubtful."
+      },
+      {
+        "item": "322, restored words",
+        "blocker": "illegible",
+        "detail": "Fourteen words were restored after the measurement, and the segment очин after три два is unresolved. The replay counts 18 holes in 90 words. FICHE-LECTURE.md counts 17 because it gives номер (word 79) as sure, although the table prints немер. The replay count stands. Only one transcription pass exists."
+      },
+      {
+        "item": "11199 (No. 193)",
+        "blocker": "no-key-material",
+        "detail": "The indicator 071 is not in the order bank, and an order search over widths 12 to 40 found no order that stands out. It was not measured and is not read."
       }
     ]
   }
