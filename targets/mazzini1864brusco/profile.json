@@ -142,6 +142,34 @@
     "source": "https://archive.org/details/scrittieditiedin87mazz",
     "notes": "Transcribed from the printed edition's page images by the Gemini agent and independently by Claude Opus 5.5; they differ at one group (11061 g02, where the print has II, not 11), decided on the image."
    }
+  },
+  {
+   "id": "vmmdlxxvii",
+   "read": "read",
+   "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXIX, letter VMMDLXXVII, pp. 181-182 (Internet Archive scrittieditiedin79mazz, leaves n194-n195)",
+   "date": "[London], 2 November [1864]",
+   "year": 1864,
+   "country": "Italy",
+   "route": "Giuseppe Mazzini to Vincenzo Brusco Onnis",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 15,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/scrittieditiedin79mazz",
+    "notes": "Transcribed by Claude Opus 5.5 from the page images of pp. 181-182 (leaves n194-n195); 3 groups. Not in the catalogue."
+   }
   }
  ],
  "system": {
@@ -220,9 +248,9 @@
   },
   "class": "read in part",
   "key": "recovered",
-  "method": "read with known key",
-  "method_basis": "The key text was recovered by crib (letter 11060 against a parallel letter to Sara Nathan) and a search of Italian verse; the system is Mazzini's known verse index (mazzini1870, mazzini1869clarina, mazzini1859_lugano).",
-  "key_evidence": "Inferno XX 1-11 gives whole Italian words and place names across five letters and four years: Ancona, Friuli, Udine, Ravenna, Parma, Brindisi, Tivoli, Po, distretti, governi, pericoli, convegno di lunedì, cinquanta, uniformi di bersaglieri, and the names Tanara, Mosto, Calderoni, Missori; the four places where the 19th-century text differs from the modern one are each fixed by a decoded word.",
+  "method": "read after matching with key from external sources",
+  "method_basis": "No source names the key for these letters (the editors' '(chiave Br[usco])' does not say what it is); Inferno XX was found by matching cribs against verse texts, as in mazzini1870.",
+  "key_evidence": "Inferno XX 1-11 gives whole Italian words and place names across five letters and four years: Ancona, Friuli, Udine, Ravenna, Parma, Brindisi, Tivoli, Po, distretti, governi, pericoli, convegno di lunedì, cinquanta, uniformi di bersaglieri, and the names Tanara, Mosto, Calderoni, missir. (an unidentified name); the four places where the 19th-century text differs from the modern one are each fixed by a decoded word. VMMDLXXVII gives zugni and manini, the 'Man[ini] — Z[ugni]' of 11060.",
   "verification": [
    "key confirms",
    "matched control"
@@ -241,10 +269,10 @@
    "transcription"
   ],
   "key_file": "key.tsv",
-  "fraction_read": 0.885,
+  "fraction_read": 0.865,
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
-  "fraction_read_source": "208 of 235 numbers give the reading's letter exactly (docs/_replay.py). By words: 42 of 49 read with nothing supplied (11058 2/2, 11059 10/13, 11060 15/16, 11061 10/13, 11063 5/5). Mazzini's own ', etc.' abbreviations count as read.",
+  "fraction_read_source": "224 of 251 numbers give the reading's letter exactly (docs/_replay.py). By words: 45 of 52 read with nothing supplied (11058 2/2, 11059 10/13, 11060 15/16, 11061 10/13, 11063 5/5, VMMDLXXVII 3/3). Mazzini's own ', etc.' abbreviations count as read.",
   "gaps": [
    {
     "item": "11059 g03-g05 (key gives hna., uiaegl, llo.): the formula after 'il settimo'",
@@ -310,8 +338,9 @@
     "cipher_words": 16,
     "holes": 1,
     "read_share": 0.938,
-    "summary": "A plan: from Ancona and Ravenna seize a place and reach Udine; armed groups under Calderoni and Missori; from Parma act on three districts this side of the Po, attack at night and vanish, to set the two governments against each other; Tanara, Mosto, the Genoa Carabinieri.",
-    "note": "1 hole in 16 cipher words (a misprinted number, di[s]tretti), within the short-text floor of 2."
+    "summary": "A plan: from Ancona and Ravenna seize a place and reach Udine; armed groups under Calderoni and one 'missir.' (unidentified); from Parma act on three districts this side of the Po, attack at night and vanish, to set the two governments against each other; Tanara, Mosto, the Genoa Carabinieri.",
+    "note": "1 hole in 16 cipher words (a misprinted number, di[s]tretti), within the short-text floor of 2. Read by the short-text floor (16 cipher words, 1 hole).",
+    "floor_used": true
    },
    {
     "doc": "11061",
@@ -342,6 +371,21 @@
     "read_share": 1.0,
     "summary": "Fifty men in Bersaglieri uniforms from Genoa's second-hand dealers, night raids on the districts, 'whether they managed to pass'.",
     "note": "0 holes in 5 cipher words."
+   },
+   {
+    "doc": "vmmdlxxvii",
+    "label": "VMMDLXXVII to Vincenzo Brusco Onnis, [London], 2 November [1864]",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read",
+    "cipher_words": 3,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Have one note delivered to Zugni and another to Bonet[...], the first by way of Manini.",
+    "note": "3 of 3 cipher words; not in the catalogue."
    }
   ]
  }

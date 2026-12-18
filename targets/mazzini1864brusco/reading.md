@@ -24,6 +24,12 @@ Vi mandai su vostra richiesta, la formola: **il** — **settimo** — **###.**, 
 
 ⟦ancon. raven. udine. calderon. missir. parm. tre di[s]tretti diqua po due govern. tanara most. car. gen.⟧
 
+## vmmdlxxvii: VMMDLXXVII, to Vincenzo Brusco Onnis, [London], 2 November [1864] (pp. 181-182)
+
+Fate avere il biglietto che porta 32. a **zugni** — e quello che porta 2. a **bonet** Pel primo, mandando a **manini**, andrà. [..]
+
+⟦zugni bonet manini⟧
+
 ## 11061: VMMDCII, to Maurizio Quadrio, [London], 28 November [1864] (pp. 228-230)
 
 [..] Se **most.**, etc. (chiave Br[usco]) si decidesse, bisognerebbe ch'ei potesse almeno comparire a capo d'un *nuovo* nucleo di quei dell'interno [..] Ma non vedo, ripeto — dacché il mio disegno, tendente unicamente a trascinar piati fra i due, su **distr.**, etc. non pare possibile — altra cosa possibile che **sorp.**, etc. — **vap.**, etc. in **av.**, etc. o **brindisi**. In **rav.**, etc. da quanto mi scrive **####.**, etc, pare abbiano inteso **###.**, etc. non per **sorpr.**, etc. e dicono averne uno a cui manca **#######**. Hanno 150. [Garibaldi] **vol.**, etc. Forse, se **mot.**, etc. vi si recasse egli stesso, potrebbe trarne partito.

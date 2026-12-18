@@ -12,7 +12,11 @@ At your request I sent you the formula: **the seventh** [vol...] — [...] — [
 
 ## 11060: to Vincenzo Brusco Onnis, [London], 31 October [1864]
 
-[..] And I see only the following ways. From **Ancon[a]** and **Raven[na]** they could seize 122 and go up to the height of **Udine**. In the second city there are armed groups of ours under the lead of **Calderon[i]** and **Missir[i]**. From **Parm[a]** and elsewhere they should act on the **three districts** on **this side** of the **Po**: attack by night, vanish, attack again if possible the next night; aim: to drag the **two govern[ments]** into protests and serious difficulties. [..] For the second operation apply to Man[ini], to Z[ugni], to **Tanara**. The last should be put in touch with **Mosto** and the **Car[abinieri]** of **Gen[oa]**, who are armed.
+[..] And I see only the following ways. From **Ancon[a]** and **Raven[na]** they could seize 122 and go up to the height of **Udine**. In the second city there are armed groups of ours under the lead of **Calderon[i]** and **Missir[...]** (an unidentified name). From **Parm[a]** and elsewhere they should act on the **three districts** on **this side** of the **Po**: attack by night, vanish, attack again if possible the next night; aim: to drag the **two govern[ments]** into protests and serious difficulties. [..] For the second operation apply to Man[ini], to Z[ugni], to **Tanara**. The last should be put in touch with **Mosto** and the **Car[abinieri]** of **Gen[oa]**, who are armed.
+
+## vmmdlxxvii: to Vincenzo Brusco Onnis, [London], 2 November [1864]
+
+Have the note marked 32. delivered to **Zugni**, and the one marked 2. to **Bonet[...]**. For the first, sending it to **Manini**, it will go. [..]
 
 ## 11061: to Maurizio Quadrio, [London], 28 November [1864]
 
