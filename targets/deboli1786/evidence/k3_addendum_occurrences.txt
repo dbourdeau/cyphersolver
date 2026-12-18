@@ -1,0 +1,197 @@
+# deboli1786: evidence for key/key3865_K3_addendum_2026-12-18.tsv (issue #2513), extract of our local file PREUVES-occurrences.txt
+# (SHA-256 d2522e00f50abc67...; this extract = its first 185 lines, the eight groups of the addendum, byte for byte; the rest of the file
+# covers the groups still restored or unresolved and is not needed here). Re-run on 18 Dec 2026: identical output.
+# How it was made: every occurrence of the group in the 18 cipher/clear pairs of table 3865 listed in evidence/pairs_3865.tsv,
+# aligned by the same aligner that learnt K3 (learn3865r3.align, SHA-256 5e4386a6cdd...) with K3 as the key. Z2-146 (this target)
+# is NOT among the pairs, and its clear is never used.
+# Line format:  <piece> <group index in the piece> -> '<span of the clear aligned to the group>' | 3 groups before, [[the group]], 3 after
+#   (each as group=aligned span, "_" = nothing aligned). Header "== <group> K3: <K3 value> n= <occurrences in the 18 pairs>".
+# The aligned spans are short fragments of the cabinet's clears of the time (AGAD AKP 269; ZbPop 402 for the 1783 pieces), quoted
+# only as evidence; the clears themselves are not republished. 3778 is a null in K3, so its own span is always empty: the evidence
+# is the "i" (y, the alphabet of 3865 has no y) that the aligner gives to the next group (45 of 54) or leaves at the end of the
+# previous one (2 of 54).
+== 1647 K3: - n= 75
+   Z2-055 13 -> 'uicechancelier' | 1699=pas 547=demander 119=au [[1647=uicechancelier]] 7=_ 967=hors 3553=un
+   Z2-055 94 -> 'uicechancelier' | 1663=pre 1388=mouuement 1105=le [[1647=uicechancelier]] 1504=ne 2305=sest 1699=pas
+   V-1783 3 -> 'cteostermann' | 2285=selon 3508od=ceque 1103=le [[1647=cteostermann]] 659=et 1381=mr 257=ba
+   Z2-027 307 -> 'uicechancelier' | 1664=pri 3349=t 1105=le [[1647=uicechancelier]] 7=_ 2300=ser 995=atil
+   Z2-027 557 -> 'uicechancelier' | 552=dent 7=_ 1103=le [[1647=uicechancelier]] 242=aiant 277=beau 1112=laisser
+   Z2-027 743 -> 'uice' | 540=dela 1692=part 512=du [[1647=uice]] 3553=ch 238=ancelier 3547=una
+   Z2-027 856 -> 'uicechancelier' | 343=car 166=aiouta 1103=le [[1647=uicechancelier]] 3553=un 2287=sembl 125=able
+   Z2-027 882 -> 'uicec' | 299=berlin 9=_ 1105=le [[1647=uicec]] 1700=hancelierpassa 654=en 3406=suite
+   Z2-027 1066 -> 'uicechancelier' | 659=et 2084=que 1105=le [[1647=uicechancelier]] 1303=me 2167b=rei 3453=te
+   Z2-027 1102 -> 'uicechancelier' | 343=car 601=disie 119=au [[1647=uicechancelier]] 995=il 874=falloit 2084=que
+   Z2-076 662 -> 'uicechancelier' | 100=a 380=charge 1149=rlui [[1647=uicechancelier]] 509=de 2304=ses 1623=ordres
+   Z2-076 716 -> 'uicechancelier' | 3573=uo 2084=que 1105=le [[1647=uicechancelier]] 100=a 314=ce 2102=quil
+   Z2-076 1169 -> 'uicechancelier' | 3494=tion 2084=que 1105=le [[1647=uicechancelier]] 1301=m 100=a 609=donne
+   Z2-076 2824 -> 'uicechancelier' | 987=iai 602=dit 119=au [[1647=uicechancelier]] 409=comment 996=ilaete 531=decide
+   Z2-162 4 -> 'uicechance' | 562=des 2084=que 1103=le [[1647=uicechance]] 875=lie 2210=rfutretabl 541=idel
+   Z2-162 163 -> 'uicechancelier' | 3723=uue 236=auec 1103=le [[1647=uicechancelier]] 7=_ 1103=le 2185=renuoi
+   Z2-162 229 -> 'uicechancelier' | 1103=le 1113=langage 512=du [[1647=uicechancelier]] 2132=rapport 100=ea 3713=umte
+   Z2-162 353 -> 'uicechancelier' | 1560=ns 2084=que 1103=le [[1647=uicechancelier]] 873=fait 1698=paruenir 141f=ala
+   Z2-162 402 -> 'uicechancelier' | 2249=s 1597=obserue 512=du [[1647=uicechancelier]] 100=a 1554=nous 659=et
+   Z2-162 467 -> 'uicechancelier' | 8=_ 343=car 1103=le [[1647=uicechancelier]] 1508a=na 1699=pas 3572=uu
+   Z2-162 575 -> '' | 1330=ource 640=e 512=_ [[1647=]] 119=tp 2096=ou 987=ri
+   Z2-162 929 -> 'uicechancelier' | 191=ante 9=_ 1103=le [[1647=uicechancelier]] 3602=uien 509=tde 1303=me
+   Z2-162 988 -> 'iiouis' | 600=dis 2112=quon 3778=_ [[1647=iiouis]] 2354=s 1610=oit 541=del
+   Z2-162 1048 -> 'uicechancelier' | 2100=question 9=_ 1103=le [[1647=uicechancelier]] 2252=se 1383=montra 857=fort
+   Z2-162 1175 -> 'uicechancelier' | 343=car 700=enfin 1103=le [[1647=uicechancelier]] 1508a=na 3449=t 995=il
+   Z2-162 1272 -> 'icechancelier' | 3499a=e 2084=nud 119=uu [[1647=icechancelier]] 1103=la 2045=promesse 2084=que
+   Z2-117 171 -> 'uicechancelier' | 2221=reussir 9=_ 1103=le [[1647=uicechancelier]] 1504=ne 2117=re 3602=uien
+   Z2-018 30 -> 'leuicechanceli' | 561=dernier 1677=par 1381=mr [[1647=leuicechanceli]] 2170=errelatiue 1349=ment 100=a
+   Z2-018 172 -> 'uicechancelier' | 100=a 1381=mr 1105=le [[1647=uicechancelier]] 3421=sur 3508=ceque 314=ce
+   Z2-141 236 -> 'uicechancelier' | 314=ce 1347=memoire 119=au [[1647=uicechancelier]] 659=et 2102=quil 1303=me
+   Z2-141 1555 -> 'uicechancelier' | 100=a 1381=mr 1105=le [[1647=uicechancelier]] 659=et 2112=quon 1502=n
+   Z2-141 1637 -> 'uicechancelier' | 602=dit 1347=memoire 119=au [[1647=uicechancelier]] 977=ie 1707=pense 226=aussi
+   Z2-141 1727 -> 'uicechan' | 1699=pas 744=ete 119=au [[1647=uicechan]] 9=_ 100=c 3563=elieracelui
+   Z2-141 1785 -> 'uicechancelier' | 509=de 1383=montrer 119=au [[1647=uicechancelier]] 1118=les 783=extraits 562=des
+   Z2-173 727 -> 'uicechancelier' | 3421=sur 3508od=ceque 1105=le [[1647=uicechancelier]] 3591=uen 1610=oit 509=de
+   Z2-173 986 -> 'uicechancelier' | 987=iai 2276=scu 512=du [[1647=uicechancelier]] 1346=meme 2084=que 1102=ml
+   Z2-173 1056 -> 'uicechancelier' | 1682=fpa 2143=rcerecit 512=du [[1647=uicechancelier]] 987=iai 3572=uu 2084=que
+   Z2-208 5 -> 'uicechancelier' | 408=comme 1381=mr 1105=le [[1647=uicechancelier]] 100=a 539=deia 532=declar
+   Z2-208 215 -> 'cteostermann' | 602=dit 1677=par 1105=le [[1647=cteostermann]] 165=ainsi 2084=que 1677=par
+   Z3-03 12 -> 'uicechancelier' | 958=hier 236=auec 1103=le [[1647=uicechancelier]] 7=_ 659=et 2084=que
+   Z3-03 287 -> 'cechancelier' | 538=defi 1608=ois 1149=mrleui [[1647=cechancelier]] 7=_ 507=d 654=en
+   Z3-03 463 -> 'uicechancelie' | 314=ce 596=discours 1105=le [[1647=uicechancelie]] 2262b=rgard 100=a 3501=touiours
+   Z3-03 713 -> 'uic' | 190=ant 2084=que 1103=le [[1647=uic]] 836a=echancelierfil 1610=oit 614b=doux
+   Z3-03 931 -> 'uicechancelier' | 2187=repliqu 100=a 1103=le [[1647=uicechancelier]] 7=_ 659=et 314=ce
+   Z3-03 1362 -> 'chancelier' | 1103=le 3476=tems 1119=auuice [[1647=chancelier]] 509=de 811=faire 3557=usage
+   Z3-25 164 -> 'uicechancelier' | 640=e 2084=que 1103=le [[1647=uicechancelier]] 1303=me 841=fit 1337=mecredi
+   Z3-25 268 -> 'chancelier' | 1111=lach 109=ai 1119=auuice [[1647=chancelier]] 2084=que 974=i 242=auois
+   Z3-25 395 -> 'uicechancelier' | 3416=suite 2084=que 1103=le [[1647=uicechancelier]] 1301=m 242=auoit 1689=parle
+   Z3-09 7 -> 'uicechancelier' | 434=conference 2084=sque 1103=le [[1647=uicechancelier]] 242=auoit 136=accoutume 509=de
+   Z3-09 226 -> 'uicechancelier' | 1103=la 2097=quelle 1103=le [[1647=uicechancelier]] 1143=lors 2084=que 977=ie
+   Z3-09 420 -> 'uicechancelier' | 540=erdela 1692=part 512=du [[1647=uicechancelier]] 977=ie 1102=l 740=estim
+   Z3-09 641 -> 'uicechancelier' | 2188=srepon 602=dit 1105=le [[1647=uicechancelier]] 9=_ 244=aiant 1663=pro
+   Z3-10 25 -> 'uicechancelier' | 1533=iner 392=chez 1105=le [[1647=uicechancelier]] 7=_ 659=et 1610=dont
+   Z2-023 348 -> '' | 426=on 3453=_ 119=a [[1647=]] 1103=la 3409=_ 507=d
+   Z2-023 763 -> 'uicechancelier' | 569=dessus 1330=marque 1105=le [[1647=uicechancelier]] 1303=me 2188=repon 602=dit
+   Z2-023 904 -> 'uicechancelier' | 214=isterai 778=antexpliqu 119=eau [[1647=uicechancelier]] 2084=que 370=cette 2117=re
+   Z2-023 1015 -> '' | 1118=_ 2084=qu 1105=_ [[1647=]] 1303=e 478a=c 1650=_
+   Z2-023 1277 -> 'uicechancelier' | 1103=la 2188=reponse 512=du [[1647=uicechancelier]] 1301=m 244=aiant 438=confirme
+   Z2-023 1412 -> 'uicechancelier' | 654=en 616=droit 1105=le [[1647=uicechancelier]] 1303=me 662=dit 2084=que
+   Z2-023 1467 -> '' | 1650=_ 2122=_ 119=q [[1647=]] 3555=u 735=emr 509=_
+   Z2-023 1533 -> 'uicechancelier' | 778=expliqu 100=era 1149=lui [[1647=uicechancelier]] 314=ce 2112=quon 3717=uoul
+   Z2-023 1603 -> '' | 3401=_ 100=_ 1149=_ [[1647=]] 354=e 654=n 2207=on
+   Z2-023 1745 -> '' | 370=cett 119=_ 119=_ [[1647=]] 100=_ 2085=_ 689=e
+   Z2-023 1787 -> '' | 673=ecrit 602=ceq 1103=ue [[1647=]] 3508=_ 3718=uous 486=croi
+   Z2-023 1815 -> 'uicechancelier' | 370=cette 547=demande 512=du [[1647=uicechancelier]] 3471=tandis 2084=que 977=ie
+   Z2-023 1959 -> 'uicechancelier' | 3585=ualoir 224=aupres 512=du [[1647=uicechancelier]] 654=en 509=de 512=du
+   Z2-023 2050 -> '' | 1756=u 2084=u 1149=les [[1647=]] 429=_ 3560a=p 100=a
+   Z2-023 2093 -> '' | 477=a 9=_ 1105=_ [[1647=]] 3497=_ 519=_ 2084=u
+   Z2-023 2211 -> 'uicechancelier' | 3453=te 9=_ 1105=le [[1647=uicechancelier]] 1303=me 2147=recommenda 509=de
+   Z2-023 2279 -> 'uicechancelier' | 445=connu 100=a 1149=lui [[1647=uicechancelier]] 2084=que 1362=maliaiso 1123=ntrespeuintime
+   Z2-023 2389 -> '' | 2254=_ 3508=_ 1105=l [[1647=]] 1301=_ 100=_ 602=_
+   Z2-119 40 -> 'uicechancelier' | 337=campagne 392=chez 1105=le [[1647=uicechancelier]] 7=_ 314=ce 1368=ministre
+   Z2-119 104 -> 'uicechancelier' | 1608=ois 2084=que 1105=le [[1647=uicechancelier]] 1303=me 1105=le 600=dis
+   Z2-119 214 -> 'uicechancelier' | 7=_ 2084=que 1105=le [[1647=uicechancelier]] 1301=m 1038=in 2233=_
+   Z2-119 411 -> 'uicechancelier' | 1411=rala 337=campagne 512=du [[1647=uicechancelier]] 7=_ 659=et 546=demain
+== 3778 K3:  n= 54
+   Z2-055 325 -> '' | 1102=l 695=empereur 2249=s [[3778=]] 2181=irend 2230=roit 7=_
+   Z2-055 450 -> '' | 1715=personnequ 7=_ 2107=oiqu [[3778=]] 168=iliait 3421=sur 140a=cesuiet
+   A2-1783 84 -> '' | 394c=e 2084=que 974=i [[3778=]] 781=iexp 1608=rimois 2084=que
+   Z2-027 520 -> '' | 1654=se 1745=npologne 2085=qui [[3778=]] 749=ietoient 697=emploie 658=es
+   Z2-027 618 -> '' | 2084=que 977=ie 1102=l [[3778=]] 760=ieusse 700=encor 433=conduit
+   Z2-076 442 -> '' | 2084=que 1139=lonue 3600=_ [[3778=]] 609=utidonner 8=_ 367c=cest
+   Z2-076 957 -> '' | 748=etoit 570=destine 100=a [[3778=]] 2131x=i 1568=ob 3602a=uie
+   Z2-076 1386 -> '' | 392=chez 1559=nous 100=a [[3778=]] 2139=ireceuoir 1118=les 792=f
+   Z2-076 1803 -> '' | 453=cons 184=istance 2085=qui [[3778=]] 2306=isera 609=donne 640=e
+   Z2-076 1949 -> '' | 3495=tir 7=_ 995=esil [[3778=]] 168=iait 509=de 1555=notre
+   Z2-076 3141 -> '' | 7=_ 1313=mais 1580=on [[3778=]] 166=iaiout 1677=oitpar 855=forme
+   Z2-162 194 -> '' | 560=der 2089=quand 1001=ils [[3778=]] 2179=ireui 2178=ennen 3449=t
+   Z2-162 647 -> '' | 2206=_ 659=_ 1756=l [[3778=]] 3703=or 512=_ 176a=sq
+   Z2-162 921 -> '' | 2112=quon 739=est 3591=uen [[3778=]] 861=uifourni 1103=rla 1333=matiere
+   Z2-162 980 -> '' | 627=danzig 1756=pour 2112=quoni [[3778=]] 879=fasse 2157=reflexion 2084=que
+   Z2-162 987 -> '' | 3472=tan 600=dis 2112=quon [[3778=]] 1647=iiouis 2354=s 1610=oit
+   Z2-117 370 -> '' | 609=mmenc 558=aidepuis 100=a [[3778=]] 2025=ipreter 1738=plus 509=dep
+   Z2-117 386 -> '' | 100=a 1381=mr 941=he [[3778=]] 1078=iki 1500=n 877=g
+   Z2-117 423 -> '' | 275=bas 100=a 941=he [[3778=]] 1078=iki 1500=n 877=g
+   Z2-117 491 -> '' | 3596a=uer 2127=rai 2309=sil [[3778=]] 225=iaura 100=a 654=en
+   Z2-117 556 -> '' | 2099=quelque 397=chose 100=a [[3778=]] 166=iaiout 7=_ 343=ercar
+   Z2-141 36 -> '' | 2085=qui 512=du 3449=t [[3778=]] 716=ientre 2113=r 659=et
+   Z2-141 143 -> '' | 2084=que 1102=l 695=empereur [[3778=]] 100=ia 873=fait 654=en
+   Z2-141 371 -> '' | 2188=reponse 2084=que 974=i [[3778=]] 791=ifi 2247=s 100=a
+   Z2-141 469 -> '' | 1137=loi 9=_ 2249=xs [[3778=]] 2346=isous 463c=trai 458=recontinu
+   Z2-141 1133 -> '' | 2085=qui 119=au 463=contraire [[3778=]] 905=igagne 2121=ro 1561=nt
+   Z2-141 1690 -> '' | 174=ambassadeur 12=_ 2102=quil [[3778=]] 168=ait 660=eu 3553=un
+   Z2-141 1874 -> '' | 12=_ 314=ce 2102=quil [[3778=]] 509=iade 537a=def 310=ec
+   Z2-173 636 -> '' | 2084=que 1346=meme 974=i [[3778=]] 3596a=iuer 2127=rai 1048=iour
+   Z2-173 769 -> '' | 469=conuen 184=ance 2102=quil [[3778=]] 242=iauoit 1756=pour 1375=moi
+   Z2-173 796 -> '' | 2157=reflexions 2084=que 977a=i [[3778=]] 109=iai 558=depuis 873=fait
+   Z2-173 940 -> '' | 1385=mosco 1756=upour 2101=quelle [[3778=]] 819=ifasse 2304=ses 478a=cou
+   Z2-173 965 -> '' | 314=ce 3476=tems 2101=quelle [[3778=]] 842=ifixe 2115=ra 7=_
+   Z2-208 829 -> '' | 2335=_ 374=_ 995=_ [[3778=]] 242=aa 507=c 230=au
+   Z3-03 24 -> '' | 974=i 242=auois 100=a [[3778=]] 594=idire 977=ie 1301=m
+   Z3-03 116 -> '' | 3773=_ 2247=s 2085=qui [[3778=]] 749=ietoient 1044=iointe 7=_
+   Z3-03 983 -> '' | 512=du 2164=regiment 995=il [[3778=]] 654=ien 242=auoit 700=encor
+   Z3-03 996 -> '' | 562=des 161=agrement 2102=quil [[3778=]] 225=iaur 1610=oit 1756=pour
+   Z3-03 1289 -> '' | 1102=l 720=entretien 100=a [[3778=]] 609=idonner 1128=lieu 7=_
+   Z3-03 1377 -> '' | 218=attend 314=rece 2102=quil [[3778=]] 225=iaura 100=a 1303=me
+   Z3-25 718 -> '' | 1304=mi 1103=la 659=et [[3778=]] 609=idonna 3553=un 257=ba
+   Z3-09 556 -> '' | 1119=lettre 659=et 2102=quil [[3778=]] 3596a=iuer 2230=roit 1118=les
+   Z3-10 135 -> '' | 423=compt 1610=oit 2249=s [[3778=]] 207=iarrete 1063=ri 1119=usquau
+   Z3-10 247 -> '' | 1540=noblesse 2085=qui 2249=s [[3778=]] 739=iest 2115=ra 2354=s
+   Z3-10 281 -> '' | 922=gouu 760=erneur 909=general [[3778=]] 1607=ioffr 1612=oient 231=aux
+   Z2-023 1129 -> '' | 1108=lgo 881=_ 2115=ra [[3778=]] 7=_ 2234=isi 1102=l
+   Z2-023 1805 -> '' | 1102=l 692=embarr 2102=asquil [[3778=]] 225=iaur 1610=oit 509=de
+   Z2-023 1828 -> '' | 995=il 1759=pourr 1610=oit [[3778=]] 241=iauoir 100=a 148=ac
+   Z2-023 2116 -> '' | 509=ie 3476=t 2102=quil [[3778=]] 242=po 700=urr 507=o
+   Z2-023 2249 -> '' | 2187=repliqu 109=ai 2002=quili [[3778=]] 225=aur 1610=oit 540=dela
+   Z2-023 2329 -> '' | 7=_ 977=ie 606=do [[3778=]] 166=is 2084=_ 977=i
+   Z2-119 52 -> '' | 2084=que 977=ie 1102=l [[3778=]] 761=ieus 1346=sememe 1665=pro
+   Z2-119 351 -> '' | 3446=ski 640=_ 1756=pour [[3778=]] 213=iassist 100=era 3555=une
+   Z2-119 460 -> '' | 509=de 314=ce 2102=quil [[3778=]] 225=iaura 512=du 1380=monde
+== 682 K3: - n= 8
+   Z2-076 1262 -> 'insegards' | 1346=meme 100=a 354=certa [[682=insegards]] 1034=im 1662=pra 3455=ti
+   Z2-076 2550 -> 'dit' | 3508=ceque 3713=umte 1303=me [[682=dit]] 523=dans 2250=sa 1119=lettre
+   Z2-018 82 -> 'egard' | 610=dont 100=a 1102=l [[682=egard]] 540=dela 3428=susdit 152=eaffair
+   Z2-141 642 -> '' | 502=czartoriski 7=_ 1660=euegard [[682=]] 100=a 1102=l 1034=im
+   Z2-173 908 -> '' | 3566=ucraineeuega 9=_ 660=rd [[682=]] 100=a 366=ces 1387=motifs
+   Z2-208 259 -> 'egards' | 748=etoit 100=a 3504=tous [[682=egards]] 3555=une 990=idee 937=heureuse
+   Z3-03 374 -> 'egard' | 762=eut 660=eu 2099=quelque [[682=egard]] 1411x=ala 537=de 184=ference
+   Z2-023 2057 -> '' | 2096=ce 1742=det 660=e [[682=]] 1411=_ 1517=_ 512=_
+== 1411 K3: - n= 18
+   Z2-023 283 -> '' | 3555=ura 808b=fa 640=_ [[1411=]] 2097=itde 1580=_ 583=_
+   Z2-023 301 -> 'ua' | 1050=i 562=_ 692=tpers [[1411=ua]] 588=derle 2039=pceczart 7=_
+   Z2-023 478 -> '' | 317=c 3402=_ 1580=_ [[1411=]] 588=eue 7=_ 659=_
+   Z2-023 522 -> '' | 100=a 3555=_ 548=garde [[1411=]] 2097=rieua 977=i 1303=s
+   Z2-023 672 -> 'demporterala' | 937=gdgene 507=r 698=al [[1411=demporterala]] 588=diette 1103=la 2113=r
+   Z2-023 714 -> 'ala' | 3555=une 152=affaire 1587=ou [[1411=ala]] 1363=me 377=chance 3453=te
+   Z2-023 1608 -> '' | 654=n 2207=on 1610=n [[1411=]] 3420=eute 1660=ncor 7=_
+   Z2-023 1834 -> 'iescerala' | 148=ac 658=qu 361=_ [[1411=iescerala]] 2026=preten 3494=tion 509=de
+   Z2-023 1858 -> '' | 991=_ 973=_ 640=e [[1411=]] 404b=q 3559=u 780=_
+   Z2-023 1869 -> '' | 811=ia 158=_ 3481=_ [[1411=]] 588=ias 1105=_ 1322=_
+   Z2-023 2058 -> '' | 1742=det 660=e 682=_ [[1411=]] 1517=_ 512=_ 347=ms
+   Z2-023 2161 -> 'manifesteala' | 1747=port 2335=erson 1322=_ [[1411=manifesteala]] 588=diette 2085=qui 2300=ser
+   Z2-023 2190 -> 'ala' | 1620=oppos 2230=eroit 1699=pas [[1411=ala]] 2115=ra 1510=di 215=ation
+   Z2-023 2206 -> 'ala' | 3562=inquietude 2170=relatiue 1349=ment [[1411=ala]] 1755c=posteri 3453=te 9=_
+   Z2-023 2294 -> 'alad' | 3407=leur 1622=stressubordonn 646=ee [[1411=alad]] 595=irec 3494=tion 2084=que
+   Z2-023 2343 -> '' | 1371=ou 3481=ter 640=_ [[1411=]] 437=_ 2084=qu 987=_
+   Z2-119 36 -> 'ala' | 742=etant 169a=alle 223=auiourdhui [[1411=ala]] 337=campagne 392=chez 1105=le
+   Z2-119 408 -> 'rala' | 1533=ner 3553=un 3503a=tou [[1411=rala]] 337=campagne 512=du 1647=uicechancelier
+== 631 K3: - n= 2
+   Z3-10 17 -> 'udimanche' | 3553=un 480=courier 3591=uen [[631=udimanche]] 523=dans 1102=l 203=apres
+   Z2-119 340 -> 'irdimanche' | 659=et 3591=uen 9=_ [[631=irdimanche]] 987=iai 744=ete 100=a
+== 429 K3: - n= 5
+   Z2-076 2628 -> 'conceuoir' | 1149=lui 100=a 873=fait [[429=conceuoir]] 977=ie 1149=lui 109=ai
+   Z2-141 967 -> 'concue' | 1103=la 456=constitu 3494=tion [[429=concue]] 100=a 1719=peu 203a=pres
+   Z3-03 1173 -> 'conceu' | 554=udepartement 2085=qui 1504=ne [[429=conceu]] 1610=oit 1699=pas 2102=quil
+   Z2-023 884 -> 'conc' | 2096=quel 995=il 1504=ne [[429=conc]] 661=eu 1610=oit 1699=pas
+   Z2-023 2051 -> '' | 2084=u 1149=les 1647=_ [[429=]] 3560a=p 100=a 2096=ce
+== 2174 K3: - n= 9
+   Z2-027 7 -> 'oirremettre' | 583=deuoir 509=de 3717=uoul [[2174=oirremettre]] 100=a 1381=mr 1105=le
+   Z2-162 68 -> 'iantremis' | 2097=quelle 1149=lui 24x=a [[2174=iantremis]] 562=des 1103=le 24=4
+   Z2-117 541 -> 'remettre' | 2282=secretaire 1303=me 841=fit [[2174=remettre]] 3555=une 1119=lettre 1756=pour
+   Z2-141 321 -> '' | 502=czartorisk 1149=i 150=luiaremis [[2174=]] 7=_ 1313=mais 2102=quil
+   Z2-141 1548 -> 'remett' | 2032=pce 502=czartoriski 2102=quil [[2174=remett]] 2230=roit 1105=le 1347=memoire
+   Z2-141 1631 -> 'remet' | 2084=que 314=ce 561=dernier [[2174=remet]] 3457=tra 1105=le 602=dit
+   Z2-141 2097 -> 'remis' | 417=commerce 12=_ 996=ilaete [[2174=remis]] 119=au 380=charge 507=d
+   Z3-09 651 -> 'remit' | 1118=les 995=il 2252=se [[2174=remit]] 1411x=ala 1105=le 310=c
+   Z2-119 296 -> 'remettre' | 100=a 1149=lui 811=faire [[2174=remettre]] 1302=ma 555=depeche 2102=quil
+== 3527 K3: - n= 6
+   Z2-055 240 -> 'squilesttres' | 1118=les 240a=pro 2104=po [[3527=squilesttres]] 3421=sur 2085=qui 2339=sont
+   Z2-117 304 -> 'tres' | 3721=urai 2102=quil 875=fut [[3527=tres]] 654=en 375=dette 9=_
+   Z2-141 1768 -> 'tres' | 989=ici 1756=pour 3553=un [[3527=tres]] 1335=mauuais 3414=suiet 9=_
+   Z3-03 1703 -> '' | 2252=se 1119=rietre 640=s [[3527=]] 806=facheuse 343=car 689=elle
+   Z2-023 2069 -> '' | 527=_ 911a=en 2117=_ [[3527=]] 1566=_ 510=_ 763=_
+   Z2-023 2290 -> 'dail' | 586=d 1117=ler 748=etoit [[3527=dail]] 3407=leur 1622=stressubordonn 646=ee
