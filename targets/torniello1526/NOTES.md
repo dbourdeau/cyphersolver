@@ -6,7 +6,7 @@ Status: read (1 of 1 cipher words; 11 of 11 signs).
 
 A letter in clear Italian from Filippo Torniello, at Casale Monferrato, to Francesco Guicciardini, the Pope's lieutenant-general with the army of the League of Cognac in Lombardy (Archivio Guicciardini, Carte di F. Guicciardini XXI.11, f. 578r; edition no. 3249). On line 5 one word, a place name of 11 signs, is written in made-up signs. The 2025 critical edition says it is not deciphered between the lines and that its code is not known (PRIOR_ART.md).
 
-Torniello writes that a captain will have 300 or 400 foot soldiers ready in three days and that he will raise 300 more; with them he will go into the Novarese and set himself up in the hidden place, where he will gather as many men as he can, and later cut off the enemy's supplies from the Novarese. The only thing he hid is where he would base himself.
+Torniello writes that a captain will have 300 or 400 foot soldiers ready in three days and that he will raise 300 more; with them he will go into the Novarese and set himself up in the hidden place, where he will gather as many men as he can, and in the meantime stop the supplies of the Novarese ("fra sto mezo obviaro le victualie del novarexe"). The only thing he hid is where he would base himself.
 
 ## The system
 
@@ -20,9 +20,9 @@ Method: with 11 signs there are no letter counts to use, but the repeats give th
 
 ## Transcription doubts
 
-- Sign 11 - read: the same sign as signs 2 and 5 (upright stroke on a foot); checked: image, blind sheet TN item 2; it has a small flick at the top and a longer foot that runs under sign 10. Reader 1 judged it the same sign.
-- Sign 10 - read: the same sign as sign 3 (hook like a 9); checked: image, blind sheet TN item 3; its tail joins the foot of sign 11. Reader 1 judged it the same sign.
-- Sign 1 - read: a triangle with a tail; checked: image; it occurs once, so its shape does not affect the pattern.
+- Sign 11 - read: the same sign as signs 2 and 5 (upright stroke on a foot); checked: image, decode, blind sheet TN item 2; read as sign B the word decodes to borgomanero, and with sign 11 different control.py finds no 11-letter municipality at all; it has a small flick at the top and a longer foot that runs under sign 10. Reader 1 judged it the same sign.
+- Sign 10 - read: the same sign as sign 3 (hook like a 9); checked: image, decode, blind sheet TN item 3; read as sign C the word decodes to borgomanero, and with sign 10 different control.py finds 3 names, none in the Novarese; its tail joins the foot of sign 11. Reader 1 judged it the same sign.
+- Sign 1 - read: a triangle with a tail; checked: image, decode; it gives the b of borgomanero, and it occurs once, so its shape does not affect the pattern.
 
 ## Checks
 

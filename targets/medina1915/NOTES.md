@@ -41,8 +41,8 @@ count from 1.
 - run2 g13 `??` - read: not read (n of co[n]tra, marked); checked: image, decode, transcription; ink blot over the group; the Gemini agent read 88.
 - run2 g15 `??` and g16 `??` - read: not read (r, a of cont[r][a], marked); checked: image, decode, transcription; the two groups are overtyped; the first shows a 3, the second a final 3; the Gemini agent read 39, 53.
 - run2 g36 `??` and g37 `??` - read: not read (d, e of rebel[d][e]s, marked); checked: image, decode, transcription; covered by an overtyped word; the Gemini agent read 62, 79.
-- run1 g1 `01` - read: t; checked: image, decode, transcription; a dot is printed into the 0; the group repeats as t in run1 g12 and run2 g4.
-- run1 g8 and g11 `61` (g) and `53` (a) - read: g, a; checked: image, decode, transcription; 61 could be taken for 01 at this size; it occurs once, in replegar.
+- run1 g1 `01` - read: t; checked: image, decode, transcription; a dot is printed into the 0; the group repeats as t in run1 g19 and g24 and run2 g4, g14, g22 and g28.
+- run1 g15 and g16 `61` (g) and `53` (a) - read: g, a; checked: image, decode, transcription; 61 could be taken for 01 at this size; it occurs once, in replegar.
 - run2 g17 `95` - read: m; checked: image, decode, transcription; the second digit is faint; 95 occurs only here (mas).
 
 Faint marks between the typed lines (bleed-through or pencil) are not legible in this reproduction; none is used.

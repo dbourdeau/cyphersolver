@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wang Qinquan's three wartime cipher-telegram methods, proposed to Chiang Kai-shek (30 November 1933)</title>
+<meta name="description" content="An infantry colonel's proposal of 30 November 1933 to Chiang Kai-shek gives three ways to encipher the standard Chinese telegraph code without a code book: a hundred-cell grid with key labels, a&hellip;" data-full="An infantry colonel's proposal of 30 November 1933 to Chiang Kai-shek gives three ways to encipher the standard Chinese telegraph code without a code book: a hundred-cell grid with key labels, a digit substitution, and digit addition or subtraction without carry. Its written keys give 8 of its 10 worked examples exactly and 38 of 40 digits; the other two differ by one digit each, apparently slips. No telegram in these systems is in the file.">
+<link rel="stylesheet" href="style.css?v=9e902955">
+<meta name="date" content="2026-12-18">
+<meta name="last-modified" content="2026-12-18">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- social:start -->
+<link rel="canonical" href="https://cyphersolver.com/wangqinquan1933.html">
+<link rel="alternate" type="application/atom+xml" title="Cyphersolver: new write-ups" href="https://cyphersolver.com/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Cyphersolver">
+<meta property="og:url" content="https://cyphersolver.com/wangqinquan1933.html">
+<meta property="og:title" content="Wang Qinquan's three wartime cipher-telegram methods, proposed to Chiang Kai-shek (30 November 1933)">
+<meta property="og:description" content="An infantry colonel's proposal of 30 November 1933 to Chiang Kai-shek gives three ways to encipher the standard Chinese telegraph code without a code book: a hundred-cell grid with key labels, a&hellip;">
+<meta property="og:image" content="https://cyphersolver.com/portrait_chiang-kai-shek.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Wang Qinquan’s three wartime cipher-telegram methods, proposed to Chiang Kai-shek, 30 November 1933","description":"An infantry colonel's proposal of 30 November 1933 to Chiang Kai-shek gives three ways to encipher the standard Chinese telegraph code without a code book: a hundred-cell grid with key labels, a…","url":"https://cyphersolver.com/wangqinquan1933.html","mainEntityOfPage":"https://cyphersolver.com/wangqinquan1933.html","inLanguage":"en","image":["https://cyphersolver.com/portrait_chiang-kai-shek.jpg"],"isPartOf":{"@type":"WebSite","name":"Cyphersolver","url":"https://cyphersolver.com/"},"author":[{"@type":"Person","name":"Andrew Beling"},{"@type":"Person","name":"Daniel Bourdeau"}],"datePublished":"2026-12-18T18:05:56Z","dateModified":"2026-12-18"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Write-ups","item":"https://cyphersolver.com/writeups.html"},{"@type":"ListItem","position":3,"name":"Wang Qinquan’s wartime cipher methods 1933","item":"https://cyphersolver.com/wangqinquan1933.html"}]}</script>
+<!-- social:end -->
+</head>
+<body id="top">
+<header class="nav"><a class="skip" href="#content">Skip to content</a><div class="in">
+  <a class="brand" href="index.html"><span class="glyph">972</span><span>Cyphersolver</span></a>
+  <button class="navtoggle" type="button" aria-expanded="false" aria-controls="sitemenu"><span></span><span></span><span></span><i>Menu</i></button>
+  <nav id="sitemenu" class="links" aria-label="Site">
+    <details class="menu"><summary class="active">Write-ups <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel wp"><div class="foot"><a class="all" href="writeups.html">All write-ups, with filters &rarr;</a><a href="findings.html">All findings, newest first</a><a href="writeups.html#src=notes">Results only in the notes</a></div></div></details>
+    <details class="menu"><summary>Explore <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Six centuries of keys in charts, from an Arabic casebook to code books</span></a></li><li><a href="coverage.html"><b>Sweep coverage</b><span class="d">Which archive volumes hold cipher, and which nobody has searched</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="historians.html"><b>For historians</b><span class="d">Study a document and publish with us</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li><li><a href="support.html"><b>Support</b><span class="d">Keep the ledger free: any amount, or your logo on the site from $100</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="credits.html"><b>Credits ledger</b><span class="d">Every result: how it was obtained, who solved and checked it</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
+    <span class="navlab">Help</span>
+    <a class="navcat" href="catalogue.html"><span class="ncpre">Unsolved </span>catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
+    <a class="navcat" href="further.html">Read further<span class="sticker alt" aria-hidden="true"><span><b>Finish<br>It!</b></span></span></a>
+    <a class="navcat" href="archives.html">To the archive<span class="sticker arc" aria-hidden="true"><span><b>Go<br>Look!</b></span></span></a>
+    <a href="contributors.html">Contributors</a>
+    <a class="navsupport" href="support.html">Support</a>
+    <button class="searchbtn" type="button" aria-label="Search the site" aria-keyshortcuts="/ Control+K"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
+    <button class="theme" type="button" aria-label="Switch between dark and light" title="Dark / light"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>
+  </nav>
+</div><span id="content" tabindex="-1"></span></header>
+<div class="search" id="search" hidden>
+  <div class="sbox" role="dialog" aria-modal="true" aria-label="Search the site">
+    <form class="sform" role="search" onsubmit="return false">
+      <svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <input type="search" id="sq" placeholder="Search names, places, shelfmarks, words of the cipher&hellip;" autocomplete="off" spellcheck="false" aria-label="Search" aria-controls="sres">
+      <button type="button" class="sclose" aria-label="Close search">Esc</button>
+    </form>
+    <div class="sres" id="sres" role="listbox" aria-label="Results"></div>
+    <div class="shint"><span><kbd>&uarr;</kbd><kbd>&darr;</kbd> move</span><span><kbd>&crarr;</kbd> open</span><span><kbd>Esc</kbd> close</span><span class="sn" id="sn"></span></div>
+  </div>
+</div>
+<section class="hero">
+<div class="cipherstrip" translate="no"><span>2415 &middot; 0036 &middot; 0235 &middot; 2016 &middot; 2436</span><span>0015 under 軍前密 &middot; 軍後密 &middot; 軍中密 &middot; 軍端密 &middot; 軍全密</span><span>軍密: left 2357918406 &middot; top 4321567098</span></div>
+<p class="kicker">Peiping &rarr; Chiang Kai-shek &middot; grid, substitution and additive methods on the telegraph code &middot; 30 November 1933 &middot; explained, not a cipher to decipher</p>
+<h1>Wang Qinquan&rsquo;s three wartime cipher methods, 1933</h1>
+<div class="parties"><figure class="party recipient"><img src="portrait_chiang-kai-shek.jpg" width="192" height="192" decoding="async" alt="Chiang Kai-shek" title="Chiang Kai-shek: Photograph, about October 1943. Wikimedia Commons, public domain." loading="lazy"><figcaption><span class="role">to</span>Chiang Kai-shek</figcaption></figure></div><!-- /parties -->
+<p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
+<p class="sub">A colonel proposes to Chiang Kai-shek three paper methods for enciphering telegrams without a code book; his own keys give eight of his ten worked examples exactly, and the other two are one digit off.</p>
+<p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-12-18">18 December 2026</time></p>
+<p class="outcome">Method: <a href="glossary.html#na">not a cipher</a></p><!-- /outcome -->
+<p class="credits">Credits &middot; <a href="contributors.html#ajbeling">Andrew Beling</a> (transcription) &middot; <a href="contributors.html#contemporary">Contemporary key or decipherment</a> (key or decipherment used)</p><!-- /credits -->
+<div class="seal found" aria-hidden="true"><span>closed</span></div>
+</section>
+<main>
+<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#document">The proposal</a><a href="#system">The three methods</a><a href="#examples">The ten worked examples</a><a href="#measurement">How the replay was tested</a><a href="#uncertain">What remains uncertain</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Not a cipher &middot; a proposal, 8 of 10 examples exact, 38 of 40 digits</span></p>
+<dl>
+  <dt>The document</dt><dd><span lang="zh" translate="no">最簡便最確實最適於戰時用之三種密電新法</span>, &ldquo;three new cipher-telegram methods, the simplest, surest and best suited to wartime&rdquo;, addressed to Chiang Kai-shek as Commander-in-Chief and signed by the infantry colonel Wang Qinquan (王琴泉) in Peiping, 30 November 1933.</dd>
+  <dt>Where</dt><dd>Academia Historica (國史館), Taipei, Chiang Kai-shek papers, item 002-080200-00357-004 (40 images; the cipher proposal is P.35&ndash;P.40). Seen on the archive&rsquo;s online viewer.</dd>
+  <dt>The system</dt><dd>Three ways to encipher the standard telegraph code: a 10 &times; 10 grid whose edge labels are the key; a substitution of the ten digits; and adding or subtracting a key digit by digit without carry or borrow.</dd>
+  <dt>How it was checked</dt><dd>The keys and the ten worked examples were transcribed and replayed against a frozen pass mark: 8 of 10 exact, 38 of 40 digits. Random keys give at most 3 of 10.</dd>
+  <dt>Why not a cipher</dt><dd>Nothing hidden is in the item: each example gives its plain code beside its cipher, and no telegram in these systems is in the file.</dd>
+  <dt>Still open</dt><dd>Whether any office adopted the methods. The two examples that differ, S1 and A2, look like slips in the proposal; for A2 a doubtful key figure is an alternative.</dd>
+  <dt>Credit</dt><dd>Andrew Beling, with AI agents (Claude Opus 5.5), found the item, transcribed the keys and examples and replayed them (14 December 2026). No person has checked the transcription yet.</dd>
+</dl>
+</div>
+
+<h2 id="document"><span class="num">01</span> The proposal</h2>
+<p>The item joins three proposals by the same man. P.1 is the cover, <span lang="zh" translate="no">陸軍步兵上校王琴泉</span>, and P.2 a personal record: aged 42, from Feixiang in Hebei, a graduate of the infantry course of the <span lang="zh" translate="no">陸軍部陸軍速成學堂</span>. From P.3 come his proposals on pacifying North China and recovering lost territory, and on village militia (P.5&ndash;P.29 and P.31&ndash;P.34 were not opened). The cipher proposal fills P.35&ndash;P.40. It is signed and sealed by Wang Qinquan, then of <span lang="zh" translate="no">北平德內三不老胡同二十六號</span> in Peiping, and dated <span lang="zh" translate="no">中華民國二十二年十一月三十日</span>; the catalogue dates the item 6 December 1933. The images carry the archive&rsquo;s licence and are not reproduced here.</p>
+<p>The preface (P.35&ndash;P.36) argues that there is no code book to carry or lose, that a day&rsquo;s notebook holds several hundred telegrams, and that each key serves one telegram so the enemy cannot match codes. Wang says he once ran a cipher office in the field and saw books lost in retreats and telegrams too slow to decode, and that he had earlier built a 密電儀 (cipher instrument), first with a wheel, later as a flat board.</p>
+
+<h2 id="system"><span class="num">02</span> The three methods</h2>
+<ol>
+<li><b>百格法, the hundred-grid method</b> (P.37&ndash;P.38). A 10 &times; 10 grid holds 00&ndash;99 in order. The key is a pair of label rows on its left and top edges: 軍密 has left 2357918406 and top 4321567098. A pair of plain digits is found in the grid and replaced by its left label, then its top label. 前密, 後密, 中密 and 端密 apply this to the front, back, middle or end pair of digits; 全密 to the front and the back. One telegram can use two keys (軍機密: the front by 軍密, the back by 機密). A slide rule (尋字尺) is proposed to speed the lookup.</li>
+<li><b>單碼代替法, digit substitution</b> (P.39). The key 統密 turns 1234567890 into 4356908127.</li>
+<li><b>單碼加減法, digit addition and subtraction</b> (P.39&ndash;P.40). The keys 捷密 +2500, 報密 &minus;0570, 連密 +5040 and 來密 &minus;0709 are applied digit by digit without carry or borrow. There are also keys that change with the character count: 捷密 +2500 for the first 20 characters, +0340 for the next 30, &minus;5700 for 20, &minus;4020 for 50.</li>
+</ol>
+<p>The closing paragraph (P.40) notes that all three need one translation into plain code and then one more step, and spare the field the burden of code books. All three work on the standard telegraph code, as do the 1938 <a href="sanzi1938.html">三字密碼</a> and the <a href="zhongxun1939.html">training text of about 1939</a>, which teaches digit addition and substitution tables of the same family.</p>
+
+<h2 id="examples"><span class="num">03</span> The ten worked examples</h2>
+<figure class="creveal" data-src="reveal/wangqinquan1933.json"></figure>
+<table>
+<thead><tr><th>Ex.</th><th>Key</th><th>Plain</th><th>Cipher on the image</th><th>Replay</th><th></th></tr></thead>
+<tbody>
+<tr><td>G1</td><td>軍前密</td><td>0015</td><td>2415</td><td>2415</td><td>exact</td></tr>
+<tr><td>G2</td><td>軍後密</td><td>0015</td><td>0036</td><td>0036</td><td>exact</td></tr>
+<tr><td>G3</td><td>軍中密</td><td>0015</td><td>0235</td><td>0235</td><td>exact</td></tr>
+<tr><td>G4</td><td>軍端密</td><td>0015</td><td>2016</td><td>2016</td><td>exact</td></tr>
+<tr><td>G5</td><td>軍全密</td><td>0015</td><td>2436</td><td>2436</td><td>exact</td></tr>
+<tr><td>S1</td><td>統密</td><td>0352</td><td>7543</td><td>7593</td><td>third digit differs</td></tr>
+<tr><td>A1</td><td>捷密 +2500</td><td>3825</td><td>5325</td><td>5325</td><td>exact</td></tr>
+<tr><td>A2</td><td>報密 &minus;0570</td><td>5234</td><td>5964</td><td>5764</td><td>second digit differs</td></tr>
+<tr><td>A3</td><td>連密 +5040</td><td>5060</td><td>0000</td><td>0000</td><td>exact</td></tr>
+<tr><td>A4</td><td>來密 &minus;0709</td><td>3810</td><td>3111</td><td>3111</td><td>exact</td></tr>
+</tbody>
+</table>
+<p>&ldquo;0015&rdquo; is a sample plain code: 軍 in these examples is the name of the key (軍密), not the character 軍. In S1 the substitution table turns 5 into 9, but the image has 4. In A2, 2 &minus; 5 gives 7 without borrowing, but the image has 9, which a key of &minus;0370 would give.</p>
+
+<h2 id="measurement"><span class="num">04</span> How the replay was tested</h2>
+<p>Before the run, 3,000 random round trips were made through the decoder (3,000 of 3,000), and 1,000 random keys were tried as a control: 953 give none of the ten examples exactly, and the best gives 3 of 10. The frozen plan, hashed with the transcription and the decoder and time-stamped by DigiCert (RFC 3161, 14 December 2026, 17:18:20 GMT), set the pass mark at 8 of 10 exact and above the best control, and stated in advance that S1 and A2 looked inconsistent on the images. The run gave <b>8 of 10 examples exact and 38 of 40 digits: pass</b>.</p>
+<p>The site&rsquo;s generic replay counts all ten examples as exact because it compares letters only and cannot see a difference between digit strings; the decoder&rsquo;s digit count is the measure here.</p>
+
+<h2 id="uncertain"><span class="num">05</span> What remains uncertain</h2>
+<ul>
+<li>S1, the cipher read 7543 (P.39): the third figure is a clear 4. The table row 4356908127 is clear, and its fifth figure is 9. A slip in the proposal.</li>
+<li>A2, the key read &minus;0570 (P.39): the second figure could be a 3 in this hand, and &minus;0370 would give the written 5964. The result is transcribed as 5964 (P.40).</li>
+<li>來密, the key read &minus;0709: an earlier rough reading had &minus;0909; at reading size it is &minus;0709, which gives the written 3111.</li>
+<li>No telegram in these systems is in the item, and whether any office adopted them is not known.</li>
+</ul>
+<p>Three other method documents found in the same archive have their own pages, each a different system: the 1931 report on <a href="fengyuxiang1931.html">Feng Yuxiang&rsquo;s code books</a>, the 1938 <a href="sanzi1938.html">三字密碼 with its quotient table</a> and a <a href="zhongxun1939.html">training text</a> of about 1939.</p>
+
+<!-- texts:start -->
+<h2 id="texts">Full texts</h2>
+<p>The transcription and the decryption of every document on this page, so that the reading can be used and checked. Short files are shown here; all are in the repository.</p>
+<h3>Worked example G1: key 軍前密 <span class="st found">not prose</span></h3>
+<p>A sample four-digit plain code enciphered with the named key to show the method.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/transcription.txt">transcription.txt</a></p><pre translate="no"># wangqinquan1933: transcription of 最簡便最確實最適於戰時用之三種密電新法 (&quot;three new cipher-telegram methods, the
+# simplest, surest and best suited to wartime&quot;), proposed by Wang Qinquan (王琴泉), infantry colonel, Peiping, to
+# Chiang Kai-shek, dated 民國二十二年十一月三十日 (30 Nov 1933).
+# Source: Academia Historica (國史館), Chiang Kai-shek papers 002-080200-00357-004 (一般資料—專件（三）), 40 images;
+# the cipher proposal is P.35-P.40 (P.1-P.34 are two other proposals). Read on the viewer on 14 Dec 2026.
+# Brush, one hand; the figures in the examples are in pen.
+#
+# GRID: the 百格圖 (hundred-grid) of P.37, labels as drawn. Cell (row r, column c) holds the two-digit number
+# r c in natural order (rows 00-09 ... 90-99 down, units across). The labels are the key 軍密 (P.37-38:
+# &quot;軍密 | 2357918406 / — 4321567098&quot;: | for the vertical labels, — for the horizontal).
+GRID 軍密 | left 2357918406 | top 4321567098
+## Rule (P.37-38): the chosen two digits of the plain code are found in the grid and replaced by the label on the left
+##   edge, then the label on the top edge (改取格之左邊與上邊所列之密碼).
+##   前密 = the first two digits, 後密 = the last two, 中密 = the middle two, 端密 = the two end digits, 全密 = front and back.
+## A telegram may use several, e.g. 軍機密: the first two digits by 軍密, the last two by 機密 (P.38).
+EX G1 | P.38 | 軍前密 | plain 0015 | cipher 2415
+EX G2 | P.38 | 軍後密 | plain 0015 | cipher 0036
+EX G3 | P.38 | 軍中密 | plain 0015 | cipher 0235
+EX G4 | P.38 | 軍端密 | plain 0015 | cipher 2016
+EX G5 | P.38 | 軍全密 | plain 0015 | cipher 2436
+#
+# SUB: 單碼代替法 (single-digit substitution), key 統密 (P.39), as written in two rows.
+SUB 統密 | plain 1234567890 | cipher 4356908127
+## Rule: &quot;凡明碼內遇一改列為四，遇二改列為三，遇三改列為五，遇四改列為六，其餘類推&quot;.
+EX S1 | P.39 | 統密 | plain 0352 | cipher 7543
+#
+# ADD: 單碼加減法 (single-digit add/subtract), four keys (P.39), each written under 0000.
+ADD 捷密 | +2500
+ADD 報密 | -0570
+ADD 連密 | +5040
+ADD 來密 | -0709
+## Rule (P.39-40): add or subtract digit by digit in place; a carry is dropped (加數至十不向上位增數，捨十錄餘數於本位),
+##   and a short subtraction borrows nothing (減數本位不足亦不由上位借數，即虛加一十數可也).
+EX A1 | P.40 | 捷密 | plain 3825 | cipher 5325
+EX A2 | P.40 | 報密 | plain 5234 | cipher 5964
+EX A3 | P.40 | 連密 | plain 5060 | cipher 0000
+EX A4 | P.40 | 來密 | plain 3810 | cipher 3111
+## P.40 also gives changing keys by character count (no examples): 捷密 +2500 for 20 characters, then +0340 for 30,
+##   -5700 for 20, -4020 for 50; 報密 +0250 for 30, -3900 for 40, +2800 for 50.</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/decryption.tsv">decryption.tsv</a></p><pre translate="no">example	key	plain_on_image	cipher_on_image	replay_encipher	replay_decipher	digits_differing
+G1	軍前密	0015	2415	2415	0015	0
+G2	軍後密	0015	0036	0036	0015	0
+G3	軍中密	0015	0235	0235	0015	0
+G4	軍端密	0015	2016	2016	0015	0
+G5	軍全密	0015	2436	2436	0015	0
+S1	統密	0352	7543	7593	0312	1
+A1	捷密	3825	5325	5325	3825	0
+A2	報密	5234	5964	5764	5434	1
+A3	連密	5060	0000	0000	5060	0
+A4	來密	3810	3111	3111	3810	0</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/reading.md">reading.md</a></p><pre translate="no"># wangqinquan1933: the plain codes of the ten worked examples
+
+The proposal gives each example&#x27;s plain code beside its cipher. These are those plain codes. In two examples
+(S1, A2) the cipher written on the image does not follow from the written key: the key deciphers it to 0312 and 5434.
+These two are bracketed as emended to the plain code the proposal states (see NOTES.md, Measurement).
+
+EX G1: 0015
+EX G2: 0015
+EX G3: 0015
+EX G4: 0015
+EX G5: 0015
+EX S1: [0352]
+EX A1: 3825
+EX A2: [5234]
+EX A3: 5060
+EX A4: 3810</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/reading.md">reading.md</a></p><pre translate="no"># wangqinquan1933: the plain codes of the ten worked examples
+
+The proposal gives each example&#x27;s plain code beside its cipher. These are those plain codes. In two examples
+(S1, A2) the cipher written on the image does not follow from the written key: the key deciphers it to 0312 and 5434.
+These two are bracketed as emended to the plain code the proposal states (see NOTES.md, Measurement).
+
+EX G1: 0015
+EX G2: 0015
+EX G3: 0015
+EX G4: 0015
+EX G5: 0015
+EX S1: [0352]
+EX A1: 3825
+EX A2: [5234]
+EX A3: 5060
+EX A4: 3810</pre></details>
+<h3>Worked example G2: key 軍後密 <span class="st found">not prose</span></h3>
+<p>A sample four-digit plain code enciphered with the named key to show the method.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/transcription.txt">transcription.txt</a></p><pre translate="no"># wangqinquan1933: transcription of 最簡便最確實最適於戰時用之三種密電新法 (&quot;three new cipher-telegram methods, the
+# simplest, surest and best suited to wartime&quot;), proposed by Wang Qinquan (王琴泉), infantry colonel, Peiping, to
+# Chiang Kai-shek, dated 民國二十二年十一月三十日 (30 Nov 1933).
+# Source: Academia Historica (國史館), Chiang Kai-shek papers 002-080200-00357-004 (一般資料—專件（三）), 40 images;
+# the cipher proposal is P.35-P.40 (P.1-P.34 are two other proposals). Read on the viewer on 14 Dec 2026.
+# Brush, one hand; the figures in the examples are in pen.
+#
+# GRID: the 百格圖 (hundred-grid) of P.37, labels as drawn. Cell (row r, column c) holds the two-digit number
+# r c in natural order (rows 00-09 ... 90-99 down, units across). The labels are the key 軍密 (P.37-38:
+# &quot;軍密 | 2357918406 / — 4321567098&quot;: | for the vertical labels, — for the horizontal).
+GRID 軍密 | left 2357918406 | top 4321567098
+## Rule (P.37-38): the chosen two digits of the plain code are found in the grid and replaced by the label on the left
+##   edge, then the label on the top edge (改取格之左邊與上邊所列之密碼).
+##   前密 = the first two digits, 後密 = the last two, 中密 = the middle two, 端密 = the two end digits, 全密 = front and back.
+## A telegram may use several, e.g. 軍機密: the first two digits by 軍密, the last two by 機密 (P.38).
+EX G1 | P.38 | 軍前密 | plain 0015 | cipher 2415
+EX G2 | P.38 | 軍後密 | plain 0015 | cipher 0036
+EX G3 | P.38 | 軍中密 | plain 0015 | cipher 0235
+EX G4 | P.38 | 軍端密 | plain 0015 | cipher 2016
+EX G5 | P.38 | 軍全密 | plain 0015 | cipher 2436
+#
+# SUB: 單碼代替法 (single-digit substitution), key 統密 (P.39), as written in two rows.
+SUB 統密 | plain 1234567890 | cipher 4356908127
+## Rule: &quot;凡明碼內遇一改列為四，遇二改列為三，遇三改列為五，遇四改列為六，其餘類推&quot;.
+EX S1 | P.39 | 統密 | plain 0352 | cipher 7543
+#
+# ADD: 單碼加減法 (single-digit add/subtract), four keys (P.39), each written under 0000.
+ADD 捷密 | +2500
+ADD 報密 | -0570
+ADD 連密 | +5040
+ADD 來密 | -0709
+## Rule (P.39-40): add or subtract digit by digit in place; a carry is dropped (加數至十不向上位增數，捨十錄餘數於本位),
+##   and a short subtraction borrows nothing (減數本位不足亦不由上位借數，即虛加一十數可也).
+EX A1 | P.40 | 捷密 | plain 3825 | cipher 5325
+EX A2 | P.40 | 報密 | plain 5234 | cipher 5964
+EX A3 | P.40 | 連密 | plain 5060 | cipher 0000
+EX A4 | P.40 | 來密 | plain 3810 | cipher 3111
+## P.40 also gives changing keys by character count (no examples): 捷密 +2500 for 20 characters, then +0340 for 30,
+##   -5700 for 20, -4020 for 50; 報密 +0250 for 30, -3900 for 40, +2800 for 50.</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/decryption.tsv">decryption.tsv</a></p><pre translate="no">example	key	plain_on_image	cipher_on_image	replay_encipher	replay_decipher	digits_differing
+G1	軍前密	0015	2415	2415	0015	0
+G2	軍後密	0015	0036	0036	0015	0
+G3	軍中密	0015	0235	0235	0015	0
+G4	軍端密	0015	2016	2016	0015	0
+G5	軍全密	0015	2436	2436	0015	0
+S1	統密	0352	7543	7593	0312	1
+A1	捷密	3825	5325	5325	3825	0
+A2	報密	5234	5964	5764	5434	1
+A3	連密	5060	0000	0000	5060	0
+A4	來密	3810	3111	3111	3810	0</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/reading.md">reading.md</a></p><pre translate="no"># wangqinquan1933: the plain codes of the ten worked examples
+
+The proposal gives each example&#x27;s plain code beside its cipher. These are those plain codes. In two examples
+(S1, A2) the cipher written on the image does not follow from the written key: the key deciphers it to 0312 and 5434.
+These two are bracketed as emended to the plain code the proposal states (see NOTES.md, Measurement).
+
+EX G1: 0015
+EX G2: 0015
+EX G3: 0015
+EX G4: 0015
+EX G5: 0015
+EX S1: [0352]
+EX A1: 3825
+EX A2: [5234]
+EX A3: 5060
+EX A4: 3810</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/reading.md">reading.md</a></p><pre translate="no"># wangqinquan1933: the plain codes of the ten worked examples
+
+The proposal gives each example&#x27;s plain code beside its cipher. These are those plain codes. In two examples
+(S1, A2) the cipher written on the image does not follow from the written key: the key deciphers it to 0312 and 5434.
+These two are bracketed as emended to the plain code the proposal states (see NOTES.md, Measurement).
+
+EX G1: 0015
+EX G2: 0015
+EX G3: 0015
+EX G4: 0015
+EX G5: 0015
+EX S1: [0352]
+EX A1: 3825
+EX A2: [5234]
+EX A3: 5060
+EX A4: 3810</pre></details>
+<h3>Worked example G3: key 軍中密 <span class="st found">not prose</span></h3>
+<p>A sample four-digit plain code enciphered with the named key to show the method.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/transcription.txt">transcription.txt</a></p><pre translate="no"># wangqinquan1933: transcription of 最簡便最確實最適於戰時用之三種密電新法 (&quot;three new cipher-telegram methods, the
+# simplest, surest and best suited to wartime&quot;), proposed by Wang Qinquan (王琴泉), infantry colonel, Peiping, to
+# Chiang Kai-shek, dated 民國二十二年十一月三十日 (30 Nov 1933).
+# Source: Academia Historica (國史館), Chiang Kai-shek papers 002-080200-00357-004 (一般資料—專件（三）), 40 images;
+# the cipher proposal is P.35-P.40 (P.1-P.34 are two other proposals). Read on the viewer on 14 Dec 2026.
+# Brush, one hand; the figures in the examples are in pen.
+#
+# GRID: the 百格圖 (hundred-grid) of P.37, labels as drawn. Cell (row r, column c) holds the two-digit number
+# r c in natural order (rows 00-09 ... 90-99 down, units across). The labels are the key 軍密 (P.37-38:
+# &quot;軍密 | 2357918406 / — 4321567098&quot;: | for the vertical labels, — for the horizontal).
+GRID 軍密 | left 2357918406 | top 4321567098
+## Rule (P.37-38): the chosen two digits of the plain code are found in the grid and replaced by the label on the left
+##   edge, then the label on the top edge (改取格之左邊與上邊所列之密碼).
+##   前密 = the first two digits, 後密 = the last two, 中密 = the middle two, 端密 = the two end digits, 全密 = front and back.
+## A telegram may use several, e.g. 軍機密: the first two digits by 軍密, the last two by 機密 (P.38).
+EX G1 | P.38 | 軍前密 | plain 0015 | cipher 2415
+EX G2 | P.38 | 軍後密 | plain 0015 | cipher 0036
+EX G3 | P.38 | 軍中密 | plain 0015 | cipher 0235
+EX G4 | P.38 | 軍端密 | plain 0015 | cipher 2016
+EX G5 | P.38 | 軍全密 | plain 0015 | cipher 2436
+#
+# SUB: 單碼代替法 (single-digit substitution), key 統密 (P.39), as written in two rows.
+SUB 統密 | plain 1234567890 | cipher 4356908127
+## Rule: &quot;凡明碼內遇一改列為四，遇二改列為三，遇三改列為五，遇四改列為六，其餘類推&quot;.
+EX S1 | P.39 | 統密 | plain 0352 | cipher 7543
+#
+# ADD: 單碼加減法 (single-digit add/subtract), four keys (P.39), each written under 0000.
+ADD 捷密 | +2500
+ADD 報密 | -0570
+ADD 連密 | +5040
+ADD 來密 | -0709
+## Rule (P.39-40): add or subtract digit by digit in place; a carry is dropped (加數至十不向上位增數，捨十錄餘數於本位),
+##   and a short subtraction borrows nothing (減數本位不足亦不由上位借數，即虛加一十數可也).
+EX A1 | P.40 | 捷密 | plain 3825 | cipher 5325
+EX A2 | P.40 | 報密 | plain 5234 | cipher 5964
+EX A3 | P.40 | 連密 | plain 5060 | cipher 0000
+EX A4 | P.40 | 來密 | plain 3810 | cipher 3111
+## P.40 also gives changing keys by character count (no examples): 捷密 +2500 for 20 characters, then +0340 for 30,
+##   -5700 for 20, -4020 for 50; 報密 +0250 for 30, -3900 for 40, +2800 for 50.</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/decryption.tsv">decryption.tsv</a></p><pre translate="no">example	key	plain_on_image	cipher_on_image	replay_encipher	replay_decipher	digits_differing
+G1	軍前密	0015	2415	2415	0015	0
+G2	軍後密	0015	0036	0036	0015	0
+G3	軍中密	0015	0235	0235	0015	0
+G4	軍端密	0015	2016	2016	0015	0
+G5	軍全密	0015	2436	2436	0015	0
+S1	統密	0352	7543	7593	0312	1
+A1	捷密	3825	5325	5325	3825	0
+A2	報密	5234	5964	5764	5434	1
+A3	連密	5060	0000	0000	5060	0
+A4	來密	3810	3111	3111	3810	0</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/reading.md">reading.md</a></p><pre translate="no"># wangqinquan1933: the plain codes of the ten worked examples
+
+The proposal gives each example&#x27;s plain code beside its cipher. These are those plain codes. In two examples
+(S1, A2) the cipher written on the image does not follow from the written key: the key deciphers it to 0312 and 5434.
+These two are bracketed as emended to the plain code the proposal states (see NOTES.md, Measurement).
+
+EX G1: 0015
+EX G2: 0015
+EX G3: 0015
+EX G4: 0015
+EX G5: 0015
+EX S1: [0352]
+EX A1: 3825
+EX A2: [5234]
+EX A3: 5060
+EX A4: 3810</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/reading.md">reading.md</a></p><pre translate="no"># wangqinquan1933: the plain codes of the ten worked examples
+
+The proposal gives each example&#x27;s plain code beside its cipher. These are those plain codes. In two examples
+(S1, A2) the cipher written on the image does not follow from the written key: the key deciphers it to 0312 and 5434.
+These two are bracketed as emended to the plain code the proposal states (see NOTES.md, Measurement).
+
+EX G1: 0015
+EX G2: 0015
+EX G3: 0015
+EX G4: 0015
+EX G5: 0015
+EX S1: [0352]
+EX A1: 3825
+EX A2: [5234]
+EX A3: 5060
+EX A4: 3810</pre></details>
+<h3>Worked example G4: key 軍端密 <span class="st found">not prose</span></h3>
+<p>A sample four-digit plain code enciphered with the named key to show the method.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/transcription.txt">transcription.txt</a></p><pre translate="no"># wangqinquan1933: transcription of 最簡便最確實最適於戰時用之三種密電新法 (&quot;three new cipher-telegram methods, the
+# simplest, surest and best suited to wartime&quot;), proposed by Wang Qinquan (王琴泉), infantry colonel, Peiping, to
+# Chiang Kai-shek, dated 民國二十二年十一月三十日 (30 Nov 1933).
+# Source: Academia Historica (國史館), Chiang Kai-shek papers 002-080200-00357-004 (一般資料—專件（三）), 40 images;
+# the cipher proposal is P.35-P.40 (P.1-P.34 are two other proposals). Read on the viewer on 14 Dec 2026.
+# Brush, one hand; the figures in the examples are in pen.
+#
+# GRID: the 百格圖 (hundred-grid) of P.37, labels as drawn. Cell (row r, column c) holds the two-digit number
+# r c in natural order (rows 00-09 ... 90-99 down, units across). The labels are the key 軍密 (P.37-38:
+# &quot;軍密 | 2357918406 / — 4321567098&quot;: | for the vertical labels, — for the horizontal).
+GRID 軍密 | left 2357918406 | top 4321567098
+## Rule (P.37-38): the chosen two digits of the plain code are found in the grid and replaced by the label on the left
+##   edge, then the label on the top edge (改取格之左邊與上邊所列之密碼).
+##   前密 = the first two digits, 後密 = the last two, 中密 = the middle two, 端密 = the two end digits, 全密 = front and back.
+## A telegram may use several, e.g. 軍機密: the first two digits by 軍密, the last two by 機密 (P.38).
+EX G1 | P.38 | 軍前密 | plain 0015 | cipher 2415
+EX G2 | P.38 | 軍後密 | plain 0015 | cipher 0036
+EX G3 | P.38 | 軍中密 | plain 0015 | cipher 0235
+EX G4 | P.38 | 軍端密 | plain 0015 | cipher 2016
+EX G5 | P.38 | 軍全密 | plain 0015 | cipher 2436
+#
+# SUB: 單碼代替法 (single-digit substitution), key 統密 (P.39), as written in two rows.
+SUB 統密 | plain 1234567890 | cipher 4356908127
+## Rule: &quot;凡明碼內遇一改列為四，遇二改列為三，遇三改列為五，遇四改列為六，其餘類推&quot;.
+EX S1 | P.39 | 統密 | plain 0352 | cipher 7543
+#
+# ADD: 單碼加減法 (single-digit add/subtract), four keys (P.39), each written under 0000.
+ADD 捷密 | +2500
+ADD 報密 | -0570
+ADD 連密 | +5040
+ADD 來密 | -0709
+## Rule (P.39-40): add or subtract digit by digit in place; a carry is dropped (加數至十不向上位增數，捨十錄餘數於本位),
+##   and a short subtraction borrows nothing (減數本位不足亦不由上位借數，即虛加一十數可也).
+EX A1 | P.40 | 捷密 | plain 3825 | cipher 5325
+EX A2 | P.40 | 報密 | plain 5234 | cipher 5964
+EX A3 | P.40 | 連密 | plain 5060 | cipher 0000
+EX A4 | P.40 | 來密 | plain 3810 | cipher 3111
+## P.40 also gives changing keys by character count (no examples): 捷密 +2500 for 20 characters, then +0340 for 30,
+##   -5700 for 20, -4020 for 50; 報密 +0250 for 30, -3900 for 40, +2800 for 50.</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/decryption.tsv">decryption.tsv</a></p><pre translate="no">example	key	plain_on_image	cipher_on_image	replay_encipher	replay_decipher	digits_differing
+G1	軍前密	0015	2415	2415	0015	0
+G2	軍後密	0015	0036	0036	0015	0
+G3	軍中密	0015	0235	0235	0015	0
+G4	軍端密	0015	2016	2016	0015	0
+G5	軍全密	0015	2436	2436	0015	0
+S1	統密	0352	7543	7593	0312	1
+A1	捷密	3825	5325	5325	3825	0
+A2	報密	5234	5964	5764	5434	1
+A3	連密	5060	0000	0000	5060	0
+A4	來密	3810	3111	3111	3810	0</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/reading.md">reading.md</a></p><pre translate="no"># wangqinquan1933: the plain codes of the ten worked examples
+
+The proposal gives each example&#x27;s plain code beside its cipher. These are those plain codes. In two examples
+(S1, A2) the cipher written on the image does not follow from the written key: the key deciphers it to 0312 and 5434.
+These two are bracketed as emended to the plain code the proposal states (see NOTES.md, Measurement).
+
+EX G1: 0015
+EX G2: 0015
+EX G3: 0015
+EX G4: 0015
+EX G5: 0015
+EX S1: [0352]
+EX A1: 3825
+EX A2: [5234]
+EX A3: 5060
+EX A4: 3810</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/reading.md">reading.md</a></p><pre translate="no"># wangqinquan1933: the plain codes of the ten worked examples
+
+The proposal gives each example&#x27;s plain code beside its cipher. These are those plain codes. In two examples
+(S1, A2) the cipher written on the image does not follow from the written key: the key deciphers it to 0312 and 5434.
+These two are bracketed as emended to the plain code the proposal states (see NOTES.md, Measurement).
+
+EX G1: 0015
+EX G2: 0015
+EX G3: 0015
+EX G4: 0015
+EX G5: 0015
+EX S1: [0352]
+EX A1: 3825
+EX A2: [5234]
+EX A3: 5060
+EX A4: 3810</pre></details>
+<h3>Worked example G5: key 軍全密 <span class="st found">not prose</span></h3>
+<p>A sample four-digit plain code enciphered with the named key to show the method.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/transcription.txt">transcription.txt</a></p><pre translate="no"># wangqinquan1933: transcription of 最簡便最確實最適於戰時用之三種密電新法 (&quot;three new cipher-telegram methods, the
+# simplest, surest and best suited to wartime&quot;), proposed by Wang Qinquan (王琴泉), infantry colonel, Peiping, to
+# Chiang Kai-shek, dated 民國二十二年十一月三十日 (30 Nov 1933).
+# Source: Academia Historica (國史館), Chiang Kai-shek papers 002-080200-00357-004 (一般資料—專件（三）), 40 images;
+# the cipher proposal is P.35-P.40 (P.1-P.34 are two other proposals). Read on the viewer on 14 Dec 2026.
+# Brush, one hand; the figures in the examples are in pen.
+#
+# GRID: the 百格圖 (hundred-grid) of P.37, labels as drawn. Cell (row r, column c) holds the two-digit number
+# r c in natural order (rows 00-09 ... 90-99 down, units across). The labels are the key 軍密 (P.37-38:
+# &quot;軍密 | 2357918406 / — 4321567098&quot;: | for the vertical labels, — for the horizontal).
+GRID 軍密 | left 2357918406 | top 4321567098
+## Rule (P.37-38): the chosen two digits of the plain code are found in the grid and replaced by the label on the left
+##   edge, then the label on the top edge (改取格之左邊與上邊所列之密碼).
+##   前密 = the first two digits, 後密 = the last two, 中密 = the middle two, 端密 = the two end digits, 全密 = front and back.
+## A telegram may use several, e.g. 軍機密: the first two digits by 軍密, the last two by 機密 (P.38).
+EX G1 | P.38 | 軍前密 | plain 0015 | cipher 2415
+EX G2 | P.38 | 軍後密 | plain 0015 | cipher 0036
+EX G3 | P.38 | 軍中密 | plain 0015 | cipher 0235
+EX G4 | P.38 | 軍端密 | plain 0015 | cipher 2016
+EX G5 | P.38 | 軍全密 | plain 0015 | cipher 2436
+#
+# SUB: 單碼代替法 (single-digit substitution), key 統密 (P.39), as written in two rows.
+SUB 統密 | plain 1234567890 | cipher 4356908127
+## Rule: &quot;凡明碼內遇一改列為四，遇二改列為三，遇三改列為五，遇四改列為六，其餘類推&quot;.
+EX S1 | P.39 | 統密 | plain 0352 | cipher 7543
+#
+# ADD: 單碼加減法 (single-digit add/subtract), four keys (P.39), each written under 0000.
+ADD 捷密 | +2500
+ADD 報密 | -0570
+ADD 連密 | +5040
+ADD 來密 | -0709
+## Rule (P.39-40): add or subtract digit by digit in place; a carry is dropped (加數至十不向上位增數，捨十錄餘數於本位),
+##   and a short subtraction borrows nothing (減數本位不足亦不由上位借數，即虛加一十數可也).
+EX A1 | P.40 | 捷密 | plain 3825 | cipher 5325
+EX A2 | P.40 | 報密 | plain 5234 | cipher 5964
+EX A3 | P.40 | 連密 | plain 5060 | cipher 0000
+EX A4 | P.40 | 來密 | plain 3810 | cipher 3111
+## P.40 also gives changing keys by character count (no examples): 捷密 +2500 for 20 characters, then +0340 for 30,
+##   -5700 for 20, -4020 for 50; 報密 +0250 for 30, -3900 for 40, +2800 for 50.</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/decryption.tsv">decryption.tsv</a></p><pre translate="no">example	key	plain_on_image	cipher_on_image	replay_encipher	replay_decipher	digits_differing
+G1	軍前密	0015	2415	2415	0015	0
+G2	軍後密	0015	0036	0036	0015	0
+G3	軍中密	0015	0235	0235	0015	0
+G4	軍端密	0015	2016	2016	0015	0
+G5	軍全密	0015	2436	2436	0015	0
+S1	統密	0352	7543	7593	0312	1
+A1	捷密	3825	5325	5325	3825	0
+A2	報密	5234	5964	5764	5434	1
+A3	連密	5060	0000	0000	5060	0
+A4	來密	3810	3111	3111	3810	0</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/reading.md">reading.md</a></p><pre translate="no"># wangqinquan1933: the plain codes of the ten worked examples
+
+The proposal gives each example&#x27;s plain code beside its cipher. These are those plain codes. In two examples
+(S1, A2) the cipher written on the image does not follow from the written key: the key deciphers it to 0312 and 5434.
+These two are bracketed as emended to the plain code the proposal states (see NOTES.md, Measurement).
+
+EX G1: 0015
+EX G2: 0015
+EX G3: 0015
+EX G4: 0015
+EX G5: 0015
+EX S1: [0352]
+EX A1: 3825
+EX A2: [5234]
+EX A3: 5060
+EX A4: 3810</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/reading.md">reading.md</a></p><pre translate="no"># wangqinquan1933: the plain codes of the ten worked examples
+
+The proposal gives each example&#x27;s plain code beside its cipher. These are those plain codes. In two examples
+(S1, A2) the cipher written on the image does not follow from the written key: the key deciphers it to 0312 and 5434.
+These two are bracketed as emended to the plain code the proposal states (see NOTES.md, Measurement).
+
+EX G1: 0015
+EX G2: 0015
+EX G3: 0015
+EX G4: 0015
+EX G5: 0015
+EX S1: [0352]
+EX A1: 3825
+EX A2: [5234]
+EX A3: 5060
+EX A4: 3810</pre></details>
+<h3>Worked example S1: key 統密 <span class="st found">not prose</span></h3>
+<p>A sample four-digit plain code enciphered with the named key to show the method. The cipher on the image differs by one digit from what the written key gives (NOTES.md).</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/transcription.txt">transcription.txt</a></p><pre translate="no"># wangqinquan1933: transcription of 最簡便最確實最適於戰時用之三種密電新法 (&quot;three new cipher-telegram methods, the
+# simplest, surest and best suited to wartime&quot;), proposed by Wang Qinquan (王琴泉), infantry colonel, Peiping, to
+# Chiang Kai-shek, dated 民國二十二年十一月三十日 (30 Nov 1933).
+# Source: Academia Historica (國史館), Chiang Kai-shek papers 002-080200-00357-004 (一般資料—專件（三）), 40 images;
+# the cipher proposal is P.35-P.40 (P.1-P.34 are two other proposals). Read on the viewer on 14 Dec 2026.
+# Brush, one hand; the figures in the examples are in pen.
+#
+# GRID: the 百格圖 (hundred-grid) of P.37, labels as drawn. Cell (row r, column c) holds the two-digit number
+# r c in natural order (rows 00-09 ... 90-99 down, units across). The labels are the key 軍密 (P.37-38:
+# &quot;軍密 | 2357918406 / — 4321567098&quot;: | for the vertical labels, — for the horizontal).
+GRID 軍密 | left 2357918406 | top 4321567098
+## Rule (P.37-38): the chosen two digits of the plain code are found in the grid and replaced by the label on the left
+##   edge, then the label on the top edge (改取格之左邊與上邊所列之密碼).
+##   前密 = the first two digits, 後密 = the last two, 中密 = the middle two, 端密 = the two end digits, 全密 = front and back.
+## A telegram may use several, e.g. 軍機密: the first two digits by 軍密, the last two by 機密 (P.38).
+EX G1 | P.38 | 軍前密 | plain 0015 | cipher 2415
+EX G2 | P.38 | 軍後密 | plain 0015 | cipher 0036
+EX G3 | P.38 | 軍中密 | plain 0015 | cipher 0235
+EX G4 | P.38 | 軍端密 | plain 0015 | cipher 2016
+EX G5 | P.38 | 軍全密 | plain 0015 | cipher 2436
+#
+# SUB: 單碼代替法 (single-digit substitution), key 統密 (P.39), as written in two rows.
+SUB 統密 | plain 1234567890 | cipher 4356908127
+## Rule: &quot;凡明碼內遇一改列為四，遇二改列為三，遇三改列為五，遇四改列為六，其餘類推&quot;.
+EX S1 | P.39 | 統密 | plain 0352 | cipher 7543
+#
+# ADD: 單碼加減法 (single-digit add/subtract), four keys (P.39), each written under 0000.
+ADD 捷密 | +2500
+ADD 報密 | -0570
+ADD 連密 | +5040
+ADD 來密 | -0709
+## Rule (P.39-40): add or subtract digit by digit in place; a carry is dropped (加數至十不向上位增數，捨十錄餘數於本位),
+##   and a short subtraction borrows nothing (減數本位不足亦不由上位借數，即虛加一十數可也).
+EX A1 | P.40 | 捷密 | plain 3825 | cipher 5325
+EX A2 | P.40 | 報密 | plain 5234 | cipher 5964
+EX A3 | P.40 | 連密 | plain 5060 | cipher 0000
+EX A4 | P.40 | 來密 | plain 3810 | cipher 3111
+## P.40 also gives changing keys by character count (no examples): 捷密 +2500 for 20 characters, then +0340 for 30,
+##   -5700 for 20, -4020 for 50; 報密 +0250 for 30, -3900 for 40, +2800 for 50.</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/decryption.tsv">decryption.tsv</a></p><pre translate="no">example	key	plain_on_image	cipher_on_image	replay_encipher	replay_decipher	digits_differing
+G1	軍前密	0015	2415	2415	0015	0
+G2	軍後密	0015	0036	0036	0015	0
+G3	軍中密	0015	0235	0235	0015	0
+G4	軍端密	0015	2016	2016	0015	0
+G5	軍全密	0015	2436	2436	0015	0
+S1	統密	0352	7543	7593	0312	1
+A1	捷密	3825	5325	5325	3825	0
+A2	報密	5234	5964	5764	5434	1
+A3	連密	5060	0000	0000	5060	0
+A4	來密	3810	3111	3111	3810	0</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/reading.md">reading.md</a></p><pre translate="no"># wangqinquan1933: the plain codes of the ten worked examples
+
+The proposal gives each example&#x27;s plain code beside its cipher. These are those plain codes. In two examples
+(S1, A2) the cipher written on the image does not follow from the written key: the key deciphers it to 0312 and 5434.
+These two are bracketed as emended to the plain code the proposal states (see NOTES.md, Measurement).
+
+EX G1: 0015
+EX G2: 0015
+EX G3: 0015
+EX G4: 0015
+EX G5: 0015
+EX S1: [0352]
+EX A1: 3825
+EX A2: [5234]
+EX A3: 5060
+EX A4: 3810</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/reading.md">reading.md</a></p><pre translate="no"># wangqinquan1933: the plain codes of the ten worked examples
+
+The proposal gives each example&#x27;s plain code beside its cipher. These are those plain codes. In two examples
+(S1, A2) the cipher written on the image does not follow from the written key: the key deciphers it to 0312 and 5434.
+These two are bracketed as emended to the plain code the proposal states (see NOTES.md, Measurement).
+
+EX G1: 0015
+EX G2: 0015
+EX G3: 0015
+EX G4: 0015
+EX G5: 0015
+EX S1: [0352]
+EX A1: 3825
+EX A2: [5234]
+EX A3: 5060
+EX A4: 3810</pre></details>
+<h3>Worked example A1: key 捷密 <span class="st found">not prose</span></h3>
+<p>A sample four-digit plain code enciphered with the named key to show the method.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/transcription.txt">transcription.txt</a></p><pre translate="no"># wangqinquan1933: transcription of 最簡便最確實最適於戰時用之三種密電新法 (&quot;three new cipher-telegram methods, the
+# simplest, surest and best suited to wartime&quot;), proposed by Wang Qinquan (王琴泉), infantry colonel, Peiping, to
+# Chiang Kai-shek, dated 民國二十二年十一月三十日 (30 Nov 1933).
+# Source: Academia Historica (國史館), Chiang Kai-shek papers 002-080200-00357-004 (一般資料—專件（三）), 40 images;
+# the cipher proposal is P.35-P.40 (P.1-P.34 are two other proposals). Read on the viewer on 14 Dec 2026.
+# Brush, one hand; the figures in the examples are in pen.
+#
+# GRID: the 百格圖 (hundred-grid) of P.37, labels as drawn. Cell (row r, column c) holds the two-digit number
+# r c in natural order (rows 00-09 ... 90-99 down, units across). The labels are the key 軍密 (P.37-38:
+# &quot;軍密 | 2357918406 / — 4321567098&quot;: | for the vertical labels, — for the horizontal).
+GRID 軍密 | left 2357918406 | top 4321567098
+## Rule (P.37-38): the chosen two digits of the plain code are found in the grid and replaced by the label on the left
+##   edge, then the label on the top edge (改取格之左邊與上邊所列之密碼).
+##   前密 = the first two digits, 後密 = the last two, 中密 = the middle two, 端密 = the two end digits, 全密 = front and back.
+## A telegram may use several, e.g. 軍機密: the first two digits by 軍密, the last two by 機密 (P.38).
+EX G1 | P.38 | 軍前密 | plain 0015 | cipher 2415
+EX G2 | P.38 | 軍後密 | plain 0015 | cipher 0036
+EX G3 | P.38 | 軍中密 | plain 0015 | cipher 0235
+EX G4 | P.38 | 軍端密 | plain 0015 | cipher 2016
+EX G5 | P.38 | 軍全密 | plain 0015 | cipher 2436
+#
+# SUB: 單碼代替法 (single-digit substitution), key 統密 (P.39), as written in two rows.
+SUB 統密 | plain 1234567890 | cipher 4356908127
+## Rule: &quot;凡明碼內遇一改列為四，遇二改列為三，遇三改列為五，遇四改列為六，其餘類推&quot;.
+EX S1 | P.39 | 統密 | plain 0352 | cipher 7543
+#
+# ADD: 單碼加減法 (single-digit add/subtract), four keys (P.39), each written under 0000.
+ADD 捷密 | +2500
+ADD 報密 | -0570
+ADD 連密 | +5040
+ADD 來密 | -0709
+## Rule (P.39-40): add or subtract digit by digit in place; a carry is dropped (加數至十不向上位增數，捨十錄餘數於本位),
+##   and a short subtraction borrows nothing (減數本位不足亦不由上位借數，即虛加一十數可也).
+EX A1 | P.40 | 捷密 | plain 3825 | cipher 5325
+EX A2 | P.40 | 報密 | plain 5234 | cipher 5964
+EX A3 | P.40 | 連密 | plain 5060 | cipher 0000
+EX A4 | P.40 | 來密 | plain 3810 | cipher 3111
+## P.40 also gives changing keys by character count (no examples): 捷密 +2500 for 20 characters, then +0340 for 30,
+##   -5700 for 20, -4020 for 50; 報密 +0250 for 30, -3900 for 40, +2800 for 50.</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/decryption.tsv">decryption.tsv</a></p><pre translate="no">example	key	plain_on_image	cipher_on_image	replay_encipher	replay_decipher	digits_differing
+G1	軍前密	0015	2415	2415	0015	0
+G2	軍後密	0015	0036	0036	0015	0
+G3	軍中密	0015	0235	0235	0015	0
+G4	軍端密	0015	2016	2016	0015	0
+G5	軍全密	0015	2436	2436	0015	0
+S1	統密	0352	7543	7593	0312	1
+A1	捷密	3825	5325	5325	3825	0
+A2	報密	5234	5964	5764	5434	1
+A3	連密	5060	0000	0000	5060	0
+A4	來密	3810	3111	3111	3810	0</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/reading.md">reading.md</a></p><pre translate="no"># wangqinquan1933: the plain codes of the ten worked examples
+
+The proposal gives each example&#x27;s plain code beside its cipher. These are those plain codes. In two examples
+(S1, A2) the cipher written on the image does not follow from the written key: the key deciphers it to 0312 and 5434.
+These two are bracketed as emended to the plain code the proposal states (see NOTES.md, Measurement).
+
+EX G1: 0015
+EX G2: 0015
+EX G3: 0015
+EX G4: 0015
+EX G5: 0015
+EX S1: [0352]
+EX A1: 3825
+EX A2: [5234]
+EX A3: 5060
+EX A4: 3810</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/reading.md">reading.md</a></p><pre translate="no"># wangqinquan1933: the plain codes of the ten worked examples
+
+The proposal gives each example&#x27;s plain code beside its cipher. These are those plain codes. In two examples
+(S1, A2) the cipher written on the image does not follow from the written key: the key deciphers it to 0312 and 5434.
+These two are bracketed as emended to the plain code the proposal states (see NOTES.md, Measurement).
+
+EX G1: 0015
+EX G2: 0015
+EX G3: 0015
+EX G4: 0015
+EX G5: 0015
+EX S1: [0352]
+EX A1: 3825
+EX A2: [5234]
+EX A3: 5060
+EX A4: 3810</pre></details>
+<h3>Worked example A2: key 報密 <span class="st found">not prose</span></h3>
+<p>A sample four-digit plain code enciphered with the named key to show the method. The cipher on the image differs by one digit from what the written key gives (NOTES.md).</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/transcription.txt">transcription.txt</a></p><pre translate="no"># wangqinquan1933: transcription of 最簡便最確實最適於戰時用之三種密電新法 (&quot;three new cipher-telegram methods, the
+# simplest, surest and best suited to wartime&quot;), proposed by Wang Qinquan (王琴泉), infantry colonel, Peiping, to
+# Chiang Kai-shek, dated 民國二十二年十一月三十日 (30 Nov 1933).
+# Source: Academia Historica (國史館), Chiang Kai-shek papers 002-080200-00357-004 (一般資料—專件（三）), 40 images;
+# the cipher proposal is P.35-P.40 (P.1-P.34 are two other proposals). Read on the viewer on 14 Dec 2026.
+# Brush, one hand; the figures in the examples are in pen.
+#
+# GRID: the 百格圖 (hundred-grid) of P.37, labels as drawn. Cell (row r, column c) holds the two-digit number
+# r c in natural order (rows 00-09 ... 90-99 down, units across). The labels are the key 軍密 (P.37-38:
+# &quot;軍密 | 2357918406 / — 4321567098&quot;: | for the vertical labels, — for the horizontal).
+GRID 軍密 | left 2357918406 | top 4321567098
+## Rule (P.37-38): the chosen two digits of the plain code are found in the grid and replaced by the label on the left
+##   edge, then the label on the top edge (改取格之左邊與上邊所列之密碼).
+##   前密 = the first two digits, 後密 = the last two, 中密 = the middle two, 端密 = the two end digits, 全密 = front and back.
+## A telegram may use several, e.g. 軍機密: the first two digits by 軍密, the last two by 機密 (P.38).
+EX G1 | P.38 | 軍前密 | plain 0015 | cipher 2415
+EX G2 | P.38 | 軍後密 | plain 0015 | cipher 0036
+EX G3 | P.38 | 軍中密 | plain 0015 | cipher 0235
+EX G4 | P.38 | 軍端密 | plain 0015 | cipher 2016
+EX G5 | P.38 | 軍全密 | plain 0015 | cipher 2436
+#
+# SUB: 單碼代替法 (single-digit substitution), key 統密 (P.39), as written in two rows.
+SUB 統密 | plain 1234567890 | cipher 4356908127
+## Rule: &quot;凡明碼內遇一改列為四，遇二改列為三，遇三改列為五，遇四改列為六，其餘類推&quot;.
+EX S1 | P.39 | 統密 | plain 0352 | cipher 7543
+#
+# ADD: 單碼加減法 (single-digit add/subtract), four keys (P.39), each written under 0000.
+ADD 捷密 | +2500
+ADD 報密 | -0570
+ADD 連密 | +5040
+ADD 來密 | -0709
+## Rule (P.39-40): add or subtract digit by digit in place; a carry is dropped (加數至十不向上位增數，捨十錄餘數於本位),
+##   and a short subtraction borrows nothing (減數本位不足亦不由上位借數，即虛加一十數可也).
+EX A1 | P.40 | 捷密 | plain 3825 | cipher 5325
+EX A2 | P.40 | 報密 | plain 5234 | cipher 5964
+EX A3 | P.40 | 連密 | plain 5060 | cipher 0000
+EX A4 | P.40 | 來密 | plain 3810 | cipher 3111
+## P.40 also gives changing keys by character count (no examples): 捷密 +2500 for 20 characters, then +0340 for 30,
+##   -5700 for 20, -4020 for 50; 報密 +0250 for 30, -3900 for 40, +2800 for 50.</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/decryption.tsv">decryption.tsv</a></p><pre translate="no">example	key	plain_on_image	cipher_on_image	replay_encipher	replay_decipher	digits_differing
+G1	軍前密	0015	2415	2415	0015	0
+G2	軍後密	0015	0036	0036	0015	0
+G3	軍中密	0015	0235	0235	0015	0
+G4	軍端密	0015	2016	2016	0015	0
+G5	軍全密	0015	2436	2436	0015	0
+S1	統密	0352	7543	7593	0312	1
+A1	捷密	3825	5325	5325	3825	0
+A2	報密	5234	5964	5764	5434	1
+A3	連密	5060	0000	0000	5060	0
+A4	來密	3810	3111	3111	3810	0</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/reading.md">reading.md</a></p><pre translate="no"># wangqinquan1933: the plain codes of the ten worked examples
+
+The proposal gives each example&#x27;s plain code beside its cipher. These are those plain codes. In two examples
+(S1, A2) the cipher written on the image does not follow from the written key: the key deciphers it to 0312 and 5434.
+These two are bracketed as emended to the plain code the proposal states (see NOTES.md, Measurement).
+
+EX G1: 0015
+EX G2: 0015
+EX G3: 0015
+EX G4: 0015
+EX G5: 0015
+EX S1: [0352]
+EX A1: 3825
+EX A2: [5234]
+EX A3: 5060
+EX A4: 3810</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/reading.md">reading.md</a></p><pre translate="no"># wangqinquan1933: the plain codes of the ten worked examples
+
+The proposal gives each example&#x27;s plain code beside its cipher. These are those plain codes. In two examples
+(S1, A2) the cipher written on the image does not follow from the written key: the key deciphers it to 0312 and 5434.
+These two are bracketed as emended to the plain code the proposal states (see NOTES.md, Measurement).
+
+EX G1: 0015
+EX G2: 0015
+EX G3: 0015
+EX G4: 0015
+EX G5: 0015
+EX S1: [0352]
+EX A1: 3825
+EX A2: [5234]
+EX A3: 5060
+EX A4: 3810</pre></details>
+<h3>Worked example A3: key 連密 <span class="st found">not prose</span></h3>
+<p>A sample four-digit plain code enciphered with the named key to show the method.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/transcription.txt">transcription.txt</a></p><pre translate="no"># wangqinquan1933: transcription of 最簡便最確實最適於戰時用之三種密電新法 (&quot;three new cipher-telegram methods, the
+# simplest, surest and best suited to wartime&quot;), proposed by Wang Qinquan (王琴泉), infantry colonel, Peiping, to
+# Chiang Kai-shek, dated 民國二十二年十一月三十日 (30 Nov 1933).
+# Source: Academia Historica (國史館), Chiang Kai-shek papers 002-080200-00357-004 (一般資料—專件（三）), 40 images;
+# the cipher proposal is P.35-P.40 (P.1-P.34 are two other proposals). Read on the viewer on 14 Dec 2026.
+# Brush, one hand; the figures in the examples are in pen.
+#
+# GRID: the 百格圖 (hundred-grid) of P.37, labels as drawn. Cell (row r, column c) holds the two-digit number
+# r c in natural order (rows 00-09 ... 90-99 down, units across). The labels are the key 軍密 (P.37-38:
+# &quot;軍密 | 2357918406 / — 4321567098&quot;: | for the vertical labels, — for the horizontal).
+GRID 軍密 | left 2357918406 | top 4321567098
+## Rule (P.37-38): the chosen two digits of the plain code are found in the grid and replaced by the label on the left
+##   edge, then the label on the top edge (改取格之左邊與上邊所列之密碼).
+##   前密 = the first two digits, 後密 = the last two, 中密 = the middle two, 端密 = the two end digits, 全密 = front and back.
+## A telegram may use several, e.g. 軍機密: the first two digits by 軍密, the last two by 機密 (P.38).
+EX G1 | P.38 | 軍前密 | plain 0015 | cipher 2415
+EX G2 | P.38 | 軍後密 | plain 0015 | cipher 0036
+EX G3 | P.38 | 軍中密 | plain 0015 | cipher 0235
+EX G4 | P.38 | 軍端密 | plain 0015 | cipher 2016
+EX G5 | P.38 | 軍全密 | plain 0015 | cipher 2436
+#
+# SUB: 單碼代替法 (single-digit substitution), key 統密 (P.39), as written in two rows.
+SUB 統密 | plain 1234567890 | cipher 4356908127
+## Rule: &quot;凡明碼內遇一改列為四，遇二改列為三，遇三改列為五，遇四改列為六，其餘類推&quot;.
+EX S1 | P.39 | 統密 | plain 0352 | cipher 7543
+#
+# ADD: 單碼加減法 (single-digit add/subtract), four keys (P.39), each written under 0000.
+ADD 捷密 | +2500
+ADD 報密 | -0570
+ADD 連密 | +5040
+ADD 來密 | -0709
+## Rule (P.39-40): add or subtract digit by digit in place; a carry is dropped (加數至十不向上位增數，捨十錄餘數於本位),
+##   and a short subtraction borrows nothing (減數本位不足亦不由上位借數，即虛加一十數可也).
+EX A1 | P.40 | 捷密 | plain 3825 | cipher 5325
+EX A2 | P.40 | 報密 | plain 5234 | cipher 5964
+EX A3 | P.40 | 連密 | plain 5060 | cipher 0000
+EX A4 | P.40 | 來密 | plain 3810 | cipher 3111
+## P.40 also gives changing keys by character count (no examples): 捷密 +2500 for 20 characters, then +0340 for 30,
+##   -5700 for 20, -4020 for 50; 報密 +0250 for 30, -3900 for 40, +2800 for 50.</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/decryption.tsv">decryption.tsv</a></p><pre translate="no">example	key	plain_on_image	cipher_on_image	replay_encipher	replay_decipher	digits_differing
+G1	軍前密	0015	2415	2415	0015	0
+G2	軍後密	0015	0036	0036	0015	0
+G3	軍中密	0015	0235	0235	0015	0
+G4	軍端密	0015	2016	2016	0015	0
+G5	軍全密	0015	2436	2436	0015	0
+S1	統密	0352	7543	7593	0312	1
+A1	捷密	3825	5325	5325	3825	0
+A2	報密	5234	5964	5764	5434	1
+A3	連密	5060	0000	0000	5060	0
+A4	來密	3810	3111	3111	3810	0</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/reading.md">reading.md</a></p><pre translate="no"># wangqinquan1933: the plain codes of the ten worked examples
+
+The proposal gives each example&#x27;s plain code beside its cipher. These are those plain codes. In two examples
+(S1, A2) the cipher written on the image does not follow from the written key: the key deciphers it to 0312 and 5434.
+These two are bracketed as emended to the plain code the proposal states (see NOTES.md, Measurement).
+
+EX G1: 0015
+EX G2: 0015
+EX G3: 0015
+EX G4: 0015
+EX G5: 0015
+EX S1: [0352]
+EX A1: 3825
+EX A2: [5234]
+EX A3: 5060
+EX A4: 3810</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/reading.md">reading.md</a></p><pre translate="no"># wangqinquan1933: the plain codes of the ten worked examples
+
+The proposal gives each example&#x27;s plain code beside its cipher. These are those plain codes. In two examples
+(S1, A2) the cipher written on the image does not follow from the written key: the key deciphers it to 0312 and 5434.
+These two are bracketed as emended to the plain code the proposal states (see NOTES.md, Measurement).
+
+EX G1: 0015
+EX G2: 0015
+EX G3: 0015
+EX G4: 0015
+EX G5: 0015
+EX S1: [0352]
+EX A1: 3825
+EX A2: [5234]
+EX A3: 5060
+EX A4: 3810</pre></details>
+<h3>Worked example A4: key 來密 <span class="st found">not prose</span></h3>
+<p>A sample four-digit plain code enciphered with the named key to show the method.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/transcription.txt">transcription.txt</a></p><pre translate="no"># wangqinquan1933: transcription of 最簡便最確實最適於戰時用之三種密電新法 (&quot;three new cipher-telegram methods, the
+# simplest, surest and best suited to wartime&quot;), proposed by Wang Qinquan (王琴泉), infantry colonel, Peiping, to
+# Chiang Kai-shek, dated 民國二十二年十一月三十日 (30 Nov 1933).
+# Source: Academia Historica (國史館), Chiang Kai-shek papers 002-080200-00357-004 (一般資料—專件（三）), 40 images;
+# the cipher proposal is P.35-P.40 (P.1-P.34 are two other proposals). Read on the viewer on 14 Dec 2026.
+# Brush, one hand; the figures in the examples are in pen.
+#
+# GRID: the 百格圖 (hundred-grid) of P.37, labels as drawn. Cell (row r, column c) holds the two-digit number
+# r c in natural order (rows 00-09 ... 90-99 down, units across). The labels are the key 軍密 (P.37-38:
+# &quot;軍密 | 2357918406 / — 4321567098&quot;: | for the vertical labels, — for the horizontal).
+GRID 軍密 | left 2357918406 | top 4321567098
+## Rule (P.37-38): the chosen two digits of the plain code are found in the grid and replaced by the label on the left
+##   edge, then the label on the top edge (改取格之左邊與上邊所列之密碼).
+##   前密 = the first two digits, 後密 = the last two, 中密 = the middle two, 端密 = the two end digits, 全密 = front and back.
+## A telegram may use several, e.g. 軍機密: the first two digits by 軍密, the last two by 機密 (P.38).
+EX G1 | P.38 | 軍前密 | plain 0015 | cipher 2415
+EX G2 | P.38 | 軍後密 | plain 0015 | cipher 0036
+EX G3 | P.38 | 軍中密 | plain 0015 | cipher 0235
+EX G4 | P.38 | 軍端密 | plain 0015 | cipher 2016
+EX G5 | P.38 | 軍全密 | plain 0015 | cipher 2436
+#
+# SUB: 單碼代替法 (single-digit substitution), key 統密 (P.39), as written in two rows.
+SUB 統密 | plain 1234567890 | cipher 4356908127
+## Rule: &quot;凡明碼內遇一改列為四，遇二改列為三，遇三改列為五，遇四改列為六，其餘類推&quot;.
+EX S1 | P.39 | 統密 | plain 0352 | cipher 7543
+#
+# ADD: 單碼加減法 (single-digit add/subtract), four keys (P.39), each written under 0000.
+ADD 捷密 | +2500
+ADD 報密 | -0570
+ADD 連密 | +5040
+ADD 來密 | -0709
+## Rule (P.39-40): add or subtract digit by digit in place; a carry is dropped (加數至十不向上位增數，捨十錄餘數於本位),
+##   and a short subtraction borrows nothing (減數本位不足亦不由上位借數，即虛加一十數可也).
+EX A1 | P.40 | 捷密 | plain 3825 | cipher 5325
+EX A2 | P.40 | 報密 | plain 5234 | cipher 5964
+EX A3 | P.40 | 連密 | plain 5060 | cipher 0000
+EX A4 | P.40 | 來密 | plain 3810 | cipher 3111
+## P.40 also gives changing keys by character count (no examples): 捷密 +2500 for 20 characters, then +0340 for 30,
+##   -5700 for 20, -4020 for 50; 報密 +0250 for 30, -3900 for 40, +2800 for 50.</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/decryption.tsv">decryption.tsv</a></p><pre translate="no">example	key	plain_on_image	cipher_on_image	replay_encipher	replay_decipher	digits_differing
+G1	軍前密	0015	2415	2415	0015	0
+G2	軍後密	0015	0036	0036	0015	0
+G3	軍中密	0015	0235	0235	0015	0
+G4	軍端密	0015	2016	2016	0015	0
+G5	軍全密	0015	2436	2436	0015	0
+S1	統密	0352	7543	7593	0312	1
+A1	捷密	3825	5325	5325	3825	0
+A2	報密	5234	5964	5764	5434	1
+A3	連密	5060	0000	0000	5060	0
+A4	來密	3810	3111	3111	3810	0</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/reading.md">reading.md</a></p><pre translate="no"># wangqinquan1933: the plain codes of the ten worked examples
+
+The proposal gives each example&#x27;s plain code beside its cipher. These are those plain codes. In two examples
+(S1, A2) the cipher written on the image does not follow from the written key: the key deciphers it to 0312 and 5434.
+These two are bracketed as emended to the plain code the proposal states (see NOTES.md, Measurement).
+
+EX G1: 0015
+EX G2: 0015
+EX G3: 0015
+EX G4: 0015
+EX G5: 0015
+EX S1: [0352]
+EX A1: 3825
+EX A2: [5234]
+EX A3: 5060
+EX A4: 3810</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/reading.md">reading.md</a></p><pre translate="no"># wangqinquan1933: the plain codes of the ten worked examples
+
+The proposal gives each example&#x27;s plain code beside its cipher. These are those plain codes. In two examples
+(S1, A2) the cipher written on the image does not follow from the written key: the key deciphers it to 0312 and 5434.
+These two are bracketed as emended to the plain code the proposal states (see NOTES.md, Measurement).
+
+EX G1: 0015
+EX G2: 0015
+EX G3: 0015
+EX G4: 0015
+EX G5: 0015
+EX S1: [0352]
+EX A1: 3825
+EX A2: [5234]
+EX A3: 5060
+EX A4: 3810</pre></details>
+<p class="ftext">Key: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wangqinquan1933/key.json">key.json</a></p>
+<!-- texts:end -->
+<!-- replay:start -->
+<figure class="sreplay" data-src="steps/wangqinquan1933.json"></figure>
+<!-- replay:end -->
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li>Academia Historica (國史館), Taipei, Chiang Kai-shek papers (蔣中正總統文物), 特交檔案/一般資料, file 一般資料&mdash;專件（三）, item 002-080200-00357-004, catalogued as <span lang="zh" translate="no">王琴泉呈蔣中正綏靖華北收復失地之意見書與創練鄉團綏靖地方利用退伍軍官勾勒精壯之意見書及適於戰時使用之三種新密電碼</span>, 40 images, P.35&ndash;P.40. Viewed on the archive&rsquo;s online viewer with a free member account; images not reproduced.</li>
+<li>No earlier account was found: a web search gave nothing on Wang Qinquan&rsquo;s methods.</li>
+<li>Transcription, key file and replay: Andrew Beling with AI agents (Claude Opus 5.5), 14 December 2026.</li>
+</ul>
+<p class="muted">Transcription, keys, decoder, frozen plan and run: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/wangqinquan1933">targets/wangqinquan1933/</a> in the repository.</p>
+<!-- cite:start -->
+<details class="cite" id="cite"><summary>Cite this page</summary>
+<p class="citetext">Andrew Beling and Daniel Bourdeau, “Wang Qinquan’s three wartime cipher-telegram methods, proposed to Chiang Kai-shek, 30 November 1933”, Cyphersolver, posted 18 December 2026, repository commit 4944f81613, https://cyphersolver.com/wangqinquan1933.html.</p>
+<p class="citebtns"><button type="button" data-copy="Andrew Beling and Daniel Bourdeau, “Wang Qinquan’s three wartime cipher-telegram methods, proposed to Chiang Kai-shek, 30 November 1933”, Cyphersolver, posted 18 December 2026, repository commit 4944f81613, https://cyphersolver.com/wangqinquan1933.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-wangqinquan1933,
+  author = {Andrew Beling and Daniel Bourdeau},
+  title = {Wang Qinquan’s three wartime cipher-telegram methods, proposed to Chiang Kai-shek, 30 November 1933},
+  year = {2026},
+  howpublished = {Cyphersolver},
+  note = {posted 18 December 2026, repository commit 4944f81613},
+  url = {https://cyphersolver.com/wangqinquan1933.html}
+}">Copy BibTeX</button></p>
+</details>
+<!-- cite:end -->
+</main>
+<footer><div class="in">
+  <span>Daniel Bourdeau, December 2026 &middot; Text released under CC BY 4.0 &middot; Academia Historica (國史館), Taipei (images not reproduced); transcription and replay by Andrew Beling with AI agents</span>
+  <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="goldbar.html" rel="prev">&larr; Gold bars 1933</a><a href="roosevelt.html" rel="next">Roosevelt 1935 &rarr;</a><a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=verification.yml&amp;title=Verification%3A+wangqinquan1933&amp;page=https%3A%2F%2Fcyphersolver.com%2Fwangqinquan1933.html" rel="noopener">Contest or verify this reading &#8599;</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
+</div></footer>
+<script src="cipher-reveal.js?v=2ca93935" defer></script>
+<script src="solve-replay.js?v=9e902955" defer></script>
+<script src="zoom.js?v=9e902955" defer></script>
+<script src="site.js?v=9e902955"></script>
+</body>
+</html>

@@ -57,10 +57,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
+   "exists": "online",
+   "found": "after reading",
    "used": false,
-   "where": "The Bureau's agents did not identify it (frame 0061); the WWI Cipher Repository lists it as not deciphered (PRIOR_ART.md)."
+   "where": "The Bureau's agents did not identify it (frame 0061). The WWI Cipher Repository listed it as 'Code not identified' when this reading was made (16-17 Dec 2026; PR #2591 opened 17 Dec 2026 11:03 UTC, merged 14:23 UTC). On 18 Dec 2026 the entry (https://www.ww1ciphers.com/message/nara-rg65-m1085-r324-0060-odd-fellows) showed a modern decryption by Vincent Johansson, December 2026, with the same reading (month only, no archived earlier copy). Order and independence unknown; it was not used here (PRIOR_ART.md)."
   },
   "inputs": [
    "images"
@@ -108,6 +108,12 @@
    "kind": "verification",
    "what": "Transcription checked against NARA frame 0060; case file frames 0040-0140 searched for a later identification (none).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "literature search",
+   "what": "Claims review recheck: the WWI Cipher Repository entry (https://www.ww1ciphers.com/message/nara-rg65-m1085-r324-0060-odd-fellows) now shows a modern decryption by Vincent Johansson, December 2026, with the same reading (it read 'Code not identified' on 16-17 Dec). No Wayback copy, no sitemap date; PR #2591 was public from 17 Dec 2026 11:03 UTC. Order unknown; credited as prior solution, method unchanged.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -123,7 +129,7 @@
   "class": "read",
   "key": "recovered",
   "method": "key recovered based on plaintext from external sources",
-  "method_basis": "The words come from the Odd Fellows' published degree names (Initiatory; Friendship; Brotherly Love; Truth) and the Order's term 'unwritten work'.",
+  "method_basis": "The words come from the Odd Fellows' degree names (Initiatory; Friendship; Brotherly Love; Truth; as listed by the Grand Lodge of Ohio, https://www.ioofohio.org/structure-of-odd-fellowship) and the caption T U W read as 'The Unwritten Work' (the Order's use of that term not checked here). Reached independently of Vincent Johansson's decryption on the WWI Cipher Repository, seen 18 Dec 2026.",
   "key_evidence": "Every one of the 26 letters is the first letter of the reading's words, and the repeated O T D O frames the three virtues in the Order's own sequence.",
   "verification": [
    "key confirms",
@@ -136,6 +142,13 @@
     "role": "solution",
     "date": "2026-12-17",
     "note": "William L. L. Williams V, with Anthropic Claude."
+   },
+   {
+    "who": "johansson",
+    "role": "prior solution",
+    "date": "2026-12",
+    "note": "Modern decryption on the WWI Cipher Repository, December 2026, the same reading; seen here 18 Dec 2026, after PR #2591 (17 Dec 2026). Priority unknown (the page gives a month without a day); not used here.",
+    "source": "https://www.ww1ciphers.com/message/nara-rg65-m1085-r324-0060-odd-fellows"
    }
   ],
   "contribution": [
@@ -167,7 +180,7 @@
     "date": "2026-12-17",
     "note": "Checked the captions on NARA M1085 roll 324 frame 0060 (letter for letter). The expansion gives the four IOOF lodge degrees in their order with their virtues (Friendship, Brotherly Love, Truth) and 'The Unwritten Work'; control.py reproduced (6/6 vs best 1 of 20000 shuffles). Short text, 26 letters, no holes."
     },
-    "summary": "The booklet is an Odd Fellows lodge ritual (1908 revision): The Unwritten Work, the Initiatory degree, and the First, Second and Third Degrees of Friendship, Brotherly Love and Truth.",
+    "summary": "The booklet is an Odd Fellows lodge ritual (in effect 1 July 1908, per its fly leaf): The Unwritten Work, the Initiatory degree, and the First, Second and Third Degrees of Friendship, Brotherly Love and Truth.",
     "note": "Short text: 26 letters."
    }
   ]

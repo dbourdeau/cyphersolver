@@ -6,7 +6,7 @@ Status: read. 98 of 98 cipher words, in seven runs (25 lines), with no hole. Key
 
 Niedersächsisches Landesarchiv, Abteilung Osnabrück, Rep 100 Abschnitt 1 Nr. 43, fol. 493r-v (NLA image server, `aufn_0500` and `aufn_0501`; the Archivportal-D viewer shows only five sample images of the file, which is why an earlier frame check did not find the leaf). Images were viewed for study and are not included here.
 
-fol. 493r opens in clear German and puts seven passages in cipher. Each passage starts with a mark (α β γ δ ε ξ H). The clerk who received the letter wrote the plaintext of each passage in the left margin, beside the same mark (`margin.txt`). fol. 493v is clear German and ends "München, den 26. Februarij Ao 1632", signed "[...] Graff zu Zollern". So the letter is **from** Count Johann of Hohenzollern-Sigmaringen, Maximilian of Bavaria's leading minister, **to** Wartenberg. It answers Wartenberg's two letters from Brussels of 31 January and 6 February 1632, named in the clear opening.
+fol. 493r opens in clear German and puts seven passages in cipher. Each passage starts with a mark (α β γ δ ε ξ H). The clerk who received the letter wrote the plaintext of each passage in the left margin, beside the same mark (`margin.txt`). fol. 493v is clear German and ends "München, den 26. Februarij Ao 1632", signed "[...] Graff zu Zollern". So the letter is **from** the Count of Zollern **to** Wartenberg. The forename and the Sigmaringen line come from the archive description (catalogue 601: "Wartenberg ↔ Johann of Hohenzollern-Sigmaringen"), and "Maximilian of Bavaria's leading minister" from the catalogue note, not from the leaf; not checked further. It answers Wartenberg's two letters from Brussels of 31 January and 6 February 1632, named in the clear opening.
 
 ## The cipher
 
@@ -53,19 +53,19 @@ In β he wrote and struck a word after "zu"; there is no cipher word under it.
 
 ## Transcription doubts
 
-These were settled on the image by Claude, or by the blind sheet HZ (`williams_blindcheck_20261216/`; answers hashed and stored before; both controls right):
-- **L02, the sign after the nabla in Durchleichtigkheit.** It looks more open than on L15 and L18. Blind reader: a closed circle (h), as on the other lines. Claude had expected an open c-shape; the reader's answer is used.
-- **L02, first sign of Bayrn.** A 9 with a hat (b), the ordinary b sign; Duet had read a separate sign. Blind: 9 with a hat.
-- **L08, danckhen.** The image shows the small circle after the nabla (danck-h-en); Duet had dancken.
-- **L09, first word.** An m-shape, so it reads was, not das (the clerk's word). Blind: m-shape.
-- **L09, third word.** Two signs after the Delta (auf), not three. Blind: 2.
-- **L09, last word.** No m-shape between the cross and the 8: Brüssel, seven signs.
-- **L14, first word.** A small circle, so haben (h-a-b-e-n), not dahin. Blind: circle.
-- **L19, first word.** Gemüethsmainnung, continuing "ge" from line 18: one word, not "ge[...] meinung". Blind: its second sign is an 8.
-- **L22, Notturft.** One wide loop sign before the last cross. Blind: one sign. The reader noted that the m-shape "seems to have more than two humps": the wide m and the double-loop omega are close in this hand.
-- **L22, Umbstendten.** It has 6 and + (d, t) before the last e-n, as in endtliche.
-- **L04, vertrautte.** Ten signs, with a doubled t; the clerk has vertrauter. Kept as written.
-- **Cross shapes.** The cross appears both plain and tall with a hook; both are read r or t. A two-shape split was not tested.
+These were settled on the image by Claude, or by the blind sheet HZ (`williams_blindcheck_20261216/`; answers hashed and stored before; both controls right). "decode" means the word was decoded with key.tsv and compared with the clerk's margin note (margin.txt), an independent reading of the same run.
+- L02, the sign after the nabla in Durchleichtigkheit - read: h (closed circle); checked: image, decode, blind sheet HZ, margin; it looks more open than on L15 and L18; Claude had expected an open c-shape; the blind reader saw a closed circle, as on the other lines, and his answer is used; the word decodes as on L15 and L18.
+- L02, first sign of Bayrn - read: b (a 9 with a hat, the ordinary b sign); checked: image, decode, blind sheet HZ, margin; Duet had read a separate sign; blind: 9 with a hat; the clerk has Bayrn.
+- L08, danckhen - read: danckhen (small circle after the nabla, danck-h-en); checked: image, decode, margin; Duet had dancken, as the clerk writes; the image shows the circle.
+- L09, first word - read: was (an m-shape); checked: image, decode, blind sheet HZ, margin; the clerk wrote das; blind: m-shape.
+- L09, third word - read: auf (two signs after the Delta, not three); checked: image, decode, blind sheet HZ, margin; the clerk has auff; blind: 2.
+- L09, last word - read: Brüssel (seven signs; no m-shape between the cross and the 8); checked: image, decode, margin; the clerk has Brüssell.
+- L14, first word - read: haben (a small circle first, h-a-b-e-n); checked: image, decode, blind sheet HZ, margin; the clerk's margin has dahin[?]; blind: circle.
+- L19, first word - read: Gemüethsmainnung, one word continuing "ge" from line 18; checked: image, decode, blind sheet HZ, margin; the clerk has gemein[..] meinung; blind: its second sign is an 8.
+- L22, Notturft - read: Notturft (one wide loop sign before the last cross); checked: image, decode, blind sheet HZ, margin; blind: one sign; the reader noted that the m-shape "seems to have more than two humps": the wide m and the double-loop omega are close in this hand; the clerk has notturfft.
+- L22, Umbstendten - read: Umbstendten (6 and + for d, t before the last e-n, as in endtliche); checked: image, decode, margin; the clerk has umbstenden.
+- L04, vertrautte - read: vertrautte (ten signs, with a doubled t); checked: image, decode, margin; the clerk has vertrauter; kept as written.
+- Cross shapes - read: r or t, from the word; checked: image, decode; the cross appears both plain and tall with a hook, and both are read r or t; a two-shape split was not tested.
 
 ## Remaining gaps
 

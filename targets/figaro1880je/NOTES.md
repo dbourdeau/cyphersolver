@@ -1,5 +1,7 @@
 # Le Figaro, J. to E.
 
+Status: no write-up (read from existing decipherment; see Sources)
+
 The writer acknowledges the letters and hopes to visit in November. The last two words decode JE T’AIME.
 
 1 notice, 8 of 9 cipher words read. Each bracketed word counts as a hole. The short-text rule is applied to each notice separately. It allows up to two holes.

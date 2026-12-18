@@ -1,5 +1,7 @@
 # Le Figaro, G. O.
 
+Status: no write-up (read from existing decipherment; see Sources)
+
 The five z signs in initial, medial and isolated positions all give A.
 
 1 notice, 8 of 8 cipher words read. Each bracketed word counts as a hole. The short-text rule is applied to each notice separately. It allows up to two holes.

@@ -22,7 +22,7 @@ Mazzini used Dante as a key before: targets/mazzini1859_lugano reads a passage o
 Nineteenth-century text: four places differ from the modern (Petrocchi) text, and the cipher follows the older one in
 each: line I 'nuova' (not 'nova'), II 'materia' (not 'matera'), IX 'letanie' (not 'letane'), X 'Come il' (not 'Come 'l').
 Each is fixed by a decoded word: I gives ANCONA and UDINE with nuova; II gives SETTIMO and TIVOLI with materia; IX.29
-gives the last letter of LUNED with letanie; X.27 gives the R of CAR with 'Come il'.
+gives the last letter of LUNED with letanie; X.27 and X.22 give the A and R of CAR with 'Come il'.
 
 The key was found by the Gemini agent: letter 11060 (to Brusco, 31 Oct 1864) and a letter to Sara Nathan of the next
 day in another key (Petrarca) speak of the same plan ('al di qua del Po', 'i due Governi'); the cribs from the Nathan

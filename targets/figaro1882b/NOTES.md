@@ -1,5 +1,7 @@
 # Eleven B notices in Le Figaro, 1882-1886
 
+Status: no write-up (read from existing decipherment; see Sources)
+
 Eleven notices in the personal column use the same [key](key.tsv). In 1882 the writer asks B to write soon and sends kisses. The later notices signed A use *vous*. On 1 January 1886 the greeting ends with *Adieu*. This grouping follows the cipher and the headings. It does not establish the identities of the correspondents.
 
 [Daniel Navarro Leiva’s B family](https://github.com/Dani-Navarr0/Ciphers/blob/7db9e9ec16bdc30110f2cb9e1fcc2b0c4000c996/Solved/Le%20Figaro/1882-1886%20B%20family/README.md) gives the key and all eleven solutions. I also compared [Reinhard’s catalogue](https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/CATALOGUE.md) and the [B-correspondance transcriptions](https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/transcriptions.tsv). Each row links the crop used here and Navarro Leiva’s dated solution. Catalogue 5907 lists both New Year notices, which have different texts.

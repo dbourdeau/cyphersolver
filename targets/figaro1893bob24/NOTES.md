@@ -1,5 +1,7 @@
 # Bob 24 in Le Figaro, 8 October 1893
 
+Status: no write-up (read from existing decipherment; see Sources)
+
 [Catalogue 6091](https://cyphersolver.com/solve/6091.html) · [Le Figaro at Gallica](https://gallica.bnf.fr/ark:/12148/cb34355551z/date18931008) · [Didier Müller’s crop](https://www.apprendre-en-ligne.net/crypto/Figaro/1893/18931008-Bob24.jpg) · [Daniel Navarro Leiva’s published key and reading](https://github.com/Dani-Navarr0/Ciphers/blob/7db9e9ec16bdc30110f2cb9e1fcc2b0c4000c996/Solved/Le%20Figaro/1889-1893%20222%20family/Dimanche%208.10.1893%20-%2018931008-Bob24.md)
 
 ## Reading
