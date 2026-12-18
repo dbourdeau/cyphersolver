@@ -9,7 +9,7 @@ misprinted number), 11059 read in part (10/13), 11061 read in part (10/13).
 Six letters in the Edizione Nazionale with the cipher numbers printed bare: five to Vincenzo Brusco Onnis in Milan
 (29 Apr 1864, 28 Jun 1864, 31 Oct 1864, 2 Nov 1864, 3 Nov 1868) and one to Maurizio Quadrio (28 Nov 1864), where the editors print
 "(chiave Br[usco])" after the first group: Mazzini tells Quadrio he is writing in Brusco's key. The autographs are in the
-Museo del Risorgimento, Rome (Milan for 11063).
+Museo del Risorgimento, Rome (Milan for 11063 and VMMDLXXVII).
 
 The letters belong to Mazzini's attempts of 1864 to start a rising in the Veneto and Friuli (still Austrian) and to force
 the Italian government's hand, and to his plans of 1868. 11060 sets out a plan of night raids on "the three districts this
