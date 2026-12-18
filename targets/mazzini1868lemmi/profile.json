@@ -199,7 +199,7 @@
    "exists": "in print",
    "found": "after reading",
    "used": false,
-   "where": "The key: Filippo Sinagra, I cifrari di Giuseppe Mazzini, prints 'Dagli atrii muscosi' as Mazzini's key for the correspondence with G. Riccioli Romano (15 lines; sample Bagnasco). Whether the Gemini agent had it when it found the key on the Lemmi letter is not recorded. Readings: only the Messina letter has a contemporary partial decipherment (Saffi's glosses); the other five are printed bare (PRIOR_ART.md)."
+   "where": "The key: Filippo Sinagra, I cifrari di Giuseppe Mazzini, prints 'Dagli atrii muscosi' as Mazzini's key for the correspondence with G. Riccioli Romano (15 lines; sample Bagnasco). Whether the Gemini agent had it when it found the key on the Lemmi letter is not recorded. Readings: only the Messina letter has a contemporary partial decipherment (Saffi's glosses); the other five are printed bare (PRIOR_ART.md). The three letters added on 18 Dec (VMMMMXII, VMMMMDCXLIX, VMMMMDCLXXVII) were decoded with Sinagra's 15-line key at hand: its lines XIII-XV come from him, so 'found: after reading' and 'used: false' hold for the Lemmi, Campanella and Messina letters only."
   },
   "inputs": [
    "images"
@@ -327,6 +327,14 @@
     "cipher_words": 36,
     "holes": 5,
     "read_share": 0.861,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2654 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-18",
+     "note": "Reads as Italian sentences (initiative in hand in the South, a loan of francs repaid after the rising, warning to speculate on funds); three holes and two supplied letters marked. Own decoder with Adelchi III 1-12 reproduces all 36 groups; archive.org OCR agrees with the transcription."
+    },
     "summary": "Mazzini tells his banker he holds a rising in the South in his hand and lacks some thousands of francs; he offers backers either 100,000 francs once the rising succeeds or three to five days' warning so they can speculate on government stock that will fall.",
     "note": "5 holes in 36 cipher words (2 of them single supplied letters)."
    },
@@ -342,6 +350,14 @@
     "cipher_words": 7,
     "holes": 3,
     "read_share": 0.571,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2654 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-18",
+     "note": "milit. elem. Milano, tumulti read as sense in the clear text; three of seven groups are holes, honestly marked. Own decoder reproduces all 7 groups. Scan not checked."
+    },
     "summary": "Mazzini hears that the military element in Milan, fearing ruin, plans a move within days; he expects it to fail, but if it spreads, riots elsewhere should split the government's forces.",
     "note": "3 holes in 7 cipher words. Under 60%: decoded, not read."
    },
@@ -357,6 +373,14 @@
     "cipher_words": 11,
     "holes": 2,
     "read_share": 0.818,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2654 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-18",
+     "note": "Sense, agrees with Saffi's printed glosses at every word read; two holes marked. Own decoder reproduces all 11 groups. Scan not checked."
+    },
     "summary": "Mazzini is sure the mainland will follow if the rising in the Island is general, and asks Messina for a solemn answer on whether it will follow; if so, it should stir minds elsewhere too.",
     "note": "2 holes in 11 cipher words; Saffi's glosses printed in brackets."
    },
@@ -372,6 +396,14 @@
     "cipher_words": 3,
     "holes": 1,
     "read_share": 0.667,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2654 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-18",
+     "note": "preferibile nord, parola d'ordine azi[one]: sense in the clear text; one hole marked. Own decoder reproduces all groups. Scan not checked."
+    },
     "summary": "A meeting must choose between insurrection and waiting; Mazzini would prefer the north and wants the watchword 'action' spread.",
     "note": "1 holes in 3 cipher words."
    },
@@ -387,6 +419,14 @@
     "cipher_words": 8,
     "holes": 4,
     "read_share": 0.5,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2654 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-18",
+     "note": "lavoro vost[r]o, tenda a inisiativa, Mess.: sense, but only half the words read; three holes marked; decoded, not read as a letter. Own decoder reproduces all groups. Scan not checked."
+    },
     "summary": "Mazzini asks the Palermo committee whether their work tends to initiative; difficulties have arisen in Messina.",
     "note": "4 holes and 1 marked letter (vost[r]o) in 8 cipher words. Under 60%: decoded, not read."
    },
@@ -402,6 +442,14 @@
     "cipher_words": 7,
     "holes": 0,
     "read_share": 1.0,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2654 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-18",
+     "note": "moto vostro sara seguito immediatamente da continente reads as the sentence; lup., nap. names of friends. All 7 groups checked on the p. 364 image (n377); own decoder reproduces them."
+    },
     "summary": "Mazzini will not risk the Sicilians without absolute certainty that their rising will be followed at once by the mainland.",
     "note": "0 holes in 7 cipher words."
    }
