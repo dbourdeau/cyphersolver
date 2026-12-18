@@ -110,6 +110,7 @@ def catalogue():
 FINISHED = re.compile(r'status:\s*\**\s*(solved|read|broken|resolved|done)\b|\bread in (full|part|substance)\b|'
                       r'\bletter is read\b|\bcipher is broken\b|\bkey (is )?recovered\b|\bdeciphered in full\b|'
                       r'\bsolved \(\d|\bsolved \d{1,2} [A-Z][a-z]+ \d{4}', re.I)
+PROFILE_FINISHED = {'read', 'read in part', 'already solved', 'not a cipher'}    # profile.schema.json outcome.class
 NOT_FINISHED = re.compile(r'status:\s*\**\s*(in progress|open|unsolved|attempted|stuck|blocked|no write-?up)', re.I)
 
 def target_dirs():
@@ -121,8 +122,14 @@ def target_dirs():
         if not notes.exists(): continue
         head = '\n'.join(read(notes).splitlines()[:40])
         m = FINISHED.search(head)
-        out[d.name] = dict(finished=bool(m) and not NOT_FINISHED.search(head),
-                           why=(m.group(0).strip() if m else ''), mtime=notes.stat().st_mtime)
+        why = m.group(0).strip() if m else ''
+        if not m:
+            # the profile's outcome counts too: contributed NOTES often say "58 of 70 cipher words read" and never
+            # use the wording above, and 34 finished targets went unflagged that way until 18 Dec 2026 (#2618)
+            try: cls = (json.loads(read(d / 'profile.json') or '{}').get('outcome') or {}).get('class')
+            except ValueError: cls = None
+            if cls in PROFILE_FINISHED: why = f'profile.json outcome.class "{cls}"'
+        out[d.name] = dict(finished=bool(why) and not NOT_FINISHED.search(head), why=why, mtime=notes.stat().st_mtime)
     return out
 
 # ---------------------------------------------------------------------------
