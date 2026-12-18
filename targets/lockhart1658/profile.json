@@ -1,0 +1,174 @@
+{
+ "schema_version": 1,
+ "target": "lockhart1658",
+ "title": "[Ambassador William Lockhart] to John Thurloe, Paris, 31 March / 10 April 1658 (catalogue 10725): the Madrid intrigue run by 'Barrier', with a correspondent in London, read from Lockhart's own deciphered letters",
+ "documents": [
+  {
+   "id": "10725",
+   "read": "read",
+   "shelfmark": "London, The National Archives, SP 18/180 (Calendar of State Papers, Domestic 1657-8, p. 352)",
+   "date": "31 Mar. / 10 Apr. 1658",
+   "year": 1658,
+   "country": "France (Paris)",
+   "route": "Ambassador William Lockhart (editor's attribution), Paris, to John Thurloe, Secretary of State, London",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "The values are printed with their decipherment over the same numbers in Lockhart's other dispatches (Birch, Thurloe State Papers V-VI)."
+   },
+   "length": {
+    "tokens": 6,
+    "unit": "code groups",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://archive.org/details/cu31924091770457/page/n411",
+    "image_quality": "good",
+    "notes": "Green's calendar text, checked on the page image; the manuscript was not seen."
+   },
+   "places": {
+    "from": "Paris",
+    "to": "London"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator"
+  ],
+  "summary": "Lockhart's numerical code: numbers for letters (150 = r), syllables (23 = ba, 222 = ri, 264 = er) and places (486 = London); figures set in clear English.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "separation": "commas"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "none",
+  "distinct_symbols": 5
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "Green prints the five figures undeciphered; no reading found (PRIOR_ART.md)."
+  },
+  "inputs": [
+   "transcription",
+   "published reading"
+  ],
+  "attack": "sibling key",
+  "human_role": "William L. L. Williams V directed the work and approved the submission. No blind sheet: five printed figures, each value printed with its decipherment in the writer's other letters.",
+  "tools": [
+   "Python (decode.py, replay.py)"
+  ],
+  "models": [
+   "Google Gemini (found the values in Birch, proposed the reading)",
+   "Anthropic Claude Opus 5.5 (checked the page image and every value in the Birch text, this folder)"
+  ],
+  "first_date": "2026-12-18",
+  "last_date": "2026-12-18"
+ },
+ "solution": [
+  {
+   "date": "2026-12-18",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The Gemini agent found each figure over its interlinear decipherment in Lockhart's dispatches in Birch V-VI: 486 London, 23 ba, 150 r, 222 ri, 264 er; 23 150 222 264 = Barrier.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Claude checked the figures on the page image of CSPD 1657-8 p. 352 and found each value in the Birch text with its gloss (to London; de ba t ed; cordelier frier; pi ri ts; ma ri ner), all in Lockhart's letters to Thurloe of 1656-57.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-18",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 6,
+   "verdict": "not applicable",
+   "notes": "Short text; every value is a printed contemporary decipherment of the same code."
+  },
+  "class": "read",
+  "key": "partial",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Each of the five figures is printed with its decipherment in Lockhart's other dispatches to Thurloe (Birch V-VI); applied unchanged.",
+  "key_evidence": "486 under 'to London' (Birch VI pp. 106-107); 23 under 'ba' in 'debated' (V pp. 266-267); 150 and 264 under 'cordelier frier' (V pp. 108-109); 222 under 'ri' in 'spirits' and 'mariner' (V pp. 200-203, 531-532).",
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "williamsv",
+    "role": "solution",
+    "date": "2026-12-18",
+    "note": "William L. L. Williams V, with Google Gemini (values found in Birch) and Anthropic Claude (checks against the page image and Birch).",
+    "source": "pull request (this folder)"
+   }
+  ],
+  "contribution": [
+   "decipherment with ambiguous key"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "docs/_replay.py: 3 cipher words (5 groups), 3 as the key gives them.",
+  "gaps": [
+   {
+    "item": "The manuscript SP 18/180",
+    "blocker": "needs-physical-access",
+    "detail": "Green's print is the witness."
+   },
+   {
+    "item": "Who Barrier was",
+    "blocker": "no-key-material",
+    "detail": "the name is read; Condé's agent Barrière is probable only."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "10725",
+    "label": "CSPD 1657-8 p. 352, [Lockhart] to Thurloe, 31 Mar / 10 Apr 1658",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "read",
+    "cipher_words": 3,
+    "holes": 0,
+    "floor_used": true,
+    "read_share": 1.0,
+    "summary": "Charles II's agent at Madrid is to send a bill on a merchant in London; the intrigue is managed by one Barrier, once with the Protector; his correspondent in London should be found."
+   }
+  ]
+ }
+}
