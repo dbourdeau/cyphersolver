@@ -6,7 +6,7 @@ Each letter gives the relevant Italian passages as printed in the *Edizione Nazi
 
 ## 11051: VMMLXXXVII, to Giovanni Zugni, [Lugano], 10 settembre [1863] (vol. LXXVI, pp. 63–64)
 
-Se nascesse, in qualunque tempo, moto in Gallizia, in Ungheria quindi, bisogna agir *subito*. Dove no, si tratta di **sli** [sei] — **mesi**. Faremo di tutto perché **polon.** [etc.] [Polonia] duri. [...] guadagnare in **mezzi** [printed `2.7.8.9.10.5`] ciò che perdiamo in tempo. [...] Venga e si perda in **mil.** [etc.] [Milano]. [...] Spedita ogni cosa, si rechi in **mil.** [etc.] [Milano]. [...] Malgrado le difficoltà ch'io riconosco, pensate sempre a **per.** [etc.] [Perego]. Chiedete subito da parte mia a **reali** se può dare indirizzo e introduzione con una linea a **venezia** e 32. rechi a **mil.** [etc.] [Milano]. 5. v'andrà.
+Se nascesse, in qualunque tempo, moto in Gallizia, in Ungheria quindi, bisogna agir *subito*. Dove no, si tratta di **s[e]i** [key: `sli`] — **mesi**. Faremo di tutto perché **polon.** [etc.] [Polonia] duri. [...] guadagnare in **mezzi** [printed `2.7.8.9.10.5`] ciò che perdiamo in tempo. [...] Venga e si perda in **mil.** [etc.] [Milano]. [...] Spedita ogni cosa, si rechi in **mil.** [etc.] [Milano]. [...] Malgrado le difficoltà ch'io riconosco, pensate sempre a **per.** [etc.] [editorial expansion: Per[ego]]. Chiedete subito da parte mia a **reali** se può dare indirizzo e introduzione con una linea a **venezia** e 32. rechi a **mil.** [etc.] [Milano]. 5. v'andrà.
 
 ⟦sli mesi polon. mezzi mil. mil. per. reali venezia mil.⟧
 
