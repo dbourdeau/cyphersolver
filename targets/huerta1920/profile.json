@@ -144,8 +144,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "unknown",
-   "found": "unknown"
+   "exists": "in archive",
+   "where": "The Spanish clear of each wire is filed with its cipher in the UNM collection: UNM 2522 p. 3 (Alvarado, 19 May 1920) and UNM 5830 p. 3 (Obregón, 8 May 1920). No key found in the folders.",
+   "found": "before attempt",
+   "used": true
   },
   "inputs": [
    "images",
@@ -223,12 +225,13 @@
   "verification": [
    "independent clear copy"
   ],
+  "provenance": "contributed",
   "credits": [
    {
     "who": "dudout",
-    "role": "transcription",
+    "role": "solution",
     "note": "Transcriptions of the three wires, and the T-G-U-Z and E-C-P tables found with Claude (PR #2494)",
-    "date": "2026-12"
+    "date": "2026-12-15"
    },
    {
     "who": "vandergalien",
@@ -240,7 +243,13 @@
     "who": "akmathes",
     "role": "pointer",
     "note": "Palermo reciprocal table of 5507 (#1893): context, shown not to be one of these tables",
-    "date": "2026"
+    "date": "2026-12-11"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Spanish clear texts filed with the wires (UNM 2522 p. 3, UNM 5830 p. 3); the 5830 clear gave the 86/86 check",
+    "date": "1920"
    }
   ],
   "gaps": [
