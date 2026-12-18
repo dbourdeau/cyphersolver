@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Mechanically verify and decode all 7 ciphered telegrams in CEHM Fondo CCCLXXX."""
+"""Mechanically replay both cipher systems in CEHM Fondo CCCLXXX (lead 1450).
+
+Reports the two keys separately (Oaxaca Governor Syllabary vs. Clave uno circular)
+and distinguishes unambiguous table lookups from ambiguous (multi-value '/') entries
+and unglossed/faint-gloss tokens on the leaf.
+"""
 
 import csv
 import re
@@ -7,6 +12,20 @@ from pathlib import Path
 
 BASE = Path(__file__).resolve().parent.parent
 TEXTS = BASE / "texts"
+
+# Per-telegram counts of tokens without a clear interlinear pencil gloss on the leaf
+# (determined by direct inspection of the CEHM scans):
+# - 1.30: 1 boxed/unclear token (973 in 'pu [973] che s'); 353 clearly glossed
+# - 1.74: 1 faint/unclear gloss (24 in '14-24-50'); 23 clearly glossed
+UNGLOSSED_OR_FAINT = {
+    "1.30": 1,
+    "1.31": 0,
+    "1.32": 0,
+    "1.39": 0,
+    "1.48": 0,
+    "1.71": 0,
+    "1.74": 1,
+}
 
 
 def load_key(tsv_path: Path) -> dict[str, str]:
@@ -22,13 +41,14 @@ def load_key(tsv_path: Path) -> dict[str, str]:
     return mapping
 
 
-def decode_file(item_id: str, key: dict[str, str]) -> tuple[int, int, list[str]]:
+def decode_file(item_id: str, key: dict[str, str]) -> tuple[int, int, int, list[str]]:
     src = TEXTS / f"{item_id}_transcription.txt"
     dst = TEXTS / f"{item_id}_decryption.txt"
     lines = src.read_text(encoding="utf-8").splitlines()
 
     total_tokens = 0
-    decoded_tokens = 0
+    unambiguous = 0
+    ambiguous = 0
     unknowns: list[str] = []
     out_lines: list[str] = []
 
@@ -39,61 +59,54 @@ def decode_file(item_id: str, key: dict[str, str]) -> tuple[int, int, list[str]]
             if "[PAGE 2 - PERIOD CLEAR TRANSCRIPTION]" in line or "[PERIOD CLEAR TRANSCRIPTION]" in line:
                 out_lines.append("")
                 out_lines.append(line)
-                # Copy remaining lines verbatim
                 idx = lines.index(line)
                 out_lines.extend(lines[idx + 1 :])
                 break
             out_lines.append(line)
             continue
 
-        # Tokenize preserving plaintext words and punctuation
         def repl(m: re.Match[str]) -> str:
-            nonlocal total_tokens, decoded_tokens
+            nonlocal total_tokens, unambiguous, ambiguous
             tok = m.group(0)
             total_tokens += 1
             if tok in key:
-                decoded_tokens += 1
-                return f"[{key[tok]}]"
+                val = key[tok]
+                if "/" in val:
+                    ambiguous += 1
+                else:
+                    unambiguous += 1
+                return f"[{val}]"
             unknowns.append(tok)
             return f"[UNK:{tok}]"
 
-        # Handle hyphenated or dot-separated cipher numbers cleanly
-        decoded_line = token_re.sub(repl, line)
-        out_lines.append(decoded_line)
+        out_lines.append(token_re.sub(repl, line))
 
     dst.write_text("\n".join(out_lines) + "\n", encoding="utf-8")
-    return decoded_tokens, total_tokens, unknowns
+    return unambiguous, ambiguous, total_tokens, unknowns
+
+
+def run_group(title: str, items: list[str], key: dict[str, str]) -> None:
+    print(f"\n=== {title} ===")
+    print(f"{'Item':<8} {'Total':>6} {'Glossed':>8} {'TableOnly':>10} {'Unambig':>8} {'Ambig(/)':>9} {'Unknown':>8}")
+    print("-" * 66)
+    g_tot = g_gl = g_to = g_un = g_am = g_uk = 0
+    for item_id in items:
+        un, am, tot, unks = decode_file(item_id, key)
+        to = UNGLOSSED_OR_FAINT.get(item_id, 0)
+        gl = tot - to
+        uk = len(unks)
+        g_tot += tot; g_gl += gl; g_to += to; g_un += un; g_am += am; g_uk += uk
+        print(f"{item_id:<8} {tot:>6} {gl:>8} {to:>10} {un:>8} {am:>9} {uk:>8}")
+    print("-" * 66)
+    print(f"{'SUBTOTAL':<8} {g_tot:>6} {g_gl:>8} {g_to:>10} {g_un:>8} {g_am:>9} {g_uk:>8}")
 
 
 def main() -> None:
     syllabary = load_key(BASE / "oaxaca_syllabary_key.tsv")
     clave_uno = load_key(BASE / "clave_uno_circular_key.tsv")
 
-    items = [
-        ("1.30", syllabary, "Oaxaca Governor Syllabary"),
-        ("1.31", syllabary, "Oaxaca Governor Syllabary"),
-        ("1.32", syllabary, "Oaxaca Governor Syllabary"),
-        ("1.39", syllabary, "Oaxaca Governor Syllabary"),
-        ("1.48", clave_uno, "Clave uno circular"),
-        ("1.71", clave_uno, "Clave uno circular"),
-        ("1.74", clave_uno, "Clave uno circular"),
-    ]
-
-    grand_dec = 0
-    grand_tot = 0
-    print(f"{'Item':<8} {'System':<28} {'Decoded/Total':<15} {'Coverage':<10} {'Unknowns'}")
-    print("-" * 80)
-    for item_id, key, sys_name in items:
-        dec, tot, unks = decode_file(item_id, key)
-        grand_dec += dec
-        grand_tot += tot
-        pct = (100.0 * dec / tot) if tot else 100.0
-        unk_str = ", ".join(sorted(set(unks))) if unks else "None"
-        print(f"{item_id:<8} {sys_name:<28} {dec:>4}/{tot:<10} {pct:>6.2f}%   {unk_str}")
-
-    print("-" * 80)
-    grand_pct = (100.0 * grand_dec / grand_tot) if grand_tot else 100.0
-    print(f"{'TOTAL':<8} {'All 7 ciphered telegrams':<28} {grand_dec:>4}/{grand_tot:<10} {grand_pct:>6.2f}%")
+    run_group("System 1: Oaxaca Governor Syllabary (1.30–1.39)", ["1.30", "1.31", "1.32", "1.39"], syllabary)
+    run_group("System 2: Clave uno circular (1.48, 1.71, 1.74)", ["1.48", "1.71", "1.74"], clave_uno)
 
 
 if __name__ == "__main__":

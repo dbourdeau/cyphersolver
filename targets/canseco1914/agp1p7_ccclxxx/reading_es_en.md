@@ -1,4 +1,12 @@
-# Reading & English Translation — `canseco1914` (CEHM-Carso Fondo CCCLXXX, Cat. ID 1450)
+# Reading & English Translation — `canseco1914` (CEHM-Carso Fondo CCCLXXX, lead 1450)
+
+> **Editorial notes on bracketed restorations & holes:**
+> - **`[Sr.]` (`1.30`, `1.31`)**: Interlinear pencil gloss reads abbreviated `Sr.` / `Srio.` (Secretario / Señor); left bracketed because the exact referent/expansion is not written out on the leaf.
+> - **`[Padre R.]` (`1.30`)**: Interlinear gloss reads `Padre R.` (proper-name abbreviation); kept bracketed as unexpanded on the leaf.
+> - **`[pureches]` (`1.30`)**: Cipher `233 973 65 258` (`pu [973] che s`), where `973` is boxed on the scan with faint gloss `re`; probable local place/group name, kept bracketed as a hole/uncertain reading.
+> - **`[24?]` (`1.74`)**: In `14-24-50-31-34-11-45-10-13-33-29`, the pencil gloss over `24` is faint/unclear on the scan (`s [?] n e s e p o r e l`), and `33` carries two values (`r` in *parque*, `e` in *por el*).
+
+## Part I: Oaxaca Governor Syllabary (`1.30–1.39`)
 
 ## 1. `CCCLXXX.1.30` (2 Oct 1914 — Oaxaca to Mexico City)
 
@@ -40,6 +48,8 @@ Lic. Guillermo Meixueiro says: Telegrams received; credentials were sent for the
 
 ---
 
+## Part II: Clave uno circular (`1.48`, `1.71`, `1.74`)
+
 ## 5. `CCCLXXX.1.48` (14 Oct 1914 — Cuicatlán to Oaxaca)
 
 **Spanish (period clear copy):**
@@ -62,11 +72,11 @@ I am leaving for your city; I urgently need to speak with you; the Municipal Pre
 
 ## 7. `CCCLXXX.1.74` (25 Oct 1914 — Silacayoapam to Oaxaca)
 
-**Spanish (from glosses & key):**
-Respondo mensaje anoche. Aclaracion; Clave uno circular. Parque no traigo sin mes e por el. Respetuosamente. El Jefe Político Emilio Gavito.
+**Spanish (from pencil glosses & table):**
+Respondo mensaje anoche. Aclaracion; Clave uno circular. Parque no trajo s[24?]n ese por el. Respetuosamente. El Jefe Político Emilio Gavito.
 
 **English:**
-I reply to last night's message. Clarification: *Clave uno circular*. I am not bringing ammunition without [pay/month] for it. Respectfully, Political Chief Emilio Gavito.
+I reply to last night's message. Clarification: *Clave uno circular*. [He] did not bring ammunition [without? `s[24?]n`] that [one] for it. Respectfully, Political Chief Emilio Gavito.
 
 ---
 
