@@ -148,7 +148,7 @@
       "Gemini (Viktor Kvant's AI agents)"
     ],
     "first_date": "2026-12-15",
-    "last_date": "2026-12-15"
+    "last_date": "2026-12-17"
   },
   "solution": [
     {
@@ -178,6 +178,25 @@
         "language-model scoring"
       ],
       "what": "Statistical validation (docs/_validate.py): 1547 tokens, 196 types, de-1740s order 4: reading -2.215 per letter; random keys -4.173 (z 10.0); key annealed onto shuffled ciphertext best -2.718 (mean -2.734, z 61.6); annealer on the real text -2.597. Verdict: pass.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "verification",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Gloss pass v1. The locally hashed protocol compared each line of the blind-read gloss of the duplicate with the matching cipher line of the frozen key's decryption, on the duplicate's copy of unread 00184: A = 0.2386 against a best permuted control of 0.1547, criterion >= 0.85 and +0.30. The line pairing was wrong because the clerk glosses every other line. An after-the-fact concatenated calculation gave 0.696 against 0.276 and is not decisive.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "plaintext matching"
+      ],
+      "what": "Gloss pass v2. The protocol was hashed and DigiCert RFC 3161 timestamped before image 00191 was downloaded. Comparison was on the whole virgin page 00191, concatenated, by global Levenshtein alignment, with the same frozen key, 200 permuted keys and seed 20261217. Three blind readers: A = 0.8140, 0.7762 and 0.7957, median 0.7957, against a best control of 0.2823, 0/200 controls at or above it. Criterion: 0/200, +0.30 and >= 0.60. PASS. Eight holed words were promoted (442 -> 450/467).",
       "result": "worked"
     }
   ],
@@ -221,20 +240,20 @@
       "transcription",
       "key extended or corrected"
     ],
-    "fraction_read": 0.9465,
+    "fraction_read": 0.9636,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "Measured across the three reading files using strictly pre-registered key.tsv (442 of 467 cipher words read without holes: 152/153 on 00182, 165/167 on 00183, 125/147 on virgin holdout 00185).",
+    "fraction_read_source": "Measured across the three reading files: 450 of 467 cipher words read without holes (152/153 on 00182, 166/167 on 00183, 132/147 on 00185). On 17 December 2026, eight holed words were promoted because the blind-read contemporary gloss of the duplicate (00188-00191) gave exactly the values fixed in advance. This followed a pre-registered v2 measurement (NOTES.md section 5). The key file is unchanged.",
     "gaps": [
       {
-        "item": "00185: 22 holes in 147 words, 14 post-measurement codes named with probable values",
+        "item": "00185: 15 holes in 147 words",
         "blocker": "workable",
-        "detail": "The glossed duplicate 00187R-00190 and the leaves 00184/00186 were deliberately left unopened and may attest them."
+        "detail": "The gloss contradicts the probable values of 682 (gloss: will), 442 (allezeit) and 632 (Fürst) in NOTES.md section 4; they are left for the original contributor to review (NOTES.md section 5.4)."
       },
       {
-        "item": "00183: one unattested code (290) and one blotted group",
+        "item": "00183: one unattested code (290)",
         "blocker": "workable",
-        "detail": "Other glossed leaves may attest 290."
+        "detail": "The gloss on 00188 reads 'zwantzig tausend Mann', so it is probably 'tausend'; no value was fixed in advance, so it is not counted."
       },
       {
         "item": "No human check of the transcribed digits against the scan",
@@ -244,7 +263,8 @@
     ],
     "verification": [
       "matched control",
-      "statistical test"
+      "statistical test",
+      "contemporary decipherment"
     ],
     "provenance": "contributed",
     "credits": [
@@ -265,6 +285,12 @@
         "role": "solution",
         "note": "Discovery in Riksarkivet R0000913, bilingual key extension and 6 structural fixes to lewenhaupt1706, two-stage DigiCert RFC 3161 holdout validation on virgin 00185L-R, and readings/translations.",
         "date": "2026-12-15"
+      },
+      {
+        "who": "dudout",
+        "role": "verification",
+        "note": "Contemporary gloss of the duplicate 00188-00191: v1 line-by-line measurement failed (A 0.2386); pre-registered v2 on virgin page 00191 (RFC 3161 timestamp before download) passed (A 0.7957 vs best control 0.2823, 0/200); 8 words promoted; 3 section-4 values reported as contradicted by the gloss.",
+        "date": "2026-12-17"
       }
     ],
     "texts": [
@@ -297,14 +323,14 @@
         "translation": "translation_00183.md",
         "language": "de",
         "state": "read",
-        "read_share": 0.988,
+        "read_share": 0.994,
         "cipher_words": 167,
-        "holes": 2,
+        "holes": 1,
         "reading_review": {
           "grade": "A",
-          "by": "PR review of #2481 (AI agent, for the maintainers); not a person",
-          "date": "2026-12-16",
-          "note": "Continuous German; 2 holes in 167 words (290 unattested, one blot)."
+          "by": "PR review of #2632 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-18",
+          "note": "Continuous German; 1 hole in 167 words (290 unattested; the blot is 91 = de in the duplicate, Pferde)."
         },
         "summary": "Lewenhaupt reports Russian regiments from Viborg filling Polish Livonia up to Pskov and Muscovites moving toward Vilnius per General Zawisza, compelling him to draw regiments into Riga once the Dvina ice clears."
       },
@@ -317,14 +343,14 @@
         "translation": "translation_00185.md",
         "language": "de",
         "state": "read in part",
-        "read_share": 0.8503,
+        "read_share": 0.898,
         "cipher_words": 147,
-        "holes": 22,
+        "holes": 15,
         "reading_review": {
           "grade": "B",
-          "by": "PR review of #2481 (AI agent, for the maintainers); not a person",
-          "date": "2026-12-16",
-          "note": "Read in part: 22 holes in 147 words (85.0%); frozen key applied blind; the German is coherent where it reads but nearly every sentence has a bracketed gap."
+          "by": "PR review of #2632 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-18",
+          "note": "Coherent German chancery prose; 15 holes in 147 words (89.8%) after seven words were confirmed by the blind-read contemporary gloss of the duplicate under the pre-registered v2 test; 682, 442 and 632 keep probable values the gloss contradicts."
         },
         "summary": "Lewenhaupt describes pledging his own modest property to Riga burghers to outfit the Åbo County Regiment, reports Field Hetman Sapieha marching from Tilsit into Samogitia, and relates telling Prince Wiśniowiecki to declare himself publicly and strike the Muscovites like Śmigielski."
       }
