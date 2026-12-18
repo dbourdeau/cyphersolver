@@ -154,7 +154,11 @@ concerns only the 1606 letter. The dateline K remains open.
 
 Contributed by Kosuke Hatai (with Gemini / Claude assistance; see [followup_2026-12/README.md](followup_2026-12/README.md)). No HHStAW images are committed; all scans were used for research only.
 
-1. **Nomenclators and ciphered dates resolved (`41/42`, 97.6%):** Using the full key book `HHStAW Abt. 171 Nr. C 667` (scans `42–55`), 41 of the 42 unresolved nomenclator tokens in `L1`, `L3`, `L5`, and `PS` are resolved (`1` blotted sign kept honestly uncertain after blind confirmation), along with all 5 ciphered/clear datelines (e.g. `Datum Hage den 11/1 December 1619`). Full table with `C 667` scan/column/row citations: [followup_2026-12/data/nassau1620_nomenclator_resolved.tsv](followup_2026-12/data/nassau1620_nomenclator_resolved.tsv).
+1. **Nomenclators resolved (`41/42`, 97.6%) and redating of Letters 1, 3, and 5 (late 1619, The Hague — not spring 1620, Leeuwarden):** Using the full key book `HHStAW Abt. 171 Nr. C 667` (scans `42–55`), 41 of the 42 unresolved nomenclator tokens in `L1`, `L3`, `L5`, and `PS` are resolved (`1` blotted sign kept honestly uncertain after blind confirmation). Crucially, decoding the ciphered datelines and reading the clear docket **changes the dating and place of origin of the existing `nassau1620` letters from spring 1620 / Leeuwarden to autumn–December 1619 / The Hague**:
+   - **Letter 1 (`fol. 21v` closing):** `Datum Hage den 11/1 December 1619` (The Hague, 11 Dec NS / 1 Dec OS 1619).
+   - **Letter 3 (`fol. 40v` verso docket, clear script):** `R[ecepi] Heid[elbergae] 30. 7bris 1619` (received in Heidelberg, 30 September 1619).
+   - **Letter 5 (`fol. 44v` closing):** `13/23 December 1619` (13 Dec OS / 23 Dec NS 1619).
+   Full table with `C 667` scan/column/row citations: [followup_2026-12/data/nassau1620_nomenclator_resolved.tsv](followup_2026-12/data/nassau1620_nomenclator_resolved.tsv).
 2. **`Vocabula.` dot-cluster word table (`C 667` scan `55` left) & allograph `⊿ = w`:** Strictly blind auditing confirmed that `Nüllen. ω` (scan `54`) contains zero pure dot-cluster signs; the dot-clusters on `fol. 22r–22v` are active high-frequency words from scan `55` left `Vocabula.` (`wir`, `die`, `ihr`, `das`).
 3. **Two previously unworked 1620 cipher letters decrypted (with English translations):**
    - `1620 Febr. 14/24` (`00023.jpg` R + `00024.jpg` L; `Datum Hage den 24/14 Februarii 1620.`): `155/165` (`93.9%`) strict cipher tokens ([followup_2026-12/reports/letter_1620feb24_en.md](followup_2026-12/reports/letter_1620feb24_en.md)).
