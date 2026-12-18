@@ -7,9 +7,9 @@
 
 ## vmccccvi: VMCCCCVI, to Giuseppe Guerzoni, a Milano, [Londra], 5 febbraio [1861] (vol. LXXI pp. 401-402)
 
-preparare un'azione su **venet.** L'azione [..] che sulla parte **alta** — **fr[i]uli** — **#####** Quindi [..] l'importanza di **tir** [..] accessibili a una sorpresa. **####** e la zona circostante [..] specialmente; poi **valichi** per gli [..] elementi che da **valli** — **####** — **####** potrebbero agire sul punto. [..] Cacciare in **valli** e generalmente nella [..] agirebbe dalla parte **#######** **zen** che mi saluterete con affetto,
+preparare un'azione su **venet.** L'azione [..] che sulla parte **alta** — **fr[i]uli** — **cador.** Quindi [..] l'importanza di **tir** [..] accessibili a una sorpresa. **riva** e la zona circostante [..] specialmente; poi **valichi** per gli [..] elementi che da **valli** — **####** — **####** potrebbero agire sul punto. [..] Cacciare in **valli** e generalmente nella [..] agirebbe dalla parte **#######** **zen** che mi saluterete con affetto,
 
-⟦venet. alta fr[i]uli ##### tir #### valichi valli #### #### valli ####### zen⟧
+⟦venet. alta fr[i]uli cador. tir riva valichi valli #### #### valli ####### zen⟧
 
 ## vmccccxxxiii: VMCCCCXXXIII, to Maurizio Quadrio, a Milano, [Londra], 1º ottobre [1861] (vol. LXXII pp. 30-31)
 
@@ -31,9 +31,9 @@ concretare l'impianto in **milan** di 140 [Commissione esecutiva]; [..] e se pot
 
 ## vmdccxli: VMDCCXLI, to Maurizio Quadrio, a Lugano, [Londra, ....novembre 1862] (vol. LXXIII pp. 186-187)
 
-di un disegno che esige **quatro** — **#######** — davvero. **###** — esistono gli altri? [..] Premature quindi **bomb.** Bada: tremo [..] a tutti, ignoto il **#########** Se no, meglio non anticipare. [..] tende al solito a far **###** — **##** — imbrogliandomi quindi. **gli** — 6 K. [scrivo] oggi.
+di un disegno che esige **quatro** — **#######** — davvero. **due** — esistono gli altri? [..] Premature quindi **bomb.** Bada: tremo [..] a tutti, ignoto il **#########** Se no, meglio non anticipare. [..] tende al solito a far **###** — **##** — imbrogliandomi quindi. **gli** — 6 K. [scrivo] oggi.
 
-⟦quatro ####### ### bomb. ######### ### ## gli⟧
+⟦quatro ####### due bomb. ######### ### ## gli⟧
 
 ## vmdccxlv: VMDCCXLV, to Maurizio Quadrio, a Lugano, [Londra], 17 novembre [1862] (vol. LXXIII p. 192 and note 2)
 
@@ -61,9 +61,9 @@ Manda due linee tue d'introduzione per **rocchi** — per **bassini** — se hai
 
 ## vmdccccix: VMDCCCCIX, to Maurizio Quadrio, a Lugano, [Londra], 25 marzo [1863] (vol. LXXIV pp. 120-121)
 
-Mia opinione è che bisognerebbe **manif.** 222 [in] **########** o **vestone** Ne scrivo a 191 [Bezzi]. [..] Poi, se si tratterrà di **######** sarà impossibile. [..] nel lavoro a Filippo, (1) ricorrete a **cast.**
+Mia opinione è che bisognerebbe **manif.** 222 [in] **bagolino** o **vestone** Ne scrivo a 191 [Bezzi]. [..] Poi, se si tratterrà di **######** sarà impossibile. [..] nel lavoro a Filippo, (1) ricorrete a **cast.**
 
-⟦manif. ######## vestone ###### cast.⟧
+⟦manif. bagolino vestone ###### cast.⟧
 
 ## vmdccccxxii: VMDCCCCXXII, to Giovanni Grilenzoni, a Lugano, [Londra], 2 aprile [1863] (vol. LXXIV p. 134)
 
@@ -91,9 +91,9 @@ L'unito è per **########** Chiedi [..] Chiedi a **fio.** se ha modo sicuro di m
 
 ## vmmclvii: VMMCLVII, to Maurizio Quadrio, a Lugano, [Londra], 7 [novembre 1863] (vol. LXXVI pp. 177-178)
 
-una gita d'una settimana in **loc.** dove, coll'aiuto dei due, **#####** e **###** si sarebbe intavolato il lavoro richiesto. [..] v'è tra gli altri il redattore del **eco** — **ve[r]ban.** che verrebbe. [..] E il biglietto ch'io gli lasciai per **loc.** bastava a fargli [..] perché la mandi a **######** con istruzioni che la facciano avere a **boa.** in **comac.**
+una gita d'una settimana in **loc.** dove, coll'aiuto dei due, **#####** e **gav.** si sarebbe intavolato il lavoro richiesto. [..] v'è tra gli altri il redattore del **eco** — **ve[r]ban.** che verrebbe. [..] E il biglietto ch'io gli lasciai per **loc.** bastava a fargli [..] perché la mandi a **re[g]gio** con istruzioni che la facciano avere a **boa.** in **comac.**
 
-⟦loc. ##### ### eco ve[r]ban. loc. ###### boa. comac.⟧
+⟦loc. ##### gav. eco ve[r]ban. loc. re[g]gio boa. comac.⟧
 
 ## vmmclviii: VMMCLVIII, to Sara Nathan, a Lugano, [Londra], 8 novembre [1863] (vol. LXXVI p. 180)
 
@@ -115,6 +115,6 @@ nuovo assalto la notte seguente, **un** — **#####** — **al** — **di** — 
 
 ## vmmdxciii: VMMDXCIII, to Sara Nathan, a Lugano, [Londra], 17 novembre [1864]. (P.S.: 18 novembre.) (vol. LXXIX p. 213)
 
-capitano della Guardia Nazionale in **vobarno** — in **val** — **###** ch'era buono, disposto ad agire, [..] Si chiama **##########** Bisognerebbe tentarlo. [..] insistete con lui pel tentativo **vapo.** [Vapori], in [..] in **rav.** [Ravenna]. Gli elementi [..] Un uomo stimato, come **most.** [Mosto], o [..] o **nic** [Nicotera], (1) che vi si recasse,
+capitano della Guardia Nazionale in **vobarno** — in **val** — **###** ch'era buono, disposto ad agire, [..] Si chiama **bacaglioni** Bisognerebbe tentarlo. [..] insistete con lui pel tentativo **vapo.** [Vapori], in [..] in **rav.** [Ravenna]. Gli elementi [..] Un uomo stimato, come **most.** [Mosto], o [..] o **nic** [Nicotera], (1) che vi si recasse,
 
-⟦vobarno val ### ########## vapo. rav. most. nic⟧
+⟦vobarno val ### bacaglioni vapo. rav. most. nic⟧

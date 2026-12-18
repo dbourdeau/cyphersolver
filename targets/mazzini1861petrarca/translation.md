@@ -4,7 +4,7 @@ Cipher words in bold. Abbreviations are expanded in square brackets here only.
 
 ## vmccccvi: to Giuseppe Guerzoni, a Milano, [Londra], 5 febbraio [1861]
 
-[..] an action must be prepared on **Venet[ia]**. Our action can only be on the **upper** part — **Fr[i]uli** — [...] So [..] the importance of the **Tyr[ol]**. [..] accessible to a surprise: [...] and the surrounding zone [..] especially; then the **passes**, for the elements that from the **valleys** — [...] — [...] could act on the point. [..] Drive into the **valleys** and generally into the [..] would act from the [...] side. [P.S.] **Zen**, whom you will greet for me with affection,
+[..] an action must be prepared on **Venet[ia]**. Our action can only be on the **upper** part — **Fr[i]uli** — **Cador[e]**. So [..] the importance of the **Tyr[ol]**. [..] accessible to a surprise: **Riva** and the surrounding zone [..] especially; then the **passes**, for the elements that from the **valleys** — [...] — [...] could act on the point. [..] Drive into the **valleys** and generally into the [..] would act from the [...] side. [P.S.] **Zen**, whom you will greet for me with affection,
 
 ## vmccccxxxiii: to Maurizio Quadrio, a Milano, [Londra], 1º ottobre [1861]
 
@@ -20,7 +20,7 @@ Cipher words in bold. Abbreviations are expanded in square brackets here only.
 
 ## vmdccxli: to Maurizio Quadrio, a Lugano, [Londra, ....novembre 1862]
 
-[..] a plan which needs **four** — [...] — truly. [...] — do the others exist? [..] So **bomb[s]** are premature. Mind: I tremble [..] unknown to all, unknown the [...]. If not, better not to anticipate. [..] he tends as usual to act as [...] — [...] — muddling me therefore. **The** — 6 K. [I write] today.
+[..] a plan which needs **four** — [...] — truly. **two** — do the others exist? [..] So **bomb[s]** are premature. Mind: I tremble [..] unknown to all, unknown the [...]. If not, better not to anticipate. [..] he tends as usual to act as [...] — [...] — muddling me therefore. **The** — 6 K. [I write] today.
 
 ## vmdccxlv: to Maurizio Quadrio, a Lugano, [Londra], 17 novembre [1862]
 
@@ -40,7 +40,7 @@ Cipher words in bold. Abbreviations are expanded in square brackets here only.
 
 ## vmdccccix: to Maurizio Quadrio, a Lugano, [Londra], 25 marzo [1863]
 
-[..] My opinion is that one should **manuf[acture]** 222 [in] [...] or **Vestone**. I am writing about it to 191 [Bezzi]. [..] Then, if it is a matter of [...], it will be impossible. [..] in the work with Filippo, turn to **Cast[...]**.
+[..] My opinion is that one should **manuf[acture]** 222 [in] **Bagolino** or **Vestone**. I am writing about it to 191 [Bezzi]. [..] Then, if it is a matter of [...], it will be impossible. [..] in the work with Filippo, turn to **Cast[...]**.
 
 ## vmdccccxxii: to Giovanni Grilenzoni, a Lugano, [Londra], 2 aprile [1863]
 
@@ -60,7 +60,7 @@ Cipher words in bold. Abbreviations are expanded in square brackets here only.
 
 ## vmmclvii: to Maurizio Quadrio, a Lugano, [Londra], 7 [novembre 1863]
 
-[..] a week's trip to **Loc[arno]**, where, with the help of the two, [...] and [...] the work asked for would have been set up. [..] among the others there is the editor of the **Eco** — **Ve[r]ban[o]** — who would come. [..] And the note I left him for **Loc[arno]** was enough to [..] so that he sends it to [...], with instructions to have it delivered to **Boa[...]** in **Comac[chio]**.
+[..] a week's trip to **Loc[arno]**, where, with the help of the two, [...] and **Gav[...]** the work asked for would have been set up. [..] among the others there is the editor of the **Eco** — **Ve[r]ban[o]** — who would come. [..] And the note I left him for **Loc[arno]** was enough to [..] so that he sends it to **Re[g]gio**, with instructions to have it delivered to **Boa[...]** in **Comac[chio]**.
 
 ## vmmclviii: to Sara Nathan, a Lugano, [Londra], 8 novembre [1863]
 
@@ -76,4 +76,4 @@ Cipher words in bold. Abbreviations are expanded in square brackets here only.
 
 ## vmmdxciii: to Sara Nathan, a Lugano, [Londra], 17 novembre [1864]. (P.S.: 18 novembre.)
 
-[..] captain of the National Guard in **Vobarno** — in **Val** [...] — who was good, ready to act, [..] He is called [...]. One should try him. [..] press him for the attempt [with] **steam[ers]** [Vapori], at **Rav[enna]** [Ravenna]. [..] A respected man, like **Most[o]** [Mosto], or **Nic[otera]** [Nicotera], who went there,
+[..] captain of the National Guard in **Vobarno** — in **Val** [...] — who was good, ready to act, [..] He is called **Bacaglioni**. One should try him. [..] press him for the attempt [with] **steam[ers]** [Vapori], at **Rav[enna]** [Ravenna]. [..] A respected man, like **Most[o]** [Mosto], or **Nic[otera]** [Nicotera], who went there,
