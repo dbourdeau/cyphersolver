@@ -1,0 +1,97 @@
+Letter-only OCR checks ('READYTOMOVEFROMNEW', 'SITUATIONANDCHANCES', 'THESEQUESTIONSBEFORE', 'REMOVALEASTWARD', 'CONFIRMSREPORTOFENEMY', 'YOURMAINFORCEWILL', 'FREIGHTFORMR', 'CARLOADOFPRIVATE', 'SEENMRFRESENIUS', 'ACARLOADOF')
+014702 [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+014703 [0, 0, 0, 0, 0, 0, 0, 0, 0, 2]
+014901 [0, 0, 0, 1, 0, 0, 0, 0, 0, 0]
+014902 [0, 0, 0, 0, 0, 1, 0, 0, 0, 0]
+015202 [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+014602 [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+014502 [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+Site 5 1 minimum 4
+Triples first False cost -> ((triples, pairs), ways, example) {7: ((0, 6), 7785, ' IN FF CARLOAD OF PRIVATE FREIGHT FOR MD GOODMAN AND'), 6: ((0, 5), 9205, ' IN FF CARLOAD IF PRIVATE FREIGHT FOR MD GOODMAN AND'), 5: ((0, 4), 5715, ' BY RY CARLOAD IF PRIVATE FREIGHT FOR MD GOODMAN AND'), 4: ((0, 3), 1386, ' AY RY CARLOAD IF PRIVATE FREIGHT FOR MD GOODMAN AND')}
+Triples first True cost -> ((triples, pairs), ways, example) {7: ((2, 6), 14, ' US BY CARLOAD OF PRIVATE FREIGHT FOR MD GOODMAN AND'), 6: ((1, 5), 2539, ' US BY CARLOAD IF PRIVATE FREIGHT FOR MD GOODMAN AND'), 5: ((1, 4), 693, ' AY RY CARLOAD OF PRIVATE FREIGHT FOR MD GOODMAN AND'), 4: ((0, 3), 1386, ' AY RY CARLOAD IF PRIVATE FREIGHT FOR MD GOODMAN AND')}
+Site 5 2 minimum 4
+Triples first False cost -> ((triples, pairs), ways, example) {7: ((0, 6), 4521, ' OF IF CARRIED IF PRIVATE FREIGHT FOR MD GOODMAN AND'), 6: ((0, 5), 4442, ' IN FF CARLOAD IF PRIVATE FREIGHT FOR MD GOODMAN AND'), 5: ((0, 4), 2097, ' OF OF CARLOAD IF PRIVATE FREIGHT FOR MD GOODMAN AND'), 4: ((0, 3), 378, ' OF RY CARLOAD IF PRIVATE FREIGHT FOR MD GOODMAN AND')}
+Triples first True cost -> ((triples, pairs), ways, example) {7: ((2, 6), 7, ' ON BY CARLOAD OF PRIVATE FREIGHT FOR MD GOODMAN AND'), 6: ((1, 5), 968, ' ON BY CARLOAD IF PRIVATE FREIGHT FOR MD GOODMAN AND'), 5: ((1, 4), 189, ' OF RY CARLOAD OF PRIVATE FREIGHT FOR MD GOODMAN AND'), 4: ((0, 3), 378, ' OF RY CARLOAD IF PRIVATE FREIGHT FOR MD GOODMAN AND')}
+Site 5 3 minimum 4
+Triples first False cost -> ((triples, pairs), ways, example) {7: ((0, 6), 2856, ' OF IF CARRIED IF PRIVATE FREIGHT FOR MD GOODMAN AND'), 6: ((0, 5), 3118, ' IN FF CARLOAD IF PRIVATE FREIGHT FOR MD GOODMAN AND'), 5: ((0, 4), 1733, ' OF OF CARLOAD IF PRIVATE FREIGHT FOR MD GOODMAN AND'), 4: ((0, 3), 378, ' OF RY CARLOAD IF PRIVATE FREIGHT FOR MD GOODMAN AND')}
+Triples first True cost -> ((triples, pairs), ways, example) {7: ((2, 6), 7, ' ON BY CARLOAD OF PRIVATE FREIGHT FOR MD GOODMAN AND'), 6: ((1, 5), 786, ' ON BY CARLOAD IF PRIVATE FREIGHT FOR MD GOODMAN AND'), 5: ((1, 4), 189, ' OF RY CARLOAD OF PRIVATE FREIGHT FOR MD GOODMAN AND'), 4: ((0, 3), 378, ' OF RY CARLOAD IF PRIVATE FREIGHT FOR MD GOODMAN AND')}
+Site 6 1 minimum 5
+Triples first False cost -> ((triples, pairs), ways, example) {7: ((0, 7), 143, ' OFT I CARRIED IF PRIVATE FREIGHT FOR MD GOODMAN AND'), 6: ((0, 6), 85, ' OUT A CARLOAD IF PRIVATE FREIGHT FOR MD GOODMAN AND'), 5: ((0, 5), 21, ' OFT I CARLOAD IF PRIVATE FREIGHT FOR MD GOODMAN AND')}
+Triples first True cost -> ((triples, pairs), ways, example) {7: ((2, 7), 52, ' OUT A CARLOAD OF PRIVATE FREIGHT FOR MD GOODMAN AND'), 6: ((2, 6), 14, ' OFT I CARLOAD OF PRIVATE FREIGHT FOR MD GOODMAN AND'), 5: ((1, 5), 14, ' OFT I CARLOAD IF PRIVATE FREIGHT FOR MD GOODMAN AND')}
+Site 6 2 minimum 4
+Triples first False cost -> ((triples, pairs), ways, example) {7: ((0, 8), 78, ' OUT A CARLOAD OF PRIVATE FREIGHT FOR MR GOODMAN AND'), 6: ((0, 7), 84, ' OUT A CARLOAD OF PRIVATE FREIGHT FOR MD GOODMAN AND'), 5: ((0, 6), 40, ' OUT A CARLOAD IF PRIVATE FREIGHT FOR MD GOODMAN AND'), 4: ((0, 5), 7, ' OFT A CARLOAD IF PRIVATE FREIGHT FOR MD GOODMAN AND')}
+Triples first True cost -> ((triples, pairs), ways, example) {7: ((3, 7), 1, ' OFT A CARLOAD OF PRIVATE FREIGHT AND MG GOODMAN AND'), 6: ((2, 7), 33, ' OUT A CARLOAD OF PRIVATE FREIGHT FOR MD GOODMAN AND'), 5: ((2, 6), 7, ' OFT A CARLOAD OF PRIVATE FREIGHT FOR MD GOODMAN AND'), 4: ((0, 5), 7, ' OFT A CARLOAD IF PRIVATE FREIGHT FOR MD GOODMAN AND')}
+Site 7 1 minimum 4
+Triples first False cost -> ((triples, pairs), ways, example) {7: ((0, 9), 13, ' OFT TO ARNOLD IF PRIVATE FREIGHT FOR OF GOODMAN AND'), 6: ((0, 8), 19, ' OFT TO ARNOLD IF PRIVATE FREIGHT FOR MR GOODMAN AND'), 5: ((0, 7), 7, ' OFT TO ARNOLD IF PRIVATE FREIGHT FOR MD GOODMAN AND'), 4: ((0, 5), 70, ' OFT AN ARNOLD IF PRIVATE FREIGHT FOR MD GOODMAN AND')}
+Triples first True cost -> ((triples, pairs), ways, example) {7: ((2, 6), 38, ' OUT BY ARNOLD OF PRIVATE FREIGHT FOR MD GOODMAN AND'), 6: ((1, 7), 7, ' OFT TO ARNOLD OF PRIVATE FREIGHT FOR MD GOODMAN AND'), 5: ((1, 5), 70, ' OFT AN ARNOLD OF PRIVATE FREIGHT FOR MD GOODMAN AND'), 4: ((0, 5), 70, ' OFT AN ARNOLD IF PRIVATE FREIGHT FOR MD GOODMAN AND')}
+Site 7 2 minimum 5
+Triples first False cost -> ((triples, pairs), ways, example) {7: ((0, 8), 19, ' OFT TO ARNOLD IF PRIVATE FREIGHT FOR MR GOODMAN AND'), 6: ((0, 7), 7, ' OFT TO ARNOLD IF PRIVATE FREIGHT FOR MD GOODMAN AND'), 5: ((0, 5), 70, ' OFT AN ARNOLD IF PRIVATE FREIGHT FOR MD GOODMAN AND')}
+Triples first True cost -> ((triples, pairs), ways, example) {7: ((1, 7), 14, ' OFT TO PAROLE IF PRIVATE FREIGHT FOR MD GOODMAN AND'), 6: ((1, 5), 70, ' OFT AN ARNOLD OF PRIVATE FREIGHT FOR MD GOODMAN AND'), 5: ((0, 5), 70, ' OFT AN ARNOLD IF PRIVATE FREIGHT FOR MD GOODMAN AND')}
+Site 7 3 minimum 5
+Triples first False cost -> ((triples, pairs), ways, example) {7: ((0, 7), 126, ' OFT IN KILLED IF PRIVATE FREIGHT FOR MD GOODMAN AND'), 6: ((0, 6), 40, ' OFT TO UNLOAD IF PRIVATE FREIGHT FOR MD GOODMAN AND'), 5: ((0, 5), 7, ' OFT AN UNTOLD IF PRIVATE FREIGHT FOR MD GOODMAN AND')}
+Triples first True cost -> ((triples, pairs), ways, example) {7: ((1, 7), 14, ' OFT TO PAROLE IF PRIVATE FREIGHT FOR MD GOODMAN AND'), 6: ((1, 5), 7, ' OFT AN UNTOLD OF PRIVATE FREIGHT FOR MD GOODMAN AND'), 5: ((0, 5), 7, ' OFT AN UNTOLD IF PRIVATE FREIGHT FOR MD GOODMAN AND')}
+Site 7 4 minimum 4
+Triples first False cost -> ((triples, pairs), ways, example) {7: ((0, 8), 13, ' OFT TO INCLUD IF PRIVATE FREIGHT FOR OF GOODMAN AND'), 6: ((0, 7), 19, ' OFT TO INCLUD IF PRIVATE FREIGHT FOR MR GOODMAN AND'), 5: ((0, 6), 7, ' OFT TO INCLUD IF PRIVATE FREIGHT FOR MD GOODMAN AND'), 4: ((0, 4), 70, ' OFT AN INCLUD IF PRIVATE FREIGHT FOR MD GOODMAN AND')}
+Triples first True cost -> ((triples, pairs), ways, example) {7: ((2, 6), 7, ' OFT AN INCOME OF PRIVATE FREIGHT FOR MD GOODMAN AND'), 6: ((1, 6), 7, ' OFT TO INCLUD OF PRIVATE FREIGHT FOR MD GOODMAN AND'), 5: ((1, 4), 70, ' OFT AN INCLUD OF PRIVATE FREIGHT FOR MD GOODMAN AND'), 4: ((0, 4), 70, ' OFT AN INCLUD IF PRIVATE FREIGHT FOR MD GOODMAN AND')}
+Site 7 5 minimum 5
+Triples first False cost -> ((triples, pairs), ways, example) {7: ((0, 8), 19, ' OFT TO POUNDS IF PRIVATE FREIGHT FOR MR GOODMAN AND'), 6: ((0, 7), 7, ' OFT TO POUNDS IF PRIVATE FREIGHT FOR MD GOODMAN AND'), 5: ((0, 5), 70, ' OFT AN POUNDS IF PRIVATE FREIGHT FOR MD GOODMAN AND')}
+Triples first True cost -> ((triples, pairs), ways, example) {7: ((2, 7), 7, ' OFT TO POUNDS OF PRIVATE FREIGHT FOR MD GOODMAN AND'), 6: ((1, 5), 70, ' OFT AN POUNDS OF PRIVATE FREIGHT FOR MD GOODMAN AND'), 5: ((0, 5), 70, ' OFT AN POUNDS IF PRIVATE FREIGHT FOR MD GOODMAN AND')}
+Site 7 6 minimum 5
+Triples first False cost -> ((triples, pairs), ways, example) {7: ((0, 7), 26, ' OFT TO POUNDS IF PRIVATE FREIGHT FOR MD GOODMAN AND'), 6: ((0, 6), 7, ' OFT TO INCLUD IF PRIVATE FREIGHT FOR MD GOODMAN AND'), 5: ((0, 4), 140, ' OFT AN INCLUD IF PRIVATE FREIGHT FOR MD GOODMAN AND')}
+Triples first True cost -> ((triples, pairs), ways, example) {7: ((1, 6), 7, ' OFT TO INCLUD OF PRIVATE FREIGHT FOR MD GOODMAN AND'), 6: ((1, 4), 140, ' OFT AN INCLUD OF PRIVATE FREIGHT FOR MD GOODMAN AND'), 5: ((0, 4), 140, ' OFT AN INCLUD IF PRIVATE FREIGHT FOR MD GOODMAN AND')}
+Site 7 7 minimum 5
+Triples first False cost -> ((triples, pairs), ways, example) {7: ((0, 8), 19, ' OFT TO POUNDS IF PRIVATE FREIGHT FOR MR GOODMAN AND'), 6: ((0, 7), 7, ' OFT TO POUNDS IF PRIVATE FREIGHT FOR MD GOODMAN AND'), 5: ((0, 5), 70, ' OFT AN POUNDS IF PRIVATE FREIGHT FOR MD GOODMAN AND')}
+Triples first True cost -> ((triples, pairs), ways, example) {7: ((2, 7), 7, ' OFT TO POUNDS OF PRIVATE FREIGHT FOR MD GOODMAN AND'), 6: ((1, 5), 70, ' OFT AN POUNDS OF PRIVATE FREIGHT FOR MD GOODMAN AND'), 5: ((0, 5), 70, ' OFT AN POUNDS IF PRIVATE FREIGHT FOR MD GOODMAN AND')}
+Site 8 1 minimum 6
+Triples first False cost -> ((triples, pairs), ways, example) {7: ((0, 5), 478, ' OUT AN POUNDEI I PRIVATE FREIGHT FOR MD GOODMAN AND'), 6: ((0, 4), 140, ' OFT AN POUNDEI I PRIVATE FREIGHT FOR MD GOODMAN AND')}
+Triples first True cost -> ((triples, pairs), ways, example) {7: ((0, 5), 478, ' OUT AN POUNDEI I PRIVATE FREIGHT FOR MD GOODMAN AND'), 6: ((0, 4), 140, ' OFT AN POUNDEI I PRIVATE FREIGHT FOR MD GOODMAN AND')}
+Site 8 2 minimum 6
+Triples first False cost -> ((triples, pairs), ways, example) {7: ((0, 5), 478, ' OUT AN POUNDEI I PRIVATE FREIGHT FOR MD GOODMAN AND'), 6: ((0, 4), 140, ' OFT AN POUNDEI I PRIVATE FREIGHT FOR MD GOODMAN AND')}
+Triples first True cost -> ((triples, pairs), ways, example) {7: ((0, 5), 478, ' OUT AN POUNDEI I PRIVATE FREIGHT FOR MD GOODMAN AND'), 6: ((0, 4), 140, ' OFT AN POUNDEI I PRIVATE FREIGHT FOR MD GOODMAN AND')}
+Site 9 1 minimum 7
+Triples first False cost -> ((triples, pairs), ways, example) {7: ((0, 2), 1680, ' OFT AN POUNDEI JQ DEVOTE FREIGHT FOR MD GOODMAN AND')}
+Triples first True cost -> ((triples, pairs), ways, example) {7: ((0, 2), 1680, ' OFT AN POUNDEI JQ DEVOTE FREIGHT FOR MD GOODMAN AND')}
+Site 9 2 minimum 6
+Triples first False cost -> ((triples, pairs), ways, example) {7: ((0, 3), 956, ' OUT AN POUNDEI JQ MINATE FREIGHT FOR MD GOODMAN AND'), 6: ((0, 2), 280, ' OFT AN POUNDEI JQ MINATE FREIGHT FOR MD GOODMAN AND')}
+Triples first True cost -> ((triples, pairs), ways, example) {7: ((0, 3), 956, ' OUT AN POUNDEI JQ MINATE FREIGHT FOR MD GOODMAN AND'), 6: ((0, 2), 280, ' OFT AN POUNDEI JQ MINATE FREIGHT FOR MD GOODMAN AND')}
+Site 9 3 minimum 7
+Triples first False cost -> ((triples, pairs), ways, example) {7: ((0, 2), 1540, ' OFT AN POUNDEI JQ DEVOTE FREIGHT FOR MD GOODMAN AND')}
+Triples first True cost -> ((triples, pairs), ways, example) {7: ((0, 2), 1540, ' OFT AN POUNDEI JQ DEVOTE FREIGHT FOR MD GOODMAN AND')}
+Site 9 4 minimum 6
+Triples first False cost -> ((triples, pairs), ways, example) {7: ((0, 3), 2390, ' OUT AN POUNDEI JQ TSTORE FREIGHT FOR MD GOODMAN AND'), 6: ((0, 2), 700, ' OFT AN POUNDEI JQ TSTORE FREIGHT FOR MD GOODMAN AND')}
+Triples first True cost -> ((triples, pairs), ways, example) {7: ((0, 3), 2390, ' OUT AN POUNDEI JQ TSTORE FREIGHT FOR MD GOODMAN AND'), 6: ((0, 2), 700, ' OFT AN POUNDEI JQ TSTORE FREIGHT FOR MD GOODMAN AND')}
+Site 9 5 minimum 7
+Triples first False cost -> ((triples, pairs), ways, example) {7: ((0, 2), 840, ' OFT AN POUNDEI JQ TSTORE FREIGHT FOR MD GOODMAN AND')}
+Triples first True cost -> ((triples, pairs), ways, example) {7: ((0, 2), 840, ' OFT AN POUNDEI JQ TSTORE FREIGHT FOR MD GOODMAN AND')}
+Site 9 6 minimum 7
+Triples first False cost -> ((triples, pairs), ways, example) {7: ((0, 2), 140, ' OFT AN POUNDEI JQ TSTORE FREIGHT FOR MD GOODMAN AND')}
+Triples first True cost -> ((triples, pairs), ways, example) {7: ((0, 2), 140, ' OFT AN POUNDEI JQ TSTORE FREIGHT FOR MD GOODMAN AND')}
+Site 9 7 minimum 8
+Site 10 1 minimum 8
+Site 10 2 minimum 8
+Site 10 3 minimum 8
+Site 10 4 minimum 8
+Site 10 5 minimum 9
+Site 10 6 minimum 9
+Site 10 7 minimum 10
+Site 11 1 minimum 9
+Site 11 2 minimum 9
+Site 11 3 minimum 10
+Site 12 1 minimum 11
+Site 12 2 minimum 11
+Site 13 1 minimum 11
+Site 13 2 minimum 11
+Site 13 3 minimum 12
+Site 13 4 minimum 11
+Site 13 5 minimum 12
+Site 13 6 minimum 12
+Site 13 7 minimum 12
+Overall
+(False, 4) ((0, 5), 77, [(6, 2, ' OFT A CARLOAD IF PRIVATE FREIGHT FOR MD GOODMAN AND'), (7, 1, ' OFT AN ARNOLD IF PRIVATE FREIGHT FOR MD GOODMAN AND')])
+(False, 5) ((0, 7), 7, [(7, 1, ' OFT TO ARNOLD IF PRIVATE FREIGHT FOR MD GOODMAN AND')])
+(False, 6) ((0, 8), 19, [(7, 1, ' OFT TO ARNOLD IF PRIVATE FREIGHT FOR MR GOODMAN AND')])
+(False, 7) ((0, 9), 13, [(7, 1, ' OFT TO ARNOLD IF PRIVATE FREIGHT FOR OF GOODMAN AND')])
+(True, 4) ((0, 5), 77, [(6, 2, ' OFT A CARLOAD IF PRIVATE FREIGHT FOR MD GOODMAN AND'), (7, 1, ' OFT AN ARNOLD IF PRIVATE FREIGHT FOR MD GOODMAN AND')])
+(True, 5) ((2, 6), 7, [(6, 2, ' OFT A CARLOAD OF PRIVATE FREIGHT FOR MD GOODMAN AND')])
+(True, 6) ((2, 7), 33, [(6, 2, ' OUT A CARLOAD OF PRIVATE FREIGHT FOR MD GOODMAN AND')])
+(True, 7) ((3, 7), 1, [(6, 2, ' OFT A CARLOAD OF PRIVATE FREIGHT AND MG GOODMAN AND')])
