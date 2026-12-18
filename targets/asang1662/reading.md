@@ -6,7 +6,7 @@ Te nas wiesci dochodza z Rygi y z Hamburku, ze sie Szwedzi armuią y iusz to trz
 
 Ia radze, zeby tey sciany ku morzu nie zostawowac ogoloconey, bo daleko z pod Lwowa bedzie do Gd. anska sie wracac.
 
-Sam [… MM Pan] zdrowie swoie miey na pieczy y nie kozdem{u} duchowi wierz. Cur{f}irst pewnie tu ma bydz in Augusto.
+Sam [… MM Pan] zdrowie swoie miey na pieczy y nie kozdem duchowi wierz. Cur{f}irst pewnie tu ma bydz in Augusto.
 
 ## Modern Polish reading (for reading only)
 
@@ -18,4 +18,4 @@ Sam [… MM Pan] zdrowie swoje miej na pieczy i nie każdemu duchowi wierz. Kurf
 
 ## State of the reading
 
-First published decipherment, to our knowledge. 320 groups, 71 words. Published under Daniel Bourdeau’s rule: 95% of words read as sense, counted on the enciphered part only. Here: 71 of 71 words read as sense (100%): 67 certain (94.4%), 3 probable (4.2%), 1 restored from the sense (1.4%), 0 unresolved. Reasons in the notes.
+First published decipherment, to our knowledge. 320 groups, 71 words. Published under Daniel Bourdeau’s rule: 95% of words read as sense, counted on the enciphered part only. Here: 71 of 71 words read as sense (100%): 68 certain (95.8%), 2 probable (2.8%), 1 restored from the sense (1.4%), 0 unresolved. Sure words only: 68 of 71 = 95.8% (kozdem became certain on 18 Dec 2026, one human reader, see NOTES). Reasons in the notes.
