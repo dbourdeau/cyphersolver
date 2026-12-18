@@ -76,6 +76,16 @@ EXPECTED = {
     "11055_F4": "asso",
     "11055_F5": "fire",
     "11055_F6": "nz",
+    "11051_G1": "sei", # sli in unedited key (pos 2=l vs pos 5=e)
+    "11051_G2": "mesi",
+    "11051_G3": "polon",
+    "11051_G4": "mezzi",
+    "11051_G5": "mil",
+    "11051_G6": "mil",
+    "11051_G7": "per",
+    "11051_G8": "reali",
+    "11051_G9": "venezia",
+    "11051_G10": "mil",
 }
 
 def parse_toks():

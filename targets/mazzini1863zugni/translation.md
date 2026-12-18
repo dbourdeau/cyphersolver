@@ -1,8 +1,11 @@
-# English Translation: Giuseppe Mazzini to Giovanni Zugni, 1863 (catalogue 11052–11057)
+# English Translation: Giuseppe Mazzini to Giovanni Zugni, 1863 (catalogue 11051–11057)
 
 Bold words correspond to the verse-index cipher groups in `reading.md`; bare numbers (`2.`, `3.`, `34.`, etc.) are Mazzini's separate number code and are left untranslated.
 
 ---
+
+## 11051 (VMMLXXXVII, 10 September 1863)
+If at any time a rising breaks out in Galicia, and therefore in Hungary, we must act *at once*. Otherwise, it is a matter of **six months** [**sli — mesi**]. We will do everything so that **Poland** [**polon.**] holds out. [...] gain in **means/resources** [**mezzi**] what we lose in time. [...] Let him come and disappear into **Milan** [**mil.**]. [...] Once everything is sent, let him go to **Milan** [**mil.**]. [...] Despite the difficulties which I recognize, keep thinking always of **Per[ego]** [**per.**]. Ask **Reali** at once on my behalf whether he can give an address and introduction with a line to **Venice** [**venezia**], and let 32 go to **Milan** [**mil.**]. 5 will go there.
 
 ## 11052 (VMMCCXXIII)
 1. Speak to no living soul about its origin. The whole effect depends on people believing it truly came from the **hidden/secret committee** [**comit. occ. ulto**] — **Ven[eto]**.
