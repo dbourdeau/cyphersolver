@@ -18,11 +18,12 @@
 | *desssen* and *Ambassadur* as holes | 195 of 202 | 0.965 |
 | *Afaire* and *Schazmeister* (twice) as holes | 194 of 202 | 0.960 |
 | all five of those spellings as holes | 192 of 202 | 0.950 |
+| the six second readings (kind alt) as holes | 191 of 202 | 0.946 |
 | those five as holes and no slip counted as read | 188 of 202 | 0.931 |
 | with `key.tsv` as transcribed (223 *wir*) | 195 of 202 | 0.965 |
 | all of these together | 185 of 202 | 0.916 |
 
-The page is over the bar with any one of these taken away. It is under it if the writer's spellings and the one-digit slips are both refused.
+The page stays at or above 0.95 with any one of these taken away. It goes under if all six second readings are refused (191 of 202, 0.946), if the five spellings and either flagged word are refused (191 or 190), or if the spellings and the slips are both refused (188, 0.931).
 
 This is one page of the despatch, not all of its cipher. The cipher on the facing page (image 326 left) and on the next (image 327 left) is not read here.
 

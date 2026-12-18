@@ -1458,7 +1458,14 @@
         "read_share": 0.975,
         "cipher_words": 202,
         "holes": 5,
-        "note": "Counted over p326/work/words.txt (clear words left out): 202 cipher words, 193 as the key gives them with 223 wie (key_corrections.tsv), 4 with a one-digit slip inside a word (daneben 102 for 112, dürffen 18 for 19, seyn 29 for 28, ablauffe 181 for 101), 5 holes (use, gechrieben, rar, partisant, tausend). Two for the reviewer: the closing word ablauffe[n] takes its last letter from the first group of the next page (p326/work/edges.txt), and weil is a whole-word group taken from a reader's second reading (229 zwar first); with either as a hole 196 of 202 (0.970), with both 195 of 202 (0.965). Other variants (p326/work/variants.py): no slip counted as read 193 of 202 (0.955); desssen and Ambassadur as holes 195 of 202 (0.965); those two with Afaire and Schazmeister (twice) 192 of 202 (0.950); with key.tsv as transcribed (223 wir) 195 of 202 (0.965); all of these together 185 of 202 (0.916). One page of a despatch with cipher on three: images 326 left and 327 left are not read."
+        "note": "Counted over p326/work/words.txt (clear words left out): 202 cipher words, 193 as the key gives them with 223 wie (key_corrections.tsv), 4 with a one-digit slip inside a word (daneben 102 for 112, dürffen 18 for 19, seyn 29 for 28, ablauffe 181 for 101), 5 holes (use, gechrieben, rar, partisant, tausend). Two for the reviewer: the closing word ablauffe[n] takes its last letter from the first group of the next page (p326/work/edges.txt), and weil is a whole-word group taken from a reader's second reading (229 zwar first); with either as a hole 196 of 202 (0.970), with both 195 of 202 (0.965). Other variants (p326/work/variants.py): no slip counted as read 193 of 202 (0.955); desssen and Ambassadur as holes 195 of 202 (0.965); those two with Afaire and Schazmeister (twice) 192 of 202 (0.950); with key.tsv as transcribed (223 wir) 195 of 202 (0.965); all of these together 185 of 202 (0.916). One page of a despatch with cipher on three: images 326 left and 327 left are not read.",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #2705 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-18",
+          "reader_kind": "model",
+          "note": "Read the German as sentences against the translation and the decryption: it construes throughout (the burned cipher, the Treasurer's letter on the King's health, the Brandenburgers' alarm), with five scattered holes. Eight lines (R01, R12-R14, R19-R21, R27) compared group by group with Riksarkivet image R0003594_00326: all agree; R19 group 6 is 220 or 229 as stated. decode.py, verify.py and variants.py reproduce 197 of 202 (0.975). ablauffe[n] and weil counted as read; with both as holes 195 of 202 (0.965). Not a person's check."
+        }
       }
     ],
     "key_file": [
