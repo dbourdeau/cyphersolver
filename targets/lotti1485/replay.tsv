@@ -1,0 +1,26 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+d11.L03	SA	{SA}	#	no-value
+d11.L03	A1 SS A2 Q E1	assaqe	assa[r]e	marked
+d11.L03	N O1	no	no[n]	marked
+d11.L03	C1	{C1}	#	no-value
+d11.L03	C2	{C2}	#	no-value
+d11.L04	OO	{OO}	#	no-value
+d11.L05	O2 X U L DOT B V S	oxulibvs	[e]xulibus	marked
+d11.L05	L	l	#	unread
+d11.L06	Q U	qu	qu[i]	marked
+d11.L06	N	n	[no]n	marked
+d11.L07	O1 M I1 F E1 N T U R	omifentur	omi[tt]entur	marked
+d11.L07	OD	{OD}	#	no-value
+d11.L08	F I1 E1 R O2 T	fierot	fier[e]t	marked
+d11.L08	QD	{QD}	#	no-value
+d11.L08	L	l	l[i]	marked
+d11.L09	H E1 Q C O2 L E1	heqcole	he[r]cole	marked
+d11.L10	DOT	i	i[n]	marked
+d11.L12	Q	q	#	unread
+slip.L1	SS M I1 R L E1	ssmirle	#######	unread
+slip.L1	C1	{C1}	##	no-value
+slip.L1	I2 R A1 N E3 M A2 R A1	iranemara	#########	unread
+slip.L2	T E2	te	##	unread
+slip.L2	RX	{RX}	#	no-value
+slip.L2	B E2 R E3	bere	####	unread

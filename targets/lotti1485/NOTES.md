@@ -1,0 +1,72 @@
+# lotti1485: Luigi Lotti, Rome, to Lorenzo de' Medici, 31 July 1485 (catalogue 2558)
+
+Status: read in part. Letter (MAP LII no. 11, 12 lines) and the slip filed with it ("12 bis", 4 lines). Key replay: 143 words of the reading in the cipher passages, 127 as the key gives them (88.8 %), 10 with marked letters, 6 unread; 8 open code signs not counted.
+
+## What it is
+
+Archivio di Stato di Firenze, Mediceo avanti il Principato, filza LII, no. 11: a letter from Rome dated "Die ultimo Julii 1485", signed "Loisius", with clear phrases between runs of sign cipher, and a small slip filed after it (numbered 12 bis) that begins "obsignatis litteris" (written after the letter was sealed). The sender is Luigi di Andrea Lotti, once Lorenzo's private secretary, then his informant at the Medici bank in Rome (Morandini, Inventario III p. 11; PR #1576 by Andrew Beling; research/sweep_2026-11-13_b169_backfill/LOTTI_1485.md).
+
+What it says: "the usual friend" in Rome warns Lorenzo to guard the passes of Romagna; someone must pass "not with [X] and [Y]"; the exiles have been told that they will be let in before "their feast", peaceably; a fleet attack is feared around Livorno, Elba and Porto Ercole; through the friend one can learn from "that greater one" who knows everything, who says he was "cheated by us" ("et a dir vero lui ha ragione"). The slip adds that news has come, that it must be provided for very quickly, and to take the best care of Pisa as well.
+
+Context, not used in the reading: July 1485 is the Barons' War (Innocent VIII against Ferrante of Naples, with Florence and Milan on Naples' side). Who the exiles, the duke and "quello magiore" are is not settled here; a Sienese reading (exiles of Siena, Porto Ercole a Sienese port, the Assumption feast of 15 August) is one hypothesis and needs a source.
+
+## The system and the key
+
+A sign substitution of invented signs, with two or three signs for some letters (a: ⊥ ÷ =; e: % T and q with a plain tail; i: n-shape, ·|·, dots over a bar; o: 3 and q with a crossed tail), double-letter signs (∞ ss, φ ll, ∃ bb), a sign for et, and single signs for persons (code). No word division; the writer leaves gaps between runs of cipher and clear text.
+
+The key comes from the sister letter no. 13 (22 August 1485), which carries a contemporary decipherment written under its cipher lines. The Gemini agent built the table from those glosses; Claude checked it against no. 11 and the slip and added four signs found here: ∃ = bb (debbe, gabbato; the no. 13 gloss gives "debbe" over the same sign), □ = r (celerime, torre), a line with two dots below = v (trovato, nuove), and the difference between the plain-tail q (e) and the crossed-tail q (o).
+
+At 1272 px the signs r (ξ) and q (5) look alike. Where the image shows 5 and the word needs r (passare l.3, Hercole l.9), the transcription keeps Q and the reading marks [r].
+
+control.py: with the key, 495 of 622 cipher letters fall in Italian or Latin words of 4+ letters (repository lexicons); 2000 keys with the same values shuffled among the signs: mean 148, maximum 290, none as high.
+
+## Human image check
+
+William L. L. Williams V answered 34 questions on enlarged crops in four rounds on 18 Dec 2026 (sign counts, shapes, plain or crossed tails, joined or separate strokes). He had seen the draft readings, so this is an image check, not an independent transcription. One question (doc. 13, "Card"/"Ascanio") named the words looked for and counts as confirmation only. His answers changed the reading in eight places: v sign (trovato), decto (l.5 end), Elba (l.9), the l.3 sign SA (not f), the l.4 sign OO (one sign), nuove (slip), essere (slip), and the withdrawal of a supposed link between C1 and a sign on no. 13.
+
+## Transcription doubts
+
+- d11 l.1, sign in "tro?ato" - read: V (line with two dots below); checked: image, decode, transcription; W. Williams: two dots below a straight line, not above.
+- d11 l.3, "passa?e" - read: Q (5-shape), reading [r]; checked: image, decode, transcription; 5 and ξ alike at this size; kept as seen, marked.
+- d11 l.3, sign after "debbe p" - read: SA, no value; checked: image, decode, transcription; W. Williams: two crossbars, no hook, clearly different from the f of festum (l.6).
+- d11 l.4, first group - read: SS A2 A3 OO; checked: image, decode, transcription; W. Williams: the circle with a dash each side is one sign; he counted 5 signs before the slash where this transcription has 4.
+- d11 l.5, "?xulibus" - read: O2 X U L DOT B V S L; checked: image, decode, transcription; the first q's tail and the dotted sign before s not checked by a second reader; reading [e]xulibus marked, final L unread.
+- d11 l.5 end - read: S A3 R A2 L O1 R O2 D E3 C T O2 (sara loro decto); checked: image, decode, transcription; W. Williams copied signs 7-11 (dash-right circle, plain q, 4, circle with a cross, crossed q).
+- d11 l.6 "qun" - read: Q U N; checked: image, decode, transcription; reading "qu[i] [no]n" supplies letters (marked).
+- d11 l.7 "intromi?entur" - read: F; checked: image, decode, transcription; reading [tt] marked; not compared with the f of festum by a second reader.
+- d11 l.7, sign after "poco d" - read: OD (3 with dots), no value; checked: image, decode, transcription.
+- d11 l.8, sign after "li" - read: QD, no value; checked: image, decode, transcription; W. Williams: plain q with a dash joined on the right, not a crossed q.
+- d11 l.8 "fierot" - read: R O2; checked: image, decode, transcription; reading fier[e]t marked.
+- d11 l.9, after "Livorno" - read: L E3 L B A1 (l'Elba); checked: image, decode, transcription; W. Williams: dashes joined to the circles, plus sign separate, first q crossed and second plain.
+- d11 l.12, first sign - read: Q; checked: image, decode, transcription; 5 or ξ undecided at this size (W. Williams could not tell); unread in the reading.
+- slip l.1, "essere venute nuove" - read: E3 ... E3 ... O2 V E1; checked: image, decode, transcription; W. Williams: both q-shapes in essere/venute plain, the q in nuove crossed, then the line with dots below.
+- slip l.1, after "nuove" - read: SS M I1 R L E1 C1 C2 I2 R A1 N E3 M A2 R A1; checked: image, decode, transcription; W. Williams: the group is cipher signs, not the clear word "come"; unread.
+- slip l.2, sign in "fa?iate" - read: RX (R with a tail), no value; checked: image, decode, transcription; W. Williams: one sign; facciate would need cc (not supplied).
+- slip l.2, plain and crossed q in "ideo", "celerime", "providendum" - read: O2, E3, E3; checked: image, decode, transcription; tails not checked one by one by a second reader.
+- slip l.3 clear words after "non vi scordi" - read: not transcribed; checked: image, decode, transcription; clear text, so the decode does not apply; W. Williams confirms "non vi scordi"; the next words are not legible at this size.
+
+## Remaining gaps
+
+- C1 and C2 (two code signs, letter l.3 and slip l.1) - blocker: no-key-material; single signs for persons; no gloss on no. 13 covers them; the Medici key lists for 1485 were not found.
+- Signs SA, OO, OD, QD, RX (one occurrence each) - blocker: too-short; one occurrence each and no gloss.
+- d11 l.11 end and l.12 first sign; slip l.1 after "nuove"; slip l.2 "te" and "bere" - blocker: illegible; not resolved at 1272 px, the largest image served; a sharper image of the leaves would settle them.
+- The sense of l.4-5 ("nomen ducis transit-ri ignorat") - blocker: open-codes; the letters are read but the sentence depends on the unread signs around it.
+- The clear words on slip l.3 - blocker: illegible; small hand at 1272 px.
+
+## Escalation
+
+- [x] siblings: no. 13 (22 Aug 1485) gives the key through its contemporary gloss; no. 12 (3 Aug 1485) not yet examined for cipher.
+- [x] clear-pages: the clear phrases of no. 11 frame every cipher run and agree with the reading.
+- [x] known-keys: the no. 13 gloss table; the Siena no. 11 family (targets/siena11, mediceo1483) has different signs.
+- [x] print: Morandini III p. 11 (sender); Arrighi, DBI (cited, not opened); no edition of the letter found (PRIOR_ART.md).
+- [x] key-rebuild: four signs added from no. 11 and the slip (bb, r, v, plain/crossed q).
+- [x] retry: four rounds of image checks on the doubtful signs; the rest needs a sharper image.
+
+## Checks
+
+- `python3 targets/lotti1485/decode.py` (writes decryption.txt); `python3 docs/_replay.py lotti1485 --check`
+- `python3 targets/lotti1485/control.py` (about 2 s)
+
+## Who
+
+William L. L. Williams V (williamsv) directed the work and checked the images. The Gemini agent (Google) built the key from the no. 13 gloss and made a first decryption. Anthropic Claude Opus 5.5 transcribed no. 11 and the slip by shape, added four signs, read and translated, ran the control and wrote this folder. Sender: Andrew Beling (PR #1576).
