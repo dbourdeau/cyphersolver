@@ -1,6 +1,8 @@
 # Catalogue 2558: Luigi Lotti to Lorenzo de' Medici, Rome, 31 July 1485 — translation
 
-Same holes as reading.md: [..] = unread; [X] and [Y] = the two code signs C1 and C2 (persons, no value); words in [ ] are supplied.
+Same holes as reading.md. Lotti's clear repeat (no. 12, parallel_no12.md) identifies the exiles as those of Siena and their feast as the August feast of Siena.
+
+Holes: [..] = unread; [X] and [Y] = the two code signs C1 and C2 (persons, no value); words in [ ] are supplied.
 
 ## Letter (MAP LII, no. 11)
 

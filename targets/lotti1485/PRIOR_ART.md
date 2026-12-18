@@ -8,4 +8,5 @@ No earlier reading of the cipher of no. 11 or of the slip was found. The key com
 | cyphersolver.com/solve/2558.html | read | "Not yet attempted by the project"; doc. 13 (22 Aug 1485) has its decipherment written under the cipher lines; doc. 11 has none. DECODE search for 'Loisius' and 'Mediceo avanti': 0 results. |
 | Vanna Arrighi, "Lotti, Luigi", *Dizionario Biografico degli Italiani* 66 (2006) | cited by LOTTI_1485.md, not opened here | Cites LII no. 11; gives no transcription of the cipher. |
 | GitHub PRs and issues, dbourdeau/cyphersolver, for 2558, Loisius, "MAP LII" | 18 Dec 2026 | Only PR #1576 (sender). No target folder for 2558 on main. |
+| ASF MAP LII no. 12 (Lotti, 3 Aug 1485) | image at 1272 px | The writer's own clear repeat of no. 11 (parallel_no12.md). Not a decipherment by another hand; not published. |
 | `targets/` on main for MAP LII, Loisius, Lotti | git grep | Nothing (pandolfini1482 is MAP XXXVIII 418 and LIII 13, another writer). |

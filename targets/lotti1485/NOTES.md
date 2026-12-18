@@ -1,6 +1,6 @@
 # lotti1485: Luigi Lotti, Rome, to Lorenzo de' Medici, 31 July 1485 (catalogue 2558)
 
-Status: read in part. Letter (MAP LII no. 11, 12 lines) and the slip filed with it ("12 bis", 4 lines). Key replay: 143 words of the reading in the cipher passages, 127 as the key gives them (88.8 %), 10 with marked letters, 6 unread; 8 open code signs not counted.
+Status: read in part; confirmed by the writer's clear repeat (no. 12). Letter (MAP LII no. 11, 12 lines) and the slip filed with it ("12 bis", 4 lines). Key replay: 143 words of the reading in the cipher passages, 127 as the key gives them (88.8 %), 10 with marked letters, 6 unread; 8 open code signs not counted.
 
 ## What it is
 
@@ -8,7 +8,7 @@ Archivio di Stato di Firenze, Mediceo avanti il Principato, filza LII, no. 11: a
 
 What it says: "the usual friend" in Rome warns Lorenzo to guard the passes of Romagna; someone must pass "not with [X] and [Y]"; the exiles have been told that they will be let in before "their feast", peaceably; a fleet attack is feared around Livorno, Elba and Porto Ercole; through the friend one can learn from "that greater one" who knows everything, who says he was "cheated by us" ("et a dir vero lui ha ragione"). The slip adds that news has come, that it must be provided for very quickly, and to take the best care of Pisa as well.
 
-Context, not used in the reading: July 1485 is the Barons' War (Innocent VIII against Ferrante of Naples, with Florence and Milan on Naples' side). Who the exiles, the duke and "quello magiore" are is not settled here; a Sienese reading (exiles of Siena, Porto Ercole a Sienese port, the Assumption feast of 15 August) is one hypothesis and needs a source.
+Context: July 1485 is the Barons' War (Innocent VIII against Ferrante of Naples, with Florence and Milan on Naples' side). Lotti's clear repeat of this letter (no. 12, below) shows that the exiles are those of Siena and that "their feast" is the August feast of Siena. Who the duke and "quello magiore" are is not settled here.
 
 ## The system and the key
 
@@ -19,6 +19,10 @@ The key comes from the sister letter no. 13 (22 August 1485), which carries a co
 At 1272 px the signs r (ξ) and q (5) look alike. Where the image shows 5 and the word needs r (passare l.3, Hercole l.9), the transcription keeps Q and the reading marks [r].
 
 control.py: with the key, 495 of 622 cipher letters fall in Italian or Latin words of 4+ letters (repository lexicons); 2000 keys with the same values shuffled among the signs: mean 148, maximum 290, none as high.
+
+## The writer's clear repeat (no. 12)
+
+The next letter in the filza, no. 12 (Rome, 3 August 1485), is Lotti's own clear repeat of this cipher letter: "... scripsi ad V. M.tia per la via delle poste, in cifra; voglo replicare ...". It was found after this folder was first submitted; the cipher had been read without it. Its passages agree with the reading in nine places (parallel_no12.md): the Romagna passes, the leader of the passage whose name is not known, "a quo omnia intelligit", the little tumult, Livorno and Porto Ercole, the guard at Pisa, and the poor man who would have come. It adds Siena and "la festa d'agosto", the Meloria, and probably that the fleet is the Genoese. It gives no values for the code signs, so the holes stay. Only the passages read with confidence are used; a full transcription of no. 12 is a gap below.
 
 ## Human image check
 
@@ -55,7 +59,7 @@ William L. L. Williams V answered 34 questions on enlarged crops in four rounds 
 
 ## Escalation
 
-- [x] siblings: no. 13 (22 Aug 1485) gives the key through its contemporary gloss; no. 12 (3 Aug 1485) not yet examined for cipher.
+- [x] siblings: no. 13 (22 Aug 1485) gives the key through its contemporary gloss; no. 12 (3 Aug 1485) is the writer's clear repeat of this letter (parallel_no12.md).
 - [x] clear-pages: the clear phrases of no. 11 frame every cipher run and agree with the reading.
 - [x] known-keys: the no. 13 gloss table; the Siena no. 11 family (targets/siena11, mediceo1483) has different signs.
 - [x] print: Morandini III p. 11 (sender); Arrighi, DBI (cited, not opened); no edition of the letter found (PRIOR_ART.md).
