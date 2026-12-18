@@ -328,3 +328,12 @@ xargs -n1 git update-ref -d`). Add any new lesson to the list below and to the `
 - A write-up agent's ledger anchors go stale when several agents anchor on the same last SOLVED_CATALOGUE row: have them use number NEXT and let one applier append rows in order.
 - Frozen folders (a hashed NOTES.md): put a contributor's new notes in a separate file (`NOTES_<issue>.md`), never in the hashed file.
 - Before calling a contributor thread stale, check that its last comment before ours does not already answer our question (round 12: #1650 had answered at 02:22, ours was at 16:08).
+- `_check_catalogue.py --claim` (and any `save()`) rewrites catalogue.json's mixed line endings into a 70,000-line diff: insert the `reserved` block as text, keeping each line's own ending, and check `git diff --stat` is a few lines.
+- A lander started with `( ... &)` inside a Bash call dies with the call; start it with `run_in_background` instead.
+- Write-up agents sometimes emit ledger ops the applier does not know (`set_part_field`): convert them to plain old/new text edits on the JSON-escaped string, rather than editing the applier mid-round.
+- One contributor filing many issues at once (round 14: 15 from orjanlax345): before reproducing, check ww1ciphers.com and DECODE for the contributor's own published decipherments. Most were "read from existing decipherment" with `counted` false, a catalogue status edit, not a target.
+- The read bar is per document. A target at 96% overall with one document under 95% stays "read in part"; the checker refuses "read", so do not decide "read" from the overall share.
+- Write-up agents invent ledger ops (`catalogue_row`, `set_part_field`); the applier takes a SOLVED_CATALOGUE NEXT row as a plain edit with `old: ""`.
+- The site build writes CRLF into generated files that main keeps as LF (`_dates.json`, `contributors.html`, `findings.html`, `keys.html`, people pages): a 17,000-line `_dates.json` diff is that. Before committing, compare each file's line endings with HEAD and restore them.
+- SOLVED_RANKING rows must carry the SOLVED_CATALOGUE row's sender text exactly, place names included ("Giuseppe Mazzini (London) → ..."); write-up agents drop them every time.
+- A short letter (under 40 words, at most 2 holes) falls under the README short-text floor: check it before accepting an agent's "read in part".
