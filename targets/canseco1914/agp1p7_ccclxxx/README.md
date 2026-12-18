@@ -12,25 +12,31 @@
 2. **Clave uno circular (`10..255`)** — [`clave_uno_circular_key.tsv`](clave_uno_circular_key.tsv)
    - Explicitly named *"Clave uno circular"* in `1.74`. Used Oct–Nov 1914 between regional *Jefes Políticos* / agents (`1.48` Cuicatlán, `1.74` Silacayoapam, `1.71` San Carlos) and the Governor in Oaxaca.
 
-## Verification
+## Verification & Reproducibility
 
-Run from this directory:
+From the repository root, run this one-line command to mechanically replay and regenerate all `texts/*_decryption.txt` files directly from `texts/*_transcription.txt`, [`oaxaca_syllabary_key.tsv`](oaxaca_syllabary_key.tsv), and [`clave_uno_circular_key.tsv`](clave_uno_circular_key.tsv):
 
 ```bash
-python scripts/verify_ccclxxx.py
+python targets/canseco1914/agp1p7_ccclxxx/scripts/verify_ccclxxx.py
 ```
 
-| Item | Date (1914) | System | Decoded / Total | Coverage |
-|---|---|---|---:|---:|
-| `CCCLXXX.1.30` | Oct 2 | Oaxaca Governor Syllabary | 354 / 354 | 100.00% |
-| `CCCLXXX.1.31` | Oct 2 | Oaxaca Governor Syllabary | 249 / 249 | 100.00% |
-| `CCCLXXX.1.32` | Oct 2 | Oaxaca Governor Syllabary | 123 / 123 | 100.00% |
-| `CCCLXXX.1.39` | Oct 3 | Oaxaca Governor Syllabary | 44 / 44 | 100.00% |
-| `CCCLXXX.1.48` | Oct 14 | Clave uno circular | 63 / 63 | 100.00% |
-| `CCCLXXX.1.71` | Nov 25 | Clave uno circular | 37 / 37 | 100.00% |
-| `CCCLXXX.1.74` | Oct 25 | Clave uno circular | 24 / 24 | 100.00% |
-| `CCCLXXX.1.77` | Sep 19 | Plaintext (acknowledgment) | N/A | Plaintext |
-| **Total** | | | **894 / 894** | **100.00%** |
+## Evidence Basis per Document
+
+- **Contemporary interlinear pencil glosses only** (4 telegrams): `CCCLXXX.1.30`, `CCCLXXX.1.31`, `CCCLXXX.1.32`, `CCCLXXX.1.74`.
+- **Contemporary interlinear pencil glosses + full contemporary clear transcription** (3 telegrams): `CCCLXXX.1.39` (p. 2), `CCCLXXX.1.48` (p. 2), `CCCLXXX.1.71` (bottom of p. 1).
+- **Plaintext** (1 telegram): `CCCLXXX.1.77`.
+
+| Item | Date (1914) | System | Period Evidence Basis | Decoded / Total | Coverage |
+|---|---|---|---|---:|---:|
+| `CCCLXXX.1.30` | Oct 2 | Oaxaca Governor Syllabary | Interlinear pencil glosses | 354 / 354 | 100.00% |
+| `CCCLXXX.1.31` | Oct 2 | Oaxaca Governor Syllabary | Interlinear pencil glosses | 249 / 249 | 100.00% |
+| `CCCLXXX.1.32` | Oct 2 | Oaxaca Governor Syllabary | Interlinear pencil glosses | 123 / 123 | 100.00% |
+| `CCCLXXX.1.39` | Oct 3 | Oaxaca Governor Syllabary | Pencil glosses + full clear copy (p. 2) | 44 / 44 | 100.00% |
+| `CCCLXXX.1.48` | Oct 14 | Clave uno circular | Pencil glosses + full clear copy (p. 2) | 63 / 63 | 100.00% |
+| `CCCLXXX.1.71` | Nov 25 | Clave uno circular | Pencil glosses + full clear copy (p. 1) | 37 / 37 | 100.00% |
+| `CCCLXXX.1.74` | Oct 25 | Clave uno circular | Interlinear pencil glosses | 24 / 24 | 100.00% |
+| `CCCLXXX.1.77` | Sep 19 | Plaintext (acknowledgment) | Plaintext | N/A | Plaintext |
+| **Total** | | | **4 gloss-only; 3 gloss + clear copy; 1 plaintext** | **894 / 894** | **100.00%** |
 
 ## Period Typos & Cross-Document Notes
 
