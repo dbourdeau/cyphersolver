@@ -1,6 +1,6 @@
 # deboli1786: Deboli to King Stanisław August, St Petersburg, 12 Sep 1786, first page in table 3865 (AGAD Zbiór Popielów 2)
 
-Status: read in part (Brice Dudout, 10 Nov 2026; partial reading explained: 219 groups, 163 certain, 33 probable, 17 restored, 6 unresolved; 196/219 = 89.5% read by sense without the restored groups, under the 95% rule; key K3 partial by our protocol, 0.645 on a held-out page against at most 0.020 for 200 shuffled keys).
+Status: read in part (Brice Dudout, 10 Nov 2026; partial reading explained: 219 groups, 169 certain, 37 probable, 8 restored, 5 unresolved; 206/219 = 94.1% read by sense without the restored groups, under the 95% rule (196/219 = 89.5% before the K3 addendum of 18 Dec 2026); key K3 partial by our protocol, 0.645 on a held-out page against at most 0.020 for 200 shuffled keys).
 
 Contributed by Brice Dudout (L'Europe chiffrée), with Claude Opus 5.5 agents. Catalogue entry **415** (Deboli 1786, AGAD Zbiór
 Popielów sygn. 2). Related: `targets/deboli1787` (our #293, the pieces of 1787 in the older code ZbPop 444), `targets/deboli1788`
@@ -44,13 +44,25 @@ anything read only by sense is **probable**; groups without a K3 value, or whose
 and not counted. 219 groups: 163 certain, 33 probable, 17 restored, 6 unresolved. New values suggested by the clear (not added
 to K3): 1647 ViceChancelier, 2255 so, 3551a uniformité, 429 conçue, 631 dimanche, 3778 y (a null in K3).
 
+Update of 18 Dec 2026 (Brice Dudout with Claude Opus 5.5 agents, issue #2513, PR #2674). The 17 restored and 6 unresolved groups
+were checked against the 18 other cipher/clear pairs of table 3865 (`evidence/pairs_3865.tsv`; Z2-146 and its clear excluded),
+aligned with K3 by the aligner that learnt it. A value is taken only where other pieces attest it. Ten groups move into the count,
+with their values in `key/key3865_K3_addendum_2026-12-18.tsv` and every occurrence in `evidence/k3_addendum_occurrences.txt`:
+1647 ViceChancelier (x2; 51 of 75 exact in 15 pieces), 3778 y (x2; a null in K3; the next span starts with "i" in 45 of 54),
+682 egard (2/8), 1411 à la (4/18) certain; 631 dimanche (both spans end in "dimanche", none exact), 429 conçue (1/5), 2174 remis
+(1/9), 3527 très (2/6) probable. 219 groups: 169 certain, 37 probable, 8 restored, 5 unresolved = 206/219 = 94.1%. K3 is not
+modified and not re-measured; this is a review of the reading, not a validation. The clears are not republished, so the counts
+can be recounted from the extract but the alignment cannot be rerun from the repository. Three groups may be digit misreadings
+(974/774, 1059/1039, 2084/2064); a blind sheet was answered by the contributor alone, so they stay uncounted (209/219 would need
+a second reader).
+
 Content: Deboli has handed Vice-Chancellor Ostermann his written observations on Prince Czartoryski's memorandum (the
 Branicki-Czartoryski affair) and sends them to the King, with a passage added for Ambassador Stackelberg, whose agreement is
 the condition for success in St Petersburg; Sedler presented the memorandum only on the Sunday.
 
 ## Remaining gaps
 
-- 6 unresolved groups (774, 3527, 77x, 1039, 2036a, 279) and 17 restored - blocker: open-codes; values to learn on more pairs
+- 5 unresolved groups (774, 77x, 1039, 2036a, 279) and 8 restored (1602, 1165, 2255, 3551a, 1162, 1593b, 106, 2064) - blocker: open-codes; no usable attestation in the 18 other pairs; three possible digit misreadings (974, 1059, 2084) need a second reader of the scan
 - K3 not validated (0.645 against 0.85) - blocker: open-codes; truncated values cap the measure; a K4 would need new pairs and a new held-out piece
 - the rest of the despatch (scan 147) and the other 3865 pieces of ZbPop 2 and 3 - blocker: open-codes; K3 is partial, and unread pieces are kept unopened as held-out material for the next key
 

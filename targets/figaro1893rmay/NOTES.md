@@ -25,7 +25,7 @@ Five numbered notices in the personal column of *Le Figaro* are written in F.-J.
 1. **The repeated address.** On 12 May (form 4) R. opens `7796 0845 0422`. On 14 May (form 1) he opens `7976 8405 4202`. Under the two forms these are the same three codes, *Mai | de mon | cœur*.
 2. **The headings.** The method numbers printed in 6002–6004 are Sittler's own numbering of his example forms.
 3. **Spelled words.** Runs printed without separators decode to syllable and letter rows that spell words: *De+A+R+Est* DEAREST, *Fri+En+D* FRIEND, *Ga+Ve* GAVE, *Mu+Ch* MUCH, *Ple+A+Sur*+e PLEASURE (6004), *O+L+D* OLD, *Pa+L* PAL (6003), *Ki+S+S* KISS (6002).
-4. **The offset control.** An OCR pass over all 100 tables flags 170 of 9,985 rows as *(syll.)* or *(lettre)*. Of the 23 groups printed in runs, 18 land on flagged rows with the first table numbered 26. OCR missed *Fri*, and *Est, En, A* and *Sur* are ordinary words used as syllables. Across the other 99 numberings the mean is 0.37 and the maximum 5.
+4. **The offset control.** An OCR pass over all 100 tables flags 170 of 9,985 rows as *(syll.)* or *(lettre)*. Of the 23 groups in the spelled runs of 6003 and 6004 (the three groups of *KISS* in 6002 were left out of the count), 18 land on flagged rows with the first table numbered 26. OCR missed *Fri*, and *Est, En, A* and *Sur* are ordinary words used as syllables. Across the other 99 numberings the mean is 0.37 and the maximum 5.
 5. **Clear endings agree with the entries.** *m'*+*écrire*, *m'*+*embrasser*, *paraître*+*ont* (*paraîtront*), *son*+T (*sont*), *penser*+z (*pensez*).
 
 ## The reading

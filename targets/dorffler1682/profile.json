@@ -472,6 +472,42 @@
       }
     },
     {
+      "id": "1689-01-14-p418",
+      "read": "read in part",
+      "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/102 (R0003596), image 418 right (foot, 5 lines) and image 419 left (top, 3 lines): the cipher passage of the despatch of Warsaw, 14 January 1689 (date and signature on image 419 right); catalogue 1773",
+      "date": "1689-01-14",
+      "year": 1689,
+      "country": "Poland",
+      "route": "Simon Dörffler (Swedish resident, Warsaw) -> Charles XI",
+      "places": {
+        "from": "Warsaw",
+        "to": "Stockholm"
+      },
+      "language": "German",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "A contemporary Stockholm chancery interlinear decipherment stands above the cipher lines. The contributor consulted it; not transcribed as a text here.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 134,
+        "distinct": 73,
+        "unit": "code groups",
+        "measured": true,
+        "file": "p418/transcription_1689-01-14.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF images R0003596_00418 (3896x2696) and R0003596_00419 (3898x2710)",
+        "image_quality": "good",
+        "notes": "8 physical lines (R00-R04 on 418 right, L01-L03 on 419 left), 134 code groups, two clipped at the binding (10~, 9~). Transcribed by Jakub Frąckiewicz with OpenAI Codex, the gloss known; two groups corrected on the scan in the round 16 review (L02 g2 77, L03 g4 151, as in Mike German's one-pass p5_lines.jsonl). No person checked the scans."
+      }
+    },
+    {
       "id": "1689-05-20-p510",
       "read": "read",
       "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/102 (R0003596), image 510 right (cipher, 10 lines): the cipher passage of the despatch of Warsaw, 20 May 1689 (clear continuation and dated signature on image 511); catalogue 1773",
@@ -875,6 +911,12 @@
       "kind": "verification",
       "what": "Merge (the maintainer's decision, one key, one folder): targets/dorffler1689 (17 May 1689, 22 July 1689 p540/, 14 Feb 1690 v103p17/) merged into targets/dorffler1682. key.tsv and key_corrections.tsv were byte for byte the same in both folders and are kept once; the two top-level decode.py were combined into one (the 1689 copy's handling of gutter-clipped ~ groups is a superset and the 1682 transcription has none) and re-run: both stored decryptions reproduced byte for byte; the five subfolder decode.py and work/verify.py re-run after the move and pass. Counts rechecked: 1,983 groups (213 distinct) over the seven transcriptions (docs/_check_profile.py --measure on the transcriptions with the {} bridges removed and split on the dots); 696 cipher words, 33 holes, 663 read (0.953), the rows as measured in each review, rechecked from work/words.txt and the two reading files.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "reading",
+      "what": "Issue #2692 (Jakub Frąckiewicz, with OpenAI Codex; the key and the interlinear gloss known): a numeric transcription and reading of the cipher passage of 14 January 1689, images 418 right and 419 left (19/102), not among the passages read here. Round 16 review: the issue's groups decoded with key.tsv + key_corrections.tsv reproduce its raw output; the full-size IIIF images show 77 (de) at L02 g2 and 151 (auss) at L03 g4 where the issue had 47 and 157 and proposed them as repairs, so leydet and auss stand as written; 10~ and 9~ are clipped at the binding; 131 (ta) for 231 (ein) in s[ein]em is a one-digit slip. Filed as p418/ (decode.py reproduces the decryption): 134 groups (73 distinct), 38 cipher words, 35 read (0.921), read in part. Mike German's one-pass transcription in research/dudout_dorffler1773/german2026 already held these digits and the gloss.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -1007,6 +1049,14 @@
         "note": "transcription of image 416 right (7 January 1689), decipherment with the original key, German reading and English translation (PR #2412, files in p416/); worked with Gemini 4 Neon (Medium), no person checked the scans",
         "date": "2026-12-15",
         "source": "https://github.com/dbourdeau/cyphersolver/pull/2412",
+        "published": false
+      },
+      {
+        "who": "kubafracek",
+        "role": "solution",
+        "note": "numeric transcription of the cipher passage of 14 January 1689 (images 418 right and 419 left), decipherment with the original key, German reading and English sense (issue #2692; files in p418/, built from the issue in the round 16 review, with L02 g2 77 and L03 g4 151 corrected on the scan); worked with OpenAI Codex, the interlinear gloss known; no person checked the scans",
+        "date": "2026-12-18",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2692",
         "published": false
       },
       {
@@ -1307,6 +1357,29 @@
         }
       },
       {
+        "doc": "1689-01-14-p418",
+        "label": "14 January 1689, cipher on images 418 right and 419 left (8 lines)",
+        "transcription": "p418/transcription_1689-01-14.txt",
+        "decryption": "p418/decryption_1689-01-14.txt",
+        "reading": "p418/reading_1689-01-14.md",
+        "translation": "p418/translation_1689-01-14.md",
+        "language": "de",
+        "state": "read in part",
+        "summary": "Brandenburg and the Palatine affair: the Brandenburg ministers' moves seem suspicious, and the Elector still tolerates the French minister Gravel at his court while he does not recall his envoy Spanheim from France.",
+        "read_share": 0.921,
+        "cipher_words": 38,
+        "holes": 3,
+        "note": "38 cipher words (clear bridges excluded): 34 literal, 1 one-digit slip inside a multi-group word (L01 131 for 231 in s[ein]em, counted as read), 3 holes (the opening 35.8.18.2.3, unread; [le]ydet and Span[he]im, groups clipped at the binding): 35 of 38 (0.921). Transcribed and read by Jakub Frąckiewicz with OpenAI Codex (issue #2692), the gloss known; two groups corrected on the scan in the round 16 review; no person checked the scans.",
+        "reading_review": {
+          "grade": "A",
+          "by": "Round 16 issue review of #2692 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-18",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Read the German as sentences against decode.py's output, the key and the scans: it construes (... hiesigen Churbrandenburgschen Ministri Demarches in der Pfaltzgraflichen Sache was verdachtig vor und will in sonderheit dieses ihm nicht gefallen, dass der Churfürst den frantzösischen Minister Grauelle noch an s[ein]em Hofe [le]ydet und hingegen seinen Abgesandten den Span[he]im nicht auss Franckreich revocirt). Holes at the opening and at the binding only. Not a person's check."
+        }
+      },
+      {
         "doc": "1689-05-20-p510",
         "label": "20 May 1689, cipher on image 510 right (10 lines)",
         "transcription": "p510/transcription_1689-05-20.txt",
@@ -1413,6 +1486,11 @@
         "item": "[p416] one word where Dörffler wrote clear 'sprochen', struck it out and omitted its groups (ver[sprochen]e, R05)",
         "blocker": "no-key-material",
         "detail": "the ink has 209 (ver), the struck clear syllable and then 18 (e); the missing groups are supplied from sense"
+      },
+      {
+        "item": "[p418] two groups clipped at the binding (10~ in [le]ydet, 9~ in Span[he]im) and the opening 35.8.18.2.3 before hiesigen",
+        "blocker": "needs-physical-access",
+        "detail": "the digits run into the fold of images 418-419 (the gloss has leydet and Spanheim); the division of the opening digits is doubtful and gives no word"
       }
     ]
   }

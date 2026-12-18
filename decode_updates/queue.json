@@ -1,6 +1,28 @@
 {
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE.",
  "targets": {
+  "pavia1548": {
+   "writeup": "https://cyphersolver.com/pavia1548.html",
+   "hold": "HOLD: contributed table and readings (Craig Vander Galien, PR #2087); not cleared with him for DECODE. Do not send them until he agrees.",
+   "records": {
+    "R6053": {
+     "decode_status": "unknown (key record)",
+     "proposed": "(no change)",
+     "note": "18 Dec 2026: ASFi_SIVol3_58 (1548-1550) is very probably the key of Giovanni Girolamo de' Rossi, bishop of Pavia, to Cosimo I: the pencil note 'Cifra n. 58' on ASF MdP 399 c. 643r matches its number (first digit overwritten, 3 not excluded), and the 200 x 266 preview shows an alphabet above figures and a nomenclator, consistent with the table rebuilt from MdP 424 cc. 135-136 (targets/pavia1548/key.tsv). No value was compared. The cipher pieces are MdP 391 c. 287r, 393 c. 263r, 399 cc. 643r-644r, 424 c. 136r-v, 426 cc. 160r-v, 502r, 505r-v; six have the chancery's decipherment filed beside them.",
+     "reading": null,
+     "sent": false,
+     "reading_not_needed": true
+    },
+    "R6054": {
+     "decode_status": "unknown (key record)",
+     "proposed": "(no change)",
+     "note": "18 Dec 2026: ASFi_SIVol3_59 (1548-1554) may be related to the bishop of Pavia's correspondence key (see R6053); seen only as a 200 x 266 preview, no value compared.",
+     "reading": null,
+     "sent": false,
+     "reading_not_needed": true
+    }
+   }
+  },
   "wellcome105": {
    "skip": "Not a DECODE record: Wellcome Collection MS.105 f. 101v (catalogue 3900, no decode_ids; PRIOR_ART.md found no DECODE record), so there is no record to correct. The transcription, key and reading are in targets/wellcome105 and docs/wellcome105.html. Hold: William L. L. Williams V has not yet agreed to DECODE use of the transcription and reading; nothing is sent until he does.",
    "writeup": "https://cyphersolver.com/wellcome105.html"
@@ -126,6 +148,18 @@
   },
   "riga1709": {
    "skip": "Not a DECODE record: Riksarkivet Livonica II, digital volume R0000913 (uncatalogued, no decode_ids); nothing to queue. Hold: Viktor Kvant (kvant) has not been asked about any DECODE use."
+  },
+  "fengyuxiang1931": {
+   "skip": "Not a DECODE record: Academia Historica, Chiang Kai-shek papers 002-080200-00050-030 (no decode_ids); a method report, not a cipher, nothing to queue. Hold: Andrew Beling has not been asked about DECODE use of his transcription."
+  },
+  "sanzi1938": {
+   "skip": "Not a DECODE record: Academia Historica, Chiang Kai-shek papers 002-080102-00083-004 (no decode_ids); a code proposal with a specimen table, not a cipher, nothing to queue. Hold: Andrew Beling has not been asked about DECODE use of his transcription."
+  },
+  "wangqinquan1933": {
+   "skip": "Not a DECODE record: Academia Historica, Chiang Kai-shek papers 002-080200-00357-004 (no decode_ids); a method proposal, not a cipher, nothing to queue. Hold: Andrew Beling has not been asked about DECODE use of his transcription."
+  },
+  "zhongxun1939": {
+   "skip": "Not a DECODE record: Academia Historica, Chen Cheng papers 008-011001-00018-020 (no decode_ids); a training text, not a cipher, nothing to queue. Hold: Andrew Beling has not been asked about DECODE use of his transcription."
   },
   "hussey1932": {
    "skip": "Not a DECODE record: Columbia RBML, Koo papers telegram R29 (catalogue 7141, no decode_ids); nothing to queue. Hold: prinz-ai has not been asked about any DECODE use."
@@ -8911,7 +8945,7 @@
     "R4122": {
      "decode_status": "N/A",
      "proposed": "N/A",
-     "note": "Key identified: headed 'Ciphera cum Dno Gustavo Horn, Dn. Johanne et Carolo Bannerio' (two copies). Homophonic alphabet, three values per letter (A 76 33 34, B 77 32 35 ... Z 99 10 57; Å Ä Ö 58-66), plus a sign nomenclator naming Wallenstein, Magdeburg, Rostock, Stettin, Kolberg, Wolgast, Anklam, Torquato Conti: the Pomeranian campaign, c. 1630-31, not '1600'. Transcription attached (value lists per letter).",
+     "note": "Key identified: headed 'Ciphera cum Dno Gustavo Horn, Dn. Johanne et Carolo Bannerio' (two copies). Homophonic alphabet, three values per letter (A 76 33 34, B 77 32 35 ... Z 99 10 57; Å Ä Ö 58-66), plus a sign nomenclator naming Wallenstein, Magdeburg, Rostock, Stettin, Kolberg, Wolgast, Anklam, Torquato Conti: the Pomeranian campaign, c. 1630-31, not '1600'. Transcription attached (value lists per letter). It is the key of Gustaf Horn's letters to Gustav II Adolf of 9 Oct and 8 Nov 1630 (Riksarkivet R0000795 images 78, 79, 122; images 78 and 122 glossed at the time; image 79 read with it, horn1630, and by Brice Dudout, issue #535).",
      "fields": {
       "sender": "Gustav Horn / Johan Banér / Carl Banér (key shared between them)",
       "start_year": "1630",
@@ -9977,18 +10011,19 @@
   "geertruidenberg": {
    "writeup": "https://cyphersolver.com/geertruidenberg.html",
    "key": {
-    "none": "no key found: R8766 (Torcy-Petkum 1709), R8767, DECODE R587, Tomokiyo's 1710 Desmarets table (11B) and the BnF fr. 6204 keys were tried and do not fit"
+    "file": "targets/geertruidenberg/key_torcy.tsv",
+    "lang": "FR",
+    "how": "285 values of a two-part numerical code (letters, syllables, words, names) rebuilt by prinz and GPT-6.3 Astra (prinz-ai, cyphersolver issue #2665) from the French minute of this letter (AE Correspondance politique Hollande 54CP/223 ff. 196r-198r, La Courneuve) and from the interlinear decipherments of the plenipotentiaries' 1710 dispatches in the same code (54CP/223-225); 273 values with a use outside the letter, 12 from the minute or context only. No key sheet of this code is known; R8766, R8767, R587, Tomokiyo 11B and the BnF fr. 6204 keys do not fit"
    },
-   "cite": "A. Legrelle, La diplomatie française et la succession d'Espagne, 1st ed., vol. 4, p. 546 and n. 2 (cites 'Torcy aux plénipotentiaires, 3 avril 1710', AE CP Hollande t. 223); S. Tomokiyo, Cryptiana, blencowe2.htm",
+   "cite": "French minute: AE Correspondance politique Hollande 54CP/223 ff. 196r-198r (La Courneuve public scans 203-205); key, reading and translation by prinz and GPT-6.3 Astra (prinz-ai), cyphersolver issue #2665 (18 Dec 2026). A. Legrelle, La diplomatie française et la succession d'Espagne, 1st ed., vol. 4, p. 546 and n. 2 (cites 'Torcy aux plénipotentiaires, 3 avril 1710', AE CP Hollande t. 223); S. Tomokiyo, Cryptiana, blencowe2.htm",
    "fields": {},
    "records": {
     "R8755": {
      "decode_status": "Non-decrypted",
-     "proposed": "Non-decrypted",
-     "note": "Not read. Torcy to the French plenipotentiaries at Geertruidenberg (maréchal d'Huxelles, abbé de Polignac), Versailles, 3 April 1710; intercepted, endorsed 'Mr Blencowe cannot decypher them'. The dorse date '3 April 1709' is a slip for 1710 (f. 38r is dated 1710; Legrelle iv 546 n. 2 cites the letter under 3 April 1710 with the French copy in AE CP Hollande t. 223, not digitised). The letter opens in clear on f. 38r-38v (Vanderdussen's plea for the R.P.R. ministers); the DOC transcription omits it ('...'), so a transcription of the clear text is attached. Notation in the DOC: '11^0' = 110, '31^6' = 316, '311^' = 311, '7*29' = 729 (confirmed by the repeat '288 729'); otherwise the DOC agrees with the images. 690 cipher groups (285 distinct, values 1-823), a two-part code of 800+ values; no key fits (R8766, R8767, R587, Tomokiyo 11B, BnF fr. 6204 keys). R8756 is a different code (queued under villars1710).",
-     "reading": null,
+     "proposed": "Partially decrypted",
+     "note": "Partially decrypted (18 Dec 2026; key and reading by prinz and GPT-6.3 Astra, cyphersolver issue #2665): the French minute of this letter is in AE Correspondance politique Hollande 54CP/223 ff. 196r-198r (La Courneuve, online), and the plenipotentiaries' 1710 dispatches in 54CP/223-225 use the same code with interlinear decipherments; 285 values rebuilt, 398 of 455 cipher words read, the rest supplied from the minute. Ten occurrences look miscopied in the manuscript (positions 148, 202, 348, 356, 371, 414, 525, 551, 578, 640; see the target's NOTES.md); the key keeps the recorded figures. Torcy to the French plenipotentiaries at Geertruidenberg (maréchal d'Huxelles, abbé de Polignac), Versailles, 3 April 1710; intercepted, endorsed 'Mr Blencowe cannot decypher them'. The dorse date '3 April 1709' is a slip for 1710 (f. 38r is dated 1710; Legrelle iv 546 n. 2 cites the letter under 3 April 1710 with the French copy in AE CP Hollande t. 223). The letter opens in clear on f. 38r-38v (Vanderdussen's plea for the R.P.R. ministers); the DOC transcription omits it ('...'), so a transcription of the clear text is attached. Notation in the DOC: '11^0' = 110, '31^6' = 316, '311^' = 311, '7*29' = 729 (confirmed by the repeat '288 729'); otherwise the DOC agrees with the images. 690 cipher groups (285 distinct, values 1-823). R8756 is a different code (queued under villars1710).",
+     "reading": "targets/geertruidenberg/reading_torcy.md",
      "sent": false,
-     "reading_not_needed": true,
      "fields": {
       "sender": "Jean-Baptiste Colbert, marquis de Torcy",
       "receiver": "the French plenipotentiaries at Geertruidenberg, the maréchal d'Huxelles and the abbé Melchior de Polignac",
@@ -10001,7 +10036,8 @@
       "targets/geertruidenberg/torcy_groups.txt"
      ]
     }
-   }
+   },
+   "hold": "HOLD: contributed key, reading and translation (prinz-ai, credited as 'prinz and GPT-6.3 Astra', issue #2665); not cleared with the contributor for DECODE. Send the metadata and the clear-text transcription; do not send the key or the reading until prinz-ai agrees (credit as in the profile)."
   },
   "villars1710": {
    "writeup": "https://cyphersolver.com/villars1710.html",
@@ -14470,6 +14506,7 @@
   },
   "duran1718": {
    "writeup": null,
+   "hold": "HOLD, 18 Dec 2026 (issue #2663): Vincent Johansson reads the date as '1o. de Nov.e 1718' (1 Nov 1718) on pages 1 and 3, against the 30 Nov given here; do not send until the date is rechecked on the DECODE images.",
    "key": {
     "file": "targets/duran1718/key_ciphertext_only.tsv",
     "lang": "es",
@@ -16044,6 +16081,32 @@
   },
   "sforza1598": {
    "skip": "Family A (R5347, R5488, R5528, R5579, R5581), the only records queued here, moved to the nicolobologna1472 entry on 17 Dec 2026 (read there with R5347). The other families of cart. 1598 are unread and their DECODE metadata were not compared yet."
+  },
+  "cat2644": {
+   "writeup": "https://cyphersolver.com/solve/2644.html",
+   "key": {
+    "none": "no key"
+   },
+   "cite": "Jakub Frąckiewicz (KubaFracek), GitHub issue 2691 of dbourdeau/cyphersolver (18 Dec 2026): date, place and correspondents of R5485 from its clear text; checked on the DECODE image in the round 16 review",
+   "fields": {},
+   "records": {
+    "R5485": {
+     "decode_status": "N/A",
+     "proposed": "(no change)",
+     "note": "18 Dec 2026: metadata from the clear text of the record. P1 closes 'Da M[ila]no alli xxiij de Genaro 1529' and is signed 'Ant.o de Leyva'; P2 has 'Copia' and the address 'Al Ill. S.r el S.r Conte Lud.co Belzoyoso', lieutenant general ('Locoten.te G.nte') of the Emperor ('Ces.') 'de la de Po' and 'Capit.o de Gente d'arme'. So: a copy of a letter of Antonio de Leyva to Count Ludovico (Barbiano di) Belgioioso, Milan (probable), 23 January 1529; not 1450. The coded rows (capital letters and signs with superscript numbers) are unread. R5482 (same code hand, signed Idem) is not dated by this.",
+     "reading": null,
+     "sent": false,
+     "reading_not_needed": true,
+     "fields": {
+      "start_year": 1529,
+      "start_month": 1,
+      "start_day": 23,
+      "sender": "Antonio de Leyva",
+      "receiver": "Ludovico Barbiano di Belgioioso",
+      "place": "Milan"
+     }
+    }
+   }
   },
   "nicolobologna1472": {
    "writeup": "https://cyphersolver.com/nicolobologna1472.html",
@@ -17892,6 +17955,15 @@
   "figaro1882linette": {
    "skip": "Not a DECODE record: Le Figaro notice(s) from Muller's archive and the catalogue (items 5746); no DECODE record to correct."
   },
+  "figaro1880ga": {
+   "skip": "Not a DECODE record: Le Figaro notice(s) from Muller's archive and the catalogue (items 5575); no DECODE record to correct."
+  },
+  "dealba1948": {
+   "skip": "Not a DECODE record: an SRE AEMCHI-1-3 radiogram and its worksheets (catalogue 5019); no DECODE record for this traffic was found (targets/dealba1948/NOTES.md, Escalation), so there is nothing to correct or add."
+  },
+  "medina1915": {
+   "skip": "Not a DECODE record: a CEHM Carso telegram seen only in the Museo Soumaya reproduction (catalogue 4203); the catalogue vetting of 6 Dec 2026 found no matching DECODE record, so there is nothing to correct or add."
+  },
   "figaro1887polyphone": {
    "skip": "Not a DECODE record: Le Figaro notice(s) from Muller's archive and the catalogue (items 5953 and 5955); no DECODE record to correct."
   },
@@ -18297,6 +18369,147 @@
   },
   "luzhengxiang1907": {
    "skip": "Not a DECODE record: catalogue 8567-8574 are telegrams in the facsimile edition 晚清國際會議檔案 (Wikimedia Commons), found in the 12 Dec 2026 sweep; no DECODE record located; nothing to send. Transcriptions and readings held for contributor agreement (Luxia, #2596; Brice Dudout) before any DECODE use."
+  },
+  "pucci1438": {
+   "writeup": null,
+   "key": {
+    "none": "no period key known; letter key rebuilt by Joshua Wicoff (targets/pucci1438/key.tsv)"
+   },
+   "cite": "Joshua Wicoff, Pucci supplement 1.0, Zenodo doi 10.5281/zenodo.25364206 (17 Dec 2026, CC BY 4.0), issue #2664; reproduced in targets/pucci1438.",
+   "records": {},
+   "note": "HOLD, 18 Dec 2026: send once the target is written up; the transcription is CC BY 4.0, credit Joshua Wicoff.",
+   "new_records": [
+    {
+     "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza XLIV, doc. 21, c. 21r-v (MAP images 43-44)",
+     "what": "Puccio Pucci, Florence, to Cosimo de' Medici at Ferrara, 21 Feb 1437/8 (Florentine style 1437), with copies of two letters of Neri di Gino Capponi to Pucci, Pisa, about 17-19 Feb 1437/8. Italian, mostly clear, with 27 cipher runs (264 signs, 26 sign classes, a letter cipher with homophones for a, u, o, s) and eight possible code numbers (40, 42, 43, 14, 78). No contemporary decipherment. Key recovered by Joshua Wicoff (Dec 2026): 263 of 264 signs valued, read in part. Catalogue 2566 of dbourdeau/cyphersolver. No DECODE record found. Suggested as a new record, proposed status Partially decrypted, with the transcription attached.",
+     "transcription": [
+      "targets/pucci1438/transcription.txt"
+     ],
+     "sent": false
+    }
+   ]
+  },
+  "ronquillo1675b": {
+   "writeup": null,
+   "hold": "HOLD: contributed transcription and reading (Miguel Vázquez-Prada Baillet, issue #2680; Zenodo 10.5281/zenodo.25240937). Not cleared with him for DECODE; do not send the transcription or reading until he agrees. Image check owed.",
+   "cite": "Miguel Vázquez-Prada Baillet, issue #2680 (18 Dec 2026): transcriptions, key K2 recovered from the ciphertext, faithful reading and English translation; Zenodo 10.5281/zenodo.25240937.",
+   "new_records": [
+    {
+     "shelfmark": "AHN, Diversos-Colecciones, 155, N.13 (PARES 3688100), images 125-128",
+     "what": "6 December 1675 (catalogue 4029). Pedro Ronquillo to Pablo Spínola Doria, marqués de los Balbases, London, Spanish, syllabic nomenclator 'system B', no decipherment with the letter. Key recovered from the ciphertext by the contributor (targets/ronquillo1675b/key/CLAVE_K2_2026-12-14_2045.json); read in part. No DECODE record found (catalogue vetting, 6 Dec 2026). Suggested as a new DECODE record."
+    },
+    {
+     "shelfmark": "AHN, Diversos-Colecciones, 155, N.13 (PARES 3688100), images 109-113",
+     "what": "13 December 1675 (catalogue 4030). Pedro Ronquillo to Pablo Spínola Doria, marqués de los Balbases, London, Spanish, syllabic nomenclator 'system B', no decipherment with the letter. Key recovered from the ciphertext by the contributor (targets/ronquillo1675b/key/CLAVE_K2_2026-12-14_2045.json); read in part. No DECODE record found (catalogue vetting, 6 Dec 2026). Suggested as a new DECODE record."
+    },
+    {
+     "shelfmark": "AHN, Diversos-Colecciones, 155, N.13 (PARES 3688100), images 133-139",
+     "what": "20 December 1675 with its undated cipher enclosure, docketed on 138 (catalogue 4031). Pedro Ronquillo to Pablo Spínola Doria, marqués de los Balbases, London, Spanish, syllabic nomenclator 'system B', no decipherment with the letter. Key recovered from the ciphertext by the contributor (targets/ronquillo1675b/key/CLAVE_K2_2026-12-14_2045.json); read in part. No DECODE record found (catalogue vetting, 6 Dec 2026). Suggested as a new DECODE record."
+    },
+    {
+     "shelfmark": "AHN, Diversos-Colecciones, 155, N.13 (PARES 3688100), images 146-148",
+     "what": "27 December 1675 (catalogue 4032). Pedro Ronquillo to Pablo Spínola Doria, marqués de los Balbases, London, Spanish, syllabic nomenclator 'system B', no decipherment with the letter. Key recovered from the ciphertext by the contributor (targets/ronquillo1675b/key/CLAVE_K2_2026-12-14_2045.json); read in part. No DECODE record found (catalogue vetting, 6 Dec 2026). Suggested as a new DECODE record."
+    }
+   ]
+  },
+  "figaro1893rmay": {
+   "skip": "Not a DECODE record: Le Figaro notices from Müller's archive and the catalogue (items 6000-6004); no DECODE record to correct."
+  },
+  "bucharest1940": {
+   "skip": "Not a DECODE record: an HCPortal item (102) of the Slovak National Archives; no DECODE record to correct."
+  },
+  "fec1955": {
+   "skip": "Not a DECODE record: a Blinken OSA telex (HU OSA 298-1-2, record 45952) from the catalogue; no DECODE record to correct."
+  },
+  "chasteauneuf1585": {
+   "skip": "Not a DECODE record: a catalogue item (2842) from Gallica, BnF fr. 15571; no DECODE record to correct."
+  },
+  "rossi1715": {
+   "skip": "Not a DECODE record: a catalogue item (7133) from the Nationaal Archief with its original in the Archives diplomatiques; DECODE searches for Rossi, Torcy and 1715 found no record (PRIOR_ART.md)."
+  },
+  "hill1895": {
+   "skip": "Not a DECODE record: Minnesota Historical Society, James J. Hill Papers 00698 items 5129, 5134, 5265, 5282; no DECODE record to correct."
+  },
+  "kottler1900": {
+   "skip": "Not a DECODE record: a Museumsstiftung Post und Telekommunikation postcard (4.2019.875), not on DECODE; nothing to correct."
+  },
+  "newcastle1909": {
+   "skip": "Not a DECODE record: a postcard in Nicholas Gessler's Collections in Cryptology (item M), not on DECODE; nothing to correct."
+  },
+  "vancouver1916": {
+   "skip": "Not a DECODE record: National Archives of India Deposit Cypher 1917 no. 19 (lead 2471), not on DECODE; nothing to correct."
+  },
+  "wutingfang1909": {
+   "skip": "Not a DECODE record: First Historical Archives of China, Late Qing International Conference Archives vol. 7 (catalogue 7149), not on DECODE; nothing to correct."
+  },
+  "osnabruck1633": {
+   "skip": "Not a DECODE record: BSB Munich Clm 10415 n. 58 (catalogue 2184; the vetting of 4 Nov 2026 found no DECODE record for a BSB Clm 103xx item); no DECODE record to correct."
+  },
+  "torstenson1645": {
+   "skip": "No DECODE record known: Riksarkivet R0001382 (1645 enclosures) is not in the catalogue and no DECODE record was found or cited in the folder; DECODE was not searched for it in this write-up, so nothing to correct is known."
+  },
+  "whitworth1708": {
+   "skip": "Not a DECODE record: The National Archives SP 91/5 (catalogue 863, no decode_ids), deciphered in 1708 and printed in 1886, so there is no record to correct. Hold: Andrew Beling has not been asked about DECODE use of his transcriptions and table."
+  },
+  "macdonald1891_algoma": {
+   "skip": "Not a DECODE record: a letterbook press copy in the Macdonald fonds at Library and Archives Canada (image e008468095); no DECODE record exists to correct."
+  },
+  "ferrara1551": {
+   "skip": "Not a DECODE record: Archivio di Stato di Firenze, Mediceo del Principato 407 cc. 86-87 (catalogue 2328, no decode_ids); the text is in print (Canestrini and Desjardins 1865, doc. X), so there is no record to correct. Hold: Craig Vander Galien has not been asked about DECODE use of his transcription and key."
+  },
+  "covert1935": {
+   "skip": "Not a DECODE record: John Covert's daybook page is known only from the reproduction in Mazow, John Covert Rediscovered (2003), original probably PMA Archives JRC 6/2 (catalogue 1287, no decode_ids); PRIOR.md found no DECODE record for Covert, JRC or the Philadelphia Museum, so there is nothing to correct. The transcription, key and reading are in targets/covert1935 and docs/covert1935.html. Hold: obvioussss has not yet agreed to DECODE use of the transcription and reading; nothing is sent until they do."
+  },
+  "kiwer1921": {
+   "skip": "Not on DECODE: no record for CAW-WBH I.301.8.665/1 pp. 53-58 (Kiwer no. 305); DECODE searched 14 Dec 2026 for Kiwer, Kiver, I.301.8.665 and the opening figures (PRIOR_ART.md), so there is no record to correct. Candidate new record (Red Army radiogram, Russian, two-figure letter pairs with a skipped third figure, decoded, not read; transcription targets/kiwer1921/tape.txt, key kiwer_sealed_key.json). Hold: Craig Vander Galien has not been asked about DECODE use of his transcription and key."
+  },
+  "salmen1902": {
+   "skip": "Not a DECODE record located: the card is on HCPortal only (Tobias Schrödel collection, cryptogram 1089); DECODE was not checked (it needs a login), so no edit is queued. The HCPortal entry should be told of the reading."
+  },
+  "mazzini1869clarina": {
+   "skip": "Not a DECODE record: a letter printed in Mazzini, Scritti editi ed inediti, Edizione Nazionale vol. LXXXVII pp. 335-336 (catalogue 11064, no decode_ids), as for the other Mazzini pages; nothing on DECODE to correct. Hold: William L. L. Williams V has not been asked about DECODE use of his transcription and reading."
+  },
+  "oddfellows1908": {
+   "skip": "Not a DECODE record: NARA RG 65, M1085 roll 324, frame 0060 (catalogue 3643, from the WWI Cipher Repository, no decode_ids); nothing on DECODE to correct. Hold: William L. L. Williams V has not been asked about DECODE use of his transcription and reading."
+  },
+  "martinez1923": {
+   "skip": "Not a DECODE record: no. 2425 (UNM item 6705 pp. 16-18, FAPECFT Fondo Alvaro Obregon) has no DECODE entry (public metadata snapshot of 11 Dec 2026 and the project harvest searched 14 Dec 2026, PRIOR_ART.md), so there is no record to correct. Candidate new record (Eugenio Martinez to Obregon, Chihuahua, 26-27 Nov 1923, Spanish, four-band digit table YUQW, decoded, not read; transcription targets/martinez1923/transcription.txt, key key.tsv). Hold: Craig Vander Galien has not been asked about DECODE use of his transcription and key."
+  },
+  "mir1919no159": {
+   "skip": "Not a DECODE record: radio 159 (MIR 95420) is in the Polish CAW-WBH collection (I.301.8.665/1, PDF pp. 105-106) and catalogue 9561, not on DECODE, so there is no record to correct. Candidate new record (Soviet radio telegram for Krasin via Reval, 10 Dec 1919, Russian in Latin letters, single columnar transposition of 21 columns, decoded, not read; transcription targets/mir1919no159/transcription.txt, key key.json). Hold: Craig Vander Galien has not been asked about DECODE use of his transcription and key."
+  },
+  "pashkovskii1919": {
+   "skip": "Not on DECODE: no record for TsDAHOU f. 1, op. 18, spr. 48, f. 10 (catalogue 9617); DECODE list searched 13 Dec 2026 for TsDAHOU, Pashkov, Drobin, Goncharov, 1064570/1064571 and the opening pairs (PRIOR_ART.md), so there is no record to correct. Candidate new record (Russian pencil letter, c. 1919, two-digit homophonic substitution, decoded, not read; transcription targets/pashkovskii1919/transcription.txt and second.txt, key key.tsv). Hold: Craig Vander Galien has not been asked about DECODE use of the transcriptions and key."
+  },
+  "sudan1914": {
+   "skip": "No DECODE record is known for Durham HIL/65/1122 (Khartoum telegram 672, 26 Feb 1914; the folder does not record a DECODE search), so there is no record to correct. Candidate new record (Sudan Government telegram, English, reciprocal keyword substitution WINDSOR with merged I/J plus two dictionary code words; decoded, not read; transcription targets/sudan1914/transcription.txt, key key.tsv). Hold: Andrew Beling has not been asked about DECODE use of his key and reading."
+  },
+  "obregon1916_calles": {
+   "skip": "Not a DECODE record: the telegram (FAPECFT inv. 81 fol. 35, UNM item 507 p. 35, catalogue 5774) has no DECODE record located in the catalogue vetting of 8 Dec 2026 (prior_art.decode: no exact existing record located), so there is no record to correct."
+  },
+  "torniello1526": {
+   "skip": "Not a DECODE record: Carte di F. Guicciardini XXI.11 f. 578r (catalogue 4145); the vetting of 6 Dec 2026 searched DECODE for Torniello, Tornielli, Guicciardini and the September 1526 letter and found no record, so there is nothing to correct."
+  },
+  "wartenberg1632": {
+   "skip": "Not a DECODE record: NLA Osnabrück Rep 100 Abschnitt 1 Nr. 43 fol. 493 (catalogue 601, no decode_ids; the folder's prior-art check of 16 Dec 2026 found no publication of a reading), so there is no DECODE record to correct."
+  },
+  "agad130": {
+   "skip": "Not on DECODE: AGAD 1/338/0/1/130 (catalogue 1580, no decode_ids; the 1580 vetting grepped the DECODE harvest for Betan, Branicki, AGAD and found no record), so there is no record to correct. Two turning-grille blocks are transcribed and read in part in targets/agad130 (scans 5-6, 18 x 18 grille from the verso; scans 2-3, 17 x 17 grille from sister letter 129). Hold: Brice Dudout has not yet agreed to DECODE use of the transcriptions and readings; nothing is sent until he does."
+  },
+  "damasco1917": {
+   "skip": "Not a DECODE record: FAPECFT, Archivo Plutarco Elías Calles, El Colegio de México CM_CFCE_0020_1919, scan tt44ps16j, pp. 1-2 (catalogue 10815, no decode_ids); the catalogue vetting of 16 Dec 2026 searched the DECODE list for Damasco and Diéguez and found no record, so there is nothing to correct. The transcription, key (DAMASCO) and reading are in targets/damasco1917. Hold: Brice Dudout has not yet agreed to DECODE use of the transcription and reading; nothing is sent until he does."
+  },
+  "blackseal1874aug": {
+   "skip": "Not on DECODE: no record for The Times (London), 29 August 1874, Black Seal personal notice (catalogue 10607); DECODE, HCPortal and Cryptoole searched in the catalogue vetting of 13 Dec 2026, so there is no record to correct. Candidate new record (English newspaper notice, repeating Vigenere RICE with fitted phase breaks, decoded, not read, attempted and open; OCR text from the Ciphers of the Times corpus, Newspapers/0FFO-1874-AUG29-001.txt, lines 4-6; targets/blackseal1874aug/ciphertext.txt and key.tsv). The print is in the Times Digital Archive (Gale), held material, not seen. Hold: emelele has not been asked about DECODE use of his key and segment starts."
+  },
+  "blackseal1874sep": {
+   "skip": "Not on DECODE: no record for The Times (London), 15 September 1874, Black Seal personal notice (catalogue 10608); DECODE, HCPortal and Cryptoole searched in the catalogue vetting of 13 Dec 2026, so there is no record to correct. Candidate new record (English newspaper notice, repeating Vigenere RICE with fitted phase breaks, decoded, not read, attempted and open; OCR text from the Ciphers of the Times corpus, Newspapers/0FFO-1874-SEP15-001.txt, lines 13-17; targets/blackseal1874sep/ciphertext.txt and key.tsv). The print is in the Times Digital Archive (Gale), held material, not seen. Hold: emelele has not been asked about DECODE use of his key and segment starts."
+  },
+  "ewsum1593": {
+   "skip": "Not on DECODE: the repository index holds no Groninger Archieven record (as for ewsum1535; the live database was not queried); the seven letters (catalogue 8924-8930, inv. 696/201), key 26 (KHA A23-311) transcriptions and reading are in targets/ewsum1593/ (Craig Vander Galien, PR #2229). No page yet: to be joined with nassaugrol1606 (same key)."
+  },
+  "kodst1920": {
+   "skip": "Not a DECODE record: 212 telegrams of the Polish General Staff in CAW-WBH I.301.8.640 and 652 (WBH PDF scans; catalogue 6258-7172, no decode_ids); no DECODE record to correct. Not written up yet (Status: in progress, 18 Dec 2026). Hold: Craig Vander Galien has not been asked about DECODE use of his transcriptions, key and readings."
   }
  },
  "rauchhaupt1580": {

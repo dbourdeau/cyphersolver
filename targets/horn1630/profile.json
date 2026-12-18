@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "horn1630",
-  "title": "Field Marshal Gustaf Horn to King Gustav II Adolf (9 October 1630, Riksarkivet R0000795_00079): uncatalogued bare Swedish homophonic cipher with dedicated å/ä/ö block (58-66), decoded from glossed siblings 00078 & 00122 (z=+8.41, 0/200)",
+  "title": "Field Marshal Gustaf Horn to King Gustav II Adolf (9 October 1630, Riksarkivet R0000795_00079): bare Swedish homophonic cipher (the Horn-Banér key, DECODE key record R4122) with å/ä/ö homophones 58-66, key rebuilt from the glossed siblings 00078 and 00122 (lead 2571)",
   "documents": [
     {
       "id": "horn_1630_10_09_bare_079",
@@ -70,15 +70,10 @@
     },
     "key_order": "partly alphabetical",
     "word_division": "partial",
-    "notes": "Word-boundary dots used on 00122 (8 Nov 1630), omitted on 00078 and 00079 (9 Oct 1630). One of the earliest attested Swedish chancery keys (1630) with dedicated homophones for å, ä, ö (58-66)."
+    "notes": "Word-boundary dots used on 00122 (8 Nov 1630), omitted on 00078 and 00079 (9 Oct 1630). The same table is held on DECODE as the key record R4122 ('Ciphera cum Dno Gustavo Horn, Dn. Johanne et Carolo Bannerio'; transcription in targets/baner1640/key_r4122.json): 63 of the 64 two-digit codes both carry agree (53 is w here, u in that transcription), and the R4122 record note gives Å Ä Ö as 58-66."
   },
   "conditions": {
-    "prior_solution": {
-      "exists": "no",
-      "where": "Uncatalogued in DECODE and Cyphersolver (0 matches for R0000795 or Gustaf Horn 1630); glossed siblings 00078 and 00122 lie in the same volume.",
-      "found": "not found",
-      "used": false
-    },
+    "prior_solution": {"exists": "in archive", "where": "Images 00078 (9 Oct 1630) and 00122 (8 Nov 1630) carry period interlinear decipherments, and 00078 is a separately enciphered copy of the same 9 Oct letter as 00079 (00079 adds a closing clause, H79_L13-L16, that 00078 lacks). The key is the DECODE key record R4122 (Horn-Banér cipher, transcribed in targets/baner1640/key_r4122.json). Before this folder (14 Dec 2026) the project's lead 2571 (Riksarkivet paging sweep, 13 Nov 2026) and Brice Dudout's issue #535 (13 Nov 2026) had identified R4122 as the key and Dudout had applied it to 00079 in a frozen test (by his record); the lead was closed on 14 Nov 2026. The contributor's notes do not mention the lead, the issue or R4122; whether he saw them is not known.", "found": "before attempt", "used": false},
     "inputs": [
       "images",
       "sibling key"
@@ -123,15 +118,17 @@
       "kind": "reading",
       "what": "Decrypted 193/195 tokens (99.0%) of bare 00079 via scripts/decrypt.py into continuous 1630 Swedish, revealing four entirely new unglossed lines (H79_L13-L16) urging Gustav II Adolf not to risk his royal person further in Mecklenburg and to entrust command of that region to an individual officer (någen partecular cawaller).",
       "result": "worked"
-    }
-  ],
-  "outcome": {
+    },
+    {"date": "2026-12-18", "kind": "key from source", "technique": ["key matching"], "what": "Write-up check: the rebuilt key.tsv compared with the DECODE key record R4122 (targets/baner1640/key_r4122.json, Horn-Banér cipher): 63 of the 64 two-digit codes both files carry agree; 53 is w in key.tsv, u in the R4122 transcription; 58-66 (å ä ö), 70 and the signs SQ and F are not in that file (the record note gives Å Ä Ö as 58-66). Lead 2571 and issue #535 (Brice Dudout, 13 Nov 2026) had named R4122 as the key a month before this folder.", "result": "worked"},
+    {"date": "2026-12-18", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 188 tokens, 51 types, sv-modern order 4: reading -3.7 per letter; random keys -6.261 (z 5.9); key annealed onto shuffled ciphertext best -2.825 (mean -2.918, z -13.0); annealer on the real text -2.609. Verdict: underdetermined.", "result": "partial"}
+   ],
+  "outcome": {"validation": {"date": "2026-12-18", "model": "sv-modern", "file": "validation.tsv", "tokens": 188, "types": 51, "tokens_per_type": 3.69, "score": -3.7, "nulls": {"random keys": {"n": 200, "mean": -6.261, "sd": 0.435, "max": -5.235, "z": 5.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.918, "sd": 0.06, "max": -2.825, "z": -13.0, "p": 1.0}}, "power": -2.609, "verdict": "underdetermined", "notes": "claimed per-occurrence score -3.7; polyphony 0.0; 2 unread tokens left out; annealer on the real text from random keys reached -2.609"}, 
     "class": "read",
     "key": "recovered",
-    "key_evidence": "62 cipher symbols attested with 0 contradictions on glossed siblings R0000795_00078 & 00122 forming four structured alphabetical homophonic blocks (13-33, 34-53, 58-66 å-ä-ö, 76-98), applied blindly to untouched 00079 (195 groups): DigiCert RFC 3161 holdout coverage 98.97%, lex = 0.3830 vs 200 controls mean 0.0665 (z = +8.41, 0/200; NOT VALIDATED vs 0.45 bar due to 1630 vs modern Swedish spelling), decoding 193/195 tokens into continuous 1630 Swedish including four brand-new unglossed lines.",
+    "key_evidence": "62 cipher symbols attested with 0 contradictions on glossed siblings R0000795_00078 & 00122 forming four structured alphabetical homophonic blocks (13-33, 34-53, 58-66 å-ä-ö, 76-98), applied blindly to untouched 00079 (195 groups): DigiCert RFC 3161 holdout coverage 98.97%, lex = 0.3830 vs 200 controls mean 0.0665 (z = +8.41, 0/200; NOT VALIDATED vs 0.45 bar due to 1630 vs modern Swedish spelling), decoding 193/195 tokens into continuous 1630 Swedish including four brand-new unglossed lines. Outside the text: the rebuilt table agrees with the DECODE key record R4122 at 63 of the 64 two-digit codes both carry (checked 18 Dec 2026).",
     "method": "key recovered based on adjacent plaintext",
     "method_basis": "Reconstructed strictly from glossed sibling dispatches R0000795_00078 and 00122 in the same volume and applied blindly to unglossed 00079.",
-    "first_break": true,
+    "first_break": false,
     "contribution": [
       "transcription",
       "key recovered"
@@ -139,25 +136,22 @@
     "fraction_read": 0.99,
     "fraction_read_method": "measured",
     "fraction_read_source": "193 of 195 cipher tokens (99.0%) on bare 00079 mechanically decoded by scripts/decrypt.py; only smudged 57? (H79_L07) and single-occurrence 73 (H79_L09) remain unmapped.",
-    "verification": [
-      "independent verification",
-      "matched control",
-      "historical consistency"
-    ],
+    "verification": ["independent verification", "matched control", "historical consistency"],
     "provenance": "contributed",
     "credits": [
       {
         "who": "kvant",
-        "role": "new cipher with solution",
+        "role": "solution",
         "note": "Archival discovery in R0000795, sibling key recovery from 00078 & 00122, dual blind AI transcription of bare 00079, DigiCert RFC 3161 holdout (z = +8.41, 0/200), and Swedish/English reading of the four newly revealed closing lines.",
         "date": "2026-12-14"
       },
       {
         "who": "contemporary",
         "role": "key or decipherment used",
-        "note": "interlinear contemporary decipherments on the glossed sibling dispatches R0000795_00078 (9 Oct 1630) and R0000795_00122 (8 Nov 1630) in the same volume",
+        "note": "interlinear contemporary decipherments on the glossed sibling dispatches R0000795_00078 (9 Oct 1630) and R0000795_00122 (8 Nov 1630) in the same volume; the same table survives as the key sheet held on DECODE as R4122",
         "date": "1630"
-      }
+      },
+   {"who": "dudout", "role": "prior solution", "note": "Lead 2571: confirmed the R4122 table suggested in the lead and applied it to the bare 00079 in a frozen test (letter-frequency cosine 0.954 against a best control of 0.854, by his record), and reported that 00078 and 00122 carry period glosses", "date": "2026-11-13", "source": "https://github.com/dbourdeau/cyphersolver/issues/535"}
     ],
     "texts": [
       {
@@ -192,9 +186,9 @@
         "detail": "193/195 = 99.0% mechanically decoded"
       },
       {
-        "item": "11 algebraically interpolated rare slots in key.tsv (21, 32, 35, 36, 37, 49, 63, 65, 66, 91, 97)",
+        "item": "10 algebraically interpolated rare slots in key.tsv (21, 32, 35, 37, 49, 63, 65, 66, 91, 97); 36 = c is attested once on 079 (H79_L15 cawaller)",
         "blocker": "open-codes",
-        "detail": "predicted by the four-block alphabetical structure, not directly attested in 078/079/122"
+        "detail": "predicted by the four-block alphabetical structure, not directly attested in 078/079/122 (36 occurs once on 079, where the structure predicts it)"
       },
       {
         "item": "Human palaeographic check of transcriptions",

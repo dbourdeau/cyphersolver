@@ -52,7 +52,7 @@ poem, each Arabic number a letter of that line (letters only, accents dropped); 
 numeral. ", etc." after a group is Mazzini's own abbreviation mark.
 
 Key: Alessandro Manzoni, Adelchi (1822), chorus of Act III ("Dagli atrii muscosi, dai Fori cadenti"), lines 1-15
-(KEY_TEXTS.md); line XV occurs once (VMMMMXII g03). The line "atrii" (with two i) is fixed by four decoded words. It is the second Adelchi chorus Mazzini
+(KEY_TEXTS.md); line XV occurs once (VMMMMXII g03). The line "atrii" (with two i) is fixed by three decoded words (manca, riescito, moto). It is the second Adelchi chorus Mazzini
 used as a key: the Ermengarda chorus of Act IV is the key of mazzini1870giarrizzo.
 
 The key is in print. Filippo Sinagra, *I cifrari di Giuseppe Mazzini* (Fondazione Bergamo nella Storia), gives "Dagli
@@ -90,7 +90,7 @@ all 36 groups.
 - messina g06 `IV.10.17.5.1.13.29. etc.,` - read: hole; checked: image, decode, transcription; key gives selura; Saffi glosses the pair g06-g07 "(seguiranno Messinesi)"; IV.6 for IV.5 would give segura; not changed.
 - messina g09 `V.11.29.5., etc.` - read: hole; checked: image, decode, transcription; key gives etn; Saffi's gloss "(del moto Palermitano?)" carries his own question mark.
 - campanella2 g01 `III.13.5.22.20.1.11., etc.` - read: hole; checked: image, decode, transcription; key gives noveda ("avremmo 22. in ..."); no line gives a word.
-- palermo g02 `IV.3.4.10.21.18.7.` - read: vost[r]o; checked: image, decode, transcription; key gives vostpo; IV.18 is p, r is IV.19. Supplied, marked.
+- palermo g02 `IV.3.4.10.21.18.7.` - read: vost[r]o; checked: image, decode, transcription; key gives vostpo; IV.18 gives p, r is at IV.13 and IV.16. Supplied, marked.
 - palermo g03 `I.11.12.7.2.VI.2.6.2.11.22.5.II.15.3.7.8.9.17.6.25.5.` - read: hole; checked: image, decode, transcription; key gives mutaesentorichiesto, probably "mutamento richiesto" with two letters wrong; not counted.
 - palermo g07 `VI.I.1.12.IV.2.V.3.1.9.` - read: hole; checked: image, decode, transcription; key gives duntio; the archive OCR has V.8 for the V.3 the image shows; neither gives a word.
 - palermo g08 `IV.21.13.9.VI.26.27.` - read: hole; checked: image, decode, transcription; key gives trimo; not read.
@@ -117,7 +117,7 @@ all 36 groups.
 ## Checks
 
 - `python3 replay.py --write`; `python3 docs/_replay.py mazzini1868lemmi --check`.
-- `python3 control.py`: 44/44 checkable words (Lemmi 31, Campanella 4, Messina 9); 2000 line-wise shuffles max 2.
+- `python3 control.py`: 57/57 checkable words over the six letters (Lemmi 31, Campanella 4, Messina 9, Campanella II 2, Palermo 4, Bagnasco 7); 2000 line-wise shuffles max 2 (mean 0.07), rerun 18 Dec 2026.
 - `docs/_check_profile.py`, `docs/_check_terms.py`, `docs/_check_reading.py`: results in the PR.
 
 ## Who

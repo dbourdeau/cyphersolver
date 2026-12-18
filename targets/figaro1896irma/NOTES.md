@@ -1,5 +1,7 @@
 # Irma in Le Figaro, 19 November 1896
 
+Status: no write-up (read from existing decipherment; see Sources)
+
 [Catalogue 7223](https://cyphersolver.com/solve/7223.html) · [Le Figaro at Gallica](https://gallica.bnf.fr/ark:/12148/cb34355551z/date18961119) · [Didier Müller’s crop](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18961119-Irma.jpg) · [Daniel Navarro Leiva’s published key and reading](https://github.com/Dani-Navarr0/Ciphers/blob/7db9e9ec16bdc30110f2cb9e1fcc2b0c4000c996/Solved/Le%20Figaro/1877-1900%20simple%20keys/Jeudi%2019.11.1896%20-%2018961119-Irma.md)
 
 ## Reading

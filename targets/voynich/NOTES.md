@@ -11,6 +11,37 @@ marked with an asterisk. Two independent baseline scripts (`baseline.py`, `basel
 the agents ran reproduce the a1/a2 headline numbers (h2 2.32 raw EVA without spaces, Zipf slope -1.04,
 adjacent repeats 0.81%).
 
+## 0----. 18 Dec 2026: replication of a1 and an archive audit of c3 and e9 (issue #2668, Nick Razum and Kai)
+
+Nick Razum (GitHub Nickairos, historian-archivist) and Kai (an AI writing partner) re-implemented the Voynich half of
+`a1_charstats.py` from its docstring: all 9 rows by 10 metrics of a1.md section 1 match, with the with-spaces h2. They
+did not re-run the pipeline. Their findings, checked here against `results/a1.json` and `data/period/`:
+
+- **a1, Finnish control short (holds).** `fi 150k` has 84,589 letters, and the size-matched word entropy of Finnish
+  for B (23,033 words) and ALL (34,774) both use the same 12,886 tokens (types 5,227). The size control does not
+  work for Finnish, the language with the highest hapax share.
+- **a1, Greek in a Latin control (holds).** The verbose maps of `a1.json` contain Greek letters (α β δ ε η ...), so one
+  Latin Gutenberg text carries Greek; the headline h2 uses the first 150k letters, the verbose code assignment the whole
+  text.
+- **a1, stale corpus description (holds).** Section 3, the site's Data paragraph and the a1 docstring still give the
+  September parse (34,116 tokens, A about 10,750, B about 22,900, 7,236 types). The corrected parse (section 0a) gives
+  34,774 tokens, A 11,194, B 23,033, 6,986 types (`results/a1.json`). Section 3 and the Data paragraph are corrected
+  here; the docstring and the `method` field of a1.json are not.
+- **c3, frozen metadata (holds).** `data/period/siena1421_no06_24.json` still has `year: null` and calls the system
+  unread; the live profiles (siena1431, siena2023) are read in part and read with keys recovered. The README's "Which to
+  use" is written from literals in `_extract.py` and repeats it. Also: buda1489 (690 signs) falls in neither bucket of
+  "Which to use", and the "securely dated 1400-1490" list includes two dated by content or reconstruction.
+- **c3, nulls and code signs unmarked in the two largest sets**, and **identifier/date mismatches** (benedict1399 is
+  1400, florence1429 1425, buda1489 1490; esp318 has three dates in three files): not checked here.
+- **e9**: a `date_basis` field for profile years, and the signs-seen / key-size ratio near 1 for small chancery ciphers:
+  suggestions, not checked.
+- **Their reformulation**: in the period controls with known plaintext, simple substitution keeps h2 and homophonic
+  substitution raises it; no tested family lowers it towards Voynichese (2.319). Recorded as their argument.
+
+None of this changes the verdict. Still open from it: refresh the c3 README and `_extract.py` from the live profiles;
+mark nulls and code signs in siena1421_no06_24 and siena1421_no20_23 now that keys exist; a Finnish control of full
+length; the a1 docstring.
+
 ## 0---. 13 Dec 2026: e series, tests aimed at the meaningless hypothesis (e1 labels and drawings, e2 word above)
 
 Goal set by the user: work systematically towards showing the text is meaningless. The rule kept: every test is
@@ -863,9 +894,9 @@ overturns it.
 
 ## 3. Data
 
-(S) ZL3b-n (Zandbergen-Landini, EVA, voynich.nu, version of 13 May 2025), paragraph text only, 34,116
-tokens after dropping words with an unread glyph or extended-EVA codes; Currier A about 10,750 tokens,
-B about 22,900; 7,236 word types. Cross-checked on RF1b-er, IT2a (Takahashi), GC2a (v101) and CD2a
+(S) ZL3b-n (Zandbergen-Landini, EVA, voynich.nu, version of 13 May 2025), paragraph text only, 34,774
+tokens after dropping words with an unread glyph or extended-EVA codes (34,116 before the parse fix of
+section 0a); Currier A 11,194 tokens, B 23,033; 6,986 word types. Cross-checked on RF1b-er, IT2a (Takahashi), GC2a (v101) and CD2a
 (Currier). Parsed with `parse_ivtff.py`; uncertain word spaces (IVTFF commas, 2,463 in paragraph text)
 were treated as breaks, and v_a2 shows the joined variant changes nothing material. Language controls are
 single Gutenberg books (verse and prose distinguished where it matters) and an OCR'd 16th-century Italian

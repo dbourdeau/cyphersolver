@@ -54,7 +54,7 @@ abbreviations are silently expanded. [Sudan Government appointments, p. 36](http
 ## Transcription doubts
 
 - Group 2, fourth sign (position 9, Q/G) - read: Q; checked: image, decode, independent transcription; a blind GPT‑6.2 Sol reading on 13 December chose G. Comparison with the G of Aglossa on the same image favors Q because the descender of the cipher sign is unlooped. G is retained and gives GEEXAMINATION under the merged alphabet.
-- Group 3, second sign (position 12, N/U) - read: N; checked: image, decode, independent transcription; both first readings favor N, while the survey retained U. U yields REESAMINATION and scored slightly higher statistically. The recorded choice follows the ink.
+- Group 3, second sign (position 12, N/U) - read: N; checked: image, decode, independent transcription; both first readings favor N; the survey read N and also recorded U as an alternative. U yields REESAMINATION and scored slightly higher statistically. The recorded choice follows the ink.
 - fss (first line of the wrapper) - read: fss; checked: image, decode (clear text), independent transcription; both the survey and the cropped blind pass give fss, with lower confidence on the abbreviation in the latter. No expansion offered.
 - Dawa (fourth line of the wrapper) - read: Dawa; checked: image, decode (clear text), independent transcription; the survey and blind pass agree, with lower confidence on the name in the cropped pass.
 

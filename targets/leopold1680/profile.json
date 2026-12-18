@@ -200,6 +200,13 @@
    "kind": "verification",
    "what": "In PR #2407, fauxnatty compared two full-page transcriptions of BNE RES/261/58, scan 5, from two runs of the same model. The runs agreed on 246/250 digit groups and all 250 stroke labels (237 crossed, 12 uncrossed, 1 uncertain). The project keeps 13 at 17.11 pending human review of the proposed 43 and the crossing at 20.5. See full_page.tsv and check_full_page.py.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "verification",
+   "technique": ["key matching"],
+   "what": "mikaelhammarlind-spec (issue #2686) checked transcription.txt against the BNE image group by group (a blind second reading of lines 2-20 agreed 246/246; same five doubts) and applied the DECODE R1688 key sheet unchanged: 62 of 250 groups, 15 of 85 values, German word codes without syntax, so not the key. His counts; R1688's transcription is behind the DECODE login and was not rechecked in review. R1687 and R1673 untested.",
+   "result": "failed"
   }
  ],
  "outcome": {"validation": {"date": "2026-12-16", "model": "es-golden-age-nospace", "file": "validation.tsv", "tokens": 235, "types": 73, "tokens_per_type": 3.22, "score": -1.91, "nulls": {"random keys": {"n": 200, "mean": -3.288, "sd": 0.14, "max": -2.887, "z": 9.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.127, "sd": 0.025, "max": -2.097, "z": 8.7, "p": 0.1429}}, "power": -2.094, "verdict": "pass", "notes": "claimed per-occurrence score -1.91; polyphony 0.0; 15 unread tokens left out; annealer on the real text from random keys reached -2.094"}, 
@@ -238,6 +245,13 @@
     "role": "verification",
     "note": "With OpenAI Codex; compared two full-page transcriptions: 246/250 digits, flagged a possible 43 at 17.11 (PR #2407)",
     "date": "2026-12-14"
+   },
+   {
+    "who": "hammarlind",
+    "role": "verification",
+    "note": "Checked this project's transcription group by group against the BNE image (blind second reading of lines 2-20: 246/246) and tested DECODE R1688 against the letter (negative) (issue #2686)",
+    "date": "2026-12-18",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2686"
    }
   ],
   "texts": [

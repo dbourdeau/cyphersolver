@@ -1,5 +1,7 @@
 # Le Figaro, Cher ange
 
+Status: no write-up (read from existing decipherment; see Sources)
+
 The v of BHENTOT also occurs in CHER and BONHEUR. I keep H in the output and mark the correction in the reading.
 
 1 notice, 8 of 10 cipher words read. Each bracketed word counts as a hole. The short-text rule is applied to each notice separately. It allows up to two holes.

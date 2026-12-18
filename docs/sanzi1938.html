@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The 三字密碼 ("three-character code") and its quotient table, Chiang Kai-shek papers (October 1938)</title>
+<meta name="description" content="A Nationalist code proposal of 1938 filed with Guo Chan's telegram to Chiang Kai-shek: the telegram in standard telegraph code is run together as one number, divided by an agreed divisor, and sent&hellip;" data-full="A Nationalist code proposal of 1938 filed with Guo Chan's telegram to Chiang Kai-shek: the telegram in standard telegraph code is run together as one number, divided by an agreed divisor, and sent as table page, table number, remainder and an eight-figure key naming the quotient in a 商數表. The three worked examples come back from their cipher side with the filed table (13 of 13 characters). The filed table is a specimen; no telegram in the system has been found.">
+<link rel="stylesheet" href="style.css?v=9e902955">
+<meta name="date" content="2026-12-18">
+<meta name="last-modified" content="2026-12-18">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- social:start -->
+<link rel="canonical" href="https://cyphersolver.com/sanzi1938.html">
+<link rel="alternate" type="application/atom+xml" title="Cyphersolver: new write-ups" href="https://cyphersolver.com/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Cyphersolver">
+<meta property="og:url" content="https://cyphersolver.com/sanzi1938.html">
+<meta property="og:title" content="The 三字密碼 (&quot;three-character code&quot;) and its quotient table, Chiang Kai-shek papers (October 1938)">
+<meta property="og:description" content="A Nationalist code proposal of 1938 filed with Guo Chan's telegram to Chiang Kai-shek: the telegram in standard telegraph code is run together as one number, divided by an agreed divisor, and sent&hellip;">
+<meta property="og:image" content="https://cyphersolver.com/portrait_chiang-kai-shek.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"The 三字密碼 (“three-character code”) and its quotient table, Chiang Kai-shek papers, October 1938","description":"A Nationalist code proposal of 1938 filed with Guo Chan's telegram to Chiang Kai-shek: the telegram in standard telegraph code is run together as one number, divided by an agreed divisor, and sent…","url":"https://cyphersolver.com/sanzi1938.html","mainEntityOfPage":"https://cyphersolver.com/sanzi1938.html","inLanguage":"en","image":["https://cyphersolver.com/portrait_chiang-kai-shek.jpg"],"isPartOf":{"@type":"WebSite","name":"Cyphersolver","url":"https://cyphersolver.com/"},"author":[{"@type":"Person","name":"Andrew Beling"},{"@type":"Person","name":"Daniel Bourdeau"}],"datePublished":"2026-12-18T18:05:56Z","dateModified":"2026-12-18"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Write-ups","item":"https://cyphersolver.com/writeups.html"},{"@type":"ListItem","position":3,"name":"The 三字密碼 and its quotient table 1938","item":"https://cyphersolver.com/sanzi1938.html"}]}</script>
+<!-- social:end -->
+</head>
+<body id="top">
+<header class="nav"><a class="skip" href="#content">Skip to content</a><div class="in">
+  <a class="brand" href="index.html"><span class="glyph">972</span><span>Cyphersolver</span></a>
+  <button class="navtoggle" type="button" aria-expanded="false" aria-controls="sitemenu"><span></span><span></span><span></span><i>Menu</i></button>
+  <nav id="sitemenu" class="links" aria-label="Site">
+    <details class="menu"><summary class="active">Write-ups <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel wp"><div class="foot"><a class="all" href="writeups.html">All write-ups, with filters &rarr;</a><a href="findings.html">All findings, newest first</a><a href="writeups.html#src=notes">Results only in the notes</a></div></div></details>
+    <details class="menu"><summary>Explore <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+      <div class="panel ex"><div class="grp"><h4>Start here</h4><ul><li><a href="highlights.html"><b>Highlights</b><span class="d">Twenty favourites: the funny, the historic, the ingenious, the hardest</span></a></li><li><a href="top25.html"><b>Top 25 unsolved ciphers</b><span class="d">Twenty-five ciphers with no accepted reading, ranked</span></a></li><li><a href="iceberg.html"><b>The cipher iceberg</b><span class="d">From Caesar at the tip to the letters no one has read, in 3D</span></a></li></ul></div><div class="grp"><h4>Maps and patterns</h4><ul><li><a href="atlas.html"><b>Atlas</b><span class="d">Every letter drawn on the map, five centuries of it</span></a></li><li><a href="key-evolution.html"><b>How keys changed</b><span class="d">Six centuries of keys in charts, from an Arabic casebook to code books</span></a></li><li><a href="coverage.html"><b>Sweep coverage</b><span class="d">Which archive volumes hold cipher, and which nobody has searched</span></a></li><li><a href="keys.html"><b>Key web</b><span class="d">Which key opened which letter</span></a></li></ul></div><div class="grp"><h4>Try and take part</h4><ul><li><a href="secret.html"><b>Write a secret letter</b><span class="d">Seal a message in a real historical cipher</span></a></li><li><a href="historians.html"><b>For historians</b><span class="d">Study a document and publish with us</span></a></li><li><a href="contribute.html"><b>Contribute</b><span class="d">Send a solution, a new cipher or a check of a reading</span></a></li><li><a href="support.html"><b>Support</b><span class="d">Keep the ledger free: any amount, or your logo on the site from $100</span></a></li></ul></div><div class="grp"><h4>Reference</h4><ul><li><a href="glossary.html"><b>Glossary</b><span class="d">How each cipher was solved, and the terms used</span></a></li><li><a href="credits.html"><b>Credits ledger</b><span class="d">Every result: how it was obtained, who solved and checked it</span></a></li><li><a href="corrections.html"><b>Corrections</b><span class="d">What was published and then corrected or withdrawn</span></a></li><li><a href="method.html"><b>Method and review</b><span class="d">How a reading is made, checked and graded, and by whom</span></a></li></ul></div><div class="foot"><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">The code and the working notes on GitHub &#8599;</a></div></div></details>
+    <span class="navlab">Help</span>
+    <a class="navcat" href="catalogue.html"><span class="ncpre">Unsolved </span>catalogue<span class="sticker" aria-hidden="true"><span><b>Help<br>Solve!</b></span></span></a>
+    <a class="navcat" href="further.html">Read further<span class="sticker alt" aria-hidden="true"><span><b>Finish<br>It!</b></span></span></a>
+    <a class="navcat" href="archives.html">To the archive<span class="sticker arc" aria-hidden="true"><span><b>Go<br>Look!</b></span></span></a>
+    <a href="contributors.html">Contributors</a>
+    <a class="navsupport" href="support.html">Support</a>
+    <button class="searchbtn" type="button" aria-label="Search the site" aria-keyshortcuts="/ Control+K"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
+    <button class="theme" type="button" aria-label="Switch between dark and light" title="Dark / light"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>
+  </nav>
+</div><span id="content" tabindex="-1"></span></header>
+<div class="search" id="search" hidden>
+  <div class="sbox" role="dialog" aria-modal="true" aria-label="Search the site">
+    <form class="sform" role="search" onsubmit="return false">
+      <svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.8" cy="6.8" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <input type="search" id="sq" placeholder="Search names, places, shelfmarks, words of the cipher&hellip;" autocomplete="off" spellcheck="false" aria-label="Search" aria-controls="sres">
+      <button type="button" class="sclose" aria-label="Close search">Esc</button>
+    </form>
+    <div class="sres" id="sres" role="listbox" aria-label="Results"></div>
+    <div class="shint"><span><kbd>&uarr;</kbd><kbd>&darr;</kbd> move</span><span><kbd>&crarr;</kbd> open</span><span><kbd>Esc</kbd> close</span><span class="sn" id="sn"></span></div>
+  </div>
+</div>
+<section class="hero">
+<div class="cipherstrip" translate="no"><span>2 &middot; 5 &middot; 7588 &middot; 34268693</span><span>94823157582 &times; 9999 + 7588 = 0948 1367 5267 0006</span><span>國 家 至 上</span></div>
+<p class="kicker">Chiang Kai-shek papers &middot; division of the telegraph code with a quotient table &middot; October 1938 &middot; explained, not a cipher to decipher</p>
+<h1>The 三字密碼 and its quotient table, 1938</h1>
+<div class="parties"><figure class="party recipient"><img src="portrait_chiang-kai-shek.jpg" width="192" height="192" decoding="async" alt="Chiang Kai-shek" title="Chiang Kai-shek: Photograph, about October 1943. Wikimedia Commons, public domain." loading="lazy"><figcaption><span class="role">to</span>Chiang Kai-shek</figcaption></figure></div><!-- /parties -->
+<p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
+<p class="sub">A 1938 proposal turns a whole telegram into one long number, divides it, and sends the remainder with a table reference for the quotient; its three worked examples come back from the cipher side exactly.</p>
+<p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-12-18">18 December 2026</time></p>
+<p class="outcome">Method: <a href="glossary.html#na">not a cipher</a></p><!-- /outcome -->
+<p class="credits">Credits &middot; <a href="contributors.html#ajbeling">Andrew Beling</a> (transcription) &middot; <a href="contributors.html#contemporary">Contemporary key or decipherment</a> (key or decipherment used)</p><!-- /credits -->
+<div class="seal found" aria-hidden="true"><span>closed</span></div>
+</section>
+<main>
+<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#document">The item</a><a href="#system">The system, as written</a><a href="#examples">The three worked examples</a><a href="#table">What the filed table is</a><a href="#measurement">How the replay was tested</a><a href="#uncertain">What remains uncertain</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Not a cipher &middot; a method document, 13 of 13 example characters replayed</span></p>
+<dl>
+  <dt>The document</dt><dd>Instructions for a 三字密碼 (&ldquo;three-character code&rdquo;), marked most secret, with three worked examples and a 31-page specimen 商數表 (quotient table). The item opens with Guo Chan&rsquo;s telegram to Chiang Kai-shek of 31 October 1938.</dd>
+  <dt>Where</dt><dd>Academia Historica (國史館), Taipei, Chiang Kai-shek papers, item 002-080102-00083-004 (40 images). Seen on the archive&rsquo;s online viewer.</dd>
+  <dt>The system</dt><dd>The telegram in standard telegraph code is run together as one number and divided by an agreed divisor (9999 in the examples). The remainder is sent as it is; the quotient is sent as a table page, a table number and an eight-figure 電鑰 that names it in the table.</dd>
+  <dt>How it was checked</dt><dd>The three examples were rebuilt from their cipher side alone with the filed table: 3 of 3 quotients and 13 of 13 characters. The pre-registered control bound failed and is kept as failed.</dd>
+  <dt>Why not a cipher</dt><dd>Nothing hidden is in the item: the clear texts of the examples are written on the same pages, and no telegram in the system has been found.</dd>
+  <dt>Still open</dt><dd>Whether the system was adopted, who compiled it, and any real telegram in it. Most table pages were seen at low size only.</dd>
+  <dt>Credit</dt><dd>Andrew Beling, with AI agents (Claude Opus 5.5), found the item, transcribed the examples and the table pages used, and replayed them (14 December 2026). No person has checked the transcription yet.</dd>
+</dl>
+</div>
+
+<h2 id="document"><span class="num">01</span> The item</h2>
+<p>The 40 images all carry the Defence Ministry&rsquo;s declassification stamp of 10 November 2016.</p>
+<table>
+<thead><tr><th>Images</th><th>Content</th></tr></thead>
+<tbody>
+<tr><td>P.1</td><td>Guo Chan (郭懺) to Chiang, Nanyue, 31 October [1938]: his radio station has not received recent telegrams, and Chen Cheng, Luo Zhuoying and Li Jilan cannot yet be reached. Received-office number 43129.</td></tr>
+<tr><td>P.2&ndash;P.4</td><td>Cover <span lang="zh" translate="no">三字密碼說明書</span>, marked <span lang="zh" translate="no">極密</span> (most secret), number 43130; its merits (absolutely secret, saving labour and material, fast); how to use the code.</td></tr>
+<tr><td>P.5&ndash;P.7</td><td>Worked examples one to three, enciphering and deciphering with the long division written out.</td></tr>
+<tr><td>P.8&ndash;P.9</td><td>Cover <span lang="zh" translate="no">商數表</span>, marked most secret; how to use the table, with the three examples&rsquo; table references.</td></tr>
+<tr><td>P.10&ndash;P.40</td><td>The quotient table in three sections, for 11-digit, 12-digit and 16-digit quotients (11, 10 and 10 pages).</td></tr>
+</tbody>
+</table>
+<p>That the instructions and the table were sent with Guo Chan&rsquo;s telegram is inferred, not written: the catalogue joins them in one item and the received-office numbers run on (43129, 43130), but P.1 does not mention them. Who compiled the system is not stated. The images carry the archive&rsquo;s licence and are not reproduced here.</p>
+
+<h2 id="system"><span class="num">02</span> The system, as written</h2>
+<ol>
+<li>Write the telegram in the standard telegraph code (<span lang="zh" translate="no">明碼</span>), four figures per character, and run the groups together as one long number.</li>
+<li>Divide it by a number agreed between the two parties, 9999 in all the examples (<span lang="zh" translate="no">此數可隨時變化</span>, it can be changed at any time). The remainder is the <b>電晶</b>, four figures.</li>
+<li>Look the quotient up in the 商數表 and replace it by its eight-figure <b>電鑰</b>. Each table has eight columns and ten rows (labelled 1&ndash;9, 0). Column 1 holds the part of the quotient above the millions, ten consecutive values per table; columns 2&ndash;8 hold the figures for the millions down to the units. The 電鑰 is the row of the high part followed by the row of each of the seven low figures. Six tables make a page.</li>
+<li>Send table page, table number, 電晶, 電鑰. Example one is sent as <b>2 5 7588 34268693</b>, with arrows on P.5 naming each part.</li>
+<li>To decipher, find the quotient from page, table and 電鑰, multiply by 9999, add the 電晶, and cut the result into four-figure groups.</li>
+</ol>
+<p>The images do not say how the receiver knows which of the three sections to use; the examples name it.</p>
+
+<h2 id="examples"><span class="num">03</span> The three worked examples</h2>
+<figure class="creveal" data-src="reveal/sanzi1938.json"></figure>
+<table>
+<thead><tr><th>Ex.</th><th>Section, page, table</th><th>電晶</th><th>電鑰</th><th>Quotient</th><th>Plain code</th><th>Clear</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>11-digit, page 2, table 5</td><td>7588</td><td>34268693</td><td>94823157582</td><td>0948 1367 5267 0006</td><td>國家至上</td></tr>
+<tr><td>2</td><td>12-digit, page 3, table 4</td><td>6836</td><td>52036999</td><td>212341925888</td><td>2123 2069 1696 0948</td><td>抗戰建國</td></tr>
+<tr><td>3</td><td>16-digit, page 1, table 5</td><td>5019</td><td>52770198</td><td>2340857441669087</td><td>2340 6233 5592 4920 5932</td><td>擁護蔣總裁</td></tr>
+</tbody>
+</table>
+<p>The high parts 9482, 21234 and 234085744 stand in the rows the 電鑰 name, in the tables seen on P.11, P.23 and P.31. In English the clear texts are &ldquo;the nation above all&rdquo;, &ldquo;fight the War of Resistance and build the nation&rdquo; and &ldquo;support Director-General Chiang&rdquo;. They are slogans of 1938: 抗戰建國 was the programme adopted by the Kuomintang&rsquo;s Extraordinary National Congress that spring, which also made Chiang the party&rsquo;s 總裁. (This background is not from the sources and was not checked here.)</p>
+
+<h2 id="table"><span class="num">04</span> What the filed table is</h2>
+<p>The filed table is a specimen, not a working key (inferred from the images). In every table read closely (P.10, P.11, P.21, P.23 table 4 and P.31 at reading size, P.12 at about 540 pixels wide) the figures in columns 2&ndash;8 run 0&ndash;9 down the rows in natural order, so the row label is just the figure plus one; some later tables leave columns 2&ndash;8 blank. Column 1 covers only a narrow band around each example: from 9380 (11-digit section), from 21080 (12-digit) and from 234085700 (16-digit), six to seven hundred values per section. A real five-character telegram has a nine-figure high part, and a table covering all of them would need about a billion rows (some seventeen million pages of six tables).</p>
+<p>So, as filed, the secret lies in the divisor and in which page and table hold a value. A working table would have to scramble the figure columns and the order of the high parts, and would still grow with the length of the message. The proposal looks like a demonstration of the idea rather than a code in service.</p>
+
+<h2 id="measurement"><span class="num">05</span> How the replay was tested</h2>
+<p>The plan, the transcription and the key were frozen before the decoder was written, and the plan&rsquo;s hash was time-stamped by DigiCert (RFC 3161, 14 December 2026, 16:54:30 GMT). Before the freeze the agent had checked the document&rsquo;s own long divisions while reading the images; that checks the clerk&rsquo;s sums, not the replay.</p>
+<ul>
+<li><b>Real key: 3 of 3 quotients and 13 of 13 characters</b>, the pass mark.</li>
+<li><b>Controls: failed the frozen bound.</b> The bound was &ldquo;best control at most 1 of 13&rdquo;; the best of 1,000 shuffled tables gave 5 of 13, the best wrong divisor (9000&ndash;9998) 2 of 13.</li>
+</ul>
+<p>The controls score because page and table already fix the high part of the quotient to within ten values, and that alone fixes the leading characters: example 3&rsquo;s 擁 comes back under all 1,000 shuffled tables and its 護 under 867. No shuffled table and no wrong divisor gives a whole example (0 of 3,000 and 0 of 2,997). That analysis was run after the frozen run and was not pre-registered. The bound was set without first checking what a control scores; the error is the project&rsquo;s, and the control is kept as failed, not re-scored.</p>
+<p>What the result shows: the transcribed numbers, the instructions and the filed table agree, and the examples come back from their cipher side alone. It is not a decipherment of an unknown text.</p>
+
+<h2 id="uncertain"><span class="num">06</span> What remains uncertain</h2>
+<ul>
+<li>No figure used in the replay is in doubt: each was transcribed at reading size on P.5&ndash;P.7, P.9, P.11, P.23 and P.31 and is cross-checked by the document&rsquo;s own division and multiplication. The grouping &ldquo;25,758 83426 8693&rdquo; on P.5 is read as 2 | 5 | 7588 | 34268693 from the arrows and labels under it.</li>
+<li>No telegram enciphered in this system has been found; the 1938&ndash;39 Chiang papers are where to look. Whether the system was adopted, and by whom it was compiled, is not stated.</li>
+<li>P.12&ndash;P.20 (P.12 at about 540 pixels wide), P.22, P.24&ndash;P.30 and P.32&ndash;P.40 were seen at low size only and are not transcribed.</li>
+</ul>
+<p>Three other method documents found in the same archive have their own pages, each a different system: the 1931 report on <a href="fengyuxiang1931.html">Feng Yuxiang&rsquo;s code books</a>, the 1933 proposal of <a href="wangqinquan1933.html">Wang Qinquan</a> and a <a href="zhongxun1939.html">training text of about 1939</a>. The last two, like this one, work on the standard telegraph code; none mentions the 三字密碼 or a quotient table.</p>
+
+<!-- texts:start -->
+<h2 id="texts">Full texts</h2>
+<p>The transcription and the decryption of every document on this page, so that the reading can be used and checked. Short files are shown here; all are in the repository.</p>
+<h3>Worked example 1: 國家至上 <span class="st found">not prose</span></h3>
+<p>A 1938 political slogan used by the compiler to demonstrate the system; the clear text is written on the same page.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sanzi1938/transcription.txt">transcription.txt</a></p><pre translate="no"># sanzi1938: transcription of the three worked examples of the 三字密碼 (&quot;three-character code&quot;)
+# Source: Academia Historica (國史館), Chiang Kai-shek papers 002-080102-00083-004 (陸軍後勤（八）), 40 images,
+# item dated 31 Oct 1938. Read on the viewer images on 14 Dec 2026 (Taipei 15 Dec) at reading size.
+# Image numbers are the viewer&#x27;s P.n. Handwritten throughout (brush for the instructions, pen for the examples).
+#
+# Format of the example lines:
+#   EX &lt;n&gt; | clear &lt;characters&gt; | plain &lt;4-digit standard telegraph codes as written&gt; |
+#   quotient &lt;as written&gt; | remainder &lt;電晶 as written&gt; | page &lt;商數表 page&gt; | table &lt;table on that page&gt; |
+#   section &lt;digits of the quotient table section&gt; | key &lt;8-digit 電鑰 as written&gt;
+# Everything on an EX line is as written on the image. Notes after &quot;##&quot; are ours.
+EX 1 | clear 國家至上 | plain 0948 1367 5267 0006 | quotient 94823157582 | remainder 7588 | page 2 | table 5 | section 11 | key 34268693
+## P.5. The dividend is written 948136752670006 (the four codes run together, leading zero dropped).
+## &quot;發電時以 25 7588 34268693&quot; with arrows: 2 = 商數表頁數, 5 = 商數表頁內表數, 7588 = 電晶, 34268693 = 代商數.
+## The B part of P.5 multiplies back: 94823157582 x 9999 + 7588 = 948136752670006 -&gt; 0948 1367 5267 0006 國家至上.
+EX 2 | clear 抗戰建國 | plain 2123 2069 1696 0948 | quotient 212341925888 | remainder 6836 | page 3 | table 4 | section 12 | key 52036999
+## P.6. Dividend written 2123206916960948. &quot;如上法找出商數例如第三頁第四表之52036999八碼為代表&quot;.
+## Receive side on P.6 multiplies back and adds 6836: 2123206916960948 -&gt; 2123 2069 1696 0948 抗戰建國 (電文二完).
+EX 3 | clear 擁護蔣總裁 | plain 2340 6233 5592 4920 5932 | quotient 2340857441669087 | remainder 5019 | page 1 | table 5 | section 16 | key 52770198
+## P.7. Dividend written 23406233559249205932. &quot;如上法找出商數例如第一頁第五表之52770198八碼為代表&quot;.
+## Receive side multiplies back and adds 5019: 23406233559249205932 -&gt; 擁護蔣總裁 (電文三完).
+#
+# The quotient table (商數表), P.8-P.40, as seen:
+# P.8 cover 商數表 極密. P.9 商數表說明 (instructions; the three examples are repeated there as A 十一位商數
+#   94823157582 -&gt; 第二頁第五表之34268693, B 十二位商數 212341925888 -&gt; 第三頁第四表之52036999,
+#   C 十六位商數 2340857441669087 -&gt; 第一頁第五表之52770198).
+# Each page holds six tables, numbered (1)(2)(3) down the left and (4)(5)(6) down the right.
+# Each table: column heads 1 to 8 (行); row labels 1 2 3 4 5 6 7 8 9 0 (列).
+# Column 1 holds the part of the quotient above the millions, one value per row, ten consecutive values per table.
+# Columns 2-8 hold one digit per row. On every page read at reading size (P.10, P.11, P.12, P.21, P.31 and the
+#   table of P.23 used below) the digits in columns 2-8 run 0 1 2 3 4 5 6 7 8 9 down rows 1 2 3 4 5 6 7 8 9 0;
+#   on several later pages (e.g. P.23 tables 1-3) columns 2-8 are left blank (seen at lower size only).
+SECTION 11 | images P.10-P.20 (section pages 1-11) | page 1 table 1 row 1 = 9380 | P.11 page 2 table 5 rows 1-0 = 9480-9489
+SECTION 12 | images P.21-P.30 (section pages 1-10) | page 1 table 1 row 1 = 21080 | P.23 page 3 table 4 rows 1-0 = 21230-21239
+SECTION 16 | images P.31-P.40 (section pages 1-10) | page 1 table 1 row 1 = 234085700 | P.31 page 1 table 5 rows 1-0 = 234085740-234085749
+## Column-1 values seen on the read pages run on by ten per table in the order (1)(2)(3)(4)(5)(6), and on by sixty
+## per page (P.10 9380-9439, P.11 9440-9499; P.21 21080-21139, P.22 21140-21199, P.23 21200-21259; P.31
+## 234085700-234085759). Later pages were seen only at low size and are not transcribed.</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sanzi1938/decryption.tsv">decryption.tsv</a></p><pre translate="no">example	section	page	table	電晶	電鑰	quotient	plain_code	reading	clear_on_image
+1	11	2	5	7588	34268693	94823157582	0948 1367 5267 0006	國家至上	國家至上
+2	12	3	4	6836	52036999	212341925888	2123 2069 1696 0948	抗戰建國	抗戰建國
+3	16	1	5	5019	52770198	2340857441669087	2340 6233 5592 4920 5932	擁護蔣總裁	擁護蔣總裁</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sanzi1938/reading.md">reading.md</a></p><pre translate="no"># sanzi1938: the three worked examples, read
+
+Each line is the clear text that `decode.py` rebuilds from the cipher side (page, table, 電晶, 電鑰) with `key.json`
+and the standard telegraph code. The same clear text is written on the images (P.5, P.6, P.7), so these are the
+compiler&#x27;s own examples, not new readings.
+
+EX 1: 國家至上
+The nation above all.
+
+EX 2: 抗戰建國
+Fight the War of Resistance and build the nation.
+
+EX 3: 擁護蔣總裁
+Support Director-General Chiang.
+
+The three are slogans of 1938 (general history, not from the item): 抗戰建國 is the programme adopted by the Kuomintang&#x27;s Extraordinary National Congress
+at Wuchang in March-April 1938, which also made Chiang Kai-shek the party&#x27;s 總裁 (Director-General).</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sanzi1938/reading.md">reading.md</a></p><pre translate="no"># sanzi1938: the three worked examples, read
+
+Each line is the clear text that `decode.py` rebuilds from the cipher side (page, table, 電晶, 電鑰) with `key.json`
+and the standard telegraph code. The same clear text is written on the images (P.5, P.6, P.7), so these are the
+compiler&#x27;s own examples, not new readings.
+
+EX 1: 國家至上
+The nation above all.
+
+EX 2: 抗戰建國
+Fight the War of Resistance and build the nation.
+
+EX 3: 擁護蔣總裁
+Support Director-General Chiang.
+
+The three are slogans of 1938 (general history, not from the item): 抗戰建國 is the programme adopted by the Kuomintang&#x27;s Extraordinary National Congress
+at Wuchang in March-April 1938, which also made Chiang Kai-shek the party&#x27;s 總裁 (Director-General).</pre></details>
+<h3>Worked example 2: 抗戰建國 <span class="st found">not prose</span></h3>
+<p>A 1938 political slogan used by the compiler to demonstrate the system; the clear text is written on the same page.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sanzi1938/transcription.txt">transcription.txt</a></p><pre translate="no"># sanzi1938: transcription of the three worked examples of the 三字密碼 (&quot;three-character code&quot;)
+# Source: Academia Historica (國史館), Chiang Kai-shek papers 002-080102-00083-004 (陸軍後勤（八）), 40 images,
+# item dated 31 Oct 1938. Read on the viewer images on 14 Dec 2026 (Taipei 15 Dec) at reading size.
+# Image numbers are the viewer&#x27;s P.n. Handwritten throughout (brush for the instructions, pen for the examples).
+#
+# Format of the example lines:
+#   EX &lt;n&gt; | clear &lt;characters&gt; | plain &lt;4-digit standard telegraph codes as written&gt; |
+#   quotient &lt;as written&gt; | remainder &lt;電晶 as written&gt; | page &lt;商數表 page&gt; | table &lt;table on that page&gt; |
+#   section &lt;digits of the quotient table section&gt; | key &lt;8-digit 電鑰 as written&gt;
+# Everything on an EX line is as written on the image. Notes after &quot;##&quot; are ours.
+EX 1 | clear 國家至上 | plain 0948 1367 5267 0006 | quotient 94823157582 | remainder 7588 | page 2 | table 5 | section 11 | key 34268693
+## P.5. The dividend is written 948136752670006 (the four codes run together, leading zero dropped).
+## &quot;發電時以 25 7588 34268693&quot; with arrows: 2 = 商數表頁數, 5 = 商數表頁內表數, 7588 = 電晶, 34268693 = 代商數.
+## The B part of P.5 multiplies back: 94823157582 x 9999 + 7588 = 948136752670006 -&gt; 0948 1367 5267 0006 國家至上.
+EX 2 | clear 抗戰建國 | plain 2123 2069 1696 0948 | quotient 212341925888 | remainder 6836 | page 3 | table 4 | section 12 | key 52036999
+## P.6. Dividend written 2123206916960948. &quot;如上法找出商數例如第三頁第四表之52036999八碼為代表&quot;.
+## Receive side on P.6 multiplies back and adds 6836: 2123206916960948 -&gt; 2123 2069 1696 0948 抗戰建國 (電文二完).
+EX 3 | clear 擁護蔣總裁 | plain 2340 6233 5592 4920 5932 | quotient 2340857441669087 | remainder 5019 | page 1 | table 5 | section 16 | key 52770198
+## P.7. Dividend written 23406233559249205932. &quot;如上法找出商數例如第一頁第五表之52770198八碼為代表&quot;.
+## Receive side multiplies back and adds 5019: 23406233559249205932 -&gt; 擁護蔣總裁 (電文三完).
+#
+# The quotient table (商數表), P.8-P.40, as seen:
+# P.8 cover 商數表 極密. P.9 商數表說明 (instructions; the three examples are repeated there as A 十一位商數
+#   94823157582 -&gt; 第二頁第五表之34268693, B 十二位商數 212341925888 -&gt; 第三頁第四表之52036999,
+#   C 十六位商數 2340857441669087 -&gt; 第一頁第五表之52770198).
+# Each page holds six tables, numbered (1)(2)(3) down the left and (4)(5)(6) down the right.
+# Each table: column heads 1 to 8 (行); row labels 1 2 3 4 5 6 7 8 9 0 (列).
+# Column 1 holds the part of the quotient above the millions, one value per row, ten consecutive values per table.
+# Columns 2-8 hold one digit per row. On every page read at reading size (P.10, P.11, P.12, P.21, P.31 and the
+#   table of P.23 used below) the digits in columns 2-8 run 0 1 2 3 4 5 6 7 8 9 down rows 1 2 3 4 5 6 7 8 9 0;
+#   on several later pages (e.g. P.23 tables 1-3) columns 2-8 are left blank (seen at lower size only).
+SECTION 11 | images P.10-P.20 (section pages 1-11) | page 1 table 1 row 1 = 9380 | P.11 page 2 table 5 rows 1-0 = 9480-9489
+SECTION 12 | images P.21-P.30 (section pages 1-10) | page 1 table 1 row 1 = 21080 | P.23 page 3 table 4 rows 1-0 = 21230-21239
+SECTION 16 | images P.31-P.40 (section pages 1-10) | page 1 table 1 row 1 = 234085700 | P.31 page 1 table 5 rows 1-0 = 234085740-234085749
+## Column-1 values seen on the read pages run on by ten per table in the order (1)(2)(3)(4)(5)(6), and on by sixty
+## per page (P.10 9380-9439, P.11 9440-9499; P.21 21080-21139, P.22 21140-21199, P.23 21200-21259; P.31
+## 234085700-234085759). Later pages were seen only at low size and are not transcribed.</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sanzi1938/decryption.tsv">decryption.tsv</a></p><pre translate="no">example	section	page	table	電晶	電鑰	quotient	plain_code	reading	clear_on_image
+1	11	2	5	7588	34268693	94823157582	0948 1367 5267 0006	國家至上	國家至上
+2	12	3	4	6836	52036999	212341925888	2123 2069 1696 0948	抗戰建國	抗戰建國
+3	16	1	5	5019	52770198	2340857441669087	2340 6233 5592 4920 5932	擁護蔣總裁	擁護蔣總裁</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sanzi1938/reading.md">reading.md</a></p><pre translate="no"># sanzi1938: the three worked examples, read
+
+Each line is the clear text that `decode.py` rebuilds from the cipher side (page, table, 電晶, 電鑰) with `key.json`
+and the standard telegraph code. The same clear text is written on the images (P.5, P.6, P.7), so these are the
+compiler&#x27;s own examples, not new readings.
+
+EX 1: 國家至上
+The nation above all.
+
+EX 2: 抗戰建國
+Fight the War of Resistance and build the nation.
+
+EX 3: 擁護蔣總裁
+Support Director-General Chiang.
+
+The three are slogans of 1938 (general history, not from the item): 抗戰建國 is the programme adopted by the Kuomintang&#x27;s Extraordinary National Congress
+at Wuchang in March-April 1938, which also made Chiang Kai-shek the party&#x27;s 總裁 (Director-General).</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sanzi1938/reading.md">reading.md</a></p><pre translate="no"># sanzi1938: the three worked examples, read
+
+Each line is the clear text that `decode.py` rebuilds from the cipher side (page, table, 電晶, 電鑰) with `key.json`
+and the standard telegraph code. The same clear text is written on the images (P.5, P.6, P.7), so these are the
+compiler&#x27;s own examples, not new readings.
+
+EX 1: 國家至上
+The nation above all.
+
+EX 2: 抗戰建國
+Fight the War of Resistance and build the nation.
+
+EX 3: 擁護蔣總裁
+Support Director-General Chiang.
+
+The three are slogans of 1938 (general history, not from the item): 抗戰建國 is the programme adopted by the Kuomintang&#x27;s Extraordinary National Congress
+at Wuchang in March-April 1938, which also made Chiang Kai-shek the party&#x27;s 總裁 (Director-General).</pre></details>
+<h3>Worked example 3: 擁護蔣總裁 <span class="st found">not prose</span></h3>
+<p>A 1938 political slogan used by the compiler to demonstrate the system; the clear text is written on the same page.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sanzi1938/transcription.txt">transcription.txt</a></p><pre translate="no"># sanzi1938: transcription of the three worked examples of the 三字密碼 (&quot;three-character code&quot;)
+# Source: Academia Historica (國史館), Chiang Kai-shek papers 002-080102-00083-004 (陸軍後勤（八）), 40 images,
+# item dated 31 Oct 1938. Read on the viewer images on 14 Dec 2026 (Taipei 15 Dec) at reading size.
+# Image numbers are the viewer&#x27;s P.n. Handwritten throughout (brush for the instructions, pen for the examples).
+#
+# Format of the example lines:
+#   EX &lt;n&gt; | clear &lt;characters&gt; | plain &lt;4-digit standard telegraph codes as written&gt; |
+#   quotient &lt;as written&gt; | remainder &lt;電晶 as written&gt; | page &lt;商數表 page&gt; | table &lt;table on that page&gt; |
+#   section &lt;digits of the quotient table section&gt; | key &lt;8-digit 電鑰 as written&gt;
+# Everything on an EX line is as written on the image. Notes after &quot;##&quot; are ours.
+EX 1 | clear 國家至上 | plain 0948 1367 5267 0006 | quotient 94823157582 | remainder 7588 | page 2 | table 5 | section 11 | key 34268693
+## P.5. The dividend is written 948136752670006 (the four codes run together, leading zero dropped).
+## &quot;發電時以 25 7588 34268693&quot; with arrows: 2 = 商數表頁數, 5 = 商數表頁內表數, 7588 = 電晶, 34268693 = 代商數.
+## The B part of P.5 multiplies back: 94823157582 x 9999 + 7588 = 948136752670006 -&gt; 0948 1367 5267 0006 國家至上.
+EX 2 | clear 抗戰建國 | plain 2123 2069 1696 0948 | quotient 212341925888 | remainder 6836 | page 3 | table 4 | section 12 | key 52036999
+## P.6. Dividend written 2123206916960948. &quot;如上法找出商數例如第三頁第四表之52036999八碼為代表&quot;.
+## Receive side on P.6 multiplies back and adds 6836: 2123206916960948 -&gt; 2123 2069 1696 0948 抗戰建國 (電文二完).
+EX 3 | clear 擁護蔣總裁 | plain 2340 6233 5592 4920 5932 | quotient 2340857441669087 | remainder 5019 | page 1 | table 5 | section 16 | key 52770198
+## P.7. Dividend written 23406233559249205932. &quot;如上法找出商數例如第一頁第五表之52770198八碼為代表&quot;.
+## Receive side multiplies back and adds 5019: 23406233559249205932 -&gt; 擁護蔣總裁 (電文三完).
+#
+# The quotient table (商數表), P.8-P.40, as seen:
+# P.8 cover 商數表 極密. P.9 商數表說明 (instructions; the three examples are repeated there as A 十一位商數
+#   94823157582 -&gt; 第二頁第五表之34268693, B 十二位商數 212341925888 -&gt; 第三頁第四表之52036999,
+#   C 十六位商數 2340857441669087 -&gt; 第一頁第五表之52770198).
+# Each page holds six tables, numbered (1)(2)(3) down the left and (4)(5)(6) down the right.
+# Each table: column heads 1 to 8 (行); row labels 1 2 3 4 5 6 7 8 9 0 (列).
+# Column 1 holds the part of the quotient above the millions, one value per row, ten consecutive values per table.
+# Columns 2-8 hold one digit per row. On every page read at reading size (P.10, P.11, P.12, P.21, P.31 and the
+#   table of P.23 used below) the digits in columns 2-8 run 0 1 2 3 4 5 6 7 8 9 down rows 1 2 3 4 5 6 7 8 9 0;
+#   on several later pages (e.g. P.23 tables 1-3) columns 2-8 are left blank (seen at lower size only).
+SECTION 11 | images P.10-P.20 (section pages 1-11) | page 1 table 1 row 1 = 9380 | P.11 page 2 table 5 rows 1-0 = 9480-9489
+SECTION 12 | images P.21-P.30 (section pages 1-10) | page 1 table 1 row 1 = 21080 | P.23 page 3 table 4 rows 1-0 = 21230-21239
+SECTION 16 | images P.31-P.40 (section pages 1-10) | page 1 table 1 row 1 = 234085700 | P.31 page 1 table 5 rows 1-0 = 234085740-234085749
+## Column-1 values seen on the read pages run on by ten per table in the order (1)(2)(3)(4)(5)(6), and on by sixty
+## per page (P.10 9380-9439, P.11 9440-9499; P.21 21080-21139, P.22 21140-21199, P.23 21200-21259; P.31
+## 234085700-234085759). Later pages were seen only at low size and are not transcribed.</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sanzi1938/decryption.tsv">decryption.tsv</a></p><pre translate="no">example	section	page	table	電晶	電鑰	quotient	plain_code	reading	clear_on_image
+1	11	2	5	7588	34268693	94823157582	0948 1367 5267 0006	國家至上	國家至上
+2	12	3	4	6836	52036999	212341925888	2123 2069 1696 0948	抗戰建國	抗戰建國
+3	16	1	5	5019	52770198	2340857441669087	2340 6233 5592 4920 5932	擁護蔣總裁	擁護蔣總裁</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sanzi1938/reading.md">reading.md</a></p><pre translate="no"># sanzi1938: the three worked examples, read
+
+Each line is the clear text that `decode.py` rebuilds from the cipher side (page, table, 電晶, 電鑰) with `key.json`
+and the standard telegraph code. The same clear text is written on the images (P.5, P.6, P.7), so these are the
+compiler&#x27;s own examples, not new readings.
+
+EX 1: 國家至上
+The nation above all.
+
+EX 2: 抗戰建國
+Fight the War of Resistance and build the nation.
+
+EX 3: 擁護蔣總裁
+Support Director-General Chiang.
+
+The three are slogans of 1938 (general history, not from the item): 抗戰建國 is the programme adopted by the Kuomintang&#x27;s Extraordinary National Congress
+at Wuchang in March-April 1938, which also made Chiang Kai-shek the party&#x27;s 總裁 (Director-General).</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sanzi1938/reading.md">reading.md</a></p><pre translate="no"># sanzi1938: the three worked examples, read
+
+Each line is the clear text that `decode.py` rebuilds from the cipher side (page, table, 電晶, 電鑰) with `key.json`
+and the standard telegraph code. The same clear text is written on the images (P.5, P.6, P.7), so these are the
+compiler&#x27;s own examples, not new readings.
+
+EX 1: 國家至上
+The nation above all.
+
+EX 2: 抗戰建國
+Fight the War of Resistance and build the nation.
+
+EX 3: 擁護蔣總裁
+Support Director-General Chiang.
+
+The three are slogans of 1938 (general history, not from the item): 抗戰建國 is the programme adopted by the Kuomintang&#x27;s Extraordinary National Congress
+at Wuchang in March-April 1938, which also made Chiang Kai-shek the party&#x27;s 總裁 (Director-General).</pre></details>
+<p class="ftext">Key: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sanzi1938/key.json">key.json</a></p>
+<!-- texts:end -->
+<!-- replay:start -->
+<figure class="sreplay" data-src="steps/sanzi1938.json"></figure>
+<!-- replay:end -->
+<h2 id="sources"><span class="num">07</span> Sources</h2>
+<ul>
+<li>Academia Historica (國史館), Taipei, Chiang Kai-shek papers (蔣中正總統文物), 特交檔案/分類資料/軍事, file 陸軍後勤（八）, item 002-080102-00083-004, catalogued as <span lang="zh" translate="no">郭懺電蔣中正電台故障未收到來電且陳誠羅卓英李及蘭尚無法聯繫，三字密碼說明書，商數表</span>, 40 images, dated 31 October 1938. Viewed on the archive&rsquo;s online viewer with a free member account; images not reproduced.</li>
+<li>No earlier account was found: a web search for <span lang="zh" translate="no">三字密碼 商數表 郭懺</span> gave nothing. The project&rsquo;s Academia Sinica harvest of 28 October 2026 carried the union-catalogue record of this item among its raw hits, not taken further there.</li>
+<li>Transcription, key file and replay: Andrew Beling with AI agents (Claude Opus 5.5), 14 December 2026.</li>
+</ul>
+<p class="muted">Transcription, key, decoder, frozen plan, run and controls: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/sanzi1938">targets/sanzi1938/</a> in the repository.</p>
+<!-- cite:start -->
+<details class="cite" id="cite"><summary>Cite this page</summary>
+<p class="citetext">Andrew Beling and Daniel Bourdeau, “The 三字密碼 (“three-character code”) and its quotient table, Chiang Kai-shek papers, October 1938”, Cyphersolver, posted 18 December 2026, repository commit 4944f81613, https://cyphersolver.com/sanzi1938.html.</p>
+<p class="citebtns"><button type="button" data-copy="Andrew Beling and Daniel Bourdeau, “The 三字密碼 (“three-character code”) and its quotient table, Chiang Kai-shek papers, October 1938”, Cyphersolver, posted 18 December 2026, repository commit 4944f81613, https://cyphersolver.com/sanzi1938.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-sanzi1938,
+  author = {Andrew Beling and Daniel Bourdeau},
+  title = {The 三字密碼 (“three-character code”) and its quotient table, Chiang Kai-shek papers, October 1938},
+  year = {2026},
+  howpublished = {Cyphersolver},
+  note = {posted 18 December 2026, repository commit 4944f81613},
+  url = {https://cyphersolver.com/sanzi1938.html}
+}">Copy BibTeX</button></p>
+</details>
+<!-- cite:end -->
+</main>
+<footer><div class="in">
+  <span>Daniel Bourdeau, December 2026 &middot; Text released under CC BY 4.0 &middot; Academia Historica (國史館), Taipei (images not reproduced); transcription and replay by Andrew Beling with AI agents</span>
+  <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="roosevelt.html" rel="prev">&larr; Roosevelt 1935</a><a href="nabih75.html" rel="next">Al-Azmah papers no. 75 undated &rarr;</a><a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=verification.yml&amp;title=Verification%3A+sanzi1938&amp;page=https%3A%2F%2Fcyphersolver.com%2Fsanzi1938.html" rel="noopener">Contest or verify this reading &#8599;</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
+</div></footer>
+<script src="cipher-reveal.js?v=2ca93935" defer></script>
+<script src="solve-replay.js?v=9e902955" defer></script>
+<script src="zoom.js?v=9e902955" defer></script>
+<script src="site.js?v=9e902955"></script>
+</body>
+</html>

@@ -1,5 +1,7 @@
 # Le Figaro, CHERY
 
+Status: no write-up (read from existing decipherment; see Sources)
+
 The clear e after 2.16,25.5.16 gives PENSÉE. Désire is already in print.
 
 1 notice, 11 of 11 cipher words read. Each bracketed word counts as a hole. The short-text rule is applied to each notice separately. It allows up to two holes.
