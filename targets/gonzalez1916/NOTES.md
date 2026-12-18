@@ -1,6 +1,6 @@
-# gonzalez1916: Arnulfo Gonzalez and Alvaro Obregon, four telegrams in the QJSV table (May 1916)
+# gonzalez1916: Arnulfo Gonzalez, Pablo Gonzalez and Alvaro Obregon, five telegrams in the QJSV table (April-May 1916)
 
-Status: read in part (121 of 138 cipher words, 87.7%, 17 holes; under the 95% bar, every unread piece with an outside blocker). 5760: 30/30, key recovered from the ciphertext alone (13 of the 30 carry a slip confirmed by a second encipherment; 17/30 are the key output verbatim). 5772, 5524 and 5766 merged on 15 December 2026 from the staging folder `gonzalez1916-fapecft`: 91/108 (84.3%, `replay_added.py`), deciphered with that key, unchanged. `docs/_replay.py` on all four: 111 of 139 words exact (79.9%), 28 marked, 0 unmarked; 707 of 734 units exact.
+Status: read in part (122 of 141 cipher words, 86.5%, 19 holes; under the 95% bar, every unread piece with an outside blocker). 5760: 30/30, key recovered from the ciphertext alone (13 of the 30 carry a slip confirmed by a second encipherment; 17/30 are the key output verbatim). 5772, 5524 and 5766 merged on 15 December 2026 from the staging folder `gonzalez1916-fapecft`: 91/108 (84.3%, `replay_added.py`), deciphered with that key, unchanged. 5893 (Pablo González, 28 April 1916) added on 18 December 2026: 1/3, read in part (see below). `docs/_replay.py` on all five: 113 of 142 words exact (79.6%), 29 marked, 0 unmarked; 722 of 749 units exact.
 
 ## Archival Source and Adjacent-Folio Vetting
 
@@ -129,6 +129,18 @@ The control scripts need NumPy and the three Project Gutenberg files listed in [
 
 Readings, translations and transcriptions by Craig Vander Galien, made with AI tools under his direction: OpenAI Codex (sign transcription, key fitting, readings and translations), Anthropic Claude (checks against the images, the regrouping by key, the hole counts), and Gemini 4 Neon with GPT-6.2 Sol as two separate transcribers of the full cipher bodies. Responsibility for the readings rests with Craig Vander Galien. The key QJSV is impossiblebearclaw’s (PR #1845).
 
+## 5893, Pablo González to Obregón (added 18 December 2026)
+
+Credit: transcription, reading and translation by Brice Dudout with AI agents (Claude); the table is impossiblebearclaw's QJSV (PR #1845), applied unchanged.
+
+| Telegram | Date | From → to | Cipher words | Holes | Read | English |
+|---|---|---|---:|---:|---:|---|
+| [5893](telegrams/5893/reading.md) | 1916-04-28 | Pablo González → Álvaro Obregón | 3 | 2 | 33.3% | [English](telegrams/5893/translation.md) |
+
+FAPECFT, Fondo Álvaro Obregón, inventory 69, fol. 52 (UNM item 495, PDF p. 53), received at Ciudad Juárez, 11 a.m. Two short runs (15 signs, rows 1-2 only) inside a clear Spanish report: the Sombrerete column set out at first light "para batir ⟦[enemigo] [Jer…]⟧ […] demás ⟦puntos⟧". *puntos* is the table's exact output. *enemio* lacks the g: the scan shows nine evenly spaced signs in that run and no sign lost, so the slip is on the sheet. *jer* is exact, but the end of the word falls under a leaf laid over the left edge of the sheet, which hides 7-9 characters at the start of each line; *Jerez* (Zacatecas, near Sombrerete) fits but is not read. Obregón's reply of 29 April (UNM 496, PDF p. 54) acknowledges a cipher report of the advance of the forces without repeating it.
+
+Why QJSV: of the 13 tables published for this correspondence, only QJSV gives Spanish on these signs. Because rows 3-4 never occur, every table QJ** gives the same output (676 tables tied at rank 1 of 456,976): this telegram confirms rows Q and J, nothing more. The sender is Pablo González, but the table is the one Arnulfo González used from Durango in May, so the telegram goes in this folder (one table per folder), not in `pablogonzalez1916` (JKGM). Controls, the second reader and the deviations from the holdout convention are in [telegrams/5893/CONTROLS.md](telegrams/5893/CONTROLS.md).
+
 ## Merge and reading check (15 December 2026)
 
 The maintainers' session moved the staging folder's telegrams, frozen inputs, controls and prior-art searches here, joined the replay (`replay.py` calls `replay_added.py`) and the pairs file (`validation.tsv`), and re-ran `docs/_replay.py`, `docs/_validate.py`, `docs/_reading_verdict.py` and `replay_added.py`. The added telegrams were read as Spanish sentences against their English translations (`reading_review` in `profile.json`, by an AI model; the scans were not compared again). The files recorded in `SHA256SUMS.txt` that now differ (`replay.py`, `replay.json`, `replay.tsv`, `validation.tsv`) were changed by this merge; the manifest is left as the record of the original submission. The control scripts were not re-run here (they need the Project Gutenberg texts).
@@ -141,6 +153,8 @@ The maintainers' session moved the staging folder's telegrams, frozen inputs, co
 - 5766: rendiion (rendición) - blocker: needs-physical-access; slip with no parallel: every sign is legible and the table gives a wrong letter; only another copy of the telegram (the other office’s copy, not among these scans) could show whose slip it is
 - 5766: re (re…), +nd?cion (…ndición) - blocker: illegible; letters lost where the paper is torn, punched or cut on the only copy
 - 5766: 1 loss of paper or text marked [gap] in the transcription (extent unknown, not counted) - blocker: illegible; the paper is torn or the line is cut on the only copy, so the number of lost words cannot be measured
+- 5893: enemio (enemigo) - blocker: needs-physical-access; one sign (g) absent: the scan shows nine evenly spaced signs and none lost; only the sending office's copy could show whose slip it is
+- 5893: jer (Jer…, possibly Jerez) and the hidden start of the next line (extent unknown, not counted) - blocker: illegible; a leaf laid over the left edge hides 7-9 characters at the start of each line on the only scan
 
 ## Escalation
 
