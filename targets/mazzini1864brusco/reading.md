@@ -1,0 +1,37 @@
+# Reading, Mazzini 1864-1868 cipher groups, key Dante Inferno XX (catalogue 11058-11061, 11063)
+#
+# Each letter: the passage with the cipher words in bold, clear text as printed in the edition, then the cipher words
+# in order (the line replay.py checks). Conventions: a cipher word is given as the key spells it; a final '.' marks a
+# word Mazzini abbreviated himself (the edition prints ', etc.' after the group); [x] is a letter the key does not give
+# for the group as printed (a correction or a supplied letter: a hole); # is a letter not read. [..] marks clear text
+# left out here. Bare numbers (56., 116., ...) are Mazzini's separate number code, not read. Translation in translation.md.
+
+## 11058: VMMCCCLII, to Vincenzo Brusco Onnis, [London], 29 April 1864 (pp. 134-136)
+
+[..] Soltanto, 56 [Bezzi] e voi guardatevi intorno per avere, appena occorrerà, qualcuno per 116. [viaggio] **friul.**, etc. e per **ancona**.
+
+⟦friul. ancona⟧
+
+## 11059: VMMCCCCXII, to Vincenzo Brusco Onnis, [London], 28 [June 1864] (pp. 239-240)
+
+Vi mandai su vostra richiesta, la formola: **il** — **settimo** — **###.**, etc. — **######** — **###.**, etc. — Poi, il giovine amico vi recò, se non lo obbliava, la conferma ch'io aspettava l'invio, da farsi subito dopo il **convegnodi** — **luned.**, etc. Nulla. [..] e inoltre i **pericoli** — anche **in** — **sviz.**, etc. aumentati. [..] Aspetto dunque **tel.**, etc. E se per caso non aveste ricevuto la formola, mutate in: **pagato**. E sia a **tivoli** di cui sapete.
+
+⟦il settimo ###. ###### ###. convegnodi luned. pericoli in sviz. tel. pagato tivoli⟧
+
+## 11060: VMMDLXXI, to Vincenzo Brusco Onnis, [London], 31 October [1864] (pp. 173-174)
+
+[..] E non vedo che i modi seguenti. Da **ancon.**, etc. e **raven.**, etc. potrebbero impadronirsi di 122. e recarsi all'altezza di **udine.**, etc. Nella seconda città v'è sotto la condotta di **calderon.**, etc. e **missir.**, etc. nuclei nostri armati. Da **parm.**, etc. e da altrove dovrebbero agire sui **tre** — **di[s]tretti** — al **diqua** — **po** assalire di notte — sparire — assalire nuovamente, se possibile, la notte dopo: scopo, trascinare rimostranze e difficoltà gravi tra i **due** — **govern.**, etc. [..] Per la seconda operazione indirizzatevi a Man[ini] — a Z[ugni] — a **tanara**. L'ultima dovrebb'essere affacciata a **most.**, etc. e ai **car.**, etc. **gen.**, etc. che sono armati.
+
+⟦ancon. raven. udine. calderon. missir. parm. tre di[s]tretti diqua po due govern. tanara most. car. gen.⟧
+
+## 11061: VMMDCII, to Maurizio Quadrio, [London], 28 November [1864] (pp. 228-230)
+
+[..] Se **most.**, etc. (chiave Br[usco]) si decidesse, bisognerebbe ch'ei potesse almeno comparire a capo d'un *nuovo* nucleo di quei dell'interno [..] Ma non vedo, ripeto — dacché il mio disegno, tendente unicamente a trascinar piati fra i due, su **distr.**, etc. non pare possibile — altra cosa possibile che **sorp.**, etc. — **vap.**, etc. in **av.**, etc. o **brindisi**. In **rav.**, etc. da quanto mi scrive **####.**, etc, pare abbiano inteso **###.**, etc. non per **sorpr.**, etc. e dicono averne uno a cui manca **#######**. Hanno 150. [Garibaldi] **vol.**, etc. Forse, se **mot.**, etc. vi si recasse egli stesso, potrebbe trarne partito.
+
+⟦most. distr. sorp. vap. av. brindisi rav. ####. ###. sorpr. ####### vol. mot.⟧
+
+## 11063: VMMMDCCCI, to Vincenzo Brusco Onnis, [Lugano], 3 November [1868] (pp. 201)
+
+Tant'è, l'operazione da me suggerita sui **distr.**, etc., mi pare importante [..] Se parte almeno dei **cinquant.**, etc., potesse procurarsi **uniform.**, etc., di **bers.**, etc. che si trovano dai rigattieri di Genova e altrove, sarebbe eccellente cosa. Intendeste che si tratterebbe di assalire di notte, dileguarsi, e possibilmente riassalire la seconda notte per nuovamente dileguarsi. [..] Aspetto sempre per sapere se riescirono a **pass.**, etc.
+
+⟦distr. cinquant. uniform. bers. pass.⟧
