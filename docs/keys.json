@@ -8504,6 +8504,14 @@
    "note": "Recovered by the contributor from the ciphertext of R5500 alone (simulated annealing on Renaissance Italian, several signs per letter; rare signs set from the words) and applied to R5553 (issue #2583); re-run independently from the ciphertext by the review (97% sign agreement). Not among the key sheets of ASMi cart. 1597/1598 (top strips scanned 17 Dec 2026). targets/verulano1514/key.tsv."
   },
   {
+   "id": "k-genova1458",
+   "label": "Key of five Sforza slips from Genoa, about 1457-1458: homophonic, 77 signs with word signs and nulls (targets/genova1458/key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Jakub Frąckiewicz (kubafracek), with Claude",
+   "year": null,
+   "note": "Recovered by the contributor from the ciphertext of R5564, R5565, R5582 (upper slip), R5583 and R5584 (issue #2611); letter values re-solved from three letters read the other two (contributor 473/479 and 429/432 signs; the review's own annealer 897 of 915 letter signs). Word signs che, perché, como, Doxe, Re de Franza, Signoria Vostra; the open rectangle read Re de Aragona as a hypothesis. Not among the alphabets of Albertoni 97 P70-P101 (compared 17 Dec 2026)."
+  },
+  {
    "id": "k-veracruz1914-clave99",
    "label": "Clave nº 99, 1914: numbers for letters and syllables, consonants in alphabetical order 63 c to 87 z (clave99-key.tsv)",
    "kind": "rebuilt here",
@@ -14138,6 +14146,12 @@
    "note": "418 of 491 cipher words of R5500 and R5553; R5553 has lost its right edge; four code signs open"
   },
   {
+   "key": "k-genova1458",
+   "target": "genova1458",
+   "how": "rebuilt from",
+   "note": "750 of 773 cipher words of five slips; the open rectangle (Re de Aragona?) and five other signs open; statistical test pass"
+  },
+  {
    "key": "k-veracruz1914-clave99",
    "target": "veracruz1914",
    "how": "rebuilt from",
@@ -16678,6 +16692,10 @@
   },
   {
    "source": "s-cyphersolver",
+   "key": "k-genova1458"
+  },
+  {
+   "source": "s-cyphersolver",
    "key": "k-veracruz1914-clave99"
   },
   {
@@ -16797,6 +16815,11 @@
   "bourdeaux1806": "Read from the ministry's French clear copies, not by a key: no Berlin key of 1806-07 was recovered or rebuilt, and Dudout's St Petersburg table of 1808 (k-bourdeaux1808) reads isolated groups only (0.8302 and 0.8065, under 0.85)."
  },
  "tried": [
+  {
+   "key": "k-albertoni97-gradi1458",
+   "target": "genova1458",
+   "note": "Blasio de Gradi, a Sforza agent in Genoa, 22 Nov 1458 (Albertoni 97 P97 left): its alphabet compared 17 Dec 2026, a different sign set (a = T ...); not the key"
+  },
   {
    "key": "k-asmi1597-96",
    "target": "r5462",

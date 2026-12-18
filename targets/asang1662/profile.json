@@ -134,6 +134,34 @@
    "kind": "verification",
    "what": "Issue #2560 (Brice Dudout, bdudout): shape sheet prepared by Claude agents, answered by Brice Dudout (not independent: he knows the reading); 3 of 3 controls correct; 3 target questions. V2 group 11 called the ordinary O group (kozdem{u} would be sure, 68/71 = 0.958), but the reader does not see the t33 of either description; Cur{f}irst group confirmed as new (value still from the word); no cross over the D groups asked. Review of 17 Dec 2026: not applied; share stays 67/71 = 0.944 until a reader who has not seen the reading checks V2 group 11.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "sibling key",
+   "what": "Escalation (siblings): DECODE R7520-R7522 (ASang 282/2, catalogue 442, slips of 5, 12, 20 Aug 1662) opened: same 23 composite groups, K443 reads sample lines (R7522 l. 1-3 'gotowosc szwedzka continuatur.'; R7520 l. 5-7 'ze szwecii posla ... od grafa Mag[nusa] ... a Franc-'). Group W (Mig4) stands for f in 'grafa' and 'Franc-' on R7520: outside evidence for Cur{f}irst. Not applied (one agent's look, no reader): applied it would give 68/71 = 0.958; share stays 67/71 = 0.944. No certain large-loop u (O2) found in the slips. Neighbours R7512, R7514 opened at their first page: clear letters in other hands. Slips not transcribed or read here.",
+   "result": "partial",
+   "technique": ["key matching"]
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "sibling key",
+   "what": "Escalation (known keys): Sanguszko key records R7515 (ASang 163/19, 18th-c. numerical homophonic table with nomenclator), R7460 and R7461 (ASang 85/3, one sign per letter) opened; none uses composite groups, none fits. wasowicz1662 (R7501) is a number code.",
+   "result": "failed",
+   "technique": ["key matching"]
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "literature search",
+   "what": "Escalation (print, clear pages): web searches in Polish for the archive unit and the phrases 'gotowość szwedzka', 'nie każdemu duchowi wierz' with 1662 and Lubomirski; local GL.htm and Tomokiyo copies grepped; DECODE records carry no decryption: no edition. No page marked clear or postscript on R7513 or R7520-R7522. Blot of front l. 7: one image only on DECODE.",
+   "result": "failed",
+   "technique": ["other"]
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "what": "Transcription doubts checked on the full-size DECODE images (AI agent, no reader): the blotted group of front l. 7 (zapowiedzie[i]li) shows its end 'lF', which only the G group (i) has; O2 (kozdem{u}) has a larger loop than the O groups around it, unresolved; W (Cur{f}irst) matches the f group of sibling R7520. Neither the blot nor W applied to the count (would give 69/71 together); share stays 67/71 = 0.944 pending a reader.",
+   "result": "partial",
+   "technique": ["other"]
   }
  ],
  "outcome": {
@@ -218,12 +246,24 @@
   "provenance": "contributed",
   "gaps": [
    {
-    "item": "Rare groups in kozdem{u} and Cur{f}irst, and {kogs}",
-    "blocker": "open-codes"
+    "item": "Rare group O2 in kozdem{u}",
+    "blocker": "open-codes",
+    "detail": "once, reverse l. 2; no certain second instance in the sibling slips R7520-R7522; the one reader's call is not independent"
+   },
+   {
+    "item": "Cur{f}irst",
+    "blocker": "open-codes",
+    "detail": "group W = f attested in the sibling R7520 ('grafa', 'a Franc-', 17 Dec 2026); not applied until a reader checks it (would give 68/71 = 0.958)"
+   },
+   {
+    "item": "{kogs}",
+    "blocker": "open-codes",
+    "detail": "letters certain; sense taken as 'kogoś'"
    },
    {
     "item": "Blotted sign in zapowiedzie[i]li",
-    "blocker": "illegible"
+    "blocker": "illegible",
+    "detail": "one image of the side only on DECODE"
    }
   ]
  }

@@ -119,6 +119,11 @@ PAGES = [
          blurb='Cipher letters of Federico da Montefeltro, count of Urbino, to the Duke of Milan, and one of Count Jacopo Piccinino in the same key: Piccinino&rsquo;s double game with the King of Aragon, the war on Sigismondo Malatesta, the plague in Urbino and the price of giving back Assisi. Jakub Fr&#261;ckiewicz matched them to Federico&rsquo;s key of 10 June 1457 in the chancery&rsquo;s register (Cremona, Albertoni 97 f. 75r) and read them; 2,428 of 2,446 cipher words read, one name sign open.',
          quote='&ldquo;me ne so acertato et charamente veduto che ello ingana Re de Aragona et mi&rdquo;',
          rights='Letters: Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 nos. 81, 82, 85, 89 and cart. 1597 no. 165, via DECODE R5555, R5556, R5559, R5563, R5465 (images not republished); key: Biblioteca Statale di Cremona, ms. Albertoni 97 f. 75r, via DECODE R2853'),
+    dict(slug='genova1458', footer_date='December 2026', label='A Sforza agent in Genoa, 1457-58', year='undated, about 1457&ndash;1458 (inferred)', y=1458.1, place='Genoa &rarr; the Duke of Milan', st='partial', stt='key from the ciphertext &middot; partial',
+         title='A Sforza agent in Genoa on the Doge and the French party: five cipher slips (about 1457&ndash;1458)',
+         blurb='Five unsigned cipher slips from Genoa in the Sforza key box in Milan (cart. 1598 nos. 90, 91, 108, 109, 110): the gentlemen of the French party press the Doge and pay for galleys, the Duke of Calabria is back at Marseille with archers and galleys, and Iacomo dal Fiescho comes to treat with the Doge, who has hay gathered in the Castelletto. One key, recovered from the ciphertext alone by Jakub Fr&#261;ckiewicz and tested on two held-out letters, reads 750 of 773 cipher words. The open rectangle read <i>Re de Aragona</i> stays a hypothesis.',
+         quote='&ldquo;Lo Doxe fa congregare grande quantit&agrave; de feno in Castelleto, signo di timore et di futura novit&agrave;&rdquo;',
+         rights='Archivio di Stato di Milano, via DECODE (images not reproduced); sign lists, key and readings by Jakub Fr&#261;ckiewicz with Anthropic Claude (issue #2611)'),
     dict(slug='sforza1597', label='Sforza cipher, cart. 1597', year='1450s&ndash;60s', y=1460.0, place='Milan', st='partial', stt='read in part',
          title='Two Sforza chancery letters in graphic signs (cart. 1597, R5464 and R5463)',
          blurb='Two Italian letters from the Sforza chancery box in Milan, each in its own alphabet of graphic signs. R5464, a report (by Federico da Montefeltro, inferred) on his envoy Pierofelice&rsquo;s mission and the King of Sicily&rsquo;s offer of a league, is deciphered with Federico&rsquo;s key sheet of 1457 at Cremona, matched by Jakub Fr&#261;ckiewicz: 943 of 953 words. R5463, a cipher teacher&rsquo;s letter to Messer Zohane Antonio, gives 241 of 251 words on Prabal Gupta&rsquo;s key as refined by Jakub Fr&#261;ckiewicz.',
@@ -5192,6 +5197,7 @@ IMAGES['alessandrosforza1452'] = None
 IMAGES['verulano1514'] = None
 IMAGES['capituli1520'] = None
 IMAGES['r5462'] = None
+IMAGES['genova1458'] = None
 IMAGES['gradi1461'] = None
 IMAGES['montefeltro1458'] = None
 IMAGES['ottocarretto1458'] = None

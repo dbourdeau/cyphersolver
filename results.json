@@ -14,6 +14,14 @@
    ],
    "rows": [
     {
+     "target": "A Sforza agent in Genoa → the Duke of Milan (Signoria Vostra), five unsigned cipher slips, ASMi Carteggio Visconteo-Sforzesco cart. 1598 nos. 90, 91, 108 (upper slip), 109, 110 (DECODE R5564, R5565, R5582, R5583, R5584; catalogue 2639, narrowed to the R5582 lower slip; contributed by Jakub Frąckiewicz, issue #2611)",
+     "date": "undated, about 1457-1458 (inferred)",
+     "landed": "17 Dec 2026",
+     "extent": "partial (750 of 773 cipher words; read in part, open avenues)",
+     "result": "**Key recovered from ciphertext-only** (Jakub Frąckiewicz with Anthropic Claude, issue #2611; reproduced here, and the held-out test repeated by the review: letter values solved from R5565, R5582, R5584 agree with his on 897 of 915 letter signs of R5564 and R5583): a homophonic cipher of 77 signs with word signs (che, perché, como, Doxe, Re de Franza, Signoria Vostra) and nine nulls. R5564 108 of 112, R5565 238 of 242, R5582 upper slip 166 of 178, R5583 102 of 102, R5584 136 of 139. The French party presses the Doge and pays for galleys; the Duke of Calabria is back at Marseille with archers and galleys; Iacomo dal Fiescho comes to treat with the Doge, who has hay gathered in the Castelletto. Statistical test pass; replay 750 of 759 words, every difference marked. Open: the open rectangle (Re de Aragona, a hypothesis, 3 places), five unexplained signs, nine clerk's slips; no key in Albertoni 97 P70-P101; prabal-rje's earlier decode without word division (PR #825).",
+     "where": "[`targets/genova1458/`](targets/genova1458/) · [write-up](https://cyphersolver.com/genova1458.html)"
+    },
+    {
      "target": "Bourbon government of the Two Sicilies in exile (Vienna) → Rome, thirteen cipher telegrams forwarded through the Bavarian legations (the tail of T19 and T20–T31), Bayerisches Hauptstaatsarchiv, Gesandtschaft Wien 1703, images 42–59 (catalogue 583, part: Code 2; contributed by Craig Vander Galien, PR #2326)",
      "date": "29 Apr 1861; 1 Apr – 16 Aug 1862",
      "landed": "14 Dec 2026",
