@@ -1,0 +1,158 @@
+{
+ "schema_version": 1,
+ "target": "timor1703",
+ "title": "Timor (Lifau), 29 Sep 1703: governor Antonio Coelho Guerreiro to King Pedro II, letter in part enciphered (AHU CU Timor Cx. 1 D. 15, Anexo 2): homophonic key K1 rebuilt from the contemporary clear copy",
+ "documents": [
+  {
+   "id": "ahu-timor-cx1-d15-anexo2",
+   "read": "not read",
+   "shelfmark": "Arquivo Historico Ultramarino, AHU_CU_TIMOR, Cx. 1, D. 15 (PT/AHU/CU/083/0001/00015), Anexo 2, images m0073-m0089 (cover m0090); contemporary clear copy 'Copia da carta q escrevo a S. Mg.e', images m0091-m0100",
+   "date": "29 September 1703",
+   "year": 1703,
+   "country": "Portugal (Timor and Solor)",
+   "route": "Lifau (Timor) -> King Pedro II, through the Conselho Ultramarino",
+   "language": "Portuguese",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio",
+     "margin"
+    ],
+    "source": "The letter is mixed (clear text with enciphered passages). A contemporary clear copy ('Copia da carta') is filed with it, and a marginal decipherment in brown ink sits on m0073.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 1888,
+    "unit": "symbols",
+    "measured": true,
+    "file": "A.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Model reader (Claude agents) on 1372x1882 JPEG copies of the AHU images, enlarged 1.6x; groups as read, doubtful ones marked '?'. A.txt = m0073, m0074, m0077 (113 passages, 1320 groups); V.txt = m0082, m0083 (48 passages, 568 groups). About 60% of the enciphered pages (m0078-m0081, m0084-m0089) are not transcribed. No AHU image is in this folder.",
+    "image_quality": "fair",
+    "notes": "AHU images carry no explicit licence: text transcriptions only, with the shelfmark."
+   },
+   "places": {
+    "from": "Lifau",
+    "to": "Lisbon"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Homophonic substitution with exactly two homophones per letter (numbers of one or two digits and digit-letter pairs such as 2x, h4, 9n), and every three-digit number a null; no nomenclator group observed. Passages are inserted in clear text.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 80,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The contemporary clear copy ('Copia da carta') filed with the letter, and the marginal decipherment on m0073. The content is probably also summarised or printed in Humberto Leitao, 'Vinte e oito anos de historia de Timor (1698 a 1725)', 1952 (not consulted online). No study of the cipher or of its key was found. Prior art searched 2 Nov 2026 and re-checked 20 Dec 2026: nothing in the repository (clone at 87f0c4ba) or in pull requests; issue #218 (closed) lists this letter as a lead with its validated key.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout directed the work; Claude agents transcribed the images, built the key and ran the measure. No human read the images.",
+  "models": [
+   "unknown"
+  ],
+  "first_date": "2026-11-02",
+  "last_date": "2026-11-02"
+ },
+ "solution": [
+  {
+   "date": "2026-11-02",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Key K1 rebuilt by hard-EM alignment of the enciphered groups of m0073, m0074 and m0077 to the clear copy, reviewed by hand, frozen, then applied once to the held-out passages of m0082-m0083 against 200 shuffled keys.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-11-02",
+   "verdict": "not applicable",
+   "notes": "46 held-out passages, 542 groups (2 unknown), reference 385 letters: character agreement 0.940, word agreement 0.787 (reported, not decisive); best of 200 shuffled keys 0.338 (median 0.242); threshold 0.85 and best witness + 0.30 = 0.638 met. The protocol was hashed before the transcription, key and transcriptions frozen by SHA-256 before the measure, but only on this machine (PR #1014 convention not met). Reference = the contemporary clear copy; no human second reader."
+  },
+  "class": "not read",
+  "verification": [
+   "statistical test",
+   "independent clear copy"
+  ],
+  "method": "key recovered based on adjacent plaintext",
+  "key": "recovered",
+  "method_basis": "The key is rebuilt from the clear copy of the same letter filed with it (and the marginal decipherment on m0073), so the plaintext is contemporary and not new.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "provenance": "project",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "Key K1 rebuilt and measured once (Claude agents)",
+    "date": "2026-11-02"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "The clear copy 'Copia da carta q escrevo a S. Mg.e' and the marginal decipherment filed with the letter in the Arquivo Historico Ultramarino (Lisbon), made at the time by or for Antonio Coelho Guerreiro. Images consulted, none reproduced here.",
+    "source": "https://digitarq.ahu.arquivos.pt/details?id=1400770"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "enciphered passages of m0078-m0081 and m0084-m0089 (about 60% of the enciphered pages) are not transcribed",
+    "blocker": "workable",
+    "detail": "K1 would decode them mechanically; their clear text is the contemporary copy, so a decoding adds no new reading."
+   },
+   {
+    "item": "no other enciphered letter in this cipher found",
+    "blocker": "no-key-material",
+    "detail": "AHU Timor Cx. 1 D. 13-14, 17, 18 (all views swept) are in clear; other Timor, Goa and Macau series are not checked."
+   }
+  ],
+  "notes": "Key only, no new reading: the plaintext is the contemporary clear copy filed with the letter.",
+  "fraction_read": 0,
+  "fraction_read_method": "estimated",
+  "fraction_read_source": "no new reading claimed; the key covers all 23 letters and decodes the transcribed passages (about 40% of the enciphered pages) to the contemporary text.",
+  "key_file": "K1_key.tsv",
+  "texts": [
+   {
+    "doc": [
+     "ahu-timor-cx1-d15-anexo2"
+    ],
+    "label": "Transcribed passages (m0073, m0074, m0077, m0082, m0083) decoded with K1",
+    "transcription": "V.txt",
+    "decryption": "decodage-A-V-K1.tsv",
+    "language": "pt",
+    "state": "decoded, not read",
+    "summary": "Decoding of 161 transcribed passages beside the contemporary clear text; K1 reproduces 94% of the letters of the held-out passages."
+   }
+  ],
+  "key_evidence": "Frozen key K1 applied once to the 46 passages of m0082-m0083 held out before any key: characters 0.940, best of 200 shuffled keys 0.338; reference is the contemporary clear copy."
+ }
+}
