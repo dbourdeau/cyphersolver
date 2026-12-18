@@ -123,7 +123,7 @@ other transcription is Brice Dudout's own atlas and his shape-sheet answers (iss
 
 ## Remaining gaps
 
-- The value of the rare group in kozdem (O2, once, reverse l. 2) - settled by one human reader on 18 Dec 2026 (the ordinary O); not yet confirmed by a second reader; no certain second instance in the sibling slips.
+- The value of the rare group in kozdem (O2, once, reverse l. 2) - blocker: open-codes; judged the ordinary O by one human reader on 18 Dec 2026 (word counted as sure); not yet confirmed by a second reader; no certain second instance in the sibling slips.
 - Cur{f}irst - blocker: open-codes; group W = f now attested in the sibling R7520 ("grafa", "a Franc-"), not yet applied until a reader checks it.
 - The reading of {kogs} - blocker: open-codes; letters certain, sense taken as "kogoś".
 - The blot in zapowiedzie[i]li - blocker: illegible; only one image of the side on DECODE.
