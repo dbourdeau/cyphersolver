@@ -85,11 +85,11 @@ The lead made a rough pass before reading B's text. B worked from the same scan 
 
 ## Remaining gaps
 
-- Words 5 and 17 - blocker: too-short. Both need a letter changed. The reply on 5 March names J. M. Terán. Word 44 supplies JIMENES exactly. Neither repair is a direct match in its first occurrence.
-- Words 12, 16 and 19–20 - blocker: too-short. The expansion of PPMD, the given name Basilio, the precise place and the intended abbreviation remain unconfirmed. A sending draft, dated report or specific reply could settle them.
-- Words 14–15, 18, 23–25, 28, 31–32, 35–36, 45, 49, 55 and 63 - blocker: too-short. No original encipherment sheet or parallel clear text explains the departures from the rule. All 15 repairs are in edits.tsv.
+- Words 5 and 17 - blocker: illegible. Both need a letter changed. The reply on 5 March names J. M. Terán. Word 44 supplies JIMENES exactly. Neither repair is a direct match in its first occurrence. Garbled in transmission: the Mexico City copy repeats every one of the 27 defects, so there is no independent witness.
+- Words 12, 16 and 19–20 - blocker: illegible. The expansion of PPMD, the given name Basilio, the precise place and the intended abbreviation remain unconfirmed. A sending draft, dated report or specific reply could settle them. Garbled in transmission: the Mexico City copy repeats every one of the 27 defects, so there is no independent witness.
+- Words 14–15, 18, 23–25, 28, 31–32, 35–36, 45, 49, 55 and 63 - blocker: illegible. No original encipherment sheet or parallel clear text explains the departures from the rule. All 15 repairs are in edits.tsv. Garbled in transmission: the Mexico City copy repeats every one of the 27 defects, so there is no independent witness.
 - Worn impressions, chiefly 1.26, 2.1, 2.35–36, 3.1, 4.46 and 6.21 - blocker: illegible. Best readings are given above. A different photograph or original sheet would help.
-- H/Q absent and E/R exceptional - blocker: too-short. The second transmission repeats the text. A different cryptogram from this group could test the four rule-only values. None located.
+- H/Q absent and E/R exceptional - blocker: no-key-material. The second transmission repeats the text. A different cryptogram from this group could test the four rule-only values. None located.
 
 ## Escalation
 

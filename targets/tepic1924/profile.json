@@ -223,6 +223,14 @@
         "holes": 21,
         "read_share": 0.687,
         "floor_used": false,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2627 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-18",
+          "note": "Read reading.md as Spanish sentences against decryption.txt and edits.tsv: the message is coherent from the addressee line to 'calle Durango 42'. 21 of 67 words are emended (27 letters, all marked); the weakest is 'por telégrafo comunicara'. Reran verify.py (340/340 round trip, 313 exact) and recover.py (line 5 selects reversed QWERTY alone among 100 layouts). Scan not opened."
+        },
         "summary": "Hernández relays J. M. Terán’s request for news of a messenger and orders. A separate service telegram identifies Terán and Samuel Yúdico as holders of the key. Calles’s office reported lacking it.",
         "note": "Clear 13 and 42 excluded. The unedited output preserves 70 groups. After excluding 13 and joining two pairs, 67 encrypted words remain. Four proposed readings remain expressly tentative. The other transmission is a comparison witness."
       }
@@ -231,18 +239,18 @@
     "gaps": [
       {
         "item": "Words 5 and 17",
-        "blocker": "too-short",
-        "detail": "Both need a letter changed. The reply on 5 March names J. M. Terán. Word 44 supplies JIMENES exactly. Neither repair is a direct match in its first occurrence."
+        "blocker": "illegible",
+        "detail": "Both need a letter changed. The reply on 5 March names J. M. Terán. Word 44 supplies JIMENES exactly. Neither repair is a direct match in its first occurrence. Garbled in transmission: the Mexico City copy repeats every one of the 27 defects, so there is no independent witness."
       },
       {
         "item": "Words 12, 16 and 19–20",
-        "blocker": "too-short",
-        "detail": "The expansion of PPMD, the given name Basilio, the precise place and the intended abbreviation remain unconfirmed. A sending draft, dated report or specific reply could settle them."
+        "blocker": "illegible",
+        "detail": "The expansion of PPMD, the given name Basilio, the precise place and the intended abbreviation remain unconfirmed. A sending draft, dated report or specific reply could settle them. Garbled in transmission: the Mexico City copy repeats every one of the 27 defects, so there is no independent witness."
       },
       {
         "item": "Words 14–15, 18, 23–25, 28, 31–32, 35–36, 45, 49, 55 and 63",
-        "blocker": "too-short",
-        "detail": "No original encipherment sheet or parallel clear text explains the departures from the rule. All 15 repairs are in edits.tsv."
+        "blocker": "illegible",
+        "detail": "No original encipherment sheet or parallel clear text explains the departures from the rule. All 15 repairs are in edits.tsv. Garbled in transmission: the Mexico City copy repeats every one of the 27 defects, so there is no independent witness."
       },
       {
         "item": "Worn impressions, chiefly 1.26, 2.1, 2.35–36, 3.1, 4.46 and 6.21",
@@ -251,7 +259,7 @@
       },
       {
         "item": "H/Q absent and E/R exceptional",
-        "blocker": "too-short",
+        "blocker": "no-key-material",
         "detail": "The second transmission repeats the text. A different cryptogram from this group could test the four rule-only values. None located."
       }
     ],
