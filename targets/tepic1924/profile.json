@@ -1,0 +1,309 @@
+{
+  "schema_version": 1,
+  "target": "tepic1924",
+  "title": "Roberto Hernández Fernández to Plutarco Elías Calles, Tepic to Torreón, 3 March 1924 (catalogue 10816)",
+  "documents": [
+    {
+      "id": "CFCE_3430",
+      "read": "read in part",
+      "shelfmark": "FAPECFT, Archivo Plutarco Elías Calles, El Colegio de México, MX CM_CFCE_0020_3430, p. 1. UNM Calles 3520 is the same sheet.",
+      "date": "3 Marzo de 924",
+      "year": 1924,
+      "country": "Mexico",
+      "route": "Tepic, Nayarit to Torreón, Coahuila",
+      "places": {
+        "from": "Tepic",
+        "to": "Torreón"
+      },
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 340,
+        "distinct": 24,
+        "unit": "letters",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://repositorio.colmex.mx/downloads/p2677087g?locale=es",
+        "image_quality": "fair",
+        "notes": "One telegram, then a file cover. Two AI first passes, shared working environment, later joint interpretation. See NOTES.md for alternatives. The two digits and internal dash are preserved outside the count."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "A–Z paired with the 26 QWERTY letter keys in reverse. Four assignments rest on layout alone. Most source spaces are lexical.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "keyword-derived",
+    "word_division": "partial",
+    "doubled_letters": "written twice",
+    "sibling_key": "Another transmission of the same message appears in MX CM_CFCE_0020_3752, p. 17. No second distinct use confirmed. The keyword field represents the reversed keyboard permutation."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "No earlier solution located in the searches recorded in NOTES.md. Priority remains unproved."
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "fauxnatty selected the target, supplied the public source links and directed research and tool use. fauxnatty checked source/named-key.png and the five flagged scan crops in the local README by eye. The remaining bulk transcription and archive screening were AI-assisted by Codex.",
+    "tools": [
+      "Poppler, Pillow and NumPy for the scan",
+      "Python scripts with the project Spanish lexicon",
+      "Web search, GitHub, Exa, Tavily, Scite and Agent Reach for documentary checks",
+      "Local Tesseract Spanish OCR and Apple Vision trial for archival screening, checked against images"
+    ],
+    "models": [
+      "OpenAI Codex (main session, exact runtime setting unverified)",
+      "gpt-6.3-astra (two Medium subagents)"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-17",
+    "last_date": "2026-12-17"
+  },
+  "solution": [
+    {
+      "date": "2026-12-17",
+      "kind": "access",
+      "what": "Read the Colmex packet. The UNM copy is the same image. No interlinear or file decipherment.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "transcription",
+      "what": "Two AI first passes on the same scan before exchanging readings. Watermark, faint type and the left rule caused disagreements.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "statistics",
+      "what": "Repeated PYC, M YV and AMOM, the ending CDUC and a high coincidence rate suggested fixed substitution. Final IC 0.0678293.",
+      "result": "worked",
+      "technique": [
+        "frequency analysis",
+        "repeat/pattern analysis"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "hypothesis",
+      "what": "FC as de and YV as un fail across the long words.",
+      "result": "failed",
+      "technique": [
+        "crib testing"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "hypothesis",
+      "what": "Spanish anchors including QUE, PARA, RUEGOLE and RELATIVO yielded repeated assignments. In alphabetic order they suggest the reversed QWERTY keyboard.",
+      "result": "worked",
+      "technique": [
+        "manual reconstruction",
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "reading",
+      "what": "Recovered continuous sense through CALLE DURANGO. Preserved defective forms. Joined two pairs of groups and tested proposed words against the image.",
+      "result": "partial",
+      "technique": [
+        "contextual inference"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "verification",
+      "what": "Compared type impressions and revised 3.1 to B and 4.46 to L after the second pass. The latter remains uncertain. All departures from the chosen literal output are marked.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "literature search",
+      "what": "Compared the December Jiménez letter and the February Cuevas exchange after proposing names. Confirmed route, plausible people and communications setting. No matching earlier reading or second use identified.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "solver",
+      "what": "Retrospective line 5 replication. Injective word patterns in the project Spanish lexicon give one six-word phrase. The reverse keyboard alone fits 15 assignments among 100 structured layouts.",
+      "result": "worked",
+      "technique": [
+        "exhaustive search",
+        "repeat/pattern analysis",
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "verification",
+      "what": "Round trip of 340 letters. Project replay finds 313 letters unchanged, 27 marked changes, zero silent changes. No preregistered or blind test. The Obregón 1923 sign table disagrees on 20/20.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "literature search",
+      "what": "UNM 3714 / Colmex 3752 pp. 17–20. Mexico City copy of the ciphertext and the service exchange. On 5 March the sender names J. M. Terán and Samuel Yúdico. Terán was proposed before this find. The identification of Yúdico is new to this study. Only the Torreón copy is scored.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "verification",
+      "what": "Fixed key, 333/340 aligned cells alike in the working transcripts, including repeated JKFCDCI giving JIMENES. Removed conjecture marks from Terán and first Jimenes, retaining brackets. Excerpts from eight other telegrams gave no match. Four have clear counterparts. See WITNESSES.md.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 340 tokens, 24 types, es-modern order 4: reading -3.037 per letter; random keys -7.786 (z 7.4); key annealed onto shuffled ciphertext best -4.343 (mean -4.484, z 16.2); annealer on the real text -2.892. Verdict: pass.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-17",
+      "model": "es-modern",
+      "file": "validation.tsv",
+      "tokens": 340,
+      "types": 24,
+      "tokens_per_type": 14.17,
+      "score": -3.037,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -7.786,
+          "sd": 0.643,
+          "max": -6.152,
+          "z": 7.4,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -4.484,
+          "sd": 0.089,
+          "max": -4.343,
+          "z": 16.2,
+          "p": 0.1429
+        }
+      },
+      "power": -2.892,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -3.037; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.892"
+    },
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Repeats and Spanish word patterns exposed the keyboard permutation before the archival comparison. No corresponding clear passage, prior key or translation was used.",
+    "key_evidence": "The keyboard rule reproduces the literal text. The Hernández reply dated 5 March names the key holders but gives no alphabet. Colmex 3752 repeats the same message. The Cuevas pair and Jiménez letter corroborate context only.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.687,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "reading.md, cipher spans only. v10_relabel.measure_detail and replay.json agree on 46/67 unchanged words, with 21 marked.",
+    "verification": [
+      "historical consistency",
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "fauxnatty",
+        "role": "solution",
+        "date": "2026-12-17",
+        "note": "Directed the AI-assisted transcription, ciphertext-only key recovery, historical research and local verification with OpenAI Codex."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "CFCE_3430",
+        "label": "Tepic, 3 March 1924",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "english.txt",
+        "language": "es",
+        "state": "read in part",
+        "cipher_markup": "⟦⟧",
+        "cipher_words": 67,
+        "holes": 21,
+        "read_share": 0.687,
+        "floor_used": false,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2627 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "independent": true,
+          "date": "2026-12-18",
+          "note": "Read reading.md as Spanish sentences against decryption.txt and edits.tsv: the message is coherent from the addressee line to 'calle Durango 42'. 21 of 67 words are emended (27 letters, all marked); the weakest is 'por telégrafo comunicara'. Reran verify.py (340/340 round trip, 313 exact) and recover.py (line 5 selects reversed QWERTY alone among 100 layouts). Scan not opened."
+        },
+        "summary": "Hernández relays J. M. Terán’s request for news of a messenger and orders. A separate service telegram identifies Terán and Samuel Yúdico as holders of the key. Calles’s office reported lacking it.",
+        "note": "Clear 13 and 42 excluded. The unedited output preserves 70 groups. After excluding 13 and joining two pairs, 67 encrypted words remain. Four proposed readings remain expressly tentative. The other transmission is a comparison witness."
+      }
+    ],
+    "key_file": "key.tsv",
+    "gaps": [
+      {
+        "item": "Words 5 and 17",
+        "blocker": "illegible",
+        "detail": "Both need a letter changed. The reply on 5 March names J. M. Terán. Word 44 supplies JIMENES exactly. Neither repair is a direct match in its first occurrence. Garbled in transmission: the Mexico City copy repeats every one of the 27 defects, so there is no independent witness."
+      },
+      {
+        "item": "Words 12, 16 and 19–20",
+        "blocker": "illegible",
+        "detail": "The expansion of PPMD, the given name Basilio, the precise place and the intended abbreviation remain unconfirmed. A sending draft, dated report or specific reply could settle them. Garbled in transmission: the Mexico City copy repeats every one of the 27 defects, so there is no independent witness."
+      },
+      {
+        "item": "Words 14–15, 18, 23–25, 28, 31–32, 35–36, 45, 49, 55 and 63",
+        "blocker": "illegible",
+        "detail": "No original encipherment sheet or parallel clear text explains the departures from the rule. All 15 repairs are in edits.tsv. Garbled in transmission: the Mexico City copy repeats every one of the 27 defects, so there is no independent witness."
+      },
+      {
+        "item": "Worn impressions, chiefly 1.26, 2.1, 2.35–36, 3.1, 4.46 and 6.21",
+        "blocker": "illegible",
+        "detail": "Best readings are given above. A different photograph or original sheet would help."
+      },
+      {
+        "item": "H/Q absent and E/R exceptional",
+        "blocker": "no-key-material",
+        "detail": "The second transmission repeats the text. A different cryptogram from this group could test the four rule-only values. None located."
+      }
+    ],
+    "notes": "All positions have a mechanical output. The alphabet is structurally inferred for H, Q, E and R. The proposed Spanish requires editorial repair. No external reading grade supplied."
+  }
+}

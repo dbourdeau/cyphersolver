@@ -293,3 +293,11 @@ a different measure and is left as recorded. Main new readings: "nie może" (80 
 slip), "d'Aiguillon" (109 for 119), and "możesz nay lepiey" for the run 613 339 379 175 377. `docs/_check_reading.py` scores the
 file 0.377: its Polish word list covers only 0.565 of the clean reading text (18th-century spellings such as iey, swoiey,
 mięszkanie), so the check says little here. AI work; no person has checked the reading against the image.
+
+Issue #2635 (Vincent Johansson, GitHub OrjanLax345, AI-assisted, 17 Dec 2026), checked at the round-14 review on the _max image of
+scan 584: L04 group 8 is 1055 (Hrabia de Vergennes, a homophone of 1056 already in key v5), not 1035, so that hole closes as a sure word;
+L10 last group is 180 nie (one two-humped 8, as in 684 just before), giving {stanie} with the cut of 684 left out; L09 620c is a
+one-figure slip for 630c, {należy}. Page B now has **132 of 143 sure (0.923)**, 140 with eight probable words, and one hole
+(1019 79 109). Still under 95 % sure, so read in part. The contributor counts 145 words by adding "Hrabia de Vergennes" after the
+clear-coded "Hrabi de"; here the name is counted once. Key v5 unchanged.
+Brice Dudout's READING_s584_dudout.md and his transcription tx_s584_dudout.txt (dudout/) were left for him to update with these three groups. Nothing in his dudout/ folder was changed; the 132 of 143 count above is the 18 Dec review's recount of his count text with the three groups applied (Hrabi de counted once), and his count files will match it once he updates them.

@@ -376,6 +376,12 @@
    ],
    "what": "PR review of #2530 (AI agent, for the maintainers): the contributor's snippet run against key.tsv: GATHI NKBCB = m a d e r and BTFCO ZBGQT = ? s t r o ? (9 of 9 complete pairs; chance about 5e-4 per five pairs); sheet v19 on the same groups gives question marks only, as Narváez (p. 28) says the system was not the one of the Sirión Sarabia letter. Filed as decoded, not read, outside the count.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "reading",
+   "what": "Issue #2636 (Vincent Johansson, OrjanLax345, AI-assisted): the whole wire CMXV.16.1561.12-13 (Vázquez Gómez to Madero, 19 Apr 1911) transcribed and decoded with key.tsv unchanged; besides armisticio, de paz and trato (issue #2215): triunfo está (zt/zo, mk/mj repaired), tregua (gt/go, hb/wb repaired, a fused to atratare), con Méx (n, x clear). Reproduced at the round-14 review from the CEHM scan and the card; 45 of 48 words read (93.8%), outside the 39 of 41; the pencil notes of the time (armisticio, riunf, esta, co mex, '(No se entiende)') recorded as a partial period decipherment.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -446,6 +452,13 @@
     "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: applied the Clave G.A. card to the wire CMXV.16.1561.12-13 and compared it with the sender's memoir text (armisticit, de paz, trato); no solve credit asked",
     "date": "2026-12-14",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/2215"
+   },
+   {
+    "who": "johansson",
+    "role": "transcription",
+    "note": "full transcription and decoding of the wire CMXV.16.1561.12-13 with the Clave G.A. card (triunfo está, tregua, con Méx)",
+    "date": "2026-12-17",
+    "source": "issue #2636"
    },
    {
     "who": "williamsv",
