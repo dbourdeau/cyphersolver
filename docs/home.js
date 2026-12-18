@@ -25,7 +25,7 @@
   // a button over it; a link to anything inside a folded section opens it first.
   const setOpen=(s,on)=>{ s.classList.toggle('open',on); const b=s.querySelector('.fold-btn');
     b.setAttribute('aria-expanded',String(on)); b.setAttribute('aria-label',(on?'Hide: ':'Show: ')+b.dataset.name); };
-  [['#scoreboard',s=>{ const b=s.querySelector('.sb-big b'); return b?b.textContent+' keys recovered':''; }],
+  [['#scoreboard',s=>{ const b=s.querySelector('.progress-summary h3'); return b?b.textContent:''; }],
    ['.browse',s=>{ const m=/([\d,]+) write-ups/.exec(s.textContent); return m?m[1]+' write-ups':''; }],
    ['.catq',s=>{ const m=/^\s*([\d,]+)/.exec((s.querySelector('p')||{}).textContent||''); return m?m[1]+' open':''; }],
    ['#contributors',()=>'sources']].forEach(([q,hint])=>{
