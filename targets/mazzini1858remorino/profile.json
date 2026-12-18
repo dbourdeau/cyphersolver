@@ -117,8 +117,8 @@
   },
   "class": "read in part",
   "key": "recovered",
-  "method": "read with known key",
-  "method_basis": "The key text was recovered by testing verse passages; the system is Mazzini's known verse index (mazzini1859_lugano, mazzini1864brusco, mazzini1870). The key lines are those of Mazzini's own 1843 edition of Dante.",
+  "method": "read after matching with key from external sources",
+  "method_basis": "No key was known for this letter: the key text was found by matching short verse passages against the groups, and control.py tests the match; the system is Mazzini's known verse index (mazzini1859_lugano, mazzini1864brusco, mazzini1870). The key lines are those of Mazzini's own 1843 edition of Dante.",
   "key_evidence": "Purgatorio XXIV 145-147 gives ten place-name abbreviations that fit the clear text: Gen[ova], Lomb[ardia], Duc[ati] e Tosc[ana], Lun[igiana], Liv[orno], Par[ma], R[e]co, Riv[iera], plus vap[ori] and fuc[ili]. The edition's wording 'degli' and 'dai fiori' is fixed by LOMB, TOSC and FUC. Mazzini's letter VCIV (21 Aug 1858) to the same group says 'three lines alone are few' and asks for 'someone on the English steamers'.",
   "verification": [
    "key confirms",
@@ -163,7 +163,13 @@
     "holes": 1,
     "read_share": 0.909,
     "summary": "If the Muratist plot breaks out in Genoa, Mazzini wants the flag of Italian unity raised at once elsewhere: Genoa, else Lombardy, else the Duchies and Tuscany (Lunigiana, Livorno, Parma); check the rifles at Recco and on the Riviera.",
-    "note": "1 marked letter in 11 cipher words."
+    "note": "1 marked letter in 11 cipher words.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2659 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-17",
+     "note": "Decode reproduced from KEY_TEXTS.md and transcription.txt (11/11 outputs identical); all groups checked on archive.org scrittieditiedin61mazz n100 (p. 85). 10/11 abbreviated place and object names fit the clear sentences (Gen., Lomb., Duc., Tosc., Lun., Liv., Par., Riv., fuc., vap.); r[e]co marked. Short words only, but the shuffle control (max 1/10 in 2000) rules out chance."
+    }
    }
   ]
  }
