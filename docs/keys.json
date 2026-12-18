@@ -1,6 +1,143 @@
 {
  "keys": [
   {
+   "id": "k-covert-digits",
+   "label": "John Covert's daybook digit shapes: 14 shapes for the ten decimal digits, one per sign (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "obvioussss, with OpenAI Codex",
+   "year": null,
+   "note": "Recovered from the arithmetic of one reproduced calendar page (Mazow 2003, inside front cover): six relations leave one nonzero assignment; nine more agree, a second transcription gives the same key, base ten left to right is the only base and direction that admits a solution. Year of the page probably 1946, not checked. targets/covert1935/key.tsv."
+  },
+  {
+   "id": "k-ferrara1551-figures",
+   "label": "Partial figure key of the anonymous memorandum to Cosimo I, June 1551: letter homophones (a = 17, 37, 84), 15 et, 41 che (key.tsv, 44 codes)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien, with OpenAI Codex",
+   "year": 1551,
+   "note": "Fitted on ASF MdP 407 c. 86r from the ciphertext, checked on 86v and frozen before 87r-87v were decoded; compared afterwards with Canestrini and Desjardins (1865) doc. X: 90 words in 21 passages, 23 on the reserved folios. targets/ferrara1551/key.tsv."
+  },
+  {
+   "id": "k-slater1888-macdonald-vanhorne-may1891",
+   "label": "Slater's Telegraphic Code (1888) with Brown's addition 1013 for Macdonald's wire to Van Horne of 13 May 1891 (code row + 1013 = plain row, mod 25000)",
+   "kind": "scholar's key",
+   "by": "Matthew Brown",
+   "year": 1891,
+   "found": 2021,
+   "note": "Brown's sheet (row 557813, dated 13/05/1891) gives the addition 1013 and 28 of the 29 words; applied here unchanged, the ninth word launching (13014) giving Maw (14027). targets/macdonald1891_algoma/key.tsv."
+  },
+  {
+   "id": "k-whitworth1708-code",
+   "label": "Charles Whitworth's numerical code, Moscow 1708: letters 31-141, syllables 146-481, words from 494, names high (1415 Archangel, 1423 Czar); 246 numbers (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling, with AI agents",
+   "year": 1708,
+   "note": "Built from the decipherment the Secretary of State's office wrote above the groups on TNA SP 91/5 stamped ff. 90 and 110 (tiers S 139, A 62, B 45), frozen, and tested once on the bare duplicate stamped f. 49: 69 of 78 covered groups fit the 1886 print (0.885; shuffled 99th percentile 0.17). 236 is almost certainly st, not post. targets/whitworth1708/key.tsv."
+  },
+  {
+   "id": "k-pavia1548-table",
+   "label": "The bishop of Pavia's numerical table, 1548-1554: 1-5 open a pair, other figures stand alone, the cut restarts on each row; letters, word signs and names (key.tsv, 70 units, seven open)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien, with Claude Fable and other AI tools",
+   "year": 1548,
+   "note": "Rebuilt from the Florentine chancery's decipherment on ASF MdP 424 c. 135r set against the figures of c. 136r-v; reproduces the chancery's text on MdP 393 c. 262, 399 c. 642, 426 cc. 159, 501 and 504 (0.77-0.84 against at most 0.56 for 5,000 control draws). The contemporary key is very probably ASF SIVol3 no. 58 (DECODE R6053); no value compared. targets/pavia1548/key.tsv."
+  },
+  {
+   "id": "k-torstenson1645",
+   "label": "Torstenson-Rákóczi homophonic table of 1645: figures 1-115, five per common letter, German w as uu; nulls 116-178 and 277-299; code groups 209, 220, 6300, 8500 (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Viktor Kvant, with AI agents",
+   "year": 1645,
+   "note": "Recovered by annealing with a 17th-century German model on 1,838 groups of Riksarkivet R0001382 images 83R-84L and 63L-63R, no cribs; extended on the treaty pages 35 and 37 to 111 of 115 figures. Two held-out tests (RFC 3161): German 84R 0.808, Latin 79R 0.632, both validated. targets/torstenson1645/key.tsv."
+  },
+  {
+   "id": "k-horn1630",
+   "label": "Horn-Banér homophonic table as rebuilt from Horn's glossed letters of Oct-Nov 1630: 13-33, 34-53, 76-98 in alphabetical blocks, å ä ö on 58-66, a square for E. K. Mt. (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Viktor Kvant, with AI agents",
+   "year": 1630,
+   "note": "Rebuilt from the period interlinear decipherments of Riksarkivet R0000795 images 78 and 122 (262 groups, no contradiction) and applied to the bare image 79. The same table as the DECODE key record R4122 (Ciphera cum Dno Gustavo Horn, Dn. Johanne et Carolo Bannerio): 63 of 64 shared figures agree. targets/horn1630/key.tsv."
+  },
+  {
+   "id": "k-wartenberg1632",
+   "label": "Hohenzollern-Wartenberg sign cipher, Munich 1632: 17 signs, some with two or three letters (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "William L. L. Williams V with Anthropic Claude",
+   "year": 1632,
+   "note": "Rebuilt from the receiving clerk's marginal decipherment of seven passages on NLA Osnabrück Rep 100 Abschnitt 1 Nr. 43 fol. 493r; leaving one passage out gives 647 of 648 letters. Not the key of osnabruck1633. targets/wartenberg1632/key.tsv."
+  },
+  {
+   "id": "k-osnabruck1633",
+   "label": "Osnabrück letter cipher of 1633: vowels 1-5, tens 10-90 for b c d l m n x, 7 = g, Greek and Latin signs for f h p q r s t, code groups 110, 120, 170, 250100 (key_osnabruck_1633.tsv)",
+   "kind": "rebuilt here",
+   "by": "Viktor Kvant, with AI agents",
+   "year": 1633,
+   "note": "Recovered by annealing with a Latin model on lines 1-13 of BSB Clm 10415 fol. 161r alone; frozen with an RFC 3161 time stamp and tested once on lines 14-27 (lexical score 0.806 against best control 0.152; validated). targets/osnabruck1633/key_osnabruck_1633.tsv."
+  },
+  {
+   "id": "k-flag-semaphore",
+   "label": "Standard flag semaphore alphabet, receiver's view (chart prepared by Jim Croft)",
+   "kind": "contemporary key",
+   "by": "Standard flag signalling alphabet; chart by Jim Croft",
+   "year": 1909,
+   "note": "Each letter is one position of a signaller's two arms. Chart at www.cpbr.gov.au/flags/semaphore.html; the table used is targets/newcastle1909/semaphore.tsv."
+  },
+  {
+   "id": "k-museum-kottler1900",
+   "label": "Numbered alphabet of the Kottler and Friehs postcards, 1900: A = 1 to Z = 25, I and J sharing 9 (Museumsstiftung Post und Telekommunikation, 4.2019.873)",
+   "kind": "contemporary key",
+   "by": "Grete Kottler and August Friehs; described by the Museumsstiftung Post und Telekommunikation",
+   "year": 1900,
+   "note": "Published by the museum with its reading of the card of 13 November 1900 (4.2019.873). targets/kottler1900/key.md."
+  },
+  {
+   "id": "k-rossi1715-partial",
+   "label": "Rossi-Torcy nomenclator of 1715, partial table rebuilt from interlined letters (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien, with OpenAI Codex",
+   "year": 1715,
+   "note": "402 assignments of one to three digits (letters, syllables, words, phrases; homophones such as 60 and 395 = et), kept only from contiguous matches of two groups and five letters against earlier interlined Rossi letters in 97CP/68 and 73 and the 11 April draft; 266 on two or more documents. Some expansions are wrong (372 commandant for Conseil). targets/rossi1715/key.tsv."
+  },
+  {
+   "id": "k-chiffre-5dec1713",
+   "label": "Chiffre du 5 Decemb. 1713, a French table in NL-HaNA 1.02.20 inv. 17",
+   "kind": "archive key",
+   "by": "unknown",
+   "year": 1713,
+   "note": "One of the French tables among d'Alonne's sheets in the Nationaal Archief inventory; tested by Brice Dudout on ten Rossi-Torcy letters (issue 1656): 49.8% of groups covered against 58.9% for random tables."
+  },
+  {
+   "id": "k-tomokiyo-chasteauneuf1585",
+   "label": "Tomokiyo's table for Chasteauneuf 1585 (Cryptiana, henryiii)",
+   "kind": "scholar's key",
+   "by": "Satoshi Tomokiyo",
+   "year": 1585,
+   "note": "Reconstructed alphabet of Chasteauneuf's sign cipher (henryiii_Chasteauneuf.png); no b form. Used with Brice Dudout's November values to align the six-line block of fr. 15571 view 41 with its contemporary decipherment."
+  },
+  {
+   "id": "k-fec1955-digits",
+   "label": "Free Europe Committee digit code words of 1955: one to three code words per digit, PEREZ after the cents, unit words for $, hundred, thousand, 00,000 and million (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Viktor Kvant, with AI agents",
+   "year": 1955,
+   "note": "Rebuilt from contemporary pen decodings on eight sibling telexes of HU OSA 298-1-2, the coded five-term sum of MUN-153 and the clear amounts of MUN-196; seven values by arithmetic. Pre-registered held-out test 1.000 (RFC 3161). Replaced on 29 Nov 1955 (NYC-182), per the contributor. targets/fec1955/key.tsv."
+  },
+  {
+   "id": "k-slovak-cr1940",
+   "label": "Slovak MZV CR alphabet of September 1940: the whole letter stream reversed, then a one-to-one substitution of 22 letters (key.json)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien, with OpenAI Codex",
+   "year": 1940,
+   "note": "Rebuilt from nine fragments (the office draft's wording, a spelled-out quantity and STOP) of the amendment 10285 of 27 September 1940 (HCPortal 103) placed on its own cipher; one compatible key over all offsets. Checked on HCPortal 100 and 101. targets/bucharest1940/key.json."
+  },
+  {
+   "id": "k-sittler1879-rmay",
+   "label": "Sittler's Dictionnaire abréviatif chiffré (4th ed., Paris 1879) with the R. and May setting: first table numbered 26, Sittler's digit forms 4 and 1 (key.tsv)",
+   "kind": "contemporary key",
+   "by": "F.-J. Sittler (codebook); setting used by R. and M.",
+   "year": 1893,
+   "note": "Printed telegraph dictionary of 100 alphabetical tables of 100 rows (Google Books lFZ9RQuvWCMC; the 13th ed. of 1893 agrees at 16 rows). The page numbering and the two digit orders were recovered from the notices by Craig Vander Galien with AI agents (PR #2159). targets/figaro1893rmay/key.tsv."
+  },
+  {
    "id": "k-dorotheum1903",
    "label": "Numbered alphabet of the Dorotheum postcard, 1903: 1-10 = a-j, one x above adds 10, two x add 20 (key.tsv)",
    "kind": "rebuilt here",
@@ -7146,6 +7283,14 @@
    "note": "Recovered from the ciphertext with a gap-aware search derived from the Stomoniakov solver, no crib. targets/chicherin1919no1499/key.json."
   },
   {
+   "id": "k-mir1919no159",
+   "label": "MIR 95420 column order, radio 159 (21 columns)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien (with AI tools)",
+   "year": 1919,
+   "note": "Fitted on rows 0-13 of the cipher letters alone with a noise-aware Russian four-letter model, saved, then scored on rows 14-19; the printed order in the Vestnik of 3 December 1919 was found afterwards. targets/mir1919no159/key.json."
+  },
+  {
    "id": "k-natisk1920",
    "label": "Digit-pair table of the NATISK radiograms, 1920 (30 pairs for 27 Russian letters and the stop)",
    "kind": "rebuilt here",
@@ -7168,6 +7313,30 @@
    "by": "Craig Vander Galien with AI tools",
    "year": 1921,
    "note": "Recovered from the ciphertext with column-move annealing on the Stomoniakov solver's frozen Russian corpus, no crib; order 3 25 21 11 23 8 10 1 0 12 6 19 4 15 13 24 5 16 20 22 9 17 2 7 18 14 (targets/perekop1921/frozen/key.json). z = 20.9 against 2,000 random orders. Not the order of any 1920-21 Soviet columnar target compared (none has width 26)."
+  },
+  {
+   "id": "k-sudan1914-windsor",
+   "label": "Khartoum telegram 672: reciprocal alphabet on the keyword WINDSOR, I and J merged, 1914",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling, with AI agents",
+   "year": 1914,
+   "note": "Recovered from the 25 cipher letters of Khartoum telegram 672 alone by a search of reciprocal keyword alphabets (construction from the earlier Sudan tables); in-sample fit, no second message in the key known. targets/sudan1914/key.tsv."
+  },
+  {
+   "id": "k-sudan1913-may",
+   "label": "Sudan Government reciprocal alphabets of 12 and 16 May 1913 (Abbas Hilmi II papers, HIL/65)",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling, with AI agents",
+   "year": 1913,
+   "note": "Two reciprocal tables rebuilt from cipher telegrams with clear copies in the same file (targets/sudan1913, targets/sudan1913no286; not yet written up). Pairs in targets/sudan1914/source/may-keys.tsv."
+  },
+  {
+   "id": "k-sirdar1909",
+   "label": "Sirdar's reciprocal alphabet, Khartoum 1908-09",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout",
+   "year": 1909,
+   "note": "Reconstructed independently by Brice Dudout from the 1908-09 traffic, with his reading of HIL/64/400 (targets/sirdar1909, not yet written up)."
   },
   {
    "id": "k-alifuad1921-B",
@@ -7200,6 +7369,22 @@
    "by": "Craig Vander Galien with AI tools",
    "year": 1922,
    "note": "A three-digit number n (001-900) gives the two letters at row and column of cell n-1 of a 30 x 30 square; the 30-symbol alphabet and the square were set from the Polish analysts' contemporary gloss on no. 32/ch (CAW-WBH I.301.8.654 part 6, pp. 43-46 and 70), with the end of the alphabet partly inferred on no. 30/ch. targets/seriesg1922/frozen/key.json. Not the NATISK 1920 table (targets/natisk1920)."
+  },
+  {
+   "id": "k-obregon1916-lfvc",
+   "label": "Obregón-Calles telegram 5774, 10 May 1916: four-row digit table LFVC (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien (named, PR #1902); impossiblebearclaw (recovered blind, PR #2587)",
+   "year": 1916,
+   "note": "Signs 01-26, 27-52, 53-78 and 79-99 each count forward through A-Z from L, F, V and C (00 does not occur). Named for 5774 in targets/calles1916 (PR #1902); recovered again blind as first of all 456,976 start-letter combinations on the 16-group second run. targets/obregon1916_calles/key.tsv."
+  },
+  {
+   "id": "k-torniello1526",
+   "label": "Torniello's place-name signs, Casale 1526: eight signs for b o r g m a n e (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "William L. L. Williams V with Anthropic Claude",
+   "year": 1526,
+   "note": "One word of eleven made-up signs on Carte di F. Guicciardini XXI.11 f. 578r, read as BORGOMANERO from its repeat pattern (the only match among 463 eleven-letter Italian municipality names). targets/torniello1526/key.tsv."
   },
   {
    "id": "k-calles1916",
@@ -8081,6 +8266,14 @@
    "note": "Signs 01-26, 27-52, 53-78 and 79-00 count forward through A-Z from O, B, K and X. OBK- selected on the order alone; X fitted on the reply. targets/amaro1923/key.tsv."
   },
   {
+   "id": "k-martinez1923",
+   "label": "Martínez to Obregón, Chihuahua no. 2425, November 1923: four-band digit table YUQW (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien with AI tools (Google Gemini, OpenAI Codex)",
+   "year": 1923,
+   "note": "Signs 01-26, 27-52, 53-78 and 79-00 count forward through A-Z from Y, U, Q and W. Selected by an exhaustive search of 456,976 settings on the first 34 groups; W checked on UNM 6707 (120/120 letters outside one variant). targets/martinez1923/key.tsv."
+  },
+  {
    "id": "k-anchar1921",
    "label": "ANCHAR Russian syllabary of the Soviet Moscow–Berlin radiograms, 1921 (96 values)",
    "kind": "rebuilt here",
@@ -8249,6 +8442,30 @@
    "note": "LCVA f. 671 ap. 1 b. 88, viewer scan 31."
   },
   {
+   "id": "k-medina1915",
+   "label": "Medina-Carranza 1915: two-digit substitution, 18 groups (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "William L. L. Williams V, with AI agents",
+   "year": 1915,
+   "note": "Recovered from the 80 groups of the telegram alone; six groups unread. targets/medina1915/key.tsv."
+  },
+  {
+   "id": "k-dealba1948",
+   "label": "Mexican embassy code, Santiago 1948: five-letter groups, values from the AEMCHI-1-3 worksheets and glosses (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien, with AI agents, from the embassy's 1948 worksheets",
+   "year": 1948,
+   "note": "Values transferred from the clerks' worksheets and parallel copies in AEMCHI-1-3, extended by alphabetical code order; graded per group. targets/dealba1948/key.tsv."
+  },
+  {
+   "id": "k-figaro1880-ga",
+   "label": "G. A. notice, Le Figaro 1880: Arabic 1-10 = a-j, Roman I-XVI = k-z (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien, with AI agents",
+   "year": 1880,
+   "note": "Recovered from the 25 signs of the notice alone; unused letters follow only from the rule. targets/figaro1880ga/key.tsv."
+  },
+  {
    "id": "k-pesqueira1917",
    "label": "Pesqueira–Carranza 1917: four shifted alphabets starting E, M, C, K (key.tsv)",
    "kind": "rebuilt here",
@@ -8297,6 +8514,14 @@
    "note": "Recovered from the ciphertext alone. targets/kravtsov1919/key.tsv."
   },
   {
+   "id": "k-pashkovskii1919",
+   "label": "Kyiv pencil letter (Goncharov): two-digit descending rows, about 1919",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien with AI tools",
+   "year": 1919,
+   "note": "32 values fitted on the recto alone, 4 structural predictions and 9 later guesses kept apart; targets/pashkovskii1919/key.tsv."
+  },
+  {
    "id": "k-karmen1922",
    "label": "Karmen alphabet of 1922: 29 digit pairs, Black Sea radios",
    "kind": "rebuilt here",
@@ -8319,6 +8544,14 @@
    "by": "Craig Vander Galien with AI tools",
    "year": 1920,
    "note": "48 codes recovered from the ciphertext alone; targets/zara1920/key.tsv."
+  },
+  {
+   "id": "k-kiwer1921",
+   "label": "Kiwer no. 305: two-figure letter pairs with a skipped third figure, 1921",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien with AI tools",
+   "year": 1921,
+   "note": "34 pairs for 27 Russian letters, fitted on p. 55 alone and sealed; targets/kiwer1921/kiwer_sealed_key.json."
   },
   {
    "id": "k-pechatkino1920",
@@ -8589,8 +8822,8 @@
    "label": "Mazzini's verse key: Berchet, Clarina, stanza 1 (line, letter)",
    "kind": "contemporary key",
    "by": "Giuseppe Mazzini",
-   "year": 1870,
-   "note": "Named by Mazzini for his Naples correspondence on 3 May 1870 (Ed. Naz. LXXXIX p. 162). targets/mazzini1869clarina (no write-up yet)."
+   "year": 1869,
+   "note": "Named by Mazzini for his Naples correspondence on 3 May 1870 (Ed. Naz. LXXXIX p. 162, letter to Niccolo Le Piane); stanza 1, six lines, read his letter of May 1869 to unnamed 'Fratelli' (catalogue 11064). targets/mazzini1869clarina/key.tsv."
   },
   {
    "id": "k-mazzini-inferno",
@@ -8615,9 +8848,133 @@
    "by": "William L. L. Williams V with Google Gemini",
    "year": 1870,
    "note": "Nine printed verses, line IV 'Di romorosa frana' (not 'rumorosa'), fixed by ORA, MIO and INSORG. Found with Giannelli's 1888 glosses as cribs (PR #2655); the key is not named in the Edizione Nazionale (Giannelli 1888 not seen). targets/mazzini1870giannelli/key.tsv."
+  },
+  {
+   "id": "k-mazzini-inferno20",
+   "label": "Mazzini's verse key for Vincenzo Brusco Onnis, 1864-1868: Dante, Inferno XX 1-11 (line, letter)",
+   "kind": "rebuilt here",
+   "by": "William L. L. Williams V with Google Gemini",
+   "year": 1864,
+   "note": "Eleven lines in the 19th-century text ('nuova', 'materia', 'letanie', 'Come il'), each variant fixed by a decoded word. Found by crib from Mazzini's letter to Sara Nathan of 1 Nov 1864 against Italian verse (PR #2652); the editors mark a letter to Quadrio '(chiave Br[usco])' but do not name the key. targets/mazzini1864brusco/key.tsv."
+  },
+  {
+   "id": "k-mazzini-adelchi3",
+   "label": "Mazzini's verse key for Riccioli Romano and the South, 1868-1872: Manzoni, Adelchi III chorus 'Dagli atrii muscosi', lines 1-15 (line, letter)",
+   "kind": "scholar's key",
+   "by": "Filippo Sinagra",
+   "year": 1868,
+   "note": "Printed by F. Sinagra, I cifrari di Giuseppe Mazzini (Fondazione Bergamo nella Storia), as the key of Mazzini's correspondence with G. Riccioli Romano, in 15 lines with the samples Bagnasco and Paler[mo]; 'atrii' (two i) fixed by MANCA, RIESCITO and MOTO. Also found on the Lemmi letter by the Gemini agent testing verse (PR #2654). targets/mazzini1868lemmi/key.tsv."
   }
  ],
  "links": [
+  {
+   "key": "k-ferrara1551-figures",
+   "target": "ferrara1551",
+   "how": "rebuilt from",
+   "note": "fitted on the ciphertext of 86r, frozen; 90 strict words match the printed text"
+  },
+  {
+   "key": "k-slater1888-macdonald-vanhorne-may1891",
+   "target": "macdonald1891_algoma",
+   "how": "read unchanged",
+   "note": "29 of 29 code words; the ninth supplied here"
+  },
+  {
+   "key": "k-whitworth1708-code",
+   "target": "whitworth1708",
+   "how": "rebuilt from",
+   "note": "built from the office's words on the two originals of 22 Sept / 3 Oct 1708; held-out duplicate of 1/12 Sept 69 of 78 covered groups"
+  },
+  {
+   "key": "k-pavia1548-table",
+   "target": "pavia1548",
+   "how": "rebuilt from",
+   "note": "rebuilt on MdP 424 cc. 135-136, applied to six more pieces; 1,234 of 1,602 cipher words, the bare rows of 391 c. 287r 16 of 23"
+  },
+  {
+   "key": "k-torstenson1645",
+   "target": "torstenson1645",
+   "how": "rebuilt from",
+   "note": "6,338 of 6,358 groups in six enclosures of July 1645, German and Latin"
+  },
+  {
+   "key": "k-horn1630",
+   "target": "horn1630",
+   "how": "rebuilt from",
+   "note": "193 of 195 groups of Horn's letter of 9 Oct 1630; rebuilt from the glosses of images 78 and 122"
+  },
+  {
+   "key": "k-wartenberg1632",
+   "target": "wartenberg1632",
+   "how": "rebuilt from",
+   "note": "98 of 98 cipher words; rebuilt from the clerk's marginal decipherment"
+  },
+  {
+   "key": "k-osnabruck1633",
+   "target": "osnabruck1633",
+   "how": "rebuilt from",
+   "note": "778 of 785 signs of the letter of 13 Aug 1633; four code groups open"
+  },
+  {
+   "key": "k-ctc-standard",
+   "target": "wutingfang1909",
+   "how": "read unchanged",
+   "note": "16 five-digit groups read by rows and cut into fours at the oblique marks; 19 of 19 codes (kTaiwanTelegraph)"
+  },
+  {
+   "key": "k-ctc-standard",
+   "target": "vancouver1916",
+   "how": "read unchanged",
+   "note": "five-digit groups joined and cut into fours; 91 of 92 codes, one (4337) unresolved"
+  },
+  {
+   "key": "k-flag-semaphore",
+   "target": "newcastle1909",
+   "how": "read unchanged",
+   "note": "33 of 33 drawn figures on the New Year card of 31 December 1909"
+  },
+  {
+   "key": "k-museum-kottler1900",
+   "target": "kottler1900",
+   "how": "read unchanged",
+   "note": "all 140 numbers of the card of 29 October 1900; 25 of 27 words secure"
+  },
+  {
+   "key": "k-slater1890-hill",
+   "target": "hill1895",
+   "how": "read unchanged",
+   "note": "four telegrams of 1895-96 read at +200 with the hill1893 index, its #2077 patch and three entries read on the page images; 82 of 90 cipher words"
+  },
+  {
+   "key": "k-rossi1715-partial",
+   "target": "rossi1715",
+   "how": "rebuilt from",
+   "note": "rebuilt from earlier interlined letters; predicted 153 of 248 words from the Dutch copy; the reading itself comes from the decipherment of the time"
+  },
+  {
+   "key": "k-tomokiyo-chasteauneuf1585",
+   "target": "chasteauneuf1585",
+   "how": "partial",
+   "note": "used to compare the signs with the contemporary slip; 172 of 189 signs align; the reading comes from the slip"
+  },
+  {
+   "key": "k-fec1955-digits",
+   "target": "fec1955",
+   "how": "rebuilt from",
+   "note": "87 of 87 code words of NYC-128; amounts check to the cent"
+  },
+  {
+   "key": "k-slovak-cr1940",
+   "target": "bucharest1940",
+   "how": "rebuilt from",
+   "note": "rebuilt on the amendment 10285, applied to 9718: 61 of 61 letters"
+  },
+  {
+   "key": "k-sittler1879-rmay",
+   "target": "figaro1893rmay",
+   "how": "adapted",
+   "note": "printed entries read unchanged; page numbering and digit forms recovered from the notices; 137 of 144 cipher words"
+  },
   {
    "key": "k-casimir1594",
    "target": "casimir1618",
@@ -13287,6 +13644,12 @@
    "note": "Dispatch 1499 (6238). Recovered from the ciphertext by a solver derived from the Stomoniakov one."
   },
   {
+   "key": "k-mir1919no159",
+   "target": "mir1919no159",
+   "how": "rebuilt from",
+   "note": "Radio 159 (9561). Order fitted on rows 0-13, scored on rows 14-19; 10 of 61 words exact, decoded, not read."
+  },
+  {
    "key": "k-natisk1920",
    "target": "natisk1920",
    "how": "rebuilt from",
@@ -13303,6 +13666,12 @@
    "target": "perekop1921",
    "how": "rebuilt from",
    "note": "62 of 88 cipher words exact; z 20.9 against 2,000 wrong orders"
+  },
+  {
+   "key": "k-sudan1914-windsor",
+   "target": "sudan1914",
+   "how": "rebuilt from",
+   "note": "Recovered from the five groups of telegram 672 alone; 25 of 25 letters give ZHOWELLSREEXAMINATIONSTOP; 2 of 5 cipher words certain"
   },
   {
    "key": "k-alifuad1921-B",
@@ -13327,6 +13696,18 @@
    "target": "seriesg1922",
    "how": "rebuilt from",
    "note": "337 of 814 cipher words in four 1922 radiograms; calibrated on the contemporary gloss of no. 32/ch (25 values and eight separate letter pairs reproduced)"
+  },
+  {
+   "key": "k-obregon1916-lfvc",
+   "target": "obregon1916_calles",
+   "how": "rebuilt from",
+   "note": "29 of 29 groups, 5 of 5 cipher words; the table was named before this work (PR #1902) and recovered again blind"
+  },
+  {
+   "key": "k-torniello1526",
+   "target": "torniello1526",
+   "how": "rebuilt from",
+   "note": "1 of 1 cipher word, 11 of 11 signs, from the word's repeat pattern"
   },
   {
    "key": "k-calles1916",
@@ -13579,6 +13960,12 @@
    "target": "salmen1901",
    "how": "read unchanged",
    "note": "41 of 62 cipher words; replay 60 of 62 words are the key's output"
+  },
+  {
+   "key": "k-salmen-alphabet",
+   "target": "salmen1902",
+   "how": "read unchanged",
+   "note": "34 of 38 cipher words; replay 34 of 37 words with values are the key's output; frozen held-out test not validated"
   },
   {
    "key": "k-schnaitheim1902",
@@ -14031,6 +14418,30 @@
    "note": "Nos. 98 and 99; the grid postdates the messages and the table used to send them is undetermined"
   },
   {
+   "key": "k-covert-digits",
+   "target": "covert1935",
+   "how": "rebuilt from",
+   "note": "378 of 400 sign positions; 15 sums and differences exact"
+  },
+  {
+   "key": "k-medina1915",
+   "target": "medina1915",
+   "how": "rebuilt from",
+   "note": "all 74 legible groups give the reading's letter; 9 of 12 cipher words with nothing supplied"
+  },
+  {
+   "key": "k-dealba1948",
+   "target": "dealba1948",
+   "how": "rebuilt from",
+   "note": "84 of 107 cipher words; 15 restorations and 3 conjectures from code order, six codes open"
+  },
+  {
+   "key": "k-figaro1880-ga",
+   "target": "figaro1880ga",
+   "how": "rebuilt from",
+   "note": "25 of 25 signs; too short for a statistical test"
+  },
+  {
    "key": "k-pesqueira1917",
    "target": "pesqueira1917",
    "how": "rebuilt from",
@@ -14055,6 +14466,12 @@
    "note": "Annealed on 385 letters of p. 36; completed by inference."
   },
   {
+   "key": "k-martinez1923",
+   "target": "martinez1923",
+   "how": "rebuilt from",
+   "note": "Exhaustive search on the first run (34 groups); decoded, not read: 6 of 11 cipher words secure."
+  },
+  {
    "key": "k-krasnyj1920",
    "target": "krasnyj1920",
    "how": "rebuilt from",
@@ -14065,6 +14482,12 @@
    "target": "kravtsov1919",
    "how": "rebuilt from",
    "note": "29 values from images 10-14, confirmed on 15-16; 163 of 176 cipher words."
+  },
+  {
+   "key": "k-pashkovskii1919",
+   "target": "pashkovskii1919",
+   "how": "rebuilt from",
+   "note": "32 values from the recto; with them fixed 88 of 100 verso pairs map; 15 of 35 cipher words secure."
   },
   {
    "key": "k-karmen1922",
@@ -14083,6 +14506,12 @@
    "target": "zara1920",
    "how": "rebuilt from",
    "note": "Fitted on strips 1-18, then applied unchanged to strips 19-27."
+  },
+  {
+   "key": "k-kiwer1921",
+   "target": "kiwer1921",
+   "how": "rebuilt from",
+   "note": "Fitted on p. 55 alone, sealed, then applied unchanged to pp. 56-58; 37 of 99 cipher words sure."
   },
   {
    "key": "k-pechatkino1920",
@@ -14305,6 +14734,24 @@
    "target": "mazzini1870giannelli",
    "how": "rebuilt from",
    "note": "lines 1-9 with 'romorosa': 152 of 188 cipher words in seven letters"
+  },
+  {
+   "key": "k-mazzini-inferno20",
+   "target": "mazzini1864brusco",
+   "how": "rebuilt from",
+   "note": "found by crib on 11060, applied unchanged to six letters: 45 of 52 cipher words"
+  },
+  {
+   "key": "k-mazzini-adelchi3",
+   "target": "mazzini1868lemmi",
+   "how": "read unchanged",
+   "note": "Sinagra's 15 lines, matched to six letters of 1868-1872: 57 of 72 cipher words"
+  },
+  {
+   "key": "k-mazzini-clarina",
+   "target": "mazzini1869clarina",
+   "how": "read unchanged",
+   "note": "the stanza Mazzini names in 1870, applied to letter 11064 of May 1869: 11 of 14 cipher words"
   }
  ],
  "sources": [
@@ -14338,6 +14785,46 @@
   }
  ],
  "source_links": [
+  {
+   "source": "s-cyphersolver",
+   "key": "k-ferrara1551-figures"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-whitworth1708-code"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-pavia1548-table"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-torstenson1645"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-horn1630"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-osnabruck1633"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-wartenberg1632"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-rossi1715-partial"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-fec1955-digits"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-slovak-cr1940"
+  },
   {
    "source": "s-cyphersolver",
    "key": "k-casimir1594"
@@ -16387,6 +16874,10 @@
   },
   {
    "source": "s-cyphersolver",
+   "key": "k-mir1919no159"
+  },
+  {
+   "source": "s-cyphersolver",
    "key": "k-natisk1920"
   },
   {
@@ -16403,6 +16894,18 @@
   },
   {
    "source": "s-cyphersolver",
+   "key": "k-sudan1914-windsor"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-sudan1913-may"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-sirdar1909"
+  },
+  {
+   "source": "s-cyphersolver",
    "key": "k-kopp1920"
   },
   {
@@ -16416,6 +16919,14 @@
   {
    "source": "s-cyphersolver",
    "key": "k-calles1916"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-torniello1526"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-obregon1916-lfvc"
   },
   {
    "source": "s-cyphersolver",
@@ -16751,7 +17262,27 @@
   },
   {
    "source": "s-cyphersolver",
+   "key": "k-figaro1880-ga"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-dealba1948"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-medina1915"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-covert-digits"
+  },
+  {
+   "source": "s-cyphersolver",
    "key": "k-tijuana1923"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-martinez1923"
   },
   {
    "source": "s-cyphersolver",
@@ -16763,11 +17294,19 @@
   },
   {
    "source": "s-cyphersolver",
+   "key": "k-pashkovskii1919"
+  },
+  {
+   "source": "s-cyphersolver",
    "key": "k-karmen1922"
   },
   {
    "source": "s-cyphersolver",
    "key": "k-zara1920"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-kiwer1921"
   },
   {
    "source": "s-cyphersolver",
@@ -16868,9 +17407,18 @@
   {
    "source": "s-cyphersolver",
    "key": "k-mazzini-natale"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-mazzini-inferno20"
   }
  ],
  "unlinked": {
+  "oddfellows1908": "A first-letter code: each letter is the initial of a word of the Odd Fellows degree names; there is no key table beyond the words themselves.",
+  "zhongxun1939": "Not a cipher: a training text whose keys and clear sentence are printed with its exercises; no real telegram to read.",
+  "wangqinquan1933": "Not a cipher: a proposal whose keys are printed in it with their worked examples; no telegram in these systems to read.",
+  "sanzi1938": "Not a cipher: a code proposal whose divisor and specimen quotient table are printed with its worked examples; no telegram in the system to read.",
+  "fengyuxiang1931": "Not a cipher: a method report whose only key is the specimen book page it prints; no telegram in the system to read.",
   "saavedra1854": "No key: a printed shorthand system (Marti 1813), and the text is not read.",
   "perf844": "Karabacek printed proposed assignments in 1894. No complete key or independently verified continuous reading survives in the sources examined.",
   "trinityo422": "Not a cipher: a table of the Paschal full moon in Greek numerals; there is no key.",
@@ -16981,6 +17529,101 @@
   "bourdeaux1806": "Read from the ministry's French clear copies, not by a key: no Berlin key of 1806-07 was recovered or rebuilt, and Dudout's St Petersburg table of 1808 (k-bourdeaux1808) reads isolated groups only (0.8302 and 0.8065, under 0.85)."
  },
  "tried": [
+  {
+   "key": "k-osnabruck1633",
+   "target": "wartenberg1632",
+   "note": "compared: a different system (vowels as single digits there); of the digit shapes both use only 7 = g agrees"
+  },
+  {
+   "key": "k-sudan1913-may",
+   "target": "sudan1914",
+   "note": "both May 1913 keys fail on all four ink variants of the five groups (NOTES, Escalation)"
+  },
+  {
+   "key": "k-sirdar1909",
+   "target": "sudan1914",
+   "note": "the earlier Sirdar transfer gives no convincing five-group reading; its construction (reciprocal keyword alphabet) was used"
+  },
+  {
+   "key": "k-kravtsov1919",
+   "target": "pashkovskii1919",
+   "note": "the ink dispatches of the same file (images 10-16) use a different key: 24 is n there and ch here; not used"
+  },
+  {
+   "key": "k-claveenrique-noma",
+   "target": "martinez1923",
+   "note": "Clave Enrique tried on no. 2425: no coherent sentence (NOTES, known-keys)"
+  },
+  {
+   "key": "k-atoyac1918",
+   "target": "martinez1923",
+   "note": "the Atoyac table tried on no. 2425: no coherent sentence (NOTES, known-keys)"
+  },
+  {
+   "key": "k-zara1920",
+   "target": "kiwer1921",
+   "note": "compared for structure only: the two tables differ on all 17 shared pairs; no values borrowed"
+  },
+  {
+   "key": "k-nucci1549",
+   "target": "ferrara1551",
+   "note": "compared before the fit (with the Serristori keys): no sustained reading"
+  },
+  {
+   "key": "k-nucci1549",
+   "target": "pavia1548",
+   "note": "the reconstruction was compared with the Nucci pairs (and the Cortona, Babbi and Griffoli pairs) without a match"
+  },
+  {
+   "key": "k-mazzini-byron",
+   "target": "mazzini1864brusco",
+   "note": "does not read the letters (NOTES, Escalation)"
+  },
+  {
+   "key": "k-mazzini-sepolcri",
+   "target": "mazzini1864brusco",
+   "note": "does not read the letters (NOTES, Escalation)"
+  },
+  {
+   "key": "k-mazzini-ermengarda",
+   "target": "mazzini1864brusco",
+   "note": "does not read the letters (NOTES, Escalation: Manzoni)"
+  },
+  {
+   "key": "k-mazzini-clarina",
+   "target": "mazzini1864brusco",
+   "note": "does not read the letters (NOTES, Escalation)"
+  },
+  {
+   "key": "k-mazzini-inferno20",
+   "target": "mazzini1868lemmi",
+   "note": "does not read the Lemmi letter (NOTES, Escalation)"
+  },
+  {
+   "key": "k-mazzini-byron",
+   "target": "mazzini1868lemmi",
+   "note": "does not read the Lemmi letter (NOTES, Escalation)"
+  },
+  {
+   "key": "k-mazzini-sepolcri",
+   "target": "mazzini1868lemmi",
+   "note": "does not read the Lemmi letter (NOTES, Escalation)"
+  },
+  {
+   "key": "k-mazzini-ermengarda",
+   "target": "mazzini1868lemmi",
+   "note": "does not read the Lemmi letter (NOTES, Escalation)"
+  },
+  {
+   "key": "k-mazzini-clarina",
+   "target": "mazzini1868lemmi",
+   "note": "does not read the Lemmi letter (NOTES, Escalation)"
+  },
+  {
+   "key": "k-chiffre-5dec1713",
+   "target": "rossi1715",
+   "note": "tested by Brice Dudout on ten earlier Rossi-Torcy letters with nine more French tables of the volume (issue 1656): not the key"
+  },
   {
    "key": "k-albertoni97-gradi1458",
    "target": "genova1458",

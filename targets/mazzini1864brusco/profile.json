@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "mazzini1864brusco",
- "title": "Five cipher letters of Giuseppe Mazzini to Vincenzo Brusco Onnis and Maurizio Quadrio, 1864-1868 (catalogue 11058-11061, 11063): Dante's Inferno XX as key; raids on the Po, uniforms of Bersaglieri",
+ "title": "Six cipher letters of Giuseppe Mazzini to Vincenzo Brusco Onnis and Maurizio Quadrio, 1864-1868 (catalogue 11058-11061, 11063, and the uncatalogued VMMDLXXVII): Dante's Inferno XX as key; raids on the Po, uniforms of Bersaglieri",
  "documents": [
   {
    "id": "11058",
@@ -29,6 +29,10 @@
     "by": "llm from images",
     "source": "https://archive.org/details/scrittieditiedin78mazz",
     "notes": "Transcribed from the printed edition's page images by the Gemini agent and independently by Claude Opus 5.5; they differ at one group (11061 g02, where the print has II, not 11), decided on the image."
+   },
+   "places": {
+    "from": "London",
+    "to": "Milan"
    }
   },
   {
@@ -57,6 +61,10 @@
     "by": "llm from images",
     "source": "https://archive.org/details/scrittieditiedin78mazz",
     "notes": "Transcribed from the printed edition's page images by the Gemini agent and independently by Claude Opus 5.5; they differ at one group (11061 g02, where the print has II, not 11), decided on the image."
+   },
+   "places": {
+    "from": "London",
+    "to": "Milan"
    }
   },
   {
@@ -85,6 +93,10 @@
     "by": "llm from images",
     "source": "https://archive.org/details/scrittieditiedin79mazz",
     "notes": "Transcribed from the printed edition's page images by the Gemini agent and independently by Claude Opus 5.5; they differ at one group (11061 g02, where the print has II, not 11), decided on the image."
+   },
+   "places": {
+    "from": "London",
+    "to": "Milan"
    }
   },
   {
@@ -141,6 +153,10 @@
     "by": "llm from images",
     "source": "https://archive.org/details/scrittieditiedin87mazz",
     "notes": "Transcribed from the printed edition's page images by the Gemini agent and independently by Claude Opus 5.5; they differ at one group (11061 g02, where the print has II, not 11), decided on the image."
+   },
+   "places": {
+    "from": "Lugano",
+    "to": "Milan"
    }
   },
   {
@@ -169,6 +185,10 @@
     "by": "llm from images",
     "source": "https://archive.org/details/scrittieditiedin79mazz",
     "notes": "Transcribed by Claude Opus 5.5 from the page images of pp. 181-182 (leaves n194-n195); 3 groups. Not in the catalogue."
+   },
+   "places": {
+    "from": "London",
+    "to": "Milan"
    }
   }
  ],
@@ -234,6 +254,15 @@
     "statistical test"
    ],
    "what": "42/42 checkable words with the real key; 2000 line-wise shuffles of the key give at most 2.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "control.py rerun at write-up over all six letters (VMMDLXXVII included): 45/45 checkable words with the real key; 2000 line-wise shuffles mean 0.04, max 2. docs/_replay.py: 45 of 52 cipher words and 224 of 251 numbers give the reading, every difference marked.",
    "result": "worked"
   }
  ],

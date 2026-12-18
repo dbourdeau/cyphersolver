@@ -7,7 +7,7 @@ Status: explained. The method section of a Nationalist intelligence report descr
 Academia Historica (國史館), Taipei, Chiang Kai-shek papers (蔣中正總統文物), 特交檔案/一般資料, file 一般資料—民國二十年（一）,
 item **002-080200-00050-030**, 8 images, dated 14 Jan 1931. Catalogue description: 柴之堅呈蔣中正天津市防務及租界情形與
 馮玉祥密電譯法. Viewed on the archive's online viewer with a free member account. The images carry the archive's
-licence and are not reproduced here. Every page bears the Defence Ministry declassification stamp of 10 Nov 2016.
+licence and are not reproduced here. The pages seen bear the Defence Ministry declassification stamp of 10 Nov 2016 (P.1 not read, P.3-P.5 not opened).
 
 On the images (14 Dec 2026):
 - P.1 was not read: the zoom missed the image.

@@ -25,13 +25,14 @@ per base la Clarina di Berchet. Dav[ide] ha i Profughi di Parga." Checked on the
 
 Printed type, one page (p. 336, leaf n333 of scrittieditiedin87mazz). The doubts are numbers that do not give a word.
 
-- 11064 g01 `V.15.3.5., etc.` - read: ###.; checked: page image p. 336 (leaf n333), zoomed; key gives vlr.; a place, not identified.
-- 11064 g03 `9.III.2.1.7., etc.` - read: agos.; checked: page image p. 336 (leaf n333), zoomed; line II carried over for 9 (= a).
-- 11064 g05 `II.2.II.4.7., etc.` - read: [g]en.; checked: page image p. 336 (leaf n333), zoomed; key gives oen.: II.2 (= o) printed where III.2 (= g, as in the group before) is needed: Gen[ova].
-- 11064 g12 `I.7.2.10., etc` - read: pop.; checked: page image p. 336 (leaf n333), zoomed; printed 'etc' without the full stop.
-- 11064 g14 `II.16.9.VI.2.3., etc.` - read: ####.; checked: page image p. 336 (leaf n333), zoomed; key gives maod.; a place or person, not identified.
-- Two readers: Claude's image transcription and the Gemini agent's agree group for group. No blind sheet: clean print.
-- none other.
+- 11064 g01 `V.15.3.5., etc.` - read: ###.; checked: image (p. 336, leaf n333, zoomed), decode, transcription (the Gemini agent's); key gives vlr.; a place, not identified.
+- 11064 g03 `9.III.2.1.7., etc.` - read: agos.; checked: image (p. 336, leaf n333, zoomed), decode, transcription (the Gemini agent's); line II carried over for 9 (= a).
+- 11064 g05 `II.2.II.4.7., etc.` - read: [g]en.; checked: image (p. 336, leaf n333, zoomed), decode, transcription (the Gemini agent's); key gives oen.: II.2 (= o) printed where III.2 (= g, as in the group before) is needed: Gen[ova].
+- 11064 g12 `I.7.2.10., etc` - read: pop.; checked: image (p. 336, leaf n333, zoomed), decode, transcription (the Gemini agent's); printed 'etc' without the full stop.
+- 11064 g14 `II.16.9.VI.2.3., etc.` - read: ####.; checked: image (p. 336, leaf n333, zoomed), decode, transcription (the Gemini agent's); key gives maod.; a place or person, not identified.
+Two readers: Claude's image transcription and the Gemini agent's agree group for group. No blind sheet: clean print.
+
+- none other: the remaining nine groups are clean in print and give their words as printed.
 
 ## Remaining gaps
 
@@ -40,13 +41,14 @@ Printed type, one page (p. 336, leaf n333 of scrittieditiedin87mazz). The doubts
 
 ## Escalation
 
-- [x] siblings: the other open Mazzini catalogue letters (11036, 11051-11063, 11065-11067) were tried with all four
+- [x] siblings: the other open Mazzini catalogue letters (11036, 11051-11061, 11063, 11065-11067) were tried with all four
   keys of the Mazzini set (mazzini1870, mazzini1870giarrizzo and this target) and with Berchet's Profughi di Parga:
-  none fits, so no sibling letter is missing from this target (contributor, PR #2606).
+  none fits, so no sibling letter is missing from this target (contributor, PR #2606). 11062 was not part of that
+  sweep (the range "11051-11063" in the body of #2606 should have said 11051-11061 and 11063; targets/mazzini1870/NOTES.md).
 - [x] clear-pages: the edition prints the numbers bare, with no decipherment (vol. LXXXVII pp. 335-336); the clear
   text around each group is what the reading is checked against.
-- [x] known-keys: the Clarina, the key Mazzini names for his Naples correspondence (vol. LXXXIX p. 162), gives all 14
-  groups; the other keys of the set were tried on the siblings above.
+- [x] known-keys: the Clarina, the key Mazzini names for his Naples correspondence (vol. LXXXIX p. 162), gives 11 of
+  the 14 words exactly (two places unread, one misprinted number); the other keys of the set were tried on the siblings above.
 - [x] print: vol. LXXXVII and LXXXIX searched (LXXXIX OCR grepped) and a web search made: no printed decipherment (PRIOR_ART.md).
 - [n/a] key-rebuild: the key is Berchet's printed stanza, complete for every position the groups use; there is
   nothing to extend.
@@ -56,10 +58,11 @@ Printed type, one page (p. 336, leaf n333 of scrittieditiedin87mazz). The doubts
 
 ## Sibling letters and 11062
 
-PR #2606 tested 11062 (vol. LXXXVII, 1868, to Giuseppe Nathan) with the four keys and the Profughi di Parga: none
-fits. The mazzini1870 NOTES (PR #2595) say that 11062 "seems to use the Byron key", unchecked there on the page
-images. The two do not agree; until 11062 is decoded with a stated key, take it as fitting no known key, and correct
-the mazzini1870 line when that target is next touched.
+11062 (vol. LXXXVII, 1868, to Giuseppe Nathan) was not part of the PR #2606 sweep: the range "11051-11063" in the
+body of #2606 should have said 11051-11061 and 11063, the letters that fit none of the known keys (targets/mazzini1870/NOTES.md,
+"Related letter, not in this target"). The Gemini agent decodes 11062 with the Byron key of the Sara Nathan letters,
+with one misprinted group (G01 gives bipwipno for bisogno) and one group on line X; its page images have not been
+checked, so it is counted in neither target.
 
 ## Checks
 

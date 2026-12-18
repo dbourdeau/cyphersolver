@@ -1,5 +1,7 @@
 # Le Figaro, R, 1879
 
+Status: no write-up (read from existing decipherment; see Sources)
+
 The writer arranges meetings and tells the recipient where to write. Compare 9108709 at Lille (5832, 5835) and Nantes (5848). The longer 910870837 in 5817 and 5848 gives ÉCRIRAI. The split groups in 5814 and 5832 join as MANGE and BAISERS.
 
 15 notices, 94 of 104 cipher words read. Each bracketed word counts as a hole. The short-text rule is applied to each notice separately. It allows up to two holes.

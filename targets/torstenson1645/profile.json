@@ -401,6 +401,15 @@
       ],
       "what": "Statistical validation (docs/_validate.py): 464 tokens, 93 types, de-1640s order 4: reading -2.116 per letter; random keys -6.201 (z 13.6); key annealed onto shuffled ciphertext best -3.127 (mean -3.195, z 22.9); annealer on the real text -2.93. Verdict: pass.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "literature search",
+      "technique": [
+        "other"
+      ],
+      "what": "Write-up check: Szilágyi, Actes et documents (Budapest 1874), cited in the pencil note on R0001382_00065, located online (MEK 08524, MTAK REAL-EOD 769) but not opened; the comparison stays open. The three open gaps marked not-attempted (continuation pages, Szilágyi, human sign check) were relabelled workable: they can still be worked and none is part of the eight documents counted.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -445,7 +454,7 @@
     ],
     "fraction_read": 0.99,
     "fraction_read_method": "measured",
-    "fraction_read_source": "6,337/6,358 tokens (99.7%) across all 8 transcriptions (11 bare pages) resolved by key.tsv + inline plain numerals (100̄, 1500, 600, 36); remaining 21 tokens are 6 context-proposed 3-digit nomenclator tokens (219, 800, 900) and 12 single-use 4-digit word-dividing fillers on 035 (plus 3 plain numerals left bracketed in mechanical output).",
+    "fraction_read_source": "6,338/6,358 tokens (99.7%) across all 8 transcriptions (11 bare pages) decoded mechanically by key.tsv; the remaining 20 tokens are 6 context-proposed 3-digit nomenclator tokens (219, 800, 900), 12 single-use 4-digit word-dividing fillers on 035, and the plain numerals 1500 and 600 (079R) left bracketed in the mechanical output. The plain numerals 100̄ (084L) and 36 (088R) are decoded mechanically as the letters e and r and read as numbers.",
     "verification": [
       "independent verification",
       "matched control",
@@ -590,17 +599,17 @@
       },
       {
         "item": "Remaining bare cipher continuation pages in R0001382 (039-041, 058, 060, 064, 080, 087L-088L)",
-        "blocker": "not-attempted",
-        "detail": "continuation pages of the same 1645 dossiers in this same key, left for follow-up"
+        "blocker": "workable",
+        "detail": "continuation pages of the same 1645 dossiers in this same key, outside the eight documents counted here; left for follow-up (marked not-attempted until 18 Dec 2026)"
       },
       {
         "item": "Comparison with Sándor Szilágyi (1874), Actes et documents, p. 319",
-        "blocker": "not-attempted",
-        "detail": "cited in a 19th-century pencil note on R0001382_00065; volume not opened"
+        "blocker": "workable",
+        "detail": "cited in a 19th-century pencil note on R0001382_00065; the volume is online (MEK 08524, MTAK REAL-EOD 769) but was not opened, so a printed text of these documents is not ruled out (marked not-attempted until 18 Dec 2026)"
       },
       {
         "item": "Human palaeographic check of transcriptions",
-        "blocker": "not-attempted",
+        "blocker": "workable",
         "detail": "all transcriptions were made by AI language-model readers (dual blind agreement 99.57% on 084R and 100.00% on 079R)"
       }
     ]

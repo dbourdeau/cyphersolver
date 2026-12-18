@@ -1,5 +1,7 @@
 # Le Figaro, Table 47
 
+Status: no write-up (read from existing decipherment; see Sources)
+
 The two notices filed together as 5681 show D O U D in February and D O U X in November. Both continue with SOUVENIR. The November text has OVVN for OWN.
 
 9 notices, 70 of 83 cipher words read. Each bracketed word counts as a hole. The short-text rule is applied to each notice separately. It allows up to two holes.

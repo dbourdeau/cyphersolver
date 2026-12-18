@@ -15,7 +15,7 @@ The letters belong to Mazzini's attempts of 1864 to start a rising in the Veneto
 the Italian government's hand, and to his plans of 1868. 11060 sets out a plan of night raids on "the three districts this
 side of the Po": attack by night, vanish, attack again the next night, to drag "the two governments" (Italy and Austria)
 into protests and serious difficulties; armed groups under Calderoni and one "missir." (an unidentified name: the key
-spells m-i-s-s-i-r, which is not Missori; Missiroli is a possibility); Tanara, Mosto, the Genoa Carabinieri
+spells m-i-s-s-i-r, which is not Missori; Missiroli is a possibility, a guess not checked); Tanara, Mosto, the Genoa Carabinieri
 (the Genoese volunteer riflemen). 11061 weighs a surprise by steamer at Brindisi or on the coast near Ravenna and Ancona
 (the clear text of the letter before it on p. 229 names the same places: "presso Rav[enna] ... un Vapore ... o in
 Anc[ona] o in Brindisi"). 11063, four years later, asks Brusco to get fifty men uniforms of Bersaglieri from the

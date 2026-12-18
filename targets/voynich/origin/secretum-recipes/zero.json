@@ -1,0 +1,3839 @@
+{
+  "alphabet": "abcdefghiklmnopqrstuxyz",
+  "map": {
+    "0": "i",
+    "1": "a",
+    "2": "b",
+    "3": "d",
+    "4": "e",
+    "5": "c",
+    "6": "h",
+    "7": "g",
+    "8": "f",
+    "9": "j"
+  },
+  "threshold": 0.05693924421970896,
+  "inputs": {
+    "letter_latin.txt": "49f0a95566771141d99f460c58f9d496d42a05b66f4971a772560c55cbdf919b",
+    "bible_lat.txt": "1a911ba5c437815e79575c5ab15efb0745c3daefb604c56af928305206cd19d7",
+    "data.zip": "ab1a2a3d9d559a04412c9c694636c92eedcbcd67dcf467a6bf56312b5af59fc6",
+    "machine_test.py": "4e3ea5a109009fcdbcc29a4d81cbc02d2f2f984068449cd51c7d3bfdbae7930a",
+    "secretum-zero.py": "be988796f32d9fc5d559a79a1430b75dfc5e1b0fc4ec53e7865f7d8617bc0183",
+    "secretum-zero-plan.md": "c69de7d052c5b0ce582b184e3a7b5f5993d9744794f56ec4642ee684dd471fad",
+    "ZL3b-n.words.tsv": "cfea790c0bedcfffaafbcc2ae7995effa8f0a133b4429143ed52cfef98f9260e",
+    "IT2a-n.words.tsv": "988b021010367727dab1196501c15cb9e87eaf7f61cac574f689c123bd4e25fe"
+  },
+  "controls": {
+    "letter_latin.txt": {
+      "actual": [
+        {
+          "instances": 11801,
+          "share": 0.05693924421970896,
+          "word_initial": 0,
+          "failures": 0,
+          "failure_share": 0.0
+        },
+        {
+          "instances": 7713,
+          "share": 0.055542353474907644,
+          "word_initial": 0,
+          "failures": 0,
+          "failure_share": 0.0
+        }
+      ],
+      "cipher": {
+        "candidates": [
+          {
+            "sign": "a",
+            "pred": [
+              "c",
+              "j"
+            ],
+            "train": {
+              "instances": 77505,
+              "share": 0.37395781063033157,
+              "word_initial": 13429,
+              "failures": 52955,
+              "failure_share": 0.683246242177924
+            },
+            "test": {
+              "instances": 52005,
+              "share": 0.37449502041521743,
+              "word_initial": 8769,
+              "failures": 35802,
+              "failure_share": 0.6884338044418806
+            }
+          },
+          {
+            "sign": "b",
+            "pred": [
+              "a",
+              "j"
+            ],
+            "train": {
+              "instances": 21428,
+              "share": 0.10338904543173659,
+              "word_initial": 1674,
+              "failures": 9611,
+              "failure_share": 0.4485252940078402
+            },
+            "test": {
+              "instances": 14514,
+              "share": 0.10451727192205491,
+              "word_initial": 1028,
+              "failures": 6105,
+              "failure_share": 0.42062835882596117
+            }
+          },
+          {
+            "sign": "c",
+            "pred": [
+              "a",
+              "j"
+            ],
+            "train": {
+              "instances": 19783,
+              "share": 0.09545200138958583,
+              "word_initial": 2858,
+              "failures": 12564,
+              "failure_share": 0.6350907344689886
+            },
+            "test": {
+              "instances": 13248,
+              "share": 0.09540063514009808,
+              "word_initial": 1948,
+              "failures": 8423,
+              "failure_share": 0.6357940821256038
+            }
+          },
+          {
+            "sign": "d",
+            "pred": [
+              "a",
+              "c"
+            ],
+            "train": {
+              "instances": 13633,
+              "share": 0.0657785540587486,
+              "word_initial": 1462,
+              "failures": 3402,
+              "failure_share": 0.2495415535832172
+            },
+            "test": {
+              "instances": 9375,
+              "share": 0.06751063967681306,
+              "word_initial": 1094,
+              "failures": 2499,
+              "failure_share": 0.26656
+            }
+          },
+          {
+            "sign": "e",
+            "pred": [
+              "a",
+              "d"
+            ],
+            "train": {
+              "instances": 11831,
+              "share": 0.05708399274327402,
+              "word_initial": 1518,
+              "failures": 3296,
+              "failure_share": 0.2785901445355422
+            },
+            "test": {
+              "instances": 8241,
+              "share": 0.05934455270150576,
+              "word_initial": 1087,
+              "failures": 2284,
+              "failure_share": 0.27715083120980466
+            }
+          },
+          {
+            "sign": "f",
+            "pred": [
+              "a",
+              "j"
+            ],
+            "train": {
+              "instances": 10951,
+              "share": 0.05283803605203227,
+              "word_initial": 655,
+              "failures": 840,
+              "failure_share": 0.07670532371472925
+            },
+            "test": {
+              "instances": 6982,
+              "share": 0.05027832386384094,
+              "word_initial": 440,
+              "failures": 560,
+              "failure_share": 0.08020624462904612
+            }
+          },
+          {
+            "sign": "g",
+            "pred": [
+              "a",
+              "j"
+            ],
+            "train": {
+              "instances": 9343,
+              "share": 0.045079515188945075,
+              "word_initial": 291,
+              "failures": 711,
+              "failure_share": 0.0760997538263941
+            },
+            "test": {
+              "instances": 6405,
+              "share": 0.04612326902719869,
+              "word_initial": 252,
+              "failures": 641,
+              "failure_share": 0.10007806401249024
+            }
+          },
+          {
+            "sign": "h",
+            "pred": [
+              "a",
+              "d"
+            ],
+            "train": {
+              "instances": 3167,
+              "share": 0.015280619137684796,
+              "word_initial": 687,
+              "failures": 1103,
+              "failure_share": 0.34827912851278814
+            },
+            "test": {
+              "instances": 1965,
+              "share": 0.014150230076260019,
+              "word_initial": 409,
+              "failures": 775,
+              "failure_share": 0.3944020356234097
+            }
+          },
+          {
+            "sign": "i",
+            "pred": [
+              "b",
+              "a"
+            ],
+            "train": {
+              "instances": 11801,
+              "share": 0.05693924421970896,
+              "word_initial": 0,
+              "failures": 0,
+              "failure_share": 0.0
+            },
+            "test": {
+              "instances": 7713,
+              "share": 0.055542353474907644,
+              "word_initial": 0,
+              "failures": 0,
+              "failure_share": 0.0
+            }
+          },
+          {
+            "sign": "j",
+            "pred": [
+              "a",
+              "d"
+            ],
+            "train": {
+              "instances": 27814,
+              "share": 0.1342011811479523,
+              "word_initial": 1869,
+              "failures": 12307,
+              "failure_share": 0.442475012583591
+            },
+            "test": {
+              "instances": 18419,
+              "share": 0.13263770370210345,
+              "word_initial": 1269,
+              "failures": 8142,
+              "failure_share": 0.44204354199467943
+            }
+          }
+        ],
+        "selected": {
+          "sign": "i",
+          "pred": [
+            "b",
+            "a"
+          ],
+          "train": {
+            "instances": 11801,
+            "share": 0.05693924421970896,
+            "word_initial": 0,
+            "failures": 0,
+            "failure_share": 0.0
+          },
+          "test": {
+            "instances": 7713,
+            "share": 0.055542353474907644,
+            "word_initial": 0,
+            "failures": 0,
+            "failure_share": 0.0
+          }
+        },
+        "train_signs": 10,
+        "train_units": 207256,
+        "test_units": 138867
+      },
+      "plain": {
+        "candidates": [
+          {
+            "sign": "a",
+            "pred": [
+              "t",
+              "r"
+            ],
+            "train": {
+              "instances": 10779,
+              "share": 0.08142714691484862,
+              "word_initial": 1847,
+              "failures": 8214,
+              "failure_share": 0.7620372947397718
+            },
+            "test": {
+              "instances": 7630,
+              "share": 0.0855611375257917,
+              "word_initial": 1311,
+              "failures": 5698,
+              "failure_share": 0.7467889908256881
+            }
+          },
+          {
+            "sign": "b",
+            "pred": [
+              "i",
+              "a"
+            ],
+            "train": {
+              "instances": 2013,
+              "share": 0.015206683991055781,
+              "word_initial": 293,
+              "failures": 857,
+              "failure_share": 0.425732737208147
+            },
+            "test": {
+              "instances": 1242,
+              "share": 0.01392751412936216,
+              "word_initial": 151,
+              "failures": 499,
+              "failure_share": 0.40177133655394526
+            }
+          },
+          {
+            "sign": "c",
+            "pred": [
+              "e",
+              "i"
+            ],
+            "train": {
+              "instances": 4692,
+              "share": 0.03544449144860096,
+              "word_initial": 1462,
+              "failures": 3217,
+              "failure_share": 0.6856351236146633
+            },
+            "test": {
+              "instances": 3524,
+              "share": 0.03951735893065399,
+              "word_initial": 1094,
+              "failures": 2458,
+              "failure_share": 0.6975028376844495
+            }
+          },
+          {
+            "sign": "d",
+            "pred": [
+              "n",
+              "i"
+            ],
+            "train": {
+              "instances": 4435,
+              "share": 0.03350305191273342,
+              "word_initial": 1518,
+              "failures": 3255,
+              "failure_share": 0.733934611048478
+            },
+            "test": {
+              "instances": 3088,
+              "share": 0.034628151072037316,
+              "word_initial": 1087,
+              "failures": 2308,
+              "failure_share": 0.7474093264248705
+            }
+          },
+          {
+            "sign": "e",
+            "pred": [
+              "t",
+              "r"
+            ],
+            "train": {
+              "instances": 16396,
+              "share": 0.12385930984468484,
+              "word_initial": 2858,
+              "failures": 12692,
+              "failure_share": 0.7740912417662844
+            },
+            "test": {
+              "instances": 11016,
+              "share": 0.12353099488651655,
+              "word_initial": 1948,
+              "failures": 8605,
+              "failure_share": 0.7811365286855483
+            }
+          },
+          {
+            "sign": "f",
+            "pred": [
+              "n",
+              "e"
+            ],
+            "train": {
+              "instances": 1265,
+              "share": 0.00955611289055418,
+              "word_initial": 687,
+              "failures": 1049,
+              "failure_share": 0.8292490118577075
+            },
+            "test": {
+              "instances": 918,
+              "share": 0.010294249573876379,
+              "word_initial": 409,
+              "failures": 736,
+              "failure_share": 0.8017429193899782
+            }
+          },
+          {
+            "sign": "g",
+            "pred": [
+              "i",
+              "a"
+            ],
+            "train": {
+              "instances": 1259,
+              "share": 0.00951078745391914,
+              "word_initial": 291,
+              "failures": 713,
+              "failure_share": 0.5663224781572677
+            },
+            "test": {
+              "instances": 986,
+              "share": 0.011056786579348703,
+              "word_initial": 252,
+              "failures": 649,
+              "failure_share": 0.6582150101419878
+            }
+          },
+          {
+            "sign": "h",
+            "pred": [
+              "i",
+              "c"
+            ],
+            "train": {
+              "instances": 1033,
+              "share": 0.0078035293406659816,
+              "word_initial": 655,
+              "failures": 795,
+              "failure_share": 0.7696030977734754
+            },
+            "test": {
+              "instances": 732,
+              "share": 0.008208486588319727,
+              "word_initial": 440,
+              "failures": 524,
+              "failure_share": 0.7158469945355191
+            }
+          },
+          {
+            "sign": "i",
+            "pred": [
+              "t",
+              "u"
+            ],
+            "train": {
+              "instances": 15624,
+              "share": 0.11802743699764308,
+              "word_initial": 1869,
+              "failures": 11707,
+              "failure_share": 0.7492959549411162
+            },
+            "test": {
+              "instances": 10349,
+              "share": 0.11605140396519242,
+              "word_initial": 1269,
+              "failures": 7872,
+              "failure_share": 0.7606532032080394
+            }
+          },
+          {
+            "sign": "l",
+            "pred": [
+              "i",
+              "a"
+            ],
+            "train": {
+              "instances": 3673,
+              "share": 0.0277467214600834,
+              "word_initial": 416,
+              "failures": 2474,
+              "failure_share": 0.67356384426899
+            },
+            "test": {
+              "instances": 2433,
+              "share": 0.027283125504620077,
+              "word_initial": 261,
+              "failures": 1598,
+              "failure_share": 0.6568023016851624
+            }
+          },
+          {
+            "sign": "m",
+            "pred": [
+              "u",
+              "a"
+            ],
+            "train": {
+              "instances": 7145,
+              "share": 0.05397504079289297,
+              "word_initial": 1391,
+              "failures": 3963,
+              "failure_share": 0.5546536039188243
+            },
+            "test": {
+              "instances": 5214,
+              "share": 0.0584686462725397,
+              "word_initial": 1102,
+              "failures": 2821,
+              "failure_share": 0.5410433448408132
+            }
+          },
+          {
+            "sign": "n",
+            "pred": [
+              "i",
+              "o"
+            ],
+            "train": {
+              "instances": 8932,
+              "share": 0.0674744666706956,
+              "word_initial": 1347,
+              "failures": 5355,
+              "failure_share": 0.5995297805642633
+            },
+            "test": {
+              "instances": 5845,
+              "share": 0.06554454113214318,
+              "word_initial": 741,
+              "failures": 3410,
+              "failure_share": 0.583404619332763
+            }
+          },
+          {
+            "sign": "o",
+            "pred": [
+              "i",
+              "n"
+            ],
+            "train": {
+              "instances": 7396,
+              "share": 0.05587115489212546,
+              "word_initial": 712,
+              "failures": 5699,
+              "failure_share": 0.7705516495402921
+            },
+            "test": {
+              "instances": 5153,
+              "share": 0.05778460572351305,
+              "word_initial": 482,
+              "failures": 4070,
+              "failure_share": 0.7898311663108869
+            }
+          },
+          {
+            "sign": "p",
+            "pred": [
+              "m",
+              "s"
+            ],
+            "train": {
+              "instances": 3387,
+              "share": 0.025586208980479846,
+              "word_initial": 1745,
+              "failures": 2816,
+              "failure_share": 0.8314142308827871
+            },
+            "test": {
+              "instances": 2232,
+              "share": 0.025029155826679823,
+              "word_initial": 1076,
+              "failures": 1858,
+              "failure_share": 0.8324372759856631
+            }
+          },
+          {
+            "sign": "q",
+            "pred": [
+              "e",
+              "i"
+            ],
+            "train": {
+              "instances": 1902,
+              "share": 0.014368163413307548,
+              "word_initial": 1340,
+              "failures": 1648,
+              "failure_share": 0.8664563617245006
+            },
+            "test": {
+              "instances": 1047,
+              "share": 0.011740827128375347,
+              "word_initial": 732,
+              "failures": 923,
+              "failure_share": 0.8815663801337154
+            }
+          },
+          {
+            "sign": "r",
+            "pred": [
+              "e",
+              "o"
+            ],
+            "train": {
+              "instances": 8084,
+              "share": 0.06106847162627667,
+              "word_initial": 441,
+              "failures": 3999,
+              "failure_share": 0.4946808510638298
+            },
+            "test": {
+              "instances": 5419,
+              "share": 0.06076747106844891,
+              "word_initial": 306,
+              "failures": 2767,
+              "failure_share": 0.5106108138032848
+            }
+          },
+          {
+            "sign": "s",
+            "pred": [
+              "i",
+              "u"
+            ],
+            "train": {
+              "instances": 9918,
+              "share": 0.07492294675772043,
+              "word_initial": 2604,
+              "failures": 6281,
+              "failure_share": 0.6332930026214962
+            },
+            "test": {
+              "instances": 6250,
+              "share": 0.0700861218265004,
+              "word_initial": 1608,
+              "failures": 3829,
+              "failure_share": 0.61264
+            }
+          },
+          {
+            "sign": "t",
+            "pred": [
+              "e",
+              "i"
+            ],
+            "train": {
+              "instances": 12190,
+              "share": 0.09208617876352208,
+              "word_initial": 1586,
+              "failures": 8125,
+              "failure_share": 0.6665299425758818
+            },
+            "test": {
+              "instances": 8070,
+              "share": 0.09049520050237732,
+              "word_initial": 1150,
+              "failures": 5455,
+              "failure_share": 0.6759603469640645
+            }
+          },
+          {
+            "sign": "u",
+            "pred": [
+              "q",
+              "t"
+            ],
+            "train": {
+              "instances": 11801,
+              "share": 0.0891475796216837,
+              "word_initial": 1374,
+              "failures": 8091,
+              "failure_share": 0.6856198627234981
+            },
+            "test": {
+              "instances": 7713,
+              "share": 0.08649188122364762,
+              "word_initial": 875,
+              "failures": 5364,
+              "failure_share": 0.6954492415402567
+            }
+          },
+          {
+            "sign": "x",
+            "pred": [
+              "e",
+              "i"
+            ],
+            "train": {
+              "instances": 426,
+              "share": 0.0032181060010878105,
+              "word_initial": 0,
+              "failures": 75,
+              "failure_share": 0.176056338028169
+            },
+            "test": {
+              "instances": 279,
+              "share": 0.003128644478334978,
+              "word_initial": 0,
+              "failures": 59,
+              "failure_share": 0.2114695340501792
+            }
+          },
+          {
+            "sign": "y",
+            "pred": [
+              "r",
+              "o"
+            ],
+            "train": {
+              "instances": 17,
+              "share": 0.0001284220704659455,
+              "word_initial": 0,
+              "failures": 7,
+              "failure_share": 0.4117647058823529
+            },
+            "test": {
+              "instances": 30,
+              "share": 0.0003364133847672019,
+              "word_initial": 0,
+              "failures": 19,
+              "failure_share": 0.6333333333333333
+            }
+          },
+          {
+            "sign": "z",
+            "pred": [
+              "a",
+              "i"
+            ],
+            "train": {
+              "instances": 9,
+              "share": 6.798815495255938e-05,
+              "word_initial": 7,
+              "failures": 7,
+              "failure_share": 0.7777777777777778
+            },
+            "test": {
+              "instances": 6,
+              "share": 6.728267695344039e-05,
+              "word_initial": 2,
+              "failures": 2,
+              "failure_share": 0.3333333333333333
+            }
+          }
+        ],
+        "selected": {
+          "sign": "r",
+          "pred": [
+            "e",
+            "o"
+          ],
+          "train": {
+            "instances": 8084,
+            "share": 0.06106847162627667,
+            "word_initial": 441,
+            "failures": 3999,
+            "failure_share": 0.4946808510638298
+          },
+          "test": {
+            "instances": 5419,
+            "share": 0.06076747106844891,
+            "word_initial": 306,
+            "failures": 2767,
+            "failure_share": 0.5106108138032848
+          }
+        },
+        "train_signs": 22,
+        "train_units": 132376,
+        "test_units": 89176
+      }
+    },
+    "bible_lat.txt": {
+      "actual": [
+        {
+          "instances": 192713,
+          "share": 0.06283778738522769,
+          "word_initial": 0,
+          "failures": 0,
+          "failure_share": 0.0
+        },
+        {
+          "instances": 124890,
+          "share": 0.060889664846006046,
+          "word_initial": 0,
+          "failures": 0,
+          "failure_share": 0.0
+        }
+      ],
+      "cipher": {
+        "candidates": [
+          {
+            "sign": "a",
+            "pred": [
+              "c",
+              "j"
+            ],
+            "train": {
+              "instances": 1123614,
+              "share": 0.3663759976496927,
+              "word_initial": 176935,
+              "failures": 771921,
+              "failure_share": 0.6869983820066322
+            },
+            "test": {
+              "instances": 749767,
+              "share": 0.3655461713715703,
+              "word_initial": 115168,
+              "failures": 507044,
+              "failure_share": 0.676268760828364
+            }
+          },
+          {
+            "sign": "b",
+            "pred": [
+              "a",
+              "j"
+            ],
+            "train": {
+              "instances": 351295,
+              "share": 0.11454650448850655,
+              "word_initial": 25273,
+              "failures": 164985,
+              "failure_share": 0.46964801662420474
+            },
+            "test": {
+              "instances": 229370,
+              "share": 0.11182850849330135,
+              "word_initial": 17174,
+              "failures": 104633,
+              "failure_share": 0.4561756114574705
+            }
+          },
+          {
+            "sign": "c",
+            "pred": [
+              "a",
+              "j"
+            ],
+            "train": {
+              "instances": 277960,
+              "share": 0.09063421451379974,
+              "word_initial": 60402,
+              "failures": 191736,
+              "failure_share": 0.6897970931069218
+            },
+            "test": {
+              "instances": 186725,
+              "share": 0.09103709398967474,
+              "word_initial": 43265,
+              "failures": 124951,
+              "failure_share": 0.669171241130004
+            }
+          },
+          {
+            "sign": "d",
+            "pred": [
+              "a",
+              "j"
+            ],
+            "train": {
+              "instances": 191477,
+              "share": 0.06243476576650897,
+              "word_initial": 21953,
+              "failures": 51485,
+              "failure_share": 0.2688834690328342
+            },
+            "test": {
+              "instances": 136656,
+              "share": 0.06662613531264154,
+              "word_initial": 15412,
+              "failures": 35670,
+              "failure_share": 0.2610203723217422
+            }
+          },
+          {
+            "sign": "e",
+            "pred": [
+              "a",
+              "j"
+            ],
+            "train": {
+              "instances": 173682,
+              "share": 0.05663236309248009,
+              "word_initial": 29598,
+              "failures": 52056,
+              "failure_share": 0.2997201782568142
+            },
+            "test": {
+              "instances": 113144,
+              "share": 0.055162945306561836,
+              "word_initial": 17663,
+              "failures": 33594,
+              "failure_share": 0.29691366753871173
+            }
+          },
+          {
+            "sign": "f",
+            "pred": [
+              "a",
+              "j"
+            ],
+            "train": {
+              "instances": 166614,
+              "share": 0.054327705486408945,
+              "word_initial": 7349,
+              "failures": 13086,
+              "failure_share": 0.07854081889877201
+            },
+            "test": {
+              "instances": 112929,
+              "share": 0.05505812283925548,
+              "word_initial": 5798,
+              "failures": 9034,
+              "failure_share": 0.07999716636116498
+            }
+          },
+          {
+            "sign": "g",
+            "pred": [
+              "a",
+              "c"
+            ],
+            "train": {
+              "instances": 138996,
+              "share": 0.0453223243652328,
+              "word_initial": 4004,
+              "failures": 13319,
+              "failure_share": 0.09582290137845693
+            },
+            "test": {
+              "instances": 87264,
+              "share": 0.04254524552103348,
+              "word_initial": 2676,
+              "failures": 8891,
+              "failure_share": 0.10188623028969564
+            }
+          },
+          {
+            "sign": "h",
+            "pred": [
+              "a",
+              "j"
+            ],
+            "train": {
+              "instances": 48154,
+              "share": 0.01570153966648983,
+              "word_initial": 14587,
+              "failures": 18131,
+              "failure_share": 0.3765211612742451
+            },
+            "test": {
+              "instances": 28462,
+              "share": 0.013876544485923806,
+              "word_initial": 7806,
+              "failures": 10352,
+              "failure_share": 0.36371302086993185
+            }
+          },
+          {
+            "sign": "i",
+            "pred": [
+              "b",
+              "a"
+            ],
+            "train": {
+              "instances": 192713,
+              "share": 0.06283778738522769,
+              "word_initial": 0,
+              "failures": 0,
+              "failure_share": 0.0
+            },
+            "test": {
+              "instances": 124890,
+              "share": 0.060889664846006046,
+              "word_initial": 0,
+              "failures": 0,
+              "failure_share": 0.0
+            }
+          },
+          {
+            "sign": "j",
+            "pred": [
+              "a",
+              "i"
+            ],
+            "train": {
+              "instances": 402328,
+              "share": 0.1311867975856527,
+              "word_initial": 36214,
+              "failures": 183041,
+              "failure_share": 0.454954663856356
+            },
+            "test": {
+              "instances": 281880,
+              "share": 0.13742956783403143,
+              "word_initial": 25916,
+              "failures": 128483,
+              "failure_share": 0.4558074357882787
+            }
+          }
+        ],
+        "selected": {
+          "sign": "i",
+          "pred": [
+            "b",
+            "a"
+          ],
+          "train": {
+            "instances": 192713,
+            "share": 0.06283778738522769,
+            "word_initial": 0,
+            "failures": 0,
+            "failure_share": 0.0
+          },
+          "test": {
+            "instances": 124890,
+            "share": 0.060889664846006046,
+            "word_initial": 0,
+            "failures": 0,
+            "failure_share": 0.0
+          }
+        },
+        "train_signs": 10,
+        "train_units": 3066833,
+        "test_units": 2051087
+      },
+      "plain": {
+        "candidates": [
+          {
+            "sign": "a",
+            "pred": [
+              "r",
+              "t"
+            ],
+            "train": {
+              "instances": 150342,
+              "share": 0.07700573873100493,
+              "word_initial": 29010,
+              "failures": 118088,
+              "failure_share": 0.7854624788814836
+            },
+            "test": {
+              "instances": 93720,
+              "share": 0.07190916059175438,
+              "word_initial": 19176,
+              "failures": 73937,
+              "failure_share": 0.7889137857447717
+            }
+          },
+          {
+            "sign": "b",
+            "pred": [
+              "a",
+              "i"
+            ],
+            "train": {
+              "instances": 31359,
+              "share": 0.01606219792782844,
+              "word_initial": 3451,
+              "failures": 14289,
+              "failure_share": 0.45565866258490384
+            },
+            "test": {
+              "instances": 20375,
+              "share": 0.015633260211875753,
+              "word_initial": 1935,
+              "failures": 9501,
+              "failure_share": 0.4663067484662577
+            }
+          },
+          {
+            "sign": "c",
+            "pred": [
+              "i",
+              "e"
+            ],
+            "train": {
+              "instances": 68014,
+              "share": 0.03483702700543141,
+              "word_initial": 21953,
+              "failures": 49850,
+              "failure_share": 0.7329373364307349
+            },
+            "test": {
+              "instances": 48470,
+              "share": 0.037189895581330935,
+              "word_initial": 15412,
+              "failures": 35275,
+              "failure_share": 0.7277697544873117
+            }
+          },
+          {
+            "sign": "d",
+            "pred": [
+              "a",
+              "i"
+            ],
+            "train": {
+              "instances": 67603,
+              "share": 0.03462651125721439,
+              "word_initial": 29598,
+              "failures": 52232,
+              "failure_share": 0.7726284336493943
+            },
+            "test": {
+              "instances": 43120,
+              "share": 0.0330849659060654,
+              "word_initial": 17663,
+              "failures": 33692,
+              "failure_share": 0.7813543599257885
+            }
+          },
+          {
+            "sign": "e",
+            "pred": [
+              "t",
+              "u"
+            ],
+            "train": {
+              "instances": 232241,
+              "share": 0.1189547150405563,
+              "word_initial": 60402,
+              "failures": 186856,
+              "failure_share": 0.8045780030227221
+            },
+            "test": {
+              "instances": 155359,
+              "share": 0.11920332138683706,
+              "word_initial": 43265,
+              "failures": 125640,
+              "failure_share": 0.808707574070379
+            }
+          },
+          {
+            "sign": "f",
+            "pred": [
+              "i",
+              "n"
+            ],
+            "train": {
+              "instances": 19692,
+              "share": 0.010086316578806646,
+              "word_initial": 14587,
+              "failures": 17469,
+              "failure_share": 0.8871115173674589
+            },
+            "test": {
+              "instances": 11468,
+              "share": 0.008799127759989749,
+              "word_initial": 7806,
+              "failures": 9697,
+              "failure_share": 0.8455702825252878
+            }
+          },
+          {
+            "sign": "g",
+            "pred": [
+              "e",
+              "i"
+            ],
+            "train": {
+              "instances": 20630,
+              "share": 0.010566763712207045,
+              "word_initial": 4004,
+              "failures": 12429,
+              "failure_share": 0.6024721279689772
+            },
+            "test": {
+              "instances": 13597,
+              "share": 0.010432659587772987,
+              "word_initial": 2676,
+              "failures": 8681,
+              "failure_share": 0.638449658012797
+            }
+          },
+          {
+            "sign": "h",
+            "pred": [
+              "t",
+              "p"
+            ],
+            "train": {
+              "instances": 17523,
+              "share": 0.008975346608289097,
+              "word_initial": 7349,
+              "failures": 12174,
+              "failure_share": 0.6947440506762541
+            },
+            "test": {
+              "instances": 10733,
+              "share": 0.008235179477499998,
+              "word_initial": 5798,
+              "failures": 8663,
+              "failure_share": 0.807136867604584
+            }
+          },
+          {
+            "sign": "i",
+            "pred": [
+              "u",
+              "t"
+            ],
+            "train": {
+              "instances": 230459,
+              "share": 0.11804196792784893,
+              "word_initial": 36214,
+              "failures": 183272,
+              "failure_share": 0.7952477447181494
+            },
+            "test": {
+              "instances": 158693,
+              "share": 0.12176142148727356,
+              "word_initial": 25916,
+              "failures": 123959,
+              "failure_share": 0.7811245612597909
+            }
+          },
+          {
+            "sign": "k",
+            "pred": [
+              "a",
+              "b"
+            ],
+            "train": {
+              "instances": 36,
+              "share": 1.843933561024981e-05,
+              "word_initial": 0,
+              "failures": 0,
+              "failure_share": 0.0
+            },
+            "test": {
+              "instances": 11,
+              "share": 8.440042322975867e-06,
+              "word_initial": 0,
+              "failures": 0,
+              "failure_share": 0.0
+            }
+          },
+          {
+            "sign": "l",
+            "pred": [
+              "i",
+              "u"
+            ],
+            "train": {
+              "instances": 55219,
+              "share": 0.028283379807288456,
+              "word_initial": 9309,
+              "failures": 35301,
+              "failure_share": 0.6392908238106448
+            },
+            "test": {
+              "instances": 34861,
+              "share": 0.026748028674660154,
+              "word_initial": 4764,
+              "failures": 22664,
+              "failure_share": 0.6501247812742033
+            }
+          },
+          {
+            "sign": "m",
+            "pred": [
+              "u",
+              "a"
+            ],
+            "train": {
+              "instances": 111925,
+              "share": 0.05732840661603362,
+              "word_initial": 19714,
+              "failures": 62874,
+              "failure_share": 0.5617511726602635
+            },
+            "test": {
+              "instances": 75405,
+              "share": 0.057856490123999564,
+              "word_initial": 12139,
+              "failures": 41836,
+              "failure_share": 0.5548173198063789
+            }
+          },
+          {
+            "sign": "n",
+            "pred": [
+              "i",
+              "e"
+            ],
+            "train": {
+              "instances": 122091,
+              "share": 0.06253547011086139,
+              "word_initial": 12738,
+              "failures": 66978,
+              "failure_share": 0.5485908052190579
+            },
+            "test": {
+              "instances": 87612,
+              "share": 0.06722263527277833,
+              "word_initial": 10271,
+              "failures": 49730,
+              "failure_share": 0.5676163082682738
+            }
+          },
+          {
+            "sign": "o",
+            "pred": [
+              "d",
+              "n"
+            ],
+            "train": {
+              "instances": 106079,
+              "share": 0.054334063394435826,
+              "word_initial": 9203,
+              "failures": 84426,
+              "failure_share": 0.7958785433497676
+            },
+            "test": {
+              "instances": 70024,
+              "share": 0.05372777487491474,
+              "word_initial": 6160,
+              "failures": 57057,
+              "failure_share": 0.8148206329258539
+            }
+          },
+          {
+            "sign": "p",
+            "pred": [
+              "o",
+              "e"
+            ],
+            "train": {
+              "instances": 45719,
+              "share": 0.02341744402125031,
+              "word_initial": 22526,
+              "failures": 38416,
+              "failure_share": 0.8402633478422538
+            },
+            "test": {
+              "instances": 31366,
+              "share": 0.024066397045678277,
+              "word_initial": 14364,
+              "failures": 26864,
+              "failure_share": 0.8564687878594657
+            }
+          },
+          {
+            "sign": "q",
+            "pred": [
+              "t",
+              "s"
+            ],
+            "train": {
+              "instances": 28462,
+              "share": 0.014578343614970282,
+              "word_initial": 16371,
+              "failures": 23705,
+              "failure_share": 0.8328648724615276
+            },
+            "test": {
+              "instances": 16994,
+              "share": 0.013039098112422898,
+              "word_initial": 12084,
+              "failures": 16023,
+              "failure_share": 0.9428621866541133
+            }
+          },
+          {
+            "sign": "r",
+            "pred": [
+              "e",
+              "o"
+            ],
+            "train": {
+              "instances": 118366,
+              "share": 0.06062751107896748,
+              "word_initial": 8938,
+              "failures": 60959,
+              "failure_share": 0.5150043086697194
+            },
+            "test": {
+              "instances": 73667,
+              "share": 0.05652296343696938,
+              "word_initial": 4821,
+              "failures": 38176,
+              "failure_share": 0.5182238994393691
+            }
+          },
+          {
+            "sign": "s",
+            "pred": [
+              "u",
+              "i"
+            ],
+            "train": {
+              "instances": 149091,
+              "share": 0.07636497181854875,
+              "word_initial": 31225,
+              "failures": 92105,
+              "failure_share": 0.6177770623310596
+            },
+            "test": {
+              "instances": 102196,
+              "share": 0.0784125968398947,
+              "word_initial": 21835,
+              "failures": 63614,
+              "failure_share": 0.6224705467924381
+            }
+          },
+          {
+            "sign": "t",
+            "pred": [
+              "e",
+              "i"
+            ],
+            "train": {
+              "instances": 171869,
+              "share": 0.08803194922216737,
+              "word_initial": 17901,
+              "failures": 103571,
+              "failure_share": 0.6026159458657466
+            },
+            "test": {
+              "instances": 123187,
+              "share": 0.0945184994218571,
+              "word_initial": 9554,
+              "failures": 75752,
+              "failure_share": 0.614935017493729
+            }
+          },
+          {
+            "sign": "u",
+            "pred": [
+              "q",
+              "t"
+            ],
+            "train": {
+              "instances": 192677,
+              "share": 0.09868988520489175,
+              "word_initial": 21494,
+              "failures": 142829,
+              "failure_share": 0.7412872319996678
+            },
+            "test": {
+              "instances": 124879,
+              "share": 0.09581673138644575,
+              "word_initial": 15099,
+              "failures": 93467,
+              "failure_share": 0.7484605097734607
+            }
+          },
+          {
+            "sign": "x",
+            "pred": [
+              "e",
+              "i"
+            ],
+            "train": {
+              "instances": 9196,
+              "share": 0.004710225840884924,
+              "word_initial": 1,
+              "failures": 2293,
+              "failure_share": 0.24934754240974336
+            },
+            "test": {
+              "instances": 5863,
+              "share": 0.004498542558146137,
+              "word_initial": 5,
+              "failures": 954,
+              "failure_share": 0.16271533344704076
+            }
+          },
+          {
+            "sign": "y",
+            "pred": [
+              "o",
+              "g"
+            ],
+            "train": {
+              "instances": 2383,
+              "share": 0.0012205815766451473,
+              "word_initial": 0,
+              "failures": 1090,
+              "failure_share": 0.45740663029794376
+            },
+            "test": {
+              "instances": 1137,
+              "share": 0.0008723934655657783,
+              "word_initial": 0,
+              "failures": 869,
+              "failure_share": 0.7642919964819701
+            }
+          },
+          {
+            "sign": "z",
+            "pred": [
+              "a",
+              "e"
+            ],
+            "train": {
+              "instances": 1372,
+              "share": 0.0007027435682572983,
+              "word_initial": 327,
+              "failures": 574,
+              "failure_share": 0.41836734693877553
+            },
+            "test": {
+              "instances": 574,
+              "share": 0.00044041675394437704,
+              "word_initial": 135,
+              "failures": 364,
+              "failure_share": 0.6341463414634146
+            }
+          }
+        ],
+        "selected": {
+          "sign": "r",
+          "pred": [
+            "e",
+            "o"
+          ],
+          "train": {
+            "instances": 118366,
+            "share": 0.06062751107896748,
+            "word_initial": 8938,
+            "failures": 60959,
+            "failure_share": 0.5150043086697194
+          },
+          "test": {
+            "instances": 73667,
+            "share": 0.05652296343696938,
+            "word_initial": 4821,
+            "failures": 38176,
+            "failure_share": 0.5182238994393691
+          }
+        },
+        "train_signs": 23,
+        "train_units": 1952348,
+        "test_units": 1303311
+      }
+    }
+  },
+  "yale": {
+    "ZL3b-n:literal": {
+      "candidates": [
+        {
+          "sign": "a",
+          "pred": [
+            "d",
+            "k"
+          ],
+          "train": {
+            "instances": 7526,
+            "share": 0.07416531987859198,
+            "word_initial": 1011,
+            "failures": 3680,
+            "failure_share": 0.4889715652404996
+          },
+          "test": {
+            "instances": 5145,
+            "share": 0.07414185664466669,
+            "word_initial": 780,
+            "failures": 2546,
+            "failure_share": 0.4948493683187561
+          }
+        },
+        {
+          "sign": "b",
+          "pred": [
+            "e",
+            "a"
+          ],
+          "train": {
+            "instances": 8,
+            "share": 7.883637510347274e-05,
+            "word_initial": 0,
+            "failures": 0,
+            "failure_share": 0.0
+          },
+          "test": {
+            "instances": 7,
+            "share": 0.00010087327434648529,
+            "word_initial": 0,
+            "failures": 0,
+            "failure_share": 0.0
+          }
+        },
+        {
+          "sign": "c",
+          "pred": [
+            "t",
+            "k"
+          ],
+          "train": {
+            "instances": 7192,
+            "share": 0.07087390121802199,
+            "word_initial": 3869,
+            "failures": 6112,
+            "failure_share": 0.8498331479421579
+          },
+          "test": {
+            "instances": 4821,
+            "share": 0.0694728650892008,
+            "word_initial": 2477,
+            "failures": 4034,
+            "failure_share": 0.8367558597801286
+          }
+        },
+        {
+          "sign": "d",
+          "pred": [
+            "e",
+            "o"
+          ],
+          "train": {
+            "instances": 7052,
+            "share": 0.06949426465371122,
+            "word_initial": 2017,
+            "failures": 2973,
+            "failure_share": 0.4215825297787862
+          },
+          "test": {
+            "instances": 4514,
+            "share": 0.06504885148571922,
+            "word_initial": 1186,
+            "failures": 1938,
+            "failure_share": 0.4293309703145769
+          }
+        },
+        {
+          "sign": "e",
+          "pred": [
+            "h",
+            "k"
+          ],
+          "train": {
+            "instances": 10484,
+            "share": 0.10331506957310103,
+            "word_initial": 56,
+            "failures": 3956,
+            "failure_share": 0.3773368943151469
+          },
+          "test": {
+            "instances": 7232,
+            "share": 0.10421650286768308,
+            "word_initial": 40,
+            "failures": 2717,
+            "failure_share": 0.3756913716814159
+          }
+        },
+        {
+          "sign": "f",
+          "pred": [
+            "o",
+            "c"
+          ],
+          "train": {
+            "instances": 253,
+            "share": 0.0024932003626473255,
+            "word_initial": 71,
+            "failures": 136,
+            "failure_share": 0.5375494071146245
+          },
+          "test": {
+            "instances": 147,
+            "share": 0.002118338761276191,
+            "word_initial": 33,
+            "failures": 76,
+            "failure_share": 0.5170068027210885
+          }
+        },
+        {
+          "sign": "g",
+          "pred": [
+            "a",
+            "o"
+          ],
+          "train": {
+            "instances": 68,
+            "share": 0.0006701091883795183,
+            "word_initial": 10,
+            "failures": 46,
+            "failure_share": 0.6764705882352942
+          },
+          "test": {
+            "instances": 51,
+            "share": 0.0007349338559529642,
+            "word_initial": 4,
+            "failures": 37,
+            "failure_share": 0.7254901960784313
+          }
+        },
+        {
+          "sign": "h",
+          "pred": [
+            "c",
+            "s"
+          ],
+          "train": {
+            "instances": 9806,
+            "share": 0.09663368678308171,
+            "word_initial": 0,
+            "failures": 1291,
+            "failure_share": 0.13165408933306139
+          },
+          "test": {
+            "instances": 6445,
+            "share": 0.09287546473758539,
+            "word_initial": 0,
+            "failures": 861,
+            "failure_share": 0.13359193173002326
+          }
+        },
+        {
+          "sign": "i",
+          "pred": [
+            "a",
+            "o"
+          ],
+          "train": {
+            "instances": 6408,
+            "share": 0.06314793645788166,
+            "word_initial": 12,
+            "failures": 2584,
+            "failure_share": 0.40324594257178525
+          },
+          "test": {
+            "instances": 4515,
+            "share": 0.06506326195348301,
+            "word_initial": 2,
+            "failures": 1838,
+            "failure_share": 0.4070874861572536
+          }
+        },
+        {
+          "sign": "j",
+          "pred": [
+            "a",
+            "i"
+          ],
+          "train": {
+            "instances": 7,
+            "share": 6.898182821553865e-05,
+            "word_initial": 1,
+            "failures": 2,
+            "failure_share": 0.2857142857142857
+          },
+          "test": {
+            "instances": 3,
+            "share": 4.3231403291350835e-05,
+            "word_initial": 0,
+            "failures": 3,
+            "failure_share": 1.0
+          }
+        },
+        {
+          "sign": "k",
+          "pred": [
+            "o",
+            "l"
+          ],
+          "train": {
+            "instances": 5835,
+            "share": 0.05750128109109543,
+            "word_initial": 722,
+            "failures": 1997,
+            "failure_share": 0.3422450728363325
+          },
+          "test": {
+            "instances": 4025,
+            "share": 0.05800213274922904,
+            "word_initial": 450,
+            "failures": 1382,
+            "failure_share": 0.34335403726708075
+          }
+        },
+        {
+          "sign": "l",
+          "pred": [
+            "o",
+            "a"
+          ],
+          "train": {
+            "instances": 5487,
+            "share": 0.054071898774094365,
+            "word_initial": 850,
+            "failures": 1017,
+            "failure_share": 0.18534718425369054
+          },
+          "test": {
+            "instances": 3861,
+            "share": 0.05563881603596853,
+            "word_initial": 538,
+            "failures": 667,
+            "failure_share": 0.17275317275317276
+          }
+        },
+        {
+          "sign": "m",
+          "pred": [
+            "a",
+            "o"
+          ],
+          "train": {
+            "instances": 532,
+            "share": 0.005242618944380937,
+            "word_initial": 5,
+            "failures": 42,
+            "failure_share": 0.07894736842105263
+          },
+          "test": {
+            "instances": 389,
+            "share": 0.0056056719601118256,
+            "word_initial": 2,
+            "failures": 25,
+            "failure_share": 0.06426735218508997
+          }
+        },
+        {
+          "sign": "n",
+          "pred": [
+            "i",
+            "a"
+          ],
+          "train": {
+            "instances": 3406,
+            "share": 0.03356458670030352,
+            "word_initial": 2,
+            "failures": 8,
+            "failure_share": 0.002348796241926013
+          },
+          "test": {
+            "instances": 2359,
+            "share": 0.03399429345476554,
+            "word_initial": 1,
+            "failures": 4,
+            "failure_share": 0.001695633743111488
+          }
+        },
+        {
+          "sign": "o",
+          "pred": [
+            "q",
+            "h"
+          ],
+          "train": {
+            "instances": 12752,
+            "share": 0.12566518191493556,
+            "word_initial": 4084,
+            "failures": 7382,
+            "failure_share": 0.5788895859473023
+          },
+          "test": {
+            "instances": 9239,
+            "share": 0.1331383116695968,
+            "word_initial": 3007,
+            "failures": 5755,
+            "failure_share": 0.6229029115705162
+          }
+        },
+        {
+          "sign": "p",
+          "pred": [
+            "o",
+            "c"
+          ],
+          "train": {
+            "instances": 853,
+            "share": 0.00840592849540778,
+            "word_initial": 313,
+            "failures": 457,
+            "failure_share": 0.5357561547479485
+          },
+          "test": {
+            "instances": 610,
+            "share": 0.008790385335908004,
+            "word_initial": 207,
+            "failures": 305,
+            "failure_share": 0.5
+          }
+        },
+        {
+          "sign": "q",
+          "pred": [
+            "o",
+            "y"
+          ],
+          "train": {
+            "instances": 3065,
+            "share": 0.030204186211517995,
+            "word_initial": 3043,
+            "failures": 3045,
+            "failure_share": 0.9934747145187602
+          },
+          "test": {
+            "instances": 2204,
+            "share": 0.031760670951379084,
+            "word_initial": 2193,
+            "failures": 2194,
+            "failure_share": 0.9954627949183303
+          }
+        },
+        {
+          "sign": "r",
+          "pred": [
+            "a",
+            "o"
+          ],
+          "train": {
+            "instances": 3740,
+            "share": 0.03685600536087351,
+            "word_initial": 291,
+            "failures": 712,
+            "failure_share": 0.19037433155080213
+          },
+          "test": {
+            "instances": 2719,
+            "share": 0.03918206184972764,
+            "word_initial": 189,
+            "failures": 481,
+            "failure_share": 0.17690327326222877
+          }
+        },
+        {
+          "sign": "s",
+          "pred": [
+            "l",
+            "o"
+          ],
+          "train": {
+            "instances": 3837,
+            "share": 0.037811896409003114,
+            "word_initial": 2510,
+            "failures": 3351,
+            "failure_share": 0.8733385457388585
+          },
+          "test": {
+            "instances": 2530,
+            "share": 0.03645848344237254,
+            "word_initial": 1640,
+            "failures": 2191,
+            "failure_share": 0.8660079051383399
+          }
+        },
+        {
+          "sign": "t",
+          "pred": [
+            "o",
+            "c"
+          ],
+          "train": {
+            "instances": 3625,
+            "share": 0.035722732468761086,
+            "word_initial": 564,
+            "failures": 1117,
+            "failure_share": 0.3081379310344828
+          },
+          "test": {
+            "instances": 2311,
+            "share": 0.03330259100210393,
+            "word_initial": 383,
+            "failures": 739,
+            "failure_share": 0.31977498918217223
+          }
+        },
+        {
+          "sign": "u",
+          "pred": [
+            "d",
+            "e"
+          ],
+          "train": {
+            "instances": 5,
+            "share": 4.927273443967046e-05,
+            "word_initial": 0,
+            "failures": 1,
+            "failure_share": 0.2
+          },
+          "test": {
+            "instances": 2,
+            "share": 2.8820935527567224e-05,
+            "word_initial": 0,
+            "failures": 0,
+            "failure_share": 0.0
+          }
+        },
+        {
+          "sign": "v",
+          "pred": [
+            "a",
+            "b"
+          ],
+          "train": {
+            "instances": 1,
+            "share": 9.854546887934092e-06,
+            "word_initial": 1,
+            "failures": 1,
+            "failure_share": 1.0
+          },
+          "test": {
+            "instances": 0,
+            "share": 0.0,
+            "word_initial": 0,
+            "failures": 0,
+            "failure_share": null
+          }
+        },
+        {
+          "sign": "x",
+          "pred": [
+            "r",
+            "h"
+          ],
+          "train": {
+            "instances": 11,
+            "share": 0.00010840001576727502,
+            "word_initial": 3,
+            "failures": 6,
+            "failure_share": 0.5454545454545454
+          },
+          "test": {
+            "instances": 6,
+            "share": 8.646280658270167e-05,
+            "word_initial": 3,
+            "failures": 6,
+            "failure_share": 1.0
+          }
+        },
+        {
+          "sign": "y",
+          "pred": [
+            "d",
+            "e"
+          ],
+          "train": {
+            "instances": 9522,
+            "share": 0.09383499546690843,
+            "word_initial": 980,
+            "failures": 3549,
+            "failure_share": 0.37271581600504095
+          },
+          "test": {
+            "instances": 6256,
+            "share": 0.09015188633023027,
+            "word_initial": 730,
+            "failures": 2284,
+            "failure_share": 0.36508951406649615
+          }
+        },
+        {
+          "sign": "z",
+          "pred": [
+            "a",
+            "b"
+          ],
+          "train": {
+            "instances": 1,
+            "share": 9.854546887934092e-06,
+            "word_initial": 0,
+            "failures": 0,
+            "failure_share": 0.0
+          },
+          "test": {
+            "instances": 3,
+            "share": 4.3231403291350835e-05,
+            "word_initial": 1,
+            "failures": 2,
+            "failure_share": 0.6666666666666666
+          }
+        }
+      ],
+      "selected": {
+        "sign": "h",
+        "pred": [
+          "c",
+          "s"
+        ],
+        "train": {
+          "instances": 9806,
+          "share": 0.09663368678308171,
+          "word_initial": 0,
+          "failures": 1291,
+          "failure_share": 0.13165408933306139
+        },
+        "test": {
+          "instances": 6445,
+          "share": 0.09287546473758539,
+          "word_initial": 0,
+          "failures": 861,
+          "failure_share": 0.13359193173002326
+        }
+      },
+      "train_signs": 25,
+      "train_units": 101476,
+      "test_units": 69394
+    },
+    "ZL3b-n:grouped": {
+      "candidates": [
+        {
+          "sign": "a",
+          "pred": [
+            "d",
+            "k"
+          ],
+          "train": {
+            "instances": 7526,
+            "share": 0.08307668532194147,
+            "word_initial": 1011,
+            "failures": 3680,
+            "failure_share": 0.4889715652404996
+          },
+          "test": {
+            "instances": 5145,
+            "share": 0.08265325793599794,
+            "word_initial": 780,
+            "failures": 2546,
+            "failure_share": 0.4948493683187561
+          }
+        },
+        {
+          "sign": "b",
+          "pred": [
+            "e",
+            "a"
+          ],
+          "train": {
+            "instances": 8,
+            "share": 8.830899316709165e-05,
+            "word_initial": 0,
+            "failures": 0,
+            "failure_share": 0.0
+          },
+          "test": {
+            "instances": 7,
+            "share": 0.00011245341215782033,
+            "word_initial": 0,
+            "failures": 0,
+            "failure_share": 0.0
+          }
+        },
+        {
+          "sign": "c",
+          "pred": [
+            "o",
+            "ch"
+          ],
+          "train": {
+            "instances": 58,
+            "share": 0.0006402402004614145,
+            "word_initial": 28,
+            "failures": 44,
+            "failure_share": 0.7586206896551724
+          },
+          "test": {
+            "instances": 36,
+            "share": 0.0005783318339545046,
+            "word_initial": 14,
+            "failures": 24,
+            "failure_share": 0.6666666666666666
+          }
+        },
+        {
+          "sign": "cfh",
+          "pred": [
+            "ch",
+            "o"
+          ],
+          "train": {
+            "instances": 39,
+            "share": 0.0004305063416895718,
+            "word_initial": 21,
+            "failures": 27,
+            "failure_share": 0.6923076923076923
+          },
+          "test": {
+            "instances": 24,
+            "share": 0.0003855545559696697,
+            "word_initial": 10,
+            "failures": 12,
+            "failure_share": 0.5
+          }
+        },
+        {
+          "sign": "ch",
+          "pred": [
+            "t",
+            "k"
+          ],
+          "train": {
+            "instances": 5949,
+            "share": 0.06566877504387852,
+            "word_initial": 3325,
+            "failures": 4872,
+            "failure_share": 0.8189611699445285
+          },
+          "test": {
+            "instances": 4004,
+            "share": 0.06432335175427323,
+            "word_initial": 2188,
+            "failures": 3220,
+            "failure_share": 0.8041958041958042
+          }
+        },
+        {
+          "sign": "ckh",
+          "pred": [
+            "ch",
+            "e"
+          ],
+          "train": {
+            "instances": 486,
+            "share": 0.005364771334900818,
+            "word_initial": 100,
+            "failures": 252,
+            "failure_share": 0.5185185185185185
+          },
+          "test": {
+            "instances": 357,
+            "share": 0.005735124020048837,
+            "word_initial": 76,
+            "failures": 217,
+            "failure_share": 0.6078431372549019
+          }
+        },
+        {
+          "sign": "cph",
+          "pred": [
+            "o",
+            "ch"
+          ],
+          "train": {
+            "instances": 117,
+            "share": 0.0012915190250687154,
+            "word_initial": 76,
+            "failures": 84,
+            "failure_share": 0.717948717948718
+          },
+          "test": {
+            "instances": 77,
+            "share": 0.0012369875337360236,
+            "word_initial": 41,
+            "failures": 51,
+            "failure_share": 0.6623376623376623
+          }
+        },
+        {
+          "sign": "cth",
+          "pred": [
+            "o",
+            "ch"
+          ],
+          "train": {
+            "instances": 543,
+            "share": 0.005993972911216346,
+            "word_initial": 319,
+            "failures": 392,
+            "failure_share": 0.7219152854511971
+          },
+          "test": {
+            "instances": 323,
+            "share": 0.005188921732425138,
+            "word_initial": 148,
+            "failures": 210,
+            "failure_share": 0.6501547987616099
+          }
+        },
+        {
+          "sign": "d",
+          "pred": [
+            "e",
+            "o"
+          ],
+          "train": {
+            "instances": 7052,
+            "share": 0.0778443774767913,
+            "word_initial": 2017,
+            "failures": 2973,
+            "failure_share": 0.4215825297787862
+          },
+          "test": {
+            "instances": 4514,
+            "share": 0.07251638606862872,
+            "word_initial": 1186,
+            "failures": 1938,
+            "failure_share": 0.4293309703145769
+          }
+        },
+        {
+          "sign": "e",
+          "pred": [
+            "ch",
+            "k"
+          ],
+          "train": {
+            "instances": 10484,
+            "share": 0.11572893554547362,
+            "word_initial": 56,
+            "failures": 5663,
+            "failure_share": 0.5401564288439527
+          },
+          "test": {
+            "instances": 7232,
+            "share": 0.1161804395321938,
+            "word_initial": 40,
+            "failures": 3925,
+            "failure_share": 0.5427267699115044
+          }
+        },
+        {
+          "sign": "f",
+          "pred": [
+            "o",
+            "l"
+          ],
+          "train": {
+            "instances": 214,
+            "share": 0.002362265567219702,
+            "word_initial": 71,
+            "failures": 118,
+            "failure_share": 0.5514018691588785
+          },
+          "test": {
+            "instances": 123,
+            "share": 0.0019759670993445572,
+            "word_initial": 33,
+            "failures": 63,
+            "failure_share": 0.5121951219512195
+          }
+        },
+        {
+          "sign": "g",
+          "pred": [
+            "a",
+            "o"
+          ],
+          "train": {
+            "instances": 68,
+            "share": 0.000750626441920279,
+            "word_initial": 10,
+            "failures": 46,
+            "failure_share": 0.6764705882352942
+          },
+          "test": {
+            "instances": 51,
+            "share": 0.0008193034314355482,
+            "word_initial": 4,
+            "failures": 37,
+            "failure_share": 0.7254901960784313
+          }
+        },
+        {
+          "sign": "h",
+          "pred": [
+            "k",
+            "cth"
+          ],
+          "train": {
+            "instances": 106,
+            "share": 0.0011700941594639644,
+            "word_initial": 0,
+            "failures": 65,
+            "failure_share": 0.6132075471698113
+          },
+          "test": {
+            "instances": 80,
+            "share": 0.0012851818532322323,
+            "word_initial": 0,
+            "failures": 47,
+            "failure_share": 0.5875
+          }
+        },
+        {
+          "sign": "i",
+          "pred": [
+            "a",
+            "o"
+          ],
+          "train": {
+            "instances": 6408,
+            "share": 0.07073550352684041,
+            "word_initial": 12,
+            "failures": 2584,
+            "failure_share": 0.40324594257178525
+          },
+          "test": {
+            "instances": 4515,
+            "share": 0.07253245084179412,
+            "word_initial": 2,
+            "failures": 1838,
+            "failure_share": 0.4070874861572536
+          }
+        },
+        {
+          "sign": "j",
+          "pred": [
+            "a",
+            "i"
+          ],
+          "train": {
+            "instances": 7,
+            "share": 7.727036902120519e-05,
+            "word_initial": 1,
+            "failures": 2,
+            "failure_share": 0.2857142857142857
+          },
+          "test": {
+            "instances": 3,
+            "share": 4.819431949620871e-05,
+            "word_initial": 0,
+            "failures": 3,
+            "failure_share": 1.0
+          }
+        },
+        {
+          "sign": "k",
+          "pred": [
+            "o",
+            "l"
+          ],
+          "train": {
+            "instances": 5349,
+            "share": 0.05904560055634666,
+            "word_initial": 722,
+            "failures": 1511,
+            "failure_share": 0.28248270704804634
+          },
+          "test": {
+            "instances": 3668,
+            "share": 0.05892558797069786,
+            "word_initial": 450,
+            "failures": 1025,
+            "failure_share": 0.27944383860414396
+          }
+        },
+        {
+          "sign": "l",
+          "pred": [
+            "o",
+            "a"
+          ],
+          "train": {
+            "instances": 5487,
+            "share": 0.06056893068847899,
+            "word_initial": 850,
+            "failures": 1017,
+            "failure_share": 0.18534718425369054
+          },
+          "test": {
+            "instances": 3861,
+            "share": 0.062026089191620615,
+            "word_initial": 538,
+            "failures": 667,
+            "failure_share": 0.17275317275317276
+          }
+        },
+        {
+          "sign": "m",
+          "pred": [
+            "a",
+            "o"
+          ],
+          "train": {
+            "instances": 532,
+            "share": 0.005872548045611595,
+            "word_initial": 5,
+            "failures": 42,
+            "failure_share": 0.07894736842105263
+          },
+          "test": {
+            "instances": 389,
+            "share": 0.0062491967613417295,
+            "word_initial": 2,
+            "failures": 25,
+            "failure_share": 0.06426735218508997
+          }
+        },
+        {
+          "sign": "n",
+          "pred": [
+            "i",
+            "a"
+          ],
+          "train": {
+            "instances": 3406,
+            "share": 0.037597553840889274,
+            "word_initial": 2,
+            "failures": 8,
+            "failure_share": 0.002348796241926013
+          },
+          "test": {
+            "instances": 2359,
+            "share": 0.03789679989718545,
+            "word_initial": 1,
+            "failures": 4,
+            "failure_share": 0.001695633743111488
+          }
+        },
+        {
+          "sign": "o",
+          "pred": [
+            "q",
+            "ch"
+          ],
+          "train": {
+            "instances": 12752,
+            "share": 0.1407645351083441,
+            "word_initial": 4084,
+            "failures": 8228,
+            "failure_share": 0.6452321204516939
+          },
+          "test": {
+            "instances": 9239,
+            "share": 0.14842243927515744,
+            "word_initial": 3007,
+            "failures": 6211,
+            "failure_share": 0.6722589024786232
+          }
+        },
+        {
+          "sign": "p",
+          "pred": [
+            "o",
+            "y"
+          ],
+          "train": {
+            "instances": 736,
+            "share": 0.008124427371372433,
+            "word_initial": 313,
+            "failures": 408,
+            "failure_share": 0.5543478260869565
+          },
+          "test": {
+            "instances": 533,
+            "share": 0.008562524097159747,
+            "word_initial": 207,
+            "failures": 280,
+            "failure_share": 0.525328330206379
+          }
+        },
+        {
+          "sign": "q",
+          "pred": [
+            "o",
+            "y"
+          ],
+          "train": {
+            "instances": 3065,
+            "share": 0.03383338300714199,
+            "word_initial": 3043,
+            "failures": 3045,
+            "failure_share": 0.9934747145187602
+          },
+          "test": {
+            "instances": 2204,
+            "share": 0.035406760056548005,
+            "word_initial": 2193,
+            "failures": 2194,
+            "failure_share": 0.9954627949183303
+          }
+        },
+        {
+          "sign": "r",
+          "pred": [
+            "a",
+            "o"
+          ],
+          "train": {
+            "instances": 3740,
+            "share": 0.04128445430561535,
+            "word_initial": 291,
+            "failures": 712,
+            "failure_share": 0.19037433155080213
+          },
+          "test": {
+            "instances": 2719,
+            "share": 0.0436801182367305,
+            "word_initial": 189,
+            "failures": 481,
+            "failure_share": 0.17690327326222877
+          }
+        },
+        {
+          "sign": "s",
+          "pred": [
+            "o",
+            "e"
+          ],
+          "train": {
+            "instances": 1271,
+            "share": 0.014030091289421686,
+            "word_initial": 664,
+            "failures": 899,
+            "failure_share": 0.7073170731707317
+          },
+          "test": {
+            "instances": 950,
+            "share": 0.01526153450713276,
+            "word_initial": 512,
+            "failures": 660,
+            "failure_share": 0.6947368421052632
+          }
+        },
+        {
+          "sign": "sh",
+          "pred": [
+            "l",
+            "k"
+          ],
+          "train": {
+            "instances": 2566,
+            "share": 0.02832510955834465,
+            "word_initial": 1846,
+            "failures": 2264,
+            "failure_share": 0.882307092751364
+          },
+          "test": {
+            "instances": 1580,
+            "share": 0.025382341601336587,
+            "word_initial": 1128,
+            "failures": 1398,
+            "failure_share": 0.8848101265822785
+          }
+        },
+        {
+          "sign": "t",
+          "pred": [
+            "o",
+            "y"
+          ],
+          "train": {
+            "instances": 3082,
+            "share": 0.03402103961762206,
+            "word_initial": 564,
+            "failures": 833,
+            "failure_share": 0.27027903958468524
+          },
+          "test": {
+            "instances": 1988,
+            "share": 0.031936769052820974,
+            "word_initial": 383,
+            "failures": 540,
+            "failure_share": 0.2716297786720322
+          }
+        },
+        {
+          "sign": "u",
+          "pred": [
+            "d",
+            "e"
+          ],
+          "train": {
+            "instances": 5,
+            "share": 5.519312072943228e-05,
+            "word_initial": 0,
+            "failures": 1,
+            "failure_share": 0.2
+          },
+          "test": {
+            "instances": 2,
+            "share": 3.212954633080581e-05,
+            "word_initial": 0,
+            "failures": 0,
+            "failure_share": 0.0
+          }
+        },
+        {
+          "sign": "v",
+          "pred": [
+            "a",
+            "b"
+          ],
+          "train": {
+            "instances": 1,
+            "share": 1.1038624145886457e-05,
+            "word_initial": 1,
+            "failures": 1,
+            "failure_share": 1.0
+          },
+          "test": {
+            "instances": 0,
+            "share": 0.0,
+            "word_initial": 0,
+            "failures": 0,
+            "failure_share": null
+          }
+        },
+        {
+          "sign": "x",
+          "pred": [
+            "r",
+            "o"
+          ],
+          "train": {
+            "instances": 11,
+            "share": 0.00012142486560475103,
+            "word_initial": 3,
+            "failures": 6,
+            "failure_share": 0.5454545454545454
+          },
+          "test": {
+            "instances": 6,
+            "share": 9.638863899241742e-05,
+            "word_initial": 3,
+            "failures": 6,
+            "failure_share": 1.0
+          }
+        },
+        {
+          "sign": "y",
+          "pred": [
+            "d",
+            "e"
+          ],
+          "train": {
+            "instances": 9522,
+            "share": 0.10510977911713085,
+            "word_initial": 980,
+            "failures": 3549,
+            "failure_share": 0.37271581600504095
+          },
+          "test": {
+            "instances": 6256,
+            "share": 0.10050122092276056,
+            "word_initial": 730,
+            "failures": 2284,
+            "failure_share": 0.36508951406649615
+          }
+        },
+        {
+          "sign": "z",
+          "pred": [
+            "a",
+            "b"
+          ],
+          "train": {
+            "instances": 1,
+            "share": 1.1038624145886457e-05,
+            "word_initial": 0,
+            "failures": 0,
+            "failure_share": 0.0
+          },
+          "test": {
+            "instances": 3,
+            "share": 4.819431949620871e-05,
+            "word_initial": 1,
+            "failures": 2,
+            "failure_share": 0.6666666666666666
+          }
+        }
+      ],
+      "selected": {
+        "sign": "l",
+        "pred": [
+          "o",
+          "a"
+        ],
+        "train": {
+          "instances": 5487,
+          "share": 0.06056893068847899,
+          "word_initial": 850,
+          "failures": 1017,
+          "failure_share": 0.18534718425369054
+        },
+        "test": {
+          "instances": 3861,
+          "share": 0.062026089191620615,
+          "word_initial": 538,
+          "failures": 667,
+          "failure_share": 0.17275317275317276
+        }
+      },
+      "train_signs": 31,
+      "train_units": 90591,
+      "test_units": 62248
+    },
+    "IT2a-n:literal": {
+      "candidates": [
+        {
+          "sign": "a",
+          "pred": [
+            "d",
+            "k"
+          ],
+          "train": {
+            "instances": 7477,
+            "share": 0.0732349945149663,
+            "word_initial": 943,
+            "failures": 3658,
+            "failure_share": 0.48923364985956935
+          },
+          "test": {
+            "instances": 5081,
+            "share": 0.07300077583977473,
+            "word_initial": 704,
+            "failures": 2495,
+            "failure_share": 0.4910450698681362
+          }
+        },
+        {
+          "sign": "c",
+          "pred": [
+            "t",
+            "k"
+          ],
+          "train": {
+            "instances": 7274,
+            "share": 0.07124666980097163,
+            "word_initial": 3870,
+            "failures": 6170,
+            "failure_share": 0.8482265603519384
+          },
+          "test": {
+            "instances": 4862,
+            "share": 0.06985431453119163,
+            "word_initial": 2463,
+            "failures": 4064,
+            "failure_share": 0.8358700123406005
+          }
+        },
+        {
+          "sign": "d",
+          "pred": [
+            "e",
+            "o"
+          ],
+          "train": {
+            "instances": 7089,
+            "share": 0.06943464974141984,
+            "word_initial": 2032,
+            "failures": 2996,
+            "failure_share": 0.422626604598674
+          },
+          "test": {
+            "instances": 4531,
+            "share": 0.06509870406022815,
+            "word_initial": 1211,
+            "failures": 1955,
+            "failure_share": 0.43147208121827413
+          }
+        },
+        {
+          "sign": "e",
+          "pred": [
+            "h",
+            "k"
+          ],
+          "train": {
+            "instances": 10549,
+            "share": 0.1033243222065507,
+            "word_initial": 61,
+            "failures": 4028,
+            "failure_share": 0.38183714096122856
+          },
+          "test": {
+            "instances": 7250,
+            "share": 0.10416367345765926,
+            "word_initial": 41,
+            "failures": 2746,
+            "failure_share": 0.37875862068965516
+          }
+        },
+        {
+          "sign": "f",
+          "pred": [
+            "o",
+            "c"
+          ],
+          "train": {
+            "instances": 261,
+            "share": 0.0025564174894217207,
+            "word_initial": 73,
+            "failures": 148,
+            "failure_share": 0.5670498084291188
+          },
+          "test": {
+            "instances": 155,
+            "share": 0.0022269475015085772,
+            "word_initial": 36,
+            "failures": 78,
+            "failure_share": 0.5032258064516129
+          }
+        },
+        {
+          "sign": "g",
+          "pred": [
+            "l",
+            "e"
+          ],
+          "train": {
+            "instances": 43,
+            "share": 0.00042117223005798464,
+            "word_initial": 13,
+            "failures": 29,
+            "failure_share": 0.6744186046511628
+          },
+          "test": {
+            "instances": 30,
+            "share": 0.00043102209706617626,
+            "word_initial": 2,
+            "failures": 19,
+            "failure_share": 0.6333333333333333
+          }
+        },
+        {
+          "sign": "h",
+          "pred": [
+            "c",
+            "s"
+          ],
+          "train": {
+            "instances": 9893,
+            "share": 0.09689899702241028,
+            "word_initial": 1,
+            "failures": 1334,
+            "failure_share": 0.13484281815425048
+          },
+          "test": {
+            "instances": 6455,
+            "share": 0.0927415878854056,
+            "word_initial": 0,
+            "failures": 860,
+            "failure_share": 0.1332300542215337
+          }
+        },
+        {
+          "sign": "i",
+          "pred": [
+            "a",
+            "o"
+          ],
+          "train": {
+            "instances": 6419,
+            "share": 0.06287219871493496,
+            "word_initial": 10,
+            "failures": 2579,
+            "failure_share": 0.40177597756659916
+          },
+          "test": {
+            "instances": 4505,
+            "share": 0.06472515157610413,
+            "word_initial": 3,
+            "failures": 1820,
+            "failure_share": 0.4039955604883463
+          }
+        },
+        {
+          "sign": "k",
+          "pred": [
+            "o",
+            "l"
+          ],
+          "train": {
+            "instances": 5844,
+            "share": 0.057240244475787495,
+            "word_initial": 663,
+            "failures": 1959,
+            "failure_share": 0.33521560574948667
+          },
+          "test": {
+            "instances": 4036,
+            "share": 0.057986839458636245,
+            "word_initial": 424,
+            "failures": 1369,
+            "failure_share": 0.339197224975223
+          }
+        },
+        {
+          "sign": "l",
+          "pred": [
+            "o",
+            "a"
+          ],
+          "train": {
+            "instances": 5506,
+            "share": 0.05392963485347124,
+            "word_initial": 805,
+            "failures": 983,
+            "failure_share": 0.1785325099891028
+          },
+          "test": {
+            "instances": 3853,
+            "share": 0.05535760466653257,
+            "word_initial": 513,
+            "failures": 644,
+            "failure_share": 0.16714248637425383
+          }
+        },
+        {
+          "sign": "m",
+          "pred": [
+            "a",
+            "o"
+          ],
+          "train": {
+            "instances": 569,
+            "share": 0.005573186020999843,
+            "word_initial": 8,
+            "failures": 58,
+            "failure_share": 0.10193321616871705
+          },
+          "test": {
+            "instances": 418,
+            "share": 0.006005574552455389,
+            "word_initial": 3,
+            "failures": 43,
+            "failure_share": 0.10287081339712918
+          }
+        },
+        {
+          "sign": "n",
+          "pred": [
+            "i",
+            "a"
+          ],
+          "train": {
+            "instances": 3433,
+            "share": 0.033625215483466545,
+            "word_initial": 2,
+            "failures": 16,
+            "failure_share": 0.00466064666472473
+          },
+          "test": {
+            "instances": 2375,
+            "share": 0.03412258268440562,
+            "word_initial": 1,
+            "failures": 9,
+            "failure_share": 0.003789473684210526
+          }
+        },
+        {
+          "sign": "o",
+          "pred": [
+            "q",
+            "h"
+          ],
+          "train": {
+            "instances": 12921,
+            "share": 0.1265573577809121,
+            "word_initial": 4080,
+            "failures": 7522,
+            "failure_share": 0.5821530841266156
+          },
+          "test": {
+            "instances": 9351,
+            "share": 0.13434958765552715,
+            "word_initial": 2990,
+            "failures": 5845,
+            "failure_share": 0.6250668377713614
+          }
+        },
+        {
+          "sign": "p",
+          "pred": [
+            "o",
+            "c"
+          ],
+          "train": {
+            "instances": 869,
+            "share": 0.008511596928381132,
+            "word_initial": 320,
+            "failures": 467,
+            "failure_share": 0.5373993095512083
+          },
+          "test": {
+            "instances": 603,
+            "share": 0.008663544151030142,
+            "word_initial": 207,
+            "failures": 298,
+            "failure_share": 0.494195688225539
+          }
+        },
+        {
+          "sign": "q",
+          "pred": [
+            "o",
+            "y"
+          ],
+          "train": {
+            "instances": 3071,
+            "share": 0.030079532988559785,
+            "word_initial": 3047,
+            "failures": 3049,
+            "failure_share": 0.9928362097036796
+          },
+          "test": {
+            "instances": 2215,
+            "share": 0.03182379816671935,
+            "word_initial": 2206,
+            "failures": 2209,
+            "failure_share": 0.9972911963882618
+          }
+        },
+        {
+          "sign": "r",
+          "pred": [
+            "a",
+            "o"
+          ],
+          "train": {
+            "instances": 3760,
+            "share": 0.036828083372512144,
+            "word_initial": 280,
+            "failures": 705,
+            "failure_share": 0.1875
+          },
+          "test": {
+            "instances": 2719,
+            "share": 0.03906496939743111,
+            "word_initial": 175,
+            "failures": 469,
+            "failure_share": 0.1724898859874954
+          }
+        },
+        {
+          "sign": "s",
+          "pred": [
+            "o",
+            "l"
+          ],
+          "train": {
+            "instances": 3892,
+            "share": 0.038120984171759915,
+            "word_initial": 2512,
+            "failures": 3396,
+            "failure_share": 0.8725590955806783
+          },
+          "test": {
+            "instances": 2569,
+            "share": 0.036909858912100225,
+            "word_initial": 1631,
+            "failures": 2226,
+            "failure_share": 0.8664850136239782
+          }
+        },
+        {
+          "sign": "t",
+          "pred": [
+            "o",
+            "c"
+          ],
+          "train": {
+            "instances": 3664,
+            "share": 0.03588779188215013,
+            "word_initial": 554,
+            "failures": 1121,
+            "failure_share": 0.30594978165938863
+          },
+          "test": {
+            "instances": 2331,
+            "share": 0.0334904169420419,
+            "word_initial": 364,
+            "failures": 736,
+            "failure_share": 0.3157443157443157
+          }
+        },
+        {
+          "sign": "x",
+          "pred": [
+            "h",
+            "o"
+          ],
+          "train": {
+            "instances": 14,
+            "share": 0.00013712584234446012,
+            "word_initial": 2,
+            "failures": 6,
+            "failure_share": 0.42857142857142855
+          },
+          "test": {
+            "instances": 9,
+            "share": 0.00012930662911985288,
+            "word_initial": 4,
+            "failures": 8,
+            "failure_share": 0.8888888888888888
+          }
+        },
+        {
+          "sign": "y",
+          "pred": [
+            "d",
+            "e"
+          ],
+          "train": {
+            "instances": 9547,
+            "share": 0.09351002977589719,
+            "word_initial": 949,
+            "failures": 3569,
+            "failure_share": 0.37383471247512307
+          },
+          "test": {
+            "instances": 6253,
+            "share": 0.08983937243182667,
+            "word_initial": 712,
+            "failures": 2293,
+            "failure_share": 0.36670398208859745
+          }
+        },
+        {
+          "sign": "z",
+          "pred": [
+            "a",
+            "c"
+          ],
+          "train": {
+            "instances": 1,
+            "share": 9.794703024604294e-06,
+            "word_initial": 0,
+            "failures": 0,
+            "failure_share": 0.0
+          },
+          "test": {
+            "instances": 1,
+            "share": 1.436740323553921e-05,
+            "word_initial": 1,
+            "failures": 1,
+            "failure_share": 1.0
+          }
+        }
+      ],
+      "selected": {
+        "sign": "h",
+        "pred": [
+          "c",
+          "s"
+        ],
+        "train": {
+          "instances": 9893,
+          "share": 0.09689899702241028,
+          "word_initial": 1,
+          "failures": 1334,
+          "failure_share": 0.13484281815425048
+        },
+        "test": {
+          "instances": 6455,
+          "share": 0.0927415878854056,
+          "word_initial": 0,
+          "failures": 860,
+          "failure_share": 0.1332300542215337
+        }
+      },
+      "train_signs": 21,
+      "train_units": 102096,
+      "test_units": 69602
+    },
+    "IT2a-n:grouped": {
+      "candidates": [
+        {
+          "sign": "a",
+          "pred": [
+            "d",
+            "k"
+          ],
+          "train": {
+            "instances": 7477,
+            "share": 0.08209717265989569,
+            "word_initial": 943,
+            "failures": 3658,
+            "failure_share": 0.48923364985956935
+          },
+          "test": {
+            "instances": 5081,
+            "share": 0.0814067131298566,
+            "word_initial": 704,
+            "failures": 2495,
+            "failure_share": 0.4910450698681362
+          }
+        },
+        {
+          "sign": "c",
+          "pred": [
+            "o",
+            "ch"
+          ],
+          "train": {
+            "instances": 65,
+            "share": 0.0007136975020587428,
+            "word_initial": 42,
+            "failures": 52,
+            "failure_share": 0.8
+          },
+          "test": {
+            "instances": 49,
+            "share": 0.0007850676920612032,
+            "word_initial": 21,
+            "failures": 35,
+            "failure_share": 0.7142857142857143
+          }
+        },
+        {
+          "sign": "cfh",
+          "pred": [
+            "ch",
+            "o"
+          ],
+          "train": {
+            "instances": 38,
+            "share": 0.00041723853966511116,
+            "word_initial": 21,
+            "failures": 26,
+            "failure_share": 0.6842105263157895
+          },
+          "test": {
+            "instances": 27,
+            "share": 0.0004325883201153569,
+            "word_initial": 11,
+            "failures": 15,
+            "failure_share": 0.5555555555555556
+          }
+        },
+        {
+          "sign": "ch",
+          "pred": [
+            "t",
+            "k"
+          ],
+          "train": {
+            "instances": 5978,
+            "share": 0.06563821026626407,
+            "word_initial": 3289,
+            "failures": 4876,
+            "failure_share": 0.8156574105051857
+          },
+          "test": {
+            "instances": 4017,
+            "share": 0.06435952895938477,
+            "word_initial": 2149,
+            "failures": 3221,
+            "failure_share": 0.8018421707742096
+          }
+        },
+        {
+          "sign": "ckh",
+          "pred": [
+            "ch",
+            "e"
+          ],
+          "train": {
+            "instances": 507,
+            "share": 0.0055668405160581936,
+            "word_initial": 106,
+            "failures": 264,
+            "failure_share": 0.5207100591715976
+          },
+          "test": {
+            "instances": 359,
+            "share": 0.005751822478570857,
+            "word_initial": 82,
+            "failures": 223,
+            "failure_share": 0.6211699164345403
+          }
+        },
+        {
+          "sign": "cph",
+          "pred": [
+            "o",
+            "ch"
+          ],
+          "train": {
+            "instances": 123,
+            "share": 0.001350535273126544,
+            "word_initial": 81,
+            "failures": 89,
+            "failure_share": 0.7235772357723578
+          },
+          "test": {
+            "instances": 77,
+            "share": 0.0012336778018104623,
+            "word_initial": 43,
+            "failures": 53,
+            "failure_share": 0.6883116883116883
+          }
+        },
+        {
+          "sign": "cth",
+          "pred": [
+            "ch",
+            "o"
+          ],
+          "train": {
+            "instances": 563,
+            "share": 0.006181718363985726,
+            "word_initial": 331,
+            "failures": 407,
+            "failure_share": 0.7229129662522202
+          },
+          "test": {
+            "instances": 333,
+            "share": 0.005335255948089402,
+            "word_initial": 157,
+            "failures": 220,
+            "failure_share": 0.6606606606606606
+          }
+        },
+        {
+          "sign": "d",
+          "pred": [
+            "e",
+            "o"
+          ],
+          "train": {
+            "instances": 7089,
+            "share": 0.0778369475706835,
+            "word_initial": 2032,
+            "failures": 2996,
+            "failure_share": 0.422626604598674
+          },
+          "test": {
+            "instances": 4531,
+            "share": 0.07259472883121044,
+            "word_initial": 1211,
+            "failures": 1955,
+            "failure_share": 0.43147208121827413
+          }
+        },
+        {
+          "sign": "e",
+          "pred": [
+            "ch",
+            "k"
+          ],
+          "train": {
+            "instances": 10549,
+            "share": 0.1158276146033489,
+            "word_initial": 61,
+            "failures": 5752,
+            "failure_share": 0.5452649540240782
+          },
+          "test": {
+            "instances": 7250,
+            "share": 0.11615797484579027,
+            "word_initial": 41,
+            "failures": 3944,
+            "failure_share": 0.544
+          }
+        },
+        {
+          "sign": "f",
+          "pred": [
+            "o",
+            "e"
+          ],
+          "train": {
+            "instances": 223,
+            "share": 0.0024485314301399947,
+            "word_initial": 73,
+            "failures": 128,
+            "failure_share": 0.5739910313901345
+          },
+          "test": {
+            "instances": 128,
+            "share": 0.0020507890731394697,
+            "word_initial": 36,
+            "failures": 61,
+            "failure_share": 0.4765625
+          }
+        },
+        {
+          "sign": "g",
+          "pred": [
+            "l",
+            "e"
+          ],
+          "train": {
+            "instances": 43,
+            "share": 0.0004721383475157837,
+            "word_initial": 13,
+            "failures": 29,
+            "failure_share": 0.6744186046511628
+          },
+          "test": {
+            "instances": 30,
+            "share": 0.0004806536890170632,
+            "word_initial": 2,
+            "failures": 19,
+            "failure_share": 0.6333333333333333
+          }
+        },
+        {
+          "sign": "h",
+          "pred": [
+            "k",
+            "ckh"
+          ],
+          "train": {
+            "instances": 103,
+            "share": 0.001130936041723854,
+            "word_initial": 1,
+            "failures": 66,
+            "failure_share": 0.6407766990291263
+          },
+          "test": {
+            "instances": 64,
+            "share": 0.0010253945365697348,
+            "word_initial": 0,
+            "failures": 35,
+            "failure_share": 0.546875
+          }
+        },
+        {
+          "sign": "i",
+          "pred": [
+            "a",
+            "o"
+          ],
+          "train": {
+            "instances": 6419,
+            "share": 0.07048037331869339,
+            "word_initial": 10,
+            "failures": 2579,
+            "failure_share": 0.40177597756659916
+          },
+          "test": {
+            "instances": 4505,
+            "share": 0.07217816230072899,
+            "word_initial": 3,
+            "failures": 1820,
+            "failure_share": 0.4039955604883463
+          }
+        },
+        {
+          "sign": "k",
+          "pred": [
+            "o",
+            "l"
+          ],
+          "train": {
+            "instances": 5337,
+            "share": 0.05860005489980785,
+            "word_initial": 663,
+            "failures": 1452,
+            "failure_share": 0.2720629567172569
+          },
+          "test": {
+            "instances": 3677,
+            "share": 0.05891212048385805,
+            "word_initial": 424,
+            "failures": 1010,
+            "failure_share": 0.27468044601577374
+          }
+        },
+        {
+          "sign": "l",
+          "pred": [
+            "o",
+            "a"
+          ],
+          "train": {
+            "instances": 5506,
+            "share": 0.06045566840516058,
+            "word_initial": 805,
+            "failures": 983,
+            "failure_share": 0.1785325099891028
+          },
+          "test": {
+            "instances": 3853,
+            "share": 0.061731955459424816,
+            "word_initial": 513,
+            "failures": 644,
+            "failure_share": 0.16714248637425383
+          }
+        },
+        {
+          "sign": "m",
+          "pred": [
+            "a",
+            "o"
+          ],
+          "train": {
+            "instances": 569,
+            "share": 0.006247598133406533,
+            "word_initial": 8,
+            "failures": 58,
+            "failure_share": 0.10193321616871705
+          },
+          "test": {
+            "instances": 418,
+            "share": 0.006697108066971081,
+            "word_initial": 3,
+            "failures": 43,
+            "failure_share": 0.10287081339712918
+          }
+        },
+        {
+          "sign": "n",
+          "pred": [
+            "i",
+            "a"
+          ],
+          "train": {
+            "instances": 3433,
+            "share": 0.037694208070271754,
+            "word_initial": 2,
+            "failures": 16,
+            "failure_share": 0.00466064666472473
+          },
+          "test": {
+            "instances": 2375,
+            "share": 0.0380517503805175,
+            "word_initial": 1,
+            "failures": 9,
+            "failure_share": 0.003789473684210526
+          }
+        },
+        {
+          "sign": "o",
+          "pred": [
+            "q",
+            "ch"
+          ],
+          "train": {
+            "instances": 12921,
+            "share": 0.14187208344770794,
+            "word_initial": 4080,
+            "failures": 8375,
+            "failure_share": 0.648169646312205
+          },
+          "test": {
+            "instances": 9351,
+            "share": 0.1498197548666186,
+            "word_initial": 2990,
+            "failures": 6307,
+            "failure_share": 0.6744733183616726
+          }
+        },
+        {
+          "sign": "p",
+          "pred": [
+            "o",
+            "y"
+          ],
+          "train": {
+            "instances": 746,
+            "share": 0.00819105133132034,
+            "word_initial": 320,
+            "failures": 415,
+            "failure_share": 0.5563002680965148
+          },
+          "test": {
+            "instances": 526,
+            "share": 0.008427461347432509,
+            "word_initial": 207,
+            "failures": 273,
+            "failure_share": 0.5190114068441065
+          }
+        },
+        {
+          "sign": "q",
+          "pred": [
+            "o",
+            "y"
+          ],
+          "train": {
+            "instances": 3071,
+            "share": 0.03371946198188306,
+            "word_initial": 3047,
+            "failures": 3049,
+            "failure_share": 0.9928362097036796
+          },
+          "test": {
+            "instances": 2215,
+            "share": 0.035488264039093165,
+            "word_initial": 2206,
+            "failures": 2209,
+            "failure_share": 0.9972911963882618
+          }
+        },
+        {
+          "sign": "r",
+          "pred": [
+            "a",
+            "o"
+          ],
+          "train": {
+            "instances": 3760,
+            "share": 0.04128465550370574,
+            "word_initial": 280,
+            "failures": 705,
+            "failure_share": 0.1875
+          },
+          "test": {
+            "instances": 2719,
+            "share": 0.04356324601457983,
+            "word_initial": 175,
+            "failures": 469,
+            "failure_share": 0.1724898859874954
+          }
+        },
+        {
+          "sign": "s",
+          "pred": [
+            "o",
+            "e"
+          ],
+          "train": {
+            "instances": 1311,
+            "share": 0.014394729618446336,
+            "word_initial": 652,
+            "failures": 914,
+            "failure_share": 0.6971777269260107
+          },
+          "test": {
+            "instances": 991,
+            "share": 0.015877593527196986,
+            "word_initial": 510,
+            "failures": 691,
+            "failure_share": 0.6972754793138244
+          }
+        },
+        {
+          "sign": "sh",
+          "pred": [
+            "l",
+            "k"
+          ],
+          "train": {
+            "instances": 2581,
+            "share": 0.028339280812517156,
+            "word_initial": 1860,
+            "failures": 2289,
+            "failure_share": 0.8868655559860519
+          },
+          "test": {
+            "instances": 1578,
+            "share": 0.025282384042297525,
+            "word_initial": 1121,
+            "failures": 1397,
+            "failure_share": 0.885297845373891
+          }
+        },
+        {
+          "sign": "t",
+          "pred": [
+            "o",
+            "y"
+          ],
+          "train": {
+            "instances": 3101,
+            "share": 0.0340488608289871,
+            "word_initial": 554,
+            "failures": 828,
+            "failure_share": 0.26701064172847466
+          },
+          "test": {
+            "instances": 1998,
+            "share": 0.03201153568853641,
+            "word_initial": 364,
+            "failures": 526,
+            "failure_share": 0.26326326326326327
+          }
+        },
+        {
+          "sign": "x",
+          "pred": [
+            "o",
+            "r"
+          ],
+          "train": {
+            "instances": 14,
+            "share": 0.00015371946198188306,
+            "word_initial": 2,
+            "failures": 7,
+            "failure_share": 0.5
+          },
+          "test": {
+            "instances": 9,
+            "share": 0.00014419610670511897,
+            "word_initial": 4,
+            "failures": 8,
+            "failure_share": 0.8888888888888888
+          }
+        },
+        {
+          "sign": "y",
+          "pred": [
+            "d",
+            "e"
+          ],
+          "train": {
+            "instances": 9547,
+            "share": 0.10482569311007411,
+            "word_initial": 949,
+            "failures": 3569,
+            "failure_share": 0.37383471247512307
+          },
+          "test": {
+            "instances": 6253,
+            "share": 0.10018425058078988,
+            "word_initial": 712,
+            "failures": 2293,
+            "failure_share": 0.36670398208859745
+          }
+        },
+        {
+          "sign": "z",
+          "pred": [
+            "a",
+            "c"
+          ],
+          "train": {
+            "instances": 1,
+            "share": 1.0979961570134504e-05,
+            "word_initial": 0,
+            "failures": 0,
+            "failure_share": 0.0
+          },
+          "test": {
+            "instances": 1,
+            "share": 1.6021789633902107e-05,
+            "word_initial": 1,
+            "failures": 1,
+            "failure_share": 1.0
+          }
+        }
+      ],
+      "selected": {
+        "sign": "l",
+        "pred": [
+          "o",
+          "a"
+        ],
+        "train": {
+          "instances": 5506,
+          "share": 0.06045566840516058,
+          "word_initial": 805,
+          "failures": 983,
+          "failure_share": 0.1785325099891028
+        },
+        "test": {
+          "instances": 3853,
+          "share": 0.061731955459424816,
+          "word_initial": 513,
+          "failures": 644,
+          "failure_share": 0.16714248637425383
+        }
+      },
+      "train_signs": 27,
+      "train_units": 91075,
+      "test_units": 62415
+    }
+  }
+}

@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "mazzini1868lemmi",
- "title": "Three Mazzini letters of 1868-1869 in one key, Manzoni's Adelchi chorus (not catalogued): to Adriano Lemmi on money for a rising in the South, to Federico Campanella on the military element in Milan, to the Messina committee on a rising in Sicily",
+ "title": "Six Mazzini letters of 1868-1872 in one key, Manzoni's Adelchi chorus of Act III (not catalogued): to Adriano Lemmi on money for a rising in the South, to Federico Campanella (twice), to the Messina committee, to the Palermo Nucleo Dirigente and to Rosario Bagnasco on a rising in Sicily",
  "documents": [
   {
    "id": "lemmi1868",
@@ -29,6 +29,10 @@
     "by": "llm from images",
     "source": "https://archive.org/details/scrittieditiedin87mazz",
     "notes": "Transcribed from the printed edition's page images (leaves n155-n156) by the Gemini agent and independently by Claude Opus 5.5; they agree at all 36 groups."
+   },
+   "places": {
+    "from": "London",
+    "to": "Florence"
    }
   },
   {
@@ -85,6 +89,10 @@
     "by": "llm from images",
     "source": "https://archive.org/details/scrittieditiedin88mazz",
     "notes": "Transcribed by Claude Opus 5.5 from the page image of p. 254 (leaf n267); 11 groups. The edition prints Saffi's glosses in brackets after most groups."
+   },
+   "places": {
+    "from": "Lugano",
+    "to": "Messina"
    }
   },
   {
@@ -113,6 +121,10 @@
     "by": "llm from images",
     "source": "https://archive.org/details/scrittieditiedin88mazz",
     "notes": "Transcribed by Claude Opus 5.5 from the page image, p. 205 (leaf n218); 3 groups."
+   },
+   "places": {
+    "from": "Lugano",
+    "to": "Florence"
    }
   },
   {
@@ -141,6 +153,10 @@
     "by": "llm from images",
     "source": "https://archive.org/details/scrittieditiedin91mazz",
     "notes": "Transcribed by Claude Opus 5.5 from the page image, pp. 320-321 (leaves n333-n334); 8 groups."
+   },
+   "places": {
+    "from": "Lugano",
+    "to": "Palermo"
    }
   },
   {
@@ -169,6 +185,10 @@
     "by": "llm from images",
     "source": "https://archive.org/details/scrittieditiedin91mazz",
     "notes": "Transcribed by Claude Opus 5.5 from the page image, p. 364 (leaf n377); 7 groups."
+   },
+   "places": {
+    "from": "Pisa",
+    "to": "Palermo"
    }
   }
  ],
@@ -253,6 +273,15 @@
    ],
    "what": "Reviewer's pointer: Sinagra prints this key for the Riccioli Romano correspondence. Every letter with cipher groups in Ed. Naz. vols. LXXX-XCIV was decoded with it (archive OCR, then the page images); the Campanella letter of 30 Oct 1869 and two Sicilian letters of 1872 (Palermo committee; Rosario Bagnasco) read and are added. No letter to Riccioli Romano is printed in the edition.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "control.py rerun at write-up over all six letters: 57/57 checkable words with the real key; 2000 line-wise shuffles mean 0.07, max 2. docs/_replay.py: 57 of 72 cipher words and 292 of 366 numbers give the reading, every difference marked.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -312,6 +341,16 @@
     "item": "messina g06 (selura; Saffi 'seguiranno'), g09 (etn; Saffi 'Palermitano?')",
     "blocker": "needs-physical-access",
     "detail": "The edition prints Saffi's copy, not the autograph; copying slips are likely (g06 gives segura if 5 is read 6)."
+   },
+   {
+    "item": "campanella2 g01 (noveda)",
+    "blocker": "needs-physical-access",
+    "detail": "No line of the key gives a word; the autograph in the Museo del Risorgimento, Rome, would show whether the numbers are misprinted."
+   },
+   {
+    "item": "palermo g03 (mutaesentorichiesto), g07 (duntio), g08 (trimo)",
+    "blocker": "needs-physical-access",
+    "detail": "g03 is probably 'mutamento richiesto' with two letters wrong; the autograph in the Museo del Risorgimento, Rome (fondo E. Nathan), would show whether the numbers are misprinted."
    }
   ],
   "texts": [

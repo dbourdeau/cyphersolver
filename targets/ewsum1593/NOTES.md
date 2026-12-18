@@ -1,6 +1,6 @@
 # Willem Lodewijk of Nassau to Caspar van Ewsum, 1593–94
 
-Status: read in part
+Status: in progress (18 Dec 2026, write-up held): the seven letters are read in part (403 of 481 cipher words, 83.8%), but key 26 is the same grid as the lower grid of `targets/nassaugrol1606`, so by the one-key-one-entry rule the two folders are to be joined into one entry before either gets a page (see below; the folder name is the maintainer's choice).
 
 The two letters of 3 August give different instructions. In scan 3 the writer plans to reach Zwolle on the ninth. He asks for news, particularly if the enemy crossed the marsh with some cavalry. In scan 19 he wants a report at Zwolle by the ninth and people at Coevorden by the eleventh. These are plans and conditions. Neither the crossing nor the execution of a clear instruction concerning a prisoner follows from the text.
 

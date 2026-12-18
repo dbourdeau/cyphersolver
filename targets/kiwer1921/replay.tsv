@@ -1,0 +1,41 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+54	23 54 38 50 29 83 29 04 17 49 40	{23}{54}{38}aqafbaafakam{49}aa	###aqafbaafakam#aa	unread
+55	42 29 79 63 17 25 42 42 25 72 25	aoaf{79}alamapaoaoapadap	aoaf#alamapaoaoapadap	unread
+55	40 25 13 09 44 ?? ?2 29 29	aaapah{09}bb{??}{?2}afaf	aaapah#bb##afaf	unread
+55	98 20 83 78 20	{98}aababcaa	#aababcaa	unread
+55	58 25 02 04 17 04 13 20 39 04 25 42 42 35 97	anapabakamakahaabgakapaoaobn{97}	anapabakamakahaabgakapaoaobn#	unread
+55	85 13 88 78 90	acahbqbc{90}	acahbqbc#	unread
+55	69 48	{69}ak	#ak	unread
+56	94 25 94 78 25 88 18 04 97	bbapbbbcapbq{18}ak{97}	bbapbbbcapbq#ak#	unread
+56	48 20 94 78 88 97	akaabbbcbq{97}	akaabbbcbq#	unread
+56	63 25 58 58 69 42 04 94 78 25 25	alapanan{69}aoakbbbcapap	alapanan#aoakbbbcapap	unread
+56	25 06 04 42 94 63 25 82	ap{06}akaobbalap{82}	ap#akaobbalap#	unread
+56	83 20 02 25 78 20 85 66 04 97	baaaabapbcaaac{66}ak{97}	baaaabapbcaaac#ak#	unread
+56	25 83 72 20 42 20 97	apbaadaaaoaa{97}	apbaadaaaoaa#	unread
+56	42 20 83 94 69 05 36	aoaababb{69}ae{36}	aoaababb#ae#	unread
+56	13 01 40 78 05 86 01 56 34	ah{01}aabcae{86}{01}{56}bl	ah#aabcae###bl	unread
+56	83 20 02 27 78 20 85 66 04 97	baaaab{27}bcaaac{66}ak{97}	baaaab#bcaaac#ak#	unread
+56	20 83 72 03 20 97	aabaad{03}aa{97}	aabaad#aa#	unread
+56	60 20 17 04 78 69 50 33	{60}aaamakbc{69}aq{33}	#aaamakbc#aq#	unread
+57	13 ?0 78	ah{?0}bc	ah#bc	unread
+57	83 29 72 04 94 78 83 25 0? 35	baafadakbbbcbaap{0?}bn	baafadakbbbcbaap#bn	unread
+57	80 24 13 04 42 29 29	{80}afahakaoafaf	#afahakaoafaf	unread
+57	20 5? 83 29 17 88	aa{5?}baafambq	aa#baafambq	unread
+57	72 50 23 25 05 94 78 20 85 04 78 91	adaq{23}apaebbbcaaacakbcbe	adaq#apaebbbcaaacakbcbe	unread
+57	58 25 09 25 78 05 29 17 29 42 04 29	anap{09}apbcaeafamafaoakaf	anap#apbcaeafamafaoakaf	unread
+57	50 25 17 04 78 69 50 83 13 10 80 20	aqapamakbc{69}aqbaah{10}{80}aa	aqapamakbc#aqbaah##aa	unread
+57	20 78 04 21 17 91 42 25	aabcak{21}ambeaoap	aabcak#ambeaoap	unread
+57	50 69 42 63 78 20 58	aq{69}aoalbcaaan	aq#aoalbcaaan	unread
+57	50 27	aq{27}	aq#	unread
+57	54 25 83 28 29	{54}apba{28}af	#apba#af	unread
+57	54 20 58 04 17 04 29	{54}aaanakamakaf	#aaanakamakaf	unread
+57	13 57 84 50 43	ah{57}{84}aqae	ah##aqae	unread
+58	25 02 27	apab{27}	apab#	unread
+58	63 20 63 69 74	alaaal{69}bd	alaaal#bd	unread
+58	05 27 17 34 42 25 94 78 91	ae{27}amblaoapbbbcbe	ae#amblaoapbbbcbe	unread
+58	13 50 79 03 69 25 02 20	ahaq{79}{03}{69}apabaa	ahaq###apabaa	unread
+58	63 20 63 04 97	alaaalak{97}	alaaalak#	unread
+58	69 63 20 18 20 42 42 35 97	{69}alaa{18}aaaoaobn{97}	#alaa#aaaoaobn#	unread
+58	69 48 83 29 34 05 29 42 04 88 97	{69}akbaafblaeafaoakbq{97}	#akbaafblaeafaoakbq#	unread
+58	83 20 42 19 29	baaaao{19}af	baaaao#af	unread
