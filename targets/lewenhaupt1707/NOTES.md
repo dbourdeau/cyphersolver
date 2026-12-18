@@ -74,7 +74,7 @@ Not promoted:
 - `[607]`, `290`, `[?]` → 517 (no value fixed in advance).
 
 ### 5.4 Section 4 values contradicted by the gloss (reported, not corrected here)
-The blind gloss readings of the duplicate contradict three probable values of section 4. They are left as they are in `key.tsv` and in the brackets of `reading_00185.md`, for the original contributor to review:
+The blind gloss readings of the duplicate contradict three probable values of section 4. They are left as they are in `key.tsv` and in the brackets of `reading_00185.md` and `translation_00185.md`, for the original contributor, Viktor Kvant (`kvant`, PR #2481), to review; these values are his section 4 notes and appear on the page's translation (maintainer note, review of PR #2632, 18 December 2026):
 - `682`: gloss `vorschlagen wil` (and `reussiren wie(?)`), i.e. ≈ **will**, not *werde/wird*.
 - `442`: gloss `so muß ich allezeit`, i.e. **allezeit**, not *auch*.
 - `632`: gloss `Fürst Wisnowiski`, i.e. **Fürst**, not *printz*.
@@ -100,8 +100,8 @@ The blind gloss readings of the duplicate contradict three probable values of se
 
 ## Escalation
 
-- [x] siblings: lewenhaupt1706 key applied and corrected; 00187R viewed before the freeze; 00187R-00190 otherwise not yet opened.
-- [x] clear-pages: the glossed duplicate 00187R-00190 is in the same volume; 00187R was viewed before the freeze (it glosses 00182L and the opening lines of 00182R), 00188-00190 are not opened (see Open avenues). No clear copy of 00182-00185 is in the repository.
+- [x] siblings: lewenhaupt1706 key applied and corrected; 00187R viewed before the freeze; the duplicate's 00188-00191 read blind on 17 December 2026 for the gloss test (section 5).
+- [x] clear-pages: the glossed duplicate 00187R-00190 is in the same volume; 00187R was viewed before the freeze (it glosses 00182L and the opening lines of 00182R), 00188-00191 were read blind after the v2 protocol was fixed (section 5). No clear copy of 00182-00185 is in the repository.
 - [x] known-keys: the lewenhaupt1706 key tried and extended (33 new codes, 6 fixes).
 - [n/a] print: no printed edition identified.
 - [x] key-rebuild: key extended on 00182-00183, frozen, applied blind to 00185.
