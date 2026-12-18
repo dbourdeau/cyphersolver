@@ -33,7 +33,7 @@
   },
   {
    "id": "campanella1869",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXXVII, letter VMMMDCCCXXXVI, pp. 248-250 (autograph: Istituto Mazziniano, Genoa)",
    "date": "9 January 1869",
    "year": 1869,
@@ -86,13 +86,97 @@
     "source": "https://archive.org/details/scrittieditiedin88mazz",
     "notes": "Transcribed by Claude Opus 5.5 from the page image of p. 254 (leaf n267); 11 groups. The edition prints Saffi's glosses in brackets after most groups."
    }
+  },
+  {
+   "id": "campanella1869b",
+   "read": "read in part",
+   "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXXVIII, letter VMMMMXII, pp. 204-206 (Internet Archive scrittieditiedin88mazz, leaf n218)",
+   "date": "[Lugano], 30 October [1869]",
+   "year": 1869,
+   "country": "Italy",
+   "route": "Giuseppe Mazzini to Federico Campanella (Florence)",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 22,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/scrittieditiedin88mazz",
+    "notes": "Transcribed by Claude Opus 5.5 from the page image, p. 205 (leaf n218); 3 groups."
+   }
+  },
+  {
+   "id": "palermo1872",
+   "read": "not read",
+   "shelfmark": "Mazzini, Scritti, Ed. Naz. XCI, letter VMMMMDCXLIX, pp. 320-321 (scrittieditiedin91mazz, leaves n333-n334)",
+   "date": "[Lugano], 26 January 1872",
+   "year": 1872,
+   "country": "Italy",
+   "route": "Giuseppe Mazzini to the Nucleo Dirigente of Palermo",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 58,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/scrittieditiedin91mazz",
+    "notes": "Transcribed by Claude Opus 5.5 from the page image, pp. 320-321 (leaves n333-n334); 8 groups."
+   }
+  },
+  {
+   "id": "bagnasco1872",
+   "read": "read",
+   "shelfmark": "Mazzini, Scritti, Ed. Naz. XCI, letter VMMMMDCLXXVII, p. 364 (scrittieditiedin91mazz, leaf n377)",
+   "date": "[Pisa], 27 February 1872",
+   "year": 1872,
+   "country": "Italy",
+   "route": "Giuseppe Mazzini to Rosario Bagnasco (Palermo)",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 40,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/scrittieditiedin91mazz",
+    "notes": "Transcribed by Claude Opus 5.5 from the page image, p. 364 (leaf n377); 7 groups."
+   }
   }
  ],
  "system": {
   "types": [
    "homophonic"
   ],
-  "summary": "Mazzini's verse-index cipher: a Roman numeral picks a line of a poem, each Arabic number a letter of that line (letters only, counted from 1); the line carries over until the next numeral. Key: Manzoni, Adelchi, chorus of Act III ('Dagli atrii muscosi'), lines 1-12.",
+  "summary": "Mazzini's verse-index cipher: a Roman numeral picks a line of a poem, each Arabic number a letter of that line (letters only, counted from 1); the line carries over until the next numeral. Key: Manzoni, Adelchi, chorus of Act III ('Dagli atrii muscosi'), lines 1-15.",
   "symbol_kind": "digits",
   "diacritics": {
    "used": false
@@ -113,9 +197,9 @@
  "conditions": {
   "prior_solution": {
    "exists": "in print",
-   "found": "during attempt",
+   "found": "after reading",
    "used": false,
-   "where": "Only for the Messina letter: the edition prints, from Aurelio Saffi's contemporary copy, a gloss in brackets after 9 of its 11 groups. The key was found and the Lemmi and Campanella letters read without any printed decipherment (PRIOR_ART.md)."
+   "where": "The key: Filippo Sinagra, I cifrari di Giuseppe Mazzini, prints 'Dagli atrii muscosi' as Mazzini's key for the correspondence with G. Riccioli Romano (15 lines; sample Bagnasco). Whether the Gemini agent had it when it found the key on the Lemmi letter is not recorded. Readings: only the Messina letter has a contemporary partial decipherment (Saffi's glosses); the other five are printed bare (PRIOR_ART.md)."
   },
   "inputs": [
    "images"
@@ -160,6 +244,15 @@
    ],
    "what": "44/44 checkable words with the real key (Lemmi 31, Campanella 4, Messina 9); 2000 line-wise shuffles of the key give at most 2 (mean 0.07).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "literature search",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Reviewer's pointer: Sinagra prints this key for the Riccioli Romano correspondence. Every letter with cipher groups in Ed. Naz. vols. LXXX-XCIV was decoded with it (archive OCR, then the page images); the Campanella letter of 30 Oct 1869 and two Sicilian letters of 1872 (Palermo committee; Rosario Bagnasco) read and are added. No letter to Riccioli Romano is printed in the edition.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -173,9 +266,9 @@
   },
   "class": "read in part",
   "key": "recovered",
-  "method": "read with known key",
-  "method_basis": "The key text was recovered by a search of Italian verse; the system is Mazzini's known verse index (mazzini1870, mazzini1869clarina, mazzini1864brusco). For the Messina letter a contemporary partial decipherment exists (Saffi's glosses, credited); the key reading was checked against it, not taken from it.",
-  "key_evidence": "Adelchi III 1-12 gives 31 whole Italian words that fit the clear text around them: iniziativa, in pugno nel sud, immediato, mi manca una .. mila franchi, riescito il moto rendere cento mila franchi, tre quattro cinque di prima avvertire, speculare su fondi che naturalmente ribassano; 'atrii' in line I is fixed by MANCA, RIESCITO and MOTO. The same key gives elem. milit. in Milano and tumulti (Campanella) and seguir. italiano, moto general. nell'isola, mess., animi, altrove (Messina, matching Saffi's glosses).",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The key is printed by Sinagra for Mazzini's correspondence with G. Riccioli Romano; it was matched to these six letters, which no source deciphers (except Saffi's glosses on Messina).",
+  "key_evidence": "Adelchi III 1-15 gives 57 whole words over six letters; in Lemmi 31 whole Italian words that fit the clear text around them: iniziativa, in pugno nel sud, immediato, mi manca una .. mila franchi, riescito il moto rendere cento mila franchi, tre quattro cinque di prima avvertire, speculare su fondi che naturalmente ribassano; 'atrii' in line I is fixed by MANCA, RIESCITO and MOTO. The same key gives elem. milit. in Milano and tumulti (Campanella) and seguir. italiano, moto general. nell'isola, mess., animi, altrove (Messina, matching Saffi's glosses). Later letters: milano, tumulti; nord, azione; seguir. italiano, isola, general.; lavoro, tenda a inisiativa, mess.; moto vostro sara seguito immediatamente da continente.",
   "verification": [
    "key confirms",
    "matched control"
@@ -186,7 +279,7 @@
     "who": "williamsv",
     "role": "new cipher with solution",
     "date": "2026-12-17",
-    "note": "William L. L. Williams V, with Google Gemini (key) and Anthropic Claude (transcription, checks)."
+    "note": "William L. L. Williams V, with Google Gemini (key matched on the Lemmi letter) and Anthropic Claude (transcription, the three added letters, checks)."
    },
    {
     "who": "contemporary",
@@ -200,10 +293,10 @@
    "transcription"
   ],
   "key_file": "key.tsv",
-  "fraction_read": 0.815,
+  "fraction_read": 0.792,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "44 of 54 cipher words read with nothing supplied (Lemmi 31/36, Campanella 4/7, Messina 9/11); 2 with one supplied letter (que[s]ta, avertir[e]); 8 holes. Mazzini's own ', etc.' abbreviations count as read.",
+  "fraction_read_source": "57 of 72 cipher words read with nothing supplied; 3 with one supplied letter (que[s]ta, avertir[e], vost[r]o); 12 not read. Mazzini's own ', etc.' abbreviations count as read.",
   "gaps": [
    {
     "item": "lemmi g11 (atcv; moto if line I), g15 (sprd), g20 (sn)",
@@ -245,12 +338,12 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "it",
-    "state": "read in part",
+    "state": "decoded, not read",
     "cipher_words": 7,
     "holes": 3,
     "read_share": 0.571,
     "summary": "Mazzini hears that the military element in Milan, fearing ruin, plans a move within days; he expects it to fail, but if it spreads, riots elsewhere should split the government's forces.",
-    "note": "3 holes in 7 cipher words."
+    "note": "3 holes in 7 cipher words. Under 60%: decoded, not read."
    },
    {
     "doc": "messina1869",
@@ -266,6 +359,51 @@
     "read_share": 0.818,
     "summary": "Mazzini is sure the mainland will follow if the rising in the Island is general, and asks Messina for a solemn answer on whether it will follow; if so, it should stir minds elsewhere too.",
     "note": "2 holes in 11 cipher words; Saffi's glosses printed in brackets."
+   },
+   {
+    "doc": "campanella1869b",
+    "label": "VMMMMXII to Federico Campanella (Florence), [Lugano], 30 October [1869]",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read in part",
+    "cipher_words": 3,
+    "holes": 1,
+    "read_share": 0.667,
+    "summary": "A meeting must choose between insurrection and waiting; Mazzini would prefer the north and wants the watchword 'action' spread.",
+    "note": "1 holes in 3 cipher words."
+   },
+   {
+    "doc": "palermo1872",
+    "label": "VMMMMDCXLIX to the Nucleo Dirigente of Palermo, [Lugano], 26 January 1872",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "decoded, not read",
+    "cipher_words": 8,
+    "holes": 4,
+    "read_share": 0.5,
+    "summary": "Mazzini asks the Palermo committee whether their work tends to initiative; difficulties have arisen in Messina.",
+    "note": "4 holes and 1 marked letter (vost[r]o) in 8 cipher words. Under 60%: decoded, not read."
+   },
+   {
+    "doc": "bagnasco1872",
+    "label": "VMMMMDCLXXVII to Rosario Bagnasco (Palermo), [Pisa], 27 February 1872",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read",
+    "cipher_words": 7,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Mazzini will not risk the Sicilians without absolute certainty that their rising will be followed at once by the mainland.",
+    "note": "0 holes in 7 cipher words."
    }
   ]
  }

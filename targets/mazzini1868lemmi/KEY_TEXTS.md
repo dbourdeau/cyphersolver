@@ -2,7 +2,7 @@
 
 Letters only are counted (accents dropped, è = e). Positions are 1-based.
 
-## A: Manzoni, Adelchi, chorus of Act III, lines 1-12
+## A: Manzoni, Adelchi, chorus of Act III, lines 1-15
 
 1. Dagli atrii muscosi, dai Fori cadenti,  (31 letters)
 2. Dai boschi, dall'arse fucine stridenti,  (32 letters)
@@ -16,18 +16,22 @@ Letters only are counted (accents dropped, è = e). Positions are 1-based.
 10. Ne' guardi, ne' volti, confuso ed incerto  (31 letters)
 11. Si mesce e discorda lo spregio sofferto  (33 letters)
 12. Col misero orgoglio d'un tempo che fu.  (30 letters)
+13. S'aduna voglioso, si sperde tremante,  (30 letters)
+14. Per torti sentieri, con passo vagante,  (31 letters)
+15. Fra tema e desire, s'avanza e ristà;  (27 letters)
 
 The text is the 1822 one ('atrii' with two i in line I, 'novo' in line VI); 'atrii' is fixed by the decoded MANCA,
 RIESCITO and MOTO (I.11 = m, I.15 = o, I.23 = r, I.29 = n, I.30 = t), which would all shift by one with 'atri'.
 
-The key was found by the Gemini agent (17 Dec 2026), who ran the cipher numbers against Italian verse texts after the
-Dante, Petrarca, Byron, Foscolo, Manzoni (Ermengarda) and Berchet keys failed. The chorus 'Dagli atrii muscosi' is the
-second Manzoni key Mazzini used: the Ermengarda chorus of the same play is the key of mazzini1870giarrizzo.
-
-Source of the lines: Manzoni, Adelchi (Milano, Ferrario, 1822), Act III, chorus 'Dagli atrii muscosi', lines 1-12, as
+Source of the lines: Manzoni, Adelchi (Milano, Ferrario, 1822), Act III, chorus 'Dagli atrii muscosi', lines 1-15, as
 in the Edizione Nazionale of Manzoni's works; apostrophes and accents do not count (letters only).
 
-The same key opens two later letters (added after Claude checked them against the page images, 17 Dec 2026): to
-Federico Campanella, 9 January 1869, and to the Committee of Messina, 4 December 1869. The Messina letter is printed from
-Aurelio Saffi's copy, which glosses most cipher words in brackets ('L'inviato vi spiegherà la cifra'); the key agrees
-with Saffi's glosses on every word it reads.
+The key is in print. Filippo Sinagra, I cifrari di Giuseppe Mazzini (Fondazione Bergamo nella Storia; online at
+societasmazzini.wordpress.com, cifrari-di-mazzini.pdf), gives 'Dagli atrii muscosi' as the key of Mazzini's
+correspondence with G. Riccioli Romano, numbered in 15 lines, with the sample decode III.10.11.12.13.14.19.7.5 =
+Bagnasco; the numbering here agrees with his. The Gemini agent found the key on the Lemmi letter by testing Italian
+verse (17 Dec 2026); whether it had Sinagra's pamphlet then is not recorded, so the key is treated as known from print.
+
+Line XV is used once (VMMMMXII, XV.3.20.12 = azi[one]); lines XIII and XIV do not occur. The Messina letter is printed
+from Aurelio Saffi's copy, which glosses most cipher words in brackets; the key agrees with Saffi's glosses on every
+word it reads.

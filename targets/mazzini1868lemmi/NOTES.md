@@ -1,11 +1,14 @@
-# Three Mazzini letters of 1868-1869 in one key, Manzoni's Adelchi chorus (not in the catalogue)
+# Six Mazzini letters of 1868-1872 in one key, Manzoni's Adelchi chorus (not in the catalogue)
 
 Letters: to Adriano Lemmi, [London], 19 August [1868] (VMMMDCCLXXVII); to Federico Campanella, 9 January 1869
-(VMMMDCCCXXXVI); to the Committee of Messina, [Lugano], 4 December [1869] (VMMMMXL).
+(VMMMDCCCXXXVI); to Federico Campanella, [Lugano], 30 October [1869] (VMMMMXII); to the Committee of Messina, [Lugano],
+4 December [1869] (VMMMMXL); to the Nucleo Dirigente of Palermo, [Lugano], 26 January 1872 (VMMMMDCXLIX); to Rosario
+Bagnasco, Palermo, [Pisa], 27 February 1872 (VMMMMDCLXXVII).
 
-Status: read in part. 44 of 54 cipher words read with nothing supplied (81%): Lemmi 31/36, Campanella 4/7, Messina 9/11;
-2 more read with one supplied letter (que[s]ta, avertir[e]); 8 not read. New cipher with its solution: none of the letters
-is in the catalogue. The Lemmi and Campanella numbers are printed bare; the Messina letter is printed from Aurelio Saffi's
+Status: read in part. 57 of 72 cipher words read with nothing supplied (79%): Lemmi 31/36, Campanella 4/7, Campanella II
+2/3, Messina 9/11, Palermo 4/8, Bagnasco 7/7; 3 more read with one supplied letter (que[s]ta, avertir[e], vost[r]o); 12 not
+read. Campanella (9 Jan 1869) and Palermo are under 60% and are "decoded, not read". None of the letters is in the
+catalogue. The key is in print (Sinagra, below). The Lemmi and Campanella numbers are printed bare; the Messina letter is printed from Aurelio Saffi's
 copy, which glosses most groups in brackets (a contemporary partial decipherment, credited; PRIOR_ART.md).
 
 ## What it is
@@ -28,10 +31,19 @@ in Sicily, and the same key runs through two later letters:
 - To Federico Campanella, 9 January 1869 (vol. LXXXVII pp. 248-250, from the autograph in the Istituto Mazziniano, Genoa;
   cipher on p. 250). Mazzini, ill, has "formal notice" that the **military element** in **Milan**, fearing ruin, plans a
   move within (probably) two days; he expects it to fail, but if it spreads, **riots** elsewhere would split the forces.
+- To Federico Campanella, [Lugano], 30 October [1869] (vol. LXXXVIII pp. 204-206; cipher on p. 205). A meeting on the
+  5th must choose between insurrection and waiting; Mazzini would prefer the **north** to "22." and wants the meeting
+  to spread the watchword **action**.
 - To the Committee of Messina, [Lugano], 4 December [1869] (vol. LXXXVIII p. 254, printed from Aurelio Saffi's copy, which
   glosses the cipher; "L'inviato vi spiegherà la cifra"). Mazzini is certain the **Italian** [mainland] will **follow** if
   the **rising** is **general** in the **Island**, and asks whether the **Messinese** will follow; if so, push **minds**
   **elsewhere** too.
+- To the Nucleo Dirigente of Palermo, [Lugano], 26 January 1872 (vol. XCI pp. 320-321). Mazzini, very weak, asks
+  frankly whether **your work** in the present state of minds **tends** to **initiative**; difficulties have arisen in
+  **Mess[ina]**.
+- To Rosario Bagnasco, Palermo, [Pisa], 27 February 1872 (vol. XCI p. 364), two weeks before Mazzini's death: he will
+  never risk the Sicilians "without absolute certainty that **your rising will be followed** at once by the
+  **mainland**". Bagnasco, of the Thousand, is the name Sinagra decodes as his sample of this key.
 
 ## The system and the key
 
@@ -39,18 +51,30 @@ Mazzini's verse book cipher (as in mazzini1870, mazzini1869clarina, mazzini1864b
 poem, each Arabic number a letter of that line (letters only, accents dropped); the line holds until the next Roman
 numeral. ", etc." after a group is Mazzini's own abbreviation mark.
 
-Key: Alessandro Manzoni, Adelchi (1822), chorus of Act III ("Dagli atrii muscosi, dai Fori cadenti"), lines 1-12
-(KEY_TEXTS.md). The line "atrii" (with two i) is fixed by four decoded words. It is the second Adelchi chorus Mazzini
+Key: Alessandro Manzoni, Adelchi (1822), chorus of Act III ("Dagli atrii muscosi, dai Fori cadenti"), lines 1-15
+(KEY_TEXTS.md); line XV occurs once (VMMMMXII g03). The line "atrii" (with two i) is fixed by four decoded words. It is the second Adelchi chorus Mazzini
 used as a key: the Ermengarda chorus of Act IV is the key of mazzini1870giarrizzo.
 
-Found by the Gemini agent (17 Dec 2026) by running the numbers against Italian verse after the known Mazzini keys
-failed; checked by Claude on the page images and with its own decoder. control.py: 31 of 31 checkable words with the real
-key (44 of 44 over the three letters); 2000 shuffles of the letters inside each key line give at most 2 (mean 0.07).
+The key is in print. Filippo Sinagra, *I cifrari di Giuseppe Mazzini* (Fondazione Bergamo nella Storia), gives "Dagli
+atrii muscosi, dai fori cadenti" as the key of Mazzini's correspondence with G. Riccioli Romano, numbered in 15 lines,
+with the sample III.10.11.12.13.14.19.7.5 = Bagnasco (our numbering agrees). An earlier version of this folder said no
+source names it; that was wrong. The Gemini agent found the key on the Lemmi letter by testing Italian verse (17 Dec
+2026), and whether it had Sinagra then is not recorded, so the key is treated as known from external sources and
+matched to these letters. Claude checked every group on the page images with its own decoder. control.py: 57 of 57
+checkable words with the real key over the six letters; 2000 shuffles of the letters inside each key line give at most 2
+(mean 0.07).
+
+The letters to Riccioli Romano. The edition prints no letter addressed to him. Dr Giuseppe Riccioli, a Sicilian (vol.
+LXXXVII p. 270 n.), is named in letters of 1867-1871 (vols. LXXXV p. 37, LXXXVII p. 270, LXXXVIII p. 300, XC p. 150); a
+Dionigi Riccioli of Catania in vol. XCI. We decoded every letter with cipher groups in vols. LXXX-XCIV (Internet Archive
+OCR, then the page images) with this key: besides the letters already here, three read, the Campanella letter of 30 Oct
+1869 and the two Sicilian letters of 1872, and they are added (one key, one entry). No other letter gives words.
 
 ## Transcription doubts
 
 Printed type: Lemmi, leaves n155 (p. 158) and n156 (p. 159) of scrittieditiedin87mazz; Campanella, leaf n247 (p. 250) of the
-same scan; Messina, leaf n267 (p. 254) of scrittieditiedin88mazz. Campanella and Messina were transcribed by Claude alone
+same scan; Messina, leaf n267 (p. 254) of scrittieditiedin88mazz; Campanella II, leaf n218 (p. 205) of the same; Palermo,
+leaves n333-n334 (pp. 320-321) of scrittieditiedin91mazz; Bagnasco, leaf n377 (p. 364). Campanella and Messina were transcribed by Claude alone
 from the images (18 groups, clean type), and Messina's agree with Saffi's printed glosses at every word the key reads. Lemmi: The doubts are groups that do not give a
 word; the print is clean at each. Independent transcription: the Gemini agent's, made before Claude's; the two agree at
 all 36 groups.
@@ -65,21 +89,29 @@ all 36 groups.
 - campanella g06 `II.6.20.7.5.13.2.21.` - read: hole; checked: image, decode, transcription; key gives sccolai ("bisogna ..."); every line tried, none gives a word.
 - messina g06 `IV.10.17.5.1.13.29. etc.,` - read: hole; checked: image, decode, transcription; key gives selura; Saffi glosses the pair g06-g07 "(seguiranno Messinesi)"; IV.6 for IV.5 would give segura; not changed.
 - messina g09 `V.11.29.5., etc.` - read: hole; checked: image, decode, transcription; key gives etn; Saffi's gloss "(del moto Palermitano?)" carries his own question mark.
+- campanella2 g01 `III.13.5.22.20.1.11., etc.` - read: hole; checked: image, decode, transcription; key gives noveda ("avremmo 22. in ..."); no line gives a word.
+- palermo g02 `IV.3.4.10.21.18.7.` - read: vost[r]o; checked: image, decode, transcription; key gives vostpo; IV.18 is p, r is IV.19. Supplied, marked.
+- palermo g03 `I.11.12.7.2.VI.2.6.2.11.22.5.II.15.3.7.8.9.17.6.25.5.` - read: hole; checked: image, decode, transcription; key gives mutaesentorichiesto, probably "mutamento richiesto" with two letters wrong; not counted.
+- palermo g07 `VI.I.1.12.IV.2.V.3.1.9.` - read: hole; checked: image, decode, transcription; key gives duntio; the archive OCR has V.8 for the V.3 the image shows; neither gives a word.
+- palermo g08 `IV.21.13.9.VI.26.27.` - read: hole; checked: image, decode, transcription; key gives trimo; not read.
+- bagnasco g01 `I.4.12.VI.1., etc.` - read: lup.; checked: image, decode, transcription; an abbreviated name, not identified.
 
 ## Remaining gaps
 
 - lemmi g11 (atcv / moto), g15 (sprd), g20 (sn) - blocker: needs-physical-access (the autograph in the Museo del Risorgimento, Rome, would show whether the numbers are misprinted or Mazzini's slips).
 - campanella g04 (gir), g05 (dudgirni), g06 (sccolai) - blocker: needs-physical-access (the autograph in the Istituto Mazziniano, Genoa).
 - messina g06 (selura), g09 (etn) - blocker: needs-physical-access (the edition prints Saffi's copy; the original letter is not known to survive).
+- campanella2 g01 (noveda) - blocker: needs-physical-access (autograph, Museo del Risorgimento, Rome).
+- palermo g03 (mutaesentorichiesto), g07 (duntio), g08 (trimo) - blocker: needs-physical-access (autograph, Museo del Risorgimento, Rome, fondo E. Nathan).
 
 ## Escalation
 
-- [x] siblings: the letters to Campanella (VMMMDCCCXXXVI, 9 Jan 1869) and to the Messina committee (VMMMMXL, 4 Dec 1869) decode with the same key and are included here (one key, one entry); the Gemini sweep of vols. LXXIV-LXXXVIII found no other letter in it.
+- [x] siblings: every letter with cipher groups in vols. LXXX-XCIV was decoded with this key (reviewer's request to search the Riccioli Romano correspondence); five letters besides Lemmi read and are included (one key, one entry). No letter to Riccioli Romano is printed in the edition.
 - [x] clear-pages: the clear text around the cipher (Italy ripe for revolution, "uomini di speculazione", "due proposte") fits the decoded words.
-- [x] print: Lemmi is "Inedita" in vol. LXXXVII with no decipherment; Campanella was first printed by Mazzatinti (Rivista d'Italia, June 1905), as bare numbers in the edition; Messina is printed from Saffi's glossed copy (PRIOR_ART.md).
+- [x] print: the key is printed by Sinagra (above). Lemmi is "Inedita" in vol. LXXXVII with no decipherment; Campanella was first printed by Mazzatinti (Rivista d'Italia, June 1905), as bare numbers in the edition; Messina is printed from Saffi's glossed copy (PRIOR_ART.md).
 - [x] known-keys: Dante (Inferno XX), Petrarca, Byron, Foscolo, Manzoni (Ermengarda), Berchet do not read this letter.
 - [x] key-rebuild: not needed; the key is a complete printed text, so every (line, position) value is known.
-- [x] retry: every hole retried under all twelve lines of the key; only lemmi g11 gives a word (moto, line I).
+- [x] retry: every hole retried under all fifteen lines of the key; only lemmi g11 gives a word (moto, line I).
 - [ ] physical: the autographs (Museo del Risorgimento, Rome, fondo A. Lemmi; Istituto Mazziniano, Genoa) and Saffi's copy not seen.
 
 ## Checks
@@ -90,6 +122,6 @@ all 36 groups.
 
 ## Who
 
-William L. L. Williams V (williamsv) directed the work. The Gemini agent (Google) found the key and made the first
+William L. L. Williams V (williamsv) directed the work. The Gemini agent (Google) found the key on the Lemmi letter and made the first
 transcription. Anthropic Claude Opus 5.5 (lead) checked every group on the page images, added the Campanella and Messina letters and
 wrote this folder. Aurelio Saffi's contemporary copy glosses the Messina cipher (credited as prior solution).
