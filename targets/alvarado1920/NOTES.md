@@ -1,6 +1,6 @@
 # Salvador Alvarado to Álvaro Obregón, 8 October 1920: a telegram in the Palermo key (catalogue 5507)
 
-Status: in progress (split from PR #1893 on 17 Dec 2026; read in part, 45 of 73 cipher words, 61.6%). Not written up: the escalation of 17 Dec 2026 (round 12) found the repaired words workable (a second copy and a re-reading of the scan), so not every gap has an outside blocker, and at 62% the target is under the open-avenues tier (see Escalation).
+Status: in progress (split from PR #1893 on 17 Dec 2026; read in part, 47 of 73 cipher words, 64.4%; 45 of 73 before the re-reading of 18 Dec 2026). Not written up: the escalation of 17 Dec 2026 (round 12) found the repaired words workable (a second copy and a re-reading of the scan), so not every gap has an outside blocker, and at 64% the target is under the open-avenues tier (see Escalation).
 
 The key, transcription, decryption, reading and translation are akmathes's (Allen Matheson), from PR #1893
 (`targets/fapecft1916_more/`, head 93691b94c, 13 Dec 2026), issue #1885. This folder holds the one telegram of that
@@ -9,7 +9,7 @@ from that head (`SHA256SUMS.txt` lists them); only `replay_config.json` and `con
 
 | Telegram | Date | From → to | Cipher words | Holes | Read | English |
 |---|---|---|---:|---:|---:|---|
-| [5507](reading_5507.md) | 8 Oct 1920 (receipt) | Salvador Alvarado → Álvaro Obregón | 73 | 28 | 61.6% | [English](translation_5507.md) |
+| [5507](reading_5507.md) | 8 Oct 1920 (receipt) | Salvador Alvarado → Álvaro Obregón | 73 | 26 | 64.4% | [English](translation_5507.md) |
 
 ## The document
 
@@ -59,7 +59,7 @@ punctuation are editorial. [translation_5507.md](translation_5507.md) carries th
 
 Counting: each word inside ⟦ ⟧ is one cipher word; a word touched by a bracket is a hole; the clear words are not
 counted; the `[...]` after *Estados Unidos* (extent unknown) is not counted. `python3 targets/alvarado1920/counts.py`
-recounts the reading and checks the counts in profile.json (73 words, 28 holes). The repairs are mostly single letters in
+recounts the reading and checks the counts in profile.json (73 words, 26 holes). The repairs are mostly single letters in
 the English (*lea[rn]ed*, *Cre[e]l*, *po[l]icy*, *Me[x]ico*); the last Spanish clause, *[decidiráse] [el]
 [reconocimiento] [del] gobierno*, is reconstructed from a damaged literal (`ecidz raser econ bimie vtogo bierno`) and is
 the weakest part.
@@ -67,17 +67,17 @@ the weakest part.
 ## Transcription doubts
 
 - `wmnmo`/`wnmno`, `jwtmb`/`jwtnb`, final letter of `ompw[n/m]`, cramped opening of `nnokyn` (p. 18) - read: the reconciled file keeps its selected shapes, the witness file gives the alternatives; checked: image, decode, second transcription (akmathes).
-- `w?jp`, `n?pvt`, `w?vkj` - read: unresolved glyphs, `?`; checked: image, decode (akmathes).
+- `w?jp`, `n?pvt`, `w?vkj` - read: unresolved glyphs, `?`; checked: image, decode (akmathes). Re-read on 18 Dec 2026: `wnjp` and `wnvkj` (both passes), `n?pvt` still overtyped.
 - the fourth group of the first cipher row, `eibn` - read: as written; it decodes to `npue`, which gives no sense after *de Estados Unidos*; checked: image, decode, second transcription (akmathes).
 
 No person has compared the transcription with the scan; it was made with AI tools under akmathes's direction. The scan was
-not reopened in this integration.
+not reopened in this integration. On 18 Dec 2026 Brice Dudout (with AI agents) re-read it at the repaired letters (Re-reading of 18 Dec 2026, below).
 
 ## Remaining gaps
 
-- `eibn` (decoded `npue`) after *de [Estados] Unidos*, shown as `[...]` in the reading - blocker: needs-physical-access; the four letters are legible and give no sense under the card; only another copy of the telegram (the El Paso consulate's, or the El Colegio de México copy named in the catalogue, not yet opened) could show whether they are a slip or an indicator.
-- 24 repaired words in the English and Spanish cipher spans, most of them one or two letters (reading_5507.md) - blocker: workable; most of the letters the sense needs differ from the transcribed ones by a shape a reader confuses (c/e, h/k, i/y, m/n, o/n, x/z), so they may be misreadings of the scan rather than slips on the form, and the catalogue names a second copy (Escalation, 17 Dec 2026).
-- `w?jp`, `n?pvt`, `w?vkj` and the doubtful shapes listed under Transcription doubts - blocker: illegible; faint or overtyped type on the only copy.
+- `eibn` (decoded `npue`) after *de [Estados] Unidos*, shown as `[...]` in the reading - blocker: needs-physical-access; the four letters are legible and give no sense under the card; only another copy of the telegram (the El Paso consulate's; the El Colegio de México copy named in the catalogue is the same sheet, see Re-reading of 18 Dec 2026) could show whether they are a slip or an indicator.
+- the remaining repaired words in the English and Spanish cipher spans, most of them one or two letters (reading_5507.md) - blocker: illegible or slips on the form; the re-reading of 18 Dec 2026 found the transcribed letter on the scan in 14 of them (slips in transmission or typing, the repair stays) and could not decide 7 (minims, overtyping) at the size served.
+- `n?pvt` and the doubtful shapes listed under Transcription doubts - blocker: illegible; faint or overtyped type on the only copy.
 - *[decidiráse] [el] [reconocimiento] [del]* (4 words) - blocker: needs-physical-access; damaged literal with no parallel; only another copy or the sender's draft could confirm the wording.
 
 Not a cipher gap: the identity of the intermediary; the telegram does not name him.
@@ -108,6 +108,20 @@ the target stays in progress:
   (<https://repositorio.colmex.mx/pdf_viewer/4t64gq62q?locale=en#page=19>). Not opened in this session (a PDF
   download, not authorised here). If it is another copy of the form, it decides the repaired letters, `eibn` and the
   damaged Spanish clause; if it is another image of the same sheet, it still helps the re-reading above.
+
+Re-reading of 18 Dec 2026 (Brice Dudout, with AI agents). The scan (UNM 2522, p. 18, 975 x 1219 px, the largest size
+served) was re-read at the letters of the repaired words in two passes, the red channel used to drop the ruled lines.
+A letter of the transcription was changed only where both passes read the same shape and the scan shows it clearly:
+`jwtnb` > `jwtmb`, `jocnw` > `joenw`, `w?jp` > `wnjp`, `obpcp` > `obpep`, `w?vkj` > `wnvkj`, `cnmyb` > `enmyb`,
+`cotyt` > `eotyt`. Four of these are the c/e pairs named above. *declaraciones* and *George* become the exact key
+output (*George* was bracketed only where it crosses a group boundary). In 14 of the other repaired words the scan shows
+the transcribed letter (e.g. *[Washington]* `ri`, *lea[rn]ed* `o`, *[h]is* `x`, *Obre[gón]* `g`), so they are slips on
+the form and stay marked; 7 cannot be decided at this size (*[Estados]*, *d[e]*, *Me[x]ico*, *Art[i]cle*,
+*Twent[y-S]e[ven]*, *[e]s[pe]cially*, *[confidentially]*). The El Colegio de México copy (p. 19) is the same sheet,
+recompressed: same marks, same slips, so not a second witness. Limits: the reader knew akmathes's transcription and
+reading before the passes, so the passes are not blind; key and controls unchanged, no new key measurement. The typed
+clear word `itiis` before *absolutely essential* (line 5) is not in the transcription; it is clear text and does not
+change the counts.
 
 ## Prior work
 
