@@ -2,7 +2,7 @@
 
 The general tells Major Leopoldo N. Gatica in Iguala that he has learned of Captain Eli[s]eo Pacheco’s defection. He urges Gatica to prevent similar incidents. To Colonel Enrique Rodríguez at C. Bravos he acknowledges a coded message and asks for vigilance and energetic action. The second telegram does not name Pacheco.
 
-Both forms went from Mexico City to Guerrero during the Mexican Revolution. Both bear the stamp of the División del Sur and close with *Salúdolo El General*. The sender **[Silvestre G. Mariscal?]** is inferred in both cases. CEHM records incoming telegrams from both recipients to Mariscal in Mexico City on the preceding day. The [Gatica wire](https://www.cehm.org.mx/Buscador/FichaBasica/138024?Tipo=A) concerns a different incident, so it cannot establish which message the general acknowledged. Neither form gives a personal signature. The telegrams attest a report, without establishing what happened to Pacheco.
+Both forms went from Mexico City to Guerrero during the Mexican Revolution. Both bear the stamp of the División del Sur and close with *Salúdolo El General*. The sender **[Silvestre G. Mariscal?]** is inferred in both cases. CEHM records incoming telegrams from both recipients to Mariscal in Mexico City on the preceding day; the Rodríguez one, DLXXIII.2.41.39-41 (below), is in the same key and is addressed to "Sr. Gral. S. G. Mariscal, Hotel Palacio", which supports the inference. The [Gatica wire](https://www.cehm.org.mx/Buscador/FichaBasica/138024?Tipo=A) concerns a different incident, so it cannot establish which message the general acknowledged. Neither form gives a personal signature. The telegrams attest a report, without establishing what happened to Pacheco.
 
 ## Documents
 
@@ -19,7 +19,7 @@ The transcriptions run from the dateline through the closing, omitting the form 
 
 ## System and key
 
-Each two-digit group stands for a letter. From 01 = j the alphabet advances by one place, wrapping to 18 = a and ending at 26 = i. Three higher signs give alternative spellings of vowels, 34 = a, 38 = e and 48 = o. The [table](key.tsv) gives only the 26 observed assignments, all grade I (inferred). The rotation predicts values for 02, 14 and 17, which these texts cannot test.
+Each two-digit group stands for a letter. From 01 = j the alphabet advances by one place, wrapping to 18 = a and ending at 26 = i. Three higher signs give alternative spellings of vowels, 34 = a, 38 = e and 48 = o. The [table](key.tsv) gives only the 26 observed assignments, all grade I (inferred). The rotation predicts values for 02, 14 and 17, which these texts cannot test. The incoming telegram 2.41.39-41 uses 17 once, in the unidentified initials T. G. Z., so z is consistent there but still untested by a word.
 
 **Key recovered from ciphertext-only.** Gemini used simulated annealing on the Gatica groups with a Spanish four-letter model, allowing separate values for the high signs. The resulting values suggested the rotation. An early transcription of the last group of line 3 gave 16 and hence *Eliyeo*. On reinspection the second digit was incomplete. The internal check in [recover.py](recover.py) omits the entire group and every four-letter window that crosses it. It tries every rotation and every assignment of the three high signs, including consonants. One of the 456,976 settings scores highest under Cyphersolver’s *es-modern* model. It agrees with the table throughout.
 
@@ -34,16 +34,21 @@ The table then gives all 109 groups of the Rodríguez reply with no new values o
 
 ## Remaining gaps
 
-- Gatica, *Eli[s]eo* - blocker: illegible. The damaged group leaves one word uncertain. A clearer impression or a plain copy could settle the digit. No cipher word is missing in the Rodríguez reply.
+- Gatica, *Eli[s]eo* - blocker: illegible. The damaged group leaves one word uncertain. A clearer impression or a plain copy could settle the digit. The incoming telegram 2.41.39-41 spells the same name with 10 (s), *Eliseo*, which supports the supplied s; the Gatica group itself stays unread.
+- Incoming 2.41.39-41, *T. G. Z.* and *des[a]rmada* - blocker: too-short (three initials, not identified; one vowel left out by the sender). Outside the count of the two outgoing telegrams. No cipher word is missing in the Rodríguez reply.
 
 ## Escalation
 
-- [x] siblings: Checked the neighboring records in carpeta 41. A nearby telegram from Gatica concerns Ignacio Victoria, a different incident. The preceding day’s correspondence supports the proposed sender but supplies no duplicate of either text.
+- [x] siblings: The incoming telegram of 21 Jan 1918 from Col. E. Rodríguez to Mariscal, DLXXIII.2.41.39-41, is in the same key: all 58 groups decode with key.tsv unchanged (issue #2633, Vincent Johansson; `incoming_39-41/`), 6 of its 8 cipher words sure. Checked the neighboring records in carpeta 41. A nearby telegram from Gatica concerns Ignacio Victoria, a different incident. The preceding day’s correspondence supports the proposed sender but supplies no duplicate of either text.
 - [x] clear-pages: Neither sheet has an interlinear or marginal decipherment. The descriptions of the other papers in this folder and the CEHM survey of other folders yielded no clear copy. These are catalogue checks beyond the inspected sheets.
 - [x] known-keys: The [grid in 1.28.8-23](https://www.cehm.org.mx/Buscador/FichaBasica/137798?Tipo=A) has no zero coordinate for 08. The [Zacatecas table](https://www.cehm.org.mx/Buscador/FichaBasica/137828?Tipo=A) has 38 = z. In Brice Dudout’s [transcription of Clave 109](../rubio1913/key.tsv) the first two Gatica groups give *inform*, *rebelde*. None supplies the Atoyac opening.
 - [x] print: [Search record](PRIOR_ART.md). No matching clear text located. Full coverage of the printed sources remains open.
 - [x] key-rebuild: The exhaustive fit excludes the damaged group. A second fit cannot recover lost ink.
 - [x] retry: Replayed the observed table on each original line. The supplied s is the only difference between the readings and the key.
+
+## The incoming telegram DLXXIII.2.41.39-41 (issue #2633, 17 Dec 2026)
+
+Vincent Johansson (GitHub OrjanLax345, AI-assisted) identified the report that the two replies answer: Col. E. Rodríguez, C. Bravos, 21 January 1918, to "Sr. Gral. S. G. Mariscal, Hotel Palacio", headed *Urgente. Clave atoyac* ([scan 1](http://visor.cehm.org.mx/assets/docx/fondos/jzd/DLXXIII/2/41/39-41/DLXXIII.2.41.39-41.0001.jpg), [scan 3](http://visor.cehm.org.mx/assets/docx/fondos/jzd/DLXXIII/2/41/39-41/DLXXIII.2.41.39-41.0003.jpg)). With `key.tsv` unchanged the 58 groups give *defeccionó capitán Eliseo Pacheco*, *pasándose*, *enemigas*, *T. G. Z.* and *des[a]rmada* (`incoming_39-41/`). Reproduced at the round-14 review from the groups, which were compared with the scans; every group carries a tick of the receiving clerk. It is a held-out check of the key on a third message (no value added), it spells Eliseo with 10, and it confirms that Rodríguez reported to Mariscal. Counted on its own (6 of 8 cipher words), not in the 45 of 46 above.
 
 ## Reproduction and credit
 

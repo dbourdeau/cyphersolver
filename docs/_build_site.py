@@ -1927,10 +1927,10 @@ def process(path):
         cards = ('<!-- cards:start -->\n<h2 id="featured">Featured decipherments</h2>\n<div class="cards featured">\n' + ''.join(card_html(p) for p in feat) + '</div>\n'
                  '<p class="allws"><a href="highlights.html">Twenty favourites: the funny, the historic, the ingenious, the hardest &rarr;</a></p>\n<!-- cards:end -->')
         s = re.sub(r'<!-- catintro:start -->.*?<!-- catintro:end -->', lambda m: catintro_html(), s, flags=re.S)
-        # the hero's open count follows the catalogue on every build; the rest of the hero's counts come from _build_stats.py
+        # the hero's entry count follows the catalogue on every build; the rest of the hero's counts come from _build_stats.py
         import _catalogue_page as C
-        still_open = sum(1 for e in C.DATA['entries'] if C.is_open(e))
-        s = re.sub(r'(<b>)[\d,]+(</b> ciphers still open)', lambda m: f'{m.group(1)}{still_open:,}{m.group(2)}', s, count=1)
+        catalogue_size = len(C.DATA['entries'])
+        s = re.sub(r'(<b>)[\d,]+(</b> catalogue entries)', lambda m: f'{m.group(1)}{catalogue_size:,}{m.group(2)}', s, count=1)
         s = re.sub(r'<!-- cattop:start -->.*?<!-- cattop:end -->\n?', '', s, flags=re.S)
         s = re.sub(r'(<h2 id="catalogue">.*?)(\n<p><a class="more" href="catalogue\.html")', lambda m: m.group(1) + '\n' + cattop_html().rstrip('\n') + m.group(2), s, count=1, flags=re.S)
         s = re.sub(r'<!-- cards:start -->.*?<!-- cards:end -->', lambda m: cards, s, flags=re.S)
@@ -2038,7 +2038,7 @@ def live_html():
     titles = {p['slug']: plain(p['label']) for p in PAGES}
     (HERE / 'reveal' / 'index.json').write_text(json.dumps([dict(slug=r, label=titles.get(r, r)) for r in rv if r in titles],
                                                            ensure_ascii=False), encoding='utf-8')
-    return '<!-- live:start -->\n<button type="button" class="randbtn" aria-label="Open a random write-up">Random cipher &rarr;</button>\n<!-- live:end -->'
+    return '<!-- live:start -->\n<button type="button" class="randbtn" aria-label="Open a random write-up">Random write-up &rarr;</button>\n<!-- live:end -->'
 
 # steps/<slug>.json: the solution steps of each target's profile.json, with its conditions and outcome, for the
 # "How it was solved" replay (solve-replay.js).  A profile folder is its page's slug, give or take case and _/- (profile_slug).
