@@ -39,14 +39,14 @@ This folder provides an independent, ciphertext-only verification of `targets/bi
 ## Reproducible Code & Replay (`scripts/`)
 
 All measured numbers and `decryption_full.txt` are reproducible directly from the files committed in this folder (`key.tsv`, `letter1_transcription.txt`, `letter2_transcription.txt`, and `scripts/`):
-- `scripts/it_words.txt` — base 16c Italian word list (~8,000 entries, tab-separated `word\tfreq`).
+- `scripts/it_words.txt` — base 16c Italian word-frequency list (~8,000 entries, tab-separated `word\tfreq`), compiled from public-domain 16th-century Italian texts (Machiavelli's *Il Principe* and 1536 papal diplomatic prose, normalized for doubled consonants); released under **CC0 1.0 / Public Domain**.
 - `scripts/SolveBigliaPaired.cs` — multi-core C# simulated annealing solver & synthetic control.
-- `scripts/validate_and_read.py` — self-contained Python validator & replayer (loads `key.tsv` directly, runs the blind held-out `fol. 6v` test, and reproduces `decryption_full.txt` from `key.tsv` + `letter*_transcription.txt`).
+- `scripts/validate_and_read.py` — self-contained Python validator & replayer (loads `key.tsv` directly, runs the `fol. 6v` structural test of the ten pairs against 1,000 random balanced keys, and reproduces `decryption_full.txt` from `key.tsv` + `letter*_transcription.txt`).
 
 ### Commands & Seeds
 
 ```bash
-# 1. Replay decryption_full.txt from key.tsv + letter*_transcription.txt and run blind held-out test (from repo root)
+# 1. Replay decryption_full.txt from key.tsv + letter*_transcription.txt and run fol. 6v structural test (from repo root)
 python targets/biglia1565/agp1p7_audit/scripts/validate_and_read.py
 
 #    Or verify byte-for-byte match without overwriting:
@@ -64,7 +64,7 @@ python targets/biglia1565/agp1p7_audit/scripts/validate_and_read.py --check
 
 **Measured (mechanically reproduced by script):**
 - **Synthetic Control (`SolveBigliaPaired --control`, seeds `42` & `777`):** Recovers **21/21 letters (100.0%)** of Meister 1906 Key 26 on 450 encrypted Italian words.
-- **Blind Held-Out Validation (`scripts/validate_and_read.py`, `seed=2026`):** Frozen key from `key.tsv` evaluated blind on `fol. 6v` (`271` undotted tokens of 3+ digits against `scripts/it_words.txt` only, no extras): **`172/271 (63.47%)`** vs. 1,000 random balanced keys (mean **`6.26%`**, std **`3.31%`**, max **`20.66%`**), **`Z = 17.27`**.
+- **Structural Test on `fol. 6v` (`scripts/validate_and_read.py`, `seed=2026`):** Ten-pair key from `key.tsv` evaluated on `fol. 6v` (`271` undotted tokens of 3+ digits against `scripts/it_words.txt` only, no extras): **`172/271 (63.47%)`** vs. 1,000 random balanced keys (mean **`6.26%`**, std **`3.31%`**, max **`20.66%`**), **`Z = 17.27`** (structural test of the ten pairs against random keys, not a formal blind hold-out).
 - **Automated Dictionary Coverage & Mechanical Replay (`scripts/validate_and_read.py` → `decryption_full.txt`):**
   - Letter 2 (`fol. 7r` l. 33 – `7v` l. 23): **`396/413 (95.9%)`** dict-covered (4 dotted-open, 13 unresolved).
   - Letter 1 (`fol. 6v` – `7r` l. 27, **unpublished**): **`685/793 (86.4%)`** dict-covered (16 dotted-open, 92 unresolved; automated coverage count only, not a completed reading).
