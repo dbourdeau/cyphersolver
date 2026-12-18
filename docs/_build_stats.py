@@ -265,14 +265,7 @@ def century_mini(items):
 def build(items):
     n = {c: sum(1 for it in items if it['cat'] == c) for c, _ in SECTIONS}
     total = len(items)
-    broke = n['ct'] + n['extpt'] + n['adjpt']            # key recovered here by cryptanalysis
-    applied = n['extkey'] + n['known'] + n['deciph']     # an existing key or decipherment applied
-    got = [it for it in items if it['cat'] in ('ct', 'extpt', 'adjpt', 'extkey', 'known', 'deciph')]
-    keyonly = lambda cats: sum(1 for it in got if it['cat'] in cats and it['ext'].startswith('none'))  # key, text not read (Lasry, 24 Oct 2026)
-    ko_b, ko_a = keyonly(('ct', 'extpt', 'adjpt')), keyonly(('extkey', 'known', 'deciph'))
     attacked = total - n['na'] - n['active']
-    read = [it for it in got if it['ext'].startswith('complete') and it['year']]
-    oldest = min(read, key=lambda d: d['year'])
     span = [it['year'] for it in items if it['year'] and not it['name'].startswith(OFF_TIMELINE)]
     order = ['ct', 'extpt', 'adjpt', 'extkey', 'known', 'deciph', 'notsolved', 'active', 'na']     # three families, then the rest
     pc = lambda k, d: f'{100 * k / d:.0f}%' if d else '0%'     # share, whole percent
@@ -290,20 +283,12 @@ def build(items):
     import _catalogue_page as C
     hero, details = _progress.render(items, _PROFILES, len(C.DATA['entries']))
     lines.append(details)
-    # the timeline leads; the bar and its categories are its legend; the three counts follow, smaller (the hero's strip has the headline ones)
     lines.append(f'<p class="sb-note lg-only">Every entry by date, {min(span)}&ndash;{max(span)}. Hover or tap a dot for the story; click a category under the bar to isolate it.</p>')
     lines.append(f'<p class="sb-note sm-only">Entries by century, {min(span)}&ndash;{max(span)}. Tap a century for its write-ups.</p>')
     lines.append(timeline_svg(items))
     lines.append(century_mini(items))
     lines.append(f'<div class="sb-bar" role="img" aria-label="Outcomes of {total} entries by method">{bar}</div>')
     lines.append(f'<details class="sb-methods" open><summary>All {sum(1 for c in order if n[c])} categories</summary><div class="sb-legend">{legend}</div></details>')
-    lines.append('<div class="sb-grid">')
-    by_contrib = sum(1 for it in items if it['cat'] in ('ct', 'extpt', 'adjpt') and it['outside'])
-    who = f' {by_contrib} of them with <a href="contributors.html">outside contributors</a>.' if by_contrib else ''
-    lines.append(f'<div class="sb-big fam-key"><b>{broke}</b><em>{pc(broke, attacked)} of attempts</em><span>cases involving key recovery</span><details><summary>breakdown</summary><span>{n["ct"]} from the ciphertext alone, {n["adjpt"]} from plaintext beside the ciphertext, {n["extpt"]} from plaintext found elsewhere.{who}' + (f' In {ko_b} of them the key was recovered but the text does not yet read.' if ko_b else '') + '</span></details></div>')
-    lines.append(f'<div class="sb-big fam-ext"><b>{applied}</b><em>{pc(applied, attacked)} of attempts</em><span>cases using an existing key or an earlier decipherment</span><details><summary>breakdown</summary><span>{n["known"]} with a known key, {n["extkey"]} with a key matched here from another document, {n["deciph"]} from a complete existing decipherment.' + (f' In {ko_a} of them the key was applied but the text does not yet read.' if ko_a else '') + '</span></details></div>')
-    lines.append(f'<div class="sb-big fam-no"><b>{n["notsolved"]}</b><em>{pc(n["notsolved"], attacked)} of attempts</em><span>closed without recovering the text; each write-up says why</span></div>')
-    lines.append('</div>')
     lines.append(f'<p class="sb-lede">{total} entries<span class="lg-only">, one per row of the results tables</span>, each classed by <a href="glossary.html">how its text was obtained</a>. <span class="lg-only">{n["na"]} turned out not to be ciphers or could not be reached and {n["active"]} are in progress, which leaves {attacked} attempted; every percentage here is of those {attacked}.</span><span class="sm-only">Percentages are of the {attacked} attempted.</span></p>')
     lines.append(f'<p class="sb-foot">Counted from the results tables in the <a href="https://github.com/dbourdeau/cyphersolver#results">repository README</a> by <code>_build_stats.py</code>; regenerated {datetime.date.today():%d %B %Y}. Each row is one result.</p>')
     lines.append('</section>')
