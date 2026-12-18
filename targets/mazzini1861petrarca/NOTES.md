@@ -1,7 +1,7 @@
 # Nineteen Mazzini cipher letters, 1861-1864, key Petrarca, Triumphus Mortis I 166-172 (not in the catalogue)
 
-Status: read in part (VMDCCXLI and VMDCCXLV: decoded, not read). 82 of 121 cipher words read with nothing changed (68%); 3 more read with one marked letter; 36
-holes. New cipher with its solution: none of the letters is in the catalogue, and the edition prints the verse groups
+Status: read in part (VMDCCXLI and VMDCCXLV: decoded, not read). 83 of 121 cipher words read with nothing changed (69%); 3 more read with one marked letter; 35
+holes. None of the letters is in the catalogue. The key is in print (Sinagra, below); the edition prints the verse groups
 without a decipherment (except autograph glosses for four groups of VMMDXCIII; PRIOR_ART.md).
 
 ## What it is
@@ -26,11 +26,16 @@ a poem, each Arabic number a letter of that line (letters only, accents dropped)
 numeral inside the same letter. ", etc." after a group is Mazzini's own abbreviation mark.
 
 Key: Petrarca, Triumphus Mortis I 166-172 ("Pallida no, ma più che neve bianca ... Morte bella parea nel suo bel viso"),
-seven lines, as printed in Le rime di Francesco Petrarca cogli argomenti di A. Marsand (Firenze: Fraticelli, 1846),
-p. 207 (KEY_TEXTS.md). Two readings are fixed by decoded words: line II "vento" and line V "Sendo lo spirto".
+seven lines, as printed by Filippo Sinagra, *I cifrari di Giuseppe Mazzini* (Fondazione Bergamo nella Storia), scheme b,
+which he gives as Mazzini's scheme for the Nathan and Pilo correspondence (KEY_TEXTS.md). Line V there reads "Sendo lo
+spirto dal suo fral diviso", not the printed Petrarch's "già da lei"; the cipher follows Sinagra (VMMCLXXVI g12 FIOR).
 
-Found by the Gemini agent (17 Dec 2026); checked by Claude on the page images and decoded with its own decoder.
-control.py: 82 of 82 checkable words with the real key; 2000 shuffles of the letters inside each key line give at most 3
+How the key was found: from print. The catalogue's vetting note (16 Dec 2026) cites Sinagra's seven Petrarch lines; the
+Gemini agent applied them to the verse-cipher letters of vols. LXXI-LXXIX (17 Dec 2026). Claude checked every group on
+the page images and decoded with its own decoder. An earlier draft of this entry said the key was found by testing
+verse passages; that was wrong, and is corrected here.
+
+control.py: 83 of 83 checkable words with the real key; 2000 shuffles of the letters inside each key line give at most 3
 (mean 0.07).
 
 ## Transcription doubts
@@ -74,7 +79,6 @@ VMDCCCCXXII g05, VMDCCXXIV g07). Each hole below is a group whose print is clean
 - vmmclvii.g05 `9. 10. VII. 6. 10. 16., etc.` - read: ve[r]ban.; checked: image, decode, transcription; key gives veban; one letter supplied and marked.
 - vmmclvii.g07 `VI. 2. 1. 22. IV. 22. 12. 4.` - read: hole; checked: image, decode, transcription; key gives renues. No line of the key gives a word; not changed.
 - vmmclviii.g01 `VII. I. 26. 8., etc.,` - read: hole; checked: image, decode, transcription; key gives cn. printed VII. I. 26. 8.; as a digit 1 the word would be MIL[ano], which the clear text then names (192 [Milano]); not changed
-- vmmclxxvi.g12 `V.20.10.5.11., etc.` - read: hole; checked: image, decode, transcription; key gives eior. No line of the key gives a word; not changed.
 - vmmdlxxiii.g02 `V. 4. 10. I. 12. II. 2. VII. 4., etc.` - read: hole; checked: image, decode, transcription; key gives dipht. gives dipht between UN and AL DI QUA DEL PO; DISTR[etto] would need three changes; not read
 - vmmdxciii.g03 `18.12.22.` - read: hole; checked: image, decode, transcription; key gives lab. gives lab after VAL; perhaps Val [Sabbia] with numbers slipped; not read
 - vmmdxciii.g04 `I.22.7.15.2.IV.22.23.24.25.2.12.` - read: hole; checked: image, decode, transcription; key gives bacauoibue. No line of the key gives a word; not changed.
@@ -82,13 +86,13 @@ VMDCCCCXXII g05, VMDCCXXIV g07). Each hole below is a group whose print is clean
 
 ## Remaining gaps
 
-- The 36 holes listed above - blocker: needs-physical-access (the autographs, mostly in the Museo del Risorgimento, Rome, would show whether the numbers are misprints or Mazzini's slips).
+- The 35 holes listed above - blocker: needs-physical-access (the autographs, mostly in the Museo del Risorgimento, Rome, would show whether the numbers are misprints or Mazzini's slips).
 
 ## Escalation
 
 - [x] siblings: the same key reads Mazzini's letters to Rosolino Pilo of Dec 1859 - Mar 1860 (vols. LXV, LXVII), whose meanings T. Palamenghi-Crispi printed in brackets; found after this reading, they confirm the key and are not part of this entry. A letter of 1863 on vol. LXXVI pp. 210-211 uses lines up to X and is another key.
 - [x] clear-pages: the clear text around each group fits the decoded words (place names on the Alpine front, Milan contacts, the Lakes).
-- [x] print: the Edizione Nazionale is the only printing found; its notes give no decipherment of the verse groups except the four autograph glosses in VMMDXCIII (PRIOR_ART.md).
+- [x] print: the key is printed by Sinagra; no decipherment of these nineteen letters was found in print. The Edizione Nazionale's notes give none except the four autograph glosses in VMMDXCIII (PRIOR_ART.md).
 - [x] known-keys: Dante (Inferno I, XX; Purgatorio XXIV), Byron, Foscolo, Manzoni, Berchet do not read these groups.
 - [x] key-rebuild: not needed; the key is a complete printed text.
 - [x] retry: every hole retried under all seven lines and with a digit 1 read as Roman I and back; only the corrections above give words.
@@ -97,11 +101,16 @@ VMDCCCCXXII g05, VMDCCXXIV g07). Each hole below is a group whose print is clean
 ## Checks
 
 - `python3 replay.py --write`; `python3 docs/_replay.py mazzini1861petrarca --check`.
-- `python3 control.py`: 82/82 checkable words; 2000 line-wise shuffles max 3.
+- `python3 control.py`: 83/83 checkable words; 2000 line-wise shuffles max 3.
 - `docs/_check_profile.py`, `docs/_check_terms.py`, `docs/_check_reading.py`: results in the PR.
 
 ## Who
 
-William L. L. Williams V (williamsv) directed the work. The Gemini agent (Google) found the key and made the first
-transcription. Anthropic Claude Opus 5.5 (lead) checked every group on the page images, found the key edition, decided
-each reading and wrote this folder.
+Credit for the key: Filippo Sinagra is not yet in contributors.json, so profile.json has no credit entry for him;
+he is named as the key's source in conditions.prior_solution, method_basis, KEY_TEXTS.md and PRIOR_ART.md. We leave it to
+the maintainers to add him (kind "historical") and a "key or decipherment used" credit.
+
+
+William L. L. Williams V (williamsv) directed the work. The Gemini agent (Google) applied Sinagra's printed key and made the first
+transcription. Anthropic Claude Opus 5.5 (lead) checked every group on the page images, decided each reading and wrote
+this folder.

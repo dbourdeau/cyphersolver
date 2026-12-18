@@ -540,7 +540,7 @@
   "types": [
    "homophonic"
   ],
-  "summary": "Mazzini's verse-index cipher: a Roman numeral picks a line of a poem, each Arabic number a letter of that line (letters only, counted from 1); the line carries over until the next numeral. Key: Petrarca, Triumphus Mortis I 166-172 (seven lines, 'Pallida no, ma più che neve bianca'), as printed in the Florence 1846 edition.",
+  "summary": "Mazzini's verse-index cipher: a Roman numeral picks a line of a poem, each Arabic number a letter of that line (letters only, counted from 1); the line carries over until the next numeral. Key: Petrarca, Triumphus Mortis I 166-172 (seven lines, 'Pallida no, ma più che neve bianca'), as printed by Sinagra (scheme b; line V 'Sendo lo spirto dal suo fral diviso').",
   "symbol_kind": "digits",
   "diacritics": {
    "used": false
@@ -561,9 +561,9 @@
  "conditions": {
   "prior_solution": {
    "exists": "in print",
-   "found": "after reading",
-   "used": false,
-   "where": "Not for these letters: the editors print no decipherment of their verse groups, except autograph glosses for 4 groups of VMMDXCIII. Sibling letters to Rosolino Pilo (Dec 1859 - Mar 1860) in the same key carry bracketed meanings printed by T. Palamenghi-Crispi; they were found after this reading and are not in this entry (PRIOR_ART.md)."
+   "found": "before attempt",
+   "used": true,
+   "where": "The key: Sinagra's pamphlet prints the seven Petrarch lines as Mazzini's scheme for the Nathan and Pilo correspondence (scheme b, 'used in the later correspondence'), with sample decodes (Messina); the catalogue's vetting note cites it (16 Dec 2026), and the Gemini agent had it available. No decipherment of these nineteen letters was found in print, except autograph glosses for 4 groups of VMMDXCIII (PRIOR_ART.md)."
   },
   "inputs": [
    "images"
@@ -585,10 +585,9 @@
    "date": "2026-12-17",
    "kind": "crib",
    "technique": [
-    "exhaustive search",
     "crib testing"
    ],
-   "what": "The groups use only the line numerals I-VII. The Gemini agent tested seven-line verse passages and found Petrarca, Triumphus Mortis I 166-172, which gives Italian words and place names across nineteen letters to Quadrio, Guerzoni, Grilenzoni and Sara Nathan.",
+   "what": "Key taken from print: Sinagra's pamphlet (cited in the catalogue's vetting note of 16 Dec 2026) gives Mazzini's Petrarch scheme, Triumphus Mortis I 166-172, for the Nathan and Pilo letters. The Gemini agent applied it to verse-cipher groups in Edizione Nazionale vols. LXXI-LXXIX and found nineteen letters that read.",
    "result": "worked"
   },
   {
@@ -597,7 +596,7 @@
    "technique": [
     "other"
    ],
-   "what": "Claude checked the groups on the page images and corrected three: a Roman II read as 11 (VMCCCCVI g12), a Roman I read as digit 1 (VMDCCCCXXII g05, which then reads MOVENDOMI) and an unclear 103/193 (VMDCCXXIV g07, a hole either way). The key's wording ('vento', 'Sendo lo spirto') was found printed in the Florence 1846 edition, p. 207.",
+   "what": "Claude checked the groups on the page images and corrected three: a Roman II read as 11 (VMCCCCVI g12), a Roman I read as digit 1 (VMDCCCCXXII g05, which then reads MOVENDOMI) and an unclear 103/193 (VMDCCXXIV g07, a hole either way). Sinagra's line V ('dal suo fral diviso') is the one the cipher uses (VMMCLXXVI g12 FIOR); the printed Petrarch (Florence 1846, p. 207) has 'già da lei'.",
    "result": "worked"
   },
   {
@@ -606,7 +605,7 @@
    "technique": [
     "statistical test"
    ],
-   "what": "82/82 checkable words with the real key; 2000 line-wise shuffles of the key give at most 3 (mean 0.07).",
+   "what": "83/83 checkable words with the real key; 2000 line-wise shuffles of the key give at most 3 (mean 0.07).",
    "result": "worked"
   }
  ],
@@ -622,8 +621,8 @@
   "class": "read in part",
   "key": "recovered",
   "method": "read with known key",
-  "method_basis": "The key text was recovered by testing verse passages; the system is Mazzini's known verse index (mazzini1870, mazzini1864brusco, mazzini1858remorino). Sibling letters in the same key with an editor's printed meanings (Pilo 1859-60) exist and are credited, but were found after these letters were read.",
-  "key_evidence": "Triumphus Mortis I 166-172 gives 82 whole words across nineteen letters that fit their clear text: venet., Friuli, Tir., valichi, valli; Milan, Brus[co], Rocchi, Bassini, Mosto, Vares[e], Bres[cia], Bagol[ino], Loc[arno], Vestone, Vobarno; bomb., quattro, incorporati, istituita; Galiz., Serb., Ung., Roma, 'al di qua del Po'; movendomi.",
+  "method_basis": "The key is printed by Sinagra as Mazzini's Petrarch scheme for the Nathan and Pilo correspondence; this entry applies it to nineteen letters of 1861-1864 not deciphered in print.",
+  "key_evidence": "Triumphus Mortis I 166-172 gives 83 whole words across nineteen letters that fit their clear text: venet., Friuli, Tir., valichi, valli; Milan, Brus[co], Rocchi, Bassini, Mosto, Vares[e], Bres[cia], Bagol[ino], Loc[arno], Vestone, Vobarno; bomb., quattro, incorporati, istituita; Galiz., Serb., Ung., Roma, 'al di qua del Po'; movendomi. Sinagra's line V reads VMMCLXXVI g12 as FIOR.",
   "verification": [
    "key confirms",
    "matched control"
@@ -634,7 +633,7 @@
     "who": "williamsv",
     "role": "new cipher with solution",
     "date": "2026-12-17",
-    "note": "William L. L. Williams V, with Google Gemini (key, first transcription) and Anthropic Claude (checks on the page images, key edition, readings).",
+    "note": "William L. L. Williams V, with Google Gemini (applied Sinagra's printed key, first transcription) and Anthropic Claude (checks on the page images, readings).",
     "source": "pull request (this folder)"
    },
    {
@@ -650,13 +649,13 @@
    "transcription"
   ],
   "key_file": "key.tsv",
-  "fraction_read": 0.678,
+  "fraction_read": 0.686,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "82 of 121 cipher words read with nothing changed; 3 with one marked letter (fr[i]uli, uficial[i], ve[r]ban.); 36 holes. Mazzini's own ', etc.' abbreviations count as read.",
+  "fraction_read_source": "83 of 121 cipher words read with nothing changed; 3 with one marked letter (fr[i]uli, uficial[i], ve[r]ban.); 35 holes. Mazzini's own ', etc.' abbreviations count as read.",
   "gaps": [
    {
-    "item": "36 groups that give no word (listed in NOTES.md, Transcription doubts)",
+    "item": "35 groups that give no word (listed in NOTES.md, Transcription doubts)",
     "blocker": "needs-physical-access",
     "detail": "The print is clean at each; the autographs (mostly Museo del Risorgimento, Rome) would show whether the numbers are misprints or Mazzini's own slips."
    }
@@ -912,10 +911,10 @@
     "language": "it",
     "state": "read in part",
     "cipher_words": 12,
-    "holes": 1,
-    "read_share": 0.917,
+    "holes": 0,
+    "read_share": 1.0,
     "summary": "Galicia, Serbia, Hungary and the European insurrection; gather an army of volunteers, then the move on Rome, the collision and the cry of Republic.",
-    "note": "1 holes and 0 marked letters in 12 cipher words."
+    "note": "0 holes in 12 cipher words."
    },
    {
     "doc": "vmmdlxxiii",

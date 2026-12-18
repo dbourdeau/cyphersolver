@@ -68,7 +68,7 @@ Cipher words in bold. Abbreviations are expanded in square brackets here only.
 
 ## vmmclxxvi: to Maurizio Quadrio, a Lugano, [Londra], 30 novembre [1863]
 
-[..] that of **Galic[ia]** — **Serb[ia]** and **Hung[ary]** — to the European insurrection [..] What I aim at is: to gather an **arm[y]** of 15. [volunteers] [..] — will want to **dissolve** it or **incorp[orate]** it — give it the **move** — **on** — **Rome** — Then **collision** and the cry of 151. [Republic]. [..] ruinous imprudence before the **prim[e moment]** and to this [..] There, [...] can go:
+[..] that of **Galic[ia]** — **Serb[ia]** and **Hung[ary]** — to the European insurrection [..] What I aim at is: to gather an **arm[y]** of 15. [volunteers] [..] — will want to **dissolve** it or **incorp[orate]** it — give it the **move** — **on** — **Rome** — Then **collision** and the cry of 151. [Republic]. [..] ruinous imprudence before the **prim[e moment]** and to this [..] There, **Fior[...]** can go:
 
 ## vmmdlxxiii: to Sara Nathan, a Lugano, [Londra], 1º novembre [1864]
 

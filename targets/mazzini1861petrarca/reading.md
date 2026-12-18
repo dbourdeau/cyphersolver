@@ -103,9 +103,9 @@ In **##** che chiameremo d'ora innanzi 192 [Milano], [..] 152 [repubblicana], è
 
 ## vmmclxxvi: VMMCLXXVI, to Maurizio Quadrio, a Lugano, [Londra], 30 novembre [1863] (vol. LXXVI pp. 211-212)
 
-quello di **galiz.** — **serb.** e **ung.** — all'insurrezione europea [..] Ciò a cui tendo è: raccogliere **eserc.** a 15. [volontari] [..] — vorrà **sciogli.** o **incor.** — dargli la **mossa** — **su** — **roma** — Quindi [..] Quindi **colision.** e grido 151. [Repubblica]. [..] imprudenze rovinose prima di **prim.** e a questo [..] Là, **####** può andare:
+quello di **galiz.** — **serb.** e **ung.** — all'insurrezione europea [..] Ciò a cui tendo è: raccogliere **eserc.** a 15. [volontari] [..] — vorrà **sciogli.** o **incor.** — dargli la **mossa** — **su** — **roma** — Quindi [..] Quindi **colision.** e grido 151. [Repubblica]. [..] imprudenze rovinose prima di **prim.** e a questo [..] Là, **fior.** può andare:
 
-⟦galiz. serb. ung. eserc. sciogli. incor. mossa su roma colision. prim. ####⟧
+⟦galiz. serb. ung. eserc. sciogli. incor. mossa su roma colision. prim. fior.⟧
 
 ## vmmdlxxiii: VMMDLXXIII, to Sara Nathan, a Lugano, [Londra], 1º novembre [1864] (vol. LXXIX p. 176)
 

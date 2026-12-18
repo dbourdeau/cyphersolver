@@ -1,19 +1,28 @@
 # Prior art: Mazzini letters of 1861-1864 in the Petrarca Triumphus Mortis I key
 
-AI work (Claude and the Gemini agent). Searches run 2026-12-17.
+AI work (Claude and the Gemini agent). Searches run 2026-12-17; Sinagra entry added the same evening.
 
 ## Verdict
-No published decipherment of the verse groups of these nineteen letters was found, except that the edition prints
+The key is in print. Filippo Sinagra, *I cifrari di Giuseppe Mazzini* (Fondazione Bergamo nella Storia), prints two
+Petrarch grids from Triumphus Mortis I and says the scheme served Mazzini's correspondence with Sara Nathan and Rosolino
+Pilo: scheme a), used with Pilo to 5 January 1859 (and by Pilo with Crispi to 28 December 1859), and scheme b), "used in
+the later correspondence". Scheme b) is the key of this entry, line for line, including line V "Sendo lo spirto dal suo
+fral diviso". Sinagra gives sample decodes (Messina) but does not apply the key to these nineteen letters. The
+catalogue's vetting note of 16 Dec 2026 already cites "the seven Petrarch lines printed by Sinagra"; the key of this
+entry was taken from there, not found independently.
+
+No published decipherment of the verse groups of these nineteen letters was found. The edition prints them bare, except
 autograph glosses for four groups of VMMDXCIII ([Vapori], [Ravenna], [Mosto], [Nicotera]; vol. LXXIX p. 213 and note 1:
-"only for this and the two preceding names is the cipher revealed in the autograph"). Sibling letters to Rosolino Pilo of
-December 1859 to March 1860 in the same key have bracketed meanings printed by T. Palamenghi-Crispi (Edizione Nazionale
-vols. LXV and LXVII); they were found after the key had been applied to these letters. The key itself is not named in
-the edition.
+"only for this and the two preceding names is the cipher revealed in the autograph"). Sibling letters to Rosolino Pilo
+of December 1859 to March 1860 in the same key have bracketed meanings printed by T. Palamenghi-Crispi (Edizione
+Nazionale vols. LXV and LXVII); they are not part of this entry.
 
 ## Searches
 | source | query | date | result |
 |---|---|---|---|
+| F. Sinagra, I cifrari di Giuseppe Mazzini (https://societasmazzini.wordpress.com/wp-content/uploads/2015/02/cifrari-di-mazzini.pdf) | Petrarch section | 2026-12-17 | key printed (schemes a and b); used with Nathan and Pilo; no reading of these letters |
+| Cyphersolver catalogue | Sinagra; Petrarch | 2026-12-17 | vetting note of 16 Dec 2026 cites Sinagra's seven Petrarch lines |
 | The edition, vols. LXXI-LXXIX, letters and notes | each letter | 2026-12-17 | verse groups printed bare; editors gloss only the separate number code; VMMDXCIII has four autograph glosses |
 | The edition, vols. LXV, LXVII | Pilo letters 1859-60 | 2026-12-17 | same key; bracketed meanings (Palamenghi-Crispi) |
-| Cyphersolver catalogue | Quadrio; Guerzoni; Triumphus Mortis | 2026-12-17 | not catalogued |
+| Cyphersolver catalogue | Quadrio; Guerzoni; Triumphus Mortis | 2026-12-17 | these letters not catalogued |
 | Cyphersolver targets, issues, PRs (repo clone, git grep on main) | Triumphus Mortis; Pallida no, ma; Guerzoni | 2026-12-17 | no target or PR |
