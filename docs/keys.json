@@ -1354,6 +1354,15 @@
    "note": "Two-part code, 1-774, deciphering grid ruled to 850; BL Add MS 61575. Reads the Petkum letters R8748-R8752."
   },
   {
+   "id": "k-prinz-torcy1710",
+   "label": "Torcy's code of 1710 for the Geertruidenberg plenipotentiaries (BL Add MS 61575 ff. 38-41, DECODE R8755): two-part numerical code, 285 values rebuilt",
+   "kind": "scholar's key",
+   "by": "prinz-ai (prinz and GPT-6.3 Astra)",
+   "year": 1710,
+   "found": 2026,
+   "note": "285 values (letters, syllables, words, names) fixed from the French minute of Torcy's letter of 3 April 1710 (AE CP Hollande 54CP/223 ff. 196r-198r) and from the interlinear decipherments of the plenipotentiaries' 1710 dispatches in 54CP/223-225; 273 with a use outside the letter, 12 from the minute or context only (issue #2665). targets/geertruidenberg/key_torcy.tsv."
+  },
+  {
    "id": "k-r8767",
    "label": "DECODE R8767 one-part code c. 1712-14",
    "kind": "DECODE key record",
@@ -12438,6 +12447,12 @@
    "note": "recovered from the 259-sign ciphertext of doc. 734 alone, with no plaintext, then compared by Brice Dudout with his independent transcription"
   },
   {
+   "key": "k-prinz-torcy1710",
+   "target": "geertruidenberg",
+   "how": "rebuilt from",
+   "note": "rebuilt from the French minute of the same letter and from the plenipotentiaries' interlinear-deciphered dispatches of 1710 (issue #2665); 398 of 455 cipher words read"
+  },
+  {
    "key": "k-medici733",
    "target": "medici733",
    "how": "rebuilt from",
@@ -16908,7 +16923,6 @@
   "sp106r722": "not solved: the codebreaker's partial key (tried) and cribs fix a few values; the code is not rebuilt and nothing is deciphered",
   "sp106r704": "not yet worked: no key identified, nothing deciphered",
   "sp106r931": "not solved: no key fits (Lasry's SP 106 keys and the Culpeper key tried); nothing deciphered",
-  "geertruidenberg": "not deciphered: no key fits Torcy's code; nothing read, no values rebuilt",
   "villars1710": "not deciphered: no key fits Villars' code; nothing read, no values rebuilt",
   "bl32305": "not deciphered: only the contemporary glosses of nine values; no key found, no values rebuilt",
   "carre1742": "not deciphered: no key, gloss or crib for the Carré code; nothing read, no values rebuilt",

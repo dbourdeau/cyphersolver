@@ -2173,6 +2173,14 @@
    ],
    "rows": [
     {
+     "target": "**Torcy → the French plenipotentiaries at Geertruidenberg (d'Huxelles, Polignac)**, Versailles; intercepted, BL Add MS 61575 ff. 38–41, DECODE R8755 (contributed by prinz-ai, issue #2665)",
+     "date": "3 Apr 1710",
+     "landed": "18 Dec 2026",
+     "extent": "partial (398 of 455 cipher words, 87.5%; read in part, open avenues)",
+     "result": "**Key recovered based on plaintext from external sources** (prinz-ai, credited as \"prinz and GPT-6.3 Astra\"): the letter Blencowe \"cannot decypher\". The French minute of the letter (AE CP Hollande 54CP/223 ff. 196r–198r, La Courneuve, online) gives the plaintext of the passage in figures, and the plenipotentiaries' 1710 dispatches in 54CP/223–225, in the same code and deciphered between the lines, confirm 273 of the 285 values fixed (two-part code, 690 groups, values 1–823). Peace talk in Holland, ministers wanted in Stockholm and Copenhagen, the agent Abensur, Dutch pamphlets and a French reply held back, Danish neutrality for Scania. Earlier (9 Oct 2026): the DECODE transcription checked against the images, the clear opening transcribed, keys R8766, R8767, R587, Tomokiyo 11B and BnF fr. 6204 ruled out. Open: 12 figures with no outside use, 10 apparently miscopied figures not checked on the BL images, endings the code does not write. Reading grade A from an AI review; no person has checked it. Villars' letter of 1 June 1710, a different code, has its own row.",
+     "where": "[`targets/geertruidenberg/`](targets/geertruidenberg/) · [write-up](https://cyphersolver.com/geertruidenberg.html)"
+    },
+    {
      "target": "**[Gen. Guillermo Rubio Navarrete] → the Secretary of War and Navy, and → President Victoriano Huerta**, from Tamarindo, two Federal army telegrams carrying one report from the Veracruz front, CEHM Fondo DLXXIII, DLXXIII.2.41.1-41 (Clave nº 99) and 2.41.19-41 (presidential table) (catalogue #1468, part, class A; contributed by Hamilton (agp1p7), PR #2592)",
      "date": "28 Apr 1914",
      "landed": "17 Dec 2026",
@@ -9806,14 +9814,6 @@
      "extent": "&mdash;",
      "result": "**Reading audit, 22–23 Oct 2026** (George Lasry: a reading must build coherent sentences): f. 104 was matched on 22 Oct to George Lasry's key SP106-8 (DECODE R924): 201 of 256 groups take a value unchanged, but it does not read (0.267 clean), so it stays decoded, not read; Trevor's runs were screened against Lasry's five SP 106 keys too. The entry reads 122 of 1,412 tokens (0.086, f. 107). **Not deciphered; none of the keys applied gives sense.** f. 10's key was identified on 14 Nov 2026 (issue #554) as Digby key no. 129, of which only f. 77 survives in the volume: 189 of 715 groups take a value, fragments only. f. 9 (152 groups), f. 10 (721), f. 104 (256) and Trevor's cipher runs (62) transcribed from the DECODE images; Maurice (93 groups) from the 1849 print. All 73 keys of Add MS 72438 (the Digby-coach keys, index f. 25r R8627, numbered 80–139 with their correspondents) screened by range; keys 118 (Ormond–Rupert), 123 (King–Queen), 125 (Mr Browne), Digby–Walsingham (R8724), R8744 and R8741 applied: no sense. The intercepts are of May 1646, seven months after the keys were taken; letter runs too short for a ciphertext-only rebuild, Trevor's 54 letter groups unstable under annealing. DECODE corrections queued (f. 104 is not \"Decrypted\"; R8433's author and date). What was deciphered beside them is f. 107 (row under Read with known key)",
      "where": "[`targets/rupert/`](targets/rupert/) · [write-up](https://cyphersolver.com/rupert.html)"
-    },
-    {
-     "target": "Torcy → the French plenipotentiaries at Geertruidenberg (d'Huxelles, Polignac), Versailles; intercepted, BL Add MS 61575 ff. 38–41, DECODE R8755",
-     "date": "3 Apr 1710",
-     "landed": "9 Oct 2026",
-     "extent": "&mdash;",
-     "result": "**Not deciphered; no key fits.** Endorsed \"Mr Blencowe cannot decypher them\". 690 groups (285 distinct, values 1–823), a two-part code of 800+ values with homophones. DECODE transcription checked against the images; the clear opening, omitted on DECODE, transcribed. Keys tried: R8766 (Torcy–Petkum 1709), R8767, DECODE R587, Tomokiyo's 1710 Desmarets table (11B), BnF fr. 6204 keys: none fits. Legrelle iv 546 cites the French copy in AE CP Hollande t. 223 (not online); blocked on that copy. Villars' letter of 1 June 1710, a different code, has its own row (split 14 Oct 2026).",
-     "where": "[`targets/geertruidenberg/`](targets/geertruidenberg/) · [write-up](https://cyphersolver.com/geertruidenberg.html)"
     },
     {
      "target": "Villars → the abbé de Polignac at Geertruidenberg, camp of Arleux (copy); intercepted, BL Add MS 61575 f. 44, DECODE R8756 (sender and receiver reversed there)",
