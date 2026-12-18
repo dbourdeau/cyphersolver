@@ -243,6 +243,14 @@
    "note": "One sign per letter, signs for et and Francesco Piccinino; undescribed on DECODE (dated 1450 there). Connected to BnF ital. 1585 f. 33 on 29 Oct 2026."
   },
   {
+   "id": "k-r5347",
+   "label": "El nome mio fia Nicolo da Bologna: the spy at Colleoni's side (ASMi Carteggio Sforzesco cart. 1597 no. 47, DECODE R5347)",
+   "kind": "DECODE key record",
+   "by": "Sforza chancery",
+   "year": 1471,
+   "note": "One to three signs a letter, signs for persons, titles and frequent words (Bartholomeo Capitano, La S. V.ra, El Re Ferdinando, El papa, El turcho, che), a line of nulls (Nichil importantes) and numerals between points. Matched to catalogue 2628 family A by prabal-rje (PR #825, Nov 2026); q and r split, the closed loop read a, name and title signs and z added by Jakub Frackiewicz (issue #2557)."
+  },
+  {
    "id": "k-r5323",
    "label": "Filippo Maria Duca di Milano (ASMi Carteggio Sforzesco cart. 1597 no. 23, DECODE R5323)",
    "kind": "DECODE key record",
@@ -2807,6 +2815,14 @@
    "by": "DECODE",
    "year": 1859,
    "note": "1859-60 Neapolitan consular keys"
+  },
+  {
+   "id": "k-sicilies1862-code2",
+   "label": "Two Sicilies Code 2, 1861-62: 27 x 10 Italian syllabary shifted by an indicator, fixed codes from 300 (key.json)",
+   "kind": "rebuilt here",
+   "by": "Craig Vander Galien with Google Gemini and OpenAI Codex",
+   "year": 1862,
+   "note": "Recovered from the ciphertext alone (PR #2326): row and column shifted separately by the first group of each telegram; groups from 300 fixed, several in pairs 200 apart. Fixed before a test on T23, T28 and T31. targets/sicilies1862/key.json."
   },
   {
    "id": "k-r8497",
@@ -5390,8 +5406,8 @@
    "label": "Sforza informer at Sarzana: homophonic key rebuilt from R5562",
    "kind": "rebuilt here",
    "by": "Daniel Bourdeau with Claude",
-   "year": 1478,
-   "note": "About 35 signs, one to three per letter; underlined rr4 = o, S = h; o-with-cross, 6 and 10 are nulls between doubled letters. Annealed from R5562 alone."
+   "year": 1466,
+   "note": "About 35 signs, one to three per letter; underlined rr4 = o, S = h; o-with-cross, 6 and 10 are nulls between doubled letters. Annealed from R5562 alone. The tailed 3 (g) is z, not s (17 Dec 2026, Jakub Frąckiewicz, issue #2605). Year: undated, probably 1464-1468 (inference)."
   },
   {
    "id": "k-qaysarani1350",
@@ -6008,6 +6024,31 @@
    "note": "Letter-for-sign key with three null signs, recovered from the ciphertext alone by language-model scoring and annealing on a transcription of the 12 cipher lines, then refined on the image; one value (AD = r) is conjectural. Brice Dudout's independent transcription agrees with the key at 250 of 259 active positions. targets/medici1521/KEY.tsv."
   },
   {
+   "id": "k-medici733",
+   "label": "Syllabary of Cardinal Giulio de' Medici's letter of 14 May 1522 (ASF MAP filza 137, doc. 733): consonant bases with vowel marks",
+   "kind": "scholar's key",
+   "by": "prinz-ai (prinz and GPT-6.3 Astra), on minimumnz's transcription",
+   "year": 1522,
+   "found": 2026,
+   "note": "162 forms: about 25 consonant bases whose vowel is a detached mark (none A, high points or curl E, low points or curl I, bar or 7 above O, bar below U), single letters, doubles, six word signs, nulls and stops; six forms unvalued. Recovered from the ciphertext alone (issue #2600). targets/medici733/prinz_2026-12-17/key.tsv."
+  },
+  {
+   "id": "k-r5899",
+   "label": "Key sheet of Bernardo Castellari, 1522 (ASFi, Gabbrielli's cipher alphabets vol. II no. 15, DECODE R5899)",
+   "kind": "DECODE key record",
+   "by": "Florentine chancery (19th-century archive copy by Gabbrielli)",
+   "year": 1522,
+   "note": "Headed an. 1522, Cifra, Carteggio Otto di Pratica, filze 24-25. Letter alphabet with two or three homophones per letter in letter-like signs, ten doubles, eight nulls and a nomenclator (Papa, Imperatore, Genova, Cardinale Svizzero ...)."
+  },
+  {
+   "id": "k-r5900",
+   "label": "Key sheet of Galeotto de' Medici, 1522 (ASFi, Gabbrielli's cipher alphabets vol. II no. 16, DECODE R5900)",
+   "kind": "DECODE key record",
+   "by": "Florentine chancery (19th-century archive copy by Gabbrielli)",
+   "year": 1522,
+   "note": "Headed an. 1522, Cifra, Carteggio Otto di Pratica, Medici (de) Galeotto, filze 22, 24, 25, with a note avvisi Cardinale de' Medici. The same layout as R5899: a letter alphabet with homophones, doubles, nulls and a nomenclator."
+  },
+  {
    "id": "k-amherst1759",
    "label": "Amherst's five-alphabet letter cipher, 1759: the 25-sign alphabet in five rows read by columns, slid by 1 to 5",
    "kind": "rebuilt here",
@@ -6436,6 +6477,14 @@
    "note": "Undated Dutch sign alphabet a-s with Greek-like and invented letter signs, a circled sign for staten, a barred circle for soldaten and staff-signs for the twelve months; targets/casimir1618/inventory.md."
   },
   {
+   "id": "k-casimir1594",
+   "label": "Willem Lodewijk's cipher of 5 April 1594 (KHA A23-311 scan 027): 20 letter signs, 7 nulls, the two word signs of sheet 028",
+   "kind": "rebuilt here",
+   "by": "William L. L. Williams V with Google Gemini (issue #2213); the same key reported earlier by Prabal Gupta (issue #1927)",
+   "year": 1594,
+   "note": "Recovered from the ciphertext alone: nulls identified, then a one-for-one substitution fitted; statistical test pass. targets/casimir1618/key.json."
+  },
+  {
    "id": "k-a23311-003",
    "label": "KHA A23-311 sheet 003: shifted alphabet and code signs, Frisian front",
    "kind": "archive key",
@@ -6773,6 +6822,14 @@
    "note": "One four-digit group per character, laid out by radical and stroke count in an order of its own. 103 codes of telegram 331 (98 valued, 5 open), valued here from the decode of a same-day Hong telegram (item 139) and a clear letter (item 143), 12 of them (13 groups) confirmed or corrected by the second key from catalogue 7150; targets/qing1909t331/key.tsv."
   },
   {
+   "id": "k-qing-hong-lu1907",
+   "label": "Qing Foreign Ministry Hong (洪) code book of 1902 (values for the Lu Zhengxiang telegrams, with six parallel pairs)",
+   "kind": "rebuilt here",
+   "by": "the Qing Ministry of Foreign Affairs",
+   "year": 1902,
+   "note": "The PR #1873 strict table, t331, 7150 and the Sa Yintu and Paris pairs, extended with 133 codes from six clear/numeric pairs in 晚清國際會議檔案 vols. 2 and 5 found by Luxia (issue #2596, checked on the images 17 Dec 2026); targets/luzhengxiang1907/key.tsv and parallels.tsv."
+  },
+  {
    "id": "k-qing-hong7150",
    "label": "Qing Foreign Ministry Hong (洪) code book of 1902 (values recovered from catalogue 7150 and its print)",
    "kind": "rebuilt here",
@@ -6925,6 +6982,30 @@
    "by": "akmathes (Allen Matheson); pair j/k added by Craig Vander Galien",
    "year": 1916,
    "note": "Reciprocal letter substitution a/v b/r c/q d/p e/y f/x g/o h/m i/s l/u n/z t/w, recovered by akmathes from the typed telegram 5765 (PR #1893, keys/cabrera_amador.json); the pair j/k (jefe, mensaje) added in targets/cabrera1916 by reciprocal closure. Also serves the telegrams 5754 and 5765."
+  },
+  {
+   "id": "k-washington1916",
+   "label": "Agencia Confidencial Washington key, 1916: 12 reciprocal letter pairs (keys/washington.json)",
+   "kind": "scholar's key",
+   "by": "akmathes (Allen Matheson)",
+   "year": 1916,
+   "note": "Reciprocal letter substitution a/b c/r d/s e/q f/h g/k i/j l/z m/o n/w p/t u/x, v and y without value; the key named in clear on telegram 5663 'Agencia Confidencial Washington'; recovered by akmathes from the 95 cipher letters alone (PR #1893, keys/washington.json)."
+  },
+  {
+   "id": "k-palermo1920",
+   "label": "Palermo key, 1920: 13 reciprocal letter pairs (key card FAPECFT inv. 4064)",
+   "kind": "archive key",
+   "by": "unknown (key card in the Fondo Álvaro Obregón, UNM item 4490); fitted from the ciphertext by akmathes",
+   "year": 1920,
+   "note": "Two rows P A L E R M O B C D F G H over I J K N Q S T U V W X Y Z, read vertically; fitted by akmathes to telegram 5507 (targets/alvarado1920, write-up pending) and then found as the card; keys/palermo.json. Tried on 5663 as a control."
+  },
+  {
+   "id": "k-garcia1916",
+   "label": "García El Paso consular key, 1916: reciprocal letter pairs, t for itself (keys/garcia.json)",
+   "kind": "scholar's key",
+   "by": "akmathes (Allen Matheson)",
+   "year": 1916,
+   "note": "Reciprocal letter substitution a/x b/u c/s e/p f/m g/l i/z n/w o/v r/y, t for itself; recovered by akmathes from the 63 cipher letters of telegram 5756 alone (fitted on the first 31, the last 32 read with no new pair; PR #1893, keys/garcia.json). Letters that do not occur have no value."
   },
   {
    "id": "k-obregon1923",
@@ -8349,9 +8430,117 @@
    "by": "Bex (bexisbored), with Claude and ChatGPT",
    "year": 1874,
    "note": "Recovered by the contributor from the cipher letters alone (hill-climbing on English four-letter statistics); gives 131 letters of English with six single letters wrong. targets/times1874kate/key.tsv."
+  },
+  {
+   "id": "k-r5318-nicodemus",
+   "label": "Key sheet 'Nicodemus' of Nicodemo Tranchedini, Milan State Archives, Carteggio Sforzesco cart. 1597 (DECODE R5318)",
+   "kind": "DECODE key record",
+   "by": "Milanese ducal chancery (identified as Tranchedini's key by Brice Dudout, PR #630)",
+   "year": 1451,
+   "note": "Alphabet of two to four signs a letter, a table of vowel-consonant syllables, signs for che, et, non, con and doubled letters, nulls ('insignificanti') and about forty names and words; a later pencil note at the foot gives January 1451. Two transcriptions of the sheet by Brice Dudout in targets/tranchedini1446/r5318/; the table of the signs used in R5433 and R5435 by Jakub Frąckiewicz in targets/tranchedini1451/key_r5318.tsv."
+  },
+  {
+   "id": "k-albertoni97-carretto1458",
+   "label": "Cipher key with Otto del Carretto, Cremona, ms. Albertoni 97 f. 69v (DECODE R2853)",
+   "kind": "archive key",
+   "by": "Milanese ducal chancery (register of keys, 1444-1466)",
+   "year": null,
+   "note": "Heading 'Cum d. Otone de Carreto' (DECODE R2853, image P82, left page). Homophonic alphabet of one to three signs a letter, a table of vowel-consonant groups (ab ... ux), word signs (qua, che, per, non, nuy, vuy), names (Papa, Collegium, La S.ta soa, Rex aragonum, Dux Mutine ...) and nulls. The sign table is the contributor's (Jakub Frąckiewicz, targets/ottocarretto1458/key_albertoni97_f69v.tsv); the issue review compared a to g with the sheet. The sheet is undated in the notes. Not the key 'Johannes de Carretto' of 20 May 1457 (P87, left page)."
+  },
+  {
+   "id": "k-albertoni97-federico1457",
+   "label": "Cipher key with Federico da Montefeltro, count of Urbino, 10 June 1457, Cremona, ms. Albertoni 97 f. 75r (DECODE R2853)",
+   "kind": "archive key",
+   "by": "Milanese ducal chancery (register of keys, 1444-1466)",
+   "year": 1457,
+   "note": "Heading 'Mcccclvii x Junii in Mediolano. Cum M.co d.no Federicho comite Urbini' (DECODE R2853, image P87, right page). Homophonic alphabet of two or three signs a letter, word signs, nulls and a column of names (Papa, Rex aragonum, Dux Calabrie, Florentini, Comes Jacobus, d. Sigismundus ...), several of them a c under a wave told apart by a small letter above. The sign table is the contributor's (Jakub Frąckiewicz, targets/montefeltro1458/key_albertoni97_f75r.tsv); the issue reviews compared heading, alphabet rows, nulls and name column with the sheet. The Urbino copy, Urb. lat. 998 f. 26v (Parisi), was not seen."
+  },
+  {
+   "id": "k-albertoni97-gradi1458",
+   "label": "Cipher key with Blasio de Gradi, 22 Nov 1458, Cremona, ms. Albertoni 97 (DECODE R2853, image P97 left)",
+   "kind": "archive key",
+   "by": "Milanese ducal chancery (register of keys, 1444-1466)",
+   "year": 1458,
+   "note": "Heading: 'Mcccclviii xxii Novemb. ... Cum nobili Blasio de Gradi'. Homophonic alphabet with nulls and a list of names (Papa, Re de Franza, Zenoa, Adorni, Spinoli, Fregosi, Johane dal Carreto ...). Spot-checked a to i against the contributor's table by the issue review of #2572; the table used here (targets/gradi1461/key_albertoni97_gradi.tsv, 68 labels) is Jakub Frackiewicz's."
+  },
+  {
+   "id": "k-capituli1520",
+   "label": "Key of R5493 (summary of the articles with the nauta), recovered from the ciphertext: paired-letter substitution with word signs (targets/capituli1520/key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Jakub Frąckiewicz (kubafracek), with Claude",
+   "year": null,
+   "note": "Recovered by the contributor by simulated annealing on Renaissance Italian (issue #2582); re-run independently by the review of #2582 (84.5% sign agreement, same text). The same alphabet is on the key sheet R5311 'Stephanus Taberna'."
+  },
+  {
+   "id": "k-r5462",
+   "label": "Key of R5462 (the letter from Basel), recovered from the ciphertext: small letters over d, 2 and cross signs, with word stops (targets/r5462/key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Jakub Frąckiewicz (kubafracek), with Claude",
+   "year": null,
+   "note": "Recovered by the contributor from the ciphertext alone (issue #2603); re-run independently by the review of #2603 (407 of 425 signs agree, same text). 31 labels: 27 letter signs, a word stop, 8 = che, and the name codes Li, Lt, Le (open). No key sheet found."
+  },
+  {
+   "id": "k-asmi1597-96",
+   "label": "Key sheet, heading lost, ASMi Carteggio Visconteo-Sforzesco cart. 1597 no. 96 (DECODE R5396)",
+   "kind": "archive key",
+   "by": "Milanese ducal chancery",
+   "year": null,
+   "note": "Undated. Alphabet of d-, S-, t-, h- and q-bases with small letters above that do not give the value (d with o above = f, with i above = e); names as L with a letter above (S. Roberto, Venetiani, Fiorentini, Duca d'Urbino ...). Same construction as R5462, other values."
+  },
+  {
+   "id": "k-asmi1597-11-taberna",
+   "label": "Key sheet 'Stephanus Taberna', ASMi Carteggio Visconteo-Sforzesco cart. 1597 no. 11 (DECODE R5311)",
+   "kind": "archive key",
+   "by": "Milanese ducal chancery",
+   "year": null,
+   "note": "Undated. Alphabet of paired Latin letters (a = a°/b3, l = pu, u = so ...), nulls ll gg pp ss long s ff, and word and name signs: che = erit, ff = mi, tt = barred b, Cardinale de Valenza, Papa, Re de Ragona, Veneziani. Read here from the DECODE image (targets/capituli1520/key_r5311.tsv)."
+  },
+  {
+   "id": "k-verulano1514",
+   "label": "Key of two Sforza letters on the bishop of Veroli, about 1513-1515: homophonic, about 90 two-letter signs with code signs (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Jakub Frąckiewicz (KubaFracek), with Anthropic Claude",
+   "year": null,
+   "note": "Recovered by the contributor from the ciphertext of R5500 alone (simulated annealing on Renaissance Italian, several signs per letter; rare signs set from the words) and applied to R5553 (issue #2583); re-run independently from the ciphertext by the review (97% sign agreement). Not among the key sheets of ASMi cart. 1597/1598 (top strips scanned 17 Dec 2026). targets/verulano1514/key.tsv."
+  },
+  {
+   "id": "k-genova1458",
+   "label": "Key of five Sforza slips from Genoa, about 1457-1458: homophonic, 77 signs with word signs and nulls (targets/genova1458/key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Jakub Frąckiewicz (kubafracek), with Claude",
+   "year": null,
+   "note": "Recovered by the contributor from the ciphertext of R5564, R5565, R5582 (upper slip), R5583 and R5584 (issue #2611); letter values re-solved from three letters read the other two (contributor 473/479 and 429/432 signs; the review's own annealer 897 of 915 letter signs). Word signs che, perché, como, Doxe, Re de Franza, Signoria Vostra; the open rectangle read Re de Aragona as a hypothesis. Not among the alphabets of Albertoni 97 P70-P101 (compared 17 Dec 2026)."
+  },
+  {
+   "id": "k-veracruz1914-clave99",
+   "label": "Clave nº 99, 1914: numbers for letters and syllables, consonants in alphabetical order 63 c to 87 z (clave99-key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Hamilton (agp1p7) with an AI model",
+   "year": 1914,
+   "note": "39 values recovered from the clear words of the parallel telegram DLXXIII.2.41.19-41 (PR #2592). The consonant block has the layout of the printed Clave núm. 109 (k-rubio-clave109). targets/veracruz1914/clave99-key.tsv."
+  },
+  {
+   "id": "k-veracruz1914-presidential",
+   "label": "Presidential table, 1914: numbers for letters and syllables in no order seen (huerta-key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Hamilton (agp1p7) with an AI model",
+   "year": 1914,
+   "note": "46 values recovered from the clear words of the parallel telegram DLXXIII.2.41.1-41 (PR #2592). Not the table of DLXXIII.2.41.17-41 (23 of 101 groups valued, no Spanish). targets/veracruz1914/huerta-key.tsv."
   }
  ],
  "links": [
+  {
+   "key": "k-casimir1594",
+   "target": "casimir1618",
+   "how": "rebuilt from",
+   "note": "47 of 47 cipher words of scan 027 (replay.py, validation pass)"
+  },
+  {
+   "key": "k-sicilies1862-code2",
+   "target": "sicilies1862",
+   "how": "rebuilt from",
+   "note": "246 of 317 cipher words of thirteen telegrams"
+  },
   {
    "key": "k-dorotheum1903",
    "target": "dorotheum1903",
@@ -8537,6 +8726,12 @@
    "target": "birago1448",
    "how": "read unchanged",
    "note": "all 513 signs of f. 33 on the key; checked against the clear duplicate f. 32"
+  },
+  {
+   "key": "k-r5347",
+   "target": "nicolobologna1472",
+   "how": "adapted",
+   "note": "deciphers the four letters R5528, R5579, R5581, R5488 (1716 of 1740 words the key's output), with the contributor's q/r split and filled name and title signs"
   },
   {
    "key": "k-r5323",
@@ -12163,6 +12358,12 @@
    "note": "recovered from the 259-sign ciphertext of doc. 734 alone, with no plaintext, then compared by Brice Dudout with his independent transcription"
   },
   {
+   "key": "k-medici733",
+   "target": "medici733",
+   "how": "rebuilt from",
+   "note": "recovered from the 1,104-position transcription of doc. 733 alone (issue #2600); 351 of 368 word units strong or probable; statistical test pass"
+  },
+  {
    "key": "k-amherst1759",
    "target": "amherst1759",
    "how": "rebuilt from",
@@ -12734,6 +12935,24 @@
   },
   {
    "key": "k-qing-hong1902",
+   "target": "luzhengxiang1907",
+   "how": "partial",
+   "note": "t331 grade C and P values, through the PR #1873 strict table tested on these telegrams (T1, p = 0.001)"
+  },
+  {
+   "key": "k-qing-hong7150",
+   "target": "luzhengxiang1907",
+   "how": "partial",
+   "note": "7150 H1 values through the strict table; H1-B 1402 律 is a slip (律 is 1422) and 0181 卮 is replaced by 又 (probable); 1353 宗 replaced by 寄 (Sa Yintu 2199)"
+  },
+  {
+   "key": "k-qing-hong-lu1907",
+   "target": "luzhengxiang1907",
+   "how": "rebuilt from",
+   "note": "126 values in the eight telegrams (106 C, 19 P): the strict table plus six parallel clear/numeric pairs found by Luxia (#2596); 8572 read under the short-text rule (9 of 10), 8569 and 8574 in part"
+  },
+  {
+   "key": "k-qing-hong1902",
    "target": "qing1909t331",
    "how": "rebuilt from",
    "note": "76 groups fixed by the decode of item 139, the letter of item 143 and the docket, 13 by the 7150 key; 24 probable from context and code position; 5 of 118 body groups open"
@@ -12863,6 +13082,18 @@
    "target": "cabrera1916",
    "how": "adapted",
    "note": "168 of 229 cipher words exact; 24 letters from PR #1893, the pair j/k added here"
+  },
+  {
+   "key": "k-washington1916",
+   "target": "washington1916",
+   "how": "rebuilt from",
+   "note": "13 of 16 cipher words; replay exact on 14 of 16 words, the two s-for-a repairs marked"
+  },
+  {
+   "key": "k-garcia1916",
+   "target": "garcia1916",
+   "how": "rebuilt from",
+   "note": "9 of 9 cipher words; replay exact on 63 of 63 letters"
   },
   {
    "key": "k-obregon1923",
@@ -13853,6 +14084,84 @@
    "target": "times1874kate",
    "how": "rebuilt from",
    "note": "27 of 33 words; six words with one wrong letter"
+  },
+  {
+   "key": "k-r5318-nicodemus",
+   "target": "tranchedini1451",
+   "how": "read unchanged",
+   "note": "the two postscripts signed 'Idem Nicodemus' (R5433, R5435): 88 of 88 cipher words; reading by Jakub Frąckiewicz"
+  },
+  {
+   "key": "k-albertoni97-carretto1458",
+   "target": "ottocarretto1458",
+   "how": "read unchanged",
+   "note": "five letters of Francesco Sforza to Otto del Carretto: 844 of 863 cipher words; R5530 agrees 0.914 with the decipherment of its time; reading by Jakub Frąckiewicz"
+  },
+  {
+   "key": "k-albertoni97-federico1457",
+   "target": "montefeltro1458",
+   "how": "read unchanged",
+   "note": "R5555, R5556, R5559, R5563, R5465: 2,428 of 2,446 cipher words; reading by Jakub Frąckiewicz"
+  },
+  {
+   "key": "k-albertoni97-federico1457",
+   "target": "sforza1597",
+   "how": "read unchanged",
+   "note": "R5464 (cart. 1597 no. 164): 943 of 953 words unmarked, matched and read by Jakub Frąckiewicz (issue #2581); the other letters of the box are in other keys"
+  },
+  {
+   "key": "k-albertoni97-gradi1458",
+   "target": "gradi1461",
+   "how": "rebuilt from",
+   "note": "values first taken from the contemporary decipherment at the foot of R5391 (Beling, PR #2017) and read R5568 and R5574; the register sheet, found afterwards, confirms them (Jakub Frackiewicz, #2572, #2573)"
+  },
+  {
+   "key": "k-albertoni97-gradi1458",
+   "target": "gradi1461",
+   "how": "read unchanged",
+   "note": "the unsigned slips R5459 and R5460 read with the sheet, its nulls and its word signs Galee, Zenoa, Re de Sicilia (#2580)"
+  },
+  {
+   "key": "k-capituli1520",
+   "target": "capituli1520",
+   "how": "rebuilt from",
+   "note": "146 of 153 cipher words; the code signs pp, M+, nauta open"
+  },
+  {
+   "key": "k-r5462",
+   "target": "r5462",
+   "how": "rebuilt from",
+   "note": "93 of 103 cipher words; the name codes Li, Lt, Le open; statistical test pass"
+  },
+  {
+   "key": "k-asmi1597-11-taberna",
+   "target": "capituli1520",
+   "how": "read unchanged",
+   "note": "found after the key was recovered from the ciphertext: all 20 letters and the word signs che, ff, tt used in R5493 agree; it settles erit = che and mi = ff"
+  },
+  {
+   "key": "k-verulano1514",
+   "target": "verulano1514",
+   "how": "rebuilt from",
+   "note": "418 of 491 cipher words of R5500 and R5553; R5553 has lost its right edge; four code signs open"
+  },
+  {
+   "key": "k-genova1458",
+   "target": "genova1458",
+   "how": "rebuilt from",
+   "note": "750 of 773 cipher words of five slips; the open rectangle (Re de Aragona?) and five other signs open; statistical test pass"
+  },
+  {
+   "key": "k-veracruz1914-clave99",
+   "target": "veracruz1914",
+   "how": "rebuilt from",
+   "note": "DLXXIII.2.41.1-41: 16 of 19 cipher words"
+  },
+  {
+   "key": "k-veracruz1914-presidential",
+   "target": "veracruz1914",
+   "how": "rebuilt from",
+   "note": "DLXXIII.2.41.19-41: 26 of 32 cipher words"
   }
  ],
  "sources": [
@@ -13886,6 +14195,15 @@
   }
  ],
  "source_links": [
+  {
+   "source": "s-cyphersolver",
+   "key": "k-casimir1594"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-qing-hong-lu1907"
+  },
+  {"source": "s-cyphersolver", "key": "k-sicilies1862-code2"},
   {
    "source": "s-cyphersolver",
    "key": "k-lindenow1675"
@@ -15566,6 +15884,10 @@
   },
   {
    "source": "s-cyphersolver",
+   "key": "k-medici733"
+  },
+  {
+   "source": "s-cyphersolver",
    "key": "k-amherst1759"
   },
   {
@@ -16339,6 +16661,46 @@
   {
    "source": "s-cyphersolver",
    "key": "k-xviarmy1921"
+  },
+  {
+   "source": "s-decode",
+   "key": "k-r5318-nicodemus"
+  },
+  {
+   "source": "s-decode",
+   "key": "k-albertoni97-carretto1458"
+  },
+  {
+   "source": "s-decode",
+   "key": "k-albertoni97-federico1457"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-capituli1520"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-r5462"
+  },
+  {
+   "source": "s-decode",
+   "key": "k-asmi1597-96"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-verulano1514"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-genova1458"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-veracruz1914-clave99"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-veracruz1914-presidential"
   }
  ],
  "unlinked": {
@@ -16453,6 +16815,31 @@
   "bourdeaux1806": "Read from the ministry's French clear copies, not by a key: no Berlin key of 1806-07 was recovered or rebuilt, and Dudout's St Petersburg table of 1808 (k-bourdeaux1808) reads isolated groups only (0.8302 and 0.8065, under 0.85)."
  },
  "tried": [
+  {
+   "key": "k-albertoni97-gradi1458",
+   "target": "genova1458",
+   "note": "Blasio de Gradi, a Sforza agent in Genoa, 22 Nov 1458 (Albertoni 97 P97 left): its alphabet compared 17 Dec 2026, a different sign set (a = T ...); not the key"
+  },
+  {
+   "key": "k-asmi1597-96",
+   "target": "r5462",
+   "note": "viewed at full size 17 Dec 2026: the same construction (bases with small letters above, L-codes for names) with other values and no 2- or cross-series; not the key"
+  },
+  {
+   "key": "k-r5899",
+   "target": "medici733",
+   "note": "viewed 17 Dec 2026: a letter alphabet with homophones, not the base-and-vowel-mark syllabary of doc. 733"
+  },
+  {
+   "key": "k-r5900",
+   "target": "medici733",
+   "note": "Galeotto de' Medici's key of 1522, viewed 17 Dec 2026: a letter alphabet with homophones, not the base-and-vowel-mark syllabary of doc. 733"
+  },
+  {
+   "key": "k-palermo1920",
+   "target": "washington1916",
+   "note": "the unrelated Palermo key scores -7.592 on the 95 letters against -4.983 for the fitted key (washington1916 NOTES, controls.json)"
+  },
   {
    "key": "k-r8655-118",
    "target": "eaton1649",
@@ -16857,6 +17244,11 @@
    "key": "k-r9532-9541",
    "target": "castelcicala1816",
    "note": "Borbone consular keys R9532–R9541 (1859-60) checked: different codes"
+  },
+  {
+   "key": "k-r9532-9541",
+   "target": "sicilies1862",
+   "note": "the ten full sheets compared 17 Dec 2026: alphabetical one-part codes, not the shifted 27 x 10 syllabary; S.M., V.E. and punctuation values differ"
   },
   {
    "key": "k-tomokiyo-nevers46",
@@ -18477,6 +18869,16 @@
    "key": "k-swet1921",
    "target": "swet1921-latin",
    "note": "the Russian table gives no reading of these passages; no value agrees at the same address"
+  },
+  {
+   "key": "k-rubio-clave109",
+   "target": "veracruz1914",
+   "note": "Clave 109 gives no Spanish on either telegram (NOTES, known-keys)"
+  },
+  {
+   "key": "k-veracruz1914-presidential",
+   "target": "rubio1913",
+   "note": "the presidential table on DLXXIII.2.41.17-41 gives 23 of 101 groups and no Spanish (veracruz1914 NOTES, siblings)"
   }
  ]
 }

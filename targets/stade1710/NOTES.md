@@ -1,6 +1,6 @@
 # Charles XII to the Council of the Realm and to his envoys, Bender, 26 April 1710 (catalogue 599)
 
-Status: read in part (16 Nov 2026, recounted over cipher words: 278 of 303, 91.7%). Was read (Brice Dudout, 27 Oct 2026; 639 of 640 cipher groups read in their sense, 628 certain (by difference), 6 probable, 5 clerk's slips read from the sense, 1 unresolved (group 212); counted in groups, not words).
+Status: read in part (16 Nov 2026, recounted over cipher words: 278 of 303, 91.7%; strict recount of 16 Dec 2026: 277 of 303, 91.4%). Was read (Brice Dudout, 27 Oct 2026; 639 of 640 cipher groups read in their sense, 628 certain (by difference), 6 probable, 5 clerk's slips read from the sense, 1 unresolved (group 212); counted in groups, not words).
 
 Contributed by Brice Dudout (Europe chiffrée), 27 Oct 2026. Write-up:
 https://bdudout.github.io/europe-chiffree/en/documents.html#stade-1710
@@ -53,6 +53,27 @@ Method: (1) the key was rebuilt by crib. A ciphered troop list in the file (fols
 
 Prior work, checked on 27 October 2026: Daniel Bourdeau’s catalogue lists no. 599 as open, not attempted. We found no edition of this letter: not in Konung Karl XII:s egenhändiga bref (Carlson, 1893, autograph letters only), nor in the Handlingar rörande Skandinaviens historia, nor by web search (Swedish, English, German). The Historiska handlingar volumes and the Riksarkivet registers are not searchable online. What we present is a reading of the Stade cipher copies. The Rådet’s clear copy is probably kept in the Riksarkivet; we have not consulted it.
 
+## 16 Dec 2026: strict recount (issue #2510, Brice Dudout)
+
+- Downgraded: "allt" in "be{s}tämma {allt} detta" (Rådet copy L36, group 337). 337 is the same group as {allt}så at
+  L08 and is "allt?" in key.tsv, so it cannot be sure at L36 only. It was counted sure: the figure of 16 Nov 2026
+  (278) becomes **277 of 303 (91.4%)**, 26 holes. reading.md now marks it.
+- Clear text corrected: after group 1049 (L22, aufn 0085, fol. 84r) the clear word is "kor", not "för" (checked at
+  review on the Arcinsys image, m_st_rep._5a_nr._670_aufn_0085.jpg: "1049kor som här ofwan till är nämndt"). So
+  the word is 1049 + kor = wilkor and 1049 = wil (1033 wapen < 1049 < 1054 Winter); key.tsv 1049 now ⟨wil?⟩ and the
+  reading {wil}[kor], like {fort}[far] at E07 (548 + far = fortfar; 540 Feind < 548 < 550 för; aufn 0087, fol. 85v).
+- Proposed and not counted (maintainer decision pending): Brice Dudout counts {wil}[kor] and {fort}[far] as sure,
+  because the clear word beside each code and the table order leave one Swedish word. That would give 279 of 303
+  (0.921). They are still code values set from table order and context, the class the 19 Nov 2026 rule counts as
+  holes (the 19 other table-order words stay holes), so they are kept as probable here.
+- Comparing the two copies proves the copyist's intention in 4 faults (att‹att›, Konung‹se›en, 108 for 908 {sig}, 58
+  for 52 Statä{r}); they stay holes by the rule.
+- Open question from the same note: about 10 words of reading.md are counted read where the cipher gives no letter for
+  part of the word (herrorna x2, Stater, uti, wårt x2, ...), while ge(r)na and be{s}tämma are holes. Counting those
+  10 as holes gives 269 of 303 (0.888). Not applied; for the maintainers.
+- Not measured: a re-reading of existing images; K1710 is not validated by the protocol (margin +12.8 against +30).
+  The Council's clear copy (Riksarkivet) would settle most of the missing words.
+
 ## Read share over cipher words only (16 Nov 2026)
 
 README Conventions now count the read share over the words written in cipher, holes by words, sure words only. The
@@ -62,7 +83,7 @@ brackets. Counted by hand on `reading.md`: the copy for the envoys 134 cipher wo
 in all; **25 holes**: the words with a probable {x} value or a probable letter ({ge(r)na} twice, {sig}, {det} twice,
 {Dansk}e three times, {andra} twice, nöj{ak}tig, satisfa{c}tion, {fort}, {emot}, {allt}så, {gärna}, Statä{r}herrorna,
 dan{a}, {wilkor}, {slut}es, be{s}tämma), the clerk's slips read from the sense (att ‹att›, Konung‹se›en, ‹slores›; three of the five slips listed in the notes above, sig, the c of satisfa-tion and the r of Statä-herrorna, are already among the 21 probable-value words, so they are counted once) and
-the unread group 212 in bo‹s-tag-are-i-212›t. **278 of 303 read: 91.7%.** The old figure was 639 of 640 cipher groups
+the unread group 212 in bo‹s-tag-are-i-212›t. **278 of 303 read: 91.7%** (277, 91.4%, after the recount of 16 Dec 2026 below). The old figure was 639 of 640 cipher groups
 (0.998), counted in groups, so the 6 probable values and 5 slips weighed little there. Class **read -> read in part**; the key stays recovered.
 The words in square brackets (clear in the copy, including the unreadable bits of the fast hand) are neither read nor
 unread and stay out of both counts. Whole letter, clear included, not the measure: the tool's 0.823 over the whole

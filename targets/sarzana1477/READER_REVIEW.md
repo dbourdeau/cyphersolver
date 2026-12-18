@@ -3,6 +3,11 @@
 Seven cipher letters in ASMi, Carteggio Visconteo-Sforzesco, cart. 1598 (DECODE R5562, R5572, R5573, R5575, R5576, R5577, R5586).
 Deciphered here with one key recovered from the ciphertext alone (`keyB2.json`); see `../NOTES.md`.
 
+**17 Dec 2026:** this draft predates issue #2605 (Jakub Frąckiewicz). Since then the sign `g` is z, not s (Genoa, not Siena, in
+R5572; Firenza, Sarzane, mezo elsewhere), five open words are settled on the image, R5573 has a second cipher slip (f. 149,
+`reading_R5573b.md`), and the letters are dated undated, probably 1464-1468 (inference). The reading files are current; the
+quotations below were updated only for R5572, where the draft was wrong about the city.
+
 **What the reviewer is asked to judge:** whether each text reads as sentences, and whether the English matches the Italian.
 Mark anything that does not. The project counts a letter as read when 95% of its words read as sense.
 
@@ -13,7 +18,7 @@ Mark anything that does not. The project counts a letter as read when 95% of its
 - `[?]` marks letters that do not read. `[...]` marks text lost to paper damage. `{ }` marks a reading I am unsure of.
 - The English follows the Italian closely. Glosses in ( ) are mine.
 
-Spelling is the writer's: Firensa/Firense (Firenze), cum (con), scripto (scritto), sarvane (?), Sarsane (Sarzana), and so on.
+Spelling is the writer's: Firenza/Firanza (Firenze), cum (con), scripto (scritto), Sarzane (Sarzana), Zenoa (Genova), and so on.
 
 ---
 
@@ -57,17 +62,19 @@ here soon, sent by his said duke; I suspect some plot. Sarzana, 7 June, etc.*
 
 ## R5572 (cart. 1598 no. 98), 13 March
 
-> Meser Ludovico ha mandato a Seno uno Bartolomeo Borella, senese, per intendere e praticare, secundo intendera, passare le cose bene
-> gli seria caro esser facto da Madona duchessa gubernatore de Seno a retenendo in lei Casteleto, et circa cio cura operare per via de
-> Piero de Cosmo de {Miser Andremto} dal Maino e d'altri. Tomasino manda uno Marcelino in Corsica per sulevare li Corsi; tamen, se ne
-> potese fare cum Madona qualche composicione honesta, el faria volunteri. Sarsane, tredese martii, etcetera.
+> Meser Ludovico ha mandato a Zenoa uno Bartolomeo Borela, zenoese, per intendere e praticare, secundo intendera, passare le cose
+> bene gli seria caro esser facto da Madona duchessa gubernatore de Zenoa, retenendo in lei Casteleto, et circa cio cura operare per
+> via de Piero de Cosmo de miser Andreoto dal Maino e d'altri. Tomasino manda uno Marcelino in Corsica per sulevare li Corsi; tamen,
+> se ne potese fare cum Madona qualche composicione honesta, el faria volunteri. Sarzane, tredese martii, etcetera.
 
-*Messer Ludovico has sent to Siena one Bartolomeo Borella, a Sienese, to find out and to negotiate, according as he learns how things
-pass; he would be glad to be made governor of Siena by Madonna the duchess, she keeping the Castelletto, and about this he is working
-through Piero de Cosmo, {messer Andrea?} dal Maino and others. Tomasino is sending one Marcelino to Corsica to raise the Corsicans;
-nevertheless, if he could make some honest settlement with Madonna, he would do it willingly. Sarzana, 13 March, etc.*
+*Messer Ludovico has sent to Genoa one Bartolomeo Borela, a Genoese, to find out and to negotiate, according as he learns how things
+pass; he would be glad to be made governor of Genoa by Madonna the duchess, she keeping the Castelletto (the fortress of Genoa), and
+about this he is working through Piero de Cosmo, messer Andreoto dal Maino and others. Tomasino is sending one Marcelino to Corsica
+to raise the Corsicans; nevertheless, if he could make some honest settlement with Madonna, he would do it willingly. Sarzana,
+13 March, etc.*
 
-Open: "{Miser Andremto}".
+Corrected 17 Dec 2026 (issue #2605, Jakub Frąckiewicz): the tailed-3 sign `g` is z, not s, so "Seno ... senese" (Siena) is
+"Zenoa ... zenoese" (Genoa); "{Miser Andremto}" is "miser Andreoto" (the sign is the x run into r4, o, on the image).
 
 ---
 
@@ -174,6 +181,9 @@ Sforza keys: "el mes[o+]so", "Volter[6 10]ra", "Volter[o+]ra", "dis[o+]se", "pod
 - Tommasino (da Campo)fregoso was lord of Sarzana and, later (1484), governor of Corsica; Milan held Corsica 1464-1481.
 - Nicodemo Tranchedini wrote from Genoa in 1478 (DBI); a Nicodemo handling Genoese and Corsican affairs fits him.
 - So the letters most likely date from June 1477 to March 1479, written by a Sforza informer at Sarzana close to Ludovico in exile.
+- **17 Dec 2026:** superseded. Piero di Cosimo (d. 1469), John of Anjou (d. 1470) and Giovanni Cossa (d. 1476) are alive in the
+  letters, so the date is now undated, probably 1464-1468 (inference; Jakub Frąckiewicz, issue #2605), and *meser Ludovico* would
+  be Ludovico Campofregoso. See NOTES.md, Setting.
   Not checked against the Milanese registers or Musso, "Il dominio sforzesco in Corsica (1464-1481)".
 
 ## Notes for the reviewer

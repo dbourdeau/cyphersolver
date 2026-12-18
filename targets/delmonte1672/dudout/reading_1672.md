@@ -1,0 +1,65 @@
+# Queen Christina to the marquis del Monte and Texeira, Rome, 16 July - 8 October 1672 (Montpellier H 258 t. 9): reading of the cipher runs
+
+Language: Italian. Source: Montpellier, BU historique de médecine (Université de Montpellier), H 258 t. 9, ff. 110,
+113, 130v and 133 (Foli@ 3647, views 128, 131, 149, 151), scan of the microfilm. Images linked, not reproduced
+(Calames asks for permission to reproduce).
+
+The four letters are in clear with short cipher runs. **Only the cipher runs are read here.** The clear text around
+them is given only as far as our transcriber noted it (the words before and after each run, a few phrases more); it is
+not a full transcription of the letters. `…` marks clear text we did not transcribe.
+
+Marks: **bold** = cipher, read with the period table of t. 10 f. 261r and the nomenclator of f. 259r; `{…}` probable;
+`‹…›` unresolved; *italic* = clear in the letter. No word is restored by sense alone.
+
+## f. 110, 6 August 1672 (view 128)
+
+*… in ordine* **alle gioie** *per magg. sicurezza …* *fossero* **consegnate all'Internunzio di Bruxelles** *nelle mani
+del quale sariano* **state più sicure** *in caso di* **turbolenze nella Fiandra** *… et il med.°* **prelato** *potrà poi*
+**recarmele** *nel suo ritorno à Roma … se sarà aggiustato* **il Texeira** *come … questo fastidio* **di portarmele**
+*come vi haveo ordinato. … Intorno* **alla visita dell'Ambasciatore di Francia** *il sig. card. … presa di non*
+**visitarlo** *senza ricever* **da lui la mano** *e intieramente …*
+
+## f. 113, copy of the letter of 16 July 1672 (view 131)
+
+*… (tras)portarle* **in Anversa** *non posso … temere* **che la Fiandra** *ancora … ridotta* **l'‹221›** *io vorrei …
+consegnarle* **all'Internunzio di Bru{xe}lles** *in un scrignetto … di quelle di* **e prelato** *che esser un* **ministro**
+*publico* **ecclesiastico** *sarà … nel suo ritorno* **a Roma** *portarsi … portar***{mele}** *con ogni sicurezza …*
+
+## f. 130v, October 1672 (view 149)
+
+*… di farla sperare* **agli amici et {temer} alli nemici** *mostrando però con* **gli amici** *ch'io non ci posso venir
+senza che mi si dia l'esercizio della relig[ione] …*
+
+## f. 133, 8 October 1672 (view 151)
+
+*Per conto* **della {Religione Cattolica}** *ho … come dicono sin tanto che* **il Re** *stia sul* **trono**. *Doppo …
+contro la nostra* **{Religione Cattolica}** *e … potere mai* **con gli amici** *miei … irritar tutti* **li Prencipi
+cattolici** *et … aiutateci anche* **con Francia amici ‹de›** *per impedire …*
+
+## Count (cipher words only; a word partly in clear, like *portar***{mele}**, counts once)
+
+| letter | cipher words | sure | probable | unresolved | sure share |
+|---|---|---|---|---|---|
+| f. 110, 6 Aug | 28 | 28 | 0 | 0 | 1.000 |
+| f. 113, copy of 16 Jul | 16 | 13 | 2 | 1 | 0.813 |
+| f. 130v, Oct | 8 | 7 | 1 | 0 | 0.875 |
+| f. 133, 8 Oct | 18 | 13 | 4 | 1 | 0.722 |
+| **all four** | **70** | **61** | **7** | **2** | **0.871** |
+
+With the probable words: 68 of 70 (0.971). 380 characters are deciphered (467 digits).
+
+## The 7 probable and 2 unresolved words
+
+| where | word | why it is not sure |
+|---|---|---|
+| f. 113 run 3 | `l'‹221›` | Nomenclator 221 reads "[..]landa" on f. 259r: the first letters are lost in the binding of the microfilmed volume. "l'Olanda" fits the place (between 212 Hollanda and 224), but 212 is already Hollanda, so the word stays unresolved. |
+| f. 113 run 4 | `Bru{xe}lles` | The copy has 55 47 (ne, s): "Brunesles". The original letter of 6 August (f. 110) has 71 91 (x, e) at the same place. A slip of the copyist or of our transcriber; not checked on the image. |
+| f. 113 run 9 | `portar{mele}` | The blind transcriber read 9142691 and took the first sign for the final i of a clear "portari", and noted that if that sign is a 1, the run is 19142691. Read 19 14 26 91 = m e l e. The change was made after the measurement by the main agent, who was not blind (see NOTES.md). |
+| f. 130v run 1 | `{temer}` | The blind transcription gives 11 59 11 91 45 (et r et e la) here. The main agent, who was not blind, re-read the image after the measurement as 11 15 91 19 14 5[9] (et t e m e r), the last digit in the binding. "agli amici et temer alli nemici" is the sense; the digits are not settled by a second blind reading. |
+| f. 133 runs 1 and 4 | `{Religione Cattolica}` (twice, 2 words each) | Nomenclator 420. On f. 259r the third digit is under an ink blot: 420 is read from the alphabetical place, 424 is possible. In run 1 the transcription 094542082 is read 09 45 420 82 (della + 420 + null 82). |
+| f. 133 run 7 | `‹de›` | 07 = de and 88 = null are sure values, but "con Francia amici de" does not build a sentence with the clear text we have. |
+
+## Slip of the time
+
+On f. 130v the writer first enciphered "agli nemici", struck the cipher through and wrote 111 82 (Amici + null) above
+the line; the blind transcription records the final form.

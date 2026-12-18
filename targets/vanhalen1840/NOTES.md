@@ -1,6 +1,6 @@
 # vanhalen1840: Juan Van Halen to the acting commander of the Division auxiliar del Norte, Igualada, 6 May 1840 (catalogue 2423, AHN DIVERSOS-COLECCIONES,195,N.14)
 
-Status: read in part (Brice Dudout, 11 Nov 2026; integration check 12 Nov 2026). 27 of 30 cipher words read without correction = 90.0% by the README read bar (2 more words each need one number read otherwise, 1 needs a number supplied). Key proposed from the ciphertext of runs S1-S6; the contributor's pre-registered test on the held-out runs S7-S8 FAILED (condition C3 missed by 0.027; the original rule also not met), so the key is partial under the contributor's own frozen protocol. Open: three doubtful numbers (S8 no. 4, S2 no. 5, the omitted 2 of S1) and the transcription as a whole, not checked on the images.
+Status: read in part (Brice Dudout, 11 Nov 2026; integration check 12 Nov 2026). 28 of 30 cipher words read without correction = 93.3% by the README read bar (1 more word needs one number read otherwise, 1 needs a number supplied; 27/30 until 16 Dec 2026, issue #2505). Key proposed from the ciphertext of runs S1-S6; the contributor's pre-registered test on the held-out runs S7-S8 FAILED (condition C3 missed by 0.027; the original rule also not met), so the key is partial under the contributor's own frozen protocol. Open: two doubtful numbers (S8 no. 4, the omitted 2 of S1; S2 no. 5 settled as 3 on 16 Dec 2026) and the transcription as a whole, not checked on the images.
 
 Contributed by Brice Dudout (Europe chiffrée), pull request #408. Key proposed by Claude Fable 5.2 (Anthropic) from the training runs; protocol
 addendum, held-out measurement, reading of the held-out runs and first notes by Claude Opus 5.5 agents. Catalogue entry
@@ -150,13 +150,29 @@ Changed: nothing. Figures after: the same, 29 of 57.
 
 Not checked: the transcription and the plain text against the images (PARES, as before).
 
+## 16 Dec 2026: S2 no. 5 is a 3 (issue #2505, Brice Dudout)
+
+A blind shape-matching sheet of 18 Nov 2026 (selection rule hashed beforehand, SHA-256 c24acb7e...; two control
+signs, both answered correctly; answers file SHA-256 7330def7...) was answered by a human reader with the form "3"
+for S2 no. 5, not "13". A second, non-blind look at an enlarged crop agrees: a 3 with a flat head, like the isolated
+3 of S1 ("1.3.2"). transcription.txt S2 no. 5 = 3 (the frozen passes keep 13); the word is read directly with the
+existing key (3 = o, 14 occurrences) as custodiar, no correction. Same sheet: 19 (dichos), 18 (conmigo), 13 (comboi,
+Barcelona) as transcribed; S8 no. 4 read 8 (18) on 9 and 18 Nov, never 9, so {dichosa} stays an emendation.
+
+Read counts: before 27/30 = 90.0% (2 probable, 1 restored); after 28/30 = 93.3% (1 probable, 1 restored); certain +
+probable 29/30 either way. Class unchanged (read in part); the key is unchanged and partial, and this is not a
+measurement (S2 is a training run). The sheet files are Brice Dudout's (not in this folder). Not re-checked on the
+image at review (PARES answered HTTP 403 to scripts on 17 Dec 2026).
+
 ## Remaining gaps
 
 - S8 no. 4 (13 in pass 1, 18 in pass 2, read 19 = h for "dichosa") - blocker: illegible; the sign was already doubtful on Brice Dudout's blind sheet of 9 Nov 2026 at 531x648 px; a re-reading on a better image would settle it; PARES refused scripted access (HTTP 429) on 12 Nov 2026
-- S2 no. 5 (13 read as 3 for "custodiar") and the 2 missing in S1 ("ve[n]ir") - blocker: illegible; one-digit doubts at the resolution PARES serves; may also be slips of the cipher clerk; not checked on the image (PARES HTTP 429)
+- the 2 missing in S1 ("ve[n]ir") - blocker: illegible; the image shows "9. 16. 20. 6.", a single point and no 2 (Brice Dudout, 16 Dec 2026); a slip of the cipher clerk or a number lost at the resolution PARES serves
 - the transcription of all eight runs against the images - blocker: illegible; made by an AI agent from 531x648 px images with one blind human check of 12 signs; not checked at integration because PARES answered HTTP 429 and no browser was available
 - the key beyond the 24 attested values (40 values given by the structure, conjecture; 10, 23, 35-46, 69, 81-92 open) - blocker: no-key-material; only this letter is known in the cipher and none of those numbers occurs in it
 - a second test of the key - blocker: no-key-material; the held-out runs are used up and the one pre-registered test failed; the Army of Catalonia cipher table of 1839-40 or a sibling letter (fonds 195, N.13/N.15; Archivo General Militar; Espartero papers) would test it
+
+Not a gap, noted as a doubt: the two "58" (caso, Barcelona) are read as one number (a), not a hole; no baseline point is visible between 5 and 8 on the crops, but the blind sheet of 9 Nov 2026 kept the doubt open.
 
 ## Escalation
 

@@ -6,7 +6,7 @@ only this session's proxy refused them): codes 107 and 209 and the 11 groups on 
 further glossed despatches, and the rest of no. 72. The gutter losses need the Library of Congress microfilm or the leaves.
 Written up (`docs/kerlerec1759.html`).
 
-Next step (integration review, 24 Nov 2026; superseded by the write-up sweep of 9 Dec 2026, Status above): not written up yet, because the open pieces are still workable online. No. 206 stands at 270 of 295 cipher words (91.5%) since the ten gutter restorations were bracketed as holes (decision of 1 Dec 2026, section "Gutter restorations" below; 279 before), under the 95% bar; codes 107 and 209, both in no. 206, would add two words (272, 92.2%), and the rest needs the gutter groups (microfilm or the leaves). Transcribe the glossed despatches not yet done (nos. 117, 127, 138, 141, 143, 144, 146, 150, Aug 1758, 247, 256, 263, 277, 279, 284, 308, 332; C13A 39-43, plain-curl IIIF route below) and look for 107, 209 and the nine Pusch-only codes in the clerks' glosses; then re-measure and write up. Catalogue 829 and 830 (Huntington copies, not seen) stay open, narrowed; checked 24 Nov 2026: their notes agree with this folder (no. 135 transcribed, 105 299 = "toutes"; no. 127 first line only).
+Next step (integration review, 24 Nov 2026; superseded by the write-up sweep of 9 Dec 2026, Status above): not written up yet, because the open pieces are still workable online. No. 206 stands at 270 of 295 cipher words (91.5%) since the ten gutter restorations were bracketed as holes (decision of 1 Dec 2026, section "Gutter restorations" below; 279 before), under the 95% bar; codes 107 and 209, both in no. 206, would add two words (272, 92.2%), and the rest needs the gutter groups (microfilm or the leaves). Transcribe the glossed despatches not yet done (nos. 117, 127, 138, 141, 143, 144, 146, 150, Aug 1758; C13A 39-41, plain-curl IIIF route below; nos. 247-332 of C13A 42-43 transcribed by Brice Dudout's agents, PRs #2562 and #2586, not yet searched for 107 and 209) and look for 107, 209 and the nine Pusch-only codes in the clerks' glosses; then re-measure and write up. Catalogue 829 and 830 (Huntington copies, not seen) stay open, narrowed; checked 24 Nov 2026: their notes agree with this folder (no. 135 transcribed, 105 299 = "toutes"; no. 127 first line only).
 
 Class: read in part (read with known key). The key is the Marine ministry clerks' own decipherments of twelve other
 Kerlérec despatches (two in the first round, ten more in the follow-up of 14 November 2026, below), cut into
@@ -224,8 +224,24 @@ images are kept locally, not committed), group by group with folio and line, wit
 
 5,001 code groups in all. Each page had one full reading and a second zoomed check of every group containing a 3, 5
 or 7 (the hands' 3 and 5 are the main risk); doubtful digits are marked `?` and commented in the files. Not yet
-transcribed from Pusch's list: nos. 117, 127, 138, 141, 143, 144, 146, 150, the despatch of 12 and 23 August 1758,
-nos. 247, 256, 263, 277, 279, 284, 308 and 332 (C13A 39-43).
+transcribed from Pusch's list: nos. 117, 127, 138, 141, 143, 144, 146, 150, the despatch of 12 and 23 August 1758
+(C13A 39-41).
+
+Four glossed despatches of 1761 (C13A 42) were transcribed by Brice Dudout (`bdudout`) with Claude agents, with no key
+in view (PR #2562, 16-17 Dec 2026): `transcriptions/glossed_more/glossed_no247_1761-03-01.txt` (37 cipher lines, 359
+groups), `glossed_no256_1761-06-08.txt` (103 lines, 1,141 groups), `glossed_no263_1761-07-12.txt` (31 lines, 344
+groups) and `glossed_no277_1761-09-15.txt` (79 lines, 794 groups); group counts leave out the `#clear` words written
+inside cipher lines. They are AI readings, not checked by a person: the second check of 247 and 256 was done in strips,
+not group by group, and that of 263 and 277 was not independent. A maintainer's spot check on the ANOM images (view 0407,
+no. 247, all 14 lines; view 0436, no. 256, lines L1-L10) agreed with the files. They are not yet searched for codes 107,
+209 or the Pusch-only groups.
+
+Four more of 1762 (C13A 43) followed in PR #2586 (17 Dec 2026), by the same hands and with no key in view:
+`glossed_no279_1762-02-10.txt` (22 cipher lines, 213 groups), `glossed_no284_1762-04-28.txt` (50 lines, 514 groups),
+`glossed_no308_1762-06-24.txt` (133 lines, 1,112 groups) and `glossed_no332_1762-07-26.txt` (42 lines, 347 groups),
+2,186 groups in all (`#clear` words left out). A second AI agent checked each reading after seeing the first (not
+blind); no person checked them. A maintainer's spot check of view 0160 (no. 308, lines L1-L7) agreed with the file,
+including the second reader's correction 168 -> 158 in L5. Not yet searched for codes 107, 209 or the Pusch-only groups.
 
 No. 127 located, 24 Nov 2026 (issue #894): 12 Dec 1756, ANOM COL C13A 39 ff. 190-191, images 0378-0380, headed
 "N.o 127. / Troisième", addressed "Monseigneur". Only its first line is read: `105 299 232 299 222 207 (49 above) 310

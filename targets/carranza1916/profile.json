@@ -1229,6 +1229,40 @@
     "from": "Ciudad Juárez",
     "to": "Mexico City"
    }
+  },
+  {
+   "id": "5785",
+   "read": "read in part",
+   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 82, fol. 45, UNM item 508",
+   "date": "1916-05-11",
+   "year": 1916,
+   "country": "Mexico",
+   "route": "Ignacio C. Enríquez (Chihuahua) -> Álvaro Obregón (Ciudad Juárez)",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "length": {
+    "tokens": 40,
+    "distinct": 27,
+    "unit": "code groups",
+    "measured": true,
+    "file": "telegrams/5785/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/508/download#page=45",
+    "notes": "akmathes's transcription (PR #1893, made with AI tools), split here into the two runs between the clear words; sign 13 is 42 in his selected pass and 12 in a separate pass (witnesses.md). No person has compared it with the scan; not reopened in the integration of 17 Dec 2026."
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No parallel plaintext identified."
+   },
+   "places": {
+    "from": "Chihuahua",
+    "to": "Ciudad Juárez"
+   }
   }
  ],
  "system": {
@@ -1281,7 +1315,7 @@
   ],
   "sessions": 2,
   "first_date": "2026-12-11",
-  "last_date": "2026-12-15"
+  "last_date": "2026-12-17"
  },
  "solution": [
   {
@@ -1384,7 +1418,10 @@
    "what": "Merged the carranza1916-fapecft staging folder into this target; replayed every run, read the 34 added telegrams as Spanish sentences with their translations, and recounted: 1670 of 1841 cipher words over 36 telegrams.",
    "result": "worked"
   },
-  {"date": "2026-12-15", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 9475 tokens, 98 types, es-modern order 4: reading -2.186 per letter; random keys -7.929 (z 15.9); key annealed onto shuffled ciphertext best -4.534 (mean -4.55, z 144.5); annealer on the real text -3.069. Verdict: pass.", "result": "worked"}
+  {"date": "2026-12-17", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 9515 tokens, 98 types, es-modern order 4: reading -2.186 per letter; random keys -7.929 (z 15.9); key annealed onto shuffled ciphertext best -4.534 (mean -4.55, z 144.5); annealer on the real text -3.069. Verdict: pass.", "result": "worked"},
+  {"date": "2026-12-10", "kind": "crib", "technique": ["plaintext matching"], "what": "akmathes (PR #1893): 57 sign values of his own fitted on aligned spans of 5650 and transferred to 5785: 35 of 40 signs covered, -5.580 log10/5-gram over 12 windows, 3 of 1,000 shuffles as high (weak); plant 40/40. 55 of the 57 values equal BZBK.", "result": "partial"},
+  {"date": "2026-12-17", "kind": "reading", "what": "5785 integrated from PR #1893 (head 93691b94c) into telegrams/5785: transcription, reading and translation by akmathes read with BZBK unchanged (it gives his literal at 38 of 40 signs and z for both 94); his 'ir [a] tr[a]tar' written 'ir [a tratar]' (whole-word brackets): 6 of 9 cipher words exact.", "result": "partial"},
+  {"date": "2026-12-17", "kind": "verification", "what": "Reading review of 5785 by an AI agent for the maintainers: read as Spanish with its clear frame and graded B; replay_added.py and docs/_replay.py --check pass; scan not opened.", "result": "worked"}
  ],
  "outcome": {
   "class": "read in part",
@@ -1396,14 +1433,22 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.9071,
+  "fraction_read": 0.9059,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "1670 of 1841 cipher words over 36 telegrams: 179/194 in 5527 and 5653 (docs/_replay.py word count) and 1491/1647 in the 34 telegrams merged on 15 Dec 2026 (word audits, replay.py; a bracketed word is a hole). Losses of unknown extent are listed in NOTES.md and not counted.",
+  "fraction_read_source": "1676 of 1850 cipher words over 37 telegrams: 179/194 in 5527 and 5653 (docs/_replay.py word count), 1491/1647 in the 34 telegrams merged on 15 Dec 2026 and 6/9 in 5785 (merged 17 Dec 2026 from PR #1893) (word audits, replay.py; a bracketed word is a hole). Losses of unknown extent are listed in NOTES.md and not counted.",
   "verification": ["matched control", "statistical test"],
-  "validation": {"date": "2026-12-15", "model": "es-modern", "file": "validation.tsv", "tokens": 9475, "types": 98, "tokens_per_type": 96.68, "score": -2.186, "nulls": {"random keys": {"n": 200, "mean": -7.929, "sd": 0.362, "max": -7.043, "z": 15.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.55, "sd": 0.016, "max": -4.534, "z": 144.5, "p": 0.1429}}, "power": -3.069, "verdict": "pass", "notes": "claimed per-occurrence score -2.252; polyphony 0.0; 36 unread tokens left out; annealer on the real text from random keys reached -3.069"},
+  "validation": {"date": "2026-12-17", "model": "es-modern", "file": "validation.tsv", "tokens": 9515, "types": 98, "tokens_per_type": 97.09, "score": -2.186, "nulls": {"random keys": {"n": 200, "mean": -7.929, "sd": 0.362, "max": -7.043, "z": 15.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.55, "sd": 0.016, "max": -4.534, "z": 144.5, "p": 0.1429}}, "power": -3.069, "verdict": "pass", "notes": "claimed per-occurrence score -2.259; polyphony 0.0; 36 unread tokens left out; annealer on the real text from random keys reached -3.069"},
   "provenance": "contributed",
   "credits": [
+  {
+   "who": "akmathes",
+   "role": "transcription",
+   "date": "2026-12-12",
+   "note": "Allen Matheson transcribed, decoded, read and translated 5785 (with AI tools) and checked the table independently with 57 values fitted on 5650 (55 equal BZBK).",
+   "covers": "5785",
+   "source": "https://github.com/dbourdeau/cyphersolver/pull/1893"
+  },
    {
     "who": "impossiblebearclaw",
     "role": "solution",
@@ -2282,6 +2327,30 @@
     "holes": 0,
     "read_share": 1.0,
     "note": "3 of 3 cipher words read; counted by replay.py from the word audit."
+   },
+   {
+    "doc": "5785",
+    "label": "5785 · Ignacio C. Enríquez → Álvaro Obregón · 1916-05-11",
+    "state": "read in part",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1893 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-17",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read with its clear frame as Spanish: 'deseo me permita honor acompañarle a México, donde necesito ir a tratar asuntos'; the holes are the garbled acolpanzrln (acompañarle) and trztar (tratar) with a supplied 'a'; raw literal normalised. Scan not opened by the reviewer."
+    },
+    "language": "es",
+    "transcription": "telegrams/5785/transcription.txt",
+    "decryption": "telegrams/5785/decryption.tsv",
+    "reading": "telegrams/5785/reading.md",
+    "translation": "telegrams/5785/translation.md",
+    "cipher_markup": "⟦⟧",
+    "summary": "Enríquez, interim governor of Chihuahua, acknowledges Obregón's message of the day before and asks to be told when Obregón passes through on his way south, wishing the honour of accompanying him to Mexico City to discuss matters of great importance.",
+    "cipher_words": 9,
+    "holes": 3,
+    "read_share": 0.6667,
+    "note": "6 of 9 cipher words read; 3 holes ([acompañarle], [a tratar]) listed in NOTES.md. Counted by replay_added.py from the word audit. Transcription, reading and translation by akmathes (PR #1893)."
    }
   ],
   "gaps": [
@@ -2569,6 +2638,11 @@
     "item": "5970: 1 loss of paper or text marked [gap] in the transcription (extent unknown, not counted)",
     "blocker": "illegible",
     "detail": "the paper is torn or the line is cut on the only copy, so the number of lost words cannot be measured"
+   },
+   {
+    "item": "5785: acolpanzrln (acompañarle), trztar with a supplied a (a tratar)",
+    "blocker": "needs-physical-access",
+    "detail": "slip with no parallel: the signs are legible as transcribed and the table gives other letters; no second copy of the telegram is among the scans"
    }
   ],
   "key_file": "key.tsv",
@@ -2582,10 +2656,10 @@
    },
    {
     "label": "34 further telegrams, 28 April to 10 May 1916",
-    "records": "5526, 5658, 5659, 5753, 5777, 5894, 5895, 5896, 5525, 5528, 5646, 5647, 5648, 5649, 5650, 5654, 5655, 5656, 5657, 5660, 5662, 5664, 5751, 5752, 5764, 5769, 5780, 5781, 5892, 5897, 5898, 5970, unm507f33, unm507f80",
+    "records": "5526, 5658, 5659, 5753, 5777, 5894, 5895, 5896, 5525, 5528, 5646, 5647, 5648, 5649, 5650, 5654, 5655, 5656, 5657, 5660, 5662, 5664, 5751, 5752, 5764, 5769, 5780, 5781, 5892, 5897, 5898, 5970, unm507f33, unm507f80, 5785",
     "method": "read with known key",
     "extent": "partial",
-    "basis": "Craig Vander Galien applied impossiblebearclaw's table unchanged to these telegrams (PRs #1861 and #1883)."
+    "basis": "Craig Vander Galien applied impossiblebearclaw's table unchanged to these telegrams (PRs #1861 and #1883); 5785 (akmathes, PR #1893) is read with it unchanged as well."
    }
   ]
  }

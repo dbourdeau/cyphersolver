@@ -1,0 +1,358 @@
+{
+ "schema_version": 1,
+ "target": "alvarado1916",
+ "title": "Salvador Alvarado and Álvaro Obregón, May 1916: three telegrams in the Marte key (catalogue 5652, 5661, 5761)",
+ "documents": [
+  {
+   "id": "5652",
+   "read": "read in part",
+   "shelfmark": "FAPECFT, Fondo Álvaro Obregón, inv. 75, f. 3",
+   "date": "1916-05-05",
+   "year": 1916,
+   "country": "Mexico",
+   "route": "Salvador Alvarado → Álvaro Obregón",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Contemporary relay of the same report, 5783 (targets/castro1916), whose clear frame gives 'tengo conocimiento que ayer' before its cipher."
+   },
+   "length": {
+    "tokens": 97,
+    "distinct": 25,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_5652.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/501/download#page=3",
+    "notes": "Transcribed from the UNM facsimile with AI tools under akmathes's direction (PR #1893); the other passes are in witnesses/5652.md. No person has compared it with the scan; not reopened in the integration of 17 Dec 2026.",
+    "image_quality": "fair"
+   }
+  },
+  {
+   "id": "5661",
+   "read": "read in part",
+   "shelfmark": "FAPECFT, Fondo Álvaro Obregón, inv. 76, ff. 37–39",
+   "date": "1916-05-05",
+   "year": 1916,
+   "country": "Mexico",
+   "route": "Salvador Alvarado → Álvaro Obregón",
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No matching clear decipherment used."
+   },
+   "length": {
+    "tokens": 522,
+    "distinct": 29,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_5661.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/502/download#page=37",
+    "notes": "Transcribed from the UNM facsimile with AI tools under akmathes's direction (PR #1893); the other passes are in witnesses/5661.md. No person has compared it with the scan; not reopened in the integration of 17 Dec 2026.",
+    "image_quality": "fair"
+   }
+  },
+  {
+   "id": "5761",
+   "read": "read",
+   "shelfmark": "FAPECFT, Fondo Álvaro Obregón, inv. 79, f. 52",
+   "date": "1916-05-08",
+   "year": 1916,
+   "country": "Mexico",
+   "route": "Álvaro Obregón → Salvador Alvarado",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No matching clear decipherment used."
+   },
+   "length": {
+    "tokens": 117,
+    "distinct": 26,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_5761.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/505/download#page=52",
+    "notes": "Transcribed from the UNM facsimile with AI tools under akmathes's direction (PR #1893); the other passes are in witnesses/5761.md. No person has compared it with the scan; not reopened in the integration of 17 Dec 2026.",
+    "image_quality": "fair"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "Marte: two-digit figures, letter index (figure - 10 - offset) mod 27 over the Spanish alphabet with ñ, offsets from the keyword MARTE (12, 0, 18, 20, 4), restarting at M after clear text in 5761.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 29,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "not found",
+   "used": false,
+   "where": "No reading of this telegram in the GitHub submissions #1845, #1854, #1857, #1861, #1883 and #1902 (review of #1893, 11 Dec 2026). Fabela's Documentos históricos and Narváez (2019) not seen by the contributor or the reviewers."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context",
+   "crib"
+  ],
+  "attack": "crib",
+  "human_role": "Allen Matheson (akmathes) directed the work and filed issue #1885 and PR #1893; Claude and ChatGPT/Codex produced and checked it under his direction. No human image-to-text audit is recorded.",
+  "tools": [
+   "replay.py (PR #1893)",
+   "counts.py",
+   "docs/_replay.py",
+   "docs/_check_profile.py"
+  ],
+  "models": [
+   "Anthropic Claude",
+   "OpenAI ChatGPT/Codex"
+  ],
+  "first_date": "2026-12-10",
+  "last_date": "2026-12-17"
+ },
+ "solution": [
+  {
+   "date": "2026-12-10",
+   "kind": "transcription",
+   "what": "akmathes: transcribed the figures of 5652, 5661 and 5761 from the facsimiles with AI tools; second passes in witnesses/.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing"
+   ],
+   "what": "akmathes: ordinary homophonic substitution fit on the Marte figures; it scored worse than its shuffled fit and was discarded.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "hypothesis",
+   "technique": [
+    "repeat/pattern analysis"
+   ],
+   "what": "akmathes: period-five recurrence in the figures suggested a numeric keyword cipher.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "crib",
+   "technique": [
+    "crib testing"
+   ],
+   "what": "akmathes: the clear relay 5783 has 'tengo conocimiento que ayer' where 5652's cipher begins; TENGO against 15 14 14 36 29 gives offsets 12, 0, 18, 20, 4 = MARTE, the key named on 5761.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "control",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "akmathes: offsets held fixed on 5652 figures 6-97 (92/92, -6.300 log10/5-gram), 5661 f. 37 (183/183, -4.974) and 5761 (117/117, -5.031); 0 of 1,000 shuffles as high for each; planted passages recovered in full.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "what": "akmathes: readings and translations with every repair marked; 5661 ff. 38-39 read with candidate phase resets, the gaps counted as 25 estimated words.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "what": "Split from PR #1893 (head 93691b94c) into this folder, one key per folder: 5652, 5661, 5761. Files copied byte for byte (SHA256SUMS.txt); replay.py --check and docs/_replay.py --check reproduce every literal with every difference marked; counts.py recounts the readings.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "what": "Reading review of 5652, 5661, 5761 by an AI agent for the maintainers: each reading and translation read as sentences and graded B (coherent, raw literal normalised); scans not opened.",
+   "result": "worked"
+  },
+  {"date": "2026-12-17", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 735 tokens, 113 types, es-modern order 4: reading -2.713 per letter; random keys -7.581 (z 14.7); key annealed onto shuffled ciphertext best -3.827 (mean -3.854, z 39.3); annealer on the real text -3.14. Verdict: pass.", "result": "worked"},
+  {
+   "date": "2026-12-17",
+   "kind": "solver",
+   "technique": [
+    "beam/DP decoding",
+    "language-model scoring"
+   ],
+   "what": "Escalation before a write-up (round 12): a group-by-group search of the Marte keyword phase on 5661 (phase_search.py; beam 3,000, es-modern order-5 letter model without spaces, penalty 10 or 25 per phase change; output phase_search_5661.txt). It finds phase changes inside rows, which the row-start resets of replay.py cannot express, and gives sense where the reading has gaps: f. 38 rows 9-11 'y los cuales han [s]ido [r]ecogidos y trasladados por fuerzas refer[i]das al otro lado'; f. 39 'por reciente organizacion gru[p]o villista o f[e]licista en ...' and '... situacion dificil en la frontera'. Not adopted: the search selects on the text, so each change must be checked against the figures on the scan, and the reading is akmathes's. Still without sense: f. 38 rows 2-3 after guatemalte[c]o, row 12, and part of f. 39 row 3. Also found: the catalogue entries name an El Colegio de Mexico copy of item 502 (pp. 37-39) and a second Obregon draft in Clave Marte on f. 4 (vetting of 5761), neither opened or tried. Target left in progress: workable gaps, 65% read.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {"validation": {"date": "2026-12-17", "model": "es-modern", "file": "validation.tsv", "tokens": 735, "types": 113, "tokens_per_type": 6.5, "score": -2.713, "nulls": {"random keys": {"n": 200, "mean": -7.581, "sd": 0.331, "max": -6.763, "z": 14.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.854, "sd": 0.029, "max": -3.827, "z": 39.3, "p": 0.1429}}, "power": -3.14, "verdict": "pass", "notes": "claimed per-occurrence score -2.713; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -3.14"}, 
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "akmathes aligned the crib 'tengo', from the clear frame of the separate relay 5783 of the same report, with the first five figures of 5652, which gives the keyword MARTE; the offsets then read 5661 and 5761.",
+  "key_evidence": "The keyword is the key's name on 5761 (Clave Marte); the fixed offsets read 5652's remaining figures, 5661 f. 37 and 5761, none of which played a part in recovering them, far above shuffled controls (controls.json).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": ["key confirms", "matched control", "statistical test"],
+  "fraction_read": 0.6515,
+  "fraction_read_method": "estimated",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading_<id>.md cipher spans, counts.py: 10/17, 59/96 and 17/19, 86 of 132; 25 of the 96 words of 5661 are akmathes's estimate for its unread stretches, all holes.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "akmathes",
+    "role": "solution",
+    "date": "2026-12-11",
+    "note": "Recovered the Marte key from the crib in the clear parallel 5783, transcribed, decoded, read and translated the three telegrams (with AI tools).",
+    "covers": "5652, 5661, 5761",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1893"
+   }
+  ],
+  "key_file": "keys/marte.json",
+  "texts": [
+   {
+    "doc": "5652",
+    "label": "5652 · Salvador Alvarado → Álvaro Obregón · 1916-05-05 (Juárez receipt and routing)",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "transcription_5652.txt",
+    "decryption": "decryption_5652.txt",
+    "reading": "reading_5652.md",
+    "translation": "translation_5652.md",
+    "cipher_markup": "⟦⟧",
+    "summary": "Relays a reported sighting of Félix Díaz at Ayutla and the reported dispatch of the Tapachula commander to Suchiate.",
+    "note": "Seven marked repairs are counted as holes. The clear introduction and closing are outside the count. The penultimate group is disputed in the second pass. Counted by counts.py.",
+    "cipher_words": 17,
+    "holes": 7,
+    "read_share": 0.5882,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1893 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-17",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read as Spanish sentences: 'tengo conocimiento que ayer llegó Félix Díaz a Ayutla, Guatemala. Comandante militar Tapachula ya salió para Suchiate'; the seven holes are single letters (plus Guatemala), each supported by the parallel relay 5783. Raw unspaced literal normalised in the reading. Scan not opened by the reviewer."
+    }
+   },
+   {
+    "doc": "5661",
+    "label": "5661 · Salvador Alvarado → Álvaro Obregón · 1916-05-05",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "transcription_5661.txt",
+    "decryption": "decryption_5661.txt",
+    "reading": "reading_5661.md",
+    "translation": "translation_5661.md",
+    "cipher_markup": "⟦⟧",
+    "summary": "Relays reports of a threatened attack on Tapachula and violence along the Suchiate.",
+    "note": "The name reads CIRLOS PINEIBO mechanically. Pinero in 5651 is a different witness and does not settle the name here. Large gaps have unknown word extent. The phase choices on ff. 38–39 are editorial hypotheses. Cipher-word denominator is estimated as described in NOTES.md. Counted by counts.py.",
+    "cipher_words": 96,
+    "holes": 37,
+    "read_share": 0.6146,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1893 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-17",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read as Spanish sentences: the first sentence (Estrada Cabrera, the agent Carlos Pine..., the planned attack on Tapachula) and the second (hostile stance along the Suchiate, civilians killed near the river) are coherent with scattered repairs; the closing stretch on f. 39 is fragmentary and its gaps are counted as estimated holes. Raw unspaced literal normalised in the reading. Scan not opened by the reviewer."
+    }
+   },
+   {
+    "doc": "5761",
+    "label": "5761 · Álvaro Obregón → Salvador Alvarado · 1916-05-08",
+    "state": "read",
+    "language": "es",
+    "transcription": "transcription_5761.txt",
+    "decryption": "decryption_5761.txt",
+    "reading": "reading_5761.md",
+    "translation": "translation_5761.md",
+    "cipher_markup": "⟦⟧",
+    "summary": "Orders intensified surveillance along the Guatemalan border pending a decision on reinforcing Chiapas.",
+    "note": "Under the short-text floor, 17 of 19 cipher words read directly. The holes are [a]contecimientos and fo[r]ma. The displaced 1-8 is interpreted as 18 before replay. Counted by counts.py.",
+    "floor_used": true,
+    "cipher_words": 19,
+    "holes": 2,
+    "read_share": 0.8947,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1893 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-17",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read as Spanish sentences together with the clear frame; two single-letter repairs ([a]contecimientos, fo[r]ma). Raw unspaced literal normalised in the reading. Scan not opened by the reviewer."
+    }
+   }
+  ],
+  "gaps": [
+   {
+    "item": "5652: seven repaired words",
+    "blocker": "needs-physical-access",
+    "detail": "slip with no parallel in this copy; 5783 confirms the words, not the figures"
+   },
+   {
+    "item": "5652: penultimate group 15",
+    "blocker": "illegible",
+    "detail": "uncertain second figure"
+   },
+   {
+    "item": "5661: the surname Pine[...]",
+    "blocker": "needs-physical-access",
+    "detail": "decoded pineibo; no parallel settles it"
+   },
+   {
+    "item": "5661: ff. 38-39 stretches that do not decode to sense (25 estimated words) and 12 repaired words",
+    "blocker": "workable",
+    "detail": "a group-by-group phase search (17 Dec 2026, phase_search.py) gives sense in most of them; reading, replay and counts to be redone from it, and the El Colegio de Mexico copy compared"
+   },
+   {
+    "item": "5661: unread ?? on f. 38",
+    "blocker": "illegible"
+   },
+   {
+    "item": "5761: [a]contecimientos and fo[r]ma",
+    "blocker": "needs-physical-access",
+    "detail": "slip with no parallel"
+   }
+  ]
+ }
+}

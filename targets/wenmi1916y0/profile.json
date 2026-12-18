@@ -390,15 +390,16 @@
   },
   {"date": "2026-11-18", "kind": "verification", "what": "Read share recounted with sure codes only (README rule of PR #728) from the status column of decryption.txt: 430 of 456 codes (0.943); 4 of 10 telegrams under 95%; class read -> read in part.", "result": "partial"},
   {"date": "2026-11-19", "kind": "verification", "what": "Floor for short texts (README, 19 Nov 2026: under 40 codes, at most 2 holes) applied to the 18 Nov counts: 0449 (33/35), 0494a (37/39) read; class stays read in part.", "result": "partial"},
-  {"date": "2026-12-14", "kind": "verification", "what": "Issue #2185 (Jason Yao, 14 Dec 2026): three status-only proposals (0467 #24, 0498 #1, #102); old values matched; not applied, crop for the first not seen here. Count unchanged: 430 of 456.", "result": "partial"}
+  {"date": "2026-12-14", "kind": "verification", "what": "Issue #2185 (Jason Yao, 14 Dec 2026): three status-only proposals (0467 #24, 0498 #1, #102); old values matched; not applied, crop for the first not seen here. Count unchanged: 430 of 456.", "result": "partial"},
+  {"date": "2026-12-16", "kind": "verification", "what": "Issue #2532 (Brice Dudout, bdudout): blind shape sheet, reader not independent. 0467 #24 悦 agrees with Jason Yao's status-only row (issue #2185): confirmed. 0494a #3, #6 letters confirmed but the characters are not used by the translation: kept as holes. 0449 #26, #28 not confirmed. Review of 17 Dec 2026: 431 of 456 (0.945).", "result": "partial"}
  ],
  "outcome": {"validation": {"date": "2026-10-27", "verdict": "not applicable", "notes": "Chinese plaintext through the telegraph code: the letter n-gram test cannot run on Chinese characters; the readings were checked by sense"}, 
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "fraction_read": 0.943,
+  "fraction_read": 0.945,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Sure codes only (18 Nov 2026): 430 of 456 codes marked ok (or confirmed) in decryption.txt; doubtful and illegible codes are holes; 4 of 10 telegrams under 95%. Before: probable (doubtful) codes counted as read. Floor for short texts (README, 19 Nov 2026): 0449 (33/35), 0494a (37/39) now read; 0467 (44/47), 0498 (102/117) stay under the bar, so the class stays read in part.",
+  "fraction_read_source": "Sure codes only, recounted 16 Dec 2026 (issue #2532): 431 of 456 (0467 #24 confirmed by a second reader); 18 Nov 2026: 430 of 456 codes marked ok (or confirmed) in decryption.txt; doubtful and illegible codes are holes; 4 of 10 telegrams under 95%. Before: probable (doubtful) codes counted as read. Floor for short texts (README, 19 Nov 2026): 0449 (33/35), 0494a (37/39) now read; 0467 (44/47), 0498 (102/117) stay under the bar, so the class stays read in part.",
   "first_break": true,
   "verification": [
    "historical consistency"

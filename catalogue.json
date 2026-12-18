@@ -14797,7 +14797,7 @@
    "shelfmark": "BayHStA, Gesandtschaft Wien 1703",
    "folio_note": "60 images online via the Bayerisches Hauptstaatsarchiv METS (fdd8df97-33ea-4dfe-9324-d5bbad3a2f04); cipher sheets from image 7 to about 59, covering notes in French",
    "cls": "C",
-   "status": "Finding aid as quoted; how the Bavarian legation got them is not stated. Digitised: images in the Archivportal-D/DDB viewer.",
+   "status": "Finding aid as quoted; how the Bavarian legation got them is not stated. Digitised: images in the Archivportal-D/DDB viewer. Narrowed 17 Dec 2026: the telegrams in Code 2 (the tail of T19, 29 Apr 1861, and T20–T31, 1 Apr – 16 Aug 1862, images 42–59) were read in part, 246 of 317 cipher words, with a shifted 27 × 10 syllabary recovered from the ciphertext alone (Craig Vander Galien, PR #2326; write-up sicilies1862). The telegrams in the file's other systems (Codes 1 and 3) are untouched and stay open here.",
    "why": "Bourbon exile diplomacy after the fall of Gaeta; the cipher belongs to the Two Sicilies court, the file is the Bavarian legation's.",
    "importance": 3,
    "solvability": 3,
@@ -26170,7 +26170,13 @@
     "duplicates": "known.py 'Francia 32','Sega' (2 Nov 2026): only the CATALOGUE.md note (catalogue 297) and the lead; no target in repo.",
     "verdict": "open"
    },
-   "repository": "aav"
+   "repository": "aav",
+   "reserved": {
+    "by": "benhammersley",
+    "since": "2026-12-17",
+    "until": "2026-12-31",
+    "kind": "claim"
+   }
   },
   {
    "id": 897,
@@ -43386,15 +43392,15 @@
    "year": 1890,
    "date": "Nov 1885 - Jul 1909",
    "title": "Porfirio Díaz (and his secretary Rafael Chousal) → Gen. Bernardo Reyes: about 45 cipher telegrams the catalogue marks \"sin traducción\"",
-   "correspondents": "President Porfirio Díaz; Rafael Chousal; Ignacio M. Escudero; Felipe Berriozábal; Blas Escontría; J. Y. Limantour → Gen. Bernardo Reyes (Monterrey)",
+   "correspondents": "President Porfirio Díaz; Rafael Chousal; Ignacio M. Escudero; J. Y. Limantour → Gen. Bernardo Reyes (Monterrey)",
    "place": "Mexico City (one from Cuernavaca, one from San Luis Potosí)",
    "language": "Spanish",
    "region": "Americas",
    "period": "1801-1900",
-   "shelfmark": "CEHM-Carso, Fondo DLI (Archivo del General Bernardo Reyes), e.g. DLI.2.397.1 (26 Nov 1885), DLI.4.771.1 (17 Jul 1886), DLI.5.907.1-5.950.1 (eight, Oct 1886), DLI.10.1881.1, 10.1904.1, 10.1945.1 (1889), DLI.11.2057.1, DLI.12.2279.1-2399.1 (six, Jun-Jul 1890), DLI.13.2446.1-2466.1 (1890), DLI.14.2648.1 (1891), DLI.15.2807.1, 15.2821.1 (1891), DLI.19.3627.1 (1893), DLI.24.4649.1 (1895), DLI.25.4925.1 (Berriozábal 1896), DLI.26.5126.1 (1897), DLI.27.5326.1, 28.5406.1, 28.5445.1 (1898), DLI.29.5621.1 (1899), DLI.31.6043.1-6066.1 (Escudero 1891-92), DLI.34.6603.1 (1901), DLI.34.6727.1 (Escontría 1902), DLI.35.6948.1, 35.6966.1 (1904), DLI.39.7706.1, 39.7720.1 (Jul 1909)",
+   "shelfmark": "CEHM-Carso, Fondo DLI (Archivo del General Bernardo Reyes), e.g. DLI.2.397.1 (26 Nov 1885), DLI.4.771.1 (17 Jul 1886), DLI.5.907.1-5.950.1 (eight, Oct 1886), DLI.10.1881.1, 10.1904.1, 10.1945.1 (1889), DLI.11.2057.1, DLI.12.2279.1-2399.1 (six, Jun-Jul 1890), DLI.13.2446.1-2466.1 (1890), DLI.14.2648.1 (1891), DLI.15.2807.1, 15.2821.1 (1891), DLI.19.3627.1 (1893), DLI.24.4649.1 (1895), DLI.26.5126.1 (1897), DLI.27.5326.1, 28.5445.1 (1898), DLI.29.5621.1 (1899), DLI.31.6043.1-6066.1 (Escudero 1891-92), DLI.35.6948.1, 35.6966.1 (1904), DLI.39.7706.1, 39.7720.1 (Jul 1909)",
    "folio_note": "One telegram each; the catalogue lists 52 untranslated cipher records in fondo DLI (list in cehm_sintraduccion.json), about 2,100 records typed \"telegrama cifrado\" in all, most with summaries",
    "cls": "A",
-   "status": "Nine telegrams of 1886 (DLI.4.771.1, DLI.5.907.1-950.1) worked in targets/diaz1886 (15 Dec 2026): a partial key rebuilt from related telegrams; 950 read, 907 in part, the other seven only in fragments. The rest of the run (about 45 telegrams, 1885-1909) untouched by this table; DLI.2.397.1 (1885) has Houtrouw's pilot only. CEHM records them 'Sin traducción'.",
+   "status": "Nine telegrams of 1886 (DLI.4.771.1, DLI.5.907.1-950.1) worked in targets/diaz1886 (15 Dec 2026): a partial key rebuilt from related telegrams; 950 read, 907 in part, the other seven only in fragments. 17 Dec 2026 (PR #2588, Feng-Yi (Hamilton) Wang, agp1p7): 25 telegrams of 1889-1909 (DLI.10.1881.1 to DLI.39.7720.1) decoded with the same table, 1,234 of 1,495 groups, 1,321 with 61 proposed values; draft readings, strict count 676 of 904 cipher words (a word resting on a proposed value is a hole), no reading review yet, so none is counted as read (targets/diaz1886/agp1p7_extension_1889_1909/). Four telegrams of the run in other tables (DLI.25.4925.1, 28.5406.1, 34.6603.1, 34.6727.1) moved to a separate lead under the one-key rule (research/issue_leads_2026-12-17_diaz1886_altkeys/). The rest of the run (Escudero 1891-92, 1897-1899 and others) untouched; DLI.2.397.1 (1885) has Houtrouw's pilot only. CEHM records them 'Sin traducción'.",
    "why": "Díaz's direct orders to his northern proconsul across 25 years (Coahuila 1885-86, the Garza revolt 1891-92, the Reyes crisis of July 1909); the untranslated ones are exactly those whose content is unknown.",
    "importance": 3,
    "solvability": 4,
@@ -43740,19 +43746,19 @@
    "language": "Spanish",
    "region": "Americas",
    "period": "1901-1950",
-   "shelfmark": "CEHM-Carso, Fondo DLXXIII (Manuscritos del General Guillermo Rubio Navarrete), DLXXIII.1.29.11-30, 1.29.12-30, 1.30.15-49 (clave núm. 10, Lampazos 10 Jul 1913), 1.30.17-49 (transcribes in cipher an order of President Huerta, 19 Jul 1913), 1.31.29-30, 1.32.3-41, 1.32.5-41, 1.32.6-41, 1.32.21-41, 2.41.1-41, 2.41.17-41, 2.41.18-41, 2.41.19-41, 2.41.22-41, 2.41.23-41; 2.41.39-41 (Jan 1918)",
+   "shelfmark": "CEHM-Carso, Fondo DLXXIII (Manuscritos del General Guillermo Rubio Navarrete), DLXXIII.1.29.11-30, 1.29.12-30, 1.30.15-49 (clave núm. 10, Lampazos 10 Jul 1913), 1.30.17-49 (transcribes in cipher an order of President Huerta, 19 Jul 1913), 1.31.29-30, 1.32.3-41, 1.32.5-41, 1.32.6-41, 1.32.21-41, 2.41.17-41, 2.41.18-41, 2.41.22-41, 2.41.23-41; 2.41.39-41 (Jan 1918)",
    "folio_note": "About 20 telegrams and letters recorded only as \"EN CLAVE\" (some incomplete); the same legajos hold the keys: DLXXIII.1.28.8-23 (alphabet and syllables), 1.28.14-23 (\"Clave núm. 109, Secretaría de Guerra y Marina\", military vocabulary), 1.29.15-30 (alphabets, syllables and numbers, Zacatecas)",
    "cls": "A",
-   "status": "CEHM: \"EN CLAVE\", no translation; a few siblings carry summaries (1.29.9-30, 2.41.18-41: railway repaired to Gutiérrez north of Fresnillo). Key sheets of the Secretaría de Guerra filed with them. Narrowed 30 Oct 2026: three telegrams in Clave núm. 109 (1.30.16-49, 2.41.9-41, 2.41.13-41) were read by Brice Dudout (write-up rubio1913); the other pieces use other tables and are unread. Narrowed 14 Dec 2026: the two Clave Atoyac telegrams of 22 Jan 1918 (2.41.40-41 and 2.41.41-41) were read with a key recovered from the ciphertext alone (write-up atoyac1918). Narrowed 17 Dec 2026: the two telegrams in a four-row two-figure table (1.30.5-49, José Posada; 1.30.27-49, Rubio to the President, 8 Aug 1913) were read with keys recovered from the ciphertext alone (write-up rubionavarrete1913).",
+   "status": "CEHM: \"EN CLAVE\", no translation; a few siblings carry summaries (1.29.9-30, 2.41.18-41: railway repaired to Gutiérrez north of Fresnillo). Key sheets of the Secretaría de Guerra filed with them. Narrowed 30 Oct 2026: three telegrams in Clave núm. 109 (1.30.16-49, 2.41.9-41, 2.41.13-41) were read by Brice Dudout (write-up rubio1913); the other pieces use other tables and are unread. Narrowed 14 Dec 2026: the two Clave Atoyac telegrams of 22 Jan 1918 (2.41.40-41 and 2.41.41-41) were read with a key recovered from the ciphertext alone (write-up atoyac1918). Narrowed 17 Dec 2026: the two telegrams in a four-row two-figure table (1.30.5-49, José Posada; 1.30.27-49, Rubio to the President, 8 Aug 1913) were read with keys recovered from the ciphertext alone (write-up rubionavarrete1913). Narrowed 17 Dec 2026: the two telegrams of 28 Apr 1914 carrying one report from the Veracruz front (2.41.1-41 in Clave nº 99, 2.41.19-41 in a presidential table) were read in part, 42 of 51 cipher words, each table recovered from the other telegram's clear words (Hamilton, agp1p7, PR #2592; write-up veracruz1914).",
    "why": "Federal army operations against Pablo González and Carranza in the Northeast (Lampazos, Candela, Cañón de Sabinas, Nov 1913) and the defence of Zacatecas before June 1914; Huerta-side cipher is rarely seen.",
    "importance": 3,
    "solvability": 5,
    "difficulty": 1,
    "score_note": "Scored from the CEHM online catalogue record during the Oct 2026 Mexico sweep (research/latam_mexico/); not viewed",
    "outcome": "attempted, open",
-   "known": "targets/rubio1913 (written up, docs/rubio1913.html; class read, 67 of 67 cipher words, Brice Dudout): three telegrams in Clave núm. 109 (DLXXIII.1.30.16-49, 2.41.9-41, 2.41.13-41), read with the printed key sheet 1.28.14-23 and validated on the contemporary pair 2.41.18-41 / 1.29.9-30. targets/atoyac1918 (written up, docs/atoyac1918.html; class read, 45 of 46 cipher words, Craig Vander Galien): the two Clave Atoyac telegrams of 22 Jan 1918 (2.41.40-41, 2.41.41-41), key recovered from the ciphertext alone. targets/rubionavarrete1913 (written up, docs/rubionavarrete1913.html; class read, 25 of 29 cipher words, William L. L. Williams V): José Posada (1.30.5-49) and Rubio to the President, 8 Aug 1913 (1.30.27-49), a table of four rows of 26 two-figure groups with a key per telegram, keys recovered from the ciphertext alone.",
-   "open": "The other 'en clave' pieces, which use other tables (rubio1913 NOTES: these tables are not in the file): an alphabetical numerical syllabary 1-255 for the traffic with Téllez and the División del Bravo (the draft 1.30.17-49 carries a pencil interlinear decipherment), a presidential code (1.31.29-30, 2.41.17-41, 2.41.19-41) and a 'Clave nº 99' (2.41.1-41). The rest of the listed pieces (1.29.11-30, 1.29.12-30, 1.30.15-49, 1.32.3-41, 1.32.5-41, 1.32.6-41, 1.32.21-41, 2.41.22-41, 2.41.23-41, 2.41.39-41) not attempted here.",
-   "as_of": "2026-11-27",
+   "known": "targets/rubio1913 (written up, docs/rubio1913.html; class read, 67 of 67 cipher words, Brice Dudout): three telegrams in Clave núm. 109 (DLXXIII.1.30.16-49, 2.41.9-41, 2.41.13-41), read with the printed key sheet 1.28.14-23 and validated on the contemporary pair 2.41.18-41 / 1.29.9-30. targets/atoyac1918 (written up, docs/atoyac1918.html; class read, 45 of 46 cipher words, Craig Vander Galien): the two Clave Atoyac telegrams of 22 Jan 1918 (2.41.40-41, 2.41.41-41), key recovered from the ciphertext alone. targets/rubionavarrete1913 (written up, docs/rubionavarrete1913.html; class read, 25 of 29 cipher words, William L. L. Williams V): José Posada (1.30.5-49) and Rubio to the President, 8 Aug 1913 (1.30.27-49), a table of four rows of 26 two-figure groups with a key per telegram, keys recovered from the ciphertext alone. targets/veracruz1914 (written up, docs/veracruz1914.html; class read in part, 42 of 51 cipher words, Hamilton (agp1p7)): DLXXIII.2.41.1-41 (Clave nº 99) and 2.41.19-41 (presidential table), 28 Apr 1914, one report in two tables, each key recovered from the other telegram's clear words. The presidential table does not read 2.41.17-41 (23 of 101 groups valued, no Spanish).",
+   "open": "The other 'en clave' pieces, which use other tables (rubio1913 NOTES: these tables are not in the file): an alphabetical numerical syllabary 1-255 for the traffic with Téllez and the División del Bravo (the draft 1.30.17-49 carries a pencil interlinear decipherment), and a presidential code (1.31.29-30, 2.41.17-41; 2.41.17-41 is not in the table of 2.41.19-41, read with 2.41.1-41 in veracruz1914). The rest of the listed pieces (1.29.11-30, 1.29.12-30, 1.30.15-49, 1.32.3-41, 1.32.5-41, 1.32.6-41, 1.32.21-41, 2.41.22-41, 2.41.23-41, 2.41.39-41) not attempted here.",
+   "as_of": "2026-12-17",
    "verify": "View the key sheets (1.28.8-23, 1.28.14-23, 1.29.15-30) and one telegram (1.30.17-49) at CEHM.",
    "links": [
     {
@@ -72374,10 +72380,10 @@
   {
    "id": 2395,
    "counted": true,
-   "year": 1521,
-   "date": "Florence, May 1520 or 1521 (733; year not re-read)",
-   "title": "Cardinal Giulio de' Medici (the future Clement VII) to Galeotto de' Medici in Rome, May 1520/21: doc. 733, a letter wholly in a sign cipher, bare (doc. 734, in a different cipher, is read in part and written up)",
-   "correspondents": "Card. Giulio de' Medici, vice-chancellor (large autograph signature \"V. Jul. vicecancell.\"; the same as on doc. 735, Rome 19 July 1523) -> Galeotto de' Medici, Rome",
+   "year": 1522,
+   "date": "Florence, 14 May 1522 (Florentiae xiiij Maii M.D.xxij; date review PR #1577)",
+   "title": "Cardinal Giulio de' Medici (the future Clement VII) to an unnamed correspondent, Florence, 14 May 1522: doc. 733, a letter largely in a sign syllabary, read in part (doc. 734, to Galeotto de' Medici, 15 May 1522, in a different cipher, is targets/medici1521)",
+   "correspondents": "Card. Giulio de' Medici, vice-chancellor (autograph \"V. Jul. vicecancell.\") -> a correspondent the address and the MAP inventory do not name (costì, probably Rome)",
    "place": "Florence",
    "language": "Italian (two sign ciphers)",
    "region": "Italy",
@@ -72421,9 +72427,9 @@
    "score_note": "Scored from the images viewed during the second MAP paging pass, 6 Nov 2026 (research/sweep_2026-11_asf_map_paging_2/)",
    "access_note": "scans public on the ASF MAP site, no login, curl works: /map/ricerca/ricerca-su-filza/?f=<filza>&d=<doc> and IIIF /iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100137/A000NNNN.ptif (about 1272 px max); image id = 132517 + position - 1 for filza CXXXVII",
    "seen": "image",
-   "as_of": "2026-12-13",
-   "open": "Doc. 733 (c. 741r-v): about 43 lines in a different sign cipher, no reading on record.",
-   "known": "Doc. 734 (c. 742r) is now in the repository as targets/medici1521 with a reading: key recovered from the ciphertext alone by Willy Nilsson's research agents (issue #1159, PR #1234, contributed), checked against Brice Dudout's independent transcription (250 of 259 active positions agree), read in part (the Italian text builds sentences about Nicolò Martelli and intercepted letters; one conjectural letter, one unresolved final sign and four struck signs open), written up 4 Dec 2026. Doc. 733 is a different cipher and is not covered by that key. Finding aid research/galeotto_1522 (PR #2099, inventory check only) lists early-1522 dispatch and decipherment pairs from the Otto di Pratica inventory, including 29 March and 1-3 April 1522 pairs to compare with 733; a shared key is untested.",
+   "as_of": "2026-12-17",
+   "open": "Section K across the page turn (17 units) does not construe; 11 tentative and 6 open units (the party signs X and Y among them); losses at the right edge; the recipient; no frozen held-out test (targets/medici733/NOTES.md, Remaining gaps).",
+   "known": "Doc. 733 read in part, open avenues (17 Dec 2026, targets/medici733): key recovered from ciphertext-only by prinz-ai (prinz and GPT-6.3 Astra, issue #2600) on minimumnz's 1,104-position transcription (PRs #1688, #1809, #1827): a syllabary of consonant bases with vowel marks, 162 forms; 351 of 368 word units strong or probable; statistical test pass. The 1522 key sheets R5899 and R5900 are a different system. Doc. 734 is targets/medici1521 (a different cipher, read in part, 4 Dec 2026).",
    "needs_archive_scan": "no",
    "prior_art": "open as far as checked (6 Nov 2026): known.py finds nothing on the filza and document or on the writer; no lead or catalogue entry names the writer; DECODE dumps in the repo have no ASF MAP CXXXVII record except leads 2320/2321; Tomokiyo, Lasry and the printed editions not searched in this run.",
    "ark": "",
@@ -72462,7 +72468,8 @@
     "duplicates": "known.py on \"CXXXVII, docs. 733\", \"Giulio de' Medici\", \"Clement VII\": no catalogue entry, other lead or target.",
     "verdict": "open"
    },
-   "repository": "asf"
+   "repository": "asf",
+   "outcome": "attempted, open: read in part, open avenues; key recovered from ciphertext-only (targets/medici733, 17 Dec 2026)"
   },
   {
    "id": 2399,
@@ -72863,73 +72870,6 @@
    "scored": "vetted"
   },
   {
-   "id": 2404,
-   "counted": true,
-   "year": 1450,
-   "date": "15th century (DECODE gives the placeholder 1450)",
-   "title": "Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1597, sign family F1 (R5459, R5460)",
-   "correspondents": "unknown (Sforza ambassadors and agents → the Duke of Milan, to be identified from addresses)",
-   "place": "unknown",
-   "language": "Italian",
-   "region": "Italy",
-   "period": "15th century",
-   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 (Chiavi e cifrari), nos. 159, 160 (DECODE R5459, R5460)",
-   "folio_note": "R5460 (cart. 160): 8 lines of continuous cipher, about 375 signs, then a clear Italian postscript naming the son of Signor Tiberto and 'la fera'; R5459 a shorter letter in the same hand. Sign reader: 45 clusters; CTTS Italian solver 9.54 M against 9.0-9.4 M for four shuffles (z about 2.7), suggestive only.",
-   "cls": "A",
-   "status": "Split from 2404 on 6 Nov 2026 after the sign reader (targets/sforza1597/signreader.py, pool.py) clustered the glyphs of R5459, R5460, R5463, R5464 and R5465 together: R5463 forms its own clusters (59-73% of several clusters come from it alone), R5464 and R5465 share clusters almost evenly, R5459 and R5460 share clusters with each other. So family F is three sign hands, taken as three keys; clustering evidence only, not a key match. Split from catalogue 1310 on 6 Nov 2026 (targets/sforza1597/): the 59 cart. 1597 cipher records are not one cipher. Grouped here by sign hand on the full-page DECODE PDFs; the groups are a proxy for keys, not proven keys, and may split further once a key sheet is matched. DECODE: status N/A, no metadata, no decipherment on the leaves.",
-   "why": "A large body of unread 15th-century Milanese diplomatic ciphers filed with the keys that should read them.",
-   "importance": 4,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Scored from full-page PDFs of every record in the family, viewed 6 Nov 2026 (targets/sforza1597/)",
-   "verify": "Compare with the geometric key sheets; transcribe R5460 first (shortest). Sibling pool: catalogue 1311 (cart. 1598 and 1591).",
-   "links": [
-    {
-     "label": "DECODE R5459",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5459"
-    },
-    {
-     "label": "DECODE R5460",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5460"
-    }
-   ],
-   "seen": "image",
-   "source": "DECODE Venice/Milan sweep",
-   "prior_art": "open (checked 6 Nov 2026: DECODE N/A, no reading found in web search, Cerioni 1970 edits the keys only; the Milan inventory was not retrievable)",
-   "decode_ids": [
-    5459,
-    5460
-   ],
-   "needs_archive_scan": "no",
-   "access_note": "scans on DECODE (free login)",
-   "ark": "",
-   "access": "online",
-   "vetting_note": "Vetted 6 Nov 2026 on full DECODE PDFs (account cookie): ciphertext seen, all 115 cart. 1597 key sheets viewed, prior art searched; no key matched to this family yet.",
-   "vetting": {
-    "date": "2026-11-06",
-    "by": "claude, split of catalogue 1310 and vetting pass",
-    "seen": {
-     "kind": "scan",
-     "where": "DECODE R5459, R5460: full-resolution PDFs viewed 6 Nov 2026",
-     "extent": "R5460 (cart. 160): 8 lines of continuous cipher, about 375 signs, then a clear Italian postscript naming the son of Signor Tiberto and 'la fera'; R5459 a shorter letter in the same hand. Sign reader: 45 clusters; CTTS Italian solver 9.54 M against 9.0-9.4 M for four shuffles (z about 2.7), suggestive only.",
-     "cipher": "Sign-cipher text on the leaf; no decipherment written on or with it (the clear-text leaves in the box, R5421, R5423, R5468, are letters, not decipherments)."
-    },
-    "prior_art": {
-     "decode": "DECODE R5380-R5474 (owner Mark Knowles): status N/A, no metadata, no decipherment on the leaves or records; opened 6 Nov 2026 with the account cookie. Not Decrypted or Partially decrypted.",
-     "tomokiyo": "Not found: web searches of 6 Nov 2026 (Sforza cart. 1597, Chiavi e cifrari; Tomokiyo, Sforza, Simonetta) returned only Simonetta's rules, the Tranchedino codex and Cipher Mysteries pages; no reading of these letters.",
-     "lasry": "No Lasry reading of cart. 1597 letters found (web search 6 Nov 2026; his Sforza work is on BnF ital. 1583, repo targets/it1583, a different box).",
-     "edition": "Cerioni, La diplomazia sforzesca nella seconda meta del Quattrocento e i suoi cifrari segreti (1970), edits the keys and uses the 'Chiavi e cifrari' series (scatt. 1591, 1597-1598); no edition or reading of these cipher letters known. Not seen here.",
-     "literature": "Pelling, Cipher Mysteries 28 Jun 2011 ('Milanese enciphered letters: call for help') names scatt. 1597-1598 as a possible home of Sforza cipher letters, unconfirmed, and reports no reading; Meister 1902 cites 'Pot. Est. Cifre' bundles, not these. The Archivio di Stato di Milano inventory (Potenze sovrane e altre voci, VS 2-1) could not be fetched on 6 Nov 2026 (connection reset), so its description of cart. 1597 is unchecked."
-    },
-    "key_check": "All 115 key sheets of the same cartella (DECODE R5301-R5414, R5469-R5471) fetched and viewed as contact sheets (headers and alphabets) on 6 Nov 2026. They are copies of Sforza chancery keys of the 1450s-1480s headed with correspondent names (Cosimo de Medici, Ottone del Carretto, Bartolomeo da Recanati, Matteo di Capua 1461, Prothonotario Trincio, Francesco Tranchedino and others): a letter alphabet with homophones, doubled letters, nulls, a nomenclator list and in places a syllable table, all in geometric bar-and-cross signs. None uses the Greek-looking signs of the R5425-R5430 and cursive-letter families; for the geometric families a shape-by-shape match to a named key has not been made, so none is claimed.",
-    "duplicates": "Split from catalogue 1310 (retired). DECODE R5380-R5474 are in no other entry; known.py not rerun for the split. Sforza ciphers of BnF ital. 1583 (targets/it1583, visconti1446, tranchedini1446) use different alphabets and are separate entries.",
-    "verdict": "open",
-    "key_in_volume": "cart. 1597 nos. 1-114 and 169-171 (DECODE R5301-R5414, R5469-R5471); all viewed, none matched or tested against these letters yet."
-   },
-   "repository": "asmi",
-   "scored": "vetted"
-  },
-  {
    "id": 2405,
    "counted": true,
    "year": 1450,
@@ -73017,85 +72957,18 @@
    "as_of": "2026-12-15"
   },
   {
-   "id": 2406,
-   "counted": true,
-   "year": 1450,
-   "date": "15th century (DECODE gives the placeholder 1450)",
-   "title": "Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1597, sign family H (2 records)",
-   "correspondents": "unknown (Sforza ambassadors and agents → the Duke of Milan, to be identified from addresses)",
-   "place": "unknown",
-   "language": "Italian",
-   "region": "Italy",
-   "period": "15th century",
-   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 (Chiavi e cifrari), nos. 148, 149 (DECODE R5448, R5449)",
-   "folio_note": "Sign hand: abbreviation-like sign hand (ligatured c, a, e, n, m with tildes and bars, a comb), 15-20 lines. R5448 is burnt and torn at the top; R5449 is a complete letter.",
-   "cls": "A",
-   "status": "Split from catalogue 1310 on 6 Nov 2026 (targets/sforza1597/): the 59 cart. 1597 cipher records are not one cipher. Grouped here by sign hand on the full-page DECODE PDFs; the groups are a proxy for keys, not proven keys, and may split further once a key sheet is matched. DECODE: status N/A, no metadata, no decipherment on the leaves.",
-   "why": "A large body of unread 15th-century Milanese diplomatic ciphers filed with the keys that should read them.",
-   "importance": 4,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Scored from full-page PDFs of every record in the family, viewed 6 Nov 2026 (targets/sforza1597/)",
-   "verify": "Possibly a syllabic table; compare with the key sheets that carry bigram columns (Angelus cum cifra Vincentii, no. 14). Sibling pool: catalogue 1311 (cart. 1598 and 1591).",
-   "links": [
-    {
-     "label": "DECODE R5448",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5448"
-    },
-    {
-     "label": "DECODE R5449",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5449"
-    }
-   ],
-   "seen": "image",
-   "source": "DECODE Venice/Milan sweep",
-   "prior_art": "open (checked 6 Nov 2026: DECODE N/A, no reading found in web search, Cerioni 1970 edits the keys only; the Milan inventory was not retrievable)",
-   "decode_ids": [
-    5448,
-    5449
-   ],
-   "needs_archive_scan": "no",
-   "access_note": "scans on DECODE (free login)",
-   "ark": "",
-   "access": "online",
-   "vetting_note": "Vetted 6 Nov 2026 on full DECODE PDFs (account cookie): ciphertext seen, all 115 cart. 1597 key sheets viewed, prior art searched; no key matched to this family yet.",
-   "vetting": {
-    "date": "2026-11-06",
-    "by": "claude, split of catalogue 1310 and vetting pass",
-    "seen": {
-     "kind": "scan",
-     "where": "DECODE R5448, R5449: full-resolution PDFs fetched and viewed 6 Nov 2026 (login cookie)",
-     "extent": "2 records, 2 letters or slips of 1-4 pp.; abbreviation-like sign hand (ligatured c, a, e, n, m with tildes and bars, a comb), 15-20 lines",
-     "cipher": "Sign-cipher text on the leaf; no decipherment written on or with it (the clear-text leaves in the box, R5421, R5423, R5468, are letters, not decipherments)."
-    },
-    "prior_art": {
-     "decode": "DECODE R5380-R5474 (owner Mark Knowles): status N/A, no metadata, no decipherment on the leaves or records; opened 6 Nov 2026 with the account cookie. Not Decrypted or Partially decrypted.",
-     "tomokiyo": "Not found: web searches of 6 Nov 2026 (Sforza cart. 1597, Chiavi e cifrari; Tomokiyo, Sforza, Simonetta) returned only Simonetta's rules, the Tranchedino codex and Cipher Mysteries pages; no reading of these letters.",
-     "lasry": "No Lasry reading of cart. 1597 letters found (web search 6 Nov 2026; his Sforza work is on BnF ital. 1583, repo targets/it1583, a different box).",
-     "edition": "Cerioni, La diplomazia sforzesca nella seconda meta del Quattrocento e i suoi cifrari segreti (1970), edits the keys and uses the 'Chiavi e cifrari' series (scatt. 1591, 1597-1598); no edition or reading of these cipher letters known. Not seen here.",
-     "literature": "Pelling, Cipher Mysteries 28 Jun 2011 ('Milanese enciphered letters: call for help') names scatt. 1597-1598 as a possible home of Sforza cipher letters, unconfirmed, and reports no reading; Meister 1902 cites 'Pot. Est. Cifre' bundles, not these. The Archivio di Stato di Milano inventory (Potenze sovrane e altre voci, VS 2-1) could not be fetched on 6 Nov 2026 (connection reset), so its description of cart. 1597 is unchecked."
-    },
-    "key_check": "All 115 key sheets of the same cartella (DECODE R5301-R5414, R5469-R5471) fetched and viewed as contact sheets (headers and alphabets) on 6 Nov 2026. They are copies of Sforza chancery keys of the 1450s-1480s headed with correspondent names (Cosimo de Medici, Ottone del Carretto, Bartolomeo da Recanati, Matteo di Capua 1461, Prothonotario Trincio, Francesco Tranchedino and others): a letter alphabet with homophones, doubled letters, nulls, a nomenclator list and in places a syllable table, all in geometric bar-and-cross signs. None uses the Greek-looking signs of the R5425-R5430 and cursive-letter families; for the geometric families a shape-by-shape match to a named key has not been made, so none is claimed.",
-    "duplicates": "Split from catalogue 1310 (retired). DECODE R5380-R5474 are in no other entry; known.py not rerun for the split. Sforza ciphers of BnF ital. 1583 (targets/it1583, visconti1446, tranchedini1446) use different alphabets and are separate entries.",
-    "verdict": "open",
-    "key_in_volume": "cart. 1597 nos. 1-114 and 169-171 (DECODE R5301-R5414, R5469-R5471); all viewed, none matched or tested against these letters yet."
-   },
-   "repository": "asmi",
-   "scored": "vetted"
-  },
-  {
    "id": 2407,
    "counted": true,
    "year": 1450,
    "date": "15th century (DECODE gives the placeholder 1450)",
-   "title": "Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1597, sign family I (2 records)",
+   "title": "Sforza chancery letter in cipher, ASMi Carteggio Sforzesco cart. 1597 no. 153 (R5453; narrowed from sign family I)",
    "correspondents": "unknown (Sforza ambassadors and agents → the Duke of Milan, to be identified from addresses)",
    "place": "unknown",
    "language": "Italian",
    "region": "Italy",
    "period": "15th century",
-   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 (Chiavi e cifrari), nos. 153, 162 (DECODE R5453, R5462)",
-   "folio_note": "Sign hand: minim-like letter signs, q, g, n, d, o and bars in R5453; d, o and numerals in R5462. R5453 is a dense page with signs in several lines; R5462 is almost all d and o with numerals.",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 (Chiavi e cifrari), no. 153 (DECODE R5453)",
+   "folio_note": "Sign hand: minim-like letter signs, q, g, n, d, o and bars; a dense page with signs in several lines, no word stops. R5462 (no. 162), filed here until 17 Dec 2026, is a different cipher (targets/r5462).",
    "cls": "A",
    "status": "Split from catalogue 1310 on 6 Nov 2026 (targets/sforza1597/): the 59 cart. 1597 cipher records are not one cipher. Grouped here by sign hand on the full-page DECODE PDFs; the groups are a proxy for keys, not proven keys, and may split further once a key sheet is matched. DECODE: status N/A, no metadata, no decipherment on the leaves.",
    "why": "A large body of unread 15th-century Milanese diplomatic ciphers filed with the keys that should read them.",
@@ -73103,30 +72976,25 @@
    "solvability": 3,
    "difficulty": 3,
    "score_note": "Scored from full-page PDFs of every record in the family, viewed 6 Nov 2026 (targets/sforza1597/)",
-   "verify": "Likely two different keys; confirm and split. Sibling pool: catalogue 1311 (cart. 1598 and 1591).",
+   "verify": "Family I split on 17 Dec 2026 (review of issue #2603): R5453 and R5462 are different ciphers; R5462 is in targets/r5462. Sibling pool: catalogue 1311 (cart. 1598 and 1591).",
    "links": [
     {
      "label": "DECODE R5453",
      "href": "https://de-crypt.org/decrypt-web/RecordsView/5453"
-    },
-    {
-     "label": "DECODE R5462",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5462"
     }
    ],
    "seen": "image",
    "source": "DECODE Venice/Milan sweep",
    "prior_art": "open (checked 6 Nov 2026: DECODE N/A, no reading found in web search, Cerioni 1970 edits the keys only; the Milan inventory was not retrievable)",
    "decode_ids": [
-    5453,
-    5462
+    5453
    ],
    "needs_archive_scan": "no",
    "access_note": "scans on DECODE (free login)",
    "ark": "",
-   "known": "Nothing read. prabal-rje recovered one key from the ciphertext alone and decoded R5453 pp. 1-2 (PR #825, 20 Nov 2026; targets/sforza1597/outside_prabal-rje_2026-11-19/): decoded, not read. Our own decoder reproduces his decodes; no key sheet or clear text checks the key.",
-   "open": "A reading in sentences (the decodes have no word division). R5462 is not covered. His rows were not compared with the images. His year lead (30 November 1491) is not checked.",
-   "as_of": "2026-11-20",
+   "known": "Nothing read. prabal-rje recovered one key from the ciphertext alone and decoded R5453 pp. 1-2 (PR #825, 20 Nov 2026), and gave a reading with English (PR #928, 24 Nov 2026; targets/sforza1597/outside_prabal-rje_2026-11-19/); no key sheet or clear text checks the key. R5462, filed here until 17 Dec 2026, is a different cipher and is read in part in targets/r5462 (issue #2603).",
+   "open": "A checked reading of R5453 in sentences; his rows were not compared with the images. His year lead (30 November 1491) is not checked.",
+   "as_of": "2026-12-17",
    "access": "online",
    "vetting_note": "Vetted 6 Nov 2026 on full DECODE PDFs (account cookie): ciphertext seen, all 115 cart. 1597 key sheets viewed, prior art searched; no key matched to this family yet.",
    "vetting": {
@@ -73134,8 +73002,8 @@
     "by": "claude, split of catalogue 1310 and vetting pass",
     "seen": {
      "kind": "scan",
-     "where": "DECODE R5453, R5462: full-resolution PDFs fetched and viewed 6 Nov 2026 (login cookie)",
-     "extent": "2 records, 2 letters or slips of 1-4 pp.; minim-like letter signs, q, g, n, d, o and bars in R5453; d, o and numerals in R5462",
+     "where": "DECODE R5453: full-resolution PDF fetched and viewed 6 Nov 2026 (login cookie); R5462 was viewed with it",
+     "extent": "1 record, a letter of 2 pp.; minim-like letter signs, q, g, n, d, o and bars (R5462, the second record until 17 Dec 2026, is targets/r5462)",
      "cipher": "Sign-cipher text on the leaf; no decipherment written on or with it (the clear-text leaves in the box, R5421, R5423, R5468, are letters, not decipherments)."
     },
     "prior_art": {
@@ -73158,14 +73026,14 @@
    "counted": true,
    "year": 1450,
    "date": "15th century (DECODE gives the placeholder 1450)",
-   "title": "Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1597, sign family J (3 records)",
+   "title": "Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1597, sign family J (2 records)",
    "correspondents": "unknown (Sforza ambassadors and agents → the Duke of Milan, to be identified from addresses)",
    "place": "unknown",
    "language": "Italian",
    "region": "Italy",
    "period": "15th century",
-   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 (Chiavi e cifrari), nos. 80, 91, 139 (DECODE R5380, R5391, R5439)",
-   "folio_note": "Sign hand: sign-and-numeral systems: R5380 is a page of repeated sign groups with numerals (a practice or key-sample sheet); R5391 and R5439 mix signs, digits and a few clear lines. R5380 may be a key or exercise sheet, not a letter; R5391 has a clear opening line and closing lines.",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 (Chiavi e cifrari), nos. 80, 139 (DECODE R5380, R5439)",
+   "folio_note": "Sign hand: sign-and-numeral systems: R5380 is a page of repeated sign groups with numerals (a practice or key-sample sheet); R5439 mixes signs, digits and a few clear lines. R5380 may be a key or exercise sheet, not a letter. R5391 (cart. 1597 no. 91), formerly here, is in Blasio de Gradi's key and is read in targets/gradi1461 (17 Dec 2026).",
    "cls": "A",
    "status": "Split from catalogue 1310 on 6 Nov 2026 (targets/sforza1597/): the 59 cart. 1597 cipher records are not one cipher. Grouped here by sign hand on the full-page DECODE PDFs; the groups are a proxy for keys, not proven keys, and may split further once a key sheet is matched. DECODE: status N/A, no metadata, no decipherment on the leaves.",
    "why": "A large body of unread 15th-century Milanese diplomatic ciphers filed with the keys that should read them.",
@@ -73173,15 +73041,11 @@
    "solvability": 3,
    "difficulty": 3,
    "score_note": "Scored from full-page PDFs of every record in the family, viewed 6 Nov 2026 (targets/sforza1597/)",
-   "verify": "Check R5380 against the 114 key sheets as a key sample; R5391 and R5439 need a transcription. Sibling pool: catalogue 1311 (cart. 1598 and 1591).",
+   "verify": "Check R5380 against the 114 key sheets as a key sample; R5439 needs a transcription. Sibling pool: catalogue 1311 (cart. 1598 and 1591). R5391 is read in targets/gradi1461.",
    "links": [
     {
      "label": "DECODE R5380",
      "href": "https://de-crypt.org/decrypt-web/RecordsView/5380"
-    },
-    {
-     "label": "DECODE R5391",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5391"
     },
     {
      "label": "DECODE R5439",
@@ -73193,15 +73057,14 @@
    "prior_art": "open (checked 6 Nov 2026: DECODE N/A, no reading found in web search, Cerioni 1970 edits the keys only; the Milan inventory was not retrievable)",
    "decode_ids": [
     5380,
-    5391,
     5439
    ],
    "needs_archive_scan": "no",
    "access_note": "scans on DECODE (free login)",
    "ark": "",
-   "known": "Nothing read. prabal-rje recovered a key from the ciphertext alone and decoded R5439 (one page) (PR #825, 20 Nov 2026; targets/sforza1597/outside_prabal-rje_2026-11-19/): decoded, not read. Our own decoder reproduces his decodes; no key sheet or clear text checks the key.",
-   "open": "A reading in sentences (the decodes have no word division). R5380 and R5391 are not covered. His rows were not compared with the images.",
-   "as_of": "2026-11-20",
+   "known": "Nothing read. prabal-rje recovered a key from the ciphertext alone and decoded R5439 (one page) (PR #825, 20 Nov 2026; targets/sforza1597/outside_prabal-rje_2026-11-19/): decoded, not read. Our own decoder reproduces his decodes; no key sheet or clear text checks the key. R5391, formerly in this entry, is read in targets/gradi1461 with the key 'Cum nobili Blasio de Gradi' (its decipherment of the time identified by Andrew Beling, PR #2017; issue #2573).",
+   "open": "A reading in sentences of R5439 (the decode has no word division). R5380 is not covered. His rows were not compared with the images.",
+   "as_of": "2026-12-17",
    "access": "online",
    "vetting_note": "Vetted 6 Nov 2026 on full DECODE PDFs (account cookie): ciphertext seen, all 115 cart. 1597 key sheets viewed, prior art searched; no key matched to this family yet.",
    "vetting": {
@@ -73288,7 +73151,10 @@
     "key_in_volume": "cart. 1597 nos. 1-114 and 169-171 (DECODE R5301-R5414, R5469-R5471); all viewed, none matched or tested against these letters yet."
    },
    "repository": "asmi",
-   "scored": "vetted"
+   "scored": "vetted",
+   "known": "Read 17 Dec 2026 (targets/sforza1597/, docs/sforza1597.html): Jakub Frąckiewicz (issue #2581) matched R5464 to the key sheet Biblioteca Statale di Cremona, ms. Albertoni 97, f. 75r (Federico da Montefeltro, 10 June 1457; DECODE R2853), the key of catalogue 2411 and 2633 (targets/montefeltro1458): 943 of 953 words. The folio_note history (partially decoded, not read; split from R5465 by homophone mix) is superseded: 2409, 2411 and 2633 are one key.",
+   "open": "Nothing in R5464 but two marks and ten supplied letters; the entry is to be removed, or merged into the f. 75r entry (one key, one entry), when the montefeltro1458 integration lands.",
+   "as_of": "2026-12-17"
   },
   {
    "id": 2410,
@@ -73337,135 +73203,6 @@
      "kind": "scan",
      "where": "DECODE R5463: full-resolution PDFs viewed 6 Nov 2026",
      "extent": "One whole-page letter of 33 lines (about 1,000 signs), slash, divide, pi and wedge signs, its own sign hand within the old family F.",
-     "cipher": "Sign-cipher text on the leaf; no decipherment written on or with it (the clear-text leaves in the box, R5421, R5423, R5468, are letters, not decipherments)."
-    },
-    "prior_art": {
-     "decode": "DECODE R5380-R5474 (owner Mark Knowles): status N/A, no metadata, no decipherment on the leaves or records; opened 6 Nov 2026 with the account cookie. Not Decrypted or Partially decrypted.",
-     "tomokiyo": "Not found: web searches of 6 Nov 2026 (Sforza cart. 1597, Chiavi e cifrari; Tomokiyo, Sforza, Simonetta) returned only Simonetta's rules, the Tranchedino codex and Cipher Mysteries pages; no reading of these letters.",
-     "lasry": "No Lasry reading of cart. 1597 letters found (web search 6 Nov 2026; his Sforza work is on BnF ital. 1583, repo targets/it1583, a different box).",
-     "edition": "Cerioni, La diplomazia sforzesca nella seconda meta del Quattrocento e i suoi cifrari segreti (1970), edits the keys and uses the 'Chiavi e cifrari' series (scatt. 1591, 1597-1598); no edition or reading of these cipher letters known. Not seen here.",
-     "literature": "Pelling, Cipher Mysteries 28 Jun 2011 ('Milanese enciphered letters: call for help') names scatt. 1597-1598 as a possible home of Sforza cipher letters, unconfirmed, and reports no reading; Meister 1902 cites 'Pot. Est. Cifre' bundles, not these. The Archivio di Stato di Milano inventory (Potenze sovrane e altre voci, VS 2-1) could not be fetched on 6 Nov 2026 (connection reset), so its description of cart. 1597 is unchecked."
-    },
-    "key_check": "All 115 key sheets of the same cartella (DECODE R5301-R5414, R5469-R5471) fetched and viewed as contact sheets (headers and alphabets) on 6 Nov 2026. They are copies of Sforza chancery keys of the 1450s-1480s headed with correspondent names (Cosimo de Medici, Ottone del Carretto, Bartolomeo da Recanati, Matteo di Capua 1461, Prothonotario Trincio, Francesco Tranchedino and others): a letter alphabet with homophones, doubled letters, nulls, a nomenclator list and in places a syllable table, all in geometric bar-and-cross signs. None uses the Greek-looking signs of the R5425-R5430 and cursive-letter families; for the geometric families a shape-by-shape match to a named key has not been made, so none is claimed.",
-    "duplicates": "Split from catalogue 1310 (retired). DECODE R5380-R5474 are in no other entry; known.py not rerun for the split. Sforza ciphers of BnF ital. 1583 (targets/it1583, visconti1446, tranchedini1446) use different alphabets and are separate entries.",
-    "verdict": "open",
-    "key_in_volume": "cart. 1597 nos. 1-114 and 169-171 (DECODE R5301-R5414, R5469-R5471); all viewed, none matched or tested against these letters yet."
-   },
-   "repository": "asmi",
-   "scored": "vetted"
-  },
-  {
-   "id": 2411,
-   "counted": true,
-   "year": 1450,
-   "date": "15th century (DECODE gives the placeholder 1450)",
-   "title": "Sforza chancery letter in cipher, ASMi Carteggio Sforzesco cart. 1597, sign family F4 (R5465)",
-   "correspondents": "unknown (Sforza ambassadors and agents → the Duke of Milan, to be identified from addresses)",
-   "place": "unknown",
-   "language": "Italian",
-   "region": "Italy",
-   "period": "15th century",
-   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 (Chiavi e cifrari), no. 165 (DECODE R5465)",
-   "folio_note": "Split from 2409 on 6 Nov 2026: R5465 and R5464 have different alphabets (cluster-share cosine 0.46-0.63 between them, 0.94 between R5465's own leaves). R5465 (three leaves, about 5,600 signs on the first two): CTTS Italian score 5.13 M against 3.37 M for the shuffled signs (ratio 1.52; 1.32 with the first reader). Not decoded. UPDATE 7 Nov 2026: improved detector: CTTS ratio 1.52 (was 1.36), 10.7% of the decryption in 5+ letter words (shuffled 2.8%), 17% after key refinement; Latin and Italian fragments (avisato, mondo, tuam, item, etsi, meis). Italian beats Latin-only (1.52 against 1.37). Not read.",
-   "cls": "A",
-   "status": "Split from 2404 on 6 Nov 2026 after the sign reader (targets/sforza1597/signreader.py, pool.py) clustered the glyphs of R5459, R5460, R5463, R5464 and R5465 together: R5463 forms its own clusters (59-73% of several clusters come from it alone), R5464 and R5465 share clusters almost evenly, R5459 and R5460 share clusters with each other. So family F is three sign hands, taken as three keys; clustering evidence only, not a key match. Split from catalogue 1310 on 6 Nov 2026 (targets/sforza1597/): the 59 cart. 1597 cipher records are not one cipher. Grouped here by sign hand on the full-page DECODE PDFs; the groups are a proxy for keys, not proven keys, and may split further once a key sheet is matched. DECODE: status N/A, no metadata, no decipherment on the leaves.",
-   "why": "A large body of unread 15th-century Milanese diplomatic ciphers filed with the keys that should read them.",
-   "importance": 4,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Scored from full-page PDFs of every record in the family, viewed 6 Nov 2026 (targets/sforza1597/)",
-   "verify": "Compare with the geometric key sheets; transcribe R5460 first (shortest). Sibling pool: catalogue 1311 (cart. 1598 and 1591).",
-   "links": [
-    {
-     "label": "DECODE R5465",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5465"
-    }
-   ],
-   "seen": "image",
-   "source": "DECODE Venice/Milan sweep",
-   "prior_art": "open (checked 6 Nov 2026: DECODE N/A, no reading found in web search, Cerioni 1970 edits the keys only; the Milan inventory was not retrievable)",
-   "decode_ids": [
-    5465
-   ],
-   "needs_archive_scan": "no",
-   "access_note": "scans on DECODE (free login)",
-   "ark": "",
-   "access": "online",
-   "vetting_note": "Vetted 6 Nov 2026 on full DECODE PDFs (account cookie): ciphertext seen, all 115 cart. 1597 key sheets viewed, prior art searched; no key matched to this family yet.",
-   "vetting": {
-    "date": "2026-11-06",
-    "by": "claude, split of catalogue 1310 and vetting pass",
-    "seen": {
-     "kind": "scan",
-     "where": "DECODE R5465: full-resolution PDF viewed and processed 6 Nov 2026",
-     "extent": "Split from 2409 on 6 Nov 2026: R5465 and R5464 have different alphabets (cluster-share cosine 0.46-0.63 between them, 0.94 between R5465's own leaves). R5465 (three leaves, about 5,600 signs on the first two): CTTS Italian score 5.13 M against 3.37 M for the shuffled signs (ratio 1.52; 1.32 with the first reader). Not decoded.",
-     "cipher": "Sign-cipher text on the leaf; no decipherment written on or with it (the clear-text leaves in the box, R5421, R5423, R5468, are letters, not decipherments)."
-    },
-    "prior_art": {
-     "decode": "DECODE R5380-R5474 (owner Mark Knowles): status N/A, no metadata, no decipherment on the leaves or records; opened 6 Nov 2026 with the account cookie. Not Decrypted or Partially decrypted.",
-     "tomokiyo": "Not found: web searches of 6 Nov 2026 (Sforza cart. 1597, Chiavi e cifrari; Tomokiyo, Sforza, Simonetta) returned only Simonetta's rules, the Tranchedino codex and Cipher Mysteries pages; no reading of these letters.",
-     "lasry": "No Lasry reading of cart. 1597 letters found (web search 6 Nov 2026; his Sforza work is on BnF ital. 1583, repo targets/it1583, a different box).",
-     "edition": "Cerioni, La diplomazia sforzesca nella seconda meta del Quattrocento e i suoi cifrari segreti (1970), edits the keys and uses the 'Chiavi e cifrari' series (scatt. 1591, 1597-1598); no edition or reading of these cipher letters known. Not seen here.",
-     "literature": "Pelling, Cipher Mysteries 28 Jun 2011 ('Milanese enciphered letters: call for help') names scatt. 1597-1598 as a possible home of Sforza cipher letters, unconfirmed, and reports no reading; Meister 1902 cites 'Pot. Est. Cifre' bundles, not these. The Archivio di Stato di Milano inventory (Potenze sovrane e altre voci, VS 2-1) could not be fetched on 6 Nov 2026 (connection reset), so its description of cart. 1597 is unchecked."
-    },
-    "key_check": "All 115 key sheets of the same cartella (DECODE R5301-R5414, R5469-R5471) fetched and viewed as contact sheets (headers and alphabets) on 6 Nov 2026. They are copies of Sforza chancery keys of the 1450s-1480s headed with correspondent names (Cosimo de Medici, Ottone del Carretto, Bartolomeo da Recanati, Matteo di Capua 1461, Prothonotario Trincio, Francesco Tranchedino and others): a letter alphabet with homophones, doubled letters, nulls, a nomenclator list and in places a syllable table, all in geometric bar-and-cross signs. None uses the Greek-looking signs of the R5425-R5430 and cursive-letter families; for the geometric families a shape-by-shape match to a named key has not been made, so none is claimed.",
-    "duplicates": "Split from catalogue 1310 (retired). DECODE R5380-R5474 are in no other entry; known.py not rerun for the split. Sforza ciphers of BnF ital. 1583 (targets/it1583, visconti1446, tranchedini1446) use different alphabets and are separate entries.",
-    "verdict": "open",
-    "key_in_volume": "cart. 1597 nos. 1-114 and 169-171 (DECODE R5301-R5414, R5469-R5471); all viewed, none matched or tested against these letters yet."
-   },
-   "repository": "asmi",
-   "scored": "vetted"
-  },
-  {
-   "id": 2412,
-   "counted": true,
-   "year": 1450,
-   "date": "15th century (DECODE gives the placeholder 1450)",
-   "title": "Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1597, sign family E2 (R5433, R5435)",
-   "correspondents": "unknown (Sforza ambassadors and agents → the Duke of Milan, to be identified from addresses)",
-   "place": "unknown",
-   "language": "Italian",
-   "region": "Italy",
-   "period": "15th century",
-   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 (Chiavi e cifrari), nos. 133, 135 (DECODE R5433, R5435)",
-   "folio_note": "Two short letters in geometric bar-and-cross signs (150-170 signs each), their own alphabet within the old family E.",
-   "cls": "A",
-   "status": "Split from 2403 on 7 Nov 2026 after the sign reader (targets/sforza1597/signreader.py v2) clustered the glyphs of R5433, R5435, R5437, R5443, R5444, R5445, R5457 and R5467 together: cluster-share cosines R5437/R5443/R5444/R5467 0.79-0.89 (R5445 0.64-0.77), R5433/R5435 0.73, R5457 0.37-0.59 with all others. Three alphabets, taken as three keys; clustering evidence only. Solver test on the first group (about 1,800 signs incl. clear-text handwriting, CTTS Italian, period corpus): 10.64 M against 10.99 M shuffled, no signal. Split from catalogue 1310 on 6 Nov 2026 (targets/sforza1597/): the 59 cart. 1597 cipher records are not one cipher. Grouped here by sign hand on the full-page DECODE PDFs; the groups are a proxy for keys, not proven keys, and may split further once a key sheet is matched. DECODE: status N/A, no metadata, no decipherment on the leaves.",
-   "why": "A large body of unread 15th-century Milanese diplomatic ciphers filed with the keys that should read them.",
-   "importance": 4,
-   "solvability": 4,
-   "difficulty": 3,
-   "score_note": "Scored from full-page PDFs of every record in the family, viewed 6 Nov 2026 (targets/sforza1597/)",
-   "verify": "Compare with the geometric key sheets in nos. 1-114 (Cosimo, Antonio, Lancelotto, Raphael de Pugnellis and others); the clear words are cribs. Sibling pool: catalogue 1311 (cart. 1598 and 1591).",
-   "links": [
-    {
-     "label": "DECODE R5433",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5433"
-    },
-    {
-     "label": "DECODE R5435",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5435"
-    }
-   ],
-   "seen": "image",
-   "source": "DECODE Venice/Milan sweep",
-   "prior_art": "open (checked 6 Nov 2026: DECODE N/A, no reading found in web search, Cerioni 1970 edits the keys only; the Milan inventory was not retrievable)",
-   "decode_ids": [
-    5433,
-    5435
-   ],
-   "needs_archive_scan": "no",
-   "access_note": "scans on DECODE (free login)",
-   "ark": "",
-   "access": "online",
-   "vetting_note": "Vetted 6 Nov 2026 on full DECODE PDFs (account cookie): ciphertext seen, all 115 cart. 1597 key sheets viewed, prior art searched; no key matched to this family yet.",
-   "vetting": {
-    "date": "2026-11-06",
-    "by": "claude, split of catalogue 1310 and vetting pass",
-    "seen": {
-     "kind": "scan",
-     "where": "DECODE R5433, R5435: full-resolution PDFs viewed and processed 6-7 Nov 2026",
-     "extent": "Two short letters in geometric bar-and-cross signs (150-170 signs each), their own alphabet within the old family E.",
      "cipher": "Sign-cipher text on the leaf; no decipherment written on or with it (the clear-text leaves in the box, R5421, R5423, R5468, are letters, not decipherments)."
     },
     "prior_art": {
@@ -79630,9 +79367,9 @@
    "needs_archive_scan": "no",
    "access_note": "scans on DECODE (free login)",
    "ark": "",
-   "known": "Nothing read. prabal-rje matched the archive's key sheet DECODE R5347 (cart. 1597 no. 47) to this family: with it R5488, R5528 and R5579 (4 pages) decode into Italian without word division (PR #825, 20 Nov 2026; targets/sforza1598/outside_prabal-rje_2026-11-19/). Our own decoder reproduces his decodes from his key-sheet tables. Decoded, not read. R5488, R5528, R5579 and R5581 read in part by Jakub Frąckiewicz (issue #2557, 16 Dec 2026) with key sheet R5347 (matched by prabal-rje, PR 825); targets/nicolobologna1472; the chancery decipherment of R5579 is cited in print (Fumi 1912, p. 384 n. 1; not seen here).",
-   "open": "A second reader on the images; Fumi 1912 and Belotti 1923 compared word for word; the 14 gaps of R5581; identity of the spy (Nicolò da Bologna or Ambrogio Vismara).",
-   "as_of": "2026-11-20",
+   "known": "Read in part, open avenues (17 Dec 2026, targets/nicolobologna1472, written up): the archive's key sheet DECODE R5347 (cart. 1597 no. 47), matched by prabal-rje (PR #825), applied by Jakub Frąckiewicz (issues #2557, #2604) to new sign lists of all four letters, with readings in sentences. Key replay: 1716 of 1740 words the key's output; R5528 201/202, R5579 462/465, R5488 355/356 (read), R5581 698/717 (read in part, fourteen lost stretches). The spy 'Nicolò da Bologna' to Galeazzo Maria Sforza, 21 Aug 1471 - 1 Mar 1472. The chancery decipherment of R5579 is summarised by Fumi (1912, p. 384 n. 1), seen 17 Dec 2026.",
+   "open": "A blind second reading on the images (R5528, R5579, R5488: prabal-rje's transcription compared, differences judged by the first reader only); R5581: no second transcription, fourteen lost stretches and five damaged signs; the chancery decipherment of R5579 (Potenze Estere, Venezia; not online); Nicolò's cipher letter of 23 Feb 1472 (Fumi p. 386 n. 1) not identified; identity of the spy (Nicolò da Bologna or Ambrogio Vismara).",
+   "as_of": "2026-12-17",
    "access": "online",
    "vetting_note": "Blocked: DECODE records (cart. 1598/1591) need login; no other image source. 'Da cifra' leaf unverified.",
    "vetting": {
@@ -79658,7 +79395,8 @@
     "key_in_volume": "cart. 1598 key sheets (93 DECODE key records, list in targets/sforza1598/list1598.json); not yet matched to this family."
    },
    "repository": "asmi",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "attempted, open: read in part, open avenues; read after matching with key from external sources (targets/nicolobologna1472, 17 Dec 2026)"
   },
   {
    "id": 2631,
@@ -79823,86 +79561,6 @@
    "scored": "vetted"
   },
   {
-   "id": 2633,
-   "counted": true,
-   "year": 1450,
-   "date": "15th century (DECODE placeholder 1450)",
-   "title": "Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1598, sign family F (4 records)",
-   "correspondents": "unknown",
-   "place": "unknown",
-   "language": "Italian",
-   "region": "Italy",
-   "period": "15th century",
-   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 (cart. 1591 where marked), nos. 81, 82, 85, 89 (DECODE R5555, R5556, R5559, R5563)",
-   "folio_note": "Sign hand: v, divide, infinity, plus, tilde-o, barred 9, Greek-like H, with some clear text (R5563). R5563 is mostly clear with a cipher run; R5556 has a second slip.",
-   "cls": "A",
-   "status": "Split from catalogue 1311 on 14 Nov 2026 (targets/sforza1598/): the 110 cart. 1598/1591 cipher records are not one cipher. Grouped here by sign hand on 110-dpi text strips of the DECODE PDFs; R5481, R5483, R5494, R5525, R5552, R5557, R5566, R5569, R5578 are clear or nearly clear leaves and are left out; the groups are a proxy for keys, not proven keys, and may split further once a key sheet is matched. DECODE: status N/A, no metadata, no decipherment on the leaves.",
-   "why": "Second half of the unread Sforza cipher pool; clear decipherments filed with it would make key recovery likely.",
-   "importance": 4,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Scored from full-page PDFs of every record in the family, viewed 14 Nov 2026 (targets/sforza1598/)",
-   "verify": "Pool and solve; use R5563 clear context as crib.",
-   "links": [
-    {
-     "label": "DECODE R5555",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5555"
-    },
-    {
-     "label": "DECODE R5556",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5556"
-    },
-    {
-     "label": "DECODE R5559",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5559"
-    },
-    {
-     "label": "DECODE R5563",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5563"
-    }
-   ],
-   "seen": "image",
-   "source": "DECODE Venice/Milan sweep",
-   "prior_art": "open (checked 28 Oct 2026: CATALOGUE.md cat. 292 note; no published readings found)",
-   "decode_ids": [
-    5555,
-    5556,
-    5559,
-    5563
-   ],
-   "needs_archive_scan": "no",
-   "access_note": "scans on DECODE (free login)",
-   "ark": "",
-   "known": "Nothing read. prabal-rje recovered keys from the ciphertext alone and decoded R5559 p. 1 and R5563 pp. 1-2 (PR #825, 20 Nov 2026; targets/sforza1598/outside_prabal-rje_2026-11-19/): decoded, not read. Our own decoder reproduces his decodes; no key sheet or clear text checks the keys.",
-   "open": "A reading in sentences (the decodes have no word division). R5555 and R5556 are not covered. His rows were not compared with the images.",
-   "as_of": "2026-11-20",
-   "access": "online",
-   "vetting_note": "Blocked: DECODE records (cart. 1598/1591) need login; no other image source. 'Da cifra' leaf unverified.",
-   "vetting": {
-    "date": "2026-11-14",
-    "by": "claude, split of catalogue 1311",
-    "seen": {
-     "kind": "scan",
-     "where": "DECODE R5555, R5556, R5559, R5563: full-resolution PDFs fetched and viewed 14 Nov 2026 (login cookie)",
-     "extent": "4 records, 4 letters or slips of 1-4 pp.; v, divide, infinity, plus, tilde-o, barred 9, Greek-like H, with some clear text (R5563)",
-     "cipher": "Sign-cipher text on the leaf; no decipherment written on or with it (the clear leaves in the box are letters, not decipherments; the Da cifra reading of the vetting note was not confirmed)."
-    },
-    "prior_art": {
-     "decode": "cart. 1597/1598 records N/A on DECODE; images opened, no decipherment on leaves viewed.",
-     "tomokiyo": "Not found: web search 'Sforza chancery ciphers cart. 1597 1598' returned Simonetta rules and Tranchedino codex only.",
-     "lasry": "No Lasry/Meister/Somogyi reading of cart. 1597/1598 letters found.",
-     "edition": "No edition; Simonetta's rules and the Tranchedino codex (Vienna Cod. 2398) are the printed context.",
-     "literature": "Tranchedino codex lists c. 300 Milanese keys; not matched to these letters."
-    },
-    "key_check": "The 93 key sheets of cart. 1598 (DECODE R5235-R5611, record_type 2) and the 115 of cart. 1597 were fetched; none has yet been compared with this family, and no transcription was made.",
-    "duplicates": "Split from catalogue 1311 (same box); sibling box cart. 1597 is catalogue 1310, split into ids 2399-2408 (targets/sforza1597); no shared DECODE records.",
-    "verdict": "open",
-    "key_in_volume": "cart. 1598 key sheets (93 DECODE key records, list in targets/sforza1598/list1598.json); not yet matched to this family."
-   },
-   "repository": "asmi",
-   "scored": "vetted"
-  },
-  {
    "id": 2634,
    "counted": true,
    "year": 1450,
@@ -80045,85 +79703,18 @@
    "scored": "vetted"
   },
   {
-   "id": 2636,
-   "counted": true,
-   "year": 1450,
-   "date": "15th century (DECODE placeholder 1450)",
-   "title": "Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1598, sign family I (2 records)",
-   "correspondents": "unknown",
-   "place": "unknown",
-   "language": "Italian",
-   "region": "Italy",
-   "period": "15th century",
-   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 (cart. 1591 where marked), nos. 26, 79 (DECODE R5500, R5553)",
-   "folio_note": "Sign hand: cursive pseudo-Latin letters (a b f, long s, barred o), superscript letters. Full pages.",
-   "cls": "A",
-   "status": "Split from catalogue 1311 on 14 Nov 2026 (targets/sforza1598/): the 110 cart. 1598/1591 cipher records are not one cipher. Grouped here by sign hand on 110-dpi text strips of the DECODE PDFs; R5481, R5483, R5494, R5525, R5552, R5557, R5566, R5569, R5578 are clear or nearly clear leaves and are left out; the groups are a proxy for keys, not proven keys, and may split further once a key sheet is matched. DECODE: status N/A, no metadata, no decipherment on the leaves.",
-   "why": "Second half of the unread Sforza cipher pool; clear decipherments filed with it would make key recovery likely.",
-   "importance": 4,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Scored from full-page PDFs of every record in the family, viewed 14 Nov 2026 (targets/sforza1598/)",
-   "verify": "Pool and solve; letters may be a shifted alphabet.",
-   "links": [
-    {
-     "label": "DECODE R5500",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5500"
-    },
-    {
-     "label": "DECODE R5553",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5553"
-    }
-   ],
-   "seen": "image",
-   "source": "DECODE Venice/Milan sweep",
-   "prior_art": "open (checked 28 Oct 2026: CATALOGUE.md cat. 292 note; no published readings found)",
-   "decode_ids": [
-    5500,
-    5553
-   ],
-   "needs_archive_scan": "no",
-   "access_note": "scans on DECODE (free login)",
-   "ark": "",
-   "access": "online",
-   "vetting_note": "Blocked: DECODE records (cart. 1598/1591) need login; no other image source. 'Da cifra' leaf unverified.",
-   "vetting": {
-    "date": "2026-11-14",
-    "by": "claude, split of catalogue 1311",
-    "seen": {
-     "kind": "scan",
-     "where": "DECODE R5500, R5553: full-resolution PDFs fetched and viewed 14 Nov 2026 (login cookie)",
-     "extent": "2 records, 2 letters or slips of 1-4 pp.; cursive pseudo-Latin letters (a b f, long s, barred o), superscript letters",
-     "cipher": "Sign-cipher text on the leaf; no decipherment written on or with it (the clear leaves in the box are letters, not decipherments; the Da cifra reading of the vetting note was not confirmed)."
-    },
-    "prior_art": {
-     "decode": "cart. 1597/1598 records N/A on DECODE; images opened, no decipherment on leaves viewed.",
-     "tomokiyo": "Not found: web search 'Sforza chancery ciphers cart. 1597 1598' returned Simonetta rules and Tranchedino codex only.",
-     "lasry": "No Lasry/Meister/Somogyi reading of cart. 1597/1598 letters found.",
-     "edition": "No edition; Simonetta's rules and the Tranchedino codex (Vienna Cod. 2398) are the printed context.",
-     "literature": "Tranchedino codex lists c. 300 Milanese keys; not matched to these letters."
-    },
-    "key_check": "The 93 key sheets of cart. 1598 (DECODE R5235-R5611, record_type 2) and the 115 of cart. 1597 were fetched; none has yet been compared with this family, and no transcription was made.",
-    "duplicates": "Split from catalogue 1311 (same box); sibling box cart. 1597 is catalogue 1310, split into ids 2399-2408 (targets/sforza1597); no shared DECODE records.",
-    "verdict": "open",
-    "key_in_volume": "cart. 1598 key sheets (93 DECODE key records, list in targets/sforza1598/list1598.json); not yet matched to this family."
-   },
-   "repository": "asmi",
-   "scored": "vetted"
-  },
-  {
    "id": 2637,
    "counted": true,
    "year": 1450,
    "date": "15th century (DECODE placeholder 1450)",
-   "title": "Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1598, sign family J (2 records)",
+   "title": "Sforza chancery letter in cipher, ASMi Carteggio Sforzesco cart. 1598, no. 16 (R5490; narrowed from sign family J)",
    "correspondents": "unknown",
    "place": "unknown",
    "language": "Italian",
    "region": "Italy",
    "period": "15th century",
-   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 (cart. 1591 where marked), nos. 16, 19 (DECODE R5490, R5493)",
-   "folio_note": "Sign hand: cursive pseudo-Latin letters with b z, r b, Z. R5490 one page with address leaf; R5493 one page in paragraphs.",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 (cart. 1591 where marked), no. 16 (DECODE R5490)",
+   "folio_note": "Sign hand: cursive pseudo-Latin letters with b z, r b, Z. R5490 one page with address leaf. Narrowed 17 Dec 2026: R5493 (no. 19), filed with it in family J, is in another sign set (R5490 has h-, Z- and y-shaped signs and ach groups and no erit article openings, seen on the image by the review of #2582) and was read (146 of 153 cipher words) with its own key (targets/capituli1520/, issue #2582), which is the key sheet R5311 'Stephanus Taberna' (cart. 1597 no. 11); the R5493 key was not applied to R5490, which has no transcription.",
    "cls": "A",
    "status": "Split from catalogue 1311 on 14 Nov 2026 (targets/sforza1598/): the 110 cart. 1598/1591 cipher records are not one cipher. Grouped here by sign hand on 110-dpi text strips of the DECODE PDFs; R5481, R5483, R5494, R5525, R5552, R5557, R5566, R5569, R5578 are clear or nearly clear leaves and are left out; the groups are a proxy for keys, not proven keys, and may split further once a key sheet is matched. DECODE: status N/A, no metadata, no decipherment on the leaves.",
    "why": "Second half of the unread Sforza cipher pool; clear decipherments filed with it would make key recovery likely.",
@@ -80136,18 +79727,13 @@
     {
      "label": "DECODE R5490",
      "href": "https://de-crypt.org/decrypt-web/RecordsView/5490"
-    },
-    {
-     "label": "DECODE R5493",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5493"
     }
    ],
    "seen": "image",
    "source": "DECODE Venice/Milan sweep",
    "prior_art": "open (checked 28 Oct 2026: CATALOGUE.md cat. 292 note; no published readings found)",
    "decode_ids": [
-    5490,
-    5493
+    5490
    ],
    "needs_archive_scan": "no",
    "access_note": "scans on DECODE (free login)",
@@ -80159,8 +79745,8 @@
     "by": "claude, split of catalogue 1311",
     "seen": {
      "kind": "scan",
-     "where": "DECODE R5490, R5493: full-resolution PDFs fetched and viewed 14 Nov 2026 (login cookie)",
-     "extent": "2 records, 2 letters or slips of 1-4 pp.; cursive pseudo-Latin letters with b z, r b, Z",
+     "where": "DECODE R5490 (R5493 also seen then, now targets/capituli1520): full-resolution PDFs fetched and viewed 14 Nov 2026 (login cookie)",
+     "extent": "1 record (R5490), one page with address leaf; cursive pseudo-Latin letters with b z, r b, Z",
      "cipher": "Sign-cipher text on the leaf; no decipherment written on or with it (the clear leaves in the box are letters, not decipherments; the Da cifra reading of the vetting note was not confirmed)."
     },
     "prior_art": {
@@ -80176,7 +79762,10 @@
     "key_in_volume": "cart. 1598 key sheets (93 DECODE key records, list in targets/sforza1598/list1598.json); not yet matched to this family."
    },
    "repository": "asmi",
-   "scored": "vetted"
+   "scored": "vetted",
+   "known": "Nothing read in R5490. Its former sibling R5493 is in targets/capituli1520/.",
+   "open": "R5490: transcription and key; test the R5493 key (key sheet R5311, cart. 1597 no. 11) on it first.",
+   "as_of": "2026-12-17"
   },
   {
    "id": 2638,
@@ -80258,14 +79847,14 @@
    "counted": true,
    "year": 1450,
    "date": "15th century (DECODE placeholder 1450)",
-   "title": "Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1598, sign family L (5 records)",
+   "title": "Sforza chancery cipher slip, ASMi Carteggio Sforzesco cart. 1598 no. 108, lower slip (R5582; narrowed from sign family L)",
    "correspondents": "unknown",
    "place": "unknown",
    "language": "Italian",
    "region": "Italy",
    "period": "15th century",
-   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 (cart. 1591 where marked), nos. 90, 91, 108, 109, 110 (DECODE R5564, R5565, R5582, R5583, R5584)",
-   "folio_note": "Sign hand: ta, delta, square, double-cross, A f k, H x, superscript letters. Short letters; R5582 is two leaves.",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598, no. 108, lower slip (DECODE R5582)",
+   "folio_note": "The lower of the two slips on the R5582 image (stamped 164): a dense run of cipher with long runs of crossed and barred signs, in another cipher from the upper slip. The upper slip and R5564, R5565, R5583, R5584 (family L) are read in part in targets/genova1458 (17 Dec 2026).",
    "cls": "A",
    "status": "Split from catalogue 1311 on 14 Nov 2026 (targets/sforza1598/): the 110 cart. 1598/1591 cipher records are not one cipher. Grouped here by sign hand on 110-dpi text strips of the DECODE PDFs; R5481, R5483, R5494, R5525, R5552, R5557, R5566, R5569, R5578 are clear or nearly clear leaves and are left out; the groups are a proxy for keys, not proven keys, and may split further once a key sheet is matched. DECODE: status N/A, no metadata, no decipherment on the leaves.",
    "why": "Second half of the unread Sforza cipher pool; clear decipherments filed with it would make key recovery likely.",
@@ -80273,41 +79862,25 @@
    "solvability": 4,
    "difficulty": 3,
    "score_note": "Scored from full-page PDFs of every record in the family, viewed 14 Nov 2026 (targets/sforza1598/)",
-   "verify": "Pool and solve.",
+   "verify": "Family L split on 17 Dec 2026 (issue #2611): the R5582 lower slip is another cipher; try the key sheets of cart. 1597/1598 and Albertoni 97 on it.",
    "links": [
-    {
-     "label": "DECODE R5564",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5564"
-    },
-    {
-     "label": "DECODE R5565",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5565"
-    },
     {
      "label": "DECODE R5582",
      "href": "https://de-crypt.org/decrypt-web/RecordsView/5582"
-    },
-    {
-     "label": "DECODE R5583",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5583"
     }
    ],
    "seen": "image",
    "source": "DECODE Venice/Milan sweep",
    "prior_art": "open (checked 28 Oct 2026: CATALOGUE.md cat. 292 note; no published readings found)",
    "decode_ids": [
-    5564,
-    5565,
-    5582,
-    5583,
-    5584
+    5582
    ],
    "needs_archive_scan": "no",
    "access_note": "scans on DECODE (free login)",
    "ark": "",
-   "known": "Nothing read. prabal-rje recovered one key from the ciphertext alone and decoded R5564, R5565, R5582 p. 1 (rows 1 to 16), R5583 and R5584 (PR #825, 20 Nov 2026; targets/sforza1598/outside_prabal-rje_2026-11-19/): decoded, not read. Our own decoder reproduces his decodes; no key sheet or clear text checks the key. Key not confirmed on R5564 p. 1 and R5583 p. 1 (503 signs on 64 labels, 439 on 51: in the review of PR #825 his key scores below a hill-climb on the shuffled signs).",
-   "open": "A reading in sentences (the decodes have no word division). The rest of R5582 is not covered. His rows were not compared with the images.",
-   "as_of": "2026-11-20",
+   "known": "Nothing read of the lower slip. Family L (R5564, R5565, the R5582 upper slip, R5583, R5584), which this entry held until 17 Dec 2026, is read in part with a key Jakub Frąckiewicz recovered from the ciphertext alone (issue #2611; targets/genova1458, 750 of 773 cipher words); prabal-rje's decode of R5582 p. 1 (PR #825) covers rows 1 to 16, the upper slip, only.",
+   "open": "The lower slip of R5582: not transcribed, no key tried; the family L key does not apply (another sign set, by the contributor and the image).",
+   "as_of": "2026-12-17",
    "access": "online",
    "vetting_note": "Blocked: DECODE records (cart. 1598/1591) need login; no other image source. 'Da cifra' leaf unverified.",
    "vetting": {
@@ -80335,90 +79908,18 @@
    "scored": "vetted"
   },
   {
-   "id": 2640,
-   "counted": true,
-   "year": 1450,
-   "date": "15th century (DECODE placeholder 1450)",
-   "title": "Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1598, sign family M (3 records)",
-   "correspondents": "unknown",
-   "place": "unknown",
-   "language": "Italian",
-   "region": "Italy",
-   "period": "15th century",
-   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 (cart. 1591 where marked), nos. 12, 13, 56 (DECODE R5486, R5487, R5530)",
-   "folio_note": "Sign hand: bz ligature, inverted T, infinity, lambda, hash, square bracket signs; R5487 and R5530 have clear openings. R5486 and R5487 signed by the same hand.",
-   "cls": "A",
-   "status": "Split from catalogue 1311 on 14 Nov 2026 (targets/sforza1598/): the 110 cart. 1598/1591 cipher records are not one cipher. Grouped here by sign hand on 110-dpi text strips of the DECODE PDFs; R5481, R5483, R5494, R5525, R5552, R5557, R5566, R5569, R5578 are clear or nearly clear leaves and are left out; the groups are a proxy for keys, not proven keys, and may split further once a key sheet is matched. DECODE: status N/A, no metadata, no decipherment on the leaves.",
-   "why": "Second half of the unread Sforza cipher pool; clear decipherments filed with it would make key recovery likely.",
-   "importance": 4,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Scored from full-page PDFs of every record in the family, viewed 14 Nov 2026 (targets/sforza1598/)",
-   "verify": "Pool and solve; clear openings as cribs.",
-   "links": [
-    {
-     "label": "DECODE R5486",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5486"
-    },
-    {
-     "label": "DECODE R5487",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5487"
-    },
-    {
-     "label": "DECODE R5530",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5530"
-    }
-   ],
-   "seen": "image",
-   "source": "DECODE Venice/Milan sweep",
-   "prior_art": "open (checked 28 Oct 2026: CATALOGUE.md cat. 292 note; no published readings found)",
-   "decode_ids": [
-    5486,
-    5487,
-    5530
-   ],
-   "needs_archive_scan": "no",
-   "access_note": "scans on DECODE (free login)",
-   "ark": "",
-   "access": "online",
-   "vetting_note": "Blocked: DECODE records (cart. 1598/1591) need login; no other image source. 'Da cifra' leaf unverified.",
-   "vetting": {
-    "date": "2026-11-14",
-    "by": "claude, split of catalogue 1311",
-    "seen": {
-     "kind": "scan",
-     "where": "DECODE R5486, R5487, R5530: full-resolution PDFs fetched and viewed 14 Nov 2026 (login cookie)",
-     "extent": "3 records, 3 letters or slips of 1-4 pp.; bz ligature, inverted T, infinity, lambda, hash, square bracket signs; R5487 and R5530 have clear openings",
-     "cipher": "Sign-cipher text on the leaf; no decipherment written on or with it (the clear leaves in the box are letters, not decipherments; the Da cifra reading of the vetting note was not confirmed)."
-    },
-    "prior_art": {
-     "decode": "cart. 1597/1598 records N/A on DECODE; images opened, no decipherment on leaves viewed.",
-     "tomokiyo": "Not found: web search 'Sforza chancery ciphers cart. 1597 1598' returned Simonetta rules and Tranchedino codex only.",
-     "lasry": "No Lasry/Meister/Somogyi reading of cart. 1597/1598 letters found.",
-     "edition": "No edition; Simonetta's rules and the Tranchedino codex (Vienna Cod. 2398) are the printed context.",
-     "literature": "Tranchedino codex lists c. 300 Milanese keys; not matched to these letters."
-    },
-    "key_check": "The 93 key sheets of cart. 1598 (DECODE R5235-R5611, record_type 2) and the 115 of cart. 1597 were fetched; none has yet been compared with this family, and no transcription was made.",
-    "duplicates": "Split from catalogue 1311 (same box); sibling box cart. 1597 is catalogue 1310, split into ids 2399-2408 (targets/sforza1597); no shared DECODE records.",
-    "verdict": "open",
-    "key_in_volume": "cart. 1598 key sheets (93 DECODE key records, list in targets/sforza1598/list1598.json); not yet matched to this family."
-   },
-   "repository": "asmi",
-   "scored": "vetted"
-  },
-  {
    "id": 2641,
    "counted": true,
    "year": 1450,
    "date": "15th century (DECODE placeholder 1450)",
-   "title": "Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1598, sign family N (2 records)",
+   "title": "Sforza chancery letter in cipher, ASMi Carteggio Sforzesco cart. 1598, sign family N: R5568, slips 2 and 3 (1 record)",
    "correspondents": "unknown",
    "place": "unknown",
    "language": "Italian",
    "region": "Italy",
    "period": "15th century",
-   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 (cart. 1591 where marked), nos. 94, 100 (DECODE R5568, R5574)",
-   "folio_note": "Sign hand: hash, 8, inverted T, T, phi, barred d. R5568 three slips; R5574 one page.",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 (cart. 1591 where marked), no. 94, second and third slips (DECODE R5568)",
+   "folio_note": "R5568 holds three slips in three ciphers. The first is in Blasio de Gradi's key and is read in targets/gradi1461 (17 Dec 2026); slips 2 and 3 are in two other ciphers and are unread. R5574 (one page), formerly here, is read in targets/gradi1461.",
    "cls": "A",
    "status": "Split from catalogue 1311 on 14 Nov 2026 (targets/sforza1598/): the 110 cart. 1598/1591 cipher records are not one cipher. Grouped here by sign hand on 110-dpi text strips of the DECODE PDFs; R5481, R5483, R5494, R5525, R5552, R5557, R5566, R5569, R5578 are clear or nearly clear leaves and are left out; the groups are a proxy for keys, not proven keys, and may split further once a key sheet is matched. DECODE: status N/A, no metadata, no decipherment on the leaves.",
    "why": "Second half of the unread Sforza cipher pool; clear decipherments filed with it would make key recovery likely.",
@@ -80426,30 +79927,25 @@
    "solvability": 3,
    "difficulty": 3,
    "score_note": "Scored from full-page PDFs of every record in the family, viewed 14 Nov 2026 (targets/sforza1598/)",
-   "verify": "Pool and solve.",
+   "verify": "Compare slips 2 and 3 of R5568 with the other sheets of Albertoni 97 (DECODE R2853) and the cart. 1597 key sheets.",
    "links": [
     {
      "label": "DECODE R5568",
      "href": "https://de-crypt.org/decrypt-web/RecordsView/5568"
-    },
-    {
-     "label": "DECODE R5574",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5574"
     }
    ],
    "seen": "image",
    "source": "DECODE Venice/Milan sweep",
    "prior_art": "open (checked 28 Oct 2026: CATALOGUE.md cat. 292 note; no published readings found)",
    "decode_ids": [
-    5568,
-    5574
+    5568
    ],
    "needs_archive_scan": "no",
    "access_note": "scans on DECODE (free login)",
    "ark": "",
-   "known": "Nothing read. prabal-rje recovered a key from the ciphertext alone and decoded R5574 (one page) (PR #825, 20 Nov 2026; targets/sforza1598/outside_prabal-rje_2026-11-19/): decoded, not read. Our own decoder reproduces his decodes; no key sheet or clear text checks the key.",
-   "open": "A reading in sentences (the decodes have no word division). R5568 is not covered. His rows were not compared with the images.",
-   "as_of": "2026-11-20",
+   "known": "R5568 slip 1 and R5574 are read with the key 'Cum nobili Blasio de Gradi' (Albertoni 97, DECODE R2853 P97) in targets/gradi1461 (contributed by Jakub Frąckiewicz, issue #2572, 17 Dec 2026). Slips 2 and 3 of R5568 are in other ciphers: nothing read.",
+   "open": "Slips 2 and 3 of R5568: the two keys and a transcription.",
+   "as_of": "2026-12-17",
    "access": "online",
    "vetting_note": "Blocked: DECODE records (cart. 1598/1591) need login; no other image source. 'Da cifra' leaf unverified.",
    "vetting": {
@@ -93814,7 +93310,7 @@
   },
   {
    "id": 3131,
-   "counted": true,
+   "counted": false,
    "year": 1915,
    "date": "March 5, 1915",
    "title": "SHD 1K686, March 5, 1915 (MA v PA, 1500)",
@@ -93827,7 +93323,7 @@
    "seen": "catalogue",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Listed as undeciphered by the WWI Cipher Repository.",
+   "status": "Modern decryption by Vincent Johansson (December 2026) on the WWI Cipher Repository: single transposition, 13 columns, the EISERNES KREUZ order with the two R ranks exchanged. Deciphered in part here independently (targets/eiserneskreuz1915), classed read from existing decipherment.",
    "why": "Western Front 1914–1915",
    "repository": "shd",
    "links": [
@@ -93844,7 +93340,9 @@
    "solvability": 3,
    "difficulty": 4,
    "scored": "rule",
-   "score_note": "Provisional WWI score from source metadata. Importance reflects named wartime operation, command traffic or diplomatic episode in the series. Solvability and difficulty reflect the material listed: UBCHI (double transposition) has a layered system; the source index lists 20 deciphered messages under that system."
+   "score_note": "Provisional WWI score from source metadata. Importance reflects named wartime operation, command traffic or diplomatic episode in the series. Solvability and difficulty reflect the material listed: UBCHI (double transposition) has a layered system; the source index lists 20 deciphered messages under that system.",
+   "outcome": "read elsewhere: a modern decryption by Vincent Johansson, in George Lasry's WWI Cipher Repository (read from existing decipherment); independent partial reading in targets/eiserneskreuz1915",
+   "note": "Off George Lasry's undeciphered list when checked on 16 Dec 2026: his page gives Vincent Johansson's modern decryption. Not counted. The order was also recovered here by a separate search (eiserneskreuz1915, no write-up page)."
   },
   {
    "id": 3132,
@@ -93882,7 +93380,7 @@
   },
   {
    "id": 3133,
-   "counted": true,
+   "counted": false,
    "year": 1915,
    "date": "March 11, 1915",
    "title": "SHD 1K686, March 11, 1915 (SA v NA, 1417)",
@@ -93895,7 +93393,7 @@
    "seen": "catalogue",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Listed as undeciphered by the WWI Cipher Repository.",
+   "status": "Modern decryption by Mark Allan (December 2026) on the WWI Cipher Repository: double transposition, key EISERNES KREUZ, nulls BO. Deciphered in part here independently (targets/eiserneskreuz1915, free search of 15 Dec 2026), classed read from existing decipherment.",
    "why": "Western Front 1914–1915",
    "repository": "shd",
    "links": [
@@ -93912,11 +93410,13 @@
    "solvability": 3,
    "difficulty": 4,
    "scored": "rule",
-   "score_note": "Provisional WWI score from source metadata. Importance reflects named wartime operation, command traffic or diplomatic episode in the series. Solvability and difficulty reflect the material listed: UBCHI (double transposition) has a layered system; the source index lists 20 deciphered messages under that system."
+   "score_note": "Provisional WWI score from source metadata. Importance reflects named wartime operation, command traffic or diplomatic episode in the series. Solvability and difficulty reflect the material listed: UBCHI (double transposition) has a layered system; the source index lists 20 deciphered messages under that system.",
+   "outcome": "read elsewhere: a modern decryption by Mark Allan, in George Lasry's WWI Cipher Repository (read from existing decipherment); independent partial reading in targets/eiserneskreuz1915",
+   "note": "Off George Lasry's undeciphered list when checked on 17 Dec 2026 (absent on 16 Dec): his page gives Mark Allan's modern decryption, same key and raw output as the independent search here. Not counted; no write-up page."
   },
   {
    "id": 3134,
-   "counted": true,
+   "counted": false,
    "year": 1915,
    "date": "March 12, 1915",
    "title": "SHD 1K686, March 12, 1915 (SA v NA, 0410)",
@@ -93929,7 +93429,7 @@
    "seen": "catalogue",
    "source": "WWI Cipher Repository",
    "access": "online",
-   "status": "Listed as undeciphered by the WWI Cipher Repository.",
+   "status": "Modern decryption by Mark Allan (December 2026) on the WWI Cipher Repository: double transposition, key EISERNES KREUZ, nulls KA. Decoded here independently with the same key (targets/eiserneskreuz1915), not read here as sentences; classed read from existing decipherment.",
    "why": "Western Front 1914–1915",
    "repository": "shd",
    "links": [
@@ -93946,7 +93446,9 @@
    "solvability": 3,
    "difficulty": 4,
    "scored": "rule",
-   "score_note": "Provisional WWI score from source metadata. Importance reflects named wartime operation, command traffic or diplomatic episode in the series. Solvability and difficulty reflect the material listed: UBCHI (double transposition) has a layered system; the source index lists 20 deciphered messages under that system."
+   "score_note": "Provisional WWI score from source metadata. Importance reflects named wartime operation, command traffic or diplomatic episode in the series. Solvability and difficulty reflect the material listed: UBCHI (double transposition) has a layered system; the source index lists 20 deciphered messages under that system.",
+   "outcome": "read elsewhere: a modern decryption by Mark Allan, in George Lasry's WWI Cipher Repository (read from existing decipherment); decoded, not read, in targets/eiserneskreuz1915",
+   "note": "Off George Lasry's undeciphered list when checked on 17 Dec 2026 (absent on 16 Dec): his page gives Mark Allan's modern decryption, same key and raw output as the independent search here. Not counted; no write-up page."
   },
   {
    "id": 3135,
@@ -182432,6 +181934,7 @@
    "difficulty": 2,
    "score_note": "Short target with substantial local codebook evidence in adjacent sheets. Several individual letters should be checked against the high-resolution scan.",
    "verify": "Transcribe the final line directly from PDF p. 188. The known equivalent BECOX = EN surfaces on the worksheet for no. 49 at p. 198. Compare the rest to the code mappings across pp. 1–350 and test any recovered text against the corresponding press report, not just its general subject.",
+   "outcome": "attempted, open: decoded, not read; the seven groups decoded with the dealba1948 code tables (read with known key), three words direct, three restored, an end marker (targets/urdaneta1947; no write-up)",
    "source": "Official Mexico foreign ministry diplomatic inventory and original Transradio embassy scan, AEMCHI-1-3 PDF p. 188.",
    "links": [
     {
@@ -213517,6 +213020,9 @@
    "seen": "image",
    "access": "image",
    "needs_archive_scan": "no",
+   "known": "targets/alvarado1920 (17 Dec 2026, from akmathes, PR #1893 head 93691b94c): Palermo key recovered from the ciphertext, confirmed by the UNM 4490 key card; 45 of 73 cipher words read (61.6%). Write-up pending.",
+   "open": "The 28 holes of 5507 (targets/alvarado1920/NOTES.md, Remaining gaps). Workable (escalation of 17 Dec 2026): most of the 24 repaired words differ from the needed cipher letters by easily confused shapes (c/e, h/k, i/y, o/n), to be re-read on the scan; the El Colegio de México copy linked here not yet opened. Then the write-up and its claims review; catalogue removal when the page exists.",
+   "as_of": "2026-12-17",
    "vetting": {
     "date": "2026-12-08",
     "by": "dbourdeau with Codex",
@@ -221834,6 +221340,9 @@
    "seen": "image",
    "access": "image",
    "needs_archive_scan": "no",
+   "known": "targets/alvarado1916 (17 Dec 2026, from akmathes, PR #1893 head 93691b94c): Marte key recovered with the crib tengo from the clear frame of 5783; 10 of 17 cipher words read. Write-up pending.",
+   "open": "The 7 holes of 5652 (targets/alvarado1916/NOTES.md, Remaining gaps); the write-up and its claims review; catalogue removal when the page exists.",
+   "as_of": "2026-12-17",
    "vetting": {
     "date": "2026-12-08",
     "by": "dbourdeau with Codex",
@@ -221903,6 +221412,9 @@
    "seen": "image",
    "access": "image",
    "needs_archive_scan": "no",
+   "known": "targets/alvarado1916 (17 Dec 2026, from akmathes, PR #1893 head 93691b94c): read with the Marte key; 59 of 96 cipher words read, 25 of the words estimated where the cipher is not divided. Write-up pending.",
+   "open": "The holes and the undivided stretches of 5661 (targets/alvarado1916/NOTES.md, Remaining gaps). Workable (escalation of 17 Dec 2026): a group-by-group phase search gives sense in most of ff. 38-39 (phase_search_5661.txt), to be checked on the figures and adopted in the reading; the El Colegio de México copy of item 502 (pp. 37-39) not yet compared. Then the write-up and its claims review; catalogue removal when the page exists.",
+   "as_of": "2026-12-17",
    "vetting": {
     "date": "2026-12-08",
     "by": "dbourdeau with Codex",
@@ -221925,75 +221437,6 @@
     "searches": [
      {
       "query": "Salvador Alvarado Álvaro Obregón 1916-05-05 telegrama cifrado FAPECFT 502 37–39",
-      "result": "Original image reviewed. No equivalent public complete plaintext located for the target cipher."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
-   "id": 5663,
-   "counted": true,
-   "year": 1916,
-   "date": "1916-05-05",
-   "title": "Sender unsigned on surviving sheet to Venustiano Carranza, Agencia Confidencial Washington cipher telegram, 5 May 1916",
-   "correspondents": "Sender unsigned on surviving sheet → Venustiano Carranza",
-   "place": "Ciudad Juárez, Chihuahua → Mexico City, Mexico",
-   "language": "Spanish framing with five-letter cipher",
-   "region": "Americas",
-   "period": "1901-1950",
-   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 76, fol. 48, UNM item 502.",
-   "folio_note": "A clear discussion reports that Obregón, Scott and senior Mexican officers see a path to U.S. troop withdrawal. The lower half switches to letter groups labeled Clave Agencia confidencial Washington. The surviving sheet ends within the coded matter, with no signature visible.",
-   "cls": "B",
-   "status": "Cipher visually verified on the original. The exact El Colegio de México parallel contains the same ciphertext. This appears to be a separate correspondent’s report about Obregón, with a different cipher format from the surrounding numeric ministerial messages.",
-   "why": "A separately identifiable original cipher telegram in the Álvaro Obregón papers.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Legible numeric passages with a clear service header or identifying filing context.",
-   "verify": "Compare the original facsimile and the associated messages before transcribing.",
-   "source": "Fideicomiso Archivos Plutarco Elías Calles y Fernando Torreblanca. Digitized by the University of New Mexico Libraries and archival partners.",
-   "links": [
-    {
-     "label": "UNM original facsimile, page 48",
-     "href": "https://econtent.unm.edu/digital/api/collection/fapecft/id/502/download#page=48"
-    },
-    {
-     "label": "UNM archive item description",
-     "href": "https://econtent.unm.edu/digital/collection/fapecft/id/502"
-    },
-    {
-     "label": "El Colegio de México parallel copy",
-     "href": "https://repositorio.colmex.mx/downloads/tq57nt46m?locale=es#page=48"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://econtent.unm.edu/digital/api/collection/fapecft/id/502/download#page=48",
-     "extent": "A clear discussion reports that Obregón, Scott and senior Mexican officers see a path to U.S. troop withdrawal. The lower half switches to letter groups labeled Clave Agencia confidencial Washington. The surviving sheet ends within the coded matter, with no signature visible.",
-     "cipher": "RNOMO ZHBRP MCPJQ OTMQW QBPQB"
-    },
-    "prior_art": {
-     "decode": "No exact existing record located in the local catalogue checks.",
-     "tomokiyo": "No exact public reading located.",
-     "lasry": "No exact public reading located.",
-     "edition": "The exact El Colegio de México parallel contains the same ciphertext. This appears to be a separate correspondent’s report about Obregón, with a different cipher format from the surrounding numeric ministerial messages.",
-     "literature": "Checked the current Cyphersolver catalogue and the 1918 Mexican diplomatic documentary edition Libro Rojo (conference sequence pp.170–192), plus exact subject or archival searches."
-    },
-    "key_check": "The typist identifies the Washington Confidential Agency’s key, with no table or same-message clear text in the dossier.",
-    "duplicates": "The exact El Colegio de México parallel contains the same ciphertext. This appears to be a separate correspondent’s report about Obregón, with a different cipher format from the surrounding numeric ministerial messages.",
-    "searches": [
-     {
-      "query": "Sender unsigned on surviving sheet Venustiano Carranza 1916-05-05 telegrama cifrado FAPECFT 502 48",
       "result": "Original image reviewed. No equivalent public complete plaintext located for the target cipher."
      }
     ]
@@ -227608,136 +227051,6 @@
    "repository": "bnf"
   },
   {
-   "id": 5754,
-   "counted": true,
-   "year": 1916,
-   "date": "1916-05-07",
-   "title": "Juan N. Amador to Luis Cabrera, cipher telegram on the Scott conference, 7 May 1916",
-   "correspondents": "Juan N. Amador → Luis Cabrera",
-   "place": "Ciudad Juárez, Chihuahua → Mexico City",
-   "language": "Spanish framing with letter-group cipher",
-   "region": "Americas",
-   "period": "1901-1950",
-   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 78, fol. 23, UNM item 504.",
-   "folio_note": "Signed urgent telegram to the secretary of Finance at Hotel Isabel. Amador says he personally accompanied Obregón in the conference with Scott and switches to five-letter ciphertext in two places.",
-   "cls": "B",
-   "status": "Open cipher verified in the original facsimile. Libro Rojo No. 41 includes Amador’s note of agreement appended to a separately addressed Obregón report. This independent communication went to Cabrera. The opposite direction wire of 8 May is at UNM 505 ff.79–81.",
-   "why": "A separately identifiable original cipher telegram in the Álvaro Obregón papers.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Legible numeric passages with a clear service header or identifying filing context.",
-   "verify": "Compare the original facsimile and the associated messages before transcribing.",
-   "source": "Fideicomiso Archivos Plutarco Elías Calles y Fernando Torreblanca. Digitized by the University of New Mexico Libraries and archival partners.",
-   "links": [
-    {
-     "label": "UNM original facsimile, page 23",
-     "href": "https://econtent.unm.edu/digital/api/collection/fapecft/id/504/download#page=23"
-    },
-    {
-     "label": "UNM archive item description",
-     "href": "https://econtent.unm.edu/digital/collection/fapecft/id/504"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://econtent.unm.edu/digital/api/collection/fapecft/id/504/download#page=23",
-     "extent": "Signed urgent telegram to the secretary of Finance at Hotel Isabel. Amador says he personally accompanied Obregón in the conference with Scott and switches to five-letter ciphertext in two places.",
-     "cipher": "Five-letter groups follow Es necesario que se penetre usted and again after Obrar con."
-    },
-    "prior_art": {
-     "decode": "No exact existing record located in the local catalogue checks.",
-     "tomokiyo": "No exact public reading located.",
-     "lasry": "No exact public reading located.",
-     "edition": "Libro Rojo No. 41 includes Amador’s note of agreement appended to a separately addressed Obregón report. This independent communication went to Cabrera. The opposite direction wire of 8 May is at UNM 505 ff.79–81.",
-     "literature": "Current catalogue, relevant contemporary documentation in Libro Rojo and exact topical searches checked for an equivalent reading."
-    },
-    "key_check": "No complete working key or matching plaintext was located for the coded portion.",
-    "duplicates": "Libro Rojo No. 41 includes Amador’s note of agreement appended to a separately addressed Obregón report. This independent communication went to Cabrera. The opposite direction wire of 8 May is at UNM 505 ff.79–81.",
-    "searches": [
-     {
-      "query": "Juan N. Amador Luis Cabrera 7 May 1916 telegrama cifrado FAPECFT 504 fol. 23",
-      "result": "Original image checked and no equivalent full reading identified."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
-   "id": 5756,
-   "counted": true,
-   "year": 1916,
-   "date": "1916-05",
-   "title": "Andrés C. García to Cándido Aguilar, El Paso consular cipher telegram No. 15, May 1916",
-   "correspondents": "Andrés C. García → Cándido Aguilar",
-   "place": "El Paso, Texas → Mexico City",
-   "language": "Spanish framing with letter-group cipher",
-   "region": "Americas",
-   "period": "1901-1950",
-   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 78, fol. 38, UNM item 504.",
-   "folio_note": "Official sealed one-sheet signed Andrés C. García with routing to the secretary of Foreign Affairs. Short letter groups open after Agente en, followed by a longer passage after infórmame ayer pasaron. The day is faint in the telegram’s header and inferred from the 7 May archive sequence.",
-   "cls": "B",
-   "status": "Open cipher verified in the original facsimile. Libro Rojo prints García’s 9 March Columbus message and details on his role interpreting the conferences. This wire uses a different recipient from the 9 March piece and a distinct coded report.",
-   "why": "A separately identifiable original cipher telegram in the Álvaro Obregón papers.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Legible numeric passages with a clear service header or identifying filing context.",
-   "verify": "Compare the original facsimile and the associated messages before transcribing.",
-   "source": "Fideicomiso Archivos Plutarco Elías Calles y Fernando Torreblanca. Digitized by the University of New Mexico Libraries and archival partners.",
-   "links": [
-    {
-     "label": "UNM original facsimile, page 38",
-     "href": "https://econtent.unm.edu/digital/api/collection/fapecft/id/504/download#page=38"
-    },
-    {
-     "label": "UNM archive item description",
-     "href": "https://econtent.unm.edu/digital/collection/fapecft/id/504"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://econtent.unm.edu/digital/api/collection/fapecft/id/504/download#page=38",
-     "extent": "Official sealed one-sheet signed Andrés C. García with routing to the secretary of Foreign Affairs. Short letter groups open after Agente en, followed by a longer passage after infórmame ayer pasaron. The day is faint in the telegram’s header and inferred from the 7 May archive sequence.",
-     "cipher": "SVGBFUBC, then SZWSBPWTX SXEZV WPCSVW after infórmame ayer pasaron."
-    },
-    "prior_art": {
-     "decode": "No exact existing record located in the local catalogue checks.",
-     "tomokiyo": "No exact public reading located.",
-     "lasry": "No exact public reading located.",
-     "edition": "Libro Rojo prints García’s 9 March Columbus message and details on his role interpreting the conferences. This wire uses a different recipient from the 9 March piece and a distinct coded report.",
-     "literature": "Current catalogue, relevant contemporary documentation in Libro Rojo and exact topical searches checked for an equivalent reading."
-    },
-    "key_check": "No complete working key or matching plaintext was located for the coded portion.",
-    "duplicates": "Libro Rojo prints García’s 9 March Columbus message and details on his role interpreting the conferences. This wire uses a different recipient from the 9 March piece and a distinct coded report.",
-    "searches": [
-     {
-      "query": "Andrés C. García Cándido Aguilar 7 May 1916 telegrama cifrado FAPECFT 504 fol. 38",
-      "result": "Original image checked and no equivalent full reading identified."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
    "id": 5761,
    "counted": true,
    "year": 1916,
@@ -227772,6 +227085,9 @@
    "seen": "image",
    "access": "image",
    "needs_archive_scan": "no",
+   "known": "targets/alvarado1916 (17 Dec 2026, from akmathes, PR #1893 head 93691b94c): read with the Marte key; 17 of 19 cipher words read. Write-up pending.",
+   "open": "The 2 holes of 5761 (targets/alvarado1916/NOTES.md, Remaining gaps); the second Obregón draft in Clave Marte on f. 4 (this entry's vetting) not yet transcribed or tried; the write-up and its claims review; catalogue removal when the page exists.",
+   "as_of": "2026-12-17",
    "vetting": {
     "date": "2026-12-08",
     "by": "dbourdeau with Codex",
@@ -227794,71 +227110,6 @@
     "searches": [
      {
       "query": "Álvaro Obregón Salvador Alvarado 8 May 1916 telegrama cifrado FAPECFT 505 fol. 52",
-      "result": "Original image checked and no equivalent full reading identified."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
-   "id": 5765,
-   "counted": true,
-   "year": 1916,
-   "date": "1916-05-08",
-   "title": "Luis Cabrera to Juan N. Amador, cipher telegram on territorial and conference issues, 8 May 1916",
-   "correspondents": "Luis Cabrera → Juan N. Amador",
-   "place": "Mexico City → Ciudad Juárez, Chihuahua",
-   "language": "Spanish framing with letter-group cipher",
-   "region": "Americas",
-   "period": "1901-1950",
-   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 79, fols. 79–81, UNM item 505.",
-   "folio_note": "The 9:45 p.m. government dispatch addressed to the undersecretary is signed Luis Cabrera and begins HOY HABLÉ before switching to three folios of five-letter groups. There is intermittent clear framing.",
-   "cls": "B",
-   "status": "Open cipher verified in the original facsimile. Amador’s short opposite-direction cipher of 7 May is separately filed under UNM 504 f.23. The next 8 May manuscript cipher has different handwriting and body. Libro Rojo does not print an exact Cabrera to Amador wire with these opening words.",
-   "why": "A separately identifiable original cipher telegram in the Álvaro Obregón papers.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Legible numeric passages with a clear service header or identifying filing context.",
-   "verify": "Compare the original facsimile and the associated messages before transcribing.",
-   "source": "Fideicomiso Archivos Plutarco Elías Calles y Fernando Torreblanca. Digitized by the University of New Mexico Libraries and archival partners.",
-   "links": [
-    {
-     "label": "UNM original facsimile, page 79",
-     "href": "https://econtent.unm.edu/digital/api/collection/fapecft/id/505/download#page=79"
-    },
-    {
-     "label": "UNM archive item description",
-     "href": "https://econtent.unm.edu/digital/collection/fapecft/id/505"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://econtent.unm.edu/digital/api/collection/fapecft/id/505/download#page=79",
-     "extent": "The 9:45 p.m. government dispatch addressed to the undersecretary is signed Luis Cabrera and begins HOY HABLÉ before switching to three folios of five-letter groups. There is intermittent clear framing.",
-     "cipher": "OQZJY ZYOR WIVCL"
-    },
-    "prior_art": {
-     "decode": "No exact existing record located in the local catalogue checks.",
-     "tomokiyo": "No exact public reading located.",
-     "lasry": "No exact public reading located.",
-     "edition": "Amador’s short opposite-direction cipher of 7 May is separately filed under UNM 504 f.23. The next 8 May manuscript cipher has different handwriting and body. Libro Rojo does not print an exact Cabrera to Amador wire with these opening words.",
-     "literature": "Current catalogue, relevant contemporary documentation in Libro Rojo and exact topical searches checked for an equivalent reading."
-    },
-    "key_check": "No complete working key or matching plaintext was located for the coded portion.",
-    "duplicates": "Amador’s short opposite-direction cipher of 7 May is separately filed under UNM 504 f.23. The next 8 May manuscript cipher has different handwriting and body. Libro Rojo does not print an exact Cabrera to Amador wire with these opening words.",
-    "searches": [
-     {
-      "query": "Luis Cabrera Juan N. Amador 8 May 1916 telegrama cifrado FAPECFT 505 fols. 79–81",
       "result": "Original image checked and no equivalent full reading identified."
      }
     ]
@@ -227925,201 +227176,6 @@
      {
       "query": "Álvaro Obregón Plutarco Elías Calles 10 May 1916 telegrama cifrado FAPECFT 507 fol. 35",
       "result": "Original image checked and no equivalent full reading identified."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
-   "id": 5782,
-   "counted": true,
-   "year": 1916,
-   "date": "1916-05-08",
-   "title": "Luis Cabrera to Juan N. Amador, handwritten cipher telegram No. 623, 8 May 1916",
-   "correspondents": "Luis Cabrera → Juan N. Amador",
-   "place": "Mexico City → Ciudad Juárez, Chihuahua",
-   "language": "Spanish framing with letter-group cipher",
-   "region": "Americas",
-   "period": "1901-1950",
-   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 79, fols. 82–89, UNM item 505.",
-   "folio_note": "Eight original handwritten sheets of five-letter groups mixed with clear words. The first sheet is headed 8 May and addresses Juan N. Amador. Luis Cabrera’s signature is faint at the end of f.89.",
-   "cls": "B",
-   "status": "Open cipher verified in the original facsimile. The neighboring No. 671 (ff.79–81) begins Hoy hablé and has its own earlier closing, number and typewritten body. No. 623 is a separately numbered response.",
-   "why": "A separately identifiable original cipher telegram in the Álvaro Obregón papers.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Legible numeric passages with a clear service header or identifying filing context.",
-   "verify": "Compare the original facsimile and the associated messages before transcribing.",
-   "source": "Fideicomiso Archivos Plutarco Elías Calles y Fernando Torreblanca. Digitized by the University of New Mexico Libraries and archival partners.",
-   "links": [
-    {
-     "label": "UNM original facsimile, PDF page 82",
-     "href": "https://econtent.unm.edu/digital/api/collection/fapecft/id/505/download#page=82"
-    },
-    {
-     "label": "UNM archive item description",
-     "href": "https://econtent.unm.edu/digital/collection/fapecft/id/505"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://econtent.unm.edu/digital/api/collection/fapecft/id/505/download#page=82",
-     "extent": "Eight original handwritten sheets of five-letter groups mixed with clear words. The first sheet is headed 8 May and addresses Juan N. Amador. Luis Cabrera’s signature is faint at the end of f.89.",
-     "cipher": "After Enterado su telegrama ayer, the coded run begins on f.82 and continues to f.89."
-    },
-    "prior_art": {
-     "decode": "No exact existing record located in the local catalogue checks.",
-     "tomokiyo": "No exact public reading located.",
-     "lasry": "No exact public reading located.",
-     "edition": "The neighboring No. 671 (ff.79–81) begins Hoy hablé and has its own earlier closing, number and typewritten body. No. 623 is a separately numbered response.",
-     "literature": "Current catalogue, relevant contemporary documentation in Libro Rojo and exact topical searches checked for an equivalent reading."
-    },
-    "key_check": "No complete working key or matching plaintext was located for the coded portion.",
-    "duplicates": "The neighboring No. 671 (ff.79–81) begins Hoy hablé and has its own earlier closing, number and typewritten body. No. 623 is a separately numbered response.",
-    "searches": [
-     {
-      "query": "Luis Cabrera Juan N. Amador 8 May 1916 telegrama cifrado 505",
-      "result": "Exact archive scan reviewed. No matching public complete reading located."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
-   "id": 5783,
-   "counted": true,
-   "year": 1916,
-   "date": "1916-05-04",
-   "title": "José A. González via José Agustín Castro and Ignacio L. Pesqueira to Álvaro Obregón, cipher report by the military commander of Chiapas, 4 May 1916",
-   "correspondents": "José A. González via José Agustín Castro and Ignacio L. Pesqueira → Álvaro Obregón",
-   "place": "Chiapas → Oaxaca → Mexico City → Ciudad Juárez, Chihuahua",
-   "language": "Spanish framing with numeric cipher",
-   "region": "Americas",
-   "period": "1901-1950",
-   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 79, fol. 95, UNM item 505.",
-   "folio_note": "The 8 May official telegram is Pesqueira’s forwarding of a 7 May message from Castro about a cipher report from Colonel José A. González dated 4 May. It retains the inner numerical text and explains that it uses Castro’s direct key with Obregón.",
-   "cls": "B",
-   "status": "Open cipher verified in the original facsimile. A separately sent 4 May Castro dispatch in UNM 501 ff.1–2 uses the same geographical subject but begins with Castro’s report of military operations. The 9 May reciphered Mexican cabinet forwarding at UNM 506 ff.76–77 may include one of these reports and is not separately counted.",
-   "why": "A separately identifiable original cipher telegram in the Álvaro Obregón papers.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Legible numeric passages with a clear service header or identifying filing context.",
-   "verify": "Compare the original facsimile and the associated messages before transcribing.",
-   "source": "Fideicomiso Archivos Plutarco Elías Calles y Fernando Torreblanca. Digitized by the University of New Mexico Libraries and archival partners.",
-   "links": [
-    {
-     "label": "UNM original facsimile, PDF page 95",
-     "href": "https://econtent.unm.edu/digital/api/collection/fapecft/id/505/download#page=95"
-    },
-    {
-     "label": "UNM archive item description",
-     "href": "https://econtent.unm.edu/digital/collection/fapecft/id/505"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://econtent.unm.edu/digital/api/collection/fapecft/id/505/download#page=95",
-     "extent": "The 8 May official telegram is Pesqueira’s forwarding of a 7 May message from Castro about a cipher report from Colonel José A. González dated 4 May. It retains the inner numerical text and explains that it uses Castro’s direct key with Obregón.",
-     "cipher": "The first numeric line follows Honrome participar a vd. tengo conocimiento que ayer."
-    },
-    "prior_art": {
-     "decode": "No exact existing record located in the local catalogue checks.",
-     "tomokiyo": "No exact public reading located.",
-     "lasry": "No exact public reading located.",
-     "edition": "A separately sent 4 May Castro dispatch in UNM 501 ff.1–2 uses the same geographical subject but begins with Castro’s report of military operations. The 9 May reciphered Mexican cabinet forwarding at UNM 506 ff.76–77 may include one of these reports and is not separately counted.",
-     "literature": "Current catalogue, relevant contemporary documentation in Libro Rojo and exact topical searches checked for an equivalent reading."
-    },
-    "key_check": "No complete working key or matching plaintext was located for the coded portion.",
-    "duplicates": "A separately sent 4 May Castro dispatch in UNM 501 ff.1–2 uses the same geographical subject but begins with Castro’s report of military operations. The 9 May reciphered Mexican cabinet forwarding at UNM 506 ff.76–77 may include one of these reports and is not separately counted.",
-    "searches": [
-     {
-      "query": "José A. González via José Agustín Castro and Ignacio L. Pesqueira Álvaro Obregón 4 May 1916 telegrama cifrado 505",
-      "result": "Exact archive scan reviewed. No matching public complete reading located."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
-   "id": 5785,
-   "counted": true,
-   "year": 1916,
-   "date": "1916-05-11",
-   "title": "Ignacio C. Enríquez to Álvaro Obregón, cipher telegram No. 17 requesting a meeting, 11 May 1916",
-   "correspondents": "Ignacio C. Enríquez → Álvaro Obregón",
-   "place": "Chihuahua → Ciudad Juárez, Chihuahua",
-   "language": "Spanish framing with numeric cipher",
-   "region": "Americas",
-   "period": "1901-1950",
-   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 82, fol. 45, UNM item 508.",
-   "folio_note": "Signed ENRÍQUEZ by the interim governor of Chihuahua, service number 17. It asks Obregón for notice of his return south because of several issues described in cipher.",
-   "cls": "B",
-   "status": "Open cipher verified in the original facsimile. The same governor, fully identified in earlier UNM 501 f.73, addresses the minister on a different subject in clear traffic. No exact reading was located for No. 17.",
-   "why": "A separately identifiable original cipher telegram in the Álvaro Obregón papers.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Legible numeric passages with a clear service header or identifying filing context.",
-   "verify": "Compare the original facsimile and the associated messages before transcribing.",
-   "source": "Fideicomiso Archivos Plutarco Elías Calles y Fernando Torreblanca. Digitized by the University of New Mexico Libraries and archival partners.",
-   "links": [
-    {
-     "label": "UNM original facsimile, PDF page 45",
-     "href": "https://econtent.unm.edu/digital/api/collection/fapecft/id/508/download#page=45"
-    },
-    {
-     "label": "UNM archive item description",
-     "href": "https://econtent.unm.edu/digital/collection/fapecft/id/508"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://econtent.unm.edu/digital/api/collection/fapecft/id/508/download#page=45",
-     "extent": "Signed ENRÍQUEZ by the interim governor of Chihuahua, service number 17. It asks Obregón for notice of his return south because of several issues described in cipher.",
-     "cipher": "12.04.15.32.69.40.08.19.78.85.11.13.12.69.26.02.66"
-    },
-    "prior_art": {
-     "decode": "No exact existing record located in the local catalogue checks.",
-     "tomokiyo": "No exact public reading located.",
-     "lasry": "No exact public reading located.",
-     "edition": "The same governor, fully identified in earlier UNM 501 f.73, addresses the minister on a different subject in clear traffic. No exact reading was located for No. 17.",
-     "literature": "Current catalogue, relevant contemporary documentation in Libro Rojo and exact topical searches checked for an equivalent reading."
-    },
-    "key_check": "No complete working key or matching plaintext was located for the coded portion.",
-    "duplicates": "The same governor, fully identified in earlier UNM 501 f.73, addresses the minister on a different subject in clear traffic. No exact reading was located for No. 17.",
-    "searches": [
-     {
-      "query": "Ignacio C. Enríquez Álvaro Obregón 11 May 1916 telegrama cifrado 508",
-      "result": "Exact archive scan reviewed. No matching public complete reading located."
      }
     ]
    },
@@ -254747,7 +253803,7 @@
      "tomokiyo": "The exact message did not surface with Cryptiana and Tomokiyo name queries.",
      "lasry": "The exact message did not surface with Lasry name queries.",
      "edition": "The June 2022 article dates the four-line scan to 23 July. The November 2026 version repeats LDKX at its first line break. Neither witness supplies a reading.",
-     "literature": "Schmeh, Dunin and Leach's November 2026 status remains open. The 4 December examination compares print variants and does not publish a decipherment."
+     "literature": "Schmeh, Dunin and Leach's November 2026 status remains open. The 4 December examination compares print variants and does not publish a decipherment. 16 Dec 2026, issue #2543 (eighthball888, signing as Luxia): a keyboard-geometry analysis reports that the 77 letters alternate hands more than shuffles of themselves (the posted script reproduces; not corrected for its many metrics and layouts; it does not identify a machine); not a reading, and not adopted as an outcome."
     },
     "key_check": "The published analyses suggest several candidates for cipher type without a reproducible key or readable text.",
     "duplicates": "Checked catalogue and intake for the name, address and exact opening. Treat both typesettings as the same advertisement.",
@@ -411537,7 +410593,8 @@
     ]
    },
    "repository": "unidentified",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "attempted, open"
   },
   {
    "id": 8568,
@@ -411621,91 +410678,8 @@
     ]
    },
    "repository": "unidentified",
-   "scored": "vetted"
-  },
-  {
-   "id": 8569,
-   "counted": true,
-   "year": 1907,
-   "date": "1907-05-23 (received)",
-   "title": "Lu Zhengxiang’s Hague telegram on request for Shi Shaochang to assist the delegation, 1907-05-23",
-   "correspondents": "Lu Zhengxiang (陸徵祥) to the Qing Ministry of Foreign Affairs (外務部)",
-   "place": "The Hague to Peking (Beijing)",
-   "language": "Chinese probable, five-digit groups",
-   "region": "Other",
-   "period": "1901-1950",
-   "shelfmark": "晚清國際會議檔案, vol. 2, item 96, printed pp. 518–519",
-   "folio_note": "Volume 2, part 4, PDF p. 27 has the receiving docket. Part 4, PDF p. 28 preserves the original telegram.",
-   "cls": "B",
-   "status": "Handwritten five-digit groups on a printed telegraph form addressed to Peking. Tentative horizontal sample 07943 49269 82081 20708. No running gloss visible. The form has seven rows, the last short. The ministry wire in item 97 concerns the land warfare convention, and item 94 has a different opening. Volume 1 index, PDF p. 29, identifies item 96 as 電碼. The subject is a description. Neither docket nor adjacent file supplies a continuous reading of this form.",
-   "why": "Item 96 has its own indexed docket and body. The form has seven rows, the last short. The ministry wire in item 97 concerns the land warfare convention, and item 94 has a different opening. No registry or issue match for this form and numeric sample. The earlier Hague review covers later item numbers in volume 2.",
-   "importance": 3,
-   "solvability": 2,
-   "difficulty": 4,
-   "score_note": "Original numeric traffic with a dated subject heading. Regrouping the tentative sample into 0794 3492 6982 0812 0708 gives 商灘鏦喇吻 (Taiwan) and 商滩锑喇吻 (mainland) with the Unihan tables. Neither gives a coherent phrase. A period codebook or changed grouping remains possible. No applicable key located.",
-   "verify": "Compare the scan of item 96 against the Hague legation copy and contemporary telegraph tables. Check uncertain strokes before using the sample.",
-   "source": "Late Qing International Conference Archives (晚清國際會議檔案), facsimile edition",
-   "links": [
-    {
-     "label": "Original coded form",
-     "href": "https://upload.wikimedia.org/wikipedia/commons/e/ef/SSID-12447206_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_2_part_04.pdf#page=28"
-    },
-    {
-     "label": "Receiving docket",
-     "href": "https://upload.wikimedia.org/wikipedia/commons/e/ef/SSID-12447206_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_2_part_04.pdf#page=27"
-    },
-    {
-     "label": "Volume 1 index",
-     "href": "https://upload.wikimedia.org/wikipedia/commons/6/6e/SSID-12447205_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_1_part_01.pdf#page=29"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-12",
-    "by": "dbourdeau with Codex (GPT-6)",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://upload.wikimedia.org/wikipedia/commons/e/ef/SSID-12447206_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_2_part_04.pdf#page=28",
-     "extent": "Volume 2, part 4, PDF p. 27 has the receiving docket. Part 4, PDF p. 28 preserves the original telegram.",
-     "cipher": "Handwritten five-digit groups on a printed telegraph form addressed to Peking. Tentative horizontal sample 07943 49269 82081 20708. No running gloss visible. The form has seven rows, the last short. The ministry wire in item 97 concerns the land warfare convention, and item 94 has a different opening."
-    },
-    "prior_art": {
-     "decode": "No matching Lu Zhengxiang item 96 or sample found in the DECODE files, HCPortal or Cryptoole.",
-     "tomokiyo": "No Cryptiana listing located for the Hague form of 1907-05-23 with this sample.",
-     "lasry": "No Lasry entry found for Lu Zhengxiang or the sample from item 96.",
-     "edition": "Volume 1 index, PDF p. 29, identifies item 96 as 電碼. The subject is a description. Neither docket nor adjacent file supplies a continuous reading of this form.",
-     "literature": "No matching published text identified for the 1907-05-23 report on request for Shi Shaochang to assist the delegation in searches for the Hague delegation and Chinese subject terms or the HistoCrypt and Cryptologia metadata."
-    },
-    "key_check": "Regrouping the tentative sample into 0794 3492 6982 0812 0708 gives 商灘鏦喇吻 (Taiwan) and 商滩锑喇吻 (mainland) with the Unihan tables. Neither gives a coherent phrase. A period codebook or changed grouping remains possible. No applicable key located.",
-    "duplicates": "Item 96 has its own indexed docket and body. The form has seven rows, the last short. The ministry wire in item 97 concerns the land warfare convention, and item 94 has a different opening. No registry or issue match for this form and numeric sample. The earlier Hague review covers later item numbers in volume 2.",
-    "searches": [
-     {
-      "query": "晚清國際會議檔案 96 陸徵祥 電碼",
-      "result": "Volume 1 index, PDF p. 29, identifies item 96 as 電碼. The subject is a description. Neither docket nor adjacent file supplies a continuous reading of this form."
-     },
-     {
-      "query": "DECODE, HCPortal, Cryptoole, Cryptiana, Lasry | Lu Zhengxiang, Lou Tseng Tsiang, 07943 49269 82081 20708",
-      "result": "No matching Lu Zhengxiang item 96 or sample found in the DECODE files, HCPortal or Cryptoole. No Lasry entry found for Lu Zhengxiang or the sample from item 96. No Cryptiana listing located for the Hague form of 1907-05-23 with this sample."
-     },
-     {
-      "query": "陸徵祥 保和會 1907-05-23 request for Shi Shaochang to assist the delegation",
-      "result": "No matching published text identified for the 1907-05-23 report on request for Shi Shaochang to assist the delegation in searches for the Hague delegation and Chinese subject terms or the HistoCrypt and Cryptologia metadata."
-     },
-     {
-      "query": "Registry and issues | 晚清國際會議檔案, vol. 2, item 96, printed pp. 518–519 07943 49269 82081 20708",
-      "result": "Item 96 has its own indexed docket and body. The form has seven rows, the last short. The ministry wire in item 97 concerns the land warfare convention, and item 94 has a different opening. No registry or issue match for this form and numeric sample. The earlier Hague review covers later item numbers in volume 2."
-     },
-     {
-      "query": "Unihan four-digit lookup | 07943 49269 82081 20708",
-      "result": "Regrouping the tentative sample into 0794 3492 6982 0812 0708 gives 商灘鏦喇吻 (Taiwan) and 商滩锑喇吻 (mainland) with the Unihan tables. Neither gives a coherent phrase. A period codebook or changed grouping remains possible. No applicable key located."
-     }
-    ]
-   },
-   "repository": "unidentified",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "attempted, open"
   },
   {
    "id": 8570,
@@ -411797,7 +410771,8 @@
     ]
    },
    "repository": "unidentified",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "attempted, open"
   },
   {
    "id": 8571,
@@ -411881,91 +410856,8 @@
     ]
    },
    "repository": "unidentified",
-   "scored": "vetted"
-  },
-  {
-   "id": 8572,
-   "counted": true,
-   "year": 1909,
-   "date": "1909-11-16 (received)",
-   "title": "Lu Zhengxiang’s Hague telegram on receipt of three ratification instruments, 1909-11-16",
-   "correspondents": "Lu Zhengxiang (陸徵祥) to the Qing Ministry of Foreign Affairs (外務部)",
-   "place": "The Hague to Peking (Beijing)",
-   "language": "Chinese probable, five-digit groups",
-   "region": "Other",
-   "period": "1901-1950",
-   "shelfmark": "晚清國際會議檔案, vol. 3, item 274, printed pp. 1565–1566",
-   "folio_note": "Volume 3, part 14, PDF p. 37 has the receiving docket. Part 14, PDF p. 38 preserves the original telegram.",
-   "cls": "B",
-   "status": "Handwritten five-digit groups on a printed telegraph form addressed to Peking. Tentative horizontal sample 31631 99106 64297 20004. No running gloss visible. Eleven words marked on the short form, with two full rows and a final group. Item 275 is a ministry memorial forwarding a request from the minister in Italy. Volume 1 index, PDF p. 49, identifies item 274 as 電碼. The subject is a description. Neither docket nor adjacent file supplies a continuous reading of this form.",
-   "why": "Item 274 has its own indexed docket and body. Eleven words marked on the short form, with two full rows and a final group. Item 275 is a ministry memorial forwarding a request from the minister in Italy. No registry or issue match for this form and numeric sample. The earlier Hague review covers later item numbers in volume 2.",
-   "importance": 3,
-   "solvability": 2,
-   "difficulty": 4,
-   "score_note": "Original numeric traffic with a dated subject heading. Regrouping the tentative sample into 3163 1991 0664 2972 0004 gives 洪憁召止丈 (Taiwan) and 洪?召止丈 (mainland) with the Unihan tables. Neither gives a coherent phrase. A period codebook or changed grouping remains possible. No applicable key located.",
-   "verify": "Compare the scan of item 274 against the Hague legation copy and contemporary telegraph tables. Check uncertain strokes before using the sample.",
-   "source": "Late Qing International Conference Archives (晚清國際會議檔案), facsimile edition",
-   "links": [
-    {
-     "label": "Original coded form",
-     "href": "https://upload.wikimedia.org/wikipedia/commons/5/57/SSID-12447207_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_3_part_14.pdf#page=38"
-    },
-    {
-     "label": "Receiving docket",
-     "href": "https://upload.wikimedia.org/wikipedia/commons/5/57/SSID-12447207_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_3_part_14.pdf#page=37"
-    },
-    {
-     "label": "Volume 1 index",
-     "href": "https://upload.wikimedia.org/wikipedia/commons/6/6e/SSID-12447205_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_1_part_01.pdf#page=49"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-12",
-    "by": "dbourdeau with Codex (GPT-6)",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://upload.wikimedia.org/wikipedia/commons/5/57/SSID-12447207_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_3_part_14.pdf#page=38",
-     "extent": "Volume 3, part 14, PDF p. 37 has the receiving docket. Part 14, PDF p. 38 preserves the original telegram.",
-     "cipher": "Handwritten five-digit groups on a printed telegraph form addressed to Peking. Tentative horizontal sample 31631 99106 64297 20004. No running gloss visible. Eleven words marked on the short form, with two full rows and a final group. Item 275 is a ministry memorial forwarding a request from the minister in Italy."
-    },
-    "prior_art": {
-     "decode": "No matching Lu Zhengxiang item 274 or sample found in the DECODE files, HCPortal or Cryptoole.",
-     "tomokiyo": "No Cryptiana listing located for the Hague form of 1909-11-16 with this sample.",
-     "lasry": "No Lasry entry found for Lu Zhengxiang or the sample from item 274.",
-     "edition": "Volume 1 index, PDF p. 49, identifies item 274 as 電碼. The subject is a description. Neither docket nor adjacent file supplies a continuous reading of this form.",
-     "literature": "No matching published text identified for the 1909-11-16 report on receipt of three ratification instruments in searches for the Hague delegation and Chinese subject terms or the HistoCrypt and Cryptologia metadata."
-    },
-    "key_check": "Regrouping the tentative sample into 3163 1991 0664 2972 0004 gives 洪憁召止丈 (Taiwan) and 洪?召止丈 (mainland) with the Unihan tables. Neither gives a coherent phrase. A period codebook or changed grouping remains possible. No applicable key located.",
-    "duplicates": "Item 274 has its own indexed docket and body. Eleven words marked on the short form, with two full rows and a final group. Item 275 is a ministry memorial forwarding a request from the minister in Italy. No registry or issue match for this form and numeric sample. The earlier Hague review covers later item numbers in volume 2.",
-    "searches": [
-     {
-      "query": "晚清國際會議檔案 274 陸徵祥 電碼",
-      "result": "Volume 1 index, PDF p. 49, identifies item 274 as 電碼. The subject is a description. Neither docket nor adjacent file supplies a continuous reading of this form."
-     },
-     {
-      "query": "DECODE, HCPortal, Cryptoole, Cryptiana, Lasry | Lu Zhengxiang, Lou Tseng Tsiang, 31631 99106 64297 20004",
-      "result": "No matching Lu Zhengxiang item 274 or sample found in the DECODE files, HCPortal or Cryptoole. No Lasry entry found for Lu Zhengxiang or the sample from item 274. No Cryptiana listing located for the Hague form of 1909-11-16 with this sample."
-     },
-     {
-      "query": "陸徵祥 保和會 1909-11-16 receipt of three ratification instruments",
-      "result": "No matching published text identified for the 1909-11-16 report on receipt of three ratification instruments in searches for the Hague delegation and Chinese subject terms or the HistoCrypt and Cryptologia metadata."
-     },
-     {
-      "query": "Registry and issues | 晚清國際會議檔案, vol. 3, item 274, printed pp. 1565–1566 31631 99106 64297 20004",
-      "result": "Item 274 has its own indexed docket and body. Eleven words marked on the short form, with two full rows and a final group. Item 275 is a ministry memorial forwarding a request from the minister in Italy. No registry or issue match for this form and numeric sample. The earlier Hague review covers later item numbers in volume 2."
-     },
-     {
-      "query": "Unihan four-digit lookup | 31631 99106 64297 20004",
-      "result": "Regrouping the tentative sample into 3163 1991 0664 2972 0004 gives 洪憁召止丈 (Taiwan) and 洪?召止丈 (mainland) with the Unihan tables. Neither gives a coherent phrase. A period codebook or changed grouping remains possible. No applicable key located."
-     }
-    ]
-   },
-   "repository": "unidentified",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "attempted, open"
   },
   {
    "id": 8573,
@@ -412053,91 +410945,8 @@
     ]
    },
    "repository": "unidentified",
-   "scored": "vetted"
-  },
-  {
-   "id": 8574,
-   "counted": true,
-   "year": 1910,
-   "date": "1910-03-07 (received)",
-   "title": "Lu Zhengxiang’s Hague telegram on supplementary dispatch of convention material, 1910-03-07",
-   "correspondents": "Lu Zhengxiang (陸徵祥) to the Qing Ministry of Foreign Affairs (外務部)",
-   "place": "The Hague to Peking (Beijing)",
-   "language": "Chinese probable, five-digit groups",
-   "region": "Other",
-   "period": "1901-1950",
-   "shelfmark": "晚清國際會議檔案, vol. 3, item 278, printed pp. 1578–1579",
-   "folio_note": "Volume 3, part 15, PDF p. 10 has the receiving docket. Part 15, PDF p. 11 preserves the original telegram.",
-   "cls": "B",
-   "status": "Handwritten five-digit groups on a printed telegraph form addressed to Peking. Tentative horizontal sample 14573 41612 76360 69150. No running gloss visible. The form marked 139 follows a new docket. It has five rows and a short final line. The sample is from the third row. The following memorial concerns the completed translation of the conventions. Volume 1 index, PDF p. 50, identifies item 278 as 電碼. The subject is a description. Neither docket nor adjacent file supplies a continuous reading of this form.",
-   "why": "Item 278 has its own indexed docket and body. The form marked 139 follows a new docket. It has five rows and a short final line. The sample is from the third row. The following memorial concerns the completed translation of the conventions. No registry or issue match for this form and numeric sample. The earlier Hague review covers later item numbers in volume 2.",
-   "importance": 3,
-   "solvability": 2,
-   "difficulty": 4,
-   "score_note": "Original numeric traffic with a dated subject heading. Regrouping the tentative sample into 1457 3416 1276 3606 9150 gives 屝澡嫖燧蜿 (Taiwan) and 屝澡嫖燧? (mainland) with the Unihan tables. Neither gives a coherent phrase. A period codebook or changed grouping remains possible. No applicable key located.",
-   "verify": "Compare the scan of item 278 against the Hague legation copy and contemporary telegraph tables. Check uncertain strokes before using the sample.",
-   "source": "Late Qing International Conference Archives (晚清國際會議檔案), facsimile edition",
-   "links": [
-    {
-     "label": "Original coded form",
-     "href": "https://upload.wikimedia.org/wikipedia/commons/4/40/SSID-12447207_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_3_part_15.pdf#page=11"
-    },
-    {
-     "label": "Receiving docket",
-     "href": "https://upload.wikimedia.org/wikipedia/commons/4/40/SSID-12447207_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_3_part_15.pdf#page=10"
-    },
-    {
-     "label": "Volume 1 index",
-     "href": "https://upload.wikimedia.org/wikipedia/commons/6/6e/SSID-12447205_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_1_part_01.pdf#page=50"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-12",
-    "by": "dbourdeau with Codex (GPT-6)",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://upload.wikimedia.org/wikipedia/commons/4/40/SSID-12447207_%E6%99%9A%E6%B8%85%E5%9C%8B%E9%9A%9B%E6%9C%83%E8%AD%B0%E6%AA%94%E6%A1%88_3_part_15.pdf#page=11",
-     "extent": "Volume 3, part 15, PDF p. 10 has the receiving docket. Part 15, PDF p. 11 preserves the original telegram.",
-     "cipher": "Handwritten five-digit groups on a printed telegraph form addressed to Peking. Tentative horizontal sample 14573 41612 76360 69150. No running gloss visible. The form marked 139 follows a new docket. It has five rows and a short final line. The sample is from the third row. The following memorial concerns the completed translation of the conventions."
-    },
-    "prior_art": {
-     "decode": "No matching Lu Zhengxiang item 278 or sample found in the DECODE files, HCPortal or Cryptoole.",
-     "tomokiyo": "No Cryptiana listing located for the Hague form of 1910-03-07 with this sample.",
-     "lasry": "No Lasry entry found for Lu Zhengxiang or the sample from item 278.",
-     "edition": "Volume 1 index, PDF p. 50, identifies item 278 as 電碼. The subject is a description. Neither docket nor adjacent file supplies a continuous reading of this form.",
-     "literature": "No matching published text identified for the 1910-03-07 report on supplementary dispatch of convention material in searches for the Hague delegation and Chinese subject terms or the HistoCrypt and Cryptologia metadata."
-    },
-    "key_check": "Regrouping the tentative sample into 1457 3416 1276 3606 9150 gives 屝澡嫖燧蜿 (Taiwan) and 屝澡嫖燧? (mainland) with the Unihan tables. Neither gives a coherent phrase. A period codebook or changed grouping remains possible. No applicable key located.",
-    "duplicates": "Item 278 has its own indexed docket and body. The form marked 139 follows a new docket. It has five rows and a short final line. The sample is from the third row. The following memorial concerns the completed translation of the conventions. No registry or issue match for this form and numeric sample. The earlier Hague review covers later item numbers in volume 2.",
-    "searches": [
-     {
-      "query": "晚清國際會議檔案 278 陸徵祥 電碼",
-      "result": "Volume 1 index, PDF p. 50, identifies item 278 as 電碼. The subject is a description. Neither docket nor adjacent file supplies a continuous reading of this form."
-     },
-     {
-      "query": "DECODE, HCPortal, Cryptoole, Cryptiana, Lasry | Lu Zhengxiang, Lou Tseng Tsiang, 14573 41612 76360 69150",
-      "result": "No matching Lu Zhengxiang item 278 or sample found in the DECODE files, HCPortal or Cryptoole. No Lasry entry found for Lu Zhengxiang or the sample from item 278. No Cryptiana listing located for the Hague form of 1910-03-07 with this sample."
-     },
-     {
-      "query": "陸徵祥 保和會 1910-03-07 supplementary dispatch of convention material",
-      "result": "No matching published text identified for the 1910-03-07 report on supplementary dispatch of convention material in searches for the Hague delegation and Chinese subject terms or the HistoCrypt and Cryptologia metadata."
-     },
-     {
-      "query": "Registry and issues | 晚清國際會議檔案, vol. 3, item 278, printed pp. 1578–1579 14573 41612 76360 69150",
-      "result": "Item 278 has its own indexed docket and body. The form marked 139 follows a new docket. It has five rows and a short final line. The sample is from the third row. The following memorial concerns the completed translation of the conventions. No registry or issue match for this form and numeric sample. The earlier Hague review covers later item numbers in volume 2."
-     },
-     {
-      "query": "Unihan four-digit lookup | 14573 41612 76360 69150",
-      "result": "Regrouping the tentative sample into 1457 3416 1276 3606 9150 gives 屝澡嫖燧蜿 (Taiwan) and 屝澡嫖燧? (mainland) with the Unihan tables. Neither gives a coherent phrase. A period codebook or changed grouping remains possible. No applicable key located."
-     }
-    ]
-   },
-   "repository": "unidentified",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "attempted, open"
   },
   {
    "id": 8576,
@@ -501433,7 +500242,13 @@
     "key_check": "No key known. The keys found for de Cointet's A Captain from Portugal? (1972) are different systems; not tested here.",
     "duplicates": "known.py \"Cointet\", \"A Few Drawings\": no catalogue entry or lead. MoMA holds it as 1642.2012; the sibling A Captain from Portugal? (1639.2012) is lead 10784, closed as read."
    },
-   "repository": "moma"
+   "repository": "moma",
+   "reserved": {
+    "by": "benhammersley",
+    "since": "2026-12-17",
+    "until": "2026-12-31",
+    "kind": "claim"
+   }
   },
   {
    "id": 10790,

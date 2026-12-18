@@ -65,7 +65,7 @@ OUTCOME_LINE_SKIP = {'solved', 'highlights', 'top25', 'ljs51corpus'}   # SURVEYS
 # The famous undeciphered targets (Indus script, Voynich, Beale, Kryptos ...) are written up on the site but keep no
 # profile.json and stay out of the LLM-performance paper data (owner's rule, 23 Sept 2026).
 FAMOUS = {'indus', 'voynich', 'beale', 'kryptos', 'dorabella', 'zodiac', 'z340', 'z13', 'linear_a', 'lineara',
-          'phaistos', 'rongorongo', 'rohonc', 'goldbar', 'pigeon', 'shugborough', 'tamamshud'}
+          'phaistos', 'rongorongo', 'rohonc', 'goldbar', 'pigeon', 'shugborough', 'tamamshud', 'liberprimus'}
 NOT_TARGETS = {'docs', 'papers', 'mtc3', 'gallica_siblings', 'gallica_sweep', 'top50', 'oldest', 'source_headings.txt'}
 NOT_TARGETS |= {'research/' + n for n in NOT_TARGETS} | {'research', 'lang'}
 
@@ -963,7 +963,7 @@ def audit(brief=False):
     for e in cat: print(f'   #{e.get("id")} {str(e.get("title", ""))[:60]}  (outcome: {e.get("outcome")})')
     problems += len(cat)
 
-    # 4. site pages / results.json / manifest drift, and the README tables written from results.json
+    # 4. site pages / results.json / manifest drift, and the RESULTS.md tables written from results.json
     drift = []
     for s in sorted(set(pages) - SURVEYS - listed_slugs): drift.append(f'docs/{s}.html is in the manifest but results.json has no record linking it')
     # a 'This page has moved' stub left where a target was split or renamed is not a write-up
@@ -973,8 +973,8 @@ def audit(brief=False):
     for s in sorted(set(pages) - set(images) - SURVEYS): drift.append(f'{s} has no IMAGES entry (add one, or None)')
     import _results as R
     drift += [f'results.json: {x}' for x in R.problems()]
-    if R.sync_readme(check=True): drift.append('README.md Results tables differ from results.json: run python docs/_results.py')
-    print(f'D. Manifest / results.json / README / docs drift: {len(drift)}')
+    if R.sync_results(check=True): drift.append('RESULTS.md differs from results.json: run python docs/_results.py')
+    print(f'D. Manifest / results.json / RESULTS.md / docs drift: {len(drift)}')
     for x in drift: print('   ' + x)
     problems += len(drift)
 
