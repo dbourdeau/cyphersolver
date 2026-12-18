@@ -8526,6 +8526,86 @@
    "by": "Hamilton (agp1p7) with an AI model",
    "year": 1914,
    "note": "46 values recovered from the clear words of the parallel telegram DLXXIII.2.41.1-41 (PR #2592). Not the table of DLXXIII.2.41.17-41 (23 of 101 groups valued, no Spanish). targets/veracruz1914/huerta-key.tsv."
+  },
+  {
+   "id": "k-tepic1924",
+   "label": "Tepic-Torreón telegram, 1924: the QWERTY keyboard read backwards as a letter substitution (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "fauxnatty with OpenAI Codex",
+   "year": 1924,
+   "note": "a-z = M N B V C X Z L K J H G F D S A P O I U Y T R E W Q, the letter keys of a QWERTY typewriter from the bottom right to the top left; recovered from the 340 cipher letters of one telegram alone (PR #2627). H and Q do not occur, and E and R occur only as themselves, so those four values rest on the layout. targets/tepic1924/key.tsv."
+  },
+  {
+   "id": "k-wellcome105",
+   "label": "Wellcome MS.105 recipe signs, 15th century: one invented sign per letter (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "William L. L. Williams V with Google Gemini and Anthropic Claude",
+   "year": null,
+   "note": "13 sign values (a c d e i l m n o s t u from the cipher words and the clear Latin of the four recipes on f. 101v; r from the front-flyleaf alphabet); one sign, SH, has no value (PRs #2594, #2631). targets/wellcome105/key.tsv."
+  },
+  {
+   "id": "k-wellcome105-flyleaf",
+   "label": "Wellcome MS.105 front flyleaf: the scribe's sign alphabet a-u, x (flyleaf.tsv)",
+   "kind": "contemporary key",
+   "by": "the scribe of the recipes (unknown)",
+   "year": null,
+   "note": "Two lines of 21 invented signs under 'per del' on the front flyleaf (image b32892378_0004). Read as the medieval Latin alphabet a b c d e f g h i k l m n o p q r s t u x it puts all 8 of the f. 101v signs it contains at their letters' places (100,000 shuffled orders: at most 5); e, i, l, m have other forms. Its 17th sign gives r. First looked at by Brice Dudout (PR #1027). targets/wellcome105/flyleaf.tsv."
+  },
+  {
+   "id": "k-mazzini-byron",
+   "label": "Mazzini's verse key for Sara Nathan, 1870: Byron, Childe Harold III stanza 1, ten printed lines (line, letter)",
+   "kind": "rebuilt here",
+   "by": "William L. L. Williams V with Google Gemini",
+   "year": 1870,
+   "note": "Roman numeral = line of the stanza as Byron printed it (But with a hope / Awaking with a start as lines V and VI), Arabic number = letter of the line, letters only. Identified by testing candidate verse on the letter of 1 July 1870 (PR #2595). Sinagra's pamphlet prints an unattributed sheet of the same stanza in nine lines. targets/mazzini1870/key.tsv."
+  },
+  {
+   "id": "k-mazzini-ermengarda",
+   "label": "Mazzini's verse key for Giarrizzo, 1870: Manzoni, Adelchi IV, chorus for Ermengarda, stanza 1 (line, letter)",
+   "kind": "contemporary key",
+   "by": "Giuseppe Mazzini",
+   "year": 1870,
+   "note": "Named by Mazzini to Giarrizzo on 27 June 1870 (Ed. Naz. LXXXIX p. 255: 'Sparse le treccie morbide etc. dell'Ermengarda'); the groups follow Manzoni's 'Sparsa le trecce' but need line VI to begin 'Guardo' for 'Sguardo'. targets/mazzini1870giarrizzo/key.tsv."
+  },
+  {
+   "id": "k-mazzini-sepolcri",
+   "label": "Mazzini's verse key for Salvatori, 1870: Foscolo, Dei Sepolcri vv. 1-7 (line, letter)",
+   "kind": "rebuilt here",
+   "by": "William L. L. Williams V with Google Gemini",
+   "year": 1870,
+   "note": "Roman numeral = verse of the poem, Arabic number = letter of the verse, letters only. Identified by testing candidate verse on letter VMMMMCXIII (PR #2626). targets/mazzini1870salvatori/key.tsv."
+  },
+  {
+   "id": "k-mazzini-clarina",
+   "label": "Mazzini's verse key: Berchet, Clarina, stanza 1 (line, letter)",
+   "kind": "contemporary key",
+   "by": "Giuseppe Mazzini",
+   "year": 1870,
+   "note": "Named by Mazzini for his Naples correspondence on 3 May 1870 (Ed. Naz. LXXXIX p. 162). targets/mazzini1869clarina (no write-up yet)."
+  },
+  {
+   "id": "k-mazzini-inferno",
+   "label": "Mazzini's verse key: Dante, Inferno I, opening lines (line, letter)",
+   "kind": "contemporary key",
+   "by": "Giuseppe Mazzini",
+   "year": 1859,
+   "note": "The editors of Ed. Naz. vol. 65 (footnote p. 192) report that the key of an 1859 letter was in the first lines of the Inferno. targets/mazzini1859_lugano (no write-up yet)."
+  },
+  {
+   "id": "k-mazzini-purgatorio",
+   "label": "Mazzini's verse key for Genoa, 1858: Dante, Purgatorio XXIV 145-147 (line, letter)",
+   "kind": "rebuilt here",
+   "by": "William L. L. Williams V with Google Gemini",
+   "year": 1858,
+   "note": "Three lines as printed in Mazzini's own edition of Dante (Foscolo, vol. 3, London: Rolandi, 1843, p. 189); 'degli albori' and 'dai fiori' fixed by LOMB, TOSC and FUC. Identified by testing short verse passages on letter VLXXIV (PR #2659). targets/mazzini1858remorino/key.tsv."
+  },
+  {
+   "id": "k-mazzini-natale",
+   "label": "Mazzini's verse key for Andrea Giannelli, 1869-1870: Manzoni, Il Natale lines 1-9 (line, letter)",
+   "kind": "rebuilt here",
+   "by": "William L. L. Williams V with Google Gemini",
+   "year": 1870,
+   "note": "Nine printed verses, line IV 'Di romorosa frana' (not 'rumorosa'), fixed by ORA, MIO and INSORG. Found with Giannelli's 1888 glosses as cribs (PR #2655); the key is not named in the Edizione Nazionale (Giannelli 1888 not seen). targets/mazzini1870giannelli/key.tsv."
   }
  ],
  "links": [
@@ -13603,7 +13683,7 @@
    "key": "k-lewenhaupt1707",
    "target": "lewenhaupt1707",
    "how": "rebuilt from",
-   "note": "442 of 467 words; tested once on the unopened spread 00185 (z = +11.43)"
+   "note": "450 of 467 words; tested once on the unopened spread 00185 (z = +11.43)"
   },
   {
    "key": "k-riga1709",
@@ -14162,6 +14242,54 @@
    "target": "veracruz1914",
    "how": "rebuilt from",
    "note": "DLXXIII.2.41.19-41: 26 of 32 cipher words"
+  },
+  {
+   "key": "k-tepic1924",
+   "target": "tepic1924",
+   "how": "rebuilt from",
+   "note": "46 of 67 cipher words exact; the reading changes 27 letters in 21 words, all marked"
+  },
+  {
+   "key": "k-wellcome105",
+   "target": "wellcome105",
+   "how": "rebuilt from",
+   "note": "6 of 9 cipher words with nothing supplied; 43 of 44 signs valued"
+  },
+  {
+   "key": "k-wellcome105-flyleaf",
+   "target": "wellcome105",
+   "how": "partial",
+   "note": "gives SX = r (blind sheet WF); SH is not its b, f or g"
+  },
+  {
+   "key": "k-mazzini-byron",
+   "target": "mazzini1870",
+   "how": "rebuilt from",
+   "note": "identified on 11047, applied unchanged to the other eight letters: 94 of 103 cipher words"
+  },
+  {
+   "key": "k-mazzini-ermengarda",
+   "target": "mazzini1870giarrizzo",
+   "how": "adapted",
+   "note": "Manzoni's printed stanza with line VI 'Guardo' (no S), fixed by six groups: 59 of 66 cipher words"
+  },
+  {
+   "key": "k-mazzini-sepolcri",
+   "target": "mazzini1870salvatori",
+   "how": "rebuilt from",
+   "note": "verses 1-7 as printed: 16 of 19 cipher words"
+  },
+  {
+   "key": "k-mazzini-purgatorio",
+   "target": "mazzini1858remorino",
+   "how": "rebuilt from",
+   "note": "three lines as printed in 1843: 10 of 11 cipher words, the eleventh with one supplied letter"
+  },
+  {
+   "key": "k-mazzini-natale",
+   "target": "mazzini1870giannelli",
+   "how": "rebuilt from",
+   "note": "lines 1-9 with 'romorosa': 152 of 188 cipher words in seven letters"
   }
  ],
  "sources": [
@@ -16701,6 +16829,30 @@
   {
    "source": "s-cyphersolver",
    "key": "k-veracruz1914-presidential"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-tepic1924"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-wellcome105"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-mazzini-byron"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-mazzini-sepolcri"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-mazzini-purgatorio"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-mazzini-natale"
   }
  ],
  "unlinked": {
@@ -18879,6 +19031,86 @@
    "key": "k-veracruz1914-presidential",
    "target": "rubio1913",
    "note": "the presidential table on DLXXIII.2.41.17-41 gives 23 of 101 groups and no Spanish (veracruz1914 NOTES, siblings)"
+  },
+  {
+   "key": "k-obregon1923",
+   "target": "tepic1924",
+   "note": "all 20 published letter values of the 1923 Obregón telegram disagree with the keyboard layout (tepic1924 NOTES, known-keys)"
+  },
+  {
+   "key": "k-mazzini-sepolcri",
+   "target": "mazzini1870",
+   "note": "holes 11039 g12-g13 (NOTES, Escalation)"
+  },
+  {
+   "key": "k-mazzini-ermengarda",
+   "target": "mazzini1870",
+   "note": "holes 11039 g12-g13 (NOTES, Escalation)"
+  },
+  {
+   "key": "k-mazzini-clarina",
+   "target": "mazzini1870",
+   "note": "holes 11039 g12-g13 (NOTES, Escalation)"
+  },
+  {
+   "key": "k-mazzini-inferno",
+   "target": "mazzini1870",
+   "note": "holes 11039 g12-g13 give tlhqil, dedr (write-up)"
+  },
+  {
+   "key": "k-mazzini-byron",
+   "target": "mazzini1870giarrizzo",
+   "note": "the holes (NOTES, Escalation)"
+  },
+  {
+   "key": "k-mazzini-sepolcri",
+   "target": "mazzini1870giarrizzo",
+   "note": "the holes (NOTES, Escalation)"
+  },
+  {
+   "key": "k-mazzini-clarina",
+   "target": "mazzini1870giarrizzo",
+   "note": "the holes (NOTES, Escalation)"
+  },
+  {
+   "key": "k-mazzini-inferno",
+   "target": "mazzini1870giarrizzo",
+   "note": "the holes and the 11035 names (write-up)"
+  },
+  {
+   "key": "k-mazzini-byron",
+   "target": "mazzini1870salvatori",
+   "note": "all 19 groups: no Italian (NOTES, Escalation)"
+  },
+  {
+   "key": "k-mazzini-ermengarda",
+   "target": "mazzini1870salvatori",
+   "note": "all 19 groups: no Italian (NOTES, Escalation)"
+  },
+  {
+   "key": "k-mazzini-clarina",
+   "target": "mazzini1870salvatori",
+   "note": "all 19 groups: no Italian (NOTES, Escalation)"
+  },
+  {
+   "key": "k-mazzini-inferno",
+   "target": "mazzini1858remorino",
+   "note": "does not read the letter (NOTES, Escalation: Inferno I and XX)"
+  },
+  {
+   "key": "k-mazzini-byron",
+   "target": "mazzini1858remorino",
+   "note": "does not read the letter (NOTES, Escalation)"
+  },
+  {
+   "key": "k-mazzini-byron",
+   "target": "mazzini1870giannelli",
+   "note": "does not read the letters (NOTES, Escalation)"
+  },
+  {
+   "key": "k-mazzini-ermengarda",
+   "target": "mazzini1870giannelli",
+   "note": "does not read the letters (NOTES, Escalation)"
   }
  ]
 }

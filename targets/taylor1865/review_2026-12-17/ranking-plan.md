@@ -1,0 +1,10 @@
+# April 11 comparison plan
+
+This is a sensitivity test of a known-key reading already seen. Earlier work used seven volumes and (in one test) seven selected uncertain signs. For this check use the same union of transcriptions, alphabet, offsets and one-word groups, vary the omission over all 40 places and allow zero through seven letters outside the union anywhere. No tied shapes. Report the best at each feasible cost, and at seven show competitors, in particular the best different title and best different omission. The proposal needs seven. No claim that seven is the true error count.
+
+Use the last seven-volume collection for a baseline and a disjoint set of Official Records texts requested from Internet Archive (I/38 parts 2, 4, 5, 39 parts 2, 3, 40 parts 1–3, 41 parts 2–4, 46 part 3, subject to availability) for a separate comparison. Also give the pooled result. Do not add proposed words missing in any collection. Count letter tokens with hyphens combined as before. Use case in the original OCR to mark a word type as capitalized if more than half its tokens start with a capital. Keep raw counts even for OCR errors. Score ten transitions between BROUGHT and AND using log conditional frequencies with 10 tokens of smoothing toward a fallback estimate. Use two versions.
+
+1. Fallback to the overall frequency of the next word.
+2. Fallback to its overall frequency among same-case words times the observed proportion of words of that case after the previous word, smoothing the case proportion with ten tokens at the overall rate.
+
+Use all adjacent tokens with no sentence filtering. The second version tests whether the period texts distinguish constructions before names, a known issue with the last two groups. These are comparison scores, not probabilities that the proposal is correct. Check the program against a constructed nine-word control of the same lengths enciphered under the same key at the same offset with an extra sign. Report failures. No input case is hidden from the investigator. No change to prior tests.
