@@ -5,7 +5,7 @@ Status: in progress (split from PR #1893 on 17 Dec 2026; read in part, 47 of 73 
 The key, transcription, decryption, reading and translation are akmathes's (Allen Matheson), from PR #1893
 (`targets/fapecft1916_more/`, head 93691b94c, 13 Dec 2026), issue #1885. This folder holds the one telegram of that
 pull request in the Palermo key (one key, one folder: the review of #1893, point 1). The files are copied byte for byte
-from that head (`SHA256SUMS.txt` lists them); only `replay_config.json` and `controls.json` are cut down to this key.
+from that head (`SHA256SUMS.txt` lists them as copied on 17 Dec 2026); only `replay_config.json` and `controls.json` are cut down to this key. The re-reading of 18 Dec 2026 changed `transcription_5507.txt`, `reading_5507.md` and `translation_5507.md`, and regenerated `decryption_5507.txt` and `validation.tsv`, so those five no longer match it.
 
 | Telegram | Date | From → to | Cipher words | Holes | Read | English |
 |---|---|---|---:|---:|---:|---|
