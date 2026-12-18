@@ -12,6 +12,8 @@ The method is **read with known key**. The period key was applied unchanged. The
 
 In [key.tsv](key.tsv), T, B, L and R denote the top, bottom, left and right walls. The suffix counts interior points. Zero points give a–i in the order TL, TLB, LB, TLR, TBLR, LBR, TR, TRB, BR. One gives k–s, two give t, u, w, x, y, z. The alphabet shares i/j and u/v. The file includes the alphabet, nulls and the whole signs encountered in these letters. Unsettled identifications are labels only. A question mark on a token records doubt about its form.
 
+Key 26 is the same grid as the lower grid of `targets/nassaugrol1606` (C 667 frame 55, [lower-grid.tsv](../nassaugrol1606/lower-grid.tsv)), cell for cell (PR #2229 review, 18 Dec 2026). By the one-key-one-entry rule the two folders are to be joined into one entry before either gets a page; the folder name is the maintainer's choice, and nassaugrol1606's credits move with its letters.
+
 For each catalogue number, the .txt file transcribes the entire cipher, including postscripts, nulls and lines containing only nulls. The .dec.txt file applies the table by line, without word division. The Dutch and English files (.nl.md and .en.md) retain the surrounding clear writing. Cipher runs appear between ⟦ and ⟧ in order A, B and so on. English word order sometimes moves a verb across a boundary. The clear passages are editorial transcriptions, including the French quotation and German addition in 8927 and the opening on scan 11 of 8929. The replay checks only the cipher. See [sources.tsv](sources.tsv) for facsimile links and SHA-256 of the original viewer JPEGs. IIIF renditions can differ in encoding.
 
 | Catalogue | Scan | Written date | Firm by run | Firm | Holes | Cipher words | Share | Reading |
