@@ -1,0 +1,190 @@
+# Reader B. Blind transcription of the digits as written; no key, no decoding, interlinear words not used to pick digits.
+# Method: read every row from page.png three ways with different edges: (1) 2.5x bands in three overlapping columns,
+#   (2) 3.5x per-row montages in four overlapping segments, (3) leftedge_2x.png and rightedge_2x.png for the two ends of
+#   every row and the middle columns of the supplied 2x strips for the centre; then 6x, 8x and 14x plain-resize crops of
+#   every doubtful group (crops/z_*.png, crops/n_*.png). The supplied 2x images hold no more detail than page.png (checked
+#   side by side), so the close crops are cut from page.png. First group of every row checked on leftedge_2x.png, last
+#   group on rightedge_2x.png: nothing is lost in the fold or at the outer edge on this page. Plain LANCZOS resizing only.
+# 31 rows hold number groups. No margin groups, no group written above the line, no struck group found.
+# Digit forms of this writer, settled across the page:
+#   1 = slanted stroke with a small serif, sometimes a tall hooked form; never a top bar.   7 = clear wavy top bar.
+#   2 = hook, diagonal, base stroke to the right; sometimes with a looped head or looped foot (R17 "215", R28 "23").
+#   3 = two forms: a round two-bowl 3, and an angular tailed form (flat or hooked top, diagonal, kink, lower bowl running
+#       below the line), certain in R17 "361" and R07 "133". The tailed 3 against a 2 with a slash through it is the
+#       main 2/3 risk at the end of "13x" groups.
+#   4 = open top with crossbar and long stem.   5 = small s-shaped body with a flag, the flag sometimes detached above.
+#   6 = b-shaped with a tall, often flourished ascender.   9 = closed loop with a long thin descender to the lower left.
+#   8 = two forms: an open form (loop with an arm or flag at upper right, e.g. R01 "87", "28") and an upright closed 8
+#       (R22 "128", R24 "148").   0 = plain closed loop. 0 against the open 8 is the main risk in "140".
+#   A second hand in paler brown ink (the interlinear hand) has put slashes, loops, brackets and over/underlines through
+#   and around many groups; its slashes are often double-lined and end in blobs. Where such a stroke touches a digit I
+#   have read the dark main-hand ink only.
+#   Some of its strokes end in a heavy dark wedge or blob (plainly not a digit between 34 and 140 in R21). Where such a
+#   wedge stands at digit position before a group I give both readings (R16 "34/134", R18 "122/22").
+R01 | 87.54.91.28.157.145.122.61.59.128.122.28.209.27.231.132. {Worauf ich replicirt} 177.
+R02 | 140/148.33.132.86.59.139.25.159.197.34.94.77.129.14.28.156.165.119.34.164.14.132.
+R03 | 28.108/198.113.59.34.123.214.178.165.311.18.28.23.54.60.165.166.127.145.67.84.32.
+R04 | 156.28.87.15.58.149.132.54.14.26.231.156.203.18.54.195.145.84.51.87.28. {stünde}
+R05 | {mir nicht} 145.140.32.77.166.149.196.299.40.54.60.139.32.132.28. {können, wann}
+R06 | 295.177.156. {gleichen oft} 106.48.25.33.209.87.15.188.44.54.33.117.127.29.215. {An} 99.59
+R07 | 132.54.209.102.23.132/133.28.139.25.133. {Ad haec ille: ob müste} 160.47.102.177.139.
+R08 | 25.167.219. {in} 116.121.133.59.33.231.214.19.122.215.18.76/46.192.145.106.16.92.54.
+R09 | {sonsten würde} 177.33.16.22.102.41.48.34.145.122.16.22.132/133.99.27.107.54. {Hier-}
+R10 | {auf erzehlte er mir} 219.169.14.54.33.42.48.101.87.151.158.67.34.95.112.231.
+R11 | 87.67.28.159.317.23.54.92.132.214.159.102.86.208.195.301.145.119.35.33.128.122.
+R12 | 54.76.28.54.220. {hier in Pohlen unmöglich} 136.122.129.210.306/206.147.145.58.67.212.
+R13 | 33.132.92.28.157.265.211.114.34.92.54.150.145. {bringen, würde es} 92.23.59.127.
+R14 | 54.154.106.28.157.317.211.301.76.125.27.15.165.130.16.92.54.110.33.132. {dieses}
+R15 | {nun undt alle} 76.33.151.165.84.25.87.28.77.23.54.74.28.35.18.113.164.23.18.54.
+R16 | 145.209.95.34.132.54.126.77. {am} 121.34/134.22.126.53.59.133/132.54.33.231. {daß der}
+R17 | 316.192.33.231.18.28.14.21.103.23.58.132.28.157.269.18.54.145.361.215.157.
+R18 | 312.23.54.75.32.101.28.17.76/46.145.87.122/22.42.48.112.34.131.74.32.119.211.239.
+R19 | 153.241.248.106.28.54.145.159.127.53.298.145.21.145.95.25.46.87.67.
+R20 | 28. {und vermeynte er} 295.140.32.157.147.157.149.178.18.14.61.37.23.103.
+R21 | 40.136.28.54.128.18. {darumb} 165.130.16.48.34.140.32.157.22.165.231.23/83.
+R22 | 54.331.127.28.157.221.128.18. {damals schon} 153/152.317.33.108.16.91.18.25.33.
+R23 | 122.88.32.216. {dem} 76.106.48.103.87.28.250.18.54.41.122.141.209.33.30.
+R24 | 124.16.92.54. {weil aber der fürnehmste Zweck} 159.127.58/38.102.21.148.
+R25 | 136.122.159.106.123.14.87.192.106.77.109.49.127.25.102.47.69.35.
+R26 | 58.69.28.221.159.317.23/83.28.169.157.30.123.28.34/94.35.23.40.74.70.27.145.
+R27 | 56.124.75.123.122.28.204.18.61.127.32.59.34.67.110.92.132. {so glaubte}
+R28 | {er, daß} 295.23.28.60.165.166.127.18.67.28.129.137.113.21.147.158.316.33.
+R29 | 59.231.166.231.48.303.16.92.317.23.28.49.54.331.102.38.157.184.132.
+R30 | 67.87.22.58.132.77.27.195.145. {wüsten} 29.18.177.29.32.17.122.92.60.
+R31 | 132.191. {in diesem passu mit Ihm} 40.28.145.33.116.28.112.54.215.159.
+X0 | 54.112.89.133.49.33.192.102.
+X1 | 127.33.137.58.16.50.93.28.
+# note X0: bottom number line of the facing page, last eight groups before the fold. All eight are fully visible; "133" has a
+#   pale slash through its last digit. The dot after 102 is visible, then the gutter; the line climbs into the fold and
+#   there is a faint reddish tick at the fold edge, so a further short group hidden altogether cannot be ruled out.
+# note X1: first number line of the following page; the last digit of "137" has a wavy top bar and a pale slash below it.
+# note R01: a line of interlinear words and a ruled line stand above the row; "Ich" in pale ink above 177.
+# note R02: group 1, last digit is a closed loop with a dark blob at its upper right where a pale slash comes down into it.
+#   "197" and "129": first digit is a tall hooked 1 with a pale slash. A pale smudge between the last "14" and "132".
+# note R03: first "28": blot on the 8. Group 2: middle digit is a filled loop with a pale double-line tail to the lower left.
+#   "123": first digit blotted. "214": pale slash through the 1. Pale slash before "311". "60": dot inside the 0.
+#   Last "32": the 2 is in a tall z/h-like form.
+# note R06: no dot after the final 59. "188" and "44" crossed by pale slashes.
+# note R07: group 6 "132": pale slash through the last digit. "133": last digit is the angular tailed 3 with a pale loop below.
+# note R08: "133" last digit crossed by a pale slash; "76/46": the bar of the first digit crosses the stem near its top instead
+#   of starting it, with a blob at the bar's left end; a pale U-shaped mark between 192 and 145.
+#   106.16.92.54 overlined and bracketed.
+# note R09: "177": first digit heavily inked. First "16": pale slash through the 1. "132": blot under the last digit.
+# note R10: "101": last digit runs into a long pale slash.
+# note R11: "23": pale slash through the 2. "119": pale loop round the first digits.
+# note R12: group "306/206": first digit heavy, written with a flat top bar; pale loop above the 6.
+# note R14: "16" after 130: a pale double-line stroke stands directly before the dark 1 and joins it at the foot, so the
+#   pair looks like "u6". Marks before "157" (pale bracket), "76" and "125" (pale slashes).
+# note R15: second-to-last group "18": the 1 is heavily inked (written over or re-inked). Last "54": the 4 is heavy.
+# note R16: "34/134": a thick stroke stands against the left side of the 3 and runs up into a pale interlinear stroke.
+#   "53": the 5 is blotted. "133/132": last digit has a kink and a tail running below the line.
+# note R17: "28" before 157: open 8 with a pale tail below. "269": first digit has extra ink on top (re-inked or corrected;
+#   the 2 looks to be the final form). "361": first digit is the angular tailed 3. "215": 2 with a looped foot.
+# note R18: "76/46": the bar of the first digit crosses its stem (same form as R08 "76/46"). "122/22": a heavy slanted wedge
+#   of ink stands at digit position before 22, with a pale stroke running into its top from the line above.
+#   "34" (g16): a thin upright bar is fused to the left side of the 3 (B-like), fed by a pale stroke from above.
+# note R19: "153": pale slash through the last digit. Small pale v-shaped mark after the first 145. "298": pale stroke over the 8.
+# note R20: "140": small pale tick over the 0. "32": pale swirl over and below it.
+# note R21: dark blob (end of an interlinear stroke) between 34 and 140. Last group: first digit has a closed looped head.
+# note R22: "221": the 1 is tall with a pale loop hanging below. "153/152": last digit is a composite, an h-shaped upper part
+#   (like this writer's z/h-form 2) joined to a tailed lower part (like the angular 3); one looks written over the other
+#   and I cannot say which is on top. "18" before 25: re-inked and crossed by a pale slash.
+# note R23: "41": pale circle round it; "141": heavy slash through the last digit; "33": pale stroke through the first 3.
+# note R24: "58/38": first digit lies under a pale double-line slash; a flag, stem and small closed lower bowl show.
+#   The 8 has an interlinear descender looped over it.
+# note R25: "159": pale loop round the 1. "127" and "47": first digit heavily blotted in each (wedge of ink; the 4 of "47"
+#   is filled in).
+# note R26: group 7 "23/83": first digit drawn with doubled strokes (re-inked or written over). "28" after 123 has a pale slash
+#   before it (not a 1). "34/94": lower half of the first digit is crossed by a pale slash. "35": slash through the 5.
+# note R28: "23": 2 with a looped foot, 3 in the tailed form. Pale slashes through "28" before 129 and the 7 of "137".
+# note R29: "48": the 4 is small and open. "303": the 0 is blotted. "16": pale slash through the 1.
+# note R30: pale marks under the first "29"; a pale mark stands before "92" (not a 1). After the closing bracket at the
+#   line end there is a small "=" at the page edge. First "22": pale mark over the first 2.
+CLERK
+R01 | zu reussiren vermeinte [then a ruled line]; "Ich" above the last group
+R02 | wüste gar wohl die methode so anderer Potentaten Ministri umb Ihrer
+R03 | Herren interesse zu befordern gebrauchten, allein denselben nach
+R04 | zu folgen [then a ruled line over the rest of the row]
+R05 | zu(?) würde es auch nicht verantworten
+R06 | Ew: Königl. Mt. dahero(?) ... mehls(?) vergeblichen spesen und Kosten
+R07 | verleiten wolte [ruled line] ... doch gleichwole
+R08 | etwas ... practis seyn, umb freunde damit zu machen
+R09 | Ich schlechts(?) zu mehrer kommen [ruled line]
+R10 | was für anschläge auß deß Bethune "die Königin" (these last two words struck through)
+R11 | eingeben die Königin hette, umb die Legation nach franckreich zu poussiren
+R12 | daweil [ruled line] ... wären, kein fußvolck es zur(?)
+R13 | bevorstehenden Campagne vornehmen(?) aufzu..(?) ... seinen(?) dab(?)
+R14 | man den König von franckreich darumb ersuchen müste [ruled line]
+R15 | darauß erfolgende inconvenientie zu verhüten, würde
+R16 | [ruled line over the first eight groups] rathsambsten sein [ruled line]
+R17 | Kayser mit seinen Alliirten, dem Churfürsten zu Brandenburg, und
+R18 | dem Hertzog in Lüneburg(?) dazu gereichen, ein Corpo von Acht biß Zehen
+R19 | tausend Mann zu diesem feldzug zu hülff geben [ruled line]
+R20 | Ew: Königl. Mt. würden alßdan auch Ihre Auxilia
+R21 | wann Sie ... erreicht(?) würden, herein in Pohlen
+R22 | senden, welche Sie [ruled line] ... bey Königl. Michaels Regierung
+R23 | [ruled line] dermahligen Abgesandter Breza versprochen
+R24 | [ruled line over the first four groups] diser Legation wäre
+R25 | die mariage mit Mademoiselle de Bourbon, welche die Königin für
+R26 | den Printz Jacobum zu procuriren sich äußerst bemühete. [ruled line]
+R27 | (none) [ruled line only]
+R28 | Ew: Königl. Mt. interesse eben so wenig alß deß Kaysers(?) seine(?) ...
+R29 | keine frantzösische Königin in Pohlen leiden könte, begehrte dann
+R30 | gerad zu [ruled line] ... ob Ich ordre hette(?), mich
+R31 | [ruled line over the first two groups] ... ander, spannen, und "die"(struck) [ruled line]
+
+LEAST SURE
+R02 g1  140/148: single loop with a dark blob at upper right; the blob is probably the end of a pale slash, but an open 8 is possible.
+R03 g2  108/198: middle digit is a filled loop; its tail is pale and double-lined like the interlinear slashes (so 0), but it leaves the loop where a 9's descender would.
+R07 g6  132/133: hook, diagonal and a base stroke to the right, crossed by a pale slash; no lower bowl seen.
+R09 g13 132/133: same shape, with a blot under the last digit hiding the foot.
+R16 g15 133/132: last digit has a kink and a tail below the line like the angular 3 of R17 "361"; a 2 with a flourished base is the other reading.
+R22 g9  153/152: composite last digit (see note); one digit corrected into the other.
+R12 g10 306/206: heavy first digit with a flat top; the lower part bulges like a 3 but could be a 2 with a thick foot.
+R16 g10 34/134: thick slanted wedge against the 3 is either the end of a slash from the line above or a 1.
+R18 g12 122/22: the same kind of wedge, standing clear of the 2 at normal digit distance, so 1 first; R25 g13 "127", R15 g19 "18"
+  and R09 g1 "177" also have heavy first strokes but a 1 can be made out in each, so they are not slashed. R18 g16 "34" has a
+  thin upright bar fused to the 3 rather than a separate wedge, so it is not slashed.
+R08 g15 76/46 and R18 g9 76/46: the top bar crosses the stem; the certain 7s (R12 g2, R15 g1, R23 g5) start the stem from the
+  bar's right end and the certain 4 (R19 g17) has a long left arm, which these lack. 7 with a stray cross stroke is likelier.
+R24 g7  58/38: first digit under a slash; 5 from the flag and stem, but the closed lower bowl would also fit 3 (an 8 is less likely).
+R21 g18 23/83 and R26 g7 23/83: first digit has a closed looped head and looped foot, unlike the plain 2 of other "23" groups; R26's is also re-inked.
+R26 g14 34/94: upper part is a closed round loop, lower part hidden by a slash.
+Not slashed but worth a second look: R14 g15 "16" (pale stroke joined to the 1; not a 4, no crossbar or stem);
+  R20 g3 "140" (the tick over the 0 is pale and small, unlike the dark blob of R02 g1); R17 g15 "269" (first digit re-inked);
+  R30 g11 "18" (small open 8 with flag; 5 less likely); R04 g19 "51" (second digit has no top bar);
+  R23 g16 "141" (last digit under a heavy slash); R25 g13 "127" and g16 "47" (first digits blotted); R10 g8 "101" (last digit runs into a slash).
+
+GROUPS PER ROW
+R01 | 17
+R02 | 22
+R03 | 22
+R04 | 21
+R05 | 15
+R06 | 20
+R07 | 15
+R08 | 21
+R09 | 17
+R10 | 16
+R11 | 22
+R12 | 15
+R13 | 17
+R14 | 20
+R15 | 20
+R16 | 18
+R17 | 21
+R18 | 22
+R19 | 19
+R20 | 15
+R21 | 18
+R22 | 17
+R23 | 19
+R24 | 10
+R25 | 18
+R26 | 21
+R27 | 17
+R28 | 18
+R29 | 19
+R30 | 18
+R31 | 12
+TOTAL | 562 groups in 31 rows (no margin rows)
