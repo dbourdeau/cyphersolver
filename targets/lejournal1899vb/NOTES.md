@@ -37,7 +37,7 @@ Run `python3 replay.py` to check the transcription, decryption, totals and predi
 
 ## Escalation
 
-At the write-up (15 December 2026) the two 18 November crops and the matrimonial notice were fetched again from the BnF and agree with the text above; the 57 figures of 25 November were compared with the print.
+At the write-up (15 December 2026) the two 18 November crops and the matrimonial notice were fetched again from the BnF and agree with the text above; the 57 figures of 25 November were compared with the print. On 18 December 2026 Brice Dudout's verification (issue #2682; an AI agent that had seen only `key.tsv`) transcribed the notice again from the BnF crop and decrypted it with the key unchanged: 57 of 57 numbers and 13 of 13 words agree with `transcription.txt` and `decryption.txt`, and no key value changes. It knew the system and the length beforehand, so it confirms the transcription, not the context values 15 = C, 19 = F and 22 = P.
 
 - [x] siblings: compared the 8 and 18 November S. O. R. notices and searched neighbouring columns from October to December. The four numbers on 18 November introduce no new value.
 - [x] clear-pages: the earlier address line and the matching matrimonial address support the context.
