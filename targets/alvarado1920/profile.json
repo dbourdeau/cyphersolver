@@ -129,7 +129,7 @@
    "what": "Reading review of 5507 by an AI agent for the maintainers: each reading and translation read as sentences and graded B (coherent, raw literal normalised); scans not opened.",
    "result": "worked"
   },
-  {"date": "2026-12-17", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 383 tokens, 25 types, es-modern order 4: reading -3.078 per letter; random keys -7.955 (z 7.7); key annealed onto shuffled ciphertext best -4.305 (mean -4.459, z 13.8); annealer on the real text -3.016. Verdict: pass.", "result": "worked"},
+  {"date": "2026-12-18", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 385 tokens, 25 types, es-modern order 4: reading -2.933 per letter; random keys -7.954 (z 7.8); key annealed onto shuffled ciphertext best -4.44 (mean -4.513, z 26.4); annealer on the real text -3.784. Verdict: pass.", "result": "worked"},
   {
    "date": "2026-12-17",
    "kind": "verification",
@@ -147,7 +147,7 @@
    "result": "partial"
   }
  ],
- "outcome": {"validation": {"date": "2026-12-17", "model": "es-modern", "file": "validation.tsv", "tokens": 383, "types": 25, "tokens_per_type": 15.32, "score": -3.078, "nulls": {"random keys": {"n": 200, "mean": -7.955, "sd": 0.635, "max": -5.946, "z": 7.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.459, "sd": 0.1, "max": -4.305, "z": 13.8, "p": 0.1429}}, "power": -3.016, "verdict": "pass", "notes": "claimed per-occurrence score -3.078; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached -3.016"}, 
+ "outcome": {"validation": {"date": "2026-12-18", "model": "es-modern", "file": "validation.tsv", "tokens": 385, "types": 25, "tokens_per_type": 15.4, "score": -2.933, "nulls": {"random keys": {"n": 200, "mean": -7.954, "sd": 0.646, "max": -5.936, "z": 7.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.513, "sd": 0.06, "max": -4.44, "z": 26.4, "p": 0.1429}}, "power": -3.784, "verdict": "pass", "notes": "claimed per-occurrence score -2.933; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -3.784"}, 
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
