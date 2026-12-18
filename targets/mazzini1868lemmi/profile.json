@@ -1,0 +1,170 @@
+{
+ "schema_version": 1,
+ "target": "mazzini1868lemmi",
+ "title": "Giuseppe Mazzini to Adriano Lemmi, August 1868 (not catalogued): Manzoni's Adelchi chorus as key; a rising in the South, 100,000 francs, and a tip to speculate on falling government stock",
+ "documents": [
+  {
+   "id": "lemmi1868",
+   "read": "read in part",
+   "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXXVII, letter VMMMDCCLXXVII, pp. 155-159 (autograph: Museo del Risorgimento, Rome, fondo A. Lemmi)",
+   "date": "[London, August 1868]",
+   "year": 1868,
+   "country": "Italy",
+   "route": "Giuseppe Mazzini (London) to Adriano Lemmi (Florence)",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 155,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/scrittieditiedin87mazz",
+    "notes": "Transcribed from the printed edition's page images (leaves n155-n156) by the Gemini agent and independently by Claude Opus 5.5; they agree at all 36 groups."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Mazzini's verse-index cipher: a Roman numeral picks a line of a poem, each Arabic number a letter of that line (letters only, counted from 1); the line carries over until the next numeral. Key: Manzoni, Adelchi, chorus of Act III ('Dagli atrii muscosi'), lines 1-12.",
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept",
+  "distinct_symbols": 40
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "The edition prints the numbers without decipherment (PRIOR_ART.md)."
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "crib",
+  "human_role": "William L. L. Williams V directed the work and approved the submission. No blind sheet: the transcription is of clean printed type, read by two independent readers on the page images.",
+  "tools": [
+   "Python (replay.py, control.py)"
+  ],
+  "models": [
+   "Google Gemini (key found by a search of Italian verse; first transcription)",
+   "Anthropic Claude Opus 5.5 (independent transcription from the page images, key checked, this folder)"
+  ],
+  "first_date": "2026-12-17",
+  "last_date": "2026-12-17"
+ },
+ "solution": [
+  {
+   "date": "2026-12-17",
+   "kind": "crib",
+   "technique": [
+    "exhaustive search",
+    "crib testing"
+   ],
+   "what": "After the known Mazzini keys failed, the cipher numbers were run against Italian verse texts by the Gemini agent: Manzoni's Adelchi chorus of Act III, lines 1-12, gives Italian words throughout, also in the letter to the Messina committee of 4 Dec 1869.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Claude checked all 36 groups on the page images (pp. 158-159) and decoded them with its own decoder: the same output group for group.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "31/31 checkable words with the real key; 2000 line-wise shuffles of the key give at most 2 (mean 0.07).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-17",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 155,
+   "verdict": "not applicable",
+   "notes": "Short Italian words; control.py is the test"
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "The key text was recovered by a search of Italian verse; the system is Mazzini's known verse index (mazzini1870, mazzini1869clarina, mazzini1864brusco).",
+  "key_evidence": "Adelchi III 1-12 gives 31 whole Italian words that fit the clear text around them: iniziativa, in pugno nel sud, immediato, mi manca una .. mila franchi, riescito il moto rendere cento mila franchi, tre quattro cinque di prima avvertire, speculare su fondi che naturalmente ribassano; 'atrii' in line I is fixed by MANCA, RIESCITO and MOTO.",
+  "verification": [
+   "key confirms",
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "williamsv",
+    "role": "solution",
+    "date": "2026-12-17",
+    "note": "William L. L. Williams V, with Google Gemini (key) and Anthropic Claude (transcription, checks)."
+   }
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.861,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "31 of 36 cipher words read with nothing supplied; 2 with one supplied letter (que[s]ta, avertir[e]); 3 holes (g11, g15, g20). Mazzini's own ', etc.' abbreviations count as read.",
+  "gaps": [
+   {
+    "item": "g11 (atcv; moto if line I), g15 (sprd), g20 (sn)",
+    "blocker": "needs-physical-access",
+    "detail": "The autograph in the Museo del Risorgimento, Rome, would show whether the numbers are misprinted or Mazzini's slips (g11 looks like a left-out 'I.' marker)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "lemmi1868",
+    "label": "VMMMDCCLXXVII to Adriano Lemmi, [London, August 1868]",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read in part",
+    "cipher_words": 36,
+    "holes": 5,
+    "read_share": 0.861,
+    "summary": "Mazzini tells his banker he holds a rising in the South in his hand and lacks some thousands of francs; he offers backers either 100,000 francs once the rising succeeds or three to five days' warning so they can speculate on government stock that will fall.",
+    "note": "5 holes in 36 cipher words (2 of them single supplied letters)."
+   }
+  ]
+ }
+}
