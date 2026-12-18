@@ -6,9 +6,9 @@ Each letter gives the relevant Italian passages as printed in the *Edizione Nazi
 
 ## 11051: VMMLXXXVII, to Giovanni Zugni, [Lugano], 10 settembre [1863] (vol. LXXVI, pp. 63–64)
 
-Se nascesse, in qualunque tempo, moto in Gallizia, in Ungheria quindi, bisogna agir *subito*. Dove no, si tratta di **s[e]i** [key: `sli`] — **mesi**. Faremo di tutto perché **polon.** [etc.] [Polonia] duri. [...] guadagnare in **mezzi** [printed `2.7.8.9.10.5`] ciò che perdiamo in tempo. [...] Venga e si perda in **mil.** [etc.] [Milano]. [...] Spedita ogni cosa, si rechi in **mil.** [etc.] [Milano]. [...] Malgrado le difficoltà ch'io riconosco, pensate sempre a **per.** [etc.] [editorial expansion: Per[ego]]. Chiedete subito da parte mia a **reali** se può dare indirizzo e introduzione con una linea a **venezia** e 32. rechi a **mil.** [etc.] [Milano]. 5. v'andrà.
+Se nascesse, in qualunque tempo, moto in Gallizia, in Ungheria quindi, bisogna agir *subito*. Dove no, si tratta di **s[e]i** [key: `sli`] — **mesi**. Faremo di tutto perché **polon.** [etc.] [Polonia] duri. [...] guadagnare in **[mezzi]** [key: `omezzi`; printed `2.7.8.9.10.5`, the Arabic 2. read as II.; an emendation, counted as a hole] ciò che perdiamo in tempo. [...] Venga e si perda in **mil.** [etc.] [Milano]. [...] Spedita ogni cosa, si rechi in **mil.** [etc.] [Milano]. [...] Malgrado le difficoltà ch'io riconosco, pensate sempre a **per.** [etc.] [editorial expansion: Per[ego]]. Chiedete subito da parte mia a **reali** se può dare indirizzo e introduzione con una linea a **venezia** e 32. rechi a **mil.** [etc.] [Milano]. 5. v'andrà.
 
-⟦sli mesi polon. mezzi mil. mil. per. reali venezia mil.⟧
+⟦sli mesi polon. omezzi mil. mil. per. reali venezia mil.⟧
 
 ## 11052: VMMCCXXIII, to Giovanni Zugni, [Lugano, .... .... 1863] (vol. LXXVI, pp. 270–271)
 
@@ -19,7 +19,7 @@ Se nascesse, in qualunque tempo, moto in Gallizia, in Ungheria quindi, bisogna a
 
 ## 11053: VMMCCXXIV, to Giovanni Zugni, [Lugano, .... .... 1863] (vol. LXXVI, pp. 271–272)
 
-Studiate intanto se in 35. 36. 51. 50 e altri punti non si trovassero 3. di stesso **cali** **bro** [calibro] da potersi **compra** **il** [comprare il?]. Non sarebbe impossibile, parmi, fra tutti quei luoghi, raggiungere la cifra voluta. In quel caso, manderei il danaro. E sarebbe meglio che far **via** **gisr** [viaggio?] da 34. Pensateci, tra voi e 37.
+Studiate intanto se in 35. 36. 51. 50 e altri punti non si trovassero 3. di stesso **cali** **bro** [calibro] da potersi **{comprail}** [key: `compra` + `il`, printed as one run `III. 12. 13. 14. 15. 20. 3. VI. 11. 10.`, so one cipher word; perhaps comprarli or comprare; counted as a hole]. Non sarebbe impossibile, parmi, fra tutti quei luoghi, raggiungere la cifra voluta. In quel caso, manderei il danaro. E sarebbe meglio che far **via** **gisr** [viaggio?] da 34. Pensateci, tra voi e 37.
 
 ⟦cali bro compra il via gisr⟧
 

@@ -5,14 +5,14 @@ Bold words correspond to the verse-index cipher groups in `reading.md`; bare num
 ---
 
 ## 11051 (VMMLXXXVII, 10 September 1863)
-If at any time a rising breaks out in Galicia, and therefore in Hungary, we must act *at once*. Otherwise, it is a matter of **six months** [**sli — mesi**]. We will do everything so that **Poland** [**polon.**] holds out. [...] gain in **means/resources** [**mezzi**] what we lose in time. [...] Let him come and disappear into **Milan** [**mil.**]. [...] Once everything is sent, let him go to **Milan** [**mil.**]. [...] Despite the difficulties which I recognize, keep thinking always of **Per[ego]** [**per.**]. Ask **Reali** at once on my behalf whether he can give an address and introduction with a line to **Venice** [**venezia**], and let 32 go to **Milan** [**mil.**]. 5 will go there.
+If at any time a rising breaks out in Galicia, and therefore in Hungary, we must act *at once*. Otherwise, it is a matter of **six months** [**sli — mesi**]. We will do everything so that **Poland** [**polon.**] holds out. [...] gain in **means/resources** [**[mezzi]**, an emendation: the key gives `omezzi` from the printed Arabic 2.] what we lose in time. [...] Let him come and disappear into **Milan** [**mil.**]. [...] Once everything is sent, let him go to **Milan** [**mil.**]. [...] Despite the difficulties which I recognize, keep thinking always of **Per[ego]** [**per.**]. Ask **Reali** at once on my behalf whether he can give an address and introduction with a line to **Venice** [**venezia**], and let 32 go to **Milan** [**mil.**]. 5 will go there.
 
 ## 11052 (VMMCCXXIII)
 1. Speak to no living soul about its origin. The whole effect depends on people believing it truly came from the **hidden/secret committee** [**comit. occ. ulto**] — **Ven[eto]**.
 2. Have it circulated in **Ven[eto]**, leaving aside **Friuli**, where we want **to act** and must not attract attention.
 
 ## 11053 (VMMCCXXIV)
-Meanwhile, see whether in 35, 36, 51, 50 and other places there are not 3 [arms?] of the same **calibre** [**cali bro**] so that it can be **bought** [**compra il**]. It would not be impossible, I think, among all those places, to reach the desired figure. In that case, I would send the money. And it would be better than making a **journey?** [**via gisr**] from 34. Think it over, between you and 37.
+Meanwhile, see whether in 35, 36, 51, 50 and other places there are not 3 [arms?] of the same **calibre** [**cali bro**] so that it can be **bought?** [**comprail**, one cipher word, perhaps comprarli; not read]. It would not be impossible, I think, among all those places, to reach the desired figure. In that case, I would send the money. And it would be better than making a **journey?** [**via gisr**] from 34. Think it over, between you and 37.
 
 ## 11054 (VMMCCXXV)
 Have a receipt book [*Bollettario*] with a copy of circular no. 2 delivered to lawyer **Mazzamo** [**ma zzamo**] of **Parma**, and rely on him. I have seen him.
