@@ -1,0 +1,181 @@
+{
+ "schema_version": 1,
+ "target": "frankfurt256",
+ "title": "Dated cipher notes beside a Hebrew cipher table, Frankfurt Ms. hebr. oct. 256, ff. 54v-55r, 1560-1563 (catalogue 3700): a wife's visits to the mikveh, in a reciprocal eleven-row table keyed 'Eliezer'",
+ "documents": [
+  {
+   "id": "3700",
+   "read": "read",
+   "shelfmark": "Frankfurt am Main, Universitätsbibliothek J. C. Senckenberg, Ms. hebr. oct. 256, f. 55r (table on f. 54v)",
+   "date": "Adar I 5320 (February 1560) and 4 Marcheshvan 5324 (October 1563)",
+   "year": 1560,
+   "country": "unknown (Ashkenazi hand)",
+   "route": "private notes in a personal miscellany",
+   "language": "Hebrew",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 37,
+    "unit": "letters",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://sammlungen.ub.uni-frankfurt.de/mshebr/download/webcache/2000/1881813",
+    "image_quality": "fair",
+    "notes": "First transcribed by the Gemini agent; checked by Claude on 2x crops of the 2000 px images of ff. 54v and 55r."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "Hebrew reciprocal polyalphabetic table of eleven rows (the first eleven letters paired with the last eleven, shifted), rows chosen by a repeating six-letter keyword (אליעזר) restarted at each note; word division kept; final forms fold to ordinary letters.",
+  "symbol_kind": "letters",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "kept",
+  "distinct_symbols": 22
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No decipherment found (PRIOR_ART.md)."
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "William L. L. Williams V directed the work and approved the submission. No blind sheet: the key table is on the facing page and the exhaustive control tests every possible keyword.",
+  "tools": [
+   "Python (decode.py, replay.py, control.py)",
+   "wordfreq (Hebrew word list)",
+   "convertdate (calendar check)"
+  ],
+  "models": [
+   "Google Gemini (found the table, keyword and reading)",
+   "Anthropic Claude Opus 5.5 (checked rows and words on the images, dates, control, this folder)"
+  ],
+  "first_date": "2026-12-18",
+  "last_date": "2026-12-18"
+ },
+ "solution": [
+  {
+   "date": "2026-12-18",
+   "kind": "solver",
+   "technique": [
+    "key matching",
+    "crib testing"
+   ],
+   "what": "The Gemini agent read the f. 54v table as a reciprocal eleven-row table and found the keyword אליעזר, giving 'my wife' and 'she went to the house of immersion' twice.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Claude checked all eleven rows of the f. 54v table and the cipher words of f. 55r on 2x crops, decoded with its own script, and checked the clear dates against the Hebrew calendar (9 Adar I 5320 a Tuesday; 4 Marcheshvan 5324 a Thursday).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "control",
+   "technique": [
+    "exhaustive search",
+    "statistical test"
+   ],
+   "what": "control.py: all 1,771,561 six-row keys applied to the four checkable words; only one key, אליעזר, makes all four common Hebrew words (3 keys make three).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-18",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 37,
+   "verdict": "not applicable",
+   "notes": "Short text; control.py is an exhaustive test over every possible keyword"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The table on the facing page f. 54v is the key; the keyword was recovered from the notes.",
+  "key_evidence": "The table is written out on f. 54v of the same volume, facing the notes; of all 1,771,561 keywords only אליעזר makes the checkable words Hebrew.",
+  "verification": [
+   "key confirms",
+   "statistical test",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "williamsv",
+    "role": "solution",
+    "date": "2026-12-18",
+    "note": "William L. L. Williams V, with Google Gemini (table, keyword, reading) and Anthropic Claude (checks, control).",
+    "source": "pull request (this folder)"
+   }
+  ],
+  "contribution": [
+   "key recovered"
+  ],
+  "key_file": "key.md",
+  "fraction_read": 0.875,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "8 cipher words; 7 read; block1 word 2 not read (two letters crossed by a descender). Read under the short-text floor (1 hole in 8 words).",
+  "gaps": [
+   {
+    "item": "block1 word 2",
+    "blocker": "illegible",
+    "detail": "two letters crossed by a descender at 2000 px."
+   },
+   {
+    "item": "the writer's identity",
+    "blocker": "no-key-material",
+    "detail": "the keyword gives the name Eliezer; the catalogue record names no writer."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "3700",
+    "label": "Ms. hebr. oct. 256, f. 55r, notes of 1560 and 1563",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "he",
+    "state": "read",
+    "cipher_words": 8,
+    "holes": 1,
+    "floor_used": true,
+    "read_share": 0.875,
+    "summary": "A husband's private record, in cipher, that his wife went to the mikveh (ritual immersion), on dates in February 1560 and October 1563, with a third note 'my wife was ...'."
+   }
+  ]
+ }
+}
