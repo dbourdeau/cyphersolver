@@ -1,0 +1,17 @@
+# Addendum to key3865_K3.tsv (table 3865, Deboli 1786-87), 18 Dec 2026, Brice Dudout with Claude Opus 5.5 agents (issue #2513).
+# key3865_K3.tsv is left as frozen and tested (SHA-256 bcb2bfc2..., R4 0.645 against at most 0.020 for 200 shuffled keys): nothing
+# here is re-measured. These eight values are read on the 18 cipher/clear pairs of evidence/pairs_3865.tsv (Z2-146 and its clear
+# excluded); every occurrence is listed in evidence/k3_addendum_occurrences.txt. A reader loads key3865_K3.tsv, then this file;
+# a row here replaces the K3 row of the same group (only 3778, NUL in K3, has one).
+# Columns as K3 (group, value, obs), then: obs = occurrences whose aligned span equals the value exactly; occurrences = all
+# occurrences in the 18 pairs; pieces = pieces holding an exact match; grade = as used in reading/z2_146.md; z2_146 = line/rank there.
+# Values in K3's alphabet (u for v; no j, v, y), except 3778 = y (aligned as "i" in that alphabet).
+group	value	obs	occurrences	pieces	grade	z2_146	notes
+1647	uicechancelier	51	75	Z2-018 Z2-023 Z2-027 Z2-055 Z2-076 Z2-117 Z2-119 Z2-141 Z2-162 Z2-173 Z2-208 Z3-03 Z3-09 Z3-10 Z3-25	certain	L02/6 L16/6	ViceChancelier; 51/75 exact in 15 pieces, 14 shorter or longer spans of the same word or where the clear names Ostermann (V-1783, Z2-208), 10 not aligned (mostly the corrected draft Z2-023); learnt by K3 but dropped by its alphabetical-order filter (see the K3 header)
+3778	y	0	54	-	certain	L06/8 L13/12	replaces K3 "NUL" (45 obs); in 45 of 54 occurrences (15 pieces) the next group's aligned span starts with "i" (= y), in 2 the previous span ends in "i", 7 others with no "i" beside it (misaligned spans, listed in the evidence); reading "j'y ai", "qu'il y a eu"
+682	egard	2	8	Z2-018 Z3-03	certain	L13/7	2/8 exact; "egards" (Z2-208) and "...egards" (Z2-076, certains egards); 1 misaligned ("dit", Z2-076); 3 not aligned (in Z2-141 and Z2-173 the previous groups took "egard"; Z2-023)
+1411	ala	4	18	Z2-023 Z2-119	certain	L13/8	4/18 exact (Z2-023 x3, Z2-119); 4 more spans end in "ala" (Z2-023 x3, Z2-119), 1 "alad", 1 "ua", 8 not aligned (all Z2-023, a corrected draft); 1411x = ala is already in K3 (15 obs)
+631	dimanche	0	2	-	probable	L15/10	both occurrences are spans ending in "dimanche" ("udimanche" Z3-10, "irdimanche" Z2-119); no exact span: probable, through the end of the span only
+429	concue	1	5	Z2-141	probable	L12/8	1/5 exact; "conceuoir" (Z2-076), "conceu" (Z3-03), "conc" (Z2-023), 1 not aligned: stem sure, ending varies
+2174	remis	1	9	Z2-141	probable	L06/5	1/9 exact; "remettre" (Z2-117, Z2-119, "...remettre" Z2-027), "remett", "remet" (Z2-141), "remit" (Z3-09), "...remis" (Z2-162), 1 not aligned: stem sure, ending varies
+3527	tres	2	6	Z2-117 Z2-141	probable	L08/5	2/6 exact; span ending in "tres" (Z2-055); 3 not aligned (Z3-03, Z2-023 x2); clear "très"
