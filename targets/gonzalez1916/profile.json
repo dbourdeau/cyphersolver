@@ -338,6 +338,16 @@
    "what": "Merged the gonzalez1916-fapecft staging folder into this target; replayed every run, read the 3 added telegrams as Spanish sentences with their translations, and recounted: 121 of 138 cipher words over 4 telegrams.",
    "result": "worked"
   },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 734 tokens, 72 types, es-modern order 4: reading -2.431 per letter; random keys -7.04 (z 12.9); key annealed onto shuffled ciphertext best -3.625 (mean -3.731, z 18.2); annealer on the real text -2.944. Verdict: pass.",
+   "result": "worked"
+  },
   {"date": "2026-12-18", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 749 tokens, 72 types, es-modern order 4: reading -2.428 per letter; random keys -7.04 (z 12.9); key annealed onto shuffled ciphertext best -3.73 (mean -3.792, z 19.4); annealer on the real text -2.858. Verdict: pass.", "result": "worked"},
   {
    "date": "2026-12-18",
@@ -498,6 +508,14 @@
     "cipher_words": 3,
     "holes": 2,
     "read_share": 0.3333,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2677 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-18",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "reading.md read with translation.md: the two cipher runs sit in a clear Spanish report ('inicióse columna Sombrerete para batir [enemigo] [Jer…] […] demás puntos'), and the key output enemio/jer/puntos fits it. puntos is exact; enemigo lacks the g sign on the sheet; Jer… runs under the leaf at the left edge. Holes marked; scan not compared in review. B because only 1 of 3 words is read."
+    },
     "note": "1 of 3 cipher words read (puntos); enemigo lacks one sign on the sheet, Jer… is cut by a hidden margin; counted by replay_added.py from the word audit. Two readers (the second blind to the first) agree on every letter."
    }
   ],
