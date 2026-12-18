@@ -28,11 +28,11 @@ Line references follow the manuscript (folio and line); punctuation and paragrap
 
 - **Persons named by the letter.** His Holiness, the Emperor, the Catholic King, {Your Most Illustrious Lordship}, the doctors *Ciasio* and *Uueber* of the privy council (7v12). By the date (1565) the first three are Pius IV, Maximilian II and Philip II.
 - **Identifications from outside the letter.** *Ciasio* = Doctor Zasius (Johann Ulrich Zasius, imperial vice-chancellor) and *Uueber* = Doctor Weber (Johann Baptist Weber): general knowledge of the imperial court, to verify. "Your Most Illustrious Lordship" is the cardinal addressed in Rome; for letter 1 this is Cardinal Altemps (Biglia's clear letter of 25 October 1565, Dengel, *Nuntiaturberichte aus Deutschland* II/5, p. 19).
-- **The two reproofs** (7r41–42): Rome's cipher of 17 November 1565 (Dengel II/5, pp. 17–18), which the letter echoes ("mal principio al negociare", "restato ofeso"). The two things, as letter 1 shows them (6v02, 7r15–17), are the connubio and the choice left to the Emperor in the offer of troops.
+- **The two reproofs** (7r41–42): Rome's cipher of 17 November 1565 (Dengel II/5, pp. 17–18), which the letter echoes ("mal principio al negociare", "restato ofeso"). The two things are the connubio and the choice left to the Emperor in the offer of troops.
 - **7r36 *di [?dil] tosto morire***: *dil* is what the key gives and makes no sense here; the sense wants "rather" (*più tosto*), "to die rather than offend".
 - **7r44 *che a questo atesi***: "for I attended to this"; it could also be read with what follows. *una poca satisfacione* = "little satisfaction", that is, some displeasure with the King of Spain.
 - **7v01 *poso [99] trangreso***: the unidentified code stands where the sense wants "have" ("I may have transgressed").
-- **7v01–02**: the figures are four thousand foot or two thousand horse; letter 1 (7r15–16) has three thousand horse.
+- **7v01–02**: the figures are four thousand foot or two thousand horse.
 - **7v09–11**: literally "one has no ground to fear harm more than what the offer that His Holiness would have wished to be made would have amounted to".
 - **7v17–18 *che e per conpiacerli***: the subject is taken to be His Holiness (he is ready to gratify the Emperor); the Italian allows the reverse.
 - **7v22–23 *ccci*, *ani*, *ccio***: key outputs that make no sense; *ani* stands where a date formula ("on the") is expected, the other two close the text and the date line. The day and the last figure of the year are probable readings.
