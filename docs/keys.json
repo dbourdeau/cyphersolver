@@ -8590,6 +8590,22 @@
    "by": "Giuseppe Mazzini",
    "year": 1859,
    "note": "The editors of Ed. Naz. vol. 65 (footnote p. 192) report that the key of an 1859 letter was in the first lines of the Inferno. targets/mazzini1859_lugano (no write-up yet)."
+  },
+  {
+   "id": "k-mazzini-purgatorio",
+   "label": "Mazzini's verse key for Genoa, 1858: Dante, Purgatorio XXIV 145-147 (line, letter)",
+   "kind": "rebuilt here",
+   "by": "William L. L. Williams V with Google Gemini",
+   "year": 1858,
+   "note": "Three lines as printed in Mazzini's own edition of Dante (Foscolo, vol. 3, London: Rolandi, 1843, p. 189); 'degli albori' and 'dai fiori' fixed by LOMB, TOSC and FUC. Identified by testing short verse passages on letter VLXXIV (PR #2659). targets/mazzini1858remorino/key.tsv."
+  },
+  {
+   "id": "k-mazzini-natale",
+   "label": "Mazzini's verse key for Andrea Giannelli, 1869-1870: Manzoni, Il Natale lines 1-9 (line, letter)",
+   "kind": "rebuilt here",
+   "by": "William L. L. Williams V with Google Gemini",
+   "year": 1870,
+   "note": "Nine printed verses, line IV 'Di romorosa frana' (not 'rumorosa'), fixed by ORA, MIO and INSORG. Found with Giannelli's 1888 glosses as cribs (PR #2655); the key is not named in the Edizione Nazionale (Giannelli 1888 not seen). targets/mazzini1870giannelli/key.tsv."
   }
  ],
  "links": [
@@ -14262,6 +14278,18 @@
    "target": "mazzini1870salvatori",
    "how": "rebuilt from",
    "note": "verses 1-7 as printed: 16 of 19 cipher words"
+  },
+  {
+   "key": "k-mazzini-purgatorio",
+   "target": "mazzini1858remorino",
+   "how": "rebuilt from",
+   "note": "three lines as printed in 1843: 10 of 11 cipher words, the eleventh with one supplied letter"
+  },
+  {
+   "key": "k-mazzini-natale",
+   "target": "mazzini1870giannelli",
+   "how": "rebuilt from",
+   "note": "lines 1-9 with 'romorosa': 152 of 188 cipher words in seven letters"
   }
  ],
  "sources": [
@@ -16817,6 +16845,14 @@
   {
    "source": "s-cyphersolver",
    "key": "k-mazzini-sepolcri"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-mazzini-purgatorio"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-mazzini-natale"
   }
  ],
  "unlinked": {
@@ -19055,6 +19091,26 @@
    "key": "k-mazzini-clarina",
    "target": "mazzini1870salvatori",
    "note": "all 19 groups: no Italian (NOTES, Escalation)"
+  },
+  {
+   "key": "k-mazzini-inferno",
+   "target": "mazzini1858remorino",
+   "note": "does not read the letter (NOTES, Escalation: Inferno I and XX)"
+  },
+  {
+   "key": "k-mazzini-byron",
+   "target": "mazzini1858remorino",
+   "note": "does not read the letter (NOTES, Escalation)"
+  },
+  {
+   "key": "k-mazzini-byron",
+   "target": "mazzini1870giannelli",
+   "note": "does not read the letters (NOTES, Escalation)"
+  },
+  {
+   "key": "k-mazzini-ermengarda",
+   "target": "mazzini1870giannelli",
+   "note": "does not read the letters (NOTES, Escalation)"
   }
  ]
 }

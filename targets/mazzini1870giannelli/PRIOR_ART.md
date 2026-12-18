@@ -4,7 +4,8 @@ AI work (Claude and the Gemini agent). Searches run 2026-12-17.
 
 ## Verdict
 The clear text of most groups is prior art: Giannelli printed it in his edition of 1888 (Lettere di G. Mazzini), and the
-Edizione Nazionale reprints it in brackets after each group. The key is not: neither edition names it, and no source we
+Edizione Nazionale reprints it in brackets after each group. The key is not: the Edizione Nazionale does not name it, and its notes on Giannelli's edition do not mention one
+(Giannelli's 1888 volume itself was not seen); no source we
 found names Manzoni's Il Natale as a Mazzini key. This folder reads each group from the numbers with the key; six
 readings differ from the printed glosses (NOTES.md). Outcome recorded as read from existing decipherment, the key recovered here,
 with the earlier decipherment disclosed (conditions.prior_solution).

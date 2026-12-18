@@ -1,7 +1,7 @@
 # Giuseppe Mazzini to Girolamo Remorino, Genoa, [London], 20 July [1858] (letter VLXXIV; not in the catalogue)
 
-Status: read in part. 10 of 11 cipher words read with nothing supplied (91%); 1 more read with one supplied letter
-(r[e]co). New cipher with its solution: the letter is not in the catalogue, and the edition prints the numbers without a
+Status: read (short-text floor, README Conventions: under 40 cipher words, at most 2 holes; here 1 hole in 11). 10 of
+11 cipher words read with nothing supplied (91%); 1 more read with one supplied letter (r[e]co), a scattered hole. New cipher with its solution: the letter is not in the catalogue, and the edition prints the numbers without a
 decipherment (PRIOR_ART.md).
 
 ## What it is
@@ -29,7 +29,7 @@ Key: Dante, Purgatorio XXIV 145-147, three lines ("E quale annunziatrice degli a
 / Tutta impregnata dall'erba e dai fiori"), copied from Mazzini's own edition of Dante (Foscolo's Commedia, vol. 3,
 Londra: Rolandi, 1843, p. 189; KEY_TEXTS.md). Two readings are fixed by decoded words: line I "degli" (LOMB, TOSC) and
 line III "dai fiori" (FUC). The groups use only the numerals I, II and III. A month later (VCIV, 21 August 1858, vol. LXI
-p. 142) Mazzini tells the same Genoa group that "three lines alone are few" and sends them a small dictionary instead,
+p. 142) Mazzini tells the same Genoa group that "three lines alone are few" and sends them again a small dictionary instead,
 and that they must find "someone on the English steamers", which is the vap. of this letter.
 
 Found by the Gemini agent (17 Dec 2026) by testing short verse passages against the groups; checked by Claude on the page
@@ -48,7 +48,7 @@ agent's earlier transcription agrees at all 11 groups.
 
 ## Remaining gaps
 
-- g09 (rco, read r[e]co with one supplied letter) - blocker: needs-physical-access (the autograph in the Museo del Risorgimento, Rome, would show whether Mazzini wrote 1 or I, and the repeat on p. 85 against the manuscript).
+- g09 (rco, read r[e]co with one supplied letter; a scattered hole, within the short-text floor) - blocker: needs-physical-access (the autograph in the Museo del Risorgimento, Rome, would show whether Mazzini wrote 1 or I, and the repeat on p. 85 against the manuscript).
 
 ## Escalation
 

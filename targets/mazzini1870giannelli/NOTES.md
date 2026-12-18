@@ -18,8 +18,8 @@ VMMMMCCIX, 5 June, pp. 214-215; VMMMMCCXXX, June, pp. 258-259). The edition's no
 del Risorgimento, Florence, and the first printing as Giannelli, Lettere di G. Mazzini (1888).
 
 They concern the republican rising planned for spring 1870 in Tuscany and Liguria. Mazzini asks that Spezia, Lucca, Pisa
-and Livorno act and that bands converge on Florence (L4193); accepts a proposal from Lucca and Pisa because he is
-"certain of the two cities" (L4195); learns that three [towns] have dropped out, telegraphs to suspend, and sees "the poor
+and Livorno act and that bands converge on Florence (L4193); accepts proposals from Lucca and Spezia, with urgency from
+Pisa, because he is "certain of the two cities" (L4195); learns that three [towns] have dropped out, telegraphs to suspend, and sees "the poor
 Lucchesi alone at their duty" (L4208, L4209). The edition's note to L4208 says that on the night of 4-5 June 1870 about
 seventy young men of the Lucca committee left the city under Tito Strocchi and were disarmed by troops near Prunetta on
 7 June. In L4230 Mazzini tells the whole story and swears "never again to believe the promises of a rising from Italians".
@@ -41,7 +41,7 @@ spells 152 words across seven letters and six months, not an independent predict
 
 - L4230 g02: key gives insorg. (insorgere, a rising), the edition "un sergente".
 - L4230 g20: key gives promes. (promessa), the edition "protesta".
-- L4057 g04: key gives punt. (punti, "other points"), the edition "piccoli".
+- L4057 g04: key gives punt. (punti, "other points"), the edition "piccoli". The II in g04 and in g08 (`II.8.5.10.9.`) was checked on the page image (leaf n302, 1400 px) for the PR review's question: it is set as the same serif capitals as the II of g02 (`II.6.8.5.`, Genova), not as the flagged digits of the 11 in g05 (`IV.11.I.3.`), so both groups are Roman II as transcribed (17 Dec 2026, write-up).
 - L4057 g08: key gives entr. (entro), the edition "gennaio".
 - L4209 g35: key gives tre ("of four, three ... are lacking"), the edition reads the passage "Su quattro punti mancano".
 - L4193 g09: key gives segua. (seguano), the edition "seguiranno".
@@ -99,7 +99,7 @@ as in L4209 g35. The rest may be Mazzini's slips. Kept as printed, not counted a
 
 - [x] siblings: the Gemini agent's search of vols. LXXXVIII-LXXXIX found these seven letters in this key; all seven are here.
 - [x] clear-pages: the edition's bracketed glosses (from Giannelli 1888) agree with the key reading in 146 groups (glosses.tsv).
-- [x] print: the edition and Giannelli's 1888 edition (cited in the edition's notes) are the printings found.
+- [x] print: the edition and Giannelli's 1888 edition (cited in the edition's notes) are the printings found. Giannelli 1888 was looked for again at the write-up (Internet Archive search by creator and title, Google Books API): no digitised copy found, so its printing of the numbers could not be compared with the Edizione Nazionale's for the holes (17 Dec 2026).
 - [x] known-keys: Dante (Inferno XX), Petrarca, Byron, Foscolo, Manzoni (Ermengarda, Adelchi III), Berchet do not read these letters.
 - [x] key-rebuild: not needed; the key is a complete printed text, so every (line, position) value is known.
 - [x] retry: every hole retried under each of the nine lines of the key; none gives the whole gloss word; reading the printed I as 1 gives spe./spes. in L4230 g07 and g15 (noted, not adopted).

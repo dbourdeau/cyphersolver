@@ -18,7 +18,7 @@ LOMB and TOSC); line III must read 'dall'erba e dai fiori' (modern 'da' fiori' m
 is used only at positions 1-18, before the 'e olezza' / 'ed olezza' variant.
 
 Why three lines: on 21 August 1858 (letter VCIV, vol. LXI p. 142) Mazzini writes to the same Genoa group 'Tre versi soli
-son pochi' (three lines alone are few) and sends them a small cipher dictionary instead.
+son pochi' (three lines alone are few) and sends them again a small cipher dictionary instead.
 
 The key was found by the Gemini agent (17 Dec 2026) by testing short verse passages against the groups, which use only
 the line numerals I, II and III.

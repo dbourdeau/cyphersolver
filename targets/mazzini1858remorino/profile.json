@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "remorino1858",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Mazzini, Scritti, Ed. Naz. LXI, letter VLXXIV, pp. 84-86 (autograph: Museo del Risorgimento, Rome)",
    "date": "[London], 20 July [1858]",
    "year": 1858,
@@ -115,7 +115,7 @@
    "verdict": "not applicable",
    "notes": "Short Italian words; control.py is the test"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read after matching with key from external sources",
   "method_basis": "No key was known for this letter: the key text was found by matching short verse passages against the groups, and control.py tests the match; the system is Mazzini's known verse index (mazzini1859_lugano, mazzini1864brusco, mazzini1870). The key lines are those of Mazzini's own 1843 edition of Dante.",
@@ -158,12 +158,13 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
+    "floor_used": true,
     "cipher_words": 11,
     "holes": 1,
     "read_share": 0.909,
     "summary": "If the Muratist plot breaks out in Genoa, Mazzini wants the flag of Italian unity raised at once elsewhere: Genoa, else Lombardy, else the Duchies and Tuscany (Lunigiana, Livorno, Parma); check the rifles at Recco and on the Riviera.",
-    "note": "1 marked letter in 11 cipher words.",
+    "note": "1 marked letter in 11 cipher words; read under the short-text floor (under 40 cipher words, at most 2 holes).",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #2659 (AI agent, for the maintainers); not a person",
