@@ -37,9 +37,9 @@ The convention of pull request #1014 (the freeze manifest must have left the mac
 
 Opened on 18 Dec 2026 after the freeze. Confirmed (sign = value, aligned count): a ſ 3 · b 4 · c + L · d q · e f g · f SS · g S · i 30 7 · l 6 12 DR · m c U43 UGL · n tz m · o 15 BS · p 18 o · r J 80 · s k ix · t d 2 · u C n · x T (34 sign/value pairs).
 Word signs: *pour* (UOB, o barred) and *votre* (B with a flourish) fall where the clear has those words (6 and 5 of 5 cases checked); *que* (A) plausible; Roy de Navarre (·9·) not separated from `g` by our readers.
-Differences: our `6` mixes Tomokiyo's 6 (l) and b (d); our `q` mixes q (d) and his p-like h (transcription divergences, not value divergences).
+Differences: our `6` mixes Tomokiyo's 6 (l) and b (d); our `q` mixes q (d) and Tomokiyo's p-like h (transcription divergences, not value divergences).
 **X divergence:** Tomokiyo places X under l; our barred X (`UXB`) aligns to s, 7 of 7. To be reviewed on the image.
-New, probable (absent from his table, to be reviewed): `a` = b (7/7), `///` = r (8/8), bold b = i (3/5).
+New, probable (absent from Tomokiyo's table, to be reviewed): `a` = b (7/7), `///` = r (8/8), bold b = i (3/5).
 
 ## Files
 
