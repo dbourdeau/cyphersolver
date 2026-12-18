@@ -18,5 +18,10 @@ decipherment of the cipher groups in 11035, 11038, 11041, 11042 or 11050 was fou
 | Cyphersolver catalogue | 11035, 11038, 11041, 11042, 11050 | 2026-12-17 | open, unreserved; "No editorial expansion identified" |
 | Web (Gemini) | Mazzini Giarrizzo cifra; Ermengarda cifrario Mazzini | 2026-12-17 | no decipherment found |
 
+## Sinagra's pamphlet (seen at the write-up, 17 Dec 2026)
+Filippo Sinagra, "I cifrari di Giuseppe Mazzini" (online PDF, linked from catalogue entry 11037) prints Manzoni keys of
+other correspondences (the Carmagnola chorus "S'ode a destra uno squillo di tromba"; the Adelchi Act III chorus "Dagli
+atrii muscosi" for G. Riccioli Romano), but not the Ermengarda chorus and no reading of these letters.
+
 ## Not checked
 Italian studies of Mazzini's 1870 southern plans that may quote Saffi's copies with readings; the Saffi copies themselves.

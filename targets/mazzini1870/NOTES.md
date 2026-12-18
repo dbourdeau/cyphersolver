@@ -2,9 +2,9 @@
 
 Status: 94 of 103 cipher words read with nothing supplied (9 holes); 407 of 429 cipher numbers give the reading's
 letter exactly (docs/_replay.py). One cipher word = one printed group, everywhere in this folder. Seven letters are read
-(four with no hole, three by the short-text floor); 11039 and 11048 are read in part. Every hole is a single number the
-printer (or Mazzini) got wrong, or a disagreement between the English text and the editors' Italian translation; two
-short groups in 11039 are not read.
+(four with no hole, three by the short-text floor); 11039 and 11048 are read in part. The holes are misprinted or missing
+single numbers, one disagreement between the English text and the editors' Italian translation, and two short
+groups in 11039 that are not read.
 
 ## What it is
 
@@ -53,26 +53,26 @@ Printed type, so no handwriting doubts; the doubts are numbers that do not give 
 places where the editors' Italian translation (printed at the foot of the English letters) prints a different number
 from the English text. Each is a hole in the count; none was changed to make the word.
 
-- 11039 g04 `17.1.34.II.26.` - read: mi[ddl]; checked: page image p. 132-133 (leaf = page + 13), zoomed; English text prints II.26.; the Italian translation at the foot prints II.2.6. (= dl).
-- 11039 g12 `IV.8.17.2.4.III.9.4., etc.` - read: #######; checked: page image p. 132-133 (leaf = page + 13), zoomed; key gives wontin; not read (a printing error is likely, not identified).
-- 11039 g13 `III.6.3.6.8.` - read: ####; checked: page image p. 132-133 (leaf = page + 13), zoomed; key gives aeat; not read.
-- 11043 g03 `I.6.22.7.II.22.I.6.18.22.` - read: fra[n]for[t]; checked: page image p. 309-310 (leaf = page + 13), zoomed; key gives fraufor; read Franfort (Frankfurt), n and t not given.
-- 11045 g01 `III.21.6.4.38` - read: band; checked: page image p. 171-172 (leaf = page + 13), zoomed; the Italian translation prints III.21.5.6.38..
-- 11045 g05 `1.17.18.22.9.` - read: [more]; checked: page image p. 171-172 (leaf = page + 13), zoomed; printed digit 1 where the Roman I is needed (as in both copies; I.17.18.22.9 = more).
-- 11045 g11 `8.18.7.I.8., etc.` - read: tusc.; checked: page image p. 171-172 (leaf = page + 13), zoomed; line III carried over; the Italian translation prints I.8.7.1.1.8..
-- 11046 g01 `I.22.9.7.10.II.2., etc.` - read: reald.; checked: page image p. 177-182 (leaf = page + 13), zoomed; key gives reald; read as Mazzini's abbreviation of realised.
-- 11046 g04 `III.7.3.8.29.9.34., etc.` - read: settim.; checked: page image p. 177-182 (leaf = page + 13), zoomed; Italian settim[ana], week.
-- 11047 g03 `I.7.8.3.17.I.6.7.1.10.V.2.IV.12., etc.` - read: act [a] failur.; checked: page image p. 281-283 (leaf = page + 13), zoomed; one run over a line end; 17 (= m) where the sense needs 7 (= a): act a failure.
-- 11047 g10 `I.8.18.17.9.` - read: come; checked: page image p. 281-283 (leaf = page + 13), zoomed; split over pp. 282-283.
-- 11047 g13 `V.1.12.` - read: be; checked: page image p. 281-283 (leaf = page + 13), zoomed; the Italian translation prints IV.1.12..
-- 11048 g05 `12.11.10.1.II.10.33.18?` - read: rapa[llo]; checked: page image p. 299-303 (leaf = page + 13), zoomed; printed II. before 10.33.18; line II has 32 letters; I.10.33.18 = llo (Rapallo).
-- 11048 g12 `III.1.2.3.IV.12.3.` - read: wher[e]; checked: page image p. 299-303 (leaf = page + 13), zoomed; IV.3 = d where the sense needs e.
-- 11048 g13 `II.20.21.21.23.24., etc.` - read: ho[u]se; checked: page image p. 299-303 (leaf = page + 13), zoomed; the Italian translation prints II.20.21.22.23.24. (= house).
-- Digit 1 against Roman I: in this type the two are distinct (the Roman I has serifs top and bottom and stands taller).
+- 11039 g04 `17.1.34.II.26.` - read: mi[ddl]; checked: image, decode, transcription (second reader); page image p. 132-133 (leaf = page + 13), zoomed; English text prints II.26.; the Italian translation at the foot prints II.2.6. (= dl).
+- 11039 g12 `IV.8.17.2.4.III.9.4., etc.` - read: #######; checked: image, decode, transcription (second reader); page image p. 132-133 (leaf = page + 13), zoomed; key gives wontin; not read (a printing error is likely, not identified).
+- 11039 g13 `III.6.3.6.8.` - read: ####; checked: image, decode, transcription (second reader); page image p. 132-133 (leaf = page + 13), zoomed; key gives aeat; not read.
+- 11043 g03 `I.6.22.7.II.22.I.6.18.22.` - read: fra[n]for[t]; checked: image, decode, transcription (second reader); page image p. 309-310 (leaf = page + 13), zoomed; key gives fraufor; read Franfort (Frankfurt), n and t not given.
+- 11045 g01 `III.21.6.4.38` - read: band; checked: image, decode, transcription (second reader); page image p. 171-172 (leaf = page + 13), zoomed; the Italian translation prints III.21.5.6.38..
+- 11045 g05 `1.17.18.22.9.` - read: [more]; checked: image, decode, transcription (second reader); page image p. 171-172 (leaf = page + 13), zoomed; printed digit 1 where the Roman I is needed (as in both copies; I.17.18.22.9 = more).
+- 11045 g11 `8.18.7.I.8., etc.` - read: tusc.; checked: image, decode, transcription (second reader); page image p. 171-172 (leaf = page + 13), zoomed; line III carried over; the Italian translation prints I.8.7.1.1.8..
+- 11046 g01 `I.22.9.7.10.II.2., etc.` - read: reald.; checked: image, decode, transcription (second reader); page image p. 177-182 (leaf = page + 13), zoomed; key gives reald; read as Mazzini's abbreviation of realised.
+- 11046 g04 `III.7.3.8.29.9.34., etc.` - read: settim.; checked: image, decode, transcription (second reader); page image p. 177-182 (leaf = page + 13), zoomed; Italian settim[ana], week.
+- 11047 g03 `I.7.8.3.17.I.6.7.1.10.V.2.IV.12., etc.` - read: act [a] failur.; checked: image, decode, transcription (second reader); page image p. 281-283 (leaf = page + 13), zoomed; one run over a line end; 17 (= m) where the sense needs 7 (= a): act a failure.
+- 11047 g10 `I.8.18.17.9.` - read: come; checked: image, decode, transcription (second reader); page image p. 281-283 (leaf = page + 13), zoomed; split over pp. 282-283.
+- 11047 g13 `V.1.12.` - read: be; checked: image, decode, transcription (second reader); page image p. 281-283 (leaf = page + 13), zoomed; the Italian translation prints IV.1.12..
+- 11048 g05 `12.11.10.1.II.10.33.18?` - read: rapa[llo]; checked: image, decode, transcription (second reader); page image p. 299-303 (leaf = page + 13), zoomed; printed II. before 10.33.18; line II has 32 letters; I.10.33.18 = llo (Rapallo).
+- 11048 g12 `III.1.2.3.IV.12.3.` - read: wher[e]; checked: image, decode, transcription (second reader); page image p. 299-303 (leaf = page + 13), zoomed; IV.3 = d where the sense needs e.
+- 11048 g13 `II.20.21.21.23.24., etc.` - read: ho[u]se; checked: image, decode, transcription (second reader); page image p. 299-303 (leaf = page + 13), zoomed; the Italian translation prints II.20.21.22.23.24. (= house).
+- Digit 1 against Roman I (11045 g05) - read: digit 1, as printed; checked: image, decode; in this type the two are distinct (the Roman I has serifs top and bottom and stands taller).
   Zoomed checks: 11045 "1.17.18.22.9." (digit, both copies), "I.2.8.4.9.17." and "I.17.1.10." (Roman).
-- Two readers: Claude's image transcription and the Gemini agent's (made separately) agree group for group in all nine
+Two readers: Claude's image transcription and the Gemini agent's (made separately) agree group for group in all nine
   letters. No blind sheet was used: the text is clean print, not handwriting.
-- none other.
+- none other: every other group gives, with the key, a word that fits its sentence.
 
 ## Remaining gaps
 
@@ -80,12 +80,34 @@ from the English text. Each is a hole in the count; none was changed to make the
   Nathan) would show whether the error is Mazzini's or the 1940 printer's.
 - 11039 groups g12 (key gives wontin) and g13 (aeat) - blocker: needs-physical-access. Context: "the war changes from
   there to the ___ ___ and time".
-- 11062 (vol. LXXXVII, 1868, to Giuseppe Nathan), not in this target: the Gemini agent decodes it with this Byron key,
+## Related letter, not in this target
+
+11062 (vol. LXXXVII, 1868, to Giuseppe Nathan), not in this target: the Gemini agent decodes it with this Byron key,
   with one misprinted group (G01 gives bipwipno for bisogno) and one group on line X. We have not checked its page images
   ourselves, so it stays out. (The range "11051-11063" in the body of #2606 should have said 11051-11061 and 11063: those
   letters fit none of the known keys; 11062 was not part of that sweep.)
 
 ## Escalation
+
+Checklist (write-up, 17 Dec 2026):
+- [x] siblings: the volume's other cipher letters were swept (profile step 3): 11037 (Foscolo) and 11035, 11038, 11041,
+  11042, 11050 (Manzoni) are separate targets, 11036 open; for the English letters the editors' Italian translation
+  is a second witness of every group (below). 11062 (vol. LXXXVII) uses this key by the Gemini agent's decode, not
+  checked here (above).
+- [n/a] clear-pages: a printed edition; the clear text is the letter itself and the editors give no decipherment
+  (PRIOR_ART.md).
+- [x] known-keys: the holes 11039 g12-g13 decoded with Foscolo, Manzoni and Berchet (below) and, at the write-up, with
+  the Dante Inferno I key of mazzini1859_lugano (tlhqil, dedr): nothing.
+- [x] print: the edition's footnotes, Cyphersolver issues and catalogue, web searches (PRIOR_ART.md). Sinagra's
+  pamphlet, seen at the write-up (online PDF), prints on PDF p. 8 an unattributed key sheet that is this Byron stanza in
+  a nine-line numbering (V = "But with a hope Awaking with a start"; only lines I-VII are legible, the rest is cut off); the letters need the ten-line numbering. Its
+  Petrarch scheme for Nathan and Rosalino Pilo gives nothing on the 11039 holes (PRIOR_ART.md).
+- [n/a] key-rebuild: the key is a published stanza, fixed letter for letter; nothing to extend. The single-number
+  search below is the substitute.
+- [x] retry: every hole retried with single-number changes and with the other keys (below); no group regraded.
+
+Details:
+
 
 - Second witness: for the English letters the editors print an Italian translation at the foot that repeats the cipher
   numbers. Every group was compared with it; the differences (11039 g04, 11045 g01 and g11, 11047 g13, 11048 g13) are
@@ -105,7 +127,7 @@ from the English text. Each is a hole in the count; none was changed to make the
 
 One cipher word = one printed group (103 in all). Where a group runs over two words (11047 "act a failure", 11048 "and
 Janet") it still counts once. A word abbreviated by Mazzini (", etc.") counts as read when every number gives the letter
-he wrote; 25 of the 103 are such abbreviations. Treating every abbreviation as a hole would give 69 of 103.
+he wrote; 25 of the 94 words read are such abbreviations (28 of the 103 groups carry ", etc."). Treating every abbreviation as a hole would give 69 of 103.
 
 ## Checks
 
