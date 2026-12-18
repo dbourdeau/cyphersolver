@@ -149,3 +149,15 @@ doubtful: a diagnostic, not a sample of the text. No person has audited the mode
 The [separate Grol reading](../nassaugrol1606/NOTES.md) adds six opening
 runs under the lower alphabet of C 667 frame 55. The new evidence
 concerns only the 1606 letter. The dateline K remains open.
+
+## 18 December 2026 · Nomenclators, `Vocabula.`, and Two Unworked 1620 Letters
+
+Contributed by Kosuke Hatai (with Gemini / Claude assistance; see [followup_2026-12/README.md](followup_2026-12/README.md)). No HHStAW images are committed; all scans were used for research only.
+
+1. **Nomenclators and ciphered dates resolved (`41/42`, 97.6%):** Using the full key book `HHStAW Abt. 171 Nr. C 667` (scans `42–55`), 41 of the 42 unresolved nomenclator tokens in `L1`, `L3`, `L5`, and `PS` are resolved (`1` blotted sign kept honestly uncertain after blind confirmation), along with all 5 ciphered/clear datelines (e.g. `Datum Hage den 11/1 December 1619`). Full table with `C 667` scan/column/row citations: [followup_2026-12/data/nassau1620_nomenclator_resolved.tsv](followup_2026-12/data/nassau1620_nomenclator_resolved.tsv).
+2. **`Vocabula.` dot-cluster word table (`C 667` scan `55` left) & allograph `⊿ = w`:** Strictly blind auditing confirmed that `Nüllen. ω` (scan `54`) contains zero pure dot-cluster signs; the dot-clusters on `fol. 22r–22v` are active high-frequency words from scan `55` left `Vocabula.` (`wir`, `die`, `ihr`, `das`).
+3. **Two previously unworked 1620 cipher letters decrypted (with English translations):**
+   - `1620 Febr. 14/24` (`00023.jpg` R + `00024.jpg` L; `Datum Hage den 24/14 Februarii 1620.`): `155/165` (`93.9%`) strict cipher tokens ([followup_2026-12/reports/letter_1620feb24_en.md](followup_2026-12/reports/letter_1620feb24_en.md)).
+   - `1620 Martius 22/12` (`fol. 22r–23r`, `00020.jpg` R + `00021.jpg` L/R; ciphered dateline `Datum Hage den 22/12 Martius 1620`, noting that `fol. 22r–23r` is largely in cipher rather than clear): `410/464` (`88.4%`) overall (`97.1%` on `22v L18–L33`, `100.0%` on `23r`) plus an 8-line clear postscript ([followup_2026-12/reports/letter_1620mar22_en.md](followup_2026-12/reports/letter_1620mar22_en.md)).
+   - All existing frozen files (`letter1_*`, `letter3_*`, `letter5_*`, `ps_*`, `profile.json`) are left untouched. Deterministic verification: `python3 targets/nassau1620/followup_2026-12/scripts/verify_all.py`.
+
