@@ -112,7 +112,7 @@ toks = parse_toks()
 real_lines = [norm(x) for x in KEY_LINES]
 real_hits = sum(1 for tid, c in toks if tid in EXPECTED and decode(real_lines, c) == EXPECTED[tid])
 total_check = sum(1 for tid, _ in toks if tid in EXPECTED)
-print(f"Real key exact matches: {real_hits}/{total_check} (only 11056_A3 'friule' differs by 1 letter)")
+print(f"Real key exact matches: {real_hits}/{total_check} (11056_A3 'friule' and 11051_G1 'sli' differ by 1 letter each)")
 
 rng = random.Random(20261218)
 max_shuf = 0
