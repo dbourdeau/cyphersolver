@@ -138,6 +138,13 @@
     "date": "2026-12-18",
     "note": "William L. L. Williams V, with Google Gemini (solved the substitution, first transcription) and Anthropic Claude (checks on the image, readings).",
     "source": "pull request (this folder)"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-06",
+    "note": "lead for catalogue 4203, found by the project's CEHM Carso sweep (research/sweep_2026-12-06_cehm_carranza) and vetted 6 Dec 2026 (vetting.by: dbourdeau with Codex)",
+    "source": "catalogue.json entry 4203, vetting block"
    }
   ],
   "contribution": [
@@ -174,6 +181,14 @@
     "cipher_words": 12,
     "holes": 3,
     "read_share": 0.75,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2685 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-18",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read reading.md against decryption.txt and translation.md: the two runs build Spanish that fits the clear telegram ('haberse tenido que replegar a Tez[i]utlan coronel Escalona por no haberle sido posible sostenerse co[n]t[r][a] mas setecientos rebel[d][e]s'); 9 of 12 words with nothing supplied, the six overtyped groups unread and their letters marked. B: coherent, holes honest. Replay and control reproduced; image not opened by the reviewer."
+    },
     "summary": "Colonel Escalona has had to fall back on Teziutlán, unable to hold out against more than seven hundred rebels; Medina adds in clear that the rebels are not enemies of the Government but defend themselves against the outrages of 'our forces'.",
     "note": "3 words with supplied letters (unreadable groups) in 12; no word missing."
    }
