@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "target": "mazzini1863zugni",
+  "title": "Seven cipher letters of Giuseppe Mazzini to Giovanni Zugni, 1863 (catalogue 11051–11057): Berchet's Il Rimorso as key",
+  "documents": [
+    {
+      "id": "11051",
+      "read": "read in full",
+      "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXVI (Epistolario XLVI), letter VMMLXXXVII, pp. 63–64; Museo del Risorgimento di Reggio Emilia",
+      "date": "[Lugano], 10 settembre [1863]",
+      "year": 1863,
+      "country": "Italy",
+      "route": "Giuseppe Mazzini (Lugano) to Giovanni Zugni (Reggio Emilia)",
+      "language": "Italian",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 233,
+        "unit": "symbols",
+        "file": "transcription.txt",
+        "measured": true
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://archive.org/download/scrittieditiedin76mazz/scrittieditiedin76mazz.pdf#page=78",
+        "notes": "Transcribed from the printed Edizione Nazionale page images (vols. LXXIV and LXXVI)."
+      }
+    },
+    {
+      "id": "11052",
+      "read": "read in full",
+      "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXVI (Epistolario XLVI), letter VMMCCXXIII, pp. 270–271",
+      "date": "[Lugano, .... .... 1863]",
+      "year": 1863,
+      "country": "Italy",
+      "route": "Giuseppe Mazzini (Lugano) to Giovanni Zugni (Reggio Emilia)",
+      "language": "Italian",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      }
+    },
+    {
+      "id": "11053",
+      "read": "read in part",
+      "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXVI (Epistolario XLVI), letter VMMCCXXIV, pp. 271–272",
+      "date": "[Lugano, .... .... 1863]",
+      "year": 1863,
+      "country": "Italy",
+      "route": "Giuseppe Mazzini (Lugano) to Giovanni Zugni (Reggio Emilia)",
+      "language": "Italian",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      }
+    },
+    {
+      "id": "11054",
+      "read": "read in part",
+      "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXVI (Epistolario XLVI), letter VMMCCXXV, pp. 273–274",
+      "date": "[Lugano, .... .... 1863], lunedì",
+      "year": 1863,
+      "country": "Italy",
+      "route": "Giuseppe Mazzini (Lugano) to Giovanni Zugni (Reggio Emilia)",
+      "language": "Italian",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      }
+    },
+    {
+      "id": "11055",
+      "read": "read in full",
+      "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXVI (Epistolario XLVI), letter VMMCCXXVI, pp. 274–275",
+      "date": "[Lugano], 28 [... 1863]",
+      "year": 1863,
+      "country": "Italy",
+      "route": "Giuseppe Mazzini (Lugano) to Giovanni Zugni (Reggio Emilia)",
+      "language": "Italian",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      }
+    },
+    {
+      "id": "11056",
+      "read": "read in full",
+      "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXIV (Epistolario XLV), letter VMMXXVI, pp. 318–319",
+      "date": "[Lugano], 14 [luglio 1863]",
+      "year": 1863,
+      "country": "Italy",
+      "route": "Giuseppe Mazzini (Lugano) to Giovanni Zugni",
+      "language": "Italian",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      }
+    },
+    {
+      "id": "11057",
+      "read": "read in part",
+      "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXIV (Epistolario XLV), letter VMMXXXIII, pp. 332–333",
+      "date": "[Lugano], 26 luglio [1863]",
+      "year": 1863,
+      "country": "Italy",
+      "route": "Giuseppe Mazzini (Lugano) to Giovanni Zugni",
+      "language": "Italian",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Mazzini's verse-index cipher: a Roman numeral (I–XX) picks a line of a poem, each Arabic number a letter of that line (letters only, counted from 1, j=i); the line carries over until the next Roman numeral. Key: Giovanni Berchet, Il Rimorso (Romanze, 1824), stanzas I–III (lines 1–20). Bare numbers are a separate code for people and places.",
+    "symbol_kind": "digits",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "not applicable",
+    "word_division": "kept",
+    "distinct_symbols": 135
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "The Edizione Nazionale prints the numbers without decipherment."
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "agp1p7 directed the work, verified page crops and historical context, and approved the PR.",
+    "tools": [
+      "Python (decode.py, control.py)"
+    ],
+    "models": [
+      "Anthropic Claude / Google Gemini (transcription, corpus search, verification)"
+    ],
+    "first_date": "2026-12-18",
+    "last_date": "2026-12-18"
+  },
+  "solution": [
+    {
+      "date": "2026-12-18",
+      "kind": "hypothesis",
+      "technique": [
+        "dictionary/corpus search"
+      ],
+      "what": "Trigram scoring of 48 cipher groups across Italian poetry corpora identified Giovanni Berchet's Il Rimorso (1824), stanzas I–III (lines 1–20).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "52/54 checkable cipher groups match expected Italian words/stems; 2,000 per-line letter shuffles (seed 20261218) score at most 4/54 (0/2000 reach real).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-18",
+      "model": "none",
+      "file": "decryption.txt",
+      "tokens": 233,
+      "verdict": "not applicable",
+      "notes": "Short Italian words; control.py is the statistical test."
+    },
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from the ciphertext alone",
+    "method_basis": "No editorial gloss or external key mention was used; Berchet's Il Rimorso was found by corpus trigram search and confirmed by 2,000-shuffle control.",
+    "key_evidence": "53 of 56 cipher groups across seven letters decode to coherent Italian words fitting their contexts (sei mesi, polonia, mezzi, milano, perego, reali, venezia, ravenna, friuli, comitato occulto, veneto, agire, calibro, compra il, parma, bollettari, basso, firenze, bombe, quest'anno, centro, sud, nucleo, forte, danaro, fatto, morte, diperego, sentenza, varsavia).",
+    "verification": [
+      "key confirms",
+      "matched control"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-18",
+        "note": "agp1p7 with AI assistance (Claude / Gemini)."
+      }
+    ],
+    "contribution": [
+      "key recovered",
+      "transcription"
+    ],
+    "key_file": "key.tsv",
+    "fraction_read": 0.946,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "tokens",
+    "fraction_read_source": "53 of 56 printed cipher groups read cleanly (decryption.txt).",
+    "gaps": [
+      {
+        "item": "Three groups remain open/corrupt: 11057_B7 (I.5.7.20.1 -> eoee), 11053_D6 (IV.15.4.2.11 -> gisr), 11054_E1–E2 (mazzamo).",
+        "blocker": "needs-physical-access",
+        "detail": "Autographs in Museo del Risorgimento, Reggio Emilia would show whether the printed numbers are misread."
+      },
+      {
+        "item": "Bare code numbers (2., 3., 18., 34., etc.)",
+        "blocker": "open-codes",
+        "detail": "Mazzini's separate person/place number code; not part of the verse cipher."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "11051-11057",
+        "label": "Seven letters to Giovanni Zugni (1863)",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "it",
+        "state": "read in part",
+        "cipher_words": 56,
+        "holes": 3,
+        "read_share": 0.946,
+        "summary": "Mazzini directs Veneto and Friuli agitation, receipt books, arms procurement, and proposes a sentence on Pietro Perego.",
+        "note": "53 of 56 groups read cleanly; 3 holes."
+      }
+    ]
+  }
+}
