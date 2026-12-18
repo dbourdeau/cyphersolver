@@ -52,7 +52,7 @@
     ]
    },
    "length": {
-    "tokens": 66,
+    "tokens": 70,
     "unit": "symbols",
     "measured": true,
     "file": "transcription_v65p326.txt"
@@ -61,7 +61,7 @@
     "by": "llm from images",
     "source": "https://archive.org/details/scrittieditiedin65mazz/page/n341/mode/1up",
     "image_quality": "good",
-    "notes": "16 cipher words on pp. 326-331, transcribed by Claude Opus 5.5 from the page images; one reader."
+    "notes": "16 cipher words on pp. 326-331, transcribed by Claude Opus 5.5 from the page images; one reader. 70 letter positions (measured with docs/_check_profile.py --measure --digits, less the 16 word ids) plus 20 Roman line numerals = 90 cipher tokens."
    }
   }
  ],
@@ -289,7 +289,13 @@
     "state": "read in part",
     "read_share": 0.75,
     "summary": "The League spreads in Lombardy, Bologna and Venetia; password 'popolo - Roma'; money to Lugano to the order of Maria Fraschina Gnerri (named in clear beside the cipher, confirming p. 216); replies via Schabelitz, Zurich.",
-    "note": "Key v2 (Mazzini's 1842 Dante) unchanged. 12 of 16 cipher words read; 2 with one value marked; 2 not read."
+    "note": "Key v2 (Mazzini's 1842 Dante) unchanged. 12 of 16 cipher words read; 2 with one value marked; 2 not read.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2658 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-17",
+     "note": "Decode reproduced from key_v2_mazzini1842.txt and transcription_v65p326.txt (16/16 outputs identical); p. 327 groups and the clear 'Maria Fraschina Gnerri' checked on archive.org image n342. 12/16 words read clean (49/70 letters); leg[a] and [p]opolo marked; w11, w14 holes."
+    }
    }
   ]
  }
