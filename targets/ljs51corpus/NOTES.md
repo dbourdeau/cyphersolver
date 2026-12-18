@@ -1102,3 +1102,21 @@ Prompted by the f. 58r remark (the compiler changed غرب to اشرقا to hard
 - Sign-only decode (`solve_1r2/signonly.py`; verse 1's letters locked by shape label, 4.13/4.14/5.2/5.3/6.1/6.5 freed, all other new signs free, ten word groups, unigram+bigram beam over poetry, prose-only and all Mamluk corpora). The line is under-determined: thousands of lines score within a point of each other, filled with frequent words (e.g. اني وكيف بان بالما له تري الدراري يا ابن ساير; prose: ذاك الكف زاد بالما له تلك الدراري يا ابن ساير). Stable across corpora: الدراري (or البراري), يا ابن, a rhyme word -اير, بالم+letter. Agreement with the red letters rises above chance (5.05 of 15 against 2.2) only because the freed ي signs (4.14, 5.3, 6.5, 6.12, 7.1) re-derive ي; at the nine genuinely new signs (4.12, 5.1, 5.5, 5.7, 5.12, 6.1, 6.4, 6.8, 7.6) the top lines agree with the red letter 0 times. Nothing independent supports or contradicts the red letters there.
 - Line 10 copy under the tissue (high-pass and black-hat, y 1620-2120): باب امير المو… is visible to about المومنين and fades to specks left of it; nothing is legible where verse 2's copy would run (lines 11-12), only [م]شكور and مطاع شديد lower down, as before.
 Blocker unchanged: illegible on the one capture.
+
+## 1r.2 · The lion and the proposed rhyme (18 Dec 2026)
+
+Correction to the 5.2 test. Al-Qalqashandī, Ṣubḥ al-aʿshā III, 549–550, uses شليف for a load of straw.
+This removes a lexical objection to the black ل. No secure Mamluk use for a cowardly rider emerged.
+On 41r.3 the transcription خد | يه completes five two-letter groups. It shows a split before يه is
+possible elsewhere, with a different sender and no corresponding run here. Keep the divider after 5.12.
+The trace after 6.12 may belong to the next word. The reading حيث needs both that trace and damaged 7.2.
+No trial settles the combined lam-alif, metre or syntax.
+
+The article source [1r.2](writeups/1r.2.html#lion-and-rebel) links the historical checks. Al-Dhahabī
+quotes ʿUmāra using ثار of ʿAlī ibn Mahdī. His son ʿAbd al-Nabī fits ابن ثائر descriptively.
+A limited search of 254 OpenITI works found no standalone ابن ثائر or بن ثائر. Attached particles,
+variant spellings and markup can hide matches. Al-Khazrajī no. 640 reports a brother of the slain
+Wahhās petitioning the Baghdad caliph. Neither he nor Tūrānshāh is identified as the lion.
+Fityān's 110 couplets (al-Dīwān 32310) share only على كل as a consecutive word pair in the
+normalized comparison. The unnamed rebel and pursuit in 68–71 do not supply missing signs.
+Keep the first verse at 40/76. No change to key, credit, outcome, translation or ledger.
