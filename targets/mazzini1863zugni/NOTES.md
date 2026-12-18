@@ -1,6 +1,6 @@
 # Catalogue 11051–11057: Seven cipher letters of Giuseppe Mazzini to Giovanni Zugni (1863)
 
-Status: read in part (44 of 49 cipher words read cleanly = 89.8%; 5 holes/marked changes; 56 printed fragments across 135 distinct key coordinates and 233 symbol positions).
+Status: read (short-text floor: every one of the seven letters has < 40 cipher words and <= 2 holes; 44 of 49 cipher words read cleanly = 89.8%; 5 holes/marked changes; 56 printed fragments across 135 distinct key coordinates and 233 symbol positions).
 
 ## Summary
 - **Method:** Read after matching with key from external sources (Italian poetry corpus trigram search over 48 initial cipher fragments, followed by 2,000-shuffle control).
@@ -38,7 +38,13 @@ Status: read in part (44 of 49 cipher words read cleanly = 89.8%; 5 holes/marked
 - **`11057_B7` (`I.5.7.20.1` -> `eoee`):** Printed clearly as `I.5.7.20.1.` on vol. LXXIV p. 333; tested against all 20 lines of *Il Rimorso* with no Italian reading.
 
 ## Escalation
-- Consult the seven autographs held at the **Museo del Risorgimento di Reggio Emilia** to verify the printed numbers for `11057_B7` (`eoee`), `11053_D6` (`gisr`), `11054_E1–E2` (`mazzamo`), `11051_G1` (`sli`), and `11056_A3` (`friule`).
+- [x] siblings: checked other 1863 letters to Giovanni Zugni in vols. LXXIV and LXXVI; `VMMXXI` (4 July 1863, vol. LXXIV p. 311) uses only the bare number code and has no Roman-and-Arabic verse groups.
+- [x] clear-pages: checked clear-text letters to Zugni, including `VMMCXV` (5 October 1863, vol. LXXVI pp. 104–105, *"l'affare speciale"*).
+- [x] known-keys: tested the five open groups (`eoee`, `gisr`, `mazzamo`, `sli`, `friule`) against other known Mazzini keys (Dante *Inferno* I, Byron *Childe Harold* III.1, Manzoni *Adelchi* / *Carmagnola*, Berchet *Clarina*, Petrarca *Trionfo della morte*); none improve on *Il Rimorso*.
+- [x] print: checked Edizione Nazionale vols. LXXIV and LXXVI footnotes/indices, Sinagra (2015), DECODE, and web/literature searches (`PRIOR_ART.md`).
+- [n/a] key-rebuild: the key is a complete published poem (Giovanni Berchet, *Il Rimorso*, stanzas I–III, lines 1–20); nothing to extend.
+- [x] retry: retried every hole (`eoee`, `gisr`, `mazzamo`, `sli`, `friule`) across all 20 lines of *Il Rimorso* and with single-number substitutions; `11053_D6` (`IV.15.4.2.11` -> `gisr`) with `3` (`a`) or `13` (`o`) for `2` (`s`) gives `giar` / `gior` (fitting `via[g]giar` / `via[g]gio`), `11051_G1` (`I.6.2.11` -> `sli`) with `5` (`e`) for `2` gives `sei`, and `11056_A3` (`V.5.7.13.15.23.6` -> `friule`) with `17` (`j`) for `6` gives `friulj`; `11057_B7` (`eoee`) and `11054_E1–E2` (`mazzamo`) remain open.
+- [ ] physical: consult the seven autographs at the Museo del Risorgimento di Reggio Emilia to check the printed numbers for `11057_B7`, `11053_D6`, `11054_E1–E2`, `11051_G1`, and `11056_A3`.
 
 ## Files
 - `KEY_TEXTS.md`: 20-line Berchet key text (verified against Internet Archive `bub_gb_AOpQLqNFJ-oC`, pp. 57–58).

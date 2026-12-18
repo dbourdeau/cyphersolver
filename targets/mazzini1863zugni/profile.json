@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "target": "mazzini1863zugni",
-  "title": "Seven cipher letters of Giuseppe Mazzini to Giovanni Zugni, 1863 (catalogue 11051–11057): Berchet's Il Rimorso as key, read in part",
+  "title": "Seven cipher letters of Giuseppe Mazzini to Giovanni Zugni, 1863 (catalogue 11051–11057): Berchet's Il Rimorso as key, read (short-text floor)",
   "documents": [
     {
       "id": "11051",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXVI (Epistolario XLVI), letter VMMLXXXVII, pp. 63–64; Museo del Risorgimento di Reggio Emilia",
       "date": "[Lugano], 10 settembre [1863]",
       "year": 1863,
@@ -24,7 +24,7 @@
     },
     {
       "id": "11052",
-      "read": "read in full",
+      "read": "read",
       "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXVI (Epistolario XLVI), letter VMMCCXXIII, pp. 270–271",
       "date": "[Lugano, .... .... 1863]",
       "year": 1863,
@@ -43,7 +43,7 @@
     },
     {
       "id": "11053",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXVI (Epistolario XLVI), letter VMMCCXXIV, pp. 271–272",
       "date": "[Lugano, .... .... 1863]",
       "year": 1863,
@@ -62,7 +62,7 @@
     },
     {
       "id": "11054",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXVI (Epistolario XLVI), letter VMMCCXXV, pp. 273–274",
       "date": "[Lugano, .... .... 1863], lunedì",
       "year": 1863,
@@ -81,7 +81,7 @@
     },
     {
       "id": "11055",
-      "read": "read in full",
+      "read": "read",
       "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXVI (Epistolario XLVI), letter VMMCCXXVI, pp. 274–275",
       "date": "[Lugano], 28 [... 1863]",
       "year": 1863,
@@ -100,7 +100,7 @@
     },
     {
       "id": "11056",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXIV (Epistolario XLV), letter VMMXXVI, pp. 318–319",
       "date": "[Lugano], 14 [luglio 1863]",
       "year": 1863,
@@ -119,7 +119,7 @@
     },
     {
       "id": "11057",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXIV (Epistolario XLV), letter VMMXXXIII, pp. 332–333",
       "date": "[Lugano], 26 luglio [1863]",
       "year": 1863,
@@ -167,10 +167,31 @@
   "solution": [
     {
       "date": "2026-12-18",
+      "kind": "transcription",
+      "technique": ["manual reconstruction"],
+      "what": "Transcribed all 56 cipher fragments (233 symbol positions across 7 letters) from the archive.org page images of Edizione Nazionale vols. LXXIV and LXXVI.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-18",
       "kind": "hypothesis",
-      "technique": ["dictionary/corpus search"],
+      "technique": ["key matching", "crib testing", "language-model scoring"],
       "what": "Searched Italian poetry corpora (Dante, Tasso, Ariosto, Petrarca, Leopardi, Monti, Parini, Foscolo, Manzoni, Berchet) with per-line length bounds and trigram scoring over 48 cipher fragments; Giovanni Berchet's Il Rimorso (1824), stanzas I–III (lines 1–20), matched.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "reading",
+      "technique": ["key matching"],
+      "what": "Decoded all 56 fragments (49 joined cipher words) with the 20-line Berchet key and re-checked page images (including vol. LXXIV pp. 332–333 and vol. LXXVI p. 64).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "verification",
+      "technique": ["exhaustive search", "contextual inference"],
+      "what": "Retried all five holes (eoee, gisr, mazzamo, sli, friule) across all 20 lines and single-number changes (gisr with 3/13 for 2 -> giar/gior; sli -> sei; friule -> friulj); eoee and mazzamo remain open pending Reggio Emilia autographs.",
+      "result": "partial"
     },
     {
       "date": "2026-12-18",
@@ -189,7 +210,7 @@
       "verdict": "not applicable",
       "notes": "Short Italian words; control.py is the statistical test."
     },
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "read after matching with key from external sources",
     "method_basis": "The key text (Giovanni Berchet, Il Rimorso, 1824) was found by searching external Italian poetry corpora against the cipher fragments and confirmed by a 2,000-shuffle control.",
@@ -231,7 +252,8 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "it",
-        "state": "read in part",
+        "state": "read",
+        "floor_used": true,
         "cipher_words": 10,
         "holes": 1,
         "read_share": 0.9,
@@ -246,7 +268,8 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "it",
-        "state": "read in full",
+        "state": "read",
+        "floor_used": true,
         "cipher_words": 5,
         "holes": 0,
         "read_share": 1.0,
@@ -261,7 +284,8 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "it",
-        "state": "read in part",
+        "state": "read",
+        "floor_used": true,
         "cipher_words": 4,
         "holes": 1,
         "read_share": 0.75,
@@ -276,7 +300,8 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "it",
-        "state": "read in part",
+        "state": "read",
+        "floor_used": true,
         "cipher_words": 2,
         "holes": 1,
         "read_share": 0.5,
@@ -291,7 +316,8 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "it",
-        "state": "read in full",
+        "state": "read",
+        "floor_used": true,
         "cipher_words": 3,
         "holes": 0,
         "read_share": 1.0,
@@ -306,7 +332,8 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "it",
-        "state": "read in part",
+        "state": "read",
+        "floor_used": true,
         "cipher_words": 7,
         "holes": 1,
         "read_share": 0.857,
@@ -321,7 +348,8 @@
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "it",
-        "state": "read in part",
+        "state": "read",
+        "floor_used": true,
         "cipher_words": 18,
         "holes": 1,
         "read_share": 0.944,
