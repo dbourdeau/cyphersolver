@@ -31,17 +31,13 @@ them and match their recipes (alum and salt held on the aching place; rose water
 
 ## Transcription doubts
 
-- L09 sign 1 - read: clear capital A (not a cipher sign); checked: blind sheet WB items 1-3, 5: same letter-form as the
-  capital of the clear "Ad" in L18; different from the crossbarred c-sign and from the s-arrow; it has the same left
-  flourish. The cipher word that follows has 6 signs (WB item 4).
-- L01 word 2 (mam[i]llas) - read: 7 signs, m a m l l a s, the scribe left out the i that L08 has; checked: image at x4
-  (no stroke between the second m and the l); the i is supplied and counted as a hole.
-- L01 struck-out false start (4 signs, "mall") - read: not counted; checked: image (struck through).
-- L24 signs SX (twice) and SH - read: no value; checked: image. SX is a round circle with a cross, unlike the barred oval
-  of o in L18.
-- The two a-signs of L01 and L03 - read: the same sign; checked: blind sheet WB item 6 (check item).
-- L24 sign 2 - read: u (SV); checked: blind sheet WF item 5, same letter-form as the u of "oculos".
-- none other.
+- L09 sign 1 - read: clear capital A (not a cipher sign); checked: image (blind sheet WB items 1-3, 5, crops of f. 101v), decode (the six signs that follow give dentes); same letter-form as the capital of the clear "Ad" in L18, different from the crossbarred c-sign and from the s-arrow, with the same left flourish. The cipher word that follows has 6 signs (WB item 4).
+- L01 word 2 (mam[i]llas) - read: 7 signs, m a m l l a s, the scribe left out the i that L08 has; checked: image at x4 (no stroke between the second m and the l), decode (mamllas against mamilla of L08); the i is supplied and counted as a hole.
+- L01 struck-out false start (4 signs, "mall") - read: not counted; checked: image (struck through), decode (the four signs give m a l l, a false start of mamillas).
+- L24 signs SX (twice) and SH - read: SX = r, SH no value; checked: image (blind sheet WF items 1-4, 6), decode (ru#ias rsas). SX is a round circle with a cross, unlike the barred oval of o in L18, and is the flyleaf's r.
+- The two a-signs of L01 and L03 - read: the same sign; checked: image (blind sheet WB item 6, check item), decode (ad, lac).
+- L24 sign 2 - read: u (SV); checked: image (blind sheet WF item 5, same letter-form as the u of "oculos"), decode (ru#ias).
+- none other: every other sign of the nine words was compared with the image by Claude and gives the decode shown.
 
 ## The front-flyleaf sign list (scan b32892378_0004)
 
@@ -52,27 +48,23 @@ i k l m n o p q r s t u x, the list puts every 101v sign it contains at its lett
 8; flyleaf.py: 100,000 random orders of the same signs give at most 5). The other four 101v letters (e, i, l, m) have a
 different form in the list. So the list is the scribe's alphabet, in a slightly different version from the one used on
 101v. Its 17th sign, a circle with a cross, is r; WF item 3 matches it to L24's SX. Its b (a T), f (y) and g (a dagger)
-are not SH (WF items 1, 4, 6). The forms identified as 101v signs are Claude's reading of the image, except a, r and u,
-which were blind-checked (WF items 7, 3, 5).
+are not SH (WF items 1, 4, 6). The forms identified as 101v signs are Claude's reading of the image, except a and r,
+which were blind-checked (WF items 7 and 3); item 5 checked only that the u of the last recipe is the u of "oculos".
 
 ## Remaining gaps
 
-- L24, the two plant words ru#ias r[o]sas - blocker: workable. SH has no value: not b, f or g of the flyleaf alphabet; it
-  looks most like the l-sign of "oculos", which gives "rulias" (not a word). "rubias rosas" (red roses, as in the clear
-  rose recipe above it) fits the sense; it would need SH = b. The o of rosas is not written (as the i of mam[i]llas).
-- L01 mam[i]llas - not a gap on the page (all 7 signs read); the supplied i is counted as a hole by the rule.
+- L24, first plant word ru#ias - blocker: too-short; sign SH occurs once on the page and in no other word, and is not among the forms of the flyleaf alphabet checked blind (b, f, g; blind sheet WF) or by eye, so nothing fixes its value. "rubias rosas" (red roses, as in the clear rose recipe above it) fits the sense but would need SH = b; the reader matched SH to the l-sign of "oculos" (a difficult call), which gives "rulias", not a word.
+- L24, second plant word r[o]sas - blocker: illegible; the o is not written on the page (as the i of mam[i]llas), so no sign can supply it; it is counted as a hole by the read rule.
+- L01 mam[i]llas - blocker: illegible; all 7 written signs are read, but the i is not written (checked at x4); the supplied letter is counted as a hole by the rule, so the word stays a hole.
 
 ## Escalation
 
-- Siblings and clear pages: ff. 102r-102v have no cipher; the only other invented signs in the manuscript are the flyleaf
-  list (above).
-- Known keys: the flyleaf list, used as a key, gives r for SX; SH is not among its forms as checked blind (b, f, g) or by
-  eye (the other unused forms: e gate, h P, i oval, k boxed 8, l circle, m D, p lollipop, q acorn; the faint x at the
-  page edge is not compared).
-- Print: none; the recipes are unpublished.
-- Key rebuild: SH appears once; no other word on the page contains it, so no second word can fix its value.
-- Retry: an expert in 15th-century German recipe hands could say whether SH is a b (or l) written fast; a second blind
-  reader for WF items 1 and 2 would also help.
+- [x] siblings: ff. 102r-102v (the recipe continues on 102r col. 1) have no cipher; the only other invented signs in the manuscript are the front-flyleaf list (above).
+- [x] clear-pages: the clear Latin of the four recipes was used to fix the key (Recipe 1) and to test it (Recipes 2-3); no clear copy of the cipher words exists in the volume.
+- [x] known-keys: the flyleaf list, used as a key, gives r for SX; SH is not among its forms as checked blind (b, f, g) or by eye (the other unused forms: e gate, h P, i oval, k boxed 8, l circle, m D, p lollipop, q acorn; the faint x at the page edge is not compared).
+- [x] print: none; the recipes are unpublished (PRIOR_ART.md: Wellcome catalogue, the repository, web searches).
+- [x] key-rebuild: SH appears once; no other word on the page contains it, so no second word can fix its value.
+- [n/a] retry: no new value to retry with; an expert in 15th-century German recipe hands could say whether SH is a b (or l) written fast, and a second blind reader for WF items 1 and 2 would also help.
 
 ## Checks
 
@@ -82,9 +74,11 @@ which were blind-checked (WF items 7, 3, 5).
 - `python3 flyleaf.py`: 8 of 8 shared signs at their alphabet place; 100,000 shuffled orders max 5.
 - Blind sheet WB (williams_blindcheck_20261217): key hashed and stored on Drive before the sheet; reader 1 answered all
   6 items as expected, check item included.
+- Blind sheet WF (williams_blindcheck_20261217, keys_WF.json): key hashed and stored before the sheet; 7 items on the
+  L24 signs, 5 against the flyleaf and 2 against *oculos*: SX matched the flyleaf r, SH is not its b, f or g, check item right.
 
 ## Who
 
 William L. L. Williams V (williamsv) directed the work and read sheets WB and WF blind. The Gemini agent (Google) made the first
-transcription and key; Anthropic Claude Opus 5.5 (lead) checked them on the image, built the blind sheet, and wrote this
+transcription and key; Anthropic Claude Opus 5.5 (lead) checked them on the image, built the blind sheets WB and WF, and wrote this
 folder.

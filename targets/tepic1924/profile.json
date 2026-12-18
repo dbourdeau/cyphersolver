@@ -180,9 +180,49 @@
       "kind": "verification",
       "what": "Fixed key, 333/340 aligned cells alike in the working transcripts, including repeated JKFCDCI giving JIMENES. Removed conjecture marks from Terán and first Jimenes, retaining brackets. Excerpts from eight other telegrams gave no match. Four have clear counterparts. See WITNESSES.md.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 340 tokens, 24 types, es-modern order 4: reading -3.037 per letter; random keys -7.786 (z 7.4); key annealed onto shuffled ciphertext best -4.343 (mean -4.484, z 16.2); annealer on the real text -2.892. Verdict: pass.",
+      "result": "worked"
     }
   ],
   "outcome": {
+    "validation": {
+      "date": "2026-12-17",
+      "model": "es-modern",
+      "file": "validation.tsv",
+      "tokens": 340,
+      "types": 24,
+      "tokens_per_type": 14.17,
+      "score": -3.037,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -7.786,
+          "sd": 0.643,
+          "max": -6.152,
+          "z": 7.4,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -4.484,
+          "sd": 0.089,
+          "max": -4.343,
+          "z": 16.2,
+          "p": 0.1429
+        }
+      },
+      "power": -2.892,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -3.037; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.892"
+    },
     "class": "read in part",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
@@ -197,7 +237,8 @@
     "fraction_read_unit": "words",
     "fraction_read_source": "reading.md, cipher spans only. v10_relabel.measure_detail and replay.json agree on 46/67 unchanged words, with 21 marked.",
     "verification": [
-      "historical consistency"
+      "historical consistency",
+      "statistical test"
     ],
     "provenance": "contributed",
     "credits": [

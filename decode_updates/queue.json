@@ -1,6 +1,14 @@
 {
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE.",
  "targets": {
+  "wellcome105": {
+   "skip": "Not a DECODE record: Wellcome Collection MS.105 f. 101v (catalogue 3900, no decode_ids; PRIOR_ART.md found no DECODE record), so there is no record to correct. The transcription, key and reading are in targets/wellcome105 and docs/wellcome105.html. Hold: William L. L. Williams V has not yet agreed to DECODE use of the transcription and reading; nothing is sent until he does.",
+   "writeup": "https://cyphersolver.com/wellcome105.html"
+  },
+  "tepic1924": {
+   "skip": "Not a DECODE record: the telegram is FAPECFT, Archivo Plutarco Elías Calles, El Colegio de México MX CM_CFCE_0020_3430 (UNM Calles 3520; catalogue 10816, no decode_ids); the catalogue vetting of 16 Dec 2026 found no DECODE match for Tepic or Hernández Fernández, so there is no record to correct. The transcription, key and reading are in targets/tepic1924 and docs/tepic1924.html. Hold: fauxnatty has not yet agreed to DECODE use of the transcription and reading; nothing is sent until he does.",
+   "writeup": "https://cyphersolver.com/tepic1924.html"
+  },
   "sicilies1862": {
    "writeup": "https://cyphersolver.com/sicilies1862.html",
    "cite": "Craig Vander Galien, PR #2326 (14 Dec 2026): transcription, key reconstruction (with Google Gemini) and readings of Code 2; DECODE R9532-R9541 compared by the maintainers on 17 Dec 2026.",
