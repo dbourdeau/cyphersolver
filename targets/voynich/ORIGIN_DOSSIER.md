@@ -5,6 +5,8 @@ with its source. Sections 6 and 7 rest on page images and sources examined in th
 reports are in `origin/`. Sources are listed at the end with a short key in brackets. Blog and forum claims
 are marked as such. I am not an art historian or a palaeographer.
 
+[Fontana’s Secretum: numerical substitution, weekday cues and letter-shift tests](origin/secretum_recipes.md)
+
 ## Summary
 
 - **When.** The parchment was made between 1404 and 1438 (radiocarbon, 95.4%; the lab report was read, section
