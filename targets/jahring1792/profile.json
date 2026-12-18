@@ -145,16 +145,17 @@
    "cleartext context"
   ],
   "attack": "key from archive",
-  "human_role": "WAINUT set the task (catalogue 2030) and the rules; AI language-model agents transcribed, chose and froze the table, ran the held-out test, read and checked. No target-specific human intervention. No human palaeographer checked the text.",
+  "human_role": "WAINUT set the task (catalogue 2030) and the rules; AI language-model agents transcribed, chose and froze the table, ran the held-out test, read and checked. No target-specific human intervention. No human palaeographer checked the text. From 14-17 Dec 2026 (run 120.5 and image 121): William L. L. Williams V directed the work and read 12 doubtful signs on blind sheets.",
   "tools": [
    "Arcinsys digitalisate images",
    "scripts in this folder (decryption, held-out test, mark check, reading counts)"
   ],
   "models": [
-   "AI language-model agents (WAINUT), viewing the images"
+   "AI language-model agents (WAINUT), viewing the images",
+   "Google Gemini and Anthropic Claude (run 120.5 and image 121, Dec 2026, for williamsv)"
   ],
   "first_date": "2026-11-12",
-  "last_date": "2026-11-13"
+  "last_date": "2026-12-17"
  },
  "solution": [
   {
@@ -236,6 +237,34 @@
    ],
    "what": "Write-up pass (24 Nov 2026, AI agent for the maintainers): arcinsys image 121 fetched again (3500 x 2655) and the cipher block cropped at 2-3x. Every cipher letter carries the second hand's key letter, and the block is legible line by line. A trial copy of line 1 (42 letters) decoded with the Porta table gives 'kuppelistgutge' (the first letter, d, decodes as r here), then letters that do not yet read; the trial copy is not secure from letter 15 on. Not finished: no page; the full two-pass transcription of 120.5 and the 121 block remains the next step.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "transcription",
+   "what": "Run 120.5 and the image 121 block transcribed in full (569 cipher letters) from the arcinsys images 120 and 121, each line's key offset from the second hand's key letters (Gemini agent and Claude, for williamsv).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "transcription",
+   "what": "Second pass (Claude): 121.3 re-read sign by sign under the key letters on the scan deskewed and enlarged; every marked letter of the block looked at on the image; three corrected where the sign is plain.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "other"
+   ],
+   "what": "Blind sheets JH and JH2: 12 look-alike signs judged by a human reader (williamsv) with two letter choices each, not told which the German needs; key written to Drive with its SHA-256 before the sheet. 9 of 12 chosen as the German needs and corrected; 3 kept as transcribed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "reading",
+   "what": "Run 120.5 and the 121 block read with lccompany's key: 88 cipher words, 53 verbatim, 25 marked changes, 10 holes; reading_121.md and translation_121.md rewritten.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -288,6 +317,24 @@
     "role": "verification",
     "note": "independent Porta decoder (372 of 372 letters) and a second reading of the marked places of image 119: three r read as v (119.1, 119.8, 119.12)",
     "date": "2026-11-14"
+   },
+   {
+    "who": "williamsv",
+    "role": "transcription",
+    "date": "2026-12-17",
+    "note": "William L. L. Williams V, with Google Gemini and Anthropic Claude: all 569 cipher letters of run 120.5 and the image 121 block in two passes (14 Dec 2026, Gemini and Claude; 17 Dec 2026, Claude, sign by sign on 121.3 and at the doubtful places of 121.1a, under the second hand's key letters)"
+   },
+   {
+    "who": "williamsv",
+    "role": "solution",
+    "date": "2026-12-17",
+    "note": "William L. L. Williams V, with Google Gemini and Anthropic Claude: reading of run 120.5 and the image 121 block with the key of lccompany (88 words: 53 verbatim, 25 marked changes, 10 holes)"
+   },
+   {
+    "who": "williamsv",
+    "role": "verification",
+    "date": "2026-12-17",
+    "note": "William L. L. Williams V: human reader of the blind sheets JH and JH2 (12 look-alike signs of run 120.5 and image 121; key written before the sheet)"
    }
   ],
   "key_file": [
@@ -296,9 +343,9 @@
   ],
   "gaps": [
    {
-    "item": "Run 120.5 (about 4 lines) and the cipher block of image 121 (about 10 lines)",
-    "blocker": "not-attempted",
-    "detail": "Overwritten by the second hand's key letters and strokes; only four line fragments transcribed, in one pass. The key works on all four and the key letters give each line's offset, so a careful transcription should read them."
+    "item": "Run 120.5 line 3 (46 letters), 121.1b letters 0-12 and 60-85, 121.3 letters 56-71, 121.4 letters 93-112, 121.1a letters 14-18",
+    "blocker": "illegible",
+    "detail": "Transcribed in two passes, every marked letter looked at on the image and 12 look-alikes put to a human reader; the decryption still does not read there. A third reading by a palaeographer, or a sharper image, is needed."
    },
    {
     "item": "Holes: 119L.2 (6 letters), the middle of 119.7 (6), the end of 119.13 (3), nine letters of 120.2",
@@ -350,14 +397,14 @@
    {
     "doc": "img120_121_bericht_block",
     "label": "Run 120.5 and image 121: the rest of the report",
-    "transcription": "transcription_121_pass1.txt",
+    "transcription": "transcription_121.txt",
     "decryption": "decryption_121.txt",
     "reading": "reading_121.md",
     "translation": "translation_121.md",
     "language": "de",
-    "state": "decoded, not read",
-    "summary": "Fragments only: \"er nicht\", \"[...] aber er [hat] alles auf die verbindlichste Art gethan\", \"Kuppel ist gut\", \"vortheilhafte\".",
-    "note": "About 14 cipher lines, overwritten by the second hand's key letters; only four line fragments transcribed in one pass. The words of the fragment reading cover 52 of the 98 transcribed letters (7/35, 20/25, 12/17, 13/21, changed letters included); the lines are not yet read. Whole-file clean share 0.286."
+    "state": "read in part",
+    "summary": "The rest of the report: he acted not only out of kindness and friendship but after a raised opinion; Kuppel imagines their position as much better than it is; 12,000 again; strong \"Bedeckungen\" (covers) for which all resources must be raised; about 10,000 within ten days to have the \"Amsterdam Bedeckung\", now that the fair is over.",
+    "note": "All 569 cipher letters transcribed in two passes (transcription_121.txt; the November fragment pass is kept as transcription_121_pass1.txt). 88 cipher words: 53 verbatim from the signs, 25 with a marked change, 10 holes (120.5 line 3, the start and middle of 121.1b, letters 56-71 of 121.3 and the end of 121.4 do not read). The clear frame is an approximate working transcription."
    }
   ]
  }
