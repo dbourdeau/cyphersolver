@@ -542,6 +542,42 @@
         "image_quality": "good",
         "notes": "10 physical cipher lines (R01-R10), 182 code groups, unclipped. Transcribed blindly from high-resolution crops before decoding, with 2x and 3x zooms verifying 8 flagged groups and all 3 genuine one-digit scribal slips in the ink (R02 331 for 231 in eine, R06 18 for 28 in nothen, R08 123 for 223 in wiederumb). Compared post-hoc against Mike German one-pass transcription (p5_lines.jsonl): agrees on all 3 ink slips and corrects 8 one-pass transcription errors. No person checked the scans."
       }
+    },
+    {
+      "id": "1683-03-05-p326",
+      "read": "read",
+      "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/100 (R0003594), image 326 right (cipher, 27 lines): the second of three pages with cipher in the despatch of Warsaw, 5 March 1683, which opens in clear on image 325 right and ends on image 327 right; catalogue 1772",
+      "date": "1683-03-05",
+      "year": 1683,
+      "country": "Poland",
+      "route": "Simon Dörffler (Swedish resident, Warsaw) -> Charles XI",
+      "places": {
+        "from": "Warsaw",
+        "to": "Stockholm"
+      },
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "A contemporary Stockholm chancery decipherment between the lines above the cipher on image 326 right (read loosely by the readers: Schatzmeisterin, ins Feuer geworffen und verbrandt, vierzehen Tage alt, übel disponirt und an den Füßen geschwollen). It was on the crops the readers worked from; two readings lean on it (weil, vierzehen; p326/README.md). Not transcribed as a text here; the readers' versions are in p326/work/blind/.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 616,
+        "distinct": 125,
+        "unit": "code groups",
+        "measured": true,
+        "file": "p326/transcription_1683-03-05.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF image R0003594_00326 (full size), right-hand page",
+        "image_quality": "good",
+        "notes": "27 cipher lines, 616 groups. Two AI passes of the whole page agreed on the first reading of 608 of 616 groups; a third read the six lines where they differed; the majority text was frozen and hashed before decoding (p326/work/transcription.txt), with the groups either side of the page that complete its first and last words (p326/work/edges.txt). In 6 places another reader's reading is taken (kind alt) and 4 groups are read with one digit changed inside a word (kind slip, not applied in the transcription). One independent AI review against the image, read-only (Gemini 4 Neon through Antigravity): before opening any file it read 36 groups from the image, which agree with the frozen text except that it put 220 before 229 at the sixth group of R19. Mike German's one-pass transcription has 616 groups and agrees at 606. Not compared with the image by a person. See p326/VERIFY.md."
+      }
     }
   ],
   "system": {
@@ -1066,6 +1102,14 @@
         "date": "2026-12-15",
         "source": "https://github.com/dbourdeau/cyphersolver/pull/2409",
         "published": false
+      },
+      {
+        "who": "aymeloglu",
+        "role": "solution",
+        "note": "transcription of image 326 right (616 groups, two blind AI passes and a third on six lines), decipherment with the original key, German reading and English translation; worked with Claude, reviewed by Gemini (files in p326/)",
+        "date": "2026-12-10",
+        "source": "https://github.com/aaymeloglu/unsolved-ciphers/tree/main/dorffler-1683-03",
+        "published": true
       }
     ],
     "texts": [
@@ -1400,6 +1444,21 @@
           "reader_kind": "model",
           "note": "Read the German as sentences against the decryption, the key and the translation: it construes. German reads as sentences throughout (Im verwichnen Reichstage, als der König [ein]e importante Summe ... hinunter nach Marienburg gesant, soll die Königin ... selbige Gelder inscio König angegriffen haben ...). One reading choice is the PR's own, at R02-R03 (317.331 then 18, where the Stockholm clerk's gloss differs); the PR states it in its count. Not a person's check."
         }
+      },
+      {
+        "doc": "1683-03-05-p326",
+        "label": "5 March 1683, cipher on image 326 right (27 lines)",
+        "transcription": "p326/transcription_1683-03-05.txt",
+        "decryption": "p326/decryption_1683-03-05.txt",
+        "reading": "p326/reading_1683-03-05.md",
+        "translation": "p326/translation_1683-03-05.md",
+        "language": "de",
+        "state": "read",
+        "summary": "The affair of the burned cipher. The man sent to fetch a cipher has given himself out as ill; the Crown Treasurer's wife told the Grand Chancellor she had burned it three weeks before, though the letter in question was only fourteen days old. The Treasurer is said to have written that the King would hardly live two years and that France should think in good time of a successor who would depend on it. Dörffler concludes that he must have a bad conscience, and reports the alarm of the Brandenburgers, whose friend he has always been.",
+        "read_share": 0.975,
+        "cipher_words": 202,
+        "holes": 5,
+        "note": "Counted over p326/work/words.txt (clear words left out): 202 cipher words, 193 as the key gives them with 223 wie (key_corrections.tsv), 4 with a one-digit slip inside a word (daneben 102 for 112, dürffen 18 for 19, seyn 29 for 28, ablauffe 181 for 101), 5 holes (use, gechrieben, rar, partisant, tausend). Two for the reviewer: the closing word ablauffe[n] takes its last letter from the first group of the next page (p326/work/edges.txt), and weil is a whole-word group taken from a reader's second reading (229 zwar first); with either as a hole 196 of 202 (0.970), with both 195 of 202 (0.965). Other variants (p326/work/variants.py): no slip counted as read 193 of 202 (0.955); desssen and Ambassadur as holes 195 of 202 (0.965); those two with Afaire and Schazmeister (twice) 192 of 202 (0.950); with key.tsv as transcribed (223 wir) 195 of 202 (0.965); all of these together 185 of 202 (0.916). One page of a despatch with cipher on three: images 326 left and 327 left are not read."
       }
     ],
     "key_file": [
