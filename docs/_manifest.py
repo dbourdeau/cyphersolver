@@ -3531,7 +3531,7 @@ PAGES = [
          rights='Stadtarchiv Darmstadt, Best. 45/57 Nr. 23 (photographs not reproduced)'),
     dict(slug='hellen1752', label='Hellen 1752–1763', year='1752&ndash;63', y=1752, place='The Hague &rarr; Prussia', st='stuck', stt='unsolved; investigation open',
          title='Hellen&rsquo;s intercepted letters to Frederick II, 1752&ndash;1763',
-         blurb='Intercepted despatches of the Prussian envoy at The Hague, in numerical nomenclators. The DECODE transcriptions were audited and corrected; no key was recovered and no enciphered passage was decoded. Fagel 5206, catalogued as digitised decipherments of Hellen letters of 1752&ndash;53, was an untested lead; Brice Dudout reported on 27 October 2026 that it does not hold these letters, so the lead is closed for them.',
+         blurb='Intercepted despatches of the Prussian envoy at The Hague, in numerical nomenclators. The DECODE transcriptions were audited and corrected; no key was recovered for the 1752 and 1763 letters and none of their enciphered passages was decoded (the 1756 letter was split off on 18 December 2026, when part of its code was rebuilt). Fagel 5206, catalogued as digitised decipherments of Hellen letters of 1752&ndash;53, was an untested lead; Brice Dudout reported on 27 October 2026 that it does not hold these letters, so the lead is closed for them.',
          quote='No verified plaintext; a concrete archival lead for 1752.',
          rights='Source manuscripts: KHA, Prins Willem V, inventory 196; one crop of R1953, via DECODE'),
     dict(slug='neufville1779', footer_date='November 2026', label='Baudouin and de Neufville 1779-80', year='1779&ndash;80', y=1779.3, place='Paris &harr; Amsterdam', st='partial', stt='read in part',
