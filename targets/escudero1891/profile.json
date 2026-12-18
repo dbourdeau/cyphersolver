@@ -1,0 +1,322 @@
+{
+ "schema_version": 1,
+ "target": "escudero1891",
+ "title": "Ignacio M. Escudero to Gen. Bernardo Reyes, 1891-92: table of 'Clave Nº 1' from a translated telegram, and a short reading in part (CEHM-Carso DLI.31.6053.1, 6043.1, 6047.1; catalogue 1460)",
+ "documents": [
+  {
+   "id": "DLI.31.6053.1",
+   "read": "not applicable",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DLI (Archivo del General Bernardo Reyes), DLI.31.6053.1 (CEHM record 137617)",
+   "date": "6 January 1892",
+   "year": 1892,
+   "country": "Mexico",
+   "route": "Ignacio M. Escudero -> Bernardo Reyes",
+   "places": {
+    "from": "Mexico City",
+    "to": "Monterrey"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "pages": 2,
+   "plaintext": {
+    "location": [
+     "separate paragraph"
+    ],
+    "source": "Contemporary translation in ink at the top of the second image, after the last cipher line (translation_6053.md). The heading reads 'Clave Nº 1. Como Gobernador'."
+   },
+   "length": {
+    "tokens": 84,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_6053.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/31/6053/1/DLI.31.6053.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "Two passes (A, B) by an AI agent from the CEHM viewer images, reconciled at the image; one disagreement (R7 pos 19, kept doubtful). One reader. Source of the table; not a new reading."
+   }
+  },
+  {
+   "id": "DLI.31.6043.1",
+   "read": "read in part",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DLI (Archivo del General Bernardo Reyes), DLI.31.6043.1 (CEHM record 118563)",
+   "date": "31 December 1891",
+   "year": 1891,
+   "country": "Mexico",
+   "route": "Ignacio M. Escudero -> Bernardo Reyes",
+   "places": {
+    "from": "Mexico City",
+    "to": "Monterrey"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "pages": 2,
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the leaf. The CEHM catalogue summary of the repetition DLI.31.6047.1 gives the content (see NOTES.md, Prior art)."
+   },
+   "length": {
+    "tokens": 39,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_6043.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/31/6043/1/DLI.31.6043.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "Two passes by an AI agent from the CEHM viewer images; they agree. Doubtful: pos 3 (89; 84 less likely), pos 32 (38). One reader."
+   }
+  },
+  {
+   "id": "DLI.31.6047.1",
+   "read": "read in part",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DLI (Archivo del General Bernardo Reyes), DLI.31.6047.1 (CEHM record 137614)",
+   "date": "1 January 1892",
+   "year": 1892,
+   "country": "Mexico",
+   "route": "Ignacio M. Escudero -> Bernardo Reyes",
+   "places": {
+    "from": "Mexico City",
+    "to": "Monterrey"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "pages": 2,
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the leaf. The clear opening says it repeats the telegram of the day before 'en clave nº 1'; two words of the cipher run are in clear ('al', 'lo'). Reyes's pencil reply draft on the second image has '... respecto al Gral. ...' in clear (not transcribed)."
+   },
+   "length": {
+    "tokens": 32,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_6047.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/31/6047/1/DLI.31.6047.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "Two passes by an AI agent from the CEHM viewer images; they agree. Doubtful: R3 pos 3 (11 or 14), R3 pos 6 (14 or 10). One reader."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-figure groups separated by dots, one group per letter, inside clear Spanish telegrams. The units digit fixes the letter (column); the same letter is written in several rows (homophones). 33 groups are seen in DLI.31.6053.1; 31 have one value and 2 are left open.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2",
+   "separation": "dots"
+  },
+  "distinct_symbols": 33,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "partial",
+  "notes": "Same general shape as targets/reyes1890 (units digit = column) but a different alphabet: there 15 = a and 13 = o, here 32 = a and 29 = o. 27 (m and i) and 85 (y and i) have two values in 6053. The grid size is not established; about 9 rows by 10 columns is an estimate."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "6053: the contemporary translation on the leaf (the table's source). 6043/6047: the CEHM online catalogue record of DLI.31.6047.1 (archive no. 137614) summarises the request: 'Pide informe lo que sepa respecto al General Lorenzo García'. The record is in research/latam_mexico/cehm_sintraduccion.json. The decryption agrees with it word for word. No published decipherment of the cipher groups was found (repository, open PRs, catalogue 1460, PR #2588).",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout directed the work and the rules (protocol hashed before measurement, one measurement, word classes). Claude agents read the images, transcribed the groups, built the table, ran the test and wrote the files. No hand correction.",
+  "tools": [
+   "CEHM-Carso viewer images",
+   "Python scripts (table, coverage, measurement with 2,000 + 2,000 controls)",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "Claude"
+  ],
+  "first_date": "2026-12-18",
+  "last_date": "2026-12-18"
+ },
+ "solution": [
+  {
+   "date": "2026-12-18",
+   "kind": "transcription",
+   "what": "Two passes of DLI.31.6053.1 (84 groups and the contemporary translation), and of DLI.31.6043.1 (39 groups) and DLI.31.6047.1 (32 groups), from the CEHM images.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "statistical test"
+   ],
+   "what": "Before the translated telegram was used: a language-only solver on the pair 6043/6047, after alignment showed the same text with substitutions in the first digit only. Margin over 2,000 shuffled-stream controls -0.50 (rank 239 of 2,001). 39 letters for 15 free classes are too few.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching",
+    "key-structure hypothesis"
+   ],
+   "what": "Table rebuilt from DLI.31.6053.1 alone, cipher against its contemporary translation: one group per letter in all seven runs, no remainder; 31 groups valued, 27 and 85 left open; frozen (SHA-256 a929108d...).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "control",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "One measurement on 6043 + 6047 with the frozen table (coverage 58 of 71 groups, 41 letters in runs of 4 or more): score -1.5793; 2,000 permuted tables best -2.917 (margin +1.338, rank 1 of 2,001, z 3.78); 2,000 position-shuffled texts best -2.792 (margin +1.213, rank 1 of 2,001, z 4.03). Protocol and scripts hashed before the transcription of 6053; local manifest only.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "6043 read as 'lo que sepa respecto al [general] Lorenzo García': 3 secure words, 4 probable, 1 restored, 0 unresolved. 6047 agrees.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Blind check sought on further Escudero telegrams: DLI.12.2293.1 coverage 18 of 32 (56.25%, under the 60% gate), then 0 of 18 letters agree with its own translation: not in Clave Nº 1; DLI.13.2452.1, 12.2381.1, 13.2490.1 carry no 'Clave Nº 1' heading (2490 uses another table). No blind check obtained.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "docs/_validate.py on validation.tsv (58 read tokens of 6043/6047, frozen values only): reading -1.723 per letter; verdict too short. docs/_replay.py: every difference marked.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "key_file": [
+   "key.tsv",
+   "key_frozen.tsv"
+  ],
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The contemporary translation written on DLI.31.6053.1, a telegram of the same sender in the same key three to six days later.",
+  "key_evidence": "Frozen table from 6053 alone covers 58 of 71 groups of 6043/6047 and gives Spanish that beats 2,000 permuted tables and 2,000 shuffled texts (margins +1.34 and +1.21). Short text: 41 letters.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "statistical test",
+   "historical consistency"
+  ],
+  "provenance": "project",
+  "validation": {
+   "date": "2026-12-18",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 58,
+   "verdict": "too short",
+   "notes": "58 read tokens, 21 types (docs/_validate.py: 31 letters scored); reading -1.723 per letter. The project's own measurement (2,000 + 2,000 controls) is in NOTES.md."
+  },
+  "fraction_read": 0.375,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "DLI.31.6043.1: 8 cipher words; 3 secure (lo, respecto, al), 4 probable (que, sepa, Lorenzo, García), 1 restored (general), 0 unresolved. Secure and probable: 7 of 8.",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "solution",
+    "date": "2026-12-18",
+    "note": "Directed the transcription, the table from DLI.31.6053.1, the measurement and the reading in part, with Claude agents."
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-18",
+    "note": "DLI.31.6053.1, 6043.1, 6047.1 from the CEHM-Carso images, two passes each, with Claude agents."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "The clerk's translation written on DLI.31.6053.1 (6 January 1892), the only source of the table."
+   },
+   {
+    "who": "agp1p7",
+    "role": "transcription",
+    "date": "2026-12-17",
+    "note": "Transcriptions of DLI.25.4925.1 and DLI.34.6727.1 (PR #2588), used in the failed test of key No. 11 recorded in NOTES.md."
+   }
+  ],
+  "texts": [
+   {
+    "doc": [
+     "DLI.31.6043.1",
+     "DLI.31.6047.1"
+    ],
+    "label": "DLI.31.6043.1 with its repetition 6047.1 (31 Dec 1891 / 1 Jan 1892)",
+    "transcription": [
+     "transcription_6043.txt",
+     "transcription_6047.txt"
+    ],
+    "decryption": [
+     "decryption_6043.txt",
+     "decryption_6047.txt"
+    ],
+    "reading": "reading_6043.md",
+    "translation": "translation_6043.md",
+    "language": "es",
+    "state": "read in part",
+    "summary": "Escudero asks Reyes to report what he knows about General Lorenzo García.",
+    "cipher_words": 8,
+    "holes": 5,
+    "read_share": 0.375,
+    "note": "41 letters. Holes = 4 probable words and 1 restored. The CEHM catalogue summary of 6047 already gives this content."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Blind confirmation of the table",
+    "blocker": "no-key-material",
+    "detail": "No other translated telegram headed 'Clave Nº 1' found at CEHM; 2293, 2381, 2452, 2490 are in other tables or carry no heading."
+   },
+   {
+    "item": "DLI.31.6066.1",
+    "blocker": "not-attempted",
+    "detail": "Escudero, 15 January 1892, half translated by the archive, 9 cipher groups; not tested with this table. DLI.12.2285.1 is headed 'Clave nº 2' (another key)."
+   }
+  ]
+ }
+}
