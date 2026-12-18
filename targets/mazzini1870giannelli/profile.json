@@ -299,7 +299,7 @@
     "who": "williamsv",
     "role": "new cipher with solution",
     "date": "2026-12-17",
-    "note": "William L. L. Williams V, with Google Gemini (key) and Anthropic Claude (transcription of all 188 groups, checks): the letters brought in, the key recovered, six printed readings corrected.",
+    "note": "William L. L. Williams V, with Google Gemini (key) and Anthropic Claude (transcription of all 188 groups, checks): the letters brought in, the key recovered, six readings differ from the printed gloss.",
     "source": "pull request (this folder)"
    },
    {
@@ -340,7 +340,15 @@
     "holes": 4,
     "read_share": 0.692,
     "summary": "In a recent meeting of Milan, Genoa, Bologna and other points a rising is set for [a date]; look after Pratelli, Salvatore [Battaglia] and Corti.",
-    "note": "4 holes in 13 cipher words."
+    "note": "4 holes in 13 cipher words.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2655 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-18",
+     "note": "Place and person names (Milano, Genova, Bologna, Pratelli, Salvatore, Corti) read as sense with the clear text; four holes marked; g04/g08 differ from Giannelli's gloss. Own decoder with Il Natale 1-9 reproduces all groups; archive.org OCR agrees with the transcription."
+    }
    },
    {
     "doc": "L4081",
@@ -355,7 +363,15 @@
     "holes": 1,
     "read_share": 0.667,
     "summary": "Two lines for Livorno; do you know a Sicilian [Battaglia]? He is excellent and ours.",
-    "note": "1 holes in 3 cipher words."
+    "note": "1 holes in 3 cipher words.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2655 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-18",
+     "note": "2 of 3 groups read, agree with the printed gloss; one hole marked. Own decoder reproduces all groups."
+    }
    },
    {
     "doc": "L4193",
@@ -370,7 +386,15 @@
     "holes": 14,
     "read_share": 0.725,
     "summary": "Spezia, Lucca, Pisa and Livorno must act; the bands must converge on Florence; rising first, then bands on Florence, as agreed with Tito [Strocchi].",
-    "note": "14 holes in 51 cipher words."
+    "note": "14 holes in 51 cipher words.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2655 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-18",
+     "note": "37 of 51 read as Italian sense, agreeing with the printed glosses except segua. for seguiranno; holes marked. Own decoder reproduces all groups. Scan not checked."
+    }
    },
    {
     "doc": "L4195",
@@ -385,7 +409,15 @@
     "holes": 2,
     "read_share": 0.905,
     "summary": "Nothing changed with Gabrielli; proposals of initiative from Lucca and Spezia, urgency from Pisa; Mazzini has accepted, certain of two cities.",
-    "note": "2 holes in 21 cipher words (one of them a single supplied letter, [q]uel)."
+    "note": "2 holes in 21 cipher words (one of them a single supplied letter, [q]uel).",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2655 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-18",
+     "note": "19 of 21 read as sense, one supplied letter ([q]uel) marked, agreeing with the glosses. Own decoder reproduces all groups. Scan not checked."
+    }
    },
    {
     "doc": "L4208",
@@ -400,7 +432,15 @@
     "holes": 4,
     "read_share": 0.867,
     "summary": "Three [towns] were lacking; he telegraphed to suspend; it arrived late, and the Lucchesi were left alone at their duty.",
-    "note": "4 holes in 30 cipher words."
+    "note": "4 holes in 30 cipher words.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2655 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-18",
+     "note": "26 of 30 read as sense with the glosses; holes marked. Own decoder reproduces all groups. Scan not checked."
+    }
    },
    {
     "doc": "L4209",
@@ -415,7 +455,15 @@
     "holes": 2,
     "read_share": 0.949,
     "summary": "The plan has changed: Lucca's offer of an insurrection of all the Lucchese shrinks to one band; Livorno is lacking; a telegram says three of four are lacking; he sends a counter-order.",
-    "note": "2 holes in 39 cipher words."
+    "note": "2 holes in 39 cipher words.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2655 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-18",
+     "note": "37 of 39 read as sense; tre for the printed 'quattro punti' reading noted. Own decoder reproduces all groups. Scan not checked."
+    }
    },
    {
     "doc": "L4230",
@@ -430,7 +478,15 @@
     "holes": 9,
     "read_share": 0.71,
     "summary": "The story of the failed rising: offers from Lucca, Gabrielli's proposal, a signed promise for a set day, three of four points lacking, the band at Lucca; never again to believe promises of a rising.",
-    "note": "9 holes in 31 cipher words."
+    "note": "9 holes in 31 cipher words.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2655 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-18",
+     "note": "22 of 31 read as sense; insorg. and promes. differ from the glosses (un sergente, protesta); nine holes marked. Own decoder reproduces all groups. Scan not checked."
+    }
    }
   ]
  }
