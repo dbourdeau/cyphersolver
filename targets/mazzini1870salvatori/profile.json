@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "target": "mazzini1870salvatori",
+  "title": "A cipher letter of Giuseppe Mazzini to Aristide Salvatori, 14 March 1870 (catalogue 11037): Foscolo's Dei Sepolcri 1-7 as key; contacts in Florence",
+  "documents": [
+    {
+      "id": "11037",
+      "read": "read in part",
+      "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXXIX (Epistolario LVI), letter VMMMMCXIII, pp. 40-42; Inedita. Da una copia presso la R. Commissione (edition note)",
+      "date": "[Milano], 14 March 1870",
+      "year": 1870,
+      "country": "Italy",
+      "route": "Giuseppe Mazzini to Aristide Salvatori",
+      "language": "Italian",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 114,
+        "unit": "symbols",
+        "file": "transcription.txt",
+        "measured": true
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://archive.org/details/scrittieditiedin89mazz",
+        "notes": "Transcribed from the printed edition's page images independently by Claude Opus 5.5 and by the Gemini agent; the two agree group for group."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Mazzini's verse-index cipher: a Roman numeral picks a line of a poem, each Arabic number a letter of that line (letters only, counted from 1); the line carries over until the next numeral. Key: Foscolo, Dei Sepolcri, verses 1-7. Only key words are enciphered, often abbreviated with ', etc.'",
+    "symbol_kind": "digits",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "not applicable",
+    "word_division": "kept",
+    "distinct_symbols": 60
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "The edition prints the numbers without decipherment; no reading found (PRIOR_ART.md)."
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "William L. L. Williams V directed the work and approved the submission. No blind sheet: the transcription is of clean printed type, checked by two independent readers on the page images.",
+    "tools": [
+      "Python (replay.py, control.py)"
+    ],
+    "models": [
+      "Google Gemini (key text identified; first transcription)",
+      "Anthropic Claude Opus 5.5 (independent transcription from the page images, checks, this folder)"
+    ],
+    "first_date": "2026-12-17",
+    "last_date": "2026-12-17"
+  },
+  "solution": [
+    {
+      "date": "2026-12-17",
+      "kind": "hypothesis",
+      "technique": [
+        "repeat/pattern analysis"
+      ],
+      "what": "Known Mazzini system (verse index); Foscolo's Dei Sepolcri 1-7 tested against the groups.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "16/16 checkable words; 2000 line-wise shuffles at most 1.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-17",
+      "model": "none",
+      "file": "decryption.txt",
+      "tokens": 112,
+      "verdict": "not applicable",
+      "notes": "Short words in two languages; control.py is the test"
+    },
+    "class": "read in part",
+    "key": "recovered",
+    "method": "read after matching with key from external sources",
+    "method_basis": "Mazzini's verse-index system is known (mazzini1859_lugano, mazzini1870); the key text, a published poem, was identified by testing it against the groups.",
+    "key_evidence": "All 19 groups give Italian words fitting their sentences with Dei Sepolcri 1-7 (Firenze, Andrea Gianelli, via Porta Rossa, primo piano); 2000 line-wise shuffles give at most 1 of the 16 checkable words.",
+    "verification": [
+      "key confirms",
+      "matched control"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "williamsv",
+        "role": "solution",
+        "date": "2026-12-17",
+        "note": "William L. L. Williams V, with Google Gemini (key texts) and Anthropic Claude (transcription, sweep, checks)."
+      }
+    ],
+    "contribution": [
+      "key recovered",
+      "transcription"
+    ],
+    "key_file": "key.tsv",
+    "fraction_read": 0.955,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "tokens",
+    "fraction_read_source": "107 of 112 numbers give the reading's letter exactly (docs/_replay.py). By cipher words (one per printed group): 16 of 19 read with nothing supplied; 3 holes, all from two misprints. Mazzini's own ', etc.' abbreviations count as read.",
+    "gaps": [
+      {
+        "item": "11037: firen[ze] (VLL. printed for VII.), p[rimo] (digit 1 printed for I.), pia[n] (follows from the same misprint)",
+        "blocker": "needs-physical-access",
+        "detail": "The edition used a copy held by the R. Commissione; the copy or the original would settle the numbers."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "11037",
+        "label": "VMMMMCXIII to Aristide Salvatori, [Milano], 14 March 1870",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "it",
+        "state": "read in part",
+        "cipher_words": 19,
+        "holes": 3,
+        "read_share": 0.842,
+        "summary": "In Florence there is a crowd of returned [exiles], Roman emigrants and others, but disorganised, without leaders.",
+        "note": "3 holes in 19 cipher words, over the floor of 2.",
+        "reading_review": {"grade": "A", "by": "PR review of #2626 (AI agent, for the maintainers); not a person", "reader_kind": "model", "independent": true, "date": "2026-12-18", "note": "Read reading.md as Italian sentences in the edition's clear text; coherent, three holes from two misprints marked. Independent decode with our own copy of Dei Sepolcri 1-7 reproduces all 19 groups; replay and control rerun. Scan not opened."}
+      }
+    ]
+  }
+}
