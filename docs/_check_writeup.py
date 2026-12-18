@@ -1322,7 +1322,7 @@ if __name__ == '__main__':
             sys.exit(gate(write_baseline='--write-baseline' in args))
         elif args[:1] == ['--reviewed'] and len(args) > 1:
             sys.exit(mark_reviewed(args[1:]))
-        elif len(args) == 1 and re.fullmatch(r'[a-z0-9-]+', args[0]):
+        elif len(args) == 1 and re.fullmatch(r'[a-z0-9_-]+', args[0]):
             sys.exit(0 if check_slug(args[0]) else 1)
         else:
             print(__doc__); sys.exit(2)
