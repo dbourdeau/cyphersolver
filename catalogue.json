@@ -527115,67 +527115,6 @@
    }
   },
   {
-   "id": 11197,
-   "counted": true,
-   "year": 1921,
-   "date": "1921-07-09",
-   "title": "Berlin to Moscow, Kopp SWET 621 for Litvinov (1921-07-09)",
-   "correspondents": "Viktor Kopp → Maxim Litvinov",
-   "place": "Berlin → Moscow",
-   "region": "Germany",
-   "language": "Russian address, numeric body",
-   "period": "1901-1950",
-   "shelfmark": "CAW-WBH I.301.8.660 part 1, PDF p. 96 middle, no. 621",
-   "folio_note": "Middle message, Berlin 91 w.63, with the inner serial 621 and Litvinov address.",
-   "cls": "B",
-   "status": "No matching reading for Viktor Kopp no. 621 found in the comparisons below.",
-   "why": "Identifiable SWET traffic with published related work and a complete group run.",
-   "importance": 3,
-   "solvability": 4,
-   "difficulty": 3,
-   "score_note": "Identifiable SWET traffic with published related work and a complete group run.",
-   "verify": "No matching 621 in swet1921 wires or texts. Separate from 87 above and SOLNZE 620 below.",
-   "source": "Polish Cipher Bureau intercept collection, Central Military Archives of the Military Historical Bureau, Warsaw.",
-   "links": [
-    {
-     "label": "WBH intercept p. 96 middle",
-     "href": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=96"
-    }
-   ],
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified",
-   "vetting": {
-    "date": "2026-12-16",
-    "by": "Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=96",
-     "extent": "Middle message, Berlin 91 w.63, with the inner serial 621 and Litvinov address.",
-     "cipher": "SWET then 53 five-figure groups from 40842 26181 74591 to 08840 34404 27377 88020, signed Kopp."
-    },
-    "prior_art": {
-     "decode": "No Viktor Kopp no. 621 match by opening or closing indicator in the local DECODE metadata.",
-     "tomokiyo": "Cryptiana index gave no matching Berlin dispatch under 26181 or the opening groups.",
-     "lasry": "GL bibliography gave no reading tied to 1921-07-09, Viktor Kopp, 621 by marker or opening.",
-     "edition": "No matching wire in the 7–9 July material located in Soviet–German Relations II or Soviet Foreign Policy Documents IV. A reported conversation with Kopp is insufficient to identify a particular dispatch.",
-     "literature": "No matching numeric opening in HistoCrypt or Cryptologia metadata. M316 OCR comparison produced no matching run. The project SWET study gave no identified reading for this opening."
-    },
-    "key_check": "SWET tables are relevant but no message-specific order identified in the project study.",
-    "duplicates": "No matching 621 in swet1921 wires or texts. Separate from 87 above and SOLNZE 620 below.",
-    "searches": [
-     {
-      "query": "\"SWET\" 621 Berlin Litvinov 40842 26181",
-      "result": "No matching wire in the 7–9 July material located in Soviet–German Relations II or Soviet Foreign Policy Documents IV. A reported conversation with Kopp is insufficient to identify a particular dispatch."
-     }
-    ]
-   }
-  },
-  {
    "id": 11198,
    "counted": true,
    "year": 1921,
@@ -527254,7 +527193,7 @@
    "shelfmark": "CAW-WBH I.301.8.660 part 1, PDF pp. 60–61, no. 193",
    "folio_note": "Berlin 73 w.117, inner date 5 April. Chicherin address and Kopp signature. No interlinear reading on pp. 60–61.",
    "cls": "B",
-   "status": "No matching reading for Viktor Kopp no. 193 found in the comparisons below.",
+   "status": "No matching reading for Viktor Kopp no. 193 found in the comparisons below. Attempted 18 Dec 2026 with the Russian SWET table (targets/swet1921/, Brice Dudout, PR #2657): indicator 071 is not in the order bank and an order search over widths 12 to 40 found no order that stands out; not read. Its neighbours 621, 619, 676 and 322 (catalogue 11197, 11213, 11202, 11214) were deciphered in part and removed.",
    "why": "Part of the same run as 181, 183 and 184. Compare the neighboring telegrams and service counts before assigning an order.",
    "importance": 3,
    "solvability": 4,
@@ -527303,7 +527242,8 @@
       "result": "No corresponding Kopp dispatch identified in Soviet Foreign Policy Documents IV around 5 April. Document 31 of that date concerns Finland."
      }
     ]
-   }
+   },
+   "outcome": "attempted, open"
   },
   {
    "id": 11200,
@@ -527427,67 +527367,6 @@
      {
       "query": "SWET 187 Kopp 48602 31945 5 April 1921 deciphered radiogram",
       "result": "No corresponding Kopp dispatch identified in Soviet Foreign Policy Documents IV around 5 April. Document 31 of that date concerns Finland."
-     }
-    ]
-   }
-  },
-  {
-   "id": 11202,
-   "counted": true,
-   "year": 1921,
-   "date": "1921-07-20",
-   "title": "Berlin via Riga to Moscow, Viktor Kopp dispatch 676 for Chicherin (1921-07-20)",
-   "correspondents": "Viktor Kopp → Georgy Chicherin",
-   "place": "Berlin via Riga → Moscow",
-   "region": "Germany",
-   "language": "Russian transliteration, numeric body",
-   "period": "1901-1950",
-   "shelfmark": "CAW-WBH I.301.8.660 part 1, PDF p. 76, no. 676",
-   "folio_note": "Polpred Riga, for relay to Chicherin. The closing service text gives 94 and 20 July. Year inferred from adjacent SWET traffic. The top line appears to give 20 6, so retain a date caveat.",
-   "cls": "B",
-   "status": "No matching reading for Viktor Kopp no. 676 found in the comparisons below.",
-   "why": "Two serials and the Riga address allow checks for a forwarded copy.",
-   "importance": 3,
-   "solvability": 4,
-   "difficulty": 3,
-   "score_note": "Two serials and the Riga address allow checks for a forwarded copy.",
-   "verify": "One message including service no. 94. No matching 676 in the project wire list, earlier proposals or ledger openings. No substantial M316 OCR group overlap.",
-   "source": "Polish Cipher Bureau intercept collection, Central Military Archives of the Military Historical Bureau, Warsaw.",
-   "links": [
-    {
-     "label": "WBH intercept p. 76",
-     "href": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=76"
-    }
-   ],
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified",
-   "vetting": {
-    "date": "2026-12-16",
-    "by": "Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=76",
-     "extent": "Polpred Riga, for relay to Chicherin. The closing service text gives 94 and 20 July. Year inferred from adjacent SWET traffic. The top line appears to give 20 6, so retain a date caveat.",
-     "cipher": "Typed SWET 84266 61228 57784 69132 21931 … 09250 37007 05061 stop, signed Kopp."
-    },
-    "prior_art": {
-     "decode": "No Viktor Kopp no. 676 match by opening or closing indicator in the local DECODE metadata.",
-     "tomokiyo": "Cryptiana index gave no matching Berlin via Riga dispatch under telegram or the opening groups.",
-     "lasry": "GL bibliography gave no reading tied to 1921-07-20, Viktor Kopp, 676 by marker or opening.",
-     "edition": "Soviet–German Relations II no. 198 is a 4 July letter to the German Foreign Ministry. No matching 20 July wire located there or in DVP IV.",
-     "literature": "No opening match in HistoCrypt or Cryptologia metadata. The indexed Kopp telegram on negotiating conditions is from August 1920."
-    },
-    "key_check": "The published SWET work supplies related orders. No applicable one located for 676 or the opening.",
-    "duplicates": "One message including service no. 94. No matching 676 in the project wire list, earlier proposals or ledger openings. No substantial M316 OCR group overlap.",
-    "searches": [
-     {
-      "query": "SWET 676 84266 Kopp Riga 20 July 1921 Chicherin telegram",
-      "result": "Soviet–German Relations II no. 198 is a 4 July letter to the German Foreign Ministry. No matching 20 July wire located there or in DVP IV."
      }
     ]
    }
@@ -528118,136 +527997,6 @@
      {
       "query": "Stähler Jakubowitsch Berlin 8 Juli 1921 353 Telegramm Moskau 73187 74181",
       "result": "The 7–9 July check of Soviet–German Relations II and DVP IV produced no identified text for 132 w.43. No German office decipher located by reference or opening."
-     }
-    ]
-   }
-  },
-  {
-   "id": 11213,
-   "counted": true,
-   "year": 1921,
-   "date": "1921-07-08",
-   "title": "Berlin to Moscow, Viktor Kopp dispatch 619 for Chicherin (1921-07-08)",
-   "correspondents": "Viktor Kopp → Georgy Chicherin",
-   "place": "Berlin → Moscow",
-   "region": "Germany",
-   "language": "German preamble, numeric body",
-   "period": "1901-1950",
-   "shelfmark": "CAW-WBH I.301.8.660 part 1, PDF pp. 104 lower–105 upper, no. 619",
-   "folio_note": "Berlin 93 w.83, 9 July. Inner date 8 July. Continuation ends above the separately headed relay 94.",
-   "cls": "B",
-   "status": "No matching reading for Viktor Kopp no. 619 found in the comparisons below.",
-   "why": "Strongly bounded message next to an independent copy of 618 and the 621 reception.",
-   "importance": 3,
-   "solvability": 4,
-   "difficulty": 3,
-   "score_note": "Strongly bounded message next to an independent copy of 618 and the 621 reception.",
-   "verify": "The repeated 86 above it matches M316 604704577 frame 1191. Below the signature, 618 belongs to 6343. Neither counts. No matching consecutive group pair in M316 for 619. Isolated overlaps in 604701877 frame 788 belong to April traffic.",
-   "source": "Polish Cipher Bureau intercept collection, Central Military Archives of the Military Historical Bureau, Warsaw.",
-   "links": [
-    {
-     "label": "WBH intercept pp. 104 lower–105 upper",
-     "href": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=104"
-    },
-    {
-     "label": "Conclusion of 619 above relay 94",
-     "href": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=105"
-    }
-   ],
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified",
-   "vetting": {
-    "date": "2026-12-16",
-    "by": "Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=104",
-     "extent": "Berlin 93 w.83, 9 July. Inner date 8 July. Continuation ends above the separately headed relay 94.",
-     "cipher": "SWET 76040 11114 11570 87092 34364. Count marks 00025 and 00050. Ends 51154 10182 19081 45000 Kopp."
-    },
-    "prior_art": {
-     "decode": "No Viktor Kopp no. 619 match by opening or closing indicator in the local DECODE metadata.",
-     "tomokiyo": "Cryptiana index gave no matching Berlin dispatch under Chicherin or the opening groups.",
-     "lasry": "GL bibliography gave no reading tied to 1921-07-08, Viktor Kopp, 619 by marker or opening.",
-     "edition": "The Soviet–German Relations II and DVP IV checks for 7–9 July did not identify this Berlin telegram.",
-     "literature": "No match for the opening pairs in HistoCrypt or Cryptologia metadata. No identified 619 reading in the Russian or Latin SWET studies."
-    },
-    "key_check": "No order identified for this opening in the project SWET readings or reserve set.",
-    "duplicates": "The repeated 86 above it matches M316 604704577 frame 1191. Below the signature, 618 belongs to 6343. Neither counts. No matching consecutive group pair in M316 for 619. Isolated overlaps in 604701877 frame 788 belong to April traffic.",
-    "searches": [
-     {
-      "query": "Kopp Berlin 8 July 1921 Telegramm 619 SWET 76040 11114 Chicherin",
-      "result": "The Soviet–German Relations II and DVP IV checks for 7–9 July did not identify this Berlin telegram."
-     }
-    ]
-   }
-  },
-  {
-   "id": 11214,
-   "counted": true,
-   "year": 1921,
-   "date": "1921-05-03",
-   "title": "Berlin to Moscow, Viktor Kopp dispatch 322 for Chicherin (1921-05-03)",
-   "correspondents": "Viktor Kopp → Georgy Chicherin",
-   "place": "Berlin → Moscow",
-   "region": "Germany",
-   "language": "German preamble, numeric body",
-   "period": "1901-1950",
-   "shelfmark": "CAW-WBH I.301.8.660 part 1, PDF pp. 55–56, no. 322",
-   "folio_note": "Service 26 w.189, 3 May. Use the relay date as the inner day is unclear. Polish receipt on 4 May at 11:45. The reverse says Dalszy ciąg.",
-   "cls": "B",
-   "status": "No matching reading for Viktor Kopp no. 322 found in the comparisons below.",
-   "why": "Long SWET wire with a near-date parallel to test against the filed version for Krasin.",
-   "importance": 3,
-   "solvability": 4,
-   "difficulty": 3,
-   "score_note": "Long SWET wire with a near-date parallel to test against the filed version for Krasin.",
-   "verify": "Compare 9091 on 3 May, Berlin relay 37, shorter and different start. The repeat on p. 54 belongs with 9066. No matching opening or closing run in M316 OCR.",
-   "source": "Polish Cipher Bureau intercept collection, Central Military Archives of the Military Historical Bureau, Warsaw.",
-   "links": [
-    {
-     "label": "WBH intercept pp. 55–56",
-     "href": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=55"
-    },
-    {
-     "label": "Continuation and receipt",
-     "href": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=56"
-    }
-   ],
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified",
-   "vetting": {
-    "date": "2026-12-16",
-    "by": "Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=55",
-     "extent": "Service 26 w.189, 3 May. Use the relay date as the inner day is unclear. Polish receipt on 4 May at 11:45. The reverse says Dalszy ciąg.",
-     "cipher": "Circled SWET, 74026 11714 73827 14324. Markers through 00150. Final row 00915 90406 92991 70000 and a faint Kopp."
-    },
-    "prior_art": {
-     "decode": "No Viktor Kopp no. 322 match by opening or closing indicator in the local DECODE metadata.",
-     "tomokiyo": "Cryptiana index gave no matching Berlin dispatch under decipherment or the opening groups.",
-     "lasry": "GL bibliography gave no reading tied to 1921-05-03, Viktor Kopp, 322 by marker or opening.",
-     "edition": "Soviet–German Relations II no. 186 dated 3 May addresses Krasin on trade. This header appears to address Chicherin. Compare for possible forwarding. DVP IV no. 69 concerns Poland.",
-     "literature": "No 322 reading tied to these opening or closing groups identified in SWET studies, HistoCrypt or Cryptologia metadata."
-    },
-    "key_check": "No corresponding 322 order in the SWET Russian wire, copy or reserve sets. Opening not identified in the Latin study.",
-    "duplicates": "Compare 9091 on 3 May, Berlin relay 37, shorter and different start. The repeat on p. 54 belongs with 9066. No matching opening or closing run in M316 OCR.",
-    "searches": [
-     {
-      "query": "SWET 322 Kopp Chicherin Berlin 3 May 1921 74026 11714 decipherment",
-      "result": "Soviet–German Relations II no. 186 dated 3 May addresses Krasin on trade. This header appears to address Chicherin. Compare for possible forwarding. DVP IV no. 69 concerns Poland."
      }
     ]
    }
