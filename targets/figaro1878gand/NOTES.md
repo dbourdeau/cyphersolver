@@ -1,5 +1,7 @@
 # Le Figaro, The numbered alphabet and the 47 signature
 
+Status: no write-up (read from existing decipherment; see Sources)
+
 The body repeats 71818 1930, ALL MY. The four figures at the end switch to the signature alphabet. I leave the initials unidentified.
 
 1 notice, 7 of 7 cipher words read. Each bracketed word counts as a hole. The short-text rule is applied to each notice separately. It allows up to two holes.

@@ -1,5 +1,7 @@
 # Le Figaro, No. 25
 
+Status: no write-up (read from existing decipherment; see Sources)
+
 The notices invite a meeting and arrange travel. Each numbered sign in the transcription names the shift used.
 
 2 notices, 12 of 15 cipher words read. Each bracketed word counts as a hole. The short-text rule is applied to each notice separately. It allows up to two holes.
