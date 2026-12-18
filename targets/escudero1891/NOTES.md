@@ -1,6 +1,6 @@
 # Ignacio M. Escudero to Gen. Bernardo Reyes, 1891–92 · Clave Nº 1
 
-Status: **read in part** (one short telegram, 8 words: 3 secure, 4 probable, 1 restored). The key is a partial table, rebuilt from one telegram that has a translation written on it. No blind check was found.
+Status: **in progress**. The outcome so far is a reading in part of one short telegram (8 words: 3 secure, 4 probable, 1 restored). The key is a partial table, rebuilt from one telegram that has a translation written on it. No blind check was found. Avenues not yet tried are listed under [Remaining gaps](#remaining-gaps) and [Escalation](#escalation); the status stays "in progress" until they are tried.
 
 ## Summary
 
@@ -47,11 +47,13 @@ The repository check, `docs/_validate.py` on [validation.tsv](validation.tsv), g
 
 ## Transcription doubts
 
-- 6053 R7 pos 15 (`25`): the first figure is almost faded ("2?"); 25 = i is fixed by other, clear occurrences.
-- 6053 R7 pos 19 (`87`): an 8 with an oblique stroke. 87 is read; 88 is possible, and r is expected there. This was the only disagreement between the two passes. It is not used for any value.
-- 6043 pos 3 (`89`): a stray stroke crosses the 9; 84 is less likely. It is the q of "que"; 6047 has the same group clear.
-- 6043 pos 32 (`38`): two closed loops; 35 is ruled out. It is the z of "Lorenzo".
-- 6047 R3 pos 3 (`11`, or 14) and R3 pos 6 (`14`, or 10): neither is in the table.
+"Image" below means the CEHM viewer image, enlarged: each telegram was transcribed twice from full-resolution crops and the passes were reconciled at the image. For 6043 the maintainers' review of PR #2676 also compared all 39 groups with the CEHM image and found them in agreement. "Transcription" means an independent copy: 6047 repeats the text of 6043.
+
+- 25 (6053 R7 pos 15) - read: 25 (i of "sustituirlo"); checked: image, decode; the first figure is almost faded ("2?"), the 5 is clear; 25 = i is fixed by other, clear occurrences in 6053, and the decode gives the translation's i there. Settled.
+- 87 (6053 R7 pos 19) - read: 87 (88 possible); checked: image, decode; an 8 with an oblique stroke; the only disagreement between passes A and B; the translation expects r, which 87 (t elsewhere) does not give and 88 (r) would. Not used for any value. Open.
+- 89 (6043 pos 3) - read: 89 (84 less likely); checked: image, decode, transcription; a stray stroke crosses the 9; the decode gives q of "que"; 6047 has 89 clear at the same place. Settled for the transcription; the word stays probable.
+- 38 (6043 pos 32) - read: 38 (35 ruled out); checked: image, decode, transcription; two closed loops; the decode gives z of "Lorenzo"; 6047 has 38 at the same place. Settled.
+- 11 and 14 (6047 R3 pos 3 and pos 6) - read: 11 (or 14) and 14 (or 10); checked: image, decode, transcription; neither reading is in the table, so the decode leaves both open (n and g of "Lorenzo García" expected); 6043 has 20 (n) and 14 (g) at the same places, which supports 14 at pos 6 and does not settle pos 3. Open; not used for any value.
 
 ## Prior art
 
@@ -61,7 +63,7 @@ Checked by script on 18 Dec 2026 against the clone at `e4f5a91a07` and the seven
 - PR #2588 (Feng-Yi (Hamilton) Wang, merged 17 Dec 2026) applied the diaz1886 table to 25 telegrams of 1889–1909. It moved four telegrams in other systems to [research/issue_leads_2026-12-17_diaz1886_altkeys](../../research/issue_leads_2026-12-17_diaz1886_altkeys/README.md): DLI.25.4925.1, 28.5406.1, 34.6603.1 and 34.6727.1, transcribed but not decoded. None of the three telegrams here is among them.
 - `research/latam_mexico/cehm_sintraduccion.json` holds the CEHM records of 6043 and 6047. The record of 6047 gives the content (above). The project's notes say the summaries of 6043/6047 were not consulted before the reading. The same record was, however, in a local list of neighbouring cipher records made before the test (05:38 UTC; protocol hashed 05:45 UTC). Exposure cannot be excluded.
 - On 6047 itself, Reyes's pencil reply draft on the second image has "… respecto al Gral. …" in clear. This draft was not transcribed.
-- No earlier decipherment of these cipher groups was found. Narváez 2019 and DECODE were not searched for these shelfmarks.
+- No earlier decipherment of these cipher groups was found in the repository. Narváez 2019 and DECODE have **not** been searched for these shelfmarks yet (see Remaining gaps).
 
 ## Failures, each measured once (18 Dec 2026)
 
@@ -83,6 +85,24 @@ No other blind check was available. DLI.13.2452.1 has no key heading. DLI.12.238
 - The protocols were hashed before the measurement, but the manifests stayed local. The PR #1014 convention (freeze manifest posted before measuring) is not met.
 - The content of 6043 is already in the CEHM summary of 6047.
 
+## Remaining gaps
+
+- Unread groups of 6043 (93 in "sepa", 24 and 45 in "general", 14 in "García") and of 6047 (12, 14, 11, 98, 15) - blocker: no-key-material; DLI.31.6053.1 is the only known plaintext in Clave Nº 1 and none of these groups occurs in it. The holes stay probable or restored words; they are not filled from the CEHM summary. Untried sources of key material are listed below.
+- Table Nº 1, groups 27 and 85 (left "?") - blocker: no-key-material; 6053 gives each two values that the units-digit rule cannot both hold (27: m and i; 85: y and i). A second translated Clave Nº 1 telegram would settle them; none was found at CEHM.
+- Blind confirmation of the table - blocker: no-key-material; DLI.12.2293.1 could not be tested (coverage 18 of 32 groups, 56.25%, under the 60% gate, and 0 of 18 letters agree with its own translation: another table); DLI.13.2452.1 has no "Clave Nº" heading; 2381 and 2490 are in other tables or have no heading.
+- DLI.31.6066.1 (Escudero, 15 January 1892; one cipher run of 9 groups, the name of a cadet, in a telegram otherwise in clear) - blocker: workable; transcribed locally (two passes, 9 of 9 agree) but not added to this folder. On 18 Dec 2026, after this PR was opened, the frozen table was applied mechanically to that transcription, without a protocol hashed beforehand: `35 33 29 20 88 43 85 63 80` gives `l e o n r e ? e s` (8 of 9 groups in the table; 85 is one of the two open groups, y or i). With 85 = y this reads "Leon Reyes". This is an observation, not a measurement; the CEHM record of 6066 does not name the cadet, and the name has not been checked against any other source. To do: add the transcription and decryption here, and look for the cadet's name in the clear part of 6066 and in Reyes's papers.
+- Reyes's pencil reply drafts (6047 image 2: "... respecto al Gral. ... estimado ..."; 6043 image 1, under the signature) - blocker: not-attempted; very pale, in clear, not transcribed. They could confirm the person asked about (the probable words "Lorenzo García") but give no cipher values.
+- Prior decipherments in print and in DECODE (Narváez 2019; DECODE records for DLI.31.6043.1, 6047.1, 6053.1, 6066.1) - blocker: not-attempted; not searched.
+
+## Escalation
+
+- [ ] siblings: CEHM neighbouring records were opened (±3 records around 45 untranslated telegrams of catalogue 1460, 291 records) and the Escudero telegrams of 1890-92 checked (2285, 2293, 2381, 2452, 2490, 6066); DLI.31.6066.1 is decoded only mechanically, outside a protocol, and is not yet in this folder.
+- [ ] clear-pages: the clear parts of 6043, 6047 and 6053 are transcribed; Reyes's pencil reply drafts on 6043 and 6047 are not.
+- [x] known-keys: the frozen keys of targets/reyes1886 and targets/reyes1890 give no sense on 6043/6047 (recorded in the project's local files); Escudero's Key No. 11 (1895) failed on 4925 and 6727 (Failures, 1); the Clave del Sr. Presidente of targets/diaz1886 is another system (3-4 figure groups).
+- [ ] print: Narváez 2019 not searched; DECODE not searched; the repository, open PRs and the CEHM catalogue records were checked (Prior art).
+- [ ] key-rebuild: the table was built from 6053 and frozen before the test; values suggested by the reading (g, c, n = 11, ...) were deliberately kept out. No extension has been made since.
+- [ ] retry: the unread groups have not been retried, since the table has not been extended.
+
 ## How to check
 
 From the repository root:
@@ -96,4 +116,4 @@ From the repository root:
 
 The images are from CEHM-Carso (Centro de Estudios de Historia de México, Fundación Carlos Slim), Fondo DLI, Archivo del General Bernardo Reyes. They are viewable in the CEHM viewer and are not reproduced here. The transcriptions give each shelfmark and image link. Credit to Feng-Yi (Hamilton) Wang for PR #2588: the split of the other-key telegrams and the transcriptions of 4925 and 6727 used in failure 1.
 
-**AI disclosure.** Brice Dudout directed the work. Claude agents (Anthropic) read the images and transcribed the groups. They also built and froze the table, ran the measurement and wrote these files. No hand correction is recorded. No reading review has been made yet.
+**AI disclosure.** Brice Dudout directed the work. Claude agents (Anthropic) read the images and transcribed the groups. They also built and froze the table, ran the measurement and wrote these files. No hand correction is recorded. The `reading_review` on the 6043/6047 entry of `profile.json` is the maintainers' review of PR #2676 (an AI agent working for the maintainers), copied as given; it is not ours.

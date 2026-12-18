@@ -299,23 +299,62 @@
     "translation": "translation_6043.md",
     "language": "es",
     "state": "read in part",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2676 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-18",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "reading_6043.md read against translation_6043.md and the CEHM image of 6043 (39 groups compared, all agree): one Spanish request, 'Sírvase informar por esta vía lo que sepa respecto al general Lorenzo García'. The frozen table from 6053 gives lo, respecto, al exactly and que, Lorenzo with one doubtful digit each; s·pa, ·enera·, ·arcia need one or two letters the table lacks, marked. Grade B, not A: 5 of 8 words are holes, and the content was already in the CEHM summary of 6047 (exposure stated)."
+    },
     "summary": "Escudero asks Reyes to report what he knows about General Lorenzo García.",
     "cipher_words": 8,
     "holes": 5,
     "read_share": 0.375,
     "note": "41 letters. Holes = 4 probable words and 1 restored. The CEHM catalogue summary of 6047 already gives this content."
+   },
+   {
+    "doc": "DLI.31.6053.1",
+    "label": "DLI.31.6053.1 (6 Jan 1892), key source",
+    "transcription": "transcription_6053.txt",
+    "decryption": "decryption_6053.txt",
+    "contemporary": "translation_6053.md",
+    "language": "es",
+    "state": "decoded, not read",
+    "summary": "Escudero tells Reyes he has the President's agreement to move Major Ruiz of the 5th to the depot, and asks whether Reyes has a depot major in mind to replace him.",
+    "note": "Key source, not a reading: the 31 valued groups of key_frozen.tsv come from this telegram's cipher aligned with the clerk's translation written on it (translation_6053.md, with an English version). Its decryption is shown only to check the table on its own source; it reproduces the translation by construction, apart from the open 27 and 85 and the doubtful 87, and is not counted in fraction_read."
    }
   ],
   "gaps": [
    {
+    "item": "Unread groups of 6043/6047 (93, 24, 45, 14; 12, 11, 98, 15)",
+    "blocker": "no-key-material",
+    "detail": "Not in DLI.31.6053.1, the only known plaintext in Clave Nº 1. The holes stay probable or restored words."
+   },
+   {
+    "item": "Table Nº 1, groups 27 and 85",
+    "blocker": "no-key-material",
+    "detail": "6053 gives each two values (27: m and i; 85: y and i); no second translated Clave Nº 1 telegram found at CEHM."
+   },
+   {
     "item": "Blind confirmation of the table",
     "blocker": "no-key-material",
-    "detail": "No other translated telegram headed 'Clave Nº 1' found at CEHM; 2293, 2381, 2452, 2490 are in other tables or carry no heading."
+    "detail": "No other translated telegram headed 'Clave Nº 1' found at CEHM; 2293 (coverage 56.25%, under the 60% gate; another table), 2381, 2452, 2490 are in other tables or carry no heading."
    },
    {
     "item": "DLI.31.6066.1",
+    "blocker": "workable",
+    "detail": "Escudero, 15 January 1892, one cipher run of 9 groups (a cadet's name). Transcribed locally, not yet in this folder. Frozen table applied mechanically on 18 Dec 2026 after the PR was opened, without a hashed protocol: 'l e o n r e ? e s' (8 of 9 groups; 85 open), 'Leon Reyes' if 85 = y. Observation, not a measurement; name not checked against another source. DLI.12.2285.1 is headed 'Clave nº 2' (another key)."
+   },
+   {
+    "item": "Reyes's pencil reply drafts on 6043 and 6047",
     "blocker": "not-attempted",
-    "detail": "Escudero, 15 January 1892, half translated by the archive, 9 cipher groups; not tested with this table. DLI.12.2285.1 is headed 'Clave nº 2' (another key)."
+    "detail": "Pale pencil, in clear, not transcribed; could confirm the person asked about."
+   },
+   {
+    "item": "Prior decipherment in print and DECODE",
+    "blocker": "not-attempted",
+    "detail": "Narváez 2019 and the DECODE records for 6043, 6047, 6053, 6066 not searched."
    }
   ]
  }
