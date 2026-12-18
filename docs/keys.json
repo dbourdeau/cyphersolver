@@ -1,5 +1,6 @@
 {
  "keys": [
+  {"id": "k-gonzaga-medici1439", "label": "Gonzaga-Medici cipher of 1439 (invented signs, homophones, person numbers), rebuilt from the glosses of MAP XI 691-693", "kind": "rebuilt here", "by": "Cyphersolver (Claude)", "year": 1439, "note": "Rebuilt 18 Dec 2026 from the contemporary interlinear decipherment of Gonzaga's letter to Cosimo of 31 Dec 1439 (letter-by-letter gloss 'obstantone', 242 gloss pairs). targets/gonzaga1439/KEY.tsv."},
   {
    "id": "k-covert-digits",
    "label": "John Covert's daybook digit shapes: 14 shapes for the ten decimal digits, one per sign (key.tsv)",
@@ -8867,6 +8868,7 @@
   }
  ],
  "links": [
+  {"key": "k-gonzaga-medici1439", "target": "gonzaga1439", "how": "rebuilt from", "note": "rebuilt from the sibling letter of 31 Dec 1439 and applied to c. 215: 99 of 111 cipher words read as sure"},
   {
    "key": "k-ferrara1551-figures",
    "target": "ferrara1551",
@@ -14785,6 +14787,7 @@
   }
  ],
  "source_links": [
+  {"source": "s-cyphersolver", "key": "k-gonzaga-medici1439"},
   {
    "source": "s-cyphersolver",
    "key": "k-ferrara1551-figures"

@@ -1543,6 +1543,11 @@ PAGES = [
          blurb='An undated cipher slip to the Signoria of Siena (Concistoro 2308 fasc. 2 no. 25, DECODE R4813), 496 signs in 22 shapes on a running stroke. No filed key fits; the key was recovered from the ciphertext alone, and 96.2% of the signs fall in words that make Italian sense: a lord will ride by Lajatico, Radicondoli and Casole, and Siena is to lay in bread and fodder.',
          quote='&ldquo;e l&rsquo;altro d&igrave; sarano a Radichondoli, e per quello paese e ancho a Chasole&rdquo;',
          rights='Manuscript images: Archivio di Stato di Siena, Concistoro 2308, via DECODE R4813'),
+    dict(slug='gonzaga1439', label='Gonzaga to Cosimo 1439', year='1439', y=1439.07, place='Sablo &rarr; Florence', st='partial', stt='read in part',
+         title='Gianfrancesco Gonzaga to Cosimo de&rsquo; Medici, 24 January 1439',
+         blurb='A letter of the Marquis of Mantua to Cosimo de&rsquo; Medici, eighteen lines of clear Italian and invented cipher signs (Mediceo avanti il Principato XI, c. 215). A sister letter of 31 December 1439 in the same signs carries a decipherment written between its lines at the time; its glosses gave the key, a letter substitution with homophones and numbers for persons. 99 of the 111 cipher words read as sure: the Duke of Milan is better disposed every day, and the report that he would send &ldquo;66&rdquo; against Florence is trifles and lies. Ten words are doubtful, one is unread and code 66 is open.',
+         quote='&ldquo;volese mandare 66 a i vostri danni, sono frasche e busie&rdquo;',
+         rights='Manuscript: Archivio di Stato di Firenze, Mediceo avanti il Principato, filza XI (digital images on the archive&rsquo;s site)'),
     dict(slug='siena8', label='Siena no. 8, the league slip', year='c. 1440&ndash;41', y=1440.5, place='Unknown writer &rarr; unknown', st='solved', stt='key from the ciphertext',
          title='Siena no. 8: the Milan&ndash;Ferrara league slip',
          blurb='A cipher slip on the league of the Duke of Milan and the Marquis of Ferrara against Venice and the offer of Bianca Maria Visconti to Leonello d&rsquo;Este (Concistoro 2308 fasc. 2 no. 8, DECODE R4797). The clear memorandum on the same sheet is its contemporary decipherment: aligned sign by sign, it gives a simple substitution key that reads all 166 cipher signs.',
@@ -5628,6 +5633,7 @@ IMAGES['ercole1544'] = ('ercole1544_cipher.jpg', 'c. 78r, lines 1-3 of the lette
 IMAGES['nucci1549'] = ('nucci1549_lead.jpg', '395 c. 130r, Nucci to Cosimo I, 8 December 1549: the address and the first lines of figures', 'Archivio di Stato di Firenze, Mediceo del Principato 395 c. 130r, via the ASF digital archive')
 
 IMAGES['musty1864'] = None
+IMAGES['gonzaga1439'] = ('gonzaga1439_lead.jpg', 'c. 215, the first lines: clear Italian and cipher', 'Archivio di Stato di Firenze, Mediceo avanti il Principato, filza XI, c. 215, via the archive\'s digital image (A0000432)')
 IMAGES['medici1521'] = ('medici1521_lead.jpg', 'c. 742r, the salutation and the first three lines of the cipher', 'Archivio di Stato di Firenze, Mediceo avanti il Principato, filza 137, c. 742r, via the archive\'s digital image')
 IMAGES['medici733'] = ('medici733_cipher.jpg', 'c. 741v, cipher lines 2-4, with in scriptis on the third line', 'Archivio di Stato di Firenze, Mediceo avanti il Principato, filza 137, doc. 733, c. 741v (image A0001670), via the archive\'s digital images')
 IMAGES['amherst1759'] = None
