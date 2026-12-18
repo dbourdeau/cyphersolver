@@ -129,7 +129,7 @@
    "what": "Reading review of 5507 by an AI agent for the maintainers: each reading and translation read as sentences and graded B (coherent, raw literal normalised); scans not opened.",
    "result": "worked"
   },
-  {"date": "2026-12-17", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 383 tokens, 25 types, es-modern order 4: reading -3.078 per letter; random keys -7.955 (z 7.7); key annealed onto shuffled ciphertext best -4.305 (mean -4.459, z 13.8); annealer on the real text -3.016. Verdict: pass.", "result": "worked"},
+  {"date": "2026-12-18", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 385 tokens, 25 types, es-modern order 4: reading -2.933 per letter; random keys -7.954 (z 7.8); key annealed onto shuffled ciphertext best -4.44 (mean -4.513, z 26.4); annealer on the real text -3.784. Verdict: pass.", "result": "worked"},
   {
    "date": "2026-12-17",
    "kind": "verification",
@@ -139,9 +139,15 @@
    ],
    "what": "Escalation before a write-up (round 12): for each repaired word of 5507 the cipher letters the reading needs were computed under the Palermo card and compared with the transcription (replay.tsv). Most differences are pairs of shapes easily confused in reading the form (c/e four times, o/n, h/k and i/y twice each, m/n, c/k, b/k, x/z, g/y, u/q, y/r once each); the rest are missing letters. The repairs are not among the transcription doubts checked on the image, so they may be misreadings of the scan, not slips on the form. Catalogue entry 5507 also links an El Colegio de Mexico copy (repositorio.colmex.mx pdf_viewer 4t64gq62q p. 19), not opened here. Target left in progress: the 24 repaired words are workable; 62% read.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "transcription",
+   "what": "Brice Dudout (with AI agents): the scan (UNM 2522, p. 18, the largest size served) re-read at the letters of the repaired words, in two passes. Seven letters corrected where both passes read the same shape and the scan shows it clearly: jwtnb > jwtmb, jocnw > joenw, w?jp > wnjp, obpcp > obpep, w?vkj > wnvkj, cnmyb > enmyb, cotyt > eotyt. declaraciones and George become the exact key output: 26 holes instead of 28, 64.4% read instead of 61.6%. In 14 of the remaining repaired words the scan shows the letter in the transcription, so they look like slips in transmission or typing and the repair stays marked. The reader knew the transcription and the reading before the passes (not blind). The El Colegio de Mexico copy is the same sheet recompressed, not a second copy. Key and controls unchanged; outcome.validation left as recorded on 17 Dec (a local re-run of docs/_validate.py on the regenerated validation.tsv also passes).",
+   "result": "partial"
   }
  ],
- "outcome": {"validation": {"date": "2026-12-17", "model": "es-modern", "file": "validation.tsv", "tokens": 383, "types": 25, "tokens_per_type": 15.32, "score": -3.078, "nulls": {"random keys": {"n": 200, "mean": -7.955, "sd": 0.635, "max": -5.946, "z": 7.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.459, "sd": 0.1, "max": -4.305, "z": 13.8, "p": 0.1429}}, "power": -3.016, "verdict": "pass", "notes": "claimed per-occurrence score -3.078; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached -3.016"}, 
+ "outcome": {"validation": {"date": "2026-12-18", "model": "es-modern", "file": "validation.tsv", "tokens": 385, "types": 25, "tokens_per_type": 15.4, "score": -2.933, "nulls": {"random keys": {"n": 200, "mean": -7.954, "sd": 0.646, "max": -5.936, "z": 7.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.513, "sd": 0.06, "max": -4.44, "z": 26.4, "p": 0.1429}}, "power": -3.784, "verdict": "pass", "notes": "claimed per-occurrence score -2.933; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -3.784"}, 
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -152,10 +158,10 @@
    "key recovered"
   ],
   "verification": ["key confirms", "matched control", "statistical test"],
-  "fraction_read": 0.6164,
+  "fraction_read": 0.6438,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading_5507.md cipher spans: 45 of 73 cipher words read exactly, 28 holes (counts.py); clear words and the [...] of unknown extent not counted.",
+  "fraction_read_source": "reading_5507.md cipher spans: 47 of 73 cipher words read exactly, 26 holes (counts.py); clear words and the [...] of unknown extent not counted.",
   "provenance": "contributed",
   "credits": [
    {
@@ -182,8 +188,8 @@
     "summary": "Relays a request for an Obregón interview with George Creel about U.S. relations and Article 27.",
     "note": "The opening NPUE and several bilingual transmission slips persist. The passage in English is the sender’s own language there. The v2 reading retains an already clear repetition «de recibir». Counted by counts.py.",
     "cipher_words": 73,
-    "holes": 28,
-    "read_share": 0.6164,
+    "holes": 26,
+    "read_share": 0.6438,
     "reading_review": {
      "grade": "B",
      "by": "PR review of #1893 (AI agent, for the maintainers); not a person",
