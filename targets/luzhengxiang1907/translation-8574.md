@@ -1,8 +1,10 @@
-# Catalogue 8574: English of the decoded fragments (not a reading)
+# Catalogue 8574: translation
 
-State: decoded, not read. "…" is one or more unresolved codes, {…} a probable word.
+{…} = probable word, […] = proposed word (not read), as in reading-8574.md.
 
-… conventions of the Conference … … twelve … convention {apart from}, the {other} thirteen instruments are all ratified …
-{Xiang}. [day code unresolved]
+[Sending the remaining] Conference conventions: apart from [No.] twelve, the {other} thirteen instruments are all ratified and
+deposited. [Lu Zheng]xiang. 25th day.
 
-Docket (item 278, printed in the edition): 爲補送會約事, "on sending the remaining Conference conventions".
+Context, not in the telegram: the 1907 Conference produced thirteen conventions and a declaration; Convention XII (the
+International Prize Court) never entered into force. (This background is not from the sources and was not checked here.)
+Docket (item 278): 爲補送會約事, "on sending the remaining Conference conventions".

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "155",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "University of Exeter, EUL MS 215/1/6, no. 155, PDF p. 12",
    "date": "2 August 1947",
    "year": 1947,
@@ -154,6 +154,15 @@
    ],
    "what": "Second reader, nine options, H = 2, controls 3/3 (williams_blindcheck_20261215/). The reader, an unnamed family member of the author, was shown the boxed D20 digit with nine lettered examples (one clear 1-9 each, cut from line D2 of the same page, shuffled letters) plus None and Can't tell. Both readers were arranged by the author; the sheet was prepared with Claude.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Maintainer decision (Daniel Bourdeau, delegated, 17 Dec 2026): 62 of 65 cipher words (95.4%, measured) meets the README read bar; the three open marks (A li-ta[k], C ba'ma[l], the closing sign 65) are scattered and blocked from outside (too short, no key material). outcome.class, the document and the text state moved from read in part to read; the D20 gap, resolved by the blind checks of 14-15 Dec, removed from gaps. No digit, value or count changed.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -187,7 +196,7 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -2.769; polyphony 0.0; 5 unread tokens left out; annealer on the real text from random keys reached -2.73"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "The p. 13 draft supplied the words used to recover the alphabet from A and B.",
@@ -199,7 +208,7 @@
   "fraction_read": 0.953846,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "Marked runs in reading.md. Count the 64 divided words plus one conservative hole for 65. Exclude two uncertain words and that sign. 14 Dec 2026: the blotted digit of D20 read as 2 (human blind check, one reader), so حوادث is read: 62/65.",
+  "fraction_read_source": "Marked runs in reading.md. Count the 64 divided words plus one conservative hole for 65. Exclude two uncertain words and that sign. 14 Dec 2026: the blotted digit of D20 read as 2 (human blind check, one reader), so حوادث is read: 62/65. 17 Dec 2026 (maintainer decision): 62/65 = 0.954 meets the 95% read bar and the three open marks are scattered and blocked from outside (too short, no key material), so the class is read.",
   "verification": [
    "key confirms",
    "statistical test"
@@ -227,7 +236,7 @@
     "decryption": "decryption.tsv",
     "reading": "reading.md",
     "translation": "translation.md",
-    "state": "read in part",
+    "state": "read",
     "reading_review": {"grade": "A", "by": "PR review of #2062 (AI agent, for the maintainers); not a person", "date": "2026-12-13", "reader_kind": "model", "independent": true, "note": "Read reading.md and translation.md: the final cipher passages D-E are coherent Arabic (police and gendarmerie insufficient; a hundred men in gendarmerie uniform as reserve; army on alert), consistent with the p. 13 draft in A-C. Page 12 layout checked against the Exeter PDF; digits not rechecked one by one."},
     "language": "ar",
     "cipher_markup": "⟦⟧",
@@ -248,11 +257,6 @@
     "item": "C, باعما[ل]",
     "blocker": "no-key-material",
     "detail": "No sign for the missing ل. The draft differs here."
-   },
-   {
-    "item": "D, حوا[د]ث",
-    "blocker": "illegible",
-    "detail": "The first digit of ?6 lies under ink."
    },
    {
     "item": "E, 65",

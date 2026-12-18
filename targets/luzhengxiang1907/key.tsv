@@ -1,12 +1,128 @@
-code	char	grade	source
-3163	洪	marker	public Chinese Telegraph Code 3163 = 洪: name of the code book (as in 8570, 8571, 8573 and the t331 / 7150 telegrams)
-1991	批	C	fixed by the docket summary 批准本三件收到 (item 274); place: 扌+4 between 打 1975 and 承 2004; first suggested from 1991 0664 (×6) in catalogue 8570
-0664	准	C	docket; 7150 key H1-B (targets/qing1909t331/hong7150)
-2972	本	C	docket; 7150 key H1-B
-0004	三	C	docket; t331 key.tsv C; 7150 H1-A
-0395	件	C	fixed by the docket; place: 人+4 between 以 0392 and 伏 0401
-1682	已	C	7150 H1-A (4 occurrences); not in the docket (收到 there, 已收到 here)
-2872	收	C	docket; 7150 H1-A (one 7150 occurrence aligned with 上 is marked doubtful there)
-0299	到	C	docket; t331 key.tsv C; 7150 H1-A
-4499	祥	P	signature (Lu Zheng-xiang): 示+6 between 祖 4485 (示+5) and 禁 4508 (示+8); 4499 is the last or next-to-last code of 8568, 8569, 8571, 8573, 8574
-2311	江	P	day code (韻目代日): 江 = 3rd day; 水 radical zone (法 2379, 洋 2397 in 7150); sent 宣統元年十月初三 = 15 Nov 1909 (see NOTES); conflict: 決 2228 is graded C in t331 at 水+4, before 2311
+# Key of the Lu Zhengxiang telegrams, 17 Dec 2026 (issue #2596). Grade C = fixed by a clear text beside the cipher (the six parallel pairs, parallels.tsv; the docket of 8572; Sa Yintu 2199; the Paris 7157 quotation) or by the PR #1873 strict table (tested key T1). Grade P = probable (signature, day code, values outside the strict table). Only the codes that occur in the eight telegrams are listed. Proposals (Yao #2182, the context values of #2596) are in proposals.tsv, not here. key_k0plus.tsv is the key of 14 Dec 2026, kept as it was.
+code	char	grade	source	witnesses
+0001	一	C	parallel clear text (Luxia, #2596); key_k0plus.tsv had it at grade C	V2-074#21
+0003	七	C	PR #1873 strict table (tested key T1): 7150 H1-B (frozen)	
+0004	三	C	docket; t331 key.tsv C; 7150 H1-A	
+0005	上	P	outside the strict table: 7150 H1-B (frozen) after_test (key_k0plus.tsv)	
+0009	不	C	PR #1873 strict table (tested key T1): 7150 H1-A (frozen) (key_k0plus.tsv)	
+0017	並	C	parallel clear text (Luxia, #2596)	V2-119#34
+0033	事	C	parallel clear text (Luxia, #2596); key_k0plus.tsv had it at grade C	V2-137#5
+0044	之	C	parallel clear text (Luxia, #2596); key_k0plus.tsv had it at grade C	V2-119#16
+0062	九	C	parallel clear text (Luxia, #2596); key_k0plus.tsv had it at grade C	V5-021#23
+0083	參	C	PR #1873 strict table (tested key T1): 331 C; 7150 H1-B (frozen) (key_k0plus.tsv)	
+0091	入	C	PR #1873 strict table (tested key T1): 331 C (key_k0plus.tsv)	
+0148	先	C	PR #1873 strict table (tested key T1): 331 C (key_k0plus.tsv)	
+0181	又	P	proposed by Luxia (#2596): at 7150 05/1 r9 c8 the code sits under 又 once the stretch is re-aligned, 又 (radical 29 +0) falls before 及 0183 and 取 0186 (V2-119), and the docket of 8568 has 又預會 here. Replaces 卮 (strict table, 7150 H1-B, grade C there), which is struck here and not used; no parallel pair contains 0181	
+0299	到	C	docket; t331 key.tsv C; 7150 H1-A	
+0317	副	C	parallel clear text (Luxia, #2596)	V2-106#7
+0347	即	P	outside the strict table: 7150 after test (not tested) after_test (key_k0plus.tsv)	
+0388	代	P	outside the strict table: t331 grade P (key_k0plus.tsv)	
+0392	以	C	PR #1873 strict table (tested key T1): 331 C; 7150 H1-A (frozen)	
+0395	件	C	fixed by the docket; place: 人+4 between 以 0392 and 伏 0401	
+0454	使	C	parallel clear text (Luxia, #2596)	V2-074#2,V2-106#5
+0456	來	C	parallel clear text (Luxia, #2596); key_k0plus.tsv had it at grade C	V2-119#31,V2-120#24,V2-137#14
+0460	例	P	outside the strict table: t331 grade P (key_k0plus.tsv)	
+0469	係	C	parallel clear text (Luxia, #2596)	V2-119#8
+0553	催	P	outside the strict table: 7150 H1-B (frozen) (key_k0plus.tsv)	
+0590	儘	C	PR #1873 strict table (tested key T1): 7150 H1-B (frozen) (key_k0plus.tsv)	
+0594	儲	C	parallel clear text (Luxia, #2596)	V5-021#18
+0628	務	C	parallel clear text (Luxia, #2596)	V2-119#20
+0664	准	C	docket; 7150 key H1-B (targets/qing1909t331/hong7150)	
+0674	交	P	outside the strict table: 7150 H1-B (frozen) after_test (key_k0plus.tsv)	
+0691	十	C	parallel clear text (Luxia, #2596); key_k0plus.tsv had it at grade C	V5-021#2,V5-021#22
+0711	二	C	PR #1873 strict table (tested key T1): 331 C; 7150 H1-B (frozen) (key_k0plus.tsv)	
+0714	五	C	PR #1873 strict table (tested key T1): 7150 H1-B (frozen) (key_k0plus.tsv)	
+0738	可	C	parallel clear text (Luxia, #2596); key_k0plus.tsv had it at grade C	V2-120#17
+0752	名	C	PR #1873 strict table (tested key T1): 7150 H1-B (frozen) (key_k0plus.tsv)	
+0753	合	C	parallel clear text (Luxia, #2596)	V2-106#11,V2-137#23
+0754	同	C	PR #1873 strict table (tested key T1): 7150 H1-B (frozen)	
+0765	否	C	parallel clear text (Luxia, #2596); key_k0plus.tsv had it at grade C	V2-120#18
+0794	和	C	parallel clear text (Luxia, #2596)	V2-120#25
+0812	員	C	parallel clear text (Luxia, #2596); also Paris 7157 quotation position 45, 64 (Vander Galien); key_k0plus.tsv had it at grade C	V2-106#9,V2-119#17
+0839	商	C	parallel clear text (Luxia, #2596); key_k0plus.tsv had it at grade C	V2-120#22
+0996	存	C	parallel clear text (Luxia, #2596)	V5-021#17
+1026	將	C	PR #1873 strict table (tested key T1): 331 C (key_k0plus.tsv)	
+1074	如	C	parallel clear text (Luxia, #2596); key_k0plus.tsv had it at grade C	V2-120#28
+1211	大	C	parallel clear text (Luxia, #2596); key_k0plus.tsv had it at grade C	V2-119#9,V2-120#20
+1227	奏	P	outside the strict table: 7150 H1-B (frozen) after_test (key_k0plus.tsv)	
+1253	年	C	PR #1873 strict table (tested key T1): 7150 H1-A (frozen) (key_k0plus.tsv)	
+1272	府	C	PR #1873 strict table (tested key T1): 7150 H1-B (frozen) (key_k0plus.tsv)	
+1334	定	C	PR #1873 strict table (tested key T1): 331 C; 7150 H1-B (frozen) (key_k0plus.tsv)	
+1353	寄	C	Sa Yintu 2199 clear and cipher, position 21 (Andrew Beling, #2254; targets/qingsa1909)	
+1376	實	C	parallel clear text (Luxia, #2596)	V5-021#13
+1629	常	C	parallel clear text (Luxia, #2596)	V2-106#15
+1672	外	C	Paris 7157 quotation position 2 (Craig Vander Galien, #1873; as in targets/qingsa1909/key.tsv)	
+1682	已	C	parallel clear text (Luxia, #2596); also 7150 H1-A (4 occurrences); not in the docket (收到 there, 已收到 here); key_k0plus.tsv had it at grade C	V2-119#27
+1692	回	C	Sa Yintu 2199 clear and cipher, position 16 (Andrew Beling, #2254; targets/qingsa1909)	
+1695	因	C	parallel clear text (Luxia, #2596); key_k0plus.tsv had it at grade C	V2-119#18
+1709	國	C	parallel clear text (Luxia, #2596); key_k0plus.tsv had it at grade C	V2-120#3,V5-021#24
+1725	在	C	parallel clear text (Luxia, #2596)	V2-120#38
+1730	地	P	outside the strict table: 7150 after test (not tested) after_test (key_k0plus.tsv)	
+1734	均	C	PR #1873 strict table (tested key T1): 331 C; 7150 H1-B (frozen) (key_k0plus.tsv)	
+1907	所	P	outside the strict table: 7150 H1-B (frozen) after_test (key_k0plus.tsv)	
+1991	批	C	fixed by the docket summary 批准本三件收到 (item 274); place: 扌+4 between 打 1975 and 承 2004; first suggested from 1991 0664 (×6) in catalogue 8570	
+2004	承	P	t331 grade P	
+2016	押	C	parallel clear text (Luxia, #2596)	V5-021#16
+2102	接	P	outside the strict table: t331 grade P (key_k0plus.tsv)	
+2221	據	C	PR #1873 strict table (tested key T1): 7150 H1-B (frozen)	
+2225	擬	C	parallel clear text (Luxia, #2596); key_k0plus.tsv had it at grade C	V2-074#15
+2291	文	C	parallel clear text (Luxia, #2596)	V2-119#24
+2311	江	P	day code (韻目代日): 江 = 3rd day; 水 radical zone (法 2379, 洋 2397 in 7150); sent 宣統元年十月初三 = 15 Nov 1909 (see NOTES); conflict: 決 2228 is graded C in t331 at 水+4, before 2311	
+2379	法	C	parallel clear text (Luxia, #2596); key_k0plus.tsv had it at grade P	V2-119#1,V2-119#12,V2-119#23,V2-119#37,V2-120#5
+2772	次	C	PR #1873 strict table (tested key T1): 331 C; 7150 H1-B (frozen) (key_k0plus.tsv)	
+2774	欲	P	outside the strict table: 7150 H1-B (frozen) after_test (key_k0plus.tsv)	
+2823	特	C	PR #1873 strict table (tested key T1): 7150 H1-A (frozen)	
+2842	有	C	parallel clear text (Luxia, #2596); key_k0plus.tsv had it at grade C	V2-120#7
+2872	收	C	docket; 7150 H1-A (one 7150 occurrence aligned with 上 is marked doubtful there)	
+2876	政	P	outside the strict table: 7150 H1r (rebuilt, not tested) (key_k0plus.tsv)	
+2894	敬	C	parallel clear text (Luxia, #2596)	V2-106#1,V2-119#32,V2-137#2,V5-021#25
+2933	此	C	PR #1873 strict table (tested key T1): 7150 H1-A (frozen) (key_k0plus.tsv)	
+2942	於	C	PR #1873 strict table (tested key T1): 7150 H1-A (frozen) (key_k0plus.tsv)	
+2943	施	C	parallel clear text (Luxia, #2596)	V2-106#13,V5-021#5
+2972	本	C	parallel clear text (Luxia, #2596); also docket; 7150 key H1-B; also Sa Yintu 2199 clear and cipher (Beling, #2254); key_k0plus.tsv had it at grade C	V2-119#7,V5-021#11
+2974	未	P	outside the strict table: 7150 H1-B (frozen) after_test (key_k0plus.tsv)	
+3008	果	C	PR #1873 strict table (tested key T1): 7150 H1-A (frozen)	
+3053	查	C	PR #1873 strict table (tested key T1): 7150 H1-B (frozen) (key_k0plus.tsv)	
+3163	洪	marker	public Chinese Telegraph Code 3163 = 洪: name of the code book (as in 8570, 8571, 8573 and the t331 / 7150 telegrams); also public Chinese Telegraph Code 3163 = 洪: name of the code book (as in 8570, 8571, 8573 and the t331 / 7150 telegrams)	
+3340	殊	C	PR #1873 strict table (tested key T1): 7150 H1-B (frozen)	
+3381	日	C	parallel clear text (Luxia, #2596); also Sa Yintu 2199 clear and cipher (Beling, #2254); key_k0plus.tsv had it at grade C	V5-021#12
+3419	是	C	PR #1873 strict table (tested key T1): 7150 H1-A (frozen) (key_k0plus.tsv)	
+3493	會	C	parallel clear text (Luxia, #2596); also Sa Yintu 2199 clear and cipher (Beling, #2254); key_k0plus.tsv had it at grade C	V2-074#8,V2-074#18,V2-119#19,V2-137#4,V5-021#4
+3502	必	P	outside the strict table: 7150 H1-A (frozen) (key_k0plus.tsv)	
+3587	悉	C	parallel clear text (Luxia, #2596)	V2-106#3,V2-137#3
+3729	應	C	parallel clear text (Luxia, #2596)	V2-120#39
+3876	照	C	parallel clear text (Luxia, #2596)	V2-137#19
+4014	發	C	parallel clear text (Luxia, #2596)	V2-137#20
+4031	盼	C	parallel clear text (Luxia, #2596)	V2-120#27
+4154	理	C	PR #1873 strict table (tested key T1): 7150 H1-A (frozen) (key_k0plus.tsv)	
+4402	由	C	parallel clear text (Luxia, #2596)	V2-074#11
+4423	畢	C	Sa Yintu 2199 clear and cipher, position 8 (Andrew Beling, #2254; targets/qingsa1909)	
+4430	畫	C	parallel clear text (Luxia, #2596)	V5-021#15
+4499	祥	C	parallel clear text (Luxia, #2596); also signature (Lu Zheng-xiang): 示+6 between 祖 4485 (示+5) and 禁 4508 (示+8); 4499 is the last or next-to-last code of 8568, 8569, 8571, 8573, 8574; key_k0plus.tsv had it at grade P	V2-106#24,V2-119#39,V2-120#48,V2-137#21,V5-021#27
+4814	者	C	parallel clear text (Luxia, #2596); key_k0plus.tsv had it at grade P	V5-021#21
+5134	約	C	parallel clear text (Luxia, #2596); key_k0plus.tsv had it at grade C	V2-074#25,V5-021#10
+5167	紹	P	parallel V2-106 (Luxia, #2596), but row 3 group 4 of that form may read 43576; the docket of 8569 names 施紹常 at this place; probable until a second form confirms it	V2-106#14
+5209	經	C	PR #1873 strict table (tested key T1): 331 C; 7150 H1-B (frozen) (key_k0plus.tsv)	
+5318	續	C	PR #1873 strict table (tested key T1): 331 C; 7150 H1-B (frozen) (key_k0plus.tsv)	
+5471	至	C	parallel clear text (Luxia, #2596); key_k0plus.tsv had it at grade C	V2-120#26
+5492	聞	C	parallel clear text (Luxia, #2596)	V2-119#33,V5-021#26
+6421	贊	C	PR #1873 strict table (tested key T1): 331 C; 7150 H1-A (frozen) (key_k0plus.tsv)	
+6500	部	C	parallel clear text (Luxia, #2596); also Paris 7157 quotation position 3 (Vander Galien); key_k0plus.tsv had it at grade P	V2-119#10,V2-119#13,V2-119#38,V2-120#11,V2-120#21
+6611	見	C	PR #1873 strict table (tested key T1): 331 C; 7150 H1-A (frozen) (key_k0plus.tsv)	
+6639	迥	C	parallel clear text (Luxia, #2596)	V2-106#25
+6673	速	C	parallel clear text (Luxia, #2596)	V2-137#13
+6756	辦	C	PR #1873 strict table (tested key T1): 7150 H1-A (frozen) (key_k0plus.tsv)	
+6803	詢	C	PR #1873 strict table (tested key T1): 7150 H1-B (frozen)	
+6853	請	C	parallel clear text (Luxia, #2596); key_k0plus.tsv had it at grade C	V2-074#29,V2-106#18,V2-119#35,V2-120#19,V2-120#31,V2-137#8,V2-137#18
+6859	調	C	parallel clear text (Luxia, #2596)	V2-119#14,V2-119#30,V2-120#23
+6981	電	C	parallel clear texts (Luxia, #2596). t331 key.tsv has 訓 for 6981 at grade U (place does not fit); 7150 after-test and qingsa1909 give 電; key_k0plus.tsv had it at grade P	V2-074#3,V2-106#2
+6982	需	C	parallel clear text (Luxia, #2596)	V2-074#26,V2-119#22,V2-120#6,V2-137#6
+7171	除	C	parallel clear text (Luxia, #2596)	V2-120#47
+7174	陸	C	parallel clear text (Luxia, #2596); key_k0plus.tsv had it at grade C	V2-074#1
+7182	陳	C	parallel clear text (Luxia, #2596); key_k0plus.tsv had it at grade C	V2-119#5
+7208	際	C	parallel clear text (Luxia, #2596)	V2-120#4
+7269	銷	C	PR #1873 strict table (tested key T1): 7150 H1-B (frozen) (key_k0plus.tsv)	
+7488	願	C	PR #1873 strict table (tested key T1): 7150 H1-B (frozen) (key_k0plus.tsv)	
+7620	飭	C	parallel clear text (Luxia, #2596); key_k0plus.tsv had it at grade P	V2-137#9
+7636	餘	P	outside the strict table: t331 grade P (key_k0plus.tsv)	
+7845	駐	C	parallel clear text (Luxia, #2596)	V2-074#17,V2-106#4
