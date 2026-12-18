@@ -1,0 +1,5 @@
+# de la Huerta to Obregón, Hermosillo, 10 May 1920 ("Clave llekens"), UNM 5830 p. 7: first reading with table E-C-P-?
+Literal output (rows of the typed block; no row-4 letter needed except sign 92, 1 sign):
+suplicotedecirmes / itomariasabienquetenom / braradelegadoespeciald / elajefaturasuhremacnnf / acultadesnmnimodasmien / trasllegoyoaesacapital / siaceitasplnmelacontra / senadesiquisivamlodema / uwnasabes
+Reading (probable, not measured): «Suplico te decirme si tomarías a bien que te nombrara delegado especial de la jefatura su[p]rema con facultades omnímodas mientras llego yo a esa capital. Si aceptas, [pídeme?] la contraseña de [si quisieras?]… de mañana sabes. Salúdolo cariñosamente. Adolfo de la Huerta.»
+Doubtful: suhrema (p->h), cnn (con), nmnimodas (omnimodas), aceitas (aceptas), plnme, the last row. The pencilled letters under the groups on the original agree in general with this output; they were not used to fit the key (row starts fitted by unigram frequencies on the typed signs, then checked against the first pencilled words).

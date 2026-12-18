@@ -110,6 +110,15 @@
       ],
       "what": "control.py: key.tsv 6/6 fully read words vs 5000 random keys max 2.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "key from source",
+      "technique": [
+        "repeat/pattern analysis"
+      ],
+      "what": "Front-flyleaf sign list (scan b32892378_0004) tested as the alphabet a-u, x (no j, v, w): every 101v sign it contains sits at its letter's place (8 of 8; 100,000 shuffled orders max 5; flyleaf.py). Its 17th sign gives SX = r (blind sheet WF item 3). SH is not its b, f or g (WF items 1, 4, 6), so 'rubias' is not confirmed.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -138,7 +147,14 @@
         "who": "williamsv",
         "role": "solution",
         "date": "2026-12-17",
-        "note": "William L. L. Williams V, with Google Gemini and Anthropic Claude; blind reader of sheet WB."
+        "note": "William L. L. Williams V, with Google Gemini and Anthropic Claude; blind reader of sheets WB and WF."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "date": "2026-11-22",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/910",
+        "note": "Catalogue 3900: found in the 22 Nov 2026 catalogue review (PR #910, Wellcome manuscript API phrase sweep), Codex (GPT-6), catalogue research, run by the maintainers."
       }
     ],
     "contribution": [
@@ -146,15 +162,15 @@
       "transcription"
     ],
     "key_file": "key.tsv",
-    "fraction_read": 0.932,
+    "fraction_read": 0.977,
     "fraction_read_method": "measured",
     "fraction_read_unit": "tokens",
-    "fraction_read_source": "41 of 44 cipher signs have a key value (the 3 without: SX twice and SH, in the two plant words of L24). By words: 6 of 9 cipher words read with nothing supplied; the holes are mam[i]llas (the scribe left out the i, supplied), and the two L24 words. 3 holes is one over the short-text floor of 2, so read in part.",
+    "fraction_read_source": "43 of 44 cipher signs have a key value (the one without: SH in L24). By words: 6 of 9 cipher words read with nothing supplied; the holes are mam[i]llas (the scribe left out the i, supplied), and the two L24 words ru#ias (SH has no value) and r[o]sas (the o is not written). 3 holes is one over the short-text floor of 2, so read in part.",
     "gaps": [
       {
-        "item": "L24, two plant words #u#ias #sas (signs SX twice, SH once)",
-        "blocker": "no-key-material",
-        "detail": "SX and SH occur nowhere else in the manuscript; 'rubias rosas' fits the sense but is not read."
+        "item": "L24, two plant words ru#ias r[o]sas (sign SH once; the o of rosas not written)",
+        "blocker": "workable",
+        "detail": "SX = r from the flyleaf alphabet. SH is not the flyleaf's b, f or g (blind sheet WF); 'rubias rosas' fits the sense but would need SH = b."
       }
     ],
     "texts": [
