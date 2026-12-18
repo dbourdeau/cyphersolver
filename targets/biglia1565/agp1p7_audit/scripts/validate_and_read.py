@@ -1,103 +1,121 @@
 #!/usr/bin/env python3
 """
-Self-contained reproducibility script for targets/biglia1565/agp1p7_audit:
-1. Blind held-out validation on fol. 6v (lines 1-45 of letter1_transcription.txt)
+Self-contained reproducibility & replay script for targets/biglia1565/agp1p7_audit:
+1. Loads the 10-digit paired-letter key and Sinonimi directly from key.tsv.
+2. Runs blind held-out validation on fol. 6v (lines 1-45 of letter1_transcription.txt)
    using ONLY the base 8,000-word Italian list (scripts/it_words.txt) and
    seed=2026 for 1,000 random balanced 10-digit paired-letter keys.
-2. Unigram-weighted dictionary reader on Letter 1 and Letter 2 using ONLY
-   scripts/it_words.txt + domain extras (no external corpus files required).
+3. Replays and writes decryption_full.txt directly from key.tsv,
+   letter1_transcription.txt, and letter2_transcription.txt.
+
+Usage (from repository root):
+    python targets/biglia1565/agp1p7_audit/scripts/validate_and_read.py
+    python targets/biglia1565/agp1p7_audit/scripts/validate_and_read.py --check
 """
 from pathlib import Path
 from collections import defaultdict
-import math, re, random, statistics
+import argparse
+import csv
+import random
+import re
+import statistics
+import sys
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 BASE_DIR = SCRIPT_DIR.parent
 
-KEY = {
-    '0': 'gm', '1': 'cp', '2': 'es', '3': 'luv', '4': 'it',
-    '5': 'an', '6': 'df', '7': 'or', '8': 'bz', '9': 'qh',
-}
+
+def load_key_tsv(tsv_path: Path):
+    """Load paired-letter mapping and Sinonimi directly from key.tsv."""
+    key = {}
+    sinonimi = {}
+    with tsv_path.open("r", encoding="utf-8-sig") as f:
+        for row in csv.DictReader(f, delimiter="\t"):
+            code_raw = row["cipher_code"].strip()
+            kind = row["type"].strip()
+            val = row["plaintext_value"].strip()
+            if kind == "paired_letter":
+                key[code_raw] = val.replace(",", "")
+            elif kind in ("sinonimo", "syllable_or_sinonimo", "terminal_nulls"):
+                primary = val.split("/")[0].strip()
+                for c in [x.strip() for x in code_raw.split("/")]:
+                    if kind == "terminal_nulls":
+                        sinonimi[c] = f"<NULL:{c}>"
+                    else:
+                        sinonimi[c] = primary
+
+    # Standard manuscript variants & 1-2 digit function-word/syllable expansions
+    sinonimi.setdefault("9", "et")
+    sinonimi.setdefault("19", "per")
+    sinonimi.setdefault("3'0'", "questo")
+    sinonimi.update({
+        "1456'9": "cinque",
+        "5'9477": "quattro",
+        "5'9547": "quanto",
+        "5'934": "quali",
+        "5'932": "quale",
+        "5'93": "qual",
+        "6'937": "quello",
+        "6'934": "quelli",
+        "6356'9": "dunque",
+        "64": "di",
+        "34": "li",
+        "32": "le",
+        "53": "al",
+        "45": "in",
+        "5": "a",
+        "2": "e",
+        "7": "ho/o",
+    })
+    return key, sinonimi
+
+
+KEY, SINONIMI = load_key_tsv(BASE_DIR / "key.tsv")
+
 
 def remove_doubles(w: str) -> str:
     out = []
     for c in w:
         if not out or out[-1] != c:
             out.append(c)
-    return ''.join(out)
+    return "".join(out)
+
 
 c2d = {c: d for d, ls in KEY.items() for c in ls}
-c2d.update({'j': c2d['i'], 'k': c2d['c'], 'w': c2d['v'], 'y': c2d['i'], 'x': c2d['s']})
+c2d.update({"j": c2d["i"], "k": c2d["c"], "w": c2d["v"], "y": c2d["i"], "x": c2d["s"]})
+
 
 def encode_variants(w: str):
-    bases = {w, remove_doubles(w), w.replace('h', ''), remove_doubles(w.replace('h', ''))}
+    bases = {w, remove_doubles(w), w.replace("h", ""), remove_doubles(w.replace("h", ""))}
     sigs = set()
     for b in bases:
         if not b:
             continue
-        s = ''.join(c2d.get(c, '?') for c in b)
-        if '?' not in s:
+        s = "".join(c2d.get(c, "?") for c in b)
+        if "?" not in s:
             sigs.add(s)
-        for pat, code in [('qua', '59'), ('que', '69'), ('che', '97'), ('chi', '97')]:
+        for pat, code in [("qua", "59"), ("que", "69"), ("che", "97"), ("chi", "97")]:
             if pat in b:
-                tmp = b.replace(pat, f'<{code}>')
+                tmp = b.replace(pat, f"<{code}>")
                 out = []
                 i = 0
                 ok = True
                 while i < len(tmp):
-                    if tmp[i] == '<':
-                        j = tmp.find('>', i)
-                        out.append(tmp[i+1:j])
+                    if tmp[i] == "<":
+                        j = tmp.find(">", i)
+                        out.append(tmp[i + 1 : j])
                         i = j + 1
                     else:
-                        d = c2d.get(tmp[i], '?')
-                        if d == '?':
+                        d = c2d.get(tmp[i], "?")
+                        if d == "?":
                             ok = False
                             break
                         out.append(d)
                         i += 1
                 if ok:
-                    sigs.add(''.join(out))
+                    sigs.add("".join(out))
     return sigs
 
-SINONIMI = {
-    "9'7": "che",
-    "9": "et",
-    "19": "per",
-    "1'9": "per",
-    "4'9": "non",
-    "30'": "questo",
-    "3'0": "questo",
-    "3'0'": "questo",
-    "40'": "quel",
-    "4'0": "quel",
-    "1'1": "N.S.",
-    "2'1": "Imperatore",
-    "8'7": "connubio",
-    "1'5": "Turco",
-    "9'4": "pace",
-    "4'5": "V.S.",
-    "1456'9": "cinque",
-    "5'9477": "quattro",
-    "5'9547": "quanto",
-    "5'934": "quali",
-    "5'932": "quale",
-    "5'93": "qual",
-    "5'9": "qua",
-    "6'937": "quello",
-    "6'934": "quelli",
-    "6356'9": "dunque",
-    "1886": "<NULL:1886>",
-    "10869": "<NULL:10869>",
-    "64": "di",
-    "34": "li",
-    "32": "le",
-    "53": "al",
-    "45": "in",
-    "5": "a",
-    "2": "e",
-    "7": "ho/o",
-}
 
 EXTRAS = [
     "imperatore", "imperatori", "maesta", "cesarea", "signoria", "illustrissima", "reverendissimo",
@@ -135,14 +153,16 @@ EXTRAS = [
     "molte", "molti", "tutto", "tutta", "tutte", "tutti", "ogni", "altro", "altra", "altri", "altre",
 ]
 
+
 def load_lines(p: Path):
-    return [l.strip() for l in p.read_text(encoding='utf-8-sig').splitlines() if l.strip() and not l.startswith('#')]
+    return [l.strip() for l in p.read_text(encoding="utf-8-sig").splitlines() if l.strip() and not l.startswith("#")]
+
 
 def build_dict(words_path: Path):
     sig_to_words = defaultdict(dict)
     base_words = []
-    for line in words_path.read_text(encoding='utf-8-sig').splitlines():
-        p = line.split('\t')
+    for line in words_path.read_text(encoding="utf-8-sig").splitlines():
+        p = line.split("\t")
         if len(p) < 2:
             continue
         w = p[0].strip().lower()
@@ -157,6 +177,7 @@ def build_dict(words_path: Path):
             sig_to_words[sig][ew] = max(sig_to_words[sig].get(ew, 0), 120)
     return base_words, sig_to_words
 
+
 def tokenize_smart(lines, sig_to_words):
     line_toks = []
     for li, l in enumerate(lines, 1):
@@ -170,7 +191,7 @@ def tokenize_smart(lines, sig_to_words):
     for idx, (li, ended_sep, ts) in enumerate(line_toks):
         if not ts:
             continue
-        if merged and not line_toks[idx-1][1]:
+        if merged and not line_toks[idx - 1][1]:
             prev_t = merged[-1][1]
             cur_t = ts[0]
             prev_clean = prev_t.replace("'", "")
@@ -187,7 +208,38 @@ def tokenize_smart(lines, sig_to_words):
             merged.append((li, t))
     return merged
 
+
+def decode_tokens(tp, sig_to_words):
+    """Mechanically decode tokenized cipher lines into plaintext + stats."""
+    by_line = defaultdict(list)
+    resolved = 0
+    dotted_open = 0
+    unres = 0
+    for li, t in tp:
+        tc = t.replace("'", "")
+        if t in SINONIMI:
+            by_line[li].append(SINONIMI[t])
+            resolved += 1
+        elif tc in sig_to_words:
+            # Deterministic tie-breaking: highest frequency, then alphabetical
+            best = sorted(sig_to_words[tc].items(), key=lambda kv: (-kv[1], kv[0]))[0][0]
+            by_line[li].append(best)
+            resolved += 1
+        elif "'" in t:
+            by_line[li].append(f"[{t}]")
+            dotted_open += 1
+        else:
+            pairs = "".join(f"({KEY.get(ch, ch)})" for ch in tc)
+            by_line[li].append(f"?{tc}[{pairs}]")
+            unres += 1
+    return by_line, resolved, dotted_open, unres, len(tp)
+
+
 def main():
+    parser = argparse.ArgumentParser(description="Validate key.tsv and replay decryption_full.txt for biglia1565.")
+    parser.add_argument("--check", action="store_true", help="Verify existing decryption_full.txt matches replay output without overwriting.")
+    args = parser.parse_args()
+
     base_words, sig_to_words = build_dict(SCRIPT_DIR / "it_words.txt")
     l1_lines = load_lines(BASE_DIR / "letter1_transcription.txt")
     l2_lines = load_lines(BASE_DIR / "letter2_transcription.txt")
@@ -201,8 +253,8 @@ def main():
         sigs = set()
         for w1, w2 in base_words:
             for w in (w1, w2):
-                s = ''.join(mapping.get(c, '?') for c in w)
-                if '?' not in s:
+                s = "".join(mapping.get(c, "?") for c in w)
+                if "?" not in s:
                     sigs.add(s)
         hits = sum(1 for t in c6v_toks if t in sigs)
         return hits / len(c6v_toks), hits
@@ -212,32 +264,62 @@ def main():
     alpha = list("abcdefghilmnopqrstuvz")
     rands = []
     for _ in range(1000):
-        ds = ['0', '1', '2', '3', '4', '5', '6', '7', '8', '9'] * 2 + [str(rng.randint(0, 9))]
+        ds = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"] * 2 + [str(rng.randint(0, 9))]
         rng.shuffle(ds)
         rm = dict(zip(alpha, ds))
-        rm.update({'j': rm['i'], 'k': rm['c'], 'w': rm['v'], 'y': rm['i'], 'x': rm['s']})
+        rm.update({"j": rm["i"], "k": rm["c"], "w": rm["v"], "y": rm["i"], "x": rm["s"]})
         r, _ = blind_rate(rm)
         rands.append(r)
     z = (r_rate - statistics.mean(rands)) / statistics.stdev(rands)
-    print(f"Blind held-out fol. 6v (base it_words.txt, seed=2026): "
-          f"{r_hits}/{len(c6v_toks)} ({100*r_rate:.2f}%) vs 1000 random keys "
-          f"mean {100*statistics.mean(rands):.2f}% (sd {100*statistics.stdev(rands):.2f}%, max {100*max(rands):.2f}%), Z = {z:.2f}")
+    blind_line = (
+        f"Blind held-out fol. 6v (base it_words.txt, seed=2026): "
+        f"{r_hits}/{len(c6v_toks)} ({100*r_rate:.2f}%) vs 1000 random keys "
+        f"mean {100*statistics.mean(rands):.2f}% (sd {100*statistics.stdev(rands):.2f}%, max {100*max(rands):.2f}%), Z = {z:.2f}"
+    )
+    print(blind_line)
 
-    # 2. Dictionary coverage count (self-contained it_words.txt + EXTRAS + SINONIMI)
-    for label, lines in [("Letter 1 (fol. 6v-7r l.27, UNPUBLISHED)", l1_lines), ("Letter 2 (fol. 7r l.33-7v l.23)", l2_lines)]:
-        tp = tokenize_smart(lines, sig_to_words)
-        resolved = 0
-        dotted_open = 0
-        unres = 0
-        for _, t in tp:
-            tc = t.replace("'", "")
-            if t in SINONIMI or tc in sig_to_words:
-                resolved += 1
-            elif "'" in t:
-                dotted_open += 1
-            else:
-                unres += 1
-        print(f"  {label}: {resolved}/{len(tp)} ({100*resolved/len(tp):.1f}%) dict-covered | dotted-open={dotted_open} | unres={unres}")
+    # 2. Replay mechanical decryption for Letter 1 and Letter 2
+    l1_by, l1_res, l1_dot, l1_unr, l1_tot = decode_tokens(tokenize_smart(l1_lines, sig_to_words), sig_to_words)
+    l2_by, l2_res, l2_dot, l2_unr, l2_tot = decode_tokens(tokenize_smart(l2_lines, sig_to_words), sig_to_words)
+
+    l1_summary = f"  Letter 1 (fol. 6v-7r l.27, UNPUBLISHED): {l1_res}/{l1_tot} ({100*l1_res/l1_tot:.1f}%) dict-covered | dotted-open={l1_dot} | unres={l1_unr}"
+    l2_summary = f"  Letter 2 (fol. 7r l.33-7v l.23): {l2_res}/{l2_tot} ({100*l2_res/l2_tot:.1f}%) dict-covered | dotted-open={l2_dot} | unres={l2_unr}"
+    print(l1_summary)
+    print(l2_summary)
+
+    out = [
+        "BIGLIA 1565 (AMBROSIANA TROTTI 22, cc. 6v-7v) — REPLAYED MECHANICAL DECIPHERMENT",
+        blind_line,
+        l1_summary,
+        l2_summary,
+        "",
+        "=" * 70,
+        f"LETTER 1 (fol. 6v-7r l.27, UNPUBLISHED) | Resolved: {l1_res}/{l1_tot} ({100*l1_res/l1_tot:.1f}%) | Dotted-open: {l1_dot} | Unres: {l1_unr}",
+        "=" * 70,
+    ]
+    for li in range(1, len(l1_lines) + 1):
+        out.append(f"L{li:02d}: {' '.join(l1_by[li])}")
+    out.extend([
+        "",
+        "=" * 70,
+        f"LETTER 2 (fol. 7r l.33-7v l.23, 5 Dec 1565) | Resolved: {l2_res}/{l2_tot} ({100*l2_res/l2_tot:.1f}%) | Dotted-open: {l2_dot} | Unres: {l2_unr}",
+        "=" * 70,
+    ])
+    for li in range(1, len(l2_lines) + 1):
+        out.append(f"L{li:02d}: {' '.join(l2_by[li])}")
+
+    rendered = "\n".join(out) + "\n"
+    dec_path = BASE_DIR / "decryption_full.txt"
+    if args.check:
+        existing = dec_path.read_text(encoding="utf-8")
+        if existing != rendered:
+            print("ERROR: decryption_full.txt differs from replay output!", file=sys.stderr)
+            sys.exit(1)
+        print("OK: decryption_full.txt matches replay output byte-for-byte.")
+    else:
+        dec_path.write_text(rendered, encoding="utf-8")
+        print(f"Wrote {dec_path.relative_to(BASE_DIR)} ({len(out)} lines).")
+
 
 if __name__ == "__main__":
     main()

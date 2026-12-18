@@ -36,18 +36,21 @@ This folder provides an independent, ciphertext-only verification of `targets/bi
 
 ---
 
-## Reproducible Code & Validation (`scripts/`)
+## Reproducible Code & Replay (`scripts/`)
 
-All numbers below are reproducible directly from the files committed in `scripts/`:
+All measured numbers and `decryption_full.txt` are reproducible directly from the files committed in this folder (`key.tsv`, `letter1_transcription.txt`, `letter2_transcription.txt`, and `scripts/`):
 - `scripts/it_words.txt` — base 16c Italian word list (~8,000 entries, tab-separated `word\tfreq`).
 - `scripts/SolveBigliaPaired.cs` — multi-core C# simulated annealing solver & synthetic control.
-- `scripts/validate_and_read.py` — self-contained Python validator (blind held-out `fol. 6v` test + dictionary coverage check).
+- `scripts/validate_and_read.py` — self-contained Python validator & replayer (loads `key.tsv` directly, runs the blind held-out `fol. 6v` test, and reproduces `decryption_full.txt` from `key.tsv` + `letter*_transcription.txt`).
 
 ### Commands & Seeds
 
 ```bash
-# 1. Blind held-out validation (fol. 6v) & automated dictionary coverage (Python 3, stdlib only)
-python3 scripts/validate_and_read.py
+# 1. Replay decryption_full.txt from key.tsv + letter*_transcription.txt and run blind held-out test (from repo root)
+python targets/biglia1565/agp1p7_audit/scripts/validate_and_read.py
+
+#    Or verify byte-for-byte match without overwriting:
+python targets/biglia1565/agp1p7_audit/scripts/validate_and_read.py --check
 
 # 2. Synthetic control (Meister Key 26, 450 words, data seed=42, SA 8 threads seedBase=777)
 #    Compile with csc / mcs / dotnet and run:
@@ -57,10 +60,15 @@ python3 scripts/validate_and_read.py
 ./SolveBigliaPaired --nodoubles
 ```
 
-### Verified Outputs
+### What Is Measured vs. What Is Read by Eye
 
+**Measured (mechanically reproduced by script):**
 - **Synthetic Control (`SolveBigliaPaired --control`, seeds `42` & `777`):** Recovers **21/21 letters (100.0%)** of Meister 1906 Key 26 on 450 encrypted Italian words.
-- **Blind Held-Out Validation (`scripts/validate_and_read.py`, `seed=2026`):** Frozen key evaluated blind on `fol. 6v` (`271` undotted tokens of 3+ digits against `scripts/it_words.txt` only, no extras): **`172/271 (63.47%)`** vs. 1,000 random balanced keys (mean **`6.26%`**, std **`3.31%`**, max **`20.66%`**), **`Z = 17.27`**.
-- **Automated Dictionary Coverage (`scripts/validate_and_read.py`, `it_words.txt` + domain extras + Sinonimi):**
-  - Letter 2 (`fol. 7r` l. 33 – `7v` l. 23): **`396/413 (95.9%)`** (4 dotted-open, 13 unresolved).
-  - Letter 1 (`fol. 6v` – `7r` l. 27, **unpublished**): **`685/793 (86.4%)`** (16 dotted-open, 92 unresolved; automated coverage count only, not a completed reading).
+- **Blind Held-Out Validation (`scripts/validate_and_read.py`, `seed=2026`):** Frozen key from `key.tsv` evaluated blind on `fol. 6v` (`271` undotted tokens of 3+ digits against `scripts/it_words.txt` only, no extras): **`172/271 (63.47%)`** vs. 1,000 random balanced keys (mean **`6.26%`**, std **`3.31%`**, max **`20.66%`**), **`Z = 17.27`**.
+- **Automated Dictionary Coverage & Mechanical Replay (`scripts/validate_and_read.py` → `decryption_full.txt`):**
+  - Letter 2 (`fol. 7r` l. 33 – `7v` l. 23): **`396/413 (95.9%)`** dict-covered (4 dotted-open, 13 unresolved).
+  - Letter 1 (`fol. 6v` – `7r` l. 27, **unpublished**): **`685/793 (86.4%)`** dict-covered (16 dotted-open, 92 unresolved; automated coverage count only, not a completed reading).
+
+**Read by eye (palaeographic & historical inspection against 4x IIIF crops):**
+- **Transcription & overhead dot positions** (`letter1_transcription.txt`, `letter2_transcription.txt`, `dotted_places.md`): digit strokes and overhead ink dots read directly from Ambrosiana IIIF canvases 24–26.
+- **Historical referent & gap interpretation** (`audit_vs_dudout.md`, `letter1_reading.md`): the `1'1` (Pope Pius IV / `N.S.`) vs. `2'1` (Emperor Maximilian II / `Imperatore`) referent correction, the 11 Letter 2 `‹…›` gap resolutions, and the normalized Italian prose / English glosses in `letter1_reading.md`.
