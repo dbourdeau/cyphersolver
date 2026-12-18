@@ -674,7 +674,7 @@ def refresh_shelf():
 # corpus pages (held for review) and the targets already on the shelf as made books.
 STACKS_NEVER = {'tsnsj479', 'fr3029f134', 'fr3092', 'vindob11016', 'indus', 'lineara', 'linear_a', 'qaysarani1350'}
 _FAMOUS = {'indus', 'voynich', 'beale', 'kryptos', 'dorabella', 'zodiac', 'z340', 'z13', 'linear_a', 'lineara',
-           'phaistos', 'rongorongo', 'rohonc', 'goldbar', 'pigeon', 'shugborough', 'tamamshud'}
+           'phaistos', 'rongorongo', 'rohonc', 'goldbar', 'pigeon', 'shugborough', 'tamamshud', 'liberprimus'}
 
 def _figure_count(page):
     n = 0

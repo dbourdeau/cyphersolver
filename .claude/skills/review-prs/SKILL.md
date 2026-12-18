@@ -328,3 +328,6 @@ xargs -n1 git update-ref -d`). Add any new lesson to the list below and to the `
 - A write-up agent's ledger anchors go stale when several agents anchor on the same last SOLVED_CATALOGUE row: have them use number NEXT and let one applier append rows in order.
 - Frozen folders (a hashed NOTES.md): put a contributor's new notes in a separate file (`NOTES_<issue>.md`), never in the hashed file.
 - Before calling a contributor thread stale, check that its last comment before ours does not already answer our question (round 12: #1650 had answered at 02:22, ours was at 16:08).
+- `_check_catalogue.py --claim` (and any `save()`) rewrites catalogue.json's mixed line endings into a 70,000-line diff: insert the `reserved` block as text, keeping each line's own ending, and check `git diff --stat` is a few lines.
+- A lander started with `( ... &)` inside a Bash call dies with the call; start it with `run_in_background` instead.
+- Write-up agents sometimes emit ledger ops the applier does not know (`set_part_field`): convert them to plain old/new text edits on the JSON-escaped string, rather than editing the applier mid-round.
