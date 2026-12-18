@@ -102,6 +102,10 @@ No human check has been made (HUMAN_CHECK.md not written).
 - 2· (p. 216 line 4 end) - read: 2.; checked: image (second reader); raised dot taken as a full stop.
 - 1. 1.13. (p. 216 line 5) - read: 1. 1. 13.; checked: image (second reader), decode; set tight with no space; decodes "c v" where "na" is expected: possibly a mis-set group. Unresolved, kept as a hole.
 - p. 192 doubts (I.16.1 first numeral, "15,16", "1,23", "11" vs II, "20" scratch): read as in heldout/transcription_v65p192.tsv; checked: image (second reader, not blind); all agree with the editors' reading where it decodes.
+- VDLIII w01 `V. 9. 3. 17. 2` - read: leg[a]; checked: image (n341), decode; clean print; V.2 gives u, the word needs a (V.6); marked, not changed.
+- VDLIII w05 `VII. 16. 16. 20. 18. I. 3. 8.` - read: [p]opolo; checked: image (n342), decode; clean print; the first 16 gives o, popolo needs 15; marked, not changed.
+- VDLIII w11 `V. 9. 19. 9.` - read: hole; checked: image (n343), decode; gives lil, no word.
+- VDLIII w14 `VIII. 15. 21. 17. 7. 4. 22. 23. 2.` - read: hole; checked: image (n346), decode; gives lierevia; libreria would need two changes; not read.
 
 ## Census (moved to research/mazzini_epistolario_census_2026-12/)
 This census is not part of the target. It was moved to `research/mazzini_epistolario_census_2026-12/` (with the stage copies timestamps/s1_freeze and s2_census) by the maintainers; its 20 bare L-band Mazzini passages are leads, not part of this target. Paths below are relative to that folder.
@@ -126,8 +130,8 @@ None of these lines is used on p. 216. At I.7 the edition prints « Tanta e amar
   Fraschi[na], Gnerri, Luga[no]. « Gnerri » is the married name of Maria Fraschina (Atto Vannucci, *I martiri della libertà
   italiana*, 1880 printing, vol. III p. 111, in the section on the Milan imprisonments: « la Contessa Maria Fraschina,
   vedova Gnerri, di Cremona »; Internet Archive `imartiridellali00foregoog`, leaf n120 (file _0121); the index of the
-  same volume lists « Fraschina Maria, Vedova Gnorri [OCR], III, 111 »; the clear address near vol. 65 p. 386, noted above as « Maria Fraschina
-  Guerri », is from the OCR and not re-checked here). The edition was chosen for its
+  same volume lists « Fraschina Maria, Vedova Gnorri [OCR], III, 111 »; the clear address « all'ordine della Sig. Maria Fraschina Gnerri » is on vol. 65 p. 327, letter VDLIII,
+  checked on the page image n342 on 17 Dec 2026; see « Sibling letter VDLIII » below). The edition was chosen for its
   provenance, not for the fit. It was the only printed edition opened for this step (besides the Gutenberg text of v1.0
   and Gemini's unnamed text); it was not chosen blind, because v1.1 had already shown which readings of lines 8 and 13
   fit p. 192 and p. 216.
@@ -144,14 +148,17 @@ None of these lines is used on p. 216. At I.7 the edition prints « Tanta e amar
 - **State:** left as filed by the contributor, for the maintainers to judge (58/62 = 0.935 letters).
 
 ## Remaining gaps
-- Letters 53-58 "itdrri" (XIII.26.29.17, VIII.5.7.21): unread under both keys. Blocker: workable (the spelling of the Dante edition Mazzini used is unknown; lines 8 and 13 may differ).
+- Letters 53-58 "itdrri" (XIII.26.29.17, VIII.5.7.21): unread under keys v1.0 and v1.1; key v2 (Mazzini's 1842 Dante) gives "gnerri", and the clear text of VDLIII p. 327 names « Maria Fraschina Gnerri » at Lugano. Open only for the figure of record (v1.0), which the maintainers decide.
 - Letters 50-52 "ccv" (III.1.1.13): possibly a mis-set group in the print. Blocker: illegible (the autograph is needed).
-- The edition of Dante Mazzini used is not identified; v1.1 is inferred. Blocker: workable.
+- The edition of Dante: identified as Mazzini's own (Londra: Rolandi, 1842), key v2, checked blind on the page (sheet MF); it also reads VDLIII (below). v1.1 stays an inference.
+- VDLIII w11 `V. 9. 19. 9.` (lil) and w14 (lierevia, two changes from "libreria"): not read. Blocker: needs-physical-access (the autograph in the Archivio di Stato di Firenze).
 - Recipient of the letter not identified here.
 
 ## Escalation
 - Done: key identified from the editors' note and tested on the held-out p. 192; blind second transcription of p. 216; clear-text names checked.
-- Not done: nineteenth-century printed Inferno texts (e.g. editions with "questa selva" and "Tanto è amara") tried for lines 3, 8 and 13; the autograph (where held: not checked); the other 19 bare L-band passages.
+- Done 15 Dec 2026: a nineteenth-century printed Inferno, Mazzini's own 1842 edition (key v2), read blind on the page.
+- Done 17 Dec 2026: siblings, the bare passages in letter VDLIII (vol. 65 pp. 326-331) decoded with key v2 unchanged, 12/16 words; its clear text names Maria Fraschina Gnerri (p. 327).
+- Not done: the autographs (p. 216: not located; VDLIII: Archivio di Stato di Firenze); the other bare L-band passages.
 
 ## Prior art
 PRIOR_ART.md: CLEAR as far as checked (DECODE 0 records for Mazzini and for Lugano, with a working positive control;
@@ -161,3 +168,34 @@ Cyphersolver 0 issues and 0 PRs on Mazzini). Gaps: HathiTrust and Google Books p
 timestamps/<stage>/stamps/ hold each stage's MANIFEST.sha256, RFC 3161 replies (Sectigo: HTTP 200 each time; FreeTSA:
 HTTP 500 each time, so its .tsr files were error bodies and were removed by the maintainers) and OpenTimestamps proofs (submitted, pending). stamps/ at the top
 stamps this folder as filed. List in TIMESTAMPS.md.
+
+## Sibling letter VDLIII (Claude Opus 5.5 for William L. L. Williams V, 17 Dec 2026)
+
+Letter VDLIII, « Agli Amici di Toscana », [Lugano], 14 December [1859], vol. 65 pp. 326-331 (first printed by C. Cecchini,
+Arch. Stor. Ital.; autograph in the Archivio di Stato di Firenze), has 16 cipher words in the same verse-index system. They
+were transcribed from the page images (n341-n344, n346; transcription_v65p326.txt) and decoded with key v2 unchanged
+(decryption_v65p326_v2_mazzini1842.txt). Nothing in the key was fitted to this letter.
+
+- Read: 12 of 16 with nothing changed: lomb., bol., ven., roma, lug., gr., leg., fir., mazz., bert., schabelitz, zurich.
+  Two more with one value marked: leg[a] (V.2 u for a) and [p]opolo (VII.16 o for p). Two not read: w11 lil, w14 lierevia.
+- Clear-text proof of p. 216: beside w07 (LUG.) the letter says in clear « all'ordine della Sig. Maria Fraschina Gnerri »
+  (p. 327, image n342). This is the woman whose name p. 216 gives as « maria fraschi[ccv] gnerri ... luga » under the
+  same key, so the cipher reading of the address list is confirmed by Mazzini's own clear words.
+- What it says: the League is spreading in Lombardy, Bologna and among the Venetians; the quarterly password from December
+  is « popolo — Roma »; money goes to Lugano to the order of Maria Fraschina Gnerri; the League's first care is a Fund; a
+  traveller passing through Florence may draw on it; Mazz[oni] can run the weekly bulletin; Mazzini's next letter goes to
+  « Bert. », and replies go to Schabelitz in Zurich under cover to De Boni. Reading: reading_v65p326.md; English:
+  translation_v65p326.md.
+- Control: the 12 clean words come from a key fixed before this letter was opened; a word list was not used.
+- Doubts: w01 `V. 9. 3. 17. 2` and w05 `VII. 16. 16. ...` are clean print; each has one number one off from the word the
+  clear text needs. Not changed; marked.
+
+### VDLIII word by word
+- w01 `V. 9. 3. 17. 2` key legu: V.2 gives u where "lega" needs a (V.6); marked change [a].
+- w05 `VII. 16. 16. 20. 18. I. 3. 8.` key oopolo: the first VII.16 gives o where "popolo" needs p (VII.15); marked change [p]. The password pair is "popolo — Roma".
+- w07 `V. 9. 2. 17.` lug: the clear text beside it names "Maria Fraschina Gnerri", the name read on p. 216 under the same key.
+- w11 `V. 9. 19. 9.` key lil: not read (a district bordering the Roman provinces is meant; no Tuscan name fits).
+- w12 `I. 4. 13. 6. 7.` mazz.: probably Giuseppe Mazzoni of Prato, Tuscan democrat; the expansion is ours.
+- w13 `VIII. 16. 17. 5. 6.` bert.: an address name; probably Bertani, not proved.
+- w14 `VIII. 15. 21. 17. 7. 4. 22. 23. 2.` key lierevia: "libreria" would need VIII.16 for 17 and an r for 22, two changes; not read.
+- w15, w16: Schabelitz — Zurich: J. Schabelitz, the Zürich publisher and bookseller of the exiles.
