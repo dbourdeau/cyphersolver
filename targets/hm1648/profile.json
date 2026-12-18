@@ -1,0 +1,188 @@
+{
+ "schema_version": 1,
+ "target": "hm1648",
+ "title": "Henrietta Maria, Argyll papers, 22 January 1648",
+ "documents": [
+  {
+   "id": "34",
+   "shelfmark": "Argyll papers, Inveraray, HMC VI item 25, Maitland Club no. 34, pp. 41-42",
+   "year": 1648,
+   "date": "22 January 1648",
+   "country": "France",
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 223,
+    "distinct": 71,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://deriv.nls.uk/dcn23/8027/80270671.23.pdf#page=81",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Ordered CV syllables, marked and unmarked numbers and graphic signs. Several isolated groups remain open.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 71,
+  "diacritics": {
+   "used": true,
+   "note": "Strokes and roof marks above figures."
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No reading located in searches recorded in NOTES.md."
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Selected catalogue 8703.",
+  "models": [
+   "OpenAI Codex"
+  ],
+  "tools": [
+   "PyMuPDF",
+   "Python",
+   "Numba",
+   "lang.lm"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-15",
+  "last_date": "2026-12-15"
+ },
+ "solution": [
+  {
+   "date": "2026-12-15",
+   "kind": "transcription",
+   "what": "Read the published facsimile and compared the HMC address.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "control",
+   "what": "Single-letter annealing recovered only 63 of 217 hidden control letters.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "reading",
+   "what": "VO U S and two spellings of POUR fixed the ordered syllable rows.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "what": "Grid offset test on synthetic and actual messages, plus 2000 shuffled grids.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 206 tokens, 59 types, fr-grand-siecle order 4: reading -2.014 per letter; random keys -4.008 (z 7.2); key annealed onto shuffled ciphertext best -2.238 (mean -2.314, z 6.3); annealer on the real text -2.183. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-15",
+   "model": "fr-grand-siecle",
+   "file": "validation.tsv",
+   "tokens": 206,
+   "types": 59,
+   "tokens_per_type": 3.49,
+   "score": -2.014,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -4.008,
+     "sd": 0.278,
+     "max": -3.422,
+     "z": 7.2,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.314,
+     "sd": 0.048,
+     "max": -2.238,
+     "z": 6.3,
+     "p": 0.1429
+    }
+   },
+   "power": -2.183,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.014; polyphony 0.0; 17 unread tokens left out; annealer on the real text from random keys reached -2.183"
+  },
+  "class": "read in part",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Repeated spellings and ordered syllables, with clear phrases as context.",
+  "contribution": [
+   "key recovered"
+  ],
+  "verification": [
+   "matched control",
+   "statistical test"
+  ],
+  "fraction_read": 0.923767,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.txt, excluding 9 doubtful and 8 unresolved groups from the numerator.",
+  "fraction_read_unit": "tokens",
+  "texts": [
+   {
+    "doc": "34",
+    "label": "Henrietta Maria, 22 January 1648",
+    "transcription": "transcription.txt",
+    "decryption": "reading.txt",
+    "reading": "french.txt",
+    "translation": "english.txt",
+    "language": "fr",
+    "summary": "The Queen asks her correspondent to use his influence for the King and promises to show her gratitude."
+   }
+  ],
+  "key_file": "key.txt",
+  "gaps": [
+   {
+    "item": "Address and isolated groups 402, 330, 51, 302, 304",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "Nine doubtful readings detailed in NOTES.md",
+    "blocker": "too-short"
+   }
+  ]
+ }
+}
