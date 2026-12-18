@@ -1,0 +1,176 @@
+{
+ "schema_version": 1,
+ "target": "mazzini1858remorino",
+ "title": "Giuseppe Mazzini to Girolamo Remorino, Genoa, 20 July 1858 (not catalogued): three lines of Dante's Purgatorio XXIV as key; where to raise the flag of Italian unity if the Muratist plot broke out, and rifles on the Riviera",
+ "documents": [
+  {
+   "id": "remorino1858",
+   "read": "read in part",
+   "shelfmark": "Mazzini, Scritti, Ed. Naz. LXI, letter VLXXIV, pp. 84-86 (autograph: Museo del Risorgimento, Rome)",
+   "date": "[London], 20 July [1858]",
+   "year": 1858,
+   "country": "Italy",
+   "route": "Giuseppe Mazzini (London) to Girolamo Remorino (Genoa)",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 35,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/scrittieditiedin61mazz",
+    "notes": "Transcribed from the printed edition's page image (leaf n100, p. 85) by Claude Opus 5.5; the Gemini agent's earlier transcription agrees at all 11 groups. A printer's repeat on p. 85 is transcribed once."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Mazzini's verse-index cipher: a Roman numeral picks a line of a poem, each Arabic number a letter of that line (letters only, counted from 1); the line carries over until the next numeral. Key: Dante, Purgatorio XXIV 145-147 (three lines), as printed in Mazzini's own edition of Dante (Foscolo, vol. 3, London 1843).",
+  "symbol_kind": "digits",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "kept",
+  "distinct_symbols": 17
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "The edition prints the numbers without decipherment (PRIOR_ART.md)."
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "crib",
+  "human_role": "William L. L. Williams V directed the work and approved the submission. No blind sheet: clean printed type; the one doubtful group is kept as a marked letter.",
+  "tools": [
+   "Python (replay.py, control.py)"
+  ],
+  "models": [
+   "Google Gemini (key found by testing short verse passages; first transcription)",
+   "Anthropic Claude Opus 5.5 (transcription from the page image, key lines found in Mazzini's 1843 edition, checks, this folder)"
+  ],
+  "first_date": "2026-12-17",
+  "last_date": "2026-12-17"
+ },
+ "solution": [
+  {
+   "date": "2026-12-17",
+   "kind": "crib",
+   "technique": [
+    "exhaustive search",
+    "crib testing"
+   ],
+   "what": "The groups use only the line numerals I-III. The Gemini agent tested short verse passages and found Dante, Purgatorio XXIV 145-147, which gives Italian place names throughout (gen., lomb., duc., tosc., lun., liv., par., riv.).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Claude checked all 11 groups on the page image (p. 85) and found the three lines in Mazzini's own edition of Dante (Foscolo, vol. 3, Londra: Rolandi, 1843, p. 189), whose wording 'degli albori' and 'dai fiori' the decoded LOMB, TOSC and FUC require; decoded with its own decoder, the same output group for group.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "10/10 checkable words with the real key; 2000 line-wise shuffles of the key give at most 1 (mean 0.00).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-17",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 35,
+   "verdict": "not applicable",
+   "notes": "Short Italian words; control.py is the test"
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "No key was known for this letter: the key text was found by matching short verse passages against the groups, and control.py tests the match; the system is Mazzini's known verse index (mazzini1859_lugano, mazzini1864brusco, mazzini1870). The key lines are those of Mazzini's own 1843 edition of Dante.",
+  "key_evidence": "Purgatorio XXIV 145-147 gives ten place-name abbreviations that fit the clear text: Gen[ova], Lomb[ardia], Duc[ati] e Tosc[ana], Lun[igiana], Liv[orno], Par[ma], R[e]co, Riv[iera], plus vap[ori] and fuc[ili]. The edition's wording 'degli' and 'dai fiori' is fixed by LOMB, TOSC and FUC. Mazzini's letter VCIV (21 Aug 1858) to the same group says 'three lines alone are few' and asks for 'someone on the English steamers'.",
+  "verification": [
+   "key confirms",
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "williamsv",
+    "role": "new cipher with solution",
+    "date": "2026-12-17",
+    "note": "William L. L. Williams V, with Google Gemini (key) and Anthropic Claude (transcription, key edition, checks)."
+   }
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.909,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "10 of 11 cipher words read with nothing supplied; 1 with one supplied letter (r[e]co, g09). Mazzini's own abbreviations count as read.",
+  "gaps": [
+   {
+    "item": "g09 (rco; r[e]co if the second 'I.' is a digit 1)",
+    "blocker": "needs-physical-access",
+    "detail": "The autograph in the Museo del Risorgimento, Rome, would show whether Mazzini wrote 1 or I."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "remorino1858",
+    "label": "VLXXIV to Girolamo Remorino, Genoa, [London], 20 July [1858]",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read in part",
+    "cipher_words": 11,
+    "holes": 1,
+    "read_share": 0.909,
+    "summary": "If the Muratist plot breaks out in Genoa, Mazzini wants the flag of Italian unity raised at once elsewhere: Genoa, else Lombardy, else the Duchies and Tuscany (Lunigiana, Livorno, Parma); check the rifles at Recco and on the Riviera.",
+    "note": "1 marked letter in 11 cipher words.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2659 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-17",
+     "note": "Decode reproduced from KEY_TEXTS.md and transcription.txt (11/11 outputs identical); all groups checked on archive.org scrittieditiedin61mazz n100 (p. 85). 10/11 abbreviated place and object names fit the clear sentences (Gen., Lomb., Duc., Tosc., Lun., Liv., Par., Riv., fuc., vap.); r[e]co marked. Short words only, but the shuffle control (max 1/10 in 2000) rules out chance."
+    }
+   }
+  ]
+ }
+}
