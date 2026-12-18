@@ -1,0 +1,170 @@
+{
+ "sheet": "WF",
+ "target": "wellcome105 follow-up (catalogue 3900, L24 plant words vs flyleaf sign list b32892378_0004)",
+ "made": "2026-12-17",
+ "items": [
+  {
+   "n": 1,
+   "text": "Are the signs in boxes A and B the same letter-form? Ignore size, slant and ink.",
+   "boxes": [
+    [
+     "A",
+     "P",
+     3221,
+     4211,
+     48,
+     105
+    ],
+    [
+     "B",
+     "F",
+     3406,
+     1617,
+     150,
+     160
+    ]
+   ],
+   "expected": "Same letter-form"
+  },
+  {
+   "n": 2,
+   "text": "Are the signs in boxes A and B the same letter-form? Ignore size, slant and ink.",
+   "boxes": [
+    [
+     "A",
+     "P",
+     3221,
+     4211,
+     48,
+     105
+    ],
+    [
+     "B",
+     "P",
+     3655,
+     3292,
+     65,
+     110
+    ]
+   ],
+   "expected": "Different"
+  },
+  {
+   "n": 3,
+   "text": "Are the signs in boxes A and B the same letter-form? Ignore size, slant and ink.",
+   "boxes": [
+    [
+     "A",
+     "P",
+     3095,
+     4251,
+     95,
+     65
+    ],
+    [
+     "B",
+     "F",
+     4136,
+     1857,
+     150,
+     130
+    ]
+   ],
+   "expected": "Same letter-form"
+  },
+  {
+   "n": 4,
+   "text": "Are the signs in boxes A and B the same letter-form? Ignore size, slant and ink.",
+   "boxes": [
+    [
+     "A",
+     "P",
+     3221,
+     4211,
+     48,
+     105
+    ],
+    [
+     "B",
+     "F",
+     4006,
+     1597,
+     100,
+     170
+    ]
+   ],
+   "expected": "Different"
+  },
+  {
+   "n": 5,
+   "text": "Are the signs in boxes A and B the same letter-form? Ignore size, slant and ink.",
+   "boxes": [
+    [
+     "A",
+     "P",
+     3205,
+     4231,
+     25,
+     100
+    ],
+    [
+     "B",
+     "P",
+     3610,
+     3332,
+     35,
+     145
+    ]
+   ],
+   "expected": "Same letter-form"
+  },
+  {
+   "n": 6,
+   "text": "Are the signs in boxes A and B the same letter-form? Ignore size, slant and ink.",
+   "boxes": [
+    [
+     "A",
+     "P",
+     3221,
+     4211,
+     48,
+     105
+    ],
+    [
+     "B",
+     "F",
+     4086,
+     1597,
+     80,
+     170
+    ]
+   ],
+   "expected": "Different"
+  },
+  {
+   "n": 7,
+   "text": "Are the signs in boxes A and B the same letter-form? Ignore size, slant and ink.",
+   "boxes": [
+    [
+     "A",
+     "F",
+     3256,
+     1657,
+     120,
+     130
+    ],
+    [
+     "B",
+     "P",
+     3335,
+     4251,
+     60,
+     65
+    ]
+   ],
+   "expected": "Same letter-form"
+  }
+ ],
+ "check_item": 7,
+ "hypothesis": "L24 sign SH = flyleaf sign 2 (T) = b, so L24 word 1 reads rubias; L24 first sign = flyleaf sign 17 (circle with cross) = r. Items 2, 4, 6 test SH against other candidates (expected Different); items 3, 5 and 7 are controls."
+}

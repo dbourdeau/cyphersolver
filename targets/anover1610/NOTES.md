@@ -1,6 +1,6 @@
 # anover1610: Philip III to the Count of Añover, Lerma, 20 May 1610 (Madrid, Biblioteca Histórica Municipal, I 242,29), a partial key rebuilt from sibling letters
 
-Status: read in part, codes open (Alberto Garvía García, issue #499, 12 Nov 2026; checked here 13 and 14 Nov 2026; written up 14 Nov 2026 by the owner's decision). The ten ciphered lines of f. 53r are read from a key rebuilt from the sibling letters: by the README word rule 77 of 89 words are sure (86.5%), under the 95% bar; key partial. The reading reproduces from the contributor's transcription and key table; the project has not compared it with the manuscript (Memoria de Madrid refuses scripted requests; page 2 was seen once in a browser at the catalogue sweep of 2 Nov 2026, no copy kept), and the open codes are still workable from letters of the series of which no transcription has reached the project (see Remaining gaps).
+Status: read in part, codes open (Alberto Garvía García, issue #499, 12 Nov 2026; checked here 13 and 14 Nov 2026; written up 14 Nov 2026 by the owner's decision). The ten ciphered lines of f. 53r are read from a key rebuilt from the sibling letters: by the README word rule 77 of 89 words are sure (86.5%), under the 95% bar; key partial. The reading reproduces from the contributor's transcription and key table; the project has not compared it with the manuscript (Memoria de Madrid refuses scripted requests; page 2 was seen once in a browser at the catalogue sweep of 2 Nov 2026, no copy kept), and the open codes are still workable from letters of the series of which no transcription has reached the project (see Remaining gaps). 17 Dec 2026: three further leaves of catalogue 1988 (I 242,35, 59 and 60) were filed here from issue #2529 (see "Three further leaves" below): I 242,59/60 about 95% of the words, I 242,35 about 87%, transcribed from screenshots and not checked against the manuscript; the page and the headline share of I 242,29 are unchanged.
 
 Catalogue 1988 (Philip III's real cédulas in cipher to Rodrigo Niño Laso, conde de Añover, Consejo de Guerra; four leaves of the series have no decipherment bound in, and I 242,29 is one). Language Spanish. The catalogue's own route was: read the glossed siblings for a key, then apply it to I 242,29 (Hispana idBib 58678726, Memoria de Madrid 424541).
 
@@ -38,10 +38,62 @@ Statistical check (`python docs/_validate.py anover1610`, `validation.tsv`, 14 N
 - The last sign of line 4, `clu` = tu in the contributor's reading (capi-tu-lado, control B02), written `du` by Brice Dudout, whose `du` is glossed *conde* twice in I 243,18 - blocker: needs-physical-access; one sign or two can only be settled on the images of both letters; asked of both in issue #499: the contributor answers (14 Nov 2026, 16:04 UTC) that he compared the images of both letters and reads two different signs, `clu` in I 242,29 and `du` in I 243,18; his own controls already keep them apart (`du` = Conde in A02, `clu` = tu in B02). Brice Dudout has not answered, and the project has not seen the images
 - U01 (buena), 101, 114 and 241 (context-only codes), e = mu, fo = so (persona), the nulls 28~/58~ and the otraas anomaly - blocker: open-codes; tried on 14 Nov 2026 against the glossed letter I 243,18 (MdM 425791, Lerma 30 Apr 1610; section at the end): none of them occurs in it. This gap is workable, not blocked from outside: the further letters of the series (below) may carry these codes with a gloss
 - Devos 1950 and any complete nomenclator sheet of the series: not seen by anyone - blocker: no-key-material
+- I 242,35, 59 and 60 (issue #2529): the transcriptions against the manuscripts and the mapping to the Hispana idBib numbers - blocker: needs-physical-access; made by eye from screenshots, I 242,60 merged from two crops and not re-checked sign by sign; the viewer answers scripted requests with 403 and Hispana with 429
+- I 242,35: about 87% of the words, 41 words without a value, and the 55 signs without a value in the three leaves - blocker: open-codes; the glossed I 242,33 (Lerma, 19 June 1610, the same date: probably the glossed copy of the same letter) has not been compared with the reading, and neither the project nor the contributor holds its clear text (Garvía García's dossier has it, and the project cannot fetch it)
+- I 242,59 / 60 line 5, "400 mil" against "400 cientos", and the addressee ("esos Estados", "mi tío" against Añover) - blocker: needs-physical-access; asked of the contributor, whose crops of I 242,60 would show the sign
+
+## Three further leaves of catalogue 1988: I 242,35, 59 and 60 (issue #2529, Damien Bauchau, 16 Dec 2026)
+
+Damien Bauchau (GitHub dbauchau; transcription, decoder and readings made with Claude Opus 5.5, as he states) sent the three leaves
+that this target had named as joining it if they were read with this table ("one key, one entry"). Folder
+`contributor_bauchau_242_35_59_60/`: the transcriptions (49 lines; line labels renamed 242,35 / 242,59 / 242,60), his mechanical
+decryption line under each, his Spanish readings and English translations, and `check_pairs.py`. His `dec.py` is mentioned in the issue
+but no link is given; it was not seen. The transcriptions were made by eye from screenshots of the Memoria de Madrid viewer and I 242,60 was merged
+from two crops and not re-checked sign by sign.
+
+- **I 242,35** (Memoria de Madrid 424529): "Copia de lo que Su Magestad escribió a Su Alteza, de Lerma a 19 de junio 1610", Philip III to
+  Archduke Albert, copy sent to Añover. 2 header lines and 28 cipher lines. On the contributor's reading: the Queen of France (regent since
+  14 May 1610) proposes that the claims on Jülich and Cleves be brought to terms of justice and that arms be laid down together; the
+  King answers by the channel proposed to him, and tells the Archduke to dismiss the troops raised most recently and send the rest back to
+  their garrisons if the Queen dismisses hers, the matter to be decided by law. It fits the history (Lerma, five weeks after Henri IV's
+  assassination, the Jülich-Cleves crisis, "tío" = Albert, Philip III's maternal uncle). **Read in part: about 87% of the words**
+  (298 words, 40 holes, counted at the PR review; some words are filled from context without brackets, such as "Su Alteza" and "los pretensores").
+- **I 242,59 and I 242,60** (425639 and 425637): the same cédula, Lerma, 10 May 1610, the second marked "Triplicada" and in other
+  homophones. On the reading: money is being provided and bills of exchange for 400,000 ducats sent "a mi tío"; the addressee is charged to see that it
+  is spent only on the defence of "esos Estados" if the enemy attacks them; the dispatch is also written in duplicate in other ciphers in case
+  it is intercepted. **Read: about 95% of the words** (106 words, 5 holes). The contributor used I 242,60 as a crib for I 242,59, so the
+  agreement is not a blind test.
+- **Key**: his table is this target's `key.tsv` extended, not a fresh fit. Rows added at the end of `key.tsv` (49 signs with a value, graded:
+  8 C where the pair I 242,59 / 242,60 puts the sign against a C sign of the same value, 33 M occurring twice or more, 8 I once; none of them matched with a
+  contemporary clear text, so this C is weaker than the C above); 55 signs of the three leaves have no value (66 tokens) and are not in the table.
+
+### What was checked here (PR review of #2529 and integration, 17 Dec 2026)
+
+`python targets/anover1610/contributor_bauchau_242_35_59_60/check_pairs.py` prints:
+
+- the 49 transcription lines pair with their decryption lines token for token (1,236 signs: 242,35 733, 242,59 256, 242,60 247); no sign takes
+  two values anywhere in them;
+- of the signs used here that are also in the first 74 rows of `key.tsv`, 54, 53 agree letter for letter and 1 differs only in spelling (cel =
+  efecto here, effecto there); so the shared values (r, s, n, t, y, i, u, ra, re, de, ci, cu, p, l ...) carry over unchanged, and 104 signs are new to the
+  table (49 with a value, 55 without);
+- the decoded letters of I 242,59 and I 242,60 agree at 0.90 (difflib on the letter strings, unread signs as ?): mostly single letters; one real
+  divergence, line 5: "400 mil ducados" (M05) against "400 cientos [c] l c ados" (N05).
+
+Observations that change no grade and no count: (a) of the open codes of I 242,29 only 114 = bien occurs (once, in 242,35, the same value, from the
+same contributor's context) and `e` = mu occurs once, which the contributor thinks is a null in "Magestad"; none of U01, 101, 241, 28~, 58~ occurs;
+(b) the sign the new transcription writes `jo` = so occurs ten times, and Dudout's notation note equates `jo` with the `fo` of line 3 of I 242,29 (persona,
+grade M): if they are one sign, `fo` = so now has a parallel, not checked on the images; (c) the catalogue's addressee for 242,59/60 is Añover, while the text speaks of
+"esos Estados" and sending money to "mi tío": not resolved, and not stated on the page beyond "as catalogued".
+
+Not checked: the transcriptions against the manuscripts (Memoria de Madrid answers curl with 403, Hispana 429, as above); the mapping of the three leaves to the Hispana idBib
+58438217, 58438218 and 58678720; the contributor's script. The reading review is recorded in `profile.json` as made by the review (an AI agent for the maintainers), not by a person.
+Outcome method stays "key recovered based on adjacent plaintext" (the glossed siblings behind `key.tsv`, plus the duplicate/triplicate pair in the same file); the
+submission's "existing key newly matched" understates the extension. `fraction_read` in `profile.json` stays the ten lines of I 242,29
+(the headline of the page); the three leaves have their own `read_share` in `outcome.texts`.
 
 ## Other leaves of catalogue 1988 (not part of this target)
 
-This folder and its page cover one letter, I 242,29. The catalogue entry 1988 stays open, narrowed, for the three other cipher-only leaves (Hispana idBib 58438217, 58438218, 58678720), of which no transcription has reached the project. Named by Dudout (issue #499, 13 Nov 2026) in the same table family: unglossed I 242,35 (MdM 424529, cipher copy of the King's letter to the Archduke of 19 Jun 1610), I 242,59 (425639) and I 242,60 (425637), both Lerma 10 May 1610; the contributor reports work on 35/59/60 in his dossier that settles no value of I 242,29; which of these are the catalogue's unglossed identifiers is not mapped. I 242,66 is a further glossed parallel, not used (no transcription of it has reached the project). If they are read with this table they join this target (one key, one entry).
+(Update, 17 Dec 2026: I 242,35, 59 and 60 were transcribed and decrypted in issue #2529, see the section above; the catalogue entry still has the Hispana idBib mapping open.) This folder and its page covered one letter, I 242,29. The catalogue entry 1988 stayed open, narrowed, for the three other cipher-only leaves (Hispana idBib 58438217, 58438218, 58678720), of which no transcription has reached the project. Named by Dudout (issue #499, 13 Nov 2026) in the same table family: unglossed I 242,35 (MdM 424529, cipher copy of the King's letter to the Archduke of 19 Jun 1610), I 242,59 (425639) and I 242,60 (425637), both Lerma 10 May 1610; the contributor reports work on 35/59/60 in his dossier that settles no value of I 242,29; which of these are the catalogue's unglossed identifiers is not mapped. I 242,66 is a further glossed parallel, not used (no transcription of it has reached the project). If they are read with this table they join this target (one key, one entry).
 
 ## Escalation
 
@@ -51,6 +103,7 @@ This folder and its page cover one letter, I 242,29. The catalogue entry 1988 st
 - [x] print: Retortillo Atienza 2019 and the Correia thesis searched by the contributor; Brásio, Monumenta Missionária Africana V p. 587 opened by him (a different letter of 31 May 1610 on Pinda); a web search here found no printed reading. Devos 1950 is identified but no copy was seen by anyone (it treats Philip II's ciphers)
 - [x] key-rebuild: the contributor's table (the material of this folder)
 - [x] retry: the open codes run against Brice Dudout's alignment of the glossed I 243,18 on 14 Nov 2026: none occurs, no value changed; the unglossed I 242,35, 59 and 60 were not used: no transcription of them has reached the project (the contributor reports work on them in his dossier, not seen here, which settles no value of I 242,29); whether they are the three leaves left in catalogue 1988 is not mapped
+- [x] retry (17 Dec 2026): the three unglossed leaves I 242,35, 59 and 60 are now transcribed and decrypted (issue #2529); of the open codes of I 242,29 only 114 = bien and e = mu occur in them, and none is closed; the glossed I 242,33, the likely check of the I 242,35 reading, is still not compared
 
 ## Issue #499 comments of 13 Nov 2026 (checked 14 Nov 2026)
 
@@ -84,6 +137,7 @@ Three new comments after the project's reply of 13 Nov:
 
 ## Credits
 
+Damien Bauchau (issue #2529, 16 Dec 2026; transcriptions and readings made with Claude Opus 5.5, as he states) transcribed I 242,35, 59 and 60, extended the key to them and read them.
 Alberto Garvía García (issue #499; report with AI assistance, ChatGPT/Codex as he states) proposed the key and the reading. Brice Dudout (issue #499, 13 Nov 2026; AI agents) sent an independent transcription comparison of f. 53r and pointed to further letters of the family. The Biblioteca Histórica Municipal de Madrid (Ayuntamiento de Madrid) holds the originals; the images are on Memoria de Madrid.
 
 ## Files
@@ -100,6 +154,7 @@ Alberto Garvía García (issue #499; report with AI assistance, ChatGPT/Codex as
 | `contributor/tokenization_211.txt` | the contributor's 211-token analytical layer (issue #499, 13 Nov 2026) |
 | `contributor/controls.tsv` | his sibling control windows A01-D06 and E01-E04 (issue #499, 13 Nov 2026) |
 | `contributor/i243_18_dudout_alignment.txt` | Brice Dudout's token-by-gloss alignment of I 243,18 (issue #499, 14 Nov 2026) |
+| `contributor_bauchau_242_35_59_60/` | issue #2529 (17 Dec 2026): transcriptions, mechanical decryptions, readings and translations of I 242,35, 59 and 60, and `check_pairs.py`; the rows of `key.tsv` after the "Added 17 Dec 2026" comment come from it |
 | `SUPPORTING_EVIDENCE.md` | the contributor's own summary of the supporting material (PR #627, 14 Nov 2026): the related letters I 242,35, 59 and 60, Brice Dudout's alignment of I 243,18, the open groups, links. Checked here on 14 Nov 2026 against this file, `profile.json` and the page: it states no share and no class other than read in part, and changes no reading, key or count. Its list of open groups (U01, 101, 114, 241, e) is the contributor's and is not the whole list: `fo` = so, the signs 28~ and 58~, *otraas*, the clu/du sign of line 4 and `bo`/60 in line 5 are open too (Remaining gaps). The three PDFs it points to (issue #499) return 403 to this session and were not seen by the project; that he examined those letters is his statement. Catalogue 1988, which it gives as the number of this letter, now stands for the three other cipher-only leaves |
 
 

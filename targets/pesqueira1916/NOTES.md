@@ -14,7 +14,7 @@
 
 ## The key
 
-The four rows begin at signs 01, 27, 53 and 79 and count forward through A–Z, with wraparound, from the letters C E E D. Fitted to 5759 and held out on 5770 (78 signs, 0 of 199 shuffles). The fourth row (signs 79–99) occurs twice in training and not in the reserve, so its start (D) is weak; the two words that need it are counted as holes. 00 has no value.
+The four rows begin at signs 01, 27, 53 and 79 and count forward through A–Z, with wraparound, from the letters C E E D. Fitted to 5759 and held out on 5770 (78 signs, 0 of 199 shuffles). The fourth row (signs 79–99) occurs twice in training and not in the reserve, so its start (D) is weak; the two words that need it are counted as holes. A second reader (issue 2455, below) notes that under a start at D (79 = d) the signs 80 = e and 90 = o give two complete Spanish words, "dicho elemento" and "por tal motivo", and the second confirms what the first fixes, about a 1 in 26 chance of coincidence; these two words are the whole evidence for the row and no person looked at them, so the argument is recorded and does not count. 00 has no value.
 
 Method: key recovered from ciphertext-only. The [key](key.tsv) lists all 100 signs; [controls](CONTROLS.md) gives the held-out and planted tests.
 
@@ -50,6 +50,10 @@ The originals are in the Fondo Álvaro Obregón of the Fideicomiso Archivos Plut
 ## Transcription doubts
 
 - none: no sign of these transcriptions was left unresolved; uncertain letters of words are marked in the readings and counted as holes
+
+## Independent check (issue 2455, 14-15 Dec 2026)
+
+Brice Dudout, a maintainer, with Claude drafting, compared both telegrams in full with the images (UNM 505 p. 29, the handwritten copy of 5759, and UNM 507 p. 2, the typescript of 5770), images first: all other groups agree with `transcription.txt` (5770 line by line blind, 5759 whole); 25 and 75 are both a. Three holes are slips of the cipherer, not reading errors: `treimta` (5759: the sign is 11 = m, not 12) and `gonzalet` (5770: a plain 18, not a poorly read 48) were put on shape plates with control questions (all right) and stay holes; `existenca` (5770: the i is missing, nothing erased, only a stain) rests on one AI reader. The proposal to count `elemento` and `motivo` as probable (25 of 30 to 27 of 30, 90.0%) is **not applied**: probable words are not counted under the sure-word convention, and the evidence is the two words themselves (see "The key"). The count stays 25 of 30 (83.3%). The scans were not opened here.
 
 ## Prior-art search
 

@@ -1,0 +1,26 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+R5528	d1 ?3	d{?3}	d[e]	marked
+R5579	l1	l	l[a]	marked
+R5579	b1 r1 e1 s1 s1	bress	Bress[a].	marked
+R5579	A3 b1 o2 c1 h1 r1 s1 i1	abochrsi	aboch[a]rsi	marked
+R5488	p1 A1 g1 A2 n1 o2	pagano	Pag[n]ano,	marked
+R5581	p1 A1 r1 l1	parl	parl[ò]	marked
+R5581	A1 n1 d1 A1 r1 ?d i2	andar{?d}i	andar[m]i	marked
+R5581	q1 v1 e3 [..] i2	qve{[..]}i	que[l]i	marked
+R5581	?d r1 o1 v1 A2	{?d}rova	[p]rova.	marked
+R5581	[..] t1 e1 n1 t1 e1	{[..]}tente	[pa]tente,	marked
+R5581	[..] i2	{[..]}i	[ogn]i	marked
+R5581	[..] s1 s1 o1	{[..]}sso	[pa]sso	marked
+R5581	[..] t1 i2 o1	{[..]}tio	[da]tio	marked
+R5581	?d A1	{?d}a	l]a	marked
+R5581	m1 i2 l1 [..] n1 o2	mil{[..]}no	Mil[a]no	marked
+R5581	[..]	{[..]}	#	no-value
+R5581	g1 o3 [..]	go{[..]}	go[vernarmi].	marked
+R5581	m1 A1 n1 [..]	man{[..]}	man[care	marked
+R5581	s1 ?d r1 v1 i2 t1 v2 t1 e3	s{?d}rvitvte	s[e]rvitute	marked
+R5581	[..]	{[..]}	#	no-value
+R5581	i2 n1 t1 e1 n1 [..]	inten{[..]}	inten[derò	marked
+R5581	p1 e1	pe	pe[r]	marked
+R5581	[..] o2 m1 A1 n1 d1 o2	{[..]}omando	[ric]omando	marked
+R5581	[..]	{[..]}	#	no-value

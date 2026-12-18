@@ -373,6 +373,12 @@
    "technique": ["plaintext matching", "language-model scoring"],
    "what": "Readings written on the figures with the decipherments carrying the code words (R75_reading.md, R84_reading.md; translations R75_en.md, R84_en.md); the figures followed where the decipherer improved or glossed (R75 'a V.S.', 'che S.E. cominci ... quanto sia', 'di quella natione', 'contro gli infedeli'; R84 'Vega V.S.', 'gelosie'). Word check (b18_ceva_check.py): R75 392 words, 0.92 in the decode, 0.96 in f. 82r, two words carried in part ('d'augumentarla', 'ritrovar' from the interlinear); R84 275 words, 0.87 / 0.98, none uncarried. _check_reading.py on the bodies: R75 0.774 (24/31), R84 0.826 (19/23); before 0.00 and 0.00 (read2). Both set read, grade A.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "literature search",
+   "what": "Issue #1650: code 445 has two readings, tanto on R75 f. 82r (the clerk's word, checked on DECODE by Jason Alan Merchant, 13 Dec 2026) and così over 445 in the 1633 interlinear decipherments R5655 f. 324r, R5646 f. 269r, R5633 f. 189r (his report). Recorded in NOTES and key.tsv; not settled; the R75 reading keeps tanto.",
+   "result": "partial"
   }
  ],
  "outcome": {

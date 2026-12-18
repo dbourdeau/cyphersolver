@@ -134,6 +134,28 @@ the reason. Do not edit `research/leads.json` or `catalogue.json` in a pull requ
 
 Not on GitHub? Email <picture><source media="(prefers-color-scheme: dark)" srcset="docs/email-dark.png"><img src="docs/email.png" alt="email address (see image)" height="22"></picture> with the same details. The entry is made for you and credited the same way.
 
+## Before you open a pull request
+
+Every push to an open pull request sends the maintainers an email; a pull request updated a hundred times is a hundred
+emails, and a pull request that keeps changing cannot be reviewed (issue #2495, 15 Dec 2026).
+
+1. **Finish the work before you open the pull request.** Work on a branch in your fork and push to it as often as you
+   like: that notifies nobody. Open the pull request only when the work is as far along as you can take it. For a
+   reading, that is past the 95% read bar (README, Conventions), with every gap you could not close listed in
+   `## Remaining gaps` with its blocker. "Decoded, not read" is a fine state to submit when it is where you stopped,
+   not a step on the way.
+2. **Run the checks locally first** (`python docs/_check_reading.py <folder>`, `python docs/_check_profile.py
+   <folder>`), so CI is not the loop that drives your fixes.
+3. **Once it is open, push rarely.** Answer review comments in one batched push, not one push per fix. Do not open a
+   follow-up pull request to fix your own open one.
+4. **Do not merge `main` into your branch to keep it current.** Conflicts in generated files (`docs/*.html`,
+   `_dates.json`) are resolved by the maintainers at merge time. Merge `main` only when a maintainer asks.
+5. **Group related work.** Several documents from one target or series go in one pull request, not a series of
+   near-identical ones.
+
+A pull request that keeps receiving work-in-progress pushes may be closed with a note asking you to reopen it when it
+is finished. Nothing is lost, and the credit stays yours.
+
 ## Pull requests
 
 A pull request is welcome for any of the above. The layout is in [README.md](README.md) (Repository layout,
@@ -173,7 +195,15 @@ the repository ([`.github/CODEOWNERS`](.github/CODEOWNERS) and the ruleset on `m
 - **A reading merges only with its sources and a `reading_review` graded A or B**, recorded by the reviewer, not by the
   author of the reading. Anything doubtful stays open with a comment saying what is missing; either maintainer can ask
   the other for a second look before a merge.
-- **Nothing merges with a failing check.** "Check write-ups" and "Reading check" are required.
+- **Check both jobs on the current PR revision before merging.** GitHub Actions reports `gate` from Check write-ups
+  and `reading` from Reading check. Both workflows run on every pull request. A change outside the targets can pass
+  the reading job with zero affected targets. When a job is missing, resolve the conflict or authorize the fork
+  workflow as appropriate, then wait for both results.
+- The proposed main-branch ruleset change in issue #719 would require both job names from GitHub Actions. Until
+  maintainers approve and enable it, verify the two results during review.
+- In a reading review, identify who read the text, any model assistance, and the reviewer's relationship to the
+  original reading. Record an AI session acting for a maintainer as a model review. A reviewer's independence
+  requires a separate reader and an account of what material that reader saw.
 - Promotion of a lead to the catalogue stays a separate step after review, never part of a contributor's pull request.
 
 The site rebuild pushes with its deploy key, outside these rules; it changes generated files only. The owner's

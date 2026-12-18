@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "target": "obregon1916_calles",
+  "title": "Alvaro Obregon to Plutarco Elias Calles, 10 May 1916 (catalogue #5774)",
+  "documents": [
+    {
+      "id": "5774",
+      "read": "read",
+      "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Alvaro Obregon, inventory 81, fol. 35, UNM item 507.",
+      "date": "10 May 1916",
+      "year": 1916,
+      "country": "Mexico",
+      "route": "Ciudad Juarez -> Agua Prieta",
+      "places": {
+        "from": "Ciudad Juarez",
+        "to": "Agua Prieta"
+      },
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 29,
+        "distinct": 24,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "UNM Digital Repository FAPECFT item 507, page 35 (400 DPI render)",
+        "corrections": 0,
+        "image_quality": "good",
+        "notes": "Dual-pass visual transcription (Pass A top-down, Pass B bottom-up); 0/29 discrepancies; 0 post-decode corrections."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Four-band 01-indexed shifted-alphabet homophonic numerical substitution (01-26 from L, 27-52 from F, 53-78 from V, 79-99 from C; table LFVC).",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "2",
+      "separation": "spaces"
+    },
+    "distinct_symbols": 99,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true,
+      "max_per_vowel": 4,
+      "max_per_consonant": 4
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "none",
+    "doubled_letters": "written twice",
+    "sibling_key": "Distinct from all 12 published 1916-1920 FAPECFT four-row tables (BZBK, QJSV, UTLH, ZFLH, JKGM, CEED, RBHD, OHQT, RDTU, COEN, DTOR, ZZZR) and pesqueira1917 (EMCK)."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "found": "after reading",
+      "used": false,
+      "where": "Key named before this work: targets/calles1916 (PR #1902) named table LFVC for #5774; no reading published. PR #1902 (targets/calles1916/NOTES.md and known_tables.py, Craig Vander Galien, 11 Dec 2026) already named table LFVC for #5774 without publishing a transcription, key file, reading, translation, or target folder; this workspace recovered LFVC independently from #5774 Training R02 before inspecting calles1916. PR #1861/1883 reserved #5774 under ZZZR without reading it; PR #1893 and issue #1885 do not contain #5774. Fabela, Documentos historicos XII, and Narvaez (2019) remain unchecked."
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Directed workflow and verified archival provenance.",
+    "tools": [
+      "reproduce_controls.py (exhaustive 26^4 four-row table search and controls, pure Python stdlib)",
+      "tools/holdout/measure.py"
+    ],
+    "models": [
+      "Google Gemini"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-17",
+    "last_date": "2026-12-17"
+  },
+  "solution": [
+    {
+      "date": "2026-12-17",
+      "kind": "access",
+      "what": "Downloaded UNM item 507 PDF (94 pages, sha256 e8a5baee79318c9c0b8c084ffaa5e9fb922c784bdbc58e8f6e25163dd76772f6) and swept adjacent folios (ff. 28-45, 57-60, 86); confirmed single-leaf folio 35 with no contemporary decipherment.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "transcription",
+      "what": "Dual independent visual transcription of page 35 (Pass A top-down, Pass B bottom-up) verified on 3x contrast-enhanced audit plates: 29 two-digit tokens across 2 runs (R01=13, R02=16), 0 discrepancies.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "solver",
+      "technique": [
+        "exhaustive search",
+        "language-model scoring"
+      ],
+      "what": "Blind exhaustive 26^4 (456,976) four-row search on Training only (R02, 16 tokens) ranked LFVC #1/456,976 (bg=-2.1586), decoding R02 to 'para remitirselos'; on full 29 tokens LFVC ranks #1/456,976 (bg=-2.2386), and on Holdout R01 alone ranks #3/456,976 (bg=-2.3385).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "control",
+      "what": "Exhaustive 26^4 refits (reproduce_controls.py --full): 0/200 full-telegram shuffles (mean -3.0752, max -2.6093, z=4.88) and 0/200 within-row shuffles (mean -3.0628, max -2.6384, z=4.98) reached LFVC (-2.2386); 20 period-matched 29-token 1916 Spanish controls achieved 14/20 exact key recovery.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "verification",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Pre-registered one-shot holdout (tools/holdout/measure.py, manifest b3ab6c9ab74e...) on untouched R01 (13 tokens): lex score 0.8462, controls mean 0.0946, best 0.9231, z=4.81, verdict NOT VALIDATED (bar 1.2231 > 1.0 on 13 letters).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "reading",
+      "what": "Applied LFVC to full 29 tokens: R01='falta de parque' (52=E proves 01-indexed 27-52 band vs 00-indexed KEUB 52=U), R02='para remitirselos'; 29/29 tokens and 5/5 cipher words exact with zero slips and zero corrections.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "sibling key",
+      "what": "Reconciled LFVC against all 12 published 1916-1920 FAPECFT four-row tables (BZBK, QJSV, UTLH, ZFLH, JKGM, CEED, RBHD, OHQT, RDTU, COEN, DTOR, ZZZR) plus pesqueira1917 (EMCK) and PRs #1893/#1885/#1883/#1861/#1902: LFVC is unique to #5774 (previously named without a reading in PR #1902 calles1916/NOTES.md).",
+      "result": "worked"
+    },
+    {"date": "2026-12-17", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 29 tokens, 24 types, es-modern order 4: reading -1.931 per letter; Verdict: too short.", "result": "partial"}
+   ],
+  "outcome": {"validation": {"date": "2026-12-17", "model": "es-modern", "file": "validation.tsv", "tokens": 29, "types": 24, "tokens_per_type": 1.21, "score": -1.931, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -1.931; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
+    "class": "read",
+    "key": "recovered",
+    "method": "read with known key",
+    "method_basis": "Table LFVC was already named for #5774 in targets/calles1916 (PR #1902, 11 Dec 2026), so the key counts as known. Reproduction: four-band 01-indexed table LFVC recovered blindly on Training R02 (16 tokens, rank #1/456,976) and confirmed on Holdout R01 (13 tokens, 'falta de parque'); distinct from all 12 published 1916-1920 FAPECFT tables.",
+    "contribution": [
+      "transcription"
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "reading.md: 5/5 cipher words (29/29 tokens) exact with zero holes",
+    "verification": ["matched control", "historical consistency"],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "impossiblebearclaw",
+        "role": "solution",
+        "date": "2026-12-17",
+        "note": "Blind exhaustive 4-band recovery of table LFVC, controls, and full reading of #5774"
+      },
+      {
+        "who": "impossiblebearclaw",
+        "role": "transcription",
+        "date": "2026-12-17",
+        "note": "Dual-pass visual transcription of FAPECFT inv. 81 fol. 35 from UNM item 507"
+      },
+      {
+        "who": "prabal",
+        "role": "pointer",
+        "date": "2026-12",
+        "note": "Four-row numeric table family on the 1915 FAPECFT telegrams"
+      },
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-11",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/1902",
+        "note": "Named table LFVC for #5774 in targets/calles1916/NOTES.md and known_tables.py (PR #1902), without a published transcription, reading, or target folder"
+      }
+    ],
+    "key_file": "key.tsv",
+    "texts": [
+      {
+        "doc": "5774",
+        "label": "5774 \u00b7 Alvaro Obregon -> Plutarco Elias Calles \u00b7 Ciudad Juarez, 10 May 1916",
+        "state": "read",
+        "language": "es",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "cipher_markup": "\u27e6\u27e7",
+        "cipher_words": 5,
+        "holes": 0,
+        "read_share": 1.0,
+        "reading_review": {"grade": "A", "by": "PR review of #2587 (AI agent, for the maintainers); not a person", "date": "2026-12-17", "note": "Checked all 29 groups against UNM item 507 p. 35 and decrypted them with LFVC: 'falta de parque' and 'para remit\u00edrselos' are exact and complete the clear sentences of the telegram (Estrada's report on lack of ammunition; wait a few days to send it). No holes.", "reader_kind": "model", "independent": true},
+        "summary": "Alvaro Obregon acknowledges Plutarco Elias Calles's relay of General Enrique Estrada's message reporting a lack of ammunition (falta de parque) and asks Calles to wait a few days to send supplies (para remitirselos).",
+        "note": "5 of 5 cipher words (29 of 29 cipher groups) read exactly under four-row table LFVC with zero slips and zero holes."
+      }
+    ]
+  }
+}

@@ -630,8 +630,8 @@ def replace_block(text, start, end, content):
 
 
 def update_readme(rows):
-    """Replace the generated LJS 51 records in the results ledger (results.json), then rewrite the README tables
-    from it. rows: {outcome method: [README table rows]}; they go at the head of their method's section."""
+    """Replace the generated LJS 51 records in the results ledger (results.json), then rewrite the RESULTS.md tables
+    from it. rows: {outcome method: [Markdown table rows]}; they go at the head of their method's section."""
     sys.path.insert(0, str(ROOT / "docs"))
     import _results
     data = _results.load()
@@ -654,7 +654,7 @@ def update_readme(rows):
             raise ValueError(f"A generated row for {method} does not fit its table")
         section["rows"][:0] = records
     _results.save(data)
-    _results.sync_readme(data)
+    _results.sync_results(data)
 
 
 def main():

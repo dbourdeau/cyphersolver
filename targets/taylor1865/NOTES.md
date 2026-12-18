@@ -197,6 +197,13 @@ person). Result: negative in the two Gaddy works read in full on their Civil War
 None of these has an outside blocker, so this is not a stopping point: the folder stays "in progress" until the
 remaining passages are read (mechanical with the known key; vol. 10 probably COMPLETE VICTORY).
 
+### 17 December 2026, follow-up to the November list
+
+- 8–9 March. The earlier [phase trials](review_2026-12-17/README.md#march) isolate K and one of two adjacent Rs. The source of the extra signs and the local key restart in EACH ENGINE remain unknown. The final V of OEIV still gives CARR. See the [two Adams telegrams](review_2026-12-17/followup.md#the-two-adams-telegrams).
+- 17 March and 10 April. The March names have [archival support](review_2026-12-17/witnesses.md). The missing Q, the temporary shifts for SELMA and STORES and the jump after SENDING need a second copy to distinguish transcription loss from a keying error. The April 10 ending STORDS BLSO still needs two substitutions.
+- 11 April. The upper message needs an independent reading of the disputed signs and the end of group 6. The [lower key tests](review_2026-12-17/key_check.md) cannot settle the gutter M, T in HTTE or the mark under the blot. No item-level Louisiana scans were available for comparison.
+- Other January–March proposals remain separate pending review of ambiguous signs, some abbreviations and additions in pencil. See the [review index](review_2026-12-17/README.md) for the comparisons, including printed parallels and the January line break. The inventory is still provisional.
+
 ## Escalation
 
 - [x] siblings: the three volumes are the sibling set; four telegrams read, the rest listed above.
@@ -828,3 +835,61 @@ Files and evidence: `fr0046a_2026-12-06/README.md`.
   T in 12, 13, I in 7, 8) were recorded by no blind reader and are chosen to fit; group 6 as one letter rests on the same
   fit. The proposal is therefore filed here and not applied to `v11-0046a-maury_reading.md`, its `read_share` or the
   profile's reading entries. A blind sign sheet on those seven letters, or a person's look at the frame, would settle it.
+
+## 16 Dec 2026: independent decodes of nine telegrams (Vincent Johansson, OrjanLax345, issue #2535; recorded 17 Dec 2026)
+
+Issue #2535 ("9 unpublished telegrams + both Vigenere key switches") offers full-telegram decodes made with an AI coding assistant (Gemini), not blind to published keys. **Nothing in this folder changes**: every one of the nine telegrams is already here with files (vol. 196 fr. 0053, 0056 and its Levy telegram, 0064, 0065, 0071; vol. 11 fr. 0044, 0045, 0046 upper and lower), and both key changes are recorded: COMPLETE VICTORY to COME RETRIBUTION on 9 March (`KEY-CHANGE-1865-03-09.md`; the orders themselves are enciphered with the old key) and COME RETRIBUTION to RALLY TO THE FRONT for fr. 0046 lower on 11 April (Beling, 15 Nov, `blind_2026-11-15/`). So "not previously published or identified" does not hold for this repository. Method: an existing key newly matched; class unchanged (read with known key).
+
+- **Agreement with an earlier reading.** His fr. 0046 upper reading ("out a carload of private freight for Mr Goodman", the nine unread groups) is word for word the proposal of Peter Kovacs of 6 Dec 2026 (`fr0046a_2026-12-06/`), which is filed here and not applied (see above). Two readings that agree, neither blind to the other's published key and phase, and with seven letters (W, T, I) that no blind reader recorded: a useful second statement, not a settlement.
+- **Reproduced here** (17 Dec 2026, by the PR review of #2535 and again for one segment): the review decrypted each of his 14 cipher segments with his stated key and offset (key over cipher letters): 5 reproduce exactly, 7 differ by one or two letters (clerk slips, as he lists), 2 differ by phase. The 8 March "steamboats" segment (his stated offset 13) reads cleanly only at **key offset 12** and with COMPLETE VICTORY: `JKRGOYQZFMW NPWG QRNVIDT AVXZZVV MVVGT QMEEYKI HIEAWECTM YDGIW SAN EHZLKDIE VL` gives STEAMBOATS SHUN CAPTURE PREVENT THEIR CAPTURE MACHINERY MOVED OFF COLUMBUS GA (checked in this session). His offset labelling is therefore off by one for that segment. This is the open item "8 March STEAMBOATS 11/10-letter group" and the phase question above; his segmentation is a second statement of it, with no evidence of his own beyond the decode. The other phase difference is the 17 March "MONTGOMERY" final group (also open above).
+- **Caution on fr. 0053.** Our alignment records "AS" and "ENEMY" as pencil words over the cipher, not ink; his decode treats them as decoded. His "98.65 % ink match" is the agreement of his own transcription with his own decrypt, not a read measure.
+- **Credit and question.** Recorded as an independent check by a second AI-assisted reader; whether his transcriptions were made independently of ours is not stated (the reply asks). No change to `profile.json` counts or read shares.
+
+## 17 December 2026 follow-up to #388 and #2535
+
+[Research notes and checks](review_2026-12-17/README.md), [source list](review_2026-12-17/sources.md),
+[January and February comparisons](review_2026-12-17/winter.md) and [15 March Taylor to Lee](review_2026-12-17/lee.md).
+Bryan Payne (@bdpayne) directed the follow-up and authorized submission. OpenAI Codex (GPT-6) examined the public NARA images, compared the transcriptions and printed sources, and wrote the analysis and Python checks. The image measurements use Pillow and NumPy. These are aided comparisons with the existing keys. No independent human reading review is claimed. New proposals are separate from the adopted reading files and scores.
+
+**Correction to the preceding offset note.** On 8 March at phase 12 the ledger gives VTTEAMBOBTS,
+then SHUN CAPTURE and the expected continuation. The ledger explicitly lists an extra K and F for E.
+With those edits its phase 13 works for the entire segment. The complete trial is in audit.out.
+On 9 March read PH as ON at offset 24, supported by both prior blind readers and sheet C question 9.
+For 11 April the previous day's clear note on p. 85 supports the surname Fresenius on p. 88.
+
+### Transcription doubts in this review
+
+- 8 March, K and E/F in group 18. Separate K and R. Reader A2's E and excluding K give the unique exact STEAMBOATS repair. The following EACH ENGINE needs a local change of phase. The reason is unknown.
+- 9 March, R after ZFUFLR. Light on the image. Either R can be omitted with the same result. 17 March, AVP. The Q in A[Q]VP is supplied. No fourth sign is assured.
+- 10–11 April, see the review for the three one-place discrepancies in STORES ALSO, the seven disputed signs and M in the upper letter, and the T, Q and gutter M in the lower one.
+- 23 January and 1–4 February, see winter.md and the first-choice and proposed forms in winter.out and audit.out. The A between FIGHT and BATTLE is clear. The Brent route remains provisional.
+- 15 March, frame 0068. The image shows no lower-right tick on the F before E in NVFEBSA. The crossed copy splits NVF and EBSA across lines. The alternative NVEEBSA gives FUKLTEN. The F reading gives FULL TEN and preserves the count in both copies.
+
+### Further manuscript checks, 17 December 2026
+
+[Three telegrams](review_2026-12-17/further.md) with the known key COME RETRIBUTION. See the [selected signs](review_2026-12-17/further.txt), [letter comparisons](review_2026-12-17/further.out) and [frame index](review_2026-12-17/frames.tsv). These are conditional, aided readings. The counts compare cipher letters with re-encryption. They do not measure accepted words.
+
+- Vol. 196, 0023, p. 41, Bullock to Maury, 14 February. READY TO MOVE FROM NEW ORLEANS, 25/25.
+- Vol. 196, 0027, p. 49, Taylor to Brent, 17 February. The catalogue already corrects the older claim that the frame had no cipher. OR I/49/1 p. 1035 quotes through EASTWARD. The manuscript continues with 104 more cipher letters, 103 agreeing. The final B in MBBINVWAB gives SITUATIOX. The second occurrence at 303 reads SITUATION exactly. Total 347/354 including the pencil addition for FORCE. Seven differing positions, amended E/F decisions and the uncertain clear adjective are listed in further.md.
+- Vol. 11, 0003, p. 3, Surget to Forrest, 22 March. The opening reads CONFIRMS REPORT OF ENEMY'S where OR I/49/2 p. 1144 supplies “[reports] enemy”. All 78 letters agree with the key-assisted choices, including uncertain Z and U.
+- Vol. 196, 0065, p. 125, Bullock to Maury, 13 March. [Three related discrepancies](review_2026-12-17/march.out) at 49, 52 and 79 give CN NCRTH and CF. Retain T in each. Reading F under R in those places alone gives ON NORTH and OF. The same correspondence includes both genuine T under R and an accurate F in MOBILE.
+- Vol. 11, 0046, p. 88, 11 April upper. [Comparisons and limitations](review_2026-12-17/april.md). With all seven disputed positions free and the remaining slots constrained to prior choices, every top pair score omits 6.2 and gives OUT A CARLOAD OF PRIVATE FREIGHT FOR, then a two-letter group, then GOODMAN. MR is the only one of the nine ties consistent with the proposed three sets of repeated signs. The image comparison supports the W set, with weaker evidence for I and T. The less constrained test also admits poor alternatives. No blind confirmation. The ungraded [sheet generator](review_2026-12-17/sheet.py) includes the seven signs and the full group 6. The answer key belongs apart from the reader's HTML.
+
+The profile's accepted texts, reading measures and classification remain unchanged.
+
+See also [the 13 March personnel comparison](review_2026-12-17/README.md#march). On p. 123 the pencilled C above the ink A gives CLBO for BRIG. OR I/49/1 p. 987 confirms the title in a separate letter to W. L. Brandon. The other pencil marks are less secure.
+
+### Further checks on the keys and the disputed readings, 17 December 2026
+
+[Detailed comparisons, inputs and limitations](review_2026-12-17/followup.md). Known keys applied. All the new tests are aided. No change to adopted readings or status.
+
+- Lower 11 April. Beling's RALLY TO THE FRONT wins uniquely on all four uncorrected November streams among more than 244,000 keys generated per stream by pairs of groups. With the longest group withheld, the shared key positions of DEPENDS and TRAINS, and the recurrence of TRAINS, suffice under the stated vocabulary and repetition constraints. The earlier frozen test still misses. Keep T and Q and the doubtful gutter M.
+- Upper 11 April. Require every letter supplied outside the readers' union to recur outside it, without naming the letters or assigning their positions. In ten additional OR volumes two maxima at seven differences read OUT or OFF A CARLOAD OF PRIVATE FREIGHT FOR MR GOODMAN. The images favor OUT. See the competing readings and OCR limitations in the follow-up.
+- 17 March and 10 April. A temporary advance at the first I of COME RETRIBUTION gives SELMA from WXCNB and STORES from JXHIFM. MONTGOM[E]RY still has a vacant position. The three-place jump after SENDING is unexplained. The feet of the April signs support DIRECTION and PORTION. T09's two blind readers have JMMH where the integrated text has JMNH. The selected ST ORDS BLSO still needs two changes.
+- 18 January. One vacant position between CGEJXI and SHUCGR, then E/F and C/G comparisons, give 257/258 selected signs against the proposal. The G in FSEXGI gives DESIVE. Five words remain marked in the [working text](review_2026-12-17/january.txt).
+
+[Five selected line transcripts](review_2026-12-17/selected.txt) and [separate outputs](review_2026-12-17/selected.out) preserve the extra marks. On 9 March, 0056 upper, the detached stroke in YLV and flat foot in EEWIFZUUMQCA favor USE and TRANSPORTATION. With the faint R set aside the selected reading has 138/139 counted letters, with ROAD and the second CARS still marked. The earlier 124/135 was a different comparison.
+
+[Louisiana records to compare](review_2026-12-17/witnesses.md). Brent Collection RG 55, LSM 8932.1, item 387 gives the three place names and ordnance context for 17 March. Compare 239 and 393. For April check 267, 269–270 and 392, also Louisiana National Guard Museums 1955.002.004 record 26. Finding aids only.
+
+[11 April lower, unrestricted key comparison](review_2026-12-17/key_check.md). Removing the two-group condition changes the raw results. On summed group counts two keys score 56 against RALLYTOTHEFRONT's 55. On summed letters in exact groups the latter wins uniquely with 248/428. Transferring only the 12 definite November tick calls gives a unique RALLYTOTHEFRONT maximum on each stream by both measures. The original blind test and its failure stand.

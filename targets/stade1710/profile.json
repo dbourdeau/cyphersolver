@@ -167,6 +167,12 @@
    ],
    "what": "Rådet copy fol. 83r L01-L04 (47 groups) transcribed before opening the transcription by one AI agent, L05-L08 (47 of 49 groups) blind by a second; all agree. The clear word after 705 in L04 is oss, not och; decryption.txt corrected.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "verification",
+   "what": "Brice Dudout (issue #2510), strict recount of the 303 cipher words: 'allt' at L36 (group 337, allt? in key.tsv, as {allt}så at L08) was counted sure and is a hole: before 278/303 = 0.917, after 277/303 = 0.914 (26 holes). The clear after 1049 (L22) is 'kor', not 'för' (checked at review on Arcinsys aufn 0085), so 1049 = wil (still probable; key.tsv, decryption.txt, reading.md). His further proposal to count {wil}[kor] and {fort}[far] as sure (279/303 = 0.921) is not applied: both values come from table order and context. Not a measurement.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -208,9 +214,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.917,
+  "fraction_read": 0.914,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Cipher words only (16 Nov 2026), sure words only, counted by hand from reading.md: the words outside the square brackets (clear in the copy) are the cipher words, 303 in the two copies (134 for the envoys, 169 for the Rådet); 25 are holes (21 words with a probable {x} value or letter, 3 clerk's slips read from the sense (att, Konung, slores) and the word with the unread group 212), 278 read (91.7%). Before 0.998, 639 of 640 cipher groups, counted in groups.",
+  "fraction_read_source": "Cipher words only (16 Nov 2026), sure words only, counted by hand from reading.md: the words outside the square brackets (clear in the copy) are the cipher words, 303 in the two copies (134 for the envoys, 169 for the Rådet); 25 are holes (21 words with a probable {x} value or letter, 3 clerk's slips read from the sense (att, Konung, slores) and the word with the unread group 212), 278 read (91.7%). Strict recount of 16 Dec 2026 (issue #2510): 'allt' at L36 (group 337, allt? in key.tsv) is a hole as at L08: 26 holes, 277 read (91.4%). Before 0.998, 639 of 640 cipher groups, counted in groups.",
   "first_break": true,
   "verification": [
    "matched control",
@@ -306,8 +312,8 @@
      "date": "2026-10-27",
      "note": "Read both copies' group-by-group decryption against reading.md and translation.md: the number runs build Swedish sentences that join the clear text throughout. Weak passages: the Rådet copy's 'bo‹s-tag-are-i-212›t' (the one unread group, the clear before it poorly made out) and '‹slores› på ‹…› heelt års tid'; the (…) holes are in the fast clear hand, not in the cipher."
     },
-    "read_share": 0.917,
-    "note": "16 Nov 2026, cipher words only: 278 of 303 cipher words read (91.7%), 25 holes (probable {x} values, clerk's slips read from the sense, the unread group 212, 'slores'); the bracketed words (clear in the copy) are neither read nor unread. Before: 639 of 640 cipher groups, counted in groups (0.998). v10_relabel.py cannot reproduce this: square brackets mark the clear words here, which is not a declarable markup, so it measures the whole reading (0.823, 'not split'). Whole letter, clear included, not the measure: the same tool, 0.823."
+    "read_share": 0.914,
+    "note": "16 Dec 2026: 277 of 303 (91.4%), 26 holes, after 'allt' at L36 was marked as a hole (issue #2510). 16 Nov 2026, cipher words only: 278 of 303 cipher words read (91.7%), 25 holes (probable {x} values, clerk's slips read from the sense, the unread group 212, 'slores'); the bracketed words (clear in the copy) are neither read nor unread. Before: 639 of 640 cipher groups, counted in groups (0.998). v10_relabel.py cannot reproduce this: square brackets mark the clear words here, which is not a declarable markup, so it measures the whole reading (0.823, 'not split'). Whole letter, clear included, not the measure: the same tool, 0.823."
    }
   ],
   "key_file": "key.tsv",

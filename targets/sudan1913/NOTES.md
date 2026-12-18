@@ -1,6 +1,6 @@
 # Phipps to Slatin, 12 May 1913
 
-Status in progress. The entry records a recovered key based on the adjacent clear copy. The clerk’s text supplies words that the key alone cannot establish.
+Status: in progress. The entry records a recovered key based on the adjacent clear copy. The clerk’s text supplies words that the key alone cannot establish.
 
 The [Abbas Hilmi II papers](https://n2t.durham.ac.uk/ark:/32150/t1mh128nf091.html) preserve the enciphered telegram and a separate contemporary clear copy. The clerks supplied the plaintext. Daniel Bourdeau and an AI reader identified the pair in the [Durham survey](https://github.com/dbourdeau/cyphersolver/tree/main/research/sweep_2026-11-15_wave15_arabic2), lead 2900. Andrew Beling and AI agents recovered the reciprocal exchanges by comparing the two witnesses. Sol high is an AI model used for the independent image checks. The originals are held by Durham University Library and credited to the Mohamed Ali Foundation. The frame numbers below start at zero.
 

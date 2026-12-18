@@ -7,7 +7,11 @@ cipher words and holes of each telegram, which must match profile.json.
 
 6999 and 7077 (added December 2026) use the same table with every number one lower: the letter of a written pair p
 is the table's letter at p + 1 (mod 100). For them the replay also scans all 100 shifts (pairs with a table value) and,
-for 6999, tests the shifted table on the Polish pencil gloss of its own sheet."""
+for 6999, tests the shifted table on the Polish pencil gloss of its own sheet.
+
+6979 (added 13 Dec 2026, issue #2170) is the table with a constant 97 subtracted from every written pair (plain pair
+= written pair - 97 mod 100), which is shift 3 in the notation above. Its extra cell values (evidence/6979-cells.tsv) are
+not in the shared table and are not used by this script."""
 from pathlib import Path
 import csv
 import json
@@ -20,9 +24,9 @@ KEYS = json.loads((TARGET / 'frozen/key.json').read_text())
 KEY = KEYS['after_gloss']
 assert {**KEYS['sibling'], '64':'щ'} == KEY
 
-SHIFT = {6999: 1, 7077: 1}
+SHIFT = {6999: 1, 7077: 1, 6979: 3}  # 6979: constant 97 subtracted from every pair = shift 3 (13 Dec 2026, issue #2170)
 # pairs with a table value at the telegram's shift, and the best of the other 99 shifts
-SHIFT_SCAN = {6999: (205, 223, 129), 7077: (127, 132, 73)}
+SHIFT_SCAN = {6999: (205, 223, 129), 7077: (127, 132, 73), 6979: (162, 178, 91)}
 
 
 def value(pair, doc):
@@ -191,7 +195,7 @@ def main():
             source[source.index('162320')] = '62320'
             assert source == blind['all_body_tokens_after_natisk_blind'][23:]
             print('6980 independent copy: three disputed readings on the unglossed strips')
-    for doc in (6980,6991,6993,7000,7001,7078,6999,7077):
+    for doc in (6980,6991,6993,7000,7001,7078,6999,7077,6979):
         folder = TARGET/'telegrams'/str(doc)
         rows = ['run\tpaired_source\tliteral']
         streams = {}

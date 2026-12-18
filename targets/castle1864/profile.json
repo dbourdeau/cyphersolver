@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "target": "castle1864",
+  "title": "Davis E. Castle's journals, 1 November 1864 and 1865 (catalogue 766): three coded passages in Myer's published signal codes",
+  "documents": [
+    {
+      "id": "18641101",
+      "read": "read in part",
+      "shelfmark": "William L. Clements Library, University of Michigan, Davis E. Castle journals, 1864-1865 (M-1730), entry of 1 November 1864 (photograph PDF p223, also p224 at an angle)",
+      "date": "1 November 1864",
+      "year": 1864,
+      "country": "United States",
+      "route": "private journal, Army of the Potomac",
+      "language": "English",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "length": {"tokens": 11, "distinct": 10, "unit": "code groups", "measured": true, "file": "transcription.tsv"},
+      "transcription": {
+        "by": "llm from images",
+        "source": "Photographs supplied by the William L. Clements Library (380-page PDF, November 2026), not online",
+        "image_quality": "poor",
+        "notes": "Two independent AI transcriptions agree on all 11 fully visible stroke groups. Two more stroke lines are cut off at the top of p223 and seen only at an angle on p224; the readers disagree on them and they are not read."
+      },
+      "plaintext": {"location": ["none"], "source": "No decipherment found; the finding aid notes only that the page contains a coded passage."}
+    },
+    {
+      "id": "1865p366",
+      "read": "read",
+      "shelfmark": "William L. Clements Library, Davis E. Castle journals (M-1730), undated page of mid-1865 (photograph PDF p366)",
+      "date": "1865 (between 18 July and 1 August in photo order; header cut off)",
+      "year": 1865,
+      "country": "United States",
+      "route": "private journal",
+      "language": "English",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "length": {"tokens": 23, "distinct": 13, "unit": "code groups", "measured": true, "file": "transcription.tsv"},
+      "transcription": {
+        "by": "llm from images",
+        "source": "Photographs supplied by the William L. Clements Library (380-page PDF, November 2026), not online",
+        "image_quality": "fair",
+        "notes": "Two independent AI transcriptions agree on all 23 groups. One line above them is cut off by the photograph."
+      },
+      "plaintext": {"location": ["none"], "source": "No decipherment found."}
+    },
+    {
+      "id": "18650825p369",
+      "read": "read in part",
+      "shelfmark": "William L. Clements Library, Davis E. Castle journals (M-1730), page of 25 August 1865 per the finding aid (photograph PDF p369)",
+      "date": "25 August 1865",
+      "year": 1865,
+      "country": "United States",
+      "route": "private journal",
+      "language": "English",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "length": {"tokens": 5, "distinct": 4, "unit": "code groups", "measured": true, "file": "transcription.tsv"},
+      "transcription": {
+        "by": "llm from images",
+        "source": "Photographs supplied by the William L. Clements Library (380-page PDF, November 2026), not online",
+        "image_quality": "poor",
+        "notes": "Two independent AI transcriptions agree on the 5 visible groups; the line or lines above are cut off by the photograph."
+      },
+      "plaintext": {"location": ["none"], "source": "No decipherment found."}
+    }
+  ],
+  "system": {
+    "types": ["code"],
+    "summary": "Albert J. Myer's published flag-signal alphabets: in 1864 the two-element General Service Code drawn as slanting strokes (/ = 1, \\ = 2) with the four-element end marks; in 1865 the four-element alphabet written in figures, 5 / 555 marking end of word and of message.",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": 25,
+    "diacritics": {"used": false},
+    "homophones": {"used": false},
+    "nomenclator": {"present": false},
+    "nulls": {"present": false},
+    "key_order": "not applicable",
+    "word_division": "separator symbol",
+    "doubled_letters": "written twice",
+    "notes": "A public code, not a cipher with a secret key: Myer printed both alphabets. The stroke-to-figure assignment of 1864 is inferred (the only one that gives English, found by both readers independently)."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Catalogue 766 and the Clements finding aid note the coded passages with no decipherment; nothing found in our files or the repository."
+    },
+    "inputs": ["images", "published key"],
+    "attack": "published key",
+    "human_role": "Andrew Beling ordered the photographs from the Clements Library and directed the research. No person has checked the reading.",
+    "models": ["Claude Opus 5.5"],
+    "tools": ["replay.py", "test/test_strokes_reader1.py", "test/decode_reader2.py"],
+    "first_date": "2026-12-02",
+    "last_date": "2026-12-14"
+  },
+  "solution": [
+    {"kind": "transcription", "what": "Two AI readers transcribed the three passages blind from the library's photographs; they agree on all 39 fully visible groups.", "result": "worked"},
+    {"kind": "key from source", "technique": ["key matching"], "what": "Identified Myer's four-element alphabet for the 1865 figures (every group a letter, end marks 5/555) and the two-element General Service Code for the 1864 strokes.", "result": "worked"},
+    {"kind": "hypothesis", "technique": ["exhaustive search"], "what": "Tried every assignment of the three stroke shapes to figures in both codes, with four doubtful strokes switched (1,152 readings); only / = 1, \\ = 2 in the two-element code gives English.", "result": "worked"},
+    {"kind": "reading", "what": "Read '... malt liquors', 'Mattie promised to b[e] my wife' and '... bacco'; the lines above each are cut off by the photographs.", "result": "partial"}
+  ],
+  "outcome": {"validation": {"date": "2026-12-15", "verdict": "not applicable", "notes": "Not a key recovered from the ciphertext: the reading comes from a decipherment of the time or a published code, so the annealing comparison does not apply."}, 
+    "class": "read in part",
+    "key": "recovered",
+    "method": "read with known key",
+    "method_basis": "The codes are Myer's printed alphabets (1868 manual, pp. 68 and 107); every group of the 1865 figures is a letter in the four-element table, and the 1864 stroke assignment was found by exhaustive trial.",
+    "key_evidence": "Myer's printed tables give every value; two independent readings of the tables agree on all values used.",
+    "key_file": "key.tsv",
+    "contribution": ["transcription"],
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "replay.py: 8 of 11 counted words read; the two p224 lines count as one hole each (extent unknown) and b[e] as one hole; lines cut off by the photographs are not counted.",
+    "fraction_read": 0.727,
+    "verification": ["key confirms"],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "ajbeling",
+        "role": "solution",
+        "date": "2026-12-02",
+        "note": "Andrew Beling, with AI agents: identified Myer's two codes and the 1864 stroke form, and read the three passages.",
+        "source": "NOTES.md"
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-02",
+        "note": "Andrew Beling, with AI agents: two blind transcriptions from the photographs he ordered from the Clements Library.",
+        "source": "transcription.tsv"
+      },
+      {
+        "who": "myer",
+        "role": "key or decipherment used",
+        "note": "A Manual of Signals (1868), the two-element General Service Code (p. 68) and the four-element alphabet (p. 107).",
+        "published": true,
+        "source": "https://archive.org/details/manualofsignalsf00myerrich"
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "date": "2026-10-28",
+        "note": "Catalogue 766, from the Clements Library finding aid (October 2026 sweep)."
+      }
+    ],
+    "gaps": [
+      {"item": "1 November 1864, the two stroke lines and the place and date above MALT LIQUORS", "blocker": "needs-physical-access", "detail": "Cut off on p223 and seen only at a steep angle on p224; about 10-12 groups lost outright and the angled parts not agreed by the two readers. A flat photograph of the page top is needed."},
+      {"item": "1865 p366 and p369, the lines above the visible groups and the date headers", "blocker": "needs-physical-access", "detail": "Cut off by the photographs; a retake of the two page tops would complete both messages and date p366."},
+      {"item": "p259, pencil shifted alphabets", "blocker": "needs-physical-access", "detail": "Top cut off; possibly a cipher aid; no passage using them found."}
+    ],
+    "texts": [
+      {
+        "doc": "18641101",
+        "label": "1 November 1864, end of the coded entry",
+        "state": "decoded, not read",
+        "language": "en",
+        "transcription": "transcription.tsv",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "summary": "The end of a coded entry: '... malt liquors.' The rest of the entry is cut off by the photograph.",
+        "note": "Two lines seen only at an angle count as one hole each, extent unknown.",
+        "cipher_words": 4,
+        "holes": 2,
+        "read_share": 0.5
+      },
+      {
+        "doc": "1865p366",
+        "label": "1865, p366",
+        "state": "read",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2268 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-15",
+          "note": "'mattie promised to b[e] my wife': coherent, one letter supplied (b = before in Myer's abbreviation does not fit, so be); key output reproduced by replay.py; the photograph itself was not seen by the reviewer."
+        },
+        "language": "en",
+        "transcription": "transcription.tsv",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "summary": "'Mattie promised to be my wife.'",
+        "note": "Short-text floor: 6 cipher words, 1 hole (b[e]). A line above, cut off by the photograph, is not counted.",
+        "cipher_words": 6,
+        "holes": 1,
+        "floor_used": true,
+        "read_share": 0.833
+      },
+      {
+        "doc": "18650825p369",
+        "label": "25 August 1865, p369",
+        "state": "decoded, not read",
+        "language": "en",
+        "transcription": "transcription.tsv",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "summary": "The end of a coded entry: '... bacco', probably tobacco.",
+        "note": "Only the last line is in the photograph; the start of the word and of the message is cut off.",
+        "cipher_words": 1,
+        "holes": 0,
+        "read_share": 1.0
+      }
+    ]
+  }
+}

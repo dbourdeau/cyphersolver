@@ -45,6 +45,10 @@ What was tried for the identification, 11 December 2026:
 - [x] key-rebuild: the two blank cells that occur in these notices (12 and 15) are filled here from what reads and checked on two other notices of the table; the other blank cells (10, 11, 17, 21, 23, 26) do not occur in 5622 or 5633.
 - [x] retry: every group of both notices was read again with the extended key; all ten give words, and the three marked words of 5622 differ from French spelling only by the writer's letters (*jiudi*, *deu*, *heur*). The open question in 5633 is which places the letters name, not what the letters are.
 
+## Independent check (issue 2455, 15 Dec 2026)
+
+Brice Dudout, a maintainer, with Claude drafting, made a blind transcription of both notices from the images: identical to ours. The one worn sign (the 7 of 12.7.14.8, 5622) was put on a human shape plate and confirmed as 7. Its remarks, which change no count: the values 12 = h and 15 = j were added by this target and rest on 5622 itself and on neighbouring notices, a thin basis; "plesier", "pari" and "ofemon" are spellings printed in the notice, the image excluding a transcription error, not key errors. The count stays 7/10. The facsimiles were not opened here.
+
 ## Sources and verification
 
 Source gallica.bnf.fr / Bibliothèque nationale de France. Didier Müller cropped and indexed the facsimiles and published table 777. [Source index](https://www.apprendre-en-ligne.net/crypto/Figaro/index.php) · [Published tables](https://www.apprendre-en-ligne.net/crypto/Figaro/codes.php) · [Prior-art checks](PRIOR_ART.md) · [Crop hashes](SHA256SUMS.txt)

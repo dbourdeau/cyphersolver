@@ -194,6 +194,15 @@ apart at that size, and so can the sign with a hanging loop (y).
 Open after this: about one word in five still rests on an emendation. The 99.1% above is the share of cipher words given
 a reading, not the share the key produces.
 
+## Second look at f. 152r, line 6 (issue 2372, 15 Dec 2026)
+
+Craig Vander Galien (issue #2372, 14 Dec 2026; Gemini and OpenAI Codex as tools under his direction, all model work internal; he reports reviewing the check) compared the opening six lines of f. 152r with `transcription/152r.txt`, `SIGNS.md` and `key.txt` (Gallica view 153). He proposes no key value and one transcription change:
+
+- **L06, last sign** (about 3790, 680 on the 4234-wide overview): between the two slashes after y he sees a stem crossed by two distinct horizontal strokes, like the opening D of L07 and the D of `Dio:is` on L06, and unlike the single stroke of the isolated `+` on L02. He would transcribe the end of L06 as `Wx xr y D`, where the file has `Wx xr y +`. D gives i first and a as declared second value, so the ending *[il] en y a* is kept; the separate emendation of *le* to *[il]* is still needed. His first pass had marked a double cross but also counted a following stroke, which he now takes for the divider.
+- Our look (15 Dec 2026, an AI agent for the maintainers, one reader, crops of the end of L06 and the opening of L07 from the Gallica IIIF image, which is 8,468 px wide, so his overview coordinates are doubled) : the sign after y is a cross between two slashes, but at the resolution the service returned for the crop we could not tell one bar from two. Not decided.
+
+Not applied: `transcription/152r.txt`, the replay and the counts are unchanged. If a second reader sees two bars, the sign becomes D (i / a) and the word keeps its present reading.
+
 ## Remaining gaps
 
 - 16 scattered words (of 1,715), each tried against the image and the key, context not decisive: 152r.16 (x), 152r.26 (mx on), 152v.06 (Q+), 152v.26 (3xzo fxz), 153r.31 (Wzoxedn), 154v.03 (WxmJn), 154v.24 (C+ DzoSx3), 155r.29 (x+ S), 155v.16 (mixppxrQxppxm), 155v.17 (3xrnnQxS), 155v.22 (S) - blocker: no-key-material; each is once, and the signs are read but the word does not resolve

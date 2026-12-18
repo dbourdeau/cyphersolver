@@ -2,9 +2,9 @@
 
 Contributed by WAINUT (lccompany). Work of 12 Nov 2026 by AI language-model agents, from the archive's images.
 
-Status: in progress. Not written up: the core of the report (run 120.5 and the block of image 121) was only transcribed in fragments and
-several gaps are not-attempted (see Remaining gaps); the key (Porta table, keyword constantinopolitanus) works, so these are workable.
-Next step (24 Nov 2026 write-up pass, no page): transcribe run 120.5 and the 121 block in two passes from the arcinsys image at 2-3x, using the key letter the second hand wrote over each sign, then read them.
+Status: in progress. Not written up. Run 120.5 and the block of image 121 are now transcribed in full (569 letters, two
+passes) and read in part (17 Dec 2026, see "Run 120.5 and image 121"); several gaps remain (see Remaining gaps).
+Next step: a third reading, by a human if possible, of the stretches that do not decrypt (listed under Remaining gaps).
 
 ## Documents
 
@@ -82,7 +82,7 @@ unmarked departure; it passes.
 |---|---|---|---|---|---|---|
 | 119, letter of 1 June 1792 | 12 | 28 | 19 | 6 | 3 | not prose |
 | 120 right, upper runs of the report | 4 | 37 | 29 | 7 | 1 | read in part |
-| 120.5 and 121, rest of the report | 4 fragments | about 15 | | | | decoded, not read |
+| 120.5 and 121, rest of the report | 9 | 88 | 53 | 25 | 10 | read in part |
 
 Most marked changes are one letter, and most of them are in the same few letter pairs: q, g and y (which differ only
 in the tail in this hand), and y read where n is wanted. They are probably our transcription errors rather than the
@@ -110,10 +110,8 @@ Dan's reading checker (docs/_check_reading.py --file, run from a worktree of ori
 The German sentences contain our working transcription of the clear text, which was not read word by word; the score
 measures that frame as much as the cipher.
 
-Run 120.5 and the block of 121 (decoded, not read): in the four transcribed line fragments, the words of the fragment
-reading (reading_121.md, changed letters included) cover 7 of 35 letters (120.5 line 1, "er nicht"), 20 of 25 (120.5
-line 4), 12 of 17 (121 line 1) and 13 of 21 (121 line 2), 52 of 98 in all. The rest of these lines is not
-transcribed.
+Run 120.5 and the block of 121 (read in part, 17 Dec 2026): see the section of that name below. The November figures
+for the four fragments (52 of 98 letters) are kept in transcription_121_pass1.txt.
 
 ## Review
 
@@ -156,15 +154,68 @@ decryption_119.txt and decryption_120.txt; the three places were looked at on th
 The corrections move the held-out figures, which the contribution had left as they were: scripts/heldout.py now gives
 333/348 = 0.957 (working key) and 305/346 = 0.882 (frozen key as frozen), controls unchanged (heldout_result.txt updated).
 
+## Transcription doubts
+
+For run 120.5 and the 121 block (17 Dec 2026). Earlier doubts on images 119 and 120 (upper) are in Review and Second
+reading of image 119 above. Positions are counted in cipher letters from the start of each run (transcription_121.txt).
+
+- 120.5/l4 16, 121.1b 51, 121.4 21 - read: l, g, t; checked: image (deskewed, 3x), decode; the first pass had k, d, l.
+- 120.5/l2 11 and 40, 121.1a 20 and 41, 121.1b 20, 34 and 95, 121.4 4 and 11 - read: f, k, f, y, q, v, long s (= s), q, g; checked: image, decode, human reader on blind sheets JH/JH2 (see Human check); the first pass had s, x, t, r, g, x, f, g, q.
+- 120.5/l4 1, 121.4 60, 121.4 72 - read: g, i, k (as transcribed); checked: image, human reader on blind sheets; the German would need q, long s, x, so these stay marked changes.
+- 121.3 (whole run) - read: as in transcription_121.txt; checked: image sign by sign under the key letters, decode; the first pass gave German for 10 letters, this reading for 68 of 87.
+- 121.1a 0 (d, German wants k for "Kuppel"), 120.5/l1 15, 23, 27, 120.5/l2 17, 20, 21, 31, 35, 121.1a 25, 60, 70, 87, 121.1b 41, 42, 44, 52, 58, 59, 121.2 0, 13, 121.3 30, 121.4 1, 34, 39, 74, 79, 90-92 - read: as transcribed; checked: image; the sign shows another letter than the German needs (or is blotted: 120.5/l2 31), so each stays a marked change in the reading.
+- Holes: each [...] in reading_121.md is an unread stretch whose size in words is not known (extent unknown):
+  120.5 line 2 start (7 letters) and line 3 (46 letters) and line 4 start; 121.1a letters 14-18; 121.1b letters 0-12
+  and 60-85; 121.3 letters 23-25 ("k[önnte]") and 54-71; 121.4 letters 93-112. Ten hole marks in all.
+- Independent transcription: Duet (a separate AI agent, 17 Dec 2026) transcribed parts of 121.1 and 121.3 from the images before seeing this folder; where they overlap it agrees with this reading on 121.3 (emtitru, nuxrr...). A blind pass of the stretches that do not read was asked of the Gemini agent and is not yet in.
+
+## Human check (17 Dec 2026, blind sheets JH and JH2)
+
+Claude looked at every marked letter of run 120.5 and the 121 block on the deskewed scans (46 letters in 35 words). Three
+showed the wanted letter plainly and were corrected (120.5/l4 16 k>l, 121.1b 51 d>g, 121.4 21 l>t). Twelve were
+look-alike pairs (g/q, f/long s/t, x/k, r/y, x/v, i/long s). These went to a human reader, William L. L. Williams V, on
+two blind sheets: each crop showed the sign and the key letter joined to it, with the two letter choices and "can't
+tell"; the sheet did not say which letter the German needs. The answer key (keys_JH.json, sha256 4ab6b7fd...c4b5) was
+written before the sheet. JH2 redid three crops that were badly placed and added reference examples of a sure g and a
+sure q from the same page.
+
+Result: of 12 items, the reader chose the letter the German needs at 9 (120.5/l2 11 s>f and 40 x>k; 121.1a 20 t>f and
+41 r>y; 121.1b 20 g>q, 34 x>v and 95 f>long s; 121.4 4 g>q and 11 q>g) and the transcribed letter at 3 (120.5/l4 1 g;
+121.4 60 i; 121.4 72 k), which stay marked changes. The nine are corrected in transcription_121.txt (listed in its
+header). The rest of the 46 show another letter clearly and stay marked as the writer's slips.
+
+## Run 120.5 and image 121 (17 Dec 2026, William L. L. Williams V with Google Gemini and Anthropic Claude)
+
+Added to lccompany's target with his key unchanged (key.tsv, Porta table, keyword constantinopolitanus); no earlier file
+was changed except as listed. Images: arcinsys 120 (3500 x 2618) and 121 (3500 x 2655), plain GET as in Documents.
+
+- Pass A (14 Dec 2026, Gemini and Claude): all 569 cipher letters of run 120.5 (four lines) and the 121 block (121.1a,
+  121.1b, 121.2, 121.3, 121.4), each line's key offset taken from the second hand's key letters.
+- Pass B (17 Dec 2026, Claude): the scan deskewed (1.8 degrees on 121, 1.2 on 120) and enlarged 2-3x; 121.3 read sign by
+  sign under its key letters, and the doubtful places of 121.1a looked at. Changes against pass A are listed in the header
+  of transcription_121.txt. Pass A gave German in 121.3 for its first 10 letters only; pass B gives 68 of 87.
+- Key: the key restarts at c with each run and runs on across the clear figures 12000 and 10000, as the second hand's
+  key letters show; after "12000" the second hand marks a restart with a star, which falls where the continuous count
+  also gives c. A struck key letter on 120 (line 4) and one on 121 (line 8) take no cipher letter.
+- decryption_121.txt is the output of scripts/replay_121.py (new); reading_121.md and translation_121.md are rewritten;
+  transcription_121_pass1.txt (November) is kept.
+- Counts: 88 cipher words, 53 verbatim, 25 marked changes, 10 holes. Most changes are in the pairs already seen in 119
+  and 120 (g/q/y, f/s, y for n, z for r); 120.5 line 2 alone has six.
+- Meaning: the report goes on from 120 (the fair, a cash fund of 7,000 guilders) with more sums: 12,000 again, 1,000 with
+  Dietrich, about 10,000 within ten days "to have the Amsterdam Bedeckung" now that the fair is over. Bedeckung is taken
+  as financial cover; that rests on a few words and is offered as a reading, not a finding.
+- Independent check of the key: Claude Duet (a separate agent) found the same table and keyword on 17 Dec 2026 from the
+  images alone, before it saw this folder.
+
 ## Remaining gaps
 
 One line per open piece, with its blocker type.
 
-- Run 120.5 and the block of 121, the core of the report - blocker: not-attempted; run 120.5 (about 4 lines) and the
-  block on 121 (about 10 lines) are overwritten by the second hand's key letters and strokes. Only four line fragments
-  were transcribed, in one pass. The key works on all four, and the second hand's key letters give the key offset of
-  each line, so these lines can be read with a careful transcription. Figures of 12,000, 10,000 and 1,000 stand among
-  them.
+- Run 120.5 and the block of 121: the stretches that do not read - blocker: illegible; overwritten by the key letters and strokes; transcribed in two passes,
+  but the decryption does not read in 120.5 line 3 (46 letters), the first 13 and letters 60-85 of 121.1b, letters 56-71
+  of 121.3, the last 20 of 121.4 and letters 14-18 of 121.1a. All 46 marked letters were looked at on the image (see Human
+  check); the 25 marked changes that remain are signs that show another letter, or are blotted. Images 122-126 (where the Duet
+  pass of 17 Dec numbered its viewer images one higher) were not re-opened for further cipher.
 - Holes in 119L.2 (6 letters), the middle of 119.7 (6), the end of 119.13 (3) and 120.2 (9) - blocker: not-attempted;
   the decryption does not read there, and these letters have not been re-checked on the image.
 - 120.1, line 2, fourth letter - blocker: needs-physical-access; s (ours) or the looped d-shape (the reviewer's first
@@ -180,8 +231,8 @@ One line per open piece, with its blocker type.
   opened.
 - The date of the report (120 right - 121) - blocker: not-attempted; "B R 12/5" may be a filing mark or a date.
 
-img120_bericht_upper and img120_121_bericht_block are one report, split here by state. They could be one document
-marked "read in part" with the 121 block as a remaining gap.
+img120_bericht_upper and img120_121_bericht_block are one report, split by state in November; both are now "read in
+part" and could be merged into one document.
 
 ## Escalation
 
