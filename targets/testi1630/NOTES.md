@@ -128,6 +128,10 @@ recognised Italian as it went.
 After zoom most of the 36 were the reader's own errors, unreadable signs or weak pairs. About 4 places were solver errors.
 A second run of the key over all transcriptions gave 0 differences in 4858 positions, which shows consistency only.
 
+### Third check of c. 11r ll. 4-11 (issue 2426, 15 Dec 2026)
+
+minimumnz, with Gemini 4 Neon (Medium) as an AI tool, made a blind transcription and decode of c. 11r ll. 4-11 (287 signs by the issue's count) from the stitched Estense tiles. The eight decoded line strings are identical to `decryption_cc11r_1630-02-15.txt` (compared line for line at the review of the issue), and the sign counts per line (23, 37, 39, 40, 38, 40, 41, 29) match `transcription_cc11r_1630-02-15.txt` when the "/" in l. 9 is counted (286 signs without it). The four ink points it lists (the zigzag N = o in "qualco", the open sign 23 in "proaessi" read like A, the single continuous c-hook of "datene", the two N = o in "o scemarlo") agree with the notes above and the hand note in `key.tsv`. Nothing is corrected: c. 11r keeps its grade A and the reading is unchanged. This is a second sign-level check of one letter only, by an AI; no person checked the scans, and the scan was not opened here.
+
 ## Sign-first retranscription
 
 The first files for cc. 9, 11, 16 and 20 were re-encoded from a reading made with the key known. They carried whole-word

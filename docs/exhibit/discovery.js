@@ -67,7 +67,7 @@ export async function home(){
     all('tbody tr',board).slice(0,3).forEach((tr,i)=>{
       const a=$('.who a',tr)
       if(!a)return
-      podium.insertAdjacentHTML('beforeend',`<a href="${esc(a.href)}"><small class="x-cap">Rank 0${i+1}</small>${esc(a.textContent)}<b>${esc(tr.cells[2].textContent)} targets</b></a>`)
+      podium.insertAdjacentHTML('beforeend',`<a href="${esc(a.href)}"><small class="x-cap">Rank 0${i+1}</small>${esc(a.textContent)}<b>${esc(tr.cells[2].textContent)} points</b></a>`)
     })
     board.parentNode.before(podium)
   }

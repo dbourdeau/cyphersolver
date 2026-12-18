@@ -50,6 +50,13 @@ Doubtful letters were re-read on the scans by Brice Dudout in blind panels befor
 
 Jason Yao (`yao`, GitHub y22t19053) re-read rows of this target on the JACAR scans and listed them in issue #2185 (14 Dec 2026), with the old and new value of each; the full list for this target is `proposed_rereads_issue2185.tsv`. Every old value (code or letters, character, status `douteux`) matched this folder's files before the change. 71 rows are proposed, 64 with a changed code and 7 status-only. 58 changed codes are applied in `transcription.txt` and `decryption.txt` and kept `douteux`; the 6 rows that change three or four digits (N34 #41 2812 -> 6208, #48 2746 -> 2974, #49 1526 -> 2948, #166 2599 -> 1353, #181 2585 -> 0603; V4F #20 6397 -> 6703) are not applied until a crop is given for each; the 7 status-only rows change nothing. The sure count does not move (684 of 765, 89.4%, 11 of 20 telegrams under the floor). For the V4I group 5-8 (1565 2502 1824 7134 = 巨星忽隕, fitting the 2 Nov 1916 date) the contributor's crop is in the issue; the maintainers' review could not confirm single digits on it. For five N20 rows (#3 悉, #9 寄, #28 付, #30 登, #41 向) the crop shows the clerk's own ink glosses beside the codes, which the review saw and which is independent of the decoding; they are still held as `douteux` until a second reader looks. For the other rows the issue gives a JACAR coordinate and no other basis. If a second reader confirmed all 65 non-excluded rows the count would be 749 of 765, and every telegram would be at 95% or more except those holding one of the six open rows (N34); the target would then be read, with a person's review of the readings still owed. The issue also corrects its first message: V4I is the condolence telegram for Huang Xing (died 31 October 1916), not for Song Jiaoren.
 
+## Second reading of the doubtful letters (issue #2532, 16 Dec 2026)
+
+Brice Dudout answered a blind shape sheet on 16 Dec 2026 (issue #2532): 23 doubtful letters and 8 controls, all 8 controls correct; he is not independent (he knows the reading); one question (thirtieth1915 0255 #5) set aside for a badly framed crop. Fewer than 8 target letters per folder, so no `sign_check` record.
+
+- N20 #3 悉, #9 寄, #28 付, #30 登, #41 向: the Japanese-side form (JACAR B03050089400, PDF pp. 4-5) carries the 1916 decipherer's ink gloss beside each code, the same character the code gives (the review of issue #2185 saw the glosses on the contributor's crop; the gloss of #3 is the least legible). An independent period source, Jason Yao's re-reads and this second reading agree: `confirmé:glose`. N20 49 of 49. The JACAR images were not reached by script on 17 Dec 2026.
+- **689 of 765 codes sure (0.901)**, from 684. The contributor's total in the issue (615/683) is on another base than this folder's 765 codes; the gain of 5 is what is applied. N15 (glosses too smudged), N31, N34, V4A: unchanged.
+
 ## Remaining gaps
 - 65 proposed re-reads and 7 status-only upgrades (issue #2185) held as douteux until a second reader has checked the scans; 6 rows with three or four digit changes (N34 #41, #48, #49, #166, #181; V4F #20) need a crop each and are not applied - blocker: workable
 
@@ -72,7 +79,7 @@ status column of `decryption.txt`: `ok` and `confirmé:…` are sure; `douteux` 
 | N10 | 15 | 15 | 1.000 | — | read |
 | N31 | 34 | 28 | 0.824 | 6 douteux | read in part |
 | N15 | 9 | 6 | 0.667 | 3 douteux | read in part |
-| N20 | 49 | 44 | 0.898 | 5 douteux | read in part |
+| N20 | 49 | 49 | 1.000 | — | read (16 Dec 2026; 44 before) |
 | N22 | 12 | 12 | 1.000 | — | read |
 | N29 | 54 | 53 | 0.981 | 1 douteux | read |
 | N34 | 181 | 165 | 0.912 | 16 douteux | read in part |
@@ -85,7 +92,7 @@ status column of `decryption.txt`: `ok` and `confirmé:…` are sure; `douteux` 
 | V4I | 22 | 18 | 0.818 | 4 douteux | read in part |
 | V4K | 17 | 16 | 0.941 | 1 douteux | read (floor) |
 
-**684 of 765 codes sure (89.4%)**; 11 of 20 telegrams under the bar, so the target goes **read -> read
+**689 of 765 codes sure (90.1%) after N20 was confirmed on 16 Dec 2026, below; 684 of 765 (89.4%) on 18 Nov**; 10 of 20 telegrams under the bar (11 on 18 Nov), so the target goes **read -> read
 in part**. Before, the doubtful codes were counted as read. Many telegrams are short: one doubtful code puts a
 telegram of under 20 codes below 95%. The codes marked `douteux` are counted as they stand; none was re-read on the
 scans for this count. Counted by a script on
@@ -100,7 +107,7 @@ README rule of 19 Nov 2026 (owner's decision): a document of fewer than 40 ciphe
 - n04: 88 codes, 7 holes -> stays read in part (40 or more)
 - n31: 34 codes, 6 holes -> stays read in part (more than 2 holes)
 - n15: 9 codes, 3 holes -> stays read in part (more than 2 holes)
-- n20: 49 codes, 5 holes -> stays read in part (40 or more)
+- n20: 49 codes, 5 holes -> stays read in part (40 or more); 0 holes after 16 Dec 2026, read
 - n34: 181 codes, 16 holes -> stays read in part (40 or more)
 - v4a: 84 codes, 12 holes -> stays read in part (40 or more)
 - v4c: 70 codes, 19 holes -> stays read in part (40 or more)

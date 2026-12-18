@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "luzhengxiang1907",
- "title": "Lu Zhengxiang (The Hague) to the Qing Foreign Ministry, 1907-1910: telegrams 8567-8574 in the Hong code book (晚清國際會議檔案 vols 2-3); 8572 read, the others decoded, not read",
+ "title": "Lu Zhengxiang (The Hague) to the Qing Foreign Ministry, 1907-1910: telegrams 8567-8574 in the Hong code book (晚清國際會議檔案 vols 2-3); 8572 read, 8569 and 8574 read in part with six parallel clear texts (issue #2596), five decoded, not read",
  "documents": [
   {
    "id": "item274-8572",
@@ -108,7 +108,7 @@
   },
   {
    "id": "cat8569",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "First Historical Archives of China, papers of the Hague Peace Conference; facsimile in 晚清國際會議檔案 (Guangling shushe, 2008), vol. 2, item 96, PDF pages 27-28 of vol. 2 part 04; Wikimedia Commons PDF",
    "date": "1907",
    "year": 1907,
@@ -125,7 +125,7 @@
     "location": [
      "separate folio"
     ],
-    "source": "Docket (item 96 of vol. 2, received 光緒三十三年四月十二日), cursive, our reading: 和会需員，請向法部員外郎施紹常參贊…. Aligned with the decode after decoding; not counted.",
+    "source": "Docket (item 96 of vol. 2, received 光緒三十三年四月十二日), cursive, our reading: 和会需員，請向法部員外郎施紹常參贊…. Aligned with the decode after decoding; not counted. Since 17 Dec 2026 the decode builds the same request with the key of issue #2596 (parallel clear texts); the docket fixes no value.",
     "partial": true
    },
    "length": {
@@ -197,7 +197,7 @@
     "partial": true
    },
    "length": {
-    "tokens": 79,
+    "tokens": 80,
     "unit": "code groups",
     "measured": true,
     "file": "transcription-8571.txt"
@@ -246,7 +246,7 @@
   },
   {
    "id": "cat8574",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "First Historical Archives of China, papers of the Hague Peace Conference; facsimile in 晚清國際會議檔案 (Guangling shushe, 2008), vol. 3, item 278, PDF pages 10-11 of vol. 3 part 15 (docket 爲補送會約事, 宣統二年正月二十六日); Wikimedia Commons PDF",
    "date": "1910",
    "year": 1910,
@@ -263,7 +263,7 @@
     "location": [
      "separate folio"
     ],
-    "source": "The receiving docket printed before the form gives the subject only, not the text.",
+    "source": "The receiving docket printed before the form gives the subject only, not the text. The decode of 17 Dec 2026 begins [補][送]會約 (proposed values, not counted).",
     "partial": true
    },
    "length": {
@@ -314,20 +314,20 @@
    "used": false
   },
   "inputs": [
-   "images",
    "cleartext context",
+   "images",
    "known plaintext"
   ],
   "attack": "known plaintext",
   "tools": [
    "decode.py"
   ],
-  "human_role": "Brice Dudout set the work; Claude Opus 5.5 agents transcribed, tested the book, read and reviewed. No person has checked the figures or the reading yet. The book was rebuilt by Daniel Bourdeau (t331) and Andrew Beling (hong7150).",
+  "human_role": "Brice Dudout set the work; Claude Opus 5.5 agents transcribed, tested the book, read and reviewed. No person has checked the reading; Brice Dudout settled 32 figures on two shape sheets (LZ1, LZ2) and Luxia proposed nine figure readings. The book was rebuilt by Daniel Bourdeau (t331) and Andrew Beling (hong7150). Luxia (GitHub eighthball888) found six parallel clear/numeric pairs in the same edition, a skipped group in 8571 and nine figure readings (issue #2596, 17 Dec 2026); the maintainers checked the pairs and the figures on the images (Claude Opus 5.5 agent) and applied seven of the nine figures.",
   "models": [
    "Claude Opus 5.5"
   ],
   "first_date": "2026-12-14",
-  "last_date": "2026-12-14"
+  "last_date": "2026-12-17"
  },
  "solution": [
   {
@@ -398,26 +398,66 @@
     "plaintext matching"
    ],
    "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "key from source",
+   "what": "Issue #2596 (Luxia): six items of 晚清國際會議檔案 (vol. 2 items 74, 106, 119, 120, 137; vol. 5 item 21) keep the clear copy and the telegraph form of one Hong telegram each. Aligned code for character (202 positions, 4 slips left out): 133 codes, 42 already in the settled tables and in agreement, 91 new. Real disagreements with repo tables: 1402 (H1-B 律, here 川 x3; 律 is 1422), 6981 (t331 訓, grade U; here 電).",
+   "technique": [
+    "plaintext matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "what": "All six pairs checked on the Commons facsimiles (vol. 2 parts 03, 08, 09; vol. 5 part 10): clear copy, every group of the form, the word count of the header. All hold; 5167 紹 kept probable (item 106 row 3 group 4 may read 43576). parallels.py writes parallels.tsv.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "transcription",
+   "what": "8571: a faded, underlined group at form row 3 col. 1 (before 01816) had been skipped (found in #2596); added as ?????, giving the 65 groups of the header. Nine figure changes of #2596 checked on the images: seven applied (8567 82149→82449; 8569 67621→67162, 71466→74667; 8571 20794→70794, 35730→35430, 12033→12933; 8574 38430→28420), two left (8568 30300, 8571 34730: not decidable on the image).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "control",
+   "what": "Holdout check of the parallel key in #2596 (not double-blind): the key without Lu values decodes the untouched 7 Dec sweep streams of vol. 2 items 178, 180, 182 to 12 of 34 docket characters (p = 0.0001, 10,000 shuffles) and 2 of 18 attested bigrams (p = 0.005); parallel values alone 4/34 and 0/5 (p = 1.0). Reproduced by the maintainers' review on main 8f5713e6930. The dockets used to score are the submitter's reading and the hashes have no timestamp.",
+   "technique": [
+    "statistical test"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "reading",
+   "what": "Key of 17 Dec 2026 (key.tsv: 126 values, 106 C, 19 P; proposals.tsv: 54 values not counted). All eight decoded again: 8572 read (9 of 10, floor), 8569 read in part (28 of 33), 8574 read in part (17 of 21); 8567, 8568, 8570, 8571, 8573 decoded, not read (52-63 % sure, holes in most clauses).",
+   "technique": [
+    "key matching"
+   ],
+   "result": "partial"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
   "method": "read after matching with key from external sources",
-  "method_basis": "Existing Hong key (t331, hong7150) plus the receiving docket summary; book tested on the Lu telegrams by a pre-registered statistical test. The other seven telegrams are decoded with the wider K0plus table only (key_k0plus.tsv); the 29-value extension that failed T2 is not used.",
+  "method_basis": "Existing Hong key (t331, hong7150, PR #1873 strict table) extended with six parallel clear/numeric pairs from the same edition found by Luxia (#2596) and checked on the images, plus the docket summary of 8572. The pairs are witnesses for 63 of the 126 key values (key.tsv) and the only basis for 35 of the 106 sure values and for 14 of the 54 sure words of the three counted telegrams; book tested on the Lu telegrams by a pre-registered test (T1). Proposed values (Yao #2182, the context values of #2596) are not counted.",
   "contribution": [
    "transcription",
    "key extended or corrected"
   ],
   "provenance": "contributed",
   "verification": [
-   "statistical test",
-   "historical consistency"
+   "historical consistency",
+   "independent clear copy",
+   "statistical test"
   ],
-  "fraction_read": 0.026,
+  "fraction_read": 0.844,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Strict read share over the eight telegrams: 10 of 379 characters (0.026), all in 8572 (8 sure, 2 probable, read by sense 10/10 with key.tsv). The other seven are decoded, not read and are not counted; codes given a value by key_k0plus.tsv over all eight: 176/379 (see their reading-*.md).",
+  "fraction_read_source": "Strict read share over the counted telegrams (read or read in part): 8572 9 of 10, 8569 28 of 33, 8574 17 of 21, 54 of 64 words (0.844). The other five are decoded, not read and are not counted; over all eight, 238 of 379 codes are sure (reading-*.md).",
   "key_file": "key.tsv",
   "texts": [
    {
@@ -431,19 +471,20 @@
     "translation": "translation.md",
     "language": "zh",
     "state": "read",
-    "read_share": 1.0,
+    "read_share": 0.9,
     "cipher_words": 10,
-    "holes": 0,
+    "holes": 1,
     "summary": "The three ratified copies have been received. [Lu Zheng]xiang. 3rd day.",
-    "note": "批 and 件 are fixed by the docket alone; 祥 and the day 江 are probable. Short telegram: the docket already gives 7 of its 10 characters. Read by sense 10 of 10 characters (8 sure, 2 probable), as in PR #2311 and reading.md; sure share 0.8.",
+    "note": "批 and 件 are fixed by the docket alone; 祥 is sure since 17 Dec 2026 (five parallel signatures, #2596); the day 江 is probable. Read by the short-text floor (10 words, 1 hole). The docket gives 7 of its 10 characters.",
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5 (the thread's agent, which made the reading), for Brice Dudout",
      "reader_kind": "model",
      "independent": false,
      "date": "2026-12-14",
-     "note": "Read as a sentence against the docket. Not independent: the reader made the reading. A hostile review by a fresh Claude Opus 5.5 agent re-read the figures on the scan and accepted the reading with reservations (sources, 江 probable), all applied. No person has read it. The other maintainer may regrade."
-    }
+     "note": "Read as a sentence against the docket. Not independent: the reader made the reading. A hostile review by a fresh Claude Opus 5.5 agent re-read the figures on the scan and accepted the reading with reservations (sources, 江 probable), all applied. No person has read it. The other maintainer may regrade. 17 Dec 2026: regraded only for 祥 (now sure); the sentence is unchanged."
+    },
+    "floor_used": true
    },
    {
     "doc": [
@@ -455,10 +496,10 @@
     "reading": "reading-8567.md",
     "language": "zh",
     "state": "decoded, not read",
-    "read_share": 0.267,
+    "read_share": 0.533,
     "cipher_words": 15,
-    "holes": 11,
-    "note": "15 characters: 4 sure, 5 probable, 6 unresolved (one code = one character = one word). Holes in most sentences, so decoded, not read. Key: key_k0plus.tsv only."
+    "holes": 7,
+    "note": "15 characters: 8 sure, 7 holes (probable, proposed or no value; reading-8567.md). Holes in most clauses, so decoded, not read. Key: key.tsv (17 Dec 2026)."
    },
    {
     "doc": [
@@ -470,25 +511,35 @@
     "reading": "reading-8568.md",
     "language": "zh",
     "state": "decoded, not read",
-    "read_share": 0.323,
+    "read_share": 0.548,
     "cipher_words": 31,
-    "holes": 21,
-    "note": "31 characters: 10 sure, 4 probable, 17 unresolved (one code = one character = one word). Holes in most sentences, so decoded, not read. Key: key_k0plus.tsv only."
+    "holes": 14,
+    "note": "31 characters: 17 sure, 14 holes (probable, proposed or no value; reading-8568.md). Holes in most clauses, so decoded, not read. Key: key.tsv (17 Dec 2026)."
    },
    {
     "doc": [
      "cat8569"
     ],
-    "label": "Telegram 8569",
+    "label": "Telegram 8569, The Hague, 1907 (asking for Shi Shaochang)",
     "transcription": "transcription-8569.txt",
     "decryption": "decryption-8569.txt",
     "reading": "reading-8569.md",
     "language": "zh",
-    "state": "decoded, not read",
-    "read_share": 0.364,
+    "state": "read in part",
+    "read_share": 0.848,
     "cipher_words": 33,
-    "holes": 21,
-    "note": "33 characters: 12 sure, 6 probable, 15 unresolved (one code = one character = one word). Holes in most sentences, so decoded, not read. Key: key_k0plus.tsv only."
+    "holes": 5,
+    "note": "33 characters: 28 sure, 1 probable (紹), 4 proposed ([向], [令], [遵], the day [軫]). One sentence from end to end. Key: key.tsv.",
+    "translation": "translation-8569.md",
+    "summary": "Lu Zhengxiang asks the Waiwubu to have the Ministry of Justice transfer the under-secretary Shi Shaochang (施紹常) to the Hague Peace Conference of 1907 as staff, and to order him to come quickly. The receiving docket (vol. 2 item 96) summarises the same request.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.5 (the integration agent for #2596, which re-decoded it)",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-17",
+     "note": "Read as one sentence against the docket of item 96 (same request, same order). Holes: 紹 (probable) and four proposed words; the sentence needs them for the verbs 向 and 令遵 but not for its sense. Not independent; no person has read it."
+    }
    },
    {
     "doc": [
@@ -501,10 +552,10 @@
     "translation": "translation-8570.md",
     "language": "zh",
     "state": "decoded, not read",
-    "read_share": 0.433,
-    "cipher_words": 164,
-    "holes": 93,
-    "note": "164 characters: 71 sure, 21 probable, 72 unresolved (one code = one character = one word). Holes in most sentences, so decoded, not read. Key: key_k0plus.tsv only. Figures corrected by shape sheet LZ2 are listed in reading-8570.md."
+    "read_share": 0.632,
+    "cipher_words": 163,
+    "holes": 60,
+    "note": "163 characters: 103 sure, 60 holes (probable, proposed or no value; reading-8570.md). Holes in most clauses, so decoded, not read. Key: key.tsv (17 Dec 2026). 0000 at the end is padding."
    },
    {
     "doc": [
@@ -516,10 +567,10 @@
     "reading": "reading-8571.md",
     "language": "zh",
     "state": "decoded, not read",
-    "read_share": 0.038,
-    "cipher_words": 79,
-    "holes": 76,
-    "note": "79 characters: 3 sure, 3 probable, 73 unresolved (one code = one character = one word). Holes in most sentences, so decoded, not read. Key: key_k0plus.tsv only. Held out for T2 (failed): burned."
+    "read_share": 0.525,
+    "cipher_words": 80,
+    "holes": 38,
+    "note": "80 characters: 42 sure, 38 holes (probable, proposed or no value; reading-8571.md). Holes in most clauses, so decoded, not read. Key: key.tsv (17 Dec 2026). Held out for T2 (failed): burned for tests. A skipped group added as ????? (#2596)."
    },
    {
     "doc": [
@@ -531,10 +582,10 @@
     "reading": "reading-8573.md",
     "language": "zh",
     "state": "decoded, not read",
-    "read_share": 0.231,
+    "read_share": 0.538,
     "cipher_words": 26,
-    "holes": 20,
-    "note": "26 characters: 6 sure, 7 probable, 13 unresolved (one code = one character = one word). Holes in most sentences, so decoded, not read. Key: key_k0plus.tsv only. Figures corrected by shape sheet LZ2 are listed in reading-8573.md."
+    "holes": 12,
+    "note": "26 characters: 14 sure, 12 holes (probable, proposed or no value; reading-8573.md). Holes in most clauses, so decoded, not read. Key: key.tsv (17 Dec 2026)."
    },
    {
     "doc": [
@@ -546,23 +597,47 @@
     "reading": "reading-8574.md",
     "translation": "translation-8574.md",
     "language": "zh",
-    "state": "decoded, not read",
-    "read_share": 0.524,
+    "state": "read in part",
+    "read_share": 0.81,
     "cipher_words": 21,
-    "holes": 10,
-    "note": "21 characters: 11 sure, 3 probable, 7 unresolved (one code = one character = one word). Holes in most sentences, so decoded, not read. Key: key_k0plus.tsv only. Figures corrected by shape sheet LZ2 are listed in reading-8574.md."
+    "holes": 4,
+    "note": "21 characters: 17 sure, 1 probable (餘), 3 proposed ([補], [送], [第]). One sentence from end to end. Key: key.tsv.",
+    "summary": "Lu reports that, apart from Convention XII, the other thirteen instruments of the 1907 Hague Conference are all ratified and deposited; signed on day 25 (有). The docket (vol. 3 item 278) is titled 爲補送會約事, \"on sending the remaining conventions\".",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.5 (the integration agent for #2596, which re-decoded it)",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-17",
+     "note": "Read as one sentence against the docket of item 278. Holes: the first two words (given by the docket title but proposed only), the ordinal 第 and the probable 餘. Not independent; no person has read it."
+    }
    }
   ],
   "gaps": [
    {
-    "item": "8567-8571, 8573, 8574: about half of the codes have no value in the tested keys (72 of 164 in 8570)",
-    "blocker": "no-key-material",
-    "detail": "an extended key failed its held-out test (T2); a new key needs a new held-out portion of at least 300 figures from other Hong telegrams"
+    "item": "8569: 紹 5167 (probable), [向] 0760, [令] 0391, [遵] 6718, the day [軫] 6272",
+    "blocker": "workable",
+    "detail": "a parallel clear text with these codes in the same edition, or a second form with 5167"
    },
    {
-    "item": "three figures of 8573 (group 9, under tick marks); a one-figure shift in 8571",
+    "item": "8574: [補] 4888, [送] 6653, [第] 5873 (proposed), 餘 7636 (probable)",
+    "blocker": "workable",
+    "detail": "a parallel clear text with these codes; 4888 and 6653 also occur in 8570"
+   },
+   {
+    "item": "8572: the day 江 2311 (probable)",
+    "blocker": "workable",
+    "detail": "a parallel with 2311, or a settled order of the 水 zone"
+   },
+   {
+    "item": "8567, 8568, 8570, 8571, 8573: decoded, not read",
+    "blocker": "workable",
+    "detail": "holes in most clauses; more parallel clear texts in the edition; the convention titles of 8570 need a clear copy that names them"
+   },
+   {
+    "item": "8573 group 9; 8571 row 3 col. 1 and g26 c1",
     "blocker": "illegible",
-    "detail": "two human shape sheets (LZ1, LZ2) applied; group 9 of 8573 is masked and left open; 8571 stays burned for any future test"
+    "detail": "masked by tick marks or faded; two human shape sheets applied"
    }
   ],
   "validation": {
@@ -586,16 +661,36 @@
    {
     "who": "ajbeling",
     "role": "key or decipherment used",
-    "note": "second Hong key, targets/qing1909t331/hong7150",
+    "note": "second Hong key, targets/qing1909t331/hong7150; Sa Yintu 2199 parallel (寄 1353 and others), PR #2254",
     "date": "2026"
    },
    {
     "who": "vandergalien",
     "role": "key or decipherment used",
-    "note": "5 -> 4 layout and strict table, PR #1873 (open)",
+    "note": "5 -> 4 layout, strict table and the Paris 7157 quotation values, PR #1873",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1873",
     "date": "2026"
+   },
+   {
+    "who": "luxia",
+    "role": "key corrected",
+    "note": "Luxia (GitHub eighthball888): six parallel clear/numeric pairs in 晚清國際會議檔案 vols. 2 and 5 (91 new code values), the skipped group of 8571, nine figure readings (seven applied after an image check), a holdout check; issue #2596",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2596",
+    "date": "2026-12-17"
+   },
+   {
+    "who": "yao",
+    "role": "verification",
+    "note": "Jason Yao, with Gemini: unmerged Hong table (issue #2182); 17 of its values are kept in proposals.tsv as proposals only, shown in the readings as [x] and never counted",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2182",
+    "date": "2026-12-14"
    }
-  ]
+  ],
+  "key_evidence": "Six parallel clear texts in the same edition (clear copy and telegraph form of one Hong telegram each, vol. 2 items 74, 106, 119, 120, 137, vol. 5 item 21; issue #2596, checked on the images), the docket of 8572, the Sa Yintu 2199 and Paris 7157 parallels, and the pre-registered test T1 of the strict table (p = 0.001).",
+  "codes_open": {
+   "open": 86,
+   "total": 212,
+   "tokens_open": 109
+  }
  }
 }

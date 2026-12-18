@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "anom-c8a-56-f57",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "ANOM, COL C8 A 56 fols. 57-57v",
    "date": "17 August 1744",
    "year": 1744,
@@ -123,10 +123,11 @@
    "what": "381 groups read; 5 words restored, 7 probable, 1 unresolved (320).",
    "result": "worked"
   },
-  {"date": "2026-11-18", "kind": "verification", "what": "Read share recounted over cipher words only, sure words only (README rule of PR #728), from the reading's own count: 142 of 155 (0.916); class read -> read in part.", "result": "partial"}
+  {"date": "2026-11-18", "kind": "verification", "what": "Read share recounted over cipher words only, sure words only (README rule of PR #728), from the reading's own count: 142 of 155 (0.916); class read -> read in part.", "result": "partial"},
+  {"date": "2026-12-17", "kind": "verification", "what": "Brice Dudout (issue #2539): glosses of fol. 73 (16 Nov 1744, a seventh glossed letter not used for K5) give 222 = majeste, 320 = ag, 391 = br, added after the freeze, not measured; Majeste, agissent, Britannique sure: 142 -> 145 of 155. Four digits re-read (251 -> 25, 296 -> 276 twice, 300 -> 303) on a blind sheet answered by Brice Dudout (3 of 3 controls; not independent): Knowles, empecher x2, arriver sure: 149 of 155 (0.961); class read in part -> read. Fol. 73 record confirmed on IREL, its glosses not read by the reviewer (429).", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-10-30", "verdict": "not applicable", "notes": "validated by the contributor on a held-out glossed letter (ANOM COL C8 A 56 fol. 79: 0.894 of characters, shuffled keys at most 0.578; see NOTES Validation); no token-aligned pairs file was contributed"}, 
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Key rebuilt from contemporary glosses of sibling letters of the same year and code, validated on a held-out glossed letter.",
@@ -134,9 +135,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.916,
+  "fraction_read": 0.961,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Cipher words only, sure words only (18 Nov 2026): 142 of 155 cipher words certain (the reading's own count); 7 probable, 5 restored and 1 unresolved are holes. Before: 154 of 155 (0.994), probable and restored counted as read.",
+  "fraction_read_source": "Cipher words only, sure words only (17 Dec 2026, issue #2539): 149 of 155 sure; 4 probable (habitans, armes, traites, demande) and 2 restored (absolument, d'eux) are holes. 145 of 155 (0.935) without the four digits re-read on a non-independent blind sheet. Before: 142 of 155 (0.916, 18 Nov 2026); 154 of 155 (0.994) with probable and restored counted as read.",
   "first_break": true,
   "verification": [
    "contemporary decipherment",
@@ -160,7 +161,7 @@
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "fr",
-    "state": "read in part",
+    "state": "read",
     "summary": "Protection for inhabitants who stay neutral; four louis d'or per deserter returned; those who hide deserters will be treated as enemies.",
     "reading_review": {
      "grade": "A",
@@ -168,8 +169,8 @@
      "date": "2026-10-30",
      "note": "Read as French sentences: three long sentences build in the established text (neutrality offered, deserters to be returned for four louis d'or, treatment as enemies otherwise); 13 of 15 sentences clean in reading.md. Holes: the unresolved group 320 (agissent/obeissent) and the marked restorations."
     },
-    "read_share": 0.916,
-    "note": "18 Nov 2026, cipher words only, sure words only: 142 of 155 cipher words sure (91.6%); 7 probable, 5 restored, 1 unresolved are holes. Before 0.994."
+    "read_share": 0.961,
+    "note": "17 Dec 2026 (issue #2539): 149 of 155 cipher words sure (96.1%); 4 probable and 2 restored are holes; 145 of 155 (93.5%) without the four re-read digits. 18 Nov 2026: 142 of 155. Before 0.994."
    }
   ],
   "key_file": "key.tsv",

@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="An original number, date, routing header and identifiable ciphertext distinguish this diplomatic dispatch from adjacent messages. An unread cipher of 1920-12-30, with instructions for an AI agent.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"The Unsolved Catalogue","item":"https://cyphersolver.com/catalogue.html"},{"@type":"ListItem","position":3,"name":"No. 6768","item":"https://cyphersolver.com/solve/6768.html"}]}</script>
-<link rel="stylesheet" href="style.css?v=e87c2cd6">
+<link rel="stylesheet" href="style.css?v=5702de86">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 6768 · class B · priority 3.5 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 6768 · class B · priority 3.5 · attempted, open</p>
   <h1>Soviet cipher radiogram no. 875, Berlin to Moscow, 30 December 1920</h1>
   <p class="sub">An original number, date, routing header and identifiable ciphertext distinguish this diplomatic dispatch from adjacent messages.</p>
   <dl class="facts">
@@ -92,19 +92,22 @@ THE CIPHER
     - NSA historical account of early Soviet cipher systems: https://www.nsa.gov/portals/75/documents/news-features/declassified-documents/cryptologic-quarterly/Before_Bourbon.pdf#page=4
 
 WHAT IS KNOWN
-  Status: Original archival intercept visually verified. No exact reading located in the sources checked.
-  Outcome so far: not yet attempted by the project
+  Known so far (checked 17 Dec 2026): targets/djim1921 (djim1921.html): worked in the DJIM table; the 29-column order failed its forecast at 1/10 and interference left gaps: decoded, not read, not counted.
+  Still open: The whole wire: the column order and the gaps left by interference.
+  History and prior art: Original archival intercept visually verified. No exact reading located in the sources checked.
+  Outcome so far: attempted, open
   Check first: Locate original serial 875 under station 5557, WBH f. 943, with  preamble and 40242 15370 55710 00344 26023. The handwritten header gives original No. 875 to Chicherin. The body repeats 40242 immediately before Kopp.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/djim1921/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/djim1921/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/djim1921/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -144,7 +147,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/djim1921/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+6768&amp;target=catalogue+6768
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -160,12 +163,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> Running numerical ciphertext including 40242 15370 55710 00344 26023. (https://web.archive.org/web/20200703130939id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_7.pdf#page=103; checked 2026-12-08 by dbourdeau with Codex) <a href="https://web.archive.org/web/20200703130939id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_7.pdf#page=103" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 17 Dec 2026</span> targets/djim1921 (djim1921.html): worked in the DJIM table; the 29-column order failed its forecast at 1/10 and interference left gaps: decoded, not read, not counted.</p><p class="ko"><i class="o">open</i> The whole wire: the column order and the gaps left by interference.</p>
 
-
-<p><b>Status and prior art.</b> Original archival intercept visually verified. No exact reading located in the sources checked.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
+<p><b>History and prior art.</b> Original archival intercept visually verified. No exact reading located in the sources checked.</p>
+<p><b>Outcome so far.</b> attempted, open</p>
 <p><b>Check first.</b> Locate original serial 875 under station 5557, WBH f. 943, with  preamble and 40242 15370 55710 00344 26023. The handwritten header gives original No. 875 to Chicherin. The body repeats 40242 immediately before Kopp.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/djim1921/NOTES.md" rel="noopener">targets/djim1921/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/djim1921" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -188,7 +191,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=4ab95823"></script>
-<script src="site.js?v=e87c2cd6"></script>
+<script src="catalogue-data.js?v=619f0587"></script>
+<script src="site.js?v=5702de86"></script>
 </body>
 </html>

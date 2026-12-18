@@ -1,21 +1,107 @@
-/* sponsors.html: tier cards, the sponsor wall */
-body.pg-sponsors .tiers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem;margin:1.6rem 0 1.2rem}
-body.pg-sponsors .tiercard{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--rule);border-radius:var(--radius);padding:1.2rem 1.2rem 1.1rem}
-body.pg-sponsors .tiercard.lead{border-color:var(--gold)}
-body.pg-sponsors .tiercard h3{margin:0;font-family:var(--ui);font-size:var(--fs-sm);letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
-body.pg-sponsors .tiercard .price{margin:.5rem 0 0;font:600 2rem/1.1 var(--ui);color:var(--head)}
-body.pg-sponsors .tiercard .per{margin:.1rem 0 .8rem;font-family:var(--ui);font-size:var(--fs-sm);color:var(--muted)}
-body.pg-sponsors .tiercard ul{margin:0 0 1rem;padding-left:1.1rem;font-size:.95em;flex:1}
-body.pg-sponsors .tiercard li{margin:.35rem 0}
-body.pg-sponsors .tiercard .go{display:block;text-align:center;font-family:var(--ui);font-size:var(--fs-ui);font-weight:600;padding:.6rem .8rem;border-radius:999px;background:var(--gold);color:var(--gold-ink);text-decoration:none}
-body.pg-sponsors .tiercard .go:hover{filter:brightness(1.08)}
-body.pg-sponsors .friend{background:var(--panel);border:1px dashed var(--rule);border-radius:var(--radius);padding:1rem 1.2rem;margin:0 0 1.4rem}
-body.pg-sponsors .wall{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;margin:1rem 0}
-body.pg-sponsors .wall .empty{color:var(--muted);font-style:italic}
-@media (max-width:640px){body.pg-sponsors .tiers{grid-template-columns:1fr}}
-body.pg-sponsors .tablewrap{overflow-x:auto;margin:1rem 0}
-body.pg-sponsors table.tiercmp{width:100%;border-collapse:collapse;font-family:var(--ui);font-size:var(--fs-ui)}
-body.pg-sponsors .tiercmp th,body.pg-sponsors .tiercmp td{padding:.5rem .6rem;border-bottom:1px solid var(--rule);text-align:center;vertical-align:top}
-body.pg-sponsors .tiercmp tbody th{text-align:left;font-weight:500;color:var(--ink2)}
-body.pg-sponsors .tiercmp thead th{color:var(--gold);font-weight:600}
-body.pg-sponsors .past{color:var(--muted);font-size:var(--fs-ui)}
+/* Sponsorship landing page */
+.pg-sponsors {--brass:#efc17a}
+.hero-fund,.pg-sponsors main,#checkout {font:1rem/1.6 var(--ui);color:var(--ink2)}
+.hero-fund {
+  background:linear-gradient(95deg,#09121f 12%,#0c1b2cf7 44%,#11253ace 76%,#0b1626d9),
+    url(ljs51_f106v_hero.jpg) center/cover;
+  border-bottom:1px solid #ab824c80;color:#d5dfea;
+}
+.fund-inner,body.pg-sponsors main {width:var(--spread);max-width:1300px;margin:auto;padding:0}
+.fund-inner {
+  display:grid;grid-template-columns:1.5fr 1fr;align-items:center;
+  gap:5%;padding-block:clamp(2.5rem,4.5vw,4.6rem);
+}
+.fund-inner::after {
+  content:"";width:min(95%,26rem);aspect-ratio:1;justify-self:center;
+  background:url(compass.svg) center/40% no-repeat,url(sponsor-dial.svg) center/contain no-repeat;
+  filter:drop-shadow(0 4px 8px #0009);
+}
+.pg-sponsors .eyebrow {
+  font:650 .77rem/1.4 var(--ui);color:var(--gold);text-transform:uppercase;
+  letter-spacing:.16em;margin:0;
+}
+.hero-fund .eyebrow,.hero-fund .actions a:not(.gold) {color:var(--brass)}
+.hero-fund h1 {
+  font:400 clamp(3.4rem,6.25vw,6.3rem)/.98 "Times New Roman",serif;
+  letter-spacing:-.045em;color:#fff7e9;margin:.85rem 0 1.2rem;
+}
+.hero-fund em {color:#f8d59a}
+.hero-fund h1+p {font-size:clamp(1rem,1.25vw,1.14rem);max-width:57ch;text-wrap:pretty}
+.actions,.tier-heading,.gift,.contact {display:flex;gap:1rem 2rem;align-items:center;justify-content:space-between}
+.actions {justify-content:flex-start;margin-top:1.7rem;flex-wrap:wrap}
+.actions a,.tier-heading a,.gift a,.research a {font:600 .96rem/1.4 var(--ui)}
+.pg-sponsors .gold,.choose {
+  display:inline-flex;align-items:center;justify-content:center;min-height:46px;
+  font:650 .96rem/1.35 var(--ui);border-radius:5px;padding:.8rem 1.25rem;
+  background:var(--brass);color:#111c2b;border:0;text-align:center;
+}
+.pg-sponsors .gold:hover,.lead .choose:hover {background:#ffdda3;color:#111c2b}
+.pg-sponsors main section {margin:clamp(2.5rem,4vw,4rem) 0}
+.pg-sponsors main h2,#checkout h2 {display:block;font:var(--chapter);letter-spacing:-.035em;margin:0;color:var(--head)}
+.pg-sponsors main p {margin:.7rem 0 0;text-wrap:pretty}
+.tiers,.steps {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin:1.75rem 0 1rem}
+body .tiers .tiercard {
+  display:flex;flex-direction:column;gap:0;background:var(--panel);border:1px solid var(--rule);
+  border-radius:9px;padding:clamp(1.1rem,1.65vw,1.65rem);font: .95rem/1.5 var(--ui);
+}
+body .tiers .tiercard.lead {border-color:var(--gold);background:linear-gradient(155deg,#e9bb701c,transparent 78%),var(--panel)}
+.tiercard .price {font:400 clamp(2.55rem,3.5vw,3.65rem)/1 "Times New Roman",serif;letter-spacing:-.04em;color:var(--head)}
+.tiercard .period,.pg-sponsors .small,.pg-sponsors main .meta,.past {color:var(--muted);font-size:.88rem}
+.tiercard .period {margin:.25rem 0 1.1rem;padding-bottom:1.05rem;border-bottom:1px solid var(--rule)}
+.tiercard strong,.steps strong,.gift strong {font-weight:600;color:var(--head)}
+.tiercard ul {flex:1;margin:.6rem 0 1.4rem;padding:0;list-style:none}
+.tiercard li {position:relative;padding-left:1.35rem;margin:0 0 .45rem;line-height:1.42}
+.tiercard li::before {content:"\2713";position:absolute;left:0;color:var(--gold)}
+.choose {padding:.7rem .4rem}
+.tiercard:not(.lead) .choose {background:transparent;color:var(--gold2);border:1px solid var(--gold)}
+.tiercard:not(.lead) .choose:hover {background:var(--gold);color:var(--gold-ink)}
+.gift,.contact {border:var(--fine);border-radius:9px;background:var(--panel);padding:1.5rem 2rem;margin-top:1.8rem}
+.gift strong,.steps strong {display:block;font:400 1.55rem/1.15 "Times New Roman",serif;letter-spacing:-.02em}
+.gift p,.contact p {margin-top:.35rem}
+.gift a,.contact .gold {flex-shrink:0}
+.pg-sponsors main details {border-bottom:1px solid var(--rule);margin:0;padding:1rem 0}
+.pg-sponsors main summary {font:600 1rem/1.5 var(--ui);letter-spacing:0}
+.tablewrap {overflow:auto;margin:1rem 0}
+.tiercmp {width:100%;border-collapse:collapse;font-size:.93rem}
+.tiercmp th,.tiercmp td {padding:.65rem;border-bottom:1px solid var(--rule);text-align:center}
+.tiercmp tbody th {text-align:left;font-weight:500;color:var(--ink)}
+.tiercmp thead th {color:var(--gold);font-weight:600}
+.research {display:grid;grid-template-columns:1fr 1.35fr;gap:6%;align-items:center;border-bottom:var(--fine);padding-bottom:clamp(2.5rem,4vw,4rem)}
+.research h2 {margin:.65rem 0 1rem;max-width:17ch;text-wrap:balance}
+.steps {grid-template-columns:repeat(3,1fr);padding:0;gap:4%;list-style:none;counter-reset:step}
+.steps li::before {counter-increment:step;content:counter(step,decimal-leading-zero);color:var(--gold);font:500 .95rem var(--mono)}
+.steps strong {margin:.6rem 0}
+.wall {display:flex;flex-wrap:wrap;align-items:center;gap:1rem;margin-top:1rem}
+#backers:has(.wall .empty):not(:has(.past)) {display:none}
+.contact img.email {max-width:100%;height:auto;width:13rem}
+.contact a:has(img) {display:inline-block;margin-top:.6rem;border:0}
+body.pg-sponsors main {padding-bottom:3rem}
+#checkout {
+  width:min(92%,28rem);border:1px solid var(--gold);border-radius:10px;
+  background:var(--bg2);padding:2rem;color:var(--ink2);margin:auto;
+}
+#checkout::backdrop {background:#030a13c9}
+#checkout h2 {margin-top:1rem;font-size:2.15rem}
+#checkout button {position:absolute;top:.5rem;right:.5rem;background:none;border:0;color:var(--ink);font-size:1.7rem;width:44px;height:44px;cursor:pointer}
+#checkout .gold {width:100%;margin-top:.6rem}
+@media(max-width:1100px){
+  .tiers {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+  .fund-inner {display:block;padding-block:2rem;text-align:center}
+  .fund-inner::after {display:none}
+  .fund-inner::before {content:"";display:block;width:6.4rem;aspect-ratio:1;margin:0 auto 1.25rem;background:url(compass.svg) center/40% no-repeat,url(sponsor-dial.svg) center/contain no-repeat}
+  .hero-fund h1 {font-size:clamp(2.6rem,11vw,4rem)}
+  .hero-fund h1+p {margin:auto;text-wrap:balance}
+  .actions {justify-content:center;gap:.95rem 1.35rem}
+  .tier-heading,.gift,.contact {flex-direction:column;align-items:flex-start;gap:.75rem}
+  .gift,.contact {padding:1.35rem}
+  .steps,.research {grid-template-columns:1fr;gap:1rem}
+  .steps strong {margin:.2rem 0}
+}
+@media(max-width:590px){
+  .tiers {grid-template-columns:1fr}
+  body .tiers .tiercard {padding:1.4rem}
+  .tiercard ul {margin-bottom:.8rem}
+  .tiercmp tbody th {position:sticky;left:0;background:var(--bg)}
+}

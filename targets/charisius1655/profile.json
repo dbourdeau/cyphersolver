@@ -10,11 +10,7 @@
       "date": "likely 7 June 1664 or 1665 (filed in 1655 folder; leaf gives '7 Junij' only)",
       "year": 1655,
       "country": "Denmark",
-      "route": "Peder Charisius (Danish resident at The Hague) -> 'Monsieur' (Danish envoy at the French court?)",
-      "places": {
-        "from": "The Hague",
-        "to": "Paris / Copenhagen"
-      },
+      "route": "Peder Charisius (The Hague) -> unnamed 'Monsieur'",
       "language": "German",
       "cleartext_in_document": "mostly clear",
       "plaintext": {
@@ -102,7 +98,7 @@
     {
       "date": "2026-12-13",
       "kind": "sibling key",
-      "what": "Extracted 21 graphic letter signs and 74 numerical nomenclator entries strictly from marginally-glossed passages in Paul von Klingenberg's embassy journal A (unit 673416, 11 spreads: pp. 270, 685-686, 851-854, 886, 894-896, 946-947, 1086-1088, 1280, 1288-1289), with zero parameters fitted on #2542.",
+      "what": "Extracted 21 graphic letter signs and the numerical nomenclator entries strictly from marginally-glossed passages in Paul von Klingenberg's embassy journal A (unit 673416, 11 spreads: pp. 270, 685-686, 851-854, 886, 894-896, 946-947, 1086-1088, 1280, 1288-1289), with zero parameters fitted on #2542.",
       "result": "worked"
     },
     {
@@ -115,51 +111,51 @@
       "result": "worked"
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-15",
       "kind": "verification",
       "technique": [
         "statistical test",
         "language-model scoring"
       ],
-      "what": "Statistical validation (docs/_validate.py): 78 tokens, 33 types, de-1640s order 4: reading -2.198 per letter; random keys -2.933 (z 5.0); key annealed onto shuffled ciphertext best -2.244 (mean -2.3, z 3.1); annealer on the real text -2.226. Verdict: pass.",
-      "result": "worked"
+      "what": "Statistical validation (docs/_validate.py): 77 tokens, 32 types, de-1640s order 4: reading -1.934 per letter; random keys -2.763 (z 5.0); key annealed onto shuffled ciphertext best -1.963 (mean -2.009, z 2.5); annealer on the real text -1.955. Verdict: weak. The 13 Dec run (verdict pass) had counted the pairs file's header line as a token; corrected at the write-up. The 13 Dec holdout (frozen key: letter signs, 6 and 10) stands.",
+      "result": "partial"
     }
   ],
   "outcome": {
     "validation": {
-      "date": "2026-12-13",
+      "date": "2026-12-15",
       "model": "de-1640s",
       "file": "validation.tsv",
-      "tokens": 78,
-      "types": 33,
-      "tokens_per_type": 2.36,
-      "score": -2.198,
+      "tokens": 77,
+      "types": 32,
+      "tokens_per_type": 2.41,
+      "score": -1.934,
       "nulls": {
         "random keys": {
           "n": 200,
-          "mean": -2.933,
-          "sd": 0.148,
-          "max": -2.6,
+          "mean": -2.763,
+          "sd": 0.167,
+          "max": -2.423,
           "z": 5.0,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -2.3,
-          "sd": 0.032,
-          "max": -2.244,
-          "z": 3.1,
+          "mean": -2.009,
+          "sd": 0.03,
+          "max": -1.963,
+          "z": 2.5,
           "p": 0.1429
         }
       },
-      "power": -2.226,
-      "verdict": "pass",
-      "notes": "claimed per-occurrence score -2.198; polyphony 0.0; 7 unread tokens left out; annealer on the real text from random keys reached -2.226"
+      "power": -1.955,
+      "verdict": "weak",
+      "notes": "claimed per-occurrence score -1.934; polyphony 0.0; 7 unread tokens left out; annealer on the real text from random keys reached -1.955"
     },
     "class": "read in part",
     "key": "recovered",
     "method": "key recovered based on plaintext from external sources",
-    "method_basis": "The 21-sign graphic alphabet and 74 nomenclator entries were extracted strictly from marginally-glossed cipher dispatches in Paul von Klingenberg's Journal A (TKUA unit 673416, 1666-1667) and applied without modification to bare #2542 (77/83 = 92.77% mechanically decoded; RFC 3161 holdout lex 0.8226, z = +5.59, 0/200 -> VALIDATED).",
+    "method_basis": "The 21-sign graphic alphabet and 81 numbered entries were extracted strictly from marginally-glossed cipher dispatches in Paul von Klingenberg's Journal A (TKUA unit 673416, 1666-1667) and applied without modification to bare #2542 (77/83 = 92.77% mechanically decoded; RFC 3161 holdout lex 0.8226, z = +5.59, 0/200 -> VALIDATED).",
     "key_evidence": "External sibling key extracted strictly from marginally-glossed dispatches in Paul von Klingenberg's Journal A (TKUA unit 673416, 11 spreads) and validated out-of-sample via pre-registered DigiCert RFC 3161 holdout (verification/RESULT_v1.json): Klingenberg-1666 graphic alphabet + articles on raw blind #2542 achieves lex 0.8226 vs 200 controls best 0.5000 (z = +5.59, 0/200) -> VALIDATED.",
     "fraction_read": 0.928,
     "fraction_read_method": "measured",

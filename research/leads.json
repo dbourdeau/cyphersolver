@@ -73796,6 +73796,142 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "sweep"
+  },
+  {
+   "id": 4317,
+   "counted": false,
+   "year": 1577,
+   "date": "25 December 1577",
+   "title": "Thomas Morgan to Anne Percy, Countess of Northumberland",
+   "correspondents": "Thomas Morgan → Anne Percy",
+   "place": "Paris → unspecified location",
+   "language": "English",
+   "region": "England",
+   "period": "1560-1589",
+   "shelfmark": "TNA, SP 53/10/99",
+   "folio_note": "Three body pages reproduced at Scott 2017 PDF pp. 340–342. Dense cipher occupies the lower half of body page one, several sections on body page two and its postscript. The third page is clear.",
+   "cls": "C",
+   "status": "Read. Boyd printed all cipher passages in 1907. An independent reconstruction reads the text on both manuscript pages, with an unnamed person sign remaining.",
+   "why": "An intercepted letter between two supporters of Mary, Queen of Scots, within the Catholic exile network.",
+   "importance": 4,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Clear manuscript photographs and surrounding English survive. Some standalone person symbols have contemporary or conjectural readings.",
+   "verify": "See targets/morganpercy1577/NOTES.md and the sign-by-sign replay.",
+   "source": "Jade Scott, University of Glasgow thesis (2017), edition of the letters",
+   "seen": "image",
+   "access": "online",
+   "needs_archive_scan": "no",
+   "repository": "tna",
+   "links": [
+    {
+     "label": "Original manuscript photographs",
+     "href": "https://theses.gla.ac.uk/8463/1/2017ScottPhD.pdf#page=340"
+    },
+    {
+     "label": "Scott transcription",
+     "href": "https://theses.gla.ac.uk/8463/1/2017ScottPhD.pdf#page=343"
+    },
+    {
+     "label": "Scott 2024 editorial principles",
+     "href": "https://api.pageplace.de/preview/DT0400.9781805432067_A47300518/preview-9781805432067_A47300518.pdf#page=17"
+    },
+    {
+     "label": "Lasry et al. citation of the clear portion",
+     "href": "https://www.tandfonline.com/doi/full/10.1080/01611194.2022.2160677"
+    },
+    {
+     "label": "Boyd, no. 282, published decipherment",
+     "href": "https://electricscotland.com/history/records/Calendar_of_the_State_Papers_Relating_to05.pdf#page=282"
+    }
+   ],
+   "vetting": {
+    "date": "2026-12-07",
+    "by": "Codex",
+    "seen": {
+     "kind": "facsimile",
+     "where": "https://theses.gla.ac.uk/8463/1/2017ScottPhD.pdf#page=340",
+     "extent": "Two pages with several substantial cipher blocks and a short cipher postscript. The whole three-page body was inspected.",
+     "cipher": "Numerals, letters and drawn symbols appear in continuous rows between clear English clauses. No interlinear reading accompanies the dense blocks. Scott marks them with editorial coded placeholders."
+    },
+    "prior_art": {
+     "decode": "Exact shelfmark, sender and recipient checked with known.py and public DECODE-directed searches. No match was located.",
+     "tomokiyo": "Searches for Morgan, Anne Percy, Northumberland and the date found no exact Cryptiana reading.",
+     "lasry": "Lasry, Biermann and Tomokiyo (2023), note 325, quote Boyd's reading of the first cipher block.",
+     "edition": "Boyd (1907), Calendar of the State Papers Relating to Scotland, V, no. 282, pp. 250-252, prints the substance of every cipher passage and records the letter as deciphered.",
+     "literature": "Scott marks the passages coded. Boyd gives their contents throughout the entry."
+    },
+    "key_check": "One reconstructed substitution reads both pages and the postscript. Checked against Boyd's independent printed account. See targets/morganpercy1577/NOTES.md.",
+    "duplicates": "known.py searches for SP 53/10/99, 53/10 no.99, and Morgan to the countess yielded no local match. This is separate from Mary-to-Morgan 1577 letters and the decoded 1578–1584 French correspondence.",
+    "searches": [
+     {
+      "query": "Thomas Morgan Northumberland 25 December 1577 SP 53/10/99 cipher",
+      "result": "Manuscript facsimile and Scott’s explicit unresolved placeholders found. The 2023 paper cites clear text from the calendar."
+     },
+     {
+      "query": "Boyd, no. 282, pp. 250-252, collated against Scott's photographs",
+      "result": "The calendar reproduces the substance of all cipher blocks including the postscript."
+     }
+    ],
+    "verdict": "read"
+   },
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 11290,
+   "counted": true,
+   "year": 1896,
+   "date": "9 Sep 1896 - 28 Jan 1902",
+   "title": "Four telegrams of the Bernardo Reyes archive not in the Clave del Sr. Presidente (Berriozábal 1896, Díaz 1898 and 1901, Escontría 1902): two- and three-figure cipher groups",
+   "correspondents": "Gen. Felipe Berriozábal -> Gral. Jefe 3a Zona (DLI.25.4925.1); [Porfirio Díaz] -> Gen. Bernardo Reyes (DLI.28.5406.1); Porfirio Díaz -> Gen. Bernardo Reyes (DLI.34.6603.1); Blas Escontría -> the Minister of War (DLI.34.6727.1)",
+   "place": "Mexico City -> Monterrey (4925, 5406); Cuernavaca -> Mexico City (6603); San Luis Potosí -> Mexico City (6727)",
+   "language": "Spanish",
+   "region": "Americas",
+   "period": "1801-1900",
+   "shelfmark": "CEHM-Carso, Fondo DLI (Archivo del General Bernardo Reyes), DLI.25.4925.1, DLI.28.5406.1, DLI.34.6603.1, DLI.34.6727.1",
+   "folio_note": "One telegram each, 1-3 pages (sources.tsv of the PR #2588 folder). Cipher groups transcribed by the contributor: 4925 125 two-figure groups (3-62), 5406 55 three-figure groups (0-584), 6603 182 two-figure groups (10-99), 6727 174 two-figure groups (1-64), with clear words between them. The four need not share one system: 5406 uses three figures, the other three two figures with different ranges.",
+   "cls": "C",
+   "status": "Split off catalogue 1460 (17 Dec 2026, integration of PR #2588) under the one-key rule: catalogue 1460 lists these four among its untranslated Díaz-Reyes telegrams, but they do not use the Clave del Sr. Presidente of the other 25 (targets/diaz1886, its 150-6300 range). Transcribed by Feng-Yi (Hamilton) Wang (agp1p7) with an AI coding agent, with counts of groups, distinct groups and index of coincidence (targets/diaz1886/agp1p7_extension_1889_1909/alt_keys_catalog.md); the contributor calls them unsolved, and nothing was tried on them here. CEHM records them 'Sin traducción'. Not vetted: prior art (DECODE, Tomokiyo, Lasry, Narváez 2019, Ángel & Morales-Luna 2008) not searched for these four, transcriptions not checked against the scans here.",
+   "why": "Díaz's own telegrams of 1898 and 1901 to Reyes in a key other than the presidential one, and two telegrams of his generals and governors, a window on which other tables the Porfirian government used around 1900.",
+   "importance": 3,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Scored by the maintainers on 17 Dec 2026 from the contributor's transcriptions and statistics (PR #2588); scans not viewed here",
+   "verify": "Check the four transcriptions against the CEHM scans; decide whether 4925, 6603 and 6727 share one two-figure table (group ranges 3-62, 10-99, 1-64 differ); look for translated siblings of the same senders in Fondo DLI; DECODE, Tomokiyo, Lasry, Narváez 2019; then split by key if they differ.",
+   "links": [
+    {
+     "label": "CEHM DLI.25.4925.1 p. 1",
+     "href": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/25/4925/1/DLI.25.4925.1.0001.jpg"
+    },
+    {
+     "label": "CEHM DLI.28.5406.1 p. 1",
+     "href": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/28/5406/1/DLI.28.5406.1.0001.jpg"
+    },
+    {
+     "label": "CEHM DLI.34.6603.1 p. 1",
+     "href": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/34/6603/1/DLI.34.6603.1.0001.jpg"
+    },
+    {
+     "label": "CEHM DLI.34.6727.1 p. 1",
+     "href": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/34/6727/1/DLI.34.6727.1.0001.jpg"
+    },
+    {
+     "label": "Transcriptions (alt_keys_catalog.md, PR #2588)",
+     "href": "https://github.com/dbourdeau/cyphersolver/blob/main/targets/diaz1886/agp1p7_extension_1889_1909/alt_keys_catalog.md"
+    },
+    {
+     "label": "PR #2588",
+     "href": "https://github.com/dbourdeau/cyphersolver/pull/2588"
+    }
+   ],
+   "seen": "image",
+   "source": "PR #2588 (agp1p7), split from catalogue 1460",
+   "prior_art": "Not searched for these four (17 Dec 2026). Catalogue 1460's vetting of 29 Oct 2026 (known.py, Ángel & Morales-Luna 2008, Narváez articles) covered the run as a whole and found nothing; Narváez 2019 not seen.",
+   "needs_archive_scan": "no",
+   "access_note": "Scans on the CEHM-Carso public viewer (visor.cehm.org.mx), linked above; CEHM reserves the image rights",
+   "ark": "",
+   "scored": "sweep"
   }
  ]
 }

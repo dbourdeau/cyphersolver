@@ -342,7 +342,7 @@ format below, are in `astra_glueckstadt1644/DOUBTS.md`. "image" there means an A
 - Codes: Vienna 168 (3x), 226 (2x), 85 and 165 (names: see the code-names line below); Glückstadt 182, 220 (2x), 232, 260 (2x), 280 (2x), 730, 767 - blocker: open-codes; no code list found. Vienna 64, 63, 12 (2x), 11, 8 and 9 are not codes: the chancery sheet (unit 260610, image 150) gives them as index numbers (62 63 64 table 1, 13 12 11 table 2, 8 9 10 table 3), as key v3 of documents 3-4 reads them (edited at the merge of PR #974, 27 Nov 2026). The Vienna count of record still lists them as codes until the separately counted key-v3 pass is made.
 - Glückstadt letter, the three figures once suspected as 28 = o (andwzrt, bekzme, anherkzmen): withdrawn as 18 with a hooked 1 (PR #558); a blind, shuffled digit-crop test is still to do - blocker: not-attempted; the frozen transcription and its counts are unchanged.
 - Glückstadt letter date (c.1629-30, or Feb 1644 by the contributor's unverified note) - blocker: not-attempted; Bricka & Fridericia vol. V letter 381 and vol. 2 no. 214 not checked.
-- Glückstadt verso (image 3) - blocker: not-attempted; one transcription only (b193, one AI reader, not blind to the rough key shape; held-out decode 19/51 = 37.25 %), filed in `b193_glueckstadt_fable/` and not checked here; lines 14-17 not read; a second reader is wanted.
+- Glückstadt verso (image 3) - blocker: not-attempted; two transcriptions and a blind check since 14 Dec 2026 (b193 in `b193_glueckstadt_fable/`; Astra in `astra_glueckstadt1644/`, with a blind Gemini second reader agreeing on 1,020 of 1,062 digits, 96.0 %); still open: a person's check of the smeared lines V14-V18 and of the ten three-digit groups. A further transcription (#2623, btcoelho, 17 Dec 2026) agrees with Astra's adopted figures at 227 of 242; its independence is not stated, and it changes nothing in the reading.
 - Second, blind transcription of both letters (including Vienna line 4 figure 8, 25 or 15, wowen / wolen, seen on the image at integration, and code 165) - blocker: not-attempted; one reader each, neither blind.
 - Vienna clear text - blocker: not-attempted; transcribed only next to the cipher runs.
 - Ny kgl. Saml. Fol. 616c, Fridericia's Bremen Nr. 29, 30 a, TKUA Kejseren 14 - blocker: needs-physical-access; may hold copies or decipherments.
@@ -368,7 +368,11 @@ format below, are in `astra_glueckstadt1644/DOUBTS.md`. "image" there means an A
 - [x] known-keys: Zobel 1629 and the Haxthausen cipher (Cryptiana) compared: same family, different keys.
 - [ ] print: Ny kgl. Saml. Fol. 616c, Fridericia's Bremen Nr. 29, 30 a and Kejseren 14 not seen; Fridericia II p. 17 checked.
 - [x] key-rebuild: tables 1 and 2 rebuilt from the Vienna runs; table 2 k l m w x y z and the codes have no material yet.
-- [ ] retry: a second, blind transcription of both letters (Vienna line 4 figure 8, code 165), the Glückstadt verso (image 3), and the suspected homophone 28 = o.
+- [ ] retry: a second, blind transcription of both letters (Vienna line 4 figure 8, code 165) and the suspected homophone 28 = o; for the Glückstadt verso (image 3), now transcribed twice with a blind check, a person's look at V14-V18 and the ten three-digit groups.
 - [x] siblings (documents 5-9): the 1645 letters at images 402-405, 408-409, 411-412, 420 transcribed and decoded with key v3 (PR #545, second part); strict 68-88 %, read in part.
 - [ ] retry (documents 5-9): settle the corrected decodes on the original; compare the later word glosses; a blind second transcription.
 - [ ] retry (documents 3-4): re-decode the Vienna letter with key v3 (64, 63, 12, 11, 9, 8 as index numbers) in a new, separately counted pass.
+
+## Second transcription of the Glückstadt letter (`pentz1630`, PR #2300)
+
+The Glückstadt letter of 14/24 Feb (1644 inferred; SHLK A IV 89, unit 274999, images 2-3) was transcribed and read a second time, independently of `astra_glueckstadt1644/`, in `targets/pentz1630/` (impossiblebearclaw, with a frozen protocol and a token-by-token comparison with this folder). The two readings differ at 26 positions (e.g. p1_L05 "nu keine" against "nur eine"); both are kept, neither is treated as the correction of the other.

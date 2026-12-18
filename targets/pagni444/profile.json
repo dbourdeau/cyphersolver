@@ -247,6 +247,15 @@
       ],
       "what": "Independent verification before the write-up: scripts/build.py re-run in a copy (all outputs identical); own decoder from key.tsv agrees with the key on 1,369 of 1,369 read units; Sectigo token and 28 stamped files checked; ASF images fetched (HTTP 200) and lines R03-R04 compared (about 100 signs, digits agree, dots not decidable at 2000 px); shuffled-key control 0 of 5,000 by the first verifier.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "verification",
+      "technique": [
+        "manual reconstruction"
+      ],
+      "what": "Opening five cipher rows of c. 315r compared with units.tsv, adjudication.tsv and decryption.txt: R01, R03 and R04 equal decryption.txt, R02 and R05 differ only at the two flagged units (R02 unit 1 left open, R05 unit 41 x' or x); his 46-against-48 unit count not recounted; scan not opened; no change (issue #2383, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -322,6 +331,13 @@
         "note": "the tally of 69 signs dropped as nulls; the pairing unsupported for g/h and weak for a/b; code values to stay [?word]; the catalogue date",
         "date": "2026-11-12",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/426"
+      },
+      {
+        "who": "vandergalien",
+        "role": "verification",
+        "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: five opening rows compared with the edition files; two flagged units match the notes; no change",
+        "date": "2026-12-15",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2383"
       }
     ],
     "gaps": [

@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="A large body of unread 15th-century Milanese diplomatic ciphers filed with the keys that should read them. An unread cipher of 15th century (DECODE gives the placeholder 1450), with instructions for an AI agent.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"The Unsolved Catalogue","item":"https://cyphersolver.com/catalogue.html"},{"@type":"ListItem","position":3,"name":"No. 2409","item":"https://cyphersolver.com/solve/2409.html"}]}</script>
-<link rel="stylesheet" href="style.css?v=e87c2cd6">
+<link rel="stylesheet" href="style.css?v=5702de86">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -89,13 +89,16 @@ THE CIPHER
     - DECODE R5464: https://de-crypt.org/decrypt-web/RecordsView/5464
 
 WHAT IS KNOWN
-  Status: Split from 2404 on 6 Nov 2026 after the sign reader (targets/sforza1597/signreader.py, pool.py) clustered the glyphs of R5459, R5460, R5463, R5464 and R5465 together: R5463 forms its own clusters (59-73% of several clusters come from it alone), R5464 and R5465 share clusters almost evenly, R5459 and R5460 share clusters with each other. So family F is three sign hands, taken as three keys; clustering evidence only, not a key match. Split from catalogue 1310 on 6 Nov 2026 (targets/sforza1597/): the 59 cart. 1597 cipher records are not one cipher. Grouped here by sign hand on the full-page DECODE PDFs; the groups are a proxy for keys, not proven keys, and may split further once a key sheet is matched. DECODE: status N/A, no metadata, no decipherment on the leaves.
+  Known so far (checked 17 Dec 2026): Read 17 Dec 2026 (targets/sforza1597/, docs/sforza1597.html): Jakub Frąckiewicz (issue #2581) matched R5464 to the key sheet Biblioteca Statale di Cremona, ms. Albertoni 97, f. 75r (Federico da Montefeltro, 10 June 1457; DECODE R2853), the key of catalogue 2411 and 2633 (targets/montefeltro1458): 943 of 953 words. The folio_note history (partially decoded, not read; split from R5465 by homophone mix) is superseded: 2409, 2411 and 2633 are one key.
+  Still open: Nothing in R5464 but two marks and ten supplied letters; the entry is to be removed, or merged into the f. 75r entry (one key, one entry), when the montefeltro1458 integration lands.
+  History and prior art: Split from 2404 on 6 Nov 2026 after the sign reader (targets/sforza1597/signreader.py, pool.py) clustered the glyphs of R5459, R5460, R5463, R5464 and R5465 together: R5463 forms its own clusters (59-73% of several clusters come from it alone), R5464 and R5465 share clusters almost evenly, R5459 and R5460 share clusters with each other. So family F is three sign hands, taken as three keys; clustering evidence only, not a key match. Split from catalogue 1310 on 6 Nov 2026 (targets/sforza1597/): the 59 cart. 1597 cipher records are not one cipher. Grouped here by sign hand on the full-page DECODE PDFs; the groups are a proxy for keys, not proven keys, and may split further once a key sheet is matched. DECODE: status N/A, no metadata, no decipherment on the leaves.
   Outcome so far: not yet attempted by the project
   Prior-art check: open (checked 6 Nov 2026: DECODE N/A, no reading found in web search, Cerioni 1970 edits the keys only; the Milan inventory was not retrievable)
   Check first: Compare with the geometric key sheets; transcribe R5460 first (shortest). Sibling pool: catalogue 1311 (cart. 1598 and 1591).
   Class A: a sibling letter with a decipherment is in the same volume or series, so matching it is the first move.
   Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/sforza1597/NOTES.md
   Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/it1583/NOTES.md
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/montefeltro1458/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
@@ -160,12 +163,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> Sign-cipher text on the leaf; no decipherment written on or with it (the clear-text leaves in the box, R5421, R5423, R5468, are letters, not decipherments). (DECODE R5464: full-resolution PDF, both leaves, viewed and processed 6 Nov 2026; checked 2026-11-06 by claude, split of catalogue 1310 and vetting pass)</p>
 <h2>What is known</h2>
-
-
-<p><b>Status and prior art.</b> Split from 2404 on 6 Nov 2026 after the sign reader (targets/sforza1597/signreader.py, pool.py) clustered the glyphs of R5459, R5460, R5463, R5464 and R5465 together: R5463 forms its own clusters (59-73% of several clusters come from it alone), R5464 and R5465 share clusters almost evenly, R5459 and R5460 share clusters with each other. So family F is three sign hands, taken as three keys; clustering evidence only, not a key match. Split from catalogue 1310 on 6 Nov 2026 (targets/sforza1597/): the 59 cart. 1597 cipher records are not one cipher. Grouped here by sign hand on the full-page DECODE PDFs; the groups are a proxy for keys, not proven keys, and may split further once a key sheet is matched. DECODE: status N/A, no metadata, no decipherment on the leaves.</p>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 17 Dec 2026</span> Read 17 Dec 2026 (targets/sforza1597/, docs/sforza1597.html): Jakub Frąckiewicz (issue #2581) matched R5464 to the key sheet Biblioteca Statale di Cremona, ms. Albertoni 97, f. 75r (Federico da Montefeltro, 10 June 1457; DECODE R2853), the key of catalogue 2411 and 2633 (targets/montefeltro1458): 943 of 953 words. The folio_note history (partially decoded, not read; split from R5465 by homophone mix) is superseded: 2409, 2411 and 2633 are one key.</p><p class="ko"><i class="o">open</i> Nothing in R5464 but two marks and ten supplied letters; the entry is to be removed, or merged into the f. 75r entry (one key, one entry), when the montefeltro1458 integration lands.</p>
+<p><span class="ko"><i class="k">written up</i> <a href="sforza1597.html" title="Sforza chancery letters in graphic signs, Milan, undated (R5464 probably 1458&amp;ndash;60), ASMi Carteggio Visconteo-Sforzesco, Potenze sovrane, Cancelleria segreta, Chiavi e cifrari, cart. 1597: no. 164, stamped leaves 158&amp;ndash;159 (DECODE R5464, catalogue 2409) and no. 163 (DECODE R5463, catalogue 2410); read in part (both letters read, the box's other letters decoded, not read)">sforza1597</a></span></p>
+<p><b>History and prior art.</b> Split from 2404 on 6 Nov 2026 after the sign reader (targets/sforza1597/signreader.py, pool.py) clustered the glyphs of R5459, R5460, R5463, R5464 and R5465 together: R5463 forms its own clusters (59-73% of several clusters come from it alone), R5464 and R5465 share clusters almost evenly, R5459 and R5460 share clusters with each other. So family F is three sign hands, taken as three keys; clustering evidence only, not a key match. Split from catalogue 1310 on 6 Nov 2026 (targets/sforza1597/): the 59 cart. 1597 cipher records are not one cipher. Grouped here by sign hand on the full-page DECODE PDFs; the groups are a proxy for keys, not proven keys, and may split further once a key sheet is matched. DECODE: status N/A, no metadata, no decipherment on the leaves.</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: open (checked 6 Nov 2026: DECODE N/A, no reading found in web search, Cerioni 1970 edits the keys only; the Milan inventory was not retrievable).</p>
 <p><b>Check first.</b> Compare with the geometric key sheets; transcribe R5460 first (shortest). Sibling pool: catalogue 1311 (cart. 1598 and 1591).</p>
-<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sforza1597/NOTES.md" rel="noopener">targets/sforza1597/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/sforza1597" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/it1583/NOTES.md" rel="noopener">targets/it1583/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/it1583" rel="noopener">the folder</a>)</li></ul>
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sforza1597/NOTES.md" rel="noopener">targets/sforza1597/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/sforza1597" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/it1583/NOTES.md" rel="noopener">targets/it1583/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/it1583" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/montefeltro1458/NOTES.md" rel="noopener">targets/montefeltro1458/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/montefeltro1458" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -188,7 +191,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=4ab95823"></script>
-<script src="site.js?v=e87c2cd6"></script>
+<script src="catalogue-data.js?v=619f0587"></script>
+<script src="site.js?v=5702de86"></script>
 </body>
 </html>

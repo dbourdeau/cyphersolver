@@ -295,7 +295,8 @@
    "kind": "verification",
    "what": "Recount with anni counted sure (scripts/count_words.py, the adjustment added beside the two of Letter 4): Letter 1 142 of 155 (91.6%, 13 holes); all five 380 of 422, 42 holes, 90.0%. Letters 2-5 unchanged. Read in part, unchanged: Letter 4 alone is over 95%. The page, the ledgers and NOTES.md were corrected from the claims review: WAINUT's key built by WAINUT's AI agents (PR #226, the first to recover it), the differences between the two keys on the code values, Kennedy's statement that he checked his transcription against the scans, and that no maintainer or outside person has checked any transcription.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-15", "kind": "verification", "what": "Independent AI third-reader blind transcription and decode of the two number lines of c. 20r from the Estense IIIF scan (minimumnz with Gemini 4 Neon, issue 2431): agrees with kennedy_2026 L4_20r_01 digit for digit (13 before interesse, 15 50 before 182), which differs from the legacy transcription_numbers.txt on those two pairs (checked here from the files). Values and counts unchanged. No person checked the scans; scan not opened here.", "result": "worked", "technique": ["other"]}
  ],
  "outcome": {"validation": {"date": "2026-11-24", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 1631, "types": 26, "tokens_per_type": 62.73, "score": -2.036, "nulls": {"random keys": {"n": 200, "mean": -5.16, "sd": 0.533, "max": -3.748, "z": 5.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.272, "sd": 0.019, "max": -3.244, "z": 64.2, "p": 0.1429}}, "power": -2.036, "verdict": "pass", "notes": "claimed per-occurrence score -2.036; polyphony 0.0; 16 unread tokens left out; annealer on the real text from random keys reached -2.036"}, 
   "class": "read in part",
@@ -314,7 +315,7 @@
    "total": 13,
    "tokens_open": 9
   },
-  "verification": ["key confirms", "historical consistency", "statistical test"],
+  "verification": ["key confirms", "historical consistency", "statistical test", "independent verification"],
   "provenance": "contributed",
   "credits": [
    {
@@ -354,7 +355,8 @@
     "note": "lead row 23 of research/dudout_leads_2026-10-29/candidates.json, merged as catalogue 1570 on 29 Oct 2026; the folder's documents are in that lead (credit for the lead's finder, issue #969)",
     "date": "2026-10-29",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/969"
-   }
+   },
+   {"who": "minimumnz", "role": "verification", "note": "With Gemini 4 Neon (Medium), an AI: blind transcription and decode of the two number lines of c. 20r from the Estense IIIF scan against both key files; agrees with kennedy_2026 digit for digit, which corrects two digit pairs of the legacy top-level file. No person checked the scans.", "date": "2026-12-15", "source": "https://github.com/dbourdeau/cyphersolver/issues/2431"}
   ],
   "gaps": [
    {

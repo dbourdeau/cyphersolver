@@ -133,7 +133,8 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 62 tokens, 16 types, fr-modern order 4: reading -3.485 per letter; Verdict: too short.",
    "result": "partial"
-  }
+  },
+  {"date": "2026-12-15", "kind": "verification", "what": "Second-reader blind transcription of the whole notice (Brice Dudout, a maintainer, with Claude drafting, issue 2455): identical to the repo transcription except the group after 90 in line 2; a human shape plate (controls right) settled 36, not 30, so env[o]yer stays a hole; count 10/14 unchanged. Image not re-opened here.", "result": "worked", "technique": ["other"]}
  ],
  "outcome": {
   "validation": {
@@ -192,7 +193,8 @@
     "role": "key or decipherment used",
     "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/casseurs.php",
     "note": "Credited in Didier Müller's archive with most readings of the 420 and 204 notices of 1877-1878, the series from which table 420 comes."
-   }
+   },
+   {"who": "dudout", "role": "verification", "date": "2026-12-15", "source": "https://github.com/dbourdeau/cyphersolver/issues/2455", "note": "Blind transcription of the whole notice and decode with the published key; the doubtful figure 36 (not 30) confirmed by a human reader on a shape plate with control questions (Claude for Brice Dudout)."}
   ],
   "texts": [
    {
@@ -205,7 +207,7 @@
      "reader_kind": "model",
      "independent": true,
      "date": "2026-12-13",
-     "note": "Hand-decoded the crop under table 420: écrivons par Figaro, seul moyen, il faut envoyer 3 francs par 50 mots, adieu ... aime. Replay reproduces 10 of 14 words; three marked one-figure emendations; 3 and 50 read as numerals (rate unverified); 36/30 left open."
+     "note": "Hand-decoded the crop under table 420: écrivons par Figaro, seul moyen, il faut envoyer 3 francs par 50 mots, adieu ... aime. Replay reproduces 10 of 14 words; three marked one-figure emendations; 3 and 50 read as numerals (rate unverified); 36 against 30 left open at the review, since settled as 36 on a human shape plate (issue 2455, 15 Dec 2026)."
     },
     "language": "fr",
     "transcription": "notices/5614/transcription.txt",

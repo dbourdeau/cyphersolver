@@ -1,5 +1,7 @@
 """Reproduces decryption.txt: python3 decode.py transcription.txt key.tsv
-and the other telegrams: python3 decode.py transcription-8570.txt key_k0plus.tsv (same for 8567-8569, 8571, 8573, 8574).
+and the other telegrams: python3 decode.py transcription-8570.txt key.tsv (same for 8567-8569, 8571, 8573, 8574).
+key.tsv is the key of 17 Dec 2026 (issue #2596); the decryptions of 14 Dec 2026 used key_k0plus.tsv (kept unchanged).
+Codes not in key.tsv print '?'; proposals.tsv is not read by this script.
 Lines starting with '#' are comments; a line starting with '=' holds groups that are not decoded (marker and clear word of 8574).
 The figure stream is cut into four-figure codes from the first figure (the '5 -> 4' layout of overseas Hong telegrams);
 a figure left over at the end is padding."""

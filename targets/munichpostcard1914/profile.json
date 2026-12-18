@@ -1,0 +1,276 @@
+{
+  "schema_version": 1,
+  "target": "munichpostcard1914",
+  "title": "Postcard to Vera Dosch, Munich, 9 June 1914 (catalogue 5475)",
+  "documents": [
+    {
+      "id": "1914-06-09",
+      "shelfmark": "Tobias Schrödel collection, HCPortal cryptogram 1080",
+      "date": "1914-06-09",
+      "year": 1914,
+      "country": "Germany",
+      "language": "German",
+      "pages": 1,
+      "route": "Munich to Switzerland, canton of Bern",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 515,
+        "distinct": 21,
+        "unit": "symbols",
+        "measured": true,
+        "file": "validation.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://api.hcportal.eu/media/3301/cpc_1914-06-09_DE_Munchen_CH_Bern__adr.jpg",
+        "image_quality": "fair",
+        "notes": "Length counts the first column of validation.tsv, without the clear writing (20 Kr., 12°). Every row was read again on 15 December 2026. The first copy of 12 December is retained in initial.txt."
+      },
+      "read": "read in part"
+    }
+  ],
+  "system": {
+    "types": [
+      "other"
+    ],
+    "summary": "German substitution. Vowels are five marks (x : + - *), with two dots for an umlaut. Consonants are the digits, and 0, 1, 2, 3 and 9 each stand for two or more letters.",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": 21,
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": "unknown"
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "not applicable",
+    "word_division": "separator symbol"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "after reading",
+      "used": true,
+      "where": "Solved on 20 May 2022 by Armin Krauß, with Thomas and Norbert, in the comments to Klaus Schmeh's post of 19 May 2022: https://scienceblogs.de/klausis-krypto-kolumne/2022/05/19/eine-verschluesselte-postkarte-aus-dem-jahr-1914/ . Found on 15 December 2026 after this reading was complete. We took the clear letters Kr. from that thread. JOPPA5's partial key and fragments of October 2026 (hcp-1080) were known before the attempt and used: https://github.com/JOPPA5/hcsolve/blob/48e850e25723f701fed87fd7fec1f8c95861aee6/ciphers/hcp-1080/NOTES.md . See PRIOR_ART.md. Live DECODE requires a login."
+    },
+    "inputs": [
+      "images",
+      "published key",
+      "published reading",
+      "crib"
+    ],
+    "attack": "published key",
+    "human_role": "OpenAI GPT-6.3 Astra made the first copy with the SAMSTAG clue in view and used JOPPA5's table for two passages. OpenAI Codex checked the image and prepared the first files. Anthropic Claude Opus 5.5 re-read every row on the scan, corrected the transcription, completed the reading and translation, and found the 2022 solution. OpenAI Codex checked the scan and the earlier solutions in an internal review and marked six more groups doubtful. No human collation is claimed.",
+    "models": [
+      "OpenAI GPT-6.3 Astra",
+      "Anthropic Claude Opus 5.5",
+      "OpenAI Codex"
+    ],
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-15"
+  },
+  "solution": [
+    {
+      "kind": "transcription",
+      "what": "First copy of all 18 rows, made knowing the SAMSTAG clue, with the margin added separately.",
+      "result": "partial"
+    },
+    {
+      "kind": "key from source",
+      "what": "JOPPA5's published partial table for this card was applied to a fresh copy and extended by comparison of recurring words.",
+      "result": "worked"
+    },
+    {
+      "kind": "reading",
+      "what": "First version: read two passages (rows 11–12 and 15–16) and left the other rows unread.",
+      "result": "partial"
+    },
+    {
+      "kind": "verification",
+      "what": "Die Presse of 9 June 1914, p. 1, reports the ducal arrival on the preceding Saturday.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "transcription",
+      "what": "Read every row again on enlarged crops of the full-size scan. Resolved the signs marked T, E, 4, W and ? except two smeared signs at the right edge (kann, ungemütlich).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "reading",
+      "what": "Read the whole card with Pavuk's values and second values for 0, 1, 2, 3 and 9. After internal review we count 95 of 111 cipher groups as sure. We mark 16 doubtful and leave none unread. The first version counted 8 of 113 as sure.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "control.py: The key gives a possible German word for 50 of 69 fully valued groups of four or more signs. Two more groups contain blots. With y fixed and vowel and consonant sets shuffled separately, 2,000 keys averaged 5.8 hits and reached at most 24.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "literature search",
+      "what": "Found the solution published on Cipherbrain on 20 May 2022, after the reading was complete. See words.tsv for the differences and later amendments, including the disputed names, Recht, the quoted compound and the margin.",
+      "result": "worked"
+    },
+    {"date": "2026-12-15", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 513 tokens, 21 types, de-modern order 4: reading -3.082 per letter; random keys -6.518 (z 8.2); key annealed onto shuffled ciphertext best -4.369 (mean -4.454, z 30.3); annealer on the real text -3.082. Verdict: pass.", "result": "worked"}
+   ],
+  "outcome": {
+    "validation": {"date": "2026-12-15", "model": "de-modern", "file": "validation.tsv", "tokens": 513, "types": 21, "tokens_per_type": 24.43, "score": -3.082, "nulls": {"random keys": {"n": 200, "mean": -6.518, "sd": 0.419, "max": -5.431, "z": 8.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.454, "sd": 0.045, "max": -4.369, "z": 30.3, "p": 0.1429}}, "power": -3.082, "verdict": "pass", "notes": "claimed per-occurrence score -3.082; polyphony 0.0; 2 unread tokens left out; annealer on the real text from random keys reached -3.082"},
+    "class": "read in part",
+    "method": "read from existing decipherment",
+    "key_evidence": "The Cipherbrain comments by Armin Krauß, Norbert and Thomas (20 May 2022) were found after the reading. They supplied the clear letters Kr. See https://scienceblogs.de/klausis-krypto-kolumne/2022/05/19/eine-verschluesselte-postkarte-aus-dem-jahr-1914/#comment-1757041",
+    "method_basis": "A full public solution exists from May 2022 (Armin Krauß, Norbert and Thomas on Cipherbrain). It was found on 15 December 2026, after this reading was complete. The reading here is an independent re-reading: JOPPA5's published partial table (hcp-1080) was applied to a fresh transcription of the card, completed sign by sign by comparison of recurring words, and the clear letters Kr. were then taken from the 2022 thread. The reading agrees with the 2022 solution line by line except on the 16 doubtful words.",
+    "contribution": [
+      "transcription",
+      "key extended or corrected",
+      "decipherment with ambiguous key"
+    ],
+    "key": "partial",
+    "verification": ["historical consistency", "statistical test"],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-15",
+        "note": "Full transcription, second values and reading with AI tools, made before the 2022 solution was found."
+      },
+      {
+        "who": "pavuk",
+        "role": "key or decipherment used",
+        "note": "JOPPA5 hcp-1080. Partial key and 66 of the 111 groups counting tentative readings and variants, with SAMSTAG credited there to an earlier GPT run.",
+        "source": "https://github.com/JOPPA5/hcsolve/blob/48e850e25723f701fed87fd7fec1f8c95861aee6/ciphers/hcp-1080/NOTES.md"
+      },
+      {
+        "who": "thomas_cb",
+        "role": "prior solution",
+        "date": "2022-05-20",
+        "note": "Comments 7 and 9 on Cipherbrain: Einzug der Braunschweig's, and the sentence on Mutti and the 20 Kr. Thomas is credited for his own comments; Armin Krauß (comments 5, 6, 8 and 10) and Norbert (comment 4) are credited separately.",
+        "source": "https://scienceblogs.de/klausis-krypto-kolumne/2022/05/19/eine-verschluesselte-postkarte-aus-dem-jahr-1914/"
+      },
+      {
+        "who": "arminkrauss",
+        "role": "prior solution",
+        "date": "2022-05-20",
+        "note": "Main solver of the card in the Cipherbrain comments (5, 6, 8 and 10): nearly the whole text, 20 May 2022.",
+        "source": "https://scienceblogs.de/klausis-krypto-kolumne/2022/05/19/eine-verschluesselte-postkarte-aus-dem-jahr-1914/"
+      },
+      {
+        "who": "norbert_cb",
+        "role": "prior solution",
+        "date": "2022-05-20",
+        "note": "Comment 4 on Cipherbrain: the opening and closing clues (viele Bussis, Mein Verl).",
+        "source": "https://scienceblogs.de/klausis-krypto-kolumne/2022/05/19/eine-verschluesselte-postkarte-aus-dem-jahr-1914/"
+      },
+      {
+        "who": "schmeh",
+        "role": "pointer",
+        "date": "2022-05-19",
+        "note": "Published the card on Cipherbrain, where it was solved.",
+        "source": "https://scienceblogs.de/klausis-krypto-kolumne/2022/05/19/eine-verschluesselte-postkarte-aus-dem-jahr-1914/"
+      }
+    ],
+    "key_file": "key.json",
+    "gaps": [
+      {
+        "item": "Val.",
+        "blocker": "too-short",
+        "detail": "The three signs allow Val., Vaz., Nal. and Naz. It occurs once without an expansion."
+      },
+      {
+        "item": "tät’ and Tod",
+        "blocker": "too-short",
+        "detail": "The strokes also allow dialect dät’ and the spelling tot. Neither form recurs in the same phrase."
+      },
+      {
+        "item": "Second m of komme",
+        "blocker": "illegible",
+        "detail": "The fourth sign resembles both 3 and 5. The sentence favors komme."
+      },
+      {
+        "item": "Kirchenkriegerl",
+        "blocker": "too-short",
+        "detail": "One quoted expression. The initial resembles both 7 and 9. There is no parallel to settle the reading or the joke."
+      },
+      {
+        "item": "Eynatten",
+        "blocker": "too-short",
+        "detail": "The signs favor this surname over Natter, but the y occurs only twice, and 2 and both upright strokes have other values. The card gives no second occurrence."
+      },
+      {
+        "item": "Last letters of kann and ungemütlich",
+        "blocker": "illegible",
+        "detail": "The signs are smeared at the right edge."
+      },
+      {
+        "item": "I., d., f. and K. in row 1",
+        "blocker": "too-short",
+        "detail": "Single letters. The phrase Ich danke für reizende Karte suggests them, and the 2022 solution expands them in the same way."
+      },
+      {
+        "item": "Törring or Dörring",
+        "blocker": "too-short",
+        "detail": "The flagged 1 gives d or t, and the name occurs once."
+      },
+      {
+        "item": "wir or mir",
+        "blocker": "too-short",
+        "detail": "The 3 gives both, and both mean “we” here."
+      },
+      {
+        "item": "Milli, Willi or Mizzi",
+        "blocker": "too-short",
+        "detail": "The signs permit all three. The phrase suggests a feminine name but cannot settle the spelling."
+      },
+      {
+        "item": "Zwirndli",
+        "blocker": "too-short",
+        "detail": "The ending favors dli. The fifth sign is heavy and no second occurrence confirms the nickname."
+      },
+      {
+        "item": "Blot at the lower edge",
+        "blocker": "needs-physical-access",
+        "detail": "The scan ends at the cut. It may be a stain."
+      }
+    ],
+    "fraction_read": 0.8558558558558559,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "replay.py: cipher groups without a bracket in reading.md, double-bracket spans only. Clear writing (20 Kr., 12°) is left out.",
+    "texts": [
+      {
+        "doc": "1914-06-09",
+        "label": "Postcard to Vera Dosch, Munich, 9 June 1914 (catalogue 5475)",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "de",
+        "state": "read in part",
+        "reading_review": {"grade": "B", "by": "PR review of #2057 (AI agent, for the maintainers); not a person", "date": "2026-12-17", "note": "Read reading.md and translation.md as German sentences: a thank-you for a card, 'Mutti schreib ich morgen', the Toerring children, the arrival of the Brunswick couple, a Herzneurose, the cold. Coherent period German with 16 doubtful words marked in brackets and consistent with the 2022 public solution, which was found after the reading."},
+        "summary": "The writer thanks Vera for a card, promises to write to Mutti tomorrow, describes the Törring (or Dörring) children and the Brunswick couple, and complains of a long-standing Herzneurose and of the cold.",
+        "read_share": 0.8558558558558559,
+        "cipher_markup": "⟦⟧",
+        "cipher_words": 111,
+        "holes": 16,
+        "note": "The 16 marked groups are four initials, Val., kann, tät’, Tod, komme, Kirchenkriegerl, Törringkinder, wir, Milli, Eynatten, ungemütlich and Zwirndli. No group is left unread."
+      }
+    ],
+    "first_break": false
+  }
+}

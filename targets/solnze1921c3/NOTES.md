@@ -109,3 +109,10 @@ Craig Vander Galien. Daniel Bourdeau and the Cyphersolver project identified the
 AI disclosure. OpenAI Codex recovered the keys, proposed readings and prepared the edition. Google Gemini worked on the structural analysis, checked readings and retranscribed selected scans. Claude Code coordinated the work. All model reviews were internal.
 
 Human review: Craig Vander Galien reviewed this reading. This statement applies to the earlier edition. The additional reading of 6920 has had internal model review.
+
+## Write-up check (15 Dec 2026)
+
+- Headline share: 59 of 152 estimated cipher words (38.8%), the documents counted as read in part only (README, "A reading must read"). The 65 of 169 above includes the documents marked decoded, not read.
+- replay.py no longer hashes profile.json or NOTES.md (ledger files that change after the edition); the other hashes are kept.
+- M316-042-0614 opened: the clear heading of No. 189 reads MAASENSTRASSE (the files had LAASENSTRASSE; corrected). The opening groups agree with texts/W3/tape.txt. Page crop cut from this frame.
+- Portraits: Lutovinov (Commons "File:Lutovinov YuKh.jpg", public domain) and Chicherin, for No. 461.
