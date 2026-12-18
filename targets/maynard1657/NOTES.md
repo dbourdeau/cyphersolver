@@ -1,6 +1,6 @@
 # maynard1657: Consul Maynard to Thurloe, Lisbon, 20 February 1657 N.S. (catalogue 4724)
 
-Status: read in part. 3 of 4 cipher words read with nothing supplied (Cadiz, Bucer twice); the first name, Nathaniel, is probable.
+Status: read in part. 2 of 4 cipher words read with nothing supplied (Bucer twice); the place, Cadiz, and the first name, Nathaniel, are probable.
 
 ## What it is
 
@@ -8,7 +8,7 @@ Thomas Maynard, English consul at Lisbon, to John Thurloe, Cromwell's Secretary 
 
 In 1657 England was at war with Spain, and Blake's fleet was blockading Cadiz (in April it destroyed the Spanish treasure fleet at Santa Cruz de Tenerife). Maynard reports that a Dutch ship is about to sail for a place written 158, carrying his earlier agent and an English merchant whose name is written in numbers; the merchant has lived sixteen years "in that place", will meet a friend at Faro and come back to the Algarve in three weeks. The numbers hide the two things Thurloe needed kept secret: where the spy was going and who he was.
 
-Maynard's own later letters give both away in clear: on 16/26 March 1657 "Mr. Bucer is departed, from whome I expect some certinge intelligence very speedilly" (Birch VI p. 118, Vol. xlviii p. 181), and on 18/28 April "Gen. Blake would not permit mr. Brucer to goe into Cadiz, which puts me nowe on seekinge another for that imploiment" (Birch VI p. 210, Vol. xlix p. 191). So the plan failed: Blake, blockading the port, would not let the merchant in.
+Maynard's own later letters give the name away in clear and point to the place: on 16/26 March 1657 "Mr. Bucer is departed, from whome I expect some certinge intelligence very speedilly" (Birch VI p. 118, Vol. xlviii p. 181), and on 18/28 April "Gen. Blake would not permit mr. Brucer to goe into Cadiz, which puts me nowe on seekinge another for that imploiment" (Birch VI p. 210, Vol. xlix p. 191). So the plan failed: Blake, blockading the port, would not let the merchant in.
 
 ## The system and the key
 
@@ -25,6 +25,8 @@ The key is partial: 11 letters and one code number (key.tsv). It is not alphabet
 - none: the text is Birch's 1742 print (British History Online, double-rekeyed), with every number legible; the manuscript was not seen, so a misprint in Birch cannot be ruled out. The 14 numbers of run2 end with the same five as run3, and both agree with the name in Maynard's later letters.
 
 ## Remaining gaps
+
+- The code number 158 (Cadiz) - blocker: too-short; it occurs once in this letter; inferred from context, not printed as an equivalence.
 
 - The given name Nathaniel - blocker: too-short; its letters n, a, t, h, i, l occur only in this name in the letter; it rests on the name pattern (control.py) and no clear source gives Bucer's first name.
 - The manuscript, Bodleian MS. Rawl. A. 47 p. 140 - blocker: needs-physical-access; Birch's print only.
