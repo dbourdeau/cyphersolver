@@ -1,6 +1,6 @@
 # Fernández Durán to the marqués de San Felipe, El Pardo 30 Nov 1718 (ACA, DECODE R10181; catalogue 355)
 
-Status: in progress (17 Dec 2026). A 122-entry key recovered from the ciphertext alone was sent in issue #2537 (Vincent Johansson, OrjanLax345, 16 Dec 2026) and filed here: applied to our transcription it decodes 457 of 520 groups (87.9%) into coherent Spanish about the arms and munitions shortage in Sicily (section "A key from the ciphertext alone" below). It is **not** tested: no held-out test has been run, 34 of the 120 entries in use are singletons, and the historical context was known. Not written up; no page.
+Status: in progress (17 Dec 2026). A key recovered from the ciphertext alone (122 entries as sent; 120 after the contributor dropped 60 and 663 on 17 Dec 2026) was sent in issue #2537 (Vincent Johansson, OrjanLax345, 16 Dec 2026) and filed here: applied to our transcription it decodes 457 of 520 groups (87.9%) into coherent Spanish about the arms and munitions shortage in Sicily (section "A key from the ciphertext alone" below). It is **not** tested: no held-out test has been run, 34 of the 120 entries in use are singletons, and the historical context was known. Not written up; no page.
 
 The despatch was unread until this key; the catalogue entry (355) still reads "attempted, open" and is to be corrected.
 
@@ -151,7 +151,8 @@ with these checks:
 - 63 groups (56 types) without a value; the 34 singleton entries and the four null codes whose values rest on context - blocker: workable; more text in the same code, or a held-out test with key from two pages and the third decoded (not run on 17 Dec 2026)
 - A held-out test of the key (none was registered before it was found) - blocker: workable; it needs the contributor's solver (not in the repository) or a new solver here; the one-part annealer of 28 Oct 2026 failed its control
 - The key against a contemporary source (the war-office code of 1718, San Felipe's deciphered register) - blocker: no-key-material; ACA Cajón 19 leg. 30 docs not on DECODE, AGS Guerra Moderna or Estado: not seen by anyone
-- How the key was found (anchors, use of the Sicily context), and where entries 60 and 663 come from - blocker: workable; asked of the contributor on 17 Dec 2026
+- How the key was found: answered on 17 Dec 2026 (issue #2537). Stage 1 used a one-part syllable skeleton with frequency anchors (163 de, 32 a, 544 que, 216 en, 222 es ...) and no topic words; stages 2-3 used a list of Sicily and Messina vocabulary and fixed nine entries by context (56, 189, 205, 231, 275, 387, 529, 533, 659), so those nine are not ciphertext-only evidence. 60 and 663 were leftovers and are dropped: 120 entries, 86 attested twice or more, 34 once. His three solver scripts are public in his repository (commit b8214bf) - blocker: workable; run the held-out test with them
+- The date: the contributor reads "El Pardo 1o. de Nov.e 1718" (1 November) on P1 and P3; the review of 17 Dec read 30 November - blocker: workable; recheck on the DECODE images before the DECODE entry is sent (he agrees to the DECODE submission with his name on the key, subject to the date)
 
 ## Escalation
 
@@ -164,7 +165,7 @@ with these checks:
 
 ## What would move it
 
-- A held-out test of the 122-entry key (two pages for the key, the third decoded) with a solver in the repository, and the contributor's account of how the key was found.
+- A held-out test of the key (two pages for the key, the third decoded), with the contributor's solver scripts (public since 17 Dec 2026) or a new solver here.
 - The rest of Cajón 19 leg. 30 (docs 4, 7, 9-14, 17, 18, not on DECODE): ACA reading room or PARES description.
 - The war secretariat's cipher of 1718 in AGS (Guerra Moderna or Estado), or San Felipe's deciphered register at Genoa.
 
