@@ -23,3 +23,11 @@ RIESCITO and MOTO (I.11 = m, I.15 = o, I.23 = r, I.29 = n, I.30 = t), which woul
 The key was found by the Gemini agent (17 Dec 2026), who ran the cipher numbers against Italian verse texts after the
 Dante, Petrarca, Byron, Foscolo, Manzoni (Ermengarda) and Berchet keys failed. The chorus 'Dagli atrii muscosi' is the
 second Manzoni key Mazzini used: the Ermengarda chorus of the same play is the key of mazzini1870giarrizzo.
+
+Source of the lines: Manzoni, Adelchi (Milano, Ferrario, 1822), Act III, chorus 'Dagli atrii muscosi', lines 1-12, as
+in the Edizione Nazionale of Manzoni's works; apostrophes and accents do not count (letters only).
+
+The same key opens two later letters (added after Claude checked them against the page images, 17 Dec 2026): to
+Federico Campanella, 9 January 1869, and to the Committee of Messina, 4 December 1869. The Messina letter is printed from
+Aurelio Saffi's copy, which glosses most cipher words in brackets ('L'inviato vi spiegherà la cifra'); the key agrees
+with Saffi's glosses on every word it reads.

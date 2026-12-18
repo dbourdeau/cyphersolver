@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
  "target": "mazzini1868lemmi",
- "title": "Giuseppe Mazzini to Adriano Lemmi, August 1868 (not catalogued): Manzoni's Adelchi chorus as key; a rising in the South, 100,000 francs, and a tip to speculate on falling government stock",
+ "title": "Three Mazzini letters of 1868-1869 in one key, Manzoni's Adelchi chorus (not catalogued): to Adriano Lemmi on money for a rising in the South, to Federico Campanella on the military element in Milan, to the Messina committee on a rising in Sicily",
  "documents": [
   {
    "id": "lemmi1868",
    "read": "read in part",
    "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXXVII, letter VMMMDCCLXXVII, pp. 155-159 (autograph: Museo del Risorgimento, Rome, fondo A. Lemmi)",
-   "date": "[London, August 1868]",
+   "date": "[London], 19 August [1868]",
    "year": 1868,
    "country": "Italy",
    "route": "Giuseppe Mazzini (London) to Adriano Lemmi (Florence)",
@@ -29,6 +29,62 @@
     "by": "llm from images",
     "source": "https://archive.org/details/scrittieditiedin87mazz",
     "notes": "Transcribed from the printed edition's page images (leaves n155-n156) by the Gemini agent and independently by Claude Opus 5.5; they agree at all 36 groups."
+   }
+  },
+  {
+   "id": "campanella1869",
+   "read": "read in part",
+   "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXXVII, letter VMMMDCCCXXXVI, pp. 248-250 (autograph: Istituto Mazziniano, Genoa)",
+   "date": "9 January 1869",
+   "year": 1869,
+   "country": "Italy",
+   "route": "Giuseppe Mazzini to Federico Campanella (Florence)",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 40,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/scrittieditiedin87mazz",
+    "notes": "Transcribed by Claude Opus 5.5 from the page image of p. 250 (leaf n247); 7 groups."
+   }
+  },
+  {
+   "id": "messina1869",
+   "read": "read in part",
+   "shelfmark": "Mazzini, Scritti, Ed. Naz. LXXXVIII, letter VMMMMXL, p. 254 (from Aurelio Saffi's copy, Museo del Risorgimento, Rome)",
+   "date": "[Lugano], 4 December [1869]",
+   "year": 1869,
+   "country": "Italy",
+   "route": "Giuseppe Mazzini (Lugano) to the Committee of Messina",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ]
+   },
+   "length": {
+    "tokens": 57,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/scrittieditiedin88mazz",
+    "notes": "Transcribed by Claude Opus 5.5 from the page image of p. 254 (leaf n267); 11 groups. The edition prints Saffi's glosses in brackets after most groups."
    }
   }
  ],
@@ -56,10 +112,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
+   "exists": "in print",
+   "found": "during attempt",
    "used": false,
-   "where": "The edition prints the numbers without decipherment (PRIOR_ART.md)."
+   "where": "Only for the Messina letter: the edition prints, from Aurelio Saffi's contemporary copy, a gloss in brackets after 9 of its 11 groups. The key was found and the Lemmi and Campanella letters read without any printed decipherment (PRIOR_ART.md)."
   },
   "inputs": [
    "images"
@@ -84,7 +140,7 @@
     "exhaustive search",
     "crib testing"
    ],
-   "what": "After the known Mazzini keys failed, the cipher numbers were run against Italian verse texts by the Gemini agent: Manzoni's Adelchi chorus of Act III, lines 1-12, gives Italian words throughout, also in the letter to the Messina committee of 4 Dec 1869.",
+   "what": "After the known Mazzini keys failed, the cipher numbers were run against Italian verse texts by the Gemini agent: Manzoni's Adelchi chorus of Act III, lines 1-12, gives Italian words throughout the Lemmi letter; the same key opens the letters to Campanella (9 Jan 1869) and to the Messina committee (4 Dec 1869).",
    "result": "worked"
   },
   {
@@ -93,7 +149,7 @@
    "technique": [
     "other"
    ],
-   "what": "Claude checked all 36 groups on the page images (pp. 158-159) and decoded them with its own decoder: the same output group for group.",
+   "what": "Claude checked all 54 groups of the three letters on the page images (pp. 158-159, 250 and 254) and decoded them with its own decoder; for Messina the key agrees with Saffi's bracketed glosses on every word it reads.",
    "result": "worked"
   },
   {
@@ -102,7 +158,7 @@
    "technique": [
     "statistical test"
    ],
-   "what": "31/31 checkable words with the real key; 2000 line-wise shuffles of the key give at most 2 (mean 0.07).",
+   "what": "44/44 checkable words with the real key (Lemmi 31, Campanella 4, Messina 9); 2000 line-wise shuffles of the key give at most 2 (mean 0.07).",
    "result": "worked"
   }
  ],
@@ -111,15 +167,15 @@
    "date": "2026-12-17",
    "model": "none",
    "file": "decryption.txt",
-   "tokens": 155,
+   "tokens": 252,
    "verdict": "not applicable",
    "notes": "Short Italian words; control.py is the test"
   },
   "class": "read in part",
   "key": "recovered",
   "method": "read with known key",
-  "method_basis": "The key text was recovered by a search of Italian verse; the system is Mazzini's known verse index (mazzini1870, mazzini1869clarina, mazzini1864brusco).",
-  "key_evidence": "Adelchi III 1-12 gives 31 whole Italian words that fit the clear text around them: iniziativa, in pugno nel sud, immediato, mi manca una .. mila franchi, riescito il moto rendere cento mila franchi, tre quattro cinque di prima avvertire, speculare su fondi che naturalmente ribassano; 'atrii' in line I is fixed by MANCA, RIESCITO and MOTO.",
+  "method_basis": "The key text was recovered by a search of Italian verse; the system is Mazzini's known verse index (mazzini1870, mazzini1869clarina, mazzini1864brusco). For the Messina letter a contemporary partial decipherment exists (Saffi's glosses, credited); the key reading was checked against it, not taken from it.",
+  "key_evidence": "Adelchi III 1-12 gives 31 whole Italian words that fit the clear text around them: iniziativa, in pugno nel sud, immediato, mi manca una .. mila franchi, riescito il moto rendere cento mila franchi, tre quattro cinque di prima avvertire, speculare su fondi che naturalmente ribassano; 'atrii' in line I is fixed by MANCA, RIESCITO and MOTO. The same key gives elem. milit. in Milano and tumulti (Campanella) and seguir. italiano, moto general. nell'isola, mess., animi, altrove (Messina, matching Saffi's glosses).",
   "verification": [
    "key confirms",
    "matched control"
@@ -128,9 +184,15 @@
   "credits": [
    {
     "who": "williamsv",
-    "role": "solution",
+    "role": "new cipher with solution",
     "date": "2026-12-17",
     "note": "William L. L. Williams V, with Google Gemini (key) and Anthropic Claude (transcription, checks)."
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1869",
+    "note": "Aurelio Saffi's copy of the Messina letter (Museo del Risorgimento, Rome) glosses most cipher words; printed in Ed. Naz. LXXXVIII p. 254."
    }
   ],
   "contribution": [
@@ -138,21 +200,31 @@
    "transcription"
   ],
   "key_file": "key.tsv",
-  "fraction_read": 0.861,
+  "fraction_read": 0.815,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "31 of 36 cipher words read with nothing supplied; 2 with one supplied letter (que[s]ta, avertir[e]); 3 holes (g11, g15, g20). Mazzini's own ', etc.' abbreviations count as read.",
+  "fraction_read_source": "44 of 54 cipher words read with nothing supplied (Lemmi 31/36, Campanella 4/7, Messina 9/11); 2 with one supplied letter (que[s]ta, avertir[e]); 8 holes. Mazzini's own ', etc.' abbreviations count as read.",
   "gaps": [
    {
-    "item": "g11 (atcv; moto if line I), g15 (sprd), g20 (sn)",
+    "item": "lemmi g11 (atcv; moto if line I), g15 (sprd), g20 (sn)",
     "blocker": "needs-physical-access",
     "detail": "The autograph in the Museo del Risorgimento, Rome, would show whether the numbers are misprinted or Mazzini's slips (g11 looks like a left-out 'I.' marker)."
+   },
+   {
+    "item": "campanella g04 (gir), g05 (dudgirni), g06 (sccolai)",
+    "blocker": "needs-physical-access",
+    "detail": "g05 is near 'due giorni' (I.27 for I.28, and an o missing); the autograph in the Istituto Mazziniano, Genoa, would show whether the numbers are misprinted."
+   },
+   {
+    "item": "messina g06 (selura; Saffi 'seguiranno'), g09 (etn; Saffi 'Palermitano?')",
+    "blocker": "needs-physical-access",
+    "detail": "The edition prints Saffi's copy, not the autograph; copying slips are likely (g06 gives segura if 5 is read 6)."
    }
   ],
   "texts": [
    {
     "doc": "lemmi1868",
-    "label": "VMMMDCCLXXVII to Adriano Lemmi, [London, August 1868]",
+    "label": "VMMMDCCLXXVII to Adriano Lemmi, [London], 19 August [1868]",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading.md",
@@ -164,6 +236,36 @@
     "read_share": 0.861,
     "summary": "Mazzini tells his banker he holds a rising in the South in his hand and lacks some thousands of francs; he offers backers either 100,000 francs once the rising succeeds or three to five days' warning so they can speculate on government stock that will fall.",
     "note": "5 holes in 36 cipher words (2 of them single supplied letters)."
+   },
+   {
+    "doc": "campanella1869",
+    "label": "VMMMDCCCXXXVI to Federico Campanella, 9 January 1869",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read in part",
+    "cipher_words": 7,
+    "holes": 3,
+    "read_share": 0.571,
+    "summary": "Mazzini hears that the military element in Milan, fearing ruin, plans a move within days; he expects it to fail, but if it spreads, riots elsewhere should split the government's forces.",
+    "note": "3 holes in 7 cipher words."
+   },
+   {
+    "doc": "messina1869",
+    "label": "VMMMMXL to the Committee of Messina, [Lugano], 4 December [1869]",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read in part",
+    "cipher_words": 11,
+    "holes": 2,
+    "read_share": 0.818,
+    "summary": "Mazzini is sure the mainland will follow if the rising in the Island is general, and asks Messina for a solemn answer on whether it will follow; if so, it should stir minds elsewhere too.",
+    "note": "2 holes in 11 cipher words; Saffi's glosses printed in brackets."
    }
   ]
  }
