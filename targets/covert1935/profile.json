@@ -71,7 +71,7 @@
     {"date": "2026-12-15", "kind": "verification", "what": "Nine more relations agree. Recovered the key again from the second pass. Tested both directions and bases 2 through 36 by exact elimination.", "result": "worked"},
     {"date": "2026-12-15", "kind": "reading", "what": "Replayed the key and counted only firm numerical positions. Preserved all uncertain shapes.", "result": "partial"}
   ],
-  "outcome": {
+  "outcome": {"validation": {"date": "2026-12-18", "verdict": "not applicable", "notes": "digits, not language: the n-gram comparison does not apply to a numerical worksheet; the checks are exact arithmetic closure (15 relations, 9 not used in the fit), the synthetic control ledger (control.py) and the base and direction elimination (verify.py), in NOTES.md"}, 
     "class": "read in part",
     "method": "key recovered from ciphertext-only",
     "key": "partial",

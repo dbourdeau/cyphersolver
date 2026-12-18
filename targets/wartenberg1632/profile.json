@@ -39,7 +39,7 @@
   "types": [
    "monoalphabetic"
   ],
-  "summary": "One sign per letter in a set of 17 signs (digit shapes, Greek-like shapes, a cross); several signs stand for two or three letters (+ r/t, w s/f, c c/z, m u/v/w, 8 i/ü/y, E e/ö). Word division kept; no code words seen.",
+  "summary": "One sign per letter in a set of 17 signs (digit shapes, Greek-like shapes, a cross); several signs stand for two or three letters (+ r/t, w s/f, c c/z, m u/v/w, 8 i/ü/y, E e/ö, 1 o/ö). Word division kept; no code words seen.",
   "symbol_kind": "digits and symbols",
   "distinct_symbols": 17,
   "diacritics": {
@@ -118,7 +118,7 @@
    "result": "worked"
   }
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-18", "verdict": "not applicable", "notes": "Polyphonic alphabet (seven of the 17 signs carry two or three letters), so the letter-model test does not apply; the key was taken from the clerk's marginal decipherment and checked by leaving one run out (647 of 648 letters) and 200 random word pairings (mean 0.833, max 0.863, real 0.998; heldout.py)"}, 
   "class": "read",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",

@@ -14,6 +14,62 @@
    ],
    "rows": [
     {
+     "target": "**Filippo Torniello (Casale Monferrato) → Francesco Guicciardini**, Archivio Guicciardini, Carte di F. Guicciardini XXI.11 f. 578r, Museo Galileo Thek@ unit 3514; edition no. 3249 (catalogue item 4145, class C, removed; contributed by William L. L. Williams V with Anthropic Claude, PR #2590)",
+     "date": "26 Sept 1526",
+     "landed": "17 Dec 2026",
+     "extent": "complete (1 of 1 cipher word, 11 of 11 signs)",
+     "result": "**Key recovered from ciphertext-only**: one word of eleven made-up signs in a clear letter, one sign per letter, pattern ABCDBEFGHCB (signs 2 = 5 = 11, 3 = 10); of 463 Italian municipality names of eleven letters (ISTAT) only Borgomanero fits, in the Novarese the sentence names; loosening any one repeat gives no Novarese place; blind sheet TN (answer key hashed before) confirmed the repeats, 5 of 5. *andare in Novarexe et meterme in Borgomanero dove faro piu numero di gente potro*: Torniello will base himself there to raise men. The 2025 edition calls the word undeciphered. Open: nothing in the cipher; signs 10 and 11 are the doubtful repeats.",
+     "where": "[`targets/torniello1526/`](targets/torniello1526/) · [write-up](https://cyphersolver.com/torniello1526.html)"
+    },
+    {
+     "target": "**Malisudan (Khartoum) to Ferasudan (Cairo), telegram 672**, five five-letter cipher groups between two dictionary code words, Durham University Library, Abbas Hilmi II papers, HIL/65/1122, frame 310 left (catalogue 2909; contributed by Andrew Beling, PR #2162)",
+     "date": "26 Feb 1914",
+     "landed": "13 Dec 2026",
+     "extent": "none (key obtained, text not read)",
+     "result": "**Key recovered from ciphertext-only**: a reciprocal letter substitution on the keyword WINDSOR with I and J merged, found by Andrew Beling with AI agents in a search of 414,123 keyword alphabets scored on the 25 cipher letters (construction taken from the earlier Sudan tables, among them Brice Dudout's 1908-09 alphabet); first on the image-favoured transcription, none of 199 position shuffles reached its score; in-sample fit, `_validate.py` too short; the May 1913 keys and the Sirdar key fail. **Decoded, not read**: ZHOWELLSREEXAMINATIONSTOP, probably “Howell's re-examination. Stop.”; 2 of 5 cipher words certain (40%). Open: the dictionary code words Aglossa and fistularia, the name HOWELLS and the opening Z (probably a framing sign), and any independent test of the key.",
+     "where": "[`targets/sudan1914/`](targets/sudan1914/) · [write-up](https://cyphersolver.com/sudan1914.html)"
+    },
+    {
+     "target": "**Pencil letter on Goncharov, Kyiv, c. 1919**, to comrades Rozan[?] and Drobin[?], signed P. Pash[k]o[v]skii?, TsDAHOU, Kyiv, f. 1, op. 18, spr. 48, f. 10r–v, viewer images 17–18 (catalogue 9617; contributed by Craig Vander Galien, PR #2270)",
+     "date": "undated, c. 1919 (from the file)",
+     "landed": "13 Dec 2026",
+     "extent": "none (key obtained, text not read)",
+     "result": "**Key recovered from ciphertext-only**: two-digit letter substitution in rows descending from left to right, with homophones (several at +16 and +35 from the base values, local only); 32 values fitted on the recto alone, with no period key or parallel text, then held fixed: 88 of 100 verso pairs map and the verso gives неправомочним in full (local file order only, no public freeze); four structural predictions and nine later guesses kept apart; language-score z = +15.00 against 9,999 letter permutations; `_validate.py` passes (−2.899 against −3.460 for the best shuffled refit). **Decoded, not read**: 15 of 35 cipher words secure (42.9%); the writer asks that Goncharov be brought before a party court (Гончарова партийному суду, строго наказать за) and apparently declines to order a seal as unauthorized. Open: the verbs of the request, the join at the page turn, instructions, departure, seal and signature, and the names, none securely identified.",
+     "where": "[`targets/pashkovskii1919/`](targets/pashkovskii1919/) · [write-up](https://cyphersolver.com/pashkovskii1919.html)"
+    },
+    {
+     "target": "**MIR 95420, radio 159 for Krasin via Reval**, Soviet radio telegram to the Russian delegation at Jurieff, Polish intercept, CAW-WBH I.301.8.665/1 PDF pp. 105–106 (catalogue 9561; contributed by Craig Vander Galien, PR #2275)",
+     "date": "10 Dec [1919]",
+     "landed": "14 Dec 2026",
+     "extent": "none (key obtained, text not read)",
+     "result": "**Key recovered from ciphertext-only**: a single columnar transposition of Russian in Latin letters, 21 columns, 420 reconstructed positions (385 letters, 35 blanks); the order was fitted by annealing a noise-aware Russian four-letter model on rows 0–13, saved, and scored on rows 14–19 (z = +3.75 against random orders; contributor's record, no public freeze); the order of sibling radio 1545 (8529) fails. The extract it shows, from order no. 18 of the Northwestern Army on a rear area from the Narova through Narva to Lake Peipus, is printed in *Вестник Северо-Западной армии* no. 135, 3 Dec 1919, found after the key (longest common subsequence 55 against a random maximum of 44, z = +9.37). **Decoded, not read**: 10 of an estimated 61 words exact (16.4%). Open: illegible and overstruck groups, a damaged name and `xfrankax`, the continuation lost to interference.",
+     "where": "[`targets/mir1919no159/`](targets/mir1919no159/) · [write-up](https://cyphersolver.com/mir1919no159.html)"
+    },
+    {
+     "target": "**Eugenio Martínez (Chihuahua) → Álvaro Obregón, telegram no. 2425**, service no. 18, FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inv. 786 (10), ff. 435–437, UNM item 6705 pp. 16–18 (not in the catalogue; contributed by Craig Vander Galien, PR #2277)",
+     "date": "26–27 Nov 1923",
+     "landed": "14 Dec 2026",
+     "extent": "none (key obtained, text not read)",
+     "result": "**Key recovered from ciphertext-only**: four bands of 26 cells counting forward through A–Z from Y, U, Q and W at 01, 27, 53 and 79 (the four-band family documented by Prabal Gupta and impossiblebearclaw); an exhaustive search of all 456,976 standard settings on the first 34 groups selected YUQW (the second run was visible, no public freeze; on the second run alone YUQW ranks 26th because of the doubtful 84; both runs together rank it first); 99 shuffled refits never reach the second-run prediction (−2.45948 against best −3.34296); UNM 6707 pp. 36–37, a different wire of 7 Dec 1923 with a red draft, agrees at 120/120 letters outside the variant complicación/complicidad and fixes W; `_validate.py` too short. **Decoded, not read**: 6 of 11 cipher words secure (54.5%): *cuenta* and *prórroga por ocho días más*; open: four damaged words after *cuenta* and the first word after *y mañana*, repeated on all three impressions (needs a separate draft or received copy).",
+     "where": "[`targets/martinez1923/`](targets/martinez1923/) · [write-up](https://cyphersolver.com/martinez1923.html)"
+    },
+    {
+     "target": "**Kiwer no. 305, Red Army radiogram**, mobilization directive concerning political workers, Polish intercept, CAW-WBH I.301.8.665/1 PDF pp. 53–58, fols. 52–57 (not in the catalogue; contributed by Craig Vander Galien, PR #2337)",
+     "date": "[27/28 Mar] 1921 (inferred); Polish relay marks 2–3 Apr 1921",
+     "landed": "14 Dec 2026",
+     "extent": "none (key obtained, text not read)",
+     "result": "**Key recovered from ciphertext-only**: figures run together and cut into threes, the first two giving a Russian letter (34 pairs for 27 letters, some letters with two pairs) and the third skipped; the indicator КИВЕР failed as a keyword; the table was fitted by simulated annealing on p. 55 alone, sealed, and applied unchanged to pp. 56–58, where it beats 10,000 letter shuffles and 10,000 alphabet permutations (contributor's record, no public freeze); `_validate.py` passes (−2.857 against −3.713 for the best shuffled refit). **Decoded, not read**: 37 of an estimated 99 cipher words sure (37.4%), 62 holes; words only, among them мобилизационное предписание, политработников, имя, возраст, работал. Open: the address and issuing office, worn and interrupted strips, pairs without a value, earlier Polish translations in I.301.8.645 and 659 (not scanned).",
+     "where": "[`targets/kiwer1921/`](targets/kiwer1921/) · [write-up](https://cyphersolver.com/kiwer1921.html)"
+    },
+    {
+     "target": "**John Raphael Covert → himself**, daybook calendar page for Sunday 15 to Tuesday 17 September (probably 1946), known only from the reproduction on the inside front cover of Leo G. Mazow, *John Covert Rediscovered* (2003), scan n1; original probably Philadelphia Museum of Art Archives, John Raphael Covert Papers, JRC box 6, folder 2, not checked (catalogue item 1287, class B, stays open for the volumes; contributed by obvioussss, PR #2472)",
+     "date": "15–17 Sept (prob. 1946)",
+     "landed": "15 Dec 2026",
+     "extent": "partial (378 of 400 sign positions, 94.5%; 51 of 64 amounts entire; figures only)",
+     "result": "**Key recovered from ciphertext-only**: 14 private shapes are the ten decimal digits, one per sign, left to right (0 has two crosses and a fork, 3 and 9 two shapes each); six additions and subtractions shown by the layout leave one nonzero assignment, nine further relations come out exactly, a second transcription gives the same key, only base ten read left to right admits a solution, and a synthetic ledger with the same shape is solved by the same search. On Tuesday 65 + 65 + 35 = 165 beside the calls; a running figure rises from 4,998 by 963 to 5,961, which enters a seven-place account (5,993,052). Open: units, decimal point and purposes of the accounts, 22 uncertain places, the words and labels (not attempted), the year, and the key sheet listed at JRC box 1, folder 23 (not seen).",
+     "where": "[`targets/covert1935/`](targets/covert1935/) · [write-up](https://cyphersolver.com/covert1935.html)"
+    },
+    {
      "target": "**Lennart Torstenson, Alexander Erskein, George I and Sigismund Rákóczi**, six ciphered enclosures of 1645 (Bil. N:o 5, 15, 23, 26, 29, 30) filed with the letters to Queen Christina, Riksarkivet SE/RA/1133/1133.08/17, R0001382 images 35, 37, 63, 79, 83-84, 86, 88 (not catalogued; contributed by Viktor Kvant with AI agents, PR #2335)",
      "date": "Jul 1645",
      "landed": "14 Dec 2026",
@@ -2205,6 +2261,14 @@
    ],
    "rows": [
     {
+     "target": "**Odd Fellows ritual booklet (1908) → Bureau of Investigation, Washington**, chapter captions in first-letter code copied in Florence Skadden's report of 8 July 1919, NARA RG 65, M1085 roll 324, frames 0060-0061, case 7510 (catalogue 3643; contributed by William L. L. Williams V, PR #2591)",
+     "date": "8 Jul 1919",
+     "landed": "17 Dec 2026",
+     "extent": "complete (26 of 26 letters)",
+     "result": "**Key recovered based on plaintext from external sources**: a first-letter code; the repeated O T D O is 'or the degree of' after First, Second and Third Degree, followed by the Odd Fellows virtues in order; The Unwritten Work; Initiatory; the Degrees of Friendship, Brotherly Love and Truth. no shuffle in 20,000 fits more than 1 of the 6 parts of the degree pattern. An Odd Fellows lodge ritual book of 1908, which the Bureau and Military Intelligence did not identify; the WWI Cipher Repository listed it as 'Code not identified' on 16-17 Dec 2026, and by 18 Dec carried the same reading by Vincent Johansson (December 2026); which came first cannot be told.",
+     "where": "[`targets/oddfellows1908/`](targets/oddfellows1908/) · [write-up](https://cyphersolver.com/oddfellows1908.html)"
+    },
+    {
      "target": "**Torcy → the French plenipotentiaries at Geertruidenberg (d'Huxelles, Polignac)**, Versailles; intercepted, BL Add MS 61575 ff. 38–41, DECODE R8755 (contributed by prinz-ai, issue #2665)",
      "date": "3 Apr 1710",
      "landed": "18 Dec 2026",
@@ -2627,6 +2691,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Count Johann of Hohenzollern-Sigmaringen (Munich) → Franz Wilhelm von Wartenberg, Bishop of Osnabrück**, Niedersächsisches Landesarchiv, Abt. Osnabrück, Rep 100 Abschnitt 1 Nr. 43, fol. 493r–v, NLA images 0500–0501 (catalogue item 601, class C, removed; contributed by William L. L. Williams V with Anthropic Claude, PR #2544)",
+     "date": "26 Feb 1632",
+     "landed": "17 Dec 2026",
+     "extent": "complete (98 of 98 cipher words)",
+     "result": "**Key recovered based on adjacent plaintext**: seven passages in a sign cipher of 17 signs (digit and Greek-like shapes, a cross, a circle), one per letter with word division kept, seven signs carrying two or three letters (+ r/t, w s/f, c c/z, m u/v/w, 8 i/ü/y, E e/ö, 1 o/ö); rebuilt by aligning each passage with the receiving clerk's marginal decipherment; leaving one passage out gives 647 of 648 letters; 200 random word pairings 0.833 (max 0.863) against 0.998; nine doubtful signs read blind. Sender and date from the signed verso (the catalogue had either direction). Hohenzollern passed Wartenberg's Brussels letters of 31 Jan and 6 Feb to the Elector of Bavaria, who thanks him; Munich awaits the answer to his negotiation at Brussels; on *das Haubtwerckh* the Electors of Bavaria and Cologne have set out their opinion in full. The clerk normalised the spelling but read every word right. Open: nothing in the cipher; the clear German read for context only.",
+     "where": "[`targets/wartenberg1632/`](targets/wartenberg1632/) · [write-up](https://cyphersolver.com/wartenberg1632.html)"
+    },
     {
      "target": "**Charles Whitworth (Moscow) → Henry Boyle, Secretary of State**, the relation and the private letter of 22 Sept / 3 Oct 1708 and the despatch of 1/12 Sept 1708, The National Archives SP 91/5, stamped ff. 90, 110 (received originals, the office's decipherment above the groups), 114, 112, 49 (bare duplicates) (catalogue 863: SP 91/5/298 matched, the SP 91/6 items stay open in it; contributed by Andrew Beling with AI agents)",
      "date": "Sept–Oct 1708",
@@ -4539,6 +4611,14 @@
    ],
    "rows": [
     {
+     "target": "**Giuseppe Mazzini (Lugano) → unnamed 'Fratelli'**, letter VMMMDCCCXCIII, Mazzini, Scritti, Edizione Nazionale vol. LXXXVII (Epistolario LIV) pp. 335-336, from the autograph in the Museo del Risorgimento, Rome (catalogue 11064; contributed by William L. L. Williams V, PR #2606)",
+     "date": "May 1869",
+     "landed": "17 Dec 2026",
+     "extent": "partial (11 of 14 cipher words)",
+     "result": "**Read after matching with key from external sources**: Berchet's Clarina, stanza 1, the key Mazzini names for his Naples correspondence on 3 May 1870 (vol. LXXXIX p. 162); 38 of 46 numbers give the reading's letter, 2,000 shuffled keys at most 2 words. The rising set for mid-August, with the following of Genoa, Milan and the Centre assured; work to be pushed in Salerno. Open: two places (vlr, maod) and one misprint (Gen[ova]), the bare number code; the autograph not seen.",
+     "where": "[`targets/mazzini1869clarina/`](targets/mazzini1869clarina/) · [write-up](https://cyphersolver.com/mazzini1869clarina.html)"
+    },
+    {
      "target": "**Giuseppe Mazzini (London, Lugano, Pisa) → Adriano Lemmi (Florence), Federico Campanella and the Sicilian committees**, six cipher letters, Edizione Nazionale vols. LXXXVII, LXXXVIII, XCI, letters VMMMDCCLXXVII, VMMMDCCCXXXVI, VMMMMXII, VMMMMXL, VMMMMDCXLIX, VMMMMDCLXXVII (not catalogued; contributed by William L. L. Williams V, PR #2654)",
      "date": "19 Aug 1868 - 27 Feb 1872",
      "landed": "17 Dec 2026",
@@ -5393,6 +5473,22 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Unidentified writer \"Fränz\" (Dortmund) → Fritz Salmen (Dortmund, am Hafen)**, picture postcard of the Kriegerdenkmal with the whole message in numbers, Tobias Schrödel collection, HCPortal 1089, cpc_1902-05 fritzsalmen-34 (catalogue 7177, class C, removed; contributed by impossiblebearclaw, PR #2524; DECODE not checked)",
+     "date": "May 1902",
+     "landed": "16 Dec 2026",
+     "extent": "partial (34 of 38 cipher words, 89.5%; 4 holes)",
+     "result": "**Deciphered with a published key**: the Salmen number alphabet (a=1 to z=25, i and j as 9, two ticks over 1 or 20 for ä or ü; Gerry and Lisa 2020, offgramercy, CrackCiphers 134), already applied to this card in Eugen Antal's HCPortal report (3 Nov 2026), which reads the main message. A sweep of number alphabets on L1–L5 picks the same alphabet; a new transcription from the full-size scan adds lieb, deine … Fränz and ja, lieb?. Replay 34 of 37 words with values are the key's output; letter-model test z 9.4 against random keys (6 shuffled refits only); the frozen held-out test on L6–L7 and U1–U2 (RFC 3161, 16 Dec 2026) scored 0.6034 against a best control of 0.4310 and a bar of 0.6810: not validated. \"Mein lieber Fritz! Auch heute Mittag hatte ich nicht das Vergnügen, dich zu sehen … Wirst du heute Abend kommen? Erwarte dich sehnsuchtsvoll.\" Open: the word after deine and the last letter of sehnsuchtsvol[l] under the portal watermark, the end of U1 under a printed leaf; no person has collated the numbers against the card.",
+     "where": "[`targets/salmen1902/`](targets/salmen1902/) · [write-up](https://cyphersolver.com/salmen1902.html)"
+    },
+    {
+     "target": "**Álvaro Obregón (Ciudad Juárez) → Plutarco Elías Calles (Agua Prieta)**, FAPECFT Fondo Álvaro Obregón inv. 81 fol. 35, UNM item 507 p. 35 (catalogue item 5774, class B, removed; transcription, blind table recovery and reading by impossiblebearclaw, PR #2587)",
+     "date": "10 May 1916",
+     "landed": "17 Dec 2026",
+     "extent": "complete (5 of 5 cipher words, 29 of 29 groups)",
+     "result": "**Read with known key**: the four-row digit table LFVC (signs 01–26, 27–52, 53–78, 79–99 counting through A–Z from L, F, V, C), named for this telegram by Craig Vander Galien in PR #1902 without a reading, and recovered again blind as first of all 456,976 start-letter combinations on the 16-group second run; 0 of 200 shuffled refits reach it; the pre-registered held-out test on the 13-letter first run (RFC 3161) is **not validated** (0.8462 against a best control of 0.9231), and `_validate.py` calls the text too short. Obregón has Calles's message relaying General Estrada's, on the *falta de parque* (lack of ammunition); they must wait a few days *para remitírselos*. Open: Fabela, *Documentos históricos* XII, and Narváez 2019 not checked; no person compared the transcription with the scan.",
+     "where": "[`targets/obregon1916_calles/`](targets/obregon1916_calles/) · [write-up](https://cyphersolver.com/obregon1916_calles.html)"
+    },
     {
      "target": "**Sir John A. Macdonald → W. C. Van Horne (Montreal)**, press copy of a Slater-coded telegram, 13 May 1891, LAC MG 26 A letterbook p. 42, e008468095 (LAC 557813; not a catalogue entry; contributed by Craig Vander Galien, PR #2060)",
      "date": "13 May 1891",

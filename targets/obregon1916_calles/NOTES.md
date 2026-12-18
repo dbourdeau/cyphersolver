@@ -71,4 +71,4 @@ target: clean share 0.5, worst 5774 0.5, shapes {'reading': 1}, translated 1/1
 ```
 
 ## Transcription doubts
-- none: all 29 two-digit groups on folio 35 are crisp typewriter print with 0/29 Pass A vs Pass B discrepancies and 29/29 exact key matches; the clear-text letter `d` in `el del Gene-` is faint but legible on the 400 DPI scan, and six digits misread in the low-resolution catalogue vetting note (21/33/77/16/05/58) were settled directly on the 400 DPI 3x audit plate.
+- none: all 29 two-digit groups on folio 35 are crisp typewriter print with 0/29 Pass A vs Pass B discrepancies and 29/29 exact key matches; the clear-text letter `d` in `el del Gene-` is faint but legible on the 400 DPI scan, and six groups misread in the low-resolution catalogue vetting note (21/33/77/16/05/58) were settled directly on the 400 DPI 3x audit plate.
