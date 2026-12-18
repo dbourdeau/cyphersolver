@@ -239,6 +239,13 @@
    ]
   },
   {
+   "id": "museumsstiftung",
+   "name": "Museumsstiftung Post und Telekommunikation",
+   "kind": "archive",
+   "url": "https://onlinesammlung.museumsstiftung.de/",
+   "note": "Published the numbered alphabet and its reading of the Kottler-Friehs postcard of 13 November 1900 (4.2019.873), the key that deciphers the card of 29 October 1900."
+  },
+  {
    "id": "nicholas-gessler",
    "name": "Nicholas Gessler",
    "kind": "person",
@@ -3622,8 +3629,8 @@
   "name": "prinz-ai",
   "kind": "person",
   "github": ["prinz-ai"],
-  "bio": "AI-assisted letter substitution plus Bentley's Complete Phrase Code reading of Hussey's Moscow telegram of 24 July 1932, and a key for Leopold I's cipher letter of 1680 (Dec 2026).",
-  "note": "Issue #2498 (15 Dec 2026): the reciprocal 13-pair letter substitution and the Bentley's Complete Phrase Code lookups that read 26 of 29 groups of Hussey's telegram R29 (catalogue 7141; hussey1932). Issue #2501 (15-16 Dec 2026): a key for Leopold I's cipher letter to Charles II of 14 April 1680 (catalogue 1599; leopold1680), asked to be credited as 'prinz and GPT-6.3 Astra', on this project's transcription; worked with OpenAI ChatGPT / Codex (GPT-6 family). Issue #2600 (17 Dec 2026): the key (a 162-form syllabary of bases with vowel marks) and the reading of Cardinal Giulio de' Medici's cipher letter of 14 May 1522 (catalogue 2395; medici733), credited as 'prinz and GPT-6.3 Astra', on minimumnz's transcription. Credited by his GitHub handle; he gives no other name."
+  "bio": "AI-assisted letter substitution plus Bentley's Complete Phrase Code reading of Hussey's Moscow telegram of 24 July 1932, a key for Leopold I's cipher letter of 1680, and a partial key for von der Hellen's 1756 code from his October 1756 postscript (Dec 2026).",
+  "note": "Issue #2498 (15 Dec 2026): the reciprocal 13-pair letter substitution and the Bentley's Complete Phrase Code lookups that read 26 of 29 groups of Hussey's telegram R29 (catalogue 7141; hussey1932). Issue #2501 (15-16 Dec 2026): a key for Leopold I's cipher letter to Charles II of 14 April 1680 (catalogue 1599; leopold1680), asked to be credited as 'prinz and GPT-6.3 Astra', on this project's transcription; worked with OpenAI ChatGPT / Codex (GPT-6 family). Issue #2600 (17 Dec 2026): the key (a 162-form syllabary of bases with vowel marks) and the reading of Cardinal Giulio de' Medici's cipher letter of 14 May 1522 (catalogue 2395; medici733), credited as 'prinz and GPT-6.3 Astra', on minimumnz's transcription. Issue #2665 (18 Dec 2026): the key (285 values) and reading of Torcy's letter of 3 April 1710 (R8755; geertruidenberg) from the French minute in AE 54CP/223, credited as prinz and GPT-6.3 Astra. Issue #2666 (18 Dec 2026): a partial key (493 written forms) for von der Hellen's 1756 code, from the 12 Oct 1756 postscript and its French copies (Fagel 5184, 5183, 5181), and the reading in part of his letter of 7 Sep 1756 (R1049; catalogue 214; hellen1756), credited as prinz and GPT-6.3 Astra. Credited by his GitHub handle; he gives no other name."
  },
   {
    "id": "kubafracek",
@@ -3681,7 +3688,7 @@
   "bio": "Published modern decryptions of WWI field messages on ww1ciphers.com, among them the 1915 Western Front transposition 3131 and the Ubchi-type messages 3135, 3136 and 3138.",
   "kind": "person",
   "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150305-ma-v-pa-1500-double-transposition",
-  "note": "Prior solution on ww1ciphers.com (December 2026): the modern decryption of 3131 (eiserneskreuz1915) and of 3135, 3136 and 3138 (ubchi1915), found here on 16 December 2026 after the independent readings; priority unknown."
+  "note": "Prior solution on ww1ciphers.com (December 2026): the modern decryption of 3131 (eiserneskreuz1915) and of 3135, 3136 and 3138 (ubchi1915), found here on 16 December 2026 after the independent readings; priority unknown. Also the modern decryption of 3643 (oddfellows1908, Odd Fellows code booklet), seen here on 18 December 2026, after PR #2591 (17 December) had published the same reading; order of the work unknown."
  },
  {
   "id": "markallan",
@@ -3699,6 +3706,28 @@
   "github": ["drew2apps"],
   "aliases": ["drew2apps", "D. Carlson"],
   "note": "Zenodo 10.5281/zenodo.25096001 (v1.0, 11 Dec 2026; concept DOI 10.5281/zenodo.25096000): the five enciphered Itō-papers telegrams of NDL folder 344 read with the fold i <-> 22 - i (mod 45) of the 45-kana iroha; made with AI tools (Anthropic Claude) under his direction."
+ },
+ {
+  "id": "wicoff",
+  "name": "Joshua Wicoff",
+  "kind": "person",
+  "url": "https://orcid.org/0009-0004-8884-2305",
+  "github": ["jowicoff"],
+  "aliases": ["jowicoff", "J. Wicoff"],
+  "note": "Key and reading of the cipher runs in Puccio Pucci's letter to Cosimo de' Medici, 21 Feb 1437/8 (ASF MAP XLIV doc. 21, catalogue 2566, pucci1438), with OpenAI ChatGPT under his direction; Zenodo 10.5281/zenodo.25364206 (v1.0, 17 Dec 2026); issue #2664."
+ },
+ {
+  "id": "vazquezprada",
+  "name": "Miguel Vázquez-Prada Baillet",
+  "kind": "person",
+  "url": "https://orcid.org/0000-0002-3268-4297",
+  "github": [
+   "miguelvb"
+  ],
+  "aliases": [
+   "miguelvb"
+  ],
+  "note": "Issue #2680 (18 Dec 2026; claim #2453): Pedro Ronquillo to Balbases, London, December 1675 (catalogue 4029-4032, targets/ronquillo1675b): two AI-session transcriptions, key recovered from the ciphertext by simulated annealing and hand completion, held-back test (failed as registered), faithful reading and English translation, made with Claude Code sessions under his direction; Zenodo 10.5281/zenodo.25240937."
  }
 ]
 }

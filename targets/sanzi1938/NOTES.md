@@ -58,7 +58,7 @@ is on the images):
   2-8 left blank.
 - Column 1 covers only a narrow band around each example: 9380 onwards (11 digits), 21080 onwards (12 digits) and
   234085700 onwards (16 digits), six hundred to seven hundred values per section. A real five-character telegram
-  has a nine-digit high part; a table covering all of them would need about ten million rows.
+  has a nine-digit high part; a table covering all of them would need about a billion rows (some seventeen million pages of six tables).
 
 So as filed, the secret lies in the divisor and in which page and table hold a value. A working table would have
 to scramble the digit columns and the order of the high parts, and would still grow with the length of the

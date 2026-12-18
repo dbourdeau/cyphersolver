@@ -3,7 +3,7 @@
 Status: checked on the archive scans 15 Dec 2026 (section below); proposed read. Round-33 review, 10 Dec 2026: All 87 code words of the eleven amounts decode with a 34-word digit
 table and the amounts check arithmetically to the cent, but nothing could be compared with the archive from here: the
 Blinken OSA hosts (fec.osaarchivum.org, iiif.archivum.org) are refused by this session's network proxy, so the
-telex, the nine pen-decoded sibling telexes that give most of the table, and the clear reply MUN-196 are the
+telex, the eight pen-decoded sibling telexes that give most of the table, and the clear reply MUN-196 are the
 contributor's transcriptions only. A proxy refusal is not an outside blocker; with the hosts allowed this can be
 checked and written up.
 
@@ -22,7 +22,7 @@ encrypted telex communication), NYC-128, 27 July 1955, Augustine (New York) to K
   EBAN HOLM, 4 KIRBY MILLS ZABRE, 5 MILNE OSIER PINTO, 6 PIKE, 7 SINHA SMART THYE, 8 TUAN VARMA WADE, 9 WEBB WIUM
   YARON), PEREZ after the cents, unit words LOBO ($), BECKER (hundred), LEON (thousand), ARZA (00,000), HOWE (million);
   replaced on 29 Nov 1955 (NYC-182).
-- Values from contemporary pen decodings on nine sibling telexes (MUN-9, -11, -12, -13, -220, -250, NYC-103, -112) and
+- Values from contemporary pen decodings on eight sibling telexes (MUN-9, -11, -12, -13, -220, -250, NYC-103, -112) and
   a coded five-term sum in MUN-153, the clear amounts $145.83 and $170.22 in Koller's reply MUN-196 (28 July 1955), and
   the coded Munich figure of MUN-146.
 - NYC-128: eleven amounts, 87 code words, all decoded; A - B = C ($31,588.18 - $145.83 = $31,442.35) and
@@ -77,11 +77,11 @@ MILLS, YARON, WEBB) still rest on that arithmetic, but every term of it is now c
 ## Remaining gaps
 
 - Telex NYC-128 against the scan and the sibling witnesses (MUN-196, MUN-9, MUN-146, MUN-153): done on 15 Dec 2026, closed (section above); the Blinken OSA hosts answered
-- Cipher snip for the page - blocker: workable; the scan `fec/92/92_0456_01` is reachable, the crop for the page is not made yet
+- Cipher snip for the page: done 18 Dec 2026, closed; `docs/fec1955_telex.jpg` is cut from the scan `fec/92/92_0456_01` (full size 1491 x 2085) fetched in the session of 15 Dec 2026
 
 ## Escalation
 
-- [x] siblings: the contributor used nine pen-decoded telexes and two replies of the same series
+- [x] siblings: the contributor used eight pen-decoded telexes and two replies of the same series
 - [x] clear-pages: MUN-196 gives two of the amounts in clear (contributor's transcription)
 - [n/a] known-keys: not applicable beyond the series; no printed FEC code known
 - [ ] print: not searched (a FEC code from print is still unchecked)

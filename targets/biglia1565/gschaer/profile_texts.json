@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "target": "biglia1565",
+  "title": "Melchiorre Biglia, nuncio in Vienna, 1565: two cipher letters (Ambrosiana, Trotti 22), independent transcription and reading",
+  "outcome": {
+    "key_file": "key.tsv",
+    "texts": [
+      {
+        "doc": "ambrosiana-trotti22-7r-7v",
+        "label": "Letter 2, Vienna, 5 December 1565 (fol. 7r l. 33 - 7v l. 23)",
+        "transcription": "transcription_letter2.txt",
+        "decryption": "decryption_letter2.txt",
+        "reading": "reading_letter2.md",
+        "translation": "translation_letter2.md",
+        "language": "it",
+        "state": "read",
+        "summary": "Biglia answers Rome's reproof over the connubio and the troop offer, asks the cardinal to clear him with the Pope, and reports that the privy councillors Zasius and Weber assured him of the Emperor's devotion to the Pope.",
+        "read_share": 0.955,
+        "cipher_words": 402,
+        "holes": 18,
+        "reading_review": {
+          "grade": "B",
+          "by": "dbourdeau (review round 16, model-assisted)",
+          "date": "2026-12-18",
+          "note": "Independent letter 2 (gschaer): replay reproduces 384/402 (95.5%), 18 holes marked; Italian coherent throughout; dotted 21 = Emperor and 11 = Pope agree with #2540; checked against the image in round 15 (dots at 7v02, 7v14, 7v16, 7v20, 7v21)."
+        }
+      }
+    ]
+  }
+}

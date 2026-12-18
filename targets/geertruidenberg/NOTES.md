@@ -1,6 +1,10 @@
 # Torcy to the plenipotentiaries at Geertruidenberg, Versailles, 3 April 1710 (BL Add MS 61575 ff. 38-41, DECODE R8755)
 
-Status: attempted, open (2026-10-09). The cipher part is unread: no key on DECODE, in Add MS 61575 or in print; the French copy of Torcy's letter is in AE CP Hollande t. 223 (not online).
+Status: read in part, open avenues (18 Dec 2026). Key recovered from external plaintext by prinz and GPT-6.3 Astra
+(prinz-ai, issue #2665): the French minute of the letter (AE 54CP/223 ff. 196r-198r, online at La Courneuve) and the
+interlinear decipherments in the plenipotentiaries' 1710 dispatches in the same code give 285 values; 398 of 455
+words read by the strict count (0.875). Was "attempted, open" (2026-10-09), blocked on the French copy, then
+thought not to be online.
 
 Split on 14 Oct 2026 under the one-key rule (George Lasry, 14 Oct 2026). Until then this entry also held Villars'
 letter to Polignac of 1 June 1710 (f. 44, DECODE R8756), which is in a different code; it is now
@@ -76,16 +80,62 @@ Foreign-Office "grand chiffre" type (compare R8766, 774 values in an 850-cell gr
 with only thematic context is not realistic (compare desmarets1710: 471 groups, 568 values, unread; hellen1752,
 spaen1808). Villars: 173 groups, 106 types, too short for anything without a key.
 
+## Transcription doubts
+Recorded figures checked against the DECODE images in the transcription pass of 9 Oct 2026; the positions below were
+flagged by the alignment with the minute (issue #2665) and have not been reopened on the images since.
+- 550 (position 148, f. 38v line 15) - read: de (minute), recorded 550 = comte; checked: image (9 Oct), decode; 50 = de fits, digit to recheck
+- 151 (position 202, f. 40r line 4) - read: n in Copenhague (minute; 581 65 451 74 on scan 201), recorded 151 = ment; checked: image (9 Oct), decode; 451 likely
+- 111 (position 348, f. 40r line 20) - read: ju in juste (minute), recorded 111 = d; checked: image (9 Oct), decode; 711 conjectural
+- 551 (position 356, f. 40r line 20) - read: dre in plaindre, recorded 551 = engage; checked: image (9 Oct), decode; 751 likely
+- 27 (position 371, f. 40r line 22) - read: que, recorded 27 = ve; checked: image (9 Oct), decode; 127 likely
+- 755 (position 414, f. 40v line 3) - read: gen in indigent (minute), recorded 755 = ci; checked: image (9 Oct), decode; intended figure unknown
+- 50 (position 525, f. 40v line 15) - read: quoi in quoique (minute), recorded 50 = de; checked: image (9 Oct), decode; intended figure unknown
+- 780 (position 551, f. 40v line 18) - read: r once, the second 780 a repeat across the line break; checked: image (9 Oct), decode
+- 335 (position 578, f. 40v line 21) - read: Mes in Messieurs, recorded 335 = aussy; checked: image (9 Oct), decode; 355 likely
+- 213 (position 640, f. 41r line 5) - read: par, recorded 213 = sent; checked: image (9 Oct), decode; 243 likely (243 six positions later)
+- 383 (position 89, f. 38v line 9) - read: uv in peuvent, context only; checked: image (9 Oct), decode
+- 149 struck (after position 163, f. 40r line 1) - read: left out as cancelled, so "marquez" for the minute's "remarquez"; checked: image (9 Oct), decode
+- 239 (position 402, f. 40v line 2) - read: tres, context only; checked: image (9 Oct), decode
+
+## 2026-12-18: key and reading from the French minute (prinz-ai, issue #2665)
+
+- prinz-ai (credited "prinz and GPT-6.3 Astra") found the French minute of this letter online: AE Correspondance
+  politique Hollande 54CP/223 ff. 196r-198r, La Courneuve public scans 203 (date, opening), 204 (the transition into
+  the figures) and 205 (the end). The minute runs straight through the boundary where the BL copy turns to figures
+  ("Plusieurs lettres de particuliers s'expliquent ...") and ends the numbers at "se confirme encore".
+- The plenipotentiaries' own 1710 dispatches to the King in 54CP/223-225 use the same code and are deciphered between
+  the lines. From 168 extracts on 38 scans (`parallels_torcy.tsv`) and the minute he fixed one value per figure:
+  285 values (`key_torcy.tsv`), letters, syllables, words and names; 273 with a supporting use elsewhere (676
+  positions, incl. 4 probable fillers 435, 94 x2, 169 and 10 disputed uses), 12 from the minute or context only
+  (25 139 239 299 383 392 473 492 583 644 734 747, 14 positions). Unedited output `decryption_torcy.txt`; positions
+  `occurrences_torcy.tsv`; reading `reading_torcy.md` (strict marking); English `english_torcy.txt`; minute
+  `minute_torcy.txt`.
+- Review (18 Dec 2026, AI agent): the submitted stream equals `torcy_groups.txt` (690 groups, 285 distinct); the key
+  reproduces the decryption group for group; the basis split recounts as stated. Scans 204-205 checked against
+  `minute_torcy.txt` (the transition, "nuire a la Negotiation" struck for "vous embarasser", which positions 591-596
+  carry as vous + em + ba + ra + s + ser, and "se confirme encore"). Scan 201 (29 March): "Abensur, de luy mander"
+  over 34 72 451 95 17 13 743 38 and "au Sr Abensur" over 18 423 34 72 451 95; "Copenhague" there has 581 65 451 74,
+  which supports 451 for the recorded 151 at position 202. Strict count reproduced: 398 words read, 57 holes, 0.875.
+- Flagged positions (recorded figure, then the suggested one): 148 550 (comte) for 50 (de); 202 151 for 451 (n in
+  Copenhague); 348 111 for 711 (ju in juste, conjectural); 356 551 for 751 (dre in plaindre); 371 27 for 127 (que);
+  414 755 (ci) where the minute has "gen" in indigent; 525 50 (de) where it has "quoi"; 551 a second 780 across a line
+  break; 578 335 for 355 (Mes); 640 213 for 243 (par); checks at 89 (383 = uv), 163 (the cancelled 149 = re in
+  "remarquez"), 402. The key keeps the recorded figures; the corrections are only in the reading.
+- Method: key recovered based on plaintext from external sources. No earlier alignment of the figures with the minute
+  found (Tomokiyo blencowe2: undeciphered; Legrelle iv 546 quotes only the clear part; targets/ and research/ grepped).
+
 ## Remaining gaps
-- Torcy 3 Apr 1710, cipher part (f.38v-41r, 690 groups) - blocker: needs-physical-access; no key on DECODE, in Add MS 61575 or in print; the French copy is in AE CP Hollande t. 223 (La Courneuve, not digitised), and 690 groups of an 800-value two-part code are too few to rebuild
+- Twelve figures with no outside use (25 139 239 299 383 392 473 492 583 644 734 747, 14 positions), read from the minute only - blocker: workable; next: more interlinear dispatches in 54CP/223-225 (38 scans examined so far)
+- Ten disputed occurrences (positions 148, 202, 348, 356, 371, 414, 525, 551, 578, 640) and the checks at 89, 163, 402 - blocker: workable; next: compare on the BL images (DECODE R8755, login needed)
+- Endings and small words the figures do not carry (about 27 of the 57 holes, e.g. lettre[s], envoy[e]) - blocker: no-key-material; the code gives the stem only, the minute supplies them
 
 ## Escalation
-- [x] siblings: R8746-R8774 (all of Add MS 61575 on DECODE) opened; Petkum 1709 letters (key R8766) and the anonymous 10 Feb 1710 letter (R8753/R8754, Blencowe's partial decipherment, small code to ~409) are different codes; keys R8757-R8770 are English or post-1711
-- [x] clear-pages: R8755 f.38r-38v is the letter's own clear opening (transcribed, `torcy_clear.txt`), not a decipherment
-- [x] known-keys: R8766, R8767, DECODE R587, Tomokiyo 11B (Desmarets 1710), BnF fr. 6204 Sixième clef, DE-homophone screen of the other fr. 6204 keys and Usson 1702: none fits (R8768 was ruled out for Villars' letter only)
+- [x] siblings: R8746-R8774 (all of Add MS 61575 on DECODE) opened; Petkum 1709 letters (key R8766) and the anonymous 10 Feb 1710 letter (R8753/R8754) are different codes; the plenipotentiaries' 1710 dispatches in AE 54CP/223-225 are in this code, deciphered between the lines (168 extracts on 38 scans, issue #2665)
+- [x] clear-pages: R8755 f.38r-38v is the letter's own clear opening (`torcy_clear.txt`); the French minute in AE 54CP/223 ff. 196r-198r gives the whole passage in figures (`minute_torcy.txt`)
+- [x] known-keys: R8766, R8767, DECODE R587, Tomokiyo 11B (Desmarets 1710), BnF fr. 6204 Sixième clef, DE-homophone screen of the other fr. 6204 keys and Usson 1702: none fits; no key sheet for this code found
 - [x] print: Legrelle iv (cites the AE copy, quotes only the clear part), Torcy Journal inédit, Tomokiyo blencowe2/louisxiv: no decipherment
-- [n/a] key-rebuild: nothing reads, so there is no seed; 690 groups of an 800+ value homophonic two-part code are below what a ciphertext-only rebuild needs
-- [n/a] retry: nothing was read to retry
+- [x] key-rebuild: 285 values rebuilt from the minute and the interlinear parallels (prinz-ai, issue #2665)
+- [ ] retry: the thirteen flagged positions on the BL images; a wider sweep of 54CP/223-225 for the twelve context-only figures
 
 ## DECODE queue
 - R8755: metadata blank for sender/receiver. Sender Jean-Baptiste Colbert, marquis de Torcy; receivers the French

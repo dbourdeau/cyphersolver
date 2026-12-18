@@ -20,6 +20,10 @@ The orientation check fixes the seven greeting word lengths after recognizing th
 
 From the target folder, run `python3 -IB replay.py --transcription` for the reconciled table, `python3 -IB replay.py` for the literal lines and `python3 -IB verify_geometry.py` for the controls. The last script uses the repository’s `lang/lexicons/en.json.gz` or an explicit `--lexicon` path. `replay.py` also provides the adapter for the repository’s replay checker.
 
+## Transcription doubts
+
+- none: the two separately recorded sign inventories (`frozen/primary-signs.tsv`, and `frozen/cold-signs.tsv`, frozen before the earlier reading was seen) give the same arm pair for all 33 signs once the implicit downward arm is added; checked: image, decode, transcription. The open points are spacing, not signs: the probable gaps after `A` and `NEW` (row 3 position 2, row 4 position 4, marked `probable` in `transcription.tsv`), and the partly obscured cancellation, which is outside the cipher.
+
 ## Remaining gaps
 
 The sender and the relationship of JACK to M.A.S. remain unidentified. The exact day of the cancellation remains indistinct. Indexed searches and captured catalogue checks found no earlier published reading of this exact card. Publication priority remains open.
