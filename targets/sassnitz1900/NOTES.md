@@ -4,6 +4,12 @@
 - **Exact Runic Source (`15/15` Shapes, Zero Fitted Key Parameters)**: Every rune matches **Carl Jacob Rosander, *Den kunskapsrike skolmästaren* (Stockholm, 1882, p. 61)** — specifically distinguishing Rosander's Swedish table from *Meyers Konversations-Lexikon* (*Codex runicus*) via `ᛆ=a`, `ᚿ=n`, `ᛏ=t`, `ᚦ=d`, and crucially two-bar `ᚯ=o` alongside dotted `ᛂ=e` and `ᚵ=g` (plus dotted `.ᛆ=ä`).
 - **Historical & Linguistic Anchor**: On 1 May 1897 the *Königslinie* steamship line opened direct daily service between **Trelleborg (Sweden)** and **Sassnitz on Rügen**, making Sassnitz a premier turn-of-the-century Swedish seaside excursion spot. Pre-1906 Swedish *gammalstavning* required `fv` in *lif / lefva / lefvat*, explaining the hybrid `lifving` (*living*), phonetic `hav` and `änd`, and the code-switch into Swedish supine `niutit` (*njutit*, "enjoyed").
 
+## Remaining gaps
+- **Final 4-rune cluster ᚴᚯᚢ + ᚦ ('kou + d') at end of Line 2** (`blocker: too-short`): Runes read literally 'kou + d' (or 'gou[e]d' if 51px divider X8 is ᛂ); bounded between sender signature/initial '[Kou. D.]' on the pre-1905 undivided front and phonetic learner spelling 'goud' ('good') calquing Swedish 'njutit godt'.
+
+## Transcription doubts
+- `10664`: Discovered unadvertised 1200x915 _n.jpg full-size CDN scans (5.75x more pixels than _s.webp catalogue preview); transcribed all 32 runes and 9 '+' word-divider crosses.
+
 ## Escalation
 - [x] siblings: checked neighbouring archival records and related Cyphersolver targets (see `PRIOR_ART.md` and `sources.tsv`).
 - [x] clear-pages: checked all clear headers, marginalia, and contemporary translations/glosses on the archival scans.
