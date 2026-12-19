@@ -1,0 +1,22 @@
+from pathlib import Path as P
+import csv
+jobs=[];fixed=[]
+def save(n,s):
+ P('streams/'+n+'.txt').write_text(s+'\n')
+def stream(n):return P(f'streams/{n}final.txt').read_text().strip()
+s=stream(6886)
+for g in [7,8]:
+ t=s[:180]+'?'*g+s[180:];t=t.replace('DOTS','DOTS?' if g==7 else 'DOTS')
+ save('6886dash'+str(g),t)
+ assert len(t)==752
+ fixed.append(f'6886dash{g} 19 35 1 31000 10')
+for n,f,tot,lo,hi in [(6887,'6887-ledger.tsv',846,28,28),(6888,'groups.tsv',480,23,27)]:
+ groups=[r['group'] for r in csv.DictReader(open(f'../solve_ink{n}_2026-12-12/{f}'),delimiter='\t')]
+ assert ''.join(groups)==stream(n)
+ for i in range(6):
+  s=''.join(g[:i]+g[i+1:] if len(g)==6 else g[:min(i,len(g))]+'?'*(5-len(g))+g[min(i,len(g)):] for g in groups)
+  save(f'{n}try{i}',s)
+  jobs.append(f'{n}try{i} {lo} {hi} 1 43500 12 {tot-len(s)}')
+ jobs.append(f'{n}final {lo} {hi} 1 43500 12 {tot-len(stream(n))}')
+P('dash.jobs').write_text('\n'.join(fixed)+'\n')
+P('v3.jobs').write_text('\n'.join(jobs)+'\n')
