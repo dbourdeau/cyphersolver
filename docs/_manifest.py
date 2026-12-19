@@ -3694,6 +3694,11 @@ PAGES = [
          blurb='Princess Wilhelmina&rsquo;s secret agent at the court of Frederick II wrote in a private symbol alphabet with a numbered code for names (KHA A32-603). The alphabet was rebuilt from the decipherer&rsquo;s ten clear copies and the code from his glosses and a decipherment of 14 December 1783 found in a sibling file; the eleven letters he never copied are deciphered (97.6% of tokens; statistical test pass).',
          quote='&ldquo;914 est un inf&acirc;me &hellip; 818 hait et m&eacute;prise de bon c&oelig;ur 724, mais en revanche il aime tendrement 734&rdquo;',
          rights='Koninklijk Huisarchief, The Hague, via Koninklijke Verzamelingen'),
+    dict(slug='kronauer1784', footer_date='December 2026', label='Kronauer album 1785, fol. 28r', year='October 5?85 (Masonic year)', y=1785.8, place='Vienna', st='solved', stt='key from the ciphertext',
+         title='Kronauer&rsquo;s Masonic album, fol. 28r: &ldquo;Der freye Mensch aus meiner Republick&rdquo; (Vienna, Oct. 5?85)',
+         blurb='A page in the album of the Viennese Freemason Johann Georg Kronauer (&Ouml;NB Cod. Ser. n. 4832), written in invented letters that look like Georgian, is German in a simple substitution with one sign for b and p. The key was recovered from the page alone by Brice Dudout with a Claude agent; a second transcription and a blind sheet by William L. L. Williams V settled the open places, 84 of 85 words. A short sketch of the free man without prince or senate, signed Paul Malwieur, Vienna, October 5?85.',
+         quote='Kein Fuerst, Kein Senat beherscht sie &mdash; Die Gesetze der Natur sind in ihr Herz gepraegt &mdash; Alles gehoert Allen.',
+         rights='&Ouml;sterreichische Nationalbibliothek, Cod. Ser. n. 4832, fol. 28r, via the &Ouml;NB IIIF service; key and reading Brice Dudout, second transcription William L. L. Williams V (PR #2593)'),
     dict(slug='rechteren1785', label='Rechteren 1785', year='1785', y=1785.75, place='St Petersburg &rarr; The Hague', st='found', stt='read at the time',
          title='Rechteren to the Griffier, St Petersburg 1785',
          blurb='A letter of the Dutch envoy in St Petersburg in a numerical nomenclator (DECODE R1039). The Griffie&rsquo;s complete contemporary decipherment is filed on the same record; it was transcribed and tied to the cipher line by line. The key was not recovered; the pair is a known-plaintext sample for De Swart&rsquo;s 1787 letter.',
@@ -5490,6 +5495,7 @@ IMAGES['thumbshirn1647'] = None
 IMAGES['schoenberg1665'] = None
 IMAGES['flak1940'] = None
 IMAGES['coahuila1906'] = None
+IMAGES['kronauer1784'] = ('kronauer1784_lead.jpg', 'Fol. 28r, the heading &ldquo;Der freye Mensch aus meiner Republick&rdquo; and the first three lines', '&Ouml;sterreichische Nationalbibliothek, Cod. Ser. n. 4832, fol. 28r, via the &Ouml;NB IIIF service (manifest 1004802B, canvas index 64)')
 IMAGES['krassin1921'] = None
 IMAGES['natisk1920'] = None
 IMAGES['trud1920'] = None

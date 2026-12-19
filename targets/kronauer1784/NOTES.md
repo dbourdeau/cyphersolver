@@ -43,7 +43,7 @@ Spelling: ä ö ü = ae oe ue; no q ('bekuem'); 'Pallast', 'Republick', 'Thun', 
 ## Method and checks
 - Pass A: transcription and hand solve by word patterns ('Kinder sind Kinder', 'Mutter ist Mutter', -er endings, 'sich', 'macht'), then the key read the whole page.
 - Pass B, blind: a separate agent with only the image and crops, no hint on language or content, built its own glyph table and reached the same key and text. Differences: seinen/einen (line 7), gehöret/gehört (line 6), first word of the signature not read; arbitrated on the image as in reading_f28r.md.
-- No pre-registered held-out test: about 400 signs, the only text in this system in the album, and the key was built on the whole page. 75 words of continuous German lie far beyond the unicity distance of a simple substitution (about 30 letters). validation.tsv (418 tokens, 37 types, model de-1740s) is ready for docs/_validate.py; not run by the contributor (no numpy).
+- No pre-registered held-out test: about 400 signs, the only text in this system in the album, and the key was built on the whole page. 75 words of continuous German lie far beyond the unicity distance of a simple substitution (about 30 letters). validation.tsv (418 tokens, 36 types, model de-1740s) is ready for docs/_validate.py; not run by the contributor (no numpy).
 - Prior art: catalogue 2836 vetting (DECODE, Tomokiyo, Lasry, Nettl, Mozart documents) and this repository: no reading of the cipher entries.
 
 The first reading's count was 72/85 secure, 11 probable and 2 unresolved; after the second transcription it is 84/85 (reading_f28r.md). The year field 1784 in the profile is taken from fol. 31r; fol. 28r reads Oct. 5?85, a Masonic year.

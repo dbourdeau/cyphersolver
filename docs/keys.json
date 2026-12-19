@@ -1,6 +1,14 @@
 {
  "keys": [
   {
+   "id": "k-kronauer1784",
+   "label": "Invented Georgian-looking alphabet of Kronauer's album, fol. 28r (simple substitution, one sign for b and p)",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout with a Claude agent",
+   "year": null,
+   "note": "Recovered from fol. 28r alone by word patterns (Kinder sind Kinder, Mutter ist Mutter), confirmed by a blind second pass; the date digits 5 and 8 added from the second transcription (William L. L. Williams V, PR #2593). targets/kronauer1784/key.json."
+  },
+  {
    "id": "k-mazzini-rimorso",
    "label": "Mazzini's verse key for Giovanni Zugni, 1863: Berchet, Il Rimorso, stanzas I-III, lines 1-20 (line, letter)",
    "kind": "rebuilt here",
@@ -8911,6 +8919,12 @@
  ],
  "links": [
   {
+   "key": "k-kronauer1784",
+   "target": "kronauer1784",
+   "how": "rebuilt from",
+   "note": "from the page itself: 84 of 85 words; control 84 of 84 words against a maximum of 3 for 5,000 random keys"
+  },
+  {
    "key": "k-mazzini-rimorso",
    "target": "mazzini1863zugni",
    "how": "rebuilt from",
@@ -14859,6 +14873,10 @@
   }
  ],
  "source_links": [
+  {
+   "source": "s-cyphersolver",
+   "key": "k-kronauer1784"
+  },
   {
    "source": "s-cyphersolver",
    "key": "k-mazzini-rimorso"
