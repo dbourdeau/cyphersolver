@@ -25,6 +25,15 @@ The primary machine stream is the typed-only projection with 36 masks, 25 of the
 
 Andrew Beling directed the work. GPT-6.3 Astra (high) coordinated the search, ran the typed-only key fits, recorded the tentative strip and ran the original strip controls. GPT-6.2 Sol (high) reviewed the archive, paired the witnesses, transcribed the typescript and manuscript, independently marked the projection reading, and prepared and replayed this dossier. The Polish intercept clerks preserved the two witnesses. [Earlier related priority](PRIOR_ART.md)
 
+## Remaining gaps
+
+Gathered from the section above and the escalation list (maintainer edit, 18 Dec 2026).
+
+- The 36 masked positions, 25 of them in the modelled omission: blocked on a second reception or a clear copy.
+- The 22-letter strip comparison was made after the typescript fit and the pairing notes had been seen, so it is not an independent check: blocked on an independent witness.
+- No. 384, named in the opening, has not been located: blocked until it is found.
+- The key and layout have no outside witness (second reception, Soviet outgoing copy, HW 12 decrypt): not yet available.
+
 ## Escalation
 
 - [x] siblings — the two Warsaw copies (typescript 395 and handwritten 385) carry the same body, indicator and date and were collated position by position. The no. 384 named in the opening has not been located.
