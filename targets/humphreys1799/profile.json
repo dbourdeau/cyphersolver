@@ -266,7 +266,11 @@
    ],
    "what": "56 groups of No. 188 (frame 0294) and 16 groups of the April despatch (frame 0364) compared with the transcriptions and table_frozen_v1.tsv: groups and the 74[2?] and [?] doubts reproduced here from the files; his shape remarks (1267, 935 left open, the last digit of 74[2?]) not checked against the scans; no change (issue #2361, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-19", "kind": "access", "what": "Wave-2 push on the 36 open codes and the binding gaps, from a cloud session with no browser: catalog.archives.gov (the NARA catalog and its medialz image paths) refused by the session's network policy; founders.archives.gov answered 202 with an empty body (bot check); www.loc.gov (Jefferson Papers) and catalog.hathitrust.org a Cloudflare page; babel.hathitrust.org 'Blocked from HathiTrust'; the archive.org data servers (full text of the Boyd and Weber volumes) refused; Google Books API over its daily quota. No new image or text reached; none of these sources is unavailable for good.", "result": "failed"},
+  {"date": "2026-12-19", "kind": "sibling key", "technique": ["key matching"], "what": "DECODE (de-crypt.org) searched for Humphreys, Jefferson, Pickering and 'Madrid 1799': no record of this code or of the 1785-86 Adams-Jefferson Code No. 8 letters (0, 0, 1 and 1 hits, both unrelated). The Mountflorence code of 1801 found by the Founders sweep (research/founders_emlo/mountflorence1801_ct.txt) is a different code (Humphreys reported he could not read it).", "result": "failed"},
+  {"date": "2026-12-19", "kind": "statistics", "technique": ["key-structure hypothesis", "statistical test"], "what": "Looked for a numbering structure that would let the open codes be bracketed alphabetically: Spearman between the alphabetical rank of the frozen values (punctuation and figures left out) and (n mod k, n div k) for k = 2-399. Best |rho| 0.17 (k = 20; residues 0-2 lean to the early alphabet), too weak to place any open group. The numbering is scrambled; no bracket can be drawn.", "result": "failed"},
+  {"date": "2026-12-19", "kind": "crib", "technique": ["repeat/pattern analysis"], "what": "Every open group of Nos. 188, 214 and the April sentence re-searched in all transcriptions in the folder (crib pages and second passes, No. 262, No. 73, short passages): the only occurrence not already known is 533 at M31-006-0127 R04 ('to the [533] [543] al French government'), whose clerk's gloss is not legible in our transcription, so it gives no value. 1009 has the table value 'lose' (M43-02-0044 L06), which does not fit 214 c. No reading changed: 377 of 424 groups (0.889), sure words 224 of 281 (0.797).", "result": "failed"}
  ],
  "outcome": {"validation": {"date": "2026-11-15", "model": "en-modern", "file": "validation.tsv", "tokens": 364, "types": 179, "tokens_per_type": 2.03, "score": -1.842, "nulls": {"random keys": {"n": 200, "mean": -2.665, "sd": 0.086, "max": -2.422, "z": 9.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -1.85, "sd": 0.018, "max": -1.823, "z": 0.4, "p": 0.4286}}, "power": -1.793, "verdict": "underdetermined", "notes": "claimed per-occurrence score -1.842; polyphony 0.003; 60 unread tokens left out; annealer on the real text from random keys reached -1.793"}, 
   "class": "read in part",
@@ -385,7 +389,7 @@
    {
     "item": "Nos. 188 and 214: 36 code numbers with no value in the frozen table (37 with group 1290 of the April 1799 passage, frame 0364) (among them 1097, 864, 126, 314, 22, 197, 1355, 646, 766, 713, 983, 426), some given context values",
     "blocker": "open-codes",
-    "detail": "Searched in every transcription and in both machine readings of every code page found: none occurs a second time with a decipherment (key/context_values.tsv)."
+    "detail": "Searched in every transcription and in both machine readings of every code page found: none occurs a second time with a decipherment (key/context_values.tsv). Not yet transcribed for them: the interlined copies seen at overview size only (No. 181, M31 roll 5 frame 0264; frames 0306-0307; No. 269, M31 roll 6 frames 0273-0275) and the 1785-86 Adams-Jefferson letters in Code No. 8 (NOTES.md, Escalation)."
    }
   ],
   "parts": [
