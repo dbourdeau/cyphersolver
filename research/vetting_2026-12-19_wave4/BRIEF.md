@@ -32,3 +32,19 @@ named `nationaal_archief*`, zvt EAD API + IIIF), 7049, 7050 (Nationaal Archief 2
 use `openapi.bnf.fr/iiif/image/v3/ark:/12148/<ark>/f<view>/full/1500,/0/default.jpg`; the IIIF manifest at
 `openapi.bnf.fr/iiif/presentation/v3/ark:/12148/<ark>/manifest.json`), 6119 (OeNB, `iiif.onb.ac.at`), 7041 (NARA
 M1085: catalog.archives.gov API / fold3 is not allowed; if the frame is not on NARA's own host, unvetted), 11290.
+
+## Agent G (curl only, no Chrome) -> `rows_G.json` (candidates format), `vetting_G.json`, `log_G.md`
+
+1. **Reyes telegrams DLI.25.5406, DLI.25.6603, DLI.25.6727** (the other three of lead 11290, which was narrowed to
+   DLI.25.4925.1; images already in the scratchpad `wave4` folder as `cehm_*`, route in `log_F.md`). See each at full
+   size; for each bare one write its own row (copy lead 11290's fields from `research/leads.json`... it is now in
+   `catalogue.json` as entry 11290: copy its fields, change title/shelfmark/folio_note/date) with a full `vetting`
+   block, prior art specific to that telegram (`targets/diaz1886`, `research/issue_leads_2026-12-17_diaz1886_altkeys`).
+   Different keys are fine: one row per telegram.
+2. **Pisa, lead 11323** (`research/vetting_2026-12-18_wave3/rows_C.json`, the R1924 rows): find the 1940 Bollettino
+   storico pisano article said to print 1494-95 Anziani letters (archive.org full text search API
+   `https://archive.org/advancedsearch.php`, HathiTrust full-text search `babel.hathitrust.org/cgi/ls?q1=...`,
+   Google Books gdata feed `https://www.googleapis.com/books/v1/volumes?q=...`, OPAC SBN). Say whether it prints the
+   envoys' letters of 1495 and whether it deciphers anything. Then rewrite the two bare rows (fol. 80, fol. 249) in
+   `rows_G.json` with their `vetting` blocks updated (edition field from what you found), or mark them unvetted with
+   what is missing. Do not touch the glossed rows.
