@@ -2,7 +2,7 @@
 
 Status: in progress
 
-The Warsaw intercept preserves **471 written positions in 95 groups**, with eight ambiguous letters masked. A provisional 25-column order on a fitted 480-position layout yields an editorial reading in which Chicherin asks Kopp to convey instructions to Lapinsky about a probable trip to Danzig and about Polish support for military opponents. The profile records the text as `decoded, not read`. [Article](WRITEUP.md) · [Literal projection](decryption.txt) · [Frozen reading](evidence/frozen-reading.md)
+The Warsaw intercept preserves **471 written positions in 95 groups**, with eight ambiguous letters masked. A provisional 25-column order on a fitted 480-position layout yields an editorial reading in which Chicherin asks Kopp to convey instructions to Lapinsky about a probable trip to Danzig and about Polish support for military opponents. The profile records the text as `decoded, not read`. [Literal projection](decryption.txt) · [Frozen reading](evidence/frozen-reading.md)
 
 ## Witness and transcription doubts
 
