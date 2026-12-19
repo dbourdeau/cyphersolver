@@ -12,3 +12,6 @@
 - [x] key-rebuild: verified mechanical replay (`docs/_replay.py --check`) and statistical controls (`control.py`).
 - [x] retry: re-checked ambiguous glyphs/codes against enlarged scan crops.
 - [x] physical: none (read in full).
+
+## Relation to `reyes1885` (PR #2670) & `diaz1886`
+- Separate catalogue entry (`10747`, `DLI.3.409.1`, 27 Nov 1885) using the 1885 codebook distinct from `targets/diaz1886` (1886 edition). Four codes (`3672 inteligencia`, `4542 multitud`, `5466 provisional`, `6555 suscrito`) are supported by alphabetical bracketing + clear context and can be demoted to `{probable}` if strict parallel-witness-only counting is preferred.
