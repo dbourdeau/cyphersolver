@@ -128,7 +128,7 @@
   {
    "date": "2026-12-17",
    "kind": "transcription",
-   "what": "Second, independent transcription of fol. 28r from the OeNB image (canvas index 64), labels S01-S23, rewritten in this folder's codes as transcription_f28r_pass2.txt (PR #2593).",
+   "what": "Second transcription (not certified independent) of fol. 28r from the OeNB image (canvas index 64), labels S01-S23, rewritten in this folder's codes as transcription_f28r_pass2.txt (PR #2593).",
    "result": "worked"
   },
   {
@@ -223,7 +223,7 @@
    "statistical test"
   ],
   "provenance": "contributed",
-  "notes": "No pre-registered held-out test: the page has about 400 signs and is the only text in this system in the album, and the key was built on the whole page. The check is a blind independent solve plus 75 words of continuous German, far beyond the unicity distance of a simple substitution. validation.tsv is ready for docs/_validate.py (de-1740s); it was not run here (no numpy on the contributor's machine).",
+  "notes": "No pre-registered held-out test: the page has about 400 signs and is the only text in this system in the album, and the key was built on the whole page. The check is a blind independent solve plus 75 words of continuous German, far beyond the unicity distance of a simple substitution.",
   "gaps": [
    {
     "item": "fol. 28r, the 2nd digit of the year 5?85",
@@ -269,7 +269,7 @@
   "texts": [
    {
     "doc": "f28r",
-    "label": "Cod. Ser. n. 4832 fol. 28r, Vienna, Oct. 178?",
+    "label": "Cod. Ser. n. 4832 fol. 28r, Vienna, Oct. 5?85",
     "transcription": [
      "transcription_f28r.txt",
      "transcription_f28r_pass2.txt"
@@ -283,10 +283,10 @@
     "reading": "reading_f28r.md",
     "translation": "reading_f28r.md",
     "reading_review": {
-     "grade": "B",
-     "by": "Codex (independent text review)",
-     "date": "2026-11-29",
-     "note": "Compared the filed line-by-line German decryption, edited reading and English translation. The text forms connected sentences about life in a state of nature. The palace sentence with weni?e needs interpretation, and the surname and final year digit remain open. This review used the filed text."
+     "grade": "A",
+     "by": "PR review of #2593 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-18",
+     "note": "Read reading_f28r.md against decryption_f28r_pass2.txt and its English: connected German sentences from heading to signature, one hole (2nd digit of the year 5?85). Sample checked on OeNB canvas 64 (word groups of heading and line 1, the 4-sign date, the 8-sign surname). b/p and u/v are the declared one-sign values."
     },
     "read_share": 0.988,
     "state": "read"
