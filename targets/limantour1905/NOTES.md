@@ -1,16 +1,18 @@
 # Limantour 1905: three Speyer & Co. code telegrams "sin traducción" (catalogue 1461, the 1905 part)
 
 Status: in progress (maintainer review, 9 Dec 2026, round 28). 12.86 and 12.106 are read from their contemporary decodes;
-12.31 is not, and the searches for its decode listed under Open are not done yet (see Remaining gaps).
+12.31 is not read code word by code word, but its contemporary English translation is now known (12.24 image 4,
+found by Craig Vander Galien, issue #2459; see "12.31 and its contemporary translation" below).
 
 Two of the three telegrams are read through their contemporary decodes, which are filed under other numbers in the
-same file; the third (12.31) has no decode in the file and is not read.
+same file; the third (12.31) has a contemporary English translation filed as 12.24 image 4 (issue #2459), but its
+seven code values are not checked against any key, so no reading of its code words is claimed.
 
 ## Documents (CEHM-Carso, Fondo CDLIV, Colección José Y. Limantour, file CDLIV.2a.1905.12 = Speyer & Co., 1905)
 
 | record | date, place | words | decode found | state |
 |---|---|---|---|---|
-| 12.31 (archivo 227591) | stamped 3 Apr 1905, New York, form No VX 33 | 11 | none in 12.1-12.110 | not read |
+| 12.31 (archivo 227591) | stamped 3 Apr 1905, New York, form No VX 33 | 11 | **12.24 image 4** (typed English translation, NY 3 Apr 1905, S P Y; found by Craig Vander Galien, #2459) | code values not checked |
 | 12.86 (227646) | 25 Aug 1905, Paris, No 23, signed `medikus` | 37 | **12.87 doc. 1** (typed, Paris 25 Aug 1905, James Speyer) | read |
 | 12.106 (227666) | stamped **24 Nov** 1905 (CEHM record: 14 Nov), New York, No 293 | 48 | **12.102** (typed, NY 24 Nov 1905, SPY; catalogued as a plain telegram) | read |
 
@@ -29,7 +31,11 @@ Nebinort = American Bank Note Co.), phrases later. Code words take English endin
 mengung / mengungs, serenar / serenars, schrank / schranks, outdare / outdares, stralings / stralinged. Clear English
 words are mixed in. The codebook itself is not in the fund: only the supplements ("additions and alterations",
 12.16 of 2 Mar 1905, 12.77 Nos 6-7 of 14 Jul 1905, 12.98 No 8 effective 1 Nov 1905; 1906.9.x Nos 5, 9-12), none of
-which covers a code word of the three telegrams. Not the 1899 Núñez code (nunez1899).
+which covers a code word of the three telegrams. Not the 1899 Núñez code (nunez1899). The code was new in 1904:
+CDLIV.2a.1904.11.43 (CEHM record 223626, one page) is a covering letter of Speyer & Co., New York, 1 July 1904, to
+Limantour: a copy of "our new Telegraphic Code" is sent under separate registered cover, to be used from 20 July 1904,
+the old copy to be returned afterwards. The letter holds no code words. It dates the code used in the 1905 telegrams
+and is consistent with the book's absence from the file (it travelled apart from the letters).
 
 ## Key and held-out test
 
@@ -62,14 +68,18 @@ which covers a code word of the three telegrams. Not the 1899 Núñez code (nune
 - 12.31 (New York, 3 Apr 1905, 11 words, ends with the clear "petits bleus", a term Speyer uses for a security in
   12.22 and 12.104): falls between the settlement of the Paris quotation of the 4% Gold Bonds (12.22, 12.32) and
   Limantour's congratulations of 4 Apr (12.32). None of its code words (stralings, headland, heedman, salzhecht,
-  rogueship, scidarum, sestermos) is in the frozen key; no decode found in 12.1-12.110. Not read.
+  rogueship, scidarum, sestermos) is in the frozen key. Its contemporary translation is 12.24 image 4: "Refer to our
+  wires of March 17th and 20th. Paris wires meeting has ratified sale 'Petits Bleus'." (S P Y). Code values not checked.
 
 ## Counts
 12.86: 34 units, 34 with a value (1.00); 12.106: 48 units, 47 with a value, agrefant unresolved (0.979); the running
-English texts are about 415 and 400 characters. 12.31: 11 units, only the clear words (wires, has, petits bleus).
+English texts are about 415 and 400 characters. 12.31: 11 units, only the clear words (wires, has, petits bleus) are
+read here; the 7 code words stay unread in the count (0/7) although the message is known from 12.24 image 4.
 
 ## Open
-- 12.31: look for its decode or Limantour's reply elsewhere (file 1905.14 Camacho, 1905.12.33, Speyer letters of April).
+- 12.31: its translation is found (12.24 image 4). What is missing is the code values: widen the key with glossed
+  Speyer telegrams not yet used (1905.12.23, 12.26, 1904.11.61, 1903.7.x) and test the candidate values below on any
+  of them that contains one of the seven code words.
 - More glossed Speyer telegrams (1903.7.68/71/95/97, 1904.11.61, 1905.12.26 long telegram, 12.76) would widen the
   frozen key; 12.23 and 12.26 are long code telegrams with no decode in their records.
 
@@ -98,17 +108,55 @@ English texts are about 415 and 400 characters. 12.31: 11 units, only the clear 
 
 ## Remaining gaps
 
-- 12.31 (3 Apr 1905), 7 code words - blocker: not-attempted; no decode in 12.1-12.110 and the codebook is not in the
-  fund, but file 1905.14 (Camacho), 12.33, Speyer's letters of April 1905 and Limantour's reply are not searched yet.
+- 12.31 (3 Apr 1905), 7 code words - blocker: no-key-material; the message is known from its contemporary translation
+  (12.24 image 4, #2459), but none of the seven code words is in the frozen key and the codebook (1904.11.43: sent
+  under separate cover) is not in the fund. Candidate values below are unchecked.
 - 12.106, agrefant - blocker: no-key-material; the 1905 decoder wrote "24 (?)"; the word is in no other telegram seen.
 
 ## Escalation
 
 - [x] siblings: file 12.1-12.110 searched for decodes (12.87, 12.102 found); 1906.9.9-10 used for the frozen key.
-- [x] clear-pages: the typed decodes are the clear pages; none for 12.31 in this file.
+- [x] clear-pages: the typed decodes are the clear pages; for 12.31 the clear page is 12.24 image 4 (Craig Vander
+  Galien, #2459).
 - [x] known-keys: the Speyer supplements 12.16, 12.77, 12.98 and 1906.9.x (no code word of the three telegrams); the 1899
   Núñez code (nunez1899) ruled out.
 - [ ] print: no edition of the Limantour-Speyer cables searched.
 - [ ] key-rebuild: more glossed Speyer telegrams (1903.7.68/71/95/97, 1904.11.61, 1905.12.26, 12.76) would widen the
   frozen key and may cover 12.31's code words.
-- [ ] retry: 12.31 once a decode or more key pairs are found.
+- [ ] retry: 12.31 code values once more key pairs are found (the decode itself is found).
+
+## 12.31 and its contemporary translation (update 19 Dec 2026)
+
+- Source: Craig Vander Galien (issue #2459, 15 Dec 2026) identified the typescript CDLIV.2a.1905.12.24, image 4, as the
+  contemporary English translation of 12.31; Daniel Bourdeau recorded it in catalogue entry 1461 (16 Dec 2026, code
+  values "not checked", no reading of the code words claimed). The CEHM images are not reproduced here.
+- Typescript (re-read on the CEHM image, 19 Dec 2026, by an AI agent for the contributor): "Telegrama / Nueva York,
+  Abril 3 de 1905. / Sr. Lic. Don José Y. Limantour. / México. / Refer to our wires of March 17th and 20th. Paris wires
+  meeting has ratified sale "Petits Bleus". / S P Y." SPY is the cable address of Speyer & Co., New York
+  (letterhead of 1904.11.43). Same city, date and addressee as the form VX 33 (stamped
+  ABR 3 1905); the form's 11 words were re-checked on the image of 12.31 (as in transcription_1905.txt).
+- Shape: 11 words on the form (7 code words + wires, has, petits bleus) against 17 English words in the typescript.
+  The three clear words fall in the same order, so the translation keeps the order of the telegram.
+- Check by the order of the key (an analysis, made after the typescript was read, not preregistered): in the frozen
+  key the code words of the phrase section (pallidity ... suedpoles) run in the alphabetical order of the plain
+  keyword (pandspels affairs, pangam afford, panificem agree ... seeluft regret, seepfau relation, seerose remain),
+  with a few exceptions (plaustro = (an) offer, sollzunge = Mexico); the date entries run in date order (hawbuck =
+  23 Feb, heliolatry = 20 April, helmles = 24 April, hemigale = 6 May). Each candidate below falls in the place the
+  key's order predicts for its value. This is consistency, not proof: the bracket is wide, places and names partly
+  sit in their own section, and no candidate is in a glossed telegram.
+
+| code word(s) | aligned English | grade | basis |
+|---|---|---|---|
+| wires, has, petits bleus | wires, has, "Petits Bleus" | certain | clear on the form and in the typescript, same order |
+| rogueship | meeting | probable | only code word between "wires" and "has"; key order: rincolite (management) < rogueship < rossmuehle (Municipal) |
+| salzhecht | Paris | hypothesis | code word just before clear "wires", where the typescript has "Paris"; key order: rubrensis (nominal) < salzhecht < sambuco (participation); place names are not always in this section (sollzunge = Mexico). Against it: the 1904 Speyer telegrams (CEHM CDLIV.2a.1904.11.44-70, checked after this alignment) code Paris as outlast seven times, and it is not established that 1904 and 1905 use the same book |
+| scidarum | ratified | probable | first of the two code words before "petits bleus"; key order: schrotmaus (quotation) < scidarum < seeluft (regret) |
+| sestermos | sale | probable | second of the two; key order: separatif (responsability) < sestermos < shelducks (seems); the swap with scidarum would break both brackets |
+| stralings | refer to our wires of | probable | first code word; key order: stracotto (before receipt of your wire) < stralings < streifmaus (we shall wire in a few days), a "wire" phrase; compare revuelto = this refers to our letter of. The exact span (with or without "of") is a hypothesis |
+| headland, heedman | March 17th, (and) 20th | hypothesis | the two words between stralings and salzhecht; both fall in the date section between hawbuck (23 Feb) and heliolatry (20 April), in date order; how "and" and the month are carried is not known |
+
+- Not a reading and not a measure: the seven values are candidates. 12.31 is too short for a held-out portion
+  (7 code words, none in the frozen key), so no test can be run on it alone; the read share above stays 45/53 on
+  code words.
+- What would test them: a glossed Speyer telegram not used for the frozen key that contains one of the seven code
+  words (1905.12.23, 12.26, 1904.11.61, 1903.7.x), opened only after these candidates are frozen.
