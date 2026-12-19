@@ -1,4 +1,4 @@
-"""Apply key/key_v1.tsv to a settled transcription, unedited.
+"""Apply the key (key/key_v2.tsv; key_v1.tsv with --v1) to a settled transcription, unedited.
 
 Usage: python scripts/decode.py transcription/<id>_settled.tsv [...]   (run from targets/flemming1716/)
        python scripts/decode.py --all     (writes decryption/<id>.txt for every settled file)
@@ -6,8 +6,10 @@ Usage: python scripts/decode.py transcription/<id>_settled.tsv [...]   (run from
 Output, one line per cipher run:  run | frame page | clear words before the run | decryption
 In the decryption: letters as the key gives them; nulls (1-10) give nothing; a code in the key is <name>;
 a number not in the key is [n]; a group the two transcriptions did not settle is [?a|b] (left unread).
-Nothing is corrected. The key is the one tested on 5 Dec 2026 (verification/r1_2026-12-05), with the code 196
-labelled as the 1925 slip has it (the frozen copy wrote 156; codes are not scored, so no score changes).
+Nothing is corrected. Key v1 is the one tested on 5 Dec 2026 (verification/r1_2026-12-05), with the code 196
+labelled as the 1925 slip has it (the frozen copy wrote 156; codes are not scored, so no score changes). Key v2
+(19 Dec 2026) adds x/y/z (96-106, 127-130), the null rule for groups of 500 and above, and seven codes with a
+contemporary clear witness; it came after every held-out test and is not covered by them (NOTES, key v2).
 """
 import csv, re, sys
 from pathlib import Path
@@ -15,11 +17,36 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent.parent
 
 
-def load_key(path=HERE / 'key' / 'key_v1.tsv'):
-    key = {}
-    with open(path, encoding='utf-8', newline='') as f:
-        for r in csv.DictReader(f, delimiter='\t'):
-            key[int(r['number'])] = (r['kind'], r['value'])
+KEY = HERE / 'key' / ('key_v1.tsv' if '--v1' in sys.argv else 'key_v2.tsv')
+
+
+class Key(dict):
+    """number -> (kind, value); a row 'a-b' covers every number from a to b (the v2 null rule)."""
+    def __init__(self):
+        super().__init__()
+        self.ranges = []
+
+    def __contains__(self, n):
+        return dict.__contains__(self, n) or any(a <= n <= b for a, b, _ in self.ranges)
+
+    def __getitem__(self, n):
+        if dict.__contains__(self, n):
+            return dict.__getitem__(self, n)
+        for a, b, v in self.ranges:
+            if a <= n <= b:
+                return v
+        raise KeyError(n)
+
+
+def load_key(path=None):
+    key = Key()
+    with open(path or KEY, encoding='utf-8', newline='') as f:
+        for r in csv.DictReader(f, delimiter='\t', quoting=csv.QUOTE_NONE):
+            if '-' in r['number']:
+                a, b = r['number'].split('-')
+                key.ranges.append((int(a), int(b), (r['kind'], r['value'])))
+            else:
+                key[int(r['number'])] = (r['kind'], r['value'])
     return key
 
 
@@ -53,7 +80,7 @@ def decode_runs(path, key):
 
 def write(path, key):
     doc = Path(path).name.replace('_settled.tsv', '')
-    lines = ['# Decryption of transcription/%s with key/key_v1.tsv, unedited (scripts/decode.py)' % Path(path).name]
+    lines = ['# Decryption of transcription/%s with key/%s, unedited (scripts/decode.py)' % (Path(path).name, KEY.name)]
     for rn, fr, pg, anc, text in decode_runs(path, key):
         lines.append('%s | %s %s | %s | %s' % (rn, fr, pg, anc, text))
     p = HERE / 'decryption' / (doc + '.txt')
@@ -63,10 +90,11 @@ def write(path, key):
 
 if __name__ == '__main__':
     key = load_key()
-    if sys.argv[1:] == ['--all']:
+    args = [a for a in sys.argv[1:] if a != '--v1']
+    if args == ['--all']:
         for t in sorted((HERE / 'transcription').glob('*_settled.tsv')):
             print(write(t, key).relative_to(HERE).as_posix())
     else:
-        for t in sys.argv[1:]:
+        for t in args:
             for row in decode_runs(t, key):
                 print(' | '.join(row))

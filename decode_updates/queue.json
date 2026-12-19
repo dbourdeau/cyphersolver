@@ -17475,7 +17475,28 @@
    "skip": "No DECODE record for Uppsala Waller Ms it-01133 (catalogue vetting searched DECODE for Rossetto, Ruggieri, Waller and Ferrara, 0 matching records); nothing on DECODE to correct. A record, if one is opened, would take targets/ruggieri1543/key.tsv, transcription_v1.txt and reading_cipher_it.md."
   },
   "flemming1716": {
-   "skip": "Dresden (Loc. 695) letters in no DECODE record; Flemming keys 7854-7856 not compared (images need a DECODE login this session lacks)"
+   "writeup": null,
+   "key": {
+    "file": "targets/flemming1716/key/key_v2.tsv",
+    "lang": "fr",
+    "how": "the 1925 key slip filed in Loc. 00695/03 (Dr. Feldman), its second alphabet completed and extended here (key v1, 5 Dec 2026; key v2, 19 Dec 2026); not one of the DECODE keys 7854-7856"
+   },
+   "cite": null,
+   "fields": {},
+   "records": {
+    "R7854": {
+     "decode_status": "N/A",
+     "proposed": "N/A",
+     "note": "Key, not a cipher letter. The address on the sheet (image I35500) reads \"a Mons. Samuel Ludolff, Secretaire de l'Envoié de Loß à Copenhague\": the receiver's first name is Samuel, not Daniel, and the envoy is Loss at Copenhagen, which fits the Copenhagen letters of Count Loss of Aug-Sept 1716 in Loc. 00695/03-04. Compared on 19 Dec 2026 with the key of the Flemming-Manteuffel-Loss cipher letters of 1716 (Loc. 00695/03-04): a different table (A 30/28, B 29/19 here; 11-15 a there).",
+     "reading": null,
+     "reading_not_needed": true,
+     "sent": false,
+     "fields": {
+      "receiver": "Samuel Ludolff, secretary of the Saxon envoy Loss in Copenhagen (address on the sheet)"
+     }
+    }
+   },
+   "note": "The 1716 cipher letters of Flemming, Manteuffel and Count Loss in HStA Dresden, Loc. 00695/03-04, are in no DECODE record; their key (the 1925 slip in the volume plus this project's extension) is not 7854, 7855 or 7856, which were opened and compared on 19 Dec 2026. 7855 and 7856 need no edit from this work."
   },
   "grana1650": {
    "skip": "Not a DECODE target: the 5 Dec 2026 vetting searched DECODE for Grana and for Infantado 1650 and found no record, and the profile has no R-number, so there is no DECODE record whose status, metadata or sibling links this work could correct; nothing to send."
