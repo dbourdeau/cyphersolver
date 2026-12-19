@@ -61,6 +61,27 @@ subcerno, sturmvoll, strebulam. Crib 62: 9,200,000 = apartment, 14,000 = allston
 10,000 = allograph (p.5). Ficha 61: "I have done" = I PROPUNGES; group = READJOURN; Deutsche Bank = OBERSCHIFF;
 "For your information" = REGNERONT.
 
+## Human re-reading of a sample (planche 202)
+
+A human reader (Brice Dudout), who had not seen the expected reading, re-read a sample of 14 words from the
+unreviewed suite table (4 of grade B, 10 of grade C), together with 6 control words of established reading. The rule
+and the answer key were hashed before the plate was laid out (rule `607977872d2c9ec905f49734baad2da2ceb60e07965f64da063c9f6ae2c972d9`,
+key `8b5d0788a30d3360aa7a8a592904b06ce0cfc13eafe51055d10811a6cc81e377`, 19 Dec 2026, 01:58:56 CET). The hashing is
+local only: no freeze manifest left the machine, so this is not a holdout in the sense of the repository convention.
+
+- Controls: 6/6 correct (the plate is valid; threshold 5/6).
+- Agreement on the sample: 11/14 identical (grade B 3/4; grade C 8/10), below the pre-registered threshold of 12/14
+  for "re-read identically". Result: **PARTIALLY CONCORDANT**.
+- Three differences, all cursive descenders g/z/q: (a) `rollgunge` (agent) / `rollzunge` (reader), not settled, both
+  forms are already recorded as variants of "Mexico"; (b) `stegrope` / `steqrope`, crop too tight, not settled;
+  (c) `rapunzels` (agent) / `rapungels` (reader). For (c), a check on the full-resolution images gives
+  `rapungels` (g) at CDLIV.2a.1904.11.61 p.39 (S9) and CDLIV.2a.1904.11.69 p.2 (S20), but `rapunzelship` and
+  `rapunzels` with a clear z at CDLIV.2a.1904.11.61 p.24 (S7). The three attestations do not agree, so both forms are
+  kept in doubt and the table is not corrected.
+- A sample of 14 words says nothing about the other 230 of the 244 words in the table. The table stays "unreviewed,
+  semi-automatic, grade C: do not use as key". Nothing is promoted; the only change to the table is a note on four
+  rows in the `remarque` column. No image is reproduced here.
+
 ## What this is not
 
 Not a codebook (the book of about 600 pages is not in the fund), not a key, not a reading of any 1905 telegram, not
