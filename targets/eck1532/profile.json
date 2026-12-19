@@ -1,0 +1,225 @@
+{
+ "schema_version": 1,
+ "target": "eck1532",
+ "title": "Leonhard von Eck, chancellor of Bavaria, to Landgrave Philip of Hesse, Augsburg, 8 December 1532 (HStAM Best. 3 Nr. 1450, catalogue 563): read in part with the 1532 key sheet of the same file and the contemporary clear copy - news of Mantua, the French money, the flight of the young Christoph of Württemberg and the Swabian League",
+ "documents": [
+  {
+   "id": "hstam-3-1450-1532-12-08",
+   "read": "read in part",
+   "shelfmark": "Hessisches Staatsarchiv Marburg, Best. 3 (Politisches Archiv Landgraf Philipp) Nr. 1450, ff. 140r-140v (cipher), ff. 142r-142v (clear copy); key sheet scans 0006-0010",
+   "date": "8 December 1532",
+   "year": 1532,
+   "country": "Germany",
+   "route": "Leonhard von Eck, chancellor of the dukes of Bavaria, at Augsburg -> Landgrave Philip of Hesse",
+   "language": "German",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Contemporary clear copy (the Hessian chancery's decipherment), another hand, in the same file, ff. 142r-142v (clear_copy.txt); it lacks 'raten' (f140v.L09) and differs in a few words (NOTES.md).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 1237,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "HStAM images, https://digitalisate-he.arcinsys.de/hstam/3/1450/ (scans 0148, 0149; key 0006-0010; copy 0150, 0151); linked, not reproduced",
+    "image_quality": "good",
+    "notes": "Three transcriptions by shape (Claude, copy-guided; a blind Claude session; Google Gemini, blind), 119 differences judged by a blind Claude tie-breaker on enlarged crops, 15 closest calls checked blind by W. Williams (NOTES.md)."
+   },
+   "places": {
+    "from": "Augsburg",
+    "to": "Kassel"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Homophonic substitution of invented signs and numerals with signs for ch, ff, ll, sch, nn, rr, ss, st, eight word signs, twelve name signs and 14 nulls; no word division. Early New High German. Key sheet dated 11 Feb 1532 in the same file; one sign (crossed oval = s) added from the clear copy.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 62,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "not applicable",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "before attempt",
+   "used": true,
+   "where": "The contemporary clear copy (ff. 142r-142v) and the key sheet (scans 0006-0010) in the same file. No modern reading (PRIOR_ART.md)."
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "key from archive"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "William L. L. Williams V directed the work and answered 36 blind image questions (three rounds) on the 15 closest calls between the transcriptions; his answers settled nine, added the r of 'raten' (a word the clear copy lacks), and left five as marked doubts (NOTES.md).",
+  "tools": [
+   "Python (decode.py, replay.py, control.py)"
+  ],
+  "models": [
+   "Google Gemini (location of the letters, blind transcription, 18-19 Dec 2026)",
+   "Anthropic Claude Opus 5.5 (transcription, blind transcription, tie-breaker, clear copy, key table, reading, translation, control, this folder)"
+  ],
+  "first_date": "2026-12-18",
+  "last_date": "2026-12-19"
+ },
+ "solution": [
+  {
+   "date": "2026-12-18",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "The Gemini agent of the AI Relay located the cipher letters of HStAM 3 Nr. 1450 and the key sheet; Claude found the clear copy of the 8 December letter on ff. 142r-142v and read it (clear_copy.txt).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Three transcriptions by shape: Claude (with the copy beside it), a blind Claude session and Gemini (blind); 308 differences, four systematic ones settled by the clear copy (crossed oval = s, not on the key sheet; three 4-shaped signs; the hooked d/ch sign; '4o' as ist or i n).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "A third, blind Claude session judged the 119 remaining differences by shape against the key sheet (54/55 split, 8 other signs, 2 unreadable); W. Williams checked the 15 closest calls blind in two rounds. The blind readings overturned the copy-guided reading of f140v.L11.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Round 3: W. Williams checked 17 signs behind the remaining marked words blind (A/B order shuffled); five readings changed (tag, warumb, uertrag, gestelt, sollen), the rest confirmed as the clerk's own forms.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "control.py: 1,198 of 1,502 letters in German words of 4+ letters with the key; 2,000 keys with the letter values shuffled: mean 365, maximum 625.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "reading",
+   "what": "Reading divided into words from the key's output; every difference marked (docs/_replay.py: 262 of 287 words exact, 22 marked, 3 unread); English translation.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-19",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 1237,
+   "verdict": "not applicable",
+   "notes": "Reading against the key by docs/_replay.py; the contemporary clear copy and the key sheet are the check; control.py is the statistical test."
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The key sheet of the same file gives most values; the contemporary clear copy of the letter in the same file confirms them, settles three look-alike sign groups and gives one sign the sheet lacks (crossed oval = s, 58 times).",
+  "key_evidence": "A key sheet dated 11 Feb 1532 in the same file, and the contemporary clear copy of this letter (ff. 142r-142v), against which the key's output agrees line by line (NOTES.md, The clear copy). The cipher keeps a word the copy lacks ('raten', f140v.L09), read by shape before the word was known. Control: 1,198 of 1,502 letters in German words against a maximum of 625 for 2,000 shuffled keys.",
+  "verification": [
+   "contemporary decipherment",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "williamsv",
+    "role": "solution",
+    "date": "2026-12-19",
+    "note": "William L. L. Williams V, with Google Gemini (location, blind transcription) and Anthropic Claude (transcriptions, tie-breaker, clear copy, key table, reading, control); blind image checks by W. Williams.",
+    "source": "pull request (this folder)"
+   }
+  ],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.913,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "docs/_replay.py: 287 words of the reading, 262 exactly as the key gives them, 22 with marked letters, 3 unread.",
+  "gaps": [
+   {
+    "item": "f140v.L06 end and f140v.L11 (about 6 words)",
+    "blocker": "workable",
+    "detail": "the signs decode but do not make words; a closer transcription of the binding side of f.140v and a second reading of the copy."
+   },
+   {
+    "item": "22 marked words, mostly one letter each; most are the clerk's slips (letters left out, a wrong sign), confirmed in three image rounds",
+    "blocker": "workable",
+    "detail": "a sign-by-sign check of those signs against every other occurrence."
+   },
+   {
+    "item": "Two signs at the end of f140v.L06 in the binding",
+    "blocker": "illegible",
+    "detail": "the scan does not show them; a photograph of the open volume would."
+   },
+   {
+    "item": "clear_copy.txt is a first-pass reading by one reader with holes",
+    "blocker": "workable",
+    "detail": "a palaeographer's reading of ff. 142r-142v."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "hstam-3-1450-1532-12-08",
+    "label": "Cipher letter, f.140r-140v (48 lines)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "state": "read in part",
+    "read_share": 0.913,
+    "summary": "Eck tells Philip of a Saxon-arranged meeting at Candlemas against Coburg and urges Hesse and Bavaria to confer first; Saxony has an embassy with the Emperor at Mantua, where Bavaria has been summoned to settle with Ferdinand and will not go; Poland mediates between Ferdinand and Hungary; a French embassy offered Bavaria the money and will bring it; the young prince of Württemberg has disappeared; the Palatinate's alliance with its neighbours, which Eck asks Philip to explain so he can advise Bavaria to join; Bavaria refuses to extend the Swabian League; Philip is to keep the letter secret.",
+    "cipher_words": 287,
+    "holes": 25
+   }
+  ],
+  "human_check": {
+   "date": "2026-12-19",
+   "by": "williamsv",
+   "passage": "The 15 closest calls between the transcriptions (f140r.L01, L02, L08, L11, L14, L16, L19, L22, L23, L25, L27; f140v.L03, L09, L10, L12), 19 blind questions in two rounds; round 3: 17 signs behind the marked words",
+   "result": "corrected",
+   "note": "William L. L. Williams V answered by eye on crops prepared by Claude: whole line with a red arrow, a close-up, and examples of the candidate signs; captions named no words. Agreed with the tie-breaker in six places; settled three by his notes; f140v.L09 is the r sign ('raten', a word the clear copy lacks); five stayed doubtful (marked in the reading). Round 1 arrows missed three signs; they were redrawn for round 2. Round 3 (17 questions, A/B shuffled): five signs changed (r02 A4, r09 and r11 R2, v08 E3, v12 LL), the rest confirmed."
+  }
+ }
+}
