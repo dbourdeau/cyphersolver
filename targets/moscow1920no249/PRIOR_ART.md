@@ -1,0 +1,4 @@
+# Prior Art Check — Catalogue 11183 (`targets/moscow1920no249`)
+
+- **Catalogue & Archival Status**: Visually checked on CAW-WBH `I.301.8.660` (`CAW-WBH I.301.8.660 part 1, PDF p. 12 lower, radiogram no. 249 (Moscow relay 362/142, w. 100)`). Zero prior decipherment, transcription, or PR/issue reading existed for Catalogue `11183` in `SOLVED_CATALOGUE.md`, `RESULTS.md`, open/closed PRs and issues, or *Dokumenty vneshnei politiki SSSR* Vol. III.
+- **SALAMBO Prefix Key Attribution**: The two-digit `SALAMBO` indicator prefix `49` in `49393` matches `targets/chicherin1920no7276 (SALAMBO indicator 49266, prefix 49, width 21)`. That external column order is credited directly (`outcome.method = "read with known key"`), while the reading of Catalogue `11183` itself is a first break (`first_break: true`).
