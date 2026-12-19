@@ -1,0 +1,163 @@
+{
+ "schema_version": 1,
+ "target": "costarica1919tinoco",
+ "title": "Costa Rica, Tinoco government, 'Telegramas en clave' (1919), the cipher clerk's working sheets: key of the digit-pair to syllable superencipherment (ANCR CR-AN-AH-PREP-DPRES-EXPFTG-000093)",
+ "documents": [
+  {
+   "id": "ancr-expftg-000093",
+   "read": "not read",
+   "shelfmark": "Archivo Nacional de Costa Rica, CR-AN-AH-PREP-DPRES-EXPFTG-000093, 'Telegramas en clave' (PDF, 69 pages)",
+   "date": "18 June - 9 August 1919 (sheet headers; the catalogue says 20 July - 9 August)",
+   "year": 1919,
+   "country": "Costa Rica",
+   "route": "Costa Rican Foreign Ministry (Tinoco government) <-> Washington (R. Fernandez Guardia), Guatemala (Macario Sagastume), Paris",
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "margin"
+    ],
+    "source": "The sheets are the cipher clerk's own working copies: the Spanish plaintext is written on each sheet beside two 5-digit code groups and a group of five 2-letter syllables.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 576,
+    "unit": "symbols",
+    "measured": true,
+    "file": "holdout_reading_A.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "reading A: one model reader (pages 1-7, 14-20, 39, 54 and 58-69); reading B: a second, blind reader of the same family (29 pages, saw neither table nor reading A). ANCR images are private and not in git.",
+    "image_quality": "fair",
+    "notes": "Scans of 82-105 ppi. About 100 lines (pp. 8-13, 21-36, 40-56) are not transcribed."
+   },
+   "places": {
+    "from": "San Jose",
+    "to": "Washington"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "superencipherment",
+   "syllabic"
+  ],
+  "summary": "Numeric code of 5-digit groups (about one word or phrase each) re-enciphered by vertical pairs: two groups are written one above the other and each of the five vertical digit pairs gives a 2-letter syllable through a table of 100 cells. Names are hidden by mask words beginning with O.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 10,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No publication on this system found (clone at 87f0c4ba, open and closed pull requests, DECODE full text for Costa Rica / Tinoco / Nicaragua checked on 20 Dec 2026: 0 results). Cryptiana, Lasry/Biermann and Klaus Schmeh's blog not searched site by site.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout directed the work; AI agents read the images, built the table and ran the measure. No human read the images except as noted in NOTES.md.",
+  "models": [
+   "unknown"
+  ],
+  "first_date": "2026-12-19",
+  "last_date": "2026-12-20"
+ },
+ "solution": [
+  {
+   "date": "2026-12-19",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Table of 100 cells (digit pair to syllable) built by majority vote on 12 training pages (422 positions), frozen, then measured once on pages 58-69 (154 positions) against 200 shuffled tables.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-19",
+   "verdict": "not applicable",
+   "notes": "Coverage 0.981, agreement 0.881 on the held-out pages (best of 200 shuffled tables 0.079); robustness check with a second blind reading: 0.980 / 0.887. Both readers are models of the same family, no human second reader; freeze local only. No reading is claimed, so no reading_review."
+  },
+  "class": "not read",
+  "verification": [
+   "statistical test"
+  ],
+  "method": "key recovered based on plaintext from external sources",
+  "key": "partial",
+  "method_basis": "The plaintext is the cipher clerk's own working sheets (contemporary, Spanish, written on the sheets); the table of the digit-pair to syllable superencipherment is rebuilt from it. Key only, no new reading: the numeric code book under the 5-digit groups is not recovered.",
+  "contribution": [
+   "key recovered"
+  ],
+  "provenance": "project",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "note": "ANCR fonds EXPFTG (Tinoco government, 1919) found in our own search of the Costa Rican national archive, 19 Dec 2026; nothing on EXPFTG, Sagastume or the Tinoco telegrams in catalogue.json, research/leads.json, any target or DECODE before; a printed edition was not searched (credit for the finder, issue #969)",
+    "date": "2026-12-19"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "Table of the superencipherment rebuilt and measured (Claude agents)",
+    "date": "2026-12-19"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "The cipher clerk of the Costa Rican Foreign Ministry (Tinoco government, 1919, name unknown) wrote the Spanish plaintext on the working sheets kept in the Archivo Nacional de Costa Rica. Images consulted, none reproduced here.",
+    "source": "https://archivodigital.go.cr/"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the 5-digit code groups (about 430 groups with their plaintext on the sheets) are not turned into a lexicon",
+    "blocker": "workable",
+    "detail": "needs the remaining pages (about 100 lines) and a second reader"
+   },
+   {
+    "item": "no enciphered telegram without plaintext identified in this file",
+    "blocker": "no-key-material",
+    "detail": "other expedientes 'Telegramas en clave' 1917-1919 and the telegrams received from Washington may hold some"
+   }
+  ],
+  "notes": "Key only, no new reading: the plaintext is the cipher clerk's own working sheets.",
+  "fraction_read": 0,
+  "fraction_read_method": "estimated",
+  "fraction_read_source": "no reading claimed; the table covers 97 of 100 cells.",
+  "key_file": "table_T.tsv",
+  "texts": [
+   {
+    "doc": [
+     "ancr-expftg-000093"
+    ],
+    "label": "Working sheets, plaintext lines of the training pages (extract)",
+    "transcription": "code_extract_clair.tsv",
+    "decryption": "table_T.tsv",
+    "language": "es",
+    "state": "decoded, not read",
+    "summary": "Extract of the sheets: Spanish plaintext, two 5-digit groups and five syllables per line; table T maps each vertical digit pair to a syllable."
+   }
+  ],
+  "key_evidence": "Frozen table T (97 of 100 cells) on the 154 positions of pages 58-69 held out before any table: coverage 0.981, agreement 0.881, best of 200 shuffled tables 0.079 (mean 0.011); second blind reading of the same pages: 0.980 / 0.887."
+ }
+}
