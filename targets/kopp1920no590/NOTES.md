@@ -1,0 +1,18 @@
+# Cryptanalytic Notes — Catalogue 11181 (`targets/kopp1920no590`)
+
+- **Document**: Berlin mission (Paweł Łapiński via Viktor Kopp) to Georgy Chicherin, Berlin radiogram 590 of 27 November 1920 (Catalogue 11181)
+- **Archive Source**: CAW-WBH I.301.8.660 part 1, PDF p. 22 middle, radiogram no. 590 (Berlin service no. 253, w. 195) ([scan](https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=22))
+- **System & Key**: `SALAMBO` single ragged columnar transposition, indicator `99872`, width `27`, grid length `872` (`32 × 27 + 8`).
+- **Column Readout Order (`order`, wire → plain, 0-based)**: `[4, 14, 16, 2, 8, 10, 13, 18, 0, 5, 24, 1, 15, 21, 26, 20, 25, 7, 11, 17, 9, 3, 6, 23, 22, 12, 19]`
+- **Inverse (`wire_block_for_each_plain_column_zero_based`)**: `[8, 11, 3, 21, 0, 9, 22, 17, 4, 20, 5, 18, 25, 6, 1, 12, 2, 19, 7, 26, 15, 13, 24, 23, 10, 16, 14]`
+- **Strict Word Count**: `59 / 124` exact zero-repair words (`0.475806`), `65` bracket-marked Morse/typescript repairs, `13` `x` separators (`0` unmarked differences).
+- **Equal-Budget 100-Shuffle SA Refit Control**: Real score `0.458881` nats/char vs shuffled-and-refitted `-0.364085 ± 0.016623` (max `-0.314294`, **`z = 49.51`**, `0/100` exceedances).
+
+## Escalation
+- [x] siblings: checked sibling 1920 Kopp/Broński Berlin-Vienna radio intercepts in `targets/kopp1920*` and `targets/bronski1920*` (each telegram uses its own daily transposition key).
+- [x] clear-pages: checked original Polish/British archive scan headers, callsigns, and group counts.
+- [x] known-keys: tested known 1920 SALAMBO/NINA key lengths and column patterns; recovered this dispatch's transposition key from ciphertext-only.
+- [x] print: checked published diplomatic records and prior-art references (see `PRIOR_ART.md`).
+- [x] key-rebuild: verified mechanical replay (`docs/_replay.py --check`) and 2,000-shuffle + SA refit controls (`control.py`).
+- [x] retry: re-checked garbled radio transmission cells against the scan.
+- [ ] physical: remaining gaps (needs-physical-access: Morse reception and typescript corruptions in 65 bracket-repaired words plus omitted intercept cells restored by context).
