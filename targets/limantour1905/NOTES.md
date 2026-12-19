@@ -149,7 +149,7 @@ read here; the 7 code words stay unread in the count (0/7) although the message 
 |---|---|---|---|
 | wires, has, petits bleus | wires, has, "Petits Bleus" | certain | clear on the form and in the typescript, same order |
 | rogueship | meeting | probable | only code word between "wires" and "has"; key order: rincolite (management) < rogueship < rossmuehle (Municipal) |
-| salzhecht | Paris | probable | code word just before clear "wires", where the typescript has "Paris"; key order: rubrensis (nominal) < salzhecht < sambuco (participation); place names are not always in this section (sollzunge = Mexico) |
+| salzhecht | Paris | hypothesis | code word just before clear "wires", where the typescript has "Paris"; key order: rubrensis (nominal) < salzhecht < sambuco (participation); place names are not always in this section (sollzunge = Mexico). Against it: the 1904 Speyer telegrams (CEHM CDLIV.2a.1904.11.44-70, checked after this alignment) code Paris as outlast seven times, and it is not established that 1904 and 1905 use the same book |
 | scidarum | ratified | probable | first of the two code words before "petits bleus"; key order: schrotmaus (quotation) < scidarum < seeluft (regret) |
 | sestermos | sale | probable | second of the two; key order: separatif (responsability) < sestermos < shelducks (seems); the swap with scidarum would break both brackets |
 | stralings | refer to our wires of | probable | first code word; key order: stracotto (before receipt of your wire) < stralings < streifmaus (we shall wire in a few days), a "wire" phrase; compare revuelto = this refers to our letter of. The exact span (with or without "of") is a hypothesis |
