@@ -1,6 +1,6 @@
 # Reading of ASFi MAP LXXII doc. 216 with key 24
 
-Line by line, by eye, from the local scan. `|` marks a word that runs over the line end. `[?]` is an unread or uncertain word or part of a word, `[…]` a hole or wear. Names the key writes with one sign are in capitals. `{…}` is text the writer left in clear. Names in angle brackets are signs with no known value: X1, NU, BOXE, LOOP, K, H~, M~, L~.
+Line by line, by eye, from the local scan, reflecting the five cross-check corrections in `corrections.tsv` and `decoded_corrected.txt` (`V16`, `V17`, `V19`, `V21`, `V25`). `|` marks a word that runs over the line end. `[?]` is an unread or uncertain word or part of a word, `[…]` a hole or wear. Names the key writes with one sign are in capitals. `{…}` is text the writer left in clear. Names in angle brackets are signs with no known value: X1, NU, BOXE, LOOP, LOOP2, K, H~, M~, L~.
 
 ## Recto
 
@@ -52,16 +52,16 @@ Line by line, by eye, from the local scan. `|` marks a word that runs over the l
 | V13 | \|zana farlo loro alla scoperta, et se li oblighi a [?]. [Ch?]i non basta no farlo di nuovo, et |
 | V14 | [?] PAPA ofen[?] [?] [?] a cosa che [?] tucta [?]; SIGNORIE VOSTRE h[ann?]o a pensa\| |
 | V15 | \|[re] a facti nostri et alle conditioni in [?]. […] Si non piglino partito di fa[?] loro, oferendo |
-| V16 | a noi quelli oblighi; et la cagione perche innova pressa è perche altri non |
-| V17 | [?]nda questa pratica, et pigli qualche partito che ofenda RE FERRANDO. Et voi [?] intendete per |
+| V16 | a noi quelli oblighi; et la cagione perche innova pressa è perche altri non in\| |
+| V17 | \|[te?]nda questa pratica, et pigli qualche partito che ofenda RE FERRANDO. Et voi [?] intendete per |
 | V18 | di[?] e[?] [?] SIGNORIE VOSTRE [?] di tener [?]nti a nostr[o] prop[osi?]to; ma non vede perche costoro |
-| V19 | ne hanno trova[?], et DUCA [?]. No[?] PAPA si s[?]a, et dice ⟨NU⟩ e [?]ren[?] [?] et a ciò [?] questo a mio |
+| V19 | ne hanno trova[?], et DUCA [?]. No[?] PAPA si s[?]a, et dice ⟨NU⟩ e [?]ren[?] [?] et a ciò [?] questo anno |
 | V20 | [?] la ⟨X1⟩ per anno. Ne vi [è?] con che honore [?] SIGNORIE VOSTRE di re[?]. [In]contrari[o?] [?] SIGNORIE VOSTRE che |
-| V21 | vorrei have[?] [?] a[?], et credo DUCA et egli ne a[?]or de[?], che si fa, [?] non si facen |
+| V21 | vorrei have[?] [?] a[?], et credo DUCA et egli ne a[?]or de[?], che si facci, non si facen\| |
 | V22 | mentione di Serzana, et [?] fare [?] con [?] loro fa[?]ndo PAPA non vi gli [?] SIGNORIE VOSTRE [?] |
 | V23 | me[?] che [?], et voi avisate se è [?] oblighi [?] co[?] |
 | V24 | da[?]. Et ha n[?] lo chi [?] che qualche di[?] non si fa [?] questa pra\| |
-| V25 | \|[tica] [?] non [?] sta[to tu]cto dì [?] |
+| V25 | \|[tica?], [che ci sono?] [?] che non [?] sta[to tu]cto dì [?] |
 | V26 | [?] non [?] a[l]tri [?] |
 
 ## What it says, in short

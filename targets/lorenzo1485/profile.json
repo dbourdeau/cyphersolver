@@ -40,7 +40,7 @@
    "nomenclator",
    "syllabic"
   ],
-  "summary": "Sign cipher of digits (8, 1, 5, 7, 4, 0, 3, 9 most frequent) and cursive letter-like signs (n, m, o, b, z, y, u, a big-loop sign, a dotted circle) between clear Italian passages; small superscript letters (o, m, w, s, n, so) over some signs, not consistent per sign. About 70 distinct base shapes as transcribed (inflated by transcription noise). Homophony likely, not shown. The 19 Dec visual comparison identifies Gabbrielli key 24, a 1486 homophonic alphabet combined with explicitly marked syllables, doubles and a small nomenclator. The earlier roughly 70 base-shape estimate remains transcription-dependent.",
+  "summary": "Gabbrielli key 24 (1486, Piero Capponi; Yale Ilardi reel 58 frame 58-28): a homophonic substitution alphabet (2-3 homophones for vowels a, e, i, o, u/v) combined with doubles/digraphs, a syllabary marked by letter-like superscripts over base digits and cursive shapes (e.g. marked g, 8, y, m, x families), and a small nomenclator (PAPA, RE FERRANDO, DUCA, CARDINALE, SIGNORIE VOSTRE, non, che, et) plus nine unattested signs not on frame 58-28. The earlier 18 Dec estimate of roughly 70 distinct base shapes with inconsistent superscripts reflected pre-key transcription noise at 1272 px.",
   "symbol_kind": "digits and symbols",
   "distinct_symbols": 72,
   "diacritics": {
@@ -79,13 +79,14 @@
    "cleartext context"
   ],
   "attack": "key from archive",
-  "human_role": "None on the cipher in the 18 Dec session; a coordinator agent assigned the target and the transcription route. In the 19 Dec contribution, selected uncertain pre-key signs and seven specific doubtful image crops in the second reading (crop_check.tsv) were personally reviewed by fauxnatty; the external key comparison, frozen replay and full-page eye readings were performed by OpenAI Codex and Claude Opus 5.5, and the rest of the 52-line reading has not been checked by a person.",
+  "human_role": "None on the cipher in the 18 Dec session; a coordinator agent assigned the target and the transcription route. In the 19 Dec contribution, fauxnatty made 25 human decisions in the pre-key V11-V26 audit (verso_v11_v26_audit.tsv; 27 other rows marked AI_CONSENSUS_HIGH by Google Gemini), personally checked seven specific doubtful image crops in the second reading (crop_check.tsv), and made a non-specialist handwriting comparison favouring Capponi; the external key comparison, replays, full-page readings and PR packaging were performed by OpenAI Codex, Google Gemini and Claude Opus 5.5, and the rest of the 52-line reading has not been checked by a person.",
   "first_date": "2026-12-18",
   "last_date": "2026-12-19",
   "models": [
    "Claude Opus (18 Dec solving)",
    "Claude Sonnet (18 Dec transcription subagent)",
-   "OpenAI Codex (19 Dec visual key comparison, transcription and replay)",
+   "OpenAI Codex (19 Dec pre-key transcription, visual key 24 comparison and replay)",
+   "Google Gemini (19 Dec V11-V26 paleography audit, ASFi negative key checks and combined PR packaging/verification)",
    "Claude Opus 5.5 (19 Dec second full-page key-24 reading and cross-comparison)"
   ]
  },
@@ -240,7 +241,7 @@
    "technique": [
     "other"
    ],
-   "what": "Compared the existing doc. 216 crops directly with Gabbrielli keys 21, 22 and 24. Key 24 contains the distinctive marked syllables and reads coherent fragments on both sides. Applied it to the unchanged independent transcription before key-guided review, then inspected all 52 line crops; preserved candidate and direct-only replays, with no new values inferred from plaintext.",
+   "what": "Compared the existing doc. 216 crops directly with Gabbrielli keys 21, 22 and 24 (OpenAI Codex). Key 24 contains the distinctive marked syllables and reads coherent fragments on both sides. Applied it to the unchanged pre-key transcription before key-guided review, then inspected all 52 line crops; preserved candidate and direct-only replays, with no new values inferred from plaintext in this first pass (pre-key V11-V26 tightening audited by Google Gemini with 25 human decisions and 27 AI_CONSENSUS_HIGH rows in verso_v11_v26_audit.tsv).",
    "result": "partial"
   },
   {
@@ -249,7 +250,7 @@
    "technique": [
     "other"
    ],
-   "what": "Second full-page eye reading with Gabbrielli key 24 (Claude Opus 5.5, attempt_fauxnatty/second_reading/): 1,814 initial signs (1,471 clear in key, 324 doubtful, 19 clear unknown) using 118 sheet entries (correcting plain 6 = dr vs Codex's 6 = de), one context-inferred syllable (X2 = fi* on R05), and nine unexpanded unknown signs. Cross-comparison with Codex's key_guided_decipherment.txt across 49 shared cipher lines agrees on 93.9% of Codex's 561 settled letters (wrong-line baseline 31.4% mean / 40.5% max) and 68.4% of all 2,516 letters (27.0% / 33.1%); five cross-check corrections (V16, V17, V19, V21, V25) recorded in corrections.tsv and decoded_corrected.txt (1,817 signs). Seven specific doubtful spots personally checked on crops by fauxnatty (crop_check.tsv); rest of reading unchecked by a person.",
+   "what": "Second full-page eye reading with Gabbrielli key 24 (Claude Opus 5.5, attempt_fauxnatty/second_reading/): 1,814 initial signs (1,471 clear in key, 324 doubtful, 19 clear unknown) using 118 sheet entries (correcting plain 6 = dr vs Codex's 6 = de), one context-inferred syllable (X2 = fi* on R05), and nine unexpanded unknown signs. Cross-comparison with Codex's key_guided_decipherment.txt across 49 shared cipher lines agrees on 93.9% of Codex's 561 settled letters (wrong-line baseline 31.4% mean / 40.5% max) and 68.4% of all 2,516 letters (27.0% / 33.1%); five cross-check corrections (V16, V17, V19, V21, V25) recorded in corrections.tsv and applied in decoded_corrected.txt (1,817 signs) and reading.md. Seven specific doubtful spots personally checked on crops by fauxnatty (crop_check.tsv); rest of reading unchecked by a person. Combined package assembled and verified by Google Gemini.",
    "result": "partial"
   }
  ],
@@ -267,8 +268,7 @@
   ],
   "key_evidence": "Gabbrielli key 24, Piero Capponi 1486; https://doi.org/10.60600/YU/XKVOWE/LGEOEA. Both the frozen first-pass key table (noting erratum 6 = de for sheet dr) and the second-reading key table (6 = dr, plus one context-inferred syllable X2 = fi* and nine unexpanded unknown signs) are in attempt_fauxnatty/.",
   "contribution": [
-   "transcription",
-   "key recovered"
+   "transcription"
   ],
   "texts": [
    {
@@ -291,14 +291,29 @@
     "reading": "attempt_fauxnatty/second_reading/reading.md",
     "language": "it",
     "state": "decoded, not read",
-    "note": "Not blind (shared key sheet and a few first-pass phrases seen beforehand; first-pass files unopened until after initial freeze). Uses 6 = dr, one context-inferred syllable (X2 = fi* on R05), and five cross-check corrections (V16, V17, V19, V21, V25 in corrections.tsv; initial decode preserved in decoded.txt). Seven doubtful spots checked personally on crops by fauxnatty (crop_check.tsv); R02 X1, R07 NU, and the rest of the 52-line reading remain unchecked by a person."
+    "note": "Not blind (shared key sheet and a few first-pass phrases seen beforehand; first-pass files unopened until after initial freeze). Uses 6 = dr, one context-inferred syllable (X2 = fi* on R05), and five cross-check corrections (V16, V17, V19, V21, V25 in corrections.tsv, applied in both decoded_corrected.txt and reading.md; initial decode preserved in decoded.txt). Seven doubtful spots checked personally on crops by fauxnatty (crop_check.tsv); R02 X1, R07 NU, and the rest of the 52-line reading remain unchecked by a person."
    }
   ],
   "gaps": [
    {
-    "item": "Worn lines (R13-R15, R22-R26, V23-V26), nine unknown signs (X1, NU, BOXE, LOOP, LOOP2, K, H~, M~, L~), and full human paleographic verification",
+    "item": "Worn and creased passages (R13-R15, R22-R26, V23-V26 and recto fold)",
     "blocker": "illegible",
-    "detail": "First pass: 356 directly reviewed sign IDs, 1,260 candidate IDs, 295 unassigned positions, 76 original unsegmented gaps. Second reading (corrected): 1,472 clear in key, 326 doubtful, 19 clear unknown; only seven specific crop spots checked by a human. Full human paleography or physical access is still needed."
+    "detail": "Mostly unread at the 1272x1795 server maximum (first pass: 295 unassigned, 76 unsegmented gaps; second reading corrected: 326 doubtful signs). Requires higher-resolution photography or physical inspection at ASFi."
+   },
+   {
+    "item": "Nine unattested signs (X1, NU, BOXE, LOOP, LOOP2, K, H~, M~, L~) and context-inferred X2 = fi* on R05",
+    "blocker": "open-codes",
+    "detail": "Absent from Yale frame 58-28; frame 58-29 begins key 25 (1492). Requires another copy of key 24 or a glossed sister letter (e.g. MAP XLIII docs 10 and 12)."
+   },
+   {
+    "item": "Full human paleographic verification of the 52-line reading",
+    "blocker": "workable",
+    "detail": "Only 25 pre-key V11-V26 tokens (verso_v11_v26_audit.tsv) and 7 doubtful spots (second_reading/crop_check.tsv) have been checked personally by fauxnatty; R02 X1, R07 NU, and the rest of the 52 lines remain AI-only."
+   },
+   {
+    "item": "Sender, Duke, and exact date (ASFi Dieci di Balia, Responsive 36, ff. 330r, 352r, 362r)",
+    "blocker": "needs-physical-access",
+    "detail": "ASFi lists doc. 216 as anonymous and undated; Piero di Gino Capponi (May-June 1486) is provisional. Responsive 36 folios are not digitized online."
    }
   ],
   "credits": [
@@ -318,7 +333,7 @@
    {
     "who": "fauxnatty",
     "role": "transcription",
-    "note": "Independent AI-assisted pre-key transcription, key 24 comparison and replay (OpenAI Codex), second full-page key-24 reading and cross-comparison (Claude Opus 5.5), and human check of selected pre-key signs and seven crops.",
+    "note": "AI-assisted pre-key transcription, key 24 comparison and replay (OpenAI Codex), V11-V26 paleography audit and packaging (Google Gemini), second full-page key-24 reading and cross-comparison (Claude Opus 5.5), and human check of 25 V11-V26 audit entries and seven crops.",
     "date": "2026-12-19",
     "published": false
    }

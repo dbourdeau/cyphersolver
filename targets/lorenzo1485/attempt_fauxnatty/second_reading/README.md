@@ -7,9 +7,9 @@ ASFi, Mediceo avanti il Principato LXXII doc. 216, read with Gabbrielli key 24 (
 | `key24.tsv` | The key. `source` says whether a value is on the sheet (`sheet_58_28`) or not (`context_inferred`). |
 | `signs_recto.txt`, `signs_verso.txt` | My sign-by-sign reading. `?` marks a doubtful sign. |
 | `decode.py`, `decoded.txt` | Turns signs into values. Run `python3 decode.py > decoded.txt`. |
-| `reading.md` | Words, line by line, with a short summary. |
+| `reading.md` | Words, line by line, with a short summary (updated with the five corrections in `corrections.tsv` to match `decoded_corrected.txt`). |
 | `comparison.md`, `compare.py` | Comparison with the first-pass key-guided reading (`../key_guided_decipherment.txt`), made after this reading was frozen. |
-| `corrections.tsv` | Five corrections from that comparison (`V16`, `V17`, `V19`, `V21`, `V25`). The sign files, `decoded.txt` and `reading.md` are left as first recorded. |
+| `corrections.tsv` | Five corrections from that comparison (`V16`, `V17`, `V19`, `V21`, `V25`). The sign files (`signs_recto.txt`, `signs_verso.txt`) and `decoded.txt` are left as first recorded; `decoded_corrected.txt` and `reading.md` apply these five corrections. |
 | `decoded_corrected.txt` | The decode with those corrections. Run `python3 decode.py --corrected > decoded_corrected.txt`. |
 | `crop_check.tsv` | Results for seven doubtful spots checked on image crops. |
 

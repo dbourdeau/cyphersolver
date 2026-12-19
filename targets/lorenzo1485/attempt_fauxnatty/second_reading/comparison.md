@@ -1,6 +1,6 @@
 # Comparison with Codex's key 24 reading
 
-Compared on 19 December 2026, after this second reading was frozen. The other reading is the first-pass Codex `../key_guided_decipherment.txt`. The first-version reading files here (`signs_recto.txt`, `signs_verso.txt`, `decoded.txt`, `reading.md`) have not been changed. Corrections found here are in `corrections.tsv` and applied in `decoded_corrected.txt`.
+Compared on 19 December 2026, after this second reading was frozen. The other reading is the first-pass Codex `../key_guided_decipherment.txt`. The first-version sign and decode files here (`signs_recto.txt`, `signs_verso.txt`, `decoded.txt`) have not been changed. Corrections found here are in `corrections.tsv` and applied in `decoded_corrected.txt` and `reading.md`.
 
 ## Agreement
 
