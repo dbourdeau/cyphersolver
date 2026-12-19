@@ -1,6 +1,6 @@
-# Fernández Durán to the marqués de San Felipe, El Pardo 30 Nov 1718 (ACA, DECODE R10181; catalogue 355)
+# Fernández Durán to the marqués de San Felipe, El Pardo 1 Nov 1718 (ACA, DECODE R10181; catalogue 355)
 
-Status: in progress (17 Dec 2026). A key recovered from the ciphertext alone (122 entries as sent; 120 after the contributor dropped 60 and 663 on 17 Dec 2026) was sent in issue #2537 (Vincent Johansson, OrjanLax345, 16 Dec 2026) and filed here: applied to our transcription it decodes 457 of 520 groups (87.9%) into coherent Spanish about the arms and munitions shortage in Sicily (section "A key from the ciphertext alone" below). It is **not** tested: no held-out test has been run, 34 of the 120 entries in use are singletons, and the historical context was known. Not written up; no page.
+Status: in progress (17 Dec 2026). A key recovered from the ciphertext alone (122 entries as sent; 120 after the contributor dropped 60 and 663 on 17 Dec 2026) was sent in issue #2537 (Vincent Johansson, OrjanLax345, 16 Dec 2026) and filed here: applied to our transcription it decodes 457 of 520 groups (87.9%) into coherent Spanish about the arms and munitions shortage in Sicily (section "A key from the ciphertext alone" below). It is **not** confirmed: the contributor's zero-seed held-out test (issue #2704, 18 Dec 2026) did not converge on the third page, 34 of the 120 entries in use are singletons, and the historical context was known. Not written up; no page.
 
 The despatch was unread until this key; the catalogue entry (355) still reads "attempted, open" and is to be corrected.
 
@@ -10,9 +10,13 @@ The despatch was unread until this key; the catalogue entry (355) still reads "a
   DECODE R10181 ("ACA_Diversos_Cajón_1_leg.22_doc.67.", Cipher, Non-decrypted, public access, 4 images, dated 1718,
   no sender, receiver or language on the record; symbol sets "Graphic signs, Alphabet, Numerical"; it is numerical
   only). Images fetched 28 Oct 2026 into `decode/` (git-ignored).
-- P1: cover, "... 30 de Nov.e 1718 / D.n Mig.l F.z Duran / en Zifra". P2 left leaf: 17 lines of dot-separated
+- P1: cover, "El Pardo 1o: de Nov.e 1718 / D.n Mig.l F.z Duran / en Zifra". P2 left leaf: 17 lines of dot-separated
   numbers and the address "S.r Marq.s de S.n Ph.e" at the foot. P3 right leaf: 10 lines of numbers, then in clear
-  "Dios g.de a V.S. mu.os an.os como deseo. El Pardo 30 de Nov.e 1718", signed "D. Mig.l F.z Duran".
+  "Dios g.de a V.S. mu.os an.os como deseo, El Pardo 1o de / Nov.e 1718", signed "D. Mig.l F.z Duran". The date is
+  1 November 1718 (1o = primero): on P1 and P3 the first sign is the straight downstroke of this hand's 1, the stroke of
+  the 1 of 1718, not the looped 3 of its cipher figures (433, 163, 369 on P3), and the small raised o matches mu.os and
+  an.os on the same line (Vincent Johansson, issue #2704; checked on the DECODE images P1 and P3, 18 Dec 2026). The
+  review of 17 Dec 2026 had misread it as 30.
 - Miguel Fernández Durán was Secretario del Despacho de Guerra; the marqués de San Felipe (Vicente Bacallar y Sanna)
   was Philip V's envoy at Genoa. The letter falls during the War of the Quadruple Alliance, three months after Cape
   Passaro. Its subject is not known.
@@ -55,16 +59,18 @@ The table is in `key_ciphertext_only.tsv` (his values; our counts and flags adde
 
 - 34 of the 120 entries in use occur once, so their value rests on the Spanish around them; the nulls 10/40/60/80 occur 1, 2, 0 and 2 times, which does not prove them; "122 verified entries" and the "100% exact re-encryption" in the issue are a check that the table is applied consistently
   to its own decode, not a check of any value; z = +29 on a language model is not a measure of reading;
-- **no held-out test has been run** and none was registered before. The test the project would run (key from two pages, decode the third) was not done on 17 Dec 2026: it needs his solver, which is not in the repository, and an
+- **no held-out test had been run (17 Dec 2026)** and none was registered before (the contributor's zero-seed test of 18 Dec 2026, below, fails to confirm). The test the project would run (key from two pages, decode the third) was not done on 17 Dec 2026: it needs his solver, which is not in the repository, and an
   application of the finished key to its own pages is not independent;
 - **not blind to the history**: his model and ours know the siege of Messina and Lede; the sense fits the history, but the sense was available while the key was being fitted;
 - how the key was found (anchors, whether the Sicily context fixed values) is not in the issue: asked of the contributor;
 - the "read in part 89.2%" of the issue is a token coverage; words read are not measured here. By the project's bar (95% of tokens, measured) it is not met, and the "open avenues" tier needs key evidence from outside the text, which this has not.
   So the target stays in progress and is not written up;
-- **date**: the cover and the closing line say 30 Nov 1718 (this folder, from the images); the issue says 1 November 1718 and writes "Marqués de Lede reporting the surrender", mixing dates. 30 Nov is kept;
+- **date**: the cover and the closing line say 1 Nov 1718 ("1o de Nov.e"), as the issue said; the review of 17 Dec 2026 read 30 Nov, corrected on 18 Dec 2026 on the DECODE images (issue #2704). Messina's citadel fell on 29 Sept, so a despatch of 1 Nov fits;
 - prior art: Cryptoole XX1718-2 open, DECODE "Non-decrypted", Turner's search log: nothing found before the issue (checked 28 Oct and 8 Dec 2026; not repeated on 17 Dec).
 
-**Outcome method**: key recovered from ciphertext-only (the contributor's claim, to be kept until a held-out test or an outside source says otherwise). Credit: Vincent Johansson (solution). DECODE R10181 is to receive the corrected metadata, our transcription (520 groups) and this key and decode, with the credit and the date 30 Nov 1718 (`decode_updates/queue.json`, held until the contributor has agreed).
+**Outcome method**: key recovered from ciphertext-only (the contributor's claim, to be kept until a held-out test or an outside source says otherwise). Credit: Vincent Johansson (solution). DECODE R10181 is to receive the corrected metadata, our transcription (520 groups) and this key and decode, with the credit and the date 1 Nov 1718 (`decode_updates/queue.json`). The contributor agreed to the DECODE submission with his name on the key, subject to the date; the date was settled on 18 Dec 2026 (issue #2704), so the hold is lifted (sending is the maintainer's action).
+
+**Zero-seed held-out test (issue #2704, 18 Dec 2026)**: the contributor's `test_bijective_zeroseed.py` (in his repository, not in ours; not rerun here) trains on two pages with no seed and decodes the third. The third page does not converge (z = +0.48, +0.25 and +1.00 against 1,000 random permutations; coverage 58-65%). So the held-out test fails to confirm the key: a blind two-page solver does not recover the third page. It does not show the key is wrong, but there is now no held-out support for it. He withdraws his seeded protocols (a 55-entry SEED_SKELETON) as not leak-free. Asked of him: what the SEED_SKELETON was built from, and whether the 122-entry key of #2537 came out of a seeded run; if the seed came from a reading or the context, the method "from the ciphertext alone" must be restated.
 
 ## The keys of the same fonds (R10189-R10197)
 
@@ -148,11 +154,12 @@ with these checks:
 
 ## Remaining gaps
 
-- 63 groups (56 types) without a value; the 34 singleton entries and the four null codes whose values rest on context - blocker: workable; more text in the same code, or a held-out test with key from two pages and the third decoded (not run on 17 Dec 2026)
-- A held-out test of the key (none was registered before it was found) - blocker: workable; it needs the contributor's solver (not in the repository) or a new solver here; the one-part annealer of 28 Oct 2026 failed its control
+- 63 groups (56 types) without a value; the 34 singleton entries and the four null codes whose values rest on context - blocker: workable; more text in the same code, or a held-out test with key from two pages and the third decoded (the contributor's zero-seed run of 18 Dec 2026 did not converge; not run on 17 Dec 2026)
+- A held-out test of the key (none was registered before it was found) - blocker: workable; the contributor's zero-seed test of 18 Dec 2026 (key from two pages, third decoded, no seed) did not converge (z +0.48, +0.25, +1.00; issue #2704), so it fails to confirm; routes left: a second despatch in the same code (ACA Cajón 1 leg. 22), or a blind run never shown folio 3; the one-part annealer of 28 Oct 2026 failed its control
 - The key against a contemporary source (the war-office code of 1718, San Felipe's deciphered register) - blocker: no-key-material; ACA Cajón 19 leg. 30 docs not on DECODE, AGS Guerra Moderna or Estado: not seen by anyone
 - How the key was found: answered on 17 Dec 2026 (issue #2537). Stage 1 used a one-part syllable skeleton with frequency anchors (163 de, 32 a, 544 que, 216 en, 222 es ...) and no topic words; stages 2-3 used a list of Sicily and Messina vocabulary and fixed nine entries by context (56, 189, 205, 231, 275, 387, 529, 533, 659), so those nine are not ciphertext-only evidence. 60 and 663 were leftovers and are dropped: 120 entries, 86 attested twice or more, 34 once. His three solver scripts are public in his repository (commit b8214bf) - blocker: workable; run the held-out test with them
-- The date: the contributor reads "El Pardo 1o. de Nov.e 1718" (1 November) on P1 and P3; the review of 17 Dec read 30 November - blocker: workable; recheck on the DECODE images before the DECODE entry is sent (he agrees to the DECODE submission with his name on the key, subject to the date)
+
+Settled (18 Dec 2026): the date is 1 Nov 1718, read on the DECODE images P1 and P3 (issue #2704); it was listed here as open.
 
 ## Escalation
 
@@ -161,11 +168,11 @@ with these checks:
 - [x] known-keys: all nine keys of Cajón 19 leg. 30 tested; none covers the range or reads
 - [x] print: web, Cryptiana, Cipherbrain, Cryptoole, Turner's search log: no edition or decipherment found
 - [x] key-rebuild: one-part word-code anneal with a control; control 49-60%, letter word salad (28 Oct 2026); a syllable-aware key-rebuild by Vincent Johansson, from the ciphertext alone, 122 entries, 457 of 520 groups (issue #2537, 17 Dec 2026), not tested held-out
-- [x] retry (17 Dec 2026): the 122-entry key applied to our 520-group transcription; the held-out test is not run
+- [x] retry (17 Dec 2026): the 122-entry key applied to our 520-group transcription; (18 Dec 2026) the contributor's zero-seed held-out test, two pages for the key and the third decoded: no convergence (z +0.48, +0.25, +1.00), fails to confirm
 
 ## What would move it
 
-- A held-out test of the key (two pages for the key, the third decoded), with the contributor's solver scripts (public since 17 Dec 2026) or a new solver here.
+- A held-out test that can confirm the key: the zero-seed two-page run failed (18 Dec 2026); a second despatch in the same code (ACA Cajón 1 leg. 22), or a blind run never shown folio 3.
 - The rest of Cajón 19 leg. 30 (docs 4, 7, 9-14, 17, 18, not on DECODE): ACA reading room or PARES description.
 - The war secretariat's cipher of 1718 in AGS (Guerra Moderna or Estado), or San Felipe's deciphered register at Genoa.
 

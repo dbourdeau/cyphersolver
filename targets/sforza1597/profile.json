@@ -370,7 +370,7 @@
   ],
   "sessions": "unknown",
   "first_date": "2026-11-06",
-  "last_date": "2026-12-17"
+  "last_date": "2026-12-18"
  },
  "solution": [
   {
@@ -539,6 +539,26 @@
    "kind": "control",
    "what": "Print step of the escalation (round 12 review): web search for an edition or decipherment of R5464 (Federico, Pierofelice, the King of Sicily's league, 1458-60). None found; Dispacci sforzeschi da Napoli II (ed. Senatore), Cerioni 1970 and Federico's published letters identified as the volumes to open, not online in full. NOTES status set to read in part, open avenues.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Family B (catalogue 2400), R5466 (issue #2688, Jakub Frąckiewicz with OpenAI Codex): trial key from a Spanish 4-gram anneal (seed 2, his workspace; hs.py not posted, not rerun here), then six f+a, three n+t, three t+a and two tt+g joins and one recut, values refitted in Italian context; 30 labels on 543 signs. Counted 82 read, 28 holes in 110 words (74.5%); lines 7-8 do not build. Review: replay 10/10 rows, recount 82/110, 32 sample centres land on the labelled signs. No outside key evidence.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "contextual inference"
+   ],
+   "what": "Family B, R5420 (issue #2688): anneal with tentative word breaks (Italian and Latin 4-grams), then 22 labels split from context (54 in all); the splits are not visible on the scan (review: the x-family samples show one stroke), so the author reverted to the 32-class first pass: 73 word slots, 91 holes in 164. Withdrawn as hypothetical.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -693,6 +713,13 @@
     "note": "R5464: the period key sheet Biblioteca Statale di Cremona, ms. Albertoni 97, f. 75r, 'Mcccclvii x Junii in Mediolano. Cum Magnifico domino Federicho comite Urbini etc.' (DECODE R2853, image P87)",
     "date": "1457",
     "covers": "R5464"
+   },
+   {
+    "who": "kubafracek",
+    "role": "transcription",
+    "date": "2026-12-18",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2688",
+    "note": "Family B (catalogue 2400): R5466 working key, rows, counted segmentation and sign table (decoded in part, 82 of 110 words, not counted as read); R5420 first pass and reverted replay (hypothetical); R5441 transcription. With OpenAI Codex; one AI-assisted reader."
    }
   ],
   "texts": [

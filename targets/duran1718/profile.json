@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
  "target": "duran1718",
- "title": "Miguel Fernández Durán to the marqués de San Felipe, El Pardo 30 Nov 1718 (ACA Diversos, Legación en Génova y Turín, Cajón 1 leg. 22 doc. 67; DECODE R10181)",
+ "title": "Miguel Fernández Durán to the marqués de San Felipe, El Pardo 1 Nov 1718 (ACA Diversos, Legación en Génova y Turín, Cajón 1 leg. 22 doc. 67; DECODE R10181)",
  "documents": [
   {
    "id": "R10181",
    "shelfmark": "Archivo de la Corona de Aragón, Diversos, Legación en Génova y Turín, Cajón 1, leg. 22, doc. 67; DECODE R10181",
-   "date": "30 Nov 1718",
+   "date": "1 Nov 1718",
    "year": 1718,
    "country": "Spain",
    "route": "El Pardo -> Genoa",
@@ -161,11 +161,21 @@
    ],
    "what": "PR review of #2537 and the integration (AI agent, for the maintainers): the 122-entry key applied to this folder's 520-group transcription (python targets/duran1718/apply_key.py): 457 groups (87.9%) and 120 of 176 types decode, 63 groups (56 types) do not; 34 of the 120 entries in use are singletons; entries 60 and 663 do not occur in our transcription; nulls 10/40/60/80 occur 1/2/0/2 times. The contributor's own decode of his transcription (464 of 520) and ours agree at 0.955 (word sequence). The output is coherent period Spanish about Messina, the marques de Lede, the English squadron and the shipment of muskets and powder to Sicily. A held-out test (key from two pages, decode the third) was NOT run: the contributor's solver is not in the repository and a quick test with this key would not be independent.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "control",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Held-out test (issue #2704, Vincent Johansson): his test_bijective_zeroseed.py (in his repository, not rerun here) trains on two pages with no seed and decodes the third. The third page does not converge: z = +0.48, +0.25 and +1.00 against 1,000 random permutations, coverage 58-65%. The test fails to confirm the key (it does not show it wrong). He withdraws his seeded protocols (a 55-entry SEED_SKELETON) as not leak-free; what the seed was built from, and whether the 122-entry key came from a seeded run, was asked. Same issue: the date read on the DECODE images P1 and P3 as 'El Pardo 1o de Nov.e 1718' (1 Nov 1718), not 30 Nov.",
+   "result": "failed"
   }
  ],
  "outcome": {
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Vincent Johansson (issue #2537, 16 Dec 2026, with an AI assistant: Antigravity / Gemini) recovered a 122-entry code from the ciphertext alone; no key sheet is known. Applied to this folder's transcription (520 groups, P4, P2, P3) it gives 457 groups (87.9%), 120 of 176 types, as period Spanish about the shortage of arms and munitions in Sicily after the surrender of Messina. The historical context was known to the contributor's model and to the reviewer, so the key is not blind to the history; no held-out test has been run here, and the one-part annealer of 28 Oct 2026 had failed its control.",
+  "method_basis": "Vincent Johansson (issue #2537, 16 Dec 2026, with an AI assistant: Antigravity / Gemini) recovered a 122-entry code from the ciphertext alone; no key sheet is known. Applied to this folder's transcription (520 groups, P4, P2, P3) it gives 457 groups (87.9%), 120 of 176 types, as period Spanish about the shortage of arms and munitions in Sicily after the surrender of Messina. The historical context was known to the contributor's model and to the reviewer, so the key is not blind to the history; no held-out test has been run here, and the one-part annealer of 28 Oct 2026 had failed its control. The contributor's zero-seed held-out test (issue #2704, 18 Dec 2026: key from two pages, the third decoded, no seed) did not converge (z +0.48, +0.25, +1.00), so there is no held-out support for the key; how his 55-entry seed skeleton was built is asked, and the method stays the contributor's claim until then.",
   "contribution": [
    "transcription",
    "key recovered",
@@ -187,7 +197,7 @@
   "texts": [
    {
     "doc": "R10181",
-    "label": "Fernández Durán to the marqués de San Felipe, El Pardo, 30 Nov 1718 (DECODE R10181): the three cipher pages P4, P2, P3",
+    "label": "Fernández Durán to the marqués de San Felipe, El Pardo, 1 Nov 1718 (DECODE R10181): the three cipher pages P4, P2, P3",
     "transcription": "ciphertext.tsv",
     "decryption": "decryption.txt",
     "reading": "reading.md",
@@ -216,7 +226,7 @@
    {
     "item": "a held-out test of the key (no frozen test was registered)",
     "blocker": "workable",
-    "detail": "not run on 17 Dec 2026: it needs the contributor's solver (not in the repository); our one-part annealer failed its control on 28 Oct 2026"
+    "detail": "not run on 17 Dec 2026; the contributor's zero-seed run of 18 Dec 2026 (two pages for the key, the third decoded, no seed; issue #2704) did not converge (z +0.48, +0.25, +1.00), so it fails to confirm; left: a second despatch in the same code (ACA Cajón 1 leg. 22) or a blind run never shown folio 3; our one-part annealer failed its control on 28 Oct 2026"
    },
    {
     "item": "the key against any contemporary source (the war-office cipher of 1718, San Felipe's register)",

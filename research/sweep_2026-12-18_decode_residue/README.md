@@ -1,6 +1,6 @@
 # DECODE residue sweep (18 Dec 2026): the DECODE ciphertexts no ledger names
 
-**Result: 36 rows merged as leads 11300-11335, none open.** The DECODE record list harvested on 30 Oct 2026
+**Result: 36 rows merged as leads 11308-11343, none open (renumbered from 11300-11335 on 19 Dec, when main took 11300-11307).** The DECODE record list harvested on 30 Oct 2026
 (`research/catalogue_harvest/decode/list.json`, 10,106 records, ids to 10198) was checked against every R-number in
 `catalogue.json`, `research/leads.json`, `targets/`, `research/` and `decode_updates/`, and against the September
 exclusions (`catalogue_harvest/decode/excluded.json`). That left 361 ciphertext records (record type 1) that were not

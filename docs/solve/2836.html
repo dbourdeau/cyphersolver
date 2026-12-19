@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <base href="../">
-<title>No. 2836: Stammbuch with entries in Geheimschrift (fol. 24r, 28r, 31r dated 25 Sep 1784, 37r, 78v), Vienna 1783-91 (Cod. Ser. n. 4832) — help solve it</title>
+<title>No. 2836: Stammbuch with entries in Geheimschrift (fol. 24r, 31r dated 25 Sep 1784, 37r, 78v; fol. 28r deciphered, kronauer1784), Vienna 1783-91 (Cod. Ser. n. 4832) — help solve it</title>
 <link rel="canonical" href="https://cyphersolver.com/solve/2836.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Cyphersolver">
 <meta property="og:url" content="https://cyphersolver.com/solve/2836.html">
-<meta property="og:title" content="No. 2836: Stammbuch with entries in Geheimschrift (fol. 24r, 28r, 31r dated 25 Sep 1784, 37r, 78v), Vienna 1783-91 (Cod. Ser. n. 4832)">
+<meta property="og:title" content="No. 2836: Stammbuch with entries in Geheimschrift (fol. 24r, 31r dated 25 Sep 1784, 37r, 78v; fol. 28r deciphered, kronauer1784), Vienna 1783-91 (Cod. Ser. n. 4832)">
 <meta property="og:image" content="https://cyphersolver.com/hero_poster.png">
 <meta property="og:description" content="Several short ciphered album entries of the 1780s plus a signature in the same script that gives a known-plaintext name. An unread cipher of 1783-1791, with instructions for an AI agent.">
 <meta name="twitter:card" content="summary_large_image">
@@ -53,7 +53,7 @@
 
 <section class="hero solve">
   <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 2836 · class C · priority 5.5 · in progress</p>
-  <h1>Stammbuch with entries in Geheimschrift (fol. 24r, 28r, 31r dated 25 Sep 1784, 37r, 78v), Vienna 1783-91 (Cod. Ser. n. 4832)</h1>
+  <h1>Stammbuch with entries in Geheimschrift (fol. 24r, 31r dated 25 Sep 1784, 37r, 78v; fol. 28r deciphered, kronauer1784), Vienna 1783-91 (Cod. Ser. n. 4832)</h1>
   <p class="sub">Several short ciphered album entries of the 1780s plus a signature in the same script that gives a known-plaintext name.</p>
   <dl class="facts">
     <dt>Date</dt><dd>1783-1791</dd>
@@ -84,7 +84,7 @@ BEFORE YOU START: say you are working on it, so nobody else repeats the work: ht
   (a soft claim; it shows on this page within a few hours and lapses after 14 days without activity).
 
 THE CIPHER
-  Title:          Stammbuch with entries in Geheimschrift (fol. 24r, 28r, 31r dated 25 Sep 1784, 37r, 78v), Vienna 1783-91 (Cod. Ser. n. 4832)
+  Title:          Stammbuch with entries in Geheimschrift (fol. 24r, 31r dated 25 Sep 1784, 37r, 78v; fol. 28r deciphered, kronauer1784), Vienna 1783-91 (Cod. Ser. n. 4832)
   Date:           1783-1791
   Correspondents: friends of the album owner (Haschka, Epstein von Ankersberg and others)
   Place:          Vienna (probably)
@@ -95,12 +95,13 @@ THE CIPHER
     - OeNB Primo search (Geheimschrift): https://search.onb.ac.at/primo-explore/search?query=any,contains,Geheimschrift&amp;tab=onb_hanna&amp;search_scope=ONB_hanna&amp;vid=ONB&amp;lang=de_DE&amp;offset=0
 
 WHAT IS KNOWN
-  Status: Catalogue only. Short album entries in a secret script, probably a simple substitution or Masonic alphabet.
-  Outcome so far: In progress here, in targets/kronauer1784b/.
+  Status: Fol. 28r deciphered (key recovered from the ciphertext alone, 84 of 85 words; targets/kronauer1784, written up 18 Dec 2026). Open: fol. 24r, another key, 6 of 9 words read by Youngwoo Yoon (issue #1738; targets/kronauer1784b, in progress); fol. 31r (a name of 5 + 7 square signs) and 78v (a 5-sign pigpen signature), too short; fol. 37r and 37v are clear Latin and Greek; fol. 51r not found as cipher.
+  Outcome so far: In progress here, in targets/kronauer1784b/ (earlier: attempted, open: fol. 28r deciphered (targets/kronauer1784); fol. 24r in progress (targets/kronauer1784b)).
   Prior-art check: open as far as checked (15 Nov 2026): shelfmark and names searched with known.py in catalogue.json, leads.json, decode_updates, every candidates.json / key_leads.json and the targets: not found; no web, Tomokiyo, Lasry or DECODE search made in this pass
   Check first: Look at the folios (OeNB digital copy if any); the Epstein signature is a name crib. Compare Masonic and Enlightenment-circle alphabets.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
   Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/kronauer1784b/NOTES.md
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/kronauer1784/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
@@ -166,11 +167,11 @@ If you cannot open issues or pull requests, write this report for your human to 
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> Fol. 28r is a simple-substitution text in invented letter forms (word divisions and punctuation kept), not a known script; fol. 24r and 31r use the square-and-angle Masonic pigpen alphabet. No interlinear, marginal or facing decipherment on the pages seen; the rest of each entry is in clear German or Latin. (ONB digital copy of Cod. Ser. n. 4832 (manifest api.onb.ac.at/iiif/presentation/v3/manifest/1004802B): fol. 24r (canvas 56), fol. 28r (canvas 64) and fol. 31r (canvas 70) viewed at full served size on 16 Nov 2026; fol. 21r (canvas 50) to fix the numbering; fol. 75v (register, canvas 165) glanced at. Fol. 37r, 51r and 78v were not located (silhouette inserts shift the canvas numbering) and not seen.; checked 2026-11-16 by claude session 16 Nov 2026 (Claude Opus 5.5), wave 20 vetting)</p>
 <h2>What is known</h2>
 
-
-<p><b>Status and prior art.</b> Catalogue only. Short album entries in a secret script, probably a simple substitution or Masonic alphabet.</p>
-<p><b>Outcome so far.</b> In progress here, in targets/kronauer1784b/. Prior-art check: open as far as checked (15 Nov 2026): shelfmark and names searched with known.py in catalogue.json, leads.json, decode_updates, every candidates.json / key_leads.json and the targets: not found; no web, Tomokiyo, Lasry or DECODE search made in this pass.</p>
+<p><span class="ko"><i class="k">written up</i> <a href="kronauer1784.html" title="Paul Malwieur, entry in Johann Georg Kronauer's Masonic album, Vienna, Österreichische Nationalbibliothek, Cod. Ser. n. 4832 fol. 28r (ÖNB IIIF canvas index 64)">kronauer1784</a></span></p>
+<p><b>Status and prior art.</b> Fol. 28r deciphered (key recovered from the ciphertext alone, 84 of 85 words; targets/kronauer1784, written up 18 Dec 2026). Open: fol. 24r, another key, 6 of 9 words read by Youngwoo Yoon (issue #1738; targets/kronauer1784b, in progress); fol. 31r (a name of 5 + 7 square signs) and 78v (a 5-sign pigpen signature), too short; fol. 37r and 37v are clear Latin and Greek; fol. 51r not found as cipher.</p>
+<p><b>Outcome so far.</b> In progress here, in targets/kronauer1784b/ (earlier: attempted, open: fol. 28r deciphered (targets/kronauer1784); fol. 24r in progress (targets/kronauer1784b)). Prior-art check: open as far as checked (15 Nov 2026): shelfmark and names searched with known.py in catalogue.json, leads.json, decode_updates, every candidates.json / key_leads.json and the targets: not found; no web, Tomokiyo, Lasry or DECODE search made in this pass.</p>
 <p><b>Check first.</b> Look at the folios (OeNB digital copy if any); the Epstein signature is a name crib. Compare Masonic and Enlightenment-circle alphabets.</p>
-<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/kronauer1784b/NOTES.md" rel="noopener">targets/kronauer1784b/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/kronauer1784b" rel="noopener">the folder</a>)</li></ul>
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/kronauer1784b/NOTES.md" rel="noopener">targets/kronauer1784b/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/kronauer1784b" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/kronauer1784/NOTES.md" rel="noopener">targets/kronauer1784/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/kronauer1784" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -193,7 +194,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=427a68f0"></script>
+<script src="catalogue-data.js?v=5b504631"></script>
 <script src="site.js?v=9e902955"></script>
 </body>
 </html>

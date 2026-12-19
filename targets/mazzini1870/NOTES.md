@@ -1,8 +1,9 @@
-# Catalogue 11039, 11040, 11043-11049: nine cipher letters of Giuseppe Mazzini to Sara Nathan, 1870
+# Catalogue 11039, 11040, 11043-11049, 11062: nine cipher letters of Giuseppe Mazzini to Sara Nathan, 1870, and one to Giuseppe Nathan
 
-Status: 94 of 103 cipher words read with nothing supplied (9 holes); 407 of 429 cipher numbers give the reading's
-letter exactly (docs/_replay.py). One cipher word = one printed group, everywhere in this folder. Seven letters are read
-(four with no hole, three by the short-text floor); 11039 and 11048 are read in part. The holes are misprinted or missing
+Status: 120 of 129 cipher words read with nothing supplied (9 holes); 524 of 546 cipher numbers give the reading's
+letter exactly (docs/_replay.py). One cipher word = one printed group, everywhere in this folder. Eight letters are read
+(five with no hole, three by the short-text floor); 11039 and 11048 are read in part. 11062, to Sara's son Giuseppe
+Nathan, was folded in on 18 Dec 2026 (pull request #2695, Feng-Yi (Hamilton) Wang): 26 of 26 words, 117 of 117 numbers. The holes are misprinted or missing
 single numbers, one disagreement between the English text and the editors' Italian translation, and two short
 groups in 11039 that are not read.
 
@@ -26,6 +27,7 @@ numeral cipher: dates ("half August", "Wednesday morning"), places ("Sicily", "T
 | 11047 | [Genoa], July 1st, [1870] | 17 | 1 | read (floor) |
 | 11048 | [Genova, .... luglio 1870] | 16 | 3 | read in part |
 | 11049 | [Genoa], July 21st, [1870] | 1 | 0 | read |
+| 11062 | [Genova], 24 maggio [1870] (to Giuseppe Nathan; vol. LXXXVII prints [Londra], 24 maggio [1868]) | 26 | 0 | read |
 
 Related targets: mazzini1870salvatori (11037, Foscolo key), mazzini1870giarrizzo (11035, 11038, 11041, 11042, 11050,
 Manzoni key), mazzini1869clarina (11064, Berchet key).
@@ -72,6 +74,7 @@ from the English text. Each is a hole in the count; none was changed to make the
   Zoomed checks: 11045 "1.17.18.22.9." (digit, both copies), "I.2.8.4.9.17." and "I.17.1.10." (Roman).
 Two readers: Claude's image transcription and the Gemini agent's (made separately) agree group for group in all nine
   letters. No blind sheet was used: the text is clean print, not handwriting.
+- 11062 g06 `II.11.10.I 11.34.7.22.13` - read: guidare; checked: image (Feng-Yi (Hamilton) Wang, #2695), decode, transcription; vol. LXXXVII p. 95 prints a space for the point in `I 11`; vol. LXXXIX prints `I.24.7.22.13` (variants listed below).
 - none other: every other group gives, with the key, a word that fits its sentence.
 
 ## Remaining gaps
@@ -80,20 +83,45 @@ Two readers: Claude's image transcription and the Gemini agent's (made separatel
   Nathan) would show whether the error is Mazzini's or the 1940 printer's.
 - 11039 groups g12 (key gives wontin) and g13 (aeat) - blocker: needs-physical-access. Context: "the war changes from
   there to the ___ ___ and time".
-## Related letter, not in this target
+## 11062: the letter to Giuseppe Nathan (folded in 18 Dec 2026)
 
-11062 (vol. LXXXVII, 1868, to Giuseppe Nathan), not in this target: the Gemini agent decodes it with this Byron key,
-  with one misprinted group (G01 gives bipwipno for bisogno) and one group on line X. We have not checked its page images
-  ourselves, so it stays out. (The range "11051-11063" in the body of #2606 should have said 11051-11061 and 11063: those
-  letters fit none of the known keys; 11062 was not part of that sweep.)
+The Edizione Nazionale prints this letter twice, with no cross-reference and no decipherment:
+- vol. LXXXVII (Epistolario LIV), letter VMMMDCCXXXIV, pp. 95-96 (IA scrittieditiedin87mazz, leaves n92-n93), from a
+  copy of the R. Commissione addressed "Herr J. Nathan", bracketed [Londra], 24 maggio [1868], a Zurigo. This is the
+  primary witness: its 26 groups decode with no change (transcription.txt, L11062).
+- vol. LXXXIX (Epistolario LVI), letter VMMMMCXCI, pp. 194-195 (leaves n207-n208), headed "A Giuseppe Nathan, a Lugano.
+  [Genova], 24 maggio [1870]", with the note "Inedita. L'autografo si conserva nel Museo del Risorgimento di Roma (fondo
+  E. Nathan). Non ha indirizzo."; the volume's index lists it at p. 194 (read on the page image p. 195, leaf n208, in
+  the review of 18 Dec 2026). It leaves out the postscript.
+
+Image check (Feng-Yi (Hamilton) Wang, pull request #2695): g01 is printed `V.1.5.II.4.5.11.IV.2.17.` with a Roman II in
+both printings, so it gives bisogno with no change; the earlier "bipwipno" came from the djvu text, which reads the II as
+11. It is not a misprint. The review of 18 Dec 2026 saw the Roman II on vol. LXXXIX p. 195 as well.
+
+Date: 24 May 1870, Genoa to Lugano, as the autograph-based second printing has it. The key is the one of Mazzini's 1870
+letters to Sara Nathan at Lugano, and the letter's subject (Nathan not to lead the band friends are raising, the
+crossing to wait for the internal bands) fits the Lugano band of late May 1870. This is the contributor's argument; the
+historical events were not checked here.
+
+Variants of vol. LXXXIX against vol. LXXXVII (all eight on the page, checked 18 Dec 2026): g06 `I.24.7.22.13` where
+vol. LXXXVII has `I 11.34.7.22.13` (so the second printing both drops the 11 and has 24 for 34); g12 `12.3` for `12.13`;
+g13 `I.17.1.15` for `I.17.1.18`; g15 `III.20.18.19.20.VII.13.29.9`; g16 `VIII.13.14...` for `VII.13.14...`; g19 `II.21`
+for `II.11`; g22 `V.1.18` for `V.1.8`; g23 `VIII.5.6.1.3.19.6.1.3.19.6` (a doubling); g26 `29.26.8.19` (30 dropped).
+g18 `VII.5.13.3.8` is the same in both. Vol. LXXXVII g06 prints `I 11` with a space for the point; read as I.11.
+
+Not adopted from #2695: its KEY_TEXTS letter counts and its account of the ten lines as a split hemistich (this
+folder's KEY_TEXTS.md stands). The expansions Cech. = Cecchi and Barb. = Barbieri are the contributor's, not checked.
+
+(The range "11051-11063" in the body of #2606 should have said 11051-11061 and 11063: those letters fit none of the
+known keys; 11062 was not part of that sweep.)
 
 ## Escalation
 
 Checklist (write-up, 17 Dec 2026):
 - [x] siblings: the volume's other cipher letters were swept (profile step 3): 11037 (Foscolo) and 11035, 11038, 11041,
   11042, 11050 (Manzoni) are separate targets, 11036 open; for the English letters the editors' Italian translation
-  is a second witness of every group (below). 11062 (vol. LXXXVII) uses this key by the Gemini agent's decode, not
-  checked here (above).
+  is a second witness of every group (below). 11062 (to Giuseppe Nathan, vols. LXXXVII and LXXXIX) uses this key and
+  is read in full (above).
 - [n/a] clear-pages: a printed edition; the clear text is the letter itself and the editors give no decipherment
   (PRIOR_ART.md).
 - [x] known-keys: the holes 11039 g12-g13 decoded with Foscolo, Manzoni and Berchet (below) and, at the write-up, with
@@ -125,20 +153,22 @@ Details:
 
 ## Counting
 
-One cipher word = one printed group (103 in all). Where a group runs over two words (11047 "act a failure", 11048 "and
+One cipher word = one printed group (129 in all, 26 of them in 11062). Where a group runs over two words (11047 "act a failure", 11048 "and
 Janet") it still counts once. A word abbreviated by Mazzini (", etc.") counts as read when every number gives the letter
-he wrote; 25 of the 94 words read are such abbreviations (28 of the 103 groups carry ", etc."). Treating every abbreviation as a hole would give 69 of 103.
+he wrote; 41 of the 120 words read are such abbreviations (44 of the 129 groups carry ", etc."; 16 of them in 11062). Treating every abbreviation as a hole would give 79 of 129.
 
 ## Checks
 
-- `python3 replay.py --write`; `python3 docs/_replay.py mazzini1870 --check`: words 103, exact 94: reproduces (every
-  difference marked).
-- `python3 control.py`: 94/94 checkable words; 2000 line-wise shuffles of the key: mean 0.30, max 5. Held out
-  (the seven letters other than 11047 and 11043, where Byron was first tried): 71 words, shuffled max 4.
+- `python3 replay.py --write`; `python3 docs/_replay.py mazzini1870 --check`: words 129, exact 120; units 546, exact
+  524: reproduces (every difference marked). Before 11062 was added: words 103, exact 94.
+- `python3 control.py`: 120/120 checkable words; 2000 line-wise shuffles of the key: mean 0.31, max 5. Held out
+  (the letters other than 11047 and 11043, where Byron was first tried, 11062 included): 97 words, shuffled max 4
+  (71 words before 11062 was added).
 - `docs/_check_profile.py`: valid. `docs/_check_terms.py`: 0. `docs/_check_reading.py`: last line in the PR.
 
 ## Who
 
 William L. L. Williams V (williamsv) directed the work. The Gemini agent (Google) identified the key text and made the
 first transcriptions. Anthropic Claude Opus 5.5 (lead) transcribed every group from the page images, swept the volume,
-and wrote this folder.
+and wrote this folder. Feng-Yi (Hamilton) Wang (agp1p7, with an AI agent) checked 11062 on the page images of both
+printings and argued its 1870 date (pull request #2695, folded in here at his request on 18 Dec 2026).

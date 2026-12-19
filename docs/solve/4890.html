@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 4890 · class B · priority 2.5 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 4890 · class B · priority 2.5 · attempted, open</p>
   <h1>Częstochowa Home Army Inspectorate handwritten three-digit ciphertext slip, fol. 6</h1>
   <p class="sub">A clear three-digit sample with a short marginal or address clue that may help compare it with the longer slip.</p>
   <dl class="facts">
@@ -92,19 +92,22 @@ THE CIPHER
     - Częstochowa edition’s identified headquarters telegram: https://sbc.org.pl/Content/108574/PDF/CGK_2004_R000_005.pdf#page=38
 
 WHAT IS KNOWN
-  Status: Official archive scan preserves the ciphertext. No matching cleartext is visible in the folder or was identified in targeted literature and exact-sample searches.
-  Outcome so far: not yet attempted by the project
+  Known so far (checked 18 Dec 2026): Attempted, not solved (Jakub Frąckiewicz, issue #2716, 18 Dec 2026): the Sanatorium square (Jedynak 2016, docs 3-4), a short digit additive on it and a ten-digit first-column window all fail against same-length controls; transcriptions of fols. 3, 6 and 8 checked against the scans (targets/czestochowa1944/).
+  Still open: Key or codebook; neighbouring folders of the fonds.
+  History and prior art: Official archive scan preserves the ciphertext. No matching cleartext is visible in the folder or was identified in targeted literature and exact-sample searches.
+  Outcome so far: attempted, open
   Check first: Transcribe the official scan with damaged or corrected groups marked. Compare the regional Home Army cipher tables in Jedynak against the group size before assuming a system. Search neighboring folders for routing slips and full copies.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/czestochowa1944/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/czestochowa1944/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/czestochowa1944/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -144,7 +147,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/czestochowa1944/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+4890&amp;target=catalogue+4890
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -160,12 +163,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> The first four groups read 082 228 540 464. Ten, ten and five consistently spaced groups, including leading zeros, make up the three lines. The terminal dot is clearly visible. (https://photos.szukajwarchiwach.gov.pl/3d637929cef86bdd8b29ea2d78d0e35be5ae4232f49be0786c16c417149e531d_max; checked 2026-12-08 by dbourdeau with Codex) <a href="https://photos.szukajwarchiwach.gov.pl/3d637929cef86bdd8b29ea2d78d0e35be5ae4232f49be0786c16c417149e531d_max" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 18 Dec 2026</span> Attempted, not solved (Jakub Frąckiewicz, issue #2716, 18 Dec 2026): the Sanatorium square (Jedynak 2016, docs 3-4), a short digit additive on it and a ten-digit first-column window all fail against same-length controls; transcriptions of fols. 3, 6 and 8 checked against the scans (targets/czestochowa1944/).</p><p class="ko"><i class="o">open</i> Key or codebook; neighbouring folders of the fonds.</p>
 
-
-<p><b>Status and prior art.</b> Official archive scan preserves the ciphertext. No matching cleartext is visible in the folder or was identified in targeted literature and exact-sample searches.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
+<p><b>History and prior art.</b> Official archive scan preserves the ciphertext. No matching cleartext is visible in the folder or was identified in targeted literature and exact-sample searches.</p>
+<p><b>Outcome so far.</b> attempted, open</p>
 <p><b>Check first.</b> Transcribe the official scan with damaged or corrected groups marked. Compare the regional Home Army cipher tables in Jedynak against the group size before assuming a system. Search neighboring folders for routing slips and full copies.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/czestochowa1944/NOTES.md" rel="noopener">targets/czestochowa1944/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/czestochowa1944" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -188,7 +191,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=427a68f0"></script>
+<script src="catalogue-data.js?v=5b504631"></script>
 <script src="site.js?v=9e902955"></script>
 </body>
 </html>

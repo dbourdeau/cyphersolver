@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "target": "kopp1920no535",
+  "title": "Viktor Kopp’s SALAMBO dispatch 535 on the Petliura–Savinkov convention, 22 November 1920",
+  "documents": [
+    {
+      "id": "6892",
+      "read": "not read",
+      "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 6, ff. 799–800, PDF pp. 99–100",
+      "date": "22 November 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Viktor Kopp, Berlin to Georgy Chicherin, Moscow. The Polish intercept is the repeat received in Toruń on 5 January 1921.",
+      "places": {"from": "Berlin", "to": "Moscow"},
+      "language": "Russian in Latin transliteration",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": ["none"],
+        "source": "The clear text is radio procedure, address and signature. Several published accounts give parts of the underlying convention separately from Kopp’s report."
+      },
+      "length": {"tokens": 935, "distinct": 26, "unit": "letters", "measured": true, "file": "ciphertext.txt"},
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=99",
+        "image_quality": "fair",
+        "notes": "944 observed positions including nine masks in 189 groups. The separately frozen 943-position cold transcription has seven masks and one further short group. The five-letter CTALR collation permits a matched-width comparison. Both leaves, the held source hash and regional checks are documented."
+      }
+    }
+  ],
+  "system": {
+    "types": ["transposition"],
+    "summary": "Candidate ragged 29-column transposition on a conditional 960-slot tape. The primary witness has 944 observed positions.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "diacritics": {"used": false},
+    "homophones": {"used": false},
+    "nomenclator": {"present": false},
+    "nulls": {"present": "unknown"},
+    "key_order": "not applicable",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12",
+    "human_role": "Andrew Beling directed the archival and recovery work with AI agents. GPT-6.3 Astra (high) ran the original key searches and controls. GPT-6.2 Sol (high) transcribed and reviewed the images, froze the language reading, compared documentary parallels and tested this package in separate runs.",
+    "models": ["GPT-6.2 Sol (high)", "GPT-6.3 Astra (high)"],
+    "attack": "ciphertext-only",
+    "inputs": ["images", "transcription"],
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "Catalogue 6892, diplomatic collections and focused searches for dispatch 535. Margolin, the Soviet–Polish documentary edition and Chemakin describe the underlying convention. They were consulted after fitting."
+    },
+    "tools": ["Ragged-column simulated annealing", "Russian transliteration four-gram score", "Fixed-rank positional replay"]
+  },
+  "solution": [
+    {"date": "2026-12-12", "kind": "transcription", "result": "worked", "what": "Freeze both ink readings of the Toruń repeat and retain corrected strokes, short groups and count-like marks."},
+    {"date": "2026-12-12", "kind": "solver", "result": "failed", "technique": ["simulated annealing", "language-model scoring"], "what": "Screen unexpanded widths 11–35 and layouts with one contiguous mask block. The best single-block result gives early fragments at width 29 and no sustained projection."},
+    {"date": "2026-12-12", "kind": "solver", "result": "partial", "technique": ["simulated annealing", "language-model scoring"], "what": "Use three five-slot bands, with two sharing their insertion point, and recover the same provisional width-29 rank in three short-group pad variants."},
+    {"date": "2026-12-12", "kind": "control", "result": "worked", "what": "Rebuild 39 selected-width shuffled fits and both 946-offset sweeps. The original fit scores 0.928562400 and the strongest shuffle scores −0.119246872. Several last-block offsets remain competitive."},
+    {"date": "2026-12-12", "kind": "reading", "result": "partial", "what": "Freeze ten clause spans before consulting the publications. The underlying agreement corroborates the subject and several names and clauses. Some names, initials and clauses remain uncertain."}
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Width, rank and mask placements were fitted on the Warsaw repeat using existing general transliterated Russian frequencies. The articles and names were compared to the published underlying convention after the language freeze. The editorial text remains provisional.",
+    "key_file": "key.json",
+    "key_evidence": "Three short-group variants return the same order. It round-trips the expanded tape, with the original scoring above 39 shuffled refits. The collated second transcription and agreement-only input retain the major subject. The independently published convention supports the parties and some of the terms.",
+    "contribution": ["transcription", "key recovered"],
+    "verification": ["matched control"],
+    "validation": {
+      "date": "2026-12-12",
+      "verdict": "weak",
+      "model": "Russian transliteration four-gram log ratio, width-29 shuffled refits",
+      "file": "recovery/threefull.tsv",
+      "tokens": 960,
+      "score": 0.9285624,
+      "notes": "Best of 39 shuffled refits −0.119246872. Width and all gaps were fitted to the message. Fixed-rank offsets 312 and 313 score higher than the selected whole-group offset 310."
+    },
+    "provenance": "contributed",
+    "credits": [
+      {"who": "bourdeau", "role": "identification", "date": "2026-12-08", "note": "Catalogue vetting identifies the original date and exact Warsaw repeat.", "source": "https://cyphersolver.com/solve/6892.html"},
+      {"who": "ajbeling", "role": "transcription", "date": "2026-12-12", "note": "With AI agents, transcribed and compared two ink passes of the two-sheet witness.", "source": "evidence/ink-comparison.tsv"},
+      {"who": "ajbeling", "role": "solution", "date": "2026-12-12", "note": "With AI agents, recovered the provisional width-29 order and produced a marked context reading.", "covers": "provisional key to dispatch 535", "source": "RECOVERY.md"},
+      {"who": "gemini4carbon", "role": "pointer", "note": "tttzqw with Gemini 4 Carbon published the frozen corpus, transliteration tool and related columnar controls that underpin the general reference model.", "source": "https://github.com/dbourdeau/cyphersolver/tree/main/targets/stomoniakov1921"},
+      {"who": "vandergalien", "role": "key or decipherment used", "note": "Prior related SALAMBO readings contribute period model training text only.", "source": "https://github.com/dbourdeau/cyphersolver/pull/1890"}
+    ],
+    "gaps": [
+      {"item": "Exact reading, especially names and initials", "blocker": "workable", "detail": "The source chain, damaged names, initials and several grammatical links remain uncertain. Compare the literal variants and the printed roster."},
+      {"item": "Uncertain glyphs and missing positions", "blocker": "needs-physical-access", "detail": "The ordinary spaces at the two proposed gap sites give no physical count. An additional copy or a clearer original could test the 960-slot layout and the disputed signs."},
+      {"item": "Covering wire and possible continuation", "blocker": "workable", "detail": "The exact clear wire and the installment possibly signalled by PR?DSLEDX remain unlocated. Several neighboring telegrams and unindexed copies remain unchecked."}
+    ],
+    "texts": [
+      {
+        "doc": "6892",
+        "label": "Kopp’s report on the military convention",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "ciphertext.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading-ru.md",
+        "translation": "translation.md",
+        "summary": "The sender selectively summarizes the parties’ stated aims, names and the first two articles of the convention involving Petliura and Savinkov.",
+        "note": "Ten contiguous frozen projection spans with marked editorial readings and separate documentary collation. The mechanical adapter checks selected anchors. No read-share measurement is asserted."
+      }
+    ]
+  }
+}

@@ -1,6 +1,40 @@
-# "L'Estat du Roy de Navarre et de son party en France" (BL Harley MS 1582 ff. 263-264; DECODE R8505)
+# Duplessis-Mornay to Walsingham, May 1583: "L'Estat du Roy de Navarre et de son party en France" (ff. 263r-264r) and the end of his "Discours" (f. 264v) (BL Harley MS 1582 ff. 263-264; DECODE R8505)
 
 Status: in progress
+
+**18 Dec 2026, the printed text (issue #2701, syberfisherman).** The memoir is by Philippe Duplessis-Mornay and was
+sent to Sir Francis Walsingham in May 1583. Both pieces on these leaves are printed in *Mémoires et correspondance de
+Duplessis-Mornay*, vol. II (Paris 1824; Internet Archive `mmoiresetcorre02morn`):
+- ff. 263r, 263v and 264r = no. XLIX, "Estat du roy de Navarre et de son parti en France, envoyé audict sieur de
+  Valsingham, en mai 1583", pp. 241-257;
+- f. 264v = part of no. XLVIII, "Discours envoyé à M. de Valsingham, secrétaire d'estat d'Angleterre, pour induire la
+  royne Elizabeth à embrasser l'union du roy de Navarre et des princes protestans d'Allemaigne", pp. 235-241, which the
+  print places before XLIX. Its first cipher line (3.1, "a mesure que ses ennemis se rallient") matches pp. 236-237,
+  so the start of XLVIII is either in clear above it on f. 264v or not on these leaves (not checked on the image).
+
+Checked in the review of 18 Dec 2026 on the archive.org text of the volume (table of contents: XLVIII p. 235, XLIX
+p. 241, L p. 257). Passages of all four sides agree with the print, often word for word: f. 263r "le mal qu'ils
+sentent du gouvernement présent du roy, et qu'ils attendent à l'advenir de monseigneur ... donne grand lustre au roy
+de Navarre, duquel personne n'a occasion de se plaindre"; f. 263v "estant icelui asseuré de Beaucaire sur le Rhosne";
+f. 264r 2.22-2.23 the Samson passage ("cherchera enfin, comme Samson, le miel en la gueule du lion mesmes"; XLIX ends
+two lines later); f. 264v the Lisbon engineer passage (p. 238) and the end, "sans beaucoup s'incommoder" (p. 241, the
+end of XLVIII).
+
+Contamination: the key was recovered here from the ciphertext alone (Sept 2026) and Brice Dudout read the cipher
+clauses of 264r-264v (29 Oct 2026), both before this print was known (found by the contributor, 18 Dec 2026). The
+key's method stands. From now on the print is external plaintext for every gap: the clauses that do not build are to
+be re-read sign by sign against the print, not filled from it.
+
+Manuscript variants against the print: the clause "à quoi, veu les pratiques ordinaires de ceux de Guise en Escosse,
+[6] doit remedier" (3.24, already read on 30 Sept, below) is in the manuscript only: the print (p. 238) runs
+"...particulièrement de l'estat de l'Angleterre. Car, quant à faire monseigneur chef...". At 3.2 the manuscript has
+"[36] [81]" where the print has "le roy de France et le roy d'Espaigne" (order reversed).
+
+Residual words the print supports: 2.6 ‹touui› = "tout" ("rapportent tout au conseil du roy de Navarre"); 3.44 the
+print has "l'an soixante et neuf ... moyennant certaines bagues", so the year is 69 (read 79 here; whether the figure on
+the leaf is a 6 was not checked on the image) and ‹baones› = "bagues". 3.48 ‹lelent› = "qu'elle peult" and ‹alonrs›
+= "et pour" fit the print ("les moyens qu'elle peult tenir, et pour se renforcer"), but the letters are only loosely
+like that. Contributor's report: Zenodo 10.5281/zenodo.25389798 (18 Dec 2026, CC BY 4.0).
 
 Catalogue entry 121, "Unknown sender to unknown recipient, 2 ciphertexts, BL Harley MS 1582 (R8501, R8505)".
 Worked 22 September 2026.
@@ -45,13 +79,14 @@ the same name; R8505's language should be French, title "L'Estat du Roy de Navar
 
 ## What R8505 is
 
-Four sides headed on f. 263r *L'Estat du Roy de Navarre & de son party en France*: a survey, for an outside
-reader, of Henri de Navarre as a political asset - his two "qualitez" (first prince of the blood, chief of the
+Four sides headed on f. 263r *L'Estat du Roy de Navarre & de son party en France* (ff. 263r-264r; f. 264v is the end
+of the "Discours" to Walsingham, above): a survey, for an outside reader, of Henri de Navarre as a political asset - his two "qualitez" (first prince of the blood, chief of the
 reformed churches), the places and garrisons he holds in Guyenne, Languedoc, Dauphine and Provence, the
-gentlemen of his following, the Catholic, German and Swiss alliances, and the marriage question. Written after
-1580 (the peace "de l'an 1577", Brouage "l'an 1580", "l'an 1576"), it belongs with Navarre's embassies to the
-Protestant powers in the mid-1580s, which is how it came to sit in an English secretary's file. DECODE has no
-title, no date, no author and gives the language as "English?"; the corrections are queued for DECODE.
+gentlemen of his following, the Catholic, German and Swiss alliances, and the marriage question. Written by
+Philippe Duplessis-Mornay and sent to Walsingham in May 1583 (the print, above; the internal dates, the peace "de l'an
+1577", Brouage "l'an 1580", "l'an 1576", fit), which is how it came to sit in an English secretary's file. (Before the
+print was found this paragraph read "written after 1580 ... mid-1580s".) DECODE has no title, no date, no author and
+gives the language as "English?"; the corrections are queued for DECODE.
 
 The clear French carries the narrative; the cipher carries the sensitive clauses, written inline in the same
 hand, in mid-sentence, exactly as in the Stafford letters elsewhere in the volume.
@@ -59,7 +94,8 @@ hand, in mid-sentence, exactly as in the Stafford letters elsewhere in the volum
 ## The cipher
 
 A **homophonic alphabet of graphic signs**, about 50 shapes, no word division, with a handful of nomenclator
-numbers written between dots (6, 21, 26, 36, 51, 57, 72, 81, 99, 721 - names, still unread). Recovered key:
+numbers written between dots (6, 21, 36, 51, 57, 72, 81, 99; 26 and 721 are not codes; all but 6 fixed by the
+1824 print, below). Recovered key:
 
 | letter | signs | letter | signs |
 |---|---|---|---|
@@ -133,16 +169,24 @@ only where the word model gains clearly. 77 tokens in all, 2% of the text; every
 
 ## The nomenclator numbers
 
-Ten numbers occur, written between dots, and none is fixed by the text; but three have contexts that narrow them:
+Ten numbers were transcribed between dots. The 1824 print (issue #2701, checked 18 Dec 2026 against the archive.org
+text) fixes seven of them, shows that two are not codes, and leaves one probable:
 
-| number | context in the reading | probable |
-|---|---|---|
-| 72 | "la guere contre ceus dela religion en **72**"; "le parti de ceus de la religion demeurera ferme en **72**" | a country - France |
-| 81 | "le **81** son frere"; "les **81** **36** auront peu de moien de lui mal faire" | a person, probably the King |
-| 21 | "**21** c[har]gee dela guere contre ceus dela religion" (feminine agreement) | a feminine noun - the League, or the army |
+| number | in the manuscript | in the print | value |
+|---|---|---|---|
+| 81 | "gouvernement présent du [81]" (1.2), "nouveaux imposts du [81]" (1.5), "[72] le [81] a ses pratiques" (3.25) | gouvernement présent du roy; nouveaux imposts du roy | le roy (Henri III) |
+| 21 | "attendent à l'advenir de [21]" (1.2), "troupes de [21]" (1.6), "faire [21] chef de la guerre" (3.25) | monseigneur; son altesse | Monseigneur (Anjou) |
+| 51 | "[51] duquel personne n'a occasion" (1.4) | le roy de Navarre | the king of Navarre |
+| 72 | "ferme en [72] et ‹es› [99]" (3.34-3.35) | ferme en France et Pays Bas | France |
+| 99 | the same; "et pour les [99]" (3.36) | Et pour le Pays Bas | the Low Countries |
+| 36 | "les [81] [36] auront peu de moien" (3.35) | les roys de France et d'Espaigne | the king of Spain |
+| 57 | "[57] scai ie bien" (3.29) | L'Angleterre, sçai je bien | England |
+| 721 | "le sul mariage d[e] [721]" (3.29) | le seul mariaige de monseigneur | not a code: sign 7 (e) + 21 |
+| 26 | `#81 #26` in the first transcription (ct_p3.txt 3.31) | les roys de France et d'Espaigne | not a code: a misreading of 36 (ct2_p3 and final read 81 36) |
+| 6 | "[6] doit remedier" (3.24) | (the clause is not in the print) | probable: the Queen (Elizabeth), from the context; not fixed |
 
-6, 26, 36, 51, 57, 99 and 721 (the last in "le sul mariage d[e] **721**") occur once or twice with nothing to fix
-them. They are recorded as open codes.
+The earlier guesses (72 France, 81 the King) hold; 21 was guessed as "a feminine noun - the League, or the army",
+which the print shows is wrong. The contributor's claim that the print fixes all eight codes overstates code 6.
 
 ## Corrections
 
@@ -179,9 +223,9 @@ braces (his 96 probable words; a few braced words also carry a restored letter),
 
 ## Remaining gaps
 
-- the cipher clauses of f. 264r (2.5-2.7, 2.16-2.25) and f. 264v (3.1-3.5, 3.39-3.47) that do not build - blocker: no-key-material; tokens confirmed on the R8010 images, the key (rebuilt from this text alone) gives no French there, and no second text in the same key is known
+- the cipher clauses of f. 264r (2.5-2.7, 2.16-2.25) and f. 264v (3.1-3.5, 3.39-3.47) that do not build - blocker: workable; tokens confirmed on the R8010 images and the key gives no French there, but the 1824 print (issue #2701) now gives the plaintext of every clause except the manuscript-only 3.24: re-read them sign by sign on the images against the print (not filled from it), then recount the read share
 - doubtful names and words in the clear text of all four sides, marked [?…] - blocker: illegible; fine secretary hand at the photograph's resolution
-- the ten nomenclator numbers (6, 21, 26, 36, 51, 57, 72, 81, 99, 721), 14 tokens - blocker: no-key-material; names, nothing in the text fixes them
+- code 6 ("[6] doit remedier", 3.24, one token) - blocker: no-key-material; probable the Queen, but the clause is not in the print and nothing else fixes it. The other codes are fixed by the print (81, 21, 51, 72, 99, 36, 57), and 26 and 721 are not codes (see "The nomenclator numbers")
 
 ## Escalation
 
@@ -190,7 +234,9 @@ braces (his 96 probable words; a few braced words also carry a restored letter),
       runs was used as context throughout.
 - [x] known-keys: Navarre's numeric cipher with Segur (`../segur/`) is not this key; no graphic-sign Navarre key
       is on DECODE or in Tomokiyo's tables. The key was rebuilt here from the ciphertext.
-- [x] print: the memoir is not in the Calendars of State Papers Foreign 1583-86 and no printed copy was found.
+- [x] print: not in the Calendars of State Papers Foreign 1583-86. A printed copy exists: *Mémoires et correspondance
+      de Duplessis-Mornay* II (Paris 1824), nos. XLIX (ff. 263r-264r) and XLVIII (f. 264v), found by syberfisherman
+      (issue #2701, 18 Dec 2026); the earlier "no printed copy was found" was wrong.
 - [x] key-rebuild: done - see "How it was broken".
 - [x] retry: the versos re-read sign by sign (Sept); f. 263r re-read sign by sign and f. 264r compared line by
       line with the image, f. 264v 3.38-3.46 re-transcribed, 23 Oct 2026 (b28, R8010 images).

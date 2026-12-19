@@ -217,6 +217,12 @@ What would move it: reconciling the two independent transcription sets (Charles 
 Dudout's A1/A2) sign by sign on the frames, then one decryption and one reading counted in cipher words. Catalogue 4138
 stays in the catalogue, claimed for Charles Bartenbach V.
 
+**Open items for 4138** (from issue #1552, closed 18 Dec 2026; not counted here, so outside `## Remaining gaps`):
+- Charles Bartenbach V's two blind transcriptions of frames 271-272 and 274-275 (54 lines, 821 tokens; issue #1552) (workable: announced on 9 Dec 2026, never sent; #1552 closed under the four-day rule on 18 Dec 2026, reopenable)
+- Reconciling the two transcription sets (Bartenbach's, if sent; Brice Dudout's A1/A2 in contributor_dudout_4138/) sign by sign against PARES 3939460 frames 271-275 (workable: the frames are online)
+- One decryption and one reading counted in cipher words (Dudout's reading.md counts 231 sure of 379 of his own units, not cipher words) (workable: after the reconciliation)
+- Values 144 = mucho, 24 = u, mil = mente called sure in Dudout's reading (workable: glosses (frames 281, 261) not checked here, 24 = u from context only)
+
 ## Escalation
 
 Both letters (the 24 July 1648 letter: K2 rebuilt from the 1649 plain copy, K1 tried; the 20 October 1648 letter: see above).

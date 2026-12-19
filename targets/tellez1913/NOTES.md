@@ -118,8 +118,20 @@ Vincent Johansson (OrjanLax345; AI-assisted, as he states) proposes 24 new value
 (plus 255 = ciento) and reads two siblings: DLXXIII.1.29.12-30 (unshifted table) and the letter of 10 July 1913
 DLXXIII.1.30.15-49 (`Clave #10`, the same table shifted by -1; 46 of 46 overlapping values agree in paragraph 3,
 his count). In answer to the round-14 review he gave, in the issue thread, group transcriptions with page and line
-for 1.29.12-30 (8 runs, 34 groups), 1.32.3-41 (16 runs, both sheets) and 1.30.15-49 paragraph 3 (33 runs, 231 groups),
-a per-value provenance list, and his slips against `oct15.runs`. **Nothing is adopted into the tables or counts yet.**
+for 1.29.12-30 (8 runs, 35 groups), 1.32.3-41 sheet 2 (5 runs, 21 groups; sheet 1 is `oct8.consensus`) and
+1.30.15-49 paragraph 3 (33 runs, 231 groups), a per-value provenance list, and his slips against `oct15.runs`.
+**Nothing is adopted into the tables or counts yet.**
+
+Pull request #2700 (merged 18 Dec 2026) put them in this folder as files: `sib_1-29-12-30.runs` (8 runs, 35 groups),
+`sib_1-32-3-41_p2.runs` (5 runs, 21 groups), `clave10_1-30-15-49.runs` (paragraph 3 only, 33 runs, 231 groups) and
+`proposed_24_values_johansson.tsv` (24 new values and a row for 255 = ciento against `candidate15.tsv`'s cien). The
+review of 18 Dec 2026 reproduced every run and group count and every source count of the TSV, and the 46 of 46
+(paragraph 3 has 73 distinct codes of 51 or more; 46 have a value at code + 1). On the CEHM scans all 35 groups of
+1.29.12-30 (its second sheet is clear text, signed Fernando González, so the telegram is complete) and the 33 runs of
+1.30.15-49 paragraph 3 match the files (one soft place, `10-76-90-58`, where the 5 of 58 may be a 3 typed over).
+Not in the folder: the letter block of Clave #10 (codes under 51), so the paragraph 3 reading cannot be rebuilt from
+the files, and paragraphs 1-2 and the sheet 2 paragraph of 1.30.15-49, from which the TSV cites groups (194 in P2 L6,
+137 on p2 L1); those references are not checkable here until the runs are added (asked on #2700).
 
 Checked here on the CEHM scans:
 - 1.29.12-30 (round 14): Monclova, Casso López, Saltillo and mil ciento cincuenta come out of his table.
@@ -135,14 +147,15 @@ Checked here on the CEHM scans:
   "Lista de alfabetos, sílabas y números. Zacatecas"). He reports its syllables 11-15 below this table and its word
   codes 13-14 below (118 OR / 131 or, 181 FUERZA / 195); not checked here.
 
-What would let the values in: his runs as files in this folder (a pull request), so that the four documents can be
-recounted under the README rule with the blind-reading checks of this folder; Andrew Beling's files stay as they are.
+What would let the values in: with the runs now in this folder (#2700), the four documents are to be recounted under
+the README rule with the blind-reading checks of this folder (not yet run); Andrew Beling's files stay as they are.
 
 ## Transcription doubts
 
 - 14 Oct, line 1, last group - read: ? (143 or 123 under the watermark); checked: image, decode, transcription (blind visual reading `october14.txt` and Apple Vision disagree); kept as one unknown group.
 - 15 Oct, six positions (`oct15_boundaries.tsv`, `oct15_visual1_ambiguities.txt`) - read: ?; checked: image, decode, transcription (two blind readers disagree or flag a cut digit); kept as unknown groups.
 - 15 Oct, sheet 2, line 3, the sign after 203 - read: ? (group 40 for both blind readers); checked: image (18 Dec 2026: written "yo-" before "Con", the first stroke descends like a y, unlike the 4 of 42 and 34 nearby; probably the clear word yo, issue #2634), decode, transcription; kept as an unknown group until a person checks it, which would make 103 groups.
+- 8 Oct (1.32.3-41), sheet 1, line 3 - read: 2 (`oct8.consensus`); checked: image (18 Dec 2026: the line reads `107  2 55 119 67`, a wide space before the 2 and no visible 9; the note on 92 in `proposed_24_values_johansson.tsv` says the scan shows 92), transcription; kept as 2, a doubt, until a crop shows a 9 (asked on #2700). The same line shows 119 clearly where `oct8.consensus` has `?`.
 
 ## Remaining gaps
 

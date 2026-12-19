@@ -235,6 +235,7 @@ Use x=3550–6550 and y=1930–2110, 2090–2270, 2260–2450, 2430–2630 and 2
 - **92R08 g5 and g9 are 213 and 623.** Both terminal figures curl back low and open left like the scribe's 3. In Kvant's key `213 107 665 553 623` gives literal `davert` before the separate 107 613 (*à tems*). This supports editorial *d'avertir* and leaves its ending uncertain.
 - **92R09 g1 remains provisional.** The middle figure looks rounded and suggests 285, but Kvant's 235 gives *dro* and fits *droit* with the following 374. At **92R10 g2 read 697**, with the thin middle descender of 9. It gives *y* under Kvant, after 508 (*pour*).
 - **92R11 g12–13 are 352 136.** G12's middle digit has the short hook of 5 and g13's middle is an open 3. Kvant's values are *je* and *avec*. The first group leaves the transition uncertain, while the sequence starting at 136 gives literal `avectousnosvoisins` across the next line break if the lightly written **g17 is 667**, with a short straight terminal 7. D's *forces* was based on copying 392 196 at g12–13.
+- **92R11 g11–13 `504 352 136` = *partie avec*, probable** (18 Dec 2026, issue #2650). 352 = *je* = *ie* (the table does not separate i and j, as in 126.09C of `tx/g1765-11-15.txt`), giving *elle a lié sa partie avec tous [nos] [voisins]*. Proposed by Avi Schuckman (Avatron02), assisted by GPT-6.3 Astra; digits 352 136 checked by the maintainer on image 92 at full size, 17 Dec 2026. The 504 before *elle* and *nos* stay open. Word counts for 90R–93L wait for the next recount.
 
 ### 92R13–17
 

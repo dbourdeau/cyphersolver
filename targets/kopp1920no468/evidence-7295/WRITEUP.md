@@ -1,0 +1,7 @@
+# Two copies of a telegram from Moscow
+
+On 31 October 1920, Chicherin’s office sent dispatch 7295 to Viktor Kopp in Berlin. Warsaw preserves two intercept copies. Both introduce the cipher as SALAMBO and spell out *46210*. The handwritten copy has six regular rows of five-letter groups. The typescript has one group of four letters and another of six. Both add up to 210 positions. [Handwritten copy](https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=13) · [Typed copy](https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=11)
+
+That balanced irregularity matters. The short group shifts the alignment of the intervening text. Matching the groups first and masking conflicting letters brought a 27-column order into view. The resulting projection has recognizable fragments about a remittance from Reval, articles bought jointly and samples. The copies differ where the text may name Rykov and where it describes the samples. The Russian edition keeps those differences visible. [How the order was recovered](NOTES.md) · [Reading evidence](EXCERPTS.md)
+
+The fitted order scored above all 39 shuffles at the selected width. Andrew Beling and AI agents retain the unsuccessful earlier search, both literal stocks and the provisional Russian and English edition. The dispatch leaves the currency, the goods and the final name uncertain. [Rebuild](search/REBUILD.md) · [Literal projection](decryption.txt)

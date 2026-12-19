@@ -1,0 +1,303 @@
+{
+ "schema_version": 1,
+ "target": "sanguszko445",
+ "title": "Polish letter to Barbara Sanguszkowa (?) about an audience in Potsdam, after 1749 (catalogue 445, Archiwum Narodowe w Krakowie, ASang teka 406/1, DECODE R7531): two-digit homophonic substitution with nulls, key recovered from the ciphertext by Jakub Frąckiewicz, 90 of 100 cipher words read (read in part, open avenues)",
+ "documents": [
+  {
+   "id": "R7531",
+   "read": "read in part",
+   "shelfmark": "Kraków, Archiwum Narodowe w Krakowie, Archiwum Sanguszków (ASang), teka 406/1; DECODE R7531 (3 images, P1-P3; DECODE gives 4 pages); P1 headed 'x Barbara' with a mark like '1'; the right page of P3 headed '2'",
+   "date": "not dated; after 1749 (Finck von Finckenstein a Prussian cabinet minister from 1749, the contributor's Deutsche Biographie citation) and, if the addressee is Barbara Sanguszkowa, before her death in 1791",
+   "year": "unknown",
+   "country": "Prussia (Potsdam, Sanssouci are named in the text)",
+   "route": "unknown (DECODE: sender 'Jakubowski? Wojciech', receiver 'Sanguszkowa Barbara'; place of writing not stated)",
+   "language": "Polish",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on or beside the leaves (DECODE R7531, status N/A, no decryption file; PR review of #2710, 18 Dec 2026). Short clear Polish phrases stand in the digit stream.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 770,
+    "distinct": 47,
+    "unit": "symbols",
+    "measured": true,
+    "file": "validation.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE R7531 images P1-P3 (Archiwum Narodowe w Krakowie), transcribed by Jakub Frąckiewicz with OpenAI Codex (GPT-6) after earlier passes by GPT-6.2-Sol, followed by his image review (issue #2710)",
+    "image_quality": "fair",
+    "notes": "770 two-digit pairs (measured on validation.tsv, --digits), 47 pair types, plus 3 stray digits kept as '?' and clear Polish inserts. 64 lines of writing in the contributor's numbering: P3 left 3.1-3.18, P3 right 3.101-3.120, P1 1.1-1.22, P2 2.1-2.4; the rows on P1 and P3 slant and interleave. Pairs run across line ends. Four repairs in the annotated column: a conjectured 8 at 3.14, a conjectured 5 at 1.4 (overwritten digit), a second 5 under the blot at 1.6, a stray 1 removed at 1.13. PR review (18 Dec 2026) checked P2's four lines digit by digit and P1 1.4-1.6 on the images: all agree; the rest of P2 is show-through from P1. Clear words checked on the page; 1.19 reads 'do prestania' as written (the contributor's 'do przesłania' is his reading). A full digit audit of P1 and P3 was not done here."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Two-digit homophonic substitution, written as a continuous digit stream across line ends, with 31 letter pairs for 23 letters and 16 null pairs.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2",
+   "separation": "contiguous"
+  },
+  "distinct_symbols": 47,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "notes": "Homophones: a 69 82, e 35 77 74, i 16 44, l 37 70, o 15 28 26, u 51 58; nulls 10 14 18 22 33 36 40 46 54 61 67 76 83 85 89 99 (250 of 770 pairs, 32%). No signs for Polish diacritics. Singletons 26, 36, 74, 96 are tentative; 59 = f set from context. key_order 'random' as far as the 47 recovered values show."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found: DECODE R7531 status N/A with no decryption; catalogue 445 prior_art open (26 Oct and 2 Nov 2026: known.py, Tomokiyo's unsolved page, Lasry, web); the contributor's search of the catalogue, GitHub issues and the web; here (18 Dec 2026) the local copies of Tomokiyo's unsolved page and Lasry's GL.htm (no Polish item), the repository (R7531 only in sweep files) and two Polish web searches (Archiwum Sanguszków teka 406, Jakubowski, Sanguszkowa, Potsdam, Finckenstein): nothing. An edition under another attribution is not excluded.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Contributed from outside (issue #2710): Jakub Frąckiewicz transcribed the images and recovered the key with AI assistants (OpenAI Codex), set the six manual value changes and the singletons, and wrote the reading and translation; one AI-assisted submission, no independent human check claimed. This project replayed the key, counted the words, checked P2 and P1 1.4-1.6 and the clear words on the images, and filed the result.",
+  "tools": [
+   "contributor's simulated annealing under a Polish 4-gram model (Python, NumPy, Numba; corpus from Wolne Lektury, Sienkiewicz, Pasek)",
+   "Pillow for image inspection",
+   "decode.py and docs/_replay.py here (replay)",
+   "lang pl-1790 model here (language check)"
+  ],
+  "models": [
+   "OpenAI Codex (GPT-6), the contributor's",
+   "GPT-6.2-Sol medium, the contributor's earlier transcription passes",
+   "Claude (Anthropic), the project's PR review and integration, 18 Dec 2026"
+  ],
+  "sessions": "unknown",
+  "first_date": "2026-12-18",
+  "last_date": "2026-12-18"
+ },
+ "solution": [
+  {
+   "date": "2026-10-30",
+   "kind": "access",
+   "what": "Catalogue 445 from the Polish archives sweep (DECODE metadata); frame check of DECODE R7531 pp. 1-3: long digit strings with a few clear Polish words, no decipherment. Vetting 2 Nov 2026: clear words upewniwszy, do prestania seen on page 1; R7515, R7460, R7461 held, not applied.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "transcription",
+   "what": "Jakub Frąckiewicz transcribed P3 left, P3 right, P1 and P2 as 64 lines of writing (initial and annotated columns), digits paired across line ends, clear inserts in braces (issue #2710).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Anneal on the initial alignment (773 slots; the 43 complete types occurring at least three times variable): moves swap two outputs or set one to a letter or null; score smoothed conditional 4-gram log probability plus a reward per scored letter, penalties for nulls beyond 30% and for divergence from Polish letter frequencies. Ten starts x 80,000 steps for each of two rewards (3.15 and 3.8); seeds 467 and 468 gave the same best key at 3.15, seeds 460 and 461 agreed at 3.8 (differing on 22 only). The search alphabet had no x.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference",
+    "manual reconstruction"
+   ],
+   "what": "Six manual changes to the frequent key from reading across occurrences: 49 a->y, 99 i->null, 58 o->u, 54 w->null, 59 n->f, 92 r->x; the four singletons 26 (o), 36 (null), 74 (e), 96 (h) set in context. 59 = f gives the f's of 'graffa' and the F of 'Finkenstein', so that name is partly fitted to the context.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "transcription",
+   "what": "Realignments at 3.14 (conjectured 8), 1.4 (conjectured 5 under an overwritten digit), 1.6 (a second 5 under the blot) and 1.13 (a stray 1 removed), giving 770 pairs, 520 letters and 250 nulls.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Contributor's controls: a synthetic control recovered 773/773 output actions; a shuffle of the actual slots scored -72.53 against 321.90 for the actual order at reward 3.15; a refit on P3 alone recovered 29 of the 37 fitted types as in the proposed key (a sensitivity check, not a blind test).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "reading",
+   "what": "Polish reading and English translation of the four pieces: the writer could not see the king at Potsdam ('Sansusy'), handed a copy of a letter to the first minister 'Graffa de Finkenstein' and keeps the letter itself to give to the king.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "PR review of #2710: own replay gives 770 pairs, 520 letters, 250 nulls, 0 unkeyed, 64/64 lines as posted; lm.best_language on the 520 letters: pl-1790 -2.401, pl-modern -2.583, de-1740s -4.274, la-letters -4.326; the cipher output joins the clear inserts grammatically at eight places (e.g. 'listu' + {do} + 'krola'); P2 checked digit by digit and P1 1.4-1.6 on the images; clear words agree with the page except 1.19 'do prestania'.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "verification",
+   "what": "Integration: decode.py over transcription.tsv reproduces 770/520/250 and all 64 output lines; docs/_replay.py: 100 of 100 reading words exact. Strict word count over segmentation.md: 90 of 100 cipher words read (10 holes: 5 non-words, 4 words on conjectured or removed digits, 1 of doubtful sense).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Sanguszko key records and siblings compared: R7515 (numerical homophonic table, a = 5/10/15 by the earlier notes) conflicts with this key (15 = o, 10 = null here); sanguszko444 (R7532/R7533) is a dotted letter-and-number system with another table. Neither fits.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "literature search",
+   "what": "Prior art: DECODE R7531 (no decryption), Tomokiyo's unsolved page and Lasry's GL.htm (local copies, no Polish item), repository grep, two Polish web searches: no earlier decipherment or edition found.",
+   "result": "worked"
+  },
+  {"date": "2026-12-18", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 770 tokens, 47 types, pl-1790 order 4: reading -2.401 per letter; random keys -5.415 (z 10.8); key annealed onto shuffled ciphertext best -3.774 (mean -3.866, z 23.3); annealer on the real text -2.808. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-18", "model": "pl-1790", "file": "validation.tsv", "tokens": 770, "types": 47, "tokens_per_type": 16.38, "score": -2.401, "nulls": {"random keys": {"n": 200, "mean": -5.415, "sd": 0.278, "max": -4.773, "z": 10.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.866, "sd": 0.063, "max": -3.774, "z": 23.3, "p": 0.1429}}, "power": -2.808, "verdict": "pass", "notes": "claimed per-occurrence score -2.401; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.808"}, 
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The key was found by annealing on the digit stream alone under a Polish 4-gram model; no aligned plaintext, supplied key or name was fed to the search. The clear Polish inserts were seen while transcribing and helped the interpretation, and 59 = f and the four singletons were set from context afterwards.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.9,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "segmentation.md, cipher spelling segmented into 100 cipher words (clear inserts excluded; the replay finds the same 100): 10 holes marked (?) = 90 of 100 read (90.0%). The PR review counted 101 words and about 91 read; the difference is one word of segmentation in P1.",
+  "codes_open": {
+   "open": 0,
+   "total": 0,
+   "tokens_open": 0
+  },
+  "key_evidence": "The clear Polish words written in the digit stream, which the key search never saw, are joined grammatically by the cipher output at eight places (e.g. 'czas audyencyi' + {upewniwszy}, 'listu' + {do} + 'krola', {żąda abym y sam} + 'list na rence iego oddal', 'leczem odpowiedzial' + {że chce sobie zachować} + 'szczenscie'); the output also gives Potsdam and Sansusy (Sanssouci), consistent with the Prussian court.",
+  "verification": ["key confirms", "historical consistency", "statistical test"],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "kubafracek",
+    "role": "solution",
+    "date": "2026-12-18",
+    "note": "transcription of R7531, key recovered from the ciphertext alone, reading and English translation, with OpenAI Codex (GPT-6) and earlier GPT-6.2-Sol passes; one AI-assisted submission, no independent human check",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2710",
+    "published": true
+   }
+  ],
+  "gaps": [
+   {
+    "item": "iasnegy (3.2): not a word (jasnej?)",
+    "blocker": "workable",
+    "detail": "image recheck of the pairs; 64 is g elsewhere: a misread digit, a slip or a null; asked of the contributor (18 Dec 2026)."
+   },
+   {
+    "item": "to (3.14): rests on a conjectured 8; sense doubtful",
+    "blocker": "workable",
+    "detail": "image recheck of the 3.14-3.15 join (66 [8]8 15 20 16 77)."
+   },
+   {
+    "item": "wd (3.111): not a word (od?)",
+    "blocker": "workable",
+    "detail": "image recheck; asked of the contributor."
+   },
+   {
+    "item": "od (1.4): rests on a conjectured 5 under an overwritten digit",
+    "blocker": "workable",
+    "detail": "the PR review saw a stroke like 5 under the blot; a better image or enhancement would settle it."
+   },
+   {
+    "item": "darmo, tam (1.6): rest on a second 5 under the blot after 69",
+    "blocker": "workable",
+    "detail": "a 5 stroke shows under the blot (PR review); image enhancement."
+   },
+   {
+    "item": "saie (1.7): not a word (się?)",
+    "blocker": "workable",
+    "detail": "image recheck; asked of the contributor."
+   },
+   {
+    "item": "minista (1.9-1.10): not a word (ministra)",
+    "blocker": "workable",
+    "detail": "image recheck for a lost r pair, or the writer's slip; asked of the contributor."
+   },
+   {
+    "item": "audyencyi (1.13): read only with a stray 1 removed",
+    "blocker": "workable",
+    "detail": "image recheck of '35 5(1)2'."
+   },
+   {
+    "item": "kopio (1.14): not a word (kopią?)",
+    "blocker": "workable",
+    "detail": "image recheck; asked of the contributor."
+   },
+   {
+    "item": "Joins and page order: 3.120 loose final 1; P2 opening unmatched 4; whether P2 follows P1; P1 marked like '1' and P3 right '2'",
+    "blocker": "workable",
+    "detail": "image recheck of the page order and the loose digits; P2 is left unjoined; in the writer's order suggested by the marks, P1's last clear word {ze} would run into 'krol piie wody' (not checked further)."
+   },
+   {
+    "item": "Full digit audit of P1 and P3",
+    "blocker": "workable",
+    "detail": "only P2 and P1 1.4-1.6 were checked digit by digit here; a second, blind transcription would test the rest."
+   },
+   {
+    "item": "Sender, date and place of writing",
+    "blocker": "workable",
+    "detail": "DECODE's 'Jakubowski? Wojciech' is unconfirmed; the date lies after 1749 by the Finckenstein name; Wojciech Jakubowski's ciphered letters in AGAD (1/338/0/1/1196, 1/11/0/-/394, named in research/chrome_pass_2026-11) are not compared."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "R7531",
+    "label": "Letter to Barbara Sanguszkowa (?), P3, P1, P2",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "pl",
+    "state": "read in part",
+    "cipher_words": 100,
+    "holes": 10,
+    "read_share": 0.9,
+    "clear_markup": "{}",
+    "summary": "The writer, at the Prussian court, avoided a full explanation and would rather write to the king than go through a minister. The king is taking the waters at Sansusy (Sanssouci) and cannot be seen at Potsdam; the writer secured an audience with the first minister 'Graffa de Finkenstein' (Finck von Finckenstein, cabinet minister from 1749), gave him a copy of a letter to the king, and kept the letter itself to hand to the king in person. 'Nie wiem, co się zyska': he does not know what will be gained.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2710 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-18",
+     "note": "Replay exact (770 pairs, 520 letters, 250 nulls, 64/64 lines). Polish, coherent sentences on all four pieces. Cipher output joins the clear inserts grammatically at eight places. Strict count about 91/101 words; five raw non-words (iasnegy, wd, saie, minista, kopio) and four words resting on conjectured digits. 59=f fitted from context (Finkenstein). Coherent but raw: B."
+    }
+   }
+  ],
+  "key_file": [
+   "key.tsv"
+  ]
+ }
+}
