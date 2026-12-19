@@ -1,0 +1,197 @@
+{
+ "schema_version": 1,
+ "target": "morillon1566",
+ "title": "Besancon, Granvelle papers Ms 92 (1566): the 'Chiffres de Morillon' key sheet, transcribed and tested once on a glossed letter of 31 March 1566; key only, no new reading",
+ "documents": [
+  {
+   "id": "ms92-v126-f69",
+   "read": "not read",
+   "shelfmark": "Bibliotheque municipale de Besancon, Ms Granvelle 92, view 126 (f. 69 recto), Maximilien Morillon to Cardinal Granvelle, 31 March 1566 (printed by Poullet, Correspondance du cardinal de Granvelle, t. I, no. XLVIII)",
+   "date": "31 March 1566",
+   "year": 1566,
+   "country": "Spanish Netherlands (Low Countries)",
+   "route": "Maximilien Morillon -> Cardinal de Granvelle",
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Contemporary interlinear decipherment written above the enciphered words (Poullet says it is often in the cardinal's own hand). The letter is also printed with its cipher resolved.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 107,
+    "unit": "symbols",
+    "measured": true,
+    "file": "H-v126-chiffre.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Model reader (Claude agents) on crops of the Memoire vive images (BM Besancon); symbol ids describe the shape, not the value. Private research images, none in this folder.",
+    "image_quality": "fair",
+    "notes": "Held-out sheet of the measure: 12 enciphered segments, 107 symbols; B2b and C2 left out before any computation."
+   },
+   "places": {
+    "from": "Louvain",
+    "to": "Besancon (Granvelle papers)"
+   }
+  },
+  {
+   "id": "ms92-unglossed",
+   "read": "not read",
+   "shelfmark": "Bibliotheque municipale de Besancon, Ms Granvelle 92, f. 78r (billet of about 14 April 1566) and f. 109v-110r (billet of 5 May 1566), not printed by Poullet",
+   "date": "April - May 1566",
+   "year": 1566,
+   "country": "Spanish Netherlands (Low Countries)",
+   "route": "Maximilien Morillon -> Cardinal de Granvelle",
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Almost every enciphered word of these billets carries a contemporary interlinear decipherment; only three passages without a gloss were found (M02-nonglose-chiffre.txt).",
+    "partial": true
+   },
+   "length": {
+    "tokens": 18,
+    "unit": "symbols",
+    "measured": true,
+    "file": "M02-nonglose-chiffre.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Model reader on half-page views with full-resolution checks where in doubt; only the three unglossed passages are transcribed. No image in this folder.",
+    "image_quality": "fair"
+   },
+   "places": {
+    "from": "Louvain",
+    "to": "Besancon (Granvelle papers)"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator",
+   "monoalphabetic"
+  ],
+  "summary": "Nomenclator of Morillon and Granvelle: a 21-symbol alphabet of geometric signs, 22 code words taken in order from Virgil (Aeneid I 1-4, Eclogue I 1: 'Arma' = bishops, 'vi superum' = Brussels, 'Titire' = Inquisition), capital letters and signs for persons, and numbers for persons (3 Egmont, 6 Orange, 9 Hornes, 46 Morillon).",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 21,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "E. Poullet, Correspondance du cardinal de Granvelle 1565-1586, t. I (1877): prints Morillon's letters with the cipher resolved, and gives in the introduction a partial key in prose (A, B, D, Z, C, 3, 6, 49, 46; Fato, Italiam, Multum, Primus, Ille, Tu, Titire, Troiae, Qui, 'etc.') and one specimen letter (no. VIII). Not the alphabet, most persons or the Virgilian source. We did not find the full key sheet published; Castan and Van Durme not checked. Repository (clone 87f0c4ba): no target on Morillon; pull requests and issues: only #788 (Besancon Ms 1582 / 1580, different folios) and closed lead issues #259 and #993.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "key from archive",
+   "known plaintext"
+  ],
+  "attack": "key from archive",
+  "human_role": "Brice Dudout directed the work; Claude agents transcribed the key sheet and the images and ran the measure. No human read the images.",
+  "models": [
+   "unknown"
+  ],
+  "first_date": "2026-11-04",
+  "last_date": "2026-11-04"
+ },
+ "solution": [
+  {
+   "date": "2026-11-04",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Key sheet 'Chiffres de Morillon' (Ms 92 view 2) transcribed and frozen as K0 with no value learned from the letters, then applied once to the enciphered segments of Ms 92 view 126 and compared with the interlinear decipherment, against 200 shuffled keys.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-11-04",
+   "verdict": "not applicable",
+   "notes": "107 symbols of 12 segments: coverage 0.981, character agreement 0.861 against the interlinear decipherment, best of 200 shuffled keys 0.188 (mean 0.008); threshold 0.85 and 0.188 + 0.30 met. Frozen locally only (PR #1014 convention not met). Caveat: the gloss sits on the same crops and a few words (verite, malines, namurcensis, trahi) were glimpsed while transcribing the cipher; the order of freezing was respected (cipher hashed before the gloss was read) but blindness is not total. Model reader only."
+  },
+  "class": "not read",
+  "verification": [
+   "statistical test",
+   "contemporary decipherment"
+  ],
+  "method": "read with known key",
+  "key": "partial",
+  "method_basis": "The key is the contemporary key sheet kept in the same volume; it is transcribed and tested, and the letters it serves already carry a contemporary decipherment (printed by Poullet, or interlinear in the manuscript).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "provenance": "project",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "Key sheet transcribed, tested once and applied to three unglossed passages (Claude agents)",
+    "date": "2026-11-04"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "The key sheet 'Chiffres de Morillon' and the interlinear decipherments in the Granvelle papers (Bibliotheque municipale de Besancon), made at the time for the correspondence of Morillon and Granvelle. Images consulted, none reproduced here.",
+    "source": "https://memoirevive.besancon.fr/"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "enciphered passages of the other letters of Ms 92 (f. 78-97, 105-118, 129-136 and others) are not transcribed or compared with their glosses",
+    "blocker": "workable",
+    "detail": "needs a line-by-line pass at full resolution; the glosses already give their text."
+   },
+   {
+    "item": "Ms 92 f. 223 (Morillon to Damblain, Louvain, 28 July 1566, catalogue id 4275) not tested with K0",
+    "blocker": "workable",
+    "detail": "views 406-409 were not opened in full; an earlier inventory notes f. 223 without cipher, not checked."
+   },
+   {
+    "item": "numbers 40 and 2 and a few person entries have no value in the key",
+    "blocker": "no-key-material",
+    "detail": "absent from the key sheet; two signs of the held-out sheet (S3, S6) not identified."
+   }
+  ],
+  "notes": "Key only, no new reading: the plaintext is the contemporary interlinear decipherment, or Poullet's print. Three unglossed passages decoded: hames (sure), hinc?rt (probable), ?? ennes (unresolved).",
+  "fraction_read": 0,
+  "fraction_read_method": "estimated",
+  "fraction_read_source": "no new reading claimed; only three words without a gloss were found in the unprinted billets.",
+  "key_file": "K0-chiffres-morillon.tsv",
+  "texts": [
+   {
+    "doc": [
+     "ms92-unglossed"
+    ],
+    "label": "Three enciphered passages without a contemporary gloss, decoded with K0",
+    "transcription": "M02-nonglose-chiffre.txt",
+    "decryption": "M02-nonglose-chiffre.txt",
+    "language": "fr",
+    "state": "decoded, not read",
+    "summary": "U1 = Hames (herald of the Golden Fleece), U2 = Hinc?rt (probably Hincart), U3 = ... ennes, unresolved; decoded letter by letter with K0, context in the file."
+   }
+  ],
+  "key_evidence": "Key sheet K0 applied once to the 107 symbols of Ms 92 view 126 (letter of 31 March 1566) against the interlinear decipherment: coverage 0.981, characters 0.861, best of 200 shuffled keys 0.188."
+ }
+}
