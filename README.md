@@ -313,8 +313,12 @@ marks gaps explicitly and distinguishes partial readings from complete ones.
 
 ## Contact
 
-Daniel Bourdeau, <picture><source media="(prefers-color-scheme: dark)" srcset="docs/email-dark.png"><img src="docs/email.png" alt="email address (see image)" height="22"></picture>. Corrections, prior solutions I have missed,
-archive copies, or pointers to key material are all welcome. Issues and pull requests on this repository work too.
+All submissions, including solutions, need to go through the GitHub issue forms on this repository
+([open an issue](https://github.com/dbourdeau/cyphersolver/issues/new/choose)). Emailed solutions are not accepted.
+
+If you have questions, you can reach Daniel Bourdeau at <picture><source media="(prefers-color-scheme: dark)" srcset="docs/email-dark.png"><img src="docs/email.png" alt="email address (see image)" height="22"></picture>.
+Corrections, prior solutions I have missed, archive copies, or pointers to key material go through the issue forms too.
+Pull requests on this repository work as well.
 
 ## Licence
 
