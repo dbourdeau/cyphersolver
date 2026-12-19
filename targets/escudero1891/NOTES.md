@@ -29,19 +29,20 @@ Rates for 6043: secure words only, 3 of 8 (37.5%). Secure and probable, 7 of 8 (
 
 ## The table
 
-Thirty-three distinct groups occur in 6053. Thirty-one get one value. Two are left open (`?`): 27 stands for m in "mayor" and for i in "Ruiz"; 85 gives y in "mayor" and i in "sustituirlo". Each letter keeps one units digit across its homophones: a = 32, 42, 62; e = 33, 43, 63; o = 19, 29, 59; and so on. The exceptions are 27 and the doubtful group 87 in R7 pos 19, where r is expected. 27 is in column 7, and i is in column 5. The values 32 = a, 35 = l and 29 = o had been seen in the pair before; 6053 alone confirms them. No group not seen in 6053 got a value. No value was added after the test. The values suggested by the reading (g, the c of 6047, n = 11, and others) stay outside the table.
+Thirty-two distinct groups occur in 6053. Thirty get one value. Two are left open (`?`): 27 stands for m in "mayor" and for i in "Ruiz"; 85 gives y in "mayor" and i in "sustituirlo". Each letter keeps one units digit across its homophones: a = 32, 42, 62; e = 33, 43, 63; o = 19, 29, 59; and so on. The exceptions are 27 and the doubtful group 87 in R7 pos 19, where r is expected. 27 is in column 7, and i is in column 5. The values 32 = a, 35 = l and 29 = o had been seen in the pair before; 6053 alone confirms them. No group not seen in 6053 got a value. No value was added after the test. The values suggested by the reading (g, the c of 6047, n = 11, and others) stay outside the table.
 
 `targets/reyes1890` (Reyes's own letterbook, 1890–91) uses the same general shape: two figures, with the units digit fixing the letter. Its alphabet differs: there 15 = a and 13 = o. Clave Nº 1 is a different table.
 
 ## Test (one measurement, 18 Dec 2026)
 
-The protocol and scripts were hashed (SHA-256) before 6053 was transcribed. The table was frozen before the measurement (`key_frozen.tsv`, sha256 `a929108de4a7feb81dcd131ca84dd9822ee53030d67fc9b2f0ba021c4b7a35d6`). The manifests are local. They were not posted or timestamped before the measurement, so the holdout convention of PR #1014 is not met.
+The protocol and scripts were hashed (SHA-256) before 6053 was transcribed. The table was frozen before the measurement (`key_frozen.tsv`, sha256 `a929108de4a7feb81dcd131ca84dd9822ee53030d67fc9b2f0ba021c4b7a35d6`). The hashed protocol, the scripts and their results are in [verification/](verification/README.md). The manifests were kept locally. They were not posted or timestamped before the measurement, so the holdout convention of PR #1014 is not met.
 
 - Coverage before decoding: 6043, 33 of 39 groups; 6047, 25 of 32; together 58 of 71 (81.7%). The two doubtful groups of 6043 (pos 3 = 89, pos 32 = 38) are counted as not covered. The gate was set at 60%.
 - Score: mean log-probability per letter under a Spanish 4-gram model, on letters in covered runs of four or more (41 letters, 26 four-grams). The real score was −1.5793. The pass level set before the test was −2.7692.
-- W1, 2,000 tables of the same shape (values permuted among the 31 groups): mean −6.390 ± 1.274, best −2.917. The margin was +1.338, rank 1 of 2,001, z 3.78.
+- W1, 2,000 tables of the same shape (values permuted among the 30 groups that have a value: 10, 19, 20, 21, 22, 23, 25, 28, 29, 32, 33, 35, 36, 37, 38, 39, 42, 43, 49, 59, 62, 63, 65, 78, 80, 87, 88, 89, 90, 97; 27 and 85 stay open; seed 6053): mean −6.390 ± 1.274, best −2.917. The margin was +1.338, rank 1 of 2,001, z 3.78.
 - W2, the frozen table on 2,000 texts with group positions shuffled (clear words in place): mean −4.981 ± 0.844, best −2.792. The margin was +1.213, rank 1 of 2,001, z 4.03.
 - The criterion was a margin of at least 0.30 over the best of W1 and the best of W2, and the pass level. All were met.
+- Replay: `python3 -I targets/escudero1891/verification/replay_measure.py CORPUS OUT_DIR` runs the hashed scripts again. It gives the coverage above and the figures −1.5793, −2.917 and −2.792 (`mesure.json` byte for byte). It needs the 4.76-million-letter Spanish corpus (public-domain books), which is not in the repository; its sha256 is in `verification/lm-es1900/SHA256.txt`. See [verification/README.md](verification/README.md).
 
 The repository check, `docs/_validate.py` on [validation.tsv](validation.tsv), gave reading −1.723 per letter and the verdict **too short**. It used the 58 read tokens of 6043/6047 with frozen values only. `docs/_replay.py` reproduces the reading, with every difference marked ([replay.tsv](replay.tsv)).
 

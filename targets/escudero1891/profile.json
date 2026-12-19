@@ -110,13 +110,13 @@
   "types": [
    "homophonic"
   ],
-  "summary": "Two-figure groups separated by dots, one group per letter, inside clear Spanish telegrams. The units digit fixes the letter (column); the same letter is written in several rows (homophones). 33 groups are seen in DLI.31.6053.1; 31 have one value and 2 are left open.",
+  "summary": "Two-figure groups separated by dots, one group per letter, inside clear Spanish telegrams. The units digit fixes the letter (column); the same letter is written in several rows (homophones). 32 groups are seen in DLI.31.6053.1; 30 have one value and 2 are left open.",
   "symbol_kind": "digits",
   "digit_groups": {
    "width": "2",
    "separation": "dots"
   },
-  "distinct_symbols": 33,
+  "distinct_symbols": 32,
   "diacritics": {
    "used": false
   },
@@ -183,7 +183,7 @@
     "plaintext matching",
     "key-structure hypothesis"
    ],
-   "what": "Table rebuilt from DLI.31.6053.1 alone, cipher against its contemporary translation: one group per letter in all seven runs, no remainder; 31 groups valued, 27 and 85 left open; frozen (SHA-256 a929108d...).",
+   "what": "Table rebuilt from DLI.31.6053.1 alone, cipher against its contemporary translation: one group per letter in all seven runs, no remainder; 30 groups valued, 27 and 85 left open; frozen (SHA-256 a929108d...).",
    "result": "worked"
   },
   {
@@ -193,7 +193,7 @@
     "language-model scoring",
     "statistical test"
    ],
-   "what": "One measurement on 6043 + 6047 with the frozen table (coverage 58 of 71 groups, 41 letters in runs of 4 or more): score -1.5793; 2,000 permuted tables best -2.917 (margin +1.338, rank 1 of 2,001, z 3.78); 2,000 position-shuffled texts best -2.792 (margin +1.213, rank 1 of 2,001, z 4.03). Protocol and scripts hashed before the transcription of 6053; local manifest only.",
+   "what": "One measurement on 6043 + 6047 with the frozen table (coverage 58 of 71 groups, 41 letters in runs of 4 or more): score -1.5793; 2,000 permuted tables best -2.917 (margin +1.338, rank 1 of 2,001, z 3.78); 2,000 position-shuffled texts best -2.792 (margin +1.213, rank 1 of 2,001, z 4.03). Protocol and scripts hashed before the transcription of 6053; manifest kept locally; protocol, scripts and results in verification/.",
    "result": "worked"
   },
   {
@@ -322,7 +322,7 @@
     "language": "es",
     "state": "decoded, not read",
     "summary": "Escudero tells Reyes he has the President's agreement to move Major Ruiz of the 5th to the depot, and asks whether Reyes has a depot major in mind to replace him.",
-    "note": "Key source, not a reading: the 31 valued groups of key_frozen.tsv come from this telegram's cipher aligned with the clerk's translation written on it (translation_6053.md, with an English version). Its decryption is shown only to check the table on its own source; it reproduces the translation by construction, apart from the open 27 and 85 and the doubtful 87, and is not counted in fraction_read."
+    "note": "Key source, not a reading: the 30 valued groups of key_frozen.tsv come from this telegram's cipher aligned with the clerk's translation written on it (translation_6053.md, with an English version). Its decryption is shown only to check the table on its own source; it reproduces the translation by construction, apart from the open 27 and 85 and the doubtful 87, and is not counted in fraction_read."
    }
   ],
   "gaps": [
