@@ -18,6 +18,12 @@ Matched via SALAMBO indicator prefix 05 (05903 -> 903 cells, 25 columns, shared 
 
 Run `python3 targets/kopp1920no796/replay.py`, `python3 docs/_replay.py kopp1920no796 --check`, `python3 docs/_check_profile.py kopp1920no796`, and `python3 targets/kopp1920no796/control.py` from the repository root.
 
+## Remaining gaps
+- **Morse reception corruptions and omitted cells across 64 bracket-repaired or open spans** (`blocker: needs-physical-access`): Polish wireless intercept suffered Morse static and dropped groups (explicitly marked 'przerwa' on p. 25); recovering lost cells requires a Moscow or Berlin chancery copy.
+
+## Transcription doubts
+- `6720`: Transcribed from 220-DPI CAW-WBH scan (page025.txt, page026.txt) and normalized in key.json alignment to indicator length 903.
+
 ## Escalation
 - [x] siblings: checked sibling 1920 Soviet radio intercepts merged on `main` (`targets/kopp1920*`, `targets/bronski1920no179`) (each dispatch uses its own daily transposition key).
 - [x] clear-pages: checked original Polish CAW-WBH archive scan headers, callsigns, and group counts.
