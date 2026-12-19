@@ -1,0 +1,58 @@
+"""Build page/group coordinates and compare the frozen ciphertext witnesses."""
+from collections import Counter
+from difflib import SequenceMatcher
+from pathlib import Path
+import re
+
+HERE = Path(__file__).resolve().parent
+rows_by_page = (HERE / "cold.rows").read_text().strip().split("\n\n")
+cold = (HERE / "385.txt").read_text()
+typed = (HERE / "../solve_kopp_adjacent_2026-12-12/kopp395.txt").read_text().strip()
+assert re.fullmatch("[A-Z?]+", cold)
+assert re.fullmatch("[A-Z?]+", typed)
+assert re.sub(r"\s+", "", "\n".join(rows_by_page)) == cold
+
+group_rows = ["group\tpdf_page\tfolio\tbody_row\tgroup_in_row\tliteral\tstart\tend"]
+group_no = position = 0
+for page, rows in enumerate(rows_by_page, 15):
+    for row_no, row in enumerate(rows.splitlines(), 1):
+        for group_in_row, token in enumerate(row.split(), 1):
+            group_no += 1
+            group_rows.append(
+                f"{group_no}\t{page}\t{700 + page}\t{row_no}\t{group_in_row}\t"
+                f"{token}\t{position + 1}\t{position + len(token)}"
+            )
+            position += len(token)
+print("Handwritten groups, positions, masks", group_no, len(cold), cold.count("?"))
+print("Handwritten group lengths", sorted(Counter(len(g) for page in rows_by_page for g in page.split()).items()))
+print("Typescript positions and masks", len(typed), typed.count("?"))
+
+anchors = ("WAXHM", "LAPAI", "VEORNSASHOOLXRO", "ATXOAOHPXOCTRTNAOEPI", "YMGSNEDAPI")
+print("anchor\tlength\thand_start\thand_end\ttyped_start\ttyped_end")
+for anchor in anchors:
+    assert cold.count(anchor) == typed.count(anchor) == 1
+    a, b = cold.index(anchor), typed.index(anchor)
+    n = len(anchor)
+    print(f"{anchor}\t{n}\t{a+1}\t{a+n}\t{b+1}\t{b+n}")
+
+hand_gap = cold.index("WAXHM") + 5, cold.index("LAPAI")
+type_gap = typed.index("WAXHM") + 5, typed.index("LAPAI")
+assert cold[slice(*hand_gap)] == "VVEGBAIHPYOEMMTNAPRQREOIS"
+assert type_gap[0] == type_gap[1]
+hand_end = cold.index("EDAPI") + 5
+typed_end = typed.index("EDAPI") + 5
+assert hand_end == len(cold)
+print("Hand-only span after WAXHM", hand_gap[0] + 1, hand_gap[1], cold[slice(*hand_gap)])
+print("Typed continuation after EDAPI", typed_end + 1, len(typed), len(typed) - typed_end)
+match = SequenceMatcher(None, cold[:hand_end], typed[:typed_end], autojunk=False)
+edits = ["operation\thand_before\thand_end\thand\ttyped_before\ttyped_end\ttyped"]
+totals = Counter()
+for tag, a, b, c, d in match.get_opcodes():
+    edits.append(f"{tag}\t{a}\t{b}\t{cold[a:b]}\t{c}\t{d}\t{typed[c:d]}")
+    if tag == "equal":
+        totals["matching_visible_positions"] += sum(ch != "?" for ch in cold[a:b])
+    totals[tag] += 1
+print("SequenceMatcher blocks (descriptive alignment)", dict(totals))
+if __name__ == "__main__":
+    (HERE / "groups.tsv").write_text("\n".join(group_rows) + "\n")
+    (HERE / "alignment.tsv").write_text("\n".join(edits) + "\n")

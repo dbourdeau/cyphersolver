@@ -1,0 +1,23 @@
+"""Compare image rows and the earlier local transcript by physical line."""
+from difflib import SequenceMatcher
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+PRIOR = HERE.parent / "moscow_repeats_2026-12-12"
+
+
+def lines(path):
+    return [line.upper().split() for line in path.read_text(encoding="utf-8").splitlines()]
+
+
+print("wire\trow\tcold_start\tcold\tprior_start\tprior")
+for wire, catalogue in (("467", "6695"), ("468", "6696")):
+    cold = lines(HERE / f"{wire}.rows")
+    prior = lines(PRIOR / f"{catalogue}.rows")
+    assert len(cold) == len(prior), (wire, len(cold), len(prior))
+    for row_number, (cold_row, prior_row) in enumerate(zip(cold, prior), 1):
+        comparison = SequenceMatcher(None, cold_row, prior_row, autojunk=False)
+        for operation, i, j, k, l in comparison.get_opcodes():
+            if operation != "equal":
+                print(wire, row_number, i + 1, " ".join(cold_row[i:j]), k + 1,
+                      " ".join(prior_row[k:l]), sep="\t")

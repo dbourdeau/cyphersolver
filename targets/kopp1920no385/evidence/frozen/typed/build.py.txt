@@ -1,0 +1,34 @@
+"""Rebuild Kopp 395's literal typescript and the one-based position ledger."""
+from collections import Counter
+import csv
+from pathlib import Path
+import re
+
+root = Path(__file__).resolve().parent
+ledger = [["pdf_page", "folio", "body_row", "item", "kind",
+           "literal", "width", "start", "end"]]
+pieces = []
+page_counts = Counter()
+position = 1
+
+with (root / "rows.tsv").open() as source:
+    for row in csv.DictReader(source, delimiter="\t"):
+        for i, token in enumerate(row["items"].split(), 1):
+            place = [row["pdf_page"], row["folio"], row["row"], i]
+            if token.startswith("[") and token.endswith("]"):
+                ledger.append([*place, "mark", token[1:-1], "", "", ""])
+                continue
+            assert re.fullmatch("[A-Z?]+", token), token
+            end = position + len(token) - 1
+            ledger.append([*place, "alphabetic", token, len(token), position, end])
+            position = end + 1
+            pieces.append(token)
+            page_counts[row["pdf_page"]] += len(token)
+
+with (root / "groups.tsv").open("w", newline="") as output:
+    csv.writer(output, delimiter="\t", lineterminator="\n").writerows(ledger)
+data = "".join(pieces)
+(root / "kopp395.txt").write_bytes((data + "\n").encode("ascii"))
+print(len(data), "positions", len(pieces), "typed groups", data.count("?"), "masks")
+print("Positions by page", dict(page_counts))
+print("Irregular typed groups", [x for x in pieces if len(x) != 5])

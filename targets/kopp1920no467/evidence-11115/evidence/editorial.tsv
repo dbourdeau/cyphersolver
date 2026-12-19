@@ -1,0 +1,55 @@
+status	literal	proposed	basis
+exact	DLIA	DLIA	For.
+separator	X		Probable separator.
+repair	EEDOROVSKVEO	FEDOROVSKOGO	Recipient surname Fedorovsky is probable.
+separator	X		Probable separator.
+exact	OT	OT	From.
+separator	X		Probable separator.
+repair	AUIKSTA	ANIKSTA	N from first opening and T from second; cold terminal ANIKST supports the surname.
+separator	X		Probable separator.
+protocol	S?OP	STOP	Transmission punctuation. T is masked.
+exact	RADIO	RADIO	Radio message.
+separator	X		Probable separator.
+unresolved	MYROSAUAVA		Unidentified reference after radio. A personal name is possible.
+separator	X		Probable separator.
+repair	VT	OT	Prior has OT.
+repair	SBESTOGO	SHESTOGO	Of the sixth.
+protocol	STOP	STOP	Transmission punctuation.
+repair	RAZRESKEEUSIA	RAZRESHAETSIA	Permission is granted. Editorial restoration from sequence in context.
+repair	OKLVEKITG	VKLWCHITQ	To include. Multiple repaired or supplied characters.
+repair	?	V	Probable preposition at the explicit mask.
+repair	BISLV	CISLO	Among, literally in the number.
+repair	PRIGLASBAEMGH	PRIGLASHAEMYH	Those invited.
+exact	V	V	In.
+exact	PERVUW	PERVUW	First.
+exact	PARTIW	PARTIW	Group, consignment, or party.
+repair	SPEII?LISTVO	SPECIALISTOV	Specialists. Multiple issues, including terminal VO/OV.
+repair	DA	DO	Up to. O visible in prior projection.
+exact	DVADCATI	DVADCATI	Twenty.
+repair	PRO?LNTOV	PROCENTOV	Percent. The relation and denominator remain open.
+unresolved	OENEI		Possibly DENEG, without reliable attachment.
+exact	MY	MY	We.
+unresolved	S		Unresolved intervening character; lexical status provisional.
+repair	VYDAE	VYDAEM	Beginning of issue or pay. M supplied editorially.
+unresolved	BEISENGE		Unresolved words after issue or pay.
+exact	DO	DO	Before.
+repair	OUPRAVKI	OTPRAVKI	Departure or sending.
+separator	X		Could be separator or corrupt V. English "for" is conditional.
+exact	ROSSIW	ROSSIW	Russia, here accusative Россию.
+separator	X		Probable separator.
+exact	POSOBIIA	POSOBIIA	Allowance or assistance.
+repair	NYSIAEHU	TYSIACHU	A thousand.
+repair	NAVOK	MAROK	Marks.
+exact	MESIAC	MESIAC	Month; the preceding temporal preposition is supplied.
+exact	PRI	PRI	On, under.
+repair	UPLOVII	USLOVII	Condition.
+repair	VYSSBEI	VYSSHEI	Highest.
+repair	KVALIFIKAKII	KVALIFIKACII	Qualification.
+protocol	STCP	STOP	Transmission punctuation with a repaired O.
+protocol	NOMER	NOMER	Introduces the internal number.
+protocol	DVA	DVA	Internal serial, first digit.
+protocol	DEVIATG	DEVIATQ	Internal serial, second digit. Prior has Q.
+protocol	ODIN	ODIN	Internal serial, last digit.
+separator	X		Probable separator.
+protocol	ANIKST	ANIKST	Internal sign-off. Distinct from the envelope signature Chicherin.
+separator	X		Probable separator.

@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "target": "eiduk1920no7801",
+  "title": "Eiduk’s procurement instructions in Chicherin’s SALAMBO dispatch 7801, 3 November 1920",
+  "documents": [
+    {
+      "id": "6702",
+      "read": "not read",
+      "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 6, ff. 832–833, PDF pp. 132–133 upper",
+      "date": "3 November 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Moscow to Viktor Kopp in Berlin; the clear close names Georgy Chicherin and the fitted cipher body signs Eiduk",
+      "places": {"from": "Moscow", "to": "Berlin"},
+      "language": "Russian in Latin transliteration",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {"location": ["none"], "source": "The heading, figure indicator and signed close are clear service text."},
+      "length": {"tokens": 526, "distinct": 26, "unit": "letters", "measured": true, "file": "ciphertext.txt"},
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=132",
+        "image_quality": "fair",
+        "notes": "Two frozen image passes agree on 105 groups of five and the closing U. Page 132 has 420 letters and the continuation on page 133 has 106. The five conjectural slots are absent from this manuscript count."
+      }
+    }
+  ],
+  "system": {
+    "types": ["transposition"],
+    "summary": "Provisional ragged single columnar transposition, width 26, on a 531-position model of a 526-letter wire.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "diacritics": {"used": false},
+    "homophones": {"used": false},
+    "nomenclator": {"present": false},
+    "nulls": {"present": "unknown"},
+    "key_order": "not applicable",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12",
+    "human_role": "Andrew Beling directed the manuscript collation, ciphertext-only fit and provisional edition with AI agents.",
+    "models": ["OpenAI GPT-6.2 Sol (high)", "OpenAI GPT-6.3 Astra (high)"],
+    "attack": "ciphertext-only",
+    "inputs": ["images", "transcription", "cleartext context"],
+    "prior_solution": {"exists": "unknown", "found": "not found", "used": false, "where": "The earlier catalogue vetting reports no exact plaintext or prior reading."},
+    "tools": ["Ragged-column simulated annealing", "Masked Russian transliteration four-gram model", "Fixed-order offset replay"]
+  },
+  "solution": [
+    {"date": "2026-12-12", "kind": "transcription", "result": "worked", "what": "Two separately frozen readings agree on all 526 manuscript letters, including terminal U."},
+    {"date": "2026-12-12", "kind": "solver", "result": "failed", "technique": ["simulated annealing", "language-model scoring"], "what": "The unpadded width 11–34 search yielded fragmentary output. Its highest real score was 0.0991821 at width 26."},
+    {"date": "2026-12-12", "kind": "solver", "result": "partial", "technique": ["simulated annealing", "language-model scoring"], "what": "Searching group boundaries for five unknown positions yielded a provisional 26-column rank. Offset 260 leads among boundaries; the strongest offset with this rank fixed is 258."},
+    {"date": "2026-12-12", "kind": "control", "result": "worked", "what": "The real fit scores 0.978349 per cell versus the best of 39 selected-width shuffled refits at -0.0453066. The best five fixed-rank offset variants share 523 of 531 cells."},
+    {"date": "2026-12-12", "kind": "reading", "result": "partial", "what": "A projection-only pass identified Eiduk's procurement instructions. The quantities of boots, several names, the second quote term and final funds clause need repairs or remain open."}
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "The initial fit to 526 letters missed. The candidate rank was fitted from the same letters after inserting five unknowns on the 531-position hypothesis. The indicator supports the length comparison; the orders were fitted without a plaintext crib.",
+    "key_file": "key.json",
+    "key_evidence": "The 531-position projection round-trips and its rank reproduces the saved controls under the group-boundary model. Both literal ink readings agree. The service indicator and related copies support the modeled length; the insertion site remains inferred.",
+    "contribution": ["transcription", "key recovered"],
+    "verification": ["matched control"],
+    "validation": {
+      "date": "2026-12-12",
+      "verdict": "weak",
+      "model": "Retrospective selected-width Russian transliteration score with 39 shuffled rank-and-group-offset refits",
+      "file": "recovery/slidefull.tsv",
+      "tokens": 531,
+      "score": 0.978349,
+      "notes": "The largest matched shuffle scored -0.0453066. Width and loss count were selected using this dispatch. The later offset replay fixes the original rank."
+    },
+    "provenance": "contributed",
+    "credits": [
+      {"who": "bourdeau", "role": "identification", "date": "2026-12-08", "note": "The catalogue project identified and vetted both Warsaw leaves of dispatch 7801.", "source": "https://cyphersolver.com/solve/6702.html"},
+      {"who": "ajbeling", "role": "solution", "date": "2026-12-12", "note": "With AI agents, recovered the provisional 26-column order on the 531-position hypothesis from the manuscript ciphertext. The key credit applies to this dispatch.", "source": "RECOVERY.md"},
+      {"who": "ajbeling", "role": "transcription", "date": "2026-12-12", "note": "With AI agents, transcribed and independently collated all 526 visible letters.", "source": "evidence/manuscript-groups.tsv"},
+      {"who": "gemini4carbon", "role": "pointer", "note": "tttzqw with Gemini 4 Carbon published the frozen corpus, transliteration tool and related columnar controls that underpin the general reference model.", "source": "https://github.com/dbourdeau/cyphersolver/tree/main/targets/stomoniakov1921"},
+      {"who": "vandergalien", "role": "key or decipherment used", "note": "Prior related SALAMBO readings contribute period model training text only.", "source": "https://github.com/dbourdeau/cyphersolver/pull/1890"}
+    ],
+    "gaps": [
+      {"item": "Location and characters of the putative losses", "blocker": "workable", "detail": "The manuscript shows normal spacing. Offset 260 leads among group boundaries, and 258 leads across all fixed-rank offsets. The five unknown original letters remain open."},
+      {"item": "Names, terms and quantities", "blocker": "workable", "detail": "The reported quantities are editorial readings. Names around the offers, the proposed shipping term before Reval, and the last funds clause remain provisional."},
+      {"item": "Independent witness", "blocker": "workable", "detail": "The exact clear original, an independent repeat of this dispatch or a period key could check the proposed layout and wording."}
+    ],
+    "texts": [
+      {
+        "doc": "6702",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "ciphertext.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading-ru.md",
+        "translation": "translation.md",
+        "summary": "A body signed Eiduk probably requests tyres, inner tubes and rubber boots for coal miners and discusses prices and dispatch priorities. The quantities and several names need repairs.",
+        "note": "All exact projected letters and the five hypothetical masks are retained. The replay uses editorial span divisions and records no strict read fraction."
+      }
+    ]
+  }
+}
