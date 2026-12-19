@@ -1,217 +1,296 @@
 {
-  "schema_version": 1,
-  "target": "kronauer1784",
-  "title": "Kronauer's Masonic album (Vienna 1783-91, OeNB Cod. Ser. n. 4832): the entry on fol. 28r, 'Der freye Mensch aus meiner Republick', in an invented script of Georgian-looking letters",
-  "documents": [
-    {
-      "id": "f28r",
-      "read": "read in part",
-      "shelfmark": "Vienna, Österreichische Nationalbibliothek, Cod. Ser. n. 4832 (AC14378542), fol. 28r",
-      "date": "Oct. 178? (Vienna; last digit of the year disguised and not read; year field set from the album's dated cipher entry, fol. 31r, 25 Sep 1784)",
-      "year": 1784,
-      "country": "Austria (Vienna)",
-      "route": "album entry for Johann Georg Kronauer",
-      "language": "German",
-      "pages": 1,
-      "cleartext_in_document": "none",
-      "plaintext": {
-        "location": [
-          "none"
-        ],
-        "source": "No decipherment on the page, elsewhere in the album or in print as far as searched (catalogue 2836 vetting; Nettl 1957 prints only the clear entries)."
-      },
-      "length": {
-        "tokens": 418,
-        "unit": "symbols",
-        "measured": true,
-        "file": "transcription_f28r.txt"
-      },
-      "transcription": {
-        "by": "llm from images",
-        "source": "ONB IIIF manifest 1004802B, canvas index 64 (full served size 1047 px) and 3-7x crops",
-        "image_quality": "fair",
-        "notes": "Two passes: pass A with the solve; pass B blind by a second agent that saw only the image and crops, with no hint on language or content. Codes as in pass B; differences arbitrated on the image (NOTES.md)."
-      }
-    }
-  ],
-  "system": {
-    "types": [
-      "monoalphabetic"
+ "schema_version": 1,
+ "target": "kronauer1784",
+ "title": "Kronauer's Masonic album (Vienna 1783-91, OeNB Cod. Ser. n. 4832): the entry on fol. 28r, 'Der freye Mensch aus meiner Republick', in an invented script of Georgian-looking letters",
+ "documents": [
+  {
+   "id": "f28r",
+   "read": "read",
+   "shelfmark": "Vienna, Österreichische Nationalbibliothek, Cod. Ser. n. 4832 (AC14378542), fol. 28r",
+   "date": "Oct. 5?85 (Vienna; a Masonic year, 5785 = 1785 if the unread 2nd digit is a 7; year field set from the album's dated cipher entry, fol. 31r, 25 Sep 1784)",
+   "year": 1784,
+   "country": "Austria (Vienna)",
+   "route": "album entry for Johann Georg Kronauer",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
     ],
-    "summary": "Simple substitution of German letters by invented letter forms that look like Georgian Mkhedruli (the Georgian sound values are not used); one sign for b and p; enlarged forms for capitals; ä, ö, ü written ae, oe, ue; no q (bekuem); word division and punctuation kept.",
-    "symbol_kind": "symbols",
-    "distinct_symbols": 37,
-    "diacritics": {
-      "used": false
-    },
-    "homophones": {
-      "used": false
-    },
-    "nomenclator": {
-      "present": false
-    },
-    "nulls": {
-      "present": false
-    },
-    "key_order": "unknown",
-    "word_division": "kept",
-    "notes": "37 types counting the capital forms apart (23 lower-case letters, 13 capitals, y). The other cipher entries of the album seen so far (fol. 24r, 31r) use square pigpen-type signs, a different system."
-  },
-  "conditions": {
-    "prior_solution": {
-      "exists": "no",
-      "found": "not found",
-      "used": false
-    },
-    "inputs": [
-      "images"
-    ],
-    "attack": "ciphertext-only",
-    "human_role": "Brice Dudout chose Daniel Bourdeau's lead (catalogue 2836); the images were fetched by curl from the ONB IIIF service; transcription, solve and reading by the agent with no hints on the content.",
-    "tools": [
-      "sips crops",
-      "hand solve by word patterns",
-      "blind second solve by a separate agent"
-    ],
-    "models": [
-      "claude-opus-5-5"
-    ],
-    "sessions": 1,
-    "first_date": "2026-11-16",
-    "last_date": "2026-11-16"
-  },
-  "solution": [
-    {
-      "date": "2026-11-16",
-      "kind": "access",
-      "what": "ONB IIIF manifest 1004802B answered curl (with resets); all 188 canvases saved; fol. 28r = canvas index 64.",
-      "result": "worked"
-    },
-    {
-      "date": "2026-11-16",
-      "kind": "transcription",
-      "what": "Glyph inventory and transcription of the heading, eight lines of text, place/date and signature from 3-7x crops (pass A).",
-      "result": "worked"
-    },
-    {
-      "date": "2026-11-16",
-      "kind": "solver",
-      "technique": [
-        "repeat/pattern analysis",
-        "contextual inference",
-        "manual reconstruction"
-      ],
-      "what": "Hand solve by word patterns: 'Kinder sind Kinder', '-er' endings, 'ist', 'sich', 'macht'; the key then read the whole page as German.",
-      "result": "worked"
-    },
-    {
-      "date": "2026-11-16",
-      "kind": "verification",
-      "technique": [
-        "manual reconstruction"
-      ],
-      "what": "Blind second pass: a separate agent given only the image and crops (no language or content hint) built its own glyph inventory and reached the same key and the same text (differences: seinen/einen, gehöret/gehört, first word of the signature unread).",
-      "result": "worked"
-    },
-    {
-      "date": "2026-11-16",
-      "kind": "reading",
-      "what": "Read as continuous German prose (reading_f28r.md): 83 of 85 words read by sense; the surname and the year's last digit unresolved.",
-      "result": "worked"
-    },
-    {
-      "date": "2026-11-16",
-      "kind": "literature search",
-      "what": "Catalogue 2836 vetting (DECODE, Tomokiyo, Lasry, Nettl 1957, Mozart documents), repository and our own folders searched for Kronauer, 4832, Stammbuch: no earlier reading. The album's member register (fol. 73v-77v) read in part: its numbers are not folios, so the signer was not identified.",
-      "result": "worked"
-    }
-  ],
-  "outcome": {
-    "class": "read in part",
-    "key": "recovered",
-    "method": "key recovered from ciphertext-only",
-    "contribution": [
-      "transcription",
-      "key recovered"
-    ],
-    "fraction_read": 0.847,
-    "fraction_read_method": "measured",
-    "fraction_read_source": "reading_f28r.md: 72 of 85 words secure; 11 probable and 2 unresolved. Including probable words gives 83/85.",
-    "verification": [
-      "independent verification",
-      "historical consistency"
-    ],
-    "provenance": "contributed",
-    "notes": "No pre-registered held-out test: the page has about 400 signs and is the only text in this system in the album, and the key was built on the whole page. The check is a blind independent solve plus 75 words of continuous German, far beyond the unicity distance of a simple substitution. validation.tsv is ready for docs/_validate.py (de-1740s); it was not run here (no numpy on the contributor's machine).",
-    "gaps": [
-      {
-        "item": "fol. 28r, the signer's surname ('Paul M…ll…ieur', 9 signs)",
-        "blocker": "open-codes",
-        "detail": "eight of nine letters are proposed from the transcription; the raw decryption does not recover the surname, and the signer remains unidentified (no search of the album's member register, canvases 160-169, is recorded)"
-      },
-      {
-        "item": "fol. 28r, the year 178?",
-        "blocker": "illegible",
-        "detail": "digits disguised (7 turned, 8 plain); first and last signs alike"
-      },
-      {
-        "item": "fol. 28r, the fifth sign of weni?e",
-        "blocker": "illegible",
-        "detail": "the reading proposes wenige; the sign, a flourished 8 between t and g, remains open in the raw decryption"
-      },
-      {
-        "item": "fol. 28r, the probable words not listed above (the page has 11 probable and 2 unresolved words in all)",
-        "blocker": "not-attempted",
-        "detail": "a sign check of those places against the image has not been done after the arbitration of the two passes"
-      },
-      {
-        "item": "fol. 31r (square-sign name of 5 + 7 signs)",
-        "blocker": "not-attempted",
-        "detail": "a separate entry in the album, not worked; fol. 24r is filed as the sibling kronauer1784b (issue #1738)"
-      },
-      {
-        "item": "fol. 37r, 51r, 78v",
-        "blocker": "not-attempted",
-        "detail": "not yet located among the canvases"
-      }
-    ],
-    "credits": [
-      {
-        "who": "bourdeau",
-        "role": "pointer",
-        "note": "lead: catalogue 2836 from the OeNB deep sweep, 15-16 Nov 2026"
-      },
-      {
-        "who": "dudout",
-        "role": "solution",
-        "date": "2026-11-16",
-        "note": "transcription, key and reading"
-      }
-    ],
-    "key_file": "key.json",
-    "texts": [
-      {
-        "doc": "f28r",
-        "label": "Cod. Ser. n. 4832 fol. 28r, Vienna, Oct. 178?",
-        "transcription": [
-          "transcription_f28r.txt"
-        ],
-        "decryption": [
-          "decryption_f28r.txt"
-        ],
-        "summary": "A Rousseauist sketch, 'Der freye Mensch aus meiner Republick': man in a state of nature, without prince or senate, everything belonging to all, praising God through his conduct; signed 'Paul M…ll…ieur', Vienna, Oct. 178?.",
-        "language": "de",
-        "reading": "reading_f28r.md",
-        "translation": "reading_f28r.md",
-        "reading_review": {
-          "grade": "B",
-          "by": "Codex (independent text review)",
-          "date": "2026-11-29",
-          "note": "Compared the filed line-by-line German decryption, edited reading and English translation. The text forms connected sentences about life in a state of nature. The palace sentence with weni?e needs interpretation, and the surname and final year digit remain open. This review used the filed text."
-        },
-        "read_share": 0.847,
-        "state": "read in part"
-      }
-    ]
+    "source": "No decipherment on the page, elsewhere in the album or in print as far as searched (catalogue 2836 vetting; Nettl 1957 prints only the clear entries)."
+   },
+   "length": {
+    "tokens": 418,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_f28r.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "ONB IIIF manifest 1004802B, canvas index 64 (full served size 1047 px) and 3-7x crops",
+    "image_quality": "fair",
+    "notes": "Two passes: pass A with the solve; pass B blind by a second agent that saw only the image and crops, with no hint on language or content. Codes as in pass B; differences arbitrated on the image (NOTES.md). A second transcription (not certified independent: the first was in the makers' clone) (PR #2593, Williams with the Duet agent and Claude, 16-18 Dec 2026) is transcription_f28r_pass2.txt; the differences are decided on the image in compare_f28r.md."
+   }
   }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Simple substitution of German letters by invented letter forms that look like Georgian Mkhedruli (the Georgian sound values are not used); one sign for b and p; enlarged forms for capitals; ä, ö, ü written ae, oe, ue; no q (bekuem); word division and punctuation kept.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 37,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "unknown",
+  "word_division": "kept",
+  "notes": "37 types counting the capital forms apart (23 lower-case letters, 13 capitals, y). The other cipher entries of the album seen so far (fol. 24r, 31r) use square pigpen-type signs, a different system."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Brice Dudout chose Daniel Bourdeau's lead (catalogue 2836); the images were fetched by curl from the ONB IIIF service; transcription, solve and reading by the agent with no hints on the content.",
+  "tools": [
+   "sips crops",
+   "hand solve by word patterns",
+   "blind second solve by a separate agent"
+  ],
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "sessions": 1,
+  "first_date": "2026-11-16",
+  "last_date": "2026-11-16"
+ },
+ "solution": [
+  {
+   "date": "2026-11-16",
+   "kind": "access",
+   "what": "ONB IIIF manifest 1004802B answered curl (with resets); all 188 canvases saved; fol. 28r = canvas index 64.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-16",
+   "kind": "transcription",
+   "what": "Glyph inventory and transcription of the heading, eight lines of text, place/date and signature from 3-7x crops (pass A).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-16",
+   "kind": "solver",
+   "technique": [
+    "repeat/pattern analysis",
+    "contextual inference",
+    "manual reconstruction"
+   ],
+   "what": "Hand solve by word patterns: 'Kinder sind Kinder', '-er' endings, 'ist', 'sich', 'macht'; the key then read the whole page as German.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-16",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Blind second pass: a separate agent given only the image and crops (no language or content hint) built its own glyph inventory and reached the same key and the same text (differences: seinen/einen, gehöret/gehört, first word of the signature unread).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-16",
+   "kind": "reading",
+   "what": "Read as continuous German prose (reading_f28r.md): 83 of 85 words read by sense; the surname and the year's last digit unresolved.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-11-16",
+   "kind": "literature search",
+   "what": "Catalogue 2836 vetting (DECODE, Tomokiyo, Lasry, Nettl 1957, Mozart documents), repository and our own folders searched for Kronauer, 4832, Stammbuch: no earlier reading. The album's member register (fol. 73v-77v) read in part: its numbers are not folios, so the signer was not identified.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "transcription",
+   "what": "Second transcription (not certified independent) of fol. 28r from the OeNB image (canvas index 64), labels S01-S23, rewritten in this folder's codes as transcription_f28r_pass2.txt (PR #2593).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Blind sheet KR: 37 questions on crops of fol. 28r with no expected reading shown; answer key hashed and stored before the sheet; reader 1 (W. L. L. Williams V) got the check item right and 31 of 35 scored items as expected (williams_blindcheck_20261217/).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "The two readings compared word by word (compare_f28r.md); six differences decided on the OeNB image at 4x and the blind sheet: wenige, bekuem (first reading right), beherscht (one r), seinen, Malwieur, the date 5?85.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "control_f28r.py: 84 of 84 words with key.json; 5000 random keys, mean 0.01, maximum 3.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "reading",
+   "what": "reading_f28r.md updated: 84 of 85 words secure; one hole, the 2nd digit of the year.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 408 tokens, 36 types, de-1740s order 4: reading -2.05 per letter; random keys -6.709 (z 6.3); key annealed onto shuffled ciphertext best -3.342 (mean -3.426, z 21.4); annealer on the real text -2.088. Verdict: pass.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-18",
+   "model": "de-1740s",
+   "file": "validation.tsv",
+   "tokens": 408,
+   "types": 36,
+   "tokens_per_type": 11.33,
+   "score": -2.05,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.709,
+     "sd": 0.735,
+     "max": -4.769,
+     "z": 6.3,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.426,
+     "sd": 0.064,
+     "max": -3.342,
+     "z": 21.4,
+     "p": 0.1429
+    }
+   },
+   "power": -2.088,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -1.986; polyphony 0.015; 10 unread tokens left out; annealer on the real text from random keys reached -2.088"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "key extended or corrected"
+  ],
+  "fraction_read": 0.988,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading_f28r.md: 85 words, 84 secure, one item with a hole (the year 5?85); first reading 72/85, the rest settled by the second transcription (compare_f28r.md).",
+  "verification": [
+   "independent verification",
+   "historical consistency",
+   "statistical test"
+  ],
+  "provenance": "contributed",
+  "notes": "No pre-registered held-out test: the page has about 400 signs and is the only text in this system in the album, and the key was built on the whole page. The check is a blind independent solve plus 75 words of continuous German, far beyond the unicity distance of a simple substitution.",
+  "gaps": [
+   {
+    "item": "fol. 28r, the 2nd digit of the year 5?85",
+    "blocker": "illegible",
+    "detail": "a J-like or sideways-V sign that does not match a digit with certainty at 1047 px (blind sheet KR items 35-36); 5785 = 1785 if it is a 7"
+   },
+   {
+    "item": "fol. 28r, the signer Paul Malwieur",
+    "blocker": "open-codes",
+    "detail": "the name is read (8 signs) but not identified"
+   },
+   {
+    "item": "fol. 31r (25 Sep 1784), a name of 5 + 7 square signs",
+    "blocker": "too-short",
+    "detail": "a pigpen-family key different from the title page's (that key gives 'mrahr craccig')"
+   },
+   {
+    "item": "fol. 78v, a 5-sign pigpen signature",
+    "blocker": "too-short",
+    "detail": "the title-page key gives 'aqdhh'"
+   }
+  ],
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "lead: catalogue 2836 from the OeNB deep sweep, 15-16 Nov 2026"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "date": "2026-11-16",
+    "note": "transcription, key and reading"
+   },
+   {
+    "who": "williamsv",
+    "role": "transcription",
+    "date": "2026-12-18",
+    "note": "William L. L. Williams V: second transcription, blind sheet KR (reader 1) and the settled places (PR #2593), with the Duet agent (Anthropic Claude) and Claude (Anthropic Claude Opus 5.5)"
+   }
+  ],
+  "key_file": "key.json",
+  "texts": [
+   {
+    "doc": "f28r",
+    "label": "Cod. Ser. n. 4832 fol. 28r, Vienna, Oct. 5?85",
+    "transcription": [
+     "transcription_f28r.txt",
+     "transcription_f28r_pass2.txt"
+    ],
+    "decryption": [
+     "decryption_f28r.txt",
+     "decryption_f28r_pass2.txt"
+    ],
+    "summary": "A Rousseauist sketch, 'Der freye Mensch aus meiner Republick': man in a state of nature, without prince or senate, everything belonging to all, praising God through his conduct; signed 'Paul Malwieur', Vienna, Oct. 5?85 (a Masonic year).",
+    "language": "de",
+    "reading": "reading_f28r.md",
+    "translation": "reading_f28r.md",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2593 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-18",
+     "note": "Read reading_f28r.md against decryption_f28r_pass2.txt and its English: connected German sentences from heading to signature, one hole (2nd digit of the year 5?85). Sample checked on OeNB canvas 64 (word groups of heading and line 1, the 4-sign date, the 8-sign surname). b/p and u/v are the declared one-sign values."
+    },
+    "read_share": 0.988,
+    "state": "read"
+   }
+  ]
+ }
 }
