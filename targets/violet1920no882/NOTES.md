@@ -2,7 +2,7 @@
 
 **Status: in progress**
 
-The tentative 25-column fit gives connected instructions for the cipher department. The counted edition has 23 exact occurrences, 42 restored words and three conjectural words across 68 proposed lexical spans. Counting each of the three additional unresolved stretches as at least one hole gives 23 of an estimated 71, with 48 holes. This is a count on a fitted reconstruction with editorial word divisions. Three protocol words and four possible delimiters are accounted for in the ledger separately. [Article](WRITEUP.md) · [Reading count](reading-count.txt) · [Alignment](alignment.tsv)
+The tentative 25-column fit gives connected instructions for the cipher department. The counted edition has 23 exact occurrences, 42 restored words and three conjectural words across 68 proposed lexical spans. Counting each of the three additional unresolved stretches as at least one hole gives 23 of an estimated 71, with 48 holes. This is a count on a fitted reconstruction with editorial word divisions. Three protocol words and four possible delimiters are accounted for in the ledger separately. [Reading count](reading-count.txt) · [Alignment](alignment.tsv)
 
 ## Source and text
 
