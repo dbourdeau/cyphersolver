@@ -1,0 +1,166 @@
+{
+ "schema_version": 1,
+ "target": "ridolfi1508",
+ "title": "Giovanni Ridolfi to Piero Soderini, Blois, 20 January 1508 (BNCF Ginori Conti 29.111, cc. 3r-4r; lead 11291)",
+ "documents": [
+  {
+   "id": "gc29111_3r-4r_1508-01-20",
+   "shelfmark": "Florence, BNCF, Ginori Conti 29.111, cc. 3r-4r (Manus 610820; inv. 3422805)",
+   "date": "1508-01-20",
+   "year": 1508,
+   "country": "Italy",
+   "route": "Giovanni Ridolfi, Florentine orator at the court of Louis XII -> Piero Soderini, gonfaloniere",
+   "places": {
+    "from": "Blois",
+    "to": "Florence"
+   },
+   "language": "Italian",
+   "pages": 3,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment or edition found (Desjardins II: no Ridolfi dispatch of Nov 1507-Jan 1508). The sister letter cc. 1r-2r (25 Nov 1507) carries a contemporary interlinear decipherment."
+   },
+   "length": {
+    "tokens": 385,
+    "distinct": 63,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription/C_3r_l1-9.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "image_quality": "poor",
+    "notes": "Single pass, 3r lines 1-9 only, from BNCF Teca images of 821-865 px; one review plate answered by Brice Dudout. Length counted on 3r lines 1-9 only; the whole letter is about 2,300 signs."
+   },
+   "read": "not read"
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Florentine chancery cipher for the orators in France and Rome (key BNCF Carte Machiavelli VI/82 c. 2r), here attested in Nov 1507-Jan 1508.",
+  "symbol_kind": "symbols",
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "sibling_key": "machiavelli1510v134 (key/KEY.tsv)",
+  "distinct_symbols": 63
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Contemporary interlinear decipherment of the sister letter cc. 1r-2r (same file); period key VI/82 (BNCF Carte Machiavelli). None for cc. 3r-4r.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "key from archive",
+   "known plaintext"
+  ],
+  "attack": "key from archive",
+  "tools": [
+   "BNCF Teca",
+   "label decoder (key/decode.py)",
+   "protocol/measure.py"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-19",
+  "last_date": "2026-12-19",
+  "human_role": "Brice Dudout set the rules (pre-registration, frozen key, one held-out test) and answered one review plate of doubtful signs; AI agents transcribed, decoded, measured and wrote up.",
+  "models": [
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-19",
+   "kind": "key from source",
+   "what": "Glosses of cc. 1r-1v decode with the VI/82 key; two additions (X = le, loop = tt).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "control",
+   "what": "One pre-registered held-out test on glossed lines of 1v and 2r: 0.546 vs best of 200 controls 0.314; bar 0.85 not met.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "reading",
+   "what": "3r lines 1-9 transcribed once and decoded: 6 sure and 7 probable words of about 95.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-19",
+   "verdict": "weak",
+   "notes": "protocol/MESURE_H.txt: 0.546 vs best control 0.314, below the 0.85 threshold; freeze not published before the test."
+  },
+  "class": "not read",
+  "key": "partial",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The period key BNCF Carte Machiavelli VI/82 c. 2r (targets/machiavelli1510v134) was found to fit by decoding the contemporary interlinear decipherment of the sister letter cc. 1r-2r. The target text cc. 3r-4r does not read: 6 sure words of about 95 in 3r lines 1-9.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "fraction_read_method": "estimated",
+  "fraction_read_source": "reading/3r_l1-9_reading_in_part.md: 6 sure words of about 95 in 3r lines 1-9; the rest of cc. 3r-4r not transcribed.",
+  "fraction_read": 0.06,
+  "key_file": "key/KEY_1508.tsv",
+  "gaps": [
+   {
+    "item": "3r lines 10-22, 3v, 4r not transcribed",
+    "blocker": "illegible"
+   },
+   {
+    "item": "value of 9 with raised circle",
+    "blocker": "open-codes"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "gc29111_3r-4r_1508-01-20",
+    "transcription": "transcription/C_3r_l1-9.txt",
+    "language": "it",
+    "decryption": "reading/3r_l1-9_decoded_raw.txt",
+    "reading": "reading/3r_l1-9_reading_in_part.md",
+    "state": "decoded, not read",
+    "read_share": 0.06,
+    "summary": "Only 'vostra Excellentia', 'et' and a few function words are secure."
+   }
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "Brice Dudout, Europe chiffrée: key identification, pre-registered test, fragmentary decode (AI agents)",
+    "date": "2026-12-19"
+   }
+  ],
+  "provenance": "contributed",
+  "verification": [
+   "contemporary decipherment",
+   "matched control"
+  ]
+ }
+}
