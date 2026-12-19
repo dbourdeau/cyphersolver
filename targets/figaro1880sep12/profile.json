@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "target": "figaro1880sep12",
+  "title": "Le Figaro L. C. 15 cipher notice of 1880-09-12 (Catalogue 5570)",
+  "documents": [
+    {
+      "id": "5570",
+      "shelfmark": "Le Figaro, Paris, 1880-09-12, classified personal notices, L. C. 15; Müller crop 18800912-LC15.jpg",
+      "year": 1880,
+      "date": "1880-09-12",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 29,
+        "distinct": 13,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1880/18800912-LC15.jpg",
+        "image_quality": "good",
+        "notes": "Visually verified character-by-character against Didier Müller's facsimile crop 18800912-LC15.jpg (29 cipher signs)."
+      },
+      "read": "read in part"
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "1879-1880 Le Figaro L. C. 15 alphanumeric substitution table (21 signs, with homophones 0/o = s and 5/y = m) applied to heavily abbreviated French Petite Correspondance messages.",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 13,
+    "key_order": "random",
+    "word_division": "none",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "found": "before attempt",
+      "used": true,
+      "where": "https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/CATALOGUE.md (Reinhard (aureleindicia/figaro-cryptogrammes, CATALOGUE.md line 323, 'Lectures partielles') gave the unsegmented literal string 'ecrimparprammendtadmmbreclet' (dropping 's'=b in '5sys'=mbmb) without segmentation or word expansions.)"
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "published key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) launched Batch-3 parallel cryptanalysis; AI agent audited aureleindicia/figaro-cryptogrammes and targets/figaro1879lc15, verified the Gallica facsimile crop, checked the mechanical fit and French segmentation, and ran a 5,000-trial French lexicon permutation control.",
+    "models": [
+      "Gemini"
+    ],
+    "tools": [
+      "docs/_replay.py",
+      "docs/_check_reading.py",
+      "targets/figaro1880sep12/control.py"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-19",
+    "last_date": "2026-12-19"
+  },
+  "solution": [
+    {
+      "date": "2026-12-19",
+      "kind": "transcription",
+      "what": "Verified printed notice L. C. 15 (1880-09-12) on facsimile crop 18800912-LC15.jpg (29 signs).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "hypothesis",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Applied the extended 1879-1880 L. C. 15 table and audited every abbreviated French word span against 18800912-LC15.jpg.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "5,000-trial key-permutation control against official French lexicon fr.json.gz across the 8-notice 1880 L. C. 15 corpus yields z = 5.1 (0/5,000 exceedances).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "first_break": false,
+    "method": "read with known key",
+    "method_basis": "Reinhard (aureleindicia/figaro-cryptogrammes, CATALOGUE.md line 323, 'Lectures partielles') gave the unsegmented literal string 'ecrimparprammendtadmmbreclet' (dropping 's'=b in '5sys'=mbmb) without segmentation or word expansions.",
+    "key_file": "key.tsv",
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-19",
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini)."
+      },
+      {
+        "who": "aureleindicia",
+        "role": "key or decipherment used",
+        "note": "Reinhard (aureleindicia/figaro-cryptogrammes) 1879-1880 L. C. 15 table and notice catalogue",
+        "date": "2026-12-14",
+        "source": "https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/CATALOGUE.md"
+      },
+      {
+        "who": "didier-muller",
+        "role": "transcription",
+        "note": "Gallica newspaper crop 18800912-LC15.jpg in Didier Müller's Le Figaro cipher index",
+        "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1880/18800912-LC15.jpg"
+      },
+      {
+        "who": "minimumnz",
+        "role": "pointer",
+        "note": "Reported Reinhard's L. C. 15 catalogue entries in issue #2304",
+        "date": "2026-12-14",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2304"
+      }
+    ],
+    "contribution": [
+      "transcription",
+      "key extended or corrected"
+    ],
+    "fraction_read": 0.0,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "0 unabbreviated words stand exact; 8 standard Petite Correspondance abbreviated spans (e.g. let[tre], reç[u], t'ad[ore], M. B. M. B.) carry bracketed expansions.",
+    "verification": [
+      "key confirms",
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-19",
+      "model": "5,000-trial key-permutation corpus-weighted French character 3-gram log-likelihood control (lang/lexicons/fr.json.gz) over 1880 L. C. 15 series",
+      "file": "decryption.txt",
+      "tokens": 238,
+      "types": 24,
+      "tokens_per_type": 9.917,
+      "score": -2362.36,
+      "nulls": {
+        "random_key": {
+          "n": 5000,
+          "mean": -3178.01,
+          "sd": 159.79,
+          "max": -2593.58,
+          "z": 5.1,
+          "p": 0.0
+        }
+      },
+      "verdict": "pass",
+      "notes": "5,000 random permutations of the 24-sign 1880 L. C. 15 table scored against fr.json.gz yield z = 5.1 (0/5,000 exceedances)."
+    },
+    "provenance": "contributed",
+    "gaps": [
+      {
+        "item": "Telegraphic Petite Correspondance abbreviations and 8-sign middle group '86355mgp' ('prammend')",
+        "blocker": "too-short",
+        "detail": "1880 classified notices omit silent endings to save newspaper character charges; every supplied expansion is bracketed."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "5570",
+        "label": "Catalogue 5570 · 1880-09-12 · Le Figaro L. C. 15",
+        "state": "read in part",
+        "clear_markup": ">",
+        "language": "fr",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "summary": "Visually verified on Didier Müller's crop 18800912-LC15.jpg ('Mh67583686355mgp93p5sys6mh2m9.'). Corrects the printed closing formula '5sys' to 'mbmb' ('M. B. M. B.' = 'mille baisers, mille baisers', matching sibling notices 5571, 5573, and 5578, rather than the 3-letter 'mmb' in Reinhard's raw partial string) and segments the 29-character cryptogram under the 1879-1880 L. C. 15 table while leaving the 8-sign middle adverb/address '86355mgp' ('prammend') conservatively open.",
+        "cipher_words": 8,
+        "holes": 8,
+        "read_share": 0.0,
+        "note": "Mechanical facsimile fit verified on 18800912-LC15.jpg; all abbreviated French expansions marked in brackets."
+      }
+    ]
+  }
+}
