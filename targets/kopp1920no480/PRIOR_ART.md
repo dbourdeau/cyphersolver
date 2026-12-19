@@ -1,0 +1,4 @@
+# Prior Art Check — Catalogue 6863 (`targets/kopp1920no480`)
+
+- **Catalogue & Archival Status**: Visually checked on CAW-WBH `I.301.8.660` (`CAW-WBH I.301.8.660 part 6, PDF pp. 114–115, radiogram no. 480 (Berlin relay no. 99, Toruń station 2647, WBH ff. 814–815)`). Zero prior decipherment, transcription, or PR/issue reading existed for Catalogue `6863` in `SOLVED_CATALOGUE.md`, `RESULTS.md`, open/closed PRs and issues, or *Dokumenty vneshnei politiki SSSR* Vol. III.
+- **SALAMBO Prefix Key Attribution**: The two-digit `SALAMBO` indicator prefix `27` in `27445` matches `targets/salambo501_1920 (SALAMBO indicator 27908, prefix 27, width 30; column order reported in issue #2243 by Craig Vander Galien)`. That external column order is credited directly (`outcome.method = "read with known key"`), while the reading of Catalogue `6863` itself is a first break (`first_break: true`).
