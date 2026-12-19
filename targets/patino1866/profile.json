@@ -136,7 +136,7 @@
     "fraction_read": 0.941176,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "16 of 17 cipher words stand with zero repaired letters (96/97 letter units exact = 99.0%); 1 word (introducio[n]) carries a single marked 1-dot Morse slip (20=s for 10=n).",
+    "fraction_read_source": "16 of 17 cipher words stand with zero repaired letters (96/97 letter units exact = 99.0%); 1 word (introducio[n]) carries a single marked 1-dot Morse slip (20=s for 10=n). Short-text floor applied (17 cipher words; 16/17 = 94.1% exact, 98/99 units = 99.0% exact, single 1-dot Morse slip in introducio[n]).",
     "verification": [
       "key confirms",
       "statistical test",
@@ -179,7 +179,8 @@
         "cipher_words": 17,
         "holes": 1,
         "read_share": 0.941176,
-        "note": "16/17 cipher words exact; 1 single-dot Morse slip in introducio[n] (L08.15: 20 for 10) marked in brackets."
+        "note": "16/17 cipher words exact; 1 single-dot Morse slip in introducio[n] (L08.15: 20 for 10) marked in brackets.",
+        "floor_used": true
       }
     ],
     "credits": [
