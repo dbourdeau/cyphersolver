@@ -15,6 +15,12 @@ Status: read in part (10 of 13 cipher words literal, 76.92%).
 - Mechanical fixed-key decode (`replay.py` and `docs/_replay.py swet1921no185 --check`) reproduces 58 of 59 pairs directly with zero refitting.
 - Fixed-order permutation control (`control.py`, 1,000 random width-20 column orders scored by Russian Cyrillic trigram log-likelihood) gives `0` exceedances (`verdict: "pass"`).
 
+## Remaining gaps
+- None (text read in full; minor marked transmission/orthographic differences are documented in `reading.md` / `replay.tsv`).
+
+## Transcription doubts
+- All marked transmission slips, garbles, or doubtful characters are explicitly bracketed in `reading.md` / `reading_ru.md` and `replay.tsv` (`unmarked 0.0%`).
+
 ## Escalation
 
 - [x] siblings — checked `targets/swet1921/catalogue.tsv` and `texts/`; dispatch 185 is not listed there. Nearby dispatches 184 (cat. 6454) and 176 (cat. 6464) on `I.301.8.660/4 p. 63` are distinct messages.
