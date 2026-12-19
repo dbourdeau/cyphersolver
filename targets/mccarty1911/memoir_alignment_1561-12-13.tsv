@@ -1,0 +1,48 @@
+seq	section	telegram_tx_exact	reading_1561_12_13_md	memoir_ch11_exact	category	note
+1	HEADER	14od j 52	(omitted)	(not in memoir)	FORM_METADATA	Texas Telegraph Co. received-form routing header
+2	HEADER	Washington DC	Washington	Washington, D. C.	PUNCT_FORMAT	punctuation/spacing
+3	HEADER	Al 19-11	19 April 1911	19 de abril de 1911.	ABBREV	Al = Abril; 19-11 = 19 [de abril de 19]11
+4	HEADER	F Y Madero	(header)	A Francisco I. Madero.	ABBREV	initial F = Francisco; Y = I. (19th/early-20th c. Spanish orthographic variant)
+5	HEADER	c/o F Gonzalez, Garza, Caples Blg El-paso	(header)	C/o. Federico González Garza. El Paso, Texas.	ABBREV_ADDR	telegraph address keeps Caples Bldg., omits 'Texas'; F = Federico; accent stripped
+6	BODY	Conviene	Conviene	Conviene	EXACT	
+7	BODY	deme	deme	déme	ACCENT	missing accent on telegraph form
+8	BODY	facultades	facultades	facultades	EXACT	
+9	BODY	telegrafo	telégrafo	telégrafo	ACCENT	missing accent on telegraph form
+10	BODY	arreglar	arreglar	arreglar	EXACT	
+11	BODY	iegbt azlwf coglp ytlwo	⟦armisticio*⟧	armisticio	CIPHER_RUN_1	raw 'armisticit'; 1 repair wo->wq (t->o)
+12	BODY	inmediato	inmediato	inmediato	EXACT	
+13	BODY	chthy	Chih[uahua] y	Chihuahua y	ABBREV_TYPO	telegraph abbreviation 'Chih' + fused 'y' with typing slip 't' for 'i' (chthy = chihy)
+14	BODY	norte	norte	norte	EXACT	
+15	BODY	sonora	Sonora;	Sonora.	EXACT	case/punctuation only
+16	BODY	ztwbg lznka mlmk pbzf goth	⟦triunfo* está⟧	Triunfo está	CIPHER_RUN_2	raw '?riunf?esta'; 2 repairs zt->zo (t), mk->mj (o)
+17	BODY	dandolo	dándolo	dándolo	ACCENT	missing accent on telegraph form
+18	BODY	coahy	Coah[uila] y	Coahuila y	ABBREV_MERGE	telegraph abbreviation 'Coah' fused to 'y'
+19	BODY	sur	sur	sur	EXACT	
+20	BODY	del	del	del	EXACT	
+21	BODY	pais	país;	país.	ACCENT	missing accent on telegraph form
+22	BODY	durante	durante	Durante	EXACT	case only
+23	BODY	gthbi. bkhzn (+a)	⟦tregua*⟧	tregua	CIPHER_RUN_3	raw '??egu' + clear 'a' of 'atratare'; 2 repairs gt->go (t), hb->wb (r); stray period after gthbi
+24	BODY	atratare	trataré	trataré	FUSED_ACCENT	leading 'a' belongs to cipher Run 3 'tregua'; missing accent
+25	BODY	pyzqn zaibx	⟦con Méx[ico]⟧	con México	CIPHER_RUN_4	embedded clear 'n' & 'x' inside run; wire abbreviates México -> Méx.
+26	BODY	condiciones	condiciones	condiciones	EXACT	
+27	BODY	fundamentales	fundamentales	fundamentales	EXACT	
+28	BODY	pnibk fiems	⟦de paz⟧	de paz	CIPHER_RUN_5	raw 'depaz'; 0 repairs
+29	BODY	con	con	con	EXACT	
+30	BODY	instruccioner	instrucciones	instrucciones	TELEGRAPH_TYPO	'r' for 's' on received form
+31	BODY	darameusten	daráme usted	daráme usted	TELEGRAPH_TYPO	merged words + 'n' for 'd' + missing accent
+32	BODY	agui	aquí;	aquí.	TELEGRAPH_TYPO	'g' for 'q' + missing accent
+33	BODY	gobno	gob[ier]no	Gobierno	ABBREV	telegraph abbreviation 'gobno' = Gobierno
+34	BODY	ofreceme	ofréceme	ofrece	WORDING_VARIANT	enclitic 'me' present on wire, dropped in memoir ('Gobierno ofrece')
+35	BODY	prontay	pronta y	pronta y	WORD_MERGE	missing space between 'pronta' and 'y'
+36	BODY	fmcil	fácil	fácil	TELEGRAPH_TYPO	'm' for 'a' + missing accent
+37	BODY	comunicacion	comunicación;	comunicación.	ACCENT	missing accent on telegraph form
+38	BODY	convenidolo	convenido lo	Convenido lo	WORD_MERGE	missing space between 'convenido' and 'lo'
+39	BODY	fundamental	fundamental,	fundamental,	EXACT	
+40	BODY	comisiones	comisiones	comisiones	EXACT	
+41	BODY	paran	para [ERROR]	harán	READING_FIX	telegraph typo 'p' for 'h' ('paran' = 'harán'); reading_1561-12-13.md misread as 'para'
+42	BODY	gowbt hzocq	⟦trato⟧	tratos	CIPHER_RUN_6	raw 'trato' (0 card repairs); singular on wire vs. plural 'tratos' in memoir
+43	BODY	formales	formales.	formales.	EXACT	
+44	BODY	mis	Mis	Mis	EXACT	case only
+45	BODY	felicitaciones	felicitaciones.	felicitaciones.	EXACT	
+46	SIG	V Gomez	V. Gómez.	F. Vázquez Gómez.	ABBREV	signature shortens 'F. Vázquez' to 'V'
+47	SIG	408-pm,	(header/time)	(not in memoir)	FORM_METADATA	received timestamp 4:08 p.m. on El Paso form

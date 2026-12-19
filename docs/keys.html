@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Key Web — which key opened which letter</title>
-<meta name="description" content="Every cipher key behind this site's decipherments: keys of the period, scholars' tables and keys rebuilt here, drawn as a network linking each key to the letters it was used on, and to the letters&hellip;" data-full="Every cipher key behind this site's decipherments: keys of the period, scholars' tables and keys rebuilt here, drawn as a network linking each key to the letters it was used on, and to the letters it was tried on and failed.">
+<meta name="description" content="Explore an interactive network of historical cipher keys and the letters they were used to decipher.">
 <link rel="stylesheet" href="style.css?v=9e902955">
-<link rel="stylesheet" href="pg-keys.css?v=bd88a700">
+<link rel="stylesheet" href="pg-keys.css?v=bda57216">
 <meta name="date" content="2026-09-21">
 <meta name="last-modified" content="2026-11-15">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -19,7 +19,7 @@
 <meta property="og:site_name" content="Cyphersolver">
 <meta property="og:url" content="https://cyphersolver.com/keys.html">
 <meta property="og:title" content="The Key Web — which key opened which letter">
-<meta property="og:description" content="Every cipher key behind this site's decipherments: keys of the period, scholars' tables and keys rebuilt here, drawn as a network linking each key to the letters it was used on, and to the letters&hellip;">
+<meta property="og:description" content="Explore an interactive network of historical cipher keys and the letters they were used to decipher.">
 <meta property="og:image" content="https://cyphersolver.com/hero_poster.png">
 <meta name="twitter:card" content="summary_large_image">
 <!-- social:end -->
@@ -55,79 +55,104 @@
   </div>
 </div>
 
-<section class="hero">
-  <p class="kicker">Explore &middot; the network</p>
-  <h1>The Key Web</h1>
-  <p class="sub">A cipher is rarely broken in isolation. A key rebuilt from one letter's margin is tried on its sibling letters. A contemporary
-  key turns up filed under the next record number. A table published by Lasry or Tomokiyo is turned on a letter they never saw. And
-  many keys are tried and do not fit. This page follows every key behind the site's decipherments: who made it, which letters it was used
-  on, and where it failed.</p>
-  <div class="kw-stats" id="kwstats"></div>
-  <div class="jump"><a href="#web">The web</a><a href="#tried">Tried, did not fit</a><a href="#about">About the data</a></div>
-  <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-09-21">21 September 2026</time> &middot; updated <time datetime="2026-11-15">15 November 2026</time></p>
-</section>
+<main class="kw-page">
+  <header class="kw-intro">
+    <div>
+      <h1>The Key Web</h1>
+      <p>Which key opened which letter?</p>
+    </div>
+    <dl class="kw-stats" id="kwstats" aria-label="Collection at a glance"></dl>
+  </header>
 
-<main>
-<div class="kw-wrap" id="web">
-  <div class="kw-main">
-    <div class="kw-bar" role="search">
-      <input type="search" id="kwq" placeholder="Search a key, a scholar, a letter, an R-number&hellip;" aria-label="Search keys" autocomplete="off">
-      <button type="button" class="kw-chip kw-ftoggle" id="kwftoggle" aria-expanded="false">Filters</button>
-      <div class="kw-chips" id="kwband" aria-label="Who made or found the key"></div>
-      <div class="kw-chips" id="kwedge" aria-label="Kind of link"></div>
-      <div class="kw-chips" id="kwsrc" aria-label="Who holds or published the key"></div>
-      <span class="kw-count" id="kwcount" aria-live="polite"></span>
+  <div class="kw-wrap" id="web">
+    <div class="kw-main">
+      <div class="kw-bar">
+        <div class="kw-toolbar">
+          <div class="kw-search" role="search">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4 4"/></svg>
+            <input type="search" id="kwq" placeholder="Search keys, letters, or shelfmarks" aria-label="Search keys and letters" autocomplete="off">
+          </div>
+          <span class="kw-count" id="kwcount" aria-live="polite"></span>
+          <button type="button" class="kw-chip kw-ftoggle" id="kwftoggle" aria-expanded="false" aria-controls="kwfilters">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14M7 3v4m6 1v4m-5 1v4"/></svg>
+            <span>Filters</span>
+          </button>
+        </div>
+        <div class="kw-filters" id="kwfilters" hidden>
+          <div class="kw-chips" id="kwband" role="group" aria-label="Key provenance"><span class="kw-lab">Key provenance</span></div>
+          <div class="kw-chips" id="kwedge" role="group" aria-label="Kind of link"><span class="kw-lab">Kind of link</span></div>
+          <div class="kw-chips" id="kwsrc" role="group" aria-label="Who holds or published the key"></div>
+        </div>
+      </div>
+
+      <section class="kw" id="kw" aria-label="Cipher key network">
+        <div class="kw-plot" id="kwplot">
+          <div class="kw-plothead">
+            <p class="kw-graph-title"><span aria-hidden="true"></span> Connection map</p>
+            <div class="kw-tools" role="group" aria-label="Map controls">
+              <button type="button" class="kw-chip" id="kwzout" aria-label="Zoom out">&minus;</button>
+              <button type="button" class="kw-chip" id="kwzin" aria-label="Zoom in">+</button>
+              <button type="button" class="kw-chip" id="kwfit" aria-label="Fit the whole web">Fit</button>
+              <button type="button" class="kw-chip" id="kwlabels" aria-pressed="false" aria-label="Show all labels">Labels</button>
+              <button type="button" class="kw-chip" id="kwfull" aria-pressed="false">Expand</button>
+            </div>
+          </div>
+          <p class="kw-message" id="kwmessage" role="status">Loading the network&hellip;</p>
+          <div class="kw-hint" id="kwhint" aria-hidden="true">Use two fingers to move the map, or tap <b>Expand</b>.</div>
+          <p class="kw-maphelp"><span class="kw-mouse">Drag to pan &middot; Select a node to inspect</span><span class="kw-touch">Pinch to zoom &middot; Tap a node to inspect</span></p>
+        </div>
+        <div class="kw-legend">
+          <div><b>Keys</b><span><i class="kd b-period"></i>Period</span><span><i class="kd b-scholar"></i>Scholar</span><span><i class="kd b-here"></i>Rebuilt here</span></div>
+          <div><b>Letters</b><span><i class="ld solved"></i>Deciphered</span><span><i class="ld partial"></i>Partial</span><span><i class="ld found"></i>Not applicable</span><span><i class="ld stuck"></i>Unsolved</span></div>
+          <div><span><i class="hub"></i>Key sources</span></div>
+        </div>
+      </section>
+
+      <section class="kw-strip" aria-label="One key, one letter">
+        <div class="kw-striphead"><h2>One key, one letter</h2><span><span id="kwstripn">&mdash;</span> isolated pairs</span></div>
+        <div class="kw-stripbox" id="kwstripbox"><div class="kw-tip" id="kwtip" role="status" hidden></div></div>
+      </section>
     </div>
 
-    <div class="kw-start" id="kwstart"><span class="kw-lab">Start with</span></div>
-
-    <div class="kw" id="kw">
-      <div class="kw-tools"><button type="button" class="kw-chip" id="kwzout" aria-label="Zoom out">&minus;</button><button type="button" class="kw-chip" id="kwzin" aria-label="Zoom in">+</button><button type="button" class="kw-chip" id="kwfit" aria-label="Fit the whole web">Fit</button><button type="button" class="kw-chip" id="kwlabels" aria-pressed="false">All labels</button><button type="button" class="kw-chip" id="kwfull" aria-pressed="false" aria-label="Show the web on the whole screen">Expand</button></div>
-      <div class="kw-hint" id="kwhint" aria-hidden="true">Two fingers move the web. One finger works after <b>Expand</b>.</div>
-      <div class="kw-legend" aria-hidden="true"><b>Keys</b><span><i class="kd b-period"></i>key of the period</span><span><i class="kd b-scholar"></i>scholar's key</span><span><i class="kd b-here"></i>rebuilt here</span>
-        <b>Letters</b><span><i class="ld solved"></i>deciphered</span><span><i class="ld partial"></i>partial</span><span><i class="ld found"></i>not applicable</span><span><i class="ld stuck"></i>not solved</span>
-        <b>Links</b><span><i class="ll rb"></i>rebuilt from</span><span><i class="ll"></i>used unchanged</span><span><i class="ll ad"></i>adapted or partial</span><span><i class="ll tr"></i>tried, did not fit</span></div>
+    <div class="kw-rail">
+      <section class="kw-discover" aria-label="Start exploring">
+        <h2>Start exploring</h2>
+        <a class="kw-feature" href="#k-zifra-prima-1578" data-key="k-zifra-prima-1578">
+          <img src="ottobon_key.jpg" alt="" width="1100" height="746">
+          <span class="kw-feature-text">
+            <span>Venice &middot; 1578</span>
+            <strong>Zifra Prima</strong>
+            <span class="kw-arrow" aria-hidden="true">&nearr;</span>
+          </span>
+        </a>
+        <div class="kw-start" id="kwstart"></div>
+      </section>
+      <aside class="kw-side" id="kwside" aria-label="Selection details" hidden>
+        <button class="grab" type="button" aria-label="Make the card taller or shorter" aria-pressed="false"></button>
+        <button class="x" type="button" aria-label="Close selection">&times;</button>
+        <div id="kwcard" aria-live="polite"></div>
+      </aside>
     </div>
-    <div class="kw-strip">
-      <p class="kw-striphead"><b>One key, one letter.</b> <span id="kwstripn"></span> keys used on a single letter that no other key touches. Each mark is one pair at its date: the key on the left, the letter on the right.</p>
-      <div class="kw-stripbox" id="kwstripbox"><div class="kw-tip" id="kwtip" role="status" hidden></div></div>
-    </div>
-    <p class="kw-help">Letters sit roughly by date, <span class="kw-dir">left to right</span>. <span class="kw-mouse">Scroll or pinch to zoom, drag to pan or to move a node. Hover a key to trace
-    it; click to pin it and open its card.</span><span class="kw-touch">Tap a key or a letter to open its card and trace its links. Pinch to zoom and
-    move the web with two fingers, or press <em>Expand</em> to give it the whole screen and move it with one.</span> Turn on <em>tried, did not fit</em> to add the keys that were tested and rejected: the web
-    redraws, and any key and letter joined by a failed test move up from the strip.</p>
-
-    <h2 id="tried">Keys tried and ruled out</h2>
-    <p class="lede">Testing a key that does not fit is half of the work. These are the named keys the notes record as tried on a letter
-    and rejected, with the reason.</p>
-    <ul class="tried-list" id="triedlist"></ul>
   </div>
 
-  <aside class="kw-side" id="kwside" aria-live="polite" aria-label="Key card"><button class="grab" type="button" aria-label="Make the card taller or shorter"></button><button class="x" type="button" aria-label="Close the key card">&times;</button>
-    <div id="kwcard"><p class="k">The key web</p><h3>Pick a key</h3>
-    <p class="hint">Click a key to see where it came from, the letters it was used on and those it failed on; click a letter to see
-    which keys were used on it. The biggest keys did the most work: made for one letter, they went on to open the rest of its series.
-    Every key has its own link: copy it from the card.</p></div></aside>
-</div>
-
-<h2 id="about">About the data</h2>
-<p>Every link is taken from an explicit statement in the target's notes: that a named key was used on a letter, unchanged or
-adapted, that a key was rebuilt from that letter's own material, or that a named key was tested on it and did not fit. Links are not
-inferred from resemblance. A key counts as <em>rebuilt here</em> when this project recovered it, from the ciphertext, from glosses
-or from a decipherment; keys recovered by other people (Lasry, Tomokiyo, Somogyi, and outside contributors) are <em>scholars'
-keys</em>; keys of the period are those that survive in the archives or on DECODE. A scholar's key is placed at the date of the cipher,
-not of its publication, which the card gives separately. Several of George Lasry's tables for the French correspondence of the 1520s
-and 1530s appear as one key. Letters taken straight from a contemporary decipherment, with no key rebuilt, are not shown. A key and a letter that connect to
-nothing else sit in the date strip under the web. The file is
-<a href="keys.json"><code translate="no">keys.json</code></a>; the site build checks it.</p>
-
+  <div class="kw-notes">
+    <details id="tried">
+      <summary>Keys ruled out <span id="kwtriedn"></span></summary>
+      <ul class="tried-list" id="triedlist"></ul>
+    </details>
+    <details id="about">
+      <summary>About the data</summary>
+      <p>Each link comes from a write-up that records a key being used, adapted, rebuilt, or ruled out. Keys sit at the date of the cipher. The strip below the map groups isolated key&ndash;letter pairs into date bands.</p>
+      <p><a href="keys.json">View the network data (JSON)</a></p>
+    </details>
+  </div>
 </main>
 <footer><div class="in">
   <span>Daniel Bourdeau, September 2026 &middot; Text released under CC BY 4.0</span>
   <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
 </div></footer>
 <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
-<script src="keyweb.js?v=20261115a" defer></script>
+<script src="keyweb.js?v=d8aa6514" defer></script>
 <script src="site.js?v=9e902955"></script>
 </body>
 </html>
