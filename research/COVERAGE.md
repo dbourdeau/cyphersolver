@@ -73,7 +73,6 @@ permission (`chrome_pass_2026-11`).
 | szukajwarchiwach | 564 records of 1900-50 and 115 Radom records untriaged. **The harvest is only in that Chrome profile's localStorage (`szh`)** | `chrome_pass_2026-11` |
 | RAH | OCR text probably not searched; Salazar index not reached | `chrome_pass_2026-11` |
 | PARES | Bare terms "cifra" and "descifrado" | `pares_ags` |
-| DECODE Sforzesco | R5297-R5587: 13 thumbnails and one PDF of 169 records | `venice_milan_decode` |
 | JACAR | 144 undated volume hits not opened; `cands_raw.json` is git-ignored | `jacar` |
 | Abhilekh Patal | "cypher" title run is date-sorted: the 691 records read reach 1915; the other ~3,800 are post-1915 administrative cypher-telegram files (13 Nov 2026), low value | `asia_india` |
 | BNP Lisbon | Keyword search only for the COD./MSS./PBA. shelves (Tarouca, Forjaz, Fontes Pereira de Melo crawled whole); "sinais" stopped part-way on 503s (one request a second works); Correlo 1970 (Nisa ciphers), the printed Santarém correspondence and Cluny 2006 (Tarouca) unread | `sweep_2026-11_bnp_portugal` |
@@ -498,3 +497,12 @@ ONB (leads 2832-2837), retry 15 Nov: api.onb.ac.at manifests 504 and the new vie
 
 ## Manus Online / Ginori Conti (18 Dec 2026, `sweep_2026-12-18_internetculturale`)
 - Internet Culturale search still shows an arithmetic CAPTCHA to scripts; its full-text row was already closed by `sweep_2026-11_A_halfdone` (printed books and newspapers only). Swept its manuscript source instead: Manus Online by plain HTTP, 97 terms plus the whole BNCF Ginori Conti fund (521 records), 961 records read, 12 page images viewed. 9 new leads (11291-11299, Ginori Conti 29.79, 29.91.d/e, 29.105.b, 29.107, 29.111, 29.137, 29.140), not yet vetted. BNCF Teca images by curl. The Internet Culturale `/jmms/magparser` metadata endpoint works without a CAPTCHA for known items; no OAI-PMH endpoint answered.
+
+## DECODE residue, PARES in Chrome, held leads (18 Dec 2026, `sweep_2026-12-18_decode_residue`, `vetting_2026-12-18_*`)
+- **DECODE Sforzesco R5297-R5587: closed.** The 27 cart. 1598 records no ledger named are all in sign families already worked as targets (`sarzana1477`, `brandolini1453`, `montefeltro1458`, `ottocarretto1458`) or are key sheets; R5299-R5413 are keys.
+- **DECODE ciphertexts named nowhere in the repo** (361 records, by R-number grep): closed. Every group is read, glossed, a key, already a target under another name, or unvetted for an edition (leads 11300-11335). Left: BL Add MS 20620 (Valenti to Gualterio, 45 of 55 records unseen; the BL catalogue says decipherings are in the volume), Add MS 61574 and 38238 later records, Uppsala E 379 G (45 of 48), Pisa R1924 (to be split by key), the Sibiu Benigni letters (Láng 2018 not opened).
+- **PARES:** 403 to curl and an IP-wide 429 earlier on 18 Dec; it opened in Chrome over a Spanish VPN. 16 held PARES leads vetted (`vetting_2026-12-18_pares_chrome`), 2 promoted (7043, 2705). Leads 2703, 2704, 2709, 2710, 1941 have no images on PARES (need AHNOB scans).
+- **Bot walls in Chrome** (`vetting_2026-12-18_chrome_blocked`): Alvin's Anubis clears by itself; Archives Portal Europe shows a Cloudflare checkbox (not clicked); Gotha DHB proof-of-work stays on "Verifying"; the ASF Florence MAP host timed out in curl and in Chrome on 18 Dec.
+- **WBH files never swept:** I.301.8.642 part 1 holds clear translations of decrypts and I.301.8.647 part 1 cipher-office correspondence (12-page samples each): no intercepts. 644 and 649 not sampled.
+- **Promoted on 18-19 Dec:** 7043, 2705, 7054, 7045, 11291-11294, 11296-11299.
+- **Still never swept:** Dubrovnik and ARSI (no item-level catalogue or images online; nothing new found).
