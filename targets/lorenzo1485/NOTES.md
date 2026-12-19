@@ -127,3 +127,50 @@ third of the signs (catalogue vetting, 6 Nov 2026). Images: IIIF
 8. Next: a sign-by-sign comparison of the letter's shapes with the key 184/188 alphabet, not by ASCII code
    (shape crops of each frequent sign next to the key sheet), and a test of 10/11/16 as Papa / Re di Napoli /
    Duca di Calabria in context once a line reads.
+
+## 19 December 2026 — Independent second attempt (fauxnatty): Gabbrielli key 24 matched
+
+**Status.** The cipher system and its external key are identified. The text is still fragmentary at the available resolution; the profile retains the ledger's `not read` class while recording the external-key method. The all-line decode contains unresolved positions and candidate assignments, and no whole-letter word-read percentage or independent human reading grade is claimed.
+
+### Key and direct visual evidence
+
+The 18 Dec session's observation that superscript marks are integral to cipher signs rather than a running value list is confirmed by [Gabbrielli key 24, Yale reel 58 frame 58-28](https://doi.org/10.60600/YU/XKVOWE/LGEOEA), headed Piero Capponi, 1486. A direct image comparison on the clearest portions of both sides matches the crossed p (C), the tall hook with a tucked oval (H), and narrow z (E); the corresponding pre-key labels `p hookoval dash2` occur 16 times. A marked z (PE), n (R), and those same three signs give PERCHE in four clean pre-key occurrences. The marked g shapes supply TO, SI, QUE and other syllables; the triangle is G, marked eights give NO, RE, TA and DI, and the 16 pair is O. The earlier lead from key LXXII 184 where 16 names the Duke of Calabria relates to that different key; key 24 instead explicitly assigns 16 to O.
+
+Frame [58-25, key 21](https://doi.org/10.60600/YU/XKVOWE/1MW2IX), the alphabet used in `capponi1486`, does have a downward triangle (E), alongside ordinary digit/letter shapes. The key 21 frame shows the alphabet and nulls; the separate gloss-derived working key supplies the nomenclator values pace, papa and Virginio. Frame [58-26, key 22](https://doi.org/10.60600/YU/XKVOWE/T4OTYY) includes marked forms and a small nomenclator as well. Frame 58-28 has the matching syllable table and the G triangle. The immediately following [58-29](https://doi.org/10.60600/YU/XKVOWE/XWOACJ) begins key 25 dated 1492, so no continuation of key 24 appears on that frame.
+
+[`attempt_fauxnatty/key_gabbrielli24.tsv`](attempt_fauxnatty/key_gabbrielli24.tsv) records 120 physically attested entries (31 alphabet entries including shared U/V forms, 13 doubles or digraphs, 68 syllables and eight nomenclator entries). No null list appears on this sheet. Blank Q, fi, ru, vu and ze cells and an obliterated doubles-section item supply no attested value. The sheet includes visually similar forms, especially 9 for I/FA, u with a ring for BE/FU, the ruled bars for Z/ZA and the duplicate U/V columns. The TSV records these as shape ambiguities rather than arbitrarily equating them. The 1486 annotation belongs to the key and the 18 Dec session supplied the `c. 1485` estimate for the letter; ASFi's printed inventory III p. 184 lists doc. 216 as anonymous and undated.
+
+### Frozen and key-guided replay
+
+The independent 52-line pre-key transcription and the subsequently tightened V11–V26 stream are preserved verbatim in [`attempt_fauxnatty/frozen_transcription.txt`](attempt_fauxnatty/frozen_transcription.txt) and [`attempt_fauxnatty/frozen_v11_v26.txt`](attempt_fauxnatty/frozen_v11_v26.txt). The former has 2,035 tokens, 549 with a literal `?`, 76 unsegmented gaps, 241 exact distinct forms including flagged variants, and 92 distinct forms among unflagged tokens. The latter has 812 tokens, 80 flagged, 23 gaps, 134 exact distinct forms including flagged variants and 84 distinct among unflagged tokens. These counts exclude clear Italian and gap markers from cipher tokens. The human-assisted tightening audit records the individual verdicts; unreviewed positions remain AI-assisted. The 18 Dec session's 40.2% inter-reader alignment on its separate transcription is consistent with the resolution problem seen here.
+
+`frozen_shape_map.tsv` was written after the first discovery and before the subsequent 52-line key-guided re-reading. It is a deterministic application to unchanged earlier ciphertext streams, with no plaintext-derived key entries. It is not auditably blind to the discovery. The strict single-token replay maps 989 of 2,035 full-page positions and 522 of 812 tightened positions. The additional span mode maps 1,058 and 558 respectively by recognizing explicitly listed multi-character glyphs such as 16, retaining the original token positions. These are mapped positions, not words read. [`frozen_blind_decode.txt`](attempt_fauxnatty/frozen_blind_decode.txt) records both modes with token-to-value alignments; the raw tightened replay includes FACTO SI PIGLI without any change to the input. The original SHA-256 values are in `frozen_checksums.sha256`.
+
+The second pass inspected all 52 line crops (both halves). [`guided_overrides.tsv`](attempt_fauxnatty/guided_overrides.tsv) records 65 directly inspected source spans on 38 lines, with exact frozen positions and sheet sign IDs. `guided_additions.tsv` records candidate shape equivalences for the remaining positions. [`key_guided_transcription.txt`](attempt_fauxnatty/key_guided_transcription.txt) covers every line, with 356 directly reviewed sign IDs, 1,260 tentative sign IDs, 295 unassigned positions, 76 original unsegmented gaps and nine retained cleartext spans. These are positions in the revised transcription after grouping, not a percent of words read. The candidate replay is in [`key_guided_decipherment.txt`](attempt_fauxnatty/key_guided_decipherment.txt), with all uncertain values marked `[VALUE?]`. The more conservative [`key_guided_direct_only.txt`](attempt_fauxnatty/key_guided_direct_only.txt) suppresses every tentative value. [`guided_audit.tsv`](attempt_fauxnatty/guided_audit.tsv) aligns every output span with its literal frozen source.
+
+Examples from directly inspected spans (capitalized unspaced values are from the key; ellipses separate gaps):
+
+| Line | Decoded excerpt | Reading gloss |
+|---|---|---|
+| R06 | EQUESTOFACTO | e questo facto / and this done |
+| R07 | CHEPAPADICE | che Papa dice / that the Pope says |
+| R12, R22 | SIGNORE | signore / lord |
+| V11 | OGNIALTROCHEVORE[?]ONOI[?]CHEAQUESTO | ogni altro che vore…ono i… che a questo / every other who would… |
+| V12 | FACTOSIPIGLI … DIBAGNUOLO … FACTIDICIER | facto si pigli… / this done, take…; di Bagnuolo / of Bagnuolo |
+| V15 | REAFACTINOSTRIET … NONPIGLINO | re a facti nostri et… non piglino / king, to our affairs, and… they do not take |
+| V16 | PERCHEALTRINONIN | perché altri non in… / because others do not in… |
+| V19 | NEHANNO … QUESTOANNO | ne hanno… questo anno / they have of it… this year |
+| V20 | CONCHEHONORE | con che honore / with what honour |
+| V21 | CHESIFACCINONSIFACEN | che si facci non si facen… / that it be done, they do not do… |
+| V22 | FAREAVOI | fare a voi / do for you |
+| V25 | CHECISONO … CHENON … CESTATO | che ci sono… che non… c'è stato / that there are… that not… there has been |
+
+These are fragments, with provisional segmentation. They establish the key by direct visual transfer and several intelligible passages over both sides; a complete translation awaits a continuous reading. The prior 18 Dec shorter controls and the 40.2% agreement concern the pre-key transcription and do not contradict the external-key match. No new key value has been assigned by plaintext inference.
+
+Reproduce from the namespaced folder with `python3 guided_replay.py --check` and `python3 verify_replay.py`. The first checks deterministic output and the original frozen replay. The second uses a separate implementation to apply the key to each revised sign, compare both output files, check complete source-span coverage, recount, and verify the freeze hashes. These are automated and same-session self-checks, not an independent paleographic review.
+
+### Attribution, archive and access
+
+Piero di Gino Capponi's May–June 1486 correspondence is a strong provisional attribution because the key is headed in his name and the earlier human handwriting comparison favours his correspondence. The date and autograph remain open. The campaign's Montorio is Montorio di Sorano, Grosseto, Tuscany. The 24–25 May artillery requests and Milanese cost-sharing (ASFi MAP XLV 246r–247r, XXXIX 516r) and the 27 May Trivulzio report give relevant context; they do not reproduce the letter. ASFi Dieci di Balìa, Responsive 36, ff. 330r, 352r, 362r remains a lead requiring original inspection. Earlier ASFi shelfmark checks identify the undated pseudonym list as MAP LXXXII doc. 142 c. 443 (rather than doc. 72), and the Capponi–Vettori cipher table as MAP LXXXVIII doc. 414 c. 551 (rather than LXXXVII).
+
+ASFi's [MAP project page](https://archiviodistatofirenze.cultura.gov.it/map/progetto/) states that document images may not be downloaded or printed. Local working copies were viewed during earlier analysis before that restriction was noted; this second pass used only the already existing local doc. 216 crops. No new ASFi MAP document images were downloaded and no image files are included in this contribution. The four Yale frame files were used under the dataset's CC0 licence and remain outside the repository. The narrow outstanding bottleneck is human reading of the faint and overlapping signs, especially the recto crease; the key sheet cannot restore pixels missing from the source scan.

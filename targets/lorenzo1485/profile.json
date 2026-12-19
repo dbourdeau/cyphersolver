@@ -37,19 +37,28 @@
  "system": {
   "types": [
    "homophonic",
-   "nomenclator"
+   "nomenclator",
+   "syllabic"
   ],
-  "summary": "Sign cipher of digits (8, 1, 5, 7, 4, 0, 3, 9 most frequent) and cursive letter-like signs (n, m, o, b, z, y, u, a big-loop sign, a dotted circle) between clear Italian passages; small superscript letters (o, m, w, s, n, so) over some signs, not consistent per sign. About 70 distinct base shapes as transcribed (inflated by transcription noise). Homophony likely, not shown.",
+  "summary": "Sign cipher of digits (8, 1, 5, 7, 4, 0, 3, 9 most frequent) and cursive letter-like signs (n, m, o, b, z, y, u, a big-loop sign, a dotted circle) between clear Italian passages; small superscript letters (o, m, w, s, n, so) over some signs, not consistent per sign. About 70 distinct base shapes as transcribed (inflated by transcription noise). Homophony likely, not shown. The 19 Dec visual comparison identifies Gabbrielli key 24, a 1486 homophonic alphabet combined with explicitly marked syllables, doubles and a small nomenclator. The earlier roughly 70 base-shape estimate remains transcription-dependent.",
   "symbol_kind": "digits and symbols",
   "distinct_symbols": 72,
   "diacritics": {
-   "used": "unknown"
+   "used": true,
+   "note": "Letter-like upper marks select syllables and doubles in Gabbrielli key 24 (e.g. marked g and 8 families)."
   },
   "homophones": {
-   "used": "unknown"
+   "used": true
   },
   "nomenclator": {
-   "present": "unknown"
+   "present": true,
+   "kinds": [
+    "syllables",
+    "word parts",
+    "common words",
+    "titles",
+    "names"
+   ]
   },
   "nulls": {
    "present": "unknown"
@@ -69,13 +78,14 @@
    "key from archive",
    "cleartext context"
   ],
-  "attack": "ciphertext-only",
-  "human_role": "None on the cipher; a coordinator agent assigned the target and the transcription route.",
+  "attack": "key from archive",
+  "human_role": "None on the cipher; a coordinator agent assigned the target and the transcription route. In the 19 Dec contribution, selected uncertain pre-key signs were reviewed by the human with model assistance; the external key was compared and transcribed by Codex.",
   "first_date": "2026-12-18",
-  "last_date": "2026-12-18",
+  "last_date": "2026-12-19",
   "models": [
    "Claude Opus (solving)",
-   "Claude Sonnet (transcription subagent)"
+   "Claude Sonnet (transcription subagent)",
+   "OpenAI Codex (visual key comparison, transcription and replay)"
   ]
  },
  "solution": [
@@ -222,13 +232,63 @@
    ],
    "what": "Shape-by-shape comparison of line v15 with the key LXXII 184/188 alphabet (img/cmp_v15_k184.jpg): the letter's commonest groups (double-bowl uu sign, hanging triangle, 'n o b') have no counterpart; the shared shapes give 'iirussi?ecc r' (184) and 'fe?uppdfaccb' (179). The 10/11/16 name-code test could not be run in context. Stopped: blocked on legibility at 1272 px.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "sibling key",
+   "technique": [
+    "other"
+   ],
+   "what": "Compared the existing doc. 216 crops directly with Gabbrielli keys 21, 22 and 24. Key 24 contains the distinctive marked syllables and reads coherent fragments on both sides. Applied it to the unchanged independent transcription before key-guided review, then inspected all 52 line crops; preserved candidate and direct-only replays, with no new values inferred from plaintext.",
+   "result": "partial"
   }
  ],
  "outcome": {
   "class": "not read",
-  "key": "none",
-  "method": "not solved",
-  "verification": [],
-  "method_basis": "No key recovered and no external key matched; two blind readers agree on 40% of signs at the only online resolution (1272 px), too few for a ciphertext-only solve. Lead: enriched digit pairs 10, 11, 12, 13, 16 match key LXXII 184's name codes (Papa, Re di Napoli, Viniziani, Fiorentini, Duca di Calabria)."
+  "key": "partial",
+  "method": "read after matching with key from external sources",
+  "verification": [
+   "key confirms"
+  ],
+  "method_basis": "Gabbrielli key 24 (Yale Ilardi reel 58, frame 58-28, 1486) visually matches the sign families and gives readable fragments across both sides, including FACTO SI PIGLI, DI BAGNUOLO, PERCHE ALTRI NON IN and QUESTO ANNO. Frozen pre-key tokens yield Italian without token edits. The all-line replay contains substantial unresolved or tentative positions, so no continuous reading or full word-read share is claimed.",
+  "key_file": "attempt_fauxnatty/key_gabbrielli24.tsv",
+  "key_evidence": "Gabbrielli key 24, Piero Capponi 1486; https://doi.org/10.60600/YU/XKVOWE/LGEOEA. The external key and the full unchanged pre-key transcription are recorded in attempt_fauxnatty/.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "texts": [
+   {
+    "doc": "map72_216",
+    "label": "Recto and verso, provisional key-guided replay",
+    "transcription": "attempt_fauxnatty/key_guided_transcription.txt",
+    "decryption": "attempt_fauxnatty/key_guided_decipherment.txt",
+    "language": "it",
+    "state": "decoded, not read",
+    "note": "Candidate values are bracketed; direct-only replay and exact frozen-source span audit are alongside this file. No continuous prose reading or translation is claimed."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "52-line candidate replay, especially recto crease and ambiguous upper marks",
+    "blocker": "illegible",
+    "detail": "356 directly reviewed sign IDs, 1,260 candidate IDs, 295 unassigned positions, 76 original unsegmented gaps. Human paleography or physical access is still needed."
+   }
+  ],
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Piero Capponi 1486 cipher as copied in Gabbrielli key 24; Yale Dataverse frame 58-28.",
+    "source": "https://doi.org/10.60600/YU/XKVOWE/LGEOEA"
+   },
+   {
+    "who": "fauxnatty",
+    "role": "transcription",
+    "note": "Independent AI-assisted pre-key transcription and selected human crop review, key 24 comparison, all-line candidate and audit.",
+    "date": "2026-12-19",
+    "published": false
+   }
+  ]
  }
 }
