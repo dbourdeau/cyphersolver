@@ -1,0 +1,81 @@
+# Reader C. Read from my own crops of page.png (crops/), plain LANCZOS resizing, no key, no decoding.
+# First groups checked on leftedge_2x.png and last groups on rightedge_2x.png: all twelve agree with the
+#   readings below. The supplied 2x files are plain 2x enlargements of page.png (pixel difference from my
+#   own 2x resize is at most 2 grey levels), so they hold no extra detail. Each row was read twice from
+#   segments with different edges, and its group count checked on a whole-row view (30, 30, 24, 27, 26, 27).
+# ROW NUMBERING: 27 main-hand lines with numbers. On my count the top line of the page,
+#   35.127.94.102... {und hat sich von der} 142.23..., is R01 (the brief's format example shows
+#   that text under the label R02). Nothing with numbers stands above it. See FIRST GROUPS.
+# DIGIT FORMS
+# 1: short upright stroke, very often dotted like i/j. 7: flat top bar with a small serif hanging
+#    at its left end, slanting stem, sometimes a cross-stroke; never dotted.
+# 2: three forms - round 2; angular, like a Greek epsilon or z (102 in R16, 29); and a v/u-like 2
+#    ligatured to the next digit (21, 23, 27, 22 at line ends).
+# 3: open to the left with an angular top. 5: small stem with a flag to the upper right.
+# 4: crossbar runs out to the right, stem drops below the line with a tail.
+# 9: closed bowl with a long tail sweeping down-left.
+# 0: small and round; after a 2 it is sigma-shaped with a flick at top right (209 in R04/R06, 203 in R03).
+# 6: tall ascender curling right, bowl on the baseline. 8: two closed loops, as tall as the 1;
+#    the upper loop is sometimes filled with ink.
+# Not digits: comma-like squiggles hanging below the line (after 24 in R02, after 82 in R06,
+#    after 53 and under 27 in R11), strokes and loops of the pale interlinear hand, and in R06
+#    a long overline above 121...132 closed by a bracket after 132.
+
+R02 | 28.16.24.87.106.16.22.60.159.33.16.91.34.39.107.23.33.132.123.28.179.76.121.35.20.145/125.77.27.21.124.
+R03 | 33.71.28.34.65.102.32.87.81.22.122.28.215.195.77.27.128.18.77.93.203.18.28.178.102.38.17.87.24.101.
+R06 | 33.23.28.33/83.82/86.35.165.87.139.32.19.82.28.215.209.15.121.28.17.34.92.34.132. {Alß wan} 178.
+R11 | 53.145.87.76/96.16.22.132.27.15.123.18.82.91.67.28. {weil er} 157.284.33.16.91.34.39.107.23.33.132.32.
+R16 | 102.67.28.140.32.77.206.132.142/147.29.301/381.152.142.93.132.28.14.28.231.18.28.156.211.23.22.27.
+R22 | 26.93.18.32.87.91.25.132.28.139.32.157.159.261.165.121/124.32.21.124.33.127.58.19.122.35.28.48/43.
+
+FIRST GROUPS
+R01 35
+R02 28
+R03 33
+R04 21
+R05 16
+R06 33
+R07 14
+R08 139
+R09 128
+R10 166   (line opens with words: ambassadeur, wie ich gestern bey Ihm gewesen,)
+R11 53
+R12 76
+R13 156   (line opens with words: welche mehr alß Andere zu wissen ..., Alß wan)
+R14 132
+R15 14    (written small, squeezed in at the margin)
+R16 102
+R17 77
+R18 156   (line opens with words: gewiß, daß Ihm)
+R19 127
+R20 158
+R21 156
+R22 26
+R23 215
+R24 196/96  (a dark upright stroke with a dot at its foot stands before 96; 1 or a stray stroke)
+R25 24
+R26 23    (line opens with words: Er von den Kayserl: Gesandten)
+R27 122
+
+LEAST SURE
+R02 g26 145/125: middle digit overwritten and blotted; it keeps the below-line tail of a 4.
+R02 g4 87: the 8 is a single slanted oval whose top runs into the bar of the 7; no ascender, so not 6.
+R02 g9 159: the 5 is crossed by a descender of the interlinear hand; flag of a 5 visible.
+R02 g25 20: second digit a single small loop, read 0 not 8.
+R03 g20 93: bowl of the 9 with an interlinear stroke through it; tail coincides with that stroke.
+R03 g21 203: middle digit is the sigma-shaped 0.
+R03 g30 101: first stroke blotted and joined to the 0.
+R06 g4 33/83: first digit touched by an interlinear stroke at upper left, which closes its top.
+R06 g5 82/86: second digit has the top of a 2 but a closed loop at its foot; a squiggle hangs below.
+R11 g4 76/96: first digit has a 7-like top bar but ink closing a small bowl at upper left; crossed by an interlinear loop.
+R11 g12 82: heavily blotted or overwritten; 8 clear, second digit shows only the base of a 2.
+R16 g9 142/147: third digit has a curled top like the angular 2; its foot is lost in an interlinear flourish.
+R16 g11 301/381: middle digit small, dark at the top, with an interlinear loop attached below it.
+R16 g14 93: same shape as R03 g20, bowl plus a long crossing stroke.
+R16 g26 27 (last): v-like 2 ligatured to a 7 with a flat top bar; no tail below the line, so not 24. Same form as the 27 near the end of R02.
+R22 g16 121/124: v-like 2 ligatured to a tall stroke; no crossbar to the right and no tail, so 1 preferred.
+R22 g27 48/43: last digit S-shaped with the lower loop closed, upper loop not clearly closed.
+R22 g13 159: last digit heavily overwritten, tail of a 9.
+R22 g25 35: first digit overwritten and crossed by an interlinear stroke.
+R22 g3 18: upper loop of the 8 filled with ink.
+RECURRENCE (not used to choose any digit; noted only): 33.16.91.34.39.107.23.33.132 stands in both R02 and R11, read independently.
