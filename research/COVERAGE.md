@@ -512,3 +512,10 @@ ONB (leads 2832-2837), retry 15 Nov: api.onb.ac.at manifests 504 and the new vie
 - **Promoted on 18-19 Dec (17):** 7043, 2705, 7054, 7045, 11291-11294, 11296-11299, 7053, 11319-11321, 11344 (R8086, split out of lead 11327).
 - **Held:** 3998 (Nolcken "Tolkade chifferbrev" not compared; split by key), Pisa R1924 (lead 11323; Bollettino storico pisano edition unopened), 3948 (Rigsarkivet hosts timed out), 2507 (414 Arcinsys images paged, no cipher seen).
 - **Still never swept:** Dubrovnik and ARSI (no item-level catalogue or images online; nothing new found).
+
+## Vetting waves 4-5 and probes (19 Dec 2026, `vetting_2026-12-19_wave4`, `_wave5`, `sweep_2026-12-19_decode_new`)
+- **Promoted (7):** 7274 (Van der Tocht 1676), 7049 (Bourdeaux 1806, narrowed to the despatch after no. 57), 7050 (Buys No. 26), 11290 and 11345-11347 (four Reyes telegrams, CEHM DLI, one per telegram). Closed: 7276, 7046-7048, 2958 (read), 2221 (not cipher).
+- **Held for a reason, not a blocker:** 7041 (compare with the US Justice word code on ww1ciphers.com); 4001 (AN AF/IV pooled intercepts, decipherments likely), 4002 (Selve 1525: alphabet in the dossier, Champollion-Figeac 1847 unopened); 2219, 2220, 2222 (Teleki edition prints only 2-7 bare groups each: too short); 6119 (not shown to be a cipher); 3644 (Laurens Papers vol. 15 unopened).
+- **Routes found:** Teleki Mihály levelezése opens in full view on HathiTrust in Chrome; ÖNB manifests answer again at api.onb.ac.at; DARA PDFs at `opacaraimagenes.aragon.es/<aa>/<bb>/<stem>.pdf` (aabb = first four hex of SHA-1 of the stem) while dara.aragon.es is in maintenance.
+- **Still blocked on 19 Dec:** ASF Florence and Rigsarkivet hosts (no TCP connect), Orient-Digital (Sicherheitsüberprüfung), Besançon Mémoire vive (terms modal), BNE Digital (blob PDFs), HAB manuscript database (never loads), Calames notices (no digital copies), HathiTrust full-text search (Cloudflare).
+- **DECODE:** no record added since the 30 Oct harvest (public list 10,106, ids to 10198; probed to 11000).
