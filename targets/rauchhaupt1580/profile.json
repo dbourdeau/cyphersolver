@@ -134,6 +134,12 @@
       ],
       "what": "Maintainer review (round 23): key.tsv applied to transcription_1580.txt by an independent script reproduces decryption_1580.txt line for line (383 signs); holes recounted 5 of 73 cipher words (0.9315, read in part). The Dresden scans were refused by the session network, so no sign was checked on the image; the writer identification (Schwemsal lease, 1580) has no cited source and a web search found none.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "verification",
+      "what": "Verification by Brice Dudout (issue #2523, with Claude agents; key read first, the repository transcription opened after his was saved): f. 61r ll. 1-6 and 13, 143 signs, 29 words: 139/143 signs blind (140 after a second look), 26/29 words identical, 3 spelling-level differences (wegk/wegs: U1 or U2; lantz/landz: BL2 or C0; nieder: he sees BR0 with no dot as the 2nd sign, which would make it a sixth unmarked slip n[i]eder). No key value changed. Not checked on the scan here (archiv.sachsen.de refused the session); the count stays 68/73 until the three signs are looked at again.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -160,6 +166,13 @@
         "date": "2026-12-08",
         "source": "https://github.com/minimumnz",
         "published": false
+      },
+      {
+        "who": "dudout",
+        "role": "verification",
+        "note": "blind transcription of f. 61r ll. 1-6 and 13 (143 signs) from the Dresden scan, key applied unchanged: 139/143 signs and 26/29 words agree, the other 3 differ in spelling only; no key value changed (issue #2523, with AI agents)",
+        "date": "2026-12-16",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2523"
       }
     ],
     "validation": {

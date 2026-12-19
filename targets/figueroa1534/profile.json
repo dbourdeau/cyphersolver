@@ -331,6 +331,12 @@
    "kind": "verification",
    "what": "Round 26 (issue #1386): the 1548 letter to Alba (AGS Estado 1380, ff. 7-8; Craig Vander Galien's edition) moved with its files and three steps to targets/eraso1552/ (folder figueroa1548/), because it is in the same Imperial cipher of 1544-1554 with the same frozen key as the Eraso memorandum (one key, one entry). It stays an item of catalogue entry 744.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "literature search",
+   "what": "Issue #2194 (shimakaze-maker): records 1386,1 and 1386,92 checked on Tomokiyo's spanish3.htm and spanish3Idiaquez.htm. 1386,92 is the Cg.1 letter of Figueroa to Juana of 26 March 1557; 1386,1 is Idiaquez and Gonzalez de Mendoza to Philip II of 15 March 1577 (PARES says 1557), deciphered by Carlos Köpte. NOTES, prior_art.tsv and catalogue 744 corrected. The contributor's readings (counts of strictly read words, 135-file bundle) were not taken: bundle not downloaded, no transcription or key seen, counts not entered anywhere.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -378,6 +384,13 @@
     "note": "AGS Estado 1380, ff. 7-8 only (Figueroa to Alba, 20 Aug 1548): sign ledger, Spanish adaptations of the key, Spanish reading and English translation, with AI tools",
     "date": "2026-12-05",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1386"
+   },
+   {
+    "who": "shimakaze-maker",
+    "role": "pointer",
+    "note": "Issue #2194: caught that records 1386,1 and 1386,92 are in Tomokiyo's articles (1386,1 dated 1577 and deciphered by Carlos Köpte; 1386,92 the Cg.1 letter). His readings and bundle are held and not credited as a result.",
+    "date": "2026-12-13",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2194"
    }
   ],
   "gaps": [

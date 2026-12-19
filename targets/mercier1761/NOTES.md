@@ -147,6 +147,32 @@ replay now finds every difference marked. `reading.txt` (the prose version) is n
 - [x] key-rebuild: key rebuilt from the sibling's interlinear decipherment (~110 values) and extended from context in three rounds with kwic.py (89.1% valued, 81.5% sense measured); ciphertext-only annealing tried first and failed its control.
 - [x] retry: the three odd spots re-checked on the images (two encipherer slips, one confirmed); every open group dumped with kwic.py and retried in context; 22 values added; re-measured 93.0% valued, 86.7% sense; a final pass added attaqué/mille/voi and C-grade values: 94.3% valued, 92.2% sense. Single-occurrence word codes remain, not filled to avoid guesses.
 
+## Brice Dudout: recount by the source of each value (issue #2512, 16 Dec 2026)
+
+A recount, not a measurement and not a change of the reading. read_share 0.922 = 754 of 818 code groups read as sense
+(measure_sense.py); 771 of 818 groups have a value. Counted by where each value comes from (key1761.tsv: source `s` =
+the interlinear decipherment of C8 A 63 f° 208, `L` = context in this letter):
+
+| tier | groups | occurrences | cumulative |
+|---|---|---|---|
+| sure (gloss of the time, conf. A or B, nothing against it) | 74 | 494 | 494/818 = 0.604 |
+| context only, conf. A | 24 | 119 | 613/818 = 0.749 |
+| context only, conf. B | 49 | 105 | 718/818 = 0.878 |
+| single context, conf. C | 31 | 53 | 771/818 = 0.943 |
+| open | 40 | 47 | 818/818 |
+
+Two occurrences in the decipherment required: 415/818 = 0.507. By words (his own segmentation, indicative): 208 sure
+words = 0.493. Five values rest less firmly on the sibling than their grade says (438 b, 496 su, 541 u, 125 ti, 514
+pe), and one occurrence "553?" (img3 l1); all six give the words of the reading and are counted probable in this
+recount. Check at review: 818 tokens and about 770 valued groups reproduce from transcription.txt and key1761.tsv; the
+sure tier comes out at about 520 occurrences before his six demotions, so the order of magnitude holds.
+
+What it means for the read bar: the 19 Nov 2026 rule counts a code value taken from context as a hole, so the strict
+share of this letter is near 0.60 of groups (0.49 of words, indicative), not 0.922. The class (read in part) does not
+change; the figure of record is not changed here (maintainer decision). Not done: the image sweep of C8 A 63 (831
+images) and C8 A 64 (601) for further glossed letters; FranceArchives answers scripts with a cookie redirect and the
+ANOM images sit behind a proof-of-work page.
+
 ## Brice Dudout: d'Ennery 1765 key corrected (credit added 4 Nov 2026)
 
 Brice Dudout transcribed the d'Ennery key (`key1765_ennery.tsv`) independently from both ANOM C8 A 67 f. 178 tables

@@ -305,6 +305,12 @@ explicit holes, but the German extracts alone 0.50 (24/48): the record stays **d
 now the unvalued codes and signs (no-key-material) and about 30 words of the fast hand (illegible), no longer
 not-attempted. fraction_read 0.221 -> 0.530 (5,434 of 10,246 tokens).
 
+## Image check (issue 2367, 15 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all internal) checked the ten-line alphabetic block (HCPortal media 1395) against the selected transcription and Larry Beck's shifts. Reproduced here: his ten lines (510 letters) equal the `cipher` column of `alphabetic/alphabetic_selected_alignment.csv` line by line, and subtracting 4, 5, 3, 6, 2 cyclically over `abcdefghiklmnopqrstuwxyz`, carrying the phase across lines, gives his plaintext column exactly. His image remarks (`43` in the first interruption, a final p in `krgnhllp`, the extra l in `iilghzmss`, the cancellation after `bd`, two marks over the y of `neÿwlp`) are shape readings; the scan was not opened here, and he does not explain all 15 deletions of the ledger. No key or reading change.
+
+His "human review" is his own check with AI tools, not a second independent reader.
+
 ## Remaining gaps
 - HCPortal 504 (f. 18) and 505 (ff. 23-24): decoded, not read after the 23 Oct 2026 re-read on the scans (explicit holes 0.562, 0.545; HCP504/505_reading.md) - blocker: no-key-material; the sentences build, but open codes (504: 212, 122, 120, 123, 148, 260; 505: thirteen) and signs stand in most of them. HCPortal 497 and 506 closed 23 Oct 2026: read (0.632, 0.625)
 - ff. 14, 15-16 decoded, not read after the 22 Oct 2026 re-read (clean share 0.167, 0.375; readings HCP502/503_reading.md) - blocker: no-key-material; the sentences build, but two to six open codes or signs stand in most of them; f. 14 also torn at the right edge. ff. 28-29 (HCPortal 507) closed 23 Oct 2026 (r2k): read, 0.662 explicit holes

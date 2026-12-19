@@ -1,4 +1,5 @@
-"""Replay the Cabrera-Amador key against the transcription and the marked Spanish reading of telegram 5782, and measure it.
+"""Replay the Cabrera-Amador key against the transcriptions and the marked Spanish readings of telegrams 5782, 5754 and
+5765, and measure them.
 
     python3 targets/cabrera1916/replay.py            check everything and print the counts
     python3 targets/cabrera1916/replay.py --write    regenerate decryption.txt, decryption.tsv, slips.tsv, validation.tsv
@@ -17,6 +18,12 @@ Reading marks (reading.md, inside the cipher spans): a plain letter must be the 
 read on the sheet; `[x]` replaces the next sign, which must be slipped or illegible in the transcription; `[+x]` is a
 letter supplied where the transcription has `[>y]`; a word bracketed as a whole (`[más]`) is read from its signs with
 a sign left out, and the letters it keeps must be the key's letters. Every sign of a run is used exactly once.
+
+Telegrams 5754 and 5765 (telegrams/<id>/, added 17 Dec 2026 from PR #1893, akmathes): transcription.txt keeps the
+five-letter groups of the sheet (`?` an unread sign, `# PDF p. N` page lines); decryption.txt is the key's letter for
+every sign (`?` for `?`), written by --write; reading.md marks every letter that is not the key's output with square
+brackets and a gap with `[...]`. Their cipher words are the words inside the reading's cipher spans; a word touched by
+a bracket is a hole; `[...]` (extent unknown) is not counted. docs/_replay.py checks their letters against the key.
 
 Counting (README Conventions, "The read share counts cipher words only", "Only sure words count as read"): every word
 of a cipher span is one cipher word; a word with any bracket is a hole. The clear words are not counted.
@@ -44,6 +51,7 @@ PUBLISHED = {"a": "v", "b": "r", "c": "q", "d": "p", "e": "y", "f": "x", "g": "o
              "m": "h", "n": "z", "o": "g", "p": "d", "q": "c", "r": "b", "s": "i", "t": "w", "u": "l", "v": "a",
              "w": "t", "x": "f", "y": "e", "z": "n"}
 ADDED = {"j": "k", "k": "j"}
+TELEGRAMS = ("5754", "5765")
 HEADER = ("# 5782 decryption, line by line: the unedited output of key.tsv on the transcription.\n"
           "# T = transcription line; D = the key's letter for each cipher letter as read on the sheet, with ? for a sign\n"
           "# not legible on the scan and nothing where the sheet has nothing; clear words in angle brackets.\n")
@@ -122,16 +130,56 @@ def spans():
     return re.findall(r"⟦([^⟦⟧]*)⟧", re.sub(r"<!--.*?-->", "", text("reading.md"), flags=re.S))
 
 
+def tg_text(ident, name):
+    return text(f"telegrams/{ident}/{name}")
+
+
+def tg_signs(ident):
+    """Every sign of the transcription of telegram ident, in order ('?' = unread)."""
+    return [c for line in tg_text(ident, "transcription.txt").split("\n") if not line.startswith("#")
+            for group in line.split() for c in group.lower()]
+
+
+def tg_decryption(ident):
+    out = []
+    for line in tg_text(ident, "transcription.txt").split("\n"):
+        out.append(line if line.startswith("#") or not line.strip() else
+                   " ".join("".join(KEY.get(c, "?") for c in group.lower()) for group in line.split()))
+    return "\n".join(out)
+
+
+def tg_spans(ident):
+    return re.findall(r"⟦([^⟦⟧]*)⟧", re.sub(r"<!--.*?-->", "", tg_text(ident, "reading.md"), flags=re.S))
+
+
+def tg_measure(ident):
+    """-> (cipher words, holes): words of the cipher spans; a word touched by a bracket is a hole; [...] not counted."""
+    words = holes = depth = 0
+    for span in tg_spans(ident):
+        for tok in span.split():
+            if tok.strip(".,;:") in ("[...]", "[…]") or not fold(tok.replace("[...]", "")) and "[" not in tok:
+                continue
+            touched = depth > 0 or "[" in tok or "]" in tok
+            depth += tok.count("[") - tok.count("]")
+            words += 1
+            holes += touched
+    return words, holes
+
+
 def mechanical():
     for i, run in enumerate(runs(), 1):
         yield f"{DOC}.{i}", [[(f"CA/{s}", None if s == "?" else KEY[s]) for s, _, _, _ in run if s != ""]]
+    for ident in TELEGRAMS:
+        yield ident, [[(f"CA/{c}", KEY.get(c)) for c in tg_signs(ident)]]
 
 
 def reading():
     found = spans()
     if len(found) != len(runs()):
         raise ValueError(f"{len(found)} cipher spans in reading.md for {len(runs())} cipher runs")
-    return {f"{DOC}.{i}": s for i, s in enumerate(found, 1)}
+    out = {f"{DOC}.{i}": s for i, s in enumerate(found, 1)}
+    out.update({ident: " ".join(tg_spans(ident)) for ident in TELEGRAMS})
+    return out
 
 
 def fold(s):
@@ -225,12 +273,15 @@ def build():
             s, need, pg, ln = runs()[i - 1][p]
             sl.append(f"{pg}.{ln}\t{kind}\t{s or '-'}\t{'?' if s == '?' else KEY[s] if s else '-'}\t"
                       f"{'-' if kind == 'left out' else KEY[need]}\t{w}\n")
-    val = ["# model: es-modern\n", "# source: transcription.txt under key.tsv (the 24 letters of PR #1893 and j/k)\n",
+    val = ["# model: es-modern\n", "# source: transcription.txt and telegrams/5754, 5765 under key.tsv (the 24 letters of PR #1893 and j/k)\n",
            "# note: every sign of every cipher run as read on the sheet, with the key's letter for it, unedited; "
            "a sign not legible on the scan is unread (?); letters missing from the sheet are left out\n"]
     val += [f"{s}\t{'?' if s == '?' else KEY[s]}\n" for run in runs() for s, _, _, _ in run if s != ""]
-    return {"decryption.txt": "".join(txt), "decryption.tsv": "".join(tsv), "slips.tsv": "".join(sl),
-            "validation.tsv": "".join(val)}
+    val += [f"{c}\t{KEY.get(c, '?')}\n" for i in TELEGRAMS for c in tg_signs(i)]
+    out = {"decryption.txt": "".join(txt), "decryption.tsv": "".join(tsv), "slips.tsv": "".join(sl),
+           "validation.tsv": "".join(val)}
+    out.update({f"telegrams/{i}/decryption.txt": tg_decryption(i) for i in TELEGRAMS})
+    return out
 
 
 def measure():
@@ -260,17 +311,27 @@ def verify():
             raise ValueError(f"{name} differs from the transcription and the key (run with --write)")
     m = measure()
     prof = json.loads(text("profile.json"))
-    t = prof["outcome"]["texts"][0]
-    if (t["cipher_words"], t["holes"]) != (m["cipher_words"], m["holes"]):
-        raise ValueError(f"profile.json records {t['cipher_words']}/{t['holes']}, measured {m['cipher_words']}/{m['holes']}")
+    texts = {t["doc"]: t for t in prof["outcome"]["texts"]}
+    counted = {DOC: (m["cipher_words"], m["holes"]), **{i: tg_measure(i) for i in TELEGRAMS}}
+    for doc, (w, h) in counted.items():
+        t = texts[doc]
+        if (t["cipher_words"], t["holes"]) != (w, h):
+            raise ValueError(f"{doc}: profile.json records {t['cipher_words']}/{t['holes']}, measured {w}/{h}")
+        if round(t["read_share"], 4) != round((w - h) / w, 4):
+            raise ValueError(f"{doc}: read_share differs from the measured counts")
     share = round(m["exact_words"] / m["cipher_words"], 4)
-    if round(t["read_share"], 4) != share or round(prof["outcome"]["fraction_read"], 4) != share:
-        raise ValueError("read_share or fraction_read differs from the measured counts")
+    tw, th = sum(w for w, _ in counted.values()), sum(h for _, h in counted.values())
+    if round(prof["outcome"]["fraction_read"], 4) != round((tw - th) / tw, 4):
+        raise ValueError("fraction_read differs from the measured counts")
     print(f"5782: {m['runs']} cipher runs, {m['sheet_signs']} cipher signs on the sheets ({m['read_as_written']} read as "
           f"written, {m['slips']} slipped, {m['illegible']} not legible, {m['left_out']} left out) and {m['omitted']} "
           f"letters missing from the sheet; {m['exact_words']} of {m['cipher_words']} cipher words read exactly, "
           f"{m['holes']} holes ({share:.1%}); {m['words_with_j_or_k']} words use the added pair j/k "
           f"({m['exact_words_with_j_or_k']} of them exact): {m['jk_words']}")
+    for i in TELEGRAMS:
+        w, h = counted[i]
+        print(f"{i}: {len(tg_signs(i))} signs; {w - h} of {w} cipher words read exactly, {h} holes ({(w - h) / w:.1%})")
+    print(f"all three: {tw - th} of {tw} cipher words ({(tw - th) / tw:.1%})")
     print("result: ok")
     return m
 

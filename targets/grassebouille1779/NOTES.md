@@ -18,14 +18,14 @@ Protocol written before any computation; held-out pair fixed in advance: Bouill�
 
 ## Reading
 
-First published decipherment, to our knowledge. Daniel Bourdeau's rule (95% of words read in their sense): text 794 words (759 certain, 9 probable, 22 restored, 4 unresolved; 99.5%), tables 472 words (435 certain, 3 probable, 24 restored, 10 unresolved; 97.9%); together 1,266 words, 1,194 certain (94.3%), 12 probable (0.9%), 46 restored (3.6%), 14 unresolved (1.1%) -> 98.9%.
+First published decipherment, to our knowledge. Daniel Bourdeau's rule (95% of words read in their sense): text 794 words (760 certain, 9 probable, 21 restored, 4 unresolved; 99.5%; 759/9/22/4 until 16 Dec 2026), tables 472 words (435 certain, 3 probable, 24 restored, 10 unresolved; 97.9%); together 1,266 words, 1,195 certain (94.4%), 12 probable (0.9%), 45 restored (3.6%), 14 unresolved (1.1%) -> 98.9%.
 
 Files: `transcription.txt`, `decryption.txt`, `reading.md`, `translation.md`, `key.tsv`.
 
 ## Notes
 
 - Content. A month after the capture of Grenada, Grasse and Bouillé propose a small mobile squadron (8 ships of the line, 4 frigates, 2 corvettes, 3 storeships, 2,500-2,600 men, artillery, six months' provisions) to leave France by the end of October, based at Martinique: it would guard the Windward Islands in the winter season and strike the British elsewhere (Leeward Islands, New England, Florida with St Augustine and Pensacola, the Newfoundland banks and fishery), serving the Spanish ally; Bouillé to command on land, Grasse at sea.
-- Probable words {x}, with justification (the key gives a near form, the sense requires the word): {opérer} (234, learned on "l'opi·nion", gives "opi·é·rer"); {donc}; {octobre} ("oc·m·bre"); {composition} ("co·m·ser·si·tion"); {contre} (396 = "contraire"); {avantageux} ("retard·a·ge·u·x"); {profitant} (762 "xtant", learned on "hôpi·taux tant"); {connoissance} ("con·267·is·sa·n·ce"; 267 is elsewhere "la Martinique"); {garantir} ("donn·ran·ti·r").
+- Probable words {x}, with justification (the key gives a near form, the sense requires the word): {opérer} (234, learned on "l'opi·nion", gives "opi·é·rer"); {donc}; {octobre} ("oc·m·bre"); {composition} ("co·m·ser·si·tion"); {contre} (294 = "contraire"; corrected 16 Dec 2026, it was written 396); {opérera} (234, as {opérer}; sure until 16 Dec 2026); {profitant} (762 "xtant", learned on "hôpi·taux tant"); {connoissance} ("con·267·is·sa·n·ce"; 267 is elsewhere "la Martinique"); {garantir} ("donn·ran·ti·r").
 - Words restored [x], with justification: [po]uvant (336, "ne ‹336›u·vant être toutes défendues"); [détail]lés (574, "des états ‹574›·lés"); [Flo]ride (168, next to Saint-Augustin and Pensacola); [ban]c de Terre-Neuve (76); [abon]dance (324, "une ‹324›·da·n·ce inattendue"); [mouvemens] twice (534: "des forces et des ‹534› de l'ennemi", "les ‹534› inattendus"); [im]proviste (667); su[b]sister (481); [prochain]e (603, "la nouvelle de la ‹603›·e arrivée"); Bouil[l]é (785); [armes] (word left out by the encipherer: "rendre à nos l'éclat qu'elles ont perdu").
 - Unresolved: 445, 209 ("que les forces soient ‹445›es de ‹209› à pouvoir…"), 401 ("faire partir d'‹401›"), 246.806 and 540.276 ("les ‹…› ‹…›es"), 501, 258 ("si les ‹501› sont ‹258›ables"), 51 ("plus ‹51›es à remuer"), 176 ("un ‹176› dans l'exécution"), 102.449.162 ("dès qu'elle aura …"), 375 ("par ses ‹375›s dans les îles angloises"), 363 ("nos ‹363›es").
 - Prior work: IREL gives no summary; no decipherment on the images or neighbouring pieces; nothing in this repository; web search negative (28 Oct 2026). A plain copy might survive among Bouillé's papers or in Marine B4 (Archives nationales); not checked.
@@ -50,9 +50,42 @@ Files: f191_codeM_transcription.txt, f191_codeM_reading.txt ({x} probable, [x] r
 Rule applied as written in PR #728 (owner's decision of 16 Nov 2026, README Conventions "The read share counts cipher words only"): the share is counted over the words written in cipher, sure words only; a word marked probable {x}, restored [x] or unresolved ‹x›, or carrying one such letter, is a hole; holes are counted by words.
 
 From the reading's own count for fol. 196 (Bouillé's code, text and tables): 1,266 cipher words, 1,194 certain, 12
-probable, 46 restored, 14 unresolved. Sure words only: **1,194 of 1,266 = 94.3%** (text 759 of 794, 95.6%; tables 435
+probable, 46 restored, 14 unresolved (1,195 / 12 / 45 / 14 after 16 Dec 2026, section below). Sure words only: **1,194 of 1,266 = 94.3%** (text 759 of 794, 95.6%; tables 435
 of 472, 92.2%): class **read -> read in part** (was 98.9%). Main cause: the 46 restored words, most in the tables.
 Fol. 191 (code M) is not counted here. No image re-read. `research/reading_audit/v10_relabel.py` (PR #728 branch) does not reproduce this count: it does not treat {x} or ‹x› as holes, and this reading declares no cipher or clear markup.
+
+## 16 Dec 2026: recount update, net +1 (issue #2511, Brice Dudout)
+
+Part A, applied (glossed evidence; the glosses are in `targets/martinique1778/pairs1779_f144_p3.txt` and
+`key_bouille.tsv`):
+- 501 = "occasions", sure. Group 501 in "si les 501 sont 258ables" (image 0311, line 5) had been restored as [vents].
+  Bouillé's letter no. 372 (ANOM COL C8 A 78 fol. 144, image 0242, line 22 of the pairs file) glosses 501 as
+  "occasions" ("si les circonstances et les occasions que nous cherch..."). One glossed occurrence; the sense fits:
+  "si les occasions sont [favor]ables". This replaces a wrong restored word.
+- {avantageux} becomes sure: 396 is glossed "avant" in the same letter (image 0245, line 10, "a reparu avant hier")
+  and "retard" (image 0240); avant + a·ge + u·x (718, 590, 103, 91) gives "avantageux", "retard" gives nothing.
+- "elle opérera" (groups 234.162.705.801) moves from sure to probable: it rests on 234 = "opi", as {opérer} does,
+  and 234 has no gloss.
+- Correction of the note above: {contre} is 294 ("contraire", glossed once, fol. 144 image 0235), not 396.
+
+Count, sure words only: before 1,194 of 1,266 = 0.943 (text 759/794, tables 435/472); after **1,195 of 1,266 =
+0.944** (text 760/794, tables 435/472); 12 probable, 45 restored, 14 unresolved. 1,203 are needed for 95%. Not a
+measurement: no new key, values applied to a text already seen.
+
+Part B, not counted (maintainer decision pending): 22 restored words (12 in the text, 10 in the tables) are read,
+unbracketed, in the other cipher of the same memorandum (fol. 191, code M, key K6) from groups learned on other words,
+at the same place of the same sentence or table row: pouvant, placées, manière, Europe, attaquées, favorables, banc,
+abondance, improviste, subsister, Bouillé, alliés; Obusiers, Affûts, lances, bricoles, brisées, Obus x2, fusil x2,
+bataillons. If accepted: 1,217 of 1,266 = 0.961 (text 772/794, tables 445/472). Reservations: K6 was validated with
+stated reservations, the two readings are by the same hand, and the provenance of each K6 value was not re-read. The
+same question decides damas1787's 90 = fût (issue #2507). The group-by-group list is in the contributor's RECOMPTE.md
+(not in this folder).
+
+Other points of the same note: [armes] (313, line 18) and "trois [cent] septante" (317, W05) are words the encipherer
+left out, so arguably outside the cipher words (denominator 1,264: 0.9454); not applied. In `bouille1778`, 481 is read
+"sans" by sense while here 481 = b (subsister, plomb): to check. The fol. 191 line "si les [vents] ‹147› sont
+favorables" should follow 501 = occasions; not changed here. Not treated: 14 restored artillery words in the tables
+with no glossed sister letter; AN Marine B4 195 (period key) not consulted.
 
 ## Sibling letter with its own page (1 Dec 2026)
 Bouillé's letter no. 398 of 29 March 1780 (ANOM COL C8 A 79 ff. 57-59v), checked with this folder's K8 unchanged

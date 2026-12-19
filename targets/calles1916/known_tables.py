@@ -4,7 +4,7 @@ Libro Rojo model as fit.py, and print the literal of the first run under each.
     python3 targets/calles1916/known_tables.py [path to the Libro Rojo text]    -> known_tables.json
 
 Tables: BZBK and QJSV (impossiblebearclaw, PRs #1857 and #1845); UTLH, ZFLH, JKGM, CEED, RBHD (PR #1861); OHQT, RDTU,
-COEN, DTOR (PR #1883); LFVC, the table of Obregón's reply to Calles of the same day (5774); ZZZR for comparison.
+COEN, DTOR (PR #1883); LFVC, the table of Obregón's telegram to Calles of the same day (5774); ZZZR for comparison.
 """
 import csv, hashlib, json, math, re, sys, unicodedata
 from pathlib import Path

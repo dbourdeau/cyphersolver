@@ -136,6 +136,15 @@
    "kind": "control",
    "what": "Held-out re-test of the frozen key on 354 cipher signs of HHStA Türkei I 8-2-24 (Ferdinand I to Malvezzi, 25 Mar 1550) against its clear draft 8-2-10 fol. 74 as transcribed by Andrew Beling (PR #945): 0.887 of characters, best of 200 shuffled keys 0.421; plan, key and transcription hashed before decoding. Transcription by one AI agent (Claude), not reviewed by a human (validation_8-2-24/).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Issue #2384: first five lines of fol. 143r compared with the transcription, the K-C01 chart and decryption.txt; no key value changes. Proposals: shorten 143r.2 A· 8̊ P P to A· P P, a raised v-shaped mark before Ras, a raised 7 giving omni on 143r.5. Scan (AIS session route) not opened, so not checked against the image. Held as proposals; transcription, decryption and counts unchanged (issue #2384, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader)",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -179,6 +188,13 @@
     "role": "transcription",
     "note": "identified and transcribed the clear draft 8-2-10 fol. 74 of HHStA Türkei I 8-2-24 (PR #945, vetting of lead 892), the reference of the held-out key test of 25 Nov 2026 (validation_8-2-24/)",
     "date": "2026-11-25"
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "note": "with Gemini (transcription) and OpenAI Codex (image check) as AI tools under his direction, all model work internal; he reports having reviewed the check: five lines of fol. 143r compared with the transcription and chart; proposed shortening 143r.2 and a raised 7 on 143r.5; no key values changed",
+    "date": "2026-12-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2384"
    }
   ],
   "gaps": [

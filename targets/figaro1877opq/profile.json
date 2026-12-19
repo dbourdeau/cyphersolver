@@ -151,7 +151,8 @@
    "what": "Prior-art recheck on the day of posting (PRIOR_ART.md): Müller year displays, four GitHub projects on the Figaro notices, Cyphersolver, Zenodo, Google Books, Cryptiana, Schmeh.",
    "result": "worked"
   },
-  {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 50 tokens, 16 types, fr-modern order 4: reading -3.25 per letter; Verdict: too short.", "result": "partial"}
+  {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 50 tokens, 16 types, fr-modern order 4: reading -3.25 per letter; Verdict: too short.", "result": "partial"},
+  {"date": "2026-12-15", "kind": "verification", "what": "Second-reader blind transcription of both notices (Brice Dudout, a maintainer, with Claude drafting, issue 2455): identical to the repo transcription; the worn 7 of 12.7.14.8 confirmed on a human shape plate (controls right). Remarks on 12 = h, 15 = j and the printed spellings recorded in NOTES; count 7/10 unchanged. Images not re-opened here.", "result": "worked", "technique": ["other"]}
  ],
  "outcome": {"validation": {"date": "2026-12-11", "model": "fr-modern", "file": "validation.tsv", "tokens": 50, "types": 16, "tokens_per_type": 3.12, "score": -3.25, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -3.25; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
   "class": "read in part",
@@ -196,7 +197,8 @@
     "role": "key or decipherment used",
     "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/codes.php",
     "note": "Cropped and indexed the facsimiles and published table 777 [2308] from his readings of the 777 notices of 1878."
-   }
+   },
+   {"who": "dudout", "role": "verification", "date": "2026-12-15", "source": "https://github.com/dbourdeau/cyphersolver/issues/2455", "note": "Blind transcription of both notices and decode with the published key; the worn 7 of 12.7.14.8 confirmed by a human reader on a shape plate with control questions (Claude for Brice Dudout)."}
   ],
   "texts": [
    {

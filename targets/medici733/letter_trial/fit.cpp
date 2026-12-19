@@ -1,5 +1,5 @@
 // Fit one Italian letter per observed sign family on one part of a manuscript.
-// Usage: fit MODEL INPUT TRAIN_ROWS RESTARTS STEPS
+// Usage: fit MODEL INPUT TRAIN_ROWS RESTARTS STEPS [--bridge]
 #include <algorithm>
 #include <cmath>
 #include <fstream>
@@ -14,16 +14,19 @@ const std::string alphabet = "abcdefghilmnopqrstuz";
 const int letters = static_cast<int>(alphabet.size());
 
 int main(int argc, char** argv) {
-    if (argc != 6) {
-        std::cerr << "Usage: fit MODEL INPUT TRAIN_ROWS RESTARTS STEPS\n";
+    const bool bridge = argc == 7 && std::string(argv[6]) == "--bridge";
+    if (argc != 6 && !bridge) {
+        std::cerr << "Usage: fit MODEL INPUT TRAIN_ROWS RESTARTS STEPS [--bridge]\n";
         return 1;
     }
     const int training_rows = std::stoi(argv[3]);
     const int restarts = std::stoi(argv[4]);
     const int steps = std::stoi(argv[5]);
-    const int offsets[] = {0, letters, letters + letters * letters,
-                           letters + letters * letters + letters * letters * letters};
-    std::vector<float> model(offsets[3] + letters * letters * letters * letters);
+    // A wildcard can occur in the conditioning history, never as a target.
+    const int radix = letters + int(bridge);
+    const int offsets[] = {0, letters, letters + radix * letters,
+                           letters + radix * letters + radix * radix * letters};
+    std::vector<float> model(offsets[3] + radix * radix * radix * letters);
     std::ifstream binary(argv[1], std::ios::binary);
     if (!binary.read(reinterpret_cast<char*>(model.data()), model.size() * sizeof(float)))
         throw std::runtime_error("Incomplete n-gram model");
@@ -39,7 +42,7 @@ int main(int argc, char** argv) {
     std::vector<bool> training;
     int row = 0;
     while (std::getline(input, line)) {
-        stream.insert(stream.end(), 3, -1); // No n-gram crosses a row break.
+        stream.insert(stream.end(), 3, -2); // No n-gram crosses a row break.
         training.insert(training.end(), 3, false);
         int id;
         std::istringstream cells(line);
@@ -57,12 +60,12 @@ int main(int argc, char** argv) {
     for (int i = 0; i < length; ++i) {
         if (stream[i] < 0) continue;
         order[i] = 1;
-        while (order[i] < 4 && stream[i - order[i]] >= 0) ++order[i];
+        while (order[i] < 4 && stream[i - order[i]] >= (bridge ? -1 : 0)) ++order[i];
         if (training[i]) {
             ++frequency[stream[i]];
             ++fitted;
             for (int j = 0; j < order[i]; ++j)
-                affected[stream[i - j]].push_back(i);
+                if (stream[i - j] >= 0) affected[stream[i - j]].push_back(i);
         }
     }
     if (!fitted || !forms) throw std::runtime_error("Empty training set");
@@ -75,8 +78,9 @@ int main(int argc, char** argv) {
     for (int i = 0; i < letters; ++i) probabilities[i] = std::exp(model[i]);
     auto window_score = [&](int i) {
         int index = 0;
-        for (int j = i - order[i] + 1; j <= i; ++j)
-            index = index * letters + key[stream[j]];
+        for (int j = i - order[i] + 1; j < i; ++j)
+            index = index * radix + (stream[j] < 0 ? letters : key[stream[j]]);
+        index = index * letters + key[stream[i]];
         return model[offsets[order[i] - 1] + index];
     };
     auto penalty = [&](int letter, int count) {
@@ -130,7 +134,7 @@ int main(int argc, char** argv) {
         if (training[i] || !order[i]) continue;
         bool supported = true;
         for (int j = i - order[i] + 1; j <= i; ++j)
-            if (frequency[stream[j]] == 0) supported = false;
+            if (stream[j] >= 0 && frequency[stream[j]] == 0) supported = false;
         if (supported) {
             heldout_score += window_score(i);
             ++windows;

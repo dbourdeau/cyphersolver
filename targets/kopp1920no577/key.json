@@ -1,0 +1,51 @@
+{
+  "indicator": "8203",
+  "length": 203,
+  "width": 19,
+  "order": [
+    15,
+    3,
+    1,
+    7,
+    13,
+    14,
+    10,
+    0,
+    12,
+    16,
+    4,
+    17,
+    8,
+    18,
+    5,
+    9,
+    2,
+    6,
+    11
+  ],
+  "convention": "Write rows from left to right. Transmit columns top to bottom in the given zero-based order. Keep the last row short if necessary. Group numbers and offsets start at zero.",
+  "pages": [
+    "page023.txt"
+  ],
+  "aligned_transcriptions": [
+    "neon.txt",
+    "sol.txt"
+  ],
+  "collation": "Apply the listed changes in descending order of page group. Use the two aligned readers’ common known letter, falling back to the page transcription in all other cases.",
+  "alignment": {
+    "22": {
+      "before": [
+        "shex"
+      ],
+      "after": [
+        "?shex"
+      ]
+    },
+    "13": {
+      "before": [],
+      "after": [
+        "?????"
+      ]
+    }
+  }
+}

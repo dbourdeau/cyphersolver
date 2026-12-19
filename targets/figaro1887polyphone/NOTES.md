@@ -15,6 +15,7 @@ In Didier Müller’s archive, the notice of 27 September uses the same cipher s
 
 - g (5953, end of two groups) - read: printed g, interpreted as 9; checked: image, decode, transcription; the letter occurs twice. Reversing the words puts it at the opening B of bien-aimée and baisers.
 - ! (5955, 23!68) - read: printed !, interpreted as U; checked: image, decode, transcription; the mark is visible where Navarro prints an uncertain sign. The other four values give me_rs.
+- ! (5955, 23!68), alternative reading - read: printed !, interpreted as U (above); checked: image, decode, transcription (a second reader, an AI drafting for Brice Dudout, 15 Dec 2026, issue 2455); the ! could also be a compositor's slip for a 1 (u, already in the table), the same letter without a new key entry; the image cannot decide it, and no count changes.
 
 ## Remaining gaps
 
@@ -30,6 +31,10 @@ What was tried for the closing group of 5953, 11 December 2026:
 - [x] print: Müller's 1887 display with plaintexts, his credits page and Navarro Leiva's solution index have no reading of 62761 in any of the three notices (see PRIOR_ART.md).
 - [n/a] key-rebuild: every digit of the table already has its published letters; the doubt is which of them the writer meant, not a missing value.
 - [x] retry: all 72 strings were checked against the repository French lexicon (lang/lexicons/fr.json.gz): none is a French word. A name remains the likely reading, but five signs with two or three letters each cannot fix it.
+
+## Independent check (issue 2455, 15 Dec 2026)
+
+Brice Dudout, a maintainer, with Claude drafting, made a blind transcription of both notices from the images: identical to ours (`08 66820762g 6262761 69928 236220g 62761.` and `77014 2631763 11 08 67263 61 23!68 67 6377263161.`); the g is a real lower-case g (twice, at the end of a group) and the ! a real exclamation mark. The count stays 70/75 signs. The signature 62761 (five identical polyphonic signs, 72 strings possible) is still open and none was favoured by the image. The facsimiles were not opened here.
 
 ## Sources and verification
 

@@ -1,0 +1,12 @@
+# From The Hague and Breslau to Mitchell
+
+Reviewed with Codex (GPT-6) using [British Library records](https://searcharchives.bl.uk/?q=cipher), British Library Board, CC BY. Checked [Yorke’s sequence](https://searcharchives.bl.uk/catalog/040-003442900) and [Finckenstein’s letters](https://searcharchives.bl.uk/catalog/040-003442912). The catalogue carries forward the addressee in items 85 and 91. Verify attributions on the original. Two earlier decipherments in Add MS 6848 belong to items 21 and 22 of 1757. Do not count the postscript following item 61 separately. These findings are archive-only.
+
+Bisset’s two volumes were checked in OCR for correspondence headings. Searches also used the spelling Finkenstein and the place name Breslau.
+
+| ID | Reference | Scope |
+|---|---|---|
+| 8916 | Add MS 6836, item 85, f. 181 | Open. The synopsis covers the letter as a whole. Inspect f. 181 for the extent of the cipher and any reading. Confirm the sender from the signature and the correspondence sequence. No matching General Yorke letter to Mitchell dated 27 September 1763 identified in the project registers. Item 85 falls in the Yorke sequence beginning with item 24, separate from the Marshal Keith letters. |
+| 8917 | Add MS 6836, item 91, f. 195 | Open. The synopsis covers the letter as a whole. Inspect f. 195 for the extent of the cipher and any reading. Confirm the sender from the signature and the correspondence sequence. No matching General Yorke letter to Mitchell dated 26 August 1768 identified in the project registers. Item 91 falls in the Yorke sequence beginning with item 24, separate from the Marshal Keith letters. |
+| 8918 | Add MS 6848, item 58, f. 119 | Open. The synopsis covers the letter as a whole. Inspect f. 119 for the extent of the cipher and any reading. Confirm the sender from the signature and the correspondence sequence. No matching Count Finckenstein letter to Mitchell dated 1 April 1762 identified in the project registers. Entry 8853 is a report from Keith in 1761. Leads 2500 and 2590 concern orders addressed to Finckenstein. |
+| 8919 | Add MS 6848, item 61, f. 126 | Open. The synopsis covers the letter as a whole. Inspect f. 126 for the extent of the cipher and any reading. Do not count the separate postscript at f. 128 again. No matching Count Finckenstein letter to Mitchell dated 13 April 1762 identified in the project registers. Entry 8853 is a report from Keith in 1761. Leads 2500 and 2590 concern orders addressed to Finckenstein. |

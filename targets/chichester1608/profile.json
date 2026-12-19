@@ -1,0 +1,135 @@
+{
+ "schema_version": 1,
+ "target": "chichester1608",
+ "title": "Chichester to Salisbury, Howth, 7 April 1608 (catalogue 1040): printed with its plain text in the calendar of 1874",
+ "documents": [
+  {
+   "id": "sp63-223-69",
+   "read": "read",
+   "shelfmark": "TNA SP 63/223 no. 69; Calendar of the State Papers relating to Ireland, James I, 1606-1608, no. 634, p. 464",
+   "date": "7 April 1608 (as printed)",
+   "year": 1608,
+   "country": "Ireland",
+   "route": "Sir Arthur Chichester -> Earl of Salisbury",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Calendar of the State Papers relating to Ireland, James I, 1606-1608 (Russell and Prendergast, 1874), no. 634: the plain phrases printed above the number runs",
+    "partial": false
+   },
+   "length": {
+    "tokens": 56,
+    "unit": "symbols",
+    "measured": true,
+    "file": "pairs.py"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "Internet Archive OCR of the 1874 calendar (calendarofstatep02grea_0)",
+    "image_quality": "no images",
+    "notes": "Numbers as printed in the calendar; not compared with the page image or with the original."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "A numerical substitution: 34 distinct numbers (6 to 60) for 18 letters, several numbers per letter (a 6-9, e 16-19, o 38-41); three numbers (14, 26, 36) read two letters in the 56 printed pairs.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 34,
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept",
+  "diacritics": {
+   "used": false
+  },
+  "notes": "Salisbury's cipher, 'the cipher your Lordship sent unto me', is not held here; the table is rebuilt from the printed pairs."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "Calendar of the State Papers relating to Ireland, James I, 1606-1608 (1874), no. 634, p. 464 prints each plain phrase above its number run",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "transcription",
+   "published reading"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Craig Vander Galien (CraigVG) found the printed plain text and raised the point in issue #1971.",
+  "tools": [
+   "Python (pairs.py)"
+  ],
+  "models": [
+   "unknown"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-12",
+  "last_date": "2026-12-13"
+ },
+ "solution": [
+  {
+   "date": "2026-12-12",
+   "kind": "literature search",
+   "what": "Issue #1971 (CraigVG, AI-found, disclosed): the calendar's no. 634 prints the plain phrases above the number runs, so catalogue 1040 was not unread.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "verification",
+   "what": "Internet Archive OCR of the calendar read: four runs of 14, 16, 18 and 8 numbers, each phrase with exactly as many letters as numbers; a table from the 56 pairs has three numbers (14, 26, 36) with two letters each, 53 of 56 positions fit one table (pairs.py). The original (TNA SP 63/223 f. 69) was not seen.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "method": "read from existing decipherment",
+  "method_basis": "The 1874 calendar prints the contemporary decipherment (plain phrases) with the numbers; the pairs were recounted here and a table rebuilt from them. Nothing was cryptanalysed.",
+  "contribution": [
+   "none"
+  ],
+  "class": "already solved",
+  "key": "partial",
+  "verification": [
+   "key confirms"
+  ],
+  "notes": "Found already read in print by others; nothing added beyond the recount. The catalogue entry was removed on 13 Dec 2026 and no page was written.",
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "pointer",
+    "note": "Found that the calendar prints the plain phrases with the numbers, so the catalogue's 'prints the numbers unread' was wrong (issue #1971; AI-found, disclosed).",
+    "date": "2026-12-12",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/1971"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "The contemporary decipherment of SP 63/223 no. 69, printed in the calendar of 1874; the original was not seen."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "sp63-223-69",
+    "label": "Chichester to Salisbury, 7 April 1608 (calendar no. 634)",
+    "state": "not prose",
+    "language": "en",
+    "transcription": "texts/calendar_no634.txt",
+    "decryption": "texts/calendar_no634.txt",
+    "summary": "Four short number runs in a letter on the Earl of Tyrone's flight and Sir Garret Moore: 'The partie named to have had the Lord Chancellors mony was his weife', as printed with the numbers in the Calendar of State Papers, Ireland, James I (1874)."
+   }
+  ]
+ }
+}
