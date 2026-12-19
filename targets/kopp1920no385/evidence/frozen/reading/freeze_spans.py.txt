@@ -1,0 +1,18 @@
+"""Attach one-based coordinates to the first-pass reading."""
+import csv
+from pathlib import Path
+
+root = Path(__file__).resolve().parent
+stream = (root / "projection.frozen.txt").read_text().strip()
+with (root / "reading.cold.tsv").open() as file:
+    rows = list(csv.DictReader(file, delimiter="\t"))
+assert "".join(row["literal"] for row in rows) == stream
+start = 1
+with (root / "spans.frozen.tsv").open("w", newline="") as file:
+    writer = csv.writer(file, delimiter="\t", lineterminator="\n")
+    writer.writerow(["start", "end", *rows[0].keys()])
+    for row in rows:
+        end = start + len(row["literal"]) - 1
+        writer.writerow([start, end, *row.values()])
+        start = end + 1
+print("Frozen", len(stream), "positions across", len(rows), "spans")

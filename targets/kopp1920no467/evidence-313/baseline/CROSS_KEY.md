@@ -1,0 +1,5 @@
+# Same service figure test on Kopp wire 313
+
+12 December 2026. The 16 October 1920 dispatch on Warsaw part 6 pp. 105–106 and 11 November 467 both end in 41999. That suggests a direct test of shared column order. It also has an obvious rival explanation. The first two digits may be a check or selector while the last three describe the body length.
+
+Before opening the full 313 body or its transcription, freeze the provisional width-25 order from 467 after the 999-position fit. Apply it once to the first continuous 313 transcription, including all uncertain slots, without adjusting length or shifting positions. Score under the same frozen transliterated Russian model. For a screen pass require a per-position score above 0.35, better than all 999 fixed-mask letter shuffles and all 999 permutations of the frozen column order. Check for coherent Russian independently before advancing any result. A miss only rejects direct transfer to this particular transcript. Later refits or length variants are exploratory.

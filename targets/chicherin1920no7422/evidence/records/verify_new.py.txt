@@ -1,0 +1,35 @@
+exec(open('control.py').read().split('def trial')[0])
+for n in (6705,6887,6888):
+ fs=P(str(n)+'v')
+ label,lo,hi,num,it,reps,gap=P(str(fs)+'.jobs').read_text().split()
+ gap=int(gap)
+ raw=P('streams/'+label+'.txt').read_text().strip()
+ base=P('../solve_ink%d_2026-12-12/%d.txt'%(n,n)).read_text().strip()
+ if n==6705:assert raw==base.replace('OQSE','?OQSE').replace('TVIN','?TVIN')
+ else:
+  groups=[a['group'] for a in csv.DictReader(open('../solve_ink%d_2026-12-12/'%n+('6887-ledger.tsv' if n==6887 else 'groups.tsv')),delimiter='\t')]
+  assert ''.join(groups)==base
+  j=int(label[-1])
+  assert raw==''.join(g[:j]+g[j+1:] if len(g)==6 else g[:j]+'?'*(5-len(g))+g[j:] for g in groups)
+ rows=list(csv.reader(open(str(fs)+'.tsv'),delimiter='\t'))
+ assert sorted(int(r[1]) for r in rows)==list(range(40))
+ for name,t,w,v,k,s,off in rows:
+  off=int(off);w=int(w)
+  rank=list(map(int,k.split(',')))
+  assert name==label and w==int(lo)==int(hi) and sorted(rank)==list(range(w))
+  enc=''.join(s[rank.index(i)::w] for i in range(w))
+  assert enc[off:off+gap]=='?'*gap and off%5==0
+  original=enc[:off]+enc[off+gap:]
+  assert collections.Counter(original)==collections.Counter(raw)
+  assert [i for i,x in enumerate(original) if x=='?']==[i for i,x in enumerate(raw) if x=='?']
+  assert abs(float(v)-score(s))<6e-6 and reorder(enc,rank)==s
+  if t=='0':
+   assert original==raw
+   assert s==P(str(n)+'.projection.txt').read_text().strip() and k==P(str(n)+'.key').read_text().strip()
+   vals=[]
+   for a in range(len(raw)+1):
+    new=reorder(raw[:a]+'?'*gap+raw[a:],rank)
+    vals.append((score(new),a,new))
+   vals.sort(reverse=True)
+   P(str(n)+'-offsets.tsv').write_text(''.join(f'{a}\t{sc:.8f}\t{out}\n' for sc,a,out in vals))
+   print(n,len(base),len(s),w,off,score(s),max(float(r[3]) for r in rows if r[1]!='0'),vals[0][1],sum(len(set(c))==1 for c in zip(*(x[2] for x in vals[:5]))),sep='\t')

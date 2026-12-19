@@ -1,0 +1,9 @@
+# A provisional reading of the fitted projection
+
+The 266 letters and masks in [decryption.txt](decryption.txt) preserve the preferred projection exactly. The Cyrillic below restores spelling, spaces and punctuation. Brackets mark especially uncertain phrases and names. The ledger marks every editorial restoration in Latin characters and shows the unresolved segments. [Span ledger](evidence/reading-spans.tsv) · [First independent reading](evidence/first-reading.md)
+
+**Russian.** Передайте следующее Бронскому [в Вену?], двоеточие. По поручению товарища Троцкого прошу озаботиться отправкой в Москву принадлежащей ему библиотеки. Стоп. Часть библиотеки может быть выслана с курьером [Скуркой?], который выехал к вам [на днях?], а остальная со следующим курьером. Стоп. [Канторович?]
+
+**English.** Pass the following to Bronsky [in Vienna?]. At Comrade Trotsky's request, please arrange for his library to be sent to Moscow. Stop. Part of the library can go with the courier [Skurka or Skurko?], who left for you [a few days ago?], and the rest with the next courier. Stop. [Kantorovich?]
+
+The first projection has `BRONSK?MU VXYENU` where the second reading of the same typescript gives `BRONSKOMU VXVENU`. The first has `SKURG?ROM X SKURKOI X` and the second gives `SKURGEROM X SKURKOI X`. The shared spelling `SKURKOI` is compatible with an instrumental form of the courier's surname. Its nominative and identity remain open. The second reading gives `KANTOROV?CH` at the close, with the unknown at a supplied position. The first gives `KANTOROV?CB`. Kantorovich's documented courier role helps explain the proposed form and does not identify the writer of the inner message. [Second image reading at the held order](evidence/cold-transfer.tsv) · [Context sources](evidence/history-sources.tsv)

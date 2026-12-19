@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "target": "chicherin1920no7422",
+  "title": "Chicherin’s SALAMBO dispatch 7422 to Kopp, on Archbishop Ropp and Catholic Church talks, 2 November 1920",
+  "documents": [
+    {
+      "id": "6887",
+      "read": "not read",
+      "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 6, ff. 589–590, PDF pp. 7–8",
+      "date": "2 November 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Georgy Chicherin, Moscow to Viktor Kopp, Berlin",
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "The routing, office marks, service figure 00846 and signed close are clear. Earlier October material is a separate historical comparator."
+      },
+      "length": {
+        "tokens": 837,
+        "distinct": 26,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=7",
+        "image_quality": "fair",
+        "notes": "GPT-6.2 Sol (high) transcribed two sheets and reviewed glyphs in crops. The revised body has 837 positions including nine masked ink letters. The earlier version and eight positions of change are preserved."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Provisional ragged 28-column transposition on an 846-cell model of the 837-position SALAMBO witness.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "not applicable",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12",
+    "human_role": "Andrew Beling directed the work. GPT-6.2 Sol (high) transcribed the scans, froze the projection-only reading, compared the documentary evidence and reran the dossier. GPT-6.3 Astra (high) coordinated the work and ran the column searches and controls.",
+    "models": [
+      "GPT-6.2 Sol (high)",
+      "GPT-6.3 Astra (high)"
+    ],
+    "attack": "ciphertext-only",
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "The catalogue, documented print checks and October archive parallels yielded no exact earlier reading of 7422. Full inspection of the 2005 Vatican correspondence article remains open."
+    },
+    "tools": [
+      "Seeded simulated annealing with ragged columns and conjectural gap",
+      "Russian transliteration four-grams",
+      "Fixed-rank positional replay"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "result": "worked",
+      "what": "Froze 837 observed positions in 168 groups, compared eight positions with the earlier body, and retained nine uncertain ink glyphs."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "result": "failed",
+      "what": "Earlier unframed and fixed width-26 tests did not produce a stable reading. Preserve the archived weaker early-framing results alongside those misses."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "result": "partial",
+      "what": "At width 28, the winning revised test appends four group masks, omits the recorded W of HSAYWS from the model and adds six masks at offset 655. Width and framing were selected on this ciphertext."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "result": "worked",
+      "what": "Observed score 0.87905762 versus −0.17926763 for the strongest of 39 shuffled refits at the selected layout and width."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "result": "partial",
+      "what": "Froze an independent Russian and English proposal, then compared the Berlin instruction with 7423 and the topic with the earlier October Ropp records. The archived position runs include restorations."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "result": "partial",
+      "what": "At fixed rank, offset 656 reaches 0.88042383, slightly above the group boundary at 655. Across the top five alternatives 838 of 846 projection cells agree. This diagnostic does not confirm a physical gap."
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Provisional order fitted from the 837 recorded positions under an 846-cell frame suggested by the service figure. The frame adds ten unknown positions and excludes one literal W.",
+    "key_file": "key.json",
+    "key_evidence": "The inverse replays every framed position and the fit exceeds the 39 selected-layout shuffles. Earlier October papers corroborate the Ropp topic and credential context only.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "matched control"
+    ],
+    "validation": {
+      "date": "2026-12-12",
+      "verdict": "weak",
+      "model": "Marginalized Russian-transliteration four-gram log-likelihood ratio",
+      "file": "recovery/6887v.tsv",
+      "tokens": 846,
+      "score": 0.87905762,
+      "notes": "The trial conditions were selected on the historical input. Maximum shuffle −0.17926763 among 39 runs at width 28 and the selected framing. Offset alternatives tested with the same fitted order."
+    },
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "identification",
+        "date": "2026-12-08",
+        "note": "The Warsaw witness and its numbered continuation were identified in the catalogue.",
+        "source": "https://cyphersolver.com/solve/6887.html"
+      },
+      {
+        "who": "gemini4carbon",
+        "role": "pointer",
+        "note": "tttzqw with Gemini 4 Carbon published the frozen corpus, transliteration tool and related columnar controls that underpin the general reference model.",
+        "source": "https://github.com/dbourdeau/cyphersolver/tree/main/targets/stomoniakov1921"
+      },
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "note": "Prior related SALAMBO editions contribute period model training text only.",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/1890"
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-12",
+        "note": "With AI agents, supplied both ink freezes, the crop revisions and the complete two-sheet group ledger.",
+        "source": "evidence/frozen/ink/6887-ledger.tsv"
+      },
+      {
+        "who": "ajbeling",
+        "role": "solution",
+        "date": "2026-12-12",
+        "note": "With AI agents, fitted the provisional 28-column order and made a separately reviewed, marked reading.",
+        "covers": "provisional width-28 order for dispatch 7422",
+        "source": "RECOVERY.md"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Framing, inserted cells and gap placement",
+        "blocker": "workable",
+        "detail": "The simulated length is motivated by 00846. Adjacent 656 slightly outscored group boundary 655 under the same order. The space between HOWNI and MITOA gives no visible gap."
+      },
+      {
+        "item": "Opaque opening, closing condition and restorations",
+        "blocker": "workable",
+        "detail": "A parallel wire or clear copy would adjudicate the possible instruction at PUHTG and the damaged ending. The exact scope of the 2005 edition remains to be checked."
+      },
+      {
+        "item": "Independent reuse at fixed order",
+        "blocker": "not-attempted",
+        "detail": "Neighboring serials have separate routing and closes. No fitting verification on an independent matching wire is recorded."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "6887",
+        "label": "Provisional projection of Chicherin’s SALAMBO dispatch 7422",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "ciphertext.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading-ru.md",
+        "translation": "translation.md",
+        "summary": "The provisional reading discusses Archbishop Ropp, papal authority and conditions for Catholic Church talks.",
+        "note": "The projection has fourteen contiguous editorial runs including restorations. The adapter only checks selected literal anchors and leaves the remainder open. No prose coverage fraction is claimed."
+      }
+    ]
+  }
+}

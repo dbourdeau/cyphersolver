@@ -1,0 +1,80 @@
+from pathlib import Path as P
+import csv,hashlib,collections,itertools
+from array import array
+from river import reorder
+def tabfile(name):return list(csv.reader(open(name+'.tsv'),delimiter='\t'))
+model=P('../wire_release_2026-12-12/rebuild-raion1921no946-1/marginal.bin')
+assert hashlib.sha256(model.read_bytes()).hexdigest()=='652fda4e9fc7105b1afcfc4b7ab52ef19d8b476171c51a4e52efc3ed791bcb0c'
+weights=array('f')
+with model.open('rb') as f:weights.fromfile(f,27**4)
+def score(s):
+ a=19682;v=0
+ for c in s:
+  a=a*27+(26 if c=='?' else ord(c)-65);v+=weights[a];a%=19683
+ return v/len(s)
+def get(p):return P(p).read_text().strip()
+def inject(s,k):
+ for i in sorted(k,reverse=True):s=s[:i]+'?'*5+s[i:]
+ return s
+def rank(n):return list(map(int,get(n+'.key').split(',')))
+def baseline(n):return get('streams/'+n+'.txt')
+def verify(f,tag,stem):
+ src=baseline(tag);rows=[r for r in tabfile(f) if r[0]==tag]
+ assert sorted(int(r[1]) for r in rows)==list(range(40))
+ for name,t,w,v,k,s,*other in rows:
+  order=list(map(int,k.split(',')));w=int(w)
+  assert sorted(order)==list(range(w))
+  cipher=''.join(s[order.index(j)::w] for j in range(w))
+  if other:
+   offsets=list(map(int,other[0].split(',')))
+   if f=='fv':
+    pos=offsets[0]
+    witness=src[:pos]+src[pos+5:]
+   else:
+    witness=inject(src,offsets)
+  else:witness=src
+  assert abs(score(s)-float(v))<6e-6
+  assert len(cipher)==len(witness)
+  assert [i for i,c in enumerate(cipher) if c=='?']==[i for i,c in enumerate(witness) if c=='?']
+  if f!='fv':assert collections.Counter(cipher)==collections.Counter(witness)
+  else:assert not collections.Counter(cipher)-collections.Counter(src)
+  if t=='0':
+   assert cipher==witness
+   assert order==rank(stem)
+   assert reorder(witness,order)==s==get(stem+'.projection.txt')
+   if f=='fv':assert pos==295
+   if f=='threefull':assert sorted(offsets)==[115,115,310]
+   print(stem,len(src),len(witness),w,round(score(s),6),max(float(r[3]) for r in rows if r[1]!='0'),len(rows),sep='\t')
+def verify_source():
+ for n in ['6695','6696']:
+  groups=get(n+'.rows').upper().split()
+  assert ''.join(groups)==baseline(n+'original')
+  if n=='6695':
+   trial=''.join(('?'+g if len(g)==4 else g[1:] if len(g)==11 else '' if g=='IJX?SZX' else g) for g in groups[:-1])+groups[-1]
+   tape=baseline('6695g0')
+   assert tape[295:300]=='X?SZX' and trial==tape[:295]+tape[300:]
+  else:
+   trial=''.join((g+'?' if len(g)==4 else g[:5] if len(g)==6 else g) for g in groups[:-1])+groups[-1]
+   assert trial==baseline('6696g4')
+ for n in ['6892','6893']:
+  assert ''.join(get(n+'.groups').split())==baseline(n+'ink')
+  assert get('../solve_ink_repeats_2026-12-12/'+n+'.txt')==baseline(n+'ink')
+ assert baseline('6892pad4')==baseline('6892ink').replace('SVSP','SVSP?')
+def stable(rows):
+ return sum(len(set(x))==1 for x in zip(*rows))
+if __name__=='__main__':
+ verify_source()
+ for a in [('fv','6695g0to999','6695.revised'),('deep','6696g4','6696'),('f','6893ink','6893'),('threefull','6892pad4','6892')]:verify(*a)
+ three=[row for row in tabfile('three') if row[1]=='0']
+ assert len(set(row[4] for row in three))==1
+ print('stable across three pad sites',stable([r[5] for r in three]))
+ k=rank('6892');s=baseline('6892pad4')
+ for i in (0,2):
+  trials=[]
+  for x in range(len(s)+1):
+   off=[115,115,310];off[i]=x
+   r=reorder(inject(s,off),k)
+   trials.append((score(r),x,r))
+  trials.sort(reverse=True)
+  print('one moving band',i,'best',trials[0][1],'score',trials[0][0],'stable in top five',stable([t[2] for t in trials[:5]]))
+  P('band'+str(i)+'.tsv').write_text(''.join(f'{j}\t{v:.8f}\n' for v,j,_ in trials))
