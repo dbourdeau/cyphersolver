@@ -1,6 +1,6 @@
 # penaranda1649: extension K2c of the Albornoz embassy cipher, from the Count of Peñaranda's letters of 1649-1650 (AHNOB Osuna)
 
-Status: **key extension, frozen and measured once, not read: every letter used already carries its decipherment of the time.** Class: not read (decoded, not read). Method: key recovered based on adjacent plaintext. No `reading_review` is recorded and none is claimed.
+Status: **key extension, frozen and measured once, not read: every letter used in the measure already carries its decipherment of the time.** One letter that has none, letter E of PARES 3939339, is **read in part** (76.0 % sure words, under the 95 % bar; `letter_E/`). Class: not read (decoded, not read) for the key and the measured letter. Method: key recovered based on adjacent plaintext. No `reading_review` is recorded and none is claimed.
 
 Credit: Archivo Histórico de la Nobleza (Toledo), fondo Osuna, via PARES (images consulted, **none in this folder**; text transcriptions with unit and image numbers only). The decipherments of the time that accompany each letter are the reference. The base cipher K2 is `targets/albornoz1648` (Brice Dudout, merged); this folder only extends it. Transcriptions, K2c and measure: Brice Dudout with Claude agents.
 
@@ -40,12 +40,12 @@ K2c is the K2 table (cipher of the Albornoz embassy, 1648-49) plus the K2b addit
 
 ## Files
 
-`profile.json`, `NOTES.md`, `keys/K2c_penaranda1649_FROZEN.tsv`, `tools/k2c.py`, `PREREG-K2c.md`, `PREREG-K2c.tsq`, `PREREG-K2c.tsr`, `PREREG-K2c_DigiCertTrustedRootG4.pem` (the public root certificate), `mesure-K2c/` (held-out cipher and plain transcriptions, hashes, result), `training/` (eight transcription files), `replay_penaranda1649.py`, `SHA256SUMS`. Text only; nothing derived from an image.
+`profile.json`, `NOTES.md`, `keys/K2c_penaranda1649_FROZEN.tsv`, `tools/k2c.py`, `PREREG-K2c.md`, `PREREG-K2c.tsq`, `PREREG-K2c.tsr`, `PREREG-K2c_DigiCertTrustedRootG4.pem` (the public root certificate), `mesure-K2c/` (held-out cipher and plain transcriptions, hashes, result), `training/` (eight transcription files), `letter_E/` (transcription of letter E, raw decode with the frozen key, post-freeze sign hypotheses, partial reading), `replay_penaranda1649.py`, `SHA256SUMS`. Text only; nothing derived from an image. The reading of letter E is not covered by the measure: it was made after it, with the key unchanged (sha256 5f44e0a0...893b7d), and nothing in it was timestamped.
 
 ## Remaining gaps
 
 - K2c values that disagree with `albornoz1648` (74, 57, 58, 59, 26) - blocker: workable; a gloss in another letter would decide whether they are another hand or errors.
-- signs left open in `albornoz1648` (underlined A, 124, the cross-11) are not in these letters; letter E of PARES 3939339 (images 63-69) has no decipherment of the time - blocker: no-key-material.
+- signs left open in `albornoz1648` (underlined A, 124, the cross-11) are not in these letters; letter E of PARES 3939339 (images 63-69) has no decipherment of the time - blocker: no-key-material; it was read in part with the frozen key (`letter_E/reading_E.md`), 12.4 % of its words resting on post-freeze sign values that only a piece of the same hand with a decipherment of the time could check.
 - what K2c alone adds over K2 + K2b on the held-out letter is not isolated, and no second reader has checked the transcriptions - blocker: workable; a K2 + K2b baseline on the same letter, or a fresh letter under a new PREREG.
 
 ## Escalation

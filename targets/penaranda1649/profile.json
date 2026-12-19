@@ -71,6 +71,40 @@
    "country": "Spanish Netherlands (Low Countries)",
    "language": "Spanish",
    "cleartext_in_document": "separate passages"
+  },
+  {
+   "id": "osuna-ct11-d4-letterE",
+   "shelfmark": "Archivo Histórico de la Nobleza, OSUNA,CT.11,D.4 (PARES 3939339), letter E: copy of a letter to the Count of Peñaranda, Paris, 24 [month?] 1649; cover image 63, cipher images 64-69, no decipherment of the time",
+   "date": "24 [7bre or 9bre?] 1649",
+   "year": 1649,
+   "route": "Count of 'Fuansemberg'(?) (Paris) -> Count of Peñaranda",
+   "places": {
+    "from": "Paris",
+    "to": "Brussels"
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None: no decipherment of the time is filed with this letter.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 2226,
+    "unit": "mixed",
+    "measured": false,
+    "file": "letter_E/T-E-cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Model reader (Claude Opus 5.5 agent) on PARES images, after the K2c measure; 12 forms corrected after a review sheet answered by Brice Dudout from the page (3 hidden controls right). No image in this folder.",
+    "image_quality": "fair",
+    "notes": "42 transcribed lines carry a doubtful token; images about 1,050 px wide."
+   },
+   "read": "read in part",
+   "country": "France",
+   "language": "Spanish",
+   "cleartext_in_document": "none"
   }
  ],
  "system": {
@@ -173,7 +207,7 @@
    {
     "item": "signs left open in albornoz1648 (underlined A, 124, X11) not found in these letters; letter E (PARES 3939339, images 63-69) has no decipherment of the time",
     "blocker": "no-key-material",
-    "detail": "letter E was read in part with the frozen key (76% sure words, post-measure, not filed here)."
+    "detail": "letter E was read in part with the frozen key after the measure (letter_E/reading_E.md: 76.0 % sure words, 12.4 % restored on post-freeze sign values that no piece of the same hand can check)."
    },
    {
     "item": "the extension is not isolated by the measure; no second reader of the transcriptions",
@@ -181,7 +215,7 @@
     "detail": "a baseline with K2 + K2b alone on the same held-out letter would show what K2c adds; it was not computed and the measure is not repeated."
    }
   ],
-  "notes": "Key extension only, not read. The measure passed for the key as a whole (0.881 against 0.487); what K2c alone adds is not isolated.",
+  "notes": "Key extension, not read, for the letters that carry a decipherment of the time. Letter E, which has none, is read in part (76.0 % sure words, under the 95 % bar) in letter_E/. The measure passed for the key as a whole (0.881 against 0.487); what K2c alone adds is not isolated.",
   "fraction_read": 0,
   "fraction_read_method": "estimated",
   "fraction_read_source": "no reading claimed; every letter used carries its decipherment of the time.",
@@ -197,6 +231,18 @@
     "language": "es",
     "state": "decoded, not read",
     "summary": "Decoded text (normalised letters) and the plain copy side by side in MESURE-K2c.txt; the letter reports on the Duke of Lorraine and the conditions offered for peace with France."
+   },
+   {
+    "doc": [
+     "osuna-ct11-d4-letterE"
+    ],
+    "label": "Letter E (Paris, 24 [month?] 1649, to the Count of Peñaranda): read in part with the frozen K2c, no decipherment of the time to check it",
+    "transcription": "letter_E/T-E-cipher.txt",
+    "decryption": "letter_E/reading_E.md",
+    "language": "es",
+    "state": "read in part",
+    "summary": "934 words: 710 sure (76.0 %), 46 probable, 116 restored (post-freeze sign values, not validated), 62 unresolved; sure + probable 80.9 %, under the 95 % bar. The Venetian ambassador's report to the author on Mazarin, the meeting with Peñaranda, Catalonia and a truce; Italian postscript. No second reader. The raw decode with the frozen key is letter_E/DECODE-E-frozen-key.txt.",
+    "translation": "letter_E/reading_E.md"
    }
   ],
   "key_evidence": "K2c applied once to the 2080 tokens of the letter of 5 April 1650 (PARES 3939349): score 0.881, best of 200 controls 0.487, PREREG timestamped by DigiCert on 8 Dec 2026 at 21:50:43 GMT before 3939349 was opened."
