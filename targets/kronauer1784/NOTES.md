@@ -1,6 +1,6 @@
 # kronauer1784 — Kronauer's Masonic album, OeNB Cod. Ser. n. 4832
 
-Status: in progress (status line added 9 Dec 2026). fol. 28r: key recovered from the ciphertext; 72 of 85 words secure (0.847), 11 probable and 2 unresolved, so under the read bar. The other cipher entries of the album are not read (fol. 31r; fol. 24r read in part in the sibling `kronauer1784b`; fol. 37r, 51r, 78v not yet located).
+Status: read (18 Dec 2026; earlier status line of 9 Dec: in progress, 72 of 85 words secure). fol. 28r: 84 of 85 words secure (0.988), one item with a hole (the year 5?85); a second transcription and a blind sheet (PR #2593) settled the 11 probable words and the surname (section "Second transcription"). The other cipher entries of the album are not read (fol. 31r and 78v short names; fol. 24r in the sibling `kronauer1784b`; fol. 37r and 37v are clear Latin and Greek, fol. 51r not yet located).
 
 Lead: catalogue 2836 (Daniel Bourdeau, OeNB deep sweep). Album ('Stammbuch für einen Freimaurer', Johann Georg Kronauer), Vienna 1783-91, II+82+1 leaves, 110 x 166 mm; contributors include Mozart (fol. 41r), Gemmingen, Born, Alxinger, Blumauer, Ratschky (Nettl 1957).
 
@@ -46,27 +46,50 @@ Spelling: ä ö ü = ae oe ue; no q ('bekuem'); 'Pallast', 'Republick', 'Thun', 
 - No pre-registered held-out test: about 400 signs, the only text in this system in the album, and the key was built on the whole page. 75 words of continuous German lie far beyond the unicity distance of a simple substitution (about 30 letters). validation.tsv (418 tokens, 37 types, model de-1740s) is ready for docs/_validate.py; not run by the contributor (no numpy).
 - Prior art: catalogue 2836 vetting (DECODE, Tomokiyo, Lasry, Nettl, Mozart documents) and this repository: no reading of the cipher entries.
 
-The coverage count in reading_f28r.md is 72/85 secure, 11 probable and 2 unresolved. The presumed word `wenige` has an unread sign in the raw decryption. The surname is unidentified. The year 1784 in the profile is taken from fol. 31r; fol. 28r reads Oct. 178?.
+The first reading's count was 72/85 secure, 11 probable and 2 unresolved; after the second transcription it is 84/85 (reading_f28r.md). The year field 1784 in the profile is taken from fol. 31r; fol. 28r reads Oct. 5?85, a Masonic year.
+
+## Second transcription (PR #2593, 16-18 Dec 2026)
+
+William L. L. Williams V, with the Duet agent (Anthropic Claude) and Claude (Anthropic Claude Opus 5.5, lead), made a second transcription of fol. 28r from the OeNB image (canvas index 64) and solved it (not certified independent: see the last item of this section). It was first filed as a separate folder, `targets/kronauer2836` (PR #2593), whose prior-art note said that no folder, claim or PR existed for catalogue 2836. That was wrong: this folder (merged 29 Nov, #733) and `kronauer1784b` were on main and in our branch's base, and our search missed them. The work is moved here at the maintainer's request (review of 17 Dec 2026).
+
+- `transcription_f28r_pass2.txt`: the second transcription, written in this folder's codes (it was made with labels S01-S23; map: S01 E, S02 B, S03 C, S04 A, S05 U, S06 F, S07 G, S08 H, S09 J, S10 and S15 K, S11 L, S12 M, S13 N, S14 Q, S16 R, S17 S, S18 T, S19 O, S21 W, S22 Z/Y, S23 y; capitals as +; date digits D1, D3). It reached the same key; `key.json` is unchanged except for the two date digits D1 = 5 and D3 = 8.
+- `decode_f28r_pass2.py` writes `decryption_f28r_pass2.txt` from it with key.json.
+- `compare_f28r.md`: the two readings word by word. They differ in six places; the image and the blind sheet decide each (bekuem and beherscht were checked on the OeNB image at 4x on 18 Dec 2026).
+- `williams_blindcheck_20261217/`: blind sheet KR, 37 questions on crops of fol. 28r with no expected reading shown; the answer key was hashed (SHA-256 73c80b9f...) and stored before the sheet was built; reader 1 (W. L. L. Williams V) answered blind: check item right, 31 of 35 scored items as expected; the four others were taken into the reading.
+- `control_f28r.py` (`control_f28r_out.txt`): 84 of 84 words with key.json; 5000 random keys, mean 0.01, maximum 3.
+- Where the two transcriptions differ, the reading follows the image; `transcription_f28r.txt` and `decryption_f28r.txt` are kept as the first reading filed them (its decryption has beherrscht and the unread places).
+- What we had in view (asked by the maintainer, 17 Dec): both this folder and `kronauer1784b` were in the repository clone the Duet agent worked in, from 16 Dec 13:46 ET, before it claimed catalogue 2836 (19:03 ET) and read fol. 28r (about 19:15 ET). Its notes record no opening of either folder or of issue #1738, but file access times show tree-wide searches that read the files of `kronauer1784b` on 16 Dec at 16:18 and 16:50 ET, before the claim, and the files of this folder on 17 Dec at 20:00 ET, after both readings; what those searches printed is not recorded. Our gate searched by catalogue number only, which is why PR #2593 said no folder existed. So the second transcription cannot be certified independent of this folder. What does not depend on that: the blind sheet KR (its reader had seen no reading), the OeNB image checks of 18 Dec (bekuem, beherscht) and the random-key control.
 
 ## Other cipher entries in the album (not read)
 - fol. 31r (25 Sep 1784): 'Hier liegt der Hund begraben … Seinem Freund und B.: gewidmet von' + a name of 5 + 7 square signs (pigpen family with inner strokes, not the dotted standard pigpen) + 'L.: M.: der ☐ …, K.K. Börse u. Wechsel Censal'.
 - fol. 24r: three short vertical lines of angle, triangle, circle-dot, cross and division signs, beside a drawing of an obelisk. Read in part by Youngwoo Yoon (issue #1738, 10 Dec 2026), a different key: filed as the sibling `kronauer1784b`.
 - fol. 37r, 51r (Epstein von Ankersberg's signature), 78v: not yet located among the canvases.
 
+## Transcription doubts
+
+- B (one sign for b and p, 17 places) - read: b or p as the word needs (Pallast, preist, Schoepfer, Tempel, Paul, gepraegt; Republick has both); checked: image, decode, transcription; both transcriptions give one sign, so no eye can separate them.
+- O for v (Allvater, von) - read: v; checked: image, decode, transcription; the u sign stands for v as in German hands of the time (blind sheet KR item 32: a loop, not a plain stroke).
+- K, 3rd sign of bekuem (line 2) - read: k; checked: image (OeNB, 4x, 18 Dec 2026), decode, transcription; the second transcription first read a q-like form; it is the lambda-like k of Kunst and Kinder. The writer has no q.
+- R count in beherscht (line 5) - read: one r; checked: image (4x, 18 Dec 2026), decode, transcription; the first transcription has two.
+- G, 5th sign of wenige (line 1) - read: g; checked: image, decode, transcription; the first transcription left it unread (a flourished 8 between t and g); the second gives the g sign.
+- y, 4th sign of freye (heading) - read: y; checked: image, decode, transcription; blind sheet KR item 29: not the z of "zu".
+- Z and Y (zur, zu, Gesetze, Herz, ganzes) - read: z; checked: image, decode, transcription; the first transcription separates a 5-like Y in zur/zu, the second did not; both give z.
+- W, 4th sign of Malwieur (signature) - read: w; checked: image, decode, transcription; blind sheet KR items 24 (8 signs), 26 (= the W of Wien), 27 (differs from l). The first transcription read 9 signs (M…ll…ieur).
+- 2nd digit of the year (date) - read: not read; checked: image, decode, transcription; blind sheet KR items 25, 33-36: 4 signs, 1st = 4th (5-like), 3rd = 8, 2nd a J-like or sideways-V sign.
+- seinen (line 7) - read: seinen; checked: image, decode, transcription; pass B of the first reading and the second transcription read an s first; pass A read einen.
+
 ## Remaining gaps
 
-- fol. 28r, the signer's surname ('Paul M…ll…ieur', 9 signs) - blocker: open-codes; eight of nine letters are proposed from the transcription; the raw decryption does not recover the surname, and the signer remains unidentified (no search of the album's member register, canvases 160-169, is recorded)
-- fol. 28r, the year 178? - blocker: illegible; digits disguised (7 turned, 8 plain); first and last signs alike
-- fol. 28r, the fifth sign of weni?e - blocker: illegible; the reading proposes wenige; the sign, a flourished 8 between t and g, remains open in the raw decryption
-- fol. 28r, the probable words not listed above (the page has 11 probable and 2 unresolved words in all) - blocker: not-attempted; a sign check of those places against the image has not been done after the arbitration of the two passes
-- fol. 31r (square-sign name of 5 + 7 signs) - blocker: not-attempted; a separate entry in the album, not worked (fol. 24r is filed as the sibling `kronauer1784b`, issue #1738)
-- fol. 37r, 51r, 78v - blocker: not-attempted; not yet located among the canvases
+- fol. 28r, the 2nd digit of the year 5?85 - blocker: illegible; a J-like or sideways-V sign that does not match a digit with certainty at 1047 px (blind sheet KR items 35-36); 5785 = 1785 if it is a 7
+- fol. 28r, the signer Paul Malwieur - blocker: open-codes; the name is read (8 signs) but not identified; no member of the album's register matches it so far
+- fol. 31r (25 Sep 1784), a name of 5 + 7 square signs - blocker: too-short; a pigpen-family key different from the title page's (that key gives "mrahr craccig")
+- fol. 78v, a 5-sign pigpen signature - blocker: too-short; the title-page key gives "aqdhh"
 
 ## Escalation
 
-- [ ] siblings: the other cipher entries of the album (fol. 31r, 37r, 51r, 78v) are not worked; fol. 24r is read in part in the sibling `kronauer1784b` (another key)
+- [x] siblings: fol. 24r read in part in the sibling `kronauer1784b` (another key); fol. 37r/37v are clear text; fol. 31r and 78v tried with the title-page pigpen key (fails); fol. 51r (named by the first reading) is not among the cipher places the OeNB catalogue lists (24r, 28r, 31r, 37r, 78v) and was not found as cipher in the second pass
 - [n/a] clear-pages: no clear copy of the fol. 28r text is known in the album
 - [n/a] known-keys: an invented alphabet of Georgian-looking letters; no key sheet is known
 - [x] print: catalogue 2836 vetting (DECODE, Tomokiyo, Lasry, Nettl, Mozart documents) and this repository: no reading
 - [x] key-rebuild: key built by word patterns, then confirmed by a blind second pass reaching the same key and text
-- [ ] retry: the probable and unresolved words not yet retried against the image
+- [x] retry: the probable and unresolved words retried against the image and a blind sheet (PR #2593, 17-18 Dec 2026); only the year's 2nd digit stays open
