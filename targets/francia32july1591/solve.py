@@ -9,12 +9,12 @@ import sys
 import tempfile
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parents[2]))
+sys.path.insert(0, str(HERE.parents[1]))
 from lang import lm
 
 
 def source(record):
-    path = next((HERE.parent / 'francia32/transcription').glob(f'R{record}_*.txt'))
+    path = next((HERE.parent / 'sega1590/francia32/transcription').glob(f'R{record}_*.txt'))
     for line in path.read_text().splitlines():
         if line.startswith('C'):
             label, raw = line.split(' ', 1)
@@ -64,7 +64,7 @@ def search(tokens, work, cutoff=4, seed=5, drop=True):
 
 def control(work):
     # Use a different dispatch as plaintext. The solver never sees this table.
-    path = HERE.parents[1]/'morosini1588/texts/R18_reading.md'
+    path = HERE.parent/'morosini1588/texts/R18_reading.md'
     prose = path.read_text().split('## Reading\n')[1].split('\n##')[0]
     plain = lm.norm(re.sub(r'\[.*?\]', '', prose), 'early', False)
     enc = defaultdict(list)

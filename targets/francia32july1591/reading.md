@@ -97,7 +97,7 @@ the suspicions and the [?] of the [?] and [?make] [?people’s minds]
 The strongest connected passage concerns lack of pay. The figures at C05 give
 *non ha un soldo* directly. At C08 the pairs 57 43 16 37 27 94 54 give
 *Anuersa*. At C11 *scriue Umena che io* is literal. For Umena as Mayenne
-compare [the earlier letter](../NOTES.md). The figures support discussion
+compare [the earlier letter](../sega1590/NOTES.md). The figures support discussion
 of payments but do not establish either sum. C12 has a break even between
 the possible numeral and *mile*. The possible duke at C22 fits the French
 campaign of [Ercole Sfondrati](https://www.treccani.it/enciclopedia/appio-conti_%28Dizionario-Biografico%29/).

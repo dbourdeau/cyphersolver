@@ -7,13 +7,13 @@ import sys
 
 from solve import HERE, first, source, lm
 
-sys.path.insert(0, str(HERE.parents[1] / 'morosini1588'))
+sys.path.insert(0, str(HERE.parent / 'morosini1588'))
 import decrypt as morosini
 
 
 def example(size, codes):
     """Encode from R18 up to the requested digit count, recording skips."""
-    text = (HERE.parents[1]/'morosini1588/texts/R18_reading.md').read_text()
+    text = (HERE.parent/'morosini1588/texts/R18_reading.md').read_text()
     text = text.split('## Reading\n')[1].split('\n##')[0]
     plain = lm.norm(re.sub(r'\[.*?\]', '', text), 'early', False)
     enc = defaultdict(list)

@@ -2,7 +2,7 @@
 
 **17 December 2026 · Key recovered from ciphertext only, partial key.
 Both excerpts are decoded, not read.** The July figures differ from the
-Meister 65 material in the parent folder. The strongest finding is a series
+Meister 65 material in [sega1590](../sega1590/NOTES.md). The strongest finding is a series
 of two-digit homophones shared by the two pages. For instance, 14, 62 and
 73 all give *i*. The word groups 06 *che*, 08 *non* and 09 *et* explain
 several breaks in the automatic output.
@@ -63,7 +63,7 @@ python3 solve.py
 python3 compare.py
 ```
 
-1. [replay.py](replay.py) checks every sign of Gupta’s [source rows](../francia32/transcription/)
+1. [replay.py](replay.py) checks every sign of Gupta’s [source rows](../sega1590/francia32/transcription/)
    against [divisions.txt](divisions.txt), then writes the two line files
    and the ledger. A space divides words, a dot restarts pairing, a plus
    carries the preceding word across a line, and a minus isolates a
@@ -84,7 +84,7 @@ python3 compare.py
    Contextual repairs include 33 = a for *la* and *asai*, 44 = h for *ha*
    and *ho*, and multi-letter groups beyond the search alphabet. The
    editorial divisions and these changes are separate from the search.
-3. The control uses the beginning of [Morosini R18](../../morosini1588/texts/R18_reading.md)
+3. The control uses the beginning of [Morosini R18](../morosini1588/texts/R18_reading.md)
    stripped of bracketed text. It uses the candidate table for encipherment
    only, drawing homophones with seed 881. The long sample has 1,050 groups
    plus 74 nulls to match 2,174 visible signs. The automatic seed 5 run
@@ -95,7 +95,7 @@ python3 compare.py
    synthetic handwriting damage, and the short test assumes the separators.
    The controls were designed after discovery. Neither manuscript is a
    held-out test. Values suggested by 184v, especially 45 and 48, are M.
-4. [compare.py](compare.py) uses the repository’s [Morosini decoder](../../morosini1588/decrypt.py)
+4. [compare.py](compare.py) uses the repository’s [Morosini decoder](../morosini1588/decrypt.py)
    and its order-five Italian model. See [results](comparison.txt) for
    Meister 40 and Lasry’s F22b reconstruction. Clean same-length controls
    built from R18 give 0.962–0.992 character sequence similarity
@@ -103,7 +103,7 @@ python3 compare.py
    that do not fit at the end are skipped and counted. No comparable
    Italian emerged on the July material, either treating q as 9 or skipping
    it. This tests two specific tables, not the entire papal key collection.
-   The earlier [Meister 65 test](../francia32/check.md) is Gupta’s.
+   The earlier [Meister 65 test](../sega1590/francia32/check.md) is Gupta’s.
 
 The shared language model built here used 13,824,688 normalized characters
 from the registered Renaissance and nunciature sources. Corpus availability
@@ -120,3 +120,96 @@ of at least ten digits. The signed-in viewer showed thumbnails but denied both f
 Dates follow Gupta, including the doubtful day and year of 190r. The
 findings here do not confirm attribution to Filippo Sega. New work by
 [BenHammersley](https://github.com/BenHammersley) with Codex (GPT-6).
+
+## Scope and prior art
+
+The [catalogue brief](https://cyphersolver.com/solve/881.html) predates some
+of the evidence. Checked R5612–R5621 record descriptions, the signed-in
+listings, the repository and contributions, [Cryptiana](https://cryptiana.web.fc2.com/code/crypto.htm),
+the [papal cipher study](https://doi.org/10.1080/01611194.2020.1755915)
+through search results, and searches for Francia 32, Filippo Sega, Caetani,
+Paris, 2 July 1591 and editions of the nunciature correspondence. No prior
+July decipherment was located. The full papal article remains an open check.
+The [1593 study](https://doi.org/10.1080/01611194.2018.1503207) concerns
+later documents.
+
+The maintainer review of 18 December 2026 confirmed that DECODE lists both
+R5618 and R5620 as status **N/A**, not public, created in 2023, with no
+decipherment attached.
+
+- R5613 has an existing decipherment on 46r and a Paris witness already
+  treated in [sega1591](../sega1591/NOTES.md). R5621 has one on 230r.
+  [The two clerk texts](../sega1590/francia32/decifrato/) settle those
+  passages for this search. No new solution is claimed for them. Check the
+  discrepant references to 228v and 229v against the volume before changing
+  either.
+- [R5614](../sega1590/francia32/r5614.md) and
+  [R5617](../sega1590/francia32/r5617.md) already have fragmentary key-65
+  output. The rough figures need comparison with the images and the clear
+  passages. No July values were imported there.
+- [R5619](https://de-crypt.org/decrypt-web/RecordsView/5619) lists five
+  pages but the signed-in record showed no thumbnails or attached text.
+  R5612, R5615 and R5616 are outside this target.
+- The reader showed previews for [R5618](https://de-crypt.org/decrypt-web/RecordsView/5618)
+  and [R5620](https://de-crypt.org/decrypt-web/RecordsView/5620). Full
+  images of R5618 P2 and R5620 were denied. The previews are approximately
+  200 pixels wide. They cannot settle digits, marginalia or dates. No
+  image is included. [DECODE conditions](https://de-crypt.org/termsofuse.php).
+
+## Transcription doubts
+
+Positions count source signs from 1 within each Gupta row, including q, with
+one placeholder per unknown span. All doubts were checked against the literal
+output. No full-size image or independent second transcription was available
+to settle them. Each keeps its mark.
+
+- 184v C01 positions 13, 34, 39, 62 and 71, C02 positions 9, 24, 59 and
+  72. All alternate 9 and 8. Skipping them restores pair alignment, e.g.
+  in *pericolose*, but their shapes and null function remain open.
+- 190r C02–04, C06 and C08–14 position 1. Eleven doubtful 1s at the left
+  edge. Several occur at broken words. No blanket deletion.
+- C03 position 16 (4/1), C10 positions 26–28 (3/8, 3/8, 9/3). Broken
+  passages around the proposed *disordini* and before *dupo*.
+- C15 positions 9 (3/9), 12 (lost span), 15 (9/7), 48 (3/9). The last
+  gives 31 = o inside *risponderli* on the first reading. Still doubtful.
+- C21 positions 17 (3/8), 41 (1/9), 53 (3/9), 60 (8/7). The last two
+  affect *progreso*. C23 position 28 (3/7) remains within a long gap.
+- C25 position 68 is the other lost span. C29 positions 1 (1/q) and 26
+  (8/1) affect the join from C28 and the proposed *stare*.
+- All 73 q marks on 190r are retained. The null hypothesis works in
+  *guarnigi–one* but leaves other passages broken. Alternative groupings
+  in the search output have no independent confirmation.
+
+## Remaining gaps
+
+- R5618 and R5620, each hole in [words.tsv](words.tsv) — blocker:
+  needs-physical-access or authorized full-resolution scans to check the
+  transcription. The lengths of the C15 and C25 losses and of undivided
+  runs marked [?] are unknown. No values inferred from a single name
+  or damaged sum have been promoted.
+- Rare pairs, possible nulls and unidentified groups — blocker: open-codes.
+  A parallel witness or another July message would test them. The end of
+  184v and omitted short or clear passages require a complete image review.
+- R5614, R5617 and R5619 — the first two need clear context and sign
+  checks, the third still lacks accessible source material here.
+
+## Escalation
+
+- [x] siblings: compared existing Francia 32 rows and the January witness.
+- [ ] clear-pages: two clerk texts located, full July pages unavailable.
+- [x] known-keys: reviewed and replayed Meister 65, tested Meister 40
+  and Lasry F22b with controls.
+- [ ] known-keys, full article: George Lasry, Beáta Megyesi and Nils Kopal,
+  “Deciphering papal ciphers from the 16th to the 18th Century,”
+  *Cryptologia* 45(6), 479–540 (2021; published online 2020),
+  [DOI 10.1080/01611194.2020.1755915](https://doi.org/10.1080/01611194.2020.1755915).
+  Only search results were checked; the full article and all its tables remain
+  to be checked for a July reading or matching key.
+- [ ] known-keys, remaining Meister tables: the other papal-cipher tables in
+  Aloys Meister, *Die Geheimschrift im Dienste der Päpstlichen Kurie* (1906),
+  remain to be transcribed and tested; only nos. 40 and 65 were checked here.
+- [x] print: searches above, no July text identified; this does not close the
+  full-article check above.
+- [x] key-rebuild: two-digit homophones and function words proposed.
+- [x] retry: tested q handling and frequency cutoffs, revised segmentation,
+  checked the disputed groups, retained gaps and replayed the final files.
