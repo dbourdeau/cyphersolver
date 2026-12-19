@@ -147,13 +147,13 @@
   {
    "date": "2026-12-19",
    "kind": "sibling key",
-   "what": "L2 'e uxe' (3^ Phi L@ 3^) compared with Cotta's four letters in cotta1453b, read with the same key: 'uxe' is spelled Phi L@ = after a d sign (9h or 3) seven times ('lo duxe', 'esso duxe'). The word is 'duxe', the Doge (of Genoa), with the bar over the first 3 that both blind readers saw taken as the encipherer's slip or a misreading; the first letter is marked as corrected ([d]uxe). Agrees with the outside reading of issue #2552, which sees a plain 3.",
+   "what": "L2 'e uxe' (3^ Phi L@ 3^) compared with Cotta's four letters in cotta1453b, read with the same key: 'duxe' decodes six times, five of them as the d sign 9h then Phi L@ = ('lo duxe', 'esso duxe'; R5443, R5444) and once as 3 del L@ ii (R5444). The word is 'duxe', the Doge (of Genoa), with the bar over the first 3 that both blind readers saw taken as the encipherer's slip or a misreading; the first letter is marked as corrected ([d]uxe). Agrees with the outside reading of issue #2552, which sees a plain 3.",
    "result": "worked"
   },
   {
    "date": "2026-12-19",
    "kind": "sibling key",
-   "what": "L6 sign settled as 'como' (B04) re-examined: both blind readers had given it a new token (lead-in, ring, long bar with a wave beneath). Blind reader I (cotta1453b, R5437 L02, R5443 L04 and L17) and reader D (R5499) saw the same sign, read there as 'quando', where the sense wants 'la Signoria Vostra' ('che al tuto ___ debia essere adiutata', feminine). Identified with word sign B11 (arc, v, joined minims; header 'la e vra'): L6 now reads 'de la Signoria Vostra. Gli sia avixo.' Settled after the frozen test, from context, not from a new look at the image.",
+   "what": "L6 sign settled as 'como' (B04) re-examined: both blind readers had given it a new token (lead-in, ring, long bar with a wave beneath). Blind reader I (cotta1453b, R5437 L02, R5443 L04 and L17) saw the same sign (wave below the tail) and took it as 'quando', as did reader D in R5499 (the copy of R5443) at the same places, where the sense wants 'la Signoria Vostra' ('che al tuto ___ debha esse ... adiutata', feminine). Identified with word sign B11 (arc, v, joined minims; header 'la e vra'): L6 now reads 'de la Signoria Vostra. Gli sia avixo.' Settled after the frozen test, from context, not from a new look at the image.",
    "result": "worked"
   },
   {
@@ -261,7 +261,15 @@
     "who": "kubafracek",
     "role": "verification",
     "date": "2026-12-16",
-    "note": "Issue #2552: outside readings of the five further slips of family D (R5496-R5499, R5507), and a proposed revision of the key (dotted lambda g, plain lambda a, la Signoria Vostra, che, ef) and of R5495 (duxe); one AI-assisted reader, DECODE images not checked here. Recorded in NOTES as a proposal: frozen files, counts and read shares unchanged",
+    "note": "Issue #2552: outside readings of the five further slips of family D (R5496-R5499, R5507), and a proposed revision of the key (dotted lambda g, plain lambda a, la Signoria Vostra, che, ef) and of R5495 (duxe); one AI-assisted reader, DECODE images not checked here. Recorded in NOTES as a proposal; the frozen files are unchanged. His 'duxe' (L2) and 'la Signoria Vostra' (L6) were adopted on 19 Dec 2026 after a check against Cotta's sibling letters; the other key changes are not adopted",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2552",
+    "published": true
+   },
+   {
+    "who": "kubafracek",
+    "role": "pointer",
+    "date": "2026-12-16",
+    "note": "Proposed 'duxe' for L2 and la Signoria Vostra (word sign B11) for the sign of L6 (issue #2552); both adopted on 19 Dec 2026 after the same words were found in Cotta's letters with this key (cotta1453b, R5499)",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/2552",
     "published": true
    }
@@ -298,6 +306,7 @@
    "total": 0,
    "tokens_open": 0
   },
-  "fraction_read_unit": "words"
+  "fraction_read_unit": "words",
+  "provenance": "mixed"
  }
 }
