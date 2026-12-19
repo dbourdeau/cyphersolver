@@ -71862,7 +71862,8 @@
     }
    ],
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "OeNB manifest and images not reachable by curl on 19 Dec 2026: api.onb.ac.at manifest and digital.onb.ac.at reset the connection (curl code 000), iiif.onb.ac.at REPO gives 404 for 131F8C5C; the lead is also 'not established as cipher', so it needs the leaf opened in the viewer. (research/vetting_2026-12-19_wave4/vetting_F.json)"
   },
   {
    "id": 6120,
@@ -72266,7 +72267,8 @@
    ],
    "prior_art": "Reported by the finder: catalogue.json, research/leads.json and targets/ on main of 8 Dec 2026 (and DECODE or Cryptiana where the status says so) with no hit. Re-checked here on 8 Dec 2026 with research/archive_sweep_2026-10/known.py on shelfmark, archive id and names: no catalogue entry, lead or target on the same item (related items named in the status).",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "Held by the coordinator, 19 Dec 2026: frame 0442 (M1085) is a bare dictionary-word telegram, but ww1ciphers.com lists the US Department of Justice word code (telegrams between the Attorney General and US Attorneys, 1917-18, /code/us-justice-word-code); the telegram must be compared with that code before it can be called open. Agent F's block (whose lasry field was misplaced) is kept in 7041_block_held.json. (research/vetting_2026-12-19_wave4/vetting_F.json)"
   },
   {
    "id": 7042,
@@ -72460,7 +72462,42 @@
    "verify": "Identify and date the ambassador; rebuild the key from the interlinear pairs; look for passages without a gloss in the volume.",
    "prior_art": "Reported by the finder: catalogue.json, research/leads.json and targets/ on main of 8 Dec 2026 (and DECODE or Cryptiana where the status says so) with no hit. Re-checked here on 8 Dec 2026 with research/archive_sweep_2026-10/known.py on shelfmark, archive id and names: no catalogue entry, lead or target on the same item (related items named in the status).",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting": {
+    "date": "2026-12-19",
+    "by": "dbourdeau with Claude (wave 4 vetting)",
+    "seen": {
+     "kind": "scan",
+     "where": "Gallica openapi.bnf.fr IIIF image at 1500 px, fetched 19 Dec 2026, BnF Francais 15956 (ark btv1b9061293m), views 415 and 432",
+     "extent": "View 415 (f. 410, 23 Sept 1615) and view 432 (f. 427, Du Maurier to Puysieulx).",
+     "cipher": "Letter-like signs and numbers amid French text; on view 432 the plaintext is written above the lines of signs in a contemporary hand ('marquis', 'les Estats', 'prince Maurice' written over the signs)."
+    },
+    "prior_art": {
+     "decode": "decode_search.py Aubery and Maurier: 0 records.",
+     "tomokiyo": "Cryptiana louisxiii has Du Maurier 1616 (Clairambault 369) only.",
+     "lasry": "Du Maurier 1615 not in GL.htm key list.",
+     "edition": "The gloss on the leaf is the decipherment of the time.",
+     "literature": "targets/dumaurier1615 already works the volume."
+    },
+    "key_check": "The key of system A is partly rebuilt in targets/dumaurier1615 from the interlinear glosses.",
+    "duplicates": "Same item as targets/dumaurier1615 (lead 7046 is its source).",
+    "searches": [
+     {
+      "query": "known.py shelfmark 'Francais 15956' with correspondent Maurier",
+      "result": "targets/dumaurier1615 names this volume and lead 7046 as its source."
+     },
+     {
+      "query": "decode_search.py Aubery and Maurier",
+      "result": "Zero DECODE records for the ambassador."
+     },
+     {
+      "query": "opened view 432 (f. 427) at 1500 px",
+      "result": "Interlinear plaintext written above the signs; the cipher was read at the time."
+     }
+    ],
+    "verdict": "read",
+    "closed": "Interlinear decipherment of the time on the leaf (view 432, f. 427, 19 Dec 2026); the volume is already the target targets/dumaurier1615, which rebuilds the key from the pairs. Nothing bare was seen in the lead's ranges."
+   }
   },
   {
    "id": 7047,
@@ -72498,7 +72535,42 @@
    "verify": "Rebuild both tables from the pairs; compare the 1623 table with Tomokiyo’s Du Maurier 1616 (Clairambault 369); look for undeciphered passages.",
    "prior_art": "Reported by the finder: catalogue.json, research/leads.json and targets/ on main of 8 Dec 2026 (and DECODE or Cryptiana where the status says so) with no hit. Re-checked here on 8 Dec 2026 with research/archive_sweep_2026-10/known.py on shelfmark, archive id and names: no catalogue entry, lead or target on the same item (related items named in the status).",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting": {
+    "date": "2026-12-19",
+    "by": "dbourdeau with Claude (wave 4 vetting)",
+    "seen": {
+     "kind": "scan",
+     "where": "Gallica openapi.bnf.fr IIIF image at 1500 px, fetched 19 Dec 2026, BnF Francais 15954 (ark btv1b90612214), views 64 (1609) and 648 (1623)",
+     "extent": "View 64 (Russy to Henri IV, 1609) and view 648 (Du Maurier to Puysieulx, 3 April 1623).",
+     "cipher": "Both pages carry signs and numbers in the lines with the plaintext written between the lines in a contemporary hand ('Roy', 'l'Empereur', 'Mons. le Prince', 'les Imperialistes' above the signs)."
+    },
+    "prior_art": {
+     "decode": "decode_search.py Russy and Maurier: 0 records.",
+     "tomokiyo": "Cryptiana louisxiii: Du Maurier 1616 (Clairambault 369) only.",
+     "lasry": "Russy and Du Maurier 1609-1623 not in GL.htm key list.",
+     "edition": "No edition needed: the glosses are on the leaf.",
+     "literature": "None needed for the verdict."
+    },
+    "key_check": "Table rebuilt for the 1623 system lives in targets/dumaurier1615 as the frozen input of its test B.",
+    "duplicates": "No catalogue entry or target covers fr. 15954 views 62-95 or 647-657 (known.py shelfmark 15954, 19 Dec 2026), but the 1623 table is cited by targets/dumaurier1615.",
+    "searches": [
+     {
+      "query": "known.py shelfmark 'Francais 15954'",
+      "result": "No catalogue entry; only the lead row and a mention in targets/dumaurier1615 of the 1623 table."
+     },
+     {
+      "query": "decode_search.py Russy",
+      "result": "Zero DECODE records for Russy at The Hague."
+     },
+     {
+      "query": "opened views 64 and 648 at 1500 px",
+      "result": "Plaintext written above the cipher on both: 1609 Russy and 1623 Du Maurier were deciphered at the time."
+     }
+    ],
+    "verdict": "read",
+    "closed": "Both seen pages (views 64 and 648, 19 Dec 2026) carry the contemporary interlinear plaintext; the lead's other ranges were not opened. A rebuilt key is a research task, not an unread cipher."
+   }
   },
   {
    "id": 7048,
@@ -72536,83 +72608,42 @@
    "verify": "Compare cipher A1 (Buzanval 1603) with Tomokiyo’s Buzanval 1601 and NA 3.01.14 inv. 2028; rebuild keys from the pairs; look for passages without a gloss.",
    "prior_art": "Reported by the finder: catalogue.json, research/leads.json and targets/ on main of 8 Dec 2026 (and DECODE or Cryptiana where the status says so) with no hit. Re-checked here on 8 Dec 2026 with research/archive_sweep_2026-10/known.py on shelfmark, archive id and names: no catalogue entry, lead or target on the same item (related items named in the status).",
    "ark": "",
-   "scored": "sweep"
-  },
-  {
-   "id": 7049,
-   "counted": true,
-   "year": 1807,
-   "date": "July-October 1806 and June-December 1807",
-   "title": "Bourdeaux, chargé d'affaires at Berlin: 78 pages of despatches in a dotted three-digit code; clear copies found for two",
-   "correspondents": "Bourdeaux → the Dutch foreign ministry",
-   "place": "Berlin → The Hague",
-   "language": "Dutch/French",
-   "region": "Low Countries",
-   "period": "1801-1900",
-   "shelfmark": "Nationaal Archief, 2.01.08 inv. 260",
-   "folio_note": "For example scans 0041 (received 28 Jul 1806) and 0540 (Berlin, 7 Nov 1807).",
-   "status": "Seen 8 Dec 2026. Not read. The Berlin table of 1796-1800 (bourdeaux1799) gives nothing readable here. Not found in catalogue.json, leads.json or targets/. Update 11 Dec 2026 (PR #1882, Craig Vander Galien, with Brice Dudout's scores): two period clear copies found in the same inventory, scans 0038R-0039R and 0541R-0542L, for dispatches 57 and 94, filed as targets/bourdeaux1806 (read from existing decipherment). The other ~74 pages are open; with the two cipher/clear pairs (about 1,250 groups) the Berlin table of 1806-07 can be rebuilt and tried on them.",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "source": "Brice Dudout (with AI agents), TAMIS visual sweep, 8 Dec 2026; issue #1519, recorded 8 Dec 2026 (research/dudout_tamis_2026-12-08_issue1519/)",
-   "cls": "C",
-   "why": "78 pages of Dutch Berlin despatches 1806-07 in a dotted three-digit code; the 1796-1800 Berlin table (bourdeaux1799) does not read them.",
-   "importance": 2,
-   "solvability": 2,
-   "difficulty": 4,
-   "score_note": "Scored by hand from the finder’s report (issue #1519); the images were not opened here.",
-   "verify": "Look for a decipherment or a code book of 1806-07 in 2.01.08 (other inventory numbers) or in the Kingdom of Holland foreign-ministry papers; compare with bourdeaux1808.",
-   "links": [
-    {
-     "label": "Nationaal Archief 2.01.08 inv. 260",
-     "href": "https://www.nationaalarchief.nl/onderzoeken/archief/2.01.08/invnr/260"
+   "scored": "sweep",
+   "vetting": {
+    "date": "2026-12-19",
+    "by": "dbourdeau with Claude (wave 4 vetting)",
+    "seen": {
+     "kind": "scan",
+     "where": "Gallica openapi.bnf.fr IIIF image at 1500 px, fetched 19 Dec 2026, BnF Francais 15952 (ark btv1b90609143), views 396 and 60",
+     "extent": "View 396 (f. 196, Buzanval-period letter with letters and numbers) and view 60.",
+     "cipher": "View 396 is a page of mixed signs and numbers with plaintext French written between the lines in a contemporary hand ('Archiducz', 'Roy d'Espagne', 'Zelande' over the signs); view 60 is clear French."
     },
-    {
-     "label": "Issue #1519 (finder's report)",
-     "href": "https://github.com/dbourdeau/cyphersolver/issues/1519"
-    }
-   ],
-   "prior_art": "Reported by the finder: catalogue.json, research/leads.json and targets/ on main of 8 Dec 2026 (and DECODE or Cryptiana where the status says so) with no hit. Re-checked here on 8 Dec 2026 with research/archive_sweep_2026-10/known.py on shelfmark, archive id and names: no catalogue entry, lead or target on the same item (related items named in the status).",
-   "ark": "",
-   "scored": "sweep"
-  },
-  {
-   "id": 7050,
-   "counted": true,
-   "year": 1800,
-   "date": "1800",
-   "title": "W. Buys (Stockholm) to the Agent of Foreign Affairs: about 71 pages of two- and three-digit code, with clear copies of the time for some despatches",
-   "correspondents": "Willem Buys → the Batavian foreign ministry",
-   "place": "Stockholm → The Hague",
-   "language": "Dutch",
-   "region": "Scandinavia",
-   "period": "1701-1800",
-   "shelfmark": "Nationaal Archief, 2.01.08 inv. 313",
-   "folio_note": "Pairs: N° 110 and N° 18 (clear near scan 0479); without a clear copy: N° 26 (March 1800, scan 0450 right).",
-   "status": "Seen 8 Dec 2026. Two cipher/clear pairs transcribed; no table rebuilt yet. Not found in catalogue.json, leads.json or targets/.",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "source": "Brice Dudout (with AI agents), TAMIS visual sweep, 8 Dec 2026; issue #1519, recorded 8 Dec 2026 (research/dudout_tamis_2026-12-08_issue1519/)",
-   "cls": "A",
-   "why": "Batavian despatches from Stockholm 1800 with clear copies of the time for some of them; Buys’s St Petersburg despatches of 1801-02 (inv. 317-318, used in toulon1803) are a related series.",
-   "importance": 2,
-   "solvability": 4,
-   "difficulty": 2,
-   "score_note": "Scored by hand from the finder’s report (issue #1519); the images were not opened here.",
-   "verify": "Rebuild a table from the pairs (N° 110, N° 18); freeze it and test it once on a despatch with a clear copy not used; then decode N° 26. Compare with the Buys 1801-02 decipherments in inv. 317-318.",
-   "links": [
-    {
-     "label": "Nationaal Archief 2.01.08 inv. 313",
-     "href": "https://www.nationaalarchief.nl/onderzoeken/archief/2.01.08/invnr/313"
+    "prior_art": {
+     "decode": "decode_search.py Buzanval: 0 records.",
+     "tomokiyo": "Cryptiana has Buzanval 1601; the 1603 table is not compared.",
+     "lasry": "Buzanval 1603 not in GL.htm key list.",
+     "edition": "No edition needed; glosses on leaf.",
+     "literature": "The Aerssen 1607 letters of this volume are targets/aerssens1607."
     },
-    {
-     "label": "Issue #1519 (finder's report)",
-     "href": "https://github.com/dbourdeau/cyphersolver/issues/1519"
-    }
-   ],
-   "prior_art": "Reported by the finder: catalogue.json, research/leads.json and targets/ on main of 8 Dec 2026 (and DECODE or Cryptiana where the status says so) with no hit. Re-checked here on 8 Dec 2026 with research/archive_sweep_2026-10/known.py on shelfmark, archive id and names: no catalogue entry, lead or target on the same item (related items named in the status).",
-   "ark": "",
-   "scored": "sweep"
+    "key_check": "Aerssen 1607 key in targets/aerssens1607 is from views 112-118 of the same volume.",
+    "duplicates": "Volume partly used by targets/aerssens1607 (views 112-118); other ranges in no entry.",
+    "searches": [
+     {
+      "query": "known.py shelfmark 'Francais 15952' with Buzanval",
+      "result": "targets/aerssens1607 for views 112-118 and the lead row; nothing for view 396."
+     },
+     {
+      "query": "decode_search.py Buzanval and Jeannin",
+      "result": "Zero DECODE records."
+     },
+     {
+      "query": "opened view 396 at 1500 px",
+      "result": "Interlinear plaintext above the cipher on f. 196: the correspondence was read at the time."
+     }
+    ],
+    "verdict": "read",
+    "closed": "Interlinear contemporary decipherment on the seen leaf (view 396, 19 Dec 2026); the lead's other ranges were not all opened, so this closes only the pages of that kind."
+   }
   },
   {
    "id": 7051,
@@ -72694,45 +72725,6 @@
    "prior_art": "Reported by the finder: catalogue.json, research/leads.json and targets/ on main of 8 Dec 2026 (and DECODE or Cryptiana where the status says so) with no hit. Re-checked here on 8 Dec 2026 with research/archive_sweep_2026-10/known.py on shelfmark, archive id and names: no catalogue entry, lead or target on the same item (related items named in the status).",
    "ark": "",
    "access": "archive",
-   "scored": "sweep"
-  },
-  {
-   "id": 7274,
-   "counted": true,
-   "year": 1676,
-   "date": "19/29 June 1676",
-   "title": "Jacob van der Tocht to Gaspar Fagel, Wittstock: eleven short numeric cipher passages, not glossed (same key as catalogue 4424)",
-   "correspondents": "Jacob van der Tocht, extraordinary envoy → Grand Pensionary Gaspar Fagel",
-   "place": "Wittstock (Brandenburg) → The Hague",
-   "language": "Dutch",
-   "region": "Low Countries",
-   "period": "1651-1700",
-   "shelfmark": "Nationaal Archief, Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 270, scans 0048 (right) and 0049 (left)",
-   "folio_note": "11 cipher passages, 99 groups in all, inside clear Dutch text about the Brandenburg court. Two other Van der Tocht letters in the same inv. 270 carry a contemporary interlinear decipherment: 21/31 August 1676 (scan 0108, your catalogue 4424) and 5 November 1676 (scans 0158-0159). From these two we drew a table of about 30 codes (e.g. 377 = dat, 133 = Churfurst / Chur-Brandenburg, 424 = van, 366 = aen, 417 = souden). This table is not the Paets key of inv. 385 (Paets 209 = Elector of Brandenburg; here 133).",
-   "status": "Seen on the NA scans (8 Dec 2026). Not read. The table from the two glossed letters was frozen and a single pre-registered test run on this letter (protocol hash timestamped RFC 3161, DigiCert, 8 Dec 2026 08:36:32 GMT): score 0.121 against 200 controls (median 0.152, max 0.232), so the bar was not met. The table covers only about a quarter of the groups. A partial decode gives about 7 sure words (aen, van, hadde, dat) out of about 35-40; no reading is claimed. Our lexical metric is weak for a nomenclator made mostly of word codes; we say so.",
-   "prior_art": "Checked 9 Dec 2026: catalogue.json, research/leads.json (main): only 4424 (the August letter, scans 0107-0108) for this volume; no row for scans 0048-0049. DECODE basic search (Tocht, Raadpensionaris, Fagel: 90 records, all in 1.01.02 or 1.10.29): no record for 3.01.18 inv. 270. Cryptiana dutch.htm: Fagel codebooks mentioned in general only. One web search found no printed edition of this letter. Not checked: printed editions in print only (e.g. Japikse), and the NA inventory text (download returned 503). Re-checked here 9 Dec 2026 with known.py on the shelfmark and names: inv. 270 is in catalogue 4424 (scans 0107-0108, target targets/tocht1676, in progress, glossed by the contributions of issue #1601 and issue #1656) only; scans 0048-0049 are in no catalogue entry, lead or target.",
-   "verify": "Find more Van der Tocht letters with glosses in inv. 270 (204 scans) or his register; extend the table and test again on this letter. Name codes (R.J., B.B. in clear initials) also need a key. Also apply the 130-value key aligned by Craig Vander Galien from the glossed sibling on scan 0087 (targets/tocht1676/vandergalien/key.json), a second source for the same key; check whether the finder’s unglossed Anklam letter (scan 0089) is the same letter as that glossed 0087.",
-   "links": [
-    {
-     "label": "Nationaal Archief, 3.01.18 inv. 270, scan 0048",
-     "href": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/%40270/file/NL-HaNA_3.01.18_270_0048"
-    },
-    {
-     "label": "Nationaal Archief, 3.01.18 inv. 270, scan 0049",
-     "href": "https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/%40270/file/NL-HaNA_3.01.18_270_0049"
-    }
-   ],
-   "access": "online",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "source": "Brice Dudout (with AI agents), TAMIS visual sweep, 8 Dec 2026",
-   "cls": "A",
-   "why": "A Dutch envoy’s letter from the Brandenburg court in 1676 whose key is glossed on two sibling letters in the same volume; the finder’s larger key table (v4, 173 codes) has not yet been applied.",
-   "importance": 2,
-   "solvability": 4,
-   "difficulty": 2,
-   "score_note": "Scored by hand from the finder’s report (PR #1657) and working files; the images were not opened here (maintainer review, round 32, 9 Dec 2026).",
-   "ark": "",
    "scored": "sweep"
   },
   {
@@ -72838,7 +72830,42 @@
    "difficulty": 2,
    "score_note": "Scored by hand from the finder’s report (PR #1657) and working files; the images were not opened here (maintainer review, round 32, 9 Dec 2026).",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting": {
+    "date": "2026-12-19",
+    "by": "dbourdeau with Claude (wave 4 vetting)",
+    "seen": {
+     "kind": "scan",
+     "where": "Nationaal Archief 1.02.20 inv. 690, scans 0110-0111, IIIF image fetched 19 Dec 2026",
+     "extent": "Loose sheet inserted in the register: Bleiswijk to the Dutch legation at Constantinople, The Hague 8 March 1774, received at Pera 8 April, on both scans.",
+     "cipher": "About 200 groups of one to three digits with superscript marks (+ ring, tilde, angle); every line of figures has the plaintext Dutch written above it in a contemporary hand ('de bewuste offerte welke de Porte voornemens zoude zijn aan Engeland ...')."
+    },
+    "prior_art": {
+     "decode": "decode_search.py on Bleiswijk and Weiler: only R1036 (another archive, 3.01.25 inv. 610) and no record for 1.02.20 inv. 690.",
+     "tomokiyo": "No Cryptiana page on the Dutch legation at Constantinople found.",
+     "lasry": "Bleiswijk and De Weiler 1774 not in GL.htm key list.",
+     "edition": "The decipherment is on the leaf itself; no edition needed.",
+     "literature": "No literature search beyond the leaf: the contemporary gloss settles the verdict."
+    },
+    "key_check": "The leaf carries its own decipherment; the 1775 De Weiler code book (inv. 686) was tested by the finder and does not fit.",
+    "duplicates": "Candidate in research/dudout_leads_2026-12-09_tamis only; no catalogue entry or target for inv. 690 (known.py, 19 Dec 2026).",
+    "searches": [
+     {
+      "query": "known.py shelfmark 'inv. 690' with correspondent Bleiswijk",
+      "result": "Only the lead row itself, the TAMIS candidate file and targets/deswart1782 (another archive); no catalogue entry for inv. 690."
+     },
+     {
+      "query": "decode_search.py Weiler and Bleiswijk",
+      "result": "One DECODE record, R1036, from 3.01.25 inv. 610; nothing for the legation volume."
+     },
+     {
+      "query": "opened scans 0110 and 0111 at 1800 px",
+      "result": "Plaintext Dutch written above every line of cipher groups on both scans, so a decipherment of the time is filed with the letter."
+     }
+    ],
+    "verdict": "read",
+    "closed": "Both scans show the plaintext Dutch written in the clerk's hand above each line of groups (seen on 0110 and 0111, 19 Dec 2026), so the letter was deciphered at the time; a modern reading would only re-derive the code, which is the lead's own purpose (a glossed sample for the Dedel 1764 book)."
+   }
   },
   {
    "id": 7277,
@@ -73990,61 +74017,6 @@
    },
    "ark": "",
    "scored": "vetted"
-  },
-  {
-   "id": 11290,
-   "counted": true,
-   "year": 1896,
-   "date": "9 Sep 1896 - 28 Jan 1902",
-   "title": "Four telegrams of the Bernardo Reyes archive not in the Clave del Sr. Presidente (Berriozábal 1896, Díaz 1898 and 1901, Escontría 1902): two- and three-figure cipher groups",
-   "correspondents": "Gen. Felipe Berriozábal -> Gral. Jefe 3a Zona (DLI.25.4925.1); [Porfirio Díaz] -> Gen. Bernardo Reyes (DLI.28.5406.1); Porfirio Díaz -> Gen. Bernardo Reyes (DLI.34.6603.1); Blas Escontría -> the Minister of War (DLI.34.6727.1)",
-   "place": "Mexico City -> Monterrey (4925, 5406); Cuernavaca -> Mexico City (6603); San Luis Potosí -> Mexico City (6727)",
-   "language": "Spanish",
-   "region": "Americas",
-   "period": "1801-1900",
-   "shelfmark": "CEHM-Carso, Fondo DLI (Archivo del General Bernardo Reyes), DLI.25.4925.1, DLI.28.5406.1, DLI.34.6603.1, DLI.34.6727.1",
-   "folio_note": "One telegram each, 1-3 pages (sources.tsv of the PR #2588 folder). Cipher groups transcribed by the contributor: 4925 125 two-figure groups (3-62), 5406 55 three-figure groups (0-584), 6603 182 two-figure groups (10-99), 6727 174 two-figure groups (1-64), with clear words between them. The four need not share one system: 5406 uses three figures, the other three two figures with different ranges.",
-   "cls": "C",
-   "status": "Split off catalogue 1460 (17 Dec 2026, integration of PR #2588) under the one-key rule: catalogue 1460 lists these four among its untranslated Díaz-Reyes telegrams, but they do not use the Clave del Sr. Presidente of the other 25 (targets/diaz1886, its 150-6300 range). Transcribed by Feng-Yi (Hamilton) Wang (agp1p7) with an AI coding agent, with counts of groups, distinct groups and index of coincidence (targets/diaz1886/agp1p7_extension_1889_1909/alt_keys_catalog.md); the contributor calls them unsolved, and nothing was tried on them here. CEHM records them 'Sin traducción'. Not vetted: prior art (DECODE, Tomokiyo, Lasry, Narváez 2019, Ángel & Morales-Luna 2008) not searched for these four, transcriptions not checked against the scans here.",
-   "why": "Díaz's own telegrams of 1898 and 1901 to Reyes in a key other than the presidential one, and two telegrams of his generals and governors, a window on which other tables the Porfirian government used around 1900.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Scored by the maintainers on 17 Dec 2026 from the contributor's transcriptions and statistics (PR #2588); scans not viewed here",
-   "verify": "Check the four transcriptions against the CEHM scans; decide whether 4925, 6603 and 6727 share one two-figure table (group ranges 3-62, 10-99, 1-64 differ); look for translated siblings of the same senders in Fondo DLI; DECODE, Tomokiyo, Lasry, Narváez 2019; then split by key if they differ.",
-   "links": [
-    {
-     "label": "CEHM DLI.25.4925.1 p. 1",
-     "href": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/25/4925/1/DLI.25.4925.1.0001.jpg"
-    },
-    {
-     "label": "CEHM DLI.28.5406.1 p. 1",
-     "href": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/28/5406/1/DLI.28.5406.1.0001.jpg"
-    },
-    {
-     "label": "CEHM DLI.34.6603.1 p. 1",
-     "href": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/34/6603/1/DLI.34.6603.1.0001.jpg"
-    },
-    {
-     "label": "CEHM DLI.34.6727.1 p. 1",
-     "href": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/34/6727/1/DLI.34.6727.1.0001.jpg"
-    },
-    {
-     "label": "Transcriptions (alt_keys_catalog.md, PR #2588)",
-     "href": "https://github.com/dbourdeau/cyphersolver/blob/main/targets/diaz1886/agp1p7_extension_1889_1909/alt_keys_catalog.md"
-    },
-    {
-     "label": "PR #2588",
-     "href": "https://github.com/dbourdeau/cyphersolver/pull/2588"
-    }
-   ],
-   "seen": "image",
-   "source": "PR #2588 (agp1p7), split from catalogue 1460",
-   "prior_art": "Not searched for these four (17 Dec 2026). Catalogue 1460's vetting of 29 Oct 2026 (known.py, Ángel & Morales-Luna 2008, Narváez articles) covered the run as a whole and found nothing; Narváez 2019 not seen.",
-   "needs_archive_scan": "no",
-   "access_note": "Scans on the CEHM-Carso public viewer (visor.cehm.org.mx), linked above; CEHM reserves the image rights",
-   "ark": "",
-   "scored": "sweep"
   },
   {
    "id": 11295,
