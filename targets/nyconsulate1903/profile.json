@@ -1,0 +1,168 @@
+{
+ "schema_version": 1,
+ "target": "nyconsulate1903",
+ "title": "NARA M1486 roll 83 (New York, 1903): letter No. 530 of 16 July 1903, 26 four-digit groups, identified as Russian Naval Ministry key No. 394; 24 entries of the filmed key book read and tested once against the pencil glosses of the time; key identified, not read",
+ "documents": [
+  {
+   "id": "c530-f0842",
+   "read": "not read",
+   "shelfmark": "NARA, RG 64, Records of Imperial Russian Consulates in the United States, microfilm M1486, roll 83, target 2, file unit 571170362, frame 0842",
+   "date": "16 July 1903",
+   "year": 1903,
+   "country": "Russia",
+   "route": "Russian Ministry of Foreign Affairs, St Petersburg (deputy minister Prince Obolensky) -> consul general, New York",
+   "places": {
+    "from": "St Petersburg",
+    "to": "New York"
+   },
+   "language": "Russian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Pencil glosses written above and below the code groups at the time (a partial contemporary decipherment, 18 of the 26 groups with a gloss read the same by two readers); the filmed key book (frames 0896-0973) gives the values.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 26,
+    "unit": "code groups",
+    "measured": true,
+    "file": "blind/T1_claude_0842.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Two independent blind transcriptions of frame 0842 by Claude agents (T1, T2 in blind/), agreeing on 26 of 26 groups; NARA TIFF (public domain), SHA-256 in frames.tsv. No image in this folder.",
+    "image_quality": "good",
+    "notes": "Four-digit groups in 5 columns, 6 lines; pencil glosses read by both readers only where they agree on the prefix (18 groups)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Four-digit dictionary code of the Russian Naval Ministry (Klyuch Morskogo Ministerstva No. 394, in use from 1 June 1902): each word or letter has several four-digit values (homophones), a decoding book (Razbornaya tetrad') lists them by number, 150 codes to a page, page p on frame 895+p; filmed on the same roll (copy No. 14 of the New York consulate). Page 1 (codes 0000-0149) is not on the film.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "4",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The letter was read in 1903: pencil glosses above and below its groups on frame 0842 (a partial contemporary decipherment). Repository (clone 87f0c4ba, 20 Dec 2026): nyconsulate1891 NOTES.md mentions, as a claim from the maintainers' thread, that letter 530 is in the Navy key No. 394 with 16 of 18 glosses matched, 'not tested here'; no target holds the files. nyconsulate1895 and #1266 (impossiblebearclaw) concern keys 375 and 381. Catalogue 756 calls the letter a 4-digit codebook not identified.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "key from archive",
+   "known plaintext"
+  ],
+  "attack": "key from archive",
+  "human_role": "Brice Dudout set the rules and chose the target. Claude agents transcribed the letter twice blind (T1, T2), read the key book entries and ran the single measure. No person has checked the readings.",
+  "models": [
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout (transcriptions T1 and T2, key book entries, single measure)"
+  ],
+  "first_date": "2026-12-04",
+  "last_date": "2026-12-04"
+ },
+ "solution": [
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Letter 530 (frame 0842) transcribed twice blind; 24 entries of the filmed Naval Ministry key book No. 394 looked up by number after a PREREG was hashed and timestamped (freetsa.org, 17:02:09 GMT); one measure of the key entries against the 18 pencil glosses on which both readers agree, against 200 deranged-key witnesses.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-04",
+   "verdict": "not applicable",
+   "notes": "Single pre-registered measure: 16 of 18 glosses agree with the key book entry (score 0.889); best of 200 deranged witnesses 0.222 (mean 0.052); criterion (>= 0.85 and >= best witness + 0.30) met. The two misses: code 0145 (page 1 of the key book is not filmed) and 1147 (entry 'Yat'' where both readers read the gloss as 'P'). PREREG hash timestamped by freetsa.org before the key pages were fetched (the #1014 convention is met for the freeze). The test is of the identity of the key and the agreement of the glosses; it reads nothing new. Model readers only."
+  },
+  "class": "not read",
+  "verification": [
+   "statistical test",
+   "contemporary decipherment"
+  ],
+  "method": "read with known key",
+  "key": "partial",
+  "method_basis": "The key is the filmed Naval Ministry key book No. 394 (not rebuilt); only the 24 entries needed by this letter are transcribed. The letter already carries pencil glosses of the time, so the measure checks the key and its identification; it does not read the letter anew.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "provenance": "project",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "Identified the letter as Naval Ministry key No. 394; two blind transcriptions, 24 key book entries read, one pre-registered measure (Claude agents)",
+    "date": "2026-12-04"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "The pencil glosses on the letter (a partial decipherment made at the time) and the Naval Ministry key book No. 394, copy No. 14 of the New York consulate. NARA images consulted (public domain), none reproduced here.",
+    "source": "https://catalog.archives.gov/id/571170362"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "8 of the 26 groups have no gloss both readers agree on (g05, g11, g12, g19-g22, g26); their key book values are read but not scored",
+    "blocker": "workable",
+    "detail": "the full sentence is given as description only; a second human or model reader of the frame 0842 glosses would settle them."
+   },
+   {
+    "item": "page 1 of the key book (codes 0000-0149) is not on the film, so code 0145 has no value",
+    "blocker": "no-key-material",
+    "detail": "frame 0895 is a blank verso, 0896 the title page; a copy of page 1 would be needed."
+   },
+   {
+    "item": "entry 1147: both readers read the gloss as 'P', the key book gives a Yat'-like letter",
+    "blocker": "workable",
+    "detail": "recheck of the key book entry at full resolution; the miss is kept in the score."
+   }
+  ],
+  "notes": "Key identified, not read: the plaintext is the contemporary pencil gloss. Descriptive sentence (outside the score): 'Please return to the First Department by the first reliable occasion the old key of the Naval Ministry No. 4-383' (Russian in NOTES.md).",
+  "fraction_read": 0,
+  "fraction_read_method": "estimated",
+  "fraction_read_source": "no new reading claimed; 18 of 26 groups carry a contemporary gloss that both readers read alike.",
+  "key_file": "mesure530/lookup.tsv",
+  "texts": [
+   {
+    "doc": [
+     "c530-f0842"
+    ],
+    "label": "Letter No. 530, key book entries read for its 25 distinct groups",
+    "transcription": "blind/T1_claude_0842.txt",
+    "decryption": "mesure530/lookup.tsv",
+    "language": "ru",
+    "state": "decoded, not read",
+    "summary": "25 distinct code groups looked up in the Naval Ministry key book No. 394; 18 scored against the glosses (16 agree); the sentence it carries asks for the old Naval Ministry key No. 4-383 to be returned, which the contemporary glosses already say."
+   }
+  ],
+  "key_evidence": "24 entries of key book No. 394 compared once with the 18 agreed pencil glosses of letter 530 (frame 0842): 16 of 18 (0.889), best of 200 deranged witnesses 0.222, PREREG timestamped before the key pages were fetched."
+ }
+}
