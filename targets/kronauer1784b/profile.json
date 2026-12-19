@@ -29,8 +29,8 @@
    "transcription": {
     "by": "llm from images",
     "source": "Youngwoo Yoon with OpenAI ChatGPT (GPT-6), from the ONB IIIF scan of fol. 24r (issue #1738); not checked against the scan here (api.onb.ac.at refused by this session's network proxy)",
-    "image_quality": "unknown",
-    "notes": "Labels A-R for 17 sign classes; sign 15 (s or f), 18 (faint r) and 20 (y) are doubts (NOTES.md)."
+    "image_quality": "fair",
+    "notes": "Labels A-R for 17 sign classes; sign 15 (s or f), 18 (faint r) and 20 (y) are doubts (NOTES.md). Checked against the scan on 17-18 Dec 2026 by a second transcription (a check, not independent: NOTES.md) (transcription_f24r_pass2.txt): agrees sign for sign."
    }
   }
  ],
@@ -109,6 +109,15 @@
    "kind": "reading",
    "what": "'Selbst durch diese drey, bleibt unsre Freundschaft ewig naeu': 6 of 9 cipher words read; drey and ewig rest on signs seen once, naeu unsettled.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Second transcription on the OeNB image (canvas index 56) by Williams with the Duet agent and Claude (PR #2593): agrees with the contributor's transcription sign for sign (transcription_f24r_pass2.txt); the count stays 6 of 9.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -129,11 +138,6 @@
   "provenance": "contributed",
   "notes": "Status in progress: under the read bar, and the AI-assisted transcription was not compared with the scan here (host refused by this session's network proxy). Key fitted to the text it reads.",
   "gaps": [
-   {
-    "item": "the transcription against the scan (ONB IIIF 1004802B, canvas 56)",
-    "blocker": "workable",
-    "detail": "api.onb.ac.at is refused by this session's network proxy"
-   },
    {
     "item": "y, w and g (signs 20, 45, 47)",
     "blocker": "too-short",
@@ -161,6 +165,12 @@
     "role": "solution",
     "date": "2026-12-10",
     "note": "issue #1738: transcription, key and reading of fol. 24r, with OpenAI ChatGPT (GPT-6)"
+   },
+   {
+    "who": "williamsv",
+    "role": "verification",
+    "date": "2026-12-18",
+    "note": "William L. L. Williams V, with the Duet agent (Anthropic Claude) and Claude (Anthropic Claude Opus 5.5): second transcription on the scan (PR #2593)"
    }
   ],
   "key_file": "key.json",
