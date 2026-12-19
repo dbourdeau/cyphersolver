@@ -1,0 +1,18 @@
+from check import *
+import random
+k=rank('6695.revised')
+x=get('../solve_ink6718_2026-12-12/6718.txt')
+assert len(x)==275 and x.count('?')==16
+p=reorder(x,k)
+assert p==get('6718.x41.txt')
+assert ''.join(p[k.index(i)::len(k)] for i in range(len(k)))==x
+rng=random.Random(19201218)
+vals=[]
+for t in range(9999):
+ v=k[:];rng.shuffle(v)
+ a=[c for c in x if c!='?'];rng.shuffle(a);it=iter(a)
+ b=''.join(next(it) if c!='?' else '?' for c in x)
+ vals.append((score(reorder(x,v)),score(reorder(b,k))))
+P('6718-controls.tsv').write_text(''.join(f'{j+1}\t{a:.8f}\t{b:.8f}\n' for j,(a,b) in enumerate(vals)))
+print('11115, fixed from 467',score(p),'random rank max',max(a for a,b in vals),'random letters max',max(b for a,b in vals))
+print(p)

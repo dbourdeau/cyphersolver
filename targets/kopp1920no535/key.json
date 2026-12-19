@@ -1,0 +1,53 @@
+{
+  "system": "single ragged columnar transposition",
+  "status": "provisional",
+  "width": 29,
+  "wire_block_for_each_plain_column_zero_based": [
+    4,
+    6,
+    14,
+    20,
+    2,
+    25,
+    21,
+    17,
+    27,
+    26,
+    22,
+    3,
+    18,
+    0,
+    28,
+    1,
+    15,
+    7,
+    11,
+    16,
+    12,
+    24,
+    8,
+    23,
+    9,
+    5,
+    13,
+    19,
+    10
+  ],
+  "primary_observed_slots": 944,
+  "short_group_mask_after_observed_slots": 504,
+  "mask_blocks_after_padded_input_slots": [
+    115,
+    115,
+    310
+  ],
+  "mask_block_length": 5,
+  "alternative_third_block_offsets": [
+    312,
+    313
+  ],
+  "cold_width_alignment": {
+    "group_number": 127,
+    "cold_group": "CTAK",
+    "collation_group": "CTALR"
+  }
+}

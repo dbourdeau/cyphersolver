@@ -1,0 +1,21 @@
+from csv import DictReader, writer
+from pathlib import Path
+from sys import stdout
+
+base = Path(__file__).resolve().parent
+paths = {
+    "6695-revised": base / "6695.revised.input.txt",
+    "6696-frozen": base / "6696.input.txt",
+}
+streams = {name: path.read_text().strip() for name, path in paths.items()}
+output = writer(stdout, delimiter="\t", lineterminator="\n")
+with (base / "revised_anchors.tsv").open() as file:
+    reader = DictReader(file, delimiter="\t")
+    output.writerow(["witness", "start", "end", *reader.fieldnames[1:]])
+    for row in reader:
+        witness = row.pop("witness")
+        literal = row["literal"]
+        stream = streams[witness]
+        assert stream.count(literal) == 1, (witness, literal)
+        offset = stream.index(literal)
+        output.writerow([witness, offset + 1, offset + len(literal), *row.values()])
