@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "target": "braun1901",
+  "title": "Fritz Salmen cipher postcard to Franziska ('Fränz') Braun, Dortmund, 18 October 1901 (HCPortal 1087, catalogue 7179): complete reading with the shared 25-letter Salmen numerical alphabet",
+  "documents": [
+    {
+      "id": "hcportal1087",
+      "read": "read",
+      "shelfmark": "Tobias Schrödel cryptographic postcard collection, HCPortal 1087, cpc_1901-10-18_DE_Dortmund_DE_Hier_fritzsalmen-20",
+      "date": "1901-10-18",
+      "year": 1901,
+      "country": "Germany",
+      "route": "Fritz Salmen (Dortmund) -> Fräulein Franziska Braun (Dortmund, Karlstraße 5)",
+      "places": {
+        "from": "Dortmund",
+        "to": "Dortmund"
+      },
+      "language": "German",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "unrelated source"
+        ],
+        "source": "https://crackciphers.com/problem/134/solution/1 (offgramercy, 2026-09-08, shared Salmen alphabet); https://ai.hcportal.eu/register/docs/HCPortal_FritzSalmen_20_report.pdf (Eugen Antal, 2026-11-03, partial reading of HCPortal 1087).",
+        "partial": true
+      },
+      "length": {
+        "tokens": 29,
+        "distinct": 27,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://api.hcportal.eu/media/3321/cpc_1901-10-18_DE_Dortmund_DE_Hier_fritzsalmen-20_pic.jpg",
+        "corrections": 0,
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "25-letter German numerical alphabet (A=1..Z=25 with I/J merged at 9 and umlaut marks written directly above 1, 14, 20); digits run together without intra-word separators and words end with a period.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 23,
+    "diacritics": {
+      "used": true,
+      "note": "Two umlaut strokes written above 1 (ä), 14 (ö), and 20 (ü)."
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "separator symbol",
+    "sibling_key": "salmen1901"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "where": "https://crackciphers.com/problem/134/solution/1 (offgramercy, 2026-09-08); https://ai.hcportal.eu/register/docs/HCPortal_FritzSalmen_20_report.pdf (Eugen Antal, 2026-11-03)",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "published key"
+    ],
+    "attack": "published key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "gemini-3-pro"
+    ],
+    "first_date": "2026-12-19",
+    "last_date": "2026-12-19"
+  },
+  "solution": [
+    {
+      "date": "2026-12-19",
+      "kind": "access",
+      "what": "Retrieved unresized 3468x2298 master scans of HCPortal 1087 (media 3321 and 3322) and audited prior art on CrackCiphers and the HCPortal AI Decipherment Register.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "transcription",
+      "what": "Transcribed all 29 cipher word groups (129 letter codes) across L1-L8 plus the clear date and double-underlined Kurrent spelling 'reitzend' in L3.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "reading",
+      "what": "Decoded all 29 cipher words (100.0%) with the shared 25-letter I/J=9 Salmen alphabet, resolving all six gaps in the 3 November 2026 partial report and explaining the L3 'reitzend' vs. L5 'reizend' orthographic joke.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Ran 5,000 unbiased re-segmenting random key permutations (control.py): 0/5,000 exceedances.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "read with known key",
+    "first_break": false,
+    "key_evidence": "Shared 25-letter Dortmund Salmen alphabet published by offgramercy (2026-09-08) and attested across sibling targets salmen1901 (#7176) and salmen1902 (#7177).",
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "replay.py strict count over all 29 cipher words (29 exact, 0 holes)",
+    "verification": [
+      "key confirms",
+      "historical consistency",
+      "matched control"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "offgramercy",
+        "role": "key or decipherment used",
+        "date": "2026-09-08",
+        "source": "https://crackciphers.com/problem/134/solution/1",
+        "note": "Published the shared 25-letter I/J=9 Salmen number alphabet on CrackCiphers problem 134."
+      },
+      {
+        "who": "antal_eugen",
+        "role": "prior solution",
+        "date": "2026-11-03",
+        "source": "https://ai.hcportal.eu/register/docs/HCPortal_FritzSalmen_20_report.pdf",
+        "note": "Published a partial reading of HCPortal 1087 in the HCPortal AI Decipherment Register."
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-19",
+        "note": "Full 3468x2298 transcription and complete 29/29 reading of HCPortal 1087 (resolving Karte, ganz, Kurrent reitzend vs. cipher reizend, Das genügt, ich, and L7 'aber morgen, hörst du?'), with AI assistance (Gemini)."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "hcportal1087",
+        "label": "Picture-side 8-line cipher message from Fritz Salmen to Franziska Braun, 18 October 1901",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "de",
+        "state": "read",
+        "cipher_words": 29,
+        "holes": 0,
+        "read_share": 1.0,
+        "floor_used": false,
+        "summary": "Fritz Salmen playfully teases Franziska ('Fränz') Braun that her postcard is quite good—certainly not 'reitzend' (mocking a tz spelling in clear Kurrent), rather only 'reizend' (spelled with z in cipher), which suffices—and tells her he will not come today, but tomorrow ('hörst du?'), closing with many kisses.",
+        "note": "All 29 cipher words (129 numerical codes) decode verbatim with zero repairs or holes."
+      }
+    ],
+    "key_file": "key.tsv"
+  }
+}
