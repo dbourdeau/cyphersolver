@@ -1,0 +1,217 @@
+{
+ "schema_version": 1,
+ "target": "croissy1661",
+ "title": "Charles Colbert de Croissy to J.-B. Colbert / Mazarin (Rome, Jan 1661), BnF MS Baluze 178, fols. 128r-v and 130v-131r",
+ "documents": [
+  {
+   "id": "letter1",
+   "shelfmark": "BnF MS Baluze 178, fols. 128r-128v (Gallica ark:/12148/btv1b9001581s, f309-f310)",
+   "date": "undated, just before 10 Jan 1661",
+   "year": 1661,
+   "country": "France",
+   "route": "Rome -> Paris (Croissy -> Colbert / Mazarin)",
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No contemporary decipherment gloss on fols. 128r-v and no printed edition found in Gallica, Cryptiana, Clement (1861), or Hanotaux."
+   },
+   "length": {
+    "tokens": 508,
+    "distinct": 122,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BnF Gallica IIIF v3 scans (f309-f310) via two independent blind readers plus blind tie-breaker",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "Blind two-reader agreement 96.25% across all four leaves (769/799 slots); 29 disputes resolved visually by a third blind tie-breaker; zero digits altered for decode."
+   },
+   "read": "read"
+  },
+  {
+   "id": "letter2",
+   "shelfmark": "BnF MS Baluze 178, fols. 130v-131r (Gallica ark:/12148/btv1b9001581s, f314-f315)",
+   "date": "10 Jan 1661",
+   "year": 1661,
+   "country": "France",
+   "route": "Rome -> Paris (Croissy -> Colbert / Mazarin)",
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "S. Tomokiyo (Cryptiana) cites only a 5-word opening snippet of f.130 ('la maladie du pape continue ...'); no full decipherment or printed edition located."
+   },
+   "length": {
+    "tokens": 290,
+    "distinct": 100,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BnF Gallica IIIF v3 scans (f314-f315) via two independent blind readers plus blind tie-breaker",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "Includes a 10-word Latin quotation ('aegre patimur quod semper eximia virtus tua persecutione[m] patiatur') enciphered in the same numerical key."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Colbert-Croissy 1660-1661 numerical nomenclator (DE=91): single letters 20-64 with homophones, nulls 65-99 (often flanked by dots), syllables 68-236, and alphabetical nomenclator words 304-441.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2-3",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 141,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "doubled_letters": "none",
+  "sibling_key": "S. Tomokiyo (Cryptiana, louisxiv_0croissy1660.png, DE=91) plus 16 primary-glossed extensions from sister leaves f261-f487 of BnF Baluze 178.",
+  "notes": "Same cipher family as glossed Roman-mission letters in Baluze 178 (f260-f266, f276-f282, f335-f337, f352-f355, f367-f376, f402-f488)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "S. Tomokiyo, Cryptiana (louisxiv0.htm) publishes base key chart (DE=91) and 5-word snippet of f.130 ('la maladie du pape continue ...')",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "published key",
+   "sibling key"
+  ],
+  "attack": "published key",
+  "human_role": "William L. L. Williams V checked 11 doubtful number groups by eye on a blind sheet; six corrections applied.",
+  "tools": [
+   "BnF Gallica IIIF v3",
+   "replay.py",
+   "control.py"
+  ],
+  "models": [
+   "gemini-3.5"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-19",
+  "last_date": "2026-12-19"
+ },
+ "solution": [
+  {
+   "date": "2026-12-19",
+   "kind": "literature search",
+   "what": "Checked live cyphersolver repo (HEAD 10b6e5b), S. Tomokiyo's Cryptiana, BnF Gallica, Clement (1861), and Hanotaux; confirmed repo CLEAR and only a 5-word Cryptiana snippet of f.130.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "transcription",
+   "what": "Two independent blind readers transcribed f309, f310, f314, f315 (96.25% exact agreement, 769/799 slots); third blind tie-breaker resolved all 29 disputes visually.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "sibling key",
+   "what": "Swept all 528 canvases of BnF Baluze 178 (f001-f528) and verified 16 of 17 unlisted/uncertain codes plus 73=bo directly from contemporary interlinear glosses on sister DE=91 leaves (f261-f487).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "reading",
+   "what": "Applied key.tsv mechanically via replay.py (97.9% unit-exact, 92.6% word-exact, 0 unmarked differences) and produced reading.md and translation.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "control",
+   "what": "Ran 1,000 random shuffles of single-letter values (codes 20-64) scored against French lexicon in control.py.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "method": "read after matching with key from external sources",
+  "method_basis": "Applied S. Tomokiyo's published Colbert-Croissy 1660-1661 (DE=91) key chart extended with 16 primary-glossed codes from sister leaves in BnF Baluze 178 to two unglossed bare cipher letters (f309-f310 and f314-f315).",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "class": "read",
+  "key": "recovered",
+  "fraction_read": 0.986,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "first_break": false,
+  "verification": [
+   "matched control",
+   "key confirms",
+   "historical consistency"
+  ],
+  "texts": [
+   {
+    "doc": "letter1",
+    "translation": "translation.md",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "transcription": "transcription.txt",
+    "summary": "Croissy reports Cardinal d'Este's view that the Duke of Modena (his nephew) should hold to his claims against the Pope, by force if need be, and that Spain will not back Modena while it is at war with Portugal."
+   },
+   {
+    "doc": "letter2",
+    "translation": "translation.md",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "transcription": "transcription.txt",
+    "summary": "Croissy (Rome, 10 Jan 1661) reports Pope Alexander VII's illness, Cardinal de Retz's agents in Rome meeting Cardinal Chigi, and a papal letter to Retz regretting his 'persecution'."
+   }
+  ],
+  "notes": "Draft package prepared by Gemini (Steps 1-4) pending Claude audit and Will's eye-check on 14 flagged transcription doubts; code 52 (b) and code 194 (su) remain open without primary gloss.",
+  "credits": [
+   {
+    "who": "tomokiyo",
+    "role": "key or decipherment used"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used"
+   }
+  ],
+  "key_file": "key.tsv",
+  "human_check": {
+   "date": "2026-12-19",
+   "by": "williamsv",
+   "passage": "11 doubtful number groups: f309.L04 (two), L08, L09, L13, L15, L16, L17; f310.L02, f310.L03; f315.L01",
+   "result": "corrected",
+   "note": "William L. L. Williams V answered by eye, blind (whole line with an arrow, two example digits from the same hand, A/B shuffled, no words named): f309.L04, L09, L15, L16 read 177 not 147; f309.L17 reads 27 not 24; f310.L02 reads 197 not 297; 268, 32, '17 6' and 312 confirmed as read; f309.L13 (198 or 298) left open."
+  }
+ }
+}

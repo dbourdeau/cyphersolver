@@ -1,0 +1,20 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+run01	209 49 154 60 29	vounest	vou[loit]	marked
+run01	20 32 85 151 91 147 26 29	aecomodement	a[c]comodement	marked
+run01	145	lu	lu[y]	marked
+run02	49	u	[ce]	marked
+run03	268 24 26 61	{268}int	[po]int	marked
+run03	37 189 197 26 53 183	psetendre	p[r]etendre	marked
+run05	177 48	quis	[le]s	marked
+run05	133 48 298 79	jus{298}ce	jus[ti]ce	marked
+run06	183 194 25 196 49	re{194}ltau	re[su]lta[t]	marked
+run06	27 183 149 22 38	premier	premier[e]	marked
+run06	20 60 189 45 52 137 32	assem{52}lee	assem[b]lee	marked
+run08	79 197	cete	ce[tte]	marked
+run13	369	interest	interest[s]	marked
+run14	105 49	fuu	fu[st]	marked
+run14	46 42 54 185 186 24 79	offriroice	offriroi[t]	marked
+run22	17 6	{17}{6}	[que]	marked
+run23	165 28 189 88 198 46 154 57	persecutioneo	persecutione[m]	marked
+run24	79 198	ceti	ce[tte]	marked
