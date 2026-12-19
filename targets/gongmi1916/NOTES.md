@@ -103,7 +103,7 @@ faulty stream). The share of characters read as sense is above 95%, but we keep 
 ## Remaining gaps
 
 - 21 characters kept as 〔x〕: the endings of N32 (會逵境) and N33 (會城), names in N27 (參薾), N30 (釆), N35 (伋, 凌, 蓷, 黏, 嗹, 奡), N17 (漠, 廖), V4E (圉, 覃) - blocker: illegible; no one-digit variant gives an evident character: digits to re-read on the copies, or names and date codes
-- N07 (prefix 共密, first sheet only) does not read under C51 - blocker: no-key-material; another copy of the book or a faulty stream, no plaintext
+- N07 (prefix 共密) does not read under C51 - blocker: no-key-material; another copy of the book or a faulty stream, no plaintext. Issue #2176 (Jason Yao, 14 Dec 2026) adds the omitted second sheet (23番紙, JACAR B03050089200 PDF p. 46 left) next to the first (22番紙, p. 46 right): 84 digits in all, 21 groups with the prefix, one group straddling the sheets (his reading; the digits are in the issue, the scan was not seen here). He tested the groups under the Gongmi, Rongmi, Chenmi, Qianmi, N01 and Tangmi keys and plain CTC: no Chinese, as here. N07 stays undecoded. He also files the addressee 関正雄 as Zhao Shen (趙伸) on the strength of a katakana redirect to Aoyama Minamichō 4-21 (c/o Mitamura) on the second sheet, against Huang Xing's 3-53; an unproven hypothesis, not checked in the JACAR files here and not used for anything
 - V4E framing repairs deduced from the decoding - blocker: needs-physical-access; to be checked on the JACAR scan
 
 ## Escalation

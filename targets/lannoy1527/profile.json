@@ -239,6 +239,15 @@
    "kind": "control",
    "what": "Key replay added (replay.py, docs/_replay.py): key.tsv applied to solve/tokens.txt run by run, against reading_aligned.txt, with solve/measure.py's rules (frame marks 11, -o-, ny left out; g# read as ha; polyvalent signs and the word value esta/este declared as polyphony). 744 of 781 words of the reading are the key's output (95.3%; 97.3% with the declared polyphony). The differences the reading had not marked (a d read de, a dropped doubled s, a sign read with another letter such as Z as u in nueue, an unvalued sign read f in efecto) were bracketed in reading_aligned.txt, 34 marks; none changes a word of the reading. solve/measure.py now ignores those brackets, so the measure is unchanged (2332 of 2441 tokens). reading.md, the polished prose, is not marked (it already departs from reading_aligned.txt in places). docs/_replay.py: a declared alternative for a multi-letter value (esta/este) now counts as polyphony.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Issue #2373: five lines of c. 9v and one group of c. 10v compared; no key value changes. Proposal: token 87 on 9v is tin (= aqui), not tmi. Crops of the two groups on the Estense IIIF images (15 Dec 2026, one AI reader) look alike (crossed t, three downstrokes, a dot); tokens 109-110 not looked at. Held as a proposal; key, replay, counts and read share unchanged (issue #2373, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader)",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -334,6 +343,13 @@
     "note": "lead row 15 of research/dudout_leads_2026-10-29/candidates.json, merged as catalogue 1562 on 29 Oct 2026; the folder's documents are in that lead (credit for the lead's finder, issue #969)",
     "date": "2026-10-29",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/969"
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "note": "with Gemini (transcription) and OpenAI Codex (image check) as AI tools under his direction, all model work internal; he reports having reviewed the check: five lines of c. 9v and one group of c. 10v compared; proposed tin (aqui) for token 87 of 9v and an uncertain division at tokens 109-110; no key values changed",
+    "date": "2026-12-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2373"
    }
   ]
  }

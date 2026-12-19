@@ -1,0 +1,8 @@
+# Jane Lathrop Stanford Papers, January 1902
+
+Two incoming Western Union forms in [SC0033B, series 1, box 7, folder 5](https://purl.stanford.edu/sg676ck5478) have contemporary readings. Neither should enter the calendar.
+
+* **20 January, Charles G. Lathrop to Jane L. Stanford.** [Image 19](https://stacks.stanford.edu/image/iiif/gh314ws9780%2FSC0033B_s1_b07_f05_i019/full/full/0/default.jpg) has five lines mixing ordinary language with code words. The [community transcription](https://fromthepage.com/display/display_page?page_id=42787) flags possible code. In his [letter of the same date, image 6](https://stacks.stanford.edu/image/iiif/jv909rt7017%2FSC0033B_s1_b07_f05_i006/full/full/0/default.jpg), Lathrop first quotes an earlier instruction, then quotes his own wire in plain English. The second quotation matches the question about direct delivery of bonds to Hawley versus collection through a bank and the request for instructions. The small tear affects the middle of a phrase, not the identification.
+* **21 January, same parties.** [Image 20](https://stacks.stanford.edu/image/iiif/wb387rj0191%2FSC0033B_s1_b07_f05_i020/full/full/0/default.jpg) has pencil readings above and below several code words, including a reference to bonds above Athens and Hawley under the first word of the last message line. Treat as partly read even if some words remain uncertain.
+
+The [outgoing folder description](https://fromthepage.com/stanforduniversityarchives/jls/correspondence-outgoing-1902-jan-feb/about) also explicitly pairs the 7 February Speyer message with a translation. Do not use that description as evidence of an unsolved text.

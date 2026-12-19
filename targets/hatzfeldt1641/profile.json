@@ -262,6 +262,15 @@
    ],
    "what": "The 18 unresolved signs shown to Brice Dudout in a blind, pre-registered review (shapes from the same hand, neutral ids, consequences fixed before the answers). 7 tokens changed (4 -> JUP, a dot before a null [·], ARI -> SUN, two numbers in clear 24 and 14, ? -> SAT, 8 -> TAU), 11 confirmed. Read: 90v 'konnest', 'vom 24 Augusti', 'innerhalb 14 Tagen', 101v 'selbige spesa' (shape SAT chosen; the remark 'looks like a 5' describes that shape). Still unresolved: 4 letters of the postscript, 2 letters of a marginal insertion.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Brice Dudout (issue #2509): Stützel 1963, Anlage 3 (p. 113) prints two parallel cipher lines, identical sign for sign to P2 90r.L19-20 and P1 46v.L10-11 (with the rare homophones ABAR, 7, 5); at the three JUP|4 signs of 46v.L10 the print has JUP. Transcription set to JUP there; mit, dorsten, fertig move from probable to certain. Counts: certain 677 -> 680, probable 131 -> 128; Daniel's rule unchanged at 808/859 = 0.941; certain only 0.788 -> 0.792. Checked at review on the printed page (CC BY 4.0 PDF). Not a measurement.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -275,7 +284,7 @@
   "first_break": false,
   "fraction_read": 0.941,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Daniel's rule (reading.md, NOTES.md): 859 cipher words, 677 certain, 131 probable, 49 restored, 2 unresolved; certain + probable = 808/859. By letters 4,970/5,027 = 98.9%.",
+  "fraction_read_source": "Daniel's rule (reading.md, NOTES.md): 859 cipher words, 680 certain, 128 probable, 49 restored, 2 unresolved (677/131 until 16 Dec 2026, Stützel's Anlage 3; issue #2509); certain + probable = 808/859. By letters 4,970/5,027 = 98.9%.",
   "verification": [
    "key confirms",
    "historical consistency"
@@ -337,7 +346,7 @@
      "grade": "B",
      "by": "Claude Opus 5.5 (reading agent, for Brice Dudout); prudent grade B, not yet confirmed by Brice Dudout",
      "date": "2026-11-05",
-     "note": "Read as sentences after the blind review of the 18 unresolved signs. Words: 122 certain, 38 probable, 12 restored, 0 unresolved of 172 = 93.0%; letters: 958/971 = 98.7%. Graded B, not A: one AI reader saw the decryption; the clear passages have not been checked by a human palaeographer; under 95% of words read."
+     "note": "Read as sentences after the blind review of the 18 unresolved signs. Words: 122 certain, 38 probable, 12 restored, 0 unresolved of 172 = 93.0% (125/35 since 16 Dec 2026: mit, dorsten, fertig settled by Stützel's Anlage 3); letters: 958/971 = 98.7%. Graded B, not A: one AI reader saw the decryption; the clear passages have not been checked by a human palaeographer; under 95% of words read."
     }
    },
    {

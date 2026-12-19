@@ -1,8 +1,8 @@
 # Fernández Durán to the marqués de San Felipe, El Pardo 30 Nov 1718 (ACA, DECODE R10181; catalogue 355)
 
-Status: no write-up (attempted, closed unread: one-part numerical code of about 770-880 entries, no key on DECODE or in print; the ciphertext-only attack failed its own control)
+Status: in progress (17 Dec 2026). A key recovered from the ciphertext alone (122 entries as sent; 120 after the contributor dropped 60 and 663 on 17 Dec 2026) was sent in issue #2537 (Vincent Johansson, OrjanLax345, 16 Dec 2026) and filed here: applied to our transcription it decodes 457 of 520 groups (87.9%) into coherent Spanish about the arms and munitions shortage in Sicily (section "A key from the ciphertext alone" below). It is **not** tested: no held-out test has been run, 34 of the 120 entries in use are singletons, and the historical context was known. Not written up; no page.
 
-The despatch is still unread. It stays in the catalogue as "attempted, open".
+The despatch was unread until this key; the catalogue entry (355) still reads "attempted, open" and is to be corrected.
 
 ## The document
 
@@ -34,6 +34,37 @@ The P2-P3 transcription of 28 Oct 2026 described here was replaced on 8 Dec 2026
   formula.
 - Counts (`key_ranges.txt`, `python mono.py`): 163 ×16, 32 ×11, 544 ×9, 216/551/222 ×8, 594/652 ×7. No values
   between 111 and 149 or between 274 and 307; nothing between 768 and 877.
+
+## A key from the ciphertext alone: issue #2537 (Vincent Johansson, 16 Dec 2026)
+
+Vincent Johansson (GitHub OrjanLax345; an AI assistant, Antigravity / Gemini, under his direction, as he states) sent a 122-entry key for R10181, "recovered from ciphertext alone",
+with a reading and a decipherment ledger (`results_france_spain.json`, `verify_duran_1718.py`, a plate of P2 in his repository, github.com/OrjanLax345/computational-philology-cryptanalysis).
+The table is in `key_ciphertext_only.tsv` (his values; our counts and flags added), the decode of our transcription in `decryption.txt`, the reading in `reading.md` and `translation.md`
+(by the integration, word division mine), and `apply_key.py` reproduces the counts below from the repository files.
+
+**Reproduced here (17 Dec 2026, `python targets/duran1718/apply_key.py`):**
+
+- applied to this folder's `ciphertext.tsv` (520 groups, 176 types): **457 groups (87.9%) and 120 types decode**; 63 groups (56 types) have no value. His own transcription decodes 464 of 520 (the contributor's 89.2%); his 45 decoded
+  lines and the output on our groups agree at 0.955 (word sequence), so the two transcriptions of the same groups agree closely. Two key entries (60 and 663) never occur in our transcription;
+- the output is coherent period Spanish: "con motivo de dar cuenta al Rey el marqués de Lede de la ... rendición de la ciudad de Mesina ha hecho presente a su Magestad la falta de armas y municiones de guerra que se experimentaba en Sicilia ...
+  la mayor porción de fusiles y todo género de municiones de guerra ... mientras se mantubiere en el Mediterráneo la escuadra de [...] es [im]practicable la remesa ... por el ebidente riesgo ... caudales ... pólvora ... para evitar el que pueda caer en manos de los enemigos".
+  It fits Messina (surrender of the citadel 29 Sept 1718), the marqués de Lede and Cape Passaro (11 Aug 1718);
+- the code is syllabic with a few words (arma, mesina, sicilia, marques, guerra, reyno, rey, escuadra, genero) and semi-alphabetical, with four null codes (10, 40, 60, 80): Dudout's one-part suggestion was right in kind.
+
+**What it does not show:**
+
+- 34 of the 120 entries in use occur once, so their value rests on the Spanish around them; the nulls 10/40/60/80 occur 1, 2, 0 and 2 times, which does not prove them; "122 verified entries" and the "100% exact re-encryption" in the issue are a check that the table is applied consistently
+  to its own decode, not a check of any value; z = +29 on a language model is not a measure of reading;
+- **no held-out test has been run** and none was registered before. The test the project would run (key from two pages, decode the third) was not done on 17 Dec 2026: it needs his solver, which is not in the repository, and an
+  application of the finished key to its own pages is not independent;
+- **not blind to the history**: his model and ours know the siege of Messina and Lede; the sense fits the history, but the sense was available while the key was being fitted;
+- how the key was found (anchors, whether the Sicily context fixed values) is not in the issue: asked of the contributor;
+- the "read in part 89.2%" of the issue is a token coverage; words read are not measured here. By the project's bar (95% of tokens, measured) it is not met, and the "open avenues" tier needs key evidence from outside the text, which this has not.
+  So the target stays in progress and is not written up;
+- **date**: the cover and the closing line say 30 Nov 1718 (this folder, from the images); the issue says 1 November 1718 and writes "Marqués de Lede reporting the surrender", mixing dates. 30 Nov is kept;
+- prior art: Cryptoole XX1718-2 open, DECODE "Non-decrypted", Turner's search log: nothing found before the issue (checked 28 Oct and 8 Dec 2026; not repeated on 17 Dec).
+
+**Outcome method**: key recovered from ciphertext-only (the contributor's claim, to be kept until a held-out test or an outside source says otherwise). Credit: Vincent Johansson (solution). DECODE R10181 is to receive the corrected metadata, our transcription (520 groups) and this key and decode, with the credit and the date 30 Nov 1718 (`decode_updates/queue.json`, held until the contributor has agreed).
 
 ## The keys of the same fonds (R10189-R10197)
 
@@ -117,8 +148,11 @@ with these checks:
 
 ## Remaining gaps
 
-- R10181, all 520 groups (P4, P2, P3) - blocker: no-key-material; the 1718 war-office code is not among the nine keys on DECODE
-  and is not in print; the one-part solver fails its control, so a ciphertext-only reading is not in reach
+- 63 groups (56 types) without a value; the 34 singleton entries and the four null codes whose values rest on context - blocker: workable; more text in the same code, or a held-out test with key from two pages and the third decoded (not run on 17 Dec 2026)
+- A held-out test of the key (none was registered before it was found) - blocker: workable; it needs the contributor's solver (not in the repository) or a new solver here; the one-part annealer of 28 Oct 2026 failed its control
+- The key against a contemporary source (the war-office code of 1718, San Felipe's deciphered register) - blocker: no-key-material; ACA Cajón 19 leg. 30 docs not on DECODE, AGS Guerra Moderna or Estado: not seen by anyone
+- How the key was found: answered on 17 Dec 2026 (issue #2537). Stage 1 used a one-part syllable skeleton with frequency anchors (163 de, 32 a, 544 que, 216 en, 222 es ...) and no topic words; stages 2-3 used a list of Sicily and Messina vocabulary and fixed nine entries by context (56, 189, 205, 231, 275, 387, 529, 533, 659), so those nine are not ciphertext-only evidence. 60 and 663 were leftovers and are dropped: 120 entries, 86 attested twice or more, 34 once. His three solver scripts are public in his repository (commit b8214bf) - blocker: workable; run the held-out test with them
+- The date: the contributor reads "El Pardo 1o. de Nov.e 1718" (1 November) on P1 and P3; the review of 17 Dec read 30 November - blocker: workable; recheck on the DECODE images before the DECODE entry is sent (he agrees to the DECODE submission with his name on the key, subject to the date)
 
 ## Escalation
 
@@ -126,17 +160,18 @@ with these checks:
 - [x] clear-pages: the only clear text is the closing formula and signature (P3) and the cover (P1)
 - [x] known-keys: all nine keys of Cajón 19 leg. 30 tested; none covers the range or reads
 - [x] print: web, Cryptiana, Cipherbrain, Cryptoole, Turner's search log: no edition or decipherment found
-- [x] key-rebuild: one-part word-code anneal with a control; control 49-60%, letter word salad
-- [n/a] retry: nothing reads, so there is nothing to retry with
+- [x] key-rebuild: one-part word-code anneal with a control; control 49-60%, letter word salad (28 Oct 2026); a syllable-aware key-rebuild by Vincent Johansson, from the ciphertext alone, 122 entries, 457 of 520 groups (issue #2537, 17 Dec 2026), not tested held-out
+- [x] retry (17 Dec 2026): the 122-entry key applied to our 520-group transcription; the held-out test is not run
 
 ## What would move it
 
+- A held-out test of the key (two pages for the key, the third decoded), with the contributor's solver scripts (public since 17 Dec 2026) or a new solver here.
 - The rest of Cajón 19 leg. 30 (docs 4, 7, 9-14, 17, 18, not on DECODE): ACA reading room or PARES description.
 - The war secretariat's cipher of 1718 in AGS (Guerra Moderna or Estado), or San Felipe's deciphered register at Genoa.
-- A Spanish diplomatic/military corpus of c. 1700-1730 in `lang/` and a solver that mixes syllables and words.
 
 ## Credits
 
 - NoAutopilot (Turner), cipher-lab: transcription, key ranges, search log.
 - cmerchant98 (Charles Bartenbach V, with Claude): the third page (DECODE P4) found and transcribed, and corrections to P2-P3 (issue #1501).
+- Vincent Johansson (OrjanLax345; an AI assistant, Antigravity / Gemini, as he states), issue #2537, 16 Dec 2026: the 122-entry key recovered from the ciphertext alone and the decode, tested here as above.
 - Brice Dudout: the nine keys checked, the one-part code suggestion with three anchors (email 27 Oct 2026).

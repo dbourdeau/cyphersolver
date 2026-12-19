@@ -1,0 +1,54 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "karl12_1706_rehnskiold: bare Holovcza 24 Jan 1705 [1706] (A0069169 0325-0326) under pure 1703-1704 sibling key",
+ "measured_at": "2026-12-13T16:22:58Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "8035d539f43413abcb46952735b0a83a40dd432ef1dfc8062e3902de4751fca1",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "2213637afbde3041b13a5c0a834e2e96e21933a52170393e04130b7d9e8fe0a7",
+  "key_v1.tsv": "374766f0b66f307d6ac8d4c1b229ab41d726c247b965379048c0a659a6d656f3",
+  "holdout_0325_0326.txt": "cfb15339c8cd410849a4feb319c520cee0f3ebe200c1db8140edbe4874fa8b48",
+  "lexicon_sv_v1.txt": "8da0d7786ffe646bbc9940a7b5075289acb619ff50dd9fc27d4797bd3fe918a1"
+ },
+ "git": {
+  "manifest_commit": "54c6b2063d2985dd61aa91a27a47d20e4fc2e509",
+  "manifest_commit_on_remote": [
+   "fork/karl12-1706-rehnskiold"
+  ],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.tsr",
+   "time": "2026-12-13T16:22:53Z"
+  },
+  "head_at_measure": "54c6b2063d2985dd61aa91a27a47d20e4fc2e509"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.15.2",
+ "metric": "lex",
+ "groups": 523,
+ "coverage": 0.8451,
+ "score": 0.2288,
+ "controls": {
+  "n": 200,
+  "seed": 17060124,
+  "best": 0.0517,
+  "p95": 0.0238,
+  "mean": 0.0065,
+  "sd": 0.0096,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 23.24,
+ "criterion": {
+  "threshold": 0.45,
+  "margin": 0.3,
+  "bar": 0.45
+ },
+ "verdict": "NOT VALIDATED"
+}

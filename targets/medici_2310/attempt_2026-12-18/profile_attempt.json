@@ -1,0 +1,249 @@
+{
+ "schema_version": 1,
+ "target": "medici1490",
+ "title": "\"Lettere in cifra\": two all-cipher slips, ASF Mediceo avanti il Principato LXXII 213 and 214 (catalogue 2310)",
+ "documents": [
+  {
+   "id": "213",
+   "read": "not read",
+   "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza LXXII, doc. 213 (old c. 256)",
+   "date": "undated",
+   "year": 1490,
+   "country": "Florence",
+   "language": "unknown",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the slip, its verso or the neighbours 72/211-216 (6 Nov 2026 vetting)."
+   },
+   "length": {
+    "tokens": 685,
+    "distinct": 35,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription/ct_v2.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "ASF MAP IIIF images at native 1272 px; two Sonnet passes from 3x strips, each line resolved by Opus on 2.6x images (transcription/resolved.txt = ct_v2.txt)",
+    "corrections": "unknown",
+    "image_quality": "fair",
+    "notes": "Measured with --measure on a per-document extract of ct_v2.txt. Passes agree 82.1%; resolved text agrees 84% with each; error rate not measurable without a third reading."
+   }
+  },
+  {
+   "id": "214",
+   "read": "not read",
+   "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza LXXII, doc. 214 (old c. 257)",
+   "date": "undated",
+   "year": 1490,
+   "country": "Florence",
+   "language": "unknown",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the slip, its verso or the neighbours 72/211-216 (6 Nov 2026 vetting)."
+   },
+   "length": {
+    "tokens": 862,
+    "distinct": 36,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription/ct_v2.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "ASF MAP IIIF images at native 1272 px; two Sonnet passes from 3x strips, each line resolved by Opus on 2.6x images (transcription/resolved.txt = ct_v2.txt)",
+    "corrections": "unknown",
+    "image_quality": "fair",
+    "notes": "Measured with --measure on a per-document extract of ct_v2.txt. Passes agree 82.1%; resolved text agrees 84% with each; error rate not measurable without a third reading."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "undetermined"
+  ],
+  "summary": "Continuous sign cipher of digits 1-9 and about 26 other signs (o, x, +, L, double bar, slash, pi, delta, phi, rho, looped 4 ...), no word division; IC 0.047; not a plain homophonic substitution of Italian as transcribed.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 37,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "none",
+  "doubled_letters": "unknown",
+  "sibling_key": "None found: MAP LXXII 179, 183, 184, 185, 187, 188 c. 222, 189 bis, CXIX 122 and Gabbrielli key 21 tested or compared; other LXXII 178-189 bis and CXIX 115-127 sheets compared by sign set only."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No reading found in DECODE, Tomokiyo, Lasry or the MAP inventory (catalogue vetting, 6 Nov 2026); Marco Vito's MAP 1486-91 project unchecked",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Project-level: Claude Code run by the coordinator agent; no target-specific human intervention.",
+  "tools": [
+   "curl",
+   "Claude in Chrome",
+   "Sonnet subagents (transcription)",
+   "anneal.py (homophonic simulated annealing, lang/ it-cinquecento and others)"
+  ],
+  "models": [
+   "claude-opus-5-5",
+   "claude-sonnet"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-18",
+  "last_date": "2026-12-18"
+ },
+ "solution": [
+  {
+   "date": "2026-12-18",
+   "kind": "literature search",
+   "what": "Collected the sign sets of the MAP LXXII 176-189 bis and CXIX 115-127 key sheets from targets/mazzinghi1478/keysheets.md; LXXII 179, 187 and CXIX 122 have Greek-letter alphabets and CXIX 126 is a phi/pi sign text, the first to compare.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "transcription",
+   "what": "Fetch of the images of docs. 213-214 and neighbours by curl and Chrome: archiviodistatofirenze.cultura.gov.it and all cultura.gov.it hosts timed out for the whole session; no Wayback copy, no local copy.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "transcription",
+   "what": "Server back 15:20; fetched 212-215 r/v and 30 key-sheet images of LXXII 178-189 bis and CXIX 115-127 (img/fetch.log).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "transcription",
+   "what": "Legend of about 35 signs built from 3x crops; line strips cut along measured line centres; 213r and 214r transcribed by two Sonnet subagents (1,608 signs); spot-check against three crops, about 1 sign in 10 differs.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "control",
+   "what": "Independent second Sonnet pass of 213r lines 1-6: 82% agreement with the first pass; disagreements between look-alike sign classes.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "statistics",
+   "technique": [
+    "frequency analysis",
+    "repeat/pattern analysis"
+   ],
+   "what": "IC 0.047 over 35 signs, 7% doubled signs (77 most), digits 26% scattered singly: consistent with a homophonic letter cipher, not a superscript-vowel syllabary.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching",
+    "simulated annealing"
+   ],
+   "what": "Key sheets LXXII 179, 183, 184, 185, 187, 188 c. 222, 189 bis, CXIX 122 and Gabbrielli 21 (capponi1486) compared by sign set; the values of 179, 183, 188, 189 bis and Gabbrielli 21 fixed and the rest annealed: -2.86 to -3.1 per char, no Italian.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Homophonic anneal (anneal.py) with it-cinquecento order 3-5, nulls dropped (/ , double bar, #, point) and look-alike classes merged; also la-letters, fr-1530-despatches, es-golden-age: best -2.78 to -2.90 per char, restarts disagree, no words.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "control",
+   "technique": [
+    "simulated annealing",
+    "statistical test"
+   ],
+   "what": "Synthetic Italian homophonic control (1,590 letters, 37 signs): recovered exactly; with 10% random errors still read; with 15% errors read in part at order 3; with 15% errors plus indels not read. The real text behaves like the last case.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "transcription",
+   "what": "Second full Sonnet pass; passes aligned (82.1%); every line resolved by Opus on 2.6x images against both; right thirds of 214r lines 5-12 found cut from the wrong line and re-read; ct_v2 1,547 signs.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "Homophonic anneal on ct_v2, it-cinquecento order 3 and 4, Q/k merged: -2.74 to -2.85 per char, no words.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "simulated annealing"
+   ],
+   "what": "Digits as code or name groups: digits masked, the other 27 signs annealed as letters: -2.78 to -2.84, no words; digits 1-5 as inline vowels u o i e a: no words.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Pandolfini 1514-15 syllabary (pandolfini1514 key_v6, pandolfini1515 key.tsv): needs superscript vowel figures 1-5; the slips have none and use 6-9 as often, inline: excluded by structure.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching",
+    "simulated annealing"
+   ],
+   "what": "CXIX 116, CXIX 120, LXXII 189 bis compared value by value; the family values a = + ‖ c, e = 3/o, i = 7/8/6, o = pi fixed and the rest annealed: -2.86 to -2.93, no words.",
+   "result": "ruled out"
+  }
+ ],
+ "outcome": {
+  "method": "not solved",
+  "method_basis": "Two resolved transcriptions, ciphertext-only anneals (homophonic, digits masked, inline vowels) and tests of key sheets of MAP LXXII, CXIX and Pandolfini 1514-15 gave no reading.",
+  "contribution": [
+   "none"
+  ],
+  "class": "not read",
+  "fraction_read": 0,
+  "grades": "unknown",
+  "verification": [
+   "none"
+  ],
+  "notes": "In progress. Blockers: transcription noise at the native 1272 px and an unidentified system. Next: Gabbrielli vol. 1; nomenclator/null and polyphonic models."
+ }
+}

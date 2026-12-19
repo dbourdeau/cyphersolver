@@ -1,0 +1,129 @@
+# lorenzo1485: "Magnifico Lorenzo" cipher letter with news from Naples, c. 1485 (ASF MAP LXXII doc. 216; catalogue 2324)
+
+Status: in progress (attempted, open, blocked on legibility at the only online resolution, 1272 px; no key matched; lead: two-digit name codes 10/11/12/13/16 as in key LXXII 184)
+
+## Document
+
+Archivio di Stato di Firenze, Mediceo avanti il Principato, filza LXXII, doc. 216: one leaf, recto and verso, about
+33 + 34 lines, mostly sign cipher between clear words. Opens "Magnifico Lorenzo, a voi mi raccomando. Questo dì ...
+lettere da Napoli continenti come le cose ..."; verso has about 4 clear lines ("Seguendo, ho haute lettere dal Cambino
+... e danari ci mandate ... le bombarde ..."). Small superscript letters (o, e, n, m, t, s, d, so, w) sit over about a
+third of the signs (catalogue vetting, 6 Nov 2026). Images: IIIF
+`.../mediceo_avanti_principato/00100072/A0000517.ptif` (recto) and `A0000518.ptif` (verso), riproduzione 79626-79627.
+
+## Log
+
+- 18 Dec 2026, session 1 (Claude Opus, one of five parallel agents): work folder created. The ASF server
+  (archiviodistatofirenze.cultura.gov.it, and cultura.gov.it as a whole) refused TCP connections from this machine from
+  13:58 to at least 14:10 (curl: "Failed to connect ... port 443"; DNS resolves to 2.42.229.114). Chrome could not load
+  the MAP page either. No image cached anywhere in the checkout. Polling at 2-minute intervals.
+- Prior art (web search, 18 Dec): nothing on this letter. The 1957 printed inventory lists an unrelated procura (1488)
+  as old c. 216 under LXXII: the old carta numbering differs from the modern doc. number, as for doc. 171.
+- Candidate keys to compare once the signs are seen: MAP LXXII 181 (Baccio Ugolini, Naples nomenclator), 178-188 generally,
+  CXIX 115-127; CXXIV 184 (a Naples-barons letter of c. 1485-86 with interlinear decipherment: a key source on the same
+  subject); Gabbrielli key 21 / the Capponi 1486 key (`targets/capponi1486/key.tsv`).
+- Session 1 closed at 14:40 with the server still unreachable (25 polls, all connection failures, 13:58-14:40). Nothing
+  transcribed; no key work done. Coordinator instruction for the next session: transcription by a Sonnet subagent
+  (append after every line), spot-checked against one crop.
+
+- 18 Dec 2026, session 1 resumed (server back, ~15:10). Fetched to `img/` (git-ignored working copies):
+  216 recto/verso full size (`A517.jpg`, `A518.jpg`, 1272x1795, the server maximum: IIIF info.json lists no larger
+  size); neighbours 215 (`A515-516`, the 1514 code with its own interlinear gloss, a different system) and 217
+  (`A519-520`, Latin medical recipes, old c. 260): **no decipherment slip on either neighbour**. A513-514 are a strip.
+- **Transcription** (`transcription.txt`, legend `sign_legend.md`): a Sonnet subagent, line by line on 2.5x crops in
+  `img/lines/`, appending per line. Recto 26 lines (r22-r26 in two columns), verso 26 lines; 2,654 cipher tokens by
+  my parse (`--measure`: 2,790 tokens incl. clear words, 305 distinct because superscripts are fused to their base
+  sign), **1,094 of them marked `?` or `?x` (41%)**. The signs are 8-12 px tall at the only resolution served.
+  Spot checks by me against the crops: v15 agrees with my own reading on about 85% of signs; r03 on about 70%
+  (the dark centre of the recto, r08-r19, and v18-v26 are worse). Clear text: r01-r02 ("Magnifico Lorenzo, a voi mi
+  raccomando ... lettere di Napoli continenti come le cose ..."), v06-v09 ("... et ho visto le bombarde ..."), r25R
+  and r26L short clear lines; the subagent's clear words are partly guessed.
+- Sign profile (base signs): 8 (254), 1 (184), 5 (147), = (138), n (136), 7 (135), o (120), 4 (116), 0 (113),
+  m (111), 3 (85), 9 (76): a digit-heavy set with cursive letter-like signs (n, m, o, b, z, y, u), a big-loop sign
+  (D/∂), ⊙ on the verso, recurring groups "u u g"/"u m", "n o b", "5 o", "8 u m". Superscripts (o, m, w, s, n,
+  so) over ~5% of tokens as transcribed; the same superscript sits over different base signs and one base sign
+  carries different superscripts, so they are not a running value list (agrees with the vetting).
+- **Key comparison** (sheets fetched and viewed as contact sheets, alphabets zoomed):
+  - LXXII 178-188 (images A0000417-454): 184 (`K427`) and 188 (`K439`) share one alphabet (a = + || c, e = 3 m,
+    i = 8 7 6, h = T ⊥ ...): applied by shape (`key184_K427.tsv`) it gives no Italian. 179 ser Andrea (`K419`:
+    a = 1 2 3, b-g = 4-9, h-z Greek): digit-heavy like the letter but gives gibberish (`key179_K419.tsv`,
+    seed score -4.34/char). 185 (`K431`), 186 "indiavolata" (`K433`), 183 (`K425`, symbols), 180-182: sign sets
+    do not match (186 is #/‡-type symbols; 183 dots and strokes).
+  - CXIX 115-127 (images 00100119/A0000274-298, `X119_*.jpg`): 115 "Con lo duca de Calabria (1485)" (symbols
+    + 2 ÷ ħ m g f ...), 124 (a-i = 1 5 3 p 4 6 8 7 9 ...: applied, `key_cxix124.tsv`, no Italian), 116-123, 125-127:
+    none matches the letter's sign set by eye.
+  - CXXIV 184 (00100124/A0000381, riproduzione 123171; c. 1485-86 Naples barons with interlinear gloss): its signs
+    (b, y, w, g, o, γ) are a different set; not this key.
+- **Anneal** (`anneal.py`, it-cinquecento order 4, homophonic, `?x` taken as x, bare `?` a break): unpenalised it
+  collapses to "iiii" (the corpus scores roman numerals well); with a unigram KL penalty (LAM 3) the best of 3
+  restarts is -2.938/char against **-2.963/char for the shuffled-token control** (`anneal_kl.log`,
+  `anneal_kl_control.log`): no signal. Real Italian scores about -1.5 to -1.9.
+
+- 18 Dec 2026, second round (coordinator's list):
+  - **Resolution.** The 1272-px cap is the scan's, not the viewer's: IIIF info.json and the IIP `OBJ=Max-size`
+    give 1272x1795 with 6 resolution levels; a region at size `full`/`max` returns native pixels (400x400 for a
+    400x400 region), `pct:200` or `800,` only upsample. No higher scan to tile.
+  - **Second blind reader** (Sonnet, `transcription_b.txt`, crops in `img/linesB/`, did not see reader A's file):
+    lines r02-r07, v13-v17. `agree.py` aligns A and B: **247 of 615 aligned positions agree (40.2%)**, best on v15
+    (39 of ~60), worst on r04 (8 of 50). `agreed.txt` keeps only the agreed signs; it is broken into runs of 2-4
+    signs. Reader B also reports the verso lines slope (flat crops mix neighbouring lines), which explains part of
+    the disagreement.
+  - **Anneal on the agreed signs** (`agreed_anneal_*.log`, 3 restarts each): plain -0.705/char, shuffled control
+    -0.722, seeded with 179 -0.671, 184 -0.701, CXIX 124 -0.757: all overfit tiny segments; no difference from the
+    control. Seed scores before annealing: 179 -2.63, 184 -2.64, CXIX 124 -4.03. No signal.
+  - **Key 184 re-read** with cursive equivalences (π written like n, ÷ like =, σ like 0, s like 5;
+    `key184_K427_v2.tsv`): applied to the full transcription, still no Italian ("aooiueilsi", "oeiuiuiisrru ...").
+  - **Cribs** (`crib.py`; homophonic rule, ≤2 wildcards): over the full transcription "cambino" fits at 698 of
+    2,630 positions, "napoli" 968, "bombarde" 497, "danari" 1,025, "re ferdinando" 68, "duca di calabria" 21; with
+    the eight commonest signs held to vowels or n/r/l/s/t, still 109 / 541 / 37 / 582. On the agreed lines 45 / 81 /
+    28. Cribs do not select a position at this noise level.
+  - **Nomenclator test.** Digits are 51% of the cipher signs and digit runs fall off geometrically (236 singles,
+    103 pairs, 69 triples ...), so the digits are alphabet signs, not a numbered code. But some pairs are enriched
+    over chance: 1-0 38 vs 8.8 expected, 1-1 32 vs 14.4, 1-6 10 vs 4.7, 1-2 8 vs 3.4, 1-3 11 vs 6.6, while 1-4,
+    1-5, 1-7, 1-9 fall below chance; 3-0, 3-3, 3-4 and 5-4, 5-5 are about 2x. In key LXXII 184 (`K427`, read
+    18 Dec) the nomenclator runs Papa 10, Re di Napoli 11, Viniziani 12, Fiorentini 13, Duca di Milano 14,
+    S. Lorenzo 15, Duca di Calabria 16, Duca di Ferrara 17, Marchese di Mantova 18, Don Federigo 19, Duca d'Urbino
+    20, Re di Francia 30, Re di Spagna 31, Duca di Lorena 32, Duca di Savoia 33, Contessa di Furlì 34, Senesi 40,
+    Genovesi 41, Lucchesi 42, Napoli 54, Siena 55, Ascanio 56, Datario 57, Aleria 58. The enriched numbers are
+    the Barons' War actors (Pope, King of Naples, Venetians, Florentines, Duke of Calabria). **A lead, not a
+    result:** numbering names from 10 is common to several Laurentian keys (CXIX 120 also starts at 10), and
+    1-0 / 1-1 may be cursive ligatures read as two digits (contexts like "1 0 1 0"). It does suggest a letter
+    alphabet plus a two-digit name code, c. 1484-90.
+
+- 18 Dec 2026, third round: **shape-by-shape comparison** by me (no subagent) of the clearest line (v15, crop
+  `img/lines/v15.png`) against the key 184 alphabet rows (`img/cmp_v15_k184.jpg`; 188/`K439` has the same alphabet).
+  The letter's commonest groups have no counterpart in 184/188: the double-bowl "uu"/"um" sign (in "8 uu g",
+  "7 uu g", "uu y"), the hanging triangle ∇, the run "n o b". Signs that do look alike (3 = e, 8 and 7 = i, 4 and
+  q = r, o = s, 1 and p = u, 5 = c, + = a) give v15 as "i i r u s s ? i e c c r ...", not Italian; with key 179
+  (digits a-g, Greek h-z) "f e ? u p p d f a c c b ...". No shape-to-shape mapping gives a word on the line, so the
+  10/11/16 = Papa / Re di Napoli / Duca di Calabria test could not be run in context (no surrounding plaintext).
+  **Stopped here** on the coordinator's rule: blocked on legibility at the only online resolution.
+
+## Remaining gaps
+
+- Whole text unread. The transcription exists but 41% of its signs are guesses; at 1272 px the signs cannot be told
+  apart reliably (8/3/z, n/u/m, o/0, 1/7). Blocker: scan resolution (the ASF server serves no larger size); a
+  careful human or second-model re-transcription of the clearest lines (v13-v17, r02-r07) is still possible.
+- Two readers agree on only 40% of signs on the eleven clearest lines: a sign-level reading needs either a better
+  image (not online; physical access) or a reader who can tell the cursive signs apart by stroke order, with the
+  key alphabets of 179/184/188 open beside the page.
+- No key found among LXXII 178-188, CXIX 115-127 and CXXIV 184 as compared by shape; a closer sign-by-sign
+  comparison of 179 (digit key) and of the 184/188 alphabet against a cleaned transcription is not done.
+
+## Escalation
+
+0. Done 18 Dec: steps 1-2 below at contact-sheet level, and one anneal with a control (no signal).
+1. (done) Fetch `A0000517.ptif` and `A0000518.ptif` full size (`.../iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100072/A0000517.ptif/full/full/0/default.jpg`) into `img/`, plus neighbours 515-516, 519-520 (docs 215, 217) for any slip.
+2. Sign inventory; compare at once with key sheets LXXII 178-188 (181 Ugolini/Naples first), CXIX 115-127, the
+   CXXIV 184 glossed Naples letter, and `targets/capponi1486/key.tsv` (Gabbrielli key 21).
+3. Superscript values as seeds; anneal on `lang` Italian (`it-cinquecento`); read clear-word context (Cambino, danari, bombarde).
+4. Re-transcribe v13-v17 and r02-r07 by a second blind reader; keep only signs both agree on; rerun the anneal and
+   the control on that subset; try seeding with the 179 and 184/188 keys again.
+5. Crib: "Cambino", "Napoli", "Re", "Duca di Calabria", "bombarde", "danari" from the clear passages, dragged over
+   the cleaned lines.
+6. Other Laurentian keys outside MAP LXXII/CXIX (Gabbrielli key volume, Dieci di Balia; `targets/capponi1486`
+   key 21 for 1486) against the sign profile above.
+7. (done 18 Dec) steps 4-6 tried at the level the transcription allows: no signal (see log).
+8. Next: a sign-by-sign comparison of the letter's shapes with the key 184/188 alphabet, not by ASCII code
+   (shape crops of each frequent sign next to the key sheet), and a test of 10/11/16 as Papa / Re di Napoli /
+   Duca di Calabria in context once a line reads.

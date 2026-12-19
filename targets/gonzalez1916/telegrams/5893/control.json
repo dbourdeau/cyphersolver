@@ -1,0 +1,20 @@
+{
+ "name": "5893",
+ "method": "visual",
+ "item": 495,
+ "pages": "53",
+ "source_pdf_sha256": "3fb98d04a786fbe0f7552d9055d1def647816502867d478fd43443a6a6f6e4d9",
+ "signs": 15,
+ "rule": "short text: shuffled keys, exhaustive four-row scan, blind second reader; no held-out portion",
+ "protocol_sha256": "0009571fd211ed5e3cd9430bdbb72377aec9ee4576044c30785b942727491946",
+ "frozen_transcription_sha256": "fad442e88bd4ab5e31ccb9512895c56a5ede42db58cc10d92d5c175654217741",
+ "hashed_utc": "2026-12-17T23:51:01Z",
+ "hash_left_machine_before_measure": false,
+ "model": "4-gram letters a-z, Spanish 1880-1930 (13 Project Gutenberg texts), add-0.01 smoothing, mean log10 per 4-gram",
+ "literal": ["enemiojer", "puntos"],
+ "QJSV_score": -4.6029,
+ "shuffled_keys": {"n": 2000, "seed": 20261218, "best": -6.026, "mean": -8.3624, "best_char_agreement": 0.333},
+ "exhaustive_four_row": {"n": 456976, "rank": 1, "tied_at_top": 676, "note": "only bands 1-2 occur: every QJ** table gives the same output"},
+ "char_agreement": {"value": 1.0, "circular": true},
+ "second_reader": {"protocol_sha256": "ef37c34637e837ff1c0fafe1e10144c702868e1af0ab78d78405e9af9b821450", "decode_sha256": "6581cffe275f86df9d9257d8927de20784c8707739530ef7c05e53e538aa2763", "reading": "{enemigo} [Jerez] ‹…› demás puntos", "agrees_on_letters_and_status": true}
+}

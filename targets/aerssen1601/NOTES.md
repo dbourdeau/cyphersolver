@@ -2,7 +2,8 @@
 
 Status: read in part as a two-letter record; key recovered based on adjacent plaintext.
 25 May meets the read bar: 59/61 (96.7%) cipher tokens have values attested in contemporary decipherments.
-The sibling of 2 June has 9/11 (81.8%), below the bar. Combined: 68/72 (94.4%), excluding contextual guesses.
+The sibling of 2 June has 10/11 (90.9%), below the bar. Combined: 69/72 (95.8%), excluding contextual guesses
+(9/11 and 68/72 until 16 Dec 2026; see the dated section below).
 The key remains partial. Decipherment by **Feyseel Nur (with Claude and Codex)**,
 4 October 2026.
 
@@ -93,10 +94,34 @@ does not identify 47', and supplies no key attestation for 45'.
 English: Moreover, La Bauderie, the King's ambassador at {88'}, informed me that a Scot named
 Stadt or Stalwalter maintains regular correspondence with the Archdukes …
 
-**9/11 = 81.8%** have gloss-attested values. `20^ = ba` is inferred from La Bauderie (only 21^ is glossed);
-`88' = Bruxelles` is contextual only: both grade I and excluded. `k^ = ri` is a singly attested minority
+**10/11 = 90.9%** have gloss-attested values. `20^ = ba` is glossed once by list A5 ("abandonnant", 16 Dec 2026;
+before that it was inferred from La Bauderie); `88' = Bruxelles` is contextual only: grade I and excluded. `k^ = ri` is a singly attested minority
 alternative to pe, grade M. Identification with La Boderie and Brussels is a hypothesis, not a code attestation.
 This sibling prevents a complete extent for the combined target although 25 May is above the bar.
+
+## 16 Dec 2026: 20^ = ba glossed by list A5 (issue #2506, Brice Dudout)
+
+List A (inv. 2019 scan 46, right page; the list already used for qF = po), entry 5, reads "que vous abandonnant".
+It keys to passage A5 of the 30 April letter, transcribed blind as `g 12 58 17 19 3 20^ 12 32^ 12 w^ 12 18`
+(transcription/30apr1601_blind.md). Aligning a-ba-n-do-n-na-n-t on `3 20^ 12 32^ 12 w^ 12 18` uses only values
+attested elsewhere (3 = a, 12 = n, 32^ = do, w^ = na, 18 = t) and gives 20^ = ba. The barred 20 was checked on
+scan 43 (left page, first line) and scan 66 (2 June, end of the line "D'ailleurs"), bar above in both. key.tsv:
+20^ = ba moves from grade I (context only) to C, one attestation. Analysis, not fact: that the barred 20 of 30 April
+and of 2 June is the same sign. Not checked: whether 21^ = ba (11 May) and 20^ are one sign read two ways.
+
+Read counts (scripts/measure.py, re-run at review 17 Dec 2026): 2 June before 9/11 = 81.8%, after 10/11 = 90.9%
+(C 9, M 1, I 1); 25 May unchanged 59/61; combined before 68/72 = 94.4%, after 69/72 = 95.8%. The class stays read
+in part: the bar applies to each document and 2 June is still under it. The combined figure crosses 0.95 by one
+token and rests on three single attestations (theta = f, grade M; k^ = ri, a minority value against pe x6; 20^ = ba);
+with a two-attestation rule it would be 66/72 = 91.7%. Not a measurement: a gloss already in the folder applied to a
+text already read. No gloss found for 47', 45' or 88' (5 May with list B, scans 45, 47, 48; 3 July, scan 77; the
+other scans of inv. 2019 not searched); the plain 88 of list A15 has no tick and is a syllable.
+
+Doubt recorded the same day (issue #2506 comment): on a blind sign sheet of 16 Dec 2026 (3 of 3 control signs right)
+Brice Dudout answered "plain 8" for the sign in *leffort* (25 May, scan 57), where the reading and an AI re-crop
+(not blind) have a barred 8. The reader knew the reading, so it is a doubt, not a proof. If the sign is a plain 8,
+*leffort* is lost: 25 May 58/61, combined 68/72 = 94.4%. A second human reader on this one sign would settle it.
+The figures above are kept.
 
 ## Measurement and validation
 
@@ -104,7 +129,7 @@ This sibling prevents a complete extent for the combined target although 25 May 
 pairs. It writes `evidence/attestation_25may.tsv` and the reveal: **59/61 = 96.7%** attested at least once,
 **58/61 = 95.1%** at least twice. Theta is the single-attestation token; both open names remain in the denominator.
 Including contextual Essex gives 60/61, not the headline. Grades: C 58, M 1, I 1, unassigned 1.
-Sibling: C 8, M 1, I 2. Combined supported fraction: **68/72 = 94.4%**.
+Sibling: C 9, M 1, I 1. Combined supported fraction: **69/72 = 95.8%** (68/72 = 94.4% until 16 Dec 2026).
 
 30 April reproduces **281/330 = 85.2%** of list A using any listed alternative, **252/274 = 92.0%** in the
 old frequency-H band. Fixed top values give **270/330 = 81.8%**. The aligner selects alternatives against the

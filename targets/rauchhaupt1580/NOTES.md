@@ -39,6 +39,15 @@ Wolff von Rauchhaupt writes secretly to Elector August of Saxony recalling a rec
 - TL1 in W71 (`L18`, `TL2 TL1 BR2 C0 TL0 TL1`) - read: `TL1` (`n`, yielding `wnrden` for *w[e]rden*); checked: image, decode; a distinct dot sits inside the 2nd glyph (`┌.`), counted as a hole (`w[e]rden`).
 - TR0 TR0 in W73 (`L19`, `BR2 BR0 C2 BL0 TR0 TR0 TL0 C2 TR1 BL2 BL2`) - read: `TR0 TR0` (`gg`, yielding `raucggeuptt` for *Rauc[hh]euptt*); checked: image, decode; glyphs 5 and 6 clearly lack bottom bars (`┐ ┐` instead of `⊐ ⊐`), an encipherer slip in the signature counted as a hole (`Rauc[hh]euptt`).
 
+- U2 in `wegs` (`L3`, 4th sign) - read: `U2` (`s`, `wegs`, as transcribed); checked: image, decode, transcription; Brice Dudout's blind transcription (issue #2523, 16 Dec 2026) sees U1 = k ("wegk", one centred dot); the Dresden scan was not reachable here, so the reading stays `wegs` and the doubt stays open; outside the counted holes.
+- C0 in `landz` (`L5`, 4th sign) - read: `C0` (`d`, `landz`, as transcribed); checked: image, decode, transcription; Brice Dudout's blind transcription (issue #2523) sees BL2 = t ("lantz", no top bar); not re-checked on the scan here (not reachable), so the doubt stays open; outside the counted holes.
+- BR1 in `nieder` (`L13`, 2nd sign) - read: `BR1` (`i`, `nieder`, as transcribed); checked: image, decode, transcription; Brice Dudout's blind transcription (issue #2523) sees BR0 with no dot (`a`, "naeder" as written): if so it is a sixth writer's slip, `n[i]eder`, and the strict count becomes 67/73 = 0.918; the Dresden scan refused us, so this is recorded as a doubt only and the count stays 68/73 until someone else looks at the sign.
+
+Verification by Brice Dudout (issue #2523, 16 Dec 2026, with AI agents): lines 1-6 and 13 transcribed blind from
+the scan with the key read first: 139/143 signs and 26/29 words agree, no key value changed. The three sign-level
+differences are the last three doubts above, all outside the counted holes. He also notes that the h sign (E0) often
+shows two faint marks inside and differs from z (E2) only by how dark they are.
+
 ## Remaining gaps
 
 - Five words with the writer's slips (`ko[n]ten` L10, `kauff[l]eute` L10, `[w]ol` L15, `w[e]rden` L18, `Rauc[hh]euptt` L19) - blocker: illegible; per the contributor the signs are clear on the scan and the writer drew a wrong dot count, a missing bar or left out a sign; there is no second copy, so the intended sign cannot be shown, and the rebuilt key does not qualify for the one-digit rule (README Conventions), so all five stay holes.

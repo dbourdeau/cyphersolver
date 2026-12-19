@@ -1,0 +1,3 @@
+# Biała foot of the opening page
+
+Extend the image transcription to rows 15–20. The opening now has 20 provisional tokens in each of 20 rows. The bottom rows are frozen before reading them through the stencil. Score only their newly transcribed cells. Use the February-locked orientation, the same model and null methods, and the same seeds as the rows 7–14 continuation except the row-shuffle seed is incremented by three from the main test. This last section is an additional exploratory hold-out. The classifier and expectations are already known to the transcriber. Read through the preceding passages after running the score, with all letter, cell and inferred word boundaries preserved.

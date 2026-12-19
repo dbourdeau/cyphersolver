@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "target": "covert1935",
+  "title": "John Covert’s daybook figures for 15–17 September, probably 1946 (catalogue 1287)",
+  "documents": [
+    {
+      "id": "n1",
+      "shelfmark": "Leo G. Mazow, John Covert Rediscovered (2003), inside front cover, scan n1, numerical extract. Likely PMA Archives, John Raphael Covert Papers, JRC 6/2. Original leaf unconfirmed.",
+      "date": "15–17 September, probably 1946",
+      "year": "unknown",
+      "country": "United States",
+      "language": "English",
+      "route": "John Raphael Covert to himself",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "read": "read in part",
+      "plaintext": {
+        "location": ["none"],
+        "source": "No clear equivalent of the figures located. The business names help with dating."
+      },
+      "length": {
+        "tokens": 400,
+        "unit": "symbols",
+        "distinct": 26,
+        "measured": true,
+        "file": "transcription.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://archive.org/details/johncovertredisc0000cove/page/n1/mode/1up",
+        "image_quality": "fair",
+        "notes": "64 numbers in seven groups. The 26 token spellings include 12 with doubt marks. A second model pass covers the lower 357 positions. See NOTES.md for scope and exclusions."
+      }
+    }
+  ],
+  "system": {
+    "types": ["homophonic"],
+    "summary": "Fourteen firm shapes map to ten decimal digits. The variants of 0, 3 and 9 may include handwriting variants.",
+    "symbol_kind": "symbols",
+    "distinct_symbols": 14,
+    "diacritics": {"used": false},
+    "homophones": {"used": true},
+    "nomenclator": {"present": false},
+    "nulls": {"present": false},
+    "key_order": "not applicable",
+    "notes": "Only for the numerical positions in this extract. The crosses occupy zero places. Other writing and other dates remain to be tested."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "None located in accessible literature or public metadata. See PRIOR.md for limits.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": ["images"],
+    "attack": "ciphertext-only",
+    "human_role": "Selected the catalogue entry and requested the investigation. No human image verification claimed.",
+    "models": ["OpenAI Codex (GPT-6)"],
+    "tools": ["Browser and enlarged public preview", "known.py", "Python 3", "control.py", "solve.py", "verify.py", "decode.py"],
+    "first_date": "2026-12-15",
+    "last_date": "2026-12-15"
+  },
+  "solution": [
+    {"date": "2026-12-15", "kind": "literature search", "what": "Checked project, archive inventories, literature, Cryptiana and public DECODE sources. No reading found in the accessible material.", "result": "partial"},
+    {"date": "2026-12-15", "kind": "access", "what": "The public financial share led to a deleted item. The key is listed at JRC 1/23 but no copy was found.", "result": "failed"},
+    {"date": "2026-12-15", "kind": "access", "what": "Located a reproduced calendar detail in the 2003 exhibition catalogue.", "result": "worked"},
+    {"date": "2026-12-15", "kind": "transcription", "what": "Recorded 64 numbers with 22 places in doubt. Compared two transcriptions of the lower table.", "result": "partial"},
+    {"date": "2026-12-15", "kind": "hypothesis", "technique": ["key-structure hypothesis"], "what": "Assigning distinct digits to the left angle and the open curve broke a carry.", "result": "ruled out"},
+    {"date": "2026-12-15", "kind": "solver", "technique": ["exhaustive search"], "what": "Enumerated digit functions satisfying six arithmetic relations. Only one nonzero function survived.", "result": "worked"},
+    {"date": "2026-12-15", "kind": "control", "what": "Recovered every visible digit and all sign values of a different 400-place ledger with matching row widths and gaps.", "result": "worked"},
+    {"date": "2026-12-15", "kind": "verification", "what": "Nine more relations agree. Recovered the key again from the second pass. Tested both directions and bases 2 through 36 by exact elimination.", "result": "worked"},
+    {"date": "2026-12-15", "kind": "reading", "what": "Replayed the key and counted only firm numerical positions. Preserved all uncertain shapes.", "result": "partial"}
+  ],
+  "outcome": {"validation": {"date": "2026-12-18", "verdict": "not applicable", "notes": "digits, not language: the n-gram comparison does not apply to a numerical worksheet; the checks are exact arithmetic closure (15 relations, 9 not used in the fit), the synthetic control ledger (control.py) and the base and direction elimination (verify.py), in NOTES.md"}, 
+    "class": "read in part",
+    "method": "key recovered from ciphertext-only",
+    "key": "partial",
+    "method_basis": "The ciphertext's repeated amounts and exact additions yield the digits without a supplied value, clear equivalent or archival key.",
+    "credits": [
+      {"who": "obvioussss", "role": "transcription", "date": "2026-12-15", "note": "Transcribed the numerals worksheet from the reproduction (two model readers; 329 of 330 firm positions identical)."},
+      {"who": "obvioussss", "role": "solution", "date": "2026-12-15", "note": "Recovered the 14 digit shapes by exact arithmetic closure of the stated additions and subtractions (PR #2472).", "source": "https://github.com/dbourdeau/cyphersolver/pull/2472"}
+    ],
+    "contribution": ["key recovered", "transcription", "catalogue correction"],
+    "verification": ["matched control"],
+    "fraction_read": 0.945,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "tokens",
+    "fraction_read_source": "reading.tsv, places column, counted by decode.py. 378 of 400 positions in the numerical extract. Of these, 309 belong to 51 intact amounts out of 64.",
+    "fraction_coherent": 0.7725,
+    "key_file": "key.tsv",
+    "texts": [
+      {
+        "doc": "n1",
+        "label": "15–17 September · 64 amounts in three days",
+        "transcription": "transcription.tsv",
+        "decryption": "reading.tsv",
+        "state": "not prose",
+        "summary": "A running sum reaches 5,961 on Tuesday and enters a larger calculation giving 5,993,052. The units are unknown.",
+        "note": "Numerical worksheet. Each doubtful sign stays in brackets in the literal output, with one question mark per corresponding digit in the places column."
+      }
+    ],
+    "gaps": [
+      {"item": "Original calendar and other volumes", "blocker": "needs-physical-access", "detail": "Check the opening in JRC 6/2 and recover access to the digital copies."},
+      {"item": "The 22 uncertain places and the cropped edges", "blocker": "needs-physical-access", "detail": "Need an unobscured scan with surrounding days."},
+      {"item": "Unit, account labels, bold bands and marginal marks", "blocker": "needs-physical-access", "detail": "Need headings and comparisons outside the cropped extract."},
+      {"item": "Key sheet and relationship to a personal number", "blocker": "needs-physical-access", "detail": "Test the actual sheet in JRC 1/23. No identifier used or inferred."}
+    ],
+    "notes": "Outside contribution from obvioussss, pending registration by maintainers. Partial numerical evidence on one reproduction. No priority claim, external validation or percentage for the series."
+  }
+}

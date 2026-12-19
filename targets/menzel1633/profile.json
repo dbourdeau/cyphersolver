@@ -139,6 +139,12 @@
    "kind": "verification",
    "what": "Write-up pass (round 9): page, results, reveal and key-web entries written from NOTES and profile; Transcription doubts section added to NOTES from validation/ARBITRAGE.tsv and decryption.tsv; no new measurement, the failed test stands.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "reading",
+   "what": "Brice Dudout (issue #2508): group '14' on f. 83r L21, between commas before 'referendum', read 1·4 = a·d with the frozen key ('welches sie ad referendum angenomben'); 14 = r gives no word. Unresolved -> sure. decryption.tsv cell of 6147818417155121617 corrected to 'freindtschaft' (the key gives one f). Counts, sure words only: before 382/413 = 0.925, after 383/413 = 0.927; still read in part (393 needed). Not a measurement; key not validated. Checked at review against key.tsv, transcription.txt and decryption.tsv.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -150,10 +156,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.925,
+  "fraction_read": 0.927,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decryption.tsv: 413 cipher words, 382 sure, 7 probable, 22 restored, 2 unresolved; sure words only (rule #728). Under 95 %, so read in part. f. 83r alone 157/163 = 0.963 (split made after the counts, information only).",
+  "fraction_read_source": "decryption.tsv: 413 cipher words, 383 sure, 7 probable, 22 restored, 1 unresolved; sure words only (rule #728); 382 until 16 Dec 2026 (group '14' = a·d, issue #2508). Under 95 %, so read in part. f. 83r alone 158/163 = 0.969 (split made after the counts, information only).",
   "first_break": false,
   "verification": [
    "none"
@@ -178,7 +184,7 @@
     "blocker": "needs-physical-access"
    },
    {
-    "item": "number 22 without a value; group '14' on f. 83r (perhaps 'ad') and '167' on f. 83v unresolved",
+    "item": "number 22 without a value; group '167' on f. 83v unresolved",
     "blocker": "too-short"
    }
   ],
@@ -194,9 +200,9 @@
     "translation": "translation.md",
     "language": "de",
     "state": "read in part",
-    "read_share": 0.925,
+    "read_share": 0.927,
     "summary": "News from Hamburg for the Elector of Bavaria: Elizabeth Stuart asks the King of Denmark for money for the Palatine cause against Bavaria; England's envoy obtains a Danish promise of 20,000 Reichsthaler a month and asks Hamburg, Lübeck and Bremen for an advance; Oxenstierna and the Upper circles reject the peace points and threaten Saxony; Arnim goes to Oxenstierna at Frankfurt; the convention of Lübeck is closed by Rasche and Salvius; the Landgrave of Hesse receives Westphalia as a Swedish fief and has occupied Paderborn.",
-    "note": "413 cipher words: 382 sure, 7 probable, 22 restored (gutter of f. 83v), 2 unresolved. Key not validated (pre-registered measure 0.733 < 0.85). AI work, not checked by a person.",
+    "note": "413 cipher words: 383 sure, 7 probable, 22 restored (gutter of f. 83v), 1 unresolved (382 and 2 until 16 Dec 2026). Key not validated (pre-registered measure 0.733 < 0.85). AI work, not checked by a person.",
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5 (for Brice Dudout)",

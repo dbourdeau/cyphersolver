@@ -1,0 +1,197 @@
+{
+ "schema_version": 1,
+ "target": "medina1915",
+ "title": "A. Medina to Carranza, Tetela de Ocampo, 20 April 1915 (catalogue 4203): Colonel Escalona falls back on Teziutlán before more than seven hundred rebels",
+ "documents": [
+  {
+   "id": "4203",
+   "read": "read in part",
+   "shelfmark": "Centro de Estudios de Historia de México Carso, Fondo XXI-4, Telegramas del Primer Jefe del Ejército Constitucionalista, April 1915 (seen in the Museo Soumaya reproduction)",
+   "date": "20 [April 1915]",
+   "year": 1915,
+   "country": "Mexico",
+   "route": "A. Medina (museum attribution), Tetela de Ocampo, Puebla, to Venustiano Carranza (Primer Jefe), Mexico City",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 80,
+    "unit": "code groups",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.museosoumaya.org/wp-content/revistas/2017/2017_febrero.pdf#page=69",
+    "image_quality": "poor",
+    "notes": "Only a 624 x 507 px colour reproduction is online. First transcribed by the Gemini agent; checked by Claude Opus 5.5 on enlarged crops. Six overtyped or smudged groups are left unread (??)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Two-digit groups separated by dots, one group per letter, one group for each letter (no homophones seen), no word division inside a run; runs set between clear Spanish in a telegram.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "separation": "dots"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "distinct_symbols": 18
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No decipherment found (PRIOR_ART.md); the catalogue entry records none."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "William L. L. Williams V directed the work and approved the submission. No blind sheet: the reading rests on 74 legible groups that give whole Spanish words; the six unreadable groups are left unread and their letters marked.",
+  "tools": [
+   "Python (replay.py, control.py)"
+  ],
+  "models": [
+   "Google Gemini (solved the substitution, first transcription)",
+   "Anthropic Claude Opus 5.5 (checked every group on the image, readings, control, this folder)"
+  ],
+  "first_date": "2026-12-17",
+  "last_date": "2026-12-18"
+ },
+ "solution": [
+  {
+   "date": "2026-12-17",
+   "kind": "solver",
+   "technique": [
+    "frequency analysis",
+    "repeat/pattern analysis",
+    "language-model scoring"
+   ],
+   "what": "The Gemini agent solved the 18-group monoalphabetic substitution from the 80 groups, helped by the clear context ('haberse ... por no haberle sido posible ... rebeldes').",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Claude checked every group on enlarged crops of the only online image and decoded with its own script; six groups overtyped or smudged were set to ?? and their letters marked in the reading rather than taken from context.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "control.py: 85% of the decoded letters fall in Spanish words of 3+ letters (repository lexicon); 2000 random keys over the same 18 letters: mean 24%, max 72%, none as high.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-18",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 74,
+   "verdict": "not applicable",
+   "notes": "Short text; control.py is the test"
+  },
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "No key or decipherment exists for this telegram; the substitution was solved from its own 80 groups.",
+  "key_evidence": "Eighteen groups give twelve Spanish words in two runs that fit the clear text around them: 'tenido que replegar a Teziutlán coronel Escalona' and 'sostenerse contra más setecientos rebeldes'. Teziutlán is the railhead of the Sierra Norte de Puebla, near Tetela de Ocampo.",
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "williamsv",
+    "role": "solution",
+    "date": "2026-12-18",
+    "note": "William L. L. Williams V, with Google Gemini (solved the substitution, first transcription) and Anthropic Claude (checks on the image, readings).",
+    "source": "pull request (this folder)"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "date": "2026-12-06",
+    "note": "lead for catalogue 4203, found by the project's CEHM Carso sweep (research/sweep_2026-12-06_cehm_carranza) and vetted 6 Dec 2026 (vetting.by: dbourdeau with Codex)",
+    "source": "catalogue.json entry 4203, vetting block"
+   }
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.75,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "9 of 12 words read with nothing supplied; 3 with letters supplied where a group cannot be read (tez[i]utlan, co[n]t[r][a], rebel[d][e]s). 74 of 80 groups legible, all 74 give the reading's letter.",
+  "gaps": [
+   {
+    "item": "Six groups overtyped or smudged in the only online image (run1 g22; run2 g13, g15, g16, g36, g37)",
+    "blocker": "needs-physical-access",
+    "detail": "The online reproduction is 624 px wide; a scan of the original in CEHM Carso, Fondo XXI-4, would settle them. The words they fall in are certain from the legible letters."
+   },
+   {
+    "item": "The rest of the telegram (the reproduced leaf ends mid-sentence) and the exact sender",
+    "blocker": "needs-physical-access",
+    "detail": "CEHM Carso, Fondo XXI-4, April 1915."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "4203",
+    "label": "A. Medina to Venustiano Carranza, Tetela de Ocampo, 20 [April 1915]",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read in part",
+    "cipher_words": 12,
+    "holes": 3,
+    "read_share": 0.75,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2685 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-18",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read reading.md against decryption.txt and translation.md: the two runs build Spanish that fits the clear telegram ('haberse tenido que replegar a Tez[i]utlan coronel Escalona por no haberle sido posible sostenerse co[n]t[r][a] mas setecientos rebel[d][e]s'); 9 of 12 words with nothing supplied, the six overtyped groups unread and their letters marked. B: coherent, holes honest. Replay and control reproduced; image not opened by the reviewer."
+    },
+    "summary": "Colonel Escalona has had to fall back on Teziutlán, unable to hold out against more than seven hundred rebels; Medina adds in clear that the rebels are not enemies of the Government but defend themselves against the outrages of 'our forces'.",
+    "note": "3 words with supplied letters (unreadable groups) in 12; no word missing."
+   }
+  ]
+ }
+}
