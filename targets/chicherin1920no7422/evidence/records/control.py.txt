@@ -1,0 +1,56 @@
+from pathlib import Path as P
+import hashlib,csv,collections,itertools
+from array import array
+from river import reorder
+tab=array('f')
+model=P('../wire_release_2026-12-12/rebuild-raion1921no946-1/marginal.bin')
+assert hashlib.sha256(model.read_bytes()).hexdigest()=='652fda4e9fc7105b1afcfc4b7ab52ef19d8b476171c51a4e52efc3ed791bcb0c'
+with model.open('rb') as f:tab.fromfile(f,27**4)
+def score(s):
+ q=19682;tot=0
+ for c in s:
+  q=q*27+(26 if c=='?' else ord(c)-65);tot+=tab[q];q%=19683
+ return tot/len(s)
+def trial(f,n):
+ rows=list(csv.reader(open(f+'.tsv'),delimiter='\t'))
+ if n=='6694':rows=[r for r in rows if r[0]=='6694adj4']
+ assert sorted(int(r[1]) for r in rows)==list(range(40))
+ r=next(r for r in rows if r[1]=='0')
+ s=P('streams/'+r[0]+'.txt').read_text().strip()
+ k=list(map(int,r[4].split(',')))
+ assert list(range(len(k)))==sorted(k)
+ if n=='6701':
+  assert int(r[6])==420
+  t=s[:420]+'?'*45+s[420:]
+ else:t=s
+ for row in rows:
+  a=row[5]
+  assert abs(score(a)-float(row[3]))<6e-6
+  b=''.join(a[list(map(int,row[4].split(','))).index(j)::len(k)] for j in range(len(k)))
+  assert collections.Counter(t)==collections.Counter(b)
+  if n=='6701':
+   z=int(row[6]);assert b[z:z+45]=='?'*45
+  if row[1]=='0':assert b==t
+ assert r[5]==P(n+'.projection.txt').read_text().strip()==reorder(t,k)
+ print(n,r[0],len(s),len(t),len(k),score(r[5]),max(float(a[3]) for a in rows if a[1]!='0'),sep='\t')
+ if n=='6701':
+  vals=[]
+  for j in range(len(s)+1):
+   z=reorder(s[:j]+'?'*45+s[j:],k)
+   vals.append((score(z),j,z))
+  vals.sort(reverse=True)
+  print('top',[(round(v,4),j) for v,j,z in vals[:8]],'stable',sum(len(set(l))==1 for l in zip(*(x[2] for x in vals[:5]))),'raw',score(reorder(s,k)))
+  P('ellashift.tsv').write_text(''.join(f'{i}\t{v:.8f}\t{t}\n' for v,i,t in vals))
+ if n=='6694':
+  base=P('streams/6694raw.txt').read_text().strip()
+  vals=[]
+  for i,j,h in itertools.product(range(5),range(5),range(6)):
+   raw=base
+   for seq,g in [('ORIU',i),('KROR',j)]:raw=raw.replace(seq,seq[:g]+'?'+seq[g:])
+   seq='ADW?OT';raw=raw.replace(seq,seq[:h]+seq[h+1:])
+   out=reorder(raw,k)
+   vals.append((score(out),i,j,h,out))
+  vals.sort(reverse=True)
+  P('6694edits.tsv').write_text(''.join('\t'.join(map(str,r))+'\n' for r in vals))
+  print('best alternative',vals[0][:4],'stable',sum(len(set(l))==1 for l in zip(*(x[4] for x in vals))))
+for a,b in [('large','6699'),('latvia','6700'),('elladeep','6701'),('revaldeep','6694')]:trial(a,b)
