@@ -1,7 +1,7 @@
 # sanguszko1771: Józef Sanguszko to his mother Barbara Sanguszkowa, 4 November [1768-1771], a sign cipher with its decipherment of the time (DECODE R7523; part of catalogue 444)
 
-Status: read (19 Dec 2026): 98 of 103 cipher words given letter for letter by the key (95.1%, strict count); the five
-holes are blocked from outside (four signs seen once, one blot). Key rebuilt from the period decipherment and passed a
+Status: read in part (19 Dec 2026): 98 of 104 cipher words given letter for letter by the key (94.2%, strict count);
+every one of the six holes is blocked from outside (signs seen once, a blot, an unglossed last mark). Key rebuilt from the period decipherment and passed a
 held-out test (11 Dec 2026); the v2 key of 19 Dec 2026 is not covered by that test (see Tests).
 
 **Result first.** We rebuilt the key from the decipherment written between the lines by its first reader.
@@ -15,7 +15,8 @@ held-out test (11 Dec 2026); the v2 key of 19 Dec 2026 is not covered by that te
 - On all 13 lines, the full key (built after the test) gave 79 of 102 words letter for letter (77.5%, 11 Dec 2026).
 - The image re-check of 19 Dec 2026 (`transcription/SETTLEMENT_R7523_v2.md`) split three sign classes off the lumped
   4-shapes and boxes (g, a, ż), settled eight single signs and corrected the reading of C05 and C10. Key v2 then gives
-  98 of 103 words letter for letter (95.1%). Five holes remain, each with a sign seen once or a blot.
+  98 of 104 words letter for letter (94.2%). Six holes remain: four words with a sign seen once, one under a blot, and
+  the last mark of C13, which is counted as one unread word (without it, 98 of 103, 95.1%).
 
 **Prior readers.** The letter was read at the time. Its first reader wrote a Polish and French decipherment above every
 cipher line. This target re-reads it from that decipherment, so the reading is not an independent break. What we add:
@@ -63,8 +64,9 @@ It is a simple substitution of letters by about 30 signs. Most of them are numer
 signs are written continuously, with no word spaces, and carets are written over some signs. The same alphabet
 enciphers Polish and French ("il est trop honnête homme pour ne pas vous le dire").
 
-The key is in `key/key_v2.json` (19 Dec 2026), with counts; `key/key_full.json` is the v1 key of 11 Dec 2026. Colons
-and dots ([n22], [n23]) are punctuation and the abbreviation mark of *Wro:*. The main values:
+The key is in `key/key_v2.json` (19 Dec 2026), with counts; `key/key_full.json` is the v1 key of 11 Dec 2026. Dots,
+colons and a small dotted stroke ([n22], [n23]) are taken as punctuation; the colon after *Wro* is the
+abbreviation mark. The main values:
 
 | letter | sign |
 |---|---|
@@ -147,7 +149,7 @@ Scripts that reproduce every number:
 - `reading/READING_table.tsv` labels each word as sure or hole.
 - `reading/READING.pl.md` gives the modern-spelling reading and `reading/READING.en.md` the English translation.
 
-**Strict count (v2, 19 Dec 2026): 98 of 103 words (95.1%).** `scripts/reading_count.py` applies `key/key_v2.json` to
+**Strict count (v2, 19 Dec 2026): 98 of 104 words (94.2%).** `scripts/reading_count.py` applies `key/key_v2.json` to
 `transcription/R7523_settled_v2.txt` and aligns it with `reading/reading_lines.txt`. A word is sure only if every
 letter comes out of the key unchanged. The reading is in the cipher's spelling: *suiwant*, *wieux* and *wous* with w for
 French v, *Wro:* as the writer's abbreviation (the clear text below the cipher writes "do Wro: albo Krolewca").
@@ -157,13 +159,16 @@ The v1 count of 11 Dec 2026 was 79 of 102; what moved it:
 - the knotted diagonal for a (sta-, zas), the z-box with a stroke for ż (że twice), w in determinowawszy, d in dire,
   i in przybycie, and the h-sign in chodzi read as one sign: 8 words;
 - reading only: *et cela* (not *c'est cela*), *suiwant*, *Wro:*: 3 words; and the word *y* before *gdzie*, missing
-  in v1, is added (103 words now).
-The five holes:
-- *ułożyć* (C01): the ß-sign occurs once; the decipherer wrote a T-like letter over it;
+  in v1, is added;
+- the bare [..] at the end of C13, skipped by the v1 count, now counts as one unread word (104 words).
+The six holes:
+- *ułożyć* (C01): the ß-sign occurs only here and perhaps in the last mark; the decipherer wrote a T-like letter over it;
 - *bardziej*, second half (C03): a blot covers the cipher and the decipherment;
 - *vieux* (C05): the centred-stem 9 (x) occurs once (the decipherer wrote "aieux");
 - *mogę* (C11): the writer wrote 5 (a) for o, and the T-sign (ę?) occurs once;
-- *części* (C12): the Z/7 sign occurs once, beside a sign retouched in dark ink.
+- *części* (C12): the Z/7 sign occurs once, beside a sign retouched in dark ink;
+- the last mark of C13 after *odmieni.*: the ß-like sign with a z-stroke over it, unglossed by the decipherer, and not
+  clearly cipher or clear text by its ink.
 
 Gist: Sanguszko asks his mother's advice on going abroad. The elders should arrange it. Orders must be given on the
 estates, "et cela suivant les vieux". The place must be near the border: Wro: (Wrocław?), Gdańsk or Königsberg. Zamoyski is to be consulted, being "too
@@ -172,13 +177,16 @@ will change things.
 
 ## Remaining gaps
 
-- *ułożyć* (C01, the ß-sign) - blocker: too-short; the sign occurs once in the letter and in no other letter of this
-  alphabet; the decipherer's letter over it is T-like, not a clear ł.
+- *ułożyć* (C01, the ß-sign) - blocker: too-short; the sign occurs here and perhaps in the last mark of C13, and in
+  no other letter of this alphabet; the decipherer's letter over it is T-like, not a clear ł.
 - *bardziej*, second half (C03, tokens 2-4) - blocker: illegible; an ink blot covers the cipher and the decipherment of
   the time; no other image.
 - *vieux* (C05, the centred-stem 9) - blocker: too-short; the x-sign occurs once.
 - *mogę* (C11) - blocker: too-short; the writer enciphered a (a clear 5) for o, and the T-sign (ę?) occurs once.
 - *części* (C12) - blocker: too-short; the Z/7 sign [n27] occurs once, beside a closed 4 retouched in dark ink.
+- the last mark of C13 (after *odmieni.*) - blocker: too-short; the ß-like sign with a z-stroke over it has no value
+  (the ß-sign occurs only here and in *ułożyć*), the decipherer wrote nothing over it, and the ink does not tell whether
+  it is cipher or the first letter of the clear sentence that follows.
 
 ## Open checks (not unread text)
 
@@ -203,7 +211,8 @@ These do not change the count and are not gaps in the reading; they are listed s
 - [x] key-rebuild: key v2 rebuilt from all 13 lines of settled v2 (`scripts/build_key_v2.py`), and again from the
   reread decipherment (`transcription/gloss_v2.txt`), with the same result.
 - [x] retry: all 23 v1 hole words retried sign by sign on the full-resolution image (19 Dec 2026,
-  `transcription/SETTLEMENT_R7523_v2.md`); 18 now read, 5 stay holes with the blockers above.
+  `transcription/SETTLEMENT_R7523_v2.md`); 18 now read, 5 stay holes with the blockers above; the
+  last mark of C13 was looked at too and stays unread.
 
 ## Transcription doubts
 
@@ -218,8 +227,14 @@ From `notes_R7523_B.md`, `SETTLEMENT_R7523.md` (C01-C11 checked at 2x, C12-C13 a
   retouched infinity sign of *wyiazd*.
 - C11 token 36 {[n26]/[n13]} - read: [n26] (ż); checked: image, decode, transcription (B's second choice); a wide box
   with a diagonal inside, not the square divided box.
-- C02 token 29, C01 2, C12 29, C13 8, C03 7, C03 16, C01 43, C03 37 - settled in v2 (zeta, h-shape twice, closed 4,
-  z-box with stroke, h-sign half, knotted diagonal twice); checked: image, decode; see `SETTLEMENT_R7523_v2.md`.
+- C01 token 2 [n20] - read: [n20] (y); checked: image, decode; the h-shape, as C08 token 2.
+- C01 token 43 [n2K] - read: [n2K] (a); checked: image, decode, transcription (B's note: faint diagonal with a crossing stroke).
+- C02 token 29 [n8] - read: [n8] (y); checked: image, decode; faint upper stroke under the black y, dark descender below the line.
+- C03 token 7 [n26] - read: [n26] (ż); checked: image, decode; wide box with an inner hooked stroke, not the square divided box.
+- C03 token 16 (B's s) - read: deleted; checked: image, decode; the hook with an end dot is the right half of the h-sign at token 15.
+- C03 token 37 [n2K] - read: [n2K] (a); checked: image, decode, transcription (B's note: long diagonal with a hooked cross-stroke).
+- C12 token 29 [n20] - read: [n20] (y); checked: image, decode; the h-shape.
+- C13 token 8 [n2C] - read: [n2C] (i); checked: image, decode; a closed 4 under the grey smear.
 - C09 token 7 {3/[n3]} - read: 3 (o); checked: image, decode; a 3 with a flat top after a dot.
 - C01 last sign {[n2]/L} - read: [n2]; checked: image, decode.
 - C03 {[n4]/?} under the blot - read: [n4]; checked: image, decode; the blot hides the sign.

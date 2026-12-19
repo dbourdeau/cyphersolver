@@ -39,7 +39,8 @@ B (`n2_classes_B.tsv`, made before any key) supports a change, it is said. Token
 ## Reading corrections (no change to the signs)
 
 - C05: the cipher has *czynic et cela*, not *czynic c'est cela*: the letters are m a i a c z y n i c e t c e l a. The
-  sign [n23] after *cela* is a colon (punctuation).
+  sign [n23] after *cela* (B: a short raised stroke with a dot above) stands where no letter is wanted and is taken as
+  punctuation.
 - C10: the zeta before *gdzie* is the word *y* (and); the decipherment of the time has "i gdz ie".
 - C07: [n22] after *wro* is a colon, the writer's abbreviation mark; the clear text at the foot of the page has the
   same "do Wro: albo Krolewca". [n22] in C04 (after *trzeba*) and C13 (after *odmieni*) is also punctuation.
@@ -54,5 +55,6 @@ B (`n2_classes_B.tsv`, made before any key) supports a change, it is said. Token
 - C12 33-36 (*części*): after the divided box a closed 4 retouched in dark ink, then the Z/7 sign [n27] (one
   occurrence), then a closed 4.
 - C05 33, the centred-stem 9 (x): one occurrence.
-- C13 after *odmieni*: a dot and a ß-like mark with a z over it, then the clear text "ieżeli by mi przyszło"; not a word
-  of the cipher.
+- C13 after *odmieni*: a dot, then the ß-like sign with a z-stroke over it (B's last cipher sign, {[n15]/Z}), then the
+  clear text "ieżeli by mi przyszło". The decipherer of the time wrote nothing over it, and its ink is not clearly
+  told from the clear text's; whether it is a cipher sign is not settled. It is counted as one unread word.

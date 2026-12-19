@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "sanguszko1771",
- "title": "Józef Sanguszko to Barbara Sanguszkowa, 4 November [1768-1771], sign cipher with its decipherment of the time (DECODE R7523): key rebuilt, held-out test passed, 98 of 103 cipher words read",
+ "title": "Józef Sanguszko to Barbara Sanguszkowa, 4 November [1768-1771], sign cipher with its decipherment of the time (DECODE R7523): key rebuilt, held-out test passed, 98 of 104 cipher words read",
  "documents": [
   {
    "id": "R7523",
@@ -30,7 +30,7 @@
     "image_quality": "good",
     "notes": "Blind reader B (an AI agent) from a sign plate and the image, with blind shape classes of two lumped signs; the main agent checked it sign by sign (C01-C11 at 2x, C12-C13 at 1x) after seeing B's file, so not an independent second transcription. Settlement v2 (19 Dec 2026): the hole words re-checked on the full-resolution image (2x-7x, gloss ink masked), three sign classes split off (printed-4 g, knotted-diagonal a, box-with-stroke ż) and eight tokens settled (transcription/SETTLEMENT_R7523_v2.md). 471 sign tokens measured on transcription/R7523_settled_v2_tokens.txt (carets and struck-through signs left out)."
    },
-   "read": "read"
+   "read": "read in part"
   }
  ],
  "system": {
@@ -159,10 +159,65 @@
    "kind": "reading",
    "what": "Strict count on reading/reading_lines.txt v2 (scripts/reading_count.py): 98 of 103 cipher words given letter for letter by key v2 (95.1%); 5 holes: ułożyć (ß, one occurrence), bardziej second half (blot), vieux (x-sign, one occurrence), mogę (writer's 5 for o, T once), części (Z/7 sign once, retouched sign). Tried and failed: the period decipherer's letter over ß (T-like, not settled as ł); the C13 end mark (not a cipher word); Saldern's arrival date for the year (April 1771, does not settle 1768-1771).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 462 tokens, 27 types, pl-1790 order 4: reading -2.337 per letter; random keys -5.219 (z 10.4); key annealed onto shuffled ciphertext best -3.675 (mean -3.718, z 35.4); annealer on the real text -3.179. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "reading",
+   "what": "The last mark of C13 (dot, then the ß-like sign with a z-stroke), left as [..] and uncounted in v1, looked at again: the decipherer wrote nothing over it and its ink is not clearly told from the clear text that follows (mean grey of the strokes about the same as 'ieżeli' and a little lighter than the cipher signs before it; not decisive). Counted as one unread word: 98 of 104 (94.2%), so the reading stays under the 95% bar.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "docs/_validate.py on validation.tsv (key v2, pl-1790, four-grams): reading -2.337 per letter, random keys -5.219 (max -4.578), shuffled refit max -3.675, annealer power -3.179; verdict pass. docs/_replay.py: 98 of 103 reading words exact, every difference marked; docs/_reading_verdict.py: accepted.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read",
+  "validation": {
+   "date": "2026-12-19",
+   "model": "pl-1790",
+   "file": "validation.tsv",
+   "tokens": 462,
+   "types": 27,
+   "tokens_per_type": 17.11,
+   "score": -2.337,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -5.219,
+     "sd": 0.277,
+     "max": -4.578,
+     "z": 10.4,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.718,
+     "sd": 0.039,
+     "max": -3.675,
+     "z": 35.4,
+     "p": 0.1429
+    }
+   },
+   "power": -3.179,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.337; polyphony 0.0; 9 unread tokens left out; annealer on the real text from random keys reached -3.179"
+  },
+  "class": "read in part",
   "key": "recovered",
   "key_file": [
    "key/key_v2.json",
@@ -176,13 +231,14 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.951,
+  "fraction_read": 0.942,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading/READING_table.tsv by scripts/reading_count.py (v2, 19 Dec 2026): 98 of 103 cipher words given letter for letter by key/key_v2.json on transcription/R7523_settled_v2.txt; 5 holes. Before (v1, 11 Dec 2026): 79 of 102 (77.5%).",
+  "fraction_read_source": "reading/READING_table.tsv by scripts/reading_count.py (v2, 19 Dec 2026): 98 of 104 cipher words given letter for letter by key/key_v2.json on transcription/R7523_settled_v2.txt; 6 holes, one of them the unglossed last mark of C13 counted as one unread word (without it 98 of 103, 95.1%). Before (v1, 11 Dec 2026): 79 of 102 (77.5%).",
   "provenance": "project",
   "verification": [
-   "contemporary decipherment"
+   "contemporary decipherment",
+   "statistical test"
   ],
   "credits": [
    {
@@ -210,23 +266,23 @@
     "reading": "reading/READING.pl.md",
     "translation": "reading/READING.en.md",
     "language": "pl",
-    "state": "read",
+    "state": "read in part",
     "reading_review": {
      "grade": "A",
      "by": "main agent of the 19 Dec 2026 session (an AI agent); not a person",
      "date": "2026-12-19",
-     "note": "READING.pl.md v2 builds five coherent Polish sentences with two French asides; 5 bracketed holes in 103 words, none of them in the same clause as another except 'mogę'; the English translation follows it. Not a reader independent of the key's source."
+     "note": "READING.pl.md v2 builds five coherent Polish sentences with two French asides; 6 holes in 104 words (one the unread last mark); the English translation follows it. Not a reader independent of the key's source."
     },
-    "read_share": 0.951,
-    "cipher_words": 103,
-    "holes": 5,
-    "note": "Words counted on the reading (the cipher has no word spaces): 103 words, 98 given letter for letter by key v2. v1 (11 Dec 2026): 79 of 102.",
+    "read_share": 0.942,
+    "cipher_words": 104,
+    "holes": 6,
+    "note": "Words counted on the reading (the cipher has no word spaces): 104 words, 98 given letter for letter by key v2; the unglossed last mark of C13 counts as one unread word. v1 (11 Dec 2026): 79 of 102.",
     "summary": "Józef Sanguszko asks his mother how his journey abroad should be arranged with the elders, and says the place must be near the border: Wro: (Wrocław?), Gdańsk or Königsberg, and that Zamoyski should be consulted. He wonders that he has no word of Repnin, the former Russian ambassador, and expects Saldern's arrival to change things (Warsaw under Russian influence, 1768-1771)."
    }
   ],
   "gaps": [
    {
-    "item": "ułożyć (C01): the ß-sign occurs once; the decipherment of the time writes a T-like letter over it.",
+    "item": "ułożyć (C01): the ß-sign occurs only here and perhaps in the last mark of C13; the decipherer of the time writes a T-like letter over it.",
     "blocker": "too-short"
    },
    {
@@ -243,6 +299,10 @@
    },
    {
     "item": "części (C12): the Z/7 sign occurs once, next to a sign retouched in dark ink.",
+    "blocker": "too-short"
+   },
+   {
+    "item": "The last mark of C13 after 'odmieni.' (the ß-like sign with a z-stroke over it): unglossed by the decipherer of the time; whether it is cipher or the start of the clear text is not settled, and the ß-sign has no value.",
     "blocker": "too-short"
    }
   ],

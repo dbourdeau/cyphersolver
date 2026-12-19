@@ -1,5 +1,5 @@
 """(v2, 19 Dec 2026: key/key_v2.json on transcription/R7523_settled_v2.txt.) Strict count for R7523: full post-test key decode of every cipher line aligned with reading/reading_lines.txt;
-a reading word counts as read only if it is not bracketed AND every one of its letters is matched by the same decoded
+a bare [..] counts as one unread word (README Conventions); a reading word counts as read only if it is not bracketed AND every one of its letters is matched by the same decoded
 letter. Writes reading/READING_table.tsv and reading/DECRYPTION.txt."""
 import os, sys, json, re
 HERE = os.path.dirname(os.path.abspath(__file__)); B = os.path.dirname(HERE); sys.path.insert(0, HERE)
@@ -16,7 +16,9 @@ for i, (c, words) in enumerate(zip(C, R), 1):
     match = [s == l for s, l in pairs if l != '-']
     pos = 0
     for w, cw in zip(words, clean):
-        if not cw: continue
+        if not cw:
+            if w.strip() in ('[..]', '[...]', '[…]'): tot += 1; rows.append('\t'.join(['C%02d' % i, w, 'hole']))  # a bare hole is one unread word
+            continue
         tot += 1; sure = (not w.startswith('[')) and all(match[pos:pos + len(cw)])
         ok += sure; rows.append('\t'.join(['C%02d' % i, w, 'sure' if sure else 'hole'])); pos += len(cw)
 open(os.path.join(B, 'reading', 'READING_table.tsv'), 'w', encoding='utf-8').write('line\tword\tlabel\n' + '\n'.join(rows) + '\n')
