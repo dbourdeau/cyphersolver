@@ -1,0 +1,59 @@
+{
+ "2222": {
+  "unvetted": "Held by the coordinator, 19 Dec 2026: the Gergely edition (Teleki Mihály levelezése, HathiTrust full view, Chrome) prints four bare groups (020, 550207, 4y04, 9100) on p. 221, footnoted 'Megfejtetlen'. Bare, but scattered code groups far below a cryptanalysable text (the 22 Sept 2026 cleanup set aside a 36-figure letter as too short); not for the catalogue unless the manuscript has more. Block kept in blocks_held_I.json."
+ },
+ "2220": {
+  "unvetted": "Held by the coordinator, 19 Dec 2026: the Gergely edition (Teleki Mihály levelezése, HathiTrust full view, Chrome) prints two bare groups on pp. 614-615, footnoted 'Megfejtetlen'. Bare, but scattered code groups far below a cryptanalysable text (the 22 Sept 2026 cleanup set aside a 36-figure letter as too short); not for the catalogue unless the manuscript has more. Block kept in blocks_held_I.json."
+ },
+ "2221": {
+  "date": "2026-12-19",
+  "by": "dbourdeau with Claude (wave 5 vetting)",
+  "seen": {
+   "kind": "transcription",
+   "where": "Teleki Mihaly levelezese IV (Gergely 1908), no. 309, pp. 422-424 and the following pp. 425-426, HathiTrust full view cub.u183039593470 seq. 460-464 (OCR layer read for the letter and a digit scan of all five pages)",
+   "extent": "the whole of letter 309 (Cseke, 2 Feb 1669, Kende Gabor to Teleki), pp. 422-424, plus the editor's attached reply draft on pp. 424-426",
+   "cipher": "None in the letter: it prints entirely as clear Hungarian (the surname Zuza = Souches appears as a pseudonym only). The only figures on these pages are an endorsement on p. 426 under the reply draft, '1669 17. Februarii 27. 4. 72. 31. 5., 17. 85. 12. 98. 27.' with footnote 1 'Megfejtetlen titkos iras', which belongs to the 17 Feb 1669 document, not to Kende's letter."
+  },
+  "prior_art": {
+   "decode": "DECODE Teleki key records R647-R651 and R665-R673 (NAH P 1238) are keys of other years; nothing for Gabor Kende (2 Feb 1669); earlier lead checks of 4 and 6 Nov 2026, not re-searched today.",
+   "tomokiyo": "cryptiana pages (unsolved, GL, crypto lists) have nothing on Gabor Kende or this 2 Feb 1669 letter (checked 6 Nov 2026, not re-run today).",
+   "lasry": "No Lasry paper or GL.htm row on Gabor Kende or the 2 Feb 1669 letter (checked 6 Nov 2026, not re-run today).",
+   "edition": "Edition opened at the item: HathiTrust full view of Teleki IV, pp. 422-426; letter 309 is printed in clear with no cipher passage; the 11-number endorsement on p. 426 is flagged undeciphered by the editor.",
+   "literature": "Lang 2015 repertory p. 281 C.Ken.01 'megfejtetlen' (read 4 Nov 2026) calls it partly in cipher; the print does not show where, and the original manuscript was not checked."
+  },
+  "key_check": "No key tried; there is no ciphertext in the letter as printed.",
+  "duplicates": "catalogue 2218 (Teleki 1678 letters) is another document; no other entry for Kende Gabor in catalogue.json or research/leads.json (searched 19 Dec 2026).",
+  "searches": [
+   {
+    "query": "HathiTrust cub.u183039593470 seq. 459-466 OCR and digit scan",
+    "result": "letter 309 occupies pp. 422-424 and is clear Hungarian throughout; p. 425-426 are the reply draft and the next letter 310 begins on p. 426"
+   },
+   {
+    "query": "OCR of p. 426 for 'Megfejtetlen' and digit groups",
+    "result": "a single endorsement of 11 numbers with footnote 'Megfejtetlen titkos iras' under the 17 Feb draft; not part of the 2 Feb letter"
+   },
+   {
+    "query": "known.py / catalogue.json / leads.json on 'Kende G'",
+    "result": "only this lead; no catalogue entry or target"
+   }
+  ],
+  "verdict": "not_cipher",
+  "closed": "The edition prints letter 309 (pp. 422-424) wholly in clear Hungarian; Lang's 'partly cipher' is not visible in the print, and the only undeciphered figures on the pages (p. 426) belong to a different document. If the manuscript at the Teleki archive carries cipher that the editor resolved silently, that is not shown here."
+ },
+ "2219": {
+  "unvetted": "Held by the coordinator, 19 Dec 2026: the Gergely edition (Teleki Mihály levelezése, HathiTrust full view, Chrome) prints seven bare code numbers on pp. 290 and 307, footnoted 'Megfejtetlen'. Bare, but scattered code groups far below a cryptanalysable text (the 22 Sept 2026 cleanup set aside a 36-figure letter as too short); not for the catalogue unless the manuscript has more. Block kept in blocks_held_I.json."
+ },
+ "3644": {
+  "unvetted": "Held by the coordinator, 19 Dec 2026: USC image 2204 shows numbers inside clear English (block kept in blocks_held_I.json), but the Papers of Henry Laurens vol. 15 was seen only in a partial Google Books preview, with no hit for the 10 Aug 1782 letter; whether the edition prints or decodes it is unanswered."
+ },
+ "1441": {
+  "unvetted": "Harvard, 19 Dec 2026: the manifest (nrs.harvard.edu/urn-3:HUL.ARCH:10870313:MANIFEST, 64 canvases, 2,030 x 2,415 px, images at mps.lib.harvard.edu/assets/images/drs:<id>/full/<w>,/0/default.jpg) opens in Chrome and is legible. I looked at 7 of 64 views (Aug 1796, Aug-Sep 1796, 14 Nov 1797, 31 May 1798, Nov 1798, 7 Feb 1799, Mar 1799): the woman is not in a cipher script there but written as a short nickname-like word that reads like 'Regea' or 'Regia' ('a letter from my Regea', 'found my Regea in bed') and as 'Miss S--' with a dash, plus initials; so it looks like a pseudonym or abbreviation, not a cipher, but my reading of the hand is uncertain and 57 views were not seen. Needs the remaining views looked at before a verdict (not_cipher is the likely one).",
+  "date": "2026-12-19",
+  "by": "dbourdeau with Claude (wave 5 vetting)"
+ },
+ "11323": {
+  "unvetted": "HathiTrust 19 Dec 2026 (Chrome; Cloudflare wait cleared by itself): full-text search for 'Simone Griffo Anziani Pisa' gives 0 results, 'Griffo Anziani Pisa 1495' gives only a Muratori volume, and 'Carlo VIII Anziani ambasciatori Roma 1495' only Lorenzo de' Medici, Lettere vol. 7 (search only); the Bollettino storico pisano records (002707570, v.28 onward and a 1932 volume) do not list a 1940 volume in full view, so the 1940 article could not be opened or shown to print the 1495 envoys' letters. Not established whether it prints them or deciphers anything; the fol. 80 and fol. 249 rows of vetting_2026-12-18_wave3/rows_C.json stay unvetted (rows_I.json is empty). Needs the 1940 volume (anno IX) of the Bollettino at a library or its exact title.",
+  "date": "2026-12-19",
+  "by": "dbourdeau with Claude (wave 5 vetting)"
+ }
+}
