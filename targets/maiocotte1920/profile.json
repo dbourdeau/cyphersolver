@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "target": "maiocotte1920",
+  "title": "General Fortunato Maycotte to General Álvaro Obregón, Telegram No. 12 from Iguala, 24 April 1920 (UNM FAPECFT 5845 fols. 226-227, catalogue 5521)",
+  "documents": [
+    {
+      "id": "unm-fapecft-5845-f226-227",
+      "read": "read",
+      "shelfmark": "UNM Digital Collections, FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, Serie 03.01, inv. 66(3), fols. 226-227 (item 5845, PDF pp. 71-72)",
+      "date": "1920-04-24",
+      "year": 1920,
+      "country": "Mexico",
+      "route": "General Fortunato Maycotte (Iguala, Guerrero) -> General Álvaro Obregón (Ciudad Bravos / Chilpancingo, Guerrero)",
+      "places": {
+        "from": "Iguala",
+        "to": "Chilpancingo (Ciudad Bravos)"
+      },
+      "language": "Spanish",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment of Telegram No. 12 exists in the dossier. Adjacent outgoing Telegram No. 83 (fols. 223-224) is accompanied by an untagged typed list of 14 Spanish words on fol. 225, and fol. 228 preserves Obregón's next-day clear reply acknowledging receipt."
+      },
+      "length": {
+        "tokens": 120,
+        "distinct": 45,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/5845/download#page=71",
+        "corrections": 0,
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Two-digit modulo-20 homophonic substitution table (even decades 20/40/60/80 and odd decades 30/50/70/90 repeating 10-letter rows, plus reserve decade 10..19 and u overrides 67, 97), without word division inside cipher runs.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 45,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true,
+      "max_per_vowel": 4,
+      "max_per_consonant": 4
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no"
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "known plaintext"
+    ],
+    "attack": "known plaintext",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "gemini-3-pro"
+    ],
+    "first_date": "2026-12-19",
+    "last_date": "2026-12-19"
+  },
+  "solution": [
+    {
+      "date": "2026-12-19",
+      "kind": "access",
+      "what": "Retrieved full archival PDF of UNM FAPECFT item 5845 (Fondo Álvaro Obregón inv. 66(3)) and inspected fols. 223-230.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "hypothesis",
+      "technique": [
+        "plaintext matching",
+        "key-structure hypothesis"
+      ],
+      "what": "Aligned the 14 cipher runs of adjacent outgoing Telegram No. 83 (fols. 223-224) against the untagged typed Spanish word list on fol. 225, exposing a modulo-20 two-digit homophonic table.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "reading",
+      "what": "Transcribed all 120 two-digit groups across the 5 cipher runs of Telegram No. 12 (fols. 226-227) and decoded all 27 Spanish words; corroborated against Obregón's 25 April 1920 clear reply on fol. 228.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Ran 5,000 non-circular random key permutations with unbiased DP Spanish lexicon segmentation (control.py): 0/5,000 exceedances.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered based on adjacent plaintext",
+    "first_break": true,
+    "key_evidence": "Modulo-20 two-digit homophonic table rebuilt independently from adjacent Telegram No. 83 (fols. 223-224) and its untagged typed word list (fol. 225), then applied out-of-sample to Telegram No. 12 (fols. 226-227); historically confirmed by Obregón's clear reply on fol. 228.",
+    "fraction_read": 0.963,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "replay.py strict cipher-word count (26 verbatim + 1 single-occurrence inferred {avanzar} counted as a hole = 26/27)",
+    "verification": [
+      "key confirms",
+      "historical consistency",
+      "matched control"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-19",
+        "note": "Reconstructed the April 1920 Guerrero modulo-20 homophonic table from adjacent fols. 223-225, transcribed and deciphered Telegram No. 12 (fols. 226-227), and identified Obregón's clear reply on fol. 228, with AI assistance (Gemini)."
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "Untagged contemporary typed Spanish word list on fol. 225 for adjacent outgoing Telegram No. 83 (fols. 223-224), from which the shared cipher table was reconstructed."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "R5 {avanzar} (code 95 = v)",
+        "blocker": "too-short",
+        "detail": "Code 95 occurs once in Telegram No. 12 and is absent from No. 83; inferred from context ('pero no podemos {avanzar}') and odd-decade column-5 symmetry with 15 = v."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "unm-fapecft-5845-f226-227",
+        "label": "Telegram No. 12, Gen. Fortunato Maycotte -> Gen. Álvaro Obregón, 24 April 1920 (5 cipher runs)",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "es",
+        "state": "read",
+        "cipher_words": 27,
+        "holes": 1,
+        "read_share": 0.963,
+        "floor_used": false,
+        "summary": "Maycotte answers Obregón's cipher No. 83 after consulting General Figueroa, insisting that Obregón's personal presence at Iguala and whatever funds he holds are indispensable to launch an advance into Morelos, where enemy forces are concentrating at Cuernavaca amid great alarm while Maycotte's troops cannot yet advance.",
+        "note": "26 of 27 cipher words read from multi-attested key entries; {avanzar} carries single-occurrence 95 = v (marked inferred in key.tsv and counted as 1 hole)."
+      }
+    ],
+    "key_file": "key.tsv"
+  }
+}
