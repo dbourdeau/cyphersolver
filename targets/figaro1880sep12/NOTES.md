@@ -6,6 +6,12 @@ Visually verified on Didier Müller's crop 18800912-LC15.jpg ('Mh67583686355mgp9
 
 [French reading](reading.md) · [English translation](translation.md) · [Key table](key.tsv) · [Prior art](PRIOR_ART.md)
 
+## Remaining gaps
+- **Telegraphic Petite Correspondance abbreviations and 8-sign middle group '86355mgp' ('prammend')** (`blocker: too-short`): 1880 classified notices omit silent endings to save newspaper character charges; every supplied expansion is bracketed.
+
+## Transcription doubts
+- `5570`: Visually verified character-by-character against Didier Müller's facsimile crop 18800912-LC15.jpg (29 cipher signs).
+
 ## Escalation
 - [x] siblings: checked neighbouring archival records and related Cyphersolver targets (`PRIOR_ART.md`).
 - [x] clear-pages: checked all clear headers, marginalia, and contemporary print/glosses on the scans.
