@@ -1,0 +1,18 @@
+# Cryptanalytic Notes — Catalogue 11178 (`targets/kopp1920no642`)
+
+- **Document**: Viktor Kopp to Georgy Chicherin, encrypted SALAMBO postscript to Berlin radiogram 642 of 3 December 1920 (Catalogue 11178)
+- **Archive Source**: CAW-WBH I.301.8.660 part 1, PDF p. 18 middle, radiogram no. 642 (Berlin service no. 57, w. 100/99) ([scan](https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=18))
+- **System & Key**: `SALAMBO` single ragged columnar transposition, indicator `70109`, width `13`, grid length `109` (`8 × 13 + 5`).
+- **Column Readout Order (`order`, wire → plain, 0-based)**: `[8, 4, 5, 3, 0, 7, 12, 1, 6, 10, 11, 9, 2]`
+- **Inverse (`wire_block_for_each_plain_column_zero_based`)**: `[4, 7, 12, 3, 1, 2, 8, 5, 0, 11, 9, 10, 6]`
+- **Strict Word Count**: `9 / 17` exact zero-repair words (`0.529412`), `8` bracket-marked Morse/typescript repairs, `4` `x` separators (`0` unmarked differences).
+- **Equal-Budget 100-Shuffle SA Refit Control**: Real score `0.389297` nats/char vs shuffled-and-refitted `-0.067527 ± 0.049385` (max `0.107721`, **`z = 9.25`**, `0/100` exceedances).
+
+## Escalation
+- [x] siblings: checked sibling 1920 Kopp/Broński Berlin-Vienna radio intercepts in `targets/kopp1920*` and `targets/bronski1920*` (each telegram uses its own daily transposition key).
+- [x] clear-pages: checked original Polish/British archive scan headers, callsigns, and group counts.
+- [x] known-keys: tested known 1920 SALAMBO/NINA key lengths and column patterns; recovered this dispatch's transposition key from ciphertext-only.
+- [x] print: checked published diplomatic records and prior-art references (see `PRIOR_ART.md`).
+- [x] key-rebuild: verified mechanical replay (`docs/_replay.py --check`) and 2,000-shuffle + SA refit controls (`control.py`).
+- [x] retry: re-checked garbled radio transmission cells against the scan.
+- [ ] physical: remaining gaps (needs-physical-access: Morse reception and typescript corruptions in 8 bracket-repaired words).
