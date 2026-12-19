@@ -1,5 +1,39 @@
 {
  "keys": [
+  {
+   "id": "k-mazzini-rimorso",
+   "label": "Mazzini's verse key for Giovanni Zugni, 1863: Berchet, Il Rimorso, stanzas I-III, lines 1-20 (line, letter)",
+   "kind": "rebuilt here",
+   "by": "Feng-Yi (Hamilton) Wang with Claude and Gemini",
+   "year": 1863,
+   "note": "Roman numeral = line of the romance (Romanze, 1824), Arabic number = letter of the line, letters only; found by a search of Italian poetry against the cipher fragments (PR #2661). targets/mazzini1863zugni/key.tsv and KEY_TEXTS.md."
+  },
+  {
+   "id": "k-karlsruhe399",
+   "label": "Reciprocal letter swap of Karlsruhe 399 f. 229r: eight pairs (a/h, c/q, d/t, e/i, f/s, g/r, m/n, o/u)",
+   "kind": "rebuilt here",
+   "by": "William L. L. Williams V with Google Gemini",
+   "year": null,
+   "note": "Recovered from the seven words of the 15th-century line printed by Bischoff (1954, §16c): nie tiof = mei deus, then Psalm 50:3 word for word (PR #2714). Five pairs seen both ways, three one way. targets/karlsruhe399/key.tsv."
+  },
+  {
+   "id": "k-larragan-siruela1644",
+   "label": "Philip IV's cipher with the Count of Siruela, 1644 (reconstructed by Mikel García Larragan)",
+   "kind": "scholar's key",
+   "by": "Mikel García Larragan",
+   "note": "Reconstructed from the king's letter of 10 Dec 1644 and its deciphered copy (blog post CCCXXXII, 22 Feb 2026); three nomenclator images; figures, letter-like signs and syllable marks. The labels used on velada1640 are in targets/velada1640/key_siruela1644.tsv.",
+   "found": 2026,
+   "year": 1644
+  },
+  {
+   "id": "k-meister-olivo55",
+   "label": "Meister 1906 key no. 55 (Francesco Olivo with Cardinal Salviati)",
+   "kind": "scholar's key",
+   "by": "Aloys Meister",
+   "note": "pp. 208-209, from the Argenti collection Cifre vecchie usate (BAV Chigi M.II.49); figure pairs, single 8 = b, dotted g = ss, dotted Q = tt, dotted 87 = che. targets/salviati1547/key_meister55.tsv.",
+   "found": 1906,
+   "year": 1547
+  },
   {"id": "k-gonzaga-medici1439", "label": "Gonzaga-Medici cipher of 1439 (invented signs, homophones, person numbers), rebuilt from the glosses of MAP XI 691-693", "kind": "rebuilt here", "by": "Cyphersolver (Claude)", "year": 1439, "note": "Rebuilt 18 Dec 2026 from the contemporary interlinear decipherment of Gonzaga's letter to Cosimo of 31 Dec 1439 (letter-by-letter gloss 'obstantone', 242 gloss pairs). targets/gonzaga1439/KEY.tsv."},
   {
    "id": "k-covert-digits",
@@ -8747,6 +8781,14 @@
    "note": "Recovered by the contributor from the ciphertext of R5500 alone (simulated annealing on Renaissance Italian, several signs per letter; rare signs set from the words) and applied to R5553 (issue #2583); re-run independently from the ciphertext by the review (97% sign agreement). Not among the key sheets of ASMi cart. 1597/1598 (top strips scanned 17 Dec 2026). targets/verulano1514/key.tsv."
   },
   {
+   "id": "k-sanguszko445",
+   "label": "Key of a Polish letter to Barbara Sanguszkowa (?), after 1749: two-digit homophonic, 31 letter pairs and 16 null pairs (targets/sanguszko445/key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Jakub Frąckiewicz (kubafracek), with OpenAI Codex",
+   "year": null,
+   "note": "Recovered by the contributor from the digit stream of DECODE R7531 alone (simulated annealing under a Polish 4-gram model), then six values changed by hand and the four single pairs set in context; 59 = f set from context (issue #2710). Replayed by the review: 770 pairs, 520 letters, 250 nulls. R7515 conflicts with it."
+  },
+  {
    "id": "k-genova1458",
    "label": "Key of five Sforza slips from Genoa, about 1457-1458: homophonic, 77 signs with word signs and nulls (targets/genova1458/key.tsv)",
    "kind": "rebuilt here",
@@ -8868,6 +8910,30 @@
   }
  ],
  "links": [
+  {
+   "key": "k-mazzini-rimorso",
+   "target": "mazzini1863zugni",
+   "how": "rebuilt from",
+   "note": "lines 1-20 as printed: all 56 fragments decode, 40 of 47 cipher words read"
+  },
+  {
+   "key": "k-karlsruhe399",
+   "target": "karlsruhe399",
+   "how": "rebuilt from",
+   "note": "from the line itself: 5 of 7 cipher words as the key gives them, 41 of 46 letters; the rest the writer's slips"
+  },
+  {
+   "key": "k-larragan-siruela1644",
+   "target": "velada1640",
+   "how": "partial",
+   "note": "matched to the 17 Dec 1640 runs by Joshua Wicoff (issue #2698): 36 of 43 units take a table value; Lon=, Y, 121, 80, ff are not in the table"
+  },
+  {
+   "key": "k-meister-olivo55",
+   "target": "salviati1547",
+   "how": "read unchanged",
+   "note": "matched to the 14 Oct 1547 copy by Yassin En Naimi (issue #2706); 19 of 19 cipher words"
+  },
   {"key": "k-gonzaga-medici1439", "target": "gonzaga1439", "how": "rebuilt from", "note": "rebuilt from the sibling letter of 31 Dec 1439 and applied to c. 215: 99 of 111 cipher words read as sure"},
   {
    "key": "k-ferrara1551-figures",
@@ -14672,6 +14738,12 @@
    "note": "418 of 491 cipher words of R5500 and R5553; R5553 has lost its right edge; four code signs open"
   },
   {
+   "key": "k-sanguszko445",
+   "target": "sanguszko445",
+   "how": "rebuilt from",
+   "note": "90 of 100 cipher words of R7531; five non-words and five words on repaired digits open; statistical test pass"
+  },
+  {
    "key": "k-genova1458",
    "target": "genova1458",
    "how": "rebuilt from",
@@ -14787,6 +14859,14 @@
   }
  ],
  "source_links": [
+  {
+   "source": "s-cyphersolver",
+   "key": "k-mazzini-rimorso"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-karlsruhe399"
+  },
   {"source": "s-cyphersolver", "key": "k-gonzaga-medici1439"},
   {
    "source": "s-cyphersolver",
@@ -17377,6 +17457,10 @@
   },
   {
    "source": "s-cyphersolver",
+   "key": "k-sanguszko445"
+  },
+  {
+   "source": "s-cyphersolver",
    "key": "k-genova1458"
   },
   {
@@ -17532,6 +17616,31 @@
   "bourdeaux1806": "Read from the ministry's French clear copies, not by a key: no Berlin key of 1806-07 was recovered or rebuilt, and Dudout's St Petersburg table of 1808 (k-bourdeaux1808) reads isolated groups only (0.8302 and 0.8065, under 0.85)."
  },
  "tried": [
+  {
+   "key": "k-mazzini-inferno",
+   "target": "mazzini1863zugni",
+   "note": "the five open groups: no improvement on Il Rimorso (NOTES, Escalation)"
+  },
+  {
+   "key": "k-mazzini-byron",
+   "target": "mazzini1863zugni",
+   "note": "the five open groups: no improvement on Il Rimorso (NOTES, Escalation)"
+  },
+  {
+   "key": "k-mazzini-clarina",
+   "target": "mazzini1863zugni",
+   "note": "the five open groups: no improvement on Il Rimorso (NOTES, Escalation)"
+  },
+  {
+   "key": "k-sanguszko-keys",
+   "target": "sanguszko445",
+   "note": "Sanguszko key records R7515 (a=5/10/15) and R7460/R7461 (sign alphabets): conflict with the recovered key (15 = o, 10 = null)"
+  },
+  {
+   "key": "k-pagni444",
+   "target": "salviati1547",
+   "note": "tried unchanged on 12 Nov 2026 (catalogue vetting): 0 of 141, not Italian"
+  },
   {
    "key": "k-osnabruck1633",
    "target": "wartenberg1632",

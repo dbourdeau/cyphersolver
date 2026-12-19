@@ -3521,7 +3521,20 @@
   "kind": "person",
   "url": "https://github.com/willwilliams111",
   "github": ["willwilliams111"],
-  "note": "Contributor (GitHub willwilliams111), working with Google Gemini and Claude as disclosed: issue #2213 (13 Dec 2026), the key and reading of Willem Lodewijk's cipher letter of 5 April 1594 (casimir1618)."
+  "note": "Contributor (GitHub willwilliams111), working with Google Gemini and Claude as disclosed: issue #2213 (13 Dec 2026), the key and reading of Willem Lodewijk's cipher letter of 5 April 1594 (casimir1618). PR #2714 (18 Dec 2026): the key and reading of the 15th-century cipher line in Karlsruhe 399 f. 229r that Bischoff printed as unread, Psalm 50:3 in a reciprocal letter swap (catalogue 3814, karlsruhe399; credited, solution)."
+ },
+ {
+  "id": "ennaimi",
+  "name": "Yassin En Naimi",
+  "kind": "person",
+  "url": "https://github.com/yakinopilsindaco",
+  "github": [
+   "yakinopilsindaco"
+  ],
+  "aliases": [
+   "yakinopilsindaco"
+  ],
+  "note": "Issue #2706 (18 Dec 2026): Cardinal Giovanni Salviati to Francesco Olivo, Ferrara, 14 Oct 1547 (ASF Mediceo del Principato 385 c. 49r, catalogue 2564, targets/salviati1547): transcription, the match with Meister's printed key no. 55, the decode and the reading, made with AI agents (Google Gemini, Anthropic Claude, OpenAI Codex) under his direction. Credit form confirmed in the issue."
  },
  {
   "id": "ira-intelligence-1921",
@@ -3593,13 +3606,21 @@
  },
  {
   "id": "agp1p7",
-  "name": "Hamilton",
+  "name": "Feng-Yi (Hamilton) Wang",
   "kind": "person",
   "github": ["agp1p7"],
   "bio": "Independent blind transcription and solve of castillo1527; also reports a partial reading of Heiligenkreuz Cod. 250 and a Spanish letter of 1497 (held).",
-  "note": "Issue #2302 (14-15 Dec 2026): blind verification of castillo1527, all 36 lines transcribed and solved before opening the target (63-sign inventory, 598 tokens, C# annealing solver with a Castilian 4-gram model, with Gemini); agrees with the published reading and changes no key value. Issues #2308 (partial reading of Heiligenkreuz Cod. 250 fol. 168r, held for crops) and #2460 (ACA Sástago 193, DECODE R10176, held) are not credited. Named 'Hamilton' in #2302 and #2308 and 'Feng-Yi (Hamilton) Wang' in #2460 and #2592: which name to show is asked of him. PR #2592 (17 Dec 2026): found that CEHM DLXXIII.2.41.1-41 and 2.41.19-41 carry one report and recovered both tables from the pair (credited, veracruz1914). PR #2588 (17 Dec 2026): 29 more Díaz-Reyes telegrams of 1889-1909 transcribed, 25 decoded with the diaz1886 table, 61 proposed values and draft readings (credited, transcription, diaz1886); the four in other tables became a separate lead."
+  "note": "Issue #2302 (14-15 Dec 2026): blind verification of castillo1527, all 36 lines transcribed and solved before opening the target (63-sign inventory, 598 tokens, C# annealing solver with a Castilian 4-gram model, with Gemini); agrees with the published reading and changes no key value. Issues #2308 (partial reading of Heiligenkreuz Cod. 250 fol. 168r, held for crops) and #2460 (ACA Sástago 193, DECODE R10176, held) are not credited. Named 'Hamilton' in #2302 and #2308 and 'Feng-Yi (Hamilton) Wang' in #2460 and #2592: which name to show is asked of him. PR #2661 (18 Dec 2026): seven Mazzini letters to Giovanni Zugni of 1863 (catalogue 11051-11057, mazzini1863zugni): transcription, the key found by a corpus search (Berchet, Il Rimorso, lines 1-20), decode, control and reading (credited, solution). PR #2592 (17 Dec 2026): found that CEHM DLXXIII.2.41.1-41 and 2.41.19-41 carry one report and recovered both tables from the pair (credited, veracruz1914). PR #2588 (17 Dec 2026): 29 more Díaz-Reyes telegrams of 1889-1909 transcribed, 25 decoded with the diaz1886 table, 61 proposed values and draft readings (credited, transcription, diaz1886); the four in other tables became a separate lead. PR #2695 (18 Dec 2026): page-image check of Mazzini's letter to Giuseppe Nathan (catalogue 11062; g01 prints a Roman II in both printings) and its 1870 date; folded into mazzini1870 at his request, credited (verification). He asked on #2695 to be credited as Feng-Yi (Hamilton) Wang."
  }
 ,
+ {
+  "id": "marabunta159",
+  "name": "Hasan Aktürk",
+  "kind": "person",
+  "url": "https://github.com/Marabunta159",
+  "github": ["Marabunta159"],
+  "note": "Issue #2731 (18 Dec 2026): an independent solution, with Claude, of Mazzini's seven letters to Giovanni Zugni of 1863 with the same key as PR #2661, Berchet's Il rimorso lines 1-20 (catalogue 11051-11057, mazzini1863zugni; credited, verification); his readings varsav (Warsaw), compra[re], via[g]i[a]r, Basso — 18., the translation of 'abbisogna ... di un fatto' and the 26 July date of 11057 adopted."
+ },
  {
   "id": "emelele",
   "name": "emelele",
@@ -3639,8 +3660,8 @@
    "github": [
     "KubaFracek"
    ],
-   "bio": "Reads Sforza chancery cipher letters with the keys of the Cremona register (Albertoni 97) and of Milan, with an AI assistant (Claude): letters of Federico da Montefeltro, of Francesco Sforza to Otto del Carretto, of Nicodemo Tranchedini and of Blasio de Gradi (Dec 2026); earlier AI-assisted image checks (with OpenAI Codex) of Machiavelli I/3 and of R5464.",
-   "note": "Issue #2520 (16 Dec 2026): partial check of 131 cipher groups on BNCF Carte Machiavelli I/3, done with the print known (luppi1510). Issue #2521 (16 Dec 2026): image check of the 24 places where s07 is followed by s15 in R5464 (sforza1597). Worked with OpenAI Codex; AI-assisted, no person has checked either. Issues #2567-#2580 (17 Dec 2026): sign lists and readings of the Federico da Montefeltro, Otto del Carretto, Tranchedini and Blasio de Gradi letters (montefeltro1458, ottocarretto1458, tranchedini1451, gradi1461), with Claude; one AI-assisted reader, no blind second transcription. Issue #2603 (17 Dec 2026): sign list, key recovered from the ciphertext alone, reading and translation of the Sforza cipher letter R5462 (cart. 1597 no. 162; r5462), with Claude; one AI-assisted reader. Issue #2611 (17 Dec 2026): sign lists, key recovered from the ciphertext alone with a held-out test, readings and translations of five cipher slips of a Sforza agent in Genoa (cart. 1598 nos. 90, 91, 108, 109, 110; genova1458), with Claude; one AI-assisted reader."
+   "bio": "Reads Sforza chancery cipher letters with the keys of the Cremona register (Albertoni 97) and of Milan, with an AI assistant (Claude): letters of Federico da Montefeltro, of Francesco Sforza to Otto del Carretto, of Nicodemo Tranchedini and of Blasio de Gradi (Dec 2026); earlier AI-assisted image checks (with OpenAI Codex) of Machiavelli I/3 and of R5464; a Polish letter in a two-digit homophonic cipher, key recovered from the ciphertext alone with OpenAI Codex (Dec 2026).",
+   "note": "Issue #2520 (16 Dec 2026): partial check of 131 cipher groups on BNCF Carte Machiavelli I/3, done with the print known (luppi1510). Issue #2521 (16 Dec 2026): image check of the 24 places where s07 is followed by s15 in R5464 (sforza1597). Worked with OpenAI Codex; AI-assisted, no person has checked either. Issues #2567-#2580 (17 Dec 2026): sign lists and readings of the Federico da Montefeltro, Otto del Carretto, Tranchedini and Blasio de Gradi letters (montefeltro1458, ottocarretto1458, tranchedini1451, gradi1461), with Claude; one AI-assisted reader, no blind second transcription. Issue #2603 (17 Dec 2026): sign list, key recovered from the ciphertext alone, reading and translation of the Sforza cipher letter R5462 (cart. 1597 no. 162; r5462), with Claude; one AI-assisted reader. Issue #2611 (17 Dec 2026): sign lists, key recovered from the ciphertext alone with a held-out test, readings and translations of five cipher slips of a Sforza agent in Genoa (cart. 1598 nos. 90, 91, 108, 109, 110; genova1458), with Claude; one AI-assisted reader. Issues #2688 and #2689 (18 Dec 2026): working keys, rows, sign tables and counted segmentations for Sforza family B (R5466 decoded in part, R5420 and R5441 transcribed; sforza1597) and family H (R5551, R5561, decoded, not read; sforza1598), with OpenAI Codex; not counted as read. Issue #2716 (18 Dec 2026): transcriptions of three Home Army cipher slips of 1944 (AP Częstochowa; czestochowa1944) and four negative tests, with Grok 4.7. Issue #2710 (18 Dec 2026): transcription, key recovered from the ciphertext alone, reading and translation of the Polish letter to Barbara Sanguszkowa (?) about an audience in Potsdam (catalogue 445, DECODE R7531; sanguszko445), with OpenAI Codex (GPT-6) and earlier GPT-6.2-Sol passes; one AI-assisted submission, no independent human check."
   },
  {
   "id": "bauchau",
@@ -3728,6 +3749,24 @@
    "miguelvb"
   ],
   "note": "Issue #2680 (18 Dec 2026; claim #2453): Pedro Ronquillo to Balbases, London, December 1675 (catalogue 4029-4032, targets/ronquillo1675b): two AI-session transcriptions, key recovered from the ciphertext by simulated annealing and hand completion, held-back test (failed as registered), faithful reading and English translation, made with Claude Code sessions under his direction; Zenodo 10.5281/zenodo.25240937."
+ },
+ {
+  "id": "syberfisherman",
+  "name": "syberfisherman",
+  "kind": "person",
+  "github": [
+   "syberfisherman"
+  ],
+  "note": "Issue #2701 (18 Dec 2026): identified BL Harley MS 1582 ff. 263-264 (DECODE R8505, catalogue 121; harley1582r8505) as Philippe Duplessis-Mornay's memoir to Walsingham of May 1583, printed in Mémoires et correspondance de Duplessis-Mornay II (Paris 1824), nos. XLIX and XLVIII, and fixed seven nomenclator codes from the print; report on Zenodo 10.5281/zenodo.25389798 (creator 'Tony'). Credited by his GitHub handle until he gives the name he wants (asked on #2701)."
+ },
+ {
+  "id": "schuckman",
+  "name": "Avi Schuckman",
+  "kind": "person",
+  "github": [
+   "Avatron02"
+  ],
+  "note": "Issue #2650 (17-18 Dec 2026): proposed the one-word reading 'partie' at 92R11 of Düben's letter 90 (K 259, catalogue 1616; duben1764, 504 352 136 = partie avec, probable), assisted by GPT-6.3 Astra; digits checked by the maintainer on image 92."
  }
 ]
 }

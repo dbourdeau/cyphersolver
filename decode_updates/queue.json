@@ -1,6 +1,81 @@
 {
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE.",
  "targets": {
+  "sanguszko445": {
+   "writeup": "https://cyphersolver.com/sanguszko445.html",
+   "hold": "HOLD: contributed transcription, key and reading (Jakub Frąckiewicz, issue #2710); not cleared with him for DECODE (ask pending). Do not send the transcription, key or reading until he agrees (credit as in the profile).",
+   "key": {
+    "file": "targets/sanguszko445/key.tsv",
+    "lang": "pl",
+    "how": "recovered from the ciphertext alone by the contributor (simulated annealing under a Polish 4-gram model on the digit stream; six values changed by hand, four single pairs and 59 = f set from context); replayed by the review of #2710: 770 pairs, 520 letters, 250 nulls",
+    "decode": null
+   },
+   "cite": "Jakub Frąckiewicz with OpenAI Codex (GPT-6), issue #2710 of dbourdeau/cyphersolver (18 Dec 2026).",
+   "fields": {
+    "cipher_types": "homophonic substitution, two-digit pairs run on across line ends, 31 letter pairs for 23 letters and 16 null pairs",
+    "symbol_sets": "Numerical",
+    "plaintext_lang": "Polish",
+    "date": "undated; after 1749 (the first minister 'Graffa de Finkenstein', Finck von Finckenstein, cabinet minister from 1749); before 1791 if the receiver is Barbara Sanguszkowa",
+    "pages": "3 images: P1 (headed 'x Barbara', with a mark like '1'), P2 (4 cipher lines; the rest is show-through from P1), P3 (a spread, two columns)"
+   },
+   "records": {
+    "R7531": {
+     "decode_status": "N/A (DECODE record, fetched 18 Dec 2026)",
+     "proposed": "Partially decrypted",
+     "note": "Polish letter: the king takes the waters at Sansusy (Sanssouci) and cannot be seen at Potsdam; the writer secured an audience with the first minister Graffa de Finkenstein and gave him a copy of his letter to the king, keeping the letter itself to hand over in person. 90 of 100 cipher words; five non-words and five words on repaired digits open. Correction: P2 has 4 cipher lines, the rest is show-through.",
+     "reading": "decode_updates/decryptions/R7531.txt",
+     "transcription": [
+      "targets/sanguszko445/transcription.tsv"
+     ],
+     "consent": "HOLD: contributed transcription, key and reading, not cleared with Jakub Frąckiewicz for DECODE (ask pending).",
+     "sent": false
+    }
+   }
+  },
+  "velada1640": {
+   "writeup": "https://cyphersolver.com/velada1640.html",
+   "key": {
+    "file": "targets/velada1640/key_siruela1644.tsv",
+    "lang": "es",
+    "how": "Mikel García Larragan's reconstruction of the 1644 Siruela cipher (blog, 22 Feb 2026), matched by Joshua Wicoff; five labels without value"
+   },
+   "cite": "Joshua Wicoff, issue #2698 (18 Dec 2026): transcription, key match and partial reading; Mikel García Larragan, El blog de García Larragan y Cía, post CCCXXXII (22 Feb 2026), for the table.",
+   "records": {},
+   "note": "HOLD, 18 Dec 2026: the transcription and reading are Joshua Wicoff's (issue #2698); send only once he agrees to DECODE use. Not on DECODE (catalogue vetting 2 Nov 2026: 'Velada' gives only other series). The Morgan letters to Velada (catalogue 2118) are probable siblings, not online.",
+   "new_records": [
+    {
+     "shelfmark": "Koninklijk Huisarchief, The Hague, Collectie Handschriften 2e serie, G016-A0572 (7 scans; cipher on scan 1)",
+     "what": "Philip IV, Madrid, 17 Dec 1640, to Antonio Sancho Dávila, Marquis of Velada, ambassador extraordinary in England, countersigned Andrés de Rozas. Spanish, mostly clear, with two short cipher runs (43 units: figures, letter-like signs, syllable marks). Read in part (11 of 18 cipher words) with Mikel García Larragan's reconstruction of the 1644 Siruela cipher: both runs end de la Valeta (the Duke of La Valette). Catalogue 372 of dbourdeau/cyphersolver. Suggested as a new record, proposed status Partially decrypted, with the transcription attached.",
+     "transcription": [
+      "targets/velada1640/transcription.txt"
+     ],
+     "reading": "targets/velada1640/reading.md",
+     "sent": false
+    }
+   ]
+  },
+  "salviati1547": {
+   "writeup": "https://cyphersolver.com/salviati1547.html",
+   "key": {
+    "file": "targets/salviati1547/key_meister55.tsv",
+    "lang": "it",
+    "how": "Meister 1906, Die Geheimschrift im Dienste der paepstlichen Kurie, pp. 208-209, no. 55 (Cifra di mons. Francesco Olivo con il cardinale Salviati), applied unchanged"
+   },
+   "cite": "Yassin En Naimi, issue #2706 (18 Dec 2026): transcription, key match and reading; Meister 1906 no. 55 for the key.",
+   "records": {},
+   "note": "HOLD, 18 Dec 2026: the transcription and reading are Yassin En Naimi's (issue #2706); send only once he agrees to DECODE use. No DECODE record found (catalogue vetting 13 Nov 2026: Salviati search gives two unrelated records).",
+   "new_records": [
+    {
+     "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 385, c. 49r-v (PAD 385/0106_C_049_R, 0107_C_049_V)",
+     "what": "Copy of a letter of Cardinal Giovanni Salviati, Ferrara, 14 Oct 1547, to his secretary Francesco Olivo in Rome, kept in Cosimo I's papers. Italian, mostly clear, with three lines of figure cipher (141 figures). Key: Meister 1906 no. 55, the cipher of Olivo with Salviati; deciphered in full (19 of 19 cipher words). Catalogue 2564 of dbourdeau/cyphersolver. Suggested as a new record, proposed status Decrypted, with the transcription and reading attached.",
+     "transcription": [
+      "targets/salviati1547/transcription.txt"
+     ],
+     "reading": "targets/salviati1547/reading.md",
+     "sent": false
+    }
+   ]
+  },
   "pavia1548": {
    "writeup": "https://cyphersolver.com/pavia1548.html",
    "hold": "HOLD: contributed table and readings (Craig Vander Galien, PR #2087); not cleared with him for DECODE. Do not send them until he agrees.",
@@ -8582,10 +8657,12 @@
    "cite": null,
    "fields": {
     "title": "L'Estat du Roy de Navarre & de son party en France",
+    "sender": "Philippe Duplessis-Mornay",
+    "receiver": "Sir Francis Walsingham",
     "cleartext_language": "French (DECODE has 'English?')",
     "plaintext_language": "French",
     "country": "France (place of writing; the volume is held in London)",
-    "dating": "after 1580 (internal references to 1576, 1577 and Brouage 'l'an 1580')",
+    "dating": "May 1583 (Mémoires et correspondance de Duplessis-Mornay II, Paris 1824, no. XLIX: 'envoyé audict sieur de Valsingham, en mai 1583')",
     "cipher_type": "homophonic substitution with a small nomenclator (DECODE has 'Unknown')",
     "symbol_set": "graphic signs, about 50 distinct, plus nomenclator numbers written between dots"
    },
@@ -8601,7 +8678,7 @@
       "targets/harley1582r8505/final/f4.txt",
       "targets/harley1582r8505/signs.md"
      ],
-     "note": "Identified and deciphered 22 Sept 2026. The document is the French political memoir 'L'Estat du Roy de Navarre & de son party en France' (heading on f. 263r), written after 1580; the language is French, not 'English?'. The cipher is a homophonic alphabet of about fifty graphic signs, broken here from the ciphertext alone: the key is attached. Its unusual feature is that the letter m is written as a group of two, three or four dots, which earlier readings took for punctuation. 95.1% of the deciphered text reads as French; ten nomenclator numbers (6, 21, 26, 36, 51, 57, 72, 81, 99, 721) have no values, though 72 is a country (almost certainly France) and 81 a person (probably the King). Note also that R8501 (Harley 1582 ff. 71-72) carries its own contemporary decipherment on f. 72r.",
+     "note": "Identified and deciphered 22 Sept 2026. The document is the French political memoir 'L'Estat du Roy de Navarre & de son party en France' (heading on f. 263r), by Philippe Duplessis-Mornay, sent to Sir Francis Walsingham in May 1583; the language is French, not 'English?'. Both pieces on these leaves are printed in Mémoires et correspondance de Duplessis-Mornay, vol. II (Paris 1824): ff. 263r-264r are no. XLIX, 'Estat du roy de Navarre et de son parti en France, envoyé audict sieur de Valsingham, en mai 1583' (pp. 241-257), and f. 264v is part of no. XLVIII, the 'Discours envoyé à M. de Valsingham ... pour induire la royne Elizabeth à embrasser l'union du roy de Navarre et des princes protestans d'Allemaigne' (pp. 235-241); identified by syberfisherman (GitHub), cyphersolver issue #2701, 18 Dec 2026, after the key was recovered. The cipher is a homophonic alphabet of about fifty graphic signs, broken here from the ciphertext alone: the key is attached. Its unusual feature is that the letter m is written as a group of two, three or four dots, which earlier readings took for punctuation. 95.1% of the deciphered text reads as French; the print fixes the nomenclator: 81 = the king (Henri III), 21 = Monseigneur (Anjou), 51 = the king of Navarre, 72 = France, 99 = the Low Countries, 36 = the king of Spain, 57 = England; 721 is the letter e + 21 and 26 a misreading of 36; 6 ('[6] doit remedier', a clause the print omits) is probably the Queen. R8010 is a duplicate record of the same leaves. Note also that R8501 (Harley 1582 ff. 71-72) carries its own contemporary decipherment on f. 72r.",
      "sent": false
     }
    }
@@ -14324,7 +14401,7 @@
     "R10181": {
      "decode_status": "Non-decrypted",
      "proposed": "Non-decrypted",
-     "note": "Miguel Fernández Durán to the marqués de San Felipe, 30 Nov 1718. Brice Dudout (email of 27 Oct 2026): the nine keys DECODE photographed in the same fonds (R10189-R10197) are all for other correspondents; the letter looks like an alphabetical word code of about 880 entries ('de' 163, 'del' 164, 'que' 652). Not read.",
+     "note": "Miguel Fernández Durán to the marqués de San Felipe, 1 Nov 1718. Brice Dudout (email of 27 Oct 2026): the nine keys DECODE photographed in the same fonds (R10189-R10197) are all for other correspondents; the letter looks like an alphabetical word code of about 880 entries ('de' 163, 'del' 164, 'que' 652). Not read.",
      "reading": null,
      "reading_not_needed": true,
      "sent": false
@@ -14506,17 +14583,16 @@
   },
   "duran1718": {
    "writeup": null,
-   "hold": "HOLD, 18 Dec 2026 (issue #2663): Vincent Johansson reads the date as '1o. de Nov.e 1718' (1 Nov 1718) on pages 1 and 3, against the 30 Nov given here; do not send until the date is rechecked on the DECODE images.",
    "key": {
     "file": "targets/duran1718/key_ciphertext_only.tsv",
     "lang": "es",
-    "how": "122-entry syllable and word code recovered from the ciphertext alone by Vincent Johansson (GitHub OrjanLax345, with an AI assistant), issue #2537, 16 Dec 2026; applied here to the 520-group transcription it decodes 457 groups (87.9%). Not tested held-out; 34 of the 120 entries in use are singletons. HELD: do not send until the contributor has agreed to the DECODE credit and the key has had a held-out test."
+    "how": "122-entry syllable and word code recovered from the ciphertext alone by Vincent Johansson (GitHub OrjanLax345, with an AI assistant), issue #2537, 16 Dec 2026; applied here to the 520-group transcription it decodes 457 groups (87.9%). The contributor's zero-seed held-out test (key from two pages, the third decoded, no seed; issue #2704, 18 Dec 2026) did not converge (z +0.48, +0.25, +1.00), so the key has no held-out support; 34 of the 120 entries in use are singletons. Sent as an unconfirmed key: the record stays Non-decrypted. The contributor agreed to the DECODE submission with his name on the key, subject to the date, settled 18 Dec 2026 (issue #2704)."
    },
    "cite": "Vincent Johansson (OrjanLax345, with Antigravity / Gemini), key and decode of R10181 from the ciphertext alone, https://github.com/OrjanLax345/computational-philology-cryptanalysis (results_france_spain.json), issue #2537, 16 Dec 2026; checked here 17 Dec 2026 (targets/duran1718/NOTES.md).",
    "fields": {
     "sender": "Miguel Fernández Durán, Secretario del Despacho de Guerra",
     "receiver": "Vicente Bacallar y Sanna, marqués de San Felipe, Spanish envoy at Genoa",
-    "date": "30 Nov 1718",
+    "date": "1 Nov 1718",
     "origin": "El Pardo",
     "cleartext_language": "Spanish",
     "symbol_sets": "Numerical (not graphic signs or alphabet)",
@@ -14526,7 +14602,7 @@
     "R10181": {
      "decode_status": "Non-decrypted",
      "proposed": "Non-decrypted",
-     "note": "Despatch of Miguel Fernández Durán (war secretariat) to the marqués de San Felipe at Genoa, El Pardo 30 Nov 1718 (cover 'en Zifra', clear closing and signature). Three pages of numerical code groups, 520 groups (176 distinct, values 10-877): image P4, 17 lines beginning 80 40 112 379 652, is the first page (a cross at its head), then P2 and P3 (found and transcribed by cmerchant98, issue #1501, 8 Dec 2026); transcription of all three pages attached, checked on the images (P4 line by line; P2-P3 against NoAutopilot's two-pass transcription, 14 doubtful groups marked). The record's four images are cover (P1), first page (P4), and the opening P2-P3 with the clear closing and signature. The nine keys of the same legation archive on DECODE (R10189-R10197, 1711-1718) were all tested and none fits; a one-part (alphabetical) ciphertext-only attack failed. Attempted 28 Oct 2026, cyphersolver targets/duran1718. 17 Dec 2026 (issue #2537): a 122-entry key recovered from the ciphertext alone by Vincent Johansson decodes 457 of 520 groups (87.9%) of this transcription into coherent Spanish about the arms and munitions shortage in Sicily after the surrender of Messina (Marqués de Lede, the English squadron in the Mediterranean, muskets and powder to be bought and sent); not tested held-out, so the status stays Non-decrypted and the record is not proposed as Decrypted. The date is 30 Nov 1718 (cover and closing line), not 1 Nov. Credit: Vincent Johansson. HELD until he has agreed.",
+     "note": "Despatch of Miguel Fernández Durán (war secretariat) to the marqués de San Felipe at Genoa, El Pardo 1 Nov 1718 (cover 'en Zifra', clear closing and signature). Three pages of numerical code groups, 520 groups (176 distinct, values 10-877): image P4, 17 lines beginning 80 40 112 379 652, is the first page (a cross at its head), then P2 and P3 (found and transcribed by cmerchant98, issue #1501, 8 Dec 2026); transcription of all three pages attached, checked on the images (P4 line by line; P2-P3 against NoAutopilot's two-pass transcription, 14 doubtful groups marked). The record's four images are cover (P1), first page (P4), and the opening P2-P3 with the clear closing and signature. The nine keys of the same legation archive on DECODE (R10189-R10197, 1711-1718) were all tested and none fits; a one-part (alphabetical) ciphertext-only attack failed. Attempted 28 Oct 2026, cyphersolver targets/duran1718. 17 Dec 2026 (issue #2537): a 122-entry key recovered from the ciphertext alone by Vincent Johansson decodes 457 of 520 groups (87.9%) of this transcription into coherent Spanish about the arms and munitions shortage in Sicily after the surrender of Messina (Marqués de Lede, the English squadron in the Mediterranean, muskets and powder to be bought and sent); a zero-seed held-out test by the contributor (key from two pages, the third decoded; issue #2704, 18 Dec 2026) did not converge, so the key is unconfirmed, the status stays Non-decrypted and the record is not proposed as Decrypted. The date is 1 Nov 1718 ('El Pardo 1o de Nov.e 1718' on the cover and in the closing line; checked on the DECODE images P1 and P3, 18 Dec 2026). Credit: Vincent Johansson, who agreed to the submission with his name on the key.",
      "reading": null,
      "reading_not_needed": true,
      "transcription": [
@@ -15218,6 +15294,39 @@
      "reading_not_needed": true,
      "transcription": [
       "targets/sforza1597/r5391_parallel_text.md"
+     ]
+    },
+    "R5466": {
+     "decode_status": "N/A",
+     "proposed": "Partially decrypted",
+     "note": "18 Dec 2026 (issue #2688, Jakub Frąckiewicz with OpenAI Codex): decoded in part under a working key recovered from the ciphertext (30 labels, a null among them), 82 of 110 words; not counted as read (lines 7-8 do not build; no outside key evidence). Italian: 'messere petro cara respondendo ad uno scrito in zifera quando partite me disse che haueua grato potere hauere separato parlamento ...'. Pietro Cara proposed, not checked. HOLD: contributed transcription (Jakub Frąckiewicz, issue #2688); not cleared with him for DECODE (asked 18 Dec 2026). Do not send the transcription until he agrees (credit as in the profile).",
+     "reading": null,
+     "sent": false,
+     "reading_not_needed": true,
+     "transcription": [
+      "targets/sforza1597/outside_KubaFracek_2026-12-18/r5466/coded_rows.txt"
+     ]
+    },
+    "R5420": {
+     "decode_status": "N/A",
+     "proposed": "(no change)",
+     "note": "18 Dec 2026 (issue #2688): first-pass sign transcription by Jakub Frąckiewicz (736 slots, 32 classes); his submitted reading is withdrawn as hypothetical (contextual sign splits not visible on the scan). Proposed writers Pietro da Gallarate and Giovanni Angelo Talenti at Naples, winter 1479-80, not checked. HOLD: contributed transcription (Jakub Frąckiewicz, issue #2688); not cleared with him for DECODE (asked 18 Dec 2026). Do not send the transcription until he agrees (credit as in the profile).",
+     "reading": null,
+     "sent": false,
+     "reading_not_needed": true,
+     "transcription": [
+      "targets/sforza1597/outside_KubaFracek_2026-12-18/r5420/first_pass.txt"
+     ]
+    },
+    "R5441": {
+     "decode_status": "N/A",
+     "proposed": "(no change)",
+     "note": "18 Dec 2026 (issue #2688): preliminary sign transcription only (Jakub Frąckiewicz), incomplete in the clear passages; no decipherment. HOLD: contributed transcription (Jakub Frąckiewicz, issue #2688); not cleared with him for DECODE (asked 18 Dec 2026). Do not send the transcription until he agrees (credit as in the profile).",
+     "reading": null,
+     "sent": false,
+     "reading_not_needed": true,
+     "transcription": [
+      "targets/sforza1597/outside_KubaFracek_2026-12-18/r5441/transcription.txt"
      ]
     }
    },
@@ -16080,7 +16189,41 @@
    }
   },
   "sforza1598": {
-   "skip": "Family A (R5347, R5488, R5528, R5579, R5581), the only records queued here, moved to the nicolobologna1472 entry on 17 Dec 2026 (read there with R5347). The other families of cart. 1598 are unread and their DECODE metadata were not compared yet."
+   "writeup": null,
+   "key": null,
+   "cite": "Jakub Frąckiewicz, issue #2689 of dbourdeau/cyphersolver (18 Dec 2026); files in targets/sforza1598/outside_KubaFracek_2026-12-18/family_H/.",
+   "fields": {},
+   "records": {
+    "R5551": {
+     "decode_status": "N/A",
+     "proposed": "(no change)",
+     "note": "18 Dec 2026 (issue #2689, Jakub Frąckiewicz): decoded, not read, under a working key shared with R5561 (46 labels): short Italian runs ('in bona hora', 'sono cosi pochi che non lo posono fare'), no sentences; 'posono' depends on contextual sign splits. HOLD: contributed transcription (Jakub Frąckiewicz, issue #2689); not cleared with him for DECODE (asked 18 Dec 2026). Do not send the transcription until he agrees (credit as in the profile).",
+     "reading": null,
+     "sent": false,
+     "reading_not_needed": true,
+     "transcription": [
+      "targets/sforza1598/outside_KubaFracek_2026-12-18/family_H/R5551_rows.txt"
+     ]
+    },
+    "R5561": {
+     "decode_status": "N/A",
+     "proposed": "(no change)",
+     "note": "18 Dec 2026 (issue #2689): decoded, not read, with the key shared with R5551: short runs ('a uenetia', 'non prouede presto'). Line 1 is in clear: 'Ill.mo et ex.mo S.or nostro, havemo scritto a V. Ex. che in [Calci?] sono CCCC fanti ...' (the contributor's reading). HOLD: contributed transcription (Jakub Frąckiewicz, issue #2689); not cleared with him for DECODE (asked 18 Dec 2026). Do not send the transcription until he agrees (credit as in the profile).",
+     "reading": null,
+     "sent": false,
+     "reading_not_needed": true,
+     "transcription": [
+      "targets/sforza1598/outside_KubaFracek_2026-12-18/family_H/R5561_rows.txt"
+     ]
+    }
+   },
+   "note": "Family A (R5347, R5488, R5528, R5579, R5581) moved to the nicolobologna1472 entry on 17 Dec 2026. Family H (catalogue 2635) added 18 Dec 2026 as transcriptions with notes, held until the contributor agrees. The other families of cart. 1598 are unread and their DECODE metadata were not compared yet."
+  },
+  "czestochowa1944": {
+   "skip": "Not a DECODE record: AP Częstochowa 8/399/0/-/41, fols. 3, 6 and 8 (catalogue 4889, 4890, 4891), public state-archive scans; the catalogue entries carry no DECODE id (vetted 8 Dec 2026). Attempted, not solved (Jakub Frąckiewicz, issue #2716, 18 Dec 2026); his transcriptions are in targets/czestochowa1944, held for DECODE until he agrees should a record be made."
+  },
+  "figaro1882alice": {
+   "skip": "Not a DECODE record: two Le Figaro personal notices of 2 and 7 April 1882 (catalogue 5730, 5733, Didier Müller's crops); no DECODE record matches them. Read from Daniel Navarro Leiva's existing decipherment (key phrase ALICE EST BIEN MON GENTIL), checked in targets/figaro1882alice; nothing to correct or add."
   },
   "cat2644": {
    "writeup": "https://cyphersolver.com/solve/2644.html",
@@ -18513,6 +18656,12 @@
   },
   "gonzaga1439": {
    "skip": "No DECODE record: DECODE holds no Mediceo avanti il Principato record (catalogue 2946 vetting, 15 Nov 2026, all 10,106 records filtered); neither c. 215 nor its sibling cc. 346ff is on DECODE, so there is nothing to correct or attach."
+  },
+  "karlsruhe399": {
+   "skip": "Not a DECODE record: Karlsruhe, Badische Landesbibliothek, Karlsruhe 399 f. 229r (catalogue 3814, no decode_ids); the DECODE public search (Karlsruhe, Badische, Landesbibliothek, Bischoff, Miserere, Psalm) and the project's dump of 10,106 records found no record on 18 Dec 2026 (PRIOR_ART.md), so there is nothing to correct. If it is proposed as a new record: the text is Bischoff's print (MIOeG 62, 1954, p. 6, 16c), the key and reading are William L. L. Williams V's (PR #2714). Hold: he has not been asked about DECODE use of his reading."
+  },
+  "mazzini1863zugni": {
+   "skip": "Not a DECODE record: seven letters printed in Mazzini, Scritti editi ed inediti, Edizione Nazionale vols. LXXIV and LXXVI (catalogue 11051-11057, no decode_ids; PRIOR_ART.md found no DECODE record), as for the other Mazzini pages; nothing on DECODE to correct. Hold: Feng-Yi (Hamilton) Wang has not been asked about DECODE use of his transcription and reading."
   }
  },
  "rauchhaupt1580": {

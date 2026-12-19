@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A cipher line in Karlsruhe 399, f. 229r: the Miserere in a letter swap (15th century)</title>
+<meta name="description" content="A fifteenth-century line on f. 229r of Karlsruhe 399, printed by Bernhard Bischoff in 1954 as unread, is the opening of Psalm 50 in the Vulgate, &ldquo;Miserere mei, Deus, secundum magnam misericordiam tuam&rdquo;, written in a swap of eight pairs of letters. The key was recovered from the seven words alone; five read as they stand and two carry the writer&rsquo;s slips.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+<div class="cipherstrip" translate="no"><span>Nefigigi nie tiof fiqomthm nhrmhn nifigiqugtehm dohn</span><span>miserere mei deus secund[u][m] magnam m[i]ser[i]cordia[m] tuam</span><span>a/h &middot; c/q &middot; d/t &middot; e/i &middot; f/s &middot; g/r &middot; m/n &middot; o/u</span></div>
+<p class="kicker">Karlsruhe 399, f. 229r &middot; reciprocal letter swap &middot; 15th century &middot; key recovered from the ciphertext alone</p>
+<h1>A cipher line in Karlsruhe 399: the Miserere in a letter swap</h1>
+<p class="sub">Seven words added to a manuscript in the fifteenth century, printed by Bernhard Bischoff in 1954 as unread, turn out to be the opening of Psalm 50, written with eight pairs of letters exchanged.</p>
+<p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from the ciphertext alone &middot; 5 of 7 cipher words as the key gives them, 2 with the writer&rsquo;s slips</span></p>
+<dl>
+  <dt>The line</dt><dd>A fifteenth-century addition on f. 229r of a manuscript, seven words in cipher. The writer is not known. Catalogue number 3814.</dd>
+  <dt>Where</dt><dd>Karlsruhe, Badische Landesbibliothek, Karlsruhe 399, f. 229r. No image of the leaf is online; the text is Bischoff&rsquo;s print, corrected by him from the manuscript. No DECODE record was found.</dd>
+  <dt>The cipher</dt><dd>Eight pairs of letters exchange places (a/h, c/q, d/t, e/i, f/s, g/r, m/n, o/u); the other letters stand for themselves, and the word division is kept.</dd>
+  <dt>How it was deciphered</dt><dd>From the line itself: <i>nie tiof</i> read as <i>mei deus</i>, and the swaps that give those two words also give <i>miserere</i> and the rest. With the writer&rsquo;s three slips supplied, the result is Psalm 50:3 of the Vulgate word for word.</dd>
+  <dt>What it says</dt><dd>&ldquo;Miserere mei, Deus, secundum magnam misericordiam tuam&rdquo;: Have mercy on me, O God, according to thy great mercy.</dd>
+  <dt>Still open</dt><dd>The leaf itself: without an image, it cannot be checked whether the three slips are the writer&rsquo;s or Bischoff&rsquo;s print&rsquo;s.</dd>
+  <dt>Credit</dt><dd>William L. L. Williams V directed the work, with Google Gemini (which found the key and the reading) and Anthropic Claude (checks against Bischoff&rsquo;s print and the control), pull request #2714.</dd>
+</dl>
+</div>
+
+<h2 id="the-line"><span class="num">01</span> The line and its source</h2>
+<p>Bernhard Bischoff printed the line in his survey of medieval non-diplomatic ciphers (<i>MI&Ouml;G</i> 62, 1954, p. 6, &sect;16c), &ldquo;so nach der Hs. berichtigt&rdquo; (corrected from the manuscript), and called it <i>ungelesen</i>, unread:</p>
+<blockquote><p translate="no">Ne(?)figigi nie tiof fiqomthm nhrmhn nifigiqugtehm dohn</p></blockquote>
+<p>He placed it under &sect;16, &ldquo;Vertauschung der Buchstaben nach anderen Schl&uuml;sseln&rdquo; (exchange of letters by other keys), after 16a and 16b, with the words &ldquo;Ein solches System scheint &hellip; vorzuliegen&rdquo; (such a system seems to be present). He puts a query after <i>Ne</i>, the first two letters. No image of f. 229r is online, so this work starts from his print, and the transcription follows it letter for letter.</p>
+<p>The page has no picture of the cipher for that reason: the only witness is Bischoff&rsquo;s 1954 print, linked under Sources.</p>
+
+<h2 id="reading"><span class="num">02</span> The reading</h2>
+<p>With the eight pairs exchanged, the key gives (<code translate="no">decryption.txt</code>):</p>
+<table>
+<tr><th>Cipher</th><th>Key output</th><th>Read</th></tr>
+<tr><td><code translate="no">Nefigigi</code></td><td><code translate="no">miserere</code></td><td>miserere</td></tr>
+<tr><td><code translate="no">nie</code></td><td><code translate="no">mei</code></td><td>mei</td></tr>
+<tr><td><code translate="no">tiof</code></td><td><code translate="no">deus</code></td><td>Deus</td></tr>
+<tr><td><code translate="no">fiqomthm</code></td><td><code translate="no">secundan</code></td><td>secund[u][m]</td></tr>
+<tr><td><code translate="no">nhrmhn</code></td><td><code translate="no">magnam</code></td><td>magnam</td></tr>
+<tr><td><code translate="no">nifigiqugtehm</code></td><td><code translate="no">meserecordian</code></td><td>m[i]ser[i]cordia[m]</td></tr>
+<tr><td><code translate="no">dohn</code></td><td><code translate="no">tuam</code></td><td>tuam</td></tr>
+</table>
+<blockquote><p>Miserere mei, Deus, secund[u][m] magnam m[i]ser[i]cordia[m] tuam.</p></blockquote>
+<blockquote><p>&ldquo;Have mercy on me, O God, according to thy great mercy.&rdquo; (Psalm 50:3 in the Vulgate; Psalm 51:1)</p></blockquote>
+<p>Letters in brackets are not what the key gives; they are the writer&rsquo;s slips, listed below. Five of the seven words come out exactly as the psalm has them. With 2 holes in 7 words the line is counted as read under the short-text floor (README Conventions); the key replay gives 41 of 46 letters as the key&rsquo;s output, the other 5 marked. Bischoff&rsquo;s query on the second letter is settled by the key: the swap gives i for his e, and <i>miserere</i> needs i.</p>
+<p>The verse opens the Miserere, the fifty-first psalm in the Hebrew numbering. The notes suggest that the writer, putting it into a book in cipher, was practising the system on words he knew by heart.</p>
+
+<h2 id="method"><span class="num">03</span> The key and the checks</h2>
+<ul>
+<li>The key was found from the line itself: under the swaps that turn <i>nie tiof</i> into <i>mei deus</i>, <i>Nefigigi</i> gives <i>miserere</i> with the same e/i, f/s and g/r, and the other words follow. Five pairs are seen both ways in the line (d/t, e/i, g/r, m/n, o/u); a/h, c/q and f/s are seen one way and taken as reciprocal like the rest.</li>
+<li>A swap of this kind is what Bischoff lists as &ldquo;Reziproke Vertauschung&rdquo; (&sect;12); this pairing is not one of those he prints there.</li>
+<li>Control (<code translate="no">control.py</code>): with the key, 25 of the 46 letters fall in Latin words of the repository lexicon; 5,000 random reciprocal keys of eight pairs give a mean of 0.47 and a maximum of 11, none as high.</li>
+<li>The line was checked letter for letter against Bischoff&rsquo;s print, and the key applied by hand gives <code translate="no">decryption.txt</code> (pull request review, 18 December 2026). The plaintext is a known text, so the psalm is its own clear copy.</li>
+</ul>
+
+<h2 id="open"><span class="num">04</span> What remains uncertain</h2>
+<ul>
+<li>The final m of <i>secundum</i> and of <i>misericordiam</i>: the writer wrote m unswapped, where the swap needs n; in <i>magnam</i> and <i>tuam</i> he wrote n correctly.</li>
+<li>The second and sixth letters of <i>misericordiam</i>: written i, unswapped, which the swap reads as e; the third i is swapped correctly.</li>
+<li>The seventh letter of <i>secundum</i>: written h, which the swap reads as a (&ldquo;secundam&rdquo;), perhaps drawn by the -am endings that follow.</li>
+<li>Whether these slips are the writer&rsquo;s or crept into the print cannot be settled without the leaf (blocker: needs physical access or a scan).</li>
+</ul>
+
+<h2 id="sources"><span class="num">05</span> Sources and credit</h2>
+<ul>
+<li>Bernhard Bischoff, &ldquo;&Uuml;bersicht &uuml;ber die nichtdiplomatischen Geheimschriften des Mittelalters&rdquo;, <i>Mitteilungen des Instituts f&uuml;r &Ouml;sterreichische Geschichtsforschung</i> 62 (1954), p. 6, &sect;16c: <a href="https://www.mgh-bibliothek.de/dokumente/b/b023446.pdf">MGH-Bibliothek PDF</a> (PDF p. 4).</li>
+<li>Karlsruhe, Badische Landesbibliothek, Karlsruhe 399, f. 229r: not seen; no public scan found.</li>
+<li>Earlier readings: none found in Bischoff, DECODE (public search and the project&rsquo;s metadata dump), Tomokiyo&rsquo;s pages, Lasry&rsquo;s list on Tomokiyo&rsquo;s GL.htm, or a web search for the cipher words (<code translate="no">PRIOR_ART.md</code>, 18 December 2026).</li>
+<li>William L. L. Williams V, <a href="https://github.com/dbourdeau/cyphersolver/pull/2714">pull request #2714</a>, 18 December 2026: the key, the reading and the control, made with Google Gemini and Anthropic Claude under his direction.</li>
+</ul>
+<p class="muted">Transcription, key, replay, control and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/karlsruhe399">targets/karlsruhe399/</a> in the repository.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

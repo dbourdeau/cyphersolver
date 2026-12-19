@@ -1135,16 +1135,16 @@
   {
    "id": 121,
    "counted": true,
-   "year": 1585,
-   "date": "after 1580",
-   "title": "\"L'Estat du Roy de Navarre et de son party en France\" (unknown author)",
-   "correspondents": "Unknown author → unknown recipient",
-   "place": "France (the volume is in London)",
+   "year": 1583,
+   "date": "May 1583",
+   "title": "\"L'Estat du Roy de Navarre et de son party en France\" (Philippe Duplessis-Mornay, May 1583)",
+   "correspondents": "Philippe Duplessis-Mornay → Sir Francis Walsingham",
+   "place": "France → England (the volume is in London)",
    "language": "French",
    "region": "France",
-   "period": "after 1580",
+   "period": "1583",
    "shelfmark": "BL, Harley MS 1582 ff. 263-264",
-   "folio_note": "",
+   "folio_note": "ff. 263r-264r = Mémoires et correspondance de Duplessis-Mornay II (Paris 1824) no. XLIX, pp. 241-257; f. 264v = part of no. XLVIII, the \"Discours\" to Walsingham, pp. 235-241 (issue #2701).",
    "cls": "C",
    "status": "DECODE R8505 (Harley MS 1582 ff. 263-264): the French memoir \"L'Estat du Roy de Navarre & de son party en France\", transcribed in full 22 Sept 2026 (~3,630 signs; targets/harley1582r8505/). The homophonic alphabet was rebuilt by annealing against a 1530-1600 French model. Removed from the catalogue when first claimed read; restored 23 Oct 2026: Reading audit 22-23 Oct 2026 (George Lasry's test: a reading must build sentences): three passes on the reading reach 0.53 clean sentences; f. 263r alone builds, so nothing counts as read. R8501, the other record first grouped here, is a Stafford 1586 letter (harley1582r8500).",
    "why": "A French survey of Henri de Navarre's party, with its sensitive passages enciphered inline; the cipher is unbroken.",
@@ -1152,12 +1152,16 @@
    "solvability": 3,
    "difficulty": 4,
    "score_note": "Reviewed by hand after the September 2026 attempt: document identified, transcribed, not read.",
-   "verify": "Look for another copy of the memoir in clear (BnF Dupuy and fonds français League collections) to fix the nomenclator and the weak stretches.",
+   "verify": "Re-read the unbuilt cipher clauses of ff. 264r-264v sign by sign on DECODE R8010 against Mémoires et correspondance de Duplessis-Mornay II (1824), nos. XLIX and XLVIII (archive.org mmoiresetcorre02morn); check on the image whether 3.44 has 69 (print 'soixante et neuf') and where XLVIII begins.",
    "ark": "",
    "links": [
     {
      "label": "DECODE R8505",
      "href": "https://de-crypt.org/decrypt-web/RecordsView/8505"
+    },
+    {
+     "label": "Mémoires et correspondance de Duplessis-Mornay II (Paris 1824), nos. XLVIII-XLIX",
+     "href": "https://archive.org/details/mmoiresetcorre02morn"
     }
    ],
    "seen": "image",
@@ -1167,10 +1171,10 @@
    ],
    "scored": "hand",
    "outcome": "attempted, open",
-   "known": "Homophonic sign alphabet recovered from the ciphertext alone; all clear text transcribed (harley1582r8505.html).",
-   "open": "Ten nomenclator numbers (6, 21, 26, 36, 51, 57, 72, 81, 99, 721) and about 5% of the text illegible; most sentences keep holes. Blocker: no key material.",
+   "known": "Homophonic sign alphabet recovered from the ciphertext alone; all clear text transcribed (harley1582r8505.html). The memoir is printed: Mémoires et correspondance de Duplessis-Mornay II (Paris 1824), nos. XLIX (ff. 263r-264r, 'envoyé audict sieur de Valsingham, en mai 1583') and XLVIII (f. 264v); found by syberfisherman, issue #2701, 18 Dec 2026, after the key and the reading. The print fixes codes 81, 21, 51, 72, 99, 36, 57; 721 = e + 21; 26 a misreading of 36.",
+   "open": "Code 6 ('[6] doit remedier', a clause the print omits; probably the Queen); the cipher clauses of ff. 264r-264v that do not build, now to be re-read against the 1824 print; doubtful names in the clear. Blocker: workable.",
    "writeup": "harley1582r8505.html",
-   "as_of": "2026-10-23",
+   "as_of": "2026-12-18",
    "access": "online",
    "access_note": "online (backfilled 28 Oct 2026 from the entry: seen: image)",
    "vetting": {
@@ -4025,7 +4029,7 @@
    "score_note": "Scored from the Cryptoole/source page on 14 Oct 2026 (research/cryptoole/)",
    "id": 355,
    "year": 1718,
-   "date": "30 Nov 1718",
+   "date": "1 Nov 1718",
    "title": "Miguel Fernández Durán to the marqués de San Felipe, envoy at Genoa, despatch in cipher",
    "correspondents": "Miguel Fernández Durán (Secretario del Despacho de Guerra) → Vicente Bacallar y Sanna, marqués de San Felipe (Spanish envoy at Genoa)",
    "place": "El Pardo → Genoa",
@@ -4060,8 +4064,8 @@
     }
    ],
    "cryptoole": "XX1718-2",
-   "known": "A 122-entry key recovered from the ciphertext alone (Vincent Johansson, issue #2537, 16 Dec 2026) decodes 457 of 520 groups (87.9%) of our three-page transcription into coherent Spanish about the arms and munitions shortage in Sicily after the surrender of Messina (targets/duran1718/key_ciphertext_only.tsv, decryption.txt, reading.md); not tested held-out, 34 of the 120 entries in use are singletons, historical context was known; status in progress. Transcribed (520 groups, targets/duran1718/ciphertext.tsv); the nine legation keys R10189-R10197 tested and ruled out (28 Oct 2026); the one-part ciphertext-only annealer of 28 Oct failed its control.",
-   "open": "R10181 (30 Nov 1718): 63 groups (56 types) without a value; a held-out test of the 122-entry key and the contributor's account of how it was found; the key against a contemporary source (the 1718 war-office code; not on DECODE or in print). DECODE R10181 is to be updated (decode_updates/queue.json, held).",
+   "known": "A 122-entry key recovered from the ciphertext alone (Vincent Johansson, issue #2537, 16 Dec 2026) decodes 457 of 520 groups (87.9%) of our three-page transcription into coherent Spanish about the arms and munitions shortage in Sicily after the surrender of Messina (targets/duran1718/key_ciphertext_only.tsv, decryption.txt, reading.md); the contributor's zero-seed held-out test (two pages to the third, issue #2704, 18 Dec 2026) did not converge, so the key is not confirmed; 34 of the 120 entries in use are singletons, historical context was known; status in progress. Transcribed (520 groups, targets/duran1718/ciphertext.tsv); the nine legation keys R10189-R10197 tested and ruled out (28 Oct 2026); the one-part ciphertext-only annealer of 28 Oct failed its control.",
+   "open": "R10181 (1 Nov 1718): 63 groups (56 types) without a value; a held-out test that confirms the 122-entry key (the contributor's zero-seed two-page test of 18 Dec 2026, issue #2704, did not converge) and how his seed skeleton was built; the key against a contemporary source (the 1718 war-office code; not on DECODE or in print). DECODE R10181 is to be updated (decode_updates/queue.json; the date hold lifted 18 Dec 2026).",
    "as_of": "2026-12-17",
    "outcome": "attempted, open",
    "access": "online",
@@ -4983,65 +4987,6 @@
     "verdict": "open"
    },
    "repository": "print"
-  },
-  {
-   "id": 372,
-   "counted": true,
-   "year": 1640,
-   "date": "17 Dec 1640",
-   "title": "Philip IV → the marquis of Velada, ambassador extraordinary in England: two short cipher runs",
-   "correspondents": "Philip IV of Spain (countersigned Andrés de Rozas) → Antonio Sancho Dávila, marquis of Velada",
-   "place": "Madrid",
-   "language": "Spanish",
-   "region": "Spain",
-   "period": "1611-1650",
-   "shelfmark": "Koninklijk Huisarchief, The Hague, Collectie Handschriften 2e serie, G016-A0572",
-   "folio_note": "7 scans (KHA image ids 96169-96174); two cipher runs of about 20 and 25 groups, both ending '121 so ta na te 6 Q X'",
-   "cls": "C",
-   "status": "Viewed 25 Oct 2026: clear Spanish recalling Velada to Flanders, with two short cipher runs (figures 4-171, signs, syllables), no decipherment, nothing on the dorse, no print found. Too short for a break; needs the 1640 Velada/Malvezzi cifra (Simancas, Estado, Inglaterra). 27 Oct 2026: assessment confirmed, too short to break without the key; the 1640 England papers of Simancas (Estado, Inglaterra) are not on PARES.",
-   "why": "The cipher runs are the secret part of the order recalling Velada from London in the year of the Catalan and Portuguese revolts.",
-   "importance": 2,
-   "solvability": 2,
-   "difficulty": 4,
-   "score_note": "Scored from the scans during the Oct 2026 Nationaal Archief sweep (research/nationaal_archief/)",
-   "verify": "Get the 1640 Velada/Malvezzi cipher from Simancas (Estado, Inglaterra; not on PARES, so a reading-room or reproduction request) or find it on DECODE, and apply it.",
-   "links": [
-    {
-     "label": "KHA G016-A0572",
-     "href": "https://www.koninklijkeverzamelingen.nl/archief/g/g016/g016-vi/g016-a0572/"
-    }
-   ],
-   "seen": "image",
-   "source": "Nationaal Archief sweep",
-   "prior_art": "open (checked 25 Oct 2026: no print found)",
-   "ark": "",
-   "scored": "sweep",
-   "outcome": "attempted, open: blocked, too short without the key; the 1640 Simancas Estado Inglaterra papers are not on PARES (27 Oct 2026)",
-   "known": "Looked at only, no target folder. Viewed 25 Oct 2026 on the KHA scans: a clear Spanish letter recalling Velada to Flanders with two short cipher runs (about 20 and 25 groups of figures, signs and syllables), no decipherment, nothing on the dorse, no print found. 27 Oct 2026: judged too short to break without the key.",
-   "open": "Both cipher runs (about 45 groups): blocked, too short for a ciphertext-only break; they need the 1640 Velada/Malvezzi cipher from Simancas, Estado, Inglaterra, which is not on PARES. DECODE is not recorded as searched for that key.",
-   "as_of": "2026-11-27",
-   "access": "archive",
-   "vetting": {
-    "date": "2026-11-02",
-    "by": "claude vetting batch L10",
-    "seen": {
-     "kind": "scan",
-     "where": "https://www.koninklijkeverzamelingen.nl/archief/g/g016?active-item=g016-a0572&view-scans=g016-a0572 (KB scans viewer, 7 scans), opened in Chrome 2 Nov 2026",
-     "extent": "scan 1/7 viewed: one page, 'El Rey' heading, about 14 lines; two short cipher runs inside clear Spanish, one early in the text and one near the end (before 'Con Alonso de Cardenas ...'); scans 2-7 are dorse/guard sheets and catalogue cards",
-     "cipher": "Figures (about 3-171), signs and syllable marks in two short runs between clear lines; KB inventory note: 'NB De brief is gedeeltelijk in cijferschrift. Medeondertekend door Audres de Roca.' No decipherment, interlinear or marginal gloss on the leaf; the dorse scans show only address/docket."
-    },
-    "prior_art": {
-     "decode": "known.py 'Velada': only catalogue 755/843 (other Velada series, AGS Milan and AHNOB) and this entry; the KHA letter is not on DECODE.",
-     "tomokiyo": "No cryptiana page on Velada's 1640 London cipher found (WebSearch 'marqués de Velada 1640 embajador Inglaterra cifra').",
-     "lasry": "No Lasry paper or GL.htm entry on Velada's cipher found.",
-     "edition": "No print of the 17 Dec 1640 letter found; the Morgan Library holds 35 letters Philip IV to Velada 1636-41 (search hit; WebFetch of the Morgan page returned 403), not checked for cipher.",
-     "literature": "Only biographical literature on Velada (Wikipedia, Pérez Cuenca 2019 on Quevedo); nothing on the embassy cipher."
-    },
-    "key_check": "No 1640 Spain-England cipher is held; catalogue 755/843 are Milan-era and an AHNOB register, a different system and years, not applied. The two runs are too short for a ciphertext-only attack.",
-    "duplicates": "known.py 'Velada': catalogue 755 and 843 are different documents; no duplicate of this KHA letter. The Morgan letters of Nov 1640-Mar 1641 may be siblings but are unseen.",
-    "verdict": "open"
-   },
-   "repository": "kha"
   },
   {
    "id": 373,
@@ -8107,73 +8052,6 @@
    "restored_from": "removed_2026-11-02 #444",
    "open": "R7532 and R7533, 16-20 lines each of slash-separated letter and digit groups, no decipherment. R7523 is a different symbol cipher, read at the time.",
    "needs": "Transcription and a test of the Sanguszko key R7515.",
-   "repository": "ank"
-  },
-  {
-   "id": 445,
-   "counted": true,
-   "year": 1760,
-   "date": "mid-18th c. (Barbara Sanguszkowa 1718-1791)",
-   "title": "Wojciech Jakubowski (?) → Barbara Sanguszkowa, letter with cipher",
-   "correspondents": "Wojciech Jakubowski (?) → Barbara Sanguszkowa",
-   "place": "unknown",
-   "language": "Polish (cleartext)",
-   "region": "Poland-Lithuania",
-   "period": "1701-1800",
-   "shelfmark": "Archiwum Narodowe w Krakowie, ASang teka 406/1",
-   "folio_note": "4 pp.; cleartext Polish",
-   "cls": "B",
-   "status": "DECODE R7531 (status N/A, cipher type unknown, private ciphertext, uploaded by the Archiwum Narodowe w Krakowie 2023; no key or decryption file on the records). Related: targets/potocka1714. Not in repo (known.py on each R-number: no hits).",
-   "why": "Same circle as the Sanguszko/Dunin letters.",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Scored from the DECODE metadata dump (research/catalogue_harvest/decode) during the Oct 2026 Polish archives sweep (research/polish_archives/); not viewed",
-   "verify": "Log in to DECODE and open the images; check sibling keys in the same teka.",
-   "links": [
-    {
-     "label": "DECODE R7531",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/7531"
-    }
-   ],
-   "seen": "catalogue",
-   "source": "Polish archives sweep (DECODE, Archiwum Narodowe w Krakowie)",
-   "prior_art": "open (checked 26 Oct 2026: known.py, web search for Wąsowicz/Lubomirski cipher: nothing)",
-   "decode_ids": [
-    7531
-   ],
-   "ark": "",
-   "scored": "sweep",
-   "access": "online",
-   "access_note": "online (backfilled 28 Oct 2026 from the entry: link DECODE R7531 (https://de-crypt.org/decrypt-web/RecordsView/7531))",
-   "frame_check": {
-    "result": "confirmed",
-    "href": "https://de-crypt.org/decrypt-web/RecordsView/7531 page 1",
-    "frame": "R7531 pp.1-3",
-    "saw": "Letter written partly as long digit strings: p.1 (f.11) about 25 lines of continuous digits with a few clear Polish words interlined, p.2 about 7 lines plus faint show-through, p.3 about 25 lines of continuous digit strings in two columns; no decipherment.",
-    "date": "2026-10-30",
-    "by": "claude frame check d02"
-   },
-   "vetting": {
-    "date": "2026-11-02",
-    "by": "claude vetting batch L02",
-    "seen": {
-     "kind": "scan",
-     "where": "DECODE R7531 pp.1-3 (page 1 viewed 2 Nov 2026)",
-     "extent": "page 1 (headed 'x Barbara') about 20 lines of digit strings with a few clear Polish words embedded (upewniwszy, do prestania, ze chce odtad zachowac)",
-     "cipher": "Number-string cipher with clear words in the stream; no decipherment on page 1; pp.2-3 clear Polish and not examined in detail."
-    },
-    "prior_art": {
-     "decode": "R7531 status 4 (N/A), no decryption.",
-     "tomokiyo": "Tomokiyo's Unsolved Historical Ciphers page (local copy unsolved.htm in the repo) grepped 2 Nov 2026: no Polish items.",
-     "lasry": "No Lasry entry found.",
-     "edition": "Web search found no edition of the Jakubowski(?) letter.",
-     "literature": "Nothing found."
-    },
-    "key_check": "R7515 (a=5/10/15) and R7460/R7461 held, not applied: page 1 is not yet transcribed.",
-    "duplicates": "known.py R7531 (2 Nov): no hits; separate from 444 (Sanguszko letters).",
-    "verdict": "open"
-   },
    "repository": "ank"
   },
   {
@@ -53408,7 +53286,7 @@
    "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/100 (Brev till Kungl. Maj:t, 1680-1683)",
    "folio_note": "484 images (R0003594). Number groups at about images 277 and 304.",
    "cls": "B",
-   "status": "Narrowed 7 Dec 2026: the despatch of 6 Dec 1682 (image 304 right, 23 cipher lines; image 303 right, 27 lines, added 9 Dec 2026 from PR #1561, Andrew Aymeloglu) is read with Dörffler's original key (targets/dorffler1682/, PR #1439, contributor minimumnz; key transcribed by Mike German) and left the catalogue as a target; the closing page of the despatch of 18 June 1683 (image 386 right, 19 lines) was added there on 9 Dec 2026 from PR #1639 (Andrew Aymeloglu), read with the same key (223 and 225 exchanged). Since 10 Dec 2026 the same target also holds the despatches of 1689 from 19/102 (catalogue 1773, merged from targets/dorffler1689/; one key, one target). The volume stays: the cipher on the left pages of images 303 and 304, the earlier pages of the despatch of 18 June 1683, image 277 and every other cipher run of the 484 images are open. Catalogue: plain \"Brev till Kungl. Maj:t\". Images 277 and 304 show dense lines of numbers; no decipherment seen on them.",
+   "status": "Narrowed 7 Dec 2026: the despatch of 6 Dec 1682 (image 304 right, 23 cipher lines; image 303 right, 27 lines, added 9 Dec 2026 from PR #1561, Andrew Aymeloglu) is read with Dörffler's original key (targets/dorffler1682/, PR #1439, contributor minimumnz; key transcribed by Mike German) and left the catalogue as a target; the closing page of the despatch of 18 June 1683 (image 386 right, 19 lines) was added there on 9 Dec 2026 from PR #1639 (Andrew Aymeloglu), read with the same key (223 and 225 exchanged). Narrowed 18 Dec 2026: image 326 right (27 lines, the second of the three cipher pages of the despatch of 5 March 1683) was added there from PR #2705 (Andrew Aymeloglu), deciphered with the same key, 197 of 202 cipher words; images 326 left and 327 left, the other two cipher pages of that despatch, stay open. Since 10 Dec 2026 the same target also holds the despatches of 1689 from 19/102 (catalogue 1773, merged from targets/dorffler1689/; one key, one target). The volume stays: the cipher on the left pages of images 303 and 304, the earlier pages of the despatch of 18 June 1683, images 326 left and 327 left, image 277 and every other cipher run of the 484 images are open. Catalogue: plain \"Brev till Kungl. Maj:t\". Images 277 and 304 show dense lines of numbers; no decipherment seen on them.",
    "why": "Sweden's Polish resident during the Sobieski years; the same hand's 1686-89 volume (next row) carries the same style of cipher.",
    "importance": 3,
    "solvability": 4,
@@ -62266,7 +62144,7 @@
    "shelfmark": "Morgan Library, Philip IV to Velada, 35 letters (ArchiveGrid 953696074)",
    "folio_note": "35 items; many in numerical cipher; a sibling record has \"copies in cipher of letters (2)\" to the Infante Fernando, 17 Dec 1640",
    "cls": "B",
-   "status": "Morgan: \"Many letters are in a numerical cipher. 23 of the letters are not deciphered\". The other 12 deciphered letters should give a crib or key. Catalogue 372 (The Hague, Koninklijk Huisarchief) holds two short runs from a Philip IV to Velada letter of 17 Dec 1640, which needs the same cifra.",
+   "status": "Morgan: \"Many letters are in a numerical cipher. 23 of the letters are not deciphered\". The other 12 deciphered letters should give a crib or key. Catalogue 372 (The Hague, Koninklijk Huisarchief) holds two short runs from a Philip IV to Velada letter of 17 Dec 1640, which needs the same cifra. 18 Dec 2026: the 372 runs read in part with Mikel García Larragan's reconstruction of the 1644 Siruela cipher (targets/velada1640, issue #2698); that table is the first key to try on these letters. Joshua Wicoff has asked the Morgan for a sample (issue #2698).",
    "why": "A run of royal instructions to the ambassador in London through the Scots war and the Short and Long Parliaments, most of it unread by its own catalogue.",
    "importance": 5,
    "solvability": 4,
@@ -72441,7 +72319,10 @@
     "key_in_volume": "cart. 1597 nos. 1-114 and 169-171 (DECODE R5301-R5414, R5469-R5471); all viewed, none matched or tested against these letters yet."
    },
    "repository": "asmi",
-   "scored": "vetted"
+   "scored": "vetted",
+   "known": "R5466 decoded in part (82 of 110 words, 74.5%) under a working key by Jakub Frąckiewicz (issue #2688, 18 Dec 2026), not counted as read: the key has no evidence from outside the text, and lines 7-8 do not build; R5420 and R5441 transcribed, not read (the submitted R5420 reading is withdrawn as hypothetical). Proposals, not checked: R5420 from Pietro da Gallarate and Giovanni Angelo Talenti at Naples, winter 1479-80; R5466 concerns Pietro Cara. Files: targets/sforza1597/outside_KubaFracek_2026-12-18/.",
+   "open": "The other seven records (R5434, R5438, R5441, R5450, R5454, R5455, R5458); R5466 lines 7-8 as continuous text and the values of ttg, nn, nt; a fresh R5420 sign inventory without the contextual splits.",
+   "as_of": "2026-12-18"
   },
   {
    "id": 2401,
@@ -78395,81 +78276,6 @@
    "repository": "asf"
   },
   {
-   "id": 2564,
-   "counted": true,
-   "year": 1547,
-   "date": "14 Oct 1547",
-   "title": "Copy of a letter of Cardinal Giovanni Salviati to Francesco Olivo, Ferrara, 14 October 1547: figure-cipher lines in a clear copy, bare",
-   "correspondents": "Cardinal Giovanni Salviati -> Francesco Olivo (copy in Cosimo I's papers)",
-   "place": "Ferrara",
-   "language": "Italian (figure cipher)",
-   "region": "Italy",
-   "period": "1497-1559",
-   "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 385, c. 49",
-   "folio_note": "PAD image 385/0106_C_049_R (recto; verso 0107_C_049_V clear). Heading 'Copia d'una l[ette]ra dell'Ill.mo et R.mo Salviati de 14 d'ottobre 1547 data in Ferrara a m. Francesco Olivo ...'; two lines of figure cipher near the top, about 70 tokens, then clear text. Inventory (Carteggio universale di Cosimo I, vol. III): 'Copia. Parzialmente in cifra'.",
-   "cls": "B",
-   "status": "Bare at 450 px and on the sweep4 1000 px check (10 Nov 2026). Salviati was the anti-Medici cardinal; Cosimo's chancery kept this copy, so it may be an intercept. Tried by this project with two held keys (below): not Italian.",
-   "why": "An anti-Medici cardinal's secret line to his agent in 1547, held by Cosimo I: a short window on Salviati-Farnese politics after the Fieschi plot.",
-   "importance": 2,
-   "solvability": 2,
-   "difficulty": 3,
-   "score_note": "Scored from the image viewed during the b169 backfill pass, 13 Nov 2026 (found by the Code Breaking project's sweep4 of the printed inventories)",
-   "verify": "Transcribe the cipher lines at 2000 px; test Lasry's Salviati 1525 key (targets/salviati1525) and the Cifrari keys if they become available.",
-   "links": [
-    {
-     "label": "PAD IIIF c. 49r",
-     "href": "https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mdp_carteggio_universale/385/0106_C_049_R.ptif/full/1000,/0/default.jpg"
-    },
-    {
-     "label": "PAD IIIF c. 49v",
-     "href": "https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mdp_carteggio_universale/385/0107_C_049_V.ptif/full/1000,/0/default.jpg"
-    }
-   ],
-   "seen": "image",
-   "source": "ASF Mediceo del Principato, Carteggio universale (PAD images) + Carteggio universale inventory PDFs, b169 backfill, Nov 2026",
-   "prior_art": "open as far as checked (13 Nov 2026): DECODE 'Salviati' 2 unrelated records; Tomokiyo nothing; Lasry's Salviati item is the 1525 letter in BnF fr. 2933; inventory notes no decipherment.",
-   "needs_archive_scan": "no",
-   "access_note": "scans public on ASF PAD (archividigitali), no login, curl works; IIIF /iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mdp_carteggio_universale/<filza>/<seq>_C_<carta>_<R|V>.ptif (2000 px)",
-   "vetting": {
-    "date": "2026-11-13",
-    "by": "claude cloud sweep 13 Nov b169_backfill",
-    "seen": {
-     "kind": "scan",
-     "where": "ASF PAD IIIF mdp_carteggio_universale/385/0106_C_049_R at 450 px (13 Nov 2026) and 1000 px (trackB sweep4, 10 Nov 2026); verso 0107_C_049_V",
-     "extent": "two lines of figure cipher under the copy's heading, about 70 tokens (trackB wave19_forli count); the rest of recto and the verso clear",
-     "cipher": "Runs of Arabic figures with dots and strokes, continuous across the line; nothing written over or beside them; the copyist gives no decipherment and the inventory entry says only 'Parzialmente in cifra'."
-    },
-    "prior_art": {
-     "decode": "de-crypt.org RecordsList?search=Salviati (13 Nov 2026): 2 records, ANC Niccolini 1538 and the 1574 nuncio Salviati (ASV), neither this letter; search 'Mediceo' gives no Mediceo del Principato 385 record. [Checked for 385, c. 49, 14 Oct 1547.]",
-     "tomokiyo": "cryptiana italian.htm (13 Nov 2026): its only 1547 item is Mario Bandini's Sienese cipher (R4803); no Salviati 1547; repo unsolved.htm no 'Salviati'. [Checked for 385, c. 49, 14 Oct 1547.]",
-     "lasry": "Repo docs/lasry/salviati1525 and targets/salviati1525: Lasry's partial decipherment of Cardinal Giovanni Salviati's letter of 16 Oct 1525 (BnF fr. 2933), a different letter 22 years earlier; web search 'Salviati cardinal cipher 1547 decipherment Lasry OR Tomokiyo' found nothing for 1547. [Checked for 385, c. 49, 14 Oct 1547.]",
-     "edition": "Carteggio universale di Cosimo I inventory vol. III (ASF Inventari on-line PDF, text-extracted by trackB sweep4): 'Copia. Parzialmente in cifra', no decipherment noted. No printed edition of the letter found. [Checked for 385, c. 49, 14 Oct 1547.]",
-     "literature": "Searches on Salviati, Francesco Olivo, Ferrara 1547 and the cipher found biographies and unrelated inventories only (queries below). [Checked for 385, c. 49, 14 Oct 1547.]"
-    },
-    "key_check": "Tried by this project with held keys, unchanged: Babbi KEY_v2 (strict 0/111 = 0.00%) and Pagni MdP 444 key (0/141 = 0.00%), both not Italian (trackB b150, 12 Nov 2026). Not tested: Lasry's Salviati 1525 key.",
-    "key_held": "Lasry's Salviati 1525 key (targets/salviati1525, 704/838 elements) is held in the repo; not tested on this 1547 copy.",
-    "duplicates": "Searched catalogue.json, leads.json, SOLVED_CATALOGUE.md and targets for 'Mediceo del Principato 385', 'Salviati', 'Olivo': hits are lead 2158 (Lodron 1549) and catalogue 1118 (Salvi 1592) and salviati1525 (BnF); none is this copy.",
-    "verdict": "open",
-    "searches": [
-     {
-      "query": "cardinale Giovanni Salviati Francesco Olivo Ferrara 1547 lettera cifra Mediceo del Principato 385",
-      "result": "Wikipedia Salviati, Francesco I inventories, Turchi (Unimore); nothing on this copy"
-     },
-     {
-      "query": "Giovanni Salviati cardinale 1547 Ferrara \"Olivo\" lettera copia cifra Cosimo intercettata",
-      "result": "biographies and ASF 'carte di donne' PDF; no decipherment"
-     },
-     {
-      "query": "Salviati cardinal cipher 1547 decipherment Lasry OR Tomokiyo Salviati cipher key",
-      "result": "HistoCrypt papal cipher papers; nothing for a 1547 Salviati letter"
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "asf"
-  },
-  {
    "id": 2566,
    "counted": true,
    "year": 1438,
@@ -79511,7 +79317,10 @@
     "key_in_volume": "cart. 1598 key sheets (93 DECODE key records, list in targets/sforza1598/list1598.json); not yet matched to this family."
    },
    "repository": "asmi",
-   "scored": "vetted"
+   "scored": "vetted",
+   "known": "Decoded, not read: a joint working key by Jakub Frąckiewicz (issue #2689, 18 Dec 2026) gives short Italian runs (R5551 l. 6 'sono cosi pochi che non lo posono fare'; R5561 'a uenetia', 'non prouede presto'); 'posono' and 'promeso' depend on contextual splits; R5561 l. 1 is clear (CCCC fanti). Files: targets/sforza1598/outside_KubaFracek_2026-12-18/family_H/.",
+   "open": "A reading in sentences; a sign inventory without contextual splits (X/Xs, M/Mf, n/nn, p/pv).",
+   "as_of": "2026-12-18"
   },
   {
    "id": 2637,
@@ -79651,7 +79460,13 @@
     "key_in_volume": "cart. 1598 key sheets (93 DECODE key records, list in targets/sforza1598/list1598.json); not yet matched to this family."
    },
    "repository": "asmi",
-   "scored": "vetted"
+   "scored": "vetted",
+   "reserved": {
+    "by": "KubaFracek",
+    "since": "2026-12-18",
+    "until": "2027-01-01",
+    "kind": "claim"
+   }
   },
   {
    "id": 2639,
@@ -84087,7 +83902,13 @@
     "verdict": "open"
    },
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "reserved": {
+    "by": "lskarada",
+    "since": "2026-12-18",
+    "until": "2027-01-01",
+    "kind": "claim"
+   }
   },
   {
    "id": 2864,
@@ -115961,78 +115782,6 @@
    "repository": "lambeth",
    "scored": "vetted",
    "score_note": "The printed sample omits part of the cipher. The original folios are needed for a full reading."
-  },
-  {
-   "period": "15th century",
-   "counted": true,
-   "importance": 2,
-   "difficulty": 3,
-   "id": 3814,
-   "title": "Fifteenth-century cipher sentence on a Karlsruhe manuscript leaf",
-   "date": "15th century (addition)",
-   "year": 1450,
-   "region": "Europe",
-   "place": "Karlsruhe, Germany (repository)",
-   "shelfmark": "Badische Landesbibliothek, Karlsruhe 399 (Karlsr. 399), f. 229r",
-   "correspondents": "Unidentified annotator",
-   "language": "Undetermined",
-   "source": "Bernhard Bischoff, Die nichtdiplomatischen Geheimschriften des Mittelalters, §16c",
-   "seen": "image",
-   "access": "archive",
-   "needs_archive_scan": true,
-   "cls": "B",
-   "solvability": 3,
-   "folio_note": "Bischoff prints seven separated groups and marks a point of uncertainty in the first. He identifies a fifteenth-century addition on f. 229r.",
-   "why": "The printed transcription contains a repeated letter sequence and can be tested against the alphabet-substitution families Bischoff discusses.",
-   "status": "Bischoff explicitly labels the entry unread. His corrected transcription is publicly accessible. No published decipherment or public scan of f. 229r was located.",
-   "verify": "Start with Bischoff’s seven groups. Confirm the transcription and its spacing from f. 229r before treating any candidate reading as secure. Compare with the facing-alphabet methods in §16a–b.",
-   "links": [
-    {
-     "label": "Bischoff’s transcription, §16c",
-     "href": "https://www.mgh-bibliothek.de/dokumente/b/b023446.pdf"
-    },
-    {
-     "label": "BLB catalogue of the Karlsruhe 1–1299 series",
-     "href": "https://digital.blb-karlsruhe.de/content/titleinfo/3984"
-    }
-   ],
-   "vetting": {
-    "seen": {
-     "kind": "transcription",
-     "where": "Bischoff, §16c, checked against the catalogue of the Badische Landesbibliothek’s Karlsruhe manuscript series.",
-     "extent": "Seven separated alphabetic groups. The first group has a marked uncertainty in the printed transcription.",
-     "cipher": "The excerpt includes the consecutive groups nie tiof fiqomthm nhrmhn nifigiqagthm dohn. Bischoff marks the entry unread."
-    },
-    "prior_art": {
-     "decode": "Search of the local DECODE exports for the Karlsruhe shelfmark and distinctive cipher token produced no matching record.",
-     "tomokiyo": "The local Cryptiana index contains no Karlsr. 399 or distinctive ciphertext group.",
-     "lasry": "The local GL index contains no Karlsruhe 399 item or matching cipher group.",
-     "edition": "Bischoff prints a corrected transcription and labels the item unread. No later edition of the sentence was located.",
-     "literature": "Searches using the folio, historic shelfmark and unusual letter groups returned the Bischoff notice and general manuscript references."
-    },
-    "key_check": "Bischoff suggests a substitution between alphabets. No key for this entry was identified in the sources checked.",
-    "duplicates": "The exact shelfmark and distinctive cipher group were absent from the catalogue, leads and solved ledger before entry.",
-    "searches": [
-     {
-      "query": "\"Karlsr. 399\" \"229r\" Geheimschrift Bischoff",
-      "result": "Located Bischoff’s seven groups and explicit unread assessment."
-     },
-     {
-      "query": "\"Ne\" \"nhrmhn\" \"nifigiqagthm\" cipher Karlsruhe reading",
-      "result": "No decipherment of the unusual groups was located."
-     },
-     {
-      "query": "Badische Landesbibliothek Karlsruher handschriften sammlung Karlsr signaturen K Karlsruhe manuscript",
-      "result": "Located the holding library’s catalogue of Karlsruhe shelfmarks 1–1299. An image of f. 229r did not surface."
-     }
-    ],
-    "by": "Codex (GPT-6), catalogue research",
-    "date": "2026-11-23",
-    "verdict": "open"
-   },
-   "repository": "unidentified",
-   "scored": "vetted",
-   "score_note": "The printed groups support an initial trial. The first group contains a disputed sign."
   },
   {
    "id": 3820,
@@ -159649,7 +159398,7 @@
    "solvability": 4,
    "difficulty": 3,
    "score_note": "The print supplies substantial ciphertext and clear context, and Rothwell's partial key of 1894 is a start. Both witnesses share distinctive groups. No surviving table fits (BL Add MS 72438 nos. 131 and 105 tested negative), so going beyond Rothwell means extending an inferred key.",
-   "verify": "Extend Rothwell's key (HMC Portland III p. xiii) over the groups he left open, across both printed letters (cat. 4703, 4704), and test his guessed (italic) values. The test of BL Add MS 72438 no. 131 is done and negative (issue #2122). Vincent Johansson (issue #2637) argues that only the multiples of 10 below 90 are nulls, not every number below 90; not checked. The Bodleian original would clarify the editor's uncertainty about zero and lowercase o.",
+   "verify": "Extend Rothwell's key (HMC Portland III p. xiii) over the groups he left open, across both printed letters (cat. 4703, 4704), and test his guessed (italic) values. The test of BL Add MS 72438 no. 131 is done and negative (issue #2122). Vincent Johansson (issue #2637) argues that only the multiples of 10 below 90 are nulls, not every number below 90; not checked. The Bodleian original would clarify the editor's uncertainty about zero and lowercase o. Rothwell's key (corrected CSV) and the 301 printed groups of both letters, transcribed from the HMC Portland I/III prints by Brice Dudout (issue #2671, 18 Dec 2026; 280 of 301 groups checked on the page images), are in research/digby1645_rothwell_key/ with the recount: of the groups outside 1-89, 75.6% have a value in the key and 46.6% a sure one (groups as printed; not a reading rate).",
    "source": "HMC 13th Report, Appendix I, The Manuscripts of His Grace the Duke of Portland, vol. I, ed. Blackburne Daniell (1891, reprinted 1899), pp. 231–232.",
    "links": [
     {
@@ -159733,7 +159482,7 @@
    "solvability": 4,
    "difficulty": 3,
    "score_note": "The print supplies substantial ciphertext and clear context, and Rothwell's partial key of 1894 is a start. Both witnesses share distinctive groups. No surviving table fits (BL Add MS 72438 nos. 131 and 105 tested negative), so going beyond Rothwell means extending an inferred key.",
-   "verify": "Extend Rothwell's key (HMC Portland III p. xiii) over the groups he left open, across both printed letters (cat. 4703, 4704), and test his guessed (italic) values. The test of BL Add MS 72438 no. 131 and no. 105 is done and negative (issue #2122). Vincent Johansson (issue #2637) argues that only the multiples of 10 below 90 are nulls, not every number below 90; not checked. The Bodleian original would clarify the editor's uncertainty about zero and lowercase o.",
+   "verify": "Extend Rothwell's key (HMC Portland III p. xiii) over the groups he left open, across both printed letters (cat. 4703, 4704), and test his guessed (italic) values. The test of BL Add MS 72438 no. 131 and no. 105 is done and negative (issue #2122). Vincent Johansson (issue #2637) argues that only the multiples of 10 below 90 are nulls, not every number below 90; not checked. The Bodleian original would clarify the editor's uncertainty about zero and lowercase o. Rothwell's key (corrected CSV) and the 301 printed groups of both letters, transcribed from the HMC Portland I/III prints by Brice Dudout (issue #2671, 18 Dec 2026; 280 of 301 groups checked on the page images), are in research/digby1645_rothwell_key/ with the recount: of the groups outside 1-89, 75.6% have a value in the key and 46.6% a sure one (groups as printed; not a reading rate).",
    "source": "HMC 13th Report, Appendix I, The Manuscripts of His Grace the Duke of Portland, vol. I, ed. Blackburne Daniell (1891, reprinted 1899), pp. 245–246.",
    "links": [
     {
@@ -172252,7 +172001,17 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "print"
+   "repository": "print",
+   "known": "Attempted, not solved (Jakub Frąckiewicz, issue #2716, 18 Dec 2026): the Sanatorium square (Jedynak 2016, docs 3-4), a short digit additive on it and a ten-digit first-column window all fail against same-length controls; transcriptions of fols. 3, 6 and 8 checked against the scans (targets/czestochowa1944/).",
+   "open": "Key or codebook; neighbouring folders of the fonds.",
+   "outcome": "attempted, open",
+   "as_of": "2026-12-18",
+   "reserved": {
+    "by": "lskarada",
+    "since": "2026-12-18",
+    "until": "2027-01-01",
+    "kind": "claim"
+   }
   },
   {
    "id": 4890,
@@ -172330,7 +172089,11 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "print"
+   "repository": "print",
+   "known": "Attempted, not solved (Jakub Frąckiewicz, issue #2716, 18 Dec 2026): the Sanatorium square (Jedynak 2016, docs 3-4), a short digit additive on it and a ten-digit first-column window all fail against same-length controls; transcriptions of fols. 3, 6 and 8 checked against the scans (targets/czestochowa1944/).",
+   "open": "Key or codebook; neighbouring folders of the fonds.",
+   "outcome": "attempted, open",
+   "as_of": "2026-12-18"
   },
   {
    "id": 4891,
@@ -172408,7 +172171,11 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "print"
+   "repository": "print",
+   "known": "Attempted, not solved (Jakub Frąckiewicz, issue #2716, 18 Dec 2026): the Sanatorium square (Jedynak 2016, docs 3-4), a short digit additive on it and a ten-digit first-column window all fail against same-length controls; transcriptions of fols. 3, 6 and 8 checked against the scans (targets/czestochowa1944/).",
+   "open": "Key or codebook; neighbouring folders of the fonds. The four pairs under the stamp (89 24 02 58; 89 could be 19) and the torn left edge.",
+   "outcome": "attempted, open",
+   "as_of": "2026-12-18"
   },
   {
    "id": 4892,
@@ -175711,7 +175478,13 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "aplo"
+   "repository": "aplo",
+   "reserved": {
+    "by": "KubaFracek",
+    "since": "2026-12-18",
+    "until": "2027-01-01",
+    "kind": "claim"
+   }
   },
   {
    "id": 4939,
@@ -178671,7 +178444,13 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "aplo"
+   "repository": "aplo",
+   "reserved": {
+    "by": "KubaFracek",
+    "since": "2026-12-18",
+    "until": "2027-01-01",
+    "kind": "claim"
+   }
   },
   {
    "id": 4981,
@@ -223839,78 +223618,6 @@
    "repository": "bnf"
   },
   {
-   "id": 5730,
-   "counted": true,
-   "year": 1882,
-   "date": "1882-04-02",
-   "title": "Anbie cipher notice in Le Figaro, 1882-04-02",
-   "correspondents": "Anonymous advertiser under Anbie, intended correspondent unidentified",
-   "place": "Paris, France (publication)",
-   "region": "France",
-   "period": "1801-1900",
-   "shelfmark": "Le Figaro, Paris, 1882-04-02, classified notices, Anbie; Müller crop 18820402.jpg",
-   "folio_note": "Three wholly encoded lines of variable-length alphabetic groups, beginning Teonb ic iabmenab inlinlnt; ends Anbie.",
-   "cls": "C",
-   "status": "The exact crop of the original newspaper was visually reviewed and listed only in the live unresolved query. No running reading of this notice was identified. Same closing word as the 7 April numbered-letter notice, with different encoded contents.",
-   "why": "Three wholly encoded lines of variable-length alphabetic groups, beginning Teonb ic iabmenab inlinlnt; ends Anbie.",
-   "importance": 1,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Original printed ciphertext from the newspaper. The BnF issue route uses its documented date format.",
-   "verify": "Work from the printed image and compare recurring headings and ciphertext with other dates. Preserve punctuation and case.",
-   "source": "Le Figaro Gallica facsimile, cropped and indexed in Didier Müller's historical newspaper collection.",
-   "links": [
-    {
-     "label": "Visually verified newspaper facsimile crop",
-     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/1882/18820402.jpg"
-    },
-    {
-     "label": "Corresponding Gallica issue by publication date",
-     "href": "https://gallica.bnf.fr/ark:/12148/cb34355551z/date18820402"
-    },
-    {
-     "label": "Müller's current cipher-advertisement index",
-     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "gate": 1,
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "cipher": "Three wholly encoded lines of variable-length alphabetic groups, beginning Teonb ic iabmenab inlinlnt; ends Anbie.",
-     "extent": "Three wholly encoded lines of variable-length alphabetic groups, beginning Teonb ic iabmenab inlinlnt; ends Anbie.",
-     "where": "https://www.apprendre-en-ligne.net/crypto/Figaro/1882/18820402.jpg"
-    },
-    "prior_art": {
-     "decode": "No exact historical newspaper notice from this tranche was found in the repository catalogue.",
-     "edition": "The exact original scan crop is available and checked. The BnF issue link uses the documented year/month/day redirect syntax; no page number is asserted.",
-     "literature": "Checked Müller's current unresolved and decoded lists and representative exact searches. The HistoCrypt 2024 survey establishes the corpus but does not supply a reading for these notices.",
-     "tomokiyo": "No exact matching reading identified in the published notices and literature checked for this date.",
-     "lasry": "No exact matching reading identified in the published notices and literature checked for this date."
-    },
-    "key_check": "Work from the printed image and compare recurring headings and ciphertext with other dates. Preserve punctuation and case.",
-    "duplicates": "The source's live solved query excludes this exact notice. Possible same-rubric links were checked against the solved index; dates and crop filenames identify distinct printed witnesses. Same closing word as the 7 April numbered-letter notice, with different encoded contents.",
-    "searches": [
-     {
-      "query": "Le Figaro 1882-04-02 Anbie 18820402.jpg",
-      "result": "Unresolved in the current source; original ciphertext visually confirmed."
-     }
-    ]
-   },
-   "language": "Plaintext language unconfirmed; printed in a French newspaper",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "bnf",
-   "known": "A partial proposal only: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1882 Alice family/Dimanche 2.4.1882 - 18820402.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: The name lnaci is unresolved.",
-   "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
-  },
-  {
    "id": 5732,
    "counted": true,
    "year": 1882,
@@ -223980,78 +223687,6 @@
    "scored": "vetted",
    "repository": "bnf",
    "known": "A partial proposal only: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1879-1883 N. D. J. family/Vendredi 7.4.1882 - 18820407-2.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: The group 7,53 is unresolved.",
-   "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
-  },
-  {
-   "id": 5733,
-   "counted": true,
-   "year": 1882,
-   "date": "1882-04-07",
-   "title": "Anbie cipher notice in Le Figaro, 1882-04-07",
-   "correspondents": "Anonymous advertiser under Anbie, intended correspondent unidentified",
-   "place": "Paris, France (publication)",
-   "region": "France",
-   "period": "1801-1900",
-   "shelfmark": "Le Figaro, Paris, 1882-04-07, classified notices, Anbie; Müller crop 18820407-G.jpg",
-   "folio_note": "A line of numbers 2/3 above varying alphabetic groups such as mnoev and eimbne, with explicit signed word Anbie.",
-   "cls": "C",
-   "status": "The exact crop of the original newspaper was visually reviewed and listed only in the live unresolved query. No running reading of this notice was identified. The 2 April cipher with the same close has different contents and appears related.",
-   "why": "A line of numbers 2/3 above varying alphabetic groups such as mnoev and eimbne, with explicit signed word Anbie.",
-   "importance": 1,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Original printed ciphertext from the newspaper. The BnF issue route uses its documented date format.",
-   "verify": "Work from the printed image and compare recurring headings and ciphertext with other dates. Preserve punctuation and case.",
-   "source": "Le Figaro Gallica facsimile, cropped and indexed in Didier Müller's historical newspaper collection.",
-   "links": [
-    {
-     "label": "Visually verified newspaper facsimile crop",
-     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/1882/18820407-G.jpg"
-    },
-    {
-     "label": "Corresponding Gallica issue by publication date",
-     "href": "https://gallica.bnf.fr/ark:/12148/cb34355551z/date18820407"
-    },
-    {
-     "label": "Müller's current cipher-advertisement index",
-     "href": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "gate": 1,
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "cipher": "A line of numbers 2/3 above varying alphabetic groups such as mnoev and eimbne, with explicit signed word Anbie.",
-     "extent": "A line of numbers 2/3 above varying alphabetic groups such as mnoev and eimbne, with explicit signed word Anbie.",
-     "where": "https://www.apprendre-en-ligne.net/crypto/Figaro/1882/18820407-G.jpg"
-    },
-    "prior_art": {
-     "decode": "No exact historical newspaper notice from this tranche was found in the repository catalogue.",
-     "edition": "The exact original scan crop is available and checked. The BnF issue link uses the documented year/month/day redirect syntax; no page number is asserted.",
-     "literature": "Checked Müller's current unresolved and decoded lists and representative exact searches. The HistoCrypt 2024 survey establishes the corpus but does not supply a reading for these notices.",
-     "tomokiyo": "No exact matching reading identified in the published notices and literature checked for this date.",
-     "lasry": "No exact matching reading identified in the published notices and literature checked for this date."
-    },
-    "key_check": "Work from the printed image and compare recurring headings and ciphertext with other dates. Preserve punctuation and case.",
-    "duplicates": "The source's live solved query excludes this exact notice. Possible same-rubric links were checked against the solved index; dates and crop filenames identify distinct printed witnesses. The 2 April cipher with the same close has different contents and appears related.",
-    "searches": [
-     {
-      "query": "Le Figaro 1882-04-07 Anbie 18820407-G.jpg",
-      "result": "Unresolved in the current source; original ciphertext visually confirmed."
-     }
-    ]
-   },
-   "language": "Plaintext language unconfirmed; printed in a French newspaper",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "bnf",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1882 Alice family/Vendredi 7.4.1882 - 18820407-G.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -305641,7 +305276,13 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "reserved": {
+    "by": "lskarada",
+    "since": "2026-12-18",
+    "until": "2027-01-01",
+    "kind": "claim"
+   }
   },
   {
    "id": 7140,
@@ -511265,540 +510906,6 @@
      {
       "query": "Mazzini Salvatori cifra febbraio marzo 1870 decifrate Ermocrate",
       "result": "No identified reading of VMMMMXCVIII surfaced."
-     }
-    ]
-   },
-   "needs_archive_scan": "no"
-  },
-  {
-   "id": 11051,
-   "counted": true,
-   "year": 1863,
-   "date": "1863-09-10",
-   "title": "Mazzini to Giovanni Zugni, letter VMMLXXXVII (1863-09-10)",
-   "correspondents": "Giuseppe Mazzini → Giovanni Zugni",
-   "place": "Lugano",
-   "region": "Switzerland",
-   "language": "Numeric cipher in Italian correspondence",
-   "period": "1801-1900",
-   "shelfmark": "Mazzini, Edizione Nazionale LXXVI, Epistolario XLVI, VMMLXXXVII",
-   "folio_note": "Edizione Nazionale LXXVI, Epistolario XLVI, VMMLXXXVII, pp. 63–64. The discussion of Galicia and Hungary precedes two short runs. A further sequence beginning V.7.2.20 appears near the foot of p. 64. The autograph is cited at the Museo del Risorgimento in Reggio Emilia.",
-   "cls": "B",
-   "status": "No editorial expansion identified for this run in VMMLXXXVII. The edition supplies the ciphertext. The original manuscript still needs comparison.",
-   "why": "Compare the Roman selectors and numeric positions with other letters to Giovanni Zugni. The discussion of Galicia and Hungary precedes two short runs. A further sequence beginning V.7.2.20 appears near the foot of p. 64.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Compare the Roman selectors and numeric positions with other letters to Giovanni Zugni. The discussion of Galicia and Hungary precedes two short runs. A further sequence beginning V.7.2.20 appears near the foot of p. 64.",
-   "verify": "No matching VMMLXXXVII in either ledger. One letter including any parallel translation and continuations. Checked the numeric sample against the census snippets for separately glossed copies. The discussion of Galicia and Hungary precedes two short runs. A further sequence beginning V.7.2.20 appears near the foot of p. 64.",
-   "source": "Giuseppe Mazzini, Scritti editi ed inediti, Edizione Nazionale LXXVI, Epistolario XLVI",
-   "links": [
-    {
-     "label": "Printed letter VMMLXXXVII",
-     "href": "https://archive.org/download/scrittieditiedin76mazz/scrittieditiedin76mazz.pdf#page=78"
-    },
-    {
-     "label": "Sinagra on Mazzini’s systems",
-     "href": "https://societasmazzini.wordpress.com/wp-content/uploads/2015/02/cifrari-di-mazzini.pdf"
-    }
-   ],
-   "access": "online",
-   "seen": "transcription",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified",
-   "vetting": {
-    "date": "2026-12-16",
-    "by": "Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "transcription",
-     "where": "https://archive.org/download/scrittieditiedin76mazz/scrittieditiedin76mazz.pdf#page=78",
-     "extent": "Edizione Nazionale LXXVI, Epistolario XLVI, VMMLXXXVII, pp. 63–64. The discussion of Galicia and Hungary precedes two short runs. A further sequence beginning V.7.2.20 appears near the foot of p. 64. The autograph is cited at the Museo del Risorgimento in Reggio Emilia.",
-     "cipher": "Printed sample with punctuation normalized, PDF p. 78: I.6.2.11.II.7.8.1.5"
-    },
-    "prior_art": {
-     "decode": "No Mazzini correspondence match identified in the DECODE metadata.",
-     "tomokiyo": "No Mazzini correspondence match in the Cryptiana index.",
-     "lasry": "No Mazzini hit in the GL bibliography.",
-     "edition": "No editorial expansion identified for this run in VMMLXXXVII. The edition supplies the ciphertext. The original manuscript still needs comparison.",
-     "literature": "No Mazzini match in local HistoCrypt and Cryptologia metadata. Sinagra describes verse systems but gives no identified reading of VMMLXXXVII."
-    },
-    "key_check": "Applying Inferno I (project 1842 text) and the seven Petrarch lines printed by Sinagra to the sample gave no persuasive reading. Other verse choices remain possible. The 1859 Lugano case concerns a different letter. The Adelchi, Carmagnola and Tasso sample checks also gave no convincing reading. Only applicable rows were tested.",
-    "duplicates": "No matching VMMLXXXVII in either ledger. One letter including any parallel translation and continuations. Checked the numeric sample against the census snippets for separately glossed copies.",
-    "searches": [
-     {
-      "query": "Zugni Mazzini cifra decifrate cifrario lettere 1863 Reggio",
-      "result": "No identified reading of VMMLXXXVII surfaced."
-     }
-    ]
-   },
-   "needs_archive_scan": "no"
-  },
-  {
-   "id": 11052,
-   "counted": true,
-   "year": 1863,
-   "date": "1863",
-   "title": "Mazzini to Giovanni Zugni, letter VMMCCXXIII (1863)",
-   "correspondents": "Giuseppe Mazzini → Giovanni Zugni",
-   "place": "Lugano",
-   "region": "Switzerland",
-   "language": "Numeric cipher in Italian correspondence",
-   "period": "1801-1900",
-   "shelfmark": "Mazzini, Edizione Nazionale LXXVI, Epistolario XLVI, VMMCCXXIII",
-   "folio_note": "Edizione Nazionale LXXVI, Epistolario XLVI, VMMCCXXIII, pp. 270–271. A numbered set of instructions repeats VI.13.4.3 twice. The edition notes a verso address to Z. The autograph is cited at the Museo del Risorgimento in Reggio Emilia.",
-   "cls": "B",
-   "status": "No editorial expansion identified for this run in VMMCCXXIII. The edition supplies the ciphertext. The original manuscript still needs comparison.",
-   "why": "Compare the Roman selectors and numeric positions with other letters to Giovanni Zugni. A numbered set of instructions repeats VI.13.4.3 twice. The edition notes a verso address to Z.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Compare the Roman selectors and numeric positions with other letters to Giovanni Zugni. A numbered set of instructions repeats VI.13.4.3 twice. The edition notes a verso address to Z.",
-   "verify": "No matching VMMCCXXIII in either ledger. One letter including any parallel translation and continuations. Checked the numeric sample against the census snippets for separately glossed copies. A numbered set of instructions repeats VI.13.4.3 twice. The edition notes a verso address to Z.",
-   "source": "Giuseppe Mazzini, Scritti editi ed inediti, Edizione Nazionale LXXVI, Epistolario XLVI",
-   "links": [
-    {
-     "label": "Printed letter VMMCCXXIII",
-     "href": "https://archive.org/download/scrittieditiedin76mazz/scrittieditiedin76mazz.pdf#page=284"
-    },
-    {
-     "label": "Sinagra on Mazzini’s systems",
-     "href": "https://societasmazzini.wordpress.com/wp-content/uploads/2015/02/cifrari-di-mazzini.pdf"
-    }
-   ],
-   "access": "online",
-   "seen": "transcription",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified",
-   "vetting": {
-    "date": "2026-12-16",
-    "by": "Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "transcription",
-     "where": "https://archive.org/download/scrittieditiedin76mazz/scrittieditiedin76mazz.pdf#page=284",
-     "extent": "Edizione Nazionale LXXVI, Epistolario XLVI, VMMCCXXIII, pp. 270–271. A numbered set of instructions repeats VI.13.4.3 twice. The edition notes a verso address to Z. The autograph is cited at the Museo del Risorgimento in Reggio Emilia.",
-     "cipher": "Printed sample with punctuation normalized, PDF p. 284: XIII.1.2.3.11.16.XII.25.26.27.IV.16.12.27.28"
-    },
-    "prior_art": {
-     "decode": "No Mazzini correspondence match identified in the DECODE metadata.",
-     "tomokiyo": "No Mazzini correspondence match in the Cryptiana index.",
-     "lasry": "No Mazzini hit in the GL bibliography.",
-     "edition": "No editorial expansion identified for this run in VMMCCXXIII. The edition supplies the ciphertext. The original manuscript still needs comparison.",
-     "literature": "No Mazzini match in local HistoCrypt and Cryptologia metadata. Sinagra describes verse systems but gives no identified reading of VMMCCXXIII."
-    },
-    "key_check": "Applying Inferno I (project 1842 text) and the seven Petrarch lines printed by Sinagra to the sample gave no persuasive reading. Other verse choices remain possible. The 1859 Lugano case concerns a different letter. The Adelchi, Carmagnola and Tasso sample checks also gave no convincing reading. Only applicable rows were tested.",
-    "duplicates": "No matching VMMCCXXIII in either ledger. One letter including any parallel translation and continuations. Checked the numeric sample against the census snippets for separately glossed copies.",
-    "searches": [
-     {
-      "query": "Zugni Mazzini cifra decifrate cifrario lettere 1863 Reggio",
-      "result": "No identified reading of VMMCCXXIII surfaced."
-     }
-    ]
-   },
-   "needs_archive_scan": "no"
-  },
-  {
-   "id": 11053,
-   "counted": true,
-   "year": 1863,
-   "date": "1863",
-   "title": "Mazzini to Giovanni Zugni, letter VMMCCXXIV (1863)",
-   "correspondents": "Giuseppe Mazzini → Giovanni Zugni",
-   "place": "Lugano",
-   "region": "Switzerland",
-   "language": "Numeric cipher in Italian correspondence",
-   "period": "1801-1900",
-   "shelfmark": "Mazzini, Edizione Nazionale LXXVI, Epistolario XLVI, VMMCCXXIV",
-   "folio_note": "Edizione Nazionale LXXVI, Epistolario XLVI, VMMCCXXIV, pp. 271–272. After the salutation Fratello the letter continues into a discussion of numbered people and places. The selected run follows da potersi and there is a separate selector XX. The autograph is cited at the Museo del Risorgimento in Reggio Emilia.",
-   "cls": "B",
-   "status": "No editorial expansion identified for this run in VMMCCXXIV. The edition supplies the ciphertext. The original manuscript still needs comparison.",
-   "why": "Compare the Roman selectors and numeric positions with other letters to Giovanni Zugni. After the salutation Fratello the letter continues into a discussion of numbered people and places. The selected run follows da potersi and there is a separate selector XX.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Compare the Roman selectors and numeric positions with other letters to Giovanni Zugni. After the salutation Fratello the letter continues into a discussion of numbered people and places. The selected run follows da potersi and there is a separate selector XX.",
-   "verify": "No matching VMMCCXXIV in either ledger. One letter including any parallel translation and continuations. Checked the numeric sample against the census snippets for separately glossed copies. After the salutation Fratello the letter continues into a discussion of numbered people and places. The selected run follows da potersi and there is a separate selector XX.",
-   "source": "Giuseppe Mazzini, Scritti editi ed inediti, Edizione Nazionale LXXVI, Epistolario XLVI",
-   "links": [
-    {
-     "label": "Printed letter VMMCCXXIV",
-     "href": "https://archive.org/download/scrittieditiedin76mazz/scrittieditiedin76mazz.pdf#page=286"
-    },
-    {
-     "label": "Sinagra on Mazzini’s systems",
-     "href": "https://societasmazzini.wordpress.com/wp-content/uploads/2015/02/cifrari-di-mazzini.pdf"
-    }
-   ],
-   "access": "online",
-   "seen": "transcription",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified",
-   "vetting": {
-    "date": "2026-12-16",
-    "by": "Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "transcription",
-     "where": "https://archive.org/download/scrittieditiedin76mazz/scrittieditiedin76mazz.pdf#page=286",
-     "extent": "Edizione Nazionale LXXVI, Epistolario XLVI, VMMCCXXIV, pp. 271–272. After the salutation Fratello the letter continues into a discussion of numbered people and places. The selected run follows da potersi and there is a separate selector XX. The autograph is cited at the Museo del Risorgimento in Reggio Emilia.",
-     "cipher": "Printed sample with punctuation normalized, PDF p. 286: III.12.13.14.15.20.3.VI.11.10"
-    },
-    "prior_art": {
-     "decode": "No Mazzini correspondence match identified in the DECODE metadata.",
-     "tomokiyo": "No Mazzini correspondence match in the Cryptiana index.",
-     "lasry": "No Mazzini hit in the GL bibliography.",
-     "edition": "No editorial expansion identified for this run in VMMCCXXIV. The edition supplies the ciphertext. The original manuscript still needs comparison.",
-     "literature": "No Mazzini match in local HistoCrypt and Cryptologia metadata. Sinagra describes verse systems but gives no identified reading of VMMCCXXIV."
-    },
-    "key_check": "Applying Inferno I (project 1842 text) and the seven Petrarch lines printed by Sinagra to the sample gave no persuasive reading. Other verse choices remain possible. The 1859 Lugano case concerns a different letter. The Adelchi, Carmagnola and Tasso sample checks also gave no convincing reading. Only applicable rows were tested.",
-    "duplicates": "No matching VMMCCXXIV in either ledger. One letter including any parallel translation and continuations. Checked the numeric sample against the census snippets for separately glossed copies.",
-    "searches": [
-     {
-      "query": "Zugni Mazzini cifra decifrate cifrario lettere 1863 Reggio",
-      "result": "No identified reading of VMMCCXXIV surfaced."
-     }
-    ]
-   },
-   "needs_archive_scan": "no"
-  },
-  {
-   "id": 11054,
-   "counted": true,
-   "year": 1863,
-   "date": "1863",
-   "title": "Mazzini to Giovanni Zugni, letter VMMCCXXV (1863)",
-   "correspondents": "Giuseppe Mazzini → Giovanni Zugni",
-   "place": "Lugano",
-   "region": "Switzerland",
-   "language": "Numeric cipher in Italian correspondence",
-   "period": "1801-1900",
-   "shelfmark": "Mazzini, Edizione Nazionale LXXVI, Epistolario XLVI, VMMCCXXV",
-   "folio_note": "Edizione Nazionale LXXVI, Epistolario XLVI, VMMCCXXV, pp. 273–274. The Monday letter refers to a lawyer after the second circular. The run continues at the top of p. 274 with selector XVI before the next heading. The autograph is cited at the Museo del Risorgimento in Reggio Emilia.",
-   "cls": "B",
-   "status": "No editorial expansion identified for this run in VMMCCXXV. The edition supplies the ciphertext. The original manuscript still needs comparison.",
-   "why": "Compare the Roman selectors and numeric positions with other letters to Giovanni Zugni. The Monday letter refers to a lawyer after the second circular. The run continues at the top of p. 274 with selector XVI before the next heading.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Compare the Roman selectors and numeric positions with other letters to Giovanni Zugni. The Monday letter refers to a lawyer after the second circular. The run continues at the top of p. 274 with selector XVI before the next heading.",
-   "verify": "No matching VMMCCXXV in either ledger. One letter including any parallel translation and continuations. Checked the numeric sample against the census snippets for separately glossed copies. The Monday letter refers to a lawyer after the second circular. The run continues at the top of p. 274 with selector XVI before the next heading.",
-   "source": "Giuseppe Mazzini, Scritti editi ed inediti, Edizione Nazionale LXXVI, Epistolario XLVI",
-   "links": [
-    {
-     "label": "Printed letter VMMCCXXV",
-     "href": "https://archive.org/download/scrittieditiedin76mazz/scrittieditiedin76mazz.pdf#page=287"
-    },
-    {
-     "label": "Sinagra on Mazzini’s systems",
-     "href": "https://societasmazzini.wordpress.com/wp-content/uploads/2015/02/cifrari-di-mazzini.pdf"
-    }
-   ],
-   "access": "online",
-   "seen": "transcription",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified",
-   "vetting": {
-    "date": "2026-12-16",
-    "by": "Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "transcription",
-     "where": "https://archive.org/download/scrittieditiedin76mazz/scrittieditiedin76mazz.pdf#page=287",
-     "extent": "Edizione Nazionale LXXVI, Epistolario XLVI, VMMCCXXV, pp. 273–274. The Monday letter refers to a lawyer after the second circular. The run continues at the top of p. 274 with selector XVI before the next heading. The autograph is cited at the Museo del Risorgimento in Reggio Emilia.",
-     "cipher": "Printed sample with punctuation normalized, PDF p. 287: III.14.3.II.9.10.4.7.11"
-    },
-    "prior_art": {
-     "decode": "No Mazzini correspondence match identified in the DECODE metadata.",
-     "tomokiyo": "No Mazzini correspondence match in the Cryptiana index.",
-     "lasry": "No Mazzini hit in the GL bibliography.",
-     "edition": "No editorial expansion identified for this run in VMMCCXXV. The edition supplies the ciphertext. The original manuscript still needs comparison.",
-     "literature": "No Mazzini match in local HistoCrypt and Cryptologia metadata. Sinagra describes verse systems but gives no identified reading of VMMCCXXV."
-    },
-    "key_check": "Applying Inferno I (project 1842 text) and the seven Petrarch lines printed by Sinagra to the sample gave no persuasive reading. Other verse choices remain possible. The 1859 Lugano case concerns a different letter. The Adelchi, Carmagnola and Tasso sample checks also gave no convincing reading. Only applicable rows were tested.",
-    "duplicates": "No matching VMMCCXXV in either ledger. One letter including any parallel translation and continuations. Checked the numeric sample against the census snippets for separately glossed copies.",
-    "searches": [
-     {
-      "query": "Zugni Mazzini cifra decifrate cifrario lettere 1863 Reggio",
-      "result": "No identified reading of VMMCCXXV surfaced."
-     }
-    ]
-   },
-   "needs_archive_scan": "no"
-  },
-  {
-   "id": 11055,
-   "counted": true,
-   "year": 1863,
-   "date": "1863",
-   "title": "Mazzini to Giovanni Zugni, letter VMMCCXXVI (1863)",
-   "correspondents": "Giuseppe Mazzini → Giovanni Zugni",
-   "place": "Lugano",
-   "region": "Switzerland",
-   "language": "Numeric cipher in Italian correspondence",
-   "period": "1801-1900",
-   "shelfmark": "Mazzini, Edizione Nazionale LXXVI, Epistolario XLVI, VMMCCXXVI",
-   "folio_note": "Edizione Nazionale LXXVI, Epistolario XLVI, VMMCCXXVI, pp. 274–275. The heading gives day 28 with the month missing. A run after lavoro discusses action. The closing line on p. 275 precedes the Grilenzoni heading. The autograph is cited at the Museo del Risorgimento in Reggio Emilia.",
-   "cls": "B",
-   "status": "No editorial expansion identified for this run in VMMCCXXVI. The edition supplies the ciphertext. The original manuscript still needs comparison.",
-   "why": "Compare the Roman selectors and numeric positions with other letters to Giovanni Zugni. The heading gives day 28 with the month missing. A run after lavoro discusses action. The closing line on p. 275 precedes the Grilenzoni heading.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Compare the Roman selectors and numeric positions with other letters to Giovanni Zugni. The heading gives day 28 with the month missing. A run after lavoro discusses action. The closing line on p. 275 precedes the Grilenzoni heading.",
-   "verify": "No matching VMMCCXXVI in either ledger. One letter including any parallel translation and continuations. Checked the numeric sample against the census snippets for separately glossed copies. The heading gives day 28 with the month missing. A run after lavoro discusses action. The closing line on p. 275 precedes the Grilenzoni heading.",
-   "source": "Giuseppe Mazzini, Scritti editi ed inediti, Edizione Nazionale LXXVI, Epistolario XLVI",
-   "links": [
-    {
-     "label": "Printed letter VMMCCXXVI",
-     "href": "https://archive.org/download/scrittieditiedin76mazz/scrittieditiedin76mazz.pdf#page=288"
-    },
-    {
-     "label": "Sinagra on Mazzini’s systems",
-     "href": "https://societasmazzini.wordpress.com/wp-content/uploads/2015/02/cifrari-di-mazzini.pdf"
-    }
-   ],
-   "access": "online",
-   "seen": "transcription",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified",
-   "vetting": {
-    "date": "2026-12-16",
-    "by": "Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "transcription",
-     "where": "https://archive.org/download/scrittieditiedin76mazz/scrittieditiedin76mazz.pdf#page=288",
-     "extent": "Edizione Nazionale LXXVI, Epistolario XLVI, VMMCCXXVI, pp. 274–275. The heading gives day 28 with the month missing. A run after lavoro discusses action. The closing line on p. 275 precedes the Grilenzoni heading. The autograph is cited at the Museo del Risorgimento in Reggio Emilia.",
-     "cipher": "Printed sample with punctuation normalized, PDF p. 288: XI.4.X.9.10.11.12"
-    },
-    "prior_art": {
-     "decode": "No Mazzini correspondence match identified in the DECODE metadata.",
-     "tomokiyo": "No Mazzini correspondence match in the Cryptiana index.",
-     "lasry": "No Mazzini hit in the GL bibliography.",
-     "edition": "No editorial expansion identified for this run in VMMCCXXVI. The edition supplies the ciphertext. The original manuscript still needs comparison.",
-     "literature": "No Mazzini match in local HistoCrypt and Cryptologia metadata. Sinagra describes verse systems but gives no identified reading of VMMCCXXVI."
-    },
-    "key_check": "Applying Inferno I (project 1842 text) and the seven Petrarch lines printed by Sinagra to the sample gave no persuasive reading. Other verse choices remain possible. The 1859 Lugano case concerns a different letter. The Adelchi, Carmagnola and Tasso sample checks also gave no convincing reading. Only applicable rows were tested.",
-    "duplicates": "No matching VMMCCXXVI in either ledger. One letter including any parallel translation and continuations. Checked the numeric sample against the census snippets for separately glossed copies.",
-    "searches": [
-     {
-      "query": "Zugni Mazzini cifra decifrate cifrario lettere 1863 Reggio",
-      "result": "No identified reading of VMMCCXXVI surfaced."
-     }
-    ]
-   },
-   "needs_archive_scan": "no"
-  },
-  {
-   "id": 11056,
-   "counted": true,
-   "year": 1863,
-   "date": "1863-07-14",
-   "title": "Mazzini to Giovanni Zugni, letter VMMXXVI (1863-07-14)",
-   "correspondents": "Giuseppe Mazzini → Giovanni Zugni",
-   "place": "Lugano",
-   "region": "Switzerland",
-   "language": "Numeric cipher in Italian correspondence",
-   "period": "1801-1900",
-   "shelfmark": "Mazzini, Edizione Nazionale LXXIV, Epistolario XLV, VMMXXVI",
-   "folio_note": "Edizione Nazionale LXXIV, Epistolario XLV, VMMXXVI, pp. 318–319. The coded name after lettera da precedes VI.23.22.13.4.3.8.2, repeated later on p. 319. Census leaf 361. The autograph is cited at the Museo del Risorgimento in Reggio Emilia.",
-   "cls": "B",
-   "status": "No editorial expansion identified for this run in VMMXXVI. The edition supplies the ciphertext. The original manuscript still needs comparison.",
-   "why": "Compare the Roman selectors and numeric positions with other letters to Giovanni Zugni. The coded name after lettera da precedes VI.23.22.13.4.3.8.2, repeated later on p. 319. Census leaf 361.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Compare the Roman selectors and numeric positions with other letters to Giovanni Zugni. The coded name after lettera da precedes VI.23.22.13.4.3.8.2, repeated later on p. 319. Census leaf 361.",
-   "verify": "No matching VMMXXVI in either ledger. One letter including any parallel translation and continuations. Checked the numeric sample against the census snippets for separately glossed copies. The coded name after lettera da precedes VI.23.22.13.4.3.8.2, repeated later on p. 319. Census leaf 361.",
-   "source": "Giuseppe Mazzini, Scritti editi ed inediti, Edizione Nazionale LXXIV, Epistolario XLV",
-   "links": [
-    {
-     "label": "Printed letter VMMXXVI",
-     "href": "https://archive.org/download/scrittieditiedin74mazz/scrittieditiedin74mazz.pdf#page=343"
-    },
-    {
-     "label": "Sinagra on Mazzini’s systems",
-     "href": "https://societasmazzini.wordpress.com/wp-content/uploads/2015/02/cifrari-di-mazzini.pdf"
-    }
-   ],
-   "access": "online",
-   "seen": "transcription",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified",
-   "vetting": {
-    "date": "2026-12-16",
-    "by": "Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "transcription",
-     "where": "https://archive.org/download/scrittieditiedin74mazz/scrittieditiedin74mazz.pdf#page=343",
-     "extent": "Edizione Nazionale LXXIV, Epistolario XLV, VMMXXVI, pp. 318–319. The coded name after lettera da precedes VI.23.22.13.4.3.8.2, repeated later on p. 319. Census leaf 361. The autograph is cited at the Museo del Risorgimento in Reggio Emilia.",
-     "cipher": "Printed sample with punctuation normalized, PDF p. 343: III.10.3.25.8.4.11"
-    },
-    "prior_art": {
-     "decode": "No Mazzini correspondence match identified in the DECODE metadata.",
-     "tomokiyo": "No Mazzini correspondence match in the Cryptiana index.",
-     "lasry": "No Mazzini hit in the GL bibliography.",
-     "edition": "No editorial expansion identified for this run in VMMXXVI. The edition supplies the ciphertext. The original manuscript still needs comparison.",
-     "literature": "No Mazzini match in local HistoCrypt and Cryptologia metadata. Sinagra describes verse systems but gives no identified reading of VMMXXVI."
-    },
-    "key_check": "Applying Inferno I (project 1842 text) and the seven Petrarch lines printed by Sinagra to the sample gave no persuasive reading. Other verse choices remain possible. The 1859 Lugano case concerns a different letter. The Adelchi, Carmagnola and Tasso sample checks also gave no convincing reading. Only applicable rows were tested.",
-    "duplicates": "No matching VMMXXVI in either ledger. One letter including any parallel translation and continuations. Checked the numeric sample against the census snippets for separately glossed copies.",
-    "searches": [
-     {
-      "query": "Zugni Mazzini cifra decifrate cifrario lettere 1863 Reggio",
-      "result": "No identified reading of VMMXXVI surfaced."
-     }
-    ]
-   },
-   "needs_archive_scan": "no"
-  },
-  {
-   "id": 11057,
-   "counted": true,
-   "year": 1863,
-   "date": "1863-07-20",
-   "title": "Mazzini to Giovanni Zugni, letter VMMXXXIII (1863-07-20)",
-   "correspondents": "Giuseppe Mazzini → Giovanni Zugni",
-   "place": "Lugano",
-   "region": "Switzerland",
-   "language": "Numeric cipher in Italian correspondence",
-   "period": "1801-1900",
-   "shelfmark": "Mazzini, Edizione Nazionale LXXIV, Epistolario XLV, VMMXXXIII",
-   "folio_note": "Edizione Nazionale LXXIV, Epistolario XLV, VMMXXXIII, pp. 332–333. Selector XV at the foot of p. 332 leads to the longer chain on p. 333 including XVI. Census leaves 378–379. The autograph is cited at the Museo del Risorgimento in Reggio Emilia.",
-   "cls": "B",
-   "status": "No editorial expansion identified for this run in VMMXXXIII. The edition supplies the ciphertext. The original manuscript still needs comparison.",
-   "why": "Compare the Roman selectors and numeric positions with other letters to Giovanni Zugni. Selector XV at the foot of p. 332 leads to the longer chain on p. 333 including XVI. Census leaves 378–379.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Compare the Roman selectors and numeric positions with other letters to Giovanni Zugni. Selector XV at the foot of p. 332 leads to the longer chain on p. 333 including XVI. Census leaves 378–379.",
-   "verify": "No matching VMMXXXIII in either ledger. One letter including any parallel translation and continuations. Checked the numeric sample against the census snippets for separately glossed copies. Selector XV at the foot of p. 332 leads to the longer chain on p. 333 including XVI. Census leaves 378–379.",
-   "source": "Giuseppe Mazzini, Scritti editi ed inediti, Edizione Nazionale LXXIV, Epistolario XLV",
-   "links": [
-    {
-     "label": "Printed letter VMMXXXIII",
-     "href": "https://archive.org/download/scrittieditiedin74mazz/scrittieditiedin74mazz.pdf#page=356"
-    },
-    {
-     "label": "Sinagra on Mazzini’s systems",
-     "href": "https://societasmazzini.wordpress.com/wp-content/uploads/2015/02/cifrari-di-mazzini.pdf"
-    }
-   ],
-   "access": "online",
-   "seen": "transcription",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified",
-   "vetting": {
-    "date": "2026-12-16",
-    "by": "Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "transcription",
-     "where": "https://archive.org/download/scrittieditiedin74mazz/scrittieditiedin74mazz.pdf#page=356",
-     "extent": "Edizione Nazionale LXXIV, Epistolario XLV, VMMXXXIII, pp. 332–333. Selector XV at the foot of p. 332 leads to the longer chain on p. 333 including XVI. Census leaves 378–379. The autograph is cited at the Museo del Risorgimento in Reggio Emilia.",
-     "cipher": "Printed sample with punctuation normalized, PDF p. 356: XV.4.5.6.27.28.IV.3.5.8.1"
-    },
-    "prior_art": {
-     "decode": "No Mazzini correspondence match identified in the DECODE metadata.",
-     "tomokiyo": "No Mazzini correspondence match in the Cryptiana index.",
-     "lasry": "No Mazzini hit in the GL bibliography.",
-     "edition": "No editorial expansion identified for this run in VMMXXXIII. The edition supplies the ciphertext. The original manuscript still needs comparison.",
-     "literature": "No Mazzini match in local HistoCrypt and Cryptologia metadata. Sinagra describes verse systems but gives no identified reading of VMMXXXIII."
-    },
-    "key_check": "Applying Inferno I (project 1842 text) and the seven Petrarch lines printed by Sinagra to the sample gave no persuasive reading. Other verse choices remain possible. The 1859 Lugano case concerns a different letter. The Adelchi, Carmagnola and Tasso sample checks also gave no convincing reading. Only applicable rows were tested.",
-    "duplicates": "No matching VMMXXXIII in either ledger. One letter including any parallel translation and continuations. Checked the numeric sample against the census snippets for separately glossed copies.",
-    "searches": [
-     {
-      "query": "Zugni Mazzini cifra decifrate cifrario lettere 1863 Reggio",
-      "result": "No identified reading of VMMXXXIII surfaced."
-     }
-    ]
-   },
-   "needs_archive_scan": "no"
-  },
-  {
-   "id": 11062,
-   "counted": true,
-   "year": 1868,
-   "date": "1868-05-24",
-   "title": "Mazzini to Giuseppe Nathan, letter VMMMDCCXXXIV (1868-05-24)",
-   "correspondents": "Giuseppe Mazzini → Giuseppe Nathan",
-   "place": "London → Zürich",
-   "language": "Numeric cipher in Italian correspondence",
-   "region": "Italy",
-   "period": "1801-1900",
-   "shelfmark": "Mazzini, Edizione Nazionale LXXXVII, Epistolario LIV, VMMMDCCXXXIV",
-   "folio_note": "LXXXVII, Epistolario LIV, VMMMDCCXXXIV, printed pp. 95–96, PDF page 93 and the next page. The sequence after Ho continues I.34.1 and VIII.20.21.22. In the continuation on p. 96, IV.10.11.12.13 precedes a printed etc. The passage appears again with variants on vol. 89 p. 195.",
-   "cls": "C",
-   "status": "No complete editorial reading located for VMMMDCCXXXIV. The manuscript has not been compared. Conflicting dates in two printings.",
-   "why": "The sequence after Ho continues I.34.1 and VIII.20.21.22. In the continuation on p. 96, IV.10.11.12.13 precedes a printed etc. The passage appears again with variants on vol. 89 p. 195.",
-   "importance": 3,
-   "solvability": 2,
-   "difficulty": 3,
-   "score_note": "Printed numerical passage with V.1.5.II.4.5.11.IV.2.17. Source text and key still need comparison with manuscript witnesses.",
-   "verify": "Check V.1.5.II.4.5.11.IV.2.17 on PDF page 93 against the heading of VMMMDCCXXXIV. Commission copy addressed Herr J. Nathan. The second printing, vol. 89 pp. 194–195 (PDF 208–209, VMMMMCXCI), also names Giuseppe Nathan, at Lugano, on 24 May [1870] from Genoa. It gives IV.10.11.12.3. Raffaele Piccoli belongs to the following letter. Counted once, date and route unresolved.",
-   "source": "Giuseppe Mazzini, Scritti editi ed inediti, Edizione Nazionale LXXXVII, Epistolario LIV",
-   "links": [
-    {
-     "label": "Edizione Nazionale LXXXVII, Epistolario LIV, p. 95–96",
-     "href": "https://archive.org/download/scrittieditiedin87mazz/scrittieditiedin87mazz.pdf#page=93"
-    },
-    {
-     "label": "Filippo Sinagra, I cifrari di Giuseppe Mazzini",
-     "href": "https://societasmazzini.wordpress.com/wp-content/uploads/2015/02/cifrari-di-mazzini.pdf"
-    },
-    {
-     "label": "Second printing, vol. 89, pp. 194–195",
-     "href": "https://archive.org/download/scrittieditiedin89mazz/scrittieditiedin89mazz.pdf#page=208"
-    }
-   ],
-   "seen": "transcription",
-   "access": "online",
-   "scored": "vetted",
-   "vetting": {
-    "date": "2026-12-16",
-    "by": "Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "transcription",
-     "where": "https://archive.org/download/scrittieditiedin87mazz/scrittieditiedin87mazz.pdf#page=93",
-     "extent": "LXXXVII, Epistolario LIV, VMMMDCCXXXIV, printed pp. 95–96, PDF page 93 and the next page. The sequence after Ho continues I.34.1 and VIII.20.21.22. In the continuation on p. 96, IV.10.11.12.13 precedes a printed etc. The passage appears again with variants on vol. 89 p. 195.",
-     "cipher": "Printed groups, punctuation normalized, PDF page 93: V.1.5.II.4.5.11.IV.2.17. No adjacent expansion of this passage located."
-    },
-    "prior_art": {
-     "decode": "No Mazzini record or exact V.1.5.II.4.5.11.IV.2.17 located in local DECODE list metadata.",
-     "tomokiyo": "Cached Cryptiana index showed no Mazzini or V.1.5.II.4.5.11.IV.2.17 match.",
-     "lasry": "GL index yielded no Mazzini key for VMMMDCCXXXIV.",
-     "edition": "Commission copy addressed Herr J. Nathan. The second printing, vol. 89 pp. 194–195 (PDF 208–209, VMMMMCXCI), also names Giuseppe Nathan, at Lugano, on 24 May [1870] from Genoa. It gives IV.10.11.12.3. Raffaele Piccoli belongs to the following letter. Counted once, date and route unresolved.",
-     "literature": "Checked Sinagra, the project Lugano notes and December census, and searched by the 24 maggio 1868 date and cipher sample. No reading identified for VMMMDCCXXXIV. Local HistoCrypt and Cryptologia metadata gave no Mazzini match."
-    },
-    "key_check": "Spot-tested V.1.5.II.4.5.11.IV.2.17 with the printed verse numbering using letter-only texts of Petrarca, Adelchi, Carmagnola, two Tasso stanzas, and Dante, including Inferno I from the project Lugano study. No convincing continuous reading. The Petrarca example Sinagra associates with Nathan has only seven lines and does not cover VIII in the printed form.",
-    "duplicates": "The repeated phrase about accepting the honour and shared opening identify the two printings. Both headings and the differing dates are retained here. Checked letter VMMMDCCXXXIV, date and sequence in both ledgers, staged files, issue snapshot and census.",
-    "searches": [
-     {
-      "query": "\"Mazzini\" \"24 maggio 1868\" \"Nathan\" cifra decifrazione",
-      "result": "No decipherment identified for VMMMDCCXXXIV, sample V.1.5.II.4.5.11.IV.2.17."
-     },
-     {
-      "query": "\"V.1.5.II.4.5.11.IV.2.17\" \"Mazzini\" epistolario cifra",
-      "result": "No decipherment identified for VMMMDCCXXXIV, sample V.1.5.II.4.5.11.IV.2.17."
-     },
-     {
-      "query": "\"Giuseppe Mazzini\" \"24 maggio 1868\" \"Giuseppe Nathan\" cifrario lettere decifrate",
-      "result": "No decipherment identified for VMMMDCCXXXIV, sample V.1.5.II.4.5.11.IV.2.17."
-     },
-     {
-      "query": "\"Giuseppe Nathan\" \"24 maggio 1870\" Mazzini cifra lettera \"24 maggio\" decifrazione",
-      "result": "No decipherment identified for VMMMDCCXXXIV, sample V.1.5.II.4.5.11.IV.2.17."
      }
     ]
    },

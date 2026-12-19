@@ -98,12 +98,6 @@ Closed 8 Dec 2026: 74 = como (frame 280, "como lo espero", "tanto como"), 124 = 
   OSUNA,CT.8,D.5 read on 8 Dec 2026 (read for the royal letter's code signs, so a 169 could have been passed over)
 - 57 in *quejas* (line 2) - blocker: no-key-material; series value, no glossed 57
 
-Catalogue 4138 (third letter in K2, Oñate to Albornoz, 20 Oct 1648, old item 80; work in progress, not counted):
-- Charles Bartenbach V's two blind transcriptions of frames 271-272 and 274-275 (54 lines, 821 tokens; issue #1552) - blocker: workable; announced on 9 Dec 2026, never sent; #1552 closed under the four-day rule on 18 Dec 2026, reopenable
-- Reconciling the two transcription sets (Bartenbach's, if sent; Brice Dudout's A1/A2 in contributor_dudout_4138/) sign by sign against PARES 3939460 frames 271-275 - blocker: workable; the frames are online
-- One decryption and one reading counted in cipher words (Dudout's reading.md counts 231 sure of 379 of his own units, not cipher words) - blocker: workable; after the reconciliation
-- Values 144 = mucho, 24 = u, mil = mente called sure in Dudout's reading - blocker: workable; glosses (frames 281, 261) not checked here, 24 = u from context only
-
 ## Read share over cipher words only, sure words only (18 Nov 2026)
 
 Rule applied as written in PR #728 (owner's decision of 16 Nov 2026, README Conventions "The read share counts cipher words only"): the share is counted over the words written in cipher, sure words only; a word marked probable {x}, restored [x] or unresolved ‹x›, or carrying one such letter, is a hole; holes are counted by words.
@@ -222,6 +216,12 @@ filing.
 What would move it: reconciling the two independent transcription sets (Charles Bartenbach V's two blind readings, Brice
 Dudout's A1/A2) sign by sign on the frames, then one decryption and one reading counted in cipher words. Catalogue 4138
 stays in the catalogue, claimed for Charles Bartenbach V.
+
+**Open items for 4138** (from issue #1552, closed 18 Dec 2026; not counted here, so outside `## Remaining gaps`):
+- Charles Bartenbach V's two blind transcriptions of frames 271-272 and 274-275 (54 lines, 821 tokens; issue #1552) (workable: announced on 9 Dec 2026, never sent; #1552 closed under the four-day rule on 18 Dec 2026, reopenable)
+- Reconciling the two transcription sets (Bartenbach's, if sent; Brice Dudout's A1/A2 in contributor_dudout_4138/) sign by sign against PARES 3939460 frames 271-275 (workable: the frames are online)
+- One decryption and one reading counted in cipher words (Dudout's reading.md counts 231 sure of 379 of his own units, not cipher words) (workable: after the reconciliation)
+- Values 144 = mucho, 24 = u, mil = mente called sure in Dudout's reading (workable: glosses (frames 281, 261) not checked here, 24 = u from context only)
 
 ## Escalation
 

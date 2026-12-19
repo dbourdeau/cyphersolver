@@ -19,7 +19,7 @@ Se nascesse, in qualunque tempo, moto in Gallizia, in Ungheria quindi, bisogna a
 
 ## 11053: VMMCCXXIV, to Giovanni Zugni, [Lugano, .... .... 1863] (vol. LXXVI, pp. 271–272)
 
-Studiate intanto se in 35. 36. 51. 50 e altri punti non si trovassero 3. di stesso **cali** **bro** [calibro] da potersi **{comprail}** [key: `compra` + `il`, printed as one run `III. 12. 13. 14. 15. 20. 3. VI. 11. 10.`, so one cipher word; perhaps comprarli or comprare; counted as a hole]. Non sarebbe impossibile, parmi, fra tutti quei luoghi, raggiungere la cifra voluta. In quel caso, manderei il danaro. E sarebbe meglio che far **via** **gisr** [viaggio?] da 34. Pensateci, tra voi e 37.
+Studiate intanto se in 35. 36. 51. 50 e altri punti non si trovassero 3. di stesso **cali** **bro** [calibro] da potersi **compra[re]** [key: `compra` + `il` = `comprail`, printed as one run `III. 12. 13. 14. 15. 20. 3. VI. 11. 10.`, so one cipher word; with IV for the printed VI it gives comprare (issue #2731); an emendation, counted as a hole]. Non sarebbe impossibile, parmi, fra tutti quei luoghi, raggiungere la cifra voluta. In quel caso, manderei il danaro. E sarebbe meglio che far **via** **[g]i[a]r** [key: `via` + `gisr`; with 3 for the 2 it gives viagiar, "far viagiar da 34" (issue #2731); an emendation, counted as a hole] da 34. Pensateci, tra voi e 37.
 
 ⟦cali bro compra il via gisr⟧
 
@@ -31,7 +31,7 @@ Fate avere un Bollettario con copia della circolare n. 2 all'avv. **ma** **zzamo
 
 ## 11055: VMMCCXXVI, to Giovanni Zugni, [Lugano], 28 [... 1863] (vol. LXXVI, pp. 274–275)
 
-Riceverete un certo numero di **bolle** **tari** [bollettari] che serberete finché non riceverete un altro documento che vi si riferisce. Allora, ne farete, colla possibile regolarità, il miglior uso. Il lavoro d'agitazione deve *sopratutto* portarsi su **b** **asso** [Basso] — *18.* e con piú riserva, dove miriamo a 27. [...] È probabile ch'io abbia a disposizione anche 2. in **fire** **nz.** [etc.] [Firenze].
+Riceverete un certo numero di **bolle** **tari** [bollettari] che serberete finché non riceverete un altro documento che vi si riferisce. Allora, ne farete, colla possibile regolarità, il miglior uso. Il lavoro d'agitazione deve *sopratutto* portarsi su **b** **asso** [Basso] — *18.* [a number-code place] e con piú riserva, dove miriamo a 27. [...] È probabile ch'io abbia a disposizione anche 2. in **fire** **nz.** [etc.] [Firenze].
 
 ⟦bolle tari b asso fire nz.⟧
 
@@ -43,6 +43,6 @@ Dovreste aver ricevuto lettera da **catoli** concernente alcuni 2. Ho dato pure 
 
 ## 11057: VMMXXXIII, to Giovanni Zugni, [Lugano], 26 luglio [1863] (vol. LXXIV, pp. 332–333)
 
-S'è deciso di proseguire come se dovesse farsi **quest** — **anno**. Il fatto mostrerà se sia possibile. Si cercano 2. per **fr.** [etc.]. Si manda uno con **boll.** [etc.] in **centr.** [etc.] e **sud**. Si fanno altre cose. Vedremo. **eoee** [etc.] hanno raccolto 2. Il meglio è lasciarglieli. Con quel tanto che raccoglieranno, appresteranno **nucleo** pel caso. Il **com** — **ven** abbisogna ad esser **forte** e farci riuscire in **danaro** di un **fatto**. E sarebbe **morte** — **diperego** — con **sentenza**, etc. come in **var**, **sav**, etc. Getto l'idea. La credete fattibile?
+S'è deciso di proseguire come se dovesse farsi **quest** — **anno**. Il fatto mostrerà se sia possibile. Si cercano 2. per **fr.** [etc.]. Si manda uno con **boll.** [etc.] in **centr.** [etc.] e **sud**. Si fanno altre cose. Vedremo. **eoee** [etc.] hanno raccolto 2. Il meglio è lasciarglieli. Con quel tanto che raccoglieranno, appresteranno **nucleo** pel caso. Il **com** — **ven** abbisogna ad esser **forte** e farci riuscire in **danaro** di un **fatto**. E sarebbe **morte** — **diperego** — con **sentenza**, etc. come in **var** **sav** [Varsav[ia]; printed `XV.17.9.3, XVI.13.14.22., etc.`, one word across two lines of the poem, as read in issue #2731], etc. Getto l'idea. La credete fattibile?
 
 ⟦quest anno fr. boll. centr. sud eoee nucleo com ven forte danaro fatto morte diperego sentenza var sav⟧
