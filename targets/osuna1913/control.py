@@ -61,7 +61,7 @@ def main():
     mx = max(nulls)
     z = (real_sc - mu) / sd
     exc = sum(1 for v in nulls if v >= real_sc)
-    print(f"osuna1913 (Cat 146821): real={real_sc:.2f} vs null={mu:.2f}±{sd:.2f} (max={mx:.2f}), z={z:.2f}, exceedances={exc}/5000")
+    print(f"osuna1913 (Cat 1468): real={real_sc:.2f} vs null={mu:.2f}±{sd:.2f} (max={mx:.2f}), z={z:.2f}, exceedances={exc}/5000")
     assert exc == 0 and z > 4.5
 
 

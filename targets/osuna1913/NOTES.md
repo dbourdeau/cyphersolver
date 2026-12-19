@@ -15,4 +15,4 @@ Exhaustive partition search over the 8 active units digits `{0,1,2,3,4,6,7,9}` (
 - [x] print: checked catalogue prior art (`PRIOR_ART.md`).
 - [x] key-rebuild: verified mechanical replay (`docs/_replay.py osuna1913 --check`) and 5,000-shuffle control (`control.py`).
 - [x] retry: re-checked ambiguous handwritten digits on enlarged scan crops.
-- [x] physical: all 165 cipher symbols read; remaining 3 minor word-level differences are transmission/transcription slips documented in `NOTES.md`.
+- [x] physical: all 165 cipher symbols read; remaining 3 minor word-level differences are minor marked differences documented in `reading.md` (`{ocho}` marked probable).
