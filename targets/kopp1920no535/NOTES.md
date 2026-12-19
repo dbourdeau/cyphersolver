@@ -2,7 +2,7 @@
 
 Status: in progress
 
-A provisional width-29 order gives Viktor Kopp’s account of a military convention involving Petliura and Savinkov. The package records the observed manuscript positions, alternative ink readings and conditional masked layout. The text state is **decoded, not read**. [Projection](decryption.txt) · [Russian](reading-ru.md) · [English](translation.md)
+A provisional width-29 order gives Viktor Kopp’s account of a military convention involving Petliura and Savinkov. The package records the observed manuscript positions, alternative ink readings and conditional masked layout. The text state is **decoded, not read**. [Projection](decryption.txt) · [Russian](reading-ru.md) · [English](translation.md) · [Article](WRITEUP.md)
 
 ## Witness
 
