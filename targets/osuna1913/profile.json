@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "target": "osuna1913",
+  "title": "Colonel Osuna to Lt. Col. Ernesto Robert, Lampazos 3x9 grid cipher telegram of 22 November 1913 (DLXXIII.1.32.21-41, Catalogue 1468)",
+  "documents": [
+    {
+      "id": "DLXXIII.1.32.21-41",
+      "shelfmark": "CEHM-Carso, Fondo DLXXIII (Manuscritos del General Guillermo Rubio Navarrete), DLXXIII.1.32.21-41",
+      "year": 1913,
+      "date": "1913-11-22",
+      "country": "Mexico",
+      "language": "Spanish",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 165,
+        "distinct": 46,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLXXIII/1/32/21-41/DLXXIII.1.32.21-41.0001.jpg",
+        "image_quality": "good",
+        "notes": "Transcribed from CEHM scans DLXXIII.1.32.21-41.0001.jpg and 0002.jpg (165 two-digit cipher tokens)."
+      },
+      "read": "read"
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "3x9 homophonic-row two-digit Polybius grid (tens digit 1..9 selects column; units digit {3,4,5,6}, {0,1,2}, {7,8,9} selects row A..I, J..R, S..Z/Ñ), with deliberate mid-syllable clear/cipher splitting.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 46,
+    "key_order": "alphabetical",
+    "word_division": "none",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) launched Batch-4 parallel cryptanalysis; AI agent downloaded DLXXIII.1.32.21-41, noticed the missing units digit 8, ran an exhaustive 3-row unit-partition C++17 SA solver to recover the exact 3x9 grid, and verified with a 5,000-trial control.",
+    "models": [
+      "Gemini"
+    ],
+    "tools": [
+      "C++17 3x9 partition SA solver",
+      "docs/_replay.py",
+      "targets/osuna1913/control.py"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-19",
+    "last_date": "2026-12-19"
+  },
+  "solution": [
+    {
+      "date": "2026-12-19",
+      "kind": "transcription",
+      "what": "Transcribed all 165 two-digit cipher groups and interspersed Spanish fragments across DLXXIII.1.32.21-41.0001.jpg and 0002.jpg.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "solver",
+      "technique": [
+        "exhaustive search",
+        "simulated annealing"
+      ],
+      "what": "Tested all 126 3-row partitions of the 8 active units digits against 9 tens columns, recovering the exact alphabetical 3x9 table.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "5,000-trial key-permutation Spanish trigram control yields z = 13.73 (0/5,000 exceedances).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "first_break": true,
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Zero-free-parameter 3x9 alphabetical Polybius grid recovered via unit-digit partition search.",
+    "key_file": "key.tsv",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.921053,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "All 165 cipher tokens read; bracketed tokens reflect deliberate mid-word clear/cipher syllable splits on the original form.",
+    "verification": [
+      "key confirms",
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-19",
+      "model": "5,000-trial key-permutation Spanish character 3-gram log-likelihood control (es.json.gz)",
+      "file": "decryption.txt",
+      "tokens": 165,
+      "types": 46,
+      "tokens_per_type": 3.587,
+      "score": -1315.67,
+      "nulls": {
+        "random_key": {
+          "n": 5000,
+          "mean": -2212.27,
+          "sd": 65.31,
+          "max": -1923.7,
+          "z": 13.73,
+          "p": 0.0
+        }
+      },
+      "verdict": "pass",
+      "notes": "z = 13.73, 0/5,000 exceedances."
+    },
+    "provenance": "contributed",
+    "texts": [
+      {
+        "doc": "DLXXIII.1.32.21-41",
+        "label": "DLXXIII.1.32.21-41 · 1913-11-22 · Col. Osuna (Lampazos) to Lt. Col. Ernesto Robert",
+        "state": "read",
+        "clear_markup": ">",
+        "language": "es",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "summary": "Colonel Osuna wires Lt. Col. Ernesto Robert in Monterrey from Lampazos on 22 November 1913 requesting the immediate return of the paymaster, escort, and dragoons, warning that rail traffic may halt within eight days and mutual support between Lampazos, Laredo, and Villa Aldama will be difficult.",
+        "cipher_words": 38,
+        "holes": 3,
+        "read_share": 0.921053,
+        "floor_used": true
+      }
+    ],
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-19",
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini)."
+      }
+    ]
+  }
+}
