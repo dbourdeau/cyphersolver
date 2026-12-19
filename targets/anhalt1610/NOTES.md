@@ -1,7 +1,8 @@
 # Johann von Alairt to Prince Johann Georg I of Anhalt-Dessau, Prague 1610-11: upside-down German, and an undeciphered slip of November 1611
 
-Status: in progress (the Nov 1611 slip decoded here, 27 Oct 2026, five words open; the 1610 letters were
-deciphered at the time and are not yet transcribed).
+Status: in progress (the Nov 1611 slip read here by reflection, 45 words with 2 tentative, read share 0.956
+measured 19 Dec 2026; the 1610 letters were deciphered at the time and are not yet transcribed: the archive's image
+server was down on 19-20 Dec 2026).
 
 Catalogue no. 597. Checked image by image by Michael Brackx (@brackxm, issue #128, 27 Oct 2026), with Claude Code.
 Three of his images were checked here the same day (Claude Code, Claude Opus 5.5).
@@ -14,7 +15,35 @@ Meyer, 1604-11. Digitised: Nr. 1 Bd. I-III, Nr. 2 Bd. I-IV, Nr. 3, Nr. 4 Bd. I, 
 
 Images, numbered by file:
 `https://recherche.landesarchiv.sachsen-anhalt.de/images//Z_44/A_9a_Ic_<volume>/max/Z_44__A_9a_Ic_<volume>__NNNN.jpg`,
-`<volume>` e.g. `Nr_2_Bd_I`. Local copies of the three checked images are in `img/` (git-ignored).
+`<volume>` e.g. `Nr_2_Bd_I`; `NNNN` is zero-padded to four digits (an unpadded number returns a grey "Digitalisat
+nicht verfügbar" placeholder, not the page). Other sizes: `min`, `default`, `thumbs`; a PDF per page under
+`download/...pdf`. The full image list of a volume is in its METS file:
+`https://recherche.landesarchiv.sachsen-anhalt.de/xslt/index.aspx?xml=Z_44__A_9a_Ic_<volume>-producer.xml`
+(the catalogue's `/digital/<volume>.xml` link redirects to the DFG viewer with this file). Local copies of the three
+checked images were in `img/` (git-ignored; not in this checkout).
+
+**More volumes are digitised than were searched** (METS files, 19 Dec 2026; image counts from them):
+
+| volume | title / dates | images | searched |
+|---|---|---|---|
+| Nr. 1 Bd. I-III | Avisen ... Loew and Alairt, 1605-10 | 247, 261, 277 | yes (Brackx) |
+| Nr. 1 Bd. IV | the same, 1610-1611 | 218 | no |
+| Nr. 2 Bd. I-II | Quelwitz | 389, 331 | yes (Brackx) |
+| Nr. 2 Bd. III-IV | Quelwitz accounts | 16, 34 | no |
+| Nr. 3 | Quelwitz, 1608-09 | 136 | yes (Brackx) |
+| Nr. 4 Bd. I | Nachrichten aus Prag, Alairt and Loew (1609-18) | 639 | yes (Brackx) |
+| Nr. 4 Bd. Ia, II, IIa, III | the same | 379, 656, 268, 239 | no |
+| Nr. 5, Nr. 6 | newsletters | 322, 90 | no |
+| Nr. 7 | Kommunikationen über Jülische ... Ereignisse, to Peter Meyer | 94 | no |
+| Nr. 8 | Avisen of Theophilus Richius | 905 | no |
+
+Nr. 1 Bd. IV (1610-11) and Nr. 4 Bd. Ia-III (Alairt and Loew after Nov 1611) are the likeliest places for more of
+Alairt's upside-down cipher.
+
+**Image server down, 19-20 Dec 2026.** The host was allowed in this session's network; every image then returned
+HTTP 500 in every size, the PDF download gave the placeholder, and a page of another fonds (Z 6, Anhalt F. Johann
+Georg I Nr. 391) failed the same way, polled every 2-3 minutes for over an hour. The METS files and catalogue pages
+still answered. The 1610 letters and the unsearched volumes wait on it.
 
 ## The two keys (unused)
 
@@ -89,23 +118,30 @@ disfavour upon him.*
   died there in 1613. Not checked against the literature for a house bought for a mistress or a fall from favour
   in late 1611.
 - **Measured** (`docs/_check_reading.py --file`, 28 Oct 2026): 49 words, hole rate 0.08, 4 of 5 sentences clean.
-  Two words stay tentative (*Zoddeln*, *oben*); by the read bar the slip is *decoded, not read* until a reader
-  reviews the sentences.
+  Read bar (`research/reading_audit/v10_relabel.measure_text`, 19 Dec 2026): 45 words, 2 holes, read share 0.956.
+  Two words stay tentative (*Zoddeln*, *oben*); the slip stays *decoded, not read* in the profile until a reader
+  reviews the sentences (`reading_review`), and the target is not finished while the 1610 letters are untranscribed.
+- **eqou, rotation or reflection (19 Dec 2026).** *oben* would follow if the writer turned the letters through 180°
+  (b->q). He does not: every other b on the slip is written p (*bericht*, *Braun-*, *leben*, *Weibern*, *bawen*,
+  *haben*) and every d is q (*der* three times, *werden*, *dass*, *unordentlich*, *dann*, *und*, *die*, *Ungnad*).
+  So eqou is *oden* as written, and *oben* needs a slip of the pen; it stays tentative.
+- **ſoqqoju.** With the writer's e/o swap and q = d it gives *?eddeln* (ſ may be s or f: f is also written ſ, as
+  in *auff* `vſſ`). Brackx's *Zoddeln* (Grimm *Zotte* 4, a loose woman) takes the o as written; it stays tentative.
 
 ## Remaining gaps
 
-- Nov 1611 slip: two words tentative (*Zoddeln*, *oben*) - blocker: illegible; the letter forms are ambiguous once reflected at 2499 px, the archive's largest size; the historical literature on Heinrich Julius in Prague, 1611, may name the woman or the house
-- 1610 letters: the contemporary decipherments not transcribed here or checked against the cipher lines - blocker: not-attempted; workable from the images
-- Whether any letter uses the prince's table or the slip key: Nr. 2 Bd. III-IV, Nr. 5-6 and Nr. 1 Bd. III image 80 not searched - blocker: not-attempted
+- Nov 1611 slip: two words tentative (*Zoddeln* line 4, written ſoqqoju; *oben* line 6, written eqou) - blocker: illegible; the letter forms are ambiguous once reflected at 2499 px, the archive's largest size, and eqou reads *oden* by the writer's own letter rule; the historical literature on Heinrich Julius in Prague, 1611, may name the woman or the house (not reachable from this session)
+- 1610 letters: the contemporary decipherments not transcribed here or checked against the cipher lines - blocker: workable; attempted 19-20 Dec 2026, the archive's image server returned HTTP 500 for every image (see The files); retry when it is back
+- Further cipher in the volumes not searched: Nr. 2 Bd. III-IV, Nr. 5-6, Nr. 1 Bd. III image 80, and Nr. 1 Bd. IV, Nr. 4 Bd. Ia, II, IIa, III, Nr. 7, Nr. 8 (about 2,760 images, found 19 Dec 2026 from the METS files) - blocker: workable; same server outage
 
 ## Escalation
 
-- [x] siblings: the whole Prague series searched for cipher (Brackx, ~2,280 images); seven deciphered 1610 letters
-- [ ] clear-pages: decipherments not yet transcribed or aligned with the cipher lines
-- [ ] known-keys: the system needs no key (reflection); the two keys stay unused
-- [ ] print: no edition of the Alairt reports searched for yet; literature on Heinrich Julius's last years in Prague not yet checked for the house and the disfavour
+- [x] siblings: the Prague series searched for cipher (Brackx, ~2,280 images); seven deciphered 1610 letters; seven more digitised volumes found 19 Dec 2026, not yet searched (image server down)
+- [ ] clear-pages: decipherments not yet transcribed or aligned with the cipher lines (tried 19 Dec 2026, image server down)
+- [x] known-keys: the system needs no key (reflection); the two keys stay unused
+- [ ] print: web search 19 Dec 2026 found no edition of the Alairt reports and nothing on a house or a woman of Heinrich Julius in 1611 (Deutsche Biographie: a short break in his Prague stay, 1611/12); the ADB article and the Brunswick literature not reached from this session
 - [ ] key-rebuild: not needed
-- [x] retry: the slip read here by reflection, line by line, original over reflected crop (27 Oct 2026)
+- [x] retry: the slip read here by reflection, line by line, original over reflected crop (27 Oct 2026); eqou re-tested against the writer's b/d rule (19 Dec 2026)
 
 ## Log
 
@@ -116,3 +152,7 @@ disfavour upon him.*
 - 27 Oct 2026: slip transcribed and decoded here (texts/slip1611_*); five words open.
 - 28 Oct 2026: Brackx answered the five open words and allowed the reflection script, key transcriptions and notes to be copied
   (CC BY 4.0 / MIT, with credit); no files posted yet. Reading updated, 4 of 5 sentences clean.
+- 19 Dec 2026: archive host allowed in the session network; image server down (HTTP 500 on every image, all fonds
+  tried) for over an hour. METS files list seven more digitised volumes than were searched (table in The files).
+  Slip measured on the read bar: 45 words, 2 tentative, 0.956. eqou tested against the writer's b/d rule: *oden* as
+  written. Web search for print: nothing new.
