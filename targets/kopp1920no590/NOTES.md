@@ -8,6 +8,12 @@
 - **Strict Word Count**: `59 / 124` exact zero-repair words (`0.475806`), `65` bracket-marked Morse/typescript repairs, `13` `x` separators (`0` unmarked differences).
 - **Equal-Budget 100-Shuffle SA Refit Control**: Real score `0.458881` nats/char vs shuffled-and-refitted `-0.364085 ± 0.016623` (max `-0.314294`, **`z = 49.51`**, `0/100` exceedances).
 
+## Remaining gaps
+- **Morse reception and typescript corruptions in 65 bracket-repaired words plus omitted intercept cells restored by context** (`blocker: needs-physical-access`): All repaired words are uniquely determined by Russian grammar and historical context, but verifying verbatim transmitted letters requires an archival Moscow/Berlin file copy.
+
+## Transcription doubts
+- `11181`: Transcribed directly from high-resolution WBH page scan (872 fitted grid positions matching indicator 99872).
+
 ## Escalation
 - [x] siblings: checked sibling 1920 Kopp/Broński Berlin-Vienna radio intercepts merged on `main` (`targets/kopp1920*`, `targets/bronski1920no179`) (each telegram uses its own daily transposition key).
 - [x] clear-pages: checked original Polish CAW-WBH archive scan headers, callsigns, and group counts.
