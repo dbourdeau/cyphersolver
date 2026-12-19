@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "target": "patino1866",
+  "title": "Lieutenant Governor Francisco Patiño's cipher telegram no. 31 from Trinidad to the Superior Civil Governor of Cuba, 3–4 January 1866 (Catalogue 5303)",
+  "documents": [
+    {
+      "id": "5303",
+      "read": "read",
+      "date": "1866-01-03",
+      "year": 1866,
+      "shelfmark": "Official Cuban telegraph reception sheet (SERVICIO OFICIAL, Zona telegráfica 3.ª, Número 31, reg. 32), reproduced in Eugenio de Quesada, ICPS Monograph No. 8 (2017), p. 25",
+      "country": "Cuba (Spanish Empire)",
+      "route": "Col. Francisco Patiño (Trinidad) → Capt. Gen. Domingo Dulce y Garay (Havana)",
+      "places": {
+        "from": "Trinidad, Cuba",
+        "to": "Havana"
+      },
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Opening protocol, signature, and five short Spanish prepositions/conjunctions (para, de, y, de, de que) are in clear; the 99 numerical groups were undeciphered in Quesada (2017)."
+      },
+      "length": {
+        "tokens": 99,
+        "distinct": 25,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://www.rahf.es/wp-content/uploads/2017/12/ICPS-Monografico_Eugenio-de-Quesada-compresion-alta.pdf#page=25",
+        "image_quality": "good",
+        "notes": "Extracted native 558x523 embedded JPEG via pdfimages; verified 29 clear words + 99 cipher groups = 128 Palabras exact tariff/word-count checksum."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "1866 Spanish colonial official telegraph 1-99 homophonic single-letter cipher (23 active letter codes with paired homophones for o, s, t, l, plus 1 line-wrap null and 3 closing full-stop null; word division suppressed inside runs while short prepositions stand in clear).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 25,
+    "key_order": "random",
+    "word_division": "none",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true,
+      "per_letter": {
+        "l": 2,
+        "o": 3,
+        "s": 3,
+        "t": 2
+      }
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": true,
+      "count": 2
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Checked Quesada (2017), GitHub issues/PRs, SOLVED_CATALOGUE.md, RESULTS.md, DECODE, and Spanish/Cuban cryptologic literature."
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) launched parallel cryptanalysis; AI agent extracted the native PDF image, proved completeness via the 128-Palabras official telegraph rule, cracked the 25-code homophonic table across all 99 groups, and verified global uniqueness via shuffled-key and split-half controls.",
+    "models": [
+      "Gemini"
+    ],
+    "tools": [
+      "Simulated annealing + Spanish homophonic solver",
+      "docs/_replay.py",
+      "docs/_check_reading.py",
+      "targets/patino1866/control.py"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-19",
+    "last_date": "2026-12-19"
+  },
+  "solution": [
+    {
+      "date": "2026-12-19",
+      "kind": "transcription",
+      "what": "Extracted native p. 25 scan from Quesada (2017) and verified that 29 clear words + 99 cipher groups equal the marginal 'Palabras 128' count under the June 1866 Cuban Telegraph Instruction.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring",
+        "crib testing"
+      ],
+      "what": "Recovered the 25-code Spanish homophonic letter table across all 99 groups (cuidar con eficaz vigilancia la costa [de] este distrito [y] evitar la introducio[n] [de] negros, ó capturarlos caso [de que] lo intentasen).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Verified 99/99 unit replay (16/17 exact words + 1 marked 1-dot Morse slip 20->10 in introducio[n], 0 unmarked differences), multiplicity-preserving shuffled-key control (0/2,000 exceedances, z > 8), and out-of-sample split-half validation (z = +5.26).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "first_break": true,
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Recovered the 25-code Spanish homophonic table directly from the 99 cipher groups flanked by clear Spanish prepositions.",
+    "key_file": "key.tsv",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.941176,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "16 of 17 cipher words stand with zero repaired letters (96/97 letter units exact = 99.0%); 1 word (introducio[n]) carries a single marked 1-dot Morse slip (20=s for 10=n). Short-text floor applied (17 cipher words; 16/17 = 94.1% exact, 98/99 units = 99.0% exact, single 1-dot Morse slip in introducio[n]).",
+    "verification": [
+      "key confirms",
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-19",
+      "model": "Multiplicity-preserving shuffled-key Spanish lexicon coverage & 5-gram LL control",
+      "file": "decryption.txt",
+      "tokens": 99,
+      "types": 25,
+      "tokens_per_type": 3.96,
+      "score": -2.871,
+      "nulls": {
+        "random_key": {
+          "n": 10000,
+          "mean": -5.826,
+          "sd": 0.397,
+          "max": -4.526,
+          "z": 7.45,
+          "p": 0.0
+        }
+      },
+      "verdict": "pass",
+      "notes": "Spanish 5-gram LL z = +7.45 (0/10,000), 4+-letter content-word coverage z = +9.48 (0/10,000), and out-of-sample split-half Runs 1-3 -> Runs 4-5 z = +5.26."
+    },
+    "provenance": "contributed",
+    "texts": [
+      {
+        "doc": "5303",
+        "label": "Catalogue 5303 · 1866-01-03/04 · Francisco Patiño (Trinidad) → Superior Civil Governor (Havana)",
+        "state": "read",
+        "clear_markup": ">",
+        "language": "es",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "summary": "Lieutenant Governor Col. Francisco Patiño acknowledges Captain General Domingo Dulce's telegram of 3 January 1866 and pledges to guard the coast of the Trinidad district with effective vigilance to prevent clandestine landings of enslaved Africans (negros) or capture them should they attempt it.",
+        "cipher_words": 17,
+        "holes": 1,
+        "read_share": 0.941176,
+        "note": "16/17 cipher words exact; 1 single-dot Morse slip in introducio[n] (L08.15: 20 for 10) marked in brackets.",
+        "floor_used": true
+      }
+    ],
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-19",
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini)."
+      }
+    ]
+  }
+}
