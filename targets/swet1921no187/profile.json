@@ -1,0 +1,148 @@
+{
+  "target": "swet1921no187",
+  "schema_version": 1,
+  "title": "Berlin to Moscow, Viktor Kopp dispatch 187 for Chicherin (1921-04-05)",
+  "documents": [
+    {
+      "id": "swet1921no187",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH I.301.8.660 part 1, PDF pp. 64–65",
+      "date": "1921-04-05",
+      "year": 1921,
+      "country": "Germany",
+      "route": "Viktor Kopp (Berlin) → Georgy Chicherin (Moscow)",
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 317,
+        "unit": "code groups"
+      },
+      "transcription": {
+        "by": "mixed"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition"
+    ],
+    "summary": "SWET Russian dinome substitution table followed by irregular columnar transposition (order 050, width 30, 317 pairs), identical to targets/swet1921/.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "5",
+      "separation": "spaces"
+    },
+    "distinct_symbols": 100,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Absent from targets/swet1921/catalogue.tsv and targets/swet1921/texts/."
+    },
+    "inputs": [
+      "images",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "tools": [
+      "Python (replay.py, control.py)"
+    ],
+    "models": [
+      "Google Gemini"
+    ],
+    "first_date": "2026-12-19",
+    "last_date": "2026-12-19"
+  },
+  "solution": [
+    {
+      "date": "2026-12-19",
+      "kind": "access",
+      "what": "Retrieved CAW-WBH I.301.8.660 part 1 scan (CAW-WBH I.301.8.660 part 1, PDF pp. 64–65) via Wayback Machine PDF.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "transcription",
+      "what": "Transcribed header, running counters, and all 5-digit cipher groups visually from rendered PDF page crops (1 missing leading digit in ?2164; 1 corrected digit in 77330; 5 running counters excluded).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "sibling key",
+      "what": "Applied the published swet1921 decimal indicator table, transposition order 050 (width 30), and fixed Russian dinome table unchanged; decoded immediately with zero refitting.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "provenance": "contributed",
+    "class": "read in part",
+    "key": "recovered",
+    "method": "read with known key",
+    "method_basis": "Applied the published swet1921 decimal indicator table, transposition order 050 (width 30), and fixed Russian dinome table verbatim with zero refitting.",
+    "key_file": [
+      "key.tsv"
+    ],
+    "contribution": [
+      "transcription"
+    ],
+    "verification": [
+      "key confirms",
+      "historical consistency"
+    ],
+    "fraction_read": 0.8082,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "59 of 73 cipher words literal in reading.md (excluding transmitted stops and clear envelope).",
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-19",
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini)."
+      },
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Reused frozen SWET dinome table (key.tsv), decimal indicator table, and order bank from targets/swet1921/ unchanged."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "swet1921no187",
+        "label": "Berlin to Moscow, Viktor Kopp dispatch 187 for Chicherin (1921-04-05)",
+        "state": "read in part",
+        "language": "ru",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "summary": "Continuation of dispatch 91 (Michalski via Kopp): Dąbski declines the Berlin post, Witos’s party withdraws from the Polish government, Steczkowski departs, the cabinet will resign after Treaty of Riga ratification, and the Supreme Council’s Upper Silesia decision is expected in early May."
+      }
+    ],
+    "first_break": false
+  }
+}
