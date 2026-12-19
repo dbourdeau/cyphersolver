@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "target": "reyes1885nov27",
+  "title": "Bernardo Reyes to Porfirio Díaz on the Nuevo León legislative petition, Monterrey, 27 November 1885 (CEHM-Carso DLI.3.409.1; Catalogue 10747)",
+  "documents": [
+    {
+      "id": "10747",
+      "read": "read",
+      "date": "1885-11-27",
+      "year": 1885,
+      "shelfmark": "CEHM-Carso, Fondo DLI (Archivo del General Bernardo Reyes), Carpeta 3, Legajo 409, Documento 1",
+      "country": "Mexico",
+      "route": "Bernardo Reyes (Monterrey) → Porfirio Díaz (Mexico City)",
+      "places": {
+        "from": "Monterrey",
+        "to": "Mexico City"
+      },
+      "language": "Spanish",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "separate paragraph"
+        ],
+        "source": "Reyes's boxed rough draft sits immediately above the coded passage on page 1, but differs in three deliberate revisions (3134=Gobernador for Gbno, 4748=ocurso for escrito, and 11402=Cámara de Senadores)."
+      },
+      "length": {
+        "tokens": 15,
+        "distinct": 14,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/3/409/1/DLI.3.409.1.0001.jpg",
+        "image_quality": "good",
+        "notes": "All 13 cipher spans (13 numerical groups plus 2 quintales plural operators qqs = 15 tokens) and clear framing text transcribed from CEHM pages 1-2."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "code",
+      "syllabic"
+    ],
+    "summary": "1885 edition of Rafael Chousal's alphabetical Clave del Sr. Presidente (round-hundred letter starts A=400..V=7100, syllabary 100-395, institutions 114xx+, plus telegraphic grammatical suffixes cs=centavos and qqs=quintales).",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 14,
+    "key_order": "alphabetical",
+    "word_division": "kept",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": false
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "found": "before attempt",
+      "used": true,
+      "where": "Issue #2445 noted the boxed rough draft above the cipher and aligned 3 groups (5608=quejosos, 6015=representación, 6302=Senado); targets/diaz1886 solved the later 1886 re-numbered edition."
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "crib",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) launched parallel cryptanalysis; AI agent collated 25+ November-December 1885 CEHM Fondo DLI sheets against 1886 KEY_FROZEN.tsv to discover the exact round-hundred Δ_L step-shift law, resolved Reyes's deliberate cipher revisions (3134=Gobernador, 4748=ocurso), and verified 100% of groups.",
+    "models": [
+      "Gemini"
+    ],
+    "tools": [
+      "docs/_replay.py",
+      "docs/_check_reading.py",
+      "targets/reyes1885nov27/control.py"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-19",
+    "last_date": "2026-12-19"
+  },
+  "solution": [
+    {
+      "date": "2026-12-19",
+      "kind": "transcription",
+      "what": "Transcribed both pages of CEHM DLI.3.409.1 (clear header, boxed draft with deletions, 8-line coded closing passage with qqs plural operators, and p. 2 closing).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "hypothesis",
+      "technique": [
+        "key-structure hypothesis",
+        "crib testing"
+      ],
+      "what": "Discovered the deterministic piecewise-constant step-function shift Δ_L connecting the 1885 round-hundred edition and 1886 closed-gap edition of Chousal's Clave del Sr. Presidente across 241 external 1885 CEHM pairings.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "reading",
+      "what": "Decoded all 15 cipher tokens (0 holes), proving Reyes's three revisions from the boxed rough draft (3134=Gobernador, 4748=ocurso, 11402=Cámara de Senadores) and correcting the subject from Coahuila to the Nuevo León legislative crisis.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Verified 100.0% exact replay (docs/_replay.py --check, 0 unmarked) and non-circular alphabetical monotonicity on the 9 strictly newly decoded four-digit groups (LIS = 9/9, z = 5.71, 0/10,000 exceedances).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "partial",
+    "first_break": true,
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "Combined Reyes's boxed draft with external 1885 CEHM Fondo DLI cipher-translation sheets and the exact Δ_L step-shift projection from the 1886 Clave del Sr. Presidente.",
+    "key_file": "key.tsv",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "catalogue correction"
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "All 13 cipher spans (15 code and morphological tokens) decoded with 0 holes and 100.0% exact replay.",
+    "verification": [
+      "key confirms",
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-19",
+      "model": "Non-circular alphabetical monotonicity LIS test on strictly newly decoded 9 four-digit groups",
+      "file": "decryption.txt",
+      "tokens": 9,
+      "types": 9,
+      "tokens_per_type": 1.0,
+      "score": 9.0,
+      "nulls": {
+        "random_key": {
+          "n": 10000,
+          "mean": 4.28,
+          "sd": 0.83,
+          "max": 8.0,
+          "z": 5.71,
+          "p": 0.0
+        }
+      },
+      "verdict": "pass",
+      "notes": "Strictly excludes the 3 prior-art groups from Issue #2445 (5608, 6015, 6302); all 9 newly decoded 4-digit groups sit in strict alphabetical order (LIS = 9/9, z = 5.71, 0/10,000) and match external 1885 CEHM sheets + 1886 Δ_L projection with 0 error."
+    },
+    "provenance": "contributed",
+    "texts": [
+      {
+        "doc": "10747",
+        "label": "Catalogue 10747 · 1885-11-27 · Bernardo Reyes (Monterrey) → Porfirio Díaz (Mexico City)",
+        "state": "read",
+        "clear_markup": ">",
+        "language": "es",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "summary": "General Bernardo Reyes informs President Porfirio Díaz from Monterrey that he has forwarded the dissolved Nuevo León legislature's decrees to the Minister of War, and reports in cipher that the complainants understand everything will go before the Chamber of Senators, while leading citizens wired the Senate today requesting a provisional Governor and promising a formal petition signed by a multitude of persons.",
+        "cipher_words": 13,
+        "holes": 0,
+        "read_share": 1.0
+      }
+    ],
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-19",
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini)."
+      }
+    ]
+  }
+}
