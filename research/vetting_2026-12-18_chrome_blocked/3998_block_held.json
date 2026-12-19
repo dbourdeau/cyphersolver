@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-18",
+ "by": "dbourdeau with Claude (Chrome vetting)",
+ "seen": {
+  "kind": "scan",
+  "where": "https://www.alvin-portal.org/alvin/view.jsf?pid=alvin-record:263720 (Uppsala UB, Gustavianska samlingen F 430, 'Depecher fran svenska ministrar', 802 images); images 75, 76, 126, 127, 206, 207 fetched through the Alvin IIIF-like IIP server in Claude in Chrome (2000 px wide), 18 Dec 2026; the Anubis check cleared by itself after a few seconds.",
+  "extent": "Image 75-76: 'Apostille ad No 29', Petersburg 1772 (about 20 lines on the right page of 75 and 25 on 76, signed 'Doupletto'); 126-127: apostille of 1780, 13 lines on 126 and a full second leaf on 127; 206-207: apostille of Jan/Feb 1786 (headed on 206), the cipher filling most of both leaves; images 345-347 (1784 Heidenstam) and F 493 (Alvin 568979) not looked at this pass.",
+  "cipher": "Unbroken runs of Arabic digits written in a fast hand (no word breaks), forming the whole body of each apostille; no letters, no gloss between the lines, no margin note and no decipherment on the leaves viewed."
+ },
+ "prior_art": {
+  "decode": "decode_search.py on 'Gustav III', 'Heidenstam', 'Alvin': nothing for these items (the Nolcken hits, BL Add MS 32287, are 1764 plaintext).",
+  "tomokiyo": "No Gustav III, Heidenstam or Nolcken item on Cryptiana (also noted 5 Dec).",
+  "lasry": "GL.htm fetched 18 Dec 2026: no Nolcken, Heidenstam, Gustav or Uppsala entry.",
+  "edition": "Gustav's Hand project (gustavshand.ub.uu.se) and the catalogue of the Gustavian collection not searched item by item; no edition of the apostilles found.",
+  "literature": "Web search: nothing on a decipherment of these apostilles; Riksarkivet 'Tolkade chifferbrev' (SE/RA/2102/I/36/438) still not compared."
+ },
+ "key_check": "No key in the volume seen on the leaves viewed; the Riksarkivet decipherments of Nolcken's letters (SE/RA/2102/I/36/438) were not opened and may supply the 1780 code.",
+ "duplicates": "known.py on 'F 430', 'Heidenstam', 'Nolcken': only the lead's own rows and its candidates files; no catalogue entry or target.",
+ "searches": [
+  {
+   "query": "known.py F 430 Heidenstam Nolcken",
+   "result": "only research/leads.json and dudout_leads_2026-11-25b candidates.json"
+  },
+  {
+   "query": "decode_search.py Nolcken Heidenstam Gustav III Alvin",
+   "result": "no DECODE record for these apostilles; 2 plaintext BL Nolcken 1764 rows"
+  },
+  {
+   "query": "web: Gustav III chiffrerad apostille Nolcken Heidenstam Gustavianska F 430 dechiffrering",
+   "result": "no decipherment; SBS apostilles of 1820-21 are a different collection"
+  },
+  {
+   "query": "web: Nolcken Gustav III cipher numerical code 1780 Petersburg decipherment",
+   "result": "nothing on this code"
+  }
+ ],
+ "verdict": "open"
+}

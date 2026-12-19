@@ -29926,7 +29926,7 @@
    "access_note": "scans not checked; record is on Archives Portal Europe, the holding archive may publish images",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "AHNOB MONTEALEGRE DE LA RIVERA,C.1,D.22: PARES returns 403 and Archives Portal Europe a Cloudflare page on 18 Dec 2026; the record says only 'Cifrada', no images seen, a marginal decipherment cannot be ruled out. (research/vetting_2026-12-18_online_leads/vetting.json)"
+   "vetting_note": "AHNOB MONTEALEGRE DE LA RIVERA,C.1,D.22: Archives Portal Europe shows a Cloudflare 'Verify you are human' checkbox in Chrome (not clicked); PARES text search finds no record for Argensan, Silloy or the shelfmark, so no images were reached. Needs the PARES id or a person to clear the APE check. (research/vetting_2026-12-18_chrome_blocked/vetting.json)"
   },
   {
    "id": 1943,
@@ -30446,7 +30446,7 @@
    "access_note": "Polish archive; scans not checked",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "AP Poznan unit 799 (Berczeny, 'lacinski szyfr') is listed without scans earlier (brak skanow); szukajwarchiwach.gov.pl and Archives Portal Europe both block curl on 18 Dec 2026, and Archivum Rakoczianum is unopened. (research/vetting_2026-12-18_online_leads/vetting.json)"
+   "vetting_note": "AP Poznan unit (PL-53, fonds 892) is described only on Archives Portal Europe, which shows a Cloudflare 'Verify you are human' checkbox in Chrome (not clicked); szukajwarchiwach.gov.pl opens in Chrome but its search for Berczeny and Rakoczy finds no such unit, so no scan is known to exist. (research/vetting_2026-12-18_chrome_blocked/vetting.json)"
   },
   {
    "id": 1965,
@@ -30482,7 +30482,7 @@
    "access_note": "scans not checked; record is on Archives Portal Europe, the holding archive may publish images",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "AP Poznan unit 987 (O-77570, '9 listow; szyfr') not reachable: szukajwarchiwach.gov.pl serves an Incapsula bot page to curl and Archives Portal Europe a Cloudflare page on 18 Dec 2026; Tuskes/Kovacs/Kopeczi 2004 unopened. (research/vetting_2026-12-18_online_leads/vetting.json)"
+   "vetting_note": "AP Poznan unit (PL-53, fonds 892) is described only on Archives Portal Europe, which shows a Cloudflare 'Verify you are human' checkbox in Chrome (not clicked); szukajwarchiwach.gov.pl opens in Chrome but its search for Berczeny and Rakoczy finds no such unit, so no scan is known to exist. (research/vetting_2026-12-18_chrome_blocked/vetting.json)"
   },
   {
    "id": 1966,
@@ -36863,7 +36863,7 @@
    "seen": "catalogue",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "Vat. lat. 14673 cc. 122r-129v not seen: digi.vatlib.it IIIF manifest returns 404 on 18 Dec 2026 and the record is not digitised; Piazzoni-Vian 1989 p. 7 unopened. (research/vetting_2026-12-18_online_leads/vetting.json)"
+   "vetting_note": "DigiVatLib answers 'No record match' for Vat.lat.14673 in Chrome (18 Dec 2026): the volume is not digitised, so cc. 122r-129v cannot be seen; needs a scan from the Vatican Library. (research/vetting_2026-12-18_chrome_blocked/vetting.json)"
   },
   {
    "id": 2202,
@@ -39346,7 +39346,7 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "ASF MAP host does not accept connections from here (18 Dec 2026): MAP XVII doc. 211 not seen, so cipher share, sender and date are unestablished; the Lettere di Lorenzo edition does not cover 1494. (research/vetting_2026-12-18_online_leads/vetting.json)"
+   "vetting_note": "archiviodistatofirenze.cultura.gov.it (ASF MAP viewer) fails with ERR_CONNECTION_TIMED_OUT in the user's Chrome as well (18 Dec 2026), so the leaf was not seen; retry from another network. (research/vetting_2026-12-18_chrome_blocked/vetting.json)"
   },
   {
    "id": 2314,
@@ -41525,7 +41525,7 @@
    "prior_art": "open as far as checked (6 Nov 2026): known.py finds nothing on the filza and document; not flagged as cipher in the MAP inventory (vol. 3, archive.org OCR); DECODE dumps in the repo have no ASF MAP ciphertext record; Tomokiyo and Lasry not searched in this run. Marco Vito (Vienna) works on encrypted MAP letters of 1486-1491 (research/medici_bia/README.md): check overlap.",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "ASF MAP host does not accept connections from here (18 Dec 2026), so MAP CXXXVII doc. 504 was not re-seen; the INSR Lettere di Lorenzo volume for Aug 1488 - Feb 1489 has not appeared and Del Piazzo's Protocolli p. 382 is unopened. (research/vetting_2026-12-18_online_leads/vetting.json)"
+   "vetting_note": "archiviodistatofirenze.cultura.gov.it (ASF MAP viewer) fails with ERR_CONNECTION_TIMED_OUT in the user's Chrome as well (18 Dec 2026), so the leaf was not seen; retry from another network. (research/vetting_2026-12-18_chrome_blocked/vetting.json)"
   },
   {
    "id": 2383,
@@ -50864,7 +50864,41 @@
    "access_note": "PARES shows images for this unit (hit-list flag); not viewed",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "OSUNA C.1634 D.124 (PARES 6063091, 8 images) was not opened this pass; the 'cifrada' note is a series-wide cataloguer remark ('es muy probable que se trate de correspondencia cifrada') shared with 2699 and 2701. (research/vetting_2026-12-18_pares_chrome/vetting.json)"
+   "vetting": {
+    "date": "2026-12-18",
+    "by": "dbourdeau with Claude (Chrome vetting)",
+    "seen": {
+     "kind": "scan",
+     "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/6063091 (AHNOB OSUNA,C.1634,D.124, dbCode 34038800), images 1-8, viewed 18 Dec 2026 in Claude in Chrome; PARES serves about 915 px wide per leaf, image 1 checked at full width.",
+     "extent": "Eight images of one letter, Logrono, 24 Jul 1521: a signed letter in fast cursive (images 1-7) and the address leaf (image 8).",
+     "cipher": "None. Every line of all eight images is ordinary cursive Spanish letterforms, with a signature on image 8; no digits, symbol runs or substituted signs. The 'cifrada' in the lead is a series-wide cataloguer remark."
+    },
+    "prior_art": {
+     "decode": "decode_search.py on 'Osuna' and 'Arcos': 0 records (shallow search).",
+     "tomokiyo": "No Osuna or duke of Arcos 1521 page on Cryptiana found.",
+     "lasry": "GL.htm fetched 18 Dec 2026: no Osuna, Arcos or Trevino entry.",
+     "edition": "No edition of the Arcos correspondence of 1521 found; web search turned up nothing on this letter.",
+     "literature": "Web search found no study of this letter."
+    },
+    "key_check": "No key needed: no cipher on the leaves.",
+    "duplicates": "known.py on 'OSUNA,C.1634,D.124': only the lead's own row and its sweep candidate. The cipher letters of the same duke are targets/munozcordoba1521 (D.133, D.164), a different writer.",
+    "searches": [
+     {
+      "query": "known.py OSUNA,C.1634,D.124 Trevino",
+      "result": "only research/leads.json and the sweep candidates.json rows"
+     },
+     {
+      "query": "decode_search.py Osuna Arcos",
+      "result": "0 records on DECODE"
+     },
+     {
+      "query": "web: Banuelos de Trevino duque de Arcos 1521 carta Logrono Osuna cifrada",
+      "result": "nothing on this letter; unrelated Logrono 1521 material"
+     }
+    ],
+    "verdict": "not_cipher",
+    "closed": "All eight images of PARES 6063091 (OSUNA,C.1634,D.124) are a plain-Spanish cursive letter of 24 Jul 1521; the 'cifrada' note is a cataloguer's series remark, not a cipher on this unit."
+   }
   },
   {
    "id": 2701,
@@ -50908,7 +50942,41 @@
    "access_note": "PARES shows images for this unit (hit-list flag); not viewed",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "OSUNA C.1635 D.130-134 (PARES 5608534, 23 images): the record says D.131 and D.133 are 'cifrada', but thumbnails of all 23 images and full views of images 8 and 19 show only a fast cursive in plain Spanish (place names legible); no cipher signs seen, though the other two records (5612014, 5596134) were not opened. (research/vetting_2026-12-18_pares_chrome/vetting.json)"
+   "vetting": {
+    "date": "2026-12-18",
+    "by": "dbourdeau with Claude (Chrome vetting)",
+    "seen": {
+     "kind": "scan",
+     "where": "PARES 5608534 (OSUNA,C.1635,D.130-134, dbCode 34039821) image 17 at full view, images 16 and 18 at about 340 px, all 23 as thumbnails; PARES 5612014 (D.162-164, dbCode 34039903) images 7-8 full view; PARES 5596134 (D.88, 2 images). Viewed 18 Dec 2026 in Claude in Chrome.",
+     "extent": "5608534: cipher runs of about 17 lines of stroke signs on image 17, similar on 16 and 18 (the D.131 and D.133 letters); 5612014: two lines of signs on image 7 and four on image 8; 5596134: a short plain note.",
+     "cipher": "Stroke-and-tick sign groups in long runs among the clear Spanish lines, with no gloss between the lines or in the margin on the leaves viewed; the plain-cursive images are not cipher."
+    },
+    "prior_art": {
+     "decode": "decode_search.py on 'Muñoz de Córdoba' and 'Arcos': 0 records.",
+     "tomokiyo": "No Osuna or Arcos 1521 page found on Cryptiana.",
+     "lasry": "GL.htm fetched 18 Dec 2026: no Osuna, Arcos or Muñoz de Córdoba entry.",
+     "edition": "No printed edition of the Arcos letters of 1520-21 found.",
+     "literature": "Web search found no decipherment; Galende Díaz on ciphered correspondence of Charles V not opened."
+    },
+    "key_check": "A key is being rebuilt in targets/munozcordoba1521 from the glossed D.131 line; no outside key.",
+    "duplicates": "Same documents as catalogue 7099 (OSUNA,C.1635,D.133, PARES 5608534 images 16-19) and 7100 (D.164, PARES 5612014 images 7-9), and targets/munozcordoba1521 (in progress). PARES 5596134 (D.88) is a plain note in which the writer asks for a new cipher; it holds no cipher.",
+    "searches": [
+     {
+      "query": "known.py OSUNA,C.1635 Muñoz de Córdoba",
+      "result": "catalogue 7099, 7100, targets/munozcordoba1521, research/sweep_2026-12-08_scans1000_osuna_munoz133"
+     },
+     {
+      "query": "decode_search.py Muñoz de Córdoba",
+      "result": "0 records"
+     },
+     {
+      "query": "web: Bañuelos de Treviño duque de Arcos 1521 cifrada (PARES hits)",
+      "result": "PARES 5596134 (D.88) asks for a new cipher; no decipherment of D.130-134"
+     }
+    ],
+    "verdict": "duplicate",
+    "closed": "The cipher of the D.130-134 unit (D.131, D.133, images 16-18 of PARES 5608534) and of D.164 is already catalogue 7099 and 7100 and target munozcordoba1521; the earlier thumbnail pass that saw no cipher missed images 16-18."
+   }
   },
   {
    "id": 2702,
@@ -61482,7 +61550,7 @@
    "prior_art": "Not searched by the project beyond known.py (1 Dec 2026): no entry for this leaf in catalogue.json, research/leads.json or targets/.",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "ASF MAP host archiviodistatofirenze.cultura.gov.it resolves but does not accept connections from here (curl timeout 18 Dec 2026), so filza LXXII c. 215 was not seen; the only report (issue #1124) says it carries period interlinear glosses. (research/vetting_2026-12-18_online_leads/vetting.json)"
+   "vetting_note": "archiviodistatofirenze.cultura.gov.it (ASF MAP viewer) fails with ERR_CONNECTION_TIMED_OUT in the user's Chrome as well (18 Dec 2026), so the leaf was not seen; retry from another network. (research/vetting_2026-12-18_chrome_blocked/vetting.json)"
   },
   {
    "id": 3946,
@@ -62942,7 +63010,7 @@
    "needs_archive_scan": "partly",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "Gotha Chart. A 380 f. 2r not seen: dhb.thulb.uni-jena.de answers curl with the mod_repudiator proof-of-work page on 18 Dec 2026 (needs a browser, not used); Mentz edition already searched on 5 Dec without this letter. (research/vetting_2026-12-18_online_leads/vetting.json)"
+   "vetting_note": "Gotha DHB (dhb.thulb.uni-jena.de) stays on the mod_repudiator proof-of-work page ('Solution found! Verifying...') after about 40 seconds and a reload in Chrome; only a 'Continue to the requested page' button is left, which was not clicked. Chart. A 380 f. 2r not seen. (research/vetting_2026-12-18_chrome_blocked/vetting.json)"
   },
   {
    "id": 3986,
@@ -63616,7 +63684,7 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "blocked to scripts at alvin-portal.org (Anubis bot check, 5 Dec 2026): needs Chrome to open Alvin records 263720 (F 430) and 568979 (F 493) at full size. Also open: the period decipherments of Nolcken's letters in the Riksarkivet ('Tolkade chifferbrev', SE/RA/2102/I/36/438, 1764-91, listed in research/riksarkivet/README.md) were not compared with the 1780 Nolcken apostille. Cryptiana has no Gustav III, Heidenstam or Nolcken item. (research/vetting_2026-12-05_nordic_german/vetting.json)"
+   "vetting_note": "Held by the coordinator, 18 Dec 2026. The Chrome pass saw F 430 images 75-76, 126-127, 206-207 bare (block kept in 3998_block_held.json), but (1) Nolcken's period decipherments 'Tolkade chifferbrev', SE/RA/2102/I/36/438 (1764-91, not digitised), very likely cover the 1780 Nolcken apostille and were not compared; (2) the lead pools four apostilles in two code families, so it must be split by key (Lasry's rule) before promotion; (3) images 345-347 (Carisien 1786) and F 493 (Cazal 1790) were not seen. (research/vetting_2026-12-18_chrome_blocked/vetting.json)"
   },
   {
    "id": 3999,

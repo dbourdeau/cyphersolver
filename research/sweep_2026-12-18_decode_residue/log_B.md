@@ -1,0 +1,13 @@
+- R8441 (Add MS 18982 f. 71): Nicholas to Rupert 21 Jul 1645, numbers, faint pencil interlinears + Prizmic Zenodo 70%. partly_read.
+- R2245 (Add MS 10035, 102 images, P1-P8 viewed): Subtelty of Witches, read (Hagebeuk & Mueller 2022). read.
+- R8090-8145 (Add MS 20620, 55 recs; viewed 10): Valenti to Gualterio, Naples nunciature 1744-53, digit string cipher, decipherings per BL catalogue but not in images. Row w/o verdict (unvetted).
+- R8053-8088 (Add MS 61574, 36 recs, 8 viewed): 1717-18 Dubois letters; interlinear plaintext on most, R8086 bare. partly_read volume row; per-key split not done.
+- R216-R284 (Barb.lat. 6956, 60 recs): Pallotto 1628; key by Biermann/Bosbach, DECRYPT files on R216-224; = CATALOGUE 236. duplicate.
+- R123-R153 (364C, 13): read (Lasry S364; nunzio1718). R62-R71 (Francia 64, 8): read, F64 key (damiata1624). R59: read. R28-R57 (Francia 22, 16): morosini1588. R13: read (cat. 241). R11: read (cat. 252). R113 (Spagna 6/II): S6 key held, unset. All 41 i.1025 records covered; docs scanned.
+- R5042-R5135 (Uppsala E 379 G, 48 recs; viewed 3): glossed 19th-c. copies of Camerarius to Oxenstierna; unglossed ones = camerarius1625 (in progress). partly_read.
+- R8396-8404 (Add MS 4200, 8): Conde 1655, plaintext above, key R8405+R8406 (Tomokiyo). read.
+- R8146-R8165 (Add MS 38238, 19; viewed 8146, 8149, 8154, 8160): Liverpool Papers 1803, plaintext interlined. read.
+- R8383, R8385 (IOR/E/4/861): East India Company letter book 1753, clear text. not_cipher.
+- R3826,3828,3830,3832,3870,3873,3875,3882,3883,3892,3903 (SP 53): cipher with contemporary decipherment copy, Tomokiyo survey; read.
+- R3833-3836, 3842, 3856 (SP 53/11, 13, 15): clear letters; not_cipher.
+- R3880, R3881 (SP 53/16 nos. 78-79): = targets/sp53, attempted open; duplicate. R3957 (SP 53/22 ff. 52-53): targets/sp53 f. 52; duplicate.
