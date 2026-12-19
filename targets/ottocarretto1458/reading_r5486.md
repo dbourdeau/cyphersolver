@@ -1,0 +1,7 @@
+# R5486: reading
+
+From the edition of Jakub Frąckiewicz (`outside_KubaFracek_2026-12-17/edition.txt`, rows joined, MIT licence), in this repository's marks: `{clear}` words written in clear in the letter; `{+x}` a letter the reader supplied and `{-y}` the clerk's letter he replaced (a one-letter emendation inside a word read from the cipher); `[...]` a hole; `[word?]` a doubtful word; `[sign = X]` a word or name sign read with its value. One AI-assisted reader made the sign lists; there is no blind second transcription.
+
+## Reading
+
+{Post data.} Queste lit{+t}ere et d'eheri participarete con el reverendisi{+m}{-l}o monsignore de Pavia, et insieme con la sua reverendisima signoria [...]derete de porgerle ad la papa, et tuto se fatia con quel{+l}o meg{+l}{-c}iore et discre{+t}{-s}o modo che parera ad soa signoria et ad voi. Et vog{+l}iate voi stare atento et solicito con ogni vostro sentimento et industria de scrutare et sentire tucto quel{+l}o se agitara per lo papa et lo Re de Ragona circa questo fac{+t}{-s}o de Senesi, q{+ua}nto sotilmente ve sia pos{+s}ibile, et avisarce continuo, et havere sempre bona cura non esere captato d'alc{+u}{-t}no in l{+e}{-l} parole che siano poi referite dove non bisogna. Havete facto bene comunicare con lo oratorre de Senesi. Et cosi facete per l'avenire con b{+on}{-ob}a discreti{+on}{-ob}e et prudentia, dicendo et parlando in modo che 'l papa ne lo Re de Ragona ne altri posa darvi carico, etcetera. Et notate bene che homo e quelo Senese, imponendoli silentio, se ha testa da tenerlo, etcetera. {Data ut in litteris.}

@@ -20,7 +20,7 @@ Chinese text with punctuation; {x} doubtful code (reading or source); [?] unread
 
 ## 0467 | 11 October 1916 | Tokyo → Kunming (唐都督) | JACAR B03050090100 | sent 5.46 pm
 
-記念章及各個{钎}盒{侀}須九千五百元如訂祈匯款詳由嘉{悦}函呈刻寺入內閣成立武器或可有晝不日確定卽歸伸灰
+記念章及各個{钎}盒{侀}須九千五百元如訂祈匯款詳由嘉悦函呈刻寺入內閣成立武器或可有晝不日確定卽歸伸灰
 
 ## 0473 | 20 October 1916 | Tokyo → Kunming (唐督軍) | JACAR B03050090100 | sent 7.30 pm
 

@@ -85,7 +85,7 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "unknown",
+      "exists": "no",
       "found": "not found",
       "used": false,
       "where": "No matching reading in the sources listed in PRIOR_ART.md. Published comparison transcriptions and a general half-Atbash device are known."
@@ -159,8 +159,8 @@
       "notes": "claimed per-occurrence score -4.214; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"
     },
     "key": "partial",
-    "method": "key recovered from ciphertext-only",
-    "method_basis": "The May substitution fit yielded 13 letter assignments. After June was seen the two reversed halves explained all 13 with J K W Y omitted. The earlier Étoile table has a different alphabet.",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "We saw and transcribed the clear echo “pen. s. ces. à bi.” in the 6 June notice before fitting 30 May. The substitution search took only the May cipher groups as input, but the phrase was already known when we chose among the fits. Only after opening the 2 June image did we recognize that reversing two half-alphabets without J K W Y accounts for all 13 May letter values.",
     "contribution": [
       "transcription",
       "key recovered"
@@ -207,7 +207,15 @@
         "cipher_words": 12,
         "holes": 8,
         "read_share": 0.333333,
-        "translation": "6005_english.txt"
+        "translation": "6005_english.txt",
+        "reading_review": {
+          "grade": "B",
+          "by": "write-up agent for the maintainers, 13 Dec 2026 (AI, read the decryption and reading files only; did not check the image); not a person",
+          "reader_kind": "model",
+          "independent": false,
+          "date": "2026-12-13",
+          "note": "Read as sentences: Santé. Revi[ens] vite. T'aime pl[us] q[ue] jam[ais]; the closing tou pen veux bais care only suggests kisses and caresses. Four of 12 cipher groups read without a bracket; every other group is marked. The key is post hoc (the held-out test on 2 June failed, 2 of 10)."
+        }
       },
       {
         "doc": "6006",

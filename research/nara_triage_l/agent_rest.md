@@ -21,6 +21,9 @@ and declines them, and nothing in this slice changes that:
   naId 118201474). Outcome: none.
 - Number series on soldier mail to Geo. F. Frey, Barberton OH, Aug 1918 (61-396/61-513; M1194 roll 84 fr. 1512 and
   roll 231 fr. 0779). Outcome: none.
+  Retrieval: the case files for both numbers are in RG 165 entry A1 65 (NAID 305261, College Park); not digitised;
+  check the memo, enclosure/transcript and later correspondence there (suggested by minimumnz, issue #2028, 12 Dec
+  2026). WWI prior-art search (ww1ciphers.com, Lasry repository) not done.
 - Carmen Ornelas → Luz Navares, Mexico, code passage, Oct-Nov 1918 (M1194 roll 170 fr. 1494). Outcome: none.
 - Carrier pigeon killed in the Chocó with a message "not yet deciphered" (Panama Canal report; M1194 roll 81
   fr. 0689, M1474 rolls 1 and 3). This is a report, and no text is filed.

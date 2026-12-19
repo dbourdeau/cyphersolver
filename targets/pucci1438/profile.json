@@ -1,0 +1,264 @@
+{
+  "schema_version": 1,
+  "target": "pucci1438",
+  "title": "Puccio Pucci to Cosimo de' Medici at Ferrara, Florence, 21 Feb 1437/8, with copies of two letters of Neri di Gino Capponi (Pisa, Feb 1437/8): cipher words inside a clear text, read in part (catalogue 2566)",
+  "documents": [
+    {
+      "id": "map44_21",
+      "read": "read in part",
+      "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza XLIV, doc. 21, c. 21r-v",
+      "date": "21 Feb 1437/8",
+      "year": 1438,
+      "country": "Florence",
+      "route": "Florence -> Cosimo de' Medici at Ferrara (enclosing copies of Neri di Gino Capponi, Pisa -> Puccio Pucci)",
+      "places": {
+        "from": "Florence",
+        "to": "Ferrara"
+      },
+      "language": "Italian",
+      "pages": 2,
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment on the sheet: nothing over, beside or below the cipher runs on c. 21r-v (catalogue vetting 13 Nov 2026; images re-read 18 Dec 2026). The clear text around the runs gives the context."
+      },
+      "length": {
+        "tokens": 264,
+        "distinct": 26,
+        "unit": "symbols",
+        "measured": true,
+        "file": "cipher_runs.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "ASF MAP IIIF images 43 and 44 (1272 x 1778 px), transcribed by Joshua Wicoff with OpenAI ChatGPT (supplement 1.0, doi 10.5281/zenodo.25364206)",
+        "image_quality": "fair",
+        "notes": "Contributed transcription of the whole sheet, clear and cipher. Fifteen of the 27 runs compared sign by sign with the images in review (18 Dec 2026): all agree; the x/lambda distinction is the weak point (G26 position 12, G21 position 216). The verso runs were classified by a reader who knew the recto key."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "Letter cipher in invented signs (forms like Greek capitals, L, X, Z, H, a lambda, a fork, three dots) for words inside a clear letter, with homophones for a, u, o and s; and a few numbers (40, 42, 43, 14, 78) standing for persons or powers.",
+    "symbol_kind": "symbols",
+    "distinct_symbols": 26,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true,
+      "max_per_vowel": 3,
+      "max_per_consonant": 2,
+      "per_letter": {
+        "a": 3,
+        "u": 2,
+        "o": 2,
+        "s": 2
+      }
+    },
+    "nomenclator": {
+      "present": true,
+      "entries": 5,
+      "kinds": [
+        "names"
+      ],
+      "unread_groups": 8
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "notes": "distinct_symbols counts the sign classes of cipher_runs.txt (key.tsv rows). Sign k (one use) has no value. The numbers are written in ordinary figures in the clear text, not inside the runs; whether all eight are designations is not settled (edition/numbers.tsv)."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "No reading found: DECODE (Puccio, Capponi, 1437, 1438: no Florentine record), Tomokiyo italian.htm, Ross 1910, the Lasry folders (catalogue vetting 13 Nov 2026); web search 18 Dec 2026. The contributor published his reading on Zenodo on 17 Dec 2026, the day before the issue.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "crib"
+    ],
+    "attack": "crib",
+    "human_role": "Joshua Wicoff directed the work and reviewed the readings; OpenAI ChatGPT (GPT-6 family, Codex Work Mode) transcribed, fitted the key, tested, researched and drafted (his account, issue #2664). The project's review (18 Dec 2026, a Claude model) reproduced the key output, checked fifteen runs and the dates on the images, and recounted.",
+    "tools": [
+      "contributor's homophonic search scripts (JavaScript solve.js, Python replay.py), fifth-order Italian statistics from Machiavelli and Alberti (Wikisource)",
+      "recto-to-verso transfer test with a frozen key",
+      "review: a separate key-application script over edition/passages.tsv; IIIF crops at 2-4x"
+    ],
+    "models": [
+      "OpenAI ChatGPT, GPT-6 family, Codex Work Mode (contributor; exact model id not given)",
+      "claude-opus-5-5 (review, 18 Dec 2026)"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-17",
+    "last_date": "2026-12-18"
+  },
+  "solution": [
+    {
+      "date": "2026-11-13",
+      "kind": "access",
+      "what": "Lead from Malcolm McBratney's b174 backfill sweep (PR #495), promoted as catalogue 2566 (PR #527): ASF MAP XLIV doc. 21, images 43-44 by IIIF, bare, about 20 cipher groups and code numbers.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "transcription",
+      "what": "Joshua Wicoff (with ChatGPT): whole sheet transcribed semi-diplomatically from the two IIIF images; 27 cipher runs, 264 sign positions in 26 classes; eight possible code numbers and fourteen other marks listed separately (supplement 1.0).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "solver",
+      "technique": [
+        "language-model scoring",
+        "crib testing",
+        "contextual inference",
+        "repeat/pattern analysis"
+      ],
+      "what": "Contributor: homophonic key fitted on the recto (218 positions) with Italian n-gram scores, repeated signs and the clear text around the runs (la platica in cipher against 'La pratica della pace' in clear). Key fixed with 216 of 218 recto positions assigned.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "prediction",
+      "technique": [
+        "other"
+      ],
+      "what": "Contributor: the six verso runs transcribed and locked, then decoded with the recto key unchanged: 45 of 46 positions, magra, adare, dare, celadra, listieno?ermi, darebbeparma. Not blind: the transcriber knew the key.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "reading",
+      "technique": [
+        "manual reconstruction",
+        "contextual inference"
+      ],
+      "what": "Contributor: f inferred at positions 46 and 248, sign 216 reclassified (manzo -> marzo), sign k left open; whole sheet read and translated (edition/italian.txt, english.txt); published on Zenodo, doi 10.5281/zenodo.25364206.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Review (round 16, issue #2664): a separate script applied edition/key.txt to the 27 runs; all 27 equal the contributor's literal, 263 of 264 positions with a value. Fifteen runs (G01, G03-06, G08, G13-17, G24-27) compared sign by sign with IIIF images 43-44 at 2-4x: all agree; G26 position 12 has the x form, not the lambda read.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Dates of the two copied letters read on image 43: 'In pisa adi xvi[i]ij d Febr 1437' and 'In pisa adi xviiij di Febr 1437' (Florentine style, Feb 1438); the catalogue's 'Oct 1437' from Lombardy corrected.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "literature search",
+      "what": "DECODE, Tomokiyo, Ross 1910 and the Lasry folders (catalogue vetting of 13 Nov 2026) and a web search: no earlier reading of doc. 21.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "No decipherment exists on the sheet or elsewhere. The letter key was fitted to the 27 cipher runs with Italian statistics and the clear text around them, which gives cribs (la platica / 'La pratica della pace', fermi / 'fermo'); a recto key fixed before the verso runs read them unchanged at 45 of 46 positions.",
+    "key_evidence": "Recto-to-verso transfer within the contributor's project: the frozen recto key gave magra, a dare, dare, ce la d[a]ra and darebbe parma on the six verso runs, which fit the clear verso text. The transcriber knew the key, so it is not blind.",
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "sender or date identified",
+      "catalogue correction"
+    ],
+    "fraction_read_method": "measured",
+    "fraction_read_source": "reading.md, README strict word rule recounted in review (18 Dec 2026): 56 cipher words (edition/words.tsv segmentation), 8 holes (5 words with a letter supplied, f?ede, marzo, fermi): 48 of 56. The contributor's figure is 263 of 264 sign positions with a value.",
+    "fraction_read": 0.857,
+    "codes_open": {
+      "open": 5,
+      "total": 5,
+      "tokens_open": 8
+    },
+    "verification": [
+      "historical consistency",
+      "key confirms"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "wicoff",
+        "role": "solution",
+        "note": "transcription of the sheet, key and reading of the 27 cipher runs, translation, with OpenAI ChatGPT under his direction; supplement 1.0 on Zenodo (doi 10.5281/zenodo.25364206, CC BY 4.0); issue #2664",
+        "date": "2026-12-17",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2664"
+      },
+      {
+        "who": "mcbratney",
+        "role": "new cipher",
+        "note": "lead MAP XLIV doc. 21 from the b174 backfill sweep (PR #495), promoted as catalogue 2566",
+        "date": "2026-11-12",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/495"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "G04 position 47 (sign k), 'f?ede'",
+        "blocker": "illegible",
+        "detail": "A dark cluster or overwritten fork, possibly a cancellation; needs the original or a sharper photograph."
+      },
+      {
+        "item": "Code numbers 40, 42 (four uses), 43?, 14?, 78 (two uses)",
+        "blocker": "open-codes",
+        "detail": "No code list and no other letter in this cipher known; identities offered by the contributor (e.g. Piccinino for 40) are conjectures."
+      },
+      {
+        "item": "marzo (G21, sign 216) and fermi (G26, position 248 f and the twelfth sign)",
+        "blocker": "illegible",
+        "detail": "Rest on the x/lambda distinction and an inferred f; at 1272 px the two forms are not always told apart."
+      },
+      {
+        "item": "Letters the writer omitted: l[i]centia, scr[i]ctura, dond[o]lare, g[i]ornata, d[a]ra",
+        "blocker": "too-short",
+        "detail": "Written so on the sheet; the sense is clear, but the strict rule counts them as holes."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "map44_21",
+        "label": "Puccio Pucci to Cosimo de' Medici, Florence, 21 Feb 1437/8, with copies of Neri Capponi's letters (MAP XLIV doc. 21)",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "reading.md",
+        "language": "it",
+        "state": "read in part",
+        "read_share": 0.857,
+        "cipher_words": 56,
+        "holes": 8,
+        "summary": "Pucci sends Cosimo, at the Council in Ferrara, copies of two letters from Neri Capponi at Pisa and his own news: the negotiation (la platica) between the Pulito and Furioso, a marriage alliance (il parentado), getting Pera or Chafa, peace talks to be kept in suspense with a day set in March, and that he 'would give even Parma'. The cipher hides the key words of each sentence.",
+        "reading_review": {
+          "grade": "B",
+          "by": "the review reader (a Claude model, round 16, 18 Dec 2026): a model reading, not a person, and not independent of the contributor's model-assisted work",
+          "date": "2026-12-18",
+          "note": "Each run read in its clear sentence against the English: the cipher words fit the syntax around them (non muova sanza sua l[i]centia; che non si possa inpacare di Toscana; la platica del Pulito con Furioso; ma darebbe Parma). Coherent, but raw: several words are literal or emended (conclusone, dond[o]lare, g[i]ornata), G04 is incomplete, and the clear text itself has many doubtful places."
+        },
+        "note": "read_share by the strict word rule over the cipher runs only; the clear text is not counted. Codes counted apart."
+      }
+    ],
+    "key_file": "key.tsv",
+    "notes": "Contributed by Joshua Wicoff (issue #2664). Filed as read in part: 48 of 56 cipher words by the strict rule, every gap blocked from outside (illegible spot, open codes, writer's omissions). Dates of the copied letters corrected to Pisa, Feb 1437/8. No reading_review by a person."
+  }
+}

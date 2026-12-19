@@ -1,0 +1,1 @@
+In telegram number three which follows, I present [a summary of] the instructions of the American government, according to Nabuco’s telegram of 30 May. The topics [are] numbered so that we can refer to each one later.

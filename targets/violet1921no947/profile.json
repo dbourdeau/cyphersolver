@@ -1,0 +1,235 @@
+{
+  "target": "violet1921no947",
+  "schema_version": 1,
+  "title": "VIOLET no. 947, Berlin to Moscow, 7 January 1921",
+  "documents": [
+    {
+      "id": "6712",
+      "read": "read in part",
+      "shelfmark": "Central Military Archive, Military Historical Bureau, Warsaw, NDWP Division II, I.301.8.660, part 7, f. 846 (PDF p. 6, lower dispatch) and ff. 856–858 (PDF pp. 16–18, Toruń).",
+      "date": "1921-01-07",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin → Moscow (Kopp relay; body opens OT LAPINSKOGO)",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 4,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Service headings, closing check figures and signature are in clear. No period decipherment or matching clear dispatch was located in the sources checked."
+      },
+      "length": {
+        "tokens": 891,
+        "distinct": 26,
+        "unit": "letters",
+        "measured": true,
+        "file": "6712/ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://wbh-wyszukiwarka.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_7.pdf#page=6",
+        "notes": "Two cipher copies of one wire. The typescript has 864 alphabetic positions. The 907-position measurement describes trial B, with 891 letters and 16 masks. The three separately frozen station transcriptions link from sources.tsv."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Single ragged columnar transposition of Latin-script Russian, with a fitted 28-column permutation for the two-witness trial B under the VIOLET indicator.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": "unknown",
+    "key_order": "not applicable",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "Catalogue and earlier Warsaw vetting found no same-serial running reading. Unchecked archives and saved-query limits are listed in PRIOR_ART.md."
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Andrew Beling directed the project work with AI agents.",
+    "models": [
+      "Sol high"
+    ],
+    "tools": [
+      "Ciphertext-only columnar search with a masked Russian tetragram model; language resources and prior transposition work credited in PRIOR_ART.md."
+    ],
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12"
+  },
+  "solution": [
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "Read the lower typescript and matched the Toruń station copy through the identical service serial and overlapping groups.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "what": "The continuous 864-letter typescript and the exploratory padded 907-position input produced no connected reading in the initial tests.",
+      "result": "failed",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "Independently transcribed all three station sheets before consulting the typescript, indexed differences and constructed 902-, 907- and 912-position alternatives.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "what": "Screened four trial streams, then refit the selected 907-position B trial at width 28 without a plaintext crib. Retained all other outcomes.",
+      "result": "partial",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "what": "Nineteen equal-budget shuffles at the selected reconstruction and width scored below the observed fit. These are retrospective comparisons.",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "what": "Segmented all 907 positions from the fitted row, distinguished exact lexical spans from restorations and compared tied conjectures.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "what": "Rebuilt the masked trial, replayed its inverse, checked both literal renderings and replayed the selected search and its 19 controls.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "The complete permutation for the selected 907-position trial was fitted using its collated cipher groups and Russian language scoring, without a crib for this dispatch. The source length and historical order remain conditional on that trial.",
+    "key_file": "key.json",
+    "contribution": [
+      "transcription",
+      "decipherment with ambiguous key"
+    ],
+    "fraction_read": 0.6,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "replay.py checks 66 exact of 110 proposed lexical occurrences in evidence/WORDS.txt. Including the three emended abbreviations as extra holes would give 66/113. The 44 restored or conjectural occurrences are holes. Protocol, abbreviations, X and the isolated T are measured separately.",
+    "verification": [
+      "key confirms",
+      "matched control",
+      "statistical test"
+    ],
+    "validation": {
+      "date": "2026-12-12",
+      "verdict": "not applicable",
+      "notes": "The standard substitution pairs test does not apply to this permutation. The separate 19 fixed-width matched refits are retrospective with no selection-adjusted claim."
+    },
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "ajbeling",
+        "role": "solution",
+        "date": "2026-12-12",
+        "note": "With AI agents, collated the two copies and recovered a partial reading of no. 947 from the selected cipher trial."
+      },
+      {
+        "who": "bourdeau",
+        "role": "identification",
+        "note": "Catalogued this dispatch as 6712."
+      },
+      {
+        "who": "gemini4carbon",
+        "role": "pointer",
+        "note": "tttzqw with Gemini 4 Carbon supplied the published Stomoniakov method and reusable Russian language resources. The no. 947 order was fitted separately."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "6712",
+        "label": "Catalogue 6712 · VIOLET no. 947 · Berlin → Moscow · 7 January 1921",
+        "state": "read in part",
+        "language": "ru",
+        "transcription": [
+          "6712/typescript-p06.txt",
+          "6712/torun-p16.txt",
+          "6712/torun-p17.txt",
+          "6712/torun-p18.txt",
+          "6712/ciphertext.txt"
+        ],
+        "decryption": [
+          "6712/decryption.txt",
+          "6712/strict-latin.txt",
+          "6712/strict-ru.txt"
+        ],
+        "reading": "6712/reading-ru.md",
+        "translation": "6712/translation-en.md",
+        "summary": "The report says the Polish government would delay its Entente decision until after the Paris meetings. It discusses Polish–Russian relations, the Riga preliminary treaty and the Soviet victory over Wrangel in relation to a change in French policy.",
+        "note": "66 of 110 proposed lexical occurrences are exact. This is the reading of the fitted trial; supplied words and unresolved phrases remain marked.",
+        "cipher_words": 110,
+        "holes": 44,
+        "reading_review": {
+         "grade": "B",
+         "by": "PR review of #2112 (AI agent, for the maintainers); not a person",
+         "reader_kind": "model",
+         "independent": true,
+         "date": "2026-12-13",
+         "note": "Read reading-ru.md and strict-latin.txt as Russian: the four paragraphs (Polish postponement of the Entente decision, Paris agenda, Riga negotiations, Soviet victory over Wrangel) are coherent with 44 of 110 spans restored or conjectured; replay.py reproduces 66/110, the masked trials and the archived scores (1.17249 vs best shuffle -0.19064). The 907-position stream is a constructed trial and the shuffles are retrospective. Scans and the annealing search not rerun. B."
+        },
+        "read_share": 0.6
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Original cipher body, length and closing check",
+        "blocker": "workable",
+        "detail": "The 864-position typescript and Toruń station sheets leave the p. 16 extra slot, p. 17 repeated group and closing 4[2/7]907 unresolved. Settled only by an independent reception or sender copy, or by a further witness of the same wire; a search of other archive copies is still open."
+      },
+      {
+        "item": "Masked cells, overwritten clusters and several nonmatching groups",
+        "blocker": "illegible",
+        "detail": "The photographs and parallel witness were collated. Preserve 16 question marks, the 19 unassigned X cells and the stray T. Their presence in the fitted stream does not establish their transmitted function."
+      },
+      {
+        "item": "Opening wording, the Entente qualifier, the French treaties clause and other edited spans",
+        "blocker": "workable",
+        "detail": "Several readings tie under the fixed fit. These are restorations, not missing material: a cleaner parallel text, a contemporary decipherment, or a further blind test of the tied readings could distinguish the alternatives and test the remaining restorations."
+      }
+    ]
+  }
+}

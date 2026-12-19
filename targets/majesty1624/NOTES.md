@@ -22,9 +22,9 @@ named. The report deals with Gabriel Bethlen, the peace with the Emperor, money 
 
 ## System (`key.tsv`)
 
-A homophonic alphabet of two-digit numbers, a word code of 4-digit numbers (1410 Herr, 2638 schreiben, 1628 Jenner,
+A homophonic alphabet of two-digit numbers, a word code of 4-digit numbers (1410 Herr, 2638 schreiben, 1628 a month name (read Jenner at first, Iunium? on a second look: open),
 1007 feind, 1853 macht), doubled letters for short words (ZZ mir, Yy zu, Pp er, Gg dass, LL der, aa do) and two single
-numbers for words (11 = zu, 71 = dz).
+numbers for words (11 = zu, which stands three times on line 3, and 71 = dz).
 
 Letters: a 6/9/15, c 8, d 12/36/60, e 13/19, f 14/20, g 24, h 25, i 26, k 30, l 31, n 42/45/51, o 43, r 49, s 50/56/59,
 t 63/69, u/ü 61, v 70, w 62 (or s), z 77. Unknown: 27, 32, 65 (one occurrence each).
@@ -55,12 +55,21 @@ probable, meaning unclear.
 Reading of the cipher passage (normalised; [ ] = restored, ? = uncertain):
 
 > Nun kan E. M. ich mit grundt der Warheit berichten, dz der löbliche Herr mir absonderlich zu botten? e? nehmen?, der meldet
-> auch zu schreiben zugelassen, dieweil er, dass zu ?e? wünden? würde, do wolte er … den künfftigen Jenner mit hülff … und …
+> auch zu schreiben zugelassen, dieweil er, dass zu ?e? wünden? würde, do wolte er … den künfftigen [Jenner or Iunium: month open] mit hülff … und …
 > er macht …, des … als dan … feind … auffs eüsserst verfolgen helffen.
 
 Summary: the writer assures "E. M." that a "worthy lord" has allowed him to write, and that, if something comes about, this
-lord means next January, with help, to pursue the enemy to the utmost. Drawn from the glosses and our decode; the clear text
+lord means, in the coming month (January in the first reading, June on a second look: open), with help, to pursue the enemy to the utmost. Drawn from the glosses and our decode; the clear text
 around the passage is not transcribed.
+
+## Corrections and doubts from a second look at scan 412 (issue 2232, 14 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all internal) compared lines 1-8 of scan 412 (19 runs, 77 numbers) with `transcription.txt`; the run numbers agree in all 19 runs (412.01 differs only as he flags below), and `decryption.txt` gives his key-output column. A second look here at scan 412 settled two points; no letter value changes.
+
+- **11 = zu stands three times on line 3**, not twice: after "auch", after 2638 and after Gg. The earlier text said twice. Corrected in `key.tsv` and `transcription.txt`.
+- **The gloss over 1628 (line 5) looks like Iunium (June), not Jenner**, on both looks ("Iunium mit Hulff", read with some doubt). The earlier reading Jenner ("next January") is dropped; the month stays open until a person has read the gloss. The reading of the passage, its summary and `key.tsv` carry the month as open. No letter value depends on it.
+
+Open doubts, recorded and not applied: 412.01 may be Ii? or Ji? rather than 31 or 71; the 50 of 412.14 ("als") may be 50? (perhaps 90 elsewhere); the group "f6" before 412.09 and before 1007 may be a looped b. The three unvalued numbers (27, 32, 65) and his reading of 412.07-08 stay uncertain, so the 83% on the unglossed runs stands.
 
 ## Validation
 

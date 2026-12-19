@@ -1,0 +1,29 @@
+# Witnesses and replay
+
+The Sächsische Landesbibliothek – Staats- und Universitätsbibliothek Dresden holds Mscr.Dresd.J.345. The official International Image Interoperability Framework manifest gives canvas 502 for the facing alphabet, f. 248v, and canvases 505–507 for ff. 250r–251r. The numbers 250 and 251 are visible on the rectos, and the manifest and facing-page sequence identify f. 250v. The library labels the digitization Public Domain Mark 1.0. [Manifest](https://iiif.slub-dresden.de/iiif/2/479379637/manifest.json) · [Alphabet, f. 248v](https://digital.slub-dresden.de/id479379637/502) · [f. 250r](https://digital.slub-dresden.de/id479379637/505) · [f. 250v](https://digital.slub-dresden.de/id479379637/506) · [f. 251r](https://digital.slub-dresden.de/id479379637/507).
+
+Larry Beck and Sonny Panesar read ff. 249r–249v and the opening four lines of f. 250r in November 2026. The source and replay of that reading were recorded in their integration. The present work starts below the seven planetary drawings on f. 250r. Andrew Beling, with AI agents, contributes the continuation. The historical alphabet on f. 248v supplies the values throughout. [November submission](https://github.com/dbourdeau/cyphersolver/issues/787) · [Integration #848](https://github.com/dbourdeau/cyphersolver/pull/848).
+
+Sol high transcribed 20 physical rows as numbered visual signs. The first-pass image transcription was hashed locally before applying the filed key, with the existing four-line opening already known. The additional 30 rows were transcribed with the key known. The manifest [FROZEN_INPUTS.sha256](FROZEN_INPUTS.sha256) preserves the digests of the four copied inputs from the first pass. One reader made both initial passes. An independent sample is recorded below. [Plan](PLAN.md) · [Glyph conventions](TRANSCRIPTION_NOTES.md) · [Frozen signs](transcription_frozen.tsv) · [Later signs](post_key_transcription.tsv).
+
+The glyph bridge follows the manuscript alphabet order and maps to the filed key. A direct replay with `python3 -I targets/dresdenj345/replay.py` compares all three literal tables and repeats the original exact-word diagnostic. The frozen function-word test gives 39 matches against at most 9 in 1,000 shuffles. The 30 later lines are outside that diagnostic. The first 50 rows contain 1,434 alphabetic sign positions, including five with unresolved or alternate shapes in the filed literal. Roman numerals and drawn marks have their own tags. The repository replay adapter treats alternative values as holes and aligns each row against the filed literal, with long s folded to s for the comparator. [Filed key](../key.tsv) · [Glyph bridge](glyph_bridge.tsv) · [First literal](literal.tsv) · [Later literal](literal_supplement.tsv) · [Score](score.txt) · [Sign checks](adjudication.tsv).
+
+The 1533 Cologne edition of Agrippa’s *De occulta philosophia* II.14 gives the corresponding zodiacal list in the same order. It offers *Barbiel* at the uncertain eighth name. The manuscript’s `Aduachiel` and `Dambiel` stay as lettered. The 1651 English edition of III.24 has the closer variants *Advachiel* and *Cambiel*. The printed comparanda were consulted after the initial sign replay. [Agrippa II.14, pp. CXXXII–CXXXIII](https://tile.loc.gov/storage-services/service/rbc/rbc0001/2009/2009gen12345/2009gen12345.pdf#page=148) · [Agrippa III.24](https://www.esotericarchives.com/agrippa/agripp3b.htm).
+
+## Independent image sample
+
+A second Sol high reader recorded [shape tokens](cold_signs.tsv) from eleven lines before consulting the earlier transcript or key. The [shape correspondence](cold_bridge.tsv) permits ambiguous forms. Of 277 positions, 257 agree after grouping variant shapes, 19 have compatible but uncertain shapes, and one was missed on the second reader’s first pass. At f. 251r.22 enlargement shows the missing e immediately before the final n in geſchehen. The comparison inserts an explicit omission at position eight. The first transcript stands.
+
+The [follow-up image readings](second_reading.tsv) favor short s in the two s/t alternatives and u in lauander. The filed alternatives stay visible. The plant’s modern identity remains uncertain. The sample checks an application of the manuscript alphabet and makes no claim of an independent key recovery.
+
+From this folder run `python3 -IB collate.py .` to reproduce the [position table](cell_collation.tsv). The script prints the counts separately on standard error.
+
+## The drawing and the end of the lunar section
+
+[Canvas 508, f. 251v](https://digital.slub-dresden.de/id479379637/508) shows a figure labelled *Caracter.* after the last line of the recto. The twelve cipher lines beneath it end above a large ruled blank. A Sol high reader used the known alphabet convention and recorded the [signs](verso.tsv) before running the [literal replay](verso_literal.tsv). The two uncertain initials and a dark mark are recorded in the [adjudication table](adjudication.tsv). The label, drawing and stray mark are outside the 372-letter count.
+
+The [verso test](verso_plan.md) admits only groups bounded by visible dividers. It gives 24 matches in 63 groups, against at most four in 1,000 shuffled alphabets. The twelve rows use the same key. The full continuation comprises 62 rows and 1,806 positions, seven flagged. [Conventions](verso_notes.md) · [Results](verso_score.txt)
+
+[Position count](positions.txt) follows the three sign tables in order. Each row retains the sign numbers of one cipher line. Alternatives share one position. Dividers, graphical marks and clear lettering are excluded.
+
+A separate Sol high reader transcribed the twelve lines on f. 251v before consulting the first transcript. The two readings agree on 370 of 372 positions and leave the same two initials open at lines 2 and 4. This comparison is separate from the eleven-line sample on the preceding three pages.

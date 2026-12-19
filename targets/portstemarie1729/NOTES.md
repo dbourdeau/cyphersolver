@@ -102,6 +102,18 @@ brackets now mentions supplied letters; the file header shown lower on the page 
 at the next build. The audit script now gives 4 of 83 words. `v2_score.py` hole rate: whole file 0.199 before, 0.193 after
 (the header is scored with the text); the reading line alone 0.259 before, 0.286 after. The profile figures were not changed.
 
+## Second look at p. 5 (issue 2377, 15 Dec 2026)
+
+Craig Vander Galien (issue #2377, 14 Dec 2026; Gemini and OpenAI Codex as tools under his direction, all model work internal; he reports reviewing the check) compared all 13 lines (141 groups) with `ct_p5.txt`. He agrees with 138 entries after revisiting L3.2 (`163`; his first pass had `103`; `ct_p5.txt` already has 163). Three places differ, and he proposes no key value:
+
+1. **L6.10**: `754` (*n*) in place of `254`; the angular turn is the same as the 754 on L12.
+2. **L9.11**: `926` in place of `726`; the head turns back down on the left and the tail drops well below the other figures. The value is *que* in *dit ce que je pouvois faire*.
+3. **L6.1**: `214` for `274`; the middle figure has a short tick like the next 1, unlike the wide 7 in 278 on L3. The group stays open.
+
+The same leaf in `newcastle1729` already has both L6 readings; Andrew Beling's discussion there keeps 726 on the sheet and suggests *que* from the context. With `pairs_A.tsv` and `pairs_B.tsv` alone the direct count would go from 116 of 141 to 117 with 754 and to 118 with 926 as well. Our look (15 Dec 2026, an AI agent for the maintainers, one reader, crops of L1.3, L3, L6.1, L6.10, L9.11 and L12 from the Huntington IIIF image) : L6.10 shows a 7 with an angular turn and no bottom bar, the same as 754 on L12 (agrees with him); L6.1 shows 2, a tall stroke with a flag like the 1 of the next group, then 4 (agrees with 214); L9.11 shows a hooked head and a long tail like a 9 (agrees with 926 at that crop; it is a close call and Beling read 726).
+
+Not applied: `ct_p5.txt`, `texts/key.md`, the counts and the read share are unchanged (116 of 141, 0.823). If L6.10 and L9.11 are accepted, 754 = n and 926 = que are already rows of the key, so the count would be 118 of 141 (0.837), still well short of 95% of the groups, so the class would not change; 214 has no key value, so it would stay open as 274 is.
+
 ## Remaining gaps
 
 - 18 tokens (15 codes) filled from context only, counted as holes: 805 obligation, 585 ig (2), 275 dans (2), 222 conduite, 816 ordre (2), 666 lu, 1118 (trouver or tain, see above), 689 m, 460 fe, 84 apres, 1152 vos, 1210 six, 285 di, 711 maine, and 1250 as separator - blocker: open-codes; none is glossed in the siblings transcribed here; the duplicate folder finds glosses for 84 and 816 in other letters (not re-checked on the images), for 275 and 666 by reading a digit differently or from a blotted group, and none for the others

@@ -116,6 +116,15 @@
    "kind": "verification",
    "what": "PR review on merge (Claude Opus 5.5 for Daniel Bourdeau): method changed from external key to adjacent plaintext (the glossed letters are siblings in the same bundle); the glosses credited.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Eight code groups on f. 60r compared with decryption.txt and transcription.txt: groups and values reproduced here (547, Q19, 520, 521, 518, D7, D19, 543); his shape remarks (loop of Q19, angular 7) not checked against the scans; no change (issue #2375, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -153,6 +162,13 @@
     "role": "key or decipherment used",
     "note": "the glosses written at the time over Ferducci's letters 2-2-9 (2 June 1532) and 2-2-24 (18 Sept 1532), HHStA Türkei I, from which the code values were taken",
     "date": "2026-10-27"
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: eight code groups compared with decryption.txt and transcription.txt; no change",
+    "date": "2026-12-15",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2375"
    }
   ],
   "gaps": [

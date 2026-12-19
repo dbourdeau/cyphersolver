@@ -1,210 +1,589 @@
 {
-  "schema_version": 1,
-  "target": "gonzalez1916",
-  "title": "Arnulfo Gonzalez to Alvaro Obregon, Durango cipher telegram No. 8 on recruitment and supplies, 8 May 1916 (catalogue #5760)",
-  "documents": [
-    {
-      "id": "unm-fapecft-505-f37-39",
-      "read": "read",
-      "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Alvaro Obregon, inventory 79, fols. 37-39, UNM item 505; catalogue 5760",
-      "date": "8 May 1916",
-      "year": 1916,
-      "country": "Mexico",
-      "route": "Arnulfo Gonzalez (Durango) -> Alvaro Obregon (Ciudad Juarez, Chihuahua)",
-      "places": {
-        "from": "Durango",
-        "to": "Ciudad Juárez"
-      },
-      "language": "Spanish",
-      "pages": 3,
-      "cleartext_in_document": "separate passages",
-      "plaintext": {
-        "location": [
-          "none"
-        ]
-      },
-      "length": {
-        "tokens": 186,
-        "distinct": 54,
-        "unit": "code groups",
-        "measured": true,
-        "file": "transcription.txt"
-      },
-      "transcription": {
-        "by": "llm from images",
-        "source": "UNM Digital Repository / FAPECFT item 505 PDF (fols. 37-39 rendered at 300 DPI), logged in frames.tsv",
-        "image_quality": "good",
-        "notes": "Dual independent blind transcription (Pass A top-to-bottom, Pass B bottom-to-top right-to-left) with 186/186 agreement and 12.5x pre-decode audit plate of 18 regions."
-      }
-    }
-  ],
-  "system": {
-    "types": [
-      "homophonic"
-    ],
-    "summary": "4-band shifted-alphabet 2-digit numerical homophonic substitution (carranza1915 family): 01-26 starts at Q, 27-52 starts at J, 53-78 starts at S, 79-99 starts at V.",
-    "symbol_kind": "digits",
-    "distinct_symbols": 99,
-    "diacritics": {
-      "used": false
-    },
-    "homophones": {
-      "used": true
-    },
-    "nomenclator": {
-      "present": false
-    },
-    "nulls": {
-      "present": false
-    },
-    "key_order": "alphabetical",
-    "word_division": "none"
+ "schema_version": 1,
+ "target": "gonzalez1916",
+ "title": "Arnulfo Gonzalez, Pablo Gonzalez and Alvaro Obregon, five cipher telegrams in the QJSV table, April-May 1916",
+ "documents": [
+  {
+   "id": "unm-fapecft-505-f37-39",
+   "read": "read",
+   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Alvaro Obregon, inventory 79, fols. 37-39, UNM item 505; catalogue 5760",
+   "date": "8 May 1916",
+   "year": 1916,
+   "country": "Mexico",
+   "route": "Arnulfo Gonzalez (Durango) -> Alvaro Obregon (Ciudad Juarez, Chihuahua)",
+   "places": {
+    "from": "Durango",
+    "to": "Ciudad Juárez"
+   },
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 186,
+    "distinct": 54,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "UNM Digital Repository / FAPECFT item 505 PDF (fols. 37-39 rendered at 300 DPI), logged in frames.tsv",
+    "image_quality": "good",
+    "notes": "Dual independent blind transcription (Pass A top-to-bottom, Pass B bottom-to-top right-to-left) with 186/186 agreement and 12.5x pre-decode audit plate of 18 regions."
+   }
   },
-  "conditions": {
-    "prior_solution": {
-      "exists": "no",
-      "found": "not found",
-      "used": false
-    },
-    "inputs": [
-      "images",
-      "cleartext context"
+  {
+   "id": "5772",
+   "read": "read in part",
+   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 81, fols. 9–10, UNM item 507.",
+   "date": "1916-05-10",
+   "year": 1916,
+   "country": "Mexico",
+   "route": "Arnulfo González -> Álvaro Obregón",
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
     ],
-    "attack": "ciphertext-only",
-    "human_role": "Operator specified the archival target, pre-registered 75/25 holdout quarantine, and verification gates; AI agents transcribed, recovered the 4-band key on Training alone, and validated on Holdout.",
-    "tools": [
-      "Python 4-band shifted-alphabet coordinate-ascent solver under es-modern order-5/6 character LMs",
-      "tools/holdout/freeze.py, tools/holdout/measure.py, tools/holdout/check.py",
-      "docs/_validate.py, docs/_replay.py, docs/_check_profile.py, docs/_check_reading.py"
-    ],
-    "models": [
-      "Google Gemini"
-    ],
-    "sessions": 1,
-    "first_date": "2026-12-11",
-    "last_date": "2026-12-11"
+    "source": "No parallel decipherment established for this wire."
+   },
+   "length": {
+    "tokens": 151,
+    "distinct": 51,
+    "unit": "code groups",
+    "measured": true,
+    "file": "frozen/transcriptions/5772.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/507/download#page=9",
+    "notes": "Different wire from prior-art 5760, but same correspondent. Repeated end of folio 9 on top of 10, not new message text."
+   },
+   "places": {
+    "from": "Durango",
+    "to": "Ciudad Juárez"
+   }
   },
-  "solution": [
-    {
-      "date": "2026-12-11",
-      "kind": "transcription",
-      "what": "Dual independent transcription of fols. 37-39 (186/186 agreement) with 12.5x pre-decode audit plate and DigiCert RFC 3161 freeze of the 73.1%/26.9% Training/Holdout split.",
-      "result": "worked"
-    },
-    {
-      "date": "2026-12-11",
-      "kind": "statistics",
-      "technique": [
-        "frequency analysis",
-        "repeat/pattern analysis"
-      ],
-      "what": "Training-only diagnostics (N=136, V=51, IC=0.01917, max=6) ruled out monoalphabetic and periodic Vigenere/Nihilist (20/20 synthetic controls) and matched a ~55-code homophonic system.",
-      "result": "worked"
-    },
-    {
-      "date": "2026-12-11",
-      "kind": "solver",
-      "technique": [
-        "language-model scoring"
-      ],
-      "what": "4-band shifted-alphabet sweep (20/20 synthetic positive controls) recovered pure algebraic key (Q, J, S, V) on Training alone (125/136 verbatim letters); frozen with DigiCert RFC 3161 before unmasking Holdout.",
-      "result": "worked"
-    },
-    {
-      "date": "2026-12-11",
-      "kind": "verification",
-      "technique": [
-        "statistical test"
-      ],
-      "what": "One-shot unseen Holdout (50 tokens R09-R12) via tools/holdout/measure.py (9,999 controls): lex=0.7600 vs best_ctrl=0.5200, mean=0.1082 (z=+7.78, p=0.0001, 0/9,999, VALIDATED; check.py valid). docs/_validate.py verdict: pass (z=9.8 vs random, z=3.0 vs shuffled refit).",
-      "result": "worked"
-    },
-    {
-      "date": "2026-12-11",
-      "kind": "verification",
-      "technique": [
-        "statistical test"
-      ],
-      "what": "Exhaustive 26^4=456,976-key global uniqueness proof (QJSV #1 on both 136-token Training and 186-token full telegram) and 1,000 matched 4-band negative controls: token-order shuffle z=+10.08 (o2) / +9.82 (o5_ns), 54-code permutation z=+11.34 (o2) / +12.63 (o5_ns), 0/1,000 (p=0.001).",
-      "result": "worked"
-    },
-    {
-      "date": "2026-12-11",
-      "kind": "verification",
-      "technique": [
-        "plaintext matching",
-        "statistical test"
-      ],
-      "what": "Post-break sibling verification: UNM 506 fol. 38 (Obregon -> Trevino, 9 May 1916, clear Spanish + 4-band key RBHD) independently confirmed 13/13 repaired words verbatim (0 unconfirmed holes, 30/30 read); frozen QJSV applied zero-shot to #5766 (215 tokens, lex=0.7907, z=+17.84, o5=-1.5532) and #5772 (151 tokens, lex=0.7550, z=+16.57, o5=-1.4440).",
-      "result": "worked"
-    },
-    {
-      "date": "2026-12-11",
-      "kind": "literature search",
-      "what": "Write-up check (11 Dec 2026): a web search for a published text or reading of Gonzalez's telegram of 8 May 1916 (Canuto Reyes, Ceniceros, Contreras at San Juan del Rio) found background on the governor and on Calixto Contreras only, no telegram text. The UNM item pages state the rights as CC BY-NC-ND 4.0, so no crop of the scans is published on the write-up.",
-      "result": "failed"
-    }
-  ],
-  "outcome": {
-    "class": "read",
-    "key": "recovered",
-    "method": "key recovered from ciphertext-only",
-    "method_basis": "Pure 4-band shifted-alphabet key (Q, J, S, V) recovered from the 136-token Training slice alone and validated on the unseen 50-token Holdout slice (p=0.0001, z=+7.78).",
-    "key_evidence": "Pre-registered 9,999-control holdout (lex=0.7600, best_ctrl=0.5200, z=+7.78, p=0.0001, tools/holdout/check.py valid), docs/_validate.py pass (z=9.8 random, z=3.0 shuffled refit), exhaustive 26^4=456,976-key matched 4-band controls (QJSV #1; z=+10.08 token-shuffle o2, z=+12.63 54-code-perm o5_ns, 0/1,000, p=0.001), zero-shot QJSV confirmation on #5766 (215 tokens, z=+17.84) and #5772 (151 tokens, z=+16.57), and 13/13 slip confirmation in UNM 506 fol. 38.",
-    "contribution": [
-      "transcription",
-      "key recovered"
+  {
+   "id": "5524",
+   "read": "read in part",
+   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 73, fols. 5–6, UNM item 499",
+   "date": "1916-05-02",
+   "year": 1916,
+   "country": "Mexico",
+   "route": "Arnulfo González -> Álvaro Obregón",
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "length": {
+    "tokens": 184,
+    "distinct": 56,
+    "unit": "code groups",
+    "measured": true,
+    "file": "telegrams/5524/frozen/TRANSCRIPTION.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/499/download#page=5",
+    "notes": "The marked cipher runs follow the visual transcription. "
+   },
+   "plaintext": {
+    "location": [
+     "none"
     ],
-    "fraction_read": 1.0,
-    "fraction_read_method": "measured",
-    "fraction_read_unit": "words",
-    "fraction_read_source": "reading.md (12 ⟦...⟧ cipher spans): 30/30 cipher words confirmed (0 unread holes; 17/30 words = 56.7% and 172/186 tokens = 92.5% verbatim without [...] repair, and all 13 repaired words [14 marked units] independently confirmed verbatim by UNM 506 fol. 38).",
-    "verification": [
-      "matched control",
-      "statistical test"
+    "source": "No complete parallel plaintext identified for the credited passage."
+   },
+   "places": {
+    "from": "Durango",
+    "to": "Ciudad Juárez"
+   }
+  },
+  {
+   "id": "5766",
+   "read": "read",
+   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 80, fols. 28–29, UNM item 506",
+   "date": "1916-05-09",
+   "year": 1916,
+   "country": "Mexico",
+   "route": "Álvaro Obregón -> Arnulfo González",
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "length": {
+    "tokens": 215,
+    "distinct": 53,
+    "unit": "code groups",
+    "measured": true,
+    "file": "telegrams/5766/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/506/download#page=28",
+    "notes": "Full cipher body transcribed on 2026-12-11 by two separate model transcriptions checked against the scan (see the transcription header). The earlier collated excerpts are kept in frozen/VERIFIED_PASSAGES.txt."
+   },
+   "plaintext": {
+    "location": [
+     "none"
     ],
-    "validation": {
-      "date": "2026-12-11",
-      "verdict": "pass",
-      "model": "es-modern",
-      "score": -2.663,
-      "notes": "docs/_validate.py gonzalez1916 pass (186 read tokens, 54 types, polyphony 0.0; random keys -6.536 z=9.8, shuffled refit -2.997 z=3.0); --control returned weak (54-parameter unconstrained refit). Matched 4-parameter exhaustive 456,976-key controls (n=1,000): z=+10.08 (token shuffle o2) and z=+12.63 (54-code permutation o5_ns), p=0.001."
-    },
-    "provenance": "contributed",
-    "credits": [
-      {
-        "who": "impossiblebearclaw",
-        "role": "solution",
-        "note": "Ciphertext-only recovery of 4-band shifted-alphabet key (Q, J, S, V) on Training slice and pre-registered 9,999-control holdout validation.",
-        "date": "2026-12-11"
-      }
+    "source": "No complete parallel plaintext identified for the credited passage."
+   },
+   "places": {
+    "from": "Ciudad Juárez",
+    "to": "Durango"
+   }
+  },
+  {
+   "id": "5893",
+   "read": "read in part",
+   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 69, fol. 52, UNM item 495",
+   "date": "1916-04-28",
+   "year": 1916,
+   "country": "Mexico",
+   "route": "Pablo González (Durango) -> Álvaro Obregón (Ciudad Juárez)",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "length": {
+    "tokens": 15,
+    "distinct": 13,
+    "unit": "code groups",
+    "measured": true,
+    "file": "telegrams/5893/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/495/download#page=53",
+    "notes": "One transcriber from 150 and 400 DPI renders; all 15 digits legible; checked again on the scan on 18 Dec 2026 (nine signs in run 1, none lost). A leaf over the left edge hides the start of each line."
+   },
+   "plaintext": {
+    "location": [
+     "none"
     ],
-    "texts": [
-      {
-        "doc": "unm-fapecft-505-f37-39",
-        "label": "Durango cipher telegram No. 8 (8 May 1916, fols. 37-39)",
-        "transcription": "transcription.txt",
-        "decryption": "decryption.txt",
-        "reading": "reading.md",
-        "reading_section": "Telegram Body",
-        "translation": "translation.md",
-        "language": "es",
-        "state": "read",
-        "read_share": 1.0,
-        "cipher_words": 30,
-        "holes": 0,
-        "cipher_markup": "⟦⟧",
-        "reading_review": {
-         "grade": "A",
-         "by": "PR review of #1845 (AI agent, for the maintainers); not a person",
-         "date": "2026-12-11",
-         "reader_kind": "model",
-         "independent": true,
-         "note": "Spanish throughout (Canuto Reyes, Ceniceros, Contreras at San Juan del Rio, trigo, ganado, destroying harvests, reinforcing positions, treaties). All 13 bracketed slips are confirmed by Obregon's second encipherment on UNM 506 f. 38, checked on the scan."
-        },
-        "summary": "Durango Governor General Arnulfo Gonzalez Medina reports to War Minister General Alvaro Obregon that forces under Canuto Reyes, Severino Ceniceros, and Calixto Contreras at San Juan del Rio are ignoring headquarters' orders, recruiting men, seizing wheat and livestock, destroying harvests, and reinforcing advantageous positions despite existing treaties and agreements."
-      }
-    ],
-    "key_file": "key.tsv"
+    "source": "Obregón acknowledges the cipher report of a troop advance on 29 April (UNM item 496, PDF p. 54) without repeating it."
+   },
+   "places": {
+    "from": "Durango",
+    "to": "Ciudad Juárez"
+   }
   }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "4-band shifted-alphabet 2-digit numerical homophonic substitution (carranza1915 family): 01-26 starts at Q, 27-52 starts at J, 53-78 starts at S, 79-99 starts at V.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 99,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No earlier reading of these telegrams was found in the searches listed in PRIOR_ART.md. The full Narváez (2019) and Fabela volumes remain unchecked."
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "transcription",
+   "published key"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Operator specified the archival target, pre-registered 75/25 holdout quarantine, and verification gates; AI agents transcribed, recovered the 4-band key on Training alone, and validated on Holdout.",
+  "tools": [
+   "Python 4-band shifted-alphabet coordinate-ascent solver under es-modern order-5/6 character LMs",
+   "tools/holdout/freeze.py, tools/holdout/measure.py, tools/holdout/check.py",
+   "docs/_validate.py, docs/_replay.py, docs/_check_profile.py, docs/_check_reading.py"
+  ],
+  "models": [
+   "Google Gemini",
+   "OpenAI Codex (sign transcription, key fitting, readings and translations)",
+   "Anthropic Claude (checks against the images, regrouping by key, hole counts)",
+   "Gemini 4 Neon and GPT-6.2 Sol (two separate transcriptions of the full cipher bodies)",
+   "Anthropic Claude (transcription, reading and blind second reading of 5893)"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-11",
+  "last_date": "2026-12-18"
+ },
+ "solution": [
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "Dual independent transcription of fols. 37-39 (186/186 agreement) with 12.5x pre-decode audit plate and DigiCert RFC 3161 freeze of the 73.1%/26.9% Training/Holdout split.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "statistics",
+   "technique": [
+    "frequency analysis",
+    "repeat/pattern analysis"
+   ],
+   "what": "Training-only diagnostics (N=136, V=51, IC=0.01917, max=6) ruled out monoalphabetic and periodic Vigenere/Nihilist (20/20 synthetic controls) and matched a ~55-code homophonic system.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "solver",
+   "technique": [
+    "language-model scoring"
+   ],
+   "what": "4-band shifted-alphabet sweep (20/20 synthetic positive controls) recovered pure algebraic key (Q, J, S, V) on Training alone (125/136 verbatim letters); frozen with DigiCert RFC 3161 before unmasking Holdout.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "One-shot unseen Holdout (50 tokens R09-R12) via tools/holdout/measure.py (9,999 controls): lex=0.7600 vs best_ctrl=0.5200, mean=0.1082 (z=+7.78, p=0.0001, 0/9,999, VALIDATED; check.py valid). docs/_validate.py verdict: pass (z=9.8 vs random, z=3.0 vs shuffled refit).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Exhaustive 26^4=456,976-key global uniqueness proof (QJSV #1 on both 136-token Training and 186-token full telegram) and 1,000 matched 4-band negative controls: token-order shuffle z=+10.08 (o2) / +9.82 (o5_ns), 54-code permutation z=+11.34 (o2) / +12.63 (o5_ns), 0/1,000 (p=0.001).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Post-break sibling verification: UNM 506 fol. 38 (Obregon -> Trevino, 9 May 1916, clear Spanish + 4-band key RBHD) independently confirmed 13/13 repaired words verbatim (0 unconfirmed holes, 30/30 read); frozen QJSV applied zero-shot to #5766 (215 tokens, lex=0.7907, z=+17.84, o5=-1.5532) and #5772 (151 tokens, lex=0.7550, z=+16.57, o5=-1.4440).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "literature search",
+   "what": "Write-up check (11 Dec 2026): a web search for a published text or reading of Gonzalez's telegram of 8 May 1916 (Canuto Reyes, Ceniceros, Contreras at San Juan del Rio) found background on the governor and on Calixto Contreras only, no telegram text. The UNM item pages state the rights as CC BY-NC-ND 4.0, so no crop of the scans is published on the write-up.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "Added telegrams: Transcribed numerical signs and marked damage and adjacent clear passages. Preserved the sign strings before fitting.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "control",
+   "what": "Added telegrams: Scored held-out signs and 199 within-run shuffles per reserve and tested disjoint planted passages from Balmes.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "Added telegrams: Transcribed the numerical passages from the images, retaining uncertain digits. For OCR-screened wires, separately collated only the passages identified in the edition.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "control",
+   "what": "Added telegrams: Replayed the selected keys on reserved signs, shuffled signs and matched passages planted outside the model corpus.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Added telegrams: Applied impossiblebearclaw’s QJSV table (PR #1845) unchanged to every telegram of this folder.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "what": "Added telegrams: Regrouped the telegrams of PRs #1861 and #1883 by key (one table per folder), as the maintainers asked; classified every bracketed word as a slip, a damaged sign, lost letters or a variant and recorded its blocker; counted cipher words and holes per telegram with replay.py.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "transcription",
+   "what": "Added telegrams: Transcribed the full cipher bodies of the telegrams that PR #1883 had edited only in collated excerpts: two vision models transcribed each page independently, every disagreement was settled on the scan or by the table and the sense, and the whole body was read.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "what": "Merged the gonzalez1916-fapecft staging folder into this target; replayed every run, read the 3 added telegrams as Spanish sentences with their translations, and recounted: 121 of 138 cipher words over 4 telegrams.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 734 tokens, 72 types, es-modern order 4: reading -2.431 per letter; random keys -7.04 (z 12.9); key annealed onto shuffled ciphertext best -3.625 (mean -3.731, z 18.2); annealer on the real text -2.944. Verdict: pass.",
+   "result": "worked"
+  },
+  {"date": "2026-12-18", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 749 tokens, 72 types, es-modern order 4: reading -2.428 per letter; random keys -7.04 (z 12.9); key annealed onto shuffled ciphertext best -3.73 (mean -3.792, z 19.4); annealer on the real text -2.858. Verdict: pass.", "result": "worked"},
+  {
+   "date": "2026-12-18",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Added 5893 (Pablo González, 28 Apr 1916): 13 published tables of the correspondence tried; QJSV alone gives Spanish. One measurement under a locally hashed protocol: QJSV -4.603 vs best of 2,000 shuffled keys -6.026; rank 1 of 456,976 four-row tables, tied with 676 (rows 3-4 unused). Second reader blind to the first agrees on every letter. 1 of 3 cipher words read.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Pure 4-band shifted-alphabet key (Q, J, S, V) recovered from the 136-token Training slice alone and validated on the unseen 50-token Holdout slice (p=0.0001, z=+7.78).",
+  "key_evidence": "Pre-registered 9,999-control holdout (lex=0.7600, best_ctrl=0.5200, z=+7.78, p=0.0001, tools/holdout/check.py valid), docs/_validate.py pass (z=9.8 random, z=3.0 shuffled refit), exhaustive 26^4=456,976-key matched 4-band controls (QJSV #1; z=+10.08 token-shuffle o2, z=+12.63 54-code-perm o5_ns, 0/1,000, p=0.001), the same table deciphers three further telegrams of the exchange (5772, 5524, 5766), and 13/13 slip confirmation in UNM 506 fol. 38.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.8652,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "122 of 141 cipher words over 5 telegrams: 30/30 in 5760 (13 of them confirmed by the second encipherment; 17/30 are the key output verbatim), 91/108 in 5772, 5524 and 5766, merged on 15 Dec 2026, and 1/3 in 5893, added on 18 Dec 2026 (word audits, replay.py; a bracketed word is a hole). Losses of unknown extent are listed in NOTES.md and not counted.",
+  "verification": ["matched control", "statistical test"],
+  "validation": {"date": "2026-12-18", "model": "es-modern", "file": "validation.tsv", "tokens": 749, "types": 72, "tokens_per_type": 10.4, "score": -2.428, "nulls": {"random keys": {"n": 200, "mean": -7.04, "sd": 0.356, "max": -5.998, "z": 12.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.792, "sd": 0.07, "max": -3.73, "z": 19.4, "p": 0.1429}}, "power": -2.858, "verdict": "pass", "notes": "claimed per-occurrence score -2.428; polyphony 0.0; 2 unread tokens left out; annealer on the real text from random keys reached -2.858"},
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "impossiblebearclaw",
+    "role": "solution",
+    "note": "Ciphertext-only recovery of 4-band shifted-alphabet key (Q, J, S, V) on Training slice and pre-registered 9,999-control holdout validation.",
+    "date": "2026-12-11"
+   },
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "date": "2026-12-11",
+    "note": "Transcribed, deciphered with the same table and translated 3 further telegrams with AI tools (PRs #1861 and #1883).",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1861"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "date": "2026-12-18",
+    "note": "Transcribed, deciphered with impossiblebearclaw's QJSV table and read in part 5893 with AI agents (Claude); a second agent read it blind."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "unm-fapecft-505-f37-39",
+    "label": "Durango cipher telegram No. 8 (8 May 1916, fols. 37-39)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "Telegram Body",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 30,
+    "holes": 0,
+    "cipher_markup": "⟦⟧",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #1845 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-11",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Spanish throughout (Canuto Reyes, Ceniceros, Contreras at San Juan del Rio, trigo, ganado, destroying harvests, reinforcing positions, treaties). All 13 bracketed slips are confirmed by Obregon's second encipherment on UNM 506 f. 38, checked on the scan."
+    },
+    "summary": "Durango Governor General Arnulfo Gonzalez Medina reports to War Minister General Alvaro Obregon that forces under Canuto Reyes, Severino Ceniceros, and Calixto Contreras at San Juan del Rio are ignoring headquarters' orders, recruiting men, seizing wheat and livestock, destroying harvests, and reinforcing advantageous positions despite existing treaties and agreements."
+   },
+   {
+    "doc": "5772",
+    "label": "5772 · Arnulfo González → Álvaro Obregón · 1916-05-10",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "telegrams/5772/transcription.txt",
+    "decryption": "telegrams/5772/decryption.tsv",
+    "reading": "telegrams/5772/reading.md",
+    "translation": "telegrams/5772/translation.md",
+    "cipher_markup": "⟦⟧",
+    "summary": "Arnulfo González tells Obregón that in many towns something [possibly arms] is in residents' hands. He discusses people who joined the leaders already mentioned, some bringing their arms, and says others might follow them simply for banditry. He says that where they are concentrated they slaughter cattle, distribute meat to the people and treat the wheat harvest similarly. The word for harvests and part of the opening are damaged. This is the Durango governor's report of the conduct he attributes to the group.",
+    "cipher_words": 29,
+    "holes": 5,
+    "read_share": 0.8276,
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (write-up review)",
+     "date": "2026-12-15",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Coherent, but several marked slips and an uncertain word; the syntax is rough in places."
+    },
+    "note": "24 of 29 cipher words read; counted by replay.py from the word audit."
+   },
+   {
+    "doc": "5524",
+    "label": "5524 · Arnulfo González → Álvaro Obregón · 1916-05-02",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "telegrams/5524/transcription.txt",
+    "decryption": "telegrams/5524/decryption.tsv",
+    "reading": "telegrams/5524/reading.md",
+    "translation": "telegrams/5524/translation.md",
+    "cipher_markup": "⟦⟧",
+    "summary": "The Durango governor says the reserve surrounding dealings with the United States leaves him in ignorance. He does not ask Obregón to violate the secrecy. He wants Obregón's personal opinion. The original explicitly signs A. González as governor. Several nouns survive with defective letters.",
+    "cipher_words": 38,
+    "holes": 10,
+    "read_share": 0.7368,
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (write-up review)",
+     "date": "2026-12-15",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read as Spanish sentences with its translation; coherent, the few holes marked. Scan not compared."
+    },
+    "note": "28 of 38 cipher words read; counted by replay.py from the word audit."
+   },
+   {
+    "doc": "5766",
+    "label": "5766 · Álvaro Obregón → Arnulfo González · 1916-05-09",
+    "state": "read",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (write-up review)",
+     "date": "2026-12-15",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read as Spanish sentences with its translation; coherent, the few holes marked. Scan not compared."
+    },
+    "language": "es",
+    "transcription": "telegrams/5766/transcription.txt",
+    "decryption": "telegrams/5766/decryption.tsv",
+    "reading": "telegrams/5766/reading.md",
+    "translation": "telegrams/5766/translation.md",
+    "cipher_markup": "⟦⟧",
+    "summary": "Obregón answers Arnulfo González about Canuto Reyes and the other surrendered chiefs: Treviño was authorised to negotiate their surrender and let them concentrate in one place; the reports of new recruiting are probably false, since they still lack arms for many of their men. He is passing the message to Treviño.",
+    "cipher_words": 41,
+    "holes": 2,
+    "read_share": 0.9512,
+    "note": "39 of 41 cipher words read; counted by replay.py from the word audit."
+   },
+   {
+    "doc": "5893",
+    "label": "5893 · Pablo González → Álvaro Obregón · 1916-04-28",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "telegrams/5893/transcription.txt",
+    "decryption": "telegrams/5893/decryption.tsv",
+    "reading": "telegrams/5893/reading.md",
+    "translation": "telegrams/5893/translation.md",
+    "cipher_markup": "⟦⟧",
+    "summary": "Pablo González reports from Durango that at first light the Sombrerete column set out to attack the enemy at Jer… (the end of the place name is hidden on the scan) and other points, in agreement with the Zacatecas forces, as Obregón had ordered.",
+    "cipher_words": 3,
+    "holes": 2,
+    "read_share": 0.3333,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2677 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-18",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "reading.md read with translation.md: the two cipher runs sit in a clear Spanish report ('inicióse columna Sombrerete para batir [enemigo] [Jer…] […] demás puntos'), and the key output enemio/jer/puntos fits it. puntos is exact; enemigo lacks the g sign on the sheet; Jer… runs under the leaf at the left edge. Holes marked; scan not compared in review. B because only 1 of 3 words is read."
+    },
+    "note": "1 of 3 cipher words read (puntos); enemigo lacks one sign on the sheet, Jer… is cut by a hidden margin; counted by replay_added.py from the word audit. Two readers (the second blind to the first) agree on every letter."
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "5772: aooas (armas?), uecinos (vecinos), bandolehismo (bandolerismo), estag (están?), cosebhas (cosechas)",
+    "blocker": "needs-physical-access",
+    "detail": "slip with no parallel: every sign is legible and the table gives a wrong letter; only another copy of the telegram (the other office’s copy, not among these scans) could show whose slip it is"
+   },
+   {
+    "item": "5524: resfrva (reserva), ectualidad (actualidad), situaciln (situación), nonicias (noticias), bova (boca), dfunden (difunden), criteerio (criterio), iuarda (guarda), kpinion (opinión)",
+    "blocker": "needs-physical-access",
+    "detail": "slip with no parallel: every sign is legible and the table gives a wrong letter; only another copy of the telegram (the other office’s copy, not among these scans) could show whose slip it is"
+   },
+   {
+    "item": "5524: ?e (de)",
+    "blocker": "illegible",
+    "detail": "a damaged, faint, overtyped or doubtful sign on the only scan; listed under Transcription doubts where the digit itself is in doubt"
+   },
+   {
+    "item": "5766: rendiion (rendición)",
+    "blocker": "needs-physical-access",
+    "detail": "slip with no parallel: every sign is legible and the table gives a wrong letter; only another copy of the telegram (the other office’s copy, not among these scans) could show whose slip it is"
+   },
+   {
+    "item": "5766: re (re…), +nd?cion (…ndición)",
+    "blocker": "illegible",
+    "detail": "letters lost where the paper is torn, punched or cut on the only copy"
+   },
+   {
+    "item": "5766: 1 loss of paper or text marked [gap] in the transcription (extent unknown, not counted)",
+    "blocker": "illegible",
+    "detail": "the paper is torn or the line is cut on the only copy, so the number of lost words cannot be measured"
+   },
+   {
+    "item": "5893: enemio (enemigo)",
+    "blocker": "needs-physical-access",
+    "detail": "one sign (g) absent: the scan shows nine evenly spaced signs and none lost; only the sending office's copy could show whose slip it is"
+   },
+   {
+    "item": "5893: jer (Jer…, possibly Jerez) and the start of the next line (extent unknown, not counted)",
+    "blocker": "illegible",
+    "detail": "a leaf laid over the left edge of the sheet hides 7-9 characters at the start of each line on the only scan"
+   }
+  ],
+  "parts": [
+   {
+    "label": "5760 (key recovery)",
+    "records": "5760",
+    "method": "key recovered from ciphertext-only",
+    "extent": "complete",
+    "basis": "Pure 4-band shifted-alphabet key (Q, J, S, V) recovered from the 136-token Training slice alone and validated on the unseen 50-token Holdout slice (p=0.0001, z=+7.78)."
+   },
+   {
+    "label": "5772, 5524 and 5766",
+    "records": "5524, 5766, 5772",
+    "method": "read with known key",
+    "extent": "partial",
+    "basis": "Craig Vander Galien applied impossiblebearclaw's table unchanged to these telegrams (PRs #1861 and #1883)."
+   },
+   {
+    "label": "5893",
+    "records": "5893",
+    "method": "read with known key",
+    "extent": "partial",
+    "basis": "The QJSV table applied unchanged to a telegram sent by Pablo González from Durango; only rows 1-2 occur, so this telegram confirms rows Q and J only."
+   }
+  ]
+ }
 }

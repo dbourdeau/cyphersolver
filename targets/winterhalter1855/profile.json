@@ -1,0 +1,96 @@
+{
+ "schema_version": 1,
+ "target": "winterhalter1855",
+ "title": "Catalogue 787 — Cipher texts reported on a photographic copy after Winterhalter (Friedman Item 1040)",
+ "documents": [
+  {
+   "id": "1040",
+   "shelfmark": "George C. Marshall Foundation, William F. Friedman Collection, Item 1040, photographs and worksheets",
+   "date": "Marks undated. The candidate painting is dated 1855.",
+   "year": "unknown",
+   "country": "unknown",
+   "language": "unknown",
+   "cleartext_in_document": "unknown",
+   "plaintext": "unknown",
+   "length": "unknown",
+   "transcription": {
+    "by": "unknown",
+    "image_quality": "no images",
+    "notes": "Item 1040 not seen. The numbers in sitters.tsv belong to BnF De Vinck 16672 only."
+   },
+   "read": "not read"
+  }
+ ],
+ "system": {
+  "types": ["undetermined"],
+  "summary": "No sign series can be verified without the photographic copy or the worksheets.",
+  "symbol_kind": "unknown",
+  "distinct_symbols": "unknown",
+  "diacritics": "unknown",
+  "homophones": "unknown",
+  "nomenclator": "unknown",
+  "nulls": "unknown",
+  "key_order": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No matching reading located. Sheldon records Friedman's unsuccessful attempt.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": ["cleartext context"],
+  "attack": "none",
+  "human_role": "Selected the target. No human verification of signs claimed.",
+  "tools": ["web search", "GitHub CLI", "curl", "Python", "Pillow", "Poppler", "ImageMagick", "Playwright"],
+  "models": ["OpenAI Codex (GPT-6)"],
+  "first_date": "2026-12-15",
+  "last_date": "2026-12-15"
+ },
+ "solution": [
+  {
+   "date": "2026-12-15",
+   "kind": "literature search",
+   "what": "Checked the guide, Vizetelly, contemporary descriptions and public cryptology resources. No prior reading identified.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "hypothesis",
+   "technique": ["contextual inference"],
+   "what": "Compared all eight attendants of MMPO 941 with Vizetelly pp. 70–72. The composition fits but the photographic copy is unconfirmed.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "what": "Verified that the numbers on De Vinck 16672 refer to the sheet’s own sitter legend.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "access",
+   "what": "No identifiable image of the photographic copy or worksheets located in public records.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "class": "offline only",
+  "key": "none",
+  "method": "not applicable",
+  "method_basis": "The reported texts in Item 1040 could not be reached. Their location and content remain unknown.",
+  "credits": [
+   {"who": "obvioussss", "role": "identification", "date": "2026-12-15", "note": "Read the Friedman Collection guide (Item 1040) closely, matched the reported painting to Winterhalter's 1855 Compiegne group, and compiled the table of sitters (PR #2475).", "source": "https://github.com/dbourdeau/cyphersolver/pull/2475"}
+  ],
+  "contribution": ["catalogue correction"],
+  "verification": ["none"],
+  "gaps": [
+   {
+    "item": "All reported texts in Item 1040",
+    "blocker": "needs-physical-access",
+    "detail": "Archive request ar-370. Seek full photographs including backs and mounts, together with all worksheet pages."
+   }
+  ],
+  "notes": "Source identification proposed by obvioussss. No reading or measurable denominator. The year in the folder name applies to the proposed painting only."
+ }
+}

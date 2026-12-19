@@ -99,6 +99,12 @@
    "kind": "verification",
    "what": "Maintainer review (round 28): split from leticia1932 (one key, one entry); read share 295/317 = 0.931 with probable words as holes; held in progress: no test of the key, variants chosen after decoding, faint leaves not re-read.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "verification",
+   "what": "Issue #2542 (Brice Dudout, bdudout): the 22 open words re-read by Claude agents; shape sheet of 7 cells and 4 controls answered by Brice Dudout (not independent); 3 controls correct, the fourth a faulty crop. Confirmed: P15 10th letter c (general), P134 group of 10 letters, not 11 (tlnoobzpjo = gobernador, decoded exactly here), P15 'pr ra' as one word para. Not confirmed: cónsul, llegada, interinamente. Review of 17 Dec 2026 applied the three confirmed words: 298/316 = 0.943 (from 295/317). The contributor's informaciones and P33 re-segmentation (301/316) are not applied: they need the variant i = n, unconfirmed on the sheet, with a contrary n -> u correction in the margin gloss.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -110,9 +116,9 @@
    "transcription",
    "decipherment with ambiguous key"
   ],
-  "fraction_read": 0.931,
+  "fraction_read": 0.943,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Words, probable and unresolved as holes: 317 words, 295 certain, 15 probable, 7 unresolved (reading_1932b.md) = 0.931.",
+  "fraction_read_source": "Words, probable and unresolved as holes: 316 words, 298 certain, 13 probable, 5 unresolved (reading_1932b.md, recount of 17 Dec 2026 after the shape sheet of issue #2542: general, gobernador, para) = 0.943. Before: 317, 295, 15, 7 = 0.931.",
   "verification": [
    "historical consistency"
   ],
@@ -142,7 +148,7 @@
     "translation": "translation_1932b.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.931,
+    "read_share": 0.943,
     "summary": "Rodríguez acknowledges the key (June); asks about launches and provisions bought at Manaos; the President limits him to keeping the troops fit and the supply of petrol and food, invites him to Bogotá leaving Colonel Rico in charge; Rodríguez reports supply by launch and the health of the troops; the President rebukes him for sending the Peruvian launch crews to Mocoa without consulting.",
     "reading_review": {
      "grade": "B",

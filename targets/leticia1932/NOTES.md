@@ -67,6 +67,8 @@ Count for the target (maintainer recount, 9 Dec 2026), probable and unresolved w
 
 - Four unresolved words of the GARV..2.2.4 telegrams (zeffe f. 107, pascama f. 153, hsla f. 159, gixhtlo f. 170) - blocker: illegible; keying or transmission slips, f. 159 to re-read at full resolution.
 - 30 probable words (24 in GARV..2.2.4, 6 in lot 2), two or more letters corrected from keying slips - blocker: illegible; slips of the telegraphists, no second copy for most.
+- One unresolved group of the extension, f. 11r: ppmi = ccya, right after the name {Orrantia} - blocker: no reading; decoded the same in both passes, no Spanish word at one letter; perhaps a name, a title or an abbreviation, not guessed.
+- Groups found after the measurement in the extension (five, marked † in `reading_ext1.md`) are outside the measurement; {región} and {voltímetro} among them are probable (one blotted or overstruck sign each).
 
 Also open, not blocking: the historiography of the Colombia-Peru war has not been searched beyond the catalogue's searches of 3 Nov.
 Telegrams in the other keys are listed in their own folders.
@@ -103,6 +105,17 @@ open and GARV..2.2.1, 2.3.1, 2.3.2, 2.4.1 as not worked; no other pull request o
   word for word; No. 468 agrees with its clear f. 27r (0.983).
 - Not cipher: 2.4.1 ff. 5r, 9r, 20r, 21r (clear).
 - Twelve doubtful signs in this key proofread by Brice Dudout on 9 Dec 2026 (proofreading_c03.txt, q01-q09 and q11-q13; the other three of the fifteen are in Clave No. 2 and Clave No. 1).
+
+## Extension (18 Dec 2026): two more pieces in the 1931 key, read in part
+
+Two pieces of the fonds never decoded before, `GARV..2.2.1` f. 7r (Florencia, 7 June 1932, Col. Rodríguez to Gen. Balcázar, heading "CLAVE MIERCOLES D") and `GARV..2.3.1` f. 11r (no. 83, El Encanto, October 1932, heading "Sábado D"). The key file is not changed; the alphabet of each piece is the one named in its clear heading, with no other day tried. Two independent transcription passes (same agent, second pass made without reopening the first); only the groups identical in both are decoded, the others are listed (`verification/ACCORD_*.md`). No group falls outside the key.
+
+- Read: 90 cipher groups, 77 certain, 7 probable, 6 unresolved = 0.856 (probable and unresolved as holes): `reading_ext1.md`, `translation_ext1.md`, `decryption_ext1.txt`, `transcription_ext1.txt`. State: read in part. These two pieces are not added to the 1306 of 1340 of the paragraph above, left to the maintainer.
+- Found after the measurement (18 Dec 2026, on the maintainer's review of PR #2651), marked † in `reading_ext1.md` and `translation_ext1.md`, not in the measurement and not in the count above: five of the six unresolved groups, decoded with the same day alphabets and key file. f. 7r: usxquole (pass 2) = empleado, uzxquole (pass 1) = erpleado, one letter off, certain; xuz?evoq = per?onal = personal (one blotted sign, only Spanish word), certain; ?umaev = ?egion = {región} (first sign blotted; legión is also a word), probable; coeonos = colonos (one letter), certain. f. 11r: bidqolayku?bokha = mande volti?metro, mande certain, {voltímetro} probable (the passes disagree on one or two overstruck signs). With them, reported apart: 80 certain, 9 probable, 1 unresolved of 90 = 0.889; still read in part.
+- Control (`validation_ext1.txt`): protocol and addendum hashed and RFC 3161-timestamped before the transcription; one measurement per piece against 2,000 permuted day alphabets: f. 7r observed -2.068, best witness -4.083, 0 witnesses at or above; f. 11r observed -3.219, best witness -4.117, 0 at or above; criterion (best witness + 0.30) met for both. No contemporary clear text, no held-out portion: the control shows that transcription and key give continuous Spanish, not the word-by-word reading.
+- Scripts: `scripts/outils_1931.py` is hashed in `verification/GEL-TRANSCRIPTIONS.sha256` and in the timestamped `verification/PROTOCOLE-EXTENSION-ADDENDUM-0.sha256`, so it is kept as frozen, with the author's local paths for KEY and the corpus. `scripts/run_outils_1931.py` runs it from the repository: KEY relative to the script, outputs in a scratch folder (nothing under `verification/` is written), each output compared with its frozen copy. Corpus of the measurement: 13 public-domain Project Gutenberg books (ids 14307, 16082, 17013, 22899, 24601, 26947, 52795, 53413, 54283, 57982, 68154, 71339, 73064), letters a-z, 4,756,570 letters, SHA-256 c2c3b3ec...58ba; rebuilt by the runner from local copies (`--gutenberg-dir`) or from gutenberg.org (`--fetch`); `--corpus es-modern` uses the `lang/` model instead (not the corpus of the measurement). Checked on 18 Dec 2026: compare and decode of both pieces and the measurement of both pieces reproduce the frozen files exactly.
+- Limits: second pass by the same agent, no second reader; the two pieces had been glanced at (first groups, by eye) in a triage before the protocol; credit for the earlier work: Brice Dudout.
+- Prior work checked on 18 Dec 2026: no reading of GARV..2.2.1 f. 7r or GARV..2.3.1 f. 11r in the clone (d26954b5) or in open pull requests.
 
 ## Maintainer review (9 Dec 2026, round 28)
 
