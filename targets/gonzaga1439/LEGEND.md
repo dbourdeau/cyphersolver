@@ -51,3 +51,5 @@ Plain (non-cipher) Italian words are written in `{braces}`, e.g. `{ogni di megli
 | `-` | a dash used as a sign between others (distinct from the dash around `o`) |
 | `,` | comma-like mark between signs |
 | `)` | closing bracket / curl at line end |
+| `th` | small o between dashes with a bar through the ring (-θ-); the plain `o` has none (fifth pass, 18 Dec 2026) |
+| `Y0` | Y (cup on a stem) with no bar across the stem; the r-sign `Y` has the bar (fifth pass, 18 Dec 2026) |

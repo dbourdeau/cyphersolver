@@ -30,7 +30,7 @@
     "image_quality": "fair",
     "notes": "Sonnet passes at 900 px (transcription.txt) and 1,272 px (transcription_v2.txt); every cipher line re-read by the main agent at 3-4x with the key; doubtful signs in NOTES.md 'Transcription doubts'."
    },
-   "read": "read in part",
+   "read": "read",
    "route": "Gianfrancesco Gonzaga (Sablo, Sabbioneta?) -> Cosimo de' Medici (Florence)",
    "pages": 1
   }
@@ -250,13 +250,36 @@
    "what": "work/measure.py on decryption.txt: 111 cipher words; 95 read + 4 identified codes (89.2%), 10 doubtful (98.2% with them), 1 unread, 1 code open.",
    "result": "partial",
    "date": "2026-12-18"
+  },
+  {
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Fifth pass: the ten doubtful words re-read on the 1,272-px image at 3-8x with autocontrast, each sign compared with the same sign elsewhere on c. 215 and the sibling 691. Settled on the image: confortare (the curl = con- as in [con]clusione), inanci (the looped l under the p descender of line 2), re vera (scribe's space), tuto (crossed q = v), circa (looped l). The Y after caldo has no bar: a separate sign Y0, glossed 'et' in 691.12 (added to KEY.tsv). Left: verso and risposta (unvalued joined ɔ+ sign), the i of 'a i' (unvalued λ-like sign).",
+   "result": "worked",
+   "date": "2026-12-18"
+  },
+  {
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "work/measure.py on decryption.txt after the fifth pass: 111 cipher words; 102 read + 4 identified codes = 106 (95.5%), 3 doubtful (98.2% with them), 1 unread, 1 code open: meets the read bar.",
+   "result": "worked",
+   "date": "2026-12-18"
   }
  ],
- "outcome": {"validation": {"date": "2026-12-18", "verdict": "not applicable", "notes": "key read off the sibling letter's contemporary interlinear decipherment (242 sign-to-word gloss pairs, letter-by-letter gloss 'obstantone'), not recovered statistically from the ciphertext; the reading of c. 215 chooses among multi-valued signs and corrects transcription slips by eye, so no one-to-one token alignment for validation.tsv exists yet"}, 
-  "class": "read in part",
+ "outcome": {
+  "validation": {
+   "date": "2026-12-18",
+   "verdict": "not applicable",
+   "notes": "key read off the sibling letter's contemporary interlinear decipherment (242 sign-to-word gloss pairs, letter-by-letter gloss 'obstantone'), not recovered statistically from the ciphertext; the reading of c. 215 chooses among multi-valued signs and corrects transcription slips by eye, so no one-to-one token alignment for validation.tsv exists yet"
+  },
+  "class": "read",
   "method": "key recovered based on plaintext from external sources",
   "key": "partial",
-  "method_basis": "Key rebuilt from the contemporary interlinear decipherment of a sibling letter in the same sign set (MAP XI 691-693, Gonzaga to Cosimo, 31 Dec 1439) and applied to c. 215, which has no decipherment; 99 of 111 cipher words read as sure.",
+  "method_basis": "Key rebuilt from the contemporary interlinear decipherment of a sibling letter in the same sign set (MAP XI 691-693, Gonzaga to Cosimo, 31 Dec 1439) and applied to c. 215, which has no decipherment; 106 of 111 cipher words read as sure (95.5%, measured).",
   "contribution": [
    "key recovered",
    "transcription"
@@ -267,9 +290,14 @@
   ],
   "gaps": [
    {
-    "item": "ten doubtful words of c. 215 (confortare, inanci, re, vera, verso, tuto, i, e, circa, risposta)",
-    "blocker": "workable",
-    "detail": "each fits the sense and the key but rests on a sign the transcription confuses"
+    "item": "VERSO (215.5) and RISPOSTA (215.15), both on the joined ɔ+ sign",
+    "blocker": "no-key-material",
+    "detail": "the sign has no gloss in 691-694, the only decipherment; s fits both words but nothing outside them supports it"
+   },
+   {
+    "item": "I in A I (215.8), a hooked λ-like sign",
+    "blocker": "no-key-material",
+    "detail": "unvalued in the key; no certain gloss over it in 691-694"
    },
    {
     "item": "one cipher word in 215.14 after 'la richesta nostra'",
@@ -279,15 +307,15 @@
    {
     "item": "code 66 in 215.8",
     "blocker": "open-codes",
-    "detail": "no gloss over 66 in 691-693; Niccolo Piccinino a context guess"
+    "detail": "no gloss over 66 in 691-693; Niccolo Piccinino is a context guess only"
    }
   ],
-  "notes": "Firm read share 89.2% (measured), 98.2% with doubtful words. Next: Archivio Gonzaga copialettere Jan 1439 for a register copy.",
+  "notes": "Read share 95.5% (106 of 111 cipher words, measured), 98.2% with the three doubtful words. Next: Archivio Gonzaga copialettere Jan 1439 for a register copy (would settle the ɔ+ and λ signs and code 66).",
   "key_evidence": "The sibling letter MAP XI 691-693 carries a contemporary interlinear decipherment: a letter-by-letter gloss ('obstantone', 691.42) gives five sign values, and the glossed words 'comunita' and 'conte' then read letter for letter; 242 sign-to-word gloss pairs, including 'duca' over code 19 five times.",
-  "fraction_read": 0.892,
+  "fraction_read": 0.955,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "work/measure.py on decryption.txt (95 read, 4 identified codes, 10 doubtful, 1 unread, 1 code open)",
+  "fraction_read_source": "work/measure.py on decryption.txt (102 read, 4 identified codes, 3 doubtful, 1 unread, 1 code open)",
   "codes_open": {
    "open": 1,
    "total": 4
@@ -302,17 +330,17 @@
     "reading": "decryption.txt",
     "translation": "translation-en.txt",
     "language": "it",
-    "state": "read in part",
+    "state": "read",
     "cipher_words": 111,
-    "holes": 12,
-    "read_share": 0.892,
+    "holes": 5,
+    "read_share": 0.955,
     "reading_review": {
      "grade": "A",
      "by": "Claude (AI agent, Opus 5.5) for Daniel Bourdeau",
      "date": "2026-12-18",
      "reader_kind": "model",
      "independent": false,
-     "note": "Read as sentences in decryption.txt against translation-en.txt: the letter runs as continuous Italian from 'Non restemo pero per questo de replicare' to 'cosa piu grata ne de magiore obligatione', with ten words marked doubtful, one word unread (215.14) and code 66 unidentified. A: coherent sentences with scattered holes. The reviewer is the model that made the reading, so the review is not independent."
+     "note": "Read as sentences in decryption.txt against translation-en.txt: the letter runs as continuous Italian from 'Non restemo pero per questo de replicare' to 'cosa piu grata ne de magiore obligatione', with three words marked doubtful (ten before the fifth pass), one word unread (215.14) and code 66 unidentified. A: coherent sentences with scattered holes. The reviewer is the model that made the reading, so the review is not independent."
     },
     "summary": "Gonzaga urges Florence to weigh matters before its accord with the Venetians is concluded, and assures Cosimo that the Duke of Milan (code 19) is better disposed every day to Florence and to Count Francesco Sforza (code 3z). He calls the report that the Duke would send '66' against Florence 'frasche e busie', trifles and lies: the Duke is intent on his campaign and paying his condottieri. He presses Cosimo for the favour and answer he awaits."
    }

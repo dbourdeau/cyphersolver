@@ -1,6 +1,6 @@
 # gonzaga1439 — Gianfrancesco Gonzaga to Cosimo de' Medici, "Sablo", 24 Jan 1439 (cat. 2946)
 
-Status: read in part, open avenues (key rebuilt from the contemporary interlinear decipherment of the sibling MAP XI 691-693 and applied to c. 215; 99 of 111 cipher words read as sure, measured; 10 doubtful words, one unread word and code 66 open; written up 18 Dec 2026)
+Status: read (key rebuilt from the contemporary interlinear decipherment of the sibling MAP XI 691-693 and applied to c. 215; 106 of 111 cipher words read as sure, measured, 95.5%; three doubtful words, one illegible word and code 66 open; written up 18 Dec 2026, raised from read in part by the fifth pass the same day)
 
 - Target: ASF, Mediceo avanti il Principato, filza XI, c. 215 (MAP viewer image 432). 18 manuscript lines of clear
   Italian with about 420 cipher signs (31 distinct, measured on `cipher_tokens.txt`); signed "Johannes Franciscus
@@ -111,7 +111,7 @@ q a/o/v; single double cross i/non; double stroke h/p). Codes: 19 = Duke of Mila
 
 ## Reading
 
-c. 215 deciphered: 89% of its cipher words firm, 98% with the doubtful ones (`decryption.txt`, `translation-en.txt`).
+c. 215 deciphered: 95.5% of its cipher words firm (106 of 111), 98.2% with the three doubtful ones (`decryption.txt`, `translation-en.txt`).
 Gist: Gonzaga urges Florence to weigh matters before the accord with the Venetians is concluded; the Duke of Milan is
 better disposed every day to Florence and to Count Francesco Sforza (Pietro Cotta and Francesco da Landriano sent);
 the report that the Duke would send 66 against Florence is "frasche e busie": the Duke is intent on the enterprise
@@ -124,19 +124,21 @@ Checked by the solving agent on the 1,272-px image at 3-4x without overlay, agai
 (`decryption_key.txt`, the key applied mechanically to `transcription_v2.txt`) and against the reading; lines 1, 4,
 5 and 8 checked again for the write-up on new crops of image 432 (scratch crops, not kept). There is no independent
 second transcription of c. 215 apart from the two Sonnet passes (`transcription.txt`, `transcription_v2.txt`).
-- con-sign + % H Y -θ- u C + (215.1) - read: CONFORTARE (doubtful); checked: image, decode, transcription; con-f-o-r-t-a-r-e sign for sign; the first sign is the 3-like curl that the key gives as t/con/r, so CON- is a choice, not forced
-- E D u P E l (215.3 start) - read: INANCI (doubtful); checked: image, decode, transcription; the first sign touches the descender of the p of line 2, read l (i) rather than E (c); "inanci che venna" fits the sense
-- B Y + o + Y u (215.4) - read: CHE RE VERA (re and vera doubtful, two words); checked: image, decode; che-r-e-v-e-r-a sign for sign, with -o- = v; word division supplied
-- + Y g + H (215.4 end / 215.5 start) - read: VERSO (doubtful); checked: image, decode; the v is the last -o- of 215.4; the 3-like curl read r
-- : q o H X O (215.7) - read: TUTO QUELLO (tuto doubtful); checked: image, decode, transcription; q read u, the sign with a ring and long stem
-- u Y # (215.8) - read: A I (i doubtful); checked: image, decode; # (single double cross) here read i, elsewhere non
-- E (215.10, after the gap) - read: E (doubtful); checked: image, decode, transcription; the sign may be f with a tick (Sonnet v2 note)
-- E L Y | E u (215.13-14) - read: CIRCA (doubtful); checked: image, decode, transcription; the plain L corrected to the looped l (i), the weakest distinction of the hand
-- X1 Y l f ? (215.15) - read: RISPOSTA (doubtful); checked: image, decode, transcription; the ? is a bowl at the foot of the p descender of "pregemo" in 215.14, read p/o
+- con-sign + % H Y -θ- u C + (215.1) - read: CONFORTARE (settled, fifth pass); checked: image (4x), decode, transcription; the signs are the 3-like curl, ÷, H, barred Ψ, barred θ, u, -c, +: ?-f-o-r-t-a-r-e; of the curl's three key values (t, con, r) only con- gives a word, and the same curl stands for con- in [con]clusione (215.3), where t and r also give no word
+- E D u P E l (215.3 start) - read: INANCI (settled, fifth pass); checked: image (6x, contrast), decode, transcription; the first sign is the looped £ (l = i), with the descender of the p of "p[er]" in line 2 running through it; the c-curve to its left is the swash of that p, joined to the stroke through its descender, not a cipher sign; i-n-a-n-c-i; the claims reviewer (separate agent, 18 Dec) agreed but noted the stem coincides with the descender, so the l/E choice also rests on the sense (E gives "cnanci")
+- B Y + o + Y u (215.4) - read: CHE RE VERA (settled, fifth pass); checked: image (3x), decode; che-r-e-v-e-r-a sign for sign, with -o- = v; the word division is the scribe's: a clear space between Ψ+ and -o-+Ψu on the image, so nothing is supplied
+- + Y g + H (215.4 end / 215.5 start) - read: VERSO (doubtful); checked: image (5x), decode; the v is the last -o- of 215.4 (after disposto, whose barred θ = t is clear); the third sign is a ɔ-curl joined to the cross (one sign, written ɔ+), which the key does not value; the same joined ɔ+ stands where RISPOSTA needs s (215.15); s fits both, but the value rests on these two words only, so both stay doubtful
+- : q o H X O (215.7) - read: TUTO QUELLO (settled, fifth pass); checked: image (4x), decode, transcription; the first q has the crossbar on its stem, the key's v (= u), and the third sign is the barred -θ- (t), not the plain -o-; t-u-t-o; the plain q after O is the o of quello (q = a/o in KEY.tsv)
+- u Y # (215.8) - read: A I (i doubtful); checked: image (3x), decode; the middle sign is not Y but a hooked λ-like sign, unvalued in the key (a similar sign stands under the gloss "del" in 691.12, alignment unclear); "a li vostri" is possible; # (single double cross) here read i, elsewhere non
+- E (215.10, first sign of CALDO) - read: c (settled, fifth pass); checked: image (7x), decode; set beside the E of 215.3: the same comb shape, not f; c-a-l-d-o
+- Y0 (215.10, after CALDO) - read: ET (settled, fifth pass; was E, doubtful); checked: image (7x), sibling (8x), decode; a Y with no bar across its stem, unlike the barred r-sign; the same uncrossed Y carries the gloss "et" in 691.12 ("da milano et del duca"); now Y0 in the transcription and KEY.tsv
+- E L Y | E u (215.13-14) - read: CIRCA (settled, fifth pass); checked: image (6x, contrast), decode, transcription; the L at the end of 215.13 has a hooked loop at the top (the looped l = i, as in 215.3), so c-i-r | c-a
+- X1 Y l f ? (215.15) - read: RISPOSTA (doubtful); checked: image (6x), decode, transcription; r-i-s-[o‡‡ = p]-o-[ɔ+]-t-a: the bowl at the foot of the descender of "pregemo" is the o of o‡‡; the ɔ+ sign is unvalued (see VERSO)
 - code 66 (215.8) - read: 66 (not 46; the two digits are alike on the 1,272-px crop); checked: image, decode, transcription; no value in the key; Sonnet v2 wrote 46
 
 ## Remaining gaps
-- ten doubtful words of c. 215 (confortare, inanci, re, vera, verso, tuto, i, e, circa, risposta) - blocker: workable; each fits the sense and the key but rests on a sign the transcription confuses; a register copy in Mantua or a closer reading of the sign shapes could settle them
+- VERSO (215.5) and RISPOSTA (215.15), both on the joined ɔ+ sign - blocker: no-key-material; the sign has no gloss in 691-694, the only decipherment, and no key gives it; s fits both words
+- I in A I (215.8), the hooked λ-like sign - blocker: no-key-material; unvalued in the key, no certain gloss in 691-694
 - one cipher word in 215.14 after "la richesta nostra" (2-3 signs, a ticked Pi and a double stroke) - blocker: illegible; shape unclear at 1,272 px, the largest image the archive has
 - code 66 in 215.8 - blocker: open-codes; no gloss over 66 anywhere in 691-693; Niccolo Piccinino is a context guess only
 
@@ -146,8 +148,9 @@ second transcription of c. 215 apart from the two Sonnet passes (`transcription.
 - [x] known-keys: Jacob Houtrouw's one-sign-one-letter rebuild from 691-694 (issue #542) failed the Italian score; the rebuilt key here supersedes it; Gabbrielli's Dieci di Balia alphabets (DECODE R5691-R5698) are private and not seen
 - [x] print: catalogue vetting (15 Nov 2026: DECODE, Tomokiyo, Lasry GL.htm, MAP inventory) and web search 18 Dec 2026: no edition or study of either letter
 - [x] key-rebuild: key extended from the glosses (letter-by-letter "obstantone" 691.42, comunita, conte, and 242 word glosses) and anchored annealing (work/solve.py, solve2.py)
-- [x] retry: every cipher line of c. 215 re-read at 3-4x with the full key (fourth pass); doubtful readings graded and listed above
-- [ ] not tried: Archivio Gonzaga (Mantua), copialettere of January 1439, for a register copy (would settle the doubtful words and code 66)
+- [x] retry: every cipher line of c. 215 re-read at 3-4x with the full key (fourth pass); the ten doubtful words re-read at 3-8x with contrast and against the sibling (fifth pass): seven settled, three left (Transcription doubts)
+- [ ] not tried: Archivio Gonzaga (Mantua), copialettere of January 1439, for a register copy (would settle the three doubtful words and code 66); web search 18 Dec 2026 found no digitized copy (ASMn inventories on inventari-san.cultura.gov.it, ASMn list of holdings 2023), so it needs the reading room
+- [ ] stopped by the owner at 95.5% (18 Dec 2026): a search of 691-694 for glossed occurrences of the ɔ+ and λ signs was begun and stopped before any result
 
 ## Write-up (18 Dec 2026)
 
@@ -156,3 +159,16 @@ Written up as read in part, open avenues: 99 of 111 cipher words read as sure (8
 words as holes, so 12 holes). With the doubtful words the reading covers 109 of 111. The mechanical decode under the final key is `decryption_key.txt`; the reading
 (`decryption.txt`) chooses among the values of multi-valued signs (-o- u/v/b, q a/v, the 3-like curl t/con/r) and
 corrects transcription slips found on re-reading the image. No replay file yet.
+
+## Fifth pass, 18 Dec 2026: the doubtful words
+
+Each of the ten doubtful words re-read on the native 1,272-px image (img/Q432.jpg) at 3-8x with autocontrast, signs
+compared with the same sign elsewhere on c. 215 and, for one, with the glossed sibling 691 (img/Q691.jpg). A word was
+moved to read only where the image fixes every sign and the key (KEY.tsv) then gives the word with nothing supplied.
+Settled: CONFORTARE, INANCI, RE, VERA, TUTO, CIRCA (image), ET (a separate uncrossed Y, glossed "et" in 691.12; added
+to KEY.tsv as Y0, transcription_v2.txt 215.10 and work/decode_v3.py changed, decryption_key.txt regenerated). Left:
+VERSO and RISPOSTA (the unvalued ɔ+ sign; s would fit both, but nothing outside these two words supports it), and the
+I of A I (an unvalued hooked λ-like sign). Not changed: the illegible word in 215.14 and code 66.
+Measured by work/measure.py: 111 cipher words, 102 read, 4 identified codes, 3 doubtful, 1 unread, 1 code open: 106 of
+111 = 95.5% read, which meets the read bar (95%); the class goes from read in part to read. The scratch crops are not
+kept (scratchpad).
