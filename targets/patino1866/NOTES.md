@@ -5,6 +5,12 @@
 - **Single Morse Slip (`L08.15`)**: In `introducion` (standard 19th-century single-`c` spelling), `20` (`s`, `..---`) was received for `10` (`n`, `.----`), a 1-dot Morse slip consistent with the docket note *"Demorado por mala comunicación"*.
 - **Historical Match**: Francisco Marín Villafuerte's *Historia de Trinidad* confirms Col. Francisco Patiño y Domínguez resumed office as Lieutenant Governor of Trinidad in early January 1866 during Captain General Domingo Dulce's crackdown on clandestine *bozal* slave landings along southern Cuba.
 
+## Remaining gaps
+- None (text read in full; minor marked transmission/orthographic differences are documented in `reading.md` / `replay.tsv`).
+
+## Transcription doubts
+- `5303`: Extracted native 558x523 embedded JPEG via pdfimages; verified 29 clear words + 99 cipher groups = 128 Palabras exact tariff/word-count checksum.
+
 ## Escalation
 - [x] siblings: checked neighbouring archival records and related Cyphersolver targets (see `PRIOR_ART.md` and `sources.tsv`).
 - [x] clear-pages: checked all clear headers, marginalia, and contemporary translations/glosses on the archival scans.
