@@ -1,0 +1,30 @@
+# Systematic Hungarian numeric-punctuation substitution key (Arpad -> Margitka Sziber, Mezokovesd -> Szomolya, 1915-1916)
+# Vowels sit on 0 and 1 (+ dot/comma/colon); base consonants sit on bare 2..9 (b,d,f,h,j,k,m,p);
+# dental/liquid/nasal/sibilant series sit on comma (,) and their Hungarian palatal/digraph partners on dot (.)!
+0	o
+1	u
+1.	a
+1,	i
+1:	e
+2	b
+2.	c
+2,	cs
+3	d
+3,	r
+3.	v
+4,	g
+4.	gy
+5	h
+5,	l
+6	j
+6,	n
+6.	ny
+7	k
+7,	s
+7.	sz
+7:	z
+8	m
+8,	t
+# inferred: single occurrence in L03 ({kártyá[j]án}), consistent with 8,=t -> 8.=ty digraph rule (4,=g/4.=gy, 6,=n/6.=ny, 7,=s/7.=sz)
+8.	ty
+9	p
