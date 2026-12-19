@@ -2,7 +2,7 @@
 
 Status: in progress
 
-The provisional reading reports a notice from Solomon about a transfer of ten million German marks in Kopp’s name, then asks for a weekly transfer of ten million, probably marks. The last clause probably refers to forty million previously requested for purchases already made. It appears to exclude the earlier request from the proposed weekly amount. Some letters underlying that distinction remain uncertain. [Article](WRITEUP.md) · [Literal output](decryption.txt) · [Russian reading](reading-ru.md) · [English translation](translation.md)
+The provisional reading reports a notice from Solomon about a transfer of ten million German marks in Kopp’s name, then asks for a weekly transfer of ten million, probably marks. The last clause probably refers to forty million previously requested for purchases already made. It appears to exclude the earlier request from the proposed weekly amount. Some letters underlying that distinction remain uncertain. [Literal output](decryption.txt) · [Russian reading](reading-ru.md) · [English translation](translation.md)
 
 ## Witness and transcription doubts
 
