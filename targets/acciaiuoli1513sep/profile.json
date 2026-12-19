@@ -1,0 +1,194 @@
+{
+ "schema_version": 1,
+ "target": "acciaiuoli1513sep",
+ "title": "Roberto Acciaiuoli to Niccolò Capponi from Amiens, 10 September 1513: his own cipher, decoded, not read (lead 11296)",
+ "documents": [
+  {
+   "id": "gc-29-79",
+   "read": "not read",
+   "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.79, cc. 1r-2v (Manus record 612681; BNCF inv. 3421656)",
+   "date": "10 September 1513",
+   "year": 1513,
+   "country": "Florence",
+   "language": "Italian",
+   "route": "Roberto Acciaiuoli, Florentine orator at the French court (Amiens) to Niccolò Capponi",
+   "places": {
+    "from": "Amiens",
+    "to": "Florence"
+   },
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the leaves or found in print (Desjardins-Canestrini vol. II prints the letters of 26 Sept and 20 Nov 1513 only)."
+   },
+   "length": {
+    "tokens": 2609,
+    "distinct": 157,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "All 71 cipher lines from the BNCF viewer images (825 px). 1v lines 1-7 and 2v lines 1-5: Claude Opus 5.5 (1v with the key in hand, corrected after review plate AC1; 2v shape by shape, frozen before decoding). The other 59 lines: Claude Fable 5.2 through the API, from the images and line strips with an inventory of shapes and no key values; doubtful signs checked on review plate AC2 answered by Brice Dudout.",
+    "image_quality": "poor"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Consonant sign with the vowel as a superscript figure (1-5 = u, o, i, e, a), bare letter signs with homophones, doubled-consonant signs and word signs: the cipher of acciaiuoli1513.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 157,
+  "diacritics": {
+   "used": true,
+   "note": "The superscript figure is the vowel."
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "unknown",
+  "sibling_key": "acciaiuoli1513 key.tsv (Gabbrielli's key no. 120 for Acciaioli), applied unchanged; extra shapes of this hand in key-hand.tsv."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "not found",
+   "used": false,
+   "where": "Lead 11296 vetting (Desjardins-Canestrini vol. II) and searches of this repository's issues and pull requests (19 Dec 2026); DECODE not searched."
+  },
+  "inputs": [
+   "images",
+   "sibling key",
+   "key from archive"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout directed the work and answered two review plates (30 and 37 signs).",
+  "models": [
+   "Claude Opus 5.5 (Anthropic)",
+   "Claude Fable 5.2 (Anthropic, API)"
+  ],
+  "tools": [
+   "Python 3, decode.py",
+   "BNCF digitized manuscript images"
+  ],
+  "first_date": "2026-12-19",
+  "last_date": "2026-12-19"
+ },
+ "solution": [
+  {
+   "kind": "key from source",
+   "what": "The key.tsv of acciaiuoli1513 (Gabbrielli no. 120) applied to c. 1v lines 1-5: Italian phrases at once (Sua Maestà desidera ... questo concilio et ha ragione; fussi a casa el diavolo; non ne tien conto). Shapes of this hand not named there added from Gabbrielli's alphabet (key-hand.tsv).",
+   "result": "worked",
+   "date": "2026-12-19"
+  },
+  {
+   "kind": "verification",
+   "what": "Held-out test, protocol hashed before the images were fetched, amended and hashed before the measurement: c. 2v lines 1-5 transcribed shape by shape and frozen, then decoded once. Share of letters in Italian words of four letters or more 0.413 against 200 shuffled keys (best 0.357, median 0.200). Above every control, under the bar set beforehand (0.55 and best control + 0.20): not validated.",
+   "result": "partial",
+   "date": "2026-12-19"
+  },
+  {
+   "kind": "transcription",
+   "what": "Review plate of 30 signs (three controls) answered by Brice Dudout: 13 readings confirmed, 5 corrected (voglia, ricorda, the first T, a z with 5, the struck 0 after desidera), superscripts given for two more; 1v lines 6-7 added.",
+   "result": "worked",
+   "date": "2026-12-19"
+  },
+  {
+   "kind": "transcription",
+   "what": "The 59 untranscribed lines transcribed by Claude Fable 5.2 through the API (images, line strips, shape inventory, no key values); decoded with the key unchanged. Agreement with Opus on seven shared lines 0.84 (shapes), 0.71 (with superscripts). Second held-out measurement, plan hashed before scoring, on those lines: S = 0.429 against 200 shuffled keys (best 0.390): above every control, under the bar; not validated.",
+   "result": "partial",
+   "date": "2026-12-19"
+  },
+  {
+   "kind": "transcription",
+   "what": "Review plate AC2 (37 signs, three controls; one control missed, so the S-or-flat-5 questions are not counted): nine words confirmed; the barred-b sign Brice saw at four places, missing from the plate, identified as key.tsv W (= i, Gabbrielli's I) and applied to all 89 bare б; phi seen where nostro wants t, so those words stay probable; a D with a raised 3 found, no value.",
+   "result": "worked",
+   "date": "2026-12-19"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "Gabbrielli's reconstruction of Acciaioli's cipher (no. 120), as tabled in acciaiuoli1513/key.tsv by Andrew Aymeloglu (PR #841), gives the text; this letter adds only shape names of this hand, all but the gallows = h from Gabbrielli's alphabet.",
+  "first_break": false,
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "none"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "solution",
+    "date": "2026-12-19",
+    "note": "Transcription of 12 lines, decoding, two held-out measurements, this folder, with Claude Opus 5.5 agents (Anthropic); transcription of the other 59 lines by Claude Fable 5.2 through the API; Brice Dudout answered the two review plates."
+   },
+   {
+    "who": "aymeloglu",
+    "role": "key or decipherment used",
+    "note": "key.tsv of acciaiuoli1513 (PR #841), the table this letter is decoded with."
+   },
+   {
+    "who": "gabbrielli",
+    "role": "key or decipherment used",
+    "note": "Key no. 120, Acciaioli (de) Roberto, 1512-14 (DECODE R5807)."
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "lead 11296 (vetting of 18 Dec 2026)."
+   }
+  ],
+  "key_file": [
+   "key-hand.tsv",
+   "../acciaiuoli1513/key.tsv"
+  ],
+  "texts": [
+   {
+    "doc": "gc-29-79",
+    "transcription": "transcription.txt",
+    "decryption": "literal.txt",
+    "language": "it",
+    "state": "decoded, not read",
+    "note": "All 71 cipher lines. By a hand count on the raw decode about 495 of about 1,024 words are the key's output with nothing supplied and about 171 are one sign or superscript off (about 65% read as sense); no reading file yet (see NOTES.md)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "about 358 unread words of about 1,024",
+    "blocker": "illegible",
+    "detail": "superscript vowels and several letter shapes are not told apart at the 825 px of the public images"
+   },
+   {
+    "item": "about 171 words one sign or superscript off (nostro, nostra, questo, questi among them)",
+    "blocker": "illegible",
+    "detail": "phi against the circle with a stroke; S against a flat 5, missed even on a review plate"
+   },
+   {
+    "item": "word signs M with a raised 1, T with a raised 5, D with a raised 3",
+    "blocker": "open-codes",
+    "detail": "not in Gabbrielli's key no. 120 or in key.tsv; del proposed for D^3 at 2r L7"
+   },
+   {
+    "item": "no reading file (sentences with holes marked, translation)",
+    "blocker": "workable"
+   }
+  ]
+ }
+}
